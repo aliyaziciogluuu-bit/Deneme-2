@@ -211,3 +211,10 @@ Kaynak: kanal/kucuk_kanallar_2026-11-26.md (vidIQ).
 - Bundan sonraki bütün Shorts'lar fotogerçekçi sinematik 3D tarzında ve Puck sesiyle üretilir.
 - Ölçüm: gerçekçi deneme Shorts'ları t1 ev çıyanı (1 Ara Salı 12:00), t2 yarasa (11 Ara Cuma 12:00), t3 kirpi (19 Ara Cmt 12:00) takvimdeki boş öğle yerlerine; ölçüt "izlemeye devam etti / kaydırıp geçti" oranı, aynı haftalardaki eski 3D Shorts'larla karşılaştırma. Asıl kaldıraç ilk 1–2 saniye; tarz farkı tutmazsa ilk kareye bakılır.
 - Yayın öncesi: bilgi kontrolü + yükleme paketi + Drive + bilgisayardaki Claude için planlama komutu.
+
+## Karar (28 Kasım, kanal sahibi: "3 plana da evet, hatta günde 4-5 Shorts bile yapabiliriz") – büyüme planı v2 onaylandı
+- Yeni uzun video üretimi 12 Ara'ya kadar durdu (hazırlar yayında kalır).
+- Tekrar çekirdekli 4 Shorts silinmeden Studio'da ileri kaydırılır: 1 Ara 20:00 3D baykuş boynu → 26 Ara 19:00; 3 Ara 20:00 3D geko tavan → 27 Ara 19:00; seri-2 kertenkele-kuyruk 18 Ara 19:00 → 28 Ara 19:00; seri-2 kertenkele-düşme 21 Ara 19:00 → 29 Ara 19:00.
+- Bütçe: Aralık 60 $ sınırı; ek yükleme bakiye 15 $ altına inerse.
+- Sıklık: kanal sahibi günde 4–5 Shorts'a açık. Ekip önerisi: ilk hafta (29 Kas–5 Ara) günde en fazla 2; Shorts başına medyan görüntüleme düşmüyorsa 6 Ara'dan itibaren günde 3–4'e çıkılır. Kısıt: bütçe (gerçekçi Shorts ≈2 $/adet; günde 4 = ≈240 $/ay) ve "seri üretim" izlenimi.
+- Yeni gerçekçi Shorts konu kuyruğu ve ölçüm eşikleri: kanal/buyume_plani_v2.md.
