@@ -70,7 +70,7 @@ Bu ortamdan açılabilen siteler: dergipark.org.tr, en/tr.wikipedia.org, api.ina
 - 20 → https://en.wikipedia.org/wiki/Necrophoresis → en_vikipedi_necrophoresis.txt → «it acts as a sanitary measure to prevent disease or infection from spreading throughout the colony» → açıldı
 **21.** Karıncalar canlıyla ölüyü kokudan ayırıyor.
 - 21 → https://en.wikipedia.org/wiki/Necrophoresis → en_vikipedi_necrophoresis.txt → «Differentiating between dead and living insects is accomplished by detecting their chemical signature» → açıldı
-**22.** Bazı deneylerde, yağlar bozunurken çıkan oleik ve linoleik asidin bu davranışı başlattığı bulunmuş.
+**22.** Bazı deneylerde, yağlar bozulurken çıkan oleik ve linoleik asidin bu davranışı başlattığı bulunmuş.
 - 22 → https://en.wikipedia.org/wiki/Necrophoresis → en_vikipedi_necrophoresis.txt → «have found that in some cases it is the presence of oleic and linoleic acid, produced by the breakdown of fats» → açıldı
 **23.** Bütün karıncalar aynı işarete mi bakıyor?
 - 23 → kaynak gerekmiyor → — → soru
@@ -144,7 +144,7 @@ Bu ortamdan açılabilen siteler: dergipark.org.tr, en/tr.wikipedia.org, api.ina
 - 50 → https://en.wikipedia.org/wiki/Termite → en_vikipedi_termite.txt → «They are distinguished by their beaded (moniliform) antennae» → açıldı
 **51.** Karınca bahçende neyin peşinde?
 - 51 → kaynak gerekmiyor → — → soru
-**52.** Birçok karınca türü, yaprak bitinin salgıladığı tatlı bal özünü topluyor.
+**52.** Birçok karınca türü, yaprak bitinin salgıladığı tatlı salgıyı topluyor.
 - 52 → https://en.wikipedia.org/wiki/Ant → en_vikipedi_ant.txt → «Aphids and other hemipteran insects secrete a sweet liquid called honeydew , when they feed on plant sap» → açıldı
 - 52 → https://en.wikipedia.org/wiki/Ant → en_vikipedi_ant.txt → «The sugars in honeydew are a high-energy food source, which many ant species collect» → açıldı
 **53.** Karıncalar sıvı yiyeceği ortak mide denen bir yerde taşıyıp yuvadakilerle ağızdan ağıza paylaşıyor.
