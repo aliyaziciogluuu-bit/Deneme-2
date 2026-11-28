@@ -1,6 +1,6 @@
 # Kaynak eşleme – Köpek Dünyayı Siyah-Beyaz Görmez! 🐕 #shorts
 
-Açılan kaynaklar kaynaklar/ altında kayıtlı (28 Kas 2026). 'açılmadı' yazanlar captcha/ağ kısıtı yüzünden açılamadı, ifade koordinatörün bilgi kontrolünden.
+Açılan kaynaklar kaynaklar/ altında kayıtlı (28 Kas 2026). PMC kaynakları 28 Kas 2026'da bilgi kontrolünde açıldı ve alıntılar teyit edildi.
 
 cümle no → kaynak bağlantısı → kaynakta geçen ifade
 

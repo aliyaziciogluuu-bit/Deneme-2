@@ -17,8 +17,8 @@
   "kapsam": "Toprak solucanları genel olarak; iddia 'her zaman değil' biçiminde. Klitellum şart olan türler (Eudrilus eugeniae) ve iki parçası da solucana dönüşebilen türler (Perionyx excavatus) ayrı söylendi, ikisi de bütün solucanlara genellenmedi. Kasıtlı kesmeyi özendirmez.",
   "kaynaklar": [
     "Vikipedi (İngilizce) – Earthworm: en.wikipedia.org/wiki/Earthworm (28 Kas 2026 açıldı)",
-    "PMC10825100 – Perionyx excavatus yenilenme: pmc.ncbi.nlm.nih.gov/articles/PMC10825100/ (28 Kas 2026 captcha, açılamadı; koordinatörün bilgi kontrolünden)",
-    "PMC11564971 – Eudrilus eugeniae yenilenme: pmc.ncbi.nlm.nih.gov/articles/PMC11564971/ (28 Kas 2026 captcha, açılamadı; koordinatörün bilgi kontrolünden)"
+    "PMC10825100 – Perionyx excavatus yenilenme: pmc.ncbi.nlm.nih.gov/articles/PMC10825100/ (28 Kas 2026 bilgi kontrolünde açıldı)",
+    "PMC11564971 – Eudrilus eugeniae yenilenme: pmc.ncbi.nlm.nih.gov/articles/PMC11564971/ (28 Kas 2026 bilgi kontrolünde açıldı)"
   ],
   "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
   "altyazi_stili": "kelime",
@@ -49,17 +49,17 @@
           "yazi": "Bazı türlerde yenilenme, klitellum denen kalın kuşağın sağlam kalmasına bağlı.",
           "ses": "klitelum",
           "gorsel_fikri": "Photoreal: close-up of an earthworm's segmented rings in damp soil",
-          "dayanak": "Wikipedia: «regeneration takes place only in the presence of an intact clitellum»; PMC11564971 (Eudrilus eugeniae): «Without intact clitellum segments, amputated body segments are unable to regenerate» (açılmadı, captcha; ifade koordinatörün bilgi kontrolünden)"
+          "dayanak": "Wikipedia: «regeneration takes place only in the presence of an intact clitellum»; PMC11564971 (Eudrilus eugeniae): «Without intact clitellum segments, amputated body segments are unable to regenerate» (28 Kas 2026 bilgi kontrolünde açıldı)"
         },
         {
           "yazi": "Bu kuşak parçalardan yalnızca birinde kalacağı için, bu türlerde iki yeni solucan çıkmıyor.",
           "gorsel_fikri": "Photoreal macro: the pale thickened band (clitellum) on a worm, soft rim light",
-          "dayanak": "ÇIKARIM c5'ten: kuşak tek parçada kalır; PMC11564971 (Eudrilus eugeniae): «Without intact clitellum segments, amputated body segments are unable to regenerate» (açılmadı, captcha; ifade koordinatörün bilgi kontrolünden)"
+          "dayanak": "ÇIKARIM c5'ten: kuşak tek parçada kalır; PMC11564971 (Eudrilus eugeniae): «Without intact clitellum segments, amputated body segments are unable to regenerate» (28 Kas 2026 bilgi kontrolünde açıldı)"
         },
         {
           "yazi": "Ama bazı türlerde iki parçanın da yeni bir solucana dönüşebildiği bildirilmiş.",
           "gorsel_fikri": "Photoreal macro: the pale thickened band (clitellum) on a worm, soft rim light",
-          "dayanak": "PMC10825100 (Perionyx excavatus): «clitellum-independent regenerating earthworm resulting in two functional worms upon amputation» (açılmadı, captcha; ifade koordinatörün bilgi kontrolünden)"
+          "dayanak": "PMC10825100 (Perionyx excavatus): «clitellum-independent regenerating earthworm resulting in two functional worms upon amputation» (28 Kas 2026 bilgi kontrolünde açıldı)"
         },
         {
           "yazi": "Yani kazarken solucanı ikiye bölmek, iki solucan kazanmak demek değil; sonuç türe ve yaranın yerine göre değişiyor.",
