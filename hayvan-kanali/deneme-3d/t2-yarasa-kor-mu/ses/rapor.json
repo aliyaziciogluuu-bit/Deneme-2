@@ -1,0 +1,51 @@
+{
+ "000": {
+  "yazi": "Akşam karanlığında bir yarasa başının üstünden kıvrılarak geçiyor!",
+  "duyulan": "Akşam karanlığında bir yarasa başının üstünden kıvrılarak geçiyor.",
+  "hata": 0,
+  "sure": 3.32,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Kör mü acaba?",
+  "duyulan": "Kör mü acaba?",
+  "hata": 0,
+  "sure": 0.82,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Hayır, gözleri var!",
+  "duyulan": "Hayır, gözleri var.",
+  "hata": 0,
+  "sure": 1.2,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Ama asıl sırrı sesi: çoğu yarasa insan kulağının duyamayacağı tiz sesler çıkarıyor.",
+  "duyulan": "Ama asıl sırrı sesi, çoğu yarasa insan kulağının duyamayacağı tiz sesler çıkarıyor.",
+  "hata": 0,
+  "sure": 4.82,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Ses bir engele çarpıp geri dönüyor.",
+  "duyulan": "Ses bir engele çarpıp geri dönüyor.",
+  "hata": 0,
+  "sure": 2.02,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Yarasa yankıyı dinleyip önündekinin ne olduğunu ve ne kadar uzakta olduğunu anlıyor.",
+  "duyulan": "Yarasa yankıyı dinleyip önündekinin ne olduğunu ve ne kadar uzakta olduğunu anlıyor.",
+  "hata": 0,
+  "sure": 4.48,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Sanki karanlığa görünmez bir top atıp geri yakalıyor!",
+  "duyulan": "Sanki karanlığa görünmez bir top atıp geri yakılıyor.",
+  "hata": 1,
+  "sure": 2.7,
+  "uygun": true
+ }
+}
