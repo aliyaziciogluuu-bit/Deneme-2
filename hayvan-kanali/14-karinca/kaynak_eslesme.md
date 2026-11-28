@@ -1,4 +1,4 @@
-# Kaynak eşleme – 14-karinca (75 cümle, 1 tabanlı)
+# Kaynak eşleme – 14-karinca (74 cümle, 1 tabanlı)
 
 Biçim: `cümle no → kaynak bağlantısı → arşiv dosyası → «kaynakta geçen ifade (özgün dilde)» → durum`. Her ifade `kaynaklar/` altındaki arşiv dosyasında boşluk, noktalama ve büyük-küçük harf yok sayılarak aranır: `python3 -I kaynak_dogrula.py` (bu klasörde) bu dosyayı okuyup her satırı arşivde doğrular; son sonuç en altta. Bütün sayfalar 28 Kasım 2026'da curl ile açılıp kaydedildi; "açıldı" = tam metin arşivde. Vikipedi arşivlerinde dipnot numaraları ([ 12 ] gibi) ve 'değiştir' bağlantıları ayıklandı, metin başka şekilde değişmedi.
 
@@ -11,13 +11,13 @@ Bu ortamdan açılabilen siteler: dergipark.org.tr, en/tr.wikipedia.org, api.ina
 - NEC: https://en.wikipedia.org/wiki/Necrophoresis → `en_vikipedi_necrophoresis.txt` — açıldı (2026-11-28)
 - FIRE: https://en.wikipedia.org/wiki/Fire_ant → `en_vikipedi_fire_ant.txt` — açıldı (2026-11-28)
 - KEK: https://dergipark.org.tr/en/download/article-file/2854599 → `kekillioglu_bicak2022_ejosat.txt` — açıldı (2026-11-28)
+- UCRIFA: https://ipm.ucanr.edu/PMG/PESTNOTES/pn7487.html → `uc_ipm_pn7487_rifa.txt` — açıldı (2026-11-28)
 - JEM: https://dergipark.org.tr/tr/pub/jemcr/article/1614170 → `sahin_kaban2025_jemcr.txt` — açıldı (2026-11-28)
 - LN: https://en.wikipedia.org/wiki/Lasius_niger → `en_vikipedi_lasius_niger.txt` — açıldı (2026-11-28)
 - TTERM: https://tr.wikipedia.org/wiki/Termit → `tr_vikipedi_termit.txt` — açıldı (2026-11-28)
 - TERM: https://en.wikipedia.org/wiki/Termite → `en_vikipedi_termite.txt` — açıldı (2026-11-28)
-- TAP: https://en.wikipedia.org/wiki/Odorous_house_ant → `en_vikipedi_tapinoma_sessile.txt` — açıldı (2026-11-28)
-- TET: https://en.wikipedia.org/wiki/Tetramorium_immigrans → `en_vikipedi_tetramorium_immigrans.txt` — açıldı (2026-11-28)
 - IPM: https://en.wikipedia.org/wiki/Integrated_pest_management → `en_vikipedi_integrated_pest_management.txt` — açıldı (2026-11-28)
+- UCANT: https://ipm.ucanr.edu/PMG/PESTNOTES/pn7411.html → `uc_ipm_pn7411_ants.txt` — açıldı (2026-11-28)
 - ek arşiv (cümlede doğrudan kullanılmadı): Vikipedi Nuptial flight, Alate, Trophallaxis, Myrmecochory, Formic acid, Solenopsis geminata, Red imported fire ant, Türkçe Vikipedi Karınca ve Formik asit; iNaturalist Türkiye Solenopsis ve Monomorium pharaonis gözlem dökümü (`inat_*.json`); Kekillioğlu ve Bıçak 2022 PDF'i (`kekillioglu_bicak2022_ejosat.pdf`) — açıldı (2026-11-28)
 
 ## Cümleler
@@ -30,7 +30,7 @@ Bu ortamdan açılabilen siteler: dergipark.org.tr, en/tr.wikipedia.org, api.ina
 - 3 → kaynak gerekmiyor → — → başlık sorusu
 **4.** Karınca ısırabilir; birçok tür ayrıca sokuyor ya da kimyasal püskürtüyor.
 - 4 → https://en.wikipedia.org/wiki/Ant → en_vikipedi_ant.txt → «Ants attack and defend themselves by biting and, in many species, by stinging often injecting or spraying chemicals» → açıldı
-**5.** Ama evlerde sorun çıkaran firavun karıncasının iğnesi çalışmıyor.
+**5.** Vikipedi'ye göre evlerde sorun çıkaran firavun karıncasının iğnesi işlevsiz.
 - 5 → https://en.wikipedia.org/wiki/Pharaoh_ant → en_vikipedi_pharaoh_ant.txt → «Pharaoh ant workers have a non-functional stinger used to generate pheromones» → açıldı
 - 5 → https://en.wikipedia.org/wiki/Pharaoh_ant → en_vikipedi_pharaoh_ant.txt → «Pharaoh ants have become a serious pest in almost every type of building» → açıldı
 **6.** Peki tek bir karınca bütün sırayı nasıl çağırdı?
@@ -52,7 +52,7 @@ Bu ortamdan açılabilen siteler: dergipark.org.tr, en/tr.wikipedia.org, api.ina
 - 13 → kaynak gerekmiyor → — → soru
 **14.** Firavun karıncası, bir yolun işe yaramadığını da koku bırakarak haber veriyor.
 - 14 → https://en.wikipedia.org/wiki/Pharaoh_ant → en_vikipedi_pharaoh_ant.txt → «it will release this repellent pheromone, which will warn others and cause them to look elsewhere» → açıldı
-**15.** Böyle bir uyarı kokusu kullandığı ilk bulunan karınca bu.
+**15.** Vikipedi'ye göre böyle bir uyarı kokusu kullandığı ilk bulunan karınca bu.
 - 15 → https://en.wikipedia.org/wiki/Pharaoh_ant → en_vikipedi_pharaoh_ant.txt → «Pharaoh ants were the first species found to use a negative trail pheromone» → açıldı
 **16.** Vikipedi'ye göre firavun karıncaları geceleri duruyor ve sabah sekiz civarında işe başlıyor.
 - 16 → https://en.wikipedia.org/wiki/Pharaoh_ant → en_vikipedi_pharaoh_ant.txt → «Pharaoh ants cease activity at night and begin each day of work at around 8 am» → açıldı
@@ -91,7 +91,7 @@ Bu ortamdan açılabilen siteler: dergipark.org.tr, en/tr.wikipedia.org, api.ina
 **29.** Bir derleme, ateş karıncası denen Solenopsis geminata'nın Türkiye kaydını tartışmalı buluyor.
 - 29 → https://dergipark.org.tr/en/download/article-file/2854599 → kekillioglu_bicak2022_ejosat.txt → «Ateş karıncası» → açıldı
 - 29 → https://dergipark.org.tr/en/download/article-file/2854599 → kekillioglu_bicak2022_ejosat.txt → «Türkiye’deki kaydı tartışmalıdır» → açıldı
-**30.** Sonraki bir çalışma bu türü Türkiye'nin karınca listesinden çıkarmış.
+**30.** Aynı derleme, sonraki bir çalışmanın bu türü Türkiye'nin karınca listesinden çıkardığını aktarıyor.
 - 30 → https://dergipark.org.tr/en/download/article-file/2854599 → kekillioglu_bicak2022_ejosat.txt → «Kiran & Karaman (2020) yaptıkları çalışmayla türü de Türkiye karınca faunasından çıkardı» → açıldı
 **31.** Kırmızı görünen her karınca ateş karıncası değil; kırmızı karınca adı başka cinslere de veriliyor.
 - 31 → https://en.wikipedia.org/wiki/Fire_ant → en_vikipedi_fire_ant.txt → «Both Myrmica rubra and Pogonomyrmex barbatus are common examples of non-Solenopsis ants being termed red ants» → açıldı
@@ -100,12 +100,13 @@ Bu ortamdan açılabilen siteler: dergipark.org.tr, en/tr.wikipedia.org, api.ina
 - 32 → kaynak gerekmiyor → — → soru
 **33.** Bize göre sokulan ya da ısırılan yeri sabunlu suyla yıkamak iyi olur.
 - 33 → kaynak gerekmiyor → — → 'Bize göre' ihtiyatı (13-ciyan'da aynı kalıp); kaynakta yok, yalnızca genel yara temizliği; tedavi önerisi değil
-**34.** Kabarcığı kurcalama; kaşınınca enfekte olabiliyor, bırakınca birkaç günde kendiliğinden düzeliyor.
-- 34 → https://en.wikipedia.org/wiki/Fire_ant → en_vikipedi_fire_ant.txt → «which can become infected if scratched, but will spontaneously flatten within a few days if left alone» → açıldı
+**34.** Kabarcığı kurcalama; kaşınınca enfekte olabiliyor.
+- 34 → https://en.wikipedia.org/wiki/Fire_ant → en_vikipedi_fire_ant.txt → «which can become infected if scratched» → açıldı
 **35.** Bazı kişiler ateş karıncası zehrine alerji geliştirebiliyor.
 - 35 → https://en.wikipedia.org/wiki/Fire_ant → en_vikipedi_fire_ant.txt → «Some people may become allergic to the venom» → açıldı
-**36.** Sokulduktan sonra göğüs ağrısı, nefes darlığı, ağır şişlik ya da peltek konuşma olursa hemen acil servise git.
+**36.** Sokulduktan sonra göğüs ağrısı, nefes darlığı, baş dönmesi, mide bulantısı, ağır şişlik ya da peltek konuşma olursa hemen acil servise git.
 - 36 → https://en.wikipedia.org/wiki/Fire_ant → en_vikipedi_fire_ant.txt → «Severe allergic reactions to fire ant stings, including severe chest pain, nausea, severe sweating, loss of breath, serious swelling, and slurred speech can be fatal if not treated» → açıldı
+- 36 → https://ipm.ucanr.edu/PMG/PESTNOTES/pn7487.html → uc_ipm_pn7487_rifa.txt → «If a person experiences chest pains, nausea, dizziness, or shock, he or she should seek emergency medical assistance immediately» → açıldı
 **37.** Türkiye'de yayımlanan bir olgu sunumu, karınca ısırığından sonra şişen bir çocuğu anlatıp bunu nadir bir durum olarak belirtiyor.
 - 37 → https://dergipark.org.tr/tr/pub/jemcr/article/1614170 → sahin_kaban2025_jemcr.txt → «Bu vakada penis ve skrotumu karıncalar tarafından ısırıldıktan sonra anjioödem oluşan bir çocuğu sunduk» → açıldı
 - 37 → https://dergipark.org.tr/tr/pub/jemcr/article/1614170 → sahin_kaban2025_jemcr.txt → «karınca ısırığı sonrası anjiödem oluşması nadir rastlanacak bir durumdur» → açıldı
@@ -129,8 +130,9 @@ Bu ortamdan açılabilen siteler: dergipark.org.tr, en/tr.wikipedia.org, api.ina
 - 45 → https://en.wikipedia.org/wiki/Pharaoh_ant → en_vikipedi_pharaoh_ant.txt → «This also allows the colony to fragment into bud colonies quickly» → açıldı
 **46.** Evde kanatlı karınca gördüysen o ne?
 - 46 → kaynak gerekmiyor → — → soru
-**47.** Yalnızca üreyen karıncaların, yani kraliçelerle erkeklerin kanadı var.
+**47.** Kanatlı olanlar üreyen karıncalar; kraliçelerle erkeklerin çoğunda kanat bulunuyor.
 - 47 → https://en.wikipedia.org/wiki/Ant → en_vikipedi_ant.txt → «Only reproductive ants ( queens and males ) have wings» → açıldı
+- 47 → https://en.wikipedia.org/wiki/Ant → en_vikipedi_ant.txt → «In a few species, wingless queens ( ergatoids ) and males occur» → açıldı
 **48.** Kraliçe çiftleştikten sonra kanatlarını döküyor ve yeni bir yuva için uygun yer arıyor.
 - 48 → https://en.wikipedia.org/wiki/Ant → en_vikipedi_ant.txt → «Queens shed their wings after the nuptial flight» → açıldı
 - 48 → https://en.wikipedia.org/wiki/Ant → en_vikipedi_ant.txt → «Mated females then seek a suitable place to begin a colony» → açıldı
@@ -158,46 +160,45 @@ Bu ortamdan açılabilen siteler: dergipark.org.tr, en/tr.wikipedia.org, api.ina
 - 57 → https://dergipark.org.tr/en/download/article-file/2854599 → kekillioglu_bicak2022_ejosat.txt → «İzmir, Muğla, Yalova, Burdur, Antalya, Konya, Sinop, Giresun, Malatya, Iğdır, Van illerinden» → açıldı
 **58.** Mutfağa gelen karınca hep aynı karınca mı?
 - 58 → kaynak gerekmiyor → — → soru
-**59.** İngilizcede şeker karıncası adı, farklı yerlerde farklı karıncalara veriliyor.
-- 59 → https://en.wikipedia.org/wiki/Odorous_house_ant → en_vikipedi_tapinoma_sessile.txt → «goes by the common names odorous house ant , sugar ant , stink ant , and coconut ant» → açıldı
-- 59 → https://en.wikipedia.org/wiki/Tetramorium_immigrans → en_vikipedi_tetramorium_immigrans.txt → «and the sugar ant in parts of North America» → açıldı
-- 59 → https://en.wikipedia.org/wiki/Ant → en_vikipedi_ant.txt → «banded sugar ant» → açıldı
-**60.** Türkçe derleme, firavun karıncasının İzmir'den ve Edirne'den kayıtlı olduğunu yazıyor.
-- 60 → https://dergipark.org.tr/en/download/article-file/2854599 → kekillioglu_bicak2022_ejosat.txt → «Türkiye`den İzmir`den (Forel 1911), Edirne`den (Aktaç & Kiran 2006, Kiran & Karaman 2012) kayıt bildirmiştir» → açıldı
-**61.** Küçük, sarımsı, neredeyse saydam bu karınca banyoda ya da yiyeceğin yakınında dolaşırken görülüyor.
-- 61 → https://en.wikipedia.org/wiki/Pharaoh_ant → en_vikipedi_pharaoh_ant.txt → «small (2 mm) yellow or light brown, almost transparent ant» → açıldı
-- 61 → https://en.wikipedia.org/wiki/Pharaoh_ant → en_vikipedi_pharaoh_ant.txt → «In homes, they are often found foraging in bathrooms or near food» → açıldı
-**62.** Tropik bir tür; ama ısıtmalı binalarda ılıman bölgelerde bile yaşayabiliyor.
-- 62 → https://en.wikipedia.org/wiki/Pharaoh_ant → en_vikipedi_pharaoh_ant.txt → «Pharaoh ants are a tropical species, but they also thrive in buildings almost anywhere, even in temperate regions provided central heating is present» → açıldı
-**63.** Karıncalar eve girerse ne yapmalısın?
-- 63 → kaynak gerekmiyor → — → soru
-**64.** Bazı karıncalar saklı yiyeceği basıyor, bazıları su arıyor, bazıları da evin yapısına zarar verebiliyor.
-- 64 → https://en.wikipedia.org/wiki/Ant → en_vikipedi_ant.txt → «Some ants will raid stored food, some will seek water sources, others may damage indoor structures» → açıldı
-**65.** Önce yiyeceği ve suyu kes: evcil hayvan mamasını da kapalı kapta sakla.
-- 65 → https://en.wikipedia.org/wiki/Integrated_pest_management → en_vikipedi_integrated_pest_management.txt → «Sanitation is essential to remove sources of food and water» → açıldı
-- 65 → https://en.wikipedia.org/wiki/Integrated_pest_management → en_vikipedi_integrated_pest_management.txt → «store food (including pet food) in sealed containers» → açıldı
-**66.** Kırıntıyı ve dökülenleri süpürüp sil, sızıntıları onar.
-- 66 → https://en.wikipedia.org/wiki/Integrated_pest_management → en_vikipedi_integrated_pest_management.txt → «fix leaks» → açıldı
-- 66 → https://en.wikipedia.org/wiki/Integrated_pest_management → en_vikipedi_integrated_pest_management.txt → «clean up crumbs and spills by sweeping and washing floors and counters» → açıldı
-**67.** Çatlakları kapat; bitkileri evin temelinden uzak tut.
-- 67 → https://en.wikipedia.org/wiki/Integrated_pest_management → en_vikipedi_integrated_pest_management.txt → «seal cracks both indoors and outdoors» → açıldı
-- 67 → https://en.wikipedia.org/wiki/Integrated_pest_management → en_vikipedi_integrated_pest_management.txt → «Keep plants and objects clear of the foundation of your house» → açıldı
-**68.** Firavun karıncası olduğunu düşünüyorsan sprey sıkma; sprey bu türü dağıtıp koloniyi bölebiliyor.
-- 68 → https://en.wikipedia.org/wiki/Pharaoh_ant → en_vikipedi_pharaoh_ant.txt → «Attempts to exterminate Pharaoh ants using insecticidal sprays and dusts are usually ineffective because they will cause the pharaoh ants to scatter and colonies to split» → açıldı
-**69.** Bize göre bütün önlemlere rağmen karıncalar duvarın içinden gelmeye devam ediyorsa bir uzmandan yardım almak gerekir.
-- 69 → kaynak gerekmiyor → — → 'Bize göre' yönlendirme; dayanak: firavun karıncası yuvaları 'wall voids' içinde ve ortadan kaldırması zor (Vikipedi Pharaoh ant); kaynakta uzman önerisi yok, bu yüzden 'Bize göre'
-**70.** Özetle karınca ısırabilir; birçok tür sokar ya da kimyasal püskürtür, ama firavun karıncasının iğnesi çalışmaz.
-- 70 → kaynak gerekmiyor → — → özet (cümle 4 ve 5'in tekrarı)
-**71.** Sıra, yiyeceği bulan karıncanın koku izinden doğar; ölü taşımak da bir temizlik davranışıdır.
-- 71 → kaynak gerekmiyor → — → özet (cümle 8–9 ve 21)
-**72.** Senin yörende karıncaya ne derler, mutfağında ya da bahçende en çok hangisini gördün?
-- 72 → kaynak gerekmiyor → — → yorum sorusu
-**73.** Avludaki Komşular'da, evinin çevresindeki yanlış tanınan komşuları anlatmaya devam edeceğiz.
-- 73 → kaynak gerekmiyor → — → kanal kapanış kalıbı
-**74.** Sıradaki komşu: kış gelince çevrendeki komşular nereye gidiyor?
-- 74 → kaynak gerekmiyor → — → kış derlemesi (26 Aralık) merak cümlesi; bilgi iddiası yok
-**75.** Komşunu tanı.
-- 75 → kaynak gerekmiyor → — → kanal sabit kapanışı
+**59.** Türkçe derleme, firavun karıncasının İzmir'den ve Edirne'den kayıtlı olduğunu yazıyor.
+- 59 → https://dergipark.org.tr/en/download/article-file/2854599 → kekillioglu_bicak2022_ejosat.txt → «Türkiye`den İzmir`den (Forel 1911), Edirne`den (Aktaç & Kiran 2006, Kiran & Karaman 2012) kayıt bildirmiştir» → açıldı
+**60.** Küçük, sarımsı, neredeyse saydam bu karınca banyoda ya da yiyeceğin yakınında dolaşırken görülüyor.
+- 60 → https://en.wikipedia.org/wiki/Pharaoh_ant → en_vikipedi_pharaoh_ant.txt → «small (2 mm) yellow or light brown, almost transparent ant» → açıldı
+- 60 → https://en.wikipedia.org/wiki/Pharaoh_ant → en_vikipedi_pharaoh_ant.txt → «In homes, they are often found foraging in bathrooms or near food» → açıldı
+**61.** Tropik bir tür; ama ısıtmalı binalarda ılıman bölgelerde bile yaşayabiliyor.
+- 61 → https://en.wikipedia.org/wiki/Pharaoh_ant → en_vikipedi_pharaoh_ant.txt → «Pharaoh ants are a tropical species, but they also thrive in buildings almost anywhere, even in temperate regions provided central heating is present» → açıldı
+**62.** Karıncalar eve girerse ne yapmalısın?
+- 62 → kaynak gerekmiyor → — → soru
+**63.** Bazı karıncalar saklı yiyeceği basıyor, bazıları su arıyor, bazıları da evin yapısına zarar verebiliyor.
+- 63 → https://en.wikipedia.org/wiki/Ant → en_vikipedi_ant.txt → «Some ants will raid stored food, some will seek water sources, others may damage indoor structures» → açıldı
+**64.** Önce yiyeceği ve suyu kes: evcil hayvan mamasını da kapalı kapta sakla.
+- 64 → https://en.wikipedia.org/wiki/Integrated_pest_management → en_vikipedi_integrated_pest_management.txt → «Sanitation is essential to remove sources of food and water» → açıldı
+- 64 → https://en.wikipedia.org/wiki/Integrated_pest_management → en_vikipedi_integrated_pest_management.txt → «store food (including pet food) in sealed containers» → açıldı
+- 64 → https://ipm.ucanr.edu/PMG/PESTNOTES/pn7411.html → uc_ipm_pn7411_ants.txt → «Store food in clean, sealed containers» → açıldı
+**65.** Kırıntıyı ve dökülenleri süpürüp sil, sızıntıları onar.
+- 65 → https://en.wikipedia.org/wiki/Integrated_pest_management → en_vikipedi_integrated_pest_management.txt → «fix leaks» → açıldı
+- 65 → https://en.wikipedia.org/wiki/Integrated_pest_management → en_vikipedi_integrated_pest_management.txt → «clean up crumbs and spills by sweeping and washing floors and counters» → açıldı
+- 65 → https://ipm.ucanr.edu/PMG/PESTNOTES/pn7411.html → uc_ipm_pn7411_ants.txt → «Clean up crumbs, grease, and spills» → açıldı
+**66.** Çatlakları kapat; bitkileri evin temelinden uzak tut.
+- 66 → https://en.wikipedia.org/wiki/Integrated_pest_management → en_vikipedi_integrated_pest_management.txt → «seal cracks both indoors and outdoors» → açıldı
+- 66 → https://en.wikipedia.org/wiki/Integrated_pest_management → en_vikipedi_integrated_pest_management.txt → «Keep plants and objects clear of the foundation of your house» → açıldı
+- 66 → https://ipm.ucanr.edu/PMG/PESTNOTES/pn7411.html → uc_ipm_pn7411_ants.txt → «Caulk cracks and openings that provide entry into buildings» → açıldı
+**67.** Firavun karıncası olduğunu düşünüyorsan sprey sıkma; sprey bu türü dağıtıp koloniyi bölebiliyor.
+- 67 → https://en.wikipedia.org/wiki/Pharaoh_ant → en_vikipedi_pharaoh_ant.txt → «Attempts to exterminate Pharaoh ants using insecticidal sprays and dusts are usually ineffective because they will cause the pharaoh ants to scatter and colonies to split» → açıldı
+**68.** Bize göre bütün önlemlere rağmen karıncalar duvarın içinden gelmeye devam ediyorsa bir uzmandan yardım almak gerekir.
+- 68 → kaynak gerekmiyor → — → 'Bize göre' yönlendirme; dayanak: firavun karıncası yuvaları 'wall voids' içinde ve ortadan kaldırması zor (Vikipedi Pharaoh ant); kaynakta uzman önerisi yok, bu yüzden 'Bize göre'
+**69.** Özetle karınca ısırabilir; birçok tür sokar ya da kimyasal püskürtür, ama Vikipedi'ye göre firavun karıncasının iğnesi işlevsiz.
+- 69 → kaynak gerekmiyor → — → özet (cümle 4 ve 5'in tekrarı)
+**70.** Sıra, yiyeceği bulan karıncanın koku izinden doğar; ölü taşımak da bir temizlik davranışıdır.
+- 70 → kaynak gerekmiyor → — → özet (cümle 8–9 ve 21)
+**71.** Senin yörende karıncaya ne derler, mutfağında ya da bahçende en çok hangisini gördün?
+- 71 → kaynak gerekmiyor → — → yorum sorusu
+**72.** Avludaki Komşular'da, evinin çevresindeki yanlış tanınan komşuları anlatmaya devam edeceğiz.
+- 72 → kaynak gerekmiyor → — → kanal kapanış kalıbı
+**73.** Sıradaki komşu: kış gelince çevrendeki komşular nereye gidiyor?
+- 73 → kaynak gerekmiyor → — → kış derlemesi (26 Aralık) merak cümlesi; bilgi iddiası yok
+**74.** Komşunu tanı.
+- 74 → kaynak gerekmiyor → — → kanal sabit kapanışı
 
 ## Shorts cümleleri
 

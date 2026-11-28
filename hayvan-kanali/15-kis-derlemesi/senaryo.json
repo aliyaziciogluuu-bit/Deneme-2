@@ -61,7 +61,7 @@
   "kucuk": "Önce yığının altına bak",
   "konum": "sol",
   "genislik": 420,
-  "gorsel_notu": "3D (YENİ görsel, gorsel_notu.md no 3): kış bahçesinde kuru yaprak yığınının yan kesiti; içinde yuvarlak kıvrılmış, gözleri kapalı uyuyan tek kirpi (yüz yakın, doygun renk); yazı sol, kirpi sağda; yazı kirpinin yüzüne ve burnuna binmesin; kesitte pembe et ya da yumurta yok; görselde hiç yazı yok. Kapak yazısı videonun çekincesini taşır (RSPCA: yığını taşımadan önce kontrol et; uyuyanı uyandırmamak 'bize göre')."
+  "gorsel_notu": "3D: MEVCUT 03-kirpi/gorseller/kis_uykusu (kar altı oyukta, saman yatakta uyuyan kirpi; gözler kapalı, yüz yakın; ilk bakışta anatomi temiz görünüyor, görsel denetçi yeniden bakacak) kapağa kopyalanıp yakın kırpılır; yazı sol, kirpi sağda; yazı kirpinin yüzüne ve burnuna binmesin; görselde yazı yok. Beğenilmezse gorsel_notu.md no 3 (yeni yaprak yığını kesiti). Kapak yazısı videonun çekincesini taşır (yığını taşımadan önce kontrol; uyuyanı uyandırmamak 'bize göre')"
  },
  "ambiyans": {
   "dosya": "../sesler/bahce_kuslar.ogg",

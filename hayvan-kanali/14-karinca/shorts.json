@@ -104,7 +104,7 @@
   {
    "ad": "s3-karinca-sokar-mi",
    "baslik": "Karınca Sokar mı? 🐜 #shorts",
-   "aciklama": "Karınca ısırabilir; birçok tür ayrıca sokuyor ya da kimyasal püskürtüyor. Ama evlerde sorun çıkaran firavun karıncasının iğnesi çalışmıyor. Bazı kişiler ateş karıncası zehrine alerji geliştirebiliyor. Sokulduktan sonra göğüs ağrısı, nefes darlığı, ağır şişlik ya da peltek konuşma olursa hemen acil servise git. Neyin ısırdığına ve nasıl tedavi edileceğine karar vermek sana değil, hekime düşer. Bu video tıbbi tavsiye yerine geçmez. Tam video kanalımızda: \"Karınca Isırır mı?\"\n\nKaynaklar:\n- Vikipedi (İngilizce) – Ant: en.wikipedia.org/wiki/Ant\n- Vikipedi (İngilizce) – Pharaoh ant: en.wikipedia.org/wiki/Pharaoh_ant\n- Vikipedi (İngilizce) – Fire ant: en.wikipedia.org/wiki/Fire_ant\n\n#shorts #karınca #doğa",
+   "aciklama": "Karınca ısırabilir; birçok tür ayrıca sokuyor ya da kimyasal püskürtüyor. Vikipedi'ye göre evlerde sorun çıkaran firavun karıncasının iğnesi işlevsiz. Bazı kişiler ateş karıncası zehrine alerji geliştirebiliyor. Sokulduktan sonra göğüs ağrısı, nefes darlığı, baş dönmesi, mide bulantısı, ağır şişlik ya da peltek konuşma olursa hemen acil servise git. Neyin ısırdığına ve nasıl tedavi edileceğine karar vermek sana değil, hekime düşer. Bu video tıbbi tavsiye yerine geçmez. Tam video kanalımızda: \"Karınca Isırır mı?\"\n\nKaynaklar:\n- Vikipedi (İngilizce) – Ant: en.wikipedia.org/wiki/Ant\n- Vikipedi (İngilizce) – Pharaoh ant: en.wikipedia.org/wiki/Pharaoh_ant\n- Vikipedi (İngilizce) – Fire ant: en.wikipedia.org/wiki/Fire_ant\n- UC IPM – Pest Notes: Red Imported Fire Ant: ipm.ucanr.edu/PMG/PESTNOTES/pn7487.html\n\n#shorts #karınca #doğa",
    "etiketler": [
     "karınca sokar mı",
     "karınca ısırır mı",
@@ -115,8 +115,8 @@
     "doğa"
    ],
    "ust_yazi": [
-    "KARINCA:",
-    "BİRÇOĞU SOKAR"
+    "BİRÇOĞU SOKAR",
+    "TIBBİ TAVSİYE DEĞİLDİR"
    ],
    "cumleler": [
     {
@@ -125,7 +125,7 @@
      "x": 0.5
     },
     {
-     "yazi": "Ama evlerde sorun çıkaran firavun karıncasının iğnesi çalışmıyor.",
+     "yazi": "Vikipedi'ye göre evlerde sorun çıkaran firavun karıncasının iğnesi işlevsiz.",
      "gorsel": "firavun_karincasi_yakin",
      "x": 0.5
     },
@@ -135,7 +135,7 @@
      "x": 0.5
     },
     {
-     "yazi": "Sokulduktan sonra göğüs ağrısı, nefes darlığı, ağır şişlik ya da peltek konuşma olursa hemen acil servise git.",
+     "yazi": "Sokulduktan sonra göğüs ağrısı, nefes darlığı, baş dönmesi, mide bulantısı, ağır şişlik ya da peltek konuşma olursa hemen acil servise git.",
      "gorsel": "acil_servis",
      "x": 0.5
     },
@@ -145,7 +145,7 @@
      "x": 0.5
     }
    ],
-   "kapsam": "Genel karınca savunması (Vikipedi Ant: 'birçok tür'), yalnızca firavun karıncasının iğnesi ve ateş karıncası alerjisi/acil belirtileri (Vikipedi Fire ant). 'Evdeki bütün karıncalar sokmaz/zararsız' genellemesi yok: üçüncü ve dördüncü cümle risk ve acil durumu taşıyor. Cümleler uzun videodaki 4, 5, 35, 36 numaralı cümleler kelimesi kelimesine; hekim kararı cümlesi (39), Shorts'ta yer olmadığı için atıldı; ilk yardım ('Bize göre' sabunlu su, 33), kabarcık uyarısı (34), çocuk olgusu (37, 38) ve hekim cümlesi uzun videoda var. Türkiye'de ateş karıncası kaydı tartışmalı olduğu için bu Shorts'ta 'Türkiye'de var' denmiyor; ateş karıncası yalnızca alerji cümlesinde anılıyor (uzun videoda 'Türkiye'de var mı?' bölümü açıklıyor, bu yüzden ilgili video bağlantısı zorunlu). Not: ust_yazi uzun olursa yapımcı kısaltır."
+   "kapsam": "Genel karınca savunması (Vikipedi Ant: 'birçok tür'), yalnızca firavun karıncasının iğnesi ve ateş karıncası alerjisi/acil belirtileri (Vikipedi Fire ant). 'Evdeki bütün karıncalar sokmaz/zararsız' genellemesi yok: üçüncü ve dördüncü cümle risk ve acil durumu taşıyor. Cümleler uzun videodaki 4, 5, 35, 36 numaralı cümleler kelimesi kelimesine; hekim kararı cümlesi (39), Shorts'ta yer olmadığı için cümle olarak atıldı, yerine ekran üst yazısı 'TIBBİ TAVSİYE DEĞİLDİR' ve açıklamadaki hekim cümlesi kondu; ilk yardım ('Bize göre' sabunlu su, 33), kabarcık uyarısı (34), çocuk olgusu (37, 38) ve hekim cümlesi uzun videoda var. Türkiye'de ateş karıncası kaydı tartışmalı olduğu için bu Shorts'ta 'Türkiye'de var' denmiyor; ateş karıncası yalnızca alerji cümlesinde anılıyor (uzun videoda 'Türkiye'de var mı?' bölümü açıklıyor, bu yüzden ilgili video bağlantısı zorunlu). Not: ust_yazi uzun olursa yapımcı kısaltır."
   }
  ]
 }

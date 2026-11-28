@@ -129,17 +129,21 @@ def main():
     ses = np.frombuffer(ham, dtype=np.float32)
     dinleyici = WhisperModel("medium", device="cpu", compute_type="int8", cpu_threads=4)
     toplam_hata, toplam_kelime, sorunlu, satirlar, ikinci2 = 0, 0, [], [], []
+    okunus = [c.get("ses", c["yazi"]) for s in senaryo["sahneler"] for c in s["cumleler"]]
+    assert len(okunus) == len(zaman), (len(okunus), len(zaman))
     for i, c in enumerate(zaman):
         parca = ses[max(int((c["bas"] - 0.15) * 16000), 0): int((c["bit"] + 0.15) * 16000)]
         duy = " ".join(p.text.strip() for p in dinleyici.transcribe(parca, language="tr", beam_size=5)[0])
-        h = fark(duy, c["yazi"])
+        # seslendir_bulut ile aynı kural (28 Kas): yazı ya da okunuş (ses alanı) ile karşılaştır, küçük farkı al.
+        # Latince adlarda duyulan okunuşla birebir olur (Scolopendra cingulata → Skolopendra kingulata); okuma hatası değildir.
+        h = min(fark(duy, c["yazi"]), fark(duy, okunus[i]))
         n = len(sade(c["yazi"]))
         toplam_hata += h
         toplam_kelime += n
         satirlar.append(f"{i:03d} fark={h} | {c['yazi']} || {duy}")
         if h > (0 if n <= 6 else 1):
             duy2 = ikinci_dinle(parca)
-            if fark(duy2, c["yazi"]) == 0:
+            if min(fark(duy2, c["yazi"]), fark(duy2, okunus[i])) == 0:
                 satirlar[-1] += f" || large-v3: {duy2}"
                 ikinci2.append(i)
                 continue
