@@ -36,10 +36,11 @@
  },
  "005": {
   "yazi": "Nefes darlığı gibi ağır bir belirti olursa hemen acil servise git.",
-  "duyulan": "Nefeslarlığı gibi ağır bir belirti olursa hemen acil servise git.",
-  "hata": 2,
-  "sure": 3.18,
-  "uygun": false
+  "duyulan": "Nefes darlığı gibi ağır bir belirti olursa hemen acil servise git.",
+  "hata": 0,
+  "sure": 4.06,
+  "uygun": true,
+  "tek_basina": true
  },
  "006": {
   "yazi": "Tam videosu kanalımızda.",
