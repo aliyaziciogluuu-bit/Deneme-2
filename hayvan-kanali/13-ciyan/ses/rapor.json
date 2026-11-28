@@ -296,10 +296,11 @@
  },
  "041": {
   "yazi": "Bazı çıyan türleri ısırınca yetişkin biri için genellikle çok acı verici; şiddetli şişlik, titreme, ateş ve halsizlik yapabiliyor.",
-  "duyulan": "Bazı çıyan türleri ısırınca, yetişkin biri için genellikle çok acı verici. Şiddetli şişlik, titreme, ateş ve halsizlik yapabiliyor.",
+  "duyulan": "Bazı çıyan türleri ısırınca, yetişkin biri için genellikle çok acı verici, şiddetli şişlik, titreme, ateş ve halsizlik yapabiliyor.",
   "hata": 0,
-  "sure": 7.8,
-  "uygun": true
+  "sure": 8.78,
+  "uygun": true,
+  "tek_basina": true
  },
  "042": {
   "yazi": "Çıyan insanı ısırdığında acı verse de nadiren ağır sağlık sorunu yapıyor.",
