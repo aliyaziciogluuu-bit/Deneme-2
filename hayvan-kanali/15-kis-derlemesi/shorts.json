@@ -19,17 +19,17 @@
       "cumleler": [
         {
           "yazi": "Kış uykusuna yatan kirpinin vücut ısısı, otuz küsur dereceden iki ile beş dereceye iniyor.",
-          "gorsel": "kirpi_kis_uykusu",
+          "gorsel": "kirpi_yaprak_kesit",
           "x": 0.5,
           "aw": 0.6,
           "ay": 0.55,
-          "klip": "kirpi_uyku_k",
+          "klip": "kirpi_yaprak_kesit_k",
           "kx": 0.5
         },
         {
           "yazi": "Britanya'daki bir hayvan koruma derneğine göre yaprak, kütük ve kompost yığınlarında kirpi yatıyor olabilir.",
-          "gorsel": "kirpi_yaprak_kesit",
-          "x": 0.5
+          "gorsel": "kapak_kirpi_yaprak",
+          "x": 0.72
         },
         {
           "yazi": "Aynı dernek, yakmadan önce yığını elle yeniden yığmayı en güvenli yol olarak öneriyor.",
@@ -43,11 +43,11 @@
         },
         {
           "yazi": "Tam videosu kanalımızda.",
-          "gorsel": "kirpi_kis_uykusu",
-          "x": 0.5
+          "gorsel": "kirpi_kar_gunduz",
+          "x": 0.8
         }
       ],
-      "kapsam": "Yalnızca kış uykusuna yatan kirpi (Vikipedi 'Hedgehog' genel sayfası: 2–5 °C) ve Britanya'daki derneğin (RSPCA) kompost/yaprak/bonfire önerisi; Türkiye iddiası yok, Britanya ifadesi cümlede korundu. Cümleler uzun videodaki 3 (ilk yarı), 69 ve 70 numaralı cümlelerle birebir bilgi; ilk cümle uzun videodaki 3 ile aynı. Güvenlik: yığını taşımadan/yakmadan önce kontrol (uzun video 69–70) ve şube müdürlüğü cümlesi (uzun video, 'Kararsız kalırsan…') kelimesi kelimesine. Yer yoktu, atıldı: yağ depoları (11), uyanıp yuva taşıma (14), Türkiye'de gözlenen kirpi (16), yarasa ve kurbağa güvenlik cümleleri. İlk cümle iddia (soru değil), başlıktaki soruyu doğrudan cevaplıyor. Görseller: 3D; kirpi_kis_uykusu, kirpi_yaprak_kesit, yaprak_yigini yeni (görsel denetçi onayı bekliyor), saglik_kurulusu 13-ciyan kopyası.",
+      "kapsam": "Yalnızca kış uykusuna yatan kirpi (Vikipedi 'Hedgehog' genel sayfası: 2–5 °C) ve Britanya'daki derneğin (RSPCA) kompost/yaprak/bonfire önerisi; Türkiye iddiası yok, Britanya ifadesi cümlede korundu. Cümleler uzun videodaki 3 (ilk yarı), 69 ve 70 numaralı cümlelerle birebir bilgi; ilk cümle uzun videodaki 3 ile aynı. Güvenlik: yığını taşımadan/yakmadan önce kontrol (uzun video 69–70) ve şube müdürlüğü cümlesi (uzun video, 'Kararsız kalırsan…') kelimesi kelimesine. Yer yoktu, atıldı: yağ depoları (11), uyanıp yuva taşıma (14), Türkiye'de gözlenen kirpi (16), yarasa ve kurbağa güvenlik cümleleri. İlk cümle iddia (soru değil), başlıktaki soruyu doğrudan cevaplıyor. Görseller: 3D; kirpi_yaprak_kesit, kapak_kirpi_yaprak, kirpi_kar_gunduz, yaprak_yigini yeni (görsel denetçi onayı bekliyor), saglik_kurulusu 13-ciyan kopyası.",
       "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır."
     },
     {
@@ -125,11 +125,11 @@
         {
           "yazi": "Anadolu'da, kış aylarında etkin görülen dokuz yılan türü, sosyal medya gözlemlerine dayanan bir araştırmaya girmiş.",
           "gorsel": "kis_yilan_gunes",
-          "x": 0.5,
+          "x": 0.6,
           "aw": 0.6,
           "ay": 0.55,
           "klip": "yilan_gunes_k",
-          "kx": 0.5
+          "kx": 0.65
         },
         {
           "yazi": "Listede iki engerek türü de var; biri kasım başında, öbürü aralık başında görülmüş.",
@@ -154,7 +154,7 @@
         {
           "yazi": "Tam videosu kanalımızda.",
           "gorsel": "kis_yilan_gunes",
-          "x": 0.5
+          "x": 0.6
         }
       ],
       "kapsam": "Yalnızca Batum ve ark. 2025 (Anadolu'da kışın etkin görülen sürüngenler; sosyal medya gözlemleri) ve kanalın 'Bize göre' önlemi. 'Kışın bütün yılanlar etkin' ya da 'yılan kışın saldırır' genellemesi yok: sayı (dokuz tür), kaynak niteliği (sistemli sayım değil) ve engerek kayıtlarının tarihleri (kasım başı, aralık başı) uzun videodakiyle kelimesi kelimesine aynı. Uzun videodaki 6 (yalnız 'Üstelik' atıldı), 45, 46 ve 47 numaralı cümlelerden alındı (28 Kas bilgi kontrolü 2. tur). Yer yoktu, atıldı: sıcaklık aralığı (43), ani ısınma (44), gekonun ocak-şubat gözlemi (52). 'X yapıyorsa Y değildir' kalıbı değil (haftada en fazla iki kuralı sayılmaz). Türkiye ifadesi 'Anadolu' ile sınırlı. Gorsel adları geçici: 01-sagir-yilan/gorseller/kis, 11-bahce-yilani/gorseller/bahce_uzaklas; 'kis_yilan_gunes' yeni görsel (gorsel_notu.md no 6; orta mesafe, yuvarlak göz bebeği).",

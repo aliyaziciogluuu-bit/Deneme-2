@@ -1,5 +1,5 @@
 {
- "not": "Her çekim sırayla 'n' cümleyi kaplar (toplam 104). Kural 15: mevcut videoların KABUL'lü görselleri yeni sırayla ve yeni kadrajla; her bölümde en az bir yeni görsel. Klipler (Wan 8 yeni + 2 kopya): kis_bos_bahce(1), kis_bahce_k(2), kirpi_uyku_k(3), kirpi_yaprak_kesit_k(8), kirpi_yuruyus_k(10-11), yarasa_uyku_k(18), semender_kis_uykusu_k(35), kurbaga_k(39), yilan_gunes_k(40), baykus_k(64-65). Etiketler yalnızca cümlede adı geçen ve görselin gerçekten o türü gösterdiği çekimlerde. Kaya kırlangıcı, gece kuşu, karga ve geko için etiket yok. Yeni görseller üretilene kadar b değerleri tahmindir: hayvan merkezde üretilir; önizlemede kontrol edilecek.",
+ "not": "Her çekim sırayla 'n' cümleyi kaplar (toplam 104). Kural 15: mevcut videoların KABUL'lü görselleri yeni sırayla ve yeni kadrajla; her bölümde en az bir yeni görsel. Klipler (Wan 5 yeni + 2 kopya): kis_bos_bahce(1), kis_bahce_k(2), kirpi_yaprak_kesit_k(8), kirpi_yuruyus_k(10-11), yarasa_uyku_k(18), semender_kis_uykusu_k(35), yilan_gunes_k(40). RET görseller (kirpi_kis_uykusu, kurbaga_toprak, sagir_yilan_kutuk, baykus_alaca_kis) hayvansız zeminle karşılandı; ekranda olmayan hayvanın etiketi yok. Şartlı KABUL: kis_bos_bahce (yuva saman sepet gibi, yakın plan yok), geko_kis_duvar (yakın plan yok), hazirlik_masa (sıcak su şişesi yok; şişe cümlesi 83'te kullanılmadı). Etiketler yalnızca cümlede adı geçen ve görselin gerçekten o türü gösterdiği çekimlerde. Kaya kırlangıcı, gece kuşu, karga ve geko için etiket yok. Yeni görseller üretilene kadar b değerleri tahmindir: hayvan merkezde üretilir; önizlemede kontrol edilecek.",
  "cekimler": [
   {
    "n": 1,
@@ -10,9 +10,9 @@
     1
    ],
    "b": [
-    0.5,
-    0.48,
-    0.8
+    0.58,
+    0.45,
+    0.9
    ],
    "klip": "bos_bahce_k"
   },
@@ -33,19 +33,17 @@
   },
   {
    "n": 1,
-   "gorsel": "kirpi_kis_uykusu",
+   "gorsel": "kapak_kirpi_yaprak",
    "a": [
     0.5,
     0.5,
     1
    ],
    "b": [
-    0.5,
-    0.5,
-    0.72
-   ],
-   "klip": "kirpi_uyku_k",
-   "etiket": "Kirpi"
+    0.72,
+    0.55,
+    0.6
+   ]
   },
   {
    "n": 1,
@@ -120,16 +118,16 @@
   },
   {
    "n": 1,
-   "gorsel": "kirpi_kis_uykusu",
+   "gorsel": "kapak_kirpi_yaprak",
    "a": [
     0.5,
     0.5,
     1
    ],
    "b": [
-    0.46,
-    0.5,
-    0.62
+    0.76,
+    0.55,
+    0.5
    ]
   },
   {
@@ -141,9 +139,9 @@
     1
    ],
    "b": [
-    0.5,
-    0.55,
-    0.75
+    0.68,
+    0.62,
+    0.6
    ],
    "klip": "kirpi_yuruyus_k"
   },
@@ -191,15 +189,15 @@
   },
   {
    "n": 1,
-   "gorsel": "kirpi_kis_uykusu",
+   "gorsel": "kapak_kirpi_yaprak",
    "a": [
     0.5,
     0.5,
     1
    ],
    "b": [
-    0.54,
-    0.5,
+    0.7,
+    0.55,
     0.7
    ]
   },
@@ -263,7 +261,7 @@
   },
   {
    "n": 2,
-   "gorsel": "yarasa_uyuyan_tavan",
+   "gorsel": "yarasa_yerde",
    "a": [
     0.5,
     0.5,
@@ -271,8 +269,8 @@
    ],
    "b": [
     0.5,
-    0.45,
-    0.6
+    0.5,
+    0.72
    ]
   },
   {
@@ -312,9 +310,9 @@
     1
    ],
    "b": [
-    0.5,
-    0.3,
-    0.6
+    0.6,
+    0.45,
+    0.85
    ]
   },
   {
@@ -475,19 +473,17 @@
   },
   {
    "n": 1,
-   "gorsel": "kurbaga_toprak",
+   "gorsel": "yaprak_yigini",
    "a": [
     0.5,
     0.5,
     1
    ],
    "b": [
-    0.5,
-    0.5,
-    0.75
-   ],
-   "klip": "kurbaga_k",
-   "etiket": "Kara kurbağası"
+    0.45,
+    0.6,
+    0.6
+   ]
   },
   {
    "n": 1,
@@ -590,16 +586,16 @@
   },
   {
    "n": 2,
-   "gorsel": "sagir_yilan_kutuk",
+   "gorsel": "odun_yigini_kis",
    "a": [
     0.5,
     0.5,
     1
    ],
    "b": [
-    0.5,
-    0.5,
-    0.75
+    0.4,
+    0.6,
+    0.7
    ]
   },
   {
@@ -625,9 +621,9 @@
     1
    ],
    "b": [
-    0.5,
-    0.5,
-    0.75
+    0.62,
+    0.62,
+    0.8
    ]
   },
   {
@@ -774,19 +770,17 @@
   },
   {
    "n": 2,
-   "gorsel": "baykus_alaca_kis",
+   "gorsel": "kis_bahce",
    "a": [
     0.5,
     0.5,
     1
    ],
    "b": [
-    0.5,
-    0.5,
+    0.6,
+    0.45,
     0.7
-   ],
-   "klip": "baykus_k",
-   "etiket": "Alaca baykuş"
+   ]
   },
   {
    "n": 2,
@@ -804,16 +798,16 @@
   },
   {
    "n": 1,
-   "gorsel": "kirpi_kis_uykusu",
+   "gorsel": "kapak_kirpi_yaprak",
    "a": [
     0.5,
     0.5,
     1
    ],
    "b": [
-    0.5,
-    0.5,
-    0.8
+    0.73,
+    0.55,
+    0.62
    ]
   },
   {
@@ -937,9 +931,9 @@
     1
    ],
    "b": [
-    0.55,
-    0.55,
-    0.62
+    0.7,
+    0.62,
+    0.6
    ]
   },
   {
@@ -958,20 +952,6 @@
   },
   {
    "n": 1,
-   "gorsel": "hazirlik_masa",
-   "a": [
-    0.5,
-    0.5,
-    1
-   ],
-   "b": [
-    0.5,
-    0.5,
-    0.78
-   ]
-  },
-  {
-   "n": 1,
    "gorsel": "kirpi_kutu",
    "a": [
     0.5,
@@ -982,6 +962,20 @@
     0.5,
     0.5,
     0.7
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "hazirlik_masa",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.6,
+    0.5,
+    0.8
    ]
   },
   {
@@ -1014,30 +1008,30 @@
   },
   {
    "n": 1,
-   "gorsel": "kirpi_kis_uykusu",
+   "gorsel": "kapak_kirpi_yaprak",
    "a": [
     0.5,
     0.5,
     1
    ],
    "b": [
-    0.5,
-    0.5,
-    0.68
+    0.7,
+    0.55,
+    0.65
    ]
   },
   {
    "n": 1,
-   "gorsel": "kurbaga_toprak",
+   "gorsel": "tas_odun_dis",
    "a": [
     0.5,
     0.5,
     1
    ],
    "b": [
-    0.5,
-    0.5,
-    0.9
+    0.47,
+    0.46,
+    0.78
    ]
   },
   {
@@ -1113,16 +1107,16 @@
   },
   {
    "n": 1,
-   "gorsel": "kurbaga_toprak",
+   "gorsel": "kuruyan_dere",
    "a": [
     0.5,
     0.5,
     1
    ],
    "b": [
-    0.55,
     0.5,
-    0.6
+    0.55,
+    0.8
    ]
   },
   {
@@ -1176,14 +1170,14 @@
     1
    ],
    "b": [
-    0.5,
-    0.55,
-    0.8
+    0.65,
+    0.6,
+    0.7
    ]
   },
   {
    "n": 1,
-   "gorsel": "baykus_alaca_kis",
+   "gorsel": "kamislik_gece",
    "a": [
     0.5,
     0.5,
@@ -1192,7 +1186,7 @@
    "b": [
     0.5,
     0.5,
-    0.62
+    0.7
    ]
   },
   {
