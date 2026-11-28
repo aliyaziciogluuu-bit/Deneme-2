@@ -199,8 +199,7 @@
     0.53,
     0.46,
     0.78
-   ],
-   "klip": "ciyan_tas_alti_k"
+   ]
   },
   {
    "n": 1,
@@ -511,7 +510,11 @@
     0.46,
     0.78
    ],
-   "klip": "ciyan_kutuk_k"
+   "klip": "ciyan_kutuk_k",
+   "kt": [
+    0,
+    3.6
+   ]
   },
   {
    "n": 1,
@@ -624,7 +627,11 @@
     0.46,
     0.78
    ],
-   "klip": "kirkayak_spiral_k"
+   "klip": "kirkayak_spiral_k",
+   "kt": [
+    0,
+    2.7
+   ]
   },
   {
    "n": 1,
