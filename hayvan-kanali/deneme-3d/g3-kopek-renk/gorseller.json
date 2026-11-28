@@ -1,0 +1,54 @@
+{
+  "stil": "Photorealistic cinematic 3D render, hyper-detailed macro look, physically based materials, shallow depth of field with natural bokeh, dramatic but natural lighting with soft shadows, Anatolian village house and courtyard setting, calm natural color grading, correct real-animal anatomy, vertical composition with the main subject large. No cartoon look, no big cute eyes, no human facial expression, no text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no people.",
+  "gorseller": [
+    {
+      "ad": "g_kopek_yuz",
+      "oran": "9:16",
+      "istem": "Extreme close-up of the face of a realistic mixed-breed medium dog (short tan-brown coat with a white chest, softly folded ears, dark brown round eyes with a soft light reflection, black wet nose, natural dog muzzle, four legs) looking at a red rubber ball lying on green grass in front of it, sunlight in the eyes, realistic fur and whiskers, blurred colourful Anatolian garden behind. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+      "not": "Köpek genel melez, kısa kahverengi tüy, beyaz göğüs, koyu kahve göz, siyah burun, 4 bacak. İlk kare: göz yakın plan, kırmızı top önünde.",
+      "aday": 2
+    },
+    {
+      "ad": "g_goz_makro",
+      "oran": "9:16",
+      "istem": "Extreme macro of the brown eye of a realistic mixed-breed medium dog (short tan-brown coat with a white chest, softly folded ears, dark brown round eyes with a soft light reflection, black wet nose, natural dog muzzle, four legs), soft window-like light reflection in the dark iris, fine eyelashes and short fur around the eye, calm natural look. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+      "not": "Göz makro: koyu kahve iris, doğal bakış.",
+      "aday": 2
+    },
+    {
+      "ad": "g_top_normal",
+      "oran": "9:16",
+      "istem": "Green lawn in an Anatolian garden in sunlight: a single bright red rubber ball resting on vivid green grass, natural full colour, shallow depth of field. Only a red ball on a green lawn, empty garden.",
+      "not": "Hayvansız; normal (insan görüşü) renk.",
+      "aday": 1
+    },
+    {
+      "ad": "g_top_ton",
+      "oran": "9:16",
+      "istem": "The same composition as a dog would see it: a single rubber ball resting on a lawn, the ball in a dull brownish-yellow and the grass in muted olive yellow-gray, whole scene limited to soft yellow, blue and gray tones only, no red and no green, same shallow depth of field. Only a ball on a lawn, empty garden.",
+      "not": "Hayvansız; sarı-mavi-gri ton (köpek görüşü). top_normal ile ardışık kullanılır.",
+      "aday": 1
+    },
+    {
+      "ad": "g_bahce_normal",
+      "oran": "9:16",
+      "istem": "Anatolian garden in sunlight: a stone wall, flowering shrubs in pink and red, green lawn, blue sky, natural full colour, calm wide shot. Only a sunny garden, empty lawn.",
+      "not": "Hayvansız; normal renk.",
+      "aday": 1
+    },
+    {
+      "ad": "g_bahce_ton",
+      "oran": "9:16",
+      "istem": "The same garden as a dog would see it: stone wall, shrubs, lawn and sky limited to soft yellow, blue and gray tones only, pink and red flowers dull gray-yellow, grass olive yellow-gray, no red and no green, calm wide shot. Only a garden in muted tones, empty lawn.",
+      "not": "Hayvansız; sarı-mavi-gri ton.",
+      "aday": 1
+    },
+    {
+      "ad": "g_kopek_kos",
+      "oran": "9:16",
+      "istem": "Side view in a green sunlit garden: a realistic mixed-breed medium dog (short tan-brown coat with a white chest, softly folded ears, dark brown round eyes with a soft light reflection, black wet nose, natural dog muzzle, four legs) bounding forward on all four legs toward a red rubber ball ahead, ears flapping, mouth slightly open, realistic motion pose. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+      "not": "Köpek genel melez, kısa kahverengi tüy, beyaz göğüs, koyu kahve göz, siyah burun, 4 bacak. 4 bacak sayılmalı.",
+      "aday": 2
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "model": "wan",
+ "klipler": [
+  {
+   "ad": "g_kol_kipirda",
+   "gorsel": "g_kol_disi",
+   "sure": 5,
+   "istem": "The mosquito shifts its front legs slightly on the skin and its antennae twitch gently, wings stay folded. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
+  },
+  {
+   "ad": "g_erkek_sip",
+   "gorsel": "g_erkek_cicek",
+   "sure": 5,
+   "istem": "The mosquito stays perched on the flower, its feathery antennae move very slightly, proboscis dips gently. Tiny slow movements only. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
+  }
+ ]
+}

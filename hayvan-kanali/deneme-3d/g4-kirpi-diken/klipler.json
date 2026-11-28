@@ -1,0 +1,23 @@
+{
+ "model": "wan",
+ "klipler": [
+  {
+   "ad": "g_kirpi_burun",
+   "gorsel": "g_kirpi_goz",
+   "sure": 5,
+   "istem": "The hedgehog's wet nose twitches and sniffs, whiskers move, the small black eye stays still. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
+  },
+  {
+   "ad": "g_kirpi_yuru",
+   "gorsel": "g_kirpi_gece",
+   "sure": 5,
+   "istem": "The hedgehog walks slowly forward along the wall, snout sniffing, short legs moving naturally. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
+  },
+  {
+   "ad": "g_top_nefes",
+   "gorsel": "g_kirpi_top",
+   "sure": 5,
+   "istem": "The curled hedgehog ball stays still, the spines shift very slightly as it breathes, nothing else moves. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
+  }
+ ]
+}

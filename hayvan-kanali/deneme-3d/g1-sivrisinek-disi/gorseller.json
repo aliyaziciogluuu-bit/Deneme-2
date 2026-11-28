@@ -1,0 +1,47 @@
+{
+  "stil": "Photorealistic cinematic 3D render, hyper-detailed macro look, physically based materials, shallow depth of field with natural bokeh, dramatic but natural lighting with soft shadows, Anatolian village house and courtyard setting, calm natural color grading, correct real-animal anatomy, vertical composition with the main subject large. No cartoon look, no big cute eyes, no human facial expression, no text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no people.",
+  "gorseller": [
+    {
+      "ad": "g_kol_disi",
+      "oran": "9:16",
+      "istem": "Extreme macro in a dark bedroom: a realistic female mosquito (Culicidae: slender grey-brown body, six thin long legs, one pair of clear narrow wings, one long straight needle-like proboscis, thread-like smooth antennae without feathery hairs, small dark compound eyes) standing on bare forearm skin, proboscis tip just touching the skin, warm bedside lamp light, fine skin pores and tiny hairs, eye and mouthparts sharp. The skin is clean and unmarked. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+      "not": "Dişi: 6 bacak, bir çift kanat, uzun hortum, tüysüz ince anten. İlk kare: göz/hortum yakın plan. Kan, damla, kızarıklık yok.",
+      "aday": 2
+    },
+    {
+      "ad": "g_erkek_cicek",
+      "oran": "9:16",
+      "istem": "Dusk garden macro: a realistic male mosquito (Culicidae: slender grey-brown body, six thin long legs, one pair of clear narrow wings, short blunt proboscis, large feathery plumose antennae, small dark compound eyes) perched on a small white garden flower, proboscis dipping into the flower, feathery antennae clearly visible, soft purple dusk light, bokeh background. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+      "not": "Erkek: tüylü (tüy gibi) anten, kısa hortum, 6 bacak, bir çift kanat. Tek hayvan.",
+      "aday": 2
+    },
+    {
+      "ad": "g_disi_duvar",
+      "oran": "9:16",
+      "istem": "Side view macro: a realistic female mosquito (Culicidae: slender grey-brown body, six thin long legs, one pair of clear narrow wings, one long straight needle-like proboscis, thread-like smooth antennae without feathery hairs, small dark compound eyes) resting on a whitewashed plaster wall in soft warm light, all six legs gripping the plaster, wings folded over the body, slender abdomen, calm still posture. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+      "not": "Dişi yan görünüş: 6 bacak sayılmalı, tek çift kanat, uzun hortum. Her adayda sol/sağ bacak say.",
+      "aday": 2
+    },
+    {
+      "ad": "g_hortum_yakin",
+      "oran": "9:16",
+      "istem": "Extreme macro of the head of a realistic female mosquito (Culicidae: slender grey-brown body, six thin long legs, one pair of clear narrow wings, one long straight needle-like proboscis, thread-like smooth antennae without feathery hairs, small dark compound eyes) with the long proboscis pressed lightly on skin, compound eyes and thread-like antennae sharp, shallow depth of field, warm lamp light. Skin clean, smooth and unmarked. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+      "not": "Baş yakın plan: uzun hortum, tüysüz anten, küçük siyah bileşik göz. Kan/damla yok.",
+      "aday": 2
+    },
+    {
+      "ad": "g_yumurta_su",
+      "oran": "9:16",
+      "istem": "Still dark water in an old clay bowl in a courtyard at dusk, a tiny floating raft of dozens of minute dark brown specks resting on the calm surface, ripples absent, soft glow of evening sky reflected, clean untouched surroundings. Only a clay bowl of calm water with tiny floating specks on it, empty background.",
+      "not": "Hayvansız; su yüzünde minik yumurta salı (küçük koyu noktalar). Klip yok.",
+      "aday": 1
+    },
+    {
+      "ad": "g_oda_don",
+      "oran": "9:16",
+      "istem": "Dark bedroom at night: a bare human forearm resting on a pale bedsheet in the warm light of a bedside lamp, fine skin texture, deep soft shadows, quiet still mood. Only a calm forearm and lamp-lit bedsheet, empty air, clean skin.",
+      "not": "Hayvansız döngü karesi: kol aynı ışıkta; ilk kareye benzer. Klip yok.",
+      "aday": 1
+    }
+  ]
+}

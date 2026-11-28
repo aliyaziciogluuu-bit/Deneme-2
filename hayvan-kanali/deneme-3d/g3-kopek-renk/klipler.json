@@ -1,0 +1,23 @@
+{
+ "model": "wan",
+ "klipler": [
+  {
+   "ad": "g_kopek_bakar",
+   "gorsel": "g_kopek_yuz",
+   "sure": 5,
+   "istem": "The dog tilts its head slightly and blinks, nose twitches, ears move gently. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
+  },
+  {
+   "ad": "g_goz_kirp",
+   "gorsel": "g_goz_makro",
+   "sure": 5,
+   "istem": "The dog slowly blinks once, the light reflection in the eye shifts slightly. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
+  },
+  {
+   "ad": "g_kopek_kosar",
+   "gorsel": "g_kopek_kos",
+   "sure": 5,
+   "istem": "The dog bounds forward, legs moving in a natural run, ears bouncing. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
+  }
+ ]
+}

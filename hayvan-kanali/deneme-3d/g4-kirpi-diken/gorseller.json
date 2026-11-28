@@ -1,0 +1,47 @@
+{
+  "stil": "Photorealistic cinematic 3D render, hyper-detailed macro look, physically based materials, shallow depth of field with natural bokeh, dramatic but natural lighting with soft shadows, Anatolian village house and courtyard setting, calm natural color grading, correct real-animal anatomy, vertical composition with the main subject large. No cartoon look, no big cute eyes, no human facial expression, no text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no people.",
+  "gorseller": [
+    {
+      "ad": "g_kirpi_goz",
+      "oran": "9:16",
+      "istem": "Extreme close-up of the face of a realistic European hedgehog (Erinaceus europaeus: dense brown and cream banded spines on the back, paler brown fur on face and belly, long pointed snout, small black eyes, small rounded ears, short legs with five clawed toes), the long pointed wet snout with whiskers, small black eyes, small rounded ear, night garden by a stone wall, soft rim light on the spines, serious wild animal look. Small black eyes, no cute expression, no smile. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+      "not": "Avrupa kirpisi: kahve-krem halkalı diken, açık kahve yüz/karın tüyü, uzun sivri burun, küçük siyah göz, 4 kısa bacak. İlk kare: küçük siyah göz, sevimli ifade yok.",
+      "aday": 2
+    },
+    {
+      "ad": "g_kirpi_gece",
+      "oran": "9:16",
+      "istem": "Night garden: a realistic European hedgehog (Erinaceus europaeus: dense brown and cream banded spines on the back, paler brown fur on face and belly, long pointed snout, small black eyes, small rounded ears, short legs with five clawed toes) walks along the foot of a whitewashed stone wall, side view, snout lowered and sniffing, damp grass, soft blue moonlight with warm window glow far behind, serious wild animal look, no smile. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+      "not": "Avrupa kirpisi: kahve-krem halkalı diken, açık kahve yüz/karın tüyü, uzun sivri burun, küçük siyah göz, 4 kısa bacak. Yan görünüş; 4 bacak.",
+      "aday": 2
+    },
+    {
+      "ad": "g_diken_makro",
+      "oran": "9:16",
+      "istem": "Extreme macro of the back spines of a realistic European hedgehog (Erinaceus europaeus: dense brown and cream banded spines on the back, paler brown fur on face and belly, long pointed snout, small black eyes, small rounded ears, short legs with five clawed toes), individual smooth pointed brown and cream banded spines sharp, fine pale fur at the base, soft rim light, shallow depth of field. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+      "not": "Diken makro: pürüzsüz sivri kahve-krem halkalı dikenler, kanca yok. Gözsüz yakın plan.",
+      "aday": 2
+    },
+    {
+      "ad": "g_kirpi_top",
+      "oran": "9:16",
+      "istem": "Night garden by a stone wall: a realistic European hedgehog (Erinaceus europaeus: dense brown and cream banded spines on the back, paler brown fur on face and belly, long pointed snout, small black eyes, small rounded ears, short legs with five clawed toes) curled into a tight spiny ball, face, legs and belly completely tucked in, spines standing up all around, moonlight rim light, damp grass. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+      "not": "Tam top: yüz, bacak, karın görünmez; dikenler dik.",
+      "aday": 2
+    },
+    {
+      "ad": "g_diken_toprak",
+      "oran": "9:16",
+      "istem": "Macro on dark garden soil in moonlight: five loose brown and cream banded spines lying on damp soil and a few dry leaves, shallow depth of field. Only spines on soil, empty ground, clean surroundings.",
+      "not": "Hayvansız; toprakta birkaç dökülmüş diken. Klip yok.",
+      "aday": 1
+    },
+    {
+      "ad": "g_duvar_don",
+      "oran": "9:16",
+      "istem": "Night garden: a whitewashed stone garden wall in moonlight, dry leaves and grass at its foot, warm window glow far behind, calm still mood. Only a stone wall with grass and leaves at its foot, empty ground.",
+      "not": "Hayvansız döngü karesi. Klip yok.",
+      "aday": 1
+    }
+  ]
+}

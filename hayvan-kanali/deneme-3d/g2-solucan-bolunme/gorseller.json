@@ -1,0 +1,47 @@
+{
+  "stil": "Photorealistic cinematic 3D render, hyper-detailed macro look, physically based materials, shallow depth of field with natural bokeh, dramatic but natural lighting with soft shadows, Anatolian village house and courtyard setting, calm natural color grading, correct real-animal anatomy, vertical composition with the main subject large. No cartoon look, no big cute eyes, no human facial expression, no text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no people.",
+  "gorseller": [
+    {
+      "ad": "g_solucan_kurek",
+      "oran": "9:16",
+      "istem": "Close-up in a garden at golden hour: a realistic earthworm (Lumbricus terrestris: long cylindrical body made of many fine rings, reddish-brown upper side, paler underside, smooth glistening wet skin, a thick pale pinkish band called clitellum about a third of the way back from the rounded blunt head, no eyes, no legs, no face) lying on the metal blade of a garden spade over dark wet soil, whole intact body, glistening skin, clitellum band clearly visible, rounded head end in sharp focus. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+      "not": "Bütün solucan: halkalı gövde, klitellum kuşağı görünür, göz/bacak yok. İlk kare yakın plan.",
+      "aday": 2
+    },
+    {
+      "ad": "g_kurek_toprak",
+      "oran": "9:16",
+      "istem": "Garden at golden hour: a garden spade with its blade pushed into dark crumbly soil, a small whole intact earthworm (long ringed body with pale band) lying far away at the side of the frame on the soil, intact and untouched, clean soil, no mess. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+      "not": "Küreğin toprağa girişi; solucan bütün ve uzakta, parça/kan yok. Tek hayvan. RİSKLİ: solucan fazladan çıkarsa yeniden üret.",
+      "aday": 2
+    },
+    {
+      "ad": "g_halka_yakin",
+      "oran": "9:16",
+      "istem": "Macro of the segmented rings of a realistic earthworm (Lumbricus terrestris: long cylindrical body made of many fine rings, reddish-brown upper side, paler underside, smooth glistening wet skin, a thick pale pinkish band called clitellum about a third of the way back from the rounded blunt head, no eyes, no legs, no face) crawling over damp dark soil, fine rings and glistening wet skin sharp, soil crumbs around, soft rim light. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+      "not": "Halkalı gövde yakın plan; tek solucan, bütün.",
+      "aday": 2
+    },
+    {
+      "ad": "g_klitellum",
+      "oran": "9:16",
+      "istem": "Extreme macro of the pale thickened band (clitellum) of a realistic earthworm (Lumbricus terrestris: long cylindrical body made of many fine rings, reddish-brown upper side, paler underside, smooth glistening wet skin, a thick pale pinkish band called clitellum about a third of the way back from the rounded blunt head, no eyes, no legs, no face), soft rim light, moist skin texture, rings before and after the band visible, dark soil blurred behind. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+      "not": "Klitellum: açık renk kalın kuşak, halkaların arasında.",
+      "aday": 2
+    },
+    {
+      "ad": "g_solucan_toprak",
+      "oran": "9:16",
+      "istem": "Side view in a garden bed: a realistic earthworm (Lumbricus terrestris: long cylindrical body made of many fine rings, reddish-brown upper side, paler underside, smooth glistening wet skin, a thick pale pinkish band called clitellum about a third of the way back from the rounded blunt head, no eyes, no legs, no face) crawling slowly across dark moist soil, whole intact body stretching forward, clitellum visible, sunset light. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+      "not": "Tüm gövde bütün, yan görünüş, kuyruk ucu sağlam.",
+      "aday": 2
+    },
+    {
+      "ad": "g_bahce_don",
+      "oran": "9:16",
+      "istem": "Garden at golden hour: a garden spade standing upright in dark loose soil, a small freshly dug hole beside it, damp earth texture, warm low sun, calm still mood. Only a spade in clean dark soil with a small hole, empty ground around.",
+      "not": "Hayvansız döngü karesi: kürek ve toprak. Klip yok.",
+      "aday": 1
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+ "cekimler": [
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_kol_disi",
+     "klip": "g_kol_kipirda"
+    },
+    {
+     "gorsel": "g_hortum_yakin"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_erkek_cicek",
+     "klip": "g_erkek_sip"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_disi_duvar"
+    },
+    {
+     "gorsel": "g_yumurta_su"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_hortum_yakin"
+    },
+    {
+     "gorsel": "g_kol_disi"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_oda_don"
+    },
+    {
+     "gorsel": "g_kol_disi",
+     "klip": "g_kol_kipirda"
+    }
+   ]
+  }
+ ]
+}
