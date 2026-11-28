@@ -474,5 +474,47 @@
   "hata": 0,
   "sure": 6.38,
   "uygun": true
+ },
+ "068": {
+  "yazi": "Özetle karınca ısırabilir; birçok tür sokar ya da kimyasal püskürtür, ama Vikipedi'ye göre firavun karıncasının iğnesi işlevsiz.",
+  "duyulan": "Özetle karınca ısırabilir. Birçok tür sokar ya da kimyasal püskürtür ama Wikipedia'ya göre firavun karıncasının iğnesi işlevsiz.",
+  "hata": 0,
+  "sure": 8.56,
+  "uygun": true
+ },
+ "069": {
+  "yazi": "Sıra, yiyeceği bulan karıncanın koku izinden doğar; ölü taşımak da bir temizlik davranışıdır.",
+  "duyulan": "Sıra, yiyeceği bulan karıncanın koku izinden doğar. Ölü taşımak da bir temizlik davranışıdır.",
+  "hata": 0,
+  "sure": 5.48,
+  "uygun": true
+ },
+ "070": {
+  "yazi": "Senin yörende karıncaya ne derler, mutfağında ya da bahçende en çok hangisini gördün?",
+  "duyulan": "Senin yörende karıncaya ne derler? Mutfağında ya da bahçende en çok hangisini gördün?",
+  "hata": 0,
+  "sure": 4.54,
+  "uygun": true
+ },
+ "071": {
+  "yazi": "Avludaki Komşular'da, evinin çevresindeki yanlış tanınan komşuları anlatmaya devam edeceğiz.",
+  "duyulan": "Avludaki komşularda evinin çevresindeki yanlış tanınan komşuları anlatmaya devam edeceğiz.",
+  "hata": 0,
+  "sure": 5.42,
+  "uygun": true
+ },
+ "072": {
+  "yazi": "Sıradaki komşu: kış gelince çevrendeki komşular nereye gidiyor?",
+  "duyulan": "Sıradaki komşu, kış gelince çevrendeki komşular nereye gidiyor?",
+  "hata": 0,
+  "sure": 3.98,
+  "uygun": true
+ },
+ "073": {
+  "yazi": "Komşunu tanı.",
+  "duyulan": "Komşunu tanı.",
+  "hata": 0,
+  "sure": 0.96,
+  "uygun": true
  }
 }
