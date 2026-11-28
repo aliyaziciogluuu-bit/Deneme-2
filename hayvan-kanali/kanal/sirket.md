@@ -206,3 +206,8 @@ Kaynak: kanal/kucuk_kanallar_2026-11-26.md (vidIQ).
 - Uzun videolar: Charon (16 Kas kör karşılaştırma seçimi) kalır; sakin, uzun anlatıma uygun.
 - Shorts: Puck (enerjik, "sen" anlatımı; 28 Kas "Ses 1" seçimi). Yeni 3D Shorts serisi ve bundan sonra üretilecek Shorts'lar Puck ile seslendirilir (senaryoda "ses_adi": "Puck" ve "uslup" alanı).
 - Hazır olanlar değişmez: çıyan, karınca ve kış derlemesinin Shorts'ları Charon ile hazırlandı/teslim edildi; yeniden seslendirilmez (no re-upload kuralı ve maliyet).
+
+## Karar (28 Kasım, kanal sahibi: "gerçekçi olsun", "izlenme ne iyiyse öyle yapalım")
+- Bundan sonraki bütün Shorts'lar fotogerçekçi sinematik 3D tarzında ve Puck sesiyle üretilir.
+- Ölçüm: gerçekçi deneme Shorts'ları t1 ev çıyanı (1 Ara Salı 12:00), t2 yarasa (11 Ara Cuma 12:00), t3 kirpi (19 Ara Cmt 12:00) takvimdeki boş öğle yerlerine; ölçüt "izlemeye devam etti / kaydırıp geçti" oranı, aynı haftalardaki eski 3D Shorts'larla karşılaştırma. Asıl kaldıraç ilk 1–2 saniye; tarz farkı tutmazsa ilk kareye bakılır.
+- Yayın öncesi: bilgi kontrolü + yükleme paketi + Drive + bilgisayardaki Claude için planlama komutu.
