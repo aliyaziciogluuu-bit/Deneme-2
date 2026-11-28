@@ -388,11 +388,11 @@ Alıntı = kaynak metninde birebir aranıp doğrulandı (boşluk ve tırnak tür
   - ses: Yazar Corc Orvel, kara kurbağasının kış uykusundan çıkışını baharın en dokunaklı işaretlerinden biri saymış.
   - dayanak: WK-CT → https://en.wikipedia.org/wiki/Common_toad → “described the emergence of the common toad from hibernation as one of the most moving signs of spring” → açıldı (28 Kas 2026)
 
-**97** [E] Türkiye'deki bir araştırmaya göre kıyı, kır ve ev kırlangıcı mart sonuna kadar önce Akdeniz ve Ege kıyılarında görülüyor.
+**97** [E] Türkiye'deki bir çalışma gösteriyor: kıyı, kır ve ev kırlangıcı baharda önce Akdeniz ve Ege kıyılarına dönüyor. (28 Kas: kural 15 için yeniden yazıldı, 07 ile benzerlik 0,68)
   - dayanak: PER16 → https://dergipark.org.tr/tr/pub/trkjnat/article/267844 → “distributed along Mediterranean and Aegean coasts in spring until the end of March, spread later first to Central Anatolia and then to northern areas in Turkey” → açıldı (20 Kas 2026, 07 arşivinden; özet alıntısı bugün arşiv dosyasında yeniden doğrulandı)
   - not: 07-kirlangic, 1 tabanlı no 12 ve 13
 
-**98** [E] Sonra yurdun içlerine yayılıyorlar.
+**98** [E] Mart sonuna dek orada görülüyorlar, sonra yurdun içlerine yayılıyorlar.
   - dayanak: PER16 → https://dergipark.org.tr/tr/pub/trkjnat/article/267844 → “spread later first to Central Anatolia and then to northern areas in Turkey” → açıldı (20 Kas 2026, 07 arşivinden; özet alıntısı bugün arşiv dosyasında yeniden doğrulandı)
   - not: 07-kirlangic, 1 tabanlı no 13
 
