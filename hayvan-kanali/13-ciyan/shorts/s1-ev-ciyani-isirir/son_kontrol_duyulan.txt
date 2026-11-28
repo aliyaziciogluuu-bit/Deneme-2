@@ -1,0 +1,8 @@
+000 fark=0 | Ev çıyanı ısırabilir ama saldırgan değil; rahatsız edilince genellikle kaçıyor. || Ev çıyanı ısırabilir ama saldırgan değil, rahatsız edilince genellikle kaçıyor.
+001 fark=0 | Ev çıyanı deriyi delebilirse genellikle hafif, bölgesel ağrı ve şişlik oluyor; arı sokmasına benzetiliyor. || Ev çıyanı deriyi delebilirse genellikle hafif, bölgesel ağrı ve şişlik oluyor, arı sokmasına benzetiliyor.
+002 fark=0 | Hangisi olduğundan emin değilsen elle tutma. || Hangisi olduğundan emin değilsen elle tutma!
+003 fark=0 | Küçük çocuklar ve arı alerjisi olanlar için tehlikeli olabilir; büyük çıyanlar ısırırsa bu kişilerde ağır alerjik tepki yapabilir. || Küçük çocuklar ve arı alerjisi olanlar için tehlikeli olabilir. Büyük çıyanları sırırsa bu kişilerde ağır alerjik tepki yapabilir.
+004 fark=1 | Şiddetli ağrı, şişlik, ateş, kalp çarpıntısı, bulantı ya da kusma varsa vakit kaybetmeden bir sağlık kuruluşuna git. || Şiddetli ağırı, şişlik, ateş, kalp çarpıntısı, bulantı ya da kusma varsa vakit kaybetmeden bir sağlık kuruluşuna git.
+005 fark=0 | Isırılan yer günler içinde kötüleşiyor, morarıyor ya da ateş çıkıyorsa da bir hekime başvur. || Isırılan yer günler içinde kötüleşiyor, morarıyor ya da ateş çıkıyorsa da bir hekime başvur.
+006 fark=0 | Nefes darlığı gibi ağır bir belirti olursa hemen acil servise git. || Nefes darlığı gibi ağır bir belirti olursa hemen acil servise git.
+007 fark=0 | Tam videosu kanalımızda. || tam videosu kanalımızda.

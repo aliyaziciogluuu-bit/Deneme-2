@@ -47,5 +47,138 @@
   "hata": 0,
   "sure": 4.14,
   "uygun": true
+ },
+ "007": {
+  "yazi": "Grup hâlinde yiyecek toplayan türlerde, yiyeceği bulan karınca dönüşte yere bir iz bırakıyor.",
+  "duyulan": "Grup halinde yiyecek toplayan türlerde yiyeceği bulan karınca dönüşte yere bir iz bırakıyor.",
+  "hata": 0,
+  "sure": 5.64,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Bu iz bir koku; diğer karıncalar onu takip ediyor ve yiyecekle dönerken izi güçlendiriyor.",
+  "duyulan": "Bu iz bir koku, diğer karıncalar onu takip ediyor ve yiyecekle dönerken izi güçlendiriyor.",
+  "hata": 0,
+  "sure": 5.92,
+  "uygun": true
+ },
+ "009": {
+  "yazi": "Yiyecek bitince dönenler iz bırakmıyor ve koku yavaş yavaş siliniyor.",
+  "duyulan": "Yiyecek bitince dönenler iz bırakmıyor ve koku yavaş yavaş siliniyor.",
+  "hata": 0,
+  "sure": 4.38,
+  "uygun": true
+ },
+ "010": {
+  "yazi": "Böyle bir yanlışı her hafta düzeltiyoruz; sıradakini kaçırmamak için abone ol.",
+  "duyulan": "Böyle bir yanlışı her hafta düzeltiyoruz. Sıradakini kaçırmamak için abone ol.",
+  "hata": 0,
+  "sure": 4.52,
+  "uygun": true
+ },
+ "011": {
+  "yazi": "Salı ve cumartesi akşamı yeni komşu geliyor.",
+  "duyulan": "Salı ve Cumartesi akşamı yeni komşu geliyor.",
+  "hata": 0,
+  "sure": 2.62,
+  "uygun": true
+ },
+ "012": {
+  "yazi": "Peki iz yalnızca \"gel\" mi diyor?",
+  "duyulan": "Peki iz yalnızca gel mi diyor?",
+  "hata": 0,
+  "sure": 2.2,
+  "uygun": true
+ },
+ "013": {
+  "yazi": "Firavun karıncası, bir yolun işe yaramadığını da koku bırakarak haber veriyor.",
+  "duyulan": "Firavun karıncası bir yolun işe yaramadığını da koku bırakarak haber veriyor.",
+  "hata": 0,
+  "sure": 4.04,
+  "uygun": true
+ },
+ "014": {
+  "yazi": "Vikipedi'ye göre böyle bir uyarı kokusu kullandığı ilk bulunan karınca bu.",
+  "duyulan": "Wikipedia'ya göre böyle bir uyarı kokusu kullandığı ilk bulunan karınca bu.",
+  "hata": 0,
+  "sure": 4.16,
+  "uygun": true
+ },
+ "015": {
+  "yazi": "Vikipedi'ye göre firavun karıncaları geceleri duruyor ve sabah sekiz civarında işe başlıyor.",
+  "duyulan": "Wikipedia'ya göre firavun karıncaları geceleri duruyor ve sabah 8 civarında işe başlıyor.",
+  "hata": 0,
+  "sure": 5.44,
+  "uygun": true
+ },
+ "016": {
+  "yazi": "Karınca eve dönüş yolunu nasıl buluyor?",
+  "duyulan": "Karınca eve dönüş yolunu nasıl buluyor?",
+  "hata": 0,
+  "sure": 2.12,
+  "uygun": true
+ },
+ "017": {
+  "yazi": "Sahra çölü karıncası, eve dönerken adımlarını sayan bir iç sayaç kullanıyor.",
+  "duyulan": "Sahra Çölü karıncası, eve dönerken adımlarını sayan bir it sayaç kullanıyor.",
+  "hata": 1,
+  "sure": 4.64,
+  "uygun": true
+ },
+ "018": {
+  "yazi": "Karınca ölü arkadaşını neden taşır?",
+  "duyulan": "Karınca ölü arkadaşını neden taşır?",
+  "hata": 0,
+  "sure": 2.46,
+  "uygun": true
+ },
+ "019": {
+  "yazi": "Plinius, doğa tarihi kitabında karıncaların insandan başka ölülerini gömen tek hayvan olduğunu iddia etmiş.",
+  "duyulan": "Plinius doğa tarihi kitabında karıncaların insandan başka ölülerini gömen tek hayvan olduğunu iddia etmiş.",
+  "hata": 0,
+  "sure": 6.5,
+  "uygun": true
+ },
+ "020": {
+  "yazi": "Karıncanın ölüyü taşıması bir temizlik davranışı; hastalığın koloniye yayılmasını önlüyor.",
+  "duyulan": "Karıncanın ölüyü taşıması bir temizlik davranışı, hastalığın koloniye yayılmasını önlüyor.",
+  "hata": 0,
+  "sure": 5.0,
+  "uygun": true
+ },
+ "021": {
+  "yazi": "Karıncalar canlıyla ölüyü kokudan ayırıyor.",
+  "duyulan": "Karıncalar canlı ile ölüyü kokudan ayırıyor.",
+  "hata": 0,
+  "sure": 2.22,
+  "uygun": true
+ },
+ "022": {
+  "yazi": "Bazı deneylerde, yağlar bozunurken çıkan oleik ve linoleik asidin bu davranışı başlattığı bulunmuş.",
+  "duyulan": "Bazı deneylerde yağlar bozulurken çıkan oleik ve linoleik asidin bu davranışı başlattığı bulunmuş.",
+  "hata": 1,
+  "sure": 5.86,
+  "uygun": true
+ },
+ "023": {
+  "yazi": "Bütün karıncalar aynı işarete mi bakıyor?",
+  "duyulan": "Bütün karıncalar aynı işarete mi bakıyor?",
+  "hata": 0,
+  "sure": 2.06,
+  "uygun": true
+ },
+ "024": {
+  "yazi": "Arjantin karıncasında tersi oluyor: canlıya özgü kokunun yokluğu, ölü taşımayı başlatıyor.",
+  "duyulan": "Arjantin karıncasında tersi oluyor. Canlıya özgü kokunun yokluğu ölü taşımayı başlatıyor.",
+  "hata": 0,
+  "sure": 5.22,
+  "uygun": true
+ },
+ "025": {
+  "yazi": "Ölüyü çoğunlukla bu işe ayrılmış işçiler taşıyor; ya uzak bir noktaya ya yuvaya yakın bir çöplüğe bırakıyor.",
+  "duyulan": "Ölüyü çoğunlukla bu işe ayrılmış işçiler taşıyor. Ya uzak bir noktaya, ya yuvaya yakın bir çöplüğe bırakıyor.",
+  "hata": 0,
+  "sure": 5.68,
+  "uygun": true
  }
 }
