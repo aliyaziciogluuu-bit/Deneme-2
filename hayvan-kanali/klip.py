@@ -28,6 +28,8 @@ from PIL import Image
 
 KOK = pathlib.Path(__file__).parent
 MODEL, FIYAT_5SN = "kwaivgi/kling-v2.5-turbo-pro", 0.35
+# klipler.json'da "model": "wan" verilirse ucuz animasyon modeli (28 Kasım testi: 720p, bacak hareketini daha iyi taşıyor)
+MODELLER = {"kling": ("kwaivgi/kling-v2.5-turbo-pro", 0.35), "wan": ("wan-video/wan-2.2-i2v-fast", 0.11)}
 OLUMSUZ = ("legs, feet, claws, paws, extra limbs, mutated anatomy, morphing, melting, text, letters, watermark, "
            "flicker, sudden camera cut, blurry, distorted face, extra fingers")
 
@@ -82,7 +84,10 @@ def main():
         if disarda:
             print(f"Çekim planında kullanılmadığı için atlandı: {', '.join(disarda)}")
         liste = [k for k in liste if k["ad"] in kullanilan]
-    maliyet = sum(FIYAT_5SN * k.get("sure", 5) / 5 for k in liste)
+    model_adi = json.loads((klasor / "klipler.json").read_text(encoding="utf-8")).get("model", "kling")
+    model, fiyat = MODELLER[model_adi]
+    print(f"model: {model}")
+    maliyet = sum(fiyat * k.get("sure", 5) / 5 for k in liste)
     print(f"{len(liste)} klip, tahmini maliyet ≈ {maliyet:.2f} $")
     if not liste:
         return
@@ -112,12 +117,16 @@ def main():
                 kayit.unlink()
         if not kayit.exists():
             t = None
-        girdi = {"prompt": k["istem"], "start_image": veri_adresi(next((klasor / "gorseller").glob(k["gorsel"] + ".*"))),
-                 "duration": k.get("sure", 5), "negative_prompt": OLUMSUZ}
+        resim = veri_adresi(next((klasor / "gorseller").glob(k["gorsel"] + ".*")))
+        if model_adi == "wan":
+            girdi = {"prompt": k["istem"], "image": resim, "resolution": "720p", "num_frames": 81,
+                     "frames_per_second": 16, "interpolate_output": True}
+        else:
+            girdi = {"prompt": k["istem"], "start_image": resim, "duration": k.get("sure", 5), "negative_prompt": OLUMSUZ}
         istek = hedef / f"_{k['ad']}_istek.json"  # görsel verisi komut satırına sığmadığı için dosyadan gönderilir
         istek.write_text(json.dumps({"input": girdi}))
         for bekle in ((15, 30, 60, 90, 0) if t is None else ()):
-            t = curl("-X", "POST", f"https://api.replicate.com/v1/models/{MODEL}/predictions",
+            t = curl("-X", "POST", f"https://api.replicate.com/v1/models/{model}/predictions",
                      "-H", "Content-Type: application/json", "-d", f"@{istek}")
             if "id" in t or not bekle:  # id yoksa istek kabul edilmedi (hız sınırı); yeniden denemek güvenli
                 break

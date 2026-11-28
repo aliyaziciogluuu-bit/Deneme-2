@@ -369,9 +369,13 @@ def klipleri_hazirla(klasor: pathlib.Path, zamanli_plan=None):
             if ad in gerek:  # yalnızca gereken süre (klip daha kısaysa ffmpeg klibin sonunda durur)
                 sure = min(gerek[ad], kx[ad][3][1] - kx[ad][3][0]) if kx[ad][3] else gerek[ad]
                 aralik = (["-ss", str(kx[ad][3][0])] if kx[ad][3] else []) + ["-t", f"{sure:.2f}"]
+            kaynak_gen = int(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=width",
+                                             "-of", "csv=p=0", str(klasor / "klipler" / f"{ad}.mp4")],
+                                            capture_output=True, text=True).stdout.strip() or G)
+            keskin = ",unsharp=5:5:0.6:5:5:0.0" if kaynak_gen < 0.8 * min(G, Y) * 1.2 and kaynak_gen < 1000 else ""  # 720p (Wan) büyütülürken keskinleştir
             subprocess.run(["ffmpeg", "-v", "error", "-y", *aralik, "-i", str(klasor / "klipler" / f"{ad}.mp4"), "-an", "-vf",
                             f"scale={round(G * kx[ad][1])}:{round(Y * kx[ad][1])}:force_original_aspect_ratio=increase:flags=lanczos,"
-                            f"crop={G}:{Y}:(iw-{G})*{kx[ad][0]}:(ih-{Y})*{kx[ad][2]},fps={KLIP_FPS}",
+                            f"crop={G}:{Y}:(iw-{G})*{kx[ad][0]}:(ih-{Y})*{kx[ad][2]}{keskin},fps={KLIP_FPS}",
                             "-pix_fmt", "rgb24", "-f", "rawvideo", str(hedef)], check=True)
 
 
