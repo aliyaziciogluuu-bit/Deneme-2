@@ -717,5 +717,21 @@
   "sure": 5.92,
   "uygun": true,
   "tek_basina": true
+ },
+ "082": {
+  "yazi": "Yuvasını değiştiren kirpi de görülebilir; bu yüzden önce uzaktan bir süre izle.",
+  "duyulan": "Yuvasını değiştiren kirpi de görülebilir, bu yüzden önce uzaktan bir süre izle.",
+  "hata": 0,
+  "sure": 4.86,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "083": {
+  "yazi": "Yalpalayan, daire çizen ya da çok halsiz bir kirpinin de yardıma ihtiyacı olabilir.",
+  "duyulan": "Yalpalayan, daire çizen ya da çok halsiz bir kirpinin de yardıma ihtiyacı olabilir.",
+  "hata": 0,
+  "sure": 5.88,
+  "uygun": true,
+  "tek_basina": true
  }
 }
