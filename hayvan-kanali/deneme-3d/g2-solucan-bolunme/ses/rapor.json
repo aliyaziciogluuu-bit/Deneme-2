@@ -1,0 +1,51 @@
+{
+ "000": {
+  "yazi": "Solucan ikiye bölününce her zaman iki solucan olmaz.",
+  "duyulan": "Solucan ikiye bölününce her zaman iki solucan olmaz.",
+  "hata": 0,
+  "sure": 2.82,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Kürek solucanı ikiye böldü, diyelim.",
+  "duyulan": "küreksolucanı ikiye böldü diyelim",
+  "hata": 0,
+  "sure": 1.91,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Solucanlar kopan halkalarını yenileyebiliyor; ama bu, türe ve yaranın büyüklüğüne göre değişiyor.",
+  "duyulan": "Solucanlar kopan halkalarını yenileyebiliyor ama bu türe ve yaranın büyüklüğüne göre değişiyor.",
+  "hata": 0,
+  "sure": 4.97,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Bazı türlerde yenilenme, klitellum denen kalın kuşağın sağlam kalmasına bağlı.",
+  "duyulan": "Kliterun.",
+  "hata": 1,
+  "sure": 0.7,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Bu kuşak parçalardan yalnızca birinde kalacağı için, bu türlerde iki yeni solucan çıkmıyor.",
+  "duyulan": "Bu kuşak parçalardan yalnızca birinde kalacağı için bu türlerde iki yenis olacağın çıkmıyor.",
+  "hata": 2,
+  "sure": 4.62,
+  "uygun": false
+ },
+ "005": {
+  "yazi": "Ama bazı türlerde iki parçanın da yeni bir solucana dönüşebildiği bildirilmiş.",
+  "duyulan": "Ama bazı türlerde iki parçanın da yeni bir solucana dönüşebildiği bildirilmiş.",
+  "hata": 0,
+  "sure": 4.02,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Yani kazarken solucanı ikiye bölmek, iki solucan kazanmak demek değil; sonuç türe ve yaranın yerine göre değişiyor.",
+  "duyulan": "Yani kazarken solucanı ikiye bölmek, iki solucan kazanmak demek değil. Sonuç türe ve yaranın yerine göre değişiyor.",
+  "hata": 0,
+  "sure": 6.66,
+  "uygun": true
+ }
+}
