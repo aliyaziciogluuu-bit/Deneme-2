@@ -47,3 +47,9 @@ kutu_nemli_havlu: KABUL (aday 1; görsel denetçi 28 Kas)
 kis_yilan_gunes: KABUL (aday 2; görsel denetçi 28 Kas)
 karga_tunek: KABUL (aday 1; görsel denetçi 28 Kas)
 28 Kas 1. tur RET (istem düzeltildi, 2. tur): kirpi_kis_uykusu, kirpi_yaprak_kesit, hazirlik_masa, kis_bos_bahce, kurbaga_toprak, kapak_yilan_kis_gunes, sagir_yilan_kutuk, geko_kis_duvar, karinca_kis_kesit, baykus_alaca_kis.
+kirpi_yaprak_kesit: KABUL (aday 2; görsel denetçi 28 Kas 2. tur)
+hazirlik_masa: KABUL (aday 1; görsel denetçi 28 Kas 2. tur)
+kis_bos_bahce: KABUL (aday 2; görsel denetçi 28 Kas 2. tur)
+geko_kis_duvar: KABUL (aday 1; görsel denetçi 28 Kas 2. tur)
+karinca_kis_kesit: KABUL (aday 1; görsel denetçi 28 Kas 2. tur)
+28 Kas 2. tur RET (son tur, karşılanacak): kirpi_kis_uykusu → kapak_kirpi_yaprak; kurbaga_toprak, sagir_yilan_kutuk → tas_alti_gizem / odun_yigini_kis; baykus_alaca_kis → hayvansız kış sahnesi; kapak_yilan_kis_gunes → kapak C başka görselden. Şartlı: kis_bos_bahce (yuva saman sepet gibi, 'çamur' vurgulanmasın), geko (turuncu-pembe, taş yüzey), hazirlik_masa (sıcak su şişesi yok).
