@@ -40,6 +40,22 @@ Ofisteki herkes kanalı büyütecek fikirleri buraya önerir: çalışanlar, den
 - **İ3 – Shorts'ta otomatik yüz–yazı çakışma testi (üretim müdürü, 19 Kasım):** son kontrol, etiketli ve üst yazılı karelerde hayvanın yüzü ile yazı kutusunun çakışmasını ölçer. Dört videoda tekrarlayan kalite kontrol RET'ini kapıya gelmeden yakalar.
 - **İ4 – (YAPILDI 19 Kasım) metin_kontrol: ilk 3 dakikada 45 sn'den uzun sorusuz bölüm uyarısı.**
 
+
+### Büyüme turu 28 Kasım (kanal yöneticisi birleştirdi; ayrıntı: buyume_rakip/veri/paketleme_2026-11-28.md)
+Onaysız uygulanır (iç işler):
+- **G1 – Gerçek ilerleme sayacı:** haftalık raporda organik abone, abonelerden görüntüleme %, 90 günde geçerli Shorts görüntülemesi, izlenme saati ayrı satırlarda. Kanal sahibinden bir kez Gelir/uygunluk ekranı görüntüsü.
+- **G2 – Shorts→uzun video üçlü köprü:** İlgili video dolu, sabit yorumda uzun video başlığı + soru, son cümlede aynı söz; "tam hikâye" yalnızca gerçekten varsa. Uzun videodan türeyen Shorts'lar da 3D.
+- **G3 – Konu kuyruğu (yerel tür + somut "sen" sonucu):** çıyan sokarsa ne olur, yılan neden dilini sallar, karga sayabilir mi, karınca ölü arkadaşını neden taşır, örümcek ağı çelikten güçlü mü. Soyut/küresel sonuç yok, abartı yok.
+- **G4 – Çıyan arama hamlesi:** başlık/açıklamada "çıyan ısırır mı", "çiyan sokarsa ne olur", "çiyan eve nereden girer"; Shorts çifti.
+- **G5 – İlk 48 saat protokolü + yorum motoru:** iki seçenekli sabit soru, 2 saat ve ertesi sabah yanıt, aynı gün 3D köprü Shorts'u, yorumdaki sorular fikirler.json'a.
+- **G6 – Biçim testleri (tek değişken):** süre 16–19 sn vs 25–30 sn; soru başlık vs iddia başlık; paket 2 eşleştirilmiş çiftler.
+Kanal sahibi onayı gereken:
+- **G7 – "İçinden Bak" seri adı, ayrı Shorts listesi ve sabit vaat.**
+- **G8 – Yayın saati ve günlük sayı testi (19:00 / 12:00 dönüşümlü).**
+- **G9 – Yerel halk inancı açılı Shorts alt serisi (3 deneme).**
+- **G10 – Çıyandan sonraki uzun video: karınca (≈444 B aylık arama).**
+Elenenler: yabancı viral konuları Türkçeleştirme, "en zehirli 5" listeleri, 14 gün sonra yeniden üretim, Reels/TikTok (beklemede).
+
 ## Onaylanan
 
 - **E1 – Bitiş ekranı ve "sıradaki komşu" ipucu:** kanal sahibi 19 Kasım'da onayladı. Kırlangıçtan başlayarak her videonun kapanışında "Sıradaki komşu: …" cümlesi; kanal sahibi yüklerken YouTube bitiş ekranına sıradaki videoyu ekler.
