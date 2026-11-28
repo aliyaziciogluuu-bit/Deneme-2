@@ -1,7 +1,7 @@
 {
   "dikey": true,
   "baslik": "Seni Isıran Sivrisinek Hep Dişidir! 🦟 #shorts",
-  "aciklama": "İçinden Bak: seni ısıran sivrisinek neden hep dişi? Kan emen sivrisineklerde bu işi dişiler yapıyor; erkekler çiçek özü ve bitki suyuyla beslenir. Dişinin kana ihtiyacı var, çünkü bazı türlerde yumurta üretimi kana bağlı.\n\n#shorts #sivrisinek #doğa #avludakikomşular",
+  "aciklama": "İçinden Bak: seni ısıran sivrisinek neden hep dişi? Kan emen sivrisineklerde bu işi dişiler yapıyor; erkekler çiçek özü ve bitki suyuyla beslenir. Dişinin kana ihtiyacı var, çünkü bazı türlerde yumurta üretimi kana bağlı; kaşıntıya da ısırırken bıraktığı tükürük yol açabiliyor.\n\n#shorts #sivrisinek #doğa #avludakikomşular",
   "etiketler": [
     "sivrisinek",
     "sivrisinek ısırığı",
@@ -16,7 +16,8 @@
   ],
   "kapsam": "Kan emen sivrisinek türleri (Aedes, Culex, Anopheles gibi); bütün sivrisinekler genellenmedi. 'Hep dişi' ısıran sivrisinek için söylendi. Hastalık/tıbbi iddia yok.",
   "kaynaklar": [
-    "Vikipedi (İngilizce) – Mosquito: en.wikipedia.org/wiki/Mosquito (28 Kas 2026 açıldı) (CDC ve AMCA sayfaları ağ kısıtı nedeniyle açılamadı; yazıya girmedi)"
+    "Vikipedi (İngilizce) – Mosquito: en.wikipedia.org/wiki/Mosquito (28 Kas 2026 açıldı)",
+    "UC IPM (Kaliforniya Üniversitesi) – Mosquitoes: ipm.ucanr.edu/home-and-landscape/mosquitoes/ (28 Kas 2026 açıldı)"
   ],
   "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
   "altyazi_stili": "kelime",
@@ -31,20 +32,20 @@
         {
           "yazi": "Seni ısıran sivrisinek hep dişidir.",
           "gorsel_fikri": "Photoreal macro: a mosquito landing on a bare forearm in warm bedside lamp light, hair-fine legs, shallow depth of field",
-          "dayanak": "Wikipedia Mosquito: «Adult females of many species have mouthparts adapted to pierce the skin of a host and feed on blood»; «Only female mosquitoes require a blood meal» (Tyagi alıntısı, kaynakça)"
+          "dayanak": "Wikipedia Mosquito: «Adult females of many species have mouthparts adapted to pierce the skin of a host and feed on blood»; «Only female mosquitoes require a blood meal» (Tyagi alıntısı, kaynakça); UC IPM: «Only female mosquitoes feed on animal blood; males do not.»"
         },
         {
           "yazi": "Erkekler kan emmez; çiçek özü ve bitki suyuyla beslenir.",
           "gorsel_fikri": "Photoreal: a male mosquito with feathery antennae sipping from a small garden flower at dusk",
-          "dayanak": "Wikipedia: «Both male and female mosquitoes feed on nectar, aphid honeydew, and plant juices, but in many species the females are also hematophagous»; «Only female mosquitoes require a blood meal»"
+          "dayanak": "UC IPM: «Only female mosquitoes feed on animal blood; males do not. Male mosquitoes use their proboscis only for sucking plant juices and other sources of sugar»; Wikipedia: «Both male and female mosquitoes feed on nectar, aphid honeydew, and plant juices»"
         },
         {
           "yazi": "Dişinin kana ihtiyacı var, çünkü bazı türlerde yumurta üretimi kana bağlı.",
           "gorsel_fikri": "Photoreal: engorged female resting on a wall, soft light, tiny egg raft on still water in background",
-          "dayanak": "Wikipedia: «In some of those species, a blood meal is essential for egg production»"
+          "dayanak": "Wikipedia: «In some of those species, a blood meal is essential for egg production»; UC IPM: «Female mosquitoes of nearly all species require blood… to nourish the large number of eggs» (metin çekinceli 'bazı türlerde' kaldı)"
         },
         {
-          "yazi": "Kaşıntıyı yapan da, ısırırken bıraktığı tükürüğü.",
+          "yazi": "Kaşıntıya da, ısırırken bıraktığı tükürük yol açabiliyor.",
           "gorsel_fikri": "Photoreal macro: proboscis piercing skin, a tiny droplet at the tip, reddened skin texture",
           "dayanak": "Wikipedia: «The mosquito's saliva is transferred to the host during the bite, and can cause an itchy rash»"
         },

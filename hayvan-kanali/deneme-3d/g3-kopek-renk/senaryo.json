@@ -16,7 +16,9 @@
   ],
   "kapsam": "Evcil köpek (Canis familiaris) genel olarak; ırk ve bireysel farklar iddia edilmedi. Sağlık/tedavi iddiası yok.",
   "kaynaklar": [
-    "Vikipedi (İngilizce) – Dog anatomy: en.wikipedia.org/wiki/Dog_anatomy (28 Kas 2026 açıldı) (AKC, VCA ve McGill sayfaları ağ kısıtı nedeniyle açılamadı; yazıya girmedi)"
+    "Vikipedi (İngilizce) – Dog anatomy: en.wikipedia.org/wiki/Dog_anatomy (28 Kas 2026 açıldı) (AKC, VCA ve McGill sayfaları ağ kısıtı nedeniyle açılamadı; yazıya girmedi)",
+    "PMC5717654 – Are dogs red–green colour blind?: pmc.ncbi.nlm.nih.gov/articles/PMC5717654/ (28 Kas 2026 açıldı): «dichromatic colour vision in canine species, which appears to be similar to that of human red–green colour blindness»; «two discrete cone subtypes»",
+    "PMC3730601: pmc.ncbi.nlm.nih.gov/articles/PMC3730601/ (28 Kas 2026 captcha, açılamadı; koordinatörün bilgi kontrolünden, iki koni / dikromatik görme)"
   ],
   "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
   "altyazi_stili": "kelime",
@@ -36,7 +38,7 @@
         {
           "yazi": "Gözünde iki tür renk hücresi var; sarıyı, maviyi ve grinin tonlarını görüyor.",
           "gorsel_fikri": "Photoreal: macro dog eye with soft reflection, then split-view of yellow and blue tones",
-          "dayanak": "Wikipedia: «dogs have only two types of cone photoreceptors, making them dichromats»; «visual world consists of yellows, blues and grays»"
+          "dayanak": "Wikipedia: «dogs have only two types of cone photoreceptors, making them dichromats»; «visual world consists of yellows, blues and grays»; PMC5717654: «presence of these two discrete cone subtypes indicates a potential dichromatic vision»"
         },
         {
           "yazi": "Kırmızıyla yeşili ayırt etmekte zorlanıyor.",
@@ -46,7 +48,7 @@
         {
           "yazi": "Bu, insandaki kırmızı-yeşil renk körlüğüne benziyor.",
           "gorsel_fikri": "Photoreal: side-by-side normal view and muted yellow-blue-gray view of the same garden",
-          "dayanak": "Wikipedia: «making their color vision equivalent to red–green color blindness in humans (deuteranopia)»"
+          "dayanak": "Wikipedia: «making their color vision equivalent to red–green color blindness in humans (deuteranopia)»; PMC5717654: «dichromatic colour vision… similar to that of human red–green colour blindness»"
         },
         {
           "yazi": "Yani senin gibi renkli görmüyor ama siyah-beyaz da görmüyor.",

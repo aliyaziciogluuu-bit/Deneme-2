@@ -1,7 +1,7 @@
 {
   "dikey": true,
   "baslik": "Kirpi Dikenlerini Fırlatmaz! 🦔 #shorts",
-  "aciklama": "İçinden Bak: kirpi dikenlerini fırlatır mı? Dikenler keratinle sertleşmiş, içi boş tüyler; kirpi tehdit hissedince yüzünü, bacaklarını ve karnını saklayıp dikenli bir top oluyor. Dikenler zehirli ya da kancalı değil ve kolay kopmuyor.\n\n#shorts #kirpi #bahçe #doğa #avludakikomşular",
+  "aciklama": "İçinden Bak: kirpi dikenlerini fırlatır mı? Dikenler keratinle sertleşmiş, içi boş tüyler; kirpi tehdit hissedince yüzünü, bacaklarını ve karnını saklayıp dikenli bir top oluyor. Dikenler zehirli ya da kancalı değil ve kolay kopmuyor. Dikenler deriye bir kıl gibi bağlı.\n\n#shorts #kirpi #bahçe #doğa #avludakikomşular",
   "etiketler": [
     "kirpi",
     "kirpi diken fırlatır mı",
@@ -16,7 +16,8 @@
   ],
   "kapsam": "Kirpiler (Erinaceinae) genel olarak değil, Wikipedia'nın genel kirpi tarifi; çöl türleri gibi istisnalar iddia edilmedi, bazı hafif çöl türlerinin farklı davranabildiği Wikipedia'da var ve videoya girmedi. Kirpiyi tutmayı/beslemeyi özendirmez.",
   "kaynaklar": [
-    "Vikipedi (İngilizce) – Hedgehog: en.wikipedia.org/wiki/Hedgehog (28 Kas 2026 açıldı) (San Diego Hayvanat Bahçesi ve Hedgehog Street sayfaları ağ kısıtı nedeniyle açılamadı; yazıya girmedi)"
+    "Vikipedi (İngilizce) – Hedgehog: en.wikipedia.org/wiki/Hedgehog (28 Kas 2026 açıldı) (San Diego Hayvanat Bahçesi ve Hedgehog Street sayfaları ağ kısıtı nedeniyle açılamadı; yazıya girmedi)",
+    "Animal Diversity Web – Erinaceus europaeus: animaldiversity.org/accounts/Erinaceus_europaeus/ (28 Kas 2026 açıldı)"
   ],
   "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
   "altyazi_stili": "kelime",
@@ -31,7 +32,7 @@
         {
           "yazi": "Kirpi dikenlerini fırlatmaz.",
           "gorsel_fikri": "Photoreal: hedgehog at night by a garden wall, rim light on spines, shallow depth of field",
-          "dayanak": "Başlık iddiası; Wikipedia Hedgehog: dikenler için «do not easily detach from their bodies» ve savunma olarak top olma"
+          "dayanak": "Başlık iddiası; Wikipedia Hedgehog: dikenler için «do not easily detach from their bodies» ve savunma olarak top olma; fırlatma mekanizması hiçbir kaynakta yok (ADW ve Vikipedi anatomi tarifi)"
         },
         {
           "yazi": "Dikenler, keratinle sertleşmiş, içi boş tüyler.",
@@ -39,25 +40,25 @@
           "dayanak": "Wikipedia: «spines, which are hollow hairs made stiff with keratin»"
         },
         {
-          "yazi": "Sen ürkütürsen yüzünü, bacaklarını ve karnını saklayıp dikenli bir top oluyor; sırtındaki iki büyük kas dikenleri yönlendiriyor.",
+          "yazi": "Sen ürkütürsen yüzünü, bacaklarını ve karnını saklayıp dikenli bir top oluyor; sırtını saran kas tabakası dikenleri dikleştiriyor.",
           "gorsel_fikri": "Photoreal: hedgehog slowly rolling into a tight ball, face tucked, spines rising, night garden",
-          "dayanak": "Wikipedia: «Hedgehogs roll into a tight spiny ball when threatened, tucking in the furry face, feet, and belly»; «The hedgehog's back contains two large muscles that direct the quills»"
+          "dayanak": "Wikipedia: «Hedgehogs roll into a tight spiny ball when threatened, tucking in the furry face, feet, and belly»; ADW: «they constriction the panniculus carnosus muscle… the muscles associated with each spine contract, leaving all of the hedgehog’s spines erect»"
         },
         {
           "yazi": "Dikenler zehirli değil, kancalı da değil; oklu kirpinin dikenleri gibi kolay kopmuyor.",
           "ses": "oklu kirpi",
           "gorsel_fikri": "Photoreal: macro of one smooth spine tip, no barbs, next to nothing detaching",
-          "dayanak": "Wikipedia: «Their spines are not poisonous or barbed and, unlike the quills of a porcupine, do not easily detach from their bodies»"
+          "dayanak": "Wikipedia: «Their spines are not poisonous or barbed and, unlike the quills of a porcupine, do not easily detach from their bodies» [YALNIZ VİKİPEDİ: 'oklu kirpi/kancalı değil' ifadesi başka kaynakla teyit edilmedi]"
         },
         {
-          "yazi": "Yavruluk dikenleri yetişkin dikenleriyle değişirken ya da hasta ve çok stresli kirpide diken dökülebilir; ama bu fırlatmak değil.",
+          "yazi": "Yavruluk dikenleri yetişkin dikenleriyle değişirken diken dökülür; hasta ya da çok stresli kirpide de dökülebilir; ama bu fırlatmak değil.",
           "gorsel_fikri": "Photoreal: a few loose spines lying on soil beside a calm hedgehog",
-          "dayanak": "Wikipedia: «the immature animal's spines normally fall out as they are replaced with adult spines»; «Spines can also shed when the animal is diseased or under extreme stress». 'Fırlatmak değil' çıkarımı: Wikipedia dikenlerin kolay kopmadığını yazar"
+          "dayanak": "Wikipedia: «the immature animal's spines normally fall out as they are replaced with adult spines»; «Spines can also shed when the animal is diseased or under extreme stress»; ADW: «These white adolescent spines are replaced by darker spines after about 1.5 days… adult spines replace the first two coats». 'Fırlatmak değil' = ANATOMİDEN ÇIKARIM (dikenler kas ve deriyle bağlı; fırlatan bir mekanizma kaynaklarda yok)"
         },
         {
-          "yazi": "Yani kirpi dikenlerini fırlatmaz; tehdit hissedince sessizce, dikenli bir top olup bekler.",
+          "yazi": "Yani kirpi dikenlerini fırlatmaz; çoğu kirpi tehdit hissedince dikenli bir top olup bekler.",
           "gorsel_fikri": "Loop: back to the night wall, the ball slowly unrolls and the hedgehog trots away",
-          "dayanak": "Cümle 1–5 özeti"
+          "dayanak": "Cümle 1–5 özeti; Wikipedia: «Some light-weight desert hedgehog species… rolling up only as a last resort» (bu yüzden 'çoğu kirpi')"
         }
       ]
     }
