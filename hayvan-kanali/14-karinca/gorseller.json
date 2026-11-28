@@ -81,9 +81,9 @@
   {
    "ad": "karinca_olu_tasir",
    "oran": "16:9",
-   "istem": "On a plain stone path in soft daylight, seen from the side at medium distance, a worker black garden ant (Lasius niger): glossy dark black-brown body, exactly three body parts (head, thorax, abdomen) joined by a narrow waist, exactly six legs attached to the thorax, three on each side, a pair of elbowed antennae, small dark eyes, no wings carrying a dead ant of the same kind in its jaws: the dead ant is intact, lies still and curled with its legs folded against its body, the living ant walks with its six legs on the ground, the pair is centered horizontally and fully inside the frame, soft warm light, softly blurred background, nothing bloody, gentle documentary tone.",
-   "aday": 3,
-   "not": "Canlı karınca ölü karıncayı çenesinde taşıyor. Canlıda 6 bacak yerde, ölünün bacakları katlı ve sağlam (yara/kan/parça yok). Toplam iki karınca; fazladan uzuv ya da üçüncü karınca varsa RET. RİSKLİ."
+   "istem": "On a plain stone path in soft daylight, seen from the side at medium distance, a worker black garden ant (Lasius niger): glossy dark black-brown body, exactly three body parts (head, thorax, abdomen) joined by a narrow waist, exactly six legs attached to the thorax, three on each side, a pair of elbowed antennae, small dark eyes, no wings, walking and carrying in its jaws a second ant of the very same black species and the very same size, lying on its back with all six legs folded and curled against its belly, its head, thorax and abdomen complete and intact, only these two ants in the whole scene, the pair is centered horizontally and fully inside the frame, soft warm light, softly blurred background, nothing bloody, gentle documentary tone.",
+   "aday": 2,
+   "not": "Canlı siyah karınca, aynı türden sırtüstü, bacakları karna kıvrılmış ölü karıncayı çenesinde taşıyor. Ölünün baş-göğüs-karın tam ve canlıyla aynı boyda; et/kuru böcek parçası gibi görünürse RET. Canlıda 6 bacak yerde. Sahnede yalnız iki karınca. RİSKLİ; s1 Shorts ilk karesi ve olu_tasir_k klibi."
   },
   {
    "ad": "plinius_parsomen",
@@ -123,9 +123,9 @@
   {
    "ad": "arjantin_karincasi",
    "oran": "16:9",
-   "istem": "Close side view of an Argentine ant worker (Linepithema humile): small smooth uniformly medium-brown body, exactly three body parts (head, thorax, abdomen) with a narrow waist, exactly six legs, three on each side, a pair of elbowed antennae, no wings, standing on a pale stone surface, centered horizontally and fully inside the frame, small dark eyes, soft warm light, softly blurred garden background.",
+   "istem": "Side view only of an Argentine ant worker (Linepithema humile): small smooth body in one single uniform light milk-chocolate brown tone, the abdomen is not darker than the rest of the body, not orange, not yellow, not black, exactly three body parts (head, thorax, abdomen) with a narrow waist, exactly six legs, three on each side, a pair of elbowed antennae, no wings, standing on a pale stone surface, centered horizontally and fully inside the frame, small dark eyes, soft warm light, softly blurred garden background.",
    "aday": 2,
-   "not": "Arjantin karıncası: küçük, düz açık-orta kahverengi, parlak değil. 6 bacak, dirsekli anten. Siyah çizildiyse ya da sarımsı saydamsa RET (diğer türlerle karışmasın)."
+   "not": "Arjantin karıncası: süt çikolatası renginde açık kahverengi, tek tonlu, karın gövdeden koyu değil, turuncu/sarı/siyah değil. Yalnız yan görünüş. 6 bacak, dirsekli anten."
   },
   {
    "ad": "ates_karincasi",
@@ -242,9 +242,9 @@
   {
    "ad": "termit_isci_yakin",
    "oran": "16:9",
-   "istem": "Close side view macro of a termite worker: soft pale cream-white body with a rounded head, no narrow waist (thorax and abdomen join broadly in one soft oblong body), exactly six short legs, three on each side, a pair of short straight antennae made of tiny round beads with no elbow, no wings, on a piece of old pale wood, centered horizontally and fully inside the frame, the broad soft waistless body and the short bead-like straight antennae clearly visible, soft warm light, softly blurred background.",
-   "aday": 3,
-   "not": "Termit işçisi: krem-beyaz yumuşak, kalın bel (ince bel YOK), antenler düz ve boncuklu (dirsek YOK), 6 kısa bacak. Karınca gibi çizildiyse RET (videonun ana ayrımı bu)."
+   "istem": "Close side view macro of a termite worker: cream-white soft body, the head, thorax and abdomen are all the same thickness forming one plain smooth cylinder with no waist line at all, exactly six short legs, three on each side, a pair of short straight antennae that look like strings of tiny round beads, no wings, on a piece of old pale wood, centered horizontally and fully inside the frame, soft warm light, softly blurred background.",
+   "aday": 2,
+   "not": "Termit işçisi: krem-beyaz, baş-göğüs-karın aynı kalınlıkta düz silindir, bel çizgisi yok, antenler kısa düz boncuk dizisi, 6 kısa bacak. Karınca gibi (bel, dirsekli anten) çizildiyse RET."
   },
   {
    "ad": "karinca_termit_kiyas",

@@ -28,7 +28,7 @@
     },
     {
      "yazi": "Karıncalar canlıyla ölüyü kokudan ayırıyor.",
-     "gorsel": "karinca_koku_yakin",
+     "gorsel": "karinca_yakin_isirik",
      "x": 0.5,
      "aw": 0.6,
      "ay": 0.55
@@ -41,7 +41,7 @@
     },
     {
      "yazi": "Bütün karıncalar aynı işarete mi bakıyor?",
-     "gorsel": "karinca_iki_isaret",
+     "gorsel": "iki_tur_tezgah",
      "x": 0.5
     },
     {

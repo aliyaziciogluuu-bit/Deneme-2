@@ -3,16 +3,16 @@
  "cekimler": [
   {
    "n": 1,
-   "gorsel": "tezgah_tek_karinca",
+   "gorsel": "kapak_igne",
    "a": [
     0.5,
     0.5,
     1
    ],
    "b": [
-    0.47,
-    0.46,
-    0.78
+    0.68,
+    0.5,
+    0.55
    ],
    "klip": "tezgah_tek_k"
   },
@@ -120,16 +120,16 @@
   },
   {
    "n": 2,
-   "gorsel": "yol_catal_geri",
+   "gorsel": "kapak_bos_yol",
    "a": [
     0.5,
     0.5,
     1
    ],
    "b": [
-    0.47,
-    0.46,
-    0.78
+    0.38,
+    0.52,
+    0.5
    ]
   },
   {
@@ -207,7 +207,7 @@
   },
   {
    "n": 1,
-   "gorsel": "yuva_giris_temiz",
+   "gorsel": "karinca_ahsap_toz",
    "a": [
     0.5,
     0.5,
@@ -221,7 +221,7 @@
   },
   {
    "n": 1,
-   "gorsel": "karinca_koku_yakin",
+   "gorsel": "karinca_yakin_isirik",
    "a": [
     0.5,
     0.5,
@@ -249,7 +249,7 @@
   },
   {
    "n": 1,
-   "gorsel": "karinca_iki_isaret",
+   "gorsel": "iki_tur_tezgah",
    "a": [
     0.5,
     0.5,
@@ -278,16 +278,16 @@
   },
   {
    "n": 1,
-   "gorsel": "yuva_giris_temiz",
+   "gorsel": "karinca_olu_tasir",
    "a": [
     0.5,
     0.5,
     1
    ],
    "b": [
-    0.53,
-    0.46,
-    0.78
+    0.5,
+    0.5,
+    0.7
    ]
   },
   {
@@ -449,16 +449,16 @@
   },
   {
    "n": 1,
-   "gorsel": "kralice_yasli",
+   "gorsel": "kapak_kralice",
    "a": [
     0.5,
     0.5,
     1
    ],
    "b": [
-    0.53,
-    0.46,
-    0.78
+    0.68,
+    0.56,
+    0.6
    ]
   },
   {
@@ -549,7 +549,7 @@
   },
   {
    "n": 1,
-   "gorsel": "karinca_termit_kiyas",
+   "gorsel": "kasif_kirinti",
    "a": [
     0.5,
     0.5,
@@ -733,35 +733,7 @@
   },
   {
    "n": 2,
-   "gorsel": "kapali_kaplar",
-   "a": [
-    0.5,
-    0.5,
-    1
-   ],
-   "b": [
-    0.53,
-    0.46,
-    0.78
-   ]
-  },
-  {
-   "n": 1,
-   "gorsel": "catlak_kapat",
-   "a": [
-    0.5,
-    0.5,
-    1
-   ],
-   "b": [
-    0.47,
-    0.46,
-    0.78
-   ]
-  },
-  {
-   "n": 1,
-   "gorsel": "firavun_bolunme",
+   "gorsel": "mutfak_sabah",
    "a": [
     0.5,
     0.5,
@@ -789,7 +761,35 @@
   },
   {
    "n": 1,
-   "gorsel": "tezgah_tek_karinca",
+   "gorsel": "firavun_bolunme",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kent_ev_pencere",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kasif_karinca_yol",
    "a": [
     0.5,
     0.5,
