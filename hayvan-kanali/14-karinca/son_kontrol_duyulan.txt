@@ -63,7 +63,7 @@
 062 fark=0 | Önce yiyeceği ve suyu kes: evcil hayvan mamasını da kapalı kapta sakla. || Önce yiyeceği ve suyu kes. Evcil hayvan mamasını da kapalı kapta sakla.
 063 fark=0 | Kırıntıyı ve dökülenleri süpürüp sil, sızıntıları onar. || Kırıntıyı ve dökülenleri süpürüp sil, sızıntıları onar.
 064 fark=0 | Çatlakları kapat; bitkileri evin temelinden uzak tut. || Çatlakları kapat, bitkileri evin temelinden uzak tut.
-065 fark=2 | Firavun karıncası olduğunu düşünüyorsan sprey sıkma; sprey bu türü dağıtıp koloniyi bölebiliyor. || Firavun karıncası olduğunu düşünüyorsan spray sıkma, spray bu türü dağıtıp koloniyi bölebiliyor. || large-v3: Firavun karıncası olduğunu düşünüyorsan sprey sıkma. Sprey bu türü dağıtıp koloniyi bölebiliyor.
+065 fark=0 | Firavun karıncası olduğunu düşünüyorsan sprey sıkma; sprey bu türü dağıtıp koloniyi bölebiliyor. || Firavun karıncası olduğunu düşünüyorsan spray sıkma. Spray bu türü dağıtıp koloniyi bölebiliyor.
 066 fark=0 | Bize göre bütün önlemlere rağmen karıncalar duvarın içinden gelmeye devam ediyorsa bir uzmandan yardım almak gerekir. || Bize göre bütün önlemlere rağmen karıncalar duvarın içinden gelmeye devam ediyorsa bir uzmandan yardım almak gerekir.
 067 fark=0 | Özetle karınca ısırabilir; birçok tür sokar ya da kimyasal püskürtür, ama Vikipedi'ye göre firavun karıncasının iğnesi işlevsiz. || Özetle karınca ısırabilir, birçok tür sokar ya da kimyasal püskürtür ama Wikipedia'ya göre firavun karıncasının iğnesi işlevsiz.
 068 fark=0 | Sıra, yiyeceği bulan karıncanın koku izinden doğar; ölü taşımak da bir temizlik davranışıdır. || Sıra, yiyeceği bulan karıncanın koku izinden doğar. Ölü taşımak da bir temizlik davranışıdır.

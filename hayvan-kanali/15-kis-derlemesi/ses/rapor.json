@@ -47,5 +47,229 @@
   "hata": 0,
   "sure": 7.4,
   "uygun": true
+ },
+ "007": {
+  "yazi": "Kasım gelince kirpi, yaprak ya da kütük yığınından yaptığı yatağına çekiliyor.",
+  "duyulan": "Kasım gelince kirpi, yaprak ya da kütük yağınından yaptığı yatağına çekiliyor.",
+  "hata": 1,
+  "sure": 4.42,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Britanya'daki bir hayvan koruma derneğine göre kirpi, havaya bağlı olarak ekim ya da kasımda kış uykusuna giriyor.",
+  "duyulan": "Britanya'daki bir hayvan koruma derneğine göre kirpi havaya bağlı olarak ekim ya da kasında kış uykusuna giriyor.",
+  "hata": 1,
+  "sure": 6.22,
+  "uygun": true
+ },
+ "009": {
+  "yazi": "Kışın ne yiyor?",
+  "duyulan": "Kışın ne yiyor?",
+  "hata": 0,
+  "sure": 0.88,
+  "uygun": true
+ },
+ "010": {
+  "yazi": "Kış boyunca, yaz boyunca biriktirdiği yağ depolarıyla yaşıyor.",
+  "duyulan": "kış boyunca, yaz boyunca biriktirdiği yağ depolarıyla yaşıyor.",
+  "hata": 0,
+  "sure": 3.28,
+  "uygun": true
+ },
+ "011": {
+  "yazi": "Böyle bir yanlışı her hafta düzeltiyoruz; sıradakini kaçırmamak için abone ol.",
+  "duyulan": "Böyle bir yanlışı her hafta düzeltiyoruz. Sıradakini kaçırmamak için abone ol.",
+  "hata": 0,
+  "sure": 4.42,
+  "uygun": true
+ },
+ "012": {
+  "yazi": "Salı ve cumartesi akşamı yeni komşu geliyor.",
+  "duyulan": "Salı ve Cumartesi akşamı yeni komşu geliyor.",
+  "hata": 0,
+  "sure": 2.42,
+  "uygun": true
+ },
+ "013": {
+  "yazi": "Uyku da kesintisiz değil: Avrupa kirpisinin çoğu en az bir kez uyanıp yuvasını taşıyor.",
+  "duyulan": "Uyku da kesintisiz değil, Avrupa kirpisinin çoğu en az bir kez uyanıp yuvasını taşıyor.",
+  "hata": 0,
+  "sure": 5.38,
+  "uygun": true
+ },
+ "014": {
+  "yazi": "Vikipedi'ye göre Avrupa kirpilerinde en sık ölüm nedeni açlık; çoğu zaman da kış uykusu sırasında oluyor.",
+  "duyulan": "Wikipedia'ya göre Avrupa kirpilerinde en sık ölüm nedeni açlık, çoğu zamanda kış uykusu sırasında oluyor.",
+  "hata": 0,
+  "sure": 5.9,
+  "uygun": true
+ },
+ "015": {
+  "yazi": "Türkiye'de yakalanıp gözlenen bir kirpi, ekimde yuvasındaki yemi yemeyi bıraktı; ertesi yıl nisanda yeniden yemeye başladı.",
+  "duyulan": "Türkiye'de yakalanıp gözlenen bir kirpi, Ekim'de yuvasındaki yemi yemeği bıraktı, ertesi yıl Nisan'da yeniden yemeye başladı.",
+  "hata": 1,
+  "sure": 7.2,
+  "uygun": true
+ },
+ "016": {
+  "yazi": "Yarasalar kışı nasıl geçiriyor?",
+  "duyulan": "Yarasalar kışı nasıl geçiriyor?",
+  "hata": 0,
+  "sure": 1.66,
+  "uygun": true
+ },
+ "017": {
+  "yazi": "Yarasa da benzer yolda: böcekler azalınca soğuk ve sessiz bir yere çekiliyor.",
+  "duyulan": "yarasa da benzer yolda. Böcekler azalınca soğuk ve sessiz bir yere çekiliyor.",
+  "hata": 0,
+  "sure": 4.7,
+  "uygun": true
+ },
+ "018": {
+  "yazi": "Ilıman bölgelerdeki yarasa türleri, sonbahar yaklaşırken kış uykusu yerlerinin çevresinde uçuşup toplanabiliyor.",
+  "duyulan": "ılımam bölgelerdeki yara satürleri sonbahar yaklaşırken kış uykusu yerlerinin çevresinde uçuşup toplanabiliyor.",
+  "hata": 3,
+  "sure": 6.38,
+  "uygun": false
+ },
+ "019": {
+  "yazi": "Türkiye'deki yarasa türlerinin çoğunun kış uykusu için mağaraları seçtiği yazılıyor.",
+  "duyulan": "Türkiye'deki yara satürlerinin çoğunun kış uykusu için mağaraları seçtiği yazılıyor.",
+  "hata": 0,
+  "sure": 4.68,
+  "uygun": true
+ },
+ "020": {
+  "yazi": "Kış uykusundaki yarasayı uyandırırsan ne olur?",
+  "duyulan": "Kış uykusundaki yarasayı uyandırırsan ne olur?",
+  "hata": 0,
+  "sure": 2.2,
+  "uygun": true
+ },
+ "021": {
+  "yazi": "Britanya'daki yarasa koruma derneğine göre uyandırılan yarasa çok enerji harcıyor, yağ kaybı açlığa yol açabiliyor.",
+  "duyulan": "Britanya'daki yarasa koruma derneğine göre uyandırılan yarasa çok enerji harcıyor. Yağ kaybı açlığa yol açabiliyor.",
+  "hata": 0,
+  "sure": 6.78,
+  "uygun": true
+ },
+ "022": {
+  "yazi": "Kış ilerledikçe yağı azalan yarasa, ılık gecelerde yiyecek ve su aramak için sığınağından çıkabiliyor.",
+  "duyulan": "Kış ilerledikçe yağı azalan yarasa, ılık gecelerde yiyecek ve su aramak için sığınağından çıkabiliyor.",
+  "hata": 0,
+  "sure": 5.61,
+  "uygun": true
+ },
+ "023": {
+  "yazi": "Bazı yarasa dişileri sonbaharda çiftleşiyor, ama döllenmeyi kış sonuna erteliyor.",
+  "duyulan": "Bazı yarasa dişileri sonbaharda çiftleşiyor ama dörlenmeyi kış sonuna erteliyor.",
+  "hata": 1,
+  "sure": 4.42,
+  "uygun": true
+ },
+ "024": {
+  "yazi": "Saçağın altındaki yuva boş; peki kırlangıç şimdi nerede?",
+  "duyulan": "Saçağın altındaki yuva boş. Peki kırlangıç şimdi nerede?",
+  "hata": 0,
+  "sure": 3.94,
+  "uygun": true
+ },
+ "025": {
+  "yazi": "Güney Afrika'da kışlayan kırlangıçlar, Avrasya'nın çok geniş bir bölgesinden gelmiş.",
+  "duyulan": "Güney Afrika'da kışlayan kırlangıçlar Avrasya'nın çok geniş bir bölgesinden gelmiş.",
+  "hata": 0,
+  "sure": 4.74,
+  "uygun": true
+ },
+ "026": {
+  "yazi": "Vikipedi'ye göre Güney Afrika'daki tek bir kamışlıkta üç milyondan fazla kırlangıç geceliyor.",
+  "duyulan": "Wikipedia'ya göre Güney Afrika'daki tek bir kamışlıkta 3 milyondan fazla kırlangıç geceliyor.",
+  "hata": 0,
+  "sure": 5.16,
+  "uygun": true
+ },
+ "027": {
+  "yazi": "Kırlangıçlar her yıl aynı kışlağa dönme eğiliminde.",
+  "duyulan": "Kırlangıçlar her yıl aynı kışlığa dönme eğiliminde.",
+  "hata": 1,
+  "sure": 2.86,
+  "uygun": true
+ },
+ "028": {
+  "yazi": "Peki hepsi gidiyor mu?",
+  "duyulan": "Peki, hepsi gidiyor mu?",
+  "hata": 0,
+  "sure": 1.1,
+  "uygun": true
+ },
+ "029": {
+  "yazi": "Türkiye'deki bir araştırma, kaya kırlangıcının kışı Akdeniz kıyılarında geçirdiğini yazıyor.",
+  "duyulan": "Türkiye'deki bir araştırma, kaya kırlangıcının kışı Akdeniz kıyılarında geçirdiğini yazıyor.",
+  "hata": 0,
+  "sure": 4.92,
+  "uygun": true
+ },
+ "030": {
+  "yazi": "Vikipedi'ye göre güney Türkiye'den İsrail'e kadar yaşayan alt tür de kısmen yerleşik.",
+  "duyulan": "Wikipedia'ya göre, Güney Türkiye'den İsrail'e kadar yaşayan alt türde kısmen yerleşik.",
+  "hata": 0,
+  "sure": 5.0,
+  "uygun": true
+ },
+ "031": {
+  "yazi": "Kuşların büyük çoğunluğu kış uykusuna yatmıyor; kırlangıç da öyle.",
+  "duyulan": "Kuşların büyük çoğunluğu kış uykusuna yatmıyor. Kırlangıç da öyle.",
+  "hata": 0,
+  "sure": 3.9,
+  "uygun": true
+ },
+ "032": {
+  "yazi": "Vikipedi'ye göre bilinen tek istisna, Amerika'da yaşayan küçük bir gece kuşu; haftalarca, aylarca hareketsiz kalabiliyor.",
+  "duyulan": "Wikipedia'ya göre bilinen tek istisna, Amerika'da yaşayan küçük bir gece kuşu. Haftalarca, aylarca hareketsiz kalabiliyor.",
+  "hata": 0,
+  "sure": 7.52,
+  "uygun": true
+ },
+ "033": {
+  "yazi": "Yağmurdan sonra çıkan semender kışı nerede geçiriyor?",
+  "duyulan": "Yağmurdan sonra çıkan semender kışı nerede geçiriyor?",
+  "hata": 0,
+  "sure": 3.04,
+  "uygun": true
+ },
+ "034": {
+  "yazi": "Semenderlerin birçok türü, kış boyunca çürüyen kütüklerin içine ve altına sığınıyor.",
+  "duyulan": "Semenderlerin birçok türü kış boyunca çürüyen kütüklerin içine ve altına sığınıyor.",
+  "hata": 0,
+  "sure": 5.68,
+  "uygun": true
+ },
+ "035": {
+  "yazi": "Türkiye'de yaşayan Yakın Doğu ateş semenderi, üremesini kışın serin aylarına denk getiriyor.",
+  "duyulan": "Türkiye'de yaşayan yakın doğu ateş semenleri üremesini kışın serin aylarına denk getiriyor.",
+  "hata": 1,
+  "sure": 5.74,
+  "uygun": true
+ },
+ "036": {
+  "yazi": "Yumurtanın döllenmesiyle yavruların suya bırakılması arasında yaklaşık bir yıl geçebiliyor.",
+  "duyulan": "yumurtanın döllenmesi ile yavruların suya bırakılması arasında yaklaşık bir yıl geçebiliyor.",
+  "hata": 0,
+  "sure": 5.78,
+  "uygun": true
+ },
+ "037": {
+  "yazi": "Dişi birkaç havuzu geziyor ve içinde büyük semender larvası olmayanları seçiyor.",
+  "duyulan": "dişi birkaç havuzu geziyor ve içinde büyük semender larvası olmayanları seçiyor.",
+  "hata": 0,
+  "sure": 5.24,
+  "uygun": true
+ },
+ "038": {
+  "yazi": "Kara kurbağası kışı toprakta bir oyukta, bazen bodrumda, çoğu zaman kalabalık bir grupla geçiriyor.",
+  "duyulan": "Kara kurbağası kışı toprakta bir uyukta, bazen bodrumda çoğu zaman kalabalık bir grupla geçiriyor.",
+  "hata": 1,
+  "sure": 6.8,
+  "uygun": true
  }
 }

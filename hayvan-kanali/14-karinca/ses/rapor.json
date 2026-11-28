@@ -456,10 +456,11 @@
  },
  "065": {
   "yazi": "Firavun karıncası olduğunu düşünüyorsan sprey sıkma; sprey bu türü dağıtıp koloniyi bölebiliyor.",
-  "duyulan": "Firavun karıncası olduğunu düşünüyorsan spray sıkma, spray bu türü dağıtıp koloniyi bölebiliyor.",
-  "hata": 2,
-  "sure": 5.21,
-  "uygun": false
+  "duyulan": "Firavun karıncası olduğunu düşünüyorsan, spray sıkma. Spray bu türü dağıtıp koloniyi bölebiliyor.",
+  "hata": 0,
+  "sure": 5.54,
+  "uygun": true,
+  "tek_basina": true
  },
  "066": {
   "yazi": "Bize göre bütün önlemlere rağmen karıncalar duvarın içinden gelmeye devam ediyorsa bir uzmandan yardım almak gerekir.",
