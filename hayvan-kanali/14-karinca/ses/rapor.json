@@ -1,0 +1,51 @@
+{
+ "000": {
+  "yazi": "Sabah mutfağa giriyorsun ve tezgâhta tek bir karınca görüyorsun.",
+  "duyulan": "Sabah mutfağa giriyorsun ve tezgahta tek bir karınca görüyorsun.",
+  "hata": 0,
+  "sure": 3.48,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Birkaç dakika sonra aynı yerde upuzun bir sıra var.",
+  "duyulan": "birkaç dakika sonra aynı yerde up uzun bir sıra var.",
+  "hata": 0,
+  "sure": 2.96,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Karınca ısırır mı?",
+  "duyulan": "Karınca ısırır mı?",
+  "hata": 0,
+  "sure": 0.96,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Karınca ısırabilir; birçok tür ayrıca sokuyor ya da kimyasal püskürtüyor.",
+  "duyulan": "Karınca ısırabilir. Birçok tür ayrıca sokuyor ya da kimyasal püskürtüyor.",
+  "hata": 0,
+  "sure": 4.2,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Vikipedi'ye göre evlerde sorun çıkaran firavun karıncasının iğnesi işlevsiz.",
+  "duyulan": "Wikipedia'ya göre evlerde sorun çıkaran firavun karıncasının iğnesi işlevsiz.",
+  "hata": 0,
+  "sure": 4.58,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Peki tek bir karınca bütün sırayı nasıl çağırdı?",
+  "duyulan": "Peki tek bir karınca bütün sırayı nasıl çağırdı?",
+  "hata": 0,
+  "sure": 2.88,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Önce sırayı çağıran kokuyu, sonra ölüleri neden taşıdıklarını göreceksin.",
+  "duyulan": "Önce sırayı çağıran kokuyu, sonra ölüleri neden taşıdıklarını göreceksin.",
+  "hata": 0,
+  "sure": 4.14,
+  "uygun": true
+ }
+}
