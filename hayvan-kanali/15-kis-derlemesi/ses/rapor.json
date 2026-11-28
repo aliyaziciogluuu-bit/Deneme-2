@@ -467,5 +467,181 @@
   "hata": 0,
   "sure": 3.66,
   "uygun": true
+ },
+ "067": {
+  "yazi": "Kışın bahçende bir hayvan buldun; ilk soru, o hayvanın uyuyor mu yoksa zor durumda mı olduğu.",
+  "duyulan": "Kışın bahçende bir hayvan buldun. İlk soru o hayvanın uyuyor mu yoksa zor durumda mı oldu?",
+  "hata": 1,
+  "sure": 5.28,
+  "uygun": true
+ },
+ "068": {
+  "yazi": "Britanya'daki bir hayvan koruma derneğine göre yaprak, kütük ve kompost yığınlarında kirpi yatıyor olabilir.",
+  "duyulan": "Britanya'daki bir hayvan koruma derneğine göre yaprak, kütük ve kompost yayınlarında kirpi yatıyor olabilir.",
+  "hata": 1,
+  "sure": 6.16,
+  "uygun": true
+ },
+ "069": {
+  "yazi": "Aynı dernek, yakmadan önce yığını elle yeniden yığmayı en güvenli yol olarak öneriyor.",
+  "duyulan": "Aynı dernek, yakmadan önce yığını elle yeniden yığmayı en güvenli yol olarak öneriyor.",
+  "hata": 0,
+  "sure": 5.0,
+  "uygun": true
+ },
+ "070": {
+  "yazi": "Kapısı hep açık duran bir barakayı kapatma; içinde kirpi yuvası olabilir.",
+  "duyulan": "Kapısı hep açık duran bir baraka'yı kapatma, içinde kirpi yuvası olabilir.",
+  "hata": 0,
+  "sure": 3.78,
+  "uygun": true
+ },
+ "071": {
+  "yazi": "Uyuyan bir kirpi ya da yarasa görürsen, bize göre en iyi yardım onu uyandırmamak.",
+  "duyulan": "Uyuyan bir kirpi ya da yarasa görürsen bize göre en iyi yardım onu uyandırmamak.",
+  "hata": 0,
+  "sure": 4.76,
+  "uygun": true
+ },
+ "072": {
+  "yazi": "Yarasa bulursan ne yapmalı?",
+  "duyulan": "Yarasa bulursan ne yapmalı?",
+  "hata": 0,
+  "sure": 1.42,
+  "uygun": true
+ },
+ "073": {
+  "yazi": "Yerde ya da açıkta duran bir yarasa yaralı ya da bitkin olabilir.",
+  "duyulan": "yerde ya da açıkta duran bir yarasa, yaralı ya da bitkin olabilir.",
+  "hata": 0,
+  "sure": 3.6,
+  "uygun": true
+ },
+ "074": {
+  "yazi": "Britanya'daki yarasa koruma derneği, onu doğrudan doğaya bırakmamayı öneriyor.",
+  "duyulan": "Britanya'daki Yarasa Koruma Derneği onu doğrudan duaya bırakmamayı öneriyor.",
+  "hata": 1,
+  "sure": 4.56,
+  "uygun": true
+ },
+ "075": {
+  "yazi": "Bize göre yarasaya çıplak elle dokunma; çocukları ve evcil hayvanları da uzak tut.",
+  "duyulan": "Bize göre yarasaya çıplak elle dokunma. Çocukları ve evcili arvanları da uzak tut.",
+  "hata": 1,
+  "sure": 4.14,
+  "uygun": true
+ },
+ "076": {
+  "yazi": "Dünya Sağlık Örgütü'ne göre şüpheli bir hayvan ısırır ya da tırmalarsa, yarayı sabunlu suyla yıka.",
+  "duyulan": "Dünya sağlık örgütüne göre şüpheli bir hayvan ısırır ya da tırmalarsa yarayı sabunlu su ile yıka.",
+  "hata": 0,
+  "sure": 5.5,
+  "uygun": true
+ },
+ "077": {
+  "yazi": "En az on beş dakika yıka ve ardından bir sağlık kuruluşuna başvur.",
+  "duyulan": "En az 15 dakika yıka ve ardından bir sağlık kuruluşuna başvur.",
+  "hata": 0,
+  "sure": 3.64,
+  "uygun": true
+ },
+ "078": {
+  "yazi": "Britanya'daki dernek, gündüz soğuk havada ortalıkta dolaşan bir kirpinin hasta ya da yaralı olabileceğini yazıyor.",
+  "duyulan": "Britanya'daki dernek, gündüz soğuk havada ortalıkta dolaşan bir kirpinin hasta ya da yaralı olabileceğini yazıyor.",
+  "hata": 0,
+  "sure": 5.94,
+  "uygun": true
+ },
+ "079": {
+  "yazi": "Aynı dernek, yuvasını değiştiren kirpinin de görülebileceğini söylüyor; bu yüzden önce uzaktan bir süre izle.",
+  "duyulan": "Aynı dernek, yuvasını değiştiren kirpinin de görülebileceğini söylüyor. Bu yüzden önce uzaktan bir süre izle.",
+  "hata": 0,
+  "sure": 5.96,
+  "uygun": true
+ },
+ "080": {
+  "yazi": "Yalpalayan, daire çizen ya da çok halsiz bir kirpinin de yardıma ihtiyacı olabilir; dernek bunu belirtiyor.",
+  "duyulan": "Yalpalayan, daire çizen ya da çok halsiz bir kirpinin de yardıma ihtiyacı olabilir. Dernek bunu belirtiyor.",
+  "hata": 0,
+  "sure": 5.74,
+  "uygun": true
+ },
+ "081": {
+  "yazi": "Britanya'daki dernek, elma büyüklüğündeki, yani üç yüz gramdan hafif bir yavru kirpinin kışı özel bakım olmadan geçiremeyeceğini yazıyor.",
+  "duyulan": "Britanya'daki dernek elma büyüklüğündeki yani 300 gramdan hafif bir yavru kirpinin kışı özel bakım olmadan geçiremeyeceğini yazıyor.",
+  "hata": 0,
+  "sure": 7.76,
+  "uygun": true
+ },
+ "082": {
+  "yazi": "Kalın eldiven ya da kalın havlu, delikli bir kutu ve havluya sarılı bir sıcak su şişesi hazırla.",
+  "duyulan": "Kalın eldiven ya da kalın havlu, delikli bir kutu ve havluya sarılı bir sıcak su şişesi hazırla.",
+  "hata": 0,
+  "sure": 5.19,
+  "uygun": false,
+  "not": "sonu kesik (son ses yarıda)"
+ },
+ "083": {
+  "yazi": "Kirpiyi gereğinden uzun elde tutma; kutuya koyup bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış.",
+  "duyulan": "Kirpiği gereğinden uzun elde tutma, kutuya koyup bölgendeki doğa korumağı ve Milli Parklar Şube Müdürlüğüne danış.",
+  "hata": 1,
+  "sure": 6.5,
+  "uygun": true
+ },
+ "084": {
+  "yazi": "Eldivensiz tutma: dernek, kirpilerin deri mantarı ve salmonella taşıyabildiğini yazıyor.",
+  "duyulan": "Eldivensiz tutma, dernek kirpilerin deri mantarı ve salmonella taşıyabildiğini yazıyor.",
+  "hata": 0,
+  "sure": 4.92,
+  "uygun": true
+ },
+ "085": {
+  "yazi": "İşin bitince eldiveni çıkar ve ellerini yıka.",
+  "duyulan": "işin bitince eldiveni çıkar ve ellerini yıka.",
+  "hata": 0,
+  "sure": 2.34,
+  "uygun": true
+ },
+ "086": {
+  "yazi": "Kirpiye süt ya da ekmek verme.",
+  "duyulan": "Kirpiye süt ya da ekmek verme.",
+  "hata": 0,
+  "sure": 1.6,
+  "uygun": true
+ },
+ "087": {
+  "yazi": "Kurbağa bulursan ne yapmalı?",
+  "duyulan": "Kurbağı bulursan ne yapmalı?",
+  "hata": 1,
+  "sure": 1.38,
+  "uygun": false
+ },
+ "088": {
+  "yazi": "Hasta ya da yaralı bir kurbağayı çıplak elle tutma; üstüne delikli bir kutu kapat, altına karton kaydır.",
+  "duyulan": "Hasta ya da yaralı bir kurbağayı çıplak elle tutma. Üstüne delikli bir kutu kapat, altına karton kaydır.",
+  "hata": 0,
+  "sure": 6.34,
+  "uygun": true
+ },
+ "089": {
+  "yazi": "Kutuya nemli kâğıt havlu ser; gazete kâğıdı kullanma, mürekkep zarar verebilir.",
+  "duyulan": "Kutuya nemli kağıt havlu ser. Gazete kağıdı kullanma, mürekkep zarar verebilir.",
+  "hata": 0,
+  "sure": 4.92,
+  "uygun": true
+ },
+ "090": {
+  "yazi": "Kararsız kalırsan bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış.",
+  "duyulan": "Kararsız kalırsan, Bölgendeki Doğa Koruma ve Milli Parklar Şube Müdürlüğüne danış.",
+  "hata": 0,
+  "sure": 4.92,
+  "uygun": true
+ },
+ "091": {
+  "yazi": "Bu video tıbbi tavsiye yerine geçmez; ısırık ya da belirti varsa karar sağlık kuruluşuna ve hekime düşer.",
+  "duyulan": "Bu video tıbbi tavsiye yerine geçmez, ısırık ya da belirti varsa karar sağlık kuruluşuna ve hekime düşer.",
+  "hata": 0,
+  "sure": 6.98,
+  "uygun": true
  }
 }
