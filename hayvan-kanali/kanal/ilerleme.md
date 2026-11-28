@@ -86,3 +86,9 @@ Hedef (YouTube İş Ortağı Programı): **1.000 abone** + son 12 ayda **4.000 s
 
 ## 28 Kasım – YPP sayacı düzeltmesi
 Kanal sahibi: Gelir sekmesi uygunluk ekranı **410 abone** gösteriyor. YouTube'un kendi paneli tanıtım abonelerini de şarta sayıyor (önceki "sayılmaz" varsayımı panel tarafından çürütüldü). Abone şartı için kalan: 90. Asıl darboğaz: 3 Mn geçerli Shorts görüntülemesi (90 gün) ya da 3.000 geçerli izlenme saati (365 gün) — tanıtım izlenmeleri bunlara sayılmıyor.
+
+## 28 Kasım 16:10 – kurbağa-göz 3D Shorts ilk 41 dk (kanal sahibinin Studio ekranı)
+- "Kurbağa Yutarken Gözlerini İçeri Çekiyor!" (15:30, yükseltilmiş biçim + yumuşak efekt): ilk 41 dk **17 görüntüleme**; son 10 kısa video içinde 6. sıra.
+- Karşılaştırma (ilk 41 dk): geko 3D "Kertenkele Tavandan…" 431, "Kanla Besleniyorsa…" 391, sağır yılan 150, kirpi elma 32, yumurtlamayan kertenkele 22, göz kırpamıyor 3, kirpi süt 1, yarasa s1/s2 0.
+- Eğri: ilk ~13 dk'da 17'ye çıkıp 40. dk'ya kadar düz (ilk deneme kitlesinden sonra akış durdu). Trafik %76,5 Shorts akışı, %11,8 harici (Studio), %5,9 göz atma, %5,9 arama. İzlenme süresinin %61,6'sı abonelerden.
+- Yorum: yarasa (0) ve göz kırpamıyor (3) ile karşılaştırınca yükseltilmiş biçim akışa girebildi, ama geko seviyesinin çok altında. Düzleşme, ilk kitlede kaydırıp geçme oranının yüksek olabileceğini düşündürüyor; Etkileşim sekmesindeki "izlemeye devam / kaydırıp geçme" verisi gelmeden neden söylenemez. Geko 27 Kas'ta tanıtım sürerken yayınlandı; karşılaştırma bu yüzden tam adil değil. 24 saat sonra tekrar bakılacak.
