@@ -8,8 +8,8 @@
      "klip": "g_gokte_kivril"
     },
     {
-     "gorsel": "g_ucus_kamera",
-     "klip": "g_kameraya_ucus"
+     "gorsel": "g_yanki_don",
+     "klip": "g_yanki_dinle"
     }
    ]
   },
@@ -17,8 +17,8 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "g_ucus_kamera",
-     "klip": "g_kameraya_ucus"
+     "gorsel": "g_kanat_yakin",
+     "klip": "g_kanat_cirp"
     }
    ]
   },
@@ -26,8 +26,8 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "g_yuz_yakin",
-     "klip": "g_goz_kirp"
+     "gorsel": "g_yanki_don",
+     "klip": "g_bas_cevir"
     }
    ]
   },
@@ -39,12 +39,7 @@
      "klip": "g_ses_yay"
     },
     {
-     "gorsel": "g_kulak_yakin",
-     "klip": "g_kulak_oynat"
-    },
-    {
-     "gorsel": "g_ses_halka",
-     "klip": "g_ses_yay"
+     "gorsel": "g_gok_siluet"
     }
    ]
   },
@@ -52,8 +47,11 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "g_dal_yanki",
-     "klip": "g_yanki_don_klip"
+     "gorsel": "g_ses_halka"
+    },
+    {
+     "gorsel": "g_yanki_don",
+     "klip": "g_yanki_dinle"
     }
    ]
   },
@@ -65,11 +63,8 @@
      "klip": "g_kanat_cirp"
     },
     {
-     "gorsel": "g_kulak_yakin",
-     "klip": "g_kulak_oynat"
-    },
-    {
-     "gorsel": "g_dal_yanki"
+     "gorsel": "g_gok_siluet",
+     "klip": "g_gokte_kivril"
     }
    ]
   },
@@ -77,12 +72,11 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "g_yanki_don",
-     "klip": "g_yanki_dinle"
+     "gorsel": "g_aksam_gok"
     },
     {
-     "gorsel": "g_gok_siluet",
-     "klip": "g_gokte_kivril"
+     "gorsel": "g_ses_halka",
+     "klip": "g_ses_yay"
     }
    ]
   }

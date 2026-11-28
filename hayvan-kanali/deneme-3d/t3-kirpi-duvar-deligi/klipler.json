@@ -14,34 +14,22 @@
    "istem": "The hedgehog walks forward over the grass, snout sniffing, legs and clawed toes moving naturally. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
   },
   {
-   "ad": "g_duvar_kokla",
-   "gorsel": "g_duvar_onu",
-   "sure": 5,
-   "istem": "The hedgehog sniffs along the wall, tilts its head slightly and turns toward the right. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
-  },
-  {
    "ad": "g_cikis",
    "gorsel": "g_kapidan",
    "sure": 5,
-   "istem": "The hedgehog steps forward out of the opening, snout sniffing, spines moving slightly. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
+   "istem": "The hedgehog steps slowly forward, snout sniffing, spines moving slightly. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
   },
   {
    "ad": "g_yaprak_dal",
    "gorsel": "g_yaprak",
    "sure": 5,
-   "istem": "The leaves rustle and the snout pokes slightly out of the pile, the spines shift gently. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
+   "istem": "The leaves rustle and the hedgehog's snout sniffs the air, the spines shift gently. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
   },
   {
    "ad": "g_burun_oynat",
    "gorsel": "g_burun_yakin",
    "sure": 5,
    "istem": "The hedgehog's wet nose twitches and sniffs, whiskers move, eye stays still and small. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
-  },
-  {
-   "ad": "g_yol_yuru",
-   "gorsel": "g_kosu_yakin",
-   "sure": 5,
-   "istem": "The hedgehog keeps walking past the camera along the grass, spines swaying. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
   }
  ]
 }

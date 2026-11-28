@@ -8,36 +8,6 @@
    "istem": "The bat banks in a smooth curve across the dusk sky, wings beating steadily. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
   },
   {
-   "ad": "g_kameraya_ucus",
-   "gorsel": "g_ucus_kamera",
-   "sure": 5,
-   "istem": "The bat flies toward the camera with steady wingbeats, wing membranes flexing between the finger bones. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
-  },
-  {
-   "ad": "g_goz_kirp",
-   "gorsel": "g_yuz_yakin",
-   "sure": 5,
-   "istem": "The bat blinks its small eyes slowly and its snout and whiskers twitch slightly. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
-  },
-  {
-   "ad": "g_kulak_oynat",
-   "gorsel": "g_kulak_yakin",
-   "sure": 5,
-   "istem": "The bat's ear twitches and turns slightly, the small eye stays open, fur ruffles faintly. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
-  },
-  {
-   "ad": "g_ses_yay",
-   "gorsel": "g_ses_halka",
-   "sure": 5,
-   "istem": "The bat flies steadily, the thin translucent sound rings spread outward from its mouth and fade. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
-  },
-  {
-   "ad": "g_yanki_don_klip",
-   "gorsel": "g_dal_yanki",
-   "sure": 5,
-   "istem": "The translucent rings travel to the branch and return as fainter rings; the bat flies on with steady wingbeats. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
-  },
-  {
    "ad": "g_kanat_cirp",
    "gorsel": "g_kanat_yakin",
    "sure": 5,
@@ -48,6 +18,18 @@
    "gorsel": "g_yanki_don",
    "sure": 5,
    "istem": "The bat flies with steady wingbeats and its ears turn slightly toward the returning rings. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
+  },
+  {
+   "ad": "g_bas_cevir",
+   "gorsel": "g_yanki_don",
+   "sure": 5,
+   "istem": "The bat turns its head slowly from side to side while flying with steady wingbeats. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
+  },
+  {
+   "ad": "g_ses_yay",
+   "gorsel": "g_ses_halka",
+   "sure": 5,
+   "istem": "The bat flies steadily with wingbeats, the thin translucent rings spread from its head and fade. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
   }
  ]
 }

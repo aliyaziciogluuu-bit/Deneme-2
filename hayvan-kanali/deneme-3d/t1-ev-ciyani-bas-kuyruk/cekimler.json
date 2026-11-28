@@ -21,8 +21,7 @@
      "klip": "g_anten_oynat"
     },
     {
-     "gorsel": "g_banyo_kosu",
-     "klip": "g_kosu_kameraya"
+     "gorsel": "g_geri_cekil"
     }
    ]
   },
@@ -30,45 +29,35 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "g_arka_bacak",
-     "klip": "g_arka_sallan"
+     "gorsel": "g_ciyan_tavan",
+     "klip": "g_tavan_yavas"
     },
+    {
+     "gorsel": "g_bas_yakin"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
     {
      "gorsel": "g_geri_cekil",
      "klip": "g_itis_geri"
+    },
+    {
+     "gorsel": "g_banyo_kosu"
     }
    ]
   },
   {
    "n": 1,
    "gorseller": [
-    {
-     "gorsel": "g_av_yaklas",
-     "klip": "g_av_sokul"
-    },
-    {
-     "gorsel": "g_isik_iz",
-     "klip": "g_iz_kivril"
-    },
     {
      "gorsel": "g_ciyan_tavan",
      "klip": "g_tavan_kosu"
-    }
-   ]
-  },
-  {
-   "n": 1,
-   "gorseller": [
-    {
-     "gorsel": "g_bacak_tas",
-     "klip": "g_firlama",
-     "kt": [
-      0,
-      3.0
-     ]
     },
     {
-     "gorsel": "g_bacak_tas"
+     "gorsel": "g_bas_yakin"
     }
    ]
   },
@@ -80,7 +69,8 @@
      "klip": "g_itis_geri"
     },
     {
-     "gorsel": "g_banyo_bos"
+     "gorsel": "g_banyo_kosu",
+     "klip": "g_kosu_kameraya"
     }
    ]
   }
