@@ -19,19 +19,21 @@
       "cumleler": [
         {
           "yazi": "Kış uykusuna yatan kirpinin vücut ısısı, otuz küsur dereceden iki ile beş dereceye iniyor.",
-          "gorsel": "kis_uykusu",
+          "gorsel": "kirpi_kis_uykusu",
           "x": 0.5,
           "aw": 0.6,
-          "ay": 0.55
+          "ay": 0.55,
+          "klip": "kirpi_uyku_k",
+          "kx": 0.5
         },
         {
           "yazi": "Britanya'daki bir hayvan koruma derneğine göre yaprak, kütük ve kompost yığınlarında kirpi yatıyor olabilir.",
-          "gorsel": "yaprak_yigini",
+          "gorsel": "kirpi_yaprak_kesit",
           "x": 0.5
         },
         {
           "yazi": "Aynı dernek, yakmadan önce yığını elle yeniden yığmayı en güvenli yol olarak öneriyor.",
-          "gorsel": "yaprak_yigini_yigma",
+          "gorsel": "yaprak_yigini",
           "x": 0.5
         },
         {
@@ -41,11 +43,11 @@
         },
         {
           "yazi": "Tam videosu kanalımızda.",
-          "gorsel": "kis_uykusu",
+          "gorsel": "kirpi_kis_uykusu",
           "x": 0.5
         }
       ],
-      "kapsam": "Yalnızca kış uykusuna yatan kirpi (Vikipedi 'Hedgehog' genel sayfası: 2–5 °C) ve Britanya'daki derneğin (RSPCA) kompost/yaprak/bonfire önerisi; Türkiye iddiası yok, Britanya ifadesi cümlede korundu. Cümleler uzun videodaki 3 (ilk yarı), 69 ve 70 numaralı cümlelerle birebir bilgi; ilk cümle uzun videodaki 3 ile aynı. Güvenlik: yığını taşımadan/yakmadan önce kontrol (uzun video 69–70) ve şube müdürlüğü cümlesi (uzun video, 'Kararsız kalırsan…') kelimesi kelimesine. Yer yoktu, atıldı: yağ depoları (11), uyanıp yuva taşıma (14), Türkiye'de gözlenen kirpi (16), yarasa ve kurbağa güvenlik cümleleri. İlk cümle iddia (soru değil), başlıktaki soruyu doğrudan cevaplıyor. Gorsel adları geçici: 03-kirpi/gorseller'den kis_uykusu, yaprak_yigini; 'yaprak_yigini_yigma' yeni görsel (gorsel_notu.md no 8 ya da 9).",
+      "kapsam": "Yalnızca kış uykusuna yatan kirpi (Vikipedi 'Hedgehog' genel sayfası: 2–5 °C) ve Britanya'daki derneğin (RSPCA) kompost/yaprak/bonfire önerisi; Türkiye iddiası yok, Britanya ifadesi cümlede korundu. Cümleler uzun videodaki 3 (ilk yarı), 69 ve 70 numaralı cümlelerle birebir bilgi; ilk cümle uzun videodaki 3 ile aynı. Güvenlik: yığını taşımadan/yakmadan önce kontrol (uzun video 69–70) ve şube müdürlüğü cümlesi (uzun video, 'Kararsız kalırsan…') kelimesi kelimesine. Yer yoktu, atıldı: yağ depoları (11), uyanıp yuva taşıma (14), Türkiye'de gözlenen kirpi (16), yarasa ve kurbağa güvenlik cümleleri. İlk cümle iddia (soru değil), başlıktaki soruyu doğrudan cevaplıyor. Görseller: 3D; kirpi_kis_uykusu, kirpi_yaprak_kesit, yaprak_yigini yeni (görsel denetçi onayı bekliyor), saglik_kurulusu 13-ciyan kopyası.",
       "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır."
     },
     {
@@ -67,14 +69,16 @@
       "cumleler": [
         {
           "yazi": "Britanya'daki yarasa koruma derneğine göre uyandırılan yarasa çok enerji harcıyor, yağ kaybı açlığa yol açabiliyor.",
-          "gorsel": "kis_uykusu",
+          "gorsel": "yarasa_uyuyan_tavan",
           "x": 0.5,
           "aw": 0.6,
-          "ay": 0.55
+          "ay": 0.55,
+          "klip": "yarasa_uyku_k",
+          "kx": 0.5
         },
         {
           "yazi": "Bize göre yarasaya çıplak elle dokunma; çocukları ve evcil hayvanları da uzak tut.",
-          "gorsel": "yarasa_el_yok",
+          "gorsel": "yarasa_el_dur",
           "x": 0.5
         },
         {
@@ -89,12 +93,12 @@
         },
         {
           "yazi": "Kararsız kalırsan bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış.",
-          "gorsel": "saglik_kurulusu",
+          "gorsel": "hekim",
           "x": 0.5
         },
         {
           "yazi": "Tam videosu kanalımızda.",
-          "gorsel": "kis_uykusu",
+          "gorsel": "yarasa_uyuyan_tavan",
           "x": 0.5
         }
       ],
@@ -123,17 +127,19 @@
           "gorsel": "kis_yilan_gunes",
           "x": 0.5,
           "aw": 0.6,
-          "ay": 0.55
+          "ay": 0.55,
+          "klip": "yilan_gunes_k",
+          "kx": 0.5
         },
         {
           "yazi": "Listede iki engerek türü de var; biri kasım başında, öbürü aralık başında görülmüş.",
-          "gorsel": "bahce_uzaklas",
-          "x": 0.5
+          "gorsel": "koca_engerek_tarla",
+          "x": 0.35
         },
         {
           "yazi": "Bu engerek türlerinde bugüne dek kış etkinliği gözlenmemişti; yani kayıtlar nadir.",
-          "gorsel": "bahce_uzaklas",
-          "x": 0.5
+          "gorsel": "seritli_engerek_tam",
+          "x": 0.55
         },
         {
           "yazi": "Bize göre ılık bir kış gününde yılan görürsen uzaktan izle, yaklaşma, elle tutma.",

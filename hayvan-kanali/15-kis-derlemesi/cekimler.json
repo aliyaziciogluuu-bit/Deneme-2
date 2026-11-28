@@ -1,0 +1,1241 @@
+{
+ "not": "Her çekim sırayla 'n' cümleyi kaplar (toplam 104). Kural 15: mevcut videoların KABUL'lü görselleri yeni sırayla ve yeni kadrajla; her bölümde en az bir yeni görsel. Klipler (Wan 8 yeni + 2 kopya): kis_bos_bahce(1), kis_bahce_k(2), kirpi_uyku_k(3), kirpi_yaprak_kesit_k(8), kirpi_yuruyus_k(10-11), yarasa_uyku_k(18), semender_kis_uykusu_k(35), kurbaga_k(39), yilan_gunes_k(40), baykus_k(64-65). Etiketler yalnızca cümlede adı geçen ve görselin gerçekten o türü gösterdiği çekimlerde. Kaya kırlangıcı, gece kuşu, karga ve geko için etiket yok. Yeni görseller üretilene kadar b değerleri tahmindir: hayvan merkezde üretilir; önizlemede kontrol edilecek.",
+ "cekimler": [
+  {
+   "n": 1,
+   "gorsel": "kis_bos_bahce",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.48,
+    0.8
+   ],
+   "klip": "bos_bahce_k"
+  },
+  {
+   "n": 1,
+   "gorsel": "kis_bahce",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ],
+   "klip": "kis_bahce_k"
+  },
+  {
+   "n": 1,
+   "gorsel": "kirpi_kis_uykusu",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.72
+   ],
+   "klip": "kirpi_uyku_k",
+   "etiket": "Kirpi"
+  },
+  {
+   "n": 1,
+   "gorsel": "kirlangic_kiyi",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.72
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "odun_yigini_kis",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.4,
+    0.55,
+    0.75
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kis_yilan_gunes",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.72
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kis_bahce",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.28,
+    0.62,
+    0.55
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kirpi_yaprak_kesit",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.8
+   ],
+   "klip": "kirpi_yaprak_kesit_k"
+  },
+  {
+   "n": 1,
+   "gorsel": "kirpi_kis_uykusu",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.46,
+    0.5,
+    0.62
+   ]
+  },
+  {
+   "n": 2,
+   "gorsel": "kirpi_kar_gunduz",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.55,
+    0.75
+   ],
+   "klip": "kirpi_yuruyus_k"
+  },
+  {
+   "n": 2,
+   "gorsel": "avlu_genel",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "yaprak_yigini",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.55,
+    0.8
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kirpi_yaprak_kesit",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.55,
+    0.5,
+    0.62
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kirpi_kis_uykusu",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.54,
+    0.5,
+    0.7
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "yarasa_ucus_kis",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.45,
+    0.75
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "yarasa_uyuyan_tavan",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.75
+   ],
+   "klip": "yarasa_uyku_k",
+   "etiket": "Yarasa"
+  },
+  {
+   "n": 1,
+   "gorsel": "magara_ic",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.55,
+    0.8
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kayalik_orman",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "n": 2,
+   "gorsel": "yarasa_uyuyan_tavan",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.45,
+    0.6
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "yarasa_ucus_kis",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.45,
+    0.5,
+    0.62
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "magara_ic",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.35,
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kis_bos_bahce",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.3,
+    0.6
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kapak_kirlangic_yol",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.7,
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "n": 2,
+   "gorsel": "kamislik_gece",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "n": 2,
+   "gorsel": "akdeniz_kiyi",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kirlangic_kiyi",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.55,
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kapak_kirlangic_yol",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.72,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kis_bahce",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.6,
+    0.5,
+    0.9
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "yagmurda_semender",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.62,
+    0.8
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kutuk_icinde",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.62,
+    0.6,
+    0.75
+   ],
+   "klip": "semender_kis_uykusu_k"
+  },
+  {
+   "n": 1,
+   "gorsel": "deri_parlak_yakin",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "etiket": "Yakın Doğu ateş semenderi"
+  },
+  {
+   "n": 1,
+   "gorsel": "kayalik_orman",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.4,
+    0.6,
+    0.7
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kuruyan_dere",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.55,
+    0.8
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kurbaga_toprak",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.75
+   ],
+   "klip": "kurbaga_k",
+   "etiket": "Kara kurbağası"
+  },
+  {
+   "n": 1,
+   "gorsel": "kis_yilan_gunes",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.8
+   ],
+   "klip": "yilan_gunes_k"
+  },
+  {
+   "n": 2,
+   "gorsel": "derleme_masa",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "tas_alti_gizem",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "anadolu_manzara",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.55,
+    0.5,
+    0.72
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "koca_engerek_tarla",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.35,
+    0.57,
+    0.6
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "seritli_engerek_tam",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.55,
+    0.55,
+    0.75
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "bahce_uzaklas",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "n": 2,
+   "gorsel": "sagir_yilan_kutuk",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.75
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "tas_alti_gizem",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.55,
+    0.7,
+    0.6
+   ]
+  },
+  {
+   "n": 2,
+   "gorsel": "geko_kis_duvar",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.75
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kis_pencere",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "isitmali_bina_kis",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "huni_ag",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.75
+   ],
+   "etiket": "Ev örümceği"
+  },
+  {
+   "n": 1,
+   "gorsel": "duvar_gece",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.75
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "ev_ciyani_tavan",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "ev_ciyani_duvar",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ],
+   "etiket": "Ev çıyanı"
+  },
+  {
+   "n": 1,
+   "gorsel": "kirmizi_karincalar_yaprak",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "karinca_kis_kesit",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.75
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "odun_yigini_kis",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.55,
+    0.5,
+    0.9
+   ]
+  },
+  {
+   "n": 2,
+   "gorsel": "karga_tunek",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "n": 2,
+   "gorsel": "baykus_alaca_kis",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.7
+   ],
+   "klip": "baykus_k",
+   "etiket": "Alaca baykuş"
+  },
+  {
+   "n": 2,
+   "gorsel": "agac_kuyu",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.6,
+    0.75
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kirpi_kis_uykusu",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kirpi_yaprak_kesit",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.45,
+    0.5,
+    0.7
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "yaprak_yigini",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.45,
+    0.5,
+    0.65
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "tas_odun_dis",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "yarasa_uyuyan_tavan",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.52,
+    0.5,
+    0.85
+   ]
+  },
+  {
+   "n": 2,
+   "gorsel": "yarasa_yerde",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.72
+   ]
+  },
+  {
+   "n": 2,
+   "gorsel": "yarasa_el_dur",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.75
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "sabun_su_el",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "saglik_kurulusu",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 3,
+   "gorsel": "kirpi_kar_gunduz",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.55,
+    0.55,
+    0.62
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kirpi_yaprak_kesit",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.55,
+    0.9
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "hazirlik_masa",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kirpi_kutu",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.7
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "eldiven_odun",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "sabun_su_el",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.7
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kirpi_kis_uykusu",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.68
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kurbaga_toprak",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.9
+   ]
+  },
+  {
+   "n": 2,
+   "gorsel": "kutu_nemli_havlu",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.75
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "saglik_kurulusu",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "hekim",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "bahce_genel",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.6,
+    0.5,
+    0.7
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kis_yilan_gunes",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.45,
+    0.5,
+    0.62
+   ],
+   "etiket": "Çayır yılanı"
+  },
+  {
+   "n": 1,
+   "gorsel": "kurbaga_toprak",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.55,
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "derleme_masa",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.9
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "akdeniz_kiyi",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.6,
+    0.5,
+    0.75
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "anadolu_manzara",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.8
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kirpi_kar_gunduz",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.55,
+    0.8
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "baykus_alaca_kis",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.62
+   ]
+  },
+  {
+   "n": 2,
+   "gorsel": "avlu_genel",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "karinca_ahsap_toz",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "bahce_genel",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  }
+ ]
+}
