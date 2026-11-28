@@ -297,9 +297,10 @@
  "042": {
   "yazi": "Hayvanlar hava dokuz ile on dokuz derece arasındayken görülmüş; toprak her zaman havadan biraz daha ılıkmış.",
   "duyulan": "Hayvanlar hava 9 ila 19 derece arasındayken görülmüş, toprak her zaman havadan biraz daha ılıkmış.",
-  "hata": 2,
-  "sure": 6.5,
-  "uygun": false
+  "hata": 0,
+  "sure": 7.28,
+  "uygun": true,
+  "tek_basina": true
  },
  "043": {
   "yazi": "Yazarlar, ani sıcaklık değişimlerinin sürüngenleri geçici olarak uyandırabildiğini yazıyor.",
@@ -401,10 +402,11 @@
  },
  "057": {
   "yazi": "Ev çıyanı bütün ömrünü bina içinde geçirebiliyor; üç ile yedi yıl yaşıyor.",
-  "duyulan": "Ev çıyanı bütün ömrünü bina içinde geçirebiliyor. 3 ila 7 yıl yaşıyor.",
-  "hata": 2,
-  "sure": 4.36,
-  "uygun": false
+  "duyulan": "Evçiyan'ı bütün ömrünü bina içinde geçirebiliyor. 3 ile 7 yıl yaşıyor.",
+  "hata": 0,
+  "sure": 4.8,
+  "uygun": true,
+  "tek_basina": true
  },
  "058": {
   "yazi": "Karıncalar tropiklerde yıl boyu etkin; serin bölgelerdeki karıncalar kışı kış uykusuna benzer bir uykuda geçiriyor.",
@@ -578,9 +580,9 @@
   "yazi": "Kalın eldiven ya da kalın havlu, delikli bir kutu ve havluya sarılı bir sıcak su şişesi hazırla.",
   "duyulan": "Kalın eldiven ya da kalın havlu, delikli bir kutu ve havluya sarılı bir sıcak su şişesi hazırla.",
   "hata": 0,
-  "sure": 5.19,
-  "uygun": false,
-  "not": "sonu kesik (son ses yarıda)"
+  "sure": 6.52,
+  "uygun": true,
+  "tek_basina": true
  },
  "083": {
   "yazi": "Kirpiyi gereğinden uzun elde tutma; kutuya koyup bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış.",
@@ -612,10 +614,11 @@
  },
  "087": {
   "yazi": "Kurbağa bulursan ne yapmalı?",
-  "duyulan": "Kurbağı bulursan ne yapmalı?",
-  "hata": 1,
-  "sure": 1.38,
-  "uygun": false
+  "duyulan": "Kurbağa bulursan ne yapmalı?",
+  "hata": 0,
+  "sure": 1.58,
+  "uygun": true,
+  "tek_basina": true
  },
  "088": {
   "yazi": "Hasta ya da yaralı bir kurbağayı çıplak elle tutma; üstüne delikli bir kutu kapat, altına karton kaydır.",
