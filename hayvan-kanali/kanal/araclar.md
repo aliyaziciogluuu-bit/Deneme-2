@@ -33,3 +33,4 @@
 - 28 Kasım: teslim/13-ciyan Drive klasörü 1qfpImRQ_gZEM3lgx_Ueq-9_9hafjdMOY (63 dosya: video 43 parça, 3 Shorts (4+4+3 parça), 2 kapak, altyazı, 4 yükleme metni, BIRLESTIR.ps1, YUKLEME_LISTESI.txt; red yok).
 - 28 Kasım: teslim/14-karinca Drive klasörü 1kz0irTIt5u-9pWZTMA4eadc3ThTrTf3D (56 dosya: video 37 parça, 3 Shorts (3+3+3 parça), 3 kapak, altyazı, 4 yükleme metni, BIRLESTIR.ps1, YUKLEME_LISTESI.txt; red yok).
 - 28 Kasım: teslim/3d-gercekci-test Drive klasörü 1BxNSpKxpuX0gn4kEHXgSL6Gpjozh_S82 (18 dosya: 3 Shorts parçaları, 3 yükleme metni, BIRLESTIR.ps1, YUKLEME_LISTESI.txt).
+- 28 Kasım: teslim/15-kis-derlemesi Drive klasörü 1NddyMTnKiN76e-AoMd2NEH_AsosnS-D7 (102 dosya: video 81 parça, 3 Shorts (4+4+3 parça), 3 kapak, altyazı, 4 yükleme metni, BIRLESTIR.ps1, YUKLEME_LISTESI.txt; red yok).
