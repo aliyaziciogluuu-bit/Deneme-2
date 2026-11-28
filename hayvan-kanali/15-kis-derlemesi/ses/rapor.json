@@ -653,5 +653,53 @@
   "hata": 0,
   "sure": 0.8,
   "uygun": true
+ },
+ "005": {
+  "yazi": "Üstelik Anadolu'da dokuz yılan türü kışın da görülmüş; bu gözlemler sosyal medyadan.",
+  "duyulan": "Üstelik Anadolu'da dokuz yılan türü kışında görülmüş. Bu gözlemler sosyal medyadan.",
+  "hata": 0,
+  "sure": 5.06,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "006": {
+  "yazi": "Yarasayı kışın uyandırırsan neden zor durumda kalıyor?",
+  "duyulan": "Yara sayı kışın uyandırırsan neden zor durumda kalıyor?",
+  "hata": 0,
+  "sure": 3.2,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "007": {
+  "yazi": "Akdeniz kıyısında kışlayan kırlangıç hangisi, kargalar kışı nerede geçiriyor?",
+  "duyulan": "Akdeniz kıyısında kışlayan kırlangıç hangisi? Kargalar kışı nerede geçiriyor?",
+  "hata": 0,
+  "sure": 5.42,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "020": {
+  "yazi": "Uyandırılan yarasa çok enerji harcıyor; yağ kaybı açlığa yol açabiliyor.",
+  "duyulan": "uyandırılan yarasa çok enerji harcıyor, yağ kaybı açlığa yol açabiliyor.",
+  "hata": 0,
+  "sure": 5.1,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "021": {
+  "yazi": "Bunu Britanya'daki yarasa koruma derneği yazıyor.",
+  "duyulan": "Bunu Britanya'daki Yarasa Koruma Derneği yazıyor.",
+  "hata": 0,
+  "sure": 2.66,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "033": {
+  "yazi": "Bu seride her hafta yanlış tanınan bir komşuyu anlatıyoruz; kaçırmamak için abone ol.",
+  "duyulan": "Bu seride her hafta yanlış tanınan bir komşuyu anlatıyoruz. Kaçırmamak için abone ol.",
+  "hata": 0,
+  "sure": 5.1,
+  "uygun": true,
+  "tek_basina": true
  }
 }
