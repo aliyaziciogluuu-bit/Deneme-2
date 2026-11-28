@@ -1,0 +1,5 @@
+g_kirpi_goz: KABUL (aday 2, şartlı; görsel denetçi 28 Kas)
+g_kirpi_gece: KABUL (aday 1)
+g_diken_makro: KABUL (aday 1)
+g_duvar_don: KABUL (aday 1)
+28 Kas RET: g_kirpi_top, g_diken_toprak (g_diken_makro ile karşılanacak)

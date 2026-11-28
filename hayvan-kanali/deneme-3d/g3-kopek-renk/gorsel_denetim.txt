@@ -1,0 +1,5 @@
+g_kopek_yuz: KABUL (aday 2; görsel denetçi 28 Kas)
+g_goz_makro: KABUL (aday 1)
+g_top_normal: KABUL (aday 1)
+g_bahce_normal: KABUL (aday 1)
+28 Kas RET: g_kopek_kos (koşmuyor; klip yerine g_kopek_yuz kamera hareketi)
