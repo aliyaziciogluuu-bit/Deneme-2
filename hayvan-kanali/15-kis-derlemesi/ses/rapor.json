@@ -362,5 +362,110 @@
   "hata": 0,
   "sure": 6.54,
   "uygun": true
+ },
+ "052": {
+  "yazi": "Peki evin içindeki küçük komşular kışı nasıl geçiriyor?",
+  "duyulan": "Peki evin içindeki küçük komşular kışı nasıl geçiriyor?",
+  "hata": 0,
+  "sure": 3.3,
+  "uygun": true
+ },
+ "053": {
+  "yazi": "Böcekler kışı yetişkin, pupa ya da yumurta olarak geçirebiliyor; sığınakları arasında bina içleri de var.",
+  "duyulan": "Böcekler kışı, yetişkin, pupa ya da yumurta olarak geçirebiliyor. Sığınakları arasında bina içleri de var.",
+  "hata": 0,
+  "sure": 6.32,
+  "uygun": true
+ },
+ "054": {
+  "yazi": "Ev örümceğinin dişileri kışı çoğunlukla atlatıyor, yeter ki korunaklı bir köşe bulsunlar.",
+  "duyulan": "Ev örümceğinin dişileri kışı çoğunlukla atlatıyor, yeter ki korunaklı bir köşe bulsunlar.",
+  "hata": 0,
+  "sure": 4.98,
+  "uygun": true
+ },
+ "055": {
+  "yazi": "Sonbaharda evde gördüğün örümcek, eş arayan bir erkek olabilir.",
+  "duyulan": "Sonbaharda evde gördüğün örümcek, eş arayan bir erkek olabilir.",
+  "hata": 0,
+  "sure": 3.42,
+  "uygun": true
+ },
+ "056": {
+  "yazi": "Çıyanlar solunum deliklerini kapatamıyor; bu yüzden kurumaya ve aşırı soğuğa karşı korunaklı yer arıyor.",
+  "duyulan": "Çiyanlar solunum deliklerini kapatamıyor. Bu yüzden kurumaya ve aşırı soğuğa karşı korunaklı yer arıyor.",
+  "hata": 0,
+  "sure": 5.66,
+  "uygun": true
+ },
+ "057": {
+  "yazi": "Ev çıyanı bütün ömrünü bina içinde geçirebiliyor; üç ile yedi yıl yaşıyor.",
+  "duyulan": "Ev çıyanı bütün ömrünü bina içinde geçirebiliyor. 3 ila 7 yıl yaşıyor.",
+  "hata": 2,
+  "sure": 4.36,
+  "uygun": false
+ },
+ "058": {
+  "yazi": "Karıncalar tropiklerde yıl boyu etkin; serin bölgelerdeki karıncalar kışı kış uykusuna benzer bir uykuda geçiriyor.",
+  "duyulan": "Karıncalar tropiklerde yıl boyu etkin. Serin bölgelerdeki karıncalar kışı kış uykusuna benzer bir uykuda geçiriyor.",
+  "hata": 0,
+  "sure": 6.38,
+  "uygun": true
+ },
+ "059": {
+  "yazi": "Bazı türlerde larvalar uykuya yatıyor, bazılarında yalnızca erginler yavaşlayarak kışlıyor.",
+  "duyulan": "Bazı türlerde larvalar uykuya yatıyor, bazılarında yalnızca erginler yavaşlayarak kışlıyor.",
+  "hata": 0,
+  "sure": 5.16,
+  "uygun": true
+ },
+ "060": {
+  "yazi": "Peki kış uykusuna hiç yatmayan var mı?",
+  "duyulan": "Peki kış uykusuna hiç yatmayan var mı?",
+  "hata": 0,
+  "sure": 2.56,
+  "uygun": true
+ },
+ "061": {
+  "yazi": "Vikipedi'ye göre kargagillerin bir kısmı kışı soğuk bölgelerde, çoğu zaman gruplar hâlinde kalarak geçiriyor.",
+  "duyulan": "Wikipedia'ya göre kargagillerin bir kısmı kışı soğuk bölgelerde çoğu zaman kuruplar halinde kalarak geçiriyor.",
+  "hata": 1,
+  "sure": 6.84,
+  "uygun": true
+ },
+ "062": {
+  "yazi": "Kargalar, üreme dışındaki aylarda, özellikle kışın, iki yüzden on binlerce kuşa varan ortak tüneklerde toplanabiliyor.",
+  "duyulan": "Kargalar üreme dışındaki aylarda özellikle kışın 200'den 10 binlerce kuşa varan ortak tüneklerde toplanabiliyor.",
+  "hata": 0,
+  "sure": 7.94,
+  "uygun": true
+ },
+ "063": {
+  "yazi": "Baykuş kışın nerede?",
+  "duyulan": "Baykuş kışın nerede?",
+  "hata": 0,
+  "sure": 1.42,
+  "uygun": true
+ },
+ "064": {
+  "yazi": "Vikipedi'ye göre alaca baykuş göç etmiyor; bölgesini eşiyle birlikte yıl boyu savunuyor.",
+  "duyulan": "Wikipedia'ya göre Alaca Baykuş göç etmiyor, bölgesini eşiyle birlikte yıl boyu savunuyor.",
+  "hata": 0,
+  "sure": 5.82,
+  "uygun": true
+ },
+ "065": {
+  "yazi": "Av alanını sonbahar başında belirliyor ve kış boyunca, ilkbahara kadar savunuyor.",
+  "duyulan": "avalanını sonbahar başında belirliyor ve kış boyunca ilkbahara kadar savunuyor.",
+  "hata": 0,
+  "sure": 5.16,
+  "uygun": true
+ },
+ "066": {
+  "yazi": "Yayılış alanının güneyinde şubattan itibaren yuvalamaya başlıyor.",
+  "duyulan": "yayılış alanının güneyinde Şubat'tan itibaren yuvalamaya başlıyor.",
+  "hata": 0,
+  "sure": 3.66,
+  "uygun": true
  }
 }

@@ -19,13 +19,13 @@
 018 fark=0 | Plinius, doğa tarihi kitabında karıncaların insandan başka ölülerini gömen tek hayvan olduğunu iddia etmiş. || Plinius doğa tarihi kitabında karıncaların insandan başka ölülerini gömen tek hayvan olduğunu iddia etmiş.
 019 fark=0 | Karıncanın ölüyü taşıması bir temizlik davranışı; hastalığın koloniye yayılmasını önlüyor. || Karıncanın ölüyü taşıması bir temizlik davranışı. Hastalığın koloniye yayılmasını önlüyor.
 020 fark=0 | Karıncalar canlıyla ölüyü kokudan ayırıyor. || Karıncalar canlı ile ölüyü kokudan ayırıyor.
-021 fark=1 | Bazı deneylerde, yağlar bozunurken çıkan oleik ve linoleik asidin bu davranışı başlattığı bulunmuş. || Bazı deneylerde yağlar bozulurken çıkan oleik ve linoleik asidin bu davranışı başlattığı bulunmuş.
+021 fark=0 | Bazı deneylerde, yağlar bozulurken çıkan oleik ve linoleik asidin bu davranışı başlattığı bulunmuş. || Bazı deneylerde yağlar bozulurken çıkan oleik ve linoleik asidin bu davranışı başlattığı bulunmuş.
 022 fark=0 | Bütün karıncalar aynı işarete mi bakıyor? || Bütün karıncalar aynı işarete mi bakıyor?
 023 fark=0 | Arjantin karıncasında tersi oluyor: canlıya özgü kokunun yokluğu, ölü taşımayı başlatıyor. || Arjantin karıncasında tersi oluyor, canlıya özgü kokunun yokluğu ölü taşımayı başlatıyor.
-024 fark=0 | Ölüyü çoğunlukla bu işe ayrılmış işçiler taşıyor; ya uzak bir noktaya ya yuvaya yakın bir çöplüğe bırakıyor. || Ölüyü çoğunlukla bu işe ayrılmış işçiler taşıyor, ya uzak bir noktaya, ya yuvaya yakın bir çöplüğe bırakıyor.
+024 fark=0 | Ölüyü çoğunlukla bu işe ayrılmış işçiler taşıyor; ya uzak bir noktaya ya yuvaya yakın bir çöplüğe bırakıyor. || Ölüyü çoğunlukla bu işe ayrılmış işçiler taşıyor. Ya uzak bir noktaya, ya yuvaya yakın bir çöplüğe bırakıyor.
 025 fark=0 | Ateş karıncası Türkiye'de var mı? || Ateş Karıncası Türkiye'de Var mı?
 026 fark=0 | Sokması acı veriyor: önce yanma hissi, saatler içinde şişlik, yirmi dört ila otuz altı saatte beyaz kabarcık olabiliyor. || Sokması acı veriyor. Önce yanma hissi, saatler içinde şişlik, 24 ila 36 saatte beyaz kabarcık olabiliyor.
-027 fark=1 | Bir derleme, ateş karıncası denen Solenopsis geminata'nın Türkiye kaydını tartışmalı buluyor. || Bir derleme, Ateş Karıncası denen Solenopsis Gemina'nın Türkiye kaydını tartışmalı buluyor.
+027 fark=0 | Bir derleme, ateş karıncası denen Solenopsis geminata'nın Türkiye kaydını tartışmalı buluyor. || Bir derleme, Ateş Karıncası denen Solenopsis Geminata'nın Türkiye kaydını tartışmalı buluyor.
 028 fark=0 | Aynı derleme, sonraki bir çalışmanın bu türü Türkiye'nin karınca listesinden çıkardığını aktarıyor. || Aynı derleme, sonraki bir çalışmanın bu türü Türkiye'nin karınca listesinden çıkardığını aktarıyor.
 029 fark=0 | Kırmızı görünen her karınca ateş karıncası değil; kırmızı karınca adı başka cinslere de veriliyor. || Kırmızı görünen her karınca ateş karıncası değil, kırmızı karınca adı başka cinslere de veriliyor.
 030 fark=0 | Karınca sokarsa ne yapmalısın? || Karınca sokarsa ne yapmalısın?
@@ -48,8 +48,8 @@
 047 fark=0 | Termit olabilir mi? || Termit olabilir mi?
 048 fark=0 | Termite akkarınca ya da beyaz karınca da denir; oysa termitler hamamböceği grubunun içinde yer alıyor. || Termite ak karınca ya da beyaz karınca da denir. Oysa termitler hamam böceği grubunun içinde yer alıyor.
 049 fark=1 | Karıncayı dirsekli anteni ve ince beli ele veriyor; termitin anteni boncuk gibi dizili. || Karıncayı dirseklü anteni ve ince beli ele veriyor. Termit'in anteni boncuk gibi dizili.
-050 fark=0 | Karınca bahçende neyin peşinde? || Karınca bahçende neyin peşinde?
-051 fark=1 | Birçok karınca türü, yaprak bitinin salgıladığı tatlı bal özünü topluyor. || Birçok karınca türü yaprak bitinin salgıladığı tatlı bal hüzünü topluyor.
+050 fark=0 | Karınca bahçende neyin peşinde? || Karınca Bahçende Neyin Peşinde?
+051 fark=0 | Birçok karınca türü, yaprak bitinin salgıladığı tatlı salgıyı topluyor. || Birçok karınca türü yaprak bitinin salgıladığı tatlı salgıyı topluyor.
 052 fark=1 | Karıncalar sıvı yiyeceği ortak mide denen bir yerde taşıyıp yuvadakilerle ağızdan ağıza paylaşıyor. || Karıncalar sıvı yiyeceği ortak mide denen bir yerde taşıyıp, yuvadakilerle ağızdan ağza paylaşıyor.
 053 fark=0 | Kara bahçe karıncası bitleri yırtıcılardan, örneğin uğur böceğinden uzak tutuyor. || Karabahçe karıncası bitleri yırtıcılardan, örneğin uğur böceğinden uzak tutuyor.
 054 fark=0 | Evde de aynı tatlı arayışı var: Lasius neglectus esas olarak şekerli besinlerle besleniyor ve evlerin içini istila edebiliyor. || Evde de aynı tatlı arayışı var. Lasius neglectus esas olarak şekerli besinlerle besleniyor ve evlerin içini istila edebiliyor.
@@ -66,7 +66,7 @@
 065 fark=0 | Firavun karıncası olduğunu düşünüyorsan sprey sıkma; sprey bu türü dağıtıp koloniyi bölebiliyor. || Firavun karıncası olduğunu düşünüyorsan spray sıkma. Spray bu türü dağıtıp koloniyi bölebiliyor.
 066 fark=0 | Bize göre bütün önlemlere rağmen karıncalar duvarın içinden gelmeye devam ediyorsa bir uzmandan yardım almak gerekir. || Bize göre bütün önlemlere rağmen karıncalar duvarın içinden gelmeye devam ediyorsa bir uzmandan yardım almak gerekir.
 067 fark=0 | Özetle karınca ısırabilir; birçok tür sokar ya da kimyasal püskürtür, ama Vikipedi'ye göre firavun karıncasının iğnesi işlevsiz. || Özetle karınca ısırabilir, birçok tür sokar ya da kimyasal püskürtür ama Wikipedia'ya göre firavun karıncasının iğnesi işlevsiz.
-068 fark=0 | Sıra, yiyeceği bulan karıncanın koku izinden doğar; ölü taşımak da bir temizlik davranışıdır. || Sıra, yiyeceği bulan karıncanın koku izinden doğar. Ölü taşımak da bir temizlik davranışıdır.
+068 fark=0 | Sıra, yiyeceği bulan karıncanın koku izinden doğar; ölü taşımak da bir temizlik davranışıdır. || Sıra yiyeceği bulan karıncanın koku izinden doğar. Ölü taşımak da bir temizlik davranışıdır.
 069 fark=0 | Senin yörende karıncaya ne derler, mutfağında ya da bahçende en çok hangisini gördün? || Senin yörende karıncaya ne derler? Mutfağında ya da bahçende en çok hangisini gördün?
 070 fark=0 | Avludaki Komşular'da, evinin çevresindeki yanlış tanınan komşuları anlatmaya devam edeceğiz. || Avludaki komşularda evinin çevresindeki yanlış tanınan komşuları anlatmaya devam edeceğiz.
 071 fark=0 | Sıradaki komşu için salı ve cumartesi akşamı buradayız. || Sıradaki komşu için Salı ve Cumartesi akşamı buradayız.

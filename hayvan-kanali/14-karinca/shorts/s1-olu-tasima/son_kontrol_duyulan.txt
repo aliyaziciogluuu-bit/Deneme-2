@@ -1,6 +1,6 @@
 000 fark=0 | Karıncanın ölüyü taşıması bir temizlik davranışı; hastalığın koloniye yayılmasını önlüyor. || Karıncanın ölüyü taşıması bir temizlik davranışı. Hastalığın koloniye yayılmasını önlüyor.
 001 fark=0 | Karıncalar canlıyla ölüyü kokudan ayırıyor. || Karıncalar canlı ile ölüyü kokudan ayırıyor.
-002 fark=1 | Bazı deneylerde, yağlar bozunurken çıkan oleik ve linoleik asidin bu davranışı başlattığı bulunmuş. || Bazı deneylerde yağlar bozulurken çıkan oleik ve linoleik asidin bu davranışı başlattığı bulunmuş.
+002 fark=0 | Bazı deneylerde, yağlar bozulurken çıkan oleik ve linoleik asidin bu davranışı başlattığı bulunmuş. || Bazı deneylerde yağlar bozulurken çıkan oleyik ve linoleyik asidin bu davranışı başlattığı bulunmuş.
 003 fark=0 | Bütün karıncalar aynı işarete mi bakıyor? || Bütün karıncalar aynı işarete mi bakıyor?
 004 fark=0 | Arjantin karıncasında tersi oluyor: canlıya özgü kokunun yokluğu, ölü taşımayı başlatıyor. || Arjantin karıncasında tersi oluyor. Canlıya özgü kokunun yokluğu ölü taşımayı başlatıyor.
 005 fark=0 | Tam videosu kanalımızda. || Tam videosu kanalımızda.

@@ -147,11 +147,12 @@
   "uygun": true
  },
  "021": {
-  "yazi": "Bazı deneylerde, yağlar bozunurken çıkan oleik ve linoleik asidin bu davranışı başlattığı bulunmuş.",
+  "yazi": "Bazı deneylerde, yağlar bozulurken çıkan oleik ve linoleik asidin bu davranışı başlattığı bulunmuş.",
   "duyulan": "Bazı deneylerde yağlar bozulurken çıkan oleik ve linoleik asidin bu davranışı başlattığı bulunmuş.",
-  "hata": 1,
-  "sure": 5.86,
-  "uygun": true
+  "hata": 0,
+  "sure": 6.78,
+  "uygun": true,
+  "tek_basina": true
  },
  "022": {
   "yazi": "Bütün karıncalar aynı işarete mi bakıyor?",
@@ -357,11 +358,12 @@
   "uygun": true
  },
  "051": {
-  "yazi": "Birçok karınca türü, yaprak bitinin salgıladığı tatlı bal özünü topluyor.",
-  "duyulan": "birçok karınca türü yaprak bitinin salgıladığı tatlı bal hüzünü topluyor.",
-  "hata": 1,
-  "sure": 4.28,
-  "uygun": true
+  "yazi": "Birçok karınca türü, yaprak bitinin salgıladığı tatlı salgıyı topluyor.",
+  "duyulan": "Birçok karınca türü yaprak bitinin salgıladığı tatlı salgıyı topluyor.",
+  "hata": 0,
+  "sure": 4.34,
+  "uygun": true,
+  "tek_basina": true
  },
  "052": {
   "yazi": "Karıncalar sıvı yiyeceği ortak mide denen bir yerde taşıyıp yuvadakilerle ağızdan ağıza paylaşıyor.",

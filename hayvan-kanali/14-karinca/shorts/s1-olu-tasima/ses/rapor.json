@@ -14,10 +14,10 @@
   "uygun": true
  },
  "002": {
-  "yazi": "Bazı deneylerde, yağlar bozunurken çıkan oleik ve linoleik asidin bu davranışı başlattığı bulunmuş.",
-  "duyulan": "Bazı deneylerde yağlar bozulurken çıkan oleik ve linoleik asidin bu davranışı başlattığı bulunmuş.",
-  "hata": 1,
-  "sure": 6.62,
+  "yazi": "Bazı deneylerde, yağlar bozulurken çıkan oleik ve linoleik asidin bu davranışı başlattığı bulunmuş.",
+  "duyulan": "Bazı deneylerde yağlar bozulurken çıkan oleyik ve linoleyik asidin bu davranışı başlattığı bulunmuş.",
+  "hata": 0,
+  "sure": 6.86,
   "uygun": true,
   "tek_basina": true
  },
