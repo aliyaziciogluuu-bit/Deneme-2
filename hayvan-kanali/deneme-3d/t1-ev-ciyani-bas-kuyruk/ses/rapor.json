@@ -1,0 +1,44 @@
+{
+ "000": {
+  "yazi": "Gece banyoda ışığı yakıyorsun, duvarda upuzun bir hayvan koşuyor!",
+  "duyulan": "Gece banyoda ışığı yakıyorsun, duvarda up uzun bir hayvan koşuyor.",
+  "hata": 0,
+  "sure": 3.34,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Baş hangisi, kuyruk hangisi?",
+  "duyulan": "Baş hangisi? Kuyruk hangisi?",
+  "hata": 0,
+  "sure": 1.42,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Bu bir ev çıyanı; arka bacakları anten gibi duruyor.",
+  "duyulan": "Bu bir ev çıyanı. Arka bacakları anten gibi duruyor.",
+  "hata": 0,
+  "sure": 2.86,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Avının üstüne atlıyor ya da bacaklarıyla kement atar gibi sarıyor!",
+  "duyulan": "avının üstünü atlıyor ya da bacaklarıyla kement atar gibi sarıyor.",
+  "hata": 1,
+  "sure": 3.4,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Sıkışan bacağını koparıp kaçabiliyor.",
+  "duyulan": "sıkışan bacağını koparıp kaçabiliyor.",
+  "hata": 0,
+  "sure": 1.92,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Yani anten sandığın uzun uçlar, aslında arka bacaklar!",
+  "duyulan": "Yani anten sandığın uzun uçlar aslında arka bacaklar.",
+  "hata": 0,
+  "sure": 3.36,
+  "uygun": true
+ }
+}
