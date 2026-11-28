@@ -1,0 +1,44 @@
+{
+ "000": {
+  "yazi": "Kirpi dikenlerini fırlatmaz.",
+  "duyulan": "Kirpi dikenlerini fırlatmaz.",
+  "hata": 0,
+  "sure": 1.6,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Dikenler, keratinle sertleşmiş, içi boş tüyler.",
+  "duyulan": "Dikenler keratinle sertleşmiş, içi boş tüyler.",
+  "hata": 0,
+  "sure": 2.89,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Sen ürkütürsen yüzünü, bacaklarını ve karnını saklayıp dikenli bir top oluyor; sırtını saran kas tabakası dikenleri dikleştiriyor.",
+  "duyulan": "Sen ürkütürsen yüzünü, bacaklarını ve karnını saklayıp dikenli bir top oluyor. Sırtını saran kas tabakası dikenleri dikleştiriyor.",
+  "hata": 0,
+  "sure": 7.15,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Dikenler zehirli değil, kancalı da değil; oklu kirpinin dikenleri gibi kolay kopmuyor.",
+  "duyulan": "Oklu kirpi.",
+  "hata": 0,
+  "sure": 0.72,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Yavruluk dikenleri yetişkin dikenleriyle değişirken diken dökülür; hasta ya da çok stresli kirpide de dökülebilir; ama bu fırlatmak değil.",
+  "duyulan": "Yavruluk dikenleri, yetişkin dikenleriyle değişirken diken dökülür. Hasta ya da çok stresli kirpide de dökülebilir ama bu fırlatmak değil.",
+  "hata": 0,
+  "sure": 7.2,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Yani kirpi dikenlerini fırlatmaz; çoğu kirpi tehdit hissedince dikenli bir top olup bekler.",
+  "duyulan": "Yani kirpi dikenlerini fırlatmaz. Çoğu kirpi tehdit hissedince dikenli bir top olup bekler.",
+  "hata": 0,
+  "sure": 4.52,
+  "uygun": true
+ }
+}
