@@ -709,5 +709,13 @@
   "sure": 2.16,
   "uygun": true,
   "tek_basina": true
+ },
+ "053": {
+  "yazi": "Ama bir çalışma, geko ve kertenkelelerin ocak ve şubatta da dışarı çıktığını aktarıyor.",
+  "duyulan": "ama bir çalışma gecko ve kertenkelelerin ocak ve şubatta da dışarı çıktığını aktarıyor.",
+  "hata": 0,
+  "sure": 5.92,
+  "uygun": true,
+  "tek_basina": true
  }
 }
