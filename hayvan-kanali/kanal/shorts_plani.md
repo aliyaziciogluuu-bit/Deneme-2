@@ -91,3 +91,4 @@ Güncelleme: 20 Kasım 2026. Kanal sahibi kararı: "Evet başla, her gün Shorts
   - Bitiş ekranları: çıyan → örümcek + abone; karınca → kış derlemesi + abone.
   - Yayın günlerine kalan: sabit yorumlar ve Shorts "İlgili video"; 19 Ara bahçe yılanı bitiş ekranı → örümcek; 22 Ara örümcek bitiş ekranı → çıyan; 29 Ara kış derlemesi bitiş ekranı → karınca.
   - Studio'da "Kimliğinizi doğrulayın" uyarısı var (kanal sahibi yapacak).
+- 28 Kasım: gerçekçi paket 1 (büyüme planı v2, yeni formül) kanal sahibi "a" seçeneğiyle 16:00'ya: g1 sivrisinek 6 Ara Paz, g2 solucan 7 Ara Pzt, g3 köpek 8 Ara Sal, g4 kirpi 9 Ara Çar (günde 3 Shorts). Süre testi: g1, g3 kısa; g2, g4 uzun. Drive: teslim/3d-gercekci-1.
