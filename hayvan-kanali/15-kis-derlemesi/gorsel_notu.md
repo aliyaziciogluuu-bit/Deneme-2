@@ -37,3 +37,6 @@ Genel kurallar (dersler.md): hiçbir görselde yazı yok; semender, kurbağa ve 
 ## Klip önerisi (isteğe bağlı, ucuz)
 
 Wan 2.2 (≈0,05–0,11 $): `03-kirpi/kis_uykusu` (yavaş nefes, kar tanesi), boş kış bahçesi no 2 (kar yağışı), kamışlık no 5 (kuş sürüsü dönüşü). Ayak görünen semender ve kurbağada klip yok. Klip öncesi görsel denetçi KABUL şartı.
+
+## 28 Kas – bilgi kontrolü ONAY (3. tur)
+Senaryo üretime hazır. Yeni görseller kanal sahibinin 28 Kas kararıyla fotogerçekçi sinematik 3D tarzında üretilir.
