@@ -1,0 +1,72 @@
+{
+ "dikey": true,
+ "baslik": "Duvarın Dibine Delik Açarsan Ne Olur? 🦔 #shorts",
+ "aciklama": "Kirpiler bir gecede kilometrelerce yürüyebiliyor; bahçe duvarının ya da perdenin dibine açılan on üç santimetreye on üç santimetrelik bir delik onlara geçit oluyor. Bahçen kalabalık bir yola bakıyorsa deliği yola doğru açma. Bahçenin köşesinde bırakılan yaprak öbeği de kirpiye yuva olabiliyor. İlgili video: \"Kirpiye Sakın Süt Verme! (Ekmek Bile Yanlış, Doğrusu Ne?)\"\n\n#shorts #kirpi #doğa #avludakikomşular",
+ "etiketler": [
+  "kirpi",
+  "kirpi geçidi",
+  "bahçeye kirpi nasıl gelir",
+  "kirpi bahçe",
+  "shorts",
+  "doğa"
+ ],
+ "ust_yazi": [
+  "DUVARIN DİBİNDE",
+  "KÜÇÜK BİR DELİK"
+ ],
+ "kapsam": "kirpiler genel (kaynak Avrupa kirpisi ve Hedgehog Street önerisi); delik ölçüsü 'bir kirpiye yeter' diye sözlü; kış uykusu, beslenme ve yardım konuları bu Shorts'ta yok; hayvana zarar ya da yakalama önerilmiyor.",
+ "kaynaklar": [
+  "Hedgehog Street (BHPS ve PTES) – Bahçeni komşu bahçelere bağla: hedgehogstreet.org/help-hedgehogs/link-your-garden",
+  "Hedgehog Street – Kirpi nerede yaşar, bir gecede yürüdüğü yol: hedgehogstreet.org/about-hedgehogs/where-do-they-live",
+  "Hedgehog Street – Bahçe özellikleri: hedgehogstreet.org/help-hedgehogs/helpful-garden-features (03-kirpi onaylı kaynak eşlemesi)"
+ ],
+ "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "ana_video": "Kirpiye Sakın Süt Verme! (Ekmek Bile Yanlış, Doğrusu Ne?)",
+ "altyazi_stili": "kelime",
+ "ses_tarzi": "puck_enerjik",
+ "muzik": "lyria_merak",
+ "ilk_kare": "Gece, bahçe duvarının dibinde yuvarlak minik bir geçit; içinden sıcak ışık sızıyor, tabelada 'KİRPİ GEÇİDİ'; yanında yaprak öbeği, hayvan henüz görünmüyor.",
+ "tur": "ne_olur",
+ "sahneler": [
+  {
+   "ad": "Duvarın Dibine Delik Açarsan Ne Olur? 🦔 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Duvarın dibine küçük bir delik açarsan ne olur?",
+     "gorsel_fikri": "Garden wall at night, a tiny round door-sized opening appears at its base with a warm glow, like a magical hobbit door (no tools, no harm shown)",
+     "dayanak": "03-kirpi/senaryo.json c64 (delik geçit oluyor); sahne sorusu"
+    },
+    {
+     "yazi": "Kirpi bir gecede kilometrelerce yürüyebiliyor!",
+     "gorsel_fikri": "A hedgehog rolls and trots along a moonlit lane under a glowing running track overlay, little sneakers-style dust puffs, footprints lighting up behind",
+     "dayanak": "03-kirpi/senaryo.json c63; eşleme (0 tabanlı satır 61): hedgehogstreet.org/about-hedgehogs/where-do-they-live «Hedgehogs can roam an average distance of 2km on a single night» (sayı söylenmedi)"
+    },
+    {
+     "yazi": "Duvar yolunu kesiyorsa delik ona geçit oluyor.",
+     "gorsel_fikri": "The hedgehog bumps gently into the wall, tilts its head, then spots the little door; the door lights up like a stadium tunnel entrance",
+     "dayanak": "03-kirpi/senaryo.json c64; eşleme (satır 62–63): hedgehogstreet.org/help-hedgehogs/link-your-garden «DIY 'Hedgehog Highways'»"
+    },
+    {
+     "yazi": "On üç santimetrelik kare bir delik yeter!",
+     "gorsel_fikri": "A cartoon ruler-free square outline glows around the opening and the hedgehog slips through with a cheerful squeak-less shimmy",
+     "dayanak": "03-kirpi/senaryo.json c65; eşleme: «13cm by 13cm square is sufficient for any hedgehog to pass through»"
+    },
+    {
+     "yazi": "Yola bakıyorsa deliği yola doğru açma!",
+     "gorsel_fikri": "A road with a big stop sign; the opening on the wall faces sideways toward a safe grassy garden instead, a green arrow",
+     "dayanak": "03-kirpi/senaryo.json c65 (öneri; eşleme: kaynağa dayalı iddia değil, güvenlik önerisi) ve c61 (arabalar kirpiler için tehlike, eşleme satır 31 «many are run over as they attempt to cross roadways»)"
+    },
+    {
+     "yazi": "Köşedeki yaprak öbeği de ona yuva oluyor.",
+     "gorsel_fikri": "Hedgehog burrows into a cozy leaf pile like a blanket, only a nose peeking out",
+     "dayanak": "03-kirpi/senaryo.json c66; eşleme satır 64: hedgehogstreet.org/help-hedgehogs/helpful-garden-features «leaf piles ... there may be a hog in residence»"
+    },
+    {
+     "yazi": "Gece bir hışırtı duyarsan, komşun geçiyor olabilir!",
+     "gorsel_fikri": "Loop: back to the first shot, the glow in the little door flickers on and a rustle shakes the leaves; camera pushes in on the dark opening",
+     "dayanak": "Kapanış; hedge 'olabilir' (c63–c66 özeti)"
+    }
+   ]
+  }
+ ]
+}

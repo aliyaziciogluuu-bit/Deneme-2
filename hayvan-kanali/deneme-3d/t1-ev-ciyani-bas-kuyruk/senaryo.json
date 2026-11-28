@@ -1,0 +1,65 @@
+{
+ "dikey": true,
+ "baslik": "Ev Çıyanında Baş mı Kuyruk mu? 🐛 #shorts",
+ "aciklama": "Evde yaşayabilen çıyan türünün arka bacakları anten gibi göründüğü için baş ile kuyruğunu ayırmak zor; avına atlıyor ya da bacaklarıyla kement atar gibi sarıyor, sıkışan bacağını koparıp kaçabiliyor. İlgili video: \"Çıyan Isırır mı? (Kırkayakla Aynı Mı?)\"\n\n#shorts #çıyan #doğa #avludakikomşular",
+ "etiketler": [
+  "ev çıyanı",
+  "çıyan",
+  "çıyanın kuyruğu",
+  "evdeki çıyan",
+  "shorts",
+  "doğa"
+ ],
+ "ust_yazi": [
+  "EV ÇIYANI",
+  "BAŞ MI KUYRUK MU?"
+ ],
+ "kapsam": "yalnızca ev çıyanı (Scutigera coleoptrata); çıyanlar ve kırkayaklar genellenmedi. Sağlık/ısırık iddiası yok. Evde gece görülmesi 'banyo' için kaynakta var (cümle 28), ev çıyanının gece davranışı iddia edilmedi.",
+ "kaynaklar": [
+  "Vikipedi (İngilizce) – Scutigera coleoptrata: en.wikipedia.org/wiki/Scutigera_coleoptrata (13-ciyan onaylı kaynak eşlemesi)"
+ ],
+ "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "ana_video": "Çıyan Isırır mı? (Kırkayakla Aynı Mı?)",
+ "altyazi_stili": "kelime",
+ "ses_tarzi": "puck_enerjik",
+ "muzik": "lyria_merak",
+ "ilk_kare": "Banyo duvarında ışık altında upuzun, ince bacaklı ev çıyanı; arka bacakları anten gibi geriye uzanıyor, iki uç da aynı görünüyor; ucuna renkli iki ok işareti (baş mı, kuyruk mu).",
+ "tur": "bilgi",
+ "sahneler": [
+  {
+   "ad": "Ev Çıyanında Baş mı Kuyruk mu? 🐛 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Gece banyoda ışığı yakıyorsun, duvarda upuzun bir hayvan koşuyor!",
+     "gorsel_fikri": "Dark bathroom, light snaps on, a long thin-legged house centipede sprints up the tile wall toward camera, comic freeze-frame on the viewer's gasp",
+     "dayanak": "13-ciyan/senaryo.json c22 (duvarda koşuyor), c28 (banyo); eşleme: «running across floors, up walls and along ceilings»; «they can be found in bathrooms, lavatories and kitchens»"
+    },
+    {
+     "yazi": "Baş hangisi, kuyruk hangisi?",
+     "gorsel_fikri": "Playful: the centipede stops and two cartoon arrows spin over its two ends like a game-show wheel, both ends look alike",
+     "dayanak": "13-ciyan/senaryo.json c23 (baş mı kuyruk mu anlamak zor); eşleme: «it is not easy to tell its cranial end from its caudal end»"
+    },
+    {
+     "yazi": "Bu bir ev çıyanı; arka bacakları anten gibi duruyor.",
+     "gorsel_fikri": "Close-up of the rear: the two very long hind legs swish like a pair of radio antennas / a racing kite tail, front end calm",
+     "dayanak": "13-ciyan/senaryo.json c21, c23; eşleme: «its tail-like hind legs present the appearance of antennae»"
+    },
+    {
+     "yazi": "Avının üstüne atlıyor ya da bacaklarıyla kement atar gibi sarıyor!",
+     "gorsel_fikri": "VISUAL GAG: the centipede is a tiny cowboy at a rodeo, its legs spin like lassos and loop around a cartoon cockroach-sized toy prey (not gory, prey stays unharmed, no blood)",
+     "dayanak": "13-ciyan/senaryo.json c26; eşleme: «they either jump onto it or use their legs in a technique described as lassoing»"
+    },
+    {
+     "yazi": "Sıkışan bacağını koparıp kaçabiliyor.",
+     "gorsel_fikri": "A single leg stuck under a coin-sized pebble; the centipede darts off like a sprinter leaving a starting block, dust puff, leg drifts away stylized (no wound, no blood)",
+     "dayanak": "13-ciyan/senaryo.json c27; eşleme: «it can detach any legs that have become trapped»"
+    },
+    {
+     "yazi": "Yani kuyruk sandığın uç, aslında arka bacaklar!",
+     "gorsel_fikri": "Camera pulls back: the antenna-like tail glows and splits into two long legs, loop: back to the bathroom wall as the light flickers",
+     "dayanak": "13-ciyan/senaryo.json c21, c23; eşleme: «tail-like hind legs» (aynı kaynak)"
+    }
+   ]
+  }
+ ]
+}
