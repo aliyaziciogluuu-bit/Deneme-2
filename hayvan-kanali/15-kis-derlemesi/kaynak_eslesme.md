@@ -350,7 +350,7 @@ Eski videolara göndermelerde numara = o videonun senaryo.json'unda cümle sıra
   - dayanak: RS-HI → https://www.rspca.org.uk/adviceandwelfare/wildlife/hedgehogs/injured → “A box with air holes in – what we call a wildlife rescue box” → açıldı (28 Kas 2026)
   - dayanak: RS-HI → https://www.rspca.org.uk/adviceandwelfare/wildlife/hedgehogs/injured → “A hot water bottle wrapped in a towel to put in the box, for warmth” → açıldı (28 Kas 2026)
 
-**87** [Y] Kirpiyi gereğinden uzun elde tutma; kutuya koyup bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış.
+**87** [Y] Kirpi elinde uzun kalmasın; kutuya koyup bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış.
   - dayanak: RS-HI → https://www.rspca.org.uk/adviceandwelfare/wildlife/hedgehogs/injured → “Don’t handle the hedgehog for longer than you need to, as contact with humans will be stressful for them.” → açıldı (28 Kas 2026)
   - not: şube müdürlüğü kısmı kanal kuralı (tek izinli kurum ifadesi)
 
@@ -411,7 +411,7 @@ Eski videolara göndermelerde numara = o videonun senaryo.json'unda cümle sıra
 **103** [G] Özetle kirpi ve yarasa yağ depolarıyla uyuyor, kimi kırlangıçlar Afrika'ya gidiyor, alaca baykuş yerinde kalıyor.
   - not: özet; dayanak: 12, 23, 4, 32, 70. cümleler
 
-**104** [G] Sen kışın bahçende hangi komşuyu gördün, yörende ona ne derler? Yorumlara yaz.
+**104** [G] Sen kışın bahçende hangi komşuyu gördün, senin oralarda ona ne derler? Yorumlara yaz.
   - not: yorum sorusu
 
 **105** [G] Avludaki Komşular'da, evinin çevresindeki yanlış tanınan komşuları anlatmaya devam edeceğiz.

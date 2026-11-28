@@ -741,7 +741,7 @@
   },
   {
    "n": 1,
-   "gorsel": "karinca_kis_kesit",
+   "gorsel": "karinca_ahsap_toz",
    "a": [
     0.5,
     0.5,
@@ -1129,8 +1129,7 @@
     0.45,
     0.5,
     0.62
-   ],
-   "etiket": "Çayır yılanı"
+   ]
   },
   {
    "n": 1,
