@@ -1,6 +1,6 @@
 {
  "model": "wan",
- "not": "Model: Wan 2.2 i2v fast (720p, 5 sn) ≈ 0,11 $/klip; 9 klip = 0.99 $. Bacak hareketi bilerek istenir (Wan'ın güçlü yanı); her kliple her 0,3 sn bacak sayısı (6), 3 gövde bölümü, fazladan uzuv ve ölü karıncanın şekli taranır. Yalnızca konuşulan eylemi gösteren cümlelere klip konur. avlu-gorsel-denetci KABUL vermeden klip üretilmez; görsel RET/değişirse klip istemi de yeniden okunur. Shorts ilk kareleri: s1 olu_tasir_k, s2 kralice_oda_k, s3 karinca_yakin_k.",
+ "not": "Model: Wan 2.2 i2v fast (720p, 5 sn) ≈ 0,11 $/klip; 8 klip = 0.88 $. Bacak hareketi bilerek istenir (Wan'ın güçlü yanı); her kliple her 0,3 sn bacak sayısı (6), 3 gövde bölümü, fazladan uzuv ve ölü karıncanın şekli taranır. Yalnızca konuşulan eylemi gösteren cümlelere klip konur. avlu-gorsel-denetci KABUL vermeden klip üretilmez; görsel RET/değişirse klip istemi de yeniden okunur. Shorts ilk kareleri: s1 karinca_yakin_k, s2 kralice_oda_k, s3 karinca_yakin_k.",
  "klipler": [
   {
    "ad": "tezgah_tek_k",
@@ -31,12 +31,6 @@
    "gorsel": "col_karincasi",
    "sure": 5,
    "istem": "The long-legged desert ant runs quickly across the sand, its six stilt-like legs moving in a smooth alternating gait, its antennae steady, tiny sand grains puff softly. Static camera, gentle natural motion only, nothing new appears, the animal keeps exactly three body parts and exactly six legs at all times, 3D animation style preserved."
-  },
-  {
-   "ad": "olu_tasir_k",
-   "gorsel": "karinca_olu_tasir",
-   "sure": 5,
-   "istem": "The living ant walks slowly and steadily forward on its six legs while carrying the still dead ant in its jaws, the dead ant stays curled and motionless and swings very slightly. Static camera, gentle natural motion only, nothing new appears, the animal keeps exactly three body parts and exactly six legs at all times, 3D animation style preserved."
   },
   {
    "ad": "kralice_oda_k",

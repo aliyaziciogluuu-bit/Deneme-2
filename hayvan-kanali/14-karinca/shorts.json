@@ -19,16 +19,16 @@
    "cumleler": [
     {
      "yazi": "Karıncanın ölüyü taşıması bir temizlik davranışı; hastalığın koloniye yayılmasını önlüyor.",
-     "gorsel": "karinca_olu_tasir",
+     "gorsel": "karinca_yakin_isirik",
      "x": 0.5,
-     "klip": "olu_tasir_k",
+     "klip": "karinca_yakin_k",
      "kx": 0.5,
      "aw": 0.6,
      "ay": 0.55
     },
     {
      "yazi": "Karıncalar canlıyla ölüyü kokudan ayırıyor.",
-     "gorsel": "karinca_yakin_isirik",
+     "gorsel": "ortak_mide",
      "x": 0.5,
      "aw": 0.6,
      "ay": 0.55
@@ -46,7 +46,7 @@
     },
     {
      "yazi": "Arjantin karıncasında tersi oluyor: canlıya özgü kokunun yokluğu, ölü taşımayı başlatıyor.",
-     "gorsel": "arjantin_karincasi",
+     "gorsel": "kasif_karinca_yol",
      "x": 0.5,
      "aw": 0.6,
      "ay": 0.55

@@ -143,10 +143,10 @@ Bu ortamdan açılabilen siteler: dergipark.org.tr, en/tr.wikipedia.org. Açıla
 - 38 → https://en.wikipedia.org/wiki/Scolopendra_cingulata → en_vikipedi_scolopendra_cingulata.txt → «preferring dark, damp environments such as beneath logs and in leaf litter» → açıldı
 **39.** Kendinden büyük olmayan hemen her hayvana saldırıyor; böcek ve küçük kertenkele de yiyor.
 - 39 → https://en.wikipedia.org/wiki/Scolopendra_cingulata → en_vikipedi_scolopendra_cingulata.txt → «will attack and consume almost any animal that is not larger than itself; this includes insects and small lizards» → açıldı
-**40.** Türkçe bir derleme, çıyanlar arasında en zehirli türlerin Skolopendra cinsinde olduğunu yazıyor.
+**40.** Türkçe bir derleme, çıyanlar arasında en zehirli türlerin bu cinste olduğunu yazıyor.
 - 40 → https://dergipark.org.tr/en/download/article-file/1346124 → yuksel2020_ethabd.txt → «Scolpopendra cinsi en zehirli türleri içermektedir» → açıldı
   - not: kaynakta yazım 'Scolpopendra' (yazım hatası, kaynakta aynen)
-**41.** Skolopendra cinsinin zehrine maruz kalanlarda şişme ve kızarıklığın yanında baş ağrısı, kalp çarpıntısı, bulantı ve kusma görülmüş.
+**41.** Bu cinsin zehrine maruz kalanlarda şişme ve kızarıklığın yanında baş ağrısı, kalp çarpıntısı, bulantı ve kusma görülmüş.
 - 41 → https://dergipark.org.tr/en/download/article-file/1346124 → yuksel2020_ethabd.txt → «Bu türlerin zehrine maruz kalanlarda sokulan bölge ve etrafında şişme, kızarıklık, baş ağrısı, kalp çarpıntısı, bulantı ve kusma gibi semptomlar görülmektedir» → açıldı
 **42.** Bazı çıyan türleri ısırınca yetişkin biri için genellikle çok acı verici; şiddetli şişlik, titreme, ateş ve halsizlik yapabiliyor.
 - söyleyiş değişikliği (28 Kasım, seslendirme riski; anlam ve kaynak aynı), eski hâli: «Bazı çıyan türlerinin ısırığı yetişkin biri için genellikle çok acı verici; …»
@@ -224,7 +224,7 @@ Bu ortamdan açılabilen siteler: dergipark.org.tr, en/tr.wikipedia.org. Açıla
 - 68 → kaynak gerekmiyor → — → kanal kapanışı
 **69.** Soğuk bastırınca bu komşular ne yapıyor?
 - 69 → kaynak gerekmiyor → — → kış derlemesine genel bağ (soru)
-**70.** Kış derlememizde evinin çevresindeki komşuların hepsini bir arada göreceksin.
+**70.** Kış derlememizde evinin çevresindeki komşulardan kimi yerinde kalıyor, kimi gidiyor; birlikte bakacağız. (28 Kas metin editörü: vaat derlemenin kapsamına indirildi)
 - 70 → kaynak gerekmiyor → — → kış derlemesine genel bağ (26 Aralık); içerik iddiası yok; patron onayı bekler
 **71.** Komşunu tanı.
 - 71 → kaynak gerekmiyor → — → kanal vaadi

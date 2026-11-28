@@ -1,5 +1,5 @@
 {
- "not": "Her çekim sırayla 'n' cümleyi kaplar (toplam 74). Tamamen 3D. Hayvan özneleri kadraj merkezinde (Shorts kesiti için); b kadrajı ±0,03 kayar. Klipler (Wan, 9 adet): tezgah_tek_k(1), tezgah_sira_k(2), karinca_yakin_k(3-4), kasif_yol_k(6-7), col_k(17-18), olu_tasir_k(19), kralice_oda_k(40-41), firavun_bolunme_k(45), ortak_mide_k(54). Etiketler yalnızca cümlede adı geçen türleri adlandırır (tür adı = doğrulanmış bilgi). Tekrar: tezgah/avlu/bahçe/ev_genel açılış-kapanış çerçevesi dışında aynı görsel en az 5 cümle arayla döner.",
+ "not": "Her çekim sırayla 'n' cümleyi kaplar (toplam 74). Tamamen 3D. Hayvan özneleri kadraj merkezinde (Shorts kesiti için); b kadrajı ±0,03 kayar. Klipler (Wan, 8 adet): tezgah_tek_k(1), tezgah_sira_k(2), karinca_yakin_k(3-4, 19), kasif_yol_k(6-7), col_k(17-18), kralice_oda_k(40-41), firavun_bolunme_k(45), ortak_mide_k(54). Etiketler yalnızca cümlede adı geçen türleri adlandırır (tür adı = doğrulanmış bilgi). Tekrar: tezgah/avlu/bahçe/ev_genel açılış-kapanış çerçevesi dışında aynı görsel en az 5 cümle arayla döner.",
  "cekimler": [
   {
    "n": 1,
@@ -178,18 +178,18 @@
   },
   {
    "n": 1,
-   "gorsel": "karinca_olu_tasir",
+   "gorsel": "karinca_yakin_isirik",
    "a": [
     0.5,
     0.5,
     1
    ],
    "b": [
-    0.47,
+    0.5,
     0.46,
     0.78
    ],
-   "klip": "olu_tasir_k"
+   "klip": "karinca_yakin_k"
   },
   {
    "n": 1,
@@ -221,14 +221,14 @@
   },
   {
    "n": 1,
-   "gorsel": "karinca_yakin_isirik",
+   "gorsel": "ortak_mide",
    "a": [
     0.5,
     0.5,
     1
    ],
    "b": [
-    0.53,
+    0.5,
     0.46,
     0.78
    ]
@@ -263,7 +263,21 @@
   },
   {
    "n": 1,
-   "gorsel": "arjantin_karincasi",
+   "gorsel": "kasif_karinca_yol",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "karinca_ahsap_toz",
    "a": [
     0.5,
     0.5,
@@ -273,21 +287,6 @@
     0.47,
     0.46,
     0.78
-   ],
-   "etiket": "Arjantin karıncası"
-  },
-  {
-   "n": 1,
-   "gorsel": "karinca_olu_tasir",
-   "a": [
-    0.5,
-    0.5,
-    1
-   ],
-   "b": [
-    0.5,
-    0.5,
-    0.7
    ]
   },
   {
@@ -534,18 +533,17 @@
   },
   {
    "n": 2,
-   "gorsel": "termit_isci_yakin",
+   "gorsel": "ev_genel",
    "a": [
     0.5,
     0.5,
     1
    ],
    "b": [
-    0.53,
+    0.5,
     0.46,
     0.78
-   ],
-   "etiket": "Termit"
+   ]
   },
   {
    "n": 1,
