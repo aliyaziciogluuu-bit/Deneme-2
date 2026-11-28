@@ -11,3 +11,8 @@ kapi_hisirti: KABUL (önceki karar geçerli; Wan karanlık deliğe yabancı hayv
 28 Kas: gerçekçi tarza geçildi; eski karikatür görseller yalnız arşiv
 28 Kas (gerçekçi tarz, görsel denetçi): KABUL g_kosu_yakin aday 1, g_kapidan aday 2, g_yaprak aday 1 (şartlı: yaprağa gömülü değil), g_burun_yakin aday 2. RET g_kosu (karikatür), g_duvar_kapi (delik yüksek), g_duvar_onu (dik duruş, delik yüksek), g_yol_guvenli (kuş, araba, delik yok), g_kapi_hisirti (kuş/böcek) — istem düzeltmesiyle son tur.
 28 Kas son tur: KABUL g_kosu aday 1. RET g_duvar_kapi, g_duvar_onu, g_yol_guvenli (insan/araç), g_kapi_hisirti (delik yüksek niş) — karşılama: g_kapidan, g_burun_yakin, g_yaprak, g_kosu_yakin.
+g_kosu: KABUL (aday 1; görsel denetçi 28 Kas son tur)
+g_kosu_yakin: KABUL (aday 1)
+g_kapidan: KABUL (aday 2)
+g_yaprak: KABUL (aday 1, şartlı)
+g_burun_yakin: KABUL (aday 2)

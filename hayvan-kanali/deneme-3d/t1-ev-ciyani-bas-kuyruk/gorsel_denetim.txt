@@ -10,3 +10,7 @@ banyo_bos: RET (iki tur; yeniden üretilmeyecek; görsel denetçi 28 Kas)
 28 Kas: gerçekçi tarza geçildi; eski karikatür görseller yalnız arşiv
 28 Kas (gerçekçi tarz, görsel denetçi): KABUL g_banyo_kosu aday 1 (şartlı), g_ciyan_tavan aday 1 (şartlı), g_bas_yakin aday 1 (şartlı), g_geri_cekil aday 2. RET g_arka_bacak, g_av_yaklas, g_bacak_tas, g_isik_iz, g_banyo_bos (saat) — g_arka_bacak, g_av_yaklas, g_banyo_bos istem düzeltmesiyle son tur; g_bacak_tas ve g_isik_iz düşürüldü (KABUL'lü görselle karşılanacak). Not: 15 çift bacak hiçbir görselde seçilemiyor, anlatımda bacak sayısı vurgulanmasın.
 28 Kas son tur: RET g_arka_bacak, g_av_yaklas (tırtıl gövde, kuyruk iğnesi), g_banyo_bos (saat) — karşılama: g_geri_cekil, g_banyo_kosu, g_ciyan_tavan, g_bas_yakin.
+g_banyo_kosu: KABUL (aday 1, şartlı; görsel denetçi 28 Kas)
+g_ciyan_tavan: KABUL (aday 1, şartlı)
+g_bas_yakin: KABUL (aday 1, şartlı)
+g_geri_cekil: KABUL (aday 2)

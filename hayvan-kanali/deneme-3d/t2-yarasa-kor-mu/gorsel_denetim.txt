@@ -10,3 +10,8 @@ aksam_gok: RET (iki tur; yeniden üretilmeyecek; görsel denetçi 28 Kas)
 28 Kas: gerçekçi tarza geçildi; eski karikatür görseller yalnız arşiv
 28 Kas (gerçekçi tarz, görsel denetçi): KABUL g_gok_siluet aday 2, g_kanat_yakin aday 1, g_yanki_don aday 1, g_aksam_gok aday 1. RET g_ucus_kamera, g_yuz_yakin, g_kulak_yakin (sevimli/karikatür yüz), g_ses_halka (fazladan kanat), g_dal_yanki (köpük halka) — ilk dördü istem düzeltmesiyle son tur; g_dal_yanki düşürüldü (g_yanki_don ile karşılanacak).
 28 Kas son tur: KABUL g_ses_halka aday 2 (şartlı, uzak plan). RET g_ucus_kamera, g_yuz_yakin, g_kulak_yakin (uzun sivri kulak, iri göz) — karşılama: g_gok_siluet, g_kanat_yakin, g_yanki_don.
+g_gok_siluet: KABUL (aday 2; görsel denetçi 28 Kas)
+g_kanat_yakin: KABUL (aday 1)
+g_yanki_don: KABUL (aday 1)
+g_ses_halka: KABUL (aday 2, şartlı: uzak plan)
+g_aksam_gok: KABUL (aday 1, hayvansız)
