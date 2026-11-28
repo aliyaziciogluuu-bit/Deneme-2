@@ -127,10 +127,11 @@
  },
  "018": {
   "yazi": "Ilıman bölgelerdeki yarasa türleri, sonbahar yaklaşırken kış uykusu yerlerinin çevresinde uçuşup toplanabiliyor.",
-  "duyulan": "ılımam bölgelerdeki yara satürleri sonbahar yaklaşırken kış uykusu yerlerinin çevresinde uçuşup toplanabiliyor.",
-  "hata": 3,
-  "sure": 6.38,
-  "uygun": false
+  "duyulan": "Ilıman bölgelerdeki yara satürleri sonbahar yaklaşırken kış uykusu yerlerinin çevresinde uçuşup toplanabiliyor.",
+  "hata": 0,
+  "sure": 6.86,
+  "uygun": true,
+  "tek_basina": true
  },
  "019": {
   "yazi": "Türkiye'deki yarasa türlerinin çoğunun kış uykusu için mağaraları seçtiği yazılıyor.",
