@@ -279,18 +279,20 @@
   "ikinci_dinleme": "large-v3 birebir (28 Kas)"
  },
  "039": {
-  "yazi": "Türkçe bir derleme, çıyanlar arasında en zehirli türlerin Skolopendra cinsinde olduğunu yazıyor.",
-  "duyulan": "Türkçe bir derleme, çıyanlar arasında en zehirli türlerin Skolopendra cinsinde olduğunu yazıyor.",
+  "yazi": "Türkçe bir derleme, çıyanlar arasında en zehirli türlerin bu cinste olduğunu yazıyor.",
+  "duyulan": "Türkçe bir derleme, çiyanlar arasında en zehirli türlerin bu cinste olduğunu yazıyor.",
   "hata": 0,
-  "sure": 5.18,
-  "uygun": true
+  "sure": 5.22,
+  "uygun": true,
+  "tek_basina": true
  },
  "040": {
-  "yazi": "Skolopendra cinsinin zehrine maruz kalanlarda şişme ve kızarıklığın yanında baş ağrısı, kalp çarpıntısı, bulantı ve kusma görülmüş.",
-  "duyulan": "Skolopendra cinsinin zehrine maruz kalanlarda şişme ve kızarıklığın yanında baş ağrısı, kalp çarpıntısı, bulantı ve kusma görülmüş.",
+  "yazi": "Bu cinsin zehrine maruz kalanlarda şişme ve kızarıklığın yanında baş ağrısı, kalp çarpıntısı, bulantı ve kusma görülmüş.",
+  "duyulan": "Bu cinsin zehrine maruz kalanlarda şişme ve kızarıklığın yanında baş ağrısı, kalp çarpıntısı, bulantı ve kusma görülmüş.",
   "hata": 0,
-  "sure": 8.16,
-  "uygun": true
+  "sure": 8.94,
+  "uygun": true,
+  "tek_basina": true
  },
  "041": {
   "yazi": "Bazı çıyan türleri ısırınca yetişkin biri için genellikle çok acı verici; şiddetli şişlik, titreme, ateş ve halsizlik yapabiliyor.",
@@ -489,11 +491,12 @@
   "uygun": true
  },
  "069": {
-  "yazi": "Kış derlememizde evinin çevresindeki komşuların hepsini bir arada göreceksin.",
-  "duyulan": "Kış derlememizde evinin çevresindeki komşuların hepsini bir arada göreceksin.",
+  "yazi": "Kış derlememizde evinin çevresindeki komşulardan kimi yerinde kalıyor, kimi gidiyor; birlikte bakacağız.",
+  "duyulan": "Kış derlememizde evinin çevresindeki komşulardan kimi yerinde kalıyor, kimi gidiyor. Birlikte bakacağız.",
   "hata": 0,
-  "sure": 4.62,
-  "uygun": true
+  "sure": 7.06,
+  "uygun": true,
+  "tek_basina": true
  },
  "070": {
   "yazi": "Komşunu tanı.",
