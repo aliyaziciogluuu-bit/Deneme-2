@@ -1,7 +1,7 @@
 {
   "dikey": true,
   "baslik": "Kara Bahçe Karıncası Kraliçesi Yemek Yemez mi? 🐜 #shorts",
-  "aciklama": "Avrupa'da yaygın kara bahçe karıncasının kraliçesi yuvayı kurarken yemek yemiyor; kanat kaslarının proteinini sindirerek yaşıyor. İlk işçiler çıktığında kraliçe, vücut ağırlığının yaklaşık yarısını kaybetmiş oluyor. Bu kraliçe en az on dokuz yıl yaşayabiliyor. Firavun karıncasının kolonisinde birçok kraliçe var. Bu yüzden koloni hızla parçalara bölünüp yeni yuvalar kurabiliyor. Tam video kanalımızda: \"Karınca Isırır mı?\"\n\nKaynaklar:\n- Vikipedi (İngilizce) – Black garden ant (Lasius niger): en.wikipedia.org/wiki/Lasius_niger\n- Vikipedi (İngilizce) – Pharaoh ant: en.wikipedia.org/wiki/Pharaoh_ant\n\n#shorts #karınca #doğa",
+  "aciklama": "İçinden Bak: kraliçe karınca yemeden nasıl yaşıyor?\n\nAvrupa'da yaygın kara bahçe karıncasının kraliçesi yuvayı kurarken yemek yemiyor; kanat kaslarının proteinini sindirerek yaşıyor. İlk işçiler çıktığında kraliçe, vücut ağırlığının yaklaşık yarısını kaybetmiş oluyor. Bu kraliçe en az on dokuz yıl yaşayabiliyor. Firavun karıncasının kolonisinde birçok kraliçe var. Bu yüzden koloni hızla parçalara bölünüp yeni yuvalar kurabiliyor. Tam video kanalımızda: \"Karınca Isırır mı?\"\n\nKaynaklar:\n- Vikipedi (İngilizce) – Black garden ant (Lasius niger): en.wikipedia.org/wiki/Lasius_niger\n- Vikipedi (İngilizce) – Pharaoh ant: en.wikipedia.org/wiki/Pharaoh_ant\n\n#shorts #karınca #doğa",
   "etiketler": [
     "karınca kraliçesi yemek yer mi",
     "kraliçe karınca kaç yıl yaşar",
@@ -16,7 +16,12 @@
   ],
   "kaynaklar": [],
   "beyan": "Görseller yapay zekâ ile üretilmiş çizimlerdir; seslendirme yapay zekâ ile yapılmıştır.",
-  "ana_video": "Karınca Isırır mı? (Ölüsünü Neden Taşıyor?)",
+  "ambiyans": {
+    "dosya": "../../../sesler/gece_cirit.ogg",
+    "seviye": 0.05,
+    "kaynak": "Kanal tarafından sentezlendi, telifsiz"
+  },
+  "ana_video": "Karınca Isırır mı? (Mutfağa Sırayla Nasıl Geliyor?)",
   "sahneler": [
     {
       "ad": "Kara Bahçe Karıncası Kraliçesi Yemek Yemez mi? 🐜 #shorts",
@@ -41,7 +46,5 @@
         }
       ]
     }
-  ],
-  "altyazi_stili": "kelime",
-  "muzik": "lyria_merak"
+  ]
 }

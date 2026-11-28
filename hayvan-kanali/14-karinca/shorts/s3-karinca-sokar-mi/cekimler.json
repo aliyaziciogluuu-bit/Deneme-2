@@ -5,24 +5,22 @@
    "gorsel": "karinca_yakin_isirik",
    "a": [
     0.5,
-    0.55,
-    0.6
+    0.5,
+    1.0
    ],
    "b": [
     0.5,
     0.5,
     0.85
-   ],
-   "klip": "karinca_yakin_k",
-   "kx": 0.5
+   ]
   },
   {
    "n": 1,
    "gorsel": "firavun_karincasi_yakin",
    "a": [
     0.5,
-    0.55,
-    0.6
+    0.5,
+    1.0
    ],
    "b": [
     0.5,

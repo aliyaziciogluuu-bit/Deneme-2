@@ -2,27 +2,25 @@
  "cekimler": [
   {
    "n": 1,
-   "gorsel": "karinca_yakin_isirik",
+   "gorsel": "kasif_kirinti",
    "a": [
     0.5,
-    0.55,
-    0.6
+    0.5,
+    1.0
    ],
    "b": [
     0.5,
     0.5,
     0.85
-   ],
-   "klip": "karinca_yakin_k",
-   "kx": 0.5
+   ]
   },
   {
    "n": 1,
-   "gorsel": "ortak_mide",
+   "gorsel": "karinca_koku_yakin",
    "a": [
     0.5,
-    0.55,
-    0.6
+    0.5,
+    1.0
    ],
    "b": [
     0.5,
@@ -46,7 +44,7 @@
   },
   {
    "n": 1,
-   "gorsel": "iki_tur_tezgah",
+   "gorsel": "karinca_iki_isaret",
    "a": [
     0.5,
     0.5,
@@ -60,11 +58,11 @@
   },
   {
    "n": 1,
-   "gorsel": "kasif_karinca_yol",
+   "gorsel": "arjantin_karincasi",
    "a": [
     0.5,
-    0.55,
-    0.6
+    0.5,
+    1.0
    ],
    "b": [
     0.5,
