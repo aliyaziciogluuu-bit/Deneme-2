@@ -701,5 +701,13 @@
   "sure": 5.1,
   "uygun": true,
   "tek_basina": true
+ },
+ "043": {
+  "yazi": "Bu kayıtlar sistemli bir sayım değil.",
+  "duyulan": "Bu kayıtlar sistemli bir sayım değil.",
+  "hata": 0,
+  "sure": 2.16,
+  "uygun": true,
+  "tek_basina": true
  }
 }

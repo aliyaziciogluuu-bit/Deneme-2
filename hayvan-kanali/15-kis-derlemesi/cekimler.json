@@ -116,6 +116,50 @@
   },
   {
    "n": 1,
+   "gorsel": "kirpi_yaprak_kesit",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.8
+   ],
+   "klip": "kirpi_yaprak_kesit_k"
+  },
+  {
+   "n": 1,
+   "gorsel": "kapak_kirpi_yaprak",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.76,
+    0.55,
+    0.5
+   ]
+  },
+  {
+   "n": 2,
+   "gorsel": "kirpi_kar_gunduz",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.68,
+    0.62,
+    0.6
+   ],
+   "klip": "kirpi_yuruyus_k"
+  },
+  {
+   "n": 1,
    "gorsel": "yaprak_yigini",
    "a": [
     0.5,
