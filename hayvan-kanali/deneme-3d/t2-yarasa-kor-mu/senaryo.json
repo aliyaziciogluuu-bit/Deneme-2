@@ -1,73 +1,74 @@
 {
- "dikey": true,
- "baslik": "Yarasa Kör mü? Karanlıkta Nasıl Çarpmıyor? 🦇 #shorts",
- "aciklama": "Yarasalar kör değil, gözleri var; çoğu yarasa ise insan kulağının duyamayacağı tiz sesler çıkarıp dönen yankıyla önündekinin ne olduğunu ve ne kadar uzakta olduğunu anlıyor. İlgili video: \"Yarasa Saça Yapışır mı? (Karanlıkta Nasıl Görüyor?)\"\n\n#shorts #yarasa #efsane #doğa #avludakikomşular",
- "etiketler": [
-  "yarasa",
-  "yarasa kör mü",
-  "yarasa karanlıkta nasıl görür",
-  "ekolokasyon",
-  "shorts",
-  "doğa"
- ],
- "ust_yazi": [
-  "YARASA",
-  "KÖR DEĞİL!"
- ],
- "kapsam": "yarasalar genel olarak; 'çoğu yarasa' denerek meyve yarasalarının çoğunlukla yankı kullanmadığı çekincesi korundu; sayı ve tür adı yok. Güvenlik/kuduz bilgisi bu Shorts'ta yok.",
- "kaynaklar": [
-  "Vikipedi (Türkçe) – Yarasa: tr.wikipedia.org/wiki/Yarasa",
-  "Wikipedia – Bat: en.wikipedia.org/wiki/Bat (04-yarasa onaylı kaynak eşlemesi, satır 16–18 ve 21)"
- ],
- "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
- "ana_video": "Yarasa Saça Yapışır mı? (Karanlıkta Nasıl Görüyor?)",
- "altyazi_stili": "kelime",
- "ses_tarzi": "puck_enerjik",
- "muzik": "lyria_merak",
- "ilk_kare": "Alacakaranlık bahçede, tek bir yarasa kameraya doğru kıvrılıyor; ağzından görünmez ses halkaları ince parlak dalgalar olarak yayılıyor ve bir dala çarpıp geri dönüyor.",
- "tur": "efsane",
- "sahneler": [
-  {
-   "ad": "Yarasa Kör mü? Karanlıkta Nasıl Çarpmıyor? 🦇 #shorts",
-   "cumleler": [
+  "dikey": true,
+  "baslik": "Yarasa Kör mü? Karanlıkta Yolunu Nasıl Buluyor? 🦇 #shorts",
+  "aciklama": "İçinden Bak: yarasa karanlıkta nasıl görüyor? Yarasalar kör değil, gözleri var; ama çoğu yarasa insan kulağının duyamayacağı tiz sesler çıkarıp dönen yankıyla önündekinin ne olduğunu ve ne kadar uzakta olduğunu anlıyor. İlgili video: \"Yarasa Saça Yapışır mı? (Karanlıkta Nasıl Görüyor?)\"\n\n#shorts #yarasa #efsane #doğa #avludakikomşular",
+  "etiketler": [
+    "yarasa",
+    "yarasa kör mü",
+    "yarasa karanlıkta nasıl görür",
+    "ekolokasyon",
+    "shorts",
+    "doğa"
+  ],
+  "ust_yazi": [
+    "YARASA",
+    "KÖR DEĞİL!"
+  ],
+  "kapsam": "yarasalar genel olarak; 'çoğu yarasa' denerek meyve yarasalarının çoğunlukla yankı kullanmadığı çekincesi korundu; sayı ve tür adı yok. Güvenlik/kuduz bilgisi bu Shorts'ta yok.",
+  "kaynaklar": [
+    "Vikipedi (Türkçe) – Yarasa: tr.wikipedia.org/wiki/Yarasa",
+    "Wikipedia – Bat: en.wikipedia.org/wiki/Bat (04-yarasa onaylı kaynak eşlemesi, satır 16–18 ve 21)"
+  ],
+  "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "ana_video": "Yarasa Saça Yapışır mı? (Karanlıkta Nasıl Görüyor?)",
+  "altyazi_stili": "kelime",
+  "ses_tarzi": "puck_enerjik",
+  "muzik": "lyria_merak",
+  "ilk_kare": "Alacakaranlık bahçede, tek bir yarasa kameraya doğru kıvrılıyor; ağzından görünmez ses halkaları ince parlak dalgalar olarak yayılıyor ve bir dala çarpıp geri dönüyor.",
+  "tur": "efsane",
+  "sahneler": [
     {
-     "yazi": "Akşam karanlığında bir yarasa başının üstünden kıvrılarak geçiyor!",
-     "gorsel_fikri": "Viewer POV looking up at dusk sky, a bat swoops in a curve overhead, silhouette against the orange-purple sky",
-     "dayanak": "04-yarasa/senaryo.json c7 (karanlıkta bile engelleri algılıyor; sahne kurulumu, bilgi iddiası yok)"
-    },
-    {
-     "yazi": "Kör mü acaba?",
-     "gorsel_fikri": "Bat hovers, eyes big and bright, comic question mark floats up",
-     "dayanak": "Soru; kaynak gerekmiyor (04-yarasa c12)"
-    },
-    {
-     "yazi": "Hayır, gözleri var!",
-     "gorsel_fikri": "Extreme close-up of a bat's face, the eyes blink and sparkle, ears twitch",
-     "dayanak": "04-yarasa/senaryo.json c13; eşleme satır 21: TRW «hiçbir tür kör değildir», ENW «no species is truly blind»"
-    },
-    {
-     "yazi": "Ama asıl sırrı sesi: çoğu yarasa insan kulağının duyamayacağı tiz sesler çıkarıyor.",
-     "gorsel_fikri": "Bat opens its mouth and invisible-to-human sound rings appear as thin glowing ripples spreading outward like a drop on a pond",
-     "dayanak": "04-yarasa/senaryo.json c8; eşleme satır 16–18: TRW «Küçük yarasalar ultrason yaratmak için gırtlaklarını kullanır ve bunu ağızlarından, bazen de burunlarından yayarlar»; ENW/TRW «ultrasonic»; 'çoğu' çekincesi (meyve yarasaları)"
-    },
-    {
-     "yazi": "Ses bir engele çarpıp geri dönüyor.",
-     "gorsel_fikri": "The glowing ring hits a tree branch and bounces back like a rubber ball",
-     "dayanak": "04-yarasa/senaryo.json c9; eşleme satır 16–18 (ekolokasyon)"
-    },
-    {
-     "yazi": "Yarasa yankıyı dinleyip önündekinin ne olduğunu ve ne kadar uzakta olduğunu anlıyor.",
-     "gorsel_fikri": "Bat's big ears swivel, a small hologram of the branch with a distance ruler pops up in front of it",
-     "dayanak": "04-yarasa/senaryo.json c10; eşleme satır 16–18 (ekolokasyon)"
-    },
-    {
-     "yazi": "Sanki karanlığa görünmez bir top atıp geri yakalıyor!",
-     "gorsel_fikri": "VISUAL GAG: the bat is a baseball catcher throwing glowing sound-balls into the dark and catching them back in a tiny glove, loops to the dusk sky shot",
-     "dayanak": "Benzetme; bilgi iddiası değil (c9–c11 özetinin görsel karşılığı)"
+      "ad": "Yarasa Kör mü? Karanlıkta Nasıl Çarpmıyor? 🦇 #shorts",
+      "cumleler": [
+        {
+          "yazi": "Akşam karanlığında bir yarasa başının üstünden kıvrılarak geçiyor!",
+          "gorsel_fikri": "Viewer POV looking up at dusk sky, a bat swoops in a curve overhead, silhouette against the orange-purple sky",
+          "dayanak": "04-yarasa/senaryo.json c7 (karanlıkta bile engelleri algılıyor; sahne kurulumu, bilgi iddiası yok)"
+        },
+        {
+          "yazi": "Kör mü acaba?",
+          "gorsel_fikri": "Bat hovers, eyes big and bright, comic question mark floats up",
+          "dayanak": "Soru; kaynak gerekmiyor (04-yarasa c12)"
+        },
+        {
+          "yazi": "Hayır, gözleri var!",
+          "gorsel_fikri": "Extreme close-up of a bat's face, the eyes blink and sparkle, ears twitch",
+          "dayanak": "04-yarasa/senaryo.json c13; eşleme satır 21: TRW «hiçbir tür kör değildir», ENW «no species is truly blind»"
+        },
+        {
+          "yazi": "Ama asıl sırrı sesi: çoğu yarasa insan kulağının duyamayacağı tiz sesler çıkarıyor.",
+          "gorsel_fikri": "Bat opens its mouth and invisible-to-human sound rings appear as thin glowing ripples spreading outward like a drop on a pond",
+          "dayanak": "04-yarasa/senaryo.json c8; eşleme satır 16–18: TRW «Küçük yarasalar ultrason yaratmak için gırtlaklarını kullanır ve bunu ağızlarından, bazen de burunlarından yayarlar»; ENW/TRW «ultrasonic»; 'çoğu' çekincesi (meyve yarasaları)"
+        },
+        {
+          "yazi": "Ses bir engele çarpıp geri dönüyor.",
+          "gorsel_fikri": "The glowing ring hits a tree branch and bounces back like a rubber ball",
+          "dayanak": "04-yarasa/senaryo.json c9; eşleme satır 16–18 (ekolokasyon)"
+        },
+        {
+          "yazi": "Yarasa yankıyı dinleyip önündekinin ne olduğunu ve ne kadar uzakta olduğunu anlıyor.",
+          "gorsel_fikri": "Bat's big ears swivel, a small hologram of the branch with a distance ruler pops up in front of it",
+          "dayanak": "04-yarasa/senaryo.json c10; eşleme satır 16–18 (ekolokasyon)"
+        },
+        {
+          "yazi": "Sanki karanlığa görünmez bir top atıp geri yakalıyor!",
+          "gorsel_fikri": "VISUAL GAG: the bat is a baseball catcher throwing glowing sound-balls into the dark and catching them back in a tiny glove, loops to the dusk sky shot",
+          "dayanak": "Benzetme; bilgi iddiası değil (c9–c11 özetinin görsel karşılığı)"
+        }
+      ]
     }
-   ]
-  }
- ],
- "ses_adi": "Puck",
- "uslup": "Energetic, playful and friendly Turkish storyteller talking directly to one friend, fast lively pace, natural excitement and small surprises in the voice, native Istanbul Turkish accent, like a popular science Shorts narrator"
+  ],
+  "ses_adi": "Puck",
+  "uslup": "Energetic, playful and friendly Turkish storyteller talking directly to one friend, fast lively pace, natural excitement and small surprises in the voice, native Istanbul Turkish accent, like a popular science Shorts narrator",
+  "sabit_yorum": "Akşamları bahçende yarasa gördün mü? Yerde bir yarasa bulursan çıplak elle dokunma, bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne haber ver."
 }
