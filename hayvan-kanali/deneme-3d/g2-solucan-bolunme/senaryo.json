@@ -1,0 +1,78 @@
+{
+  "dikey": true,
+  "baslik": "Solucan İkiye Bölününce İki Solucan Olmaz! 🪱 #shorts",
+  "aciklama": "İçinden Bak: bahçede kürek solucanı ikiye böldü; iki solucan mı olur? Solucanlar kopan halkalarını yenileyebiliyor ama bu türe ve yaranın büyüklüğüne göre değişiyor; yenilenmenin klitellum denen kalın kuşak sağlam kalırsa gerçekleştiği bildiriliyor. Bu yüzden genelde iki yeni solucan çıkmıyor.\n\n#shorts #solucan #bahçe #doğa #avludakikomşular",
+  "etiketler": [
+    "solucan",
+    "toprak solucanı",
+    "solucan ikiye bölünürse",
+    "solucan yenilenme",
+    "bahçe",
+    "shorts"
+  ],
+  "ust_yazi": [
+    "SOLUCAN",
+    "İKİYE BÖLÜNÜNCE?"
+  ],
+  "kapsam": "Toprak solucanları genel olarak; tür farkı çekinceyle belirtildi. 'İki yeni solucan çıkmaz' ifadesi 'genelde' ile söylendi (cümle 5 çıkarımdır, bkz. kaynak eşleme). Kasıtlı kesmeyi özendirmez.",
+  "kaynaklar": [
+    "Vikipedi (İngilizce) – Earthworm: en.wikipedia.org/wiki/Earthworm (28 Kas 2026 açıldı) (Live Science ve hakemli makale PMC sayfaları ağ kısıtı nedeniyle açılamadı; yazıya girmedi)"
+  ],
+  "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "altyazi_stili": "kelime",
+  "ses_tarzi": "puck_enerjik",
+  "muzik": "lyria_merak",
+  "ilk_kare": "Bahçe toprağında küreğin yanında nemli, parlak bir toprak solucanı; kalın kuşak bölgesi (klitellum) net görünüyor.",
+  "tur": "bilgi",
+  "sahneler": [
+    {
+      "ad": "Solucan İkiye Bölününce İki Solucan Olmaz! 🪱 #shorts",
+      "cumleler": [
+        {
+          "yazi": "Solucan ikiye bölününce iki solucan olmaz.",
+          "gorsel_fikri": "Photoreal: wet garden soil, a glistening earthworm on a spade blade, golden hour, macro",
+          "dayanak": "Başlık iddiası; cümle 4–5 ile desteklenir (Wikipedia Earthworm, Regeneration bölümü)"
+        },
+        {
+          "yazi": "Bahçeyi kazarken küreğin bir solucanı ikiye böldü, diyelim.",
+          "gorsel_fikri": "Photoreal: a garden spade in dark soil, a worm segment visible, no gore, no blood, tasteful",
+          "dayanak": "Anlatı kurgusu; bilgi iddiası yok. Wikipedia: yaralanmanın çoğu zaman yırtıcı ya da tarım makinesinden olduğu belirtilir"
+        },
+        {
+          "yazi": "Böyle yaralar çoğu zaman bir avcıdan ya da tarım makinesinden geliyor.",
+          "gorsel_fikri": "Photoreal: a blackbird at the edge of a tilled field near soil, worm out of focus, no gore",
+          "dayanak": "Wikipedia: «injury (mostly caused by a predator or agricultural machinery)»"
+        },
+        {
+          "yazi": "Solucanlar kopan halkalarını yenileyebiliyor; ama bu, türe ve yaranın büyüklüğüne göre değişiyor.",
+          "gorsel_fikri": "Photoreal: close-up of an earthworm's segmented rings in damp soil",
+          "dayanak": "Wikipedia: «Earthworm adults have the ability to regenerate lost segments, but this ability varies between species and the extent of damage»"
+        },
+        {
+          "yazi": "Yenilenme, klitellum denen kalın kuşak sağlam kaldıysa gerçekleşiyor.",
+          "ses": "klitelum",
+          "gorsel_fikri": "Photoreal macro: the pale thickened band (clitellum) on a worm, soft rim light",
+          "dayanak": "Wikipedia: «It has been shown that regeneration takes place only in the presence of an intact clitellum»"
+        },
+        {
+          "yazi": "Bu kuşak parçalardan yalnızca birinde kalacağı için, genelde iki yeni solucan çıkmıyor.",
+          "gorsel_fikri": "Photoreal: two separate soil mounds, only one with a moving worm, the other still; no gore",
+          "dayanak": "ÇIKARIM (kaynakta birebir yok): yenilenme yalnız sağlam klitellumda olduğundan ve klitellum tek parçada kalacağından; Wikipedia aynı cümle + tür farkı. Çekince 'genelde' ve cümle 6"
+        },
+        {
+          "yazi": "Bazı türlerde sonuç farklı olabilir.",
+          "gorsel_fikri": "Photoreal: different worm species side by side on soil, subtle size difference",
+          "dayanak": "Wikipedia: «this ability varies between species and the extent of damage»"
+        },
+        {
+          "yazi": "Yani kazarken solucanı ikiye bölmek, iki solucan kazanmak demek değil.",
+          "gorsel_fikri": "Loop: back to the spade in the garden, a worm slowly burrowing away into soil",
+          "dayanak": "Cümle 3–5 özeti"
+        }
+      ]
+    }
+  ],
+  "ses_adi": "Puck",
+  "uslup": "Energetic, playful and friendly Turkish storyteller talking directly to one friend, fast lively pace, natural excitement and small surprises in the voice, native Istanbul Turkish accent, like a popular science Shorts narrator",
+  "sabit_yorum": "Bahçede kazarken hiç solucanı yanlışlıkla kestin mi? Sen ne yapıyorsun?"
+}
