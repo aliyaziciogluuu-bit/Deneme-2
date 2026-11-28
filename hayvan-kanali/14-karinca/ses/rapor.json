@@ -313,5 +313,47 @@
   "hata": 0,
   "sure": 3.74,
   "uygun": true
+ },
+ "045": {
+  "yazi": "Evde kanatlı karınca gördüysen o ne?",
+  "duyulan": "Evde kanatlı karınca gördüysen o ne?",
+  "hata": 0,
+  "sure": 2.2,
+  "uygun": true
+ },
+ "046": {
+  "yazi": "Kanatlı olanlar üreyen karıncalar; kraliçelerle erkeklerin çoğunda kanat bulunuyor.",
+  "duyulan": "Kanatlı olanlar, üreyen karıncalar. Kraliçelerle erkeklerin çoğunda kanat bulunuyor.",
+  "hata": 0,
+  "sure": 5.12,
+  "uygun": true
+ },
+ "047": {
+  "yazi": "Kraliçe çiftleştikten sonra kanatlarını döküyor ve yeni bir yuva için uygun yer arıyor.",
+  "duyulan": "Kraliçe çiftleştikten sonra kanatlarını döküyor ve yeni bir yuva için uygun yer arıyor.",
+  "hata": 0,
+  "sure": 4.5,
+  "uygun": true
+ },
+ "048": {
+  "yazi": "Termit olabilir mi?",
+  "duyulan": "Termit olabilir mi?",
+  "hata": 0,
+  "sure": 1.0,
+  "uygun": true
+ },
+ "049": {
+  "yazi": "Termite akkarınca ya da beyaz karınca da denir; oysa termitler hamamböceği grubunun içinde yer alıyor.",
+  "duyulan": "Termite ak karınca ya da beyaz karınca da denir. Oysa termitler hamam böceği grubunun içinde yer alıyor.",
+  "hata": 0,
+  "sure": 5.94,
+  "uygun": true
+ },
+ "050": {
+  "yazi": "Karıncayı dirsekli anteni ve ince beli ele veriyor; termitin anteni boncuk gibi dizili.",
+  "duyulan": "Karıncayı dirseklü anteni ve ince beli ele veriyor. Termit'in anteni boncuk gibi dizili.",
+  "hata": 1,
+  "sure": 5.34,
+  "uygun": true
  }
 }

@@ -4,12 +4,12 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "gok_siluet",
-     "klip": "gokte_kivril"
+     "gorsel": "g_gok_siluet",
+     "klip": "g_gokte_kivril"
     },
     {
-     "gorsel": "havada_merak",
-     "klip": "kameraya_ucus"
+     "gorsel": "g_ucus_kamera",
+     "klip": "g_kameraya_ucus"
     }
    ]
   },
@@ -17,8 +17,8 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "havada_merak",
-     "klip": "merak_havada"
+     "gorsel": "g_ucus_kamera",
+     "klip": "g_kameraya_ucus"
     }
    ]
   },
@@ -26,8 +26,8 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "yuz_yakin",
-     "klip": "goz_kirp"
+     "gorsel": "g_yuz_yakin",
+     "klip": "g_goz_kirp"
     }
    ]
   },
@@ -35,16 +35,16 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "ses_halka",
-     "klip": "ses_yay"
+     "gorsel": "g_ses_halka",
+     "klip": "g_ses_yay"
     },
     {
-     "gorsel": "yuz_yakin",
-     "klip": "kulak_oynat"
+     "gorsel": "g_kulak_yakin",
+     "klip": "g_kulak_oynat"
     },
     {
-     "gorsel": "ses_halka",
-     "klip": "ses_ilerle"
+     "gorsel": "g_ses_halka",
+     "klip": "g_ses_yay"
     }
    ]
   },
@@ -52,8 +52,8 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "dal_yanki",
-     "klip": "yanki_don"
+     "gorsel": "g_dal_yanki",
+     "klip": "g_yanki_don_klip"
     }
    ]
   },
@@ -61,15 +61,15 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "kulak_hologram",
-     "klip": "kulak_cevir"
+     "gorsel": "g_kanat_yakin",
+     "klip": "g_kanat_cirp"
     },
     {
-     "gorsel": "yuz_yakin",
-     "klip": "kulak_oynat"
+     "gorsel": "g_kulak_yakin",
+     "klip": "g_kulak_oynat"
     },
     {
-     "gorsel": "dal_yanki"
+     "gorsel": "g_dal_yanki"
     }
    ]
   },
@@ -77,12 +77,12 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "ses_halka",
-     "klip": "ses_ilerle"
+     "gorsel": "g_yanki_don",
+     "klip": "g_yanki_dinle"
     },
     {
-     "gorsel": "gok_siluet",
-     "klip": "gokte_kivril"
+     "gorsel": "g_gok_siluet",
+     "klip": "g_gokte_kivril"
     }
    ]
   }

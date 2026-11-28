@@ -1,60 +1,67 @@
 {
- "stil": "Premium 3D animated feature-film look (not photorealistic), vivid saturated colors, playful cinematic lighting with warm and cool contrast, expressive but anatomically accurate animal, clean stylized materials, shallow depth of field, vertical composition with the main subject large and centered. No text, no letters, no numbers, no labels, no arrows, no signs, no watermark, no logo, no people.",
+ "stil": "Photorealistic cinematic 3D render, hyper-detailed macro close-up look, physically based materials, realistic skin, fur, chitin and wing membrane textures, shallow depth of field with natural bokeh, dramatic but natural lighting (single warm lamp, moonlight or dusk glow) with soft shadows, Anatolian village house and courtyard setting (stone walls, plaster, old tiles), calm natural color grading, correct real-animal anatomy, small realistic eyes, vertical composition with the main subject large. No cartoon look, no big cute eyes, no human facial expression, no text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no people.",
  "gorseller": [
   {
-   "ad": "duvar_kapi",
+   "ad": "g_duvar_kapi",
    "oran": "9:16",
-   "istem": "Magical moonlit night garden: at the base of an old stone garden wall a tiny round door-sized opening glows warm gold like a fairy-tale hobbit door, soft fireflies, a leaf pile in the corner, silver moonlight, vivid blue and gold, empty of animals.",
-   "not": "Hayvansız; duvar dibinde küçük yuvarlak parlayan geçit. Yazı ya da tabela yok.",
+   "istem": "Night garden: an old whitewashed stone garden wall in moonlight, at its base a small square opening about thirteen centimeters wide with warm lamp light glowing through from the other side, dry leaves and grass at the foot of the wall, clean untouched surroundings.",
+   "not": "Hayvansız; küçük kare delik, sıcak ışık. Delikten klip yapılmayacak (Wan hayvan ekler).",
    "aday": 1
   },
   {
-   "ad": "kosu",
+   "ad": "g_kosu",
    "oran": "9:16",
-   "istem": "Moonlit lane along a garden wall at night: a realistic Western European hedgehog (Erinaceus europaeus: dense brown and cream spines covering back and sides, a short pale furry face with a pointed snout and small wet black nose, small dark round eyes, small rounded ears, four short legs with small clawed toes) trotting fast toward the camera, tiny glowing footprints lighting up behind it, little dust puffs, rich blue night colors. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-   "not": "Kirpi dört bacaklı, sırtı dikenli, burun sivri; top gibi yuvarlanmış değil, yürüyor.",
+   "istem": "Moonlit dirt lane beside a stone wall: a realistic European hedgehog (Erinaceus europaeus: dense brown and cream banded spines on the back, paler brown fur on face and belly, long pointed snout, small black eyes, small rounded ears, short legs with five clawed toes), trots forward toward the camera, side-front view, damp grass and soft blue moonlight with a warm window glow far behind. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Avrupa kirpisi: sırtta kahve-krem halkalı sık diken, yüzde ve karında açık kahve tüy, uzun sivri burun, küçük siyah gözler, küçük yuvarlak kulaklar, kısa bacaklar ve beş parmak.",
    "aday": 2
   },
   {
-   "ad": "kosu_yakin",
+   "ad": "g_kosu_yakin",
    "oran": "9:16",
-   "istem": "Close portrait at night: a realistic Western European hedgehog (Erinaceus europaeus: dense brown and cream spines covering back and sides, a short pale furry face with a pointed snout and small wet black nose, small dark round eyes, small rounded ears, four short legs with small clawed toes) walking toward the camera, spines catching the moonlight, nose sniffing, warm glow from behind. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-   "not": "Yüz yakın plan; dikenler, sivri burun, iki göz.",
+   "istem": "Low ground-level macro: a realistic European hedgehog (Erinaceus europaeus: dense brown and cream banded spines on the back, paler brown fur on face and belly, long pointed snout, small black eyes, small rounded ears, short legs with five clawed toes), walks across dewy grass in moonlight, snout lowered and sniffing, spine texture and clawed toes sharp. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Avrupa kirpisi: sırtta kahve-krem halkalı sık diken, yüzde ve karında açık kahve tüy, uzun sivri burun, küçük siyah gözler, küçük yuvarlak kulaklar, kısa bacaklar ve beş parmak.",
    "aday": 2
   },
   {
-   "ad": "duvar_onu",
+   "ad": "g_duvar_onu",
    "oran": "9:16",
-   "istem": "Night garden: a cute stylized 3D animated Western European hedgehog with dense brown and cream spines and a pointed snout sits in the upper-middle of the frame with its face at about 40 percent of the frame height beside a stone garden wall; a round opening in the wall at ground level is about the size of the hedgehog's body; the lower third is only empty grass.",
-   "not": "Kirpi duvarın önünde, kapıya bakıyor; dört bacak, dikenli sırt.",
+   "istem": "Night, at the foot of a whitewashed stone garden wall: a realistic European hedgehog (Erinaceus europaeus: dense brown and cream banded spines on the back, paler brown fur on face and belly, long pointed snout, small black eyes, small rounded ears, short legs with five clawed toes), stands facing the wall, snout almost touching the plaster, a small square opening with warm glow a short distance to its right. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Avrupa kirpisi: sırtta kahve-krem halkalı sık diken, yüzde ve karında açık kahve tüy, uzun sivri burun, küçük siyah gözler, küçük yuvarlak kulaklar, kısa bacaklar ve beş parmak. Tek hayvan; delik duvarın alt kenarında.",
    "aday": 2
   },
   {
-   "ad": "kapidan",
+   "ad": "g_kapidan",
    "oran": "9:16",
-   "istem": "Cinematic side view: a realistic Western European hedgehog (Erinaceus europaeus: dense brown and cream spines covering back and sides, a short pale furry face with a pointed snout and small wet black nose, small dark round eyes, small rounded ears, four short legs with small clawed toes) slipping through the small glowing square opening at the base of the stone wall, front half already inside the golden glow, spiny back still outside, joyful shimmy, sparkles. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-   "not": "Kirpi deliğe yarı girmiş; ön yarısı içeride, dikenli sırtı dışarıda. Deliğe sığacak boyutta.",
+   "istem": "A realistic European hedgehog (Erinaceus europaeus: dense brown and cream banded spines on the back, paler brown fur on face and belly, long pointed snout, small black eyes, small rounded ears, short legs with five clawed toes), steps out through a small square opening at the base of a stone garden wall into a grassy garden, warm glow behind it, front half of the body visible, spines catching the light. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Avrupa kirpisi: sırtta kahve-krem halkalı sık diken, yüzde ve karında açık kahve tüy, uzun sivri burun, küçük siyah gözler, küçük yuvarlak kulaklar, kısa bacaklar ve beş parmak. Ön yarı görünür, arka yarı delikte; ekstra hayvan olmamalı. RİSKLİ.",
    "aday": 2
   },
   {
-   "ad": "yol_guvenli",
+   "ad": "g_yol_guvenli",
    "oran": "9:16",
-   "istem": "Seen from inside a safe green garden at night: a stone garden wall with a small round opening at its base opening onto more green garden and bushes; the far side of the wall that faces a road is solid with a thick hedge in front of it; a car far away in the distance; premium 3D animated film look; nothing else in the frame.",
-   "not": "Hayvansız; delik güvenli bahçe tarafına açılıyor, yol tarafı kapalı. Tabela/yazı yok.",
+   "istem": "Night: a quiet empty asphalt road far in the background with a distant street lamp glow, while in the foreground a stone garden wall with a small opening faces a calm grassy garden away from the road, soft moonlight.",
+   "not": "Hayvansız; delik yola değil bahçeye bakıyor. Klip yok.",
    "aday": 1
   },
   {
-   "ad": "yaprak",
+   "ad": "g_yaprak",
    "oran": "9:16",
-   "istem": "Cozy autumn corner of a garden at night: a realistic Western European hedgehog (Erinaceus europaeus: dense brown and cream spines covering back and sides, a short pale furry face with a pointed snout and small wet black nose, small dark round eyes, small rounded ears, four short legs with small clawed toes) burrowing into a big pile of golden brown leaves like a blanket, only its pointed nose and a few spines peeking out, warm lantern glow. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-   "not": "Kirpi yaprak öbeğinde; burun ve birkaç diken görünür.",
+   "istem": "Garden corner at night: a realistic European hedgehog (Erinaceus europaeus: dense brown and cream banded spines on the back, paler brown fur on face and belly, long pointed snout, small black eyes, small rounded ears, short legs with five clawed toes), partly buried in a heap of brown dry leaves against a stone wall, only the pointed snout and a few spines visible, warm soft light. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Avrupa kirpisi: sırtta kahve-krem halkalı sık diken, yüzde ve karında açık kahve tüy, uzun sivri burun, küçük siyah gözler, küçük yuvarlak kulaklar, kısa bacaklar ve beş parmak.",
    "aday": 2
   },
   {
-   "ad": "kapi_hisirti",
+   "ad": "g_burun_yakin",
    "oran": "9:16",
-   "istem": "Close-up at night of the small round glowing door at the base of the garden wall, dark opening inside, leaves nearby caught in a gentle rustle, fireflies, moonlit, empty of animals.",
-   "not": "Hayvansız; döngü karesi (ilk kareyle eşleşir).",
+   "istem": "Extreme macro of the face of a realistic European hedgehog (Erinaceus europaeus: dense brown and cream banded spines on the back, paler brown fur on face and belly, long pointed snout, small black eyes, small rounded ears, short legs with five clawed toes), the long pointed wet snout with whiskers, small black eyes and small rounded ear, dry leaves around, warm soft light. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Avrupa kirpisi: sırtta kahve-krem halkalı sık diken, yüzde ve karında açık kahve tüy, uzun sivri burun, küçük siyah gözler, küçük yuvarlak kulaklar, kısa bacaklar ve beş parmak. Gözler küçük.",
+   "aday": 2
+  },
+  {
+   "ad": "g_kapi_hisirti",
+   "oran": "9:16",
+   "istem": "Night stone garden wall with a small square opening at its base, warm glow flickering through it, dry leaves lifted lightly by a breeze in front, deep shadow depth.",
+   "not": "Hayvansız döngü karesi. Klip yapılmayacak.",
    "aday": 1
   }
  ]

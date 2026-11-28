@@ -4,7 +4,7 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "duvar_kapi"
+     "gorsel": "g_duvar_kapi"
     }
    ]
   },
@@ -12,12 +12,12 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "kosu",
-     "klip": "kosu_ileri"
+     "gorsel": "g_kosu",
+     "klip": "g_kosu_ileri"
     },
     {
-     "gorsel": "kosu_yakin",
-     "klip": "yakin_yuru",
+     "gorsel": "g_kosu_yakin",
+     "klip": "g_yakin_yuru",
      "kt": [
       1.2,
       3.9
@@ -29,7 +29,8 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "duvar_onu",
+     "gorsel": "g_duvar_onu",
+     "klip": "g_duvar_kokla",
      "a": [
       0.5,
       0.5,
@@ -47,11 +48,11 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "kapidan",
-     "klip": "cikis_isik"
+     "gorsel": "g_kapidan",
+     "klip": "g_cikis"
     },
     {
-     "gorsel": "kapidan",
+     "gorsel": "g_kapidan",
      "a": [
       0.5,
       0.55,
@@ -69,10 +70,11 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "yol_guvenli"
+     "gorsel": "g_yol_guvenli"
     },
     {
-     "gorsel": "kosu_yakin"
+     "gorsel": "g_kosu_yakin",
+     "klip": "g_yol_yuru"
     }
    ]
   },
@@ -80,12 +82,12 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "yaprak",
-     "klip": "yaprak_dal"
+     "gorsel": "g_yaprak",
+     "klip": "g_yaprak_dal"
     },
     {
-     "gorsel": "yaprak",
-     "klip": "burun_oynat"
+     "gorsel": "g_burun_yakin",
+     "klip": "g_burun_oynat"
     }
    ]
   },
@@ -93,11 +95,11 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "kapi_hisirti"
+     "gorsel": "g_kapi_hisirti"
     },
     {
-     "gorsel": "kosu",
-     "klip": "kosu_ileri"
+     "gorsel": "g_kosu",
+     "klip": "g_kosu_ileri"
     }
    ]
   }

@@ -2,58 +2,52 @@
  "model": "wan",
  "klipler": [
   {
-   "ad": "gokte_kivril",
-   "gorsel": "gok_siluet",
+   "ad": "g_gokte_kivril",
+   "gorsel": "g_gok_siluet",
    "sure": 5,
-   "istem": "The bat swoops in a smooth curve across the sky overhead, wings flapping steadily, silhouette crossing the frame from left to right; the camera tilts slightly to follow. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
+   "istem": "The bat banks in a smooth curve across the dusk sky, wings beating steadily. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
   },
   {
-   "ad": "kameraya_ucus",
-   "gorsel": "havada_merak",
+   "ad": "g_kameraya_ucus",
+   "gorsel": "g_ucus_kamera",
    "sure": 5,
-   "istem": "The bat flies toward the camera, flapping its wings in a steady rhythm, then banks to the right; background bokeh drifts. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
+   "istem": "The bat flies toward the camera with steady wingbeats, wing membranes flexing between the finger bones. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
   },
   {
-   "ad": "merak_havada",
-   "gorsel": "havada_merak",
+   "ad": "g_goz_kirp",
+   "gorsel": "g_yuz_yakin",
    "sure": 5,
-   "istem": "The bat flutters in place with quick wing beats, tilts its head to one side with curious eyes; static camera. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
+   "istem": "The bat blinks its small eyes slowly and its snout and whiskers twitch slightly. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
   },
   {
-   "ad": "goz_kirp",
-   "gorsel": "yuz_yakin",
+   "ad": "g_kulak_oynat",
+   "gorsel": "g_kulak_yakin",
    "sure": 5,
-   "istem": "The bat blinks its big bright eyes slowly twice and the ears twitch; static camera. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
+   "istem": "The bat's ear twitches and turns slightly, the small eye stays open, fur ruffles faintly. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
   },
   {
-   "ad": "kulak_oynat",
-   "gorsel": "yuz_yakin",
+   "ad": "g_ses_yay",
+   "gorsel": "g_ses_halka",
    "sure": 5,
-   "istem": "The bat's ears swivel left then right and its little nose twitches, head turning slightly; slow camera push-in. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
+   "istem": "The bat flies steadily, the thin translucent sound rings spread outward from its mouth and fade. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
   },
   {
-   "ad": "ses_yay",
-   "gorsel": "ses_halka",
+   "ad": "g_yanki_don_klip",
+   "gorsel": "g_dal_yanki",
    "sure": 5,
-   "istem": "The bat opens and closes its mouth and new glowing rings continuously spread outward from it while the bat flaps its wings; static camera. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
+   "istem": "The translucent rings travel to the branch and return as fainter rings; the bat flies on with steady wingbeats. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
   },
   {
-   "ad": "ses_ilerle",
-   "gorsel": "ses_halka",
+   "ad": "g_kanat_cirp",
+   "gorsel": "g_kanat_yakin",
    "sure": 5,
-   "istem": "The glowing sound rings travel quickly away from the bat across the dusk sky while the camera tracks forward slightly; the bat flaps. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
+   "istem": "The wing slowly folds and unfolds, the membrane stretching between the finger bones. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
   },
   {
-   "ad": "yanki_don",
-   "gorsel": "dal_yanki",
+   "ad": "g_yanki_dinle",
+   "gorsel": "g_yanki_don",
    "sure": 5,
-   "istem": "The glowing ring hits the branch, bounces back like a rubber ball and returns to the bat, sparkles fly; the bat flaps in place; static camera. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
-  },
-  {
-   "ad": "kulak_cevir",
-   "gorsel": "kulak_hologram",
-   "sure": 5,
-   "istem": "The bat's big ears swivel back and forth and the small glowing hologram branch pulses and spins gently; static camera. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
+   "istem": "The bat flies with steady wingbeats and its ears turn slightly toward the returning rings. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
   }
  ]
 }

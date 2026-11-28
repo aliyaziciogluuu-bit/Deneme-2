@@ -2,34 +2,46 @@
  "model": "wan",
  "klipler": [
   {
-   "ad": "kosu_ileri",
-   "gorsel": "kosu",
+   "ad": "g_kosu_ileri",
+   "gorsel": "g_kosu",
    "sure": 5,
-   "istem": "The hedgehog trots quickly toward the camera on its four short legs, little glowing footprints appear behind it; the camera retreats smoothly keeping it in frame. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
+   "istem": "The hedgehog trots steadily toward the camera, short legs moving, spines swaying slightly, snout sniffing. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
   },
   {
-   "ad": "yakin_yuru",
-   "gorsel": "kosu_yakin",
+   "ad": "g_yakin_yuru",
+   "gorsel": "g_kosu_yakin",
    "sure": 5,
-   "istem": "The hedgehog walks toward the camera sniffing, nose twitching, spines shimmering with each step; the camera tracks backward. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
+   "istem": "The hedgehog walks forward over the grass, snout sniffing, legs and clawed toes moving naturally. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
   },
   {
-   "ad": "cikis_isik",
-   "gorsel": "kapidan",
+   "ad": "g_duvar_kokla",
+   "gorsel": "g_duvar_onu",
    "sure": 5,
-   "istem": "The golden light inside the opening pulses and sparkles flow out while the hedgehog's back legs paddle; camera pushes in slowly. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
+   "istem": "The hedgehog sniffs along the wall, tilts its head slightly and turns toward the right. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
   },
   {
-   "ad": "yaprak_dal",
-   "gorsel": "yaprak",
+   "ad": "g_cikis",
+   "gorsel": "g_kapidan",
    "sure": 5,
-   "istem": "The hedgehog burrows deeper into the leaf pile, leaves shuffle and cover its back, only the nose remains; static camera. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
+   "istem": "The hedgehog steps forward out of the opening, snout sniffing, spines moving slightly. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
   },
   {
-   "ad": "burun_oynat",
-   "gorsel": "yaprak",
+   "ad": "g_yaprak_dal",
+   "gorsel": "g_yaprak",
    "sure": 5,
-   "istem": "The hedgehog's pointed nose twitches and sniffs out of the leaves and its dark eyes blink; slow camera push-in. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
+   "istem": "The leaves rustle and the snout pokes slightly out of the pile, the spines shift gently. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
+  },
+  {
+   "ad": "g_burun_oynat",
+   "gorsel": "g_burun_yakin",
+   "sure": 5,
+   "istem": "The hedgehog's wet nose twitches and sniffs, whiskers move, eye stays still and small. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
+  },
+  {
+   "ad": "g_yol_yuru",
+   "gorsel": "g_kosu_yakin",
+   "sure": 5,
+   "istem": "The hedgehog keeps walking past the camera along the grass, spines swaying. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
   }
  ]
 }

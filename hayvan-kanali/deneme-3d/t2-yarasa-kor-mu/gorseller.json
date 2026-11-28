@@ -1,60 +1,67 @@
 {
- "stil": "Premium 3D animated feature-film look (not photorealistic), vivid saturated colors, playful cinematic lighting with warm and cool contrast, expressive but anatomically accurate animal, clean stylized materials, shallow depth of field, vertical composition with the main subject large and centered. No text, no letters, no numbers, no labels, no arrows, no signs, no watermark, no logo, no people.",
+ "stil": "Photorealistic cinematic 3D render, hyper-detailed macro close-up look, physically based materials, realistic skin, fur, chitin and wing membrane textures, shallow depth of field with natural bokeh, dramatic but natural lighting (single warm lamp, moonlight or dusk glow) with soft shadows, Anatolian village house and courtyard setting (stone walls, plaster, old tiles), calm natural color grading, correct real-animal anatomy, small realistic eyes, vertical composition with the main subject large. No cartoon look, no big cute eyes, no human facial expression, no text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no people.",
  "gorseller": [
   {
-   "ad": "gok_siluet",
+   "ad": "g_gok_siluet",
    "oran": "9:16",
-   "istem": "Low-angle view looking straight up into a vivid orange and purple dusk sky with scattered clouds and dark tree tops at the edges; a realistic small insect-eating bat (soft brown fur, pointed face with small bright dark eyes open, large rounded ears, two leathery wing membranes stretched over long finger bones, a small thumb claw on each wing, two short feet) sweeping overhead in a curve, wings fully spread, backlit silhouette with rim light. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-   "not": "Yarasa: iki kanat zarı, iki kulak, gözler açık. Dört kanat ya da kuş gibi gaga olmamalı.",
+   "istem": "Low angle view up at an orange and violet dusk sky above an old stone courtyard wall and a bare fig branch; a realistic common pipistrelle bat (Pipistrellus pipistrellus: tiny dark brown body with fine short fur, small blackish face, small dark eyes, short rounded triangular ears, wing membrane stretched between four long thin finger bones, small free thumb claw, two legs, thin tail membrane), banks in a curve overhead with wings spread, dark silhouette with rim light. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Cüce yarasa: küçük koyu kahve gövde, küçük siyah yüz ve küçük gözler, kısa yuvarlak kulaklar, kanat zarı dört uzun ince parmak kemiği arasında, serbest küçük başparmak, iki bacak.",
    "aday": 2
   },
   {
-   "ad": "havada_merak",
+   "ad": "g_ucus_kamera",
    "oran": "9:16",
-   "istem": "Front view at dusk: a realistic small insect-eating bat (soft brown fur, pointed face with small bright dark eyes open, large rounded ears, two leathery wing membranes stretched over long finger bones, a small thumb claw on each wing, two short feet) flying toward the camera with wings wide, eyes big, bright and clearly visible, soft purple and amber bokeh garden behind. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-   "not": "Yarasanın gözleri belirgin (kör değil). İki kanat, iki kulak, burun sivri.",
+   "istem": "Dusk courtyard air, soft orange sky behind: a realistic common pipistrelle bat (Pipistrellus pipistrellus: tiny dark brown body with fine short fur, small blackish face, small dark eyes, short rounded triangular ears, wing membrane stretched between four long thin finger bones, small free thumb claw, two legs, thin tail membrane), flies toward the camera in a banking turn, wings fully open showing the membrane between the finger bones, sharp eye detail. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Cüce yarasa: küçük koyu kahve gövde, küçük siyah yüz ve küçük gözler, kısa yuvarlak kulaklar, kanat zarı dört uzun ince parmak kemiği arasında, serbest küçük başparmak, iki bacak.",
    "aday": 2
   },
   {
-   "ad": "yuz_yakin",
+   "ad": "g_yuz_yakin",
    "oran": "9:16",
-   "istem": "Extreme close-up of the face of a realistic small insect-eating bat (soft brown fur, pointed face with small bright dark eyes open, large rounded ears, two leathery wing membranes stretched over long finger bones, a small thumb claw on each wing, two short feet): big bright dark eyes, twitching rounded ears, tiny whiskers, warm rim light, dusk bokeh. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-   "not": "Yüz yakın plan: iki göz, iki büyük kulak, küçük burun. Tek göz ya da üç kulak olmamalı.",
+   "istem": "Extreme macro portrait of the face of a realistic common pipistrelle bat (Pipistrellus pipistrellus: tiny dark brown body with fine short fur, small blackish face, small dark eyes, short rounded triangular ears, wing membrane stretched between four long thin finger bones, small free thumb claw, two legs, thin tail membrane), hanging calmly from a rough plaster ceiling beam, small dark eyes open and clearly visible, short rounded ears, whiskered snout, warm soft light. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Cüce yarasa: küçük koyu kahve gövde, küçük siyah yüz ve küçük gözler, kısa yuvarlak kulaklar, kanat zarı dört uzun ince parmak kemiği arasında, serbest küçük başparmak, iki bacak. Gözler küçük, açık, koyu; sevimli büyük göz yok.",
    "aday": 2
   },
   {
-   "ad": "ses_halka",
+   "ad": "g_ses_halka",
    "oran": "9:16",
-   "istem": "Side view at dusk: a realistic small insect-eating bat (soft brown fur, pointed face with small bright dark eyes open, large rounded ears, two leathery wing membranes stretched over long finger bones, a small thumb claw on each wing, two short feet) in flight with its mouth open, thin glowing turquoise rings of sound spreading outward from its mouth like ripples on a pond, orange-purple sky. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-   "not": "Ağızdan yayılan ince parlak halkalar; yazı yok. Yarasa bütün, iki kanat.",
+   "istem": "Dusk garden: a realistic common pipistrelle bat (Pipistrellus pipistrellus: tiny dark brown body with fine short fur, small blackish face, small dark eyes, short rounded triangular ears, wing membrane stretched between four long thin finger bones, small free thumb claw, two legs, thin tail membrane), in flight facing left with its mouth slightly open, thin translucent pale-blue circular sound rings spreading outward from its mouth like ripples in the air, sharp wings. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Cüce yarasa: küçük koyu kahve gövde, küçük siyah yüz ve küçük gözler, kısa yuvarlak kulaklar, kanat zarı dört uzun ince parmak kemiği arasında, serbest küçük başparmak, iki bacak. Halkalar yalnız ağızdan, ince ve saydam.",
    "aday": 2
   },
   {
-   "ad": "dal_yanki",
+   "ad": "g_dal_yanki",
    "oran": "9:16",
-   "istem": "Dusk garden, ONLY ONE animal in the frame: a cute stylized 3D animated small brown bat with two leathery wing membranes fully spread, big open dark eyes, large rounded ears, no separate arms or hands, flying at the left; a bare gnarled tree branch on the right with nothing on it; a glowing turquoise ring touches the branch tip and bounces back toward the bat; lower third empty.",
-   "not": "Halka dala çarpıp dönüyor. Yarasa solda, iki kanat, gözler açık.",
+   "istem": "Dusk garden: thin translucent pale-blue circular rings reach a gnarled tree branch in the foreground and reflect back as smaller rings in the opposite direction, a realistic common pipistrelle bat (Pipistrellus pipistrellus: tiny dark brown body with fine short fur, small blackish face, small dark eyes, short rounded triangular ears, wing membrane stretched between four long thin finger bones, small free thumb claw, two legs, thin tail membrane) in flight at the far side of the frame, soft orange sky. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Cüce yarasa: küçük koyu kahve gövde, küçük siyah yüz ve küçük gözler, kısa yuvarlak kulaklar, kanat zarı dört uzun ince parmak kemiği arasında, serbest küçük başparmak, iki bacak. RİSKLİ: halkalar yarasa ve dalla karışabilir; dal doğal, yarasa tek.",
    "aday": 2
   },
   {
-   "ad": "kulak_hologram",
+   "ad": "g_kulak_yakin",
    "oran": "9:16",
-   "istem": "Close three-quarter view: a realistic small insect-eating bat (soft brown fur, pointed face with small bright dark eyes open, large rounded ears, two leathery wing membranes stretched over long finger bones, a small thumb claw on each wing, two short feet) with its big ears turned forward, in front of it a small glowing turquoise hologram of a branch with a thin dotted distance line (no numbers, no letters), dusk bokeh. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-   "not": "Hologram dal ve noktalı çizgi; sayı ya da yazı olmamalı.",
+   "istem": "Macro side profile of the head of a realistic common pipistrelle bat (Pipistrellus pipistrellus: tiny dark brown body with fine short fur, small blackish face, small dark eyes, short rounded triangular ears, wing membrane stretched between four long thin finger bones, small free thumb claw, two legs, thin tail membrane), the short rounded ear with fine ridges and the small dark eye in focus, fur texture visible, soft dusk rim light. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Cüce yarasa: küçük koyu kahve gövde, küçük siyah yüz ve küçük gözler, kısa yuvarlak kulaklar, kanat zarı dört uzun ince parmak kemiği arasında, serbest küçük başparmak, iki bacak. Kulak kısa ve yuvarlak; dev kulak yok.",
    "aday": 2
   },
   {
-   "ad": "top_eldiven",
+   "ad": "g_kanat_yakin",
    "oran": "9:16",
-   "istem": "Playful premium 3D animated dusk scene: a cute stylized 3D animated small brown bat with two leathery wing membranes fully spread, big open dark eyes, large rounded ears, no separate arms or hands; a small baseball glove sits on the thumb claw at the wrist of one wing; a glowing turquoise ball of sound flies toward the glove; the bat's face at about 40 percent of the frame height; lower third empty sky.",
-   "not": "Eldiven yalnızca bir kanat başparmağında, yarasa bütün; toplar parlak ses topu. Fazladan kol/uzuv olmamalı.",
+   "istem": "Macro of the open wing of a realistic common pipistrelle bat (Pipistrellus pipistrellus: tiny dark brown body with fine short fur, small blackish face, small dark eyes, short rounded triangular ears, wing membrane stretched between four long thin finger bones, small free thumb claw, two legs, thin tail membrane), the thin translucent brown wing membrane stretched between the long finger bones with visible veins, the small thumb claw at the front edge, dusk sky background blurred. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Cüce yarasa: küçük koyu kahve gövde, küçük siyah yüz ve küçük gözler, kısa yuvarlak kulaklar, kanat zarı dört uzun ince parmak kemiği arasında, serbest küçük başparmak, iki bacak. Parmak kemikleri zar içinde, dört uzun parmak + serbest başparmak.",
    "aday": 2
   },
   {
-   "ad": "aksam_gok",
+   "ad": "g_yanki_don",
    "oran": "9:16",
-   "istem": "Empty meadow clearing at dusk with only grass, a few small flowers and dark tree silhouettes, orange to purple sky with first stars, premium 3D animated film look, nothing else in the frame.",
-   "not": "Hayvansız akşam gökyüzü (döngü karesi).",
+   "istem": "Dusk garden: a realistic common pipistrelle bat (Pipistrellus pipistrellus: tiny dark brown body with fine short fur, small blackish face, small dark eyes, short rounded triangular ears, wing membrane stretched between four long thin finger bones, small free thumb claw, two legs, thin tail membrane), flying, with thin pale-blue sound rings returning toward its head and ears from a tree branch behind it, rings slightly brighter near the ears, soft orange sky. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Cüce yarasa: küçük koyu kahve gövde, küçük siyah yüz ve küçük gözler, kısa yuvarlak kulaklar, kanat zarı dört uzun ince parmak kemiği arasında, serbest küçük başparmak, iki bacak. RİSKLİ (top/eldiven yerine ses halkası dönüşü): halka kafaya dönüyor; yoksa altyazıyla bırak.",
+   "aday": 2
+  },
+  {
+   "ad": "g_aksam_gok",
+   "oran": "9:16",
+   "istem": "Dusk sky in deep orange and violet above an old Anatolian stone courtyard wall, a fig tree branch silhouette at one side, soft clouds, clean open sky in the center.",
+   "not": "Hayvansız akşam gökyüzü (döngü karesi); klip yapılmayacak.",
    "aday": 1
   }
  ]

@@ -1,0 +1,10 @@
+000 fark=0 | Kırkayak ısırmaz da sokmaz da. || Kırk ayak ısırmaz da sokmaz da.
+001 fark=0 | Birçok kırkayak, yanlardaki gözeneklerden kötü kokulu, tahriş edici bir sıvı salgılıyor. || Birçok kırk ayak, yanlardaki gözeneklerden kötü kokulu, tahriş edici bir sıvı salgılıyor.
+002 fark=0 | Hangisi olduğundan emin değilsen elle tutma. || Hangisi olduğundan emin değilsen elle tutma.
+003 fark=0 | Göze ya da deriye değerse bol suyla iyice yıka; gözde şikâyet sürerse sağlık kuruluşuna başvur. || Göze ya da deriye değerse bol suyla iyice yıka, gözde şikayet sürerse sağlık kuruluşuna başvur.
+004 fark=0 | Çıyan utangaçtır ama tehdit anında ısırabilir; kırkayak çoğu zaman kıvrılır. || Çiyan utangaçtır ama tehdit anında ısırabilir. Kırk ayak çoğu zaman kıvrılır.
+005 fark=4 | Küçük çocuklar ve arı alerjisi olanlar için tehlikeli olabilir; büyük çıyanlar ısırırsa bu kişilerde ağır alerjik tepki yapabilir. || Küçük çocuklar ve arı alerjisi olanlar için tehlikeli olabilir. Büyük cihanları sırırsa bu kişiler de ağır alerjik tepki yapabilir. || large-v3: Küçük çocuklar ve arı alerjisi olanlar için tehlikeli olabilir. Büyük çıyanlar ısırırsa bu kişilerde ağır alerjik tepki yapabilir.
+006 fark=1 | Nefes darlığı gibi ağır bir belirti olursa hemen acil servise git. || Nefes darlığı gibi ağır bir belirte olursa hemen acil servise git.
+007 fark=0 | Şiddetli ağrı, şişlik, ateş, kalp çarpıntısı, bulantı ya da kusma varsa vakit kaybetmeden bir sağlık kuruluşuna git. || Şiddetli ağrı, şişlik, ateş, kalp çarpıntısı, bulantı ya da kusma varsa vakit kaybetmeden bir sağlık kuruluşuna git.
+008 fark=0 | Isırılan yer günler içinde kötüleşiyor, morarıyor ya da ateş çıkıyorsa da bir hekime başvur. || Isırılan yer günler içinde kötüleşiyor, morarıyor ya da ateş çıkıyorsa da bir hekime başvur.
+009 fark=0 | Tam videosu kanalımızda. || Tam videosu kanalımızda.
