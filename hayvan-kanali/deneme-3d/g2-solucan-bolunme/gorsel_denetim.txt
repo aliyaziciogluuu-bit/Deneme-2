@@ -4,3 +4,4 @@ g_bahce_don: KABUL (aday 1)
 28 Kas RET: g_solucan_kurek ve g_klitellum (2. tur), g_solucan_toprak (karşılanacak)
 g_solucan_kurek: KABUL (aday 2, 2. tur; patron görsel kontrolü 28 Kas: göz yok, bütün gövde)
 28 Kas 2. tur RET (son): g_klitellum (1: göz, 2: kuşak yok) → g_halka_yakin ile karşılanacak
+28 Kas patron kare kontrolü: g_kurekte_kivrilir klibi RET (başta göz benzeri noktalar) — sabit g_solucan_kurek kullanılır.

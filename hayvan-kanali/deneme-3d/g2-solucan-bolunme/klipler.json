@@ -1,17 +1,18 @@
 {
- "model": "wan",
- "klipler": [
-  {
-   "ad": "g_kurekte_kivrilir",
-   "gorsel": "g_solucan_kurek",
-   "sure": 5,
-   "istem": "The earthworm slowly stretches and curls its front end on the spade blade, gentle slow motion. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
-  },
-  {
-   "ad": "g_halka_kayar",
-   "gorsel": "g_halka_yakin",
-   "sure": 5,
-   "istem": "The earthworm glides slowly forward through the soil, rings flexing smoothly. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
-  }
- ]
+  "model": "wan",
+  "klipler": [
+    {
+      "ad": "g_kurekte_kivrilir",
+      "gorsel": "g_solucan_kurek",
+      "sure": 5,
+      "istem": "The earthworm slowly stretches and curls its front end on the spade blade, gentle slow motion. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text.",
+      "dusuruldu": "28 Kas patron kare kontrolü: klipte solucan başında göz benzeri noktalar"
+    },
+    {
+      "ad": "g_halka_kayar",
+      "gorsel": "g_halka_yakin",
+      "sure": 5,
+      "istem": "The earthworm glides slowly forward through the soil, rings flexing smoothly. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
+    }
+  ]
 }
