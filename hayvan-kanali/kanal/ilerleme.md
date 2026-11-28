@@ -83,3 +83,6 @@ Hedef (YouTube İş Ortağı Programı): **1.000 abone** + son 12 ayda **4.000 s
 - Gelir/uygunluk (alt kademe, 22 Kas verisi): 380/500 abone; geçerli izlenme 8 saat/3.000 (365 gün); geçerli Shorts 1,5 B/3 Mn (90 gün). İzlenme saati yolu çok uzak; asıl yol Shorts görüntülemesi → günlük 3D Shorts serisi bu yüzden kritik.
 - Yarasa uzun video (27 saat): 30 gösterim, TO %3,3, trafik %75 göz atma + %25 doğrudan. Uzun videoların organik erişimi hâlâ çok düşük.
 - Organik hedef (öneri): 31 Aralık'a kadar 500 abone ve 90 günlük geçerli Shorts görüntülemesini 1,5 B'den 300 B'ye çıkarmak (3D seri günde ~5 B ortalama ile).
+
+## 28 Kasım – YPP sayacı düzeltmesi
+Kanal sahibi: Gelir sekmesi uygunluk ekranı **410 abone** gösteriyor. YouTube'un kendi paneli tanıtım abonelerini de şarta sayıyor (önceki "sayılmaz" varsayımı panel tarafından çürütüldü). Abone şartı için kalan: 90. Asıl darboğaz: 3 Mn geçerli Shorts görüntülemesi (90 gün) ya da 3.000 geçerli izlenme saati (365 gün) — tanıtım izlenmeleri bunlara sayılmıyor.

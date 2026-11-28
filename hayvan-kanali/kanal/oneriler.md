@@ -58,6 +58,8 @@ Elenenler: yabancı viral konuları Türkçeleştirme, "en zehirli 5" listeleri,
 
 ## Onaylanan
 
+- **G7–G10 (28 Kasım, kanal sahibi "dört karar evet"):** "İçinden Bak" seri adı + ayrı Shorts listesi + sabit vaat; yayın saati testi (19:00/12:00, Studio planlamasıyla); halk inancı açılı 3 deneme Shorts; çıyandan sonraki uzun video karınca.
+
 - **E1 – Bitiş ekranı ve "sıradaki komşu" ipucu:** kanal sahibi 19 Kasım'da onayladı. Kırlangıçtan başlayarak her videonun kapanışında "Sıradaki komşu: …" cümlesi; kanal sahibi yüklerken YouTube bitiş ekranına sıradaki videoyu ekler.
 - **Görsel düzenleme denemesi (Flux Kontext):** kanal sahibi 19 Kasım'da onayladı; denendi, sonuç dersler defterinde.
 
