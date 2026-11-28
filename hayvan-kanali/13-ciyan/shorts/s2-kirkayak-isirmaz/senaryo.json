@@ -16,11 +16,6 @@
   ],
   "kaynaklar": [],
   "beyan": "Görseller yapay zekâ ile üretilmiş çizimlerdir; seslendirme yapay zekâ ile yapılmıştır.",
-  "ambiyans": {
-    "dosya": "../../../sesler/gece_cirit.ogg",
-    "seviye": 0.05,
-    "kaynak": "Kanal tarafından sentezlendi, telifsiz"
-  },
   "ana_video": "Çıyan Isırır mı? (Kırkayakla Aynı Mı?)",
   "sahneler": [
     {
@@ -58,5 +53,7 @@
         }
       ]
     }
-  ]
+  ],
+  "altyazi_stili": "kelime",
+  "muzik": "lyria_merak"
 }

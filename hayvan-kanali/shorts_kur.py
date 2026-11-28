@@ -44,6 +44,13 @@ def kur(video: str):
                    "ust_yazi": sh["ust_yazi"], "kaynaklar": [], "beyan": sh.get("beyan", "Görseller yapay zekâ ile üretilmiş çizimlerdir; seslendirme yapay zekâ ile yapılmıştır."),
                    "ambiyans": amb, "ana_video": ana_senaryo["baslik"],
                    "sahneler": [{"ad": sh["baslik"], "cumleler": [{k2: v for k2, v in c.items() if k2 in ("yazi", "ses")} for c in sh["cumleler"]]}]}
+        # 28 Kas: yükseltilmiş biçim (kelime altyazı + müzik) shorts.json'da tutulur; bekçi yeniden kurunca kaybolmasın.
+        for anahtar in ("altyazi_stili", "muzik"):
+            deger = sh.get(anahtar, tanim.get(anahtar))
+            if deger:
+                senaryo[anahtar] = deger
+        if senaryo.get("muzik"):
+            senaryo.pop("ambiyans", None)
         yaz_degistiyse(k / "senaryo.json", json.dumps(senaryo, ensure_ascii=False, indent=2) + "\n")
         cekimler = []
         for c in sh["cumleler"]:
