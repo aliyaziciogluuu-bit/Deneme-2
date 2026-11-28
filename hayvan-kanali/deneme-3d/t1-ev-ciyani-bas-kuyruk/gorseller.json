@@ -1,68 +1,68 @@
 {
- "stil": "Photorealistic cinematic 3D render, hyper-detailed macro close-up look, physically based materials, realistic skin, fur, chitin and wing membrane textures, shallow depth of field with natural bokeh, dramatic but natural lighting (single warm lamp, moonlight or dusk glow) with soft shadows, Anatolian village house and courtyard setting (stone walls, plaster, old tiles), calm natural color grading, correct real-animal anatomy, small realistic eyes, vertical composition with the main subject large. No cartoon look, no big cute eyes, no human facial expression, no text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no people.",
- "gorseller": [
-  {
-   "ad": "g_banyo_kosu",
-   "oran": "9:16",
-   "istem": "Night bathroom with old turquoise ceramic tiles, a single warm bulb has just lit the wall; a realistic house centipede (Scutigera coleoptrata: short oval greyish-yellow body with three dark lengthwise stripes, exactly fifteen pairs of very long banded legs, last pair extremely long like antennae, two long thin antennae at the head, small dark compound eyes), body flat on the surface, sprints up the tile wall toward the camera, legs slightly blurred by motion, dramatic backlight, macro eye level. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-   "not": "Ev çıyanı: kısa oval gövde, üç koyu çizgi, 15 çift çok uzun halkalı bacak, arka çift antene benzer, iki ön anten, gövde yüzeye yassı.",
-   "aday": 2
-  },
-  {
-   "ad": "g_ciyan_tavan",
-   "oran": "9:16",
-   "istem": "Upside-down view of a whitewashed plaster bathroom ceiling in warm lamp glow: a realistic house centipede (Scutigera coleoptrata: short oval greyish-yellow body with three dark lengthwise stripes, exactly fifteen pairs of very long banded legs, last pair extremely long like antennae, two long thin antennae at the head, small dark compound eyes), body flat on the surface, runs along the ceiling away from the camera, legs fanned out symmetrically, macro lens. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-   "not": "Ev çıyanı: kısa oval gövde, üç koyu çizgi, 15 çift çok uzun halkalı bacak, arka çift antene benzer, iki ön anten, gövde yüzeye yassı. Tavanda simetrik.",
-   "aday": 2
-  },
-  {
-   "ad": "g_bas_yakin",
-   "oran": "9:16",
-   "istem": "Extreme macro of the front end of a realistic house centipede (Scutigera coleoptrata: short oval greyish-yellow body with three dark lengthwise stripes, exactly fifteen pairs of very long banded legs, last pair extremely long like antennae, two long thin antennae at the head, small dark compound eyes), body flat on the surface, the two long thin antennae and small dark compound eyes in sharp focus, glossy turquoise tile background softly blurred, warm side light. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-   "not": "Ev çıyanı: kısa oval gövde, üç koyu çizgi, 15 çift çok uzun halkalı bacak, arka çift antene benzer, iki ön anten, gövde yüzeye yassı. Ön uç: iki anten, küçük koyu gözler.",
-   "aday": 2
-  },
-  {
-   "ad": "g_arka_bacak",
-   "oran": "9:16",
-   "istem": "Macro view from above of the rear half of a realistic house centipede (Scutigera coleoptrata: short oval greyish-yellow body with three dark lengthwise stripes, exactly fifteen pairs of very long banded legs, last pair extremely long like antennae, two long thin antennae at the head, small dark compound eyes), body flat on the surface, the two extremely long banded hind legs trailing behind the body like thin antennae, pale plaster wall, soft warm light. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-   "not": "Ev çıyanı: kısa oval gövde, üç koyu çizgi, 15 çift çok uzun halkalı bacak, arka çift antene benzer, iki ön anten, gövde yüzeye yassı. Arka iki bacak uzun, ince, halkalı, antene benzer; ikinci baş/anten olmamalı. RİSKLİ: iki turda RET almıştı.",
-   "aday": 2
-  },
-  {
-   "ad": "g_av_yaklas",
-   "oran": "9:16",
-   "istem": "Old tile floor in warm lamp light: a realistic house centipede (Scutigera coleoptrata: short oval greyish-yellow body with three dark lengthwise stripes, exactly fifteen pairs of very long banded legs, last pair extremely long like antennae, two long thin antennae at the head, small dark compound eyes), body flat on the surface, creeps toward a small pale cricket resting a few centimeters away, front legs lifted slightly, natural hunting posture, macro view. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-   "not": "Ev çıyanı: kısa oval gövde, üç koyu çizgi, 15 çift çok uzun halkalı bacak, arka çift antene benzer, iki ön anten, gövde yüzeye yassı. Av küçük bir cırcırböceği, kansız; kement/şapka yok. Bacaklar yalnızca bacak.",
-   "aday": 2
-  },
-  {
-   "ad": "g_bacak_tas",
-   "oran": "9:16",
-   "istem": "Low macro angle on a stone-tile floor: a realistic house centipede (Scutigera coleoptrata: short oval greyish-yellow body with three dark lengthwise stripes, exactly fifteen pairs of very long banded legs, last pair extremely long like antennae, two long thin antennae at the head, small dark compound eyes), body flat on the surface, one thin leg lightly pinned under a small pebble, the other legs braced to pull away, tiny dust in warm side light, no wound. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-   "not": "Ev çıyanı: kısa oval gövde, üç koyu çizgi, 15 çift çok uzun halkalı bacak, arka çift antene benzer, iki ön anten, gövde yüzeye yassı. Bir bacak çakıl altında; yara/kan yok.",
-   "aday": 2
-  },
-  {
-   "ad": "g_geri_cekil",
-   "oran": "9:16",
-   "istem": "Wide shot of a tiled bathroom wall from further back: a realistic house centipede (Scutigera coleoptrata: short oval greyish-yellow body with three dark lengthwise stripes, exactly fifteen pairs of very long banded legs, last pair extremely long like antennae, two long thin antennae at the head, small dark compound eyes), body flat on the surface, resting in the center of the wall, mirror edge and shower corner softly blurred, warm lamp and cool window light mix. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-   "not": "Ev çıyanı: kısa oval gövde, üç koyu çizgi, 15 çift çok uzun halkalı bacak, arka çift antene benzer, iki ön anten, gövde yüzeye yassı. Küçük ve bütün gövdesiyle görünür.",
-   "aday": 2
-  },
-  {
-   "ad": "g_isik_iz",
-   "oran": "9:16",
-   "istem": "Dark tiled wall, long-exposure photograph look: a realistic house centipede (Scutigera coleoptrata: short oval greyish-yellow body with three dark lengthwise stripes, exactly fifteen pairs of very long banded legs, last pair extremely long like antennae, two long thin antennae at the head, small dark compound eyes), body flat on the surface, moving diagonally, its two extremely long hind legs leave thin soft golden light trails curving behind it, body and fifteen leg pairs sharp, warm bokeh lamp in the background. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-   "not": "Ev çıyanı: kısa oval gövde, üç koyu çizgi, 15 çift çok uzun halkalı bacak, arka çift antene benzer, iki ön anten, gövde yüzeye yassı. RİSKLİ: ışık izi anatomiyi bozabilir; iz yalnız arka bacaklardan, ek uzuv sayılmamalı. Olmazsa altyazıyla bırak.",
-   "aday": 2
-  },
-  {
-   "ad": "g_banyo_bos",
-   "oran": "9:16",
-   "istem": "Quiet old bathroom corner with turquoise ceramic tiles, a warm wall lamp, a chrome tap and the edge of a white bathtub, soft steam drifting, cinematic warm light, clean empty tiles in the foreground.",
-   "not": "Hayvansız banyo duvarı (döngü karesi); klip yapılmayacak.",
-   "aday": 1
-  }
- ]
+  "stil": "Photorealistic cinematic 3D render, hyper-detailed macro close-up look, physically based materials, realistic skin, fur, chitin and wing membrane textures, shallow depth of field with natural bokeh, dramatic but natural lighting (single warm lamp, moonlight or dusk glow) with soft shadows, Anatolian village house and courtyard setting (stone walls, plaster, old tiles), calm natural color grading, correct real-animal anatomy, small realistic eyes, vertical composition with the main subject large. No cartoon look, no big cute eyes, no human facial expression, no text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no people.",
+  "gorseller": [
+    {
+      "ad": "g_banyo_kosu",
+      "oran": "9:16",
+      "istem": "Night bathroom with old turquoise ceramic tiles, a single warm bulb has just lit the wall; a realistic house centipede (Scutigera coleoptrata: short oval greyish-yellow body with three dark lengthwise stripes, exactly fifteen pairs of very long banded legs, last pair extremely long like antennae, two long thin antennae at the head, small dark compound eyes), body flat on the surface, sprints up the tile wall toward the camera, legs slightly blurred by motion, dramatic backlight, macro eye level. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+      "not": "Ev çıyanı: kısa oval gövde, üç koyu çizgi, 15 çift çok uzun halkalı bacak, arka çift antene benzer, iki ön anten, gövde yüzeye yassı.",
+      "aday": 2
+    },
+    {
+      "ad": "g_ciyan_tavan",
+      "oran": "9:16",
+      "istem": "Upside-down view of a whitewashed plaster bathroom ceiling in warm lamp glow: a realistic house centipede (Scutigera coleoptrata: short oval greyish-yellow body with three dark lengthwise stripes, exactly fifteen pairs of very long banded legs, last pair extremely long like antennae, two long thin antennae at the head, small dark compound eyes), body flat on the surface, runs along the ceiling away from the camera, legs fanned out symmetrically, macro lens. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+      "not": "Ev çıyanı: kısa oval gövde, üç koyu çizgi, 15 çift çok uzun halkalı bacak, arka çift antene benzer, iki ön anten, gövde yüzeye yassı. Tavanda simetrik.",
+      "aday": 2
+    },
+    {
+      "ad": "g_bas_yakin",
+      "oran": "9:16",
+      "istem": "Extreme macro of the front end of a realistic house centipede (Scutigera coleoptrata: short oval greyish-yellow body with three dark lengthwise stripes, exactly fifteen pairs of very long banded legs, last pair extremely long like antennae, two long thin antennae at the head, small dark compound eyes), body flat on the surface, the two long thin antennae and small dark compound eyes in sharp focus, glossy turquoise tile background softly blurred, warm side light. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+      "not": "Ev çıyanı: kısa oval gövde, üç koyu çizgi, 15 çift çok uzun halkalı bacak, arka çift antene benzer, iki ön anten, gövde yüzeye yassı. Ön uç: iki anten, küçük koyu gözler.",
+      "aday": 2
+    },
+    {
+      "ad": "g_arka_bacak",
+      "oran": "9:16",
+      "istem": "Macro view from above of the rear half of a realistic house centipede (Scutigera coleoptrata: short oval greyish-yellow body with three dark lengthwise stripes, exactly fifteen pairs of very long banded legs, last pair extremely long like antennae, two long thin antennae at the head, small dark compound eyes), body flat on the surface, the two extremely long banded hind legs trailing behind the body like thin antennae, pale plaster wall, soft warm light. The animal sits in the upper middle part of the frame, with calm empty space in the lower third. Viewed from above, the rear end is plain, no tail, no filaments; the last two legs are two thin long banded legs that start from the sides of the body and trail backward; body flat and short with fifteen leg pairs along the sides.",
+      "not": "Ev çıyanı: kısa oval gövde, üç koyu çizgi, 15 çift çok uzun halkalı bacak, arka çift antene benzer, iki ön anten, gövde yüzeye yassı. Arka iki bacak uzun, ince, halkalı, antene benzer; ikinci baş/anten olmamalı. RİSKLİ: iki turda RET almıştı.",
+      "aday": 2
+    },
+    {
+      "ad": "g_av_yaklas",
+      "oran": "9:16",
+      "istem": "Old tile floor in warm lamp light: a realistic house centipede (Scutigera coleoptrata: short oval greyish-yellow body with three dark lengthwise stripes, exactly fifteen pairs of very long banded legs, last pair extremely long like antennae, two long thin antennae at the head, small dark compound eyes), body flat on the surface, creeps toward a small pale cricket resting a few centimeters away, front legs lifted slightly, natural hunting posture, macro view. The animal sits in the upper middle part of the frame, with calm empty space in the lower third. The centipede has long thin banded legs and a flat low body, no tube body; a tiny pale cricket the size of a fingertip rests on the floor ahead of it.",
+      "not": "Ev çıyanı: kısa oval gövde, üç koyu çizgi, 15 çift çok uzun halkalı bacak, arka çift antene benzer, iki ön anten, gövde yüzeye yassı. Av küçük bir cırcırböceği, kansız; kement/şapka yok. Bacaklar yalnızca bacak.",
+      "aday": 2
+    },
+    {
+      "ad": "g_bacak_tas",
+      "oran": "9:16",
+      "istem": "Low macro angle on a stone-tile floor: a realistic house centipede (Scutigera coleoptrata: short oval greyish-yellow body with three dark lengthwise stripes, exactly fifteen pairs of very long banded legs, last pair extremely long like antennae, two long thin antennae at the head, small dark compound eyes), body flat on the surface, one thin leg lightly pinned under a small pebble, the other legs braced to pull away, tiny dust in warm side light, no wound. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+      "not": "Ev çıyanı: kısa oval gövde, üç koyu çizgi, 15 çift çok uzun halkalı bacak, arka çift antene benzer, iki ön anten, gövde yüzeye yassı. Bir bacak çakıl altında; yara/kan yok.",
+      "aday": 2
+    },
+    {
+      "ad": "g_geri_cekil",
+      "oran": "9:16",
+      "istem": "Wide shot of a tiled bathroom wall from further back: a realistic house centipede (Scutigera coleoptrata: short oval greyish-yellow body with three dark lengthwise stripes, exactly fifteen pairs of very long banded legs, last pair extremely long like antennae, two long thin antennae at the head, small dark compound eyes), body flat on the surface, resting in the center of the wall, mirror edge and shower corner softly blurred, warm lamp and cool window light mix. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+      "not": "Ev çıyanı: kısa oval gövde, üç koyu çizgi, 15 çift çok uzun halkalı bacak, arka çift antene benzer, iki ön anten, gövde yüzeye yassı. Küçük ve bütün gövdesiyle görünür.",
+      "aday": 2
+    },
+    {
+      "ad": "g_isik_iz",
+      "oran": "9:16",
+      "istem": "Dark tiled wall, long-exposure photograph look: a realistic house centipede (Scutigera coleoptrata: short oval greyish-yellow body with three dark lengthwise stripes, exactly fifteen pairs of very long banded legs, last pair extremely long like antennae, two long thin antennae at the head, small dark compound eyes), body flat on the surface, moving diagonally, its two extremely long hind legs leave thin soft golden light trails curving behind it, body and fifteen leg pairs sharp, warm bokeh lamp in the background. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+      "not": "Ev çıyanı: kısa oval gövde, üç koyu çizgi, 15 çift çok uzun halkalı bacak, arka çift antene benzer, iki ön anten, gövde yüzeye yassı. RİSKLİ: ışık izi anatomiyi bozabilir; iz yalnız arka bacaklardan, ek uzuv sayılmamalı. Olmazsa altyazıyla bırak.",
+      "aday": 2
+    },
+    {
+      "ad": "g_banyo_bos",
+      "oran": "9:16",
+      "istem": "Quiet old bathroom corner with turquoise ceramic tiles, a warm wall lamp, a chrome tap and the edge of a white bathtub, soft steam drifting, cinematic warm light, clean empty tiles in the foreground. No clock, no wall objects other than the lamp.",
+      "not": "Hayvansız banyo duvarı (döngü karesi); klip yapılmayacak.",
+      "aday": 1
+    }
+  ]
 }

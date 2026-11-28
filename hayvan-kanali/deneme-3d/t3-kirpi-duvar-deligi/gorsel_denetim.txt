@@ -9,3 +9,4 @@ yol_guvenli: KABUL (aday 1, şartlı: görselde yol yok; yol_isik klibi yapılma
 kapi_hisirti: KABUL (önceki karar geçerli; Wan karanlık deliğe yabancı hayvan ekliyor: yalnız sabit görsel, klip yok; görsel denetçi 28 Kas)
 
 28 Kas: gerçekçi tarza geçildi; eski karikatür görseller yalnız arşiv
+28 Kas (gerçekçi tarz, görsel denetçi): KABUL g_kosu_yakin aday 1, g_kapidan aday 2, g_yaprak aday 1 (şartlı: yaprağa gömülü değil), g_burun_yakin aday 2. RET g_kosu (karikatür), g_duvar_kapi (delik yüksek), g_duvar_onu (dik duruş, delik yüksek), g_yol_guvenli (kuş, araba, delik yok), g_kapi_hisirti (kuş/böcek) — istem düzeltmesiyle son tur.

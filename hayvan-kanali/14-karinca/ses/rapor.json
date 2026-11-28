@@ -425,5 +425,54 @@
   "hata": 0,
   "sure": 5.08,
   "uygun": true
+ },
+ "061": {
+  "yazi": "Karıncalar eve girerse ne yapmalısın?",
+  "duyulan": "Karıncalar eve girerse ne yapmalısın?",
+  "hata": 0,
+  "sure": 2.02,
+  "uygun": true
+ },
+ "062": {
+  "yazi": "Bazı karıncalar saklı yiyeceği basıyor, bazıları su arıyor, bazıları da evin yapısına zarar verebiliyor.",
+  "duyulan": "Bazı karıncalar saklı yiyeceği basıyor, bazıları su arıyor, bazıları da evin yapısına zarar verebiliyor.",
+  "hata": 0,
+  "sure": 6.04,
+  "uygun": true
+ },
+ "063": {
+  "yazi": "Önce yiyeceği ve suyu kes: evcil hayvan mamasını da kapalı kapta sakla.",
+  "duyulan": "Önce yiyeceği ve suyu kes. Evcil hayvan mamasını da kapalı kapta sakla.",
+  "hata": 0,
+  "sure": 4.44,
+  "uygun": true
+ },
+ "064": {
+  "yazi": "Kırıntıyı ve dökülenleri süpürüp sil, sızıntıları onar.",
+  "duyulan": "Kırıntıyı ve dökülenleri süpürüp sil. Sızıntıları onar.",
+  "hata": 0,
+  "sure": 3.28,
+  "uygun": true
+ },
+ "065": {
+  "yazi": "Çatlakları kapat; bitkileri evin temelinden uzak tut.",
+  "duyulan": "Çatlakları kapat, bitkileri evin temelinden uzak tut.",
+  "hata": 0,
+  "sure": 3.12,
+  "uygun": true
+ },
+ "066": {
+  "yazi": "Firavun karıncası olduğunu düşünüyorsan sprey sıkma; sprey bu türü dağıtıp koloniyi bölebiliyor.",
+  "duyulan": "Firavun karıncası olduğunu düşünüyorsan spray sıkma, spray bu türü dağıtıp koloniyi bölebiliyor.",
+  "hata": 2,
+  "sure": 5.21,
+  "uygun": false
+ },
+ "067": {
+  "yazi": "Bize göre bütün önlemlere rağmen karıncalar duvarın içinden gelmeye devam ediyorsa bir uzmandan yardım almak gerekir.",
+  "duyulan": "Bize göre bütün önlemlere rağmen karıncalar duvarın içinden gelmeye devam ediyorsa bir uzmandan yardım almak gerekir.",
+  "hata": 0,
+  "sure": 6.38,
+  "uygun": true
  }
 }

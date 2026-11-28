@@ -8,3 +8,4 @@ top_eldiven: RET (iki tur; yeniden üretilmeyecek; top-eldiven benzetmesi altyaz
 aksam_gok: RET (iki tur; yeniden üretilmeyecek; görsel denetçi 28 Kas)
 
 28 Kas: gerçekçi tarza geçildi; eski karikatür görseller yalnız arşiv
+28 Kas (gerçekçi tarz, görsel denetçi): KABUL g_gok_siluet aday 2, g_kanat_yakin aday 1, g_yanki_don aday 1, g_aksam_gok aday 1. RET g_ucus_kamera, g_yuz_yakin, g_kulak_yakin (sevimli/karikatür yüz), g_ses_halka (fazladan kanat), g_dal_yanki (köpük halka) — ilk dördü istem düzeltmesiyle son tur; g_dal_yanki düşürüldü (g_yanki_don ile karşılanacak).
