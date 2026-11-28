@@ -1,0 +1,44 @@
+{
+ "000": {
+  "yazi": "Avrupa'da yaygın kara bahçe karıncasının kraliçesi yuvayı kurarken yemek yemiyor; kanat kaslarının proteinini sindirerek yaşıyor.",
+  "duyulan": "Avrupa'da yaygın karabahçe karıncasının kraliçesi, yuvayı kurarken yemek yemiyor. Kanat kaslarının proteinini sindirerek yaşıyor.",
+  "hata": 0,
+  "sure": 8.0,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "İlk işçiler çıktığında kraliçe, vücut ağırlığının yaklaşık yarısını kaybetmiş oluyor.",
+  "duyulan": "ilk işçiler çıktığında kraliçe vücut ağırlığının yaklaşık yarısını kaybetmiş oluyor.",
+  "hata": 0,
+  "sure": 4.88,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Bu kraliçe en az on dokuz yıl yaşayabiliyor.",
+  "duyulan": "bu kraliçe en az 19 yıl yaşayabiliyor.",
+  "hata": 0,
+  "sure": 2.64,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Firavun karıncasının kolonisinde birçok kraliçe var.",
+  "duyulan": "Firavun karıncasının kolonisinde birçok kraliçe var.",
+  "hata": 0,
+  "sure": 2.58,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Bu yüzden koloni hızla parçalara bölünüp yeni yuvalar kurabiliyor.",
+  "duyulan": "Bu yüzden koloni hızla parçalara bölünüp yeni yuvalar kurabiliyor.",
+  "hata": 0,
+  "sure": 3.34,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Tam videosu kanalımızda.",
+  "duyulan": "Tam videosu kanalımızda.",
+  "hata": 0,
+  "sure": 1.36,
+  "uygun": true
+ }
+}

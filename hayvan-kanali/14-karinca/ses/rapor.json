@@ -70,433 +70,426 @@
   "uygun": true
  },
  "010": {
-  "yazi": "Böyle bir yanlışı her hafta düzeltiyoruz; sıradakini kaçırmamak için abone ol.",
-  "duyulan": "Böyle bir yanlışı her hafta düzeltiyoruz. Sıradakini kaçırmamak için abone ol.",
-  "hata": 0,
-  "sure": 4.52,
-  "uygun": true
- },
- "011": {
-  "yazi": "Salı ve cumartesi akşamı yeni komşu geliyor.",
-  "duyulan": "Salı ve Cumartesi akşamı yeni komşu geliyor.",
-  "hata": 0,
-  "sure": 2.62,
-  "uygun": true
- },
- "012": {
   "yazi": "Peki iz yalnızca \"gel\" mi diyor?",
   "duyulan": "Peki iz yalnızca gel mi diyor?",
   "hata": 0,
   "sure": 2.2,
   "uygun": true
  },
- "013": {
+ "011": {
   "yazi": "Firavun karıncası, bir yolun işe yaramadığını da koku bırakarak haber veriyor.",
   "duyulan": "Firavun karıncası bir yolun işe yaramadığını da koku bırakarak haber veriyor.",
   "hata": 0,
   "sure": 4.04,
   "uygun": true
  },
- "014": {
+ "012": {
   "yazi": "Vikipedi'ye göre böyle bir uyarı kokusu kullandığı ilk bulunan karınca bu.",
   "duyulan": "Wikipedia'ya göre böyle bir uyarı kokusu kullandığı ilk bulunan karınca bu.",
   "hata": 0,
   "sure": 4.16,
   "uygun": true
  },
- "015": {
-  "yazi": "Vikipedi'ye göre firavun karıncaları geceleri duruyor ve sabah sekiz civarında işe başlıyor.",
-  "duyulan": "Wikipedia'ya göre firavun karıncaları geceleri duruyor ve sabah 8 civarında işe başlıyor.",
+ "013": {
+  "yazi": "Böyle bir yanlışı her hafta düzeltiyoruz; sıradakini kaçırmamak için abone ol.",
+  "duyulan": "Böyle bir yanlışı her hafta düzeltiyoruz. Sıradakini kaçırmamak için abone ol.",
   "hata": 0,
-  "sure": 5.44,
+  "sure": 4.52,
   "uygun": true
  },
- "016": {
+ "014": {
+  "yazi": "Salı ve cumartesi akşamı yeni komşu geliyor.",
+  "duyulan": "Salı ve Cumartesi akşamı yeni komşu geliyor.",
+  "hata": 0,
+  "sure": 2.62,
+  "uygun": true
+ },
+ "015": {
   "yazi": "Karınca eve dönüş yolunu nasıl buluyor?",
   "duyulan": "Karınca eve dönüş yolunu nasıl buluyor?",
   "hata": 0,
   "sure": 2.12,
   "uygun": true
  },
- "017": {
+ "016": {
   "yazi": "Sahra çölü karıncası, eve dönerken adımlarını sayan bir iç sayaç kullanıyor.",
   "duyulan": "Sahra Çölü karıncası, eve dönerken adımlarını sayan bir it sayaç kullanıyor.",
   "hata": 1,
   "sure": 4.64,
   "uygun": true
  },
- "018": {
+ "017": {
   "yazi": "Karınca ölü arkadaşını neden taşır?",
   "duyulan": "Karınca ölü arkadaşını neden taşır?",
   "hata": 0,
   "sure": 2.46,
   "uygun": true
  },
- "019": {
+ "018": {
   "yazi": "Plinius, doğa tarihi kitabında karıncaların insandan başka ölülerini gömen tek hayvan olduğunu iddia etmiş.",
   "duyulan": "Plinius doğa tarihi kitabında karıncaların insandan başka ölülerini gömen tek hayvan olduğunu iddia etmiş.",
   "hata": 0,
   "sure": 6.5,
   "uygun": true
  },
- "020": {
+ "019": {
   "yazi": "Karıncanın ölüyü taşıması bir temizlik davranışı; hastalığın koloniye yayılmasını önlüyor.",
   "duyulan": "Karıncanın ölüyü taşıması bir temizlik davranışı, hastalığın koloniye yayılmasını önlüyor.",
   "hata": 0,
   "sure": 5.0,
   "uygun": true
  },
- "021": {
+ "020": {
   "yazi": "Karıncalar canlıyla ölüyü kokudan ayırıyor.",
   "duyulan": "Karıncalar canlı ile ölüyü kokudan ayırıyor.",
   "hata": 0,
   "sure": 2.22,
   "uygun": true
  },
- "022": {
+ "021": {
   "yazi": "Bazı deneylerde, yağlar bozunurken çıkan oleik ve linoleik asidin bu davranışı başlattığı bulunmuş.",
   "duyulan": "Bazı deneylerde yağlar bozulurken çıkan oleik ve linoleik asidin bu davranışı başlattığı bulunmuş.",
   "hata": 1,
   "sure": 5.86,
   "uygun": true
  },
- "023": {
+ "022": {
   "yazi": "Bütün karıncalar aynı işarete mi bakıyor?",
   "duyulan": "Bütün karıncalar aynı işarete mi bakıyor?",
   "hata": 0,
   "sure": 2.06,
   "uygun": true
  },
- "024": {
+ "023": {
   "yazi": "Arjantin karıncasında tersi oluyor: canlıya özgü kokunun yokluğu, ölü taşımayı başlatıyor.",
   "duyulan": "Arjantin karıncasında tersi oluyor. Canlıya özgü kokunun yokluğu ölü taşımayı başlatıyor.",
   "hata": 0,
   "sure": 5.22,
   "uygun": true
  },
- "025": {
+ "024": {
   "yazi": "Ölüyü çoğunlukla bu işe ayrılmış işçiler taşıyor; ya uzak bir noktaya ya yuvaya yakın bir çöplüğe bırakıyor.",
   "duyulan": "Ölüyü çoğunlukla bu işe ayrılmış işçiler taşıyor. Ya uzak bir noktaya, ya yuvaya yakın bir çöplüğe bırakıyor.",
   "hata": 0,
   "sure": 5.68,
   "uygun": true
  },
- "026": {
+ "025": {
   "yazi": "Ateş karıncası Türkiye'de var mı?",
   "duyulan": "Ateş Karıncası Türkiye'de Var mı?",
   "hata": 0,
   "sure": 1.86,
   "uygun": true
  },
- "027": {
+ "026": {
   "yazi": "Sokması acı veriyor: önce yanma hissi, saatler içinde şişlik, yirmi dört ila otuz altı saatte beyaz kabarcık olabiliyor.",
   "duyulan": "Sokması acı veriyor. Önce yanma hissi, saatler içinde şişlik, 24 ila 36 saatte beyaz kabarcık olabiliyor.",
   "hata": 0,
   "sure": 7.42,
   "uygun": true
  },
- "028": {
+ "027": {
   "yazi": "Bir derleme, ateş karıncası denen Solenopsis geminata'nın Türkiye kaydını tartışmalı buluyor.",
   "duyulan": "Bir derleme, Ateş Karıncası denen Solenopsis Geminata'nın Türkiye kaydını tartışmalı buluyor.",
   "hata": 0,
   "sure": 5.54,
   "uygun": true
  },
- "029": {
+ "028": {
   "yazi": "Aynı derleme, sonraki bir çalışmanın bu türü Türkiye'nin karınca listesinden çıkardığını aktarıyor.",
   "duyulan": "Aynı derleme, sonraki bir çalışmanın bu türü Türkiye'nin karınca listesinden çıkardığını aktarıyor.",
   "hata": 0,
   "sure": 5.12,
   "uygun": true
  },
- "030": {
+ "029": {
   "yazi": "Kırmızı görünen her karınca ateş karıncası değil; kırmızı karınca adı başka cinslere de veriliyor.",
   "duyulan": "Kırmızı görünen her karınca ateş karıncası değil, kırmızı karınca adı başka cinslere de veriliyor.",
   "hata": 0,
   "sure": 5.38,
   "uygun": true
  },
- "031": {
+ "030": {
   "yazi": "Karınca sokarsa ne yapmalısın?",
   "duyulan": "Karınca sokarsa ne yapmalısın?",
   "hata": 0,
   "sure": 1.74,
   "uygun": true
  },
- "032": {
+ "031": {
   "yazi": "Bize göre sokulan ya da ısırılan yeri sabunlu suyla yıkamak iyi olur.",
   "duyulan": "Bize göre sokulan ya da ısırılan yeri sabunlu suyla yıkamak iyi olur.",
   "hata": 0,
   "sure": 3.86,
   "uygun": true
  },
- "033": {
+ "032": {
   "yazi": "Kabarcığı kurcalama; kaşınınca enfekte olabiliyor.",
   "duyulan": "Kabarcığı kurcalama, kaşınınca enfekte olabiliyor.",
   "hata": 0,
   "sure": 2.86,
   "uygun": true
  },
- "034": {
+ "033": {
   "yazi": "Bazı kişiler ateş karıncası zehrine alerji geliştirebiliyor.",
   "duyulan": "Bazı kişiler ateş karıncası zehrini alerji geliştirebiliyor.",
   "hata": 1,
   "sure": 3.24,
   "uygun": true
  },
- "035": {
+ "034": {
   "yazi": "Sokulduktan sonra göğüs ağrısı, nefes darlığı, baş dönmesi, mide bulantısı, ağır şişlik ya da peltek konuşma olursa hemen acil servise git.",
   "duyulan": "Sokulduktan sonra göğüs ağrısı, nefes darlığı, baş dönmesi, mide bulantısı, ağır şişlik ya da peltek konuşma olursa hemen acil servise git.",
   "hata": 0,
   "sure": 9.26,
   "uygun": true
  },
- "036": {
+ "035": {
   "yazi": "Türkiye'de yayımlanan bir olgu sunumu, karınca ısırığından sonra şişen bir çocuğu anlatıp bunu nadir bir durum olarak belirtiyor.",
   "duyulan": "Türkiye'de yayımlanan bir olgu sunumu, karınca ısırığından sonra şişen bir çocuğu anlatıp bunu nadir bir durum olarak belirtiyor.",
   "hata": 0,
   "sure": 6.4,
   "uygun": true
  },
- "037": {
+ "036": {
   "yazi": "Bize göre çocukta ısırıktan sonra şişlik artarsa bir sağlık kuruluşuna başvurmak doğru olur.",
   "duyulan": "Bize göre çocukta ısırıktan sonra şişlik artarsa bir sağlık kuruluşuna başvurmak doğru olur.",
   "hata": 0,
   "sure": 4.86,
   "uygun": true
  },
- "038": {
+ "037": {
   "yazi": "Neyin ısırdığına ve nasıl tedavi edileceğine karar vermek sana değil, hekime düşer.",
   "duyulan": "Neyin ısırdığına ve nasıl tedavi edileceğine karar vermek sana değil hekime düşer.",
   "hata": 0,
   "sure": 4.54,
   "uygun": true
  },
- "039": {
+ "038": {
   "yazi": "Bu sıranın arkasındaki kraliçe ne yapıyor?",
   "duyulan": "Bu sıranın arkasındaki Kraliçe ne yapıyor?",
   "hata": 0,
   "sure": 2.34,
   "uygun": true
  },
- "040": {
+ "039": {
   "yazi": "Avrupa'da yaygın kara bahçe karıncasının kraliçesi yuvayı kurarken yemek yemiyor; kanat kaslarının proteinini sindirerek yaşıyor.",
   "duyulan": "Avrupa'da yaygın karabahçe karıncasının kraliçesi yuvayı kurarken yemek yemiyor, kanat kaslarının proteinini sindirerek yaşıyor.",
   "hata": 0,
   "sure": 8.26,
   "uygun": true
  },
- "041": {
+ "040": {
   "yazi": "İlk işçiler çıktığında kraliçe, vücut ağırlığının yaklaşık yarısını kaybetmiş oluyor.",
   "duyulan": "ilk işçiler çıktığında kraliçe vücut ağırlığının yaklaşık yarısını kaybetmiş oluyor.",
   "hata": 0,
   "sure": 5.24,
   "uygun": true
  },
- "042": {
+ "041": {
   "yazi": "Bu kraliçe en az on dokuz yıl yaşayabiliyor.",
   "duyulan": "bu kraliçe en az 19 yıl yaşayabiliyor.",
   "hata": 0,
   "sure": 2.88,
   "uygun": true
  },
- "043": {
+ "042": {
   "yazi": "Firavun karıncasının kolonisinde birçok kraliçe var.",
   "duyulan": "Firavun karıncasının kolonisinde birçok kraliçe var.",
   "hata": 0,
   "sure": 2.92,
   "uygun": true
  },
- "044": {
+ "043": {
   "yazi": "Bu yüzden koloni hızla parçalara bölünüp yeni yuvalar kurabiliyor.",
   "duyulan": "Bu yüzden koloni hızla parçalara bölünüp yeni yuvalar kurabiliyor.",
   "hata": 0,
   "sure": 3.74,
   "uygun": true
  },
- "045": {
+ "044": {
   "yazi": "Evde kanatlı karınca gördüysen o ne?",
   "duyulan": "Evde kanatlı karınca gördüysen o ne?",
   "hata": 0,
   "sure": 2.2,
   "uygun": true
  },
- "046": {
+ "045": {
   "yazi": "Kanatlı olanlar üreyen karıncalar; kraliçelerle erkeklerin çoğunda kanat bulunuyor.",
   "duyulan": "Kanatlı olanlar, üreyen karıncalar. Kraliçelerle erkeklerin çoğunda kanat bulunuyor.",
   "hata": 0,
   "sure": 5.12,
   "uygun": true
  },
- "047": {
+ "046": {
   "yazi": "Kraliçe çiftleştikten sonra kanatlarını döküyor ve yeni bir yuva için uygun yer arıyor.",
   "duyulan": "Kraliçe çiftleştikten sonra kanatlarını döküyor ve yeni bir yuva için uygun yer arıyor.",
   "hata": 0,
   "sure": 4.5,
   "uygun": true
  },
- "048": {
+ "047": {
   "yazi": "Termit olabilir mi?",
   "duyulan": "Termit olabilir mi?",
   "hata": 0,
   "sure": 1.0,
   "uygun": true
  },
- "049": {
+ "048": {
   "yazi": "Termite akkarınca ya da beyaz karınca da denir; oysa termitler hamamböceği grubunun içinde yer alıyor.",
   "duyulan": "Termite ak karınca ya da beyaz karınca da denir. Oysa termitler hamam böceği grubunun içinde yer alıyor.",
   "hata": 0,
   "sure": 5.94,
   "uygun": true
  },
- "050": {
+ "049": {
   "yazi": "Karıncayı dirsekli anteni ve ince beli ele veriyor; termitin anteni boncuk gibi dizili.",
   "duyulan": "Karıncayı dirseklü anteni ve ince beli ele veriyor. Termit'in anteni boncuk gibi dizili.",
   "hata": 1,
   "sure": 5.34,
   "uygun": true
  },
- "051": {
+ "050": {
   "yazi": "Karınca bahçende neyin peşinde?",
   "duyulan": "Karınca bahçende neyin peşinde?",
   "hata": 0,
   "sure": 1.88,
   "uygun": true
  },
- "052": {
+ "051": {
   "yazi": "Birçok karınca türü, yaprak bitinin salgıladığı tatlı bal özünü topluyor.",
   "duyulan": "birçok karınca türü yaprak bitinin salgıladığı tatlı bal hüzünü topluyor.",
   "hata": 1,
   "sure": 4.28,
   "uygun": true
  },
- "053": {
+ "052": {
   "yazi": "Karıncalar sıvı yiyeceği ortak mide denen bir yerde taşıyıp yuvadakilerle ağızdan ağıza paylaşıyor.",
   "duyulan": "Karıncalar sıvı yiyeceği ortak mide denen bir yerde taşıyıp yuvadakilerle ağızdan ağızla paylaşıyor.",
   "hata": 1,
   "sure": 5.96,
   "uygun": true
  },
- "054": {
+ "053": {
   "yazi": "Kara bahçe karıncası bitleri yırtıcılardan, örneğin uğur böceğinden uzak tutuyor.",
   "duyulan": "Karabahçe karıncası bitleri yırtıcılardan, örneğin uğur böceğinden uzak tutuyor.",
   "hata": 0,
   "sure": 4.76,
   "uygun": true
  },
- "055": {
+ "054": {
   "yazi": "Evde de aynı tatlı arayışı var: Lasius neglectus esas olarak şekerli besinlerle besleniyor ve evlerin içini istila edebiliyor.",
   "duyulan": "Evde de aynı tatlı arayışı var. Lasius neglectus esas olarak şekerli besinlerle besleniyor ve evlerin içini istila edebiliyor.",
   "hata": 0,
   "sure": 8.12,
   "uygun": true
  },
- "056": {
+ "055": {
   "yazi": "Türkçe derleme bu türü İzmir, Muğla, Konya ve Van gibi birçok ilden kayıtlı gösteriyor.",
   "duyulan": "Türkçe derleme bu türü İzmir, Muğla, Konya ve Van gibi birçok ilden kayıtlı gösteriyor.",
   "hata": 0,
   "sure": 5.96,
   "uygun": true
  },
- "057": {
+ "056": {
   "yazi": "Mutfağa gelen karınca hep aynı karınca mı?",
   "duyulan": "Mutfağa gelen karınca hep aynı karınca mı?",
   "hata": 0,
   "sure": 2.66,
   "uygun": true
  },
- "058": {
+ "057": {
   "yazi": "Türkçe derleme, firavun karıncasının İzmir'den ve Edirne'den kayıtlı olduğunu yazıyor.",
   "duyulan": "Türkçe derleme, firavun karıncasının İzmir'den ve Edirne'den kayıtlı olduğunu yazıyor.",
   "hata": 0,
   "sure": 5.0,
   "uygun": true
  },
- "059": {
+ "058": {
   "yazi": "Küçük, sarımsı, neredeyse saydam bu karınca banyoda ya da yiyeceğin yakınında dolaşırken görülüyor.",
   "duyulan": "Küçük, sarımsı, neredeyse saydan bu karınca, banyoda ya da yiyeceğin yakınında dolaşırken görülüyor.",
   "hata": 1,
   "sure": 6.62,
   "uygun": true
  },
- "060": {
+ "059": {
   "yazi": "Tropik bir tür; ama ısıtmalı binalarda ılıman bölgelerde bile yaşayabiliyor.",
   "duyulan": "tropik bir tür ama ısıtmalı binalarda ılıman bölgelerde bile yaşayabiliyor.",
   "hata": 0,
   "sure": 5.08,
   "uygun": true
  },
- "061": {
+ "060": {
   "yazi": "Karıncalar eve girerse ne yapmalısın?",
   "duyulan": "Karıncalar eve girerse ne yapmalısın?",
   "hata": 0,
   "sure": 2.02,
   "uygun": true
  },
- "062": {
+ "061": {
   "yazi": "Bazı karıncalar saklı yiyeceği basıyor, bazıları su arıyor, bazıları da evin yapısına zarar verebiliyor.",
   "duyulan": "Bazı karıncalar saklı yiyeceği basıyor, bazıları su arıyor, bazıları da evin yapısına zarar verebiliyor.",
   "hata": 0,
   "sure": 6.04,
   "uygun": true
  },
- "063": {
+ "062": {
   "yazi": "Önce yiyeceği ve suyu kes: evcil hayvan mamasını da kapalı kapta sakla.",
   "duyulan": "Önce yiyeceği ve suyu kes. Evcil hayvan mamasını da kapalı kapta sakla.",
   "hata": 0,
   "sure": 4.44,
   "uygun": true
  },
- "064": {
+ "063": {
   "yazi": "Kırıntıyı ve dökülenleri süpürüp sil, sızıntıları onar.",
   "duyulan": "Kırıntıyı ve dökülenleri süpürüp sil. Sızıntıları onar.",
   "hata": 0,
   "sure": 3.28,
   "uygun": true
  },
- "065": {
+ "064": {
   "yazi": "Çatlakları kapat; bitkileri evin temelinden uzak tut.",
   "duyulan": "Çatlakları kapat, bitkileri evin temelinden uzak tut.",
   "hata": 0,
   "sure": 3.12,
   "uygun": true
  },
- "066": {
+ "065": {
   "yazi": "Firavun karıncası olduğunu düşünüyorsan sprey sıkma; sprey bu türü dağıtıp koloniyi bölebiliyor.",
   "duyulan": "Firavun karıncası olduğunu düşünüyorsan spray sıkma, spray bu türü dağıtıp koloniyi bölebiliyor.",
   "hata": 2,
   "sure": 5.21,
   "uygun": false
  },
- "067": {
+ "066": {
   "yazi": "Bize göre bütün önlemlere rağmen karıncalar duvarın içinden gelmeye devam ediyorsa bir uzmandan yardım almak gerekir.",
   "duyulan": "Bize göre bütün önlemlere rağmen karıncalar duvarın içinden gelmeye devam ediyorsa bir uzmandan yardım almak gerekir.",
   "hata": 0,
   "sure": 6.38,
   "uygun": true
  },
- "068": {
+ "067": {
   "yazi": "Özetle karınca ısırabilir; birçok tür sokar ya da kimyasal püskürtür, ama Vikipedi'ye göre firavun karıncasının iğnesi işlevsiz.",
   "duyulan": "Özetle karınca ısırabilir. Birçok tür sokar ya da kimyasal püskürtür ama Wikipedia'ya göre firavun karıncasının iğnesi işlevsiz.",
   "hata": 0,
   "sure": 8.56,
   "uygun": true
  },
- "069": {
+ "068": {
   "yazi": "Sıra, yiyeceği bulan karıncanın koku izinden doğar; ölü taşımak da bir temizlik davranışıdır.",
   "duyulan": "Sıra, yiyeceği bulan karıncanın koku izinden doğar. Ölü taşımak da bir temizlik davranışıdır.",
   "hata": 0,
   "sure": 5.48,
   "uygun": true
  },
- "070": {
+ "069": {
   "yazi": "Senin yörende karıncaya ne derler, mutfağında ya da bahçende en çok hangisini gördün?",
   "duyulan": "Senin yörende karıncaya ne derler? Mutfağında ya da bahçende en çok hangisini gördün?",
   "hata": 0,
   "sure": 4.54,
   "uygun": true
  },
- "071": {
+ "070": {
   "yazi": "Avludaki Komşular'da, evinin çevresindeki yanlış tanınan komşuları anlatmaya devam edeceğiz.",
   "duyulan": "Avludaki komşularda evinin çevresindeki yanlış tanınan komşuları anlatmaya devam edeceğiz.",
   "hata": 0,
@@ -504,13 +497,6 @@
   "uygun": true
  },
  "072": {
-  "yazi": "Sıradaki komşu: kış gelince çevrendeki komşular nereye gidiyor?",
-  "duyulan": "Sıradaki komşu, kış gelince çevrendeki komşular nereye gidiyor?",
-  "hata": 0,
-  "sure": 3.98,
-  "uygun": true
- },
- "073": {
   "yazi": "Komşunu tanı.",
   "duyulan": "Komşunu tanı.",
   "hata": 0,
