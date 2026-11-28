@@ -34,98 +34,70 @@
   "sure": 3.9,
   "uygun": true
  },
- "005": {
-  "yazi": "Üstelik Anadolu'da, kış aylarında etkin görülen dokuz yılan türü, sosyal medya gözlemlerine dayanan bir araştırmaya girmiş.",
-  "duyulan": "Üstelik Anadolu'da kış aylarında etkin görülen 9 yılan türü sosyal medya gözlemlerine dayanan bir araştırmaya girmiş.",
-  "hata": 0,
-  "sure": 7.0,
-  "uygun": true
- },
- "006": {
-  "yazi": "Yarasa kışın uyandırılırsa neden zor durumda kalıyor, hangi kırlangıç Akdeniz kıyısında kışlıyor, kargalar kışın nerede toplanıyor?",
-  "duyulan": "Yarasa kışın uyandırılırsa neden zor durumda kalıyor, hangi kırlangıç Akdeniz kıyısında kışlıyor, kargalar kışın nerede toplanıyor?",
-  "hata": 0,
-  "sure": 7.4,
-  "uygun": true
- },
- "007": {
+ "008": {
   "yazi": "Kasım gelince kirpi, yaprak ya da kütük yığınından yaptığı yatağına çekiliyor.",
   "duyulan": "Kasım gelince kirpi, yaprak ya da kütük yağınından yaptığı yatağına çekiliyor.",
   "hata": 1,
   "sure": 4.42,
   "uygun": true
  },
- "008": {
+ "009": {
   "yazi": "Britanya'daki bir hayvan koruma derneğine göre kirpi, havaya bağlı olarak ekim ya da kasımda kış uykusuna giriyor.",
   "duyulan": "Britanya'daki bir hayvan koruma derneğine göre kirpi havaya bağlı olarak ekim ya da kasında kış uykusuna giriyor.",
   "hata": 1,
   "sure": 6.22,
   "uygun": true
  },
- "009": {
+ "010": {
   "yazi": "Kışın ne yiyor?",
   "duyulan": "Kışın ne yiyor?",
   "hata": 0,
   "sure": 0.88,
   "uygun": true
  },
- "010": {
+ "011": {
   "yazi": "Kış boyunca, yaz boyunca biriktirdiği yağ depolarıyla yaşıyor.",
   "duyulan": "kış boyunca, yaz boyunca biriktirdiği yağ depolarıyla yaşıyor.",
   "hata": 0,
   "sure": 3.28,
   "uygun": true
  },
- "011": {
-  "yazi": "Böyle bir yanlışı her hafta düzeltiyoruz; sıradakini kaçırmamak için abone ol.",
-  "duyulan": "Böyle bir yanlışı her hafta düzeltiyoruz. Sıradakini kaçırmamak için abone ol.",
-  "hata": 0,
-  "sure": 4.42,
-  "uygun": true
- },
  "012": {
-  "yazi": "Salı ve cumartesi akşamı yeni komşu geliyor.",
-  "duyulan": "Salı ve Cumartesi akşamı yeni komşu geliyor.",
-  "hata": 0,
-  "sure": 2.42,
-  "uygun": true
- },
- "013": {
   "yazi": "Uyku da kesintisiz değil: Avrupa kirpisinin çoğu en az bir kez uyanıp yuvasını taşıyor.",
   "duyulan": "Uyku da kesintisiz değil, Avrupa kirpisinin çoğu en az bir kez uyanıp yuvasını taşıyor.",
   "hata": 0,
   "sure": 5.38,
   "uygun": true
  },
- "014": {
+ "013": {
   "yazi": "Vikipedi'ye göre Avrupa kirpilerinde en sık ölüm nedeni açlık; çoğu zaman da kış uykusu sırasında oluyor.",
   "duyulan": "Wikipedia'ya göre Avrupa kirpilerinde en sık ölüm nedeni açlık, çoğu zamanda kış uykusu sırasında oluyor.",
   "hata": 0,
   "sure": 5.9,
   "uygun": true
  },
- "015": {
+ "014": {
   "yazi": "Türkiye'de yakalanıp gözlenen bir kirpi, ekimde yuvasındaki yemi yemeyi bıraktı; ertesi yıl nisanda yeniden yemeye başladı.",
   "duyulan": "Türkiye'de yakalanıp gözlenen bir kirpi, Ekim'de yuvasındaki yemi yemeği bıraktı, ertesi yıl Nisan'da yeniden yemeye başladı.",
   "hata": 1,
   "sure": 7.2,
   "uygun": true
  },
- "016": {
+ "015": {
   "yazi": "Yarasalar kışı nasıl geçiriyor?",
   "duyulan": "Yarasalar kışı nasıl geçiriyor?",
   "hata": 0,
   "sure": 1.66,
   "uygun": true
  },
- "017": {
+ "016": {
   "yazi": "Yarasa da benzer yolda: böcekler azalınca soğuk ve sessiz bir yere çekiliyor.",
   "duyulan": "yarasa da benzer yolda. Böcekler azalınca soğuk ve sessiz bir yere çekiliyor.",
   "hata": 0,
   "sure": 4.7,
   "uygun": true
  },
- "018": {
+ "017": {
   "yazi": "Ilıman bölgelerdeki yarasa türleri, sonbahar yaklaşırken kış uykusu yerlerinin çevresinde uçuşup toplanabiliyor.",
   "duyulan": "Ilıman bölgelerdeki yara satürleri sonbahar yaklaşırken kış uykusu yerlerinin çevresinde uçuşup toplanabiliyor.",
   "hata": 0,
@@ -133,25 +105,18 @@
   "uygun": true,
   "tek_basina": true
  },
- "019": {
+ "018": {
   "yazi": "Türkiye'deki yarasa türlerinin çoğunun kış uykusu için mağaraları seçtiği yazılıyor.",
   "duyulan": "Türkiye'deki yara satürlerinin çoğunun kış uykusu için mağaraları seçtiği yazılıyor.",
   "hata": 0,
   "sure": 4.68,
   "uygun": true
  },
- "020": {
+ "019": {
   "yazi": "Kış uykusundaki yarasayı uyandırırsan ne olur?",
   "duyulan": "Kış uykusundaki yarasayı uyandırırsan ne olur?",
   "hata": 0,
   "sure": 2.2,
-  "uygun": true
- },
- "021": {
-  "yazi": "Britanya'daki yarasa koruma derneğine göre uyandırılan yarasa çok enerji harcıyor, yağ kaybı açlığa yol açabiliyor.",
-  "duyulan": "Britanya'daki yarasa koruma derneğine göre uyandırılan yarasa çok enerji harcıyor. Yağ kaybı açlığa yol açabiliyor.",
-  "hata": 0,
-  "sure": 6.78,
   "uygun": true
  },
  "022": {
@@ -231,70 +196,70 @@
   "sure": 7.52,
   "uygun": true
  },
- "033": {
+ "034": {
+  "yazi": "Salı ve cumartesi akşamı yeni komşu geliyor.",
+  "duyulan": "Salı ve Cumartesi akşamı yeni komşu geliyor.",
+  "hata": 0,
+  "sure": 2.42,
+  "uygun": true
+ },
+ "035": {
   "yazi": "Yağmurdan sonra çıkan semender kışı nerede geçiriyor?",
   "duyulan": "Yağmurdan sonra çıkan semender kışı nerede geçiriyor?",
   "hata": 0,
   "sure": 3.04,
   "uygun": true
  },
- "034": {
+ "036": {
   "yazi": "Semenderlerin birçok türü, kış boyunca çürüyen kütüklerin içine ve altına sığınıyor.",
   "duyulan": "Semenderlerin birçok türü kış boyunca çürüyen kütüklerin içine ve altına sığınıyor.",
   "hata": 0,
   "sure": 5.68,
   "uygun": true
  },
- "035": {
+ "037": {
   "yazi": "Türkiye'de yaşayan Yakın Doğu ateş semenderi, üremesini kışın serin aylarına denk getiriyor.",
   "duyulan": "Türkiye'de yaşayan yakın doğu ateş semenleri üremesini kışın serin aylarına denk getiriyor.",
   "hata": 1,
   "sure": 5.74,
   "uygun": true
  },
- "036": {
+ "038": {
   "yazi": "Yumurtanın döllenmesiyle yavruların suya bırakılması arasında yaklaşık bir yıl geçebiliyor.",
   "duyulan": "yumurtanın döllenmesi ile yavruların suya bırakılması arasında yaklaşık bir yıl geçebiliyor.",
   "hata": 0,
   "sure": 5.78,
   "uygun": true
  },
- "037": {
+ "039": {
   "yazi": "Dişi birkaç havuzu geziyor ve içinde büyük semender larvası olmayanları seçiyor.",
   "duyulan": "dişi birkaç havuzu geziyor ve içinde büyük semender larvası olmayanları seçiyor.",
   "hata": 0,
   "sure": 5.24,
   "uygun": true
  },
- "038": {
+ "040": {
   "yazi": "Kara kurbağası kışı toprakta bir oyukta, bazen bodrumda, çoğu zaman kalabalık bir grupla geçiriyor.",
   "duyulan": "Kara kurbağası kışı toprakta bir uyukta, bazen bodrumda çoğu zaman kalabalık bir grupla geçiriyor.",
   "hata": 1,
   "sure": 6.8,
   "uygun": true
  },
- "039": {
+ "041": {
   "yazi": "Kışın yılan görmek mümkün mü?",
   "duyulan": "Kışın yılan görmek mümkün mü?",
   "hata": 0,
   "sure": 1.68,
   "uygun": true
  },
- "040": {
+ "042": {
   "yazi": "Bir araştırma, kış aylarında etkin görülen yirmi üç sürüngen türünü listelemiş: dokuz yılan, on üç kertenkele, bir kaplumbağa.",
   "duyulan": "Bir araştırma, kış aylarında etkin görülen 23 sürüngen türünü listelemiş. 9 yılan, 13 kertenkele, 1 kaplumbağa.",
   "hata": 0,
   "sure": 7.64,
   "uygun": true
  },
- "041": {
-  "yazi": "Gözlemler sosyal medyadan toplanmış; yani bu, sistemli bir sayım değil.",
-  "duyulan": "Gözlemler sosyal medyadan toplanmış. Yani bu sistemli bir sayım değil.",
-  "hata": 0,
-  "sure": 4.08,
-  "uygun": true
- },
- "042": {
+ "044": {
   "yazi": "Hayvanlar hava dokuz ile on dokuz derece arasındayken görülmüş; toprak her zaman havadan biraz daha ılıkmış.",
   "duyulan": "Hayvanlar hava 9 ila 19 derece arasındayken görülmüş, toprak her zaman havadan biraz daha ılıkmış.",
   "hata": 0,
@@ -302,105 +267,98 @@
   "uygun": true,
   "tek_basina": true
  },
- "043": {
+ "045": {
   "yazi": "Yazarlar, ani sıcaklık değişimlerinin sürüngenleri geçici olarak uyandırabildiğini yazıyor.",
   "duyulan": "yazarlar ani sıcaklık değişimlerinin sürüngenleri geçici olarak uyandırabildiğini yazıyor.",
   "hata": 0,
   "sure": 4.92,
   "uygun": true
  },
- "044": {
+ "046": {
   "yazi": "Listede iki engerek türü de var; biri kasım başında, öbürü aralık başında görülmüş.",
   "duyulan": "Listede iki en gerek türü de var. Biri Kasım başında, öbürü Aralık başında görülmüş.",
   "hata": 0,
   "sure": 4.96,
   "uygun": true
  },
- "045": {
+ "047": {
   "yazi": "Bu engerek türlerinde bugüne dek kış etkinliği gözlenmemişti; yani kayıtlar nadir.",
   "duyulan": "Bu en gerek türlerinde bugüne dek kış etkinliği gözlenmemişti. Yani kayıtlar nadir.",
   "hata": 0,
   "sure": 4.62,
   "uygun": true
  },
- "046": {
+ "048": {
   "yazi": "Bize göre ılık bir kış gününde yılan görürsen uzaktan izle, yaklaşma, elle tutma.",
   "duyulan": "Bize göre ılık bir kış gününde yılan görürsen uzaktan izle, yaklaşma, elle tutma.",
   "hata": 0,
   "sure": 4.84,
   "uygun": true
  },
- "047": {
+ "049": {
   "yazi": "Sağır yılan kışı nerede geçiriyor?",
   "duyulan": "Sağır yılan kışı nerede geçiriyor?",
   "hata": 0,
   "sure": 1.86,
   "uygun": true
  },
- "048": {
+ "050": {
   "yazi": "Sağır yılan ekim ortasından itibaren kış uykusuna giriyor; kütüklerin, köklerin ya da kaya çatlaklarının altına sığınıyor.",
   "duyulan": "Sağır yılan, ekim ortasından itibaren kış uykusuna giriyor. Kütüklerin, köklerin ya da kaya çatlaklarının altına sığınıyor.",
   "hata": 0,
   "sure": 7.14,
   "uygun": true
  },
- "049": {
+ "051": {
   "yazi": "Vikipedi'ye göre çayır yılanı kışı, donmayan ve sıcaklığı sabit kalan yer altında geçiriyor.",
   "duyulan": "Wikipedia'ya göre çayır yılanı, kışı, donmayan ve sıcaklığı sabit kalan yer altında geçiriyor.",
   "hata": 0,
   "sure": 5.12,
   "uygun": true
  },
- "050": {
+ "052": {
   "yazi": "Gekoya gelince, kışı nerede geçirdiğini anlatan güvenilir bir kaynak bulamadık.",
   "duyulan": "Gecko'ya gelince kışı nerede geçirdiğini anlatan güvenilir bir kaynak bulamadık.",
   "hata": 1,
   "sure": 4.06,
   "uygun": true
  },
- "051": {
-  "yazi": "Ama bir çalışma, ocak ve şubatta, hava dokuz ile on dokuz derece arasındayken gekoların dışarı çıktığını aktarıyor.",
-  "duyulan": "Ama bir çalışma, ocak ve şubatta hava 9 ile 19 derece arasındayken gekoların dışarı çıktığını aktarıyor.",
-  "hata": 0,
-  "sure": 6.54,
-  "uygun": true
- },
- "052": {
+ "054": {
   "yazi": "Peki evin içindeki küçük komşular kışı nasıl geçiriyor?",
   "duyulan": "Peki evin içindeki küçük komşular kışı nasıl geçiriyor?",
   "hata": 0,
   "sure": 3.3,
   "uygun": true
  },
- "053": {
+ "055": {
   "yazi": "Böcekler kışı yetişkin, pupa ya da yumurta olarak geçirebiliyor; sığınakları arasında bina içleri de var.",
   "duyulan": "Böcekler kışı, yetişkin, pupa ya da yumurta olarak geçirebiliyor. Sığınakları arasında bina içleri de var.",
   "hata": 0,
   "sure": 6.32,
   "uygun": true
  },
- "054": {
+ "056": {
   "yazi": "Ev örümceğinin dişileri kışı çoğunlukla atlatıyor, yeter ki korunaklı bir köşe bulsunlar.",
   "duyulan": "Ev örümceğinin dişileri kışı çoğunlukla atlatıyor, yeter ki korunaklı bir köşe bulsunlar.",
   "hata": 0,
   "sure": 4.98,
   "uygun": true
  },
- "055": {
+ "057": {
   "yazi": "Sonbaharda evde gördüğün örümcek, eş arayan bir erkek olabilir.",
   "duyulan": "Sonbaharda evde gördüğün örümcek, eş arayan bir erkek olabilir.",
   "hata": 0,
   "sure": 3.42,
   "uygun": true
  },
- "056": {
+ "058": {
   "yazi": "Çıyanlar solunum deliklerini kapatamıyor; bu yüzden kurumaya ve aşırı soğuğa karşı korunaklı yer arıyor.",
   "duyulan": "Çiyanlar solunum deliklerini kapatamıyor. Bu yüzden kurumaya ve aşırı soğuğa karşı korunaklı yer arıyor.",
   "hata": 0,
   "sure": 5.66,
   "uygun": true
  },
- "057": {
+ "059": {
   "yazi": "Ev çıyanı bütün ömrünü bina içinde geçirebiliyor; üç ile yedi yıl yaşıyor.",
   "duyulan": "Evçiyan'ı bütün ömrünü bina içinde geçirebiliyor. 3 ile 7 yıl yaşıyor.",
   "hata": 0,
@@ -408,175 +366,161 @@
   "uygun": true,
   "tek_basina": true
  },
- "058": {
+ "060": {
   "yazi": "Karıncalar tropiklerde yıl boyu etkin; serin bölgelerdeki karıncalar kışı kış uykusuna benzer bir uykuda geçiriyor.",
   "duyulan": "Karıncalar tropiklerde yıl boyu etkin. Serin bölgelerdeki karıncalar kışı kış uykusuna benzer bir uykuda geçiriyor.",
   "hata": 0,
   "sure": 6.38,
   "uygun": true
  },
- "059": {
+ "061": {
   "yazi": "Bazı türlerde larvalar uykuya yatıyor, bazılarında yalnızca erginler yavaşlayarak kışlıyor.",
   "duyulan": "Bazı türlerde larvalar uykuya yatıyor, bazılarında yalnızca erginler yavaşlayarak kışlıyor.",
   "hata": 0,
   "sure": 5.16,
   "uygun": true
  },
- "060": {
+ "062": {
   "yazi": "Peki kış uykusuna hiç yatmayan var mı?",
   "duyulan": "Peki kış uykusuna hiç yatmayan var mı?",
   "hata": 0,
   "sure": 2.56,
   "uygun": true
  },
- "061": {
+ "063": {
   "yazi": "Vikipedi'ye göre kargagillerin bir kısmı kışı soğuk bölgelerde, çoğu zaman gruplar hâlinde kalarak geçiriyor.",
   "duyulan": "Wikipedia'ya göre kargagillerin bir kısmı kışı soğuk bölgelerde çoğu zaman kuruplar halinde kalarak geçiriyor.",
   "hata": 1,
   "sure": 6.84,
   "uygun": true
  },
- "062": {
+ "064": {
   "yazi": "Kargalar, üreme dışındaki aylarda, özellikle kışın, iki yüzden on binlerce kuşa varan ortak tüneklerde toplanabiliyor.",
   "duyulan": "Kargalar üreme dışındaki aylarda özellikle kışın 200'den 10 binlerce kuşa varan ortak tüneklerde toplanabiliyor.",
   "hata": 0,
   "sure": 7.94,
   "uygun": true
  },
- "063": {
+ "065": {
   "yazi": "Baykuş kışın nerede?",
   "duyulan": "Baykuş kışın nerede?",
   "hata": 0,
   "sure": 1.42,
   "uygun": true
  },
- "064": {
+ "066": {
   "yazi": "Vikipedi'ye göre alaca baykuş göç etmiyor; bölgesini eşiyle birlikte yıl boyu savunuyor.",
   "duyulan": "Wikipedia'ya göre Alaca Baykuş göç etmiyor, bölgesini eşiyle birlikte yıl boyu savunuyor.",
   "hata": 0,
   "sure": 5.82,
   "uygun": true
  },
- "065": {
+ "067": {
   "yazi": "Av alanını sonbahar başında belirliyor ve kış boyunca, ilkbahara kadar savunuyor.",
   "duyulan": "avalanını sonbahar başında belirliyor ve kış boyunca ilkbahara kadar savunuyor.",
   "hata": 0,
   "sure": 5.16,
   "uygun": true
  },
- "066": {
+ "068": {
   "yazi": "Yayılış alanının güneyinde şubattan itibaren yuvalamaya başlıyor.",
   "duyulan": "yayılış alanının güneyinde Şubat'tan itibaren yuvalamaya başlıyor.",
   "hata": 0,
   "sure": 3.66,
   "uygun": true
  },
- "067": {
+ "069": {
   "yazi": "Kışın bahçende bir hayvan buldun; ilk soru, o hayvanın uyuyor mu yoksa zor durumda mı olduğu.",
   "duyulan": "Kışın bahçende bir hayvan buldun. İlk soru o hayvanın uyuyor mu yoksa zor durumda mı oldu?",
   "hata": 1,
   "sure": 5.28,
   "uygun": true
  },
- "068": {
+ "070": {
   "yazi": "Britanya'daki bir hayvan koruma derneğine göre yaprak, kütük ve kompost yığınlarında kirpi yatıyor olabilir.",
   "duyulan": "Britanya'daki bir hayvan koruma derneğine göre yaprak, kütük ve kompost yayınlarında kirpi yatıyor olabilir.",
   "hata": 1,
   "sure": 6.16,
   "uygun": true
  },
- "069": {
+ "071": {
   "yazi": "Aynı dernek, yakmadan önce yığını elle yeniden yığmayı en güvenli yol olarak öneriyor.",
   "duyulan": "Aynı dernek, yakmadan önce yığını elle yeniden yığmayı en güvenli yol olarak öneriyor.",
   "hata": 0,
   "sure": 5.0,
   "uygun": true
  },
- "070": {
+ "072": {
   "yazi": "Kapısı hep açık duran bir barakayı kapatma; içinde kirpi yuvası olabilir.",
   "duyulan": "Kapısı hep açık duran bir baraka'yı kapatma, içinde kirpi yuvası olabilir.",
   "hata": 0,
   "sure": 3.78,
   "uygun": true
  },
- "071": {
+ "073": {
   "yazi": "Uyuyan bir kirpi ya da yarasa görürsen, bize göre en iyi yardım onu uyandırmamak.",
   "duyulan": "Uyuyan bir kirpi ya da yarasa görürsen bize göre en iyi yardım onu uyandırmamak.",
   "hata": 0,
   "sure": 4.76,
   "uygun": true
  },
- "072": {
+ "074": {
   "yazi": "Yarasa bulursan ne yapmalı?",
   "duyulan": "Yarasa bulursan ne yapmalı?",
   "hata": 0,
   "sure": 1.42,
   "uygun": true
  },
- "073": {
+ "075": {
   "yazi": "Yerde ya da açıkta duran bir yarasa yaralı ya da bitkin olabilir.",
   "duyulan": "yerde ya da açıkta duran bir yarasa, yaralı ya da bitkin olabilir.",
   "hata": 0,
   "sure": 3.6,
   "uygun": true
  },
- "074": {
+ "076": {
   "yazi": "Britanya'daki yarasa koruma derneği, onu doğrudan doğaya bırakmamayı öneriyor.",
   "duyulan": "Britanya'daki Yarasa Koruma Derneği onu doğrudan duaya bırakmamayı öneriyor.",
   "hata": 1,
   "sure": 4.56,
   "uygun": true
  },
- "075": {
+ "077": {
+  "yazi": "Kararsız kalırsan bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış.",
+  "duyulan": "Kararsız kalırsan, Bölgendeki Doğa Koruma ve Milli Parklar Şube Müdürlüğüne danış.",
+  "hata": 0,
+  "sure": 4.92,
+  "uygun": true
+ },
+ "078": {
   "yazi": "Bize göre yarasaya çıplak elle dokunma; çocukları ve evcil hayvanları da uzak tut.",
   "duyulan": "Bize göre yarasaya çıplak elle dokunma. Çocukları ve evcili arvanları da uzak tut.",
   "hata": 1,
   "sure": 4.14,
   "uygun": true
  },
- "076": {
+ "079": {
   "yazi": "Dünya Sağlık Örgütü'ne göre şüpheli bir hayvan ısırır ya da tırmalarsa, yarayı sabunlu suyla yıka.",
   "duyulan": "Dünya sağlık örgütüne göre şüpheli bir hayvan ısırır ya da tırmalarsa yarayı sabunlu su ile yıka.",
   "hata": 0,
   "sure": 5.5,
   "uygun": true
  },
- "077": {
+ "080": {
   "yazi": "En az on beş dakika yıka ve ardından bir sağlık kuruluşuna başvur.",
   "duyulan": "En az 15 dakika yıka ve ardından bir sağlık kuruluşuna başvur.",
   "hata": 0,
   "sure": 3.64,
   "uygun": true
  },
- "078": {
+ "081": {
   "yazi": "Britanya'daki dernek, gündüz soğuk havada ortalıkta dolaşan bir kirpinin hasta ya da yaralı olabileceğini yazıyor.",
   "duyulan": "Britanya'daki dernek, gündüz soğuk havada ortalıkta dolaşan bir kirpinin hasta ya da yaralı olabileceğini yazıyor.",
   "hata": 0,
   "sure": 5.94,
   "uygun": true
  },
- "079": {
-  "yazi": "Aynı dernek, yuvasını değiştiren kirpinin de görülebileceğini söylüyor; bu yüzden önce uzaktan bir süre izle.",
-  "duyulan": "Aynı dernek, yuvasını değiştiren kirpinin de görülebileceğini söylüyor. Bu yüzden önce uzaktan bir süre izle.",
-  "hata": 0,
-  "sure": 5.96,
-  "uygun": true
- },
- "080": {
-  "yazi": "Yalpalayan, daire çizen ya da çok halsiz bir kirpinin de yardıma ihtiyacı olabilir; dernek bunu belirtiyor.",
-  "duyulan": "Yalpalayan, daire çizen ya da çok halsiz bir kirpinin de yardıma ihtiyacı olabilir. Dernek bunu belirtiyor.",
-  "hata": 0,
-  "sure": 5.74,
-  "uygun": true
- },
- "081": {
-  "yazi": "Britanya'daki dernek, elma büyüklüğündeki, yani üç yüz gramdan hafif bir yavru kirpinin kışı özel bakım olmadan geçiremeyeceğini yazıyor.",
-  "duyulan": "Britanya'daki dernek elma büyüklüğündeki yani 300 gramdan hafif bir yavru kirpinin kışı özel bakım olmadan geçiremeyeceğini yazıyor.",
-  "hata": 0,
-  "sure": 7.76,
-  "uygun": true
- },
- "082": {
+ "085": {
   "yazi": "Kalın eldiven ya da kalın havlu, delikli bir kutu ve havluya sarılı bir sıcak su şişesi hazırla.",
   "duyulan": "Kalın eldiven ya da kalın havlu, delikli bir kutu ve havluya sarılı bir sıcak su şişesi hazırla.",
   "hata": 0,
@@ -584,148 +528,126 @@
   "uygun": true,
   "tek_basina": true
  },
- "083": {
+ "086": {
   "yazi": "Kirpiyi gereğinden uzun elde tutma; kutuya koyup bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış.",
   "duyulan": "Kirpiği gereğinden uzun elde tutma, kutuya koyup bölgendeki doğa korumağı ve Milli Parklar Şube Müdürlüğüne danış.",
   "hata": 1,
   "sure": 6.5,
   "uygun": true
  },
- "084": {
-  "yazi": "Eldivensiz tutma: dernek, kirpilerin deri mantarı ve salmonella taşıyabildiğini yazıyor.",
-  "duyulan": "Eldivensiz tutma, dernek kirpilerin deri mantarı ve salmonella taşıyabildiğini yazıyor.",
-  "hata": 0,
-  "sure": 4.92,
-  "uygun": true
- },
- "085": {
+ "088": {
   "yazi": "İşin bitince eldiveni çıkar ve ellerini yıka.",
   "duyulan": "işin bitince eldiveni çıkar ve ellerini yıka.",
   "hata": 0,
   "sure": 2.34,
   "uygun": true
  },
- "086": {
+ "089": {
   "yazi": "Kirpiye süt ya da ekmek verme.",
   "duyulan": "Kirpiye süt ya da ekmek verme.",
   "hata": 0,
   "sure": 1.6,
   "uygun": true
  },
- "087": {
-  "yazi": "Kurbağa bulursan ne yapmalı?",
-  "duyulan": "Kurbağa bulursan ne yapmalı?",
-  "hata": 0,
-  "sure": 1.58,
-  "uygun": true,
-  "tek_basina": true
- },
- "088": {
+ "091": {
   "yazi": "Hasta ya da yaralı bir kurbağayı çıplak elle tutma; üstüne delikli bir kutu kapat, altına karton kaydır.",
   "duyulan": "Hasta ya da yaralı bir kurbağayı çıplak elle tutma. Üstüne delikli bir kutu kapat, altına karton kaydır.",
   "hata": 0,
   "sure": 6.34,
   "uygun": true
  },
- "089": {
+ "092": {
   "yazi": "Kutuya nemli kâğıt havlu ser; gazete kâğıdı kullanma, mürekkep zarar verebilir.",
   "duyulan": "Kutuya nemli kağıt havlu ser. Gazete kağıdı kullanma, mürekkep zarar verebilir.",
   "hata": 0,
   "sure": 4.92,
   "uygun": true
  },
- "090": {
-  "yazi": "Kararsız kalırsan bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış.",
-  "duyulan": "Kararsız kalırsan, Bölgendeki Doğa Koruma ve Milli Parklar Şube Müdürlüğüne danış.",
-  "hata": 0,
-  "sure": 4.92,
-  "uygun": true
- },
- "091": {
+ "094": {
   "yazi": "Bu video tıbbi tavsiye yerine geçmez; ısırık ya da belirti varsa karar sağlık kuruluşuna ve hekime düşer.",
   "duyulan": "Bu video tıbbi tavsiye yerine geçmez, ısırık ya da belirti varsa karar sağlık kuruluşuna ve hekime düşer.",
   "hata": 0,
   "sure": 6.98,
   "uygun": true
  },
- "092": {
+ "095": {
   "yazi": "Mart gelince bahçende ilk kim uyanıyor?",
   "duyulan": "Mart gelince bahçende ilk kim uyanıyor?",
   "hata": 0,
   "sure": 2.22,
   "uygun": true
  },
- "093": {
+ "096": {
   "yazi": "Çayır yılanında önce erkekler çıkıyor ve günün çoğunu güneşlenerek geçiriyor.",
   "duyulan": "Çayır yılanında önce erkekler çıkıyor ve günün çoğunu güneşlenerek geçiriyor.",
   "hata": 0,
   "sure": 3.84,
   "uygun": true
  },
- "094": {
+ "097": {
   "yazi": "Kara kurbağasında da üreme göletine önce erkekler varıyor ve haftalarca bekliyor.",
   "duyulan": "Kara kurbağasında da üreme göletine önce erkekler varıyor ve haftalarca bekliyor.",
   "hata": 0,
   "sure": 4.1,
   "uygun": true
  },
- "095": {
+ "098": {
   "yazi": "Yazar George Orwell, kara kurbağasının kış uykusundan çıkışını baharın en dokunaklı işaretlerinden biri saymış.",
   "duyulan": "Yazar George Orwell, kara kurbağasının kış uykusundan çıkışını baharın en dokunaklı işaretlerinden biri saymış.",
   "hata": 0,
   "sure": 6.2,
   "uygun": true
  },
- "096": {
+ "099": {
   "yazi": "Türkiye'deki bir çalışma gösteriyor: kıyı, kır ve ev kırlangıcı baharda önce Akdeniz ve Ege kıyılarına dönüyor.",
   "duyulan": "Türkiye'deki bir çalışma gösteriyor, kıyı, kır ve ev kırlangıcı baharda önce Akdeniz ve Ege kıyılarına dönüyor.",
   "hata": 0,
   "sure": 6.08,
   "uygun": true
  },
- "097": {
+ "100": {
   "yazi": "Mart sonuna dek orada görülüyorlar, sonra yurdun içlerine yayılıyorlar.",
   "duyulan": "Mart sonuna dek orada görülüyorlar. Sonra yurdun içlerine yayılıyorlar.",
   "hata": 0,
   "sure": 3.38,
   "uygun": true
  },
- "098": {
+ "101": {
   "yazi": "Kirpi, havaya göre mart ortasından nisana kadar yatağından çıkıyor.",
   "duyulan": "Kirpi havaya göre Mart ortasından Nisan'a kadar yatağından çıkıyor.",
   "hata": 0,
   "sure": 3.58,
   "uygun": true
  },
- "099": {
+ "102": {
   "yazi": "Özetle kirpi ve yarasa yağ depolarıyla uyuyor, kimi kırlangıçlar Afrika'ya gidiyor, alaca baykuş yerinde kalıyor.",
   "duyulan": "Özetle kirpi ve yarasa yağ depolarıyla uyuyor. Kimikırlangıçlar Afrika'ya gidiyor. Alaca baykuş yerinde kalıyor.",
   "hata": 0,
   "sure": 6.2,
   "uygun": true
  },
- "100": {
+ "103": {
   "yazi": "Sen kışın bahçende hangi komşuyu gördün, yörende ona ne derler? Yorumlara yaz.",
   "duyulan": "Sen kışın bahçende hangi komşuyu gördün? Görende ona ne derler? Yorumlara yaz.",
   "hata": 1,
   "sure": 4.58,
   "uygun": true
  },
- "101": {
+ "104": {
   "yazi": "Avludaki Komşular'da, evinin çevresindeki yanlış tanınan komşuları anlatmaya devam edeceğiz.",
   "duyulan": "Avludaki komşularda evinin çevresindeki yanlış tanınan komşuları anlatmaya devam edeceğiz.",
   "hata": 0,
   "sure": 4.76,
   "uygun": true
  },
- "102": {
+ "105": {
   "yazi": "Sıradaki komşu: karınca; ölen arkadaşına ne yaptığını göreceksin.",
   "duyulan": "Sıradaki komşu karınca. Ölen arkadaşına ne yaptığını göreceksin.",
   "hata": 0,
   "sure": 3.5,
   "uygun": true
  },
- "103": {
+ "106": {
   "yazi": "Komşunu tanı.",
   "duyulan": "Komşunu tanı.",
   "hata": 0,

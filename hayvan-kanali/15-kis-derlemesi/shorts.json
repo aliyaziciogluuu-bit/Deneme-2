@@ -1,166 +1,163 @@
 {
-  "shorts": [
+ "shorts": [
+  {
+   "ad": "s1-kirpi-kis-uykusu",
+   "baslik": "Kış Uykusundaki Kirpi Ne Kadar Soğur? 🦔 #shorts",
+   "aciklama": "İçinden Bak: kış uykusundaki kirpinin içinde neler oluyor? Kış uykusuna yatan kirpinin vücut ısısı, otuz küsur dereceden iki ile beş dereceye iniyor. Britanya'daki bir hayvan koruma derneğine göre yaprak, kütük ve kompost yığınlarında kirpi yatıyor olabilir. Aynı dernek, yakmadan önce yığını elle yeniden yığmayı en güvenli yol olarak öneriyor. Kararsız kalırsan bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış. Tam video kanalımızda: \"Kışın Bahçendeki Komşular Nerede?\"\n\nKaynaklar:\n- Vikipedi (İngilizce) – Hedgehog: en.wikipedia.org/wiki/Hedgehog\n- RSPCA – Attracting hedgehogs to your garden: www.rspca.org.uk/adviceandwelfare/wildlife/hedgehogs/garden\n\n#shorts #kirpi #doğa",
+   "etiketler": [
+    "kirpi kış uykusu",
+    "kış uykusundaki kirpi",
+    "kirpi kışın ne yapar",
+    "kirpi yaprak yığını",
+    "shorts",
+    "doğa"
+   ],
+   "ust_yazi": [
+    "KIŞ UYKUSU:",
+    "İKİ-BEŞ DERECE"
+   ],
+   "cumleler": [
     {
-      "ad": "s1-kirpi-kis-uykusu",
-      "baslik": "Kış Uykusundaki Kirpi Ne Kadar Soğur? 🦔 #shorts",
-      "aciklama": "İçinden Bak: kış uykusundaki kirpinin içinde neler oluyor? Kış uykusuna yatan kirpinin vücut ısısı, otuz küsur dereceden iki ile beş dereceye iniyor. Britanya'daki bir hayvan koruma derneğine göre yaprak, kütük ve kompost yığınlarında kirpi yatıyor olabilir. Aynı dernek, yakmadan önce yığını elle yeniden yığmayı en güvenli yol olarak öneriyor. Kararsız kalırsan bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış. Tam video kanalımızda: \"Kışın Bahçendeki Komşular Nerede?\"\n\nKaynaklar:\n- Vikipedi (İngilizce) – Hedgehog: en.wikipedia.org/wiki/Hedgehog\n- RSPCA – Attracting hedgehogs to your garden: www.rspca.org.uk/adviceandwelfare/wildlife/hedgehogs/garden\n\n#shorts #kirpi #doğa",
-      "etiketler": [
-        "kirpi kış uykusu",
-        "kış uykusundaki kirpi",
-        "kirpi kışın ne yapar",
-        "kirpi yaprak yığını",
-        "shorts",
-        "doğa"
-      ],
-      "ust_yazi": [
-        "KIŞ UYKUSU:",
-        "İKİ-BEŞ DERECE"
-      ],
-      "cumleler": [
-        {
-          "yazi": "Kış uykusuna yatan kirpinin vücut ısısı, otuz küsur dereceden iki ile beş dereceye iniyor.",
-          "gorsel": "kirpi_yaprak_kesit",
-          "x": 0.5,
-          "aw": 0.6,
-          "ay": 0.55,
-          "klip": "kirpi_yaprak_kesit_k",
-          "kx": 0.5
-        },
-        {
-          "yazi": "Britanya'daki bir hayvan koruma derneğine göre yaprak, kütük ve kompost yığınlarında kirpi yatıyor olabilir.",
-          "gorsel": "kapak_kirpi_yaprak",
-          "x": 0.72
-        },
-        {
-          "yazi": "Aynı dernek, yakmadan önce yığını elle yeniden yığmayı en güvenli yol olarak öneriyor.",
-          "gorsel": "yaprak_yigini",
-          "x": 0.5
-        },
-        {
-          "yazi": "Kararsız kalırsan bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış.",
-          "gorsel": "saglik_kurulusu",
-          "x": 0.5
-        },
-        {
-          "yazi": "Tam videosu kanalımızda.",
-          "gorsel": "kirpi_kar_gunduz",
-          "x": 0.8
-        }
-      ],
-      "kapsam": "Yalnızca kış uykusuna yatan kirpi (Vikipedi 'Hedgehog' genel sayfası: 2–5 °C) ve Britanya'daki derneğin (RSPCA) kompost/yaprak/bonfire önerisi; Türkiye iddiası yok, Britanya ifadesi cümlede korundu. Cümleler uzun videodaki 3 (ilk yarı), 69 ve 70 numaralı cümlelerle birebir bilgi; ilk cümle uzun videodaki 3 ile aynı. Güvenlik: yığını taşımadan/yakmadan önce kontrol (uzun video 69–70) ve şube müdürlüğü cümlesi (uzun video, 'Kararsız kalırsan…') kelimesi kelimesine. Yer yoktu, atıldı: yağ depoları (11), uyanıp yuva taşıma (14), Türkiye'de gözlenen kirpi (16), yarasa ve kurbağa güvenlik cümleleri. İlk cümle iddia (soru değil), başlıktaki soruyu doğrudan cevaplıyor. Görseller: 3D; kirpi_yaprak_kesit, kapak_kirpi_yaprak, kirpi_kar_gunduz, yaprak_yigini yeni (görsel denetçi onayı bekliyor), saglik_kurulusu 13-ciyan kopyası.",
-      "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır."
+     "yazi": "Kış uykusuna yatan kirpinin vücut ısısı, otuz küsur dereceden iki ile beş dereceye iniyor.",
+     "gorsel": "kis_uykusu",
+     "x": 0.5,
+     "aw": 0.6,
+     "ay": 0.55
     },
     {
-      "ad": "s2-yarasa-uyanis",
-      "baslik": "Kışın Yarasayı Uyandırırsan Ne Olur? 🦇 #shorts",
-      "aciklama": "İçinden Bak: kış uykusundaki yarasanın yağ deposu neden önemli? Britanya'daki yarasa koruma derneğine göre uyandırılan yarasa çok enerji harcıyor, yağ kaybı açlığa yol açabiliyor. Bize göre yarasaya çıplak elle dokunma; çocukları ve evcil hayvanları da uzak tut. Dünya Sağlık Örgütü'ne göre şüpheli bir hayvan ısırır ya da tırmalarsa, yarayı sabunlu suyla en az on beş dakika yıka ve ardından bir sağlık kuruluşuna başvur. Kararsız kalırsan bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış. Bu video tıbbi tavsiye yerine geçmez. Tam video kanalımızda: \"Kışın Bahçendeki Komşular Nerede?\"\n\nKaynaklar:\n- Bat Conservation Trust – I've seen a bat flying at an unusual time: www.bats.org.uk/advice/im-concerned-about-bats/ive-seen-a-bat-flying-at-an-unusual-time\n- Dünya Sağlık Örgütü – Rabies fact sheet: www.who.int/news-room/fact-sheets/detail/rabies\n\n#shorts #yarasa #doğa",
-      "etiketler": [
-        "yarasa kış uykusu",
-        "kışın yarasa",
-        "yarasa uyanırsa ne olur",
-        "yarasa bulursan ne yapılır",
-        "shorts",
-        "doğa"
-      ],
-      "ust_yazi": [
-        "YARASAYI",
-        "UYANDIRMA"
-      ],
-      "cumleler": [
-        {
-          "yazi": "Britanya'daki yarasa koruma derneğine göre uyandırılan yarasa çok enerji harcıyor, yağ kaybı açlığa yol açabiliyor.",
-          "gorsel": "yarasa_uyuyan_tavan",
-          "x": 0.5,
-          "aw": 0.6,
-          "ay": 0.55,
-          "klip": "yarasa_uyku_k",
-          "kx": 0.5
-        },
-        {
-          "yazi": "Bize göre yarasaya çıplak elle dokunma; çocukları ve evcil hayvanları da uzak tut.",
-          "gorsel": "yarasa_el_dur",
-          "x": 0.5
-        },
-        {
-          "yazi": "Dünya Sağlık Örgütü'ne göre şüpheli bir hayvan ısırır ya da tırmalarsa, yarayı sabunlu suyla yıka.",
-          "gorsel": "sabun_su_el",
-          "x": 0.5
-        },
-        {
-          "yazi": "En az on beş dakika yıka ve ardından bir sağlık kuruluşuna başvur.",
-          "gorsel": "saglik_kurulusu",
-          "x": 0.5
-        },
-        {
-          "yazi": "Kararsız kalırsan bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış.",
-          "gorsel": "hekim",
-          "x": 0.5
-        },
-        {
-          "yazi": "Tam videosu kanalımızda.",
-          "gorsel": "yarasa_uyuyan_tavan",
-          "x": 0.5
-        }
-      ],
-      "kapsam": "Kapsam: yarasa genel (Britanya'daki yarasa koruma derneği, BCT) ve genel yaban hayvanı temas çekincesi (Dünya Sağlık Örgütü). Türkiye iddiası yok. Uzun videodaki 'uyandırılan yarasa' cümlesi (22) birebir; 'Bize göre' temas önlemi, WHO yara yıkama ve sağlık kuruluşu cümleleri ile şube müdürlüğü cümlesi güvenlik cümleleri olarak kelimesi kelimesine taşındı (WHO cümlesi iki parçaya bölündü, anlam aynı). Yer yoktu, atıldı: sonbaharda çiftleşip döllenmeyi erteleyen dişiler (24), 'yerde ya da açıkta duran yarasa' (74–75) cümleleri. Kısaltılırken 'Britanya'daki' ve 'Bize göre' ifadeleri korundu. Süre ≈33 sn; 25 sn'ye inmek gerekirse 'Bize göre' cümlesi ile WHO ikilisi korunur, şube cümlesi sona kalır. Gorsel adları geçici: 04-yarasa/gorseller/kis_uykusu (mağarada uyuyan yarasalar; mevcut, uygun); 'yarasa_el_yok' yeni görsel (eldivenli el durdurma hareketi, yarasa dokunulmadan).",
-      "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır."
+     "yazi": "Britanya'daki bir hayvan koruma derneğine göre yaprak, kütük ve kompost yığınlarında kirpi yatıyor olabilir.",
+     "gorsel": "yaprak_yigini",
+     "x": 0.5
     },
     {
-      "ad": "s3-kis-yilan",
-      "baslik": "Kışın Yılan Çıkar mı? 🐍 #shorts",
-      "aciklama": "İçinden Bak: kışın yılanı ne uyandırıyor? Anadolu'da, kış aylarında etkin görülen dokuz yılan türü, sosyal medya gözlemlerine dayanan bir araştırmaya girmiş. Gözlemler sosyal medyadan toplanmış; yani bu, sistemli bir sayım değil. Listede iki engerek türü de var; biri kasım başında, öbürü aralık başında görülmüş. Bize göre ılık bir kış gününde yılan görürsen uzaktan izle, yaklaşma, elle tutma. Kararsız kalırsan bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış. Tam video kanalımızda: \"Kışın Bahçendeki Komşular Nerede?\"\n\nKaynaklar:\n- Batum, T., Şahin, M. K. & Kurnaz, M. (2025). Winter Activity of Reptiles in the Anatolian Peninsula. Environmental Toxicology and Ecology 5(1): 1–10. doi:10.59838/etoxec.1609886: dergipark.org.tr/en/pub/etoxec/article/1609886\n\n#shorts #yılan #doğa",
-      "etiketler": [
-        "kışın yılan çıkar mı",
-        "kışın yılan görürsen",
-        "yılan kış uykusu",
-        "engerek kışın",
-        "shorts",
-        "doğa"
-      ],
-      "ust_yazi": [
-        "ILIK GÜNDE",
-        "YILAN ÇIKMIŞ"
-      ],
-      "cumleler": [
-        {
-          "yazi": "Anadolu'da, kış aylarında etkin görülen dokuz yılan türü, sosyal medya gözlemlerine dayanan bir araştırmaya girmiş.",
-          "gorsel": "kis_yilan_gunes",
-          "x": 0.6,
-          "aw": 0.6,
-          "ay": 0.55,
-          "klip": "yilan_gunes_k",
-          "kx": 0.65
-        },
-        {
-          "yazi": "Listede iki engerek türü de var; biri kasım başında, öbürü aralık başında görülmüş.",
-          "gorsel": "koca_engerek_tarla",
-          "x": 0.35
-        },
-        {
-          "yazi": "Bu engerek türlerinde bugüne dek kış etkinliği gözlenmemişti; yani kayıtlar nadir.",
-          "gorsel": "seritli_engerek_tam",
-          "x": 0.55
-        },
-        {
-          "yazi": "Bize göre ılık bir kış gününde yılan görürsen uzaktan izle, yaklaşma, elle tutma.",
-          "gorsel": "bahce_uzaklas",
-          "x": 0.5
-        },
-        {
-          "yazi": "Kararsız kalırsan bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış.",
-          "gorsel": "saglik_kurulusu",
-          "x": 0.5
-        },
-        {
-          "yazi": "Tam videosu kanalımızda.",
-          "gorsel": "kis_yilan_gunes",
-          "x": 0.6
-        }
-      ],
-      "kapsam": "Yalnızca Batum ve ark. 2025 (Anadolu'da kışın etkin görülen sürüngenler; sosyal medya gözlemleri) ve kanalın 'Bize göre' önlemi. 'Kışın bütün yılanlar etkin' ya da 'yılan kışın saldırır' genellemesi yok: sayı (dokuz tür), kaynak niteliği (sistemli sayım değil) ve engerek kayıtlarının tarihleri (kasım başı, aralık başı) uzun videodakiyle kelimesi kelimesine aynı. Uzun videodaki 6 (yalnız 'Üstelik' atıldı), 45, 46 ve 47 numaralı cümlelerden alındı (28 Kas bilgi kontrolü 2. tur). Yer yoktu, atıldı: sıcaklık aralığı (43), ani ısınma (44), gekonun ocak-şubat gözlemi (52). 'X yapıyorsa Y değildir' kalıbı değil (haftada en fazla iki kuralı sayılmaz). Türkiye ifadesi 'Anadolu' ile sınırlı. Gorsel adları geçici: 01-sagir-yilan/gorseller/kis, 11-bahce-yilani/gorseller/bahce_uzaklas; 'kis_yilan_gunes' yeni görsel (gorsel_notu.md no 6; orta mesafe, yuvarlak göz bebeği).",
-      "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır."
+     "yazi": "Aynı dernek, yakmadan önce yığını elle yeniden yığmayı en güvenli yol olarak öneriyor.",
+     "gorsel": "yaprak_yigini_yigma",
+     "x": 0.5
+    },
+    {
+     "yazi": "Kararsız kalırsan bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış.",
+     "gorsel": "saglik_kurulusu",
+     "x": 0.5
+    },
+    {
+     "yazi": "Tam videosu kanalımızda.",
+     "gorsel": "kis_uykusu",
+     "x": 0.5
     }
-  ],
-  "altyazi_stili": "kelime",
-  "muzik": "lyria_merak"
+   ],
+   "kapsam": "Yalnızca kış uykusuna yatan kirpi (Vikipedi 'Hedgehog' genel sayfası: 2–5 °C) ve Britanya'daki derneğin (RSPCA) kompost/yaprak/bonfire önerisi; Türkiye iddiası yok, Britanya ifadesi cümlede korundu. Cümleler uzun videodaki 3, 71 ve 72 numaralı cümlelerle birebir bilgi; ilk cümle uzun videodaki 3 ile aynı. Güvenlik: yığını taşımadan/yakmadan önce kontrol (uzun video 71–72) ve şube müdürlüğü cümlesi (uzun video, 'Kararsız kalırsan…') kelimesi kelimesine. Yer yoktu, atıldı: yağ depoları (12), uyanıp yuva taşıma (13), Türkiye'de gözlenen kirpi (15), yarasa ve kurbağa güvenlik cümleleri. İlk cümle iddia (soru değil), başlıktaki soruyu doğrudan cevaplıyor. Gorsel adları geçici: 03-kirpi/gorseller'den kis_uykusu, yaprak_yigini; 'yaprak_yigini_yigma' yeni görsel (gorsel_notu.md no 8 ya da 9).",
+   "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır."
+  },
+  {
+   "ad": "s2-yarasa-uyanis",
+   "baslik": "Kışın Yarasayı Uyandırırsan Ne Olur? 🦇 #shorts",
+   "aciklama": "İçinden Bak: kış uykusundaki yarasanın yağ deposu neden önemli? Uyandırılan yarasa çok enerji harcıyor; yağ kaybı açlığa yol açabiliyor. Bunu Britanya'daki yarasa koruma derneği yazıyor. Bize göre yarasaya çıplak elle dokunma; çocukları ve evcil hayvanları da uzak tut. Dünya Sağlık Örgütü'ne göre şüpheli bir hayvan ısırır ya da tırmalarsa, yarayı sabunlu suyla en az on beş dakika yıka ve ardından bir sağlık kuruluşuna başvur. Kararsız kalırsan bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış. Bu video tıbbi tavsiye yerine geçmez. Tam video kanalımızda: \"Kışın Bahçendeki Komşular Nerede?\"\n\nKaynaklar:\n- Bat Conservation Trust – I've seen a bat flying at an unusual time: www.bats.org.uk/advice/im-concerned-about-bats/ive-seen-a-bat-flying-at-an-unusual-time\n- Dünya Sağlık Örgütü – Rabies fact sheet: www.who.int/news-room/fact-sheets/detail/rabies\n\n#shorts #yarasa #doğa",
+   "etiketler": [
+    "yarasa kış uykusu",
+    "kışın yarasa",
+    "yarasa uyanırsa ne olur",
+    "yarasa bulursan ne yapılır",
+    "shorts",
+    "doğa"
+   ],
+   "ust_yazi": [
+    "YARASAYI",
+    "UYANDIRMA"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Uyandırılan yarasa çok enerji harcıyor; yağ kaybı açlığa yol açabiliyor.",
+     "gorsel": "kis_uykusu",
+     "x": 0.5,
+     "aw": 0.6,
+     "ay": 0.55
+    },
+    {
+     "yazi": "Bunu Britanya'daki yarasa koruma derneği yazıyor.",
+     "gorsel": "kis_uykusu",
+     "x": 0.5
+    },
+    {
+     "yazi": "Bize göre yarasaya çıplak elle dokunma; çocukları ve evcil hayvanları da uzak tut.",
+     "gorsel": "yarasa_el_yok",
+     "x": 0.5
+    },
+    {
+     "yazi": "Dünya Sağlık Örgütü'ne göre şüpheli bir hayvan ısırır ya da tırmalarsa, yarayı sabunlu suyla yıka.",
+     "gorsel": "sabun_su_el",
+     "x": 0.5
+    },
+    {
+     "yazi": "En az on beş dakika yıka ve ardından bir sağlık kuruluşuna başvur.",
+     "gorsel": "saglik_kurulusu",
+     "x": 0.5
+    },
+    {
+     "yazi": "Kararsız kalırsan bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış.",
+     "gorsel": "saglik_kurulusu",
+     "x": 0.5
+    },
+    {
+     "yazi": "Tam videosu kanalımızda.",
+     "gorsel": "kis_uykusu",
+     "x": 0.5
+    }
+   ],
+   "kapsam": "Kapsam: yarasa genel (Britanya'daki yarasa koruma derneği, BCT) ve genel yaban hayvanı temas çekincesi (Dünya Sağlık Örgütü). Türkiye iddiası yok. Uzun videodaki 'uyandırılan yarasa' cümleleri (21–22; kanca önce, Britanya atfı sonra) birebir; 'Bize göre' temas önlemi, WHO yara yıkama ve sağlık kuruluşu cümleleri ile şube müdürlüğü cümlesi güvenlik cümleleri olarak kelimesi kelimesine taşındı (WHO cümlesi iki parçaya bölündü, anlam aynı). Yer yoktu, atıldı: sonbaharda çiftleşip döllenmeyi erteleyen dişiler (24), 'yerde ya da açıkta duran yarasa' (76–77) cümleleri. Kısaltılırken 'Britanya'daki' ve 'Bize göre' ifadeleri korundu. Süre ≈33 sn; 25 sn'ye inmek gerekirse 'Bize göre' cümlesi ile WHO ikilisi korunur, şube cümlesi sona kalır. Gorsel adları geçici: 04-yarasa/gorseller/kis_uykusu (mağarada uyuyan yarasalar; mevcut, uygun); 'yarasa_el_yok' yeni görsel (eldivenli el durdurma hareketi, yarasa dokunulmadan).",
+   "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır."
+  },
+  {
+   "ad": "s3-kis-yilan",
+   "baslik": "Kışın Yılan Çıkar mı? 🐍 #shorts",
+   "aciklama": "İçinden Bak: kışın yılanı ne uyandırıyor? Üstelik Anadolu'da dokuz yılan türü kışın da görülmüş; bu gözlemler sosyal medyadan. Bu kayıtlar sistemli bir sayım değil. Listede iki engerek türü de var; biri kasım başında, öbürü aralık başında görülmüş. Bize göre ılık bir kış gününde yılan görürsen uzaktan izle, yaklaşma, elle tutma. Kararsız kalırsan bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış. Tam video kanalımızda: \"Kışın Bahçendeki Komşular Nerede?\"\n\nKaynaklar:\n- Batum, T., Şahin, M. K. & Kurnaz, M. (2025). Winter Activity of Reptiles in the Anatolian Peninsula. Environmental Toxicology and Ecology 5(1): 1–10. doi:10.59838/etoxec.1609886: dergipark.org.tr/en/pub/etoxec/article/1609886\n\n#shorts #yılan #doğa",
+   "etiketler": [
+    "kışın yılan çıkar mı",
+    "kışın yılan görürsen",
+    "yılan kış uykusu",
+    "engerek kışın",
+    "shorts",
+    "doğa"
+   ],
+   "ust_yazi": [
+    "ILIK GÜNDE",
+    "YILAN ÇIKMIŞ"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Üstelik Anadolu'da dokuz yılan türü kışın da görülmüş; bu gözlemler sosyal medyadan.",
+     "gorsel": "kis_yilan_gunes",
+     "x": 0.5,
+     "aw": 0.6,
+     "ay": 0.55
+    },
+    {
+     "yazi": "Bu kayıtlar sistemli bir sayım değil.",
+     "gorsel": "kis_yilan_gunes",
+     "x": 0.5
+    },
+    {
+     "yazi": "Listede iki engerek türü de var; biri kasım başında, öbürü aralık başında görülmüş.",
+     "gorsel": "bahce_uzaklas",
+     "x": 0.5
+    },
+    {
+     "yazi": "Bize göre ılık bir kış gününde yılan görürsen uzaktan izle, yaklaşma, elle tutma.",
+     "gorsel": "bahce_uzaklas",
+     "x": 0.5
+    },
+    {
+     "yazi": "Kararsız kalırsan bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış.",
+     "gorsel": "saglik_kurulusu",
+     "x": 0.5
+    },
+    {
+     "yazi": "Tam videosu kanalımızda.",
+     "gorsel": "kis_yilan_gunes",
+     "x": 0.5
+    }
+   ],
+   "kapsam": "Yalnızca Batum ve ark. 2025 (Anadolu'da kışın etkin görülen sürüngenler; sosyal medya gözlemleri) ve kanalın 'Bize göre' önlemi. 'Kışın bütün yılanlar etkin' ya da 'yılan kışın saldırır' genellemesi yok: sayı (dokuz tür), kaynak niteliği (sistemli sayım değil) ve engerek kayıtlarının tarihleri (kasım başı, aralık başı) uzun videodakiyle kelimesi kelimesine aynı. Uzun videodaki 6 (birebir, 'Üstelik' dahil), 44, 47 ve 49 numaralı cümlelerden alındı. Yer yoktu, atıldı: sıcaklık aralığı (45), ani ısınma (46), 'bu engerek türlerinde kış etkinliği daha önce gözlenmemişti' (48), geko ve kertenkele gözlemi (54). 'X yapıyorsa Y değildir' kalıbı değil (haftada en fazla iki kuralı sayılmaz). Türkiye ifadesi 'Anadolu' ile sınırlı. Gorsel adları geçici: 01-sagir-yilan/gorseller/kis, 11-bahce-yilani/gorseller/bahce_uzaklas; 'kis_yilan_gunes' yeni görsel (gorsel_notu.md no 6; orta mesafe, yuvarlak göz bebeği).",
+   "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır."
+  }
+ ]
 }
