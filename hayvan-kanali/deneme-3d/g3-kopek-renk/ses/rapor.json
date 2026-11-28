@@ -15,10 +15,11 @@
  },
  "002": {
   "yazi": "Kırmızıyla yeşili ayırt etmekte zorlanıyor.",
-  "duyulan": "kırmızı ile yeşil ayırt etmekte zorlanıyor.",
-  "hata": 1,
-  "sure": 2.06,
-  "uygun": false
+  "duyulan": "kırmızı ile yeşili ayırt etmekte zorlanıyor.",
+  "hata": 0,
+  "sure": 2.12,
+  "uygun": true,
+  "tek_basina": true
  },
  "003": {
   "yazi": "Bu, insandaki kırmızı-yeşil renk körlüğüne benziyor.",
