@@ -1,390 +1,390 @@
 {
- "stil": "Photorealistic cinematic 3D render in the style of a premium nature documentary, natural dramatic cold winter light with a soft warm rim light, macro lens with shallow depth of field, rich realistic materials, scientifically accurate anatomy, realistic proportions with small natural-sized eyes, wide horizontal 16:9 composition with the main subject clearly visible. No text, no letters, no numbers, no watermark, no logo.",
- "gorseller": [
-  {
-   "ad": "kis_bahce",
-   "oran": "16:9",
-   "istem": "A quiet garden corner in cold winter dusk with a light dusting of snow on a stone pile, a stack of firewood, a stone wall and bare branches, soft blue-grey light, no animals, no people.",
-   "aday": 1,
-   "not": "(Kopya: 13-ciyan'da KABUL almıştı; yeniden üretilmez) Kış bahçesi; hayvan yok."
-  },
-  {
-   "ad": "kis_pencere",
-   "oran": "16:9",
-   "istem": "A cozy warm indoor room seen next to a window, outside a snowy garden under a grey winter sky, a radiator under the window, warm lamp light, nobody in the room.",
-   "aday": 1,
-   "not": "(Kopya: 13-ciyan'da KABUL almıştı; yeniden üretilmez) Kış/ev; hayvan yok. (12-ev-orumcegi'nden kopya, KABUL almıştı; yeniden üretilmez)"
-  },
-  {
-   "ad": "tas_alti_gizem",
-   "oran": "16:9",
-   "istem": "A flat garden stone just lifted and leaning aside, revealing damp dark soil with a few pale roots underneath, soft low evening light, shallow depth of field, completely bare soil with nothing on it.",
-   "aday": 1,
-   "not": "(Kopya: 13-ciyan'da KABUL almıştı; yeniden üretilmez) Çıyan vaadi için gizemli kare; toprağın üstünde hiçbir şey yok. (12-ev-orumcegi'nden kopya, KABUL almıştı; yeniden üretilmez)"
-  },
-  {
-   "ad": "ev_ciyani_duvar",
-   "oran": "16:9",
-   "istem": "three LENGTHWISE dark stripes on the back (not crosswise), each leg at least four times the body length, thin banded legs spread wide, medium-close, animal fills about a quarter of the frame width, exactly ONE centipede. A dim modern hallway with the ceiling light just switched on, warm light on a pale plaster wall; on the wall at medium distance, centered horizontally, a house centipede (Scutigera coleoptrata): a small oval pale yellowish-grey body with three dark stripes along the back, exactly 15 pairs of extremely long thin banded legs, the rear pair the longest and trailing like two thin tails, two very long thin antennae, a tiny body compared to its very long legs, resting still, small in the frame, one centipede only, soft cinematic light.",
-   "aday": 1,
-   "not": "(Kopya: 13-ciyan'da KABUL almıştı; yeniden üretilmez) Ev çıyanı duvarda orta mesafe: küçük oval gövde, sırtta üç koyu şerit, 15 çift ÇOK uzun ince halkalı bacak, uzun anten. Kısa bacaklı/kalın gövdeli ise RET. Ev çıyanı tam sayım zor; bacaklar uzun ve ince olmalı. | 2. tur (28 Kas)"
-  },
-  {
-   "ad": "ev_ciyani_tavan",
-   "oran": "16:9",
-   "istem": "A pale ceiling and wall corner in a quiet room, soft warm light; high on the wall near the corner at medium distance, centered horizontally, a house centipede (Scutigera coleoptrata): a small oval pale yellowish-grey body with three dark stripes along the back, exactly 15 pairs of extremely long thin banded legs, the rear pair the longest and trailing like two thin tails, two very long thin antennae, a tiny body compared to its very long legs, clinging to the wall with its long legs spread sideways, belly pressed flat to the wall, not standing, not hanging.",
-   "aday": 1,
-   "not": "(Kopya: 13-ciyan'da KABUL almıştı; yeniden üretilmez) Ev çıyanı duvar/tavan köşesinde; bacaklar yana açılmış, gövde duvara yapışık (dik duran ya da sarkan çizim RET)."
-  },
-  {
-   "ad": "eldiven_odun",
-   "oran": "16:9",
-   "istem": "Hands in thick brown work gloves, each with five fingers, lifting a flat stone from a stack of stones and firewood in a garden, no face visible, bare earth underneath, warm afternoon light.",
-   "aday": 1,
-   "not": "(Kopya: 13-ciyan'da KABUL almıştı; yeniden üretilmez) Eldivenle taş kaldırma; altında hayvan yok. (12-ev-orumcegi'nden kopya, KABUL almıştı; yeniden üretilmez)"
-  },
-  {
-   "ad": "sabun_su_el",
-   "oran": "16:9",
-   "istem": "A sink with a running tap: two clean hands with five fingers each washing a forearm with white soap foam under the water, then a small ice pack beside the sink, no face visible, bright bathroom light, plain white tiles.",
-   "aday": 1,
-   "not": "(Kopya: 13-ciyan'da KABUL almıştı; yeniden üretilmez) Sabun ve soğuk uygulama; deride yara/kızarıklık yok. (12-ev-orumcegi'nden kopya, KABUL almıştı; yeniden üretilmez)"
-  },
-  {
-   "ad": "saglik_kurulusu",
-   "oran": "16:9",
-   "istem": "A bright calm clinic reception: a wooden reception desk, white walls, a potted plant, a row of plain chairs, soft daylight from a large window, nobody in view, no signs.",
-   "aday": 1,
-   "not": "(Kopya: 13-ciyan'da KABUL almıştı; yeniden üretilmez) Sağlık kuruluşu; tabela/haç/logo yok, insan yok. (12-ev-orumcegi'nden kopya, KABUL almıştı; yeniden üretilmez)"
-  },
-  {
-   "ad": "hekim",
-   "oran": "16:9",
-   "istem": "A calm doctor's consultation room seen from behind both people: a doctor in a white coat sitting at a wooden desk facing a patient who sits opposite, only backs and shoulders visible, no faces, a plain wall, a potted plant, warm soft window light.",
-   "aday": 1,
-   "not": "(Kopya: 13-ciyan'da KABUL almıştı; yeniden üretilmez) Hekim sahnesi; yüz yok, yazı yok, haç/logo yok. (12-ev-orumcegi'nden kopya, KABUL almıştı; yeniden üretilmez)"
-  },
-  {
-   "ad": "derleme_masa",
-   "oran": "16:9",
-   "istem": "A wooden desk by a window with a neat stack of plain white printed papers without visible writing, a pair of reading glasses and a cup of tea, soft daylight, nobody in view, nothing written anywhere.",
-   "aday": 1,
-   "not": "(Kopya: 13-ciyan'da KABUL almıştı; yeniden üretilmez) Derleme/makale; yazı görünmemeli (kağıtlar boş)."
-  },
-  {
-   "ad": "akdeniz_kiyi",
-   "oran": "16:9",
-   "istem": "A sunny Mediterranean coast with a calm turquoise sea, a rocky shore, olive trees and an old whitewashed stone house on a hillside, warm clear light, no people, no text.",
-   "aday": 1,
-   "not": "(Kopya: 13-ciyan'da KABUL almıştı; yeniden üretilmez) Akdeniz çevresi; hayvan ve yazı yok."
-  },
-  {
-   "ad": "tas_odun_dis",
-   "oran": "16:9",
-   "istem": "A garden corner in warm afternoon light with a low pile of flat stones, a stack of cut firewood and a heap of dry leaves beside an old stone wall, bare earth around, calm and quiet, no animals, no people.",
-   "aday": 1,
-   "not": "(Kopya: 13-ciyan'da KABUL almıştı; yeniden üretilmez) Taş, odun ve yaprak yığını; hayvan yok."
-  },
-  {
-   "ad": "odun_yigini_kis",
-   "oran": "16:9",
-   "istem": "Wide view of a large neat stack of split firewood against the stone wall of an old village house in light snow at dusk, a small yard with an axe stuck in a chopping block, warm glowing window, blue evening light.",
-   "aday": 1,
-   "not": "(Kopya: 10-semender'da KABUL almıştı; yeniden üretilmez) "
-  },
-  {
-   "ad": "kutuk_icinde",
-   "oran": "16:9",
-   "istem": "A cold misty winter forest: the end of a decayed mossy log lying on the ground has a natural round hollow opening; inside the opening rests a Near Eastern fire salamander: smooth glossy jet-black skin with large bright yellow blotches, completely smooth wet-looking skin, plump rounded body, exactly two round dark eyes, exactly four short legs, four blunt rounded toes on each front foot and five blunt rounded toes on each hind foot, soft rounded toe tips, a long rounded tail curled up asleep with its head and front legs visible at the entrance, light snow on the bark, dark green moss, soft blue winter light.",
-   "aday": 1,
-   "not": "(Kopya: 10-semender'da KABUL almıştı; yeniden üretilmez) Kış uykusu; kesit değil, doğal oyuk girişi. Klip kis_uykusu. Cümle 58'de yeniden kullanılır."
-  },
-  {
-   "ad": "yagmurda_semender",
-   "oran": "16:9",
-   "istem": "A cool misty forest in heavy rain: a Near Eastern fire salamander: smooth glossy jet-black skin with large bright yellow blotches, completely smooth wet-looking skin, plump rounded body, exactly two round dark eyes, exactly four short legs, four blunt rounded toes on each front foot and five blunt rounded toes on each hind foot, soft rounded toe tips, a long rounded tail walking slowly along a wet mossy log across wet brown leaves, side view, whole body visible, large raindrops splashing, water droplets on its glossy skin, dark green background. Toes very short, blunt and rounded like human fingertips, dark same color as the skin, absolutely no claws, no nails, no hooks, no pale or amber tips; skin perfectly smooth and glossy without any granular texture or scales; two dark round eyes with no yellow ring.",
-   "aday": 1,
-   "not": "(Kopya: 10-semender'da KABUL almıştı; yeniden üretilmez) Kilit klip: yağmurda yürüyen semender."
-  },
-  {
-   "ad": "kayalik_orman",
-   "oran": "16:9",
-   "istem": "A snow-dusted rocky mountain forest in Anatolia at early winter: gray limestone boulders with dark crevices and cracks, fallen leaves and moss, bare oak trees, a small spring trickling between rocks, soft misty morning light.",
-   "aday": 1,
-   "not": "(Kopya: 10-semender'da KABUL almıştı; yeniden üretilmez) "
-  },
-  {
-   "ad": "deri_parlak_yakin",
-   "oran": "16:9",
-   "istem": "Extreme macro close-up of the glossy smooth wet black skin of a Near Eastern fire salamander with a large bright yellow blotch, tiny clear water droplets resting on the perfectly smooth skin, one dark round eye visible at the top of the frame, lying on bright green moss, no scales anywhere.",
-   "aday": 1,
-   "not": "(Kopya: 10-semender'da KABUL almıştı; yeniden üretilmez) Pul yok, pürüzsüz; sahne 2 (cümle 10) ve sahne 6 (cümle 39-40)."
-  },
-  {
-   "ad": "kuruyan_dere",
-   "oran": "16:9",
-   "istem": "A once-flowing forest stream now drying: cracked mud in the stream bed with a thin trickle and stones, a concrete dam wall and a small asphalt road with a bridge crossing in the background, a truck far away on the road, warm hazy light.",
-   "aday": 1,
-   "not": "(Kopya: 10-semender'da KABUL almıştı; yeniden üretilmez) "
-  },
-  {
-   "ad": "agac_kuyu",
-   "oran": "16:9",
-   "istem": "An old apple tree heavy with red fruit beside a round stone village well at dusk, eerie low mist, a wooden bucket on the well rim, quiet medieval countryside atmosphere. No animals, no people.",
-   "aday": 1,
-   "not": "(Kopya: 10-semender'da KABUL almıştı; yeniden üretilmez) "
-  },
-  {
-   "ad": "bahce_uzaklas",
-   "oran": "16:9",
-   "istem": "A person seen from behind walking calmly away along a garden path on the grass away from a small patch of tall grass, relaxed steady walk, exactly two legs, sunny backyard, warm light, nothing else in the frame.",
-   "aday": 1,
-   "not": "(Kopya: 11-bahce-yilani'da KABUL almıştı; yeniden üretilmez) s52-53: ısırılınca sakin uzaklaş; yılan göstermeye gerek yok."
-  },
-  {
-   "ad": "koca_engerek_tarla",
-   "oran": "16:9",
-   "istem": "A wide view of a country garden and wheat field edge on a plain: a blunt-nosed viper (Macrovipera lebetina): very thick heavy grey-brown body with rows of large dark-edged blotches, broad triangular head, vertical slit pupils, mouth closed with no fangs showing, resting at the foot of a stone wall beside vegetable rows, whole body visible and smaller in frame, exactly one head, one continuous body, one tail, a limbless body, pattern and scales identical along the whole length, natural forked tongue, warm light.",
-   "aday": 1,
-   "not": "(Kopya: 11-bahce-yilani'da KABUL almıştı; yeniden üretilmez) s31: ovalarda, bahçelerde ve tarlalarda."
-  },
-  {
-   "ad": "seritli_engerek_tam",
-   "oran": "16:9",
-   "istem": "A whole Ottoman viper (Montivipera xanthina): thick light grey body with a zigzag chain of large dark brown-black blotches along the back, two large dark spots on the back of the triangular head, vertical slit pupils, mouth closed with no fangs showing, lying loosely coiled on a sunny stony hillside with dry grass, head resting on the coils, exactly one head, one continuous body, one tail, a limbless body, pattern and scales identical along the whole length, natural forked tongue, warm light.",
-   "aday": 1,
-   "not": "(Kopya: 11-bahce-yilani'da KABUL almıştı; yeniden üretilmez) s29: zikzaklı benek şeridi, ense lekeleri, dikey göz bebeği."
-  },
-  {
-   "ad": "anadolu_manzara",
-   "oran": "16:9",
-   "istem": "A sweeping panoramic landscape of Anatolia: green coastal hills with olive trees on the left, golden central plains with wheat in the middle, snowy mountains on the right, soft clouds, golden light, no buildings text or markers.",
-   "aday": 1,
-   "not": "(Kopya: 11-bahce-yilani'da KABUL almıştı; yeniden üretilmez) s26/45: bölge geçişi. Harita yerine manzara."
-  },
-  {
-   "ad": "bahce_genel",
-   "oran": "16:9",
-   "istem": "A beautiful backyard garden at golden hour with a green lawn, vegetable beds, a stone border, flowering bushes and a wooden bench, a calm warm evening light and a house window glowing in the background, nothing living in the frame.",
-   "aday": 1,
-   "not": "(Kopya: 11-bahce-yilani'da KABUL almıştı; yeniden üretilmez) Kapanış/abone; hayvan yok. Shorts ilk-son karesi."
-  },
-  {
-   "ad": "huni_ag",
-   "oran": "16:9",
-   "istem": "A low corner of a kitchen floor where the counter meets the wall, a funnel-shaped sheet web spread flat with a deep funnel tube at its back; at the mouth of the funnel waits a brown hairy house spider (genus Tegenaria): elongated hairy brown body with a flattened head-chest and a smooth pale-brown abdomen with faint darker chevrons, long hairy brown legs, exactly 8 legs, 4 on each side, centered horizontally, medium distance, soft morning light.",
-   "aday": 1,
-   "not": "(Kopya: 12-ev-orumcegi'da KABUL almıştı; yeniden üretilmez) Tegenaria: huni uçlu yaprak ağ; uzun gövde, yassı baş-göğüs, düz karın; sekiz tüylü bacak."
-  },
-  {
-   "ad": "duvar_gece",
-   "oran": "16:9",
-   "istem": "A dim modern kitchen at night with the ceiling light just switched on, warm light on a pale plaster wall above the counter; on the wall, at medium distance, a brown hairy house spider (genus Tegenaria): elongated hairy brown body with a flattened head-chest and a smooth pale-brown abdomen with faint darker chevrons, long hairy brown legs, exactly 8 legs, 4 on each side, resting still on the wall, small in the frame, one spider only, soft cinematic light.",
-   "aday": 1,
-   "not": "(Kopya: 12-ev-orumcegi'da KABUL almıştı; yeniden üretilmez) Açılış. Ev örümceği (Tegenaria) orta mesafede duvarda; sekiz bacak, dört sağda dört solda, yassı baş-göğüs, tüylü kahverengi. Bacak sayısı şüpheliyse kullanma."
-  },
-  {
-   "ad": "avlu_genel",
-   "oran": "16:9",
-   "istem": "A cozy backyard courtyard in warm evening light: old stone wall, a wooden gate, pots of green plants, a small garden path, quiet and peaceful, no animals and no people.",
-   "aday": 1,
-   "not": "(Kopya: 14-karinca'da KABUL almıştı; yeniden üretilmez) Seri/abone sahnesi; hayvan yok. (13-ciyan'dan kopya, KABUL almıştı; yeniden üretilmez)"
-  },
-  {
-   "ad": "isitmali_bina_kis",
-   "oran": "16:9",
-   "istem": "A multi-story apartment building on a snowy winter dusk with many warm lit windows glowing, a radiator visible behind one window, snow on the street and rooftops, blue twilight sky, cozy contrast of cold outside and warm inside, no text, no signs, no people, no animals.",
-   "aday": 1,
-   "not": "(Kopya: 14-karinca'da KABUL almıştı; yeniden üretilmez) Isıtmalı bina; kış akşamı. Hayvan yok; yazı yok."
-  },
-  {
-   "ad": "kirmizi_karincalar_yaprak",
-   "oran": "16:9",
-   "istem": "On a single large green leaf in soft daylight, seen from slightly above, two different reddish ants standing on the leaf: one slightly larger reddish-brown ant with a rounded body and long legs, and one smaller reddish-amber ant with a darker abdomen; each has exactly three body parts, exactly six legs, three on each side, and elbowed antennae; both fully inside the frame and centered, softly blurred background.",
-   "aday": 1,
-   "not": "(Kopya: 14-karinca'da KABUL almıştı; yeniden üretilmez) İki farklı kırmızımsı karınca yaprakta (her kırmızı karınca ateş karıncası değil). Her biri 6 bacak. RİSKLİ (12 bacak)."
-  },
-  {
-   "ad": "karinca_ahsap_toz",
-   "oran": "16:9",
-   "istem": "Close side view of a large worker black ant (Lasius niger): glossy dark black-brown body, exactly three body parts (head, thorax, abdomen) joined by a narrow waist, exactly six legs attached to the thorax, three on each side, a pair of elbowed antennae, small dark eyes, no wings, standing on a wooden window frame, beside it a small neat pile of fine pale sawdust, soft daylight, centered horizontally and fully inside the frame, softly blurred room behind.",
-   "aday": 1,
-   "not": "(Kopya: 14-karinca'da KABUL almıştı; yeniden üretilmez) Ahşap kasada iri siyah karınca ve talaş yığını (yapıya zarar simgesi). 6 bacak. Kemirme/delik abartısı yok."
-  },
-  {
-   "ad": "kapak_kirpi_yaprak",
-   "oran": "16:9",
-   "istem": "Full-frame thumbnail composition, no black bars: the whole left 45 percent of the frame is one plain softly blurred dark blue-brown leaf-litter background, smooth and empty; in the right 55 percent, at medium-close distance seen from the side, one single hedgehog sleeping curled in a nest of dry brown oak leaves with a light dusting of frost: dense sharp spines in brown and cream bands, the pale pointed snout with its small dark wet nose and one closed eye and a small rounded ear clearly visible and sharp, legs tucked away under the body, cold soft light with a warm rim light, calm.",
-   "aday": 3,
-   "not": "Kapak A (UYANDIRMA). Konum 'sol': yazı SOLDA, kirpi SAĞDA. Tek kirpi, kıvrılmış, yaprak yatakta; burun, bir kapalı göz, kulak, dikenler (kahverengi-krem bantlı) doğru. Ayak görünmez. Yüz yazı alanına taşmasın; büyük göz/karikatür ise RET."
-  },
-  {
-   "ad": "kirpi_kis_uykusu",
-   "oran": "16:9",
-   "istem": "Macro close-up of a hibernating hedgehog curled in a tight ball in a nest of dry brown leaves and straw under a hedge, a light frost and a few snowflakes on the leaves, European hedgehog: dense sharp spines in brown and cream bands, pale pointed snout with a small dark wet nose, small dark eye, small rounded ear, eyes closed, no feet visible, tucked in, soft cold blue light with a warm rim light, centered in the frame.",
-   "aday": 3,
-   "not": "Kış uykusundaki kirpi (Shorts S1 ilk kare, kapanış). Tek kirpi, gözler kapalı, kıvrılmış; dikenler bantlı, burun koyu ve ıslak, kulak küçük yuvarlak. Ayak, fazla göz, karikatür büyük göz varsa RET."
-  },
-  {
-   "ad": "kirpi_yaprak_kesit",
-   "oran": "16:9",
-   "istem": "Side cutaway view of a leaf pile in a winter garden: a heap of dry leaves and twigs with a light frost on top, and inside it a cozy round hollow chamber lined with dry grass, where one single hedgehog lies curled into a tight ball sleeping, brown and cream banded spines, the small snout and a closed eye just visible, no feet visible, dark soil beneath, soft dramatic cold light from above, photographic cross-section, centered.",
-   "aday": 3,
-   "not": "Yaprak yığını kesiti, içinde TEK kıvrılmış kirpi (Shorts S1 2. kare). Yalnız kuru yaprak, dal, ot; pembe et/yumurta/boncuk yok. Kirpi tek, ayak görünmez. Kesit bozuksa RET."
-  },
-  {
-   "ad": "kirpi_kar_gunduz",
-   "oran": "16:9",
-   "istem": "One single hedgehog walking slowly across a thin layer of snow on a garden lawn at midday under an overcast sky, seen from the side at medium distance, the whole animal visible and centered, European hedgehog: dense sharp spines in brown and cream bands, pale pointed snout with a small dark wet nose, small dark eye, small rounded ear, four short legs with small clawed feet, a bare winter hedge softly blurred behind, soft cold light.",
-   "aday": 2,
-   "not": "Gündüz kar üstünde yürüyen kirpi (hasta/yaralı kirpi bölümü, klip kaynağı). Dört kısa bacak, bantlı dikenler, sivri açık renkli burun. Fazla bacak, ikinci kirpi, karikatür görünüm RET."
-  },
-  {
-   "ad": "kirpi_kutu",
-   "oran": "16:9",
-   "istem": "Top-down view into a cardboard box with small round air holes punched in its side, lined with a folded soft towel, standing on a tiled kitchen floor in warm lamp light; in the box one single small hedgehog lies calmly on the towel, brown and cream banded spines, a small pale snout and a small dark eye visible, a hot-water bottle wrapped in a towel beside it, no hands.",
-   "aday": 2,
-   "not": "Kutudaki TEK kirpi, havlu üstünde. Eller yok. Kirpi küçük ve doğal, bantlı dikenler. Delikli kutu doğru mu bak; yazı yok."
-  },
-  {
-   "ad": "hazirlik_masa",
-   "oran": "16:9",
-   "istem": "A wooden table in a warm Anatolian farmhouse kitchen with a pair of thick brown leather work gloves, a folded thick towel, a cardboard box with small round holes punched in its sides and a hot-water bottle wrapped in a towel, laid out neatly side by side, warm window light, tidy and quiet.",
-   "aday": 1,
-   "not": "Kirpi bakım malzemeleri: eldiven, havlu, delikli kutu, sıcak su şişesi. Hayvan yok. Kutuda delikler görünsün; yazı/etiket yok."
-  },
-  {
-   "ad": "yaprak_yigini",
-   "oran": "16:9",
-   "istem": "A large heap of dry leaves, branches and garden cuttings piled in a corner of a stone-walled Anatolian garden at winter dusk, a light frost on top, a wooden rake leaning on the wall, soft golden low sun, quiet, only plants and stone.",
-   "aday": 1,
-   "not": "Bahçede yaprak/dal yığını (Shorts S1 3. kare); hayvan yok, yazı yok."
-  },
-  {
-   "ad": "yarasa_uyuyan_tavan",
-   "oran": "16:9",
-   "istem": "Side-below view of one single small brown bat hanging upside down from the rough ceiling of a limestone cave, its wings folded and wrapped snugly around its plump round body like a cloak, thick soft fur, eyes closed, the face turned away and half hidden in the folds, tiny feet gripping the rock, cold blue ambient light with a soft rim light, tiny frost droplets on the fur, realistic small size and proportions, centered.",
-   "aday": 3,
-   "not": "Kış uykusundaki tek yarasa (Shorts S2 ilk kare). Kanatlar vücuda sarılı, gözler kapalı, yüz yakın plan değil. Sevimli/karikatür yüz, açık kanat, iki yarasa varsa RET."
-  },
-  {
-   "ad": "yarasa_ucus_kis",
-   "oran": "16:9",
-   "istem": "A single small bat in flight seen from below and the side at medium distance over a garden at mild winter dusk, wings fully spread showing the thin membrane stretched between the long finger bones and the body, one clear outline, a pale orange-pink twilight sky, bare tree branches below, softly lit from behind.",
-   "aday": 2,
-   "not": "Uçan tek yarasa, orta mesafe (yüz yakın planı yok). Kanat zarı parmak kemikleri arasında; kanatta fazla uzuv yok. Kuşa benzeyen kanat/tüy ise RET."
-  },
-  {
-   "ad": "magara_ic",
-   "oran": "16:9",
-   "istem": "The inside of a natural limestone cave at dusk with a wide opening letting in a band of cold blue-orange light across the rocky floor, rough stone ceiling and walls, damp rock texture, quiet and still.",
-   "aday": 1,
-   "not": "Mağara içi, hayvan yok; yazı yok."
-  },
-  {
-   "ad": "yarasa_el_dur",
-   "oran": "16:9",
-   "istem": "A close view of a hand wearing a thick brown leather work glove held up with the palm facing forward and the fingers together in a calm stop gesture, in front of a softly blurred dark cave ceiling, cold blue light with a warm rim light, the glove's five fingers clearly shaped.",
-   "aday": 2,
-   "not": "'Dokunma' el hareketi (yarasa yok; Shorts S2 2. kare). Eldivenli tek el, 5 parmak. Fazla parmak/çıplak el/yarasa varsa RET."
-  },
-  {
-   "ad": "yarasa_yerde",
-   "oran": "16:9",
-   "istem": "A small brown bat resting on a flat stone slab in a garden at dusk seen from behind and the side, its wings folded against its body, the head turned away, thick fur, tiny clawed thumbs at the wing folds, cold soft light, realistic small size.",
-   "aday": 2,
-   "not": "Yerde duran yarasa, arkadan yan görünüş (yüz yok). Kanat kıvrık. Sevimli yüz, fazla uzuv RET; kullanılamazsa 73-74'e yarasa_el_dur."
-  },
-  {
-   "ad": "kapak_kirlangic_yol",
-   "oran": "16:9",
-   "istem": "Full-frame thumbnail composition, no black bars: the whole left 45 percent of the frame is one plain softly blurred pale blue sky gradient, smooth and empty; in the right 55 percent, at medium-close distance seen from the side, one single barn swallow in flight, wings spread: glossy dark steel-blue back, rust-red forehead and throat, pale cream underparts, long deeply forked tail with long outer streamers, small dark eye, tiny short beak, sharp and clearly visible, a very distant hazy coastline far below.",
-   "aday": 3,
-   "not": "Kapak B (ON BİR BİN KİLOMETRE). Konum 'sol'. Tek kır kırlangıcı: mavi sırt, kızıl alın ve boğaz, krem karın, uzun çatallı kuyruk. Kaya kırlangıcı değil. Yazı alanına taşma yok."
-  },
-  {
-   "ad": "kirlangic_kiyi",
-   "oran": "16:9",
-   "istem": "One single barn swallow in flight seen from the side at medium distance over a rocky Mediterranean coast with a turquoise sea in bright clear winter sun, wings spread, glossy dark steel-blue back, rust-red forehead and throat, pale cream underparts, long deeply forked tail with long streamers, small dark eye, centered and sharp.",
-   "aday": 2,
-   "not": "Genel kırlangıç (kaya kırlangıcı için de 'genel kırlangıç' olarak kullanılır; etiket konmaz). Tek kuş, çatallı kuyruk, kızıl boğaz."
-  },
-  {
-   "ad": "kamislik_gece",
-   "oran": "16:9",
-   "istem": "Dusk over a vast reed bed beside a lake in southern Africa: thousands of tiny swallow silhouettes swirling in a great spiral cloud above golden-green reeds, a few already settling onto the reed stems, an orange sunset sky, the silhouettes small and simple, wide landscape.",
-   "aday": 3,
-   "not": "Kamışlıkta kırlangıç sürüsü silueti (üç milyon). Siluet; tek tek anatomi ikincil. Yazı/harita yok."
-  },
-  {
-   "ad": "kis_bos_bahce",
-   "oran": "16:9",
-   "istem": "A quiet Anatolian village courtyard garden at dawn after the first frost: frost-covered grass, bare fruit-tree branches, an old stone wall, and under the eaves of a stone house a small empty round mud nest cup stuck to the wooden beam, cold blue soft light, thin mist, a deserted peaceful scene of plants, stone and clay.",
-   "aday": 1,
-   "not": "Boş kış bahçesi (ilk 3 sn) ve saçak altında BOŞ çamur yuva. Hayvan yok, yazı yok. Yuva görünmezse yine kabul (bahçe), ama 25. cümle için yuva şart."
-  },
-  {
-   "ad": "kurbaga_toprak",
-   "oran": "16:9",
-   "istem": "Medium-close view of one single common toad sitting half buried in damp dark soil in a hollow under a flat stone: stout body with dry warty brown-olive skin, copper-gold iris with a horizontal oval pupil, a long raised swollen ridge of the same warty skin behind each eye, wide toothless mouth, legs hidden in the soil, tiny frost crystals on the soil, cold soft light, centered, palm-sized.",
-   "aday": 2,
-   "not": "Kara kurbağası (Bufo bufo). Bakır-altın iris, YATAY göz bebeği, gözün arkasında parotoid kabartı, siğilli kuru deri; pürüzsüz/yeşil/parlak ise RET. Ayaklar toprakta."
-  },
-  {
-   "ad": "kutu_nemli_havlu",
-   "oran": "16:9",
-   "istem": "A cardboard box with small round air holes punched in its side, its lid open, lined with sheets of damp white paper towel, standing on a garden table next to a flat piece of plain cardboard, soft overcast daylight, tidy and quiet.",
-   "aday": 1,
-   "not": "Nemli kâğıt havlulu delikli kutu; hayvan yok, yazı yok."
-  },
-  {
-   "ad": "kis_yilan_gunes",
-   "oran": "16:9",
-   "istem": "A single grass snake with a bright yellow-cream crescent collar on each side of the neck bordered by black crescents at the back of the head, olive-grey body with small dark spots, a small calm eye with a perfectly round black pupil, lying stretched on a flat sun-warmed stone at medium distance in a garden with leftover patches of melting snow, midday winter sun, relaxed coils, a blurred bare hedge behind, centered.",
-   "aday": 3,
-   "not": "Çayır yılanı (Natrix natrix), Shorts S3 ilk kare. Yaka (sarı-krem hilal + siyah) ŞART, göz bebeği YUVARLAK (dikey yarık ise Kontext), sivri baş/ürkütücü poz yok."
-  },
-  {
-   "ad": "kapak_yilan_kis_gunes",
-   "oran": "16:9",
-   "istem": "Full-frame thumbnail composition, no black bars: the whole right 45 percent of the frame is one plain softly blurred pale winter garden background with melting snow, smooth and empty; in the left 55 percent, at medium distance, a single grass snake with a bright yellow-cream crescent collar on each side of the neck bordered by black crescents, olive-grey body with small dark spots, small calm eye with a perfectly round black pupil, lying relaxed on a flat sun-warmed stone, sharp and clearly visible.",
-   "aday": 3,
-   "not": "Kapak C (ILIK GÜN, YILAN ÇIKTI). Konum 'sag': yazı SAĞDA, yılan SOLDA. Yaka şart, yuvarlak göz bebeği."
-  },
-  {
-   "ad": "sagir_yilan_kutuk",
-   "oran": "16:9",
-   "istem": "A completely limbless reptile shaped like a polished snake: a slender smooth glossy bronze-brown body made of tiny even flat scales shining like polished metal, no legs, no feet, no toes anywhere, a small blunt rounded head merging into the body with a small dark round eye, partly curled in the leaf litter under the edge of a mossy rotting log in winter, cold blue soft light, medium distance.",
-   "aday": 2,
-   "not": "Sağır yılan (Anguis, bacaksız kertenkele): parlak bronz, bacak/ayak/parmak YOK, kısa küt baş. 'lizard' kelimesi bilerek kullanılmadı."
-  },
-  {
-   "ad": "geko_kis_duvar",
-   "oran": "16:9",
-   "istem": "A Mediterranean house gecko on a sunlit plaster wall of an old stone house at midday in winter, seen from the side at medium distance: small lizard with four short legs, translucent pale pinkish-grey skin covered in tiny raised bumps, large eyes with vertical slit pupils, wide flattened toe tips with adhesive pads, tail with alternating dark and light bands, centered.",
-   "aday": 2,
-   "not": "Ev kertenkelesi (Hemidactylus turcicus). 4 bacak, saydam pembemsi-gri benekli deri, dikey yarık göz bebeği, bantlı kuyruk. Klip yok (ayak kuralı)."
-  },
-  {
-   "ad": "karinca_kis_kesit",
-   "oran": "16:9",
-   "istem": "Side cutaway view of the soil in winter: a few snowy leaves on the surface, under it dark soil and tree roots, and in a warm underground chamber a small group of dormant black ants resting close together, each ant with exactly three body parts, a thin waist, six legs and elbowed antennae, a handful of pale oval larvae resting beside them, cool blue and earthy brown tones, photographic cross-section.",
-   "aday": 2,
-   "not": "Karınca kış yuvası kesiti: 6 bacak, 3 bölüm, dirsekli anten; larva yumurta/boncuk gibi olmasın. Kesit bozuksa RET; hayvan küçük olduğundan 'durağan görsel'."
-  },
-  {
-   "ad": "karga_tunek",
-   "oran": "16:9",
-   "istem": "Winter dusk on a farm field edge in Anatolia: a large bare tree with dozens of crows perched on its branches, glossy black plumage with ash-grey bellies on some, strong black beaks, one clear branch silhouette against a cold pink-grey sky, a plain empty snowy field below, no people, the crows small and simple against the sky.",
-   "aday": 3,
-   "not": "Çıplak ağaçta karga ortak tüneği (insan yok). Karga boyu ölçek: sade; kuşlar basit, garip uzuv yok."
-  },
-  {
-   "ad": "baykus_alaca_kis",
-   "oran": "16:9",
-   "istem": "A tawny owl perched upright on a thick bare branch of an old oak in a snowy woodland at blue dusk, seen from the front at medium distance: stocky medium-sized owl, a large round head with no ear tufts, a round facial disc with big dark black-brown eyes, mottled reddish-brown plumage with dark streaks, a short hooked beak, a few snowflakes in the air, soft blue light, centered.",
-   "aday": 3,
-   "not": "Alaca baykuş (Strix aluco): kulak PÜSKÜLÜ YOK, gözler KOYU (sarı değil). Tek kuş, kış alacakaranlığı."
-  }
- ]
+  "stil": "Photorealistic cinematic 3D render in the style of a premium nature documentary, natural dramatic cold winter light with a soft warm rim light, macro lens with shallow depth of field, rich realistic materials, scientifically accurate anatomy, realistic proportions with small natural-sized eyes, wide horizontal 16:9 composition with the main subject clearly visible. No text, no letters, no numbers, no watermark, no logo.",
+  "gorseller": [
+    {
+      "ad": "kis_bahce",
+      "oran": "16:9",
+      "istem": "A quiet garden corner in cold winter dusk with a light dusting of snow on a stone pile, a stack of firewood, a stone wall and bare branches, soft blue-grey light, no animals, no people.",
+      "aday": 1,
+      "not": "(Kopya: 13-ciyan'da KABUL almıştı; yeniden üretilmez) Kış bahçesi; hayvan yok."
+    },
+    {
+      "ad": "kis_pencere",
+      "oran": "16:9",
+      "istem": "A cozy warm indoor room seen next to a window, outside a snowy garden under a grey winter sky, a radiator under the window, warm lamp light, nobody in the room.",
+      "aday": 1,
+      "not": "(Kopya: 13-ciyan'da KABUL almıştı; yeniden üretilmez) Kış/ev; hayvan yok. (12-ev-orumcegi'nden kopya, KABUL almıştı; yeniden üretilmez)"
+    },
+    {
+      "ad": "tas_alti_gizem",
+      "oran": "16:9",
+      "istem": "A flat garden stone just lifted and leaning aside, revealing damp dark soil with a few pale roots underneath, soft low evening light, shallow depth of field, completely bare soil with nothing on it.",
+      "aday": 1,
+      "not": "(Kopya: 13-ciyan'da KABUL almıştı; yeniden üretilmez) Çıyan vaadi için gizemli kare; toprağın üstünde hiçbir şey yok. (12-ev-orumcegi'nden kopya, KABUL almıştı; yeniden üretilmez)"
+    },
+    {
+      "ad": "ev_ciyani_duvar",
+      "oran": "16:9",
+      "istem": "three LENGTHWISE dark stripes on the back (not crosswise), each leg at least four times the body length, thin banded legs spread wide, medium-close, animal fills about a quarter of the frame width, exactly ONE centipede. A dim modern hallway with the ceiling light just switched on, warm light on a pale plaster wall; on the wall at medium distance, centered horizontally, a house centipede (Scutigera coleoptrata): a small oval pale yellowish-grey body with three dark stripes along the back, exactly 15 pairs of extremely long thin banded legs, the rear pair the longest and trailing like two thin tails, two very long thin antennae, a tiny body compared to its very long legs, resting still, small in the frame, one centipede only, soft cinematic light.",
+      "aday": 1,
+      "not": "(Kopya: 13-ciyan'da KABUL almıştı; yeniden üretilmez) Ev çıyanı duvarda orta mesafe: küçük oval gövde, sırtta üç koyu şerit, 15 çift ÇOK uzun ince halkalı bacak, uzun anten. Kısa bacaklı/kalın gövdeli ise RET. Ev çıyanı tam sayım zor; bacaklar uzun ve ince olmalı. | 2. tur (28 Kas)"
+    },
+    {
+      "ad": "ev_ciyani_tavan",
+      "oran": "16:9",
+      "istem": "A pale ceiling and wall corner in a quiet room, soft warm light; high on the wall near the corner at medium distance, centered horizontally, a house centipede (Scutigera coleoptrata): a small oval pale yellowish-grey body with three dark stripes along the back, exactly 15 pairs of extremely long thin banded legs, the rear pair the longest and trailing like two thin tails, two very long thin antennae, a tiny body compared to its very long legs, clinging to the wall with its long legs spread sideways, belly pressed flat to the wall, not standing, not hanging.",
+      "aday": 1,
+      "not": "(Kopya: 13-ciyan'da KABUL almıştı; yeniden üretilmez) Ev çıyanı duvar/tavan köşesinde; bacaklar yana açılmış, gövde duvara yapışık (dik duran ya da sarkan çizim RET)."
+    },
+    {
+      "ad": "eldiven_odun",
+      "oran": "16:9",
+      "istem": "Hands in thick brown work gloves, each with five fingers, lifting a flat stone from a stack of stones and firewood in a garden, no face visible, bare earth underneath, warm afternoon light.",
+      "aday": 1,
+      "not": "(Kopya: 13-ciyan'da KABUL almıştı; yeniden üretilmez) Eldivenle taş kaldırma; altında hayvan yok. (12-ev-orumcegi'nden kopya, KABUL almıştı; yeniden üretilmez)"
+    },
+    {
+      "ad": "sabun_su_el",
+      "oran": "16:9",
+      "istem": "A sink with a running tap: two clean hands with five fingers each washing a forearm with white soap foam under the water, then a small ice pack beside the sink, no face visible, bright bathroom light, plain white tiles.",
+      "aday": 1,
+      "not": "(Kopya: 13-ciyan'da KABUL almıştı; yeniden üretilmez) Sabun ve soğuk uygulama; deride yara/kızarıklık yok. (12-ev-orumcegi'nden kopya, KABUL almıştı; yeniden üretilmez)"
+    },
+    {
+      "ad": "saglik_kurulusu",
+      "oran": "16:9",
+      "istem": "A bright calm clinic reception: a wooden reception desk, white walls, a potted plant, a row of plain chairs, soft daylight from a large window, nobody in view, no signs.",
+      "aday": 1,
+      "not": "(Kopya: 13-ciyan'da KABUL almıştı; yeniden üretilmez) Sağlık kuruluşu; tabela/haç/logo yok, insan yok. (12-ev-orumcegi'nden kopya, KABUL almıştı; yeniden üretilmez)"
+    },
+    {
+      "ad": "hekim",
+      "oran": "16:9",
+      "istem": "A calm doctor's consultation room seen from behind both people: a doctor in a white coat sitting at a wooden desk facing a patient who sits opposite, only backs and shoulders visible, no faces, a plain wall, a potted plant, warm soft window light.",
+      "aday": 1,
+      "not": "(Kopya: 13-ciyan'da KABUL almıştı; yeniden üretilmez) Hekim sahnesi; yüz yok, yazı yok, haç/logo yok. (12-ev-orumcegi'nden kopya, KABUL almıştı; yeniden üretilmez)"
+    },
+    {
+      "ad": "derleme_masa",
+      "oran": "16:9",
+      "istem": "A wooden desk by a window with a neat stack of plain white printed papers without visible writing, a pair of reading glasses and a cup of tea, soft daylight, nobody in view, nothing written anywhere.",
+      "aday": 1,
+      "not": "(Kopya: 13-ciyan'da KABUL almıştı; yeniden üretilmez) Derleme/makale; yazı görünmemeli (kağıtlar boş)."
+    },
+    {
+      "ad": "akdeniz_kiyi",
+      "oran": "16:9",
+      "istem": "A sunny Mediterranean coast with a calm turquoise sea, a rocky shore, olive trees and an old whitewashed stone house on a hillside, warm clear light, no people, no text.",
+      "aday": 1,
+      "not": "(Kopya: 13-ciyan'da KABUL almıştı; yeniden üretilmez) Akdeniz çevresi; hayvan ve yazı yok."
+    },
+    {
+      "ad": "tas_odun_dis",
+      "oran": "16:9",
+      "istem": "A garden corner in warm afternoon light with a low pile of flat stones, a stack of cut firewood and a heap of dry leaves beside an old stone wall, bare earth around, calm and quiet, no animals, no people.",
+      "aday": 1,
+      "not": "(Kopya: 13-ciyan'da KABUL almıştı; yeniden üretilmez) Taş, odun ve yaprak yığını; hayvan yok."
+    },
+    {
+      "ad": "odun_yigini_kis",
+      "oran": "16:9",
+      "istem": "Wide view of a large neat stack of split firewood against the stone wall of an old village house in light snow at dusk, a small yard with an axe stuck in a chopping block, warm glowing window, blue evening light.",
+      "aday": 1,
+      "not": "(Kopya: 10-semender'da KABUL almıştı; yeniden üretilmez) "
+    },
+    {
+      "ad": "kutuk_icinde",
+      "oran": "16:9",
+      "istem": "A cold misty winter forest: the end of a decayed mossy log lying on the ground has a natural round hollow opening; inside the opening rests a Near Eastern fire salamander: smooth glossy jet-black skin with large bright yellow blotches, completely smooth wet-looking skin, plump rounded body, exactly two round dark eyes, exactly four short legs, four blunt rounded toes on each front foot and five blunt rounded toes on each hind foot, soft rounded toe tips, a long rounded tail curled up asleep with its head and front legs visible at the entrance, light snow on the bark, dark green moss, soft blue winter light.",
+      "aday": 1,
+      "not": "(Kopya: 10-semender'da KABUL almıştı; yeniden üretilmez) Kış uykusu; kesit değil, doğal oyuk girişi. Klip kis_uykusu. Cümle 58'de yeniden kullanılır."
+    },
+    {
+      "ad": "yagmurda_semender",
+      "oran": "16:9",
+      "istem": "A cool misty forest in heavy rain: a Near Eastern fire salamander: smooth glossy jet-black skin with large bright yellow blotches, completely smooth wet-looking skin, plump rounded body, exactly two round dark eyes, exactly four short legs, four blunt rounded toes on each front foot and five blunt rounded toes on each hind foot, soft rounded toe tips, a long rounded tail walking slowly along a wet mossy log across wet brown leaves, side view, whole body visible, large raindrops splashing, water droplets on its glossy skin, dark green background. Toes very short, blunt and rounded like human fingertips, dark same color as the skin, absolutely no claws, no nails, no hooks, no pale or amber tips; skin perfectly smooth and glossy without any granular texture or scales; two dark round eyes with no yellow ring.",
+      "aday": 1,
+      "not": "(Kopya: 10-semender'da KABUL almıştı; yeniden üretilmez) Kilit klip: yağmurda yürüyen semender."
+    },
+    {
+      "ad": "kayalik_orman",
+      "oran": "16:9",
+      "istem": "A snow-dusted rocky mountain forest in Anatolia at early winter: gray limestone boulders with dark crevices and cracks, fallen leaves and moss, bare oak trees, a small spring trickling between rocks, soft misty morning light.",
+      "aday": 1,
+      "not": "(Kopya: 10-semender'da KABUL almıştı; yeniden üretilmez) "
+    },
+    {
+      "ad": "deri_parlak_yakin",
+      "oran": "16:9",
+      "istem": "Extreme macro close-up of the glossy smooth wet black skin of a Near Eastern fire salamander with a large bright yellow blotch, tiny clear water droplets resting on the perfectly smooth skin, one dark round eye visible at the top of the frame, lying on bright green moss, no scales anywhere.",
+      "aday": 1,
+      "not": "(Kopya: 10-semender'da KABUL almıştı; yeniden üretilmez) Pul yok, pürüzsüz; sahne 2 (cümle 10) ve sahne 6 (cümle 39-40)."
+    },
+    {
+      "ad": "kuruyan_dere",
+      "oran": "16:9",
+      "istem": "A once-flowing forest stream now drying: cracked mud in the stream bed with a thin trickle and stones, a concrete dam wall and a small asphalt road with a bridge crossing in the background, a truck far away on the road, warm hazy light.",
+      "aday": 1,
+      "not": "(Kopya: 10-semender'da KABUL almıştı; yeniden üretilmez) "
+    },
+    {
+      "ad": "agac_kuyu",
+      "oran": "16:9",
+      "istem": "An old apple tree heavy with red fruit beside a round stone village well at dusk, eerie low mist, a wooden bucket on the well rim, quiet medieval countryside atmosphere. No animals, no people.",
+      "aday": 1,
+      "not": "(Kopya: 10-semender'da KABUL almıştı; yeniden üretilmez) "
+    },
+    {
+      "ad": "bahce_uzaklas",
+      "oran": "16:9",
+      "istem": "A person seen from behind walking calmly away along a garden path on the grass away from a small patch of tall grass, relaxed steady walk, exactly two legs, sunny backyard, warm light, nothing else in the frame.",
+      "aday": 1,
+      "not": "(Kopya: 11-bahce-yilani'da KABUL almıştı; yeniden üretilmez) s52-53: ısırılınca sakin uzaklaş; yılan göstermeye gerek yok."
+    },
+    {
+      "ad": "koca_engerek_tarla",
+      "oran": "16:9",
+      "istem": "A wide view of a country garden and wheat field edge on a plain: a blunt-nosed viper (Macrovipera lebetina): very thick heavy grey-brown body with rows of large dark-edged blotches, broad triangular head, vertical slit pupils, mouth closed with no fangs showing, resting at the foot of a stone wall beside vegetable rows, whole body visible and smaller in frame, exactly one head, one continuous body, one tail, a limbless body, pattern and scales identical along the whole length, natural forked tongue, warm light.",
+      "aday": 1,
+      "not": "(Kopya: 11-bahce-yilani'da KABUL almıştı; yeniden üretilmez) s31: ovalarda, bahçelerde ve tarlalarda."
+    },
+    {
+      "ad": "seritli_engerek_tam",
+      "oran": "16:9",
+      "istem": "A whole Ottoman viper (Montivipera xanthina): thick light grey body with a zigzag chain of large dark brown-black blotches along the back, two large dark spots on the back of the triangular head, vertical slit pupils, mouth closed with no fangs showing, lying loosely coiled on a sunny stony hillside with dry grass, head resting on the coils, exactly one head, one continuous body, one tail, a limbless body, pattern and scales identical along the whole length, natural forked tongue, warm light.",
+      "aday": 1,
+      "not": "(Kopya: 11-bahce-yilani'da KABUL almıştı; yeniden üretilmez) s29: zikzaklı benek şeridi, ense lekeleri, dikey göz bebeği."
+    },
+    {
+      "ad": "anadolu_manzara",
+      "oran": "16:9",
+      "istem": "A sweeping panoramic landscape of Anatolia: green coastal hills with olive trees on the left, golden central plains with wheat in the middle, snowy mountains on the right, soft clouds, golden light, no buildings text or markers.",
+      "aday": 1,
+      "not": "(Kopya: 11-bahce-yilani'da KABUL almıştı; yeniden üretilmez) s26/45: bölge geçişi. Harita yerine manzara."
+    },
+    {
+      "ad": "bahce_genel",
+      "oran": "16:9",
+      "istem": "A beautiful backyard garden at golden hour with a green lawn, vegetable beds, a stone border, flowering bushes and a wooden bench, a calm warm evening light and a house window glowing in the background, nothing living in the frame.",
+      "aday": 1,
+      "not": "(Kopya: 11-bahce-yilani'da KABUL almıştı; yeniden üretilmez) Kapanış/abone; hayvan yok. Shorts ilk-son karesi."
+    },
+    {
+      "ad": "huni_ag",
+      "oran": "16:9",
+      "istem": "A low corner of a kitchen floor where the counter meets the wall, a funnel-shaped sheet web spread flat with a deep funnel tube at its back; at the mouth of the funnel waits a brown hairy house spider (genus Tegenaria): elongated hairy brown body with a flattened head-chest and a smooth pale-brown abdomen with faint darker chevrons, long hairy brown legs, exactly 8 legs, 4 on each side, centered horizontally, medium distance, soft morning light.",
+      "aday": 1,
+      "not": "(Kopya: 12-ev-orumcegi'da KABUL almıştı; yeniden üretilmez) Tegenaria: huni uçlu yaprak ağ; uzun gövde, yassı baş-göğüs, düz karın; sekiz tüylü bacak."
+    },
+    {
+      "ad": "duvar_gece",
+      "oran": "16:9",
+      "istem": "A dim modern kitchen at night with the ceiling light just switched on, warm light on a pale plaster wall above the counter; on the wall, at medium distance, a brown hairy house spider (genus Tegenaria): elongated hairy brown body with a flattened head-chest and a smooth pale-brown abdomen with faint darker chevrons, long hairy brown legs, exactly 8 legs, 4 on each side, resting still on the wall, small in the frame, one spider only, soft cinematic light.",
+      "aday": 1,
+      "not": "(Kopya: 12-ev-orumcegi'da KABUL almıştı; yeniden üretilmez) Açılış. Ev örümceği (Tegenaria) orta mesafede duvarda; sekiz bacak, dört sağda dört solda, yassı baş-göğüs, tüylü kahverengi. Bacak sayısı şüpheliyse kullanma."
+    },
+    {
+      "ad": "avlu_genel",
+      "oran": "16:9",
+      "istem": "A cozy backyard courtyard in warm evening light: old stone wall, a wooden gate, pots of green plants, a small garden path, quiet and peaceful, no animals and no people.",
+      "aday": 1,
+      "not": "(Kopya: 14-karinca'da KABUL almıştı; yeniden üretilmez) Seri/abone sahnesi; hayvan yok. (13-ciyan'dan kopya, KABUL almıştı; yeniden üretilmez)"
+    },
+    {
+      "ad": "isitmali_bina_kis",
+      "oran": "16:9",
+      "istem": "A multi-story apartment building on a snowy winter dusk with many warm lit windows glowing, a radiator visible behind one window, snow on the street and rooftops, blue twilight sky, cozy contrast of cold outside and warm inside, no text, no signs, no people, no animals.",
+      "aday": 1,
+      "not": "(Kopya: 14-karinca'da KABUL almıştı; yeniden üretilmez) Isıtmalı bina; kış akşamı. Hayvan yok; yazı yok."
+    },
+    {
+      "ad": "kirmizi_karincalar_yaprak",
+      "oran": "16:9",
+      "istem": "On a single large green leaf in soft daylight, seen from slightly above, two different reddish ants standing on the leaf: one slightly larger reddish-brown ant with a rounded body and long legs, and one smaller reddish-amber ant with a darker abdomen; each has exactly three body parts, exactly six legs, three on each side, and elbowed antennae; both fully inside the frame and centered, softly blurred background.",
+      "aday": 1,
+      "not": "(Kopya: 14-karinca'da KABUL almıştı; yeniden üretilmez) İki farklı kırmızımsı karınca yaprakta (her kırmızı karınca ateş karıncası değil). Her biri 6 bacak. RİSKLİ (12 bacak)."
+    },
+    {
+      "ad": "karinca_ahsap_toz",
+      "oran": "16:9",
+      "istem": "Close side view of a large worker black ant (Lasius niger): glossy dark black-brown body, exactly three body parts (head, thorax, abdomen) joined by a narrow waist, exactly six legs attached to the thorax, three on each side, a pair of elbowed antennae, small dark eyes, no wings, standing on a wooden window frame, beside it a small neat pile of fine pale sawdust, soft daylight, centered horizontally and fully inside the frame, softly blurred room behind.",
+      "aday": 1,
+      "not": "(Kopya: 14-karinca'da KABUL almıştı; yeniden üretilmez) Ahşap kasada iri siyah karınca ve talaş yığını (yapıya zarar simgesi). 6 bacak. Kemirme/delik abartısı yok."
+    },
+    {
+      "ad": "kapak_kirpi_yaprak",
+      "oran": "16:9",
+      "istem": "Full-frame thumbnail composition, no black bars: the whole left 45 percent of the frame is one plain softly blurred dark blue-brown leaf-litter background, smooth and empty; in the right 55 percent, at medium-close distance seen from the side, one single hedgehog sleeping curled in a nest of dry brown oak leaves with a light dusting of frost: dense sharp spines in brown and cream bands, the pale pointed snout with its small dark wet nose and one closed eye and a small rounded ear clearly visible and sharp, legs tucked away under the body, cold soft light with a warm rim light, calm.",
+      "aday": 3,
+      "not": "Kapak A (UYANDIRMA). Konum 'sol': yazı SOLDA, kirpi SAĞDA. Tek kirpi, kıvrılmış, yaprak yatakta; burun, bir kapalı göz, kulak, dikenler (kahverengi-krem bantlı) doğru. Ayak görünmez. Yüz yazı alanına taşmasın; büyük göz/karikatür ise RET."
+    },
+    {
+      "ad": "kirpi_kis_uykusu",
+      "oran": "16:9",
+      "istem": "Macro close-up of a hibernating hedgehog curled in a tight ball in a nest of dry brown leaves and straw under a hedge, a light frost and a few snowflakes on the leaves, European hedgehog: dense sharp spines in brown and cream bands, pale pointed snout with a small dark wet nose, small dark eye, small rounded ear, eyes closed, no feet visible, tucked in, soft cold blue light with a warm rim light, centered in the frame. The hedgehog is curled into a tight ball, eyes fully closed like thin lines, face tucked into its belly; only banded spines and the tip of the pointed snout are visible.",
+      "aday": 2,
+      "not": "Kış uykusundaki kirpi (Shorts S1 ilk kare, kapanış). Tek kirpi, gözler kapalı, kıvrılmış; dikenler bantlı, burun koyu ve ıslak, kulak küçük yuvarlak. Ayak, fazla göz, karikatür büyük göz varsa RET."
+    },
+    {
+      "ad": "kirpi_yaprak_kesit",
+      "oran": "16:9",
+      "istem": "Side cutaway view of a leaf pile in a winter garden: a heap of dry leaves and twigs with a light frost on top, and inside it a cozy round hollow chamber lined with dry grass, where one single hedgehog lies curled into a tight ball sleeping, brown and cream banded spines, the small snout and a closed eye just visible, no feet visible, dark soil beneath, soft dramatic cold light from above, photographic cross-section, centered. A single hedgehog, curled into a tight ball with its back to the viewer, eyes closed; only banded spines visible; the hollow is lined with dry grass.",
+      "aday": 2,
+      "not": "Yaprak yığını kesiti, içinde TEK kıvrılmış kirpi (Shorts S1 2. kare). Yalnız kuru yaprak, dal, ot; pembe et/yumurta/boncuk yok. Kirpi tek, ayak görünmez. Kesit bozuksa RET."
+    },
+    {
+      "ad": "kirpi_kar_gunduz",
+      "oran": "16:9",
+      "istem": "One single hedgehog walking slowly across a thin layer of snow on a garden lawn at midday under an overcast sky, seen from the side at medium distance, the whole animal visible and centered, European hedgehog: dense sharp spines in brown and cream bands, pale pointed snout with a small dark wet nose, small dark eye, small rounded ear, four short legs with small clawed feet, a bare winter hedge softly blurred behind, soft cold light.",
+      "aday": 2,
+      "not": "Gündüz kar üstünde yürüyen kirpi (hasta/yaralı kirpi bölümü, klip kaynağı). Dört kısa bacak, bantlı dikenler, sivri açık renkli burun. Fazla bacak, ikinci kirpi, karikatür görünüm RET."
+    },
+    {
+      "ad": "kirpi_kutu",
+      "oran": "16:9",
+      "istem": "Top-down view into a cardboard box with small round air holes punched in its side, lined with a folded soft towel, standing on a tiled kitchen floor in warm lamp light; in the box one single small hedgehog lies calmly on the towel, brown and cream banded spines, a small pale snout and a small dark eye visible, a hot-water bottle wrapped in a towel beside it, no hands.",
+      "aday": 2,
+      "not": "Kutudaki TEK kirpi, havlu üstünde. Eller yok. Kirpi küçük ve doğal, bantlı dikenler. Delikli kutu doğru mu bak; yazı yok."
+    },
+    {
+      "ad": "hazirlik_masa",
+      "oran": "16:9",
+      "istem": "A wooden table in a warm Anatolian farmhouse kitchen with a pair of thick brown leather work gloves, a folded thick towel, a cardboard box with small round holes punched in its sides and a hot-water bottle wrapped in a towel, laid out neatly side by side, warm window light, tidy and quiet. The box faces the camera side-on, with five or six clear round holes about two centimetres wide in its side wall.",
+      "aday": 2,
+      "not": "Kirpi bakım malzemeleri: eldiven, havlu, delikli kutu, sıcak su şişesi. Hayvan yok. Kutuda delikler görünsün; yazı/etiket yok."
+    },
+    {
+      "ad": "yaprak_yigini",
+      "oran": "16:9",
+      "istem": "A large heap of dry leaves, branches and garden cuttings piled in a corner of a stone-walled Anatolian garden at winter dusk, a light frost on top, a wooden rake leaning on the wall, soft golden low sun, quiet, only plants and stone.",
+      "aday": 1,
+      "not": "Bahçede yaprak/dal yığını (Shorts S1 3. kare); hayvan yok, yazı yok."
+    },
+    {
+      "ad": "yarasa_uyuyan_tavan",
+      "oran": "16:9",
+      "istem": "Side-below view of one single small brown bat hanging upside down from the rough ceiling of a limestone cave, its wings folded and wrapped snugly around its plump round body like a cloak, thick soft fur, eyes closed, the face turned away and half hidden in the folds, tiny feet gripping the rock, cold blue ambient light with a soft rim light, tiny frost droplets on the fur, realistic small size and proportions, centered.",
+      "aday": 3,
+      "not": "Kış uykusundaki tek yarasa (Shorts S2 ilk kare). Kanatlar vücuda sarılı, gözler kapalı, yüz yakın plan değil. Sevimli/karikatür yüz, açık kanat, iki yarasa varsa RET."
+    },
+    {
+      "ad": "yarasa_ucus_kis",
+      "oran": "16:9",
+      "istem": "A single small bat in flight seen from below and the side at medium distance over a garden at mild winter dusk, wings fully spread showing the thin membrane stretched between the long finger bones and the body, one clear outline, a pale orange-pink twilight sky, bare tree branches below, softly lit from behind.",
+      "aday": 2,
+      "not": "Uçan tek yarasa, orta mesafe (yüz yakın planı yok). Kanat zarı parmak kemikleri arasında; kanatta fazla uzuv yok. Kuşa benzeyen kanat/tüy ise RET."
+    },
+    {
+      "ad": "magara_ic",
+      "oran": "16:9",
+      "istem": "The inside of a natural limestone cave at dusk with a wide opening letting in a band of cold blue-orange light across the rocky floor, rough stone ceiling and walls, damp rock texture, quiet and still.",
+      "aday": 1,
+      "not": "Mağara içi, hayvan yok; yazı yok."
+    },
+    {
+      "ad": "yarasa_el_dur",
+      "oran": "16:9",
+      "istem": "A close view of a hand wearing a thick brown leather work glove held up with the palm facing forward and the fingers together in a calm stop gesture, in front of a softly blurred dark cave ceiling, cold blue light with a warm rim light, the glove's five fingers clearly shaped.",
+      "aday": 2,
+      "not": "'Dokunma' el hareketi (yarasa yok; Shorts S2 2. kare). Eldivenli tek el, 5 parmak. Fazla parmak/çıplak el/yarasa varsa RET."
+    },
+    {
+      "ad": "yarasa_yerde",
+      "oran": "16:9",
+      "istem": "A small brown bat resting on a flat stone slab in a garden at dusk seen from behind and the side, its wings folded against its body, the head turned away, thick fur, tiny clawed thumbs at the wing folds, cold soft light, realistic small size.",
+      "aday": 2,
+      "not": "Yerde duran yarasa, arkadan yan görünüş (yüz yok). Kanat kıvrık. Sevimli yüz, fazla uzuv RET; kullanılamazsa 73-74'e yarasa_el_dur."
+    },
+    {
+      "ad": "kapak_kirlangic_yol",
+      "oran": "16:9",
+      "istem": "Full-frame thumbnail composition, no black bars: the whole left 45 percent of the frame is one plain softly blurred pale blue sky gradient, smooth and empty; in the right 55 percent, at medium-close distance seen from the side, one single barn swallow in flight, wings spread: glossy dark steel-blue back, rust-red forehead and throat, pale cream underparts, long deeply forked tail with long outer streamers, small dark eye, tiny short beak, sharp and clearly visible, a very distant hazy coastline far below.",
+      "aday": 3,
+      "not": "Kapak B (ON BİR BİN KİLOMETRE). Konum 'sol'. Tek kır kırlangıcı: mavi sırt, kızıl alın ve boğaz, krem karın, uzun çatallı kuyruk. Kaya kırlangıcı değil. Yazı alanına taşma yok."
+    },
+    {
+      "ad": "kirlangic_kiyi",
+      "oran": "16:9",
+      "istem": "One single barn swallow in flight seen from the side at medium distance over a rocky Mediterranean coast with a turquoise sea in bright clear winter sun, wings spread, glossy dark steel-blue back, rust-red forehead and throat, pale cream underparts, long deeply forked tail with long streamers, small dark eye, centered and sharp.",
+      "aday": 2,
+      "not": "Genel kırlangıç (kaya kırlangıcı için de 'genel kırlangıç' olarak kullanılır; etiket konmaz). Tek kuş, çatallı kuyruk, kızıl boğaz."
+    },
+    {
+      "ad": "kamislik_gece",
+      "oran": "16:9",
+      "istem": "Dusk over a vast reed bed beside a lake in southern Africa: thousands of tiny swallow silhouettes swirling in a great spiral cloud above golden-green reeds, a few already settling onto the reed stems, an orange sunset sky, the silhouettes small and simple, wide landscape.",
+      "aday": 3,
+      "not": "Kamışlıkta kırlangıç sürüsü silueti (üç milyon). Siluet; tek tek anatomi ikincil. Yazı/harita yok."
+    },
+    {
+      "ad": "kis_bos_bahce",
+      "oran": "16:9",
+      "istem": "A quiet Anatolian village courtyard garden at dawn after the first frost: frost-covered grass, bare fruit-tree branches, an old stone wall, and under the eaves of a stone house a small empty round mud nest cup stuck to the wooden beam, cold blue soft light, thin mist, a deserted peaceful scene of plants, stone and clay. Under the eaves, stuck to a wooden roof beam, an open half-cup swallow nest built from little mud pellets with straw texture, empty inside, attached to the beam, not to the wall; soft daylight.",
+      "aday": 2,
+      "not": "Boş kış bahçesi (ilk 3 sn) ve saçak altında BOŞ çamur yuva. Hayvan yok, yazı yok. Yuva görünmezse yine kabul (bahçe), ama 25. cümle için yuva şart."
+    },
+    {
+      "ad": "kurbaga_toprak",
+      "oran": "16:9",
+      "istem": "Medium-close view of one single common toad sitting half buried in damp dark soil in a hollow under a flat stone: stout body with dry warty brown-olive skin, copper-gold iris with a horizontal oval pupil, a long raised swollen ridge of the same warty skin behind each eye, wide toothless mouth, legs hidden in the soil, tiny frost crystals on the soil, cold soft light, centered, palm-sized. A common toad with dry warty brown-olive skin, a long swollen parotoid gland behind each eye, copper iris and horizontal oval pupil, broad flat body, front feet buried in the soil.",
+      "aday": 2,
+      "not": "Kara kurbağası (Bufo bufo). Bakır-altın iris, YATAY göz bebeği, gözün arkasında parotoid kabartı, siğilli kuru deri; pürüzsüz/yeşil/parlak ise RET. Ayaklar toprakta."
+    },
+    {
+      "ad": "kutu_nemli_havlu",
+      "oran": "16:9",
+      "istem": "A cardboard box with small round air holes punched in its side, its lid open, lined with sheets of damp white paper towel, standing on a garden table next to a flat piece of plain cardboard, soft overcast daylight, tidy and quiet.",
+      "aday": 1,
+      "not": "Nemli kâğıt havlulu delikli kutu; hayvan yok, yazı yok."
+    },
+    {
+      "ad": "kis_yilan_gunes",
+      "oran": "16:9",
+      "istem": "A single grass snake with a bright yellow-cream crescent collar on each side of the neck bordered by black crescents at the back of the head, olive-grey body with small dark spots, a small calm eye with a perfectly round black pupil, lying stretched on a flat sun-warmed stone at medium distance in a garden with leftover patches of melting snow, midday winter sun, relaxed coils, a blurred bare hedge behind, centered.",
+      "aday": 3,
+      "not": "Çayır yılanı (Natrix natrix), Shorts S3 ilk kare. Yaka (sarı-krem hilal + siyah) ŞART, göz bebeği YUVARLAK (dikey yarık ise Kontext), sivri baş/ürkütücü poz yok."
+    },
+    {
+      "ad": "kapak_yilan_kis_gunes",
+      "oran": "16:9",
+      "istem": "Full-frame thumbnail composition, no black bars: the whole right 45 percent of the frame is one plain softly blurred pale winter garden background with melting snow, smooth and empty; in the left 55 percent, at medium distance, a single grass snake with a bright yellow-cream crescent collar on each side of the neck bordered by black crescents, olive-grey body with small dark spots, small calm eye with a perfectly round black pupil, lying relaxed on a flat sun-warmed stone, sharp and clearly visible. The whole snake including the head is in the left forty percent of the frame; clear yellow-cream crescent collar with a black crescent behind it on the sides of the neck; the right side is plain softly blurred snowy ground.",
+      "aday": 2,
+      "not": "Kapak C (ILIK GÜN, YILAN ÇIKTI). Konum 'sag': yazı SAĞDA, yılan SOLDA. Yaka şart, yuvarlak göz bebeği."
+    },
+    {
+      "ad": "sagir_yilan_kutuk",
+      "oran": "16:9",
+      "istem": "A completely limbless reptile shaped like a polished snake: a slender smooth glossy bronze-brown body made of tiny even flat scales shining like polished metal, no legs, no feet, no toes anywhere, a small blunt rounded head merging into the body with a small dark round eye, partly curled in the leaf litter under the edge of a mossy rotting log in winter, cold blue soft light, medium distance. Slow worm (legless lizard) appearance: blunt rounded head, very small eye with a visible eyelid, smooth glossy bronze-brown body with tiny invisible scales.",
+      "aday": 2,
+      "not": "Sağır yılan (Anguis, bacaksız kertenkele): parlak bronz, bacak/ayak/parmak YOK, kısa küt baş. 'lizard' kelimesi bilerek kullanılmadı."
+    },
+    {
+      "ad": "geko_kis_duvar",
+      "oran": "16:9",
+      "istem": "A Mediterranean house gecko on a sunlit plaster wall of an old stone house at midday in winter, seen from the side at medium distance: small lizard with four short legs, translucent pale pinkish-grey skin covered in tiny raised bumps, large eyes with vertical slit pupils, wide flattened toe tips with adhesive pads, tail with alternating dark and light bands, centered. Mediterranean house gecko on a plaster wall: translucent pale pinkish-grey spotted skin, broad flat adhesive pads clearly visible on every toe tip, dark and light banded tail.",
+      "aday": 2,
+      "not": "Ev kertenkelesi (Hemidactylus turcicus). 4 bacak, saydam pembemsi-gri benekli deri, dikey yarık göz bebeği, bantlı kuyruk. Klip yok (ayak kuralı)."
+    },
+    {
+      "ad": "karinca_kis_kesit",
+      "oran": "16:9",
+      "istem": "Side cutaway view of the soil in winter: a few snowy leaves on the surface, under it dark soil and tree roots, and in a warm underground chamber a small group of dormant black ants resting close together, each ant with exactly three body parts, a thin waist, six legs and elbowed antennae, a handful of pale oval larvae resting beside them, cool blue and earthy brown tones, photographic cross-section. Only three or four larvae, smaller than an ant's head, slightly curved cream grub shapes; the ants are small and true to size in the chamber, six thin legs each.",
+      "aday": 2,
+      "not": "Karınca kış yuvası kesiti: 6 bacak, 3 bölüm, dirsekli anten; larva yumurta/boncuk gibi olmasın. Kesit bozuksa RET; hayvan küçük olduğundan 'durağan görsel'."
+    },
+    {
+      "ad": "karga_tunek",
+      "oran": "16:9",
+      "istem": "Winter dusk on a farm field edge in Anatolia: a large bare tree with dozens of crows perched on its branches, glossy black plumage with ash-grey bellies on some, strong black beaks, one clear branch silhouette against a cold pink-grey sky, a plain empty snowy field below, no people, the crows small and simple against the sky.",
+      "aday": 3,
+      "not": "Çıplak ağaçta karga ortak tüneği (insan yok). Karga boyu ölçek: sade; kuşlar basit, garip uzuv yok."
+    },
+    {
+      "ad": "baykus_alaca_kis",
+      "oran": "16:9",
+      "istem": "A tawny owl perched upright on a thick bare branch of an old oak in a snowy woodland at blue dusk, seen from the front at medium distance: stocky medium-sized owl, a large round head with no ear tufts, a round facial disc with big dark black-brown eyes, mottled reddish-brown plumage with dark streaks, a short hooked beak, a few snowflakes in the air, soft blue light, centered. The eyes are completely dark blackish-brown.",
+      "aday": 2,
+      "not": "Alaca baykuş (Strix aluco): kulak PÜSKÜLÜ YOK, gözler KOYU (sarı değil). Tek kuş, kış alacakaranlığı."
+    }
+  ]
 }
