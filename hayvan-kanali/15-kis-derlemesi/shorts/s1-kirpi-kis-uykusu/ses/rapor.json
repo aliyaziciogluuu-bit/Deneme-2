@@ -1,0 +1,37 @@
+{
+ "000": {
+  "yazi": "Kış uykusuna yatan kirpinin vücut ısısı, otuz küsur dereceden iki ile beş dereceye iniyor.",
+  "duyulan": "Kış uykusuna yatan kirpinin vücut ısısı 30 küsür dereceden 2 ile 5 dereceye iniyor.",
+  "hata": 1,
+  "sure": 5.24,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Britanya'daki bir hayvan koruma derneğine göre yaprak, kütük ve kompost yığınlarında kirpi yatıyor olabilir.",
+  "duyulan": "Britanya'daki bir hayvan koruma derneğine göre yaprak, kütük ve kompost yanlarında kirpi yatıyor olabilir.",
+  "hata": 1,
+  "sure": 6.32,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Aynı dernek, yakmadan önce yığını elle yeniden yığmayı en güvenli yol olarak öneriyor.",
+  "duyulan": "Aynı dernek, yakmadan önce yığını elle yeniden yığmayı en güvenli yol olarak öneriyor.",
+  "hata": 0,
+  "sure": 5.3,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Kararsız kalırsan bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış.",
+  "duyulan": "Kararsız kalırsan Bölgendeki Doğa Koruma ve Milli Parklar Şube Müdürlüğüne danış.",
+  "hata": 0,
+  "sure": 4.26,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Tam videosu kanalımızda.",
+  "duyulan": "Tam videosu kanalımızda.",
+  "hata": 0,
+  "sure": 1.38,
+  "uygun": true
+ }
+}

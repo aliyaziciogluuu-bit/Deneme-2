@@ -643,5 +643,89 @@
   "hata": 0,
   "sure": 6.98,
   "uygun": true
+ },
+ "092": {
+  "yazi": "Mart gelince bahçende ilk kim uyanıyor?",
+  "duyulan": "Mart gelince bahçende ilk kim uyanıyor?",
+  "hata": 0,
+  "sure": 2.22,
+  "uygun": true
+ },
+ "093": {
+  "yazi": "Çayır yılanında önce erkekler çıkıyor ve günün çoğunu güneşlenerek geçiriyor.",
+  "duyulan": "Çayır yılanında önce erkekler çıkıyor ve günün çoğunu güneşlenerek geçiriyor.",
+  "hata": 0,
+  "sure": 3.84,
+  "uygun": true
+ },
+ "094": {
+  "yazi": "Kara kurbağasında da üreme göletine önce erkekler varıyor ve haftalarca bekliyor.",
+  "duyulan": "Kara kurbağasında da üreme göletine önce erkekler varıyor ve haftalarca bekliyor.",
+  "hata": 0,
+  "sure": 4.1,
+  "uygun": true
+ },
+ "095": {
+  "yazi": "Yazar George Orwell, kara kurbağasının kış uykusundan çıkışını baharın en dokunaklı işaretlerinden biri saymış.",
+  "duyulan": "Yazar George Orwell, kara kurbağasının kış uykusundan çıkışını baharın en dokunaklı işaretlerinden biri saymış.",
+  "hata": 0,
+  "sure": 6.2,
+  "uygun": true
+ },
+ "096": {
+  "yazi": "Türkiye'deki bir çalışma gösteriyor: kıyı, kır ve ev kırlangıcı baharda önce Akdeniz ve Ege kıyılarına dönüyor.",
+  "duyulan": "Türkiye'deki bir çalışma gösteriyor, kıyı, kır ve ev kırlangıcı baharda önce Akdeniz ve Ege kıyılarına dönüyor.",
+  "hata": 0,
+  "sure": 6.08,
+  "uygun": true
+ },
+ "097": {
+  "yazi": "Mart sonuna dek orada görülüyorlar, sonra yurdun içlerine yayılıyorlar.",
+  "duyulan": "Mart sonuna dek orada görülüyorlar. Sonra yurdun içlerine yayılıyorlar.",
+  "hata": 0,
+  "sure": 3.38,
+  "uygun": true
+ },
+ "098": {
+  "yazi": "Kirpi, havaya göre mart ortasından nisana kadar yatağından çıkıyor.",
+  "duyulan": "Kirpi havaya göre Mart ortasından Nisan'a kadar yatağından çıkıyor.",
+  "hata": 0,
+  "sure": 3.58,
+  "uygun": true
+ },
+ "099": {
+  "yazi": "Özetle kirpi ve yarasa yağ depolarıyla uyuyor, kimi kırlangıçlar Afrika'ya gidiyor, alaca baykuş yerinde kalıyor.",
+  "duyulan": "Özetle kirpi ve yarasa yağ depolarıyla uyuyor. Kimikırlangıçlar Afrika'ya gidiyor. Alaca baykuş yerinde kalıyor.",
+  "hata": 0,
+  "sure": 6.2,
+  "uygun": true
+ },
+ "100": {
+  "yazi": "Sen kışın bahçende hangi komşuyu gördün, yörende ona ne derler? Yorumlara yaz.",
+  "duyulan": "Sen kışın bahçende hangi komşuyu gördün? Görende ona ne derler? Yorumlara yaz.",
+  "hata": 1,
+  "sure": 4.58,
+  "uygun": true
+ },
+ "101": {
+  "yazi": "Avludaki Komşular'da, evinin çevresindeki yanlış tanınan komşuları anlatmaya devam edeceğiz.",
+  "duyulan": "Avludaki komşularda evinin çevresindeki yanlış tanınan komşuları anlatmaya devam edeceğiz.",
+  "hata": 0,
+  "sure": 4.76,
+  "uygun": true
+ },
+ "102": {
+  "yazi": "Sıradaki komşu: karınca; ölen arkadaşına ne yaptığını göreceksin.",
+  "duyulan": "Sıradaki komşu karınca. Ölen arkadaşına ne yaptığını göreceksin.",
+  "hata": 0,
+  "sure": 3.5,
+  "uygun": true
+ },
+ "103": {
+  "yazi": "Komşunu tanı.",
+  "duyulan": "Komşunu tanı.",
+  "hata": 0,
+  "sure": 0.8,
+  "uygun": true
  }
 }

@@ -1,0 +1,44 @@
+{
+ "000": {
+  "yazi": "Britanya'daki yarasa koruma derneğine göre uyandırılan yarasa çok enerji harcıyor, yağ kaybı açlığa yol açabiliyor.",
+  "duyulan": "Britanya'daki yarasa koruma derneğine göre uyandırılan yarasa çok enerji harcıyor. Yağ kaybı, açlığa yol açabiliyor.",
+  "hata": 0,
+  "sure": 6.78,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Bize göre yarasaya çıplak elle dokunma; çocukları ve evcil hayvanları da uzak tut.",
+  "duyulan": "Bize göre yarasaya çıpla kelle dokunma. Çocukları ve evcil hayvanları da uzak tut.",
+  "hata": 0,
+  "sure": 5.02,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Dünya Sağlık Örgütü'ne göre şüpheli bir hayvan ısırır ya da tırmalarsa, yarayı sabunlu suyla yıka.",
+  "duyulan": "Dünya sağlık örgütüne göre şüpheli bir hayvan ısırır ya da tırmalarsa yarayı sabunlu suyla yıka.",
+  "hata": 0,
+  "sure": 5.82,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "En az on beş dakika yıka ve ardından bir sağlık kuruluşuna başvur.",
+  "duyulan": "En az 15 dakika yıka ve ardından bir sağlık kuruluşuna başvur.",
+  "hata": 0,
+  "sure": 3.66,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Kararsız kalırsan bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış.",
+  "duyulan": "Kararsız kalırsan, Bölgendeki Doğa Koruma ve Milli Parklar Şube Müdürlüğüne danış.",
+  "hata": 0,
+  "sure": 4.9,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Tam videosu kanalımızda.",
+  "duyulan": "Tam videosu kanalımızda.",
+  "hata": 0,
+  "sure": 1.44,
+  "uygun": true
+ }
+}
