@@ -23,24 +23,10 @@
       "aday": 1
     },
     {
-      "ad": "g_top_ton",
-      "oran": "9:16",
-      "istem": "The same composition as a dog would see it: a single rubber ball resting on a lawn, the ball in a dull brownish-yellow and the grass in muted olive yellow-gray, whole scene limited to soft yellow, blue and gray tones only, no red and no green, same shallow depth of field. Only a ball on a lawn, empty garden.",
-      "not": "Hayvansız; sarı-mavi-gri ton (köpek görüşü). top_normal ile ardışık kullanılır.",
-      "aday": 1
-    },
-    {
       "ad": "g_bahce_normal",
       "oran": "9:16",
       "istem": "Anatolian garden in sunlight: a stone wall, flowering shrubs in pink and red, green lawn, blue sky, natural full colour, calm wide shot. Only a sunny garden, empty lawn.",
       "not": "Hayvansız; normal renk.",
-      "aday": 1
-    },
-    {
-      "ad": "g_bahce_ton",
-      "oran": "9:16",
-      "istem": "The same garden as a dog would see it: stone wall, shrubs, lawn and sky limited to soft yellow, blue and gray tones only, pink and red flowers dull gray-yellow, grass olive yellow-gray, no red and no green, calm wide shot. Only a garden in muted tones, empty lawn.",
-      "not": "Hayvansız; sarı-mavi-gri ton.",
       "aday": 1
     },
     {
@@ -50,5 +36,6 @@
       "not": "Köpek genel melez, kısa kahverengi tüy, beyaz göğüs, koyu kahve göz, siyah burun, 4 bacak. 4 bacak sayılmalı.",
       "aday": 2
     }
-  ]
+  ],
+  "not": "28 Kas: g_top_ton ve g_bahce_ton üretilmez; seçilen normal görselden renk filtresiyle (kırmızı-yeşil eksenini daraltan dikromat benzetimi) yerelde türetilir."
 }
