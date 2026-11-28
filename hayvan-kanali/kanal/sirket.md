@@ -160,7 +160,7 @@ Kanal sahibinin isteği: "Fabrika gibi işlesin, işinde profesyonel çalışanl
 ## Karar (26 Kasım, kanal sahibi: "ekle") – küçük kanal analizinden Aralık planı
 Kaynak: kanal/kucuk_kanallar_2026-11-26.md (vidIQ).
 1. **Shorts önce:** "… değildir!" serisi sürer (haftada en fazla 2, ters durum kontrolüyle). Aralık'ta en az 4 Shorts 25 sn altında denenir; izlemeye devam oranı 30–40 sn'lik Shorts'larla karşılaştırılır.
-2. **Aylık uzun derleme:** ayda bir 20–40 dk derleme. İlki 26 Aralık: "Kışın Bahçendeki Komşular Nerede?" (mevcut videoların kış bölümleri + yeni bağlantı anlatımı; düşük maliyet). Amaç izlenme saati.
+2. **Aylık uzun derleme:** ayda bir 20–40 dk derleme. İlki 26 Aralık: "Kışın Bahçendeki Komşular Nerede?" (mevcut videoların kış bölümleri + yeni bağlantı anlatımı; düşük maliyet). Amaç izlenme saati. → 28 Kas ekip kararıyla ilk derleme kısa (aşağıya bakın).
 3. **Tanıtım yerine üretim:** Aralık'ta ücretli tanıtım bütçesi derleme ve Shorts'a gider (27 Kas test sonucu farklı bir şey göstermezse).
 4. **Para kazanma için iki yol izlenir:** (a) 1.000 organik abone + 8.000 saat; (b) 1.000 organik abone + 90 günde Shorts izlenme eşiği. Haftalık raporda ikisi de gösterilir.
 
@@ -188,3 +188,11 @@ Kaynak: kanal/kucuk_kanallar_2026-11-26.md (vidIQ).
 - 28 Kasım kanal sahibi yönlendirmesi (anlatım tarzı): Shorts'ta "vurucu ama abartısız". Doğru bilginin en çarpıcı söyleyişi; "sen" diliyle mini hikâye (izleyiciyi olayın içine koy, kısa gerilim, sürpriz son); çekince kısa ve cümlenin sonunda; görselde oyuncu benzetme serbest (görsel abartı), sözlü iddiada abartı/şişirme yok (özellikle sağlık, ısırık, zehir). Enerjik ses ve tamamen animasyon test ediliyor.
 - 28 Kasım kanal sahibi: 'ekipten büyüme önerisi gelmiyor'. Kural: her pazartesi haftalık raporda en az 3 yeni, veriye dayalı büyüme önerisi (analist + kanal yöneticisi), öneri kutusuna (oneriler.md) yazılır; ayda bir rakip/fırsat taraması (vidIQ).
 - 28 Kasım kanal sahibi onayı: (1) 3D Shorts serisinin adı "İçinden Bak" — yeni üretilen 3D Shorts açıklamaları "İçinden Bak:" satırıyla başlar, ayrı "İçinden Bak" Shorts oynatma listesi, sabit vaat "Her akşam 19:00'da yeni bir komşunun içine bakıyoruz." (2) Yayın saati testi 19:00/12:00 (Studio planlamasıyla, silme yok). (3) Halk inancı açılı 3 deneme Shorts (dinî hüküm yok, inanç kökeniyle, bilim tarafı). (4) Çıyandan sonraki uzun video: karınca.
+
+## Karar (28 Kasım, kanal sahibi kararı ekibe bıraktı) – kış derlemesi kısa
+- 26 Ara Cmt 18:00 "Kışın Bahçendeki Komşular Nerede?" **≈9 dk** (8:30–9:30). 20–40 dk sürüm yapılmaz.
+- Gerekçe: 11 uzun videoda kışla ilgili yalnızca ≈33 onaylı cümle var; uzun sürüm ya tekrar (kural 15 riski) ya çok yeni araştırma demek. Saat katkısı iki seçenekte de küçük (≈2–8 saat); uzun sürümde tutma riski yüksek.
+- Omurga: Kasım'dan Mart'a kış takvimi. Bölümler: kanca → kirpi+yarasa → kırlangıç → semender+kara kurbağası → yılan/sağır yılan/geko → örümcek/çıyan/karınca → karga+baykuş → "kışın bir hayvan bulursan ne yapmalısın?" → kapanış "Mart'ta ilk kim uyanır?".
+- Özgünlük: cümlelerin en az %60'ı yeni ve kaynaklı; eski cümle birebir kopyalanmaz; her bölümde en az bir yeni bilgi; bilgi kontrolü zorunlu. Mevcut 3D görseller + 6–8 yeni görsel. Maliyet ≈4 $.
+- 3 Shorts: 27–28 Ara 12:00 ve 29 Ara. Ölçüt: ort. izleme ≥%35 ise Şubat'ta 20 dk sürüm.
+- Takvim: senaryo 29 Kas–2 Ara, bilgi kontrolü 3–8 Ara, ses/video 9–13 Ara, denetim 14–17 Ara, teslim ≤20 Ara. Kanal sahibinden yalnızca başlık/kapak seçimi.
