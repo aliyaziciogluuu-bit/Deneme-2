@@ -28,10 +28,6 @@
     {
      "gorsel": "yuz_yakin",
      "klip": "goz_kirp"
-    },
-    {
-     "gorsel": "yuz_yakin",
-     "klip": "kulak_oynat"
     }
    ]
   },
@@ -41,6 +37,10 @@
     {
      "gorsel": "ses_halka",
      "klip": "ses_yay"
+    },
+    {
+     "gorsel": "yuz_yakin",
+     "klip": "kulak_oynat"
     },
     {
      "gorsel": "ses_halka",
@@ -63,6 +63,13 @@
     {
      "gorsel": "kulak_hologram",
      "klip": "kulak_cevir"
+    },
+    {
+     "gorsel": "yuz_yakin",
+     "klip": "kulak_oynat"
+    },
+    {
+     "gorsel": "dal_yanki"
     }
    ]
   },
@@ -70,16 +77,12 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "top_eldiven",
-     "klip": "top_at"
+     "gorsel": "ses_halka",
+     "klip": "ses_ilerle"
     },
     {
-     "gorsel": "top_eldiven",
-     "klip": "top_yakala"
-    },
-    {
-     "gorsel": "aksam_gok",
-     "klip": "gok_dongu"
+     "gorsel": "gok_siluet",
+     "klip": "gokte_kivril"
     }
    ]
   }

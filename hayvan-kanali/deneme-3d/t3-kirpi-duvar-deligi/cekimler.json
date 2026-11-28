@@ -4,8 +4,7 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "duvar_kapi",
-     "klip": "kapi_isik"
+     "gorsel": "duvar_kapi"
     }
    ]
   },
@@ -18,7 +17,11 @@
     },
     {
      "gorsel": "kosu_yakin",
-     "klip": "yakin_yuru"
+     "klip": "yakin_yuru",
+     "kt": [
+      1.2,
+      3.9
+     ]
     }
    ]
   },
@@ -27,24 +30,38 @@
    "gorseller": [
     {
      "gorsel": "duvar_onu",
-     "klip": "bas_egme"
-    },
-    {
-     "gorsel": "duvar_onu",
-     "klip": "kapiya_yuru"
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.47,
+      0.4,
+      0.72
+     ]
     }
    ]
   },
   {
    "n": 1,
    "gorseller": [
-    {
-     "gorsel": "kapidan",
-     "klip": "delikten_gec"
-    },
     {
      "gorsel": "kapidan",
      "klip": "cikis_isik"
+    },
+    {
+     "gorsel": "kapidan",
+     "a": [
+      0.5,
+      0.55,
+      0.62
+     ],
+     "b": [
+      0.5,
+      0.55,
+      0.5
+     ]
     }
    ]
   },
@@ -52,8 +69,10 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "yol_guvenli",
-     "klip": "yol_isik"
+     "gorsel": "yol_guvenli"
+    },
+    {
+     "gorsel": "kosu_yakin"
     }
    ]
   },
@@ -74,12 +93,11 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "kapi_hisirti",
-     "klip": "hisirti"
+     "gorsel": "kapi_hisirti"
     },
     {
-     "gorsel": "kapi_hisirti",
-     "klip": "karanliga_it"
+     "gorsel": "kosu",
+     "klip": "kosu_ileri"
     }
    ]
   }

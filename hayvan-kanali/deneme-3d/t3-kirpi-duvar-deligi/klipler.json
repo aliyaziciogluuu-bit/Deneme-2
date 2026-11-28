@@ -2,12 +2,6 @@
  "model": "wan",
  "klipler": [
   {
-   "ad": "kapi_isik",
-   "gorsel": "duvar_kapi",
-   "sure": 5,
-   "istem": "The tiny door at the wall's base glows brighter and softer in pulses, fireflies drift, leaves sway; slow camera push-in toward the door. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
-  },
-  {
    "ad": "kosu_ileri",
    "gorsel": "kosu",
    "sure": 5,
@@ -20,34 +14,10 @@
    "istem": "The hedgehog walks toward the camera sniffing, nose twitching, spines shimmering with each step; the camera tracks backward. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
   },
   {
-   "ad": "bas_egme",
-   "gorsel": "duvar_onu",
-   "sure": 5,
-   "istem": "The hedgehog tilts its head, looks at the little door, then walks forward on four legs toward it as the door lights up brighter; static camera. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
-  },
-  {
-   "ad": "kapiya_yuru",
-   "gorsel": "duvar_onu",
-   "sure": 5,
-   "istem": "The hedgehog trots toward the glowing door, the golden light flares like a stadium tunnel; the camera pushes in slowly. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
-  },
-  {
-   "ad": "delikten_gec",
-   "gorsel": "kapidan",
-   "sure": 5,
-   "istem": "The hedgehog wiggles and slips through the small opening into the golden glow, spiny back following, sparkles trailing; static camera. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
-  },
-  {
    "ad": "cikis_isik",
    "gorsel": "kapidan",
    "sure": 5,
    "istem": "The golden light inside the opening pulses and sparkles flow out while the hedgehog's back legs paddle; camera pushes in slowly. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
-  },
-  {
-   "ad": "yol_isik",
-   "gorsel": "yol_guvenli",
-   "sure": 5,
-   "istem": "The passing car's headlights sweep across the road side while the garden side stays calm and softly green; leaves sway; static camera. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
   },
   {
    "ad": "yaprak_dal",
@@ -60,18 +30,6 @@
    "gorsel": "yaprak",
    "sure": 5,
    "istem": "The hedgehog's pointed nose twitches and sniffs out of the leaves and its dark eyes blink; slow camera push-in. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
-  },
-  {
-   "ad": "hisirti",
-   "gorsel": "kapi_hisirti",
-   "sure": 5,
-   "istem": "A rustle shakes the leaves around the small door and the golden glow flickers on and off; static camera. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
-  },
-  {
-   "ad": "karanliga_it",
-   "gorsel": "kapi_hisirti",
-   "sure": 5,
-   "istem": "The camera pushes slowly into the dark opening of the door while the glow flickers and fireflies swirl. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
   }
  ]
 }

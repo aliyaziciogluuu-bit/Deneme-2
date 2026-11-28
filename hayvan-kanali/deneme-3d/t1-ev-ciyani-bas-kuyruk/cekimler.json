@@ -17,10 +17,6 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "iki_uc",
-     "klip": "durup_sallan"
-    },
-    {
      "gorsel": "banyo_isik",
      "klip": "donup_bakis"
     }
@@ -30,25 +26,11 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "arka_bacak",
-     "klip": "arka_sallanma"
-    },
-    {
      "gorsel": "geri_cekil",
      "klip": "itis_geri"
-    }
-   ]
-  },
-  {
-   "n": 1,
-   "gorseller": [
-    {
-     "gorsel": "kovboy",
-     "klip": "kement_don"
     },
     {
-     "gorsel": "kovboy",
-     "klip": "kement_sar"
+     "gorsel": "ciyan_tavan"
     }
    ]
   },
@@ -57,11 +39,23 @@
    "gorseller": [
     {
      "gorsel": "bacak_tas",
-     "klip": "firlama"
+     "klip": "firlama",
+     "kt": [
+      0,
+      3.0
+     ]
     },
     {
-     "gorsel": "banyo_isik",
-     "klip": "duvar_kacis"
+     "gorsel": "ciyan_tavan",
+     "klip": "tavan_kosu"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "bacak_tas"
     }
    ]
   },
@@ -70,11 +64,11 @@
    "gorseller": [
     {
      "gorsel": "geri_cekil",
-     "klip": "geri_cekilme"
+     "klip": "itis_geri"
     },
     {
-     "gorsel": "banyo_bos",
-     "klip": "isik_titreme"
+     "gorsel": "banyo_isik",
+     "klip": "kosu_kameraya"
     }
    ]
   }
