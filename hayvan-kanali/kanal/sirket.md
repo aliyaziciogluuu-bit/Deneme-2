@@ -196,3 +196,8 @@ Kaynak: kanal/kucuk_kanallar_2026-11-26.md (vidIQ).
 - Özgünlük: cümlelerin en az %60'ı yeni ve kaynaklı; eski cümle birebir kopyalanmaz; her bölümde en az bir yeni bilgi; bilgi kontrolü zorunlu. Mevcut 3D görseller + 6–8 yeni görsel. Maliyet ≈4 $.
 - 3 Shorts: 27–28 Ara 12:00 ve 29 Ara. Ölçüt: ort. izleme ≥%35 ise Şubat'ta 20 dk sürüm.
 - Takvim: senaryo 29 Kas–2 Ara, bilgi kontrolü 3–8 Ara, ses/video 9–13 Ara, denetim 14–17 Ara, teslim ≤20 Ara. Kanal sahibinden yalnızca başlık/kapak seçimi.
+
+## Karar (28 Kasım, kanal sahibi: "Daha gerçekçi tarz olsun, en iyisi olsun, Zack gibi") – 3D Shorts görsel tarzı
+- Tamamen animasyonlu Shorts'lar karikatür/sevimli tarz yerine **fotogerçekçi sinematik 3D render** ile yapılır: makro yakın plan, dramatik ama doğal ışık, Anadolu evi/avlusu mekânları, doğru anatomi; büyük sevimli göz ve insan yüz ifadesi yok.
+- Zack D. Films örnek alınır ama kopyalanmaz (kendi mekânlarımız, kendi anlatımımız, kendi altyazı/müzik kalıbımız).
+- İlk uygulama: t1–t3 deneme Shorts'ları aynı seslendirmeyle gerçekçi görsellerle yeniden yapılır (tahmini ≈5–7 $). Sonuç iyi olursa yeni Shorts ve 14-karinca gibi uzun videolar da bu tarzda.

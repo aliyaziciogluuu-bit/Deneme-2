@@ -180,5 +180,138 @@
   "hata": 0,
   "sure": 5.68,
   "uygun": true
+ },
+ "026": {
+  "yazi": "Ateş karıncası Türkiye'de var mı?",
+  "duyulan": "Ateş Karıncası Türkiye'de Var mı?",
+  "hata": 0,
+  "sure": 1.86,
+  "uygun": true
+ },
+ "027": {
+  "yazi": "Sokması acı veriyor: önce yanma hissi, saatler içinde şişlik, yirmi dört ila otuz altı saatte beyaz kabarcık olabiliyor.",
+  "duyulan": "Sokması acı veriyor. Önce yanma hissi, saatler içinde şişlik, 24 ila 36 saatte beyaz kabarcık olabiliyor.",
+  "hata": 0,
+  "sure": 7.42,
+  "uygun": true
+ },
+ "028": {
+  "yazi": "Bir derleme, ateş karıncası denen Solenopsis geminata'nın Türkiye kaydını tartışmalı buluyor.",
+  "duyulan": "Bir derleme, Ateş Karıncası denen Solenopsis Geminata'nın Türkiye kaydını tartışmalı buluyor.",
+  "hata": 0,
+  "sure": 5.54,
+  "uygun": true
+ },
+ "029": {
+  "yazi": "Aynı derleme, sonraki bir çalışmanın bu türü Türkiye'nin karınca listesinden çıkardığını aktarıyor.",
+  "duyulan": "Aynı derleme, sonraki bir çalışmanın bu türü Türkiye'nin karınca listesinden çıkardığını aktarıyor.",
+  "hata": 0,
+  "sure": 5.12,
+  "uygun": true
+ },
+ "030": {
+  "yazi": "Kırmızı görünen her karınca ateş karıncası değil; kırmızı karınca adı başka cinslere de veriliyor.",
+  "duyulan": "Kırmızı görünen her karınca ateş karıncası değil, kırmızı karınca adı başka cinslere de veriliyor.",
+  "hata": 0,
+  "sure": 5.38,
+  "uygun": true
+ },
+ "031": {
+  "yazi": "Karınca sokarsa ne yapmalısın?",
+  "duyulan": "Karınca sokarsa ne yapmalısın?",
+  "hata": 0,
+  "sure": 1.74,
+  "uygun": true
+ },
+ "032": {
+  "yazi": "Bize göre sokulan ya da ısırılan yeri sabunlu suyla yıkamak iyi olur.",
+  "duyulan": "Bize göre sokulan ya da ısırılan yeri sabunlu suyla yıkamak iyi olur.",
+  "hata": 0,
+  "sure": 3.86,
+  "uygun": true
+ },
+ "033": {
+  "yazi": "Kabarcığı kurcalama; kaşınınca enfekte olabiliyor.",
+  "duyulan": "Kabarcığı kurcalama, kaşınınca enfekte olabiliyor.",
+  "hata": 0,
+  "sure": 2.86,
+  "uygun": true
+ },
+ "034": {
+  "yazi": "Bazı kişiler ateş karıncası zehrine alerji geliştirebiliyor.",
+  "duyulan": "Bazı kişiler ateş karıncası zehrini alerji geliştirebiliyor.",
+  "hata": 1,
+  "sure": 3.24,
+  "uygun": true
+ },
+ "035": {
+  "yazi": "Sokulduktan sonra göğüs ağrısı, nefes darlığı, baş dönmesi, mide bulantısı, ağır şişlik ya da peltek konuşma olursa hemen acil servise git.",
+  "duyulan": "Sokulduktan sonra göğüs ağrısı, nefes darlığı, baş dönmesi, mide bulantısı, ağır şişlik ya da peltek konuşma olursa hemen acil servise git.",
+  "hata": 0,
+  "sure": 9.26,
+  "uygun": true
+ },
+ "036": {
+  "yazi": "Türkiye'de yayımlanan bir olgu sunumu, karınca ısırığından sonra şişen bir çocuğu anlatıp bunu nadir bir durum olarak belirtiyor.",
+  "duyulan": "Türkiye'de yayımlanan bir olgu sunumu, karınca ısırığından sonra şişen bir çocuğu anlatıp bunu nadir bir durum olarak belirtiyor.",
+  "hata": 0,
+  "sure": 6.4,
+  "uygun": true
+ },
+ "037": {
+  "yazi": "Bize göre çocukta ısırıktan sonra şişlik artarsa bir sağlık kuruluşuna başvurmak doğru olur.",
+  "duyulan": "Bize göre çocukta ısırıktan sonra şişlik artarsa bir sağlık kuruluşuna başvurmak doğru olur.",
+  "hata": 0,
+  "sure": 4.86,
+  "uygun": true
+ },
+ "038": {
+  "yazi": "Neyin ısırdığına ve nasıl tedavi edileceğine karar vermek sana değil, hekime düşer.",
+  "duyulan": "Neyin ısırdığına ve nasıl tedavi edileceğine karar vermek sana değil hekime düşer.",
+  "hata": 0,
+  "sure": 4.54,
+  "uygun": true
+ },
+ "039": {
+  "yazi": "Bu sıranın arkasındaki kraliçe ne yapıyor?",
+  "duyulan": "Bu sıranın arkasındaki Kraliçe ne yapıyor?",
+  "hata": 0,
+  "sure": 2.34,
+  "uygun": true
+ },
+ "040": {
+  "yazi": "Avrupa'da yaygın kara bahçe karıncasının kraliçesi yuvayı kurarken yemek yemiyor; kanat kaslarının proteinini sindirerek yaşıyor.",
+  "duyulan": "Avrupa'da yaygın karabahçe karıncasının kraliçesi yuvayı kurarken yemek yemiyor, kanat kaslarının proteinini sindirerek yaşıyor.",
+  "hata": 0,
+  "sure": 8.26,
+  "uygun": true
+ },
+ "041": {
+  "yazi": "İlk işçiler çıktığında kraliçe, vücut ağırlığının yaklaşık yarısını kaybetmiş oluyor.",
+  "duyulan": "ilk işçiler çıktığında kraliçe vücut ağırlığının yaklaşık yarısını kaybetmiş oluyor.",
+  "hata": 0,
+  "sure": 5.24,
+  "uygun": true
+ },
+ "042": {
+  "yazi": "Bu kraliçe en az on dokuz yıl yaşayabiliyor.",
+  "duyulan": "bu kraliçe en az 19 yıl yaşayabiliyor.",
+  "hata": 0,
+  "sure": 2.88,
+  "uygun": true
+ },
+ "043": {
+  "yazi": "Firavun karıncasının kolonisinde birçok kraliçe var.",
+  "duyulan": "Firavun karıncasının kolonisinde birçok kraliçe var.",
+  "hata": 0,
+  "sure": 2.92,
+  "uygun": true
+ },
+ "044": {
+  "yazi": "Bu yüzden koloni hızla parçalara bölünüp yeni yuvalar kurabiliyor.",
+  "duyulan": "Bu yüzden koloni hızla parçalara bölünüp yeni yuvalar kurabiliyor.",
+  "hata": 0,
+  "sure": 3.74,
+  "uygun": true
  }
 }
