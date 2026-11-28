@@ -135,11 +135,31 @@ def shorts(klasor, risk_uzunda):
             ekle("HATA", f"Shorts {sh['ad']}", "temas/hijyen anlatılıyor ama uzun videodaki risk grubu uyarısı yok")
 
 
+IC_NOT = re.compile(r"açıldı|açılamadı|açılmadı|ağ kısıtı|captcha|bilgi kontrolünde|sentezlenecek|koordinatör|patron|ÇIKARIM|TODO", re.I)
+
+
+def ic_not_denetle(klasor, sen):
+    """28 Kas: yükleme metnine ekip notu sızdı (kaynak satırlarında "açıldı/açılamadı", doğa sesinde "sentezlenecek").
+    İzleyiciye giden alanlar (açıklama, kaynaklar, doğa sesi kaynağı, Shorts açıklama/kaynakları) ekip notu taşıyamaz."""
+    alanlar = [("açıklama", sen.get("aciklama", ""))]
+    alanlar += [(f"kaynak {i + 1}", k if isinstance(k, str) else json.dumps(k, ensure_ascii=False)) for i, k in enumerate(sen.get("kaynaklar", []))]
+    alanlar.append(("doğa sesi", (sen.get("ambiyans") or {}).get("kaynak", "")))
+    sj = klasor / "shorts.json"
+    if sj.exists():
+        for sh in json.loads(sj.read_text(encoding="utf-8")).get("shorts", []):
+            alanlar.append((f"Shorts {sh.get('ad')} açıklama", sh.get("aciklama", "")))
+    for yer, metin in alanlar:
+        m = IC_NOT.search(metin or "")
+        if m:
+            ekle("HATA", yer, f"izleyiciye giden metinde ekip notu var (\"{m.group(0)}\"); notu kaynak_eslesme.md'ye taşı")
+
+
 def main():
     klasor = KOK / sys.argv[1]
     sen = json.loads((klasor / "senaryo.json").read_text(encoding="utf-8"))
     risk = uzun_video(klasor, sen)
     shorts(klasor, risk)
+    ic_not_denetle(klasor, sen)
     hata = [s for s in sorunlar if s[0] == "HATA"]
     for tur, yer, m in sorted(sorunlar, key=lambda s: (s[0] != "HATA", s[1])):
         print(f"[{tur}] {yer}: {m}")
