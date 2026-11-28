@@ -30,3 +30,4 @@
 - 27 Kasım: Drive teslim/11-bahce-yilani (1G7Cu4phmTVy7kNYUrXzUGsNRt4LWmaQ2, 59 dosya) ve teslim/3d-seri-1 (1wLLLKmYOVSyeR-ZKbxoyCO3oRziDrN7h, 67 dosya) yüklendi, eksiksiz; .parcaNN adlandırmasıyla hiç red yok.
 - 28 Kasım: teslim/3d-seri-2 Drive klasörü 1hJJg3pcBzggorFdRWtISYG_M5_nlHxaW (50 dosya: 10 Shorts × 3–4 parça, yükleme metinleri, BIRLESTIR.ps1, YUKLEME_LISTESI.txt).
 - 28 Kasım: teslim/12-ev-orumcegi Drive klasörü 18ezVlEM1xicxQockgFqZ4iNaCkf1DNa3 (61 dosya: video 40 parça, 3 Shorts, 3 kapak, altyazı, yükleme metinleri, BIRLESTIR.ps1, YUKLEME_LISTESI.txt).
+- 28 Kasım: teslim/13-ciyan Drive klasörü 1qfpImRQ_gZEM3lgx_Ueq-9_9hafjdMOY (63 dosya: video 43 parça, 3 Shorts (4+4+3 parça), 2 kapak, altyazı, 4 yükleme metni, BIRLESTIR.ps1, YUKLEME_LISTESI.txt; red yok).
