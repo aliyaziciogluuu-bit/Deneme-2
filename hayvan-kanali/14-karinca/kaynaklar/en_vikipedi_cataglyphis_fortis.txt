@@ -1,7 +1,0 @@
- 
- Wikimedia Error 
- Error 
- Too many requests (f061ab2) 
- Wikimedia Status 
- If you report this error to the Wikimedia System Administrators, please include the details below. Request served via cp1108 cp1108, Varnish XID 1017492855 Upstream caches: cp1108 int Error: 429, Too many requests (f061ab2) at Sat, 28 Nov 2026 12:32:51 GMT Sensitive client information IP address: 160.79.106.128 
-

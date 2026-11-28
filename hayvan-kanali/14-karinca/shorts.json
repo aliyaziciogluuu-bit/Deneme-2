@@ -1,0 +1,151 @@
+{
+ "shorts": [
+  {
+   "ad": "s1-olu-tasima",
+   "baslik": "Karınca Ölüsünü Neden Taşır? 🐜 #shorts",
+   "aciklama": "Karıncanın ölüyü taşıması bir temizlik davranışı; hastalığın koloniye yayılmasını önlüyor. Karıncalar canlıyla ölüyü kokudan ayırıyor. Bazı deneylerde, yağlar bozunurken çıkan oleik ve linoleik asidin bu davranışı başlattığı bulunmuş. Arjantin karıncasında tersi oluyor: canlıya özgü kokunun yokluğu, ölü taşımayı başlatıyor. Tam video kanalımızda: \"Karınca Isırır mı?\"\n\nKaynaklar:\n- Vikipedi (İngilizce) – Necrophoresis: en.wikipedia.org/wiki/Necrophoresis\n- Vikipedi (İngilizce) – Ant: en.wikipedia.org/wiki/Ant\n\n#shorts #karınca #doğa",
+   "etiketler": [
+    "karınca ölüsünü neden taşır",
+    "karınca ölü arkadaşını taşır mı",
+    "karıncalar ölüleri ne yapar",
+    "nekroforez",
+    "shorts",
+    "doğa"
+   ],
+   "ust_yazi": [
+    "KARINCA:",
+    "TEMİZLİK İŞİ"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Karıncanın ölüyü taşıması bir temizlik davranışı; hastalığın koloniye yayılmasını önlüyor.",
+     "gorsel": "karinca_olu_tasir",
+     "x": 0.5
+    },
+    {
+     "yazi": "Karıncalar canlıyla ölüyü kokudan ayırıyor.",
+     "gorsel": "karinca_koku_yakin",
+     "x": 0.5
+    },
+    {
+     "yazi": "Bazı deneylerde, yağlar bozunurken çıkan oleik ve linoleik asidin bu davranışı başlattığı bulunmuş.",
+     "gorsel": "yag_bozunma_sema",
+     "x": 0.5,
+     "ses": "Bazı deneylerde, yağlar bozunurken çıkan oleyik ve linoleyik asidin bu davranışı başlattığı bulunmuş."
+    },
+    {
+     "yazi": "Bütün karıncalar aynı işarete mi bakıyor?",
+     "gorsel": "karinca_iki_isaret",
+     "x": 0.5
+    },
+    {
+     "yazi": "Arjantin karıncasında tersi oluyor: canlıya özgü kokunun yokluğu, ölü taşımayı başlatıyor.",
+     "gorsel": "arjantin_karincasi",
+     "x": 0.5
+    },
+    {
+     "yazi": "Tam videosu kanalımızda.",
+     "gorsel": "ev_genel",
+     "x": 0.5
+    }
+   ],
+   "kapsam": "Genel karınca ölü taşıma davranışı (Vikipedi Necrophoresis ve Ant); Arjantin karıncası ayrıca adıyla anılıyor, 'bütün karıncalar' genellemesi yok (oleik asit 'bazı deneylerde' çekinceli). İlk cümle uzun videodaki 21 numaralı cümlenin aynısı (başlığın sorusunu doğrudan cevaplıyor); diğerleri 22, 23, 24, 25 numaralı cümleler kelimesi kelimesine. Güvenlik/sağlık iddiası yok; çekince cümlesi gerekmiyor. Türkiye iddiası yok. Yer yoktu: Plinius iddiası (20), çöplük/işçi cümlesi (27). Ses alanındaki 'oleyik/linoleyik' okunuşu uzun videoyla aynı."
+  },
+  {
+   "ad": "s2-kralice-yemiyor",
+   "baslik": "Kara Bahçe Karıncası Kraliçesi Yemek Yemez mi? 🐜 #shorts",
+   "aciklama": "Avrupa'da yaygın kara bahçe karıncasının kraliçesi yuvayı kurarken yemek yemiyor; kanat kaslarının proteinini sindirerek yaşıyor. İlk işçiler çıktığında kraliçe, vücut ağırlığının yaklaşık yarısını kaybetmiş oluyor. Bu kraliçe en az on dokuz yıl yaşayabiliyor. Firavun karıncasının kolonisinde birçok kraliçe var. Bu yüzden koloni hızla parçalara bölünüp yeni yuvalar kurabiliyor. Tam video kanalımızda: \"Karınca Isırır mı?\"\n\nKaynaklar:\n- Vikipedi (İngilizce) – Black garden ant (Lasius niger): en.wikipedia.org/wiki/Lasius_niger\n- Vikipedi (İngilizce) – Pharaoh ant: en.wikipedia.org/wiki/Pharaoh_ant\n\n#shorts #karınca #doğa",
+   "etiketler": [
+    "karınca kraliçesi yemek yer mi",
+    "kraliçe karınca kaç yıl yaşar",
+    "kara bahçe karıncası",
+    "firavun karıncası",
+    "shorts",
+    "doğa"
+   ],
+   "ust_yazi": [
+    "KRALİÇE:",
+    "YEMEDEN YAŞIYOR"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Avrupa'da yaygın kara bahçe karıncasının kraliçesi yuvayı kurarken yemek yemiyor; kanat kaslarının proteinini sindirerek yaşıyor.",
+     "gorsel": "kralice_oda",
+     "x": 0.5
+    },
+    {
+     "yazi": "İlk işçiler çıktığında kraliçe, vücut ağırlığının yaklaşık yarısını kaybetmiş oluyor.",
+     "gorsel": "kralice_zayif",
+     "x": 0.5
+    },
+    {
+     "yazi": "Bu kraliçe en az on dokuz yıl yaşayabiliyor.",
+     "gorsel": "kralice_yasli",
+     "x": 0.5
+    },
+    {
+     "yazi": "Firavun karıncasının kolonisinde birçok kraliçe var.",
+     "gorsel": "firavun_koloni",
+     "x": 0.5
+    },
+    {
+     "yazi": "Bu yüzden koloni hızla parçalara bölünüp yeni yuvalar kurabiliyor.",
+     "gorsel": "firavun_bolunme",
+     "x": 0.5
+    },
+    {
+     "yazi": "Tam videosu kanalımızda.",
+     "gorsel": "ev_genel",
+     "x": 0.5
+    }
+   ],
+   "kapsam": "Yalnızca kara bahçe karıncası (Lasius niger; Vikipedi: Avrupa'da yaygın) kraliçesinin kuruluş dönemi ve ömrü, ve firavun karıncası kolonisi (Vikipedi). 'Bütün kraliçeler yemez' ya da 'bütün karıncalarda' genellemesi yok: ilk cümle \"Avrupa'da yaygın kara bahçe karıncasının\" diye kapsamı söylüyor. Cümleler uzun videodaki 41, 42, 43, 44, 45 numaralı cümleler kelimesi kelimesine. Ömür için yalnızca 'en az on dokuz yıl'; 'yirmi dokuz yıl' sayısı kullanılmadı (Vikipedi kendi içinde çelişiyor). Güvenlik iddiası yok. Türkiye iddiası yok.."
+  },
+  {
+   "ad": "s3-karinca-sokar-mi",
+   "baslik": "Karınca Sokar mı? 🐜 #shorts",
+   "aciklama": "Karınca ısırabilir; birçok tür ayrıca sokuyor ya da kimyasal püskürtüyor. Ama evlerde sorun çıkaran firavun karıncasının iğnesi çalışmıyor. Bazı kişiler ateş karıncası zehrine alerji geliştirebiliyor. Sokulduktan sonra göğüs ağrısı, nefes darlığı, ağır şişlik ya da peltek konuşma olursa hemen acil servise git. Neyin ısırdığına ve nasıl tedavi edileceğine karar vermek sana değil, hekime düşer. Bu video tıbbi tavsiye yerine geçmez. Tam video kanalımızda: \"Karınca Isırır mı?\"\n\nKaynaklar:\n- Vikipedi (İngilizce) – Ant: en.wikipedia.org/wiki/Ant\n- Vikipedi (İngilizce) – Pharaoh ant: en.wikipedia.org/wiki/Pharaoh_ant\n- Vikipedi (İngilizce) – Fire ant: en.wikipedia.org/wiki/Fire_ant\n\n#shorts #karınca #doğa",
+   "etiketler": [
+    "karınca sokar mı",
+    "karınca ısırır mı",
+    "firavun karıncası sokar mı",
+    "ateş karıncası",
+    "karınca sokması",
+    "shorts",
+    "doğa"
+   ],
+   "ust_yazi": [
+    "KARINCA:",
+    "BİRÇOĞU SOKAR"
+   ],
+   "cumleler": [
+    {
+     "yazi": "Karınca ısırabilir; birçok tür ayrıca sokuyor ya da kimyasal püskürtüyor.",
+     "gorsel": "karinca_yakin_isirik",
+     "x": 0.5
+    },
+    {
+     "yazi": "Ama evlerde sorun çıkaran firavun karıncasının iğnesi çalışmıyor.",
+     "gorsel": "firavun_karincasi_yakin",
+     "x": 0.5
+    },
+    {
+     "yazi": "Bazı kişiler ateş karıncası zehrine alerji geliştirebiliyor.",
+     "gorsel": "saglik_kurulusu",
+     "x": 0.5
+    },
+    {
+     "yazi": "Sokulduktan sonra göğüs ağrısı, nefes darlığı, ağır şişlik ya da peltek konuşma olursa hemen acil servise git.",
+     "gorsel": "acil_servis",
+     "x": 0.5
+    },
+    {
+     "yazi": "Tam videosu kanalımızda.",
+     "gorsel": "ev_genel",
+     "x": 0.5
+    }
+   ],
+   "kapsam": "Genel karınca savunması (Vikipedi Ant: 'birçok tür'), yalnızca firavun karıncasının iğnesi ve ateş karıncası alerjisi/acil belirtileri (Vikipedi Fire ant). 'Evdeki bütün karıncalar sokmaz/zararsız' genellemesi yok: üçüncü ve dördüncü cümle risk ve acil durumu taşıyor. Cümleler uzun videodaki 4, 5, 35, 36 numaralı cümleler kelimesi kelimesine; hekim kararı cümlesi (39), Shorts'ta yer olmadığı için atıldı; ilk yardım ('Bize göre' sabunlu su, 33), kabarcık uyarısı (34), çocuk olgusu (37, 38) ve hekim cümlesi uzun videoda var. Türkiye'de ateş karıncası kaydı tartışmalı olduğu için bu Shorts'ta 'Türkiye'de var' denmiyor; ateş karıncası yalnızca alerji cümlesinde anılıyor (uzun videoda 'Türkiye'de var mı?' bölümü açıklıyor, bu yüzden ilgili video bağlantısı zorunlu). Not: ust_yazi uzun olursa yapımcı kısaltır."
+  }
+ ]
+}
