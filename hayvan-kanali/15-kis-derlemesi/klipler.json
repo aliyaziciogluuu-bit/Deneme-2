@@ -1,0 +1,68 @@
+{
+ "model": "wan",
+ "not": "Model: Wan 2.2 i2v fast (720p, 5 sn) ≈ 0,11 $/klip; 8 yeni klip = 0,88 $. Yalnızca iri, yavaş, tek hayvan; kalabalık/küçük çok bacaklı özne yok (kuş sürüsü, yarasa uçuşu, karınca, örümcek, çıyan için klip yok). 2 klip kopya (kis_bahce_k: 13-ciyan; semender_kis_uykusu_k: 10-semender; ücretsiz, dosyalar klipler/'de). Yeni görseller gorsel_denetim.txt'de KABUL almadan klip üretilmez; görsel RET/değişirse istem yeniden okunur. Her klip 0,3 sn aralıkla taranır: şekil, bacak sayısı (kirpi 4), yarasada kanat/göz, baykuşta kulak püskülü çıkmaması, yılanda yuvarlak göz bebeği, kurbağada yatay göz bebeği. Shorts ilk kareleri: s1 kirpi_uyku_k, s2 yarasa_uyku_k, s3 yilan_gunes_k.",
+ "klipler": [
+  {
+   "ad": "kirpi_uyku_k",
+   "gorsel": "kirpi_kis_uykusu",
+   "sure": 5,
+   "istem": "The curled hedgehog breathes very slowly, its spines rise and fall slightly with each breath, a few light snowflakes drift down onto the leaves, the closed eyes stay closed. Static camera, gentle natural motion only, nothing new appears, the animal keeps exactly the same shape and the same number of legs at all times, photorealistic 3D style preserved."
+  },
+  {
+   "ad": "kirpi_yuruyus_k",
+   "gorsel": "kirpi_kar_gunduz",
+   "sure": 5,
+   "istem": "The hedgehog walks slowly forward across the thin snow with a steady alternating gait of its four short legs, its snout sniffing gently, the spines barely sway. Static camera, gentle natural motion only, nothing new appears, the animal keeps exactly the same shape and the same number of legs at all times, photorealistic 3D style preserved."
+  },
+  {
+   "ad": "bos_bahce_k",
+   "gorsel": "kis_bos_bahce",
+   "sure": 5,
+   "istem": "A thin mist drifts slowly across the frosted grass and a few tiny snowflakes fall, the bare branches sway very slightly, the empty mud nest under the eaves stays still. Static camera, gentle natural motion only, nothing new appears, the animal keeps exactly the same shape and the same number of legs at all times, photorealistic 3D style preserved."
+  },
+  {
+   "ad": "yarasa_uyku_k",
+   "gorsel": "yarasa_uyuyan_tavan",
+   "sure": 5,
+   "istem": "The sleeping bat hangs completely still, only its fur moves a tiny bit with very slow breathing, a tiny frost droplet glints, the wings stay wrapped and the eyes stay closed. Static camera, gentle natural motion only, nothing new appears, the animal keeps exactly the same shape and the same number of legs at all times, photorealistic 3D style preserved."
+  },
+  {
+   "ad": "yilan_gunes_k",
+   "gorsel": "kis_yilan_gunes",
+   "sure": 5,
+   "istem": "The snake lies relaxed on the warm stone, flicks its forked tongue out and in once, and slowly raises its head a little, the round eye stays calm, soft sunlight shifts on the scales, the snow patches melt slightly. Static camera, gentle natural motion only, nothing new appears, the animal keeps exactly the same shape and the same number of legs at all times, photorealistic 3D style preserved."
+  },
+  {
+   "ad": "kurbaga_k",
+   "gorsel": "kurbaga_toprak",
+   "sure": 5,
+   "istem": "The toad's throat pulses slowly with breathing and it blinks once slowly, the body stays half buried and still, a tiny frost crystal glints. Static camera, gentle natural motion only, nothing new appears, the animal keeps exactly the same shape and the same number of legs at all times, photorealistic 3D style preserved."
+  },
+  {
+   "ad": "baykus_k",
+   "gorsel": "baykus_alaca_kis",
+   "sure": 5,
+   "istem": "The owl slowly turns its head a little to the side and back and blinks once slowly, snowflakes drift down past the branch, the body stays perched. Static camera, gentle natural motion only, nothing new appears, the animal keeps exactly the same shape and the same number of legs at all times, photorealistic 3D style preserved."
+  },
+  {
+   "ad": "kirpi_yaprak_kesit_k",
+   "gorsel": "kirpi_yaprak_kesit",
+   "sure": 5,
+   "istem": "The curled hedgehog in the hollow breathes very slowly, its spines move slightly, a little dust and a dry leaf edge stir softly in the cold light. Static camera, gentle natural motion only, nothing new appears, the animal keeps exactly the same shape and the same number of legs at all times, photorealistic 3D style preserved."
+  },
+  {
+   "ad": "kis_bahce_k",
+   "gorsel": "kis_bahce",
+   "sure": 5,
+   "kopya": "13-ciyan/klipler/kis_bahce_k.mp4 (KABUL)",
+   "istem": "A few light snowflakes drift slowly down through the cold dusk air and the camera pushes in very slowly, nothing else moves. Static camera or slow push-in, gentle natural motion only, nothing new appears, 3D animation style preserved."
+  },
+  {
+   "ad": "semender_kis_uykusu_k",
+   "gorsel": "kutuk_icinde",
+   "sure": 5,
+   "kopya": "10-semender/klipler/kis_uykusu.mp4 (KABUL)",
+   "istem": "The curled salamander breathes slowly, its throat gently pulsing, snowflakes drift down past the log, mist moves softly. Camera static, gentle natural motion only, keeps exactly two eyes, four legs, same shape, 3D animation style preserved, nothing new appears."
+  }
+ ]
+}
