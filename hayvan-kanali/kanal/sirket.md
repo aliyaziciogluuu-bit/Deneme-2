@@ -201,3 +201,8 @@ Kaynak: kanal/kucuk_kanallar_2026-11-26.md (vidIQ).
 - Tamamen animasyonlu Shorts'lar karikatür/sevimli tarz yerine **fotogerçekçi sinematik 3D render** ile yapılır: makro yakın plan, dramatik ama doğal ışık, Anadolu evi/avlusu mekânları, doğru anatomi; büyük sevimli göz ve insan yüz ifadesi yok.
 - Zack D. Films örnek alınır ama kopyalanmaz (kendi mekânlarımız, kendi anlatımımız, kendi altyazı/müzik kalıbımız).
 - İlk uygulama: t1–t3 deneme Shorts'ları aynı seslendirmeyle gerçekçi görsellerle yeniden yapılır (tahmini ≈5–7 $). Sonuç iyi olursa yeni Shorts ve 14-karinca gibi uzun videolar da bu tarzda.
+
+## Karar (28 Kasım, kanal sahibi: "senin dediğin gibi olsun") – seslendirme sesi
+- Uzun videolar: Charon (16 Kas kör karşılaştırma seçimi) kalır; sakin, uzun anlatıma uygun.
+- Shorts: Puck (enerjik, "sen" anlatımı; 28 Kas "Ses 1" seçimi). Yeni 3D Shorts serisi ve bundan sonra üretilecek Shorts'lar Puck ile seslendirilir (senaryoda "ses_adi": "Puck" ve "uslup" alanı).
+- Hazır olanlar değişmez: çıyan, karınca ve kış derlemesinin Shorts'ları Charon ile hazırlandı/teslim edildi; yeniden seslendirilmez (no re-upload kuralı ve maliyet).
