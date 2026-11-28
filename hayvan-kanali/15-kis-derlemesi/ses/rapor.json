@@ -1,0 +1,51 @@
+{
+ "000": {
+  "yazi": "Kasım'dan beri bahçende kimseyi görmedin.",
+  "duyulan": "Kasım'dan beri Bahçen'de kimseyi görmedin.",
+  "hata": 0,
+  "sure": 2.3,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Hepsi nereye gitti?",
+  "duyulan": "Hepsi nereye gitti?",
+  "hata": 0,
+  "sure": 1.1,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Kış uykusuna yatan kirpinin vücut ısısı, otuz küsur dereceden iki ile beş dereceye iniyor.",
+  "duyulan": "Kış uykusuna yatan kirpinin vücut ısısı 30 küsur dereceden 2 ile 5 dereceye iniyor.",
+  "hata": 0,
+  "sure": 5.32,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Bazı kırlangıçlar Afrika'da; yıllık göçü on bir bin kilometreyi aşan bir kırlangıç bile kaydedilmiş.",
+  "duyulan": "Bazı kırlangıçlar Afrika'da. Yıllık göçü 11.000 km'ye aşan bir kırlangıç bile kaydedilmiş.",
+  "hata": 1,
+  "sure": 5.58,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Ama kimi komşular hiçbir yere gitmedi ve kış uykusuna da yatmadı.",
+  "duyulan": "Ama kimi komşular hiçbir yere gitmedi ve kış uykusuna da yatmadı.",
+  "hata": 0,
+  "sure": 3.9,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Üstelik Anadolu'da, kış aylarında etkin görülen dokuz yılan türü, sosyal medya gözlemlerine dayanan bir araştırmaya girmiş.",
+  "duyulan": "Üstelik Anadolu'da kış aylarında etkin görülen 9 yılan türü sosyal medya gözlemlerine dayanan bir araştırmaya girmiş.",
+  "hata": 0,
+  "sure": 7.0,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Yarasa kışın uyandırılırsa neden zor durumda kalıyor, hangi kırlangıç Akdeniz kıyısında kışlıyor, kargalar kışın nerede toplanıyor?",
+  "duyulan": "Yarasa kışın uyandırılırsa neden zor durumda kalıyor, hangi kırlangıç Akdeniz kıyısında kışlıyor, kargalar kışın nerede toplanıyor?",
+  "hata": 0,
+  "sure": 7.4,
+  "uygun": true
+ }
+}

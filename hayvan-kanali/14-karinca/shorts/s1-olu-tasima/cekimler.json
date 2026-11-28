@@ -16,7 +16,7 @@
   },
   {
    "n": 1,
-   "gorsel": "karinca_koku_yakin",
+   "gorsel": "ortak_mide",
    "a": [
     0.5,
     0.5,
@@ -44,7 +44,7 @@
   },
   {
    "n": 1,
-   "gorsel": "karinca_iki_isaret",
+   "gorsel": "iki_tur_tezgah",
    "a": [
     0.5,
     0.5,
@@ -58,7 +58,7 @@
   },
   {
    "n": 1,
-   "gorsel": "arjantin_karincasi",
+   "gorsel": "kasif_karinca_yol",
    "a": [
     0.5,
     0.5,
