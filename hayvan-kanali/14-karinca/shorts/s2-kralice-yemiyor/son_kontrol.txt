@@ -1,4 +1,4 @@
-[GEÇTİ] Video, ses ve senaryodan yeni 
+[KALDI] Video, ses ve senaryodan yeni videodan sonra değişen: ['senaryo.json', 'cekimler.json']
 [GEÇTİ] Cümle cümle ses doğrulaması 6/6 cümle doğrulandı
 [GEÇTİ] Görüntü biçimi 1080x1920 30 fps h264/aac
 [GEÇTİ] Video ve ses süresi tutarlı video 27.7 sn, ses 27.7 sn
@@ -10,5 +10,5 @@
 [GEÇTİ] Altyazı zamanlaması 15 altyazı, son 25.5 sn
 [GEÇTİ] Altyazı uzunluğu en uzun 33 karakter
 [GEÇTİ] Başlık uzunluğu 56 karakter
-[GEÇTİ] Açıklama uzunluğu ve karakterleri 988 karakter
+[GEÇTİ] Açıklama uzunluğu ve karakterleri 1091 karakter
 [GEÇTİ] Etiketler (toplam ≤ 500) 6 etiket
