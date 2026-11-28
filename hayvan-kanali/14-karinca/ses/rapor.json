@@ -355,5 +355,75 @@
   "hata": 1,
   "sure": 5.34,
   "uygun": true
+ },
+ "051": {
+  "yazi": "Karınca bahçende neyin peşinde?",
+  "duyulan": "Karınca bahçende neyin peşinde?",
+  "hata": 0,
+  "sure": 1.88,
+  "uygun": true
+ },
+ "052": {
+  "yazi": "Birçok karınca türü, yaprak bitinin salgıladığı tatlı bal özünü topluyor.",
+  "duyulan": "birçok karınca türü yaprak bitinin salgıladığı tatlı bal hüzünü topluyor.",
+  "hata": 1,
+  "sure": 4.28,
+  "uygun": true
+ },
+ "053": {
+  "yazi": "Karıncalar sıvı yiyeceği ortak mide denen bir yerde taşıyıp yuvadakilerle ağızdan ağıza paylaşıyor.",
+  "duyulan": "Karıncalar sıvı yiyeceği ortak mide denen bir yerde taşıyıp yuvadakilerle ağızdan ağızla paylaşıyor.",
+  "hata": 1,
+  "sure": 5.96,
+  "uygun": true
+ },
+ "054": {
+  "yazi": "Kara bahçe karıncası bitleri yırtıcılardan, örneğin uğur böceğinden uzak tutuyor.",
+  "duyulan": "Karabahçe karıncası bitleri yırtıcılardan, örneğin uğur böceğinden uzak tutuyor.",
+  "hata": 0,
+  "sure": 4.76,
+  "uygun": true
+ },
+ "055": {
+  "yazi": "Evde de aynı tatlı arayışı var: Lasius neglectus esas olarak şekerli besinlerle besleniyor ve evlerin içini istila edebiliyor.",
+  "duyulan": "Evde de aynı tatlı arayışı var. Lasius neglectus esas olarak şekerli besinlerle besleniyor ve evlerin içini istila edebiliyor.",
+  "hata": 0,
+  "sure": 8.12,
+  "uygun": true
+ },
+ "056": {
+  "yazi": "Türkçe derleme bu türü İzmir, Muğla, Konya ve Van gibi birçok ilden kayıtlı gösteriyor.",
+  "duyulan": "Türkçe derleme bu türü İzmir, Muğla, Konya ve Van gibi birçok ilden kayıtlı gösteriyor.",
+  "hata": 0,
+  "sure": 5.96,
+  "uygun": true
+ },
+ "057": {
+  "yazi": "Mutfağa gelen karınca hep aynı karınca mı?",
+  "duyulan": "Mutfağa gelen karınca hep aynı karınca mı?",
+  "hata": 0,
+  "sure": 2.66,
+  "uygun": true
+ },
+ "058": {
+  "yazi": "Türkçe derleme, firavun karıncasının İzmir'den ve Edirne'den kayıtlı olduğunu yazıyor.",
+  "duyulan": "Türkçe derleme, firavun karıncasının İzmir'den ve Edirne'den kayıtlı olduğunu yazıyor.",
+  "hata": 0,
+  "sure": 5.0,
+  "uygun": true
+ },
+ "059": {
+  "yazi": "Küçük, sarımsı, neredeyse saydam bu karınca banyoda ya da yiyeceğin yakınında dolaşırken görülüyor.",
+  "duyulan": "Küçük, sarımsı, neredeyse saydan bu karınca, banyoda ya da yiyeceğin yakınında dolaşırken görülüyor.",
+  "hata": 1,
+  "sure": 6.62,
+  "uygun": true
+ },
+ "060": {
+  "yazi": "Tropik bir tür; ama ısıtmalı binalarda ılıman bölgelerde bile yaşayabiliyor.",
+  "duyulan": "tropik bir tür ama ısıtmalı binalarda ılıman bölgelerde bile yaşayabiliyor.",
+  "hata": 0,
+  "sure": 5.08,
+  "uygun": true
  }
 }
