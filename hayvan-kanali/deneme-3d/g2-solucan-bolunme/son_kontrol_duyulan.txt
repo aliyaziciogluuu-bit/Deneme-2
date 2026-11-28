@@ -1,0 +1,7 @@
+000 fark=0 | Solucan ikiye bölününce her zaman iki solucan olmaz. || Solucan ikiye bölününce her zaman iki solucan olmaz.
+001 fark=0 | Kürek solucanı ikiye böldü, diyelim. || Kürek solucanı ikiye böldü diyelim.
+002 fark=0 | Solucanlar kopan halkalarını yenileyebiliyor; ama bu, türe ve yaranın büyüklüğüne göre değişiyor. || Solucanlar kopan halkalarını yenileyebiliyor ama bu türe ve yaranın büyüklüğüne göre değişiyor.
+003 fark=1 | Bazı türlerde yenilenme, klitellum denen kalın kuşağın sağlam kalmasına bağlı. || Kliteli.
+004 fark=0 | Bu kuşak parçalardan yalnızca birinde kalacağı için, bu türlerde iki yeni solucan çıkmıyor. || Bu kuşak parçalardan yalnızca birinde kalacağı için bu türlerde iki yeni solucan çıkmıyor.
+005 fark=0 | Ama bazı türlerde iki parçanın da yeni bir solucana dönüşebildiği bildirilmiş. || Ama bazı türlerde iki parçanın da yeni bir solucana dönüşebildiği bildirilmiş.
+006 fark=0 | Yani kazarken solucanı ikiye bölmek, iki solucan kazanmak demek değil; sonuç türe ve yaranın yerine göre değişiyor. || Yani kazarken solucanı ikiye bölmek iki solucan kazanmak demek değil, sonuç türe ve yaranın yerine göre değişiyor.

@@ -1,0 +1,6 @@
+000 fark=0 | Kirpi dikenlerini fırlatmaz. || Kirpi dikenlerini fırlatmaz.
+001 fark=1 | Dikenler, keratinle sertleşmiş, içi boş tüyler. || Likenler keratinle sertleşmiş, içi boş tüyler. || large-v3: Dikenler keratinle sertleşmiş, içi boş tüyler.
+002 fark=0 | Sen ürkütürsen yüzünü, bacaklarını ve karnını saklayıp dikenli bir top oluyor; sırtını saran kas tabakası dikenleri dikleştiriyor. || Sen ürkütürsen yüzünü, bacaklarını ve karnını saklayıp dikenli bir top oluyor. Sırtını saran kas tabakası dikenleri dikleştiriyor.
+003 fark=0 | Dikenler zehirli değil, kancalı da değil; oklu kirpinin dikenleri gibi kolay kopmuyor. || Oklu kirpi.
+004 fark=0 | Yavruluk dikenleri yetişkin dikenleriyle değişirken diken dökülür; hasta ya da çok stresli kirpide de dökülebilir; ama bu fırlatmak değil. || Yavruluk dikenleri yetişkin dikenleriyle değişirken diken dökülür. Hasta ya da çok stresli kirpide de dökülebilir ama bu fırlatmak değil.
+005 fark=0 | Yani kirpi dikenlerini fırlatmaz; çoğu kirpi tehdit hissedince dikenli bir top olup bekler. || Yani kirpi dikenlerini fırlatmaz. Çoğu kirpi tehdit hissedince dikenli bir top olup bekler.
