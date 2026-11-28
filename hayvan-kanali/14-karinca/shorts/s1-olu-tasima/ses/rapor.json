@@ -1,0 +1,44 @@
+{
+ "000": {
+  "yazi": "Karıncanın ölüyü taşıması bir temizlik davranışı; hastalığın koloniye yayılmasını önlüyor.",
+  "duyulan": "Karıncanın ölüyü taşıması bir temizlik davranışı. Hastalığın koloniye yayılmasını önlüyor.",
+  "hata": 0,
+  "sure": 4.94,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Karıncalar canlıyla ölüyü kokudan ayırıyor.",
+  "duyulan": "Karıncalar canlı ile ölüyü kokudan ayırıyor.",
+  "hata": 0,
+  "sure": 2.38,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Bazı deneylerde, yağlar bozunurken çıkan oleik ve linoleik asidin bu davranışı başlattığı bulunmuş.",
+  "duyulan": "Bazı deneylerde yağlar bozulurken çıkan oleik ve linoleik asidin bu davranışı başlattığı bulunmuş.",
+  "hata": 1,
+  "sure": 5.76,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Bütün karıncalar aynı işarete mi bakıyor?",
+  "duyulan": "Bütün karıncalar aynı işarete mi bakıyor?",
+  "hata": 0,
+  "sure": 2.26,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Arjantin karıncasında tersi oluyor: canlıya özgü kokunun yokluğu, ölü taşımayı başlatıyor.",
+  "duyulan": "Arjantin karıncasında tersi oluyor. Canlıya özgü kokunun yokluğu ölü taşımayı başlatıyor.",
+  "hata": 0,
+  "sure": 5.12,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Tam videosu kanalımızda.",
+  "duyulan": "Tam videosu kanalımızda.",
+  "hata": 0,
+  "sure": 1.22,
+  "uygun": true
+ }
+}
