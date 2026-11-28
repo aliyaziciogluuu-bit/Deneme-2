@@ -1,0 +1,87 @@
+{
+ "cekimler": [
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "duvar_kapi",
+     "klip": "kapi_isik"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "kosu",
+     "klip": "kosu_ileri"
+    },
+    {
+     "gorsel": "kosu_yakin",
+     "klip": "yakin_yuru"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "duvar_onu",
+     "klip": "bas_egme"
+    },
+    {
+     "gorsel": "duvar_onu",
+     "klip": "kapiya_yuru"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "kapidan",
+     "klip": "delikten_gec"
+    },
+    {
+     "gorsel": "kapidan",
+     "klip": "cikis_isik"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "yol_guvenli",
+     "klip": "yol_isik"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "yaprak",
+     "klip": "yaprak_dal"
+    },
+    {
+     "gorsel": "yaprak",
+     "klip": "burun_oynat"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "kapi_hisirti",
+     "klip": "hisirti"
+    },
+    {
+     "gorsel": "kapi_hisirti",
+     "klip": "karanliga_it"
+    }
+   ]
+  }
+ ]
+}

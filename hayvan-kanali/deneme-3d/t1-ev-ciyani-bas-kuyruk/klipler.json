@@ -1,0 +1,77 @@
+{
+ "model": "wan",
+ "klipler": [
+  {
+   "ad": "kosu_kameraya",
+   "gorsel": "banyo_isik",
+   "sure": 5,
+   "istem": "The house centipede sprints quickly up the tile wall toward the camera, its long legs rippling in a wave, antennae and hind legs trailing; the camera stays still. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
+  },
+  {
+   "ad": "tavan_kosu",
+   "gorsel": "ciyan_tavan",
+   "sure": 5,
+   "istem": "The house centipede runs steadily along the ceiling away from the camera, legs moving in a smooth rippling wave, the long hind legs trailing behind; static camera. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
+  },
+  {
+   "ad": "durup_sallan",
+   "gorsel": "iki_uc",
+   "sure": 5,
+   "istem": "The centipede stays still while both its front antennae and its long hind legs sway slowly side to side in the same rhythm; the camera slowly circles a little to the right. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
+  },
+  {
+   "ad": "donup_bakis",
+   "gorsel": "banyo_isik",
+   "sure": 5,
+   "istem": "The centipede suddenly stops, its front antennae twitch and wave, it turns its body a little to the left and pauses; static camera. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
+  },
+  {
+   "ad": "arka_sallanma",
+   "gorsel": "arka_bacak",
+   "sure": 5,
+   "istem": "The two very long hind legs swish slowly left and right like radio antennas while the centipede creeps forward a few steps; slow camera drift. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
+  },
+  {
+   "ad": "itis_geri",
+   "gorsel": "geri_cekil",
+   "sure": 5,
+   "istem": "The centipede creeps slowly up the wall, long hind legs gently swaying and glowing; camera slowly pushes in. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
+  },
+  {
+   "ad": "kement_don",
+   "gorsel": "kovboy",
+   "sure": 5,
+   "istem": "The centipede swings its long front legs in big circular lasso loops above the toy beetle, hat bobbing, loops spinning smoothly; static camera. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
+  },
+  {
+   "ad": "kement_sar",
+   "gorsel": "kovboy",
+   "sure": 5,
+   "istem": "A loop of the centipede's long legs tightens gently around the little wind-up toy beetle and tugs it toward the centipede; the toy wobbles; static camera. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
+  },
+  {
+   "ad": "firlama",
+   "gorsel": "bacak_tas",
+   "sure": 5,
+   "istem": "The centipede surges forward from the pebble like a sprinter, a small dust puff rises, it speeds away across the floor toward the camera's left; camera tracks it. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
+  },
+  {
+   "ad": "duvar_kacis",
+   "gorsel": "banyo_isik",
+   "sure": 5,
+   "istem": "The centipede darts sideways along the tile wall at high speed, legs rippling, and leaves the frame at the right; static camera. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
+  },
+  {
+   "ad": "geri_cekilme",
+   "gorsel": "geri_cekil",
+   "sure": 5,
+   "istem": "The camera slowly pulls back while the centipede rests, its glowing hind legs swaying like antennae and its front antennae twitching. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
+  },
+  {
+   "ad": "isik_titreme",
+   "gorsel": "banyo_bos",
+   "sure": 5,
+   "istem": "The warm lamp light flickers on and off twice, shadows shift across the tiles, steam drifts; static camera. Single continuous shot, the animal keeps exactly the same body shape, same number of legs and same colors throughout, smooth natural motion, no morphing, no text."
+  }
+ ]
+}

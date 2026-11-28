@@ -1,0 +1,61 @@
+{
+ "stil": "Premium 3D animated feature-film look (not photorealistic), vivid saturated colors, playful cinematic lighting with warm and cool contrast, expressive but anatomically accurate animal, clean stylized materials, shallow depth of field, vertical composition with the main subject large and centered. No text, no letters, no numbers, no labels, no arrows, no signs, no watermark, no logo, no people.",
+ "gorseller": [
+  {
+   "ad": "gok_siluet",
+   "oran": "9:16",
+   "istem": "Low-angle view looking straight up into a vivid orange and purple dusk sky with scattered clouds and dark tree tops at the edges; a realistic small insect-eating bat (soft brown fur, pointed face with small bright dark eyes open, large rounded ears, two leathery wing membranes stretched over long finger bones, a small thumb claw on each wing, two short feet) sweeping overhead in a curve, wings fully spread, backlit silhouette with rim light. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Yarasa: iki kanat zarı, iki kulak, gözler açık. Dört kanat ya da kuş gibi gaga olmamalı.",
+   "aday": 2
+  },
+  {
+   "ad": "havada_merak",
+   "oran": "9:16",
+   "istem": "Front view at dusk: a realistic small insect-eating bat (soft brown fur, pointed face with small bright dark eyes open, large rounded ears, two leathery wing membranes stretched over long finger bones, a small thumb claw on each wing, two short feet) flying toward the camera with wings wide, eyes big, bright and clearly visible, soft purple and amber bokeh garden behind. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Yarasanın gözleri belirgin (kör değil). İki kanat, iki kulak, burun sivri.",
+   "aday": 2
+  },
+  {
+   "ad": "yuz_yakin",
+   "oran": "9:16",
+   "istem": "Extreme close-up of the face of a realistic small insect-eating bat (soft brown fur, pointed face with small bright dark eyes open, large rounded ears, two leathery wing membranes stretched over long finger bones, a small thumb claw on each wing, two short feet): big bright dark eyes, twitching rounded ears, tiny whiskers, warm rim light, dusk bokeh. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Yüz yakın plan: iki göz, iki büyük kulak, küçük burun. Tek göz ya da üç kulak olmamalı.",
+   "aday": 2
+  },
+  {
+   "ad": "ses_halka",
+   "oran": "9:16",
+   "istem": "Side view at dusk: a realistic small insect-eating bat (soft brown fur, pointed face with small bright dark eyes open, large rounded ears, two leathery wing membranes stretched over long finger bones, a small thumb claw on each wing, two short feet) in flight with its mouth open, thin glowing turquoise rings of sound spreading outward from its mouth like ripples on a pond, orange-purple sky. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Ağızdan yayılan ince parlak halkalar; yazı yok. Yarasa bütün, iki kanat.",
+   "aday": 2
+  },
+  {
+   "ad": "dal_yanki",
+   "oran": "9:16",
+   "istem": "Dusk garden: a glowing turquoise sound ring hits a gnarled tree branch and bounces back toward a realistic small insect-eating bat (soft brown fur, pointed face with small bright dark eyes open, large rounded ears, two leathery wing membranes stretched over long finger bones, a small thumb claw on each wing, two short feet) flying at the left of the frame, soft sparkles at the contact point. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Halka dala çarpıp dönüyor. Yarasa solda, iki kanat, gözler açık.",
+   "aday": 2
+  },
+  {
+   "ad": "kulak_hologram",
+   "oran": "9:16",
+   "istem": "Close three-quarter view: a realistic small insect-eating bat (soft brown fur, pointed face with small bright dark eyes open, large rounded ears, two leathery wing membranes stretched over long finger bones, a small thumb claw on each wing, two short feet) with its big ears turned forward, in front of it a small glowing turquoise hologram of a branch with a thin dotted distance line (no numbers, no letters), dusk bokeh. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Hologram dal ve noktalı çizgi; sayı ya da yazı olmamalı.",
+   "aday": 2
+  },
+  {
+   "ad": "top_eldiven",
+   "oran": "9:16",
+   "istem": "Playful dusk scene: a realistic small insect-eating bat (soft brown fur, pointed face with small bright dark eyes open, large rounded ears, two leathery wing membranes stretched over long finger bones, a small thumb claw on each wing, two short feet) hovering like a baseball catcher with a tiny leather baseball glove on one wing thumb, glowing turquoise sound-balls flying out into the dark and one ball landing in the glove, sparkles, warm rim light. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Eldiven yalnızca bir kanat başparmağında, yarasa bütün; toplar parlak ses topu. Fazladan kol/uzuv olmamalı.",
+   "aday": 2
+  },
+  {
+   "ad": "aksam_gok",
+   "oran": "9:16",
+   "istem": "Cinematic dusk sky over a quiet garden, orange to purple gradient, silhouettes of tree branches, first stars, empty of animals.",
+   "not": "Hayvansız akşam gökyüzü (döngü karesi).",
+   "aday": 1
+  }
+ ]
+}

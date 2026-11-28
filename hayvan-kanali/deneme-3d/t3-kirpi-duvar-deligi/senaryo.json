@@ -1,7 +1,7 @@
 {
  "dikey": true,
  "baslik": "Duvarın Dibine Delik Açarsan Ne Olur? 🦔 #shorts",
- "aciklama": "Kirpiler bir gecede kilometrelerce yürüyebiliyor; bahçe duvarının ya da perdenin dibine açılan on üç santimetreye on üç santimetrelik bir delik onlara geçit oluyor. Bahçen kalabalık bir yola bakıyorsa deliği yola doğru açma. Bahçenin köşesinde bırakılan yaprak öbeği de kirpiye yuva olabiliyor. İlgili video: \"Kirpiye Sakın Süt Verme! (Ekmek Bile Yanlış, Doğrusu Ne?)\"\n\n#shorts #kirpi #doğa #avludakikomşular",
+ "aciklama": "Kirpiler bir gecede kilometrelerce yürüyebiliyor; bahçe duvarının ya da perdenin dibine açılan on üç santimetreye on üç santimetrelik bir delik onlara geçit oluyor. Bahçen kalabalık bir yola bakıyorsa deliği yola doğru açma. Bahçenin köşesinde bırakılan yaprak öbeği de kirpiye yuva olabiliyor. İlgili video: \"Kirpiye Sakın Süt Verme! (Ekmek Bile Yanlış, Doğrusu Ne?)\" Bu bilgiler Avrupa kirpisi için yayımlanmış öneri ve araştırmalara dayanıyor.\n\n#shorts #kirpi #doğa #avludakikomşular",
  "etiketler": [
   "kirpi",
   "kirpi geçidi",
@@ -47,17 +47,17 @@
      "dayanak": "03-kirpi/senaryo.json c64; eşleme (satır 62–63): hedgehogstreet.org/help-hedgehogs/link-your-garden «DIY 'Hedgehog Highways'»"
     },
     {
-     "yazi": "On üç santimetrelik kare bir delik yeter!",
+     "yazi": "Bir kaynağa göre on üç santimetrelik kare delik yetiyor.",
      "gorsel_fikri": "A cartoon ruler-free square outline glows around the opening and the hedgehog slips through with a cheerful squeak-less shimmy",
      "dayanak": "03-kirpi/senaryo.json c65; eşleme: «13cm by 13cm square is sufficient for any hedgehog to pass through»"
     },
     {
-     "yazi": "Yola bakıyorsa deliği yola doğru açma!",
+     "yazi": "Bize göre, yola bakıyorsa deliği yola doğru açma.",
      "gorsel_fikri": "A road with a big stop sign; the opening on the wall faces sideways toward a safe grassy garden instead, a green arrow",
      "dayanak": "03-kirpi/senaryo.json c65 (öneri; eşleme: kaynağa dayalı iddia değil, güvenlik önerisi) ve c61 (arabalar kirpiler için tehlike, eşleme satır 31 «many are run over as they attempt to cross roadways»)"
     },
     {
-     "yazi": "Köşedeki yaprak öbeği de ona yuva oluyor.",
+     "yazi": "Köşedeki yaprak öbeği de ona yuva olabiliyor.",
      "gorsel_fikri": "Hedgehog burrows into a cozy leaf pile like a blanket, only a nose peeking out",
      "dayanak": "03-kirpi/senaryo.json c66; eşleme satır 64: hedgehogstreet.org/help-hedgehogs/helpful-garden-features «leaf piles ... there may be a hog in residence»"
     },

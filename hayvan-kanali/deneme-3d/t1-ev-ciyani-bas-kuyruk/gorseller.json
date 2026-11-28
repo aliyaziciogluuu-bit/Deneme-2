@@ -1,0 +1,61 @@
+{
+ "stil": "Premium 3D animated feature-film look (not photorealistic), vivid saturated colors, playful cinematic lighting with warm and cool contrast, expressive but anatomically accurate animal, clean stylized materials, shallow depth of field, vertical composition with the main subject large and centered. No text, no letters, no numbers, no labels, no arrows, no signs, no watermark, no logo, no people.",
+ "gorseller": [
+  {
+   "ad": "banyo_isik",
+   "oran": "9:16",
+   "istem": "Dark bathroom at night, the light has just snapped on and bathes a glossy turquoise tile wall in warm yellow light; a realistic house centipede (Scutigera coleoptrata: short oval greyish-yellow body with three dark lengthwise stripes, exactly fifteen pairs of very long thin banded legs, the last pair extremely long and thin like antennae, two long thin antennae at the head, small dark compound eyes) sprints up the tile wall toward the camera, all legs blurring in motion, dramatic backlight, playful comic energy. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Ev çıyanı: kısa oval gövde, üç koyu çizgi, 15 çift çok uzun ince bacak, arka çift antene benzer, iki ön anten.",
+   "aday": 2
+  },
+  {
+   "ad": "iki_uc",
+   "oran": "9:16",
+   "istem": "Same bathroom tile wall under warm light: a realistic house centipede (Scutigera coleoptrata: short oval greyish-yellow body with three dark lengthwise stripes, exactly fifteen pairs of very long thin banded legs, the last pair extremely long and thin like antennae, two long thin antennae at the head, small dark compound eyes) stopped still, seen from above, its front antennae and its very long thin hind legs trailing behind look almost identical, both ends softly glowing with a faint warm halo (no arrows, no symbols). The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Baş ve kuyruk uçları birbirine benzemeli; ön antenler ve arka bacaklar. Fazladan uzuv ya da ikinci baş olmamalı.",
+   "aday": 2
+  },
+  {
+   "ad": "arka_bacak",
+   "oran": "9:16",
+   "istem": "Close-up of the rear of a realistic house centipede (Scutigera coleoptrata: short oval greyish-yellow body with three dark lengthwise stripes, exactly fifteen pairs of very long thin banded legs, the last pair extremely long and thin like antennae, two long thin antennae at the head, small dark compound eyes) on a tile wall: the two extremely long thin hind legs trail behind like a pair of radio antennas or a kite tail, front half of the body calm and slightly out of focus, rim light. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Arka iki bacak çok uzun, ince ve halkalı; antene benzer. Toplam 15 çift bacak gövdede yerleşik.",
+   "aday": 2
+  },
+  {
+   "ad": "kovboy",
+   "oran": "9:16",
+   "istem": "Playful scene on a tile floor: a realistic house centipede (Scutigera coleoptrata: short oval greyish-yellow body with three dark lengthwise stripes, exactly fifteen pairs of very long thin banded legs, the last pair extremely long and thin like antennae, two long thin antennae at the head, small dark compound eyes) wearing a tiny brown cowboy hat, its long front legs raised and swinging in big loops like lassos, one loop settling around a small colorful wind-up toy beetle, rodeo mood, warm spotlight, unharmed toy, no blood, no violence. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Ev çıyanı küçük şapka takar; bacakları kement gibi dönüyor, av oyuncak böcek (kansız). Bacak sayısı 15 çift, bacaklar yalnızca bacak.",
+   "aday": 2
+  },
+  {
+   "ad": "bacak_tas",
+   "oran": "9:16",
+   "istem": "Low angle on a tile floor: a realistic house centipede (Scutigera coleoptrata: short oval greyish-yellow body with three dark lengthwise stripes, exactly fifteen pairs of very long thin banded legs, the last pair extremely long and thin like antennae, two long thin antennae at the head, small dark compound eyes) bracing like a sprinter at a starting block, one thin leg lightly pinned under a coin-sized pebble, a small dust puff, dramatic warm light, no wound, no blood. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Bir bacak küçük çakıl altında; yara ve kan yok. Diğer bacaklar normal, 15 çift.",
+   "aday": 2
+  },
+  {
+   "ad": "geri_cekil",
+   "oran": "9:16",
+   "istem": "Wide shot of a tiled bathroom wall seen from further back: a realistic house centipede (Scutigera coleoptrata: short oval greyish-yellow body with three dark lengthwise stripes, exactly fifteen pairs of very long thin banded legs, the last pair extremely long and thin like antennae, two long thin antennae at the head, small dark compound eyes) resting in the center of the wall, its long hind legs softly glowing pale gold like twin antennae, mirror and shower edge softly blurred, warm and cool light mix. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Ev çıyanı küçük ve bütün gövdesiyle görünür; arka bacaklar parlıyor, tam bacak sayısı 15 çift.",
+   "aday": 2
+  },
+  {
+   "ad": "ciyan_tavan",
+   "oran": "9:16",
+   "istem": "Upside-down view of a white bathroom ceiling: a realistic house centipede (Scutigera coleoptrata: short oval greyish-yellow body with three dark lengthwise stripes, exactly fifteen pairs of very long thin banded legs, the last pair extremely long and thin like antennae, two long thin antennae at the head, small dark compound eyes) running along the ceiling away from the camera, legs fanned out symmetrically, warm lamp glow, comic dynamic pose. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Çıyan tavanda tersten koşuyor; simetrik uzun bacaklar, 15 çift.",
+   "aday": 2
+  },
+  {
+   "ad": "banyo_bos",
+   "oran": "9:16",
+   "istem": "Cinematic empty bathroom wall of glossy turquoise tiles lit by a warm lamp that is flickering, long soft shadows, a hint of steam, empty of animals.",
+   "not": "Hayvansız banyo duvarı, ışık titriyor (döngü karesi).",
+   "aday": 1
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "cekimler": [
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "gok_siluet",
+     "klip": "gokte_kivril"
+    },
+    {
+     "gorsel": "havada_merak",
+     "klip": "kameraya_ucus"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "havada_merak",
+     "klip": "merak_havada"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "yuz_yakin",
+     "klip": "goz_kirp"
+    },
+    {
+     "gorsel": "yuz_yakin",
+     "klip": "kulak_oynat"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "ses_halka",
+     "klip": "ses_yay"
+    },
+    {
+     "gorsel": "ses_halka",
+     "klip": "ses_ilerle"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "dal_yanki",
+     "klip": "yanki_don"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "kulak_hologram",
+     "klip": "kulak_cevir"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "top_eldiven",
+     "klip": "top_at"
+    },
+    {
+     "gorsel": "top_eldiven",
+     "klip": "top_yakala"
+    },
+    {
+     "gorsel": "aksam_gok",
+     "klip": "gok_dongu"
+    }
+   ]
+  }
+ ]
+}
