@@ -16,7 +16,12 @@
   ],
   "kaynaklar": [],
   "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
-  "ana_video": "Kışın Bahçendeki Komşular Nerede? (Kimi Yerinde Kalıyor)",
+  "ambiyans": {
+    "dosya": "../../../sesler/bahce_kuslar.ogg",
+    "seviye": 0.05,
+    "kaynak": "Birdsong mild sunny day, stephan, Wikimedia Commons, kamu malı; kış için rüzgâr ambiyansı (sesler/kis_ruzgar.ogg, sentezlenecek) tercih edilir, olmazsa kuş sesi düşük seviyede kalır; cırcır böceği sesi KIŞ için uygun değil"
+  },
+  "ana_video": "Kışın Hayvanlar Nereye Gider? (Bahçendeki Komşuların Kış Takvimi)",
   "sahneler": [
     {
       "ad": "Kış Uykusundaki Kirpi Ne Kadar Soğur? 🦔 #shorts",
@@ -38,7 +43,5 @@
         }
       ]
     }
-  ],
-  "altyazi_stili": "kelime",
-  "muzik": "lyria_merak"
+  ]
 }

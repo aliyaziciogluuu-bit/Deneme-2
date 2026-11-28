@@ -733,5 +733,37 @@
   "sure": 5.88,
   "uygun": true,
   "tek_basina": true
+ },
+ "084": {
+  "yazi": "Aynı dernek, elma büyüklüğündeki, yani üç yüz gramdan hafif bir yavru kirpinin kışı özel bakım olmadan geçiremeyeceğini yazıyor.",
+  "duyulan": "Aynı dernek elma büyüklüğündeki yani 300 gramdan hafif bir yavru kirpinin kışı özel bakım olmadan geçiremeyeceğini yazıyor.",
+  "hata": 0,
+  "sure": 7.92,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "087": {
+  "yazi": "Eldivensiz tutma: kirpiler deri mantarı ve salmonella taşıyabiliyor.",
+  "duyulan": "Eldivensiz tutma, kirpiler deri mantarı ve salmonella taşıyabiliyor.",
+  "hata": 0,
+  "sure": 4.38,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "090": {
+  "yazi": "Peki bir kurbağa bulursan ne yapmalısın?",
+  "duyulan": "Peki bir kurbağa bulursan ne yapmalısın?",
+  "hata": 0,
+  "sure": 2.48,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "093": {
+  "yazi": "Kararsız kalırsan bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış.",
+  "duyulan": "Kararsız kalırsan, bölgendeki doğa koruma ve milli parklar şube müdürlüğüne danış.",
+  "hata": 0,
+  "sure": 5.5,
+  "uygun": true,
+  "tek_basina": true
  }
 }

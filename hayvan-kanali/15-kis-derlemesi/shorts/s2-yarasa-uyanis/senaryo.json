@@ -1,7 +1,7 @@
 {
   "dikey": true,
   "baslik": "Kışın Yarasayı Uyandırırsan Ne Olur? 🦇 #shorts",
-  "aciklama": "İçinden Bak: kış uykusundaki yarasanın yağ deposu neden önemli? Britanya'daki yarasa koruma derneğine göre uyandırılan yarasa çok enerji harcıyor, yağ kaybı açlığa yol açabiliyor. Bize göre yarasaya çıplak elle dokunma; çocukları ve evcil hayvanları da uzak tut. Dünya Sağlık Örgütü'ne göre şüpheli bir hayvan ısırır ya da tırmalarsa, yarayı sabunlu suyla en az on beş dakika yıka ve ardından bir sağlık kuruluşuna başvur. Kararsız kalırsan bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış. Bu video tıbbi tavsiye yerine geçmez. Tam video kanalımızda: \"Kışın Bahçendeki Komşular Nerede?\"\n\nKaynaklar:\n- Bat Conservation Trust – I've seen a bat flying at an unusual time: www.bats.org.uk/advice/im-concerned-about-bats/ive-seen-a-bat-flying-at-an-unusual-time\n- Dünya Sağlık Örgütü – Rabies fact sheet: www.who.int/news-room/fact-sheets/detail/rabies\n\n#shorts #yarasa #doğa",
+  "aciklama": "İçinden Bak: kış uykusundaki yarasanın yağ deposu neden önemli? Uyandırılan yarasa çok enerji harcıyor; yağ kaybı açlığa yol açabiliyor. Bunu Britanya'daki yarasa koruma derneği yazıyor. Bize göre yarasaya çıplak elle dokunma; çocukları ve evcil hayvanları da uzak tut. Dünya Sağlık Örgütü'ne göre şüpheli bir hayvan ısırır ya da tırmalarsa, yarayı sabunlu suyla en az on beş dakika yıka ve ardından bir sağlık kuruluşuna başvur. Kararsız kalırsan bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış. Bu video tıbbi tavsiye yerine geçmez. Tam video kanalımızda: \"Kışın Bahçendeki Komşular Nerede?\"\n\nKaynaklar:\n- Bat Conservation Trust – I've seen a bat flying at an unusual time: www.bats.org.uk/advice/im-concerned-about-bats/ive-seen-a-bat-flying-at-an-unusual-time\n- Dünya Sağlık Örgütü – Rabies fact sheet: www.who.int/news-room/fact-sheets/detail/rabies\n\n#shorts #yarasa #doğa",
   "etiketler": [
     "yarasa kış uykusu",
     "kışın yarasa",
@@ -16,13 +16,21 @@
   ],
   "kaynaklar": [],
   "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
-  "ana_video": "Kışın Bahçendeki Komşular Nerede? (Kimi Yerinde Kalıyor)",
+  "ambiyans": {
+    "dosya": "../../../sesler/bahce_kuslar.ogg",
+    "seviye": 0.05,
+    "kaynak": "Birdsong mild sunny day, stephan, Wikimedia Commons, kamu malı; kış için rüzgâr ambiyansı (sesler/kis_ruzgar.ogg, sentezlenecek) tercih edilir, olmazsa kuş sesi düşük seviyede kalır; cırcır böceği sesi KIŞ için uygun değil"
+  },
+  "ana_video": "Kışın Hayvanlar Nereye Gider? (Bahçendeki Komşuların Kış Takvimi)",
   "sahneler": [
     {
       "ad": "Kışın Yarasayı Uyandırırsan Ne Olur? 🦇 #shorts",
       "cumleler": [
         {
-          "yazi": "Britanya'daki yarasa koruma derneğine göre uyandırılan yarasa çok enerji harcıyor, yağ kaybı açlığa yol açabiliyor."
+          "yazi": "Uyandırılan yarasa çok enerji harcıyor; yağ kaybı açlığa yol açabiliyor."
+        },
+        {
+          "yazi": "Bunu Britanya'daki yarasa koruma derneği yazıyor."
         },
         {
           "yazi": "Bize göre yarasaya çıplak elle dokunma; çocukları ve evcil hayvanları da uzak tut."
@@ -41,7 +49,5 @@
         }
       ]
     }
-  ],
-  "altyazi_stili": "kelime",
-  "muzik": "lyria_merak"
+  ]
 }

@@ -1,44 +1,44 @@
 {
  "000": {
-  "yazi": "Anadolu'da, kış aylarında etkin görülen dokuz yılan türü, sosyal medya gözlemlerine dayanan bir araştırmaya girmiş.",
-  "duyulan": "Anadolu'da kış aylarında etkin görülen dokuz yılan türü sosyal medya gözlemlerine dayanan bir araştırmaya girmiş.",
+  "yazi": "Üstelik Anadolu'da dokuz yılan türü kışın da görülmüş; bu gözlemler sosyal medyadan.",
+  "duyulan": "Üstelik Anadolu'da dokuz yılan türü kışında görülmüş. Bu gözlemler sosyal medyadan.",
   "hata": 0,
-  "sure": 6.34,
+  "sure": 5.16,
   "uygun": true
  },
  "001": {
-  "yazi": "Listede iki engerek türü de var; biri kasım başında, öbürü aralık başında görülmüş.",
-  "duyulan": "Listede iki engerek türü de var. Biri Kasım başında, öbürü Aralık başında görülmüş.",
+  "yazi": "Bu kayıtlar sistemli bir sayım değil.",
+  "duyulan": "Bu kayıtlar sistemli bir sayım değil.",
   "hata": 0,
-  "sure": 4.6,
+  "sure": 1.88,
   "uygun": true
  },
  "002": {
-  "yazi": "Bu engerek türlerinde bugüne dek kış etkinliği gözlenmemişti; yani kayıtlar nadir.",
-  "duyulan": "Bu engerek türlerinde bugüne de kış etkinliği gözlenmemişti, yani kayıtlar nadir.",
-  "hata": 1,
-  "sure": 4.42,
+  "yazi": "Listede iki engerek türü de var; biri kasım başında, öbürü aralık başında görülmüş.",
+  "duyulan": "Listede iki en gerek türü de var. Biri Kasım başında, öbürü Aralık başında görülmüş.",
+  "hata": 0,
+  "sure": 5.1,
   "uygun": true
  },
  "003": {
   "yazi": "Bize göre ılık bir kış gününde yılan görürsen uzaktan izle, yaklaşma, elle tutma.",
   "duyulan": "Bize göre ılık bir kış gününde yılan görürsen uzaktan izle, yaklaşma, elle tutma.",
   "hata": 0,
-  "sure": 5.36,
+  "sure": 5.48,
   "uygun": true
  },
  "004": {
   "yazi": "Kararsız kalırsan bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış.",
   "duyulan": "Kararsız kalırsan bölgendeki doğa koruma ve milli parklar şube müdürlüğüne danış.",
   "hata": 0,
-  "sure": 4.3,
+  "sure": 4.56,
   "uygun": true
  },
  "005": {
   "yazi": "Tam videosu kanalımızda.",
   "duyulan": "Tam videosu kanalımızda.",
   "hata": 0,
-  "sure": 1.32,
+  "sure": 1.48,
   "uygun": true
  }
 }
