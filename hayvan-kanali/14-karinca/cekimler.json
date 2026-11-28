@@ -1,0 +1,875 @@
+{
+ "not": "Her çekim sırayla 'n' cümleyi kaplar (toplam 74). Tamamen 3D. Hayvan özneleri kadraj merkezinde (Shorts kesiti için); b kadrajı ±0,03 kayar. Klipler (Wan, 9 adet): tezgah_tek_k(1), tezgah_sira_k(2), karinca_yakin_k(3-4), kasif_yol_k(6-7), col_k(17-18), olu_tasir_k(19), kralice_oda_k(40-41), firavun_bolunme_k(45), ortak_mide_k(54). Etiketler yalnızca cümlede adı geçen türleri adlandırır (tür adı = doğrulanmış bilgi). Tekrar: tezgah/avlu/bahçe/ev_genel açılış-kapanış çerçevesi dışında aynı görsel en az 5 cümle arayla döner.",
+ "cekimler": [
+  {
+   "n": 1,
+   "gorsel": "tezgah_tek_karinca",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ],
+   "klip": "tezgah_tek_k"
+  },
+  {
+   "n": 1,
+   "gorsel": "tezgah_sira",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ],
+   "klip": "tezgah_sira_k"
+  },
+  {
+   "n": 2,
+   "gorsel": "karinca_yakin_isirik",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ],
+   "klip": "karinca_yakin_k"
+  },
+  {
+   "n": 1,
+   "gorsel": "firavun_karincasi_yakin",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ],
+   "etiket": "Firavun karıncası"
+  },
+  {
+   "n": 2,
+   "gorsel": "kasif_karinca_yol",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ],
+   "klip": "kasif_yol_k"
+  },
+  {
+   "n": 1,
+   "gorsel": "kasif_kirinti",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 2,
+   "gorsel": "iz_koku_sema",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 2,
+   "gorsel": "avlu_genel",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 2,
+   "gorsel": "yol_catal_geri",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "firavun_karincasi_yakin",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "mutfak_sabah",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 2,
+   "gorsel": "col_karincasi",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ],
+   "klip": "col_k",
+   "etiket": "Sahra çölü karıncası"
+  },
+  {
+   "n": 1,
+   "gorsel": "karinca_olu_tasir",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ],
+   "klip": "olu_tasir_k"
+  },
+  {
+   "n": 1,
+   "gorsel": "plinius_parsomen",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "yuva_giris_temiz",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "karinca_koku_yakin",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "yag_bozunma_sema",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "karinca_iki_isaret",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "arjantin_karincasi",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ],
+   "etiket": "Arjantin karıncası"
+  },
+  {
+   "n": 1,
+   "gorsel": "yuva_giris_temiz",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 2,
+   "gorsel": "ates_karincasi",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ],
+   "etiket": "Ateş karıncası"
+  },
+  {
+   "n": 2,
+   "gorsel": "derleme_masa",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kirmizi_karincalar_yaprak",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 3,
+   "gorsel": "sabun_su_el",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "saglik_kurulusu",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "acil_servis",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "derleme_masa",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "cocuk_saglik",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "hekim",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 2,
+   "gorsel": "kralice_oda",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ],
+   "klip": "kralice_oda_k",
+   "etiket": "Kara bahçe karıncası"
+  },
+  {
+   "n": 1,
+   "gorsel": "kralice_zayif",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kralice_yasli",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "firavun_koloni",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "firavun_bolunme",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ],
+   "klip": "firavun_bolunme_k"
+  },
+  {
+   "n": 1,
+   "gorsel": "pencere_kanatli",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kanatli_karinca_yakin",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kralice_kanat_doker",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 2,
+   "gorsel": "termit_isci_yakin",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ],
+   "etiket": "Termit"
+  },
+  {
+   "n": 1,
+   "gorsel": "karinca_termit_kiyas",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "bahce_genel",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "yaprak_biti_karinca",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "ortak_mide",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ],
+   "klip": "ortak_mide_k"
+  },
+  {
+   "n": 1,
+   "gorsel": "yaprak_biti_karinca",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "neglectus_seker",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ],
+   "etiket": "Lasius neglectus"
+  },
+  {
+   "n": 1,
+   "gorsel": "anadolu_manzara",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "iki_tur_tezgah",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kent_ev_pencere",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "firavun_banyo",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "isitmali_bina_kis",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "ev_genel",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "karinca_ahsap_toz",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 2,
+   "gorsel": "kapali_kaplar",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "catlak_kapat",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "firavun_bolunme",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "duvar_dibi_sira",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "tezgah_tek_karinca",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "tezgah_sira",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "bahce_genel",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "avlu_genel",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "kis_pencere",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.53,
+    0.46,
+    0.78
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "ev_genel",
+   "a": [
+    0.5,
+    0.5,
+    1
+   ],
+   "b": [
+    0.47,
+    0.46,
+    0.78
+   ]
+  }
+ ]
+}

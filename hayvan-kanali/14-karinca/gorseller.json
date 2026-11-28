@@ -1,0 +1,383 @@
+{
+ "stil": "Highly detailed 3D animated render in the style of a premium educational nature documentary animation, cinematic warm natural lighting, rich realistic colors, clean realistic materials with subtle subsurface scattering, shallow depth of field, scientifically accurate anatomy, wide horizontal 16:9 composition with the main subject clearly visible. No text, no letters, no numbers, no labels, no arrows, no watermark, no logo.",
+ "gorseller": [
+  {
+   "ad": "tezgah_tek_karinca",
+   "oran": "16:9",
+   "istem": "On a clean pale kitchen counter in soft morning window light, at medium distance seen from the side, one single a tiny worker Pharaoh ant (Monomorium pharaonis): small slender body in pale translucent yellowish-amber with a slightly darker reddish-brown tip of the abdomen, exactly three body parts (head, thorax, abdomen) joined by a thin narrow waist, exactly six thin legs attached to the thorax, three on each side, a pair of elbowed antennae with a long first segment bent like an elbow, small dark eyes, no wings, walking alone on the empty counter, centered horizontally and fully inside the frame, a tiny breadcrumb a short distance ahead of it, softly blurred cozy kitchen background.",
+   "aday": 3,
+   "not": "Açılış. Tezgâhta TEK firavun karıncası (küçük, sarımsı, saydam), yan görünüş. Anatomi: 3 gövde bölümü (baş, göğüs, karın), ince bel, 6 bacak (3+3, hepsi göğüsten), dirsekli anten, kanat yok. 8 bacaklı/örümcek gibi, kalın belsiz ya da boncuk antenli çizildiyse RET. Renk siyah/kırmızı ise RET (bu tür sarımsı)."
+  },
+  {
+   "ad": "tezgah_sira",
+   "oran": "16:9",
+   "istem": "A pale kitchen counter in soft morning light seen from slightly above and the side: a long single-file line of many tiny Pharaoh ants (pale translucent yellowish-amber, small, simple three-part bodies with six legs and elbowed antennae each) marching from the counter edge across to a tiny breadcrumb, the line runs through the middle of the frame, the ants are small and simple in the frame, soft blurred kitchen behind.",
+   "aday": 2,
+   "not": "Upuzun karınca sırası, tezgâh. Küçük sarımsı karıncalar; sıra kadraj ortasında. Tek tek bacak sayısı ikincil, ama dev/siyah/çok bacaklı ya da kabarık karıncalar çizildiyse RET."
+  },
+  {
+   "ad": "karinca_yakin_isirik",
+   "oran": "16:9",
+   "istem": "Extreme close-up macro portrait, three-quarter front view, of a worker black garden ant (Lasius niger): glossy dark black-brown body, exactly three body parts (head, thorax, abdomen) joined by a narrow waist, exactly six legs attached to the thorax, three on each side, a pair of elbowed antennae, small dark eyes, no wings, its strong jaws (mandibles) slightly open holding a tiny crumb, the head with its small dark eyes and a pair of elbowed antennae clearly in focus, standing on a pale stone surface, soft warm light, soft blurred background, centered horizontally, the whole head and front of the ant inside the frame, no person, no skin, no wound.",
+   "aday": 3,
+   "not": "Isırık/çene yakın plan. Siyah karınca, çeneler açık, küçük kırıntı tutuyor; insan, deri, yara, kan YOK. Anten dirsekli, göz küçük. Dev canavar gibi çizildiyse RET."
+  },
+  {
+   "ad": "firavun_karincasi_yakin",
+   "oran": "16:9",
+   "istem": "Close side view macro of a tiny worker Pharaoh ant (Monomorium pharaonis): small slender body in pale translucent yellowish-amber with a slightly darker reddish-brown tip of the abdomen, exactly three body parts (head, thorax, abdomen) joined by a thin narrow waist, exactly six thin legs attached to the thorax, three on each side, a pair of elbowed antennae with a long first segment bent like an elbow, small dark eyes, no wings, on a pale kitchen counter, the whole animal fully inside the frame centered horizontally, the narrow waist and the tip of the abdomen clearly visible, the antennae clearly visible, soft warm light, softly blurred kitchen background.",
+   "aday": 3,
+   "not": "Firavun karıncası yakın, yan, tam gövde. Sarımsı-saydam, ince bel, 6 bacak, dirsekli anten. Karın ucunda iğne/zehir yapısı çizilmemeli. Anatomi: 3 gövde bölümü (baş, göğüs, karın), ince bel, 6 bacak (3+3, hepsi göğüsten), dirsekli anten, kanat yok. 8 bacaklı/örümcek gibi, kalın belsiz ya da boncuk antenli çizildiyse RET."
+  },
+  {
+   "ad": "kasif_karinca_yol",
+   "oran": "16:9",
+   "istem": "On a pale kitchen floor tile in soft morning light, at medium distance seen from the side, one a tiny worker Pharaoh ant (Monomorium pharaonis): small slender body in pale translucent yellowish-amber with a slightly darker reddish-brown tip of the abdomen, exactly three body parts (head, thorax, abdomen) joined by a thin narrow waist, exactly six thin legs attached to the thorax, three on each side, a pair of elbowed antennae with a long first segment bent like an elbow, small dark eyes, no wings, walking confidently ahead of a short line of other tiny pale ants that follow behind it toward a drop of honey in the distance, the lead ant clearly in front and centered horizontally in the frame, softly blurred background.",
+   "aday": 2,
+   "not": "Kaşif karınca önde, arkasında kısa sıra. Öndeki net, tek, ortada; bal damlası uzakta. Anatomi: 3 gövde bölümü (baş, göğüs, karın), ince bel, 6 bacak (3+3, hepsi göğüsten), dirsekli anten, kanat yok. 8 bacaklı/örümcek gibi, kalın belsiz ya da boncuk antenli çizildiyse RET."
+  },
+  {
+   "ad": "kasif_kirinti",
+   "oran": "16:9",
+   "istem": "A single a tiny worker Pharaoh ant (Monomorium pharaonis): small slender body in pale translucent yellowish-amber with a slightly darker reddish-brown tip of the abdomen, exactly three body parts (head, thorax, abdomen) joined by a thin narrow waist, exactly six thin legs attached to the thorax, three on each side, a pair of elbowed antennae with a long first segment bent like an elbow, small dark eyes, no wings, seen from the side at medium distance, standing at a drop of golden honey on a pale kitchen counter, its antennae touching the drop, centered horizontally and fully inside the frame, soft window light, softly blurred kitchen behind.",
+   "aday": 2,
+   "not": "Karınca yiyeceği (bal damlası) buluyor. Tek karınca, ortada. Anatomi: 3 gövde bölümü (baş, göğüs, karın), ince bel, 6 bacak (3+3, hepsi göğüsten), dirsekli anten, kanat yok. 8 bacaklı/örümcek gibi, kalın belsiz ya da boncuk antenli çizildiyse RET."
+  },
+  {
+   "ad": "iz_koku_sema",
+   "oran": "16:9",
+   "istem": "Seen from slightly above and the side at medium distance, a few tiny pale Pharaoh ants (translucent yellowish-amber, three body parts, six legs, elbowed antennae) walking one behind another along a faint curved ribbon of soft translucent teal shimmering mist that lies on a plain pale counter surface, the ribbon is bright near the front and fades to nothing toward the back, the lead ant centered horizontally, soft clean light, plain softly blurred background.",
+   "aday": 3,
+   "not": "Koku izi simgesi: yerde yarı saydam turkuaz sis şeridi, öne doğru parlak, arkada sönüyor; birkaç karınca üstünde. Yazı, ok, çizgi etiketi yok. Karıncalar sarımsı."
+  },
+  {
+   "ad": "avlu_genel",
+   "oran": "16:9",
+   "istem": "A cozy backyard courtyard in warm evening light: old stone wall, a wooden gate, pots of green plants, a small garden path, quiet and peaceful, no animals and no people.",
+   "aday": 1,
+   "not": "Seri/abone sahnesi; hayvan yok. (13-ciyan'dan kopya, KABUL almıştı; yeniden üretilmez)"
+  },
+  {
+   "ad": "yol_catal_geri",
+   "oran": "16:9",
+   "istem": "A pale smooth stone surface in soft daylight, a path forks into two ways; on the left way a tiny a tiny worker Pharaoh ant (Monomorium pharaonis): small slender body in pale translucent yellowish-amber with a slightly darker reddish-brown tip of the abdomen, exactly three body parts (head, thorax, abdomen) joined by a thin narrow waist, exactly six thin legs attached to the thorax, three on each side, a pair of elbowed antennae with a long first segment bent like an elbow, small dark eyes, no wings stands facing right-to-left having just turned back, on the right way another tiny pale ant of the same kind approaches it, their antennae almost touching, the left branch is empty and bare, the ants are at medium distance centered horizontally in the frame, the whole scene clean, no markings drawn anywhere, softly blurred background.",
+   "aday": 3,
+   "not": "İki firavun karıncası yolda karşılaşıyor, biri geri dönüyor; yol çatalı, ikinci kol boş. İki karıncanın her biri 6 bacak. Yazı, ok, çizgi yok."
+  },
+  {
+   "ad": "mutfak_sabah",
+   "oran": "16:9",
+   "istem": "A cozy kitchen at early morning, low golden sunlight from the window falling on a wooden table with a loaf of bread, a bowl of fruit and a glass of water, at the foot of the wall by the window a tiny dark crack with a thin line of very small pale ants coming out of it, the ants tiny and simple in the frame, warm calm documentary light.",
+   "aday": 2,
+   "not": "Sabah mutfağı; duvar dibi çatlaktan küçük karınca sırası. Karıncalar küçük; saat, yazı yok."
+  },
+  {
+   "ad": "col_karincasi",
+   "oran": "16:9",
+   "istem": "On sunlit rippled golden desert sand with distant dunes under a clear blue sky, seen from the side at medium distance, a Saharan desert ant worker (Cataglyphis): slender dark brown-black body, exactly three body parts with a narrow waist, exactly six very long thin stilt-like legs lifting the body above the hot sand, three on each side, a pair of elbowed antennae, no wings, running across the sand, centered horizontally and fully inside the frame, hot soft light, shallow depth of field.",
+   "aday": 2,
+   "not": "Sahra çölü karıncası, çöl kumu, yan görünüş. İnce uzun bacaklı, koyu; 6 bacak (3+3), dirsekli anten. Örümcek (8 bacak) ya da karınca-böcek karışımı çizildiyse RET."
+  },
+  {
+   "ad": "karinca_olu_tasir",
+   "oran": "16:9",
+   "istem": "On a plain stone path in soft daylight, seen from the side at medium distance, a worker black garden ant (Lasius niger): glossy dark black-brown body, exactly three body parts (head, thorax, abdomen) joined by a narrow waist, exactly six legs attached to the thorax, three on each side, a pair of elbowed antennae, small dark eyes, no wings carrying a dead ant of the same kind in its jaws: the dead ant is intact, lies still and curled with its legs folded against its body, the living ant walks with its six legs on the ground, the pair is centered horizontally and fully inside the frame, soft warm light, softly blurred background, nothing bloody, gentle documentary tone.",
+   "aday": 3,
+   "not": "Canlı karınca ölü karıncayı çenesinde taşıyor. Canlıda 6 bacak yerde, ölünün bacakları katlı ve sağlam (yara/kan/parça yok). Toplam iki karınca; fazladan uzuv ya da üçüncü karınca varsa RET. RİSKLİ."
+  },
+  {
+   "ad": "plinius_parsomen",
+   "oran": "16:9",
+   "istem": "An old wooden desk in warm candle-like light with an open ancient parchment scroll whose two pages are completely blank and plain cream, a quill pen resting beside it and a small clay oil lamp, deep soft shadows, no writing, no symbols, no letters anywhere, no people.",
+   "aday": 1,
+   "not": "Plinius/antik kitap simgesi; parşömen BOŞ olmalı, harf/sembol çizilmemeli."
+  },
+  {
+   "ad": "yuva_giris_temiz",
+   "oran": "16:9",
+   "istem": "A small mound of loose dark soil with a round nest entrance hole in a sunny garden, at medium distance seen from the side: a worker black garden ant (Lasius niger): glossy dark black-brown body, exactly three body parts (head, thorax, abdomen) joined by a narrow waist, exactly six legs attached to the thorax, three on each side, a pair of elbowed antennae, small dark eyes, no wings is walking away from the entrance carrying a dead ant of the same kind in its jaws (the dead ant intact, still, legs folded) toward a tiny neat pile of small crumbs and husks a short way off, a couple more black ants near the entrance, centered horizontally, soft golden light, softly blurred background.",
+   "aday": 3,
+   "not": "Yuva girişi, ölü taşıyan işçi çöp yığınına gidiyor. 6 bacak, ölü karınca bütün. Yaralı/kanlı ya da fazladan karınca çoksa RET. RİSKLİ."
+  },
+  {
+   "ad": "karinca_koku_yakin",
+   "oran": "16:9",
+   "istem": "Close-up macro seen from the side of a worker black garden ant (Lasius niger): glossy dark black-brown body, exactly three body parts (head, thorax, abdomen) joined by a narrow waist, exactly six legs attached to the thorax, three on each side, a pair of elbowed antennae, small dark eyes, no wings, its elbowed antennae gently touching the body of a dead ant of the same kind that lies still on a pale stone surface, only these two ants in the scene, the head and antennae of the living ant clearly in focus, centered horizontally, soft warm light, soft blurred background, gentle documentary tone, nothing bloody.",
+   "aday": 3,
+   "not": "Anten ölü karıncaya değiyor (koklama). İKİ karınca; canlıda 6 bacak, dirsekli anten. Ölü sağlam. RİSKLİ."
+  },
+  {
+   "ad": "yag_bozunma_sema",
+   "oran": "16:9",
+   "istem": "Abstract 3D science scene on a smooth dark glass surface: large glossy golden oil droplets in the center slowly breaking into many smaller glowing amber particles that drift apart, soft translucent blue glass shapes and teal light lines in the background, clean cinematic lighting, nothing else in the picture, completely bare clean surface.",
+   "aday": 1,
+   "not": "Oleik/linoleik asit şeması; hayvan yok, yazı/formül yok, et/pembe yok."
+  },
+  {
+   "ad": "karinca_iki_isaret",
+   "oran": "16:9",
+   "istem": "On a flat pale stone in soft daylight, seen from the side at medium distance, two different small ants standing next to each other facing each other: on the left a worker black garden ant (Lasius niger): glossy dark black-brown body, exactly three body parts (head, thorax, abdomen) joined by a narrow waist, exactly six legs attached to the thorax, three on each side, a pair of elbowed antennae, small dark eyes, no wings, on the right an Argentine ant worker (Linepithema humile): small smooth uniformly medium-brown body, exactly three body parts (head, thorax, abdomen) with a narrow waist, exactly six legs, three on each side, a pair of elbowed antennae, no wings, both with antennae raised, both fully inside the frame and centered as a pair, softly blurred background.",
+   "aday": 3,
+   "not": "İki farklı karınca yan yana: siyah (sol) ve açık kahverengi Arjantin karıncası (sağ). Her birinde 6 bacak, dirsekli anten. RİSKLİ (12 bacak)."
+  },
+  {
+   "ad": "arjantin_karincasi",
+   "oran": "16:9",
+   "istem": "Close side view of an Argentine ant worker (Linepithema humile): small smooth uniformly medium-brown body, exactly three body parts (head, thorax, abdomen) with a narrow waist, exactly six legs, three on each side, a pair of elbowed antennae, no wings, standing on a pale stone surface, centered horizontally and fully inside the frame, small dark eyes, soft warm light, softly blurred garden background.",
+   "aday": 2,
+   "not": "Arjantin karıncası: küçük, düz açık-orta kahverengi, parlak değil. 6 bacak, dirsekli anten. Siyah çizildiyse ya da sarımsı saydamsa RET (diğer türlerle karışmasın)."
+  },
+  {
+   "ad": "ates_karincasi",
+   "oran": "16:9",
+   "istem": "Close side view of a red fire ant worker (Solenopsis): reddish-amber head and thorax with a darker brown abdomen, exactly three body parts, a narrow waist with two small bumps, exactly six legs, three on each side, a pair of elbowed antennae, no wings, standing on dry brown soil beside a few blades of grass in warm sunlight, centered horizontally and fully inside the frame, the narrow waist with its two small bumps visible, soft warm light, softly blurred background, no person.",
+   "aday": 3,
+   "not": "Ateş karıncası: kırmızımsı-kehribar baş-göğüs, koyu karın, bel çift yumrulu. 6 bacak. Siyahsa ya da sarımsı-saydamsa RET."
+  },
+  {
+   "ad": "derleme_masa",
+   "oran": "16:9",
+   "istem": "A wooden desk by a window with a neat stack of plain white printed papers without visible writing, a pair of reading glasses and a cup of tea, soft daylight, nobody in view, nothing written anywhere.",
+   "aday": 1,
+   "not": "Derleme/makale; yazı görünmemeli (kağıtlar boş). (13-ciyan'dan kopya, KABUL almıştı; yeniden üretilmez)"
+  },
+  {
+   "ad": "kirmizi_karincalar_yaprak",
+   "oran": "16:9",
+   "istem": "On a single large green leaf in soft daylight, seen from slightly above, two different reddish ants standing on the leaf: one slightly larger reddish-brown ant with a rounded body and long legs, and one smaller reddish-amber ant with a darker abdomen; each has exactly three body parts, exactly six legs, three on each side, and elbowed antennae; both fully inside the frame and centered, softly blurred background.",
+   "aday": 3,
+   "not": "İki farklı kırmızımsı karınca yaprakta (her kırmızı karınca ateş karıncası değil). Her biri 6 bacak. RİSKLİ (12 bacak)."
+  },
+  {
+   "ad": "sabun_su_el",
+   "oran": "16:9",
+   "istem": "A sink with a running tap: two clean hands with five fingers each washing a forearm with white soap foam under the water, then a small ice pack beside the sink, no face visible, bright bathroom light, plain white tiles.",
+   "aday": 1,
+   "not": "Sabun ve soğuk uygulama; deride yara/kızarıklık yok. (13-ciyan'dan kopya, KABUL almıştı; yeniden üretilmez)"
+  },
+  {
+   "ad": "saglik_kurulusu",
+   "oran": "16:9",
+   "istem": "A bright calm clinic reception: a wooden reception desk, white walls, a potted plant, a row of plain chairs, soft daylight from a large window, nobody in view, no signs.",
+   "aday": 1,
+   "not": "Sağlık kuruluşu; tabela/haç/logo yok, insan yok. (13-ciyan'dan kopya, KABUL almıştı; yeniden üretilmez)"
+  },
+  {
+   "ad": "acil_servis",
+   "oran": "16:9",
+   "istem": "A quiet hospital emergency corridor with a gurney and a plain curtain, bright white clean light, empty chairs, no people, no signs, no equipment screens showing writing.",
+   "aday": 1,
+   "not": "Acil servis; insan, yazı ve kan yok. (13-ciyan'dan kopya, KABUL almıştı; yeniden üretilmez)"
+  },
+  {
+   "ad": "cocuk_saglik",
+   "oran": "16:9",
+   "istem": "A bright pediatric waiting corner with small colorful wooden chairs, a low table with plain wooden toys and a soft rug, soft daylight, nobody in view, no signs, no writing.",
+   "aday": 1,
+   "not": "Çocuk risk grubu; çocuk/insan yok, yazı yok. (13-ciyan'dan kopya, KABUL almıştı; yeniden üretilmez)"
+  },
+  {
+   "ad": "hekim",
+   "oran": "16:9",
+   "istem": "A calm doctor's consultation room seen from behind both people: a doctor in a white coat sitting at a wooden desk facing a patient who sits opposite, only backs and shoulders visible, no faces, a plain wall, a potted plant, warm soft window light.",
+   "aday": 1,
+   "not": "Hekim sahnesi; yüz yok, yazı yok, haç/logo yok. (13-ciyan'dan kopya, KABUL almıştı; yeniden üretilmez)"
+  },
+  {
+   "ad": "kralice_oda",
+   "oran": "16:9",
+   "istem": "Inside a small round earthen chamber underground, a cutaway view lit by a soft warm glow: in the center, alone, a black garden ant queen (Lasius niger): much larger than a worker, glossy black-brown, a large smooth swollen abdomen, a big rounded thorax with two tiny bare scars where the wings once were, no wings at all, exactly six legs, three on each side, a pair of elbowed antennae, three body parts joined by a narrow waist, resting in the middle of the bare chamber floor, the chamber walls are smooth damp dark-brown soil, only the queen is in the chamber, centered horizontally and fully inside the frame, soft warm light, clean and simple, no beads, no eggs, no pink flesh slab.",
+   "aday": 3,
+   "not": "Kara bahçe karıncası KRALİÇESİ yuvayı kurarken tek başına. Kanat YOK (iki küçük kanat izi), iri karınlı, siyah, 6 bacak. Kanatlıysa ya da firavun gibi sarımsıysa RET. Yumurta/boncuk/pembe et olmamalı."
+  },
+  {
+   "ad": "kralice_zayif",
+   "oran": "16:9",
+   "istem": "Inside a small round earthen chamber underground, a cutaway view lit by a soft warm glow: in the center a black garden ant queen (Lasius niger): much larger than a worker, glossy black-brown, a large smooth swollen abdomen, a big rounded thorax with two tiny bare scars where the wings once were, no wings at all, exactly six legs, three on each side, a pair of elbowed antennae, three body parts joined by a narrow waist, now noticeably thinner, with a slim small abdomen, next to her a few tiny pale larvae and cocoons and three small newly hatched worker ants (small glossy black ants, each with six legs and elbowed antennae), the queen centered horizontally and fully inside the frame, soft warm light, clean and simple, no pink flesh slab.",
+   "aday": 3,
+   "not": "Zayıflamış kraliçe (küçük, ince karın) + yanında 3 küçük yeni işçi ve birkaç pupa. Kanat yok. RİSKLİ (çok karınca)."
+  },
+  {
+   "ad": "kralice_yasli",
+   "oran": "16:9",
+   "istem": "Inside a roomy earthen nest chamber underground, a cutaway view lit by a soft warm glow: in the center a black garden ant queen (Lasius niger): much larger than a worker, glossy black-brown, a large smooth swollen abdomen, a big rounded thorax with two tiny bare scars where the wings once were, no wings at all, exactly six legs, three on each side, a pair of elbowed antennae, three body parts joined by a narrow waist, calm and large, surrounded by several small glossy black worker ants (six legs, elbowed antennae each) who stand around her tending her, the queen centered horizontally and fully inside the frame, soft warm light, clean and simple, no pink flesh slab.",
+   "aday": 3,
+   "not": "Yaşlı/uzun yaşayan kraliçe, çevresinde işçiler; kanat yok, 6 bacak. RİSKLİ (çok karınca)."
+  },
+  {
+   "ad": "firavun_koloni",
+   "oran": "16:9",
+   "istem": "A cutaway view of a small warm nest chamber in a wall cavity, soft warm glow: in the middle a group of many tiny pale translucent Pharaoh ants (yellowish-amber workers) with three slightly larger plump pale queens standing among them, each ant with three body parts, six legs and elbowed antennae, simple tiny ants, the group centered horizontally and fully inside the frame, soft warm light, clean and simple, no pink flesh slab.",
+   "aday": 3,
+   "not": "Firavun karıncası kolonisi: çok sayıda küçük sarımsı işçi, aralarında 3 biraz iri kraliçe. Küçük/basit karıncalar; tek tek bacak sayısı ikincil ama siyah ya da dev karınca varsa RET. RİSKLİ."
+  },
+  {
+   "ad": "firavun_bolunme",
+   "oran": "16:9",
+   "istem": "Seen from slightly above at medium distance, a small group of tiny pale translucent Pharaoh ants (yellowish-amber, three body parts, six legs, elbowed antennae each) walking away in a line along a baseboard carrying tiny pale larvae in their jaws toward a new dark crack at the right, while a few others stay behind near the old crack at the left, the line passes through the center of the frame, soft indoor light, plain softly blurred wall background.",
+   "aday": 3,
+   "not": "Koloni bölünüyor: bir grup larva taşıyarak yeni çatlağa gidiyor. Küçük sarımsı karıncalar. Sıra ortadan geçmeli."
+  },
+  {
+   "ad": "pencere_kanatli",
+   "oran": "16:9",
+   "istem": "A sunny windowsill inside a cozy home with a plain white curtain, soft window light, on the sill a few small winged ants (dark brown, with transparent wings folded back, each with six legs and elbowed antennae) walking, centered horizontally, the ants small in the frame but clearly winged, softly blurred room behind.",
+   "aday": 3,
+   "not": "Pencere eşiğinde birkaç kanatlı karınca. Kanatlar saydam, 4 kanat; hepsi karınca (ince bel, dirsekli anten). RİSKLİ."
+  },
+  {
+   "ad": "kanatli_karinca_yakin",
+   "oran": "16:9",
+   "istem": "Close side view of a winged ant: an ant body with a narrow waist and elbowed antennae, with four transparent veined wings (two pairs, the front pair longer than the hind pair) lying back over the abdomen, exactly six legs, a dark brown flying ant standing on a green leaf, its four transparent wings with fine veins lying back over its body, the narrow waist and elbowed antennae visible, centered horizontally and fully inside the frame, soft daylight, softly blurred background.",
+   "aday": 3,
+   "not": "Kanatlı karınca yakın: 4 saydam kanat (2 çift, öndekiler uzun), ince bel, dirsekli anten, 6 bacak. Kanat sayısı 2 ya da 6 ise, termit/sinek gibiyse RET. RİSKLİ."
+  },
+  {
+   "ad": "kralice_kanat_doker",
+   "oran": "16:9",
+   "istem": "On bare damp soil in soft light, seen from the side at medium distance, a black garden ant queen (Lasius niger): much larger than a worker, glossy black-brown, a large smooth swollen abdomen, a big rounded thorax with two tiny bare scars where the wings once were, no wings at all, exactly six legs, three on each side, a pair of elbowed antennae, three body parts joined by a narrow waist, standing and beginning to dig, and on the soil right beside her two separate small shed transparent wings lie flat, centered horizontally and fully inside the frame, soft warm light, softly blurred soil background.",
+   "aday": 3,
+   "not": "Kraliçe çiftleşme sonrası kanatlarını döküyor: kendi kanatsız, yanında yerde iki kopmuş saydam kanat. Kanatlı kraliçe çizildiyse RET."
+  },
+  {
+   "ad": "termit_isci_yakin",
+   "oran": "16:9",
+   "istem": "Close side view macro of a termite worker: soft pale cream-white body with a rounded head, no narrow waist (thorax and abdomen join broadly in one soft oblong body), exactly six short legs, three on each side, a pair of short straight antennae made of tiny round beads with no elbow, no wings, on a piece of old pale wood, centered horizontally and fully inside the frame, the broad soft waistless body and the short bead-like straight antennae clearly visible, soft warm light, softly blurred background.",
+   "aday": 3,
+   "not": "Termit işçisi: krem-beyaz yumuşak, kalın bel (ince bel YOK), antenler düz ve boncuklu (dirsek YOK), 6 kısa bacak. Karınca gibi çizildiyse RET (videonun ana ayrımı bu)."
+  },
+  {
+   "ad": "karinca_termit_kiyas",
+   "oran": "16:9",
+   "istem": "Seen from the side on a flat pale surface in soft daylight, two small animals side by side facing each other, centered as a pair: on the left a worker black garden ant (Lasius niger): glossy dark black-brown body, exactly three body parts (head, thorax, abdomen) joined by a narrow waist, exactly six legs attached to the thorax, three on each side, a pair of elbowed antennae, small dark eyes, no wings with its narrow waist and elbowed antennae clearly visible; on the right a termite worker: soft pale cream-white body with a rounded head, no narrow waist (thorax and abdomen join broadly in one soft oblong body), exactly six short legs, three on each side, a pair of short straight antennae made of tiny round beads with no elbow, no wings with its broad soft body without a narrow waist and its straight bead-like antennae clearly visible; both fully inside the frame, softly blurred background.",
+   "aday": 3,
+   "not": "Karınca (sol, ince bel + dirsekli anten) ve termit (sağ, kalın bel + boncuk anten) yan yana. İkisi birbirine benzer çizildiyse RET. RİSKLİ (12 bacak)."
+  },
+  {
+   "ad": "bahce_genel",
+   "oran": "16:9",
+   "istem": "A sunny green garden early in the morning with a rose bush, a small vegetable bed, a low stone border and a wooden fence, warm light, dew on the leaves, calm and welcoming, no people, no animals.",
+   "aday": 1,
+   "not": "Genel bahçe; hayvan/insan yok."
+  },
+  {
+   "ad": "yaprak_biti_karinca",
+   "oran": "16:9",
+   "istem": "On a green rose stem in soft daylight, seen from the side at medium distance, a group of small green aphids (soft round pear-shaped bodies, six legs each) clustered on the stem and a worker black garden ant (Lasius niger): glossy dark black-brown body, exactly three body parts (head, thorax, abdomen) joined by a narrow waist, exactly six legs attached to the thorax, three on each side, a pair of elbowed antennae, small dark eyes, no wings standing next to them gently touching one aphid with its antennae, at the far end of the stem a small red ladybird with black spots rests on a leaf, the ant centered horizontally and fully inside the frame, softly blurred garden background.",
+   "aday": 3,
+   "not": "Karınca yaprak bitini okşuyor; arkada uğur böceği. Karınca siyah, 6 bacak; bitler yeşil, küçük. RİSKLİ (çok böcek)."
+  },
+  {
+   "ad": "ortak_mide",
+   "oran": "16:9",
+   "istem": "Extreme close-up macro of two black garden ants (Lasius niger): glossy dark black-brown body, exactly three body parts (head, thorax, abdomen) joined by a narrow waist, exactly six legs attached to the thorax, three on each side, a pair of elbowed antennae, small dark eyes, no wings facing each other head to head, one passing a shiny droplet of liquid mouth to mouth to the other, their elbowed antennae touching, exactly two ants, the pair centered horizontally and fully inside the frame, soft warm light, softly blurred background.",
+   "aday": 3,
+   "not": "Ağızdan ağıza besin paylaşımı (trofalaksi): iki siyah karınca yüz yüze, bir damla sıvı. Tam 2 karınca; bacaklar 6'şar. RİSKLİ."
+  },
+  {
+   "ad": "neglectus_seker",
+   "oran": "16:9",
+   "istem": "On a pale kitchen counter in soft daylight, seen from the side at medium distance, a worker dark brown-black ant (Lasius neglectus: dark glossy body, exactly three body parts, narrow waist, exactly six legs, three on each side, elbowed antennae, no wings) standing beside a few spilled white sugar grains and a small drop of syrup, centered horizontally and fully inside the frame, softly blurred kitchen background.",
+   "aday": 2,
+   "not": "Lasius neglectus: koyu kahverengi-siyah, evde şekere gelmiş. 6 bacak, dirsekli anten. Kırıntı/şeker; ambalaj yazısı yok."
+  },
+  {
+   "ad": "anadolu_manzara",
+   "oran": "16:9",
+   "istem": "A wide cinematic view of rolling Anatolian hills with a small town of flat-roofed houses in the distance, a winding road, warm afternoon light and scattered clouds, no text.",
+   "aday": 1,
+   "not": "Türkiye'de yerler; harita değil manzara, yazı yok. (13-ciyan'dan kopya, KABUL almıştı; yeniden üretilmez)"
+  },
+  {
+   "ad": "iki_tur_tezgah",
+   "oran": "16:9",
+   "istem": "On a pale kitchen counter in soft morning light, seen from the side at medium distance, two ants of clearly different kinds not touching each other: on the left a tiny pale translucent yellowish a tiny worker Pharaoh ant (Monomorium pharaonis) worker with six legs and elbowed antennae, on the right a larger glossy black ant with six legs and elbowed antennae, a few breadcrumbs between them, both fully inside the frame and centered as a pair, softly blurred kitchen behind.",
+   "aday": 3,
+   "not": "Mutfakta iki farklı karınca: küçük sarımsı (sol) ve iri siyah (sağ). 6'şar bacak. RİSKLİ."
+  },
+  {
+   "ad": "kent_ev_pencere",
+   "oran": "16:9",
+   "istem": "A Turkish town apartment seen from across the street at golden hour: flat-roofed buildings with balconies, a mild blue sky, flowerpots on a balcony, window shutters, no signs and no text, no people.",
+   "aday": 1,
+   "not": "Türkiye'de kent evleri; tabela/yazı yok."
+  },
+  {
+   "ad": "firavun_banyo",
+   "oran": "16:9",
+   "istem": "On a clean white bathroom sink edge and wall tiles in soft light, at medium distance, a couple of tiny a tiny worker Pharaoh ant (Monomorium pharaonis) workers: small pale translucent yellowish ants with six legs and elbowed antennae walking along the edge of the sink near a bar of soap, the nearest ant centered horizontally, softly blurred bathroom behind, no people.",
+   "aday": 2,
+   "not": "Banyoda küçük sarımsı karıncalar. Sade; yazı yok. RİSKLİ değil ama sarımsı-saydam kalmalı."
+  },
+  {
+   "ad": "isitmali_bina_kis",
+   "oran": "16:9",
+   "istem": "A multi-story apartment building on a snowy winter dusk with many warm lit windows glowing, a radiator visible behind one window, snow on the street and rooftops, blue twilight sky, cozy contrast of cold outside and warm inside, no text, no signs, no people, no animals.",
+   "aday": 1,
+   "not": "Isıtmalı bina; kış akşamı. Hayvan yok; yazı yok."
+  },
+  {
+   "ad": "ev_genel",
+   "oran": "16:9",
+   "istem": "A cozy stone house with a small garden at dusk, a warm lit window, a wooden gate and flowerbeds, calm and welcoming, no people, no animals.",
+   "aday": 1,
+   "not": "Genel ev sahnesi; yazı/tabela yok. (13-ciyan'dan kopya, KABUL almıştı; yeniden üretilmez)"
+  },
+  {
+   "ad": "karinca_ahsap_toz",
+   "oran": "16:9",
+   "istem": "Close side view of a large worker black ant (Lasius niger): glossy dark black-brown body, exactly three body parts (head, thorax, abdomen) joined by a narrow waist, exactly six legs attached to the thorax, three on each side, a pair of elbowed antennae, small dark eyes, no wings, standing on a wooden window frame, beside it a small neat pile of fine pale sawdust, soft daylight, centered horizontally and fully inside the frame, softly blurred room behind.",
+   "aday": 2,
+   "not": "Ahşap kasada iri siyah karınca ve talaş yığını (yapıya zarar simgesi). 6 bacak. Kemirme/delik abartısı yok."
+  },
+  {
+   "ad": "kapali_kaplar",
+   "oran": "16:9",
+   "istem": "A tidy kitchen shelf and clean counter in soft daylight: clear airtight jars with lids holding flour, sugar and dry pasta, a covered pet food container next to a pet bowl, a small brush and dustpan on the clean counter, spotless surface with no crumbs, no labels, no text, no people, no animals.",
+   "aday": 1,
+   "not": "Kapalı kaplar, temiz tezgâh, mama kabı; etiket/yazı yok."
+  },
+  {
+   "ad": "catlak_kapat",
+   "oran": "16:9",
+   "istem": "A close view of a white wall base where a clean bead of white sealant fills a narrow gap between the wall and the floor tile, a plain sealant tube and a small putty knife lying beside it, a potted plant standing a little away from the wall, soft daylight, no hands, no people, no text on the tube.",
+   "aday": 1,
+   "not": "Çatlak kapatma: dolgu hattı + boş tüp (yazı yok); el yok."
+  },
+  {
+   "ad": "duvar_dibi_sira",
+   "oran": "16:9",
+   "istem": "A pale wall base in soft indoor light at medium distance: a thin stream of tiny ants (small simple ants with six legs and elbowed antennae each) emerging from a narrow gap in the wall and walking along the baseboard, the stream centered in the frame, softly blurred room behind, no text.",
+   "aday": 2,
+   "not": "Duvar dibinden çıkan ince karınca sırası. Karıncalar küçük; renk açık-koyu serbest ama siyah dev karınca olmasın."
+  },
+  {
+   "ad": "kis_pencere",
+   "oran": "16:9",
+   "istem": "A cozy warm indoor room seen next to a window, outside a snowy garden under a grey winter sky, a radiator under the window, warm lamp light, nobody in the room.",
+   "aday": 1,
+   "not": "Kış/ev; hayvan yok. (13-ciyan'dan kopya, KABUL almıştı; yeniden üretilmez)"
+  },
+  {
+   "ad": "kapak_bos_yol",
+   "oran": "16:9",
+   "istem": "Full-frame thumbnail composition, no black bars: on a plain smooth pale tan surface in soft light, at medium distance seen from the side, in the left 50 percent of the frame two tiny a tiny worker Pharaoh ant (Monomorium pharaonis) workers meet head to head with their antennae touching, one of them turning back (small pale translucent yellowish ants with three body parts, six legs and elbowed antennae each), they are sharp and clearly visible; the right half of the frame is one plain softly blurred smooth warm tan surface, completely empty and smooth for text, nothing drawn on the surface.",
+   "aday": 3,
+   "not": "Kapak A (BURASI BOŞ). Konum 'sag': yazı SAĞDA, karıncalar SOLDA. İki firavun karıncası karşılaşıyor, biri dönüyor; sağ yarı boş ve düz. Karıncalar yüze/yazı alanına taşmasın. Sarımsı olmalı; yol çizgisi, yazı yok."
+  },
+  {
+   "ad": "kapak_kralice",
+   "oran": "16:9",
+   "istem": "Full-frame thumbnail composition, no black bars: the whole left 45 percent of the frame is one plain softly blurred dark warm-brown earthen wall, smooth and empty for text; in the right 55 percent, in a small earthen chamber underground, a black garden ant queen (Lasius niger): much larger than a worker, glossy black-brown, a large smooth swollen abdomen, a big rounded thorax with two tiny bare scars where the wings once were, no wings at all, exactly six legs, three on each side, a pair of elbowed antennae, three body parts joined by a narrow waist, alone, seen from the side, sharp and clearly visible, with a few small round white eggs on the soil next to her, warm glow, calm and not scary.",
+   "aday": 3,
+   "not": "Kapak B (YEMEDEN YAŞIYOR). Konum 'sol': yazı SOLDA, kraliçe SAĞDA. Kanatsız (iki küçük izli), iri karınlı, siyah; yanında birkaç beyaz yumurta. Kanatlıysa/fazla bacak varsa RET. Yazıya taşmasın."
+  },
+  {
+   "ad": "kapak_igne",
+   "oran": "16:9",
+   "istem": "Full-frame thumbnail composition, no black bars: the whole left 45 percent of the frame is one plain softly blurred warm kitchen background, smooth and empty for text; in the right 55 percent, on a kitchen counter at medium-close distance seen from the side, one single a tiny worker Pharaoh ant (Monomorium pharaonis): small slender body in pale translucent yellowish-amber with a slightly darker reddish-brown tip of the abdomen, exactly three body parts (head, thorax, abdomen) joined by a thin narrow waist, exactly six thin legs attached to the thorax, three on each side, a pair of elbowed antennae with a long first segment bent like an elbow, small dark eyes, no wings, sharp and clearly visible with its narrow waist and elbowed antennae, a very tiny crumb nearby, soft morning light, calm and not scary, no wound, no blood.",
+   "aday": 3,
+   "not": "Kapak C (İĞNESİ ÇALIŞMAZ). Konum 'sol': yazı SOLDA, karınca SAĞDA. Firavun karıncası; 3 bölüm, 6 bacak, dirsekli anten. Karın ucunda iğne/sivri uç çizilmemeli. Anten yazıya binmesin."
+  }
+ ]
+}

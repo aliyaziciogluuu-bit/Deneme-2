@@ -20,12 +20,18 @@
     {
      "yazi": "Karıncanın ölüyü taşıması bir temizlik davranışı; hastalığın koloniye yayılmasını önlüyor.",
      "gorsel": "karinca_olu_tasir",
-     "x": 0.5
+     "x": 0.5,
+     "klip": "olu_tasir_k",
+     "kx": 0.5,
+     "aw": 0.6,
+     "ay": 0.55
     },
     {
      "yazi": "Karıncalar canlıyla ölüyü kokudan ayırıyor.",
      "gorsel": "karinca_koku_yakin",
-     "x": 0.5
+     "x": 0.5,
+     "aw": 0.6,
+     "ay": 0.55
     },
     {
      "yazi": "Bazı deneylerde, yağlar bozunurken çıkan oleik ve linoleik asidin bu davranışı başlattığı bulunmuş.",
@@ -41,7 +47,9 @@
     {
      "yazi": "Arjantin karıncasında tersi oluyor: canlıya özgü kokunun yokluğu, ölü taşımayı başlatıyor.",
      "gorsel": "arjantin_karincasi",
-     "x": 0.5
+     "x": 0.5,
+     "aw": 0.6,
+     "ay": 0.55
     },
     {
      "yazi": "Tam videosu kanalımızda.",
@@ -71,12 +79,18 @@
     {
      "yazi": "Avrupa'da yaygın kara bahçe karıncasının kraliçesi yuvayı kurarken yemek yemiyor; kanat kaslarının proteinini sindirerek yaşıyor.",
      "gorsel": "kralice_oda",
-     "x": 0.5
+     "x": 0.5,
+     "klip": "kralice_oda_k",
+     "kx": 0.5,
+     "aw": 0.6,
+     "ay": 0.55
     },
     {
      "yazi": "İlk işçiler çıktığında kraliçe, vücut ağırlığının yaklaşık yarısını kaybetmiş oluyor.",
      "gorsel": "kralice_zayif",
-     "x": 0.5
+     "x": 0.5,
+     "aw": 0.6,
+     "ay": 0.55
     },
     {
      "yazi": "Bu kraliçe en az on dokuz yıl yaşayabiliyor.",
@@ -122,12 +136,18 @@
     {
      "yazi": "Karınca ısırabilir; birçok tür ayrıca sokuyor ya da kimyasal püskürtüyor.",
      "gorsel": "karinca_yakin_isirik",
-     "x": 0.5
+     "x": 0.5,
+     "klip": "karinca_yakin_k",
+     "kx": 0.5,
+     "aw": 0.6,
+     "ay": 0.55
     },
     {
      "yazi": "Vikipedi'ye göre evlerde sorun çıkaran firavun karıncasının iğnesi işlevsiz.",
      "gorsel": "firavun_karincasi_yakin",
-     "x": 0.5
+     "x": 0.5,
+     "aw": 0.6,
+     "ay": 0.55
     },
     {
      "yazi": "Bazı kişiler ateş karıncası zehrine alerji geliştirebiliyor.",

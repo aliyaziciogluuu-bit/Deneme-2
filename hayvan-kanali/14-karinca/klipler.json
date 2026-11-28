@@ -1,0 +1,60 @@
+{
+ "model": "wan",
+ "not": "Model: Wan 2.2 i2v fast (720p, 5 sn) ≈ 0,11 $/klip; 9 klip = 0.99 $. Bacak hareketi bilerek istenir (Wan'ın güçlü yanı); her kliple her 0,3 sn bacak sayısı (6), 3 gövde bölümü, fazladan uzuv ve ölü karıncanın şekli taranır. Yalnızca konuşulan eylemi gösteren cümlelere klip konur. avlu-gorsel-denetci KABUL vermeden klip üretilmez; görsel RET/değişirse klip istemi de yeniden okunur. Shorts ilk kareleri: s1 olu_tasir_k, s2 kralice_oda_k, s3 karinca_yakin_k.",
+ "klipler": [
+  {
+   "ad": "tezgah_tek_k",
+   "gorsel": "tezgah_tek_karinca",
+   "sure": 5,
+   "istem": "The tiny ant walks slowly forward along the counter in a smooth alternating gait on its six legs, its elbowed antennae flicking gently up and down, soft window light stays steady. Static camera, gentle natural motion only, nothing new appears, the animal keeps exactly three body parts and exactly six legs at all times, 3D animation style preserved."
+  },
+  {
+   "ad": "tezgah_sira_k",
+   "gorsel": "tezgah_sira",
+   "sure": 5,
+   "istem": "The line of tiny ants marches steadily along the line toward the crumb, their legs moving in a smooth alternating walk and their antennae flicking, the line keeps its shape. Static camera, gentle natural motion only, nothing new appears, the animal keeps exactly three body parts and exactly six legs at all times, 3D animation style preserved."
+  },
+  {
+   "ad": "karinca_yakin_k",
+   "gorsel": "karinca_yakin_isirik",
+   "sure": 5,
+   "istem": "The ant slowly turns its head a little, its elbowed antennae flick gently and its jaws slowly open and close once on the crumb. Static camera, gentle natural motion only, nothing new appears, the animal keeps exactly three body parts and exactly six legs at all times, 3D animation style preserved."
+  },
+  {
+   "ad": "kasif_yol_k",
+   "gorsel": "kasif_karinca_yol",
+   "sure": 5,
+   "istem": "The lead ant walks forward steadily on its six legs with antennae tapping the tile while the short line of ants follows behind it. Static camera, gentle natural motion only, nothing new appears, the animal keeps exactly three body parts and exactly six legs at all times, 3D animation style preserved."
+  },
+  {
+   "ad": "col_k",
+   "gorsel": "col_karincasi",
+   "sure": 5,
+   "istem": "The long-legged desert ant runs quickly across the sand, its six stilt-like legs moving in a smooth alternating gait, its antennae steady, tiny sand grains puff softly. Static camera, gentle natural motion only, nothing new appears, the animal keeps exactly three body parts and exactly six legs at all times, 3D animation style preserved."
+  },
+  {
+   "ad": "olu_tasir_k",
+   "gorsel": "karinca_olu_tasir",
+   "sure": 5,
+   "istem": "The living ant walks slowly and steadily forward on its six legs while carrying the still dead ant in its jaws, the dead ant stays curled and motionless and swings very slightly. Static camera, gentle natural motion only, nothing new appears, the animal keeps exactly three body parts and exactly six legs at all times, 3D animation style preserved."
+  },
+  {
+   "ad": "kralice_oda_k",
+   "gorsel": "kralice_oda",
+   "sure": 5,
+   "istem": "The queen ant rests in the chamber and slowly moves her elbowed antennae and shifts her weight slightly, soft warm light shimmers gently, tiny soil specks fall softly. Static camera, gentle natural motion only, nothing new appears, the animal keeps exactly three body parts and exactly six legs at all times, 3D animation style preserved."
+  },
+  {
+   "ad": "ortak_mide_k",
+   "gorsel": "ortak_mide",
+   "sure": 5,
+   "istem": "The two ants stay head to head, their antennae stroke each other gently and the shiny droplet passes slowly between their mouths. Static camera, gentle natural motion only, nothing new appears, the animal keeps exactly three body parts and exactly six legs at all times, 3D animation style preserved."
+  },
+  {
+   "ad": "firavun_bolunme_k",
+   "gorsel": "firavun_bolunme",
+   "sure": 5,
+   "istem": "The small group of tiny pale ants carries the larvae steadily along the baseboard toward the new crack, legs moving in a smooth alternating walk, the ones at the old crack wait still. Static camera, gentle natural motion only, nothing new appears, the animal keeps exactly three body parts and exactly six legs at all times, 3D animation style preserved."
+  }
+ ]
+}
