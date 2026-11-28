@@ -6,9 +6,6 @@
     {
      "gorsel": "g_solucan_kurek",
      "klip": "g_kurekte_kivrilir"
-    },
-    {
-     "gorsel": "g_solucan_toprak"
     }
    ]
   },
@@ -29,9 +26,6 @@
     {
      "gorsel": "g_halka_yakin",
      "klip": "g_halka_kayar"
-    },
-    {
-     "gorsel": "g_solucan_toprak"
     }
    ]
   },
@@ -39,10 +33,17 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "g_klitellum"
-    },
-    {
-     "gorsel": "g_halka_yakin"
+     "gorsel": "g_halka_yakin",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      0.6
+     ]
     }
    ]
   },
@@ -50,10 +51,17 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "g_klitellum"
-    },
-    {
-     "gorsel": "g_solucan_kurek"
+     "gorsel": "g_solucan_kurek",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      0.6
+     ]
     }
    ]
   },
@@ -61,11 +69,11 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "g_solucan_toprak",
-     "klip": "g_solucan_ilerler"
+     "gorsel": "g_halka_yakin",
+     "klip": "g_halka_kayar"
     },
     {
-     "gorsel": "g_klitellum"
+     "gorsel": "g_kurek_toprak"
     }
    ]
   },
@@ -74,10 +82,6 @@
    "gorseller": [
     {
      "gorsel": "g_bahce_don"
-    },
-    {
-     "gorsel": "g_solucan_toprak",
-     "klip": "g_solucan_ilerler"
     },
     {
      "gorsel": "g_solucan_kurek"

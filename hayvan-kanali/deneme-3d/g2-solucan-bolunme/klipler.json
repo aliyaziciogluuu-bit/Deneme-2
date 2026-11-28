@@ -2,12 +2,6 @@
  "model": "wan",
  "klipler": [
   {
-   "ad": "g_solucan_ilerler",
-   "gorsel": "g_solucan_toprak",
-   "sure": 5,
-   "istem": "The earthworm crawls slowly forward over the soil, its rings stretching and contracting in a smooth wave. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text."
-  },
-  {
    "ad": "g_kurekte_kivrilir",
    "gorsel": "g_solucan_kurek",
    "sure": 5,

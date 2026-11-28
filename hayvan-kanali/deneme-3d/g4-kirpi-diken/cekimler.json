@@ -27,11 +27,20 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "g_kirpi_top",
-     "klip": "g_top_nefes"
+     "gorsel": "g_diken_makro",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      0.6
+     ]
     },
     {
-     "gorsel": "g_diken_makro"
+     "gorsel": "g_kirpi_gece"
     }
    ]
   },
@@ -42,7 +51,7 @@
      "gorsel": "g_diken_makro"
     },
     {
-     "gorsel": "g_kirpi_top"
+     "gorsel": "g_kirpi_goz"
     }
    ]
   },
@@ -50,7 +59,7 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "g_diken_toprak"
+     "gorsel": "g_duvar_don"
     },
     {
      "gorsel": "g_kirpi_gece",

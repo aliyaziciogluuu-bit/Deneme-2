@@ -28,13 +28,6 @@
       "istem": "Anatolian garden in sunlight: a stone wall, flowering shrubs in pink and red, green lawn, blue sky, natural full colour, calm wide shot. Only a sunny garden, empty lawn.",
       "not": "Hayvansız; normal renk.",
       "aday": 1
-    },
-    {
-      "ad": "g_kopek_kos",
-      "oran": "9:16",
-      "istem": "Side view in a green sunlit garden: a realistic mixed-breed medium dog (short tan-brown coat with a white chest, softly folded ears, dark brown round eyes with a soft light reflection, black wet nose, natural dog muzzle, four legs) bounding forward on all four legs toward a red rubber ball ahead, ears flapping, mouth slightly open, realistic motion pose. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-      "not": "Köpek genel melez, kısa kahverengi tüy, beyaz göğüs, koyu kahve göz, siyah burun, 4 bacak. 4 bacak sayılmalı.",
-      "aday": 2
     }
   ],
   "not": "28 Kas: g_top_ton ve g_bahce_ton üretilmez; seçilen normal görselden renk filtresiyle (kırmızı-yeşil eksenini daraltan dikromat benzetimi) yerelde türetilir."
