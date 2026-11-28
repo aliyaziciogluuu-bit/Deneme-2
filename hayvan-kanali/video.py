@@ -553,7 +553,8 @@ def kapak(sahne: Sahne, yol: pathlib.Path, k=None):
     while k.get("kucuk") and kucuk.getlength(k["kucuk"]) + 44 > k.get("genislik", 580) + 60 and kucuk.size > 40:
         kucuk = ImageFont.truetype(YAZI_KALIN, kucuk.size - 2)  # alt etiket de hayvanın üstüne taşmasın
     renkler = [(255, 255, 255), (250, 204, 72)]
-    y = 360 - (len(k["buyuk"]) * buyuk.size * 1.02 + (kucuk.size + 24 if k.get("kucuk") else 0)) / 2
+    # "y": yazı bloğunun dikey merkezi (varsayılan 360); hayvan ortadaysa yazı üste/alta alınabilir (28 Kas, kış kapak C)
+    y = k.get("y", 360) - (len(k["buyuk"]) * buyuk.size * 1.02 + (kucuk.size + 24 if k.get("kucuk") else 0)) / 2
     for i, satir in enumerate(k["buyuk"]):
         x = 56 if sol else 1280 - 56 - buyuk.getlength(satir)
         ciz.text((x, y), satir, font=buyuk, fill=renkler[i % 2], stroke_width=8, stroke_fill=(0, 0, 0))

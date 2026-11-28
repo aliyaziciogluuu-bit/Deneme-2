@@ -128,10 +128,11 @@
  },
  "023": {
   "yazi": "Bazı yarasa dişileri sonbaharda çiftleşiyor, ama döllenmeyi kış sonuna erteliyor.",
-  "duyulan": "Bazı yarasa dişileri sonbaharda çiftleşiyor ama dörlenmeyi kış sonuna erteliyor.",
-  "hata": 1,
-  "sure": 4.42,
-  "uygun": true
+  "duyulan": "Bazı yarasa dişileri sonbaharda çiftleşiyor ama döllenmeyi kış sonuna erteliyor.",
+  "hata": 0,
+  "sure": 5.28,
+  "uygun": true,
+  "tek_basina": true
  },
  "024": {
   "yazi": "Saçağın altındaki yuva boş; peki kırlangıç şimdi nerede?",
@@ -240,10 +241,11 @@
  },
  "040": {
   "yazi": "Kara kurbağası kışı toprakta bir oyukta, bazen bodrumda, çoğu zaman kalabalık bir grupla geçiriyor.",
-  "duyulan": "Kara kurbağası kışı toprakta bir uyukta, bazen bodrumda çoğu zaman kalabalık bir grupla geçiriyor.",
-  "hata": 1,
-  "sure": 6.8,
-  "uygun": true
+  "duyulan": "Karakurbası kışı toprakta bir oyukta, bazen bodrumda çoğu zaman kalabalık bir grupla geçiriyor.",
+  "hata": 0,
+  "sure": 6.66,
+  "uygun": true,
+  "tek_basina": true
  },
  "041": {
   "yazi": "Kışın yılan görmek mümkün mü?",
@@ -389,10 +391,11 @@
  },
  "063": {
   "yazi": "Vikipedi'ye göre kargagillerin bir kısmı kışı soğuk bölgelerde, çoğu zaman gruplar hâlinde kalarak geçiriyor.",
-  "duyulan": "Wikipedia'ya göre kargagillerin bir kısmı kışı soğuk bölgelerde çoğu zaman kuruplar halinde kalarak geçiriyor.",
-  "hata": 1,
-  "sure": 6.84,
-  "uygun": true
+  "duyulan": "Wikipedia'ya göre kargagillerin bir kısmı kışı soğuk bölgelerde çoğu zaman gruplar halinde kalarak geçiriyor.",
+  "hata": 0,
+  "sure": 7.24,
+  "uygun": true,
+  "tek_basina": true
  },
  "064": {
   "yazi": "Kargalar, üreme dışındaki aylarda, özellikle kışın, iki yüzden on binlerce kuşa varan ortak tüneklerde toplanabiliyor.",
@@ -431,10 +434,11 @@
  },
  "069": {
   "yazi": "Kışın bahçende bir hayvan buldun; ilk soru, o hayvanın uyuyor mu yoksa zor durumda mı olduğu.",
-  "duyulan": "Kışın bahçende bir hayvan buldun. İlk soru o hayvanın uyuyor mu yoksa zor durumda mı oldu?",
-  "hata": 1,
-  "sure": 5.28,
-  "uygun": true
+  "duyulan": "Kışın bahçende bir hayvan buldun. İlk soru, o hayvanın uyuyor mu yoksa zor durumda mı olduğu?",
+  "hata": 0,
+  "sure": 6.46,
+  "uygun": true,
+  "tek_basina": true
  },
  "070": {
   "yazi": "Britanya'daki bir hayvan koruma derneğine göre yaprak, kütük ve kompost yığınlarında kirpi yatıyor olabilir.",
@@ -529,11 +533,12 @@
   "tek_basina": true
  },
  "086": {
-  "yazi": "Kirpiyi gereğinden uzun elde tutma; kutuya koyup bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış.",
-  "duyulan": "Kirpiği gereğinden uzun elde tutma, kutuya koyup bölgendeki doğa korumağı ve Milli Parklar Şube Müdürlüğüne danış.",
-  "hata": 1,
-  "sure": 6.5,
-  "uygun": true
+  "yazi": "Kirpi elinde uzun kalmasın; kutuya koyup bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış.",
+  "duyulan": "Kirpi elinde uzun kalmasın, kutuya koyup Bölgendeki Doğa Koruma ve Milli Parklar Şube Müdürlüğüne danış.",
+  "hata": 0,
+  "sure": 6.7,
+  "uygun": true,
+  "tek_basina": true
  },
  "088": {
   "yazi": "İşin bitince eldiveni çıkar ve ellerini yıka.",
@@ -627,11 +632,12 @@
   "uygun": true
  },
  "103": {
-  "yazi": "Sen kışın bahçende hangi komşuyu gördün, yörende ona ne derler? Yorumlara yaz.",
-  "duyulan": "Sen kışın bahçende hangi komşuyu gördün? Görende ona ne derler? Yorumlara yaz.",
-  "hata": 1,
-  "sure": 4.58,
-  "uygun": true
+  "yazi": "Sen kışın bahçende hangi komşuyu gördün, senin oralarda ona ne derler? Yorumlara yaz.",
+  "duyulan": "Sen kışın bahçende hangi komşuyu gördün, senin oralarda ona ne derler? Yorumlara yaz.",
+  "hata": 0,
+  "sure": 5.9,
+  "uygun": true,
+  "tek_basina": true
  },
  "104": {
   "yazi": "Avludaki Komşular'da, evinin çevresindeki yanlış tanınan komşuları anlatmaya devam edeceğiz.",
