@@ -73,7 +73,7 @@ class AdbHatasi(TvHatasi):
 
     def __init__(self, tur, mesaj, ayrinti=""):
         super().__init__(mesaj)
-        self.tur = tur  # "adb-yok", "kapali", "izin", "hata"
+        self.tur = tur  # "adb-yok", "adb-bozuk", "kapali", "izin", "hata"
         self.ayrinti = ayrinti  # ADB'nin kendi çıktısı (sorun gidermek için)
 
 
@@ -634,6 +634,13 @@ class Adb:
             raise AdbHatasi("adb-yok", "ADB kurulu değil. Termux'ta bir kez şunu çalıştırın: pkg install android-tools")
         try:
             r = subprocess.run([adb, *args], capture_output=True, timeout=zaman_asimi)
+            hata_metni = r.stderr.decode("utf-8", "replace")
+            if "CANNOT LINK EXECUTABLE" in hata_metni or "cannot locate symbol" in hata_metni:
+                # Termux'ta android-tools, güncellenmemiş eski kütüphanelerle kurulmuş
+                raise AdbHatasi("adb-bozuk", "Telefondaki ADB aracı çalışmıyor; Termux paketlerinin güncellenmesi gerekiyor.",
+                                re.sub(r"\s+", " ", hata_metni).strip()[:160])
+        except OSError as h:
+            raise AdbHatasi("adb-bozuk", "Telefondaki ADB aracı çalıştırılamadı.", str(h)[:160])
         except subprocess.TimeoutExpired:
             raise AdbHatasi("kapali", "TV, ADB bağlantısına yanıt vermedi.", "zaman aşımı: " + " ".join(args)[:80])
         if ikili:
@@ -2524,6 +2531,11 @@ const ADB_REHBER = {
     "Termux bildiriminde <b>Exit</b>'e basıp programı kapatın.",
     "Termux'u açıp şunu yapıştırın: <code>pkg install -y android-tools</code>",
     "Sonra <code>kumanda</code> yazıp programı yeniden başlatın ve bu sayfayı yenileyin.",
+  ]],
+  "adb-bozuk": ["Telefondaki ADB aracı eski Termux kütüphaneleriyle kurulmuş; Termux'u bir kez güncellemek gerekiyor.", [
+    "Termux'u açın; program çalışıyorsa önce <b>CTRL</b> sonra <b>C</b> ile durdurun.",
+    "Şunu yapıştırın: <code>pkg upgrade -y && pkg install -y android-tools</code> (birkaç dakika sürer; soru sorarsa Enter'a basın).",
+    "Bitince <code>kumanda</code> yazıp programı yeniden başlatın, bu sayfayı yenileyin ve <b>Tekrar dene</b>'ye basın.",
   ]],
   "kapali": ["TV'de bir kez <b>USB hata ayıklama</b>'yı açmak gerekiyor (kablo gerekmez, Wi-Fi üzerinden çalışır).", [
     "TV'de: <b>Ayarlar → Android ayarları → Cihaz Tercihleri → Hakkında</b>.",
