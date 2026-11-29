@@ -98,12 +98,13 @@ Kayıtlı renkler, sahneler, favori kanallar, IPTV listeleri/favorileri ve panel
 2. Termux'u açıp şu satırı yapıştırın ve Enter'a basın (kurulum birkaç dakika sürer, soru sorarsa Enter'a basın):
 
    ```
-   pkg update -y && pkg install -y python && curl -Lo ~/kumanda.py https://raw.githubusercontent.com/aliyaziciogluuu-bit/Deneme-2/ccr-b1258467-glc2dv/tv-kumanda/philips_kumanda.py && echo "alias kumanda='python ~/kumanda.py'" >> ~/.bashrc && python ~/kumanda.py
+   pkg upgrade -y && pkg install -y python android-tools && curl -Lo ~/kumanda.py https://raw.githubusercontent.com/aliyaziciogluuu-bit/Deneme-2/ccr-b1258467-glc2dv/tv-kumanda/philips_kumanda.py && python ~/kumanda.py
    ```
 
 3. Telefonun tarayıcısında `http://localhost:8000` adresini açın.
 
-Sonraki seferlerde Termux'u açıp yalnızca `kumanda` yazmanız yeterli.
+Program ilk açılışta `kumanda` komutunu kendisi kurar; sonraki seferlerde Termux'u açıp yalnızca `kumanda` yazmanız yeterli.
+(`pkg upgrade` önemlidir: atlanırsa ADB aracı eski kütüphanelerle kurulup "CANNOT LINK EXECUTABLE" hatası verebilir.)
 
 ### Ana ekrana tek dokunuşluk simge (Termux:Widget)
 

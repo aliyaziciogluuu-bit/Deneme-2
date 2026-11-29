@@ -3542,6 +3542,25 @@ def yeniden_baslat():
         os.execv(sys.executable, [sys.executable, BU_DOSYA] + sys.argv[1:])
 
 
+def termux_komutu_yaz():
+    """Termux'ta her yerden 'kumanda' yazınca programın açılması için $PREFIX/bin/kumanda komutu."""
+    yol = os.path.join(os.environ.get("PREFIX", "/usr"), "bin", "kumanda")
+    icerik = f"#!{os.path.join(os.environ.get('PREFIX', '/usr'), 'bin', 'sh')}\n" \
+             f'exec {shlex.quote(sys.executable)} {shlex.quote(BU_DOSYA)} "$@"\n'
+    try:
+        try:
+            with open(yol, encoding="utf-8") as f:
+                if f.read() == icerik:
+                    return
+        except OSError:
+            pass
+        with open(yol, "w", encoding="utf-8") as f:
+            f.write(icerik)
+        os.chmod(yol, 0o755)
+    except OSError:
+        pass
+
+
 def termux_kisayolu_yaz(port):
     """Termux:Widget için ana ekran kısayolu: program kapalıysa başlatır, sonra paneli tarayıcıda açar."""
     klasor = os.path.expanduser("~/.shortcuts")
@@ -3590,6 +3609,8 @@ def main():
 
     ip = yerel_ip()
     kisayol = termux_kisayolu_yaz(secenekler.port) if TERMUX else None
+    if TERMUX:
+        termux_komutu_yaz()
     print()
     print("  📺 Philips TV kumandası çalışıyor")
     print()
