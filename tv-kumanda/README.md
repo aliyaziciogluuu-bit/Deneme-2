@@ -36,12 +36,18 @@ Philips **Android TV / Google TV** için telefondan kullanılan kumanda ve Ambil
 
 ### Yalnızca Android telefonla (Termux)
 
-```
-pkg install python
-python philips_kumanda.py
-```
+1. **Termux**'u [F-Droid](https://f-droid.org/packages/com.termux/)'den kurun (Play Store'daki sürüm eskidir).
+2. Termux'u açıp şu satırı yapıştırın ve Enter'a basın (kurulum birkaç dakika sürer, soru sorarsa Enter'a basın):
 
-Sonra telefonun tarayıcısında `http://localhost:8000` adresini açın.
+   ```
+   pkg update -y && pkg install -y python && curl -Lo ~/kumanda.py https://raw.githubusercontent.com/aliyaziciogluuu-bit/Deneme-2/ccr-b1258467-glc2dv/tv-kumanda/philips_kumanda.py && echo "alias kumanda='python ~/kumanda.py'" >> ~/.bashrc && python ~/kumanda.py
+   ```
+
+3. Telefonun tarayıcısında `http://localhost:8000` adresini açın.
+
+Sonraki seferlerde Termux'u açıp yalnızca `kumanda` yazmanız yeterli.
+Program arka planda çalışırken Android'in onu kapatmaması için Termux bildirimindeki "Acquire wakelock"
+kendiliğinden açılır; ayrıca Ayarlar → Uygulamalar → Termux → Pil → **Kısıtlama yok** seçin.
 
 ### İlk eşleştirme (bir kez)
 

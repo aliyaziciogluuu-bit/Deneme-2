@@ -23,9 +23,11 @@ import ipaddress
 import json
 import os
 import random
+import shutil
 import socket
 import ssl
 import string
+import subprocess
 import sys
 import threading
 import time
@@ -68,6 +70,16 @@ class PhilipsTv:
         baglam = ssl.create_default_context()
         baglam.check_hostname = False
         baglam.verify_mode = ssl.CERT_NONE
+        # Eski (2016-2019) Philips TV'ler, yeni OpenSSL sürümlerinin varsayılan olarak reddettiği
+        # şifreleme ayarlarını kullanabilir; uyumluluk için gevşetilir.
+        try:
+            baglam.set_ciphers("DEFAULT:@SECLEVEL=0")
+        except ssl.SSLError:
+            pass
+        try:
+            baglam.minimum_version = ssl.TLSVersion.TLSv1
+        except (ValueError, AttributeError):
+            pass
         isleyiciler = [
             urllib.request.ProxyHandler({}),  # TV ev ağında; sistem proxy'sini atla
             urllib.request.HTTPSHandler(context=baglam),
@@ -976,11 +988,19 @@ def main():
         sys.exit(1)
 
     ip = yerel_ip()
+    termux = "com.termux" in os.environ.get("PREFIX", "")
+    if termux and shutil.which("termux-wake-lock"):
+        # Android'in programı arka planda uyutmaması için (uyku zamanlayıcısı buna bağlı)
+        subprocess.run(["termux-wake-lock"], check=False)
     print()
     print("  📺 Philips TV kumandası çalışıyor")
     print()
-    print(f"  Telefonun tarayıcısında açın:  http://{ip}:{secenekler.port}")
-    print(f"  Bu cihazda açmak için:         http://localhost:{secenekler.port}")
+    if termux:
+        print(f"  Telefonun tarayıcısında açın:  http://localhost:{secenekler.port}")
+        print("  Bu ekranı kapatabilirsiniz; program arka planda çalışmaya devam eder.")
+    else:
+        print(f"  Telefonun tarayıcısında açın:  http://{ip}:{secenekler.port}")
+        print(f"  Bu cihazda açmak için:         http://localhost:{secenekler.port}")
     print()
     if DURUM.eslesmis:
         print(f"  Eşleşmiş TV: {DURUM.ad} ({DURUM.tv.ip})")
@@ -993,6 +1013,8 @@ def main():
     except KeyboardInterrupt:
         print("\nKapatılıyor.")
         sunucu.server_close()
+        if termux and shutil.which("termux-wake-unlock"):
+            subprocess.run(["termux-wake-unlock"], check=False)
 
 
 if __name__ == "__main__":
