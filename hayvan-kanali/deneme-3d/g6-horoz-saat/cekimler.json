@@ -4,8 +4,17 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "g_horoz_cit",
-     "klip": "g_horoz_ot"
+     "gorsel": "g_horoz_goz",
+     "a": [
+      0.5,
+      0.5,
+      0.8
+     ],
+     "b": [
+      0.5,
+      0.5,
+      0.95
+     ]
     }
    ]
   },
@@ -21,7 +30,17 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "g_horoz_goz"
+     "gorsel": "g_horoz_goz",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.45,
+      0.75
+     ]
     }
    ]
   },
@@ -53,13 +72,13 @@
      "gorsel": "g_horoz_cit",
      "a": [
       0.5,
-      0.4,
+      0.3,
       0.6
      ],
      "b": [
       0.5,
-      0.4,
-      0.4
+      0.25,
+      0.45
      ]
     },
     {
@@ -95,8 +114,17 @@
      "gorsel": "g_gokyuzu"
     },
     {
-     "gorsel": "g_horoz_cit",
-     "klip": "g_horoz_ot"
+     "gorsel": "g_horoz_goz",
+     "a": [
+      0.5,
+      0.5,
+      0.95
+     ],
+     "b": [
+      0.5,
+      0.5,
+      0.8
+     ]
     }
    ]
   }
