@@ -26,6 +26,7 @@ import json
 import math
 import os
 import random
+import re
 import shlex
 import shutil
 import socket
@@ -357,6 +358,8 @@ class Durum:
         self.uyku_zamanlayici = None
         self.uygulama_onbellek = []
         self.kanal_onbellek = []
+        self.mac_listesi = []  # TV'nin ağ kartları; uyandırma (Wake-on-LAN) sinyali için
+        self.mac_denendi = 0
         self.bekleyen = None  # eşleştirmesi süren (tv, ad)
         self.yukle()
 
@@ -366,6 +369,7 @@ class Durum:
                 ayar = json.load(f)
             self.tv = PhilipsTv(ayar["adres"], ayar["cihaz_kimligi"], ayar["yetki_anahtari"])
             self.ad = ayar.get("ad", "Philips TV")
+            self.mac_listesi = [m for m in ayar.get("mac", []) if MAC_DESENI.match(str(m))]
             self.eslesmis = True
         except (OSError, ValueError, KeyError):
             pass
@@ -376,6 +380,7 @@ class Durum:
             "ad": self.ad,
             "cihaz_kimligi": self.tv.cihaz_kimligi,
             "yetki_anahtari": self.tv.yetki_anahtari,
+            "mac": self.mac_listesi,
         }
         with open(AYAR_DOSYASI, "w", encoding="utf-8") as f:
             json.dump(ayar, f, ensure_ascii=False, indent=2)
@@ -384,7 +389,7 @@ class Durum:
         self.uyku_iptal()
         EFEKT.durdur()
         self.tv, self.ad, self.eslesmis, self.uygulama_onbellek = None, "", False, []
-        self.kanal_onbellek = []
+        self.kanal_onbellek, self.mac_listesi = [], []
         try:
             os.remove(AYAR_DOSYASI)
         except OSError:
@@ -659,6 +664,115 @@ class Adb:
 ADB = Adb()
 
 
+def link_duzenle(url):
+    url = str(url).strip()
+    if not url:
+        raise TvHatasi("Bir bağlantı yapıştırın.")
+    eslesme = re.search(r"https?://\S+", url)  # paylaşılan metnin içindeki bağlantıyı bul
+    if eslesme:
+        url = eslesme.group(0)
+    elif not re.match(r"^[\w.-]+\.[a-z]{2,}(/\S*)?$", url, re.I):
+        raise TvHatasi("Bu bir web bağlantısına benzemiyor.")
+    else:
+        url = "https://" + url
+    if len(url) > 2000:
+        raise TvHatasi("Bağlantı çok uzun.")
+    # YouTube: kısa (youtu.be) ve Shorts bağlantılarını TV uygulamasının açtığı biçime çevir
+    yt = re.match(r"^https?://(?:www\.|m\.)?(?:youtu\.be/|youtube\.com/(?:shorts/|live/|embed/))([\w-]{6,})", url)
+    if yt:
+        url = "https://www.youtube.com/watch?v=" + yt.group(1)
+    return url
+
+
+PAKET_DESENI = re.compile(r"^[A-Za-z][A-Za-z0-9_]*(\.[A-Za-z0-9_]+)+$")
+KORUMALI_ONEKLER = (
+    "com.android.", "org.droidtv.", "com.tpvision.", "com.philips.", "com.google.android.gms",
+    "com.google.android.gsf", "com.google.android.tv", "com.google.android.leanbacklauncher",
+    "com.google.android.apps.tv.launcherx", "com.google.android.katniss", "com.google.android.backdrop",
+    "com.google.android.webview", "com.google.android.packageinstaller", "com.google.android.permissioncontroller",
+)
+
+
+def korumali_mi(paket):
+    return paket == "android" or paket.startswith(KORUMALI_ONEKLER)
+
+
+def bakim_durumu(tv):
+    cikti = ADB.kabuk(tv.ip, "df -k /data; echo ===; cat /proc/meminfo; echo ===; cat /proc/uptime")
+    parcalar = cikti.split("===")
+    sonuc = {"depolama": {"toplam": 0, "bos": 0}, "bellek": {"toplam": 0, "bos": 0}, "acik_kalma": 0}
+    try:
+        alanlar = parcalar[0].strip().splitlines()[-1].split()
+        sonuc["depolama"] = {"toplam": int(alanlar[1]) * 1024, "bos": int(alanlar[3]) * 1024}
+    except (IndexError, ValueError):
+        pass
+    bellek = dict(re.findall(r"^(\w+):\s+(\d+)", parcalar[1] if len(parcalar) > 1 else "", re.M))
+    if "MemTotal" in bellek:
+        sonuc["bellek"] = {
+            "toplam": int(bellek["MemTotal"]) * 1024,
+            "bos": int(bellek.get("MemAvailable", bellek.get("MemFree", 0))) * 1024,
+        }
+    try:
+        sonuc["acik_kalma"] = int(float(parcalar[2].split()[0]))
+    except (IndexError, ValueError):
+        pass
+    return sonuc
+
+
+def _uygulama_boyutlari(tv):
+    """`dumpsys diskstats` çıktısından paket → bayt (uygulama + veri + önbellek)."""
+    try:
+        cikti = ADB.kabuk(tv.ip, "dumpsys diskstats", zaman_asimi=30)
+    except AdbHatasi:
+        return {}
+
+    def liste(baslik):
+        m = re.search(rf"^{baslik}: (\[.*\])\s*$", cikti, re.M)
+        try:
+            return json.loads(m.group(1)) if m else []
+        except ValueError:
+            return []
+
+    paketler = liste("Package Names")
+    boyutlar = {}
+    for baslik in ("App Sizes", "App Data Sizes", "Cache Sizes"):
+        for paket, boyut in zip(paketler, liste(baslik)):
+            boyutlar[paket] = boyutlar.get(paket, 0) + int(boyut or 0)
+    return boyutlar
+
+
+def bakim_uygulamalari(d, tv):
+    if not d.uygulama_onbellek:
+        d.uygulama_onbellek = tv.uygulamalar()
+    boyutlar = _uygulama_boyutlari(tv)
+    gorulen, sonuc = set(), []
+    for u in d.uygulama_onbellek:
+        paket = ((u.get("intent") or {}).get("component") or {}).get("packageName", "")
+        if not PAKET_DESENI.match(paket or "") or paket in gorulen:
+            continue
+        gorulen.add(paket)
+        sonuc.append({"paket": paket, "ad": u["ad"], "boyut": boyutlar.get(paket), "korumali": korumali_mi(paket)})
+    sonuc.sort(key=lambda x: -(x["boyut"] or 0))
+    return sonuc
+
+
+def bakim_listesi(d, k, tv):
+    kapali = devre_disi_uygulamalar(k, tv)
+    kapali_paketler = {u["paket"] for u in kapali}
+    return {"uygulamalar": [u for u in bakim_uygulamalari(d, tv) if u["paket"] not in kapali_paketler],
+            "devre_disi": kapali}
+
+
+def devre_disi_uygulamalar(k, tv):
+    try:
+        cikti = ADB.kabuk(tv.ip, "pm list packages -d")
+    except AdbHatasi:
+        return []
+    paketler = [satir[len("package:"):].strip() for satir in cikti.splitlines() if satir.startswith("package:")]
+    # Yalnızca bu panelden kapatılanları göster (sistemin kendi kapalı tuttuklarını değil)
+    return [{"paket": p, "ad": k.devre_disi[p]} for p in paketler if p in k.devre_disi]
+
+
 EFEKT = EfektMotoru()
 
 
@@ -686,12 +800,14 @@ class Kayitlar:
         self.renkler = []
         self.sahneler = copy.deepcopy(VARSAYILAN_SAHNELER)
         self.favori_kanallar = []
+        self.devre_disi = {}  # paket → görünen ad (panelden kapatılan uygulamalar)
         try:
             with open(KAYIT_DOSYASI, encoding="utf-8") as f:
                 veri = json.load(f)
             self.renkler = [[_sayi(c, 0, 255) for c in r][:3] for r in veri.get("renkler", [])]
             self.sahneler = [sahne_dogrula(x) for x in veri.get("sahneler", self.sahneler)]
             self.favori_kanallar = [k for k in veri.get("favori_kanallar", []) if isinstance(k, dict)]
+            self.devre_disi = {str(a): str(b) for a, b in (veri.get("devre_disi") or {}).items()}
         except (OSError, ValueError, TypeError, KeyError, TvHatasi):
             pass
 
@@ -700,7 +816,8 @@ class Kayitlar:
             json.dump(self.sozluk(), f, ensure_ascii=False, indent=2)
 
     def sozluk(self):
-        return {"renkler": self.renkler, "sahneler": self.sahneler, "favori_kanallar": self.favori_kanallar}
+        return {"renkler": self.renkler, "sahneler": self.sahneler, "favori_kanallar": self.favori_kanallar,
+                "devre_disi": self.devre_disi}
 
 
 def _sayi(deger, enaz, encok):
@@ -777,13 +894,80 @@ def sahne_dogrula(s):
     }
 
 
+MAC_DESENI = re.compile(r"^[0-9a-fA-F]{2}([:-][0-9a-fA-F]{2}){5}$")
+
+
+def wol_gonder(mac_listesi, tv_ip=None):
+    """Wake-on-LAN 'sihirli paketi': TV derin uykudayken ağ kartını uyandırır."""
+    hedefler = {"255.255.255.255"}
+    for ip in (tv_ip, yerel_ip()):
+        try:
+            hedefler.add(str(ipaddress.ip_network(f"{ip}/24", strict=False).broadcast_address))
+        except (ValueError, TypeError):
+            pass
+    with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as s:
+        s.setsockopt(socket.SOL_SOCKET, socket.SO_BROADCAST, 1)
+        for mac in mac_listesi:
+            paket = b"\xff" * 6 + bytes.fromhex(re.sub(r"[:-]", "", mac)) * 16
+            for _ in range(3):
+                for hedef in hedefler:
+                    for port in (9, 7):
+                        try:
+                            s.sendto(paket, (hedef, port))
+                        except OSError:
+                            pass
+
+
+def mac_ogren(d, tv):
+    """TV açıkken ağ kartlarının MAC adreslerini bir kez öğrenip kaydeder."""
+    if d.mac_listesi:
+        return
+    maclar = []
+    try:
+        cihazlar = tv.istek("network/devices", zaman_asimi=4)
+        for c in cihazlar if isinstance(cihazlar, list) else []:
+            if isinstance(c, dict) and MAC_DESENI.match(str(c.get("mac", ""))):
+                maclar.append(c["mac"].lower())
+    except TvHatasi:
+        pass
+    if not maclar and shutil.which("adb"):
+        try:
+            cikti = ADB.kabuk(tv.ip, "cat /sys/class/net/wlan0/address /sys/class/net/eth0/address 2>/dev/null; true")
+            maclar = [m.lower() for m in cikti.split() if MAC_DESENI.match(m)]
+        except TvHatasi:
+            pass
+    if maclar:
+        with d.kilit:
+            d.mac_listesi = sorted(set(maclar))
+            d.kaydet()
+
+
+def tv_ac(d, tv):
+    """TV'yi açar; kayıtlı MAC varsa önce uyandırma sinyali gönderir ve ağ uyanana kadar dener."""
+    if d.mac_listesi:
+        wol_gonder(d.mac_listesi, tv.ip)
+    son_hata = None
+    for _ in range(8 if d.mac_listesi else 1):
+        try:
+            tv.guc("On")
+            return
+        except TvHatasi as h:
+            son_hata = h
+            time.sleep(2)
+            if d.mac_listesi:
+                wol_gonder(d.mac_listesi, tv.ip)
+    raise son_hata
+
+
 def sahne_calistir(d, tv, s):
     try:
         acik = tv.guc_durumu() == "On"
     except TvHatasi:
         acik = False
-    if not acik:
-        tv.guc("On")  # açılamıyorsa hata kullanıcıya döner
+    if acik:
+        mac_ogren(d, tv)
+    else:
+        tv_ac(d, tv)  # açılamıyorsa hata kullanıcıya döner
         for _ in range(12):
             time.sleep(1)
             try:
@@ -847,6 +1031,9 @@ def api(yol, veri):
     d = DURUM
     k = KAYITLAR
     if yol == "durum":
+        if d.eslesmis and not d.mac_listesi and time.time() - d.mac_denendi > 300:
+            d.mac_denendi = time.time()
+            threading.Thread(target=mac_ogren, args=(d, d.tv), daemon=True).start()
         return {"eslesmis": d.eslesmis, "ad": d.ad, "ip": d.tv.ip if d.tv else "", "uyku": d.uyku_kalan(),
                 "efekt": EFEKT.ad}
 
@@ -942,12 +1129,87 @@ def api(yol, veri):
         return tv.ses_oku()
 
     if yol == "guc":
-        if tv.guc_durumu() == "On":
+        try:
+            acik = tv.guc_durumu() == "On"
+        except TvHatasi:
+            if not d.mac_listesi:
+                raise
+            acik = False  # TV derin uykuda; uyandırma sinyaliyle açmayı dene
+        if acik:
+            mac_ogren(d, tv)
             EFEKT.durdur()
             tv.guc("Standby")
             return {"durum": "Standby"}
-        tv.guc("On")
+        tv_ac(d, tv)
         return {"durum": "On"}
+
+    # ---- telefondan TV'ye gönder
+    if yol == "gonder/link":
+        url = link_duzenle(veri.get("url", ""))
+        cikti = ADB.kabuk(tv.ip, "am start -a android.intent.action.VIEW -d " + shlex.quote(url))
+        if "Error" in cikti or "Exception" in cikti:
+            raise TvHatasi(
+                "TV bu bağlantıyı açacak bir uygulama bulamadı. Web sayfaları için TV'ye "
+                "Play Store'dan bir internet tarayıcısı kurun."
+            )
+        return {"acilan": url}
+
+    # ---- TV bakımı
+    if yol == "bakim/durum":
+        return bakim_durumu(tv)
+
+    if yol == "bakim/temizle":
+        once = bakim_durumu(tv)["depolama"]["bos"]
+        ADB.kabuk(tv.ip, "pm trim-caches 999999999999999", zaman_asimi=60)
+        durum = bakim_durumu(tv)
+        durum["kazanilan"] = max(0, durum["depolama"]["bos"] - once)
+        return durum
+
+    if yol == "bakim/kapat":
+        once = bakim_durumu(tv)["bellek"]["bos"]
+        ADB.kabuk(tv.ip, "am kill-all")
+        time.sleep(1)
+        durum = bakim_durumu(tv)
+        durum["kazanilan"] = max(0, durum["bellek"]["bos"] - once)
+        return durum
+
+    if yol == "bakim/yeniden-baslat":
+        hedef = ADB.hazirla(tv.ip)
+        EFEKT.durdur()
+        try:
+            ADB._calistir("-s", hedef, "shell", "reboot", zaman_asimi=8)
+        except AdbHatasi:
+            pass  # TV kapanırken bağlantı kopar; beklenen durum
+        return {"tamam": True}
+
+    if yol == "bakim/uygulamalar":
+        return bakim_listesi(d, k, tv)
+
+    if yol == "bakim/uygulama":
+        paket = str(veri.get("paket", ""))
+        islem = veri.get("islem")
+        if not PAKET_DESENI.match(paket):
+            raise TvHatasi("Geçersiz uygulama.")
+        if islem == "durdur":
+            ADB.kabuk(tv.ip, "am force-stop " + paket)
+        elif islem == "devre-disi":
+            if korumali_mi(paket):
+                raise TvHatasi("Bu bir sistem uygulaması; TV'nin çalışması için gerekli olduğundan kapatılamaz.")
+            cikti = ADB.kabuk(tv.ip, "pm disable-user --user 0 " + paket)
+            if "disabled" not in cikti:
+                raise TvHatasi("Uygulama devre dışı bırakılamadı. " + cikti[:150])
+            with k.kilit:
+                k.devre_disi[paket] = str(veri.get("ad") or paket)[:60]
+                k.kaydet()
+        elif islem == "etkinlestir":
+            ADB.kabuk(tv.ip, "pm enable " + paket)
+            with k.kilit:
+                k.devre_disi.pop(paket, None)
+                k.kaydet()
+        else:
+            raise TvHatasi("Bilinmeyen işlem.")
+        d.uygulama_onbellek = []
+        return bakim_listesi(d, k, tv)
 
     if yol == "ambilight":
         ambilight_uygula(tv, veri)
@@ -1235,6 +1497,20 @@ nav button.secili{color:var(--yazi);background:var(--tus)}
 .adim{margin:6px 0 6px 20px;padding:0;color:var(--yazi);font-size:14px}
 .adim li{margin-bottom:6px}
 code{background:var(--tus);padding:2px 6px;border-radius:6px;font-size:13px;user-select:all;word-break:break-all}
+/* araçlar */
+.olcum{margin-bottom:12px}
+.olcum .etiket{margin:0 0 4px}
+.cubuk{height:10px;border-radius:5px;background:var(--tus);overflow:hidden}
+.cubuk span{display:block;height:100%;background:var(--yesil);border-radius:5px;transition:width .4s}
+.cubuk span.dolu{background:#e5a13a}
+.cubuk span.kritik{background:var(--kirmizi)}
+.uyg{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--kenar)}
+.uyg:last-child{border-bottom:0}
+.uyg div{flex:1;min-width:0}
+.uyg div b{display:block;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.uyg div small{color:var(--soluk);font-size:12px}
+.uyg button{flex:0 0 auto}
+.ipucu{background:#2a2414;color:#f0d9a0;border-radius:12px;padding:10px 12px;font-size:14px;margin:8px 0}
 .durum-cizgi{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#1d3a2a;color:#9be2b8;border-radius:12px;padding:6px 6px 6px 12px;margin-bottom:10px;font-size:14px}
 #mesaj{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(40px);opacity:0;pointer-events:none;background:#2b3142;color:var(--yazi);padding:12px 16px;border-radius:12px;max-width:min(440px,calc(100% - 32px));font-size:14px;transition:transform .25s,opacity .25s;box-shadow:0 8px 24px #0008;z-index:9}
 #mesaj.goster{transform:translateX(-50%) translateY(0);opacity:1}
@@ -1330,6 +1606,7 @@ body:has(.katman:not(.gizli)) #mesaj.goster{transform:translateX(-50%) translate
         <div class="satir" style="margin-bottom:8px">
           <button id="ekranYenile">↻ Yenile</button>
           <button id="otoYenile">⏱ Otomatik: açık</button>
+          <button id="ekranKaydet" style="flex:0 0 56px" aria-label="Ekranı telefona kaydet">📸</button>
         </div>
         <label class="etiket" style="justify-content:flex-start;gap:6px;margin-top:0"><input type="checkbox" id="isaretGoster"> TV'de tıklama noktasını göster</label>
         <p class="kucuk-not">Dokun: tıkla · Sürükle: kaydır · Basılı tut: uzun bas. Netflix gibi korumalı videolar burada siyah görünür.</p>
@@ -1455,6 +1732,49 @@ body:has(.katman:not(.gizli)) #mesaj.goster{transform:translateX(-50%) translate
       <p class="bilgi">Süre dolunca Ambilight ve TV kapanır. Bu program çalışır durumda kalmalı.</p>
     </div>
   </div>
+  <!-- ---------- Araçlar sekmesi ---------- -->
+  <div class="sekme" data-sekme="araclar">
+    <div class="kart">
+      <h2>🔗 Telefondan TV'ye gönder</h2>
+      <form id="linkForm" autocomplete="off" style="display:flex;gap:8px">
+        <input type="text" id="linkMetin" placeholder="YouTube ya da web bağlantısı" inputmode="url" enterkeyhint="go" autocapitalize="off" spellcheck="false" style="flex:1;margin:0">
+        <button class="vurgu" type="submit" style="flex:0 0 auto">Aç</button>
+      </form>
+      <button id="panodanAc" style="width:100%;margin-top:8px">📋 Kopyaladığım bağlantıyı TV'de aç</button>
+      <p class="kucuk-not">YouTube bağlantıları TV'deki YouTube uygulamasında açılır. Telefonda bir videoda <b>Paylaş → Bağlantıyı kopyala</b> deyip buraya dönün.</p>
+    </div>
+
+    <div class="kart">
+      <h2>📷 Fotoğraf, video ve telefon ekranı</h2>
+      <p class="bilgi" style="margin-top:0">TV'nizde <b>Chromecast</b> yerleşik; bunun için ek bir şey gerekmez:</p>
+      <ol class="adim">
+        <li><b>Fotoğraf/video:</b> Google Fotoğraflar'da fotoğrafı açın → sağ üstteki <b>Yayınla ⧉</b> → TV'nizi seçin.</li>
+        <li><b>YouTube, Netflix:</b> uygulamadaki <b>Yayınla ⧉</b> simgesi.</li>
+        <li><b>Telefon ekranının tamamı:</b> bildirim çubuğunu aşağı çekin → <b>Ekran yansıtma / Yayınla</b> → TV'nizi seçin.</li>
+      </ol>
+    </div>
+
+    <div class="kart">
+      <h2><span>🧹 TV bakımı</span><button class="kucuk" id="bakimYenile">↻ Yenile</button></h2>
+      <div id="bakimDurum"><p class="bilgi">Yükleniyor…</p></div>
+      <div class="izgara iki" style="margin-top:4px">
+        <button id="bakimTemizle">🧹 Önbelleği temizle</button>
+        <button id="bakimKapat">💨 Arka planı kapat</button>
+      </div>
+      <button id="bakimYenidenBaslat" style="width:100%;margin-top:8px">🔄 TV'yi yeniden başlat</button>
+      <p class="kucuk-not">Önbellek temizliği girişlerinizi silmez. Yeniden başlatma, fişi çekip takmakla aynı etkiyi yapar (yaklaşık 1 dakika).</p>
+    </div>
+
+    <div class="kart">
+      <h2><span>📦 Uygulamalar</span><button class="kucuk" id="uygGoster">Göster</button></h2>
+      <p class="kucuk-not" style="margin-top:0">Büyükten küçüğe sıralı. <b>Durdur</b> uygulamayı kapatır; <b>Kapat</b> devre dışı bırakır (ana ekrandan kaybolur, istediğinizde geri açılır). TV için gerekli sistem uygulamaları korunur.</p>
+      <div id="uygListesi"></div>
+      <div id="devreDisiKutu" class="gizli">
+        <h2 style="margin-top:12px">Kapattıkların</h2>
+        <div id="devreDisiListesi"></div>
+      </div>
+    </div>
+  </div>
 </main>
 
 <!-- ============ AYARLAR ============ -->
@@ -1473,6 +1793,7 @@ body:has(.katman:not(.gizli)) #mesaj.goster{transform:translateX(-50%) translate
   <button data-git="isik"><b>✨</b>Işık</button>
   <button data-git="kanallar"><b>📺</b>Kanallar</button>
   <button data-git="sahneler"><b>🎬</b>Sahneler</button>
+  <button data-git="araclar"><b>🛠️</b>Araçlar</button>
 </div></nav>
 
 <!-- ============ SAHNE DÜZENLEYİCİ ============ -->
@@ -1595,6 +1916,7 @@ function sekmeAc(ad){
   window.scrollTo(0, 0);
   if (ad === "kanallar" && kanallar === null) kanallariYukle(false);
   if (ad === "sahneler" && !uygulamalar.length) uygulamalariYukle(false);
+  if (ad === "araclar" && !bakimYuklendi){ bakimYuklendi = true; bakimYukle(); }
   if (typeof ekranDongusu === "function"){ if (fareAcik()) ekranDongusu(); else ekranDurdur(); }
 }
 for (const b of $$("[data-git]")) b.onclick = () => sekmeAc(b.dataset.git);
@@ -2150,6 +2472,120 @@ $("#sahneSil").onclick = async () => {
   if (duzenlenen === null || !confirm("Bu sahne silinsin mi?")) return;
   const s = await dene(() => api("sahne-sil", {no: duzenlenen}), "Sahne silindi");
   if (s){ kayit = s; $("#sahneKatman").classList.add("gizli"); sahneleriCiz(); }
+};
+
+/* ---------- ekranı kaydet ---------- */
+$("#ekranKaydet").onclick = () => {
+  if (!ekranUrl){ mesaj("Önce ekran görüntüsü yüklensin", true); return; }
+  const t = new Date(), iki = n => String(n).padStart(2, "0");
+  const a = el("a", {href: ekranUrl, download: `tv-ekran-${t.getFullYear()}${iki(t.getMonth()+1)}${iki(t.getDate())}-${iki(t.getHours())}${iki(t.getMinutes())}${iki(t.getSeconds())}.png`});
+  document.body.append(a); a.click(); a.remove();
+  mesaj("📸 Kaydedildi (İndirilenler klasörü)");
+};
+
+/* ---------- telefondan TV'ye gönder ---------- */
+async function linkAc(url){
+  titret();
+  const s = await dene(() => api("gonder/link", {url}));
+  if (s){ mesaj("📺 TV'de açılıyor"); $("#linkMetin").value = ""; }
+}
+$("#linkForm").addEventListener("submit", e => { e.preventDefault(); linkAc($("#linkMetin").value); });
+$("#panodanAc").onclick = async () => {
+  let metin = "";
+  try { metin = await navigator.clipboard.readText(); }
+  catch(e){ mesaj("Panoya erişilemedi. Bağlantıyı kutuya uzun basıp yapıştırın.", true); $("#linkMetin").focus(); return; }
+  if (!metin.trim()){ mesaj("Panoda bağlantı yok. Önce bir bağlantı kopyalayın.", true); return; }
+  $("#linkMetin").value = metin.trim();
+  linkAc(metin);
+};
+
+/* ---------- TV bakımı ---------- */
+function boyutYaz(b){
+  if (b == null) return "";
+  if (b >= 1e9) return (b / 1e9).toLocaleString("tr", {maximumFractionDigits: 1}) + " GB";
+  if (b >= 1e6) return Math.round(b / 1e6) + " MB";
+  return Math.max(1, Math.round(b / 1e3)) + " KB";
+}
+function sureYaz(sn){
+  const g = Math.floor(sn / 86400), sa = Math.floor(sn % 86400 / 3600), dk = Math.floor(sn % 3600 / 60);
+  return g ? `${g} gün ${sa} saat` : sa ? `${sa} saat ${dk} dakika` : `${dk} dakika`;
+}
+function olcum(baslik, bos, toplam){
+  const dolu = toplam ? (toplam - bos) / toplam : 0;
+  const cubuk = el("span", {className: dolu > 0.9 ? "kritik" : dolu > 0.75 ? "dolu" : ""});
+  cubuk.style.width = Math.round(dolu * 100) + "%";
+  return el("div", {className:"olcum"},
+    el("div", {className:"etiket"}, el("span", {textContent: baslik}), el("span", {textContent: `${boyutYaz(bos)} boş / ${boyutYaz(toplam)}`})),
+    el("div", {className:"cubuk"}, cubuk));
+}
+function bakimCiz(s){
+  const kutu = $("#bakimDurum"); kutu.innerHTML = "";
+  kutu.append(olcum("💾 Depolama", s.depolama.bos, s.depolama.toplam), olcum("🧠 Bellek (RAM)", s.bellek.bos, s.bellek.toplam));
+  kutu.append(el("div", {className:"etiket", style:"margin-top:0"}, el("span", {textContent:"⏱ Son yeniden başlatmadan beri"}), el("span", {textContent: sureYaz(s.acik_kalma)})));
+  const ipuclari = [];
+  if (s.acik_kalma > 3 * 86400) ipuclari.push("TV " + Math.floor(s.acik_kalma / 86400) + " gündür yeniden başlatılmadı; yeniden başlatmak hızlandırır.");
+  if (s.depolama.toplam && s.depolama.bos / s.depolama.toplam < 0.15) ipuclari.push("Depolama dolmak üzere; önbelleği temizleyin ya da kullanmadığınız uygulamaları kapatın.");
+  if (s.bellek.toplam && s.bellek.bos / s.bellek.toplam < 0.2) ipuclari.push("Bellek az; arka planı kapatmak menüleri hızlandırır.");
+  for (const i of ipuclari) kutu.append(el("div", {className:"ipucu", textContent: "💡 " + i}));
+}
+async function bakimYukle(){
+  $("#bakimDurum").innerHTML = ""; $("#bakimDurum").append(el("p", {className:"bilgi", textContent:"TV'den bilgi alınıyor…"}));
+  const s = await dene(() => api("bakim/durum"));
+  if (s) bakimCiz(s);
+  else { $("#bakimDurum").innerHTML = ""; $("#bakimDurum").append(el("p", {className:"bilgi", textContent:"Bilgi alınamadı. Yazı/fare kurulumu (ADB) gerekli."})); }
+}
+let bakimYuklendi = false;
+$("#bakimYenile").onclick = bakimYukle;
+async function bakimIsi(dugme, yol, yazi, basari){
+  const eski = dugme.textContent; dugme.disabled = true; dugme.textContent = yazi;
+  const s = await dene(() => api(yol, {}));
+  dugme.disabled = false; dugme.textContent = eski;
+  if (s){ bakimCiz(s); mesaj(basari(s)); }
+}
+$("#bakimTemizle").onclick = e => bakimIsi(e.currentTarget, "bakim/temizle", "Temizleniyor…", s => "🧹 Temizlendi" + (s.kazanilan > 1e6 ? ": " + boyutYaz(s.kazanilan) + " yer açıldı" : ""));
+$("#bakimKapat").onclick = e => bakimIsi(e.currentTarget, "bakim/kapat", "Kapatılıyor…", s => "💨 Arka plan kapatıldı" + (s.kazanilan > 1e6 ? ": " + boyutYaz(s.kazanilan) + " bellek açıldı" : ""));
+$("#bakimYenidenBaslat").onclick = async () => {
+  if (!confirm("TV yeniden başlatılsın mı? Yaklaşık 1 dakika sürer.")) return;
+  const s = await dene(() => api("bakim/yeniden-baslat", {}));
+  if (s) mesaj("🔄 TV yeniden başlıyor. Yaklaşık 1 dakika sonra hazır olur.");
+};
+
+function uygulamaListesiCiz(s){
+  const kutu = $("#uygListesi"); kutu.innerHTML = "";
+  for (const u of s.uygulamalar){
+    const satir = el("div", {className:"uyg"},
+      el("div", {}, el("b", {textContent: u.ad}), el("small", {textContent: [boyutYaz(u.boyut), u.korumali ? "🔒 sistem" : ""].filter(Boolean).join(" · ")})));
+    const durdur = el("button", {className:"kucuk", textContent:"Durdur"});
+    durdur.onclick = () => uygIslem(u, "durdur");
+    satir.append(durdur);
+    if (!u.korumali){
+      const kapat = el("button", {className:"kucuk", textContent:"Kapat"});
+      kapat.onclick = () => { if (confirm(`${u.ad} devre dışı bırakılsın mı?\nAna ekrandan kaybolur; buradan istediğinizde geri açabilirsiniz.`)) uygIslem(u, "devre-disi"); };
+      satir.append(kapat);
+    }
+    kutu.append(satir);
+  }
+  if (!s.uygulamalar.length) kutu.append(el("p", {className:"bilgi", textContent:"Uygulama bulunamadı."}));
+  $("#devreDisiKutu").classList.toggle("gizli", !s.devre_disi.length);
+  const dk = $("#devreDisiListesi"); dk.innerHTML = "";
+  for (const u of s.devre_disi){
+    const ac = el("button", {className:"kucuk vurgu", textContent:"Geri aç"});
+    ac.onclick = () => uygIslem(u, "etkinlestir");
+    dk.append(el("div", {className:"uyg"}, el("div", {}, el("b", {textContent: u.ad}), el("small", {textContent: u.paket})), ac));
+  }
+}
+async function uygIslem(u, islem){
+  titret();
+  const s = await dene(() => api("bakim/uygulama", {paket: u.paket, ad: u.ad, islem}),
+    {durdur: u.ad + " durduruldu", "devre-disi": u.ad + " kapatıldı", etkinlestir: u.ad + " geri açıldı"}[islem]);
+  if (s){ uygulamaListesiCiz(s); if (islem !== "durdur") uygulamalar = []; }
+}
+$("#uygGoster").onclick = async () => {
+  const d = $("#uygGoster"); d.disabled = true; d.textContent = "Yükleniyor…";
+  $("#uygListesi").innerHTML = ""; $("#uygListesi").append(el("p", {className:"bilgi", textContent:"Uygulama boyutları hesaplanıyor (birkaç saniye)…"}));
+  const s = await dene(() => api("bakim/uygulamalar", {}));
+  d.disabled = false; d.textContent = "↻ Yenile";
+  if (s) uygulamaListesiCiz(s); else $("#uygListesi").innerHTML = "";
 };
 
 /* ---------- uyku ---------- */

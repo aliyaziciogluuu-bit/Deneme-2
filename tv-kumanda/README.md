@@ -4,7 +4,7 @@ Philips **Android TV / Google TV** için telefondan kullanılan kumanda ve Ambil
 
 ## Neler yapar?
 
-Panel dört sekmeden oluşur:
+Panel beş sekmeden oluşur:
 
 **🎮 Kumanda**
 - Güç, ana ekran, kaynak, yön tuşları, OK, geri, ses (basılı tutunca hızlı), sessiz, kanal, oynat/duraklat,
@@ -13,7 +13,8 @@ Panel dört sekmeden oluşur:
   yeni adım), dokun = OK, basılı tut = Geri. Seçim hatırlanır.
 - **🖱️ Fare modu:** TV'nin ekranı telefonda görünür (birkaç saniyede bir yenilenir). Görüntüde nereye dokunursan TV'de
   oraya tıklanır; sürükleyince sayfa kayar, basılı tutunca uzun basılır. İstersen TV'de de tıklama noktası görünür.
-  Web'de gezinmek için idealdir. Netflix gibi korumalı videolar görüntüde siyah çıkar. *(ADB gerekir, aşağıya bakın)*
+  Web'de gezinmek için idealdir. Netflix gibi korumalı videolar görüntüde siyah çıkar. **📸** düğmesi o anki TV ekranını
+  telefona (İndirilenler) kaydeder. *(ADB gerekir, aşağıya bakın)*
 - **⌨️ Yazı yaz:** YouTube/Netflix araması, web adresi ya da şifreyi telefon klavyesiyle yaz; Sil, Temizle, Enter.
   Türkçe harfler TV'ye ş→s, ğ→g, ı→i olarak gider (Android'in yazı komutu yalnızca İngilizce harfleri destekler).
   *(ADB gerekir)*
@@ -36,7 +37,21 @@ Panel dört sekmeden oluşur:
 - Hazır sahneler: Film gecesi, Maç, Parti, Uyku. **✎ Düzenle** ile değiştir, **＋ Yeni sahne** ile kendi sahneni yap.
 - Uygulamalar listesi ve uyku zamanlayıcısı (15 dk – 1,5 saat sonra Ambilight'ı ve TV'yi kapatır)
 
-Kayıtlı renkler, sahneler ve favori kanallar `philips_kayitlar.json` dosyasında tutulur.
+**🛠️ Araçlar**
+- **🔗 Telefondan TV'ye gönder:** YouTube ya da web bağlantısını yapıştırıp TV'de aç; "📋 Kopyaladığım bağlantıyı TV'de aç"
+  tek dokunuşla panodaki bağlantıyı gönderir. YouTube'un kısa (youtu.be) ve Shorts bağlantıları TV uygulamasının açtığı
+  biçime çevrilir. Web sayfaları için TV'de bir tarayıcı kurulu olmalı. *(ADB gerekir)*
+- **📷 Fotoğraf/video:** TV'deki yerleşik Chromecast ile (Google Fotoğraflar → Yayınla) — panelde kısa rehber var.
+- **🧹 TV bakımı:** boş depolama, boş bellek ve son yeniden başlatmadan beri geçen süre (gerekirse ipucu verir);
+  **Önbelleği temizle** (tüm uygulamaların önbelleği, girişler silinmez), **Arka planı kapat**, **TV'yi yeniden başlat**.
+- **📦 Uygulamalar:** büyükten küçüğe boyutlarıyla; **Durdur** ya da **Kapat** (devre dışı bırak, geri açılabilir).
+  Philips'in sistem uygulamaları, Play Store, Google hizmetleri ve TV ana ekranı korunur, kapatılamaz. *(ADB gerekir)*
+
+**⚡ Güvenilir açma:** program TV açıkken TV'nin ağ (MAC) adresini bir kez öğrenip kaydeder. TV derin uykudayken güç
+düğmesi ya da sahne, önce Wi-Fi üzerinden "uyandırma sinyali" (Wake-on-LAN) gönderip TV ağa dönene kadar dener.
+TV'de *Ayarlar → Kablosuz ve ağlar → Wi-Fi ile aç (WoWLAN)* açık olmalı.
+
+Kayıtlı renkler, sahneler, favori kanallar ve panelden kapatılan uygulamalar `philips_kayitlar.json` dosyasında tutulur.
 
 ## Gerekenler
 
