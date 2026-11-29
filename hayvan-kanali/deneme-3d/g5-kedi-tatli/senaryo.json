@@ -1,0 +1,64 @@
+{
+  "dikey": true,
+  "baslik": "Kedi Tatlıyı Tadamaz! 🐈 #shorts",
+  "aciklama": "İçinden Bak: kedi tatlıyı gerçekten tadamaz mı? Kedinin dilindeki tat tomurcukları acıyı, ekşiyi ve tuzu algılıyor, tatlıyı değil; araştırmacılar bunu tatlı algısı için gereken genlerden birinin kedide işlemez olmasına bağlıyor.\n\n#shorts #kedi #doğa #avludakikomşular",
+  "etiketler": [
+    "kedi",
+    "kedi tatlı tadar mı",
+    "kedi tat alma",
+    "kedi dili",
+    "shorts",
+    "evcil hayvan"
+  ],
+  "ust_yazi": [
+    "KEDİ",
+    "TATLIYI TADAR MI?"
+  ],
+  "kapsam": "Evcil kedi genel olarak; kaplan ve çita gibi akrabalar videoya girmedi. Kaynaklardan biri 'tadamayabilir' dediği için son cümle 'senin tattığın gibi' çekincesiyle bitiyor. Sağlık/beslenme tavsiyesi yok.",
+  "kaynaklar": [
+    "Animal Diversity Web – Felis catus: animaldiversity.org/accounts/Felis_catus/",
+    "Li ve ark. (2005) Pseudogenization of a Sweet-Receptor Gene Accounts for Cats' Indifference toward Sugar, PLoS Genetics: pmc.ncbi.nlm.nih.gov/articles/PMC1183522/",
+    "Vikipedi (İngilizce) – Cat senses: en.wikipedia.org/wiki/Cat_senses"
+  ],
+  "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "altyazi_stili": "kelime",
+  "ses_tarzi": "puck_enerjik",
+  "muzik": "lyria_merak",
+  "ilk_kare": "Mutfak tezgâhında bir dilim pastanın önünde oturan kedi, yüzü pastaya dönük, burnu yakın plan, yumuşak pencere ışığı.",
+  "tur": "bilgi",
+  "sahneler": [
+    {
+      "ad": "Kedi Tatlıyı Tadamaz! 🐈 #shorts",
+      "cumleler": [
+        {
+          "yazi": "Kedi tatlıyı tadamaz.",
+          "gorsel_fikri": "Photoreal: tabby cat sitting before a slice of cake on a kitchen counter, window light, whiskers in macro",
+          "dayanak": "ADW Felis catus: «Taste buds … allow domestic cats to perceive bitter, acidic and salty flavors but not sweet» ; PMC1183522 (Li ve ark. 2005): «domestic cats … unlike most mammals, do not prefer and may be unable to detect the sweetness of sugars»; «cat Tas1r2 gene shows a 247-base pair microdeletion … no evidence of protein expression»"
+        },
+        {
+          "yazi": "Dilindeki tat tomurcukları acıyı, ekşiyi ve tuzu algılıyor; tatlıyı değil.",
+          "gorsel_fikri": "Photoreal macro: cat tongue with papillae, shallow depth of field",
+          "dayanak": "ADW Felis catus: «Taste buds … allow domestic cats to perceive bitter, acidic and salty flavors but not sweet»"
+        },
+        {
+          "yazi": "Araştırmacılar bunu, tatlı algısı için gereken genlerden birinin kedide işlemez olmasına bağlıyor.",
+          "gorsel_fikri": "Photoreal: abstract glowing DNA strand dissolving at one point, subtle, over a cat's face",
+          "dayanak": "PMC1183522 (Li ve ark. 2005): «domestic cats … unlike most mammals, do not prefer and may be unable to detect the sweetness of sugars»; «cat Tas1r2 gene shows a 247-base pair microdeletion … no evidence of protein expression»; Wikipedia Cat senses: «Cats lack the TAS1R2 protein … due to a deletion in the relevant gene»"
+        },
+        {
+          "yazi": "Bu yüzden şekerli bir şeye senin gibi heveslenmiyor.",
+          "gorsel_fikri": "Photoreal: cat glances at the cake and walks away indifferent",
+          "dayanak": "PMC1183522 (Li ve ark. 2005): «domestic cats … unlike most mammals, do not prefer and may be unable to detect the sweetness of sugars»; «cat Tas1r2 gene shows a 247-base pair microdeletion … no evidence of protein expression» («do not prefer … sugars»)"
+        },
+        {
+          "yazi": "Yani kedi tatlıyı tadamaz; en azından senin tattığın gibi.",
+          "gorsel_fikri": "Loop: cat back at the counter, nose near cake, then turns away",
+          "dayanak": "ÇIKARIM / ÖZET c1–c4; çekince eklendi çünkü PMC1183522 'may be unable' diyor, ADW 'not sweet' diyor"
+        }
+      ]
+    }
+  ],
+  "ses_adi": "Puck",
+  "uslup": "Energetic, playful and friendly Turkish storyteller talking directly to one friend, fast lively pace, natural excitement and small surprises in the voice, native Istanbul Turkish accent, like a popular science Shorts narrator",
+  "sabit_yorum": "Kedin tatlıya hiç ilgi gösterdi mi, yoksa yüzüne bile bakmadı mı?"
+}

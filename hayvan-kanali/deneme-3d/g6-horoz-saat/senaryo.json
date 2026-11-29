@@ -1,0 +1,72 @@
+{
+  "dikey": true,
+  "baslik": "Horoz Sabahı Saatle Bilir! 🐓 #shorts",
+  "aciklama": "İçinden Bak: horoz sabahı nasıl biliyor? Horozun gün doğmadan önceki ötüşü, içindeki biyolojik saat tarafından yönetiliyor; ışık ve başka horozların sesi de onu öttürebiliyor ama etkisi yine saate bağlı.\n\n#shorts #horoz #köy #doğa #avludakikomşular",
+  "etiketler": [
+    "horoz",
+    "horoz neden öter",
+    "horozun biyolojik saati",
+    "horoz sabah",
+    "köy",
+    "shorts"
+  ],
+  "ust_yazi": [
+    "HOROZ",
+    "SABAHI NASIL BİLİR?"
+  ],
+  "kapsam": "Evcil horoz (Gallus gallus domesticus); tavuk ve diğer kuşlar genellenmedi. Küçük gruplarla yapılan sıralama araştırması 'bir araştırmada' diye söylendi.",
+  "kaynaklar": [
+    "Shimmura T, Yoshimura T. (2015) The highest-ranking rooster has priority to announce the break of dawn, Scientific Reports: pmc.ncbi.nlm.nih.gov/articles/PMC4512148/"
+  ],
+  "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "altyazi_stili": "kelime",
+  "ses_tarzi": "puck_enerjik",
+  "muzik": "lyria_merak",
+  "ilk_kare": "Şafak öncesi mavi ışıkta köy avlusunda çitin üstüne çıkmış bir horoz, gagası açık, arkada soluk gün doğumu.",
+  "tur": "bilgi",
+  "sahneler": [
+    {
+      "ad": "Horoz Sabahı Saatle Bilir! 🐓 #shorts",
+      "cumleler": [
+        {
+          "yazi": "Horoz sabahı saatle bilir.",
+          "gorsel_fikri": "Photoreal: rooster on a wooden fence in blue pre-dawn light, village yard, beak opening",
+          "dayanak": "PMC4512148 (Shimmura ve Yoshimura 2015, Sci Rep): «The “cock-a-doodle-doo” crowing of roosters … is controlled by the circadian clock»"
+        },
+        {
+          "yazi": "Sabah daha ortalık ağarmadan horozun öttüğünü duyuyorsun.",
+          "gorsel_fikri": "Photoreal: dark Anatolian village house window, rooster silhouette outside, first faint light",
+          "dayanak": "PMC4512148 (Shimmura ve Yoshimura 2015, Sci Rep): «the timing of roosters’ predawn crowing is regulated by the circadian clock»"
+        },
+        {
+          "yazi": "Bilim insanları bu ötüşün, horozun içindeki biyolojik saat tarafından yönetildiğini bildiriyor.",
+          "gorsel_fikri": "Photoreal: macro of rooster's eye with a faint clock-like glow reflecting",
+          "dayanak": "PMC4512148 (Shimmura ve Yoshimura 2015, Sci Rep): «regulated by the circadian clock, an internal biological clock with a period about 24 hours»"
+        },
+        {
+          "yazi": "Bu saat yaklaşık bir günlük bir döngüyle çalışıyor.",
+          "gorsel_fikri": "Photoreal: time-lapse of sky from night to dawn over the yard",
+          "dayanak": "PMC4512148 (Shimmura ve Yoshimura 2015, Sci Rep): «a period about 24 hours» (sayı metne alınmadı, 'yaklaşık bir günlük' denildi)"
+        },
+        {
+          "yazi": "Işık ve başka bir horozun ötüşü de horozu öttürebiliyor; ama etkisi yine saate bağlı.",
+          "gorsel_fikri": "Photoreal: a sudden lamp light switches on, rooster stirs; another rooster crowing in the distance",
+          "dayanak": "PMC4512148 (Shimmura ve Yoshimura 2015, Sci Rep): «external stimuli such as light and crowing by other individuals also induce crowing, the magnitude of this induction is also controlled by the circadian clock»"
+        },
+        {
+          "yazi": "Küçük gruplarla yapılan bir araştırmada, önce en üstteki horoz ötüyor, ötekiler sırayla onu izliyor.",
+          "gorsel_fikri": "Photoreal: three roosters on a perch, the biggest one crowing first, others waiting",
+          "dayanak": "PMC4512148 (Shimmura ve Yoshimura 2015, Sci Rep): «the top-ranking rooster always started to crow first, followed by its subordinates, in descending order of social rank»"
+        },
+        {
+          "yazi": "Yani horoz sabahı saatle biliyor; sen sadece onu duyuyorsun.",
+          "gorsel_fikri": "Loop: back to the first rooster on the fence as the sun rises, a warm light flare",
+          "dayanak": "ÇIKARIM / ÖZET c1–c3"
+        }
+      ]
+    }
+  ],
+  "ses_adi": "Puck",
+  "uslup": "Energetic, playful and friendly Turkish storyteller talking directly to one friend, fast lively pace, natural excitement and small surprises in the voice, native Istanbul Turkish accent, like a popular science Shorts narrator",
+  "sabit_yorum": "Köyünde ya da mahallende horoz hangi saatte ötüyor, sen uyanıyor musun?"
+}
