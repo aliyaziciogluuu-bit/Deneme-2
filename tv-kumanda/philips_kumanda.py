@@ -26,6 +26,7 @@ import json
 import math
 import os
 import random
+import shlex
 import shutil
 import socket
 import ssl
@@ -34,6 +35,7 @@ import subprocess
 import sys
 import threading
 import time
+import unicodedata
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -42,6 +44,8 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 AYAR_DOSYASI = os.path.join(os.path.dirname(os.path.abspath(__file__)), "philips_ayar.json")
 KAYIT_DOSYASI = os.path.join(os.path.dirname(os.path.abspath(__file__)), "philips_kayitlar.json")
 TV_PORTU = 1926
+ADB_PORTU = 5555
+TERMUX = "com.termux" in os.environ.get("PREFIX", "")
 API_SURUMU = 6
 
 # Philips JointSpace eşleştirmesinde kullanılan, tüm istemcilerin paylaştığı herkese açık anahtar.
@@ -52,6 +56,14 @@ PAYLASILAN_ANAHTAR = base64.b64decode(
 
 class TvHatasi(Exception):
     """Kullanıcıya gösterilecek Türkçe hata mesajı."""
+
+
+class AdbHatasi(TvHatasi):
+    """ADB (yazı yazma / fare) hatası; `tur` panelde hangi kurulum adımının gösterileceğini belirler."""
+
+    def __init__(self, tur, mesaj):
+        super().__init__(mesaj)
+        self.tur = tur  # "adb-yok", "kapali", "izin", "hata"
 
 
 class BilinmeyenIslem(Exception):
@@ -386,21 +398,26 @@ class Durum:
     # ---- uyku zamanlayıcısı
 
     def uyku_kur(self, dakika):
-        self.uyku_iptal()
-        if dakika <= 0:
-            return
-        self.uyku_bitis = time.time() + dakika * 60
-        self.uyku_zamanlayici = threading.Timer(dakika * 60, self._uyku_vakti)
-        self.uyku_zamanlayici.daemon = True
-        self.uyku_zamanlayici.start()
+        self._uyku_durdur()
+        if dakika > 0:
+            self.uyku_bitis = time.time() + dakika * 60
+            self.uyku_zamanlayici = threading.Timer(dakika * 60, self._uyku_vakti)
+            self.uyku_zamanlayici.daemon = True
+            self.uyku_zamanlayici.start()
+        uyaniklik_guncelle()
 
     def uyku_iptal(self):
+        self._uyku_durdur()
+        uyaniklik_guncelle()
+
+    def _uyku_durdur(self):
         if self.uyku_zamanlayici:
             self.uyku_zamanlayici.cancel()
         self.uyku_zamanlayici, self.uyku_bitis = None, None
 
     def _uyku_vakti(self):
         self.uyku_zamanlayici, self.uyku_bitis = None, None
+        uyaniklik_guncelle()
         tv = self.tv
         if not tv:
             return
@@ -518,6 +535,7 @@ class EfektMotoru:
         with self._kilit:
             self._dur, self._is, self.ad = dur, is_, ad
         is_.start()
+        uyaniklik_guncelle()
 
     def _dongu(self, tv, fonk, renk, parlaklik, durum, aralik, dur):
         t0 = time.time()
@@ -534,6 +552,7 @@ class EfektMotoru:
         with self._kilit:
             if self._dur is dur:
                 self._dur, self._is, self.ad = None, None, None
+        uyaniklik_guncelle()
 
     def durdur(self):
         with self._kilit:
@@ -543,6 +562,101 @@ class EfektMotoru:
             dur.set()
         if is_ and is_ is not threading.current_thread():
             is_.join(timeout=5)  # son kare, sonraki komutun üstüne yazmasın
+        if dur:
+            uyaniklik_guncelle()
+
+
+class UyanikKilit:
+    """Termux'ta telefonu yalnızca uyku zamanlayıcısı ya da efekt çalışırken uyanık tutar (pil dostu)."""
+
+    def __init__(self):
+        self._kilit = threading.Lock()
+        self.aktif = False
+
+    def ayarla(self, gerekli):
+        if not TERMUX:
+            return
+        with self._kilit:
+            if gerekli == self.aktif:
+                return
+            komut = "termux-wake-lock" if gerekli else "termux-wake-unlock"
+            if shutil.which(komut):
+                try:
+                    subprocess.run([komut], check=False, timeout=10)
+                except (OSError, subprocess.TimeoutExpired):
+                    return
+            self.aktif = gerekli
+
+
+UYANIK = UyanikKilit()
+
+
+def uyaniklik_guncelle():
+    UYANIK.ayarla(DURUM.uyku_bitis is not None or EFEKT.ad is not None)
+
+
+# --------------------------------------------------------------------------- ADB: yazı yazma ve fare
+
+_TR_SADE = str.maketrans("çÇğĞıİöÖşŞüÜ", "cCgGiIoOsSuU")
+
+
+def turkce_sadelestir(metin):
+    """Android'in `input text` komutu yalnızca ASCII yazabilir: ş→s, ğ→g, ı→i…"""
+    metin = unicodedata.normalize("NFKD", str(metin).translate(_TR_SADE)).encode("ascii", "ignore").decode()
+    return "".join(c for c in metin if 32 <= ord(c) < 127)
+
+
+class Adb:
+    def __init__(self):
+        self._kilit = threading.Lock()
+
+    def _calistir(self, *args, zaman_asimi=10, ikili=False):
+        adb = shutil.which("adb")
+        if not adb:
+            raise AdbHatasi("adb-yok", "ADB kurulu değil. Termux'ta bir kez şunu çalıştırın: pkg install android-tools")
+        try:
+            r = subprocess.run([adb, *args], capture_output=True, timeout=zaman_asimi)
+        except subprocess.TimeoutExpired:
+            raise AdbHatasi("kapali", "TV, ADB bağlantısına yanıt vermedi.")
+        if ikili:
+            return r.stdout, r.returncode
+        return (r.stdout + r.stderr).decode("utf-8", "replace").strip(), r.returncode
+
+    def hazirla(self, ip):
+        hedef = f"{ip}:{ADB_PORTU}"
+        with self._kilit:
+            cikti, _ = self._calistir("-s", hedef, "get-state", zaman_asimi=6)
+            if cikti.strip() == "device":
+                return hedef
+            baglan, _ = self._calistir("connect", hedef, zaman_asimi=12)
+            cikti, _ = self._calistir("-s", hedef, "get-state", zaman_asimi=6)
+            if cikti.strip() == "device":
+                return hedef
+            metin = f"{baglan} {cikti}".lower()
+            if "unauthorized" in metin or "authenticat" in metin:
+                raise AdbHatasi(
+                    "izin",
+                    "TV ekranındaki 'USB hata ayıklamaya izin verilsin mi?' penceresinde "
+                    "'Her zaman izin ver'i işaretleyip Tamam'a basın, sonra tekrar deneyin.",
+                )
+            raise AdbHatasi("kapali", "TV'ye ADB ile bağlanılamadı. TV'de 'USB hata ayıklama' açık mı?")
+
+    def kabuk(self, ip, komut, zaman_asimi=15):
+        hedef = self.hazirla(ip)
+        cikti, kod = self._calistir("-s", hedef, "shell", komut, zaman_asimi=zaman_asimi)
+        if kod != 0:
+            raise AdbHatasi("hata", "TV komutu çalıştırmadı. " + cikti[:200])
+        return cikti
+
+    def ekran(self, ip):
+        hedef = self.hazirla(ip)
+        veri, kod = self._calistir("-s", hedef, "exec-out", "screencap", "-p", zaman_asimi=20, ikili=True)
+        if kod != 0 or not veri.startswith(b"\x89PNG"):
+            raise AdbHatasi("hata", "TV'nin ekran görüntüsü alınamadı.")
+        return veri
+
+
+ADB = Adb()
 
 
 EFEKT = EfektMotoru()
@@ -870,6 +984,52 @@ def api(yol, veri):
             raise TvHatasi("Sahne bulunamadı, sayfayı yenileyin.")
         return {"hatalar": sahne_calistir(d, tv, sahne)}
 
+    if yol == "adb/durum":
+        try:
+            ADB.hazirla(tv.ip)
+            return {"durum": "hazir"}
+        except AdbHatasi as h:
+            return {"durum": h.tur, "mesaj": str(h)}
+
+    if yol == "yazi/gonder":
+        metin = turkce_sadelestir(veri.get("metin", ""))[:500]
+        komutlar = []
+        if metin:
+            komutlar.append("input text " + shlex.quote(metin.replace("%", "").replace(" ", "%s")))
+        if veri.get("enter"):
+            komutlar.append("input keyevent 66")
+        if not komutlar:
+            raise TvHatasi("Gönderilecek yazı yok.")
+        ADB.kabuk(tv.ip, " && ".join(komutlar))
+        return {"gonderilen": metin}
+
+    if yol == "yazi/tus":
+        komut = {
+            "enter": "input keyevent 66",
+            "sil": "input keyevent 67",
+            "temizle": "input keyevent 123 " + "67 " * 80,  # sona git, sonra hepsini sil
+        }.get(veri.get("tus"))
+        if not komut:
+            raise TvHatasi("Bilinmeyen tuş.")
+        ADB.kabuk(tv.ip, komut.strip())
+        return {"tamam": True}
+
+    if yol == "fare":
+        islem = veri.get("islem")
+        konum = lambda a: _sayi(veri.get(a, 0), 0, 10000)
+        if islem == "dokun":
+            ADB.kabuk(tv.ip, f"input tap {konum('x')} {konum('y')}")
+        elif islem == "kaydir":
+            sure = _sayi(veri.get("sure", 300), 50, 3000)
+            ADB.kabuk(tv.ip, f"input swipe {konum('x1')} {konum('y1')} {konum('x2')} {konum('y2')} {sure}")
+        elif islem == "uzun":
+            ADB.kabuk(tv.ip, f"input swipe {konum('x')} {konum('y')} {konum('x')} {konum('y')} 900")
+        elif islem == "isaret":
+            ADB.kabuk(tv.ip, f"settings put system show_touches {1 if veri.get('acik') else 0}")
+        else:
+            raise TvHatasi("Bilinmeyen fare işlemi.")
+        return {"tamam": True}
+
     if yol == "uyku":
         dakika = int(veri.get("dakika", 0))
         d.uyku_kur(dakika)
@@ -900,6 +1060,8 @@ class Isleyici(BaseHTTPRequestHandler):
             self._gonder(200, SAYFA, "text/html; charset=utf-8")
         elif self.path == "/manifest.webmanifest":
             self._gonder(200, MANIFEST, "application/manifest+json; charset=utf-8")
+        elif self.path.startswith("/ekran.png"):
+            self._ekran()
         elif self.path.startswith("/api/"):
             self._api({})
         else:
@@ -919,11 +1081,30 @@ class Isleyici(BaseHTTPRequestHandler):
             return
         self._api(veri)
 
+    def _ekran(self):
+        try:
+            png = ADB.ekran(DURUM.eslesmis_tv().ip)
+        except TvHatasi as h:
+            self._hata_gonder(h)
+            return
+        self.send_response(200)
+        self.send_header("Content-Type", "image/png")
+        self.send_header("Content-Length", str(len(png)))
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        self.wfile.write(png)
+
+    def _hata_gonder(self, h):
+        govde = {"hata": str(h)}
+        if isinstance(h, AdbHatasi):
+            govde["adb"] = h.tur
+        self._gonder(502, govde)
+
     def _api(self, veri):
         try:
             self._gonder(200, api(self.path[len("/api/"):], veri))
         except TvHatasi as h:
-            self._gonder(502, {"hata": str(h)})
+            self._hata_gonder(h)
         except BilinmeyenIslem:
             self._gonder(404, {"hata": "Bilinmeyen işlem"})
         except (TypeError, ValueError, IndexError, KeyError):
@@ -1013,7 +1194,7 @@ details[open] summary::before{content:"▾ "}
 .liste small{color:var(--soluk)}
 /* mod seçici */
 .mod{display:flex;background:var(--tus);border-radius:12px;padding:3px;margin-bottom:12px}
-.mod button{flex:1;min-height:36px;font-size:14px;background:none;border-radius:10px}
+.mod button{flex:1;min-height:36px;font-size:14px;white-space:nowrap;padding:0 6px;background:none;border-radius:10px}
 .mod button.secili{background:var(--vurgu);color:#fff;outline:0}
 /* dokunmatik yüzey */
 #pad{height:280px;border-radius:18px;background:radial-gradient(circle at 50% 45%,#262d3c,#1b2029);border:1px solid var(--kenar);display:flex;align-items:center;justify-content:center;text-align:center;color:var(--soluk);font-size:13px;touch-action:none;position:relative;overflow:hidden;margin-bottom:12px}
@@ -1039,10 +1220,27 @@ nav button.secili{color:var(--yazi);background:var(--tus)}
 .katman>.kart{width:100%;max-width:480px;max-height:92vh;overflow:auto;margin:0;border-radius:22px 22px 0 0;padding-bottom:calc(16px + env(safe-area-inset-bottom))}
 .simgeler{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
 .simgeler button{width:44px;min-height:44px;padding:0;font-size:22px}
+/* fare (ekran) */
+#ekranKutu{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden;touch-action:none;margin-bottom:10px;border:1px solid var(--kenar)}
+#ekranResim{width:100%;height:100%;object-fit:contain;display:block;pointer-events:none;-webkit-user-drag:none}
+#ekranYazi{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--soluk);font-size:14px;padding:16px}
+#imlec{position:absolute;width:22px;height:22px;margin:-2px 0 0 -3px;pointer-events:none;opacity:0;transition:left .15s,top .15s,opacity .3s}
+#imlec.goster{opacity:1}
+#ekranYukleniyor{position:absolute;top:8px;right:8px;width:10px;height:10px;border-radius:50%;background:var(--vurgu);opacity:0;transition:opacity .2s}
+#ekranYukleniyor.goster{opacity:1}
+.kucuk-not{font-size:12px;color:var(--soluk)}
+#yaziForm{display:flex;gap:8px;align-items:center}
+#yaziForm input{flex:1;margin:0}
+#yaziForm button{flex:0 0 auto}
+.adim{margin:6px 0 6px 20px;padding:0;color:var(--yazi);font-size:14px}
+.adim li{margin-bottom:6px}
+code{background:var(--tus);padding:2px 6px;border-radius:6px;font-size:13px;user-select:all;word-break:break-all}
 .durum-cizgi{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#1d3a2a;color:#9be2b8;border-radius:12px;padding:6px 6px 6px 12px;margin-bottom:10px;font-size:14px}
 #mesaj{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(40px);opacity:0;pointer-events:none;background:#2b3142;color:var(--yazi);padding:12px 16px;border-radius:12px;max-width:min(440px,calc(100% - 32px));font-size:14px;transition:transform .25s,opacity .25s;box-shadow:0 8px 24px #0008;z-index:9}
 #mesaj.goster{transform:translateX(-50%) translateY(0);opacity:1}
 #mesaj.hata{background:#5a1f24}
+body:has(.katman:not(.gizli)) #mesaj{bottom:auto;top:calc(12px + env(safe-area-inset-top));transform:translateX(-50%) translateY(-20px)}
+body:has(.katman:not(.gizli)) #mesaj.goster{transform:translateX(-50%) translateY(0)}
 .uyku-durum{color:var(--yesil);font-size:14px;text-align:center;margin-top:8px}
 </style>
 </head>
@@ -1091,9 +1289,25 @@ nav button.secili{color:var(--yazi);background:var(--tus)}
     </div>
 
     <div class="kart">
+      <h2>⌨️ Yazı yaz</h2>
+      <form id="yaziForm" autocomplete="off">
+        <input type="text" id="yaziMetin" placeholder="Ara, adres ya da şifre yaz…" enterkeyhint="send" autocapitalize="off" spellcheck="false">
+        <button class="vurgu" type="submit">Gönder</button>
+      </form>
+      <div class="satir" style="margin-top:8px">
+        <button data-yazi="sil">⌫ Sil</button>
+        <button data-yazi="temizle">Temizle</button>
+        <button data-yazi="enter">↵ Enter</button>
+      </div>
+      <label class="etiket" style="justify-content:flex-start;gap:6px"><input type="checkbox" id="yaziEnter" checked> Gönderince Enter'a da bas (arama yapar)</label>
+      <p class="kucuk-not">Önce TV'de yazı kutusunu seçin. Türkçe harfler TV'ye ş→s, ğ→g, ı→i olarak gider.</p>
+    </div>
+
+    <div class="kart">
       <div class="mod" role="tablist">
         <button data-mod="tuslar">✚ Tuşlar</button>
-        <button data-mod="dokunmatik">👆 Dokunmatik</button>
+        <button data-mod="dokunmatik">👆 Kaydır</button>
+        <button data-mod="fare">🖱️ Fare</button>
       </div>
       <div id="yonTuslari" class="yon">
         <span></span><button data-tus="CursorUp" aria-label="Yukarı">▲</button><span></span>
@@ -1105,6 +1319,20 @@ nav button.secili{color:var(--yazi);background:var(--tus)}
       <div id="pad" class="gizli" aria-label="Dokunmatik yüzey">
         <span id="padOk">●</span>
         <span>Kaydır: yön<br>Dokun: OK<br>Basılı tut: Geri</span>
+      </div>
+      <div id="fare" class="gizli">
+        <div id="ekranKutu" aria-label="TV ekranı">
+          <img id="ekranResim" alt="">
+          <svg id="imlec" viewBox="0 0 24 24"><path d="M3 2l7 19 2.6-7.4L20 11z" fill="#fff" stroke="#000" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          <div id="ekranYazi">TV ekranı yükleniyor…</div>
+          <span id="ekranYukleniyor"></span>
+        </div>
+        <div class="satir" style="margin-bottom:8px">
+          <button id="ekranYenile">↻ Yenile</button>
+          <button id="otoYenile">⏱ Otomatik: açık</button>
+        </div>
+        <label class="etiket" style="justify-content:flex-start;gap:6px;margin-top:0"><input type="checkbox" id="isaretGoster"> TV'de tıklama noktasını göster</label>
+        <p class="kucuk-not">Dokun: tıkla · Sürükle: kaydır · Basılı tut: uzun bas. Netflix gibi korumalı videolar burada siyah görünür.</p>
       </div>
       <div class="satir">
         <button data-tus="Back">↩ Geri</button>
@@ -1280,6 +1508,16 @@ nav button.secili{color:var(--yazi);background:var(--tus)}
   </div>
 </div>
 
+<!-- ============ ADB KURULUMU ============ -->
+<div id="adbKatman" class="katman gizli">
+  <div class="kart">
+    <h2><span>⌨️🖱️ Yazı ve fare kurulumu</span><button class="kucuk" id="adbKapat">✕</button></h2>
+    <p class="bilgi" id="adbAciklama"></p>
+    <div id="adbAdimlar"></div>
+    <button class="vurgu" id="adbTekrar" style="width:100%;margin-top:10px">Tekrar dene</button>
+  </div>
+</div>
+
 <div id="mesaj" role="status"></div>
 
 <script>
@@ -1325,12 +1563,12 @@ async function api(yol, veri){
   try { yanit = await fetch("/api/" + yol, ayar); }
   catch(e){ throw new Error("Kumanda programına ulaşılamadı. Termux'ta program açık mı? (kumanda yazıp Enter)"); }
   const j = await yanit.json().catch(() => ({}));
-  if (!yanit.ok) throw new Error(j.hata || "Bir hata oluştu");
+  if (!yanit.ok){ const h = new Error(j.hata || "Bir hata oluştu"); h.adb = j.adb; throw h; }
   return j;
 }
 async function dene(is, basari){
   try { const s = await is(); if (basari) mesaj(basari); return s; }
-  catch(e){ mesaj(e.message, true); }
+  catch(e){ if (e.adb && e.adb !== "hata") adbKurulumGoster(e.adb, e.message); else mesaj(e.message, true); }
 }
 function titret(ms){ if (navigator.vibrate) navigator.vibrate(ms || 12); }
 const hex = rgb => "#" + rgb.map(x => x.toString(16).padStart(2,"0")).join("");
@@ -1357,6 +1595,7 @@ function sekmeAc(ad){
   window.scrollTo(0, 0);
   if (ad === "kanallar" && kanallar === null) kanallariYukle(false);
   if (ad === "sahneler" && !uygulamalar.length) uygulamalariYukle(false);
+  if (typeof ekranDongusu === "function"){ if (fareAcik()) ekranDongusu(); else ekranDurdur(); }
 }
 for (const b of $$("[data-git]")) b.onclick = () => sekmeAc(b.dataset.git);
 
@@ -1431,9 +1670,150 @@ function modSec(mod){
   for (const b of $$("[data-mod]")) b.classList.toggle("secili", b.dataset.mod === mod);
   $("#yonTuslari").classList.toggle("gizli", mod !== "tuslar");
   $("#pad").classList.toggle("gizli", mod !== "dokunmatik");
+  $("#fare").classList.toggle("gizli", mod !== "fare");
   sakla("mod", mod);
+  if (mod === "fare") ekranDongusu(); else ekranDurdur();
 }
 for (const b of $$("[data-mod]")) b.onclick = () => modSec(b.dataset.mod);
+const fareAcik = () => !$("#fare").classList.contains("gizli") && !$("#kumanda").classList.contains("gizli")
+  && !document.querySelector('.sekme[data-sekme="kumanda"]').classList.contains("gizli") && !document.hidden;
+
+/* ---------- ADB kurulum rehberi ---------- */
+const ADB_REHBER = {
+  "adb-yok": ["Telefonda bir kez ADB aracını kurmak gerekiyor.", [
+    "Termux bildiriminde <b>Exit</b>'e basıp programı kapatın.",
+    "Termux'u açıp şunu yapıştırın: <code>pkg install -y android-tools</code>",
+    "Sonra <code>kumanda</code> yazıp programı yeniden başlatın ve bu sayfayı yenileyin.",
+  ]],
+  "kapali": ["TV'de bir kez <b>USB hata ayıklama</b>'yı açmak gerekiyor (kablo gerekmez, Wi-Fi üzerinden çalışır).", [
+    "TV'de: <b>Ayarlar → Android ayarları → Cihaz Tercihleri → Hakkında</b>.",
+    "<b>Derleme</b> satırına üst üste 7 kez basın (\"Artık geliştiricisiniz\" yazar). Daha önce yaptıysanız bu adımı atlayın.",
+    "Geri dönüp <b>Geliştirici seçenekleri</b>'ni açın ve <b>USB hata ayıklama</b>'yı açın. Varsa <b>Ağ üzerinden ADB</b>'yi de açın.",
+    "Aşağıdaki <b>Tekrar dene</b>'ye basın; TV'de bir izin penceresi çıkacak.",
+  ]],
+  "izin": ["TV ekranında bir izin penceresi çıktı.", [
+    "TV'deki <b>\"USB hata ayıklamaya izin verilsin mi?\"</b> penceresinde <b>Bu bilgisayardan her zaman izin ver</b>'i işaretleyin.",
+    "<b>Tamam</b>'a basın, sonra aşağıdaki <b>Tekrar dene</b>'ye basın.",
+    "Pencere görünmüyorsa Tekrar dene'ye basıp TV ekranına bakın.",
+  ]],
+};
+function adbKurulumGoster(tur, ayrinti){
+  const r = ADB_REHBER[tur];
+  if (!r){ mesaj(ayrinti, true); return; }
+  ekranDurdur();
+  $("#adbAciklama").textContent = r[0].replace(/<[^>]+>/g, "");
+  const ol = el("ol", {className:"adim"});
+  for (const adim of r[1]){ const li = el("li"); li.innerHTML = adim; ol.append(li); }  // sabit metin
+  $("#adbAdimlar").innerHTML = ""; $("#adbAdimlar").append(ol);
+  $("#adbKatman").classList.remove("gizli");
+}
+$("#adbKapat").onclick = () => $("#adbKatman").classList.add("gizli");
+$("#adbKatman").onclick = e => { if (e.target.id === "adbKatman") $("#adbKatman").classList.add("gizli"); };
+$("#adbTekrar").onclick = async () => {
+  const d = $("#adbTekrar"); d.disabled = true; d.textContent = "Bağlanılıyor…";
+  const s = await api("adb/durum").catch(e => ({durum:"hata", mesaj:e.message}));
+  d.disabled = false; d.textContent = "Tekrar dene";
+  if (s.durum === "hazir"){ $("#adbKatman").classList.add("gizli"); mesaj("Bağlandı! ⌨️🖱️ Yazı ve fare hazır"); if (fareAcik()) ekranDongusu(); }
+  else if (ADB_REHBER[s.durum]) adbKurulumGoster(s.durum, s.mesaj);
+  else mesaj(s.mesaj || "Bağlanılamadı", true);
+};
+
+/* ---------- yazı yazma ---------- */
+$("#yaziForm").addEventListener("submit", async e => {
+  e.preventDefault();
+  const metin = $("#yaziMetin").value;
+  if (!metin && !$("#yaziEnter").checked) return;
+  titret();
+  const s = await dene(() => api("yazi/gonder", {metin, enter: $("#yaziEnter").checked}));
+  if (s){ mesaj("⌨️ Gönderildi" + (s.gonderilen && s.gonderilen !== metin ? ": " + s.gonderilen : "")); $("#yaziMetin").value = ""; if (fareAcik()) ekranSonra(600); }
+});
+for (const b of $$("[data-yazi]")) b.onclick = () => { titret(); dene(() => api("yazi/tus", {tus: b.dataset.yazi})); if (fareAcik()) ekranSonra(500); };
+
+/* ---------- fare (TV ekranı) ---------- */
+let ekranZ = null, ekranYukleniyor = false, ekranUrl = null, otoYenile = oku("otoYenile") !== "0";
+function otoYaz(){ $("#otoYenile").textContent = "⏱ Otomatik: " + (otoYenile ? "açık" : "kapalı"); }
+otoYaz();
+async function ekranAl(){
+  if (ekranYukleniyor) return;
+  ekranYukleniyor = true; $("#ekranYukleniyor").classList.add("goster");
+  try {
+    const r = await fetch("/ekran.png?t=" + Date.now());
+    if (!r.ok){
+      const j = await r.json().catch(() => ({}));
+      const h = new Error(j.hata || "Ekran alınamadı"); h.adb = j.adb; throw h;
+    }
+    const url = URL.createObjectURL(await r.blob());
+    const img = $("#ekranResim");
+    await new Promise((tamam, hata) => { img.onload = tamam; img.onerror = hata; img.src = url; });
+    if (ekranUrl) URL.revokeObjectURL(ekranUrl);
+    ekranUrl = url;
+    $("#ekranYazi").classList.add("gizli");
+    return true;
+  } catch(e){
+    $("#ekranYazi").classList.remove("gizli");
+    $("#ekranYazi").textContent = e.message;
+    if (e.adb && e.adb !== "hata") adbKurulumGoster(e.adb, e.message);
+    return false;
+  } finally {
+    ekranYukleniyor = false; $("#ekranYukleniyor").classList.remove("goster");
+  }
+}
+function ekranDurdur(){ clearTimeout(ekranZ); ekranZ = null; }
+async function ekranDongusu(){
+  ekranDurdur();
+  if (!fareAcik()) return;
+  const oldu = await ekranAl();
+  if (oldu && otoYenile && fareAcik()) ekranZ = setTimeout(ekranDongusu, 1500);
+}
+function ekranSonra(ms){ ekranDurdur(); ekranZ = setTimeout(ekranDongusu, ms); }
+$("#ekranYenile").onclick = () => { titret(); ekranDongusu(); };
+$("#otoYenile").onclick = () => { otoYenile = !otoYenile; sakla("otoYenile", otoYenile ? "1" : "0"); otoYaz(); if (otoYenile) ekranDongusu(); };
+$("#isaretGoster").checked = oku("isaret") === "1";
+$("#isaretGoster").onchange = e => { sakla("isaret", e.target.checked ? "1" : "0"); dene(() => api("fare", {islem:"isaret", acik:e.target.checked}), e.target.checked ? "TV'de tıklama noktası gösterilecek" : "Tıklama noktası kapatıldı"); };
+
+(() => {
+  const kutu = $("#ekranKutu"), img = $("#ekranResim"), imlec = $("#imlec");
+  let bas = null;
+  // Dokunulan noktayı TV ekranının piksel koordinatına çevir (görüntü kutuya "contain" ile sığar)
+  function tvKonum(x, y){
+    if (!img.naturalWidth) return null;
+    const r = kutu.getBoundingClientRect();
+    const olcek = Math.min(r.width / img.naturalWidth, r.height / img.naturalHeight);
+    const gw = img.naturalWidth * olcek, gh = img.naturalHeight * olcek;
+    const ox = r.left + (r.width - gw) / 2, oy = r.top + (r.height - gh) / 2;
+    const tx = (x - ox) / olcek, ty = (y - oy) / olcek;
+    if (tx < 0 || ty < 0 || tx > img.naturalWidth || ty > img.naturalHeight) return null;
+    return {x: Math.round(tx), y: Math.round(ty), px: x - r.left, py: y - r.top};
+  }
+  function imlecGoster(k){ imlec.style.left = k.px + "px"; imlec.style.top = k.py + "px"; imlec.classList.add("goster"); }
+  kutu.addEventListener("pointerdown", e => {
+    e.preventDefault();
+    const k = tvKonum(e.clientX, e.clientY);
+    if (!k) return;
+    kutu.setPointerCapture(e.pointerId);
+    bas = {k, t: Date.now(), x: e.clientX, y: e.clientY, son: k};
+    imlecGoster(k);
+    ekranDurdur();
+  });
+  kutu.addEventListener("pointermove", e => {
+    if (!bas) return;
+    const k = tvKonum(e.clientX, e.clientY);
+    if (k){ bas.son = k; imlecGoster(k); }
+  });
+  kutu.addEventListener("pointerup", e => {
+    if (!bas) return;
+    const b = bas; bas = null;
+    const mesafe = Math.hypot(e.clientX - b.x, e.clientY - b.y);
+    const sure = Date.now() - b.t;
+    titret();
+    let veri;
+    if (mesafe < 12) veri = sure > 600 ? {islem:"uzun", x:b.k.x, y:b.k.y} : {islem:"dokun", x:b.k.x, y:b.k.y};
+    else veri = {islem:"kaydir", x1:b.k.x, y1:b.k.y, x2:b.son.x, y2:b.son.y, sure: Math.max(150, Math.min(1000, sure))};
+    dene(() => api("fare", veri)).then(() => ekranSonra(veri.islem === "kaydir" ? 900 : 700));
+  });
+  kutu.addEventListener("pointercancel", () => { bas = null; });
+  kutu.addEventListener("contextmenu", e => e.preventDefault());
+})();
 
 (() => {
   const pad = $("#pad");
@@ -1805,7 +2185,9 @@ $("#eslesmeSil").onclick = async () => {
 };
 
 document.addEventListener("visibilitychange", async () => {
-  if (document.hidden || !durum.eslesmis) return;
+  if (document.hidden){ ekranDurdur(); return; }
+  if (!durum.eslesmis) return;
+  if (fareAcik()) ekranDongusu();
   sesOku();
   const d = await api("durum").catch(() => null);
   if (d){ efektGoster(d.efekt); uykuGoster(d.uyku); }
@@ -1820,6 +2202,38 @@ baslat();
 # --------------------------------------------------------------------------- başlatma
 
 
+def termux_kisayolu_yaz(port):
+    """Termux:Widget için ana ekran kısayolu: program kapalıysa başlatır, sonra paneli tarayıcıda açar."""
+    klasor = os.path.expanduser("~/.shortcuts")
+    bash = os.path.join(os.environ.get("PREFIX", "/usr"), "bin", "bash")
+    url = f"http://localhost:{port}"
+    icerik = (
+        f"#!{bash}\n"
+        "# TV Kumandası kısayolu (philips_kumanda.py tarafından oluşturuldu)\n"
+        f'if curl -s -o /dev/null --max-time 1 "{url}/api/durum"; then\n'
+        f'  termux-open-url "{url}"\n'
+        "  exit 0\n"
+        "fi\n"
+        f'(sleep 2; termux-open-url "{url}") &\n'
+        f"exec {shlex.quote(sys.executable)} {shlex.quote(os.path.abspath(__file__))} --port {port}\n"
+    )
+    yol = os.path.join(klasor, "TV Kumandası")
+    try:
+        os.makedirs(klasor, exist_ok=True)
+        try:
+            with open(yol, encoding="utf-8") as f:
+                if f.read() == icerik:
+                    return yol
+        except OSError:
+            pass
+        with open(yol, "w", encoding="utf-8") as f:
+            f.write(icerik)
+        os.chmod(yol, 0o755)
+        return yol
+    except OSError:
+        return None
+
+
 def main():
     ayristirici = argparse.ArgumentParser(description="Philips Android TV için telefon kumandası")
     ayristirici.add_argument("--port", type=int, default=8000, help="Panelin açılacağı port (varsayılan 8000)")
@@ -1832,16 +2246,17 @@ def main():
         sys.exit(1)
 
     ip = yerel_ip()
-    termux = "com.termux" in os.environ.get("PREFIX", "")
-    if termux and shutil.which("termux-wake-lock"):
-        # Android'in programı arka planda uyutmaması için (uyku zamanlayıcısı buna bağlı)
-        subprocess.run(["termux-wake-lock"], check=False)
+    kisayol = termux_kisayolu_yaz(secenekler.port) if TERMUX else None
     print()
     print("  📺 Philips TV kumandası çalışıyor")
     print()
-    if termux:
+    if TERMUX:
         print(f"  Telefonun tarayıcısında açın:  http://localhost:{secenekler.port}")
         print("  Bu ekranı kapatabilirsiniz; program arka planda çalışmaya devam eder.")
+        if kisayol:
+            print("  Ana ekran simgesi: Termux:Widget kurup ana ekrana 'TV Kumandası' kısayolunu ekleyin.")
+        if not shutil.which("adb"):
+            print("  Yazı yazma ve fare için bir kez: pkg install android-tools")
     else:
         print(f"  Telefonun tarayıcısında açın:  http://{ip}:{secenekler.port}")
         print(f"  Bu cihazda açmak için:         http://localhost:{secenekler.port}")
@@ -1857,8 +2272,7 @@ def main():
     except KeyboardInterrupt:
         print("\nKapatılıyor.")
         sunucu.server_close()
-        if termux and shutil.which("termux-wake-unlock"):
-            subprocess.run(["termux-wake-unlock"], check=False)
+        UYANIK.ayarla(False)
 
 
 if __name__ == "__main__":

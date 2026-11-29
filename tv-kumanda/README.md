@@ -9,8 +9,14 @@ Panel dört sekmeden oluşur:
 **🎮 Kumanda**
 - Güç, ana ekran, kaynak, yön tuşları, OK, geri, ses (basılı tutunca hızlı), sessiz, kanal, oynat/duraklat,
   rakamlar, renkli tuşlar, altyazı; ses kaydıracı
-- **Dokunmatik yüzey:** yön tuşları yerine parmağını kaydırarak gezin. Kaydır = yön (kaydırmaya devam ettikçe
+- **👆 Kaydır modu:** yön tuşları yerine parmağını kaydırarak gezin. Kaydır = yön (kaydırmaya devam ettikçe
   yeni adım), dokun = OK, basılı tut = Geri. Seçim hatırlanır.
+- **🖱️ Fare modu:** TV'nin ekranı telefonda görünür (birkaç saniyede bir yenilenir). Görüntüde nereye dokunursan TV'de
+  oraya tıklanır; sürükleyince sayfa kayar, basılı tutunca uzun basılır. İstersen TV'de de tıklama noktası görünür.
+  Web'de gezinmek için idealdir. Netflix gibi korumalı videolar görüntüde siyah çıkar. *(ADB gerekir, aşağıya bakın)*
+- **⌨️ Yazı yaz:** YouTube/Netflix araması, web adresi ya da şifreyi telefon klavyesiyle yaz; Sil, Temizle, Enter.
+  Türkçe harfler TV'ye ş→s, ğ→g, ı→i olarak gider (Android'in yazı komutu yalnızca İngilizce harfleri destekler).
+  *(ADB gerekir)*
 
 **✨ Işık (Ambilight)**
 - Aç/kapat; videoyu takip et, rahat (göz dostu), canlı, oyun, müziğe göre, ekolayzır, lav, okyanus
@@ -66,14 +72,37 @@ Kayıtlı renkler, sahneler ve favori kanallar `philips_kayitlar.json` dosyasın
 
 Sonraki seferlerde Termux'u açıp yalnızca `kumanda` yazmanız yeterli.
 
+### Ana ekrana tek dokunuşluk simge (Termux:Widget)
+
+Program Termux'ta her açıldığında `~/.shortcuts/TV Kumandası` kısayolunu kendisi oluşturur. Bir kez:
+
+1. F-Droid'den **Termux:Widget**'ı kurun (Termux ile aynı yerden).
+2. Ana ekranda boş bir yere basılı tutun → **Widget'lar** → **Termux:Widget** → **Termux shortcut** (tek simge)
+   → **TV Kumandası**.
+
+Simgeye dokununca program kapalıysa başlar, sonra panel tarayıcıda açılır. Program zaten açıksa doğrudan panel açılır.
+
+### Yazı yazma ve fare için (bir kez, ADB)
+
+Philips'in kumanda arayüzünde yazı gönderme ve ekrana tıklama yok; bunlar Android'in ADB aracıyla yapılır.
+Panelde ilk kez kullandığınızda adımlar ekranda çıkar:
+
+1. Termux'ta: `pkg install -y android-tools`
+2. TV'de: *Ayarlar → Android ayarları → Cihaz Tercihleri → Hakkında* → **Derleme**'ye 7 kez basın;
+   sonra *Geliştirici seçenekleri* → **USB hata ayıklama**'yı açın (varsa **Ağ üzerinden ADB**'yi de). Kablo gerekmez.
+3. Panelde **Tekrar dene**'ye basınca TV'de "USB hata ayıklamaya izin verilsin mi?" çıkar:
+   **Her zaman izin ver**'i işaretleyip **Tamam**'a basın.
+
+ADB, TV'ye geniş erişim verir; yalnızca kendi telefonunuza izin verin.
+
 **Yeni sürüme güncellemek için:** çalışan programı durdurun (Termux bildiriminde **Exit**), Termux'u yeniden açıp
 şunu yapıştırın. Eşleşme, sahneler ve favoriler korunur:
 
 ```
-curl -Lo ~/kumanda.py https://raw.githubusercontent.com/aliyaziciogluuu-bit/Deneme-2/ccr-b1258467-glc2dv/tv-kumanda/philips_kumanda.py && python ~/kumanda.py
+pkg install -y android-tools && curl -Lo ~/kumanda.py https://raw.githubusercontent.com/aliyaziciogluuu-bit/Deneme-2/ccr-b1258467-glc2dv/tv-kumanda/philips_kumanda.py && python ~/kumanda.py
 ```
-Program arka planda çalışırken Android'in onu kapatmaması için Termux bildirimindeki "Acquire wakelock"
-kendiliğinden açılır; ayrıca Ayarlar → Uygulamalar → Termux → Pil → **Kısıtlama yok** seçin.
+Uyku zamanlayıcısı ya da Ambilight efekti çalışırken program telefonu kendiliğinden uyanık tutar, bitince bırakır
+(pil dostu). Ayrıca Ayarlar → Uygulamalar → Termux → Pil → **Kısıtlama yok** seçin.
 
 ### İlk eşleştirme (bir kez)
 
@@ -97,6 +126,9 @@ Eşleşme `philips_ayar.json` dosyasına kaydedilir; program her açıldığınd
 | Uyku zamanlayıcısı ya da efekt durdu | Programın (bilgisayarda ya da Termux'ta) açık kalması gerekir. |
 | Kanal listesi boş | TV'de kayıtlı uydu/anten kanalı yoksa liste boş gelir; yalnızca uygulamalardan izliyorsanız normaldir. |
 | Efektler kesik kesik | Efekt hızı Wi-Fi'ya bağlıdır; telefonu modeme yaklaştırın. |
+| Fare/yazı: "ADB ile bağlanılamadı" | TV'de USB hata ayıklama açık mı? TV yeniden başladıysa izin penceresi tekrar çıkabilir. |
+| Fare modunda görüntü siyah | Netflix, Disney+ gibi uygulamalar ekran görüntüsünü engeller; tıklama yine çalışır. |
+| Simgeye dokununca panel açılmıyor | Ayarlar → Uygulamalar → Termux → **Diğer uygulamaların üzerinde göster** iznini verin. |
 
 ## Güvenlik notu
 
