@@ -4,14 +4,33 @@ Philips **Android TV / Google TV** için telefondan kullanılan kumanda ve Ambil
 
 ## Neler yapar?
 
-- **Kumanda:** güç, ana ekran, kaynak, yön tuşları, OK, geri, ses (basılı tutunca hızlı), sessiz, kanal,
-  oynat/duraklat, rakamlar, renkli tuşlar, altyazı
-- **Ses kaydıracı:** sesi tek hareketle istediğin seviyeye getirir
-- **Ambilight:** aç/kapat; videoyu takip et, rahat (göz dostu), canlı, oyun, müziğe göre, ekolayzır, lav, okyanus
-- **Sabit Ambilight rengi:** sinema, gece, sıcak beyaz gibi hazır renkler ya da istediğin renk, ayarlanabilir parlaklıkla
-  (TV'nin kendi kumandasında bu yok)
-- **Uygulamalar:** TV'deki tüm uygulamalar (YouTube, Netflix, tabii…) tek dokunuşla açılır
-- **Uyku zamanlayıcısı:** 15 dk – 1,5 saat sonra Ambilight'ı ve TV'yi kapatır
+Panel dört sekmeden oluşur:
+
+**🎮 Kumanda**
+- Güç, ana ekran, kaynak, yön tuşları, OK, geri, ses (basılı tutunca hızlı), sessiz, kanal, oynat/duraklat,
+  rakamlar, renkli tuşlar, altyazı; ses kaydıracı
+- **Dokunmatik yüzey:** yön tuşları yerine parmağını kaydırarak gezin. Kaydır = yön (kaydırmaya devam ettikçe
+  yeni adım), dokun = OK, basılı tut = Geri. Seçim hatırlanır.
+
+**✨ Işık (Ambilight)**
+- Aç/kapat; videoyu takip et, rahat (göz dostu), canlı, oyun, müziğe göre, ekolayzır, lav, okyanus
+- **Hareketli efektler:** gökkuşağı, mum ışığı, gün batımı, nefes (seçili renkle), disko, polis. Efektleri program
+  oynatır; program açık kaldıkça sürer, başka bir ışık seçilince durur.
+- **Sabit renk:** hazır renkler ya da istediğin renk, parlaklık ayarıyla; beğendiğin renkleri kaydet
+  (silmek için renge basılı tut)
+
+**📺 Kanallar**
+- TV'deki kanal listesi, adla ya da numarayla arama
+- ☆ ile favori kanallar; favoriye tek dokunuşla geçiş (çıkarmak için basılı tut)
+- TV doğrudan kanal değiştirmeyi kabul etmezse kanal numarası tuşlanarak geçilir
+
+**🎬 Sahneler**
+- Tek dokunuşla birden çok ayar: Ambilight (stil, renk ya da efekt), ses seviyesi, açılacak uygulama / favori kanal /
+  TV yayını ve uyku zamanlayıcısı. TV kapalıysa önce açılır.
+- Hazır sahneler: Film gecesi, Maç, Parti, Uyku. **✎ Düzenle** ile değiştir, **＋ Yeni sahne** ile kendi sahneni yap.
+- Uygulamalar listesi ve uyku zamanlayıcısı (15 dk – 1,5 saat sonra Ambilight'ı ve TV'yi kapatır)
+
+Kayıtlı renkler, sahneler ve favori kanallar `philips_kayitlar.json` dosyasında tutulur.
 
 ## Gerekenler
 
@@ -46,6 +65,13 @@ Philips **Android TV / Google TV** için telefondan kullanılan kumanda ve Ambil
 3. Telefonun tarayıcısında `http://localhost:8000` adresini açın.
 
 Sonraki seferlerde Termux'u açıp yalnızca `kumanda` yazmanız yeterli.
+
+**Yeni sürüme güncellemek için:** çalışan programı durdurun (Termux bildiriminde **Exit**), Termux'u yeniden açıp
+şunu yapıştırın. Eşleşme, sahneler ve favoriler korunur:
+
+```
+curl -Lo ~/kumanda.py https://raw.githubusercontent.com/aliyaziciogluuu-bit/Deneme-2/ccr-b1258467-glc2dv/tv-kumanda/philips_kumanda.py && python ~/kumanda.py
+```
 Program arka planda çalışırken Android'in onu kapatmaması için Termux bildirimindeki "Acquire wakelock"
 kendiliğinden açılır; ayrıca Ayarlar → Uygulamalar → Termux → Pil → **Kısıtlama yok** seçin.
 
@@ -68,7 +94,9 @@ Eşleşme `philips_ayar.json` dosyasına kaydedilir; program her açıldığınd
 | TV kapalıyken açılmıyor | TV'de *Ayarlar → Kablosuz ve ağlar → Wi-Fi ile aç (WoWLAN)* seçeneğini açın. |
 | "TV bu kumandayı tanımıyor" | ⚙️ Ayarlar → *Başka TV ile eşleştir* ile yeniden eşleştirin. |
 | Bir Ambilight stili çalışmıyor | Bazı modellerde her stil bulunmaz; başka bir stil deneyin. |
-| Uyku zamanlayıcısı çalışmadı | Programın (bilgisayarda ya da Termux'ta) açık kalması gerekir. |
+| Uyku zamanlayıcısı ya da efekt durdu | Programın (bilgisayarda ya da Termux'ta) açık kalması gerekir. |
+| Kanal listesi boş | TV'de kayıtlı uydu/anten kanalı yoksa liste boş gelir; yalnızca uygulamalardan izliyorsanız normaldir. |
+| Efektler kesik kesik | Efekt hızı Wi-Fi'ya bağlıdır; telefonu modeme yaklaştırın. |
 
 ## Güvenlik notu
 

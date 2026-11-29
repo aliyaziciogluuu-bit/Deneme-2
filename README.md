@@ -129,6 +129,7 @@ Açmak için sayfa adresinizin sonuna `hecemece/` ekleyin. Sınaması: `testler/
 ## TV Kumandası — Philips Android TV için telefon kumandası
 
 `tv-kumanda/philips_kumanda.py`: TV ile aynı Wi-Fi'daki bir bilgisayarda ya da Android telefonda (Termux) çalışan,
-telefon tarayıcısından kullanılan kumanda paneli. Yön tuşları, ses ve kanal, uygulama kısayolları, uyku zamanlayıcısı ve
-Ambilight kontrolü (hazır stiller, istenen sabit renk ve parlaklık). Yalnızca Python 3 gerekir; kurulum ve eşleştirme
-adımları `tv-kumanda/README.md` içinde.
+telefon tarayıcısından kullanılan kumanda paneli. Dört sekme: Kumanda (tuşlar ya da kaydırmalı dokunmatik yüzey),
+Işık (Ambilight stilleri, hareketli efektler, kayıtlı renkler), Kanallar (arama ve favoriler) ve Sahneler (Ambilight, ses,
+uygulama/kanal ve uyku zamanlayıcısını tek dokunuşla ayarlayan, düzenlenebilir sahneler). Yalnızca Python 3 gerekir;
+kurulum ve eşleştirme adımları `tv-kumanda/README.md` içinde.

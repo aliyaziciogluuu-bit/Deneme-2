@@ -17,10 +17,13 @@ Yalnızca Python 3'ün kendi kütüphanelerini kullanır, ek kurulum gerekmez.
 
 import argparse
 import base64
+import colorsys
+import copy
 import hashlib
 import hmac
 import ipaddress
 import json
+import math
 import os
 import random
 import shutil
@@ -37,6 +40,7 @@ from concurrent.futures import ThreadPoolExecutor
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 AYAR_DOSYASI = os.path.join(os.path.dirname(os.path.abspath(__file__)), "philips_ayar.json")
+KAYIT_DOSYASI = os.path.join(os.path.dirname(os.path.abspath(__file__)), "philips_kayitlar.json")
 TV_PORTU = 1926
 API_SURUMU = 6
 
@@ -48,6 +52,10 @@ PAYLASILAN_ANAHTAR = base64.b64decode(
 
 class TvHatasi(Exception):
     """Kullanıcıya gösterilecek Türkçe hata mesajı."""
+
+
+class BilinmeyenIslem(Exception):
+    """Panelden bilinmeyen bir API yolu istendi."""
 
 
 # --------------------------------------------------------------------------- TV istemcisi
@@ -231,6 +239,52 @@ class PhilipsTv:
     def uygulama_ac(self, intent):
         self.istek("activities/launch", {"intent": intent})
 
+    def kanallar(self):
+        db = self.istek("channeldb/tv", zaman_asimi=10)
+        sonuc, gorulen = [], set()
+        for liste in db.get("channelLists") or []:
+            liste_kimligi = liste.get("id")
+            if not liste_kimligi:
+                continue
+            try:
+                veri = self.istek(f"channeldb/tv/channelLists/{liste_kimligi}", zaman_asimi=20)
+            except TvHatasi:
+                continue
+            surum = veri.get("version", liste.get("version", 1))
+            for k in veri.get("Channel") or []:
+                ccid = k.get("ccid")
+                if ccid is None or str(ccid) in gorulen:
+                    continue
+                gorulen.add(str(ccid))
+                no = str(k.get("preset", ""))
+                sonuc.append({
+                    "ccid": ccid,
+                    "no": no,
+                    "ad": (k.get("name") or "").strip() or f"Kanal {no}",
+                    "liste": {"id": liste_kimligi, "version": surum},
+                })
+        sonuc.sort(key=lambda k: (0, int(k["no"]), "") if k["no"].isdigit() else (1, 0, k["ad"].casefold()))
+        return sonuc
+
+    def kanal_ac(self, kanal):
+        try:
+            self.istek("activities/tv", {
+                "channel": {"ccid": kanal["ccid"], "preset": kanal.get("no", ""), "name": kanal.get("ad", "")},
+                "channelList": kanal.get("liste") or {"id": "allter", "version": 1},
+            })
+            return
+        except TvHatasi:
+            no = str(kanal.get("no", ""))
+            if not no.isdigit():
+                raise
+        # Yedek yol: TV yayınına geçip kanal numarasını tuşla
+        self.tus("WatchTV")
+        time.sleep(1.0)
+        for rakam in no:
+            self.tus("Digit" + rakam)
+            time.sleep(0.25)
+        self.tus("Confirm")
+
 
 def adres_ayir(adres):
     adres = str(adres).strip()
@@ -290,6 +344,7 @@ class Durum:
         self.uyku_bitis = None
         self.uyku_zamanlayici = None
         self.uygulama_onbellek = []
+        self.kanal_onbellek = []
         self.bekleyen = None  # eşleştirmesi süren (tv, ad)
         self.yukle()
 
@@ -315,7 +370,9 @@ class Durum:
 
     def sifirla(self):
         self.uyku_iptal()
+        EFEKT.durdur()
         self.tv, self.ad, self.eslesmis, self.uygulama_onbellek = None, "", False, []
+        self.kanal_onbellek = []
         try:
             os.remove(AYAR_DOSYASI)
         except OSError:
@@ -347,6 +404,7 @@ class Durum:
         tv = self.tv
         if not tv:
             return
+        EFEKT.durdur()
         try:
             if tv.guc_durumu() == "On":
                 try:
@@ -361,6 +419,288 @@ class Durum:
         if self.uyku_bitis is None:
             return None
         return max(0, int(self.uyku_bitis - time.time()))
+
+    # ---- adla / kimlikle bulma
+
+    def uygulama_bul(self, tv, ad):
+        for yenile in (False, True):
+            if yenile or not self.uygulama_onbellek:
+                self.uygulama_onbellek = tv.uygulamalar()
+            for u in self.uygulama_onbellek:
+                if u["ad"].casefold() == str(ad).casefold():
+                    return u
+        raise TvHatasi(f"'{ad}' uygulaması TV'de bulunamadı.")
+
+    def kanal_bul(self, tv, ccid):
+        for yenile in (False, True):
+            if yenile or not self.kanal_onbellek:
+                try:
+                    self.kanal_onbellek = tv.kanallar()
+                except TvHatasi:
+                    return None
+            for k in self.kanal_onbellek:
+                if str(k["ccid"]) == str(ccid):
+                    return k
+        return None
+
+
+# --------------------------------------------------------------------------- Ambilight efektleri
+# Her efekt (geçen süre, seçili renk, efektin kendi durumu) alır; (r, g, b) ve bir sonraki
+# kareye kadar beklenecek süreyi döndürür. Kareler TV'ye "manual" Ambilight rengi olarak gönderilir.
+
+
+def _efekt_gokkusagi(t, renk, durum):
+    r, g, b = colorsys.hsv_to_rgb((t / 20) % 1, 1, 1)
+    return (r * 255, g * 255, b * 255), 0.3
+
+
+def _efekt_mum(t, renk, durum):
+    durum["p"] = durum.get("p", 0.8) * 0.5 + random.uniform(0.45, 1.0) * 0.5
+    p = durum["p"]
+    return (255 * p, 105 * p, 15 * p), 0.15
+
+
+def _efekt_gunbatimi(t, renk, durum):
+    duraklar = [(255, 90, 0), (255, 40, 70), (150, 0, 130), (60, 0, 160), (255, 40, 70), (255, 90, 0)]
+    konum = (t / 60) % 1 * (len(duraklar) - 1)
+    i = int(konum)
+    f = konum - i
+    a, b = duraklar[i], duraklar[i + 1]
+    return tuple(a[k] + (b[k] - a[k]) * f for k in range(3)), 0.5
+
+
+def _efekt_nefes(t, renk, durum):
+    p = 0.08 + 0.92 * (0.5 - 0.5 * math.cos(2 * math.pi * t / 6))
+    return tuple(c * p for c in (renk or (0, 90, 255))), 0.2
+
+
+def _efekt_disko(t, renk, durum):
+    r, g, b = colorsys.hsv_to_rgb(random.random(), 1, 1)
+    return (r * 255, g * 255, b * 255), 0.5
+
+
+def _efekt_polis(t, renk, durum):
+    return ((255, 0, 0) if int(t / 0.4) % 2 == 0 else (0, 0, 255)), 0.4
+
+
+EFEKTLER = {
+    "gokkusagi": _efekt_gokkusagi,
+    "mum": _efekt_mum,
+    "gunbatimi": _efekt_gunbatimi,
+    "nefes": _efekt_nefes,
+    "disko": _efekt_disko,
+    "polis": _efekt_polis,
+}
+
+
+class EfektMotoru:
+    def __init__(self):
+        self._kilit = threading.Lock()
+        self._dur = None
+        self._is = None
+        self.ad = None
+
+    @staticmethod
+    def _kare(fonk, t, renk, parlaklik, durum):
+        rgb, aralik = fonk(t, renk, durum)
+        return [max(0, min(255, round(c * parlaklik))) for c in rgb], aralik
+
+    def baslat(self, tv, ad, renk=None, parlaklik=1.0):
+        fonk = EFEKTLER[ad]
+        self.durdur()
+        durum = {}
+        rgb, aralik = self._kare(fonk, 0, renk, parlaklik, durum)
+        tv.ambilight_renk(*rgb)  # TV'ye ulaşılamıyorsa hata hemen kullanıcıya döner
+        dur = threading.Event()
+        is_ = threading.Thread(
+            target=self._dongu, args=(tv, fonk, renk, parlaklik, durum, aralik, dur), daemon=True
+        )
+        with self._kilit:
+            self._dur, self._is, self.ad = dur, is_, ad
+        is_.start()
+
+    def _dongu(self, tv, fonk, renk, parlaklik, durum, aralik, dur):
+        t0 = time.time()
+        hata = 0
+        while not dur.wait(aralik):
+            rgb, aralik = self._kare(fonk, time.time() - t0, renk, parlaklik, durum)
+            try:
+                tv.istek("ambilight/cached", {"r": rgb[0], "g": rgb[1], "b": rgb[2]}, zaman_asimi=4)
+                hata = 0
+            except TvHatasi:
+                hata += 1
+                if hata >= 5:  # TV kapandı ya da ağdan çıktı
+                    break
+        with self._kilit:
+            if self._dur is dur:
+                self._dur, self._is, self.ad = None, None, None
+
+    def durdur(self):
+        with self._kilit:
+            dur, is_ = self._dur, self._is
+            self._dur, self._is, self.ad = None, None, None
+        if dur:
+            dur.set()
+        if is_ and is_ is not threading.current_thread():
+            is_.join(timeout=5)  # son kare, sonraki komutun üstüne yazmasın
+
+
+EFEKT = EfektMotoru()
+
+
+# --------------------------------------------------------------------------- kayıtlar (renkler, sahneler, favori kanallar)
+
+VARSAYILAN_SAHNELER = [
+    {"ad": "Film gecesi", "simge": "🎬",
+     "ambilight": {"islem": "renk", "r": 255, "g": 140, "b": 40, "parlaklik": 40},
+     "ses": None, "ac": {"tur": "uygulama", "ad": "Netflix"}, "uyku": None},
+    {"ad": "Maç", "simge": "⚽",
+     "ambilight": {"islem": "stil", "stil": "FOLLOW_VIDEO", "ayar": "IMMERSIVE"},
+     "ses": None, "ac": {"tur": "tv"}, "uyku": None},
+    {"ad": "Parti", "simge": "🎉",
+     "ambilight": {"islem": "efekt", "efekt": "disko", "parlaklik": 100},
+     "ses": None, "ac": {"tur": "uygulama", "ad": "YouTube"}, "uyku": None},
+    {"ad": "Uyku", "simge": "🌙",
+     "ambilight": {"islem": "renk", "r": 120, "g": 0, "b": 0, "parlaklik": 30},
+     "ses": None, "ac": None, "uyku": 30},
+]
+
+
+class Kayitlar:
+    def __init__(self):
+        self.kilit = threading.Lock()
+        self.renkler = []
+        self.sahneler = copy.deepcopy(VARSAYILAN_SAHNELER)
+        self.favori_kanallar = []
+        try:
+            with open(KAYIT_DOSYASI, encoding="utf-8") as f:
+                veri = json.load(f)
+            self.renkler = [[_sayi(c, 0, 255) for c in r][:3] for r in veri.get("renkler", [])]
+            self.sahneler = [sahne_dogrula(x) for x in veri.get("sahneler", self.sahneler)]
+            self.favori_kanallar = [k for k in veri.get("favori_kanallar", []) if isinstance(k, dict)]
+        except (OSError, ValueError, TypeError, KeyError, TvHatasi):
+            pass
+
+    def kaydet(self):
+        with open(KAYIT_DOSYASI, "w", encoding="utf-8") as f:
+            json.dump(self.sozluk(), f, ensure_ascii=False, indent=2)
+
+    def sozluk(self):
+        return {"renkler": self.renkler, "sahneler": self.sahneler, "favori_kanallar": self.favori_kanallar}
+
+
+def _sayi(deger, enaz, encok):
+    return max(enaz, min(encok, int(deger)))
+
+
+def ambilight_dogrula(a):
+    if not isinstance(a, dict):
+        raise ValueError("ambilight")
+    islem = a.get("islem")
+    p = _sayi(a.get("parlaklik", 100), 1, 100)
+    if islem == "renk":
+        return {"islem": "renk", "r": _sayi(a.get("r", 0), 0, 255), "g": _sayi(a.get("g", 0), 0, 255),
+                "b": _sayi(a.get("b", 0), 0, 255), "parlaklik": p}
+    if islem == "stil":
+        if (a.get("stil"), a.get("ayar")) not in AMBILIGHT_STILLERI:
+            raise TvHatasi("Bilinmeyen Ambilight stili.")
+        return {"islem": "stil", "stil": a["stil"], "ayar": a["ayar"]}
+    if islem == "efekt":
+        if a.get("efekt") not in EFEKTLER:
+            raise TvHatasi("Bilinmeyen efekt.")
+        sonuc = {"islem": "efekt", "efekt": a["efekt"], "parlaklik": p}
+        if all(k in a for k in ("r", "g", "b")):
+            sonuc.update({k: _sayi(a[k], 0, 255) for k in ("r", "g", "b")})
+        return sonuc
+    if islem in ("ac", "kapat"):
+        return {"islem": islem}
+    raise TvHatasi("Bilinmeyen Ambilight işlemi.")
+
+
+def ambilight_uygula(tv, a):
+    a = ambilight_dogrula(a)
+    if a["islem"] != "efekt":
+        EFEKT.durdur()
+    p = a.get("parlaklik", 100) / 100
+    if a["islem"] == "renk":
+        tv.ambilight_renk(*(round(a[k] * p) for k in ("r", "g", "b")))
+    elif a["islem"] == "stil":
+        tv.ambilight_stil(a["stil"], a["ayar"])
+    elif a["islem"] == "efekt":
+        renk = tuple(a[k] for k in ("r", "g", "b")) if "r" in a else None
+        EFEKT.baslat(tv, a["efekt"], renk, p)
+    else:
+        tv.ambilight_ac_kapat(a["islem"] == "ac")
+
+
+def sahne_dogrula(s):
+    if not isinstance(s, dict):
+        raise ValueError("sahne")
+    ad = str(s.get("ad") or "").strip()[:30]
+    if not ad:
+        raise TvHatasi("Sahneye bir ad verin.")
+    ac = s.get("ac")
+    if ac:
+        if not isinstance(ac, dict):
+            raise ValueError("ac")
+        tur = ac.get("tur")
+        if tur == "uygulama":
+            ac = {"tur": "uygulama", "ad": str(ac.get("ad") or "")[:60]}
+        elif tur == "kanal":
+            ac = {"tur": "kanal", "ccid": ac.get("ccid"), "no": str(ac.get("no") or "")[:6],
+                  "ad": str(ac.get("ad") or "")[:60]}
+        elif tur == "tv":
+            ac = {"tur": "tv"}
+        else:
+            raise TvHatasi("Bilinmeyen sahne adımı.")
+    return {
+        "ad": ad,
+        "simge": str(s.get("simge") or "⭐")[:4],
+        "ambilight": ambilight_dogrula(s["ambilight"]) if s.get("ambilight") else None,
+        "ses": None if s.get("ses") in (None, "") else _sayi(s["ses"], 0, 100),
+        "ac": ac or None,
+        "uyku": _sayi(s["uyku"], 1, 240) if s.get("uyku") else None,
+    }
+
+
+def sahne_calistir(d, tv, s):
+    try:
+        acik = tv.guc_durumu() == "On"
+    except TvHatasi:
+        acik = False
+    if not acik:
+        tv.guc("On")  # açılamıyorsa hata kullanıcıya döner
+        for _ in range(12):
+            time.sleep(1)
+            try:
+                if tv.guc_durumu() == "On":
+                    break
+            except TvHatasi:
+                pass
+        time.sleep(2)
+
+    adimlar = []
+    if s["ambilight"]:
+        adimlar.append(("Ambilight", lambda: ambilight_uygula(tv, s["ambilight"])))
+    if s["ses"] is not None:
+        adimlar.append(("Ses", lambda: tv.ses_ayarla(seviye=s["ses"])))
+    ac = s["ac"]
+    if ac and ac["tur"] == "uygulama":
+        adimlar.append((ac["ad"], lambda: tv.uygulama_ac(d.uygulama_bul(tv, ac["ad"])["intent"])))
+    elif ac and ac["tur"] == "kanal":
+        adimlar.append((ac["ad"] or "Kanal", lambda: tv.kanal_ac(d.kanal_bul(tv, ac["ccid"]) or ac)))
+    elif ac and ac["tur"] == "tv":
+        adimlar.append(("TV yayını", lambda: tv.tus("WatchTV")))
+    if s["uyku"]:
+        adimlar.append(("Uyku zamanlayıcısı", lambda: d.uyku_kur(s["uyku"])))
+
+    hatalar = []
+    for ad, is_ in adimlar:
+        try:
+            is_()
+        except TvHatasi as h:
+            hatalar.append(f"{ad}: {h}")
+    return hatalar
 
 
 DURUM = Durum()
@@ -383,13 +723,66 @@ AMBILIGHT_STILLERI = {
 }
 
 
+KAYITLAR = Kayitlar()
+
+
 # --------------------------------------------------------------------------- yerel web sunucusu
 
 
 def api(yol, veri):
     d = DURUM
+    k = KAYITLAR
     if yol == "durum":
-        return {"eslesmis": d.eslesmis, "ad": d.ad, "ip": d.tv.ip if d.tv else "", "uyku": d.uyku_kalan()}
+        return {"eslesmis": d.eslesmis, "ad": d.ad, "ip": d.tv.ip if d.tv else "", "uyku": d.uyku_kalan(),
+                "efekt": EFEKT.ad}
+
+    # ---- kayıtlar (TV gerekmez)
+    if yol == "kayitlar":
+        return k.sozluk()
+
+    if yol == "renk-kaydet":
+        renk = [_sayi(veri.get(x, 0), 0, 255) for x in ("r", "g", "b")]
+        with k.kilit:
+            if renk not in k.renkler:
+                k.renkler = (k.renkler + [renk])[-12:]
+                k.kaydet()
+        return k.sozluk()
+
+    if yol == "renk-sil":
+        with k.kilit:
+            del k.renkler[int(veri.get("no"))]
+            k.kaydet()
+        return k.sozluk()
+
+    if yol == "sahne-kaydet":
+        sahne = sahne_dogrula(veri.get("sahne"))
+        no = veri.get("no")
+        with k.kilit:
+            if no is not None and 0 <= int(no) < len(k.sahneler):
+                k.sahneler[int(no)] = sahne
+            elif len(k.sahneler) >= 24:
+                raise TvHatasi("En fazla 24 sahne kaydedilebilir.")
+            else:
+                k.sahneler.append(sahne)
+            k.kaydet()
+        return k.sozluk()
+
+    if yol == "sahne-sil":
+        with k.kilit:
+            del k.sahneler[int(veri.get("no"))]
+            k.kaydet()
+        return k.sozluk()
+
+    if yol == "kanal-favori":
+        ccid = veri.get("ccid")
+        with k.kilit:
+            k.favori_kanallar = [f for f in k.favori_kanallar if str(f.get("ccid")) != str(ccid)]
+            if veri.get("favori"):
+                k.favori_kanallar.append(
+                    {"ccid": ccid, "no": str(veri.get("no") or "")[:6], "ad": str(veri.get("ad") or "")[:60]}
+                )
+            k.kaydet()
+        return k.sozluk()
 
     if yol == "tara":
         return {"tvler": tv_ara()}
@@ -436,46 +829,53 @@ def api(yol, veri):
 
     if yol == "guc":
         if tv.guc_durumu() == "On":
+            EFEKT.durdur()
             tv.guc("Standby")
             return {"durum": "Standby"}
         tv.guc("On")
         return {"durum": "On"}
 
     if yol == "ambilight":
-        islem = veri.get("islem")
-        if islem == "renk":
-            renk = [max(0, min(255, int(veri.get(k, 0)))) for k in ("r", "g", "b")]
-            tv.ambilight_renk(*renk)
-        elif islem == "stil":
-            stil, ayar = veri.get("stil"), veri.get("ayar")
-            if (stil, ayar) not in AMBILIGHT_STILLERI:
-                raise TvHatasi("Bilinmeyen Ambilight stili.")
-            tv.ambilight_stil(stil, ayar)
-        elif islem in ("ac", "kapat"):
-            tv.ambilight_ac_kapat(islem == "ac")
-        else:
-            raise TvHatasi("Bilinmeyen Ambilight işlemi.")
+        ambilight_uygula(tv, veri)
+        return {"tamam": True, "efekt": EFEKT.ad}
+
+    if yol == "efekt-durdur":
+        EFEKT.durdur()
         return {"tamam": True}
 
     if yol == "uygulamalar":
         if veri.get("yenile") or not d.uygulama_onbellek:
             d.uygulama_onbellek = tv.uygulamalar()
-        return {"uygulamalar": [{"no": i, "ad": u["ad"]} for i, u in enumerate(d.uygulama_onbellek)]}
+        return {"uygulamalar": [u["ad"] for u in d.uygulama_onbellek]}
 
     if yol == "uygulama-ac":
-        try:
-            uygulama = d.uygulama_onbellek[int(veri.get("no"))]
-        except (TypeError, ValueError, IndexError):
-            raise TvHatasi("Uygulama listesi eskimiş, yenileyin.")
-        tv.uygulama_ac(uygulama["intent"])
+        tv.uygulama_ac(d.uygulama_bul(tv, veri.get("ad", ""))["intent"])
         return {"tamam": True}
+
+    if yol == "kanallar":
+        if veri.get("yenile") or not d.kanal_onbellek:
+            d.kanal_onbellek = tv.kanallar()
+        return {"kanallar": [{"ccid": x["ccid"], "no": x["no"], "ad": x["ad"]} for x in d.kanal_onbellek]}
+
+    if yol == "kanal-ac":
+        ccid = veri.get("ccid")
+        kanal = d.kanal_bul(tv, ccid) or {"ccid": ccid, "no": str(veri.get("no") or ""), "ad": veri.get("ad", "")}
+        tv.kanal_ac(kanal)
+        return {"tamam": True}
+
+    if yol == "sahne-calistir":
+        try:
+            sahne = k.sahneler[int(veri.get("no"))]
+        except (TypeError, ValueError, IndexError):
+            raise TvHatasi("Sahne bulunamadı, sayfayı yenileyin.")
+        return {"hatalar": sahne_calistir(d, tv, sahne)}
 
     if yol == "uyku":
         dakika = int(veri.get("dakika", 0))
         d.uyku_kur(dakika)
         return {"uyku": d.uyku_kalan()}
 
-    raise LookupError(yol)
+    raise BilinmeyenIslem(yol)
 
 
 class Isleyici(BaseHTTPRequestHandler):
@@ -524,9 +924,9 @@ class Isleyici(BaseHTTPRequestHandler):
             self._gonder(200, api(self.path[len("/api/"):], veri))
         except TvHatasi as h:
             self._gonder(502, {"hata": str(h)})
-        except LookupError:
+        except BilinmeyenIslem:
             self._gonder(404, {"hata": "Bilinmeyen işlem"})
-        except (TypeError, ValueError):
+        except (TypeError, ValueError, IndexError, KeyError):
             self._gonder(400, {"hata": "Geçersiz değer"})
 
 
@@ -560,17 +960,18 @@ SAYFA = r"""<!DOCTYPE html>
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;background:var(--zemin);color:var(--yazi);font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-body{padding:12px 16px calc(24px + env(safe-area-inset-bottom));max-width:480px;margin:0 auto;user-select:none}
-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
-header h1{font-size:18px;margin:0;font-weight:600}
-header small{color:var(--soluk);display:block;font-size:12px;font-weight:400}
+body{padding:12px 16px calc(96px + env(safe-area-inset-bottom));max-width:480px;margin:0 auto;user-select:none}
+header{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+header h1{font-size:18px;margin:0;font-weight:600;flex:1;min-width:0}
+header small{color:var(--soluk);display:block;font-size:12px;font-weight:400;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .kart{background:var(--kart);border:1px solid var(--kenar);border-radius:18px;padding:14px;margin-bottom:12px}
-.kart h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--soluk);margin:0 0 10px;font-weight:600}
+.kart h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--soluk);margin:0 0 10px;font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:8px}
 button{font:inherit;color:var(--yazi);background:var(--tus);border:0;border-radius:14px;min-height:48px;padding:0 12px;cursor:pointer;touch-action:manipulation}
 button:active{background:var(--tus-bas);transform:scale(.97)}
 button.vurgu{background:var(--vurgu);color:#fff}
 button.kirmizi{background:var(--kirmizi);color:#fff}
-button.kucuk{min-height:36px;font-size:14px;border-radius:10px}
+button.kucuk{min-height:34px;font-size:13px;border-radius:10px;padding:0 10px}
+button.secili{outline:2px solid var(--vurgu);outline-offset:-2px}
 .satir{display:flex;gap:8px}
 .satir>*{flex:1}
 .izgara{display:grid;gap:8px}
@@ -583,28 +984,64 @@ button.kucuk{min-height:36px;font-size:14px;border-radius:10px}
 .cift{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .dikey{display:flex;flex-direction:column;gap:8px;align-items:stretch}
 .dikey span{text-align:center;color:var(--soluk);font-size:13px}
-.oynat{grid-template-columns:repeat(4,1fr)}
-.oynat button{font-size:18px}
-.rakam{grid-template-columns:repeat(3,1fr)}
+.dort{grid-template-columns:repeat(4,1fr)}
+.dort button{font-size:18px}
+.uc{grid-template-columns:repeat(3,1fr)}
+.iki{grid-template-columns:repeat(2,1fr)}
+.iki button{font-size:14px}
 .renkler{grid-template-columns:repeat(4,1fr)}
 .renkler button{min-height:52px;font-size:12px;font-weight:600;color:#fff;text-shadow:0 1px 2px #0008}
-.stiller{grid-template-columns:repeat(2,1fr)}
-.stiller button{font-size:14px}
+.kayitli{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.kayitli button{width:44px;min-height:44px;border-radius:50%;border:2px solid #fff3;padding:0}
 .uygulamalar{grid-template-columns:repeat(3,1fr)}
-.uygulamalar button{font-size:13px;min-height:56px;line-height:1.2;overflow:hidden;text-overflow:ellipsis}
+.uygulamalar button{font-size:13px;min-height:56px;line-height:1.2;overflow:hidden;text-overflow:ellipsis;word-break:break-word}
+.sahneler{grid-template-columns:repeat(2,1fr)}
+.sahneler button{min-height:84px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:14px;font-weight:600}
+.sahneler button b{font-size:28px;font-weight:400}
+.sahneler.duzenle button:not(.yeni){outline:2px dashed var(--vurgu);outline-offset:-2px}
+.sahneler .yeni{color:var(--soluk);font-weight:400}
 input[type=range]{width:100%;accent-color:var(--vurgu)}
 input[type=color]{width:100%;height:48px;border:0;border-radius:14px;background:var(--tus);padding:4px}
-input[type=text],input[type=tel]{width:100%;font:inherit;color:var(--yazi);background:var(--tus);border:1px solid var(--kenar);border-radius:12px;padding:12px;margin:6px 0}
+input[type=text],input[type=tel],input[type=search],select{width:100%;font:inherit;color:var(--yazi);background:var(--tus);border:1px solid var(--kenar);border-radius:12px;padding:12px;margin:6px 0}
 details summary{cursor:pointer;color:var(--soluk);font-size:14px;padding:4px 0;list-style:none}
 details summary::before{content:"▸ "}
 details[open] summary::before{content:"▾ "}
-.etiket{display:flex;justify-content:space-between;font-size:14px;color:var(--soluk);margin:8px 0 2px}
+.etiket{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--soluk);margin:10px 0 2px}
 .bilgi{color:var(--soluk);font-size:14px;margin:6px 0}
 .gizli{display:none!important}
 .liste button{width:100%;margin-bottom:8px;text-align:left;display:flex;justify-content:space-between;align-items:center}
 .liste small{color:var(--soluk)}
-#mesaj{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(150%);background:#2b3142;color:var(--yazi);padding:12px 16px;border-radius:12px;max-width:min(440px,calc(100% - 32px));font-size:14px;transition:transform .25s;box-shadow:0 8px 24px #0008;z-index:9}
-#mesaj.goster{transform:translateX(-50%) translateY(0)}
+/* mod seçici */
+.mod{display:flex;background:var(--tus);border-radius:12px;padding:3px;margin-bottom:12px}
+.mod button{flex:1;min-height:36px;font-size:14px;background:none;border-radius:10px}
+.mod button.secili{background:var(--vurgu);color:#fff;outline:0}
+/* dokunmatik yüzey */
+#pad{height:280px;border-radius:18px;background:radial-gradient(circle at 50% 45%,#262d3c,#1b2029);border:1px solid var(--kenar);display:flex;align-items:center;justify-content:center;text-align:center;color:var(--soluk);font-size:13px;touch-action:none;position:relative;overflow:hidden;margin-bottom:12px}
+#pad .iz{position:absolute;width:70px;height:70px;border-radius:50%;background:#4f8cff55;transform:translate(-50%,-50%) scale(.3);opacity:0;pointer-events:none;transition:transform .35s,opacity .35s}
+#pad .iz.goster{transform:translate(-50%,-50%) scale(1);opacity:1;transition:none}
+#padOk{position:absolute;font-size:40px;color:#fff;opacity:0;transition:opacity .4s}
+#padOk.goster{opacity:.9;transition:none}
+/* kanallar */
+.kanal{display:flex;gap:8px;margin-bottom:8px}
+.kanal .kanal-ac{flex:1;text-align:left;display:flex;gap:10px;align-items:center;min-width:0}
+.kanal .kanal-ac span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kanal .no{color:var(--soluk);font-size:13px;min-width:32px;text-align:right}
+.kanal .yildiz{flex:0 0 48px;font-size:20px;color:var(--soluk)}
+.kanal .yildiz.acik{color:#f5c542}
+/* alt menü */
+nav{position:fixed;left:0;right:0;bottom:0;background:#12161dee;backdrop-filter:blur(10px);border-top:1px solid var(--kenar);display:flex;justify-content:center;padding:6px 8px calc(6px + env(safe-area-inset-bottom));z-index:5}
+nav div{display:flex;gap:4px;width:100%;max-width:480px}
+nav button{flex:1;background:none;min-height:56px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:12px;color:var(--soluk);border-radius:12px}
+nav button b{font-size:21px;font-weight:400}
+nav button.secili{color:var(--yazi);background:var(--tus)}
+/* katman (sahne düzenleyici) */
+.katman{position:fixed;inset:0;background:#000a;z-index:8;display:flex;align-items:flex-end;justify-content:center}
+.katman>.kart{width:100%;max-width:480px;max-height:92vh;overflow:auto;margin:0;border-radius:22px 22px 0 0;padding-bottom:calc(16px + env(safe-area-inset-bottom))}
+.simgeler{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.simgeler button{width:44px;min-height:44px;padding:0;font-size:22px}
+.durum-cizgi{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#1d3a2a;color:#9be2b8;border-radius:12px;padding:6px 6px 6px 12px;margin-bottom:10px;font-size:14px}
+#mesaj{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(40px);opacity:0;pointer-events:none;background:#2b3142;color:var(--yazi);padding:12px 16px;border-radius:12px;max-width:min(440px,calc(100% - 32px));font-size:14px;transition:transform .25s,opacity .25s;box-shadow:0 8px 24px #0008;z-index:9}
+#mesaj.goster{transform:translateX(-50%) translateY(0);opacity:1}
 #mesaj.hata{background:#5a1f24}
 .uyku-durum{color:var(--yesil);font-size:14px;text-align:center;margin-top:8px}
 </style>
@@ -613,7 +1050,8 @@ details[open] summary::before{content:"▾ "}
 
 <header>
   <h1>📺 TV Kumandası<small id="tvAdi">Philips</small></h1>
-  <button class="kucuk" id="ayarDugme" aria-label="Ayarlar">⚙️</button>
+  <button class="kirmizi kucuk" id="gucDugme" style="min-height:40px;width:44px;font-size:18px" aria-label="Güç">⏻</button>
+  <button class="kucuk" id="ayarDugme" style="min-height:40px;width:44px" aria-label="Ayarlar">⚙️</button>
 </header>
 
 <!-- ============ EŞLEŞTİRME ============ -->
@@ -638,125 +1076,156 @@ details[open] summary::before{content:"▾ "}
   </div>
 </section>
 
-<!-- ============ KUMANDA ============ -->
+<!-- ============ ANA EKRAN ============ -->
 <main id="kumanda" class="gizli">
 
-  <div class="kart">
-    <div class="izgara ust">
-      <button id="gucDugme" class="kirmizi"><b>⏻</b>Güç</button>
-      <button data-tus="Home"><b>⌂</b>Ana ekran</button>
-      <button data-tus="Source"><b>⇄</b>Kaynak</button>
-      <button data-tus="Options"><b>☰</b>Seçenek</button>
-    </div>
-  </div>
-
-  <div class="kart">
-    <div class="yon">
-      <span></span><button data-tus="CursorUp" aria-label="Yukarı">▲</button><span></span>
-      <button data-tus="CursorLeft" aria-label="Sol">◀</button>
-      <button data-tus="Confirm" class="ok">OK</button>
-      <button data-tus="CursorRight" aria-label="Sağ">▶</button>
-      <span></span><button data-tus="CursorDown" aria-label="Aşağı">▼</button><span></span>
-    </div>
-    <div class="satir">
-      <button data-tus="Back">↩ Geri</button>
-      <button data-tus="Info">ⓘ Bilgi</button>
-      <button data-tus="WatchTV">📡 TV</button>
-    </div>
-  </div>
-
-  <div class="kart">
-    <div class="cift">
-      <div class="dikey">
-        <span>SES <b id="sesSeviye"></b></span>
-        <button data-tus="VolumeUp" data-tekrar>＋</button>
-        <button id="sessizDugme">🔇 Sessiz</button>
-        <button data-tus="VolumeDown" data-tekrar>－</button>
-      </div>
-      <div class="dikey">
-        <span>KANAL</span>
-        <button data-tus="ChannelStepUp">▲</button>
-        <button data-tus="Find">≡ Liste</button>
-        <button data-tus="ChannelStepDown">▼</button>
+  <!-- ---------- Kumanda sekmesi ---------- -->
+  <div class="sekme" data-sekme="kumanda">
+    <div class="kart">
+      <div class="izgara ust">
+        <button data-tus="Home"><b>⌂</b>Ana ekran</button>
+        <button data-tus="Source"><b>⇄</b>Kaynak</button>
+        <button data-tus="Options"><b>☰</b>Seçenek</button>
+        <button data-tus="WatchTV"><b>📡</b>TV</button>
       </div>
     </div>
-    <input type="range" id="sesKaydirac" min="0" max="60" value="0" style="margin-top:12px" aria-label="Ses seviyesi">
-  </div>
 
-  <div class="kart">
-    <div class="izgara oynat">
-      <button data-tus="Rewind" aria-label="Geri sar">⏪</button>
-      <button data-tus="PlayPause" aria-label="Oynat / Duraklat">⏯</button>
-      <button data-tus="Stop" aria-label="Durdur">⏹</button>
-      <button data-tus="FastForward" aria-label="İleri sar">⏩</button>
-    </div>
-    <details style="margin-top:10px">
-      <summary>Rakamlar ve renkli tuşlar</summary>
-      <div class="izgara rakam" style="margin-top:8px">
-        <button data-tus="Digit1">1</button><button data-tus="Digit2">2</button><button data-tus="Digit3">3</button>
-        <button data-tus="Digit4">4</button><button data-tus="Digit5">5</button><button data-tus="Digit6">6</button>
-        <button data-tus="Digit7">7</button><button data-tus="Digit8">8</button><button data-tus="Digit9">9</button>
-        <button data-tus="Subtitle">Altyazı</button><button data-tus="Digit0">0</button><button data-tus="Teletext">Teletekst</button>
+    <div class="kart">
+      <div class="mod" role="tablist">
+        <button data-mod="tuslar">✚ Tuşlar</button>
+        <button data-mod="dokunmatik">👆 Dokunmatik</button>
       </div>
-      <div class="izgara oynat" style="margin-top:8px">
-        <button data-tus="RedColour" style="background:#c62828"></button>
-        <button data-tus="GreenColour" style="background:#2e7d32"></button>
-        <button data-tus="YellowColour" style="background:#f9a825"></button>
-        <button data-tus="BlueColour" style="background:#1565c0"></button>
+      <div id="yonTuslari" class="yon">
+        <span></span><button data-tus="CursorUp" aria-label="Yukarı">▲</button><span></span>
+        <button data-tus="CursorLeft" aria-label="Sol">◀</button>
+        <button data-tus="Confirm" class="ok">OK</button>
+        <button data-tus="CursorRight" aria-label="Sağ">▶</button>
+        <span></span><button data-tus="CursorDown" aria-label="Aşağı">▼</button><span></span>
       </div>
-    </details>
+      <div id="pad" class="gizli" aria-label="Dokunmatik yüzey">
+        <span id="padOk">●</span>
+        <span>Kaydır: yön<br>Dokun: OK<br>Basılı tut: Geri</span>
+      </div>
+      <div class="satir">
+        <button data-tus="Back">↩ Geri</button>
+        <button data-tus="Info">ⓘ Bilgi</button>
+        <button data-tus="Find">≡ Kanallar</button>
+      </div>
+    </div>
+
+    <div class="kart">
+      <div class="cift">
+        <div class="dikey">
+          <span>SES <b id="sesSeviye"></b></span>
+          <button data-tus="VolumeUp" data-tekrar>＋</button>
+          <button id="sessizDugme">🔇 Sessiz</button>
+          <button data-tus="VolumeDown" data-tekrar>－</button>
+        </div>
+        <div class="dikey">
+          <span>KANAL</span>
+          <button data-tus="ChannelStepUp">▲</button>
+          <button data-git="kanallar">⭐ Favoriler</button>
+          <button data-tus="ChannelStepDown">▼</button>
+        </div>
+      </div>
+      <input type="range" id="sesKaydirac" min="0" max="60" value="0" style="margin-top:12px" aria-label="Ses seviyesi">
+    </div>
+
+    <div class="kart">
+      <div class="izgara dort">
+        <button data-tus="Rewind" aria-label="Geri sar">⏪</button>
+        <button data-tus="PlayPause" aria-label="Oynat / Duraklat">⏯</button>
+        <button data-tus="Stop" aria-label="Durdur">⏹</button>
+        <button data-tus="FastForward" aria-label="İleri sar">⏩</button>
+      </div>
+      <details style="margin-top:10px">
+        <summary>Rakamlar ve renkli tuşlar</summary>
+        <div class="izgara uc" style="margin-top:8px">
+          <button data-tus="Digit1">1</button><button data-tus="Digit2">2</button><button data-tus="Digit3">3</button>
+          <button data-tus="Digit4">4</button><button data-tus="Digit5">5</button><button data-tus="Digit6">6</button>
+          <button data-tus="Digit7">7</button><button data-tus="Digit8">8</button><button data-tus="Digit9">9</button>
+          <button data-tus="Subtitle">Altyazı</button><button data-tus="Digit0">0</button><button data-tus="Teletext">Teletekst</button>
+        </div>
+        <div class="izgara dort" style="margin-top:8px">
+          <button data-tus="RedColour" style="background:#c62828" aria-label="Kırmızı"></button>
+          <button data-tus="GreenColour" style="background:#2e7d32" aria-label="Yeşil"></button>
+          <button data-tus="YellowColour" style="background:#f9a825" aria-label="Sarı"></button>
+          <button data-tus="BlueColour" style="background:#1565c0" aria-label="Mavi"></button>
+        </div>
+      </details>
+    </div>
   </div>
 
-  <div class="kart">
-    <h2>✨ <span lang="en">Ambilight</span></h2>
-    <div class="satir" style="margin-bottom:8px">
-      <button data-ambi="ac">Aç</button>
-      <button data-ambi="kapat">Kapat</button>
+  <!-- ---------- Işık sekmesi ---------- -->
+  <div class="sekme" data-sekme="isik">
+    <div class="kart">
+      <h2><span>✨ <span lang="en">Ambilight</span></span></h2>
+      <div id="efektDurum" class="durum-cizgi gizli"><span></span><button class="kucuk" id="efektDurdur">Durdur</button></div>
+      <div class="satir" style="margin-bottom:8px">
+        <button data-ambi="ac">Aç</button>
+        <button data-ambi="kapat">Kapat</button>
+      </div>
+      <div class="izgara iki" id="stilDugmeleri"></div>
     </div>
-    <div class="izgara stiller">
-      <button data-stil="FOLLOW_VIDEO" data-ayar="STANDARD">🎬 Videoyu takip et</button>
-      <button data-stil="FOLLOW_VIDEO" data-ayar="RELAX">😌 Rahat (göz dostu)</button>
-      <button data-stil="FOLLOW_VIDEO" data-ayar="IMMERSIVE">🔥 Canlı</button>
-      <button data-stil="FOLLOW_VIDEO" data-ayar="GAME">🎮 Oyun</button>
-      <button data-stil="FOLLOW_AUDIO" data-ayar="ENERGY_ADAPTIVE_COLORS">🎉 Müziğe göre</button>
-      <button data-stil="FOLLOW_AUDIO" data-ayar="SPECTRUM_ANALYZER">🎵 Ekolayzır</button>
-      <button data-stil="FOLLOW_COLOR" data-ayar="HOT_LAVA">🌋 Lav</button>
-      <button data-stil="FOLLOW_COLOR" data-ayar="DEEP_WATER">🌊 Okyanus</button>
+
+    <div class="kart">
+      <h2>🌈 Hareketli efektler</h2>
+      <div class="izgara iki" id="efektDugmeleri"></div>
+      <p class="bilgi">Efektler bu program tarafından oynatılır; program açık kaldıkça sürer.</p>
     </div>
-    <h2 style="margin-top:14px">Sabit renk</h2>
-    <div class="izgara renkler">
-      <button data-renk="255,140,40" style="background:#ff8c28">Sinema</button>
-      <button data-renk="120,0,0" style="background:#780000">Gece</button>
-      <button data-renk="255,255,255" style="background:#d9d9d9;color:#111;text-shadow:none">Beyaz</button>
-      <button data-renk="255,190,120" style="background:#ffbe78;color:#111;text-shadow:none">Sıcak</button>
-      <button data-renk="0,90,255" style="background:#005aff">Mavi</button>
-      <button data-renk="150,0,255" style="background:#9600ff">Mor</button>
-      <button data-renk="0,200,80" style="background:#00c850">Yeşil</button>
-      <button data-renk="255,0,120" style="background:#ff0078">Pembe</button>
+
+    <div class="kart">
+      <h2>🎨 Sabit renk</h2>
+      <div class="izgara renkler" id="renkDugmeleri"></div>
+      <div class="etiket"><span>Kaydettiğin renkler</span><button class="kucuk" id="renkKaydet">＋ Seçili rengi kaydet</button></div>
+      <div class="kayitli" id="kayitliRenkler"></div>
+      <p class="bilgi" id="kayitliBos">Henüz kayıtlı renk yok. Silmek için renge basılı tut.</p>
+      <div class="etiket"><span>Kendi rengin</span></div>
+      <input type="color" id="renkSecici" value="#4f8cff" aria-label="Renk seç">
+      <div class="etiket"><span>Parlaklık</span><span id="parlaklikYazi">100%</span></div>
+      <input type="range" id="parlaklik" min="5" max="100" value="100" aria-label="Parlaklık">
     </div>
-    <div class="etiket"><span>Kendi rengin</span></div>
-    <input type="color" id="renkSecici" value="#4f8cff" aria-label="Renk seç">
-    <div class="etiket"><span>Parlaklık</span><span id="parlaklikYazi">100%</span></div>
-    <input type="range" id="parlaklik" min="5" max="100" value="100" aria-label="Parlaklık">
   </div>
 
-  <div class="kart">
-    <h2>📱 Uygulamalar</h2>
-    <div id="uygulamaListesi" class="izgara uygulamalar"><span class="bilgi">Yükleniyor…</span></div>
-    <button class="kucuk" id="uygulamaYenile" style="margin-top:8px;width:100%">↻ Listeyi yenile</button>
+  <!-- ---------- Kanallar sekmesi ---------- -->
+  <div class="sekme" data-sekme="kanallar">
+    <div class="kart">
+      <h2>⭐ Favori kanallar</h2>
+      <div id="favoriKanallar" class="izgara uygulamalar"></div>
+      <p class="bilgi" id="favoriBos">Aşağıdaki listeden kanalların yanındaki ☆ işaretine dokunarak favori ekle.</p>
+    </div>
+    <div class="kart">
+      <h2><span>📺 Tüm kanallar</span><button class="kucuk" id="kanalYenile">↻ Yenile</button></h2>
+      <input type="search" id="kanalAra" placeholder="Kanal ara (ad ya da numara)…">
+      <div id="kanalListesi"><p class="bilgi">Yükleniyor…</p></div>
+    </div>
   </div>
 
-  <div class="kart">
-    <h2>🌙 Uyku zamanlayıcısı</h2>
-    <div class="satir">
-      <button data-uyku="15">15 dk</button>
-      <button data-uyku="30">30 dk</button>
-      <button data-uyku="60">1 sa</button>
-      <button data-uyku="90">1,5 sa</button>
+  <!-- ---------- Sahneler sekmesi ---------- -->
+  <div class="sekme" data-sekme="sahneler">
+    <div class="kart">
+      <h2><span>🎬 Sahneler</span><button class="kucuk" id="sahneDuzenle">✎ Düzenle</button></h2>
+      <div id="sahneListesi" class="izgara sahneler"></div>
+      <p class="bilgi">Bir dokunuşla Ambilight, ses, uygulama/kanal ve uyku zamanlayıcısını birlikte ayarlar. TV kapalıysa önce açar.</p>
     </div>
-    <div id="uykuDurum" class="uyku-durum gizli"></div>
-    <button class="kucuk gizli" id="uykuIptal" style="width:100%;margin-top:8px">Zamanlayıcıyı iptal et</button>
-    <p class="bilgi">Süre dolunca Ambilight ve TV kapanır. Bu program çalışır durumda kalmalı.</p>
+
+    <div class="kart">
+      <h2><span>📱 Uygulamalar</span><button class="kucuk" id="uygulamaYenile">↻ Yenile</button></h2>
+      <div id="uygulamaListesi" class="izgara uygulamalar"><span class="bilgi">Yükleniyor…</span></div>
+    </div>
+
+    <div class="kart">
+      <h2>🌙 Uyku zamanlayıcısı</h2>
+      <div class="satir">
+        <button data-uyku="15">15 dk</button>
+        <button data-uyku="30">30 dk</button>
+        <button data-uyku="60">1 sa</button>
+        <button data-uyku="90">1,5 sa</button>
+      </div>
+      <div id="uykuDurum" class="uyku-durum gizli"></div>
+      <button class="kucuk gizli" id="uykuIptal" style="width:100%;margin-top:8px">Zamanlayıcıyı iptal et</button>
+      <p class="bilgi">Süre dolunca Ambilight ve TV kapanır. Bu program çalışır durumda kalmalı.</p>
+    </div>
   </div>
 </main>
 
@@ -771,14 +1240,77 @@ details[open] summary::before{content:"▾ "}
   <button id="ayarKapat" style="width:100%">← Kumandaya dön</button>
 </section>
 
+<nav id="altMenu" class="gizli"><div>
+  <button data-git="kumanda"><b>🎮</b>Kumanda</button>
+  <button data-git="isik"><b>✨</b>Işık</button>
+  <button data-git="kanallar"><b>📺</b>Kanallar</button>
+  <button data-git="sahneler"><b>🎬</b>Sahneler</button>
+</div></nav>
+
+<!-- ============ SAHNE DÜZENLEYİCİ ============ -->
+<div id="sahneKatman" class="katman gizli">
+  <div class="kart">
+    <h2><span id="sahneBaslik">Yeni sahne</span><button class="kucuk" id="sahneVazgec">✕</button></h2>
+    <input type="text" id="sahneAd" maxlength="30" placeholder="Sahne adı (ör. Film gecesi)">
+    <div class="simgeler" id="sahneSimgeler"></div>
+
+    <div class="etiket"><span>✨ Ambilight</span></div>
+    <select id="sahneIsik"></select>
+    <div id="sahneParlaklikKutu">
+      <div class="etiket"><span>Parlaklık</span><span id="sahneParlaklikYazi">100%</span></div>
+      <input type="range" id="sahneParlaklik" min="5" max="100" value="100">
+    </div>
+
+    <div class="etiket"><label><input type="checkbox" id="sahneSesVar"> 🔊 Sesi ayarla</label><span id="sahneSesYazi"></span></div>
+    <input type="range" id="sahneSes" min="0" max="60" value="15" disabled>
+
+    <div class="etiket"><span>📱 Açılacak</span></div>
+    <select id="sahneAc"></select>
+
+    <div class="etiket"><span>🌙 Uyku zamanlayıcısı</span></div>
+    <select id="sahneUyku">
+      <option value="">Yok</option><option value="15">15 dakika</option><option value="30">30 dakika</option>
+      <option value="60">1 saat</option><option value="90">1,5 saat</option><option value="120">2 saat</option>
+    </select>
+
+    <div class="satir" style="margin-top:12px">
+      <button class="kirmizi" id="sahneSil">Sil</button>
+      <button class="vurgu" id="sahneKaydet" style="flex:2">Kaydet</button>
+    </div>
+  </div>
+</div>
+
 <div id="mesaj" role="status"></div>
 
 <script>
 const $ = s => document.querySelector(s);
 const $$ = s => document.querySelectorAll(s);
-let durum = {eslesmis:false};
-let secilenAd = "";
+const el = (etiket, ozellik = {}, ...cocuk) => { const e = document.createElement(etiket); Object.assign(e, ozellik); e.append(...cocuk); return e; };
+const sakla = (a, d) => { try { localStorage.setItem(a, d); } catch(e){} };
+const oku = a => { try { return localStorage.getItem(a); } catch(e){ return null; } };
 
+const STILLER = [
+  ["FOLLOW_VIDEO","STANDARD","🎬 Videoyu takip et"], ["FOLLOW_VIDEO","RELAX","😌 Rahat (göz dostu)"],
+  ["FOLLOW_VIDEO","IMMERSIVE","🔥 Canlı"], ["FOLLOW_VIDEO","GAME","🎮 Oyun"],
+  ["FOLLOW_AUDIO","ENERGY_ADAPTIVE_COLORS","🎉 Müziğe göre"], ["FOLLOW_AUDIO","SPECTRUM_ANALYZER","🎵 Ekolayzır"],
+  ["FOLLOW_COLOR","HOT_LAVA","🌋 Lav"], ["FOLLOW_COLOR","DEEP_WATER","🌊 Okyanus"],
+];
+const EFEKTLER = [
+  ["gokkusagi","🌈 Gökkuşağı"], ["mum","🕯️ Mum ışığı"], ["gunbatimi","🌅 Gün batımı"],
+  ["nefes","💨 Nefes (seçili renk)"], ["disko","🪩 Disko"], ["polis","🚨 Polis"],
+];
+const RENKLER = [
+  ["Sinema",[255,140,40]], ["Gece",[120,0,0]], ["Beyaz",[255,255,255]], ["Sıcak",[255,190,120]],
+  ["Mavi",[0,90,255]], ["Mor",[150,0,255]], ["Yeşil",[0,200,80]], ["Pembe",[255,0,120]],
+];
+const SIMGELER = ["🎬","⚽","🎉","🌙","🍿","🎮","🎵","☕","📰","👶","❤️","⭐"];
+
+let durum = {eslesmis:false};
+let kayit = {renkler:[], sahneler:[], favori_kanallar:[]};
+let uygulamalar = [];
+let kanallar = null;
+
+/* ---------- yardımcılar ---------- */
 function mesaj(yazi, hata){
   const m = $("#mesaj");
   m.textContent = yazi;
@@ -787,34 +1319,58 @@ function mesaj(yazi, hata){
   clearTimeout(mesaj.z);
   mesaj.z = setTimeout(() => m.classList.remove("goster"), hata ? 5000 : 1800);
 }
-
 async function api(yol, veri){
   const ayar = veri === undefined ? {} : {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(veri)};
   let yanit;
   try { yanit = await fetch("/api/" + yol, ayar); }
-  catch(e){ throw new Error("Kumanda programına ulaşılamadı. Bilgisayardaki program açık mı?"); }
+  catch(e){ throw new Error("Kumanda programına ulaşılamadı. Termux'ta program açık mı? (kumanda yazıp Enter)"); }
   const j = await yanit.json().catch(() => ({}));
   if (!yanit.ok) throw new Error(j.hata || "Bir hata oluştu");
   return j;
 }
-
 async function dene(is, basari){
   try { const s = await is(); if (basari) mesaj(basari); return s; }
   catch(e){ mesaj(e.message, true); }
 }
+function titret(ms){ if (navigator.vibrate) navigator.vibrate(ms || 12); }
+const hex = rgb => "#" + rgb.map(x => x.toString(16).padStart(2,"0")).join("");
+const anahtar = o => o ? JSON.stringify(o, Object.keys(o).sort()) : "";
 
+/* basılı tutma algılayıcı (uzun basınca farklı iş) */
+function uzunBasma(dugme, kisa, uzun){
+  let z, uzunOldu = false;
+  dugme.addEventListener("pointerdown", () => { uzunOldu = false; z = setTimeout(() => { uzunOldu = true; titret(30); uzun(); }, 600); });
+  for (const o of ["pointerup","pointerleave","pointercancel"]) dugme.addEventListener(o, () => clearTimeout(z));
+  dugme.addEventListener("click", () => { if (!uzunOldu) kisa(); });
+  dugme.addEventListener("contextmenu", e => e.preventDefault());
+}
+
+/* ---------- ekranlar ve sekmeler ---------- */
 function goster(bolum){
   for (const id of ["eslesme","kumanda","ayarlar"]) $("#"+id).classList.toggle("gizli", id !== bolum);
+  $("#altMenu").classList.toggle("gizli", bolum !== "kumanda");
 }
+function sekmeAc(ad){
+  for (const s of $$(".sekme")) s.classList.toggle("gizli", s.dataset.sekme !== ad);
+  for (const b of $$("nav [data-git]")) b.classList.toggle("secili", b.dataset.git === ad);
+  sakla("sekme", ad);
+  window.scrollTo(0, 0);
+  if (ad === "kanallar" && kanallar === null) kanallariYukle(false);
+  if (ad === "sahneler" && !uygulamalar.length) uygulamalariYukle(false);
+}
+for (const b of $$("[data-git]")) b.onclick = () => sekmeAc(b.dataset.git);
 
 async function baslat(){
   durum = await dene(() => api("durum")) || {eslesmis:false};
   $("#tvAdi").textContent = durum.eslesmis ? `${durum.ad} · ${durum.ip}` : "Eşleştirilmedi";
   if (!durum.eslesmis){ goster("eslesme"); return; }
   goster("kumanda");
-  sesOku();
-  uygulamalariYukle(false);
+  sekmeAc(oku("sekme") || "kumanda");
+  modSec(oku("mod") || "tuslar");
+  efektGoster(durum.efekt);
   uykuGoster(durum.uyku);
+  sesOku();
+  kayitlariYukle();
 }
 
 /* ---------- eşleştirme ---------- */
@@ -824,19 +1380,15 @@ $("#taraDugme").onclick = async () => {
   const s = await dene(() => api("tara", {}));
   d.disabled = false; d.textContent = "🔍 Ağda TV ara";
   if (!s) return;
-  if (!s.tvler.length){ kutu.innerHTML = '<p class="bilgi">TV bulunamadı. TV açık mı? IP adresini elle girmeyi deneyin.</p>'; return; }
+  if (!s.tvler.length){ kutu.append(el("p", {className:"bilgi", textContent:"TV bulunamadı. TV açık mı? IP adresini elle girmeyi deneyin."})); return; }
   for (const tv of s.tvler){
-    const b = document.createElement("button");
-    b.innerHTML = `<span></span><small></small>`;
-    b.firstChild.textContent = tv.ad; b.lastChild.textContent = tv.ip;
+    const b = el("button", {}, el("span", {textContent: tv.ad}), el("small", {textContent: tv.ip}));
     b.onclick = () => eslesmeBaslat(tv.ip, tv.ad);
-    kutu.appendChild(b);
+    kutu.append(b);
   }
 };
 $("#elleDugme").onclick = () => eslesmeBaslat($("#elleIp").value, "Philips TV");
-
 async function eslesmeBaslat(ip, ad){
-  secilenAd = ad;
   const s = await dene(() => api("eslesme/baslat", {ip, ad}));
   if (!s) return;
   $("#pinKart").classList.remove("gizli");
@@ -849,13 +1401,17 @@ $("#pinDugme").onclick = async () => {
 };
 $("#pin").addEventListener("keydown", e => { if (e.key === "Enter") $("#pinDugme").click(); });
 
-/* ---------- tuşlar ---------- */
-function titret(){ if (navigator.vibrate) navigator.vibrate(12); }
-async function tus(ad){ titret(); await dene(() => api("tus", {tus: ad})); if (ad.startsWith("Volume")) sesOkuGecikmeli(); }
-
+/* ---------- tuşlar (sırayla gönderilir) ---------- */
+let kuyruk = Promise.resolve(), bekleyen = 0;
+function tus(ad){
+  if (bekleyen > 6) return;  // TV yetişemiyorsa fazla tuşu at
+  titret();
+  bekleyen++;
+  kuyruk = kuyruk.then(() => api("tus", {tus: ad})).catch(e => mesaj(e.message, true)).finally(() => bekleyen--);
+  if (ad.startsWith("Volume")) sesOkuGecikmeli();
+}
 for (const b of $$("[data-tus]")){
   if (b.hasAttribute("data-tekrar")){
-    // basılı tutunca tekrar et (ses)
     let z1, z2;
     const bitir = () => { clearTimeout(z1); clearInterval(z2); };
     b.addEventListener("pointerdown", e => { e.preventDefault(); tus(b.dataset.tus); z1 = setTimeout(() => z2 = setInterval(() => tus(b.dataset.tus), 180), 450); });
@@ -864,12 +1420,62 @@ for (const b of $$("[data-tus]")){
     b.onclick = () => tus(b.dataset.tus);
   }
 }
-
 $("#gucDugme").onclick = async () => {
   titret();
   const s = await dene(() => api("guc", {}));
-  if (s) mesaj(s.durum === "On" ? "TV açılıyor" : "TV kapatıldı");
+  if (s){ mesaj(s.durum === "On" ? "TV açılıyor" : "TV kapatıldı"); if (s.durum !== "On") efektGoster(null); }
 };
+
+/* ---------- tuşlar / dokunmatik ---------- */
+function modSec(mod){
+  for (const b of $$("[data-mod]")) b.classList.toggle("secili", b.dataset.mod === mod);
+  $("#yonTuslari").classList.toggle("gizli", mod !== "tuslar");
+  $("#pad").classList.toggle("gizli", mod !== "dokunmatik");
+  sakla("mod", mod);
+}
+for (const b of $$("[data-mod]")) b.onclick = () => modSec(b.dataset.mod);
+
+(() => {
+  const pad = $("#pad");
+  const ESIK = 38;
+  let bas = null, tasindi = false, tutZ = null;
+  function iz(x, y){
+    const r = pad.getBoundingClientRect();
+    const n = el("span", {className:"iz goster"});
+    n.style.left = (x - r.left) + "px"; n.style.top = (y - r.top) + "px";
+    pad.append(n);
+    requestAnimationFrame(() => requestAnimationFrame(() => n.classList.remove("goster")));
+    setTimeout(() => n.remove(), 400);
+  }
+  pad.addEventListener("pointerdown", e => {
+    e.preventDefault();
+    pad.setPointerCapture(e.pointerId);
+    bas = {x:e.clientX, y:e.clientY}; tasindi = false;
+    clearTimeout(tutZ);
+    tutZ = setTimeout(() => { if (bas && !tasindi){ tasindi = true; titret(30); tus("Back"); mesaj("↩ Geri"); } }, 650);
+  });
+  pad.addEventListener("pointermove", e => {
+    if (!bas) return;
+    const dx = e.clientX - bas.x, dy = e.clientY - bas.y;
+    if (Math.abs(dx) < ESIK && Math.abs(dy) < ESIK) return;
+    tasindi = true; clearTimeout(tutZ);
+    if (Math.abs(dx) > Math.abs(dy)) tus(dx > 0 ? "CursorRight" : "CursorLeft");
+    else tus(dy > 0 ? "CursorDown" : "CursorUp");
+    iz(e.clientX, e.clientY);
+    bas = {x:e.clientX, y:e.clientY};  // parmak kaymaya devam ederse yeni adım
+  });
+  const birak = e => {
+    clearTimeout(tutZ);
+    if (bas && !tasindi && e.type === "pointerup"){
+      tus("Confirm");
+      const ok = $("#padOk"); ok.classList.add("goster");
+      requestAnimationFrame(() => requestAnimationFrame(() => ok.classList.remove("goster")));
+    }
+    bas = null;
+  };
+  pad.addEventListener("pointerup", birak);
+  pad.addEventListener("pointercancel", birak);
+})();
 
 /* ---------- ses ---------- */
 let sesBilgi = null;
@@ -878,6 +1484,7 @@ async function sesOku(){
     sesBilgi = await api("ses");
     const k = $("#sesKaydirac");
     k.min = sesBilgi.min ?? 0; k.max = sesBilgi.max ?? 60; k.value = sesBilgi.current ?? 0;
+    $("#sahneSes").max = sesBilgi.max ?? 60;
     $("#sesSeviye").textContent = sesBilgi.muted ? "🔇" : (sesBilgi.current ?? "");
   } catch(e){ $("#sesSeviye").textContent = ""; }
 }
@@ -886,63 +1493,295 @@ $("#sesKaydirac").oninput = e => { $("#sesSeviye").textContent = e.target.value;
 $("#sesKaydirac").onchange = async e => { await dene(() => api("ses", {seviye: +e.target.value})); sesOku(); };
 $("#sessizDugme").onclick = async () => {
   titret();
-  const sessiz = !(sesBilgi && sesBilgi.muted);
-  await dene(() => api("ses", {sessiz}));
+  await dene(() => api("ses", {sessiz: !(sesBilgi && sesBilgi.muted)}));
   sesOku();
 };
 
-/* ---------- ambilight ---------- */
-for (const b of $$("[data-ambi]")) b.onclick = () => dene(() => api("ambilight", {islem: b.dataset.ambi}), b.dataset.ambi === "ac" ? "Ambilight açıldı" : "Ambilight kapatıldı");
-for (const b of $$("[data-stil]")) b.onclick = () => dene(() => api("ambilight", {islem:"stil", stil:b.dataset.stil, ayar:b.dataset.ayar}), b.textContent.trim());
-
+/* ---------- Ambilight ---------- */
 let sonRenk = [255,140,40];
-function renkGonder(){
-  const p = +$("#parlaklik").value / 100;
-  const [r,g,b] = sonRenk.map(x => Math.round(x * p));
-  return dene(() => api("ambilight", {islem:"renk", r, g, b}));
+let sonIsik = null;  // parlaklık değişince yeniden gönderilecek son renk/efekt
+const parlaklik = () => +$("#parlaklik").value;
+
+function efektGoster(ad){
+  durum.efekt = ad || null;
+  const e = EFEKTLER.find(x => x[0] === ad);
+  $("#efektDurum").classList.toggle("gizli", !e);
+  if (e) $("#efektDurum span").textContent = "▶ " + e[1] + " oynuyor";
+  for (const b of $$("[data-efekt]")) b.classList.toggle("secili", b.dataset.efekt === ad);
 }
-for (const b of $$("[data-renk]")) b.onclick = () => { sonRenk = b.dataset.renk.split(",").map(Number); titret(); renkGonder(); };
+async function isik(veri, basari){
+  const s = await dene(() => api("ambilight", veri), basari);
+  if (s) efektGoster(s.efekt);
+  return s;
+}
+for (const b of $$("[data-ambi]")) b.onclick = () => { sonIsik = null; isik({islem: b.dataset.ambi}, b.dataset.ambi === "ac" ? "Ambilight açıldı" : "Ambilight kapatıldı"); };
+for (const [stil, ayar, ad] of STILLER){
+  const b = el("button", {textContent: ad});
+  b.onclick = () => { titret(); sonIsik = null; isik({islem:"stil", stil, ayar}, ad); };
+  $("#stilDugmeleri").append(b);
+}
+for (const [efekt, ad] of EFEKTLER){
+  const b = el("button", {textContent: ad});
+  b.dataset.efekt = efekt;
+  b.onclick = () => {
+    titret();
+    sonIsik = {islem:"efekt", efekt};
+    if (efekt === "nefes") Object.assign(sonIsik, {r:sonRenk[0], g:sonRenk[1], b:sonRenk[2]});
+    isik({...sonIsik, parlaklik: parlaklik()}, ad);
+  };
+  $("#efektDugmeleri").append(b);
+}
+$("#efektDurdur").onclick = async () => { const s = await dene(() => api("efekt-durdur", {}), "Efekt durduruldu"); if (s) efektGoster(null); };
+
+function renkUygula(rgb){
+  sonRenk = rgb;
+  sonIsik = {islem:"renk", r:rgb[0], g:rgb[1], b:rgb[2]};
+  return isik({...sonIsik, parlaklik: parlaklik()});
+}
+for (const [ad, rgb] of RENKLER){
+  const b = el("button", {textContent: ad});
+  b.style.background = hex(rgb);
+  if (rgb[0] + rgb[1] + rgb[2] > 560){ b.style.color = "#111"; b.style.textShadow = "none"; }
+  b.onclick = () => { titret(); renkUygula(rgb); };
+  $("#renkDugmeleri").append(b);
+}
+function gecikmeli(is){ clearTimeout(gecikmeli.z); gecikmeli.z = setTimeout(is, 180); }
 $("#renkSecici").addEventListener("input", e => {
   const h = e.target.value;
-  sonRenk = [1,3,5].map(i => parseInt(h.substr(i,2), 16));
-  clearTimeout(renkGonder.z); renkGonder.z = setTimeout(renkGonder, 150);
+  const rgb = [1,3,5].map(i => parseInt(h.substr(i,2), 16));
+  gecikmeli(() => renkUygula(rgb));
 });
 $("#parlaklik").addEventListener("input", e => {
   $("#parlaklikYazi").textContent = e.target.value + "%";
-  clearTimeout(renkGonder.z); renkGonder.z = setTimeout(renkGonder, 150);
+  if (sonIsik) gecikmeli(() => isik({...sonIsik, parlaklik: parlaklik()}));
 });
+
+/* kayıtlı renkler */
+function kayitliRenkleriCiz(){
+  const kutu = $("#kayitliRenkler"); kutu.innerHTML = "";
+  $("#kayitliBos").classList.toggle("gizli", kayit.renkler.length > 0);
+  kayit.renkler.forEach((rgb, no) => {
+    const b = el("button", {title: hex(rgb)});
+    b.style.background = hex(rgb);
+    b.setAttribute("aria-label", "Kayıtlı renk " + hex(rgb));
+    uzunBasma(b, () => { titret(); renkUygula(rgb); }, async () => {
+      if (!confirm("Bu renk silinsin mi?")) return;
+      const s = await dene(() => api("renk-sil", {no}), "Renk silindi");
+      if (s){ kayit = s; kayitliRenkleriCiz(); }
+    });
+    kutu.append(b);
+  });
+}
+$("#renkKaydet").onclick = async () => {
+  const s = await dene(() => api("renk-kaydet", {r:sonRenk[0], g:sonRenk[1], b:sonRenk[2]}), "Renk kaydedildi");
+  if (s){ kayit = s; kayitliRenkleriCiz(); }
+};
+
+/* ---------- kayıtlar ---------- */
+async function kayitlariYukle(){
+  const s = await dene(() => api("kayitlar"));
+  if (!s) return;
+  kayit = s;
+  kayitliRenkleriCiz();
+  sahneleriCiz();
+  favorileriCiz();
+}
 
 /* ---------- uygulamalar ---------- */
 async function uygulamalariYukle(yenile){
   const kutu = $("#uygulamaListesi");
   try {
-    const s = await api("uygulamalar", {yenile});
+    uygulamalar = (await api("uygulamalar", {yenile})).uygulamalar;
     kutu.innerHTML = "";
-    if (!s.uygulamalar.length){ kutu.innerHTML = '<span class="bilgi">Uygulama bulunamadı.</span>'; return; }
-    for (const u of s.uygulamalar){
-      const b = document.createElement("button");
-      b.textContent = u.ad;
-      b.onclick = () => { titret(); dene(() => api("uygulama-ac", {no: u.no}), u.ad + " açılıyor"); };
-      kutu.appendChild(b);
+    if (!uygulamalar.length){ kutu.append(el("span", {className:"bilgi", textContent:"Uygulama bulunamadı."})); return; }
+    for (const ad of uygulamalar){
+      const b = el("button", {textContent: ad});
+      b.onclick = () => { titret(); dene(() => api("uygulama-ac", {ad}), ad + " açılıyor"); };
+      kutu.append(b);
     }
-  } catch(e){ kutu.innerHTML = ""; const p = document.createElement("span"); p.className = "bilgi"; p.textContent = e.message; kutu.appendChild(p); }
+  } catch(e){ kutu.innerHTML = ""; kutu.append(el("span", {className:"bilgi", textContent: e.message})); }
 }
 $("#uygulamaYenile").onclick = () => uygulamalariYukle(true);
 
+/* ---------- kanallar ---------- */
+const favorimi = ccid => kayit.favori_kanallar.some(f => String(f.ccid) === String(ccid));
+function kanalAc(k){ titret(); dene(() => api("kanal-ac", {ccid:k.ccid, no:k.no, ad:k.ad}), "📺 " + k.ad); }
+async function favoriDegistir(k){
+  titret();
+  const s = await dene(() => api("kanal-favori", {ccid:k.ccid, no:k.no, ad:k.ad, favori: !favorimi(k.ccid)}));
+  if (s){ kayit = s; favorileriCiz(); kanallariCiz(); }
+}
+function favorileriCiz(){
+  const kutu = $("#favoriKanallar"); kutu.innerHTML = "";
+  $("#favoriBos").classList.toggle("gizli", kayit.favori_kanallar.length > 0);
+  for (const k of kayit.favori_kanallar){
+    const b = el("button", {textContent: (k.no ? k.no + " · " : "") + k.ad});
+    uzunBasma(b, () => kanalAc(k), () => { if (confirm(k.ad + " favorilerden çıkarılsın mı?")) favoriDegistir(k); });
+    kutu.append(b);
+  }
+}
+async function kanallariYukle(yenile){
+  const kutu = $("#kanalListesi");
+  kutu.innerHTML = ""; kutu.append(el("p", {className:"bilgi", textContent:"Kanal listesi TV'den alınıyor…"}));
+  try {
+    kanallar = (await api("kanallar", {yenile})).kanallar;
+  } catch(e){
+    kanallar = null;
+    kutu.innerHTML = ""; kutu.append(el("p", {className:"bilgi", textContent: e.message}));
+    return;
+  }
+  kanallariCiz();
+}
+function kanallariCiz(){
+  if (!kanallar) return;
+  const kutu = $("#kanalListesi"); kutu.innerHTML = "";
+  if (!kanallar.length){
+    kutu.append(el("p", {className:"bilgi", textContent:"TV'de kayıtlı kanal bulunamadı. Uydu/anten kanallarını TV'de aratınca burada görünür."}));
+    return;
+  }
+  const ara = $("#kanalAra").value.trim().toLocaleLowerCase("tr");
+  const uyan = kanallar.filter(k => !ara || k.ad.toLocaleLowerCase("tr").includes(ara) || k.no === ara);
+  for (const k of uyan.slice(0, 150)){
+    const ac = el("button", {className:"kanal-ac"}, el("span", {className:"no", textContent:k.no}), el("span", {textContent:k.ad}));
+    ac.onclick = () => kanalAc(k);
+    const fav = favorimi(k.ccid);
+    const y = el("button", {className:"yildiz" + (fav ? " acik" : ""), textContent: fav ? "★" : "☆"});
+    y.setAttribute("aria-label", fav ? "Favorilerden çıkar" : "Favorilere ekle");
+    y.onclick = () => favoriDegistir(k);
+    kutu.append(el("div", {className:"kanal"}, ac, y));
+  }
+  if (uyan.length > 150) kutu.append(el("p", {className:"bilgi", textContent:`İlk 150 kanal gösteriliyor (${uyan.length} sonuç). Aramayı daraltın.`}));
+  if (!uyan.length) kutu.append(el("p", {className:"bilgi", textContent:"Eşleşen kanal yok."}));
+}
+$("#kanalAra").addEventListener("input", () => { clearTimeout(kanallariCiz.z); kanallariCiz.z = setTimeout(kanallariCiz, 150); });
+$("#kanalYenile").onclick = () => kanallariYukle(true);
+
+/* ---------- sahneler ---------- */
+let duzenleModu = false;
+function sahneleriCiz(){
+  const kutu = $("#sahneListesi"); kutu.innerHTML = "";
+  kutu.classList.toggle("duzenle", duzenleModu);
+  kayit.sahneler.forEach((s, no) => {
+    const b = el("button", {}, el("b", {textContent: s.simge}), el("span", {textContent: s.ad}));
+    b.onclick = () => duzenleModu ? duzenleyiciAc(no) : sahneCalistir(no);
+    kutu.append(b);
+  });
+  const yeni = el("button", {className:"yeni"}, el("b", {textContent:"＋"}), el("span", {textContent:"Yeni sahne"}));
+  yeni.onclick = () => duzenleyiciAc(null);
+  kutu.append(yeni);
+  $("#sahneDuzenle").textContent = duzenleModu ? "✓ Bitti" : "✎ Düzenle";
+}
+$("#sahneDuzenle").onclick = () => { duzenleModu = !duzenleModu; sahneleriCiz(); if (duzenleModu) mesaj("Düzenlemek istediğin sahneye dokun"); };
+
+async function sahneCalistir(no){
+  const s = kayit.sahneler[no];
+  titret(20);
+  mesaj(s.simge + " " + s.ad + " başlatılıyor…");
+  const y = await dene(() => api("sahne-calistir", {no}));
+  if (!y) return;
+  if (y.hatalar.length) mesaj("Bazı adımlar olmadı: " + y.hatalar.join(" · "), true);
+  else mesaj(s.simge + " " + s.ad + " hazır");
+  const d = await dene(() => api("durum"));
+  if (d){ efektGoster(d.efekt); uykuGoster(d.uyku); }
+  sesOkuGecikmeli();
+}
+
+/* düzenleyici */
+let duzenlenen = null, secilenSimge = "⭐";
+function secenek(deger, yazi){ return el("option", {value: deger ? anahtar(deger) : "", textContent: yazi}); }
+function grup(ad, ...ogeler){ const g = el("optgroup"); g.label = ad; g.append(...ogeler); return g; }
+function isikSecenekleri(){
+  const s = $("#sahneIsik"); s.innerHTML = "";
+  s.append(secenek(null, "Değiştirme"), secenek({islem:"kapat"}, "Kapat"));
+  s.append(grup("Stiller", ...STILLER.map(([stil, ayar, ad]) => secenek({islem:"stil", stil, ayar}, ad))));
+  const renkler = RENKLER.map(([ad, [r,g,b]]) => secenek({islem:"renk", r, g, b}, "● " + ad));
+  kayit.renkler.forEach(([r,g,b]) => renkler.push(secenek({islem:"renk", r, g, b}, "● Kayıtlı " + hex([r,g,b]))));
+  s.append(grup("Sabit renk", ...renkler));
+  s.append(grup("Efektler", ...EFEKTLER.filter(e => e[0] !== "nefes").map(([efekt, ad]) => secenek({islem:"efekt", efekt}, ad))));
+}
+function acSecenekleri(){
+  const s = $("#sahneAc"); s.innerHTML = "";
+  s.append(secenek(null, "Hiçbiri"), secenek({tur:"tv"}, "📡 TV yayını"));
+  if (uygulamalar.length) s.append(grup("Uygulamalar", ...uygulamalar.map(ad => secenek({tur:"uygulama", ad}, ad))));
+  if (kayit.favori_kanallar.length) s.append(grup("Favori kanallar", ...kayit.favori_kanallar.map(k => secenek({tur:"kanal", ccid:k.ccid, no:k.no, ad:k.ad}, (k.no ? k.no + " · " : "") + k.ad))));
+}
+function sec(select, deger, yazi){
+  const a = anahtar(deger);
+  if (![...select.options].some(o => o.value === a)) select.append(secenek(deger, yazi));
+  select.value = a;
+}
+function parlaklikKutusu(){
+  const v = $("#sahneIsik").value;
+  $("#sahneParlaklikKutu").classList.toggle("gizli", !(v.includes('"renk"') || v.includes('"efekt"')));
+}
+async function duzenleyiciAc(no){
+  if (!uygulamalar.length) await uygulamalariYukle(false);
+  duzenlenen = no;
+  const s = no === null ? {ad:"", simge:"⭐", ambilight:null, ses:null, ac:null, uyku:null} : kayit.sahneler[no];
+  $("#sahneBaslik").textContent = no === null ? "Yeni sahne" : "Sahneyi düzenle";
+  $("#sahneSil").classList.toggle("gizli", no === null);
+  $("#sahneAd").value = s.ad;
+  secilenSimge = s.simge;
+  const sk = $("#sahneSimgeler"); sk.innerHTML = "";
+  for (const sm of SIMGELER){
+    const b = el("button", {textContent: sm, className: sm === secilenSimge ? "secili" : ""});
+    b.onclick = () => { secilenSimge = sm; for (const x of sk.children) x.classList.toggle("secili", x === b); };
+    sk.append(b);
+  }
+  isikSecenekleri();
+  if (s.ambilight){
+    const {parlaklik: p, ...a} = s.ambilight;
+    sec($("#sahneIsik"), a, "(önceki seçim)");
+    $("#sahneParlaklik").value = p || 100;
+  } else { $("#sahneIsik").value = ""; $("#sahneParlaklik").value = 100; }
+  $("#sahneParlaklikYazi").textContent = $("#sahneParlaklik").value + "%";
+  parlaklikKutusu();
+  $("#sahneSesVar").checked = s.ses !== null && s.ses !== undefined;
+  $("#sahneSes").disabled = !$("#sahneSesVar").checked;
+  $("#sahneSes").value = s.ses ?? (sesBilgi ? sesBilgi.current : 15);
+  $("#sahneSesYazi").textContent = $("#sahneSesVar").checked ? $("#sahneSes").value : "";
+  acSecenekleri();
+  if (s.ac) sec($("#sahneAc"), s.ac, s.ac.ad || "(önceki seçim)"); else $("#sahneAc").value = "";
+  $("#sahneUyku").value = s.uyku ? String(s.uyku) : "";
+  if ($("#sahneUyku").value !== (s.uyku ? String(s.uyku) : "")) $("#sahneUyku").append(el("option", {value:String(s.uyku), textContent:s.uyku + " dakika", selected:true}));
+  $("#sahneKatman").classList.remove("gizli");
+}
+$("#sahneIsik").onchange = parlaklikKutusu;
+$("#sahneParlaklik").oninput = e => { $("#sahneParlaklikYazi").textContent = e.target.value + "%"; };
+$("#sahneSesVar").onchange = e => { $("#sahneSes").disabled = !e.target.checked; $("#sahneSesYazi").textContent = e.target.checked ? $("#sahneSes").value : ""; };
+$("#sahneSes").oninput = e => { $("#sahneSesYazi").textContent = e.target.value; };
+$("#sahneVazgec").onclick = () => $("#sahneKatman").classList.add("gizli");
+$("#sahneKatman").onclick = e => { if (e.target.id === "sahneKatman") $("#sahneKatman").classList.add("gizli"); };
+$("#sahneKaydet").onclick = async () => {
+  let ambilight = $("#sahneIsik").value ? JSON.parse($("#sahneIsik").value) : null;
+  if (ambilight && (ambilight.islem === "renk" || ambilight.islem === "efekt")) ambilight.parlaklik = +$("#sahneParlaklik").value;
+  const sahne = {
+    ad: $("#sahneAd").value.trim(),
+    simge: secilenSimge,
+    ambilight,
+    ses: $("#sahneSesVar").checked ? +$("#sahneSes").value : null,
+    ac: $("#sahneAc").value ? JSON.parse($("#sahneAc").value) : null,
+    uyku: $("#sahneUyku").value ? +$("#sahneUyku").value : null,
+  };
+  const s = await dene(() => api("sahne-kaydet", {sahne, no: duzenlenen}), "Sahne kaydedildi");
+  if (s){ kayit = s; $("#sahneKatman").classList.add("gizli"); sahneleriCiz(); }
+};
+$("#sahneSil").onclick = async () => {
+  if (duzenlenen === null || !confirm("Bu sahne silinsin mi?")) return;
+  const s = await dene(() => api("sahne-sil", {no: duzenlenen}), "Sahne silindi");
+  if (s){ kayit = s; $("#sahneKatman").classList.add("gizli"); sahneleriCiz(); }
+};
+
 /* ---------- uyku ---------- */
 let uykuBitis = null;
-function uykuGoster(saniye){
-  uykuBitis = saniye == null ? null : Date.now() + saniye * 1000;
-  uykuYaz();
-}
+function uykuGoster(saniye){ uykuBitis = saniye == null ? null : Date.now() + saniye * 1000; uykuYaz(); }
 function uykuYaz(){
   const yok = uykuBitis == null || uykuBitis <= Date.now();
   $("#uykuDurum").classList.toggle("gizli", yok);
   $("#uykuIptal").classList.toggle("gizli", yok);
   if (yok) return;
   const k = Math.round((uykuBitis - Date.now()) / 1000);
-  const dk = Math.floor(k / 60), sn = String(k % 60).padStart(2, "0");
-  $("#uykuDurum").textContent = `🌙 TV ${dk}:${sn} sonra kapanacak`;
+  $("#uykuDurum").textContent = `🌙 TV ${Math.floor(k / 60)}:${String(k % 60).padStart(2, "0")} sonra kapanacak`;
 }
 setInterval(uykuYaz, 1000);
 for (const b of $$("[data-uyku]")) b.onclick = async () => {
@@ -958,14 +1797,19 @@ $("#ayarDugme").onclick = () => {
   goster("ayarlar");
 };
 $("#ayarKapat").onclick = () => goster("kumanda");
-$("#yenidenEslestir").onclick = () => goster("eslesme");
+$("#yenidenEslestir").onclick = () => { goster("eslesme"); $("#altMenu").classList.add("gizli"); };
 $("#eslesmeSil").onclick = async () => {
   if (!confirm("Eşleştirme silinsin mi? Tekrar kullanmak için TV'deki kodla yeniden eşleştirmeniz gerekir.")) return;
   await dene(() => api("eslesme/sil", {}), "Eşleştirme silindi");
   baslat();
 };
 
-document.addEventListener("visibilitychange", () => { if (!document.hidden && durum.eslesmis) sesOku(); });
+document.addEventListener("visibilitychange", async () => {
+  if (document.hidden || !durum.eslesmis) return;
+  sesOku();
+  const d = await api("durum").catch(() => null);
+  if (d){ efektGoster(d.efekt); uykuGoster(d.uyku); }
+});
 baslat();
 </script>
 </body>
