@@ -1,0 +1,52 @@
+{
+ "000": {
+  "yazi": "Horoz sabahı saatle bilir.",
+  "duyulan": "Horoz sabahı saatle bilir.",
+  "hata": 0,
+  "sure": 1.56,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "001": {
+  "yazi": "Sabah daha ortalık ağarmadan horozun öttüğünü duyuyorsun.",
+  "duyulan": "Sabah daha ortalık ağarmadan horozun öttüğünü duyuyorsun.",
+  "hata": 0,
+  "sure": 2.86,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Bilim insanları bu ötüşün, horozun içindeki biyolojik saat tarafından yönetildiğini bildiriyor.",
+  "duyulan": "Bilim insanları bu ötüşün horozun içindeki biyolojik saat tarafından yönetildiğini bildiriyor.",
+  "hata": 0,
+  "sure": 4.28,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Bu saat yaklaşık bir günlük bir döngüyle çalışıyor.",
+  "duyulan": "Bu saat yaklaşık bir günlük bir döngüyle çalışıyor.",
+  "hata": 0,
+  "sure": 2.4,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Işık ve başka bir horozun ötüşü de horozu öttürebiliyor; ama etkisi yine saate bağlı.",
+  "duyulan": "Işık ve başka bir horozun ötüşü de horozu öttürebiliyor ama etkisi yine saate bağlı.",
+  "hata": 0,
+  "sure": 4.42,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Laboratuvarda küçük gruplarla yapılan bir araştırmada, en üstteki horoz hep önce ötmüş, ötekiler sırayla onu izlemiş.",
+  "duyulan": "Laboratuvarda küçük gruplarla yapılan bir araştırmada en üstteki horoz hep önce ötmüş, ötekiler sırayla onu izlemiş.",
+  "hata": 0,
+  "sure": 6.02,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Yani horoz sabahı saatle biliyor; sen sadece onu duyuyorsun.",
+  "duyulan": "Yani horoz sabahı saatle biliyor. Sen sadece onu duyuyorsun.",
+  "hata": 0,
+  "sure": 3.2,
+  "uygun": true
+ }
+}

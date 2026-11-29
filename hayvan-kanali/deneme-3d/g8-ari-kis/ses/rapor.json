@@ -1,0 +1,58 @@
+{
+ "000": {
+  "yazi": "Bal arıları kışı kümelenerek geçirir.",
+  "duyulan": "bal arıları kışı kümelenerek geçirir.",
+  "hata": 0,
+  "sure": 2.08,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Soğuk basınca kovanın içinde küre biçiminde bir küme oluşturuyorlar.",
+  "duyulan": "Soğuk basınca kovanın içinde küre biçiminde bir küme oluşturuyorlar.",
+  "hata": 0,
+  "sure": 3.68,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Isı üretmek için uçuş kaslarını titreştiriyorlar; yakıtları bal.",
+  "duyulan": "ısı üretmek için uçuş kaslarını titreştiriyorlar. Yakıtları bal.",
+  "hata": 0,
+  "sure": 3.36,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Kümenin ortası en sıcak, dış kabuğu daha serin; hava soğudukça dış tabaka sıkılaşıyor.",
+  "duyulan": "Kümenin ortası en sıcak, dış kabuğu daha serin. Hava soğudukça dış tabaka sıkılaşıyor.",
+  "hata": 0,
+  "sure": 4.82,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Küme sabit durmuyor; bala ulaşmak için kovanda yavaşça yer değiştiriyor.",
+  "duyulan": "Küme sabit durmuyor. Bala ulaşmak için kovanda yavaşça yer değiştiriyor.",
+  "hata": 0,
+  "sure": 3.84,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Küme çok küçük kalırsa kışı çıkaramayabilir.",
+  "duyulan": "Küme çok küçük kalırsa kışı çıkaramayabilir.",
+  "hata": 0,
+  "sure": 2.46,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Kışı geçiren işçi arılar, yaz arılarından çok daha uzun yaşayabiliyor.",
+  "duyulan": "Kışı geçiren işçi arılar yaz arılarından çok daha uzun yaşayabiliyor.",
+  "hata": 0,
+  "sure": 3.0,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Yani sessiz görünen kovanın içinde, bal arıları birbirini ısıtıyor.",
+  "duyulan": "Yani sessiz görünen kovanın içinde bal arıları birbirini ısıtıyor.",
+  "hata": 0,
+  "sure": 3.78,
+  "uygun": true
+ }
+}

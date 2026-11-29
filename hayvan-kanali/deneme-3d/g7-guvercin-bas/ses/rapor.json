@@ -1,0 +1,37 @@
+{
+ "000": {
+  "yazi": "Güvercin başını boşuna sallamıyor.",
+  "duyulan": "güvercin başını boşuna sallamıyor",
+  "hata": 0,
+  "sure": 2.08,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Yürürken başını önce olduğu yerde sabit tutuyor, sonra bir hamleyle ileri atıyor.",
+  "duyulan": "Yürürken başını önce olduğu yerde sabit tutuyor, sonra bir hamle ile ileri atıyor.",
+  "hata": 0,
+  "sure": 4.42,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Gözlerini pek oynatamayan kuşlarda sabit görüntü için başı sabit tutmak çok önemli.",
+  "duyulan": "Gözlerini pek oynatamayan kuşlarda sabit görüntü için başı sabit tutmak çok önemli.",
+  "hata": 0,
+  "sure": 4.56,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Bilim insanları bunu yürürken görüntüyü sabitleme yolu olarak görüyor.",
+  "duyulan": "Bilim insanları bunu, yürürken görüntüyü sabitleme yolu olarak görüyor.",
+  "hata": 0,
+  "sure": 3.7,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Yani güvercin başını boşuna sallamıyor.",
+  "duyulan": "Yani güvercin başını boşuna sallamıyor.",
+  "hata": 0,
+  "sure": 1.88,
+  "uygun": true
+ }
+}

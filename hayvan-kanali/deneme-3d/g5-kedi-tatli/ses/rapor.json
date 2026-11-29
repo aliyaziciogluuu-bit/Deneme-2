@@ -1,0 +1,37 @@
+{
+ "000": {
+  "yazi": "Kedinin tatlı alıcısı çalışmıyor.",
+  "duyulan": "Kedinin tatlı alıcısı çalışmıyor.",
+  "hata": 0,
+  "sure": 2.02,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Dilindeki tat tomurcukları acıyı, ekşiyi ve tuzu algılıyor; tatlıyı büyük olasılıkla değil.",
+  "duyulan": "Dilindeki tat tomurcukları acıyı, ekşiyi ve tuzu algılıyor, tatlıyı büyük olasılıkla değil.",
+  "hata": 0,
+  "sure": 4.98,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Araştırmacılar bunu, tatlı algısı için gereken genlerden birinin kedide işlemez olmasına bağlıyor.",
+  "duyulan": "Araştırmacılar bunu tatlı algısı için gereken genlerden birinin kedi de işlemez olmasına bağlıyor.",
+  "hata": 0,
+  "sure": 5.3,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Bu yüzden şekerli bir şeye senin gibi heveslenmiyor.",
+  "duyulan": "Bu yüzden şekerli bir şeye senin gibi heveslenmiyor.",
+  "hata": 0,
+  "sure": 2.16,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Yani kedi, tatlıyı senin tattığın gibi büyük olasılıkla tatmıyor.",
+  "duyulan": "Yani kedi tatlıyı senin tattığın gibi büyük olasılıkla tatmıyor.",
+  "hata": 0,
+  "sure": 3.38,
+  "uygun": true
+ }
+}
