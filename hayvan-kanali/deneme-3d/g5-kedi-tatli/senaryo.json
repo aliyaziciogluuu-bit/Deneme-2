@@ -1,7 +1,7 @@
 {
   "dikey": true,
-  "baslik": "Kedi Tatlıyı Tadamaz! 🐈 #shorts",
-  "aciklama": "İçinden Bak: kedi tatlıyı gerçekten tadamaz mı? Kedinin dilindeki tat tomurcukları acıyı, ekşiyi ve tuzu algılıyor, tatlıyı değil; araştırmacılar bunu tatlı algısı için gereken genlerden birinin kedide işlemez olmasına bağlıyor.\n\n#shorts #kedi #doğa #avludakikomşular",
+  "baslik": "Kedinin Tatlı Alıcısı Çalışmıyor! 🐈 #shorts",
+  "aciklama": "İçinden Bak: kedinin tatlı alıcısı neden çalışmıyor? Kedinin dilindeki tat tomurcukları acıyı, ekşiyi ve tuzu algılıyor, tatlıyı büyük olasılıkla değil; araştırmacılar bunu tatlı algısı için gereken genlerden birinin kedide işlemez olmasına bağlıyor.\n\n#shorts #kedi #doğa #avludakikomşular",
   "etiketler": [
     "kedi",
     "kedi tatlı tadar mı",
@@ -14,7 +14,7 @@
     "KEDİ",
     "TATLIYI TADAR MI?"
   ],
-  "kapsam": "Evcil kedi genel olarak; kaplan ve çita gibi akrabalar videoya girmedi. Kaynaklardan biri 'tadamayabilir' dediği için son cümle 'senin tattığın gibi' çekincesiyle bitiyor. Sağlık/beslenme tavsiyesi yok.",
+  "kapsam": "Evcil kedi genel olarak; kaplan ve çita gibi akrabalar anlatılmadı. İddia kaynaktaki kadar güçlü söylendi: alıcı çalışmıyor, kedi tatlıyı büyük olasılıkla tadamıyor. Sağlık ve beslenme tavsiyesi yok.",
   "kaynaklar": [
     "Animal Diversity Web – Felis catus: animaldiversity.org/accounts/Felis_catus/",
     "Li ve ark. (2005) Pseudogenization of a Sweet-Receptor Gene Accounts for Cats' Indifference toward Sugar, PLoS Genetics: pmc.ncbi.nlm.nih.gov/articles/PMC1183522/",
@@ -28,12 +28,12 @@
   "tur": "bilgi",
   "sahneler": [
     {
-      "ad": "Kedi Tatlıyı Tadamaz! 🐈 #shorts",
+      "ad": "Kedinin Tatlı Alıcısı Çalışmıyor! 🐈 #shorts",
       "cumleler": [
         {
-          "yazi": "Kedi tatlıyı tadamaz.",
+          "yazi": "Kedinin tatlı alıcısı çalışmıyor.",
           "gorsel_fikri": "Photoreal: tabby cat sitting before a slice of cake on a kitchen counter, window light, whiskers in macro",
-          "dayanak": "ADW Felis catus: «Taste buds … allow domestic cats to perceive bitter, acidic and salty flavors but not sweet» ; PMC1183522 (Li ve ark. 2005): «domestic cats … unlike most mammals, do not prefer and may be unable to detect the sweetness of sugars»; «cat Tas1r2 gene shows a 247-base pair microdeletion … no evidence of protein expression»"
+          "dayanak": "PMC1183522: «the cat lacks the receptor likely necessary for detection of sweet stimuli»; «cat Tas1r2 gene shows a 247-base pair microdeletion … no evidence of protein expression»; ADW Felis catus: «perceive bitter, acidic and salty flavors but not sweet»"
         },
         {
           "yazi": "Dilindeki tat tomurcukları acıyı, ekşiyi ve tuzu algılıyor; tatlıyı değil.",
@@ -48,12 +48,12 @@
         {
           "yazi": "Bu yüzden şekerli bir şeye senin gibi heveslenmiyor.",
           "gorsel_fikri": "Photoreal: cat glances at the cake and walks away indifferent",
-          "dayanak": "PMC1183522 (Li ve ark. 2005): «domestic cats … unlike most mammals, do not prefer and may be unable to detect the sweetness of sugars»; «cat Tas1r2 gene shows a 247-base pair microdeletion … no evidence of protein expression» («do not prefer … sugars»)"
+          "dayanak": "PMC1183522: «do not show a preference for and, most likely, cannot detect sweet-tasting compounds»"
         },
         {
-          "yazi": "Yani kedi tatlıyı tadamaz; en azından senin tattığın gibi.",
+          "yazi": "Yani kedi, tatlıyı senin tattığın gibi büyük olasılıkla tatmıyor.",
           "gorsel_fikri": "Loop: cat back at the counter, nose near cake, then turns away",
-          "dayanak": "ÇIKARIM / ÖZET c1–c4; çekince eklendi çünkü PMC1183522 'may be unable' diyor, ADW 'not sweet' diyor"
+          "dayanak": "ÖZET c1–c4; PMC1183522: «most likely, cannot detect sweet-tasting compounds» (çekinceli ifade kaynakla aynı güçte)"
         }
       ]
     }
