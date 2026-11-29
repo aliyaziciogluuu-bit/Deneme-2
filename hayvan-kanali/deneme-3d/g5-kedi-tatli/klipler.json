@@ -1,0 +1,17 @@
+{
+ "model": "wan",
+ "klipler": [
+  {
+   "ad": "g_kedi_kokla",
+   "gorsel": "g_kedi_pasta",
+   "sure": 5,
+   "istem": "The cat's nose twitches and sniffs near the cake, whiskers move slightly, eyes stay calm, the head moves only a few centimeters. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text, no new animals appear."
+  },
+  {
+   "ad": "g_kedi_don",
+   "gorsel": "g_kedi_yan",
+   "sure": 5,
+   "istem": "The cat slowly turns its head farther away from the cake and looks out toward the window, body stays still. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text, no new animals appear."
+  }
+ ]
+}

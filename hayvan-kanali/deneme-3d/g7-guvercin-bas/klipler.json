@@ -1,0 +1,17 @@
+{
+ "model": "wan",
+ "klipler": [
+  {
+   "ad": "g_guvercin_yuru",
+   "gorsel": "g_guvercin_yan",
+   "sure": 5,
+   "istem": "The pigeon walks forward slowly on the stones, its head stays still in the air for a moment while the body steps ahead, then jerks forward in one quick motion, repeating at a natural rhythm, camera static. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text, no new animals appear."
+  },
+  {
+   "ad": "g_guvercin_git",
+   "gorsel": "g_guvercin_uzak",
+   "sure": 5,
+   "istem": "The pigeon walks away slowly with natural head bobbing, head still and then thrust forward, repeating at a natural rhythm. Single continuous shot, static camera, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text, no new animals appear."
+  }
+ ]
+}

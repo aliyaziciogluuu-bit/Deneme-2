@@ -1,0 +1,33 @@
+{
+  "stil": "Photorealistic nature documentary photograph, shot with a macro or telephoto lens, real-animal anatomy, natural fur or feathers, natural light, shallow depth of field with natural bokeh, calm natural color grading, vertical 9:16 composition with the main subject large. Not a cartoon, not cute, no big shiny eyes, no human facial expression, no 3D animation look. No text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no people.",
+  "gorseller": [
+    {
+      "ad": "g_guvercin_goz",
+      "oran": "9:16",
+      "istem": "Extreme close-up of a pigeon's head in profile: a realistic common rock pigeon (Columba livia: blue-grey body, two dark wing bars, iridescent green-purple neck patch, short dark beak with pale cere, orange-red eye, pinkish-red legs with four toes on each foot, exactly one head, two legs, two wings), orange iris and small black pupil sharp, iridescent neck feathers, beak and cere visible, background of a blurred stone courtyard in warm daylight. One pigeon only. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+      "not": "Yaygın kaya güvercini: turuncu göz, cere, yeşil-mor boyun. İlk kare göz yakın.",
+      "aday": 2
+    },
+    {
+      "ad": "g_guvercin_yan",
+      "oran": "9:16",
+      "istem": "Side-profile shot of a realistic common rock pigeon (Columba livia: blue-grey body, two dark wing bars, iridescent green-purple neck patch, short dark beak with pale cere, orange-red eye, pinkish-red legs with four toes on each foot, exactly one head, two legs, two wings) walking across a stone-paved courtyard, one foot lifted, head and neck thrust forward, warm daylight, blurred street and wall far behind. One pigeon only. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+      "not": "Yan profil yürüyen güvercin; 2 bacak, her ayakta 4 parmak. Tek kuş.",
+      "aday": 2
+    },
+    {
+      "ad": "g_guvercin_uzak",
+      "oran": "9:16",
+      "istem": "Three-quarter rear view of a realistic common rock pigeon (Columba livia: blue-grey body, two dark wing bars, iridescent green-purple neck patch, short dark beak with pale cere, orange-red eye, pinkish-red legs with four toes on each foot, exactly one head, two legs, two wings) walking away across a stone-paved courtyard, neck stretched slightly forward, long shadow on the stones, warm light, blurred background. One pigeon only. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+      "not": "Arkadan 3/4 yürüyen güvercin. Riskli: arkadan bacak/parmak.",
+      "aday": 2
+    },
+    {
+      "ad": "g_avlu_tas",
+      "oran": "9:16",
+      "istem": "Empty stone-paved courtyard in warm daylight, worn grey and ochre stones with small cracks, shallow depth of field, a blurred old wall far behind, no animals, no birds, no people.",
+      "not": "Hayvansız taş avlu.",
+      "aday": 1
+    }
+  ]
+}
