@@ -35,3 +35,6 @@ Kanal sahibi: "Tiktok hesabı olabilir", "Instagramda olabilir". Aynı Shorts vi
 
 ## İleride
 - vidIQ ve Windsor'da Instagram yayın araçları var; hesaplar açılıp bağlanırsa (kanal sahibi onayıyla) yüklemeler otomatikleşebilir.
+
+## Kayıt
+- 29 Kasım akşam: kanal sahibi TikTok ve Instagram hesaplarını açtı, anonimlik ayarlarını yaptı (rehber izni, öneriler, Hesaplar Merkezi). İlk paylaşım: 1. video (sağır yılan kuyruk), sonra günde 1.
