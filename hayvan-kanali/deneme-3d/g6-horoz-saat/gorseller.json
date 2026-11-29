@@ -1,40 +1,40 @@
 {
-  "stil": "Photorealistic nature documentary photograph, shot with a macro or telephoto lens, real-animal anatomy, natural fur or feathers, natural light, shallow depth of field with natural bokeh, calm natural color grading, vertical 9:16 composition with the main subject large. Not a cartoon, not cute, no big shiny eyes, no human facial expression, no 3D animation look. No text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no people.",
-  "gorseller": [
-    {
-      "ad": "g_horoz_cit",
-      "oran": "9:16",
-      "istem": "Close-up in blue pre-dawn light in an Anatolian village yard: a realistic adult domestic rooster (Gallus gallus domesticus: red fleshy comb on top of the head, two red wattles under the beak, small bare earlobe, glossy rust-brown and green-black feathers, long curved tail feathers, two scaly legs with one sharp spur on each leg, exactly one beak, orange-brown eye) standing on a wooden fence post, head and neck stretched up with the beak wide open in a crow, comb and wattles sharp, eye sharp, faint pale sunrise glow far behind, soft cool light. Only one rooster. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-      "not": "Horoz: ibik, 2 sakal, mahmuz, tek gaga. İlk kare gaga/göz yakın. Tek horoz.",
-      "aday": 2
-    },
-    {
-      "ad": "g_pencere_gece",
-      "oran": "9:16",
-      "istem": "Dark Anatolian village stone house at night seen from the yard, one small window with the first faint blue-grey dawn light on the wall, quiet empty yard, wooden fence, no animals, no people, no lamp inside.",
-      "not": "Hayvansız köy evi, ilk ışık.",
-      "aday": 1
-    },
-    {
-      "ad": "g_horoz_goz",
-      "oran": "9:16",
-      "istem": "Extreme macro of a rooster's head in profile: orange-brown eye with round dark pupil, red comb and wattle edge, fine glossy feathers, cool blue morning light, shallow depth of field, realistic, documentary. One rooster only.",
-      "not": "Horoz gözü makro; turuncu-kahve iris. Riskli: yüz.",
-      "aday": 2
-    },
-    {
-      "ad": "g_gokyuzu",
-      "oran": "9:16",
-      "istem": "Village yard and rooftops at the end of night, sky going from deep blue at the top to pale orange at the horizon, soft light, wooden fence in the foreground, empty scene, no animals, no birds.",
-      "not": "Hayvansız şafak göğü.",
-      "aday": 1
-    },
-    {
-      "ad": "g_dort_horoz",
-      "oran": "9:16",
-      "istem": "Interior of a simple plain wooden coop with a horizontal wooden perch: exactly four roosters (each with a red comb, two red wattles, spurs, rust-brown feathers) sitting in a row, the largest one at the left end with its head raised in a crow, the other three below it with smaller bodies and heads lowered, dim cool window light. Exactly four roosters, no hens, no chicks. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-      "not": "Tam 4 horoz; en büyük solda ötüyor, diğerleri bekliyor. Riskli: sayı ve çok hayvan.",
-      "aday": 2
-    }
-  ]
+ "stil": "Photorealistic nature documentary photograph, shot with a macro or telephoto lens, real-animal anatomy, natural fur or feathers, natural light, shallow depth of field with natural bokeh, calm natural color grading, vertical 9:16 composition with the main subject large. Not a cartoon, not cute, no big shiny eyes, no human facial expression, no 3D animation look. No text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no people.",
+ "gorseller": [
+  {
+   "ad": "g_horoz_cit",
+   "oran": "9:16",
+   "istem": "Close-up in blue pre-dawn light in an Anatolian village yard: a realistic adult domestic rooster (Gallus gallus domesticus: red fleshy comb on top of the head, two red wattles under the beak, small bare earlobe, glossy rust-brown and green-black feathers, long curved tail feathers, two scaly legs with one sharp spur on each leg, exactly one beak, orange-brown eye) standing on a wooden fence post, head and neck stretched up with the beak wide open in a crow, comb and wattles sharp, eye sharp, faint pale sunrise glow far behind, soft cool light. Only one rooster. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Horoz: ibik, 2 sakal, mahmuz, tek gaga. İlk kare gaga/göz yakın. Tek horoz.",
+   "aday": 2
+  },
+  {
+   "ad": "g_pencere_gece",
+   "oran": "9:16",
+   "istem": "Ordinary two-storey Anatolian stone village house (about 6 m tall) seen from the yard just before sunrise, a single small unlit window, cold blue-grey dawn light only on the stone wall and the yard, no light coming from inside, brighter than night, quiet empty yard, wooden fence, no animals, no people.",
+   "not": "Hayvansız köy evi, ilk ışık.",
+   "aday": 1
+  },
+  {
+   "ad": "g_horoz_goz",
+   "oran": "9:16",
+   "istem": "Extreme macro of a rooster's head in profile: orange-brown eye with round dark pupil, red comb and wattle edge, fine glossy feathers, cool blue morning light, shallow depth of field, realistic, documentary. One rooster only.",
+   "not": "Horoz gözü makro; turuncu-kahve iris. Riskli: yüz.",
+   "aday": 2
+  },
+  {
+   "ad": "g_gokyuzu",
+   "oran": "9:16",
+   "istem": "Village yard and rooftops at the end of night, sky going from deep blue at the top to pale orange at the horizon, soft light, wooden fence in the foreground, empty scene, no animals, no birds.",
+   "not": "Hayvansız şafak göğü.",
+   "aday": 1
+  },
+  {
+   "ad": "g_dort_horoz",
+   "oran": "9:16",
+   "istem": "Interior of a simple plain wooden coop with a horizontal wooden perch: four adult male roosters of the same rust-brown breed in a row on the perch, each with a long hackle, a sickle tail, a large red comb, two red wattles and spurs. The left one is the largest with its head raised and beak wide open, crowing; the other three are about 15% smaller with closed beaks. All four bodies fully inside the frame, nothing cut at the edges. Exactly four roosters, no hens, no chicks. Dim cool window light. The birds are in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Tam 4 horoz; en büyük solda ötüyor, diğerleri bekliyor. Riskli: sayı ve çok hayvan.",
+   "aday": 1
+  }
+ ]
 }

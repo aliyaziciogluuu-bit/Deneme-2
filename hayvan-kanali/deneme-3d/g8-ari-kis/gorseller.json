@@ -1,40 +1,40 @@
 {
-  "stil": "Photorealistic nature documentary photograph, shot with a macro or telephoto lens, real-animal anatomy, natural fur or feathers, natural light, shallow depth of field with natural bokeh, calm natural color grading, vertical 9:16 composition with the main subject large. Not a cartoon, not cute, no big shiny eyes, no human facial expression, no 3D animation look. No text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no people.",
-  "gorseller": [
-    {
-      "ad": "g_kume_yakin",
-      "oran": "9:16",
-      "istem": "Macro of the surface of a winter cluster of honey bees (Apis mellifera: golden-brown and dark-banded fuzzy abdomen, each bee with six legs and four wings folded flat over the back) tightly packed together, the backs and furry bodies of dozens of bees in shallow depth of field, a few bees in focus in the center, warm amber light, quiet and dense, bees do not fly. Shown as a mass of bees, not as individual portraits. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-      "not": "Küme yüzeyi makro; tek tek arı portresi yok, genel doku. İlk kare. Riskli: arıların anatomisi (yakın).",
-      "aday": 2
-    },
-    {
-      "ad": "g_kume_genel",
-      "oran": "9:16",
-      "istem": "Cutaway view inside a wooden hive in warm light: a round ball-shaped cluster of honey bees (Apis mellifera: golden-brown and dark-banded fuzzy abdomen, each bee with six legs and four wings folded flat over the back) hanging between two vertical wax combs, hundreds of bees tightly packed into a sphere, golden honey cells visible on the combs around it, bees do not fly. Wide view of the cluster, individual bees not in close-up.",
-      "not": "Arı kümesi küre; genel plan. Klip yok (karanlık).",
-      "aday": 2
-    },
-    {
-      "ad": "g_kovan_kar",
-      "oran": "9:16",
-      "istem": "Dusk in a garden: a wooden beehive with a small entrance slit at the bottom covered with fresh snow on the roof and ground, blue evening light, a thin warm glow at the entrance, quiet and still. No bees flying, no people.",
-      "not": "Karlı ahşap kovan, mavi akşam.",
-      "aday": 1
-    },
-    {
-      "ad": "g_petek_bal",
-      "oran": "9:16",
-      "istem": "Macro of a wax honeycomb frame, hexagonal cells, some capped with pale wax and some glistening with golden honey, warm side light, shallow depth of field. No bees, no animals.",
-      "not": "Hayvansız petek ve bal.",
-      "aday": 1
-    },
-    {
-      "ad": "g_kume_kucuk",
-      "oran": "9:16",
-      "istem": "Inside a wooden hive in soft cool light: a small loose group of about thirty honey bees (Apis mellifera: golden-brown and dark-banded fuzzy abdomen, each bee with six legs and four wings folded flat over the back) clustered together on a bare wax comb, lots of empty comb around them, bees do not fly. Wide view, individual bees small in the frame.",
-      "not": "Küçük arı kümesi, boş petek. Riskli: arı anatomisi.",
-      "aday": 2
-    }
-  ]
+ "stil": "Photorealistic nature documentary photograph, shot with a macro or telephoto lens, real-animal anatomy, natural fur or feathers, natural light, shallow depth of field with natural bokeh, calm natural color grading, vertical 9:16 composition with the main subject large. Not a cartoon, not cute, no big shiny eyes, no human facial expression, no 3D animation look. No text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no people.",
+ "gorseller": [
+  {
+   "ad": "g_kume_yakin",
+   "oran": "9:16",
+   "istem": "Macro of the surface of a winter cluster of honey bees (Apis mellifera: golden-brown and dark-banded fuzzy abdomen, each bee with six legs and four wings folded flat over the back) tightly packed together, the backs and furry bodies of dozens of bees in shallow depth of field, a few bees in focus in the center, warm amber light, quiet and dense, bees do not fly. Shown as a mass of bees, not as individual portraits. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Küme yüzeyi makro; tek tek arı portresi yok, genel doku. İlk kare. Riskli: arıların anatomisi (yakın).",
+   "aday": 2
+  },
+  {
+   "ad": "g_kume_genel",
+   "oran": "9:16",
+   "istem": "Cutaway view inside a wooden hive in warm light: a round ball-shaped cluster of honey bees (Apis mellifera: golden-brown and dark-banded fuzzy abdomen, each bee with six legs and four wings folded flat over the back) hanging between two vertical wax combs, hundreds of bees tightly packed into a sphere, golden honey cells visible on the combs around it, bees do not fly. Wide view of the cluster, individual bees not in close-up.",
+   "not": "Arı kümesi küre; genel plan. Klip yok (karanlık).",
+   "aday": 1
+  },
+  {
+   "ad": "g_kovan_kar",
+   "oran": "9:16",
+   "istem": "Dusk in a garden: stacked Langstroth-style wooden hive boxes (about 50 cm wide, 60 cm tall) with a flat lid, only a narrow horizontal entrance slit at the bottom, no round hole on the front, fresh snow on the lid and the ground, blue evening light, quiet and still. No bees flying, no people, no birds.",
+   "not": "Karlı ahşap kovan, mavi akşam.",
+   "aday": 1
+  },
+  {
+   "ad": "g_petek_bal",
+   "oran": "9:16",
+   "istem": "Macro of a wax honeycomb frame, hexagonal cells, some capped with pale wax and some glistening with golden honey, warm side light, shallow depth of field. No bees, no animals.",
+   "not": "Hayvansız petek ve bal.",
+   "aday": 1
+  },
+  {
+   "ad": "g_kume_kucuk",
+   "oran": "9:16",
+   "istem": "Inside a wooden hive in soft cool light: a small loose group of about thirty honey bees (Apis mellifera: golden-brown and dark-banded fuzzy abdomen, each bee with six legs and four wings folded flat over the back) clustered together on a bare wax comb, lots of empty comb around them, bees do not fly. Wide view, individual bees small in the frame.",
+   "not": "Küçük arı kümesi, boş petek. Riskli: arı anatomisi.",
+   "aday": 2
+  }
+ ]
 }
