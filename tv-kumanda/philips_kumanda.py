@@ -51,6 +51,11 @@ KAYIT_DOSYASI = os.path.join(os.path.dirname(os.path.abspath(__file__)), "philip
 TV_PORTU = 1926
 ADB_PORTU = 5555
 TERMUX = "com.termux" in os.environ.get("PREFIX", "")
+BU_DOSYA = os.path.abspath(__file__)
+GUNCELLEME_ADRESLERI = [
+    "https://raw.githubusercontent.com/aliyaziciogluuu-bit/Deneme-2/ccr-b1258467-glc2dv/tv-kumanda/philips_kumanda.py",
+    "https://raw.githubusercontent.com/aliyaziciogluuu-bit/Deneme-2/main/tv-kumanda/philips_kumanda.py",
+]
 API_SURUMU = 6
 
 # Philips JointSpace eşleştirmesinde kullanılan, tüm istemcilerin paylaştığı herkese açık anahtar.
@@ -1321,7 +1326,23 @@ def api(yol, veri):
             d.mac_denendi = time.time()
             threading.Thread(target=mac_ogren, args=(d, d.tv), daemon=True).start()
         return {"eslesmis": d.eslesmis, "ad": d.ad, "ip": d.tv.ip if d.tv else "", "uyku": d.uyku_kalan(),
-                "efekt": EFEKT.ad}
+                "efekt": EFEKT.ad, "surum": SURUM}
+
+    # ---- kendini güncelleme (TV gerekmez)
+    if yol == "guncelle":
+        mevcut = surum_bilgisi()
+        veri_yeni, ozet = yeni_surumu_indir()
+        if ozet == mevcut["ozet"]:
+            return {"guncel": True, "surum": mevcut}
+        if veri.get("islem") != "yap":
+            return {"guncel": False, "surum": mevcut, "yeni": ozet, "boyut": len(veri_yeni)}
+        gecici = BU_DOSYA + ".yeni"
+        with open(gecici, "wb") as f:
+            f.write(veri_yeni)
+        shutil.copy2(BU_DOSYA, BU_DOSYA + ".yedek")  # sorun olursa elle geri dönmek için
+        os.replace(gecici, BU_DOSYA)
+        threading.Timer(1.0, yeniden_baslat).start()  # önce yanıt gitsin
+        return {"guncel": False, "guncellendi": True, "yeni": ozet}
 
     # ---- kayıtlar (TV gerekmez)
     if yol == "kayitlar":
@@ -1917,6 +1938,8 @@ code{background:var(--tus);padding:2px 6px;border-radius:6px;font-size:13px;user
 .son-izlenenler::-webkit-scrollbar{display:none}
 .son-izlenenler button{flex:0 0 auto;max-width:170px;min-height:44px;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .kilit-cizgi{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--tus);border-radius:12px;padding:6px 6px 6px 12px;margin:6px 0 10px;font-size:14px;color:var(--soluk)}
+#ayarDugme{position:relative}
+#ayarDugme.yeni::after{content:"";position:absolute;top:6px;right:6px;width:9px;height:9px;border-radius:50%;background:var(--kirmizi);box-shadow:0 0 0 2px var(--zemin)}
 .durum-cizgi{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#1d3a2a;color:#9be2b8;border-radius:12px;padding:6px 6px 6px 12px;margin-bottom:10px;font-size:14px}
 #mesaj{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(40px);opacity:0;pointer-events:none;background:#2b3142;color:var(--yazi);padding:12px 16px;border-radius:12px;max-width:min(440px,calc(100% - 32px));font-size:14px;transition:transform .25s,opacity .25s;box-shadow:0 8px 24px #0008;z-index:9}
 #mesaj.goster{transform:translateX(-50%) translateY(0);opacity:1}
@@ -2242,6 +2265,14 @@ body:has(.katman:not(.gizli)) #mesaj.goster{transform:translateX(-50%) translate
     <button id="yenidenEslestir" style="width:100%;margin-bottom:8px">Başka TV ile eşleştir</button>
     <button class="kirmizi" id="eslesmeSil" style="width:100%">Eşleştirmeyi sil</button>
   </div>
+  <div class="kart">
+    <h2>🔄 Güncelleme</h2>
+    <p class="bilgi" id="surumBilgi" style="margin-top:0"></p>
+    <p class="bilgi gizli" id="guncellemeDurum"></p>
+    <button class="vurgu" id="guncellemeDenetle" style="width:100%">Güncellemeleri denetle</button>
+    <button class="vurgu gizli" id="guncellemeYap" style="width:100%">⬇️ Şimdi güncelle</button>
+    <p class="kucuk-not">Eşleşme, sahneler, favoriler ve IPTV listeleri korunur. Program kendini yeniden başlatır; çalışan uyku zamanlayıcısı ya da efekt sıfırlanır.</p>
+  </div>
   <button id="ayarKapat" style="width:100%">← Kumandaya dön</button>
 </section>
 
@@ -2407,6 +2438,8 @@ async function baslat(){
   uykuGoster(durum.uyku);
   sesOku();
   kayitlariYukle();
+  if (oku("guncellendi") === "1"){ sakla("guncellendi", "0"); mesaj("✅ Güncelleme tamamlandı"); }
+  if (Date.now() - +(oku("guncellemeKontrol") || 0) > 24 * 3600 * 1000) setTimeout(() => guncellemeDenetle(true), 3000);
 }
 
 /* ---------- eşleştirme ---------- */
@@ -3361,10 +3394,56 @@ for (const b of $$("[data-uyku]")) b.onclick = async () => {
 };
 $("#uykuIptal").onclick = async () => { const s = await dene(() => api("uyku", {dakika: 0}), "Zamanlayıcı iptal edildi"); if (s) uykuGoster(null); };
 
+/* ---------- güncelleme ---------- */
+function surumYaz(){
+  $("#surumBilgi").textContent = durum.surum ? `Bu sürüm: ${durum.surum.tarih} (${durum.surum.ozet})` : "";
+}
+function guncellemeVar(ozet){
+  $("#ayarDugme").classList.add("yeni");
+  $("#guncellemeDurum").classList.remove("gizli");
+  $("#guncellemeDurum").textContent = `✨ Yeni sürüm var (${ozet}).`;
+  $("#guncellemeDenetle").classList.add("gizli");
+  $("#guncellemeYap").classList.remove("gizli");
+}
+async function guncellemeDenetle(sessiz){
+  const d = $("#guncellemeDenetle");
+  if (!sessiz){ d.disabled = true; d.textContent = "Denetleniyor…"; }
+  let s;
+  try { s = await api("guncelle", {islem: "kontrol"}); }
+  catch(e){ if (!sessiz) mesaj(e.message, true); }
+  finally { d.disabled = false; d.textContent = "Güncellemeleri denetle"; }
+  sakla("guncellemeKontrol", String(Date.now()));
+  if (!s) return;
+  if (s.guncel){
+    $("#ayarDugme").classList.remove("yeni");
+    if (!sessiz){ $("#guncellemeDurum").classList.remove("gizli"); $("#guncellemeDurum").textContent = "✅ En son sürümü kullanıyorsun."; }
+  } else {
+    guncellemeVar(s.yeni);
+    if (sessiz) mesaj("✨ Yeni sürüm var: ⚙️ → Şimdi güncelle");
+  }
+}
+$("#guncellemeDenetle").onclick = () => guncellemeDenetle(false);
+$("#guncellemeYap").onclick = async () => {
+  const d = $("#guncellemeYap"); d.disabled = true; d.textContent = "İndiriliyor…";
+  const s = await dene(() => api("guncelle", {islem: "yap"}));
+  if (!s){ d.disabled = false; d.textContent = "⬇️ Şimdi güncelle"; return; }
+  if (s.guncel){ d.classList.add("gizli"); $("#guncellemeDurum").textContent = "✅ En son sürümü kullanıyorsun."; return; }
+  d.textContent = "Yeniden başlıyor…";
+  $("#guncellemeDurum").textContent = "⏳ Güncellendi, program yeniden başlıyor…";
+  // Program kapanıp açılana kadar bekle, sonra sayfayı yenile
+  await new Promise(r => setTimeout(r, 2500));
+  for (let i = 0; i < 40; i++){
+    try { const y = await fetch("/api/durum", {cache: "no-store"}); if (y.ok){ sakla("guncellendi", "1"); location.reload(); return; } } catch(e){}
+    await new Promise(r => setTimeout(r, 1000));
+  }
+  $("#guncellemeDurum").textContent = "Program yeniden açılmadı. Termux'u açıp 'kumanda' yazın.";
+};
+
 /* ---------- ayarlar ---------- */
 $("#ayarDugme").onclick = () => {
   if (!durum.eslesmis){ goster("eslesme"); return; }
   $("#ayarBilgi").textContent = `Eşleşmiş TV: ${durum.ad} (${durum.ip})`;
+  surumYaz();
   goster("ayarlar");
 };
 $("#ayarKapat").onclick = () => goster("kumanda");
@@ -3391,6 +3470,50 @@ baslat();
 
 
 # --------------------------------------------------------------------------- başlatma
+
+
+# --------------------------------------------------------------------------- kendini güncelleme
+
+
+def surum_bilgisi():
+    with open(BU_DOSYA, "rb") as f:
+        veri = f.read()
+    tarih = datetime.datetime.fromtimestamp(os.path.getmtime(BU_DOSYA)).strftime("%d.%m.%Y %H:%M")
+    return {"ozet": hashlib.sha256(veri).hexdigest()[:7], "tarih": tarih}
+
+
+def yeni_surumu_indir():
+    """Yayındaki sürümü indirir ve çalışır durumda olduğunu doğrular; (kaynak, ozet) döndürür."""
+    son_hata, bozuk = None, False
+    for adres in GUNCELLEME_ADRESLERI:
+        istek = urllib.request.Request(adres + f"?t={int(time.time())}", headers={"Cache-Control": "no-cache"})
+        try:
+            with urllib.request.urlopen(istek, timeout=30) as yanit:
+                veri = yanit.read(5_000_001)
+        except (urllib.error.URLError, socket.timeout, OSError, ValueError) as h:
+            son_hata = h
+            continue
+        if len(veri) > 5_000_000 or b"class PhilipsTv" not in veri or b"def main()" not in veri:
+            son_hata, bozuk = ValueError("beklenmeyen dosya"), True
+            continue
+        try:
+            compile(veri, BU_DOSYA, "exec")  # sözdizimi bozuk bir dosya asla yazılmaz
+        except SyntaxError as h:
+            son_hata, bozuk = h, True
+            continue
+        return veri, hashlib.sha256(veri).hexdigest()[:7]
+    if bozuk:
+        raise TvHatasi("Yayındaki sürüm hatalı görünüyor; mevcut sürüm korundu. Biraz sonra tekrar deneyin.") from son_hata
+    raise TvHatasi("Güncelleme indirilemedi. Telefonun internet bağlantısını kontrol edin.") from son_hata
+
+
+def yeniden_baslat():
+    """Aynı ayarlarla programı yeniden başlatır (eşleşme ve kayıtlar ayrı dosyalarda, korunur)."""
+    try:
+        EFEKT.durdur()
+        UYANIK.ayarla(False)
+    finally:
+        os.execv(sys.executable, [sys.executable, BU_DOSYA] + sys.argv[1:])
 
 
 def termux_kisayolu_yaz(port):
@@ -3423,6 +3546,9 @@ def termux_kisayolu_yaz(port):
         return yol
     except OSError:
         return None
+
+
+SURUM = surum_bilgisi()
 
 
 def main():

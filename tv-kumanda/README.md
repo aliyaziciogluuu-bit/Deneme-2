@@ -128,8 +128,13 @@ Panelde ilk kez kullandığınızda adımlar ekranda çıkar:
 
 ADB, TV'ye geniş erişim verir; yalnızca kendi telefonunuza izin verin.
 
-**Yeni sürüme güncellemek için:** çalışan programı durdurun (Termux bildiriminde **Exit**), Termux'u yeniden açıp
-şunu yapıştırın. Eşleşme, sahneler ve favoriler korunur:
+**Yeni sürüme güncellemek için:** panelde **⚙️ → 🔄 Güncelleme → Şimdi güncelle**. Program yeni sürümü indirir,
+bozuk olmadığını denetler, eskisini `kumanda.py.yedek` olarak saklar ve kendini yeniden başlatır; sayfa kendiliğinden
+yenilenir. Panel günde bir kez kendiliğinden denetler; yeni sürüm varsa ⚙️ düğmesinde kırmızı nokta çıkar.
+Eşleşme, sahneler, favoriler ve IPTV listeleri korunur.
+
+Güncelle düğmesi olmayan eski bir sürümden geçerken bir kez elle: programı durdurun (Termux'ta **CTRL** sonra **C**,
+ya da bildirimi aşağı kaydırıp **Exit**) ve şunu yapıştırın:
 
 ```
 pkg install -y android-tools && curl -Lo ~/kumanda.py https://raw.githubusercontent.com/aliyaziciogluuu-bit/Deneme-2/ccr-b1258467-glc2dv/tv-kumanda/philips_kumanda.py && python ~/kumanda.py
