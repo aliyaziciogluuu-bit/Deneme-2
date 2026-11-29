@@ -1,0 +1,7 @@
+000 fark=0 | Horoz sabahı saatle bilir. || Horoz sabahı saatle bilir.
+001 fark=0 | Sabah daha ortalık ağarmadan horozun öttüğünü duyuyorsun. || Sabah daha ortalık ağarmadan horozun öttüğünü duyuyorsun.
+002 fark=0 | Bilim insanları bu ötüşün, horozun içindeki biyolojik saat tarafından yönetildiğini bildiriyor. || Bilim insanları bu ötüşün horozun içindeki biyolojik saat tarafından yönetildiğini bildiriyor.
+003 fark=0 | Bu saat yaklaşık bir günlük bir döngüyle çalışıyor. || Bu saat yaklaşık bir günlük bir döngüyle çalışıyor.
+004 fark=0 | Işık ve başka bir horozun ötüşü de horozu öttürebiliyor; ama etkisi yine saate bağlı. || Işık ve başka bir horozun ötüşü de horozu öttürebiliyor ama etkisi yine saate bağlı.
+005 fark=0 | Laboratuvarda küçük gruplarla yapılan bir araştırmada, en üstteki horoz hep önce ötmüş, ötekiler sırayla onu izlemiş. || Laboratuvarda küçük gruplarla yapılan bir araştırmada en üstteki horoz hep önce ötmüş, ötekiler sırayla onu izlemiş.
+006 fark=1 | Yani horoz sabahı saatle biliyor; sen sadece onu duyuyorsun. || Yani Horos sabahı saatle biliyor, sen sadece onu duyuyorsun.

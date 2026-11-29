@@ -1,33 +1,33 @@
 {
-  "stil": "Photorealistic nature documentary photograph, shot with a macro or telephoto lens, real-animal anatomy, natural fur or feathers, natural light, shallow depth of field with natural bokeh, calm natural color grading, vertical 9:16 composition with the main subject large. Not a cartoon, not cute, no big shiny eyes, no human facial expression, no 3D animation look. No text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no people.",
-  "gorseller": [
-    {
-      "ad": "g_kedi_pasta",
-      "oran": "9:16",
-      "istem": "Extreme close-up in a sunlit kitchen: an adult domestic tabby cat (Felis catus: real short natural fur with tabby striping, amber-green eyes with vertical-slit pupils in bright light, pink-brown nose, long white whiskers, two upright ears, one tail), realistic, not cute, documentary, nose and whiskers a few centimeters from a slice of plain cream cake on a plate on a counter, the cat's face turned toward the cake, soft window light, fine fur and whisker detail, eye and nose sharp. Only one cat and one cake slice. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-      "not": "Yetişkin tekir, nişanlı burun/bıyık, pastaya dönük. İlk kare. Tek kedi, tek dilim.",
-      "aday": 2
-    },
-    {
-      "ad": "g_dil_makro",
-      "oran": "9:16",
-      "istem": "Extreme macro of an adult domestic cat's open mouth with the pink tongue slightly out, showing the rough backward-pointing papillae on the tongue surface, whiskers at the edge, shallow depth of field, soft light, realistic wet texture, documentary. No teeth exaggeration, one tongue only. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-      "not": "Kedi dili: pembe, dikensi papiller. Diş abartısı yok. Riskli: yüz bozulması.",
-      "aday": 2
-    },
-    {
-      "ad": "g_kedi_yan",
-      "oran": "9:16",
-      "istem": "Medium shot in a kitchen: an adult domestic tabby cat (Felis catus: real short natural fur with tabby striping, amber-green eyes with vertical-slit pupils in bright light, pink-brown nose, long white whiskers, two upright ears, one tail), realistic, not cute, documentary, seen from the side, sitting on a counter beside a plate with a slice of cake, head turned away from the cake toward the window, calm and indifferent, natural window light. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-      "not": "Kedi pastadan ilgisiz yan bakıyor. Tek kedi, 4 bacak, 1 kuyruk.",
-      "aday": 2
-    },
-    {
-      "ad": "g_pasta_bos",
-      "oran": "9:16",
-      "istem": "Kitchen counter in soft window light, a single slice of plain cream cake on a white plate, sprinkled crumbs, shallow depth of field, calm empty scene. Only the plate with cake, no animals.",
-      "not": "Hayvansız pasta; döngü/ara kare. Klip yok.",
-      "aday": 1
-    }
-  ]
+ "stil": "Photorealistic nature documentary photograph, shot with a macro or telephoto lens, real-animal anatomy, natural fur or feathers, natural light, shallow depth of field with natural bokeh, calm natural color grading, vertical 9:16 composition with the main subject large. Not a cartoon, not cute, no big shiny eyes, no human facial expression, no 3D animation look. No text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no people.",
+ "gorseller": [
+  {
+   "ad": "g_kedi_pasta",
+   "oran": "9:16",
+   "istem": "Extreme close-up in a sunlit kitchen: an adult domestic tabby cat (Felis catus: real short natural fur with tabby striping, amber-green eyes with vertical-slit pupils in bright light, pink-brown nose, long white whiskers, two upright ears, one tail), realistic, not cute, documentary, nose and whiskers a few centimeters from a slice of plain cream cake on a plate on a counter, the cat's face turned toward the cake, soft window light, fine fur and whisker detail, eye and nose sharp. Only one cat and one cake slice. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Yetişkin tekir, nişanlı burun/bıyık, pastaya dönük. İlk kare. Tek kedi, tek dilim.",
+   "aday": 2
+  },
+  {
+   "ad": "g_dil_makro",
+   "oran": "9:16",
+   "istem": "Extreme macro of an adult domestic cat's open mouth with the pink tongue slightly out, showing the rough backward-pointing papillae on the tongue surface, whiskers at the edge, shallow depth of field, soft light, realistic wet texture, documentary. No teeth exaggeration, one tongue only. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Kedi dili: pembe, dikensi papiller. Diş abartısı yok. Riskli: yüz bozulması.",
+   "aday": 1
+  },
+  {
+   "ad": "g_kedi_yan",
+   "oran": "9:16",
+   "istem": "Medium shot in a kitchen: an adult domestic tabby cat (Felis catus: real short natural fur with tabby striping, amber-green eyes with vertical-slit pupils in bright light, pink-brown nose, long white whiskers, two upright ears, one tail), realistic, not cute, documentary, seen from the side, sitting on a counter beside a plate with a slice of cake, head turned away from the cake toward the window, calm and indifferent, natural window light. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Kedi pastadan ilgisiz yan bakıyor. Tek kedi, 4 bacak, 1 kuyruk.",
+   "aday": 2
+  },
+  {
+   "ad": "g_pasta_bos",
+   "oran": "9:16",
+   "istem": "Kitchen counter in soft window light, a single slice of plain cream cake on a white plate, sprinkled crumbs, shallow depth of field, calm empty scene. Only the plate with cake, no animals.",
+   "not": "Hayvansız pasta; döngü/ara kare. Klip yok.",
+   "aday": 1
+  }
+ ]
 }
