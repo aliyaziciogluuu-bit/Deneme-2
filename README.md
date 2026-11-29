@@ -132,7 +132,7 @@ Açmak için sayfa adresinizin sonuna `hecemece/` ekleyin. Sınaması: `testler/
 telefon tarayıcısından kullanılan kumanda paneli. Beş sekme: Kumanda (tuşlar, kaydırmalı dokunmatik yüzey, TV ekranını telefonda gösterip dokunulan yere tıklayan
 fare modu ve telefon klavyesiyle yazı yazma),
 Işık (Ambilight stilleri, hareketli efektler, kayıtlı renkler), Kanallar (TV kanalları ve IPTV: M3U listeleri,
-arama, favoriler, TV'de VLC ile oynatma) ve Sahneler (Ambilight, ses,
+arama, favoriler, yayın akışı, son izlenenler, TV'de VLC ile oynatma) ve Sahneler (Ambilight, ses,
 uygulama/kanal ve uyku zamanlayıcısını tek dokunuşla ayarlayan, düzenlenebilir sahneler) ve Araçlar (telefondan TV'ye
 bağlantı gönderme, TV bakımı: depolama/bellek durumu, önbellek temizliği, yeniden başlatma, uygulamaları durdurma ya da
 devre dışı bırakma). TV derin uykudayken Wake-on-LAN ile açar. Yalnızca Python 3 gerekir;

@@ -38,6 +38,11 @@ Panel beş sekmeden oluşur:
   ([iptv-org](https://github.com/iptv-org/iptv): kanalların herkese açık, ücretsiz yayınları; ~200+ kanal)
 - **＋ Kendi M3U listeni ekle:** operatörünün ya da bir kanalın verdiği M3U/M3U8 bağlantısı (en fazla 10 liste)
 - Arama, gruba göre süzme, logolar, ☆ favoriler (sahnelerde de seçilebilir)
+- **📅 Yayın akışı:** her kanalın yanında şu an oynayan program (ilerleme çubuğuyla) ve sıradaki program; 📅 ile
+  kanalın sonraki programları. XMLTV biçimini kullanır; sırasıyla denenir: listeye senin girdiğin akış adresi
+  (**📅 Akış adresi** ya da liste eklerken), listenin kendi içinde yazan adres, hazır ücretsiz Türkiye akışı.
+  Kanallar önce kimliğinden, olmazsa adından eşleştirilir ("TRT 1 (1440p)" = "TRT 1"). Akış 6 saatte bir yenilenir.
+- **⏪ Son izlenenler:** son açtığın 10 IPTV kanalı (sahneyle açılanlar dahil), tek dokunuşla yeniden aç
 - Kanala dokununca yayın **TV'de VLC ile** açılır (TV'de yoksa Play Store'dan ücretsiz VLC kurun). *(ADB gerekir)*
 - İsteğe bağlı kilit: PIN belirlersen grubu ya da adı XXX, Adult, Yetişkin, 18+ gibi olan kanallar PIN girilmeden
   gösterilmez. Varsayılan olarak kapalıdır, her şey görünür. PIN dosyada açık yazılmaz (özeti saklanır).
@@ -153,6 +158,7 @@ Eşleşme `philips_ayar.json` dosyasına kaydedilir; program her açıldığınd
 | Bir Ambilight stili çalışmıyor | Bazı modellerde her stil bulunmaz; başka bir stil deneyin. |
 | Uyku zamanlayıcısı ya da efekt durdu | Programın (bilgisayarda ya da Termux'ta) açık kalması gerekir. |
 | IPTV kanalı açılmıyor | "[Not 24/7]" yazanlar gün boyu yayın yapmaz, "[Geo-blocked]" yazanlar yurt dışından açılmaz; başka kanal deneyin. TV'de VLC kurulu olsun. |
+| Yayın akışı görünmüyor | Hazır akış kaynağı o an erişilemiyor ya da kanalı tanımıyor olabilir; **📅 Akış adresi** ile başka bir XMLTV adresi girin. |
 | IPTV listesi indirilemiyor | Telefonun internet bağlantısını ve liste adresini kontrol edin; ↻ Yenile'ye basın. |
 | Kanal listesi boş | TV'de kayıtlı uydu/anten kanalı yoksa liste boş gelir; yalnızca uygulamalardan izliyorsanız normaldir. |
 | Efektler kesik kesik | Efekt hızı Wi-Fi'ya bağlıdır; telefonu modeme yaklaştırın. |

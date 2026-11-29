@@ -19,8 +19,11 @@ import argparse
 import base64
 import colorsys
 import copy
+import datetime
+import gzip
 import hashlib
 import hmac
+import io
 import ipaddress
 import json
 import math
@@ -39,6 +42,7 @@ import time
 import unicodedata
 import urllib.error
 import urllib.request
+import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
@@ -360,7 +364,9 @@ class Durum:
         self.kanal_onbellek = []
         self.mac_listesi = []  # TV'nin ağ kartları; uyandırma (Wake-on-LAN) sinyali için
         self.mac_denendi = 0
-        self.iptv_onbellek = {}  # liste adresi → (zaman, kanallar)
+        self.iptv_onbellek = {}  # liste adresi → (zaman, kanallar, listedeki yayın akışı adresleri)
+        self.epg_onbellek = {}  # yayın akışı adresi → (zaman, (programlar, adlar) ya da None, hata)
+        self.epg_kilit = threading.Lock()
         self.bekleyen = None  # eşleştirmesi süren (tv, ad)
         self.yukle()
 
@@ -715,6 +721,7 @@ def m3u_ayristir(metin):
             yalin = re.sub(r'([\w-]+)="[^"]*"', "", satir)  # tırnak içindeki virgüller adı bölmesin
             ad = yalin.split(",", 1)[1].strip() if "," in yalin else ""
             bilgi = {
+                "kimlik": ozellik.get("tvg-id", "")[:80],
                 "ad": (ad or ozellik.get("tvg-name") or "Adsız kanal")[:80],
                 "grup": (ozellik.get("group-title") or "").split(";")[0].strip()[:40],
                 "logo": ozellik.get("tvg-logo", "") if ozellik.get("tvg-logo", "").startswith("http") else "",
@@ -732,12 +739,157 @@ def m3u_ayristir(metin):
     return kanallar
 
 
+def m3u_epg_adresleri(metin):
+    """#EXTM3U satırındaki x-tvg-url / url-tvg yayın akışı adresleri."""
+    for satir in metin.splitlines()[:5]:
+        satir = satir.strip().lstrip("\ufeff")
+        if satir.upper().startswith("#EXTM3U"):
+            adresler = []
+            for _, deger in re.findall(r'(x-tvg-url|url-tvg)="([^"]*)"', satir, re.I):
+                adresler += [a.strip() for a in deger.split(",") if re.match(r"^https?://\S+$", a.strip())]
+            return adresler
+    return []
+
+
 def iptv_kanallari(d, url, yenile=False):
-    zaman, kanallar = d.iptv_onbellek.get(url, (0, None))
+    zaman, kanallar, _ = d.iptv_onbellek.get(url, (0, None, []))
     if yenile or kanallar is None or time.time() - zaman > 3600:
-        kanallar = m3u_ayristir(m3u_indir(url))
-        d.iptv_onbellek[url] = (time.time(), kanallar)
+        metin = m3u_indir(url)
+        kanallar = m3u_ayristir(metin)
+        d.iptv_onbellek[url] = (time.time(), kanallar, m3u_epg_adresleri(metin))
     return kanallar
+
+
+# --------------------------------------------------------------------------- IPTV yayın akışı (XMLTV)
+
+# Liste için ne kullanıcı adresi ne listenin kendi adresi varsa denenecek ücretsiz Türkiye yayın akışı
+VARSAYILAN_EPG = ["https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz"]
+
+
+def ad_anahtari(ad):
+    """'TRT 1 HD (1080p) [Not 24/7]' ve 'TRT 1' aynı anahtara düşsün."""
+    ad = str(ad).translate(_TR_SADE).lower()
+    ad = re.sub(r"\[[^\]]*\]|\([^)]*\)", " ", ad)
+    ad = re.sub(r"\b(hd|fhd|uhd|sd|4k|hevc|tv|televizyon|canli|live)\b", " ", ad)
+    return re.sub(r"[^a-z0-9]", "", ad)
+
+
+def kimlik_anahtari(kimlik):
+    return str(kimlik).split("@")[0].strip().lower()
+
+
+def _xmltv_zaman(deger):
+    deger = (deger or "").strip()
+    for bicim in ("%Y%m%d%H%M%S %z", "%Y%m%d%H%M%S"):
+        try:
+            z = datetime.datetime.strptime(deger[:20] if " " in deger else deger[:14], bicim)
+            return z.timestamp()  # saat dilimi yoksa telefonun yerel saati kabul edilir
+        except ValueError:
+            continue
+    return None
+
+
+def xmltv_indir_ayristir(url):
+    """XMLTV (düz ya da .gz) indirir; {kanal kimliği: [(baş, bitiş, başlık)]} ve {ad anahtarı: kimlik} döndürür.
+    Bellekte yalnızca şu andan önceki 3 saat ile sonraki 30 saat tutulur."""
+    istek = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Linux; Android 9) TVKumandasi/1.0"})
+    try:
+        yanit = urllib.request.urlopen(istek, timeout=40)
+    except (urllib.error.URLError, socket.timeout, OSError, ValueError) as h:
+        raise TvHatasi("Yayın akışı indirilemedi.") from h
+    simdi = time.time()
+    alt, ust = simdi - 3 * 3600, simdi + 30 * 3600
+    programlar, adlar = {}, {}
+    with yanit:
+        ilk = yanit.read(2)
+        kaynak = io.BufferedReader(_BasaEkle(ilk, yanit))
+        akis = gzip.GzipFile(fileobj=kaynak) if ilk == b"\x1f\x8b" else kaynak
+        try:
+            for _, e in ET.iterparse(akis, events=("end",)):
+                if e.tag == "channel":
+                    kimlik = kimlik_anahtari(e.get("id", ""))
+                    for ad in e.findall("display-name"):
+                        if ad.text and kimlik:
+                            adlar.setdefault(ad_anahtari(ad.text), kimlik)
+                    e.clear()
+                elif e.tag == "programme":
+                    bas, bit = _xmltv_zaman(e.get("start")), _xmltv_zaman(e.get("stop"))
+                    if bas and bit and bit > alt and bas < ust:
+                        baslik = (e.findtext("title") or "").strip()[:100]
+                        programlar.setdefault(kimlik_anahtari(e.get("channel", "")), []).append((bas, bit, baslik))
+                    e.clear()
+        except (ET.ParseError, OSError, EOFError) as h:
+            if not programlar:
+                raise TvHatasi("Yayın akışı dosyası okunamadı.") from h
+    for liste in programlar.values():
+        liste.sort()
+    return programlar, adlar
+
+
+class _BasaEkle(io.RawIOBase):
+    """Biçimi anlamak için okunan ilk baytları akışın başına geri koyar."""
+
+    def __init__(self, bas, akis):
+        self._bas, self._akis = bas, akis
+
+    def readable(self):
+        return True
+
+    def readinto(self, tampon):
+        if self._bas:
+            n = min(len(tampon), len(self._bas))
+            tampon[:n], self._bas = self._bas[:n], self._bas[n:]
+            return n
+        veri = self._akis.read(len(tampon))
+        tampon[:len(veri)] = veri
+        return len(veri)
+
+
+def epg_getir(d, url):
+    """Önbellekli: başarılı akış 6 saat, başarısız deneme 30 dakika saklanır."""
+    zaman, sonuc, hata = d.epg_onbellek.get(url, (0, None, None))
+    sure = 6 * 3600 if sonuc else 1800
+    if time.time() - zaman > sure:
+        try:
+            sonuc, hata = xmltv_indir_ayristir(url), None
+        except TvHatasi as h:
+            sonuc, hata = None, str(h)
+        d.epg_onbellek[url] = (time.time(), sonuc, hata)
+    return sonuc
+
+
+def iptv_akis(d, liste, kanallar):
+    """Listedeki her kanal için şu an ve sonraki programlar: {yayın adresi: [{baslik, bas, bit}, ...]}."""
+    adaylar = ([liste["epg"]] if liste.get("epg") else []) + d.iptv_onbellek.get(liste["url"], (0, None, []))[2]
+    adaylar += [a for a in VARSAYILAN_EPG if a not in adaylar]
+    simdi = time.time()
+    for adres in adaylar:
+        with d.epg_kilit:
+            epg = epg_getir(d, adres)
+        if not epg:
+            continue
+        programlar, adlar = epg
+        akis = {}
+        for k in kanallar:
+            kimlik = kimlik_anahtari(k.get("kimlik", ""))
+            liste_p = programlar.get(kimlik) or programlar.get(adlar.get(ad_anahtari(k["ad"]), ""))
+            if liste_p:
+                gelecek = [{"baslik": b, "bas": int(s), "bit": int(e)} for s, e, b in liste_p if e > simdi][:8]
+                if gelecek:
+                    akis[k["url"]] = gelecek
+        if akis:
+            return {"akis": akis, "kaynak": adres}
+    return {"akis": {}, "kaynak": None}
+
+
+def son_izlenene_ekle(k, kanal):
+    try:
+        kanal = iptv_kanal_dogrula(kanal)
+    except TvHatasi:
+        return
+    with k.kilit:
+        k.iptv_son = ([kanal] + [x for x in k.iptv_son if x["url"] != kanal["url"]])[:10]
+        k.kaydet()
 
 
 def iptv_oynat(tv, url):
@@ -761,7 +913,13 @@ def iptv_liste_dogrula(liste):
     ad, url = str(liste.get("ad") or "").strip()[:40], str(liste.get("url") or "").strip()
     if not re.match(r"^https?://\S+$", url) or len(url) > 2000:
         raise TvHatasi("Liste adresi http:// ya da https:// ile başlayan bir M3U bağlantısı olmalı.")
-    return {"ad": ad or "Listem", "url": url}
+    sonuc = {"ad": ad or "Listem", "url": url}
+    epg = str(liste.get("epg") or "").strip()
+    if epg:
+        if not re.match(r"^https?://\S+$", epg) or len(epg) > 2000:
+            raise TvHatasi("Yayın akışı adresi http:// ya da https:// ile başlamalı (XMLTV, .xml ya da .xml.gz).")
+        sonuc["epg"] = epg
+    return sonuc
 
 
 def iptv_kanal_dogrula(k):
@@ -913,6 +1071,7 @@ class Kayitlar:
         self.devre_disi = {}  # paket → görünen ad (panelden kapatılan uygulamalar)
         self.iptv_listeler = copy.deepcopy(IPTV_VARSAYILAN)
         self.iptv_favoriler = []
+        self.iptv_son = []  # son açılan IPTV kanalları (en yeni başta)
         self.yetiskin_pin = None  # isteğe bağlı kilidin PIN özeti (kendisi saklanmaz); None = kilit kapalı
         try:
             with open(KAYIT_DOSYASI, encoding="utf-8") as f:
@@ -924,6 +1083,7 @@ class Kayitlar:
             if "iptv_listeler" in veri:
                 self.iptv_listeler = [iptv_liste_dogrula(x) for x in veri["iptv_listeler"]]
             self.iptv_favoriler = [iptv_kanal_dogrula(x) for x in veri.get("iptv_favoriler", [])]
+            self.iptv_son = [iptv_kanal_dogrula(x) for x in veri.get("iptv_son", [])][:10]
             pin = veri.get("yetiskin_pin")
             self.yetiskin_pin = pin if isinstance(pin, str) and re.match(r"^[0-9a-f]{64}$", pin) else None
         except (OSError, ValueError, TypeError, KeyError, TvHatasi):
@@ -936,7 +1096,7 @@ class Kayitlar:
     def sozluk(self):
         return {"renkler": self.renkler, "sahneler": self.sahneler, "favori_kanallar": self.favori_kanallar,
                 "devre_disi": self.devre_disi, "iptv_listeler": self.iptv_listeler,
-                "iptv_favoriler": self.iptv_favoriler, "pin_var": bool(self.yetiskin_pin)}
+                "iptv_favoriler": self.iptv_favoriler, "iptv_son": self.iptv_son, "pin_var": bool(self.yetiskin_pin)}
 
 
 def _sayi(deger, enaz, encok):
@@ -1111,7 +1271,10 @@ def sahne_calistir(d, tv, s):
     elif ac and ac["tur"] == "tv":
         adimlar.append(("TV yayını", lambda: tv.tus("WatchTV")))
     elif ac and ac["tur"] == "iptv":
-        adimlar.append((ac["ad"], lambda: iptv_oynat(tv, ac["url"])))
+        def iptv_adimi():
+            iptv_oynat(tv, ac["url"])
+            son_izlenene_ekle(KAYITLAR, {"ad": ac["ad"], "url": ac["url"]})
+        adimlar.append((ac["ad"], iptv_adimi))
     if s["uyku"]:
         adimlar.append(("Uyku zamanlayıcısı", lambda: d.uyku_kur(s["uyku"])))
 
@@ -1227,6 +1390,30 @@ def api(yol, veri):
         return {"kanallar": kanallar, "gizli": gizli, "kilit_acik": acik,
                 "gruplar": sorted({x["grup"] for x in kanallar if x["grup"]}, key=str.casefold)}
 
+    if yol == "iptv/akis":
+        try:
+            liste = k.iptv_listeler[int(veri.get("no", 0))]
+        except (TypeError, ValueError, IndexError):
+            raise TvHatasi("Liste bulunamadı.")
+        return iptv_akis(d, liste, iptv_kanallari(d, liste["url"]))
+
+    if yol == "iptv/liste-epg":
+        with k.kilit:
+            no = int(veri.get("no"))
+            liste = dict(k.iptv_listeler[no])
+            liste.pop("epg", None)
+            if str(veri.get("epg") or "").strip():
+                liste["epg"] = veri["epg"]
+            k.iptv_listeler[no] = iptv_liste_dogrula(liste)
+            k.kaydet()
+        return k.sozluk()
+
+    if yol == "iptv/son-temizle":
+        with k.kilit:
+            k.iptv_son = []
+            k.kaydet()
+        return k.sozluk()
+
     if yol == "iptv/pin":
         yeni = str(veri.get("pin", ""))
         if veri.get("islem") == "dogrula":
@@ -1334,7 +1521,10 @@ def api(yol, veri):
         return {"durum": "On"}
 
     if yol == "iptv/oynat":
-        return {"oynatici": iptv_oynat(tv, str(veri.get("url", "")))}
+        kanal = veri.get("kanal") if isinstance(veri.get("kanal"), dict) else {"ad": "Kanal", "url": veri.get("url", "")}
+        oynatici = iptv_oynat(tv, str(kanal.get("url", "")))
+        son_izlenene_ekle(k, kanal)
+        return {"oynatici": oynatici, "son": k.iptv_son}
 
     if yol == "iptv/oynatici":
         return {"vlc": VLC_PAKETI in ADB.kabuk(tv.ip, "pm list packages " + VLC_PAKETI)}
@@ -1712,6 +1902,20 @@ code{background:var(--tus);padding:2px 6px;border-radius:6px;font-size:13px;user
 .kanal .kanal-ac small{display:block;color:var(--soluk);font-size:12px}
 .kanal .kanal-ac .yazi{min-width:0;flex:1}
 .kanal .kanal-ac .yazi span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.akis{font-size:12px;color:var(--yazi);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.akis .canli{color:#ff6b6b}
+.kanal .kanal-ac .yazi .akis span{display:inline}
+.akis-sonra{font-size:12px;color:var(--soluk);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.akis-cubuk{height:3px;border-radius:2px;background:#ffffff1a;margin-top:4px;overflow:hidden}
+.akis-cubuk span{display:block;height:100%;background:#ff6b6b}
+.kanal .takvim{flex:0 0 44px;font-size:18px;padding:0}
+.program{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--kenar);font-size:15px}
+.program:last-child{border-bottom:0}
+.program time{color:var(--soluk);font-variant-numeric:tabular-nums;flex:0 0 46px}
+.program.simdi time,.program.simdi span{color:#ff8a8a;font-weight:600}
+.son-izlenenler{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.son-izlenenler::-webkit-scrollbar{display:none}
+.son-izlenenler button{flex:0 0 auto;max-width:170px;min-height:44px;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .kilit-cizgi{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--tus);border-radius:12px;padding:6px 6px 6px 12px;margin:6px 0 10px;font-size:14px;color:var(--soluk)}
 .durum-cizgi{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#1d3a2a;color:#9be2b8;border-radius:12px;padding:6px 6px 6px 12px;margin-bottom:10px;font-size:14px}
 #mesaj{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(40px);opacity:0;pointer-events:none;background:#2b3142;color:var(--yazi);padding:12px 16px;border-radius:12px;max-width:min(440px,calc(100% - 32px));font-size:14px;transition:transform .25s,opacity .25s;box-shadow:0 8px 24px #0008;z-index:9}
@@ -1914,6 +2118,10 @@ body:has(.katman:not(.gizli)) #mesaj.goster{transform:translateX(-50%) translate
     </div>
 
     <div id="iptvBolum" class="gizli">
+      <div class="kart gizli" id="sonKart">
+        <h2><span>⏪ Son izlenenler</span><button class="kucuk" id="sonTemizle">Temizle</button></h2>
+        <div id="sonIzlenenler" class="son-izlenenler"></div>
+      </div>
       <div class="kart">
         <h2>⭐ IPTV favorileri</h2>
         <div id="iptvFavoriler" class="izgara uygulamalar"></div>
@@ -1929,12 +2137,14 @@ body:has(.katman:not(.gizli)) #mesaj.goster{transform:translateX(-50%) translate
           <summary>＋ Kendi M3U listeni ekle</summary>
           <input type="text" id="iptvYeniAd" placeholder="Liste adı (ör. Operatörüm)" maxlength="40">
           <input type="text" id="iptvYeniUrl" placeholder="https://…/liste.m3u" inputmode="url" autocapitalize="off" spellcheck="false">
+          <input type="text" id="iptvYeniEpg" placeholder="Yayın akışı adresi (isteğe bağlı, XMLTV)" inputmode="url" autocapitalize="off" spellcheck="false">
           <button id="iptvEkle" style="width:100%;margin-bottom:6px">Listeyi ekle</button>
         </details>
         <div style="display:flex;gap:8px">
           <input type="search" id="iptvAra" placeholder="Kanal ara…" style="flex:1">
           <select id="iptvGrup" style="flex:0 0 38%" aria-label="Grup"></select>
         </div>
+        <div id="akisDurum" class="kilit-cizgi gizli"><span></span><button class="kucuk" id="akisAdres">📅 Akış adresi</button></div>
         <div id="iptvKilit" class="kilit-cizgi gizli"><span></span><button class="kucuk"></button></div>
         <div id="iptvListesi"><p class="bilgi">Yükleniyor…</p></div>
       </div>
@@ -2073,6 +2283,15 @@ body:has(.katman:not(.gizli)) #mesaj.goster{transform:translateX(-50%) translate
       <button class="kirmizi" id="sahneSil">Sil</button>
       <button class="vurgu" id="sahneKaydet" style="flex:2">Kaydet</button>
     </div>
+  </div>
+</div>
+
+<!-- ============ YAYIN AKIŞI ============ -->
+<div id="programKatman" class="katman gizli">
+  <div class="kart">
+    <h2><span id="programBaslik">Yayın akışı</span><button class="kucuk" id="programKapat">✕</button></h2>
+    <div id="programListesi"></div>
+    <button class="vurgu" id="programIzle" style="width:100%;margin-top:10px">▶ TV'de izle</button>
   </div>
 </div>
 
@@ -2670,7 +2889,7 @@ $("#pinKaldir").onclick = async () => {
   const s = await dene(() => api("iptv/pin", {islem:"kaldir", pin}), "🔓 Kilit kaldırıldı; tüm kanallar görünür");
   if (s){ kayit = s; iptvPin = null; oturumYaz("iptvPin", null); kilitDugmeleriCiz(); iptvYukle(false); iptvFavorileriCiz(); }
 };
-function kilitle(){ iptvPin = null; oturumYaz("iptvPin", null); iptvYukle(false); iptvFavorileriCiz(); mesaj("🔒 Kilitlendi"); }
+function kilitle(){ iptvPin = null; oturumYaz("iptvPin", null); iptvYukle(false); iptvFavorileriCiz(); sonIzlenenleriCiz(); mesaj("🔒 Kilitlendi"); }
 $("#pinDegistir").onclick = async () => {
   let eski = null;
   if (kayit.pin_var){ eski = await pinIste("Mevcut PIN"); if (!eski) return; }
@@ -2689,6 +2908,7 @@ function iptvListeleriCiz(){
 }
 async function iptvBaslat(){
   kilitDugmeleriCiz();
+  sonIzlenenleriCiz();
   iptvListeleriCiz();
   iptvFavorileriCiz();
   iptvYukle(false);
@@ -2716,6 +2936,7 @@ async function iptvYukle(yenile){
   if (istekNo !== iptvIstekNo) return;
   iptvSonYanit = yanit;
   if (iptvPin && !iptvSonYanit.kilit_acik){ iptvPin = null; oturumYaz("iptvPin", null); }
+  akisYukle();
   iptvKanallar = iptvSonYanit.kanallar;
   const g = $("#iptvGrup"), onceki = g.value;
   g.innerHTML = ""; g.append(el("option", {value:"", textContent:"Tüm gruplar"}));
@@ -2723,12 +2944,90 @@ async function iptvYukle(yenile){
   g.value = iptvSonYanit.gruplar.includes(onceki) ? onceki : "";
   iptvCiz();
 }
+/* yayın akışı */
+let iptvAkis = {}, akisKaynak = null, akisIstekNo = 0, akisZamani = 0;
+const saat = sn => new Date(sn * 1000).toLocaleTimeString("tr", {hour: "2-digit", minute: "2-digit"});
+const simdiSn = () => Date.now() / 1000;
+function akisBul(url){
+  const t = simdiSn();
+  const liste = (iptvAkis[url] || []).filter(p => p.bit > t);
+  const simdi = liste.find(p => p.bas <= t);
+  return {simdi, sonra: liste.find(p => p.bas > t), liste};
+}
+function akisDurumYaz(){
+  const kutu = $("#akisDurum");
+  if (!iptvKanallar || !iptvKanallar.length){ kutu.classList.add("gizli"); return; }
+  kutu.classList.remove("gizli");
+  const n = Object.keys(iptvAkis).length;
+  let yazi;
+  if (akisKaynak === undefined) yazi = "📅 Yayın akışı yükleniyor…";
+  else if (n) yazi = `📅 ${n} kanalın yayın akışı var`;
+  else yazi = "📅 Bu liste için yayın akışı bulunamadı";
+  kutu.querySelector("span").textContent = yazi;
+}
+async function akisYukle(){
+  const no = +$("#iptvListe").value, istek = ++akisIstekNo;
+  iptvAkis = {}; akisKaynak = undefined; akisDurumYaz();
+  let s;
+  try { s = await api("iptv/akis", {no}); } catch(e){ s = {akis:{}, kaynak:null}; }
+  if (istek !== akisIstekNo) return;
+  iptvAkis = s.akis; akisKaynak = s.kaynak; akisZamani = Date.now();
+  akisDurumYaz(); iptvCiz();
+}
+setInterval(() => {
+  if ($("#iptvBolum").classList.contains("gizli") || document.hidden || !iptvKanallar) return;
+  if (Date.now() - akisZamani > 30 * 60 * 1000) akisYukle(); else iptvCiz();  // dakikada bir "şu an" güncellensin
+}, 60 * 1000);
+$("#akisAdres").onclick = async () => {
+  const no = +$("#iptvListe").value, l = kayit.iptv_listeler[no];
+  if (!l) return;
+  const epg = prompt("Bu liste için yayın akışı (XMLTV) adresi.\nBoş bırakırsan listenin kendi adresi ve hazır Türkiye akışı denenir.", l.epg || "");
+  if (epg === null) return;
+  const s = await dene(() => api("iptv/liste-epg", {no, epg: epg.trim()}), "Yayın akışı adresi kaydedildi");
+  if (s){ kayit = s; akisYukle(); }
+};
+let programKanal = null;
+function programGoster(k){
+  programKanal = k;
+  $("#programBaslik").textContent = "📅 " + k.ad;
+  const kutu = $("#programListesi"); kutu.innerHTML = "";
+  const {simdi, liste} = akisBul(k.url);
+  for (const p of liste)
+    kutu.append(el("div", {className: "program" + (p === simdi ? " simdi" : "")}, el("time", {textContent: saat(p.bas)}), el("span", {textContent: (p === simdi ? "● " : "") + p.baslik})));
+  if (!liste.length) kutu.append(el("p", {className:"bilgi", textContent:"Yayın akışı bilgisi yok."}));
+  $("#programKatman").classList.remove("gizli");
+}
+$("#programKapat").onclick = () => $("#programKatman").classList.add("gizli");
+$("#programKatman").onclick = e => { if (e.target.id === "programKatman") $("#programKatman").classList.add("gizli"); };
+$("#programIzle").onclick = () => { $("#programKatman").classList.add("gizli"); if (programKanal) iptvOynat(programKanal); };
+
+/* son izlenenler */
+function sonIzlenenleriCiz(){
+  const gorunen = (kayit.iptv_son || []).filter(k => !kilitli(k));
+  $("#sonKart").classList.toggle("gizli", !gorunen.length);
+  const kutu = $("#sonIzlenenler"); kutu.innerHTML = "";
+  for (const k of gorunen){
+    const {simdi} = akisBul(k.url);
+    const b = el("button", {textContent: k.ad, title: simdi ? simdi.baslik : ""});
+    b.onclick = () => iptvOynat(k);
+    kutu.append(b);
+  }
+}
+$("#sonTemizle").onclick = async () => {
+  const s = await dene(() => api("iptv/son-temizle", {}), "Son izlenenler temizlendi");
+  if (s){ kayit = s; sonIzlenenleriCiz(); }
+};
+
 const iptvFavorimi = url => kayit.iptv_favoriler.some(f => f.url === url);
 async function iptvOynat(k){
   titret();
   mesaj("▶ " + k.ad + " açılıyor…");
-  const s = await dene(() => api("iptv/oynat", {url: k.url}));
-  if (s) mesaj("▶ " + k.ad + " · " + s.oynatici);
+  const s = await dene(() => api("iptv/oynat", {kanal: {ad: k.ad, url: k.url, grup: k.grup || "", logo: k.logo || ""}}));
+  if (s){
+    const {simdi} = akisBul(k.url);
+    mesaj("▶ " + k.ad + (simdi ? " · " + simdi.baslik : "") + " · " + s.oynatici);
+    kayit.iptv_son = s.son; sonIzlenenleriCiz();
+  }
 }
 async function iptvFavoriDegistir(k){
   titret();
@@ -2740,7 +3039,9 @@ function iptvFavorileriCiz(){
   const gorunen = kayit.iptv_favoriler.filter(k => !kilitli(k));
   $("#iptvFavoriBos").classList.toggle("gizli", gorunen.length > 0);
   for (const k of gorunen){
-    const b = el("button", {textContent: k.ad});
+    const {simdi} = akisBul(k.url);
+    const b = el("button", {}, el("span", {textContent: k.ad}));
+    if (simdi) b.append(el("div", {className:"akis-sonra", textContent: simdi.baslik}));
     uzunBasma(b, () => iptvOynat(k), () => { if (confirm(k.ad + " favorilerden çıkarılsın mı?")) iptvFavoriDegistir(k); });
     kutu.append(b);
   }
@@ -2759,26 +3060,47 @@ function iptvCiz(){
     const logo = el("img", {className:"logo", alt:"", loading:"lazy", referrerPolicy:"no-referrer"});
     if (k.logo) logo.src = k.logo; else logo.style.visibility = "hidden";
     logo.onerror = () => { logo.style.visibility = "hidden"; };
-    const ac = el("button", {className:"kanal-ac"}, logo, el("span", {className:"yazi"}, el("span", {textContent: k.ad}), el("small", {textContent: k.grup})));
+    const yazi = el("span", {className:"yazi"}, el("span", {textContent: k.ad}));
+    const {simdi, sonra} = akisBul(k.url);
+    if (simdi){
+      const oran = Math.max(0, Math.min(1, (simdiSn() - simdi.bas) / (simdi.bit - simdi.bas)));
+      const cubuk = el("span"); cubuk.style.width = Math.round(oran * 100) + "%";
+      yazi.append(el("div", {className:"akis"}, el("span", {className:"canli", textContent:"● "}), simdi.baslik),
+                  el("div", {className:"akis-cubuk"}, cubuk));
+      if (sonra) yazi.append(el("div", {className:"akis-sonra", textContent: `${saat(sonra.bas)} ${sonra.baslik}`}));
+    } else if (sonra){
+      yazi.append(el("div", {className:"akis-sonra", textContent: `${saat(sonra.bas)} ${sonra.baslik}`}));
+    } else if (k.grup){
+      yazi.append(el("small", {textContent: k.grup}));
+    }
+    const ac = el("button", {className:"kanal-ac"}, logo, yazi);
     ac.onclick = () => iptvOynat(k);
+    const ogeler = [ac];
+    if (simdi || sonra){
+      const t = el("button", {className:"takvim", textContent:"📅"});
+      t.setAttribute("aria-label", k.ad + " yayın akışı");
+      t.onclick = () => programGoster(k);
+      ogeler.push(t);
+    }
     const fav = iptvFavorimi(k.url);
     const y = el("button", {className:"yildiz" + (fav ? " acik" : ""), textContent: fav ? "★" : "☆"});
     y.setAttribute("aria-label", fav ? "Favorilerden çıkar" : "Favorilere ekle");
     y.onclick = () => iptvFavoriDegistir(k);
-    kutu.append(el("div", {className:"kanal"}, ac, y));
+    kutu.append(el("div", {className:"kanal"}, ...ogeler, y));
   }
   if (uyan.length > 200) kutu.append(el("p", {className:"bilgi", textContent:`İlk 200 kanal gösteriliyor (${uyan.length} sonuç). Aramayı ya da grubu daraltın.`}));
   if (!uyan.length) kutu.append(el("p", {className:"bilgi", textContent: iptvKanallar.length ? "Eşleşen kanal yok." : "Bu listede kanal bulunamadı."}));
+  iptvFavorileriCiz(); sonIzlenenleriCiz();
 }
 $("#iptvAra").addEventListener("input", () => { clearTimeout(iptvCiz.z); iptvCiz.z = setTimeout(iptvCiz, 150); });
 $("#iptvGrup").onchange = iptvCiz;
 $("#iptvListe").onchange = () => { sakla("iptvListe", $("#iptvListe").value); $("#iptvAra").value = ""; iptvYukle(false); };
 $("#iptvYenile").onclick = () => iptvYukle(true);
 $("#iptvEkle").onclick = async () => {
-  const s = await dene(() => api("iptv/liste-ekle", {ad: $("#iptvYeniAd").value, url: $("#iptvYeniUrl").value}), "Liste eklendi");
+  const s = await dene(() => api("iptv/liste-ekle", {ad: $("#iptvYeniAd").value, url: $("#iptvYeniUrl").value, epg: $("#iptvYeniEpg").value}), "Liste eklendi");
   if (!s) return;
   kayit = s;
-  $("#iptvYeniAd").value = ""; $("#iptvYeniUrl").value = ""; $("#iptvEkle").closest("details").open = false;
+  $("#iptvYeniAd").value = ""; $("#iptvYeniUrl").value = ""; $("#iptvYeniEpg").value = ""; $("#iptvEkle").closest("details").open = false;
   sakla("iptvListe", String(kayit.iptv_listeler.length - 1));
   iptvListeleriCiz(); iptvYukle(false);
 };
