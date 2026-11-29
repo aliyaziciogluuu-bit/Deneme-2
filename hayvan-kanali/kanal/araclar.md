@@ -35,3 +35,4 @@
 - 28 Kasım: teslim/3d-gercekci-test Drive klasörü 1BxNSpKxpuX0gn4kEHXgSL6Gpjozh_S82 (18 dosya: 3 Shorts parçaları, 3 yükleme metni, BIRLESTIR.ps1, YUKLEME_LISTESI.txt).
 - 28 Kasım: teslim/15-kis-derlemesi Drive klasörü 1NddyMTnKiN76e-AoMd2NEH_AsosnS-D7 (102 dosya: video 81 parça, 3 Shorts (4+4+3 parça), 3 kapak, altyazı, 4 yükleme metni, BIRLESTIR.ps1, YUKLEME_LISTESI.txt; red yok).
 - 28 Kasım: teslim/3d-gercekci-1 Drive klasörü 1iP3HucAKRtBHdsoa9koJVEZgWNTASFY6 (23 dosya: 4 Shorts parçaları, 4 yükleme metni, BIRLESTIR.ps1, YUKLEME_LISTESI.txt).
+- 29 Kasım: teslim/3d-gercekci-2 Drive klasörü 1clkRyFNxqx9KcfOSOe4R5vUQNQTiaoZu (24 dosya: 4 Shorts 18 parça, 4 yükleme metni, BIRLESTIR.ps1, YUKLEME_LISTESI.txt; red yok).
