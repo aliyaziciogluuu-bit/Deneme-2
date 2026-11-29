@@ -71,9 +71,10 @@ class TvHatasi(Exception):
 class AdbHatasi(TvHatasi):
     """ADB (yazı yazma / fare) hatası; `tur` panelde hangi kurulum adımının gösterileceğini belirler."""
 
-    def __init__(self, tur, mesaj):
+    def __init__(self, tur, mesaj, ayrinti=""):
         super().__init__(mesaj)
         self.tur = tur  # "adb-yok", "kapali", "izin", "hata"
+        self.ayrinti = ayrinti  # ADB'nin kendi çıktısı (sorun gidermek için)
 
 
 class BilinmeyenIslem(Exception):
@@ -634,7 +635,7 @@ class Adb:
         try:
             r = subprocess.run([adb, *args], capture_output=True, timeout=zaman_asimi)
         except subprocess.TimeoutExpired:
-            raise AdbHatasi("kapali", "TV, ADB bağlantısına yanıt vermedi.")
+            raise AdbHatasi("kapali", "TV, ADB bağlantısına yanıt vermedi.", "zaman aşımı: " + " ".join(args)[:80])
         if ikili:
             return r.stdout, r.returncode
         return (r.stdout + r.stderr).decode("utf-8", "replace").strip(), r.returncode
@@ -656,7 +657,14 @@ class Adb:
                     "TV ekranındaki 'USB hata ayıklamaya izin verilsin mi?' penceresinde "
                     "'Her zaman izin ver'i işaretleyip Tamam'a basın, sonra tekrar deneyin.",
                 )
-            raise AdbHatasi("kapali", "TV'ye ADB ile bağlanılamadı. TV'de 'USB hata ayıklama' açık mı?")
+            ham = re.sub(r"\s+", " ", baglan).strip()[:160]
+            if "refused" in ham.lower():
+                neden = "TV bağlantıyı reddetti: ağ üzerinden ADB kapalı."
+            elif any(x in ham.lower() for x in ("timed out", "no route", "unreachable", "zaman")):
+                neden = "TV yanıt vermedi: TV açık ve aynı ağda mı?"
+            else:
+                neden = "TV'ye ADB ile bağlanılamadı."
+            raise AdbHatasi("kapali", neden + " TV'de 'USB hata ayıklama' açık mı?", f"{hedef} → {ham or 'yanıt yok'}")
 
     def kabuk(self, ip, komut, zaman_asimi=15):
         hedef = self.hazirla(ip)
@@ -1658,7 +1666,7 @@ def api(yol, veri):
             ADB.hazirla(tv.ip)
             return {"durum": "hazir"}
         except AdbHatasi as h:
-            return {"durum": h.tur, "mesaj": str(h)}
+            return {"durum": h.tur, "mesaj": str(h), "ayrinti": h.ayrinti}
 
     if yol == "yazi/gonder":
         metin = turkce_sadelestir(veri.get("metin", ""))[:500]
@@ -1767,6 +1775,7 @@ class Isleyici(BaseHTTPRequestHandler):
         govde = {"hata": str(h)}
         if isinstance(h, AdbHatasi):
             govde["adb"] = h.tur
+            govde["ayrinti"] = h.ayrinti
         self._gonder(502, govde)
 
     def _api(self, veri):
@@ -2341,6 +2350,7 @@ body:has(.katman:not(.gizli)) #mesaj.goster{transform:translateX(-50%) translate
     <h2><span>⌨️🖱️ Yazı ve fare kurulumu</span><button class="kucuk" id="adbKapat">✕</button></h2>
     <p class="bilgi" id="adbAciklama"></p>
     <div id="adbAdimlar"></div>
+    <p class="kucuk-not gizli" id="adbAyrinti" style="font-family:ui-monospace,monospace;background:var(--tus);padding:8px 10px;border-radius:10px;word-break:break-all"></p>
     <button class="vurgu" id="adbTekrar" style="width:100%;margin-top:10px">Tekrar dene</button>
   </div>
 </div>
@@ -2390,12 +2400,12 @@ async function api(yol, veri){
   try { yanit = await fetch("/api/" + yol, ayar); }
   catch(e){ throw new Error("Kumanda programına ulaşılamadı. Termux'ta program açık mı? (kumanda yazıp Enter)"); }
   const j = await yanit.json().catch(() => ({}));
-  if (!yanit.ok){ const h = new Error(j.hata || "Bir hata oluştu"); h.adb = j.adb; throw h; }
+  if (!yanit.ok){ const h = new Error(j.hata || "Bir hata oluştu"); h.adb = j.adb; h.ayrinti = j.ayrinti; throw h; }
   return j;
 }
 async function dene(is, basari){
   try { const s = await is(); if (basari) mesaj(basari); return s; }
-  catch(e){ if (e.adb && e.adb !== "hata") adbKurulumGoster(e.adb, e.message); else mesaj(e.message, true); }
+  catch(e){ if (e.adb && e.adb !== "hata") adbKurulumGoster(e.adb, e.message, e.ayrinti); else mesaj(e.message, true); }
 }
 function titret(ms){ if (navigator.vibrate) navigator.vibrate(ms || 12); }
 const hex = rgb => "#" + rgb.map(x => x.toString(16).padStart(2,"0")).join("");
@@ -2519,6 +2529,7 @@ const ADB_REHBER = {
     "TV'de: <b>Ayarlar → Android ayarları → Cihaz Tercihleri → Hakkında</b>.",
     "<b>Derleme</b> satırına üst üste 7 kez basın (\"Artık geliştiricisiniz\" yazar). Daha önce yaptıysanız bu adımı atlayın.",
     "Geri dönüp <b>Geliştirici seçenekleri</b>'ni açın ve <b>USB hata ayıklama</b>'yı açın. Varsa <b>Ağ üzerinden ADB</b>'yi de açın.",
+    "USB hata ayıklamayı yeni açtıysanız <b>TV'nin fişini çekip 1 dakika sonra takın</b>; bazı TV'ler ağ bağlantısını ancak yeniden başlayınca açar.",
     "Aşağıdaki <b>Tekrar dene</b>'ye basın; TV'de bir izin penceresi çıkacak.",
   ]],
   "izin": ["TV ekranında bir izin penceresi çıktı.", [
@@ -2527,9 +2538,12 @@ const ADB_REHBER = {
     "Pencere görünmüyorsa Tekrar dene'ye basıp TV ekranına bakın.",
   ]],
 };
-function adbKurulumGoster(tur, ayrinti){
+function adbKurulumGoster(tur, mesajYazi, ham){
   const r = ADB_REHBER[tur];
-  if (!r){ mesaj(ayrinti, true); return; }
+  if (!r){ mesaj(mesajYazi, true); return; }
+  $("#adbAyrinti").classList.toggle("gizli", !(mesajYazi || ham));
+  $("#adbAyrinti").textContent = [mesajYazi, ham ? "Ayrıntı: " + ham : ""].filter(Boolean).join("\n");
+  $("#adbAyrinti").style.whiteSpace = "pre-line";
   ekranDurdur();
   $("#adbAciklama").textContent = r[0].replace(/<[^>]+>/g, "");
   const ol = el("ol", {className:"adim"});
@@ -2544,7 +2558,7 @@ $("#adbTekrar").onclick = async () => {
   const s = await api("adb/durum").catch(e => ({durum:"hata", mesaj:e.message}));
   d.disabled = false; d.textContent = "Tekrar dene";
   if (s.durum === "hazir"){ $("#adbKatman").classList.add("gizli"); mesaj("Bağlandı! ⌨️🖱️ Yazı ve fare hazır"); if (fareAcik()) ekranDongusu(); }
-  else if (ADB_REHBER[s.durum]) adbKurulumGoster(s.durum, s.mesaj);
+  else if (ADB_REHBER[s.durum]) adbKurulumGoster(s.durum, s.mesaj, s.ayrinti);
   else mesaj(s.mesaj || "Bağlanılamadı", true);
 };
 
@@ -2570,7 +2584,7 @@ async function ekranAl(){
     const r = await fetch("/ekran.png?t=" + Date.now());
     if (!r.ok){
       const j = await r.json().catch(() => ({}));
-      const h = new Error(j.hata || "Ekran alınamadı"); h.adb = j.adb; throw h;
+      const h = new Error(j.hata || "Ekran alınamadı"); h.adb = j.adb; h.ayrinti = j.ayrinti; throw h;
     }
     const url = URL.createObjectURL(await r.blob());
     const img = $("#ekranResim");
@@ -2582,7 +2596,7 @@ async function ekranAl(){
   } catch(e){
     $("#ekranYazi").classList.remove("gizli");
     $("#ekranYazi").textContent = e.message;
-    if (e.adb && e.adb !== "hata") adbKurulumGoster(e.adb, e.message);
+    if (e.adb && e.adb !== "hata") adbKurulumGoster(e.adb, e.message, e.ayrinti);
     return false;
   } finally {
     ekranYukleniyor = false; $("#ekranYukleniyor").classList.remove("goster");
