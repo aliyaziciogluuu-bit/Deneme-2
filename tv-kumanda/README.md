@@ -26,10 +26,22 @@ Panel beş sekmeden oluşur:
 - **Sabit renk:** hazır renkler ya da istediğin renk, parlaklık ayarıyla; beğendiğin renkleri kaydet
   (silmek için renge basılı tut)
 
-**📺 Kanallar**
+**📺 Kanallar** — üstteki seçiciyle **📡 TV kanalları** ya da **🌐 IPTV**
+
+*TV kanalları*
 - TV'deki kanal listesi, adla ya da numarayla arama
 - ☆ ile favori kanallar; favoriye tek dokunuşla geçiş (çıkarmak için basılı tut)
 - TV doğrudan kanal değiştirmeyi kabul etmezse kanal numarası tuşlanarak geçilir
+
+*IPTV*
+- Hazır gelen listeler: **Türkiye – ücretsiz kanallar** ve **Türkçe yayınlar – tüm ülkeler**
+  ([iptv-org](https://github.com/iptv-org/iptv): kanalların herkese açık, ücretsiz yayınları; ~200+ kanal)
+- **＋ Kendi M3U listeni ekle:** operatörünün ya da bir kanalın verdiği M3U/M3U8 bağlantısı (en fazla 10 liste)
+- Arama, gruba göre süzme, logolar, ☆ favoriler (sahnelerde de seçilebilir)
+- Kanala dokununca yayın **TV'de VLC ile** açılır (TV'de yoksa Play Store'dan ücretsiz VLC kurun). *(ADB gerekir)*
+- İsteğe bağlı kilit: PIN belirlersen grubu ya da adı XXX, Adult, Yetişkin, 18+ gibi olan kanallar PIN girilmeden
+  gösterilmez. Varsayılan olarak kapalıdır, her şey görünür. PIN dosyada açık yazılmaz (özeti saklanır).
+- Yalnızca yasal listeler kullanın: kanalları izinsiz yayınlayan ücretli "IPTV" abonelikleri yasa dışıdır.
 
 **🎬 Sahneler**
 - Tek dokunuşla birden çok ayar: Ambilight (stil, renk ya da efekt), ses seviyesi, açılacak uygulama / favori kanal /
@@ -51,7 +63,8 @@ Panel beş sekmeden oluşur:
 düğmesi ya da sahne, önce Wi-Fi üzerinden "uyandırma sinyali" (Wake-on-LAN) gönderip TV ağa dönene kadar dener.
 TV'de *Ayarlar → Kablosuz ve ağlar → Wi-Fi ile aç (WoWLAN)* açık olmalı.
 
-Kayıtlı renkler, sahneler, favori kanallar ve panelden kapatılan uygulamalar `philips_kayitlar.json` dosyasında tutulur.
+Kayıtlı renkler, sahneler, favori kanallar, IPTV listeleri/favorileri ve panelden kapatılan uygulamalar
+`philips_kayitlar.json` dosyasında tutulur.
 
 ## Gerekenler
 
@@ -139,6 +152,8 @@ Eşleşme `philips_ayar.json` dosyasına kaydedilir; program her açıldığınd
 | "TV bu kumandayı tanımıyor" | ⚙️ Ayarlar → *Başka TV ile eşleştir* ile yeniden eşleştirin. |
 | Bir Ambilight stili çalışmıyor | Bazı modellerde her stil bulunmaz; başka bir stil deneyin. |
 | Uyku zamanlayıcısı ya da efekt durdu | Programın (bilgisayarda ya da Termux'ta) açık kalması gerekir. |
+| IPTV kanalı açılmıyor | "[Not 24/7]" yazanlar gün boyu yayın yapmaz, "[Geo-blocked]" yazanlar yurt dışından açılmaz; başka kanal deneyin. TV'de VLC kurulu olsun. |
+| IPTV listesi indirilemiyor | Telefonun internet bağlantısını ve liste adresini kontrol edin; ↻ Yenile'ye basın. |
 | Kanal listesi boş | TV'de kayıtlı uydu/anten kanalı yoksa liste boş gelir; yalnızca uygulamalardan izliyorsanız normaldir. |
 | Efektler kesik kesik | Efekt hızı Wi-Fi'ya bağlıdır; telefonu modeme yaklaştırın. |
 | Fare/yazı: "ADB ile bağlanılamadı" | TV'de USB hata ayıklama açık mı? TV yeniden başladıysa izin penceresi tekrar çıkabilir. |
