@@ -1,6 +1,6 @@
 # Üretim panosu – Avludaki Komşular
 
-Güncelleme: 28.11.2026 06:49 (`python3 pano.py`)
+Güncelleme: 29.11.2026 06:48 (`python3 pano.py`)
 
 | Video | Bekleyen istasyon | Ayrıntı |
 |---|---|---|
@@ -20,6 +20,8 @@ Güncelleme: 28.11.2026 06:49 (`python3 pano.py`)
 | 10-semender | Görsel | ses 62/62 · çekim 62/62 · görsel 38/39 · klip 10/15 · test GEÇTİ · s1-odundan-cikan:✓ s2-ates-mendili:✓ s3-kertenkele-degil:✓ · puan — |
 | 11-bahce-yilani | TAMAM (teslim edildi) | ses 66/66 · çekim 66/66 · görsel 37/42 · klip 14/17 · test GEÇTİ · s1-bas-sekli:✓ s2-goz-bebegi:✓ s3-isirik:✓ · puan — |
 | 12-ev-orumcegi | TAMAM (teslim edildi) | ses 69/69 · çekim 69/69 · görsel 42/42 · klip 13/13 · test GEÇTİ · s1-uzun-bacakli:✓ s2-isirik-sanilan:✓ s3-bardak-kagit:✓ · puan — |
-| 13-ciyan | Bilgi onayı | ses 0/71 · çekim 0/71 · görsel 0/0 · klip 0/0 · test — · Shorts yok · puan — |
+| 13-ciyan | TAMAM (teslim edildi) | ses 71/71 · çekim 71/71 · görsel 44/44 · klip 10/10 · test GEÇTİ · s1-ev-ciyani-isirir:✓ s2-kirkayak-isirmaz:✓ s3-ev-ciyani-ne-yer:✓ · puan — |
+| 14-karinca | TAMAM (teslim edildi) | ses 73/73 · çekim 73/73 · görsel 42/51 · klip 5/5 · test GEÇTİ · s1-olu-tasima:✓ s2-kralice-yemiyor:✓ s3-karinca-sokar-mi:✓ · puan — |
+| 15-kis-derlemesi | Bilgi onayı | ses 107/107 · çekim 107/107 · görsel 50/55 · klip 6/6 · test GEÇTİ · s1-kirpi-kis-uykusu:✓ s2-yarasa-uyanis:✓ s3-kis-yilan:✓ · puan — |
 
-Teslim edilmiş video: 11. Stok hedefi: 4 hazır video (şirket el kitabı).
+Teslim edilmiş video: 13. Stok hedefi: 4 hazır video (şirket el kitabı).
