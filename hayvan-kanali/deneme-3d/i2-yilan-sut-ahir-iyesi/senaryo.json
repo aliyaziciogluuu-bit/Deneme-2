@@ -1,7 +1,7 @@
 {
   "dikey": true,
-  "baslik": "Yılan Ahıra Bırakılan Sütü Gerçekten İçer mi? 🐍 #shorts",
-  "aciklama": "İçinden Bak: bir DergiPark makalesine göre Rize'de ahırın iyesinin taçlı karayılan olduğuna inanılır ve ahır duvarına, bir taşın içine süt bırakılır. Biz bu geleneği küçümsemiyoruz. Amerika'daki bir ulusal hayvanat bahçesinin bilgi sayfasına göre süt hiçbir yılanın besini değil; bütün yılanlar etçil. Aynı makale, Kırgızlar arasında eve giren yılanın üstüne süt serpildiğini ve bunun \"niyetimiz süt gibi temiz, zarar verme\" anlamına geldiğini aktarıyor. İlgili video: \"Yılan İneği Sağar mı? (Boş Kalan Memenin Şüphelileri)\"\n\n#shorts #yılan #halkinanışı #avludakikomşular",
+  "baslik": "Yılan Ahıra Bırakılan Sütle Beslenir mi? 🐍 #shorts",
+  "aciklama": "İçinden Bak: bir DergiPark makalesine göre Rize'de ahırın iyesinin taçlı karayılan olduğuna inanılır ve ahır duvarına, bir taşın içine süt bırakılır. Biz bu geleneği küçümsemiyoruz. Amerika'daki bir ulusal hayvanat bahçesinin bilgi sayfasına göre süt hiçbir yılanın besini değil; bütün yılanlar etçil. Aynı makale, Kırgızlar arasında eve giren yılanı dışarı çıkarmak için üzerine süt ya da kımız serpildiğini aktarıyor; uygulamanın anlamı \"niyetimiz süt gibi temiz, zarar verme\" diye anlatılıyor. İlgili video: \"Yılan İneği Sağar mı? (Boş Kalan Memenin Şüphelileri)\"\n\n#shorts #yılan #halkinanışı #avludakikomşular",
   "etiketler": [
     "ahırın iyesi",
     "yılana süt bırakmak",
@@ -16,8 +16,8 @@
     "NEDEN BIRAKILIR?"
   ],
   "kanca": [
-    "AHIRA BIRAKILAN SÜTÜ",
-    "YILAN İÇER Mİ?"
+    "AHIRA BIRAKILAN SÜTLE",
+    "YILAN BESLENİR Mİ?"
   ],
   "kapsam": "Rize'deki aktarılan inanış (Demir 2024, Sinoğlu 2017'ye atıfla; kaynak 'taçlı karayılan' diyor, metinde tür adı yok) ve Kırgızlar arasındaki süt serpme uygulaması (Demir 2024, Orozobaev'e atıfla). 'Yılanlar etçildir' Smithsonian Ulusal Hayvanat Bahçesi'nin süt yılanı sayfasından; sayfa ünlü bir türü anlatıyor ama cümle bütün yılanlar için yazılmış. Rize'deki sütün yılan için mi, saygı için mi bırakıldığı makalede açıklanmıyor; yalnızca Kırgız uygulamasının anlamı aktarıldı. Letonya/Vikipedi çekirdeği düştü (Vikipedi kullanılmıyor). Yılan güvenliği ve sağlık tavsiyesi kasten girmedi (sağlık tavsiyesi yasak). Sayı yok.",
   "kaynaklar": [
@@ -32,7 +32,7 @@
   "tur": "halk_inanci",
   "sahneler": [
     {
-      "ad": "Yılan Ahıra Bırakılan Sütü Gerçekten İçer mi? 🐍 #shorts",
+      "ad": "Yılan Ahıra Bırakılan Sütle Beslenir mi? 🐍 #shorts",
       "cumleler": [
         {
           "yazi": "Yılan için bırakılan sütü içer mi?",
@@ -45,7 +45,7 @@
           "dayanak": "Demir 2024: «Rize’de ahır iyesinin bir taçlı karayılan olduğuna inanılır.»"
         },
         {
-          "yazi": "Süt de ahır duvarında, taşın içine bırakılır.",
+          "yazi": "Aynı makaleye göre bu yılan için ahır duvarında, bir taşın içine süt bırakılır.",
           "gorsel_fikri": "Warm light on a milk bowl inside a stone niche, camera slowly pushes in",
           "dayanak": "Demir 2024: «Bu kutsal yılan için ahır duvarına bir taş içinde süt bırakılır»"
         },
@@ -55,29 +55,24 @@
           "dayanak": "Kaynak gerektirmez; kanalın saygı notu."
         },
         {
-          "yazi": "Ama Amerika'daki ulusal bir hayvanat bahçesinin sayfasına göre süt, hiçbir yılanın besini değil.",
-          "gorsel_fikri": "Stylized zoo information board with a milk bottle crossed out softly, the snake silhouette calm",
+          "yazi": "Ama Amerika'daki ulusal bir hayvanat bahçesinin sayfasına göre süt hiçbir yılanın besini değil; sayfa bütün yılanların etçil olduğunu yazıyor.",
+          "gorsel_fikri": "Stylized zoo information board with a milk bottle crossed out softly, small mouse and frog icons beside a calm snake silhouette",
           "dayanak": "Smithsonian National Zoo: «Needless to say, milk is not a component of any snake's diet—all snakes are carnivorous.»"
         },
         {
-          "yazi": "Aynı sayfa, bütün yılanların etçil olduğunu yazıyor.",
-          "gorsel_fikri": "Small mouse and frog icons float beside the snake silhouette, friendly storybook style",
-          "dayanak": "Smithsonian National Zoo: «all snakes are carnivorous»"
-        },
-        {
-          "yazi": "Aynı makaleye göre Kırgızlar, eve giren yılanın üstüne süt serpiyor.",
+          "yazi": "Aynı makale, Kırgızlar arasında eve giren yılanı dışarı çıkarmak için üzerine süt ya da kımız serpildiğini aktarıyor.",
           "gorsel_fikri": "Storybook yurt-style doorway, a hand sprinkles a few drops of milk toward a small snake shape at the threshold, gentle",
           "dayanak": "Demir 2024 (Orozobaev'e atıfla): «Orozobaev’e göre Kırgızlar arasında evin içine giren yılanın dışarı çıkarmak için üzerine süt veya kımız serpilir.»"
         },
         {
-          "yazi": "Anlamı şu: niyetimiz süt gibi temiz, sen de bize zarar verme.",
+          "yazi": "Bu uygulamanın anlamı şöyle aktarılıyor: niyetimiz süt gibi temiz, sen de bize zarar verme.",
           "gorsel_fikri": "Milk drops turn into soft white light around the snake shape, a heart-like glow, calm",
           "dayanak": "Demir 2024: «bizim sana niyetimiz süt gibi beyaz, temiz, sen de bize zarar verme, günaha girme» şeklindedir"
         },
         {
-          "yazi": "Yani süt, yılanın yemeği olmasa da bazı geleneklerde saygı ve iyi niyet işareti.",
+          "yazi": "Yani Kırgız uygulamasında süt, yemek diye değil, saygı ve iyi niyet göstermek için serpiliyor.",
           "gorsel_fikri": "Loop: milk bowl in the stone niche again, snake silhouette resting, warm light",
-          "dayanak": "ÖZET c3–c8: Smithsonian «milk is not a component of any snake's diet»; Demir 2024: «ona gösterilen saygı sonucu bu uygulama gerçekleştirilir» (Kırgız uygulaması; 'bazı geleneklerde' çekincesi)"
+          "dayanak": "ÖZET c3–c8: Smithsonian «milk is not a component of any snake's diet»; Demir 2024: «ona gösterilen saygı sonucu bu uygulama gerçekleştirilir» (Kırgız uygulaması). Not: bilgi kontrolü önerisiyle son cümle Kırgız uygulamasına daraltıldı"
         }
       ]
     }

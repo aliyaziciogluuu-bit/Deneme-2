@@ -1,25 +1,25 @@
 {
   "dikey": true,
   "baslik": "Köpek Uluyunca Gerçekten Ölüm mü Olur? 🐕 #shorts",
-  "aciklama": "İçinden Bak: bir derlemeye göre Samsun yöresinde köpek bir köyde ulursa, karşıdaki köyde cenaze olacağına inanılır. Biz inanışı küçümsemiyoruz; ulumanın ne işe yaradığına bakıyoruz. Bir araştırmaya göre uluma, köpekgillerde uzaktan haberleşme çağrısı; kurtlarda sürü üyelerinin birbirini bulmasına yarıyor.\n\n#shorts #köpek #halkinanışı #avludakikomşular",
+  "aciklama": "İçinden Bak: bir derlemeye göre Samsun yöresinde köpek bir köyde ulursa, karşıdaki köyde cenaze olacağına inanıldığı aktarılır. Biz inanışı küçümsemiyoruz; ulumanın ne işe yaradığına bakıyoruz. Bir araştırmaya göre uluma, köpekgillerde uzaktan haberleşme çağrısı; kurtlarda sürü üyelerinin birbirini bulmasına yarıyor.\n\n#shorts #köpek #halkinanışı #avludakikomşular",
   "etiketler": [
     "köpek uluması",
     "köpek ulursa ölüm olur mu",
     "köpek uluması inanışı",
     "halk inanışı",
-    "köpek neden ulur",
+    "kurt uluması",
     "samsun halk inanışları",
     "shorts"
   ],
   "ust_yazi": [
-    "KÖPEK",
-    "NEDEN ULUR?"
+    "KURTLARDA",
+    "ULUMA NEDİR?"
   ],
   "kanca": [
     "KÖPEK ULURSA",
     "ÖLÜM MÜ OLUR?"
   ],
-  "kapsam": "Samsun yöresi inanışı (Şişman ve Kipshidze 2019, derlemenin kendi atfı: Şişman 1994), 'bir derlemeye göre' ile çekinceli. Bilim kısmı Lehoczki ve ark. 2023: uluma köpekgillerde uzun mesafeli bir haberleşme sinyali, en çok kurtlarda incelenmiş; sürü üyelerini bulma. Evcil köpekte uluma nedenleri (sirene tepki, ayrılık) bu videoda anlatılmadı, kaynakta kesinleşmedi. 'Gece ıslık çalınca yılan gelir' adayı DÜŞTÜ: akademik kaynak yılan bağlantısı kurmuyor. Köpeğin ölümü önceden sezdiği iddiası ne doğrulandı ne ileri sürüldü. Sağlık tavsiyesi yok. Sayı yok.",
+  "kapsam": "Samsun yöresi inanışı (Şişman ve Kipshidze 2019), 'bir derlemeye göre' ile çekinceli. Bilim kısmı Lehoczki ve ark. 2023: uluma köpekgillerde uzun mesafeli bir haberleşme sinyali, en çok kurtlarda incelenmiş; sürü üyelerini bulma. Evcil köpekte uluma nedenleri (sirene tepki, ayrılık) bu videoda anlatılmadı, kaynakta kesinleşmedi. 'Gece ıslık çalınca yılan gelir' adayı DÜŞTÜ: akademik kaynak yılan bağlantısı kurmuyor. Köpeğin ölümü önceden sezdiği iddiası ne doğrulandı ne ileri sürüldü. Sağlık tavsiyesi yok. Sayı yok.",
   "kaynaklar": [
     "Şişman B. ve Kipshidze E. (2019) Gürcü Halk İnanışları Üzerine Bir Karşılaştırma (Tiflis - Samsun Örneği), BEÜ SBE Derg. 8(2):490–512: dergipark.org.tr/en/download/article-file/914052",
     "Lehoczki F, Andics A, Kershenbaum A, Kubinyi E, Passilongo D, Root-Gutteridge H, Range F, Palacios Sánchez V, Schmidt L, Townsend SW, Watson SK, Faragó T. (2023) Genetic distance from wolves affects family dogs' reactions towards howls, Communications Biology 6:129: doi.org/10.1038/s42003-023-04450-9 ; pmc.ncbi.nlm.nih.gov/articles/PMC9902479/"
@@ -40,12 +40,12 @@
           "dayanak": "Kurgu; bilgi iddiası yok (başlık sorusu)."
         },
         {
-          "yazi": "Bir derlemeye göre Samsun yöresinde, ulumanın duyulduğu köyün karşısındaki köyde cenaze olacağına inanılır.",
+          "yazi": "Bir derlemeye göre Samsun yöresinde, ulumanın duyulduğu köyün karşısındaki köyde cenaze olacağına inanıldığı aktarılır.",
           "gorsel_fikri": "Two small village silhouettes across a valley, a soft sound-wave ring from one reaches the other, folk-pattern border, respectful tone",
           "dayanak": "Şişman ve Kipshidze 2019: «Köpeğin uluması uğursuzluktur. Köpek hangi köyde ulursa o köyün karşısındaki köyde cenaze olacak demektir (Şişman, 1994: 103).»"
         },
         {
-          "yazi": "Araştırmacılara göre uluma, köpekgillerde uzaktan haberleşme çağrısıdır.",
+          "yazi": "Bir araştırmaya göre uluma, köpekgillerde uzaktan haberleşme çağrısıdır.",
           "gorsel_fikri": "Sound waves travel from a howling silhouette across hills to distant canine silhouettes, clean 3D",
           "dayanak": "Lehoczki ve ark. 2023: «Howling is a long-distance communication signal common in the Canidae family»"
         },
@@ -55,9 +55,9 @@
           "dayanak": "Lehoczki ve ark. 2023: «Howling is a long-distance communication signal common in the Canidae family»; «though it has been best studied in wolves»; «the localisation and cohesion of pack members»; «howls are used when two parts of the same pack locate each other before a reunion»"
         },
         {
-          "yazi": "Yani araştırmacılar ulumayı ölüm haberi diye değil, uzaktan seslenme diye anlatıyor.",
+          "yazi": "Yani bu araştırma ulumayı ölüm haberi değil, köpekgillerde uzaktan haberleşme sinyali olarak anlatıyor.",
           "gorsel_fikri": "Loop: moonlit yard again, the dog finishes its call, distant answer glows softly",
-          "dayanak": "ÖZET c3–c4: Lehoczki 2023 (uluma = uzun mesafeli haberleşme sinyali)"
+          "dayanak": "ÖZET c3–c4: Lehoczki 2023 (uluma = uzun mesafeli haberleşme sinyali). NOT: 'ölüm haberi değil' ifadesi bir yokluğa dayanır; makalede ölümle ilgili hiçbir ifade geçmiyor (metinde death/dead/die/funeral/mortal aranıp bulunamadı)"
         }
       ]
     }
