@@ -21,11 +21,11 @@
   "uygun": true
  },
  "003": {
-  "yazi": "Zamanla uğursuzlukla da anılmış; ama olumlu bakış da sürmüş.",
-  "duyulan": "zamanla uğursuzlukla da anılmış ama olumlu bakışta sürmüş.",
-  "hata": 2,
-  "sure": 3.4,
-  "uygun": false,
+  "yazi": "Zamanla uğursuz sayılmaya başlamış; ama olumlu bakış da sürmüş.",
+  "duyulan": "Zamanla uğursuz sayılmaya başlamış ama olumlu bakış da sürmüş.",
+  "hata": 0,
+  "sure": 3.22,
+  "uygun": true,
   "tek_basina": true
  },
  "004": {

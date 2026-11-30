@@ -231,3 +231,4 @@ Kaynak: kanal/kucuk_kanallar_2026-11-26.md (vidIQ).
 - Kanal kuralıyla çatışan öneriler uygulanmaz: kurum adı (ör. Sağlık Bakanlığı) yazılmaz; sağlık/güvenlik Shorts'ları (kene, üzüm, süt) yalnız genel "sağlık kuruluşu/hekim/veteriner" diliyle ve bilgi kontrolüyle.
 - vidIQ kredisi 1 (yenileme 25 Ara); rakip verisi YouTube açık sayfalarından çekildi, bot engeli aşılmadı.
 - 30 Kasım kanal sahibi kararı: 'Evet üret, kedi köpek serisini de yaz' — paket 5 (Halk İnanışı, ≈2,5 $) üretime; paket 6 (kedi-köpek, formül v3) metinleri yazılıyor.
+- 30 Kasım kanal sahibi kararı: 'Kedi köpek serisini de üret' — paket 6 (≈2,5 $) üretime; kalan kredi tahminen ≈4,5 $ olacak.
