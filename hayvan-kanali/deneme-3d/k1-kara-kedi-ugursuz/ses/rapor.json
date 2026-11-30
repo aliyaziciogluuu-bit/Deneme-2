@@ -15,10 +15,11 @@
  },
  "002": {
   "yazi": "Bir araştırma, ortaçağ Avrupası'nda kara kedilerin cadılarla anıldığını aktarıyor.",
-  "duyulan": "Bir araştırma, ortaça Avrupa'sında kara kedilerin cadılarla anıldığını aktarıyor.",
-  "hata": 1,
-  "sure": 3.8,
-  "uygun": true
+  "duyulan": "Bir araştırma, Orta Çağ Avrupa'sında kara kedilerin cadılarla anıldığını aktarıyor.",
+  "hata": 0,
+  "sure": 4.3,
+  "uygun": true,
+  "tek_basina": true
  },
  "003": {
   "yazi": "Bazı yerlerde kara kedi şans getirir sayılıyor.",
