@@ -230,3 +230,4 @@ Kaynak: kanal/kucuk_kanallar_2026-11-26.md (vidIQ).
 - Görsel: ilk kare hayvan yüzü ekranın ≥%60'ı, 2–3 sn'de bir kesme, izleyicinin gözünden sahneler. Kanca kapağı sesle aynı anda (mevcut).
 - Kanal kuralıyla çatışan öneriler uygulanmaz: kurum adı (ör. Sağlık Bakanlığı) yazılmaz; sağlık/güvenlik Shorts'ları (kene, üzüm, süt) yalnız genel "sağlık kuruluşu/hekim/veteriner" diliyle ve bilgi kontrolüyle.
 - vidIQ kredisi 1 (yenileme 25 Ara); rakip verisi YouTube açık sayfalarından çekildi, bot engeli aşılmadı.
+- 30 Kasım kanal sahibi kararı: 'Evet üret, kedi köpek serisini de yaz' — paket 5 (Halk İnanışı, ≈2,5 $) üretime; paket 6 (kedi-köpek, formül v3) metinleri yazılıyor.
