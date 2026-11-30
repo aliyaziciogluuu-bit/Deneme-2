@@ -39,3 +39,9 @@ Kanal sahibi: "Tiktok hesabı olabilir", "Instagramda olabilir". Aynı Shorts vi
 ## Kayıt
 - 29 Kasım akşam: kanal sahibi TikTok ve Instagram hesaplarını açtı, anonimlik ayarlarını yaptı (rehber izni, öneriler, Hesaplar Merkezi). İlk paylaşım: 1. video (sağır yılan kuyruk), sonra günde 1.
 - 29/30 Kasım gece: 1. video (sağır yılan kuyruk) TikTok ve Instagram'da paylaşıldı (gece saatinde). 30 Kas akşamı 2. video (göz kırpıyorsa yılan değildir).
+
+## İlk veri (30 Kas 09:17, 1. video sağır yılan kuyruk, 38 sn, eski çizim tarzı, gece paylaşıldı)
+- TikTok: 207 görüntüleme, 7 beğeni (yeni hesap için iyi başlangıç; uygulama "rekor" dedi).
+- Instagram: 154 görüntüleme, 143 erişim, ortalama izleme 9 sn (%24), geçme oranı %53,1, takip 0; kaynak Reels %82,4, Keşfet %17. Tutma eğrisi ilk 2–3 sn'de %50'ye düşüyor.
+- Yorum: ilk saniyeler (çizim tarzı açılış, 38 sn uzunluk) zayıf. **Sıra değişti:** önce kısa (18–29 sn) fotogerçekçi/3D videolar.
+- Yeni sıra: 30 Kas örümcek ağı (26 sn, 3D) → 1 Ara köpek renk (18 sn) → 2 Ara sivrisinek dişi (21 sn) → 3 Ara yarasa kör mü (25 sn) → 4 Ara kirpi diken (29 sn). Eski çizim videoları (göz kırpıyor, geko tavanda, geko yemek) şimdilik bekler.
