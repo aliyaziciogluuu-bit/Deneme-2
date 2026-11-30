@@ -9,16 +9,18 @@
  "001": {
   "yazi": "Fosiller, kuşların teropod denen bir dinozor grubundan türediğini güçlü biçimde destekliyor.",
   "duyulan": "Fosiller kuşların terapot denen bir dinozor grubundan türediğini güçlü biçimde destekliyor.",
-  "hata": 1,
-  "sure": 4.64,
-  "uygun": true
+  "hata": 0,
+  "sure": 4.7,
+  "uygun": true,
+  "tek_basina": true
  },
  "002": {
   "yazi": "Kuşlarla soyu tükenmiş dinozorların iskeletinde ortak özellikler var.",
-  "duyulan": "Kuşlarla soyu tükenmiş dinazoların iskeletinde ortak özellikler var.",
-  "hata": 1,
-  "sure": 4.12,
-  "uygun": true
+  "duyulan": "Kuşlarla soyu tükenmiş dinazorların iskeletinde ortak özellikler var.",
+  "hata": 0,
+  "sure": 3.76,
+  "uygun": true,
+  "tek_basina": true
  },
  "003": {
   "yazi": "Tüyleri korunmuş çok sayıda dinozor türünün fosili bulunmuş.",
@@ -50,9 +52,10 @@
  },
  "007": {
   "yazi": "Yani tavuk, dinozorların soyundan gelen bir kuş.",
-  "duyulan": "Yani tabuk dinozorların soyundan gelen bir kuş.",
-  "hata": 1,
-  "sure": 2.5,
-  "uygun": true
+  "duyulan": "Yani tavuk, dinozorların soyundan gelen bir kuş.",
+  "hata": 0,
+  "sure": 2.52,
+  "uygun": true,
+  "tek_basina": true
  }
 }

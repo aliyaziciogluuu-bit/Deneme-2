@@ -7,3 +7,4 @@ g_kus_suru: KABUL (aday 2; görsel denetçi 30 Kas)
 30 Kas RET: g_tavuk_ayak_1 (5 parmak), g_fosil_tuy_1 (geko gibi iskelet), g_kus_suru_1 (bozuk kuşlar, üst bant)
 30 Kas RET: g_tuy_izi_1 (dinozor değil, soyut tüy deseni) → 2. tur Archaeopteryx düzeni istemi
 30 Kas RET: g_tuy_izi_1 (2. tur: memeli kafatası, balık iskeleti) → durma kuralı: c4'te g_fosil_tuy yakın kadrajı + g_tavuk_yan tüy yakın planı; g_tuy_izi plandan çıkarıldı
+klipler 30 Kas: patron kare kontrolü KABUL (yeni hayvan yok; koyun ekranındaki yüzler genel yapay zekâ portresi, gerçek kişi değil)
