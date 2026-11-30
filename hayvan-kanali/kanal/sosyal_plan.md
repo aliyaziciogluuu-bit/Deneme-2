@@ -47,3 +47,4 @@ Kanal sahibi: "Tiktok hesabı olabilir", "Instagramda olabilir". Aynı Shorts vi
 - Yeni sıra: 30 Kas örümcek ağı (26 sn, 3D) → 1 Ara köpek renk (18 sn) → 2 Ara sivrisinek dişi (21 sn) → 3 Ara yarasa kör mü (25 sn) → 4 Ara kirpi diken (29 sn). Eski çizim videoları (göz kırpıyor, geko tavanda, geko yemek) şimdilik bekler.
 - 30 Kasım: TikTok/Instagram sırası değişti — yeni kanca kapaklı "Avludaki Gizli Dünyalar" önce: 1 Ara salyangoz, 2 Ara karınca aslanı, 3 Ara tırtıl arısı, 4 Ara cırcır-solucan; sonra köpek, sivrisinek, yarasa, kirpi.
 - 30 Kasım ~19:05: salyangoz-parazit (kanca kapaklı, Avludaki Gizli Dünyalar #1) TikTok ve Instagram'da paylaşıldı. Karşılaştırma: sağır yılan (eski tarz) IG 154 görüntüleme, ort. 9 sn, geçme %53,1; TikTok 207.
+- 30 Kasım 20:58: TikTok — salyangoz-parazit (kanca kapaklı, ~19:05) yaklaşık 2 saatte 166 görüntüleme; sağır yılan (eski tarz, gece) ~24 saatte 314. Profil 14 beğeni, 0 takipçi.
