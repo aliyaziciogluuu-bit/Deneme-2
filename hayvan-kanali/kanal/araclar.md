@@ -41,3 +41,4 @@
 - 30 Kasım: teslim/3d-gercekci-2-3 (kanca kapaklı 8 Shorts) Drive klasörü '3d-gercekci-2-3-kanca' 1THwdwenyAK4YcfGKfbANWzn_rFpULiGI (45 dosya, red yok). Eski 3d-gercekci-2 ve 3d-gercekci-3 klasörlerinin yerine geçer.
 - 30 Kasım: teslim/4-gizli-dunyalar Drive klasörü 1_xMmQmfB49v1rq1TbE_rD0928cPwsc2y (21 dosya, red yok).
 - 30 Kasım: teslim/5-halk-inanisi Drive klasörü 1fp4oJZF8eNOoTBD1qqdP699vpfK3VRfc (22 dosya, red yok).
+- 30 Kasım: teslim/5-halk-inanisi güncel hâli (karga/kırlangıçta Samsun ifadesi çeşitlendirildi) Drive '5-halk-inanisi-v2' 14aHUTsXjbjGQPnl413eF3Ofa6pTzbLD_ (22 dosya, red yok). Eski '5-halk-inanisi' klasörü KULLANILMAZ.
