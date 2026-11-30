@@ -1,0 +1,58 @@
+{
+ "000": {
+  "yazi": "Bazı salyangozların göz sapı, bir parazit yüzünden titriyor.",
+  "duyulan": "Bazı salyangozların göz sapı bir parazit yüzünden titriyor.",
+  "hata": 0,
+  "sure": 3.02,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Araştırmalarda bu göz saplarının içinde, ritimle hareket eden renkli keseler görüldü.",
+  "duyulan": "Araştırmalarda bu göz saplarının içinde ritimle hareket eden renkli keseler görüldü.",
+  "hata": 0,
+  "sure": 4.6,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Keseleri Leucochloridium adlı parazit, salyangozun içinde oluşturuyor.",
+  "duyulan": "Keseleri lokokloridium adlı parazit salyanguzun içinde oluşturuyor.",
+  "hata": 2,
+  "sure": 4.1,
+  "uygun": false
+ },
+ "003": {
+  "yazi": "Araştırmacılar, bu görüntünün tırtılı taklit ettiğine inanıyor.",
+  "duyulan": "Araştırmacılar bu görüntünün tırtılı taklit ettiğine inanıyor.",
+  "hata": 0,
+  "sure": 3.52,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Keselerin deseni yeşil çizgili ya da kahverengi çizgili olabiliyor.",
+  "duyulan": "Keselerin deseni yeşil çizgili ya da kahverengi çizgili olabiliyor.",
+  "hata": 0,
+  "sure": 3.84,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Salyangozu yiyen kuşun içinde parazit olgunlaşıyor.",
+  "duyulan": "Salyangoz'u yiyen kuşun içinde parazit olgunlaşıyor.",
+  "hata": 0,
+  "sure": 2.52,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Bir araştırmada kese, salyangozdan kendiliğinden ayrılıp bir saate kadar canlı kaldı.",
+  "duyulan": "bir araştırmada kese, Salyangoz'dan kendiliğinden ayrılıp bir saate kadar canlı kaldı.",
+  "hata": 0,
+  "sure": 4.98,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Yani bazı salyangozların göz sapı, bir parazit yüzünden titriyor.",
+  "duyulan": "Yani bazı salyangozların göz sapı bir parazit yüzünden titriyor.",
+  "hata": 0,
+  "sure": 3.58,
+  "uygun": true
+ }
+}

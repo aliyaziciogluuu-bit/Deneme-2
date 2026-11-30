@@ -1,0 +1,37 @@
+{
+ "000": {
+  "yazi": "Huni kazan karınca aslanı larvaları, avlarına kum fırlatıyor.",
+  "duyulan": "Huni kazan karınca aslanı larvaları avlarını kum fırlatıyor.",
+  "hata": 1,
+  "sure": 3.08,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Araştırmalarda larvanın başını ve çenesini mancınık gibi kullandığı anlatılıyor.",
+  "duyulan": "Araştırmalarda larvanın başını ve çenesini mancınık gibi kullandığı anlatılıyor.",
+  "hata": 0,
+  "sure": 3.78,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Larva bunu, kumda kazdığı huni biçimli tuzağın dibinde yapıyor.",
+  "duyulan": "Larva bunu kumda kazdığı huni biçimli tuzağın dibinde yapıyor.",
+  "hata": 0,
+  "sure": 2.94,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Huninin duvarları kararsız; kum kayınca av, larvanın bulunduğu merkeze doğru kayabiliyor.",
+  "duyulan": "Huni'nin duvarları kararsız, kum kayınca av, larvanın bulunduğu merkeze doğru kayabiliyor.",
+  "hata": 0,
+  "sure": 4.56,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Yani huni kazan karınca aslanı larvaları, avlarına kum fırlatıyor.",
+  "duyulan": "Yani Hunikazan karınca aslanı larvaları avlarına kum fırlatıyor.",
+  "hata": 0,
+  "sure": 3.38,
+  "uygun": true
+ }
+}

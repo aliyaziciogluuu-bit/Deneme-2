@@ -1,0 +1,58 @@
+{
+ "000": {
+  "yazi": "Bazı arılar, yumurtalarını tırtılların içine bırakıyor.",
+  "duyulan": "Bazı arılar yumurtalarının tırtılarının içine bırakıyor.",
+  "hata": 2,
+  "sure": 2.62,
+  "uygun": false
+ },
+ "001": {
+  "yazi": "Bunlardan biri, lahana kelebeğinin tırtıllarını hedef alıyor.",
+  "duyulan": "Bunlardan biri lahana kelebeğinin tırtılarına hedef alıyor.",
+  "hata": 1,
+  "sure": 2.56,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Bir araştırmada bu arının zehri ya da salgısı, tırtılın savunma tepkilerinden birini zayıflattı.",
+  "duyulan": "Bir araştırmada bu arının zehri ya da salgısı tırtılın savunma tepkilerinden birini zayıflattı.",
+  "hata": 0,
+  "sure": 5.06,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Yumurtadan çıkanlar, gelişmelerini içeride tamamlıyor.",
+  "duyulan": "Yumurtadan çıkanlar gelişmelerini içeride tamamlıyor.",
+  "hata": 0,
+  "sure": 2.89,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Aynı cinsten başka bir arı türünde, başka bir tırtılın içinden olgun larvalar çıktı.",
+  "duyulan": "Aynı cinsten başka bir arı türünde başka bir tırtılın içinden olgun larvalar çıktı.",
+  "hata": 0,
+  "sure": 4.04,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Çıkmadan önce ipeğe benzer proteinlerden bir çapa kurup, tırtılın derisine içeriden bastırdılar.",
+  "duyulan": "Çıkmadan önce ipeğe benzer proteinlerden bir çapa korup tırtılın derisine içeriden bastırdılar.",
+  "hata": 1,
+  "sure": 5.02,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Bu arıların kozaları çoğu zaman yan yana kümeleniyor.",
+  "duyulan": "Bu araların kozaları çoğu zaman yan yana kümeleniyor.",
+  "hata": 1,
+  "sure": 2.48,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Yani bazı arılar, yumurtalarını tırtılların içine bırakıyor.",
+  "duyulan": "Yani bazı arılar yumurtalarını tırtıların içine bırakıyor.",
+  "hata": 1,
+  "sure": 3.32,
+  "uygun": true
+ }
+}

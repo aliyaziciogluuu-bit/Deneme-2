@@ -1,0 +1,37 @@
+{
+ "000": {
+  "yazi": "Bazı at kılı solucanları, cırcır böceğini suya yöneltiyor.",
+  "duyulan": "Bazı at kılı solucanları cırcır böceğini suya yöneltiyor.",
+  "hata": 0,
+  "sure": 2.9,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Araştırmacılar, solucan olgunlaşınca böceğin düzensizleşip suya atladığını bildiriyor.",
+  "duyulan": "Araştırmacılar solucan olgunlaşınca böceğin düzensizleşip suya atladığını bildiriyor.",
+  "hata": 0,
+  "sure": 4.26,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Parazit, çoğu zaman bütün vücut boşluğunu dolduracak kadar büyüyor.",
+  "duyulan": "Parazit çoğu zaman bütün vücut boşluğunu dolduracak kadar büyüyor.",
+  "hata": 0,
+  "sure": 3.32,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Genç solucanın yetişkin hayatı için suya ulaşması gerekiyor.",
+  "duyulan": "Genç solucanın yetişkin hayatı için suya ulaşması gerekiyor.",
+  "hata": 0,
+  "sure": 2.8,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Yani bazı at kılı solucanları, cırcır böceğini suya yöneltiyor.",
+  "duyulan": "Yani bazı at kalısı olacağınları cırcır böceğini suya yöneltiyor.",
+  "hata": 2,
+  "sure": 3.2,
+  "uygun": false
+ }
+}
