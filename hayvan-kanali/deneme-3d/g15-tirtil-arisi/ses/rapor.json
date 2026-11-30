@@ -1,10 +1,11 @@
 {
  "000": {
   "yazi": "Bazı arılar, yumurtalarını tırtılların içine bırakıyor.",
-  "duyulan": "Bazı arılar yumurtalarının tırtılarının içine bırakıyor.",
-  "hata": 2,
-  "sure": 2.62,
-  "uygun": false
+  "duyulan": "Bazı arılar yumurtalarını tırtılların içine bırakıyor.",
+  "hata": 0,
+  "sure": 3.12,
+  "uygun": true,
+  "tek_basina": true
  },
  "001": {
   "yazi": "Bunlardan biri, lahana kelebeğinin tırtıllarını hedef alıyor.",

@@ -2,47 +2,27 @@
  "stil": "Photorealistic nature documentary photograph, shot with a macro or telephoto lens, real-animal anatomy, natural fur or feathers, natural light, shallow depth of field with natural bokeh, calm natural color grading, vertical 9:16 composition with the main subject large. Not a cartoon, not cute, no big shiny eyes, no human facial expression, no 3D animation look. No text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no people.",
  "gorseller": [
   {
-   "ad": "g_huni_yan",
-   "oran": "9:16",
-   "istem": "Close-up from a low side angle of a funnel-shaped pit trap in dry sunlit pale sand, the sloped sand wall in front, at the bottom of the funnel only the two curved sickle jaws of exactly one antlion larva (flat brown bristly body, big curved pincer-like sickle jaws, only the head and jaws visible, the body hidden in the sand) sticking out of the sand in the center, a few sand grains in the air above the jaws, sharp macro focus, warm sunlight. Only one larva. No text. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-   "not": "Huni yan görünüm, yalnız çeneler. İlk/son kare. Risk: gövde/bacak görünür çizilebilir.",
-   "aday": 2,
-   "bas": [
-    0.5,
-    0.48,
-    0.3
-   ]
-  },
-  {
    "ad": "g_huni_cene",
    "oran": "9:16",
    "istem": "Extreme macro of the head and two large curved sickle jaws of exactly one antlion larva (flat brown bristly body, big curved pincer-like sickle jaws, only the head and jaws visible, the body hidden in the sand), half buried at the bottom of a sand pit, a spray of sand grains thrown up in the air around it, brown flat head with small eyes, warm sunlight. Only one larva. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
    "not": "Larva çene yakın; 2 orak çene. Risk: çene sayısı, fazla bacak.",
-   "aday": 2,
+   "aday": 1,
    "bas": [
-    0.5,
-    0.45,
-    0.3
+    0.51,
+    0.47,
+    0.33
    ]
-  },
-  {
-   "ad": "g_huni_ust",
-   "oran": "9:16",
-   "istem": "Top-down view of a perfectly round funnel-shaped pit trap in pale dry sand, concentric sand slopes leading to a small dark center where two thin jaws barely show, sunlight casting soft shadows, natural documentary photo. No text. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
-   "not": "Üstten huni. Risk: yazı yok; çene görünmeyebilir (sorun değil).",
-   "aday": 2,
-   "bas": null
   },
   {
    "ad": "g_huni_karinca",
    "oran": "9:16",
    "istem": "Macro of exactly one small black ant (six legs, two antennae, three body parts) slipping down the steep sand slope of a funnel pit trap, sand grains sliding with it, at the bottom of the funnel two thin sickle jaws just visible in the center, warm sunlight, shallow depth of field. Only one ant, only one larva (jaws only). Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
    "not": "Tek karınca huni yamacında kayıyor. Risk: karınca sayısı/bacak.",
-   "aday": 2,
+   "aday": 1,
    "bas": [
     0.5,
-    0.45,
-    0.3
+    0.41,
+    0.36
    ]
   }
  ]

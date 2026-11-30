@@ -1,0 +1,5 @@
+g_cirkir_su: KABUL (aday 1; görsel denetçi 30 Kas) bas=[0.55, 0.45, 0.42]
+g_cirkir_camur: KABUL (aday 1; görsel denetçi 30 Kas) bas=[0.57, 0.49, 0.46]
+30 Kas RET: g_solucan_su_1/2 (gözlü, başlı, yılan gibi) → 2. tur
+g_solucan_su: KABUL (aday 2, 2. tur; patron kontrolü 30 Kas: tek ince iplik gibi koyu kahverengi solucan, göz/pul yok) bas=yok
+30 Kas RET 2. tur: g_solucan_su_1 (kalın, ucunda bacak benzeri çıkıntı)

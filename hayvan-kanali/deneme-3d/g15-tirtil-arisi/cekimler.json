@@ -12,16 +12,16 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "g_tirtil_lahana",
+     "gorsel": "g_tirtil_kenar",
      "a": [
       0.5,
-      0.5,
-      0.8
+      0.55,
+      0.9
      ],
      "b": [
       0.5,
-      0.45,
-      0.55
+      0.55,
+      0.65
      ]
     }
    ]

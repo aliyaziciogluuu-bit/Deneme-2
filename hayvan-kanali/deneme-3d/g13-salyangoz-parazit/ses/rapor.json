@@ -15,10 +15,11 @@
  },
  "002": {
   "yazi": "Keseleri Leucochloridium adlı parazit, salyangozun içinde oluşturuyor.",
-  "duyulan": "Keseleri lokokloridium adlı parazit salyanguzun içinde oluşturuyor.",
-  "hata": 2,
-  "sure": 4.1,
-  "uygun": false
+  "duyulan": "Keseleri, lokokloridium adlı parazit salyangozun içinde oluşturuyor.",
+  "hata": 0,
+  "sure": 3.8,
+  "uygun": true,
+  "tek_basina": true
  },
  "003": {
   "yazi": "Araştırmacılar, bu görüntünün tırtılı taklit ettiğine inanıyor.",

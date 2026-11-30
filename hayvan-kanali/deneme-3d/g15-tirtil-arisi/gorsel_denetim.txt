@@ -1,0 +1,6 @@
+g_tirtil_kenar: KABUL (aday 1; görsel denetçi 30 Kas) bas=[0.43, 0.63, 0.60]
+30 Kas RET: g_tirtil_ari_1/2 (gülen yüz, sarı bantlı arı), g_tirtil_lahana_1/2 (büyük gözler) → plandan çıktı, g_tirtil_kenar kadrajı; g_ari_yakin_1/2 (sarı işaretli, yaban arısı), g_koza_kume_1/2 (dikenli boncuk) → 2. tur: g_tirtil_ari, g_ari_yakin, g_koza_kume
+g_tirtil_ari: KABUL (aday 2, 2. tur; patron kontrolü 30 Kas: tamamen siyah tek minik arı tırtılın üstünde, tırtıl yüzü görünmüyor) bas=[0.45, 0.40, 0.36]
+g_ari_yakin: KABUL (aday 1, 2. tur; patron kontrolü: tamamen siyah, iki uzun anten, sarı bant yok) bas=[0.50, 0.42, 0.30]
+g_koza_kume: KABUL (aday 1, 2. tur, durma kuralı; kozalar tüylü kümeli, tırtılın yanında) bas=yok
+30 Kas RET 2. tur: g_tirtil_ari_1 (tırtılda yüz), g_koza_kume_2 (disk sütunu)

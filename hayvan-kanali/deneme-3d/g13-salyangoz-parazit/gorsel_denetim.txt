@@ -1,0 +1,5 @@
+g_kus_dal: KABUL (aday 1; görsel denetçi 30 Kas) bas=[0.43, 0.415, 0.38]
+g_tirtil_yaprak: KABUL (g15 g_tirtil_kenar aday 1 kopyası; görsel denetçi 30 Kas) bas=[0.43, 0.63, 0.60]
+30 Kas RET: g_salyangoz_goz_1/2 (iki sap da ince, kese yok), g_sap_yakin_1/2 (iki sap da çizgili), g_sap_cift_1/2 (kese sapın dışında, fazladan göz) → plandan çıktı, g_salyangoz_goz kadrajı; g_tirtil_yaprak_1/2 (karikatür gözler) → g15 kopyası; g_kese_yaprak_1/2 (kese başlı/dokunaçlı) → plandan çıktı, g_sap_yakin kadrajı. 2. tur: g_salyangoz_goz, g_sap_yakin
+g_salyangoz_goz: KABUL (aday 2, 2. tur; patron kontrolü 30 Kas: tek sap şişkin ve yeşil-sarı çizgili, diğer sap ince düz; %20 aşağı kaydırıldı) bas=[0.40, 0.40, 0.37]
+30 Kas RET 2. tur: g_salyangoz_goz_1 (iki sap çizgili), g_sap_yakin_1/2 (iki sap çizgili) → durma kuralı: g_sap_yakin plandan çıktı, g_salyangoz_goz kadrajları

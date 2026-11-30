@@ -29,9 +29,10 @@
  },
  "004": {
   "yazi": "Yani bazı at kılı solucanları, cırcır böceğini suya yöneltiyor.",
-  "duyulan": "Yani bazı at kalısı olacağınları cırcır böceğini suya yöneltiyor.",
-  "hata": 2,
-  "sure": 3.2,
-  "uygun": false
+  "duyulan": "Yani bazı atkılı solucanları cırcır böceğini suya yöneltiyor.",
+  "hata": 0,
+  "sure": 3.9,
+  "uygun": true,
+  "tek_basina": true
  }
 }
