@@ -45,3 +45,4 @@ Kanal sahibi: "Tiktok hesabı olabilir", "Instagramda olabilir". Aynı Shorts vi
 - Instagram: 154 görüntüleme, 143 erişim, ortalama izleme 9 sn (%24), geçme oranı %53,1, takip 0; kaynak Reels %82,4, Keşfet %17. Tutma eğrisi ilk 2–3 sn'de %50'ye düşüyor.
 - Yorum: ilk saniyeler (çizim tarzı açılış, 38 sn uzunluk) zayıf. **Sıra değişti:** önce kısa (18–29 sn) fotogerçekçi/3D videolar.
 - Yeni sıra: 30 Kas örümcek ağı (26 sn, 3D) → 1 Ara köpek renk (18 sn) → 2 Ara sivrisinek dişi (21 sn) → 3 Ara yarasa kör mü (25 sn) → 4 Ara kirpi diken (29 sn). Eski çizim videoları (göz kırpıyor, geko tavanda, geko yemek) şimdilik bekler.
+- 30 Kasım: TikTok/Instagram sırası değişti — yeni kanca kapaklı "Avludaki Gizli Dünyalar" önce: 1 Ara salyangoz, 2 Ara karınca aslanı, 3 Ara tırtıl arısı, 4 Ara cırcır-solucan; sonra köpek, sivrisinek, yarasa, kirpi.
