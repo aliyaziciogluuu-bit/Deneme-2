@@ -5,7 +5,7 @@ Kaynaklar 30 Kas 2026'da kaynaklar/ altına kaydedildi (DergiPark PDF'leri, PMC 
 cümle no → kaynak bağlantısı → kaynakta geçen ifade
 
 - c1: «Karga ötünce kötü haber mi gelir?» → Kurgu; bilgi iddiası yok (başlık sorusu). (açıldı: kaynak gerekmez)
-- c2: «Bir derlemeye göre Samsun yöresinde, karganın ötüşünü duyanı kötü haberin beklediğine inanıldığı aktarılır.» → Şişman ve Kipshidze 2019: «Samsun yöresinde de karganın ötüşünü duyarsanız kötü haber geleceğine inanılır.» (açıldı: Sisman2019_Gurcu_Halk_Inanislari.txt)
+- c2: «Karadeniz'deki bir halk inanışı derlemesine göre, karganın ötüşünü duyanı kötü haberin beklediğine inanıldığı aktarılır.» → Şişman ve Kipshidze 2019: «Samsun yöresinde de karganın ötüşünü duyarsanız kötü haber geleceğine inanılır.» (açıldı: Sisman2019_Gurcu_Halk_Inanislari.txt)
 - c3: «Tatar folklorunu inceleyen bir araştırmaya göre karga önce tanrının elçisi sayılmış.» → Yılmaz 2026: «Karga, tarihî dönemlerde kurtarıcı, yardımcı, tanrının elçisi rolleriyle karşımıza çıkarken zamanla uğursuzluk ve talihsizlik sembolü olarak algılanmaya başlanmıştır.» (açıldı: Yilmaz2026_GaziTurkiyat_Karga.txt)
 - c4: «Zamanla uğursuz sayılmaya başlamış; ama olumlu bakış da sürmüş.» → Yılmaz 2026: «tarih süreci içerisinde olumsuz algı kazanan karganın olumlu algısının da devam ettiği tespit edilmiştir.» (açıldı: Yilmaz2026_GaziTurkiyat_Karga.txt)
 - c5: «Bir ansiklopedi sayfasına göre Avrupa leş kargası leşin yanında böcek, tohum ve kuruyemiş de yer.» → ADW Corvus corone: «Carrion crows are omnivores, consuming carrion, living invertebrates, and the seeds and nuts of plants.» (açıldı: ADW_Corvus_corone.txt)
