@@ -1,0 +1,5 @@
+g_kopek_egik: KABUL (aday 2; görsel denetçi 30 Kas) bas=[0.57, 0.4, 0.23]
+g_kopek_yuz: KABUL (aday 1; görsel denetçi 30 Kas) bas=[0.51, 0.43, 0.29]
+g_kopek_pelus: KABUL (aday 2; görsel denetçi 30 Kas) bas=[0.445, 0.315, 0.24]
+30 Kas RET: g_kopek_oyuncak (iki aday da: uzuv/kuyruk hatası, dört ayak değil, oyuncakta yazı) → istem düzeltildi, 2. tur
+g_kopek_oyuncak: KABUL (aday 1, 2. tur; tam üç oyuncak, yazı yok; baş hafif eğik) bas=[0.50, 0.28, 0.20]

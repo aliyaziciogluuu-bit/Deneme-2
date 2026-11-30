@@ -6,11 +6,11 @@
    "oran": "9:16",
    "istem": "Extreme close-up portrait of exactly one jet-black short-haired adult domestic cat (entirely black fur with no white hairs, yellow-green eyes, pink-black nose, two pointed ears, four legs, one tail) sitting outdoors at a village road at warm evening light, the face fills about 70% of the frame, eyes looking straight at the camera, calm natural expression, not cute, not cartoon. Eyes at 45% of the frame height, empty blurred background above the head. Soft blurred village road far behind. Only one cat. Absolutely no text, no watermark, no logo in any corner.",
    "not": "Tam siyah yetişkin kedi: sarı-yeşil göz, 2 kulak, beyaz tüy yok. Risk: göz sayısı, beyaz leke, çizgi film yüzü. Kanca ve döngü sonu.",
-   "aday": 2,
+   "aday": 1,
    "bas": [
     0.5,
-    0.5,
-    0.7
+    0.36,
+    0.195
    ]
   },
   {
@@ -18,11 +18,11 @@
    "oran": "9:16",
    "istem": "Night street scene seen from a low angle at ground level, as if by a pedestrian: exactly one jet-black short-haired adult domestic cat (entirely black fur with no white hairs, yellow-green eyes, pink-black nose, two pointed ears, four legs, one tail) sits in the middle of an empty asphalt road facing the camera, small in the lower-middle of the frame, yellow-green eyes reflecting headlight glow, distant warm street lamps blurred, the upper third of the frame is empty dark night sky. Only one cat, four legs, one tail. Absolutely no text, no watermark, no logo in any corner.",
    "not": "Gece yolun ortasında oturan kara kedi, alçak açı, üst üçte bir boş. Risk: kedi sayısı, bacak/kuyruk.",
-   "aday": 2,
+   "aday": 1,
    "bas": [
-    0.5,
-    0.62,
-    0.3
+    0.52,
+    0.47,
+    0.38
    ]
   },
   {
@@ -30,11 +30,11 @@
    "oran": "9:16",
    "istem": "Interior of an animal shelter at visitor eye level: in one plain metal-wire cage sit exactly two cats side by side: on the left a jet-black short-haired adult domestic cat (entirely black fur with no white hairs, yellow-green eyes, pink-black nose, two pointed ears, four legs, one tail), on the right an adult white short-haired domestic cat (blue-grey eyes, two ears, four legs, one tail), both looking toward the camera, soft daylight, other cages blurred in the background with no labels, no tags, no cards, no signs on any cage. Exactly two cats. Absolutely no text, no watermark, no logo in any corner.",
    "not": "Kafeste 1 kara + 1 beyaz kedi; kafeste etiket yok. Risk: kedi sayısı 3+, kafes kartı/yazı.",
-   "aday": 2,
+   "aday": 1,
    "bas": [
-    0.5,
-    0.55,
-    0.55
+    0.52,
+    0.45,
+    0.33
    ]
   },
   {
@@ -42,11 +42,11 @@
    "oran": "9:16",
    "istem": "Garden path in soft afternoon light, eye-level side view: exactly one jet-black short-haired adult domestic cat (entirely black fur with no white hairs, yellow-green eyes, pink-black nose, two pointed ears, four legs, one tail) walks calmly along a stone path towards a plain ceramic food bowl placed on the path, all four legs visible, one tail, head level with the body, not raised. Wide shot, blurred green garden. Upper third of the frame empty blurred background. Only one cat. Absolutely no text, no watermark, no logo in any corner.",
    "not": "Yürüyen kara kedi mama kabına gidiyor; 4 bacak, tek kuyruk. Klip kaynağı. Risk: bacak sayısı, kuyruk.",
-   "aday": 2,
+   "aday": 1,
    "bas": [
-    0.45,
-    0.6,
-    0.5
+    0.53,
+    0.46,
+    0.33
    ]
   }
  ]

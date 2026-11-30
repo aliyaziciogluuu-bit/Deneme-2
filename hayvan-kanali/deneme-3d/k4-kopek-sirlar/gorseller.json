@@ -8,9 +8,9 @@
    "not": "Başı yana eğik köpek; 2 kulak, koyu göz. Risk: fazla kulak, göz kayması. Kanca ve döngü sonu.",
    "aday": 2,
    "bas": [
-    0.5,
-    0.5,
-    0.7
+    0.57,
+    0.4,
+    0.23
    ]
   },
   {
@@ -18,11 +18,11 @@
    "oran": "9:16",
    "istem": "Close-up portrait of exactly one medium-sized mixed-breed dog (tan and white fur, dark brown eyes, two folded ears, four legs, one tail) with head straight and level, ears relaxed, mouth closed, the face fills about 65% of the frame, eyes looking straight at the camera, soft warm indoor light. Eyes at 45% of the frame height, empty blurred background above the head. Only one dog. Absolutely no text, no watermark, no logo in any corner.",
    "not": "Düz bakan köpek; klip kaynağı (baş eğme). Risk: göz/kulak sayısı.",
-   "aday": 2,
+   "aday": 1,
    "bas": [
-    0.5,
-    0.5,
-    0.7
+    0.51,
+    0.43,
+    0.29
    ]
   },
   {
@@ -32,21 +32,21 @@
    "not": "Gerçek köpek + peluş köpek yan yana. Risk: ikisinin birleşmesi, peluşun gerçek görünmesi/3. köpek.",
    "aday": 2,
    "bas": [
-    0.4,
-    0.55,
-    0.5
+    0.445,
+    0.315,
+    0.24
    ]
   },
   {
    "ad": "g_kopek_oyuncak",
    "oran": "9:16",
-   "istem": "Living room floor, eye-level wide shot: exactly one medium-sized mixed-breed dog (tan and white fur, dark brown eyes, two folded ears, four legs, one tail) sits with its head tilted attentively, three colorful soft toys (a rope, a ball, a plush duck) on the rug in front of it, soft warm light, blurred room. Only one dog, four legs, one tail. Absolutely no text, no watermark, no logo in any corner.",
+   "istem": "Exactly one adult mixed-breed dog sitting on a rug, its head clearly tilted 25 degrees to its right, ears up, looking at the camera, exactly three plain toys on the rug in front of it: one braided rope, one single red ball, one yellow rubber duck, all plain with no stitched words, no letters, no logos. Eyes at 40% of the frame height, empty blurred background above the head. Photorealistic, not cartoon, not cute. Absolutely no text, no watermark, no logo in any corner.",
    "not": "Başı eğik köpek, önünde 3 oyuncak. Risk: bacak/kuyruk, oyuncak sayısı.",
-   "aday": 2,
+   "aday": 1,
    "bas": [
     0.5,
-    0.55,
-    0.5
+    0.28,
+    0.2
    ]
   }
  ]

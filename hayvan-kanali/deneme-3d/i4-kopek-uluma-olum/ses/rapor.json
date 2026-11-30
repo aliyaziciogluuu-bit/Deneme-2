@@ -9,10 +9,11 @@
  },
  "001": {
   "yazi": "Bir derlemeye göre Samsun yöresinde, ulumanın duyulduğu köyün karşısındaki köyde cenaze olacağına inanıldığı aktarılır.",
-  "duyulan": "Bir derlemeye göre Samsun yöresinde, Uluman'ın duyulduğu köyün karşısındaki köyde cenaze olacağına inanıldı aktarılır.",
-  "hata": 1,
-  "sure": 6.16,
-  "uygun": true
+  "duyulan": "Bir derlemeye göre, Samsun yöresinde Uluma'nın duyulduğu köyün karşısındaki köyde cenaze olacağına inanıldığı aktarılır.",
+  "hata": 0,
+  "sure": 6.08,
+  "uygun": true,
+  "tek_basina": true
  },
  "002": {
   "yazi": "Bir araştırmaya göre uluma, köpekgillerde uzaktan haberleşme çağrısıdır.",

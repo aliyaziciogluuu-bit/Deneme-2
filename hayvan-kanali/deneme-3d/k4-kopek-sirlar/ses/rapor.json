@@ -15,10 +15,11 @@
  },
  "002": {
   "yazi": "Bir üniversite araştırmasında, oyuncak adlarını çok hızlı öğrenen birkaç köpek o adı duyunca başlarını sık sık yana eğdi.",
-  "duyulan": "Bir üniversite araştırmasında oyuncak atlarını çok hızlı öğrenen birkaç köpek o adı duyunca başlarını sık sık yana yedi.",
-  "hata": 2,
-  "sure": 5.38,
-  "uygun": false
+  "duyulan": "Bir üniversite araştırmasında oyuncak adlarını çok hızlı öğrenen birkaç köpek, o adı duyunca başlarını sık sık yana eğdi.",
+  "hata": 0,
+  "sure": 6.06,
+  "uygun": true,
+  "tek_basina": true
  },
  "003": {
   "yazi": "Araştırmacılar bunu anlamlı sözcüklerin işlenmesiyle ilişkilendiriyor.",

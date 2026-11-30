@@ -28,11 +28,12 @@
   "uygun": true
  },
  "004": {
-  "yazi": "Laboratuvarda yabancıyla üç gün vakit geçiren bir grup köpekte sola sallama azaldı, sağa sallama arttı.",
-  "duyulan": "Laboratuvar'da yabancı ile 3 gün vakit geçiren bir grup köpek de sola sallama azaldı, sağa sallama arttı.",
-  "hata": 2,
-  "sure": 5.52,
-  "uygun": false
+  "yazi": "Laboratuvarda yabancıyla üç gün geçiren bir grup köpeğin sola sallaması azaldı, sağa sallaması arttı.",
+  "duyulan": "Laboratuvar'da yabancı ile 3 gün geçiren bir grup köpeğin sola sallaması azaldı, sağa sallaması arttı.",
+  "hata": 0,
+  "sure": 5.38,
+  "uygun": true,
+  "tek_basina": true
  },
  "005": {
   "yazi": "Yani her sallama hoş geldin demek değil; yön sadece bir ipucu.",

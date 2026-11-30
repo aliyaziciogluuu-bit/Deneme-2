@@ -6,35 +6,31 @@
    "oran": "9:16",
    "istem": "Close-up portrait of exactly one adult grey-brown mackerel tabby domestic cat (dark stripes, green-amber eyes, two ears, four legs, one tail) seen against a bright sky, the face fills about 65% of the frame, eyes looking straight at the camera, slightly tilted body as if in a playful pose, natural whiskers, not cute, not cartoon. Eyes at 45% of the frame height, empty blurred background above the head. Only one cat. Absolutely no text, no watermark, no logo in any corner.",
    "not": "Tekir kedi: çizgili, yeşil-amber göz, 2 kulak. Risk: göz/kulak sayısı. Kanca ve döngü sonu.",
-   "aday": 2,
+   "aday": 1,
    "bas": [
-    0.5,
-    0.5,
-    0.7
+    0.53,
+    0.425,
+    0.19
    ]
   },
   {
    "ad": "g_tekir_havada",
    "oran": "9:16",
-   "istem": "Photograph of exactly one adult grey-brown mackerel tabby domestic cat (dark stripes, green-amber eyes, two ears, four legs, one tail) falling and turning in mid-air against a plain blurred bright sky and distant treetops, body twisted so the front half is already turned belly-down while the hind half is still turning, four legs clearly separate and tucked, one tail, one head, natural cat anatomy, sharp frozen high-speed photo, medium-wide shot, empty sky around it. Only one cat. Absolutely no text, no watermark, no logo in any corner.",
+   "istem": "SIDE VIEW of exactly one adult tabby cat falling through the air, body horizontal, all FOUR legs separate, tucked downward and clearly visible, tail clearly visible, head turned down, not upside down, plain softly blurred indoor background. Eyes at 40% of the frame height, empty blurred space above the head. Photorealistic, not cartoon, not cute. Absolutely no text, no watermark, no logo in any corner.",
    "not": "Havada dönen tek tekir; 4 bacak, tek kuyruk, gövde bozulmamalı. Riskli: ekstra uzuv, birleşen gövde.",
-   "aday": 2,
-   "bas": [
-    0.5,
-    0.5,
-    0.45
-   ]
+   "aday": 1,
+   "bas": null
   },
   {
    "ad": "g_tekir_inis",
    "oran": "9:16",
-   "istem": "Photograph of exactly one adult grey-brown mackerel tabby domestic cat (dark stripes, green-amber eyes, two ears, four legs, one tail) landing on its four paws on a soft grey rug in a sunlit living room, legs slightly bent absorbing the landing, one tail, eyes looking at the camera, low eye-level angle, blurred room. Only one cat, four legs. Absolutely no text, no watermark, no logo in any corner.",
+   "istem": "Exactly one adult tabby cat crouched low with ALL FOUR paws flat on a grey rug right after landing, side view, four legs and tail visible, calm, plain living room background softly blurred. Eyes at 40% of the frame height, empty blurred space above the head. Photorealistic, not cartoon, not cute. Absolutely no text, no watermark, no logo in any corner.",
    "not": "Dört ayağı üstüne inen tek tekir. Risk: bacak sayısı.",
-   "aday": 2,
+   "aday": 1,
    "bas": [
     0.5,
-    0.55,
-    0.5
+    0.42,
+    0.31
    ]
   },
   {
@@ -42,11 +38,11 @@
    "oran": "9:16",
    "istem": "Veterinary clinic exam table with a plain steel surface: exactly one adult grey-brown mackerel tabby domestic cat (dark stripes, green-amber eyes, two ears, four legs, one tail) sits calmly on the table looking at the camera, a hand in a pale blue medical glove gently rests on its back from the side (only the gloved hand and wrist visible, no face), clean bright clinic, blurred background, no blood, no wound, no bandage, no equipment labels. Only one cat. Absolutely no text, no watermark, no logo in any corner.",
    "not": "Muayene masasında sakin tekir; eldivenli el. Kan/yara yok. Risk: el parmak sayısı, kedi sayısı.",
-   "aday": 2,
+   "aday": 1,
    "bas": [
-    0.5,
-    0.55,
-    0.5
+    0.52,
+    0.304,
+    0.19
    ]
   }
  ]

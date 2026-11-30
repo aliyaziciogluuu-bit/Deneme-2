@@ -1,0 +1,5 @@
+g_tekir_yuz: KABUL (aday 1; görsel denetçi 30 Kas) bas=[0.53, 0.425, 0.19]
+g_tekir_muayene: KABUL (aday 1; görsel denetçi 30 Kas) bas=[0.52, 0.304, 0.19]
+30 Kas RET: g_tekir_havada, g_tekir_inis (iki aday da: uzuv/kuyruk hatası, dört ayak değil, oyuncakta yazı) → istem düzeltildi, 2. tur
+g_tekir_havada: KABUL (aday 1, 2. tur; patron kontrolü 30 Kas: ters dönmüş düşen tek kedi, kuyruk görünür, gerçekçi düşüş başlangıcı) bas=yok
+g_tekir_inis: KABUL (aday 1, 2. tur; dört pati halıda, kuyruk görünür) bas=[0.50, 0.42, 0.31]
