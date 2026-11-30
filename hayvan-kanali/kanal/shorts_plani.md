@@ -101,3 +101,28 @@ Güncelleme: 20 Kasım 2026. Kanal sahibi kararı: "Evet başla, her gün Shorts
 - 30 Kasım: "Avludaki Gizli Dünyalar" paket 4 teslim hazır (teslim/4-gizli-dunyalar, kanca kapaklı): salyangoz-parazit 3 Ara 21:00, karınca aslanı 4 Ara 21:00, tırtıl arısı 5 Ara 21:00, cırcır-solucan 6 Ara 21:00 (PC oturumu 2 Ara'dan sonraysa 21/23/24/25 Ara 16:00). Bilgi kontrolü (kanca kapsamı düzeltildi), görsel denetim 2 tur + salyangoz kaydırma türetmesi, kalite kontrol (larva karikatür yüzü → Kontext), son kontrol 4/4 (onar.py iki videoda sesi kendiliğinden düzeltti). TikTok/Instagram'da YouTube'dan önce denenecek.
 - 30 Kasım: "Halk İnanışı" paket 5 teslim hazır (teslim/5-halk-inanisi, kanca kapaklı, formül v3 seri A): köpek uluma 7 Ara 21:00, karga 8 Ara 21:00, kırlangıç yuvası 9 Ara 21:00, yılan-süt 10 Ara 21:00 (tarih geçmişse aynı sırayla ilk boş 21:00 günleri). Bilgi kontrolü 2 tur, görsel denetim (4 RET → kabul edilen görsellerin kadrajları), kalite kontrol RET → karga ilk kare yakınlaştırıldı, köpek klibinin göz kırpan kısmı atıldı; son kontrol 4/4 (onar.py iki videoda sesi düzeltti).
 - 30 Kasım: kedi-köpek paket 6 teslim hazır (teslim/6-kedi-kopek): kara kedi 11 Ara, köpek sırları 12 Ara, yedi can 13 Ara, kuyruk sallama 14 Ara, hepsi 21:00 (tarih geçmişse ilk boş 21:00 günleri). Bilgi kontrolü, görsel denetim (3 görsel 2. tur), otomatik kadraj düzeltmesi, kalite kontrol düzeltmeleri; son kontrol 4/4.
+
+## 30 Kasım PC oturumu — 20 kanca kapaklı Shorts planlandı (bilgisayardaki Claude raporu)
+Hepsi Studio'da "Planlandı", taslak yok; SHA-256 tamam; "Değiştirilmiş/yapay içerik: Evet"; sabit yorumlar yazılmadı (yayın günü eklenecek).
+
+| Tarih | 16:00 | 21:00 |
+|---|---|---|
+| Per 3 Ara | — | Parazit Bazı Salyangozların Göz Sapını Titretiyor! (gizli dünyalar 1) |
+| Cum 4 Ara | — | Huni Kazan Karınca Aslanı Larvaları Avına Kum Fırlatıyor! |
+| Cmt 5 Ara | — | Bazı Arılar Yumurtasını Tırtılın İçine Bırakıyor! |
+| Paz 6 Ara | — | Bazı At Kılı Solucanları Cırcır Böceğini Suya Yöneltiyor! |
+| Pzt 7 Ara | — | Köpek Uluyunca Gerçekten Ölüm mü Olur? |
+| Sal 8 Ara | — | Karga Gerçekten Uğursuz mu? |
+| Çar 9 Ara | — | Kırlangıç Yuvasını Bozanın Yuvası mı Bozulur? |
+| Per 10 Ara | Kedinin Tatlı Alıcısı Çalışmıyor! | Yılan Ahıra Bırakılan Sütle Beslenir mi? |
+| Cum 11 Ara | Bal Arıları Kışı Kümelenerek Geçirir! | Kara Kedi Gerçekten Uğursuz mu? |
+| Cmt 12 Ara | — | Köpeklerin Size Söylemeyeceği Sırlar |
+| Paz 13 Ara | Güvercin Başını Boşuna Sallamıyor! | Kedinin Gerçekten Yedi Canı mı Var? |
+| Pzt 14 Ara | Horoz Sabahı Saatle Bilir! | Kuyruk Sallayan Köpek Mutlu mu? |
+| Çar 16 Ara | Kedinin Gözü Işığı Geri Yansıtıyor! | — |
+| Per 17 Ara | Bir Araştırmada Koyunlar İnsan Fotoğraflarını Tanıdı! | — |
+| Cum 18 Ara | Tavuk Dinozorların Soyundan Geliyor! | — |
+| Paz 20 Ara | Araştırmalarda Gıdıklanan Sıçanlar Duyamadığımız Sesler Çıkardı! | — |
+
+Ek işler: kış derlemesi DOI → DergiPark bağlantısı yapıldı; 6–9 Ara 16:00 Shorts'larındaki ekip notları silindi; baykuş Shorts'larında İlgili video zaten doğruydu; yarasa s2 zaten "Liste dışı"ydı.
+Notlar: Kırlangıç yuva yüklemesinde onay penceresi "Video yayınlandı" dedi ama listede "Planlandı – 9 Ara" (Studio'nun planlı videoda da kullandığı ifade). Studio'da "Kimliğinizi doğrulayın" uyarısı duruyor (kanal sahibinin kararı). İndirilen yerel kopyalar silindi; Drive ve YouTube'a dokunulmadı.
