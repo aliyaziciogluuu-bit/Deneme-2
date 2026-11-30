@@ -220,3 +220,13 @@ Kaynak: kanal/kucuk_kanallar_2026-11-26.md (vidIQ).
 - Yeni gerçekçi Shorts konu kuyruğu ve ölçüm eşikleri: kanal/buyume_plani_v2.md.
 - 30 Kasım kanal sahibi kararı: '3. paketi üret, evet' — gerçekçi paket 3 (g9–g12, ≈3 $) kalan krediyle üretilecek; ek kredi yüklemesi yok. Aday konular: karga yüz tanıma, tavuk-dinozor, kedi zifiri karanlık, sıçan gıdıklanma.
 - 30 Kasım kanal sahibi kararları: kendi çekim denemesi YOK ('kendi çekim denemesi olmaz'); otomatik kontrol kuruldu (kadraj_kontrol.py + sıkı ses kuralı + onar.py).
+
+## 30 Kasım – Formül v3 (rakip içerik analizi: 13 kanal, 4.414 Shorts, 41 transkript; kanal/veri/rakip_icerik_analizi_2026-11-30.md)
+- Konu karışımı: %50 kedi/köpek, %30 köy/çiftlik (tavuk, inek, keçi, eşek, gelincik, tilki), %20 avlu vahşi (kirpi, baykuş, yarasa, kertenkele, yılan). Göreli performans: çiftlik 2,23, kedi 1,17, köpek 1,15; yılan 0,92, böcek 0,91, kuş 0,78.
+- Seriler: A "…Gerçekten Uğursuz mu?" (inanış; paket 5), B "…Size Söylemeyeceği Sırlar", C "Kümese Giren Hayvana Göre … Şansı?" (45–55 sn liste). 24 saatte kanal ortancasının 2 katını geçen kalıptan 1 hafta içinde 2 örnek daha; ortancanın yarısının altındaki kalıp 2 denemeden sonra bırakılır.
+- Başlık 4–7 kelime, ≤45 karakter, sonda 1–2 emoji, sayı/büyük harf yok, hitap ("sen/kedin") ya da inanış sorusu; "X nasıl Y yapıyor?" yok.
+- İlk cümle 0. sn, ≤12 kelime: inanış+hüküm, paradoks, "Diyelim ki…", "…sanıyorsun. Aslında…". "Bunu biliyor muydun?" yok.
+- Ton samimi: en az 2 "sen", bir hafif espri. Son cümle yorum sorusu ya da başa dönüş; abone çağrısı yok. Seslendirmede bir güven cümlesi ("bir üniversite araştırması…").
+- Görsel: ilk kare hayvan yüzü ekranın ≥%60'ı, 2–3 sn'de bir kesme, izleyicinin gözünden sahneler. Kanca kapağı sesle aynı anda (mevcut).
+- Kanal kuralıyla çatışan öneriler uygulanmaz: kurum adı (ör. Sağlık Bakanlığı) yazılmaz; sağlık/güvenlik Shorts'ları (kene, üzüm, süt) yalnız genel "sağlık kuruluşu/hekim/veteriner" diliyle ve bilgi kontrolüyle.
+- vidIQ kredisi 1 (yenileme 25 Ara); rakip verisi YouTube açık sayfalarından çekildi, bot engeli aşılmadı.
