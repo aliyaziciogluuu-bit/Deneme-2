@@ -56,3 +56,9 @@ Kanal sahibinin isteği: "Çalışanlar bu puanlamalardan dersler çıkarsın ve
    ```
    Tahminin denetçinin puanıyla karşılaştırılır. Kendini olduğundan yüksek görmek de bir kusurdur; dürüst ol.
 4. Aynı kusur iki videoda tekrar ederse patron onu ajan tanımına kesin kural olarak ekler.
+
+## Baş konumu (30 Kasım, kesin kural: Shorts kadraj denetimi)
+
+Dikey Shorts görsellerinde KABUL verdiğin her görsel için baş konumunu da yaz: görselin içinde gözün yeri ve başın en üst noktası (ibik, kulak ucu), 0–1 arası.
+Biçim: `ad: KABUL (aday N; …) bas=[x, y_goz, y_tepe]`. Örnek: `g_tavuk_avlu: KABUL (aday 2) bas=[0.50, 0.33, 0.23]`.
+Başsız sahnede (ayak, fosil, sürü, manzara) `bas=yok` yaz. Patron bunu gorseller.json'a `"bas"` olarak işler. `kadraj_kontrol.py` (son_kontrol içinde çalışır) her çekimin başlangıç, orta ve bitiş kadrajında gözün yazı bandına girip girmediğini bununla hesaplar. Ölçüyü tahmin etme: yakın kesit alıp piksel olarak ölç.

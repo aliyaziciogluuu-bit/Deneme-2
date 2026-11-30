@@ -6,21 +6,36 @@
    "oran": "9:16",
    "istem": "Extreme close-up of the face of an adult domestic tabby cat (Felis catus: real short natural fur with tabby striping, two upright ears, long white whiskers, pink-brown nose, one tail, four legs), realistic, not cute, documentary in a dim barn corner at dusk, both eyes visible and glowing naturally yellow-green from eyeshine, large round pupils, nose and whiskers visible, very dim warm light, fine fur detail. Only one cat. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
    "not": "Kedi yüz yakın, gözlerde doğal yeşil-sarı parlama, burun/bıyık görünür. İlk ve son kare.",
-   "aday": 2
+   "aday": 2,
+   "bas": [
+    0.5,
+    0.4,
+    0.14
+   ]
   },
   {
    "ad": "g_kedi_ahir",
    "oran": "9:16",
    "istem": "Medium shot of an adult domestic tabby cat (Felis catus: real short natural fur with tabby striping, two upright ears, long white whiskers, pink-brown nose, one tail, four legs), realistic, not cute, documentary sitting on a wooden floor in a dim barn at dusk, facing the camera, eyes glowing yellow-green in the low light, hay and wooden beams blurred behind. Only one cat. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
    "not": "Kedi tam gövde loş ahır, gözler parlıyor. 4 bacak 1 kuyruk.",
-   "aday": 2
+   "aday": 2,
+   "bas": [
+    0.5,
+    0.37,
+    0.26
+   ]
   },
   {
    "ad": "g_kedi_yan_alacakaranlik",
    "oran": "9:16",
    "istem": "Side view of an adult domestic tabby cat (Felis catus: real short natural fur with tabby striping, two upright ears, long white whiskers, pink-brown nose, one tail, four legs), realistic, not cute, documentary sitting alert near a barn doorway at dusk with last blue-orange light, one eye shiny with eyeshine, whiskers visible, quiet and watchful. Only one cat. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
    "not": "Kedi yan alacakaranlık, bakıyor.",
-   "aday": 2
+   "aday": 2,
+   "bas": [
+    0.5,
+    0.32,
+    0.22
+   ]
   }
  ]
 }

@@ -141,7 +141,9 @@ def main():
         toplam_hata += h
         toplam_kelime += n
         satirlar.append(f"{i:03d} fark={h} | {c['yazi']} || {duy}")
-        if h > (0 if n <= 6 else 1):
+        # 30 Kas: tek kelimelik fark da ikinci dinlemeye gider (kahkahasıyla→"kakasıyla", ünlünün→"tündünün"
+        # testten geçmişti). large-v3 de birebir duymazsa cümle sorunlu sayılır ve yeniden okunur (onar.py).
+        if h > 0:
             duy2 = ikinci_dinle(parca)
             if min(fark(duy2, c["yazi"]), fark(duy2, okunus[i])) == 0:
                 satirlar[-1] += f" || large-v3: {duy2}"
@@ -150,9 +152,22 @@ def main():
             sorunlu.append(i)
             print(f"      {i:03d}: senaryo «{c['yazi']}» → duyulan «{duy}» / large-v3 «{duy2}»")
     (klasor / "son_kontrol_duyulan.txt").write_text("\n".join(satirlar) + "\n", encoding="utf-8")
+    (klasor / "son_kontrol_sorunlu.json").write_text(json.dumps(sorunlu), encoding="utf-8")
     test("Bitmiş videoda anlatım = senaryo (cümle cümle)", not sorunlu,
          f"{len(zaman) - len(sorunlu)}/{len(zaman)} cümle birebir, toplam {toplam_hata}/{toplam_kelime} kelime farkı"
          + (f"; large-v3 ikinci dinlemeyle doğrulanan: {[f'{i:03d}' for i in ikinci2]}" if ikinci2 else ""))
+
+    # Shorts kadrajı (30 Kas): baş/göz üst yazı bandına girmesin; kare sayfası kadraj_kontrol.jpg
+    if dikey:
+        import kadraj_kontrol
+        kh, ku, keksik = kadraj_kontrol.denetle(klasor)
+        for s in ku:
+            print("      kadraj uyarısı:", s)
+        test("Shorts kadrajı: baş yazı bandının altında", not kh,
+             "; ".join(kh[:4]) + (f" (+{len(kh) - 4})" if len(kh) > 4 else "")
+             + (f"; {len(ku)} uyarı (kulak/ibik ucu yazıya değiyor)" if ku else "")
+             + (f"; baş konumu yazılmamış: {', '.join(keksik)}" if keksik else ""))
+        kadraj_kontrol.kare_sayfasi(klasor)
 
     # 6
     srt = (klasor / "altyazi.srt").read_text(encoding="utf-8").strip().split("\n\n")

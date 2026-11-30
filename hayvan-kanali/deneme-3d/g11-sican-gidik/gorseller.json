@@ -6,21 +6,36 @@
    "oran": "9:16",
    "istem": "Close-up of a young brown laboratory rat (Rattus norvegicus: pointed snout, long thin whiskers, small rounded ears, dark eyes, hairless pink scaly tail, four legs with small pink toes) sitting on a blue nitrile-gloved human hand in a clean bright laboratory, mouth slightly open, looking curiously, warm soft light, fine fur detail, snout and whiskers sharp. Only one rat, one gloved hand, no blood, not cute, documentary. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
    "not": "Genç kahverengi laboratuvar sıçanı eldivenli elde. İlk ve son kare. Tek sıçan, 4 bacak, çıplak pembe kuyruk.",
-   "aday": 2
+   "aday": 2,
+   "bas": [
+    0.55,
+    0.33,
+    0.2
+   ]
   },
   {
    "ad": "g_sican_masa",
    "oran": "9:16",
    "istem": "Medium shot of a young brown laboratory rat (Rattus norvegicus: pointed snout, long thin whiskers, small rounded ears, dark eyes, hairless pink scaly tail, four legs with small pink toes) on a clean laboratory table next to a blue nitrile-gloved hand, rat reaching toward the fingertips, bright clean lab blurred behind. Only one rat, one gloved hand, no blood, documentary. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
    "not": "Sıçan masada eldivenli ele yaklaşıyor.",
-   "aday": 2
+   "aday": 2,
+   "bas": [
+    0.55,
+    0.43,
+    0.33
+   ]
   },
   {
    "ad": "g_sican_kose",
    "oran": "9:16",
    "istem": "Close-up of a young brown laboratory rat (Rattus norvegicus: pointed snout, long thin whiskers, small rounded ears, dark eyes, hairless pink scaly tail, four legs with small pink toes) crouching still in the corner of a plain clean lab enclosure, dim cool light, ears slightly back, wary, snout and whiskers visible. Only one rat, no hands, no blood, documentary. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
    "not": "Çömelmiş sıçan, gergin ortam.",
-   "aday": 2
+   "aday": 2,
+   "bas": [
+    0.5,
+    0.46,
+    0.36
+   ]
   }
  ]
 }

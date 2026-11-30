@@ -71,6 +71,7 @@ Her video aşağıdaki istasyonlardan **sırayla** geçer. Her istasyonun sonund
 - Her gün 09:43'te (İstanbul) zamanlanmış "Günlük otomatik bekçi turu" bütün videoları denetler, düzeltir, pano ve üretim müdürü raporuyla kanal sahibine kısa özet verir.
 
 **Hat kuralları:**
+- **Otomatik onarım ve kadraj denetimi (30 Kasım):** `son_kontrol.py` artık (1) tek kelimelik farkı da large-v3 ile ikinci kez dinler; ikisi de birebir duymazsa cümle KALDI sayılır ve `son_kontrol_sorunlu.json`'a yazılır; (2) dikey Shorts'ta `kadraj_kontrol.py` ile gözün üst yazı bandına (%22) girip girmediğini her çekimin başlangıç/orta/bitiş kadrajında hesaplar (gorseller.json `"bas": [x, y_goz, y_tepe]`, görsel denetçi verir) ve `kadraj_kontrol.jpg` kare sayfası üretir. Ses kaynaklı KALDI'da `python onar.py <klasör>` sorunlu cümleleri yeniden okutur, videoyu yeniden kurar ve testi tekrarlar (en fazla 2 tur). Kadraj hatası elle düzeltilir (cekimler.json a/b).
 - **Tek üretim hattı:** `video.py`, önizleme, `--kapak` ve `son_kontrol.py` yalnızca `python3 hat.py uret|onizleme|kapak <klasör...>` ile çalışır. Hat kilitlidir: aynı anda tek iş, diğerleri sırasını bekler; her işten önce boş yer kontrol edilir, sonra `_gecici` silinir. (19 Kasım: iki oluşturma aynı anda çalıştı, disk doldu.)
 - **Yarım iş sınırı:** aynı anda en çok 2 video denetim istasyonunda (10).
 - **Hata başta düzeltilir:** son denetimde çıkan bir hata türü, giriş kapısındaki uzmanın kontrol listesine eklenir (görsel → görsel denetçi, künye → kaynak arşivcisi, okunuş → seslendirme yönetmeni).
