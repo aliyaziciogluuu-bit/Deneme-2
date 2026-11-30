@@ -1,5 +1,5 @@
 000 fark=0 | Bir araştırmada koyunlar, ekrandaki insan fotoğraflarını tanıdı. || Bir araştırmada koyunlar ekrandaki insan fotoğraflarını tanıdı.
-001 fark=1 | Sekiz koyun, dört ünlünün fotoğrafını ekranda tanımayı öğrendi. || 8 koyun 4 tündünün fotoğrafını ekranda tanımayı öğrendi.
+001 fark=0 | Sekiz koyun, dört ünlünün fotoğrafını ekranda tanımayı öğrendi. || Sekiz koyun, dört ünlünün fotoğrafını ekranda tanımayı öğrendi.
 002 fark=0 | Yüzler sola ya da sağa dönük gösterilince başarıları düştü, ama yine rastgele seçimin üstünde kaldı. || Yüzler sola ya da sağa dönük gösterilince başarıları düştü ama yine rastgele seçimin üstünde kaldı.
 003 fark=0 | Bakıcılarından birinin fotoğrafını iki seçenek arasından denemelerin yaklaşık yüzde yetmiş ikisinde seçtiler. || Bakıcılarından birinin fotoğrafını iki seçenek arasından denemelerin yaklaşık yüzde 72'sinde seçtiler.
 004 fark=0 | Rastgele seçimde bu oran yüzde elli olurdu. || Rastgele seçimde bu oran %50 olurdu.

@@ -43,10 +43,11 @@
  },
  "006": {
   "yazi": "Bazı araştırmacılar, bu seslerin çocukların oyundaki kahkahasıyla akraba olabileceğini düşünüyor.",
-  "duyulan": "Bazı araştırmacılar bu seslerin çocukların oyundaki KK'sı ile akraba olabileceğini düşünüyor.",
-  "hata": 1,
-  "sure": 4.71,
-  "uygun": true
+  "duyulan": "Bazı araştırmacılar bu seslerin çocukların oyundaki kahkahası ile akraba olabileceğini düşünüyor.",
+  "hata": 0,
+  "sure": 4.66,
+  "uygun": true,
+  "tek_basina": true
  },
  "007": {
   "yazi": "Yani araştırmalarda gıdıklanan genç sıçanlar, insan kulağının duyamadığı sesler çıkardı.",

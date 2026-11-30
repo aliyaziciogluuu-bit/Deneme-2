@@ -31,7 +31,24 @@
    "gorseller": [
     {
      "gorsel": "g_sican_masa",
-     "klip": "g_sican_zipla"
+     "klip": "g_sican_zipla",
+     "kt": [
+      0.0,
+      2.2
+     ]
+    },
+    {
+     "gorsel": "g_sican_el",
+     "a": [
+      0.5,
+      0.45,
+      0.75
+     ],
+     "b": [
+      0.5,
+      0.45,
+      0.6
+     ]
     }
    ]
   },

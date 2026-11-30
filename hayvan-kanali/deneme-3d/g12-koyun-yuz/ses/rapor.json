@@ -8,10 +8,11 @@
  },
  "001": {
   "yazi": "Sekiz koyun, dört ünlünün fotoğrafını ekranda tanımayı öğrendi.",
-  "duyulan": "Sekiz koyun dört tümdünün fotoğrafını ekranda tanımayı öğrendi.",
-  "hata": 1,
-  "sure": 3.24,
-  "uygun": true
+  "duyulan": "Sekiz koyun, dört ünlünün fotoğrafını ekranda tanımayı öğrendi.",
+  "hata": 0,
+  "sure": 3.56,
+  "uygun": true,
+  "tek_basina": true
  },
  "002": {
   "yazi": "Yüzler sola ya da sağa dönük gösterilince başarıları düştü, ama yine rastgele seçimin üstünde kaldı.",
