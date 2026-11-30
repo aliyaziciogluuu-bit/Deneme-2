@@ -39,3 +39,4 @@
 - 30 Kasım kural hatırlatması: PMC reCAPTCHA verirse adres biçimi değiştirilerek tekrar denenmez (captcha atlatma yok). Bunun yerine NCBI eutils kaydı, Europe PMC ya da başka açık kaynak kullanılır; açılamayan kaynak kullanılmaz. (Paket 3'te senarist ?report=classic ile tekrar denedi; içerik doğru ama yöntem bir daha kullanılmayacak.)
 - 30 Kasım: teslim/3d-gercekci-3 Drive klasörü 1b58ukcaKGOsUsLPpBOU44Dto1xo1qZC5 (23 dosya: 4 Shorts 17 parça, 4 yükleme metni, BIRLESTIR.ps1, YUKLEME_LISTESI.txt; red yok).
 - 30 Kasım: teslim/3d-gercekci-2-3 (kanca kapaklı 8 Shorts) Drive klasörü '3d-gercekci-2-3-kanca' 1THwdwenyAK4YcfGKfbANWzn_rFpULiGI (45 dosya, red yok). Eski 3d-gercekci-2 ve 3d-gercekci-3 klasörlerinin yerine geçer.
+- 30 Kasım: teslim/4-gizli-dunyalar Drive klasörü 1_xMmQmfB49v1rq1TbE_rD0928cPwsc2y (21 dosya, red yok).
