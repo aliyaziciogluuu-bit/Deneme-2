@@ -1,0 +1,62 @@
+{
+  "dikey": true,
+  "baslik": "Koyun İnsan Yüzünü Fotoğraftan Tanıyabiliyor! 🐑 #shorts",
+  "aciklama": "İçinden Bak: koyun insan yüzünü tanıyabilir mi? Bir araştırmada sekiz koyun, dört ünlünün fotoğrafını ekranda tanımayı öğrendi; eğik çekilmiş fotoğraflarda da tanıdılar ve bakıcılarının fotoğrafını denemelerin yaklaşık yüzde yetmiş ikisinde buldular.\n\n#shorts #koyun #köy #doğa #avludakikomşular",
+  "etiketler": [
+    "koyun",
+    "koyun yüz tanır mı",
+    "koyun zekası",
+    "köy hayvanları",
+    "hayvan davranışı",
+    "shorts"
+  ],
+  "ust_yazi": [
+    "KOYUN",
+    "İNSAN YÜZÜNÜ TANIR MI?"
+  ],
+  "kapsam": "Evcil koyun (Ovis aries); araştırmada eğitilen sekiz koyun, dört ünlü ve bakıcı fotoğrafı. Bütün koyunlar ya da başka hayvanlar için genellenmedi; 'bir araştırmada' diye söylendi. Yüzde yetmiş iki, bakıcıyı fotoğraftan bulma oranıdır (yüzde 71,8). Sağlık tavsiyesi yok.",
+  "kaynaklar": [
+    "Knolle F, Goncalves RP, Morton AJ. (2017) Sheep recognize familiar and unfamiliar human faces from two-dimensional images, Royal Society Open Science: doi.org/10.1098/rsos.171228"
+  ],
+  "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "altyazi_stili": "kelime",
+  "ses_tarzi": "puck_enerjik",
+  "muzik": "lyria_merak",
+  "ilk_kare": "Köy otlağında kameraya doğru bakan bir koyun, yüzü yakın plan, sakin gözler, yumuşak gün ışığı.",
+  "tur": "bilgi",
+  "sahneler": [
+    {
+      "ad": "Koyun İnsan Yüzünü Fotoğraftan Tanıyabiliyor! 🐑 #shorts",
+      "cumleler": [
+        {
+          "yazi": "Koyun, insan yüzünü tanıyabiliyor.",
+          "gorsel_fikri": "Photoreal: sheep in a village pasture looking straight into the camera, close-up of its face",
+          "dayanak": "Knolle ve ark. 2017 (PMID 29291109): «Sheep are social animals that can recognize other sheep as well as familiar humans.»; «Together these data show that sheep have advanced face-recognition abilities, comparable with those of humans and non-human primates.»"
+        },
+        {
+          "yazi": "Bir araştırmada sekiz koyun, dört ünlünün fotoğrafını ekranda tanımayı öğrendi.",
+          "gorsel_fikri": "Photoreal: sheep standing before a computer screen showing a portrait photo, barn setting",
+          "dayanak": "Knolle ve ark. 2017 (PMID 29291109): «we trained eight sheep (Ovis aries) to recognize the faces of four celebrities from photographic portraits displayed on computer screens. After training, the sheep chose the 'learned-familiar' faces rather than the unfamiliar faces significantly above chance.»"
+        },
+        {
+          "yazi": "Fotoğraf eğik çekilmiş olsa da dört yüzü tanıdılar.",
+          "gorsel_fikri": "Photoreal: sheep looking at a tilted portrait on a screen",
+          "dayanak": "Knolle ve ark. 2017 (PMID 29291109): «Sheep successfully recognized the four celebrity faces from tilted images.»"
+        },
+        {
+          "yazi": "Bakıcılarının fotoğrafını da denemelerin yaklaşık yüzde yetmiş ikisinde buldular.",
+          "gorsel_fikri": "Photoreal: sheep nosing toward a screen with a handler's photo, caretaker's hand at the edge",
+          "dayanak": "Knolle ve ark. 2017 (PMID 29291109): «Sheep identified the handler in 71.8 ± 2.3% of the trials without pretraining.»"
+        },
+        {
+          "yazi": "Yani koyun, fotoğraftaki insan yüzünü bile tanıyabiliyor.",
+          "gorsel_fikri": "Loop: sheep face close-up again, calm eyes",
+          "dayanak": "ÖZET c1–c4: «Together these data show that sheep have advanced face-recognition abilities» (aynı güçte düz iddia)"
+        }
+      ]
+    }
+  ],
+  "ses_adi": "Puck",
+  "uslup": "Energetic, playful and friendly Turkish storyteller talking directly to one friend, fast lively pace, natural excitement and small surprises in the voice, native Istanbul Turkish accent, like a popular science Shorts narrator",
+  "sabit_yorum": "Köyündeki koyunlar seni diğer insanlardan ayırıyor gibi hissettirdi mi?"
+}

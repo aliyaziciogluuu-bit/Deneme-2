@@ -1,0 +1,81 @@
+{
+  "dikey": true,
+  "baslik": "Tavuk Dinozorların Soyundan Geliyor! 🐔 #shorts",
+  "aciklama": "İçinden Bak: tavuk dinozorların soyundan mı geliyor? Fosil buluntuları, kuşların teropod denen bir dinozor grubundan türediğini güçlü biçimde destekliyor; tüy, uçuş ve vücut ısısını kendi üretme gibi özellikler de dinozorlar arasında ortaya çıkmış. Tavuk da bu kuşlardan biri.\n\n#shorts #tavuk #dinozor #doğa #avludakikomşular",
+  "etiketler": [
+    "tavuk",
+    "tavuk dinozor",
+    "kuşlar dinozorların soyundan mı",
+    "dinozor",
+    "fosil",
+    "shorts"
+  ],
+  "ust_yazi": [
+    "TAVUK",
+    "DİNOZORDAN MI GELİYOR?"
+  ],
+  "kapsam": "Evcil tavuk dahil kuşlar; teropod dinozorlardan türeme iddiası kaynaktaki kadar güçlü söylendi (fosiller 'güçlü biçimde destekliyor'). 'Yaşayan dinozor' ifadesi kullanılmadı. 'Otuzdan fazla tüylü dinozor türü' Vikipedi'de geçen sayıdır. Sağlık tavsiyesi yok.",
+  "kaynaklar": [
+    "Xu X, Zhou Z, Dudley R, Mackem S, Chuong CM, Erickson GM, Varricchio DJ. (2014) An integrative approach to understanding bird origins, Science: doi.org/10.1126/science.1253293",
+    "Brusatte SL, O'Connor JK, Jarvis ED. (2015) The Origin and Diversification of Birds, Current Biology: doi.org/10.1016/j.cub.2015.08.003",
+    "Vikipedi (İngilizce) – Origin of birds: en.wikipedia.org/wiki/Origin_of_birds",
+    "Animal Diversity Web – Gallus gallus: animaldiversity.org/accounts/Gallus_gallus/",
+    "Vikipedi (İngilizce) – Chicken: en.wikipedia.org/wiki/Chicken"
+  ],
+  "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "altyazi_stili": "kelime",
+  "ses_tarzi": "puck_enerjik",
+  "muzik": "lyria_merak",
+  "ilk_kare": "Çiftlik avlusunda sabah ışığında yerde dolaşan bir tavuk, yakın plan, arkasında hafifçe silik bir dinozor silueti.",
+  "tur": "bilgi",
+  "sahneler": [
+    {
+      "ad": "Tavuk Dinozorların Soyundan Geliyor! 🐔 #shorts",
+      "cumleler": [
+        {
+          "yazi": "Tavuk, dinozorların soyundan geliyor.",
+          "gorsel_fikri": "Photoreal: hen in a farmyard, behind her a faint translucent theropod dinosaur silhouette in the same pose",
+          "dayanak": "Xu 2014 (PMID 25504729), Brusatte 2015 (PMID 26439352), ADW Gallus gallus, Wikipedia Chicken: Xu: «birds are descended from maniraptoran theropod dinosaurs»; Brusatte: «Birds evolved from theropod dinosaurs during the Jurassic»; ADW Gallus gallus: «Class Aves birds»"
+        },
+        {
+          "yazi": "Fosiller, kuşların teropod denen bir dinozor grubundan türediğini güçlü biçimde destekliyor.",
+          "gorsel_fikri": "Photoreal: museum fossil slab of a small feathered theropod, soft light",
+          "dayanak": "Xu 2014 (PMID 25504729): «Recent discoveries of spectacular dinosaur fossils overwhelmingly support the hypothesis that birds are descended from maniraptoran theropod dinosaurs»"
+        },
+        {
+          "yazi": "Kuşlarla soyu tükenmiş dinozorların iskeletinde ortak özellikler var.",
+          "gorsel_fikri": "Photoreal: chicken skeleton beside a small dinosaur skeleton, similar leg bones highlighted",
+          "dayanak": "Wikipedia – Origin of birds: «Birds and extinct non-avian dinosaurs share many unique skeletal traits.»"
+        },
+        {
+          "yazi": "Tüyleri korunmuş otuzdan fazla dinozor türünün fosili bulunmuş.",
+          "gorsel_fikri": "Photoreal: close-up of a fossil with preserved feather impressions",
+          "dayanak": "Wikipedia – Origin of birds: «fossils of more than thirty species of non-avian dinosaur with preserved feathers have been collected.»"
+        },
+        {
+          "yazi": "Tüy, uçuş ve vücut ısısını kendi üretme gibi özellikler dinozorlar arasında ortaya çıkmış.",
+          "gorsel_fikri": "Photoreal: small feathered dinosaur running on rocks, feathers on arms",
+          "dayanak": "Xu 2014 (PMID 25504729): «distinctive bird characteristics such as feathers, flight, endothermic physiology, unique strategies for reproduction and growth, and a novel pulmonary system originated among Mesozoic terrestrial dinosaurs»"
+        },
+        {
+          "yazi": "Kuşların bir kısmı büyük yok oluştan sağ çıkmış; bugün on binden fazla türü var.",
+          "gorsel_fikri": "Photoreal: flock of many bird species taking off over a village field at dawn",
+          "dayanak": "Brusatte 2015 (PMID 26439352), Wikipedia – Chicken: Brusatte: «decimated at the end-Cretaceous extinction alongside their close dinosaurian relatives. After the mass extinction, modern birds … explosively diversified, culminating in more than 10,000 species distributed worldwide today»; Wikipedia Chicken: «survived the Cretaceous–Paleogene extinction event that killed all tree-dwelling birds and their dinosaur relatives»"
+        },
+        {
+          "yazi": "Tavuk da bu kuşlardan biri.",
+          "gorsel_fikri": "Photoreal: close-up of a hen's eye and head, bahçe light",
+          "dayanak": "ADW Gallus gallus; Wikipedia – Chicken: ADW: «Class Aves birds»; Wikipedia Chicken: «Class: Aves»"
+        },
+        {
+          "yazi": "Yani tavuk, dinozorların soyundan gelen bir kuş.",
+          "gorsel_fikri": "Loop: hen in the farmyard, faint dinosaur silhouette fades in behind her again",
+          "dayanak": "ÖZET c1–c7: Sonuç cümlesi; c1 ile aynı güçte (düz iddia, her cümlede aynı kesinlik: «geliyor / gelen»)"
+        }
+      ]
+    }
+  ],
+  "ses_adi": "Puck",
+  "uslup": "Energetic, playful and friendly Turkish storyteller talking directly to one friend, fast lively pace, natural excitement and small surprises in the voice, native Istanbul Turkish accent, like a popular science Shorts narrator",
+  "sabit_yorum": "Tavuğa bakınca aklına hiç dinozor geldi mi?"
+}
