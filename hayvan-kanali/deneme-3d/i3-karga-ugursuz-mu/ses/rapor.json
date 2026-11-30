@@ -7,11 +7,12 @@
   "uygun": true
  },
  "001": {
-  "yazi": "Bir derlemeye göre Samsun yöresinde, karganın ötüşünü duyanı kötü haberin beklediğine inanıldığı aktarılır.",
-  "duyulan": "Bir derlemeye göre, Samsung yöresinde karganın ötüşünü duyanı kötü haberin beklediğine inanıldığı aktarılır.",
-  "hata": 1,
-  "sure": 5.8,
-  "uygun": true
+  "yazi": "Karadeniz'deki bir halk inanışı derlemesine göre, karganın ötüşünü duyanı kötü haberin beklediğine inanıldığı aktarılır.",
+  "duyulan": "Karadeniz'deki bir halk inanışı derlemesine göre, karganın ötüşünü, duyanı, kötü haberin beklediğine inanıldığı aktarılır.",
+  "hata": 0,
+  "sure": 6.06,
+  "uygun": true,
+  "tek_basina": true
  },
  "002": {
   "yazi": "Tatar folklorunu inceleyen bir araştırmaya göre karga önce tanrının elçisi sayılmış.",

@@ -28,6 +28,7 @@ from PIL import Image, ImageDraw
 KOK = pathlib.Path(__file__).parent
 BANT = 0.22        # baş bu yüksekliğin üstündeyse yazının altına girer
 YARIM = -0.10      # baş bu kadar dışarıdaysa "yarım görünüyor" sayılır
+BANT_KANCA = 0.31  # kanca kapağı (ilk 1,6 sn) ekranın üst ~%30'unu kaplar; ilk çekimin başında göz bunun altında olmalı
 TEPE = 0.12        # başın tepesi (ibik, kulak ucu) bunun üstündeyse yazıya değer → uyarı
 VARSAYILAN_UST = ([0.5, 0.5, 1.0], [0.5, 0.5, 0.85])
 VARSAYILAN_ALT = ([0.5, 0.5, 0.92], [0.5, 0.5, 0.74])
@@ -51,6 +52,8 @@ def denetle(klasor):
     gj = json.loads((klasor / "gorseller.json").read_text(encoding="utf-8"))
     gorseller = {g["ad"]: g for g in (gj["gorseller"] if isinstance(gj, dict) else gj)}
     hatalar, uyarilar, eksik = [], [], set()
+    sen_yol = klasor / "senaryo.json"
+    kanca_var = sen_yol.exists() and bool(json.loads(sen_yol.read_text(encoding="utf-8")).get("kanca"))
     for i, c in enumerate(plan):
         liste = c.get("gorseller") or [c]
         alt_mi = bool(c.get("gorseller"))
@@ -87,6 +90,8 @@ def denetle(klasor):
             for etiket, ex, ey, et in anlar:
                 if not (0 <= ex <= 1):
                     continue
+                if kanca_var and i == 0 and j == 0 and etiket in ("başlangıç", "klip ilk kare") and BANT <= ey < BANT_KANCA:
+                    hatalar.append(f"{yer} {etiket}: göz ekranın %{ey * 100:.0f} yüksekliğinde, kanca kapağı yazısının altında kalıyor (sınır %{BANT_KANCA * 100:.0f})")
                 if et is not None and 0 <= ey and YARIM <= et < TEPE:
                     uyarilar.append(
                         f"{yer} {etiket}: başın tepesi (ibik/kulak) ekranın %{max(et, 0) * 100:.0f} yüksekliğinde, yazıya biniyor")

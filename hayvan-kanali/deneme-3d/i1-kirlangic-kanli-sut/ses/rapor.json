@@ -7,11 +7,12 @@
   "uygun": true
  },
  "001": {
-  "yazi": "Bir derlemeye göre Samsun yöresinde, yuvayı bozanın kendi yuvasının bozulacağına inanıldığı aktarılır.",
-  "duyulan": "bir derlemeye göre Samsun yöresinde yuvayı bozanın kendi yuvasının bozulacağına inanıldığı aktarılır.",
+  "yazi": "Bir halk inanışı derlemesinde, yuvayı bozanın kendi yuvasının bozulacağına inanıldığı aktarılır.",
+  "duyulan": "Bir halk inanışı derlemesinde yuvayı bozanın kendi yuvasının bozulacağına inanıldığı aktarılır.",
   "hata": 0,
-  "sure": 5.34,
-  "uygun": true
+  "sure": 4.86,
+  "uygun": true,
+  "tek_basina": true
  },
  "002": {
   "yazi": "Kır kırlangıcı çifti yuvayı birlikte, çamurdan yapar.",
