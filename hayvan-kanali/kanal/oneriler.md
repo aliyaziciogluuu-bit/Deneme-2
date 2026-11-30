@@ -68,3 +68,8 @@ Elenenler: yabancı viral konuları Türkçeleştirme, "en zehirli 5" listeleri,
 ## İç işler (patron uygular, kanal sahibine sunulmaz)
 
 - **İ1 – (YAPILDI 19 Kasım: `metin_kontrol.py`) Kanca denetimi betiği:** `son_kontrol.py`'ye bir uyarı eklenir: ilk 60 saniyede bilimsel ad (Latince), "santimetre", "metre yüksekliğe" gibi ansiklopedi kalıpları varsa uyarı verir.
+
+## 30 Kasım haftalık rapor önerileri
+- Telefonla kendi hayvan çekimleri (anonim: yüz, ses, ev dışı, plaka yok) — bedava gerçek görüntü, yapay zekâ kanallarından ayrışma, bütçeyi uzatır.
+- Numaralı seri "Efsane mi Gerçek mi? #N" — aynı açılış kalıbı, seri izleme ve abone alışkanlığı.
+- Yorumlara video cevap Shorts'ları; ayrıca Shorts'ta hayvan başı/üst yazı çakışmasını ilk-orta-son karede otomatik yakalayan kare denetimi (kalite kontrol önerisi, ders defterinde 4 kez tekrarlanan kusur).
