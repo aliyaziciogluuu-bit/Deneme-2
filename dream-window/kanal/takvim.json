@@ -87,39 +87,27 @@
     "planli_shorts": true
   },
   "2026-12-09": {
-    "uzun": "09-lighthouse",
-    "not": "İlk 8 saatlik video: paketteki bütün zip'leri aynı yere aç, BIRLESTIR.bat ile birleştir (~3 GB). Deniz feneri Shorts'unun (21 Kasım) İlgili videosu olarak bugünkü videoyu bağla. Haftalık tutma verisini (K3) Claude Windsor'dan kendisi çekiyor; ekran görüntüsü gerekmez."
+    "not": "Deniz feneri uzun videosu bilgisayardaki Claude tarafından YouTube'da planlandı, bugün 20:00'de kendiliğinden yayınlanacak (tekrar yükleme). 20:00'den sonra videoya şu yorumu yazıp sabitle: \"Where are you listening from tonight? 🌙 Sleep well.\" Deniz feneri Shorts'unun (21 Kasım) İlgili videosu olarak bugünkü videoyu bağla. Haftalık tutma verisini (K3) Claude Windsor'dan kendisi çekiyor; ekran görüntüsü gerekmez.",
+    "planli_uzun": "09-lighthouse"
   },
   "2026-12-10": {
-    "shorts": [
-      "13-forest-cabin",
-      "shorts"
-    ]
+    "planli_shorts": true
   },
   "2026-12-11": {
-    "shorts": [
-      "09-lighthouse",
-      "shorts2"
-    ],
-    "not": "Bu Shorts'u yüklerken İlgili video olarak Deniz feneri 8 saatlik videosunu seç (o video yayında)."
+    "not": "Kontrol: bugünkü Shorts'un İlgili videosu Deniz feneri 8 saatlik videosu olmalı; boşsa bağla.",
+    "planli_shorts": true
   },
   "2026-12-13": {
-    "uzun": "13-forest-cabin",
-    "not": "Karlı orman kulübesi Shorts'unun (10 Aralık) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra)."
+    "not": "Karlı orman kulübesi uzun videosu bilgisayardaki Claude tarafından YouTube'da planlandı, bugün 20:00'de kendiliğinden yayınlanacak (tekrar yükleme). 20:00'den sonra videoya şu yorumu yazıp sabitle: \"Where are you listening from tonight? 🌙 Sleep well.\" Karlı orman kulübesi Shorts'unun (10 Aralık) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra).",
+    "planli_uzun": "13-forest-cabin"
   },
   "2026-12-14": {
-    "shorts": [
-      "29-fjord-christmas-cabin",
-      "shorts"
-    ],
-    "not": "Bu Shorts'u yüklerken İlgili video boş kalsın: 8 saatlik Fiyort Noel kulübesi videosu 16 Aralık'ta yayınlanacak, o gün bağlanacak. Kuzey ışıkları iglo videosuna bağlama."
+    "not": "Bu Shorts'u yüklerken İlgili video boş kalsın: 8 saatlik Fiyort Noel kulübesi videosu 16 Aralık'ta yayınlanacak, o gün bağlanacak. Kuzey ışıkları iglo videosuna bağlama.",
+    "planli_shorts": true
   },
   "2026-12-15": {
-    "shorts": [
-      "13-forest-cabin",
-      "shorts2"
-    ],
-    "not": "Bu Shorts'u yüklerken İlgili video olarak Karlı orman kulübesi 8 saatlik videosunu seç (o video yayında)."
+    "not": "Kontrol: bugünkü Shorts'un İlgili videosu Karlı orman kulübesi 8 saatlik videosu olmalı; boşsa bağla.",
+    "planli_shorts": true
   },
   "2026-12-16": {
     "not": "8 saatlik videodan sonra (20:00'den sonra) 14 Aralık'taki Fiyort Noel kulübesi Shorts'unun İlgili videosu olarak bugünkü videoyu bağla. Bu videoyu 'Christmas Sleep Windows 🎄' oynatma listesine ekle (ilk 3 videodan hemen sonraya). İlk hafta izleyici tutma grafiğinde 2:40 ve 5:20 civarına bak. Haftalık tutma verisini (K3) Claude Windsor'dan kendisi çekiyor; ekran görüntüsü gerekmez.",
@@ -419,5 +407,8 @@
   },
   "2027-02-27": {
     "not": "Başlık denemesi (Y4): Studio > Kiraz çiçekli çay evi > Analytics > Erişim'de 'Gösterimler' ve 'Gösterimlerin tıklama oranı'nın ekran görüntüsünü Claude'a gönder."
+  },
+  "2026-12-12": {
+    "not": "Kontrol: yarın yayınlanacak Orman kulübesi 8 saatlik videosunun telif ve topluluk kontrolü planlama sırasında henüz bitmemişti. Studio > İçerik > videonun 'Kısıtlamalar' sütununda 'Yok' yazdığını kontrol et; sorun varsa Claude'a yaz."
   }
 }
