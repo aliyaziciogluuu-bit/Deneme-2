@@ -1,0 +1,3 @@
+g_koyun_yuz: KABUL (aday 1; görsel denetçi 30 Kas)
+g_koyun_ekran: KABUL (aday 1; görsel denetçi 30 Kas; klipte yakın gösterilmesin)
+30 Kas RET: g_koyun_ekran_yan_1, g_koyun_ekran_yan_2 (net yüz/logo; 3 portre) → çekimlerde g_koyun_ekran kadrajları kullanıldı, yeniden üretilmedi; g_koyun_yuz_2, g_koyun_ekran_2 (net gerçek yüzler)

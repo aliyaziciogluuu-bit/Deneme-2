@@ -1,0 +1,58 @@
+{
+ "000": {
+  "yazi": "Araştırmalarda genç sıçanlar gıdıklanınca ses çıkardı.",
+  "duyulan": "Araştırmalarda genç sıçanlar gıdıklanınca ses çıkardı.",
+  "hata": 0,
+  "sure": 2.82,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Bu sesler, insan kulağının duyamayacağı kadar tiz; yani ultrasonik.",
+  "duyulan": "Bu sesler insan kulağının duyamayacağı kadar tiz, yani ultrasonik.",
+  "hata": 0,
+  "sure": 4.07,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Sıçanlar gıdıklayan ele yaklaştı, bazen kendiliğinden zıpladı.",
+  "duyulan": "Sıçanlar gıdıklayan ele yaklaştı, bazen kendiliğinden zıpladı.",
+  "hata": 0,
+  "sure": 3.1,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Bir araştırmada gıdıklanmak, bu hayvanlar için ödül gibi çalıştı.",
+  "duyulan": "Bir araştırmada gıdıklanmak bu hayvanlar için ödül gibi çalıştı.",
+  "hata": 0,
+  "sure": 3.52,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Beynin gövdeden gelen dokunmayı işleyen bölgesinde hücrelerin çoğu, gıdıklanınca yoğun çalıştı.",
+  "duyulan": "Beynin gövdeden gelen dokunmayı işleyen bölgesinde hücrelerin çoğu gıdıklanınca yoğun çalıştı.",
+  "hata": 0,
+  "sure": 5.1,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Kaygı yaratan bir ortamda bu sesler ve beyindeki tepki azaldı.",
+  "duyulan": "Kaygı yaratan bir ortamda bu sesler ve beyindeki tepki azaldı.",
+  "hata": 0,
+  "sure": 3.4,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Bazı araştırmacılar, bu seslerin çocukların oyundaki kahkahasıyla akraba olabileceğini düşünüyor.",
+  "duyulan": "Bazı araştırmacılar bu seslerin çocukların oyundaki KK'sı ile akraba olabileceğini düşünüyor.",
+  "hata": 1,
+  "sure": 4.71,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Yani araştırmalarda gıdıklanan genç sıçanlar, insan kulağının duyamadığı sesler çıkardı.",
+  "duyulan": "Yani araştırmalarda gıdıklanan genç sıçanlar insan kulağının duyamadığı sesler çıkardı.",
+  "hata": 0,
+  "sure": 4.76,
+  "uygun": true
+ }
+}

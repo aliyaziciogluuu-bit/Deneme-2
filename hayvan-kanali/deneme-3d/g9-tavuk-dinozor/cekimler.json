@@ -21,7 +21,17 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "g_tavuk_ayak"
+     "gorsel": "g_tavuk_ayak",
+     "a": [
+      0.5,
+      0.42,
+      0.55
+     ],
+     "b": [
+      0.5,
+      0.38,
+      0.45
+     ]
     },
     {
      "gorsel": "g_fosil_tuy",
@@ -44,27 +54,27 @@
     {
      "gorsel": "g_fosil_tuy",
      "a": [
-      0.35,
       0.4,
-      0.5
+      0.45,
+      0.55
      ],
      "b": [
-      0.65,
-      0.5,
+      0.6,
+      0.45,
       0.5
      ]
     },
     {
-     "gorsel": "g_tavuk_ayak",
+     "gorsel": "g_tavuk_yan",
      "a": [
       0.5,
       0.5,
-      0.7
+      0.5
      ],
      "b": [
       0.5,
       0.5,
-      0.5
+      0.38
      ]
     }
    ]

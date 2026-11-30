@@ -1,0 +1,9 @@
+g_tavuk_avlu: KABUL (aday 2; görsel denetçi 30 Kas)
+g_tavuk_ayak: KABUL (aday 2; görsel denetçi 30 Kas; patron kontrolü: arkada iki parmak ucu → yalnız pullu bacak kadrajı, parmaklar kadraj dışı)
+g_tavuk_goz: KABUL (aday 2; görsel denetçi 30 Kas)
+g_tavuk_yan: KABUL (aday 2; görsel denetçi 30 Kas)
+g_fosil_tuy: KABUL (aday 2; görsel denetçi 30 Kas; tüy izi yok → yalnız c2/c3 iskelet cümlelerinde; c4 için g_tuy_izi üretildi)
+g_kus_suru: KABUL (aday 2; görsel denetçi 30 Kas)
+30 Kas RET: g_tavuk_ayak_1 (5 parmak), g_fosil_tuy_1 (geko gibi iskelet), g_kus_suru_1 (bozuk kuşlar, üst bant)
+30 Kas RET: g_tuy_izi_1 (dinozor değil, soyut tüy deseni) → 2. tur Archaeopteryx düzeni istemi
+30 Kas RET: g_tuy_izi_1 (2. tur: memeli kafatası, balık iskeleti) → durma kuralı: c4'te g_fosil_tuy yakın kadrajı + g_tavuk_yan tüy yakın planı; g_tuy_izi plandan çıkarıldı

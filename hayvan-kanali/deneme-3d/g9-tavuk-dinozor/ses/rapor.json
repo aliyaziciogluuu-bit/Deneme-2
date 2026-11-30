@@ -1,0 +1,58 @@
+{
+ "000": {
+  "yazi": "Tavuk, dinozorların soyundan geliyor.",
+  "duyulan": "Tavuk, dinozorların soyundan geliyor.",
+  "hata": 0,
+  "sure": 1.9,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Fosiller, kuşların teropod denen bir dinozor grubundan türediğini güçlü biçimde destekliyor.",
+  "duyulan": "Fosiller kuşların terapot denen bir dinozor grubundan türediğini güçlü biçimde destekliyor.",
+  "hata": 1,
+  "sure": 4.64,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Kuşlarla soyu tükenmiş dinozorların iskeletinde ortak özellikler var.",
+  "duyulan": "Kuşlarla soyu tükenmiş dinazoların iskeletinde ortak özellikler var.",
+  "hata": 1,
+  "sure": 4.12,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Tüyleri korunmuş çok sayıda dinozor türünün fosili bulunmuş.",
+  "duyulan": "Tüyleri korunmuş, çok sayıda dinazor türünün fosili bulunmuş.",
+  "hata": 1,
+  "sure": 3.18,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Tüy, uçuş ve vücut ısısını kendi üretme gibi özellikler dinozorlar arasında ortaya çıkmış.",
+  "duyulan": "Tüy, uçuş ve vücut ısısını kendi üretme gibi özellikler dinazorlar arasında ortaya çıkmış.",
+  "hata": 1,
+  "sure": 5.1,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Kuşların bir kısmı büyük yok oluştan sağ çıkmış; bugün on binden fazla türü var.",
+  "duyulan": "Kuşların bir kısmı büyük yok oluştan sağ çıkmış, bugün 10.000'den fazla türü var.",
+  "hata": 0,
+  "sure": 4.36,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Tavuk da bu kuşlardan biri.",
+  "duyulan": "Tavuk da bu kuşlardan biri.",
+  "hata": 0,
+  "sure": 1.28,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Yani tavuk, dinozorların soyundan gelen bir kuş.",
+  "duyulan": "Yani tabuk dinozorların soyundan gelen bir kuş.",
+  "hata": 1,
+  "sure": 2.5,
+  "uygun": true
+ }
+}

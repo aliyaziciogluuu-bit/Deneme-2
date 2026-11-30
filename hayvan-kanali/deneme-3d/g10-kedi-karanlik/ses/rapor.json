@@ -1,0 +1,37 @@
+{
+ "000": {
+  "yazi": "Kedinin gözü ışığı geri yansıtıyor.",
+  "duyulan": "Kedinin gözü ışığı geri yansıtıyor.",
+  "hata": 0,
+  "sure": 2.25,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Gözün arkasındaki yansıtıcı katman, ışığı retinaya geri gönderiyor.",
+  "duyulan": "Gözün arkasındaki yansıtıcı katman ışığı retinameye geri gönderiyor.",
+  "hata": 1,
+  "sure": 3.5,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Retinada loş ışığa duyarlı çok sayıda çubuk hücresi de var.",
+  "duyulan": "Retinada loş ışığa duyarlı çok sayıda çubuk hücresi de var.",
+  "hata": 0,
+  "sure": 3.0,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Bu özellikler sayesinde kedi, insanın gereksindiği ışığın yaklaşık altıda biriyle görebiliyor.",
+  "duyulan": "Bu özellikler sayesinde kedi insanın gereksinde ışığın yaklaşık 6'da biriyle görebiliyor.",
+  "hata": 1,
+  "sure": 5.18,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Yani kedi, gözüne gelen az ışığı geri yansıtıp değerlendiriyor.",
+  "duyulan": "Yani kedi, gözüne gelen az ışığı geri yansıtıp değerlendiriyor.",
+  "hata": 0,
+  "sure": 3.58,
+  "uygun": true
+ }
+}
