@@ -5,7 +5,10 @@
    "gorseller": [
     {
      "gorsel": "g_karga_ust",
-     "klip": "k_bas_cevir"
+     "klip": "k_bas_cevir",
+     "kz": 1.8,
+     "ky": 0.47,
+     "kx": 0.5
     }
    ]
   },
@@ -106,13 +109,13 @@
      "gorsel": "g_karga_ust",
      "a": [
       0.5,
-      0.5,
-      1.0
+      0.46,
+      0.6
      ],
      "b": [
       0.5,
-      0.48,
-      0.8
+      0.46,
+      0.55
      ]
     }
    ]

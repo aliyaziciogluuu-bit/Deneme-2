@@ -2,3 +2,4 @@ g_karga_dal: KABUL (aday 2; görsel denetçi 30 Kas) bas=[0.45, 0.305, 0.28]
 g_karga_ust: KABUL (aday 2; görsel denetçi 30 Kas) bas=[0.5, 0.46, 0.425]
 g_karga_yem: KABUL (aday 1; görsel denetçi 30 Kas) bas=[0.54, 0.355, 0.29]
 30 Kas RET: g_karga_yuz → yeniden üretilmedi; çekimlerde g_karga_yuz→g_karga_ust kadrajı
+30 Kas kalite kontrol RET → düzeltildi: ilk çekim klibi kz 1.8 yakınlaştırıldı (yüz büyük), son çekim aynı kadraj; son kontrol GEÇTİ

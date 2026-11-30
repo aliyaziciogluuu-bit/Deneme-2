@@ -1,0 +1,9 @@
+000 fark=0 | Kara kedi uğursuzluk getirir derler. Gel, bir barınak verisine bakalım. || Kara kedi uğursuzluk getirir derler. Gel bir barınak verisine bakalım.
+001 fark=0 | Bir halk inanışı derlemesinde bu söz geçiyor. || Bir halk inanışı derlemesinde bu söz geçiyor.
+002 fark=1 | Bir araştırma, ortaçağ Avrupası'nda kara kedilerin cadılarla anıldığını aktarıyor. || Bir araştırma, ortaça Avrupa'sında kara kedilerin cadılarla anıldığını aktarıyor.
+003 fark=0 | Bazı yerlerde kara kedi şans getirir sayılıyor. || Bazı yerlerde kara kedi şans getirir sayılıyor.
+004 fark=0 | Gerçek şu: bir üniversite araştırması Kentucky'de yaklaşık sekiz bin barınak kedisine baktı. || Gerçek şu, bir üniversite araştırması Kentucky'de yaklaşık 8000 barınak kedisine baktı.
+005 fark=0 | Kara kediler en az, beyaz kediler en çok sahiplenildi; ama araştırmacılar bu farkı küçük buldu. || Kara kediler en az, beyaz kediler en çok sahiplenildi. Ama araştırmacılar bu farkı küçük buldu.
+006 fark=1 | Cadılar Bayramı'nın olduğu ekim ayında bile tam siyah kedilerin sahiplenilmesi artmadı. || Cadılar Bayramı'nın olduğu Ekim ayında bile tam siyah kedilerin sahiplenilmezi artmadı. || large-v3: Cadılar Bayramı'nın olduğu Ekim ayında bile tam siyah kedilerin sahiplenilmesi artmadı.
+007 fark=1 | Kedin yolunu kesiyorsa, muhtemelen mama kabına gidiyordur. || Kedinin yolunu kesiyorsa muhtemelen mama kabına gidiyordur. || large-v3: Kedin yolunu kesiyorsa muhtemelen mama kabına gidiyordur.
+008 fark=0 | Senin köyde kara kedi için ne derler? || Senin köyde kara kedi için ne derler?

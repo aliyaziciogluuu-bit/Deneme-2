@@ -5,7 +5,11 @@
    "gorseller": [
     {
      "gorsel": "g_kopek_yuz",
-     "klip": "k_kulak"
+     "klip": "k_kulak",
+     "kt": [
+      2.2,
+      5.0
+     ]
     }
    ]
   },
