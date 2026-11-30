@@ -1,0 +1,48 @@
+{
+ "stil": "Photorealistic nature documentary photograph, shot with a macro or telephoto lens, real-animal anatomy, natural fur or feathers, natural light, shallow depth of field with natural bokeh, calm natural color grading, vertical 9:16 composition with the main subject large. Not a cartoon, not cute, no big shiny eyes, no human facial expression, no 3D animation look. No text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no people.",
+ "gorseller": [
+  {
+   "ad": "g_kopek_yuz",
+   "oran": "9:16",
+   "istem": "Close-up portrait of exactly one village dog (medium-sized mixed-breed dog, tan and grey fur, dark brown eyes, two folded ears, four legs, one tail) sitting in a dark village yard at night, the face fills most of the frame, eyes looking straight at the camera at the middle of the frame, mouth closed, calm, cool moonlight rim light on the fur, blurred wooden gate behind. Only one dog. Head in the middle of the frame, empty space above the head.",
+   "not": "Köpek yüzü; ağız kapalı, 2 kulak, kahverengi göz. Risk: fazla göz/kulak, ağız deformasyonu. Kanca ve döngü sonu.",
+   "aday": 2,
+   "bas": [
+    0.5,
+    0.47,
+    0.62
+   ]
+  },
+  {
+   "ad": "g_kopek_avlu",
+   "oran": "9:16",
+   "istem": "Wide night shot of a village yard in full moonlight: exactly one village dog (medium-sized mixed-breed dog, tan and grey fur, dark brown eyes, two folded ears, four legs, one tail) sits small in the lower part of the frame with its head raised to the sky howling, seen from behind-side, stone wall and a wooden gate around it, large full moon high in the sky, the upper third of the frame is empty dark sky. Four legs, one tail.",
+   "not": "Uluyan köpek küçük ve aşağıda; üst üçte bir boş (kanca bandı). Risk: bacak/kuyruk sayısı, ay yazısı yok.",
+   "aday": 2,
+   "bas": [
+    0.5,
+    0.7,
+    0.25
+   ]
+  },
+  {
+   "ad": "g_kurt_tepe",
+   "oran": "9:16",
+   "istem": "Very distant view of a pack of exactly four grey wolves standing on a far hilltop silhouetted against a large full moon, moonlit night, mist in the valley, wolves tiny in the frame in the lower middle, empty sky above. No hunting, calm.",
+   "not": "Uzak tepede 4 kurt silüeti, ay. Risk: kurt sayısı/bacak okunmaz (uzak plan olduğu için kabul).",
+   "aday": 2,
+   "bas": [
+    0.5,
+    0.65,
+    0.4
+   ]
+  },
+  {
+   "ad": "g_koy_ay",
+   "oran": "9:16",
+   "istem": "Night view of a quiet village in a valley under a large full moon, a few warm lit windows, no people, no animals, soft mist, empty sky in the upper third.",
+   "not": "Gece köy ve ay; hayvan yok.",
+   "aday": 1
+  }
+ ]
+}

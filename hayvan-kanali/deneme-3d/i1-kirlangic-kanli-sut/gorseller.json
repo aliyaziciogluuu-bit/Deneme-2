@@ -1,0 +1,48 @@
+{
+ "stil": "Photorealistic nature documentary photograph, shot with a macro or telephoto lens, real-animal anatomy, natural fur or feathers, natural light, shallow depth of field with natural bokeh, calm natural color grading, vertical 9:16 composition with the main subject large. Not a cartoon, not cute, no big shiny eyes, no human facial expression, no 3D animation look. No text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no people.",
+ "gorseller": [
+  {
+   "ad": "g_kirlangic_yuz",
+   "oran": "9:16",
+   "istem": "Close-up portrait of exactly one barn swallow (Hirundo rustica: rust-red forehead and throat, glossy blue-black back, pale cream underparts, deeply forked tail, one short dark beak, two eyes, two wings, two thin legs) perched on a wooden barn eave beam, the face fills most of the frame, eye looking straight at the camera at the middle of the frame, rust-red forehead and throat clearly visible, soft golden evening light, blurred rustic barn background. Only one bird. Head in the middle of the frame, empty space above the head.",
+   "not": "Kır kırlangıcı: kırmızı alın ve gerdan, mavi-siyah sırt, çatallı kuyruk, tek gaga, 2 kanat. Risk: kırmızının eksik olması, kuş sayısı. Kanca ve döngü sonu.",
+   "aday": 2,
+   "bas": [
+    0.5,
+    0.47,
+    0.62
+   ]
+  },
+  {
+   "ad": "g_yuva_sacak",
+   "oran": "9:16",
+   "istem": "Documentary photograph of an intact cup-shaped mud nest of barn swallows attached under a wooden barn eave, seen from slightly below, dried mud pellets and straw visible, no bird, warm evening light, blurred village background. Nothing broken, no people, no hands.",
+   "not": "Çamur yuva saçak altında, bozulmamış; kuş yok. Risk: yuva biçimi.",
+   "aday": 1
+  },
+  {
+   "ad": "g_cift_camur",
+   "oran": "9:16",
+   "istem": "Two barn swallows at a mud nest under a barn eave: exactly two barn swallows (Hirundo rustica: rust-red forehead and throat, glossy blue-black back, pale cream underparts, deeply forked tail, each with one short dark beak and two wings); one bird clings beside the nest holding a pellet of wet mud in its beak, the second bird perches a little behind it. Exactly two birds in total. Medium shot, warm light, shallow depth of field. Head in the middle of the frame, empty space above the head.",
+   "not": "İki kır kırlangıcı yuvada; biri gagada çamur. Her birinde tek gaga, 2 kanat. Risk: 3 kuş, fazla kanat/gaga.",
+   "aday": 2,
+   "bas": [
+    0.5,
+    0.45,
+    0.55
+   ]
+  },
+  {
+   "ad": "g_yavru_yuva",
+   "oran": "9:16",
+   "istem": "View from slightly below into a mud nest cup under a barn eave: exactly three downy swallow chicks with wide open pale-yellow-rimmed beaks and pink-orange throats, crowded in the nest, no adult in frame, soft warm light, shallow depth of field. Natural, not cute. Head in the middle of the frame, empty space above the head.",
+   "not": "Yuvada 3 yavru, ağızlar açık. Risk: yavru sayısı, birleşmiş gövdeler.",
+   "aday": 2,
+   "bas": [
+    0.5,
+    0.45,
+    0.6
+   ]
+  }
+ ]
+}

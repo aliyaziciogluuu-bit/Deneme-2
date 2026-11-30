@@ -1,0 +1,50 @@
+{
+ "stil": "Photorealistic nature documentary photograph, shot with a macro or telephoto lens, real-animal anatomy, natural fur or feathers, natural light, shallow depth of field with natural bokeh, calm natural color grading, vertical 9:16 composition with the main subject large. Not a cartoon, not cute, no big shiny eyes, no human facial expression, no 3D animation look. No text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no people.",
+ "gorseller": [
+  {
+   "ad": "g_yilan_yuz",
+   "oran": "9:16",
+   "istem": "Close-up portrait of exactly one black snake (non-venomous Zamenis-like rat snake: smooth glossy black scales, round dark eye with round pupil, slim rounded head, no legs, no limbs, a single forked tongue) resting on old dry stone, the head fills most of the frame, eye looking straight at the camera at the middle of the frame, calm and harmless, no open mouth, no striking pose, dim warm barn light, blurred stone wall background. Head in the middle of the frame, empty space above the head.",
+   "not": "Siyah zararsız yılan (Zamenis benzeri): bacak yok, yuvarlak gözbebeği, çatal dil; saldırı pozu yok. Risk: fazla baş, bacak, kobra gibi kapüşon. Kanca ve döngü sonu.",
+   "aday": 2,
+   "bas": [
+    0.5,
+    0.47,
+    0.62
+   ]
+  },
+  {
+   "ad": "g_tas_sut",
+   "oran": "9:16",
+   "istem": "Old rough stone barn wall with a small hollow in a stone holding a small clay bowl filled with white milk, warm soft light from the side, no animal, no people, no text.",
+   "not": "Taş oyuğunda sütlü küçük çanak; hayvan yok. Risk: yazı/kabartma, çanak biçimi.",
+   "aday": 2
+  },
+  {
+   "ad": "g_yilan_tas",
+   "oran": "9:16",
+   "istem": "Wide-ish documentary shot of exactly one black snake (non-venomous Zamenis-like rat snake: smooth glossy black scales, round dark eye with round pupil, slim rounded head, no legs, no limbs, a single forked tongue) gliding slowly between old stone blocks of a barn wall, body fully visible, calm, head low, soft light. Only one snake. Head in the middle of the frame, empty space above the head.",
+   "not": "Tek siyah yılan taşlar arasında; ikiye bölünme/çatallanma riski.",
+   "aday": 2,
+   "bas": [
+    0.5,
+    0.5,
+    0.7
+   ]
+  },
+  {
+   "ad": "g_ahir_inek",
+   "oran": "9:16",
+   "istem": "General view of the inside of an old village stone barn at dusk with exactly one brown cow standing calmly in the background (four legs, one head, one tail), hay on the floor, warm light from a small window, shallow depth of field. No people.",
+   "not": "Ahır genel planı, tek inek (4 bacak, 1 baş). Risk: inek anatomisi.",
+   "aday": 2
+  },
+  {
+   "ad": "g_koy_kapi",
+   "oran": "9:16",
+   "istem": "View from a slightly open old wooden village house door at dusk, a stone threshold and a little milk spilled in a small bowl on it, warm light inside, no animal, no people, no text.",
+   "not": "Köy evi kapısı, eşikte süt kasesi; hayvan yok.",
+   "aday": 1
+  }
+ ]
+}
