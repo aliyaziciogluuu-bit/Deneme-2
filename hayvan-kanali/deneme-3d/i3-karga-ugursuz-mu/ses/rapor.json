@@ -1,0 +1,51 @@
+{
+ "000": {
+  "yazi": "Karga ötünce kötü haber mi gelir?",
+  "duyulan": "Karga ötünce kötü haber mi gelir?",
+  "hata": 0,
+  "sure": 1.82,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Bir derlemeye göre Samsun yöresinde, karganın ötüşünü duyanı kötü haberin beklediğine inanıldığı aktarılır.",
+  "duyulan": "Bir derlemeye göre, Samsung yöresinde karganın ötüşünü duyanı kötü haberin beklediğine inanıldığı aktarılır.",
+  "hata": 1,
+  "sure": 5.8,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Tatar folklorunu inceleyen bir araştırmaya göre karga önce tanrının elçisi sayılmış.",
+  "duyulan": "Tatar folklorunu inceleyen bir araştırmaya göre Karga önce Tanrı'nın elçisi sayılmış.",
+  "hata": 0,
+  "sure": 4.44,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Zamanla uğursuzlukla da anılmış; ama olumlu bakış da sürmüş.",
+  "duyulan": "Zamanla uğursuzlukla dağınılmış ama olumlu bakışta sürmüş.",
+  "hata": 4,
+  "sure": 3.02,
+  "uygun": false
+ },
+ "004": {
+  "yazi": "Bir ansiklopedi sayfasına göre Avrupa leş kargası leş de yer, ama böcek, tohum ve kuruyemişle de beslenir.",
+  "duyulan": "Bir ansiklopedi sayfasına göre Avrupa leş kargası leş değer ama böcek, tohum ve kuru yemişle de beslenir.",
+  "hata": 4,
+  "sure": 6.22,
+  "uygun": false
+ },
+ "005": {
+  "yazi": "Aynı Tatar araştırması, karganın leş yemesini de bu olumsuz anlamın nedenleri arasında sayıyor.",
+  "duyulan": "Aynı tatar araştırması, karganın leş yemesini de bu olumsuz anlamın nedenleri arasında sayıyor.",
+  "hata": 0,
+  "sure": 4.83,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Yani uğursuzluk anlamı, araştırmaya göre zamanla kültürde oluşmuş.",
+  "duyulan": "Yani uğursuzluk anlamı araştırmaya göre zamanla kültürde oluşmuş.",
+  "hata": 0,
+  "sure": 3.92,
+  "uygun": true
+ }
+}
