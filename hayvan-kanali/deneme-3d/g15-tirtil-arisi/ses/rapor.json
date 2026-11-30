@@ -9,10 +9,11 @@
  },
  "001": {
   "yazi": "Bunlardan biri, lahana kelebeğinin tırtıllarını hedef alıyor.",
-  "duyulan": "Bunlardan biri lahana kelebeğinin tırtılarına hedef alıyor.",
-  "hata": 1,
-  "sure": 2.56,
-  "uygun": true
+  "duyulan": "Bunlardan biri Lahana Kelebeği'nin tırtıllarını hedef alıyor.",
+  "hata": 0,
+  "sure": 2.64,
+  "uygun": true,
+  "tek_basina": true
  },
  "002": {
   "yazi": "Bir araştırmada bu arının zehri ya da salgısı, tırtılın savunma tepkilerinden birini zayıflattı.",
@@ -44,16 +45,18 @@
  },
  "006": {
   "yazi": "Bu arıların kozaları çoğu zaman yan yana kümeleniyor.",
-  "duyulan": "Bu araların kozaları çoğu zaman yan yana kümeleniyor.",
-  "hata": 1,
-  "sure": 2.48,
-  "uygun": true
+  "duyulan": "Bu arıların kozaları çoğu zaman yan yana kümeleniyor.",
+  "hata": 0,
+  "sure": 2.56,
+  "uygun": true,
+  "tek_basina": true
  },
  "007": {
   "yazi": "Yani bazı arılar, yumurtalarını tırtılların içine bırakıyor.",
-  "duyulan": "Yani bazı arılar yumurtalarını tırtıların içine bırakıyor.",
-  "hata": 1,
-  "sure": 3.32,
-  "uygun": true
+  "duyulan": "Yani bazı arılar yumurtalarını tırtılların içine bırakıyor.",
+  "hata": 0,
+  "sure": 3.16,
+  "uygun": true,
+  "tek_basina": true
  }
 }
