@@ -1,70 +1,79 @@
 {
+  "dikey": true,
   "baslik": "Karga Gerçekten Uğursuz mu? 🐦‍⬛ #shorts",
-  "aciklama": "İçinden Bak: Halk arasında karga bağırınca uğursuz denir. Bir araştırmaya göre Tatar kültüründe karga önce tanrının elçisi sayılmış, sonra uğursuzlukla da anılmış; yani anlamı zamanla değişmiş. Bize göre bu anlamı kargaya insanlar yüklemiş. Amerikan kargalarıyla yapılan bir deneyde kargalar, kendilerini tehdit eden kişiye yıllarca bağırmış; bu yüzden kargayı kovalamamak, taş atmamak daha iyi. İlgili video: \"Karga Seni Tanıyor mu? Bir Maske, 17 Yıl ve Sönen Öfke\"\n\nKaynaklar:\n- Yılmaz, G. (2026). Mitolojiden Geleneğe: Tatar Folklorunda Karga. Gazi Türkiyat 38: 131–145. doi:10.65007/gaziturkiyat.1859705\n- Marzluff, J.M. ve ark. (2010). Lasting recognition of threatening people by wild American crows. Animal Behaviour. doi:10.1016/j.anbehav.2009.12.022\n\n#shorts #karga #halkinanışı #avludakikomşular",
+  "aciklama": "İçinden Bak: bir derlemeye göre Samsun yöresinde karganın ötüşünü duyanın kötü haber alacağına inanılır. Tatar folklorunu inceleyen bir araştırmaya göre karga önce tanrının elçisi sayılmış, zamanla uğursuzlukla da anılmış; olumlu bakış da sürmüş. Bir ansiklopedi sayfasına göre leş kargası leş yiyor, ama böcekle, tohumla, kuruyemişle de besleniyor. İlgili video: \"Karga Seni Tanıyor mu? Bir Maske, 17 Yıl ve Sönen Öfke\"\n\n#shorts #karga #halkinanışı #avludakikomşular",
   "etiketler": [
     "karga uğursuz mu",
     "karga inanışı",
-    "karga kovalamak",
+    "karga ötünce kötü haber",
     "halk inanışı",
+    "leş kargası",
     "karga",
-    "shorts",
-    "doğa"
+    "shorts"
   ],
   "ust_yazi": [
     "KARGA",
     "UĞURSUZ MU?"
   ],
-  "kapsam": "Tatar folklorundaki karga anlamı (tek araştırma, 'bir araştırmaya göre'); Anadolu yöresi için iddia yok. Maske deneyi Amerikan kargasıyla yapıldı, Türkiye'deki türler için genelleme yok. Dinî hüküm yok. Bilgi kontrolü notu: Yılmaz 2026 ve Marzluff 2010 özetten alındı (kaynak eşlemede 'açılamadı, özetten').",
-  "kaynaklar": [
-    "Yılmaz, G. (2026). Mitolojiden Geleneğe: Tatar Folklorunda Karga. Gazi Türkiyat 38: 131–145. doi:10.65007/gaziturkiyat.1859705",
-    "Marzluff, J.M., Walls, J., Cornell, H.N., Withey, J.C. & Craig, D.P. (2010). Lasting recognition of threatening people by wild American crows. Animal Behaviour. doi:10.1016/j.anbehav.2009.12.022"
+  "kanca": [
+    "KARGA ÖTÜNCE",
+    "KÖTÜ HABER Mİ?"
   ],
-  "ana_video": "Karga Seni Tanıyor mu? Bir Maske, 17 Yıl ve Sönen Öfke",
-  "ilk_kare": "Kış sabahı çıplak bir ağacın dalında iri, siyah bir karga bağırır gibi gagasını açmış; altında köy damı, yanında yarı saydam büyük bir soru işareti; karga sevimli, gözleri parlak (3D).",
-  "sabit_yorum": "Senin yörende karga için uğursuz ya da uğurlu diyen bir inanış var mı? Evet / Hayır",
-  "dikey": true,
-  "sahneler": [
-    {
-      "ad": "Karga Gerçekten Uğursuz mu? 🐦‍⬛ #shorts",
-      "cumleler": [
-        {
-          "yazi": "Karga bağırınca uğursuz diyenler var.",
-          "gorsel_fikri": "Cold dawn over a village roof, a black crow on the ridge caws, curtain of a window twitches, cozy and a bit mysterious, no violence",
-          "dayanak": "Kurgu ve halk söylemi; bilgi iddiası değil. 06-karga/senaryo.json c47 (Peki karga uğursuz mu?)"
-        },
-        {
-          "yazi": "Bir araştırmaya göre Tatar kültüründe karga önce tanrının elçisi sayılmış, sonra uğursuzlukla da anılmış.",
-          "gorsel_fikri": "Storybook split-screen: the crow with a soft glowing halo on one side, a shadow cast on the other, folk-pattern border, respectful tone",
-          "dayanak": "06-karga/senaryo.json c48; eşleme (49): K13 Yılmaz 2026 «mitolojik bir kurtarıcıdan (Tanrı'nın elçisi) kültürel bir tabuya (uğursuzluk sembolü) doğru bir dönüşüm» (açılamadı, özetten)"
-        },
-        {
-          "yazi": "Yani karganın anlamı zamanla değişmiş.",
-          "gorsel_fikri": "The halo glow returns brighter around the crow, warm light on the roof",
-          "dayanak": "06-karga/senaryo.json c49; eşleme (50): K13, patron düzeltmesi «olumlu anlam kaybolmamış» (özetten)"
-        },
-        {
-          "yazi": "Bize göre bu anlamı kargaya insanlar yüklemiş.",
-          "gorsel_fikri": "The glow and shadow drift off like paper cutouts; the crow just stands calmly and preens its feathers",
-          "dayanak": "06-karga/senaryo.json c50; eşleme (51): yorum, K13'ün dönüşüm tezine dayanır"
-        },
-        {
-          "yazi": "Amerikan kargaları, tehdit eden kişiye yıllarca bağırmış.",
-          "gorsel_fikri": "Gentle comic: a row of crows on a fence point their beaks at a stylized masked figure (no face) walking by, calendar pages flip in the sky to show years passing",
-          "dayanak": "06-karga/senaryo.json c17–c18; eşleme (17–18): ScienceBlog/K4 «a masked walk in September 2023», K4 başlığı «up to 17 years»; K1 «Few crows scolded trappers who wore no mask…» (açılamadı, özetten); metinde 'Amerikan' çekincesi"
-        },
-        {
-          "yazi": "Bu yüzden kargayı kovalama, ona taş atma.",
-          "gorsel_fikri": "Calm stop gesture: a stylized hand lowers a pebble back to the ground, the crow on the roof relaxes, loop to the dawn roof",
-          "dayanak": "06-karga/senaryo.json c52; eşleme (54): K1, «tehdit olarak hatırlayabilir» çekincesi (özetten); öneri kanalın"
-        }
-      ]
-    }
+  "kapsam": "Samsun yöresi inanışı (Şişman ve Kipshidze 2019, derlemenin kendi atfı: Şişman 1994) ve Tatar folkloru (Yılmaz 2026, tek araştırma); Anadolu geneli için iddia yok, 'bir derlemeye göre / bir araştırmaya göre' çekincesi. Bilim kısmı ADW leş kargası (Corvus corone) sayfası: 'omnivores, consuming carrion...'; Türkiye'de leş kargası adı Corvus corone ve yakın akrabası C. cornix için kullanılıyor, sayfa C. corone içindir, metinde 'leş kargası' denip tür adı verilmedi. 'Ölü hayvanın başındaki karga ölümle anılmış olabilir' cümlesi KANAL YORUMU ('Bize göre ... olabilir'), kaynakta bu bağ kurulmuyor. Maske deneyi bu videoda YOK (06-karga s1-maske Shorts'u ile çekirdek çakışmasın diye). Dinî hüküm yok, güvenlik tavsiyesi yok. Sayı yok.",
+  "kaynaklar": [
+    "Yılmaz, G. (2026). Mitolojiden Geleneğe: Tatar Folklorunda Karga. Gazi Türkiyat 38: 131–145. doi:10.65007/gaziturkiyat.1859705: dergipark.org.tr/tr/download/article-file/5585906",
+    "Şişman B. ve Kipshidze E. (2019) Gürcü Halk İnanışları Üzerine Bir Karşılaştırma (Tiflis - Samsun Örneği), BEÜ SBE Derg. 8(2):490–512: dergipark.org.tr/en/download/article-file/914052",
+    "Animal Diversity Web (Michigan Üniversitesi Zooloji Müzesi) – Corvus corone (James, 2018): animaldiversity.org/accounts/Corvus_corone/"
   ],
   "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
   "altyazi_stili": "kelime",
   "ses_tarzi": "puck_enerjik",
   "muzik": "lyria_merak",
+  "ilk_kare": "Kış sabahı çıplak bir ağacın dalında iri, siyah bir karga bağırır gibi gagasını açmış; altında köy damı, yanında yarı saydam büyük bir soru işareti; karga sevimli, gözleri parlak (3D).",
   "tur": "halk_inanci",
+  "sahneler": [
+    {
+      "ad": "Karga Gerçekten Uğursuz mu? 🐦‍⬛ #shorts",
+      "cumleler": [
+        {
+          "yazi": "Karga ötünce kötü haber mi gelir?",
+          "gorsel_fikri": "Cold dawn over a village roof, a black crow on the ridge caws, a window curtain twitches, cozy and a bit mysterious",
+          "dayanak": "Kurgu; bilgi iddiası yok (başlık sorusu)."
+        },
+        {
+          "yazi": "Bir derlemeye göre Samsun yöresinde, karganın ötüşünü duyan kötü haber bekler.",
+          "gorsel_fikri": "Storybook village lane, a figure pauses under the crow on a fence post, folk-pattern border, respectful tone",
+          "dayanak": "Şişman ve Kipshidze 2019: «Samsun yöresinde de karganın ötüşünü duyarsanız kötü haber geleceğine inanılır.»"
+        },
+        {
+          "yazi": "Tatar folklorunu inceleyen bir araştırmaya göre karga önce tanrının elçisi sayılmış.",
+          "gorsel_fikri": "Split storybook scene: the crow with a soft glowing halo, folk-pattern border, respectful tone",
+          "dayanak": "Yılmaz 2026: «Karga, tarihî dönemlerde kurtarıcı, yardımcı, tanrının elçisi rolleriyle karşımıza çıkarken zamanla uğursuzluk ve talihsizlik sembolü olarak algılanmaya başlanmıştır.»"
+        },
+        {
+          "yazi": "Zamanla uğursuzlukla da anılmış; ama olumlu bakış hiç bitmemiş.",
+          "gorsel_fikri": "A shadow drifts across the crow while the halo glow stays softly on, warm roof light",
+          "dayanak": "Yılmaz 2026: «tarih süreci içerisinde olumsuz algı kazanan karganın olumlu algısının da devam ettiği tespit edilmiştir.»"
+        },
+        {
+          "yazi": "Bir ansiklopedi sayfasına göre leş kargası leş de yer, ama böcek, tohum ve kuruyemişle de beslenir.",
+          "gorsel_fikri": "Crow on a field edge pecking at seeds and nuts, small beetle and walnut icons float beside it, bright daylight",
+          "dayanak": "ADW Corvus corone: «Carrion crows are omnivores, consuming carrion, living invertebrates, and the seeds and nuts of plants.»"
+        },
+        {
+          "yazi": "Bize göre, ölü hayvanın başındaki karga bu yüzden ölümle anılmış olabilir.",
+          "gorsel_fikri": "Dusk meadow, a crow stands near a fallen branch silhouette, a thoughtful bubble with a question mark, soft and non-gory",
+          "dayanak": "KANAL YORUMU ('Bize göre … olabilir'); kaynakta bu bağ kurulmuyor. Dayanak: ADW (leş yer) + Şişman-Kipshidze (cenaze yorumu) ayrı ayrı doğrulandı: ADW «consuming carrion»; Şişman: «O yerden cenaze çıkacağı şekilde yorumlanır»"
+        },
+        {
+          "yazi": "Yani karganın uğursuzluk anlamı, Tatar araştırmasına göre zamanla kültürde oluşmuş.",
+          "gorsel_fikri": "Loop: crow with halo and shadow both fading into a calm dawn roof",
+          "dayanak": "ÖZET c3–c4: Yılmaz 2026 «mitolojik bir kurtarıcıdan (Tanrı’nın elçisi) kültürel bir tabuya (uğursuzluk sembolü) dönüşümünü»"
+        }
+      ]
+    }
+  ],
   "ses_adi": "Puck",
-  "uslup": "Energetic, playful and friendly Turkish storyteller talking directly to one friend, fast lively pace, natural excitement and small surprises in the voice, native Istanbul Turkish accent, like a popular science Shorts narrator"
+  "uslup": "Energetic, playful and friendly Turkish storyteller talking directly to one friend, fast lively pace, natural excitement and small surprises in the voice, native Istanbul Turkish accent, like a popular science Shorts narrator",
+  "sabit_yorum": "Senin yörende karga için uğursuz ya da uğurlu diyen bir inanış var mı? Evet / Hayır"
 }

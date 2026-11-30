@@ -1,77 +1,88 @@
 {
-  "baslik": "Ahırın Yılanına Neden Süt Bırakırlar? 🐍 #shorts",
-  "aciklama": "İçinden Bak: Bir yazıya göre Rize'de ahırın iyesinin yılan olduğuna inanılır ve ahır duvarına, taşın içine süt bırakılır. Bu geleneği küçümsemiyoruz; ama süt bırakmak yılanın sütü içtiğini göstermez. Bir yazı, Letonya'daki benzer gelenekte yılanın süt içtiğine dair kanıt olmadığını söylüyor. Ahırda yılan görürsen mesafeni koru, elle yakalamaya çalışma; ısırılırsan hemen sağlık kuruluşuna başvur. İlgili video: \"Yılan İneği Sağar mı? (Boş Kalan Memenin Şüphelileri)\"\n\nKaynaklar:\n- Demir, T. (2024). Türk Halk İnanış ve Uygulamalarında Yılanın İşlevine Mitolojik Bir Bakış. Söylem 9(1): dergipark.org.tr/en/download/article-file/3707866\n- Vikipedi – Grass snake: en.wikipedia.org/wiki/Grass_snake\n- Vikipedi – Snake: en.wikipedia.org/wiki/Snake\n- WHO – Snakebite envenoming, Treatment: who.int/teams/control-of-neglected-tropical-diseases/snakebite-envenoming/treatment\n\n#shorts #yılan #halkinanışı #avludakikomşular",
+  "dikey": true,
+  "baslik": "Yılan Ahıra Bırakılan Sütü Gerçekten İçer mi? 🐍 #shorts",
+  "aciklama": "İçinden Bak: bir DergiPark makalesine göre Rize'de ahırın iyesinin taçlı karayılan olduğuna inanılır ve ahır duvarına, bir taşın içine süt bırakılır. Biz bu geleneği küçümsemiyoruz. Amerika'daki bir ulusal hayvanat bahçesinin bilgi sayfasına göre süt hiçbir yılanın besini değil; bütün yılanlar etçil. Aynı makale, Kırgızlar arasında eve giren yılanın üstüne süt serpildiğini ve bunun \"niyetimiz süt gibi temiz, zarar verme\" anlamına geldiğini aktarıyor. İlgili video: \"Yılan İneği Sağar mı? (Boş Kalan Memenin Şüphelileri)\"\n\n#shorts #yılan #halkinanışı #avludakikomşular",
   "etiketler": [
     "ahırın iyesi",
     "yılana süt bırakmak",
     "yılan süt içer mi",
     "halk inanışı",
     "rize",
-    "shorts",
-    "doğa"
+    "yılan",
+    "shorts"
   ],
   "ust_yazi": [
     "YILANA SÜT",
     "NEDEN BIRAKILIR?"
   ],
-  "kapsam": "Rize'deki aktarılan inanış (Demir 2024; kaynak 'taçlı karayılan' diyor, metinde tür adı yok) ve Letonya geleneği (Natrix natrix kaynağı; tek ülke). 'Süt içer' iddiası doğrulanmadı ve ileri sürülmüyor. Güvenlik: mesafe, sağlık kuruluşu; tıbbi hüküm yok. Yılanın öldürülmesi önerilmiyor.",
-  "kaynaklar": [
-    "Demir, T. (2024). Türk Halk İnanış ve Uygulamalarında Yılanın İşlevine Mitolojik Bir Bakış. Söylem 9(1): dergipark.org.tr/en/download/article-file/3707866",
-    "Vikipedi (İngilizce) – Grass snake: en.wikipedia.org/wiki/Grass_snake",
-    "Vikipedi (İngilizce) – Snake: en.wikipedia.org/wiki/Snake",
-    "WHO – Snakebite envenoming, Treatment: who.int/teams/control-of-neglected-tropical-diseases/snakebite-envenoming/treatment"
+  "kanca": [
+    "AHIRA BIRAKILAN SÜTÜ",
+    "YILAN İÇER Mİ?"
   ],
-  "ana_video": "Yılan İneği Sağar mı? (Boş Kalan Memenin Şüphelileri)",
-  "ilk_kare": "Taş duvarlı bir ahırın içinde duvardaki oyuğa küçük bir kap süt konmuş; yanında yarı karanlıkta sevimli, stilize bir yılan siluetinin sadece gözleri parlıyor, arkada inek silueti (3D, sıcak ışık, yılan sakin).",
-  "sabit_yorum": "Senin yörende yılana süt bırakma ya da ahırın iyesi inanışı var mı? Evet / Hayır",
-  "dikey": true,
-  "sahneler": [
-    {
-      "ad": "Ahırın Yılanına Neden Süt Bırakırlar? 🐍 #shorts",
-      "cumleler": [
-        {
-          "yazi": "Ahır duvarındaki taşın içinde süt duruyor.",
-          "gorsel_fikri": "Stone barn wall at dusk, a small stone niche holds a bowl of milk, warm lantern light, cow silhouette behind, nothing else",
-          "dayanak": "Demir 2024 K: «Bu kutsal yılan için ahır duvarına bir taş içinde süt bırakılır»; 09-yilan-inek/senaryo.json c21; eşleme (20) (açıldı)"
-        },
-        {
-          "yazi": "Bir yazıya göre Rize'de ahırın iyesinin yılan olduğuna inanılır; süt onun için bırakılır.",
-          "gorsel_fikri": "Map-pin glow over the green hills of the Black Sea coast fades into the barn; a gentle storybook snake shape curls as a friendly guardian symbol, calm",
-          "dayanak": "09-yilan-inek/senaryo.json c21; eşleme (20): Demir 2024 «Rize’de ahır iyesinin bir taçlı karayılan olduğuna inanılır» (açıldı); metinde tür adı yok"
-        },
-        {
-          "yazi": "Bu geleneği küçümsemiyoruz.",
-          "gorsel_fikri": "Respectful beat: warm light on the milk bowl, the camera slowly pushes in, no cartoon mockery",
-          "dayanak": "09-yilan-inek/senaryo.json c22; eşleme (21): kaynak gerektirmez, saygı notu (kanalın yorumu)"
-        },
-        {
-          "yazi": "Ama süt bırakmak, yılanın sütü içtiğini göstermez.",
-          "gorsel_fikri": "The bowl is full and untouched, a small magnifying glass hovers over it with a question mark, the snake silhouette stays still",
-          "dayanak": "09-yilan-inek/senaryo.json c22; eşleme (21): kanalın yorumu; destek için c30 / eşleme (29)"
-        },
-        {
-          "yazi": "Letonya'da yılanın yanına süt bırakma geleneği var; kaynağa göre içtiğine kanıt yok.",
-          "gorsel_fikri": "Quick cut to a green meadow edge with a bowl of milk near a grass snake in the grass, stylized, snake calm, bowl untouched, small 'no proof' tick mark floats",
-          "dayanak": "09-yilan-inek/senaryo.json c29–c30; eşleme (28–29): Vikipedi Grass snake «One tradition is to put a bowl of milk near a snake's place of residence»; «there is no evidence of a grass snake ever drinking milk» (açıldı; Natrix natrix)"
-        },
-        {
-          "yazi": "Ahırda yılan görürsen mesafeni koru, elle yakalama.",
-          "gorsel_fikri": "A person silhouette stops several steps back from a snake lying by the barn wall, palm raised in a calm stop gesture, snake left alone and relaxed",
-          "dayanak": "09-yilan-inek/senaryo.json c51; eşleme (50): Vikipedi Snake «Unless startled or injured, most snakes prefer to avoid contact and will not attack humans»; öneri kanalın (açıldı)"
-        },
-        {
-          "yazi": "Isırılırsan hemen sağlık kuruluşuna başvur.",
-          "gorsel_fikri": "Simple stylized health-clinic sign with a plus symbol glows at the barn door, loop back to the milk bowl in the stone niche",
-          "dayanak": "09-yilan-inek/senaryo.json c52; eşleme (51): WHO «should be transported to a health facility without delay» (açıldı)"
-        }
-      ]
-    }
+  "kapsam": "Rize'deki aktarılan inanış (Demir 2024, Sinoğlu 2017'ye atıfla; kaynak 'taçlı karayılan' diyor, metinde tür adı yok) ve Kırgızlar arasındaki süt serpme uygulaması (Demir 2024, Orozobaev'e atıfla). 'Yılanlar etçildir' Smithsonian Ulusal Hayvanat Bahçesi'nin süt yılanı sayfasından; sayfa ünlü bir türü anlatıyor ama cümle bütün yılanlar için yazılmış. Rize'deki sütün yılan için mi, saygı için mi bırakıldığı makalede açıklanmıyor; yalnızca Kırgız uygulamasının anlamı aktarıldı. Letonya/Vikipedi çekirdeği düştü (Vikipedi kullanılmıyor). Yılan güvenliği ve sağlık tavsiyesi kasten girmedi (sağlık tavsiyesi yasak). Sayı yok.",
+  "kaynaklar": [
+    "Demir, T. (2024). Türk Halk İnanış ve Uygulamalarında Yılanın İşlevine Mitolojik Bir Bakış. Söylem 9(1): 75–88: dergipark.org.tr/en/download/article-file/3707866",
+    "Smithsonian's National Zoo and Conservation Biology Institute – Sinaloan milksnake: nationalzoo.si.edu/animals/sinaloan-milksnake"
   ],
   "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
   "altyazi_stili": "kelime",
   "ses_tarzi": "puck_enerjik",
   "muzik": "lyria_merak",
+  "ilk_kare": "Taş duvarlı bir ahırın içinde duvardaki oyuğa küçük bir kap süt konmuş; yanında yarı karanlıkta sevimli, stilize bir yılan siluetinin sadece gözleri parlıyor, arkada inek silueti (3D, sıcak ışık, yılan sakin).",
   "tur": "halk_inanci",
+  "sahneler": [
+    {
+      "ad": "Yılan Ahıra Bırakılan Sütü Gerçekten İçer mi? 🐍 #shorts",
+      "cumleler": [
+        {
+          "yazi": "Yılan için bırakılan sütü içer mi?",
+          "gorsel_fikri": "Stone barn niche at dusk with a bowl of milk, a calm stylized snake silhouette with glowing eyes, cow silhouette behind",
+          "dayanak": "Kurgu; bilgi iddiası yok (başlık sorusu)."
+        },
+        {
+          "yazi": "Bir DergiPark makalesine göre Rize'de ahırın iyesinin taçlı karayılan olduğuna inanılır.",
+          "gorsel_fikri": "Map-pin glow over green Black Sea hills fades into the barn, a gentle storybook snake as a guardian symbol",
+          "dayanak": "Demir 2024: «Rize’de ahır iyesinin bir taçlı karayılan olduğuna inanılır.»"
+        },
+        {
+          "yazi": "Süt de ahır duvarında, taşın içine bırakılır.",
+          "gorsel_fikri": "Warm light on a milk bowl inside a stone niche, camera slowly pushes in",
+          "dayanak": "Demir 2024: «Bu kutsal yılan için ahır duvarına bir taş içinde süt bırakılır»"
+        },
+        {
+          "yazi": "Bu geleneği küçümsemiyoruz.",
+          "gorsel_fikri": "Respectful beat, warm light, slow push-in, no cartoon mockery",
+          "dayanak": "Kaynak gerektirmez; kanalın saygı notu."
+        },
+        {
+          "yazi": "Ama Amerika'daki ulusal bir hayvanat bahçesinin sayfasına göre süt, hiçbir yılanın besini değil.",
+          "gorsel_fikri": "Stylized zoo information board with a milk bottle crossed out softly, the snake silhouette calm",
+          "dayanak": "Smithsonian National Zoo: «Needless to say, milk is not a component of any snake's diet—all snakes are carnivorous.»"
+        },
+        {
+          "yazi": "Aynı sayfa, bütün yılanların etçil olduğunu yazıyor.",
+          "gorsel_fikri": "Small mouse and frog icons float beside the snake silhouette, friendly storybook style",
+          "dayanak": "Smithsonian National Zoo: «all snakes are carnivorous»"
+        },
+        {
+          "yazi": "Aynı makaleye göre Kırgızlar, eve giren yılanın üstüne süt serpiyor.",
+          "gorsel_fikri": "Storybook yurt-style doorway, a hand sprinkles a few drops of milk toward a small snake shape at the threshold, gentle",
+          "dayanak": "Demir 2024 (Orozobaev'e atıfla): «Orozobaev’e göre Kırgızlar arasında evin içine giren yılanın dışarı çıkarmak için üzerine süt veya kımız serpilir.»"
+        },
+        {
+          "yazi": "Anlamı şu: niyetimiz süt gibi temiz, sen de bize zarar verme.",
+          "gorsel_fikri": "Milk drops turn into soft white light around the snake shape, a heart-like glow, calm",
+          "dayanak": "Demir 2024: «bizim sana niyetimiz süt gibi beyaz, temiz, sen de bize zarar verme, günaha girme» şeklindedir"
+        },
+        {
+          "yazi": "Yani süt, yılanın yemeği olmasa da bazı geleneklerde saygı ve iyi niyet işareti.",
+          "gorsel_fikri": "Loop: milk bowl in the stone niche again, snake silhouette resting, warm light",
+          "dayanak": "ÖZET c3–c8: Smithsonian «milk is not a component of any snake's diet»; Demir 2024: «ona gösterilen saygı sonucu bu uygulama gerçekleştirilir» (Kırgız uygulaması; 'bazı geleneklerde' çekincesi)"
+        }
+      ]
+    }
+  ],
   "ses_adi": "Puck",
-  "uslup": "Energetic, playful and friendly Turkish storyteller talking directly to one friend, fast lively pace, natural excitement and small surprises in the voice, native Istanbul Turkish accent, like a popular science Shorts narrator"
+  "uslup": "Energetic, playful and friendly Turkish storyteller talking directly to one friend, fast lively pace, natural excitement and small surprises in the voice, native Istanbul Turkish accent, like a popular science Shorts narrator",
+  "sabit_yorum": "Senin yörende yılana süt bırakma ya da ahırın iyesi inanışı var mı? Evet / Hayır"
 }
