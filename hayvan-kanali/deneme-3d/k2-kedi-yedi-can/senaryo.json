@@ -1,7 +1,7 @@
 {
   "dikey": true,
   "baslik": "Kedinin Gerçekten Yedi Canı mı Var? 🐈 #shorts",
-  "aciklama": "İçinden Bak: kedinin yedi canı olduğu söylenir. Biz sözü küçümsemiyoruz; kedinin düşerken ne yaptığına bakıyoruz. Bir araştırma, serbest düşen kedilerin yüksek hızlı fotoğraflarını anlatıyor: kafanın konumu hareketi gövdeye aktarıyor ve kedi ayakları üstüne dönebiliyor. Berlin'de bir üniversite kliniği yüksekten düşen bin yüz yirmi beş kediyi inceledi. Başka bir veteriner çalışmasında kedilerin çoğu sağ çıktı, ama hepsi değil; en sık görülen yaralar burun kanaması, damak kırığı ve göğüste hava birikmesiydi.\n\n#shorts #kedi #yedican #avludakikomşular",
+  "aciklama": "İçinden Bak: kedinin yedi canı olduğu söylenir. Biz sözü küçümsemiyoruz; kedinin düşerken ne yaptığına bakıyoruz. Bir araştırma, serbest düşen kedilerin yüksek hızlı fotoğraflarını anlatıyor: kafanın konumu hareketi gövdeye aktarıyor ve kedi ayakları üstüne dönebiliyor. Berlin'de bir üniversite kliniği yüksekten düşen bin yüz yirmi beş kediyi inceledi. Küçük bir hastane çalışmasında kedilerin çoğu sağ çıktı, ama hepsi değil. Veteriner literatüründe sık bildirilen yaralar burun kanaması, damak kırığı ve göğüs boşluğunda hava birikmesidir. Kedin yüksekten düştüyse veterinerine danış.\n\n#shorts #kedi #yedican #avludakikomşular",
   "etiketler": [
     "kedi yedi can",
     "kedinin yedi canı var mı",
@@ -12,8 +12,8 @@
     "shorts"
   ],
   "ust_yazi": [
-    "KEDİ HEP AYAĞI",
-    "ÜSTÜNE Mİ İNER?"
+    "KEDİ DÜŞERKEN",
+    "NE YAPAR?"
   ],
   "kanca": [
     "YEDİ CANLI",
@@ -37,9 +37,9 @@
       "ad": "Kedinin Gerçekten Yedi Canı mı Var? 🐈 #shorts",
       "cumleler": [
         {
-          "yazi": "Kedinin yedi canı var derler. Bilim bunun nedenini başka yerde buluyor.",
+          "yazi": "Kedinin yedi canı var derler. Gel, düşerken ne yaptığına bakalım.",
           "gorsel_fikri": "Close-up cat face looking at camera, seven tiny glowing paw icons orbiting above its head, 3D storybook",
-          "dayanak": "Deyim (halk sözü); bilgi iddiası yok. 'Nedenini başka yerde buluyor' c2–c3'e bağlanan merak vaadi."
+          "dayanak": "Deyim (halk sözü); bilgi iddiası yok. 'Gel, düşerken ne yaptığına bakalım' c2–c3'e bağlanan merak vaadi."
         },
         {
           "yazi": "Gerçek şu: kedin düşerken havada kendi kendine fizik dersi veriyor.",
@@ -47,7 +47,7 @@
           "dayanak": "Wang ve ark. 2019: «the self-righting maneuvers of free-falling cats have been captured using high-speed photography» | NOT: Espri ('fizik dersi'); bilgi kısmı: serbest düşen kedilerin kendini doğrultma hareketi."
         },
         {
-          "yazi": "Yüksek hızlı kameralara göre kafanın konumu hareketi gövdeye aktarıyor, kedi ayakları üstüne dönüyor.",
+          "yazi": "Yüksek hızlı kameralara göre kafanın konumu hareketi gövdeye aktarıyor ve kedi ayakları üstüne dönebiliyor.",
           "gorsel_fikri": "Slow-motion sequence of a cat twisting head first, then body, then paws down, stylized motion trails",
           "dayanak": "Wang ve ark. 2019: «The results demonstrated the crucial role of the cat’s head position in transferring momentum to the body, which facilitated axial rotation allowing the animal to land on its feet» | NOT: Makale bunu O'Leary ve Ravasio 1984'e atfediyor (giriş bölümü); 'yüksek hızlı fotoğraf' = high-speed photography."
         },
@@ -57,14 +57,14 @@
           "dayanak": "Candela Andrade ve ark. 2025: «This retrospective analysis included 1125 cases of cats treated for HRS at the Freie Universität Berlin’s small animal clinic between 2004 and 2013» | NOT: HRS = high-rise syndrome (yüksekten düşme sendromu); 'Freie Universität' = üniversite."
         },
         {
-          "yazi": "Başka bir çalışmada kedilerin çoğu hastaneden sağ çıktı, ama hepsi değil.",
+          "yazi": "Küçük bir hastane çalışmasında kedilerin çoğu hastaneden sağ çıktı, ama hepsi değil.",
           "gorsel_fikri": "A hospital-style bed with a calm cat wrapped in a blanket, gentle mood, no injury shown",
           "dayanak": "Swanstein ve ark. 2026: «The survival rate in the current study was excellent (86%), which is also similar to previous reports» | NOT: Kaynakta oran yüzde seksen altı (on dört kedi); metinde yüzde söylenmedi, 'çoğu sağ çıktı, hepsi değil' = yüzde yüzden az. Örnek küçük; kaynak 'önceki raporlarla benzer' diyor."
         },
         {
-          "yazi": "Yani yedi can yok: en sık yaralar burun kanaması, damak kırığı ve göğüste hava birikmesi.",
+          "yazi": "Yani yedi can yok: sık bildirilen yaralar burun kanaması, damak kırığı ve göğüs boşluğunda hava birikmesi.",
           "gorsel_fikri": "Simple medical-style icons (nose, mouth, chest) glowing softly around a calm cat, no gore, clean 3D",
-          "dayanak": "Swanstein ve ark. 2026: «with pneumothorax, epistaxis, and hard palate fracture as the most commonly reported injuries» | NOT: Pneumothorax = göğüste hava birikmesi; epistaxis = burun kanaması; hard palate fracture = damak kırığı (terimlerin Türkçe karşılığı standart tıp çevirisidir, kaynak yalnızca İngilizce terimi verir)."
+          "dayanak": "Swanstein ve ark. 2026: «with pneumothorax, epistaxis, and hard palate fracture as the most commonly reported injuries» | NOT: Pneumothorax = göğüs boşluğunda hava birikmesi; epistaxis = burun kanaması; hard palate fracture = damak kırığı (terimlerin Türkçe karşılığı standart tıp çevirisidir, kaynak yalnızca İngilizce terimi verir)."
         },
         {
           "yazi": "Senin kedin hiç havada dönüp ayakları üstüne indi mi?",

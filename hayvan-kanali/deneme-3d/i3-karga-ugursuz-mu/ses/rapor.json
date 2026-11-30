@@ -22,17 +22,19 @@
  },
  "003": {
   "yazi": "Zamanla uğursuzlukla da anılmış; ama olumlu bakış da sürmüş.",
-  "duyulan": "Zamanla uğursuzlukla dağınılmış ama olumlu bakışta sürmüş.",
-  "hata": 4,
-  "sure": 3.02,
-  "uygun": false
+  "duyulan": "zamanla uğursuzlukla da anılmış ama olumlu bakışta sürmüş.",
+  "hata": 2,
+  "sure": 3.4,
+  "uygun": false,
+  "tek_basina": true
  },
  "004": {
   "yazi": "Bir ansiklopedi sayfasına göre Avrupa leş kargası leş de yer, ama böcek, tohum ve kuruyemişle de beslenir.",
-  "duyulan": "Bir ansiklopedi sayfasına göre Avrupa leş kargası leş değer ama böcek, tohum ve kuru yemişle de beslenir.",
+  "duyulan": "Bir ansiklopedi sayfasına göre Avrupa leş kargası leşte yer ama böcek, tohum ve kur yemişle de beslenir.",
   "hata": 4,
-  "sure": 6.22,
-  "uygun": false
+  "sure": 5.2,
+  "uygun": false,
+  "tek_basina": true
  },
  "005": {
   "yazi": "Aynı Tatar araştırması, karganın leş yemesini de bu olumsuz anlamın nedenleri arasında sayıyor.",

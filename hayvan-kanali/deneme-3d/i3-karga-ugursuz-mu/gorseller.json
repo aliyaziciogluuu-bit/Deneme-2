@@ -2,27 +2,15 @@
  "stil": "Photorealistic nature documentary photograph, shot with a macro or telephoto lens, real-animal anatomy, natural fur or feathers, natural light, shallow depth of field with natural bokeh, calm natural color grading, vertical 9:16 composition with the main subject large. Not a cartoon, not cute, no big shiny eyes, no human facial expression, no 3D animation look. No text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no people.",
  "gorseller": [
   {
-   "ad": "g_karga_yuz",
-   "oran": "9:16",
-   "istem": "Close-up portrait of exactly one hooded crow (Corvus cornix: light ash-grey body and belly, glossy black head, throat, wings and tail, one stout black beak, dark brown eye, two wings, two legs) perched on a weathered wooden fence post, the face fills most of the frame, eye looking straight at the camera at the middle of the frame, ash-grey chest and glossy black head clearly visible, soft overcast morning light, blurred village road in the background. Only one bird. Head in the middle of the frame, empty space above the head.",
-   "not": "Gri karga: gri gövde, siyah baş/kanat, tek gaga, 2 kanat. Risk: tamamen siyah çizilmesi, fazla ayak/gaga. Kanca ve döngü sonu.",
-   "aday": 2,
-   "bas": [
-    0.5,
-    0.47,
-    0.62
-   ]
-  },
-  {
    "ad": "g_karga_dal",
    "oran": "9:16",
    "istem": "Side profile of exactly one hooded crow (Corvus cornix: light ash-grey body and belly, glossy black head, throat, wings and tail, one stout black beak, dark brown eye, two wings, two legs) on a fence post, full body visible, village dirt road and a distant stone house softly blurred behind, calm morning light. Only one bird. Head in the middle of the frame, empty space above the head.",
    "not": "Yan profil, tüm gövde. Risk: bacak/kuyruk sayısı.",
    "aday": 2,
    "bas": [
-    0.5,
-    0.4,
-    0.45
+    0.45,
+    0.305,
+    0.28
    ]
   },
   {
@@ -30,11 +18,11 @@
    "oran": "9:16",
    "istem": "Documentary shot of exactly one hooded crow (Corvus cornix: light ash-grey body and belly, glossy black head, throat, wings and tail, one stout black beak, dark brown eye, two wings, two legs) on the ground at a field edge pecking at a few seeds and a small beetle, a walnut lying beside it, bright daylight, shallow depth of field. No carcass, no blood, no dead animal. Only one bird. Head in the middle of the frame, empty space above the head.",
    "not": "Tohum/böcek/ceviz yiyen karga; leş-kan yok. Risk: kuş sayısı, yemin et gibi çıkması.",
-   "aday": 2,
+   "aday": 1,
    "bas": [
-    0.5,
-    0.5,
-    0.5
+    0.54,
+    0.355,
+    0.29
    ]
   },
   {
@@ -45,8 +33,8 @@
    "aday": 2,
    "bas": [
     0.5,
-    0.42,
-    0.5
+    0.46,
+    0.425
    ]
   }
  ]

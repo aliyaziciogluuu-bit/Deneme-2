@@ -1,0 +1,5 @@
+g_yilan_yuz: KABUL (aday 1; görsel denetçi 30 Kas) bas=[0.5, 0.51, 0.4]
+g_yilan_tas: KABUL (aday 2; görsel denetçi 30 Kas) bas=[0.53, 0.5, 0.46]
+g_ahir_inek: KABUL (aday 1; görsel denetçi 30 Kas) bas=[0.52, 0.42, 0.34]
+g_tas_sut: KABUL (aday 2; görsel denetçi 30 Kas) bas=yok
+30 Kas RET: g_koy_kapi → yeniden üretilmedi; çekimlerde g_koy_kapi→g_yilan_tas kadrajı

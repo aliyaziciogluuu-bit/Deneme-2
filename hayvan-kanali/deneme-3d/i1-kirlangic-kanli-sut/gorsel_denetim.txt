@@ -1,0 +1,4 @@
+g_kirlangic_yuz: KABUL (aday 2; görsel denetçi 30 Kas) bas=[0.5, 0.32, 0.26]
+g_cift_camur: KABUL (aday 2; görsel denetçi 30 Kas) bas=[0.59, 0.48, 0.44]
+g_yavru_yuva: KABUL (aday 2; görsel denetçi 30 Kas) bas=[0.53, 0.51, 0.45]
+30 Kas RET: g_yuva_sacak → yeniden üretilmedi; çekimlerde g_yuva_sacak→g_cift_camur kadrajı

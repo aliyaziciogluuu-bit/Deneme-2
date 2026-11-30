@@ -1,7 +1,7 @@
 {
   "dikey": true,
   "baslik": "Kara Kedi Gerçekten Uğursuz mu? 🐈‍⬛ #shorts",
-  "aciklama": "İçinden Bak: bir halk inanışı derlemesinde siyah kedi yolunu keserse uğursuzluk getireceği yazıyor. Biz inanışı küçümsemiyoruz; kara kedilere ne olduğuna bakıyoruz. Bir üniversite araştırması Kentucky'deki bir barınağa giren yaklaşık sekiz bin kediyi inceledi: kara kediler en az, beyaz kediler en çok sahiplenildi, ama araştırmacılar bu desteği zayıf buldu. Cadılar Bayramı'nın olduğu ekim ayında da tam siyah kedilerin sahiplenilmesi artmadı.\n\n#shorts #karakedi #halkinanışı #avludakikomşular",
+  "aciklama": "İçinden Bak: bir halk inanışı derlemesinde siyah kedi yolunu keserse uğursuzluk getireceği yazıyor. Biz inanışı küçümsemiyoruz; kara kedilere ne olduğuna bakıyoruz. Bir üniversite araştırması Kentucky'deki bir barınağa giren yaklaşık sekiz bin kediyi inceledi: kara kediler en az, beyaz kediler en çok sahiplenildi, ama araştırmacılar bu farkı küçük buldu. Cadılar Bayramı'nın olduğu ekim ayında da tam siyah kedilerin sahiplenilmesi artmadı.\n\n#shorts #karakedi #halkinanışı #avludakikomşular",
   "etiketler": [
     "kara kedi",
     "kara kedi uğursuz mu",
@@ -36,14 +36,14 @@
       "ad": "Kara Kedi Gerçekten Uğursuz mu? 🐈‍⬛ #shorts",
       "cumleler": [
         {
-          "yazi": "Kara kedi uğursuzluk getirir derler. Bilim başka bir şey söylüyor.",
+          "yazi": "Kara kedi uğursuzluk getirir derler. Gel, bir barınak verisine bakalım.",
           "gorsel_fikri": "Extreme close-up of a black cat face with glowing amber eyes looking straight into camera, village road behind, 3D storybook",
-          "dayanak": "Şişman ve Kipshidze 2019: «Siyah kedi yolunuzu keserse uğursuzluk getirir.» | NOT: Açılış: halk sözü (Şişman ve Kipshidze 2019 aynı sözü yazıyor); 'bilim başka bir şey söylüyor' ifadesi c5–c7'ye bağlanan merak vaadi."
+          "dayanak": "Şişman ve Kipshidze 2019: «Siyah kedi yolunuzu keserse uğursuzluk getirir.» | NOT: Açılış: halk sözü (Şişman ve Kipshidze 2019 aynı sözü yazıyor); 'Gel, bir barınak verisine bakalım' c5–c7'ye bağlanan merak vaadi."
         },
         {
-          "yazi": "Bir halk inanışı derlemesinde bu söz aynen geçiyor.",
+          "yazi": "Bir halk inanışı derlemesinde bu söz geçiyor.",
           "gorsel_fikri": "A stylized open book of folk beliefs, a black cat silhouette on the page, warm light",
-          "dayanak": "Şişman ve Kipshidze 2019: «Siyah kedi yolunuzu keserse uğursuzluk getirir.» | NOT: 'Aynen' ifadesi: kaynaktaki cümle 'yolunuzu', metin 'yolunu' diyor; anlam aynı."
+          "dayanak": "Şişman ve Kipshidze 2019: «Siyah kedi yolunuzu keserse uğursuzluk getirir.» | NOT: Bölge adı verilmedi; kaynak satırı Samsun/Tiflis ayrımı yapmıyor."
         },
         {
           "yazi": "Bir araştırma, ortaçağ Avrupası'nda kara kedilerin cadılarla anıldığını aktarıyor.",
@@ -51,7 +51,7 @@
           "dayanak": "Carini ve ark. 2020: «black cats were often associated with witches in medieval Europe»"
         },
         {
-          "yazi": "Dünyanın bazı yerlerinde kara kedi şans getirir sayılıyor.",
+          "yazi": "Bazı yerlerde kara kedi şans getirir sayılıyor.",
           "gorsel_fikri": "A black cat with a tiny golden clover beside it, cheerful warm colors",
           "dayanak": "Carini ve ark. 2020: «In some parts of the world, black cats are thought to bring good fortune»"
         },
@@ -62,9 +62,9 @@
           "dayanak": "Carini ve ark. 2020: «7983 cats that entered an urban public shelter in Kentucky, USA from 2010 through 2011» + Carini ve ark. 2020: «Department of Sociology, University of Louisville» | NOT: Yaklaşık sekiz bin = 7983. Sayı yazıyla ve 'yaklaşık' ile verildi."
         },
         {
-          "yazi": "Kara kediler en az, beyaz kediler en çok sahiplenildi; araştırmacılar desteği zayıf buldu.",
+          "yazi": "Kara kediler en az, beyaz kediler en çok sahiplenildi; ama araştırmacılar bu farkı küçük buldu.",
           "gorsel_fikri": "A scale-like bar, a black cat and a white cat side by side, small difference between them, soft",
-          "dayanak": "Carini ve ark. 2020: «black cats experienced the highest euthanasia and lowest adoption rates, while white cats had the lowest euthanasia and highest adoption rates» + Carini ve ark. 2020: «this study provides weak support for what has been termed» | NOT: Ötanazi oranı anlatılmadı; yalnızca sahiplenme yönü ve 'weak support' çekincesi söylendi."
+          "dayanak": "Carini ve ark. 2020: «black cats experienced the highest euthanasia and lowest adoption rates, while white cats had the lowest euthanasia and highest adoption rates» + Carini ve ark. 2020: «These patterns by color remained weak but significant» + Carini ve ark. 2020: «this study provides weak support for what has been termed» | NOT: Ötanazi oranı anlatılmadı; yalnızca sahiplenme yönü ve 'weak support' çekincesi söylendi."
         },
         {
           "yazi": "Cadılar Bayramı'nın olduğu ekim ayında bile tam siyah kedilerin sahiplenilmesi artmadı.",

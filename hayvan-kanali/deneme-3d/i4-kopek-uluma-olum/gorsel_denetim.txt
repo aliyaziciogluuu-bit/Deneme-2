@@ -1,0 +1,4 @@
+g_kopek_yuz: KABUL (aday 2; görsel denetçi 30 Kas) bas=[0.52, 0.36, 0.225]
+g_kopek_avlu: KABUL (aday 2; görsel denetçi 30 Kas) bas=[0.47, 0.68, 0.66]
+g_kurt_tepe: KABUL (aday 1; görsel denetçi 30 Kas) bas=[0.5, 0.56, 0.53]
+30 Kas RET: g_koy_ay → yeniden üretilmedi; çekimlerde g_koy_ay→g_kopek_avlu kadrajı

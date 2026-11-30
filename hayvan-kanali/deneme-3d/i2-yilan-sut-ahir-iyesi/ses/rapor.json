@@ -22,10 +22,11 @@
  },
  "003": {
   "yazi": "Bu geleneği küçümsemiyoruz.",
-  "duyulan": "Bu geleni hiç küçümsemiyoruz.",
-  "hata": 2,
-  "sure": 1.49,
-  "uygun": false
+  "duyulan": "Bu geleneği küçümsemiyoruz.",
+  "hata": 0,
+  "sure": 1.34,
+  "uygun": true,
+  "tek_basina": true
  },
  "004": {
   "yazi": "Ama Amerika'daki ulusal bir hayvanat bahçesinin sayfasına göre süt hiçbir yılanın besini değil; sayfa bütün yılanların etçil olduğunu yazıyor.",
