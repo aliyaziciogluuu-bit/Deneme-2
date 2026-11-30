@@ -1,0 +1,37 @@
+{
+ "000": {
+  "yazi": "Köpek ulursa ölüm mü olur?",
+  "duyulan": "Köpek olursa ölüm mü olur?",
+  "hata": 1,
+  "sure": 1.42,
+  "uygun": false
+ },
+ "001": {
+  "yazi": "Bir derlemeye göre Samsun yöresinde, ulumanın duyulduğu köyün karşısındaki köyde cenaze olacağına inanıldığı aktarılır.",
+  "duyulan": "Bir derlemeye göre Samsun yöresinde, Uluman'ın duyulduğu köyün karşısındaki köyde cenaze olacağına inanıldı aktarılır.",
+  "hata": 1,
+  "sure": 6.16,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Bir araştırmaya göre uluma, köpekgillerde uzaktan haberleşme çağrısıdır.",
+  "duyulan": "Bir araştırmaya göre uluma, köpeklilerde uzaktan haberleşme çağrısıdır.",
+  "hata": 1,
+  "sure": 4.22,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Kurtlarda uluma, sürü üyelerinin birbirini bulmasına yarar.",
+  "duyulan": "Kurtlarda uluma, sürü üyelerinin birbirini bulmasına yarar.",
+  "hata": 0,
+  "sure": 2.82,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Yani bu araştırma ulumayı ölüm haberi değil, köpekgillerde uzaktan haberleşme sinyali olarak anlatıyor.",
+  "duyulan": "Yani bu araştırma ulumayı ölüm haberi değil, köpekler de uzaktan haberleşme sinyali olarak anlatıyor.",
+  "hata": 2,
+  "sure": 5.5,
+  "uygun": false
+ }
+}
