@@ -1,3 +1,4 @@
 g_huni_cene: KABUL (aday 1; görsel denetçi 30 Kas) bas=[0.51, 0.47, 0.33]
 g_huni_karinca: KABUL (aday 1, şartlı; görsel denetçi 30 Kas) bas=[0.50, 0.41, 0.36]
 30 Kas RET: g_huni_yan_1/2 (gövde ve bacak görünüyor), g_huni_ust_1/2 (dipte memeli yüzü / göz deseni) → plandan çıktı; ilk/son çekim ve klip g_huni_cene, huni sahnesi g_huni_karinca kadrajı
+30 Kas kalite kontrol RET: g_huni_cene karikatür yüz (iri parlak gözler, gülümseme) → Kontext düzeltmesi: gözler küçük ve yanlarda, ağız çizgisi yok, çeneler aynı; patron kontrolü KABUL bas=[0.50, 0.46, 0.31]. Klip g_kum_firlat yeni görselden yeniden üretildi.
