@@ -1,0 +1,37 @@
+{
+ "000": {
+  "yazi": "Kırlangıç yuvasını bozanın yuvası mı bozulur?",
+  "duyulan": "Kırlangıç yuvasını bozanın yuvası mı bozulur?",
+  "hata": 0,
+  "sure": 1.96,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Bir derlemeye göre Samsun yöresinde, yuvayı bozanın kendi yuvasının bozulacağına inanıldığı aktarılır.",
+  "duyulan": "bir derlemeye göre Samsun yöresinde yuvayı bozanın kendi yuvasının bozulacağına inanıldığı aktarılır.",
+  "hata": 0,
+  "sure": 5.34,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Kır kırlangıcı çifti yuvayı birlikte, çamurdan yapar.",
+  "duyulan": "Kırkırlangıcı çifti, yuvayı birlikte çamurdan yapar.",
+  "hata": 0,
+  "sure": 3.19,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Yavrular uçmadan önce yaklaşık yirmi gün yuvada kalır.",
+  "duyulan": "Yavrular uçmadan önce yaklaşık 20 gün yuvada kalır.",
+  "hata": 0,
+  "sure": 2.68,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Yani o çamur yuva, kır kırlangıcı ailesinin yavru büyüttüğü evdir.",
+  "duyulan": "Yani o çamur yuva, kırk hırlangıcı ailesinin yavru büyüttüğü evdir.",
+  "hata": 1,
+  "sure": 3.74,
+  "uygun": true
+ }
+}

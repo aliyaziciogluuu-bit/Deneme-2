@@ -1,0 +1,58 @@
+{
+ "000": {
+  "yazi": "Yılan için bırakılan sütü içer mi?",
+  "duyulan": "yılan için bırakılan sütü içer mi?",
+  "hata": 0,
+  "sure": 1.7,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Bir DergiPark makalesine göre Rize'de ahırın iyesinin taçlı karayılan olduğuna inanılır.",
+  "duyulan": "Bir dergi park makalesine göre Rize'de Ahır'ın iyesinin taçlı kara yılan olduğuna inanılır.",
+  "hata": 0,
+  "sure": 4.78,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Aynı makaleye göre bu yılan için ahır duvarında, bir taşın içine süt bırakılır.",
+  "duyulan": "Aynı makaleye göre bu yılan için ağır duvarında bir taşın içine süt bırakılır.",
+  "hata": 1,
+  "sure": 3.68,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Bu geleneği küçümsemiyoruz.",
+  "duyulan": "Bu geleni hiç küçümsemiyoruz.",
+  "hata": 2,
+  "sure": 1.49,
+  "uygun": false
+ },
+ "004": {
+  "yazi": "Ama Amerika'daki ulusal bir hayvanat bahçesinin sayfasına göre süt hiçbir yılanın besini değil; sayfa bütün yılanların etçil olduğunu yazıyor.",
+  "duyulan": "Ama Amerika'daki ulusal bir hayvanat bahçesinin sayfasına göre süt hiçbir yılanın besini değil, sayfa bütün yılanların etçili olduğunu yazıyor.",
+  "hata": 1,
+  "sure": 7.2,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Aynı makale, Kırgızlar arasında eve giren yılanı dışarı çıkarmak için üzerine süt ya da kımız serpildiğini aktarıyor.",
+  "duyulan": "Aynı makale Kırgızlılar arasında eve giren yılanı dışarı çıkarmak için üzerine süt ya da kımız serpildiğini aktarıyor.",
+  "hata": 1,
+  "sure": 6.02,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Bu uygulamanın anlamı şöyle aktarılıyor: niyetimiz süt gibi temiz, sen de bize zarar verme.",
+  "duyulan": "Bu uygulamanın anlamı şöyle aktarılıyor. Niyetimiz süt gibi temiz, sen de bize zarar verme.",
+  "hata": 0,
+  "sure": 4.8,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Yani Kırgız uygulamasında süt, yemek diye değil, saygı ve iyi niyet göstermek için serpiliyor.",
+  "duyulan": "Yani Kırgız uygulamasında süt yemek diye değil saygı ve iyi niyet göstermek için serpiliyor.",
+  "hata": 0,
+  "sure": 4.84,
+  "uygun": true
+ }
+}

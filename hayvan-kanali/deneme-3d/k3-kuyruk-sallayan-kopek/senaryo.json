@@ -1,0 +1,79 @@
+{
+  "dikey": true,
+  "baslik": "Kuyruk Sallayan Köpek Her Zaman Mutlu mu? 🐕 #shorts",
+  "aciklama": "İçinden Bak: kuyruk sallayan köpek mutludur diye düşünürüz. Biz bu düşünceyi küçümsemiyoruz; kuyruğun hangi yana sallandığına bakıyoruz. Bir derlemeye göre köpek sahibini görünce kuyruğunu daha çok kendi sağına, baskın bir köpeği görünce daha çok kendi soluna sallıyor. Başka bir çalışmada sola sallanan kuyruğu izleyen köpekler daha tedirgin davrandı. Laboratuvarda yabancıyla üç gün vakit geçiren köpeklerde sola sallama azaldı, sağa sallama arttı. Bu bilgiler tek başına köpeğin niyetini kanıtlamaz.\n\n#shorts #köpek #kuyruk #avludakikomşular",
+  "etiketler": [
+    "köpek kuyruk sallama",
+    "köpek kuyruğunu sallıyorsa mutlu mu",
+    "köpek kuyruk sağa sola",
+    "köpek davranışı",
+    "köpek duyguları",
+    "shorts"
+  ],
+  "ust_yazi": [
+    "SAĞA MI SOLA MI",
+    "SALLIYOR?"
+  ],
+  "kanca": [
+    "KUYRUK SALLAMAK",
+    "MUTLULUK MU?"
+  ],
+  "kapsam": "Konu: Quaranta ve ark. 2007 (Current Biology). Özgün makale bu oturumda açılamadı (yayıncı sitesi erişime kapalı); bu yüzden bilgi, makaleyi ve 2013 tamamlayıcı çalışmayı aktaran açık erişimli iki makaleden (Rogers 2023, Ren ve ark. 2022) alındı ve metinde 'bilim insanları ölçtü', 'bir derlemeye göre' gibi çekinceli verildi. 'Sağ/sol' köpeğin kendi sağı ve solu. Ren ve ark. 2022 yabancıya sallamada yön değişimini gösteriyor; bu, 'sola = kötü' kuralını mutlaklaştırmamak için metne alındı. Kuyruk sallamanın bir ipucu olduğu, kesin hüküm vermediği vurgulandı. Isırma/güvenlik ya da sağlık tavsiyesi yok. Sayı: yalnız 'üç gün' (kaynaktaki gibi).",
+  "kaynaklar": [
+    "Quaranta A., Siniscalchi M., Vallortigara G. (2007) Asymmetric tail-wagging responses by dogs to different emotive stimuli, Current Biology 17(6):R199–R201: doi.org/10.1016/j.cub.2007.02.008 (bu metinde Rogers 2023 ve Ren ve ark. 2022'nin aktarımıyla; Siniscalchi M., Lusito R., Vallortigara G., Quaranta A. (2013) Seeing left- or right-asymmetric tail wagging produces different emotional responses in dogs, Current Biology 23:2279–2282: doi.org/10.1016/j.cub.2013.09.027, yine Rogers 2023'ün aktarımıyla)",
+    "Rogers L.J. (2023) Knowledge of lateralized brain function can contribute to animal welfare, Frontiers in Veterinary Science 10:1242906: doi.org/10.3389/fvets.2023.1242906 ; pmc.ncbi.nlm.nih.gov/articles/PMC10436595/",
+    "Ren W., Wei P., Yu S., Zhang Y.Q. (2022) Left-right asymmetry and attractor-like dynamics of dog's tail wagging during dog-human interactions, iScience 25(8):104747: doi.org/10.1016/j.isci.2022.104747 ; pmc.ncbi.nlm.nih.gov/articles/PMC9356099/"
+  ],
+  "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "altyazi_stili": "kelime",
+  "ses_tarzi": "puck_enerjik",
+  "muzik": "lyria_merak",
+  "ilk_kare": "Yakın plan: gülümseyen gibi görünen bir köpeğin yüzü ekranın büyük bölümünü dolduruyor, göz kameraya bakıyor; arkada bulanık bir bahçe ve sallanan kuyruk ucu (3D, sıcak ışık).",
+  "tur": "inanis",
+  "seri": "A",
+  "sahneler": [
+    {
+      "ad": "Kuyruk Sallayan Köpek Her Zaman Mutlu mu? 🐕 #shorts",
+      "cumleler": [
+        {
+          "yazi": "Köpek kuyruk sallıyorsa mutludur sanıyorsun. Aslında sallama yönü bile bir şey söylüyor.",
+          "gorsel_fikri": "Extreme close-up of a friendly dog face looking at camera, wagging tail tip blurred in the background",
+          "dayanak": "Rogers 2023: «A greater angle of tail wagging to the dog's left side reflects the use of the right hemisphere» | NOT: Açılış iddiası c2–c4'te ayrıntılanıyor."
+        },
+        {
+          "yazi": "Gerçek şu: bilim insanları ölçtü; köpek sahibini görünce kuyruğunu daha çok kendi sağına sallıyor.",
+          "gorsel_fikri": "Dog sees its owner (stylized, no face) and tail swings to its own right side, arrow overlay, warm 3D",
+          "dayanak": "Rogers 2023: «wagging the tail to a greater angle on the right side (the use of the left hemisphere) occurs when a dog sees its owner (positive response)» | NOT: Rogers bunu Quaranta ve ark. 2007'ye (kaynakça 66) bağlıyor."
+        },
+        {
+          "yazi": "Baskın bir köpek görünce kuyruk daha çok kendi soluna gidiyor.",
+          "gorsel_fikri": "A bigger dog silhouette ahead, the first dog's tail swings to its own left side, arrow overlay",
+          "dayanak": "Rogers 2023: «A greater angle of tail wagging to the dog's left side reflects the use of the right hemisphere and this occurs when dogs see a dominant conspecific (negative response)» | NOT: 'Dominant conspecific' = baskın (aynı türden) köpek. Rogers bunu Quaranta ve ark. 2007'ye bağlıyor."
+        },
+        {
+          "yazi": "Başka bir çalışmada, sola sallanan kuyruğu izleyen köpekler daha tedirgin davrandı.",
+          "gorsel_fikri": "A dog watches another dog's tail swing left, looks slightly uneasy, ears back, gentle 3D",
+          "dayanak": "Rogers 2023: «Dogs attend to and respond to tail wagging by conspecifics, as shown by increased anxious behavior when a dog sees another dog wagging its tail to its left side» | NOT: Rogers bunu Siniscalchi ve ark. 2013'e (kaynakça 67) bağlıyor."
+        },
+        {
+          "yazi": "Laboratuvarda yabancıyla üç gün vakit geçiren köpeklerde sola sallama azaldı, sağa sallama arttı.",
+          "gorsel_fikri": "Day counter flips to three while a dog and a stylized stranger (no face) get used to each other, tail arrow turns from left to right",
+          "dayanak": "Ren ve ark. 2022: «laboratory Beagles exhibited left-sided bias or no bias in tail wagging when faced with the unfamiliar experimenter on the first day, but the left-sided bias significantly decreased and converted to right-sided bias within 3 days of dog-human interactions» | NOT: Beagle köpekleri; metinde cins adı verilmedi, 'bütün köpekler' demedik: 'laboratuvarda yabancıyla vakit geçiren köpeklerde' denildi."
+        },
+        {
+          "yazi": "Yani her sallama \"hoş geldin\" demek değil; bazen \"bu da kim?\" demek.",
+          "gorsel_fikri": "Dog tail wags with a speech bubble 'who is this?' replaced by a neutral question mark glyph (no text), playful",
+          "dayanak": "Espri; c3 ve c5'teki bilgiye dayanan yorum."
+        },
+        {
+          "yazi": "Senin köpeğin seni görünce hangi yana sallıyor?",
+          "gorsel_fikri": "Dog runs toward the camera wagging, loop to the first frame",
+          "dayanak": "Yorum sorusu; bilgi iddiası yok."
+        }
+      ]
+    }
+  ],
+  "ses_adi": "Puck",
+  "uslup": "Energetic, playful and friendly Turkish storyteller talking directly to one friend, fast lively pace, natural excitement and small surprises in the voice, native Istanbul Turkish accent, like a popular science Shorts narrator",
+  "sabit_yorum": "Senin köpeğin seni görünce kuyruğunu hangi yana sallıyor? Sağ / Sol / Ortada"
+}

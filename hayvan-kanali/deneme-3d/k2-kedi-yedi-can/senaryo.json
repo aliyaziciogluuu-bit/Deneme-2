@@ -1,0 +1,80 @@
+{
+  "dikey": true,
+  "baslik": "Kedinin Gerçekten Yedi Canı mı Var? 🐈 #shorts",
+  "aciklama": "İçinden Bak: kedinin yedi canı olduğu söylenir. Biz sözü küçümsemiyoruz; kedinin düşerken ne yaptığına bakıyoruz. Bir araştırma, serbest düşen kedilerin yüksek hızlı fotoğraflarını anlatıyor: kafanın konumu hareketi gövdeye aktarıyor ve kedi ayakları üstüne dönebiliyor. Berlin'de bir üniversite kliniği yüksekten düşen bin yüz yirmi beş kediyi inceledi. Başka bir veteriner çalışmasında kedilerin çoğu sağ çıktı, ama hepsi değil; en sık görülen yaralar burun kanaması, damak kırığı ve göğüste hava birikmesiydi.\n\n#shorts #kedi #yedican #avludakikomşular",
+  "etiketler": [
+    "kedi yedi can",
+    "kedinin yedi canı var mı",
+    "kedi neden ayağı üstüne düşer",
+    "kedi doğrulma refleksi",
+    "kedi yüksekten düşme",
+    "kedi efsaneleri",
+    "shorts"
+  ],
+  "ust_yazi": [
+    "KEDİ HEP AYAĞI",
+    "ÜSTÜNE Mİ İNER?"
+  ],
+  "kanca": [
+    "YEDİ CANLI",
+    "KEDİ GERÇEK Mİ?"
+  ],
+  "kapsam": "Üç bağımsız kaynak: doğrulama refleksinin mekanizması (Wang ve ark. 2019, O'Leary ve Ravasio 1984'ü aktarıyor), Berlin kliniği düşme vakaları (Candela Andrade ve ark. 2025) ve yaralanma/hayatta kalma özeti (Swanstein ve ark. 2026, on dört kedi, küçük örnek: metin yalnızca 'çoğu sağ çıktı, hepsi değil' diyor, yüzde vermedi). 'Yedi can' deyiminin kökeni bu metinde anlatılmadı (kaynak yok). Yükseklik-yaralanma ilişkisi kaynaklar arasında tutarsız olduğu için ('yüksekten düşen daha az yaralanır' gibi) hiçbir yükseklik iddiası yok. Pencere güvenliği ya da sağlık tavsiyesi yok. Sayı: yalnız 'bin yüz yirmi beş' (1125 vaka, kaynaktaki gibi).",
+  "kaynaklar": [
+    "Wang M., Song Y., Valentin S., Baker J.S., Gu Y. (2019) Kinetic analysis of felines landing from different heights, PeerJ 7:e8007: doi.org/10.7717/peerj.8007 ; pmc.ncbi.nlm.nih.gov/articles/PMC6857581/ (giriş bölümünde O'Leary ve Ravasio 1984'ü aktarır)",
+    "Candela Andrade M., Slunsky P., Nerlich A., Aguilera-Rojas M., Brunnberg L. (2025) High-rise syndrome in cats (part 1): epidemiology and risk factors, J Feline Med Surg 27(5):1098612X251334091: doi.org/10.1177/1098612X251334091 ; pmc.ncbi.nlm.nih.gov/articles/PMC12126638/",
+    "Swanstein H.K.J., Gommeren K., Langhorn R., Boysen S. (2026) Point-of-Care Ultrasound and Clinical Findings in 14 Cats With High-Rise Syndrome, J Vet Emerg Crit Care 36(3):384–390: doi.org/10.1111/vec.70119 ; pmc.ncbi.nlm.nih.gov/articles/PMC13350497/"
+  ],
+  "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "altyazi_stili": "kelime",
+  "ses_tarzi": "puck_enerjik",
+  "muzik": "lyria_merak",
+  "ilk_kare": "Yakın plan: kedi yüzü ekranın büyük bölümünü dolduruyor, gözler kameraya bakıyor; arkada gökyüzü ve havada hafif ters bir poz izlenimi (3D, sıcak ışık).",
+  "tur": "inanis",
+  "seri": "A",
+  "sahneler": [
+    {
+      "ad": "Kedinin Gerçekten Yedi Canı mı Var? 🐈 #shorts",
+      "cumleler": [
+        {
+          "yazi": "Kedinin yedi canı var derler. Bilim bunun nedenini başka yerde buluyor.",
+          "gorsel_fikri": "Close-up cat face looking at camera, seven tiny glowing paw icons orbiting above its head, 3D storybook",
+          "dayanak": "Deyim (halk sözü); bilgi iddiası yok. 'Nedenini başka yerde buluyor' c2–c3'e bağlanan merak vaadi."
+        },
+        {
+          "yazi": "Gerçek şu: kedin düşerken havada kendi kendine fizik dersi veriyor.",
+          "gorsel_fikri": "Cat tumbling in mid-air against sky, a tiny chalkboard with arrows beside it, playful 3D",
+          "dayanak": "Wang ve ark. 2019: «the self-righting maneuvers of free-falling cats have been captured using high-speed photography» | NOT: Espri ('fizik dersi'); bilgi kısmı: serbest düşen kedilerin kendini doğrultma hareketi."
+        },
+        {
+          "yazi": "Yüksek hızlı kameralara göre kafanın konumu hareketi gövdeye aktarıyor, kedi ayakları üstüne dönüyor.",
+          "gorsel_fikri": "Slow-motion sequence of a cat twisting head first, then body, then paws down, stylized motion trails",
+          "dayanak": "Wang ve ark. 2019: «The results demonstrated the crucial role of the cat’s head position in transferring momentum to the body, which facilitated axial rotation allowing the animal to land on its feet» | NOT: Makale bunu O'Leary ve Ravasio 1984'e atfediyor (giriş bölümü); 'yüksek hızlı fotoğraf' = high-speed photography."
+        },
+        {
+          "yazi": "Bir üniversite kliniği, yüksekten düşen bin yüz yirmi beş kediyi inceledi.",
+          "gorsel_fikri": "Veterinary clinic folder stack with a cat silhouette on top, soft light, neutral",
+          "dayanak": "Candela Andrade ve ark. 2025: «This retrospective analysis included 1125 cases of cats treated for HRS at the Freie Universität Berlin’s small animal clinic between 2004 and 2013» | NOT: HRS = high-rise syndrome (yüksekten düşme sendromu); 'Freie Universität' = üniversite."
+        },
+        {
+          "yazi": "Başka bir çalışmada kedilerin çoğu hastaneden sağ çıktı, ama hepsi değil.",
+          "gorsel_fikri": "A hospital-style bed with a calm cat wrapped in a blanket, gentle mood, no injury shown",
+          "dayanak": "Swanstein ve ark. 2026: «The survival rate in the current study was excellent (86%), which is also similar to previous reports» | NOT: Kaynakta oran yüzde seksen altı (on dört kedi); metinde yüzde söylenmedi, 'çoğu sağ çıktı, hepsi değil' = yüzde yüzden az. Örnek küçük; kaynak 'önceki raporlarla benzer' diyor."
+        },
+        {
+          "yazi": "Yani yedi can yok: en sık yaralar burun kanaması, damak kırığı ve göğüste hava birikmesi.",
+          "gorsel_fikri": "Simple medical-style icons (nose, mouth, chest) glowing softly around a calm cat, no gore, clean 3D",
+          "dayanak": "Swanstein ve ark. 2026: «with pneumothorax, epistaxis, and hard palate fracture as the most commonly reported injuries» | NOT: Pneumothorax = göğüste hava birikmesi; epistaxis = burun kanaması; hard palate fracture = damak kırığı (terimlerin Türkçe karşılığı standart tıp çevirisidir, kaynak yalnızca İngilizce terimi verir)."
+        },
+        {
+          "yazi": "Senin kedin hiç havada dönüp ayakları üstüne indi mi?",
+          "gorsel_fikri": "Cat lands on its paws on a soft rug, looks into the camera, loop to the first frame",
+          "dayanak": "Yorum sorusu; bilgi iddiası yok."
+        }
+      ]
+    }
+  ],
+  "ses_adi": "Puck",
+  "uslup": "Energetic, playful and friendly Turkish storyteller talking directly to one friend, fast lively pace, natural excitement and small surprises in the voice, native Istanbul Turkish accent, like a popular science Shorts narrator",
+  "sabit_yorum": "Senin kedin hiç yüksekten düşüp ayakları üstüne indi mi? Evet / Hayır"
+}
