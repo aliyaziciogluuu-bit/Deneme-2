@@ -1,0 +1,44 @@
+{
+ "000": {
+  "yazi": "Bir araştırmada koyunlar, ekrandaki insan fotoğraflarını tanıdı.",
+  "duyulan": "Bir araştırmada koyunlar ekrandaki insan fotoğraflarını tanıdı.",
+  "hata": 0,
+  "sure": 3.26,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Sekiz koyun, dört ünlünün fotoğrafını ekranda tanımayı öğrendi.",
+  "duyulan": "Sekiz koyun dört tümdünün fotoğrafını ekranda tanımayı öğrendi.",
+  "hata": 1,
+  "sure": 3.24,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Yüzler sola ya da sağa dönük gösterilince başarıları düştü, ama yine rastgele seçimin üstünde kaldı.",
+  "duyulan": "Yüzler sola ya da sağa dönük gösterilince başarıları düştü ama yine rastgele seçimin üstünde kaldı.",
+  "hata": 0,
+  "sure": 5.78,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Bakıcılarından birinin fotoğrafını iki seçenek arasından denemelerin yaklaşık yüzde yetmiş ikisinde seçtiler.",
+  "duyulan": "Bakıcılarından birinin fotoğrafını iki seçenek arasından denemelerin yaklaşık yüzde yetmiş ikisinde seçtiler.",
+  "hata": 0,
+  "sure": 6.0,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Rastgele seçimde bu oran yüzde elli olurdu.",
+  "duyulan": "Rastgele seçiminde bu oran %50 olurdu.",
+  "hata": 1,
+  "sure": 2.14,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Yani bu araştırmaya göre koyunlar, fotoğraftaki insan yüzlerini ayırt edebiliyor.",
+  "duyulan": "Yani bu araştırmaya göre koyunlar fotoğraftaki insan yüzlerini ayırt edebiliyor.",
+  "hata": 0,
+  "sure": 4.58,
+  "uygun": true
+ }
+}

@@ -1,6 +1,6 @@
 # Üretim panosu – Avludaki Komşular
 
-Güncelleme: 29.11.2026 06:48 (`python3 pano.py`)
+Güncelleme: 30.11.2026 06:49 (`python3 pano.py`)
 
 | Video | Bekleyen istasyon | Ayrıntı |
 |---|---|---|

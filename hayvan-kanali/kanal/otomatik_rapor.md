@@ -1,6 +1,6 @@
-# Otomatik bekçi raporu – 29.11.2026 06:44
+# Otomatik bekçi raporu – 30.11.2026 06:46
 
-Boş disk: 7.3 GB
+Boş disk: 3.0 GB (HATA: en az 7 GB)
 
 ### 00-fragman
 - Temiz.
@@ -33,7 +33,6 @@ Boş disk: 7.3 GB
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 06-karga
-- UYARI: kaynak açılamıyor (HTTP 301): https://www.digital.lib.washington.edu/researchworks/handle/1773/33178 — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 07-kirlangic
@@ -53,6 +52,7 @@ Boş disk: 7.3 GB
 
 ### 10-semender
 - UYARI: kaynak açılamıyor (HTTP 302): https://www.doi.org/10.34083/akaded.1024301 — açılamayan kaynak listede kalmaz
+- UYARI: kaynak açılamıyor (HTTP 429): https://www.en.wikipedia.org/wiki/Near_Eastern_fire_salamander — açılamayan kaynak listede kalmaz
 - YAPILACAK: uzun: video, kaynaklarından eski (27.11 10:57) → yeniden üretilmeli
 
 ### 11-bahce-yilani
@@ -71,5 +71,5 @@ Boş disk: 7.3 GB
 - UYARI: kaynak açılamıyor (HTTP 404): https://www.doi.org/10.33706/jemcr.1614170 — açılamayan kaynak listede kalmaz
 
 ### 15-kis-derlemesi
-- UYARI: kaynak açılamıyor (HTTP 404): https://www.doi.org/10.59838/etoxec.1609886 — açılamayan kaynak listede kalmaz
+- YAPILACAK: uzun: video, kaynaklarından eski (28.11 20:52) → yeniden üretilmeli
 
