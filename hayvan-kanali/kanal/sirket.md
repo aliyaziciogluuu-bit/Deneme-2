@@ -218,3 +218,4 @@ Kaynak: kanal/kucuk_kanallar_2026-11-26.md (vidIQ).
 - Bütçe: Aralık 60 $ sınırı; ek yükleme bakiye 15 $ altına inerse.
 - Sıklık: kanal sahibi günde 4–5 Shorts'a açık. Ekip önerisi: ilk hafta (29 Kas–5 Ara) günde en fazla 2; Shorts başına medyan görüntüleme düşmüyorsa 6 Ara'dan itibaren günde 3–4'e çıkılır. Kısıt: bütçe (gerçekçi Shorts ≈2 $/adet; günde 4 = ≈240 $/ay) ve "seri üretim" izlenimi.
 - Yeni gerçekçi Shorts konu kuyruğu ve ölçüm eşikleri: kanal/buyume_plani_v2.md.
+- 30 Kasım kanal sahibi kararı: '3. paketi üret, evet' — gerçekçi paket 3 (g9–g12, ≈3 $) kalan krediyle üretilecek; ek kredi yüklemesi yok. Aday konular: karga yüz tanıma, tavuk-dinozor, kedi zifiri karanlık, sıçan gıdıklanma.
