@@ -48,3 +48,4 @@ Kanal sahibi: "Tiktok hesabı olabilir", "Instagramda olabilir". Aynı Shorts vi
 - 30 Kasım: TikTok/Instagram sırası değişti — yeni kanca kapaklı "Avludaki Gizli Dünyalar" önce: 1 Ara salyangoz, 2 Ara karınca aslanı, 3 Ara tırtıl arısı, 4 Ara cırcır-solucan; sonra köpek, sivrisinek, yarasa, kirpi.
 - 30 Kasım ~19:05: salyangoz-parazit (kanca kapaklı, Avludaki Gizli Dünyalar #1) TikTok ve Instagram'da paylaşıldı. Karşılaştırma: sağır yılan (eski tarz) IG 154 görüntüleme, ort. 9 sn, geçme %53,1; TikTok 207.
 - 30 Kasım 20:58: TikTok — salyangoz-parazit (kanca kapaklı, ~19:05) yaklaşık 2 saatte 166 görüntüleme; sağır yılan (eski tarz, gece) ~24 saatte 314. Profil 14 beğeni, 0 takipçi.
+- 30 Kasım: TikTok ad alanı 7 gün kilitli (yeni hesap); ~7 Ara'da 'Avludaki Komşular' yapılacak. Instagram ad alanı da kilitli. TikTok 'Sosyal' (YouTube bağlantısı) bölümü yeni hesapta görünmüyor; birkaç gün sonra tekrar bakılacak.
