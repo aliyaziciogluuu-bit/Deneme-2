@@ -1,0 +1,23 @@
+# PC'deki Claude için tek komut (30 Kasım, en güncel — öncekilerin yerine geçer)
+
+```
+Google Drive → Avludaki Komşular → teslim içinden DÖRT klasör indir:
+  "3d-gercekci-2-3-kanca" (45 dosya), "4-gizli-dunyalar" (21), "5-halk-inanisi-v2" (22), "6-kedi-kopek" (27).
+  KULLANMA: "3d-gercekci-2", "3d-gercekci-3", "5-halk-inanisi" (eski sürümler).
+1) Her klasörde: powershell -ExecutionPolicy Bypass -File BIRLESTIR.ps1 → toplam 20 mp4, her birinde SHA-256 "tamam".
+2) Her klasördeki YUKLEME_LISTESI.txt'ye göre 20 Shorts'u YouTube Studio'ya yükle. Başlık/açıklama/etiket aynı adlı -yukleme.txt'den.
+   Kitle: çocuklara özel değil. "Değiştirilmiş veya yapay içerik": Evet. Görünürlük → Planla (İstanbul saati). ASLA "Şimdi yayınla".
+   3d-gercekci-2-3-kanca (16:00): kedi-tatli 10 Ara · ari-kis 11 · guvercin-bas 13 · horoz-saat 14 · kedi-goz 16 · koyun-yuz 17 · tavuk-dinozor 18 · sican-gidik 20 Ara
+   4-gizli-dunyalar (21:00): salyangoz-parazit 3 Ara · karinca-aslani 4 · tirtil-arisi 5 · cirkir-solucan 6 Ara
+     → bugün 2 Aralık'tan SONRAYSA bu dördü: 21, 23, 24, 25 Aralık 16:00.
+   5-halk-inanisi-v2 (21:00): kopek-uluma 7 Ara · karga-ugursuz 8 · kirlangic-yuva 9 · yilan-sut 10 Ara
+   6-kedi-kopek (21:00): kara-kedi 11 Ara · kopek-sirlar 12 · kedi-yedi-can 13 · kuyruk-sallama 14 Ara
+     → 5 ve 6'da tarih geçmişse: aynı sırayla, başka 21:00 videosu olmayan ilk boş günlere 21:00.
+   Her birinden sonra tarih/saati ekranda doğrula. Başka planlı videolara dokunma, hiçbir şeyi silme.
+3) Ek işler (yapılmadıysa):
+   a) Kış derlemesi (26 Ara) açıklamasında "doi.org/10.59838/etoxec.1609886" varsa → "dergipark.org.tr/en/pub/etoxec/article/1609886".
+   b) 6–9 Ara 16:00 gerçekçi Shorts açıklamalarında "açıldı", "ağ kısıtı" gibi ekip notu varsa sil.
+   c) İki baykuş Shorts'unda (uğursuz mu, başını çevirir mi) "İlgili video" = baykuş uzun videosu.
+   d) "Yarasaya Asla Çıplak Elle Dokunma!" hâlâ Herkese açıksa → "Liste dışı" (silme yok).
+4) Kısa rapor: 20 Shorts'un planlı tarih/saatleri + 3a–3d durumu. Sonra indirilen klasörleri silebilirsin (yüklenenleri değil).
+```
