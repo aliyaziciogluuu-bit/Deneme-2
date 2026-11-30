@@ -1,0 +1,53 @@
+{
+ "stil": "Photorealistic nature documentary photograph, shot with a macro or telephoto lens, real-animal anatomy, natural fur or feathers, natural light, shallow depth of field with natural bokeh, calm natural color grading, vertical 9:16 composition with the main subject large. Not a cartoon, not cute, no big shiny eyes, no human facial expression, no 3D animation look. No text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no human faces.",
+ "gorseller": [
+  {
+   "ad": "g_kopek_egik",
+   "oran": "9:16",
+   "istem": "Close-up portrait of exactly one medium-sized mixed-breed dog (tan and white fur, dark brown eyes, two folded ears, four legs, one tail) with its head tilted to one side, the face fills about 65% of the frame, eyes looking straight at the camera, curious expression, soft warm indoor light. Eyes at 45% of the frame height, empty blurred background above the head. Only one dog. Absolutely no text, no watermark, no logo in any corner.",
+   "not": "Başı yana eğik köpek; 2 kulak, koyu göz. Risk: fazla kulak, göz kayması. Kanca ve döngü sonu.",
+   "aday": 2,
+   "bas": [
+    0.5,
+    0.5,
+    0.7
+   ]
+  },
+  {
+   "ad": "g_kopek_yuz",
+   "oran": "9:16",
+   "istem": "Close-up portrait of exactly one medium-sized mixed-breed dog (tan and white fur, dark brown eyes, two folded ears, four legs, one tail) with head straight and level, ears relaxed, mouth closed, the face fills about 65% of the frame, eyes looking straight at the camera, soft warm indoor light. Eyes at 45% of the frame height, empty blurred background above the head. Only one dog. Absolutely no text, no watermark, no logo in any corner.",
+   "not": "Düz bakan köpek; klip kaynağı (baş eğme). Risk: göz/kulak sayısı.",
+   "aday": 2,
+   "bas": [
+    0.5,
+    0.5,
+    0.7
+   ]
+  },
+  {
+   "ad": "g_kopek_pelus",
+   "oran": "9:16",
+   "istem": "Living room floor, eye-level: exactly one real medium-sized mixed-breed dog (tan and white fur, dark brown eyes, two folded ears, four legs, one tail) sits looking at the camera next to a realistic beige plush toy dog of similar size sitting beside it (clearly a stuffed toy with fabric seams and button eyes), side by side. Exactly one real dog and one plush toy. Absolutely no text, no watermark, no logo in any corner.",
+   "not": "Gerçek köpek + peluş köpek yan yana. Risk: ikisinin birleşmesi, peluşun gerçek görünmesi/3. köpek.",
+   "aday": 2,
+   "bas": [
+    0.4,
+    0.55,
+    0.5
+   ]
+  },
+  {
+   "ad": "g_kopek_oyuncak",
+   "oran": "9:16",
+   "istem": "Living room floor, eye-level wide shot: exactly one medium-sized mixed-breed dog (tan and white fur, dark brown eyes, two folded ears, four legs, one tail) sits with its head tilted attentively, three colorful soft toys (a rope, a ball, a plush duck) on the rug in front of it, soft warm light, blurred room. Only one dog, four legs, one tail. Absolutely no text, no watermark, no logo in any corner.",
+   "not": "Başı eğik köpek, önünde 3 oyuncak. Risk: bacak/kuyruk, oyuncak sayısı.",
+   "aday": 2,
+   "bas": [
+    0.5,
+    0.55,
+    0.5
+   ]
+  }
+ ]
+}

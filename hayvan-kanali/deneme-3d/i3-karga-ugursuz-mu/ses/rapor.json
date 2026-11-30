@@ -29,11 +29,11 @@
   "tek_basina": true
  },
  "004": {
-  "yazi": "Bir ansiklopedi sayfasına göre Avrupa leş kargası leş de yer, ama böcek, tohum ve kuruyemişle de beslenir.",
-  "duyulan": "Bir ansiklopedi sayfasına göre Avrupa leş kargası leşte yer ama böcek, tohum ve kur yemişle de beslenir.",
-  "hata": 4,
-  "sure": 5.2,
-  "uygun": false,
+  "yazi": "Bir ansiklopedi sayfasına göre Avrupa leş kargası leşin yanında böcek, tohum ve kuruyemiş de yer.",
+  "duyulan": "Bir ansiklopedi sayfasına göre Avrupa Leş Kargası leşin yanında böcek, tohum ve kuru yemiş de yer.",
+  "hata": 0,
+  "sure": 5.28,
+  "uygun": true,
   "tek_basina": true
  },
  "005": {

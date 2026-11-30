@@ -1,10 +1,10 @@
 {
  "000": {
-  "yazi": "Köpek ulursa ölüm mü olur?",
-  "duyulan": "Köpek olursa ölüm mü olur?",
-  "hata": 1,
-  "sure": 1.58,
-  "uygun": false,
+  "yazi": "Köpek uluyunca ölüm mü olur?",
+  "duyulan": "Köpek uluyunca ölüm mü olur?",
+  "hata": 0,
+  "sure": 1.48,
+  "uygun": true,
   "tek_basina": true
  },
  "001": {

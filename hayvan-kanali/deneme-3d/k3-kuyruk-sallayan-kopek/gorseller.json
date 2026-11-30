@@ -1,0 +1,53 @@
+{
+ "stil": "Photorealistic nature documentary photograph, shot with a macro or telephoto lens, real-animal anatomy, natural fur or feathers, natural light, shallow depth of field with natural bokeh, calm natural color grading, vertical 9:16 composition with the main subject large. Not a cartoon, not cute, no big shiny eyes, no human facial expression, no 3D animation look. No text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no human faces.",
+ "gorseller": [
+  {
+   "ad": "g_kopek_yuz",
+   "oran": "9:16",
+   "istem": "Close-up portrait of exactly one medium-sized mixed-breed dog (golden-tan short fur, dark brown eyes, two folded ears, four legs, one tail) with a relaxed open mouth, the face fills about 65% of the frame, eyes looking straight at the camera, sunny garden behind, a blurred wagging tail tip at the edge. Eyes at 45% of the frame height, empty blurred background above the head. Only one dog. Absolutely no text, no watermark, no logo in any corner.",
+   "not": "Altın-kahve karışık ırk köpek, 2 kulak, koyu göz. Risk: fazla göz/kulak, ağız deformasyonu. Kanca ve döngü sonu.",
+   "aday": 2,
+   "bas": [
+    0.5,
+    0.5,
+    0.7
+   ]
+  },
+  {
+   "ad": "g_kopek_yan",
+   "oran": "9:16",
+   "istem": "Side view of exactly one medium-sized mixed-breed dog (golden-tan short fur, dark brown eyes, two folded ears, four legs, one tail) standing on green grass in a sunny garden, body fully visible in profile, head level and still looking forward, tail raised in a gentle curve and slightly blurred as if wagging, four legs clearly visible, one tail. Medium-wide shot, upper third blurred garden. Only one dog. Absolutely no text, no watermark, no logo in any corner.",
+   "not": "Yandan duran köpek, kuyruk sallıyor; 4 bacak, tek kuyruk. Klip kaynağı.",
+   "aday": 2,
+   "bas": [
+    0.4,
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "ad": "g_kopek_bacak",
+   "oran": "9:16",
+   "istem": "Low angle view in a sunny garden: exactly one medium-sized mixed-breed dog (golden-tan short fur, dark brown eyes, two folded ears, four legs, one tail) walks towards a standing person's legs; only the person's lower legs in plain jeans and shoes are visible from the knees down, no torso, no face, no hands. Dog four legs, one tail raised and wagging. Only one dog and one pair of legs. Absolutely no text, no watermark, no logo in any corner.",
+   "not": "Sahibin yalnız bacakları (yüz yok), köpek yürüyor. Risk: 3 bacak, insan gövdesi/yüz.",
+   "aday": 2,
+   "bas": [
+    0.4,
+    0.62,
+    0.4
+   ]
+  },
+  {
+   "ad": "g_iki_kopek",
+   "oran": "9:16",
+   "istem": "Two dogs meeting in a park, side by side facing each other at nose distance, relaxed loose body language, tails wagging, no snarling, no teeth shown: exactly two dogs, on the left a medium-sized mixed-breed dog (golden-tan short fur, dark brown eyes, two folded ears, four legs, one tail), on the right a larger dark grey mixed-breed dog (brown eyes, two folded ears, four legs, one tail). Exactly two dogs, no other animals. Absolutely no text, no watermark, no logo in any corner.",
+   "not": "Tam iki köpek, saldırı yok. Risk: 3. köpek, birleşen gövde.",
+   "aday": 2,
+   "bas": [
+    0.5,
+    0.55,
+    0.6
+   ]
+  }
+ ]
+}
