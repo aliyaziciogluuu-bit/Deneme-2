@@ -1,0 +1,119 @@
+{
+ "cekimler": [
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_sican_el"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_sican_el",
+     "a": [
+      0.5,
+      0.45,
+      0.6
+     ],
+     "b": [
+      0.5,
+      0.4,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_sican_masa",
+     "klip": "g_sican_zipla"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_sican_masa",
+     "a": [
+      0.5,
+      0.45,
+      0.9
+     ],
+     "b": [
+      0.5,
+      0.45,
+      0.55
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_sican_el",
+     "a": [
+      0.5,
+      0.45,
+      0.9
+     ],
+     "b": [
+      0.5,
+      0.45,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_sican_kose"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_sican_masa",
+     "a": [
+      0.5,
+      0.5,
+      0.6
+     ],
+     "b": [
+      0.5,
+      0.45,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_sican_el",
+     "a": [
+      0.5,
+      0.45,
+      1
+     ],
+     "b": [
+      0.5,
+      0.45,
+      0.6
+     ]
+    }
+   ]
+  }
+ ]
+}

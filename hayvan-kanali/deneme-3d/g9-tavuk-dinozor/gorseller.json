@@ -1,0 +1,47 @@
+{
+ "stil": "Photorealistic nature documentary photograph, shot with a macro or telephoto lens, real-animal anatomy, natural fur or feathers, natural light, shallow depth of field with natural bokeh, calm natural color grading, vertical 9:16 composition with the main subject large. Not a cartoon, not cute, no big shiny eyes, no human facial expression, no 3D animation look. No text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no people.",
+ "gorseller": [
+  {
+   "ad": "g_tavuk_avlu",
+   "oran": "9:16",
+   "istem": "Extreme close-up of an adult brown domestic hen (Gallus gallus domesticus: brown-red feathers, small red comb and small wattles, short yellow-orange beak, round dark orange-brown eye, two scaly yellow legs with four toes each, one short tail), realistic, not cute, documentary, face and eye in sharp focus, seen from slightly the side in a sunlit farmyard at morning, soft golden light, blurred straw and fence behind. Only one hen. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Tavuk yüz/göz yakın. İlk ve son kare (döngü). Tek tavuk, kırmızı ibik, 2 bacak. Dinozor silueti istenmedi.",
+   "aday": 2
+  },
+  {
+   "ad": "g_tavuk_ayak",
+   "oran": "9:16",
+   "istem": "Macro close-up of the scaly yellow foot and lower leg of a hen standing on dry soil, overlapping reptile-like scales on the shank, four toes with short blunt claws (three forward, one back), tiny part of brown feathers above, natural light, shallow depth of field. Only one foot visible, no text. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Tavuk ayağı pulları: dinozor bağlantısı. 4 parmak (3 ön 1 arka). Riskli: parmak sayısı.",
+   "aday": 2
+  },
+  {
+   "ad": "g_tavuk_goz",
+   "oran": "9:16",
+   "istem": "Close-up portrait of an adult brown domestic hen (Gallus gallus domesticus: brown-red feathers, small red comb and small wattles, short yellow-orange beak, round dark orange-brown eye, two scaly yellow legs with four toes each, one short tail), realistic, not cute, documentary, the round orange-brown eye and the small red comb in sharp focus, head in profile, farmyard garden bokeh, soft light. Only one hen. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Tavuk profil göz/baş. Göz turuncu-kahve, ibik küçük kırmızı.",
+   "aday": 2
+  },
+  {
+   "ad": "g_tavuk_yan",
+   "oran": "9:16",
+   "istem": "Medium shot of an adult brown domestic hen (Gallus gallus domesticus: brown-red feathers, small red comb and small wattles, short yellow-orange beak, round dark orange-brown eye, two scaly yellow legs with four toes each, one short tail), realistic, not cute, documentary, full body walking on the ground of a farmyard, seen from the side, both legs visible, morning light, straw and wooden fence blurred behind. Only one hen. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Tavuk tam boy yan, 2 bacak.",
+   "aday": 2
+  },
+  {
+   "ad": "g_fosil_tuy",
+   "oran": "9:16",
+   "istem": "Close-up of a pale grey stone slab with a fossil impression of a small bird-like dinosaur skeleton and faint feather imprints around its arms, natural warm light, shallow depth of field, plain stone background. No labels, no signs, no museum placard, no text. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Fosil: tüy izleri. Riskli: iskelet bozuk çizilebilir, yazı/tabela; olmazsa tavuk ayağı kadrajı kullanılır.",
+   "aday": 2
+  },
+  {
+   "ad": "g_kus_suru",
+   "oran": "9:16",
+   "istem": "Wide view over a village field at dawn: a flock of about twenty birds of different kinds (sparrows, doves, a few larger birds) taking off, wings open, soft orange sky, natural documentary photo, no people, no text. Each bird has two wings and two legs. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Kuş sürüsü, farklı türler. Riskli: kuş anatomisi.",
+   "aday": 2
+  }
+ ]
+}
