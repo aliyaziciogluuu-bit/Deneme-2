@@ -1,0 +1,51 @@
+{
+ "000": {
+  "yazi": "Köpek kuyruk sallıyorsa mutludur sanıyorsun. Oysa sallama yönü bile bir ipucu veriyor olabilir.",
+  "duyulan": "Köpek kuyruk sallıyorsa mutludur sanıyorsun. Oysa sallama yönü bile bir ipucu veriyor olabilir.",
+  "hata": 0,
+  "sure": 4.4,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Gerçek şu: bir çalışmada köpekler sahibini görünce kuyruğunu daha çok kendi sağına sallamış.",
+  "duyulan": "Gerçek şu, bir çalışmada köpekler sahibini görünce kuyruğunu daha çok kendi sağına sallamış.",
+  "hata": 0,
+  "sure": 5.02,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Karşılarında baskın bir köpek varken kuyruk daha çok kendi sol yanına kaymış.",
+  "duyulan": "Karşılarında baskın bir köpek varken kuyruk daha çok kendi sol yanına kaymış.",
+  "hata": 0,
+  "sure": 3.56,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Başka bir çalışmada, köpeğin kendi soluna doğru sallanan kuyruğu izleyen köpekler daha tedirgin davrandı.",
+  "duyulan": "Başka bir çalışmada, köpeğin kendi soluna doğru sallanan kuyruğu izleyen köpekler daha tedirgin davrandı.",
+  "hata": 0,
+  "sure": 5.63,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Laboratuvarda yabancıyla üç gün vakit geçiren bir grup köpekte sola sallama azaldı, sağa sallama arttı.",
+  "duyulan": "Laboratuvar'da yabancı ile 3 gün vakit geçiren bir grup köpek de sola sallama azaldı, sağa sallama arttı.",
+  "hata": 2,
+  "sure": 5.52,
+  "uygun": false
+ },
+ "005": {
+  "yazi": "Yani her sallama hoş geldin demek değil; yön sadece bir ipucu.",
+  "duyulan": "Yani her sallama hoş geldin demek değil. Yön sadece bir ipucu.",
+  "hata": 0,
+  "sure": 3.34,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Senin köpeğin seni görünce hangi yana sallıyor?",
+  "duyulan": "Senin köpeğin seni görünce hangi yana sallıyor?",
+  "hata": 0,
+  "sure": 1.84,
+  "uygun": true
+ }
+}

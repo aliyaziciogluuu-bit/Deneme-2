@@ -1,0 +1,79 @@
+{
+ "000": {
+  "yazi": "Köpeğin sana söylemediği üç sır var.",
+  "duyulan": "Köpeğin sana söylemediği üç sır var.",
+  "hata": 0,
+  "sure": 2.25,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Sır bir: başını yana eğmesi sevimlilik numarası olmayabilir.",
+  "duyulan": "Sır bir, başını yana emesi sevimlilik numarası olmayabilir.",
+  "hata": 1,
+  "sure": 2.76,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Bir üniversite araştırmasında, oyuncak adlarını çok hızlı öğrenen birkaç köpek o adı duyunca başlarını sık sık yana eğdi.",
+  "duyulan": "Bir üniversite araştırmasında oyuncak atlarını çok hızlı öğrenen birkaç köpek o adı duyunca başlarını sık sık yana yedi.",
+  "hata": 2,
+  "sure": 5.38,
+  "uygun": false
+ },
+ "003": {
+  "yazi": "Araştırmacılar bunu anlamlı sözcüklerin işlenmesiyle ilişkilendiriyor.",
+  "duyulan": "Araştırmacılar bunu anlamlı sözcüklerin işlenmesiyle ilişkilendiriyor.",
+  "hata": 0,
+  "sure": 3.36,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Sır iki: sen başka bir köpek gibi görünen bir peluşu sevince, köpeğin kıskançlığa benzer davranışlar gösterebiliyor.",
+  "duyulan": "Sır iki, sen başka bir köpek gibi görünen bir peluşu sevince, köpeğin kıskançlığa benzer davranışlar gösterebiliyor.",
+  "hata": 0,
+  "sure": 5.7,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Bir araştırmada sahipler gerçekçi bir peluş köpeği sevip kendi köpeklerini yok saydı; köpekler sahibini dürttü, araya girmeye çalıştı.",
+  "duyulan": "Bir araştırmada sahipler gerçekçi bir peluş köpeği sevip kendi köpeklerini yoksaydı. Köpekler sahibini dürttü, araya girmeye çalıştı.",
+  "hata": 0,
+  "sure": 6.56,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Aynı davranışlar kitap ya da balkabağı kovası karşısında çok daha azdı.",
+  "duyulan": "Aynı davranışlar kitap ya da Balkabağ kovası karşısında çok daha azdı.",
+  "hata": 1,
+  "sure": 3.04,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Sır üç: sen ona bakınca köpeğin yüzü daha çok oynuyor.",
+  "duyulan": "Sır 3. Sen ona bakınca köpeğin yüzü daha çok oynuyor.",
+  "hata": 0,
+  "sure": 2.78,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Küçük bir araştırmada, insan dikkatliyken köpeklerin yüz hareketleri arttı; yemek gösterilince değişmedi.",
+  "duyulan": "Küçük bir araştırmada insan dikkatliyken köpeklerin yüz hareketler arttı. Yemek gösterilince değişmedi.",
+  "hata": 1,
+  "sure": 5.1,
+  "uygun": true
+ },
+ "009": {
+  "yazi": "Yani köpeğin sır saklamıyor; biz bakmayı unutuyoruz. Bunlar küçük çalışmalar, kesin hüküm değil.",
+  "duyulan": "Yani köpeğin sır saklamıyor. Biz bakmayı unutuyoruz. Bunlar küçük çalışmalar. Kesin hüküm değil.",
+  "hata": 0,
+  "sure": 4.56,
+  "uygun": true
+ },
+ "010": {
+  "yazi": "Sen hangisini fark etmiştin?",
+  "duyulan": "Sen hangisini fark etmiştin?",
+  "hata": 0,
+  "sure": 1.24,
+  "uygun": true
+ }
+}

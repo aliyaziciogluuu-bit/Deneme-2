@@ -1,0 +1,8 @@
+000 fark=0 | Yılan için bırakılan sütü içer mi? || Yılan için bırakılan sütü içer mi?
+001 fark=0 | Bir DergiPark makalesine göre Rize'de ahırın iyesinin taçlı karayılan olduğuna inanılır. || Bir dergi park makalesine göre Rize'de Ahır'ın iyesinin taçlı kara yılan olduğuna inanılır.
+002 fark=1 | Aynı makaleye göre bu yılan için ahır duvarında, bir taşın içine süt bırakılır. || Aynı makaleye göre bu yılan için ağır duvarında bir taşın içine süt bırakılır. || large-v3: Aynı makaleye göre bu yılan için ahır duvarında bir taşın içine süt bırakılır.
+003 fark=0 | Bu geleneği küçümsemiyoruz. || Bu geleneği küçümsemiyoruz.
+004 fark=0 | Ama Amerika'daki ulusal bir hayvanat bahçesinin sayfasına göre süt hiçbir yılanın besini değil; sayfa bütün yılanların etçil olduğunu yazıyor. || Ama Amerika'daki ulusal bir hayvanat bahçesinin sayfasına göre süt hiçbir yılanın besini değil. Sayfa bütün yılanların etçil olduğunu yazıyor.
+005 fark=0 | Aynı makale, Kırgızlar arasında eve giren yılanı dışarı çıkarmak için üzerine süt ya da kımız serpildiğini aktarıyor. || Aynı makale, kırgızlar arasında eve giren yılanı dışarı çıkarmak için üzerine süt ya da kımız serpildiğini aktarıyor.
+006 fark=0 | Bu uygulamanın anlamı şöyle aktarılıyor: niyetimiz süt gibi temiz, sen de bize zarar verme. || Bu uygulamanın anlamı şöyle aktarılıyor, niyetimiz süt gibi temiz, sen de bize zarar verme.
+007 fark=0 | Yani Kırgız uygulamasında süt, yemek diye değil, saygı ve iyi niyet göstermek için serpiliyor. || Yani Kırgız uygulamasında süt yemek diye değil saygı ve iyi niyet göstermek için serpiliyor.

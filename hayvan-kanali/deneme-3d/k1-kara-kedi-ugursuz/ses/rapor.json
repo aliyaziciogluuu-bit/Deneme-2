@@ -1,0 +1,65 @@
+{
+ "000": {
+  "yazi": "Kara kedi uğursuzluk getirir derler. Gel, bir barınak verisine bakalım.",
+  "duyulan": "bir kara kedi uğursuzluk getirir derler. Gel bir barınak verisine bakalım.",
+  "hata": 1,
+  "sure": 3.38,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Bir halk inanışı derlemesinde bu söz geçiyor.",
+  "duyulan": "bir halk inanışı derlemesinde bu söz geçiyor.",
+  "hata": 0,
+  "sure": 2.1,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Bir araştırma, ortaçağ Avrupası'nda kara kedilerin cadılarla anıldığını aktarıyor.",
+  "duyulan": "Bir araştırma, ortaça Avrupa'sında kara kedilerin cadılarla anıldığını aktarıyor.",
+  "hata": 1,
+  "sure": 3.8,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Bazı yerlerde kara kedi şans getirir sayılıyor.",
+  "duyulan": "Bazı yerlerde kara kedi şans getirir sayılıyor.",
+  "hata": 0,
+  "sure": 2.56,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Gerçek şu: bir üniversite araştırması Kentucky'de yaklaşık sekiz bin barınak kedisine baktı.",
+  "duyulan": "Gerçek şu, bir üniversite araştırması Kentaki'de yaklaşık 8000 barınak kedisine baktı.",
+  "hata": 0,
+  "sure": 4.87,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Kara kediler en az, beyaz kediler en çok sahiplenildi; ama araştırmacılar bu farkı küçük buldu.",
+  "duyulan": "Karakediler en az, beyaz kediler en çok sahiplenildi. Ama araştırmacılar bu farkı küçük buldu.",
+  "hata": 0,
+  "sure": 5.32,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Cadılar Bayramı'nın olduğu ekim ayında bile tam siyah kedilerin sahiplenilmesi artmadı.",
+  "duyulan": "Cadılar Bayramı'nın olduğu Ekim ayında bile tam siyah kedilerin sahiplenilmesi artmadı.",
+  "hata": 0,
+  "sure": 4.26,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Kedin yolunu kesiyorsa, muhtemelen mama kabına gidiyordur.",
+  "duyulan": "Kedinin yolunu kesiyorsa muhtemelen mama kabına gidiyordur.",
+  "hata": 1,
+  "sure": 2.86,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Senin köyde kara kedi için ne derler?",
+  "duyulan": "Senin köyde kara kedi için ne derler?",
+  "hata": 0,
+  "sure": 1.54,
+  "uygun": true
+ }
+}

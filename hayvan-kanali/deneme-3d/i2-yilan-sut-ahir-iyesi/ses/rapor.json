@@ -30,17 +30,19 @@
  },
  "004": {
   "yazi": "Ama Amerika'daki ulusal bir hayvanat bahçesinin sayfasına göre süt hiçbir yılanın besini değil; sayfa bütün yılanların etçil olduğunu yazıyor.",
-  "duyulan": "Ama Amerika'daki ulusal bir hayvanat bahçesinin sayfasına göre süt hiçbir yılanın besini değil, sayfa bütün yılanların etçili olduğunu yazıyor.",
-  "hata": 1,
-  "sure": 7.2,
-  "uygun": true
+  "duyulan": "Ama Amerika'daki ulusal bir hayvanat bahçesinin sayfasına göre süt hiçbir yılanın besini değil, sayfa bütün yılanların etçil olduğunu yazıyor.",
+  "hata": 0,
+  "sure": 7.96,
+  "uygun": true,
+  "tek_basina": true
  },
  "005": {
   "yazi": "Aynı makale, Kırgızlar arasında eve giren yılanı dışarı çıkarmak için üzerine süt ya da kımız serpildiğini aktarıyor.",
-  "duyulan": "Aynı makale Kırgızlılar arasında eve giren yılanı dışarı çıkarmak için üzerine süt ya da kımız serpildiğini aktarıyor.",
-  "hata": 1,
-  "sure": 6.02,
-  "uygun": true
+  "duyulan": "Aynı makale, kırgızlar arasında eve giren yılanı dışarı çıkarmak için üzerine süt ya da kımız serpildiğini aktarıyor.",
+  "hata": 0,
+  "sure": 5.9,
+  "uygun": true,
+  "tek_basina": true
  },
  "006": {
   "yazi": "Bu uygulamanın anlamı şöyle aktarılıyor: niyetimiz süt gibi temiz, sen de bize zarar verme.",
