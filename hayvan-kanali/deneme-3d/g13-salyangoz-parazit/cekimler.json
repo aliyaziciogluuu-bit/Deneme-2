@@ -1,0 +1,132 @@
+{
+ "cekimler": [
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_salyangoz_goz",
+     "klip": "g_sap_titre"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_sap_yakin",
+     "a": [
+      0.5,
+      0.45,
+      0.7
+     ],
+     "b": [
+      0.5,
+      0.42,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_salyangoz_goz",
+     "a": [
+      0.5,
+      0.55,
+      0.9
+     ],
+     "b": [
+      0.5,
+      0.5,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_sap_yakin",
+     "a": [
+      0.5,
+      0.45,
+      0.55
+     ],
+     "b": [
+      0.5,
+      0.45,
+      0.45
+     ]
+    },
+    {
+     "gorsel": "g_tirtil_yaprak",
+     "a": [
+      0.5,
+      0.45,
+      0.6
+     ],
+     "b": [
+      0.5,
+      0.45,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_sap_cift",
+     "a": [
+      0.35,
+      0.5,
+      0.6
+     ],
+     "b": [
+      0.65,
+      0.5,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_kus_dal"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_kese_yaprak",
+     "a": [
+      0.5,
+      0.5,
+      0.7
+     ],
+     "b": [
+      0.5,
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_salyangoz_goz"
+    }
+   ]
+  }
+ ]
+}

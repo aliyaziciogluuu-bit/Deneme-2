@@ -1,0 +1,73 @@
+{
+ "stil": "Photorealistic nature documentary photograph, shot with a macro or telephoto lens, real-animal anatomy, natural fur or feathers, natural light, shallow depth of field with natural bokeh, calm natural color grading, vertical 9:16 composition with the main subject large. Not a cartoon, not cute, no big shiny eyes, no human facial expression, no 3D animation look. No text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no people.",
+ "gorseller": [
+  {
+   "ad": "g_salyangoz_goz",
+   "oran": "9:16",
+   "istem": "Extreme close-up macro of exactly one amber land snail (Succinea-like: thin translucent amber-yellow spiral shell with a pointed spire, soft grey-beige body, two long eyestalks, two short lower tentacles, no legs), on a damp green leaf in a garden, seen from the front-side, one eyestalk clearly swollen and thick, filled with a glossy translucent bag with green and yellow-brown stripes, the other eyestalk thin and normal, eyes at the tips in sharp focus, soft natural light, blurred leaves behind. Only one snail. No cutaway, no internal organs. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Kehribar salyangoz yakın; tek şişkin göz sapı yeşil-sarı çizgili kese, diğer sap normal. 2 uzun + 2 kısa dokunaç. İlk/son kare. Risk: iki sap da şişkin çıkabilir.",
+   "aday": 2,
+   "bas": [
+    0.5,
+    0.45,
+    0.3
+   ]
+  },
+  {
+   "ad": "g_sap_yakin",
+   "oran": "9:16",
+   "istem": "Macro close-up of the swollen eyestalk of exactly one amber land snail (Succinea-like: thin translucent amber-yellow spiral shell with a pointed spire, soft grey-beige body, two long eyestalks, two short lower tentacles, no legs), the eyestalk is thick and glossy, translucent skin showing a bright green and yellow striped sac inside, like a striped caterpillar, soft daylight, shallow depth of field, wet leaf behind. Only one snail, no cutaway, no organs. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Şişkin sap yakın, çizgili kese. Risk: kese sapın dışında ayrı bir solucan gibi çizilebilir.",
+   "aday": 2,
+   "bas": [
+    0.5,
+    0.42,
+    0.3
+   ]
+  },
+  {
+   "ad": "g_sap_cift",
+   "oran": "9:16",
+   "istem": "Macro of two amber snails side by side on one leaf: the left snail has one eyestalk with a green striped glossy sac, the right snail has one eyestalk with a brown striped glossy sac, each snail with thin translucent amber shell, two long eyestalks, two short tentacles, no cutaway. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Yeşil çizgili ve kahverengi çizgili sap yan yana (iki salyangoz bilerek). Risk: saplar yanlış sayıda.",
+   "aday": 2,
+   "bas": [
+    0.5,
+    0.45,
+    0.3
+   ]
+  },
+  {
+   "ad": "g_tirtil_yaprak",
+   "oran": "9:16",
+   "istem": "Close-up of exactly one green cabbage white caterpillar (Pieris brassicae-like: pale green body with small black dots and a yellow stripe along the back, black head, three pairs of small true legs near the head and stubby prolegs), crawling on a green leaf, head and black eyes spots in sharp focus, natural light, blurred garden behind. Only one caterpillar. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Gerçek tırtıl, taklit karşılaştırması için. Tek tırtıl.",
+   "aday": 2,
+   "bas": [
+    0.5,
+    0.42,
+    0.25
+   ]
+  },
+  {
+   "ad": "g_kus_dal",
+   "oran": "9:16",
+   "istem": "A small common songbird (a sparrow-like bird: brown-grey feathers, short conical beak, round dark eye, two thin legs, one tail) perched on a thin branch near green leaves, calm, side view, soft morning light, blurred garden bokeh. Only one bird, no snail, no prey, no violence. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Genel ötücü kuş, salyangoz yok. Risk: bacak/kanat sayısı.",
+   "aday": 2,
+   "bas": [
+    0.5,
+    0.42,
+    0.22
+   ]
+  },
+  {
+   "ad": "g_kese_yaprak",
+   "oran": "9:16",
+   "istem": "Macro of a small glossy translucent striped green and yellow-brown sac lying on a wet leaf, a short oval worm-like bag, next to exactly one amber land snail (Succinea-like: thin translucent amber-yellow spiral shell with a pointed spire, soft grey-beige body, two long eyestalks, two short lower tentacles, no legs) slightly blurred behind it, natural light. Only one sac, only one snail, no cutaway, no blood. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Yaprakta ayrı kese + salyangoz. Risk: kese solucan/tırtıl gibi görünebilir; olmazsa g_sap_yakin kullanılır.",
+   "aday": 2,
+   "bas": null
+  }
+ ]
+}

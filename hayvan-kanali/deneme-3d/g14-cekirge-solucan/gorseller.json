@@ -1,0 +1,37 @@
+{
+ "stil": "Photorealistic nature documentary photograph, shot with a macro or telephoto lens, real-animal anatomy, natural fur or feathers, natural light, shallow depth of field with natural bokeh, calm natural color grading, vertical 9:16 composition with the main subject large. Not a cartoon, not cute, no big shiny eyes, no human facial expression, no 3D animation look. No text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no people.",
+ "gorseller": [
+  {
+   "ad": "g_cirkir_su",
+   "oran": "9:16",
+   "istem": "Close-up macro of exactly one small brown forest cricket (Nemobius-like: dark brown shiny body, six legs with enlarged hind legs, two long thin antennae, short wings, no jumping blur), standing on wet mossy ground at the edge of a small pond at dusk, seen from the side, head and antennae in sharp focus, water reflections in the blurred background, calm. Only one cricket. No cutaway, no wound. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Cırcır böceği su kenarında. 6 bacak, 2 anten, kanat kısa. İlk/son kare.",
+   "aday": 2,
+   "bas": [
+    0.5,
+    0.42,
+    0.25
+   ]
+  },
+  {
+   "ad": "g_cirkir_camur",
+   "oran": "9:16",
+   "istem": "Medium shot of exactly one small brown forest cricket (Nemobius-like: dark brown shiny body, six legs with enlarged hind legs, two long thin antennae, short wings, no jumping blur), on a muddy pond edge among wet grass blades, whole body visible from the side, six legs, long antennae, shallow depth of field, soft evening light, water out of focus behind. Only one cricket. No cutaway, no wound. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Çamurlu kıyıda böcek tam gövde. Risk: bacak sayısı.",
+   "aday": 2,
+   "bas": [
+    0.45,
+    0.4,
+    0.25
+   ]
+  },
+  {
+   "ad": "g_solucan_su",
+   "oran": "9:16",
+   "istem": "Macro of exactly one long thin dark brown hairworm (Gordius-like horsehair worm, a single thread-thin worm with no legs and no eyes, smooth, coiled in a loose loop) in shallow clear pond water among green water plants, natural light, shallow depth of field. Only one worm. No insect, no text. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "At kılı solucanı: tek, ince, kıvrık, kahverengi. Risk: birden fazla solucan ya da yılan gibi.",
+   "aday": 2,
+   "bas": null
+  }
+ ]
+}

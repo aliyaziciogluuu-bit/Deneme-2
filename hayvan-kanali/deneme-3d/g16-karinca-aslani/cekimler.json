@@ -1,0 +1,75 @@
+{
+ "cekimler": [
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_huni_yan",
+     "klip": "g_kum_firlat"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_huni_cene",
+     "a": [
+      0.5,
+      0.5,
+      0.8
+     ],
+     "b": [
+      0.5,
+      0.45,
+      0.55
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_huni_ust",
+     "a": [
+      0.5,
+      0.5,
+      0.9
+     ],
+     "b": [
+      0.5,
+      0.5,
+      0.55
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_huni_karinca",
+     "a": [
+      0.5,
+      0.5,
+      0.8
+     ],
+     "b": [
+      0.5,
+      0.5,
+      0.55
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_huni_yan"
+    }
+   ]
+  }
+ ]
+}

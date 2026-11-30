@@ -1,0 +1,61 @@
+{
+ "stil": "Photorealistic nature documentary photograph, shot with a macro or telephoto lens, real-animal anatomy, natural fur or feathers, natural light, shallow depth of field with natural bokeh, calm natural color grading, vertical 9:16 composition with the main subject large. Not a cartoon, not cute, no big shiny eyes, no human facial expression, no 3D animation look. No text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no people.",
+ "gorseller": [
+  {
+   "ad": "g_tirtil_ari",
+   "oran": "9:16",
+   "istem": "Close-up of exactly one green cabbage white caterpillar (Pieris brassicae-like: pale green body with small black dots and a yellow stripe along the back, black head, three pairs of small true legs near the head and stubby prolegs), on a green cabbage leaf, head and black head spots in sharp focus in the center, and exactly one tiny black parasitoid wasp (Cotesia-like, only 2-3 mm, slender black body, six thin legs, two long thin antennae, four clear wings) standing on the leaf a little to the side, near the caterpillar, both in sharp focus, daylight, shallow depth of field. Only one caterpillar and only one wasp. No wound, no hole, no blood. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Tırtıl + minik siyah arı. İlk/son kare. Risk: arı büyük ya da çok arı çıkabilir.",
+   "aday": 2,
+   "bas": [
+    0.5,
+    0.45,
+    0.25
+   ]
+  },
+  {
+   "ad": "g_tirtil_lahana",
+   "oran": "9:16",
+   "istem": "Close-up of exactly one green cabbage white caterpillar (Pieris brassicae-like: pale green body with small black dots and a yellow stripe along the back, black head, three pairs of small true legs near the head and stubby prolegs), on a cabbage leaf, seen from the side, body fully visible, head in sharp focus, intact smooth skin, natural light, blurred cabbage leaves behind. Only one caterpillar. No wound, no hole, no blood. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Lahana tırtılı sağlam; yara yok.",
+   "aday": 2,
+   "bas": [
+    0.45,
+    0.42,
+    0.25
+   ]
+  },
+  {
+   "ad": "g_ari_yakin",
+   "oran": "9:16",
+   "istem": "Extreme macro of exactly one tiny black parasitoid wasp (Cotesia-like, only 2-3 mm, slender black body, six thin legs, two long thin antennae, four clear wings), standing on a green cabbage leaf, side view, wing and antennae in sharp focus, strong shallow depth of field, soft sunlight. Only one wasp. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Minik parazitoit arı: 6 bacak, 2 anten, 4 kanat. Risk: arı yaban arısı gibi büyük/sarı çıkabilir.",
+   "aday": 2,
+   "bas": [
+    0.5,
+    0.45,
+    0.3
+   ]
+  },
+  {
+   "ad": "g_tirtil_kenar",
+   "oran": "9:16",
+   "istem": "Medium shot of exactly one green cabbage white caterpillar (Pieris brassicae-like: pale green body with small black dots and a yellow stripe along the back, black head, three pairs of small true legs near the head and stubby prolegs), crawling along the edge of a cabbage leaf, ordinary look, natural light, shallow depth of field. Only one caterpillar. No wound, no hole, no blood. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Yaprak kenarında tırtıl.",
+   "aday": 2,
+   "bas": [
+    0.45,
+    0.42,
+    0.25
+   ]
+  },
+  {
+   "ad": "g_koza_kume",
+   "oran": "9:16",
+   "istem": "Macro of a clump of small pale white oval silky cocoons, about ten, tightly clustered together on a green cabbage leaf, next to exactly one green cabbage white caterpillar (Pieris brassicae-like: pale green body with small black dots and a yellow stripe along the back, black head, three pairs of small true legs near the head and stubby prolegs) slightly blurred beside it, natural light. Only one caterpillar. No wound, no hole, no blood, no text. Head in the middle of the frame, empty space above the head. The animal sits in the upper middle part of the frame, with calm empty space in the lower third.",
+   "not": "Beyaz koza kümesi + tırtıl. Risk: tırtılın üstünde/içinde çizilirse kullanma.",
+   "aday": 2,
+   "bas": null
+  }
+ ]
+}
