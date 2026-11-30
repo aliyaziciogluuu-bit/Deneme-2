@@ -38,3 +38,4 @@ Kanal sahibi: "Tiktok hesabı olabilir", "Instagramda olabilir". Aynı Shorts vi
 
 ## Kayıt
 - 29 Kasım akşam: kanal sahibi TikTok ve Instagram hesaplarını açtı, anonimlik ayarlarını yaptı (rehber izni, öneriler, Hesaplar Merkezi). İlk paylaşım: 1. video (sağır yılan kuyruk), sonra günde 1.
+- 29/30 Kasım gece: 1. video (sağır yılan kuyruk) TikTok ve Instagram'da paylaşıldı (gece saatinde). 30 Kas akşamı 2. video (göz kırpıyorsa yılan değildir).
