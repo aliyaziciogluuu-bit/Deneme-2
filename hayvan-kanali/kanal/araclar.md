@@ -36,3 +36,4 @@
 - 28 Kasım: teslim/15-kis-derlemesi Drive klasörü 1NddyMTnKiN76e-AoMd2NEH_AsosnS-D7 (102 dosya: video 81 parça, 3 Shorts (4+4+3 parça), 3 kapak, altyazı, 4 yükleme metni, BIRLESTIR.ps1, YUKLEME_LISTESI.txt; red yok).
 - 28 Kasım: teslim/3d-gercekci-1 Drive klasörü 1iP3HucAKRtBHdsoa9koJVEZgWNTASFY6 (23 dosya: 4 Shorts parçaları, 4 yükleme metni, BIRLESTIR.ps1, YUKLEME_LISTESI.txt).
 - 29 Kasım: teslim/3d-gercekci-2 Drive klasörü 1clkRyFNxqx9KcfOSOe4R5vUQNQTiaoZu (24 dosya: 4 Shorts 18 parça, 4 yükleme metni, BIRLESTIR.ps1, YUKLEME_LISTESI.txt; red yok).
+- 30 Kasım kural hatırlatması: PMC reCAPTCHA verirse adres biçimi değiştirilerek tekrar denenmez (captcha atlatma yok). Bunun yerine NCBI eutils kaydı, Europe PMC ya da başka açık kaynak kullanılır; açılamayan kaynak kullanılmaz. (Paket 3'te senarist ?report=classic ile tekrar denedi; içerik doğru ama yöntem bir daha kullanılmayacak.)

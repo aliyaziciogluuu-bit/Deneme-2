@@ -1,7 +1,7 @@
 {
   "dikey": true,
-  "baslik": "Gıdıklanan Sıçan Kulağın Duymadığı Sesler Çıkarıyor! 🐀 #shorts",
-  "aciklama": "İçinden Bak: sıçan gıdıklanınca ne oluyor? Araştırmalarda gıdıklanan sıçanlar insan kulağının duyamayacağı ultrasonik sesler çıkardı, gıdıklayan ele yaklaştı ve gıdıklanmak onlar için ödül gibi çalıştı. Araştırmacılar bu seslerin çocukların oyundaki kahkahasıyla akraba olabileceğini düşünüyor.\n\n#shorts #sıçan #doğa #avludakikomşular",
+  "baslik": "Araştırmalarda Gıdıklanan Sıçanlar Duyamadığımız Sesler Çıkardı! 🐀 #shorts",
+  "aciklama": "İçinden Bak: sıçan gıdıklanınca ne oluyor? Araştırmalarda gıdıklanan sıçanlar insan kulağının duyamayacağı ultrasonik sesler çıkardı, gıdıklayan ele yaklaştı ve gıdıklanmak onlar için ödül gibi çalıştı. Bazı araştırmacılar bu seslerin çocukların oyundaki kahkahasıyla akraba olabileceğini düşünüyor.\n\n#shorts #sıçan #doğa #avludakikomşular",
   "etiketler": [
     "sıçan",
     "sıçan gıdıklanınca",
@@ -14,10 +14,10 @@
     "SIÇAN",
     "GIDIKLANINCA NE YAPAR?"
   ],
-  "kapsam": "Sıçan (fare değil); araştırmalardaki genç sıçanlar ve araştırmacı elleriyle gıdıklama. Yabani ya da ev çevresindeki sıçanlar için aynı sonuç anlatılmadı. 'Kahkahayla akraba' yorumu araştırmacıların çalışma hipotezi olarak 'düşünüyor' diye çekinceli söylendi. Sağlık tavsiyesi yok.",
+  "kapsam": "Sıçan (fare değil); araştırmalardaki genç sıçanlar ve araştırmacı elleriyle gıdıklama. Yabani ya da ev çevresindeki sıçanlar için aynı sonuç anlatılmadı. 'Kahkahayla akraba' yorumu araştırmacıların çalışma hipotezi olarak 'düşünüyor' diye ve 'bazı araştırmacılar' ifadesiyle çekinceli söylendi. Sağlık tavsiyesi yok.",
   "kaynaklar": [
     "Ishiyama S, Brecht M. (2016) Neural correlates of ticklishness in the rat somatosensory cortex, Science: doi.org/10.1126/science.aah5114",
-    "Burgdorf J, Panksepp J. (2001) Tickling induces reward in adolescent rats, Physiology & Behavior: doi.org/10.1016/s0031-9384(00)00411-x",
+    "Burgdorf J, Panksepp J. (2001) Tickling induces reward in adolescent rats, Physiology & Behavior 72:167–173; PMID 11239994",
     "Panksepp J, Burgdorf J. (2003) \"Laughing\" rats and the evolutionary antecedents of human joy?, Physiology & Behavior: doi.org/10.1016/s0031-9384(03)00159-8",
     "Vikipedi (İngilizce) – Ultrasound: en.wikipedia.org/wiki/Ultrasound"
   ],
@@ -29,12 +29,12 @@
   "tur": "bilgi",
   "sahneler": [
     {
-      "ad": "Gıdıklanan Sıçan Kulağın Duymadığı Sesler Çıkarıyor! 🐀 #shorts",
+      "ad": "Araştırmalarda Gıdıklanan Sıçanlar Duyamadığımız Sesler Çıkardı! 🐀 #shorts",
       "cumleler": [
         {
-          "yazi": "Sıçan gıdıklanınca ses çıkarıyor.",
+          "yazi": "Araştırmalarda genç sıçanlar gıdıklanınca ses çıkardı.",
           "gorsel_fikri": "Photoreal: young brown rat on a hand in warm light, mouth slightly open, curious",
-          "dayanak": "Ishiyama & Brecht 2016 (PMID 27846607): «Rats emit ultrasonic vocalizations in response to tickling by humans.»; Burgdorf & Panksepp 2001: «50-kHz vocalizations are most evident during tickling and rough-and-tumble play»"
+          "dayanak": "Burgdorf & Panksepp 2001 (PMID 11239994); Ishiyama & Brecht 2016 (PMID 27846607): Burgdorf: «In adolescent rats, 50-kHz vocalizations are most evident during tickling and rough-and-tumble play.»; Ishiyama: «Rats emit ultrasonic vocalizations in response to tickling by humans.»"
         },
         {
           "yazi": "Bu sesler, insan kulağının duyamayacağı kadar tiz; yani ultrasonik.",
@@ -62,14 +62,14 @@
           "dayanak": "Ishiyama & Brecht 2016 (PMID 27846607): «Anxiogenic conditions suppressed tickling-evoked vocalizations and trunk cortex activity.»"
         },
         {
-          "yazi": "Araştırmacılar, bu seslerin çocukların oyundaki kahkahasıyla akraba olabileceğini düşünüyor.",
+          "yazi": "Bazı araştırmacılar, bu seslerin çocukların oyundaki kahkahasıyla akraba olabileceğini düşünüyor.",
           "gorsel_fikri": "Photoreal: playful young rat beside a laughing child's hand silhouette, soft light",
           "dayanak": "Panksepp & Burgdorf 2003 (PMID 12954448): «we summarize a dozen reasons for the working hypothesis that such rat vocalizations reflect a type of positive affect that may have evolutionary relations to the joyfulness of human childhood laughter commonly accompanying social play» (çalışma hipotezi; cümle 'düşünüyor' ile çekinceli)"
         },
         {
-          "yazi": "Yani gıdıklanan sıçan, insan kulağının duyamadığı sesler çıkarıyor.",
+          "yazi": "Yani araştırmalarda gıdıklanan genç sıçanlar, insan kulağının duyamadığı sesler çıkardı.",
           "gorsel_fikri": "Loop: rat on the hand again, sound rings rippling",
-          "dayanak": "ÖZET c1–c2: c1 ve c2 ile aynı güçte düz iddia"
+          "dayanak": "ÖZET c1–c7: c1 ile aynı güçte, aynı geçmiş zaman ve aynı kapsam (araştırmalarda, genç sıçanlar)"
         }
       ]
     }

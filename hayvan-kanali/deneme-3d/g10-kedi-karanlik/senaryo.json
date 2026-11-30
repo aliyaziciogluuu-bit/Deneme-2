@@ -1,7 +1,7 @@
 {
   "dikey": true,
   "baslik": "Kedinin Gözü Işığı Geri Yansıtıyor! 🐈 #shorts",
-  "aciklama": "İçinden Bak: kedi az ışıkta nasıl görüyor? Kedinin gözünün arkasında ışığı retinaya geri gönderen yansıtıcı bir katman var; retinada loş ışığa duyarlı çok sayıda çubuk hücresi de bulunuyor. Bu yüzden kedi, insanın gereksindiği ışığın yaklaşık altıda biriyle görebiliyor.\n\n#shorts #kedi #doğa #avludakikomşular",
+  "aciklama": "İçinden Bak: kedi az ışıkta nasıl görüyor? Kedinin gözünün arkasında ışığı retinaya geri gönderen yansıtıcı bir katman var; retinada loş ışığa duyarlı çok sayıda çubuk hücresi de bulunuyor. Bu özellikler sayesinde kedi, insanın gereksindiği ışığın yaklaşık altıda biriyle görebiliyor.\n\n#shorts #kedi #doğa #avludakikomşular",
   "etiketler": [
     "kedi",
     "kedi gözü",
@@ -18,7 +18,9 @@
   "kaynaklar": [
     "Vikipedi (İngilizce) – Cat senses: en.wikipedia.org/wiki/Cat_senses",
     "Vikipedi (İngilizce) – Tapetum lucidum: en.wikipedia.org/wiki/Tapetum_lucidum",
-    "Vikipedi (İngilizce) – Cat: en.wikipedia.org/wiki/Cat"
+    "Vikipedi (İngilizce) – Cat: en.wikipedia.org/wiki/Cat",
+    "Coles JA. (1971) Some reflective properties of the tapetum lucidum of the cat's eye, The Journal of Physiology: doi.org/10.1113/jphysiol.1971.sp009331 ; pmc.ncbi.nlm.nih.gov/articles/PMC1395665/",
+    "MacNeil MA, Purrier S, Rushmore RJ. (2009) The Composition of the Inner Nuclear Layer of the Cat Retina, Visual Neuroscience: doi.org/10.1017/S0952523809990162 ; pmc.ncbi.nlm.nih.gov/articles/PMC2838438/"
   ],
   "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
   "altyazi_stili": "kelime",
@@ -33,20 +35,20 @@
         {
           "yazi": "Kedinin gözü ışığı geri yansıtıyor.",
           "gorsel_fikri": "Photoreal: close-up of a cat's eye glowing green in dim room light",
-          "dayanak": "Vikipedi – Cat senses (+ Tapetum lucidum): «Cats have a tapetum lucidum, which is a reflective layer behind the retina that sends light that passes through the retina back into the eye.»; Tapetum lucidum: «It reflects visible light back through the retina, increasing the light available to the photoreceptors»"
+          "dayanak": "Vikipedi – Cat senses, Tapetum lucidum; Coles 1971 (PMC1395665): Cat senses: «Cats have a tapetum lucidum, which is a reflective layer behind the retina that sends light that passes through the retina back into the eye.»; Coles: «multilayer reflectors … which also can reflect visible light»"
         },
         {
           "yazi": "Gözün arkasındaki yansıtıcı katman, ışığı retinaya geri gönderiyor.",
           "gorsel_fikri": "Photoreal macro: cat pupil with reflective glow, shallow depth of field",
-          "dayanak": "Vikipedi – Cat senses: «a reflective layer behind the retina that sends light that passes through the retina back into the eye»"
+          "dayanak": "Vikipedi – Cat senses; Coles 1971 (PMC1395665): Cat senses: «a reflective layer behind the retina that sends light that passes through the retina back into the eye»; Coles: «Observation of the fresh, isolated tapetum of the cat … showed it to be composed of multilayer reflectors (domains)»; «Each domain has a set of reflecting planes … which also can reflect visible light»"
         },
         {
           "yazi": "Retinada loş ışığa duyarlı çok sayıda çubuk hücresi de var.",
           "gorsel_fikri": "Photoreal: abstract translucent view of retina cells glowing softly over a cat's eye",
-          "dayanak": "Vikipedi – Cat senses: «They also have a high number of rods in their retina that are sensitive to dim light.»"
+          "dayanak": "Vikipedi – Cat senses; MacNeil ve ark. 2009 (PMC2838438): Cat senses: «They also have a high number of rods in their retina that are sensitive to dim light.»; MacNeil: «tied to the large fraction of rod photoreceptors»; «cat retinas show an expansion of the rod pathway»"
         },
         {
-          "yazi": "Kedi, insanın gereksindiği ışığın yaklaşık altıda biriyle görebiliyor.",
+          "yazi": "Bu özellikler sayesinde kedi, insanın gereksindiği ışığın yaklaşık altıda biriyle görebiliyor.",
           "gorsel_fikri": "Photoreal: cat watching in a dusk-lit barn, soft dim light",
           "dayanak": "Vikipedi – Cat senses; Vikipedi – Cat: Cat senses: «enable cats to see using roughly one-sixth the amount of light that humans need»; Cat: «can see at one sixth the light level required for human vision»"
         },

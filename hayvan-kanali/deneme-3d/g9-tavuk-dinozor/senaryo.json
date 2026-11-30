@@ -14,10 +14,11 @@
     "TAVUK",
     "DİNOZORDAN MI GELİYOR?"
   ],
-  "kapsam": "Evcil tavuk dahil kuşlar; teropod dinozorlardan türeme iddiası kaynaktaki kadar güçlü söylendi (fosiller 'güçlü biçimde destekliyor'). 'Yaşayan dinozor' ifadesi kullanılmadı. 'Otuzdan fazla tüylü dinozor türü' Vikipedi'de geçen sayıdır. Sağlık tavsiyesi yok.",
+  "kapsam": "Evcil tavuk dahil kuşlar; teropod dinozorlardan türeme iddiası kaynaktaki kadar güçlü söylendi (fosiller 'güçlü biçimde destekliyor'). 'Yaşayan dinozor' ifadesi kullanılmadı. Sağlık tavsiyesi yok.",
   "kaynaklar": [
     "Xu X, Zhou Z, Dudley R, Mackem S, Chuong CM, Erickson GM, Varricchio DJ. (2014) An integrative approach to understanding bird origins, Science: doi.org/10.1126/science.1253293",
     "Brusatte SL, O'Connor JK, Jarvis ED. (2015) The Origin and Diversification of Birds, Current Biology: doi.org/10.1016/j.cub.2015.08.003",
+    "Barrett PM, Evans DC, Campione NE. (2015) Evolution of dinosaur epidermal structures, Biology Letters: doi.org/10.1098/rsbl.2015.0229 ; pmc.ncbi.nlm.nih.gov/articles/PMC4528472/",
     "Vikipedi (İngilizce) – Origin of birds: en.wikipedia.org/wiki/Origin_of_birds",
     "Animal Diversity Web – Gallus gallus: animaldiversity.org/accounts/Gallus_gallus/",
     "Vikipedi (İngilizce) – Chicken: en.wikipedia.org/wiki/Chicken"
@@ -48,9 +49,9 @@
           "dayanak": "Wikipedia – Origin of birds: «Birds and extinct non-avian dinosaurs share many unique skeletal traits.»"
         },
         {
-          "yazi": "Tüyleri korunmuş otuzdan fazla dinozor türünün fosili bulunmuş.",
+          "yazi": "Tüyleri korunmuş çok sayıda dinozor türünün fosili bulunmuş.",
           "gorsel_fikri": "Photoreal: close-up of a fossil with preserved feather impressions",
-          "dayanak": "Wikipedia – Origin of birds: «fossils of more than thirty species of non-avian dinosaur with preserved feathers have been collected.»"
+          "dayanak": "Vikipedi – Origin of birds; Barrett ve ark. 2015 (PMC4528472): Vikipedi: «fossils of … non-avian dinosaur with preserved feathers have been collected.»; Barrett: «The identification of branched feathers in theropods is uncontroversial» (ayrıca özet: «Spectacularly preserved non-avian dinosaurs with integumentary filaments/feathers»)"
         },
         {
           "yazi": "Tüy, uçuş ve vücut ısısını kendi üretme gibi özellikler dinozorlar arasında ortaya çıkmış.",
