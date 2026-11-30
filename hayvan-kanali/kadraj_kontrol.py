@@ -16,7 +16,7 @@ Nasıl çalışır:
   - Ayrıca her cümlenin başı/ortası/sonundan kare alan, yazı bandını kırmızı çizgiyle gösteren
     kadraj_kontrol.jpg üretir (teslimden önce bir kez bakılır).
 
-Kullanım:  python kadraj_kontrol.py deneme-3d/g9-tavuk-dinozor
+Kullanım:  python kadraj_kontrol.py deneme-3d/g9-tavuk-dinozor [--duzelt]  (--duzelt: hatalı a/b kadrajlarını gözü %42 yüksekliğe getirir)
 """
 import json
 import pathlib
@@ -97,6 +97,47 @@ def denetle(klasor):
     return hatalar, uyarilar, sorted(eksik)
 
 
+def duzelt(klasor, hedef=0.42):
+    """Hatalı a/b kadrajlarında yakınlaştırma merkezini (cy) gözü ekranın `hedef` yüksekliğine getirecek biçimde ayarlar.
+    Yalnız baş konumu (bas) bilinen, klipsiz alt çekimlere dokunur; genişlik (w) korunur. Değişen uç sayısını döndürür."""
+    klasor = pathlib.Path(klasor)
+    plan_yol = klasor / "cekimler.json"
+    veri = json.loads(plan_yol.read_text(encoding="utf-8"))
+    gj = json.loads((klasor / "gorseller.json").read_text(encoding="utf-8"))
+    gorseller = {g["ad"]: g for g in (gj["gorseller"] if isinstance(gj, dict) else gj)}
+    oran = G / Y
+    degisen = 0
+    for c in veri["cekimler"]:
+        alt_mi = bool(c.get("gorseller"))
+        liste = c.get("gorseller") or [c]
+        for g in liste:
+            if isinstance(g, str) or g.get("klip"):
+                continue
+            tanim = gorseller.get(g.get("gorsel"), {})
+            if not tanim.get("bas"):
+                continue
+            yol = klasor / "gorseller" / f"{g['gorsel']}.jpg"
+            if not yol.exists():
+                continue
+            gen_g, yuk_g = Image.open(yol).size
+            bx, by = tanim["bas"][0], tanim["bas"][1]
+            va, vb = VARSAYILAN_ALT if alt_mi else VARSAYILAN_UST
+            for anahtar, vars_ in (("a", va), ("b", vb)):
+                cx, cy, w = g.get(anahtar, vars_)
+                _, ey = _bas_ekranda(gen_g, yuk_g, cx, cy, w, bx, by)
+                if ey >= BANT + 0.03:
+                    continue
+                gen = min(w, 1.0) * min(gen_g, yuk_g * oran)
+                yuk = gen / oran
+                y0 = min(max(by * yuk_g - hedef * yuk, 0), yuk_g - yuk)
+                yeni_cy = round((y0 + yuk / 2) / yuk_g, 3)
+                if abs(yeni_cy - cy) > 1e-3:
+                    g[anahtar] = [cx, yeni_cy, w]
+                    degisen += 1
+    plan_yol.write_text(json.dumps(veri, ensure_ascii=False, indent=1), encoding="utf-8")
+    return degisen
+
+
 def kare_sayfasi(klasor):
     """Her cümlenin başı/ortası/sonundan kare; yazı bandı kırmızı çizgiyle. kadraj_kontrol.jpg"""
     klasor = pathlib.Path(klasor)
@@ -128,6 +169,8 @@ def kare_sayfasi(klasor):
 
 if __name__ == "__main__":
     k = KOK / sys.argv[1]
+    if "--duzelt" in sys.argv:
+        print("düzeltilen kadraj ucu:", duzelt(k))
     h, u, e = denetle(k)
     for s in h:
         print("HATA:", s)

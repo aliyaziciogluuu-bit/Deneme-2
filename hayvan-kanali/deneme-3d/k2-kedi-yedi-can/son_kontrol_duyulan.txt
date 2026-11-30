@@ -1,0 +1,7 @@
+000 fark=0 | Kedinin yedi canı var derler. Gel, düşerken ne yaptığına bakalım. || Kedinin 7 canı var derler. Gel, düşerken ne yaptığına bakalım.
+001 fark=0 | Gerçek şu: kedin düşerken havada kendi kendine fizik dersi veriyor. || Gerçek şu, kedin düşerken havada kendi kendine fizik dersi veriyor.
+002 fark=1 | Yüksek hızlı kameralara göre kafanın konumu hareketi gövdeye aktarıyor ve kedi ayakları üstüne dönebiliyor. || Yüksek hızlı kameralara göre kafanın konumu hareketi gövdeye aktarıyor ve keder ayakları üstüne dönebiliyor. || large-v3: Yüksek hızlı kameralara göre kafanın konumu hareketi gövdeye aktarıyor ve kedi ayakları üstüne dönebiliyor.
+003 fark=0 | Bir üniversite kliniği, yüksekten düşen bin yüz yirmi beş kediyi inceledi. || Bir üniversite kliniği yüksekten düşen 1125 kediyi inceledi.
+004 fark=0 | Küçük bir hastane çalışmasında kedilerin çoğu hastaneden sağ çıktı, ama hepsi değil. || Küçük bir hastane çalışmasında kedilerin çoğu hastaneden sağ çıktı ama hepsi değil.
+005 fark=0 | Yani yedi can yok: sık bildirilen yaralar burun kanaması, damak kırığı ve göğüs boşluğunda hava birikmesi. || Yani 7 can yok. Sık bildirilen yaralar burun kanaması, damak kırığı ve göğüs boşluğunda hava birikmesi.
+006 fark=0 | Senin kedin hiç havada dönüp ayakları üstüne indi mi? || Senin kedin hiç havada dönüp ayakları üstüne indi mi?

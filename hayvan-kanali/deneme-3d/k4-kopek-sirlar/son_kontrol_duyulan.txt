@@ -1,0 +1,11 @@
+000 fark=0 | Köpeğin sana söylemediği üç sır var. || Köpeğin sana söylemediği üç sır var.
+001 fark=0 | Sır bir: başını yana eğmesi sevimlilik numarası olmayabilir. || Sır bir, başını yana eğmesi sevimlilik numarası olmayabilir.
+002 fark=0 | Bir üniversite araştırmasında, oyuncak adlarını çok hızlı öğrenen birkaç köpek o adı duyunca başlarını sık sık yana eğdi. || Bir üniversite araştırmasında oyuncak adlarını çok hızlı öğrenen birkaç köpek o adı duyunca başlarını sık sık yana eğdi.
+003 fark=0 | Araştırmacılar bunu anlamlı sözcüklerin işlenmesiyle ilişkilendiriyor. || Araştırmacılar bunu anlamlı sözcüklerin işlenmesiyle ilişkilendiriyor.
+004 fark=0 | Sır iki: sen başka bir köpek gibi görünen bir peluşu sevince, köpeğin kıskançlığa benzer davranışlar gösterebiliyor. || Sır iki, sen başka bir köpek gibi görünen bir peluşu sevince köpeğin kıskançlığa benzer davranışlar gösterebiliyor.
+005 fark=0 | Bir araştırmada sahipler gerçekçi bir peluş köpeği sevip kendi köpeklerini yok saydı; köpekler sahibini dürttü, araya girmeye çalıştı. || Bir araştırmada sahipler gerçekçi bir peluşköpeği sevip kendi köpeklerini yoksaydı, köpekler sahibini dürttü araya girmeye çalıştı.
+006 fark=2 | Aynı davranışlar kitap ya da balkabağı kovası karşısında çok daha azdı. || Aynı davranışlar kitap ya da balka bakovası karşısında çok daha azdı. || large-v3: Aynı davranışlar kitap ya da balkabağı kovası karşısında çok daha azdı.
+007 fark=0 | Sır üç: sen ona bakınca köpeğin yüzü daha çok oynuyor. || Sır 3. Sen ona bakınca köpeğin yüzü daha çok oynuyor.
+008 fark=0 | Küçük bir araştırmada, insan dikkatliyken köpeklerin yüz hareketleri arttı; yemek gösterilince değişmedi. || Küçük bir araştırmada insan dikkatliyken köpeklerin yüz hareketleri arttı. Yemek gösterilince değişmedi.
+009 fark=0 | Yani köpeğin sır saklamıyor; biz bakmayı unutuyoruz. Bunlar küçük çalışmalar, kesin hüküm değil. || Yani köpeğin sır saklamıyor. Biz bakmayı unutuyoruz. Bunlar küçük çalışmalar. Kesin hüküm değil.
+010 fark=0 | Sen hangisini fark etmiştin? || Sen hangisini fark etmiştin?

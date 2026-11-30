@@ -4,7 +4,7 @@ Akış (en fazla 2 tur):
   1. son_kontrol.py çalışır; ses farkı ikinci dinlemede de süren cümleler son_kontrol_sorunlu.json'a yazılır.
   2. Her sorunlu cümle seslendir_bulut.py --cumle N ile yeniden okunur (en fazla 3 deneme, "fark 0" olana kadar).
   3. Video yeniden kurulur (video.py + efekt_ekle.py) ve son kontrol baştan çalışır.
-Kadraj hataları kendiliğinden düzeltilmez (cekimler.json a/b değeri insan kararı); rapora yazılır.
+Kadraj hataları kadraj_kontrol.duzelt ile kendiliğinden düzeltilir (gözü %42 yüksekliğe getiren cy ayarı; baş konumu gerekli).
 
 Kullanım:  python onar.py deneme-3d/g11-sican-gidik
 """
@@ -39,8 +39,13 @@ def main():
         if not kalan:
             print(f"tur {tur}: BÜTÜN TESTLER GEÇTİ")
             return 0
-        if not sorunlu:
-            print(f"tur {tur}: kalan testler sesle ilgili değil, elle bakılmalı:")
+        kadraj = any("Shorts kadrajı" in s for s in kalan)
+        if kadraj:  # 30 Kas: kadraj hatası da kendiliğinden düzeltilir (gözü %42 yüksekliğe getiren cy ayarı)
+            sys.path.insert(0, str(KOK))
+            import kadraj_kontrol
+            print(f"tur {tur}: kadraj düzeltildi ({kadraj_kontrol.duzelt(klasor)} uç)")
+        if not sorunlu and not kadraj:
+            print(f"tur {tur}: kalan testler sesle ya da kadrajla ilgili değil, elle bakılmalı:")
             print("\n".join(kalan))
             return 1
         print(f"tur {tur}: yeniden okunacak cümleler {sorunlu}")
