@@ -1,0 +1,11 @@
+# Kaynak eşleme – Huni Kazan Karınca Aslanı Larvaları Avına Kum Fırlatıyor! 🐜 #shorts
+
+Kaynaklar 30 Kas 2026'da kaynaklar/ altına kaydedildi (PubMed kayıtları NCBI eutils ile, PMC tam metinleri eutils efetch ile, ADW sayfa metni). Açılamayan kaynak kullanılmadı. Her cümle için en az bir Vikipedi dışı kaynak var; Vikipedi kullanılmadı.
+
+cümle no → kaynak bağlantısı → kaynakta geçen ifade
+
+- c1: «Huni kazan karınca aslanı larvaları, avlarına kum fırlatıyor.» → Lo Bello ve ark. 2026 (PMC13245912); Larabee ve Suarez 2015 (PMC4429970); Büsse ve ark. 2021 (PMC8440033) → Lo Bello: «Pit-building antlion larvae (Myrmeleon spp.) throw sand at prey that approach their pit»; Larabee: «Antlions also throw sand directly at potential prey items, further destabilizing them»; Büsse: «antlions throw sand, mainly to cause sandslides towards the centre of the pit»
+- c2: «Araştırmalarda larvanın başını ve çenesini mancınık gibi kullandığı anlatılıyor.» → Lo Bello ve ark. 2026 (PMC13245912) → Lo Bello: «using their head and mandibles as a backward-directed 'biological catapult'»
+- c3: «Larva bunu, kumda kazdığı huni biçimli tuzağın dibinde yapıyor.» → Larabee ve Suarez 2015 (PMC4429970); Lo Bello ve ark. 2026 → Larabee: «The larvae dig conical pit traps in sand or fine soil and lie at the bottom for ground-foraging arthropod prey to fall in»; Lo Bello: «they excavate an inverted conical pit … ultimately ending at the centre of the pit»; «the larvae position themselves at the bottom, buried beneath the sand with only the antennae and the anterior edges of the mandibles exposed»
+- c4: «Huninin duvarları kararsız; kum kayınca av, larvanın bulunduğu merkeze doğru kayabiliyor.» → Büsse ve ark. 2021 (PMC8440033); Larabee ve Suarez 2015 → Büsse: «prey items will slide towards the centre—where the antlion ambushes—when entering the trap»; «the resulting sandslides can relocate the trapped prey towards the centre of the pit»; Larabee: «The walls of the pit are unstable and cause would-be escapees to stumble toward the waiting antlion.»
+- c5: «Yani huni kazan karınca aslanı larvaları, avlarına kum fırlatıyor.» → ÖZET c1–c4: c1 ile aynı güçte, aynı kapsam (huni kazan larvalar, avlarına) → c1 ile aynı kaynaklar: Lo Bello 2026; Larabee 2015; Büsse 2021

@@ -38,6 +38,7 @@ def bicim_ayarla(senaryo):
 SR = 48000
 ARA_CUMLE, ARA_SAHNE, GIRIS, BITIS = 0.35, 0.85, 0.7, 2.5
 GECIS = 0.35  # çekimler arası geçiş süresi (sn)
+KANCA_SURE = 1.6  # kanca kapağının tam görünür kaldığı süre (sn)
 YAZI = "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf"
 YAZI_KALIN = "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"
 
@@ -407,6 +408,42 @@ class Sahne:
                 self.ust.alpha_composite(k, ((G - k.width) // 2, y))
                 y += k.height - 30
 
+        # Kanca kapağı (30 Kasım, rakip analizi: ilk kare kapak resmi gibi olmalı). senaryo.json > "kanca": ["ÜST", "ALT"]
+        # İlk KANCA_SURE saniye ekranın üst üçte birini dev, konturlu, renkli yazı kaplar; sonra solup sabit üst yazıya döner.
+        self.kanca = None
+        if DIKEY and self.senaryo.get("kanca"):
+            f = ImageFont.truetype(YAZI_KALIN, 170)
+            kelimeler = " ".join(self.senaryo["kanca"]).split()
+            while max(f.getlength(k) for k in kelimeler) > G - 70 and f.size > 96:
+                f = ImageFont.truetype(YAZI_KALIN, f.size - 6)
+            def kir(font):  # satırları genişliğe göre yeniden kır
+                sat, s = [], ""
+                for k in kelimeler:
+                    aday = (s + " " + k).strip()
+                    if font.getlength(aday) <= G - 70:
+                        s = aday
+                    else:
+                        sat.append(s)
+                        s = k
+                return [x for x in sat + [s] if x]
+            satirlar_k = kir(f)
+            while len(satirlar_k) > 3 and f.size > 110:  # en çok 3 satır: hayvanın gözü yazının altında kalsın
+                f = ImageFont.truetype(YAZI_KALIN, f.size - 8)
+                satirlar_k = kir(f)
+            renkler = [(255, 255, 255), (255, 214, 64), (255, 72, 56), (255, 255, 255)]
+            katlar = [yazi_katmani([x], f, renkler[i % 4], 12) for i, x in enumerate(satirlar_k)]
+            yuk = sum(k.height for k in katlar) - 34 * (len(katlar) - 1) + 60
+            self.kanca = Image.new("RGBA", (G, yuk), (0, 0, 0, 0))
+            # okunurluk için üstten aşağı kararan yumuşak bant
+            bant = Image.new("L", (1, yuk))
+            for yy in range(yuk):
+                bant.putpixel((0, yy), int(150 * (1 - yy / yuk) ** 0.8))
+            self.kanca.paste(Image.new("RGBA", (G, yuk), (0, 0, 0, 255)), (0, 0), bant.resize((G, yuk)))
+            y = 20
+            for k in katlar:
+                self.kanca.alpha_composite(k, ((G - k.width) // 2, y))
+                y += k.height - 34
+
     def gorsel(self, c):
         anahtar = (c["gorsel"], c.get("kip"))
         if anahtar not in self._gorsel:
@@ -479,8 +516,15 @@ class Sahne:
                 kat = soluk(kat, oran)
                 kare.paste(kat, ((G - kat.width) // 2, y), kat)
 
-        if self.ust is not None:
-            kare.paste(self.ust, (0, 130), self.ust)
+        kanca_oran = 0.0
+        if self.kanca is not None:
+            kanca_oran = 1.0 if t < KANCA_SURE else max(1.0 - (t - KANCA_SURE) / 0.3, 0.0)
+            if kanca_oran > 0:
+                kat = soluk(self.kanca, kanca_oran) if kanca_oran < 1 else self.kanca
+                kare.paste(kat, (0, 70), kat)
+        if self.ust is not None and kanca_oran < 1:
+            kat = soluk(self.ust, 1 - kanca_oran) if kanca_oran > 0 else self.ust
+            kare.paste(kat, (0, 130), kat)
         if self.kelime is not None:
             g = next((g for g in self.kelime if g[0][1] <= t < g[-1][2]), None)
             if g:

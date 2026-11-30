@@ -1,0 +1,11 @@
+# Kaynak eşleme – Bazı At Kılı Solucanları Cırcır Böceğini Suya Atlatıyor! 🦗 #shorts
+
+Kaynaklar 30 Kas 2026'da kaynaklar/ altına kaydedildi (PubMed kayıtları NCBI eutils ile, PMC tam metinleri eutils efetch ile, ADW sayfa metni). Açılamayan kaynak kullanılmadı. Her cümle için en az bir Vikipedi dışı kaynak var; Vikipedi kullanılmadı.
+
+cümle no → kaynak bağlantısı → kaynakta geçen ifade
+
+- c1: «Bazı at kılı solucanları, cırcır böceğini suya atlatıyor.» → ADW Nematomorpha; Libersat ve ark. 2009 (PMID 19067631); Ponton ve ark. 2011 (PMID 22476265) → ADW: «infected cricket hosts such as Nemobius sylvestris are known to behave erratically, to the point of suicidally jumping into water when the juveniles are ready to be released»; Libersat: «a worm may influence the nervous system of its cricket host and manipulate the cricket into committing suicide by jumping into water»; Ponton: «hairworms … induce a spectacular 'suicide' water-seeking behavior in their terrestrial insect hosts»
+- c2: «Araştırmacılar, solucan olgunlaşınca böceğin düzensizleşip suya atladığını bildiriyor.» → ADW Nematomorpha; Biron ve ark. 2006 (PMID 17201766) → ADW: «infected cricket hosts such as Nemobius sylvestris are known to behave erratically, to the point of suicidally jumping into water when the juveniles are ready to be released»; Biron: «the cricket Nemobius sylvestris when it is driven to water by the hairworm Paragordius tricuspidatus»
+- c3: «Parazit, çoğu zaman bütün vücut boşluğunu dolduracak kadar büyüyor.» → ADW Nematomorpha → ADW: «Larvae grow into juveniles within their hosts … at which point they have usually reached their full adult sizes, often filling the entire body cavities of their hosts.»
+- c4: «Genç solucanın yetişkin hayatı için suya ulaşması gerekiyor.» → ADW Nematomorpha; Hanelt ve ark. 2005 (PMID 16182867) → ADW: «Juveniles must be released into water»; Hanelt: «Members of both of these groups are free-living as adults in marine and freshwaters respectively.»; «hosts are manipulated by the parasites to enter water»
+- c5: «Yani bazı at kılı solucanları, cırcır böceğini suya atlatıyor.» → ÖZET c1–c4: c1 ile aynı güçte, aynı kapsam (bazı at kılı solucanları, cırcır böceği) → c1 ile aynı kaynaklar: ADW; Libersat 2009; Ponton 2011
