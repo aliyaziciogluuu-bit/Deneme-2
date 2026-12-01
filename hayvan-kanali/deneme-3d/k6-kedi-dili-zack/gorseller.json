@@ -1,0 +1,58 @@
+{
+ "stil": "Photorealistic 3D CGI render in the style of a realistic animated science and medical explainer short: true-to-life animal proportions and anatomy, normal-sized eyes, neutral natural expression, detailed realistic fur, skin and wet tongue textures, clean soft studio-like key light with gentle rim light, natural slightly cool colors, crisp focus with subtle depth of field, simple uncluttered background, vertical 9:16 composition with the main subject large. Not a cartoon, not Pixar, not cute, no big eyes, no exaggerated features. No human faces, no text, no letters, no numbers, no arrows, no watermark, no logo.",
+ "gorseller": [
+  {
+   "ad": "g_tarcin",
+   "oran": "9:16",
+   "aday": 2,
+   "istem": "Character reference portrait: exactly one young orange tabby domestic cat named Tarçın (bright ginger fur with darker orange stripes, white chin and chest, big amber-green eyes, two upright ears with pale pink insides, pink nose, long white whiskers, one striped tail) sitting upright on a soft beige sofa in a cozy sunlit living room, front view, whole cat visible, calm curious expression, eyes at about 45% of the frame height looking at the camera. Absolutely no text, no letters, no numbers, no watermark, no logo in any corner.",
+   "not": "Karakter tabanı (Tarçın). Diğer sahneler bundan Kontext ile türetilir."
+  },
+  {
+   "ad": "g_dil_yuzey",
+   "oran": "9:16",
+   "aday": 0,
+   "istem": "k5'ten (k_dil_dalis klibinin kaynağı).",
+   "bas": null
+  },
+  {
+   "ad": "g_t_yalama",
+   "oran": "9:16",
+   "aday": 1,
+   "istem": "Close-up: exactly one adult orange tabby domestic cat (ginger fur with darker orange mackerel stripes, white chin and white chest patch, green-amber eyes of normal size, two upright ears, pink nose, white whiskers, one striped tail) licking the back of one human hand that enters from the bottom of the frame (only the hand and wrist, five fingers, no person, no face). The cat's rough pink tongue presses on the skin, eyes half closed, plain warm-grey studio background, the cat's eyes at about 40% of the frame height. Absolutely no text, no letters, no numbers, no watermark, no logo in any corner.",
+   "not": "Örnek kare (tarz onayı için). c1."
+  },
+  {
+   "ad": "g_t_kendini",
+   "oran": "9:16",
+   "aday": 0,
+   "kontext": "g_tarcin",
+   "istem": "The same orange tabby cat now grooms itself: it turns its head and licks the fur on its own shoulder with its small pink tongue, eyes half closed; keep the cat's exact look, sofa and lighting.",
+   "not": "c4"
+  },
+  {
+   "ad": "g_t_arkadas",
+   "oran": "9:16",
+   "aday": 0,
+   "kontext": "g_tarcin",
+   "istem": "Add a fluffy grey tabby cat sitting right next to the same orange tabby cat on the sofa; the orange cat gently licks the top of the grey cat's head while the grey cat closes its eyes; exactly two cats; keep the orange cat's exact look and the room.",
+   "not": "c5"
+  },
+  {
+   "ad": "g_t_makro",
+   "oran": "9:16",
+   "aday": 0,
+   "kontext": "g_t_yalama",
+   "istem": "Extreme macro close-up of the same cat's rough pink tongue touching the skin of the hand, the tongue surface covered in tiny backward-pointing papillae, the cat's chin and whiskers soft-focused at the top; no face of any person.",
+   "not": "c6"
+  },
+  {
+   "ad": "g_t_bakis",
+   "oran": "9:16",
+   "aday": 0,
+   "kontext": "g_tarcin",
+   "istem": "The same orange tabby cat now looks straight into the camera with a mischievous playful look, mouth slightly open showing two tiny fangs, one human finger (no person, no face) close to its mouth at the bottom of the frame; keep the cat's exact look, sofa and lighting; camera closer, the face fills the middle of the frame.",
+   "not": "c7"
+  }
+ ]
+}

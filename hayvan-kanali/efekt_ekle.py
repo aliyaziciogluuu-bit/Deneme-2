@@ -51,11 +51,23 @@ def main():
     for n in [int(x) for x in g.parilti.split(",") if x.strip()]:
         if 1 <= n <= len(sahne_bas):
             olaylar.append(("parilti.wav", sahne_bas[n - 1] + 0.1, g.seviye - 4))
+    # 1 Ara: cümleye bağlı olay sesleri (Zack tarzı). senaryo.json cümlesinde
+    #   "sfx": [{"ad": "freesound/yalama_kisa.mp3", "t": 0.1, "db": -16, "sure": 2.0}]  (t: cümle başına göre sn)
+    import json as _json
+    import video as _video
+    _cumleler, _, _, _sen = _video.cizelge(k)
+    _duz = [c for s in _sen.get("sahneler", []) for c in s.get("cumleler", [])]
+    for _i, _c in enumerate(_cumleler):
+        for _e in (_duz[_i].get("sfx", []) if _i < len(_duz) else []):
+            olaylar.append((_e["ad"], max(_c["bas"] + _e.get("t", 0.0), 0), _e.get("db", g.seviye), _e.get("sure")))
     girdiler, filtre, etiketler = ["-i", str(yedek)], [], []
-    for j, (dosya, t, db) in enumerate(olaylar, start=1):
+    for j, olay in enumerate(olaylar, start=1):
+        dosya, t, db = olay[:3]
+        sure_e = olay[3] if len(olay) > 3 else None
         girdiler += ["-i", str(EFEKT / dosya)]
         ms = int(t * 1000)
-        filtre.append(f"[{j}:a]volume={db}dB,adelay={ms}|{ms}[e{j}]")
+        kes = f"atrim=0:{sure_e},afade=t=out:st={max(sure_e - 0.25, 0)}:d=0.25," if sure_e else ""
+        filtre.append(f"[{j}:a]aformat=channel_layouts=stereo,{kes}volume={db}dB,adelay={ms}|{ms}[e{j}]")
         etiketler.append(f"[e{j}]")
     import json
     muzik = g.muzik or json.loads((k / "senaryo.json").read_text(encoding="utf-8")).get("muzik")
