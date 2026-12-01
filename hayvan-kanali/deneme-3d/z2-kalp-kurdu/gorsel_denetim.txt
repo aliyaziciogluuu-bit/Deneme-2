@@ -14,3 +14,4 @@ s7a: KABUL, bas=[0.42, 0.51, 0.48]
 s7b: KABUL, bas=[0.34, 0.37, 0.31]
 s8a: KABUL, bas=[0.52, 0.44, 0.31]
 Not: s6b (künye eriyip kıymık) ve s7a (çerçevede sahte yazı) tur 1 RET → Kontext ile düzeltildi; s5a (havada küçük köpek figürü) kullanılmadı.
+s8b: KABUL, bas=[0.75, 0.42, 0.37] (patron kontrolü: 4 bacak, tek kuyruk gövde arkasında, normal göz, yazı yok; kalite kontrol RET sonrası s8a yerine)

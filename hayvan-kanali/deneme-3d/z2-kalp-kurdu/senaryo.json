@@ -25,7 +25,7 @@
  ],
  "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
  "altyazi_stili": "zack",
- "altyazi_y": 0.74,
+ "altyazi_y": 0.77,
  "glitch": true,
  "muzik": "lyria_gerilim",
  "ilk_kare": "Mavi tonlu bahçede uyuyan Karamel'in burnuna bir sivrisinek konuyor; kapak yazısı KÖPEĞİN KALBİNDE SOLUCAN!",
@@ -44,7 +44,7 @@
       {
        "ad": "freesound/vizilti.mp3",
        "t": 0.8,
-       "db": -16,
+       "db": -21,
        "sure": 1.0
       }
      ]
@@ -68,13 +68,14 @@
      "gorsel_fikri": "X-ray: larvae grow into long worms in vessels",
      "grafik": {
       "metin": "BİRKAÇ AY",
-      "renk": "krom"
+      "renk": "krom",
+      "sure": 2.0
      },
      "sfx": [
       {
        "ad": "freesound/top_sekme.mp3",
        "t": 1.4,
-       "db": -17,
+       "db": -22,
        "sure": 1.5
       }
      ]
@@ -87,7 +88,7 @@
       {
        "ad": "freesound/kalp_atisi.mp3",
        "t": 0.0,
-       "db": -16,
+       "db": -21,
        "sure": 3.5
       }
      ]
@@ -99,7 +100,7 @@
      "gorsel_fikri": "Close x-ray heart with worms, calendar pages flipping",
      "grafik": {
       "metin": "3–5 YIL",
-      "renk": "kirmizi"
+      "renk": "sari"
      }
     },
     {
@@ -110,7 +111,7 @@
       {
        "ad": "freesound/kopek_soluma.mp3",
        "t": 0.2,
-       "db": -15,
+       "db": -20,
        "sure": 2.0
       }
      ]
@@ -122,25 +123,27 @@
      "grafik": {
       "metin": "ÖNLENEBİLİR",
       "renk": "yesil",
-      "isaret": "onay"
+      "isaret": "onay",
+      "y": 0.15,
+      "olcek": 0.7
      },
      "sfx": []
     },
     {
-     "yazi": "Karamel artık sivrisinekten kaçıyor. Seninki ne yapıyor?",
+     "yazi": "Karamel artık sivrisinekten kaçıyor. Seninki kaçar mı?",
      "dayanak": "Espri ve yorum sorusu; bilgi iddiası yok.",
      "gorsel_fikri": "Karamel runs away from a mosquito comically",
      "sfx": [
       {
        "ad": "freesound/vizilti.mp3",
        "t": 0.0,
-       "db": -16,
+       "db": -21,
        "sure": 1.0
       },
       {
        "ad": "freesound/kacis.mp3",
        "t": 0.6,
-       "db": -14
+       "db": -19
       }
      ]
     }
@@ -149,5 +152,6 @@
  ],
  "ses_adi": "Puck",
  "uslup": "Highly energetic viral animated science Shorts storyteller speaking native Istanbul Turkish: young male voice, genuinely excited and amazed, like telling a friend the coolest fact he just learned; lively upbeat fast pace (about 2.5 words per second), rising excitement on every reveal, strong emphasis on key words, tiny suspense pause right before each surprising fact, big playful energy on the final question, smiling voice, natural and conversational, not shouting, not robotic",
- "sabit_yorum": "Senin köpeğin hiç sivrisinek kovaladı mı? 🦟🐶 Kalp kurdu önlenebilir: koruyucu ilaç için veteriner hekimine danış ve ilacı düzenli, zamanında ver. Köpek sahibi bir arkadaşına gönder 🙏 Yorumlara yaz, hepsini okuyorum."
+ "sabit_yorum": "Köpeğine koruyucu ilaç veriyor musun? Evet ya da hayır yaz 🦟🐶 Kalp kurdu önlenebilir: koruyucu ilaç için veteriner hekimine danış ve ilacı düzenli, zamanında ver. Köpek sahibi bir arkadaşına gönder 🙏",
+ "muzik_db": -25
 }

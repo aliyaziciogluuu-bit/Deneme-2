@@ -3,58 +3,56 @@
   "yazi": "Köpeğinin damarlarında, hatta kalbinde solucanlar yaşayabilir.",
   "duyulan": "Köpeğinin damarlarında hatta kalbinde solucanlar yaşayabilir.",
   "hata": 0,
-  "sure": 4.12,
+  "sure": 3.98,
   "uygun": true
  },
  "001": {
   "yazi": "Enfekte bir hayvanı ısırmış sivrisinek, Karamel'i ısırınca larvaları bırakabilir.",
-  "duyulan": "enfekte bir hayvanı ısırmış sivrisinek karameli ısırınca larvaları bırakabilir.",
+  "duyulan": "Enfekte bir hayvanı ısırmış sivrisinek, karameli ısırınca larvaları bırakabilir.",
   "hata": 0,
-  "sure": 4.66,
+  "sure": 4.36,
   "uygun": true
  },
  "002": {
   "yazi": "Larvalar birkaç ay içinde büyüyüp yetişkin solucana dönüşür.",
   "duyulan": "Larvalar birkaç ay içinde büyüyüp yetişkin solucana dönüşür.",
   "hata": 0,
-  "sure": 3.67,
+  "sure": 3.14,
   "uygun": true
  },
  "003": {
   "yazi": "Kalbe giden damarlara yerleşir, ağır vakada kalbin içine bile girerler.",
   "duyulan": "Kalbe giden damarlara yerleşir, ağır vakada kalbin içine bile girerler.",
   "hata": 0,
-  "sure": 4.58,
-  "uygun": true,
-  "tek_basina": true
+  "sure": 4.08,
+  "uygun": true
  },
  "004": {
   "yazi": "Ve orada üç ila beş yıl yaşayabilirler.",
   "duyulan": "ve orada 3 ila 5 yıl yaşayabilirler.",
   "hata": 0,
-  "sure": 2.34,
+  "sure": 2.74,
   "uygun": true
  },
  "005": {
   "yazi": "Öksürük, çabuk yorulma ve zor nefes görülebilir; bazen hiç belirti olmaz.",
-  "duyulan": "Öksürük, çabuk yorulma ve zor nefes görülebilir. Bazen hiç belirti olmaz.",
-  "hata": 0,
-  "sure": 4.28,
-  "uygun": true,
-  "tek_basina": true
+  "duyulan": "Öksürük, çabuk yorulma ve zor nefes görülebilir. Bazen hiç belirte olmaz.",
+  "hata": 1,
+  "sure": 4.46,
+  "uygun": true
  },
  "006": {
   "yazi": "İyi haber: kalp kurdu önlenebilir. Koruyucu ilacı veterinerine sor.",
-  "duyulan": "İyi haber, kalp kurdu önlenebilir. Koruyucu ilacı veterinerine sor.",
+  "duyulan": "İyi haber kalp kurdu önlenebilir. Koruyucu ilacı veterinerine sor.",
   "hata": 0,
-  "sure": 3.49,
+  "sure": 3.6,
   "uygun": true
  },
  "007": {
-  "yazi": "Karamel artık sivrisinekten kaçıyor. Seninki ne yapıyor?",
-  "duyulan": "Karamel artık sivrisinekten kaçıyor. Seninki ne yapıyor?",
+  "yazi": "Karamel artık sivrisinekten kaçıyor. Seninki kaçar mı?",
+  "duyulan": "Karamel artık sivrisinekten kaçıyor. Seninki kaçar mı?",
   "hata": 0,
-  "sure": 2.72,
+  "sure": 3.12,
   "uygun": true
  }
 }

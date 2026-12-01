@@ -11,4 +11,4 @@ cümle no → kaynak → kaynakta geçen ifade
 - c5: «Ve orada üç ila beş yıl yaşayabilirler.» → Merck: «Heartworms typically live for 3–5 years in an animal's body.»
 - c6: «Öksürük, çabuk yorulma ve zor nefes görülebilir; bazen hiç belirti olmaz.» → Merck: «Common signs of heartworm infection include coughing, exercise intolerance, failure to grow, labored breathing» ; «Even though they may have many worms, sedentary dogs may show few or no signs.»
 - c7: «İyi haber: kalp kurdu önlenebilir. Koruyucu ilacı veterinerine sor.» → Merck: «Heartworm infection is preventable. Several medications that are both safe and effective at preventing infection are available from your veterinarian.»
-- c8: «Karamel artık sivrisinekten kaçıyor. Seninki ne yapıyor?» → Espri ve yorum sorusu; bilgi iddiası yok.
+- c8: «Karamel artık sivrisinekten kaçıyor. Seninki kaçar mı?» → Espri ve yorum sorusu; bilgi iddiası yok.

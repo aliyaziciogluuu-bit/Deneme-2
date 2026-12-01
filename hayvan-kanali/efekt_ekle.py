@@ -72,6 +72,7 @@ def main():
         etiketler.append(f"[e{j}]")
     import json
     muzik = g.muzik or json.loads((k / "senaryo.json").read_text(encoding="utf-8")).get("muzik")
+    g.muzik_seviye = json.loads((k / "senaryo.json").read_text(encoding="utf-8")).get("muzik_db", g.muzik_seviye)  # 1 Ara
     ana = "[0:a]"
     if muzik:  # müzik altlığı: döngüde çalar, konuşma varken sidechain ile bastırılır, sonda 1 sn kısılarak biter
         yol = next((KOK / "sesler" / "muzik").glob(muzik + ".*"))

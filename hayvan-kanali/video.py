@@ -433,7 +433,7 @@ class Sahne:
         self.alt = altyazilar(self.cumleler)
         self.kelime = kelime_altyazilari(self.cumleler) if DIKEY and self.senaryo.get("altyazi_stili") in ("kelime", "zack") else None  # zack: 1 Ara, vurgusuz beyaz
         _duz = [c for s in self.senaryo.get("sahneler", []) for c in s.get("cumleler", [])]
-        self.grafikler = [dict(_duz[i]["grafik"], bas=cz["bas"] + 0.15, bit=cz["bit"]) for i, cz in enumerate(self.cumleler)
+        self.grafikler = [dict(_duz[i]["grafik"], bas=cz["bas"] + 0.15, bit=min(cz["bit"], cz["bas"] + 0.15 + _duz[i]["grafik"].get("sure", 99))) for i, cz in enumerate(self.cumleler)
                           if i < len(_duz) and _duz[i].get("grafik")]  # 1 Ara: Zack tarzı ekran grafikleri
         for gc in self.grafikler:
             gc.setdefault("renk", "krom")
@@ -580,11 +580,12 @@ class Sahne:
                 gk = self.katman(("g", gc["metin"], gc["renk"], gc.get("isaret")), lambda: grafik_katmani(gc["metin"], gc["renk"], gc.get("isaret")))
                 p = min((t - gc["bas"]) / 0.22, 1.0)
                 olcek = 0.55 + 0.55 * p if p < 1 else 1.0 + 0.06 * max(0.0, 1 - (t - gc["bas"] - 0.22) / 0.15)
+                olcek *= gc.get("olcek", 1.0)
                 kat = gk.resize((max(int(gk.width * olcek), 1), max(int(gk.height * olcek), 1)))
                 cik_g = min((gc["bit"] - t) / 0.2, 1.0)
                 if cik_g < 1:
                     kat = soluk(kat, max(cik_g, 0))
-                kare.paste(kat, ((G - kat.width) // 2, int(Y * 0.30) - kat.height // 2), kat)
+                kare.paste(kat, ((G - kat.width) // 2, int(Y * gc.get("y", 0.30)) - kat.height // 2), kat)
         if self.kelime is not None:
             g = next((g for g in self.kelime if g[0][1] <= t < g[-1][2]), None)
             if g:
