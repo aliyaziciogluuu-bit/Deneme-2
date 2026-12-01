@@ -126,3 +126,4 @@ Hepsi Studio'da "Planlandı", taslak yok; SHA-256 tamam; "Değiştirilmiş/yapay
 
 Ek işler: kış derlemesi DOI → DergiPark bağlantısı yapıldı; 6–9 Ara 16:00 Shorts'larındaki ekip notları silindi; baykuş Shorts'larında İlgili video zaten doğruydu; yarasa s2 zaten "Liste dışı"ydı.
 Notlar: Kırlangıç yuva yüklemesinde onay penceresi "Video yayınlandı" dedi ama listede "Planlandı – 9 Ara" (Studio'nun planlı videoda da kullandığı ifade). Studio'da "Kimliğinizi doğrulayın" uyarısı duruyor (kanal sahibinin kararı). İndirilen yerel kopyalar silindi; Drive ve YouTube'a dokunulmadı.
+- 1 Aralık sabah: 12:00'de iki Shorts çakışıyordu (kirpi köpük + gerçekçi deneme ev çıyanı). Kanal sahibi Studio'dan **ev çıyanını 15:00'e** aldı. Bugün: 12:00 kirpi köpük · 15:00 ev çıyanı · 18:00 karga uzun · 19:00 sivrisinek (3D seri). Kural: aynı gün iki Shorts arasında en az 3 saat.
