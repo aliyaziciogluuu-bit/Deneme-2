@@ -53,16 +53,6 @@
    "kesme": true,
    "gorseller": [
     {
-     "gorsel": "g_c4_saat",
-     "klip": "k4"
-    }
-   ]
-  },
-  {
-   "n": 1,
-   "kesme": true,
-   "gorseller": [
-    {
      "gorsel": "g_c5_huzursuz",
      "klip": "k5"
     }

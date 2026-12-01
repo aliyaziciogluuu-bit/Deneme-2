@@ -1,8 +1,8 @@
 000 fark=0 | Köpeğin masadan çikolata kaptı. Şimdi içinde neler oluyor? || Köpeğin masadan çikolata kaptı. Şimdi içinde neler oluyor?
-001 fark=0 | Çikolatadaki teobromin ve kafein bağırsaktan kolayca emilir ve vücuda geniş ölçüde yayılır. || Çikolatadaki teobromin ve kafein bağırsaktan kolayca emilir ve vücuda geniş ölçüde yayılır.
+001 fark=1 | Çikolatadaki teobromin ve kafein bağırsaktan kolayca emilip vücuda yayılır. || Çikolatadaki teobromin ve kafein barsaktan kolayca emilip vücuda yayılır. || large-v3: Çikolatadaki teobromin ve kafein bağırsaktan kolayca emilip vücuda yayılır.
 002 fark=0 | Bu maddeler kalbi hızlandırır ve sinir sistemini uyarır. || Bu maddeler kalbi hızlandırır ve sinir sistemini uyarır.
-003 fark=1 | Köpeğin vücudu teobrominin yarısını yaklaşık on yedi buçuk saatte atar, yani etkisi uzun sürebilir. || Köpeğin vücudu Theobrominin yarısını yaklaşık 17 buçuk saatte atar. Yani etkisi uzun sürebilir. || large-v3: Köpeğin vücudu teobrominin yarısını yaklaşık 17,5 saatte atar. Yani etkisi uzun sürebilir.
-004 fark=0 | Belirtiler genelde altı ila on iki saat içinde başlar: kusma, ishal ve huzursuzluk. || Belirtiler genelde 6 ila 12 saat içinde başlar. Kusma, ishal ve huzursuzluk.
-005 fark=0 | Kakao tozu ve bitter çikolata, sütlü çikolatadan daha fazla zararlı madde içerir. Sütlü çikolata da zehirleyebilir. || Kakao tozu ve bitter çikolata sütlü çikolatadan daha fazla zararlı madde içerir, sütlü çikolata da zehirleyebilir.
-006 fark=0 | Köpeğin çikolata yediyse belirti beklemeden, vakit kaybetmeden veteriner hekime ulaş. Evde kendi başına kusturmaya çalışma. || Köpeğin çikolata yedi ise belirti beklemeden, vakit kaybetmeden veteriner hekime ulaş. Evde kendi başına kusturmaya çalışma.
+003 fark=0 | Etkisi uzun sürebilir: teobrominin yarısının atılması yaklaşık on yedi buçuk saat alır. || Etkisi uzun sürebilir. Teobrominin yarısının atılması yaklaşık 17,5 saat alır.
+004 fark=0 | Belirtiler genelde altı ila on iki saatte başlar: kusma, ishal, huzursuzluk. || Belirtiler genelde 6 ila 12 saatte başlar. Kusma, ishal, huzursuzluk...
+005 fark=0 | Kakao tozu ve bitter çikolata daha tehlikelidir, ama sütlü çikolata da zehirleyebilir. || Kakao tozu ve bitter çikolata daha tehlikelidir ama sütlü çikolata da zehirleyebilir.
+006 fark=0 | Yediyse beklemeden veterinere götür. || Yediyse beklemeden veterinere götür.
 007 fark=0 | Senin köpeğin hiç çikolata çaldı mı? || Senin köpeğin hiç çikolata çaldı mı?

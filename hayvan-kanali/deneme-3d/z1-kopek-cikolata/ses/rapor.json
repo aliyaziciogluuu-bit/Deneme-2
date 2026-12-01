@@ -22,34 +22,27 @@
   "uygun": true
  },
  "003": {
-  "yazi": "Etkisi uzun sürebilir: teobrominin yarısının atılması yaklaşık on yedi buçuk saat alır.",
-  "duyulan": "Etkisi uzun sürebilir, teobrominin yarısının atılması yaklaşık 17,5 saat alır.",
-  "hata": 0,
-  "sure": 6.24,
-  "uygun": true
- },
- "004": {
   "yazi": "Belirtiler genelde altı ila on iki saatte başlar: kusma, ishal, huzursuzluk.",
   "duyulan": "Belirtiler genelde 6 ila 12 saatte başlar. Kusma, ishal, huzursuzluk...",
   "hata": 0,
   "sure": 4.76,
   "uygun": true
  },
- "005": {
+ "004": {
   "yazi": "Kakao tozu ve bitter çikolata daha tehlikelidir, ama sütlü çikolata da zehirleyebilir.",
   "duyulan": "Kakao tozu ve bitter çikolata daha tehlikelidir ama sütlü çikolata da zehirleyebilir.",
   "hata": 0,
   "sure": 4.54,
   "uygun": true
  },
- "006": {
+ "005": {
   "yazi": "Yediyse beklemeden veterinere götür.",
   "duyulan": "Yediyse beklemeden veterinere götür.",
   "hata": 0,
   "sure": 2.44,
   "uygun": true
  },
- "007": {
+ "006": {
   "yazi": "Senin köpeğin hiç çikolata çaldı mı?",
   "duyulan": "Senin köpeğin hiç çikolata çaldı mı?",
   "hata": 0,
