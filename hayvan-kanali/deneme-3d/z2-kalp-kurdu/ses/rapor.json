@@ -1,0 +1,60 @@
+{
+ "000": {
+  "yazi": "Köpeğinin damarlarında, hatta kalbinde solucanlar yaşayabilir.",
+  "duyulan": "Köpeğinin damarlarında hatta kalbinde solucanlar yaşayabilir.",
+  "hata": 0,
+  "sure": 4.12,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Enfekte bir hayvanı ısırmış sivrisinek, Karamel'i ısırınca larvaları bırakabilir.",
+  "duyulan": "enfekte bir hayvanı ısırmış sivrisinek karameli ısırınca larvaları bırakabilir.",
+  "hata": 0,
+  "sure": 4.66,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Larvalar birkaç ay içinde büyüyüp yetişkin solucana dönüşür.",
+  "duyulan": "Larvalar birkaç ay içinde büyüyüp yetişkin solucana dönüşür.",
+  "hata": 0,
+  "sure": 3.67,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Kalbe giden damarlara yerleşir, ağır vakada kalbin içine bile girerler.",
+  "duyulan": "Kalbe giden damarlara yerleşir, ağır vakada kalbin içine bile girerler.",
+  "hata": 0,
+  "sure": 4.58,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "004": {
+  "yazi": "Ve orada üç ila beş yıl yaşayabilirler.",
+  "duyulan": "ve orada 3 ila 5 yıl yaşayabilirler.",
+  "hata": 0,
+  "sure": 2.34,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Öksürük, çabuk yorulma ve zor nefes görülebilir; bazen hiç belirti olmaz.",
+  "duyulan": "Öksürük, çabuk yorulma ve zor nefes görülebilir. Bazen hiç belirti olmaz.",
+  "hata": 0,
+  "sure": 4.28,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "006": {
+  "yazi": "İyi haber: kalp kurdu önlenebilir. Koruyucu ilacı veterinerine sor.",
+  "duyulan": "İyi haber, kalp kurdu önlenebilir. Koruyucu ilacı veterinerine sor.",
+  "hata": 0,
+  "sure": 3.49,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Karamel artık sivrisinekten kaçıyor. Seninki ne yapıyor?",
+  "duyulan": "Karamel artık sivrisinekten kaçıyor. Seninki ne yapıyor?",
+  "hata": 0,
+  "sure": 2.72,
+  "uygun": true
+ }
+}

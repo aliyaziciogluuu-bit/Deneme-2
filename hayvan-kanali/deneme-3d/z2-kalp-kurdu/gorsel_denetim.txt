@@ -1,0 +1,16 @@
+Görsel denetimi (1 Ara 2026, avlu-gorsel-denetci; nano-banana karakter tabanlı sahneler)
+ref_karamel: KABUL, bas=yok
+s1a: KABUL, bas=[0.62, 0.64, 0.52]
+s1b: KABUL, bas=[0.52, 0.37, 0.1]
+s2a: KABUL, bas=[0.48, 0.31, 0.15]
+s2b: KABUL, bas=[0.46, 0.25, 0.16]
+s3a: KABUL, bas=yok
+s3b: KABUL, bas=[0.22, 0.5, 0.45]
+s4a: KABUL, bas=[0.46, 0.24, 0.15]
+s4b: KABUL, bas=yok
+s6a: KABUL, bas=[0.53, 0.64, 0.6]
+s6b: KABUL, bas=[0.32, 0.74, 0.67]
+s7a: KABUL, bas=[0.42, 0.51, 0.48]
+s7b: KABUL, bas=[0.34, 0.37, 0.31]
+s8a: KABUL, bas=[0.52, 0.44, 0.31]
+Not: s6b (künye eriyip kıymık) ve s7a (çerçevede sahte yazı) tur 1 RET → Kontext ile düzeltildi; s5a (havada küçük köpek figürü) kullanılmadı.

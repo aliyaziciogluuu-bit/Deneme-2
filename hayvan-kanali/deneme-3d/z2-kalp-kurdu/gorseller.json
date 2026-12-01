@@ -10,6 +10,141 @@
    "istem": "A video game cutscene screenshot rendered in Unreal Engine 5 with realistic Daz 3D characters: character reference sheet style full-body portrait of one adult medium-sized mixed-breed dog named Karamel: light golden-caramel short fur, a white blaze on the chest and a white tip on the tail, two soft floppy ears, dark brown eyes of normal size, black nose, a red collar with a small round silver tag, realistic proportions, standing in three-quarter view on a plain sky-blue studio floor, calm friendly expression, whole dog visible, centered. Absolutely no text, no letters, no numbers, no logo, no watermark.",
    "bas": null,
    "not": "Karamel karakter referansı (bütün sahneler bundan türetilir)."
+  },
+  {
+   "ad": "s1a",
+   "oran": "9:16",
+   "aday": 0,
+   "istem": "nano.py ile ref_karamel/ref_adam'dan üretildi",
+   "bas": [
+    0.62,
+    0.64,
+    0.52
+   ]
+  },
+  {
+   "ad": "s1b",
+   "oran": "9:16",
+   "aday": 0,
+   "istem": "nano.py ile ref_karamel/ref_adam'dan üretildi",
+   "bas": [
+    0.52,
+    0.37,
+    0.1
+   ]
+  },
+  {
+   "ad": "s2a",
+   "oran": "9:16",
+   "aday": 0,
+   "istem": "nano.py ile ref_karamel/ref_adam'dan üretildi",
+   "bas": [
+    0.48,
+    0.31,
+    0.15
+   ]
+  },
+  {
+   "ad": "s2b",
+   "oran": "9:16",
+   "aday": 0,
+   "istem": "nano.py ile ref_karamel/ref_adam'dan üretildi",
+   "bas": [
+    0.46,
+    0.25,
+    0.16
+   ]
+  },
+  {
+   "ad": "s3a",
+   "oran": "9:16",
+   "aday": 0,
+   "istem": "nano.py ile ref_karamel/ref_adam'dan üretildi",
+   "bas": null
+  },
+  {
+   "ad": "s3b",
+   "oran": "9:16",
+   "aday": 0,
+   "istem": "nano.py ile ref_karamel/ref_adam'dan üretildi",
+   "bas": [
+    0.22,
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "ad": "s4a",
+   "oran": "9:16",
+   "aday": 0,
+   "istem": "nano.py ile ref_karamel/ref_adam'dan üretildi",
+   "bas": [
+    0.46,
+    0.24,
+    0.15
+   ]
+  },
+  {
+   "ad": "s4b",
+   "oran": "9:16",
+   "aday": 0,
+   "istem": "nano.py ile ref_karamel/ref_adam'dan üretildi",
+   "bas": null
+  },
+  {
+   "ad": "s6a",
+   "oran": "9:16",
+   "aday": 0,
+   "istem": "nano.py ile ref_karamel/ref_adam'dan üretildi",
+   "bas": [
+    0.53,
+    0.64,
+    0.6
+   ]
+  },
+  {
+   "ad": "s6b",
+   "oran": "9:16",
+   "aday": 0,
+   "istem": "nano.py ile ref_karamel/ref_adam'dan üretildi",
+   "bas": [
+    0.32,
+    0.74,
+    0.67
+   ]
+  },
+  {
+   "ad": "s7a",
+   "oran": "9:16",
+   "aday": 0,
+   "istem": "nano.py ile ref_karamel/ref_adam'dan üretildi",
+   "bas": [
+    0.42,
+    0.51,
+    0.48
+   ]
+  },
+  {
+   "ad": "s7b",
+   "oran": "9:16",
+   "aday": 0,
+   "istem": "nano.py ile ref_karamel/ref_adam'dan üretildi",
+   "bas": [
+    0.34,
+    0.37,
+    0.31
+   ]
+  },
+  {
+   "ad": "s8a",
+   "oran": "9:16",
+   "aday": 0,
+   "istem": "nano.py ile ref_karamel/ref_adam'dan üretildi",
+   "bas": [
+    0.52,
+    0.44,
+    0.31
+   ]
   }
  ]
 }

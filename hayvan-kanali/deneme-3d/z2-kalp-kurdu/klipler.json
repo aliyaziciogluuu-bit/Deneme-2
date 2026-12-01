@@ -1,0 +1,83 @@
+{
+ "model": "kling",
+ "klipler": [
+  {
+   "ad": "k1a",
+   "gorsel": "s1a",
+   "sure": 5,
+   "istem": "The dog sleeps peacefully, its ear twitches and the mosquito on its nose moves its wings slightly; very slow camera push-in toward the nose. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, red collar with silver tag), the man keeps the same look, no morphing, no extra limbs or fingers, no text."
+  },
+  {
+   "ad": "k1b",
+   "gorsel": "s1b",
+   "sure": 5,
+   "istem": "Extreme macro: the mosquito on the dog's nose lowers its body and prepares to bite, wings vibrating; the dog's closed eye flickers; slow push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, red collar with silver tag), the man keeps the same look, no morphing, no extra limbs or fingers, no text."
+  },
+  {
+   "ad": "k2a",
+   "gorsel": "s2a",
+   "sure": 5,
+   "istem": "Macro: the mosquito pierces the skin and its abdomen slowly fills, the dog's ear flicks in irritation; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, red collar with silver tag), the man keeps the same look, no morphing, no extra limbs or fingers, no text."
+  },
+  {
+   "ad": "k2b",
+   "gorsel": "s2b",
+   "sure": 5,
+   "istem": "Medical x-ray animation: tiny glowing white larvae slip from the neck into the red blood vessels and drift through the body; slow camera push-in. The dog stands still. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, red collar with silver tag), the man keeps the same look, no morphing, no extra limbs or fingers, no text."
+  },
+  {
+   "ad": "k3a",
+   "gorsel": "s3a",
+   "sure": 5,
+   "istem": "Medical animation inside a blood vessel: the thin white larvae grow longer and wriggle as red blood cells flow past; slow camera glide along the vessel. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, red collar with silver tag), the man keeps the same look, no morphing, no extra limbs or fingers, no text."
+  },
+  {
+   "ad": "k3b",
+   "gorsel": "s3b",
+   "sure": 5,
+   "istem": "The man throws the red ball, the dog happily runs and catches it on the green lawn, tail wagging; camera follows smoothly. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, red collar with silver tag), the man keeps the same look, no morphing, no extra limbs or fingers, no text."
+  },
+  {
+   "ad": "k4a",
+   "gorsel": "s4a",
+   "sure": 5,
+   "istem": "Medical x-ray animation: long thin white worms slowly wriggle inside the large vessels between the heart and lungs, the heart glows faintly with each beat; slow push-in toward the chest. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, red collar with silver tag), the man keeps the same look, no morphing, no extra limbs or fingers, no text."
+  },
+  {
+   "ad": "k4b",
+   "gorsel": "s4b",
+   "sure": 5,
+   "istem": "Medical animation: the heart beats and the tangle of white worms inside it slowly writhes; slow camera orbit around the heart. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, red collar with silver tag), the man keeps the same look, no morphing, no extra limbs or fingers, no text."
+  },
+  {
+   "ad": "k6a",
+   "gorsel": "s6a",
+   "sure": 5,
+   "istem": "The dog stops on the sidewalk and coughs several times with its head lowered, the man stops and bends toward it with a worried face; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, red collar with silver tag), the man keeps the same look, no morphing, no extra limbs or fingers, no text."
+  },
+  {
+   "ad": "k6b",
+   "gorsel": "s6b",
+   "sure": 5,
+   "istem": "The dog lies on the floor panting heavily and tired, the man gently strokes its side with a worried face; slow push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, red collar with silver tag), the man keeps the same look, no morphing, no extra limbs or fingers, no text."
+  },
+  {
+   "ad": "k7a",
+   "gorsel": "s7a",
+   "sure": 5,
+   "istem": "The veterinarian listens to the dog's chest with a stethoscope and smiles reassuringly at the man, the man nods with relief, the dog sits calmly; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, red collar with silver tag), the man keeps the same look, no morphing, no extra limbs or fingers, no text."
+  },
+  {
+   "ad": "k7b",
+   "gorsel": "s7b",
+   "sure": 5,
+   "istem": "The man hugs the dog happily, the dog licks his cheek and wags its tail, warm relieved moment; slight handheld camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, red collar with silver tag), the man keeps the same look, no morphing, no extra limbs or fingers, no text."
+  },
+  {
+   "ad": "k8a",
+   "gorsel": "s8a",
+   "sure": 5,
+   "istem": "Comedic: the dog runs away in a panic from a single tiny mosquito chasing it across the backyard lawn, ears flapping; camera follows the dog. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, red collar with silver tag), the man keeps the same look, no morphing, no extra limbs or fingers, no text."
+  }
+ ]
+}
