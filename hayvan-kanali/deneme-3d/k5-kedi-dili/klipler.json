@@ -1,0 +1,29 @@
+{
+ "model": "wan",
+ "klipler": [
+  {
+   "ad": "k_yalama",
+   "gorsel": "g_yalama",
+   "sure": 5,
+   "istem": "The cat licks the back of the hand with slow natural repeated tongue strokes, the head moves slightly with each lick, the hand stays still, slow gentle camera push-in. Single continuous shot, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text, no new animals appear."
+  },
+  {
+   "ad": "k_dil_dalis",
+   "gorsel": "g_dil_yuzey",
+   "sure": 5,
+   "istem": "Slow smooth camera dive forward and down into the field of papillae on the tongue surface, glistening moisture shimmers, the papillae stay rigid and unchanged. No animal appears. Single continuous shot, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text, no new animals appear."
+  },
+  {
+   "ad": "k_tarama",
+   "gorsel": "g_tarama",
+   "sure": 5,
+   "istem": "The hook-shaped papillae sweep slowly through the fur strands like a comb in one direction, hairs separate and straighten, the dust speck is pulled out, smooth slow motion. Single continuous shot, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text, no new animals appear."
+  },
+  {
+   "ad": "k_iki_kedi",
+   "gorsel": "g_iki_kedi",
+   "sure": 5,
+   "istem": "The orange cat gently licks the grey cat's head with two slow strokes, the grey cat keeps its eyes half closed and leans slightly into it, exactly two cats the whole time, static camera. Single continuous shot, the animal keeps exactly the same body shape and anatomy throughout, smooth natural motion, no morphing, no text, no new animals appear."
+  }
+ ]
+}

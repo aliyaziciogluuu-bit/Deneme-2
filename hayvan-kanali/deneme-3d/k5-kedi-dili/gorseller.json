@@ -1,0 +1,53 @@
+{
+ "stil": "High-end 3D CGI science-explainer animation still, semi-realistic rendering like a premium animated science short, detailed realistic fur and wet tongue textures, cinematic soft lighting with warm rim light, vibrant but natural colors, clean shallow depth of field, dramatic macro and cutaway camera angles, vertical 9:16 composition with the main subject large. Not a cartoon, no big anime eyes, no human facial expression on the animal. No text, no letters, no numbers, no arrows, no signs, no watermark, no logo, no human faces.",
+ "gorseller": [
+  {
+   "ad": "g_yalama",
+   "oran": "9:16",
+   "aday": 2,
+   "istem": "Extreme close-up of exactly one orange tabby domestic cat licking the back of one human hand (only the hand and wrist visible, no person, no face). The cat's pink rough tongue touches the skin, the cat's face fills the upper-middle of the frame, two amber eyes, two ears, eyes at about 45% of the frame height looking toward the camera, blurred cozy living room behind. Absolutely no text, no letters, no numbers, no arrows, no watermark, no logo in any corner.",
+   "not": "Kanca + c6 + c7 döngü. Risk: fazla göz/kulak, el parmak sayısı (5), dilin şekli.",
+   "bas": [
+    0.54,
+    0.36,
+    0.1
+   ]
+  },
+  {
+   "ad": "g_dil_yuzey",
+   "oran": "9:16",
+   "aday": 2,
+   "istem": "Macro view looking straight down onto the upper surface of a pink cat tongue, the whole frame is filled with hundreds of small pointed papillae arranged in neat rows like a field of tiny cones, glistening moisture, soft light grazing across so every papilla casts a small shadow. No cat head visible, only the tongue surface. Absolutely no text, no letters, no numbers, no arrows, no watermark, no logo in any corner.",
+   "not": "c2 dalış. Başsız (bas null).",
+   "bas": null
+  },
+  {
+   "ad": "g_papilla_yan",
+   "oran": "9:16",
+   "aday": 2,
+   "istem": "Extreme macro of the edge profile of a cat tongue: dozens of tiny identical pale hook-shaped papillae in a dense regular row along the pink moist surface, ALL hook tips curving the same way toward the right side of the frame (toward the throat), each hook very small, about one twentieth of the tongue thickness, dark soft background, no teeth, no mouth, no head. Absolutely no text, no letters, no numbers, no arrows, no watermark, no logo in any corner.",
+   "not": "c3. Kanca biçimi, hepsi aynı yöne. Başsız.",
+   "bas": null
+  },
+  {
+   "ad": "g_tarama",
+   "oran": "9:16",
+   "aday": 2,
+   "istem": "Cutaway macro scene: hook-shaped papillae on a pink cat tongue sweeping through long orange cat fur strands like the teeth of a comb, separating the hairs, a tiny speck of dust being pulled out of the fur, soft warm light. Absolutely no text, no letters, no numbers, no arrows, no watermark, no logo in any corner.",
+   "not": "c4 tarak. Başsız.",
+   "bas": null
+  },
+  {
+   "ad": "g_iki_kedi",
+   "oran": "9:16",
+   "aday": 2,
+   "istem": "Exactly two domestic cats on a sunny windowsill: an orange tabby gently licking the top of the head of a grey tabby, the grey cat has its eyes half closed and head tilted, both cats with normal anatomy (each two ears, two eyes, four legs, one tail), warm afternoon light, cozy curtains, both cat heads in the lower 60% of the frame. Absolutely no text, no letters, no numbers, no arrows, no watermark, no logo in any corner.",
+   "not": "c5 karşılıklı tımar. Risk: kedi sayısı, birleşik gövde, fazla bacak.",
+   "bas": [
+    0.54,
+    0.44,
+    0.36
+   ]
+  }
+ ]
+}
