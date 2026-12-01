@@ -9,3 +9,6 @@
 - kopek_soluma.mp3 ← Freesound #841349 (qubodup), CC0 1.0, https://freesound.org/s/841349/
 - cikolata_kirma.mp3 ← Freesound #851574 (pbeare70), CC0 1.0, https://freesound.org/s/851574/
 - kopek_inleme.mp3 ← Freesound #498703 (16G_Panska_Dolezal_Stepan), CC0 1.0, https://freesound.org/s/498703/
+- vizilti.mp3 ← Freesound #390733 (FunWithSound), CC0 1.0, https://freesound.org/s/390733/
+- top_sekme.mp3 ← Freesound #650976 (NathanaelBray), CC0 1.0, https://freesound.org/s/650976/
+- kacis.mp3 ← Freesound #882287 (Qvantor), CC0 1.0, https://freesound.org/s/882287/

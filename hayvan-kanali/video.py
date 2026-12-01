@@ -295,6 +295,47 @@ def etiket_katmani(metin: str):
     return kat
 
 
+def grafik_katmani(metin: str, renk: str = "krom", isaret: str = None):
+    """1 Ara: Zack tarzı 3D görünümlü ekran grafiği (parlak metin + derinlik gölgesi; isteğe bağlı onay/çarpı işareti)."""
+    f = ImageFont.truetype(YAZI_KALIN, 150)
+    while f.getlength(metin) > G - 160 and f.size > 80:
+        f = ImageFont.truetype(YAZI_KALIN, f.size - 8)
+    renkler = {"krom": ((255, 255, 255), (150, 160, 175)), "kirmizi": ((255, 120, 110), (170, 20, 20)),
+               "yesil": ((150, 255, 150), (20, 140, 40)), "sari": ((255, 240, 150), (210, 150, 0))}
+    ust, alt = renkler.get(renk, renkler["krom"])
+    gen, yuk = int(f.getlength(metin)) + 80, int(f.size * 1.45) + 60
+    isaret_yuk = 230 if isaret else 0
+    kat = Image.new("RGBA", (max(gen, 300), yuk + isaret_yuk), (0, 0, 0, 0))
+    x0 = (kat.width - gen) // 2 + 40
+    d = ImageDraw.Draw(kat)
+    if isaret:  # büyük yuvarlak işaret (onay yeşil / çarpı kırmızı)
+        cx, cy, r = kat.width // 2, 105, 95
+        d.ellipse((cx - r + 8, cy - r + 10, cx + r + 8, cy + r + 10), fill=(0, 0, 0, 120))
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(40, 190, 70, 255) if isaret == "onay" else (220, 40, 40, 255), outline=(255, 255, 255, 255), width=10)
+        if isaret == "onay":
+            d.line([(cx - 45, cy + 2), (cx - 12, cy + 38), (cx + 50, cy - 35)], fill=(255, 255, 255, 255), width=24, joint="curve")
+        else:
+            d.line([(cx - 40, cy - 40), (cx + 40, cy + 40)], fill=(255, 255, 255, 255), width=24)
+            d.line([(cx - 40, cy + 40), (cx + 40, cy - 40)], fill=(255, 255, 255, 255), width=24)
+    ty = isaret_yuk + 15
+    for k in range(14, 0, -1):  # ekstrüzyon (3D derinlik)
+        d.text((x0 + k, ty + k), metin, font=f, fill=(int(alt[0] * 0.45), int(alt[1] * 0.45), int(alt[2] * 0.45), 255))
+    maske = Image.new("L", kat.size, 0)
+    ImageDraw.Draw(maske).text((x0, ty), metin, font=f, fill=255)
+    egim = Image.new("RGBA", kat.size)
+    for yy in range(kat.height):  # üstten alta parlak → koyu degrade
+        o = min(max((yy - ty) / (f.size * 1.2), 0), 1)
+        egim.paste(tuple(int(ust[i] * (1 - o) + alt[i] * o) for i in range(3)) + (255,), (0, yy, kat.width, yy + 1))
+    d.text((x0, ty), metin, font=f, fill=(30, 30, 40, 255), stroke_width=4, stroke_fill=(30, 30, 40, 255))  # kontur önce
+    kat.paste(egim, (0, 0), maske)
+    golge = kat.copy().filter(ImageFilter.GaussianBlur(10))
+    golge.putalpha(golge.getchannel("A").point(lambda v: int(v * 0.5)))
+    son = Image.new("RGBA", kat.size, (0, 0, 0, 0))
+    son.alpha_composite(golge, (6, 10))
+    son.alpha_composite(kat)
+    return son
+
+
 def soluk(kat: Image.Image, oran: float) -> Image.Image:
     if oran >= 0.999:
         return kat
@@ -389,6 +430,11 @@ class Sahne:
         self.plan = cekimleri_kur(klasor, self.cumleler, self.toplam)
         self.alt = altyazilar(self.cumleler)
         self.kelime = kelime_altyazilari(self.cumleler) if DIKEY and self.senaryo.get("altyazi_stili") in ("kelime", "zack") else None  # zack: 1 Ara, vurgusuz beyaz
+        _duz = [c for s in self.senaryo.get("sahneler", []) for c in s.get("cumleler", [])]
+        self.grafikler = [dict(_duz[i]["grafik"], bas=cz["bas"] + 0.15, bit=cz["bit"]) for i, cz in enumerate(self.cumleler)
+                          if i < len(_duz) and _duz[i].get("grafik")]  # 1 Ara: Zack tarzı ekran grafikleri
+        for gc in self.grafikler:
+            gc.setdefault("renk", "krom")
         self.kare_sayisi = int(self.toplam * FPS)
         self._gorsel, self._kat, self._klip = {}, {}, {}
         self.sabit = sabit_katman()
@@ -527,6 +573,16 @@ class Sahne:
         if self.ust is not None and kanca_oran < 1:
             kat = soluk(self.ust, 1 - kanca_oran) if kanca_oran > 0 else self.ust
             kare.paste(kat, (0, 130), kat)
+        for gc in self.grafikler:  # 1 Ara: Zack tarzı ekran grafikleri (cümle boyunca, zıplayarak girer)
+            if gc["bas"] <= t < gc["bit"]:
+                gk = self.katman(("g", gc["metin"], gc["renk"], gc.get("isaret")), lambda: grafik_katmani(gc["metin"], gc["renk"], gc.get("isaret")))
+                p = min((t - gc["bas"]) / 0.22, 1.0)
+                olcek = 0.55 + 0.55 * p if p < 1 else 1.0 + 0.06 * max(0.0, 1 - (t - gc["bas"] - 0.22) / 0.15)
+                kat = gk.resize((max(int(gk.width * olcek), 1), max(int(gk.height * olcek), 1)))
+                cik_g = min((gc["bit"] - t) / 0.2, 1.0)
+                if cik_g < 1:
+                    kat = soluk(kat, max(cik_g, 0))
+                kare.paste(kat, ((G - kat.width) // 2, int(Y * 0.30) - kat.height // 2), kat)
         if self.kelime is not None:
             g = next((g for g in self.kelime if g[0][1] <= t < g[-1][2]), None)
             if g:

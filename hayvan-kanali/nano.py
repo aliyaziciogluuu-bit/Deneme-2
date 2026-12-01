@@ -1,0 +1,37 @@
+"""google/nano-banana ile karakter referansından sahne üretir (1 Ara; Zack kalıbı karakter tutarlılığı).
+Kullanım: python3 nano.py <klasör> <çıktı_adı> "<istem>" ref1.jpg [ref2.jpg ...]   (≈0,04 $)"""
+import base64, json, pathlib, subprocess, sys, time
+KOK = pathlib.Path(__file__).parent
+API = "https://api.replicate.com/v1"
+klasor = KOK / sys.argv[1]; ad = sys.argv[2]; istem = sys.argv[3]; refler = sys.argv[4:]
+def uri(p):
+    from PIL import Image
+    import io
+    im = Image.open(klasor / "gorseller" / p).convert("RGB")
+    im.thumbnail((1024, 1024))
+    b = io.BytesIO(); im.save(b, "JPEG", quality=90)
+    return "data:image/jpeg;base64," + base64.b64encode(b.getvalue()).decode()
+girdi = {"prompt": istem, "image_input": [uri(r) for r in refler], "aspect_ratio": "9:16", "output_format": "jpg"}
+def curl(*a):
+    for bekle in (10, 20, 40, 0):
+        r = subprocess.run(["curl", "-sS", "-m", "300", *a], capture_output=True, text=True)
+        try:
+            j = json.loads(r.stdout)
+        except Exception:
+            j = {"detail": r.stdout[:200]}
+        if "throttled" in str(j.get("detail", "")) and bekle:
+            time.sleep(bekle); continue
+        return j
+istek = klasor / "adaylar" / f"_{ad}_istek.json"
+istek.write_text(json.dumps({"input": girdi}))
+t = curl("-X", "POST", f"{API}/models/google/nano-banana/predictions", "-H", "Content-Type: application/json", "-H", "Prefer: wait=60", "-d", f"@{istek}")
+while t.get("status") not in ("succeeded", "failed", "canceled"):
+    if "id" not in t:
+        sys.exit(f"hata: {t}")
+    time.sleep(3); t = curl(f"{API}/predictions/{t['id']}")
+if t["status"] != "succeeded":
+    sys.exit(f"başarısız: {t.get('error')}")
+url = t["output"] if isinstance(t["output"], str) else t["output"][0]
+hedef = klasor / "adaylar" / f"{ad}.jpg"
+subprocess.run(["curl", "-sS", "-m", "120", "-o", str(hedef), url], check=True)
+print("hazır:", hedef)
