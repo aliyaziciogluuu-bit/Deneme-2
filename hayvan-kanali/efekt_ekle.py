@@ -21,7 +21,8 @@ def gecisler(klasor: pathlib.Path):
     import video
     cumleler, toplam, _, senaryo = video.cizelge(klasor)
     plan = video.cekimleri_kur(klasor, cumleler, toplam)
-    return [(c["bas"], bool(c.get("kesme"))) for c in plan[1:]]  # kesme: hızlı kurgudaki alt çekim (sert kesme)
+    basla = [c["bas"] for c in cumleler]  # 1 Ara: cümle başındaki kesme alt çekim sayılmaz (Zack tarzı sert kesmede de efekt/glitch olsun)
+    return [(c["bas"], bool(c.get("kesme")) and not any(abs(c["bas"] - b) < 0.45 for b in basla)) for c in plan[1:]]  # kesme: hızlı kurgudaki alt çekim
 
 
 def main():

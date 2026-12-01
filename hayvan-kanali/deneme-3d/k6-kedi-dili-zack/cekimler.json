@@ -28,7 +28,8 @@
       2.6
      ]
     }
-   ]
+   ],
+   "kesme": true
   },
   {
    "n": 1,
@@ -41,7 +42,8 @@
       5.0
      ]
     }
-   ]
+   ],
+   "kesme": true
   },
   {
    "n": 1,
@@ -54,7 +56,8 @@
      "gorsel": "g_z4c_makro",
      "klip": "k_z4c"
     }
-   ]
+   ],
+   "kesme": true
   },
   {
    "n": 1,
@@ -67,7 +70,8 @@
      "gorsel": "g_z5b_yakin",
      "klip": "k_z5b"
     }
-   ]
+   ],
+   "kesme": true
   },
   {
    "n": 1,
@@ -84,7 +88,8 @@
       9.0
      ]
     }
-   ]
+   ],
+   "kesme": true
   },
   {
    "n": 1,
@@ -97,7 +102,8 @@
      "gorsel": "g_z7b_sok",
      "klip": "k_z7b"
     }
-   ]
+   ],
+   "kesme": true
   }
  ]
 }
