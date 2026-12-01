@@ -41,7 +41,11 @@
    "gorseller": [
     {
      "gorsel": "g_tarama",
-     "klip": "k_tarama"
+     "klip": "k_tarama",
+     "kt": [
+      0,
+      2.7
+     ]
     }
    ]
   },
