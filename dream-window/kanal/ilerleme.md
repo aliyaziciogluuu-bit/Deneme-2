@@ -7,6 +7,7 @@ Hedef (YouTube İş Ortağı Programı, tam seviye): **1.000 abone** ve son 12 a
 |---|---|---|---|---|
 | 2026-11-14 | 1 | 24,9 (kanal 3 günlük) | 1.459 (%88 Shorts) | Noel kulübesi Shorts'u 1,1 B; yağmurlu kulübede ortalama ~17 dk izleme |
 | 2026-11-19 | 6 | 44,2 | 2.479 | Son 48 saatte 300 görüntüleme. Uzun videolarda trafiğin %65'i "Önerilen videolar"dan geliyor; aramadan gelen çok az. Kış kulübesi (1 sa): 709 gösterim, küçük resim tıklama oranı %7,0 (iyi). Noel kulübesi Shorts'u izleyicileri: Özbekistan %11, Hindistan %6, Endonezya %5. |
+| 2026-12-01 | 16 | 168 (Windsor, Shorts dahil); Gelir sekmesi: geçerli uzun video izlenmesi 120 saat (son 365 gün, 26 Kas itibarıyla) | 5.396 | 28 günde +12 abone, kayıp 0. Shorts 1,2 B (90 gün). Erken seviyeye kalan: 484 abone, 2.880 saat. Bu hızla abone ~3 yıl, saat ~1,5–2 yıl sürer (tahmin; 8 saatlik videolar ve Noel dönemiyle hızlanması bekleniyor). Darboğaz: abone. Öneriler: kanal ana sayfası (abone olmayanlara fragman + oynatma listeleri), 8 saatlik videoları oynatma listesine dizmek. |
 
 Hesap: kalan saat = 4.000 − son 12 aydaki toplam; aylık hız = son 28 gün saati. Tahmini süre = kalan / aylık hız.
 
