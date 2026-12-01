@@ -1,8 +1,7 @@
 000 fark=0 | Köpeğin masadan çikolata kaptı. Şimdi içinde neler oluyor? || Köpeğin masadan çikolata kaptı. Şimdi içinde neler oluyor?
 001 fark=1 | Çikolatadaki teobromin ve kafein bağırsaktan kolayca emilip vücuda yayılır. || Çikolatadaki teobromin ve kafein barsaktan kolayca emilip vücuda yayılır. || large-v3: Çikolatadaki teobromin ve kafein bağırsaktan kolayca emilip vücuda yayılır.
 002 fark=0 | Bu maddeler kalbi hızlandırır ve sinir sistemini uyarır. || Bu maddeler kalbi hızlandırır ve sinir sistemini uyarır.
-003 fark=0 | Etkisi uzun sürebilir: teobrominin yarısının atılması yaklaşık on yedi buçuk saat alır. || Etkisi uzun sürebilir. Teobrominin yarısının atılması yaklaşık 17,5 saat alır.
-004 fark=0 | Belirtiler genelde altı ila on iki saatte başlar: kusma, ishal, huzursuzluk. || Belirtiler genelde 6 ila 12 saatte başlar. Kusma, ishal, huzursuzluk...
-005 fark=0 | Kakao tozu ve bitter çikolata daha tehlikelidir, ama sütlü çikolata da zehirleyebilir. || Kakao tozu ve bitter çikolata daha tehlikelidir ama sütlü çikolata da zehirleyebilir.
-006 fark=0 | Yediyse beklemeden veterinere götür. || Yediyse beklemeden veterinere götür.
-007 fark=0 | Senin köpeğin hiç çikolata çaldı mı? || Senin köpeğin hiç çikolata çaldı mı?
+003 fark=0 | Belirtiler genelde altı ila on iki saatte başlar: kusma, ishal, huzursuzluk. || Belirtiler genelde 6 ila 12 saatte başlar. Kusma, ishal, huzursuzluk...
+004 fark=0 | Kakao tozu ve bitter çikolata daha tehlikelidir, ama sütlü çikolata da zehirleyebilir. || Kakao tozu ve bitter çikolata daha tehlikelidir ama sütlü çikolata da zehirleyebilir.
+005 fark=0 | Yediyse beklemeden veterinere götür. || Yediyse beklemeden veterinere götür.
+006 fark=0 | Senin köpeğin hiç çikolata çaldı mı? || Senin köpeğin hiç çikolata çaldı mı?
