@@ -36,6 +36,28 @@
    "SAHOL": 0.05,
    "ULKER": 0.05,
    "TCKRC": 0.05
+  },
+  "2026-12-01": {
+   "RGYAS": 0.05,
+   "TUPRS": 0.05,
+   "GLYHO": 0.05,
+   "TRGYO": 0.05,
+   "AHGAZ": 0.05,
+   "CCOLA": 0.05,
+   "ANSGR": 0.05,
+   "KRDMD": 0.05,
+   "AEFES": 0.05,
+   "BIMAS": 0.05,
+   "ISDMR": 0.05,
+   "AYGAZ": 0.05,
+   "ALBRK": 0.05,
+   "SAHOL": 0.05,
+   "ALARK": 0.05,
+   "TTKOM": 0.05,
+   "PETKM": 0.05,
+   "TCKRC": 0.05,
+   "GWIND": 0.05,
+   "ULKER": 0.05
   }
  },
  "reported": [
@@ -180,6 +202,6 @@
    126.6
   ]
  ],
- "notified": "fde0f429be735712",
+ "notified": "f933915f4ad6bea8",
  "version": 2
 }
