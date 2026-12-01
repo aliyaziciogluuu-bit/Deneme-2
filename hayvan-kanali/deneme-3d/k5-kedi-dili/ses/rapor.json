@@ -1,0 +1,53 @@
+{
+ "000": {
+  "yazi": "Kedi seni yalayınca dili neden zımpara gibi geliyor?",
+  "duyulan": "Kedi seni yalayınca dili neden zımpara gibi geliyor?",
+  "hata": 0,
+  "sure": 2.56,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "001": {
+  "yazi": "Çünkü dilinin üstü yüzlerce çıkıntıyla kaplı.",
+  "duyulan": "Çünkü dilinin üstü yüzlerce çıkıntıyla kaplı.",
+  "hata": 0,
+  "sure": 2.64,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Bu çıkıntılar kanca gibi ve geriye bakıyor.",
+  "duyulan": "Bu çıkıntılar kanca gibi ve geriye bakıyor.",
+  "hata": 0,
+  "sure": 2.16,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Kedi onları tarak gibi kullanıyor, tüyünü tarayıp temizliyor.",
+  "duyulan": "Kedi onları tarak gibi kullanıyor, tüyünü tarayıp temizliyor.",
+  "hata": 0,
+  "sure": 2.64,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Kediler bazen birbirinin tüyünü de tımar eder.",
+  "duyulan": "Kediler bazen birbirinin tüyünü de tımar eder.",
+  "hata": 0,
+  "sure": 2.14,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Seni yalarken hissettiğin pürüz büyük olasılıkla bu çıkıntılardan geliyor.",
+  "duyulan": "Seni yalarken hissettiğin pürüz büyük olasılıkla bu çıkıntılardan geliyor.",
+  "hata": 0,
+  "sure": 3.92,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "006": {
+  "yazi": "Senin kedin seni yalıyor mu, yoksa direkt ısırıyor mu?",
+  "duyulan": "Senin kedin seni yalıyor mu yoksa direkt ısırıyor mu?",
+  "hata": 0,
+  "sure": 2.7,
+  "uygun": true
+ }
+}
