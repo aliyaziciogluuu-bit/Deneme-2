@@ -1,8 +1,8 @@
 000 fark=0 | Köpeğinin damarlarında, hatta kalbinde solucanlar yaşayabilir. || Köpeğinin damarlarında hatta kalbinde solucanlar yaşayabilir.
-001 fark=1 | Enfekte bir hayvanı ısırmış sivrisinek, Karamel'i ısırınca larvaları bırakabilir. || Enfekte bir hayvanı ısırmış sivrisinek karamelli ısırınca larvaları bırakabilir. || large-v3: Enfekte bir hayvanı ısırmış sivrisinek, karameli ısırınca larvaları bırakabilir.
-002 fark=0 | Larvalar birkaç ay içinde büyüyüp yetişkin solucana dönüşür. || Larvalar birkaç ay içinde büyüyüp yetişkin solucana dönüşür.
+001 fark=0 | Enfekte bir hayvanı ısırmış sivrisinek, Karamel'i ısırınca larvaları bırakabilir. || Enfekte bir hayvanı ısırmış sivrisinek, karameli ısırınca larvaları bırakabilir.
+002 fark=2 | Larvalar birkaç ay içinde büyüyüp yetişkin solucana dönüşür. || Larvalar birkaç ay içinde büyüyüp yetişkinsi olacağına dönüşür. || large-v3: Larvalar birkaç ay içinde büyüyüp yetişkin solucana dönüşür.
 003 fark=0 | Kalbe giden damarlara yerleşir, ağır vakada kalbin içine bile girerler. || Kalbe giden damarlara yerleşir, ağır vakada kalbin içine bile girerler.
-004 fark=2 | Ve orada üç ila beş yıl yaşayabilirler. || ve orada 3'ü la 5 yıl yaşayabilirler. || large-v3: Ve orada 3 ila 5 yıl yaşayabilirler.
-005 fark=0 | Öksürük, çabuk yorulma ve zor nefes görülebilir; bazen hiç belirti olmaz. || Öksürük, çabuk yorulma ve zor nefes görülebilir. Bazen hiç belirti olmaz.
+004 fark=0 | Ve orada üç ila beş yıl yaşayabilirler. || ve orada 3 ila 5 yıl yaşayabilirler.
+005 fark=3 | Öksürük, çabuk yorulma ve zor nefes görülebilir; bazen hiç belirti olmaz. || Ök sürük, çabuk yorulma ve zor nefes görülebilir. Bazen hiç belirte olmaz. || large-v3: Öksürük, çabuk yorulma ve zor nefes görülebilir. Bazen hiç belirti olmaz.
 006 fark=0 | İyi haber: kalp kurdu önlenebilir. Koruyucu ilacı veterinerine sor. || İyi haber kalp kurdu önlenebilir. Koruyucu ilacı veterinerine sor.
-007 fark=0 | Karamel artık sivrisinekten kaçıyor. Seninki ne yapıyor? || Karamel artık sivrisinekten kaçıyor. Seninki ne yapıyor?
+007 fark=0 | Karamel artık sivrisinekten kaçıyor. Seninki kaçar mı? || Karamel artık sivrisinekten kaçıyor. Seninki kaçar mı?

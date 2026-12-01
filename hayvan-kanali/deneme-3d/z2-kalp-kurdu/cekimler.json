@@ -5,7 +5,10 @@
    "gorseller": [
     {
      "gorsel": "s1b",
-     "klip": "k1b"
+     "klip": "k1b",
+     "kz": 1.3,
+     "ky": 0.0,
+     "kx": 0.5
     },
     {
      "gorsel": "s4b",

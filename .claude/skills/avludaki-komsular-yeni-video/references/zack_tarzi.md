@@ -56,3 +56,10 @@ Kanıt: Instagram'da "Göz sapında parazit titriyor!" (şok edici gizli gerçek
 3. Kling (klip.py KABUL olmadan para harcamaz) → 0,5 sn kare şeridiyle göz kontrolü.
 4. Seslendirme, `video.py`, `efekt_ekle.py`, `onar.py` → BÜTÜN TESTLER GEÇTİ.
 5. 1 saniyede bir kare sayfasıyla son göz kontrolü.
+
+## Karakter tutarlılığı, grafikler, tempo (1 Aralık, z2 kalp kurdu)
+- **Karakter kartı + nano-banana:** önce Flux raw ile tek karakter referansı (ör. Karamel: karamel tüy, beyaz göğüs lekesi, beyaz kuyruk ucu, sarkık kulak, kırmızı tasma + gümüş künye — ayırt edici küçük işaretler şart). Sonra her sahne `python3 nano.py <klasör> <ad> "<istem>" ref_karamel.jpg [ref_adam.jpg]` (google/nano-banana, ≈0,04 $). İstemin sonuna "Keep the dog exactly identical to the reference: …" eklenir. Kontext yalnız küçük düzeltme (saç, künye, yazı silme).
+- **3D ekran grafikleri:** cümleye `"grafik": {"metin": "3–5 YIL", "renk": "krom|kirmizi|yesil|sari", "isaret": "onay|carpi", "y": 0.30, "olcek": 1.0, "sure": 99}`. Kırmızı zemin (kalp) üstünde sarı ya da krom kullan; yüz olan sahnede y 0,15 ve ölçek 0,7; grafik yalnız ilgili çekimde kalsın (`sure`).
+- **Tempo:** zack stilinde cümle arası 0,2 sn, kuyruk 1,2 sn (video.py otomatik). Müzik `"muzik_db": -25`, olay sesleri -19/-22 dB.
+- **Kling uydurmaları:** klip ortasında yeni hayvan/insan/nesne beliriyor (damar içinde köpek, kalbin yanında insanlar, sivrisinek topa dönüşüyor). Her klip 0,6 sn şeritle taranır, temiz aralık `kt` ile alınır; tekrar kullanımda `klip_bol.py`.
+- **Kapak sahnesi:** gözler kapak yazısının altında kalsın (kz 1,25–1,3, ky 0). Açılışta karakterin parlak yakın planı + bir "ileriye atlama" şok karesi (ör. solucanlı kalp).
