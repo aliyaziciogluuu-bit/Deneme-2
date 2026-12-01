@@ -5,7 +5,10 @@
    "gorseller": [
     {
      "gorsel": "g_c1_kapma",
-     "klip": "k1a"
+     "klip": "k1a",
+     "kz": 1.15,
+     "ky": 0.0,
+     "kx": 0.5
     },
     {
      "gorsel": "g_c1_sok",
