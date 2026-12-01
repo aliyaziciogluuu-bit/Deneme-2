@@ -85,8 +85,16 @@ def main():
         ana, etiketler = "[konus]", etiketler + ["[muz]"]
     filtre.append(f"{ana}{''.join(etiketler)}amix=inputs={len(etiketler) + 1}:duration=first:normalize=0,"
                   f"loudnorm=I=-14.5:TP=-1.5:LRA=11[a]")
+    # 1 Ara: Zack tarzı kısa renk kayması (glitch) cümle geçişlerinde; senaryo.json "glitch": true
+    gecis_t = [t for t, alt in plan if not alt]
+    if _sen.get("glitch") and gecis_t:
+        aral = "+".join(f"between(t,{max(t - 0.05, 0):.2f},{t + 0.10:.2f})" for t in gecis_t)
+        filtre.append(f"[0:v]rgbashift=rh=-14:bh=14:enable='{aral}',noise=alls=16:allf=t:enable='{aral}'[v]")
+        video_esle, video_kod = "[v]", ["-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p"]
+    else:
+        video_esle, video_kod = "0:v", ["-c:v", "copy"]
     subprocess.run(["ffmpeg", "-v", "error", "-y", *girdiler, "-filter_complex", ";".join(filtre),
-                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+                    "-map", video_esle, "-map", "[a]", *video_kod, "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
                     str(asil)], check=True)
     print(f"{len(kesimler)} geçiş bulundu: {', '.join(f'{t:.1f}' for t in kesimler)} sn; {len(olaylar)} efekt eklendi → {asil.name}")
 

@@ -6,3 +6,10 @@ g_z5_arkadas: KABUL, bas=[0.55, 0.39, 0.27]
 g_z6_makro: RET (el kedinin ön bacağına kaynamış; adam farklı yüz) → kullanılmıyor; c6 için k_z1 klibinin ikinci yarısı (10 sn klip)
 g_z7_isirma: KABUL, bas=[0.77, 0.37, 0.22] (adamın saçı Kontext ile z1'e uyduruldu: koyu kahve saç, sakal)
 Önceki turlar: tur 1 ve 2 Pixar görünümüne kaydı (adaylar/tur1, tur2), RET.
+Tur 2 (ikinci açılar, avlu-gorsel-denetci):
+g_z1b_yuz: KABUL, bas=[0.55, 0.37, 0.05] (saç Kontext ile koyulaştırıldı)
+g_z4b_yalama: KABUL, bas=[0.64, 0.28, 0.14]
+g_z4c_makro: KABUL, bas=yok
+g_z5b_yakin: KABUL, bas=[0.59, 0.33, 0.01]
+g_z6b_pov: KABUL, bas=[0.51, 0.49, 0.39]
+g_z7b_sok: KABUL, bas=[0.85, 0.30, 0.04] (saç Kontext ile koyulaştırıldı; sol alttaki bulanık kedi burnunda mavi leke, klipte kontrol)
