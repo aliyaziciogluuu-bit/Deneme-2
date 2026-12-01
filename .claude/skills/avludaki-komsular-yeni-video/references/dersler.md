@@ -315,3 +315,5 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - Wan klipleri akıcı değil; akıcılık isteyen işte Kling kullan.
 - İnce anatomik yapıların (dil kancası) 3D kesit görseli üç denemede de olmadı; ikinci RET'ten sonra makro yakın plana geç.
 - Sert kesmeye geçince efekt_ekle cümle geçişlerini alt çekim sanıp whoosh ve glitch'i kapattı; cümle başlangıcına 0,45 sn tolerans eklendi.
+- (1 Ara, z1) Kapak bir soru soruyorsa (ÖLDÜRÜR MÜ?) cevap videoda açıkça ve erken söylenir; ilk cümle iddia olur, soru değil. Sert iddiaya ("öldürebilir") kaynaktaki miktar çekincesi kısaca eklenir ("miktar önemli", "çok yenirse").
+- (1 Ara, z1) Hızlı yolda ofis zinciri atlanınca kalite kontrol 5 kusur yakaladı (klipte köpeğin şekil değiştirmesi, Pixar gözler, efektlerin anlatımdan yüksek olması, kapak/altyazının yüze yakınlığı, uzun tek çekim). Zack Shorts'ta teslimden önce kalite kontrol + metin editörü her zaman çalışır. Olay sesleri -15/-16 dB (kalp, kırılma), anlatımın altında kalır.

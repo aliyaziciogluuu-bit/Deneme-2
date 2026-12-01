@@ -1,13 +1,18 @@
 {
  "dikey": true,
  "baslik": "Çikolata Köpeği Öldürür mü? 😨 #shorts",
- "aciklama": "Köpekler için çikolata neden tehlikeli? Çikolatadaki teobromin ve kafein bağırsaktan kolayca emilir ve vücuda geniş ölçüde yayılır; kalbi hızlandırır ve sinir sistemini uyarır. Köpeklerde teobrominin yarı ömrü yaklaşık 17,5 saattir, yani etkisi uzun sürebilir. Belirtiler genelde 6–12 saat içinde başlar: kusma, ishal, huzursuzluk. Kakao tozu ve bitter çikolata sütlü çikolatadan daha fazla zararlı madde içerir; sütlü çikolata da zehirleyebilir. Tehlike çikolatanın türüne, miktarına ve köpeğin ağırlığına bağlıdır; kendin hesaplamaya çalışma. Köpeğin çikolata yediyse belirti beklemeden, vakit kaybetmeden veteriner hekime ulaş; evde kendi başına kusturmaya çalışma.\n\nKöpek sahibi bir arkadaşına gönder 🐶\n\n#shorts #köpek #çikolata #köpeksağlığı #avludakikomşular",
+ "aciklama": "Köpeğin çikolata yerse ne olur? Çikolata köpeği gerçekten öldürür mü?\n\nÇikolatadaki teobromin ve kafein bağırsaktan kolayca emilir ve vücuda yayılır; kalbi hızlandırır ve sinir sistemini uyarır. Köpeklerde teobrominin yarı ömrü yaklaşık 17,5 saattir, yani etkisi uzun sürebilir. Belirtiler genelde 6–12 saat içinde başlar: kusma, ishal, huzursuzluk. Kakao tozu ve bitter çikolata daha tehlikelidir; sütlü çikolata da öldürücü olabilir. Tehlike çikolatanın türüne, miktarına ve köpeğin ağırlığına bağlıdır; kendin hesaplamaya çalışma. Köpeğin çikolata yediyse belirti beklemeden veteriner hekime ulaş; evde kendi başına kusturmaya çalışma.\n\nKöpek sahibi bir arkadaşına gönder 🐶\n\n#shorts #köpek #çikolata #köpeksağlığı #avludakikomşular",
  "etiketler": [
   "çikolata köpeği öldürür mü",
   "köpek çikolata yerse ne olur",
+  "köpeğim çikolata yedi ne yapmalıyım",
   "köpeklere çikolata zararlı mı",
-  "köpek zehirlenmesi",
+  "köpek çikolata zehirlenmesi",
+  "köpek zehirlenmesi belirtileri",
+  "teobromin",
   "köpek sağlığı",
+  "köpek bakımı",
+  "evcil hayvan sağlığı",
   "shorts"
  ],
  "kanca": [
@@ -21,7 +26,7 @@
  ],
  "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
  "altyazi_stili": "zack",
- "altyazi_y": 0.7,
+ "altyazi_y": 0.74,
  "glitch": true,
  "muzik": "lyria_gerilim",
  "ilk_kare": "Gerçekçi 3D: masadan çikolata kapan köpek, arkada şaşkın sahibi; kapak yazısı KÖPEK ÇİKOLATA YERSE NE OLUR?",
@@ -32,14 +37,14 @@
    "ad": "Çikolata Köpeği Öldürür mü? 😨 #shorts",
    "cumleler": [
     {
-     "yazi": "Köpeğin masadan çikolata kaptı. Şimdi içinde neler oluyor?",
+     "yazi": "Çikolata köpeği öldürebilir, miktar önemli. İçinde neler oluyor, bak.",
      "gorsel_fikri": "Dog snatches a chocolate bar from the table, owner shocked",
-     "dayanak": "Kanca; cevap c2–c6.",
+     "dayanak": "Merck: «For milk chocolate, approximately 62 g/kg (1 oz/lb) is potentially lethal to dogs.» ; «Death is generally due to cardiac arrhythmias, hyperthermia, or respiratory failure.» ; «The oral LD50 in dogs of both caffeine and theobromine is reportedly 100–200 mg/kg, but severe clinical signs and death may occur at much lower doses» | NOT: 'miktar önemli' = doz ve ağırlığa bağlılık (bilgi kontrolü şartı).",
      "sfx": [
       {
        "ad": "freesound/cikolata_kirma.mp3",
        "t": 0.1,
-       "db": -12,
+       "db": -16,
        "sure": 1.5
       }
      ]
@@ -66,7 +71,7 @@
       {
        "ad": "freesound/kalp_atisi.mp3",
        "t": 0.0,
-       "db": -10,
+       "db": -15,
        "sure": 3.2
       }
      ]
@@ -85,7 +90,7 @@
      ]
     },
     {
-     "yazi": "Kakao tozu ve bitter çikolata daha tehlikelidir, ama sütlü çikolata da zehirleyebilir.",
+     "yazi": "Kakao tozu ve bitter daha tehlikelidir; sütlü çikolata da çok yenirse öldürebilir.",
      "gorsel_fikri": "Dark chocolate and cocoa powder glowing red vs milk chocolate",
      "dayanak": "Merck: tablo «Cocoa powder 28.5 mg/g … Semisweet and sweet dark chocolate 5.3–5.6 mg/g … Milk chocolate 2.3 mg/g»; «For milk chocolate, approximately 62 g/kg (1 oz/lb) is potentially lethal to dogs.»"
     },
@@ -103,7 +108,7 @@
      ]
     },
     {
-     "yazi": "Senin köpeğin hiç çikolata çaldı mı?",
+     "yazi": "Senin köpeğin hiç çikolata çaldı mı? Yorumlara yaz.",
      "gorsel_fikri": "Dog looks innocently at camera with chocolate on its nose",
      "dayanak": "Yorum sorusu; bilgi iddiası yok."
     }
@@ -112,5 +117,5 @@
  ],
  "ses_adi": "Puck",
  "uslup": "Highly energetic viral animated science Shorts storyteller speaking native Istanbul Turkish: young male voice, genuinely excited and amazed, like telling a friend the coolest fact he just learned; lively upbeat fast pace, rising excitement on every reveal, strong emphasis on key words, tiny suspense pause right before each surprising fact, big playful energy on the final question, smiling voice, natural and conversational, not shouting, not robotic",
- "sabit_yorum": "Senin köpeğin hiç çikolata çaldı mı? 🍫🐶 Yediyse belirti beklemeden veteriner hekime ulaş, evde kendi başına kusturmaya çalışma; çikolatanın türünü, miktarını ve saatini söyle. Köpek sahibi bir arkadaşına gönder 🙏"
+ "sabit_yorum": "Senin köpeğin hiç çikolata çaldı mı? 🍫🐶 Yediyse belirti beklemeden veteriner hekime ulaş, evde kendi başına kusturmaya çalışma; çikolatanın türünü, miktarını ve saatini söyle. Köpek sahibi bir arkadaşına gönder 🙏 Yorumlara yaz, hepsini okuyorum."
 }

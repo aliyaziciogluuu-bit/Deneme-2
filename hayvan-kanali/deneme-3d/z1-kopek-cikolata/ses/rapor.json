@@ -1,16 +1,16 @@
 {
  "000": {
-  "yazi": "Köpeğin masadan çikolata kaptı. Şimdi içinde neler oluyor?",
-  "duyulan": "Köpeğin masadan çikolata kaptı. Şimdi içinde neler oluyor?",
+  "yazi": "Çikolata köpeği öldürebilir, miktar önemli. İçinde neler oluyor, bak.",
+  "duyulan": "Çikolata, köpeği öldürebilir. Miktar önemli. İçinde neler oluyor bak.",
   "hata": 0,
-  "sure": 3.48,
+  "sure": 3.9,
   "uygun": true
  },
  "001": {
   "yazi": "Çikolatadaki teobromin ve kafein bağırsaktan kolayca emilip vücuda yayılır.",
   "duyulan": "Çikolatadaki teobromin ve kafein bağırsaktan kolayca emilip vücuda yayılır.",
   "hata": 0,
-  "sure": 4.06,
+  "sure": 4.56,
   "uygun": true,
   "tek_basina": true
  },
@@ -18,36 +18,36 @@
   "yazi": "Bu maddeler kalbi hızlandırır ve sinir sistemini uyarır.",
   "duyulan": "Bu maddeler kalbi hızlandırır ve sinir sistemini uyarır.",
   "hata": 0,
-  "sure": 3.24,
+  "sure": 3.11,
   "uygun": true
  },
  "003": {
   "yazi": "Belirtiler genelde altı ila on iki saatte başlar: kusma, ishal, huzursuzluk.",
-  "duyulan": "Belirtiler genelde 6 ila 12 saatte başlar. Kusma, ishal, huzursuzluk...",
+  "duyulan": "Belirtiler genelde 6 ila 12 saatte başlar. Kusma, ishal, huzursuzluk.",
   "hata": 0,
-  "sure": 4.76,
+  "sure": 5.08,
   "uygun": true
  },
  "004": {
-  "yazi": "Kakao tozu ve bitter çikolata daha tehlikelidir, ama sütlü çikolata da zehirleyebilir.",
-  "duyulan": "Kakao tozu ve bitter çikolata daha tehlikelidir ama sütlü çikolata da zehirleyebilir.",
+  "yazi": "Kakao tozu ve bitter daha tehlikelidir; sütlü çikolata da çok yenirse öldürebilir.",
+  "duyulan": "Kakao tozu ve bitter daha tehlikelidir, sütlü çikolata da çok yenirse öldürebilir.",
   "hata": 0,
-  "sure": 4.54,
-  "uygun": true
+  "sure": 4.4,
+  "uygun": true,
+  "tek_basina": true
  },
  "005": {
   "yazi": "Yediyse beklemeden veterinere götür.",
   "duyulan": "Yediyse beklemeden veterinere götür.",
   "hata": 0,
-  "sure": 2.44,
+  "sure": 1.96,
   "uygun": true
  },
  "006": {
-  "yazi": "Senin köpeğin hiç çikolata çaldı mı?",
-  "duyulan": "Senin köpeğin hiç çikolata çaldı mı?",
+  "yazi": "Senin köpeğin hiç çikolata çaldı mı? Yorumlara yaz.",
+  "duyulan": "Senin köpeğin hiç çikolata çaldı mı? Yorumlara yaz.",
   "hata": 0,
-  "sure": 1.98,
-  "uygun": true,
-  "tek_basina": true
+  "sure": 2.7,
+  "uygun": true
  }
 }
