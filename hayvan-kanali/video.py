@@ -31,8 +31,10 @@ PARCA_SINIR = 74
 
 def bicim_ayarla(senaryo):
     """Yatay (1920x1080) ya da dikey Shorts (1080x1920) biçimini senaryoya göre seçer."""
-    global G, Y, DIKEY, PARCA_SINIR
+    global G, Y, DIKEY, PARCA_SINIR, ARA_CUMLE, BITIS
     DIKEY = bool(senaryo.get("dikey"))
+    if senaryo.get("altyazi_stili") == "zack":  # 1 Ara: Zack temposu — kısa cümle arası, kısa kuyruk
+        ARA_CUMLE, BITIS = 0.2, 1.2
     G, Y = (1080, 1920) if DIKEY else (1920, 1080)
     PARCA_SINIR = 38 if DIKEY else 74
 SR = 48000
