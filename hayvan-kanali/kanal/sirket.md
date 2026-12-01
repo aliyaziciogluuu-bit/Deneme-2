@@ -232,3 +232,7 @@ Kaynak: kanal/kucuk_kanallar_2026-11-26.md (vidIQ).
 - vidIQ kredisi 1 (yenileme 25 Ara); rakip verisi YouTube açık sayfalarından çekildi, bot engeli aşılmadı.
 - 30 Kasım kanal sahibi kararı: 'Evet üret, kedi köpek serisini de yaz' — paket 5 (Halk İnanışı, ≈2,5 $) üretime; paket 6 (kedi-köpek, formül v3) metinleri yazılıyor.
 - 30 Kasım kanal sahibi kararı: 'Kedi köpek serisini de üret' — paket 6 (≈2,5 $) üretime; kalan kredi tahminen ≈4,5 $ olacak.
+
+## Karar (1 Aralık, kanal sahibi: "Aynı tarz istiyorum 3d birebir") – Zack tarzı deneme
+- Tek deneme Shorts: k5-kedi-dili "Kedinin Dili Neden Zımpara Gibi? 😮" (3D CGI bilim animasyonu stili, her cümlede yeni görüntü, 5 sahnenin 4'ünde hareketli klip, makro/içeriden kamera). Zack'in görsel dili örnek alındı; konu, metin ve kaynak bizim (ADW). Bilgi kontrolü 2. tur ONAY, son kontrol GEÇTİ. ≈1,2 $.
+- Yayın sonrası 'izlemeye devam' oranı mevcut gerçekçi Shorts'larla karşılaştırılacak; tutarsa sonraki Shorts'lar bu stile geçer.

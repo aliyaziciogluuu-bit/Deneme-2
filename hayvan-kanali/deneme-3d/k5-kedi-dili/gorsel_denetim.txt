@@ -5,3 +5,4 @@ g_papilla_yan: RET (aday 1 kanca yönleri tutarsız/orantısız, aday 2'de kanca
 g_tarama: KABUL aday 1, bas=yok (burun üstte; önizlemede üst yazı bandına bak)
 g_iki_kedi: KABUL aday 1, bas=[0.54, 0.44, 0.36]
 g_papilla_yan tur 2: RET (patron gözü: iki adayda da kanca yok, yalnız kabarcık/boncuk dokusu). Durma kuralı → c3 için g_dil_yuzey (aynı yöne eğik sivri papillalar) yatay kaydırma ile kullanıldı; görsel üretilmedi.
+g_yalama: seçilen adayda dil köpek dili gibi uzun ve pürüzsüzdü (videonun bilgisiyle çelişir) → Kontext ile kısa, doğal kedi dili; 5 parmak görünüyor; bas aynı [0.54, 0.36, 0.10]. Klip (c1) eski görselden üretildi, klipteki kedi doğal.
