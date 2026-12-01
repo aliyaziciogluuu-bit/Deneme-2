@@ -388,7 +388,7 @@ class Sahne:
         self.cumleler, self.toplam, self.kayit, self.senaryo = cizelge(klasor)
         self.plan = cekimleri_kur(klasor, self.cumleler, self.toplam)
         self.alt = altyazilar(self.cumleler)
-        self.kelime = kelime_altyazilari(self.cumleler) if DIKEY and self.senaryo.get("altyazi_stili") == "kelime" else None
+        self.kelime = kelime_altyazilari(self.cumleler) if DIKEY and self.senaryo.get("altyazi_stili") in ("kelime", "zack") else None  # zack: 1 Ara, vurgusuz beyaz
         self.kare_sayisi = int(self.toplam * FPS)
         self._gorsel, self._kat, self._klip = {}, {}, {}
         self.sabit = sabit_katman()
@@ -533,7 +533,9 @@ class Sahne:
                 f = self.f_kelime
                 while sum(f.getlength(x) for x in metin) + f.getlength(" ") * (len(metin) - 1) > G - 140 and f.size > 60:
                     f = ImageFont.truetype(YAZI_KALIN, f.size - 6)
-                kat = self.katman(("k", metin, aktif, f.size), lambda: kelime_katmani(list(metin), aktif, f))
+                if self.senaryo.get("altyazi_stili") == "zack":  # Zack tarzı: konuşulan kelime renklenmez, hepsi beyaz, kalın kontur
+                    aktif = -1
+                kat = self.katman(("k", metin, aktif, f.size), lambda: kelime_katmani(list(metin), aktif, f, kontur=10 if aktif < 0 else 8))
                 kare.paste(kat, ((G - kat.width) // 2, int(Y * self.senaryo.get("altyazi_y", 0.64)) - kat.height // 2), kat)
             return kare
         a = next((a for a in self.alt if a["bas"] <= t < a["bit"]), None)

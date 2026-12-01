@@ -1,13 +1,6 @@
 {
- "stil": "Photorealistic 3D CGI render in the style of a realistic animated science and medical explainer short: true-to-life animal proportions and anatomy, normal-sized eyes, neutral natural expression, detailed realistic fur, skin and wet tongue textures, clean soft studio-like key light with gentle rim light, natural slightly cool colors, crisp focus with subtle depth of field, simple uncluttered background, vertical 9:16 composition with the main subject large. Not a cartoon, not Pixar, not cute, no big eyes, no exaggerated features. No human faces, no text, no letters, no numbers, no arrows, no watermark, no logo.",
+ "stil": "Seamless plain sky-blue studio backdrop, soft even light, slight bloom, slightly wide-angle lens, vertical frame. Realistic CGI, natural proportions, normal-sized eyes, not Pixar, not cartoon, not cute. No text, no letters, no numbers, no watermark, no logo.",
  "gorseller": [
-  {
-   "ad": "g_tarcin",
-   "oran": "9:16",
-   "aday": 2,
-   "istem": "Character reference portrait: exactly one young orange tabby domestic cat named Tarçın (bright ginger fur with darker orange stripes, white chin and chest, big amber-green eyes, two upright ears with pale pink insides, pink nose, long white whiskers, one striped tail) sitting upright on a soft beige sofa in a cozy sunlit living room, front view, whole cat visible, calm curious expression, eyes at about 45% of the frame height looking at the camera. Absolutely no text, no letters, no numbers, no watermark, no logo in any corner.",
-   "not": "Karakter tabanı (Tarçın). Diğer sahneler bundan Kontext ile türetilir."
-  },
   {
    "ad": "g_dil_yuzey",
    "oran": "9:16",
@@ -16,43 +9,73 @@
    "bas": null
   },
   {
-   "ad": "g_t_yalama",
+   "ad": "g_z1_yalama",
    "oran": "9:16",
-   "aday": 1,
-   "istem": "Close-up: exactly one adult orange tabby domestic cat (ginger fur with darker orange mackerel stripes, white chin and white chest patch, green-amber eyes of normal size, two upright ears, pink nose, white whiskers, one striped tail) licking the back of one human hand that enters from the bottom of the frame (only the hand and wrist, five fingers, no person, no face). The cat's rough pink tongue presses on the skin, eyes half closed, plain warm-grey studio background, the cat's eyes at about 40% of the frame height. Absolutely no text, no letters, no numbers, no watermark, no logo in any corner.",
-   "not": "Örnek kare (tarz onayı için). c1."
+   "aday": 2,
+   "istem": "A video game cutscene screenshot rendered in Unreal Engine 5 with realistic Daz 3D characters: a young man in his twenties with short dark brown hair, light stubble, navy blue t-shirt and grey sweatpants sits on a plain light-grey sofa holding out his right hand palm up; an adult orange tabby cat with realistic proportions, white chin and chest, green-amber eyes sits next to him and licks his palm with the tip of its small pink tongue; the man watches with a slight wince. Medium shot, both visible.",
+   "not": "c1 açılış (Kling).",
+   "tohum": 777,
+   "bas": [
+    0.62,
+    0.52,
+    0.43
+   ]
   },
   {
-   "ad": "g_t_kendini",
+   "ad": "g_z3_kanca",
    "oran": "9:16",
    "aday": 0,
-   "kontext": "g_tarcin",
-   "istem": "The same orange tabby cat now grooms itself: it turns its head and licks the fur on its own shoulder with its small pink tongue, eyes half closed; keep the cat's exact look, sofa and lighting.",
-   "not": "c4"
+   "istem": "Clean educational 3D model close-up of a section of a pink cat tongue floating on the seamless sky-blue backdrop: dense rows of small pale curved hook-shaped spines on its surface, every hook tip curving backward in the same direction toward the back of the tongue, smooth glossy materials like an anatomy model, slight three-quarter top view, no mouth, no teeth, no animal head. Absolutely no text, no letters, no numbers, no watermark, no logo in any corner.",
+   "not": "Tur 1 RET (dikenli solucan). Kullanılmıyor; c3 için g_dil_yuzey.",
+   "bas": null
   },
   {
-   "ad": "g_t_arkadas",
+   "ad": "g_z4_tarama",
    "oran": "9:16",
-   "aday": 0,
-   "kontext": "g_tarcin",
-   "istem": "Add a fluffy grey tabby cat sitting right next to the same orange tabby cat on the sofa; the orange cat gently licks the top of the grey cat's head while the grey cat closes its eyes; exactly two cats; keep the orange cat's exact look and the room.",
-   "not": "c5"
+   "aday": 2,
+   "istem": "A video game cutscene screenshot rendered in Unreal Engine 5 with realistic Daz 3D characters: an adult orange tabby cat with realistic proportions, white chin and chest, green-amber eyes sits on the floor and grooms itself, turning its head back and licking the fur on its own side with its small pink tongue. Close medium shot from a low angle.",
+   "not": "c4 tarama (Kling).",
+   "tohum": 777,
+   "bas": [
+    0.43,
+    0.36,
+    0.2
+   ]
   },
   {
-   "ad": "g_t_makro",
+   "ad": "g_z5_arkadas",
    "oran": "9:16",
-   "aday": 0,
-   "kontext": "g_t_yalama",
-   "istem": "Extreme macro close-up of the same cat's rough pink tongue touching the skin of the hand, the tongue surface covered in tiny backward-pointing papillae, the cat's chin and whiskers soft-focused at the top; no face of any person.",
-   "not": "c6"
+   "aday": 2,
+   "istem": "A video game cutscene screenshot rendered in Unreal Engine 5 with realistic Daz 3D characters: an adult orange tabby cat with realistic proportions, white chin and chest, green-amber eyes and a fluffy grey tabby cat sit side by side on the floor; the orange cat licks the top of the grey cat's head, the grey cat has its eyes closed. Exactly two cats. Medium shot.",
+   "not": "c5 karşılıklı tımar (Kling).",
+   "tohum": 777,
+   "bas": [
+    0.55,
+    0.39,
+    0.27
+   ]
   },
   {
-   "ad": "g_t_bakis",
+   "ad": "g_z6_makro",
    "oran": "9:16",
-   "aday": 0,
-   "kontext": "g_tarcin",
-   "istem": "The same orange tabby cat now looks straight into the camera with a mischievous playful look, mouth slightly open showing two tiny fangs, one human finger (no person, no face) close to its mouth at the bottom of the frame; keep the cat's exact look, sofa and lighting; camera closer, the face fills the middle of the frame.",
-   "not": "c7"
+   "aday": 2,
+   "istem": "A video game cutscene screenshot rendered in Unreal Engine 5 with realistic Daz 3D characters: close-up of an adult orange tabby cat with realistic proportions, white chin and chest, green-amber eyes licking the open palm of the man's hand in the foreground with the tip of its small rough pink tongue; behind, slightly out of focus, a young man in his twenties with short dark brown hair, light stubble, navy blue t-shirt and grey sweatpants squints at the ticklish feeling.",
+   "not": "c6 (Kling).",
+   "tohum": 777
+  },
+  {
+   "ad": "g_z7_isirma",
+   "oran": "9:16",
+   "aday": 2,
+   "istem": "A video game cutscene screenshot rendered in Unreal Engine 5 with realistic Daz 3D characters: a young man in his twenties with short dark brown hair, light stubble, navy blue t-shirt and grey sweatpants sits on a plain light-grey sofa; an adult orange tabby cat with realistic proportions, white chin and chest, green-amber eyes stands on the sofa and gently bites the tip of his index finger, holding it in its mouth; the man looks surprised with raised eyebrows. Medium shot.",
+   "not": "c7 espri/ısırma (Kling).",
+   "tohum": 777,
+   "bas": [
+    0.77,
+    0.37,
+    0.22
+   ]
   }
- ]
+ ],
+ "raw": true
 }

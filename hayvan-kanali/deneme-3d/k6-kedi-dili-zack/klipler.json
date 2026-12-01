@@ -1,0 +1,35 @@
+{
+ "model": "kling",
+ "klipler": [
+  {
+   "ad": "k_z1",
+   "gorsel": "g_z1_yalama",
+   "sure": 10,
+   "istem": "The orange cat leans toward the man's open palm and licks it with quick natural tongue strokes; the man flinches slightly and squints at the rough feeling, then laughs a little as the cat keeps licking; slow camera push-in toward the cat's tongue on the palm. Smooth, fluid, natural motion, realistic animal movement, consistent anatomy throughout, the cat and the man keep exactly the same look, no morphing, no extra limbs, no text."
+  },
+  {
+   "ad": "k_z2",
+   "gorsel": "g_dil_yuzey",
+   "sure": 5,
+   "istem": "Continuous smooth camera dive forward and down across the field of small pointed papillae on the pink tongue surface, then gliding sideways along them; moist surface glistens; papillae stay rigid and unchanged. Smooth, fluid, natural motion, realistic animal movement, consistent anatomy throughout, the cat and the man keep exactly the same look, no morphing, no extra limbs, no text."
+  },
+  {
+   "ad": "k_z4",
+   "gorsel": "g_z4_tarama",
+   "sure": 5,
+   "istem": "The orange cat turns its head back and grooms the fur on its own side with several slow licking strokes, the fur parting neatly where the tongue passes; gentle camera orbit. Smooth, fluid, natural motion, realistic animal movement, consistent anatomy throughout, the cat and the man keep exactly the same look, no morphing, no extra limbs, no text."
+  },
+  {
+   "ad": "k_z5",
+   "gorsel": "g_z5_arkadas",
+   "sure": 5,
+   "istem": "The orange cat turns and gently licks the top of the grey cat's head with two slow strokes, the grey cat keeps its eyes closed and leans into it contentedly; exactly two cats; slow camera push-in. Smooth, fluid, natural motion, realistic animal movement, consistent anatomy throughout, the cat and the man keep exactly the same look, no morphing, no extra limbs, no text."
+  },
+  {
+   "ad": "k_z7",
+   "gorsel": "g_z7_isirma",
+   "sure": 5,
+   "istem": "The orange cat grabs the man's index finger with its front paws and gently bites the fingertip in a playful love bite; the man's eyes widen in surprise and he pulls back slightly; slight handheld camera. Smooth, fluid, natural motion, realistic animal movement, consistent anatomy throughout, the cat and the man keep exactly the same look, no morphing, no extra limbs, no text."
+  }
+ ]
+}

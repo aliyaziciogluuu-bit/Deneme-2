@@ -23,6 +23,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 KOK = pathlib.Path(__file__).parent
 API = "https://api.replicate.com/v1"
+RAW = False
 MODEL, FIYAT = "black-forest-labs/flux-1.1-pro-ultra", 0.06
 ADAY = 2
 STIL = ("Hand-painted naturalist storybook illustration, gouache and watercolor with fine ink linework, "
@@ -58,7 +59,7 @@ def uret(klasor, liste, onay, stil=STIL, yeniden=False):
             if (adaylar / f"{g['ad']}_{n}.jpg").exists():
                 continue
             girdi = {"prompt": istem, "aspect_ratio": g.get("oran", "16:9"), "output_format": "jpg",
-                     "safety_tolerance": 2, "raw": False, "seed": 4242 + 97 * n}
+                     "safety_tolerance": 2, "raw": bool(g.get("raw", RAW)), "seed": g.get("tohum", 4242) + 97 * n}  # 1 Ara: raw ve tohum gorseller.json'dan
             for bekle in (10, 20, 40, 60, 90, 0):
                 try:
                     t = curl("-X", "POST", f"{API}/models/{MODEL}/predictions", "-H", "Content-Type: application/json",
@@ -115,6 +116,8 @@ def main():
     arg = sys.argv[2:]
     dosya = json.loads((klasor / "gorseller.json").read_text(encoding="utf-8"))
     tanim = dosya["gorseller"]
+    global RAW
+    RAW = dosya.get("raw", False)  # 1 Ara: Zack tarzı (oyun ara sahnesi görünümü) için Flux raw kipi
     stil = dosya.get("stil", STIL)  # deneme serileri (ör. 3D kesit) kendi stilini verebilir; varsayılan kanal stili
     tanim = [g for g in tanim if not g.get("gercek") and (g.get("istem") or "").strip()]  # gerçek fotoğraf yer tutucuları üretilmez (23 Kasım)
     if "--sec" in arg:

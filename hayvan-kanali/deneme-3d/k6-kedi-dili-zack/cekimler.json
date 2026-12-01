@@ -1,0 +1,83 @@
+{
+ "cekimler": [
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_z1_yalama",
+     "klip": "k_z1",
+     "kt": [
+      0,
+      4.6
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_dil_yuzey",
+     "klip": "k_z2",
+     "kt": [
+      0,
+      2.6
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_dil_yuzey",
+     "klip": "k_z2",
+     "kt": [
+      2.6,
+      5.0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_z4_tarama",
+     "klip": "k_z4"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_z5_arkadas",
+     "klip": "k_z5"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_z1_yalama",
+     "klip": "k_z1",
+     "kt": [
+      5.0,
+      10.0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_z7_isirma",
+     "klip": "k_z7"
+    }
+   ]
+  }
+ ]
+}

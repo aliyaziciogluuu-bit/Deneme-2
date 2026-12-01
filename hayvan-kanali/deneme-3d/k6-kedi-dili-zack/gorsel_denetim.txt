@@ -1,0 +1,8 @@
+Görsel denetimi (1 Ara 2026, avlu-gorsel-denetci; Zack tarzı tur 3, Flux raw kipi)
+g_dil_yuzey: KABUL, bas=yok
+g_z1_yalama: KABUL, bas=[0.62, 0.52, 0.43]
+g_z4_tarama: KABUL, bas=[0.43, 0.36, 0.20]
+g_z5_arkadas: KABUL, bas=[0.55, 0.39, 0.27]
+g_z6_makro: RET (el kedinin ön bacağına kaynamış; adam farklı yüz) → kullanılmıyor; c6 için k_z1 klibinin ikinci yarısı (10 sn klip)
+g_z7_isirma: KABUL, bas=[0.77, 0.37, 0.22] (adamın saçı Kontext ile z1'e uyduruldu: koyu kahve saç, sakal)
+Önceki turlar: tur 1 ve 2 Pixar görünümüne kaydı (adaylar/tur1, tur2), RET.

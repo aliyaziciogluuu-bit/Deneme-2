@@ -1,0 +1,117 @@
+{
+ "dikey": true,
+ "baslik": "Kedinin Dili Neden Zımpara Gibi? 😮 #shorts",
+ "aciklama": "İçinden Bak: kedinin dili neden zımpara gibi? Evcil kedinin dili yüzlerce çıkıntıyla (papilla) kaplı. Bu çıkıntılar kanca gibi ve geriye bakıyor; kedi onlarla tüyünü tarayıp temizliyor. Kediler bazen birbirinin tüyünü de tımar eder. Seni yalarken hissettiğin pürüz büyük olasılıkla bu çıkıntılardan geliyor.\n\n#shorts #kedi #kedidili #avludakikomşular",
+ "etiketler": [
+  "kedi dili",
+  "kedinin dili neden pürüzlü",
+  "kedi dili zımpara gibi",
+  "kedi tımar",
+  "kedi davranışı",
+  "shorts"
+ ],
+ "kapsam": "Tek kaynak: Animal Diversity Web (Michigan Üniversitesi Zooloji Müzesi) Felis catus sayfası. Kaynak: dil yüzlerce papillayla kaplı, papillalar kanca biçimli ve geriye bakıyor, tüyü taramak ve temizlemek için kullanılıyor; kediler bazen birbirini tımarlar (anne dışında tımar genelde tek başına yapılır). Papilla boyu, keratin, oyuk papilla ve tükürük taşıma, tımara ayrılan zaman yüzdesi açılan bir kaynakta olmadığı için yazılmadı (PNAS ve PMC bu ortamda açılamadı). c6 algıyı (pürüz) c2–c3'teki çıkıntılara bağlar; c1 kanca sorusu, c7 yorum sorusu ve espri. Sağlık ya da güvenlik iddiası yok. 1 Ara: Zack tarzı sürüm (k6): aynı bilgiler, hikâye anlatımı; üst yazı ve kanca kapağı yok, yalnız altyazı.",
+ "kaynaklar": [
+  "Toenjes N.A. (2014) Felis catus (domestic cat), Animal Diversity Web, University of Michigan Museum of Zoology: https://animaldiversity.org/accounts/Felis_catus/"
+ ],
+ "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.7,
+ "ses_tarzi": "zack_sakin",
+ "muzik": "lyria_merak",
+ "ilk_kare": "Sade gök mavisi stüdyo fonunda koltukta oturan 3D bir genç adamın elini turuncu tekir kedi yalıyor; adam yüzünü buruşturuyor.",
+ "tur": "bilim",
+ "seri": "",
+ "sahneler": [
+  {
+   "ad": "Kedinin Dili Neden Zımpara Gibi? 😮 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Kedin elini yaladığında zımpara gibi gelmesinin bir nedeni var.",
+     "gorsel_fikri": "Owner on a sofa, orange cat licks his hand, he winces",
+     "dayanak": "Kanca cümlesi; cevap c2–c4'te. 'zımpara gibi' algı benzetmesi.",
+     "sfx": [
+      {
+       "ad": "freesound/yalama_kisa.mp3",
+       "t": 0.2,
+       "db": -14,
+       "sure": 2.3
+      }
+     ]
+    },
+    {
+     "yazi": "Çünkü kedinin dili yüzlerce çıkıntıyla kaplı.",
+     "gorsel_fikri": "Camera dives onto the tongue surface",
+     "dayanak": "ADW: «A domestic cat's tongue is covered in hundreds of papillae»",
+     "sfx": [
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 0.0,
+       "db": -16,
+       "sure": 1.2
+      }
+     ]
+    },
+    {
+     "yazi": "Bu çıkıntılar kanca gibi ve geriye bakıyor.",
+     "gorsel_fikri": "3D model of hook-shaped papillae on a blue backdrop",
+     "dayanak": "ADW: «hook-like structures, which face backwards»"
+    },
+    {
+     "yazi": "Kedi kendini yalarken bu kancalar tüyünü bir tarak gibi tarayıp temizliyor.",
+     "gorsel_fikri": "Cat grooms its side, fur parts like a comb",
+     "dayanak": "ADW: «which face backwards and are used to comb and clean the fur»",
+     "sfx": [
+      {
+       "ad": "freesound/fircalama.mp3",
+       "t": 0.2,
+       "db": -15,
+       "sure": 3.0
+      }
+     ]
+    },
+    {
+     "yazi": "Kediler bazen birbirinin tüyünü de tımar ediyor.",
+     "gorsel_fikri": "Orange cat grooms a grey cat's head",
+     "dayanak": "ADW: «Domestic cats sometimes socially groom» | NOT: 'bazen' kaynaktaki 'sometimes'.",
+     "sfx": [
+      {
+       "ad": "freesound/mirlama.mp3",
+       "t": 0.0,
+       "db": -18,
+       "sure": 2.5
+      }
+     ]
+    },
+    {
+     "yazi": "Yani elinde hissettiğin pürüz büyük olasılıkla bu çıkıntılardan geliyor.",
+     "gorsel_fikri": "Close-up: tongue on the hand, owner squints",
+     "dayanak": "ADW: «A domestic cat's tongue is covered in hundreds of papillae; hook-like structures, which face backwards» | NOT: pürüz hissi algı; nedeni c2–c3.",
+     "sfx": [
+      {
+       "ad": "freesound/yalama_kisa.mp3",
+       "t": 0.3,
+       "db": -15,
+       "sure": 2.0
+      }
+     ]
+    },
+    {
+     "yazi": "Peki seninki yalıyor mu, yoksa direkt ısırıyor mu?",
+     "gorsel_fikri": "Cat playfully nips the owner's finger, owner shocked",
+     "dayanak": "Yorum sorusu ve espri; bilgi iddiası yok.",
+     "sfx": [
+      {
+       "ad": "freesound/isirma.mp3",
+       "t": 1.6,
+       "db": -10
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "ses_adi": "Puck",
+ "uslup": "Viral animated science Shorts storyteller, exactly like the narrator of a hugely popular English animated explainer channel but speaking native Istanbul Turkish: young male voice, friendly, curious and quietly excited, telling a fascinating little story to one friend; builds suspense, tiny dramatic pause before each reveal, a spark of excitement on surprising facts, punchy short phrases, medium-fast pace, natural and conversational, never robotic, never shouting",
+ "sabit_yorum": "Senin kedin seni yalıyor mu, yoksa direkt ısırıyor mu? 😄 Yalıyor / Isırıyor / İkisi de"
+}
