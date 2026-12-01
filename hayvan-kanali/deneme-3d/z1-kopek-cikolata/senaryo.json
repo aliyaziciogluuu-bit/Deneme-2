@@ -37,6 +37,20 @@
      "dayanak": "Kanca; cevap c2–c6.",
      "sfx": [
       {
+       "ad": "freesound/cikolata_kirma.mp3",
+       "t": 0.1,
+       "db": -12,
+       "sure": 1.5
+      }
+     ]
+    },
+    {
+     "yazi": "Çikolatadaki teobromin ve kafein bağırsaktan kolayca emilip vücuda yayılır.",
+     "ses": "Çikolatadaki teobromin ve kafein bağırsaktan kolayca emilip vücuda yayılır.",
+     "gorsel_fikri": "X-ray inside view: glowing particles leave the stomach into blood vessels",
+     "dayanak": "Merck: «Theobromine and caffeine, the toxic principles involved in chocolate toxicosis, are readily absorbed from the GI tract and widely distributed throughout the body.»",
+     "sfx": [
+      {
        "ad": "freesound/whoosh_vurus.mp3",
        "t": 0.0,
        "db": -16,
@@ -45,35 +59,53 @@
      ]
     },
     {
-     "yazi": "Çikolatadaki teobromin ve kafein bağırsaktan kolayca emilir ve vücuda geniş ölçüde yayılır.",
-     "ses": "Çikolatadaki teobromin ve kafein bağırsaktan kolayca emilir ve vücuda geniş ölçüde yayılır.",
-     "gorsel_fikri": "X-ray inside view: glowing particles leave the stomach into blood vessels",
-     "dayanak": "Merck: «Theobromine and caffeine, the toxic principles involved in chocolate toxicosis, are readily absorbed from the GI tract and widely distributed throughout the body.»"
-    },
-    {
      "yazi": "Bu maddeler kalbi hızlandırır ve sinir sistemini uyarır.",
      "gorsel_fikri": "Inside view: dog heart beating fast, nerves flashing",
-     "dayanak": "Merck: «Theobromine and caffeine competitively inhibit cellular adenosine receptors, resulting in CNS stimulation, diuresis, and tachycardia.»"
+     "dayanak": "Merck: «Theobromine and caffeine competitively inhibit cellular adenosine receptors, resulting in CNS stimulation, diuresis, and tachycardia.»",
+     "sfx": [
+      {
+       "ad": "freesound/kalp_atisi.mp3",
+       "t": 0.0,
+       "db": -10,
+       "sure": 3.2
+      }
+     ]
     },
     {
-     "yazi": "Köpeğin vücudu teobrominin yarısını yaklaşık on yedi buçuk saatte atar, yani etkisi uzun sürebilir.",
+     "yazi": "Etkisi uzun sürebilir: teobrominin yarısının atılması yaklaşık on yedi buçuk saat alır.",
      "gorsel_fikri": "Clock spinning over a restless dog",
      "dayanak": "Merck: «The half-lives of theobromine and caffeine in dogs are 17.5 hours and 4.5 hours, respectively.» | NOT: yarı ömür = yarısının atılma süresi."
     },
     {
-     "yazi": "Belirtiler genelde altı ila on iki saat içinde başlar: kusma, ishal ve huzursuzluk.",
+     "yazi": "Belirtiler genelde altı ila on iki saatte başlar: kusma, ishal, huzursuzluk.",
      "gorsel_fikri": "Dog pacing restlessly, owner worried",
-     "dayanak": "Merck: «Clinical signs of chocolate toxicosis usually occur within 6–12 hours after ingestion. Initial clinical signs may include polydipsia, vomiting, diarrhea, abdominal distention, and restlessness.»"
+     "dayanak": "Merck: «Clinical signs of chocolate toxicosis usually occur within 6–12 hours after ingestion. Initial clinical signs may include polydipsia, vomiting, diarrhea, abdominal distention, and restlessness.»",
+     "sfx": [
+      {
+       "ad": "freesound/kopek_soluma.mp3",
+       "t": 0.3,
+       "db": -14,
+       "sure": 2.0
+      }
+     ]
     },
     {
-     "yazi": "Kakao tozu ve bitter çikolata, sütlü çikolatadan daha fazla zararlı madde içerir. Sütlü çikolata da zehirleyebilir.",
+     "yazi": "Kakao tozu ve bitter çikolata daha tehlikelidir, ama sütlü çikolata da zehirleyebilir.",
      "gorsel_fikri": "Dark chocolate and cocoa powder glowing red vs milk chocolate",
      "dayanak": "Merck: tablo «Cocoa powder 28.5 mg/g … Semisweet and sweet dark chocolate 5.3–5.6 mg/g … Milk chocolate 2.3 mg/g»; «For milk chocolate, approximately 62 g/kg (1 oz/lb) is potentially lethal to dogs.»"
     },
     {
-     "yazi": "Köpeğin çikolata yediyse belirti beklemeden, vakit kaybetmeden veteriner hekime ulaş. Evde kendi başına kusturmaya çalışma.",
+     "yazi": "Yediyse beklemeden veterinere götür.",
      "gorsel_fikri": "Owner calls with phone in hand next to the dog (no number visible)",
-     "dayanak": "Merck: «Early GI decontamination can decrease severity of clinical effects.» ; «induction of emesis should be considered with recent exposures (eg, within 2 hours of chocolate ingestion). Emesis may be induced via administration of one of the following drugs» | NOT: kusturma ilaçla yapılan veteriner işlemi; genel güvenlik yönlendirmesi, kurum adı ve numara yok. | NOT: 'Evde kendi başına kusturmaya çalışma' kaynakta birebir yok; Merck kusturmayı ilaçla yapılan veteriner işlemi olarak anlatıyor, bu çekince bilinçli güvenlik tercihi."
+     "dayanak": "Merck: «Early GI decontamination can decrease severity of clinical effects.» ; «induction of emesis should be considered with recent exposures (eg, within 2 hours of chocolate ingestion). Emesis may be induced via administration of one of the following drugs» | NOT: Kanal sahibinin isteğiyle güvenlik cümlesi en kısa haline indirildi; 'evde kusturmaya çalışma' ve 'miktarı kendin hesaplama' açıklamada ve sabit yorumda.",
+     "sfx": [
+      {
+       "ad": "freesound/kopek_inleme.mp3",
+       "t": 0.2,
+       "db": -18,
+       "sure": 1.8
+      }
+     ]
     },
     {
      "yazi": "Senin köpeğin hiç çikolata çaldı mı?",
@@ -85,5 +117,5 @@
  ],
  "ses_adi": "Puck",
  "uslup": "Highly energetic viral animated science Shorts storyteller speaking native Istanbul Turkish: young male voice, genuinely excited and amazed, like telling a friend the coolest fact he just learned; lively upbeat fast pace, rising excitement on every reveal, strong emphasis on key words, tiny suspense pause right before each surprising fact, big playful energy on the final question, smiling voice, natural and conversational, not shouting, not robotic",
- "sabit_yorum": "Senin köpeğin hiç çikolata çaldı mı? 🍫🐶 Yediyse belirti beklemeden veteriner hekime ulaş; çikolatanın türünü, miktarını ve saatini söyle. Bu bilgiyi köpek sahibi bir arkadaşına gönder 🙏"
+ "sabit_yorum": "Senin köpeğin hiç çikolata çaldı mı? 🍫🐶 Yediyse belirti beklemeden veteriner hekime ulaş, evde kendi başına kusturmaya çalışma; çikolatanın türünü, miktarını ve saatini söyle. Köpek sahibi bir arkadaşına gönder 🙏"
 }

@@ -1,5 +1,16 @@
 # Zack tarzı Shorts kalıbı (1 Aralık 2026; kanal sahibi: "bütün sistemi böyle yapacağız")
 
+## ZORUNLU KURALLAR (1 Aralık akşamı veriyle güncellendi; kanal sahibi: "bir kere bulduk mu sistemimiz o şekilde olacak")
+Kanıt: Instagram'da "Göz sapında parazit titriyor!" (şok edici gizli gerçek + büyük kapak yazısı) 1.276; Zack görüntülü, yazısız, bilinen bilgi (kedi dili) 120. Kazanan değişken görüntü tarzı değil, KONU + KAPAK YAZISI. Küçük kanal taraması (kanal/veri/kucuk_kanal_analizi_2026-12-01.md) aynı yönde.
+1. **Konu:** şok edici, iğrendiren ya da tehlikeli bir gizli gerçek ("…yerse ne olur?", "…içinde ne oluyor?", parazit, zehir, hayvanın gizli silahı). Herkesin bildiği bilgi (kedi dili pürüzlü) seçilmez.
+2. **Kapak yazısı (kanca) ZORUNLU:** ilk 1,6 sn, 3 kısa satır, 170 px, sert soru ya da iddia (ör. "ÇİKOLATA / KÖPEĞİ / ÖLDÜRÜR MÜ?", "GÖZ SAPINDA / PARAZİT / TİTRİYOR!"). Yazısız deneme yapılmaz.
+3. **Süre 25–32 sn** (8 cümleyi geçme; her cümle ≤ 12 kelime). 35 sn üstü teslim edilmez.
+4. **Güvenlik cümlesi tek ve en kısa** ("Yediyse beklemeden veterinere götür."). Ayrıntılı uyarılar (evde yapılmayacaklar, miktar) açıklamaya ve sabit yoruma gider. Tamamen kaldırılmaz (izleyici güvenliği ve YouTube sağlık kuralları).
+5. **Her sahnede olay sesi** (`sfx`): çiğneme, kırılma, kalp atışı, soluma, inleme… (sesler/efekt/freesound/, CC0).
+6. **Kesme her 2–4 sn:** uzun cümlede 2 çekim; aynı klibin farklı aralıkları kullanılacaksa önce `python3 klip_bol.py <klasör>` (video.py önbellek hatası).
+7. **Açıklama sonu ve sabit yorumda paylaşma çağrısı** ("… sahibi bir arkadaşına gönder").
+8. Disk: Shorts kurgusu `_gecici` için ~4,5 GB ister; kurgudan sonra `_gecici` silinir.
+
 Örnek ve referans: `hayvan-kanali/deneme-3d/k6-kedi-dili-zack` (Kedinin Dili Neden Zımpara Gibi?). Kanal sahibinin gönderdiği Zack D. Films karelerinden (karga sayıyor, tukana yapay gaga) çıkarıldı. Zack'in görsel dili örnek alınır; konusu, karakterleri, sahneleri ve şarkıları kopyalanmaz.
 
 ## Görüntü

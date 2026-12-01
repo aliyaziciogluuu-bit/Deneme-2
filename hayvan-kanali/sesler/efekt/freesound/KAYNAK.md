@@ -5,3 +5,7 @@
 - mirlama.mp3 ← Freesound #509524 (msalvado), CC0 1.0, https://freesound.org/s/509524/
 - isirma.mp3 ← Freesound #641235 (CaptainYulef), CC0 1.0, https://freesound.org/s/641235/
 - whoosh_vurus.mp3 ← Freesound #434874 (Nic3_one), CC0 1.0, https://freesound.org/s/434874/
+- kalp_atisi.mp3 ← Freesound #232481 (bluejello13), CC0 1.0, https://freesound.org/s/232481/
+- kopek_soluma.mp3 ← Freesound #841349 (qubodup), CC0 1.0, https://freesound.org/s/841349/
+- cikolata_kirma.mp3 ← Freesound #851574 (pbeare70), CC0 1.0, https://freesound.org/s/851574/
+- kopek_inleme.mp3 ← Freesound #498703 (16G_Panska_Dolezal_Stepan), CC0 1.0, https://freesound.org/s/498703/
