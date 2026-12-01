@@ -3,8 +3,9 @@
   "yazi": "Kedin elini yaladığında zımpara gibi gelmesinin bir nedeni var.",
   "duyulan": "Kedin elini yaladığında zımpara gibi gelmesinin bir nedeni var.",
   "hata": 0,
-  "sure": 3.67,
-  "uygun": true
+  "sure": 3.12,
+  "uygun": true,
+  "tek_basina": true
  },
  "001": {
   "yazi": "Çünkü kedinin dili yüzlerce çıkıntıyla kaplı.",

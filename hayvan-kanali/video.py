@@ -392,9 +392,11 @@ class Sahne:
         self.kare_sayisi = int(self.toplam * FPS)
         self._gorsel, self._kat, self._klip = {}, {}, {}
         self.sabit = sabit_katman()
+        if self.senaryo.get("altyazi_stili") == "zack":  # 1 Ara: Zack tarzı temiz görüntü, köşe karartması yok
+            self.sabit = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
         self.siyah = Image.new("RGB", (G, Y), (0, 0, 0))
         self.f_alt = ImageFont.truetype(YAZI_KALIN if DIKEY else YAZI, 66 if DIKEY else 50)
-        self.f_kelime = ImageFont.truetype(YAZI_KALIN, 112)
+        self.f_kelime = ImageFont.truetype(YAZI_KALIN, 132 if self.senaryo.get("altyazi_stili") == "zack" else 112)
         self.ust = None
         if DIKEY and self.senaryo.get("ust_yazi"):
             f = ImageFont.truetype(YAZI_KALIN, 104)
