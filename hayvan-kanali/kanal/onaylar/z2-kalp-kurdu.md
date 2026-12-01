@@ -7,3 +7,4 @@
 | 4 | Metin editörü | ONAY | kanca 8, anlatım 7, başlık 7, shorts 7 |
 | 4 | Kalite kontrol | RET | görsel 5: son sahne kuyruk/Pixar, kucaklamada yüz birleşmesi, grafik-yüz çakışması, gri açılış, efekt yüksek |
 | 5 | Kalite kontrol (2. tur) | ONAY | ses 8, görsel 8, teknik 9 |
+| 6 | Kanal sahibi | ONAY | "Güzel olmuş" |
