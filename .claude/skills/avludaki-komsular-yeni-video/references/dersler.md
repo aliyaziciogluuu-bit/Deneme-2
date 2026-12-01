@@ -307,3 +307,11 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - (28 Kasım, ses karşılaştırma) Ses tanıma bileşik kelimeleri ayrı yazıyor (kırk ayak, tahta kurusu, hamam böceği, eklem bacaklı) ve 'çıyan'ı 'çiyan' duyuyor; bunlar okuma hatası değil. seslendir_bulut.sade artık bileşik kelimelerin ayrı/bitişik yazımını eşitliyor (BIRLESIK listesi) ve çiyan→çıyan eşdeğer. Yeni bileşik kelime çıkarsa listeye ekle.
 - (28 Kasım, animasyon testi) Wan 2.2 i2v fast (Replicate, 720p, 81 kare 16 fps + 30 fps ara kare) klip başına ≈0,05–0,11 $ (Kling 0,35 $). 3 deneme: sinek ön bacak sürtme, kırkayak spiral kıvrılma, çıyan koşu — karelerde belirgin bozulma yok; Kling'in bozduğu bacak hareketini daha iyi taşıyabilir (0,3 sn kare denetimi şart). Tamamen animasyon Shorts için aday model.
 - 30 Kasım: silinip yeniden yüklenen yarasa s2 Shorts'u ('Yarasaya Asla Çıplak Elle Dokunma!', 28 Kas 12:00) 2 günde yalnızca 6 görüntüleme aldı (ilk 1,5 saatte 0). Silip yeniden yükleme YouTube'da yinelenen içerik gibi davranıyor ve Shorts'u akıştan düşürüyor; kural kalıcı: yüklenmiş/planlanmış video asla silinip yeniden yüklenmez, yalnız planlama ayarı değişir. Ölü Shorts silinmez; en fazla 'Liste dışı' yapılır.
+
+## Zack tarzı (1 Aralık)
+- Flux 1.1 Pro Ultra "3D CGI" kelimesiyle Pixar'a kayar; `raw: true` ve "video game cutscene, Unreal Engine 5, Daz 3D" açılışı gerçekçi CGI verir. Sabit tohum aynı kompozisyonu üretir; tarz değişikliği denemesinde tohumu da değiştir.
+- Kontext poz ya da hareket değiştiremez (kedi "eli yalasın" dendiğinde aynı pozda kaldı); yalnız saç rengi, dil boyu gibi küçük düzeltmelerde kullan.
+- İnsan ve hayvanın değdiği yerlerde (el, pati, bacak) "kaynama" hatası sık; görsel denetçi kesit alır.
+- Wan klipleri akıcı değil; akıcılık isteyen işte Kling kullan.
+- İnce anatomik yapıların (dil kancası) 3D kesit görseli üç denemede de olmadı; ikinci RET'ten sonra makro yakın plana geç.
+- Sert kesmeye geçince efekt_ekle cümle geçişlerini alt çekim sanıp whoosh ve glitch'i kapattı; cümle başlangıcına 0,45 sn tolerans eklendi.

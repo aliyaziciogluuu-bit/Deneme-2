@@ -1,0 +1,47 @@
+# Zack tarzı Shorts kalıbı (1 Aralık 2026; kanal sahibi: "bütün sistemi böyle yapacağız")
+
+Örnek ve referans: `hayvan-kanali/deneme-3d/k6-kedi-dili-zack` (Kedinin Dili Neden Zımpara Gibi?). Kanal sahibinin gönderdiği Zack D. Films karelerinden (karga sayıyor, tukana yapay gaga) çıkarıldı. Zack'in görsel dili örnek alınır; konusu, karakterleri, sahneleri ve şarkıları kopyalanmaz.
+
+## Görüntü
+- **Görünüm:** oyun ara sahnesi gibi gerçekçi 3D CGI (Unreal Engine 5 + Daz 3D karakterler). Pixar ya da çizgi film değil; gerçekçi oranlar, normal göz boyu, hafif "plastik" CGI ten.
+- **gorseller.json:** üst düzeyde `"raw": true` (Flux 1.1 Pro Ultra raw kipi, Pixar'a kaymayı önler). Her görselde `"tohum": 777`.
+  - Her istem şu açılışla başlar: `A video game cutscene screenshot rendered in Unreal Engine 5 with realistic Daz 3D characters: ...`
+  - `stil`: `Seamless plain sky-blue studio backdrop, soft even light, slight bloom, slightly wide-angle lens, vertical frame. Realistic CGI, natural proportions, normal-sized eyes, not Pixar, not cartoon, not cute. No text...`
+  - Ders: raw olmadan ve "3D CGI / Pixar-quality" kelimeleriyle Flux iki turda da Pixar'a kaydı.
+- **Fon:** her videoda tek baskın renk. Düz, kesintisiz stüdyo fonu (gök mavisi) ya da tek renkli bir mekân (Zack'in mavi laboratuvarı gibi). Az eşya.
+- **Karakter kartı:** her videoda bir insan (ör. genç adam, kısa koyu saç, hafif sakal, lacivert tişört, gri eşofman) ve bir hayvan. Tarif her istemde kelimesi kelimesine aynı. Saç rengi kayarsa Kontext ile yalnız saç düzeltilir (0,04 $). Kontext hareket ya da poz değiştiremez.
+- **İnsan yüzü:** CGI karakterin yüzü görünür (gerçek kişi değil). Yüz tepkileri (gülme, şaşkınlık, eller yanakta) Zack'in imzasıdır.
+- **Her cümlede 2 çekim:** olay ve tepki ya da yakın plan; `cekimler.json` → `"gorseller": [ {..., "klip": ...}, {..., "klip": ...} ]`. Cümle içinde süre eşit bölünür.
+- **Sert kesme:** ilk cümle dışındaki her çekimde `"kesme": true`. Zack'te geçişler birbirine karışmaz.
+- **Hareket:** her çekim Kling 2.5 Turbo Pro (`klipler.json` → `"model": "kling"`; 5 sn 0,35 $, 10 sn 0,70 $). Wan akıcı değil, kullanılmaz.
+  - Uzun bir klip iki cümlede `kt` ile bölünebilir (ör. 10 sn klip: c1 `[0, 2.5]`, c6 `[6, 9]`).
+  - Klip istemlerinin sonuna şu eklenir: `Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the cat and the man keep exactly the same look, no morphing, no extra limbs or fingers, no text.`
+- **Kesit ve 3D model sahneleri:** Zack'in imzası, ama Flux bunu dil kancası gibi ince yapılarda üç denemede de yapamadı (solucan ya da takma diş çıktı). Basit nesnelerde (iskelet, organ, alet) dene; iki denemede olmazsa makro yakın plan kullan.
+
+## Ekran
+- `"altyazi_stili": "zack"`: 1–3 kelimelik gruplar, hepsi beyaz, kalın siyah kontur, 132 px, `"altyazi_y": 0.70`. Renkli kelime vurgusu yok.
+- **Kaldırılanlar:** üst yazı (`ust_yazi`) ve kanca kapağı (`kanca`) yok. Köşe karartması yok (zack stilinde otomatik kalkar).
+- `"glitch": true`: cümle geçişlerinde 0,15 sn renk kayması ve gürültü (efekt_ekle.py; videoyu yeniden kodlar).
+
+## Ses
+- **Anlatıcı:** `"ses_adi": "Puck"`, uslup "Highly energetic viral animated science Shorts storyteller ... genuinely excited and amazed ... tiny suspense pause right before each surprising fact ... not shouting". Kanal sahibi "biraz daha heyecanlı" dedi ve onayladı.
+- **Olay sesleri:** her cümlede `"sfx": [{"ad": "freesound/<ad>.mp3", "t": <cümle başına göre sn>, "db": -14, "sure": 2.0}]`. Dosyalar `hayvan-kanali/sesler/efekt/freesound/`; hepsi CC0, kaynak listesi `KAYNAK.md`.
+  - Yeni ses Freesound API'sinden aranır (`license:"Creative Commons 0"` süzgeci, proxy anahtarı ekler) ve `cdn.freesound.org` önizlemesi indirilir.
+- **Müzik:** konunun havasına göre. Zack de öyle yapıyor: sır ya da keşif hikâyesinde gerilim (`lyria_gerilim`), eğlenceli merak konusunda merak (`lyria_merak`), içi ısıtan hikâyede sakin müzik. Telifli şarkı yok.
+
+## Metin
+- **Anlatım:** hikâye gibi. Bir olayla başlar ("Kedin elini yaladığında zımpara gibi gelmesinin bir nedeni var."), sonra bilgi adım adım açılır, sonda tepki ya da espri gelir.
+- **Kurallar sürer:** her iddia kaynakla eşlenir, bilgi kontrolü yapılır, 2× "sen" kullanılır, sonda yorum sorusu olur.
+
+## Maliyet (Shorts başına, tarz oturduktan sonra)
+- 6–7 görsel × 2 aday ≈ 0,8 $
+- 10–12 Kling klibi (bazıları paylaşılan 10 sn klip) ≈ 3,5–4 $
+- Kontext düzeltmeleri ≈ 0,1 $
+- **Toplam ≈ 4,5–5 $.** Aylık 60 $ tavanıyla ayda ≈ 12 Zack Shorts çıkar. Daha fazlası kanal sahibinin bütçe kararıdır.
+
+## Denetim sırası
+1. Senaryo, `metin_kontrol`, bilgi kontrolü ONAY.
+2. Görseller → görsel denetçi KABUL. El ile hayvanın değdiği yerlerde kesit alınır: ten ve tüy "kaynaması" en sık hata.
+3. Kling (klip.py KABUL olmadan para harcamaz) → 0,5 sn kare şeridiyle göz kontrolü.
+4. Seslendirme, `video.py`, `efekt_ekle.py`, `onar.py` → BÜTÜN TESTLER GEÇTİ.
+5. 1 saniyede bir kare sayfasıyla son göz kontrolü.
