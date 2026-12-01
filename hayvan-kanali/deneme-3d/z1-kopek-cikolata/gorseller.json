@@ -9,9 +9,9 @@
    "tohum": 777,
    "istem": "A video game cutscene screenshot rendered in Unreal Engine 5 with realistic Daz 3D characters: a medium-sized mixed-breed dog with short light brown fur, white chest, floppy ears and dark brown eyes, realistic proportions stands on its hind legs at a low coffee table and grabs a chocolate bar in its mouth from a plate; living room with a plain light-grey sofa and sky-blue wall; dynamic medium shot, low angle. Absolutely no text, no letters, no numbers, no logo, no watermark.",
    "bas": [
-    0.5,
-    0.4,
-    0.3
+    0.66,
+    0.29,
+    0.26
    ]
   },
   {
@@ -20,7 +20,11 @@
    "aday": 2,
    "tohum": 777,
    "istem": "A video game cutscene screenshot rendered in Unreal Engine 5 with realistic Daz 3D characters: close-up of a young man in his twenties with short neat very dark brown hair, light stubble, navy blue t-shirt and grey sweatpants with a shocked wide-eyed expression, mouth open, one hand raised, looking down at something off-screen; sky-blue wall behind. Absolutely no text, no letters, no numbers, no logo, no watermark.",
-   "bas": null
+   "bas": [
+    0.61,
+    0.345,
+    0.14
+   ]
   },
   {
    "ad": "g_c2_rontgen",
@@ -45,9 +49,9 @@
    "tohum": 777,
    "istem": "A video game cutscene screenshot rendered in Unreal Engine 5 with realistic Daz 3D characters: extreme close-up of the face of a medium-sized mixed-breed dog with short light brown fur, white chest, floppy ears and dark brown eyes, realistic proportions, wide alert eyes, ears up, tense and overexcited expression; sky-blue background. Absolutely no text, no letters, no numbers, no logo, no watermark.",
    "bas": [
-    0.5,
-    0.42,
-    0.2
+    0.71,
+    0.385,
+    0.0
    ]
   },
   {
@@ -57,9 +61,9 @@
    "tohum": 777,
    "istem": "A video game cutscene screenshot rendered in Unreal Engine 5 with realistic Daz 3D characters: a medium-sized mixed-breed dog with short light brown fur, white chest, floppy ears and dark brown eyes, realistic proportions lies restless on a dog bed at night in a dim living room, eyes open, a plain round wall clock without any numbers or markings on the sky-blue wall above; moody blue night light. Absolutely no text, no letters, no numbers, no logo, no watermark.",
    "bas": [
-    0.45,
-    0.62,
-    0.55
+    0.43,
+    0.49,
+    0.445
    ]
   },
   {
@@ -69,9 +73,9 @@
    "tohum": 777,
    "istem": "A video game cutscene screenshot rendered in Unreal Engine 5 with realistic Daz 3D characters: a medium-sized mixed-breed dog with short light brown fur, white chest, floppy ears and dark brown eyes, realistic proportions paces restlessly across the living room floor while a young man in his twenties with short neat very dark brown hair, light stubble, navy blue t-shirt and grey sweatpants kneels nearby watching with a worried face; plain light-grey sofa, sky-blue wall; medium wide shot. Absolutely no text, no letters, no numbers, no logo, no watermark.",
    "bas": [
-    0.35,
-    0.55,
-    0.5
+    0.48,
+    0.47,
+    0.41
    ]
   },
   {
@@ -89,9 +93,9 @@
    "tohum": 777,
    "istem": "A video game cutscene screenshot rendered in Unreal Engine 5 with realistic Daz 3D characters: a young man in his twenties with short neat very dark brown hair, light stubble, navy blue t-shirt and grey sweatpants kneels next to a medium-sized mixed-breed dog with short light brown fur, white chest, floppy ears and dark brown eyes, realistic proportions on the living room floor, holding a smartphone to his ear with a serious urgent face, his other hand gently on the dog's back; the phone screen is not visible. Absolutely no text, no letters, no numbers, no logo, no watermark.",
    "bas": [
-    0.6,
-    0.55,
-    0.48
+    0.72,
+    0.345,
+    0.296
    ]
   },
   {
@@ -101,9 +105,9 @@
    "tohum": 777,
    "istem": "A video game cutscene screenshot rendered in Unreal Engine 5 with realistic Daz 3D characters: close-up of a medium-sized mixed-breed dog with short light brown fur, white chest, floppy ears and dark brown eyes, realistic proportions looking innocently straight into the camera with a small smear of brown chocolate on its nose, head slightly tilted; plain sky-blue backdrop. Absolutely no text, no letters, no numbers, no logo, no watermark.",
    "bas": [
-    0.5,
-    0.4,
-    0.18
+    0.51,
+    0.35,
+    0.21
    ]
   }
  ]

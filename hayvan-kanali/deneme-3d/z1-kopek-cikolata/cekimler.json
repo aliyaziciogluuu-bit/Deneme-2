@@ -1,0 +1,91 @@
+{
+ "cekimler": [
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g_c1_kapma",
+     "klip": "k1a"
+    },
+    {
+     "gorsel": "g_c1_sok",
+     "klip": "k1b"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g_c2_rontgen",
+     "klip": "k2"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g_c3_kalp",
+     "klip": "k3a"
+    },
+    {
+     "gorsel": "g_c3_goz",
+     "klip": "k3b"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g_c4_saat",
+     "klip": "k4"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g_c5_huzursuz",
+     "klip": "k5"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g_c6_cikolata",
+     "klip": "k6"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g_c7_telefon",
+     "klip": "k7"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g_c8_masum",
+     "klip": "k8"
+    }
+   ]
+  }
+ ]
+}

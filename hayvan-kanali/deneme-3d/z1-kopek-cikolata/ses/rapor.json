@@ -1,0 +1,60 @@
+{
+ "000": {
+  "yazi": "Köpeğin masadan çikolata kaptı. Şimdi içinde neler oluyor?",
+  "duyulan": "Köpeğin masadan çikolata kaptı. Şimdi içinde neler oluyor?",
+  "hata": 0,
+  "sure": 3.1,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Çikolatadaki teobromin ve kafein bağırsaktan kolayca emilir ve vücuda geniş ölçüde yayılır.",
+  "duyulan": "Çikolatadaki teobromin ve kafein bağırsaktan kolayca emilir ve vücuda geniş ölçüde yayılır.",
+  "hata": 0,
+  "sure": 5.3,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "002": {
+  "yazi": "Bu maddeler kalbi hızlandırır ve sinir sistemini uyarır.",
+  "duyulan": "Bu maddeler kalbi hızlandırır ve sinir sistemini uyarır.",
+  "hata": 0,
+  "sure": 3.04,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Köpeğin vücudu teobrominin yarısını yaklaşık on yedi buçuk saatte atar, yani etkisi uzun sürebilir.",
+  "duyulan": "Köpeğin vücudu Theobrominin yarısını yaklaşık 17 buçuk saatte atar, yani etkisi uzun sürebilir.",
+  "hata": 1,
+  "sure": 5.76,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Belirtiler genelde altı ila on iki saat içinde başlar: kusma, ishal ve huzursuzluk.",
+  "duyulan": "Belirtiler genelde 6-12 saat içinde başlar. Kusma, ishal ve huzursuzluk.",
+  "hata": 1,
+  "sure": 5.0,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Kakao tozu ve bitter çikolata, sütlü çikolatadan daha fazla zararlı madde içerir. Sütlü çikolata da zehirleyebilir.",
+  "duyulan": "Kakao tozu ve bitter çikolata sütlü çikolatadan daha fazla zararlı madde içerir. Sütlü çikolata da zehirleyebilir.",
+  "hata": 0,
+  "sure": 5.64,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Köpeğin çikolata yediyse belirti beklemeden, vakit kaybetmeden veteriner hekime ulaş. Evde kendi başına kusturmaya çalışma.",
+  "duyulan": "Köpeğin çikolata yediyse, belirti beklemeden, vakit kaybetmeden veteriner hekime ulaş. Evde kendi başına kusturmaya çalışma.",
+  "hata": 0,
+  "sure": 6.76,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Senin köpeğin hiç çikolata çaldı mı?",
+  "duyulan": "Senin köpeğin hiç çikolata çaldı mı?",
+  "hata": 0,
+  "sure": 1.8,
+  "uygun": true,
+  "tek_basina": true
+ }
+}

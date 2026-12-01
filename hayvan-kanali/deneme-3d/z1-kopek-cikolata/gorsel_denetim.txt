@@ -1,0 +1,11 @@
+Görsel denetimi (1 Ara 2026, avlu-gorsel-denetci + patron kontrolü)
+g_c1_kapma: KABUL, bas=[0.66, 0.29, 0.26]
+g_c1_sok: KABUL, bas=[0.61, 0.345, 0.14]
+g_c2_rontgen: KABUL, bas=yok
+g_c3_kalp: KABUL, bas=yok
+g_c3_goz: KABUL, bas=[0.71, 0.385, 0.0]
+g_c4_saat: KABUL, bas=[0.43, 0.49, 0.445] (tur 1 RET: saat kadranında rakam → Kontext saati tamamen kaldırdı; yazı yok)
+g_c5_huzursuz: KABUL, bas=[0.48, 0.47, 0.41] (bulldog görünümlü köpek Kontext ile diğer karelerdeki köpeğe benzetildi)
+g_c6_cikolata: KABUL, bas=yok (tur 1 RET: barda harf → Kontext ile düz kareler; sağdaki sütlü bar kahverengi)
+g_c7_telefon: KABUL, bas=[0.72, 0.345, 0.296]
+g_c8_masum: KABUL, bas=[0.51, 0.35, 0.21] (burun çikolata lekesi Kontext ile)

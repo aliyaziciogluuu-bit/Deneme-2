@@ -1,0 +1,65 @@
+{
+ "model": "kling",
+ "klipler": [
+  {
+   "ad": "k1a",
+   "gorsel": "g_c1_kapma",
+   "sure": 5,
+   "istem": "The dog snatches the chocolate bar from the plate with its mouth, drops back down onto four legs and trots away quickly with the bar in its mouth; dynamic camera follows. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog and the man keep exactly the same look, no morphing, no extra limbs, legs or fingers, no text."
+  },
+  {
+   "ad": "k1b",
+   "gorsel": "g_c1_sok",
+   "sure": 5,
+   "istem": "The man reacts in shock, his eyes widen, he gasps and points toward something off-screen; quick subtle camera push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog and the man keep exactly the same look, no morphing, no extra limbs, legs or fingers, no text."
+  },
+  {
+   "ad": "k2",
+   "gorsel": "g_c2_rontgen",
+   "sure": 5,
+   "istem": "Medical x-ray animation: glowing orange particles pulse out of the dog's stomach and travel quickly through the red blood vessels to the whole body, the glow spreading outward; slow camera push-in. The dog stands still. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog and the man keep exactly the same look, no morphing, no extra limbs, legs or fingers, no text."
+  },
+  {
+   "ad": "k3a",
+   "gorsel": "g_c3_kalp",
+   "sure": 5,
+   "istem": "Medical animation: the glowing heart beats faster and faster, pulse lines flashing brighter with each beat; slow camera push-in toward the heart. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog and the man keep exactly the same look, no morphing, no extra limbs, legs or fingers, no text."
+  },
+  {
+   "ad": "k3b",
+   "gorsel": "g_c3_goz",
+   "sure": 5,
+   "istem": "The dog's eyes dart nervously, ears twitch, it pants quickly and looks around restlessly; static close-up. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog and the man keep exactly the same look, no morphing, no extra limbs, legs or fingers, no text."
+  },
+  {
+   "ad": "k4",
+   "gorsel": "g_c4_saat",
+   "sure": 5,
+   "istem": "At night the dog lies on the bed but cannot settle: it lifts its head, shifts position and looks around restlessly with open eyes; slow camera push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog and the man keep exactly the same look, no morphing, no extra limbs, legs or fingers, no text."
+  },
+  {
+   "ad": "k5",
+   "gorsel": "g_c5_huzursuz",
+   "sure": 5,
+   "istem": "The dog paces restlessly back and forth across the floor, the kneeling man watches with a worried face and reaches out a hand; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog and the man keep exactly the same look, no morphing, no extra limbs, legs or fingers, no text."
+  },
+  {
+   "ad": "k6",
+   "gorsel": "g_c6_cikolata",
+   "sure": 5,
+   "istem": "Product shot: the red warning glow around the dark chocolate bar pulses stronger, the cocoa powder glows faintly red too, the milk chocolate bar gets a weak orange glow; very slow camera orbit. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog and the man keep exactly the same look, no morphing, no extra limbs, legs or fingers, no text."
+  },
+  {
+   "ad": "k7",
+   "gorsel": "g_c7_telefon",
+   "sure": 10,
+   "istem": "The man speaks urgently on the phone with a serious face while gently stroking the dog's back with his other hand, the dog stays close to him and looks up at him; slight handheld camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog and the man keep exactly the same look, no morphing, no extra limbs, legs or fingers, no text."
+  },
+  {
+   "ad": "k8",
+   "gorsel": "g_c8_masum",
+   "sure": 5,
+   "istem": "The dog tilts its head innocently, blinks slowly and licks the chocolate smear off its nose, then looks back into the camera; static close-up. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog and the man keep exactly the same look, no morphing, no extra limbs, legs or fingers, no text."
+  }
+ ]
+}

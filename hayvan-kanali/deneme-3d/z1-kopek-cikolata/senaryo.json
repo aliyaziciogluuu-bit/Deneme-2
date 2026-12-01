@@ -1,7 +1,7 @@
 {
  "dikey": true,
  "baslik": "Köpek Çikolata Yerse İçinde Ne Olur? 😨 #shorts",
- "aciklama": "Köpekler için çikolata neden tehlikeli? Çikolatadaki teobromin ve kafein bağırsaktan hızla emilip vücuda yayılır; kalbi hızlandırır ve sinir sistemini aşırı uyarır. Köpeklerde teobrominin yarı ömrü yaklaşık 17,5 saattir. Belirtiler genelde 6–12 saat içinde başlar: kusma, ishal, huzursuzluk. Kakao tozu ve bitter çikolata sütlü çikolatadan çok daha fazla zararlı madde içerir. Köpeğin çikolata yediyse vakit kaybetmeden veteriner hekime ulaş.\n\n#shorts #köpek #çikolata #köpeksağlığı #avludakikomşular",
+ "aciklama": "Köpekler için çikolata neden tehlikeli? Çikolatadaki teobromin ve kafein bağırsaktan kolayca emilir ve vücuda geniş ölçüde yayılır; kalbi hızlandırır ve sinir sistemini uyarır. Köpeklerde teobrominin yarı ömrü yaklaşık 17,5 saattir, yani etkisi uzun sürebilir. Belirtiler genelde 6–12 saat içinde başlar: kusma, ishal, huzursuzluk. Kakao tozu ve bitter çikolata sütlü çikolatadan daha fazla zararlı madde içerir; sütlü çikolata da zehirleyebilir. Tehlike çikolatanın türüne, miktarına ve köpeğin ağırlığına bağlıdır; kendin hesaplamaya çalışma. Köpeğin çikolata yediyse belirti beklemeden, vakit kaybetmeden veteriner hekime ulaş; evde kendi başına kusturmaya çalışma.\n\n#shorts #köpek #çikolata #köpeksağlığı #avludakikomşular",
  "etiketler": [
   "köpek çikolata",
   "köpek çikolata yerse ne olur",
@@ -16,7 +16,7 @@
  ],
  "kapsam": "Tek kaynak: Merck Veterinary Manual, Chocolate Toxicosis in Animals (Hayes 2024, güncelleme Şubat 2026; ASPCA). Doz eşikleri (mg/kg) bilerek yazılmadı: izleyici 'şu kadar yerse sorun yok' diye yanlış çıkarım yapmasın. Beyaz çikolata (ihmal edilebilir) da bilerek yok (aynı nedenle). Tedavi ayrıntısı yok; yalnız 'veteriner hekime ulaş'. Kurum adı ve telefon yok.",
  "kaynaklar": [
-  "Hayes C. (2024, güncelleme Şubat 2026) Chocolate Toxicosis in Animals, Merck Veterinary Manual: https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals"
+  "Hayes C. (2024, güncelleme Şubat 2026) Chocolate Toxicosis in Animals, Merck Veterinary Manual (Professional Version): https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals"
  ],
  "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
  "altyazi_stili": "zack",
@@ -44,18 +44,18 @@
      ]
     },
     {
-     "yazi": "Çikolatadaki teobromin ve kafein bağırsaktan hızla emilip bütün vücuda yayılır.",
-     "ses": "Çikolatadaki teobromin ve kafein bağırsaktan hızla emilip bütün vücuda yayılır.",
+     "yazi": "Çikolatadaki teobromin ve kafein bağırsaktan kolayca emilir ve vücuda geniş ölçüde yayılır.",
+     "ses": "Çikolatadaki teobromin ve kafein bağırsaktan kolayca emilir ve vücuda geniş ölçüde yayılır.",
      "gorsel_fikri": "X-ray inside view: glowing particles leave the stomach into blood vessels",
      "dayanak": "Merck: «Theobromine and caffeine, the toxic principles involved in chocolate toxicosis, are readily absorbed from the GI tract and widely distributed throughout the body.»"
     },
     {
-     "yazi": "Bu maddeler kalbi hızlandırır ve sinir sistemini aşırı uyarır.",
+     "yazi": "Bu maddeler kalbi hızlandırır ve sinir sistemini uyarır.",
      "gorsel_fikri": "Inside view: dog heart beating fast, nerves flashing",
      "dayanak": "Merck: «Theobromine and caffeine competitively inhibit cellular adenosine receptors, resulting in CNS stimulation, diuresis, and tachycardia.»"
     },
     {
-     "yazi": "Köpeğin vücudu teobrominin yarısını ancak on yedi buçuk saatte atabilir.",
+     "yazi": "Köpeğin vücudu teobrominin yarısını yaklaşık on yedi buçuk saatte atar, yani etkisi uzun sürebilir.",
      "gorsel_fikri": "Clock spinning over a restless dog",
      "dayanak": "Merck: «The half-lives of theobromine and caffeine in dogs are 17.5 hours and 4.5 hours, respectively.» | NOT: yarı ömür = yarısının atılma süresi."
     },
@@ -65,14 +65,14 @@
      "dayanak": "Merck: «Clinical signs of chocolate toxicosis usually occur within 6–12 hours after ingestion. Initial clinical signs may include polydipsia, vomiting, diarrhea, abdominal distention, and restlessness.»"
     },
     {
-     "yazi": "Bitter çikolata ve kakao tozu, sütlü çikolatadan çok daha fazla zararlı madde içerir.",
+     "yazi": "Kakao tozu ve bitter çikolata, sütlü çikolatadan daha fazla zararlı madde içerir. Sütlü çikolata da zehirleyebilir.",
      "gorsel_fikri": "Dark chocolate and cocoa powder glowing red vs milk chocolate",
-     "dayanak": "Merck: tablo «Cocoa powder 28.5 mg/g … Semisweet and sweet dark chocolate 5.3–5.6 mg/g … Milk chocolate 2.3 mg/g»"
+     "dayanak": "Merck: tablo «Cocoa powder 28.5 mg/g … Semisweet and sweet dark chocolate 5.3–5.6 mg/g … Milk chocolate 2.3 mg/g»; «For milk chocolate, approximately 62 g/kg (1 oz/lb) is potentially lethal to dogs.»"
     },
     {
-     "yazi": "Köpeğin çikolata yediyse vakit kaybetmeden veteriner hekime ulaş.",
+     "yazi": "Köpeğin çikolata yediyse belirti beklemeden, vakit kaybetmeden veteriner hekime ulaş. Evde kendi başına kusturmaya çalışma.",
      "gorsel_fikri": "Owner calls with phone in hand next to the dog (no number visible)",
-     "dayanak": "Merck: «Treatment is aimed at decreasing cardiovascular and CNS effects via administration of antiarrhythmics and sedatives.» | NOT: tedavi veteriner işi; genel güvenlik yönlendirmesi, kurum adı ve numara yok."
+     "dayanak": "Merck: «Early GI decontamination can decrease severity of clinical effects.» ; «induction of emesis should be considered with recent exposures (eg, within 2 hours of chocolate ingestion). Emesis may be induced via administration of one of the following drugs» | NOT: kusturma ilaçla yapılan veteriner işlemi; genel güvenlik yönlendirmesi, kurum adı ve numara yok. | NOT: 'Evde kendi başına kusturmaya çalışma' kaynakta birebir yok; Merck kusturmayı ilaçla yapılan veteriner işlemi olarak anlatıyor, bu çekince bilinçli güvenlik tercihi."
     },
     {
      "yazi": "Senin köpeğin hiç çikolata çaldı mı?",
@@ -84,5 +84,5 @@
  ],
  "ses_adi": "Puck",
  "uslup": "Highly energetic viral animated science Shorts storyteller speaking native Istanbul Turkish: young male voice, genuinely excited and amazed, like telling a friend the coolest fact he just learned; lively upbeat fast pace, rising excitement on every reveal, strong emphasis on key words, tiny suspense pause right before each surprising fact, big playful energy on the final question, smiling voice, natural and conversational, not shouting, not robotic",
- "sabit_yorum": "Senin köpeğin hiç çikolata çaldı mı? 🍫🐶 Çikolata yediyse vakit kaybetmeden veteriner hekime ulaş. Bu bilgiyi köpek sahibi bir arkadaşına gönder 🙏"
+ "sabit_yorum": "Senin köpeğin hiç çikolata çaldı mı? 🍫🐶 Yediyse belirti beklemeden veteriner hekime ulaş; çikolatanın türünü, miktarını ve saatini söyle. Bu bilgiyi köpek sahibi bir arkadaşına gönder 🙏"
 }
