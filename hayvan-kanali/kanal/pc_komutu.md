@@ -21,3 +21,17 @@ Google Drive → Avludaki Komşular → teslim içinden DÖRT klasör indir:
    d) "Yarasaya Asla Çıplak Elle Dokunma!" hâlâ Herkese açıksa → "Liste dışı" (silme yok).
 4) Kısa rapor: 20 Shorts'un planlı tarih/saatleri + 3a–3d durumu. Sonra indirilen klasörleri silebilirsin (yüklenenleri değil).
 ```
+
+# PC'deki Claude için ikinci komut (1 Aralık akşamı, karga yayını sonrası — yalnız masaüstü işleri; 3 Aralık 18:00'den önce)
+
+```
+YouTube Studio (Avludaki Komşular). Planlı videoların Görünürlük ekranını AÇMA, "Şimdi yayınla" YOK, hiçbir şeyi silme.
+1) Kartlar: planlı "Kırlangıç" uzun videosu (3 Ara 18:00) → Düzenle → Kartlar → 1:26'ya TEK kart: Video → "Karga Seni Tanıyor mu? Bir Maske, 17 Yıl ve Sönen Öfke", kart metni "Karga seni tanıyor mu?". Kaydet. Yalnız Kartlar ekranı.
+2) Karga uzun videosu → Kartlar: 3:44'teki baykuş kartı duruyor mu? Yoksa ekle (Video → baykuş uzun videosu, metin "Peki karga uğursuz mu?" yerine "Baykuş gerçekten uğursuz mu?").
+3) Baykuş uzun videosu → Bitiş ekranı: video öğesini karga uzun videosuna çevir (abone öğesi kalsın). Kaydet.
+4) Karga sabit yorumu ve 2, 3, 8 Ara karga Shorts'larının "İlgili video" = karga yapılmış mı kontrol et; yapılmadıysa yap. Sabit yorum metni:
+   "Senin oralarda karga ne anlama geliyor? 🐦‍⬛ Sana hiç bağıran ya da seni takip eden bir karga oldu mu? Yerde yavru karga bulursan uzaktan izle, hasta ya da yaralı görünüyorsa bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danış. Yaz, konuşalım 🌿 Sıradaki komşu: her yıl aynı eve dönen kırlangıç."
+5) Kanal sayfası → "Kuşlar ve Yuvalar" oynatma listesi görünüyor mu? Karga içinde mi? Değilse listeye ekle.
+6) Analytics → "Örümcek Ağı Nereden Çıkıyor?" (29 Kas 20:00) ve 27–30 Kas 20:00 Shorts'ları: görüntüleme, "İzlemeye devam edenler" %, ortalama izleme %. Tablo olarak raporla.
+7) Kısa rapor: 1–6 durumu.
+```
