@@ -5,11 +5,7 @@
    "gorseller": [
     {
      "gorsel": "g_z1_yalama",
-     "klip": "k_z1",
-     "kt": [
-      0,
-      2.5
-     ]
+     "klip": "k_z1__0_2p5"
     },
     {
      "gorsel": "g_z1b_yuz",
@@ -22,11 +18,7 @@
    "gorseller": [
     {
      "gorsel": "g_dil_yuzey",
-     "klip": "k_z2",
-     "kt": [
-      0,
-      2.6
-     ]
+     "klip": "k_z2__0_2p6"
     }
    ],
    "kesme": true
@@ -36,11 +28,7 @@
    "gorseller": [
     {
      "gorsel": "g_dil_yuzey",
-     "klip": "k_z2",
-     "kt": [
-      2.6,
-      5.0
-     ]
+     "klip": "k_z2__2p6_5"
     }
    ],
    "kesme": true
@@ -82,11 +70,7 @@
     },
     {
      "gorsel": "g_z1_yalama",
-     "klip": "k_z1",
-     "kt": [
-      6.0,
-      9.0
-     ]
+     "klip": "k_z1__6_9"
     }
    ],
    "kesme": true

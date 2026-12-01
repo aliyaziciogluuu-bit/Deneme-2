@@ -19,7 +19,11 @@
    "gorseller": [
     {
      "gorsel": "g_c2_rontgen",
-     "klip": "k2"
+     "klip": "k2",
+     "kt": [
+      0,
+      2.8
+     ]
     }
    ]
   },
@@ -33,7 +37,11 @@
     },
     {
      "gorsel": "g_c3_goz",
-     "klip": "k3b"
+     "klip": "k3b",
+     "kt": [
+      0,
+      2.6
+     ]
     }
    ]
   },
