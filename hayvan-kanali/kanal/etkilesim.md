@@ -22,3 +22,6 @@
 ## Shorts
 Her uzun videodan 1–2 Shorts: en şaşırtıcı bilgi (ör. "54 yıl yaşayan kertenkele", "göz kırpıyorsa yılan değildir").
 Shorts'ta "İlgili video" olarak uzun videoyu bağla.
+
+## Yöresel adlar (yorumlardan)
+- (henüz yok)
