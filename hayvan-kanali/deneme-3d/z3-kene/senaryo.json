@@ -1,7 +1,7 @@
 {
  "dikey": true,
  "baslik": "Kene Seni Isırınca İçinde Ne Oluyor? 😨 #shorts",
- "aciklama": "Kene ısırdığında neden hissetmezsin? Kene derinin içinde ne yapar?\n\nKeneler otların ve çalıların ucunda ön bacaklarını açıp bekler; nefesi, vücut kokusunu, sıcaklığı ve titreşimi algılar. Ota değdiğinde hemen tırmanır, derinin ince olduğu yerleri arar. Deriyi kesip besleme borusunu sokar; bu borunun dikenleri keneyi yerinde tutar. Birçok tür tutkal gibi bir madde salgılayarak sıkıca yapışır. Tükürüğündeki uyuşturucu etki yüzünden çoğu zaman fark edilmez; türüne göre dakikalardan günlere kadar kan emebilir.\n\nKeneyi görürsen hemen çıkar: temiz, ince uçlu cımbızla deriye olabildiğince yakın tut, çevirmeden ve sarsmadan düz çek. Keneyi parmaklarınla ezme; vazelin, ateş ya da oje kullanma. Ardından bölgeyi ve ellerini yıka. Sonraki günlerde ya da haftalarda ateş veya döküntü olursa hekime başvur. Otlu ve çalılık alanlardan sonra vücudunu kontrol et.\n\nArkadaşına gönder, o da bilsin 🙏\n\n#shorts #kene #kenesokması #sağlık #avludakikomşular",
+ "aciklama": "Kene ısırdığını neden fark etmeyebilirsin? Kene derinin içinde ne yapar?\n\nBirçok kene türü otların ve çalıların ucunda ön bacaklarını açıp bekler; nefesi, vücut kokusunu, sıcaklığı ve titreşimi algılar. Ota değdiğinde hemen tırmanır; bazıları derinin ince olduğu yerleri arar. Deriyi kesip besleme borusunu sokar; bu borunun dikenleri keneyi yerinde tutabilir. Birçok tür tutkal gibi bir madde salgılayarak sıkıca yapışır. Tükürüğünün uyuşturan özelliği yüzünden fark edilmeyebilir; türüne göre dakikalardan günlere kadar kan emebilir.\n\nKeneyi görürsen hemen çıkar: temiz, ince uçlu cımbızla deriye olabildiğince yakın tut, çevirmeden ve sarsmadan düz çek. Keneyi parmaklarınla ezme; vazelin, ateş ya da oje kullanma. Ardından bölgeyi ve ellerini yıka. Sonraki günlerde ya da haftalarda ateş veya döküntü olursa hekime başvur. Otlu ve çalılık alanlardan sonra vücudunu kontrol et.\n\nBilgiler CDC rehberine dayanır.\n\nArkadaşına gönder, o da bilsin 🙏\n\n#shorts #kene #kenesokması #sağlık #avludakikomşular",
  "etiketler": [
   "kene",
   "kene ısırırsa ne olur",
@@ -14,11 +14,11 @@
   "shorts"
  ],
  "kanca": [
-  "KENE SENİ",
-  "ISIRDIĞINI",
-  "HİSSETMEZSİN!"
+  "KENE ISIRSA",
+  "FARK EDER",
+  "MİSİN?"
  ],
- "kapsam": "Kaynaklar: CDC About Ticks and Tickborne Disease (15 Mayıs 2024) ve CDC What to Do After a Tick Bite. Hastalık adları (ABD listesi) ve Türkiye'deki hastalıklar bilerek yok (kaynak ABD; süre). Kene paralizisi yok. Güvenlik cümlesi tek ve kısa (cımbızla düz çek); ezmeme, vazelin/ateş kullanmama, yıkama ve ateş/döküntüde hekim açıklamada ve sabit yorumda. Kurum adı ve telefon içerikte yok.",
+ "kapsam": "Kaynaklar: CDC About Ticks and Tickborne Disease (15 Mayıs 2024) ve CDC What to Do After a Tick Bite. Hastalık adları (ABD listesi) ve Türkiye'deki hastalıklar bilerek yok (kaynak ABD; süre). Kene paralizisi yok. Güvenlik videoda kısa iki parça: 'hemen cımbızla deriye yakın tut, ezmeden düz çek' ve 'ateş ya da döküntü olursa hekime git'; vazelin/ateş/oje ve yıkama açıklamada. Kurum adı ve telefon içerikte yok.",
  "kaynaklar": [
   "CDC (2024) About Ticks and Tickborne Disease: https://www.cdc.gov/ticks/about/index.html",
   "CDC, What to Do After a Tick Bite: https://www.cdc.gov/ticks/after-a-tick-bite/index.html"
@@ -38,15 +38,15 @@
    "ad": "Kene Seni Isırınca İçinde Ne Oluyor? 😨 #shorts",
    "cumleler": [
     {
-     "yazi": "Kene seni ısırdığında bunu çoğu zaman hissetmezsin.",
-     "dayanak": "CDC (About Ticks): «Ticks also can secrete small amounts of saliva with anesthetic properties so that the animal or person can't feel that the tick has attached itself.»"
+     "yazi": "Kene seni ısırdığında bunu fark etmeyebilirsin.",
+     "dayanak": "CDC (About Ticks): «Ticks also can secrete small amounts of saliva with anesthetic properties so that the animal or person can't feel that the tick has attached itself.» ; «If the tick is in a sheltered spot, it can go unnoticed.»"
     },
     {
-     "yazi": "Karamel'le çimenlikte yürürken kene otun ucunda ön bacaklarını açmış bekler.",
+     "yazi": "Karamel'le çimenlikte yürürken birçok kene otun ucunda ön bacaklarını açıp bekler.",
      "dayanak": "CDC (About Ticks): «they wait for a host, resting on the tips of grasses and shrubs… They hold the first pair of legs outstretched, waiting to climb on to the host.»"
     },
     {
-     "yazi": "Bacağın ota değince hemen tırmanır ve ince deri arar.",
+     "yazi": "Bacağın ota değince hemen tırmanır; bazıları ince deri arar.",
      "dayanak": "CDC (About Ticks): «When a host brushes the spot where a tick is waiting, it quickly climbs aboard. Some ticks will attach quickly and others will wander, looking for places like the ear, or other areas where the skin is thinner.»",
      "sfx": [
       {
@@ -58,23 +58,23 @@
      ]
     },
     {
-     "yazi": "Deriyi kesip içine dikenli bir besleme borusu sokar.",
+     "yazi": "Deriyi kesip besleme borusunu sokar; borunun dikenleri onu yerinde tutabilir.",
      "dayanak": "CDC (About Ticks): «it grasps the skin and cuts into the surface. The tick then inserts its feeding tube… The feeding tube can have barbs which help keep the tick in place.»",
      "grafik": {
-      "metin": "DİKENLİ BORU",
+      "metin": "BESLEME BORUSU",
       "renk": "krom",
       "sure": 2.2
      }
     },
     {
-     "yazi": "Sonra tutkal gibi bir madde salgılayıp sıkıca yapışır.",
+     "yazi": "Birçok kene türü tutkal gibi bir madde salgılayıp sıkıca yapışır.",
      "dayanak": "CDC (About Ticks): «Many species also secrete a cement-like substance that keeps them firmly attached during the meal.»"
     },
     {
-     "yazi": "Tükürüğü uyuşturur, fark etmezsin; türüne göre günlerce kan emebilir.",
+     "yazi": "Tükürüğü uyuşturabilir; türüne göre dakikalardan günlere kadar kan emer.",
      "dayanak": "CDC (About Ticks): «saliva with anesthetic properties so that the animal or person can't feel… Ticks suck blood anywhere from minutes to days, depending on the tick species.»",
      "grafik": {
-      "metin": "GÜNLERCE",
+      "metin": "DAKİKADAN GÜNE",
       "renk": "sari"
      },
      "sfx": [
@@ -87,8 +87,8 @@
      ]
     },
     {
-     "yazi": "Görürsen ince uçlu cımbızla deriye yakın tut, çevirmeden düz çek.",
-     "dayanak": "CDC (After a Tick Bite): «Grasp the tick as close to the skin's surface as possible using clean fine-tipped tweezers… Pull tick away from the skin with steady, even pressure. Don't twist or jerk the tick.»",
+     "yazi": "Görürsen hemen cımbızla deriye yakın tut, ezmeden düz çek.",
+     "dayanak": "CDC (After a Tick Bite): «remove the tick as soon as possible… Grasp the tick as close to the skin's surface as possible using clean fine-tipped tweezers… Pull tick away from the skin with steady, even pressure… Do not crush the tick with your fingers.»",
      "grafik": {
       "metin": "DÜZ ÇEK",
       "renk": "yesil",
@@ -98,8 +98,8 @@
      }
     },
     {
-     "yazi": "Karamel artık yürüyüşten sonra kendini kontrol ettiriyor. Sen ediyor musun?",
-     "dayanak": "CDC (After a Tick Bite): «Check your body for ticks after spending time in grassy, brushy, or wooded areas.» | NOT: espri (köpek kontrol 'ettiriyor')",
+     "yazi": "Ateş ya da döküntü olursa hekime git. Karamel artık kendini kontrol ettiriyor, ya sen?",
+     "dayanak": "CDC (After a Tick Bite): «If you develop a rash or fever within several days to weeks after removing a tick, see your doctor.» ; «Check your body for ticks after spending time in grassy, brushy, or wooded areas.» | NOT: Karamel kısmı espri.",
      "sfx": [
       {
        "ad": "freesound/kacis.mp3",
