@@ -1,0 +1,11 @@
+Görsel denetimi (2 Ara 2026, avlu-gorsel-denetci; nano-banana karakter tabanlı sahneler; s6a kullanılmıyor)
+s1a: KABUL, bas=[0.82, 0.38, 0.35]
+s1b: KABUL, bas=yok
+s2a: KABUL, bas=yok
+s2b: KABUL, bas=yok
+s3a: KABUL, bas=[0.61, 0.49, 0.41]
+s3b: KABUL, bas=[0.81, 0.45, 0.38]
+s4a: KABUL, bas=[0.48, 0.29, 0.25]
+s4b: KABUL, bas=[0.5, 0.37, 0.1]
+s6b: KABUL, bas=[0.72, 0.3, 0.22]
+s7a: KABUL, bas=[0.5, 0.55, 0.51]

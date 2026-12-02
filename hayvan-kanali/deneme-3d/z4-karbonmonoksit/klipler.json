@@ -41,7 +41,7 @@
    "ad": "s4a",
    "gorsel": "s4a",
    "sure": 5,
-   "istem": "Slow overhead camera descent toward the sleeping man as the grey gas thickens and swirls around the bed; he does not move. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no text."
+   "istem": "Slow overhead camera descent toward the sleeping man as the grey gas thickens and swirls around the bed; he does not move; the gas stays low on the bed and the body lies flat on the mattress. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no text."
   },
   {
    "ad": "s4b",
@@ -53,19 +53,13 @@
    "ad": "s5a",
    "gorsel": "s5a",
    "sure": 5,
-   "istem": "The dog lies by the stove, slowly blinks heavily and lowers its head, drowsy, grey gas drifting low over the floor. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no text."
-  },
-  {
-   "ad": "s6a",
-   "gorsel": "s6a",
-   "sure": 5,
-   "istem": "The man presses the round white detector firmly onto the wall and steps back satisfied, the dog wags its tail. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no text."
+   "istem": "The dog lies by the stove, slowly blinks heavily and lowers its head further onto its paws, drowsy, faint grey haze drifting low over the floor. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no text."
   },
   {
    "ad": "s6b",
    "gorsel": "s6b",
    "sure": 5,
-   "istem": "The man moves the flashlight beam up along the stove pipe, checking it closely, the dog watches. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no text."
+   "istem": "The man moves the flashlight beam up along the stove pipe, the beam stops and shines brightly on the pipe, checking it closely, the dog watches. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no text."
   },
   {
    "ad": "s7a",
