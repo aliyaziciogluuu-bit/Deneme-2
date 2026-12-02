@@ -8,3 +8,4 @@
 - 2 Aralık 2026 00:45: YouTube kanalı "Tezgâh TV" açıldı (0 abone). Tutamaç ve 'çocuklara özel değil' ayarı teyit bekliyor.
 - 2 Aralık 2026: marka taslakları (nano-banana ≈0,16 $): logo A (dramatik çaydanlık, önerilen), logo B (simit–baklava), kapak 2560x1440 'Tezgâh TV – Mutfakta her gece bir dram'.
 - 2 Aralık 2026: Logo A seçildi (dramatik çaydanlık). Dosya: ai-dizi/marka/tezgahtv_logo_A.jpg
+- 2 Aralık 2026: Tutamaç @tezgahtvdizi. Logo A ve kapak yüklendi; kapak telefon görünür şeridine göre yeniden düzenlendi. Kanal açıklaması taslağı: ai-dizi/marka/kanal_aciklamasi.txt
