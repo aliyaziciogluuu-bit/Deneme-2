@@ -63,3 +63,10 @@ Kanıt: Instagram'da "Göz sapında parazit titriyor!" (şok edici gizli gerçek
 - **Tempo:** zack stilinde cümle arası 0,2 sn, kuyruk 1,2 sn (video.py otomatik). Müzik `"muzik_db": -25`, olay sesleri -19/-22 dB.
 - **Kling uydurmaları:** klip ortasında yeni hayvan/insan/nesne beliriyor (damar içinde köpek, kalbin yanında insanlar, sivrisinek topa dönüşüyor). Her klip 0,6 sn şeritle taranır, temiz aralık `kt` ile alınır; tekrar kullanımda `klip_bol.py`.
 - **Kapak sahnesi:** gözler kapak yazısının altında kalsın (kz 1,25–1,3, ky 0). Açılışta karakterin parlak yakın planı + bir "ileriye atlama" şok karesi (ör. solucanlı kalp).
+
+## Dersler (2 Aralık, z3 kene)
+- **Süre ve onar.py:** onar.py sorunlu cümleleri yeniden okutunca okumalar uzayabilir (34 → 36 sn). Süre sınırdaysa: önce kısa ve hatasız okumayı seç (aynı cümleyi 3 kez okut, `rapor.json` hata 0 olan en kısasını tut), sonra onar yerine `video.py` + `efekt_ekle.py` + `son_kontrol.py` çalıştır.
+- **Grafik yerleşimi:** yüz olan çekimde hiçbir y değeri boş kalmıyorsa grafiği kaldır (bilgi zaten seste ve altyazıda). Grafik ana nesneyi (kene) örtmesin; koyu zeminde krom okunmuyor → sarı.
+- **Küçük hayvan anatomisi:** kene gibi küçük nesneler Kling'de böceğe dönebilir (çizgili gövde, 6 bacak). Kadraj yakınlaştırması (kz) kusuru büyütür; klip şeridinde ana nesneyi kırpıp büyüterek bacak say.
+- **Ana nesne altyazının üstünde:** altyazı y 0,77; küçük nesne alt çeyrekteyse kz/ky ile yukarı al ya da başka çekim seç.
+- **nano-banana güvenlik süzgeci:** "biting into skin, head buried", "barbed… embedded in skin tissue" gibi istemler engellenir; "sitting on the forearm", "3D educational anatomy model" ile geçer.
