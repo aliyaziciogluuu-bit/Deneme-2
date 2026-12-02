@@ -1,0 +1,41 @@
+---
+name: avlu-veri-okuma
+description: Avludaki Komşular kanal sahibinin gönderdiği YouTube Studio, TikTok ve Instagram ekran görüntülerini okuyup tek biçimde kaydeder, önceki videolarla karşılaştırır ve "ne tuttu, ne tutmadı, sırada ne var" sonucunu çıkarır. Kanal sahibi ekran görüntüsü gönderdiğinde, "nasıl durum", "kaç izlenme", "tuttu mu", "analiz et" dediğinde kullan.
+---
+
+# Avludaki Komşular – veri okuma
+
+Kanal sahibi Türkçe, teknik değil, sonuçları merak ediyor ve emek/bütçe karşılığını görmek istiyor. Dürüst ol: kötü sonucu yumuşatma, iyi sonucu abartma. Tek ölçümden kesin karar verme; karar 24 saat (Shorts) ya da 7 gün (uzun) verisiyle.
+
+## Akış
+1. **Oku:** her görüntüden video adı, platform, yayından geçen süre, görüntüleme, beğeni, yorum, (YouTube) ortalama izleme yüzdesi / "izlemeye devam" oranı, sıra (x/10), takipçi/abone.
+2. **Kaydet:** `hayvan-kanali/kanal/veri/durum_<YYYY-AA-GG>_<SSDD>.md` (aynı gün yeni ölçüm gelirse aynı dosyaya "## SS:DD güncelleme" ekle). Biçim:
+   ```
+   ## YouTube | ## TikTok | ## Instagram
+   - <video> (<tarz>, <kapak>): <süre>'de <görüntüleme>, <oran>, <beğeni>; <not>
+   ## Okuma
+   - <karşılaştırma ve sonuç, 2–4 madde>
+   ```
+   Sosyal paylaşım sayıları ayrıca `kanal/sosyal_plan.md`'ye tek satır. Kaydet ve gönder (commit + push).
+3. **Karşılaştır:** aynı platformda aynı süredeki önceki videolarla (aşağıdaki kıyas tablosu). "Son 10 içerikte sıra" YouTube'un kendi kıyasıdır, kullan.
+4. **Sonuç yaz (kanal sahibine):** en fazla 3 kısa bölüm: sayılar → ne anlama geliyor → sıradaki adım (ne zaman hangi veriyi göndermeli). Rakamı yorumla (ör. "%66 = 30 sn'nin üçte ikisi izleniyor, Shorts için iyi").
+5. **Sistemi güncelle:** kalıcı bir ders çıktıysa (ör. bir değişken üç videoda aynı sonucu verdi) `.claude/skills/avludaki-komsular-yeni-video/references/zack_tarzi.md` "ZORUNLU KURALLAR" ya da `dersler.md`'ye ekle. Tek videodan kural çıkarma.
+
+## Okuma kuralları
+- YouTube Shorts: ilk saatlerde 500+ ve ortalama izleme %60+ iyi; %50 altı kanca/tempo sorunu → `avlu-analist` ile cümle bazında düşüş ara.
+- Uzun videolar organik olarak ≈0 başlıyor (karga 18 saatte 8): uzun video verisini Shorts ile kıyaslama.
+- TikTok yeni hesap: ilk 24 saatte 300–400 normal başlangıç; kopma = 1.000+.
+- Instagram: 100–160 taban; 1.000+ kopma (şimdiye kadar yalnız şok/parazit konusu).
+- Ücretli tanıtım izlenmesi para kazanma şartına sayılmaz (27 Kas kararı: Aralık'ta tanıtım yok).
+- Kanal sahibinin telefon/hesap bilgileri ekran görüntüsünde görünse bile kayda geçmez.
+
+## Kıyas tablosu (güncel tut; en iyi sonuçlar)
+| Platform | Video | Süre | Sonuç |
+|---|---|---|---|
+| YouTube | Kedi dili (Zack, yazılı kapak) | 3 sa 16 dk | 1,1 B, %66,4, 1/10 |
+| YouTube | Karga Seni Hatırlar mı? | 4 sa 40 dk | 909 |
+| YouTube | Sivrisinek Seni Karanlıkta… | 21 sa 39 dk | 829 (önceki ölçüm 761, %69,2) |
+| Instagram | Salyangoz göz sapı parazit | ~1 gün | 1.278 |
+| TikTok | Çikolata (Zack, kanca) | ~1 gün | 397 |
+
+Ayrıntılı geçmiş: `hayvan-kanali/kanal/veri/`, `kanal/sosyal_plan.md`, `kanal/ilerleme.md`.
