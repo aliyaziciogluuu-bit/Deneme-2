@@ -88,3 +88,11 @@ Kanıt: Instagram'da "Göz sapında parazit titriyor!" (şok edici gizli gerçek
 - **Instagram:** paylaşma çağrısı "… sahibi arkadaşını etiketle 👇".
 - **Fikir 16–20 reddedildi (2 Ara):** cevabı sabit yorumda bırakma, bölümlü seri, haber yakalama, TikTok trend sesi, saat testi yok; soru videoda cevaplanır.
 - **İlk cümle kapağı tekrar etmez (2 Ara IG verisi, kalp kurdu):** izleyicinin yarısı ~3. sn'de gidiyor; kapak "KALBİNDE SOLUCAN OLABİLİR!" derken ilk cümle de aynı şeyi söylüyordu. İlk cümle kapağın üstüne yeni bir şok ayrıntı ya da "bekle" sözü koyar.
+
+## Dersler (2 Aralık, z4 karbonmonoksit — yeni kuralların ilk uygulaması)
+- **Kapak sığması:** 2 satır kuralında her satır ≤ 10 harf olmalı; "ZEHİRLENİR MİSİN?" 3 satıra taştı → "SESSİZ / KATİL!". Kapak değişince başlık, ilk_kare ve c1 aynı turda yeniden okunur.
+- **Kling son saniye morfu:** hayvan yüzü/kulağı klibin son 1–2 sn'sinde değişebiliyor (s7a: sarkık kulak → dik, tilki yüzü). Her klibin son karesi ilk karesiyle yan yana karşılaştırılır; imza/son kare için denetimden geçmiş DURAĞAN görsel (a/b yakınlaşma) güvenli.
+- **Açılış hareketi:** kamera ilerleyen klipte hayvan kadrajdan çıkabiliyor; ilk çekim için hayvanın yerinde kalıp belirgin hareket ettiği klip seç (başını çevirme, irkilme). Durağan yakın plan açılış için zayıf.
+- **Döngü ışığı:** son sahne ile ilk sahne aynı ışıkta (gece–gece) planlanır; gündüz son sahne döngüyü görsel olarak koparır.
+- **Grafik süresi:** etiket yalnız ilgili çekimde kalsın (`sure`), sonraki çekime taşmasın (DEDEKTÖR fener sahnesine taştı).
+- **Görünmez gaz:** metafor olarak gri gaz gösterilebilir, ama anlatı "görünmez/kokusuz" demeli (c1).
