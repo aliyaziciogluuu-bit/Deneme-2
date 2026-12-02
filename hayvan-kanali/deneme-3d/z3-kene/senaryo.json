@@ -1,0 +1,117 @@
+{
+ "dikey": true,
+ "baslik": "Kene Seni Isırınca İçinde Ne Oluyor? 😨 #shorts",
+ "aciklama": "Kene ısırdığında neden hissetmezsin? Kene derinin içinde ne yapar?\n\nKeneler otların ve çalıların ucunda ön bacaklarını açıp bekler; nefesi, vücut kokusunu, sıcaklığı ve titreşimi algılar. Ota değdiğinde hemen tırmanır, derinin ince olduğu yerleri arar. Deriyi kesip besleme borusunu sokar; bu borunun dikenleri keneyi yerinde tutar. Birçok tür tutkal gibi bir madde salgılayarak sıkıca yapışır. Tükürüğündeki uyuşturucu etki yüzünden çoğu zaman fark edilmez; türüne göre dakikalardan günlere kadar kan emebilir.\n\nKeneyi görürsen hemen çıkar: temiz, ince uçlu cımbızla deriye olabildiğince yakın tut, çevirmeden ve sarsmadan düz çek. Keneyi parmaklarınla ezme; vazelin, ateş ya da oje kullanma. Ardından bölgeyi ve ellerini yıka. Sonraki günlerde ya da haftalarda ateş veya döküntü olursa hekime başvur. Otlu ve çalılık alanlardan sonra vücudunu kontrol et.\n\nArkadaşına gönder, o da bilsin 🙏\n\n#shorts #kene #kenesokması #sağlık #avludakikomşular",
+ "etiketler": [
+  "kene",
+  "kene ısırırsa ne olur",
+  "kene nasıl çıkarılır",
+  "kene ısırığı",
+  "kene ısırınca hissedilir mi",
+  "kene cımbız",
+  "keneden korunma",
+  "köpek kene",
+  "shorts"
+ ],
+ "kanca": [
+  "KENE SENİ",
+  "ISIRDIĞINI",
+  "HİSSETMEZSİN!"
+ ],
+ "kapsam": "Kaynaklar: CDC About Ticks and Tickborne Disease (15 Mayıs 2024) ve CDC What to Do After a Tick Bite. Hastalık adları (ABD listesi) ve Türkiye'deki hastalıklar bilerek yok (kaynak ABD; süre). Kene paralizisi yok. Güvenlik cümlesi tek ve kısa (cımbızla düz çek); ezmeme, vazelin/ateş kullanmama, yıkama ve ateş/döküntüde hekim açıklamada ve sabit yorumda. Kurum adı ve telefon içerikte yok.",
+ "kaynaklar": [
+  "CDC (2024) About Ticks and Tickborne Disease: https://www.cdc.gov/ticks/about/index.html",
+  "CDC, What to Do After a Tick Bite: https://www.cdc.gov/ticks/after-a-tick-bite/index.html"
+ ],
+ "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.77,
+ "glitch": true,
+ "muzik": "lyria_gerilim",
+ "muzik_db": -25,
+ "ilk_kare": "İnsan derisinde kene aşırı yakın plan; kapak yazısı KENE SENİ ISIRDIĞINI HİSSETMEZSİN!",
+ "tur": "bilim",
+ "seri": "",
+ "karakter": "Karamel ve sahibi (z2 ile aynı referanslar)",
+ "sahneler": [
+  {
+   "ad": "Kene Seni Isırınca İçinde Ne Oluyor? 😨 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Kene seni ısırdığında bunu çoğu zaman hissetmezsin.",
+     "dayanak": "CDC (About Ticks): «Ticks also can secrete small amounts of saliva with anesthetic properties so that the animal or person can't feel that the tick has attached itself.»"
+    },
+    {
+     "yazi": "Karamel'le çimenlikte yürürken kene otun ucunda ön bacaklarını açmış bekler.",
+     "dayanak": "CDC (About Ticks): «they wait for a host, resting on the tips of grasses and shrubs… They hold the first pair of legs outstretched, waiting to climb on to the host.»"
+    },
+    {
+     "yazi": "Bacağın ota değince hemen tırmanır ve ince deri arar.",
+     "dayanak": "CDC (About Ticks): «When a host brushes the spot where a tick is waiting, it quickly climbs aboard. Some ticks will attach quickly and others will wander, looking for places like the ear, or other areas where the skin is thinner.»",
+     "sfx": [
+      {
+       "ad": "freesound/fircalama.mp3",
+       "t": 0.0,
+       "db": -22,
+       "sure": 1.5
+      }
+     ]
+    },
+    {
+     "yazi": "Deriyi kesip içine dikenli bir besleme borusu sokar.",
+     "dayanak": "CDC (About Ticks): «it grasps the skin and cuts into the surface. The tick then inserts its feeding tube… The feeding tube can have barbs which help keep the tick in place.»",
+     "grafik": {
+      "metin": "DİKENLİ BORU",
+      "renk": "krom",
+      "sure": 2.2
+     }
+    },
+    {
+     "yazi": "Sonra tutkal gibi bir madde salgılayıp sıkıca yapışır.",
+     "dayanak": "CDC (About Ticks): «Many species also secrete a cement-like substance that keeps them firmly attached during the meal.»"
+    },
+    {
+     "yazi": "Tükürüğü uyuşturur, fark etmezsin; türüne göre günlerce kan emebilir.",
+     "dayanak": "CDC (About Ticks): «saliva with anesthetic properties so that the animal or person can't feel… Ticks suck blood anywhere from minutes to days, depending on the tick species.»",
+     "grafik": {
+      "metin": "GÜNLERCE",
+      "renk": "sari"
+     },
+     "sfx": [
+      {
+       "ad": "freesound/kalp_atisi.mp3",
+       "t": 0.2,
+       "db": -22,
+       "sure": 3.0
+      }
+     ]
+    },
+    {
+     "yazi": "Görürsen ince uçlu cımbızla deriye yakın tut, çevirmeden düz çek.",
+     "dayanak": "CDC (After a Tick Bite): «Grasp the tick as close to the skin's surface as possible using clean fine-tipped tweezers… Pull tick away from the skin with steady, even pressure. Don't twist or jerk the tick.»",
+     "grafik": {
+      "metin": "DÜZ ÇEK",
+      "renk": "yesil",
+      "isaret": "onay",
+      "y": 0.15,
+      "olcek": 0.7
+     }
+    },
+    {
+     "yazi": "Karamel artık yürüyüşten sonra kendini kontrol ettiriyor. Sen ediyor musun?",
+     "dayanak": "CDC (After a Tick Bite): «Check your body for ticks after spending time in grassy, brushy, or wooded areas.» | NOT: espri (köpek kontrol 'ettiriyor')",
+     "sfx": [
+      {
+       "ad": "freesound/kacis.mp3",
+       "t": 0.3,
+       "db": -21
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "ses_adi": "Puck",
+ "uslup": "Highly energetic viral animated science Shorts storyteller speaking native Istanbul Turkish: young male voice, genuinely excited and amazed, like telling a friend the coolest fact he just learned; lively upbeat fast pace (about 2.5 words per second), rising excitement on every reveal, strong emphasis on key words, tiny suspense pause right before each surprising fact, big playful energy on the final question, smiling voice, natural and conversational, not shouting, not robotic",
+ "sabit_yorum": "Yürüyüşten sonra vücudunu kene için kontrol ediyor musun? Evet ya da hayır yaz 🌿 Keneyi ezme; cımbızla deriye yakın tutup düz çek, sonra yıka. Ateş ya da döküntü olursa hekime başvur. Arkadaşına gönder 🙏"
+}

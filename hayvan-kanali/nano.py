@@ -11,7 +11,9 @@ def uri(p):
     im.thumbnail((1024, 1024))
     b = io.BytesIO(); im.save(b, "JPEG", quality=90)
     return "data:image/jpeg;base64," + base64.b64encode(b.getvalue()).decode()
-girdi = {"prompt": istem, "image_input": [uri(r) for r in refler], "aspect_ratio": "9:16", "output_format": "jpg"}
+girdi = {"prompt": istem, "aspect_ratio": "9:16", "output_format": "jpg"}
+if refler:
+    girdi["image_input"] = [uri(r) for r in refler]
 def curl(*a):
     for bekle in (10, 20, 40, 0):
         r = subprocess.run(["curl", "-sS", "-m", "300", *a], capture_output=True, text=True)
