@@ -25,6 +25,10 @@ Kanal sahibi Türkçe konuşur ve teknik değildir: her zaman Türkçe, kısa ve
 - **Güvenlik dili:** tek kısa cümle; kurum adı yalnız genel ("veteriner hekim", "hekim", "sağlık kuruluşu", yaban hayvanı için "bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğü"). Telefon numarası, bakanlık adı ve zehir danışma merkezi adı yazılmaz (araç bunları yakalayıp durur).
 - **Kişisel bilgi:** kanal sahibinin adı, e-postası, telefonu hiçbir metne girmez.
 
+## Testler (2 Ara onayı)
+- **TikTok düşük sesli trend sesi (fikir 19):** TikTok'ta paylaşırken uygulamanın kendi kütüphanesinden popüler bir ses eklenir, ses düzeyi en düşüğe (≈%1–5) çekilir, orijinal ses %100 kalır. Yalnız TikTok; YouTube/IG sürümüne girmez. Önce tek videoda dene, aynı haftanın sessiz TikTok'larıyla 24 saatte karşılaştır; `sosyal_plan.md`'ye "trend sesi: evet/hayır" yaz.
+- **Instagram etiketle çağrısı (fikir 13):** paylaşma satırı "… sahibi arkadaşını etiketle 👇".
+
 ## Etiket havuzu
 - Genel TikTok: #hayvanlar #bilgi #keşfet #fyp
 - Genel Instagram: #hayvanbilgisi #reels #keşfet

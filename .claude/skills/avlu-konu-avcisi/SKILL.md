@@ -22,6 +22,12 @@ Veri şunu gösteriyor: izlenmeyi en çok **konu + kapak yazısı** belirliyor (
 5. **Kaydet:** `hayvan-kanali/kanal/konu_adaylari.md` (tarihli bölüm; seçilen konu işaretlenir, yapılanlar "yapıldı → klasör" olur). Kaydet ve gönder.
 6. Seçilen konu `avludaki-komsular-yeni-video` becerisine ve `references/zack_tarzi.md` kalıbına geçer (bilgi kontrolü orada yapılır; konu avcısının kaynak notu ön kontroldür, onay değildir).
 
+## Öncelikler (2 Ara onayı)
+- Haber yakalama (fikir 18): kanal sahibi gündemdeki bir hayvan haberini söylerse o konu listenin başına geçer (24–48 saat hedefi).
+- Mevsim konuları (fikir 5): kış konuları öncelikli.
+- Bölümlü seri (fikir 17): aynı temadan 3 konu bulunursa seri olarak öner.
+- İzleyici istekleri (fikir 10): sabit yorumlardaki "sonraki konu" cevapları.
+
 ## Kapak yazısı kontrolü
 - Soru ya da iddia; kaynakta "olabilir" ise kanca da soru ya da "OLABİLİR!" olur (z3 dersi: "HİSSETMEZSİN" kesin iddia RET aldı → "FARK EDER MİSİN?").
 - Kapak sorusu videoda mutlaka cevaplanır.

@@ -1,6 +1,6 @@
 # Büyüme fikirleri – kanal sahibinin onayladıkları (2 Aralık 2026)
 
-Kanal sahibi: "güzel dediklerimin hepsini not et". Reddedilen: maliyeti düşürüp günde bir Zack Shorts (fikir 3) — yapılmayacak.
+Kanal sahibi: "güzel dediklerimin hepsini not et". Reddedilenler: fikir 3 (maliyeti düşürüp günde bir Zack Shorts) ve fikir 16 (cevabı sabit yorumda) — yapılmayacak.
 
 ## Onaylanan fikirler
 | No | Fikir | Maliyet | Durum |
@@ -19,11 +19,11 @@ Kanal sahibi: "güzel dediklerimin hepsini not et". Reddedilen: maliyeti düşü
 | 13 | Instagram'da "Köpek sahibi arkadaşını etiketle 👇" çağrısı | 0 $ | Sosyal paylaşım kuralı |
 | 14 | Açılışta "bekle" sözü ("Sondaki en tehlikelisi") — sonuna kadar izletir | 0 $ | Üretim kuralı |
 | 15 | Kanal imzası: her video sonunda Karamel'in 1 sn'lik tekrar eden tepkisi | 0 $ | Üretim kuralı (fikir 4'ün parçası) |
-| 16 | Cevabı sabit yorumda: video sonunda soru, cevap sabit yorumda → yorum bölümü açılır | 0 $ | Onay bekliyor |
-| 17 | Bölümlü seri ("Bölüm 1/3"): profil ziyareti ve takip getirir | normal üretim | Onay bekliyor |
-| 18 | Haber yakalama: gündemdeki hayvan olayına (kuduz vakası, kene sezonu, sokak hayvanı) 24–48 saatte Zack Shorts | normal üretim | Onay bekliyor |
-| 19 | TikTok'ta trend sesi çok düşük seviyede ekleme testi (TikTok'un kendi lisanslı kütüphanesi; YouTube sürümüne girmez) | 0 $ | Onay bekliyor |
-| 20 | Zack Shorts için saat testi (16:00 / 12:00 / 19:00) — en iyi açılış saatini veriyle bulmak | 0 $ | Onay bekliyor |
+| 16 | Cevabı sabit yorumda: video sonunda soru, cevap sabit yorumda → yorum bölümü açılır | 0 $ | REDDEDİLDİ (2 Ara) |
+| 17 | Bölümlü seri ("Bölüm 1/3"): profil ziyareti ve takip getirir | normal üretim | Onaylandı (2 Ara) |
+| 18 | Haber yakalama: gündemdeki hayvan olayına (kuduz vakası, kene sezonu, sokak hayvanı) 24–48 saatte Zack Shorts | normal üretim | Onaylandı (2 Ara) |
+| 19 | TikTok'ta trend sesi çok düşük seviyede ekleme testi (TikTok'un kendi lisanslı kütüphanesi; YouTube sürümüne girmez) | 0 $ | Onaylandı (2 Ara) |
+| 20 | Zack Shorts için saat testi (16:00 / 12:00 / 19:00) — en iyi açılış saatini veriyle bulmak | 0 $ | Onaylandı (2 Ara) |
 | – | Haftalık otomatik hatırlatma (her pazartesi: veri iste, 3 konu, takvim kontrolü) | 0 $ | Kurulacak |
 | – | Beceriler: sosyal paylaşım, veri okuma, yayın takvimi, yorum cevaplama, konu avcısı | – | Kuruldu (2 Ara) |
 
