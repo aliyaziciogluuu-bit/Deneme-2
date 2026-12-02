@@ -62,7 +62,9 @@
      "dayanak": "CDC (About Ticks): «it grasps the skin and cuts into the surface. The tick then inserts its feeding tube… The feeding tube can have barbs which help keep the tick in place.»",
      "grafik": {
       "metin": "BESLEME BORUSU",
-      "renk": "krom",
+      "renk": "sari",
+      "y": 0.12,
+      "olcek": 0.85,
       "sure": 2.2
      }
     },
@@ -88,14 +90,7 @@
     },
     {
      "yazi": "Görürsen hemen cımbızla deriye yakın tut, ezmeden düz çek.",
-     "dayanak": "CDC (After a Tick Bite): «remove the tick as soon as possible… Grasp the tick as close to the skin's surface as possible using clean fine-tipped tweezers… Pull tick away from the skin with steady, even pressure… Do not crush the tick with your fingers.»",
-     "grafik": {
-      "metin": "DÜZ ÇEK",
-      "renk": "yesil",
-      "isaret": "onay",
-      "y": 0.5,
-      "olcek": 0.75
-     }
+     "dayanak": "CDC (After a Tick Bite): «remove the tick as soon as possible… Grasp the tick as close to the skin's surface as possible using clean fine-tipped tweezers… Pull tick away from the skin with steady, even pressure… Do not crush the tick with your fingers.»"
     },
     {
      "yazi": "Ateş ya da döküntü olursa hekime git. Karamel artık kendini kontrol ettiriyor, ya sen?",
