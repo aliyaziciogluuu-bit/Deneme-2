@@ -105,15 +105,15 @@
    "kesme": true,
    "gorseller": [
     {
-     "gorsel": "s5a",
-     "klip": "s5a",
+     "gorsel": "s1a_k",
+     "klip": "s1a",
      "kt": [
-      0,
-      2.4
+      2.6,
+      4.8
      ],
-     "kz": 1.4,
-     "ky": 1.0,
-     "kx": 0.35
+     "kz": 1.6,
+     "ky": 0.85,
+     "kx": 0.85
     }
    ]
   },

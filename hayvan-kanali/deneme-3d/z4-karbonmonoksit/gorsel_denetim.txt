@@ -9,3 +9,5 @@ s4a: KABUL, bas=[0.48, 0.29, 0.25]
 s4b: KABUL, bas=[0.5, 0.37, 0.1]
 s6b: KABUL, bas=[0.72, 0.3, 0.22]
 s7a: KABUL, bas=[0.5, 0.55, 0.51]
+s1a_k: KABUL (s1a ile aynı görsel; Karamel kesiti), bas=[0.78, 0.74, 0.72]
+s5a: RET (2 tur: 1. yabancı nesne + yüz; 2. gaz yok, stüdyo zemini, tasma görünmüyor) → kullanılmıyor, c6 = s1a Karamel kesiti
