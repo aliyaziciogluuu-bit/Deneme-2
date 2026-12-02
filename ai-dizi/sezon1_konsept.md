@@ -6,7 +6,7 @@ Ayrı bir kanal için (Avludaki Komşular'dan bağımsız). Kanal sahibinin seç
 Dayanak: kanal/veri/ai_dizi_kanallari_2026-12-02.md (nesne melodramları en hızlı büyüyen biçim; Türkçede boş alan).
 
 ## Dizi adı önerileri
-1. **Tencere Yuvarlandı** (atasözüne gönderme: "tencere yuvarlanmış kapağını bulmuş") — önerim
+1. **Tencere Yuvarlandı** (atasözüne gönderme: "tencere yuvarlanmış kapağını bulmuş") — SEÇİLDİ (2 Ara)
 2. **Salça Gibi Aşk**
 3. **Mutfakta Fırtına**
 
