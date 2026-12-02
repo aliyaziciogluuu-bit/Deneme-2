@@ -11,3 +11,4 @@ s6b: KABUL, bas=[0.72, 0.3, 0.22]
 s7a: KABUL, bas=[0.5, 0.55, 0.51]
 s1a_k: KABUL (s1a ile aynı görsel; Karamel kesiti), bas=[0.78, 0.74, 0.72]
 s5a: RET (2 tur: 1. yabancı nesne + yüz; 2. gaz yok, stüdyo zemini, tasma görünmüyor) → kullanılmıyor, c6 = s1a Karamel kesiti
+s3a_k: KABUL (s3a ile aynı görsel; Karamel kesiti), bas=[0.46, 0.68, 0.66]

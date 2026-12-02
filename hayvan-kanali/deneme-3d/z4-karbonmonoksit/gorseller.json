@@ -88,6 +88,16 @@
     0.72
    ],
    "not": "s1a'nın Karamel yakın kesiti (c6); s5a iki turda RET → durma kuralı"
+  },
+  {
+   "ad": "s3a_k",
+   "oran": "9:16",
+   "bas": [
+    0.46,
+    0.68,
+    0.66
+   ],
+   "not": "s3a'nın Karamel kesiti (c6)"
   }
  ]
 }

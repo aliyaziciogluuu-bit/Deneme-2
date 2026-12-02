@@ -54,7 +54,15 @@
     },
     {
      "yazi": "Sobadan çıkan karbonmonoksit kanındaki oksijenin yerini kapar.",
-     "dayanak": "CDC (About Carbon Monoxide Poisoning): «CO is found in fumes produced any time you burn fuel in … stoves, … fireplaces …» ; Merck Vet Manual (Smoke Inhalation Injury in Animals): «CO diffuses rapidly across the alveolar membranes and binds to Hgb, displacing oxygen and forming carboxyhemoglobin (COHb).»"
+     "dayanak": "CDC (About Carbon Monoxide Poisoning): «CO is found in fumes produced any time you burn fuel in … stoves, … fireplaces …» ; Merck Vet Manual (Smoke Inhalation Injury in Animals): «CO diffuses rapidly across the alveolar membranes and binds to Hgb, displacing oxygen and forming carboxyhemoglobin (COHb).»",
+     "sfx": [
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 1.6,
+       "db": -20,
+       "sure": 1.0
+      }
+     ]
     },
     {
      "yazi": "Hemoglobine oksijenden yaklaşık iki yüz kat daha sıkı bağlanır.",
@@ -62,11 +70,27 @@
      "grafik": {
       "metin": "~200 KAT",
       "renk": "sari"
-     }
+     },
+     "sfx": [
+      {
+       "ad": "freesound/kalp_atisi.mp3",
+       "t": 0.0,
+       "db": -21,
+       "sure": 2.5
+      }
+     ]
     },
     {
      "yazi": "Baş ağrısı, baş dönmesi yapar; grip gibi gelebilir.",
-     "dayanak": "CDC (About Carbon Monoxide Poisoning): «The most common symptoms of CO poisoning are headache, dizziness, weakness, upset stomach, vomiting, chest pain, and confusion. CO symptoms are often described as “flu-like.”»"
+     "dayanak": "CDC (About Carbon Monoxide Poisoning): «The most common symptoms of CO poisoning are headache, dizziness, weakness, upset stomach, vomiting, chest pain, and confusion. CO symptoms are often described as “flu-like.”»",
+     "sfx": [
+      {
+       "ad": "freesound/kopek_soluma.mp3",
+       "t": 0.8,
+       "db": -22,
+       "sure": 1.5
+      }
+     ]
     },
     {
      "yazi": "Uyuyorsan belirti fark etmeden ölebilirsin.",
@@ -102,7 +126,15 @@
       "sure": 2.0,
       "y": 0.12,
       "olcek": 0.75
-     }
+     },
+     "sfx": [
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 1.2,
+       "db": -21,
+       "sure": 0.8
+      }
+     ]
     }
    ]
   }

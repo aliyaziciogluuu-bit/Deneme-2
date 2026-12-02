@@ -4,10 +4,17 @@
    "n": 1,
    "gorseller": [
     {
+     "gorsel": "s1a_k",
+     "klip": "s1a__0_1p2",
+     "kz": 1.8,
+     "ky": 1.0,
+     "kx": 1.0
+    },
+    {
      "gorsel": "s1a",
-     "klip": "s1a__0_2p4",
-     "kz": 1.1,
-     "ky": 0.6,
+     "klip": "s1a__1p2_2p5",
+     "kz": 1.25,
+     "ky": 1.0,
      "kx": 0.5
     }
    ]
@@ -55,11 +62,7 @@
    "gorseller": [
     {
      "gorsel": "s3a",
-     "klip": "s3a",
-     "kt": [
-      0,
-      1.8
-     ]
+     "klip": "s3a__0_1p8"
     },
     {
      "gorsel": "s3b",
@@ -101,11 +104,11 @@
    "kesme": true,
    "gorseller": [
     {
-     "gorsel": "s1a_k",
-     "klip": "s1a__0p2_2p4",
-     "kz": 1.8,
+     "gorsel": "s3a_k",
+     "klip": "s3a__2p5_4p6",
+     "kz": 1.5,
      "ky": 1.0,
-     "kx": 1.0
+     "kx": 0.4
     }
    ]
   },
@@ -114,19 +117,37 @@
    "kesme": true,
    "gorseller": [
     {
+     "gorsel": "s7a",
+     "a": [
+      0.42,
+      0.55,
+      0.95
+     ],
+     "b": [
+      0.42,
+      0.55,
+      0.85
+     ]
+    },
+    {
      "gorsel": "s6b",
      "klip": "s6b",
      "kt": [
       0,
-      2.2
+      1.6
      ]
     },
     {
      "gorsel": "s7a",
-     "klip": "s7a",
-     "kt": [
-      0,
-      3.2
+     "a": [
+      0.5,
+      0.6,
+      0.7
+     ],
+     "b": [
+      0.5,
+      0.62,
+      0.6
      ]
     }
    ]
