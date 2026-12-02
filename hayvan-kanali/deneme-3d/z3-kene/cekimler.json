@@ -48,7 +48,10 @@
     },
     {
      "gorsel": "k3b",
-     "klip": "k3b__0_2p2"
+     "klip": "k3b__0_2p2",
+     "kz": 1.4,
+     "ky": 1.0,
+     "kx": 0.3
     }
    ]
   },
@@ -58,7 +61,10 @@
    "gorseller": [
     {
      "gorsel": "k3b",
-     "klip": "k3b__6p3_8p5"
+     "klip": "k3b__6p3_8p5",
+     "kz": 1.4,
+     "ky": 1.0,
+     "kx": 0.3
     },
     {
      "gorsel": "k4a",
