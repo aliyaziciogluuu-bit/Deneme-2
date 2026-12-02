@@ -70,3 +70,11 @@ Kanıt: Instagram'da "Göz sapında parazit titriyor!" (şok edici gizli gerçek
 - **Küçük hayvan anatomisi:** kene gibi küçük nesneler Kling'de böceğe dönebilir (çizgili gövde, 6 bacak). Kadraj yakınlaştırması (kz) kusuru büyütür; klip şeridinde ana nesneyi kırpıp büyüterek bacak say.
 - **Ana nesne altyazının üstünde:** altyazı y 0,77; küçük nesne alt çeyrekteyse kz/ky ile yukarı al ya da başka çekim seç.
 - **nano-banana güvenlik süzgeci:** "biting into skin, head buried", "barbed… embedded in skin tissue" gibi istemler engellenir; "sitting on the forearm", "3D educational anatomy model" ile geçer.
+
+## Büyüme kuralları (2 Aralık, kanal sahibi onayı; kanal/buyume_fikirleri_2026-12-02.md)
+- **Döngü sonu:** son cümle ilk cümleye anlamca bağlanır (ör. son: "…işte bu yüzden" → ilk: "Kene seni ısırdığında fark etmeyebilirsin."); son kare ile ilk kare görsel olarak yakın olsun. Video tekrar izlenir.
+- **Açılışta "bekle" sözü:** ilk 2 cümleden birinde sonu merak ettiren ifade ("Sondaki en tehlikelisi."), sonda mutlaka karşılanır.
+- **Kanal imzası:** her video Karamel'in aynı 1 sn'lik tepkisiyle biter (kafasını yana yatırıp kısa havlama; aynı klip/görsel tekrar kullanılabilir).
+- **Karamel dizisi:** espri kapanışı Karamel'le; açıklamaya "#karamelinmaceralari"; uygun konularda "2. bölüm" kancası.
+- **Sabit yorumda sonraki konu sorusu:** "Bir sonraki videoda neyi merak ediyorsun?" eklenir; cevaplar `avlu-konu-avcisi` listesine.
+- **Instagram:** paylaşma çağrısı "… sahibi arkadaşını etiketle 👇".

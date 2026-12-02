@@ -15,6 +15,15 @@ Kanal sahibi: "güzel dediklerimin hepsini not et". Reddedilen: maliyeti düşü
 | 9 | Zack Shorts oynatma listeleri ("Köpeğini Koru", "Vücudundaki Gizli Tehlikeler") | 0 $ | Studio'da 5 dk (kanal sahibi / PC Claude) |
 | 10 | "Sen sor, Karamel anlatsın": sabit yorumlarda sonraki konu sorusu, en çok istenen çekilir | 0 $ | Sabit yorum kalıbına eklenecek |
 | 11 | Uzun derlemede YouTube "Test ve karşılaştır" ile 3 küçük resim testi | 0 $ | Derleme yayınında |
+| 12 | Döngü sonu: son cümle ilk cümleye bağlanır, video kendiliğinden başa döner (izleme oranı %100'ü geçebilir) | 0 $ | Üretim kuralı (zack_tarzi.md) |
+| 13 | Instagram'da "Köpek sahibi arkadaşını etiketle 👇" çağrısı | 0 $ | Sosyal paylaşım kuralı |
+| 14 | Açılışta "bekle" sözü ("Sondaki en tehlikelisi") — sonuna kadar izletir | 0 $ | Üretim kuralı |
+| 15 | Kanal imzası: her video sonunda Karamel'in 1 sn'lik tekrar eden tepkisi | 0 $ | Üretim kuralı (fikir 4'ün parçası) |
+| 16 | Cevabı sabit yorumda: video sonunda soru, cevap sabit yorumda → yorum bölümü açılır | 0 $ | Onay bekliyor |
+| 17 | Bölümlü seri ("Bölüm 1/3"): profil ziyareti ve takip getirir | normal üretim | Onay bekliyor |
+| 18 | Haber yakalama: gündemdeki hayvan olayına (kuduz vakası, kene sezonu, sokak hayvanı) 24–48 saatte Zack Shorts | normal üretim | Onay bekliyor |
+| 19 | TikTok'ta trend sesi çok düşük seviyede ekleme testi (TikTok'un kendi lisanslı kütüphanesi; YouTube sürümüne girmez) | 0 $ | Onay bekliyor |
+| 20 | Zack Shorts için saat testi (16:00 / 12:00 / 19:00) — en iyi açılış saatini veriyle bulmak | 0 $ | Onay bekliyor |
 | – | Haftalık otomatik hatırlatma (her pazartesi: veri iste, 3 konu, takvim kontrolü) | 0 $ | Kurulacak |
 | – | Beceriler: sosyal paylaşım, veri okuma, yayın takvimi, yorum cevaplama, konu avcısı | – | Kuruldu (2 Ara) |
 
