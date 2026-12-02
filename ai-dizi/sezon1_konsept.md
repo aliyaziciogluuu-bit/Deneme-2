@@ -1,4 +1,6 @@
-# Mutfak eşyaları AI dizisi — Sezon 1 konsept (taslak, 2 Aralık 2026)
+# Tezgâh TV — mutfak eşyaları AI dizisi, Sezon 1 konsept (taslak, 2 Aralık 2026)
+
+Kanal adı: **Tezgâh TV** (kanal sahibi kararı, 2 Ara).
 
 Ayrı bir kanal için (Avludaki Komşular'dan bağımsız). Kanal sahibinin seçimi: "Eşyaları".
 Dayanak: kanal/veri/ai_dizi_kanallari_2026-12-02.md (nesne melodramları en hızlı büyüyen biçim; Türkçede boş alan).
