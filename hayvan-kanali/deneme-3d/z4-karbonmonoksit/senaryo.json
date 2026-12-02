@@ -10,11 +10,11 @@
  "uslup": "Highly energetic viral animated science Shorts storyteller speaking native Istanbul Turkish: young male voice, genuinely excited and amazed, like telling a friend the coolest fact he just learned; lively upbeat fast pace (about 2.5 words per second), rising excitement on every reveal, strong emphasis on key words, tiny suspense pause right before each surprising fact, big playful energy on the final question, smiling voice, natural and conversational, not shouting, not robotic",
  "baslik": "Sobalı Odada Uyurken Zehirlenirsen Fark Eder misin? 😴 #shorts",
  "kanca": [
-  "UYURKEN",
-  "ZEHİRLENİR MİSİN?"
+  "SESSİZ",
+  "KATİL!"
  ],
  "muzik": "lyria_gerilim",
- "ilk_kare": "Gece yatak odası: adam uyuyor, sobadan yarı saydam gri gaz yayılıyor, Karamel huzursuz; kapak UYURKEN / ZEHİRLENİR MİSİN?",
+ "ilk_kare": "Gece yatak odası: adam uyuyor, sobadan yarı saydam gri gaz yayılıyor, Karamel tetikte; kapak SESSİZ / KATİL!",
  "karakter": "Karamel ve sahibi (z2/z3 ile aynı referanslar)",
  "seri": "karamelinmaceralari",
  "kapsam": "Kaynaklar: CDC About Carbon Monoxide Poisoning (güncelleme 26 Ekim 2026) ve Merck Veterinary Manual Smoke Inhalation Injury in Animals (hemoglobin bağlanması, 200 kat). Haber olayı ve kişi yok. Güvenlik videoda tek cümle (dedektör + yıllık soba/baca kontrolü); belirti varsa temiz hava ve hekim açıklamada. Kurum adı ve telefon içerikte yok. Yeni kurallar: 22–26 sn, 2 satırlık kapak, döngü sonu (c7 → c1), açılış vuruşu, Karamel imzası.",
@@ -99,7 +99,9 @@
       "metin": "DEDEKTÖR",
       "renk": "yesil",
       "isaret": "onay",
-      "sure": 2.0
+      "sure": 2.0,
+      "y": 0.12,
+      "olcek": 0.75
      }
     }
    ]
