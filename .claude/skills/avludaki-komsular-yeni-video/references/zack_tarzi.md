@@ -79,3 +79,4 @@ Kanıt: Instagram'da "Göz sapında parazit titriyor!" (şok edici gizli gerçek
 - **Sabit yorumda sonraki konu sorusu:** "Bir sonraki videoda neyi merak ediyorsun?" eklenir; cevaplar `avlu-konu-avcisi` listesine.
 - **Instagram:** paylaşma çağrısı "… sahibi arkadaşını etiketle 👇".
 - **Fikir 16–20 reddedildi (2 Ara):** cevabı sabit yorumda bırakma, bölümlü seri, haber yakalama, TikTok trend sesi, saat testi yok; soru videoda cevaplanır.
+- **İlk cümle kapağı tekrar etmez (2 Ara IG verisi, kalp kurdu):** izleyicinin yarısı ~3. sn'de gidiyor; kapak "KALBİNDE SOLUCAN OLABİLİR!" derken ilk cümle de aynı şeyi söylüyordu. İlk cümle kapağın üstüne yeni bir şok ayrıntı ya da "bekle" sözü koyar.
