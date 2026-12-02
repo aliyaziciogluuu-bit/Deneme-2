@@ -8,9 +8,9 @@
  },
  "001": {
   "yazi": "Çimenlikte birçok kene, otun ucunda ön bacaklarını açıp bekler.",
-  "duyulan": "Çimenlikte birçok kene otun ucunda ön bacaklarını açıp bekler.",
+  "duyulan": "Çimenlikte birçok kene, otun ucunda ön bacaklarını açıp bekler.",
   "hata": 0,
-  "sure": 3.56,
+  "sure": 4.54,
   "uygun": true,
   "tek_basina": true
  },
@@ -18,43 +18,48 @@
   "yazi": "Bacağın ota değince hemen tırmanır; bazıları ince deri arar.",
   "duyulan": "Bacağın ota değince hemen tırmanır, bazıları ince deri arar.",
   "hata": 0,
-  "sure": 3.84,
+  "sure": 4.02,
   "uygun": true,
   "tek_basina": true
  },
  "003": {
   "yazi": "Deriyi kesip besleme borusunu sokar; borunun dikenleri onu yerinde tutabilir.",
-  "duyulan": "Deriyi kesip besleme borusunu sokar. Borunun dikenleri onu yerinde tutabilir.",
+  "duyulan": "Deriyi kesip besleme borusunu sokar, borunun dikenleri onu yerinde tutabilir.",
   "hata": 0,
-  "sure": 4.04,
-  "uygun": true
+  "sure": 5.04,
+  "uygun": true,
+  "tek_basina": true
  },
  "004": {
   "yazi": "Birçok kene türü tutkal gibi bir madde salgılayıp sıkıca yapışır.",
   "duyulan": "birçok kene türü tutkal gibi bir madde salgılayıp sıkıca yapışır.",
   "hata": 0,
-  "sure": 4.08,
-  "uygun": true
+  "sure": 3.62,
+  "uygun": true,
+  "tek_basina": true
  },
  "005": {
   "yazi": "Tükürüğü uyuşturabilir; türüne göre dakikalardan günlere kadar kan emer.",
-  "duyulan": "tükürü uyuşturabilir, türüne göre dakikalardan günlere kadar kan emer.",
-  "hata": 1,
-  "sure": 4.08,
-  "uygun": true
+  "duyulan": "Tükürüğü uyuşturabilir, türüne göre dakikalardan günlere kadar kan emer.",
+  "hata": 0,
+  "sure": 4.92,
+  "uygun": true,
+  "tek_basina": true
  },
  "006": {
   "yazi": "Görürsen hemen cımbızla deriye yakın tut, ezmeden düz çek.",
   "duyulan": "Görürsen hemen cımbızla deriye yakın tut, ezmeden düz çek.",
   "hata": 0,
-  "sure": 3.66,
-  "uygun": true
+  "sure": 3.18,
+  "uygun": true,
+  "tek_basina": true
  },
  "007": {
   "yazi": "Ateş ya da döküntü olursa hekime git. Karamel artık kendini kontrol ettiriyor, ya sen?",
   "duyulan": "Ateş ya da döküntü olursa hekime git. Karamel artık kendini kontrol ettiriyor. Ya sen?",
   "hata": 0,
-  "sure": 4.86,
-  "uygun": true
+  "sure": 4.46,
+  "uygun": true,
+  "tek_basina": true
  }
 }
