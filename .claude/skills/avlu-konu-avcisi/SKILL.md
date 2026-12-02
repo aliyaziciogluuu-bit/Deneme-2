@@ -7,12 +7,13 @@ description: Avludaki Komşular Zack tarzı Shorts'ları için haftalık konu ad
 
 Veri şunu gösteriyor: izlenmeyi en çok **konu + kapak yazısı** belirliyor (Instagram: salyangoz parazit 1.278, bilinen bilgi kedi dili 120; YouTube: "sen" + tehdit içeren sivrisinek %69). Konu seçimi işin en değerli adımı.
 
-## ŞART: viral kanıtı (2 Ara, kanal sahibi: "izlenmesi ve tıklanması viral olabilecek konular")
-Her aday, aynı konunun (aynı soru/iddia) zaten çok izlendiğini gösteren kanıtla gelir; kanıtsız aday listeye girmez.
-- **Kanıt:** aynı konuda en az 2 video/Shorts — küresel ≥ 1 milyon ya da Türkçe ≥ 100 bin görüntüleme (bağlantı + görüntüleme sayısı + nereden okunduğu). Küçük kanalda (≤ 50 bin abone) yüksek izlenme ayrıca artı puan (konu kanaldan değil, merak'tan patlamış demektir).
-- **Tıklanma:** başlık/kapak sorusu izleyicinin kendisine ya da evcil hayvanına dokunur ve tek bakışta anlaşılır; "ben de merak ettim" testi (tanımayan biri başlığı görünce durur mu?).
-- **Kanıt kaynakları:** web aramasında görünen video sonuçları ve görüntüleme sayıları, haber/sosyal medya yayılımı, vidIQ (kredi azsa kullanma). Görüntüleme sayısını kendin görmediysen "doğrulanmadı" yaz; tahmin yazma.
-- **Puanlamada "viral kanıtı" ayrı sütun (1–5)** ve en yüksek ağırlık (×2).
+## ŞART: her konu için en yüksek izlenme + tıklanma olasılığı (2 Ara, kanal sahibi: "viral ya da viral olabilecek, izlenmesi ve tıklanması en olası olanlar — bunu her konu için")
+Bu şart istisnasız HER konu aramasında ve HER aday için geçerlidir. Amaç: izlenme ve tıklanma olasılığı en yüksek konuları seçmek. Aday iki yoldan biriyle girer:
+- **A) Viral olmuş:** aynı konu/soru üzerine en az 2 video ya da Shorts küresel ≥ 1 milyon veya Türkçe ≥ 100 bin görüntüleme almış (bağlantı + sayı + nereden okunduğu). Küçük kanalda (≤ 50 bin abone) patlamışsa artı.
+- **B) Viral olabilecek:** henüz büyük örneği yok ama güçlü viral sinyal taşıyor; en az 3'ünü gerekçesiyle göster: (1) izleyicinin kendisine/evcil hayvanına doğrudan tehdit, (2) iğrenme ya da korku tepkisi, (3) "bunu bilmiyordum" şaşkınlığı (yaygın inanışın tersi), (4) paylaşma dürtüsü ("şunu bilmeyen arkadaşıma göndereyim"), (5) mevsim ya da gündemle bağ (şu an aranıyor), (6) yakın bir konunun viral olmuş olması (benzer kanıt bağlantısıyla).
+- **Tıklanma testi (her aday):** başlık ve 2 satırlık kapak tek bakışta anlaşılır, merak boşluğu bırakır, "sen"e dokunur; tanımayan biri akışta görünce durur mu? Durmuyorsa aday elenir.
+- Görüntüleme sayısını kendin görmediysen "doğrulanmadı" yaz; tahmin yazma. Kanıt kaynakları: web aramasında görünen video sonuçları ve sayıları, haber/sosyal medya yayılımı, vidIQ (kredi azsa kullanma).
+- **Puanlamada "izlenme/tıklanma olasılığı" ayrı sütun (1–5) ve en yüksek ağırlık (×2):** A yolu kanıtlı adaylar 4–5, B yolu adaylar sinyal sayısına göre 2–4.
 
 ## Kalıp (her aday buna uymalı)
 - **Şok edici gizli gerçek:** parazit, zehir, vücut içinde olan bir şey, hayvanın gizli silahı, "bilmeden yaptığın tehlikeli şey". Herkesin bildiği bilgi elenir.
@@ -24,7 +25,7 @@ Her aday, aynı konunun (aynı soru/iddia) zaten çok izlendiğini gösteren kan
 ## Akış
 1. **Tara:** mevcut listeler (`hayvan-kanali/kanal/fikirler.json`, `kanal/konu_adaylari.md`, yorumlardan gelenler), yapılmış konular (`deneme-3d/`, `kanal/onaylar/`), ve güvenilir kaynaklar (CDC, Merck Vet Manual, üniversite yayım sayfaları, hakemli dergiler). Web aramada önce "standard"; kapı engeli (captcha) çıkarsa o siteyi bırak, aşmaya çalışma.
 2. **Her aday için yaz:** konu · kanca (3 satır, ≤ 3 kelime/satır, ör. "KALBİNDE / SOLUCAN / OLABİLİR!") · başlık (≤ 60 karakter, "#shorts" hariç, 1 emoji) · tek cümle "şok gerçek" · kaynak adayı (URL; açıp kontrol ettiysen ✓) · güvenlik cümlesi taslağı · çekim notu (karakter, mekân, kesit) · risk.
-3. **Puanla (1–5):** viral kanıtı (×2) · şok/merak · "sen" bağlantısı · kaynak gücü · çekilebilirlik · kanal kimliği. Toplamı yaz, sırala.
+3. **Puanla (1–5):** izlenme/tıklanma olasılığı (×2) · şok/merak · "sen" bağlantısı · kaynak gücü · çekilebilirlik · kanal kimliği. Toplamı yaz, sırala.
 4. **Kanal sahibine ilk 3'ü sun:** kanca + başlık + neden, kısa. Kararı o verir.
 5. **Kaydet:** `hayvan-kanali/kanal/konu_adaylari.md` (tarihli bölüm; seçilen konu işaretlenir, yapılanlar "yapıldı → klasör" olur). Kaydet ve gönder.
 6. Seçilen konu `avludaki-komsular-yeni-video` becerisine ve `references/zack_tarzi.md` kalıbına geçer (bilgi kontrolü orada yapılır; konu avcısının kaynak notu ön kontroldür, onay değildir).
