@@ -26,22 +26,22 @@ Gece ev sahipleri uyuyunca mutfak canlanır. İnsanlar hiç görünmez, yalnızc
 | **Dolma Dilek & Sarma Saniye** | Ezeli rakip iki kardeş | "Ben dolmayım!" "Hayır, sarmasın!" Bitmeyen kavga, dizinin running gag'i. |
 | **Turşu Tahsin** | Ekşi, her şeyi bilen yaşlı komşu; anlatıcı | Her bölümü açar ve kapatır: "Bu mutfakta hiçbir şey göründüğü gibi değil…" |
 
-Görünüm: stilize 3D (sıcak, parlak; Pixar'a yakın sevimli tarz serbest, gerçekçi insan yok). Her karakterin büyük ifadeli gözleri, küçük kolları ve 1 ayırt edici işareti var: Simit'in kırmızı atkısı, Berrin'in altın varak tacı, Cemile'nin çiçekli emaye deseni, Kenan'ın bıyığı, Dilek'in yeşil, Saniye'nin mor kurdelesi, Tahsin'in gözlüğü. Karakter kartı referansları üretimin ilk adımı (tutarlılık).
+Görünüm: stilize 3D, sinematik dizi ışığı (dramatik gölgeler, yakın plan tepkiler), gerçekçi insan yok. Bebeksi/çocuk çizgi filmi görünümünden kaçınılır; karakterler yetişkin dizisi oyuncusu gibi ifadeli. Her karakterin büyük ifadeli gözleri, küçük kolları ve 1 ayırt edici işareti var: Simit'in kırmızı atkısı, Berrin'in altın varak tacı, Cemile'nin çiçekli emaye deseni, Kenan'ın bıyığı, Dilek'in yeşil, Saniye'nin mor kurdelesi, Tahsin'in gözlüğü. Karakter kartı referansları üretimin ilk adımı (tutarlılık).
 
 ## Biçim
 - Dikey, 60–90 sn, **Bölüm N** + her bölüm merak uyandıran bir sonla (cliffhanger) biter.
 - **İlk 3 sn çatışma anı** (tokat, düşüş, düdük, kapı çarpması); anlatıcı ilk saniyede konuşur.
 - Anlatıcı (Turşu Tahsin) ağırlıklı, karakterlerin kısa repliği (1–2 kelime / tek cümle). Uzun diyalog ve dudak senkronu gerekmez.
 - Haftada 2–3 bölüm (seri üretim değil; her bölüm yeni senaryo).
-- Aile dostu mizah: şiddet sahneleri komik (tokat → un bulutu), vahşet yok.
+- **Ton: sert, bağımlılık yapan yetişkin pembe dizisi** (kanal sahibi 2 Ara: "aile dostu istemiyorum, izlenme istiyorum"). Aldatma, ihanet, intikam, entrika, kıskançlık, para hırsı, tokat, düğün basma, gizli çocuk/gizli geçmiş gibi Türk dizisi damarları serbest ve öncelikli. Sınır yalnızca YouTube'un erişimi öldüren kuralları: kan/vahşet ve cinsellik yok (yaş sınırı = Shorts akışında görünmez), "sevimli karakter + sert içerik" tuzağına düşülmez.
 
-## Sezon 1 özeti (8 bölüm)
+## Sezon 1 özeti (8 bölüm) — sert dram damarı: her bölümde bir ihanet/sır/tokat
 1. **Tezgâhta İlk Bakış** — Buzdolabından düşen Baklava Berrin'i Simit yakalar, göz göze gelirler. Çaydanlık Cemile düdüğünü öttürür: "Bu evlilik olmayacak!" *(cliffhanger: Kenan karanlıktan izliyor.)*
 2. **Buzdolabı Kapısı** — Simit, Konaklar'a girmeye çalışır; kapı yüzüne kapanır. Kenan, Cemile'ye "damat adayı" olarak sızar.
 3. **Dolma mı, Sarma mı?** — Kardeşlerin kavgası tüm mutfağı ikiye böler; Simit arabulucu olur, mahalle onu sever. *(son: Berrin gizlice Tezgâh'a iner.)*
-4. **Fırında Dedikodu** — Fırında "Simit bayatlamış!" söylentisi çıkar; Kenan'ın tuzağı. Berrin inanır mı?
+4. **Fırında Dedikodu** — Kenan, Simit'i Sarma Saniye'yle fırının arkasında "basmış" gibi gösteren bir tuzak kurar; Berrin her şeyi görür, Simit'e tokat atar. *(son: Saniye'nin yüzündeki sinsi gülümseme.)*
 5. **Ocakta Düello** — Kenan ile Simit ocak başında karşı karşıya; Kenan eriyerek Simit'i yapıştırır. *(son: ocak yanıyor!)*
-6. **Kaynananın Sırrı** — Cemile'nin gençliğinde de bir simitle sevdiği ortaya çıkar (Turşu Tahsin anlatır).
+6. **Kaynananın Sırrı** — Cemile'nin gençliğinde bir simitle kaçtığı ve Berrin'in aslında… kimin kızı olduğu sorusu ortaya çıkar (Turşu Tahsin anlatır). Kenan bu sırla Cemile'ye şantaj yapar.
 7. **Düğün Basma** — Berrin–Kenan nişanı; Simit kapıyı çalar (klasik Türk dizisi sahnesi).
 8. **Sabah Oluyor** — Ev sahiplerinin ayak sesi; herkes yerine donmak zorunda. Simit ve Berrin el ele mi kalacak? *(sezon finali cliffhanger: buzdolabının kapısı açılıyor, bir el uzanıyor…)*
 
@@ -69,7 +69,7 @@ Görünüm: stilize 3D (sıcak, parlak; Pixar'a yakın sevimli tarz serbest, ger
 - Gerçek kişi, ünlü yüz/ses, dinî figür yok.
 - Her bölüm yeni senaryo; aynı açılış ve aynı müzik şablonu tekrar edilmez (YouTube "tekrarlayan içerik" kuralı).
 - AI ile üretildiği açıklamada açıkça yazılır.
-- Aile dostu; korkutucu ya da vahşet yok (sevimli karakterler çocukları çekebilir).
+- Kanal "çocuklara özel değil" işaretlenir; temalar yetişkin dramı (aldatma, intikam, entrika). Kan, vahşet, cinsellik yok — yaş sınırı ve kaldırılma riski izlenmeyi öldürür.
 - Kanal ayrı ve anonim; kanal sahibinin kişisel bilgisi hiçbir yerde yok.
 
 ## Sonraki adım (kanal sahibinin kararı)
