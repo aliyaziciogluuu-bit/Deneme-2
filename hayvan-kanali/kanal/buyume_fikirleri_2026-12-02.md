@@ -9,7 +9,7 @@ Kanal sahibi: "güzel dediklerimin hepsini not et". Reddedilenler: fikir 3 (mali
 | 2 | Shorts'lardan 5–8 dk uzun derleme ("Köpeğini Bilmeden Tehlikeye Atan 3 Şey": çikolata + kalp kurdu + kene); Shorts'ların İlgili videosu bu derleme → izlenme saati | ≈0–1 $ | İlk yapılacak |
 | 4 | Karamel dizi karakteri: sabit kapanış esprisi, "Karamel'in maceraları" etiketi, "2. bölüm" kancaları, ara sıra Karamel komedi denemesi | 0 $ | Sistem kuralı olacak (zack_tarzi.md) |
 | 5 | Mevsim konuları (kış: eve giren fareler, antifriz–köpek, soba–evcil hayvan) | normal üretim | Konu avcısına öncelik |
-| 6 | Aynı videoları Facebook Reels'e de yüklemek (IG–FB bağlantısıyla tek tuş) | 0 $ | Kanal sahibi bağlayacak |
+| 6 | Aynı videoları Facebook Reels'e de yüklemek (IG–FB bağlantısıyla tek tuş) | 0 $ | İPTAL (2 Ara, kanal sahibi) |
 | 7 | Instagram kaydırmalı bilgi kartları (3D görsellerden 5–6 sayfa, son sayfa "kaydet") haftada 1–2 | 0 $ | İlk gönderi hazır: deneme-3d/z3-kene/kaydirmali (kene, 6 sayfa; araç kaydirmali.py) |
 | 8 | Yorumlara videoyla cevap (TikTok/YouTube; Karamel'le 20 sn) | ≈1–2 $/video | İyi soru gelince |
 | 9 | Zack Shorts oynatma listeleri ("Köpeğini Koru", "Vücudundaki Gizli Tehlikeler") | 0 $ | PC komutu yazıldı (kanal/pc_komutu.md üçüncü komut) |
@@ -29,6 +29,6 @@ Kanal sahibi: "güzel dediklerimin hepsini not et". Reddedilenler: fikir 3 (mali
 
 ## Önerilen sıra
 1. Hemen: derleme (2) + oynatma listeleri (9).
-2. Bu hafta: Facebook Reels (6), Instagram kaydırmalı gönderi (7), oynatma listeleri (9).
+2. Bu hafta: Instagram kaydırmalı gönderi (7), oynatma listeleri (9).
 - Derleme (2): 4 Zack Shorts ≈2 dk (dikey 3 dk altı = Shorts sayılır) → 6–7 Zack Shorts birikince 3,5–4 dk dikey derleme.
 3. Sürekli: Karamel dizisi (4), mevsim konuları (5), videoyla cevap (8), "Sen sor" (10).
