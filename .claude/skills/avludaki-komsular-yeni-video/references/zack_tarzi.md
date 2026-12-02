@@ -6,6 +6,13 @@ Kanıt: Instagram'da "Göz sapında parazit titriyor!" (şok edici gizli gerçek
 2. **Kapak yazısı (kanca) ZORUNLU:** ilk 1,6 sn, 3 kısa satır, 170 px, sert soru ya da iddia (ör. "ÇİKOLATA / KÖPEĞİ / ÖLDÜRÜR MÜ?", "GÖZ SAPINDA / PARAZİT / TİTRİYOR!"). Yazısız deneme yapılmaz.
 3. **Süre 22–26 sn** (2 Ara, kanal sahibi onayı: izlenmeler ~1.100'de takılıyor; kısa video = yüksek izleme oranı + tekrar izleme). 6 cümle (en fazla 7), her cümle ≤ 10 kelime. 28 sn üstü teslim edilmez. Kene (34 sn) kontrol grubu: sonraki kısa videoyla karşılaştırılır.
 3b. **Açılış (2 Ara verisi: kedi dili izlemeye devam %51,4 / kaydırıp geçti %48,6 — tavanın asıl nedeni açılış):** anlatıcı 0,15 sn'de başlar (zack stilinde video.py otomatik; eski 0,7 sn sessizlik kaldırıldı). İlk kare hareketli ve şok edici (yakın plan + belirgin hareket), kapak yazısı ilk karede okunur, ilk cümle kapağı tekrar etmez. Hedef: izlemeye devam ≥ %70.
+3c. **Açılış beşlisi (2 Ara, kanal sahibi onayı; izlemeye devam %70+ hedefi):**
+   1. **İlk kare = en şok kare:** videonun en çarpıcı görüntüsü (solucanlı kalp, şişmiş kene…) ilk çekimdir; hikâye sonra başa döner. Sakin/uyuyan açılış yok.
+   2. **Kapak yazısı 2 satır, daha büyük:** ≤ 2 satır, satır başı ≤ 2 kelime, yarım saniyede okunur ("KALBİNDE / SOLUCAN!", "KENE SENİ / ISIRDI MI?"). Kaynaktaki çekince korunur (soru ya da "OLABİLİR").
+   3. **İlk saniyede güçlü olay sesi:** c1 `sfx` t=0'da (kalp atışı, vızıltı, çatırtı), -16/-18 dB.
+   4. **İlk klipte belirgin hareket:** ilk klip istemine "sudden fast motion in the first second (quick camera push-in / the animal flinches / the creature darts)" eklenir; yavaş açılış klibi kullanılmaz.
+   5. **Merak boşluğu:** kapak sorar, ilk cümle cevabın yarısını verir, kalanını saklar ("Cevap evet, ama asıl tehlike başka."); saklanan kısım videoda mutlaka karşılanır.
+   Otomatik olanlar (video.py / efekt_ekle.py): anlatıcı 0,15 sn'de başlar; ilk 0,4 sn %7 yakınlaşma vuruşu.
 4. **Güvenlik cümlesi tek ve en kısa** ("Yediyse beklemeden veterinere götür."). Ayrıntılı uyarılar (evde yapılmayacaklar, miktar) açıklamaya ve sabit yoruma gider. Tamamen kaldırılmaz (izleyici güvenliği ve YouTube sağlık kuralları).
 5. **Her sahnede olay sesi** (`sfx`): çiğneme, kırılma, kalp atışı, soluma, inleme… (sesler/efekt/freesound/, CC0).
 6. **Kesme her 2–4 sn:** uzun cümlede 2 çekim; aynı klibin farklı aralıkları kullanılacaksa önce `python3 klip_bol.py <klasör>` (video.py önbellek hatası).

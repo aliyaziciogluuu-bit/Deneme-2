@@ -27,6 +27,9 @@ Kanal sahibi: "güzel dediklerimin hepsini not et". Reddedilenler: fikir 3 (mali
 | – | Haftalık otomatik hatırlatma (her pazartesi: veri iste, 3 konu, takvim kontrolü) | 0 $ | Kurulacak |
 | – | Beceriler: sosyal paylaşım, veri okuma, yayın takvimi, yorum cevaplama, konu avcısı | – | Kuruldu (2 Ara) |
 
+## Açılış beşlisi (2 Ara onayı; hedef izlemeye devam %70+)
+İlk kare en şok kare · kapak yazısı 2 satır büyük · ilk saniyede olay sesi · ilk klipte ani hareket · merak boşluğu. Ayrıca otomatik: anlatıcı 0,15 sn'de, açılış vuruşu (efekt_ekle.py). Süre 22–26 sn. Kural yeri: zack_tarzi.md 3, 3b, 3c.
+
 ## Önerilen sıra
 1. Hemen: derleme (2) + oynatma listeleri (9).
 2. Bu hafta: Instagram kaydırmalı gönderi (7), oynatma listeleri (9).
