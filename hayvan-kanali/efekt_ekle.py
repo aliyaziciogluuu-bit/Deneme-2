@@ -89,9 +89,17 @@ def main():
                   f"loudnorm=I=-14.5:TP=-1.5:LRA=11[a]")
     # 1 Ara: Zack tarzı kısa renk kayması (glitch) cümle geçişlerinde; senaryo.json "glitch": true
     gecis_t = [t for t, alt in plan if not alt]
+    # 2 Ara: açılış vuruşu — ilk 0,4 sn görüntü %7 yakından başlayıp normale açılır (akışta parmağı durduran hareket;
+    # kedi dili izleyicinin %48,6'sı kaydırıp geçti). Zack stilinde varsayılan; senaryo "acilis_vurus": false kapatır.
+    vurus = _sen.get("acilis_vurus", _sen.get("altyazi_stili") == "zack")
+    zincir = []
     if _sen.get("glitch") and gecis_t:
         aral = "+".join(f"between(t,{max(t - 0.05, 0):.2f},{t + 0.10:.2f})" for t in gecis_t)
-        filtre.append(f"[0:v]rgbashift=rh=-14:bh=14:enable='{aral}',noise=alls=16:allf=t:enable='{aral}'[v]")
+        zincir.append(f"rgbashift=rh=-14:bh=14:enable='{aral}',noise=alls=16:allf=t:enable='{aral}'")
+    if vurus:
+        zincir.append("scale=w='trunc(iw*if(lt(t,0.4),1.07-0.175*t,1)/2)*2':h=-2:eval=frame,crop=1080:1920")
+    if zincir:
+        filtre.append(f"[0:v]{','.join(zincir)}[v]")
         video_esle, video_kod = "[v]", ["-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p"]
     else:
         video_esle, video_kod = "0:v", ["-c:v", "copy"]
