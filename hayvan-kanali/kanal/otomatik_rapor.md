@@ -1,6 +1,6 @@
-# Otomatik bekçi raporu – 01.12.2026 06:44
+# Otomatik bekçi raporu – 02.12.2026 06:46
 
-Boş disk: 5.3 GB (HATA: en az 7 GB)
+Boş disk: 5.9 GB (HATA: en az 7 GB)
 
 ### 00-fragman
 - Temiz.
@@ -33,18 +33,15 @@ Boş disk: 5.3 GB (HATA: en az 7 GB)
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 06-karga
-- UYARI: kaynak açılamıyor (HTTP 301): https://www.digital.lib.washington.edu/researchworks/handle/1773/33178 — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 07-kirlangic
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 08-kara-kurbagasi
-- UYARI: kaynak açılamıyor (HTTP 302): https://www.doi.org/10.46309/biodicon.2024.1426045 — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 09-yilan-inek
-- UYARI: kaynak açılamıyor (HTTP 302): https://www.doi.org/10.29029/busbed.333220 — açılamayan kaynak listede kalmaz
 - UYARI: kaynak açılamıyor (HTTP 000): https://www.doi.org/10.3168/jdsc.2023-0480 — açılamayan kaynak listede kalmaz
 - UYARI: kaynak açılamıyor (HTTP 000): https://www.doi.org/10.1093/jas/skae287 — açılamayan kaynak listede kalmaz
 - UYARI: kaynak açılamıyor (HTTP 000): https://www.doi.org/10.1371/journal.pone.0286466 — açılamayan kaynak listede kalmaz
@@ -52,15 +49,13 @@ Boş disk: 5.3 GB (HATA: en az 7 GB)
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 10-semender
-- UYARI: kaynak açılamıyor (HTTP 302): https://www.doi.org/10.34083/akaded.1024301 — açılamayan kaynak listede kalmaz
 - YAPILACAK: uzun: video, kaynaklarından eski (27.11 10:57) → yeniden üretilmeli
 
 ### 11-bahce-yilani
-- UYARI: kaynak açılamıyor (HTTP 302): https://www.doi.org/10.5472/marumj.1191161 — açılamayan kaynak listede kalmaz
+- Temiz.
 
 ### 12-ev-orumcegi
 - UYARI: kaynak açılamıyor (HTTP 000): https://www.doi.org/10.12956/tchd.562470 — açılamayan kaynak listede kalmaz
-- UYARI: kaynak açılamıyor (HTTP 302): https://www.doi.org/10.33706/jemcr.837733 — açılamayan kaynak listede kalmaz
 - UYARI: kaynak açılamıyor (HTTP 000): https://www.doi.org/10.1590/1678-9199-JVATITD-2019-0100 — açılamayan kaynak listede kalmaz
 - UYARI: kaynak açılamıyor (HTTP 404): https://www.en.wikipedia.org/wiki/List_of_common_misconceptions_about_science — açılamayan kaynak listede kalmaz
 
