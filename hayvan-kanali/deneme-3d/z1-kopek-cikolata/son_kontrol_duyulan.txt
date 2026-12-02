@@ -1,7 +1,7 @@
 000 fark=0 | Çikolata köpeği öldürebilir, miktar önemli. İçinde neler oluyor, bak. || Çikolata köpeği öldürebilir. Miktar önemli. İçinde neler oluyor bak.
-001 fark=0 | Çikolatadaki teobromin ve kafein bağırsaktan kolayca emilip vücuda yayılır. || çikolatadaki teobromin ve kafein bağırsaktan kolayca emilip vücuda yayılır.
+001 fark=0 | Çikolatadaki teobromin ve kafein bağırsaktan kolayca emilip vücuda yayılır. || Çikolatadaki teobromin ve kafein bağırsaktan kolayca emilip vücuda yayılır.
 002 fark=0 | Bu maddeler kalbi hızlandırır ve sinir sistemini uyarır. || Bu maddeler kalbi hızlandırır ve sinir sistemini uyarır.
 003 fark=0 | Belirtiler genelde altı ila on iki saatte başlar: kusma, ishal, huzursuzluk. || Belirtiler genelde 6 ila 12 saatte başlar. Kusma, ishal, huzursuzluk.
-004 fark=1 | Kakao tozu ve bitter daha tehlikelidir; sütlü çikolata da çok yenirse öldürebilir. || Kakao tozu ve bitler daha tehlikelidir, sütlü çikolata da çok yenirse öldürebilir. || large-v3: Kakao tozu ve bitter daha tehlikelidir. Sütlü çikolata da çok yenirse öldürebilir.
+004 fark=3 | Kakao tozu ve bitter daha tehlikelidir; sütlü çikolata da çok yenirse öldürebilir. || Kakaotozu ve bitler daha tehlikelidir. Sütlü çikolata da çok yenirse öldürebilir. || large-v3: Kakao tozu ve bitter daha tehlikelidir. Sütlü çikolata da çok yenirse öldürebilir.
 005 fark=0 | Yediyse beklemeden veterinere götür. || Yediyse beklemeden veterinere götür.
 006 fark=0 | Senin köpeğin hiç çikolata çaldı mı? Yorumlara yaz. || Senin köpeğin hiç çikolata çaldı mı? Yorumlara yaz.
