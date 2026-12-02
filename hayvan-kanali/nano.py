@@ -11,7 +11,8 @@ def uri(p):
     im.thumbnail((1024, 1024))
     b = io.BytesIO(); im.save(b, "JPEG", quality=90)
     return "data:image/jpeg;base64," + base64.b64encode(b.getvalue()).decode()
-girdi = {"prompt": istem, "aspect_ratio": "9:16", "output_format": "jpg"}
+import os
+girdi = {"prompt": istem, "aspect_ratio": os.environ.get("NANO_ORAN", "9:16"), "output_format": "jpg"}  # 2 Ara: NANO_ORAN=16:9 / 1:1 ile değiştirilebilir
 if refler:
     girdi["image_input"] = [uri(r) for r in refler]
 def curl(*a):

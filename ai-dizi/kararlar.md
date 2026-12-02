@@ -5,3 +5,5 @@
 - 2 Aralık 2026: Ton sert yetişkin pembe dizisi (kanal sahibi: "aile dostu istemiyorum, izlenme istiyorum"); sınır yalnız YouTube erişim kuralları (kan/vahşet/cinsellik yok).
 - 2 Aralık 2026: Kanal adı **Tezgâh TV** (şemsiye kanal; ileride başka diziler de). Kullanıcı adı doluysa @tezgahtvdizi gibi ek.
 - Bekleyen: ilk dizinin adı (öneri "Tencere Yuvarlandı"), pilot zamanı (öneri Ocak başı), kanal sahibinin yeni anonim YouTube/TikTok hesabı (Tezgâh TV).
+- 2 Aralık 2026 00:45: YouTube kanalı "Tezgâh TV" açıldı (0 abone). Tutamaç ve 'çocuklara özel değil' ayarı teyit bekliyor.
+- 2 Aralık 2026: marka taslakları (nano-banana ≈0,16 $): logo A (dramatik çaydanlık, önerilen), logo B (simit–baklava), kapak 2560x1440 'Tezgâh TV – Mutfakta her gece bir dram'.
