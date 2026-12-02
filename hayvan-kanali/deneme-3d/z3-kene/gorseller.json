@@ -1,0 +1,93 @@
+{
+ "not": "nano-banana karakter referanslı sahneler (ref_karamel, ref_adam); istemler adaylar/_<ad>_istek.json",
+ "gorseller": [
+  {
+   "ad": "k1a",
+   "oran": "9:16",
+   "bas": [
+    0.52,
+    0.31,
+    0.02
+   ]
+  },
+  {
+   "ad": "k1b",
+   "oran": "9:16",
+   "bas": [
+    0.42,
+    0.32,
+    0.23
+   ]
+  },
+  {
+   "ad": "k2a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "k2b",
+   "oran": "9:16",
+   "bas": [
+    0.37,
+    0.65,
+    0.58
+   ]
+  },
+  {
+   "ad": "k3a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "k3b",
+   "oran": "9:16",
+   "bas": [
+    0.21,
+    0.21,
+    0.07
+   ]
+  },
+  {
+   "ad": "k4a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "k5a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "k6a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "k6b",
+   "oran": "9:16",
+   "bas": [
+    0.68,
+    0.37,
+    0.3
+   ]
+  },
+  {
+   "ad": "k7a",
+   "oran": "9:16",
+   "bas": [
+    0.57,
+    0.29,
+    0.06
+   ]
+  },
+  {
+   "ad": "k8a",
+   "oran": "9:16",
+   "bas": [
+    0.54,
+    0.29,
+    0.18
+   ]
+  }
+ ]
+}
