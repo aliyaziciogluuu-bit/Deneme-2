@@ -5,7 +5,7 @@ Kanal sahibi: "güzel dediklerimin hepsini not et". Reddedilenler: fikir 3 (mali
 ## Onaylanan fikirler
 | No | Fikir | Maliyet | Durum |
 |---|---|---|---|
-| 1 | Zack Shorts'ların İngilizce sürümü, ayrı anonim İngilizce kanalda (görsel/klip/müzik aynı; yalnız İngilizce ses + altyazı) | ≈0 $/video | Kanal sahibi kanal açacak; ilk test 4 video (kedi dili, çikolata, kalp kurdu, kene) |
+| 1 | Zack Shorts'ların İngilizce sürümü, ayrı anonim İngilizce kanalda (görsel/klip/müzik aynı; yalnız İngilizce ses + altyazı) | ≈0 $/video | İPTAL (2 Ara, kanal sahibi) |
 | 2 | Shorts'lardan 5–8 dk uzun derleme ("Köpeğini Bilmeden Tehlikeye Atan 3 Şey": çikolata + kalp kurdu + kene); Shorts'ların İlgili videosu bu derleme → izlenme saati | ≈0–1 $ | İlk yapılacak |
 | 4 | Karamel dizi karakteri: sabit kapanış esprisi, "Karamel'in maceraları" etiketi, "2. bölüm" kancaları, ara sıra Karamel komedi denemesi | 0 $ | Sistem kuralı olacak (zack_tarzi.md) |
 | 5 | Mevsim konuları (kış: eve giren fareler, antifriz–köpek, soba–evcil hayvan) | normal üretim | Konu avcısına öncelik |
@@ -29,5 +29,6 @@ Kanal sahibi: "güzel dediklerimin hepsini not et". Reddedilenler: fikir 3 (mali
 
 ## Önerilen sıra
 1. Hemen: derleme (2) + oynatma listeleri (9).
-2. Bu hafta: İngilizce kanal denemesi (1), Facebook Reels (6), Instagram kaydırmalı gönderi (7).
+2. Bu hafta: Facebook Reels (6), Instagram kaydırmalı gönderi (7), oynatma listeleri (9).
+- Derleme (2): 4 Zack Shorts ≈2 dk (dikey 3 dk altı = Shorts sayılır) → 6–7 Zack Shorts birikince 3,5–4 dk dikey derleme.
 3. Sürekli: Karamel dizisi (4), mevsim konuları (5), videoyla cevap (8), "Sen sor" (10).
