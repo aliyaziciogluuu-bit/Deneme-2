@@ -1,0 +1,106 @@
+{
+ "dikey": true,
+ "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.77,
+ "glitch": true,
+ "muzik_db": -25,
+ "tur": "bilim",
+ "ses_adi": "Puck",
+ "uslup": "Highly energetic viral animated science Shorts storyteller speaking native Istanbul Turkish: young male voice, genuinely excited and amazed, like telling a friend the coolest fact he just learned; lively upbeat fast pace (about 2.5 words per second), rising excitement on every reveal, strong emphasis on key words, tiny suspense pause right before each surprising fact, big playful energy on the final question, smiling voice, natural and conversational, not shouting, not robotic",
+ "baslik": "Sobalı Odada Uyurken Zehirlenirsen Fark Eder misin? 😴 #shorts",
+ "kanca": [
+  "UYURKEN",
+  "ZEHİRLENİR MİSİN?"
+ ],
+ "muzik": "lyria_gerilim",
+ "ilk_kare": "Gece yatak odası: adam uyuyor, sobadan yarı saydam gri gaz yayılıyor, Karamel huzursuz; kapak UYURKEN / ZEHİRLENİR MİSİN?",
+ "karakter": "Karamel ve sahibi (z2/z3 ile aynı referanslar)",
+ "seri": "karamelinmaceralari",
+ "kapsam": "Kaynaklar: CDC About Carbon Monoxide Poisoning (güncelleme 26 Ekim 2026) ve Merck Veterinary Manual Smoke Inhalation Injury in Animals (hemoglobin bağlanması, 200 kat). Haber olayı ve kişi yok. Güvenlik videoda tek cümle (dedektör + yıllık soba/baca kontrolü); belirti varsa temiz hava ve hekim açıklamada. Kurum adı ve telefon içerikte yok. Yeni kurallar: 22–26 sn, 2 satırlık kapak, döngü sonu (c7 → c1), açılış vuruşu, Karamel imzası.",
+ "etiketler": [
+  "karbonmonoksit",
+  "soba zehirlenmesi",
+  "karbonmonoksit zehirlenmesi belirtileri",
+  "soba gazı",
+  "karbonmonoksit dedektörü",
+  "kış",
+  "köpek",
+  "shorts"
+ ],
+ "aciklama": "Sobalı odada uyurken karbonmonoksit zehirlenmesini fark eder misin? Bu gaz kanında ne yapar?\n\nKarbonmonoksit renksiz ve kokusuz bir gazdır; soba, şömine, şofben ve kombi gibi yakıt yakan her şeyden çıkabilir. Solunduğunda kandaki hemoglobine oksijenden yaklaşık 200 kat daha sıkı bağlanır ve oksijenin yerini alır. En sık belirtiler baş ağrısı, baş dönmesi, halsizlik, mide bulantısı, kusma, göğüs ağrısı ve zihin karışıklığıdır; çoğu zaman grip gibi gelir. Uyuyan kişi belirti fark etmeden ölebilir. Evcil hayvanlar da zehirlenebilir.\n\nKorunmak için: yatak odalarının yakınına pilli ya da pil yedekli karbonmonoksit dedektörü tak; sobanı, kombini, şofbenini her yıl yetkili bir teknisyene kontrol ettir; bacanı her yıl kontrol ettir ya da temizlet. Evi asla gaz fırınıyla ısıtma; mangal kömürünü ve kamp ocağını kapalı alanda yakma. Baş ağrısı, baş dönmesi gibi belirtiler varsa hemen temiz havaya çık ve bir sağlık kuruluşuna başvur.\n\nBilgiler ABD'deki CDC rehberine ve Merck Veteriner El Kitabı'na dayanır.\n\nSobalı evde yaşayan bir arkadaşına gönder 🙏\n\n#shorts #karbonmonoksit #soba #kış #karamelinmaceralari #avludakikomşular",
+ "kaynaklar": [
+  "CDC (2026) About Carbon Monoxide Poisoning: https://www.cdc.gov/carbon-monoxide/about/index.html",
+  "Merck Veterinary Manual, Smoke Inhalation Injury in Animals: https://www.merckvetmanual.com/toxicology/smoke-inhalation-injury/smoke-inhalation-injury-in-animals"
+ ],
+ "sabit_yorum": "Evinde karbonmonoksit dedektörü var mı? Evet ya da hayır yaz 🔥 Sobanı ve bacanı her yıl kontrol ettir; baş ağrısı ve baş dönmesi olursa hemen temiz havaya çık ve sağlık kuruluşuna başvur. Bir sonraki videoda neyi merak ediyorsun? Yaz, Karamel'le anlatalım 🐶 Sobalı evde yaşayan bir arkadaşına gönder 🙏",
+ "sahneler": [
+  {
+   "ad": "Karbonmonoksit",
+   "cumleler": [
+    {
+     "yazi": "Bu gazı ne görebilir ne de koklayabilirsin.",
+     "dayanak": "CDC (About Carbon Monoxide Poisoning): «Carbon monoxide (CO) is an odorless, colorless gas that kills without warning.»",
+     "sfx": [
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 0.0,
+       "db": -16,
+       "sure": 1.2
+      }
+     ]
+    },
+    {
+     "yazi": "Sobadan sızan karbonmonoksit kanındaki oksijenin yerini kapar.",
+     "dayanak": "CDC (About Carbon Monoxide Poisoning): «CO is found in fumes produced any time you burn fuel in … stoves, … fireplaces …» ; Merck Vet Manual (Smoke Inhalation Injury in Animals): «CO diffuses rapidly across the alveolar membranes and binds to Hgb, displacing oxygen and forming carboxyhemoglobin (COHb).»"
+    },
+    {
+     "yazi": "Hemoglobine oksijenden yaklaşık iki yüz kat daha sıkı bağlanır.",
+     "dayanak": "Merck Vet Manual (Smoke Inhalation Injury in Animals): «Carbon monoxide has an affinity for Hgb 200 times higher than oxygen.»",
+     "grafik": {
+      "metin": "200 KAT",
+      "renk": "sari"
+     }
+    },
+    {
+     "yazi": "Baş ağrısı, baş dönmesi yapar; grip gibi gelebilir.",
+     "dayanak": "CDC (About Carbon Monoxide Poisoning): «The most common symptoms of CO poisoning are headache, dizziness, weakness, upset stomach, vomiting, chest pain, and confusion. CO symptoms are often described as “flu-like.”»"
+    },
+    {
+     "yazi": "Uyuyorsan belirti fark etmeden ölebilirsin.",
+     "dayanak": "CDC (About Carbon Monoxide Poisoning): «People who are sleeping, drunk, or under the influence of other substances can die from CO poisoning before they have symptoms.»",
+     "sfx": [
+      {
+       "ad": "freesound/kalp_atisi.mp3",
+       "t": 0.0,
+       "db": -19,
+       "sure": 2.5
+      }
+     ]
+    },
+    {
+     "yazi": "Karamel gibi evcil hayvanlar da zehirlenebilir.",
+     "dayanak": "CDC (About Carbon Monoxide Poisoning): «CO can build up indoors and poison people and animals who breathe it.»",
+     "sfx": [
+      {
+       "ad": "freesound/kopek_inleme.mp3",
+       "t": 0.3,
+       "db": -21,
+       "sure": 1.5
+      }
+     ]
+    },
+    {
+     "yazi": "Dedektör tak, sobanı her yıl kontrol ettir; çünkü uyurken…",
+     "dayanak": "CDC (About Carbon Monoxide Poisoning): «Install battery-operated or battery back-up CO detectors near every sleeping area in your home.» ; «Have your heating system … serviced by a qualified technician every year.» ; «Have your chimney checked or cleaned every year.» | NOT: 'çünkü uyurken…' döngü sonu, c1'e bağlanır ('…bu gazı ne görebilir ne de koklayabilirsin').",
+     "grafik": {
+      "metin": "DEDEKTÖR",
+      "renk": "yesil",
+      "isaret": "onay",
+      "sure": 2.0
+     }
+    }
+   ]
+  }
+ ]
+}
