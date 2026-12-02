@@ -64,7 +64,10 @@ def uret(klasor):
         ig += [guv_cumle, ""]
     if yorum:
         ig += [yorum.strip() + " Yorumlara yaz 👇"]
-    ig += [paylas, "", " ".join(dict.fromkeys(konu + IG_SABIT))]
+    etiketle = re.sub(r"(?i)gönder.*$", "etiketle 👇", paylas) if "gönder" in paylas.lower() else "Arkadaşını etiketle 👇"
+    if "arkadaşına" in etiketle.lower():
+        etiketle = etiketle.replace("arkadaşına", "arkadaşını").replace("Arkadaşına", "Arkadaşını")
+    ig += [etiketle, "", " ".join(dict.fromkeys(konu + IG_SABIT))]
     ig = "\n".join(ig)
 
     satirlar = [
