@@ -78,6 +78,4 @@ Kanıt: Instagram'da "Göz sapında parazit titriyor!" (şok edici gizli gerçek
 - **Karamel dizisi:** espri kapanışı Karamel'le; açıklamaya "#karamelinmaceralari"; uygun konularda "2. bölüm" kancası.
 - **Sabit yorumda sonraki konu sorusu:** "Bir sonraki videoda neyi merak ediyorsun?" eklenir; cevaplar `avlu-konu-avcisi` listesine.
 - **Instagram:** paylaşma çağrısı "… sahibi arkadaşını etiketle 👇".
-- **Bölümlü seri (fikir 17):** aynı temada 3 video "Bölüm 1/3" diye çıkar (kanca kapağında küçük "1/3", başlıkta "(Bölüm 1)"); son cümle sonraki bölümü duyurur. TikTok/IG'de sıra korunarak art arda günlerde paylaşılır.
-- **Haber yakalama (fikir 18):** gündemdeki hayvan olayı 24–48 saatte Zack Shorts olur; bilgi kontrolü atlanmaz, olayın kendisi değil kaynaklı genel bilgi anlatılır (kişi/olay hakkında iddia yok).
-- **Fikir 16 (cevabı sabit yorumda) reddedildi:** soru videoda cevaplanır.
+- **Fikir 16–20 reddedildi (2 Ara):** cevabı sabit yorumda bırakma, bölümlü seri, haber yakalama, TikTok trend sesi, saat testi yok; soru videoda cevaplanır.

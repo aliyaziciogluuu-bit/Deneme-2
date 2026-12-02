@@ -14,11 +14,6 @@ Kanal sahibi Türkçe, teknik değil; Studio'da planlamayı kendisi ya da bilgis
 - Bir Shorts'un "İlgili video"su, ait olduğu uzun video yayına girdikten sonra doldurulur.
 - Windsor yazma işlemleri yalnız kanal sahibinin açık onayıyla.
 
-## Saat testi (fikir 20, 2 Ara onayı)
-- Zack Shorts'ları sırayla 16:00 → 12:00 → 19:00 yuvalarına dağıt (her saatte en az 2 video), aynı gün iki Zack yok.
-- Ölçüt: ilk 3 saat görüntüleme + 24 saat ortalama izleme yüzdesi (`avlu-veri-okuma` kaydından). 6 video sonra kazanan saat varsayılan olur.
-- Başlangıç: kedi dili 16:00 → 3 sa 1,1 B, %66,4.
-
 ## Akış
 1. **Güncel durumu topla:** yerel kayıtlar eskiyebilir. Önce şunları oku:
    - `hayvan-kanali/kanal/shorts_plani.md` (tablo + tarihli notlar; en son not geçerli)
