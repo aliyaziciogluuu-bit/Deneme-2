@@ -1,0 +1,51 @@
+{
+ "000": {
+  "yazi": "Bu gazı ne görebilir ne de koklayabilirsin.",
+  "duyulan": "bu gazı ne görebilir ne de koklayabilirsin.",
+  "hata": 0,
+  "sure": 2.34,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Sobadan çıkan karbonmonoksit kanındaki oksijenin yerini kapar.",
+  "duyulan": "Sobadan çıkan karbon monoksit kanındaki oksijenin yerini kapar.",
+  "hata": 0,
+  "sure": 3.64,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Hemoglobine oksijenden yaklaşık iki yüz kat daha sıkı bağlanır.",
+  "duyulan": "Hemoglobine, oksijenden yaklaşık 200 kat daha sıkı bağlanır.",
+  "hata": 0,
+  "sure": 4.23,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Baş ağrısı, baş dönmesi yapar; grip gibi gelebilir.",
+  "duyulan": "baş ağrısı, baş dönmesi yapar, grip gibi gelebilir.",
+  "hata": 0,
+  "sure": 2.89,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Uyuyorsan belirti fark etmeden ölebilirsin.",
+  "duyulan": "Uyuyorsan belirti fark etmeden ölebilirsin.",
+  "hata": 0,
+  "sure": 2.24,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Karamel gibi evcil hayvanlar da zehirlenebilir.",
+  "duyulan": "Karamel gibi evcil hayvanlar da zehirlenebilir.",
+  "hata": 0,
+  "sure": 2.2,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Dedektör tak, sobanı her yıl kontrol ettir; çünkü uyurken…",
+  "duyulan": "Dedektör tak, sobanı her yıl kontrol ettir, çünkü uyurken...",
+  "hata": 0,
+  "sure": 3.86,
+  "uygun": true
+ }
+}
