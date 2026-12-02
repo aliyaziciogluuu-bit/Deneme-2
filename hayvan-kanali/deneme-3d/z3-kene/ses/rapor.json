@@ -8,9 +8,9 @@
  },
  "001": {
   "yazi": "Çimenlikte birçok kene, otun ucunda ön bacaklarını açıp bekler.",
-  "duyulan": "Çimenlikte birçok kene, otun ucunda ön bacaklarını açıp bekler.",
+  "duyulan": "çimenlikte birçok kene otun ucunda ön bacaklarını açıp bekler.",
   "hata": 0,
-  "sure": 4.54,
+  "sure": 3.98,
   "uygun": true,
   "tek_basina": true
  },
@@ -23,10 +23,10 @@
   "tek_basina": true
  },
  "003": {
-  "yazi": "Deriyi kesip besleme borusunu sokar; borunun dikenleri onu yerinde tutabilir.",
-  "duyulan": "Deriyi kesip besleme borusunu sokar, borunun dikenleri onu yerinde tutabilir.",
+  "yazi": "Deriyi kesip besleme borusunu sokar; dikenleri onu tutabilir.",
+  "duyulan": "Deriyi kesip besleme borusunu sokar, dikenleri onu tutabilir.",
   "hata": 0,
-  "sure": 5.04,
+  "sure": 4.0,
   "uygun": true,
   "tek_basina": true
  },
@@ -40,9 +40,9 @@
  },
  "005": {
   "yazi": "Tükürüğü uyuşturabilir; türüne göre dakikalardan günlere kadar kan emer.",
-  "duyulan": "Tükürüğü uyuşturabilir, türüne göre dakikalardan günlere kadar kan emer.",
+  "duyulan": "Tükürüğü uyuşturabilir, türüne göre dakikalardan, günlere kadar kan emer.",
   "hata": 0,
-  "sure": 4.92,
+  "sure": 5.1,
   "uygun": true,
   "tek_basina": true
  },
@@ -50,7 +50,7 @@
   "yazi": "Görürsen hemen cımbızla deriye yakın tut, ezmeden düz çek.",
   "duyulan": "Görürsen hemen cımbızla deriye yakın tut, ezmeden düz çek.",
   "hata": 0,
-  "sure": 3.18,
+  "sure": 3.64,
   "uygun": true,
   "tek_basina": true
  },

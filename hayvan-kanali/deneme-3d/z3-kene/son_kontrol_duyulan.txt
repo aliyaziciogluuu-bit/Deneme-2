@@ -1,8 +1,8 @@
 000 fark=1 | Kene seni ısırdığında bunu fark etmeyebilirsin. || Çene seni ısırdığında bunu fark etmeyebilirsin. || large-v3: Kene seni ısırdığında bunu fark etmeyebilirsin.
-001 fark=5 | Çimenlikte birçok kene, otun ucunda ön bacaklarını açıp bekler. || Karamelle çimenlikte yürürken, birçok kene otun ucunda ön bacı...
-002 fark=6 | Bacağın ota değince hemen tırmanır; bazıları ince deri arar. || bacaklarını açıp bekler. Bacağın ota değince hemen tırmanır, bazıları...
-003 fark=6 | Deriyi kesip besleme borusunu sokar; borunun dikenleri onu yerinde tutabilir. || ince deri arar. Deriyi kesip besleme borusunu sokar. Borunun dikenleri
-004 fark=7 | Birçok kene türü tutkal gibi bir madde salgılayıp sıkıca yapışır. || onu yerinde tutabilir. Bir çok kene türü tutkal gibi bir madde salgılayıp sıkı-
-005 fark=6 | Tükürüğü uyuşturabilir; türüne göre dakikalardan günlere kadar kan emer. || Kıcağı yapışır, tükürü uyuşturabilir, türüne göre dakikalardan günlere...
-006 fark=5 | Görürsen hemen cımbızla deriye yakın tut, ezmeden düz çek. || kan emer. Görürsen hemen cımbızla deriye yakın tut
-007 fark=6 | Ateş ya da döküntü olursa hekime git. Karamel artık kendini kontrol ettiriyor, ya sen? || Ezmeden düz çek. Ateş ya da döküntü olursa hekime git. Karamel artık kendini kontrol etti.
+001 fark=0 | Çimenlikte birçok kene, otun ucunda ön bacaklarını açıp bekler. || Çimenlikte birçok kene otun ucunda ön bacaklarını açıp bekler.
+002 fark=0 | Bacağın ota değince hemen tırmanır; bazıları ince deri arar. || Bacağın ota değince hemen tırmanır, bazıları ince deri arar.
+003 fark=0 | Deriyi kesip besleme borusunu sokar; borunun dikenleri onu yerinde tutabilir. || Deriyi kesip besleme borusunu sokar, borunun dikenleri onu yerinde tutabilir.
+004 fark=0 | Birçok kene türü tutkal gibi bir madde salgılayıp sıkıca yapışır. || Birçok kene türü tutkal gibi bir madde salgılayıp sıkıca yapışır.
+005 fark=0 | Tükürüğü uyuşturabilir; türüne göre dakikalardan günlere kadar kan emer. || Tükürüğü uyuşturabilir, türüne göre dakikalardan günlere kadar kan emer.
+006 fark=0 | Görürsen hemen cımbızla deriye yakın tut, ezmeden düz çek. || Görürsen hemen cımbızla deriye yakın tut. Ezmeden düz çek.
+007 fark=0 | Ateş ya da döküntü olursa hekime git. Karamel artık kendini kontrol ettiriyor, ya sen? || Ateş ya da döküntü olursa hekime git. Karamel artık kendini kontrol ettiriyor. Ya sen?
