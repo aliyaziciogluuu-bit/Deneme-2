@@ -8,9 +8,9 @@
  },
  "001": {
   "yazi": "Çimenlikte birçok kene, otun ucunda ön bacaklarını açıp bekler.",
-  "duyulan": "çimenlikte birçok kene otun ucunda ön bacaklarını açıp bekler.",
+  "duyulan": "Çimenlikte birçok kene otun ucunda ön bacaklarını açıp bekler.",
   "hata": 0,
-  "sure": 3.98,
+  "sure": 3.72,
   "uygun": true,
   "tek_basina": true
  },
@@ -18,7 +18,7 @@
   "yazi": "Bacağın ota değince hemen tırmanır; bazıları ince deri arar.",
   "duyulan": "Bacağın ota değince hemen tırmanır, bazıları ince deri arar.",
   "hata": 0,
-  "sure": 4.02,
+  "sure": 3.9,
   "uygun": true,
   "tek_basina": true
  },
@@ -26,23 +26,23 @@
   "yazi": "Deriyi kesip besleme borusunu sokar; dikenleri onu tutabilir.",
   "duyulan": "Deriyi kesip besleme borusunu sokar, dikenleri onu tutabilir.",
   "hata": 0,
-  "sure": 4.0,
+  "sure": 3.7,
   "uygun": true,
   "tek_basina": true
  },
  "004": {
   "yazi": "Birçok kene türü tutkal gibi bir madde salgılayıp sıkıca yapışır.",
-  "duyulan": "birçok kene türü tutkal gibi bir madde salgılayıp sıkıca yapışır.",
+  "duyulan": "birçok kene türü tutkal gibi bir maddes algılayıp sıkıca yapışır.",
   "hata": 0,
-  "sure": 3.62,
+  "sure": 3.94,
   "uygun": true,
   "tek_basina": true
  },
  "005": {
   "yazi": "Tükürüğü uyuşturabilir; türüne göre dakikalardan günlere kadar kan emer.",
-  "duyulan": "Tükürüğü uyuşturabilir, türüne göre dakikalardan, günlere kadar kan emer.",
+  "duyulan": "Tükürüğü uyuşturabilir, türüne göre dakikalardan günlere kadar kan emer.",
   "hata": 0,
-  "sure": 5.1,
+  "sure": 4.44,
   "uygun": true,
   "tek_basina": true
  },
@@ -50,7 +50,7 @@
   "yazi": "Görürsen hemen cımbızla deriye yakın tut, ezmeden düz çek.",
   "duyulan": "Görürsen hemen cımbızla deriye yakın tut, ezmeden düz çek.",
   "hata": 0,
-  "sure": 3.64,
+  "sure": 3.8,
   "uygun": true,
   "tek_basina": true
  },
@@ -58,7 +58,7 @@
   "yazi": "Ateş ya da döküntü olursa hekime git. Karamel artık kendini kontrol ettiriyor, ya sen?",
   "duyulan": "Ateş ya da döküntü olursa hekime git. Karamel artık kendini kontrol ettiriyor. Ya sen?",
   "hata": 0,
-  "sure": 4.46,
+  "sure": 4.4,
   "uygun": true,
   "tek_basina": true
  }
