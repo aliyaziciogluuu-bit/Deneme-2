@@ -1,0 +1,41 @@
+{
+ "alt_not": "Kaynak: CDC (ABD) · Avludaki Komşular",
+ "sayfalar": [
+  {
+   "gorsel": "k1a",
+   "baslik": "KENE ISIRSA\nFARK EDER MİSİN?",
+   "metin": "",
+   "odak": 0.48
+  },
+  {
+   "gorsel": "k2b",
+   "baslik": "OTUN UCUNDA\nBEKLER",
+   "metin": "Birçok kene türü otların ve çalıların ucunda ön bacaklarını açıp bekler; nefesi, kokuyu, sıcaklığı ve titreşimi algılar.",
+   "odak": 0.45
+  },
+  {
+   "gorsel": "k4a",
+   "baslik": "DERİYİ KESİP\nBORUSUNU SOKAR",
+   "metin": "Borunun dikenleri keneyi yerinde tutabilir. Birçok tür tutkal gibi bir madde salgılayıp sıkıca yapışır.",
+   "odak": 0.5
+  },
+  {
+   "gorsel": "k6a",
+   "baslik": "FARK\nETMEYEBİLİRSİN",
+   "metin": "Tükürüğünün uyuşturan özelliği yüzünden fark edilmeyebilir; türüne göre dakikalardan günlere kadar kan emebilir.",
+   "odak": 0.45
+  },
+  {
+   "gorsel": "k7a",
+   "baslik": "GÖRÜRSEN:\nDÜZ ÇEK",
+   "metin": "Temiz, ince uçlu cımbızla deriye olabildiğince yakın tut; çevirmeden, sarsmadan düz çek. Sonra bölgeyi ve ellerini yıka.",
+   "odak": 0.5
+  },
+  {
+   "gorsel": null,
+   "baslik": "SAKIN\nYAPMA",
+   "metin": "Keneyi parmaklarınla ezme. Oje, vazelin ya da çakmak gibi ısı kullanma. Sonraki günlerde ateş ya da döküntü olursa hekime başvur.\n\nKAYDET, LAZIM OLUR.\nARKADAŞINI ETİKETLE",
+   "odak": 0.5
+  }
+ ]
+}

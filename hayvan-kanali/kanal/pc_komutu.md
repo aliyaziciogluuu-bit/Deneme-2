@@ -35,3 +35,15 @@ YouTube Studio (Avludaki Komşular). Planlı videoların Görünürlük ekranın
 6) Analytics → "Örümcek Ağı Nereden Çıkıyor?" (29 Kas 20:00) ve 27–30 Kas 20:00 Shorts'ları: görüntüleme, "İzlemeye devam edenler" %, ortalama izleme %. Tablo olarak raporla.
 7) Kısa rapor: 1–6 durumu.
 ```
+
+# PC'deki Claude için üçüncü komut (2 Aralık akşamı — Zack Shorts oynatma listeleri; çikolata/kalp kurdu/kene planlandıktan sonra)
+
+```
+YouTube Studio (Avludaki Komşular). Planlı videoların Görünürlük ekranını AÇMA, "Şimdi yayınla" YOK, hiçbir şeyi silme, yeniden yükleme.
+1) İçerikler → Oynatma listeleri → "Yeni oynatma listesi": ad "Köpeğini Koru 🐶", açıklama "Köpeğini bilmeden tehlikeye atan şeyler — her video kaynaklı. Yeni bölümler geldikçe eklenir.", görünürlük Herkese açık. İçine sırayla: "Çikolata Köpeği Öldürür mü? 😨", "Köpeğin Kalbinde Solucan Yaşayabilir! 😨".
+2) Yeni liste: ad "Vücudundaki Gizli Tehlikeler 😨", açıklama "Vücudunda ve evinde fark etmediğin küçük tehlikeler — her video kaynaklı.", Herkese açık. İçine: "Kene Seni Isırınca Derinde Ne Oluyor? 😨", "Sivrisinek Seni Karanlıkta Nasıl Buluyor?" (yayındaki Shorts), "Köpeğin Kalbinde Solucan Yaşayabilir! 😨".
+3) Yeni liste: ad "Hayvanların Gizli Özellikleri", Herkese açık. İçine: "Kedinin Dili Neden Zımpara Gibi? 😮", "Karga Seni Hatırlar mı? 🐦‍⬛".
+4) Planlı videolar listeye eklenemiyorsa atla, raporda "yayın günü eklenecek" yaz (yayından sonra eklenecek).
+5) Kanal sayfası düzeni: "Köpeğini Koru 🐶" listesini Kısa videolar bölümünün hemen altına öne çıkan bölüm olarak ekle.
+6) Kısa rapor: hangi liste kuruldu, hangi video eklendi/eklenemedi.
+```

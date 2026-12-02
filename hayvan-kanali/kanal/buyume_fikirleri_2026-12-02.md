@@ -10,9 +10,9 @@ Kanal sahibi: "güzel dediklerimin hepsini not et". Reddedilenler: fikir 3 (mali
 | 4 | Karamel dizi karakteri: sabit kapanış esprisi, "Karamel'in maceraları" etiketi, "2. bölüm" kancaları, ara sıra Karamel komedi denemesi | 0 $ | Sistem kuralı olacak (zack_tarzi.md) |
 | 5 | Mevsim konuları (kış: eve giren fareler, antifriz–köpek, soba–evcil hayvan) | normal üretim | Konu avcısına öncelik |
 | 6 | Aynı videoları Facebook Reels'e de yüklemek (IG–FB bağlantısıyla tek tuş) | 0 $ | Kanal sahibi bağlayacak |
-| 7 | Instagram kaydırmalı bilgi kartları (3D görsellerden 5–6 sayfa, son sayfa "kaydet") haftada 1–2 | 0 $ | Hazırlanacak |
+| 7 | Instagram kaydırmalı bilgi kartları (3D görsellerden 5–6 sayfa, son sayfa "kaydet") haftada 1–2 | 0 $ | İlk gönderi hazır: deneme-3d/z3-kene/kaydirmali (kene, 6 sayfa; araç kaydirmali.py) |
 | 8 | Yorumlara videoyla cevap (TikTok/YouTube; Karamel'le 20 sn) | ≈1–2 $/video | İyi soru gelince |
-| 9 | Zack Shorts oynatma listeleri ("Köpeğini Koru", "Vücudundaki Gizli Tehlikeler") | 0 $ | Studio'da 5 dk (kanal sahibi / PC Claude) |
+| 9 | Zack Shorts oynatma listeleri ("Köpeğini Koru", "Vücudundaki Gizli Tehlikeler") | 0 $ | PC komutu yazıldı (kanal/pc_komutu.md üçüncü komut) |
 | 10 | "Sen sor, Karamel anlatsın": sabit yorumlarda sonraki konu sorusu, en çok istenen çekilir | 0 $ | Sabit yorum kalıbına eklenecek |
 | 11 | Uzun derlemede YouTube "Test ve karşılaştır" ile 3 küçük resim testi | 0 $ | Derleme yayınında |
 | 12 | Döngü sonu: son cümle ilk cümleye bağlanır, video kendiliğinden başa döner (izleme oranı %100'ü geçebilir) | 0 $ | Üretim kuralı (zack_tarzi.md) |
