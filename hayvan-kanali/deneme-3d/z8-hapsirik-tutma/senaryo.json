@@ -53,6 +53,12 @@
        "sure": 1.0
       },
       {
+       "ad": "freesound/deklansor.mp3",
+       "t": 1.4,
+       "db": -20,
+       "sure": 0.6
+      },
+      {
        "ad": "freesound/gerilim.mp3",
        "t": 0.2,
        "db": -20,
@@ -63,6 +69,12 @@
        "t": 1.6,
        "db": -20,
        "sure": 0.8
+      },
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 2.8,
+       "db": -21,
+       "sure": 0.7
       }
      ]
     },
@@ -88,6 +100,12 @@
        "t": 3.2,
        "db": -19,
        "sure": 1.0
+      },
+      {
+       "ad": "freesound/havlama_kucuk.mp3",
+       "t": 2.6,
+       "db": -20,
+       "sure": 0.8
       }
      ]
     },
@@ -110,6 +128,12 @@
        "sure": 1.5
       },
       {
+       "ad": "freesound/nefes_kesik.mp3",
+       "t": 1.2,
+       "db": -20,
+       "sure": 0.8
+      },
+      {
        "ad": "freesound/kayma.mp3",
        "t": 2.2,
        "db": -21,
@@ -122,6 +146,12 @@
      "dayanak": "LS18: «had torn a hole in the bottom part of his pharynx, or throat» / «air bubbles trapped beneath the man's skin, mostly in the neck region»",
      "sahne": "KARAMEL TEPKİSİ 2: korkup bir adım geri kaçma + yutkunma. Kan/yara gösterilmez; boyunda hafif şişlik, parlak kesit.",
      "sfx": [
+      {
+       "ad": "freesound/cizik.mp3",
+       "t": 0.1,
+       "db": -20,
+       "sure": 0.6
+      },
       {
        "ad": "freesound/plop.mp3",
        "t": 0.8,
@@ -154,6 +184,12 @@
        "sure": 0.8
       },
       {
+       "ad": "freesound/vurus_stinger.mp3",
+       "t": 1.3,
+       "db": -21,
+       "sure": 1.0
+      },
+      {
        "ad": "freesound/ding.mp3",
        "t": 2.6,
        "db": -20,
@@ -165,7 +201,7 @@
      "yazi": "Tutma, bırak; mendilini ya da dirseğini kullan.",
      "dayanak": "CDC Healthy Habits: Coughing and Sneezing (16 Nis 2024): «Cover coughs and sneezes using a tissue or your elbow.» ; CDC Preventing Seasonal Flu: «Cover your nose and mouth with a tissue…» ; 'bırak' → LS18 yazarlar: bastırmaktan kaçınılmalı.",
      "grafik": {
-      "metin": "BIRAK! MENDİLE",
+      "metin": "TUTMA, BIRAK!",
       "renk": "yesil",
       "isaret": "onay",
       "y": 0.12,
@@ -200,10 +236,22 @@
        "sure": 0.8
       },
       {
-       "ad": "freesound/soru.mp3",
-       "t": 3.0,
-       "db": -20,
+       "ad": "freesound/deklansor.mp3",
+       "t": 1.4,
+       "db": -21,
+       "sure": 0.6
+      },
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 2.7,
+       "db": -21,
        "sure": 0.8
+      },
+      {
+       "ad": "freesound/havlama.mp3",
+       "t": 4.1,
+       "db": -19,
+       "sure": 1.0
       }
      ]
     }
