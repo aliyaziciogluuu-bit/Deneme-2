@@ -15,6 +15,9 @@ Bu şart istisnasız HER konu aramasında ve HER aday için geçerlidir. Amaç: 
 - Görüntüleme sayısını kendin görmediysen "doğrulanmadı" yaz; tahmin yazma. Kanıt kaynakları: web aramasında görünen video sonuçları ve sayıları, haber/sosyal medya yayılımı, vidIQ (kredi azsa kullanma).
 - **Puanlamada "izlenme/tıklanma olasılığı" ayrı sütun (1–5) ve en yüksek ağırlık (×2):** A yolu kanıtlı adaylar 4–5, B yolu adaylar sinyal sayısına göre 2–4.
 
+## KAPSAM: köpekle sınırlama (3 Ara, kanal sahibi: "konular sadece köpekle sınırlı neden")
+Avlu ve bahçe hayvanları (yılan, kirpi, yarasa, baykuş, karga, kertenkele, kurbağa, salyangoz), böcekler ve örümcekler, kuşlar, kediler, köpekler, insan vücudu ve ev çevresi **eşit** adaydır. Listenin en fazla üçte biri köpek konusu olabilir. Karamel her videoda bulunur ama konunun sahibi olmak zorunda değil: tanık/tepki karakteri (koklar, havlar, adam onu çeker). Veri: en iyi sonuçlarımız köpek dışı (salyangoz parazit IG 1.278, sivrisinek YouTube %69).
+
 ## Kalıp (her aday buna uymalı)
 - **Şok edici gizli gerçek:** parazit, zehir, vücut içinde olan bir şey, hayvanın gizli silahı, "bilmeden yaptığın tehlikeli şey". Herkesin bildiği bilgi elenir.
 - **"Sen" bağlantısı:** izleyicinin kendisi, evcil hayvanı ya da evi tehdit altında ("Seni…", "Köpeğinin…", "Yatağında…").
