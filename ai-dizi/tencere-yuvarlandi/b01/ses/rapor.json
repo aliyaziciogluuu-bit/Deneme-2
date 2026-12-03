@@ -78,5 +78,21 @@
   "sure": 1.64,
   "uygun": true,
   "tek_basina": true
+ },
+ "010": {
+  "yazi": "Simit bilmiyordu. O kapı bir daha kolay açılmayacaktı.",
+  "duyulan": "Simit bilmiyordu, o kapı bir daha kolay açılmayacaktı.",
+  "hata": 0,
+  "sure": 5.32,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "011": {
+  "yazi": "Baklava benim olacak.",
+  "duyulan": "Baklava benim olacak.",
+  "hata": 0,
+  "sure": 2.66,
+  "uygun": true,
+  "tek_basina": true
  }
 }
