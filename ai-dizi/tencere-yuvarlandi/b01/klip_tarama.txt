@@ -1,0 +1,13 @@
+Klip kare taraması (3 Ara 2026, avlu-gorsel-denetci; 0,3 sn kareler, geçişler 0,1 sn)
+Genel: Kling işaretleri karakterler arasında taşıyor (taç, atkı, gözlük, çiçek, bıyık), genelde 1–2 sn sonra. Sebep: ortak istem tüm karakterlerin işaretlerini sayıyordu.
+g01: KABUL kt=[0,1.6]
+g02: RET (temiz yalnız 0–0,9; Simit'te taç ve gözlük, Berrin'de çiçek) → durağan
+g03: RET (0,9'dan sonra Berrin'de gözlük; öpüşmeye kayıyor) → durağan
+g03b: KABUL (tüm 5 sn temiz)
+g04: ŞARTLI kt=[0,2.0] (2,1 sn'de Tahsin'e atkı ve taç)
+g05: ŞARTLI kt=[0,1.4] (1,6 sn'de Cemile'ye atkı, bıyık; kapak eriyor)
+g06: ŞARTLI kt=[0,2.0] (2,2 sn'de taç, 2,7'de atkı)
+g07: ŞARTLI kt=[0,1.0] (1,2'den sonra Saniye'de gözlük ve taç)
+g08: ŞARTLI kt=[0,1.4] (1,5'ten sonra Simit'te çiçek ve gözlük)
+g09: ŞARTLI kt=[0,2.6] (2,8'de Kenan'a taç)
+Ders: klip isteminde yalnız sahnedeki karakterin işareti; diğerleri "olumsuz" isteme (klip.py'ye klip başına "olumsuz" alanı eklendi).

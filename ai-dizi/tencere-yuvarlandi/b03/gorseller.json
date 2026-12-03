@@ -1,0 +1,94 @@
+{
+ "not": "Tencere Yuvarlandı b03 'Dolma mı, Sarma mı?'; nano-banana karakter referanslı (uret_sahne.py). b02 dersleri: raf kenarı yazısı, Cemile ikinci kapak, Kenan insan gövdesi.",
+ "stil": "Stylized 3D animated soap-opera scene, cinematic dramatic lighting, expressive adult-drama facial acting (not babyish, not toddler cartoon), glossy realistic food/object textures, big expressive eyes with eyebrows, small arms and legs, Istanbul apartment kitchen at night. Vertical 9:16. No text.",
+ "son": "Keep each character exactly like its reference image (same shape, colors, face and identifying mark). No other characters, no faces on background objects, no humans, no text, no letters, no logos. Plain featureless shelf rims, blank unlabeled jars and lids, no printed marks anywhere. Each character keeps its own object body; no human skin, necks, collars or clothing added. Full-bleed frame, no black bars.",
+ "gorseller": [
+  {
+   "ad": "g01",
+   "refler": [
+    "ref_dilek.jpg",
+    "ref_saniye.jpg"
+   ],
+   "istem": "Explosive action shot on the stove: inside one plain metal cooking pot, Dolma Dilek (a stuffed green bell pepper character with rice peeking from the top and a bright green ribbon bow) and Sarma Saniye (a rolled dark green grape-leaf sarma character with visible veins, a bright purple ribbon bow and narrow scheming eyes) shove each other angrily, the pot lid flies up into the air, grains of rice rain down everywhere in slow motion, steam bursts; sudden dramatic motion, warm stove light."
+  },
+  {
+   "ad": "g02",
+   "refler": [],
+   "istem": "Wide shot of a moonlit wooden kitchen countertop split into two crowds: on the left a crowd of simple faceless tea glasses and spoons with tiny stick arms and no eyes or mouths; on the right a crowd of simple faceless spoons and forks; some hold up blank white paper napkins like protest banners with nothing written on them; tense standoff, dramatic lighting. No main characters."
+  },
+  {
+   "ad": "g03",
+   "refler": [],
+   "istem": "Low angle tense shot on the stovetop: two crowds of simple faceless tea glasses and spoons with tiny stick arms and no eyes or mouths and faceless spoons walk toward each other across the stove; in the center a single plain fork trembles and falls; dramatic shadows, gas burners off. No main characters."
+  },
+  {
+   "ad": "g04",
+   "refler": [
+    "ref_simit.jpg"
+   ],
+   "istem": "Heroic shot: Simit Selim (a golden-brown Turkish simit sesame bagel ring character wearing a red knitted scarf around the lower part of the ring, never over the eyes) leaps into the gap between two crowds of simple faceless tea glasses and spoons, arms spread wide, shouting 'stop!' with a determined face; moonlit countertop, dramatic backlight."
+  },
+  {
+   "ad": "g05",
+   "refler": [
+    "ref_dilek.jpg",
+    "ref_saniye.jpg"
+   ],
+   "istem": "Emotional two-shot on the stove: Dolma Dilek (a stuffed green bell pepper character with rice peeking from the top and a bright green ribbon bow) and Sarma Saniye (a rolled dark green grape-leaf sarma character with visible veins, a bright purple ribbon bow and narrow scheming eyes) stand face to face next to a plain metal pot, the crowd frozen and blurred behind; Dilek's eyes fill with tears, Saniye looks at her with an unreadable expression; soft warm light."
+  },
+  {
+   "ad": "g06",
+   "refler": [
+    "ref_dilek.jpg",
+    "ref_saniye.jpg"
+   ],
+   "istem": "Dolma Dilek (a stuffed green bell pepper character with rice peeking from the top and a bright green ribbon bow) hugs Sarma Saniye (a rolled dark green grape-leaf sarma character with visible veins, a bright purple ribbon bow and narrow scheming eyes) tightly, Dilek crying happy tears with her eyes closed; around them blurred simple faceless tea glasses raise up in celebration; warm golden light."
+  },
+  {
+   "ad": "g06b",
+   "refler": [
+    "ref_simit.jpg"
+   ],
+   "istem": "Celebration shot: Simit Selim (a golden-brown Turkish simit sesame bagel ring character wearing a red knitted scarf around the lower part of the ring, never over the eyes) is lifted up and carried on top of a crowd of simple faceless spoons, he laughs shyly and waves, rice grains and confetti-like sesame seeds in the air; warm golden light, moonlit kitchen."
+  },
+  {
+   "ad": "g07",
+   "refler": [
+    "ref_saniye.jpg",
+    "ref_dilek.jpg"
+   ],
+   "istem": "Close-up over the shoulder: Sarma Saniye (a rolled dark green grape-leaf sarma character with visible veins, a bright purple ribbon bow and narrow scheming eyes) is being hugged by Dolma Dilek (a stuffed green bell pepper character with rice peeking from the top and a bright green ribbon bow) (Dilek seen from behind, only her rice top and green ribbon bow visible), but Saniye's face turns toward the camera: no smile, cold narrowed eyes, staring at someone off-screen; cold moonlight on her face, villain reveal."
+  },
+  {
+   "ad": "g08",
+   "refler": [
+    "ref_berrin.jpg",
+    "ref_cemile.jpg"
+   ],
+   "istem": "Inside a dimly lit refrigerator, the door slightly ajar: Baklava Berrin (a glossy square baklava character with layered golden pastry, green pistachio on top, shiny syrup drops, small gold-leaf tiara on top) peeks out through the gap toward the kitchen with a soft smitten smile; behind her on the shelf Çaydanlık Cemile Hanım (a white enamel Turkish teapot-kettle character with blue flower pattern; her lid IS her blue hairdo bun, only one lid, nothing floating above her head; spout like a nose) sleeps with closed eyes, a small curl of steam from her spout like snoring; cold blue light on the fridge, warm moonlight on Berrin's face."
+  },
+  {
+   "ad": "g09",
+   "refler": [
+    "ref_berrin.jpg"
+   ],
+   "istem": "Baklava Berrin (a glossy square baklava character with layered golden pastry, green pistachio on top, shiny syrup drops, small gold-leaf tiara on top) carefully climbs down from the open refrigerator to the countertop holding onto a long plain white paper napkin hanging like a rope, her tiny feet just touching the countertop; transition from cold blue fridge light above to warm moonlight below, secret escape mood."
+  },
+  {
+   "ad": "g10",
+   "refler": [
+    "ref_simit.jpg",
+    "ref_berrin.jpg"
+   ],
+   "istem": "Romantic moonlit two-shot on the countertop: Simit Selim (a golden-brown Turkish simit sesame bagel ring character wearing a red knitted scarf around the lower part of the ring, never over the eyes) turns around and sees Baklava Berrin (a glossy square baklava character with layered golden pastry, green pistachio on top, shiny syrup drops, small gold-leaf tiara on top) standing before him; they gaze into each other's eyes, a few steps apart, soft silver moonlight from the window, warm soap-opera romance."
+  },
+  {
+   "ad": "g10b",
+   "refler": [
+    "ref_kenan.jpg",
+    "ref_saniye.jpg"
+   ],
+   "istem": "Dark conspiracy shot behind the oven: Kaşar Kenan (a pale yellow kaşar cheese slice character with his own cheese-slice body, thin curled black mustache, half-closed sly eyes) and Sarma Saniye (a rolled dark green grape-leaf sarma character with visible veins, a bright purple ribbon bow and narrow scheming eyes) whisper together in deep shadow, Kenan hands Saniye a small handful of sesame seeds, both smile slyly; a thin red-orange glow from the oven edge on their faces, villain alliance mood."
+  }
+ ]
+}

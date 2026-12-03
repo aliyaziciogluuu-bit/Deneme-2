@@ -122,7 +122,7 @@ def main():
             girdi = {"prompt": k["istem"], "image": resim, "resolution": "720p", "num_frames": 81,
                      "frames_per_second": 16, "interpolate_output": True}
         else:
-            girdi = {"prompt": k["istem"], "start_image": resim, "duration": k.get("sure", 5), "negative_prompt": OLUMSUZ}
+            girdi = {"prompt": k["istem"], "start_image": resim, "duration": k.get("sure", 5), "negative_prompt": k.get("olumsuz", OLUMSUZ)}  # 3 Ara: klip başına isteğe bağlı "olumsuz"
         istek = hedef / f"_{k['ad']}_istek.json"  # görsel verisi komut satırına sığmadığı için dosyadan gönderilir
         istek.write_text(json.dumps({"input": girdi}))
         for bekle in ((15, 30, 60, 90, 0) if t is None else ()):
