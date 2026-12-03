@@ -22,6 +22,9 @@ Her çarşamba kanal sahibi, en çok izlenen 2 uzun videonun ortalama izleme sü
 | 2026-11-19 | Kış kütüphanesi (3 sa) | 51 | 10:28 (%5,8) | ~%20 | ilk 30 sn | 8,9 saat. |
 | 2026-11-19 | Noel kulübesi (1 sa) | ~107 | 7:52 (%13,1) | ~%25 | ilk 30 sn | Trafiğin 76'sı öneri, 4'ü arama. |
 | 2026-11-19 | Kış kulübesi (1 sa) | 86 | 7:17 (%12,1) | ~%22 | ilk 30 sn | Büyük kanalların "Cozy Christmas Living Room" (%31) ve "Cozy Mountain Cabin" (%17) videolarının yanında öneriliyor. |
+| 2026-12-03 (Windsor, 7 gün) | Kış kulübesi (1 sa) | 36 | 28:58 | – | – | Eski 1 saatlikler istikrarlı: ~29 dk. |
+| 2026-12-03 (Windsor, 7 gün) | Noel kulübesi (1 sa) | 33 | 28:55 | – | – | Noel sezonu ile birlikte izleme uzadı (19 Kas: 7:52). |
+| 2026-12-03 (Windsor, 7 gün) | Çatı katı 4K (3 sa) | 15 | 1:47 | – | – | Yeni 4K'lar çok kısa izleniyor (kafe 4K: 5 izlenme, 0:12). Örnek küçük; 8 saatlik ve yazısız açılışlı videolarla karşılaştırılacak. |
 
 ## Küçük resim tıklama oranı (video başına)
 
