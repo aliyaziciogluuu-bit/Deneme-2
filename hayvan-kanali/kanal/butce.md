@@ -79,3 +79,5 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 3 Aralık 12:27 (Replicate ekranı): Aralık gerçek kullanım **53,97 * (11:18'den beri +12,68 $: fare ≈4,9 $ + model testi + Tezgâh TV oturumu). Kanal sahibi **50 $ kredi yükledi** → kalan kredi 50,00 $. Aralık tavanı (60 $) için kalan ≈6 $ — tavanın yükseltilip yükseltilmediği kanal sahibine soruldu.
 - 3 Aralık: KARAR (kanal sahibi): Aralık tavanı **100 * (iki kanal ortak). Kalan ≈46 $ (100 − 53,97). Kredi 50 $.
 - 3 Aralık: z7-dil-demir: nano-banana-pro 2K 19 görsel (tur 1 11 + tur 2 8, + 1 düzenleme) ≈ 2,8 $ (fiyat tahmini; panelden teyit) + Veo 3.1 4 sn 1080p (RET, dil direkten ayrıldı; fiyat panelden) + Kling 11 klip 3,85 $ (s5b güvenlik filtresi, ücretsiz) + seslendirme → tahmini ≈ 8–9 $.
+
+- 3 Ara akşam: Tezgâh TV projesi kanal sahibince iptal edildi; Tezgâh harcaması durdu, Aralık bütçesinin ($100) kalanı yalnız Avludaki Komşular'ın. Tezgâh araç düzeltmeleri (klip başına olumsuz istem, ara_cumle, dizi beyan/imza) a019b7c ile alındı; varsayılan davranış değişmedi.
