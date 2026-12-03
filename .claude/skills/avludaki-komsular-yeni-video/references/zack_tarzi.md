@@ -56,7 +56,7 @@ Kanıt: Instagram'da "Göz sapında parazit titriyor!" (şok edici gizli gerçek
 - 6–7 görsel × 2 aday ≈ 0,8 $
 - 10–12 Kling klibi (bazıları paylaşılan 10 sn klip) ≈ 3,5–4 $
 - Kontext düzeltmeleri ≈ 0,1 $
-- **Toplam ≈ 4,5–5 $.** Aylık 60 $ tavanıyla ayda ≈ 12 Zack Shorts çıkar. Daha fazlası kanal sahibinin bütçe kararıdır.
+- **Toplam ≈ 4,5–5 $.** Aralık tavanı 100 $ (3 Ara kararı, iki kanal ortak). Daha fazlası kanal sahibinin bütçe kararıdır.
 
 ## Denetim sırası
 1. Senaryo, `metin_kontrol`, bilgi kontrolü ONAY.
