@@ -25,6 +25,28 @@
    "n": 1,
    "gorseller": [
     {
+     "gorsel": "s4a",
+     "klip": "s4a",
+     "kt": [
+      0,
+      1.9
+     ]
+    },
+    {
+     "gorsel": "s4b",
+     "klip": "s4b",
+     "kt": [
+      0,
+      1.2
+     ]
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
      "gorsel": "s2a",
      "klip": "s2a",
      "kt": [
@@ -52,28 +74,6 @@
      "kt": [
       0,
       4.2
-     ]
-    }
-   ],
-   "kesme": true
-  },
-  {
-   "n": 1,
-   "gorseller": [
-    {
-     "gorsel": "s4a",
-     "klip": "s4a",
-     "kt": [
-      0,
-      1.9
-     ]
-    },
-    {
-     "gorsel": "s4b",
-     "klip": "s4b",
-     "kt": [
-      0,
-      1.2
      ]
     }
    ],

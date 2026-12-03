@@ -18,7 +18,7 @@
  ],
  "muzik": "lyria_gerilim",
  "ilk_kare": "Karlı köy avlusunda güneşli parlak gün: adamın dili buzlu metal direğe yapışmış, gözleri faltaşı gibi kameraya bakıyor, Karamel yanında havlıyor; kapak SAKIN / YALAMA!",
- "kapsam": "Kaynaklar: Live Science (Life's Little Mysteries) ve Cornell eCommons BEE 4530 öğrenci çalışması özeti (yerel kopyalar 3 Ara 2026). Sayı söylenmez; −5 °C ve '400 kat' içerikte yok. Kan/yara gösterilmez. Köpek dili hakkında iddia yok; Karamel tanık. Kurum adı ve telefon yok; genel 'acil yardım' ifadesi açıklamada. Tur 2 (bilgi kontrol RET düzeltmeleri): c1 'yapışabilir', öğrenci modeli konuşmadan çıkıp açıklamaya ('öğrenciler … sonucuna vardı'), 'kime başvur' cümlesi konuşmada, 'genellikle' kaldırıldı, künyeler tam, Karamel imasız.",
+ "kapsam": "Kaynaklar: Live Science (Life's Little Mysteries) ve Cornell eCommons BEE 4530 öğrenci çalışması özeti (yerel kopyalar 3 Ara 2026). Sayı söylenmez; −5 °C ve '400 kat' içerikte yok. Kan/yara gösterilmez. Köpek dili hakkında iddia yok; Karamel tanık. Kurum adı ve telefon yok; genel 'acil yardım' ifadesi açıklamada. Tur 2 (bilgi kontrol RET düzeltmeleri): c1 'yapışabilir', öğrenci modeli konuşmadan çıkıp açıklamaya ('öğrenciler … sonucuna vardı'), 'kime başvur' cümlesi konuşmada, 'genellikle' kaldırıldı, künyeler tam, Karamel imasız. Tur 3 (3 Ara, YouTube tutma eğrisi dersi): c4 'Sert çekersen…' 2. sıraya alındı (içerik aynı, yalnız sıra).",
  "etiketler": [
   "dil direğe yapıştı",
   "demir direk",
@@ -44,6 +44,10 @@
      "dayanak": "Live Science, Will Your Tongue Really Stick to a Frozen Flagpole?: «Your tongue will be joined to the pole» ; Cornell eCommons, Accidental Freezing of the Tongue to Metal Poles (BEE 4530 öğrenci çalışması, 2000): «below -5 deg. C the tongue will freeze before it can be removed.»"
     },
     {
+     "yazi": "Sert çekersen dilinin bir parçası direkte kalabilir.",
+     "dayanak": "Live Science, Will Your Tongue Really Stick to a Frozen Flagpole?: «'Maybe if I just pull hard it will come off.' Yes, it will — a piece of your tongue, that is.»"
+    },
+    {
      "yazi": "Çünkü metal, dilinin ısısını vücudundan hızlı çalar.",
      "dayanak": "Live Science, Will Your Tongue Really Stick to a Frozen Flagpole?: «The metal is a much better conductor than your tongue … The metal takes heat faster than your body can replenish it.»",
      "grafik": {
@@ -55,10 +59,6 @@
     {
      "yazi": "Dilindeki ıslaklık donar; buz, dili direğe kilitler.",
      "dayanak": "Live Science, Will Your Tongue Really Stick to a Frozen Flagpole?: «the moisture on your tongue is robbed of heat … Water freezes inside tiny pores and surface irregularities on your tongue and the pole. You're stuck.»"
-    },
-    {
-     "yazi": "Sert çekersen dilinin bir parçası direkte kalabilir.",
-     "dayanak": "Live Science, Will Your Tongue Really Stick to a Frozen Flagpole?: «'Maybe if I just pull hard it will come off.' Yes, it will — a piece of your tongue, that is.»"
     },
     {
      "yazi": "Çekme; değdiği yere sıcak değil, ılık su dök.",

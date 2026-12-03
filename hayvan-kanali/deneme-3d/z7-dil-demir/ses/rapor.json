@@ -7,24 +7,24 @@
   "uygun": true
  },
  "001": {
+  "yazi": "Sert çekersen dilinin bir parçası direkte kalabilir.",
+  "duyulan": "Sert çekersen dilinin bir parçası direkte kalabilir.",
+  "hata": 0,
+  "sure": 2.94,
+  "uygun": true
+ },
+ "002": {
   "yazi": "Çünkü metal, dilinin ısısını vücudundan hızlı çalar.",
   "duyulan": "Çünkü metal dilinin ısısını vücudundan hızlı çalar.",
   "hata": 0,
   "sure": 3.31,
   "uygun": true
  },
- "002": {
+ "003": {
   "yazi": "Dilindeki ıslaklık donar; buz, dili direğe kilitler.",
   "duyulan": "Dilindeki ıslaklık donar, buz, dili direğe kilitler.",
   "hata": 0,
   "sure": 3.94,
-  "uygun": true
- },
- "003": {
-  "yazi": "Sert çekersen dilinin bir parçası direkte kalabilir.",
-  "duyulan": "Sert çekersen dilinin bir parçası direkte kalabilir.",
-  "hata": 0,
-  "sure": 2.94,
   "uygun": true
  },
  "004": {

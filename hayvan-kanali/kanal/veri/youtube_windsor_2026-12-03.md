@@ -18,3 +18,13 @@ Not: YouTube Analytics 2–3 gün gecikmeli; 1–3 Ara yayınları (kedi dili Za
 1. **Tavan konudan bağımsız:** 9 farklı konu 958–1.468 bandında durdu. Bu YouTube'un ilk deneme kitlesi (~1.000–1.500). Hiçbir Shorts bir sonraki dağıtım dalgasına geçmedi.
 2. **Geçiş kapısı "kalma" oranı:** bizimkiler %29–49. Ortalama izleme %68,7 olan kirpi bile kalma %29 ile takıldı → izleyen sonuna kadar izliyor ama **çoğu ilk 1–2 saniyede kaydırıyor.** Sorun video gövdesi değil, **ilk kare + ilk 1 saniye**.
 3. Hedef: kalma ≥ %60–70 (tavanı kıran Shorts'larda tipik). z4 (karbonmonoksit) sonrası açılış kuralları bunu ölçecek ilk videolar; 6–7 Ara yayınları Windsor'dan 9–10 Ara'da okunacak.
+
+## Tutma eğrisi (Windsor audience retention, 3 Shorts)
+| Shorts (uzunluk) | %10 nokta | %30 nokta | %40 nokta | Göreli tutma (benzer uzunlukla, 0–1) en dip |
+|---|---|---|---|---|
+| Göz kırpıyorsa (~31 sn) | 1,08 | 0,80 | 0,67 | 0,22 (≈ 9–12. sn) |
+| Yarasa kanla (~47 sn) | 1,03 | 0,47 | 0,45 | 0,15 (≈ 5–9. sn) |
+| Kirpi dikeni (~46 sn) | 1,24 | 0,78 | 0,64 | 0,46 (≈ 5–8. sn) |
+(1'in üstü = tekrar izleme.)
+
+**İkinci sızıntı: 5–13. saniye.** İlk saniyeyi geçen izleyici, kanca cevaplanıp açıklama başladığı anda kopuyor. Kural (zack_tarzi.md'ye eklendi): kancadan hemen sonra (2–4. sn) en çarpıcı ikinci bilgi / tehlikenin tırmanması; açıklama ondan sonra; cevap ve çözüm sona. İlk uygulama: z7 (c4 → 2. sıra).

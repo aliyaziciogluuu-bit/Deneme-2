@@ -113,3 +113,10 @@ Aynı imza sahnesi (z4 s7a, Karamel kafa yatırma) dört yolla üretildi (`denem
 - **Göz teması:** ilk karede kameraya bakan bir göz (Karamel ya da adam) ya da çarpıcı nesne yakın planı; yüz kapak yazısının altında kalır (ilk çekimde göz y ≥ 0,32).
 - **İlk cümle ≤ 6 kelime** ve cevabın yalnız yarısını verir (merak boşluğu).
 - Uygulandı: kalp kurdu artık solucanlı kalple açılıyor; karbonmonoksit açılışı aydınlatıldı.
+
+## Veri döngüsü ve "ikinci kanca" kuralı (3 Ara, Windsor YouTube verisi)
+- Kanalın 9 Shorts'u konudan bağımsız 958–1.468 görüntülemede durdu (ilk deneme kitlesi); kalma oranı (engaged/views) %29–49. Tavanı kıran Shorts'larda tipik %60–70.
+- Tutma eğrisi: büyük kopuş **5–13. saniye** (kanca bitip açıklama başlayınca). Göreli tutma bu aralıkta 0,15–0,46.
+- KURAL: 2. cümle (2–4. sn) açıklama değil, **tehlikeyi tırmandıran en çarpıcı ikinci bilgi** olur ("Sert çekersen dilinin bir parçası direkte kalabilir"). "Çünkü…" açıklaması 3. cümleden sonra. Çözüm ve döngü sonda.
+- KURAL: her video yayından 3 gün sonra Windsor'dan (youtube connector, account 124319) views, engaged_views, average_view_percentage ve audience_watch_ratio/relative_retention_performance çekilir; kopuş saniyesi cümleye eşlenir, bir sonraki videoda o nokta değiştirilir, sonuç kanal/veri/'ye yazılır. Ekran görüntüsü beklenmez.
+- Veo 3.1 dersi (z7): kilitli başlangıç/bitiş karesine rağmen "dil direğe yapışık kalsın" kısıtını bozdu (dil 0,5–3 sn arası ayrıldı). Fiziksel temas gereken sahnede Kling + end_image.
