@@ -36,3 +36,15 @@ Kanal sahibi onaylarsa: bilgisayardaki Claude'a "dördüncü komut" (kanal/pc_ko
 
 ## KARAR (3 Ara akşam, kanal sahibi: "çözümlerin hepsini yapalım")
 Windsor kitle teşhisi sonrası tam seyreltme: dördüncü komut + altıncı komut (kanal/pc_komutu.md). Aralık'ta kalan: 12:00 uzun video Shorts'ları, 16:00 Zack, 18:00 uzun videolar → günde en fazla 3. Eski tarz 40 Shorts Ocak'a park edildi (2–27 Oca); 9 Ara A/B verisinden sonra Ocak'ta yayınlanıp yayınlanmayacağına karar verilecek. Ücretli tanıtım yok (abone kalitesi ve kalma oranı nedeniyle).
+
+## KARAR (3 Ara ~18:40, kanal sahibi: "test videolarını öne çeksek, vakit kaybetmesek") — YENİ ZACK SIRASI (16:00)
+| Gün | Video | Kural | Süre |
+|---|---|---|---|
+| Cum 4 Ara | Dil–direk (z7) | yeni (ikinci kanca + bekleme sözü) | 25 sn |
+| Cmt 5 Ara | Karbonmonoksit (z4) | yeni açılış | 23 sn |
+| Paz 6 Ara | Fare pisliği (z5) | yeni açılış | 26 sn |
+| Pzt 7 Ara | Kene (z3) | eski (kontrol) | 33 sn |
+| Sal 8 Ara | Kalp kurdu (z2) | eski | 32 sn |
+| Çar 9 Ara | Çikolata (z1) | eski — zaten yüklü, 4 Ara → 9 Ara 16:00 tarih değişikliği | 28 sn |
+Ölçüm: her video ~24 saat sonra Studio "izlemeye devam" ekran görüntüsü (kanal sahibi) + 2–3 gün sonra Windsor eğrisi. İlk karar 6 Ara (dil–direk 48 sa verisi).
+TikTok/IG akşam: 4 Ara dil–direk, 5 Ara karbonmonoksit, 6 Ara fare.
