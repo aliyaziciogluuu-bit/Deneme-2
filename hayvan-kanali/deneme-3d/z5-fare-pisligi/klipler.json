@@ -1,0 +1,82 @@
+{
+ "model": "kling",
+ "klipler": [
+  {
+   "ad": "s1a",
+   "gorsel": "s1a",
+   "sure": 5,
+   "istem": "Sudden fast motion in the first second: the man sweeps hard, a dust cloud bursts up with glowing green particles swirling toward his face, the dog barks and jumps back; quick camera push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no text."
+  },
+  {
+   "ad": "s1b",
+   "gorsel": "s1b",
+   "sure": 5,
+   "istem": "The broom bristles sweep through the droppings in slow motion, a burst of dust and glowing green droplets flies up into the air. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no text.",
+   "bitis": "yok"
+  },
+  {
+   "ad": "s2a",
+   "gorsel": "s2a",
+   "sure": 5,
+   "istem": "The mouse sniffs the air, twitches its whiskers and scurries a little, then freezes and looks at the camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no text."
+  },
+  {
+   "ad": "s2b",
+   "gorsel": "s2b",
+   "sure": 5,
+   "istem": "The droplet floats and slowly rotates, the glowing virus particles inside drift and pulse. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no text."
+  },
+  {
+   "ad": "s3a",
+   "gorsel": "s3a",
+   "sure": 5,
+   "istem": "The man breathes in slowly, the glowing green particles drift into his nose; slow camera push-in on his face. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no text."
+  },
+  {
+   "ad": "s3b",
+   "gorsel": "s3b",
+   "sure": 5,
+   "istem": "The glowing green virus particles flow down the windpipe and spread into the lungs. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no text.",
+   "bitis": "yok"
+  },
+  {
+   "ad": "s4a",
+   "gorsel": "s4a",
+   "sure": 5,
+   "istem": "The virus particles attack the lungs, red inflamed spots spread across the lung tissue. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no text.",
+   "bitis": "yok"
+  },
+  {
+   "ad": "s4b",
+   "gorsel": "s4b",
+   "sure": 5,
+   "istem": "The virus particles attack the kidneys, the kidneys pulse and darken with inflammation. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no text.",
+   "bitis": "yok"
+  },
+  {
+   "ad": "s5a",
+   "gorsel": "s5a",
+   "sure": 5,
+   "istem": "The man shivers under the blanket and rubs his aching back, the dog nudges him gently and whines. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no text."
+  },
+  {
+   "ad": "s6a",
+   "gorsel": "s6a",
+   "sure": 5,
+   "istem": "The man sprays the droppings with disinfectant until they are very wet, then waits, the dog watches from the doorway. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no text."
+  },
+  {
+   "ad": "s6b",
+   "gorsel": "s6b",
+   "sure": 5,
+   "istem": "The gloved hands drop the used paper towel into the covered bin and close the lid firmly. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no text.",
+   "bitis": "yok"
+  },
+  {
+   "ad": "s7a",
+   "gorsel": "s7a",
+   "sure": 5,
+   "istem": "The dog lies on the broom, tilts its head to the side with a guilty funny look, ears floppy, the man laughs in the background. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no text."
+  }
+ ]
+}

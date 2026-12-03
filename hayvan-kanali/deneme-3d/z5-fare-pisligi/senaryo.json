@@ -1,0 +1,126 @@
+{
+ "dikey": true,
+ "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.77,
+ "glitch": true,
+ "muzik_db": -25,
+ "tur": "bilim",
+ "ses_adi": "Puck",
+ "uslup": "Highly energetic viral animated science Shorts storyteller speaking native Istanbul Turkish: young male voice, genuinely excited and amazed, like telling a friend the coolest fact he just learned; lively upbeat fast pace (about 2.5 words per second), rising excitement on every reveal, strong emphasis on key words, tiny suspense pause right before each surprising fact, big playful energy on the final question, smiling voice, natural and conversational, not shouting, not robotic",
+ "seri": "karamelinmaceralari",
+ "karakter": "Karamel ve sahibi (z2/z3 ile aynı referanslar)",
+ "baslik": "Fare Pisliğini Sakın Süpürme! 🐭 #shorts",
+ "kanca": [
+  "SAKIN",
+  "SÜPÜRME!"
+ ],
+ "muzik": "lyria_gerilim",
+ "ilk_kare": "Kilerde adam fare pisliğini süpürüyor, parlayan virüs parçacıkları yüzüne doğru yükseliyor, Karamel havlıyor; kapak SAKIN / SÜPÜRME!",
+ "kapsam": "Kaynaklar: CDC Clean Up After Rodents, CDC Preventing Hantavirus, CDC About Hantavirus (yerel kopyalar 3 Ara 2026). Tür/bölge (Türkiye'deki tipler) ve tedavi ayrıntısı yok; 'türüne göre akciğer ya da böbrek' genel ifadesi. Kış/ev iddiası yok (kaynak yok). Güvenlik videoda tek cümle (eldiven, dezenfektanla ıslat, 5 dk bekle, kâğıtla sil); havalandırma, el yıkama, belirti varsa hekim açıklamada. Kurum adı ve telefon içerikte yok.",
+ "etiketler": [
+  "fare pisliği",
+  "hantavirüs",
+  "fare pisliği nasıl temizlenir",
+  "fare",
+  "fare zehirlenmesi",
+  "ev temizliği",
+  "sağlık",
+  "shorts"
+ ],
+ "aciklama": "Fare pisliğini neden süpürmemelisin? Süpürünce havaya ne karışır?\n\nBazı fareler hantavirüs taşır; virüs idrarlarında, dışkılarında ve tükürüklerinde bulunabilir. Taze idrar, dışkı ya da yuva malzemesi süpürülür veya elektrik süpürgesiyle çekilirse virüs içeren minik damlacıklar havaya karışabilir; o havayı soluyan kişi enfekte olabilir. Hantavirüsler türüne göre akciğerleri ya da böbrekleri etkileyen ağır hastalıklara yol açabilir; belirtiler temastan haftalar sonra bile ortaya çıkabilir.\n\nGüvenli temizlik: temizlemeden önce kapı ve pencereleri 30 dakika açık bırak ve o sırada ortamdan uzak dur. Lastik ya da plastik eldiven tak. İdrar ve pislikleri dezenfektanla iyice ıslat, 5 dakika (ya da ürün etiketindeki süre kadar) beklet, sonra kâğıt havluyla sil ve kapaklı çöpe at. Eldivenleri çıkarmadan önce sabunlu suyla yıka, çıkardıktan sonra ellerini sabun ve ılık suyla yıka. Asla süpürme ya da elektrik süpürgesiyle çekme. Fareyle temas sonrası ateş, kas ağrısı ya da nefes darlığı olursa bir sağlık kuruluşuna başvur ve temas olduğunu söyle.\n\nBilgiler ABD'deki CDC rehberlerine dayanır.\n\nEvinde fare gören bir arkadaşına gönder 🙏\n\n#shorts #fare #hantavirüs #temizlik #karamelinmaceralari #avludakikomşular",
+ "kaynaklar": [
+  "CDC, Clean Up After Rodents: https://www.cdc.gov/healthy-pets/rodent-control/clean-up.html",
+  "CDC, Preventing Hantavirus: https://www.cdc.gov/hantavirus/prevention/index.html",
+  "CDC, About Hantavirus: https://www.cdc.gov/hantavirus/about/index.html"
+ ],
+ "sabit_yorum": "Evinde hiç fare pisliği gördün mü, ne yaptın? Yaz 🐭 Süpürme: eldiven tak, dezenfektanla ıslat, 5 dakika beklet, kâğıtla sil; sonra ellerini yıka. Bir sonraki videoda neyi merak ediyorsun? Yaz, Karamel'le anlatalım 🐶 Evinde fare gören bir arkadaşına gönder 🙏",
+ "sahneler": [
+  {
+   "ad": "Fare pisliği",
+   "cumleler": [
+    {
+     "yazi": "Çünkü fare pisliği süpürülünce, virüslü minik damlacıklar havaya karışabilir.",
+     "dayanak": "CDC (Clean Up After Rodents): «Don't vacuum or sweep rodent urine, droppings, or nesting materials. This can cause tiny droplets containing viruses to get into the air.»",
+     "sfx": [
+      {
+       "ad": "freesound/fircalama.mp3",
+       "t": 0.0,
+       "db": -16,
+       "sure": 1.5
+      }
+     ]
+    },
+    {
+     "yazi": "Bazı fareler hantavirüs taşır; idrarında ve dışkısında bulunabilir.",
+     "dayanak": "CDC (About Hantavirus): «People get hantavirus from contact with rodents like rats and mice, especially when exposed to their urine, droppings, and saliva.»",
+     "sfx": [
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 0.0,
+       "db": -20,
+       "sure": 1.0
+      }
+     ]
+    },
+    {
+     "yazi": "O havayı solursan virüs vücuduna girebilir.",
+     "dayanak": "CDC (Preventing Hantavirus): «When fresh urine, droppings, or nesting materials of an infected rodent are stirred up, the virus can get into the air. You can become infected with the virus by breathing in the contaminated air.»",
+     "sfx": [
+      {
+       "ad": "freesound/kopek_soluma.mp3",
+       "t": 0.2,
+       "db": -22,
+       "sure": 1.5
+      }
+     ]
+    },
+    {
+     "yazi": "Türüne göre akciğerlere ya da böbreklere saldırabilir.",
+     "dayanak": "CDC (About Hantavirus): «HPS is a severe and potentially deadly disease that affects the lungs.» ; «HFRS is a severe and sometimes deadly disease that affects the kidneys.» ; CDC (Preventing Hantavirus): «Hantaviruses can cause serious illness that affects your lungs and kidneys.»",
+     "grafik": {
+      "metin": "AKCİĞER • BÖBREK",
+      "renk": "sari",
+      "sure": 2.5
+     },
+     "sfx": [
+      {
+       "ad": "freesound/kalp_atisi.mp3",
+       "t": 0.0,
+       "db": -21,
+       "sure": 2.5
+      }
+     ]
+    },
+    {
+     "yazi": "Belirtiler haftalar sonra bile çıkabilir.",
+     "dayanak": "CDC (About Hantavirus): «Symptoms of HPS usually start to show 1 to 8 weeks after contact with an infected rodent.» ; «Symptoms of HFRS usually develop within 1 to 2 weeks after exposure. In rare cases, they may take up to 8 weeks to develop.»"
+    },
+    {
+     "yazi": "Eldiven tak, dezenfektanla ıslat, beş dakika bekle, kâğıtla sil.",
+     "dayanak": "CDC (Clean Up After Rodents): «Step 1: Put on rubber or plastic gloves. Step 2: Spray urine and droppings with bleach solution or an EPA-registered disinfectant until very wet. Let it soak for 5 minutes … Step 3: Use paper towels to wipe up the urine or droppings and cleaning product.»",
+     "grafik": {
+      "metin": "ISLAT, SONRA SİL",
+      "renk": "yesil",
+      "isaret": "onay",
+      "y": 0.12,
+      "olcek": 0.75,
+      "sure": 2.5
+     }
+    },
+    {
+     "yazi": "Karamel süpürgeyi saklamış bile; yani sakın süpürme!",
+     "dayanak": "Espri + döngü sonu (c1 'Çünkü…' ile başa bağlanır); tavsiye CDC (Clean Up After Rodents): «Don't vacuum or sweep…»",
+     "sfx": [
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 1.6,
+       "db": -21,
+       "sure": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
