@@ -208,7 +208,8 @@ Sonunda 4–31 Aralık arası HER GÜNÜN planlı yayın listesi (saatleriyle; g
 ## SEKİZİNCİ KOMUT (3 Ara gece — yedincide yapılamayan Zack yüklemeleri + kırlangıç kontrolü)
 ```
 YouTube Studio (masaüstü), kanal Avludaki Komşular, İstanbul saati. YASAK: silme, "Şimdi yayınla", yayındaki videoların tarihine dokunma. Yalnız aşağıdaki 4 YENİ yükleme.
-Dosyalar İndirilenler klasöründe. Önce 4 videonun da kanalda (Planlandı + Yayınlandı) OLMADIĞINI başlıktan ara; varsa yükleme yapma, yalnız tarihini aşağıdaki gibi yap.
+HAZIRLIK: Google Drive → Avludaki Komşular → teslim → "zack-4-8-aralik" klasöründeki 4 alt klasörü (1-karbonmonoksit 13 dosya, 2-fare 11, 3-kene 13, 4-kalp-kurdu 14) ayrı ayrı İndirilenler\zack\<klasör adı> içine indir (zip gelirse aç). Her klasörde: powershell -ExecutionPolicy Bypass -File BIRLESTIR.ps1 → "<ad>_video.mp4 TAMAM" görmeden o videoyu YÜKLEME. Aşağıdaki dosya adları bu klasörlerdedir.
+Önce 4 videonun da kanalda (Planlandı + Yayınlandı) OLMADIĞINI başlıktan ara; varsa yükleme yapma, yalnız tarihini aşağıdaki gibi yap.
 Her yüklemede: başlık/açıklama/etiketler ilgili _yukleme.txt'den (BAŞLIK, AÇIKLAMA, ETİKETLER bölümleri; SABİT YORUM bölümünü açıklamaya KOYMA). Kitle: "Hayır, çocuklar için yapılmadı". Değiştirilmiş/sentetik içerik: EVET. Küçük resim yükleme seçeneği varsa _kapak.jpg (varsa). Görünürlük → Planla.
  1) karbonmonoksit_video.mp4 + karbonmonoksit_yukleme.txt + karbonmonoksit_kapak.jpg → 4 Ara 2026 16:00
  2) fare_video.mp4 + fare_yukleme.txt + fare_kapak.jpg → 5 Ara 2026 16:00
