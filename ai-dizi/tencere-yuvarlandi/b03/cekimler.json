@@ -1,16 +1,12 @@
 {
- "not": "3 Ara: tam hareketli. g03 RET (durma kuralı) → savaş repliği g02 klibinin sonuyla. Tekrar kullanılan klipler için klip_bol.py.",
+ "not": "3 Ara: tam hareketli. g03 RET (durma kuralı) → savaş repliği g02 klibinin sonuyla. Tekrar kullanılan klipler için klip_bol.py. g01 2,5 sn sonrası kapak çöreğe dönüşüyor → kullanılmadı.",
  "cekimler": [
   {
    "n": 1,
    "gorseller": [
     {
      "gorsel": "g01",
-     "klip": "g01",
-     "kt": [
-      0,
-      1.3
-     ]
+     "klip": "g01__0_1p3"
     }
    ]
   },
@@ -20,33 +16,7 @@
    "gorseller": [
     {
      "gorsel": "g01",
-     "klip": "g01",
-     "kt": [
-      1.3,
-      2.7
-     ]
-    }
-   ]
-  },
-  {
-   "n": 1,
-   "kesme": true,
-   "gorseller": [
-    {
-     "gorsel": "g01",
-     "klip": "g01",
-     "kt": [
-      2.7,
-      4.95
-     ]
-    },
-    {
-     "gorsel": "g02",
-     "klip": "g02",
-     "kt": [
-      0,
-      3.2
-     ]
+     "klip": "g01__1p3_2p4"
     }
    ]
   },
@@ -58,8 +28,8 @@
      "gorsel": "g02",
      "klip": "g02",
      "kt": [
-      3.2,
-      4.95
+      0,
+      4.0
      ]
     }
    ]
@@ -70,11 +40,17 @@
    "gorseller": [
     {
      "gorsel": "g04",
-     "klip": "g04",
-     "kt": [
-      0,
-      2.8
-     ]
+     "klip": "g04__0_1p5"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g04",
+     "klip": "g04__1p5_4p4"
     }
    ]
   },
@@ -148,11 +124,7 @@
     },
     {
      "gorsel": "g09",
-     "klip": "g09",
-     "kt": [
-      0,
-      2.2
-     ]
+     "klip": "g09__0_2p2"
     }
    ]
   },
@@ -162,11 +134,7 @@
    "gorseller": [
     {
      "gorsel": "g09",
-     "klip": "g09",
-     "kt": [
-      2.2,
-      3.0
-     ]
+     "klip": "g09__2p2_3"
     }
    ]
   },
@@ -184,11 +152,7 @@
     },
     {
      "gorsel": "g10b",
-     "klip": "g10b",
-     "kt": [
-      0,
-      2.7
-     ]
+     "klip": "g10b__0_2p7"
     }
    ]
   },
@@ -198,11 +162,7 @@
    "gorseller": [
     {
      "gorsel": "g10b",
-     "klip": "g10b",
-     "kt": [
-      2.7,
-      3.9
-     ]
+     "klip": "g10b__2p7_3p9"
     }
    ]
   },
@@ -212,11 +172,7 @@
    "gorseller": [
     {
      "gorsel": "g10b",
-     "klip": "g10b",
-     "kt": [
-      3.9,
-      4.95
-     ]
+     "klip": "g10b__3p9_4p95"
     }
    ]
   }
