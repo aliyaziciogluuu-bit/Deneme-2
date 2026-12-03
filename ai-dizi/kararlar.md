@@ -10,3 +10,4 @@
 - 2 Aralık 2026: Logo A seçildi (dramatik çaydanlık). Dosya: ai-dizi/marka/tezgahtv_logo_A.jpg
 - 2 Aralık 2026: Tutamaç @tezgahtvdizi. Logo A ve kapak yüklendi; kapak telefon görünür şeridine göre yeniden düzenlendi. Kanal açıklaması taslağı: ai-dizi/marka/kanal_aciklamasi.txt
 - 2 Aralık 2026: İlk dizinin adı **Tencere Yuvarlandı** (kanal sahibi kararı). Pilot zamanı henüz kararsız.
+- 3 Aralık 2026: TikTok hesabı açıldı: Tezgâh TV, kullanıcı adı @tezgh.tv (harf eksik; @tezgahtvdizi önerildi).

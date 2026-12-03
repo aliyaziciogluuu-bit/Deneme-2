@@ -22,5 +22,13 @@
   "sure": 1.16,
   "uygun": true,
   "tek_basina": true
+ },
+ "003": {
+  "yazi": "Şerbetim dağıldı ama, iyiyim.",
+  "duyulan": "Şarbetim dağıldı ama, iyiyim.",
+  "hata": 1,
+  "sure": 2.26,
+  "uygun": false,
+  "tek_basina": true
  }
 }
