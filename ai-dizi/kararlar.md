@@ -12,3 +12,4 @@
 - 2 Aralık 2026: İlk dizinin adı **Tencere Yuvarlandı** (kanal sahibi kararı). Pilot zamanı henüz kararsız.
 - 3 Aralık 2026: TikTok hesabı açıldı: Tezgâh TV, kullanıcı adı @tezgh.tv (harf eksik; @tezgahtvdizi önerildi).
 - 3 Aralık 2026: Tezgâh TV için ayrı oturum açıldı ("Tezgâh TV – Tencere Yuvarlandı", dal: tezgah-tv). Bu oturum b01 kliplerini bitirip devredecek; sonrası yeni oturumda.
+- 3 Aralık 2026: 2. sürüm (diyalog ağırlıklı, sabit mutfak, 35–39 sn) üç bölüm tamam. Kanal sahibi Bölüm 1'i TikTok'ta yayınladı (3 Ara, öğleden sonra). Plan: Bölüm 2 → 4 Ara akşam, Bölüm 3 → 5 Ara akşam. 48 saat sonra TikTok analiz ekranı istenecek (hedef: %70 izlemeye devam).
