@@ -1,0 +1,240 @@
+{
+ "bolum": 3,
+ "kanca": [
+  "MUTFAK İKİYE",
+  "BÖLÜNDÜ!"
+ ],
+ "baslik": "Mutfak İkiye Bölündü! Dolma mı Sarma mı? 🔥 | Tencere Yuvarlandı Bölüm 3 #shorts",
+ "etiketler": [
+  "tencere yuvarlandı",
+  "yapay zeka dizi",
+  "mutfak dizisi",
+  "komik dizi",
+  "türk dizisi",
+  "dolma",
+  "sarma",
+  "kardeş kavgası",
+  "shorts"
+ ],
+ "sabit_yorum": "Tartışma burada bitsin: DOLMA mı SARMA mı? 🫑🍃 Tek kelime yaz! Bölüm 4 yarın gece 🔥",
+ "aciklama": "Kırk yıllık soru yine patladı: dolma mı, sarma mı? Dolma Dilek ile Sarma Saniye'nin kavgası bütün mutfağı ikiye böldü. Araya giren Simit Selim mahallenin kahramanı oldu… ama her kahramanın bir kıskananı olur. O gece Baklava Berrin kuralları çiğnedi; fırının arkasında ise biri tuzak kuruyordu.\n\n🎬 Tencere Yuvarlandı — Bölüm 3: Dolma mı, Sarma mı?\n👉 Bölüm 4 yarın gece. Abone ol, bildirimleri aç!\n💬 Sen hangi taraftasın: dolma mı, sarma mı? Yorumlara yaz!\n\nTüm karakterler, hikâyeler ve görüntüler yapay zekâ ile üretilmiş özgün kurgudur; gerçek kişi ya da kurumlarla ilgisi yoktur.\n\n#tencereyuvarlandı #yapayzekadizi #mutfakdizisi #shorts",
+ "sahneler": [
+  {
+   "ad": "s01",
+   "mekan": "ocak",
+   "kimler": [
+    "dilek",
+    "saniye"
+   ],
+   "istem": "Explosive shot on the stove: inside the metal pot Dilek and Saniye shove each other angrily face to face, the pot lid flies up, rice grains rain down, steam bursts.",
+   "eylem": "In the first second Dilek and Saniye shove each other and scream in each other's faces inside the pot, rice grains fly, steam bursts. The pot lid stays a plain metal lid.",
+   "replikler": [
+    [
+     "dilek",
+     "Ben dolmayım!",
+     "Young furious Turkish woman screaming in a sibling fight, very loud, native Istanbul Turkish",
+     {
+      "sfx": [
+       {
+        "ad": "freesound/whoosh_vurus.mp3",
+        "t": 0.0,
+        "db": -16,
+        "sure": 1.0
+       }
+      ]
+     }
+    ],
+    [
+     "saniye",
+     "Sen sarmasın!",
+     "Young cunning Turkish woman screaming back, sharp and loud, native Istanbul Turkish"
+    ]
+   ]
+  },
+  {
+   "ad": "s02",
+   "mekan": "mutfak",
+   "kimler": [
+    "tahsin"
+   ],
+   "istem": "Wide shot of the countertop split into two faceless crowds: plain tea glasses on the left, plain spoons on the right, some holding blank white napkins like banners; Tahsin in his jar at the front edge watching and shaking his head.",
+   "eylem": "The faceless glasses and spoons wave blank napkins and stomp angrily; in front Tahsin shakes his head and comments wryly. All glasses and spoons stay faceless.",
+   "replikler": [
+    [
+     "tahsin",
+     "Kırk yıllık kavga yine başladı!"
+    ]
+   ]
+  },
+  {
+   "ad": "s03",
+   "mekan": "mutfak",
+   "kimler": [
+    "simit"
+   ],
+   "istem": "Heroic shot: Simit leaps into the gap between the faceless glasses and spoons on the countertop, arms spread wide, determined face, dramatic backlight.",
+   "eylem": "Simit jumps between the crowds, spreads his arms wide and shouts for them to stop; the faceless crowds freeze.",
+   "replikler": [
+    [
+     "simit",
+     "Durun! İkiniz de aynı tencereden çıktınız!",
+     "Young brave Turkish man shouting to stop a fight, heroic and warm, native Istanbul Turkish"
+    ]
+   ]
+  },
+  {
+   "ad": "s04",
+   "mekan": "ocak",
+   "kimler": [
+    "dilek",
+    "saniye"
+   ],
+   "istem": "Emotional two-shot next to the pot on the stove: Dilek with tears in her eyes faces Saniye, whose expression softens; warm light.",
+   "eylem": "Dilek speaks through tears, Saniye softens and answers quietly; slow emotional push-in.",
+   "replikler": [
+    [
+     "dilek",
+     "Annem ikimizi aynı tencerede pişirmişti.",
+     "Young Turkish woman on the verge of tears, emotional, trembling, native Istanbul Turkish"
+    ],
+    [
+     "saniye",
+     "Haklısın abla.",
+     "Young Turkish woman, quiet, softened, a little fake, native Istanbul Turkish"
+    ]
+   ]
+  },
+  {
+   "ad": "s05",
+   "mekan": "mutfak",
+   "kimler": [
+    "simit"
+   ],
+   "istem": "Celebration on the countertop: Simit is lifted up and carried on top of a crowd of faceless spoons, laughing and waving, sesame seeds and rice grains in the air.",
+   "eylem": "Simit is bounced on top of the faceless spoon crowd, laughing and cheering with his arms up.",
+   "replikler": [
+    [
+     "simit",
+     "Yaşasın Tezgâh Mahallesi!",
+     "Young Turkish man cheering joyfully, native Istanbul Turkish"
+    ]
+   ]
+  },
+  {
+   "ad": "s06",
+   "mekan": "ocak",
+   "kimler": [
+    "saniye",
+    "dilek"
+   ],
+   "istem": "Over-the-shoulder close-up: Saniye is hugged by Dilek (Dilek seen from behind, rice top and green ribbon visible) but Saniye's face turns to the camera: no smile, cold narrowed eyes, staring at Simit off-screen.",
+   "eylem": "While hugged, Saniye's eyes narrow coldly and she whispers a threat; very slow push-in on her face; Dilek stays still.",
+   "replikler": [
+    [
+     "saniye",
+     "Kahraman simit. Görürsün sen.",
+     "Young cunning Turkish woman, cold menacing whisper, native Istanbul Turkish",
+     {
+      "sfx": [
+       {
+        "ad": "freesound/kalp_atisi.mp3",
+        "t": 0.0,
+        "db": -20,
+        "sure": 2.0
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "ad": "s07",
+   "mekan": "buzdolabi",
+   "kimler": [
+    "berrin",
+    "cemile"
+   ],
+   "istem": "Inside the dim refrigerator with the door slightly open: Berrin peeks out through the gap with a smitten smile; behind her on the shelf Cemile sleeps with closed eyes, a small curl of steam from her spout like snoring.",
+   "eylem": "Berrin glances back at her sleeping mother and whispers mischievously; Cemile keeps sleeping, snoring a curl of steam, her hairdo lid stays on her head.",
+   "replikler": [
+    [
+     "berrin",
+     "Annem uyudu. Şimdi tam zamanı.",
+     "Young Turkish woman whispering mischievously, excited, native Istanbul Turkish"
+    ]
+   ]
+  },
+  {
+   "ad": "s08",
+   "mekan": "mutfak",
+   "kimler": [
+    "berrin"
+   ],
+   "istem": "Berrin climbs down from the open white retro refrigerator to the countertop holding a long plain white paper napkin like a rope, her feet just touching the countertop, moonlight.",
+   "eylem": "Berrin lowers herself down the napkin until her feet touch the countertop, then looks around and whispers his name.",
+   "replikler": [
+    [
+     "berrin",
+     "Selim...",
+     "Young Turkish woman softly whispering her lover's name, tender, native Istanbul Turkish"
+    ]
+   ]
+  },
+  {
+   "ad": "s09",
+   "mekan": "mutfak",
+   "kimler": [
+    "simit",
+    "berrin"
+   ],
+   "istem": "Romantic moonlit two-shot on the countertop: Simit turns and sees Berrin standing a few steps away; surprised then smiling, moonlight from the window.",
+   "eylem": "Simit turns, surprised, and asks; Berrin answers with a soft smile; they gaze at each other, slow romantic push-in, no kissing.",
+   "replikler": [
+    [
+     "simit",
+     "Berrin? Burada ne arıyorsun?",
+     "Young Turkish man, surprised and delighted, soft, native Istanbul Turkish"
+    ],
+    [
+     "berrin",
+     "Seni.",
+     "Young Turkish woman, tender, one-word romantic answer, native Istanbul Turkish"
+    ]
+   ]
+  },
+  {
+   "ad": "s10",
+   "mekan": "ocak",
+   "kimler": [
+    "kenan",
+    "saniye"
+   ],
+   "istem": "Dark conspiracy shot beside the stove in deep shadow: Kenan whispers to Saniye and hands her a small handful of sesame seeds, both smiling slyly, a thin red-orange glow from the oven on their faces.",
+   "eylem": "Kenan whispers his plan and presses the sesame seeds into Saniye's hand, Saniye nods and answers with a sly smile; very slow push-in.",
+   "replikler": [
+    [
+     "kenan",
+     "Yarın gece fırının arkasında... herkes görecek.",
+     "Smooth sly Turkish villain, low conspiratorial whisper, native Istanbul Turkish"
+    ],
+    [
+     "saniye",
+     "Anlaştık.",
+     "Young cunning Turkish woman whispering, cold and sly, native Istanbul Turkish"
+    ],
+    [
+     "tahsin",
+     "Devamı yarın gece.",
+     null,
+     {
+      "grafik": {
+       "metin": "BÖLÜM 4",
+       "renk": "sari",
+       "y": 0.2
+      }
+     }
+    ]
+   ]
+  }
+ ]
+}

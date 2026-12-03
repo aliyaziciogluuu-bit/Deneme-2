@@ -1,0 +1,106 @@
+{
+ "000": {
+  "yazi": "Ben dolmayım!",
+  "duyulan": "Ben dolmayayım.",
+  "hata": 1,
+  "sure": 0.96,
+  "uygun": false,
+  "tek_basina": true
+ },
+ "001": {
+  "yazi": "Sen sarmasın!",
+  "duyulan": "Sen sarmasın!",
+  "hata": 0,
+  "sure": 2.02,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "002": {
+  "yazi": "Kırk yıllık kavga yine başladı!",
+  "duyulan": "Kırk yıllık kavga yine başladı.",
+  "hata": 0,
+  "sure": 2.56,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "003": {
+  "yazi": "Durun! İkiniz de aynı tencereden çıktınız!",
+  "duyulan": "Durun! İkiniz de aynı tencereden çıktınız.",
+  "hata": 0,
+  "sure": 3.22,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "004": {
+  "yazi": "Annem ikimizi aynı tencerede pişirmişti.",
+  "duyulan": "Annem ikimizi aynı tencerede pişirmişti.",
+  "hata": 0,
+  "sure": 3.18,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "005": {
+  "yazi": "Haklısın abla.",
+  "duyulan": "Haklısın abla.",
+  "hata": 0,
+  "sure": 1.18,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "006": {
+  "yazi": "Yaşasın Tezgâh Mahallesi!",
+  "duyulan": "Yaşasın Tezgah Mahallesi!",
+  "hata": 0,
+  "sure": 1.68,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "007": {
+  "yazi": "Kahraman simit. Görürsün sen.",
+  "duyulan": "Kahraman simit, görürsün sen.",
+  "hata": 0,
+  "sure": 3.32,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "008": {
+  "yazi": "Annem uyudu. Şimdi tam zamanı.",
+  "duyulan": "Annem uyudu, şimdi tam zamanı.",
+  "hata": 0,
+  "sure": 2.98,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "009": {
+  "yazi": "Selim...",
+  "duyulan": "Selim.",
+  "hata": 0,
+  "sure": 0.56,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "010": {
+  "yazi": "Berrin? Burada ne arıyorsun?",
+  "duyulan": "Beyrin, burada ne arıyorsun?",
+  "hata": 1,
+  "sure": 1.92,
+  "uygun": false,
+  "tek_basina": true
+ },
+ "011": {
+  "yazi": "Seni.",
+  "duyulan": "SINİ",
+  "hata": 1,
+  "sure": 0.62,
+  "uygun": false,
+  "tek_basina": true
+ },
+ "012": {
+  "yazi": "Yarın gece fırının arkasında... herkes görecek.",
+  "duyulan": "Yarın gece fırının arkasında Herkes görecek",
+  "hata": 0,
+  "sure": 5.36,
+  "uygun": true,
+  "tek_basina": true
+ }
+}

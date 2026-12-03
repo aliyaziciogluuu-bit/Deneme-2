@@ -11,3 +11,6 @@
 **GERÇEK DURUM (Replicate ekranı, 3 Ara 11:18, Avludaki Komşular oturumu bildirdi):** iki kanal Aralık kullanımı 41,29 $, ortak kalan kredi 12,67 $. Tahminler düşük kalıyordu (seslendirme ve denemeler 0 sayılıyordu). Bundan sonra her üretimden önce kanal sahibine kalan kredi söylenecek.
 - Kalan plan (Kling + bizim ses): b02 7 klip ≈ 2,45 $ + b03 10 klip ≈ 3,50 $ → ≈ 6 $. Veo ile 3 bölüm kalan krediye sığmaz.
 - 3 Aralık: b02 Kling 7 klip ≈ 2,45 $ ; b03 Kling 11 klip ≈ 3,85 $ → pilot 3 bölüm tamam. Tezgâh TV tahmini toplam ≈ 16,5 $ (gerçek rakam Replicate ekranından doğrulanmalı).
+
+## 2. sürüm (3 Ara; kanal sahibi 50 $ yükledi)
+- Sabit mekân 3 nano ≈ 0,12 $; dudak senkronu denemeleri (Kling başarısız, Sync Labs 1 klip ≈ ? $ — fiyat okunamadı); v2 görseller b01 11+5, b02 10, b03 10 ≈ 1,45 $; v2 seslendirme 3 bölüm (Gemini TTS, ücretli — tutar Replicate ekranından).

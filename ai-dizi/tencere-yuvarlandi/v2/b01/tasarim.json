@@ -1,0 +1,254 @@
+{
+ "bolum": 1,
+ "kanca": [
+  "BUZDOLABINDAN",
+  "DÜŞTÜ!"
+ ],
+ "baslik": "Buzdolabından Düştü, Kalbi de Düştü 💔 | Tencere Yuvarlandı Bölüm 1 #shorts",
+ "etiketler": [
+  "tencere yuvarlandı",
+  "yapay zeka dizi",
+  "mutfak dizisi",
+  "komik dizi",
+  "türk dizisi",
+  "kaynana",
+  "simit",
+  "baklava",
+  "shorts"
+ ],
+ "sabit_yorum": "Simit mi, Kaşar Kenan mı? 🥯🧀 Sen Berrin olsan kimi seçerdin? Bölüm 2 yarın gece 🔥",
+ "aciklama": "Gece ev uyuyunca mutfak uyanır… Buzdolabından düşen Baklava Berrin'i Tezgâh Mahallesi'nin fakir ama iyi kalpli simidi Selim havada yakaladı. Ama Çaydanlık Cemile Hanım'ın düdüğü öttü: \"Bu evlilik olmayacak!\" Ve karanlıkta biri izliyordu…\n\n🎬 Tencere Yuvarlandı — Bölüm 1: Tezgâhta İlk Bakış\n👉 Bölüm 2 yarın gece. Abone ol, bildirimleri aç!\n💬 Simit mi, Kaşar Kenan mı? Yorumlara yaz!\n\nTüm karakterler, hikâyeler ve görüntüler yapay zekâ ile üretilmiş özgün kurgudur; gerçek kişi ya da kurumlarla ilgisi yoktur.\n\n#tencereyuvarlandı #yapayzekadizi #mutfakdizisi #shorts",
+ "sahneler": [
+  {
+   "ad": "s01",
+   "mekan": "buzdolabi",
+   "kimler": [
+    "berrin"
+   ],
+   "istem": "Inside the open refrigerator: Berrin slips off the edge of the middle glass shelf and is falling toward the camera, arms flailing, mouth wide open screaming, syrup drops flying, dynamic tilted camera.",
+   "eylem": "Berrin falls fast off the shelf toward the camera in the first second, arms flailing, screaming, syrup drops flying, camera shakes.",
+   "replikler": [
+    [
+     "berrin",
+     "İmdaaat!",
+     "Young Turkish woman screaming for help while falling, panicked, native Istanbul Turkish",
+     {
+      "sfx": [
+       {
+        "ad": "freesound/whoosh_vurus.mp3",
+        "t": 0.0,
+        "db": -16,
+        "sure": 1.0
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "ad": "s02",
+   "mekan": "mutfak",
+   "kimler": [
+    "simit",
+    "berrin"
+   ],
+   "istem": "Simit leaps off the warm wooden countertop in front of the open refrigerator and catches the falling Berrin mid-air in his arms, syrup drops glittering in slow motion, heroic action pose. Simit leaps with both arms wrapped around Berrin; the small square baklava with a gold tiara is clearly visible in his arms. Exactly one Simit ring and one Berrin square. The white retro fridge door in the background is closed with only a crack of light.",
+   "eylem": "Simit leaps and catches Berrin in his arms mid-air, then lands softly on the countertop holding her, syrup drops glittering.",
+   "replikler": [
+    [
+     "simit",
+     "Tuttum seni!",
+     "Young Turkish man shouting heroically while catching someone, warm and brave, native Istanbul Turkish"
+    ]
+   ]
+  },
+  {
+   "ad": "s03",
+   "mekan": "mutfak",
+   "kimler": [
+    "simit",
+    "berrin"
+   ],
+   "istem": "Romantic close two-shot on the countertop: Simit holds Berrin in his arms, they gaze into each other's eyes for the first time, warm orange light, faceless tea glasses blurred behind. Over-the-shoulder close two-shot: Simit is a sesame bagel RING with a visible round hole; Berrin is a small square baklava held in his arms. Exactly one of each; the ring never has a baklava head.",
+   "eylem": "Berrin looks up at Simit and asks a question, Simit answers shyly; they keep gazing into each other's eyes, slow romantic push-in, no kissing.",
+   "replikler": [
+    [
+     "berrin",
+     "Kimsin sen?",
+     "Young Turkish woman, breathless and curious, soft, native Istanbul Turkish"
+    ],
+    [
+     "simit",
+     "Tezgâh'ın simidi. Selim.",
+     "Young Turkish man, shy and warm, a little proud, native Istanbul Turkish"
+    ]
+   ]
+  },
+  {
+   "ad": "s04",
+   "mekan": "mutfak",
+   "kimler": [
+    "berrin"
+   ],
+   "istem": "Close-up of Berrin on the countertop, blushing, hand on her chest, shy smile, syrup drop sliding on her cheek, warm light. Berrin wears a clearly visible small gold tiara on top. Exactly two arms.",
+   "eylem": "Berrin blushes, lowers her eyes and smiles while speaking softly, syrup drop slides on her cheek; slow push-in. Berrin keeps her gold tiara clearly visible.",
+   "replikler": [
+    [
+     "berrin",
+     "Şerbetim dağıldı. Ama kalbim de.",
+     "Young Turkish woman, romantic and shy, soft whisper, clearly pronouncing şerbet, native Istanbul Turkish"
+    ]
+   ]
+  },
+  {
+   "ad": "s05",
+   "mekan": "mutfak",
+   "kimler": [
+    "tahsin"
+   ],
+   "istem": "At the far end of the countertop: Tahsin inside his glass jar of brine pushes his round wire glasses up his nose, astonished, eyebrows raised, bubbles rising. Tahsin has exactly two arms only, both raised hands touching his glasses, no other arms hanging at the jar sides.",
+   "eylem": "Tahsin pushes his glasses up, stares in astonishment and comments with a dry grin, bubbles rise in the brine.",
+   "replikler": [
+    [
+     "tahsin",
+     "Kırk yıldır bu tezgâhtayım. Böyle bakış görmedim!"
+    ]
+   ]
+  },
+  {
+   "ad": "s06",
+   "mekan": "ocak",
+   "kimler": [
+    "cemile"
+   ],
+   "istem": "On the stove: Cemile, furious, steam blasting from her spout, her hairdo lid rattling on her head, one small arm pointing angrily toward the countertop.",
+   "eylem": "Cemile whistles and shouts furiously, a jet of steam blasts from her spout, her hairdo lid rattles but stays on her head; dramatic shake. Nothing above her head, no pipe.",
+   "replikler": [
+    [
+     "cemile",
+     "Berrin! Çek elini o susamlıdan!",
+     null,
+     {
+      "sfx": [
+       {
+        "ad": "freesound/whoosh_vurus.mp3",
+        "t": 0.0,
+        "db": -16,
+        "sure": 1.0
+       }
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "ad": "s07",
+   "mekan": "mutfak",
+   "kimler": [
+    "simit",
+    "berrin"
+   ],
+   "istem": "Simit gently sets Berrin down on the countertop and raises one hand politely toward the stove off-screen, nervous face; Berrin hides behind him.",
+   "eylem": "Simit raises his hand politely and nervously starts to explain, Berrin peeks from behind him worried.",
+   "replikler": [
+    [
+     "simit",
+     "Hanımefendi, ben sadece...",
+     "Young Turkish man, nervous and polite, stammering, native Istanbul Turkish"
+    ]
+   ]
+  },
+  {
+   "ad": "s08",
+   "mekan": "ocak",
+   "kimler": [
+    "cemile"
+   ],
+   "istem": "Low-angle shot: Cemile towers on the stove like an angry mother-in-law, both small arms on her hips, steam clouds around her, her eyes blazing.",
+   "eylem": "Cemile yells furiously, shaking with anger, steam puffing from her spout, her hairdo lid stays attached; slow dramatic push-in.",
+   "replikler": [
+    [
+     "cemile",
+     "Sen kim, benim kızım kim? Bu evlilik olmayacak!"
+    ]
+   ]
+  },
+  {
+   "ad": "s09",
+   "mekan": "ocak",
+   "kimler": [
+    "dilek",
+    "saniye"
+   ],
+   "istem": "The metal pot on the stove: its lid lifts slightly and Dilek and Saniye peek out side by side, gossiping excitedly, eyes wide.",
+   "eylem": "Dilek and Saniye peek out from under the lifted pot lid, Dilek squeals excitedly, Saniye shushes her with a finger. The lid rests on Saniye's head, lifting slowly.",
+   "replikler": [
+    [
+     "dilek",
+     "Ay, olay var!",
+     "Young Turkish woman, excited gossip squeal, comic, native Istanbul Turkish"
+    ],
+    [
+     "saniye",
+     "Sus, dinliyorum!",
+     "Young Turkish woman, sharp whisper, shushing, native Istanbul Turkish"
+    ]
+   ]
+  },
+  {
+   "ad": "s10",
+   "mekan": "mutfak",
+   "kimler": [
+    "simit",
+    "berrin"
+   ],
+   "istem": "Berrin stands in the doorway of the open refrigerator reaching out sadly toward Simit on the countertop as the big fridge door begins to close, cold blue light on her, warm light on him. Berrin stands INSIDE the open fridge on the middle shelf, lit by cold blue light, reaching out toward Simit; the fridge door is swinging closed beside her; Simit stands on the countertop in warm light looking at her sadly. Exactly one Simit and one Berrin.",
+   "eylem": "Berrin reaches out and calls his name as the refrigerator door slowly closes on her, Simit reaches back sadly; the cold light narrows. Berrin keeps her gold tiara clearly visible.",
+   "replikler": [
+    [
+     "berrin",
+     "Selim!",
+     "Young Turkish woman calling out desperately as she is pulled away, native Istanbul Turkish"
+    ]
+   ]
+  },
+  {
+   "ad": "s11",
+   "mekan": "mutfak",
+   "kimler": [
+    "kenan"
+   ],
+   "istem": "Dark corner behind the bread basket at the end of the countertop: Kenan emerges from the shadow, twirling his curled mustache, a sly villainous smile, a thin strand of melted cheese stretching from his hand, moonlight on his face.",
+   "eylem": "Kenan leans out of the shadows, twirls his mustache and whispers with a sly grin, cheese strand stretching; ominous slow push-in.",
+   "replikler": [
+    [
+     "kenan",
+     "O baklava... benim olacak.",
+     "Smooth sly Turkish villain, velvety menacing whisper, native Istanbul Turkish",
+     {
+      "sfx": [
+       {
+        "ad": "freesound/kalp_atisi.mp3",
+        "t": 0.0,
+        "db": -20,
+        "sure": 2.0
+       }
+      ]
+     }
+    ],
+    [
+     "tahsin",
+     "Devamı yarın gece.",
+     null,
+     {
+      "grafik": {
+       "metin": "BÖLÜM 2",
+       "renk": "sari",
+       "y": 0.2
+      }
+     }
+    ]
+   ]
+  }
+ ]
+}

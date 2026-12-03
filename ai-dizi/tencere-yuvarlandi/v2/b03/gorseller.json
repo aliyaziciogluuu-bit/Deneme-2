@@ -1,0 +1,92 @@
+{
+ "stil": "Stylized 3D animated soap-opera scene, cinematic dramatic night lighting, expressive adult-drama facial acting (not babyish), glossy realistic food/object textures, big expressive eyes with eyebrows, small arms and legs. Vertical 9:16, full-bleed, no black bars. The room is EXACTLY the kitchen from the location reference image (same refrigerator, countertop, stove, tiles and window).",
+ "son": "Keep each character exactly like its reference image (same shape, colors, face and identifying mark). No other characters, no faces on background objects, faceless glasses and spoons only, no humans, no text, no letters, no logos, plain featureless shelf rims, blank unlabeled jars.",
+ "gorseller": [
+  {
+   "ad": "s01",
+   "refler": [
+    "mekan_ocak.jpg",
+    "ref_dilek.jpg",
+    "ref_saniye.jpg"
+   ],
+   "istem": "Explosive shot on the stove: inside the metal pot Dilek and Saniye shove each other angrily face to face, the pot lid flies up, rice grains rain down, steam bursts. Characters: Dolma Dilek (a stuffed green bell pepper character with rice peeking from the top and a bright green ribbon bow). Sarma Saniye (a rolled dark green grape-leaf sarma character with visible veins, a bright purple ribbon bow and narrow scheming eyes)."
+  },
+  {
+   "ad": "s02",
+   "refler": [
+    "mekan_mutfak.jpg",
+    "ref_tahsin.jpg"
+   ],
+   "istem": "Wide shot of the countertop split into two faceless crowds: plain tea glasses on the left, plain spoons on the right, some holding blank white napkins like banners; Tahsin in his jar at the front edge watching and shaking his head. Characters: Turşu Tahsin (an old wrinkled pickled cucumber character inside a glass jar of brine, round wire glasses)."
+  },
+  {
+   "ad": "s03",
+   "refler": [
+    "mekan_mutfak.jpg",
+    "ref_simit.jpg"
+   ],
+   "istem": "Heroic shot: Simit leaps into the gap between the faceless glasses and spoons on the countertop, arms spread wide, determined face, dramatic backlight. Characters: Simit Selim (a golden-brown Turkish simit sesame bagel ring character wearing a red knitted scarf around the lower part of the ring, never over the eyes)."
+  },
+  {
+   "ad": "s04",
+   "refler": [
+    "mekan_ocak.jpg",
+    "ref_dilek.jpg",
+    "ref_saniye.jpg"
+   ],
+   "istem": "Emotional two-shot next to the pot on the stove: Dilek with tears in her eyes faces Saniye, whose expression softens; warm light. Characters: Dolma Dilek (a stuffed green bell pepper character with rice peeking from the top and a bright green ribbon bow). Sarma Saniye (a rolled dark green grape-leaf sarma character with visible veins, a bright purple ribbon bow and narrow scheming eyes)."
+  },
+  {
+   "ad": "s05",
+   "refler": [
+    "mekan_mutfak.jpg",
+    "ref_simit.jpg"
+   ],
+   "istem": "Celebration on the countertop: Simit is lifted up and carried on top of a crowd of faceless spoons, laughing and waving, sesame seeds and rice grains in the air. Characters: Simit Selim (a golden-brown Turkish simit sesame bagel ring character wearing a red knitted scarf around the lower part of the ring, never over the eyes)."
+  },
+  {
+   "ad": "s06",
+   "refler": [
+    "mekan_ocak.jpg",
+    "ref_saniye.jpg",
+    "ref_dilek.jpg"
+   ],
+   "istem": "Over-the-shoulder close-up: Saniye is hugged by Dilek (Dilek seen from behind, rice top and green ribbon visible) but Saniye's face turns to the camera: no smile, cold narrowed eyes, staring at Simit off-screen. Characters: Sarma Saniye (a rolled dark green grape-leaf sarma character with visible veins, a bright purple ribbon bow and narrow scheming eyes). Dolma Dilek (a stuffed green bell pepper character with rice peeking from the top and a bright green ribbon bow)."
+  },
+  {
+   "ad": "s07",
+   "refler": [
+    "mekan_buzdolabi.jpg",
+    "ref_berrin.jpg",
+    "ref_cemile.jpg"
+   ],
+   "istem": "Inside the dim refrigerator with the door slightly open: Berrin peeks out through the gap with a smitten smile; behind her on the shelf Cemile sleeps with closed eyes, a small curl of steam from her spout like snoring. Characters: Baklava Berrin (a glossy square baklava character with layered golden pastry, green pistachio on top, shiny syrup drops, small gold-leaf tiara on top). Çaydanlık Cemile Hanım (a white enamel Turkish teapot-kettle character with blue flower pattern; her lid IS her blue hairdo bun, only one lid, nothing floating above her head; spout like a nose)."
+  },
+  {
+   "ad": "s08",
+   "refler": [
+    "mekan_mutfak.jpg",
+    "ref_berrin.jpg"
+   ],
+   "istem": "Berrin climbs down from the open white retro refrigerator to the countertop holding a long plain white paper napkin like a rope, her feet just touching the countertop, moonlight. Characters: Baklava Berrin (a glossy square baklava character with layered golden pastry, green pistachio on top, shiny syrup drops, small gold-leaf tiara on top)."
+  },
+  {
+   "ad": "s09",
+   "refler": [
+    "mekan_mutfak.jpg",
+    "ref_simit.jpg",
+    "ref_berrin.jpg"
+   ],
+   "istem": "Romantic moonlit two-shot on the countertop: Simit turns and sees Berrin standing a few steps away; surprised then smiling, moonlight from the window. Characters: Simit Selim (a golden-brown Turkish simit sesame bagel ring character wearing a red knitted scarf around the lower part of the ring, never over the eyes). Baklava Berrin (a glossy square baklava character with layered golden pastry, green pistachio on top, shiny syrup drops, small gold-leaf tiara on top)."
+  },
+  {
+   "ad": "s10",
+   "refler": [
+    "mekan_ocak.jpg",
+    "ref_kenan.jpg",
+    "ref_saniye.jpg"
+   ],
+   "istem": "Dark conspiracy shot beside the stove in deep shadow: Kenan whispers to Saniye and hands her a small handful of sesame seeds, both smiling slyly, a thin red-orange glow from the oven on their faces. Characters: Kaşar Kenan (a pale yellow kaşar cheese slice character with his own cheese-slice body and holes, black vest, thin curled black mustache, half-closed sly eyes; no human skin or neck). Sarma Saniye (a rolled dark green grape-leaf sarma character with visible veins, a bright purple ribbon bow and narrow scheming eyes)."
+  }
+ ]
+}

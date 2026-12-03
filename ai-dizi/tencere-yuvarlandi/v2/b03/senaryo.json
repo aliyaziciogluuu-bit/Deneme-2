@@ -1,0 +1,151 @@
+{
+ "dikey": true,
+ "baslik": "Mutfak İkiye Bölündü! Dolma mı Sarma mı? 🔥 | Tencere Yuvarlandı Bölüm 3 #shorts",
+ "kanca": [
+  "MUTFAK İKİYE",
+  "BÖLÜNDÜ!"
+ ],
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.78,
+ "glitch": false,
+ "muzik": "lyria_gerilim",
+ "muzik_db": -24,
+ "ses_adi": "Algenib",
+ "uslup": "Old sarcastic Istanbul neighbor narrating a dramatic Turkish soap opera, gravelly elderly male voice, dry wit, slow knowing pauses, native Istanbul Turkish",
+ "tur": "dizi",
+ "seri": "Tencere Yuvarlandı",
+ "bolum": 3,
+ "beyan": "Tüm karakterler, hikâyeler ve görüntüler yapay zekâ ile üretilmiş özgün kurgudur; gerçek kişi ya da kurumlarla ilgisi yoktur.",
+ "kaynaklar": [],
+ "etiketler": [
+  "tencere yuvarlandı",
+  "yapay zeka dizi",
+  "mutfak dizisi",
+  "komik dizi",
+  "türk dizisi",
+  "dolma",
+  "sarma",
+  "kardeş kavgası",
+  "shorts"
+ ],
+ "aciklama": "Kırk yıllık soru yine patladı: dolma mı, sarma mı? Dolma Dilek ile Sarma Saniye'nin kavgası bütün mutfağı ikiye böldü. Araya giren Simit Selim mahallenin kahramanı oldu… ama her kahramanın bir kıskananı olur. O gece Baklava Berrin kuralları çiğnedi; fırının arkasında ise biri tuzak kuruyordu.\n\n🎬 Tencere Yuvarlandı — Bölüm 3: Dolma mı, Sarma mı?\n👉 Bölüm 4 yarın gece. Abone ol, bildirimleri aç!\n💬 Sen hangi taraftasın: dolma mı, sarma mı? Yorumlara yaz!\n\nTüm karakterler, hikâyeler ve görüntüler yapay zekâ ile üretilmiş özgün kurgudur; gerçek kişi ya da kurumlarla ilgisi yoktur.\n\n#tencereyuvarlandı #yapayzekadizi #mutfakdizisi #shorts",
+ "sabit_yorum": "Tartışma burada bitsin: DOLMA mı SARMA mı? 🫑🍃 Tek kelime yaz! Bölüm 4 yarın gece 🔥",
+ "sahneler": [
+  {
+   "ad": "Bölüm 3",
+   "cumleler": [
+    {
+     "yazi": "Ben dolmayım!",
+     "kim": "dilek",
+     "ses_adi": "Laomedeia",
+     "uslup": "Young furious Turkish woman screaming in a sibling fight, very loud, native Istanbul Turkish",
+     "sfx": [
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 0.0,
+       "db": -16,
+       "sure": 1.0
+      }
+     ]
+    },
+    {
+     "yazi": "Sen sarmasın!",
+     "kim": "saniye",
+     "ses_adi": "Despina",
+     "uslup": "Young cunning Turkish woman screaming back, sharp and loud, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Kırk yıllık kavga yine başladı!",
+     "kim": "tahsin",
+     "ses_adi": "Algenib",
+     "uslup": "Old sarcastic Istanbul neighbor, gravelly elderly male voice, dry wit, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Durun! İkiniz de aynı tencereden çıktınız!",
+     "kim": "simit",
+     "ses_adi": "Achird",
+     "uslup": "Young brave Turkish man shouting to stop a fight, heroic and warm, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Annem ikimizi aynı tencerede pişirmişti.",
+     "kim": "dilek",
+     "ses_adi": "Laomedeia",
+     "uslup": "Young Turkish woman on the verge of tears, emotional, trembling, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Haklısın abla.",
+     "kim": "saniye",
+     "ses_adi": "Despina",
+     "uslup": "Young Turkish woman, quiet, softened, a little fake, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Yaşasın Tezgâh Mahallesi!",
+     "kim": "simit",
+     "ses_adi": "Achird",
+     "uslup": "Young Turkish man cheering joyfully, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Kahraman simit. Görürsün sen.",
+     "kim": "saniye",
+     "ses_adi": "Despina",
+     "uslup": "Young cunning Turkish woman, cold menacing whisper, native Istanbul Turkish",
+     "sfx": [
+      {
+       "ad": "freesound/kalp_atisi.mp3",
+       "t": 0.0,
+       "db": -20,
+       "sure": 2.0
+      }
+     ]
+    },
+    {
+     "yazi": "Annem uyudu. Şimdi tam zamanı.",
+     "kim": "berrin",
+     "ses_adi": "Leda",
+     "uslup": "Young Turkish woman whispering mischievously, excited, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Selim...",
+     "kim": "berrin",
+     "ses_adi": "Leda",
+     "uslup": "Young Turkish woman softly whispering her lover's name, tender, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Berrin? Burada ne arıyorsun?",
+     "kim": "simit",
+     "ses_adi": "Achird",
+     "uslup": "Young Turkish man, surprised and delighted, soft, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Seni.",
+     "kim": "berrin",
+     "ses_adi": "Leda",
+     "uslup": "Young Turkish woman, tender, one-word romantic answer, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Yarın gece fırının arkasında... herkes görecek.",
+     "kim": "kenan",
+     "ses_adi": "Algieba",
+     "uslup": "Smooth sly Turkish villain, low conspiratorial whisper, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Anlaştık.",
+     "kim": "saniye",
+     "ses_adi": "Despina",
+     "uslup": "Young cunning Turkish woman whispering, cold and sly, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Devamı yarın gece.",
+     "kim": "tahsin",
+     "ses_adi": "Algenib",
+     "uslup": "Old sarcastic Istanbul neighbor, gravelly elderly male voice, dry wit, native Istanbul Turkish",
+     "grafik": {
+      "metin": "BÖLÜM 4",
+      "renk": "sari",
+      "y": 0.2
+     }
+    }
+   ]
+  }
+ ]
+}

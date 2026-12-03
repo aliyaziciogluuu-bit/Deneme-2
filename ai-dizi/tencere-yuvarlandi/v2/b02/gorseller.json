@@ -1,0 +1,89 @@
+{
+ "stil": "Stylized 3D animated soap-opera scene, cinematic dramatic night lighting, expressive adult-drama facial acting (not babyish), glossy realistic food/object textures, big expressive eyes with eyebrows, small arms and legs. Vertical 9:16, full-bleed, no black bars. The room is EXACTLY the kitchen from the location reference image (same refrigerator, countertop, stove, tiles and window).",
+ "son": "Keep each character exactly like its reference image (same shape, colors, face and identifying mark). No other characters, no faces on background objects, faceless glasses and spoons only, no humans, no text, no letters, no logos, plain featureless shelf rims, blank unlabeled jars.",
+ "gorseller": [
+  {
+   "ad": "s01",
+   "refler": [
+    "mekan_mutfak.jpg",
+    "ref_simit.jpg"
+   ],
+   "istem": "Dramatic close-up action: the white retro refrigerator door slams shut right into Simit's face, he is knocked backwards onto the warm wooden countertop, sesame seeds bursting off him in slow motion. Characters: Simit Selim (a golden-brown Turkish simit sesame bagel ring character wearing a red knitted scarf around the lower part of the ring, never over the eyes)."
+  },
+  {
+   "ad": "s02",
+   "refler": [
+    "mekan_mutfak.jpg",
+    "ref_simit.jpg"
+   ],
+   "istem": "Simit stands up on the countertop in front of the closed white retro refrigerator, knocking on the door with his small fist, pleading face, a thin line of cold blue light under the door. Characters: Simit Selim (a golden-brown Turkish simit sesame bagel ring character wearing a red knitted scarf around the lower part of the ring, never over the eyes)."
+  },
+  {
+   "ad": "s03",
+   "refler": [
+    "mekan_buzdolabi.jpg",
+    "ref_berrin.jpg",
+    "ref_cemile.jpg"
+   ],
+   "istem": "Inside the refrigerator on the middle glass shelf: Berrin tries to run toward the door, Cemile blocks her way with arms spread, angry; cold blue-white light. Characters: Baklava Berrin (a glossy square baklava character with layered golden pastry, green pistachio on top, shiny syrup drops, small gold-leaf tiara on top). Çaydanlık Cemile Hanım (a white enamel Turkish teapot-kettle character with blue flower pattern; her lid IS her blue hairdo bun, only one lid, nothing floating above her head; spout like a nose)."
+  },
+  {
+   "ad": "s04",
+   "refler": [
+    "mekan_buzdolabi.jpg",
+    "ref_kenan.jpg"
+   ],
+   "istem": "Inside the refrigerator: Kenan slides smoothly onto the top glass shelf, standing upright, holding a small plain pink gift box of powdered-sugar Turkish delight, one hand twirling his mustache, smug sly smile, dramatic under-light. Characters: Kaşar Kenan (a pale yellow kaşar cheese slice character with his own cheese-slice body and holes, black vest, thin curled black mustache, half-closed sly eyes; no human skin or neck)."
+  },
+  {
+   "ad": "s05",
+   "refler": [
+    "mekan_buzdolabi.jpg",
+    "ref_cemile.jpg",
+    "ref_kenan.jpg"
+   ],
+   "istem": "Inside the refrigerator on a glass shelf: Kenan bows politely from the waist offering the open pink box of Turkish delight, both feet on the same shelf, face visible in three-quarter view; Cemile is flattered, one hand at her cheek, delighted. Characters: Çaydanlık Cemile Hanım (a white enamel Turkish teapot-kettle character with blue flower pattern; her lid IS her blue hairdo bun, only one lid, nothing floating above her head; spout like a nose). Kaşar Kenan (a pale yellow kaşar cheese slice character with his own cheese-slice body and holes, black vest, thin curled black mustache, half-closed sly eyes; no human skin or neck)."
+  },
+  {
+   "ad": "s06",
+   "refler": [
+    "mekan_buzdolabi.jpg",
+    "ref_cemile.jpg"
+   ],
+   "istem": "Close-up of Cemile overjoyed, eyes sparkling, hands clasped, a puff of steam from her spout shaped like a heart; inside the bright refrigerator. Characters: Çaydanlık Cemile Hanım (a white enamel Turkish teapot-kettle character with blue flower pattern; her lid IS her blue hairdo bun, only one lid, nothing floating above her head; spout like a nose)."
+  },
+  {
+   "ad": "s07",
+   "refler": [
+    "mekan_buzdolabi.jpg",
+    "ref_berrin.jpg",
+    "ref_kenan.jpg"
+   ],
+   "istem": "Inside the refrigerator: Berrin leans back in disgust, hand raised to refuse; Kenan winks at her slyly with a smug grin; tense two-shot. Characters: Baklava Berrin (a glossy square baklava character with layered golden pastry, green pistachio on top, shiny syrup drops, small gold-leaf tiara on top). Kaşar Kenan (a pale yellow kaşar cheese slice character with his own cheese-slice body and holes, black vest, thin curled black mustache, half-closed sly eyes; no human skin or neck)."
+  },
+  {
+   "ad": "s08",
+   "refler": [
+    "mekan_buzdolabi.jpg",
+    "ref_cemile.jpg"
+   ],
+   "istem": "Inside the refrigerator, low angle: Cemile furious, pointing a finger, steam blasting from her spout, eyes blazing. Characters: Çaydanlık Cemile Hanım (a white enamel Turkish teapot-kettle character with blue flower pattern; her lid IS her blue hairdo bun, only one lid, nothing floating above her head; spout like a nose)."
+  },
+  {
+   "ad": "s09",
+   "refler": [
+    "mekan_mutfak.jpg",
+    "ref_simit.jpg"
+   ],
+   "istem": "Simit presses his side against the closed white retro refrigerator door, eavesdropping, eyes wide with shock and heartbreak, mouth open; cold blue light from the door seam on his face. Characters: Simit Selim (a golden-brown Turkish simit sesame bagel ring character wearing a red knitted scarf around the lower part of the ring, never over the eyes)."
+  },
+  {
+   "ad": "s10",
+   "refler": [
+    "mekan_ocak.jpg",
+    "ref_saniye.jpg"
+   ],
+   "istem": "Extreme close-up: Saniye peeks out from under the slightly lifted lid of the metal pot on the stove, eyes narrowing, a slow sly calculating smile, moonlight beam across her eyes. Characters: Sarma Saniye (a rolled dark green grape-leaf sarma character with visible veins, a bright purple ribbon bow and narrow scheming eyes)."
+  }
+ ]
+}

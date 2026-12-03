@@ -1,0 +1,99 @@
+{
+ "stil": "Stylized 3D animated soap-opera scene, cinematic dramatic night lighting, expressive adult-drama facial acting (not babyish), glossy realistic food/object textures, big expressive eyes with eyebrows, small arms and legs. Vertical 9:16, full-bleed, no black bars. The room is EXACTLY the kitchen from the location reference image (same refrigerator, countertop, stove, tiles and window).",
+ "son": "Keep each character exactly like its reference image (same shape, colors, face and identifying mark). No other characters, no faces on background objects, faceless glasses and spoons only, no humans, no text, no letters, no logos, plain featureless shelf rims, blank unlabeled jars.",
+ "gorseller": [
+  {
+   "ad": "s01",
+   "refler": [
+    "mekan_buzdolabi.jpg",
+    "ref_berrin.jpg"
+   ],
+   "istem": "Inside the open refrigerator: Berrin slips off the edge of the middle glass shelf and is falling toward the camera, arms flailing, mouth wide open screaming, syrup drops flying, dynamic tilted camera. Characters: Baklava Berrin (a glossy square baklava character with layered golden pastry, green pistachio on top, shiny syrup drops, small gold-leaf tiara on top)."
+  },
+  {
+   "ad": "s02",
+   "refler": [
+    "mekan_mutfak.jpg",
+    "ref_simit.jpg",
+    "ref_berrin.jpg"
+   ],
+   "istem": "Simit leaps off the warm wooden countertop in front of the open refrigerator and catches the falling Berrin mid-air in his arms, syrup drops glittering in slow motion, heroic action pose. Simit leaps with both arms wrapped around Berrin; the small square baklava with a gold tiara is clearly visible in his arms. Exactly one Simit ring and one Berrin square. The white retro fridge door in the background is closed with only a crack of light. Characters: Simit Selim (a golden-brown Turkish simit sesame bagel ring character wearing a red knitted scarf around the lower part of the ring, never over the eyes). Baklava Berrin (a glossy square baklava character with layered golden pastry, green pistachio on top, shiny syrup drops, small gold-leaf tiara on top)."
+  },
+  {
+   "ad": "s03",
+   "refler": [
+    "mekan_mutfak.jpg",
+    "ref_simit.jpg",
+    "ref_berrin.jpg"
+   ],
+   "istem": "Romantic close two-shot on the countertop: Simit holds Berrin in his arms, they gaze into each other's eyes for the first time, warm orange light, faceless tea glasses blurred behind. Over-the-shoulder close two-shot: Simit is a sesame bagel RING with a visible round hole; Berrin is a small square baklava held in his arms. Exactly one of each; the ring never has a baklava head. Characters: Simit Selim (a golden-brown Turkish simit sesame bagel ring character wearing a red knitted scarf around the lower part of the ring, never over the eyes). Baklava Berrin (a glossy square baklava character with layered golden pastry, green pistachio on top, shiny syrup drops, small gold-leaf tiara on top)."
+  },
+  {
+   "ad": "s04",
+   "refler": [
+    "mekan_mutfak.jpg",
+    "ref_berrin.jpg"
+   ],
+   "istem": "Close-up of Berrin on the countertop, blushing, hand on her chest, shy smile, syrup drop sliding on her cheek, warm light. Berrin wears a clearly visible small gold tiara on top. Exactly two arms. Characters: Baklava Berrin (a glossy square baklava character with layered golden pastry, green pistachio on top, shiny syrup drops, small gold-leaf tiara on top)."
+  },
+  {
+   "ad": "s05",
+   "refler": [
+    "mekan_mutfak.jpg",
+    "ref_tahsin.jpg"
+   ],
+   "istem": "At the far end of the countertop: Tahsin inside his glass jar of brine pushes his round wire glasses up his nose, astonished, eyebrows raised, bubbles rising. Tahsin has exactly two arms only, both raised hands touching his glasses, no other arms hanging at the jar sides. Characters: Turşu Tahsin (an old wrinkled pickled cucumber character inside a glass jar of brine, round wire glasses)."
+  },
+  {
+   "ad": "s06",
+   "refler": [
+    "mekan_ocak.jpg",
+    "ref_cemile.jpg"
+   ],
+   "istem": "On the stove: Cemile, furious, steam blasting from her spout, her hairdo lid rattling on her head, one small arm pointing angrily toward the countertop. Characters: Çaydanlık Cemile Hanım (a white enamel Turkish teapot-kettle character with blue flower pattern; her lid IS her blue hairdo bun, only one lid, nothing floating above her head; spout like a nose)."
+  },
+  {
+   "ad": "s07",
+   "refler": [
+    "mekan_mutfak.jpg",
+    "ref_simit.jpg",
+    "ref_berrin.jpg"
+   ],
+   "istem": "Simit gently sets Berrin down on the countertop and raises one hand politely toward the stove off-screen, nervous face; Berrin hides behind him. Characters: Simit Selim (a golden-brown Turkish simit sesame bagel ring character wearing a red knitted scarf around the lower part of the ring, never over the eyes). Baklava Berrin (a glossy square baklava character with layered golden pastry, green pistachio on top, shiny syrup drops, small gold-leaf tiara on top)."
+  },
+  {
+   "ad": "s08",
+   "refler": [
+    "mekan_ocak.jpg",
+    "ref_cemile.jpg"
+   ],
+   "istem": "Low-angle shot: Cemile towers on the stove like an angry mother-in-law, both small arms on her hips, steam clouds around her, her eyes blazing. Characters: Çaydanlık Cemile Hanım (a white enamel Turkish teapot-kettle character with blue flower pattern; her lid IS her blue hairdo bun, only one lid, nothing floating above her head; spout like a nose)."
+  },
+  {
+   "ad": "s09",
+   "refler": [
+    "mekan_ocak.jpg",
+    "ref_dilek.jpg",
+    "ref_saniye.jpg"
+   ],
+   "istem": "The metal pot on the stove: its lid lifts slightly and Dilek and Saniye peek out side by side, gossiping excitedly, eyes wide. Characters: Dolma Dilek (a stuffed green bell pepper character with rice peeking from the top and a bright green ribbon bow). Sarma Saniye (a rolled dark green grape-leaf sarma character with visible veins, a bright purple ribbon bow and narrow scheming eyes)."
+  },
+  {
+   "ad": "s10",
+   "refler": [
+    "mekan_mutfak.jpg",
+    "ref_simit.jpg",
+    "ref_berrin.jpg"
+   ],
+   "istem": "Berrin stands in the doorway of the open refrigerator reaching out sadly toward Simit on the countertop as the big fridge door begins to close, cold blue light on her, warm light on him. Berrin stands INSIDE the open fridge on the middle shelf, lit by cold blue light, reaching out toward Simit; the fridge door is swinging closed beside her; Simit stands on the countertop in warm light looking at her sadly. Exactly one Simit and one Berrin. Characters: Simit Selim (a golden-brown Turkish simit sesame bagel ring character wearing a red knitted scarf around the lower part of the ring, never over the eyes). Baklava Berrin (a glossy square baklava character with layered golden pastry, green pistachio on top, shiny syrup drops, small gold-leaf tiara on top)."
+  },
+  {
+   "ad": "s11",
+   "refler": [
+    "mekan_mutfak.jpg",
+    "ref_kenan.jpg"
+   ],
+   "istem": "Dark corner behind the bread basket at the end of the countertop: Kenan emerges from the shadow, twirling his curled mustache, a sly villainous smile, a thin strand of melted cheese stretching from his hand, moonlight on his face. Characters: Kaşar Kenan (a pale yellow kaşar cheese slice character with his own cheese-slice body and holes, black vest, thin curled black mustache, half-closed sly eyes; no human skin or neck)."
+  }
+ ]
+}

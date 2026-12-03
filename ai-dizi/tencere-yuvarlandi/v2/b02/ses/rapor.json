@@ -1,0 +1,106 @@
+{
+ "000": {
+  "yazi": "Bir daha gelme!",
+  "duyulan": "Bir daha gelme!",
+  "hata": 0,
+  "sure": 1.28,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "001": {
+  "yazi": "Berrin! Sadece beş dakika!",
+  "duyulan": "Berrin! Sadece 5 dakika!",
+  "hata": 0,
+  "sure": 2.34,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "002": {
+  "yazi": "Anne, bırak konuşayım!",
+  "duyulan": "Anne bırak konuşayım.",
+  "hata": 0,
+  "sure": 1.4,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "003": {
+  "yazi": "Sen bir baklavasın! Kaderin şerbet, onunki susam!",
+  "duyulan": "Sen bir baklavasın, kaderin şerbet onun ki susam.",
+  "hata": 0,
+  "sure": 4.38,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "004": {
+  "yazi": "Cemile Hanımcığım, size lokum getirdim.",
+  "duyulan": "Cemile Hanımcığım, size lokum getirdim.",
+  "hata": 0,
+  "sure": 3.76,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "005": {
+  "yazi": "Aa, ne kibar bir kaşar!",
+  "duyulan": "Aa, ne kibar bir kaşar.",
+  "hata": 0,
+  "sure": 2.46,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "006": {
+  "yazi": "Yetmiş yıllık kaşar ailesindenim efendim.",
+  "duyulan": "Yetmiş yıllık Kaşar ailesindenim efendim.",
+  "hata": 0,
+  "sure": 4.14,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "007": {
+  "yazi": "İşte damat bu!",
+  "duyulan": "İşte damat bu!",
+  "hata": 0,
+  "sure": 1.62,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "008": {
+  "yazi": "Ben onunla asla...",
+  "duyulan": "Ben onunla asla...",
+  "hata": 0,
+  "sure": 1.84,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "009": {
+  "yazi": "Sus! Nişan cumaya!",
+  "duyulan": "Sus! Nişan Cumaya!",
+  "hata": 0,
+  "sure": 2.16,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "010": {
+  "yazi": "Nişan mı?!",
+  "duyulan": "Nişan mı?",
+  "hata": 0,
+  "sure": 0.66,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "011": {
+  "yazi": "Fakir simit âşık olmuş. Bu işe yarar.",
+  "duyulan": "Fakir simit aşık olmuş, bu işe yarar.",
+  "hata": 0,
+  "sure": 4.4,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "012": {
+  "yazi": "Devamı yarın gece.",
+  "duyulan": "Devamı yarın gece.",
+  "hata": 0,
+  "sure": 1.48,
+  "uygun": true,
+  "tek_basina": true
+ }
+}

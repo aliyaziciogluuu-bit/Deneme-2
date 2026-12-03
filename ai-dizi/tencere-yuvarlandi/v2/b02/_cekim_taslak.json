@@ -1,0 +1,80 @@
+[
+ {
+  "n": 1,
+  "sahne": "s01",
+  "sira": 0,
+  "adet": 1
+ },
+ {
+  "n": 1,
+  "sahne": "s02",
+  "sira": 0,
+  "adet": 1
+ },
+ {
+  "n": 1,
+  "sahne": "s03",
+  "sira": 0,
+  "adet": 2
+ },
+ {
+  "n": 1,
+  "sahne": "s03",
+  "sira": 1,
+  "adet": 2
+ },
+ {
+  "n": 1,
+  "sahne": "s04",
+  "sira": 0,
+  "adet": 1
+ },
+ {
+  "n": 1,
+  "sahne": "s05",
+  "sira": 0,
+  "adet": 2
+ },
+ {
+  "n": 1,
+  "sahne": "s05",
+  "sira": 1,
+  "adet": 2
+ },
+ {
+  "n": 1,
+  "sahne": "s06",
+  "sira": 0,
+  "adet": 1
+ },
+ {
+  "n": 1,
+  "sahne": "s07",
+  "sira": 0,
+  "adet": 1
+ },
+ {
+  "n": 1,
+  "sahne": "s08",
+  "sira": 0,
+  "adet": 1
+ },
+ {
+  "n": 1,
+  "sahne": "s09",
+  "sira": 0,
+  "adet": 1
+ },
+ {
+  "n": 1,
+  "sahne": "s10",
+  "sira": 0,
+  "adet": 2
+ },
+ {
+  "n": 1,
+  "sahne": "s10",
+  "sira": 1,
+  "adet": 2
+ }
+]

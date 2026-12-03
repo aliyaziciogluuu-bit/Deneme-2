@@ -1,0 +1,26 @@
+{
+ "not": "Tencere Yuvarlandı sabit mekânları (3 Ara). Her sahne üretiminde ilgili mekân görseli referans olarak verilir.",
+ "stil": "",
+ "son": "",
+ "gorseller": [
+  {
+   "ad": "mutfak",
+   "refler": [],
+   "istem": "Stylized 3D animated soap-opera set, cinematic dramatic night lighting, glossy realistic textures, empty set with no characters, no faces on any object, no humans, no text, no letters, no logos, plain unlabeled jars. Vertical 9:16, full-bleed, no black bars. A small cozy old Istanbul apartment kitchen at night, seen from the countertop level: on the LEFT a tall white retro refrigerator; in the CENTER a long warm wooden countertop with a bread basket, a row of empty Turkish tea glasses on saucers and a plain ceramic bowl; on the RIGHT a white four-burner gas stove with one plain metal cooking pot; behind, blue-and-white patterned wall tiles, a window with moonlight and city lights, copper pans hanging. Warm orange under-cabinet light on the countertop, cold blue moonlight from the window."
+  },
+  {
+   "ad": "buzdolabi",
+   "refler": [
+    "mutfak.jpg"
+   ],
+   "istem": "Stylized 3D animated soap-opera set, cinematic dramatic night lighting, glossy realistic textures, empty set with no characters, no faces on any object, no humans, no text, no letters, no logos, plain unlabeled jars. Vertical 9:16, full-bleed, no black bars. Inside the same white retro refrigerator from the reference kitchen, seen from the front with the door open: three bright glass shelves with smooth plain edges, plain unlabeled glass jars with white lids, a small butter dish, two vegetable drawers at the bottom; cold blue-white light, slight frost. Nothing written anywhere."
+  },
+  {
+   "ad": "ocak",
+   "refler": [
+    "mutfak.jpg"
+   ],
+   "istem": "Stylized 3D animated soap-opera set, cinematic dramatic night lighting, glossy realistic textures, empty set with no characters, no faces on any object, no humans, no text, no letters, no logos, plain unlabeled jars. Vertical 9:16, full-bleed, no black bars. Close view of the same white four-burner gas stove from the reference kitchen: one plain metal cooking pot with a lid on the front burner, blue-and-white wall tiles behind, the warm wooden countertop at the left edge, small blue flame under the pot, dramatic warm light."
+  }
+ ]
+}
