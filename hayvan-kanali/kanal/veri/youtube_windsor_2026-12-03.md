@@ -35,3 +35,8 @@ Not: YouTube Analytics 2–3 gün gecikmeli; 1–3 Ara yayınları (kedi dili Za
 - Yaş: 13–24 %10,4 · 25–44 %52,2 · 45+ %47,1 (toplam ~%100 yuvarlama). Viral Shorts kitlesi (13–24) bizde çok az; kanal profili tanıtım ve uzun belgesellerle yaşlı kitleye oturmuş.
 - Ülke: Türkiye %95, Azerbaycan %5.
 - Sonuç: tavanın nedenleri (önem sırası) 1) ilk saniye kaydırma, 2) 5–13 sn kopuş, 3) izlemeyen tanıtım aboneleri ve yaşlı kitle profili → zayıf ilk test sinyali, 4) günde 4–5 karışık tarz yayın (çizim/gerçekçi/3D/Zack) kanal kimliğini ve dağıtımı bölüyor.
+
+## 4 Ara 01:15 okuması (Windsor önbellek, 1–4 Ara aralığı; deneme paketi yenileme vermiyor)
+- Dil–direk, kedi dili ve diğer Zack Shorts'ları henüz yok (YouTube Analytics gecikmesi).
+- Bu aralıkta en iyi: Çıyan baş/kuyruk 1.135 görüntüleme, engaged 537 (**kalma ≈ %47**), ort. izleme %76 · Sivrisinek 760, engaged 289 (**≈ %38**), %69, 16 beğeni · Baykuş başını çevirir 373, engaged 150 (**≈ %40**), %58.
+- Sonuç değişmedi: izleyen sonuna kadar izliyor (%69–76), ama akışta görenlerin yarıdan fazlası ilk saniyelerde kaydırıyor (kalma %38–47). Dil–direk için kalma oranı 6 Ara'dan sonra Windsor'da ya da şimdi Studio > Analytics > Etkileşim'de.
