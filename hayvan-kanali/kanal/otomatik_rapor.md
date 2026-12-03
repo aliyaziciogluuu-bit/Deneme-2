@@ -1,6 +1,6 @@
-# Otomatik bekçi raporu – 02.12.2026 06:46
+# Otomatik bekçi raporu – 03.12.2026 06:44
 
-Boş disk: 5.9 GB (HATA: en az 7 GB)
+Boş disk: 5.0 GB (HATA: en az 7 GB)
 
 ### 00-fragman
 - Temiz.
@@ -24,6 +24,7 @@ Boş disk: 5.9 GB (HATA: en az 7 GB)
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 03-kirpi
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.rspca.org.uk/adviceandwelfare/wildlife/hedgehogs/garden — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 04-yarasa
@@ -36,9 +37,14 @@ Boş disk: 5.9 GB (HATA: en az 7 GB)
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 07-kirlangic
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.rspca.org.uk/adviceandwelfare/wildlife/birds/baby/swifts — açılamayan kaynak listede kalmaz
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.rspca.org.uk/adviceandwelfare/wildlife/birds/baby — açılamayan kaynak listede kalmaz
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.rspca.org.uk/adviceandwelfare/wildlife/birds/injured — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 08-kara-kurbagasi
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.rspca.org.uk/adviceandwelfare/wildlife/amphibians — açılamayan kaynak listede kalmaz
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/firstaid — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 09-yilan-inek
@@ -66,5 +72,6 @@ Boş disk: 5.9 GB (HATA: en az 7 GB)
 - UYARI: kaynak açılamıyor (HTTP 404): https://www.doi.org/10.33706/jemcr.1614170 — açılamayan kaynak listede kalmaz
 
 ### 15-kis-derlemesi
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.rspca.org.uk/adviceandwelfare/wildlife — açılamayan kaynak listede kalmaz
 - YAPILACAK: uzun: video, kaynaklarından eski (28.11 20:52) → yeniden üretilmeli
 
