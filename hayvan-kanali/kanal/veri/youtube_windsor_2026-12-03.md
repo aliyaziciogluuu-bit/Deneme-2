@@ -28,3 +28,10 @@ Not: YouTube Analytics 2–3 gün gecikmeli; 1–3 Ara yayınları (kedi dili Za
 (1'in üstü = tekrar izleme.)
 
 **İkinci sızıntı: 5–13. saniye.** İlk saniyeyi geçen izleyici, kanca cevaplanıp açıklama başladığı anda kopuyor. Kural (zack_tarzi.md'ye eklendi): kancadan hemen sonra (2–4. sn) en çarpıcı ikinci bilgi / tehlikenin tırmanması; açıklama ondan sonra; cevap ve çözüm sona. İlk uygulama: z7 (c4 → 2. sıra).
+
+## Kitle teşhisi (son 28 gün, Windsor)
+- Trafik: Shorts akışı 11.698 (kalma %39) · **Reklam (ücretli tanıtım) 8.536 (%39'u tüm görüntülemenin)** · Arama 856 · **Aboneler 580** · İlgili video 285 · Kanal sayfası 128 · Bildirim 12.
+- ~380 aboneye rağmen 28 günde abonelerden yalnız 580 görüntüleme (tüm videolar toplamı) ve abone kalma oranı %40 → tanıtımla gelen aboneler izlemiyor; YouTube yeni Shorts'u önce bu kitleye/benzerine gösterip zayıf sinyal alıyor.
+- Yaş: 13–24 %10,4 · 25–44 %52,2 · 45+ %47,1 (toplam ~%100 yuvarlama). Viral Shorts kitlesi (13–24) bizde çok az; kanal profili tanıtım ve uzun belgesellerle yaşlı kitleye oturmuş.
+- Ülke: Türkiye %95, Azerbaycan %5.
+- Sonuç: tavanın nedenleri (önem sırası) 1) ilk saniye kaydırma, 2) 5–13 sn kopuş, 3) izlemeyen tanıtım aboneleri ve yaşlı kitle profili → zayıf ilk test sinyali, 4) günde 4–5 karışık tarz yayın (çizim/gerçekçi/3D/Zack) kanal kimliğini ve dağıtımı bölüyor.
