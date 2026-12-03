@@ -1,0 +1,133 @@
+{
+ "cekimler": [
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s1a",
+     "klip": "s1a",
+     "kt": [
+      0,
+      1.7
+     ]
+    },
+    {
+     "gorsel": "s1b",
+     "klip": "s1b",
+     "kt": [
+      0,
+      1.2
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s2a",
+     "klip": "s2a",
+     "kt": [
+      0,
+      1.8
+     ]
+    },
+    {
+     "gorsel": "s2b",
+     "klip": "s2b",
+     "kt": [
+      0,
+      1.7
+     ]
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s3a",
+     "klip": "s3a",
+     "kt": [
+      0,
+      4.2
+     ]
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s4a",
+     "klip": "s4a",
+     "kt": [
+      0,
+      1.9
+     ]
+    },
+    {
+     "gorsel": "s4b",
+     "klip": "s4b",
+     "kt": [
+      0,
+      1.2
+     ]
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s5a",
+     "klip": "s5a",
+     "kt": [
+      0,
+      1.7
+     ]
+    },
+    {
+     "gorsel": "s5b",
+     "klip": "s5b",
+     "kt": [
+      0,
+      1.6
+     ]
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s6a",
+     "klip": "s6a",
+     "kt": [
+      0,
+      3.4
+     ]
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s7a",
+     "klip": "s7a",
+     "kt": [
+      0,
+      4.2
+     ]
+    }
+   ],
+   "kesme": true
+  }
+ ]
+}
