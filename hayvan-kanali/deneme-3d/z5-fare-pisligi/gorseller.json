@@ -1,0 +1,89 @@
+{
+ "not": "nano-banana karakter referanslı; s1a/s1b/s3b 2. üretim, s7a Kontext (yazı silindi)",
+ "gorseller": [
+  {
+   "ad": "s1a",
+   "oran": "9:16",
+   "bas": [
+    0.445,
+    0.305,
+    0.25
+   ]
+  },
+  {
+   "ad": "s1b",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s2a",
+   "oran": "9:16",
+   "bas": [
+    0.45,
+    0.62,
+    0.54
+   ]
+  },
+  {
+   "ad": "s2b",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s3a",
+   "oran": "9:16",
+   "bas": [
+    0.52,
+    0.37,
+    0.14
+   ]
+  },
+  {
+   "ad": "s3b",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s4a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s4b",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s5a",
+   "oran": "9:16",
+   "bas": [
+    0.8,
+    0.38,
+    0.28
+   ]
+  },
+  {
+   "ad": "s6a",
+   "oran": "9:16",
+   "bas": [
+    0.65,
+    0.4,
+    0.32
+   ]
+  },
+  {
+   "ad": "s6b",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s7a",
+   "oran": "9:16",
+   "bas": [
+    0.59,
+    0.235,
+    0.15
+   ]
+  }
+ ]
+}

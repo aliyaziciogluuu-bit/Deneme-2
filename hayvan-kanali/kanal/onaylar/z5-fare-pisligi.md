@@ -3,3 +3,4 @@
 |---|---|---|---|
 | 0 | Konu avcısı | 2. sıra (31/35) | kanal sahibi seçti |
 | 1 | Bilgi kontrolcüsü | ONAY | dogruluk 9, guvenlik 9; "fare zehirlenmesi" etiketi çıktı, uzman cümlesi ve healthcare provider eşlemesi eklendi |
+| 2 | Görsel denetçi | KABUL (4 RET → 2. tur KABUL) | s1a çuval yazısı, s1b pislik biçimi, s3b anatomi, s7a kutu logoları |
