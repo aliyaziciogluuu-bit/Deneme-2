@@ -15,3 +15,7 @@
 - Tur 1: 15 KABUL, s1a RET (tek el, koku jesti gibi). s1a iki elle yeniden üretildi → KABUL. İlk kare s1b (yakın plan, iki el), s1a ikinci çekim.
 - Referans ref_adam.jpg'deki kedi kırpıldı (z7 referansında kedi vardı).
 - Ses: c6 "hapşırığı" Whisper'da sürekli "hapşırı/apşır" duyuldu → "Tutma, bırak; mendilini ya da dirseğini kullan." (anlam aynı, 0 fark).
+
+## Klip denetimi — 12 KABUL, 2 KIRP → uygulandı
+- s1b 1,7 sn sonrası yanak pembe kütleye dönüşüyor → yalnız 0–1,5; c1'in 3. çekimi s1a 1,5–3,0.
+- s7a 1,2 sn'de el bulanık kütle → 0–1,0.

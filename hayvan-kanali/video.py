@@ -468,13 +468,14 @@ class Sahne:
         if DIKEY and self.senaryo.get("kanca"):
             f = ImageFont.truetype(YAZI_KALIN, 170)
             kelimeler = " ".join(self.senaryo["kanca"]).split()
-            while max(f.getlength(k) for k in kelimeler) > G - 70 and f.size > 96:
+            PAY = 150  # 3 Ara (z8): açılış vuruşu ilk 0,4 sn %7 büyütür; uzun kanca kelimesi (HAPŞIRIĞINI) kenardan taşıyordu
+            while max(f.getlength(k) for k in kelimeler) > G - PAY and f.size > 96:
                 f = ImageFont.truetype(YAZI_KALIN, f.size - 6)
             def kir(font):  # satırları genişliğe göre yeniden kır
                 sat, s = [], ""
                 for k in kelimeler:
                     aday = (s + " " + k).strip()
-                    if font.getlength(aday) <= G - 70:
+                    if font.getlength(aday) <= G - PAY:
                         s = aday
                     else:
                         sat.append(s)
