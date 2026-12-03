@@ -1,0 +1,51 @@
+{
+ "000": {
+  "yazi": "Ayazda bu direği yalarsan dilin yapışabilir.",
+  "duyulan": "Ayaz'da bu direği yalarsan dilin yapışabilir.",
+  "hata": 0,
+  "sure": 2.7,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Çünkü metal, dilinin ısısını vücudundan hızlı çalar.",
+  "duyulan": "Çünkü metal dilinin ısısını vücudundan hızlı çalar.",
+  "hata": 0,
+  "sure": 3.31,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Dilindeki ıslaklık donar; buz, dili direğe kilitler.",
+  "duyulan": "Dilindeki ıslaklık donar, buz, dili direğe kilitler.",
+  "hata": 0,
+  "sure": 3.94,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Sert çekersen dilinin bir parçası direkte kalabilir.",
+  "duyulan": "Sert çekersen dilinin bir parçası direkte kalabilir.",
+  "hata": 0,
+  "sure": 2.94,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Çekme; değdiği yere sıcak değil, ılık su dök.",
+  "duyulan": "Çekme, değdiği yere sıcak değil, ılık su dök.",
+  "hata": 0,
+  "sure": 3.0,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Kurtulmazsa ya da dil yaralanırsa acil yardım iste.",
+  "duyulan": "Kurtulmazsa ya da dil yaralanırsa acil yardım iste.",
+  "hata": 0,
+  "sure": 3.1,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Karamel yalnızca havlıyor; sen de o direğe yaklaşma:",
+  "duyulan": "Karamer yalnızca havlıyor. Sen de o direğe yaklaşma.",
+  "hata": 1,
+  "sure": 2.78,
+  "uygun": true
+ }
+}

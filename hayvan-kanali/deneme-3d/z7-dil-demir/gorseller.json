@@ -1,0 +1,76 @@
+{
+ "not": "nano-banana-pro 2K, karakter referanslı; s1a/s1b/s4a 2. tur (dil teması), s5a = s1b_t2",
+ "gorseller": [
+  {
+   "ad": "s1a",
+   "oran": "9:16",
+   "bas": [
+    0.44,
+    0.36,
+    0.24
+   ]
+  },
+  {
+   "ad": "s1b",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s2a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s2b",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s3a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s4a",
+   "oran": "9:16",
+   "bas": [
+    0.56,
+    0.27,
+    0.18
+   ]
+  },
+  {
+   "ad": "s4b",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s5a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s5b",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s6a",
+   "oran": "9:16",
+   "bas": [
+    0.48,
+    0.35,
+    0.3
+   ]
+  },
+  {
+   "ad": "s7a",
+   "oran": "9:16",
+   "bas": [
+    0.51,
+    0.52,
+    0.47
+   ]
+  }
+ ]
+}

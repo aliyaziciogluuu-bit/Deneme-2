@@ -1,0 +1,61 @@
+{
+ "s1a": {
+  "istem": "Bright sunny winter morning in a snowy Turkish village courtyard. Close medium shot, three-quarter side view: the young man's face is pressed right up against a plain grey frost-covered iron pole, his tongue is sticking out and the tip of his tongue is frozen flat onto the frosty metal surface, physically touching and stuck to the pole, white frost around the contact point; his eyes are wide open in shock looking sideways straight into the camera, gloved hands raised in panic. The dog beside him barks at the pole. Sparkling snow, blue sky, strong sunlight. Keep the man exactly identical to the reference face: young man, short dark hair, light stubble; he wears a navy puffer winter jacket, no hat. Keep the dog exactly identical to the reference: caramel fur, white chest blaze and white face stripe, white tail tip, floppy ears, black nose, red collar with small silver tag. Realistic 3D CGI like a video game cutscene (Unreal Engine 5), natural proportions, normal-sized eyes, not cartoon, crisp high contrast, vivid colors. No other characters, no cat. Vertical 9:16. No text, no letters, no numbers, no logos, no watermark.",
+  "ref": [
+   "ref_adam.jpg",
+   "ref_karamel.jpg"
+  ]
+ },
+ "s1b": {
+  "istem": "Extreme macro close-up, side view: a pink human tongue tip pressed flat against a frost-covered grey iron pole, the tongue is touching the metal with no gap, frozen onto it, white ice crystals bonding the tongue to the pole along the contact line, tiny breath steam, bright winter sunlight, shallow depth of field. Only lips and tongue visible, no full face. Realistic 3D CGI like a video game cutscene (Unreal Engine 5), natural proportions, normal-sized eyes, not cartoon, crisp high contrast, vivid colors. Vertical 9:16. No text, no letters, no numbers, no logos.",
+  "ref": []
+ },
+ "s2a": {
+  "istem": "Semi-transparent X-ray style cross-section of a tongue touching a frozen metal pole: glowing warm orange heat streams flow out of the tongue into the icy cyan metal and race away inside the pole like rivers of light, the metal glowing cold blue. Cinematic 3D medical/science visualization, macro, glossy realistic textures, dramatic rim light, vivid warm orange versus icy cyan contrast. Vertical 9:16. No text, no letters, no numbers, no labels, no logos.",
+  "ref": []
+ },
+ "s2b": {
+  "istem": "Cross-section inside a tongue: red blood vessels glow warm and pulse trying to send heat to the surface, but icy cyan cold creeps in from the metal side and frost spreads over the tongue surface. Cinematic 3D medical/science visualization, macro, glossy realistic textures, dramatic rim light, vivid warm orange versus icy cyan contrast. Vertical 9:16. No text, no letters, no numbers, no labels, no logos.",
+  "ref": []
+ },
+ "s3a": {
+  "istem": "Microscopic macro view of the tongue surface papillae covered in a thin film of saliva freezing into sparkling ice crystals that grow into the tiny pits and scratches of the metal surface, locking the two surfaces together like interlocking teeth. Cinematic 3D medical/science visualization, macro, glossy realistic textures, dramatic rim light, vivid warm orange versus icy cyan contrast. Vertical 9:16. No text, no letters, no numbers, no labels, no logos.",
+  "ref": []
+ },
+ "s4a": {
+  "istem": "Snowy village courtyard, bright daylight, side view: the young man leans his body back away from a frosty grey iron pole but his outstretched tongue is still frozen onto the metal surface, the tongue tip touching and stuck to the pole, tongue stretched between his mouth and the pole, face in pain and panic, hands gripping the air. The dog sits beside him covering its eyes with one paw. No blood, no wound. Keep the man exactly identical to the reference face: young man, short dark hair, light stubble; he wears a navy puffer winter jacket, no hat. Keep the dog exactly identical to the reference: caramel fur, white chest blaze and white face stripe, white tail tip, floppy ears, black nose, red collar with small silver tag. Realistic 3D CGI like a video game cutscene (Unreal Engine 5), natural proportions, normal-sized eyes, not cartoon, crisp high contrast, vivid colors. No other characters, no cat. Vertical 9:16. No text, no letters, no numbers, no logos, no watermark.",
+  "ref": [
+   "ref_adam.jpg",
+   "ref_karamel.jpg"
+  ]
+ },
+ "s4b": {
+  "istem": "Extreme macro of a frosty grey iron pole surface with a tiny pale pink patch of skin left stuck in the white frost, ominous dramatic light, no blood, no gore. Realistic 3D CGI like a video game cutscene (Unreal Engine 5), natural proportions, normal-sized eyes, not cartoon, crisp high contrast, vivid colors. Vertical 9:16. No text, no letters, no numbers, no logos.",
+  "ref": []
+ },
+ "s5a": {
+  "istem": "Snowy village courtyard, bright daylight, side view: the young man's tongue is still frozen onto a frosty grey iron pole, the tongue tip physically touching and stuck to the metal, his face only a few centimeters from the pole; with one hand he carefully pours lukewarm water from a mug right onto the spot where his tongue touches the pole, gentle steam rising, water running down the metal and melting the frost. The dog sits nearby watching hopefully. Keep the man exactly identical to the reference face: young man, short dark hair, light stubble; he wears a navy puffer winter jacket, no hat. Keep the dog exactly identical to the reference: caramel fur, white chest blaze and white face stripe, white tail tip, floppy ears, black nose, red collar with small silver tag. Realistic 3D CGI like a video game cutscene (Unreal Engine 5), natural proportions, normal-sized eyes, not cartoon, crisp high contrast, vivid colors. No other characters, no cat. Vertical 9:16. No text, no letters, no numbers, no logos, no watermark.",
+  "ref": [
+   "ref_adam.jpg",
+   "ref_karamel.jpg"
+  ]
+ },
+ "s5b": {
+  "istem": "Macro close-up: lukewarm water flows over the frosty metal where a pink tongue touches it, the white ice melts away into clear droplets and the tongue tip gently comes free from the pole, soft steam, bright winter light. Only the tongue tip and lips visible. Realistic 3D CGI like a video game cutscene (Unreal Engine 5), natural proportions, normal-sized eyes, not cartoon, crisp high contrast, vivid colors. Vertical 9:16. No text, no letters, no numbers, no logos.",
+  "ref": []
+ },
+ "s6a": {
+  "istem": "Snowy village courtyard: the young man stands a step away from the frosty iron pole holding a smartphone to his ear calling for help, other hand over his mouth, worried, the dog presses against his leg looking up at him. Phone screen not visible. Keep the man exactly identical to the reference face: young man, short dark hair, light stubble; he wears a navy puffer winter jacket, no hat. Keep the dog exactly identical to the reference: caramel fur, white chest blaze and white face stripe, white tail tip, floppy ears, black nose, red collar with small silver tag. Realistic 3D CGI like a video game cutscene (Unreal Engine 5), natural proportions, normal-sized eyes, not cartoon, crisp high contrast, vivid colors. No other characters, no cat. Vertical 9:16. No text, no letters, no numbers, no logos, no watermark.",
+  "ref": [
+   "ref_adam.jpg",
+   "ref_karamel.jpg"
+  ]
+ },
+ "s7a": {
+  "istem": "Bright sunny snowy village courtyard: the dog stands guard in front of the frosty iron pole, barking playfully straight at the camera, ears floppy, the young man in the background holding a steaming mug and laughing. Keep the man exactly identical to the reference face: young man, short dark hair, light stubble; he wears a navy puffer winter jacket, no hat. Keep the dog exactly identical to the reference: caramel fur, white chest blaze and white face stripe, white tail tip, floppy ears, black nose, red collar with small silver tag. Realistic 3D CGI like a video game cutscene (Unreal Engine 5), natural proportions, normal-sized eyes, not cartoon, crisp high contrast, vivid colors. No other characters, no cat. Vertical 9:16. No text, no letters, no numbers, no logos, no watermark.",
+  "ref": [
+   "ref_adam.jpg",
+   "ref_karamel.jpg"
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "model": "kling",
+ "bitis": "ayni",
+ "klipler": [
+  {
+   "ad": "s1b",
+   "gorsel": "s1b",
+   "sure": 5,
+   "istem": "Sudden fast motion: frost crystals grow rapidly across the metal around the tongue tip, the tongue twitches but cannot pull away, tiny breath steam puffs; slow camera push-in. Smooth fluid motion, consistent shapes, no morphing, no new objects, no text."
+  },
+  {
+   "ad": "s2a",
+   "gorsel": "s2a",
+   "sure": 5,
+   "istem": "Glowing warm orange heat streams pour out of the tongue into the icy blue metal and race away inside the pole like rivers of light; the metal pulses cold blue; slow push-in. Smooth fluid motion, consistent shapes, no morphing, no new objects, no text."
+  },
+  {
+   "ad": "s2b",
+   "gorsel": "s2b",
+   "sure": 5,
+   "istem": "The red blood vessels pulse and glow trying to warm the surface, but icy cyan frost spreads quickly over the tongue surface from the metal side. Smooth fluid motion, consistent shapes, no morphing, no new objects, no text."
+  },
+  {
+   "ad": "s3a",
+   "gorsel": "s3a",
+   "sure": 5,
+   "istem": "The saliva film freezes into sparkling ice crystals that grow and lock into the tiny pits of the metal, crystals snapping into place like interlocking teeth; slow push-in. Smooth fluid motion, consistent shapes, no morphing, no new objects, no text."
+  },
+  {
+   "ad": "s4a",
+   "gorsel": "s4a",
+   "sure": 5,
+   "istem": "The man pulls back hard, his stretched tongue stays frozen to the pole and pulls taut, he flails his arms in panic, the dog keeps covering its eyes with its paw and peeks once. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, the tongue stays stuck to the pole, no new animals or people appear, no morphing, no extra limbs or fingers, the tongue stays intact and attached to the pole, no blood, no tearing, no text."
+  },
+  {
+   "ad": "s4b",
+   "gorsel": "s4b",
+   "sure": 5,
+   "istem": "Very slight slow camera drift on the tiny pale pink patch stuck in the frost, frost glitters, a faint cold mist drifts. Smooth fluid motion, consistent shapes, no morphing, no new objects, no text."
+  },
+  {
+   "ad": "s5a",
+   "gorsel": "s5a",
+   "sure": 5,
+   "istem": "A stream of lukewarm water is poured from above onto the exact point where the tongue touches the frosty pole, gentle steam rises, the white frost melts into clear droplets running down the metal. Smooth fluid motion, consistent shapes, no morphing, no new objects, no text."
+  },
+  {
+   "ad": "s5b",
+   "gorsel": "s5b",
+   "sure": 5,
+   "istem": "The water washes over the contact point, the last ice melts away and the tongue tip gently slides free from the metal, droplets fall, soft steam. Smooth fluid motion, consistent shapes, no morphing, no new objects, no text."
+  },
+  {
+   "ad": "s6a",
+   "gorsel": "s6a",
+   "sure": 5,
+   "istem": "The man speaks into the phone worriedly, nodding, his other hand over his mouth, the dog presses against his leg and looks up at him, then at the camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no text."
+  },
+  {
+   "ad": "s7a",
+   "gorsel": "s7a",
+   "sure": 5,
+   "istem": "The dog barks playfully twice straight at the camera, tail wagging, then tilts its head; the man in the background laughs and sips from the steaming mug. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no text."
+  }
+ ]
+}
