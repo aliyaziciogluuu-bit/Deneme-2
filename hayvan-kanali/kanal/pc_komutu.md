@@ -76,3 +76,13 @@ B) 3D seri 1 (şu an 19:00) → Ocak'a, aynı sıra (bugün 3 Ara 19:00'daki "Ka
 C) 21:00 kanca paketlerine, 12:00 Shorts'larına ve 18:00 uzun videolara DOKUNMA.
 D) Rapor: her satır için "eski tarih → yeni tarih, doğrulandı (ekran görüntüsü)" ya da "atlandı, neden". Sonunda 4–14 Ara arası her günün planlı yayın listesi.
 ```
+
+## Beşinci komut (3 Ara 18:20, kırlangıç yayın sonrası)
+Bilgisayardaki Claude'a yapıştır:
+```
+YouTube Studio'da Avludaki Komşular kanalında şu üç işi yap. Planlı videoların görünürlük ekranını açma, hiçbir videoda "Şimdi yayınla" seçme, video silme ya da yeniden yükleme yapma:
+1) "Kırlangıç Her Yıl Aynı Yuvaya mı Dönüyor?" videosuna şu yorumu yaz ve sabitle: 🌿 Senin oralarda saçağa yuva yapan kırlangıç var mı, her yıl geri geliyor mu? Yorumlarda yaz. Bir sonraki videoda hangi hayvanı merak ediyorsun? Yaz, anlatalım 🐦
+2) 4 Ara ve 5 Ara 12:00'de planlı iki kırlangıç Shorts'unda "İlgili video" alanını bu kırlangıç videosu yap (yalnız bu alan; tarih ve görünürlüğe dokunma).
+3) Karga videosunun ("Karga Seni Tanıyor mu?…") bitiş ekranındaki video öğesini kırlangıç videosuyla değiştir (abone ve liste öğeleri kalsın).
+Bitince her adım için "tamam / sorun: …" yaz.
+```
