@@ -8,3 +8,7 @@
 # 20:54
 - Dil–direk (z7, 20:30): 39 / ilk 24 dk (~1,6/dk), 1 yorum (sabit), ort. izleme % henüz yok; kapak yazılı kare ("Ayazda bu" altyazılı) kaldı
 - Karasinek (19:00): 168 / ilk 1 sa 54 dk (46 dk'da 52 → ~1,1/dk)
+
+# 22:37
+- Dil–direk: 255 / ilk 2 sa 7 dk (24→127 dk arası ~2,1/dk, hızlanıyor), 4 beğeni, sıralama 6/10 (yeşil tik), ort. izleme % henüz yok
+- Kıyas: yarasa (16:00) 679 / 3 sa 46 dk (~3/dk ortalama)
