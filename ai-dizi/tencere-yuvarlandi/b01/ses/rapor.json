@@ -30,5 +30,21 @@
   "sure": 2.26,
   "uygun": false,
   "tek_basina": true
+ },
+ "004": {
+  "yazi": "Ben Turşu Tahsin. Bu mutfakta kırk yıldır ekşiyorum. Böyle bakışı ilk kez gördüm.",
+  "duyulan": "Ben Turşu Tahsin, bu mutfakta 40 yıldır ekşiyorum, böyle bakışı ilk kez gördüm.",
+  "hata": 0,
+  "sure": 6.76,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "005": {
+  "yazi": "Ama her aşkın bir kaynanası vardır.",
+  "duyulan": "Ama her aşkın bir kaynanası vardır.",
+  "hata": 0,
+  "sure": 3.58,
+  "uygun": true,
+  "tek_basina": true
  }
 }
