@@ -36,6 +36,8 @@ def bicim_ayarla(senaryo):
     if senaryo.get("altyazi_stili") == "zack":  # 1 Ara: Zack temposu — kısa cümle arası, kısa kuyruk
         ARA_CUMLE, BITIS = 0.2, 1.2
         GIRIS = 0.15  # 2 Ara: kedi dili izleyicinin %48,6'sı kaydırıp geçti; anlatıcı ilk anda başlasın (eski 0,7 sn sessizlik)
+    if "ara_cumle" in senaryo:  # 3 Ara: isteğe bağlı cümle arası (Tezgâh TV diyalogları); verilmezse eski davranış
+        ARA_CUMLE = float(senaryo["ara_cumle"])
     G, Y = (1080, 1920) if DIKEY else (1920, 1080)
     PARCA_SINIR = 38 if DIKEY else 74
 SR = 48000
@@ -249,11 +251,12 @@ def yukleme_yaz(senaryo, cumleler, yol: pathlib.Path):
                 "seslendirme yapay zekâ ile yapılmıştır."
     elif not gercek and beyan.startswith("Gerçek fotoğraflar"):
         beyan = varsayilan
-    satirlar += ["", beyan]
+    if beyan not in "\n".join(satirlar):  # 3 Ara: açıklamada zaten varsa ikinci kez yazma
+        satirlar += ["", beyan]
     if senaryo.get("ambiyans", {}).get("kaynak"):
         satirlar += ["Doğa sesi: " + senaryo["ambiyans"]["kaynak"]]
     imza = (KOK / "kanal" / "imza.txt")
-    if imza.exists():
+    if imza.exists() and senaryo.get("tur") != "dizi":  # 3 Ara: kanal imzası dizi (Tezgâh TV) videolarına girmesin
         satirlar += ["", imza.read_text(encoding="utf-8").strip()]
     satirlar += ["", "ETİKETLER", ", ".join(senaryo.get("etiketler", []))]
     yol.write_text("\n".join(satirlar) + "\n", encoding="utf-8")

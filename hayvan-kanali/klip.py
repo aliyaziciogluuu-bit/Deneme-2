@@ -122,7 +122,7 @@ def main():
             girdi = {"prompt": k["istem"], "image": resim, "resolution": "720p", "num_frames": 81,
                      "frames_per_second": 16, "interpolate_output": True}
         else:
-            girdi = {"prompt": k["istem"], "start_image": resim, "duration": k.get("sure", 5), "negative_prompt": OLUMSUZ}
+            girdi = {"prompt": k["istem"], "start_image": resim, "duration": k.get("sure", 5), "negative_prompt": k.get("olumsuz", OLUMSUZ)}  # 3 Ara: klip başına isteğe bağlı "olumsuz" (Tezgâh TV dersi: işaret sızıntısı)
             # 3 Ara: bitiş karesi (Kling end_image) — test: karakter son saniyede bozulmuyor, döngü kusursuz.
             # klipte "bitis": "ayni" (başlangıçla aynı kare) ya da bir görsel adı; ya da klipler.json üst düzeyde "bitis": "ayni".
             # 3 Ara (kanal sahibi: "2. yöntemi kalıcı ekle"): VARSAYILAN "ayni". İlerleyen eylemde (kapı kapanıyor, gaz yayılıyor)
