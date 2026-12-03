@@ -1,6 +1,6 @@
 # Tencere Yuvarlandı — Bölüm 1 teslim (3 Ara 2026)
 
-Video: `video.mp4` (47 sn, 1080x1920). Son kontrol: BÜTÜN TESTLER GEÇTİ. Kalite kontrol: ONAY.
+Video: `video.mp4` (47 sn, 1080x1920, tam hareketli — 3 Ara 2. sürüm). Son kontrol: BÜTÜN TESTLER GEÇTİ.
 Tam YouTube metni (başlık, açıklama, etiketler): `yukleme.txt`.
 
 ## YouTube
