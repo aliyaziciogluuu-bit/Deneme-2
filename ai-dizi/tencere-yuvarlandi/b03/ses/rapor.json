@@ -1,0 +1,114 @@
+{
+ "000": {
+  "yazi": "Ben dolmayım!",
+  "duyulan": "Ben dolmayım.",
+  "hata": 0,
+  "sure": 1.22,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "001": {
+  "yazi": "Sen sarmasın!",
+  "duyulan": "Sen sarmasın!",
+  "hata": 0,
+  "sure": 1.28,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "002": {
+  "yazi": "Bu mutfakta kırk yıldır tek bir soru sorulur. Ve kırk yıldır cevabı yoktur.",
+  "duyulan": "Bu mutfakta kırk yıldır tek bir soru sorulur ve kırk yıldır cevabı yoktur.",
+  "hata": 0,
+  "sure": 6.44,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "003": {
+  "yazi": "O gece savaş çıkacaktı.",
+  "duyulan": "O gece savaş çıkacaktı.",
+  "hata": 0,
+  "sure": 2.22,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "004": {
+  "yazi": "Durun! İkiniz de aynı yapraktan çıktınız!",
+  "duyulan": "Durun! İkiniz de aynı yapraktan çıktınız.",
+  "hata": 0,
+  "sure": 2.76,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "005": {
+  "yazi": "Annem, ikimizi aynı tencerede pişirmişti.",
+  "duyulan": "Annem, ikimizi aynı tencerede pişirmişti.",
+  "hata": 0,
+  "sure": 5.4,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "006": {
+  "yazi": "Bazen bir simit, bir tencereyi barıştırır.",
+  "duyulan": "Bazen bir simit bir tencereyi barıştırır.",
+  "hata": 0,
+  "sure": 3.94,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "007": {
+  "yazi": "O gece Tezgâh Mahallesi'nin bir kahramanı oldu.",
+  "duyulan": "O gece tezgah mahallesinin bir kahramanı oldu.",
+  "hata": 0,
+  "sure": 5.02,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "008": {
+  "yazi": "Ama her kahramanın, bir kıskananı olur.",
+  "duyulan": "Ama her kahramanın bir kıskananı olur.",
+  "hata": 0,
+  "sure": 4.56,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "009": {
+  "yazi": "Ve o gece, bir baklava kurallarını çiğnedi.",
+  "duyulan": "Ve o gece bir baklava kurallarını çiğnedi.",
+  "hata": 0,
+  "sure": 4.34,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "010": {
+  "yazi": "Selim...",
+  "duyulan": "Selim.",
+  "hata": 0,
+  "sure": 0.56,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "011": {
+  "yazi": "Yarın gece fırının arkasında, herkes görecek.",
+  "duyulan": "Yarın gece fırının arkasında Herkes görecek",
+  "hata": 0,
+  "sure": 5.38,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "012": {
+  "yazi": "Anlaştık.",
+  "duyulan": "Anlaştık.",
+  "hata": 0,
+  "sure": 1.2,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "013": {
+  "yazi": "Devamı yarın gece.",
+  "duyulan": "Devamı yarın gece.",
+  "hata": 0,
+  "sure": 2.32,
+  "uygun": true,
+  "tek_basina": true
+ }
+}

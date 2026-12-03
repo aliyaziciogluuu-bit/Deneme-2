@@ -1,0 +1,13 @@
+000 fark=0 | İmdat! || İmdat!
+001 fark=0 | Bu mutfakta her gece bir şey düşer. Ama bu gece, bir kalp düştü. || Bu mutfakta her gece bir şey düşer, ama bu gece bir kalp düştü.
+002 fark=0 | İyi misiniz, hanımefendi? || İyi misiniz hanımefendi?
+003 fark=1 | Şerbetim dağıldı ama, iyiyim. || Şarbetim dağıldı ama iyiyim. || large-v3: Şerbetim dağıldı ama iyiyim.
+004 fark=0 | Ben Turşu Tahsin. Bu mutfakta kırk yıldır ekşiyorum. Böyle bakışı ilk kez gördüm. || Ben Turşu Tahsin, bu mutfakta 40 yıldır ekşiyorum, böyle bakışı ilk kez gördüm.
+005 fark=0 | Ama her aşkın bir kaynanası vardır. || Ama her aşkın bir kaynanası vardır.
+006 fark=1 | Simit mi? Benim kızım Buzdolabı Konakları'nın baklavası! Bu evlilik olmayacak! || Smith mi? Benim kızım buzdolabı konaklarının baklavası. Bu evlilik olmayacak. || large-v3: Simit mi? Benim kızım buzdolabı konaklarının baklavası. Bu evlilik olmayacak.
+007 fark=0 | Ben dolmayım! || Ben dolmayım.
+008 fark=0 | Hayır, sarmasın! || Hayır, sarmasın.
+009 fark=0 | Bunlar hep böyle. || Bunlar hep böyle.
+010 fark=0 | Simit bilmiyordu. O kapı bir daha kolay açılmayacaktı. || Simit bilmiyordu. O kapı bir daha kolay açılmayacaktı.
+011 fark=0 | Baklava benim olacak. || Baklava benim olacak.
+012 fark=0 | Devamı yarın gece. || Devamı yarın gece.
