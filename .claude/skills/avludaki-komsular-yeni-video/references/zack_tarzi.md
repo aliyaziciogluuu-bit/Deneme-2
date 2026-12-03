@@ -96,3 +96,11 @@ Kanıt: Instagram'da "Göz sapında parazit titriyor!" (şok edici gizli gerçek
 - **Döngü ışığı:** son sahne ile ilk sahne aynı ışıkta (gece–gece) planlanır; gündüz son sahne döngüyü görsel olarak koparır.
 - **Grafik süresi:** etiket yalnız ilgili çekimde kalsın (`sure`), sonraki çekime taşmasın (DEDEKTÖR fener sahnesine taştı).
 - **Görünmez gaz:** metafor olarak gri gaz gösterilebilir, ama anlatı "görünmez/kokusuz" demeli (c1).
+
+## Video modeli testi (3 Aralık) — Kling bitiş karesi
+Aynı imza sahnesi (z4 s7a, Karamel kafa yatırma) dört yolla üretildi (`deneme-3d/test-video-modelleri/karsilastirma.mp4`):
+1. Eski Kling (yalnız başlangıç karesi): 2. sn'de kulaklar dikleşip pembeleşiyor (morf) ve öyle kalıyor.
+2. **Kling 2.5 Turbo Pro + bitiş karesi (`end_image` = başlangıç görseli): kulak hafif kalkıp geri iniyor, yüz korunuyor, son kare = ilk kare. Fiyat aynı (0,35 $/5 sn).**
+3. Veo 3.1 Fast (başlangıç + son kare, 4 sn, 720p, sessiz): en canlı hareket (başını kaldırıp havlıyor), yüz ve kulak tutarlı; 51 sn'de hazır. Fiyat panelden teyit edilecek.
+4. Seedance 2.0 (başlangıç + son kare, 5 sn, 720p, sessiz): doğal kafa yatırma, kulak ve yüz tutarlı. Fiyat panelden teyit edilecek.
+**KALICI KURAL (kanal sahibi onayı, 3 Ara):** klip.py Kling kliplerinde bitiş karesini **varsayılan olarak** başlangıç görseliyle aynı verir (`end_image`); klipler.json'a bir şey yazmak gerekmez. İlerleyen eylemlerde (kapı kapanıyor, gaz yayılıyor) bitiş yok ya da istenen son durumun görseli (`"bitis": "<görsel adı>"`). Döngü sonu için son çekimin bitiş karesi = açılış görseli.

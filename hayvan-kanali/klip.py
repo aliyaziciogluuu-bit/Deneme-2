@@ -123,6 +123,15 @@ def main():
                      "frames_per_second": 16, "interpolate_output": True}
         else:
             girdi = {"prompt": k["istem"], "start_image": resim, "duration": k.get("sure", 5), "negative_prompt": k.get("olumsuz", OLUMSUZ)}  # 3 Ara: klip başına isteğe bağlı "olumsuz"
+            # 3 Ara: bitiş karesi (Kling end_image) — test: karakter son saniyede bozulmuyor, döngü kusursuz.
+            # klipte "bitis": "ayni" (başlangıçla aynı kare) ya da bir görsel adı; ya da klipler.json üst düzeyde "bitis": "ayni".
+            # 3 Ara (kanal sahibi: "2. yöntemi kalıcı ekle"): VARSAYILAN "ayni". İlerleyen eylemde (kapı kapanıyor, gaz yayılıyor)
+            # klipte "bitis": "yok" ya da son durumun görseli verilir.
+            bitis = k.get("bitis", json.loads((klasor / "klipler.json").read_text(encoding="utf-8")).get("bitis", "ayni"))
+            if bitis == "ayni":
+                girdi["end_image"] = resim
+            elif bitis and bitis != "yok":
+                girdi["end_image"] = veri_adresi(next((klasor / "gorseller").glob(bitis + ".*")))
         istek = hedef / f"_{k['ad']}_istek.json"  # görsel verisi komut satırına sığmadığı için dosyadan gönderilir
         istek.write_text(json.dumps({"input": girdi}))
         for bekle in ((15, 30, 60, 90, 0) if t is None else ()):
