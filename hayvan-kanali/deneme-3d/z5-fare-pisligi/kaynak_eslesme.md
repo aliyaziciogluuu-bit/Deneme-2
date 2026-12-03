@@ -11,3 +11,5 @@
 ## Açıklama ek dayanakları
 - 30 dk havalandırma, eldiven yıkama, el yıkama, kapaklı çöp → CDC (Clean Up After Rodents) Step 4–7 ve 'Open all doors and windows for 30 minutes before cleaning'.
 - Belirtiler (ateş, kas ağrısı, nefes darlığı) → CDC (About Hantavirus) HPS/HFRS belirti listeleri.
+- Sağlık kuruluşuna başvur + temas olduğunu söyle → CDC (Clean Up After Rodents): «Talk to a healthcare provider if you think a recent illness may be due to a rodent-borne disease. Tell them about any exposure to rodents.»
+- Çok fare / havalandırma kanalı → uzman → CDC (Clean Up): «Additional precautions should be used for cleaning homes or buildings with heavy rodent infestation.» ; «Contact a professional rodent exterminating service … when … they have accessed heating and cooling ventilation systems.»
