@@ -1,0 +1,106 @@
+{
+ "000": {
+  "yazi": "Bir daha gelme!",
+  "duyulan": "Bir daha gelme!",
+  "hata": 0,
+  "sure": 1.26,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "001": {
+  "yazi": "Buzdolabı Konakları'na fakir girmez. Girerse de, soğuktan donar.",
+  "duyulan": "Buzdolabı konaklarına fakir girmez, girerse de soğuktan donar.",
+  "hata": 0,
+  "sure": 6.42,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "002": {
+  "yazi": "Selim...",
+  "duyulan": "Selim.",
+  "hata": 0,
+  "sure": 0.46,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "003": {
+  "yazi": "Kızım, sen bir baklavasın! Senin kaderin şerbet, onunki susam!",
+  "duyulan": "Kızım, sen bir baklavasın. Senin kaderin şerbet, onun ki susam.",
+  "hata": 0,
+  "sure": 5.22,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "004": {
+  "yazi": "Ve tam o anda, mutfağın en kaygan yüzü sahneye çıktı.",
+  "duyulan": "Ve tam o anda mutfağın en kaygan yüzü sahneye çıktı.",
+  "hata": 0,
+  "sure": 5.88,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "005": {
+  "yazi": "Cemile Hanımcığım, yetmiş yıllık kaşar ailesindenim. Kızınızı buzdolabından hiç çıkarmam.",
+  "duyulan": "Cemile Hanımcığım, 70 yıllık Kaşar ailesindenim. Kızınızı buzdolabından hiç çıkarmam.",
+  "hata": 0,
+  "sure": 7.68,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "006": {
+  "yazi": "İşte damat bu!",
+  "duyulan": "İşte damat bu!",
+  "hata": 0,
+  "sure": 1.6,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "007": {
+  "yazi": "Kaynanalar lokumu sever. Kaşar da bunu bilir.",
+  "duyulan": "Kaynanalar lokumu sever, Kaşar da bunu bilir.",
+  "hata": 0,
+  "sure": 4.18,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "008": {
+  "yazi": "Ben onunla asla...",
+  "duyulan": "Ben onunla asla...",
+  "hata": 0,
+  "sure": 1.94,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "009": {
+  "yazi": "Sus! Nişan cumaya!",
+  "duyulan": "Sus! Nişan Cumaya!",
+  "hata": 0,
+  "sure": 2.4,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "010": {
+  "yazi": "Simit o gece bir şey öğrendi. Bazı kapılar çalınmaz, kırılır.",
+  "duyulan": "Simit o gece bir şey öğrendi, bazı kapılar çalınmaz, kırılır.",
+  "hata": 0,
+  "sure": 7.58,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "011": {
+  "yazi": "Demek fakir Simit âşık olmuş. Bu işe yarar.",
+  "duyulan": "Demek fakir simit aşık olmuş. Bu işe yarar.",
+  "hata": 0,
+  "sure": 5.42,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "012": {
+  "yazi": "Devamı yarın gece.",
+  "duyulan": "Devamı yarın gece.",
+  "hata": 0,
+  "sure": 2.54,
+  "uygun": true,
+  "tek_basina": true
+ }
+}
