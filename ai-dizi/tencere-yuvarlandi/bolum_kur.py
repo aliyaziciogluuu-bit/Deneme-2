@@ -22,7 +22,7 @@ TARIF = {
     "simit": "Simit Selim (a golden-brown Turkish simit sesame bagel ring character wearing a red knitted scarf around the lower part of the ring, never over the eyes)",
     "berrin": "Baklava Berrin (a glossy square baklava character with layered golden pastry, green pistachio on top, shiny syrup drops, small gold-leaf tiara on top)",
     "cemile": "Çaydanlık Cemile Hanım (a white enamel Turkish teapot-kettle character with blue flower pattern; her lid IS her blue hairdo bun, only one lid, nothing floating above her head; spout like a nose)",
-    "kenan": "Kaşar Kenan (a pale yellow kaşar cheese slice character with his own cheese-slice body and holes, black vest, thin curled black mustache, half-closed sly eyes; no human skin or neck)",
+    "kenan": "Kaşar Kenan (his whole body IS one tall pale yellow kaşar cheese slice with holes, exactly like the reference; his face is on the slice itself; a black vest is painted on the lower part of the slice; thin curled black mustache, half-closed sly eyes; thin cheese-colored arms and legs; no human torso, no shirt collar, no neck, no human skin)",
     "dilek": "Dolma Dilek (a stuffed green bell pepper character with rice peeking from the top and a bright green ribbon bow)",
     "saniye": "Sarma Saniye (a rolled dark green grape-leaf sarma character with visible veins, a bright purple ribbon bow and narrow scheming eyes)",
     "tahsin": "Turşu Tahsin (an old wrinkled pickled cucumber character inside a glass jar of brine, round wire glasses)"}
