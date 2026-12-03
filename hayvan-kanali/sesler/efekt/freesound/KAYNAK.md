@@ -30,3 +30,4 @@
 - nefes_kesik.mp3 ← Freesound #677888 (ranman22), CC0 1.0, https://freesound.org/s/677888/
 - vurus_stinger.mp3 ← Freesound #441342 (AudioPapkin), CC0 1.0, https://freesound.org/s/441342/
 - kayma.mp3 ← Freesound #683101 (florianreichelt), CC0 1.0, https://freesound.org/s/683101/
+- kopek_hapsirik.mp3 ← Freesound #548465 (Dienamyte, "small dog sneezing"), CC0 1.0, https://freesound.org/s/548465/ (3 Ara, z8 ters köşe)

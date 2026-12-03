@@ -115,9 +115,9 @@
      "grafik": {
       "metin": "BASINÇ ARTAR",
       "renk": "sari",
-      "y": 0.3,
+      "y": 0.42,
       "olcek": 0.9,
-      "sure": 2.0
+      "sure": 1.2
      },
      "sahne": "3D basit kesit: boğaz borusu içinde sıkışan hava (balon benzetmesi). Cümlede ikinci çekim: adam yanakları şişmiş.",
      "sfx": [
@@ -205,7 +205,7 @@
       "renk": "yesil",
       "isaret": "onay",
       "y": 0.12,
-      "olcek": 0.75,
+      "olcek": 1.0,
       "sure": 2.0
      },
      "sahne": "KARAMEL TEPKİSİ 3: adamın dirseğine patisini koyup yol gösterir. Adam rahat hapşırır (dirsek içinde).",
@@ -248,10 +248,16 @@
        "sure": 0.8
       },
       {
-       "ad": "freesound/havlama.mp3",
-       "t": 3.8,
+       "ad": "freesound/kopek_hapsirik.mp3",
+       "t": 3.75,
+       "db": -15,
+       "sure": 1.4
+      },
+      {
+       "ad": "freesound/havlama_kucuk.mp3",
+       "t": 4.5,
        "db": -19,
-       "sure": 1.0
+       "sure": 0.7
       }
      ]
     }

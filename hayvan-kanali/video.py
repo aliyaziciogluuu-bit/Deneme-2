@@ -129,6 +129,8 @@ def parcala(metin: str, sinir: int = None):
     for i, k in enumerate(kelimeler[:-1]):
         konum += len(k) + 1
         odul = 14 if k[-1] in ".?!:;" else 8 if k[-1] == "," else 0  # noktalamadan bölmeyi tercih et
+        if k.lower() == "ya" and kelimeler[i + 1].lower().strip(".,;:?!") == "da":
+            odul = -999  # 3 Ara: "ya | da" bölünmez
         adaylar.append((abs(konum - hedef) - odul, i + 1))
     kes = min(adaylar)[1]
     return [" ".join(kelimeler[:kes])] + parcala(" ".join(kelimeler[kes:]), sinir)
@@ -160,6 +162,13 @@ def kelime_altyazilari(cumleler, en_cok=3, karakter=14):
             d = (c["bit"] - c["bas"]) * u / top
             zam.append((k, t, t + d))
             t += d
+        birlesik = []  # 3 Ara (z8 kalite kontrol): "ya da" ikili kalıbı iki gruba bölünmesin
+        for z in zam:
+            if birlesik and birlesik[-1][0].lower() == "ya" and z[0].lower().strip(".,;:?!") == "da":
+                birlesik[-1] = (birlesik[-1][0] + " " + z[0], birlesik[-1][1], z[2])
+            else:
+                birlesik.append(z)
+        zam = birlesik
         g = []
         for z in zam:
             if g and (len(g) >= en_cok or sum(len(x[0]) + 1 for x in g) + len(z[0]) > karakter or g[-1][0][-1] in ".,;:?!"):
