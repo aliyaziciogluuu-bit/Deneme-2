@@ -71,3 +71,15 @@ Bekleyen: çikolata 4 Ara → 8 Ara 16:00; karbonmonoksit yükle → 4 Ara 16:00
 - YAPILAMADI: kene, kalp kurdu, karbonmonoksit, fare kanalda YOK (hiç yüklenmemiş); dosyalar PC'de yoktu → 4–7 Ara 16:00 boş. Çözüm: dosyalar kanal sahibine gönderildi (sekizinci komut / telefondan yükleme).
 - Açık kalan: 16:00'da Zack dışı 4 Shorts (16 Ara kedi göz, 17 koyun, 18 tavuk dinozor, 20 sıçan) — 9 Ara verisinden sonra karar. 11 Ara 12:00'de iki yarasa Shorts'u çakışıyor.
 - Studio uyarısı: Google Ads bakiyesi bitti, tanıtım durdu → karar gereği ödeme YOK.
+
+## SEKİZİNCİ KOMUT RAPORU (3 Ara ~23:30) — ZACK TEST SIRASI KURULDU
+| Gün 16:00 | Video | Kapak |
+|---|---|---|
+| 4 Ara | Karbonmonoksit (z4) | temiz kapak |
+| 5 Ara | Fare (z5) | temiz kapak |
+| 6 Ara | Kene (z3) | — |
+| 7 Ara | Kalp kurdu (z2) | — |
+| 8 Ara | Çikolata (z1) | — |
+Hepsi BIRLESTIR doğrulamalı, yeni yükleme; açıklama birebir, sentetik içerik Evet. Dil–direk kapağı temiz kapakla değiştirildi.
+Kırlangıç uzun video: kısıtlama/telif yok; 22:48'de 9 gösterim, 4 görüntüleme, TO %0 → uzun videolar öneri almıyor (9 Ara verisiyle değerlendirilecek).
+Sabit yorumlar yayın günü kanal sahibince (metin: deneme-3d/<klasör>/senaryo.json sabit_yorum).
