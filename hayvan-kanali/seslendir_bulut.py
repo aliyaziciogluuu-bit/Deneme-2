@@ -249,6 +249,14 @@ def main():
     def uslup_of(sahne):  # bölüm başına duygu talimatı (senaryo "sahneler[i].duygu")
         return taban + (". " + sahne["duygu"] if sahne.get("duygu") else "")
     zorla = set() if tek else {int(x) for x in sys.argv[2:]}
+    # 3 Ara: çok sesli dizi (Tezgâh TV) — cümlede "ses_adi"/"uslup" varsa her cümle kendi sesiyle tek tek üretilir
+    hepsi_c = [c for s in senaryo["sahneler"] for c in s["cumleler"]]
+    if not tek and any(c.get("ses_adi") for c in hepsi_c):
+        tek = [i for i, c in enumerate(hepsi_c)
+               if i in zorla or not (hedef / f"{i:03d}.wav").exists() or not rapor.get(f"{i:03d}", {}).get("uygun")]
+        if not tek:
+            print("Bitti.")
+            return
 
     from faster_whisper import WhisperModel
     dinleyici = WhisperModel("medium", device="cpu", compute_type="int8", cpu_threads=4)
@@ -272,7 +280,7 @@ def main():
             en_iyi = None
             for deneme in range(1, DENEME + 2):
                 kayit = hedef / f"cumle_{ad}.wav"
-                tts(ok, kayit, ses_adi, uslup_of(s_c))
+                tts(ok, kayit, c.get("ses_adi", ses_adi), c.get("uslup") or uslup_of(s_c))
                 p = kirp(oku(kayit))
                 kayit.unlink()
                 duy = dinle(on16(p))

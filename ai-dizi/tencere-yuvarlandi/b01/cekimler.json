@@ -1,0 +1,196 @@
+{
+ "cekimler": [
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g01",
+     "klip": "g01",
+     "kt": [
+      0,
+      1.6
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g02",
+     "klip": "g02",
+     "kt": [
+      0,
+      2.4
+     ]
+    },
+    {
+     "gorsel": "g03",
+     "klip": "g03",
+     "kt": [
+      0,
+      2.0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g03",
+     "klip": "g03",
+     "kt": [
+      2.2,
+      4.6
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g03b",
+     "klip": "g03b",
+     "kt": [
+      0,
+      3.0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g04",
+     "klip": "g04",
+     "kt": [
+      0,
+      4.8
+     ],
+     "kz": 1.5,
+     "ky": 0.25,
+     "kx": 0.55
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g05",
+     "klip": "g05",
+     "kt": [
+      0,
+      3.0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g06",
+     "klip": "g06",
+     "kt": [
+      0,
+      4.8
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g07",
+     "klip": "g07",
+     "kt": [
+      0,
+      1.4
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g07",
+     "klip": "g07",
+     "kt": [
+      1.5,
+      3.0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g07",
+     "klip": "g07",
+     "kt": [
+      3.1,
+      4.8
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g08",
+     "klip": "g08",
+     "kt": [
+      0,
+      4.8
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g09",
+     "klip": "g09",
+     "kt": [
+      0,
+      2.4
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g09",
+     "klip": "g09",
+     "kt": [
+      2.5,
+      4.8
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "dikey": true,
+ "baslik": "Buzdolabından Düştü, Kalbi de Düştü 💔 | Tencere Yuvarlandı Bölüm 1 #shorts",
+ "kanca": [
+  "TENCERE",
+  "YUVARLANDI"
+ ],
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.78,
+ "glitch": false,
+ "muzik": "lyria_gerilim",
+ "muzik_db": -24,
+ "ses_adi": "Algenib",
+ "uslup": "Old sarcastic Istanbul neighbor narrating a dramatic Turkish soap opera, gravelly elderly male voice, dry wit, slow knowing pauses, native Istanbul Turkish",
+ "tur": "dizi",
+ "seri": "Tencere Yuvarlandı",
+ "bolum": 1,
+ "beyan": "Tüm karakterler, hikâyeler ve görüntüler yapay zekâ ile üretilmiş özgün kurgudur; gerçek kişi ya da kurumlarla ilgisi yoktur.",
+ "kaynaklar": [],
+ "etiketler": [
+  "tencere yuvarlandı",
+  "yapay zeka dizi",
+  "mutfak dizisi",
+  "komik dizi",
+  "türk dizisi",
+  "kaynana",
+  "simit",
+  "baklava",
+  "shorts"
+ ],
+ "aciklama": "Gece ev uyuyunca mutfak uyanır… Buzdolabından düşen Baklava Berrin'i, Tezgâh Mahallesi'nin fakir ama iyi kalpli delikanlısı Simit Selim havada yakaladı. Ama Çaydanlık Cemile Hanım'ın düdüğü öttü bir kere: \"Bu evlilik olmayacak!\" Ve karanlıkta biri izliyordu…\n\n🎬 Tencere Yuvarlandı — Bölüm 1: Tezgâhta İlk Bakış\n👉 Bölüm 2 yarın gece. Abone ol, bildirimleri aç!\n💬 Sen kimden yanasın: Simit mi, Kaşar Kenan mı? Yorumlara yaz!\n\nTüm karakterler, hikâyeler ve görüntüler yapay zekâ ile üretilmiş özgün kurgudur; gerçek kişi ya da kurumlarla ilgisi yoktur.\n\n#tencereyuvarlandı #yapayzekadizi #mutfakdizisi #shorts",
+ "sabit_yorum": "Simit mi, Kaşar Kenan mı? 🥯🧀 Sen Berrin olsan kimi seçerdin? Yaz bakalım! Bölüm 2 yarın gece 🔥",
+ "sahneler": [
+  {
+   "ad": "Bölüm 1",
+   "cumleler": [
+    {
+     "yazi": "İmdat!",
+     "kim": "berrin",
+     "ses_adi": "Leda",
+     "uslup": "Young Turkish woman screaming for help while falling, panicked, short scream, native Istanbul Turkish",
+     "sfx": [
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 0.0,
+       "db": -16,
+       "sure": 1.2
+      }
+     ]
+    },
+    {
+     "yazi": "Bu mutfakta her gece bir şey düşer. Ama bu gece, bir kalp düştü.",
+     "kim": "tahsin",
+     "ses_adi": "Algenib",
+     "uslup": "Old sarcastic Istanbul neighbor narrating a dramatic Turkish soap opera, gravelly elderly male voice, dry wit, slow knowing pauses, native Istanbul Turkish"
+    },
+    {
+     "yazi": "İyi misiniz, hanımefendi?",
+     "kim": "simit",
+     "ses_adi": "Achird",
+     "uslup": "Young kind-hearted Turkish man, warm shy romantic voice, gentle, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Şerbetim dağıldı ama, iyiyim.",
+     "kim": "berrin",
+     "ses_adi": "Leda",
+     "uslup": "Young elegant Turkish woman, soft noble voice with a little breathlessness, romantic soap-opera heroine, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Ben Turşu Tahsin. Bu mutfakta kırk yıldır ekşiyorum. Böyle bakışı ilk kez gördüm.",
+     "kim": "tahsin",
+     "ses_adi": "Algenib",
+     "uslup": "Old sarcastic Istanbul neighbor narrating a dramatic Turkish soap opera, gravelly elderly male voice, dry wit, slow knowing pauses, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Ama her aşkın bir kaynanası vardır.",
+     "kim": "tahsin",
+     "ses_adi": "Algenib",
+     "uslup": "Old sarcastic Istanbul neighbor narrating a dramatic Turkish soap opera, gravelly elderly male voice, dry wit, slow knowing pauses, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Simit mi? Benim kızım Buzdolabı Konakları'nın baklavası! Bu evlilik olmayacak!",
+     "kim": "cemile",
+     "ses_adi": "Gacrux",
+     "uslup": "Furious dramatic Turkish mother-in-law, loud shrill voice, over-the-top soap-opera outrage, native Istanbul Turkish",
+     "sfx": [
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 0.0,
+       "db": -18,
+       "sure": 1.0
+      }
+     ]
+    },
+    {
+     "yazi": "Ben dolmayım!",
+     "kim": "dilek",
+     "ses_adi": "Laomedeia",
+     "uslup": "Young offended Turkish woman shouting in a petty sibling fight, comic, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Hayır, sarmasın!",
+     "kim": "saniye",
+     "ses_adi": "Despina",
+     "uslup": "Young cunning Turkish woman snapping back in a sibling fight, sharp and sarcastic, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Bunlar hep böyle.",
+     "kim": "tahsin",
+     "ses_adi": "Algenib",
+     "uslup": "Old sarcastic Istanbul neighbor narrating a dramatic Turkish soap opera, gravelly elderly male voice, dry wit, slow knowing pauses, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Simit bilmiyordu. O kapı bir daha kolay açılmayacaktı.",
+     "kim": "tahsin",
+     "ses_adi": "Algenib",
+     "uslup": "Old sarcastic Istanbul neighbor narrating a dramatic Turkish soap opera, gravelly elderly male voice, dry wit, slow knowing pauses, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Baklava benim olacak.",
+     "kim": "kenan",
+     "ses_adi": "Algieba",
+     "uslup": "Smooth sly Turkish soap-opera villain, velvety low whisper, menacing and smug, native Istanbul Turkish",
+     "sfx": [
+      {
+       "ad": "freesound/kalp_atisi.mp3",
+       "t": 0.0,
+       "db": -20,
+       "sure": 2.0
+      }
+     ]
+    },
+    {
+     "yazi": "Devamı yarın gece.",
+     "kim": "tahsin",
+     "ses_adi": "Algenib",
+     "uslup": "Old sarcastic Istanbul neighbor narrating a dramatic Turkish soap opera, gravelly elderly male voice, dry wit, slow knowing pauses, native Istanbul Turkish",
+     "grafik": {
+      "metin": "BÖLÜM 2",
+      "renk": "sari",
+      "y": 0.2
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "000": {
+  "yazi": "İmdat!",
+  "duyulan": "İmdat!",
+  "hata": 0,
+  "sure": 1.3,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "001": {
+  "yazi": "Bu mutfakta her gece bir şey düşer. Ama bu gece, bir kalp düştü.",
+  "duyulan": "Bu mutfakta her gece bir şey düşer ama bu gece bir kalp düştü.",
+  "hata": 0,
+  "sure": 6.96,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "002": {
+  "yazi": "İyi misiniz, hanımefendi?",
+  "duyulan": "İyi misiniz hanımefendi?",
+  "hata": 0,
+  "sure": 1.16,
+  "uygun": true,
+  "tek_basina": true
+ }
+}
