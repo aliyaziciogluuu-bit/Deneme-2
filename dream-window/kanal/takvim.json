@@ -110,25 +110,19 @@
     "planli_shorts": true
   },
   "2026-12-16": {
-    "not": "8 saatlik videodan sonra (20:00'den sonra) 14 Aralık'taki Fiyort Noel kulübesi Shorts'unun İlgili videosu olarak bugünkü videoyu bağla. Bu videoyu 'Christmas Sleep Windows 🎄' oynatma listesine ekle (ilk 3 videodan hemen sonraya). İlk hafta izleyici tutma grafiğinde 2:40 ve 5:20 civarına bak. Haftalık tutma verisini (K3) Claude Windsor'dan kendisi çekiyor; ekran görüntüsü gerekmez.",
-    "uzun": "29-fjord-christmas-cabin"
+    "not": "Fiyort Noel kulübesi (8 saat) uzun videosu bilgisayardaki Claude tarafından YouTube'da planlandı, bugün 20:00'de kendiliğinden yayınlanacak (tekrar yükleme). 20:00'den sonra videoya şu yorumu yazıp sabitle: \"Where are you listening from tonight? 🌙 Sleep well.\" 8 saatlik videodan sonra (20:00'den sonra) 14 Aralık'taki Fiyort Noel kulübesi Shorts'unun İlgili videosu olarak bugünkü videoyu bağla. Bu videoyu 'Christmas Sleep Windows 🎄' oynatma listesine ekle (ilk 3 videodan hemen sonraya). İlk hafta izleyici tutma grafiğinde 2:40 ve 5:20 civarına bak. Haftalık tutma verisini (K3) Claude Windsor'dan kendisi çekiyor; ekran görüntüsü gerekmez. Fiyort videosu 'Christmas Sleep Windows 🎄' listesine sona eklendi: yayından sonra listede ilk 3 videonun hemen arkasına (4. sıraya) taşı. Bitiş ekranının eklendiğini kontrol et.",
+    "planli_uzun": "29-fjord-christmas-cabin"
   },
   "2026-12-17": {
-    "shorts": [
-      "29-fjord-christmas-cabin",
-      "shorts2"
-    ],
-    "not": "Bu Shorts'u yüklerken İlgili video olarak Fiyort Noel kulübesi 8 saatlik videosunu seç (dün yayınlandı)."
+    "not": "Kontrol: bugünkü Shorts'un İlgili videosu Fiyort Noel kulübesi 8 saatlik videosu olmalı; boşsa bağla.",
+    "planli_shorts": true
   },
   "2026-12-19": {
-    "uzun": "11-aurora-igloo",
-    "not": "Kuzey ışıkları Shorts'larının (17 ve 29 Kasım) İlgili videosu olarak bugünkü iglo videosunu bağla. Bu videoyu yüklerken/düzenlerken 'Christmas Sleep Windows 🎄' oynatma listesine ekle."
+    "not": "Kuzey ışıkları iglo uzun videosu bilgisayardaki Claude tarafından YouTube'da planlandı, bugün 20:00'de kendiliğinden yayınlanacak (tekrar yükleme). 20:00'den sonra videoya şu yorumu yazıp sabitle: \"Where are you listening from tonight? 🌙 Sleep well.\" Kuzey ışıkları Shorts'larının (17 ve 29 Kasım) İlgili videosu olarak bugünkü iglo videosunu bağla. Bu videoyu yüklerken/düzenlerken 'Christmas Sleep Windows 🎄' oynatma listesine ekle.",
+    "planli_uzun": "11-aurora-igloo"
   },
   "2026-12-20": {
-    "shorts": [
-      "12-christmas-train",
-      "shorts"
-    ]
+    "planli_shorts": true
   },
   "2026-12-23": {
     "not": "Noel treni (4K) 14 Kasım'da yüklendi ve bugün 20:00'de kendiliğinden yayınlanacak; bugün bir şey YÜKLEME. Yayından sonra videonun açıldığını ve Kısıtlamalar sütununda 'Yok' yazdığını kontrol et. Noel treni Shorts'unun (20 Aralık) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra). Haftalık tutma verisini (K3) Claude Windsor'dan kendisi çekiyor; ekran görüntüsü gerekmez. 20:00'den sonra Noel treni videosunu aç > Kaydet > 'Christmas Sleep Windows 🎄' listesine ekle."
