@@ -15,6 +15,12 @@ Bu şart istisnasız HER konu aramasında ve HER aday için geçerlidir. Amaç: 
 - Görüntüleme sayısını kendin görmediysen "doğrulanmadı" yaz; tahmin yazma. Kanıt kaynakları: web aramasında görünen video sonuçları ve sayıları, haber/sosyal medya yayılımı, vidIQ (kredi azsa kullanma).
 - **Puanlamada "izlenme/tıklanma olasılığı" ayrı sütun (1–5) ve en yüksek ağırlık (×2):** A yolu kanıtlı adaylar 4–5, B yolu adaylar sinyal sayısına göre 2–4.
 
+## GENÇ KİTLE ŞARTI (3 Ara, Windsor kitle verisi + kanal sahibi: "çözümlerin hepsini yapalım")
+Kitlemizin yalnız %10'u 13–24 yaşta, %47'si 45+; Shorts'u yayan, kaydırmadan izleyen ve paylaşan kitle 13–24. Kanal YouTube'un gözünde "yaşlı kitle" profiline oturdu.
+- Her aday için ayrı soru: **"13–24 yaşında biri bunu görünce 'vay be!' deyip arkadaşına atar mı?"** (Evet/Hayır + tek cümle neden). Hayır ise aday en fazla 2 puan alır (izlenme sütunu).
+- Tercih: vücut/fizik/doğa "vay be" olayları (dil direğe yapışır gibi), iğrenç-şaşırtıcı canlılar, "bunu yapma" deneyleri, gündelik nesnelerin gizli tehlikesi. Kaçın: yaşlı kitle tonu (salt sağlık uyarısı, halk inanışı sorgulama, evcil hayvan bakım dersi) — güvenlik cümlesi kalır ama konunun kendisi "vay be" olmalı.
+- Kanca ve başlık dili: kısa, meydan okuyan ("Sakın Yalama!", "Bunu Bilmiyordun"), resmî değil.
+
 ## KAPSAM (3 Ara, kanal sahibi: "kanalla bağlantılı her konu, olay, varlık, cisim olabilir; önemli olan ne kadar izlenebilir olduğu")
 Kanalın dünyasıyla (ev, avlu, bahçe, köy, doğa, hayvanlar, insan vücudu, evdeki eşyalar ve olaylar) bağlantılı HER konu aday olabilir: canlı, olay, cisim, doğa olayı. Seçimdeki tek belirleyici izlenme + tıklanma olasılığıdır (aşağıdaki şart). Gerçek bir olay anlatılacaksa kaynaklı genel bilgi olarak anlatılır; özel kişiler hakkında iddia yok.
 
@@ -46,4 +52,4 @@ Avlu ve bahçe hayvanları (yılan, kirpi, yarasa, baykuş, karga, kertenkele, k
 - Başlık, kanca ve ilk cümle aynı fiili ve aynı çekinceyi taşır.
 
 ## Yapılmış Zack konuları (tekrar etme; güncel tut)
-kedi dili (k6) · köpek çikolata (z1) · köpek kalp kurdu (z2) · kene ısırığı (z3). Eski seriler: salyangoz parazit, sivrisinek, örümcek, arı iğnesi ve diğerleri — `kanal/shorts_plani.md`.
+kedi dili (k6) · köpek çikolata (z1) · köpek kalp kurdu (z2) · kene ısırığı (z3) · karbonmonoksit (z4) · fare pisliği (z5) · çam kese böceği (z6, senaryo) · dil–demir direk (z7). Eski seriler: salyangoz parazit, sivrisinek, örümcek, arı iğnesi ve diğerleri — `kanal/shorts_plani.md`.
