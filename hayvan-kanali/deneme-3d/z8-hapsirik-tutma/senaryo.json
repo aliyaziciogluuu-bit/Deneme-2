@@ -18,7 +18,7 @@
  ],
  "muzik": "lyria_merak",
  "ilk_kare": "Aydınlık sınıf/kütüphane: adam burnunu sıkıp ağzını kapatmış, yanakları şişmiş, gözleri faltaşı kameraya bakıyor, Karamel yanında kaşını kaldırmış; kapak HAPŞIRIĞINI / TUTMA!",
- "kapsam": "Ana kaynak BMJ Case Reports 2018 (Yang, Sahota, Das) ve BMJ basın bülteni; HİÇBİRİ AÇILAMADI (ağ izni: casereports.bmj.com, pubmed, sciencedaily, eurekalert 403; PMC reCAPTCHA) — alıntılar web arama özetlerindendir, bilgi kontrolcü ağ izniyle sayfaları açıp doğrulamalıdır. Tek vaka, nadir: kip 'yırtılabilir', 'nadir'. 'Yirmi kat' ve '30 yıl' doğrulanamadığı için söylenmez. Kan/yara gösterilmez; kurum ve telefon yok, 'hekim' genel. 'Dirsekle kapat' kaynaklarda doğrulanamadı (hijyen alışkanlığı; bilgi kontrolcü karar verecek). Karamel tepkileri: c2 şaşkın kafa eğme + soru; c4 korkup geri kaçma + yutkunma; c6 dirsek gösterme. Ters köşe (son cümleden sonra 1,2 sn, sessiz): adam rahatça dirseğine hapşırır, hapşırık yanlışlıkla Karamel'e yayılmaz ama Karamel 'ben uyarmıştım' bakışıyla kafasını yana yatırıp kısa havlar (imza); video başına döner. Karamel yalnız tepki karakteri, köpek hakkında iddia yok. Genç kitle: sahne okul/sınıf/sessiz ortam; 'vay be' = hapşırığın boğazı yırtabilmesi.",
+ "kapsam": "Ana kaynak Live Science 2018 (Rettner), BMJ Case Reports vakasını aktarıyor; BMJ/DOI/PubMed açılamadı (403) ve listede yok. Tek vaka, nadir: kip 'yırtılabilir', 'nadir'. 'Yirmi kat' (2023 vakası, farklı) ve '30 yıl' söylenmez. Kan/yara gösterilmez; kurum ve telefon yok, 'hekim' genel. Dirsek önerisi CDC'de yok (mendil), yalnız Wikipedia'da var; bilgi kontrolcü karar verecek. Karamel tepkileri: c2 şaşkın kafa eğme + soru; c4 korkup geri kaçma + yutkunma; c6 dirsek gösterme. Ters köşe (son cümleden sonra 1,2 sn, sessiz): adam rahatça dirseğine hapşırır, hapşırık yanlışlıkla Karamel'e yayılmaz ama Karamel 'ben uyarmıştım' bakışıyla kafasını yana yatırıp kısa havlar (imza); video başına döner. Karamel yalnız tepki karakteri, köpek hakkında iddia yok. Genç kitle: sahne okul/sınıf/sessiz ortam; 'vay be' = hapşırığın boğazı yırtabilmesi.",
  "etiketler": [
   "hapşırık",
   "hapşırığı tutmak",
@@ -28,19 +28,21 @@
   "bilim",
   "shorts"
  ],
- "aciklama": "Hapşırığını burnunu sıkıp ağzını kapatarak tutarsan ne olabilir?\n\nİngiltere'de yayımlanan bir vaka raporunda, burnunu sıkıp ağzını kapalı tutarak güçlü bir hapşırığı bastırmaya çalışan bir adamın boğazında yırtık oluştu; hava boynunun yumuşak dokusuna sızdı, boynu çıtırdadı ve yutması zorlaştı. Raporu yazan hekimler böyle bir yırtığın nadir olduğunu söylüyor; yine de hapşırığı burun deliklerini ve ağzı birlikte kapatarak durdurmanın tehlikeli olabileceğini, bundan kaçınılması gerektiğini belirtiyor.\n\nNe yapmalı: hapşırığı bastırma, serbest bırak; ağzını dirseğinle kapat. Yapma: burnunu sıkıp ağzını kapatarak tutma. Kime başvur: hapşırıktan sonra boynunda şişlik ya da yutma sorunu olursa bir hekime git; kararı hekim verir.\n\nHapşırığını hep tutan bir arkadaşına gönder 🤧\n\n#shorts #hapşırık #bilim #ilginçbilgiler #karamelinmaceralari #avludakikomşular",
+ "aciklama": "Hapşırığını burnunu sıkıp ağzını kapatarak tutarsan ne olabilir?\n\nİngiltere'de yayımlanan bir vaka raporunda, burnunu sıkıp ağzını kapalı tutarak güçlü bir hapşırığı bastırmaya çalışan bir adamın boğazında yırtık oluştu; hava boynunun yumuşak dokusuna sızdı, boynunda çatırtı hissetti ve yutması zorlaştı. Raporu yazan hekimler böyle bir yırtığın nadir olduğunu söylüyor; yine de hapşırığı burun deliklerini ve ağzı birlikte kapatarak durdurmanın tehlikeli olabileceğini, bundan kaçınılması gerektiğini belirtiyor.\n\nNe yapmalı: hapşırığı bastırma, serbest bırak; mendile ya da dirseğine hapşır. Yapma: burnunu sıkıp ağzını kapatarak tutma. Kime başvur: hapşırıktan sonra boynunda şişlik ya da yutma sorunu olursa bir hekime git; kararı hekim verir.\n\nHapşırığını hep tutan bir arkadaşına gönder 🤧\n\n#shorts #hapşırık #bilim #ilginçbilgiler #karamelinmaceralari #avludakikomşular",
  "kaynaklar": [
-  "Yang W, Sahota H, Das S., \"Snap, crackle and pop: when sneezing leads to crackling in the neck\", BMJ Case Reports, Ocak 2018 (DOI 10.1136/bcr-2016-218906): https://casereports.bmj.com/content/2018/bcr-2016-218906",
-  "BMJ basın bülteni, \"Don't hold your nose and close your mouth when you sneeze, doctors warn\", 15 Ocak 2018: https://www.sciencedaily.com/releases/2018/01/180115184339.htm"
+  "Rachael Rettner, \"Here's a Perfect Example of Why You Shouldn't Stifle Your Sneeze\", Live Science, 15 Ocak 2018 (BMJ Case Reports'taki vakayı aktarıyor): https://www.livescience.com/61424-sneeze-throat-rupture.html",
+  "Emily Cooke, \"In world's 1st known case, man tears windpipe from holding sneeze\", Live Science, 11 Aralık 2023 (farklı bir vaka; yalnız destek): https://www.livescience.com/health/in-worlds-1st-known-case-man-tears-windpipe-from-holding-sneeze",
+  "CDC, \"Preventing Seasonal Flu\" (mendille kapatma önerisi): https://www.cdc.gov/flu/prevention/index.html",
+  "Wikipedia, \"Respiratory hygiene and cough etiquette\" (dirsekle kapatma önerisinin varlığı; ikincil kaynak): https://en.wikipedia.org/wiki/Cough_etiquette"
  ],
- "sabit_yorum": "Hapşırığını hiç tutmaya çalıştın mı? Yaz 🤧 Tutma; hapşırığı serbest bırak, ağzını dirseğinle kapat. Hapşırıktan sonra boynunda şişlik ya da yutma sorunu olursa hekime git. Bir sonraki videoda neyi merak ediyorsun? Yaz, Karamel'le anlatalım 🐶",
+ "sabit_yorum": "Hapşırığını hiç tutmaya çalıştın mı? Yaz 🤧 Tutma; hapşırığı serbest bırak, mendile ya da dirseğine hapşır. Hapşırıktan sonra boynunda şişlik ya da yutma sorunu olursa hekime git. Bir sonraki videoda neyi merak ediyorsun? Yaz, Karamel'le anlatalım 🐶",
  "sahneler": [
   {
    "ad": "Hapşırık ve boğaz",
    "cumleler": [
     {
      "yazi": "Burnunu sıkıp tutarsan boğazın yırtılabilir.",
-     "dayanak": "BMJ Case Reports 2018 (Yang, Sahota, Das) — bcr-2016-218906 [açılmadı, arama özetinden]: «rare spontaneous perforation of the pyriform sinus after a forceful sneeze»; hasta «pinched his nose and kept his mouth closed». Kip 'yırtılabilir' (tek vaka; c5'te 'nadir' çekincesi). Boğazın piriform sinüsü = yutağın alt kısmı (hipofarenks).",
+     "dayanak": "Live Science 2018 (Rettner) [açıldı 2026-12-03]: «A 34-year-old man in England ruptured his throat when he tried to stop a sneeze.»; «by holding his nose and shutting his mouth». Durum: TAMAM (tek vaka; kip 'yırtılabilir').",
      "sahne": "Adam sessiz sınıfta/kütüphanede aceleyle burnunu sıkıp ağzını kapatmış, gözleri faltaşı; Karamel yanında. İlk karede kameraya bakan göz.",
      "sfx": [
       {
@@ -64,8 +66,8 @@
      ]
     },
     {
-     "yazi": "Bir adamın boynu çıtırdadı, zor yutar oldu; ne yapacağın sonda.",
-     "dayanak": "BMJ Case Reports 2018 (Yang, Sahota, Das) — bcr-2016-218906 [açılmadı, arama özetinden]: başlık «Snap, crackle and pop: when sneezing leads to crackling in the neck»; BMJ basın bülteni / ScienceDaily [açılmadı, arama özetinden]: «barely able to speak or swallow, and in considerable pain». 'ne yapacağın sonda' = bekleme sözü (c6).",
+     "yazi": "Bir adam boynunda çatırtı hissetti, zor yutar oldu; ne yapacağın sonda.",
+     "dayanak": "LS18 (Live Science 2018, BMJ Case Reports vakası): «a \"popping\" sensation in his neck» / «barely able to speak or swallow»; 'ne yapacağın sonda' → bekleme sözü (c6 karşılar).",
      "sahne": "KARAMEL TEPKİSİ 1: şaşkın kafa eğme + soru sesi. Adam boynunu tutuyor, yüzü şaşkın.",
      "sfx": [
       {
@@ -90,7 +92,7 @@
     },
     {
      "yazi": "Çünkü ağzı ve burnu kapatırsan boğazdaki basınç artabilir.",
-     "dayanak": "BMJ basın bülteni / ScienceDaily [açılmadı, arama özetinden]: ağız ve burun kapalıyken üst solunum yollarında basınç artar ('pressure in the upper airways can increase'); BMJ yazarları: «blocking nostrils and mouth … is a dangerous manoeuvre». Sayı (kaç kat) söylenmez: doğrulanamadı.",
+     "dayanak": "Live Science 2023 (Cooke; FARKLI vaka, yalnız destek) [açıldı]: «the pressure generated in the upper airways can exceed more than 20 times that which would normally build up during a sneeze» (sayı söylenmez). Durum: TAMAM (genel 'basınç artabilir'); 2018 sayfasında basınç anlatımı yok.",
      "grafik": {
       "metin": "BASINÇ ARTAR",
       "renk": "sari",
@@ -115,8 +117,8 @@
      ]
     },
     {
-     "yazi": "Boğazında yırtık açıldı, hava boynunun altına sızdı.",
-     "dayanak": "BMJ Case Reports 2018 (Yang, Sahota, Das) — bcr-2016-218906 [açılmadı, arama özetinden]: «perforation of the pyriform sinus … cervical subcutaneous emphysema and pneumomediastinum»; CBC: sesin dokuya kaçan hava kabarcıklarından geldiği (arama özeti).",
+     "yazi": "Boğazında yırtık açıldı, hava boynunda derinin altına sızdı.",
+     "dayanak": "LS18: «had torn a hole in the bottom part of his pharynx, or throat» / «air bubbles trapped beneath the man's skin, mostly in the neck region»",
      "sahne": "KARAMEL TEPKİSİ 2: korkup bir adım geri kaçma + yutkunma. Kan/yara gösterilmez; boyunda hafif şişlik, parlak kesit.",
      "sfx": [
       {
@@ -140,8 +142,8 @@
      ]
     },
     {
-     "yazi": "Bu nadir; yine de hekimler bu yöntemden kaçın diyor.",
-     "dayanak": "BMJ Case Reports 2018 (Yang, Sahota, Das) — bcr-2016-218906 [açılmadı, arama özetinden]: «rare spontaneous perforation»; BMJ basın bülteni / ScienceDaily [açılmadı, arama özetinden]: «spontaneous rupture of the back of the throat is rare»; yazarlar uyarısı: «a dangerous manoeuvre and should be avoided». Hasta taburcu edildi, kalıcı hasar yok (açıklamaya).",
+     "yazi": "Bu nadir; yine de vakayı yazan hekimler bundan kaçın diyor.",
+     "dayanak": "LS18: «in rare cases, it can happen in people when they vomit, strain or cough heavily» / «\"Halting sneeze via blocking nostrils and mouth is a dangerous maneuver and should be avoided,\" the authors concluded.»",
      "sahne": "Adam rahatlayıp omuz silkiyor; Karamel dik bakışla 'yine de' der gibi başını sallıyor.",
      "sfx": [
       {
@@ -159,10 +161,10 @@
      ]
     },
     {
-     "yazi": "Hapşırığı bırak; ağzını dirseğinle kapat.",
-     "dayanak": "BMJ Case Reports 2018 (Yang, Sahota, Das) — bcr-2016-218906 [açılmadı, arama özetinden] taburcu önerisi: iki burun deliğini birden tıkamaktan kaçın (arama özeti); 'ağzını dirseğinle kapat' = genel hijyen alışkanlığı, bu kaynaklarda DOĞRULANAMADI (CDC/DSÖ sayfaları açılamadı) — bilgi kontrolcü teyit etmeli ya da cümle 'Hapşırığı bırak; kapatacaksan dirseğine hapşır' olarak çekinceye alınmalı.",
+     "yazi": "Hapşırığı bırak; mendile ya da dirseğine hapşır.",
+     "dayanak": "CDC Preventing Seasonal Flu: «Cover your nose and mouth with a tissue when you cough or sneeze.» ; Wikipedia Respiratory hygiene and cough etiquette: «The recommendation to cough and sneeze into the arm, sleeve or elbow…» ; 'bırak' → LS18 yazarlar: bastırmaktan kaçınılmalı.",
      "grafik": {
-      "metin": "BIRAK! DİRSEĞİNE",
+      "metin": "BIRAK! MENDİLE",
       "renk": "yesil",
       "isaret": "onay",
       "y": 0.12,
@@ -186,8 +188,8 @@
      ]
     },
     {
-     "yazi": "Boynunda şişlik ya da yutma sorunu olursa hekime git; sakın tutma.",
-     "dayanak": "BMJ basın bülteni / ScienceDaily [açılmadı, arama özetinden]: boyunda şişlik/çıtırtı, yutma güçlüğü; kararı hekime bırakma = güvenlik cümlesi, kaynakta olanı aşmaz. Döngü: 'sakın tutma' → c1.",
+     "yazi": "Boynun şişer ya da yutamazsan hekime görün; sakın tutma.",
+     "dayanak": "Belirtiler LS18: «his neck was swollen» / «barely able to speak or swallow». 'Hekime görün' kanalın genel güvenlik cümlesi (kaynak hekim önerisi vermiyor; kurum/telefon yok).",
      "sahne": "Adam boynunu yoklayıp telefonla hekime gitmeye hazırlanır; son kare c1 kadrajına döner.",
      "sfx": [
       {
