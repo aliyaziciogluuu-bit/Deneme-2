@@ -4,3 +4,4 @@
 - Pilot hedefi (3 bölüm): ≈ 15–20 $.
 - 3 Aralık: b02 sahneler 11 + 5 yeniden üretim nano ≈ 0,64 $ → Tezgâh TV toplam ≈ 5,1 $.
 - 3 Aralık: b03 sahneler 12 + 4 yeniden üretim nano ≈ 0,64 $ → Tezgâh TV toplam ≈ 5,8 $.
+- 3 Aralık: b02 deneme Kling 2 klip (g08, g10; yeni istem yöntemi) ≈ 0,70 $ → Tezgâh TV toplam ≈ 6,5 $.
