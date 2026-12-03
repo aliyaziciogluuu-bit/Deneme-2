@@ -1,13 +1,13 @@
-Görsel denetimi (3 Ara 2026, avlu-gorsel-denetci) — 1. tur
+Görsel denetimi (3 Ara 2026, avlu-gorsel-denetci; 2 tur). Durma kuralı: g04 ve g06 iki turda reddedildi, yeniden üretilmez.
 g01: KABUL, bas=[0.33, 0.45, 0.50]
 g02: KABUL, bas=[0.33, 0.52, 0.30] (Simit yerde, tezgâhta değil; sorun değil)
 g03: KABUL, bas=[0.45, 0.38, 0.45]
-g04: RET — raf kenarında sahte logo/yazı
-g05: RET — raf kenarında sahte yazı, kıvrık gövde
-g06: RET — Kenan'a insan gövdesi/yaka eklenmiş, yüz görünmüyor
-g07: RET — ikinci kapak havada, üstte siyah bant, göz rengi
-g08: KABUL, bas=[0.57, 0.37, 0.33] (Kenan); Berrin [0.25, 0.46, 0.30]; klipte "Kenan winks" eklenecek
+g05: KABUL, bas=[0.49, 0.41, 0.30] (2. tur)
+g07: KABUL, bas=[0.43, 0.385, 0.38] (2. tur; raf kenarındaki sahte yazılar rötuşla silindi, adaylar/g07.jpg özgün)
+g08: KABUL, bas=[0.57, 0.37, 0.33] (Kenan; Berrin [0.25, 0.46, 0.30]); klipte "Kenan winks" eklenecek
 g09: KABUL, bas=[0.37, 0.46, 0.30] (karanlık; klipte "ring shape, both arms")
-g10: RET — Saniye yok, Dilek ocak üstünde, kavanozlarda yazı
+g10: KABUL, bas=[0.41, 0.33, 0.34] (2. tur; kurdeleler küçük, klipte "green ribbon bow / purple ribbon bow")
 g10b: KABUL, bas=[0.47, 0.47, 0.40]
-Ders: dolap içi sahnelerde raf kenarına sahte logo basılıyor → ortak isteme "plain shelf rims, no printed marks" eklendi.
+g04: RET (iki tur) — Cemile'nin başında ikinci kapak havada, raf kenarında yazı. Sahne 4 yerine: g03 (Berrin ağlamaklı) yakın plan + Cemile sesi.
+g06: RET (iki tur) — Kenan rafın içinden geçiyor, yüz yarım, bant. Sahne 6 yerine: g05 (Kenan lokumla) devam çekimi + g07.
+Ders: dolap içi sahnelerde raf kenarına sahte logo basılıyor; Cemile'de kapak ikileniyor → istemde "her lid IS her hairdo, one bun, nothing floating" baştan yazılmalı.
