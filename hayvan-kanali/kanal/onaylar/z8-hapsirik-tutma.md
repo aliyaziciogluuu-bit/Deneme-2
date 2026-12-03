@@ -10,3 +10,8 @@
 
 ## Bilgi kontrolü tur 2 — ONAY (dogruluk 8, guvenlik 9)
 - Yeni hata yok. Kanal sahibi (3 Ara): "kaynak işlerini bırak izlenmeye odaklan" → bundan sonra kaynak turu açılmaz, öncelik izlenme (kanca, Beluga katmanı, kapak, ilk itki).
+
+## Görsel giriş denetimi — KABUL (16/16)
+- Tur 1: 15 KABUL, s1a RET (tek el, koku jesti gibi). s1a iki elle yeniden üretildi → KABUL. İlk kare s1b (yakın plan, iki el), s1a ikinci çekim.
+- Referans ref_adam.jpg'deki kedi kırpıldı (z7 referansında kedi vardı).
+- Ses: c6 "hapşırığı" Whisper'da sürekli "hapşırı/apşır" duyuldu → "Tutma, bırak; mendilini ya da dirseğini kullan." (anlam aynı, 0 fark).

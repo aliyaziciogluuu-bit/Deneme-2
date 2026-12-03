@@ -1,0 +1,52 @@
+{
+ "000": {
+  "yazi": "Burnunu sıkıp ağzını kapatarak hapşırığı tutarsan boğazın yırtılabilir.",
+  "duyulan": "Burnunu sıkıp ağzını kapatarak hapşırığı tutarsan, boğazın yırtılabilir.",
+  "hata": 0,
+  "sure": 4.16,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Bir adam boynunda patlama hissetti, zor yutar oldu; ne yapacağın sonda.",
+  "duyulan": "Bir adam boynunda patlama hissetti. Zor yutar oldu. Ne yapacağın sonda?",
+  "hata": 0,
+  "sure": 4.14,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Çünkü ağzı ve burnu kapatırsan boğazdaki basınç artabilir.",
+  "duyulan": "Çünkü ağzı ve burnu kapatırsan boğazdaki basınç artabilir.",
+  "hata": 0,
+  "sure": 3.42,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Boğazında yırtık açıldı, hava boynunda derinin altına sızdı.",
+  "duyulan": "Boğazında yırtık açıldı. Hava boynunda derinin altına sızdı.",
+  "hata": 0,
+  "sure": 3.8,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Bu nadir; yine de vakayı yazan hekimler bundan kaçın diyor.",
+  "duyulan": "Bu nadir. Yine de vakayı yazan hekimler bundan kaçın diyor.",
+  "hata": 0,
+  "sure": 3.24,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Tutma, bırak; mendilini ya da dirseğini kullan.",
+  "duyulan": "Tutma, bırak! Mendilini ya da dirseğini kullan!",
+  "hata": 0,
+  "sure": 2.9,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "006": {
+  "yazi": "Sonra boynun şişerse, ağrırsa ya da zor yutarsan hemen hekime git; sakın tutma.",
+  "duyulan": "Sonra boynun şişerse, ağrırsa ya da zor yutarsan hemen hekime git. Sakın tutma!",
+  "hata": 0,
+  "sure": 5.26,
+  "uygun": true
+ }
+}
