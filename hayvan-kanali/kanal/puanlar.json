@@ -250,6 +250,27 @@
      "sonuc": "TESLİM"
     }
    ]
+  },
+  "z8-hapsirik-tutma": {
+   "turlar": [
+    {
+     "tur": 2,
+     "tarih": "2026-12-03",
+     "puan": {
+      "dogruluk": 8.0,
+      "guvenlik": 9.0,
+      "kanca": 8.0,
+      "anlatim": 8.0,
+      "baslik": 8.0,
+      "shorts": 7.0,
+      "ses": 7.0,
+      "gorsel": 8.0,
+      "teknik": 9.0
+     },
+     "toplam": 80.0,
+     "sonuc": "TESLİM"
+    }
+   ]
   }
  }
 }

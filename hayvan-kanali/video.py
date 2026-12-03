@@ -446,7 +446,12 @@ class Sahne:
         self.alt = altyazilar(self.cumleler)
         self.kelime = kelime_altyazilari(self.cumleler) if DIKEY and self.senaryo.get("altyazi_stili") in ("kelime", "zack") else None  # zack: 1 Ara, vurgusuz beyaz
         _duz = [c for s in self.senaryo.get("sahneler", []) for c in s.get("cumleler", [])]
-        self.grafikler = [dict(_duz[i]["grafik"], bas=cz["bas"] + 0.15, bit=min(cz["bit"], cz["bas"] + 0.15 + _duz[i]["grafik"].get("sure", 99))) for i, cz in enumerate(self.cumleler)
+        def _gzaman(gr, cz):  # 3 Ara (z8): "gecikme" verilirse grafik cümle başından o kadar sonra girer ve cümle bitişiyle kesilmez (sondaki espri karesi)
+            if "gecikme" in gr:
+                b = cz["bas"] + gr["gecikme"]
+                return b, b + gr.get("sure", 1.0)
+            return cz["bas"] + 0.15, min(cz["bit"], cz["bas"] + 0.15 + gr.get("sure", 99))
+        self.grafikler = [dict(_duz[i]["grafik"], bas=_gzaman(_duz[i]["grafik"], cz)[0], bit=_gzaman(_duz[i]["grafik"], cz)[1]) for i, cz in enumerate(self.cumleler)
                           if i < len(_duz) and _duz[i].get("grafik")]  # 1 Ara: Zack tarzı ekran grafikleri
         for gc in self.grafikler:
             gc.setdefault("renk", "krom")

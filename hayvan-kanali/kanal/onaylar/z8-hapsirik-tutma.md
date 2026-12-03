@@ -19,3 +19,14 @@
 ## Klip denetimi — 12 KABUL, 2 KIRP → uygulandı
 - s1b 1,7 sn sonrası yanak pembe kütleye dönüşüyor → yalnız 0–1,5; c1'in 3. çekimi s1a 1,5–3,0.
 - s7a 1,2 sn'de el bulanık kütle → 0–1,0.
+
+## Metin editörü — tur 1 RET (kanca 6, anlatim 7, baslik 8, shorts 6) → tur 2 ONAY (8/8/8/7)
+- Süre 29,5 → 25,4 sn; c1 kapağı tekrar etmiyor; son 10 sn tekrarları çıktı; sabit yoruma z7 binge köprüsü.
+
+## Kalite kontrol — tur 1 RET (ses 7, gorsel 7, teknik 6) → tur 2 ONAY (7/8/9)
+- "ya da" bölünmesi video.py'de kalıcı düzeltildi (ekran + srt); BASINÇ ARTAR yalnız kesitte; TUTMA, BIRAK! ölçek 1,0; son çekim Karamel + CC0 köpek hapşırığı (#548465).
+- ONAY sonrası patron eki: denetçinin "ses kapalı izleyen espriyi kaçırır" notu üzerine son karede gecikmeli "HAPŞUU!" grafiği (video.py "gecikme" alanı). Son kontrol yeniden: BÜTÜN TESTLER GEÇTİ (25,4 sn, -14,6 LUFS, 7/7 cümle).
+
+## Puan: 80/100 → TESLİM (en zayıf: shorts 7, ses 7)
+## Beluga ölçümü (kural 8): ilk 10 sn ≈12 ses olayı (+ açılış pop + kesme sesleri), 19 kesme / 20 görsel değişim / 25,4 sn (ort. 1,27 sn), Karamel tepkisi 4, sonda espri karesi. Karşılaştırma: z7 dil–direk (aynı yeni kurallar, Beluga katmanı yok).
+## Teslim: teslim/z8-hapsirik-tutma/ (cmp doğrulandı)

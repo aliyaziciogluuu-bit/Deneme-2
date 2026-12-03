@@ -81,3 +81,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 3 Aralık: z7-dil-demir: nano-banana-pro 2K 19 görsel (tur 1 11 + tur 2 8, + 1 düzenleme) ≈ 2,8 $ (fiyat tahmini; panelden teyit) + Veo 3.1 4 sn 1080p (RET, dil direkten ayrıldı; fiyat panelden) + Kling 11 klip 3,85 $ (s5b güvenlik filtresi, ücretsiz) + seslendirme → tahmini ≈ 8–9 $.
 
 - 3 Ara akşam: Tezgâh TV projesi kanal sahibince iptal edildi; Tezgâh harcaması durdu, Aralık bütçesinin ($100) kalanı yalnız Avludaki Komşular'ın. Tezgâh araç düzeltmeleri (klip başına olumsuz istem, ara_cumle, dizi beyan/imza) a019b7c ile alındı; varsayılan davranış değişmedi.
+- 3 Aralık: z8-hapsirik-tutma: nano-banana-pro 2K 18 görsel (16 + s1a 2 tekrar) ≈ 2,7 $ (fiyat tahmini) + Kling 14 klip 4,90 $ + seslendirme (7 cümle + ~6 tekrar) → tahmini ≈ 8 $.
