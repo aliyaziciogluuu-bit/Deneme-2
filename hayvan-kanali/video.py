@@ -249,11 +249,12 @@ def yukleme_yaz(senaryo, cumleler, yol: pathlib.Path):
                 "seslendirme yapay zekâ ile yapılmıştır."
     elif not gercek and beyan.startswith("Gerçek fotoğraflar"):
         beyan = varsayilan
-    satirlar += ["", beyan]
+    if beyan not in "\n".join(satirlar):  # 3 Ara: açıklamada zaten varsa (Tezgâh TV dizileri) ikinci kez yazma
+        satirlar += ["", beyan]
     if senaryo.get("ambiyans", {}).get("kaynak"):
         satirlar += ["Doğa sesi: " + senaryo["ambiyans"]["kaynak"]]
     imza = (KOK / "kanal" / "imza.txt")
-    if imza.exists():
+    if imza.exists() and senaryo.get("tur") != "dizi":  # 3 Ara: Avludaki Komşular imzası dizi kanalına (Tezgâh TV) girmesin
         satirlar += ["", imza.read_text(encoding="utf-8").strip()]
     satirlar += ["", "ETİKETLER", ", ".join(senaryo.get("etiketler", []))]
     yol.write_text("\n".join(satirlar) + "\n", encoding="utf-8")

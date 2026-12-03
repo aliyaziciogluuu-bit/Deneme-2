@@ -1,0 +1,123 @@
+{
+ "model": "kling",
+ "not": "b03; istemler klip_istem.py ile kurulur (eylem + kimler → istem + olumsuz). g02 durağan kullanılır (klip yok). Klip başına ancak ilk ~2 sn güvenilir.",
+ "klipler": [
+  {
+   "ad": "g01",
+   "gorsel": "g01",
+   "sure": 5,
+   "kimler": [
+    "dilek",
+    "saniye"
+   ],
+   "eylem": "In the very first second Dilek and Saniye shove each other inside the pot, the lid flies up out of frame, rice grains rain down in slow motion, steam bursts; sudden dramatic motion, slight camera shake.",
+   "istem": "In the very first second Dilek and Saniye shove each other inside the pot, the lid flies up out of frame, rice grains rain down in slow motion, steam bursts; sudden dramatic motion, slight camera shake. Smooth fluid natural animation, stylized 3D soap-opera style, each character keeps exactly the same shape, colors, face and accessories as in the image. Dilek keeps a green ribbon bow. Saniye keeps a purple ribbon bow. No new characters, no humans, no morphing, no text.",
+   "olumsuz": "extra limbs, mutated anatomy, morphing, melting, text, letters, watermark, humans, human hands, new characters, duplicated characters, faces on background objects, accessories moving between characters, blue flowers, crown, flower pattern, glasses, mustache, scarf, spectacles, tiara"
+  },
+  {
+   "ad": "g04",
+   "gorsel": "g04",
+   "sure": 5,
+   "kimler": [
+    "simit"
+   ],
+   "eylem": "Simit leaps into the gap and spreads his arms wide, shouting stop with a determined face, the faceless glasses and spoons around him freeze; dramatic backlight, quick push-in.",
+   "istem": "Simit leaps into the gap and spreads his arms wide, shouting stop with a determined face, the faceless glasses and spoons around him freeze; dramatic backlight, quick push-in. Smooth fluid natural animation, stylized 3D soap-opera style, each character keeps exactly the same shape, colors, face and accessories as in the image. Simit keeps a red knitted scarf around the lower part of his ring. No new characters, no humans, no morphing, no text.",
+   "olumsuz": "extra limbs, mutated anatomy, morphing, melting, text, letters, watermark, humans, human hands, new characters, duplicated characters, faces on background objects, accessories moving between characters, blue flowers, bow, crown, flower pattern, glasses, mustache, ribbon, spectacles, tiara"
+  },
+  {
+   "ad": "g05",
+   "gorsel": "g05",
+   "sure": 5,
+   "kimler": [
+    "dilek",
+    "saniye"
+   ],
+   "eylem": "Dilek's eyes fill with tears and her lip trembles as she speaks softly, Saniye watches her silently with an unreadable face; slow emotional push-in, both stay in place.",
+   "istem": "Dilek's eyes fill with tears and her lip trembles as she speaks softly, Saniye watches her silently with an unreadable face; slow emotional push-in, both stay in place. Smooth fluid natural animation, stylized 3D soap-opera style, each character keeps exactly the same shape, colors, face and accessories as in the image. Dilek keeps a green ribbon bow. Saniye keeps a purple ribbon bow. No new characters, no humans, no morphing, no text.",
+   "olumsuz": "extra limbs, mutated anatomy, morphing, melting, text, letters, watermark, humans, human hands, new characters, duplicated characters, faces on background objects, accessories moving between characters, blue flowers, crown, flower pattern, glasses, mustache, scarf, spectacles, tiara"
+  },
+  {
+   "ad": "g06",
+   "gorsel": "g06",
+   "sure": 5,
+   "kimler": [
+    "dilek",
+    "saniye"
+   ],
+   "eylem": "Dilek hugs Saniye tightly and sways a little, crying happy tears with her eyes closed; warm golden light, gentle slow camera drift.",
+   "istem": "Dilek hugs Saniye tightly and sways a little, crying happy tears with her eyes closed; warm golden light, gentle slow camera drift. Smooth fluid natural animation, stylized 3D soap-opera style, each character keeps exactly the same shape, colors, face and accessories as in the image. Dilek keeps a green ribbon bow. Saniye keeps a purple ribbon bow. No new characters, no humans, no morphing, no text.",
+   "olumsuz": "extra limbs, mutated anatomy, morphing, melting, text, letters, watermark, humans, human hands, new characters, duplicated characters, faces on background objects, accessories moving between characters, blue flowers, crown, flower pattern, glasses, mustache, scarf, spectacles, tiara"
+  },
+  {
+   "ad": "g06b",
+   "gorsel": "g06b",
+   "sure": 5,
+   "kimler": [
+    "simit"
+   ],
+   "eylem": "Simit is lifted up and bounced gently on top of the crowd of faceless spoons, he laughs shyly and waves, sesame seeds and rice grains float in the air; joyful celebration.",
+   "istem": "Simit is lifted up and bounced gently on top of the crowd of faceless spoons, he laughs shyly and waves, sesame seeds and rice grains float in the air; joyful celebration. Smooth fluid natural animation, stylized 3D soap-opera style, each character keeps exactly the same shape, colors, face and accessories as in the image. Simit keeps a red knitted scarf around the lower part of his ring. No new characters, no humans, no morphing, no text.",
+   "olumsuz": "extra limbs, mutated anatomy, morphing, melting, text, letters, watermark, humans, human hands, new characters, duplicated characters, faces on background objects, accessories moving between characters, blue flowers, bow, crown, flower pattern, glasses, mustache, ribbon, spectacles, tiara"
+  },
+  {
+   "ad": "g07",
+   "gorsel": "g07",
+   "sure": 5,
+   "kimler": [
+    "saniye",
+    "dilek"
+   ],
+   "eylem": "While being hugged, Saniye's eyes slowly narrow and grow cold, she stares off-screen without smiling; very slow ominous push-in on her face, Dilek stays still with her back to the camera.",
+   "istem": "While being hugged, Saniye's eyes slowly narrow and grow cold, she stares off-screen without smiling; very slow ominous push-in on her face, Dilek stays still with her back to the camera. Smooth fluid natural animation, stylized 3D soap-opera style, each character keeps exactly the same shape, colors, face and accessories as in the image. Saniye keeps a purple ribbon bow. Dilek keeps a green ribbon bow. No new characters, no humans, no morphing, no text.",
+   "olumsuz": "extra limbs, mutated anatomy, morphing, melting, text, letters, watermark, humans, human hands, new characters, duplicated characters, faces on background objects, accessories moving between characters, blue flowers, crown, flower pattern, glasses, mustache, scarf, spectacles, tiara"
+  },
+  {
+   "ad": "g08",
+   "gorsel": "g08",
+   "sure": 5,
+   "kimler": [
+    "berrin",
+    "cemile"
+   ],
+   "eylem": "Berrin stays on the fridge shelf and peeks out through the gap with a soft smitten smile; behind her Cemile keeps sleeping, a small curl of steam rises from her spout like a snore, her lid stays on her head.",
+   "istem": "Berrin stays on the fridge shelf and peeks out through the gap with a soft smitten smile; behind her Cemile keeps sleeping, a small curl of steam rises from her spout like a snore, her lid stays on her head. Smooth fluid natural animation, stylized 3D soap-opera style, each character keeps exactly the same shape, colors, face and accessories as in the image. Berrin keeps a small gold-leaf tiara. Cemile keeps a blue flower enamel pattern and a single blue hairdo lid attached to her head. No new characters, no humans, no morphing, no text.",
+   "olumsuz": "extra limbs, mutated anatomy, morphing, melting, text, letters, watermark, humans, human hands, new characters, duplicated characters, faces on background objects, accessories moving between characters, bow, glasses, mustache, ribbon, scarf, spectacles"
+  },
+  {
+   "ad": "g09",
+   "gorsel": "g09",
+   "sure": 5,
+   "kimler": [
+    "berrin"
+   ],
+   "eylem": "Berrin slowly lowers herself down the long white napkin hand over hand until her feet gently touch the countertop, then looks around secretly; smooth careful motion.",
+   "istem": "Berrin slowly lowers herself down the long white napkin hand over hand until her feet gently touch the countertop, then looks around secretly; smooth careful motion. Smooth fluid natural animation, stylized 3D soap-opera style, each character keeps exactly the same shape, colors, face and accessories as in the image. Berrin keeps a small gold-leaf tiara. No new characters, no humans, no morphing, no text.",
+   "olumsuz": "extra limbs, mutated anatomy, morphing, melting, text, letters, watermark, humans, human hands, new characters, duplicated characters, faces on background objects, accessories moving between characters, blue flowers, bow, flower pattern, glasses, mustache, ribbon, scarf, spectacles"
+  },
+  {
+   "ad": "g10",
+   "gorsel": "g10",
+   "sure": 5,
+   "kimler": [
+    "simit",
+    "berrin"
+   ],
+   "eylem": "Simit slowly turns, sees Berrin and freezes in wonder; they gaze into each other's eyes and both smile softly in the moonlight; slow romantic push-in, they stay a few steps apart.",
+   "istem": "Simit slowly turns, sees Berrin and freezes in wonder; they gaze into each other's eyes and both smile softly in the moonlight; slow romantic push-in, they stay a few steps apart. Smooth fluid natural animation, stylized 3D soap-opera style, each character keeps exactly the same shape, colors, face and accessories as in the image. Simit keeps a red knitted scarf around the lower part of his ring. Berrin keeps a small gold-leaf tiara. No new characters, no humans, no morphing, no text.",
+   "olumsuz": "extra limbs, mutated anatomy, morphing, melting, text, letters, watermark, humans, human hands, new characters, duplicated characters, faces on background objects, accessories moving between characters, blue flowers, bow, flower pattern, glasses, mustache, ribbon, spectacles"
+  },
+  {
+   "ad": "g10b",
+   "gorsel": "g10b",
+   "sure": 5,
+   "kimler": [
+    "kenan",
+    "saniye"
+   ],
+   "eylem": "Kenan whispers into Saniye's ear and presses the small handful of sesame seeds into her hand, Saniye nods slowly with a sly smile; dark conspiracy, very slow push-in.",
+   "istem": "Kenan whispers into Saniye's ear and presses the small handful of sesame seeds into her hand, Saniye nods slowly with a sly smile; dark conspiracy, very slow push-in. Smooth fluid natural animation, stylized 3D soap-opera style, each character keeps exactly the same shape, colors, face and accessories as in the image. Kenan keeps a thin curled black mustache and his cheese-slice body. Saniye keeps a purple ribbon bow. No new characters, no humans, no morphing, no text.",
+   "olumsuz": "extra limbs, mutated anatomy, morphing, melting, text, letters, watermark, humans, human hands, new characters, duplicated characters, faces on background objects, accessories moving between characters, blue flowers, crown, flower pattern, glasses, scarf, spectacles, tiara"
+  }
+ ]
+}
