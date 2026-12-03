@@ -69,7 +69,7 @@ def main():
         try:
             denetlenen = set()
             for d in klasorler:
-                ana = d.split("/")[0]
+                ana = "/".join(d.split("/")[:2]) if d.startswith("deneme-3d/") else d.split("/")[0]  # 3 Ara: Zack klasörleri deneme-3d/<ad>
                 if is_ == "uret" and ana not in denetlenen:  # otomatik bekçi: oluşturmadan önce makinenin yakalayabileceği hatalar
                     denetlenen.add(ana)
                     ok = subprocess.run([sys.executable, "otomatik.py", "kontrol", ana, "--onkontrol"], cwd=KOK, capture_output=True, text=True)
