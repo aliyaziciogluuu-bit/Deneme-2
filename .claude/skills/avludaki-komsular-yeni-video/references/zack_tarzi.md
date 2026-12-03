@@ -124,3 +124,14 @@ Aynı imza sahnesi (z4 s7a, Karamel kafa yatırma) dört yolla üretildi (`denem
 ## Teslim kuralı (3 Ara, kanal sahibi: "hiç hata yapma")
 - Video kanal sahibine **onay zinciri bitmeden gönderilmez**: bilgi kontrol ONAY → görsel denetçi KABUL → son_kontrol GEÇTİ → kalite kontrol + metin editörü ONAY. Hız baskısı istisna değildir (z7'de zincir teslimden sonra tamamlandı — tekrarlanmayacak).
 - Veri okuması takvimde: 9 Ara 10:07 (TR) kene ↔ karbonmonoksit A/B (Windsor). Her yeni yayından 3 gün sonra aynı okuma.
+
+## Beluga katmanı (3 Ara, kanal sahibi: "kullandığı yöntemleri uygulayalım") — z6'dan itibaren ZORUNLU
+Analiz: `hayvan-kanali/kanal/veri/beluga_analizi_2026-12-03.md`. Amaç: 5–13 sn kopuşunu kapatmak, genç kitleyi tutmak. Birebir taklit YOK (sohbet ekranı, kedi memesi, onların karakterleri kullanılmaz); yalnız tempo ve yapı.
+1. **Ses yoğunluğu:** ilk 10 sn'de en az 8 ses olayı; sonrasında her 1,5 sn'de en az 1 (geçiş fısıltısı + cümle `sfx`). Her cümleye en az 1 `sfx` (senaryo.json). Kütüphane: `sesler/efekt/freesound/` (plop, ding, boing, cizik, gerilim, yutkunma, havlama_kucuk, soru, dusus_duduk, deklansor, tiktak, hata, nefes_kesik, vurus_stinger, kayma + eskiler). Konuşmayı örtmesin: -16…-22 dB, kelime üstüne vurgu sesi değil kelime arasına.
+2. **Görüntü değişimi ≤ 1,5 sn:** her cümlede en az 2 kadraj (a/b çekim ya da aynı klipte kz yakınlaştırma vuruşu); 25 sn videoda ≥ 16 görüntü değişimi.
+3. **Karamel = komik tepki karakteri:** her videoda en az 2 kısa Karamel tepkisi (şaşkın kafa eğme + `soru`, korkup geri kaçma + `havlama_kucuk`, yutkunma + `yutkunma`). Adam = "bunu yapan saf karakter". Kişilikler sabit: Karamel akıllı ve uyarıcı, adam aceleci.
+4. **Ters köşe son (punchline):** son cümleden sonra 1–1,5 sn sessiz espri karesi (Karamel'in tepkisi) + video başına dönen döngü; güvenlik cümlesi yine son cümlede kalır.
+5. **Sabit iskelet:** kanca kartı (2 kelime, "SAKIN …!"/soru) → ikinci kanca + bekleme sözü → "çünkü" → çözüm → Karamel espri. Seri adı/kalıbı her videoda aynı → izleyici tanır, seri izler.
+6. **Kitlenin dünyası:** konu avcısındaki GENÇ KİTLE ŞARTI; mümkünse sahne gencin hayatından (okul, telefon, kulaklık, oyun gecesi, kamp).
+7. **Binge köprüsü:** sabit yorumda ve açıklamanın ilk satırında bir sonraki/önceki Zack videosuna yönlendirme; Shorts "İlgili video" = aynı seriden bir video.
+8. **Ölçüm:** son_kontrol sonrası `ses olayı sayısı (ilk 10 sn / toplam)` ve `görüntü değişimi sayısı` teslim notuna yazılır.

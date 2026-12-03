@@ -12,3 +12,21 @@
 - vizilti.mp3 ← Freesound #390733 (FunWithSound), CC0 1.0, https://freesound.org/s/390733/
 - top_sekme.mp3 ← Freesound #650976 (NathanaelBray), CC0 1.0, https://freesound.org/s/650976/
 - kacis.mp3 ← Freesound #882287 (Qvantor), CC0 1.0, https://freesound.org/s/882287/
+
+# Beluga tempo paketi (3 Ara 2026; hepsi CC0 1.0, önizleme mp3)
+- plop.mp3 ← Freesound #447910 (Breviceps), CC0 1.0, https://freesound.org/s/447910/
+- soru.mp3 ← Freesound #396195 (plasterbrain), CC0 1.0, https://freesound.org/s/396195/
+- ding.mp3 ← Freesound #571512 (LegitCheese), CC0 1.0, https://freesound.org/s/571512/
+- cizik.mp3 ← Freesound #71853 (ludvique), CC0 1.0, https://freesound.org/s/71853/
+- boing.mp3 ← Freesound #383240 (Jofae), CC0 1.0, https://freesound.org/s/383240/
+- gerilim.mp3 ← Freesound #578350 (nomiqbomi), CC0 1.0, https://freesound.org/s/578350/
+- yutkunma.mp3 ← Freesound #450624 (Breviceps), CC0 1.0, https://freesound.org/s/450624/
+- havlama_kucuk.mp3 ← Freesound #813120 (qubodup), CC0 1.0, https://freesound.org/s/813120/
+- havlama.mp3 ← Freesound #630648 (haulaway), CC0 1.0, https://freesound.org/s/630648/
+- dusus_duduk.mp3 ← Freesound #497093 (v0idation), CC0 1.0, https://freesound.org/s/497093/
+- deklansor.mp3 ← Freesound #170229 (roachpowder), CC0 1.0, https://freesound.org/s/170229/
+- tiktak.mp3 ← Freesound #534094 (pbimal), CC0 1.0, https://freesound.org/s/534094/
+- hata.mp3 ← Freesound #331912 (KevinVG207), CC0 1.0, https://freesound.org/s/331912/
+- nefes_kesik.mp3 ← Freesound #677888 (ranman22), CC0 1.0, https://freesound.org/s/677888/
+- vurus_stinger.mp3 ← Freesound #441342 (AudioPapkin), CC0 1.0, https://freesound.org/s/441342/
+- kayma.mp3 ← Freesound #683101 (florianreichelt), CC0 1.0, https://freesound.org/s/683101/
