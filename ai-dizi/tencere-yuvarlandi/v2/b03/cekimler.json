@@ -1,0 +1,214 @@
+{
+ "not": "cekim_kur.py ile kuruldu",
+ "cekimler": [
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s01",
+     "klip": "s01",
+     "kt": [
+      0.0,
+      1.26
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "s01",
+     "klip": "s01",
+     "kt": [
+      1.26,
+      3.58
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "s02",
+     "klip": "s02",
+     "kt": [
+      0.0,
+      2.86
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "s03",
+     "klip": "s03",
+     "kt": [
+      0.0,
+      3.52
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "s04",
+     "klip": "s04",
+     "kt": [
+      0.0,
+      3.47
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "s04",
+     "klip": "s04",
+     "kt": [
+      3.47,
+      4.95
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "s05",
+     "klip": "s05",
+     "kt": [
+      0.0,
+      1.98
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "s06",
+     "klip": "s06",
+     "kt": [
+      0.0,
+      3.62
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "s07",
+     "klip": "s07",
+     "kt": [
+      0.0,
+      3.28
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "s08",
+     "klip": "s08",
+     "kt": [
+      0.0,
+      0.86
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "s09",
+     "klip": "s09",
+     "kt": [
+      0.0,
+      2.14
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "s09",
+     "klip": "s09",
+     "kt": [
+      2.14,
+      3.46
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "s10",
+     "klip": "s10",
+     "kt": [
+      0.0,
+      3.1
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "s10",
+     "klip": "s10",
+     "kt": [
+      3.1,
+      3.91
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "s10",
+     "klip": "s10",
+     "kt": [
+      3.91,
+      4.95
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -81,18 +81,18 @@
  },
  "010": {
   "yazi": "Berrin? Burada ne arıyorsun?",
-  "duyulan": "Beyrin, burada ne arıyorsun?",
-  "hata": 1,
-  "sure": 1.92,
-  "uygun": false,
+  "duyulan": "Berrin, burada ne arıyorsun?",
+  "hata": 0,
+  "sure": 1.84,
+  "uygun": true,
   "tek_basina": true
  },
  "011": {
-  "yazi": "Seni.",
-  "duyulan": "SINİ",
-  "hata": 1,
-  "sure": 0.62,
-  "uygun": false,
+  "yazi": "Seni arıyordum.",
+  "duyulan": "Seni arıyordum.",
+  "hata": 0,
+  "sure": 1.02,
+  "uygun": true,
   "tek_basina": true
  },
  "012": {
