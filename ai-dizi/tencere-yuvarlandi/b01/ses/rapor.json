@@ -46,5 +46,37 @@
   "sure": 3.58,
   "uygun": true,
   "tek_basina": true
+ },
+ "006": {
+  "yazi": "Simit mi? Benim kızım Buzdolabı Konakları'nın baklavası! Bu evlilik olmayacak!",
+  "duyulan": "Simit mi? Benim kızım buzdolabı konaklarının baklavası. Bu evlilik olmayacak.",
+  "hata": 0,
+  "sure": 7.02,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "007": {
+  "yazi": "Ben dolmayım!",
+  "duyulan": "Ben dolmayım.",
+  "hata": 0,
+  "sure": 1.12,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "008": {
+  "yazi": "Hayır, sarmasın!",
+  "duyulan": "Hayır, sarmasın.",
+  "hata": 0,
+  "sure": 1.32,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "009": {
+  "yazi": "Bunlar hep böyle.",
+  "duyulan": "Bunlar hep böyle.",
+  "hata": 0,
+  "sure": 1.64,
+  "uygun": true,
+  "tek_basina": true
  }
 }
