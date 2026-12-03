@@ -83,3 +83,9 @@ Bekleyen: çikolata 4 Ara → 8 Ara 16:00; karbonmonoksit yükle → 4 Ara 16:00
 Hepsi BIRLESTIR doğrulamalı, yeni yükleme; açıklama birebir, sentetik içerik Evet. Dil–direk kapağı temiz kapakla değiştirildi.
 Kırlangıç uzun video: kısıtlama/telif yok; 22:48'de 9 gösterim, 4 görüntüleme, TO %0 → uzun videolar öneri almıyor (9 Ara verisiyle değerlendirilecek).
 Sabit yorumlar yayın günü kanal sahibince (metin: deneme-3d/<klasör>/senaryo.json sabit_yorum).
+
+## KARAR (4 Ara 01:20, kanal sahibi onayı: "Tamam … yarın ben telefondan yapıcam")
+- z8 Hapşırığı tutma (Beluga katmanı ilk test) → **6 Ara 16:00** (telefondan yüklenip planlanacak).
+- Kene (z3, eski kurallar) → 6 Ara 16:00'dan **9 Ara 16:00**'ya (Studio planlama değişikliği; silme/yeniden yükleme yok).
+- Gerekçe: dil–direk izlemeye devam %52,1 ≈ kedi dili %51,4 → eski kalıbın ölçüsü elde; Beluga etkisini 4 gün erken ölçmek.
+- Güncel sıra: 4 Ara karbonmonoksit · 5 Ara fare · **6 Ara z8 hapşırık** · 7 Ara kalp kurdu · 8 Ara çikolata · 9 Ara kene (hepsi 16:00).
