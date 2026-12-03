@@ -25,3 +25,21 @@ Puan: izlenme/tıklanma ×2 + şok + "sen" + kaynak + çekim + kimlik (en yükse
 | 10 | Yılbaşı ağacından böcekler | A (ikincil) | 22 | AĞAÇTAN / YÜZLERCE ÇIKAR? | TikTok 4,8 M (ikincil); kimliğe zayıf |
 
 Sınırlar: YouTube ~12 aramadan sonra captcha (bırakıldı); vidIQ kredisi yok; bazı siteler ağda kapalı. Seçim kanal sahibinde.
+
+## 3 Aralık 2026 – ikinci tarama (izlenme/tıklanma şartı + aydınlık, göz temaslı ilk kare)
+Hiçbiri A yolunun tam şartını (2 video ≥1 M, görülmüş) karşılamadı; görülen tek sayı 822 B (Business Insider köpek yalaması). Diğer sayılar ikincil.
+
+| # | Konu | Yol | Puan | Kapak | Kaynak |
+|---|---|---|---|---|---|
+| 1 | Köpeğe yaranı yalatma (Capnocytophaga) | A'ya yakın (822 B görüldü; TikTok 3,4 M ikincil) | 32 | YARANI / YALATMA! | CDC ✓ (çoğu insan hastalanmaz; risk grubu) |
+| 2 | Kar küresindeki antifriz | B (4 sinyal; FB 60 B+ paylaşım ikincil) | 31 | KAR KÜRESİ / ZEHİRLİ Mİ? | Merck ✓ |
+| 3 | Köpek kisti (kist hidatik) | B (5 sinyal; Türkiye endemik) | 30 | KÖPEK KİSTİ / CİĞERİNDE? | CDC ✓ (iki sayfa) |
+| 4 | Kuru üzüm – böbrek | A'ya yakın (TikTok 75 M liste, ikincil) | 30 | KURU ÜZÜM / BÖBREĞİNE? | Merck ✓ — "yerse" kalıbına yakın, yedek |
+| 5 | Kedi kumu – Toxoplasma | A'ya yakın (Zack 27 M, ikincil) | 29 | KEDİ KUMU / BEYNİNDE Mİ? | CDC ✓ |
+| 6 | Kediye insan ağrı kesicisi | B | 28 | İNSAN İLACI / KEDİNE Mİ? | Merck ✓ |
+| 7 | Yüz akarı (Demodex) | A'ya yakın (ikincil) | 26 | YÜZÜNDE / AKAR VAR MI? | Merck ✓ — 8 bacak riski |
+| 8 | Çam süsü ipi – bağırsak | B | 26 | ÇAM SÜSÜ / BAĞIRSAKTA? | Merck ✓ (kısmi) |
+| 9 | Kaputtaki kedi | B | 23 | KAPUTA / VURDUN MU? | zayıf |
+| 10 | Buzdaki köpeğin peşinden gitme | B | 19 | BUZDA KÖPEK / SAKIN GİRME! | zayıf |
+
+Hazırlıkta: z6 çam kese böceği (bilgi kontrol ONAY, üretim kararı bekliyor).
