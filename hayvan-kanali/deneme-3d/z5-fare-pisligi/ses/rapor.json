@@ -1,0 +1,52 @@
+{
+ "000": {
+  "yazi": "Çünkü fare pisliği süpürülünce, virüslü minik damlacıklar havaya karışabilir.",
+  "duyulan": "Çünkü fare pisliği süpürülünce virüslü minik damlacıklar havaya karışabilir.",
+  "hata": 0,
+  "sure": 4.22,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "001": {
+  "yazi": "Bazı fareler hantavirüs taşır; idrarında ve dışkısında bulunabilir.",
+  "duyulan": "Bazı fareler hantavirüs taşır, idrarında ve dışkısında bulunabilir.",
+  "hata": 0,
+  "sure": 3.96,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "O havayı solursan virüs vücuduna girebilir.",
+  "duyulan": "O havayı solursan virüs vücuduna girebilir.",
+  "hata": 0,
+  "sure": 2.7,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Türüne göre akciğerlere ya da böbreklere saldırabilir.",
+  "duyulan": "türüne göre akciğerlere ya da böbleklere saldırabilir.",
+  "hata": 1,
+  "sure": 3.26,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Belirtiler haftalar sonra bile çıkabilir.",
+  "duyulan": "Belirtiler haftalar sonra bile çıkabilir.",
+  "hata": 0,
+  "sure": 2.45,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Eldiven tak, dezenfektanla ıslat, beş dakika bekle, kâğıtla sil.",
+  "duyulan": "Eldiven tak, dezenfektanla ıslat, 5 dakika bekle, kağıtla sil.",
+  "hata": 0,
+  "sure": 4.16,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Karamel süpürgeyi saklamış bile; yani sakın süpürme!",
+  "duyulan": "Karamel süpürgeyi saklamış bile, yani sakın süpürme!",
+  "hata": 0,
+  "sure": 3.32,
+  "uygun": true
+ }
+}
