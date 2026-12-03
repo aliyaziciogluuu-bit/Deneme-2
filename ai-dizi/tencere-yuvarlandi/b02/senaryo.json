@@ -1,0 +1,148 @@
+{
+ "dikey": true,
+ "baslik": "Kapıyı Yüzüne Çarptılar! 💔 | Tencere Yuvarlandı Bölüm 2 #shorts",
+ "kanca": [
+  "TENCERE",
+  "YUVARLANDI"
+ ],
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.78,
+ "glitch": false,
+ "muzik": "lyria_gerilim",
+ "muzik_db": -24,
+ "ses_adi": "Algenib",
+ "uslup": "Old sarcastic Istanbul neighbor narrating a dramatic Turkish soap opera, gravelly elderly male voice, dry wit, slow knowing pauses, native Istanbul Turkish",
+ "tur": "dizi",
+ "seri": "Tencere Yuvarlandı",
+ "bolum": 2,
+ "beyan": "Tüm karakterler, hikâyeler ve görüntüler yapay zekâ ile üretilmiş özgün kurgudur; gerçek kişi ya da kurumlarla ilgisi yoktur.",
+ "kaynaklar": [],
+ "etiketler": [
+  "tencere yuvarlandı",
+  "yapay zeka dizi",
+  "mutfak dizisi",
+  "komik dizi",
+  "türk dizisi",
+  "kaynana",
+  "kaşar",
+  "baklava",
+  "nişan",
+  "shorts"
+ ],
+ "aciklama": "Simit, Buzdolabı Konakları'nın kapısını çaldı… ve kapı yüzüne çarpıldı. İçeride Çaydanlık Cemile Hanım kararını verdi: kızı bir baklava, kaderi şerbet! Tam o sırada mutfağın en kaygan yüzü, Kaşar Kenan, elinde bir kutu lokumla sahneye çıktı. Nişan cumaya… Peki kapının ardında kim dinliyordu?\n\n🎬 Tencere Yuvarlandı — Bölüm 2: Buzdolabı Kapısı\n👉 Bölüm 3 yarın gece. Abone ol, bildirimleri aç!\n💬 Kaynana lokuma kandı mı? Yorumlara yaz!\n\nTüm karakterler, hikâyeler ve görüntüler yapay zekâ ile üretilmiş özgün kurgudur; gerçek kişi ya da kurumlarla ilgisi yoktur.\n\n#tencereyuvarlandı #yapayzekadizi #mutfakdizisi #shorts",
+ "sabit_yorum": "Kaynana lokuma kandı 😤 Sen Cemile Hanım olsan kimi damat seçerdin: Simit mi, Kaşar Kenan mı? Bölüm 3 yarın gece 🔥",
+ "sahneler": [
+  {
+   "ad": "Bölüm 2",
+   "cumleler": [
+    {
+     "yazi": "Bir daha gelme!",
+     "kim": "cemile",
+     "ses_adi": "Gacrux",
+     "uslup": "Furious Turkish mother-in-law shouting from behind a slammed door, loud shrill voice, native Istanbul Turkish",
+     "sfx": [
+      {
+       "ad": "freesound/kapi_carpma.mp3",
+       "t": 0.0,
+       "db": -10,
+       "sure": 0.9
+      }
+     ]
+    },
+    {
+     "yazi": "Buzdolabı Konakları'na fakir girmez. Girerse de, soğuktan donar.",
+     "kim": "tahsin",
+     "ses_adi": "Algenib",
+     "uslup": "Old sarcastic Istanbul neighbor narrating a dramatic Turkish soap opera, gravelly elderly male voice, dry wit, slow knowing pauses, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Selim...",
+     "kim": "berrin",
+     "ses_adi": "Leda",
+     "uslup": "Young heartbroken Turkish woman whispering her lover's name, teary, soft and trembling, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Kızım, sen bir baklavasın! Senin kaderin şerbet, onunki susam!",
+     "kim": "cemile",
+     "ses_adi": "Gacrux",
+     "uslup": "Strict dramatic Turkish mother scolding her daughter, shrill and haughty, soap-opera, clearly pronouncing 'şerbet' with an e sound, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Ve tam o anda, mutfağın en kaygan yüzü sahneye çıktı.",
+     "kim": "tahsin",
+     "ses_adi": "Algenib",
+     "uslup": "Old sarcastic Istanbul neighbor narrating a dramatic Turkish soap opera, gravelly elderly male voice, dry wit, slow knowing pauses, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Cemile Hanımcığım, yetmiş yıllık kaşar ailesindenim. Kızınızı buzdolabından hiç çıkarmam.",
+     "kim": "kenan",
+     "ses_adi": "Algieba",
+     "uslup": "Smooth sly Turkish soap-opera villain sweet-talking a mother-in-law, velvety flattering voice, fake politeness, native Istanbul Turkish"
+    },
+    {
+     "yazi": "İşte damat bu!",
+     "kim": "cemile",
+     "ses_adi": "Gacrux",
+     "uslup": "Delighted Turkish mother-in-law, overjoyed squeal, comic soap-opera, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Kaynanalar lokumu sever. Kaşar da bunu bilir.",
+     "kim": "tahsin",
+     "ses_adi": "Algenib",
+     "uslup": "Old sarcastic Istanbul neighbor narrating a dramatic Turkish soap opera, gravelly elderly male voice, dry wit, slow knowing pauses, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Ben onunla asla...",
+     "kim": "berrin",
+     "ses_adi": "Leda",
+     "uslup": "Young proud Turkish woman protesting in disgust, cut off mid-sentence, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Sus! Nişan cumaya!",
+     "kim": "cemile",
+     "ses_adi": "Gacrux",
+     "uslup": "Furious dramatic Turkish mother-in-law, loud shrill voice, over-the-top soap-opera outrage, native Istanbul Turkish",
+     "sfx": [
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 0.0,
+       "db": -18,
+       "sure": 1.0
+      }
+     ]
+    },
+    {
+     "yazi": "Simit o gece bir şey öğrendi. Bazı kapılar çalınmaz, kırılır.",
+     "kim": "tahsin",
+     "ses_adi": "Algenib",
+     "uslup": "Old sarcastic Istanbul neighbor narrating a dramatic Turkish soap opera, gravelly elderly male voice, dry wit, slow knowing pauses, native Istanbul Turkish",
+     "sfx": [
+      {
+       "ad": "freesound/kalp_atisi.mp3",
+       "t": 0.0,
+       "db": -22,
+       "sure": 2.0
+      }
+     ]
+    },
+    {
+     "yazi": "Demek fakir simit âşık. Bu işe yarar.",
+     "kim": "saniye",
+     "ses_adi": "Despina",
+     "uslup": "Young cunning Turkish woman muttering to herself, scheming, low sly voice, slow, native Istanbul Turkish"
+    },
+    {
+     "yazi": "Devamı yarın gece.",
+     "kim": "tahsin",
+     "ses_adi": "Algenib",
+     "uslup": "Old sarcastic Istanbul neighbor narrating a dramatic Turkish soap opera, gravelly elderly male voice, dry wit, slow knowing pauses, native Istanbul Turkish",
+     "grafik": {
+      "metin": "BÖLÜM 3",
+      "renk": "sari",
+      "y": 0.2
+     }
+    }
+   ]
+  }
+ ]
+}

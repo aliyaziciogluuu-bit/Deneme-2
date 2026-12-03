@@ -12,3 +12,4 @@
 - vizilti.mp3 ← Freesound #390733 (FunWithSound), CC0 1.0, https://freesound.org/s/390733/
 - top_sekme.mp3 ← Freesound #650976 (NathanaelBray), CC0 1.0, https://freesound.org/s/650976/
 - kacis.mp3 ← Freesound #882287 (Qvantor), CC0 1.0, https://freesound.org/s/882287/
+- kapi_carpma.mp3 ← Freesound #465807 (PaceHeart), CC0 1.0, https://freesound.org/s/465807/ (3 Ara, Tezgâh TV)
