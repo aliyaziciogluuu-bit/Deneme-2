@@ -16,3 +16,8 @@
 ## 4 Ara 01:09 (Studio mobil, video sayfası)
 - Dil–direk (z7): 386 / ilk 4 sa 39 dk, **ortalama izleme %70,8 (yeşil ok)**, 4 beğeni, sıralama 7/10 (6/10'dan düştü).
 - Yorum: gövde tutması Zack serisinin en iyisi (kedi dili 3 sa'de %66,4; eski Shorts %43–69). Ama hız yavaş: kedi dili 3 sa 16 dk'da 1,1 B idi, dil–direk 4,6 sa'de 386 → sorun hâlâ ilk kare/kalma (izlemeye devam) ya da gece yayını (20:30). İzlemeye devam oranı Analytics > Etkileşim'den sabah istenecek.
+
+## 4 Ara 01:14 — Dil–direk Etkileşim
+- **İzlemeye devam %52,1 / izlemeden geçti %47,9** (yayından ~4,7 sa sonra). Kedi dili %51,4 idi → yeni kurallar (kısa c1, bekleme sözü) kalmayı DEĞİŞTİRMEDİ; ortalama izleme %66,4 → %70,8 arttı (gövde iyileşti).
+- Hype 0. Elde tutma eğrisi 2 gün sonra.
+- Teşhis: darboğaz ilk 1 saniye (ilk kare + ilk ses). z8 (Beluga açılışı: hareketli şok yakın plan, t=0'dan itibaren yoğun ses) bunu ölçen ilk video.
