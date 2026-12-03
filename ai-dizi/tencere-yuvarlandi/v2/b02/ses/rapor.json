@@ -8,10 +8,10 @@
   "tek_basina": true
  },
  "001": {
-  "yazi": "Berrin! Sadece beş dakika!",
-  "duyulan": "Berrin! Sadece 5 dakika!",
+  "yazi": "Berrin! Kapıyı aç, ne olur!",
+  "duyulan": "Berrin! Kapıyı aç ne olur!",
   "hata": 0,
-  "sure": 2.34,
+  "sure": 2.9,
   "uygun": true,
   "tek_basina": true
  },

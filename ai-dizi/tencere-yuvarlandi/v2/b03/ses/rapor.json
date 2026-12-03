@@ -1,10 +1,10 @@
 {
  "000": {
   "yazi": "Ben dolmayım!",
-  "duyulan": "Ben dolmayayım.",
-  "hata": 1,
-  "sure": 0.96,
-  "uygun": false,
+  "duyulan": "Ben dolmayım.",
+  "hata": 0,
+  "sure": 1.28,
+  "uygun": true,
   "tek_basina": true
  },
  "001": {
