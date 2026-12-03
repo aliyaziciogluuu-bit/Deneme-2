@@ -94,5 +94,13 @@
   "sure": 2.66,
   "uygun": true,
   "tek_basina": true
+ },
+ "012": {
+  "yazi": "Devamı yarın gece.",
+  "duyulan": "Devamı yarın gece.",
+  "hata": 0,
+  "sure": 2.36,
+  "uygun": true,
+  "tek_basina": true
  }
 }
