@@ -7,3 +7,6 @@
 - 3 Aralık: b02 deneme Kling 2 klip (g08, g10; yeni istem yöntemi) ≈ 0,70 $ → Tezgâh TV toplam ≈ 6,5 $.
 - 3 Aralık: Veo 3.1 Fast deneme 1 klip (6 sn, sesli, b01 g03) ≈ 0,9 $ (tahmin; fiyat sayfası bu oturumdan okunamadı, Replicate faturasından doğrulanmalı).
 - 3 Aralık: b01 tam hareketli için Kling 8 klip yeniden üretim (yeni istem yöntemi) ≈ 2,80 $ → Tezgâh TV toplam ≈ 10,2 $ (Veo denemesi dahil, tahmini).
+
+**GERÇEK DURUM (Replicate ekranı, 3 Ara 11:18, Avludaki Komşular oturumu bildirdi):** iki kanal Aralık kullanımı 41,29 $, ortak kalan kredi 12,67 $. Tahminler düşük kalıyordu (seslendirme ve denemeler 0 sayılıyordu). Bundan sonra her üretimden önce kanal sahibine kalan kredi söylenecek.
+- Kalan plan (Kling + bizim ses): b02 7 klip ≈ 2,45 $ + b03 10 klip ≈ 3,50 $ → ≈ 6 $. Veo ile 3 bölüm kalan krediye sığmaz.
