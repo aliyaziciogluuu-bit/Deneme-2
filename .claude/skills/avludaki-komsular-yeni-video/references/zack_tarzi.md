@@ -120,3 +120,7 @@ Aynı imza sahnesi (z4 s7a, Karamel kafa yatırma) dört yolla üretildi (`denem
 - KURAL: 2. cümle (2–4. sn) açıklama değil, **tehlikeyi tırmandıran en çarpıcı ikinci bilgi** olur ("Sert çekersen dilinin bir parçası direkte kalabilir"). "Çünkü…" açıklaması 3. cümleden sonra. Çözüm ve döngü sonda.
 - KURAL: her video yayından 3 gün sonra Windsor'dan (youtube connector, account 124319) views, engaged_views, average_view_percentage ve audience_watch_ratio/relative_retention_performance çekilir; kopuş saniyesi cümleye eşlenir, bir sonraki videoda o nokta değiştirilir, sonuç kanal/veri/'ye yazılır. Ekran görüntüsü beklenmez.
 - Veo 3.1 dersi (z7): kilitli başlangıç/bitiş karesine rağmen "dil direğe yapışık kalsın" kısıtını bozdu (dil 0,5–3 sn arası ayrıldı). Fiziksel temas gereken sahnede Kling + end_image.
+
+## Teslim kuralı (3 Ara, kanal sahibi: "hiç hata yapma")
+- Video kanal sahibine **onay zinciri bitmeden gönderilmez**: bilgi kontrol ONAY → görsel denetçi KABUL → son_kontrol GEÇTİ → kalite kontrol + metin editörü ONAY. Hız baskısı istisna değildir (z7'de zincir teslimden sonra tamamlandı — tekrarlanmayacak).
+- Veri okuması takvimde: 9 Ara 10:07 (TR) kene ↔ karbonmonoksit A/B (Windsor). Her yeni yayından 3 gün sonra aynı okuma.
