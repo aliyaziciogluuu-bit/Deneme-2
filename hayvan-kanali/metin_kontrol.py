@@ -135,7 +135,7 @@ def shorts(klasor, risk_uzunda):
             ekle("HATA", f"Shorts {sh['ad']}", "temas/hijyen anlatılıyor ama uzun videodaki risk grubu uyarısı yok")
 
 
-IC_NOT = re.compile(r"açıldı|açılamadı|açılmadı|ağ kısıtı|captcha|bilgi kontrolünde|sentezlenecek|koordinatör|patron|ÇIKARIM|TODO", re.I)
+IC_NOT = re.compile(r"açıldı|açılamadı|açılmadı|ağ kısıtı|captcha|bilgi kontrolünde|sentezlenecek|koordinatör|patron|ÇIKARIM|\bTODO\b", re.I)  # 3 Ara: kelime sınırı (Notodontidae yanlış alarmı)
 
 
 def ic_not_denetle(klasor, sen):
