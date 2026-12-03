@@ -125,3 +125,82 @@ C) 3D seri 2 ve baykuş (19:00) → Ocak 19:00 (3D seri 1'in 16 Oca'daki son vid
 D) DOKUNMA: 12:00 Shorts'ları (uzun videoların Shorts'ları), 18:00 uzun videolar, 15–16 Ara 20:00 semender Shorts'u, 16:00'daki Zack videoları (Çikolata, Kalp Kurdu, Kene, Karbonmonoksit, Fare, Dil-Direk).
 E) Rapor: her satır "eski → yeni, doğrulandı" ya da "atlandı, neden". Sonunda 4–31 Ara arası her günün planlı yayın listesi (gün başına en fazla 3 olmalı).
 ```
+
+## YEDİNCİ KOMUT — TOPLU (3 Ara ~21:50; dördüncü + altıncı + beşinci + yeni Zack sırası tek parça). Bunu verince 4/5/6. komutları AYRICA verme.
+```
+YouTube Studio (masaüstü), kanal: Avludaki Komşular. Saatler İstanbul saati.
+YASAKLAR: video silme yok, yeniden yükleme yok (yalnız aşağıdaki 2 YENİ yükleme), hiçbir videoda "Şimdi yayınla" yok, planlı videoyu "Herkese açık"a çevirme yok, yayına girmiş videonun tarihine dokunma.
+Tarih değiştirme yöntemi: video → Görünürlük → Planla → tarih/saat → Kaydet. Her satırda ÖNCE şu anki planlı tarihi doğrula; listedekinden farklıysa o satırı DEĞİŞTİRME, raporda yaz.
+Başlamadan: İçerikler → süzgeç "Planlandı" listesinin ekran görüntüsünü al.
+
+=== 1) YENİ ZACK SIRASI (her gün 16:00, tek video) ===
+Hedef:  4 Ara Karbonmonoksit · 5 Ara Fare · 6 Ara Kene · 7 Ara Kalp Kurdu · 8 Ara Çikolata
+ a) "Çikolata Köpeği Öldürür mü? 😨" → 8 Ara 2026 16:00 (zaten 8 Ara ise atla)
+ b) "Köpeğin Kalbinde Solucan Yaşayabilir! 😨" → 7 Ara 2026 16:00 (zaten 7 Ara ise atla)
+ c) "Kene Seni Isırınca Derinde Ne Oluyor? 😨" → 6 Ara 2026 16:00 kalmalı (farklıysa 6 Ara 16:00 yap)
+ d) "Sobalı Odada Uyurken Zehirlenirsen Fark Eder misin? 😴 #shorts" — Planlandı listesinde VARSA yalnız tarihini 4 Ara 2026 16:00 yap. YOKSA yükle:
+    dosya İndirilenler\karbonmonoksit_video.mp4; başlık/açıklama/etiketler İndirilenler\karbonmonoksit_yukleme.txt (BAŞLIK, AÇIKLAMA, ETİKETLER bölümleri; SABİT YORUM bölümünü açıklamaya KOYMA).
+    Kitle: "Hayır, çocuklar için yapılmadı". Değiştirilmiş/sentetik içerik: EVET. Küçük resim yükleme seçeneği çıkarsa İndirilenler\karbonmonoksit_kapak.jpg. Görünürlük → Planla → 4 Ara 2026 16:00.
+ e) "Fare Pisliğini Sakın Süpürme! 🐭 #shorts" — VARSA yalnız tarihini 5 Ara 2026 16:00 yap. YOKSA aynı yöntemle yükle: fare_video.mp4, fare_yukleme.txt, fare_kapak.jpg → Planla 5 Ara 2026 16:00.
+ f) "Ayazda Demir Direği Sakın Yalama! 🥶 #shorts" (bu akşam yayına girdi): tarihine DOKUNMA. Küçük resim değiştirme seçeneği varsa İndirilenler\dil_direk_kapak.jpg yap. "Vücudundaki Gizli Tehlikeler 😨" oynatma listesi varsa bu videoyu ekle.
+
+=== 2) ESKİ TARZ 16:00 SHORTS → OCAK 16:00 ===
+ 1. gerçekçi sivrisinek (6 Ara 16:00) → 2 Oca 2027 16:00
+ 2. gerçekçi solucan (7 Ara 16:00) → 3 Oca 2027 16:00
+ 3. gerçekçi köpek (8 Ara 16:00) → 4 Oca 2027 16:00
+ 4. gerçekçi kirpi (9 Ara 16:00) → 5 Oca 2027 16:00
+ 5. Kedinin Tatlı Alıcısı Çalışmıyor! (10 Ara 16:00) → 6 Oca 2027 16:00
+ 6. Bal Arıları Kışı Kümelenerek Geçirir! (11 Ara 16:00) → 7 Oca 2027 16:00
+ 7. Güvercin Başını Boşuna Sallamıyor! (13 Ara 16:00) → 8 Oca 2027 16:00
+ 8. Horoz Sabahı Saatle Bilir! (14 Ara 16:00) → 9 Oca 2027 16:00
+
+=== 3) 19:00 3D SERİLERİ → OCAK 19:00 (sıra aynı) ===
+ 9. Ateş Böceği Neden Parlıyor? (4 Ara) → 6 Oca 19:00
+10. Çıyanın Kaç Ayağı Var? (5 Ara) → 7 Oca 19:00
+11. Karıncalar Aynı Yoldan Nasıl Yürüyor? (6 Ara) → 8 Oca 19:00
+12. Uğur Böceğinin Benekleri Ne İşe Yarıyor? (7 Ara) → 9 Oca 19:00
+13. Ağustos Böceği Nasıl Ötüyor? (8 Ara) → 10 Oca 19:00
+14. Kelebek Kanadındaki Toz Nedir? (9 Ara) → 11 Oca 19:00
+15. Kedi Neden Mırlar? (10 Ara) → 12 Oca 19:00
+16. Toprak Solucanı Nasıl Nefes Alıyor? (11 Ara) → 13 Oca 19:00
+17. Posta Güvercini Yolunu Nasıl Buluyor? (12 Ara) → 14 Oca 19:00
+18. Kurbağanın Dili Neden Yapışkan? (13 Ara) → 15 Oca 19:00
+19. Yaban Arısı Yuvasını Neyden Yapıyor? (14 Ara) → 16 Oca 19:00
+20. Yağmur Damlası Sivrisineğe Çarparsa Ne Olur? (17 Ara) → 17 Oca 19:00
+21. Arılar Çiçeğin Adresini Dansla Nasıl Veriyor? (19 Ara) → 18 Oca 19:00
+22. Salyangozun Kabuğu Kırılırsa Ne Olur? (20 Ara) → 19 Oca 19:00
+23. Karasinek Yemeğin Tadına Ayaklarıyla Bakıyor! (22 Ara) → 20 Oca 19:00
+24. Su İçmeyen Kurbağa Susuzluğunu Nasıl Gideriyor? (23 Ara) → 21 Oca 19:00
+25. Kraliçesiz Kalan Kovan Yeni Kraliçeyi Nereden Buluyor? (24 Ara) → 22 Oca 19:00
+26. Böcekler Lambaya Âşık Değil! Peki Neden Dönüp Duruyor? (25 Ara) → 23 Oca 19:00
+27. Baykuş Başını Nasıl Bu Kadar Çeviriyor? (26 Ara) → 24 Oca 19:00
+28. Kopan Kertenkele Kuyruğu Neden Kıpırdıyor? (28 Ara) → 25 Oca 19:00
+29. Tavandan Düşen Geko Havada Ne Yapıyor? (29 Ara) → 26 Oca 19:00
+
+=== 4) 21:00 KANCA PAKETLERİ → OCAK 21:00 (sıra aynı) ===
+30. Huni Kazan Karınca Aslanı Larvaları Avına Kum Fırlatıyor! (4 Ara) → 17 Oca 21:00
+31. Bazı Arılar Yumurtasını Tırtılın İçine Bırakıyor! (5 Ara) → 18 Oca 21:00
+32. Bazı At Kılı Solucanları Cırcır Böceğini Suya Yöneltiyor! (6 Ara) → 19 Oca 21:00
+33. Köpek Uluyunca Gerçekten Ölüm mü Olur? (7 Ara) → 20 Oca 21:00
+34. Karga Gerçekten Uğursuz mu? (8 Ara) → 21 Oca 21:00
+35. Kırlangıç Yuvasını Bozanın Yuvası mı Bozulur? (9 Ara) → 22 Oca 21:00
+36. Yılan Ahıra Bırakılan Sütle Beslenir mi? (10 Ara) → 23 Oca 21:00
+37. Kara Kedi Gerçekten Uğursuz mu? (11 Ara) → 24 Oca 21:00
+38. Köpeklerin Size Söylemeyeceği Sırlar (12 Ara) → 25 Oca 21:00
+39. Kedinin Gerçekten Yedi Canı mı Var? (13 Ara) → 26 Oca 21:00
+40. Kuyruk Sallayan Köpek Mutlu mu? (14 Ara) → 27 Oca 21:00
+(Salyangoz parazit Shorts'u kanal sahibince 28 Oca 21:00'ye alındı — yalnız doğrula.)
+
+=== 5) KIRLANGIÇ VE KARGA ===
+ a) "Kırlangıç Her Yıl Aynı Yuvaya mı Dönüyor?" (bugün 18:00 uzun video): Görünürlük "Herkese açık" mı? Görüntüleme sayısı kaç? Raporla (değiştirme).
+ b) Aynı videoya şu yorumu yaz ve sabitle: 🌿 Senin oralarda saçağa yuva yapan kırlangıç var mı, her yıl geri geliyor mu? Yorumlarda yaz. Bir sonraki videoda hangi hayvanı merak ediyorsun? Yaz, anlatalım 🐦
+ c) 4 Ara ve 5 Ara 12:00'de planlı iki kırlangıç Shorts'unda "İlgili video" = bu kırlangıç videosu (yalnız bu alan).
+ d) Karga uzun videosunun ("Karga Seni Tanıyor mu?…") bitiş ekranındaki video öğesi → kırlangıç videosu (abone ve liste öğeleri kalsın).
+
+=== 6) DOKUNMA ===
+12:00 Shorts'ları (uzun videoların Shorts'ları), 18:00 uzun videolar, 15–16 Ara 20:00 semender Shorts'u, yukarıda adı geçmeyen her şey.
+
+=== 7) RAPOR ===
+Her satır: "eski → yeni, doğrulandı" ya da "atlandı: neden". Yeni yüklemeler için planlı tarih/saat. 5a'nın sonucu.
+Sonunda 4–31 Aralık arası HER GÜNÜN planlı yayın listesi (saatleriyle; gün başına en fazla 3 olmalı, 16:00'da yalnız tek Zack videosu).
+```
