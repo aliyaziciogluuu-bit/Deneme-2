@@ -321,3 +321,12 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - 3 Aralık (z6 çam kesesi): Bir sayı ya da niteleme (yüzlerce, kalıcı, çoğu) senaryoya girmeden önce kaynaktaki BAĞLAMI (kese mi, yürüyüş alayı mı, vaka mı) kaynak_eslesme.md'ye yaz; eşleşmiyorsa "topluluk", "bazı", "ağır vakalarda" gibi çekinceli sözcük. Kapak uyarısı (ör. "keseye dokunma") vakalardaki gerçek temas yoluyla (yerdeki tırtıl) uyuşmalı.
 
 - (3 Ara, z8) Kaynakta duyu/ses bildiren sözcükleri ("popping", "crackling") çevirirken önce KİMİN algıladığını (hasta mı hekim mi) ve gerçek anlamını eşleme tablosuna yaz. "Popping sensation" = hastanın patlama hissi; "crackling" = hekimin bastırınca duyduğu çıtırtı. Vaka yeri ile yayın yerini karıştırma ("İngiltere'de yaşanan" ≠ "İngiltere'de yayımlanan").
+
+## z8 hapşırık (3 Ara) dersleri
+- Açılış vuruşu (%7 büyütme) uzun kanca kelimesini (11 harf) ilk 0,4 sn kenardan kesiyordu → video.py kanca payı 150 px (kalıcı).
+- "ya da" ikili kalıbı ekran altyazısında ve srt'de artık bölünmüyor (video.py kalıcı). Grafik süresi yalnız ilgili çekim kadar (sure ≈ alt çekim süresi).
+- Kling'de yüz şişmesi ~1,7 sn'den sonra pembe kütleye dönüşüyor → şişme/el-yüz kliplerinde kt ≤1,5 sn.
+- Whisper "hapşırığı/hapşır" kelimelerini sürekli yanlış duyuyor → cümleyi anlamı koruyarak yeniden kur ("mendilini ya da dirseğini kullan").
+- Sesle kurulan espri (köpek hapşırığı) ses kapalı izleyene geçmiyor → gecikmeli grafik ("gecikme" alanı, ör. HAPŞUU!) ekle.
+- Metin editörü kuralları (süre ≤26 sn, c1 ≤7 kelime ve kapağı tekrar etmez, cümle ≤10 kelime) görsel üretiminden ÖNCE kontrol edilsin.
+- z7 referans adam görselinde kedi vardı → referansı kırp (kedisiz ref_adam).
