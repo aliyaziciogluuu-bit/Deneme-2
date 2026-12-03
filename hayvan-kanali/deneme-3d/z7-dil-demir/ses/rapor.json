@@ -43,9 +43,10 @@
  },
  "006": {
   "yazi": "Karamel yalnızca havlıyor; sen de o direğe yaklaşma:",
-  "duyulan": "Karamer yalnızca havlıyor. Sen de o direğe yaklaşma.",
-  "hata": 1,
-  "sure": 2.78,
-  "uygun": true
+  "duyulan": "Karamel yalnızca havlıyor, sen de o direğe yaklaşma.",
+  "hata": 0,
+  "sure": 3.12,
+  "uygun": true,
+  "tek_basina": true
  }
 }
