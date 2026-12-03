@@ -1,0 +1,13 @@
+Görsel denetimi (3 Ara 2026, avlu-gorsel-denetci) — 1. tur
+g01: KABUL, bas=[0.33, 0.45, 0.50]
+g02: KABUL, bas=[0.33, 0.52, 0.30] (Simit yerde, tezgâhta değil; sorun değil)
+g03: KABUL, bas=[0.45, 0.38, 0.45]
+g04: RET — raf kenarında sahte logo/yazı
+g05: RET — raf kenarında sahte yazı, kıvrık gövde
+g06: RET — Kenan'a insan gövdesi/yaka eklenmiş, yüz görünmüyor
+g07: RET — ikinci kapak havada, üstte siyah bant, göz rengi
+g08: KABUL, bas=[0.57, 0.37, 0.33] (Kenan); Berrin [0.25, 0.46, 0.30]; klipte "Kenan winks" eklenecek
+g09: KABUL, bas=[0.37, 0.46, 0.30] (karanlık; klipte "ring shape, both arms")
+g10: RET — Saniye yok, Dilek ocak üstünde, kavanozlarda yazı
+g10b: KABUL, bas=[0.47, 0.47, 0.40]
+Ders: dolap içi sahnelerde raf kenarına sahte logo basılıyor → ortak isteme "plain shelf rims, no printed marks" eklendi.
