@@ -403,6 +403,9 @@
     "not": "Başlık denemesi (Y4): Studio > Kiraz çiçekli çay evi > Analytics > Erişim'de 'Gösterimler' ve 'Gösterimlerin tıklama oranı'nın ekran görüntüsünü Claude'a gönder."
   },
   "2026-12-12": {
-    "not": "Kontrol: yarın yayınlanacak Orman kulübesi 8 saatlik videosunun telif ve topluluk kontrolü planlama sırasında henüz bitmemişti. Studio > İçerik > videonun 'Kısıtlamalar' sütununda 'Yok' yazdığını kontrol et; sorun varsa Claude'a yaz."
+    "not": "Kontrol: yarın yayınlanacak Orman kulübesi 8 saatlik videosunun telif ve topluluk kontrolü planlama sırasında henüz bitmemişti. Studio > İçerik > videonun 'Kısıtlamalar' sütununda 'Yok' yazdığını kontrol et; sorun varsa Claude'a yaz. Ayrıca bilgisayardaysan bilgisayardaki Claude'a 'kuzey ışıkları bitiş ekranını ekle' yaz (19 Aralık iglo 8 saatlik videosunun bitiş ekranı işleme bittiği için eklenemedi; 2 dk)."
+  },
+  "2026-12-18": {
+    "not": "Son hatırlatma: iglo 8 saatlik videosu yarın yayında. Bitiş ekranı eklenmediyse bilgisayardaki Claude'a 'kuzey ışıkları bitiş ekranını ekle' yaz. Eklenmese de video zamanında yayınlanır."
   }
 }
