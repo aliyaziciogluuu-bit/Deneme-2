@@ -7,18 +7,20 @@
   "uygun": true
  },
  "001": {
-  "yazi": "Sert çekersen dilinin bir parçası direkte kalabilir.",
-  "duyulan": "Sert çekersen dilinin bir parçası direkte kalabilir.",
+  "yazi": "Sert çekersen dilinin bir parçası direkte kalabilir; kurtuluşu sonda.",
+  "duyulan": "Sert çekersen dilinin bir parçası direkte kalabilir, kurtuluşu sonda.",
   "hata": 0,
-  "sure": 2.94,
-  "uygun": true
+  "sure": 4.1,
+  "uygun": true,
+  "tek_basina": true
  },
  "002": {
-  "yazi": "Çünkü metal, dilinin ısısını vücudundan hızlı çalar.",
-  "duyulan": "Çünkü metal dilinin ısısını vücudundan hızlı çalar.",
+  "yazi": "Çünkü metal, dilinin ısısını hızla çalar.",
+  "duyulan": "Çünkü metal dilinin ısısını hızla çalar.",
   "hata": 0,
-  "sure": 3.31,
-  "uygun": true
+  "sure": 2.62,
+  "uygun": true,
+  "tek_basina": true
  },
  "003": {
   "yazi": "Dilindeki ıslaklık donar; buz, dili direğe kilitler.",
@@ -28,11 +30,12 @@
   "uygun": true
  },
  "004": {
-  "yazi": "Çekme; değdiği yere sıcak değil, ılık su dök.",
-  "duyulan": "Çekme, değdiği yere sıcak değil, ılık su dök.",
+  "yazi": "Çekme; dilin değdiği yere ılık su dök, sıcak değil.",
+  "duyulan": "Çekme, dilin değdiği yere ılık su dök, sıcak değil.",
   "hata": 0,
-  "sure": 3.0,
-  "uygun": true
+  "sure": 3.08,
+  "uygun": true,
+  "tek_basina": true
  },
  "005": {
   "yazi": "Kurtulmazsa ya da dil yaralanırsa acil yardım iste.",

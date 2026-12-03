@@ -18,7 +18,7 @@
  ],
  "muzik": "lyria_gerilim",
  "ilk_kare": "Karlı köy avlusunda güneşli parlak gün: adamın dili buzlu metal direğe yapışmış, gözleri faltaşı gibi kameraya bakıyor, Karamel yanında havlıyor; kapak SAKIN / YALAMA!",
- "kapsam": "Kaynaklar: Live Science (Life's Little Mysteries) ve Cornell eCommons BEE 4530 öğrenci çalışması özeti (yerel kopyalar 3 Ara 2026). Sayı söylenmez; −5 °C ve '400 kat' içerikte yok. Kan/yara gösterilmez. Köpek dili hakkında iddia yok; Karamel tanık. Kurum adı ve telefon yok; genel 'acil yardım' ifadesi açıklamada. Tur 2 (bilgi kontrol RET düzeltmeleri): c1 'yapışabilir', öğrenci modeli konuşmadan çıkıp açıklamaya ('öğrenciler … sonucuna vardı'), 'kime başvur' cümlesi konuşmada, 'genellikle' kaldırıldı, künyeler tam, Karamel imasız. Tur 3 (3 Ara, YouTube tutma eğrisi dersi): c4 'Sert çekersen…' 2. sıraya alındı (içerik aynı, yalnız sıra).",
+ "kapsam": "Kaynaklar: Live Science (Life's Little Mysteries) ve Cornell eCommons BEE 4530 öğrenci çalışması özeti (yerel kopyalar 3 Ara 2026). Sayı söylenmez; −5 °C ve '400 kat' içerikte yok. Kan/yara gösterilmez. Köpek dili hakkında iddia yok; Karamel tanık. Kurum adı ve telefon yok; genel 'acil yardım' ifadesi açıklamada. Tur 2 (bilgi kontrol RET düzeltmeleri): c1 'yapışabilir', öğrenci modeli konuşmadan çıkıp açıklamaya ('öğrenciler … sonucuna vardı'), 'kime başvur' cümlesi konuşmada, 'genellikle' kaldırıldı, künyeler tam, Karamel imasız. Tur 3 (3 Ara, YouTube tutma eğrisi dersi): c4 'Sert çekersen…' 2. sıraya alındı (içerik aynı, yalnız sıra). Tur 4 (metin editörü RET): c2'ye 'kurtuluşu sonda' bekleme sözü, c3 sadeleşti, c5 özneli.",
  "etiketler": [
   "dil direğe yapıştı",
   "demir direk",
@@ -29,7 +29,7 @@
   "ilginç bilgiler",
   "shorts"
  ],
- "aciklama": "Dondurucu soğukta metal direği yalarsan dilin neden yapışabilir? Kurtulmak için ne yapmalısın?\n\nMetal ısıyı dilden çok daha iyi iletir; dilinin ısısını vücudunun yerine koyabileceğinden daha hızlı çeker. Dilindeki ıslaklık donar, buz dilin ve direğin yüzeyindeki minik girinti çıkıntılara girip ikisini birbirine kilitler. Sert çekmeye çalışırsan dilinin bir parçası direkte kalabilir. Bir üniversitede öğrencilerin yaptığı bilgisayar simülasyonu da dilin donup yapışmasının efsane olmadığı sonucuna vardı; dil, çok soğukta çekilemeden donabiliyor.\n\nYapıştıysa: çekme. Elinde varsa dilin direğe değdiği yere sıcak değil ılık su dök; dilin kurtulması beklenir. Kurtulmazsa ya da dil yaralandıysa acil yardım iste, kanama ya da yara için bir sağlık kuruluşuna danış.\n\nBunu yapmaya kalkacak bir arkadaşına gönder 🙏\n\n#shorts #kış #bilim #ilginçbilgiler #karamelinmaceralari #avludakikomşular",
+ "aciklama": "Dondurucu soğukta metal direği yalarsan dilin neden yapışabilir? Kurtulmak için ne yapmalısın?\n\nMetal ısıyı çok hızlı iletir; dilindeki ısıyı vücudun yenileyebileceğinden çabuk çeker. Dilindeki ıslaklık donar, buz dilin ve direğin yüzeyindeki minik girinti çıkıntılara girip ikisini birbirine kilitler. Sert çekmeye çalışırsan dilinin bir parçası direkte kalabilir. Bir üniversitede öğrencilerin yaptığı bilgisayar simülasyonu da dilin donup yapışmasının efsane olmadığı sonucuna vardı; dil, çok soğukta çekilemeden donabiliyor.\n\nYapıştıysa: çekme. Elinde varsa dilin direğe değdiği yere sıcak değil ılık su dök; dilin kurtulması beklenir. Kurtulmazsa ya da dil yaralandıysa acil yardım iste, kanama ya da yara için bir sağlık kuruluşuna danış.\n\nBunu yapmaya kalkacak bir arkadaşına gönder 🙏\n\n#shorts #kış #bilim #ilginçbilgiler #karamelinmaceralari #avludakikomşular",
  "kaynaklar": [
   "Live Science, George Frederick, \"Will Your Tongue Really Stick to a Frozen Flagpole?\", 6 Kasım 2012: https://www.livescience.com/32237-will-your-tongue-really-stick-to-a-frozen-flagpole.html",
   "Cornell eCommons, Gurzo, Ho, Lally, Selig, \"Accidental Freezing of the Tongue to Metal Poles\", BEE 4530 dönem ödevi, 2000: https://hdl.handle.net/1813/277"
@@ -44,11 +44,11 @@
      "dayanak": "Live Science, Will Your Tongue Really Stick to a Frozen Flagpole?: «Your tongue will be joined to the pole» ; Cornell eCommons, Accidental Freezing of the Tongue to Metal Poles (BEE 4530 öğrenci çalışması, 2000): «below -5 deg. C the tongue will freeze before it can be removed.»"
     },
     {
-     "yazi": "Sert çekersen dilinin bir parçası direkte kalabilir.",
-     "dayanak": "Live Science, Will Your Tongue Really Stick to a Frozen Flagpole?: «'Maybe if I just pull hard it will come off.' Yes, it will — a piece of your tongue, that is.»"
+     "yazi": "Sert çekersen dilinin bir parçası direkte kalabilir; kurtuluşu sonda.",
+     "dayanak": "Live Science, Will Your Tongue Really Stick to a Frozen Flagpole?: «'Maybe if I just pull hard it will come off.' Yes, it will — a piece of your tongue, that is.» ; 'kurtuluşu sonda' → bekleme sözü (c5 ılık su ile karşılanır)."
     },
     {
-     "yazi": "Çünkü metal, dilinin ısısını vücudundan hızlı çalar.",
+     "yazi": "Çünkü metal, dilinin ısısını hızla çalar.",
      "dayanak": "Live Science, Will Your Tongue Really Stick to a Frozen Flagpole?: «The metal is a much better conductor than your tongue … The metal takes heat faster than your body can replenish it.»",
      "grafik": {
       "metin": "METAL ISIYI ÇALAR",
@@ -61,7 +61,7 @@
      "dayanak": "Live Science, Will Your Tongue Really Stick to a Frozen Flagpole?: «the moisture on your tongue is robbed of heat … Water freezes inside tiny pores and surface irregularities on your tongue and the pole. You're stuck.»"
     },
     {
-     "yazi": "Çekme; değdiği yere sıcak değil, ılık su dök.",
+     "yazi": "Çekme; dilin değdiği yere ılık su dök, sıcak değil.",
      "dayanak": "Live Science, Will Your Tongue Really Stick to a Frozen Flagpole? (Boulder 911 operatörü Kent Sperry): «Pour warm water on the area where the tongue meets the pole, and the tongue should come free.» ; 'çekme' → aynı kaynak: «Maybe if I just pull hard… a piece of your tongue». 'Sıcak değil' → ikincil (Red Cross Canada, arama özeti; sayfa açılamadı).",
      "grafik": {
       "metin": "ÇEKME! ILIK SU",

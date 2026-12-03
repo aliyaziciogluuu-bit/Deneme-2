@@ -1,7 +1,7 @@
 000 fark=0 | Ayazda bu direği yalarsan dilin yapışabilir. || Ayazda bu direği yalarsan dilin yapışabilir.
-001 fark=0 | Sert çekersen dilinin bir parçası direkte kalabilir. || Sert çekersen dilinin bir parçası direkte kalabilir.
-002 fark=0 | Çünkü metal, dilinin ısısını vücudundan hızlı çalar. || Çünkü metal dilinin ısısını vücudundan hızlı çalar.
+001 fark=0 | Sert çekersen dilinin bir parçası direkte kalabilir; kurtuluşu sonda. || Sert çekersen dilinin bir parçası direkte kalabilir. Kurtuluşu sonda.
+002 fark=0 | Çünkü metal, dilinin ısısını hızla çalar. || Çünkü metal dilinin ısısını hızla çalar.
 003 fark=0 | Dilindeki ıslaklık donar; buz, dili direğe kilitler. || Dilindeki ıslaklık donar, buz, dili direğe kilitler.
-004 fark=1 | Çekme; değdiği yere sıcak değil, ılık su dök. || Çekme! Değdiği yere sıcak değil, hılık su dök. || large-v3: Çekme, değdiği yere sıcak değil, ılık su dök.
+004 fark=0 | Çekme; dilin değdiği yere ılık su dök, sıcak değil. || Çekme! Dilin değdiği yere ılık su dök. Sıcak değil.
 005 fark=0 | Kurtulmazsa ya da dil yaralanırsa acil yardım iste. || Kurtulmazsa ya da dil yaralanırsa acil yardım iste.
-006 fark=0 | Karamel yalnızca havlıyor; sen de o direğe yaklaşma: || Karamel yalnızca havlıyor, sen de o direğe yaklaşma!
+006 fark=0 | Karamel yalnızca havlıyor; sen de o direğe yaklaşma: || Karamel yalnızca havlıyor. Sen de o direğe yaklaşma.
