@@ -1,0 +1,7 @@
+000 fark=0 | Çünkü fare pisliği süpürülünce, virüslü minik damlacıklar havaya karışabilir. || Çünkü fare pisliği süpürülünce virüslü minik damlacıklar havaya karışabilir.
+001 fark=4 | Bazı fareler hantavirüs taşır; idrarında ve dışkısında bulunabilir. || Bazı fareler hantavirüs taşır. İdir arında ve dış kısında bulunabilir. || large-v3: Bazı fareler hantavirüs taşır, idrarında ve dışkısında bulunabilir.
+002 fark=0 | O havayı solursan virüs vücuduna girebilir. || O havayı solursan virüs vücuduna girebilir.
+003 fark=1 | Türüne göre akciğerlere ya da böbreklere saldırabilir. || türüne göre akciğerlere ya da böbleklere saldırabilir. || large-v3: Türüne göre akciğerlere ya da böbreklere saldırabilir.
+004 fark=0 | Belirtiler haftalar sonra bile çıkabilir. || Belirtiler haftalar sonra bile çıkabilir.
+005 fark=0 | Eldiven tak, dezenfektanla ıslat, beş dakika bekle, kâğıtla sil. || Eldiven tak, dezenfektanla ıslat, 5 dakika bekle, kağıtla sil.
+006 fark=0 | Karamel süpürgeyi saklamış bile; yani sakın süpürme! || Karamel süpürgeyi saklamış bile, yani sakın süpürme!
