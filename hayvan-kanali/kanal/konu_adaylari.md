@@ -43,3 +43,24 @@ Hiçbiri A yolunun tam şartını (2 video ≥1 M, görülmüş) karşılamadı;
 | 10 | Buzdaki köpeğin peşinden gitme | B | 19 | BUZDA KÖPEK / SAKIN GİRME! | zayıf |
 
 Hazırlıkta: z6 çam kese böceği (bilgi kontrol ONAY, üretim kararı bekliyor).
+
+## 3 Aralık 2026 – üçüncü tarama (geniş kapsam: kanalla bağlantılı her konu; izlenme ×3)
+Sayılar arama dizininden, hepsi "doğrulanmadı"; kaynaklar arama özetinden (✓ yok) — üretimden önce açılıp doğrulanmalı.
+
+| # | Konu | Puan/40 | Kapak | Kanıt (doğrulanmadı) | Kaynak adayı |
+|---|---|---|---|---|---|
+| 1 | Horoz kendi sesinden neden sağır olmaz | 36 | HOROZ NEDEN / SAĞIR OLMAZ? | Shorts 1,4 M (24 Kas 2026) | Claes 2017 Zoology; Muyshondt 2017 RSOS |
+| 2 | Dil donmuş demire yapışırsa | 35 | DİL DİREĞE / YAPIŞTI! | Shorts 6,2 M ve 9,7 M | Cornell eCommons; NTNU |
+| 3 | Kuduz: belirti çıkınca geç (tilki/kedi; köpek değil) | 35 | BELİRTİ / ÇIKINCA GEÇ | yakın Shorts 240 B; TR gündem | DSÖ bilgi notu 2024 |
+| 4 | Mikrodalgada su patlaması | 34 | MİKRODALGA / SU PATLAR | TikTok 403 B / 359 B beğeni | FDA |
+| 5 | Sinek yemeğe kusar | 34 | SİNEK / KUSUYOR! | Zack 1,67 M beğeni | Euronews, The Conversation — 6 bacak riski |
+| 6 | Kafasız tavuk 18 ay | 33 | KAFASIZ / 18 AY YAŞADI | Shorts 15 M | Smithsonian, Britannica — şiddet/yaş sınırı riski |
+| 7 | İneğe mıknatıs | 33 | İNEĞE / MIKNATIS? | Shorts 228 B | Merck (traumatic reticuloperitonitis) |
+| 8 | Hapşırığı tutmak | 32 | HAPŞIRIĞI / TUTMA! | TikTok 120 B beğeni | BMJ Case Reports 2018 |
+| 9 | Çiğ tavuğu yıkamak | 32 | TAVUĞU / YIKAMA! | TR tartışma | UK FSA, USDA |
+| 10 | Sifon bulutu ve diş fırçası | 31 | DİŞ FIRÇAN / TEHLİKEDE | yakın konu çok işlendi | Crimaldi 2022 Sci Rep |
+| 11 | Kirpiye süt verme | 30 | — | YAPILDI (03-kirpi Shorts) | — |
+| 12 | Donup dirilen kurbağa | 30 | DONUP / DİRİLİYOR | TikTok 618 B beğeni | NPS, J Exp Biol 2014 |
+| 13 | Yılbaşı havai fişeği ve köpek | 30 | YILBAŞI / KAÇAN KÖPEK | mevsim | Utrecht anketi |
+| 14 | Kar tuzu ve pati | 30 | KAR TUZU / PATİ YAKAR | mevsim | ASPCA |
+| 15 | Kuru çam ağacı yangını | 29 | KURU ÇAM / 30 SANİYE | boş alan | NIST |
