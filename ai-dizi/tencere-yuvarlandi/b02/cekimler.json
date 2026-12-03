@@ -1,0 +1,280 @@
+{
+ "not": "b02 çekim planı (replik sürelerine göre). Tekrar kullanılan klipler (g01,g03,g05,g07,g08,g10b) için kurgudan önce klip_bol.py çalıştırılmalı. g04/g06 RET: yerine g03/g05/g07/g08 kullanıldı.",
+ "cekimler": [
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "g01",
+     "klip": "g01",
+     "kt": [
+      0,
+      1.6
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g01",
+     "klip": "g01",
+     "kt": [
+      1.6,
+      4.9
+     ]
+    },
+    {
+     "gorsel": "g02",
+     "klip": "g02",
+     "kt": [
+      0,
+      3.4
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g03",
+     "klip": "g03",
+     "kt": [
+      0,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g03",
+     "klip": "g03",
+     "kt": [
+      1.0,
+      3.9
+     ]
+    },
+    {
+     "gorsel": "g03",
+     "a": [
+      0.45,
+      0.4,
+      0.62
+     ],
+     "b": [
+      0.45,
+      0.38,
+      0.48
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g05",
+     "klip": "g05",
+     "kt": [
+      0,
+      3.1
+     ]
+    },
+    {
+     "gorsel": "g05",
+     "a": [
+      0.49,
+      0.42,
+      0.6
+     ],
+     "b": [
+      0.49,
+      0.41,
+      0.46
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g05",
+     "a": [
+      0.49,
+      0.41,
+      0.5
+     ],
+     "b": [
+      0.49,
+      0.4,
+      0.4
+     ]
+    },
+    {
+     "gorsel": "g07",
+     "klip": "g07",
+     "kt": [
+      0,
+      2.7
+     ]
+    },
+    {
+     "gorsel": "g08",
+     "a": [
+      0.57,
+      0.38,
+      0.55
+     ],
+     "b": [
+      0.57,
+      0.37,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g07",
+     "klip": "g07",
+     "kt": [
+      2.7,
+      4.6
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g05",
+     "klip": "g05",
+     "kt": [
+      3.1,
+      4.95
+     ]
+    },
+    {
+     "gorsel": "g07",
+     "a": [
+      0.43,
+      0.4,
+      0.7
+     ],
+     "b": [
+      0.4,
+      0.36,
+      0.55
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g08",
+     "klip": "g08",
+     "kt": [
+      0,
+      2.2
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g08",
+     "klip": "g08",
+     "kt": [
+      2.2,
+      4.8
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g09",
+     "klip": "g09",
+     "kt": [
+      0,
+      4.0
+     ]
+    },
+    {
+     "gorsel": "g09",
+     "a": [
+      0.37,
+      0.47,
+      0.62
+     ],
+     "b": [
+      0.37,
+      0.46,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g10",
+     "klip": "g10",
+     "kt": [
+      0,
+      3.0
+     ]
+    },
+    {
+     "gorsel": "g10b",
+     "klip": "g10b",
+     "kt": [
+      0,
+      3.0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "g10b",
+     "klip": "g10b",
+     "kt": [
+      3.0,
+      4.95
+     ]
+    }
+   ]
+  }
+ ]
+}
