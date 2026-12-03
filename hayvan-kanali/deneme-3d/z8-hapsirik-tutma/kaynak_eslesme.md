@@ -1,0 +1,17 @@
+# Kaynak eşleme – z8-hapsirik-tutma (tur 1)
+
+**DURUM: Hiçbir kaynak sayfası açılamadı** (casereports.bmj.com, pubmed, ovid, sciencedaily, eurekalert, cbc, npr: ağ izni yok/403; PMC reCAPTCHA, aşılmadı). Alıntılar web arama özetlerinden; her satır 'açılmadı, özetten'. Bilgi kontrolcü ağ izniyle doğrulamalı. Kayıtlar: kaynaklar/bmj_case_reports_2018_sneeze.txt, kaynaklar/ikincil_basin_haberleri_2018.txt (3 Ara 2026).
+
+- c1: «Burnunu sıkıp tutarsan boğazın yırtılabilir.» → BMJ Case Reports 2018 (Yang, Sahota, Das) — bcr-2016-218906 [açılmadı, arama özetinden]: «rare spontaneous perforation of the pyriform sinus after a forceful sneeze»; hasta «pinched his nose and kept his mouth closed». Kip 'yırtılabilir' (tek vaka; c5'te 'nadir' çekincesi). Boğazın piriform sinüsü = yutağın alt kısmı (hipofarenks).
+- c2: «Bir adamın boynu çıtırdadı, zor yutar oldu; ne yapacağın sonda.» → BMJ Case Reports 2018 (Yang, Sahota, Das) — bcr-2016-218906 [açılmadı, arama özetinden]: başlık «Snap, crackle and pop: when sneezing leads to crackling in the neck»; BMJ basın bülteni / ScienceDaily [açılmadı, arama özetinden]: «barely able to speak or swallow, and in considerable pain». 'ne yapacağın sonda' = bekleme sözü (c6).
+- c3: «Çünkü ağzı ve burnu kapatırsan boğazdaki basınç artabilir.» → BMJ basın bülteni / ScienceDaily [açılmadı, arama özetinden]: ağız ve burun kapalıyken üst solunum yollarında basınç artar ('pressure in the upper airways can increase'); BMJ yazarları: «blocking nostrils and mouth … is a dangerous manoeuvre». Sayı (kaç kat) söylenmez: doğrulanamadı.
+- c4: «Boğazında yırtık açıldı, hava boynunun altına sızdı.» → BMJ Case Reports 2018 (Yang, Sahota, Das) — bcr-2016-218906 [açılmadı, arama özetinden]: «perforation of the pyriform sinus … cervical subcutaneous emphysema and pneumomediastinum»; CBC: sesin dokuya kaçan hava kabarcıklarından geldiği (arama özeti).
+- c5: «Bu nadir; yine de hekimler bu yöntemden kaçın diyor.» → BMJ Case Reports 2018 (Yang, Sahota, Das) — bcr-2016-218906 [açılmadı, arama özetinden]: «rare spontaneous perforation»; BMJ basın bülteni / ScienceDaily [açılmadı, arama özetinden]: «spontaneous rupture of the back of the throat is rare»; yazarlar uyarısı: «a dangerous manoeuvre and should be avoided». Hasta taburcu edildi, kalıcı hasar yok (açıklamaya).
+- c6: «Hapşırığı bırak; ağzını dirseğinle kapat.» → BMJ Case Reports 2018 (Yang, Sahota, Das) — bcr-2016-218906 [açılmadı, arama özetinden] taburcu önerisi: iki burun deliğini birden tıkamaktan kaçın (arama özeti); 'ağzını dirseğinle kapat' = genel hijyen alışkanlığı, bu kaynaklarda DOĞRULANAMADI (CDC/DSÖ sayfaları açılamadı) — bilgi kontrolcü teyit etmeli ya da cümle 'Hapşırığı bırak; kapatacaksan dirseğine hapşır' olarak çekinceye alınmalı.
+- c7: «Boynunda şişlik ya da yutma sorunu olursa hekime git; sakın tutma.» → BMJ basın bülteni / ScienceDaily [açılmadı, arama özetinden]: boyunda şişlik/çıtırtı, yutma güçlüğü; kararı hekime bırakma = güvenlik cümlesi, kaynakta olanı aşmaz. Döngü: 'sakın tutma' → c1.
+
+## Açıklama ek dayanakları
+- 'hava boynun yumuşak dokusuna sızdı' → BMJ özeti: «cervical subcutaneous emphysema»; CBC: dokuya kaçan hava kabarcıkları [açılmadı, özetten].
+- 'yutması zorlaştı' → BMJ bülteni: «barely able to speak or swallow» [açılmadı, özetten].
+- 'hapşırıktan sonra boyunda şişlik ya da yutma sorunu → hekim' → güvenlik cümlesi; kaynakta olanı aşmaz.
+- 'ağzını dirseğinle kapat' → DOĞRULANAMADI (genel hijyen).
