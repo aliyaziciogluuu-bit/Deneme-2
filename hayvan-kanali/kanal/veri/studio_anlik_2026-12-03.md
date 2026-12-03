@@ -12,3 +12,7 @@
 # 22:37
 - Dil–direk: 255 / ilk 2 sa 7 dk (24→127 dk arası ~2,1/dk, hızlanıyor), 4 beğeni, sıralama 6/10 (yeşil tik), ort. izleme % henüz yok
 - Kıyas: yarasa (16:00) 679 / 3 sa 46 dk (~3/dk ortalama)
+
+## 4 Ara 01:09 (Studio mobil, video sayfası)
+- Dil–direk (z7): 386 / ilk 4 sa 39 dk, **ortalama izleme %70,8 (yeşil ok)**, 4 beğeni, sıralama 7/10 (6/10'dan düştü).
+- Yorum: gövde tutması Zack serisinin en iyisi (kedi dili 3 sa'de %66,4; eski Shorts %43–69). Ama hız yavaş: kedi dili 3 sa 16 dk'da 1,1 B idi, dil–direk 4,6 sa'de 386 → sorun hâlâ ilk kare/kalma (izlemeye devam) ya da gece yayını (20:30). İzlemeye devam oranı Analytics > Etkileşim'den sabah istenecek.
