@@ -86,3 +86,42 @@ YouTube Studio'da Avludaki Komşular kanalında şu üç işi yap. Planlı video
 3) Karga videosunun ("Karga Seni Tanıyor mu?…") bitiş ekranındaki video öğesini kırlangıç videosuyla değiştir (abone ve liste öğeleri kalsın).
 Bitince her adım için "tamam / sorun: …" yaz.
 ```
+
+## Altıncı komut (3 Ara — tam seyreltme; kanal sahibi: "çözümlerin hepsini yapalım"). Dördüncü komuttan SONRA ver.
+```
+YouTube Studio (Avludaki Komşular). YASAK: silme, yeniden yükleme, "Şimdi yayınla", Görünürlük'ü "Herkese açık"a çevirme. Yalnız PLANLANMIŞ tarih/saat değişir (Görünürlük → Planla → tarih/saat → Kaydet). Her satırda önce şu anki planlı tarihi doğrula; farklıysa DEĞİŞTİRME, raporda yaz. Yayına girmiş videoya dokunma.
+
+A) 21:00 kanca paketleri → Ocak 21:00 (sıra aynı):
+ 1. Huni Kazan Karınca Aslanı Larvaları Avına Kum Fırlatıyor! (4 Ara 21:00) → 17 Oca 2027 21:00
+ 2. Bazı Arılar Yumurtasını Tırtılın İçine Bırakıyor! (5 Ara) → 18 Oca 21:00
+ 3. Bazı At Kılı Solucanları Cırcır Böceğini Suya Yöneltiyor! (6 Ara) → 19 Oca 21:00
+ 4. Köpek Uluyunca Gerçekten Ölüm mü Olur? (7 Ara) → 20 Oca 21:00
+ 5. Karga Gerçekten Uğursuz mu? (8 Ara) → 21 Oca 21:00
+ 6. Kırlangıç Yuvasını Bozanın Yuvası mı Bozulur? (9 Ara) → 22 Oca 21:00
+ 7. Yılan Ahıra Bırakılan Sütle Beslenir mi? (10 Ara) → 23 Oca 21:00
+ 8. Kara Kedi Gerçekten Uğursuz mu? (11 Ara) → 24 Oca 21:00
+ 9. Köpeklerin Size Söylemeyeceği Sırlar (12 Ara) → 25 Oca 21:00
+10. Kedinin Gerçekten Yedi Canı mı Var? (13 Ara) → 26 Oca 21:00
+11. Kuyruk Sallayan Köpek Mutlu mu? (14 Ara) → 27 Oca 21:00
+
+B) Gerçekçi paket 2 (16:00 — yeni Zack videolarının saati) → Ocak 16:00:
+12. Kedinin Tatlı Alıcısı Çalışmıyor! (10 Ara 16:00) → 6 Oca 16:00
+13. Bal Arıları Kışı Kümelenerek Geçirir! (11 Ara 16:00) → 7 Oca 16:00
+14. Güvercin Başını Boşuna Sallamıyor! (13 Ara 16:00) → 8 Oca 16:00
+15. Horoz Sabahı Saatle Bilir! (14 Ara 16:00) → 9 Oca 16:00
+
+C) 3D seri 2 ve baykuş (19:00) → Ocak 19:00 (3D seri 1'in 16 Oca'daki son videosundan sonra):
+16. Yağmur Damlası Sivrisineğe Çarparsa Ne Olur? (17 Ara 19:00) → 17 Oca 19:00
+17. Arılar Çiçeğin Adresini Dansla Nasıl Veriyor? (19 Ara) → 18 Oca 19:00
+18. Salyangozun Kabuğu Kırılırsa Ne Olur? (20 Ara) → 19 Oca 19:00
+19. Karasinek Yemeğin Tadına Ayaklarıyla Bakıyor! (22 Ara) → 20 Oca 19:00
+20. Su İçmeyen Kurbağa Susuzluğunu Nasıl Gideriyor? (23 Ara) → 21 Oca 19:00
+21. Kraliçesiz Kalan Kovan Yeni Kraliçeyi Nereden Buluyor? (24 Ara) → 22 Oca 19:00
+22. Böcekler Lambaya Âşık Değil! Peki Neden Dönüp Duruyor? (25 Ara) → 23 Oca 19:00
+23. Baykuş Başını Nasıl Bu Kadar Çeviriyor? (26 Ara 19:00) → 24 Oca 19:00
+24. Kopan Kertenkele Kuyruğu Neden Kıpırdıyor? (28 Ara 19:00) → 25 Oca 19:00
+25. Tavandan Düşen Geko Havada Ne Yapıyor? (29 Ara 19:00) → 26 Oca 19:00
+
+D) DOKUNMA: 12:00 Shorts'ları (uzun videoların Shorts'ları), 18:00 uzun videolar, 15–16 Ara 20:00 semender Shorts'u, 16:00'daki Zack videoları (Çikolata, Kalp Kurdu, Kene, Karbonmonoksit, Fare, Dil-Direk).
+E) Rapor: her satır "eski → yeni, doğrulandı" ya da "atlandı, neden". Sonunda 4–31 Ara arası her günün planlı yayın listesi (gün başına en fazla 3 olmalı).
+```

@@ -33,3 +33,6 @@ Kurallar: günde en fazla 3 yayın, aynı gün iki Zack yok, Zack Shorts 16:00, 
 
 ## Uygulama
 Kanal sahibi onaylarsa: bilgisayardaki Claude'a "dördüncü komut" (kanal/pc_komutu.md) ya da Studio'dan elle tarih değişikliği. Önce Studio "Planlandı" ekran görüntüsüyle teyit.
+
+## KARAR (3 Ara akşam, kanal sahibi: "çözümlerin hepsini yapalım")
+Windsor kitle teşhisi sonrası tam seyreltme: dördüncü komut + altıncı komut (kanal/pc_komutu.md). Aralık'ta kalan: 12:00 uzun video Shorts'ları, 16:00 Zack, 18:00 uzun videolar → günde en fazla 3. Eski tarz 40 Shorts Ocak'a park edildi (2–27 Oca); 9 Ara A/B verisinden sonra Ocak'ta yayınlanıp yayınlanmayacağına karar verilecek. Ücretli tanıtım yok (abone kalitesi ve kalma oranı nedeniyle).
