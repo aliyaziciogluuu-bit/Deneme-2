@@ -98,6 +98,11 @@ def main():
         zincir.append(f"rgbashift=rh=-14:bh=14:enable='{aral}',noise=alls=16:allf=t:enable='{aral}'")
     if vurus:
         zincir.append("scale=w='trunc(iw*if(lt(t,0.4),1.07-0.175*t,1)/2)*2':h=-2:eval=frame,crop=1080:1920")
+    # 3 Ara: karanlık açılışı aydınlat — senaryo "acilis_parlak": true → ilk 1,8 sn parlaklık/kontrast/doygunluk artar,
+    # sonra 0,4 sn'de normale döner (telefonda karanlık ilk kare kaydırılıyor).
+    if _sen.get("acilis_parlak"):
+        zincir.append("eq=brightness=0.07:contrast=1.18:saturation=1.3:enable='lt(t,1.8)',"
+                      "eq=brightness=0.035:contrast=1.09:saturation=1.15:enable='between(t,1.8,2.2)'")
     if zincir:
         filtre.append(f"[0:v]{','.join(zincir)}[v]")
         video_esle, video_kod = "[v]", ["-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p"]
