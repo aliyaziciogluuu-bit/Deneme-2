@@ -75,3 +75,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 3 Aralık: Tezgâh TV (ayrı kanal, ortak Replicate hesabı) ≈4,5 $ — ayrıntı ai-dizi/butce.md. Aralık ortak toplam ≈ 29,4 + 4,5 = ≈33,9 $ (tavan 60 $).
 - 3 Aralık: video modeli testi (aynı sahne): Kling + bitiş karesi 0,35 $ + Veo 3.1 Fast 4 sn + Seedance 2.0 5 sn (iki fiyat panelden teyit edilecek; tahmini toplam ≤ 2 $).
 - 3 Aralık 11:18 (kanal sahibinin Replicate ekranı): Aralık gerçek kullanım **41,29 * (tahminlerimiz ≈36 $ idi; fark büyük olasılıkla Gemini seslendirme ve deneme üretimleri — tahminlerde 0 sayılıyordu). **Kalan kredi 12,67 $.** Kasım 217,21 $. Ortak tavan 60 $ → tavana 18,7 $ var ama kredi 12,67 $ ile sınırlı.
+- 3 Aralık: z5-fare-pisligi: nano-banana 16 görsel ≈0,64 $ + Kontext 2 × 0,04 = 0,08 $ + Kling 12 klip 4,20 $ + seslendirme → ≈4,9 $. Kalan kredi tahmini ≈7,5 $ (kesin rakam Replicate ekranından).
