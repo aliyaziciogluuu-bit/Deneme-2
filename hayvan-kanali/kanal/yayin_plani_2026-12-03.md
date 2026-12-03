@@ -62,3 +62,5 @@ TikTok/IG akşam: 4 Ara dil–direk, 5 Ara karbonmonoksit, 6 Ara fare.
 4 Ara'daki eski 19:00/21:00 Shorts'ları dördüncü + altıncı komutla Ocak'a taşınır (bu akşam 18:00 sonrası PC).
 İlk sonuç: dil–direk 4 Ara ~20:30 (Studio 24 sa ekran görüntüsü), karbonmonoksit 5 Ara ~16:00.
 TikTok/IG akşam: 4 Ara dil–direk, 5 Ara karbonmonoksit, 6 Ara fare.
+UYGULANDI (3 Ara ~20:00, kanal sahibi "hallettim"): dil–direk yüklendi → 3 Ara 20:30 planlı (temiz kapak); salyangoz parazit → 28 Oca 21:00.
+Bekleyen: çikolata 4 Ara → 8 Ara 16:00; karbonmonoksit yükle → 4 Ara 16:00; PC dördüncü + altıncı + beşinci komut.
