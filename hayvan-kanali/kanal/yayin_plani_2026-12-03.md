@@ -48,3 +48,17 @@ Windsor kitle teşhisi sonrası tam seyreltme: dördüncü komut + altıncı kom
 | Çar 9 Ara | Çikolata (z1) | eski — zaten yüklü, 4 Ara → 9 Ara 16:00 tarih değişikliği | 28 sn |
 Ölçüm: her video ~24 saat sonra Studio "izlemeye devam" ekran görüntüsü (kanal sahibi) + 2–3 gün sonra Windsor eğrisi. İlk karar 6 Ara (dil–direk 48 sa verisi).
 TikTok/IG akşam: 4 Ara dil–direk, 5 Ara karbonmonoksit, 6 Ara fare.
+
+## KARAR (3 Ara ~19:00, kanal sahibi: "daha erkene alsak — yarına ya da bu akşam") — GÜNCEL SIRA (yukarıdaki tablonun yerine geçer)
+| Gün | Saat | Video | Kural |
+|---|---|---|---|
+| Per 3 Ara (bu akşam) | 20:30 | Dil–direk (z7) | yeni (ikinci kanca + bekleme sözü) |
+| Cum 4 Ara | 16:00 | Karbonmonoksit (z4) | yeni açılış |
+| Cmt 5 Ara | 16:00 | Fare pisliği (z5) | yeni açılış |
+| Paz 6 Ara | 16:00 | Kene (z3) | eski (kontrol) |
+| Pzt 7 Ara | 16:00 | Kalp kurdu (z2) | eski |
+| Sal 8 Ara | 16:00 | Çikolata (z1) | eski — zaten yüklü, 4 Ara → 8 Ara 16:00 tarih değişikliği |
+Çakışma: salyangoz parazit Shorts'u (3 Ara 21:00) → 28 Oca 21:00 (Studio planlama, yeniden yükleme yok).
+4 Ara'daki eski 19:00/21:00 Shorts'ları dördüncü + altıncı komutla Ocak'a taşınır (bu akşam 18:00 sonrası PC).
+İlk sonuç: dil–direk 4 Ara ~20:30 (Studio 24 sa ekran görüntüsü), karbonmonoksit 5 Ara ~16:00.
+TikTok/IG akşam: 4 Ara dil–direk, 5 Ara karbonmonoksit, 6 Ara fare.
