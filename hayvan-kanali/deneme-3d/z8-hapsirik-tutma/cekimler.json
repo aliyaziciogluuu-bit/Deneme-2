@@ -8,16 +8,16 @@
      "klip": "s1b",
      "kt": [
       0,
-      1.5
+      1.2
      ]
     },
     {
      "gorsel": "s1a",
-     "klip": "s1a__0_1p5"
+     "klip": "s1a__0_1p2"
     },
     {
      "gorsel": "s1a",
-     "klip": "s1a__1p5_3"
+     "klip": "s1a__1p5_2p7"
     }
    ]
   },
@@ -27,15 +27,15 @@
    "gorseller": [
     {
      "gorsel": "s2a",
-     "klip": "s2a__0_1p5"
+     "klip": "s2a",
+     "kt": [
+      0,
+      1.2
+     ]
     },
     {
      "gorsel": "s2b",
-     "klip": "s2b__0_1p5"
-    },
-    {
-     "gorsel": "s2a",
-     "klip": "s2a__1p5_3"
+     "klip": "s2b__0_1p2"
     }
    ]
   },
@@ -45,19 +45,19 @@
    "gorseller": [
     {
      "gorsel": "s3a",
-     "klip": "s3a__0_1p3"
+     "klip": "s3a__0_1p4"
     },
     {
      "gorsel": "s3b",
      "klip": "s3b",
      "kt": [
       0,
-      1.3
+      1.4
      ]
     },
     {
      "gorsel": "s3a",
-     "klip": "s3a__1p3_2p6"
+     "klip": "s3a__1p4_2p8"
     }
    ]
   },
@@ -78,7 +78,7 @@
      "klip": "s4b",
      "kt": [
       0,
-      1.2
+      1.3
      ]
     },
     {
@@ -163,11 +163,11 @@
     },
     {
      "gorsel": "s2b",
-     "klip": "s2b__1p5_2p9"
+     "klip": "s2b__1p5_2p7"
     },
     {
      "gorsel": "s5a",
-     "klip": "s5a__1p2_2p6"
+     "klip": "s5a__1p2_2p4"
     },
     {
      "gorsel": "s7b",

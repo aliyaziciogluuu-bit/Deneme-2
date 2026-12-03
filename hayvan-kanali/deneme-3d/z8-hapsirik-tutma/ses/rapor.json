@@ -1,24 +1,27 @@
 {
  "000": {
-  "yazi": "Burnunu sıkıp ağzını kapatarak hapşırığı tutarsan boğazın yırtılabilir.",
-  "duyulan": "Burnunu sıkıp ağzını kapatarak hapşırığı tutarsan, boğazın yırtılabilir.",
+  "yazi": "Bir adam bunu denedi; boynunda patlama hissetti.",
+  "duyulan": "Bir adam bunu denedi, boynunda patlama hissetti.",
   "hata": 0,
-  "sure": 4.16,
-  "uygun": true
+  "sure": 3.18,
+  "uygun": true,
+  "tek_basina": true
  },
  "001": {
-  "yazi": "Bir adam boynunda patlama hissetti, zor yutar oldu; ne yapacağın sonda.",
-  "duyulan": "Bir adam boynunda patlama hissetti. Zor yutar oldu. Ne yapacağın sonda?",
+  "yazi": "Zor yutar oldu. Ne yapacağın sonda.",
+  "duyulan": "Zor yutar oldu ne yapacağın sonda.",
   "hata": 0,
-  "sure": 4.14,
-  "uygun": true
+  "sure": 2.12,
+  "uygun": true,
+  "tek_basina": true
  },
  "002": {
-  "yazi": "Çünkü ağzı ve burnu kapatırsan boğazdaki basınç artabilir.",
-  "duyulan": "Çünkü ağzı ve burnu kapatırsan boğazdaki basınç artabilir.",
+  "yazi": "Çünkü burnunu sıkıp ağzını kapatırsan boğazdaki basınç artabilir.",
+  "duyulan": "Çünkü burnunu sıkıp ağzını kapatırsan boğazdaki basınç artabilir.",
   "hata": 0,
-  "sure": 3.42,
-  "uygun": true
+  "sure": 3.94,
+  "uygun": true,
+  "tek_basina": true
  },
  "003": {
   "yazi": "Boğazında yırtık açıldı, hava boynunda derinin altına sızdı.",
@@ -28,11 +31,12 @@
   "uygun": true
  },
  "004": {
-  "yazi": "Bu nadir; yine de vakayı yazan hekimler bundan kaçın diyor.",
-  "duyulan": "Bu nadir. Yine de vakayı yazan hekimler bundan kaçın diyor.",
+  "yazi": "Nadirdir ama vakayı yazan hekimler kaçının diyor.",
+  "duyulan": "Nadirdir ama vakayı yazan hekimler kaçının diyor.",
   "hata": 0,
-  "sure": 3.24,
-  "uygun": true
+  "sure": 3.38,
+  "uygun": true,
+  "tek_basina": true
  },
  "005": {
   "yazi": "Tutma, bırak; mendilini ya da dirseğini kullan.",
@@ -43,10 +47,11 @@
   "tek_basina": true
  },
  "006": {
-  "yazi": "Sonra boynun şişerse, ağrırsa ya da zor yutarsan hemen hekime git; sakın tutma.",
-  "duyulan": "Sonra boynun şişerse, ağrırsa ya da zor yutarsan hemen hekime git. Sakın tutma!",
+  "yazi": "Boynun şişerse, ağrırsa ya da zor yutarsan hekime git.",
+  "duyulan": "Boynun şişerse, ağrırsa ya da zor yutarsan hekime git.",
   "hata": 0,
-  "sure": 5.26,
-  "uygun": true
+  "sure": 3.54,
+  "uygun": true,
+  "tek_basina": true
  }
 }

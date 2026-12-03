@@ -1,0 +1,7 @@
+000 fark=0 | Burnunu sıkıp ağzını kapatarak hapşırığı tutarsan boğazın yırtılabilir. || Burnunu sıkıp ağzını kapatarak hapşırığı tutarsan boğazın yırtılabilir.
+001 fark=1 | Bir adam boynunda patlama hissetti, zor yutar oldu; ne yapacağın sonda. || Bir adam boynunda patlama hissetti. Zor yutar oldu. Ne yapacaksın sonda? || large-v3: Bir adam boynunda patlama hissetti. Zor yutar oldu. Ne yapacağın sonda.
+002 fark=0 | Çünkü ağzı ve burnu kapatırsan boğazdaki basınç artabilir. || Çünkü ağzı ve burnu kapatırsan boğazdaki basınç artabilir.
+003 fark=0 | Boğazında yırtık açıldı, hava boynunda derinin altına sızdı. || Boğazında yırtık açıldı. Hava boynunda derinin altına sızdı.
+004 fark=0 | Bu nadir; yine de vakayı yazan hekimler bundan kaçın diyor. || Bu nadir. Yine de vakayı yazan hekimler bundan kaçın diyor.
+005 fark=0 | Tutma, bırak; mendilini ya da dirseğini kullan. || Tutma, bırak! Mendilini ya da dirseğini kullan!
+006 fark=1 | Sonra boynun şişerse, ağrırsa ya da zor yutarsan hemen hekime git; sakın tutma. || Sonra boynun şişerse, ağrırsa ya da zor yutarsan hemen ekibe git. Sakın tutma!

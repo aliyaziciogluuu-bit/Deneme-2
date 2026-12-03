@@ -18,7 +18,7 @@
  ],
  "muzik": "lyria_merak",
  "ilk_kare": "Aydınlık sınıf/kütüphane: adam burnunu sıkıp ağzını kapatmış, yanakları şişmiş, gözleri faltaşı kameraya bakıyor, Karamel yanında kaşını kaldırmış; kapak HAPŞIRIĞINI / TUTMA!",
- "kapsam": "Ana kaynak Live Science 2018 (Rettner), BMJ Case Reports vakasını aktarıyor; BMJ/DOI/PubMed açılamadı (403) ve listede yok. Tek vaka, nadir: kip 'yırtılabilir', 'nadir'. 'Yirmi kat' (2023 vakası, farklı) ve '30 yıl' söylenmez. Kan/yara gösterilmez; kurum ve telefon yok, 'hekim' genel. Dirsek önerisi CDC'de yok (mendil), yalnız Wikipedia'da var; bilgi kontrolcü karar verecek. Karamel tepkileri: c2 şaşkın kafa eğme + soru; c4 korkup geri kaçma + yutkunma; c6 dirsek gösterme. Ters köşe (son cümleden sonra 1,2 sn, sessiz): adam rahatça dirseğine hapşırır, hapşırık yanlışlıkla Karamel'e yayılmaz ama Karamel 'ben uyarmıştım' bakışıyla kafasını yana yatırıp kısa havlar (imza); video başına döner. Karamel yalnız tepki karakteri, köpek hakkında iddia yok. Genç kitle: sahne okul/sınıf/sessiz ortam; 'vay be' = hapşırığın boğazı yırtabilmesi.",
+ "kapsam": "Ana kaynak Live Science 2018 (Rettner), BMJ Case Reports vakasını aktarıyor; BMJ/DOI/PubMed açılamadı (403) ve listede yok. Tek vaka, nadir: kip 'yırtılabilir', 'nadir'. 'Yirmi kat' (2023 vakası, farklı) ve '30 yıl' söylenmez. Kan/yara gösterilmez; kurum ve telefon yok, 'hekim' genel. Dirsek önerisi CDC'de yok (mendil), yalnız Wikipedia'da var; bilgi kontrolcü karar verecek. Karamel tepkileri: c2 şaşkın kafa eğme + soru; c4 korkup geri kaçma + yutkunma; c6 dirsek gösterme. Ters köşe (son cümleden sonra 1,2 sn, sessiz): adam rahatça dirseğine hapşırır, hapşırık yanlışlıkla Karamel'e yayılmaz ama Karamel 'ben uyarmıştım' bakışıyla kafasını yana yatırıp kısa havlar (imza); video başına döner. Karamel yalnız tepki karakteri, köpek hakkında iddia yok. Genç kitle: sahne okul/sınıf/sessiz ortam; 'vay be' = hapşırığın boğazı yırtabilmesi. | 3 Ara metin editörü RET (süre 29,5, c1 kapağı tekrar, son 10 sn tekrar): c1/c2/c3/c5/c7 kısaltıldı, anlam ve dayanak aynı (c1 'patlama hissetti' LS18; ağrı c7'de korundu); 'sakın tutma' tekrarı çıktı; sabit yoruma z7 binge köprüsü.",
  "etiketler": [
   "hapşırık",
   "hapşırığı tutmak",
@@ -36,13 +36,13 @@
   "Wikipedia, \"Respiratory hygiene and cough etiquette\" (dirsekle kapatma önerisinin varlığı; ikincil kaynak): https://en.wikipedia.org/wiki/Cough_etiquette",
   "CDC, \"Healthy Habits: Coughing and Sneezing\", 16 Nisan 2024 — https://www.cdc.gov/hygiene/about/coughing-and-sneezing.html"
  ],
- "sabit_yorum": "Hapşırığını hiç tutmaya çalıştın mı? Yaz 🤧 Tutma; hapşırığı serbest bırak, mendile ya da dirseğine hapşır. Hapşırıktan sonra boynunda şişlik, ağrı ya da yutma güçlüğü olursa hekime git. Bir sonraki videoda neyi merak ediyorsun? Yaz, Karamel'le anlatalım 🐶",
+ "sabit_yorum": "Hapşırığını hiç tutmaya çalıştın mı? Yaz 🤧 Tutma; hapşırığı serbest bırak, mendile ya da dirseğine hapşır. Hapşırıktan sonra boynunda şişlik, ağrı ya da yutma güçlüğü olursa hekime git. Dili demir direğe yapışan adamı da izledin mi? Profildeki Shorts'a bak 🥶 Bir sonraki videoda neyi merak ediyorsun? Yaz, Karamel'le anlatalım 🐶",
  "sahneler": [
   {
    "ad": "Hapşırık ve boğaz",
    "cumleler": [
     {
-     "yazi": "Burnunu sıkıp ağzını kapatarak hapşırığı tutarsan boğazın yırtılabilir.",
+     "yazi": "Bir adam bunu denedi; boynunda patlama hissetti.",
      "dayanak": "LS18: «holding his nose and shutting his mouth» → «torn a hole in the bottom part of his pharynx»",
      "sahne": "Adam sessiz sınıfta/kütüphanede aceleyle burnunu sıkıp ağzını kapatmış, gözleri faltaşı; Karamel yanında. İlk karede kameraya bakan göz.",
      "sfx": [
@@ -79,38 +79,38 @@
      ]
     },
     {
-     "yazi": "Bir adam boynunda patlama hissetti, zor yutar oldu; ne yapacağın sonda.",
+     "yazi": "Zor yutar oldu. Ne yapacağın sonda.",
      "dayanak": "LS18: hastanın kendisi «a \"popping\" sensation in his neck» hissetti (çatırtı/crackling ise hekimlerin bastırınca duyduğu ayrı bulgu — kullanılmadı) / «barely able to speak or swallow»",
      "sahne": "KARAMEL TEPKİSİ 1: şaşkın kafa eğme + soru sesi. Adam boynunu tutuyor, yüzü şaşkın.",
      "sfx": [
       {
-       "ad": "freesound/soru.mp3",
-       "t": 0.4,
-       "db": -18,
-       "sure": 1.0
-      },
-      {
        "ad": "freesound/vurus_stinger.mp3",
-       "t": 1.3,
+       "t": 0.0,
        "db": -19,
-       "sure": 1.2
+       "sure": 1.0
       },
       {
        "ad": "freesound/yutkunma.mp3",
-       "t": 3.2,
+       "t": 0.7,
        "db": -19,
-       "sure": 1.0
+       "sure": 0.8
       },
       {
        "ad": "freesound/havlama_kucuk.mp3",
-       "t": 2.6,
+       "t": 1.2,
        "db": -20,
+       "sure": 0.7
+      },
+      {
+       "ad": "freesound/soru.mp3",
+       "t": 1.6,
+       "db": -19,
        "sure": 0.8
       }
      ]
     },
     {
-     "yazi": "Çünkü ağzı ve burnu kapatırsan boğazdaki basınç artabilir.",
+     "yazi": "Çünkü burnunu sıkıp ağzını kapatırsan boğazdaki basınç artabilir.",
      "dayanak": "Live Science 2023 (Cooke; FARKLI vaka, yalnız destek) [açıldı]: «the pressure generated in the upper airways can exceed more than 20 times that which would normally build up during a sneeze» (sayı söylenmez). Durum: TAMAM (genel 'basınç artabilir'); 2018 sayfasında basınç anlatımı yok.",
      "grafik": {
       "metin": "BASINÇ ARTAR",
@@ -173,7 +173,7 @@
      ]
     },
     {
-     "yazi": "Bu nadir; yine de vakayı yazan hekimler bundan kaçın diyor.",
+     "yazi": "Nadirdir ama vakayı yazan hekimler kaçının diyor.",
      "dayanak": "LS18: «in rare cases, it can happen in people when they vomit, strain or cough heavily» / «\"Halting sneeze via blocking nostrils and mouth is a dangerous maneuver and should be avoided,\" the authors concluded.»",
      "sahne": "Adam rahatlayıp omuz silkiyor; Karamel dik bakışla 'yine de' der gibi başını sallıyor.",
      "sfx": [
@@ -225,7 +225,7 @@
      ]
     },
     {
-     "yazi": "Sonra boynun şişerse, ağrırsa ya da zor yutarsan hemen hekime git; sakın tutma.",
+     "yazi": "Boynun şişerse, ağrırsa ya da zor yutarsan hekime git.",
      "dayanak": "Belirtiler LS18: «his neck was swollen», «in considerable pain», «barely able to speak or swallow», «went to the emergency room». 'Hekime git' genel güvenlik yönlendirmesi (bilgi kontrol: uygun).",
      "sahne": "Adam boynunu yoklayıp telefonla hekime gitmeye hazırlanır; son kare c1 kadrajına döner.",
      "sfx": [
@@ -249,7 +249,7 @@
       },
       {
        "ad": "freesound/havlama.mp3",
-       "t": 4.1,
+       "t": 3.8,
        "db": -19,
        "sure": 1.0
       }
