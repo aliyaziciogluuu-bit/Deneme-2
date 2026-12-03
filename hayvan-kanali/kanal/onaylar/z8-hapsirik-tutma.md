@@ -7,3 +7,6 @@
 - Açıklama "İngiltere'de yayımlanan" kaynaksız → "İngiltere'de yaşanan bir vakayı anlatan".
 - c6 dirsek: CDC Healthy Habits sayfası eklendi (kaynaklar/cdc_healthy_habits_hapsirik.txt).
 - Patron hepsini uyguladı; metin_kontrol 0 hata. Tur 2'ye gönderildi.
+
+## Bilgi kontrolü tur 2 — ONAY (dogruluk 8, guvenlik 9)
+- Yeni hata yok. Kanal sahibi (3 Ara): "kaynak işlerini bırak izlenmeye odaklan" → bundan sonra kaynak turu açılmaz, öncelik izlenme (kanca, Beluga katmanı, kapak, ilk itki).
