@@ -762,6 +762,9 @@ def main():
          "-filter_complex", filtre, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
          "-shortest", "-movflags", "+faststart", str(klasor / "video.mp4")], check=True)
     ses_yuksekligi_duzelt(klasor / "video.mp4")
+    # 3 Ara (Tezgâh oturumu hata bildirimi): yeni kurgu yazıldı → eski efektsiz kopya geçersiz;
+    # silinmezse efekt_ekle.py eski kurgunun üstüne efekt ekleyip yeni kurguyu yok sayar.
+    (klasor / "video_efektsiz.mp4").unlink(missing_ok=True)
     sure = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                  str(klasor / "video.mp4")], capture_output=True, text=True).stdout or 0)
     assert abs(sure - sahne.toplam) < 1.0, f"video {sure:.1f} sn, plan {sahne.toplam:.1f} sn: bir parça eksik (28 Kasım dersi)"
