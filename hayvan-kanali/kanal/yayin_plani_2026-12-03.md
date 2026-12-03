@@ -1,0 +1,35 @@
+# YouTube yayın planı ve seyreltme önerisi (3 Aralık 2026)
+
+Kaynak: kanal/shorts_plani.md kayıtları (30 Kas PC raporu dahil). **Studio'daki gerçek durumla teyit edilmeli** (İçerikler → "Planlandı" ekran görüntüsü).
+Kurallar: günde en fazla 3 yayın, aynı gün iki Zack yok, Zack Shorts 16:00, yayınlar arası en az 3 saat. Silme / yeniden yükleme / "Şimdi yayınla" yok; yalnız tarih değişir.
+
+## Mevcut durum (kayıtlara göre) — yığılma
+| Gün | 12:00 | 16:00 | 18:00 (uzun) | 19:00 (3D seri 1) | 21:00 (kanca paketleri) | Sayı |
+|---|---|---|---|---|---|---|
+| Per 3 Ara | karga s2 | yarasa kış | **kırlangıç** | sinek göz | salyangoz parazit | **5** |
+| Cum 4 Ara | kırlangıç s1 | **ÇİKOLATA (Zack, yüklenecek)** | — | ateş böceği | karınca aslanı | **4** |
+| Cmt 5 Ara | kırlangıç s2 | **KALP KURDU (Zack, yüklenecek)** | **kara kurbağası** | çıyan bacak | tırtıl arısı | **5** |
+| Paz 6 Ara | kurbağa siğil | gerçekçi sivrisinek ⚠ (kene ile çakışıyor) | — | karınca iz | at kılı solucanı | **4–5** |
+| Pzt 7 Ara | kurbağa köpek | gerçekçi solucan ⚠ (karbonmonoksit ile çakışıyor) | — | uğur böceği | köpek uluma | **4–5** |
+| Sal 8 Ara | karga s3 | gerçekçi köpek | **yılan–inek** | ağustos böceği | karga uğursuz mu | **5** |
+| Çar 9 Ara | yılan–inek s1 | gerçekçi kirpi | — | kelebek | kırlangıç yuvası | **4** |
+| Per 10 Ara | yılan–inek s2 | kedi tatlı | — | kedi mırlama | yılan süt | **4** |
+| Cum 11 Ara | yarasa s3 | arı kış | — | solucan nefes | kara kedi | **4** |
+| Cmt 12 Ara | baykuş s3 | — | **semender** | güvercin yol | köpek sırları | **4** |
+| Paz 13 Ara | semender s1 | güvercin baş | — | kurbağa dil | yedi can | **4** |
+| Pzt 14 Ara | semender s2 | horoz | — | yaban arısı yuva | kuyruk sallama | **4** |
+| Sal 15 Ara | yılan–inek s3 | — | **bahçe yılanı** | (20:00 semender s3) | — | 3 |
+
+## Öneri (3 adım)
+1. **Zack videoları 16:00'da kalır:** çikolata 4 Ara, kalp kurdu 5 Ara, kene 6 Ara, karbonmonoksit 7 Ara.
+2. **Çakışan gerçekçi paket 1 (16:00) ileri kayar:** gerçekçi sivrisinek 6 Ara → 2 Oca 16:00, gerçekçi solucan 7 Ara → 3 Oca 16:00, gerçekçi köpek 8 Ara → 4 Oca 16:00, gerçekçi kirpi 9 Ara → 5 Oca 16:00. (8–9 Ara 16:00 yuvaları yeni Zack videolarına kalır.)
+3. **3D seri 1 (19:00) Ocak'a kayar:** 3–14 Ara 19:00'daki 12 Shorts (sinek göz → yaban arısı yuva) aynı sırayla 6–17 Oca 19:00'a. Sonuç: günde en fazla 3–4 yayın (12:00 + 16:00 + 18:00 uzun ya da 21:00).
+   - 21:00 kanca paketleri (gizli dünyalar, halk inanışı, kedi–köpek) şimdilik kalır: kanca kapaklı ve şok formatında, en güçlü eski içerikler.
+   - Bugün (3 Ara) yayına girecekler değişmez.
+
+## Neden
+- Kedi dili tavanı (~1.100) ve %48,6 kaydırma: YouTube aynı gün çok sayıda video çıkınca dağıtımı böler; kanalın eski tarz düşük oranlı Shorts'ları genel sinyali düşürür.
+- Zack videoları ve yeni kural testi (kene 34 sn ↔ karbonmonoksit 24 sn) aynı saatte, rakipsiz ölçülmeli.
+
+## Uygulama
+Kanal sahibi onaylarsa: bilgisayardaki Claude'a "dördüncü komut" (kanal/pc_komutu.md) ya da Studio'dan elle tarih değişikliği. Önce Studio "Planlandı" ekran görüntüsüyle teyit.
