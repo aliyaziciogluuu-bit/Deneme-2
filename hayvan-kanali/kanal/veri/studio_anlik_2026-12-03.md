@@ -4,3 +4,7 @@
 - Karasinek Shorts (19:00): 52 / ilk 46 dk, 1 beğeni
 - Kırlangıç yuva (uzun video, 18:00): 0 / ilk 1 sa 46 dk → görünürlük kontrolü istendi
 - Dil–direk (z7) 20:30'a planlanacak; 24 sa ölçüm 4 Ara ~20:30
+
+# 20:54
+- Dil–direk (z7, 20:30): 39 / ilk 24 dk (~1,6/dk), 1 yorum (sabit), ort. izleme % henüz yok; kapak yazılı kare ("Ayazda bu" altyazılı) kaldı
+- Karasinek (19:00): 168 / ilk 1 sa 54 dk (46 dk'da 52 → ~1,1/dk)
