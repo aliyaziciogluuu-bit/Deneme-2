@@ -72,3 +72,5 @@ _(şu an yok)_
   - Neden: YouTube'un yeniden kullanılmış / tekrarlayan içerik kuralı ve İş Ortağı incelemesi için çok yüksek risk. Kazancı küçük, kayıp bütün hedef olabilir.
 - **Y1 – Shorts açıklamasına ve yorumuna bağlantı (metin yazarı).** Ofis eledi, kanal sahibi de 18 Kasım'da eledi.
   - Neden: Shorts'taki bağlantılar tıklanamıyor. Tek köprü "İlgili video", o da zaten kullanılıyor. Yararlı kısmı Y3'e katıldı.
+
+- 3 Aralık 2026 (aylık rapor önerisi, kanal sahibi 'yapılması gereken her şeyi yap' dedi): Kanal ana sayfası düzenlendi: abone olmayanlara fragman (Noel kulübesi 1 sa), abonelere öne çıkan (Noel arifesi 4K), bölümler Christmas Sleep Windows / Popüler / Shorts / Japan at Night. Etkisi 1 Ocak aylık raporunda 'kanal sayfası → abone' ile ölçülecek. 8 saatlik videolar yayınlanınca '8 Hour Sleep' oynatma listesi kurulacak.
