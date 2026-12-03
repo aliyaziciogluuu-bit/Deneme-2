@@ -1,7 +1,7 @@
 000 fark=0 | Bir adam bunu denedi; boynunda patlama hissetti. || Bir adam bunu denedi, boynunda patlama hissetti.
-001 fark=0 | Zor yutar oldu. Ne yapacağın sonda. || Zor yutar oldu ne yapacağın sonda.
+001 fark=0 | Zor yutar oldu. Neden mi? || Zor yutar oldu. Neden mi?
 002 fark=0 | Çünkü burnunu sıkıp ağzını kapatırsan boğazdaki basınç artabilir. || Çünkü burnunu sıkıp ağzını kapatırsan boğazdaki basınç artabilir.
 003 fark=0 | Boğazında yırtık açıldı, hava boynunda derinin altına sızdı. || Boğazında yırtık açıldı. Hava boynunda derinin altına sızdı.
 004 fark=0 | Nadirdir ama vakayı yazan hekimler kaçının diyor. || Nadirdir ama vakayı yazan hekimler kaçının diyor.
 005 fark=0 | Tutma, bırak; mendilini ya da dirseğini kullan. || Tutma, bırak! Mendilini ya da dirseğini kullan!
-006 fark=0 | Boynun şişerse, ağrırsa ya da zor yutarsan hekime git. || Boynun şişerse, ağrırsa ya da zor yutarsan hekime git.
+006 fark=0 | Boynun şişerse, ağrırsa ya da zor yutarsan hekime git. || Boynun şişerse ağrırsa ya da zor yutarsan hekime git.

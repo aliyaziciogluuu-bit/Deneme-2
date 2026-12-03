@@ -30,3 +30,4 @@
 ## Puan: 80/100 → TESLİM (en zayıf: shorts 7, ses 7)
 ## Beluga ölçümü (kural 8): ilk 10 sn ≈12 ses olayı (+ açılış pop + kesme sesleri), 19 kesme / 20 görsel değişim / 25,4 sn (ort. 1,27 sn), Karamel tepkisi 4, sonda espri karesi. Karşılaştırma: z7 dil–direk (aynı yeni kurallar, Beluga katmanı yok).
 ## Teslim: teslim/z8-hapsirik-tutma/ (cmp doğrulandı)
+- Kanal sahibi düzeltmesi (3 Ara gece): c2 → 'Zor yutar oldu. Neden mi?'; son kontrol yeniden GEÇTİ (25,1 sn); teslim kopyası güncellendi.

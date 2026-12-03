@@ -8,10 +8,10 @@
   "tek_basina": true
  },
  "001": {
-  "yazi": "Zor yutar oldu. Ne yapacağın sonda.",
-  "duyulan": "Zor yutar oldu ne yapacağın sonda.",
+  "yazi": "Zor yutar oldu. Neden mi?",
+  "duyulan": "Zor yutar oldu, neden mi?",
   "hata": 0,
-  "sure": 2.12,
+  "sure": 1.86,
   "uygun": true,
   "tek_basina": true
  },

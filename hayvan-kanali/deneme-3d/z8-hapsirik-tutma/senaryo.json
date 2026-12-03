@@ -18,7 +18,7 @@
  ],
  "muzik": "lyria_merak",
  "ilk_kare": "Aydınlık sınıf/kütüphane: adam burnunu sıkıp ağzını kapatmış, yanakları şişmiş, gözleri faltaşı kameraya bakıyor, Karamel yanında kaşını kaldırmış; kapak HAPŞIRIĞINI / TUTMA!",
- "kapsam": "Ana kaynak Live Science 2018 (Rettner), BMJ Case Reports vakasını aktarıyor; BMJ/DOI/PubMed açılamadı (403) ve listede yok. Tek vaka, nadir: kip 'yırtılabilir', 'nadir'. 'Yirmi kat' (2023 vakası, farklı) ve '30 yıl' söylenmez. Kan/yara gösterilmez; kurum ve telefon yok, 'hekim' genel. Dirsek önerisi CDC'de yok (mendil), yalnız Wikipedia'da var; bilgi kontrolcü karar verecek. Karamel tepkileri: c2 şaşkın kafa eğme + soru; c4 korkup geri kaçma + yutkunma; c6 dirsek gösterme. Ters köşe (son cümleden sonra 1,2 sn, sessiz): adam rahatça dirseğine hapşırır, hapşırık yanlışlıkla Karamel'e yayılmaz ama Karamel 'ben uyarmıştım' bakışıyla kafasını yana yatırıp kısa havlar (imza); video başına döner. Karamel yalnız tepki karakteri, köpek hakkında iddia yok. Genç kitle: sahne okul/sınıf/sessiz ortam; 'vay be' = hapşırığın boğazı yırtabilmesi. | 3 Ara metin editörü RET (süre 29,5, c1 kapağı tekrar, son 10 sn tekrar): c1/c2/c3/c5/c7 kısaltıldı, anlam ve dayanak aynı (c1 'patlama hissetti' LS18; ağrı c7'de korundu); 'sakın tutma' tekrarı çıktı; sabit yoruma z7 binge köprüsü.",
+ "kapsam": "Ana kaynak Live Science 2018 (Rettner), BMJ Case Reports vakasını aktarıyor; BMJ/DOI/PubMed açılamadı (403) ve listede yok. Tek vaka, nadir: kip 'yırtılabilir', 'nadir'. 'Yirmi kat' (2023 vakası, farklı) ve '30 yıl' söylenmez. Kan/yara gösterilmez; kurum ve telefon yok, 'hekim' genel. Dirsek önerisi CDC'de yok (mendil), yalnız Wikipedia'da var; bilgi kontrolcü karar verecek. Karamel tepkileri: c2 şaşkın kafa eğme + soru; c4 korkup geri kaçma + yutkunma; c6 dirsek gösterme. Ters köşe (son cümleden sonra 1,2 sn, sessiz): adam rahatça dirseğine hapşırır, hapşırık yanlışlıkla Karamel'e yayılmaz ama Karamel 'ben uyarmıştım' bakışıyla kafasını yana yatırıp kısa havlar (imza); video başına döner. Karamel yalnız tepki karakteri, köpek hakkında iddia yok. Genç kitle: sahne okul/sınıf/sessiz ortam; 'vay be' = hapşırığın boğazı yırtabilmesi. | 3 Ara metin editörü RET (süre 29,5, c1 kapağı tekrar, son 10 sn tekrar): c1/c2/c3/c5/c7 kısaltıldı, anlam ve dayanak aynı (c1 'patlama hissetti' LS18; ağrı c7'de korundu); 'sakın tutma' tekrarı çıktı; sabit yoruma z7 binge köprüsü. | 3 Ara kanal sahibi: 'ne yapacağın sonda' garip → c2 'Zor yutar oldu. Neden mi?' (c3 'Çünkü…' ile bağlanır).",
  "etiketler": [
   "hapşırık",
   "hapşırığı tutmak",
@@ -79,7 +79,7 @@
      ]
     },
     {
-     "yazi": "Zor yutar oldu. Ne yapacağın sonda.",
+     "yazi": "Zor yutar oldu. Neden mi?",
      "dayanak": "LS18: hastanın kendisi «a \"popping\" sensation in his neck» hissetti (çatırtı/crackling ise hekimlerin bastırınca duyduğu ayrı bulgu — kullanılmadı) / «barely able to speak or swallow»",
      "sahne": "KARAMEL TEPKİSİ 1: şaşkın kafa eğme + soru sesi. Adam boynunu tutuyor, yüzü şaşkın.",
      "sfx": [

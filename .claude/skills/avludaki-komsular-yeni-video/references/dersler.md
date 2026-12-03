@@ -330,3 +330,4 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - Sesle kurulan espri (köpek hapşırığı) ses kapalı izleyene geçmiyor → gecikmeli grafik ("gecikme" alanı, ör. HAPŞUU!) ekle.
 - Metin editörü kuralları (süre ≤26 sn, c1 ≤7 kelime ve kapağı tekrar etmez, cümle ≤10 kelime) görsel üretiminden ÖNCE kontrol edilsin.
 - z7 referans adam görselinde kedi vardı → referansı kırp (kedisiz ref_adam).
+- (3 Ara, z8) Kanal sahibi 'ne yapacağın sonda' bekleme sözünü garip buldu → bekleme sözü doğal soru olsun ('Neden mi?' + sonraki cümle 'Çünkü…'); kalıp cümle kullanma.
