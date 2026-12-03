@@ -36,6 +36,8 @@ def bicim_ayarla(senaryo):
     if senaryo.get("altyazi_stili") == "zack":  # 1 Ara: Zack temposu — kısa cümle arası, kısa kuyruk
         ARA_CUMLE, BITIS = 0.2, 1.2
         GIRIS = 0.15  # 2 Ara: kedi dili izleyicinin %48,6'sı kaydırıp geçti; anlatıcı ilk anda başlasın (eski 0,7 sn sessizlik)
+    if "ara_cumle" in senaryo:  # 3 Ara: isteğe bağlı (Tezgâh TV diyalogları: konuşmacı değişiminde nefes payı)
+        ARA_CUMLE = float(senaryo["ara_cumle"])
     G, Y = (1080, 1920) if DIKEY else (1920, 1080)
     PARCA_SINIR = 38 if DIKEY else 74
 SR = 48000

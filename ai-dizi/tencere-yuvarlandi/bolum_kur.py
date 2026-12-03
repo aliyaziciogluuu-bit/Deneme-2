@@ -67,6 +67,7 @@ for s in t["sahneler"]:
 
 sen = {k: v for k, v in b1.items() if k not in ("sahneler",)}
 sen.update({k: t[k] for k in ("baslik", "bolum", "etiketler", "sabit_yorum", "aciklama", "kanca") if k in t})
+sen["ara_cumle"] = t.get("ara_cumle", 0.35)  # diyalogda konuşmacı değişimi için nefes payı
 sen["sahneler"] = [{"ad": f"Bölüm {t['bolum']}", "cumleler": cumleler}]
 (klasor / "senaryo.json").write_text(json.dumps(sen, ensure_ascii=False, indent=1), encoding="utf-8")
 (klasor / "gorseller.json").write_text(json.dumps({"stil": STIL, "son": SON, "gorseller": gorseller}, ensure_ascii=False, indent=1), encoding="utf-8")

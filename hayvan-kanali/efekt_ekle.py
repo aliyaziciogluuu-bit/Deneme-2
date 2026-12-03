@@ -36,7 +36,9 @@ def main():
     g = p.parse_args()
     k = KOK / g.klasor
     asil, yedek = k / "video.mp4", k / "video_efektsiz.mp4"
-    if not yedek.exists():
+    damga = k / ".efekt_damga"  # 3 Ara: efektli çıktının mtime'ı; video.mp4 bundan farklıysa video.py yeniden kurgulamıştır
+    yeni_kurgu = damga.exists() and str(asil.stat().st_mtime_ns) != damga.read_text().strip()
+    if not yedek.exists() or yeni_kurgu:  # (eskiden yeni kurgu yok sayılıp eski efektsiz kopyanın üstüne kuruluyordu)
         shutil.copy2(asil, yedek)
     plan = gecisler(k)
     kesimler = [t for t, _ in plan]
@@ -106,6 +108,7 @@ def main():
     subprocess.run(["ffmpeg", "-v", "error", "-y", *girdiler, "-filter_complex", ";".join(filtre),
                     "-map", video_esle, "-map", "[a]", *video_kod, "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
                     str(asil)], check=True)
+    damga.write_text(str(asil.stat().st_mtime_ns))
     print(f"{len(kesimler)} geçiş bulundu: {', '.join(f'{t:.1f}' for t in kesimler)} sn; {len(olaylar)} efekt eklendi → {asil.name}")
 
 

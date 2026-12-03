@@ -15,3 +15,4 @@
 ## 2. sürüm (3 Ara; kanal sahibi 50 $ yükledi)
 - Sabit mekân 3 nano ≈ 0,12 $; dudak senkronu denemeleri (Kling başarısız, Sync Labs 1 klip ≈ ? $ — fiyat okunamadı); v2 görseller b01 11+5, b02 10, b03 10 ≈ 1,45 $; v2 seslendirme 3 bölüm (Gemini TTS, ücretli — tutar Replicate ekranından).
 - 3 Ara 12:27 (Avludaki Komşular oturumu): Aralık tavanı 100 $ (iki kanal); kullanım 53,97 $ → tavana kalan ≈46 $. ≈10 $ üstü harcamadan önce kanal sahibine sorulacak. v2 planı: 31 klip ≈ 10,9 $ (kanal sahibi '3 bölümü baştan yap' dedi, 50 $ yükledi).
+- v2 b01 Kling 11 klip ≈ 3,85 $; b02+b03 20 klip ≈ 7,0 $ (üretimde).
