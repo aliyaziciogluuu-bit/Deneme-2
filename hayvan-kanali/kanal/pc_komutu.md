@@ -47,3 +47,32 @@ YouTube Studio (Avludaki Komşular). Planlı videoların Görünürlük ekranın
 5) Kanal sayfası düzeni: "Köpeğini Koru 🐶" listesini Kısa videolar bölümünün hemen altına öne çıkan bölüm olarak ekle.
 6) Kısa rapor: hangi liste kuruldu, hangi video eklendi/eklenemedi.
 ```
+
+# PC'deki Claude için dördüncü komut (3 Aralık — seyreltme; kanal sahibi onayı "önerdiklerinin hepsini yap")
+
+```
+YouTube Studio (Avludaki Komşular). YASAK: silme, yeniden yükleme, "Şimdi yayınla", Görünürlük'ü "Herkese açık"a çevirme. Yalnız PLANLANMIŞ tarih/saat değişir (Görünürlük → Planla → tarih/saat → Kaydet).
+Önce İçerikler → süzgeç "Planlandı" listesinin ekran görüntüsünü al; aşağıdaki her videonun şu anki tarihini doğrula. Tarih farklıysa o satırı DEĞİŞTİRME, raporda yaz.
+
+A) Gerçekçi paket 1 (şu an 16:00) → Ocak'a:
+ 1. gerçekçi sivrisinek (6 Ara 16:00) → 2 Oca 2027 16:00
+ 2. gerçekçi solucan (7 Ara 16:00) → 3 Oca 2027 16:00
+ 3. gerçekçi köpek (8 Ara 16:00) → 4 Oca 2027 16:00
+ 4. gerçekçi kirpi (9 Ara 16:00) → 5 Oca 2027 16:00
+
+B) 3D seri 1 (şu an 19:00) → Ocak'a, aynı sıra (bugün 3 Ara 19:00'daki "Karasinek Elinden Nasıl Kaçıyor?" DEĞİŞMEZ):
+ 5. Ateş Böceği Neden Parlıyor? (4 Ara) → 6 Oca 19:00
+ 6. Çıyanın Kaç Ayağı Var? (5 Ara) → 7 Oca 19:00
+ 7. Karıncalar Aynı Yoldan Nasıl Yürüyor? (6 Ara) → 8 Oca 19:00
+ 8. Uğur Böceğinin Benekleri Ne İşe Yarıyor? (7 Ara) → 9 Oca 19:00
+ 9. Ağustos Böceği Nasıl Ötüyor? (8 Ara) → 10 Oca 19:00
+10. Kelebek Kanadındaki Toz Nedir? (9 Ara) → 11 Oca 19:00
+11. Kedi Neden Mırlar? (10 Ara) → 12 Oca 19:00
+12. Toprak Solucanı Nasıl Nefes Alıyor? (11 Ara) → 13 Oca 19:00
+13. Posta Güvercini Yolunu Nasıl Buluyor? (12 Ara) → 14 Oca 19:00
+14. Kurbağanın Dili Neden Yapışkan? (13 Ara) → 15 Oca 19:00
+15. Yaban Arısı Yuvasını Neyden Yapıyor? (14 Ara) → 16 Oca 19:00
+
+C) 21:00 kanca paketlerine, 12:00 Shorts'larına ve 18:00 uzun videolara DOKUNMA.
+D) Rapor: her satır için "eski tarih → yeni tarih, doğrulandı (ekran görüntüsü)" ya da "atlandı, neden". Sonunda 4–14 Ara arası her günün planlı yayın listesi.
+```
