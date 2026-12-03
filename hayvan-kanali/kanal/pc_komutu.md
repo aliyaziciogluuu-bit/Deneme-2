@@ -204,3 +204,17 @@ Hedef:  4 Ara Karbonmonoksit · 5 Ara Fare · 6 Ara Kene · 7 Ara Kalp Kurdu · 
 Her satır: "eski → yeni, doğrulandı" ya da "atlandı: neden". Yeni yüklemeler için planlı tarih/saat. 5a'nın sonucu.
 Sonunda 4–31 Aralık arası HER GÜNÜN planlı yayın listesi (saatleriyle; gün başına en fazla 3 olmalı, 16:00'da yalnız tek Zack videosu).
 ```
+
+## SEKİZİNCİ KOMUT (3 Ara gece — yedincide yapılamayan Zack yüklemeleri + kırlangıç kontrolü)
+```
+YouTube Studio (masaüstü), kanal Avludaki Komşular, İstanbul saati. YASAK: silme, "Şimdi yayınla", yayındaki videoların tarihine dokunma. Yalnız aşağıdaki 4 YENİ yükleme.
+Dosyalar İndirilenler klasöründe. Önce 4 videonun da kanalda (Planlandı + Yayınlandı) OLMADIĞINI başlıktan ara; varsa yükleme yapma, yalnız tarihini aşağıdaki gibi yap.
+Her yüklemede: başlık/açıklama/etiketler ilgili _yukleme.txt'den (BAŞLIK, AÇIKLAMA, ETİKETLER bölümleri; SABİT YORUM bölümünü açıklamaya KOYMA). Kitle: "Hayır, çocuklar için yapılmadı". Değiştirilmiş/sentetik içerik: EVET. Küçük resim yükleme seçeneği varsa _kapak.jpg (varsa). Görünürlük → Planla.
+ 1) karbonmonoksit_video.mp4 + karbonmonoksit_yukleme.txt + karbonmonoksit_kapak.jpg → 4 Ara 2026 16:00
+ 2) fare_video.mp4 + fare_yukleme.txt + fare_kapak.jpg → 5 Ara 2026 16:00
+ 3) kene_video.mp4 + kene_yukleme.txt → 6 Ara 2026 16:00
+ 4) kalp_kurdu_video.mp4 + kalp_kurdu_yukleme.txt → 7 Ara 2026 16:00
+ 5) "Ayazda Demir Direği Sakın Yalama!": küçük resim değiştirme varsa dil_direk_kapak.jpg (başka hiçbir şeye dokunma).
+ 6) "Kırlangıç Her Yıl Aynı Yuvaya mı Dönüyor?" (değiştirme, yalnız oku): İçerikler listesinde "Kısıtlamalar" sütunu ne yazıyor? Kitle ayarı "çocuklara özel" mi? Telif/uygunluk kontrolü sonucu? Analytics → gerçek zamanlı görüntüleme ve gösterim sayısı.
+ 7) Rapor: her yükleme için planlı tarih/saat (doğrulandı), 5 ve 6'nın sonucu, 4–8 Ara 16:00 listesi (her gün tek Zack videosu olmalı).
+```

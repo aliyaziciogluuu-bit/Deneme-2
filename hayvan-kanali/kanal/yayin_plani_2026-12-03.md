@@ -64,3 +64,10 @@ TikTok/IG akşam: 4 Ara dil–direk, 5 Ara karbonmonoksit, 6 Ara fare.
 TikTok/IG akşam: 4 Ara dil–direk, 5 Ara karbonmonoksit, 6 Ara fare.
 UYGULANDI (3 Ara ~20:00, kanal sahibi "hallettim"): dil–direk yüklendi → 3 Ara 20:30 planlı (temiz kapak); salyangoz parazit → 28 Oca 21:00.
 Bekleyen: çikolata 4 Ara → 8 Ara 16:00; karbonmonoksit yükle → 4 Ara 16:00; PC dördüncü + altıncı + beşinci komut.
+
+## PC RAPORU (3 Ara ~23:00, yedinci komut)
+- Yapıldı ve doğrulandı: 40 tarih değişikliği (16:00 eski tarz 8 → 2–9 Oca; 19:00 3D 21 → 6–26 Oca; 21:00 kanca 11 → 17–27 Oca). Salyangoz 28 Oca 21:00 doğrulandı. Çikolata 4 → 8 Ara 16:00.
+- Kırlangıç: sabit yorum yazıldı; 4/5 Ara 12:00 Shorts "İlgili video" = kırlangıç; karga bitiş ekranı → kırlangıç. Kırlangıç uzun video 4 saatte 0 görüntüleme (Herkese açık) → kısıtlama kontrolü gerekli.
+- YAPILAMADI: kene, kalp kurdu, karbonmonoksit, fare kanalda YOK (hiç yüklenmemiş); dosyalar PC'de yoktu → 4–7 Ara 16:00 boş. Çözüm: dosyalar kanal sahibine gönderildi (sekizinci komut / telefondan yükleme).
+- Açık kalan: 16:00'da Zack dışı 4 Shorts (16 Ara kedi göz, 17 koyun, 18 tavuk dinozor, 20 sıçan) — 9 Ara verisinden sonra karar. 11 Ara 12:00'de iki yarasa Shorts'u çakışıyor.
+- Studio uyarısı: Google Ads bakiyesi bitti, tanıtım durdu → karar gereği ödeme YOK.
