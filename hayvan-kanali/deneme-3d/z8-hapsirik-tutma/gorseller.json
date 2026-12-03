@@ -1,0 +1,129 @@
+{
+ "not": "nano-banana-pro 2K, karakter referanslı (ref_adam.jpg + ref_karamel.jpg z7'den kopyalanır). Istemler gorsel_istemleri.json'da. Risk: s1a/s1b/s3b/s6b el-burun-agiz teması; s4a/s4b tıbbi kesit (kan yok); s7b = s1a kadrajı (döngü).",
+ "gorseller": [
+  {
+   "ad": "s1a",
+   "oran": "9:16",
+   "bas": [
+    0.46,
+    0.36,
+    0.26
+   ]
+  },
+  {
+   "ad": "s1b",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "ad": "s2a",
+   "oran": "9:16",
+   "bas": [
+    0.45,
+    0.33,
+    0.25
+   ]
+  },
+  {
+   "ad": "s2b",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s3a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s3b",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.38,
+    0.55
+   ]
+  },
+  {
+   "ad": "s4a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s4b",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s4c",
+   "oran": "9:16",
+   "bas": [
+    0.52,
+    0.32,
+    0.22
+   ]
+  },
+  {
+   "ad": "s5a",
+   "oran": "9:16",
+   "bas": [
+    0.55,
+    0.34,
+    0.22
+   ]
+  },
+  {
+   "ad": "s5b",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s5c",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "ad": "s6a",
+   "oran": "9:16",
+   "bas": [
+    0.46,
+    0.34,
+    0.22
+   ]
+  },
+  {
+   "ad": "s6b",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "ad": "s7a",
+   "oran": "9:16",
+   "bas": [
+    0.47,
+    0.34,
+    0.24
+   ]
+  },
+  {
+   "ad": "s7b",
+   "oran": "9:16",
+   "bas": [
+    0.46,
+    0.36,
+    0.26
+   ]
+  }
+ ]
+}

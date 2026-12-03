@@ -28,21 +28,22 @@
   "bilim",
   "shorts"
  ],
- "aciklama": "Hapşırığını burnunu sıkıp ağzını kapatarak tutarsan ne olabilir?\n\nİngiltere'de yayımlanan bir vaka raporunda, burnunu sıkıp ağzını kapalı tutarak güçlü bir hapşırığı bastırmaya çalışan bir adamın boğazında yırtık oluştu; hava boynunun yumuşak dokusuna sızdı, boynunda çatırtı hissetti ve yutması zorlaştı. Raporu yazan hekimler böyle bir yırtığın nadir olduğunu söylüyor; yine de hapşırığı burun deliklerini ve ağzı birlikte kapatarak durdurmanın tehlikeli olabileceğini, bundan kaçınılması gerektiğini belirtiyor.\n\nNe yapmalı: hapşırığı bastırma, serbest bırak; mendile ya da dirseğine hapşır. Yapma: burnunu sıkıp ağzını kapatarak tutma. Kime başvur: hapşırıktan sonra boynunda şişlik ya da yutma sorunu olursa bir hekime git; kararı hekim verir.\n\nHapşırığını hep tutan bir arkadaşına gönder 🤧\n\n#shorts #hapşırık #bilim #ilginçbilgiler #karamelinmaceralari #avludakikomşular",
+ "aciklama": "Hapşırığını burnunu sıkıp ağzını kapatarak tutarsan ne olabilir?\n\nİngiltere'de yaşanan bir vakayı anlatan tıp raporunda, burnunu sıkıp ağzını kapalı tutarak güçlü bir hapşırığı bastırmaya çalışan bir adamın boğazında yırtık oluştu; hava boynunun yumuşak dokusuna sızdı, boynunda patlama hissetti ve yutması zorlaştı. Böyle yırtıklar nadirdir; raporu yazan hekimler yine de hapşırığı burun deliklerini ve ağzı birlikte kapatarak durdurmanın tehlikeli olabileceğini, bundan kaçınılması gerektiğini belirtiyor.\n\nNe yapmalı: hapşırığı bastırma, serbest bırak; mendile ya da dirseğine hapşır. Yapma: burnunu sıkıp ağzını kapatarak tutma. Kime başvur: hapşırıktan sonra boynunda şişlik, ağrı ya da yutma güçlüğü olursa bir hekime git; kararı hekim verir.\n\nHapşırığını hep tutan bir arkadaşına gönder 🤧\n\n#shorts #hapşırık #bilim #ilginçbilgiler #karamelinmaceralari #avludakikomşular",
  "kaynaklar": [
   "Rachael Rettner, \"Here's a Perfect Example of Why You Shouldn't Stifle Your Sneeze\", Live Science, 15 Ocak 2018 (BMJ Case Reports'taki vakayı aktarıyor): https://www.livescience.com/61424-sneeze-throat-rupture.html",
   "Emily Cooke, \"In world's 1st known case, man tears windpipe from holding sneeze\", Live Science, 11 Aralık 2023 (farklı bir vaka; yalnız destek): https://www.livescience.com/health/in-worlds-1st-known-case-man-tears-windpipe-from-holding-sneeze",
   "CDC, \"Preventing Seasonal Flu\" (mendille kapatma önerisi): https://www.cdc.gov/flu/prevention/index.html",
-  "Wikipedia, \"Respiratory hygiene and cough etiquette\" (dirsekle kapatma önerisinin varlığı; ikincil kaynak): https://en.wikipedia.org/wiki/Cough_etiquette"
+  "Wikipedia, \"Respiratory hygiene and cough etiquette\" (dirsekle kapatma önerisinin varlığı; ikincil kaynak): https://en.wikipedia.org/wiki/Cough_etiquette",
+  "CDC, \"Healthy Habits: Coughing and Sneezing\", 16 Nisan 2024 — https://www.cdc.gov/hygiene/about/coughing-and-sneezing.html"
  ],
- "sabit_yorum": "Hapşırığını hiç tutmaya çalıştın mı? Yaz 🤧 Tutma; hapşırığı serbest bırak, mendile ya da dirseğine hapşır. Hapşırıktan sonra boynunda şişlik ya da yutma sorunu olursa hekime git. Bir sonraki videoda neyi merak ediyorsun? Yaz, Karamel'le anlatalım 🐶",
+ "sabit_yorum": "Hapşırığını hiç tutmaya çalıştın mı? Yaz 🤧 Tutma; hapşırığı serbest bırak, mendile ya da dirseğine hapşır. Hapşırıktan sonra boynunda şişlik, ağrı ya da yutma güçlüğü olursa hekime git. Bir sonraki videoda neyi merak ediyorsun? Yaz, Karamel'le anlatalım 🐶",
  "sahneler": [
   {
    "ad": "Hapşırık ve boğaz",
    "cumleler": [
     {
-     "yazi": "Burnunu sıkıp tutarsan boğazın yırtılabilir.",
-     "dayanak": "Live Science 2018 (Rettner) [açıldı 2026-12-03]: «A 34-year-old man in England ruptured his throat when he tried to stop a sneeze.»; «by holding his nose and shutting his mouth». Durum: TAMAM (tek vaka; kip 'yırtılabilir').",
+     "yazi": "Burnunu sıkıp ağzını kapatarak hapşırığı tutarsan boğazın yırtılabilir.",
+     "dayanak": "LS18: «holding his nose and shutting his mouth» → «torn a hole in the bottom part of his pharynx»",
      "sahne": "Adam sessiz sınıfta/kütüphanede aceleyle burnunu sıkıp ağzını kapatmış, gözleri faltaşı; Karamel yanında. İlk karede kameraya bakan göz.",
      "sfx": [
       {
@@ -66,8 +67,8 @@
      ]
     },
     {
-     "yazi": "Bir adam boynunda çatırtı hissetti, zor yutar oldu; ne yapacağın sonda.",
-     "dayanak": "LS18 (Live Science 2018, BMJ Case Reports vakası): «a \"popping\" sensation in his neck» / «barely able to speak or swallow»; 'ne yapacağın sonda' → bekleme sözü (c6 karşılar).",
+     "yazi": "Bir adam boynunda patlama hissetti, zor yutar oldu; ne yapacağın sonda.",
+     "dayanak": "LS18: hastanın kendisi «a \"popping\" sensation in his neck» hissetti (çatırtı/crackling ise hekimlerin bastırınca duyduğu ayrı bulgu — kullanılmadı) / «barely able to speak or swallow»",
      "sahne": "KARAMEL TEPKİSİ 1: şaşkın kafa eğme + soru sesi. Adam boynunu tutuyor, yüzü şaşkın.",
      "sfx": [
       {
@@ -162,7 +163,7 @@
     },
     {
      "yazi": "Hapşırığı bırak; mendile ya da dirseğine hapşır.",
-     "dayanak": "CDC Preventing Seasonal Flu: «Cover your nose and mouth with a tissue when you cough or sneeze.» ; Wikipedia Respiratory hygiene and cough etiquette: «The recommendation to cough and sneeze into the arm, sleeve or elbow…» ; 'bırak' → LS18 yazarlar: bastırmaktan kaçınılmalı.",
+     "dayanak": "CDC Healthy Habits: Coughing and Sneezing (16 Nis 2024): «Cover coughs and sneezes using a tissue or your elbow.» ; CDC Preventing Seasonal Flu: «Cover your nose and mouth with a tissue…» ; 'bırak' → LS18 yazarlar: bastırmaktan kaçınılmalı.",
      "grafik": {
       "metin": "BIRAK! MENDİLE",
       "renk": "yesil",
@@ -188,8 +189,8 @@
      ]
     },
     {
-     "yazi": "Boynun şişer ya da yutamazsan hekime görün; sakın tutma.",
-     "dayanak": "Belirtiler LS18: «his neck was swollen» / «barely able to speak or swallow». 'Hekime görün' kanalın genel güvenlik cümlesi (kaynak hekim önerisi vermiyor; kurum/telefon yok).",
+     "yazi": "Sonra boynun şişerse, ağrırsa ya da zor yutarsan hemen hekime git; sakın tutma.",
+     "dayanak": "Belirtiler LS18: «his neck was swollen», «in considerable pain», «barely able to speak or swallow», «went to the emergency room». 'Hekime git' genel güvenlik yönlendirmesi (bilgi kontrol: uygun).",
      "sahne": "Adam boynunu yoklayıp telefonla hekime gitmeye hazırlanır; son kare c1 kadrajına döner.",
      "sfx": [
       {
