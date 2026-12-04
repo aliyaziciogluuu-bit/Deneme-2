@@ -32,3 +32,10 @@
 - Kıyas: dil–direk ilk 24 dk'da 39 almıştı (akşam ~20:30 yayını). Hapşırık 12:00 hafta içi öğle (okul/iş saati) → kitle küçük, ama başlangıç yine de zayıf.
 - Dil–direk: **467 / 15 sa 54 dk** (08:23'te 410 → sabah +57, ufak canlanma).
 - Karar ölçüsü: hız değil izlemeye devam. 14:00 ve 16:00 sayıları + akşam Etkileşim ekranı beklenecek. 16:00'da <100 ve izlemeye devam ≤%52 ise Beluga açılışı tek başına çözüm değil → sıradaki test: konu/kapak (hayvan ve Karamel öndeyken insan sağlığı konusu kanal kitlesine uymayabilir).
+
+## 4 Ara öğle — kanal sahibiyle karar çerçevesi ("radikal değişiklik zamanı mı?")
+- Kabul: yalnız Zack yayınlamak kitle sorununu da izlemeye devamı da tek başına çözmez (Zack %51–52, eskilerin en iyisi %48,8).
+- İki kaldıraç: (1) ilk saniye → hapşırık Beluga testi; (2) kitle (tanıtım aboneleri, 45+ %47) → bekleme ya da yeni temiz kanal.
+- Karar bu akşam hapşırık Etkileşim ekranına göre:
+  - izlemeye devam ≥ %60 → sorun ilk saniyeydi; Avlu'da Beluga standart.
+  - ≤ %55 → z9'dan itibaren yeni Zack videoları yeni, temiz kanalda denenir (kanal sahibi kendi hesabından açar); Avlu kendi takvimiyle sürer; aynı video iki kanala yüklenmez.
