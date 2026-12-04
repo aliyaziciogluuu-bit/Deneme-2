@@ -79,3 +79,8 @@ Ek öneriler:
 - Kedi Mantığı (@kedimantigi) — kısa, esprili.
 - Patili Mahkeme (@patilimahkeme) — kedi–köpek davası, her skeç bir "dava".
 - (önceki) Evin Patronu, Kuyruk Davası, Kedi Köpek Meselesi, Patili Dedikodu.
+
+## 4 Ara — KANAL ADI KARARI (kanal sahibi): **Sahibim Bilmesin** (@sahibimbilmesin)
+- Konsept: her video evcil hayvanın sahibinden sakladığı bir sır/itiraf; anlatıcı hayvanın ağzından açılış ("Sahibim bilmesin ama…") ve kapanış cümlesi; ilk kare = suçüstü anı (komik sonuç). Karakterler: Karamel (köpek) + Tarçın (kedi). Ton: yetişkin/genç ev mizahı, çocuk içeriği değil.
+- Kapı madde 1: ad seçildi; tutamak müsaitliği kanal oluşturulurken görülecek (yedek: @sahibimbilmesintv, @sahibimbilmesin.tr).
+- Öneri: tutamağı kaybetmemek için kanal hemen oluşturulsun, boş kalsın; video kapı geçilmeden yüklenmez.
