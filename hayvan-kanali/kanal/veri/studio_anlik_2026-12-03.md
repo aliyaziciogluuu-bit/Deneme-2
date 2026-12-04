@@ -46,3 +46,9 @@
 - Öz eleştiri: "barajı geçecek" beklentisi tutmadı; yalnız kitleyle açıklanamaz (aynı kitleye dil–direk 3 kat hızlı başladı).
 - En güçlü somut şüpheli: **ilk kare**. Dil–direk ilk karesi sonucu gösteriyordu (dil direğe yapışık, köpek yanında → 0,5 sn'de anlaşılıyor). Hapşırık ilk karesi hazırlığı gösteriyor (burnunu tutan adam → "kötü koku" gibi okunuyor; görsel denetimde s1a bu yüzden bir kez RET almıştı). Şok (boyun, yutkunma) 4–8. sn'de geliyor; Beluga sesleri ilk karenin anlamsızlığını kurtarmadı. Ayrıca hayvan yok, öğle saati.
 - Doğrulama: Etkileşim > İzlemeye devam şimdi okunabilirse — düşükse ilk kare teşhisi kesinleşir; normal (≥%52) ama görüntüleme azsa sorun YouTube'un gösterim sayısı (konu/kanal uyumu).
+
+## 4 Ara 13:24 — Hapşırık Etkileşim (84 dk, 31 görüntüleme)
+- **İzlemeye devam %31,2 / izlemeden geçti %68,8.** Hype 0. Elde tutma henüz yok.
+- Dil–direk aynı kitlede %52,1 → fark kitleden değil, **videonun ilk saniyesinden**. Beluga sesleri (≈12 olay/10 sn) anlamsız ilk kareyi kurtarmadı.
+- İlk kare sayfası: kanal/veri/ilkkareler_2026-12-04.jpg. Güçlü: dil–direk (dil direkte), kalp kurdu (solucanlı kalp), çikolata (köpek ağzında çikolata), kene (şaşkın yüz + kene). Zayıf: **hapşırık (burnunu tutan adam = "kötü koku")**, **karbonmonoksit (karanlık, belirsiz duman)**, **fare (yüzsüz süpürge yakın planı)**. Karbonmonoksit (bugün 16:00) ve fare (5 Ara) de düşük çıkarsa teşhis kesinleşir; planlı videolar değiştirilmez.
+- Sonuç: akşamki "≤%55 → yeni kanal" kuralı bu sonuç için geçerli değil; düşüş kitleden değil ilk kareden. Önce ilk kare kapısı.

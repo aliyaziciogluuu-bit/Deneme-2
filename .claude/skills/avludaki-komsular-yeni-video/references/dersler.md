@@ -331,3 +331,5 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - Metin editörü kuralları (süre ≤26 sn, c1 ≤7 kelime ve kapağı tekrar etmez, cümle ≤10 kelime) görsel üretiminden ÖNCE kontrol edilsin.
 - z7 referans adam görselinde kedi vardı → referansı kırp (kedisiz ref_adam).
 - (3 Ara, z8) Kanal sahibi 'ne yapacağın sonda' bekleme sözünü garip buldu → bekleme sözü doğal soru olsun ('Neden mi?' + sonraki cümle 'Çünkü…'); kalıp cümle kullanma.
+
+- **4 Ara – hapşırık %31,2 (en düşük):** Beluga ses katmanı tek başına kalmayı artırmadı; ilk kare hazırlık sahnesiydi ve "kötü koku" diye okunuyordu (s1a bu yüzden bir kez RET almıştı, benzeri yine kabul edildi). Kural: zack_tarzi.md "İLK KARE KAPISI". Görsel denetçinin bir kez RET verdiği anlam hatası, yeniden üretimde de aynı soruyla denetlenir.

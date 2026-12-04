@@ -135,3 +135,12 @@ Analiz: `hayvan-kanali/kanal/veri/beluga_analizi_2026-12-03.md`. Amaç: 5–13 s
 6. **Kitlenin dünyası:** konu avcısındaki GENÇ KİTLE ŞARTI; mümkünse sahne gencin hayatından (okul, telefon, kulaklık, oyun gecesi, kamp).
 7. **Binge köprüsü:** sabit yorumda ve açıklamanın ilk satırında bir sonraki/önceki Zack videosuna yönlendirme; Shorts "İlgili video" = aynı seriden bir video.
 8. **Ölçüm:** son_kontrol sonrası `ses olayı sayısı (ilk 10 sn / toplam)` ve `görüntü değişimi sayısı` teslim notuna yazılır.
+
+## İLK KARE KAPISI (4 Ara, zorunlu — hapşırık %31,2 dersi)
+Hapşırık (Beluga sesleri tam, ilk kare = burnunu tutan adam) izlemeye devam %31,2; aynı kitlede dil–direk (ilk kare = dil direğe yapışık) %52,1. Ses yoğunluğu anlamsız ilk kareyi kurtarmaz.
+1. İlk kare = videonun EN ÇARPICI SONUCU (yapışık dil, solucanlı kalp, şişmiş boyun), asla hazırlık/sebep sahnesi (burnunu tutmak, süpürge tutmak, oda içi).
+2. Yazı ve ses kapatılınca 0,5 sn'de "ne oluyor" anlaşılır; iki farklı anlama (ör. "kötü koku") açık değildir.
+3. Aydınlık ve kontrastlı; karanlık/dumanlı açılış yok.
+4. Güçlü duygu taşıyan yüz (dehşet, acı) ya da iğrenç/şaşırtıcı nesne yakın planı; mümkünse Karamel ya da hayvan da karede.
+5. Kapı: görsel denetçiye yazısız ilk kare gösterilir, "0,5 sn'de ne görüyorsun?" diye sorulur; cevap videonun konusunu söylemiyorsa RET. Bu kapı geçilmeden klip parası harcanmaz.
+6. Konu seçimi: sonucu tek karede şok edici gösterilemeyen konu Zack Shorts olmaz.
