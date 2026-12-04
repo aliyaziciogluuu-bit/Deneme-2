@@ -86,3 +86,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 
 ## 4 Ara gece — Yeni kanal A1 pilotu (koltuk skeçi, yayınsız)
 Karakter referansları 4 × nano-pro ≈0,6 $ · sahne görselleri 10 ≈1,5 $ · s2a yeniden 2 ≈0,3 $ · Kontext 3 ≈0,12 $ · Kling 10 klip 3,5 $ · ses ≈0,05 $ → **≈6,1 $**
+- A1 düzeltme (kanal sahibi: "köpeğin burnundan ne fırlıyor" — sünger okunmuyordu): Kontext 8 deneme ≈0,32 $ (başarısız) · nano-pro 5 sahne ≈0,75 $ · Kling 4 klip 1,4 $ → ≈2,5 $. **A1 toplam ≈8,6 $.**

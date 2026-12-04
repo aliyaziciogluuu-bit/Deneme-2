@@ -31,9 +31,10 @@
  },
  "004": {
   "yazi": "Tırmalama tahtası alsaydın, imzamı oraya atardım.",
-  "duyulan": "Tırmalama tahtası alsaydın imzamı oraya atardım.",
+  "duyulan": "Tırmalama tahtası alsaydın, imzamı oraya atardım.",
   "hata": 0,
-  "sure": 2.26,
-  "uygun": true
+  "sure": 2.88,
+  "uygun": true,
+  "tek_basina": true
  }
 }

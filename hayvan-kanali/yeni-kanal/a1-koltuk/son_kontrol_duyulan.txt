@@ -1,5 +1,5 @@
 000 fark=0 | Sahibim bilmesin ama koltuğu ben tırmaladım. || Sahibim bilmesin ama koltuğu ben tırmaladım.
 001 fark=0 | Anahtar sesi! Hemen melek moduna geçiyorum. || Anahtar sesi, hemen melek moduna geçiyorum.
-002 fark=0 | Süngeri burnunda kalan yakalanır. Kusura bakma Karamel. || Süngeri burnunda kalan yakalanır. Kusura bakma karamel.
+002 fark=0 | Ağzında koltuk parçası olan yakalanır. Kusura bakma Karamel. || Ağzında koltuk parçası olan yakalanır. Kusura bakma Karamel.
 003 fark=0 | Patilerimde koku bezleri var; tırmalayınca burası benim diye imza atıyorum. || Patilerimde koku bezleri var, tırmalayınca burası benim diye imza atıyorum.
-004 fark=1 | Tırmalama tahtası alsaydın, imzamı oraya atardım. || Tırmalama tahtası alsaydı imzamı oraya atardım. || large-v3: Tırmalama tahtası alsaydın imzamı oraya atardım.
+004 fark=0 | Tırmalama tahtası alsaydın, imzamı oraya atardım. || Tırmalama tahtası alsaydın imzamı oraya atardım.

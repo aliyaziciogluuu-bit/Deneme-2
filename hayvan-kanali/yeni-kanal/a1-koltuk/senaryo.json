@@ -110,14 +110,8 @@
      "sahne": "s7: Tarçın tırmalama tahtasında, arkada ağzında kumaşla Karamel · son kuyruk s8: Karamel kumaşı hapşırıp fırlatır",
      "sfx": [
       {
-       "ad": "freesound/cizik.mp3",
-       "t": 0.1,
-       "db": -25,
-       "sure": 0.8
-      },
-      {
        "ad": "freesound/mirlama.mp3",
-       "t": 2.05,
+       "t": 2.65,
        "db": -25,
        "sure": 0.8
       },
