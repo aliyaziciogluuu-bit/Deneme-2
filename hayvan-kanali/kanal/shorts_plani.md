@@ -130,3 +130,14 @@ Notlar: Kırlangıç yuva yüklemesinde onay penceresi "Video yayınlandı" dedi
 - 2 Aralık sabah: k6 kedi dili (Zack tarzı, kapak yazılı) YouTube'a yüklendi, 2 Ara 16:00 planlı; özel kapak görseli (yazılı ilk kare) yüklendi.
 - 2 Aralık: 'Bazı Yarasalar Kışı Uyuyarak Geçirir!' 2 Ara 20:00 → 3 Ara 16:00 (kanal sahibi Studio'dan; 19:00 arı ile 1 saat çakışması giderildi). 3 Ara: 12:00 karga s2, 16:00 yarasa kış, 18:00 kırlangıç uzun, 19:00 3D seri, 21:00 salyangoz parazit.
 - 3 Aralık: z1 çikolata (yeni açılışlı sürüm) kanal sahibi tarafından YouTube'a yüklendi, 4 Ara 16:00 planlı.
+
+## 3D "İçinden Bak" deneme sonucu (4 Ara, zamanlanmış değerlendirme)
+Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Windsor günlük YouTube kotası doldu, ek çekim yapılamadı. "Kalma" = engaged/views (izlemeye devam yaklaşığı).
+| Shorts | Görüntüleme | Kalma | Ort. izleme |
+|---|---|---|---|
+| Kertenkele tavandan düşmüyor (27 Kas, 3D yeni tempo) | 1.232 | %38 | %52 |
+| Baykuş başını çeviriyor (1 Ara, 3D yeni tempo) | 373 | %40 | %58 |
+| Örümcek ağı (29 Kas, ilk 3D) | düşük (son 4 günde 20) | — | — |
+| Aynı dönem diğer Shorts (2D) | 773–1.468 | %29–49 (ort. ≈%42) | %43–69 (ort. ≈%53) |
+| Eski 2D geko "Tavanda nasıl yürüyor" | — | Studio izlemeye devam %18 | — |
+**Karar:** İçinden Bak 3D, 2D ortalamasından belirgin yüksek DEĞİL (kalma ≈ aynı, ort. izleme biraz yüksek). Ayrı "İçinden Bak" serisi büyütülmüyor; uzun videolara 3D bölüm eklenmiyor. 3D zaten Zack kalıbında (gerçekçi CGI + karakter) sürüyor: kedi dili %51,4, dil–direk %52,1 izlemeye devam — İçinden Bak ve 2Dden iyi ama tavanı kıran %60–70 değil. B kademesi (insan anlatıcı/gerçek görüntü) şimdilik açılmıyor; önce 6 Ara z8 Beluga açılışı testi.
