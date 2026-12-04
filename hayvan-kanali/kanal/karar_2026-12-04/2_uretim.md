@@ -1,0 +1,9 @@
+# Üretim müdürü raporu (4 Ara) — özet
+Sistem: disk 4,8 GB (kural ≥5; derleme kurgusu 10–11 GB ister → önce temizlik, hedef ≥12 GB; silme kanal sahibi onayıyla). Replicate tahmini kalan 28–33 $ (ekrandan teyit).
+Maliyet/kapasite: (1) skeç 4,5–6 $ (RET'li 7–8), derleme 6–10 $; haftada 3. (2) İngilizce 4,5–6 $ (nano-pro 8–9); haftada 3–4. (3) paralel: toplam 3–4/hafta bölünür, ikisi de kritik kütleye ulaşmaz → önerilmez. (4) Avlu hazır kuyruk, öğretmez.
+(1) yeni işler: kedi karakter referansı (~0,5–1 $); iki hayvanlı sahnede Kling riski (end_image zorunlu, Veo yok); ilk kare = en komik an, klip parasından önce yazısız 0,5 sn testi; YPP "aynı durum aynı son" yasağı → her skeçte farklı olay ve son (metin editörüne bölüm farkı kontrolü); derleme yatay bağlayıcı sahneler ister (~5–8 $), 6 skeç stoğundan sonra (16–18 Ara); metin_kontrol skeç kipi; Puck ses sürer.
+(2) engeller: seslendir_bulut.py ve son_kontrol.py Türkçeye sabit (Whisper language="tr", Türkçe sayı/okunuş), ~2–3 sa iş; asıl risk denetim körlüğü (kanal sahibi yargılayamaz); "videoda İngilizce yazı yok" kuralı istisna ister; konu avcısı Türkçe veriye kurulu.
+Tavsiye: Seçenek 1 daraltılmış — yeni TR kanalda haftada 3 skeç, derleme 16–18 Ara'dan sonra; Avlu kuyruğu aynen sürer; İngilizce 14 gün sonra veriyle yeniden. Şüphe: komik an tek karede okunmalı.
+14 gün takvimi: 4 Ara temizlik + kedi kartı + 4 skeç fikri; 5 Ara S1–S3 senaryo + kedi referansı; 6–7 Ara görseller + ilk kare kapısı; 9 Ara 10:07 Windsor okuması sonrası klip parası; yayın 11, 13, 15, 17 Ara akşam; 18 Ara ilk 3 videonun 72 sa kararı + derleme taslağı. ~30–40 $.
+Fikir: dilden bağımsız skeç (anlatıcı yalnız kanca + son cümle, gerisi görüntü/efekt) → dil kararı ertelenir, dublaj/çok dilli ses izi ucuz.
+Ders: yeni biçimde klip parasından önce yazısız ilk kare testi; disk/bakiye üretimden önce yazılı doğrulanır.
