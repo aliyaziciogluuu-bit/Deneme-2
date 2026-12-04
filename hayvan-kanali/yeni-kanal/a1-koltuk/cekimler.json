@@ -68,12 +68,8 @@
      "klip": "s7a"
     },
     {
-     "gorsel": "s8a",
-     "klip": "s8a",
-     "kt": [
-      0.3,
-      2.65
-     ]
+     "gorsel": "s8_bas",
+     "klip": "s8d"
     }
    ]
   }
