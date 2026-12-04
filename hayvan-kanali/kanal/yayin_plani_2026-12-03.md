@@ -89,3 +89,4 @@ Sabit yorumlar yayın günü kanal sahibince (metin: deneme-3d/<klasör>/senaryo
 - Kene (z3, eski kurallar) → 6 Ara 16:00'dan **9 Ara 16:00**'ya (Studio planlama değişikliği; silme/yeniden yükleme yok).
 - Gerekçe: dil–direk izlemeye devam %52,1 ≈ kedi dili %51,4 → eski kalıbın ölçüsü elde; Beluga etkisini 4 gün erken ölçmek.
 - Güncel sıra: 4 Ara karbonmonoksit · 5 Ara fare · **6 Ara z8 hapşırık** · 7 Ara kalp kurdu · 8 Ara çikolata · 9 Ara kene (hepsi 16:00).
+- UYGULANDI (4 Ara sabah, kanal sahibi telefondan): kene 9 Ara 16:00'ya taşındı, z8 hapşırık yüklendi ve 6 Ara 16:00'ya planlandı.
