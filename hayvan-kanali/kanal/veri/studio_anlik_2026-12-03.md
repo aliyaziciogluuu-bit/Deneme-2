@@ -21,3 +21,8 @@
 - **İzlemeye devam %52,1 / izlemeden geçti %47,9** (yayından ~4,7 sa sonra). Kedi dili %51,4 idi → yeni kurallar (kısa c1, bekleme sözü) kalmayı DEĞİŞTİRMEDİ; ortalama izleme %66,4 → %70,8 arttı (gövde iyileşti).
 - Hype 0. Elde tutma eğrisi 2 gün sonra.
 - Teşhis: darboğaz ilk 1 saniye (ilk kare + ilk ses). z8 (Beluga açılışı: hareketli şok yakın plan, t=0'dan itibaren yoğun ses) bunu ölçen ilk video.
+
+## 4 Ara 08:23
+- Kanal: 423 abone; son 28 gün 28,1 B görüntüleme, 327 saat.
+- Dil–direk: **410 / ilk 11 sa 54 dk** (01:09'da 386 → gece boyunca yalnız +24), ort. izleme %72,5 (yeşil ok), 5 beğeni, 1 yorum, sıralama **9/10**.
+- Yorum: YouTube ~400 kişilik ilk test dağıtımından sonra itmeyi durdurdu. Gövde tutması iyi (%72,5) ama kalma %52 test eşiğini geçmiyor → darboğaz kesin olarak ilk saniye. z8 (6 Ara) Beluga açılışı bunu ölçecek.
