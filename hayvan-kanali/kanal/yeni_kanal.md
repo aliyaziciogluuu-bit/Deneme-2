@@ -26,3 +26,14 @@ Kendi verimiz (rakip_icerik_analizi 2.029 Türkçe Shorts, kucuk_kanal_analizi, 
 - Küçük kanalda en istikrarlı: tekrar eden karakter + mizah (Konuşun Hayvanlar ~32 B abone, 36 Mn). Görsel an ilk karede (Bir pati: neon göz 65 Mn).
 - İnsan sağlığı "sakın yapma" çerçevesi Türkçe veride doğrulanmış değil; bizdeki 2 deneme %52 ve %31.
 Öneri (kanal sahibine sunuldu): A) Evcil hayvan + karakter (Karamel köpek + bir kedi karakteri, kedi/köpek sırları, hafif espri, Zack 3D) — ÖNERİ; B) "kurtulma şansın?" senaryo serisi; C) Sakın Yapma (vücut/ev). Ad önerileri seçilen yöne göre yenilenecek.
+
+## 4 Ara — kanal sahibi: "sadece hayvan değil, geniş düşün; para, büyüme, algoritmayı kırmak"
+Web taraması (4 Ara):
+- Türkiye Shorts RPM ≈ 0,024 $/1.000 (AIR Media-Tech) → 1 Mn Türkçe Shorts ≈ 24 $. Türkiye uzun video RPM ≈ 0,17 $ (Dynamoi). Türkçe Shorts para değil, büyüme aracı.
+- YPP 1 Şub 2027'den: 1.000 abone + 8.000 sa ya da 90 günde 20 Mn Shorts (ikincil haberler; resmi blog açılamadı). 500 abone kademesi aynı.
+- Tutma: hikâye/anlatı biçimi listelere göre belirgin yüksek (satıcı blogları, yön gösterici). Temmuz 2025 "özgün olmayan / seri üretim" politikası şablon AI kanallarına risk.
+- Kendi araştırmamız (ai_dizi_kanallari_2026-12-02): diyalogsuz karakter Shorts dil engeli olmadan küresel (Bandar Apna Dost ~2,7 M abone, FUNTASTIC kedi maceraları ~600 B; doğrulanmadı). Konuşun Hayvanlar (Türkçe AI konuşan hayvan komedisi) 36 Mn.
+Öneri (kanal sahibine sunuldu):
+1. ÖNERİ — Sözsüz karakter hikâyeleri: Karamel (+ kedi) ile 20–40 sn komik/duygusal mini hikâye, Zack 3D kalitesi, müzik + efekt, yazı yok/az. Küresel kitle (RPM Türkiye'nin birkaç katı), AI ses sorunu yok, hikâye = tutma. Risk: "AI slop" algısı → özgün karakter, gerçek hikâye kurgusu, günde en çok 1.
+2. Türkçe konuşan hayvan komedisi: Türk mizahı, hızlı büyüme; para düşük (TR RPM).
+3. Bilgi (mevcut yol): kanıtlanmış en zayıf algoritma sinyali.
