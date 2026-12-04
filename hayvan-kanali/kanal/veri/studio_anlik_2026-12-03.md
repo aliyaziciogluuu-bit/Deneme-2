@@ -77,3 +77,9 @@
 - Sobalı oda (z4): **84 / 1 sa 31 dk**, 8/10 (hapşırık aynı sürede 31) — ilk karede Karamel var ama karanlık.
 - Hapşırık: 151 / 5 sa 32 dk, 2 beğeni.
 - Yorum: izlemeye devam oranı saatler içinde YouTube doğru kitleyi buldukça yükseliyor; ilk 5 saatlik oran yanıltıcı. "%60 itişi açar" hipotezi ilk kez doğrudan gözlendi (tek video, 72 sa okuması 6 Ara ~20:30).
+
+## 4 Ara 20:24–21:20
+- **Dil–direk: ilk gün 867 (21:19'da 871)**, ort. izleme %75,3 (yeşil ok), 13 beğeni, 7/10; 20:24'te 799 / 23 sa 53 dk. **İzlemeye devam %65,0** (21:20), ort. izleme süresi 0:19 (26 sn video). Seyir: %52,1 (4,7 sa) → %59,4 (19 sa) → %61,1 (21 sa) → %65,0 (~25 sa).
+- **Hapşırık: 327 / 9 sa 20 dk** (4 sa'de 107 → hızlanıyor), ort. izleme %62,7 (yeşil), 7 beğeni. 84 dk'daki %31,2 / 31 görüntülemeye dayanan "ilk kare başarısız" hükmü erkendi; Etkileşim yeniden istenecek.
+- Sobalı oda (z4): 128 / 5 sa 19 dk, ort. izleme %51,2, 10/10.
+- Ders (ikinci kez aynı gün): ilk saatlerin izlemeye devam oranı ve hızı güvenilmez; 24 ve 72 sa okuması esas.
