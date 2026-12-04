@@ -52,3 +52,9 @@
 - Dil–direk aynı kitlede %52,1 → fark kitleden değil, **videonun ilk saniyesinden**. Beluga sesleri (≈12 olay/10 sn) anlamsız ilk kareyi kurtarmadı.
 - İlk kare sayfası: kanal/veri/ilkkareler_2026-12-04.jpg. Güçlü: dil–direk (dil direkte), kalp kurdu (solucanlı kalp), çikolata (köpek ağzında çikolata), kene (şaşkın yüz + kene). Zayıf: **hapşırık (burnunu tutan adam = "kötü koku")**, **karbonmonoksit (karanlık, belirsiz duman)**, **fare (yüzsüz süpürge yakın planı)**. Karbonmonoksit (bugün 16:00) ve fare (5 Ara) de düşük çıkarsa teşhis kesinleşir; planlı videolar değiştirilmez.
 - Sonuç: akşamki "≤%55 → yeni kanal" kuralı bu sonuç için geçerli değil; düşüş kitleden değil ilk kareden. Önce ilk kare kapısı.
+
+## 4 Ara ~13:40 — kanal sahibi: "dil–direk de düşük, sadece ~420"
+- Doğru: dil–direk %52,1 ile de ~420'de durdu → güçlü ilk kare gerekli ama yeterli değil (13:24 yorumum fazla kesindi).
+- Organik hız düşüyor: geko (3D, Kas sonu) 76 dk'da 771 · kedi dili (2 Ara) 3 sa 16 dk'da 1,1 B · dil–direk (3 Ara) 4 sa 39 dk'da 386 · hapşırık (4 Ara) 84 dk'da 31.
+- Kitle: 423 abonenin ~360'ı tanıtım abonesi (27 Kas sonu: 360 abone), izlemiyor ve 1.000 şartına sayılmıyor; 27 Kas Gelir sekmesi geçerli izlenme 8 sa / 3.000 (292 sa'nin neredeyse tamamı tanıtımdan). → Yeni kanala geçişte kaybedilecek "şarta sayılan" ilerleme çok küçük.
+- Öneri: yeni temiz kanal + İLK KARE KAPISI + günde 1 akşam Zack; Avlu planlı kuyruğuyla sürer (silme yok). Doğrulama için Gelir sekmesi ekranı istendi.
