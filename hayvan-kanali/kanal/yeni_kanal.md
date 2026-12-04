@@ -56,3 +56,10 @@ Patron cevabı: bütün Türkçe seçeneklerde para sütunu 2/10 (TR Shorts RPM 
 Yükseltme yolları sunuldu:
 - (d+) Türkçe evcil hayvan skeçleri + tekrar eden seri adı + haftalık 3–5 dk uzun derleme (TR uzun RPM ≈0,17 $, 7 kat) + evcil hayvan markaları sponsorluğu (mama/kum/pet shop; oran verisi yok, doğrulanmadı) → tahmini ≈33–35.
 - İngilizce Zack kanalı (daha önce reddedildi; veriyle yeniden soruldu): ABD Shorts RPM 0,328 $ (TR'nin ~14 katı), aynı üretim hattı, İngilizce TTS daha doğal; rekabet çok yüksek, kanal sahibi içeriği dil yüzünden yargılayamaz → tahmini ≈31–34, para sütunu 7.
+
+## 4 Ara — KANAL SAHİBİ KARARI: 4 soruya da EVET
+1. Yeni anonim Türkçe kanal (Karamel + kedi skeçleri, dilden bağımsız tasarım) açılacak.
+2. Disk temizliği onaylandı → uygulandı: teslim/ altındaki eski kopyalar (z8 hariç, asılları proje klasörlerinde) ve scratchpad'deki 10 MB+ geçici kare klasörleri silindi; boş yer 4,8 → 7,2 GB.
+3. 25 Ara'da koşul tutarsa İngilizce pilot (3 video, ≤20 $) kendiliğinden açılır.
+4. İngilizce pilotta bağımsız denetçi raporu esas alınır.
+ŞART (kanal sahibi): "Kanalı açmadan önce eski hataları yapmamak için tekrar tekrar değerlendirip açmak istiyorum; sonucun yine hüsran olması beni çok üzer." → Açılış kapısı: ön-mortem + hatalar listesinden açılış kontrol listesi + yayın öncesi stok ve test; kapı geçilmeden kanal açılmaz.
