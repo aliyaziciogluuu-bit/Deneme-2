@@ -26,3 +26,9 @@
 - Kanal: 423 abone; son 28 gün 28,1 B görüntüleme, 327 saat.
 - Dil–direk: **410 / ilk 11 sa 54 dk** (01:09'da 386 → gece boyunca yalnız +24), ort. izleme %72,5 (yeşil ok), 5 beğeni, 1 yorum, sıralama **9/10**.
 - Yorum: YouTube ~400 kişilik ilk test dağıtımından sonra itmeyi durdurdu. Gövde tutması iyi (%72,5) ama kalma %52 test eşiğini geçmiyor → darboğaz kesin olarak ilk saniye. z8 (6 Ara) Beluga açılışı bunu ölçecek.
+
+## 4 Ara 12:23 — Hapşırık (z8, ilk Beluga açılışı) yayında
+- Hapşırık: **11 / ilk 24 dk**, 0 beğeni, 1 yorum (sabit yorum); ort. izleme henüz yok.
+- Kıyas: dil–direk ilk 24 dk'da 39 almıştı (akşam ~20:30 yayını). Hapşırık 12:00 hafta içi öğle (okul/iş saati) → kitle küçük, ama başlangıç yine de zayıf.
+- Dil–direk: **467 / 15 sa 54 dk** (08:23'te 410 → sabah +57, ufak canlanma).
+- Karar ölçüsü: hız değil izlemeye devam. 14:00 ve 16:00 sayıları + akşam Etkileşim ekranı beklenecek. 16:00'da <100 ve izlemeye devam ≤%52 ise Beluga açılışı tek başına çözüm değil → sıradaki test: konu/kapak (hayvan ve Karamel öndeyken insan sağlığı konusu kanal kitlesine uymayabilir).
