@@ -4,16 +4,16 @@
    "n": 1,
    "gorseller": [
     {
+     "gorsel": "s1a",
+     "klip": "s1a"
+    },
+    {
      "gorsel": "s1b",
      "klip": "s1b",
      "kt": [
       0,
       2.0
      ]
-    },
-    {
-     "gorsel": "s1a",
-     "klip": "s1a"
     }
    ]
   },
