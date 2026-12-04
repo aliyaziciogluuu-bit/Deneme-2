@@ -18,3 +18,11 @@ Kimlik: Zack tarzı 3D, Karamel (kanalın kendi karakteri) maskot; konu yalnız 
 1. Kulağına pamuklu çubuk sokma — ilk kare: kulak kanalında itilmiş kir tıkacı yakın planı.
 2. Köpeğini sıcak arabada bırakma — ilk kare: buğulu camın ardında dili dışarıda soluyan Karamel, güneş.
 3. Lensle uyuma — ilk kare: kızarmış göz yakın planı (lens + enfeksiyon).
+
+## 4 Ara — kanal sahibi: "içerikten emin değilim, hangi kitle, en çok ne izlenir?"
+Kendi verimiz (rakip_icerik_analizi 2.029 Türkçe Shorts, kucuk_kanal_analizi, rakip_2026-11-30):
+- Konu gücü (kanal etkisinden arındırılmış): çiftlik 2,23 · kedi 1,17 · köpek 1,15 · yılan 0,92 · böcek 0,91 · kuş 0,78. Kedi+köpek 504 videonun %14–19'u 1 Mn üstü.
+- Çerçeve: "Size söylemeyeceği sırlar" (12 Mn), "…kurtulma şansın?" (Teoxus, Haz 2026'da açıldı, 24 Shorts'ta 10 tane 1 Mn+), evcil hayvan sıralaması (YaVuZ 48,7 Mn/30 gün), "ne olur?" ürperti.
+- Küçük kanalda en istikrarlı: tekrar eden karakter + mizah (Konuşun Hayvanlar ~32 B abone, 36 Mn). Görsel an ilk karede (Bir pati: neon göz 65 Mn).
+- İnsan sağlığı "sakın yapma" çerçevesi Türkçe veride doğrulanmış değil; bizdeki 2 deneme %52 ve %31.
+Öneri (kanal sahibine sunuldu): A) Evcil hayvan + karakter (Karamel köpek + bir kedi karakteri, kedi/köpek sırları, hafif espri, Zack 3D) — ÖNERİ; B) "kurtulma şansın?" senaryo serisi; C) Sakın Yapma (vücut/ev). Ad önerileri seçilen yöne göre yenilenecek.
