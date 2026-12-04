@@ -84,3 +84,11 @@ Ek öneriler:
 - Konsept: her video evcil hayvanın sahibinden sakladığı bir sır/itiraf; anlatıcı hayvanın ağzından açılış ("Sahibim bilmesin ama…") ve kapanış cümlesi; ilk kare = suçüstü anı (komik sonuç). Karakterler: Karamel (köpek) + Tarçın (kedi). Ton: yetişkin/genç ev mizahı, çocuk içeriği değil.
 - Kapı madde 1: ad seçildi; tutamak müsaitliği kanal oluşturulurken görülecek (yedek: @sahibimbilmesintv, @sahibimbilmesin.tr).
 - Öneri: tutamağı kaybetmemek için kanal hemen oluşturulsun, boş kalsın; video kapı geçilmeden yüklenmez.
+
+## 4 Ara akşam — kanal sahibi: "Bu konudan emin miyiz, başka konu olmaz mı?"
+Dürüst durum: evcil hayvan skeçi rakip verisine dayanıyor; konuşmalı Türkçe pet skeç kanalının büyüdüğüne dair kanıt yok, kendi ölçümümüz yok. Bugün yeni veri: kanalın %60'ı geçen tek Shorts'u dil–direk (Zack tarzı "sakın yapma" gizli tehlike, insan + Karamel, sonuç gösteren ilk kare) → 21 sa %61,1, ikinci itiş.
+Bedava test zaten yayında: Avlu'da 4–9 Ara Zack videoları (sobalı oda 4 Ara, fare 5, kurbağa/kırlangıç eski tarz, kalp kurdu 7, çikolata 8, kene 9).
+KARAR ÖNERİSİ: yeni kanalın konusu 10 Ara'da veriyle seçilir.
+- A "Sahibim Bilmesin" (evcil hayvan itiraf skeçi) — rakip verisi destekli.
+- B "Sakın Yapma" tarzı gizli tehlike (Zack, ilk kare kapısıyla) — kendi verimizdeki tek %60+ video.
+Ölçüt (72 sa okuması): dil–direk ve 4–9 Ara Zack videolarından en az 2'si daha izlemeye devam ≥%58 → B; değilse A. Kanal oluşturma ve ücretli üretim 10 Ara'ya kadar bekler; iki yön için ücretsiz hazırlık (fikir, senaryo taslağı, karakter kartı) sürer. Açılış tarihi gerekirse 15 Ara'ya kayar; 25 Ara kararı korunur ya da 27 Ara'ya kayar.
