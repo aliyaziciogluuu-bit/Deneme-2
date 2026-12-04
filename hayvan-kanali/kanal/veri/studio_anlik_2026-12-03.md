@@ -71,3 +71,9 @@
 - Gerçek zamanlı son 60 dk: **dil–direk 55**, hapşırık 28, karasinek 22, karga taş 9, kırlangıç 4, diğerleri ≤2.
 - **Dil–direk Etkileşim (~19 sa): izlemeye devam %59,4** (4,7 sa'de %52,1 idi), grafik ~300'de; ~14. saatten sonra yeniden yükseliyor → ikinci itiş başladı.
 - Ders (karar disiplini doğrulandı): 4,7 sa ve 11 sa okumalarıyla "dil–direk durdu" dendi; 19. saatte oran %59,4'e çıktı ve video yeniden itiliyor. Kararlar 72 sa okumasıyla verilir. Bu sinyal "kitle tavanı" hipotezini zayıflatıyor, "izlemeye devam ~%60 itişi açar" hipotezini güçlendiriyor; Avlu ölçümü (5–9 Ara) bu yüzden önemli. Yeni kanal hazırlığı planlandığı gibi sürer, yön değişikliği yok (tek video).
+
+## 4 Ara 17:31–17:32
+- **Dil–direk: 636 / 21 sa 02 dk** (15:54'te 467 → 5 sa'de +169), aktif izlenme 334, 7 beğeni. **İzlemeye devam %61,1** (4,7 sa %52,1 → 19 sa %59,4 → 21 sa %61,1). Kanal tarihinde %60'ı geçen İLK Shorts; grafik ikinci itişte dik yükseliyor.
+- Sobalı oda (z4): **84 / 1 sa 31 dk**, 8/10 (hapşırık aynı sürede 31) — ilk karede Karamel var ama karanlık.
+- Hapşırık: 151 / 5 sa 32 dk, 2 beğeni.
+- Yorum: izlemeye devam oranı saatler içinde YouTube doğru kitleyi buldukça yükseliyor; ilk 5 saatlik oran yanıltıcı. "%60 itişi açar" hipotezi ilk kez doğrudan gözlendi (tek video, 72 sa okuması 6 Ara ~20:30).
