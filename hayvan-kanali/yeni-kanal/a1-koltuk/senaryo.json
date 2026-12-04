@@ -19,7 +19,7 @@
  ],
  "muzik": "lyria_merak",
  "ilk_kare": "Aydınlık salon: Tarçın parçalanmış koltuk kolunun üstünde, pençesinde kumaş iplikleri, gözler kocaman kameraya; kapak SAHİBİM / BİLMESİN",
- "kapsam": "Tek bilgi: kedi patilerinde koku bezleri var; tırmalama koku ve görsel iz bırakır (işaretleme), tırnak bakımı ve gerinme; tırmalama tahtası önerilir. 'Pati yastıkları' yerine 'patilerimde' (bezler parmak arası/pati yastığı bölgesinde). Hayvan acı/korku/ceza yok: Karamel suçlanmış gibi görünür ama azarlanmaz, sahip yalnız bakar. Son: sessiz espri, Karamel süngeri hapşırır.",
+ "kapsam": "Tek bilgi: kedi patilerinde koku bezleri var; tırmalama koku ve görsel iz bırakır (işaretleme), tırnak bakımı ve gerinme; tırmalama tahtası önerilir. 'Pati yastıkları' yerine 'patilerimde' (bezler parmak arası/pati yastığı bölgesinde). Hayvan acı/korku/ceza yok: Karamel suçlanmış gibi görünür ama azarlanmaz, sahip yalnız bakar. Son: sessiz espri, Karamel ağzındaki koltuk parçasını hapşırıp fırlatır. | 4 Ara kanal sahibi: 'köpeğin burnundan ne fırlıyor' → sarı sünger okunmuyordu; delil ağızda bej koltuk kumaşı + beyaz dolgu oldu.",
  "sahneler": [
   {
    "ad": "İtiraf",
@@ -62,9 +62,9 @@
      ]
     },
     {
-     "yazi": "Süngeri burnunda kalan yakalanır. Kusura bakma Karamel.",
+     "yazi": "Ağzında koltuk parçası olan yakalanır. Kusura bakma Karamel.",
      "sonra_bekle": 0.9,
-     "sahne": "s3: terlikler girer, Karamel'in burnunda sünger · s4: sahip (yüzsüz) Karamel'e bakar, Karamel Tarçın'a döner · s5: Tarçın ıslık çalar gibi başka yere bakar",
+     "sahne": "s3: terlikler girer, Karamel'in ağzında koltuk kumaşı + dolgu · s4: sahip (yüzsüz) Karamel'e bakar, Karamel Tarçın'a döner · s5: Tarçın ıslık çalar gibi başka yere bakar",
      "sfx": [
       {
        "ad": "freesound/gerilim.mp3",
@@ -107,7 +107,7 @@
     {
      "yazi": "Tırmalama tahtası alsaydın, imzamı oraya atardım.",
      "dayanak": "ASPCA / ICC: tırmalama tahtası önerisi",
-     "sahne": "s7: Tarçın tırmalama tahtasında keyifli, arkada süngerli Karamel · son kuyruk s8: Karamel süngeri hapşırır",
+     "sahne": "s7: Tarçın tırmalama tahtasında, arkada ağzında kumaşla Karamel · son kuyruk s8: Karamel kumaşı hapşırıp fırlatır",
      "sfx": [
       {
        "ad": "freesound/cizik.mp3",

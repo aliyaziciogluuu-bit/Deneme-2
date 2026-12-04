@@ -15,11 +15,12 @@
   "tek_basina": true
  },
  "002": {
-  "yazi": "Süngeri burnunda kalan yakalanır. Kusura bakma Karamel.",
-  "duyulan": "Süngeri burnunda kalan yakalanır. Kusura bakma karamel.",
+  "yazi": "Ağzında koltuk parçası olan yakalanır. Kusura bakma Karamel.",
+  "duyulan": "Ağzında koltuk parçası olan yakalanır. Kusura bakma Karamel.",
   "hata": 0,
   "sure": 3.42,
-  "uygun": true
+  "uygun": true,
+  "tek_basina": true
  },
  "003": {
   "yazi": "Patilerimde koku bezleri var; tırmalayınca burası benim diye imza atıyorum.",
