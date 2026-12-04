@@ -71,3 +71,11 @@ Yeni ad önerileri (müsaitlik YouTube'da görülecek):
 2. Kuyruk Davası (@kuyrukdavasi) — kedi–köpek çekişmesi, "dava" mizahı.
 3. Kedi Köpek Meselesi (@kedikopekmeselesi) — net, arama dostu.
 4. Patili Dedikodu (@patilidedikodu) — esprili; biraz hafif.
+
+## 4 Ara — kanal sahibi: "başka ilgi çekici ad önerin var mı?"
+Ek öneriler:
+- **Sahibim Bilmesin** (@sahibimbilmesin) — YENİ ÖNERİ: evcil hayvanın "itirafları/sırları"; merak kancası; rakip verisinde en güçlü kalıp "…Size Söylemeyeceği Sırlar" (kanal ortancasının 5,46 katı) ile aynı duygu; anlatıcının açılış/kapanış cümlesi hayvanın ağzından itiraf olur.
+- Kedinin İç Sesi (@kedinicsesi) — anlatıcı = kedinin iç sesi; tanıdık ev mizahı; köpeği adda dışlıyor.
+- Kedi Mantığı (@kedimantigi) — kısa, esprili.
+- Patili Mahkeme (@patilimahkeme) — kedi–köpek davası, her skeç bir "dava".
+- (önceki) Evin Patronu, Kuyruk Davası, Kedi Köpek Meselesi, Patili Dedikodu.
