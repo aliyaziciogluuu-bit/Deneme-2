@@ -39,3 +39,10 @@
 - Karar bu akşam hapşırık Etkileşim ekranına göre:
   - izlemeye devam ≥ %60 → sorun ilk saniyeydi; Avlu'da Beluga standart.
   - ≤ %55 → z9'dan itibaren yeni Zack videoları yeni, temiz kanalda denenir (kanal sahibi kendi hesabından açar); Avlu kendi takvimiyle sürer; aynı video iki kanala yüklenmez.
+
+## 4 Ara 13:21 — Hapşırık 1 sa 22 dk
+- **31 görüntüleme, sıralama 10/10 (son 10 videonun en kötüsü)**, 0 beğeni. Kanal 28 gün: 31,4 B / 337 sa.
+- Dil–direk: 16 sa 52 dk (sayı ekranda görünmüyor).
+- Öz eleştiri: "barajı geçecek" beklentisi tutmadı; yalnız kitleyle açıklanamaz (aynı kitleye dil–direk 3 kat hızlı başladı).
+- En güçlü somut şüpheli: **ilk kare**. Dil–direk ilk karesi sonucu gösteriyordu (dil direğe yapışık, köpek yanında → 0,5 sn'de anlaşılıyor). Hapşırık ilk karesi hazırlığı gösteriyor (burnunu tutan adam → "kötü koku" gibi okunuyor; görsel denetimde s1a bu yüzden bir kez RET almıştı). Şok (boyun, yutkunma) 4–8. sn'de geliyor; Beluga sesleri ilk karenin anlamsızlığını kurtarmadı. Ayrıca hayvan yok, öğle saati.
+- Doğrulama: Etkileşim > İzlemeye devam şimdi okunabilirse — düşükse ilk kare teşhisi kesinleşir; normal (≥%52) ama görüntüleme azsa sorun YouTube'un gösterim sayısı (konu/kanal uyumu).
