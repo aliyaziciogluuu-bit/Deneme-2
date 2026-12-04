@@ -112,14 +112,14 @@
       {
        "ad": "freesound/cizik.mp3",
        "t": 0.1,
-       "db": -21,
-       "sure": 1.2
+       "db": -25,
+       "sure": 0.8
       },
       {
        "ad": "freesound/mirlama.mp3",
-       "t": 0.6,
-       "db": -23,
-       "sure": 1.3
+       "t": 2.05,
+       "db": -25,
+       "sure": 0.8
       },
       {
        "ad": "freesound/kopek_hapsirik.mp3",

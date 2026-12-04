@@ -101,3 +101,4 @@ Karar: kanal şimdi açılır (ad ve tanıtıcı kapılmasın, ayarlar hazır ol
 - 10 Ara'da B çıkarsa ad değiştirilebilir (ad ve tanıtıcı sonradan değişebilir).
 - **4 Ara 22:19: kanal açıldı** → youtube.com/@SahibimBilmesin (tanıtıcı istenen haliyle alındı). Sırada: Studio ayarları (kitle, ülke, yükleme varsayılanları). Yükleme yok.
 - 4 Ara 22:30: Studio ayarları telefondan yapılamadı → PC'den yapılacak. **Açılış kapısına eklendi: ayarlar (kitle "çocuklar için değil", ülke, yükleme varsayılanları) yapılmadan ilk yükleme yok.**
+- **4 Ara gece: A1 pilotu üretildi** (yeni-kanal/a1-koltuk/pilot_a1_koltuk.mp4, 20,4 sn, ≈6,1 $). Yeni karakterler: Tarçın (turuncu tekir) + Karamel (corgi melezi; Avlu Karamel'inden farklı). Bilgi kontrol ONAY, görsel denetçi 8 KABUL + 2 düzeltme, son kontrol 14/14. İlk kare testi A (s1a, denetçi önerisi) / B (s1b) kanal sahibinde; 3 kişi izleyici testi bekleniyor.

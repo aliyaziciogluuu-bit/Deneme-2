@@ -83,3 +83,6 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 3 Ara akşam: Tezgâh TV projesi kanal sahibince iptal edildi; Tezgâh harcaması durdu, Aralık bütçesinin ($100) kalanı yalnız Avludaki Komşular'ın. Tezgâh araç düzeltmeleri (klip başına olumsuz istem, ara_cumle, dizi beyan/imza) a019b7c ile alındı; varsayılan davranış değişmedi.
 - 3 Aralık: z8-hapsirik-tutma: nano-banana-pro 2K 18 görsel (16 + s1a 2 tekrar) ≈ 2,7 $ (fiyat tahmini) + Kling 14 klip 4,90 $ + seslendirme (7 cümle + ~6 tekrar) → tahmini ≈ 8 $.
 - 4 Aralık: Aralık harcaması tahmini ≈70 $ (53,97 + z7 ≈8,5 + z8 ≈8). KARAR (kanal sahibi, yeni kanal/strateji değerlendirmesi sırasında): **"Bu sınır içinde kalma"** → 100 $ tavanı yeni strateji için bağlayıcı değil. Kurallar sürüyor: ücretli tanıtım yok; para harcayan her komut maliyeti gösterir; büyük harcamadan önce Replicate bakiyesi kontrol edilir, harcamalar bu dosyaya yazılır.
+
+## 4 Ara gece — Yeni kanal A1 pilotu (koltuk skeçi, yayınsız)
+Karakter referansları 4 × nano-pro ≈0,6 $ · sahne görselleri 10 ≈1,5 $ · s2a yeniden 2 ≈0,3 $ · Kontext 3 ≈0,12 $ · Kling 10 klip 3,5 $ · ses ≈0,05 $ → **≈6,1 $**
