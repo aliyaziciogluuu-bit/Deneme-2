@@ -37,3 +37,16 @@ Web taraması (4 Ara):
 1. ÖNERİ — Sözsüz karakter hikâyeleri: Karamel (+ kedi) ile 20–40 sn komik/duygusal mini hikâye, Zack 3D kalitesi, müzik + efekt, yazı yok/az. Küresel kitle (RPM Türkiye'nin birkaç katı), AI ses sorunu yok, hikâye = tutma. Risk: "AI slop" algısı → özgün karakter, gerçek hikâye kurgusu, günde en çok 1.
 2. Türkçe konuşan hayvan komedisi: Türk mizahı, hızlı büyüme; para düşük (TR RPM).
 3. Bilgi (mevcut yol): kanıtlanmış en zayıf algoritma sinyali.
+
+## 4 Ara — "zincir kıran" (sözsüz karakter hikâyeleri) değerlendirmesi: araştırmacı + bağımsız eleştirmen
+Araştırmacı (resmî YouTube sayfaları + ikincil haber):
+- Talep var: Bandar Apna Dost ~4 M abone, ~2,8 milyar; ama büyük AI kedi/hayvan kanallarının çoğu Ocak 2026 temizliğinde silindi/boşaltıldı (Super Cat League ~4 M, Three Minutes Wisdom 2 milyar; FUNTASTIC görünür arşivi 3,1 M'ye inmiş).
+- Politika (YPP, Tem 2025/Tem 2026): "aynı karakter, aynı durum, aynı son", "tehlikedeki hayvan serileri", "duygu sömürüsü formülü", "kopuk AI klipleri" para kazanamaz; izinli: özgün karakter + tutarlı hikâye, her bölüm farklı sonuç.
+- Shorts RPM (AIR): ABD 0,328 $ · İngiltere 0,166 · Almanya 0,163 · Brezilya 0,045 · Türkiye 0,024 · Hindistan 0,008. Sözsüz küresel karışım ≈ 0,06 $ (Bandar sağlaması ≈0,04). 1 Şub 2027'den Shorts geliri için 90 günde 10 Mn (resmî).
+- Köpek ağırlıklı büyük sözsüz AI kanal yok (boşluk ya da zayıf talep).
+Eleştirmen:
+- Ölçülen darboğaz ilk saniye; sözsüz hikâye kurulumla başlar, kapak yazısı ve t=0 anlatıcı gider → kötüleştirir. "Yapay ses" sorunu ölçülmemiş (aynı sesle %52 ve %31).
+- Üretim ≈2 kat (9–15 $/video, 20–30 klip), sözsüz kurgu için video.py yeniden mühendislik; çocuk içeriği sınıflandırma riski.
+- Puan: sözsüz 17 · Türkçe konuşan komedi 23 · mevcut kanalda bilgi 27 · temiz kanalda evcil hayvan skeçleri 28.
+- Karar disiplini: 4 günde çok dönüş; tek videoya, dakikalık sayıya karar verilmemeli → her video 72 sa sonra okunur.
+SENTEZ (patron): sözsüz ana yön olarak açılmaz; yalnız yayınsız okunabilirlik pilotu (≤15 $) opsiyon. Ana yön: temiz Türkçe kanalda evcil hayvan skeçleri (Karamel + kedi, kısa anlatıcı + komik skeç, ilk kare kapısı, 20–25 sn, akşam). Ölçüm: ilk 3–4 video, 72 sa izlemeye devam ve görüntüleme, Avlu ile karşılaştırma.
