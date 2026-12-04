@@ -100,3 +100,4 @@ Karar: kanal şimdi açılır (ad ve tanıtıcı kapılmasın, ayarlar hazır ol
 - Avlu'ya bağlanmaz, Avlu'da tanıtılmaz, reklam/tanıtım yok; logo ve kapak Tarçın karakteri çizilince.
 - 10 Ara'da B çıkarsa ad değiştirilebilir (ad ve tanıtıcı sonradan değişebilir).
 - **4 Ara 22:19: kanal açıldı** → youtube.com/@SahibimBilmesin (tanıtıcı istenen haliyle alındı). Sırada: Studio ayarları (kitle, ülke, yükleme varsayılanları). Yükleme yok.
+- 4 Ara 22:30: Studio ayarları telefondan yapılamadı → PC'den yapılacak. **Açılış kapısına eklendi: ayarlar (kitle "çocuklar için değil", ülke, yükleme varsayılanları) yapılmadan ilk yükleme yok.**
