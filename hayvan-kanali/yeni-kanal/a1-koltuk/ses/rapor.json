@@ -1,0 +1,38 @@
+{
+ "000": {
+  "yazi": "Sahibim bilmesin ama koltuğu ben tırmaladım.",
+  "duyulan": "Sahibim bilmesin ama koltuğu ben tırmaladım.",
+  "hata": 0,
+  "sure": 4.06,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Anahtar sesi! Hemen melek moduna geçiyorum.",
+  "duyulan": "Anahtar sesi, hemen melek moduna geçiyorum.",
+  "hata": 0,
+  "sure": 2.28,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "002": {
+  "yazi": "Süngeri burnunda kalan yakalanır. Kusura bakma Karamel.",
+  "duyulan": "Süngeri burnunda kalan yakalanır. Kusura bakma karamel.",
+  "hata": 0,
+  "sure": 3.42,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Patilerimde koku bezleri var; tırmalayınca burası benim diye imza atıyorum.",
+  "duyulan": "Patilerimde koku bezleri var, tırmalayınca burası benim diye imza atıyorum.",
+  "hata": 0,
+  "sure": 6.24,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Tırmalama tahtası alsaydın, imzamı oraya atardım.",
+  "duyulan": "Tırmalama tahtası alsaydın imzamı oraya atardım.",
+  "hata": 0,
+  "sure": 2.26,
+  "uygun": true
+ }
+}

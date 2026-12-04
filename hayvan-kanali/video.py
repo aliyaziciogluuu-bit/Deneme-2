@@ -38,6 +38,8 @@ def bicim_ayarla(senaryo):
         GIRIS = 0.15  # 2 Ara: kedi dili izleyicinin %48,6'sı kaydırıp geçti; anlatıcı ilk anda başlasın (eski 0,7 sn sessizlik)
     if "ara_cumle" in senaryo:  # 3 Ara: isteğe bağlı cümle arası (Tezgâh TV diyalogları); verilmezse eski davranış
         ARA_CUMLE = float(senaryo["ara_cumle"])
+    if "bitis_sn" in senaryo:  # 4 Ara: skeçte son espri karesi için kuyruk süresi
+        BITIS = float(senaryo["bitis_sn"])
     G, Y = (1080, 1920) if DIKEY else (1920, 1080)
     PARCA_SINIR = 38 if DIKEY else 74
 SR = 48000
@@ -77,7 +79,8 @@ def cizelge(klasor: pathlib.Path):
             else:  # ses henüz yoksa süreyi metinden tahmin et (önizleme için)
                 sure = len(c["yazi"]) / 14
             son = j == len(sahne["cumleler"]) - 1
-            cumleler.append({"yazi": c["yazi"], "bas": t, "bit": t + sure, "ara": ARA_SAHNE if son else ARA_CUMLE,
+            # 4 Ara: "sonra_bekle" = skeçte sessiz komik an için cümle sonrası bekleme
+            cumleler.append({"yazi": c["yazi"], "bas": t, "bit": t + sure, "ara": float(c.get("sonra_bekle", ARA_SAHNE if son else ARA_CUMLE)),
                              "bolum": sahne["ad"] if j == 0 else None})
             t += sure + cumleler[-1]["ara"]
     toplam = cumleler[-1]["bit"] + BITIS

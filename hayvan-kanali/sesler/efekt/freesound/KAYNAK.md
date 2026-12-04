@@ -31,3 +31,7 @@
 - vurus_stinger.mp3 ← Freesound #441342 (AudioPapkin), CC0 1.0, https://freesound.org/s/441342/
 - kayma.mp3 ← Freesound #683101 (florianreichelt), CC0 1.0, https://freesound.org/s/683101/
 - kopek_hapsirik.mp3 ← Freesound #548465 (Dienamyte, "small dog sneezing"), CC0 1.0, https://freesound.org/s/548465/ (3 Ara, z8 ters köşe)
+- anahtar_sikirti.mp3 ← Freesound #336561 (Anthousai, "keys - rustling 03"), CC0 1.0, https://freesound.org/s/336561/ (4 Ara, yeni kanal a1)
+- kilit_acma.mp3 ← Freesound #458406 (Breviceps, "Unlock the door (2)"), CC0 1.0, https://freesound.org/s/458406/
+- islik_masum.mp3 ← Freesound #146887 (elle-trudgett, "Innocent Whistle"), CC0 1.0, https://freesound.org/s/146887/
+- zip_cizgi.mp3 ← Freesound #181803 (martian, "zip in and out marti cartoon"), CC0 1.0, https://freesound.org/s/181803/

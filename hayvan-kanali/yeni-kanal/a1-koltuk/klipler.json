@@ -1,0 +1,87 @@
+{
+ "model": "kling",
+ "bitis": "ayni",
+ "not": "A1 pilot; ilk kare s1b; olay klip başında; s2b/s3a/s8a bitişsiz (hareket).",
+ "klipler": [
+  {
+   "ad": "s1b",
+   "gorsel": "s1b",
+   "sure": 5,
+   "istem": "Sudden fast motion in the first second: the cat's pupils widen, it freezes mid-scratch with the raised paw still tangled in threads, then slowly pulls the paw back while staring guiltily into the camera, one thread falls; slight quick push-in. the cat keeps exactly the same look (ginger tabby, white chest and chin, white front socks, green eyes, thin dark-teal collar with one small gold bell, ringed orange tail) Smooth, fluid, natural motion, consistent anatomy throughout, no new animals or people appear, no human face, no morphing, no extra limbs or tails, no text.",
+   "olumsuz": "extra limbs, extra legs, extra paws, extra tails, mutated anatomy, morphing, melting, text, letters, watermark, flicker, sudden camera cut, blurry, distorted face, human face",
+   "bitis": "ayni"
+  },
+  {
+   "ad": "s1a",
+   "gorsel": "s1a",
+   "sure": 5,
+   "istem": "The cat on the shredded sofa arm slowly lowers its raised paw, a few threads dangle and fall, it blinks once and keeps staring guiltily at the camera, ears flatten a little; static camera. the cat keeps exactly the same look (ginger tabby, white chest and chin, white front socks, green eyes, thin dark-teal collar with one small gold bell, ringed orange tail) Smooth, fluid, natural motion, consistent anatomy throughout, no new animals or people appear, no human face, no morphing, no extra limbs or tails, no text.",
+   "olumsuz": "extra limbs, extra legs, extra paws, extra tails, mutated anatomy, morphing, melting, text, letters, watermark, flicker, sudden camera cut, blurry, distorted face, human face",
+   "bitis": "ayni"
+  },
+  {
+   "ad": "s2b",
+   "gorsel": "s2b",
+   "sure": 5,
+   "istem": "Sudden fast motion in the first half second: the cat's head snaps toward the front door, ears shoot straight up, fur puffs slightly, eyes wide; quick slight push-in toward the door. the cat keeps exactly the same look (ginger tabby, white chest and chin, white front socks, green eyes, thin dark-teal collar with one small gold bell, ringed orange tail) Smooth, fluid, natural motion, consistent anatomy throughout, no new animals or people appear, no human face, no morphing, no extra limbs or tails, no text.",
+   "olumsuz": "extra limbs, extra legs, extra paws, extra tails, mutated anatomy, morphing, melting, text, letters, watermark, flicker, sudden camera cut, blurry, distorted face, human face",
+   "bitis": "yok"
+  },
+  {
+   "ad": "s2a",
+   "gorsel": "s2a",
+   "sure": 5,
+   "istem": "The cat lies peacefully in its angelic pose, eyes closed, a tiny smug smile grows, the tail gives one small sweep over the torn armrest to cover it better; very slow push-in, soft sparkle of daylight. the cat keeps exactly the same look (ginger tabby, white chest and chin, white front socks, green eyes, thin dark-teal collar with one small gold bell, ringed orange tail) Smooth, fluid, natural motion, consistent anatomy throughout, no new animals or people appear, no human face, no morphing, no extra limbs or tails, no text.",
+   "olumsuz": "extra limbs, extra legs, extra paws, extra tails, mutated anatomy, morphing, melting, text, letters, watermark, flicker, sudden camera cut, blurry, distorted face, human face",
+   "bitis": "ayni"
+  },
+  {
+   "ad": "s3a",
+   "gorsel": "s3a",
+   "sure": 5,
+   "istem": "The person's slippered feet step into the frame and stop next to the dog; the dog looks up innocently, the yellow foam chunk wobbles on its nose; static low camera. Only legs from the knees down, no face. the dog keeps exactly the same look (caramel corgi-mix, white muzzle and chest, big upright ears, navy-blue collar with one round orange tag) Smooth, fluid, natural motion, consistent anatomy throughout, no new animals or people appear, no human face, no morphing, no extra limbs or tails, no text.",
+   "olumsuz": "extra limbs, extra legs, extra paws, extra tails, mutated anatomy, morphing, melting, text, letters, watermark, flicker, sudden camera cut, blurry, distorted face, human face",
+   "bitis": "yok"
+  },
+  {
+   "ad": "s4a",
+   "gorsel": "s4a",
+   "sure": 5,
+   "istem": "The person's hand stays on the hip, the dog slowly turns its head from the person up toward the cat on the sofa cushion with a puzzled look, the cat on the cushion quickly looks away; static camera. No face of the person. the dog keeps exactly the same look (caramel corgi-mix, white muzzle and chest, big upright ears, navy-blue collar with one round orange tag); the cat keeps exactly the same look (ginger tabby, white chest and chin, white front socks, green eyes, thin dark-teal collar with one small gold bell, ringed orange tail) Smooth, fluid, natural motion, consistent anatomy throughout, no new animals or people appear, no human face, no morphing, no extra limbs or tails, no text.",
+   "olumsuz": "extra limbs, extra legs, extra paws, extra tails, mutated anatomy, morphing, melting, text, letters, watermark, flicker, sudden camera cut, blurry, distorted face, human face",
+   "bitis": "ayni"
+  },
+  {
+   "ad": "s5a",
+   "gorsel": "s5a",
+   "sure": 5,
+   "istem": "The cat looks up at the ceiling, purses its lips as if whistling innocently, eyes half closed, head bobs slightly side to side with fake innocence; static camera. the cat keeps exactly the same look (ginger tabby, white chest and chin, white front socks, green eyes, thin dark-teal collar with one small gold bell, ringed orange tail) Smooth, fluid, natural motion, consistent anatomy throughout, no new animals or people appear, no human face, no morphing, no extra limbs or tails, no text.",
+   "olumsuz": "extra limbs, extra legs, extra paws, extra tails, mutated anatomy, morphing, melting, text, letters, watermark, flicker, sudden camera cut, blurry, distorted face, human face",
+   "bitis": "ayni"
+  },
+  {
+   "ad": "s6a",
+   "gorsel": "s6a",
+   "sure": 5,
+   "istem": "The white-socked paw slowly presses into the sofa fabric and the claws extend, the glowing golden particle trail swirls up from between the toes and the paw pads and the glowing paw-shaped mark brightens on the fabric; slow macro push-in. the cat keeps exactly the same look (ginger tabby, white chest and chin, white front socks, green eyes, thin dark-teal collar with one small gold bell, ringed orange tail) Smooth, fluid, natural motion, consistent anatomy throughout, no new animals or people appear, no human face, no morphing, no extra limbs or tails, no text.",
+   "olumsuz": "extra limbs, extra legs, extra paws, extra tails, mutated anatomy, morphing, melting, text, letters, watermark, flicker, sudden camera cut, blurry, distorted face, human face",
+   "bitis": "ayni"
+  },
+  {
+   "ad": "s7a",
+   "gorsel": "s7a",
+   "sure": 5,
+   "istem": "The cat happily scratches the sisal scratching post with both front paws in long satisfying strokes, eyes closed in bliss; in the background the dog with the foam chunk on its nose watches and tilts its head; static camera. the cat keeps exactly the same look (ginger tabby, white chest and chin, white front socks, green eyes, thin dark-teal collar with one small gold bell, ringed orange tail); the dog keeps exactly the same look (caramel corgi-mix, white muzzle and chest, big upright ears, navy-blue collar with one round orange tag) Smooth, fluid, natural motion, consistent anatomy throughout, no new animals or people appear, no human face, no morphing, no extra limbs or tails, no text.",
+   "olumsuz": "extra limbs, extra legs, extra paws, extra tails, mutated anatomy, morphing, melting, text, letters, watermark, flicker, sudden camera cut, blurry, distorted face, human face",
+   "bitis": "ayni"
+  },
+  {
+   "ad": "s8a",
+   "gorsel": "s8a",
+   "sure": 5,
+   "istem": "Sudden fast motion in the first half second: the dog sneezes hard, head jerks forward, ears flap, the yellow foam chunk shoots off its nose and tumbles through the air; the cat on the scratching post in the background flinches with surprise; static camera. the dog keeps exactly the same look (caramel corgi-mix, white muzzle and chest, big upright ears, navy-blue collar with one round orange tag); the cat keeps exactly the same look (ginger tabby, white chest and chin, white front socks, green eyes, thin dark-teal collar with one small gold bell, ringed orange tail) Smooth, fluid, natural motion, consistent anatomy throughout, no new animals or people appear, no human face, no morphing, no extra limbs or tails, no text.",
+   "olumsuz": "extra limbs, extra legs, extra paws, extra tails, mutated anatomy, morphing, melting, text, letters, watermark, flicker, sudden camera cut, blurry, distorted face, human face",
+   "bitis": "yok"
+  }
+ ]
+}
