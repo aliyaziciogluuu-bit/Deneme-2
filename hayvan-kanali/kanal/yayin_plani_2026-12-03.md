@@ -90,3 +90,9 @@ Sabit yorumlar yayın günü kanal sahibince (metin: deneme-3d/<klasör>/senaryo
 - Gerekçe: dil–direk izlemeye devam %52,1 ≈ kedi dili %51,4 → eski kalıbın ölçüsü elde; Beluga etkisini 4 gün erken ölçmek.
 - Güncel sıra: 4 Ara karbonmonoksit · 5 Ara fare · **6 Ara z8 hapşırık** · 7 Ara kalp kurdu · 8 Ara çikolata · 9 Ara kene (hepsi 16:00).
 - UYGULANDI (4 Ara sabah, kanal sahibi telefondan): kene 9 Ara 16:00'ya taşındı, z8 hapşırık yüklendi ve 6 Ara 16:00'ya planlandı.
+
+## UYGULANDI (4 Ara 11:52, kanal sahibi telefondan; Studio Planlanmış ekranı doğrulandı)
+- z8 hapşırık → **4 Ara 12:00** (aynı gün 16:00 karbonmonoksit ile yan yana Beluga ↔ yeni kural karşılaştırması).
+- Kırlangıç kış Shorts → 6 Ara 16:00.
+- Ekrandaki sıra: 4 Ara 12:00 hapşırık · 4 Ara 16:00 karbonmonoksit (Sobalı odada…) · 5 Ara 12:00 kırlangıç yuva · 5 Ara 16:00 fare · 5 Ara 18:00 kurbağa uzun · 6 Ara 12:00 kurbağa Shorts · 6 Ara 16:00 kırlangıç kış · (7 kalp kurdu, 8 çikolata, 9 kene 16:00).
+- Ölçüm: 4 Ara ~20:00 iki videonun Etkileşim > İzlemeye devam ekranı.
