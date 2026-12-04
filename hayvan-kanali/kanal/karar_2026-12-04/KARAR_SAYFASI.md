@@ -35,3 +35,9 @@ Yeni anonim Türkçe kanal: Karamel + kedi komik skeçleri; anlatıcı yalnız a
 2. Disk temizliği (eski teslim kopyaları ve geçici dosyalar) yapılsın mı?
 3. 25 Aralık'ta koşul tutarsa İngilizce pilot (3 video, ≤20 $) kendiliğinden açılsın mı?
 4. İngilizce pilotta bağımsız denetçi raporunu esas almayı kabul ediyor musun?
+
+## Güncelleme (4 Ara akşam): kanal sahibi 4 soruya EVET dedi; açılış kapısı eklendi
+- Ön-mortem ve 20 maddelik açılış kapısı: 5_on_mortem.md. Kapının hepsi "geçti" olmadan kanal açılmaz.
+- Açılış: en erken **13 Aralık Pazar 19:00** (12 Ara 21:00 kapı toplantısı), yedek 15 Aralık. Yayın 19:00, iki günde bir. Ön okuma 20 Ara, karar 25 Ara (değişmedi).
+- Yeni kanalda tekrar kullanılan Karamel imza klibi kaldırılır ("aynı durum–aynı son" riski).
+- TikTok/IG ön testi yalnız ilk kare sinyali (Instagram geçme oranı ≤%45 geçti, ≥%55 alarm; en az 150 görüntüleme).
