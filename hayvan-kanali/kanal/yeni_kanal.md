@@ -50,3 +50,9 @@ Eleştirmen:
 - Puan: sözsüz 17 · Türkçe konuşan komedi 23 · mevcut kanalda bilgi 27 · temiz kanalda evcil hayvan skeçleri 28.
 - Karar disiplini: 4 günde çok dönüş; tek videoya, dakikalık sayıya karar verilmemeli → her video 72 sa sonra okunur.
 SENTEZ (patron): sözsüz ana yön olarak açılmaz; yalnız yayınsız okunabilirlik pilotu (≤15 $) opsiyon. Ana yön: temiz Türkçe kanalda evcil hayvan skeçleri (Karamel + kedi, kısa anlatıcı + komik skeç, ilk kare kapısı, 20–25 sn, akşam). Ölçüm: ilk 3–4 video, 72 sa izlemeye devam ve görüntüleme, Avlu ile karşılaştırma.
+
+## 4 Ara — kanal sahibi: "28/50 düşük kalıyor"
+Patron cevabı: bütün Türkçe seçeneklerde para sütunu 2/10 (TR Shorts RPM 0,024 $) ve her yeni kanalda büyüme belirsiz → hiçbir Türkçe Shorts seçeneği ~30'u geçemiyor; 45/50 seçenek yok.
+Yükseltme yolları sunuldu:
+- (d+) Türkçe evcil hayvan skeçleri + tekrar eden seri adı + haftalık 3–5 dk uzun derleme (TR uzun RPM ≈0,17 $, 7 kat) + evcil hayvan markaları sponsorluğu (mama/kum/pet shop; oran verisi yok, doğrulanmadı) → tahmini ≈33–35.
+- İngilizce Zack kanalı (daha önce reddedildi; veriyle yeniden soruldu): ABD Shorts RPM 0,328 $ (TR'nin ~14 katı), aynı üretim hattı, İngilizce TTS daha doğal; rekabet çok yüksek, kanal sahibi içeriği dil yüzünden yargılayamaz → tahmini ≈31–34, para sütunu 7.
