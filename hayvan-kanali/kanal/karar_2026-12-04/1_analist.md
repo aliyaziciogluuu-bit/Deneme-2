@@ -1,0 +1,9 @@
+# Veri analisti raporu (4 Ara) — özet
+Güvenilir bulgular: (1) dağıtım tavanı konudan bağımsız (12+ Shorts, 958–1.468 bandı, hiçbiri 2. dalgaya geçmedi); (2) izleyen sonuna kadar izliyor (ort. izleme %43–76) ama izlemeye devam %29–52, hedef %60 hiç tutmadı (12 video); (3) uzun videolar organik ~0 (5 video; tohum kitle yoktu, kesin hüküm erken); (4) abone tabanı işlevsiz (~360/423 tanıtım, abonelerden görüntüleme %0,4; geçerli 9 sa / 4,7 B); (5) iddia, halk inanışı, "sen" hitabı, sevilen hayvan tutuyor; düz "Nasıl" tutmuyor (orta güven).
+Tek/iki video bulguları: ilk kare teşhisi (hapşırık %31,2 n=31 ±16 puan; dil–direk %52,1; konu, saat, ilk kare aynı anda değişti), Zack kurallarının kalmayı değiştirmemesi, 3D=2D.
+Seçenekler: (1) TR evcil hayvan: rakip verisi destekliyor (kedi 1,17, köpek 1,15, karakter+mizah), kendi verimizde kedi dili en hızlı; skeç, karakter, temiz kanal etkisi, derleme ve sponsorluk HİÇ ölçülmedi. (2) İngilizce: kendi verimiz yok; ilk saniye sorunu dilden bağımsız; sahibi içeriği yargılayamaz. (3) Paralel: neden okunamaz, kapasite. (4) Avlu: ilk kare tek başına yetmedi, organik hız düşüyor; karbonmonoksit ve fare henüz okunmadı.
+Veri kalitesi: dakikalık sayılar, Windsor 2–3 gün gecikme, %39 ücretli tanıtım karışması, yaş toplamı %109,7 (güvenme).
+Doğrulama: Avlu 5 video izlemeye devam ≥%60 ve 24 sa >2.000 → 10–14 gün; temiz TR kanal 7–10 video → 14–21 gün; sponsorluk/YPP 60–90 gün+.
+Tavsiye: (4) ve (1) sıralı/tek değişkenli — Avlu'da 5–7 Ara videolarını ölç (bedava); aynı hafta temiz TR kanalı küçük pilot (günde en çok 1, akşam) aç; paralel tam hız yok; İngilizce yalnız (1) ve (4) başarısızsa ayrı pilot. Güven: bulgularda yüksek, seçenek sıralamasında orta-düşük.
+Ders: yön kararı ≥4–5 videonun aynı yaşta okunmuş izlemeye devam oranıyla verilir.
+Fikirler: ölçüm kartı (2/6/24/72 sa sabit okuma); temiz kanalda "kontrol videosu" (Avlu'da ölçülmüş bir biçimin yeni çekimi).
