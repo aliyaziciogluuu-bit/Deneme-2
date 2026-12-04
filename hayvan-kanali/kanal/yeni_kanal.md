@@ -63,3 +63,11 @@ Yükseltme yolları sunuldu:
 3. 25 Ara'da koşul tutarsa İngilizce pilot (3 video, ≤20 $) kendiliğinden açılır.
 4. İngilizce pilotta bağımsız denetçi raporu esas alınır.
 ŞART (kanal sahibi): "Kanalı açmadan önce eski hataları yapmamak için tekrar tekrar değerlendirip açmak istiyorum; sonucun yine hüsran olması beni çok üzer." → Açılış kapısı: ön-mortem + hatalar listesinden açılış kontrol listesi + yayın öncesi stok ve test; kapı geçilmeden kanal açılmaz.
+
+## 4 Ara — kanal sahibi: "Karamel ile Tarçın çocuk kanalı ismi gibi değil mi?"
+Doğru; ayrıca "çocuklar için yapıldı" sınıflandırma riski (ön-mortem 1.8) → ad ve ton yetişkin/genç mizahı olmalı (hedef 18–34, ev hayatı, kedi sahibinin yaşadığı tanıdık durumlar). Karakter adları videoda kalabilir, kanal adında olmaz.
+Yeni ad önerileri (müsaitlik YouTube'da görülecek):
+1. Evin Patronu (@evinpatronu) — ÖNERİ: "evi aslında kedi/köpek yönetiyor" esprisi, her yaştan yetişkin sahiplerin tanıdığı durum, kanca gibi.
+2. Kuyruk Davası (@kuyrukdavasi) — kedi–köpek çekişmesi, "dava" mizahı.
+3. Kedi Köpek Meselesi (@kedikopekmeselesi) — net, arama dostu.
+4. Patili Dedikodu (@patilidedikodu) — esprili; biraz hafif.
