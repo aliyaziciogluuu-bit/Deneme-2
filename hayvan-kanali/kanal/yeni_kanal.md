@@ -92,3 +92,10 @@ KARAR ÖNERİSİ: yeni kanalın konusu 10 Ara'da veriyle seçilir.
 - A "Sahibim Bilmesin" (evcil hayvan itiraf skeçi) — rakip verisi destekli.
 - B "Sakın Yapma" tarzı gizli tehlike (Zack, ilk kare kapısıyla) — kendi verimizdeki tek %60+ video.
 Ölçüt (72 sa okuması): dil–direk ve 4–9 Ara Zack videolarından en az 2'si daha izlemeye devam ≥%58 → B; değilse A. Kanal oluşturma ve ücretli üretim 10 Ara'ya kadar bekler; iki yön için ücretsiz hazırlık (fikir, senaryo taslağı, karakter kartı) sürer. Açılış tarihi gerekirse 15 Ara'ya kayar; 25 Ara kararı korunur ya da 27 Ara'ya kayar.
+
+## 4 Ara gece — kanal sahibi: "Önce kanalı açalım"
+Karar: kanal şimdi açılır (ad ve tanıtıcı kapılmasın, ayarlar hazır olsun), **ilk yükleme açılış kapısı geçince** (en erken 13 Ara). Boş kanal beklemesi zarar vermez.
+- Ad: Sahibim Bilmesin · tanıtıcı: @sahibimbilmesin (alınmışsa @sahibimbilmesintv / @sahibimbilmesin.tr)
+- Ayarlar: kitle "çocuklar için değil", ülke Türkiye, varsayılan kategori Evcil Hayvanlar ve Hayvanlar, dil Türkçe.
+- Avlu'ya bağlanmaz, Avlu'da tanıtılmaz, reklam/tanıtım yok; logo ve kapak Tarçın karakteri çizilince.
+- 10 Ara'da B çıkarsa ad değiştirilebilir (ad ve tanıtıcı sonradan değişebilir).
