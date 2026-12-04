@@ -58,3 +58,9 @@
 - Organik hız düşüyor: geko (3D, Kas sonu) 76 dk'da 771 · kedi dili (2 Ara) 3 sa 16 dk'da 1,1 B · dil–direk (3 Ara) 4 sa 39 dk'da 386 · hapşırık (4 Ara) 84 dk'da 31.
 - Kitle: 423 abonenin ~360'ı tanıtım abonesi (27 Kas sonu: 360 abone), izlemiyor ve 1.000 şartına sayılmıyor; 27 Kas Gelir sekmesi geçerli izlenme 8 sa / 3.000 (292 sa'nin neredeyse tamamı tanıtımdan). → Yeni kanala geçişte kaybedilecek "şarta sayılan" ilerleme çok küçük.
 - Öneri: yeni temiz kanal + İLK KARE KAPISI + günde 1 akşam Zack; Avlu planlı kuyruğuyla sürer (silme yok). Doğrulama için Gelir sekmesi ekranı istendi.
+
+## 4 Ara 13:31 — Gelir > Uygunluk (29 Kas itibarıyla geçerli veri)
+- 423 / 500 abone (panel tanıtım abonelerini de sayıyor → 25 Kas "sayılmıyor" varsayımı yanlıştı, düzeltildi) · 3/3 video.
+- **Geçerli izlenme süresi 9 sa / 3.000** (365 gün) · **geçerli Shorts görüntüleme 4,7 B / 3 Mn** (90 gün).
+- Yorum: abone şartı yakın ama asıl engel görüntüleme/saat; orada ilerleme ≈ %0,2. Yeni kanalda kaybedilecek tek varlık 423 abone (ölü abone payı yüksek); saat ve Shorts ilerlemesi kaybı ihmal edilebilir.
+- Öneri: yeni temiz kanal paralel deneme (sıradaki 3 Zack videosu, ilk kare kapısıyla, akşam), Avlu planlı kuyruğuyla sürer. Yeni kanal belirgin hızlı açılırsa geçiş; açılmazsa kitle teşhisi yanlış, Avlu'ya dönülür.
