@@ -40,3 +40,11 @@ Not: YouTube Analytics 2–3 gün gecikmeli; 1–3 Ara yayınları (kedi dili Za
 - Dil–direk, kedi dili ve diğer Zack Shorts'ları henüz yok (YouTube Analytics gecikmesi).
 - Bu aralıkta en iyi: Çıyan baş/kuyruk 1.135 görüntüleme, engaged 537 (**kalma ≈ %47**), ort. izleme %76 · Sivrisinek 760, engaged 289 (**≈ %38**), %69, 16 beğeni · Baykuş başını çevirir 373, engaged 150 (**≈ %40**), %58.
 - Sonuç değişmedi: izleyen sonuna kadar izliyor (%69–76), ama akışta görenlerin yarıdan fazlası ilk saniyelerde kaydırıyor (kalma %38–47). Dil–direk için kalma oranı 6 Ara'dan sonra Windsor'da ya da şimdi Studio > Analytics > Etkileşim'de.
+
+## 4 Ara ~21:45 okuması (Windsor, son 14 gün; veri ~1 Ara'ya kadar, 2–4 Ara Zack yayınları henüz yok)
+Not: bağlantı tüm hesapları getirdi; listede İngilizce ambiyans videoları da var (başka hesap) → Avlu değerlendirmesinden çıkarıldı.
+Avlu Shorts (görüntüleme / kalma=engaged÷views / ort. izleme %):
+- Sağır yılan 1.469 / %45,5 / %46 · Yarasa kanla 1.323 / %37 / %47 · Kirpi diken 1.311 / %29 / %69 · Kertenkele tavan 1.233 / %38 / %52 · Baykuş uğursuz 1.227 / %47 / %55 · Çıyan 1.136 / %47 / %76 · Yumurtlamayan 960 / %46 / %57 · Baykuş tam tur 791 / %36 / %63 · Kertenkele yemek 773 / %39 / %50 · Sivrisinek 761 / %38 / %69 · Kertenkele tavanda (3D) 711 / %21 / %184 · Örümcek ağı 344 · Kirpi kışı 336 · Kirpi elma 150 (%83).
+- Uzun: kertenkele uzun 6.812 (tanıtım dönemi), sağır yılan uzun 968, diğerleri <25.
+Günlük kanal: 17–20 Kas 400–1.630; 21–23 Kas ~3.100–3.400 (tanıtım); tanıtım sonrası 28 Kas 1.678 · 29 Kas 1.666 · 30 Kas 1.044 · 1 Ara 2.547 → tanıtım bitince çöküş yok, organik taban ~1.000–2.500/gün.
+Sonuç: Windsor tavanı (≈1.500) ve kalma %29–47'yi doğruluyor; hiçbir eski Shorts %50 kalmayı geçmemiş. Studio'daki dil–direk %65 izlemeye devam (871 ilk gün) bu tabloda yeni bir seviye; Windsor'da 6–7 Ara'da görünecek.
