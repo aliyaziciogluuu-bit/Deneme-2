@@ -64,3 +64,10 @@
 - **Geçerli izlenme süresi 9 sa / 3.000** (365 gün) · **geçerli Shorts görüntüleme 4,7 B / 3 Mn** (90 gün).
 - Yorum: abone şartı yakın ama asıl engel görüntüleme/saat; orada ilerleme ≈ %0,2. Yeni kanalda kaybedilecek tek varlık 423 abone (ölü abone payı yüksek); saat ve Shorts ilerlemesi kaybı ihmal edilebilir.
 - Öneri: yeni temiz kanal paralel deneme (sıradaki 3 Zack videosu, ilk kare kapısıyla, akşam), Avlu planlı kuyruğuyla sürer. Yeni kanal belirgin hızlı açılırsa geçiş; açılmazsa kitle teşhisi yanlış, Avlu'ya dönülür.
+
+## 4 Ara 16:04–16:23
+- Sobalı oda / karbonmonoksit (z4, 16:00): 0 / ilk 3 dk.
+- Hapşırık: **107 / 4 sa 04 dk**, ort. izleme %54,2, 1 beğeni, 10/10.
+- Gerçek zamanlı son 60 dk: **dil–direk 55**, hapşırık 28, karasinek 22, karga taş 9, kırlangıç 4, diğerleri ≤2.
+- **Dil–direk Etkileşim (~19 sa): izlemeye devam %59,4** (4,7 sa'de %52,1 idi), grafik ~300'de; ~14. saatten sonra yeniden yükseliyor → ikinci itiş başladı.
+- Ders (karar disiplini doğrulandı): 4,7 sa ve 11 sa okumalarıyla "dil–direk durdu" dendi; 19. saatte oran %59,4'e çıktı ve video yeniden itiliyor. Kararlar 72 sa okumasıyla verilir. Bu sinyal "kitle tavanı" hipotezini zayıflatıyor, "izlemeye devam ~%60 itişi açar" hipotezini güçlendiriyor; Avlu ölçümü (5–9 Ara) bu yüzden önemli. Yeni kanal hazırlığı planlandığı gibi sürer, yön değişikliği yok (tek video).
