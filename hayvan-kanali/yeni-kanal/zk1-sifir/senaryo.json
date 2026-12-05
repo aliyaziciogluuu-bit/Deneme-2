@@ -1,0 +1,35 @@
+{
+ "dikey": true,
+ "beyan": "Görseller yapay zekâ ile üretilmiş 3D animasyondur; seslendirme yapay zekâ ile yapılmıştır. 'Ya olsaydı' bölümü basit bir hesaptır, gerçek fiyat iddiası değildir.",
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.77,
+ "glitch": false,
+ "muzik_db": -26,
+ "tur": "yaolsaydi",
+ "ses_adi": "Puck",
+ "uslup": "Energetic, curious young male narrator, native Istanbul Turkish, storyteller revealing a surprising fact to a friend, quick natural pace (about 2.6 words per second), amazed on the first line, nostalgic warmth on the 2005 lines, playful math on the what-if lines, calm wise tone on the value line, deadpan funny on the last line, smiling voice, natural, not cartoonish, not shouting, not robotic",
+ "seri": "zamankapsulu",
+ "karakter": "Kapsül (sabit sunucu karakter): 30'lu yaşlarda Türk erkek, kıvırcık koyu saç, ince bıyık, yuvarlak çerçeveli büyük gözlük, hardal sarısı örgü süveter yelek + beyaz gömlek, eski dijital kol saati. Türk 90'ları ev kartı: dantel örtü, tüplü TV, vitrinli büfe, halı, duvar saati. Logo, gerçek banknot deseni, portre, okunur yazı yok.",
+ "bitis_sn": 1.6,
+ "baslik": "Ya 6 sıfır hiç atılmasaydı? 💸",
+ "kanca": ["6 SIFIR", "ATILMASAYDI"],
+ "muzik": "lyria_merak",
+ "ilk_kare": "Türk 90'ları salonu: Kapsül'ün küçük cüzdanından çığ gibi para fışkırıyor, ağzı açık kameraya bakıyor; kapak 6 SIFIR / ATILMASAYDI",
+ "kapsam": "Tek bilgi: 1 Ocak 2005'te 6 sıfır atıldı (1.000.000 TL = 1 YTL, 5083 sayılı Kanun). Ya olsaydı bölümü saf aritmetik (1 TL = 1.000.000 eski TL); gerçek fiyat rakamı yok. Ana ders: sıfır atmak paranın alım gücünü değiştirmez. Siyaset/hükümet yorumu, enflasyon suçlaması, 'ay sonu' esprisi YOK.",
+ "sahneler": [
+  {"ad": "Kanca", "cumleler": [
+   {"yazi": "Altı sıfır atılmasaydı, cebinde bin lira olan herkes milyarder olurdu.", "dayanak": "aritmetik: 1.000 TL × 1.000.000 = 1.000.000.000 eski TL (5083 s. Kanun oranı)", "sahne": "s1: salonda cüzdandan para çığı, şaşkın yüz (ilk kare)"}
+  ]},
+  {"ad": "Geçmiş", "cumleler": [
+   {"yazi": "2005'te bir milyon lira, tek bir Yeni Türk Lirası oldu.", "dayanak": "5083 sayılı Türkiye Cumhuriyeti Devletinin Para Birimi Hakkında Kanun; TCMB", "sahne": "s2: terazide dev eski para destesi = tek madeni para"},
+   {"yazi": "Cüzdanlarda yirmi milyonluk banknotlar dolaşıyordu.", "dayanak": "TCMB banknot arşivi: 7. emisyon 20.000.000 TL (2001–2005)", "sahne": "s3: 90'lar bakkal, Kapsül tek ekmek için kalın deste uzatıyor"},
+   {"yazi": "Paramız, dünyanın en değersiz paraları arasına girmişti.", "dayanak": "Guinness Rekorlar Kitabı 'en değersiz para birimi' (1995, 1996, 1999–2004) — doğrulanacak", "sahne": "s4: Kapsül para yığınının üstünde, paralar rüzgârda uçuşuyor"}
+  ]},
+  {"ad": "Ya olsaydı", "cumleler": [
+   {"yazi": "Sıfırlar dursaydı, bugünkü iki yüzlük banknot iki yüz milyon olurdu.", "dayanak": "aritmetik; bugünkü en büyük banknot 200 TL (TCMB E9) — doğrulanacak", "sahne": "s5: genel banknotun arkasından parlayan 3D sıfırlar dizilip uzuyor"},
+   {"yazi": "Bir simit için milyonlar sayar, maaşını milyarla alırdın.", "dayanak": "aritmetik: simit > 1 TL → > 1.000.000 eski TL; maaş > 1.000 TL → > 1 milyar eski TL", "sahne": "s6: simitçi tezgâhı, Kapsül tek simit için deste sayıyor"},
+   {"yazi": "Ama simit yine aynı simit olurdu; sıfır atmak paranın değerini değiştirmez.", "dayanak": "TCMB / 5083 s. Kanun gerekçesi: yeniden değerleme alım gücünü değiştirmez", "sahne": "s7: Kapsül simiti kaldırıp omuz silker"},
+   {"yazi": "Sadece hesap makinen bu sıfırlara yetmezdi.", "dayanak": "8 haneli cep hesap makinesi: 200.000.000 = 9 hane", "sahne": "s8: Kapsül eski hesap makinesine sıfır basıyor, makine titreyip yayı fırlıyor (sessiz son espri)"}
+  ]}
+ ]
+}
