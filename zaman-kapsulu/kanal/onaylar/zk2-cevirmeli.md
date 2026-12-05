@@ -6,3 +6,4 @@
 - Kurgu: s3a/s6a kz 1,2–1,25 + ky 0 (göz yazı bandının altına); c1 ve c2 yeniden seslendirildi (ses tanıma farkı).
 - Kanal sahibi dinlesin: 4. cümlede "kilobitti" "kilo bitti" gibi duyulursa yedek: "Hız da en fazla saniyede elli altı bin bit kadardı."
 ## Son durum: 28 sn, son kontrol BÜTÜN TESTLER GEÇTİ, Avlu imzası yok. Teslim: zk2_cevirmeli.mp4
+## Tur 3 (5 Ara) — Beluga katmanı (kanal sahibinin isteği): alt çekimler ≤1,45 sn (20–22 görüntü değişimi), alt kesmelerde -23 dB olay sesi (ilk 10 sn ≈10–12), son kontrol GEÇTİ. Kalite kontrol: ONAY (ses 8, görsel 8, teknik 9). Metin değişmedi.

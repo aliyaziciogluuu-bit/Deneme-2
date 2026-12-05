@@ -12,3 +12,4 @@
 - Kurgu: s1a/s1b/s5a/s7a kz 1,2–1,27 + ky 0; c4 yeniden seslendirildi.
 - Veri erken düşüş gösterirse ilk kısaltma adayı 5. cümle.
 ## Son durum: 29 sn, son kontrol BÜTÜN TESTLER GEÇTİ, Avlu imzası yok. Bilmiyordum testi kanal sahibinden bekleniyor. Teslim: zk3_tuplu_tv.mp4
+## Tur 3 (5 Ara) — Beluga katmanı (kanal sahibinin isteği): alt çekimler ≤1,45 sn (20–22 görüntü değişimi), alt kesmelerde -23 dB olay sesi (ilk 10 sn ≈10–12), son kontrol GEÇTİ. Kalite kontrol: ONAY (ses 8, görsel 8, teknik 9). Metin değişmedi.
