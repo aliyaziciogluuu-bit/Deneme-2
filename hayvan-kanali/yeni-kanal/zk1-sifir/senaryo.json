@@ -13,11 +13,11 @@
  "bitis_sn": 1.3,
  "baslik": "Ya 6 sıfır hiç atılmasaydı? 💸",
  "kanca": [
-  "6 SIFIR",
-  "ATILMASAYDI"
+  "HERKES",
+  "MİLYARDER"
  ],
  "muzik": "lyria_merak",
- "ilk_kare": "Türk 90'ları salonu: Kapsül'ün küçük cüzdanından çığ gibi para fışkırıyor, ağzı açık kameraya bakıyor; kapak 6 SIFIR / ATILMASAYDI",
+ "ilk_kare": "Türk 90'ları salonu: Kapsül'ün küçük cüzdanından çığ gibi para fışkırıyor, ağzı açık kameraya bakıyor; kapak HERKES / MİLYARDER",
  "kapsam": "Tek bilgi: 1 Ocak 2005'te 6 sıfır atıldı (1.000.000 TL = 1 YTL, 5083 sayılı Kanun). Ya olsaydı bölümü saf aritmetik (1 TL = 1.000.000 eski TL); gerçek fiyat rakamı yok. Ana ders: sıfır atmak paranın alım gücünü değiştirmez. Siyaset/hükümet yorumu, enflasyon suçlaması, 'ay sonu' esprisi YOK.",
  "sahneler": [
   {
@@ -62,20 +62,7 @@
      ]
     },
     {
-     "yazi": "Cüzdanlarda yirmi milyonluk banknotlar dolaşıyordu.",
-     "dayanak": "TCMB: E7 (2002 itibarıyla 20.000.000 TL dahil), 1 Ocak 2006'da tedavülden kalktı",
-     "sahne": "s3: 90'lar bakkal, Kapsül tek ekmek için kalın deste uzatıyor",
-     "sfx": [
-      {
-       "ad": "freesound/para_sayma.mp3",
-       "t": 0.4,
-       "db": -20,
-       "sure": 1.6
-      }
-     ]
-    },
-    {
-     "yazi": "Paramız, dünyanın en değersiz paraları arasına girmişti.",
+     "yazi": "Paramız, dünyanın en değersiz paraları arasında sayılıyordu.",
      "dayanak": "Basında Guinness 'en değersiz para' 1999–2004 (Wikipedia Turkish lira); 2000'de 1 $ ≈ 620.000 TL. Guinness birincil kaynak DEĞİL (doğrulanamadı)",
      "sahne": "s4: Kapsül para yığınının üstünde, paralar rüzgârda uçuşuyor",
      "sfx": [
@@ -126,7 +113,7 @@
      ]
     },
     {
-     "yazi": "Ama simit yine aynı simit olurdu; sıfır atmak paranın alım gücünü değiştirmez.",
+     "yazi": "Ama simit yine aynı simit; sıfır atmak alım gücünü değiştirmez.",
      "dayanak": "genel redenominasyon tanımı (Wikipedia Redenomination / Revaluation of the Turkish lira)",
      "sahne": "s7: Kapsül simiti kaldırıp omuz silker",
      "sfx": [
@@ -139,21 +126,21 @@
      ]
     },
     {
-     "yazi": "Sadece sekiz haneli hesap makinen bu sıfırlara yetmezdi.",
+     "yazi": "Üstelik sekiz basamaklı hesap makinen bu sıfırlara yetmezdi.",
      "dayanak": "8 haneli cep hesap makinesi: 200.000.000 = 9 hane",
      "sahne": "s8: Kapsül eski hesap makinesine sıfır basıyor, makine titreyip yayı fırlıyor (sessiz son espri)",
      "sfx": [
       {
        "ad": "freesound/hesap_makinesi.mp3",
        "t": 0.0,
-       "db": -17,
-       "sure": 1.4
+       "db": -22,
+       "sure": 0.7
       },
       {
        "ad": "freesound/boing.mp3",
-       "t": 2.6,
-       "db": -16,
-       "sure": 1.0
+       "t": 2.9,
+       "db": -19,
+       "sure": 0.7
       }
      ]
     }
@@ -176,5 +163,6 @@
   "eski para",
   "90lar",
   "zaman kapsülü"
- ]
+ ],
+ "arsiv_cikan": "Cüzdanlarda yirmi milyonluk banknotlar dolaşıyordu."
 }

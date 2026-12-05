@@ -1,8 +1,7 @@
 000 fark=0 | Altı sıfır atılmasaydı, cebinde bin lira olan herkes milyarder olurdu. || Altı sıfır atılmasaydı cebinde bin lira olan herkes milyarder olurdu.
-001 fark=0 | İki bin beşte bir milyon lira, tek bir Yeni Türk Lirası oldu. || 2005'te 1 milyon lira, tek bir yeni Türk lirası oldu.
-002 fark=0 | Cüzdanlarda yirmi milyonluk banknotlar dolaşıyordu. || Cüzdanlarda 20 milyonluk banknotlar dolaşıyordu.
-003 fark=0 | Paramız, dünyanın en değersiz paraları arasına girmişti. || Paramız dünyanın en değersiz paraları arasına girmişti.
-004 fark=0 | Sıfırlar dursaydı, bugünkü iki yüzlük banknot iki yüz milyon olurdu. || Sıfırlar dursaydı bugünkü 200'lük banknot 200 milyon olurdu.
-005 fark=0 | Bir simit için milyonlar sayar, maaşını milyarla alırdın. || Bir simit için milyonlar sayar, maaşını milyarla alırdın.
-006 fark=0 | Ama simit yine aynı simit olurdu; sıfır atmak paranın alım gücünü değiştirmez. || Ama simit yine aynı simit olurdu. Sıfır atmak, paranın alım gücünü değiştirmez.
-007 fark=1 | Sadece sekiz haneli hesap makinen bu sıfırlara yetmezdi. || Sadece 8 saniyeli hesap makinen bu sıfırlara yetmezdi. || large-v3: Sadece 8 haneli hesap makinen bu sıfırlara yetmezdi.
+001 fark=0 | İki bin beşte bir milyon lira, tek bir Yeni Türk Lirası oldu. || 2005'te 1 milyon lira tek bir yeni Türk lirası oldu.
+002 fark=0 | Paramız, dünyanın en değersiz paraları arasında sayılıyordu. || Paramız dünyanın en değersiz paraları arasında sayılıyordu.
+003 fark=0 | Sıfırlar dursaydı, bugünkü iki yüzlük banknot iki yüz milyon olurdu. || Sıfırlar dursaydı, bugünkü 200'lük banknot 200 milyon olurdu.
+004 fark=0 | Bir simit için milyonlar sayar, maaşını milyarla alırdın. || Bir simit için milyonlar sayar, maaşını milyarla alırdın.
+005 fark=0 | Ama simit yine aynı simit; sıfır atmak alım gücünü değiştirmez. || Ama simit yine aynı simit. Sıfır atmak alım gücünü değiştirmez.
+006 fark=1 | Üstelik sekiz basamaklı hesap makinen bu sıfırlara yetmezdi. || Üstelik 8 basamaklı hesap makine bu sıfırlara yetmezdi. || large-v3: Üstelik 8 basamaklı hesap makinen bu sıfırlara yetmezdi.

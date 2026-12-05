@@ -14,11 +14,12 @@
   "uygun": true
  },
  "002": {
-  "yazi": "Cüzdanlarda yirmi milyonluk banknotlar dolaşıyordu.",
-  "duyulan": "Cüzdanlarda 20 milyonluk banknotlar dolaşıyordu.",
+  "yazi": "Paramız, dünyanın en değersiz paraları arasında sayılıyordu.",
+  "duyulan": "Paramız dünyanın en değersiz paraları arasında sayılıyordu.",
   "hata": 0,
-  "sure": 3.1,
-  "uygun": true
+  "sure": 3.54,
+  "uygun": true,
+  "tek_basina": true
  },
  "003": {
   "yazi": "Paramız, dünyanın en değersiz paraları arasına girmişti.",
@@ -35,19 +36,20 @@
   "uygun": true
  },
  "005": {
-  "yazi": "Bir simit için milyonlar sayar, maaşını milyarla alırdın.",
-  "duyulan": "Bir simit için milyonlar sayar, maaşını milyarla alırdın.",
+  "yazi": "Ama simit yine aynı simit; sıfır atmak alım gücünü değiştirmez.",
+  "duyulan": "Ama simit yine aynı simit. Sıfır atmak alım gücünü değiştirmez.",
   "hata": 0,
-  "sure": 3.44,
+  "sure": 3.74,
   "uygun": true,
   "tek_basina": true
  },
  "006": {
-  "yazi": "Ama simit yine aynı simit olurdu; sıfır atmak paranın alım gücünü değiştirmez.",
-  "duyulan": "Ama simit yine aynı simit olurdu. Sıfır atmak, paranın alım gücünü değiştirmez.",
+  "yazi": "Üstelik sekiz basamaklı hesap makinen bu sıfırlara yetmezdi.",
+  "duyulan": "Üstelik 8 basamaklı hesap makinen bu sıfırlara yetmezdi.",
   "hata": 0,
-  "sure": 4.54,
-  "uygun": true
+  "sure": 3.72,
+  "uygun": true,
+  "tek_basina": true
  },
  "007": {
   "yazi": "Sadece sekiz haneli hesap makinen bu sıfırlara yetmezdi.",

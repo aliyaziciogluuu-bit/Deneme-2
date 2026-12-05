@@ -34,13 +34,7 @@
     {
      "gorsel": "s3a",
      "klip": "s3a"
-    }
-   ]
-  },
-  {
-   "n": 1,
-   "kesme": true,
-   "gorseller": [
+    },
     {
      "gorsel": "s4a",
      "klip": "s4a"

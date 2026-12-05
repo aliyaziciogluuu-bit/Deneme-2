@@ -4,3 +4,8 @@
 - Guinness yalnız dayanak notunda (1999–2004), kaynak listesine girmez. En büyük banknot 200 TL (yayından önce TCMB'ye yeniden bak).
 - Simit güncel zam tartışmasını hafif çağrıştırabilir; fiyat yok, kapsam "enflasyon yorumu yok" → korundu.
 - Öneri kutusu: ya olsaydı sonuna "Gerçek ne?" tek satır kaynak kartı.
+## Tur 1 (5 Ara) — Metin editörü: ONAY (kanca 8, anlatım 7, başlık 7, shorts 8)
+- Kapak başlığı tekrar ediyordu → "HERKES / MİLYARDER". "Yirmi milyonluk" cümlesi çıkarıldı (31 → 27 sn). 4. cümle "sayılıyordu" (çekinceli), 7. cümle 10 kelime, son cümle "Üstelik sekiz basamaklı…" ("haneli" ses tanımada sürekli yanlış duyuldu).
+## Tur 1 (5 Ara) — Kalite kontrol: ONAY (ses 7, görsel 9, teknik 9)
+- Son cümlede efektler espri kelimesini örtüyordu → hesap makinesi -22 dB/0,7 sn, boing 2,9 sn -19 dB.
+## Son durum: 27 sn, son kontrol BÜTÜN TESTLER GEÇTİ, açıklamada Avlu imzası yok. Teslim: zk1_6_sifir.mp4. Yayından önce TCMB'de en büyük banknot 200 TL mi, tekrar bak.
