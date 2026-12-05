@@ -21,3 +21,11 @@
 | — | puan | **83,5 → TESLİM** | en zayıf: kanca 7 (tur 1 metninde; c3 sonradan iyileştirildi) |
 
 ## Teslim: teslim/z10-boyun-citlatma/ (cmp doğrulandı; kapak = 0,3 sn karesi)
+
+## Tur 3 — küçük değişiklik (5 Ara akşam, kanal sahibi onaylı toplantı kararı)
+Önceki iki videodan farkı: ara kanca "Asıl sorun şu:" (z9 "Neden mi?"); iskelet z9 ile aynı (uyarı + adam acı çekiyor) → z11 mutlaka farklı iskelet (mit çürütme ya da iyi sonuç) ve adam kötü sonuç yaşamaz.
+| Tur | Kim | Karar | Not |
+|---|---|---|---|
+| 3 | patron | — | c1 "Neden mi?" → "Asıl sorun şu:", yalnız c1 yeniden seslendirildi (fark 0); sfx kelime zamanına göre (yutkunma 1.45/0.3, vurus_stinger 2.42/0.25); son sahne notu gerçeğe göre düzeltildi |
+| 3 | metin editörü | ONAY | bağlantı doğal; açıklamadaki "sıcak ya da soğuk kompres" cümlesi çıkarıldı (ev tedavisi kuralı) |
+| 3 | kalite kontrol | ONAY | son kontrol GEÇTİ, efekt kelime örtmüyor; stinger c2 başına 0,3 sn biniyordu → süre 0,25'e indirildi, yeniden kuruldu |
