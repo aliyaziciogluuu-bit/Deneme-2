@@ -62,3 +62,6 @@ Kanal sahibinin isteği: "Çalışanlar bu puanlamalardan dersler çıkarsın ve
 Dikey Shorts görsellerinde KABUL verdiğin her görsel için baş konumunu da yaz: görselin içinde gözün yeri ve başın en üst noktası (ibik, kulak ucu), 0–1 arası.
 Biçim: `ad: KABUL (aday N; …) bas=[x, y_goz, y_tepe]`. Örnek: `g_tavuk_avlu: KABUL (aday 2) bas=[0.50, 0.33, 0.23]`.
 Başsız sahnede (ayak, fosil, sürü, manzara) `bas=yok` yaz. Patron bunu gorseller.json'a `"bas"` olarak işler. `kadraj_kontrol.py` (son_kontrol içinde çalışır) her çekimin başlangıç, orta ve bitiş kadrajında gözün yazı bandına girip girmediğini bununla hesaplar. Ölçüyü tahmin etme: yakın kesit alıp piksel olarak ölç.
+
+## Politika maddesi (5 Ara, kesin kural)
+YouTube "hayvanların abartılı sıkıntı/tehlike içinde gösterildiği tekrarlı seri"yi para kazanılamaz sayıyor. Her görsel ve klip için sor: **"Hayvan acı çekiyor mu?"** Kan, gözyaşı, yatan/kıvranan/inleyen hayvan, zararlı maddeyi (çikolata, ilaç, zehir) ağzında tutan hayvan → RET. Karamel yalnız şaşkın, uyarıcı ya da kaçan olabilir. İç kesit çekimi ayrıca KABUL alır: anatomi sade ve doğru, yazı yok, uydurma organ yok.

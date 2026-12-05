@@ -292,6 +292,27 @@
      "sonuc": "TESLİM"
     }
    ]
+  },
+  "deneme-3d/z10-boyun-citlatma": {
+   "turlar": [
+    {
+     "tur": 2,
+     "tarih": "2026-12-05",
+     "puan": {
+      "dogruluk": 9.0,
+      "guvenlik": 9.0,
+      "kanca": 7.0,
+      "anlatim": 9.0,
+      "baslik": 8.0,
+      "shorts": 8.0,
+      "ses": 8.0,
+      "gorsel": 9.0,
+      "teknik": 9.0
+     },
+     "toplam": 83.5,
+     "sonuc": "TESLİM"
+    }
+   ]
   }
  }
 }

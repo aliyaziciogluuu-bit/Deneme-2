@@ -71,3 +71,11 @@ Kurallar:
 - 10'dan düşük verdiğin her puanın altına **"9 için:"** diye başlayan, çalışanın bir sonraki videoda uygulayabileceği **tek, somut** bir cümle yaz. "Daha iyi olsun" geçmez; "vaat cümlesi 10 saniyeyi geçmesin" gibi ölçülebilir olsun.
 - Çalışanın öz değerlendirmesi varsa onunla karşılaştır: "Senarist 9 dedi, 7 veriyorum çünkü …".
 - Puandan dersler bölümünde yazılı bir kuralın ihlal edildiğini görürsen bunu "TEKRARLANAN KUSUR" diye ayrıca işaretle.
+
+## Politika ve çeşitlilik denetimi (5 Ara, kesin kural — Zack Shorts)
+`references/zack_tarzi.md` "Politika ve çeşitlilik" ve "Rakip yöntemleri" bölümlerine göre bak. RET gerekçeleri:
+- Onay dosyasında "Önceki iki videodan farkı" satırı yok, ya da iskelet / ara kanca / 2. cümle kalıbı bir önceki videoyla aynı.
+- Son 5 videoda adam 4'ten fazla kez kötü sonuç yaşıyor.
+- Karakter (adam ya da Karamel) tedavi/ilaç öneriyor ya da kesin tıbbi hüküm veriyor; ev tedavisi tarifi var.
+- "Çünkü" açıklaması 1 cümleyi ya da 10 kelimeyi aşıyor.
+- Başlık 60 karakteri aşıyor ya da parantez etiketi var.
