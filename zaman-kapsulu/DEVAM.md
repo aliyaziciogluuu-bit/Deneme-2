@@ -11,13 +11,13 @@ Bu dosya, Zaman Kapsülü işinin Avlu sohbetinden ayrı, yeni bir sohbette sür
 ## Video durumu
 | Video | Durum |
 |---|---|
-| ZK1 `zk1-sifir` (Ya 6 sıfır atılmasaydı) | BİTTİ, onaylı. Yayından önce TCMB'de en büyük banknotun hâlâ 200 TL olduğunu kontrol et. |
+| ZK1 `zk1-sifir` (Ya 6 sıfır atılmasaydı) | BİTTİ, onaylı. 200 TL kontrolü yapıldı (5 Ara, kanal sahibi), yayına hazır. |
 | ZK2 `zk2-cevirmeli` | BİTTİ, onaylı (28 sn). Teslim `zk2_cevirmeli.mp4`. Kanal sahibi "kilobitti"yi dinlesin. |
 | ZK3 `zk3-tuplu-tv` | BİTTİ, onaylı (29 sn). Teslim `zk3_tuplu_tv.mp4`. Bilmiyordum testi hâlâ bekleniyor. |
 | ZK4 `zk4-kaset` | BİTTİ, onaylı (25 sn). Teslim `zk4_kaset.mp4`. |
 
 ## Sıradaki işler
-4 video hazır (5 Ara). Sırada: kanal sahibinin dinlemesi ve onayı → yayın takvimi (kanal 4 hazır videoyla açılır, sonra haftada 2–3). ZK1 yayından önce TCMB 200 TL kontrolü.
+4 video hazır (5 Ara). Sırada: kanal sahibinin dinlemesi ve onayı → yayın takvimi (kanal 4 hazır videoyla açılır, sonra haftada 2–3). ZK1 200 TL kontrolü yapıldı.
 
 ## (Eski) ZK2–ZK4 adımları — tamamlandı
 1. Kliplerden kare sayfası çıkar ve gözle bak: dönme, şekil bozulması, yazı, duman, kıvılcım.
