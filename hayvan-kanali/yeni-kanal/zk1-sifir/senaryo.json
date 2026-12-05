@@ -12,24 +12,154 @@
  "karakter": "Kapsül (sabit sunucu karakter): 30'lu yaşlarda Türk erkek, kıvırcık koyu saç, ince bıyık, yuvarlak çerçeveli büyük gözlük, hardal sarısı örgü süveter yelek + beyaz gömlek, eski dijital kol saati. Türk 90'ları ev kartı: dantel örtü, tüplü TV, vitrinli büfe, halı, duvar saati. Logo, gerçek banknot deseni, portre, okunur yazı yok.",
  "bitis_sn": 1.6,
  "baslik": "Ya 6 sıfır hiç atılmasaydı? 💸",
- "kanca": ["6 SIFIR", "ATILMASAYDI"],
+ "kanca": [
+  "6 SIFIR",
+  "ATILMASAYDI"
+ ],
  "muzik": "lyria_merak",
  "ilk_kare": "Türk 90'ları salonu: Kapsül'ün küçük cüzdanından çığ gibi para fışkırıyor, ağzı açık kameraya bakıyor; kapak 6 SIFIR / ATILMASAYDI",
  "kapsam": "Tek bilgi: 1 Ocak 2005'te 6 sıfır atıldı (1.000.000 TL = 1 YTL, 5083 sayılı Kanun). Ya olsaydı bölümü saf aritmetik (1 TL = 1.000.000 eski TL); gerçek fiyat rakamı yok. Ana ders: sıfır atmak paranın alım gücünü değiştirmez. Siyaset/hükümet yorumu, enflasyon suçlaması, 'ay sonu' esprisi YOK.",
  "sahneler": [
-  {"ad": "Kanca", "cumleler": [
-   {"yazi": "Altı sıfır atılmasaydı, cebinde bin lira olan herkes milyarder olurdu.", "dayanak": "aritmetik: 1.000 TL × 1.000.000 = 1.000.000.000 eski TL (5083 s. Kanun oranı)", "sahne": "s1: salonda cüzdandan para çığı, şaşkın yüz (ilk kare)"}
-  ]},
-  {"ad": "Geçmiş", "cumleler": [
-   {"yazi": "2005'te bir milyon lira, tek bir Yeni Türk Lirası oldu.", "dayanak": "5083 sayılı Türkiye Cumhuriyeti Devletinin Para Birimi Hakkında Kanun; TCMB", "sahne": "s2: terazide dev eski para destesi = tek madeni para"},
-   {"yazi": "Cüzdanlarda yirmi milyonluk banknotlar dolaşıyordu.", "dayanak": "TCMB banknot arşivi: 7. emisyon 20.000.000 TL (2001–2005)", "sahne": "s3: 90'lar bakkal, Kapsül tek ekmek için kalın deste uzatıyor"},
-   {"yazi": "Paramız, dünyanın en değersiz paraları arasına girmişti.", "dayanak": "Guinness Rekorlar Kitabı 'en değersiz para birimi' (1995, 1996, 1999–2004) — doğrulanacak", "sahne": "s4: Kapsül para yığınının üstünde, paralar rüzgârda uçuşuyor"}
-  ]},
-  {"ad": "Ya olsaydı", "cumleler": [
-   {"yazi": "Sıfırlar dursaydı, bugünkü iki yüzlük banknot iki yüz milyon olurdu.", "dayanak": "aritmetik; bugünkü en büyük banknot 200 TL (TCMB E9) — doğrulanacak", "sahne": "s5: genel banknotun arkasından parlayan 3D sıfırlar dizilip uzuyor"},
-   {"yazi": "Bir simit için milyonlar sayar, maaşını milyarla alırdın.", "dayanak": "aritmetik: simit > 1 TL → > 1.000.000 eski TL; maaş > 1.000 TL → > 1 milyar eski TL", "sahne": "s6: simitçi tezgâhı, Kapsül tek simit için deste sayıyor"},
-   {"yazi": "Ama simit yine aynı simit olurdu; sıfır atmak paranın değerini değiştirmez.", "dayanak": "TCMB / 5083 s. Kanun gerekçesi: yeniden değerleme alım gücünü değiştirmez", "sahne": "s7: Kapsül simiti kaldırıp omuz silker"},
-   {"yazi": "Sadece hesap makinen bu sıfırlara yetmezdi.", "dayanak": "8 haneli cep hesap makinesi: 200.000.000 = 9 hane", "sahne": "s8: Kapsül eski hesap makinesine sıfır basıyor, makine titreyip yayı fırlıyor (sessiz son espri)"}
-  ]}
+  {
+   "ad": "Kanca",
+   "cumleler": [
+    {
+     "yazi": "Altı sıfır atılmasaydı, cebinde bin lira olan herkes milyarder olurdu.",
+     "dayanak": "aritmetik: 1.000 TL × 1.000.000 = 1.000.000.000 eski TL (5083 s. Kanun oranı)",
+     "sahne": "s1: salonda cüzdandan para çığı, şaşkın yüz (ilk kare)",
+     "sfx": [
+      {
+       "ad": "freesound/kagit_hisirti.mp3",
+       "t": 0,
+       "db": -15,
+       "sure": 1.6
+      },
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 0.0,
+       "db": -20,
+       "sure": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Geçmiş",
+   "cumleler": [
+    {
+     "yazi": "İki bin beşte bir milyon lira, tek bir Yeni Türk Lirası oldu.",
+     "dayanak": "TCMB Cumhuriyet Dönemi Banknotları: 6 sıfır, 1 Ocak 2005; 5083 s. Kanun (RG 31.01.2004/25363)",
+     "sahne": "s2: terazide dev eski para destesi = tek madeni para",
+     "sfx": [
+      {
+       "ad": "freesound/bozuk_para.mp3",
+       "t": 1.7,
+       "db": -15,
+       "sure": 0.55
+      }
+     ]
+    },
+    {
+     "yazi": "Cüzdanlarda yirmi milyonluk banknotlar dolaşıyordu.",
+     "dayanak": "TCMB: E7 (2002 itibarıyla 20.000.000 TL dahil), 1 Ocak 2006'da tedavülden kalktı",
+     "sahne": "s3: 90'lar bakkal, Kapsül tek ekmek için kalın deste uzatıyor",
+     "sfx": [
+      {
+       "ad": "freesound/para_sayma.mp3",
+       "t": 0.4,
+       "db": -20,
+       "sure": 1.6
+      }
+     ]
+    },
+    {
+     "yazi": "Paramız, dünyanın en değersiz paraları arasına girmişti.",
+     "dayanak": "Basında Guinness 'en değersiz para' 1999–2004 (Wikipedia Turkish lira); 2000'de 1 $ ≈ 620.000 TL. Guinness birincil kaynak DEĞİL (doğrulanamadı)",
+     "sahne": "s4: Kapsül para yığınının üstünde, paralar rüzgârda uçuşuyor",
+     "sfx": [
+      {
+       "ad": "freesound/ruzgar.mp3",
+       "t": 0.0,
+       "db": -21,
+       "sure": 3.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Ya olsaydı",
+   "cumleler": [
+    {
+     "yazi": "Sıfırlar dursaydı, bugünkü iki yüzlük banknot iki yüz milyon olurdu.",
+     "dayanak": "aritmetik; TCMB Dolaşımdaki Banknotlar: E9 en büyük 200 TL (5 Ara 2026) — yayından önce yeniden bak",
+     "sahne": "s5: genel banknotun arkasından parlayan 3D sıfırlar dizilip uzuyor",
+     "sfx": [
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 0.2,
+       "db": -22,
+       "sure": 1.0
+      },
+      {
+       "ad": "freesound/zip_cizgi.mp3",
+       "t": 0.9,
+       "db": -21,
+       "sure": 0.6
+      }
+     ]
+    },
+    {
+     "yazi": "Bir simit için milyonlar sayar, maaşını milyarla alırdın.",
+     "dayanak": "aritmetik: simit > 1 TL → > 1.000.000 eski TL; maaş > 1.000 TL → > 1 milyar eski TL",
+     "sahne": "s6: simitçi tezgâhı, Kapsül tek simit için deste sayıyor",
+     "sfx": [
+      {
+       "ad": "freesound/para_sayma.mp3",
+       "t": 0.0,
+       "db": -19,
+       "sure": 2.2
+      }
+     ]
+    },
+    {
+     "yazi": "Ama simit yine aynı simit olurdu; sıfır atmak paranın alım gücünü değiştirmez.",
+     "dayanak": "genel redenominasyon tanımı (Wikipedia Redenomination / Revaluation of the Turkish lira)",
+     "sahne": "s7: Kapsül simiti kaldırıp omuz silker",
+     "sfx": [
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 2.6,
+       "db": -24,
+       "sure": 1.0
+      }
+     ]
+    },
+    {
+     "yazi": "Sadece sekiz haneli hesap makinen bu sıfırlara yetmezdi.",
+     "dayanak": "8 haneli cep hesap makinesi: 200.000.000 = 9 hane",
+     "sahne": "s8: Kapsül eski hesap makinesine sıfır basıyor, makine titreyip yayı fırlıyor (sessiz son espri)",
+     "sfx": [
+      {
+       "ad": "freesound/hesap_makinesi.mp3",
+       "t": 0.0,
+       "db": -17,
+       "sure": 1.4
+      },
+      {
+       "ad": "freesound/boing.mp3",
+       "t": 3.3,
+       "db": -14,
+       "sure": 1.0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "kaynaklar": [
+  "TCMB — Cumhuriyet Dönemi Banknotları (emisyon grupları): https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Banknotlar/Cumhuriyet+Donemi+Banknotlari",
+  "TCMB — Dolaşımdaki Banknotlar: https://tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Banknotlar/Dolasimdaki+Banknotlar"
  ]
 }

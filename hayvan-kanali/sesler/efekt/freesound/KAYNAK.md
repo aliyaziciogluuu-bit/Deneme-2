@@ -35,3 +35,9 @@
 - kilit_acma.mp3 ← Freesound #458406 (Breviceps, "Unlock the door (2)"), CC0 1.0, https://freesound.org/s/458406/
 - islik_masum.mp3 ← Freesound #146887 (elle-trudgett, "Innocent Whistle"), CC0 1.0, https://freesound.org/s/146887/
 - zip_cizgi.mp3 ← Freesound #181803 (martian, "zip in and out marti cartoon"), CC0 1.0, https://freesound.org/s/181803/
+- para_sayma.mp3 ← Freesound #178097 (madvedj, "banknote-counter.wav"), CC0 1.0, https://freesound.org/s/178097/ (5 Ara, Zaman Kapsülü ZK1)
+- ruzgar.mp3 ← Freesound #726317 (ZIP.Creates, "wind 6"), CC0 1.0, https://freesound.org/s/726317/
+- bozuk_para.mp3 ← Freesound #350869 (cabled_mess, "Coin_C_06"), CC0 1.0, https://freesound.org/s/350869/
+- yazar_kasa.mp3 ← Freesound #475915 (Tompalompa, "Vintage cash register.m4a"), CC0 1.0, https://freesound.org/s/475915/
+- kagit_hisirti.mp3 ← Freesound #642770 (meeser9, "Paper shuffling.mp3"), CC0 1.0, https://freesound.org/s/642770/
+- hesap_makinesi.mp3 ← Freesound #506529 (nodzSound, "Calculator_Press_Keys.wav"), CC0 1.0, https://freesound.org/s/506529/

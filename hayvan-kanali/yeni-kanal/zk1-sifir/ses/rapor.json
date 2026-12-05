@@ -1,0 +1,58 @@
+{
+ "000": {
+  "yazi": "Altı sıfır atılmasaydı, cebinde bin lira olan herkes milyarder olurdu.",
+  "duyulan": "Altı sıfır atılmasaydı, cebinde bin lira olan herkes milyarder olurdu.",
+  "hata": 0,
+  "sure": 4.08,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "İki bin beşte bir milyon lira, tek bir Yeni Türk Lirası oldu.",
+  "duyulan": "2005'te 1 milyon lira, tek bir yeni Türk lirası oldu.",
+  "hata": 0,
+  "sure": 4.08,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Cüzdanlarda yirmi milyonluk banknotlar dolaşıyordu.",
+  "duyulan": "Cüzdanlarda 20 milyonluk banknotlar dolaşıyordu.",
+  "hata": 0,
+  "sure": 3.1,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Paramız, dünyanın en değersiz paraları arasına girmişti.",
+  "duyulan": "Paramız dünyanın en değersiz paraları arasına girmişti.",
+  "hata": 0,
+  "sure": 3.38,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Sıfırlar dursaydı, bugünkü iki yüzlük banknot iki yüz milyon olurdu.",
+  "duyulan": "Sıfırlar dursaydı bugünkü 200'lük banknot 200 milyon olurdu.",
+  "hata": 0,
+  "sure": 4.74,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Bir simit için milyonlar sayar, maaşını milyarla alırdın.",
+  "duyulan": "Bir simit için milyonlar sayar maaşını milyarlarla alırdın.",
+  "hata": 1,
+  "sure": 3.66,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Ama simit yine aynı simit olurdu; sıfır atmak paranın alım gücünü değiştirmez.",
+  "duyulan": "Ama simit yine aynı simit olurdu. Sıfır atmak, paranın alım gücünü değiştirmez.",
+  "hata": 0,
+  "sure": 4.54,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Sadece sekiz haneli hesap makinen bu sıfırlara yetmezdi.",
+  "duyulan": "Sadece 8 haneli hesap makinen bu sıfırlara yetmezdi.",
+  "hata": 0,
+  "sure": 3.68,
+  "uygun": true
+ }
+}

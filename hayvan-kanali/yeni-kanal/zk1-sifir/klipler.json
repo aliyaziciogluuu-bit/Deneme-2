@@ -1,0 +1,79 @@
+{
+ "model": "kling",
+ "bitis": "ayni",
+ "not": "ZK1; s8 başlangıç s8_bas + bitiş s8_bit (duman dersi).",
+ "klipler": [
+  {
+   "ad": "s1a",
+   "gorsel": "s1a",
+   "sure": 5,
+   "istem": "Explosive motion from the first frame: paper money keeps bursting out of the open wallet and flying up and around him, his jaw drops further, eyes widen, he leans back slightly in shock; static camera. the man keeps exactly the same look (curly dark brown hair, thin mustache, round tortoiseshell glasses, mustard-yellow knitted sweater vest, white collared shirt, black digital wristwatch). Smooth, fluid, natural motion, consistent anatomy and face throughout, no new people appear, no morphing, no extra fingers or limbs, the paper money stays blank with no text or numbers, no text.",
+   "olumsuz": "extra limbs, extra fingers, mutated hands, morphing face, changing face, melting, text, letters, numbers, digits on money, watermark, flicker, sudden camera cut, blurry, distorted face, extra people, smoke, cigarette",
+   "bitis": "ayni"
+  },
+  {
+   "ad": "s1b",
+   "gorsel": "s1b",
+   "sure": 5,
+   "istem": "Paper money rains down and swirls around him, he laughs with his arms up and spins half a turn in joy; static camera, slight low angle. the man keeps exactly the same look (curly dark brown hair, thin mustache, round tortoiseshell glasses, mustard-yellow knitted sweater vest, white collared shirt, black digital wristwatch). Smooth, fluid, natural motion, consistent anatomy and face throughout, no new people appear, no morphing, no extra fingers or limbs, the paper money stays blank with no text or numbers, no text.",
+   "olumsuz": "extra limbs, extra fingers, mutated hands, morphing face, changing face, melting, text, letters, numbers, digits on money, watermark, flicker, sudden camera cut, blurry, distorted face, extra people, smoke, cigarette",
+   "bitis": "ayni"
+  },
+  {
+   "ad": "s2a",
+   "gorsel": "s2a",
+   "sure": 5,
+   "istem": "The tall stack of money on the left pan and the single coin on the right pan sway gently and settle perfectly balanced; the man's eyebrows rise and he slowly pushes his glasses up his nose in amazement; very slow push-in on the scale. the man keeps exactly the same look (curly dark brown hair, thin mustache, round tortoiseshell glasses, mustard-yellow knitted sweater vest, white collared shirt, black digital wristwatch). Smooth, fluid, natural motion, consistent anatomy and face throughout, no new people appear, no morphing, no extra fingers or limbs, the paper money stays blank with no text or numbers, no text.",
+   "olumsuz": "extra limbs, extra fingers, mutated hands, morphing face, changing face, melting, text, letters, numbers, digits on money, watermark, flicker, sudden camera cut, blurry, distorted face, extra people, smoke, cigarette",
+   "bitis": "ayni"
+  },
+  {
+   "ad": "s3a",
+   "gorsel": "s3a",
+   "sure": 5,
+   "istem": "The man pushes the thick bundle of money across the counter, the shopkeeper's hand takes it with effort, the man glances at the single loaf of bread and back with a polite awkward smile; static camera. the man keeps exactly the same look (curly dark brown hair, thin mustache, round tortoiseshell glasses, mustard-yellow knitted sweater vest, white collared shirt, black digital wristwatch). Smooth, fluid, natural motion, consistent anatomy and face throughout, no new people appear, no morphing, no extra fingers or limbs, the paper money stays blank with no text or numbers, no text.",
+   "olumsuz": "extra limbs, extra fingers, mutated hands, morphing face, changing face, melting, text, letters, numbers, digits on money, watermark, flicker, sudden camera cut, blurry, distorted face, extra people, smoke, cigarette",
+   "bitis": "ayni"
+  },
+  {
+   "ad": "s4a",
+   "gorsel": "s4a",
+   "sure": 5,
+   "istem": "A gust of wind blows loose notes off the pile and away down the street like autumn leaves, the man sighs, shoulders drop, looking sadly at the single note in his hand; slow gentle camera pull-back. the man keeps exactly the same look (curly dark brown hair, thin mustache, round tortoiseshell glasses, mustard-yellow knitted sweater vest, white collared shirt, black digital wristwatch). Smooth, fluid, natural motion, consistent anatomy and face throughout, no new people appear, no morphing, no extra fingers or limbs, the paper money stays blank with no text or numbers, no text.",
+   "olumsuz": "extra limbs, extra fingers, mutated hands, morphing face, changing face, melting, text, letters, numbers, digits on money, watermark, flicker, sudden camera cut, blurry, distorted face, extra people, smoke, cigarette",
+   "bitis": "ayni"
+  },
+  {
+   "ad": "s5a",
+   "gorsel": "s5a",
+   "sure": 5,
+   "istem": "The chain of glowing golden zero shapes keeps streaming out from the banknote's edge, one new zero after another, curling around the room; the man's eyes follow the zeros in disbelief, mouth opening slightly; static camera. the man keeps exactly the same look (curly dark brown hair, thin mustache, round tortoiseshell glasses, mustard-yellow knitted sweater vest, white collared shirt, black digital wristwatch). Smooth, fluid, natural motion, consistent anatomy and face throughout, no new people appear, no morphing, no extra fingers or limbs, the paper money stays blank with no text or numbers, no text.",
+   "olumsuz": "extra limbs, extra fingers, mutated hands, morphing face, changing face, melting, text, letters, numbers, digits on money, watermark, flicker, sudden camera cut, blurry, distorted face, extra people, smoke, cigarette",
+   "bitis": "ayni"
+  },
+  {
+   "ad": "s6a",
+   "gorsel": "s6a",
+   "sure": 5,
+   "istem": "The man frantically counts notes from the tall stack, licking his thumb, sweating; the vendor's hand patiently waits holding the single simit; static camera. the man keeps exactly the same look (curly dark brown hair, thin mustache, round tortoiseshell glasses, mustard-yellow knitted sweater vest, white collared shirt, black digital wristwatch). Smooth, fluid, natural motion, consistent anatomy and face throughout, no new people appear, no morphing, no extra fingers or limbs, the paper money stays blank with no text or numbers, no text.",
+   "olumsuz": "extra limbs, extra fingers, mutated hands, morphing face, changing face, melting, text, letters, numbers, digits on money, watermark, flicker, sudden camera cut, blurry, distorted face, extra people, smoke, cigarette",
+   "bitis": "ayni"
+  },
+  {
+   "ad": "s7a",
+   "gorsel": "s7a",
+   "sure": 5,
+   "istem": "The man raises the simit a little, gives a calm wise smile and a small shrug with his open hand, as if saying it is still the same simit; static camera. the man keeps exactly the same look (curly dark brown hair, thin mustache, round tortoiseshell glasses, mustard-yellow knitted sweater vest, white collared shirt, black digital wristwatch). Smooth, fluid, natural motion, consistent anatomy and face throughout, no new people appear, no morphing, no extra fingers or limbs, the paper money stays blank with no text or numbers, no text.",
+   "olumsuz": "extra limbs, extra fingers, mutated hands, morphing face, changing face, melting, text, letters, numbers, digits on money, watermark, flicker, sudden camera cut, blurry, distorted face, extra people, smoke, cigarette",
+   "bitis": "ayni"
+  },
+  {
+   "ad": "s8",
+   "gorsel": "s8_bas",
+   "sure": 5,
+   "istem": "He presses the calculator key; the calculator shakes, then its keys and a small spring pop up into the air comically, he jerks back in surprise, glasses slipping down his nose; static camera. the man keeps exactly the same look (curly dark brown hair, thin mustache, round tortoiseshell glasses, mustard-yellow knitted sweater vest, white collared shirt, black digital wristwatch). Smooth, fluid, natural motion, consistent anatomy and face throughout, no new people appear, no morphing, no extra fingers or limbs, the paper money stays blank with no text or numbers, no text.",
+   "olumsuz": "extra limbs, extra fingers, mutated hands, morphing face, changing face, melting, text, letters, numbers, digits on money, watermark, flicker, sudden camera cut, blurry, distorted face, extra people, smoke, cigarette",
+   "bitis": "s8_bit"
+  }
+ ]
+}
