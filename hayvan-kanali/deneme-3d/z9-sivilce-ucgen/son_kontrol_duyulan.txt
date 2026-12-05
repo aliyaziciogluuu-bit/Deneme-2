@@ -1,6 +1,6 @@
 000 fark=0 | Buraya yüzün tehlike üçgeni deniyor. || Buraya yüzün tehlike üçgeni deniyor.
 001 fark=0 | Çok nadir ama buradan ciddi bir enfeksiyon yayılabilir. Neden mi? || Çok nadir ama buradan ciddi bir enfeksiyon yayılabilir. Neden mi?
 002 fark=0 | Çünkü buradaki damarlar gözün arkasına bağlanır; mikrop yayılabilir. || Çünkü buradaki damarlar gözün arkasına bağlanır, mikrop yayılabilir.
-003 fark=0 | Sıkma; ılık bez koy, geçmezse dermatoloğa git. || Sıkma, ılık bez koy, geçmezse dermatoloğa git.
-004 fark=1 | Göz çevresi şişerse, ateşlenirsen ya da görmen değişirse hemen hekime git. || Göz çevresi şişerse, ateşlenirsen ya da görmen değişirse, hemen ekime git! || large-v3: Göz çevresi şişerse, ateşlenirsen ya da görmen değişirse hemen hekime git.
+003 fark=1 | Sıkma; ılık bez koy, geçmezse dermatoloğa git. || Sıkma, ılık bez koyup geçmezse dermatoloğa git. || large-v3: Sıkma! Ilık bez koy, geçmezse dermatoloğa git.
+004 fark=0 | Göz çevresi şişerse, ateşlenirsen ya da görmen değişirse hemen hekime git. || Göz çevresi şişerse, ateşlenirsen ya da görmen değişirse hemen hekime git.
 005 fark=0 | Erken fark edilirse tedavisi var; en kolayı hiç sıkmamak. || Erken fark edilirse tedavisi var. En kolayı hiç sıkmamak.
