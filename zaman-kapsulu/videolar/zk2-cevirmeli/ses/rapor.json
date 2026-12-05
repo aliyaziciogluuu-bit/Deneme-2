@@ -1,0 +1,53 @@
+{
+ "000": {
+  "yazi": "İnternet hâlâ çevirmeli olsaydı, bir fotoğrafı açmak yaklaşık yedi dakika sürerdi.",
+  "duyulan": "İnternet hâlâ çevirmeli olsaydı bir fotoğrafı açmak yaklaşık 7 dakika sürerdi.",
+  "hata": 0,
+  "sure": 5.5,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Doksanlarda internete girmek için önce modemin bağırmasını beklerdin.",
+  "duyulan": "90'larda internete girmek için önce modemin bağırmasını beklerdin.",
+  "hata": 0,
+  "sure": 3.66,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Sen bağlıyken ev telefonunu arayanlar çoğunlukla meşgul sesi duyardı.",
+  "duyulan": "Sen bağlıyken el telefonunu arayanlar çoğunlukla meşgul sesi duyardı.",
+  "hata": 1,
+  "sure": 3.7,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Hız da en fazla saniyede elli altı kilobitti.",
+  "duyulan": "Hız da en fazla saniyede 56 kilo bitti.",
+  "hata": 0,
+  "sure": 3.3,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "004": {
+  "yazi": "Bugün o hızla yüksek çözünürlüklü bir dizi bölümü günlerce inerdi.",
+  "duyulan": "Bugün o hızla yüksek çözünürlükli bir dizi bölümü günlerce inerdi.",
+  "hata": 1,
+  "sure": 3.72,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Görüntülü arama mı? Yüzün takılan, donuk bir resim gibi gelirdi.",
+  "duyulan": "Görüntülü aramamı, yüzün takılan donuk bir resim gibi gelirdi.",
+  "hata": 0,
+  "sure": 3.82,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Tam bitmek üzereyken biri telefonu kaldırırsa, çoğu zaman baştan başlardın.",
+  "duyulan": "Tam bitmek üzereyken biri telefonu kaldırırsa çoğu zaman baştan başlardın.",
+  "hata": 0,
+  "sure": 4.24,
+  "uygun": true,
+  "tek_basina": true
+ }
+}

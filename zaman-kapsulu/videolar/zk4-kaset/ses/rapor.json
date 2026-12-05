@@ -1,0 +1,51 @@
+{
+ "000": {
+  "yazi": "Bin şarkılık listen kasette olsaydı, kabaca kırk beş kaset taşıman gerekirdi.",
+  "duyulan": "1000 şarkılık listen kasette olsaydı, kabaca 45 kaset taşıman gerekirdi.",
+  "hata": 0,
+  "sure": 4.56,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Doksan dakikalık bir kasete kabaca yirmi şarkı sığardı.",
+  "duyulan": "90 dakikalık bir kasete kabaca 20 şarkısı ağırdı.",
+  "hata": 2,
+  "sure": 3.44,
+  "uygun": false
+ },
+ "002": {
+  "yazi": "İstediğin şarkıyı bulmak için bandı ileri geri sarıp dururdun.",
+  "duyulan": "İstediğin şarkıyı bulmak için bandı ileri geri sarıp dururdun.",
+  "hata": 0,
+  "sure": 3.42,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Radyodan kayıt yaparken de sunucu çoğu zaman şarkının üstüne konuşurdu.",
+  "duyulan": "Radyodan kayıt yaparken de sunucu çoğu zaman şarkının üstüne konuşurdu.",
+  "hata": 0,
+  "sure": 3.46,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Kırk beş kaset üst üste dizilince yarım metreyi aşan bir kule olurdu.",
+  "duyulan": "45 kaset üst üste dizilince yarım metreyi aşan bir kule olurdu.",
+  "hata": 0,
+  "sure": 3.82,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Bant bir kez teybe dolanırsa, en sevdiğin şarkı bir daha eskisi gibi çalmayabilirdi.",
+  "duyulan": "Vant bir kez teybe dolanırsa en sevdiğin şarkı bir daha eskisi gibi çalmayabilirdi.",
+  "hata": 1,
+  "sure": 4.82,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Ama kendi elinle hazırladığın karışık kaset, o zamanın en içten hediyelerinden biriydi.",
+  "duyulan": "Ama kendi elinle hazırladığın karışık kaset o zamanın en içten hediyelerinden biriydi.",
+  "hata": 0,
+  "sure": 5.74,
+  "uygun": true
+ }
+}

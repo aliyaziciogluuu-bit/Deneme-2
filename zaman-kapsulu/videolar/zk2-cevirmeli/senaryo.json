@@ -38,7 +38,22 @@
     {
      "yazi": "İnternet hâlâ çevirmeli olsaydı, bir fotoğrafı açmak yaklaşık yedi dakika sürerdi.",
      "dayanak": "aritmetik: telefon fotoğrafı 2–5 MB; 3 MB × 8 / 56 kbit/sn ≈ 7,1 dk (en iyi durum; pratik 40–50 kbit/sn ile 8–10 dk)",
-     "sahne": "s1: Kapsül tüplü monitörde satır satır açılan fotoğrafı bekliyor, kum saati"
+     "sahne": "s1: Kapsül tüplü monitörde satır satır açılan fotoğrafı bekliyor, kum saati",
+     "sfx": [
+      {
+       "ad": "freesound/tiktak.mp3",
+       "t": 0,
+       "db": -21,
+       "sure": 2.0
+      },
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 0,
+       "db": -21,
+       "sure": 0.7
+      }
+     ],
+     "sonra_bekle": 0.3
     }
    ]
   },
@@ -48,17 +63,42 @@
     {
      "yazi": "Doksanlarda internete girmek için önce modemin bağırmasını beklerdin.",
      "dayanak": "çevirmeli modem el sıkışma sesi",
-     "sahne": "s2: bej modem ışıkları yanıp sönüyor, Kapsül kulaklarını kapatıyor"
+     "sahne": "s2: bej modem ışıkları yanıp sönüyor, Kapsül kulaklarını kapatıyor",
+     "sfx": [
+      {
+       "ad": "freesound/modem.mp3",
+       "t": 0.2,
+       "db": -25,
+       "sure": 2.6
+      }
+     ]
     },
     {
      "yazi": "Sen bağlıyken ev telefonunu arayanlar çoğunlukla meşgul sesi duyardı.",
      "dayanak": "çevirmeli bağlantı telefon hattını meşgul eder",
-     "sahne": "s3: duvar telefonu, Kapsül ahizeyi kaldırıp kulağına tutuyor"
+     "sahne": "s3: duvar telefonu, Kapsül ahizeyi kaldırıp kulağına tutuyor",
+     "sfx": [
+      {
+       "ad": "freesound/mesgul_tr.mp3",
+       "t": 0.3,
+       "db": -23,
+       "sure": 2.5
+      }
+     ]
     },
     {
-     "yazi": "Çünkü bağlantı telefon hattından geçerdi ve indirme hızı en fazla saniyede elli altı kilobitti.",
+     "yazi": "Hız da en fazla saniyede elli altı kilobitti.",
      "dayanak": "ITU-T V.90/V.92: 56 kbit/sn indirme üst sınırı",
-     "sahne": "s4: telefon kablosu modeme, kablodan geçen tek tük ışık parçacıkları"
+     "sahne": "s4: telefon kablosu modeme, kablodan geçen tek tük ışık parçacıkları",
+     "sfx": [
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 0.2,
+       "db": -23,
+       "sure": 0.9
+      }
+     ],
+     "sonra_bekle": 0.3
     }
    ]
   },
@@ -68,17 +108,47 @@
     {
      "yazi": "Bugün o hızla yüksek çözünürlüklü bir dizi bölümü günlerce inerdi.",
      "dayanak": "HD akış saatte en fazla ~3 GB (Netflix yardım) → 56 kbit/sn'de ≈119 sa ≈ 5 gün",
-     "sahne": "s5: Kapsül monitör başında uyuyakalmış, takvim yaprakları uçuyor"
+     "sahne": "s5: Kapsül monitör başında uyuyakalmış, takvim yaprakları uçuyor",
+     "sfx": [
+      {
+       "ad": "freesound/kagit_hisirti.mp3",
+       "t": 0.4,
+       "db": -20,
+       "sure": 1.5
+      }
+     ]
     },
     {
      "yazi": "Görüntülü arama mı? Yüzün takılan, donuk bir resim gibi gelirdi.",
      "dayanak": "56 kbit/sn ile video yalnız çok düşük çözünürlük/kare hızında",
-     "sahne": "s6: Kapsül monitördeki pikselli donuk yüze el sallıyor"
+     "sahne": "s6: Kapsül monitördeki pikselli donuk yüze el sallıyor",
+     "sfx": [
+      {
+       "ad": "freesound/hata.mp3",
+       "t": 1.6,
+       "db": -21,
+       "sure": 0.8
+      }
+     ]
     },
     {
-     "yazi": "Tam bitmek üzereyken biri telefonu kaldırırsa, bağlantı kopar ve çoğu zaman baştan başlardın.",
+     "yazi": "Tam bitmek üzereyken biri telefonu kaldırırsa, çoğu zaman baştan başlardın.",
      "dayanak": "telefon kaldırılınca çevirmeli bağlantı kopar",
-     "sahne": "s7: dolmak üzere ilerleme çubuğu, arkada el ahizeyi kaldırıyor · s8: bağlantı kopuyor, Kapsül çığlık atıyor (son espri)"
+     "sahne": "s7: dolmak üzere ilerleme çubuğu, arkada el ahizeyi kaldırıyor · s8: bağlantı kopuyor, Kapsül çığlık atıyor (son espri)",
+     "sfx": [
+      {
+       "ad": "freesound/ahize.mp3",
+       "t": 0.5,
+       "db": -19,
+       "sure": 1.0
+      },
+      {
+       "ad": "freesound/hayal_kirikligi.mp3",
+       "t": 3.85,
+       "db": -18,
+       "sure": 1.3
+      }
+     ]
     }
    ]
   }

@@ -1,0 +1,51 @@
+{
+ "000": {
+  "yazi": "Tüplü televizyona vurunca görüntünün düzelmesi tesadüf değildi.",
+  "duyulan": "Tüplü televizyona vurunca görüntünün düzelmesi tesadüf değildi.",
+  "hata": 0,
+  "sure": 3.72,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Karlanınca anten çevrilirdi; görüntü gelip gidiyorsa kasaya şaplak atılırdı.",
+  "duyulan": "Karlanınca anten çevrilirdi, görüntü gelip gidiyorsa kasaya şaplak atılırdı.",
+  "hata": 0,
+  "sure": 4.36,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Çünkü çoğu zaman gevşemiş bir bağlantı ya da çatlamış bir lehim vardı.",
+  "duyulan": "Çünkü çoğu zaman gevşemiş bir bağlantı ya da çatlamış bir lehim vardı.",
+  "hata": 0,
+  "sure": 4.1,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Vuruşun titreşimi, kopan teması bir anlığına yeniden birleştirirdi.",
+  "duyulan": "Vuruş'un titreşimi, kopan teması bir anlığına yeniden birleştirirdi.",
+  "hata": 0,
+  "sure": 3.76,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Yani tamir değil, çoğu zaman kısa bir erteleme; arıza yine dönerdi.",
+  "duyulan": "Yani tamir değil, çoğu zaman kısa bir erteleme. Arza yine dönerdi.",
+  "hata": 1,
+  "sure": 4.62,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Ama sakın içini açma; tüp, fişten çekilse bile tehlikeli elektrik tutabilir.",
+  "duyulan": "Ama sakın içini açma, tüp fişten çekilse bile tehlikeli elektrik tutabilir.",
+  "hata": 0,
+  "sure": 4.82,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Kısacası her evin bir televizyon ustası vardı: babaların avucu.",
+  "duyulan": "Kısacası, her evin bir televizyon ustası vardı. Babaların Avucu",
+  "hata": 0,
+  "sure": 3.96,
+  "uygun": true
+ }
+}

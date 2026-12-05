@@ -37,7 +37,22 @@
     {
      "yazi": "Tüplü televizyona vurunca görüntünün düzelmesi tesadüf değildi.",
      "dayanak": "teknik açıklama aşağıda (doğrulanacak)",
-     "sahne": "s1: Kapsül gidip gelen, yatay çizgili/renk kaçmış görüntülü TV'ye şaplak, görüntü düzeliyor (ilk kare; KARLI DEĞİL)"
+     "sahne": "s1: Kapsül gidip gelen, yatay çizgili/renk kaçmış görüntülü TV'ye şaplak, görüntü düzeliyor (ilk kare; KARLI DEĞİL)",
+     "sfx": [
+      {
+       "ad": "freesound/saplak.mp3",
+       "t": 0.05,
+       "db": -14,
+       "sure": 0.5
+      },
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 0,
+       "db": -22,
+       "sure": 0.7
+      }
+     ],
+     "sonra_bekle": 0.3
     }
    ]
   },
@@ -47,7 +62,16 @@
     {
      "yazi": "Karlanınca anten çevrilirdi; görüntü gelip gidiyorsa kasaya şaplak atılırdı.",
      "dayanak": "kültürel anlatı",
-     "sahne": "s2: Kapsül TV üstündeki tavşan kulağı anteni çeviriyor, ekran karlı"
+     "sahne": "s2: Kapsül TV üstündeki tavşan kulağı anteni çeviriyor, ekran karlı",
+     "sfx": [
+      {
+       "ad": "freesound/tv_karlanma.mp3",
+       "t": 0,
+       "db": -25,
+       "sure": 2.5
+      }
+     ],
+     "sonra_bekle": 0.3
     }
    ]
   },
@@ -57,22 +81,55 @@
     {
      "yazi": "Çünkü çoğu zaman gevşemiş bir bağlantı ya da çatlamış bir lehim vardı.",
      "dayanak": "elektronik onarım kaynakları: soğuk/çatlak lehim, gevşek konnektör (doğrulanacak)",
-     "sahne": "s3: TV kartı makro, çatlak lehim noktası parlıyor"
+     "sahne": "s3: TV kartı makro, çatlak lehim noktası parlıyor",
+     "sfx": [
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 0.3,
+       "db": -22,
+       "sure": 0.9
+      }
+     ]
     },
     {
      "yazi": "Vuruşun titreşimi, kopan teması bir anlığına yeniden birleştirirdi.",
      "dayanak": "titreşim aralıklı teması kapatır",
-     "sahne": "s4: makro: çatlak lehim titreşimle kapanıyor, kıvılcımsız ışık akışı"
+     "sahne": "s4: makro: çatlak lehim titreşimle kapanıyor, kıvılcımsız ışık akışı",
+     "sfx": [
+      {
+       "ad": "freesound/zip_cizgi.mp3",
+       "t": 0.6,
+       "db": -22,
+       "sure": 0.6
+      }
+     ]
     },
     {
      "yazi": "Yani tamir değil, çoğu zaman kısa bir erteleme; arıza yine dönerdi.",
      "dayanak": "aralıklı arıza doğası",
-     "sahne": "s5: görüntü yeniden çizgilenip kayıyor, Kapsül iç çekiyor"
+     "sahne": "s5: görüntü yeniden çizgilenip kayıyor, Kapsül iç çekiyor",
+     "sfx": [
+      {
+       "ad": "freesound/tv_karlanma.mp3",
+       "t": 0.2,
+       "db": -25,
+       "sure": 1.6
+      }
+     ]
     },
     {
      "yazi": "Ama sakın içini açma; tüp, fişten çekilse bile tehlikeli elektrik tutabilir.",
      "dayanak": "CRT anodu kapatıldıktan sonra da yüksek gerilim tutar (doğrulanacak)",
-     "sahne": "s6: TV arka kapağı, Kapsül tornavidayı geri çekiyor, kırmızı uyarı parıltısı"
+     "sahne": "s6: TV arka kapağı, Kapsül tornavidayı geri çekiyor, kırmızı uyarı parıltısı",
+     "sfx": [
+      {
+       "ad": "freesound/gerilim.mp3",
+       "t": 0,
+       "db": -21,
+       "sure": 2.0
+      }
+     ],
+     "sonra_bekle": 0.3
     }
    ]
   },
@@ -82,7 +139,15 @@
     {
      "yazi": "Kısacası her evin bir televizyon ustası vardı: babaların avucu.",
      "dayanak": "espri",
-     "sahne": "s7: Kapsül avucunu üfleyip gururla poz veriyor, ekran pırıl pırıl (son espri)"
+     "sahne": "s7: Kapsül avucunu üfleyip gururla poz veriyor, ekran pırıl pırıl (son espri)",
+     "sfx": [
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 3.0,
+       "db": -21,
+       "sure": 0.9
+      }
+     ]
     }
    ]
   }
