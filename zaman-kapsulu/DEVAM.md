@@ -12,7 +12,7 @@ Bu dosya, Zaman Kapsülü işinin Avlu sohbetinden ayrı, yeni bir sohbette sür
 | Video | Durum |
 |---|---|
 | ZK1 `zk1-sifir` (Ya 6 sıfır atılmasaydı) | BİTTİ, onaylı. Yayından önce TCMB'de en büyük banknotun hâlâ 200 TL olduğunu kontrol et. |
-| ZK2 `zk2-cevirmeli` | BİTTİ, onaylı (28 sn). Teslim `zk2_cevirmeli.mp4`. Kanal sahibi \"kilobitti\"yi dinlesin. |
+| ZK2 `zk2-cevirmeli` | BİTTİ, onaylı (28 sn). Teslim `zk2_cevirmeli.mp4`. Kanal sahibi "kilobitti"yi dinlesin. |
 | ZK3 `zk3-tuplu-tv` | BİTTİ, onaylı (29 sn). Teslim `zk3_tuplu_tv.mp4`. Bilmiyordum testi hâlâ bekleniyor. |
 | ZK4 `zk4-kaset` | BİTTİ, onaylı (25 sn). Teslim `zk4_kaset.mp4`. |
 
