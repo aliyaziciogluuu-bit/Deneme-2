@@ -112,3 +112,6 @@ Süreç: kanal sahibi "insanlara ne verecek, neden izlesinler?" → spor fikri (
 - Mevcut kanal (@SahibimBilmesin) yeniden adlandırılacak: ad "Zaman Kapsülü", tanıtıcı @zamankapsulu (alınmışsa @zamankapsulutr / @zamankapsulu.tr).
 - A1 pilotu (Sahibim Bilmesin) arşivde kalır; dersleri geçerli.
 - Pilotlar (10 Ara'ya kadar, ≈12–15 $; para kanal sahibinin "başla"sıyla): ZK1 nostalji "Kasetleri neden kalemle sarardık?", ZK2 karışım "Ya 1995'te akıllı telefon olsaydı?". Ücretsiz işler (senaryo, bilgi kontrolü) hemen.
+
+## 5 Ara — kullanıcı adı
+@zamankapsulu, @zamankapsulutr, @zamankapsulum, @zamankapsulutv ve @zaman.kapsulu alınmış (kanal sahibi ilk ikisini denedi; diğerleri youtube.com/@ad kontrolüyle). Boş görünenler (404): @zamankapsulu.tr (1. öneri), @zaman_kapsulu, @zamankapsulu90, @zamankapsulu.tv. Kanal adı "Zaman Kapsülü" aynen kalabilir; ad benzersiz olmak zorunda değil.
