@@ -43,16 +43,6 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "s4a",
-     "klip": "s4a"
-    }
-   ],
-   "kesme": true
-  },
-  {
-   "n": 1,
-   "gorseller": [
-    {
      "gorsel": "s5a",
      "klip": "s5a",
      "kz": 1.2,
