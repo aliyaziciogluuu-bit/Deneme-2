@@ -21,6 +21,7 @@ Avludaki Komşular'dan **tamamen ayrı** bir kanal: aynı video iki kanala gitme
 Deprem/afet, sağlık, siyaset/seçim/enflasyon yorumu, terör, ünlüye ölüm/suç, markaya kanıtsız olumsuz iddia; logo, gerçek ünlü, gerçek banknot deseni, eski müzik/görüntü yok. AI beyanı her videoda "Evet". "Ya olsaydı" hesapları "yaklaşık/tahmin".
 
 ## Disiplin
+**KESİN KURAL (kanal sahibi, 5 Ara): Denetçilere göstermeden hiçbir şey kanal sahibine teslim edilmez ve yayına hazır sayılmaz.** Yeni video, onaylı videoya sonradan yapılan her değişiklik (kurgu, açılış, kapak, renk, ses, metin), kanal görselleri dahil. Görsel/kurgu → kalite kontrol (gerekirse görsel denetçi); metin → metin editörü; bilgi → bilgi kontrol. "Kendim baktım" yetmez. Denetim sürerken dosya kanal sahibine "taslak" diye bile gönderilmez.
 4 video + 72 saat verisi olmadan yön değişmez. İlk 4 videonun medyan izlemeye devam oranı <%45 ise önceden yazılı yeniden değerlendirme.
 
 Üretim adımları: `.claude/skills/zaman-kapsulu-yeni-video/SKILL.md`.

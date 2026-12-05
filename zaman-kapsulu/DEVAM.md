@@ -4,7 +4,7 @@ Bu dosya, Zaman Kapsülü işinin Avlu sohbetinden ayrı, yeni bir sohbette sür
 Önce `zaman-kapsulu/README.md`, `.claude/skills/zaman-kapsulu-yeni-video/SKILL.md` ve `zaman-kapsulu/kanal/dersler.md` dosyalarını oku.
 
 ## Kanal
-- Ad: **Zaman Kapsülü**, kullanıcı adı @zamankapsulu90 (eski @SahibimBilmesin). Profil resmi: `videolar/kanal-gorselleri/profil_1.jpg` (seçildi, kanal sahibi PC'den yükleyecek).
+- Ad: **Zaman Kapsülü**, kullanıcı adı @zamankapsulu90 (eski @SahibimBilmesin). Profil resmi: `videolar/kanal-gorselleri/profil_chatgpt_yuz2.jpg` (yayında, denetim ONAY). Banner: `banner_2560.jpg` (yayında, ONAY).
 - Avludaki Komşular ile hiçbir bağ kurulmaz: Avlu imzası, Avlu tanıtımı, aynı video iki kanalda olmaz. `senaryo.json` içindeki `"imza"` alanı Avlu imzasını engeller.
 - Kanal sahibine her zaman Türkçe, kısa ve sade yaz.
 
@@ -40,6 +40,7 @@ Bu dosya, Zaman Kapsülü işinin Avlu sohbetinden ayrı, yeni bir sohbette sür
 - Ses efekti: `freesound.py`, yalnız CC0. İndirilen her sesi `sesler/efekt/freesound/KAYNAK.md` dosyasına yaz.
 
 ## Kesin kurallar
+- **Denetçilere göstermeden hiçbir şey kanal sahibine teslim edilmez** (her değişiklik, küçük de olsa; kanal görselleri dahil).
 - Kullanıcının e-postası ve telefonu hiçbir yere yazılmaz.
 - Videoda ve görselde İngilizce yazı olmaz.
 - Enflasyon ve fiyat karşılaştırması yapılmaz (siyaset riski).

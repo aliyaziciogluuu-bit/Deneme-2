@@ -16,3 +16,15 @@ Avlu'nun ortak üretim dersleri (Kling, görsel, ses) için ayrıca bak: .claude
 - Ortam: venv'e `soundfile` da kurulmalı (son_kontrol.py ister).
 - Beluga katmanı (5 Ara) ZK'ya başta aktarılmamıştı; kanal sahibi sordu. Artık SKILL.md adım 6b, araçlar `zaman-kapsulu/araclar/beluga_*.py`. Cümle içi kesmelere `efekt_ekle` ses koymaz (28 Kas kararı); Beluga sesi cümle `sfx`'iyle gelir.
 - Beluga katmanı videoyu yeniden kurduktan sonra kare sayfasına bak: yakınlaştırma vuruşu (kz+0,3) üstten sabitlenince yüz yazının altında kalıyor.
+
+## 5 Ara — Avlu tecrübelerinden aktarılanlar (yalnız ZK'ya uyanlar; kanal sahibi: "bize faydası olanları yapalım, o ortam farklı içerik yapıyor")
+- **İlk kare kapısı (zorunlu):** ilk kare videonun EN ÇARPICI SONUCU olur ("ya olsaydı" sonucunun kendisi: para yağmuru, kaset kulesi), "eskiden" hazırlık sahnesi değil. Yazı ve ses kapalıyken 0,5 sn'de "ne oluyor" anlaşılmalı; aydınlık, güçlü duygulu yüz ya da şaşırtıcı nesne. Avlu verisi: olayı gösteren ilk kare %71 izlemeye devam, yalnız yüz + yazı %59.
+  - 4 hazır video (5 Ara): ZK1 para yağmuru, ZK3 TV'ye şaplak, ZK4 kaset kulesi GEÇER; ZK2 kum saatiyle bekleyen Kapsül ZAYIF → ilk 1,3 sn'ye s8'deki "çubuk dolarken çığlık" anı kondu (ücretsiz).
+- **Veri okuma:** ilk 5 saatin oranı yanıltıcı; hüküm 24 sa ve 72 sa okumasıyla. İzlemeye devam hedefi %60+.
+- **Senaryo:** kancadan hemen sonra (2–4. sn) ikinci çarpıcı bilgi ya da bekleme sözü. "Neden" açıklamasını kısa tut (öneri; nostalji videolarında açıklama işin özü olabilir, zorunlu değil).
+- **Efekt:** ilk cümlede en çok 3 efekt; vurgu kelimesinin ±0,3 sn'sine efekt konmaz.
+- **Kapak satırı** ~10 harften uzunsa 3 satıra kırılır → kısa tut (ZK4'te yaşandı).
+- **Paketleme:** 2. videodan itibaren açıklamanın 2. satırında önceki ZK videosuna yönlendirme; sabit yorumda nostalji etiketleme çağrısı ("Kasetçalarlı arkadaşını etiketle 👇" gibi).
+- **Süreç:** iki oturum aynı dala yazıyor: push'tan önce `git fetch origin ccr-b8fd9d62-d6a9mx && git merge --no-edit FETCH_HEAD`.
+- Alınmayanlar: döngü (son kare = ilk kare, Avlu'da da tutmadı), "sakın yapma" başlık kalıbı, ayna/cam uyarısı (sahnemiz yok), Avlu'ya özel disk/kaynak notları.
+- **Kanal sahibi (5 Ara): "Denetçilere göstermeden bir şey yapmayalım."** Teslim edilmiş/onaylı bir videoda yapılan HER değişiklik (kurgu, kapak, açılış, renk) kanal sahibine gönderilmeden önce kalite kontrole (metin değiştiyse metin editörüne de) gösterilir; "kendim baktım" yetmez.
