@@ -23,10 +23,10 @@
  },
  "003": {
   "yazi": "Zorlayarak çıtlatma; yavaşça esnet, ağrı yaparsa hekime git.",
-  "duyulan": "Zorlayarak çıtlatma. Yavaşça esnet, ağrı yaparsa hikime git.",
-  "hata": 1,
-  "sure": 3.6,
-  "uygun": false,
+  "duyulan": "Zorlayarak çıtlatma. Yavaşça esnet, ağrı yaparsa hekime git.",
+  "hata": 0,
+  "sure": 3.98,
+  "uygun": true,
   "tek_basina": true
  },
  "004": {
@@ -38,9 +38,10 @@
  },
  "005": {
   "yazi": "Arada bir çıtırtı genelde sorun değil ama Karamel izliyor, zorlama!",
-  "duyulan": "Arada bir çıtırtı genelde sorun değil ama karamen izliyor zorlama.",
-  "hata": 1,
-  "sure": 3.1,
-  "uygun": true
+  "duyulan": "Arada bir çıtırtı genelde sorun değil. Ama karamel izliyor, zorlama.",
+  "hata": 0,
+  "sure": 3.46,
+  "uygun": true,
+  "tek_basina": true
  }
 }

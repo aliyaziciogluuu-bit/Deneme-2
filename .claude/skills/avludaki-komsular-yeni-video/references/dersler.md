@@ -347,3 +347,8 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - Grafik etiket ölçeği en az 1,0 (0,8 telefonda zor okunuyor).
 - Döngü için son çekimi ilk kare kadrajıyla eşleştir (z9'da tutmadı).
 - Açıklamanın 2. satırına önceki tutan Shorts'a binge satırı, sabit yorumun sonuna "arkadaşını etiketle" koy.
+
+## z10 Boyun (5 Aralık)
+- **Toplu `klip.py --onay` çalışırken aynı klasöre tekli `--onay <ad>` süreçleri başlatma.** Tekli süreç bitince `_ad_tahmin.txt` silinir; toplu süreç o klibe gelince kayıt bulamaz ve yeniden ÖDER (z10'da 3 klip ≈1 $ boşa, 4.'sü iptal). Paralel istiyorsan toplu süreci başlatma; yalnız tekli süreçleri paralel çalıştır.
+- Sağlık konularında başlık, kanca ve ilk cümleye miktar çekincesi ("çok nadir") doğrudan yazılır; yalnız 2. cümleye bırakılmaz (bilgi kontrol).
+- "Ağrı" Puck'ta "ağır" gibi okunabiliyor: anlam değiştiren ses farkı yeniden okutulur.
