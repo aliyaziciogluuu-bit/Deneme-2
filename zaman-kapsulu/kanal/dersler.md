@@ -27,3 +27,4 @@ Avlu'nun ortak üretim dersleri (Kling, görsel, ses) için ayrıca bak: .claude
 - **Paketleme:** 2. videodan itibaren açıklamanın 2. satırında önceki ZK videosuna yönlendirme; sabit yorumda nostalji etiketleme çağrısı ("Kasetçalarlı arkadaşını etiketle 👇" gibi).
 - **Süreç:** iki oturum aynı dala yazıyor: push'tan önce `git fetch origin ccr-b8fd9d62-d6a9mx && git merge --no-edit FETCH_HEAD`.
 - Alınmayanlar: döngü (son kare = ilk kare, Avlu'da da tutmadı), "sakın yapma" başlık kalıbı, ayna/cam uyarısı (sahnemiz yok), Avlu'ya özel disk/kaynak notları.
+- **Kanal sahibi (5 Ara): "Denetçilere göstermeden bir şey yapmayalım."** Teslim edilmiş/onaylı bir videoda yapılan HER değişiklik (kurgu, kapak, açılış, renk) kanal sahibine gönderilmeden önce kalite kontrole (metin değiştiyse metin editörüne de) gösterilir; "kendim baktım" yetmez.
