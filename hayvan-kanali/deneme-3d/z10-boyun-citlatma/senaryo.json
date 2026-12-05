@@ -50,13 +50,13 @@
           "sfx": [
             {
               "ad": "freesound/vurus_stinger.mp3",
-              "t": 0.0,
+              "t": 0.05,
               "db": -17,
               "sure": 1.0
             },
             {
               "ad": "freesound/citirti.mp3",
-              "t": 0.7,
+              "t": 0.0,
               "db": -16,
               "sure": 0.6
             },
@@ -126,7 +126,7 @@
           ]
         },
         {
-          "yazi": "Zorlamayla çıtlatma; yavaşça esnet, ağrı geçmezse hekime git.",
+          "yazi": "Zorlayarak çıtlatma; yavaşça esnet, ağrı yaparsa hekime git.",
           "dayanak": "Cleveland Clinic: «But forcing your neck to crack can lead to health issues»; «Stretch your neck muscles front to back and side to side to help release some of that tension»; «If you feel like you need to crack all the time, or if cracking causes pain,» sağlık uzmanıyla konuş. NHS 'Neck pain': «see a GP if it does not go away» (sıcak uygulama açıklamada)",
           "sahne": "a çekim: KARAMEL TEPKİSİ 2: Karamel patisiyle adamın elini boynundan indirir; adam başını yavaşça yana eğip esnetir. | b çekim: adam omzunda ılık havluyla, gülümseyerek boynunu esnetiyor; Karamel yanında oturmuş onaylıyor.",
           "grafik": {
@@ -159,7 +159,7 @@
           ]
         },
         {
-          "yazi": "Çıtlatınca ani şiddetli ağrı, baş dönmesi, konuşma bozulursa acile git.",
+          "yazi": "Ani şiddetli ağrı, baş dönmesi, konuşma bozukluğu varsa hemen acile git.",
           "dayanak": "Cleveland Clinic (Cervical Artery Dissection): «Severe and sudden head pain (particularly behind one eye) or neck pain.»; «Dizziness.»; «Speech difficulty (dysarthria or aphasia).»; Cleveland (Vertebral): «Slurred speech»; NHS 'Symptoms of a stroke': «you may slur your words or sound confused»; NHS: 999'u hemen ara (genel: acil)",
           "sahne": "a çekim: Adam boynuna dokunup endişeyle baş dönmesiyle sendeliyor (yıldız parçacıkları başının çevresinde), Karamel telefonu ağzında getiriyor. | b çekim: adam telefonu kulağında, acil çağrı pozunda, ciddi yüz; Karamel yanında. Telefon ekranı ya da numara görünmez.",
           "grafik": {
