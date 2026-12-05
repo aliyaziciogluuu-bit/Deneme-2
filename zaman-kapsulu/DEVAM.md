@@ -1,0 +1,47 @@
+# Zaman Kapsülü – devir notu (5 Aralık 2026)
+
+Bu dosya, Zaman Kapsülü işinin Avlu sohbetinden ayrı, yeni bir sohbette sürmesi için yazıldı.
+Önce `zaman-kapsulu/README.md`, `.claude/skills/zaman-kapsulu-yeni-video/SKILL.md` ve `zaman-kapsulu/kanal/dersler.md` dosyalarını oku.
+
+## Kanal
+- Ad: **Zaman Kapsülü**, kullanıcı adı @zamankapsulu90 (eski @SahibimBilmesin). Profil resmi: `videolar/kanal-gorselleri/profil_1.jpg` (seçildi, kanal sahibi PC'den yükleyecek).
+- Avludaki Komşular ile hiçbir bağ kurulmaz: Avlu imzası, Avlu tanıtımı, aynı video iki kanalda olmaz. `senaryo.json` içindeki `"imza"` alanı Avlu imzasını engeller.
+- Kanal sahibine her zaman Türkçe, kısa ve sade yaz.
+
+## Video durumu
+| Video | Durum |
+|---|---|
+| ZK1 `zk1-sifir` (Ya 6 sıfır atılmasaydı) | BİTTİ, onaylı. Yayından önce TCMB'de en büyük banknotun hâlâ 200 TL olduğunu kontrol et. |
+| ZK2 `zk2-cevirmeli` | Bilgi ONAY, görseller KABUL, 9 klip hazır, ses hazır (hızlandırılmış). Sırada: klip kare kontrolü → video. |
+| ZK3 `zk3-tuplu-tv` | Bilgi ONAY, görseller KABUL, 8 klip hazır, ses hazır. Kanal sahibinin "bilmiyordum" testi bekleniyor. |
+| ZK4 `zk4-kaset` | Bilgi ONAY (tur 1 RET → tur 2 ONAY), görseller KABUL, 8 klip hazır, ses hazır. `kanal/onaylar/zk4-kaset.md` henüz yazılmadı. |
+
+## Sıradaki işler (ZK2, ZK3, ZK4 için)
+1. Kliplerden kare sayfası çıkar ve gözle bak: dönme, şekil bozulması, yazı, duman, kıvılcım.
+2. Gerekirse `cekimler.json` içinde `kt` aralığını ayarla. ZK2 s8 için `kt [1.2, 5.0]` gibi bir aralık düşün; çubuğun boşalması ve çığlık, yaklaşık 2,5 sn'lik yerine sığmalı.
+3. Videoyu `hayvan-kanali/` içinde kur: `python3 hat.py uret yeni-kanal/<klasör>`.
+4. Sonra `python efekt_ekle.py yeni-kanal/<klasör>` ve `python son_kontrol.py yeni-kanal/<klasör>` çalıştır. KALDI çıkarsa düzelt. `grep -c AVLU yukleme.txt` 0 olmalı.
+5. Kare sayfalarına gözle bak. Kalite kontrol ve metin editörünü paralel çalıştır. RET varsa düzelt (en fazla 2 tur).
+6. Onay kayıtlarını yaz, `kanal/butce.md` dosyasını güncelle (25 klip ≈ 8,75 $, son görsel düzeltmeleri ≈ 1,05 $), `kanal/dersler.md` dosyasına yeni dersleri ekle:
+   - saat kadranında marka çıkıyor;
+   - göz yukarıdan yaklaşık %35'te olmalı;
+   - "haneli" yerine "basamaklı" denmeli.
+7. Son mp4'leri kanal sahibine gönder, commit at ve push'la.
+
+## Teknik notlar
+- Python ortamı: scratchpad'e venv kur (`pip install faster-whisper numpy pillow`), çalıştırırken `HF_HUB_DISABLE_XET=1` ver. `hat.py` için PATH'in başına venv'in bin klasörünü ekle.
+- `hayvan-kanali/yeni-kanal` bir kısayol, `../zaman-kapsulu/videolar` klasörüne gider. Komutlarda `yeni-kanal/zkN-...` yazılır.
+- Görsel: `NANO_MODEL=google/nano-banana-pro NANO_COZ=2K NANO_ORAN=9:16 python nano.py yeni-kanal/zkN <ad> "<istem>" ref.jpg` (≈0,15 $). Düzeltme için "Edit the reference image: keep exactly… change only…" kalıbı iyi çalışıyor.
+- Klip: `python klip.py yeni-kanal/zkN --onay <ad>` (Kling, 0,35 $). Önce `gorsel_denetim.txt` içinde "ad: KABUL" yazmalı.
+- Ses: `seslendir_bulut.py yeni-kanal/zkN [--cumle i j]` (ses: Puck). Çıktıyı `ses_orijinal/` klasörüne kopyala, sonra `ffmpeg -filter:a atempo=1.12` ile `ses/` klasörüne yaz.
+- Ses efekti: `freesound.py`, yalnız CC0. İndirilen her sesi `sesler/efekt/freesound/KAYNAK.md` dosyasına yaz.
+
+## Kesin kurallar
+- Kullanıcının e-postası ve telefonu hiçbir yere yazılmaz.
+- Videoda ve görselde İngilizce yazı olmaz.
+- Enflasyon ve fiyat karşılaştırması yapılmaz (siyaset riski).
+- Kurumlar genel adla anılır. Telefon numarası yazılmaz.
+- Her değişiklikten sonra commit at ve `ccr-b8fd9d62-d6a9mx` dalına push'la. Commit mesajında model adı geçmez.
+- Planlı videolarda "Şimdi yayınla" denmez. Yayınlanmış ya da planlanmış video silinmez.
+- Dosya silmek için kanal sahibinin açık onayı gerekir.
+- 4 video hazır olmadan yayına başlanmaz.
