@@ -11,6 +11,9 @@ Kanal sahibiyle Türkçe, kısa konuş. Kişisel bilgilerini hiçbir dış servi
 ## KESİN KURAL — denetim
 Denetçilere (kalite kontrol / metin editörü / bilgi kontrol / görsel denetçi, işe göre) göstermeden hiçbir dosya kanal sahibine gönderilmez, yayına hazır denmez. Onaylı videoya sonradan yapılan her düzeltme, kapak ve kanal görselleri dahil. Denetim RET verirse düzelt ve yeniden göster.
 
+## Para kazanma politikası (zorunlu; ayrıntı `kanal/dersler.md` 5 Ara)
+Konu seçerken iskelet türünü (a ya olsaydı / b nostalji neden / c bilmiyordun / d eski–yeni / e Kapsül hikâyesi) son yayınlanan videodan farklı seç; Kapsül'ün tepkisini değiştir; uzman tavsiyesi yok. Onay dosyasına "Önceki iki videodan farkı:" satırı yazılır, metin editörü yoksa RET verir.
+
 ## Kanal ayrımı (zorunlu)
 - Dosyalar yalnız `zaman-kapsulu/` altında. Avlu'nun `hayvan-kanali/kanal/` dosyalarına ZK kaydı yazma.
 - `senaryo.json` her zaman `"imza"` alanı taşır (Zaman Kapsülü imzası); yoksa video.py Avlu imzasını açıklamaya ekler. Teslimden önce `grep -c AVLU yukleme.txt` = 0.

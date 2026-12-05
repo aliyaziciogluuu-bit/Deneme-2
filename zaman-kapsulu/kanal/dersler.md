@@ -28,3 +28,14 @@ Avlu'nun ortak üretim dersleri (Kling, görsel, ses) için ayrıca bak: .claude
 - **Süreç:** iki oturum aynı dala yazıyor: push'tan önce `git fetch origin ccr-b8fd9d62-d6a9mx && git merge --no-edit FETCH_HEAD`.
 - Alınmayanlar: döngü (son kare = ilk kare, Avlu'da da tutmadı), "sakın yapma" başlık kalıbı, ayna/cam uyarısı (sahnemiz yok), Avlu'ya özel disk/kaynak notları.
 - **Kanal sahibi (5 Ara): "Denetçilere göstermeden bir şey yapmayalım."** Teslim edilmiş/onaylı bir videoda yapılan HER değişiklik (kurgu, kapak, açılış, renk) kanal sahibine gönderilmeden önce kalite kontrole (metin değiştiyse metin editörüne de) gösterilir; "kendim baktım" yetmez.
+
+## 5 Ara — YouTube para kazanma politikası (Avlu oturumundan, kanal sahibinin isteğiyle; Yardım 1311392)
+Yaptırım "all of your existing channels"a uzanabilir → Avlu ve ZK birlikte etkilenebilir. Riskli: aynı hikâye şablonu ve aynı sonuç, seri üretim izlenimi veren genel AI şablonu, alakasız AI kliplerini şok için birleştirmek, gerçek sanılacak sahte felaket/ölüm, AI karakterin uzman gibi sağlık/hukuk/finans/siyaset tavsiyesi. Kabul: her videonun özü belirgin farklı ve öğretici; aynı giriş/çıkış olabilir; kendi uydurduğun karakter ve anlatım.
+ZK için alınan önlemler:
+1. **Kalıp dönüşümü:** iskelet türleri — (a) "Ya … olsaydı" hesap, (b) nostalji "neden/nasıl", (c) "bunu bilmiyordun" tek gerçek, (d) eski–yeni karşılaştırma (fiyatsız), (e) Kapsül'ün mini hikâyesi. Art arda iki videoda aynı tür yayınlanmaz. Açılış cümlesi "X olsaydı, … olurdu" kalıbı art arda kullanılmaz (ZK1, ZK2, ZK4 aynı kalıp → yayın sırasında araya ZK3 girer, sonraki üretimler b–e'den).
+2. **Kapsül her videoda aynı tepkiyi vermez** (hep şaşkın/çığlık değil; gurur, hüzün, espri, merak).
+3. **Uzman tavsiyesi yok:** Kapsül para/yatırım, sağlık, hukuk, siyaset tavsiyesi vermez; ZK1 gibi para konuları yalnız tarih + aritmetik.
+4. **"Ya olsaydı" kurgu olduğu açık:** başlık ve cümle "olsaydı" ile, açıklamada "yaklaşık hesap"; gerçek sanılacak haber/felaket görüntüsü yok.
+5. **Onay dosyasına "Önceki iki videodan farkı:" satırı** (konu, iskelet türü, Kapsül'ün tepkisi). Metin editörü bu satır yoksa RET verir.
+6. **Hakkında metni** kanalın gerçek temasını ve AI kullanımını söyler.
+YPP: 1 Şub 2027 sonrası yeni başvurular 1.000 abone + 8.000 saat/365 gün ya da 20 M Shorts/90 gün; hayran desteği 500 abone + 3.000 saat ya da 3 M Shorts.
