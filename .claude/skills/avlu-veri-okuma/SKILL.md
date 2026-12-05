@@ -22,6 +22,7 @@ Kanal sahibi Türkçe, teknik değil, sonuçları merak ediyor ve emek/bütçe k
 5. **Sistemi güncelle:** kalıcı bir ders çıktıysa (ör. bir değişken üç videoda aynı sonucu verdi) `.claude/skills/avludaki-komsular-yeni-video/references/zack_tarzi.md` "ZORUNLU KURALLAR" ya da `dersler.md`'ye ekle. Tek videodan kural çıkarma.
 
 ## Okuma kuralları
+- YouTube Shorts: ilk 5 saatin hızı ve izlemeye devam oranı YANILTICI (dil–direk ve hapşırık ilk saatlerde kötü görünüp 14–24. saatten sonra ikinci itişle 1.000+ aldı); hüküm 24 sa ve 72 sa okumasıyla. İzlemeye devam %60+ geniş dağıtımı açıyor.
 - YouTube Shorts: ilk saatlerde 500+ ve ortalama izleme %60+ iyi; %50 altı kanca/tempo sorunu → `avlu-analist` ile cümle bazında düşüş ara.
 - Uzun videolar organik olarak ≈0 başlıyor (karga 18 saatte 8): uzun video verisini Shorts ile kıyaslama.
 - TikTok yeni hesap: ilk 24 saatte 300–400 normal başlangıç; kopma = 1.000+.
@@ -32,6 +33,8 @@ Kanal sahibi Türkçe, teknik değil, sonuçları merak ediyor ve emek/bütçe k
 ## Kıyas tablosu (güncel tut; en iyi sonuçlar)
 | Platform | Video | Süre | Sonuç |
 |---|---|---|---|
+| YouTube | Hapşırık (Zack + Beluga açılışı) | 1 gün | 1,3 B (84 dk'da yalnız 31!) |
+| YouTube | Dil–direk (Zack) | 39 sa | 1,2 B, ort. %72,5, izlemeye devam %69,3 |
 | YouTube | Kedi dili (Zack, yazılı kapak) | 3 sa 16 dk | 1,1 B, %66,4, 1/10 |
 | YouTube | Karga Seni Hatırlar mı? | 4 sa 40 dk | 909 |
 | YouTube | Sivrisinek Seni Karanlıkta… | 21 sa 39 dk | 829 (önceki ölçüm 761, %69,2) |
