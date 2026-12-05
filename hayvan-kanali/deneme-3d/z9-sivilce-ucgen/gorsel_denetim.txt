@@ -8,6 +8,6 @@ s3b: KABUL
 s4a: KABUL
 s4b: KABUL
 s5b: KABUL
-s5a: RET (yansıma ikinci kişi gibi, havada çubuk)
-s6a: RET (üç el, aynada fazladan adam ve köpek)
-s6b: RET (ayna yansıması ikinci köpek gibi)
+s5a: KABUL (tur 2, aynasız)
+s6a: KABUL (tur 2, iki el, aynasız)
+s6b: KABUL (tur 2, aynasız)
