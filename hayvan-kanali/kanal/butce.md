@@ -84,5 +84,7 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 3 Aralık: z8-hapsirik-tutma: nano-banana-pro 2K 18 görsel (16 + s1a 2 tekrar) ≈ 2,7 $ (fiyat tahmini) + Kling 14 klip 4,90 $ + seslendirme (7 cümle + ~6 tekrar) → tahmini ≈ 8 $.
 - 4 Aralık: Aralık harcaması tahmini ≈70 $ (53,97 + z7 ≈8,5 + z8 ≈8). KARAR (kanal sahibi, yeni kanal/strateji değerlendirmesi sırasında): **"Bu sınır içinde kalma"** → 100 $ tavanı yeni strateji için bağlayıcı değil. Kurallar sürüyor: ücretli tanıtım yok; para harcayan her komut maliyeti gösterir; büyük harcamadan önce Replicate bakiyesi kontrol edilir, harcamalar bu dosyaya yazılır.
 
+- 5 Aralık: z9-sivilce-ucgen: nano-banana-pro 2K ≈16 görsel (12 + 4 düzeltme) ≈ 2,4 $ + Kling 12 klip 4,20 $ + seslendirme → tahmini ≈ 6,6 $.
+
 
 ## Yeni kanal (A1 pilotu, Zaman Kapsülü) harcamaları → zaman-kapsulu/kanal/butce.md (5 Ara'da taşındı)

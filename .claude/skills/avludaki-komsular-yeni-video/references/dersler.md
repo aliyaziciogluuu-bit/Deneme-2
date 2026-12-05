@@ -338,3 +338,12 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 
 
 ## Zaman Kapsülü dersleri → zaman-kapsulu/kanal/dersler.md (5 Ara'da taşındı; ortak araç dersi: senaryo.json 'imza' alanı Avlu imzasını engeller)
+
+## z9 Sivilce (5 Aralık)
+- Ayna sahnesi istemlerine "NO mirror, NO reflections" yaz: yansıma fazla el ve ikinci yüz üretiyor (3 görsel RET).
+- Kaynak listesini yazmadan önce kaynak sitelerin açılıp açılmadığına bak (sağlık siteleri ağ izni istedi, bir tur kaybettik).
+- Kapak satırı 10 harften uzunsa 3 satıra kırılır; bilinçli değilse kısalt.
+- Efektleri vurgu kelimesinin ±0,3 sn'sine koyma; son efekti cümle bittikten sonra çal. İlk cümlede 3 efekt yeter.
+- Grafik etiket ölçeği en az 1,0 (0,8 telefonda zor okunuyor).
+- Döngü için son çekimi ilk kare kadrajıyla eşleştir (z9'da tutmadı).
+- Açıklamanın 2. satırına önceki tutan Shorts'a binge satırı, sabit yorumun sonuna "arkadaşını etiketle" koy.

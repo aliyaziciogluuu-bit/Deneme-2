@@ -1,230 +1,218 @@
 {
- "dikey": true,
- "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
- "altyazi_stili": "zack",
- "altyazi_y": 0.77,
- "glitch": true,
- "muzik_db": -25,
- "tur": "bilim",
- "ses_adi": "Puck",
- "uslup": "Highly energetic viral animated science Shorts storyteller speaking native Istanbul Turkish: young male voice, genuinely excited and amazed, like telling a friend the coolest fact he just learned; lively upbeat fast pace (about 2.5 words per second), rising excitement on every reveal, strong emphasis on key words, tiny suspense pause right before each surprising fact, big playful energy on the final question, smiling voice, natural and conversational, not shouting, not robotic",
- "seri": "karamelinmaceralari",
- "karakter": "Karamel ve sahibi (z7/z8 referansları); adam aceleci, aynada sivilce sıkmaya hazırlanan saf karakter; Karamel akıllı uyarıcı",
- "acilis_parlak": true,
- "baslik": "Bu Sivilceyi Sıkma! Tehlike Üçgeni 😱 #shorts",
- "kanca": [
-  "BU SİVİLCEYİ",
-  "SIKMA!"
- ],
- "muzik": "lyria_merak",
- "ilk_kare": "Aydınlık gök mavisi banyo, ayna önü yakın plan: adamın iki işaret parmağı burnunun yanındaki kırmızı sivilcede, yüzünde burun kökünden ağız köşelerine parlayan kırmızı yarı saydam üçgen; gözleri faltaşı kameraya bakıyor, Karamel lavabo kenarında dehşetle. Kapak BU SİVİLCEYİ / SIKMA!",
- "kapsam": "GELİŞTİRMELER (dil–direk/hapşırık verisi): (1) açıklama TEK cümle (c3) — dil–direkte 7–13 sn'de iki cümlelik açıklamada izleyicinin ~%40'ı gitti; (2) ilk kare = konunun kendisi (parmak sivilcede + kırmızı üçgen), yazısız da 0,5 sn'de anlaşılır; (3) c2 'Neden mi?' merak köprüsü (hapşırıkta çalıştı); (4) korku yok: c2 'nadir', c6 'tedavisi var'; (5) döngü: son espri karesi = ilk kare kadrajı. Kip: 'atabilir', 'kaçabilir', 'nadir'. Kan, irin, yara, şiş göz gösterilmez; enfeksiyon temsili yeşil parıltı/küçük parçacık. Kurum adı ve telefon yok; 'hekim', 'dermatolog' genel. Karamel tepkileri: c2 şaşkın kafa eğme + soru; c4 patisiyle adamın elini indirir; espri: adam yine aynaya uzanır, Karamel havlar, adam ellerini kaldırır; Karamel kafasını yatırıp kısa havlar (imza). | 5 Ara bilgi kontrol tur1 RET → c1 genelleme, c3 anatomi (bağlanır), c4 ılık bez + geçmezse dermatolog (AAD), c5 koşul, c6 'erken fark edilirse'; 'ölüm üçgeni' etiketi çıkarıldı. | 5 Ara kaynak arşivi tur2 (izinden sonra Cleveland/AAD açıldı): c2 'gözünü' → 'ciddi bir enfeksiyon' (görme kaybı Cleveland'da yok); künyeler sayfadan; açılmayanlar çıkarıldı.",
- "etiketler": [
-  "sivilce",
-  "tehlike üçgeni",
-  "cilt bakımı",
-  "sivilce sıkmak",
-  "ilginç bilgiler",
-  "bilim",
-  "shorts"
- ],
- "aciklama": "Burnunla ağız köşelerinin arasındaki sivilceyi neden sıkmamalısın?\n\nSağlık kaynaklarında 'yüzün tehlike üçgeni' diye anılan bu bölgenin toplardamarları, göz damarları üzerinden gözlerin arkasındaki kavernöz sinüs denen damar ağına bağlanır. Sivilceyi sıkmak enfeksiyon riskini artırır; çok nadiren yüzdeki ciddi bir enfeksiyon bu yolla gözün arkasındaki damar ağına ulaşıp pıhtıya yol açabilir. Zamanında fark edilirse bugün genellikle tedavi edilebilir; bu yüzden erken davranmak önemlidir.\n\nNe yapmalı: sivilceyi sıkma, ellerini yüzünden uzak tut, ılık ıslak bez koy; geçmeyen ya da ağrılı sivilce için dermatoloğa git. Kime başvur: enfeksiyon büyüyüp yayılırsa, gözün çevresi şişerse, ateşlenirsen, baş ağrın ya da görme değişikliğin olursa beklemeden bir hekime git; kararı hekim verir.\n\nAynada sivilce sıkan bir arkadaşına gönder 😱\n\n#shorts #sivilce #ciltbakımı #bilim #ilginçbilgiler #karamelinmaceralari #avludakikomşular",
- "kaynaklar": [
-  "Cleveland Clinic, \"What Is the Danger Triangle on the Face?\" (25 Şubat 2022): https://health.clevelandclinic.org/danger-triangle",
-  "American Academy of Dermatology, \"Tips to treat a deep, painful pimple\": https://www.aad.org/public/diseases/acne/diy/treat-deep-painful-pimple",
-  "Cleveland Clinic, \"Pimple Popping: Is It Ever OK To Do It?\": https://health.clevelandclinic.org/pimple-popping-101-how-to-safely-zap-your-zits",
-  "Wikipedia, \"Danger triangle of the face\" (ikincil): https://en.wikipedia.org/wiki/Danger_triangle_of_the_face",
-  "Wikipedia, \"Cavernous sinus thrombosis\" (ikincil): https://en.wikipedia.org/wiki/Cavernous_sinus_thrombosis"
- ],
- "sabit_yorum": "Sen de aynada sivilce sıkıyor muydun? Yaz 😱 Sıkma; ellerini çek, ılık ıslak bez koy, geçmezse dermatoloğa git. Gözünün çevresi şişerse, ateşlenirsen, baş ağrın olursa ya da görmen değişirse beklemeden hekime git. Hapşırığını tutan adamı da izledin mi? Profildeki Shorts'a bak 🤧 Bir sonraki videoda neyi merak ediyorsun? Yaz, Karamel'le anlatalım 🐶",
- "sahneler": [
-  {
-   "ad": "Tehlike üçgeni",
-   "cumleler": [
+  "dikey": true,
+  "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "altyazi_stili": "zack",
+  "altyazi_y": 0.77,
+  "glitch": true,
+  "muzik_db": -25,
+  "tur": "bilim",
+  "ses_adi": "Puck",
+  "uslup": "Highly energetic viral animated science Shorts storyteller speaking native Istanbul Turkish: young male voice, genuinely excited and amazed, like telling a friend the coolest fact he just learned; lively upbeat fast pace (about 2.5 words per second), rising excitement on every reveal, strong emphasis on key words, tiny suspense pause right before each surprising fact, big playful energy on the final question, smiling voice, natural and conversational, not shouting, not robotic",
+  "seri": "karamelinmaceralari",
+  "karakter": "Karamel ve sahibi (z7/z8 referansları); adam aceleci, aynada sivilce sıkmaya hazırlanan saf karakter; Karamel akıllı uyarıcı",
+  "acilis_parlak": true,
+  "baslik": "Bu Sivilceyi Sıkma! Tehlike Üçgeni 😱 #shorts",
+  "kanca": [
+    "BU SİVİLCEYİ",
+    "SIKMA!"
+  ],
+  "muzik": "lyria_merak",
+  "ilk_kare": "Aydınlık gök mavisi banyo, ayna önü yakın plan: adamın iki işaret parmağı burnunun yanındaki kırmızı sivilcede, yüzünde burun kökünden ağız köşelerine parlayan kırmızı yarı saydam üçgen; gözleri faltaşı kameraya bakıyor, Karamel lavabo kenarında dehşetle. Kapak BU SİVİLCEYİ / SIKMA!",
+  "kapsam": "GELİŞTİRMELER (dil–direk/hapşırık verisi): (1) açıklama TEK cümle (c3) — dil–direkte 7–13 sn'de iki cümlelik açıklamada izleyicinin ~%40'ı gitti; (2) ilk kare = konunun kendisi (parmak sivilcede + kırmızı üçgen), yazısız da 0,5 sn'de anlaşılır; (3) c2 'Neden mi?' merak köprüsü (hapşırıkta çalıştı); (4) korku yok: c2 'nadir', c6 'tedavisi var'; (5) döngü: son espri karesi = ilk kare kadrajı. Kip: 'atabilir', 'kaçabilir', 'nadir'. Kan, irin, yara, şiş göz gösterilmez; enfeksiyon temsili yeşil parıltı/küçük parçacık. Kurum adı ve telefon yok; 'hekim', 'dermatolog' genel. Karamel tepkileri: c2 şaşkın kafa eğme + soru; c4 patisiyle adamın elini indirir; espri: adam yine aynaya uzanır, Karamel havlar, adam ellerini kaldırır; Karamel kafasını yatırıp kısa havlar (imza). | 5 Ara bilgi kontrol tur1 RET → c1 genelleme, c3 anatomi (bağlanır), c4 ılık bez + geçmezse dermatolog (AAD), c5 koşul, c6 'erken fark edilirse'; 'ölüm üçgeni' etiketi çıkarıldı. | 5 Ara kaynak arşivi tur2 (izinden sonra Cleveland/AAD açıldı): c2 'gözünü' → 'ciddi bir enfeksiyon' (görme kaybı Cleveland'da yok); künyeler sayfadan; açılmayanlar çıkarıldı.",
+  "etiketler": [
+    "sivilce",
+    "tehlike üçgeni",
+    "cilt bakımı",
+    "sivilce sıkmak",
+    "ilginç bilgiler",
+    "bilim",
+    "shorts"
+  ],
+  "aciklama": "Burnunla ağız köşelerinin arasındaki sivilceyi neden sıkmamalısın?\nHapşırığını tutan adamı da izle 🤧\n\nSağlık kaynakları bu bölgeye 'yüzün tehlike üçgeni' der. Buradaki toplardamarlar, gözün arkasındaki kavernöz sinüs denen damar ağına bağlanır. Sivilceyi sıkmak enfeksiyon riskini artırır. Çok nadiren ciddi bir yüz enfeksiyonu bu yolla pıhtıya yol açabilir. Zamanında fark edilirse bugün genellikle tedavi edilebilir.\n\nNe yapmalı: sivilceyi sıkma, ellerini yüzünden uzak tut, ılık ıslak bez koy; geçmeyen ya da ağrılı sivilce için dermatoloğa git. Ne zaman hekime gitmeli: enfeksiyon büyüyüp yayılırsa, gözün çevresi şişerse, ateşlenirsen, baş ağrın ya da görme değişikliğin olursa beklemeden bir hekime git; kararı hekim verir.\n\nAynada sivilce sıkan bir arkadaşına gönder 😱\n\n#shorts #sivilce #ciltbakımı #bilim #ilginçbilgiler #karamelinmaceralari #avludakikomşular",
+  "kaynaklar": [
+    "Cleveland Clinic, \"What Is the Danger Triangle on the Face?\" (25 Şubat 2022): https://health.clevelandclinic.org/danger-triangle",
+    "American Academy of Dermatology, \"Tips to treat a deep, painful pimple\": https://www.aad.org/public/diseases/acne/diy/treat-deep-painful-pimple",
+    "Cleveland Clinic, \"Pimple Popping: Is It Ever OK To Do It?\": https://health.clevelandclinic.org/pimple-popping-101-how-to-safely-zap-your-zits",
+    "Wikipedia, \"Danger triangle of the face\" (ikincil): https://en.wikipedia.org/wiki/Danger_triangle_of_the_face",
+    "Wikipedia, \"Cavernous sinus thrombosis\" (ikincil): https://en.wikipedia.org/wiki/Cavernous_sinus_thrombosis"
+  ],
+  "sabit_yorum": "Sen de aynada sivilce sıkıyor muydun? Yaz 😱 Sıkma; ellerini çek, ılık ıslak bez koy, geçmezse dermatoloğa git. Gözünün çevresi şişerse, ateşlenirsen, baş ağrın olursa ya da görmen değişirse beklemeden hekime git. Hapşırığını tutan adamı da izledin mi? Profildeki Shorts'a bak 🤧 Bir sonraki videoda neyi merak ediyorsun? Yaz, Karamel'le anlatalım 🐶 Aynada sivilce sıkan arkadaşını etiketle 👇",
+  "sahneler": [
     {
-     "yazi": "Buraya yüzün tehlike üçgeni deniyor.",
-     "dayanak": "Cleveland Clinic 'What Is the Danger Triangle on the Face?': «from the bridge of your nose to the corners of your mouth»",
-     "sahne": "İlk kare: ayna önü, parmaklar sivilcede, yüzde parlayan kırmızı üçgen, göz kameraya; Karamel lavabo kenarında dehşetle.",
-     "sfx": [
-      {
-       "ad": "freesound/vurus_stinger.mp3",
-       "t": 0.0,
-       "db": -17,
-       "sure": 1.0
-      },
-      {
-       "ad": "freesound/gerilim.mp3",
-       "t": 0.2,
-       "db": -20,
-       "sure": 2.0
-      },
-      {
-       "ad": "freesound/zip_cizgi.mp3",
-       "t": 0.9,
-       "db": -19,
-       "sure": 0.8
-      },
-      {
-       "ad": "freesound/deklansor.mp3",
-       "t": 1.8,
-       "db": -21,
-       "sure": 0.6
-      }
-     ]
-    },
-    {
-     "yazi": "Çok nadir ama buradan ciddi bir enfeksiyon yayılabilir. Neden mi?",
-     "dayanak": "Cleveland Clinic: «In very rare cases, an infection of the face can lead to septic cavernous sinus thrombosis»",
-     "sahne": "KARAMEL TEPKİSİ 1: şaşkın kafa eğme + soru. Adam donakalır, parmaklar hâlâ yüzünde.",
-     "sfx": [
-      {
-       "ad": "freesound/cizik.mp3",
-       "t": 0.1,
-       "db": -20,
-       "sure": 0.6
-      },
-      {
-       "ad": "freesound/yutkunma.mp3",
-       "t": 1.0,
-       "db": -19,
-       "sure": 0.8
-      },
-      {
-       "ad": "freesound/havlama_kucuk.mp3",
-       "t": 2.0,
-       "db": -20,
-       "sure": 0.7
-      },
-      {
-       "ad": "freesound/soru.mp3",
-       "t": 2.9,
-       "db": -19,
-       "sure": 0.8
-      }
-     ]
-    },
-    {
-     "yazi": "Çünkü buradaki damarlar gözün arkasına bağlanır; mikrop yayılabilir.",
-     "dayanak": "Cleveland Clinic: kavernöz sinüs «a network of large veins located behind your eye sockets»; Wikipedia (Danger triangle): yüz toplardamarı göz damarları üzerinden bağlanır, yalnız ağır yüz enfeksiyonları yayılır, antibiyotik çağında son derece nadir",
-     "sahne": "3D eğitim modeli: yarı saydam yüz, sivilceden göz arkasına uzanan parlayan damar yolu; yeşil parıltı yol boyunca ilerler. İkinci çekim: deri kesiti, parmak bastırınca yeşil parçacıklar aşağı damara iner.",
-     "grafik": {
-      "metin": "DAMAR BAĞLANTISI",
-      "renk": "sari",
-      "y": 0.14,
-      "olcek": 0.8,
-      "sure": 1.6
-     },
-     "sfx": [
-      {
-       "ad": "freesound/kayma.mp3",
-       "t": 0.2,
-       "db": -20,
-       "sure": 0.8
-      },
-      {
-       "ad": "freesound/kalp_atisi.mp3",
-       "t": 0.8,
-       "db": -19,
-       "sure": 2.0
-      },
-      {
-       "ad": "freesound/plop.mp3",
-       "t": 2.6,
-       "db": -19,
-       "sure": 0.6
-      }
-     ]
-    },
-    {
-     "yazi": "Sıkma; ılık bez koy, geçmezse dermatoloğa git.",
-     "dayanak": "AAD 'Tips to treat a deep, painful pimple': «do not try to pop», «warm, damp washcloth», «board-certified dermatologist»; Cleveland Clinic: «Apply a warm compress», «See a dermatologist»",
-     "sahne": "KARAMEL TEPKİSİ 2: Karamel patisiyle adamın elini aşağı indirir; adam nemli ılık havluyu (buhar yok) yüzüne bastırır.",
-     "grafik": {
-      "metin": "SIKMA!",
-      "renk": "kirmizi",
-      "isaret": "carpi",
-      "y": 0.14,
-      "olcek": 0.9,
-      "sure": 1.4
-     },
-     "sfx": [
-      {
-       "ad": "freesound/hata.mp3",
-       "t": 0.1,
-       "db": -19,
-       "sure": 0.8
-      },
-      {
-       "ad": "freesound/boing.mp3",
-       "t": 1.3,
-       "db": -20,
-       "sure": 0.8
-      },
-      {
-       "ad": "freesound/ding.mp3",
-       "t": 2.6,
-       "db": -19,
-       "sure": 0.8
-      }
-     ]
-    },
-    {
-     "yazi": "Göz çevresi şişerse, ateşlenirsen ya da görmen değişirse hemen hekime git.",
-     "dayanak": "Wikipedia (Cavernous sinus thrombosis): göz çevresinde şişlik (periorbital edema), ateş; Cleveland Clinic: ateş ve doktora başvur; görme değişikliği: Wikipedia (CST)",
-     "sahne": "Adam aynada gözünün çevresine dokunur (şişlik gösterilmez, yalnız endişe), ağzında dijital termometre; Karamel tasmasını ağzında getirir.",
-     "sfx": [
-      {
-       "ad": "freesound/tiktak.mp3",
-       "t": 0.2,
-       "db": -21,
-       "sure": 1.5
-      },
-      {
-       "ad": "freesound/nefes_kesik.mp3",
-       "t": 1.6,
-       "db": -20,
-       "sure": 0.8
-      },
-      {
-       "ad": "freesound/ding.mp3",
-       "t": 3.0,
-       "db": -20,
-       "sure": 0.8
-      }
-     ]
-    },
-    {
-     "yazi": "Erken fark edilirse tedavisi var; en kolayı hiç sıkmamak.",
-     "dayanak": "Cleveland Clinic: «it’s now typically treatable as long as it’s caught in time»",
-     "sahne": "Adam rahatlar, yine aynaya uzanır; Karamel havlar, adam ellerini kaldırır. Espri karesi: Karamel kafasını yatırıp kısa havlar (imza); son kare = ilk kare kadrajı.",
-     "sfx": [
-      {
-       "ad": "freesound/islik_masum.mp3",
-       "t": 0.2,
-       "db": -21,
-       "sure": 1.2
-      },
-      {
-       "ad": "freesound/havlama.mp3",
-       "t": 2.6,
-       "db": -17,
-       "sure": 0.8
-      },
-      {
-       "ad": "freesound/hata.mp3",
-       "t": 3.1,
-       "db": -20,
-       "sure": 0.7
-      },
-      {
-       "ad": "freesound/havlama_kucuk.mp3",
-       "t": 4.0,
-       "db": -19,
-       "sure": 0.7
-      }
-     ]
+      "ad": "Tehlike üçgeni",
+      "cumleler": [
+        {
+          "yazi": "Buraya yüzün tehlike üçgeni deniyor.",
+          "dayanak": "Cleveland Clinic 'What Is the Danger Triangle on the Face?': «from the bridge of your nose to the corners of your mouth»",
+          "sahne": "İlk kare: ayna önü, parmaklar sivilcede, yüzde parlayan kırmızı üçgen, göz kameraya; Karamel lavabo kenarında dehşetle.",
+          "sfx": [
+            {
+              "ad": "freesound/vurus_stinger.mp3",
+              "t": 0.0,
+              "db": -17,
+              "sure": 1.0
+            },
+            {
+              "ad": "freesound/gerilim.mp3",
+              "t": 0.2,
+              "db": -20,
+              "sure": 2.0
+            },
+            {
+              "ad": "freesound/zip_cizgi.mp3",
+              "t": 0.9,
+              "db": -19,
+              "sure": 0.8
+            }
+          ]
+        },
+        {
+          "yazi": "Çok nadir ama buradan ciddi bir enfeksiyon yayılabilir. Neden mi?",
+          "dayanak": "Cleveland Clinic: «In very rare cases, an infection of the face can lead to septic cavernous sinus thrombosis»",
+          "sahne": "KARAMEL TEPKİSİ 1: şaşkın kafa eğme + soru. Adam donakalır, parmaklar hâlâ yüzünde.",
+          "sfx": [
+            {
+              "ad": "freesound/cizik.mp3",
+              "t": 0.1,
+              "db": -20,
+              "sure": 0.6
+            },
+            {
+              "ad": "freesound/yutkunma.mp3",
+              "t": 1.0,
+              "db": -19,
+              "sure": 0.8
+            },
+            {
+              "ad": "freesound/havlama_kucuk.mp3",
+              "t": 2.0,
+              "db": -20,
+              "sure": 0.7
+            },
+            {
+              "ad": "freesound/soru.mp3",
+              "t": 2.9,
+              "db": -19,
+              "sure": 0.8
+            }
+          ]
+        },
+        {
+          "yazi": "Çünkü buradaki damarlar gözün arkasına bağlanır; mikrop yayılabilir.",
+          "dayanak": "Cleveland Clinic: kavernöz sinüs «a network of large veins located behind your eye sockets»; Wikipedia (Danger triangle): yüz toplardamarı göz damarları üzerinden bağlanır, yalnız ağır yüz enfeksiyonları yayılır, antibiyotik çağında son derece nadir",
+          "sahne": "3D eğitim modeli: yarı saydam yüz, sivilceden göz arkasına uzanan parlayan damar yolu; yeşil parıltı yol boyunca ilerler. İkinci çekim: deri kesiti, parmak bastırınca yeşil parçacıklar aşağı damara iner.",
+          "grafik": {
+            "metin": "DAMAR BAĞLANTISI",
+            "renk": "sari",
+            "y": 0.14,
+            "olcek": 1.0,
+            "sure": 1.6
+          },
+          "sfx": [
+            {
+              "ad": "freesound/kayma.mp3",
+              "t": 0.2,
+              "db": -20,
+              "sure": 0.8
+            },
+            {
+              "ad": "freesound/kalp_atisi.mp3",
+              "t": 0.8,
+              "db": -19,
+              "sure": 2.0
+            },
+            {
+              "ad": "freesound/plop.mp3",
+              "t": 2.6,
+              "db": -19,
+              "sure": 0.6
+            }
+          ]
+        },
+        {
+          "yazi": "Sıkma; ılık bez koy, geçmezse dermatoloğa git.",
+          "dayanak": "AAD 'Tips to treat a deep, painful pimple': «do not try to pop», «warm, damp washcloth», «board-certified dermatologist»; Cleveland Clinic: «Apply a warm compress», «See a dermatologist»",
+          "sahne": "KARAMEL TEPKİSİ 2: Karamel patisiyle adamın elini aşağı indirir; adam nemli ılık havluyu (buhar yok) yüzüne bastırır.",
+          "grafik": {
+            "metin": "SIKMA!",
+            "renk": "kirmizi",
+            "isaret": "carpi",
+            "y": 0.14,
+            "olcek": 0.9,
+            "sure": 1.4
+          },
+          "sfx": [
+            {
+              "ad": "freesound/hata.mp3",
+              "t": 0.1,
+              "db": -19,
+              "sure": 0.8
+            },
+            {
+              "ad": "freesound/boing.mp3",
+              "t": 1.3,
+              "db": -20,
+              "sure": 0.8
+            },
+            {
+              "ad": "freesound/ding.mp3",
+              "t": 2.6,
+              "db": -19,
+              "sure": 0.8
+            }
+          ]
+        },
+        {
+          "yazi": "Göz çevresi şişerse, ateşlenirsen ya da görmen değişirse hemen hekime git.",
+          "dayanak": "Wikipedia (Cavernous sinus thrombosis): göz çevresinde şişlik (periorbital edema), ateş; Cleveland Clinic: ateş ve doktora başvur; görme değişikliği: Wikipedia (CST)",
+          "sahne": "Adam aynada gözünün çevresine dokunur (şişlik gösterilmez, yalnız endişe), ağzında dijital termometre; Karamel tasmasını ağzında getirir.",
+          "sfx": [
+            {
+              "ad": "freesound/tiktak.mp3",
+              "t": 0.2,
+              "db": -21,
+              "sure": 1.5
+            },
+            {
+              "ad": "freesound/nefes_kesik.mp3",
+              "t": 1.6,
+              "db": -20,
+              "sure": 0.8
+            },
+            {
+              "ad": "freesound/ding.mp3",
+              "t": 3.0,
+              "db": -20,
+              "sure": 0.8
+            }
+          ]
+        },
+        {
+          "yazi": "Erken fark edilirse tedavisi var; en kolayı hiç sıkmamak.",
+          "dayanak": "Cleveland Clinic: «it’s now typically treatable as long as it’s caught in time»",
+          "sahne": "Adam rahatlar, yine aynaya uzanır; Karamel havlar, adam ellerini kaldırır. Espri karesi: Karamel kafasını yatırıp kısa havlar (imza); son kare = ilk kare kadrajı.",
+          "sfx": [
+            {
+              "ad": "freesound/islik_masum.mp3",
+              "t": 0.2,
+              "db": -21,
+              "sure": 1.2
+            },
+            {
+              "ad": "freesound/havlama.mp3",
+              "t": 3.5,
+              "db": -17,
+              "sure": 0.8
+            },
+            {
+              "ad": "freesound/hata.mp3",
+              "t": 3.1,
+              "db": -20,
+              "sure": 0.7
+            }
+          ]
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }

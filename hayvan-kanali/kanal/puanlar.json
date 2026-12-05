@@ -271,6 +271,27 @@
      "sonuc": "TESLİM"
     }
    ]
+  },
+  "deneme-3d/z9-sivilce-ucgen": {
+   "turlar": [
+    {
+     "tur": 2,
+     "tarih": "2026-12-05",
+     "puan": {
+      "dogruluk": 9.0,
+      "guvenlik": 8.0,
+      "kanca": 8.0,
+      "anlatim": 8.0,
+      "baslik": 8.0,
+      "shorts": 8.0,
+      "ses": 7.0,
+      "gorsel": 8.0,
+      "teknik": 9.0
+     },
+     "toplam": 81.5,
+     "sonuc": "TESLİM"
+    }
+   ]
   }
  }
 }
