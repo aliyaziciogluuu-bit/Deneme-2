@@ -40,6 +40,7 @@ Bu dosya, Zaman Kapsülü işinin Avlu sohbetinden ayrı, yeni bir sohbette sür
 - Ses efekti: `freesound.py`, yalnız CC0. İndirilen her sesi `sesler/efekt/freesound/KAYNAK.md` dosyasına yaz.
 
 ## Kesin kurallar
+- **Denetçilere göstermeden hiçbir şey kanal sahibine teslim edilmez** (her değişiklik, küçük de olsa; kanal görselleri dahil).
 - Kullanıcının e-postası ve telefonu hiçbir yere yazılmaz.
 - Videoda ve görselde İngilizce yazı olmaz.
 - Enflasyon ve fiyat karşılaştırması yapılmaz (siyaset riski).

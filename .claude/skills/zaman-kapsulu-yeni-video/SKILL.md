@@ -8,6 +8,9 @@ description: Zaman Kapsülü (@zamankapsulu90, Türkçe nostalji + "ya olsaydı"
 Önce oku: `zaman-kapsulu/README.md` (kimlik, kırmızı çizgiler), `zaman-kapsulu/kanal/analiz/ANALIZ.md` (format kuralları), `zaman-kapsulu/kanal/dersler.md`. Ortak Kling/görsel dersleri: `.claude/skills/avludaki-komsular-yeni-video/references/dersler.md` (4 Ara).
 Kanal sahibiyle Türkçe, kısa konuş. Kişisel bilgilerini hiçbir dış servise gönderme. Para harcayan işler kanal sahibinin "başla/yap"ı ile; maliyeti söyle, `kanal/butce.md`'ye yaz.
 
+## KESİN KURAL — denetim
+Denetçilere (kalite kontrol / metin editörü / bilgi kontrol / görsel denetçi, işe göre) göstermeden hiçbir dosya kanal sahibine gönderilmez, yayına hazır denmez. Onaylı videoya sonradan yapılan her düzeltme, kapak ve kanal görselleri dahil. Denetim RET verirse düzelt ve yeniden göster.
+
 ## Kanal ayrımı (zorunlu)
 - Dosyalar yalnız `zaman-kapsulu/` altında. Avlu'nun `hayvan-kanali/kanal/` dosyalarına ZK kaydı yazma.
 - `senaryo.json` her zaman `"imza"` alanı taşır (Zaman Kapsülü imzası); yoksa video.py Avlu imzasını açıklamaya ekler. Teslimden önce `grep -c AVLU yukleme.txt` = 0.
