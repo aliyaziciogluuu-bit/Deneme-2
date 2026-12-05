@@ -92,3 +92,6 @@ Karakter referansları 4 × nano-pro ≈0,6 $ · sahne görselleri 10 ≈1,5 $ �
 ## Zaman Kapsülü — ZK1 + kanal görselleri (5 Ara)
 - Sunucu karakter Kapsül referansı 2 × nano-pro ≈ 0,30 $ (1 seçildi)
 - Profil resmi: 4 × nano-pro + 1 Kontext ≈ 0,64 $ (ilk ikisinde İngilizce jeton yazısı → yeniden; 3. aday seçildi)
+- Profil alternatifleri 5 × nano-pro ≈ 0,75 $ (kanal sahibi 1 numarayı seçti: Kapsül kapsülden çıkıyor)
+- ZK1 sahne görselleri 10 + düzeltme 6 × nano-pro ≈ 2,40 $; klipler 9 × Kling ≈ 3,15 $; ses ≈ 0,05 $
+- **ZK1 toplam ≈ 6,3 $; kanal görselleri ≈ 1,7 $**

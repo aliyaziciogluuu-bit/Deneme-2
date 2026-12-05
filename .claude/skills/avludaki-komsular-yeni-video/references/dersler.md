@@ -335,3 +335,10 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - **4 Ara – hapşırık %31,2 (en düşük):** Beluga ses katmanı tek başına kalmayı artırmadı; ilk kare hazırlık sahnesiydi ve "kötü koku" diye okunuyordu (s1a bu yüzden bir kez RET almıştı, benzeri yine kabul edildi). Kural: zack_tarzi.md "İLK KARE KAPISI". Görsel denetçinin bir kez RET verdiği anlam hatası, yeniden üretimde de aynı soruyla denetlenir.
 
 - **4 Ara (yeni kanal A1 pilotu):** (1) Komik delil karakterin kendi rengiyle karışmamalı (beyaz ağızlı köpekte beyaz pamuk kayboldu) ve kaynağıyla (yırtık koltuk) aynı karede görünmeli; sarı sünger 'peynir/mısır' okundu. (2) Kling'de ağız/burun önünde beyaz, yumuşak, uçuşan nesne duman/sigara gibi çiziliyor (kanal sahibi: 'köpek sigara içiyor'); nesne uçurulmaz, düşürülür; olay klibine başlangıç + bitiş karesi verilir; olumsuz isteme smoke, steam, vapor, cigarette yazılır. (3) Kontext ağız/burun bölgesinde nesne değiştirmede başarısız (nesneyi küçülttü, kedinin ağzına taşıdı); orada nano-pro ile sahneyi yeniden üret.
+
+## 5 Ara — Zaman Kapsülü ZK1
+- Banknot, tabela, ambalaj gibi "yazı taşıyan nesneler": istemin sonundaki "no numbers, no text" yetmez; nesnenin kendi tarifine "blank pastel paper, empty margins, no digits, no serial numbers" yaz. 5 görselde kenar şeridine "1000/5000" basıldı. Çözüm: aynı görseli referans verip nano-pro ile "yalnız parayı boşalt" düzenlemesi; kompozisyon korunur.
+- Satıcı/ikinci kişi "yalnız el" isteniyorsa "nothing above the wrist, no face, no head" yaz; yoksa kenarda yüz profili çıkar.
+- Başlangıç+bitiş kareli klipte bitiş karesini başlangıç karesini referans vererek "aynı kare, yalnız şu değişsin" diye üret; ayrı üretilen kare tutarsız olur.
+- Kling, karakteri "sevinçle dön" isteminde arkasını döndürür; dönüş istemeyin ya da kt ile ön yüzlü aralığı seçin.
+- Yeni kanal videolarında senaryo.json "imza" alanı zorunlu; yoksa video.py Avlu imzasını açıklamaya ekler (iki kanal bağlanır). video.py artık "imza" varsa Avlu imzasını yazmaz.

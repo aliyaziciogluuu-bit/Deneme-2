@@ -268,7 +268,10 @@ def yukleme_yaz(senaryo, cumleler, yol: pathlib.Path):
     if senaryo.get("ambiyans", {}).get("kaynak"):
         satirlar += ["Doğa sesi: " + senaryo["ambiyans"]["kaynak"]]
     imza = (KOK / "kanal" / "imza.txt")
-    if imza.exists() and senaryo.get("tur") != "dizi":  # 3 Ara: kanal imzası dizi (Tezgâh TV) videolarına girmesin
+    if "imza" in senaryo:  # 5 Ara: yeni kanal (Zaman Kapsülü) kendi imzasını taşır; Avlu imzası ASLA girmez
+        if senaryo["imza"]:
+            satirlar += ["", senaryo["imza"].strip()]
+    elif imza.exists() and senaryo.get("tur") != "dizi":  # 3 Ara: kanal imzası dizi (Tezgâh TV) videolarına girmesin
         satirlar += ["", imza.read_text(encoding="utf-8").strip()]
     satirlar += ["", "ETİKETLER", ", ".join(senaryo.get("etiketler", []))]
     yol.write_text("\n".join(satirlar) + "\n", encoding="utf-8")

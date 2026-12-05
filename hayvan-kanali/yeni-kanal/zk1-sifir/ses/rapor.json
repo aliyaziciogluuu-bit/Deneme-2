@@ -36,10 +36,11 @@
  },
  "005": {
   "yazi": "Bir simit için milyonlar sayar, maaşını milyarla alırdın.",
-  "duyulan": "Bir simit için milyonlar sayar maaşını milyarlarla alırdın.",
-  "hata": 1,
-  "sure": 3.66,
-  "uygun": true
+  "duyulan": "Bir simit için milyonlar sayar, maaşını milyarla alırdın.",
+  "hata": 0,
+  "sure": 3.44,
+  "uygun": true,
+  "tek_basina": true
  },
  "006": {
   "yazi": "Ama simit yine aynı simit olurdu; sıfır atmak paranın alım gücünü değiştirmez.",
