@@ -1,0 +1,86 @@
+{
+ "dikey": true,
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.77,
+ "glitch": false,
+ "muzik_db": -26,
+ "ses_adi": "Puck",
+ "seri": "zamankapsulu",
+ "karakter": "Kapsül (sabit sunucu karakter): 30'lu yaşlarda Türk erkek, kıvırcık koyu saç, ince bıyık, yuvarlak çerçeveli büyük gözlük, hardal sarısı örgü süveter yelek + beyaz gömlek, eski dijital kol saati. Türk 90'ları ev kartı: dantel örtü, tüplü TV, vitrinli büfe, halı, duvar saati. Logo, gerçek banknot deseni, portre, okunur yazı yok.",
+ "imza": "⏳ ZAMAN KAPSÜLÜ\nGeçmişin bilmediğin sırları ve \"ya öyle olsaydı\" soruları. Yeni kapsülleri kaçırmamak için abone ol.",
+ "muzik": "lyria_merak",
+ "bitis_sn": 1.3,
+ "tur": "yaolsaydi",
+ "baslik": "Ya internet hâlâ çevirmeli olsaydı? 📞",
+ "kanca": [
+  "1 FOTOĞRAF",
+  "7 DAKİKA"
+ ],
+ "uslup": "Energetic, curious young male narrator, native Istanbul Turkish, storyteller revealing a surprising fact to a friend, quick natural pace (about 2.6 words per second), amazed on the first line, nostalgic and amused on the modem and phone lines, playful math on the what-if lines, comic panic on the last line, smiling voice, natural, not cartoonish, not shouting, not robotic",
+ "beyan": "Görseller yapay zekâ ile üretilmiş 3D animasyondur; seslendirme yapay zekâ ile yapılmıştır. 'Ya olsaydı' süreleri yaklaşık hesaptır.",
+ "aciklama": "Doksanlarda internete girmek için modemin bağırmasını beklerdik. Peki bugün hâlâ çevirmeli bağlantı kullansaydık? 📞\nSenin modemin hangi sesi çıkarırdı? Yorumlara yaz 👇",
+ "etiketler": [
+  "çevirmeli internet",
+  "dial up",
+  "56k modem",
+  "nostalji",
+  "ya olsaydı",
+  "90lar",
+  "eski internet",
+  "zaman kapsülü"
+ ],
+ "kapsam": "Tek bilgi: çevirmeli bağlantı telefon hattını kullanır, en fazla 56 kbit/sn; ya olsaydı aritmetik (fotoğraf ~3 MB, dizi bölümü ~1,5 GB). Marka/servis adı yok.",
+ "ilk_kare": "Türk 90'ları oda: Kapsül tüplü monitörün önünde, ekranda yarım yüklenmiş bulanık fotoğraf şeridi, elinde kum saati, yüzü bitkin; kapak 1 FOTOĞRAF / 7 DAKİKA",
+ "sahneler": [
+  {
+   "ad": "Kanca",
+   "cumleler": [
+    {
+     "yazi": "İnternet hâlâ çevirmeli olsaydı, tek bir telefon fotoğrafını açmak yedi dakika sürerdi.",
+     "dayanak": "aritmetik: ~3 MB × 8 / 56 kbit/sn ≈ 430 sn ≈ 7 dk (doğrulanacak: telefon fotoğrafı boyutu)",
+     "sahne": "s1: Kapsül tüplü monitörde satır satır açılan fotoğrafı bekliyor, kum saati"
+    }
+   ]
+  },
+  {
+   "ad": "Geçmiş",
+   "cumleler": [
+    {
+     "yazi": "Doksanlarda internete girmek için önce modemin bağırmasını beklerdin.",
+     "dayanak": "çevirmeli modem el sıkışma sesi",
+     "sahne": "s2: bej modem ışıkları yanıp sönüyor, Kapsül kulaklarını kapatıyor"
+    },
+    {
+     "yazi": "Sen bağlıyken ev telefonunu arayan herkes meşgul sesi duyardı.",
+     "dayanak": "çevirmeli bağlantı telefon hattını meşgul eder",
+     "sahne": "s3: duvar telefonu, Kapsül ahizeyi kaldırıp kulağına tutuyor"
+    },
+    {
+     "yazi": "Çünkü bağlantı telefon hattından geçerdi ve hız en fazla saniyede elli altı kilobitti.",
+     "dayanak": "ITU-T V.90/V.92: 56 kbit/sn indirme üst sınırı",
+     "sahne": "s4: telefon kablosu modeme, kablodan geçen tek tük ışık parçacıkları"
+    }
+   ]
+  },
+  {
+   "ad": "Ya olsaydı",
+   "cumleler": [
+    {
+     "yazi": "Bugün o hızla bir saatlik dizi bölümü indirmek iki günden uzun sürerdi.",
+     "dayanak": "aritmetik: 1,5 GB × 8 / 56 kbit/sn ≈ 59 sa ≈ 2,5 gün",
+     "sahne": "s5: Kapsül monitör başında uyuyakalmış, takvim yaprakları uçuyor"
+    },
+    {
+     "yazi": "Görüntülü arama mı? Yüzün ancak kare kare gelirdi.",
+     "dayanak": "56 kbit/sn ile video yalnız çok düşük çözünürlük/kare hızında",
+     "sahne": "s6: Kapsül monitördeki pikselli donuk yüze el sallıyor"
+    },
+    {
+     "yazi": "Ve tam bitmek üzereyken biri telefonu kaldırır, her şey baştan başlardı.",
+     "dayanak": "telefon kaldırılınca çevirmeli bağlantı kopar",
+     "sahne": "s7: dolmak üzere ilerleme çubuğu, arkada el ahizeyi kaldırıyor · s8: bağlantı kopuyor, Kapsül çığlık atıyor (son espri)"
+    }
+   ]
+  }
+ ]
+}

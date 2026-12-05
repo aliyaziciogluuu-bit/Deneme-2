@@ -1,0 +1,90 @@
+{
+ "dikey": true,
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.77,
+ "glitch": false,
+ "muzik_db": -26,
+ "ses_adi": "Puck",
+ "seri": "zamankapsulu",
+ "karakter": "Kapsül (sabit sunucu karakter): 30'lu yaşlarda Türk erkek, kıvırcık koyu saç, ince bıyık, yuvarlak çerçeveli büyük gözlük, hardal sarısı örgü süveter yelek + beyaz gömlek, eski dijital kol saati. Türk 90'ları ev kartı: dantel örtü, tüplü TV, vitrinli büfe, halı, duvar saati. Logo, gerçek banknot deseni, portre, okunur yazı yok.",
+ "imza": "⏳ ZAMAN KAPSÜLÜ\nGeçmişin bilmediğin sırları ve \"ya öyle olsaydı\" soruları. Yeni kapsülleri kaçırmamak için abone ol.",
+ "muzik": "lyria_merak",
+ "bitis_sn": 1.3,
+ "tur": "nostalji",
+ "baslik": "Tüplü TV'ye vurunca neden düzelirdi? 📺",
+ "kanca": [
+  "TESADÜF",
+  "DEĞİLDİ"
+ ],
+ "uslup": "Energetic, curious young male narrator, native Istanbul Turkish, storyteller revealing a surprising fact to a friend, quick natural pace (about 2.6 words per second), confident and teasing on the first line, nostalgic warmth on the antenna line, clear and curious on the explanation lines, serious and caring on the safety line, warm and funny on the last line, smiling voice, natural, not cartoonish, not shouting, not robotic",
+ "beyan": "Görseller yapay zekâ ile üretilmiş 3D animasyondur; seslendirme yapay zekâ ile yapılmıştır.",
+ "aciklama": "Görüntü karlanınca önce anten, sonra şaplak... Peki neden işe yarıyordu? 📺\nSizin evde televizyonu kim düzeltirdi? Yorumlara yaz 👇",
+ "etiketler": [
+  "tüplü televizyon",
+  "tüplü tv",
+  "nostalji",
+  "90lar",
+  "eski televizyon",
+  "anten",
+  "zaman kapsülü"
+ ],
+ "kapsam": "Tek bilgi: tüplü TV arızalarının sık nedeni gevşek bağlantı/soğuk-çatlak lehim; titreşim teması geçici geri getirir. Güvenlik: CRT kapalıyken de yüksek gerilim tutabilir, içini açma. Marka yok.",
+ "ilk_kare": "Türk 90'ları salon: Kapsül karlı görüntülü tüplü TV'ye avucuyla şaplak atıyor, an donmuş, görüntü yarı düzelmiş; kapak TESADÜF / DEĞİLDİ",
+ "sahneler": [
+  {
+   "ad": "Kanca",
+   "cumleler": [
+    {
+     "yazi": "Tüplü televizyona vurunca görüntünün düzelmesi tesadüf değildi.",
+     "dayanak": "teknik açıklama aşağıda (doğrulanacak)",
+     "sahne": "s1: Kapsül TV'ye şaplak, karlı görüntü düzeliyor (ilk kare)"
+    }
+   ]
+  },
+  {
+   "ad": "Geçmiş",
+   "cumleler": [
+    {
+     "yazi": "Görüntü karlanınca önce anten çevrilir, sonra kasaya bir şaplak atılırdı.",
+     "dayanak": "kültürel anlatı",
+     "sahne": "s2: Kapsül TV üstündeki tavşan kulağı anteni çeviriyor, ekran karlı"
+    }
+   ]
+  },
+  {
+   "ad": "Gerçek",
+   "cumleler": [
+    {
+     "yazi": "Çünkü arızaların çoğu gevşemiş bir bağlantı ya da çatlamış bir lehimdi.",
+     "dayanak": "elektronik onarım kaynakları: soğuk/çatlak lehim, gevşek konnektör (doğrulanacak)",
+     "sahne": "s3: TV kartı makro, çatlak lehim noktası parlıyor"
+    },
+    {
+     "yazi": "Vuruşun titreşimi, kopan teması bir anlığına yeniden birleştirirdi.",
+     "dayanak": "titreşim aralıklı teması kapatır",
+     "sahne": "s4: makro: çatlak lehim titreşimle kapanıyor, kıvılcımsız ışık akışı"
+    },
+    {
+     "yazi": "Yani tamir değil, kısa bir erteleme; arıza bir gün yine dönerdi.",
+     "dayanak": "aralıklı arıza doğası",
+     "sahne": "s5: ekran yeniden karlanıyor, Kapsül iç çekiyor"
+    },
+    {
+     "yazi": "Ama sakın içini açma; tüp, fişten çekilse bile tehlikeli elektrik tutabilir.",
+     "dayanak": "CRT anodu kapatıldıktan sonra da yüksek gerilim tutar (doğrulanacak)",
+     "sahne": "s6: TV arka kapağı, Kapsül tornavidayı geri çekiyor, kırmızı uyarı parıltısı"
+    }
+   ]
+  },
+  {
+   "ad": "Son",
+   "cumleler": [
+    {
+     "yazi": "Kısacası her evin bir televizyon ustası vardı: babaların avucu.",
+     "dayanak": "espri",
+     "sahne": "s7: Kapsül avucunu üfleyip gururla poz veriyor, ekran pırıl pırıl (son espri)"
+    }
+   ]
+  }
+ ]
+}

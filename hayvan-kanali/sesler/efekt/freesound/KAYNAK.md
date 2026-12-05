@@ -41,3 +41,11 @@
 - yazar_kasa.mp3 ← Freesound #475915 (Tompalompa, "Vintage cash register.m4a"), CC0 1.0, https://freesound.org/s/475915/
 - kagit_hisirti.mp3 ← Freesound #642770 (meeser9, "Paper shuffling.mp3"), CC0 1.0, https://freesound.org/s/642770/
 - hesap_makinesi.mp3 ← Freesound #506529 (nodzSound, "Calculator_Press_Keys.wav"), CC0 1.0, https://freesound.org/s/506529/
+- modem.mp3 ← Freesound #546450 (wtermini, "The Sound of dial-up Internet"), CC0 1.0, https://freesound.org/s/546450/ (5 Ara, ZK2)
+- kaset_sarma.mp3 ← Freesound #662965 (Solar01, "Cassette Tape Insert Rewind.WAV"), CC0 1.0, https://freesound.org/s/662965/ (ZK4)
+- kaset_tak.mp3 ← Freesound #218938 (Mafon2, "pop in / pop out"), CC0 1.0, https://freesound.org/s/218938/ (ZK4)
+- ahize.mp3 ← Freesound #634525 (DexD73, "House Phone Pick Up and Put Down"), CC0 1.0, https://freesound.org/s/634525/ (ZK2)
+- hayal_kirikligi.mp3 ← Freesound #175409 (kirbydx, "wah wah sad trombone.wav"), CC0 1.0, https://freesound.org/s/175409/
+- saplak.mp3 ← Freesound #478657 (xUMR, "clap.wav"), CC0 1.0, https://freesound.org/s/478657/ (ZK3)
+- mesgul_tr.mp3 ← kanalın kendi sentezi (ffmpeg, 450 Hz 0,5 sn aç/kapa; Türkiye meşgul tonu biçimi), telifsiz (5 Ara, ZK2)
+- tv_karlanma.mp3 ← kanalın kendi sentezi (ffmpeg beyaz gürültü, 300–6000 Hz), telifsiz (ZK3)

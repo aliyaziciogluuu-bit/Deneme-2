@@ -1,0 +1,91 @@
+{
+ "dikey": true,
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.77,
+ "glitch": false,
+ "muzik_db": -26,
+ "ses_adi": "Puck",
+ "seri": "zamankapsulu",
+ "karakter": "Kapsül (sabit sunucu karakter): 30'lu yaşlarda Türk erkek, kıvırcık koyu saç, ince bıyık, yuvarlak çerçeveli büyük gözlük, hardal sarısı örgü süveter yelek + beyaz gömlek, eski dijital kol saati. Türk 90'ları ev kartı: dantel örtü, tüplü TV, vitrinli büfe, halı, duvar saati. Logo, gerçek banknot deseni, portre, okunur yazı yok.",
+ "imza": "⏳ ZAMAN KAPSÜLÜ\nGeçmişin bilmediğin sırları ve \"ya öyle olsaydı\" soruları. Yeni kapsülleri kaçırmamak için abone ol.",
+ "muzik": "lyria_merak",
+ "bitis_sn": 1.3,
+ "tur": "yaolsaydi",
+ "baslik": "Ya bütün şarkıların kasette olsaydı? 📼",
+ "kanca": [
+  "KIRK BEŞ",
+  "KASET"
+ ],
+ "uslup": "Energetic, curious young male narrator, native Istanbul Turkish, storyteller revealing a surprising fact to a friend, quick natural pace (about 2.6 words per second), amazed on the first line, nostalgic and amused on the cassette lines, playful math on the tower line, dramatic on the tangled tape line, shy and warm on the last line, smiling voice, natural, not cartoonish, not shouting, not robotic",
+ "beyan": "Görseller yapay zekâ ile üretilmiş 3D animasyondur; seslendirme yapay zekâ ile yapılmıştır. 'Ya olsaydı' sayıları yaklaşık hesaptır.",
+ "aciklama": "Bin şarkılık listen bugün cebinde. Peki hepsi kasette olsaydı? 📼\nHayatında hazırladığın ilk karışık kasette hangi şarkı vardı? Yorumlara yaz 👇",
+ "etiketler": [
+  "kaset",
+  "teyp",
+  "kasetçalar",
+  "nostalji",
+  "ya olsaydı",
+  "90lar",
+  "karışık kaset",
+  "zaman kapsülü"
+ ],
+ "kapsam": "Tek bilgi: C90 kaset 90 dk (taraf başı 45), ~4 dk şarkıyla ~22 şarkı; 1.000 şarkı ≈ 45 kaset; standart kaset kutusu kalınlığı ~1,7 cm → ~75 cm kule. Marka, şarkı/sanatçı adı, eski müzik kaydı yok.",
+ "ilk_kare": "Türk 90'ları oda: Kapsül'ün kollarından taşan devrilmek üzere kaset kulesi, şaşkın yüz; kapak KIRK BEŞ / KASET",
+ "sahneler": [
+  {
+   "ad": "Kanca",
+   "cumleler": [
+    {
+     "yazi": "Bin şarkılık listen kasette olsaydı, yanında kırk beş kaset taşıman gerekirdi.",
+     "dayanak": "aritmetik: 1.000 / ~22 ≈ 45 (C90, ~4 dk şarkı)",
+     "sahne": "s1: Kapsül kollarında sallanan kaset kulesi (ilk kare)"
+    }
+   ]
+  },
+  {
+   "ad": "Geçmiş",
+   "cumleler": [
+    {
+     "yazi": "Doksan dakikalık bir kasete ancak yirmi kadar şarkı sığardı.",
+     "dayanak": "C90: 90 dk; ortalama şarkı ~4 dk",
+     "sahne": "s2: tek kaset makro, bant makaraları dönüyor"
+    },
+    {
+     "yazi": "İstediğin şarkıya gitmek için bandı dakikalarca ileri sarardın.",
+     "dayanak": "kasetçalarda ileri sarma",
+     "sahne": "s3: Kapsül teypte ileri sarma tuşuna basılı tutup bekliyor"
+    },
+    {
+     "yazi": "Radyodan kayıt yaparken de sunucu hep şarkının üstüne konuşurdu.",
+     "dayanak": "kültürel anlatı",
+     "sahne": "s4: Kapsül radyolu teybin başında, kayıt tuşu, yüzünü buruşturuyor"
+    }
+   ]
+  },
+  {
+   "ad": "Ya olsaydı",
+   "cumleler": [
+    {
+     "yazi": "Kırk beş kaset üst üste dizilince neredeyse bir metrelik kule olurdu.",
+     "dayanak": "kaset kutusu ~1,7 cm × 45 ≈ 77 cm (doğrulanacak)",
+     "sahne": "s5: Kapsül'ün yanında boyuna yaklaşan kaset kulesi"
+    },
+    {
+     "yazi": "Bant bir kez teybe dolanırsa, en sevdiğin şarkı bir daha aynı çalmazdı.",
+     "dayanak": "gerilen/kırışan bant ses bozulması",
+     "sahne": "s6: teypten fışkıran dolanmış kahverengi bant, Kapsül dehşet içinde"
+    }
+   ]
+  },
+  {
+   "ad": "Son",
+   "cumleler": [
+    {
+     "yazi": "Ama kendi elinle hazırladığın karışık kaset, o zamanın en romantik hediyesiydi.",
+     "dayanak": "kültürel anlatı",
+     "sahne": "s7: Kapsül utangaç gülümsemeyle kameraya kalp çizilmiş etiketsiz kaseti uzatıyor (son espri)"
+    }
+   ]
+  }
+ ]
+}
