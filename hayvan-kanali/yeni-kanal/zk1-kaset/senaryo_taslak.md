@@ -13,3 +13,10 @@ Karakter: 3D sıradan Türk adam (30'larında, kanalın sabit yüzü) + 90'larda
 Kapanış sabit yorumu: "Sen hangi kaseti kalemle kurtarmıştın? Yaz 📼"
 Doğrulanacak: geri sarmanın pil tükettiği; kalemle elle sarma yaygın alışkanlığı; bandın "yemesi" ve kalemle düzeltme. Rakam yok.
 Kurallar: logo yok, gerçek kişi yok, ilk kare aydınlık; beyaz uçuşan nesne yok; "tek kalem, tek kaset" sayım kuralı.
+
+## Bilgi kontrolü tur 1 (5 Ara) — RET (kaynak sayfaları açılamadı, arama özetleri)
+- C1 "pili hızla bitirirdi" kaynaksız abartı → "Teypte geri sarmak da pil tüketirdi."
+- C2 → "Pil kalsın diye çoğumuz kalemle elle sarardık." ("pil de bize kalırdı" belirsiz)
+- C3 "kaseti kurtaran" mutlak → "Teyp bandı yediğinde de gevşek bandı kalemle toplardık." (Sony desteği: kalemle makarayı çevirip gevşekliği alma)
+- Son espri sorun yok; marka/logo gerekmiyor. İlk karedeki "fırlamış bant halkası" kalem çevirirken olağan değil → görselde dikkat.
+- Not: C1 ile C2 aynı pil fikri, tempo düşebilir. Düzeltme eleştirmen raporuyla birlikte yapılacak.
