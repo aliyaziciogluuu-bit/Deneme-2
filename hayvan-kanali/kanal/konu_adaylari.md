@@ -84,3 +84,17 @@ Sayılar arama dizininden, hepsi "doğrulanmadı"; kaynaklar arama özetinden (�
 Elenen: buzlu suya düşme 1-10-1 (bilimsel tartışmalı, National Center for Cold Water Safety "mit" diyor).
 Not: z6 çam kese böceği (köpek uyarısı) veri açısından zayıf türde; stok olarak kalır, öne alınmaz.
 Öneri sırası: 1) donan el (kış + kanıtlanmış kalıp), 2) sivilce (genç kitle), 3) mikrodalga. Seçim kanal sahibinde.
+
+### 5 Aralık – ek tarama (kanal sahibi: "başka araştır, sivilce iyiymiş" → sivilce listede kalıcı)
+Kalıp: beden + herkesin yaptığı küçük hareket + "sakın yapma" (hapşırık/dil–direk kalıbı) + genç kitle.
+
+| # | Konu | Puan/35 | Kapak | Genç kitle | Kanıt (ikincil, doğrulanmadı) | Kaynak adayı | Risk |
+|---|---|---|---|---|---|---|---|
+| ★ | Burun–ağız arası sivilceyi sıkma | 31 | BURADAKİ SİVİLCEYİ / SIKMA! | çok güçlü | viral TikTok'lar (Henry Ford 2026) | Cleveland Clinic, Harvard | "çok nadir" kipi |
+| 1 | Lensle duş alma / uyuma (göze amip) | 31 | LENSLE / DUŞ ALMA! | güçlü (lens kullanan genç) | çok sayıda haber vakası (NBC, Live Science) | CDC Acanthamoeba + CDC lens ve su + MMWR 2018 | nadir (milyonda 1–2); amip CGI'ı iğrenç ama abartısız |
+| 2 | Boynunu çıtlatma (atardamar yırtığı) | 31 | BOYNUNU / ÇITLATMA! | güçlü (herkes yapıyor) | tweet 3 M görüntüleme; doktor TikTok'u yüz binler | The Conversation, Harvard Health, vaka haberleri | çok nadir; hapşırığın kardeşi |
+| 3 | Gözünü ovma (kornea incelir, sivrileşir) | 30 | GÖZÜNÜ / OVMA! | güçlü | göz cerrahı TikTok'u 2,5 M (DailyDot) | AAO / PMC derleme, The Ophthalmologist | genetik yatkınlık kipi şart |
+| 4 | Kulağa pamuklu çubuk sokma | 29 | KULAĞINA / SOKMA! | orta | paket üstünde bile uyarı var ("bilmiyordum") | Harvard Health, NHS, CBC (acil vaka) | düşük |
+| 5 | Telefonu yastık altında şarj etme | 29 | YASTIK ALTINDA / ŞARJ ETME! | çok güçlü (gençlerin ~yarısı yatakta şarj ediyor) | itfaiye uyarıları viral (NYPD 2015, Newton 2017) | itfaiye açıklamaları — resmî tek kaynak zayıf | kusursuz telefonda olasılık düşük |
+
+Öneri sırası: sivilce → boyun → lens → göz ovma (hepsi genç + beden kalıbı). Donan el (kış) araya mevsim için girer.
