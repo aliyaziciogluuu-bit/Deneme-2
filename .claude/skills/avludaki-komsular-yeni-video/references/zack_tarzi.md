@@ -138,6 +138,7 @@ Analiz: `hayvan-kanali/kanal/veri/beluga_analizi_2026-12-03.md`. Amaç: 5–13 s
 
 ## İLK KARE KAPISI (4 Ara, zorunlu — hapşırık %31,2 dersi)
 Hapşırık (Beluga sesleri tam, ilk kare = burnunu tutan adam) izlemeye devam %31,2; aynı kitlede dil–direk (ilk kare = dil direğe yapışık) %52,1. Ses yoğunluğu anlamsız ilk kareyi kurtarmaz.
+**5 Ara teyidi (24–48 sa):** dil–direk izlemeye devam %71,3 (kanal rekoru), hapşırık %59,1. Erişimi hapşırık daha çok aldı (konu + Beluga), ama ilk saniye tutuşunu olay gösteren ilk kare kazandı. Kanal sahibi sordu: "ilk karede olay sürekli gözüksün mü?" → evet, her Zack Shorts'ta.
 1. İlk kare = videonun EN ÇARPICI SONUCU (yapışık dil, solucanlı kalp, şişmiş boyun), asla hazırlık/sebep sahnesi (burnunu tutmak, süpürge tutmak, oda içi).
 2. Yazı ve ses kapatılınca 0,5 sn'de "ne oluyor" anlaşılır; iki farklı anlama (ör. "kötü koku") açık değildir.
 3. Aydınlık ve kontrastlı; karanlık/dumanlı açılış yok.
