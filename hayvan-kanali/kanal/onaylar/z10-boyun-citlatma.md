@@ -12,3 +12,8 @@
 | 1 | son kontrol | KALDI | c6 "Karamel" → "karamen" duyuldu → onar.py tur 2 GEÇTİ |
 | — | patron | düzeltme | c3 etiketi "DAMARDA YIRTIK" (uzun yazı küçülüyordu); c5 "ACİL YARDIM" yanındaki ❌ kaldırıldı (yanlış anlam) |
 | 2 | son kontrol | **GEÇTİ** | 26 sn |
+| 1 | metin editörü | **ONAY** (kanca 7, anlatım 9, başlık 8, Shorts 8) | c3 tekrar → yeni bilgi önerisi; etiket kesin okunuyordu |
+| 1 | kalite kontrol | **RET** (ses 7, görsel 7, teknik 8) | döngü kopuk + sonda Karamel yok (tekrarlanan kusur), ilk kare "baş ağrısı" okunabilir, c4 boing/c6 hata vurguya biniyor |
+| — | patron | düzeltme | yeni s1b (çene + ense eli, klasik çıtlatma pozu) ve s6b (aynı kadraj + Karamel havlıyor) → görsel denetçi tur 2 KABUL; 2 klip 0,70 $; efektler Whisper kelime zamanına göre; c3 "Yırtılan yerde pıhtı oluşup beyne giden kanı azaltabilir.", etiket "PIHTI RİSKİ" |
+| 2 | bilgi kontrol (c3) | **ONAY** (doğruluk 9, güvenlik 9) | |
+| 3 | son kontrol | **GEÇTİ** | 25 sn |
