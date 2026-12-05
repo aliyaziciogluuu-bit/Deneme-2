@@ -1,0 +1,44 @@
+{
+ "000": {
+  "yazi": "Buraya yüzün tehlike üçgeni deniyor.",
+  "duyulan": "Buraya yüzün tehlike üçgeni deniyor.",
+  "hata": 0,
+  "sure": 2.26,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Çok nadir ama buradan ciddi bir enfeksiyon yayılabilir. Neden mi?",
+  "duyulan": "Çok nadir ama buradan ciddi bir enfeksiyon yayılabilir. Neden mi?",
+  "hata": 0,
+  "sure": 3.44,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Çünkü buradaki damarlar gözün arkasına bağlanır; mikrop yayılabilir.",
+  "duyulan": "Çünkü buradaki damarlar gözün arkasına bağlanır, mikrop yayılabilir.",
+  "hata": 0,
+  "sure": 3.9,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Sıkma; ılık bez koy, geçmezse dermatoloğa git.",
+  "duyulan": "Sıkma, ılık bes koy, geçmezse dermatoloğa git.",
+  "hata": 1,
+  "sure": 2.7,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Göz çevresi şişerse, ateşlenirsen ya da görmen değişirse hemen hekime git.",
+  "duyulan": "Göz çevresi şişerse, ateşlenirsen ya da görmen değişirse hemen ekime git.",
+  "hata": 1,
+  "sure": 4.52,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Erken fark edilirse tedavisi var; en kolayı hiç sıkmamak.",
+  "duyulan": "Erken fark edilirse tedavisi var. En kolayı hiç sıkmamak.",
+  "hata": 0,
+  "sure": 3.2,
+  "uygun": true
+ }
+}
