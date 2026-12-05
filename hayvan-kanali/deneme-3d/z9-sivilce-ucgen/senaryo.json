@@ -28,7 +28,7 @@
   "bilim",
   "shorts"
  ],
- "aciklama": "Burnunla ağız köşelerin arasındaki sivilceyi neden sıkmamalısın?\n\nSağlık kaynaklarında 'yüzün tehlike üçgeni' diye anılan bu bölgenin toplardamarları, göz damarları üzerinden gözlerin arkasındaki kavernöz sinüs denen damar ağına bağlanır. Sivilceyi sıkmak enfeksiyon riskini artırır; çok nadiren yüzdeki ciddi bir enfeksiyon bu yolla o bölgeye ulaşıp pıhtıya yol açabilir. Zamanında fark edilirse bugün genellikle tedavi edilebilir; bu yüzden erken davranmak önemlidir.\n\nNe yapmalı: sivilceyi sıkma, ellerini yüzünden uzak tut, ılık ıslak bez koy; geçmeyen ya da ağrılı sivilce için dermatoloğa git. Kime başvur: enfeksiyon büyüyüp yayılırsa, gözün çevresi şişerse, ateşlenirsen, baş ağrın ya da görme değişikliğin olursa olursa beklemeden bir hekime git; kararı hekim verir.\n\nAynada sivilce sıkan bir arkadaşına gönder 😱\n\n#shorts #sivilce #ciltbakımı #bilim #ilginçbilgiler #karamelinmaceralari #avludakikomşular",
+ "aciklama": "Burnunla ağız köşelerinin arasındaki sivilceyi neden sıkmamalısın?\n\nSağlık kaynaklarında 'yüzün tehlike üçgeni' diye anılan bu bölgenin toplardamarları, göz damarları üzerinden gözlerin arkasındaki kavernöz sinüs denen damar ağına bağlanır. Sivilceyi sıkmak enfeksiyon riskini artırır; çok nadiren yüzdeki ciddi bir enfeksiyon bu yolla gözün arkasındaki damar ağına ulaşıp pıhtıya yol açabilir. Zamanında fark edilirse bugün genellikle tedavi edilebilir; bu yüzden erken davranmak önemlidir.\n\nNe yapmalı: sivilceyi sıkma, ellerini yüzünden uzak tut, ılık ıslak bez koy; geçmeyen ya da ağrılı sivilce için dermatoloğa git. Kime başvur: enfeksiyon büyüyüp yayılırsa, gözün çevresi şişerse, ateşlenirsen, baş ağrın ya da görme değişikliğin olursa beklemeden bir hekime git; kararı hekim verir.\n\nAynada sivilce sıkan bir arkadaşına gönder 😱\n\n#shorts #sivilce #ciltbakımı #bilim #ilginçbilgiler #karamelinmaceralari #avludakikomşular",
  "kaynaklar": [
   "Cleveland Clinic, \"What Is the Danger Triangle on the Face?\" (25 Şubat 2022): https://health.clevelandclinic.org/danger-triangle",
   "American Academy of Dermatology, \"Tips to treat a deep, painful pimple\": https://www.aad.org/public/diseases/acne/diy/treat-deep-painful-pimple",
@@ -138,7 +138,7 @@
     {
      "yazi": "Sıkma; ılık bez koy, geçmezse dermatoloğa git.",
      "dayanak": "AAD 'Tips to treat a deep, painful pimple': «do not try to pop», «warm, damp washcloth», «board-certified dermatologist»; Cleveland Clinic: «Apply a warm compress», «See a dermatologist»",
-     "sahne": "KARAMEL TEPKİSİ 2: Karamel patisiyle adamın elini aşağı indirir; adam buharı tüten ılık havluyu yüzüne bastırır.",
+     "sahne": "KARAMEL TEPKİSİ 2: Karamel patisiyle adamın elini aşağı indirir; adam nemli ılık havluyu (buhar yok) yüzüne bastırır.",
      "grafik": {
       "metin": "SIKMA!",
       "renk": "kirmizi",
@@ -169,8 +169,8 @@
      ]
     },
     {
-     "yazi": "Göz çevresi şişerse ya da ateşlenirsen beklemeden hekime git.",
-     "dayanak": "Wikipedia (Cavernous sinus thrombosis): göz çevresinde şişlik (periorbital edema), ateş; Cleveland Clinic: ateş ve doktora başvur",
+     "yazi": "Göz çevresi şişerse, ateşlenirsen ya da görmen değişirse hemen hekime git.",
+     "dayanak": "Wikipedia (Cavernous sinus thrombosis): göz çevresinde şişlik (periorbital edema), ateş; Cleveland Clinic: ateş ve doktora başvur; görme değişikliği: Wikipedia (CST)",
      "sahne": "Adam aynada gözünün çevresine dokunur (şişlik gösterilmez, yalnız endişe), ağzında dijital termometre; Karamel tasmasını ağzında getirir.",
      "sfx": [
       {
