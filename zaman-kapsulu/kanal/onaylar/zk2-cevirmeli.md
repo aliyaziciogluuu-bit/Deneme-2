@@ -1,3 +1,8 @@
 # ZK2 "Ya internet hâlâ çevirmeli olsaydı?" — onay kaydı
 ## Tur 1 (5 Ara) — Bilgi kontrol: ONAY (doğruluk 7→düzeltmelerle 9, güvenlik 10)
 - 1 "yaklaşık yedi dakika"; 3 "çoğunlukla"; 4 "indirme hızı"; 5 "iki günden uzun" yanlış çıkabiliyordu → "yüksek çözünürlüklü … günlerce" (HD ~3 GB/sa); 6 "takılan, donuk bir resim"; 7 "çoğu zaman". Kapak 7+ DAKİKA. İngilizce etiketler çıkarıldı.
+## Tur 1 (5 Ara) — Kalite kontrol: ONAY (ses 8, görsel 8, teknik 9) · Metin editörü: RET → kapak "TEK FOTOĞRAF / 7+ DAKİKA"; "7+ DAKİKA" (bilgi kontrolü onaylı) ve "kilobitti" korundu (gerekçeyle)
+## Tur 2 (5 Ara) — Metin editörü: ONAY (kanca 8, anlatım 8, başlık 8, shorts 7) · Kalite kontrol: ONAY
+- Kurgu: s3a/s6a kz 1,2–1,25 + ky 0 (göz yazı bandının altına); c1 ve c2 yeniden seslendirildi (ses tanıma farkı).
+- Kanal sahibi dinlesin: 4. cümlede "kilobitti" "kilo bitti" gibi duyulursa yedek: "Hız da en fazla saniyede elli altı bin bit kadardı."
+## Son durum: 28 sn, son kontrol BÜTÜN TESTLER GEÇTİ, Avlu imzası yok. Teslim: zk2_cevirmeli.mp4
