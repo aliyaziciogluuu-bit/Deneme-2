@@ -22,28 +22,22 @@
   "uygun": true
  },
  "003": {
-  "yazi": "Radyodan kayıt yaparken de sunucu çoğu zaman şarkının üstüne konuşurdu.",
-  "duyulan": "Radyodan kayıt yaparken de sunucu çoğu zaman şarkının üstüne konuşurdu.",
+  "yazi": "Hepsini üst üste koysan, yarım metreyi aşan bir kule olurdu.",
+  "duyulan": "Hepsini üst üste koysan yarım metreyi aşan bir kule olurdu.",
   "hata": 0,
-  "sure": 3.46,
-  "uygun": true
- },
- "004": {
-  "yazi": "Kırk beş kaset üst üste dizilince yarım metreyi aşan bir kule olurdu.",
-  "duyulan": "45 kaset üst üste dizilince yarım metreyi aşan bir kule olurdu.",
-  "hata": 0,
-  "sure": 3.82,
-  "uygun": true
- },
- "005": {
-  "yazi": "Bant bir kez teybe dolanırsa, en sevdiğin şarkı bir daha eskisi gibi çalmayabilirdi.",
-  "duyulan": "Bant bir kez teybe dolanırsa en sevdiğin şarkı bir daha eskisi gibi çalmayabilirdi.",
-  "hata": 0,
-  "sure": 4.7,
+  "sure": 3.44,
   "uygun": true,
   "tek_basina": true
  },
- "006": {
+ "004": {
+  "yazi": "Bant teybe dolanırsa, en sevdiğin şarkı eskisi gibi çalmayabilirdi.",
+  "duyulan": "bant teybe dolanırsa en sevdiğin şarkı eskisi gibi çalmayabilirdi.",
+  "hata": 0,
+  "sure": 4.06,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "005": {
   "yazi": "Ama kendi elinle hazırladığın karışık kaset, o zamanın en içten hediyelerinden biriydi.",
   "duyulan": "Ama kendi elinle hazırladığın karışık kaset o zamanın en içten hediyelerinden biriydi.",
   "hata": 0,
