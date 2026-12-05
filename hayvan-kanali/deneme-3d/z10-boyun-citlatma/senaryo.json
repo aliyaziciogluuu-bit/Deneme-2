@@ -64,6 +64,12 @@
               "t": 1.5,
               "db": -21,
               "sure": 1.6
+            },
+            {
+              "ad": "freesound/zip_cizgi.mp3",
+              "t": 3.95,
+              "db": -20,
+              "sure": 0.6
             }
           ]
         },
@@ -86,18 +92,18 @@
             },
             {
               "ad": "freesound/soru.mp3",
-              "t": 3.5,
+              "t": 2.45,
               "db": -19,
               "sure": 0.8
             }
           ]
         },
         {
-          "yazi": "Ani çevirme damar duvarını yırtarsa pıhtı oluşup inme yapabilir.",
-          "dayanak": "Cleveland Clinic (Vertebral Artery Dissection): «A dissection is a tear in one or more tissue layers that make up your vertebral artery.»; «Blood that's not moving can form a clot»; «Ischemic stroke occurs when a clot becomes large enough to block blood flow to your brain.»; boyun çıtlatma sayfası: «the sudden movement of cracking your neck»",
+          "yazi": "Yırtılan yerde pıhtı oluşup beyne giden kanı azaltabilir.",
+          "dayanak": "Cleveland Clinic (Vertebral Artery Dissection): «A dissection is a tear in one or more tissue layers that make up your vertebral artery.»; «Blood that's not moving can form a clot»; «Ischemic stroke occurs when a clot becomes large enough to block blood flow to your brain.»; boyun çıtlatma sayfası: «the sudden movement of cracking your neck» | c3 tur 2: K1 «Vertebral artery dissection can decrease blood flow to your brain and put you at risk for a blood clot»; K3 «At the site of the tear, blood can clot»",
           "sahne": "a çekim: 3D eğitim modeli: yarı saydam boyun kesiti, damar içinde parlayan kırmızı çizgi çatlıyor, kıvılcım parçacıkları; aynasız, kan yok. | b çekim: damar içinde küçük sarı parçacıklar toplanıp tıkaç gibi yığılıyor, parıltı beyne doğru ilerliyor.",
           "grafik": {
-            "metin": "DAMARDA YIRTIK",
+            "metin": "PIHTI RİSKİ",
             "renk": "kirmizi",
             "y": 0.14,
             "olcek": 1.0,
@@ -118,7 +124,7 @@
             },
             {
               "ad": "freesound/plop.mp3",
-              "t": 3.6,
+              "t": 3.35,
               "db": -20,
               "sure": 0.6
             }
@@ -145,13 +151,13 @@
             },
             {
               "ad": "freesound/boing.mp3",
-              "t": 1.4,
+              "t": 1.2,
               "db": -21,
               "sure": 0.8
             },
             {
               "ad": "freesound/ding.mp3",
-              "t": 3.7,
+              "t": 3.95,
               "db": -20,
               "sure": 0.8
             }
@@ -183,9 +189,15 @@
             },
             {
               "ad": "freesound/ding.mp3",
-              "t": 4.4,
+              "t": 4.95,
               "db": -20,
               "sure": 0.8
+            },
+            {
+              "ad": "freesound/kayma.mp3",
+              "t": 1.5,
+              "db": -21,
+              "sure": 0.6
             }
           ]
         },
@@ -201,14 +213,8 @@
               "sure": 1.2
             },
             {
-              "ad": "freesound/hata.mp3",
-              "t": 3.1,
-              "db": -20,
-              "sure": 0.7
-            },
-            {
               "ad": "freesound/havlama.mp3",
-              "t": 3.7,
+              "t": 3.55,
               "db": -17,
               "sure": 0.8
             }
