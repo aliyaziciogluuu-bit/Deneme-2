@@ -1,0 +1,105 @@
+{
+ "not": "nano-banana-pro 2K, ref_adam + ref_karamel (z8). İstemler gorsel_istemleri.json. s1b = İLK KARE; s6b ona yakın kadraj (döngü). 'bas' tahmini, görsel denetçi düzeltecek.",
+ "gorseller": [
+  {
+   "ad": "s1a",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.33,
+    0.18
+   ]
+  },
+  {
+   "ad": "s1b",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.38,
+    0.12
+   ]
+  },
+  {
+   "ad": "s2a",
+   "oran": "9:16",
+   "bas": [
+    0.4,
+    0.3,
+    0.17
+   ]
+  },
+  {
+   "ad": "s2b",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.36,
+    0.13
+   ]
+  },
+  {
+   "ad": "s3a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s3b",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s4a",
+   "oran": "9:16",
+   "bas": [
+    0.45,
+    0.27,
+    0.17
+   ]
+  },
+  {
+   "ad": "s4b",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.33,
+    0.15
+   ]
+  },
+  {
+   "ad": "s5a",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.32,
+    0.18
+   ]
+  },
+  {
+   "ad": "s5b",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.3,
+    0.17
+   ]
+  },
+  {
+   "ad": "s6a",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.28,
+    0.17
+   ]
+  },
+  {
+   "ad": "s6b",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.38,
+    0.12
+   ]
+  }
+ ]
+}

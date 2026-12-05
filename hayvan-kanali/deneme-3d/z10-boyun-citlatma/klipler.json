@@ -1,0 +1,79 @@
+{
+ "model": "kling",
+ "bitis": "ayni",
+ "not": "12 klip; bitiş varsayılan = başlangıç görseli (z5 dersi). s6b bitiş = kendi görseli; son çekim ilk kare (s1b) kadrajına yakın, döngü.",
+ "klipler": [
+  {
+   "ad": "s1a",
+   "gorsel": "s1a",
+   "sure": 5,
+   "istem": "Sudden fast motion in the first second: the man's head whips sideways in a violent twist, the glowing red vein line on his neck flares brighter with a crack of light, the dog on the sofa flinches and pricks its ears; quick slight camera push-in, his hands stay on his head. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no text."
+  },
+  {
+   "ad": "s1b",
+   "gorsel": "s1b",
+   "sure": 5,
+   "istem": "Sudden fast motion in the first second: his head whips sharply to the side, the glowing red vein line on his neck flares with a crack of red-yellow light and sparks, his eyes snap wide toward the camera; quick slight push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the man keeps the same look, no new people appear, no morphing, no extra limbs or fingers, no blood, no text."
+  },
+  {
+   "ad": "s2a",
+   "gorsel": "s2a",
+   "sure": 5,
+   "istem": "The dog tilts its head strongly to the other side with a puzzled look, the man slowly swallows and lowers his hands a little, worried; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no text."
+  },
+  {
+   "ad": "s2b",
+   "gorsel": "s2b",
+   "sure": 5,
+   "istem": "The man swallows hard, his eyes widen, the dog behind him slowly raises its eyebrow; slow push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no text."
+  },
+  {
+   "ad": "s3a",
+   "gorsel": "s3a",
+   "sure": 5,
+   "istem": "The small glowing tear on the artery wall pulses and widens slightly with a few sparks; slow orbit of the camera. Smooth fluid motion, consistent shapes, no morphing, no new objects, no blood, no text."
+  },
+  {
+   "ad": "s3b",
+   "gorsel": "s3b",
+   "sure": 5,
+   "istem": "The dark-red clot grows slightly and the glowing shimmer travels along the artery up toward the brain, the brain area glows softly; slow push-in. Smooth fluid motion, consistent shapes, no morphing, no new objects, no blood, no text."
+  },
+  {
+   "ad": "s4a",
+   "gorsel": "s4a",
+   "sure": 5,
+   "istem": "The dog gently pushes the man's hand down with its front paw, the man lowers his hand and looks at the dog with a sheepish smile; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no text."
+  },
+  {
+   "ad": "s4b",
+   "gorsel": "s4b",
+   "sure": 5,
+   "istem": "The man slowly tips his head forward and back to centre in a calm stretch, breathes out relaxed, the dog blinks and wags its tail slowly; slow push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no text."
+  },
+  {
+   "ad": "s5a",
+   "gorsel": "s5a",
+   "sure": 5,
+   "istem": "The man sways slightly with his hand on his forehead, the small yellow sparkles circle around his head, the dog looks up at him anxiously; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no text."
+  },
+  {
+   "ad": "s5b",
+   "gorsel": "s5b",
+   "sure": 5,
+   "istem": "The man lifts the phone toward his ear and looks up at the dog, serious face, the dog nudges his arm with its nose; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no text."
+  },
+  {
+   "ad": "s6a",
+   "gorsel": "s6a",
+   "sure": 5,
+   "istem": "The dog steadies the man's arm, the man slowly rolls his shoulder and grins in relief, the dog wags its tail; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no text."
+  },
+  {
+   "ad": "s6b",
+   "gorsel": "s6b",
+   "sure": 5,
+   "istem": "The man smiles warmly, slowly rolls his shoulder and turns his head gently back to centre, still looking into the camera; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the man keeps the same look, no new people appear, no morphing, no extra limbs or fingers, no blood, no text."
+  }
+ ]
+}
