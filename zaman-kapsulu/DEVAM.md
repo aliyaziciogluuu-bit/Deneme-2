@@ -12,11 +12,14 @@ Bu dosya, Zaman Kapsülü işinin Avlu sohbetinden ayrı, yeni bir sohbette sür
 | Video | Durum |
 |---|---|
 | ZK1 `zk1-sifir` (Ya 6 sıfır atılmasaydı) | BİTTİ, onaylı. Yayından önce TCMB'de en büyük banknotun hâlâ 200 TL olduğunu kontrol et. |
-| ZK2 `zk2-cevirmeli` | Bilgi ONAY, görseller KABUL, 9 klip hazır, ses hazır (hızlandırılmış). Sırada: klip kare kontrolü → video. |
-| ZK3 `zk3-tuplu-tv` | Bilgi ONAY, görseller KABUL, 8 klip hazır, ses hazır. Kanal sahibinin "bilmiyordum" testi bekleniyor. |
-| ZK4 `zk4-kaset` | Bilgi ONAY (tur 1 RET → tur 2 ONAY), görseller KABUL, 8 klip hazır, ses hazır. `kanal/onaylar/zk4-kaset.md` henüz yazılmadı. |
+| ZK2 `zk2-cevirmeli` | BİTTİ, onaylı (28 sn). Teslim `zk2_cevirmeli.mp4`. Kanal sahibi "kilobitti"yi dinlesin. |
+| ZK3 `zk3-tuplu-tv` | BİTTİ, onaylı (29 sn). Teslim `zk3_tuplu_tv.mp4`. Bilmiyordum testi hâlâ bekleniyor. |
+| ZK4 `zk4-kaset` | BİTTİ, onaylı (25 sn). Teslim `zk4_kaset.mp4`. |
 
-## Sıradaki işler (ZK2, ZK3, ZK4 için)
+## Sıradaki işler
+4 video hazır (5 Ara). Sırada: kanal sahibinin dinlemesi ve onayı → yayın takvimi (kanal 4 hazır videoyla açılır, sonra haftada 2–3). ZK1 yayından önce TCMB 200 TL kontrolü.
+
+## (Eski) ZK2–ZK4 adımları — tamamlandı
 1. Kliplerden kare sayfası çıkar ve gözle bak: dönme, şekil bozulması, yazı, duman, kıvılcım.
 2. Gerekirse `cekimler.json` içinde `kt` aralığını ayarla. ZK2 s8 için `kt [1.2, 5.0]` gibi bir aralık düşün; çubuğun boşalması ve çığlık, yaklaşık 2,5 sn'lik yerine sığmalı.
 3. Videoyu `hayvan-kanali/` içinde kur: `python3 hat.py uret yeni-kanal/<klasör>`.
