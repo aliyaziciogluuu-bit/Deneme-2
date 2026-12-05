@@ -127,11 +127,11 @@ Aynı imza sahnesi (z4 s7a, Karamel kafa yatırma) dört yolla üretildi (`denem
 
 ## Beluga katmanı (3 Ara, kanal sahibi: "kullandığı yöntemleri uygulayalım") — z6'dan itibaren ZORUNLU
 Analiz: `hayvan-kanali/kanal/veri/beluga_analizi_2026-12-03.md`. Amaç: 5–13 sn kopuşunu kapatmak, genç kitleyi tutmak. Birebir taklit YOK (sohbet ekranı, kedi memesi, onların karakterleri kullanılmaz); yalnız tempo ve yapı.
-1. **Ses yoğunluğu:** ilk 10 sn'de en az 8 ses olayı; sonrasında her 1,5 sn'de en az 1 (geçiş fısıltısı + cümle `sfx`). Her cümleye en az 1 `sfx` (senaryo.json). Kütüphane: `sesler/efekt/freesound/` (plop, ding, boing, cizik, gerilim, yutkunma, havlama_kucuk, soru, dusus_duduk, deklansor, tiktak, hata, nefes_kesik, vurus_stinger, kayma + eskiler). Konuşmayı örtmesin: -16…-22 dB, kelime üstüne vurgu sesi değil kelime arasına.
+1. **Ses yoğunluğu:** ilk 10 sn'de en az 6 ses olayı (5 Ara: 8'den 6'ya; Beluga ölçüsü uzun videodan, hapşırık tam sesle bile %59; her ses ekrandaki olaya bağlı, ölçülür); sonrasında her 1,5 sn'de en az 1 (geçiş fısıltısı + cümle `sfx`). Her cümleye en az 1 `sfx` (senaryo.json). Kütüphane: `sesler/efekt/freesound/` (plop, ding, boing, cizik, gerilim, yutkunma, havlama_kucuk, soru, dusus_duduk, deklansor, tiktak, hata, nefes_kesik, vurus_stinger, kayma + eskiler). Konuşmayı örtmesin: -16…-22 dB, kelime üstüne vurgu sesi değil kelime arasına.
 2. **Görüntü değişimi ≤ 1,5 sn:** her cümlede en az 2 kadraj (a/b çekim ya da aynı klipte kz yakınlaştırma vuruşu); 25 sn videoda ≥ 16 görüntü değişimi.
-3. **Karamel = komik tepki karakteri:** her videoda en az 2 kısa Karamel tepkisi (şaşkın kafa eğme + `soru`, korkup geri kaçma + `havlama_kucuk`, yutkunma + `yutkunma`). Adam = "bunu yapan saf karakter". Kişilikler sabit: Karamel akıllı ve uyarıcı, adam aceleci.
+3. **Karamel = komik tepki karakteri:** her videoda en az 2 kısa Karamel tepkisi (şaşkın kafa eğme + `soru`, korkup geri kaçma + `havlama_kucuk`, yutkunma + `yutkunma`). Adam = "bunu yapan saf karakter". Kişilikler: Karamel akıllı ve uyarıcı (ASLA kurban değil, acı çekmez); adam her videoda aceleci DEĞİL — 5 Ara politika kuralına bak (5 videonun en az 2'sinde kötü sonuç yaşamaz).
 4. **Ters köşe son (punchline):** son cümleden sonra 1–1,5 sn sessiz espri karesi (Karamel'in tepkisi) + video başına dönen döngü; güvenlik cümlesi yine son cümlede kalır.
-5. **Sabit iskelet:** kanca kartı (2 kelime, "SAKIN …!"/soru) → ikinci kanca + bekleme sözü → "çünkü" → çözüm → Karamel espri. Seri adı/kalıbı her videoda aynı → izleyici tanır, seri izler.
+5. ~~Sabit iskelet~~ **5 Ara'da KALDIRILDI** (YouTube "aynı durum, aynı sonuç" politikası): iskelet artık 5 türden döner, aşağıdaki "Politika ve çeşitlilik" bölümüne bak. Tempo ve ses yapısı aynı kalabilir; hikâye şablonu aynı kalamaz.
 6. **Kitlenin dünyası:** konu avcısındaki GENÇ KİTLE ŞARTI; mümkünse sahne gencin hayatından (okul, telefon, kulaklık, oyun gecesi, kamp).
 7. **Binge köprüsü:** sabit yorumda ve açıklamanın ilk satırında bir sonraki/önceki Zack videosuna yönlendirme; Shorts "İlgili video" = aynı seriden bir video.
 8. **Ölçüm:** son_kontrol sonrası `ses olayı sayısı (ilk 10 sn / toplam)` ve `görüntü değişimi sayısı` teslim notuna yazılır.
@@ -142,6 +142,31 @@ Hapşırık (Beluga sesleri tam, ilk kare = burnunu tutan adam) izlemeye devam %
 1. İlk kare = videonun EN ÇARPICI SONUCU (yapışık dil, solucanlı kalp, şişmiş boyun), asla hazırlık/sebep sahnesi (burnunu tutmak, süpürge tutmak, oda içi).
 2. Yazı ve ses kapatılınca 0,5 sn'de "ne oluyor" anlaşılır; iki farklı anlama (ör. "kötü koku") açık değildir.
 3. Aydınlık ve kontrastlı; karanlık/dumanlı açılış yok.
-4. Güçlü duygu taşıyan yüz (dehşet, acı) ya da iğrenç/şaşırtıcı nesne yakın planı; mümkünse Karamel ya da hayvan da karede.
+4. Güçlü duygu taşıyan İNSAN yüzü (dehşet, acı) ya da iğrenç/şaşırtıcı nesne yakın planı; Karamel karede olabilir ama yalnız şaşkın/uyarıcı, acı çeken değil (5 Ara politika kuralı).
 5. Kapı: görsel denetçiye yazısız ilk kare gösterilir, "0,5 sn'de ne görüyorsun?" diye sorulur; cevap videonun konusunu söylemiyorsa RET. Bu kapı geçilmeden klip parası harcanmaz.
 6. Konu seçimi: sonucu tek karede şok edici gösterilemeyen konu Zack Shorts olmaz.
+
+## Politika ve çeşitlilik (5 Ara, ofis toplantısı — ZORUNLU)
+Kaynak: `kanal/toplanti_2026-12-05_rakip.md`, `kanal/veri/rakip_analizi_zack_beluga_2026-12-05.md`, `kanal/veri/genel_buyume_arastirmasi_2026-12-05.md`.
+Neden: YouTube para kazanma politikası (yardım 1311392, 5 Ara'da okundu) şunları para kazanılamaz sayıyor: "characters put in the same situation over and over again with the same outcome", "a series showing repetitive scenarios of animals in exaggerated distress or peril", "An AI 'doctor' providing ... health advice". Yaptırım sahibin BÜTÜN kanallarına uzanabilir (Zaman Kapsülü dahil). Kabul edilen: "the substance of each video should be materially varied", "using AI to visualize a unique character and narrative you invented".
+1. **İskelet döner (5 tür):** uyarı ("Sakın …") / mit çürütme (doğru sanılan yanlış) / süreç (içeride ne oluyor) / iyi sonuç (doğru yapınca ne olur) / karaktersiz (yalnız hayvan ya da kesit). Art arda iki Shorts'ta aynı iskelet olmaz.
+2. **Adamın sonucu değişir:** her 5 videonun en az 2'sinde adam kötü sonuç yaşamaz (doğru yapan o olur ya da hiç görünmez). Son espri karesi her videoda aynı poz olmaz (z9 ve z10'da ikisinde de "ellerini kaldıran adam" vardı).
+3. **Karamel acı çekmez:** kan, gözyaşı, yatan/kıvranan hayvan yok; zararlı madde (çikolata, zehir) hayvanla aynı karede ağızda gösterilmez; Karamel uyarır, şaşırır, kaçar. Acıyı (gerekirse) insan karakter yaşar.
+4. **Karakter doktor değildir:** karakterler tedavi/ilaç önermez, kesin hüküm vermez. Anlatıcı kaynaklı bilgiyi verir, kararı "hekime/veteriner hekime danış" ile bırakır. Ev tedavisi tarifi (ılık bez vb.) yerine "hekime git" tercih edilir.
+5. **Üretim notu:** her yeni Shorts'un onay dosyasına tek satır: "Önceki iki videodan farkı: iskelet …, ara kanca …, adamın sonucu …, özü farklı olan şey …". Bu satır yoksa metin editörü RET verir.
+6. **Doldurmalı seri şablonu yok:** "Sakın …!" / "Karamel … yerse?" gibi tek kelimesi değişen cümle şablonları kullanılmaz. Oynatma listesi adı ortak olabilir.
+7. **Adama ad verilmez** (şablon izlenimini güçlendirir); izleyiciye "sen" diye hitap edilir. Adamın görünümü sabit: `ref_adam` her görsel çağrısında verilir.
+
+## Rakip yöntemleri (5 Ara, Zack D. Films analizi — ZORUNLU)
+1. **Açıklamayı göster:** "çünkü" bölümü en çok 1 cümle ve ≤10 kelime; aynı çekimde iç kesit ya da makro yakın plan, hemen ardından görünür sonuç. Dil–direk bu bölümde (0:07–0:13) %100→%60 kaybetti.
+2. **İç kesit çekimi:** Shorts başına 1 (en çok 2), mevcut bir çekimin yerine. Yazısız "3D educational anatomy model" tarzı, düz arka plan, önce durağan görsel + yavaş yakınlaşma. Yalnız basit, büyük nesneler (kıymık, iğne, kene başı); ince yapı (damar, dil) iki denemede olmazsa makro yakın plana dön. Görsel denetçi kesiti ayrıca KABUL eder.
+3. **2. cümle kalıbı döner (3 tür):** yaygın yanlışı söyle ve "Ama" ile kır ("Eğer …-sen, çoğu kişi … Ama …") / sonucu söyle nedeni sakla / tehlikeyi tırmandır. Art arda iki videoda aynı kalıp olmaz.
+4. **Ara kanca döner:** "Neden mi?" / "Asıl sorun şu:" / "Dur, bitmedi." Art arda aynısı olmaz. Ara kanca sonrası cümle yeni bilgi getirir.
+5. **Konu kovası:** "insan eylemi + (ev hayvanı) + vücutta sonuç" en güçlü kova (Zack en iyi 100'ün %29'u vücut/tıp; Türkçe benzer kanallarda insan eylemli konular saf davranış bilgisinin katlarca üstünde). Her 5 Shorts'un en çok 2'si bu kovadan (çeşitlilik). Konu puanına "izleyici bir şey yapıyor mu?" +2.
+6. **Süre:** 22–26 sn varsayılan; bir kez 32–38 sn "derin" Shorts denenir (ölçüt ortalama izlenme % ve izlenme dakikası).
+7. **Başlık:** ≤60 karakter, kalıp "Boynunu Çıtlatırsan Ne Olur? 🤔"; 😱 art arda kullanılmaz; parantez etiketi yok.
+8. **Sabit yorum:** konuya bağlı, tek kelimeyle cevaplanan evet/hayır sorusu; bağlantı yok (Shorts'ta tıklanmıyor).
+9. **İlgili video = aynı vaat:** hayvan Shorts'u → ilgili hayvan belgeseli; insan sağlığı Shorts'u → aynı seriden bir Shorts (ya da aynı konuda uzun video). Shorts'ta tıklanan tek bağlantı budur.
+10. **Maliyet hedefi ≈5 $:** 12 çekimin 4–5'i durağan görsel + yakınlaşma olabilir; ilk iki çekim ve en şok an her zaman Kling; iki durağan çekim üst üste gelmez; klip.py tek seferde çalışır (çakışma yasağı). İlk klip 0,6 sn şeritle kontrol edilmeden diğerleri üretilmez.
+11. **Yayın sıklığı:** haftada 3 Zack Shorts. Sorun adet değil izlemeye devam; sıklık artışı ancak izlemeye devam düzelirse ve kanal sahibi bütçeyi onaylarsa.
+12. **Test disiplini:** her videoda tek yeni değişken; 24 ve 72 saatte okunur; ±10 puandan küçük fark "kanıt yok"; aday kural eşiği 5–13 sn kaybı ≥15 puan azalır ve izlemeye devam ≥%60; kural olması için ikinci videoda tekrarlanır.
