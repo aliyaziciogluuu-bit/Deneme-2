@@ -9,3 +9,4 @@
 ## Tur 1 (5 Ara) — Kalite kontrol: ONAY (ses 7, görsel 9, teknik 9)
 - Son cümlede efektler espri kelimesini örtüyordu → hesap makinesi -22 dB/0,7 sn, boing 2,9 sn -19 dB.
 ## Son durum: 27 sn, son kontrol BÜTÜN TESTLER GEÇTİ, açıklamada Avlu imzası yok. Teslim: zk1_6_sifir.mp4. Yayından önce TCMB'de en büyük banknot 200 TL mi, tekrar bak.
+## 5 Ara — Kanal sahibi doğruladı: en büyük banknot hâlâ 200 TL. Yayına hazır.

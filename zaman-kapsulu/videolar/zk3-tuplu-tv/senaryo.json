@@ -50,6 +50,20 @@
        "t": 0,
        "db": -22,
        "sure": 0.7
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 1.2,
+       "db": -23,
+       "sure": 0.4,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/deklansor.mp3",
+       "t": 2.4,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
       }
      ],
      "sonra_bekle": 0.3
@@ -69,6 +83,20 @@
        "t": 0,
        "db": -25,
        "sure": 2.5
+      },
+      {
+       "ad": "freesound/cizik.mp3",
+       "t": 1.25,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 2.64,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
       }
      ],
      "sonra_bekle": 0.3
@@ -88,6 +116,20 @@
        "t": 0.3,
        "db": -22,
        "sure": 0.9
+      },
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 1.17,
+       "db": -23,
+       "sure": 0.6,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/kagit_hisirti.mp3",
+       "t": 2.49,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
       }
      ]
     },
@@ -101,6 +143,20 @@
        "t": 0.6,
        "db": -22,
        "sure": 0.6
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 1.07,
+       "db": -23,
+       "sure": 0.4,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/deklansor.mp3",
+       "t": 2.29,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
       }
      ]
     },
@@ -114,6 +170,20 @@
        "t": 0.2,
        "db": -25,
        "sure": 1.6
+      },
+      {
+       "ad": "freesound/cizik.mp3",
+       "t": 1.21,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 2.58,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
       }
      ]
     },
@@ -127,6 +197,27 @@
        "t": 0,
        "db": -21,
        "sure": 2.0
+      },
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 1.0,
+       "db": -23,
+       "sure": 0.6,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/kagit_hisirti.mp3",
+       "t": 2.16,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 3.31,
+       "db": -23,
+       "sure": 0.4,
+       "beluga": true
       }
      ],
      "sonra_bekle": 0.3
@@ -146,6 +237,27 @@
        "t": 3.0,
        "db": -21,
        "sure": 0.9
+      },
+      {
+       "ad": "freesound/deklansor.mp3",
+       "t": 1.13,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/cizik.mp3",
+       "t": 2.42,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 3.7,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
       }
      ]
     }

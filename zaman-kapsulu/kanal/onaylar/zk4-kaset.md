@@ -8,3 +8,4 @@
 - Not: 6 cümle (kural 7–8); editör sıkı anlatım için kabul etti.
 - Kurgu: s1a kz 1,45, s1b/s5a/s6a kz 1,2 + ky 0; c1 ve c5 yeniden seslendirildi.
 ## Son durum: 25 sn, son kontrol BÜTÜN TESTLER GEÇTİ, Avlu imzası yok. Teslim: zk4_kaset.mp4
+## Tur 3 (5 Ara) — Beluga katmanı (kanal sahibinin isteği): alt çekimler ≤1,45 sn (20–22 görüntü değişimi), alt kesmelerde -23 dB olay sesi (ilk 10 sn ≈10–12), son kontrol GEÇTİ. Kalite kontrol: ONAY (ses 8, görsel 8, teknik 9). Metin değişmedi.

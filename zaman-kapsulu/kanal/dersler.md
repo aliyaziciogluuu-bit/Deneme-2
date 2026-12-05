@@ -14,3 +14,5 @@ Avlu'nun ortak üretim dersleri (Kling, görsel, ses) için ayrıca bak: .claude
 - "Haneli" yerine "basamaklı" de (ses tanıma "haneli"yi sürekli yanlış duyuyor).
 - Ses tanıma farkı çıkan cümleyi `seslendir_bulut.py --cumle N` ile yeniden okut; 1–5 denemede fark 0 oluyor. Sonra `ses_orijinal/`e kopyala ve atempo=1.12 uygula.
 - Ortam: venv'e `soundfile` da kurulmalı (son_kontrol.py ister).
+- Beluga katmanı (5 Ara) ZK'ya başta aktarılmamıştı; kanal sahibi sordu. Artık SKILL.md adım 6b, araçlar `zaman-kapsulu/araclar/beluga_*.py`. Cümle içi kesmelere `efekt_ekle` ses koymaz (28 Kas kararı); Beluga sesi cümle `sfx`'iyle gelir.
+- Beluga katmanı videoyu yeniden kurduktan sonra kare sayfasına bak: yakınlaştırma vuruşu (kz+0,3) üstten sabitlenince yüz yazının altında kalıyor.
