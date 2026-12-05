@@ -8,10 +8,11 @@
  },
  "001": {
   "yazi": "Doksan dakikalık bir kasete kabaca yirmi şarkı sığardı.",
-  "duyulan": "90 dakikalık bir kasete kabaca 20 şarkısı ağırdı.",
-  "hata": 2,
-  "sure": 3.44,
-  "uygun": false
+  "duyulan": "90 dakikalık bir kasete kabaca 20 şarkı sığardı.",
+  "hata": 0,
+  "sure": 3.46,
+  "uygun": true,
+  "tek_basina": true
  },
  "002": {
   "yazi": "İstediğin şarkıyı bulmak için bandı ileri geri sarıp dururdun.",

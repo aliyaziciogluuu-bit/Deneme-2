@@ -28,7 +28,10 @@
    "gorseller": [
     {
      "gorsel": "s3a",
-     "klip": "s3a"
+     "klip": "s3a",
+     "kz": 1.2,
+     "kx": 0.5,
+     "ky": 0.0
     }
    ],
    "kesme": true
@@ -58,7 +61,10 @@
    "gorseller": [
     {
      "gorsel": "s6a",
-     "klip": "s6a"
+     "klip": "s6a",
+     "kz": 1.25,
+     "kx": 0.5,
+     "ky": 0.0
     }
    ],
    "kesme": true

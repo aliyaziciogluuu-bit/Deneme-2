@@ -15,10 +15,11 @@
  },
  "002": {
   "yazi": "Sen bağlıyken ev telefonunu arayanlar çoğunlukla meşgul sesi duyardı.",
-  "duyulan": "Sen bağlıyken el telefonunu arayanlar çoğunlukla meşgul sesi duyardı.",
-  "hata": 1,
-  "sure": 3.7,
-  "uygun": true
+  "duyulan": "Sen bağlıyken ev telefonunu arayanlar çoğunlukla meşgul sesi duyardı.",
+  "hata": 0,
+  "sure": 3.84,
+  "uygun": true,
+  "tek_basina": true
  },
  "003": {
   "yazi": "Hız da en fazla saniyede elli altı kilobitti.",
