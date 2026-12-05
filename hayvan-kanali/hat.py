@@ -24,7 +24,7 @@ import time
 KOK = pathlib.Path(__file__).parent
 KILIT = KOK / "kanal" / ".hat.kilit"
 DURUM = KOK / "kanal" / ".hat.durum"
-EN_AZ_GB = 7  # bir uzun video _gecici için 6 GB'a kadar yer kullanabiliyor
+EN_AZ_GB = float(__import__("os").environ.get("HAT_EN_AZ_GB", 7))  # 5 Ara: kanal sahibi onayıyla tek seferlik düşürülebilir (HAT_EN_AZ_GB=6); bir uzun video _gecici için 6 GB'a kadar yer kullanabiliyor
 PYTHON = os.environ.get("AVLU_PYTHON", "/tmp/claude-0/-home-user-Deneme-2/fdddad94-111a-5afb-8da5-24e84d67e505/scratchpad/venv/bin/python")
 if not pathlib.Path(PYTHON).exists():
     PYTHON = sys.executable

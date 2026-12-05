@@ -319,8 +319,9 @@ def main():
         if not (KOK / "kanal" / ".hat.durum").exists():
             shutil.rmtree(g, ignore_errors=True)
     bos = shutil.disk_usage(KOK).free / 1e9
-    rapor = [f"# Otomatik bekçi raporu – {time.strftime('%d.%m.%Y %H:%M')}", "", f"Boş disk: {bos:.1f} GB" + (" (HATA: en az 7 GB)" if bos < 7 else ""), ""]
-    hata_var = bos < 7
+    _ESIK = float(__import__("os").environ.get("HAT_EN_AZ_GB", 7))  # 5 Ara: varsayılan 7 GB
+    rapor = [f"# Otomatik bekçi raporu – {time.strftime('%d.%m.%Y %H:%M')}", "", f"Boş disk: {bos:.1f} GB" + (f" (HATA: en az {_ESIK:g} GB)" if bos < _ESIK else ""), ""]
+    hata_var = bos < _ESIK
     hepsi_uret = []
     for k in klasorler:
         d, uret = video_denetle(k, duzelt, kaynak, onkontrol)
