@@ -7,6 +7,7 @@ Her hafta tarihli bölüm eklenir; seçilen konu işaretlenir, yapılanlar "yap�
 - Köpek çikolata → deneme-3d/z1-kopek-cikolata
 - Köpek kalp kurdu → deneme-3d/z2-kalp-kurdu
 - Kene ısırığı → deneme-3d/z3-kene
+- Karbonmonoksit → z4 · Fare pisliği → z5 · Çam kese böceği → z6 (hazırlıkta) · Dil–demir direk → z7 · Hapşırık → z8
 
 ## 2 Aralık 2026 – ilk tarama (izlenme/tıklanma olasılığı şartıyla)
 Puan: izlenme/tıklanma ×2 + şok + "sen" + kaynak + çekim + kimlik (en yüksek 35). "Doğrulanmadı" = sayı ikincil kaynaktan.
@@ -64,3 +65,22 @@ Sayılar arama dizininden, hepsi "doğrulanmadı"; kaynaklar arama özetinden (�
 | 13 | Yılbaşı havai fişeği ve köpek | 30 | YILBAŞI / KAÇAN KÖPEK | mevsim | Utrecht anketi |
 | 14 | Kar tuzu ve pati | 30 | KAR TUZU / PATİ YAKAR | mevsim | ASPCA |
 | 15 | Kuru çam ağacı yangını | 29 | KURU ÇAM / 30 SANİYE | boş alan | NIST |
+
+## 5 Aralık 2026 – dördüncü tarama (kanalın kendi verisiyle)
+**Kanal verisi (Windsor son 28 gün, ~2 Ara'ya kadar + Studio 5 Ara):**
+- Eski Shorts'ların hepsi 950–1.470 tavanında kaldı (kalma = engaged/views %29–49): sağır yılan 1.472, yarasa kan 1.325, kirpi diken 1.314, baykuş uğursuz 1.237, kertenkele tavan 1.235, göz kırpan yılan 1.204, kedi dili (Zack) 1.201, çıyan 1.160, arı iğnesi 1.013, sivrisinek 952, karga 936.
+- Tavanı kıran yalnız iki video: **dil–direk 1,2 B / 39 sa (izlemeye devam %69,3, hâlâ yükseliyor)** ve **hapşırık 1,3 B / 1 gün**. İkisinin ortak noktası: insan bedeni + herkesin yaptığı/yapabileceği günlük hareket + "sakın yapma" + ilk karede/kancada sonuç.
+- Zayıf: köpek sağlığı uyarıları (çikolata, kalp kurdu) ve karanlık ilk kareli sobalı oda (204 / 20 sa).
+- Çıkarım (2 video, kesin kural değil, yön): öncelik "beden + günlük hareket + yapma" konularında; kış bağı artı. Açıklama tek cümle (dil–direkte 7–13. sn'de izleyicinin ~%40'ı açıklamada gitti).
+
+| # | Konu | Puan/35 | Kapak | Genç kitle (13–24) | Kanıt | Kaynak adayı |
+|---|---|---|---|---|---|---|
+| 1 | **Donan eli karla ovma** (halk uygulaması yanlış; ovma doku zedeler, ılık suyla ısıt) | 30 | DONAN ELİ / KARLA OVMA! | Evet: kartopu sonrası buz kesen el, "dedem böyle yapardı" | B: kış (şimdi aranıyor), yaygın inanışın tersi, beden, dil–direk kardeşi; ABD'de viral mit listelerinde (BuzzFeed/AOL), görüntüleme doğrulanmadı | Acıbadem donma ilk yardım; NTV "ilk yardımda doğru bilinen yanlışlar"; Cleveland Clinic — su sıcaklığı bilgi kontrolünde netleşmeli (37–39 / 40–42) |
+| 2 | **Burun–ağız arasındaki sivilceyi sıkma** ("ölüm üçgeni"; çok nadir ama ciddi) | 31 | BURADAKİ SİVİLCEYİ / SIKMA! | Evet, en güçlü: sivilce 13–24'ün gündelik derdi | A'ya yakın: viral TikTok'lar haberlerde (Henry Ford 2026), sayı doğrulanmadı | Cleveland Clinic "danger triangle"; Harvard Mass Eye and Ear; NatGeo — "çok nadir" kipi zorunlu, panik yok |
+| 3 | **Mikrodalgada suyu fazla ısıtma** (aşırı ısınan su dokununca fışkırır) | 28 | MİKRODALGADA SU / FIŞKIRABİLİR! | Evet: yurt/ofis çay suyu | A'ya yakın: anne uyarı videosu 2,6 M (DailyDot, ikincil) | FDA tüketici uyarısı; McGill OSS ("patlama" abartı, fışkırma gerçek) |
+| 4 | Donmuş araba camına sıcak su dökme | 25 | BUZLU CAMA / SICAK SU DÖKME! | Zayıf (araba sahibi değil) | viral TikTok'lar, sayı yok; 2 M (torba yöntemi) | AAA, RAC, USA TODAY doğruluk kontrolü |
+| 5 | Donup dirilen kurbağa | 26 | KASKATI DONUYOR / SONRA DİRİLİYOR | Evet ("vay be") | doğrulanmadı | NPS, NatGeo — tür Kuzey Amerika (Türkiye'de yok), "sen" bağı zayıf |
+
+Elenen: buzlu suya düşme 1-10-1 (bilimsel tartışmalı, National Center for Cold Water Safety "mit" diyor).
+Not: z6 çam kese böceği (köpek uyarısı) veri açısından zayıf türde; stok olarak kalır, öne alınmaz.
+Öneri sırası: 1) donan el (kış + kanıtlanmış kalıp), 2) sivilce (genç kitle), 3) mikrodalga. Seçim kanal sahibinde.
