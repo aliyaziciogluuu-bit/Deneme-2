@@ -10,8 +10,9 @@
   "yazi": "Doksanlarda internete girmek için önce modemin bağırmasını beklerdin.",
   "duyulan": "90'larda internete girmek için önce modemin bağırmasını beklerdin.",
   "hata": 0,
-  "sure": 3.66,
-  "uygun": true
+  "sure": 3.94,
+  "uygun": true,
+  "tek_basina": true
  },
  "002": {
   "yazi": "Sen bağlıyken ev telefonunu arayanlar çoğunlukla meşgul sesi duyardı.",

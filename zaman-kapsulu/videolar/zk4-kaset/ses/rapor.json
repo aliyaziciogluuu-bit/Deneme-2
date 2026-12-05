@@ -37,10 +37,11 @@
  },
  "005": {
   "yazi": "Bant bir kez teybe dolanırsa, en sevdiğin şarkı bir daha eskisi gibi çalmayabilirdi.",
-  "duyulan": "Vant bir kez teybe dolanırsa en sevdiğin şarkı bir daha eskisi gibi çalmayabilirdi.",
-  "hata": 1,
-  "sure": 4.82,
-  "uygun": true
+  "duyulan": "Bant bir kez teybe dolanırsa en sevdiğin şarkı bir daha eskisi gibi çalmayabilirdi.",
+  "hata": 0,
+  "sure": 4.7,
+  "uygun": true,
+  "tek_basina": true
  },
  "006": {
   "yazi": "Ama kendi elinle hazırladığın karışık kaset, o zamanın en içten hediyelerinden biriydi.",
