@@ -4,6 +4,13 @@
    "n": 1,
    "gorseller": [
     {
+     "gorsel": "s8_bas",
+     "klip": "s8_acilis",
+     "kz": 1.45,
+     "kx": 0.5,
+     "ky": 0.0
+    },
+    {
      "gorsel": "s1a",
      "klip": "s1a"
     },
