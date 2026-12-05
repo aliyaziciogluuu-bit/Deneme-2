@@ -33,9 +33,10 @@ Kanal sahibi Türkçe, teknik değil, sonuçları merak ediyor ve emek/bütçe k
 ## Kıyas tablosu (güncel tut; en iyi sonuçlar)
 | Platform | Video | Süre | Sonuç |
 |---|---|---|---|
-| YouTube | Hapşırık (Zack + Beluga açılışı) | 1 gün | 1,3 B (84 dk'da yalnız 31!) |
-| YouTube | Dil–direk (Zack) | 39 sa | 1,2 B, ort. %72,5, izlemeye devam %69,3 |
+| YouTube | Hapşırık (Zack + Beluga açılışı) | 33 sa | 1,7 B, izlemeye devam %59,1 (1 günde 1,3 B; 84 dk'da yalnız 31!) |
+| YouTube | Dil–direk (Zack) | ~2 gün | 1,5 B, ort. %77,2, izlemeye devam %71,3 (kanal rekoru) |
 | YouTube | Kedi dili (Zack, yazılı kapak) | 3 sa 16 dk | 1,1 B, %66,4, 1/10 |
+| YouTube | Kırlangıç yuvasını bozarsan (eski tarz) | 9 sa 27 dk | 987, %49,8 |
 | YouTube | Karga Seni Hatırlar mı? | 4 sa 40 dk | 909 |
 | YouTube | Sivrisinek Seni Karanlıkta… | 21 sa 39 dk | 829 (önceki ölçüm 761, %69,2) |
 | Instagram | Salyangoz göz sapı parazit | ~1 gün | 1.278 |
