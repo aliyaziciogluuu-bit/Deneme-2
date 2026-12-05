@@ -8,3 +8,4 @@
 ## Son durum: 28 sn, son kontrol BÜTÜN TESTLER GEÇTİ, Avlu imzası yok. Teslim: zk2_cevirmeli.mp4
 ## Tur 3 (5 Ara) — Beluga katmanı (kanal sahibinin isteği): alt çekimler ≤1,45 sn (20–22 görüntü değişimi), alt kesmelerde -23 dB olay sesi (ilk 10 sn ≈10–12), son kontrol GEÇTİ. Kalite kontrol: ONAY (ses 8, görsel 8, teknik 9). Metin değişmedi.
 ## Tur 4 (5 Ara) — İlk kare kapısı (Avlu aktarımı): eski ilk kare (kum saatiyle bekleme) hazırlık sahnesiydi → ilk 1,3 sn'ye s8'deki çığlık anı (s8_acilis, kz 1,45 ky 0) kondu; kapak yazısı yüzü örtmüyor. Son kontrol GEÇTİ. Ücretsiz.
+- Tur 4 kalite kontrol: ONAY (ses 8, görsel 9, teknik 9). İlk kare kapısını geçiyor; açılış ile son aynı an, döngü gibi okunuyor.
