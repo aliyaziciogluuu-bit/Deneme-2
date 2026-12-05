@@ -84,14 +84,5 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 3 Aralık: z8-hapsirik-tutma: nano-banana-pro 2K 18 görsel (16 + s1a 2 tekrar) ≈ 2,7 $ (fiyat tahmini) + Kling 14 klip 4,90 $ + seslendirme (7 cümle + ~6 tekrar) → tahmini ≈ 8 $.
 - 4 Aralık: Aralık harcaması tahmini ≈70 $ (53,97 + z7 ≈8,5 + z8 ≈8). KARAR (kanal sahibi, yeni kanal/strateji değerlendirmesi sırasında): **"Bu sınır içinde kalma"** → 100 $ tavanı yeni strateji için bağlayıcı değil. Kurallar sürüyor: ücretli tanıtım yok; para harcayan her komut maliyeti gösterir; büyük harcamadan önce Replicate bakiyesi kontrol edilir, harcamalar bu dosyaya yazılır.
 
-## 4 Ara gece — Yeni kanal A1 pilotu (koltuk skeçi, yayınsız)
-Karakter referansları 4 × nano-pro ≈0,6 $ · sahne görselleri 10 ≈1,5 $ · s2a yeniden 2 ≈0,3 $ · Kontext 3 ≈0,12 $ · Kling 10 klip 3,5 $ · ses ≈0,05 $ → **≈6,1 $**
-- A1 düzeltme (kanal sahibi: "köpeğin burnundan ne fırlıyor" — sünger okunmuyordu): Kontext 8 deneme ≈0,32 $ (başarısız) · nano-pro 5 sahne ≈0,75 $ · Kling 4 klip 1,4 $ → ≈2,5 $. **A1 toplam ≈8,6 $.**
-- A1 "köpek sigara içiyor gibi" düzeltmesi: Kling dumansız deneme 1 (≈0,35 $; ikinci istek sağlayıcı hatasıyla düştü) · nano-pro başlangıç 2 + bitiş 2 ≈0,6 $ · Kling başlangıç/bitiş kareli 2 klip 0,7 $ → ≈1,65 $. **A1 toplam ≈10,3 $.**
 
-## Zaman Kapsülü — ZK1 + kanal görselleri (5 Ara)
-- Sunucu karakter Kapsül referansı 2 × nano-pro ≈ 0,30 $ (1 seçildi)
-- Profil resmi: 4 × nano-pro + 1 Kontext ≈ 0,64 $ (ilk ikisinde İngilizce jeton yazısı → yeniden; 3. aday seçildi)
-- Profil alternatifleri 5 × nano-pro ≈ 0,75 $ (kanal sahibi 1 numarayı seçti: Kapsül kapsülden çıkıyor)
-- ZK1 sahne görselleri 10 + düzeltme 6 × nano-pro ≈ 2,40 $; klipler 9 × Kling ≈ 3,15 $; ses ≈ 0,05 $
-- **ZK1 toplam ≈ 6,3 $; kanal görselleri ≈ 1,7 $**
+## Yeni kanal (A1 pilotu, Zaman Kapsülü) harcamaları → zaman-kapsulu/kanal/butce.md (5 Ara'da taşındı)

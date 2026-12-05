@@ -14,15 +14,15 @@
  "baslik": "Ya internet hâlâ çevirmeli olsaydı? 📞",
  "kanca": [
   "1 FOTOĞRAF",
-  "7 DAKİKA"
+  "7+ DAKİKA"
  ],
  "uslup": "Energetic, curious young male narrator, native Istanbul Turkish, storyteller revealing a surprising fact to a friend, quick natural pace (about 2.6 words per second), amazed on the first line, nostalgic and amused on the modem and phone lines, playful math on the what-if lines, comic panic on the last line, smiling voice, natural, not cartoonish, not shouting, not robotic",
  "beyan": "Görseller yapay zekâ ile üretilmiş 3D animasyondur; seslendirme yapay zekâ ile yapılmıştır. 'Ya olsaydı' süreleri yaklaşık hesaptır.",
  "aciklama": "Doksanlarda internete girmek için modemin bağırmasını beklerdik. Peki bugün hâlâ çevirmeli bağlantı kullansaydık? 📞\nSenin modemin hangi sesi çıkarırdı? Yorumlara yaz 👇",
  "etiketler": [
   "çevirmeli internet",
-  "dial up",
-  "56k modem",
+  "56k",
+  "modem sesi",
   "nostalji",
   "ya olsaydı",
   "90lar",
@@ -36,8 +36,8 @@
    "ad": "Kanca",
    "cumleler": [
     {
-     "yazi": "İnternet hâlâ çevirmeli olsaydı, tek bir telefon fotoğrafını açmak yedi dakika sürerdi.",
-     "dayanak": "aritmetik: ~3 MB × 8 / 56 kbit/sn ≈ 430 sn ≈ 7 dk (doğrulanacak: telefon fotoğrafı boyutu)",
+     "yazi": "İnternet hâlâ çevirmeli olsaydı, bir fotoğrafı açmak yaklaşık yedi dakika sürerdi.",
+     "dayanak": "aritmetik: telefon fotoğrafı 2–5 MB; 3 MB × 8 / 56 kbit/sn ≈ 7,1 dk (en iyi durum; pratik 40–50 kbit/sn ile 8–10 dk)",
      "sahne": "s1: Kapsül tüplü monitörde satır satır açılan fotoğrafı bekliyor, kum saati"
     }
    ]
@@ -51,12 +51,12 @@
      "sahne": "s2: bej modem ışıkları yanıp sönüyor, Kapsül kulaklarını kapatıyor"
     },
     {
-     "yazi": "Sen bağlıyken ev telefonunu arayan herkes meşgul sesi duyardı.",
+     "yazi": "Sen bağlıyken ev telefonunu arayanlar çoğunlukla meşgul sesi duyardı.",
      "dayanak": "çevirmeli bağlantı telefon hattını meşgul eder",
      "sahne": "s3: duvar telefonu, Kapsül ahizeyi kaldırıp kulağına tutuyor"
     },
     {
-     "yazi": "Çünkü bağlantı telefon hattından geçerdi ve hız en fazla saniyede elli altı kilobitti.",
+     "yazi": "Çünkü bağlantı telefon hattından geçerdi ve indirme hızı en fazla saniyede elli altı kilobitti.",
      "dayanak": "ITU-T V.90/V.92: 56 kbit/sn indirme üst sınırı",
      "sahne": "s4: telefon kablosu modeme, kablodan geçen tek tük ışık parçacıkları"
     }
@@ -66,21 +66,26 @@
    "ad": "Ya olsaydı",
    "cumleler": [
     {
-     "yazi": "Bugün o hızla bir saatlik dizi bölümü indirmek iki günden uzun sürerdi.",
-     "dayanak": "aritmetik: 1,5 GB × 8 / 56 kbit/sn ≈ 59 sa ≈ 2,5 gün",
+     "yazi": "Bugün o hızla yüksek çözünürlüklü bir dizi bölümü günlerce inerdi.",
+     "dayanak": "HD akış saatte en fazla ~3 GB (Netflix yardım) → 56 kbit/sn'de ≈119 sa ≈ 5 gün",
      "sahne": "s5: Kapsül monitör başında uyuyakalmış, takvim yaprakları uçuyor"
     },
     {
-     "yazi": "Görüntülü arama mı? Yüzün ancak kare kare gelirdi.",
+     "yazi": "Görüntülü arama mı? Yüzün takılan, donuk bir resim gibi gelirdi.",
      "dayanak": "56 kbit/sn ile video yalnız çok düşük çözünürlük/kare hızında",
      "sahne": "s6: Kapsül monitördeki pikselli donuk yüze el sallıyor"
     },
     {
-     "yazi": "Ve tam bitmek üzereyken biri telefonu kaldırır, her şey baştan başlardı.",
+     "yazi": "Tam bitmek üzereyken biri telefonu kaldırırsa, bağlantı kopar ve çoğu zaman baştan başlardın.",
      "dayanak": "telefon kaldırılınca çevirmeli bağlantı kopar",
      "sahne": "s7: dolmak üzere ilerleme çubuğu, arkada el ahizeyi kaldırıyor · s8: bağlantı kopuyor, Kapsül çığlık atıyor (son espri)"
     }
    ]
   }
+ ],
+ "kaynaklar": [
+  "Dial-up Internet access (Wikipedia): https://en.wikipedia.org/wiki/Dial-up_Internet_access",
+  "ITU-T V.90: https://www.itu.int/rec/T-REC-V.90-199809-I/en",
+  "Netflix veri kullanımı: https://help.netflix.com/en/node/87"
  ]
 }

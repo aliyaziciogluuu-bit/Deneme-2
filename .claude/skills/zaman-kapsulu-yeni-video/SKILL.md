@@ -1,0 +1,38 @@
+---
+name: zaman-kapsulu-yeni-video
+description: Zaman Kapsülü (@zamankapsulu90, Türkçe nostalji + "ya olsaydı" Shorts kanalı, sunucu karakter Kapsül) için yeni Shorts üretir — konu seçimi, senaryo, bağımsız bilgi kontrolü, nano-banana-pro görseller, Kling klipler, Puck seslendirme, kurgu, son kontrol, ofis onayı ve teslim. Kanal sahibi "Zaman Kapsülü", "ZK", "yeni kapsül", "ya olsaydı", "nostalji videosu" ya da zaman-kapsulu klasöründeki bir videonun düzeltilmesini istediğinde kullan. Avludaki Komşular videoları için KULLANMA.
+---
+
+# Zaman Kapsülü — yeni Shorts
+
+Önce oku: `zaman-kapsulu/README.md` (kimlik, kırmızı çizgiler), `zaman-kapsulu/kanal/analiz/ANALIZ.md` (format kuralları), `zaman-kapsulu/kanal/dersler.md`. Ortak Kling/görsel dersleri: `.claude/skills/avludaki-komsular-yeni-video/references/dersler.md` (4 Ara).
+Kanal sahibiyle Türkçe, kısa konuş. Kişisel bilgilerini hiçbir dış servise gönderme. Para harcayan işler kanal sahibinin "başla/yap"ı ile; maliyeti söyle, `kanal/butce.md`'ye yaz.
+
+## Kanal ayrımı (zorunlu)
+- Dosyalar yalnız `zaman-kapsulu/` altında. Avlu'nun `hayvan-kanali/kanal/` dosyalarına ZK kaydı yazma.
+- `senaryo.json` her zaman `"imza"` alanı taşır (Zaman Kapsülü imzası); yoksa video.py Avlu imzasını açıklamaya ekler. Teslimden önce `grep -c AVLU yukleme.txt` = 0.
+- Aynı video iki kanala gitmez; Avlu'da ZK tanıtımı yok.
+
+## Araçlar
+Ortak betikler `hayvan-kanali/` içinde; ZK klasörleri onlara `yeni-kanal/zkN-konu` yoluyla görünür (bağlantı). Python: scratchpad venv (faster-whisper), `HF_HUB_DISABLE_XET=1`.
+
+| Adım | Komut (hayvan-kanali/ içinde) | Maliyet |
+|---|---|---|
+| Görsel | `NANO_MODEL=google/nano-banana-pro NANO_COZ=2K NANO_ORAN=9:16 python nano.py yeni-kanal/zkN <ad> "<istem>" ref_kapsul.jpg` → `adaylar/` | ≈0,15 $ |
+| Düzeltme | aynı görseli referans verip nano-pro "keep exactly…, change only…" (Kontext ağız/yazı işlerinde güvenilmez) | ≈0,15 $ |
+| Klip | `python klip.py yeni-kanal/zkN --onay <ad>` — her klip AYRI süreçte paralel; `gorsel_denetim.txt` "ad: KABUL" ister; yalnız cekimler.json'da kullanılan klip üretilir; `"bitis": "ayni"/"yok"/<görsel>` | 0,35 $ |
+| Ses | `python seslendir_bulut.py yeni-kanal/zkN [--cumle i ...]`, sonra `ses_orijinal/`'e kopyala ve `atempo=1.12` | az |
+| Video | `python3 hat.py uret yeni-kanal/zkN` → `python efekt_ekle.py yeni-kanal/zkN` → `python son_kontrol.py yeni-kanal/zkN` | yok |
+| Efekt | `python freesound.py ara "q" --sure 0` / `indir id --klasor sesler/efekt/freesound` (yalnız CC0; KAYNAK.md'ye yaz) | yok |
+
+## Akış ve kapılar
+1. **Konu:** `kanal/analiz/3_elestiri_konu_havuzu.md`. Nostaljide "bilmiyordum testi" (30+ yaş 3 kişiden ≥2'si bilmiyor) + ≥1 güvenilir kaynak. Enflasyon/fiyat karşılaştırması = siyaset riski, seçme.
+2. **Senaryo** (`senaryo.json`, örnek `videolar/zk1-sifir`): 7–8 cümle, ≤10–12 kelime, yazi'da rakam ve "ise" yok, kanca iddia, son cümle farklı bir espri; `kanca` başlığı tekrar etmez; `aciklama` + yorum sorusu; `imza`; `beyan`; `kaynaklar`; Türkçe etiketler.
+3. **Bilgi kontrolü** (avlu-bilgi-kontrol ajanı): ONAY gelmeden görsele para yok. "Ya olsaydı" hesapları en düşük ve en yüksek girdiyle denenir; çekinceler ("yaklaşık", "çoğu zaman").
+4. **Görsel** → **görsel denetçi** (avlu-gorsel-denetci): yazı taşıyan nesnelerde (banknot, ekran, takvim, devre kartı, ambalaj) nesnenin kendi tarifine "blank, no digits, no labels"; ikinci kişi yalnız "hand, nothing above the wrist". Başlangıç/bitiş kareli klipte bitiş karesi başlangıç karesi referans verilerek üretilir.
+5. **Klip** → saniyede 2 kare sayfasıyla kontrol; dönüş/arka çevirme varsa `kt` ile ön yüzlü aralık.
+6. **Ses + çekim planı** (cekimler.json: cümle başına bir çekim, ilk cümlede 2 görsel). Espri kelimesinin üstüne efekt koyma (≤-20 dB ya da kelimeden sonra).
+7. **Video + son kontrol** BÜTÜN TESTLER GEÇTİ; kare sayfasıyla gözle bak.
+8. **Denetim:** avlu-kalite-kontrol + avlu-metin-editoru paralel → ikisi de ONAY. Kayıt `kanal/onaylar/zkN-konu.md`.
+9. **Teslim:** videoyu `zkN_<konu>.mp4` olarak kopyala, kanal sahibine gönder; başlık/açıklama `yukleme.txt`; AI beyanı Evet; kitle "çocuklar için değil". Yayın: kanal 4 hazır videoyla açılır, sonra haftada 2–3.
+10. Dersleri `kanal/dersler.md`'ye, harcamayı `kanal/butce.md`'ye yaz; commit + push.

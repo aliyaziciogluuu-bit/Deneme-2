@@ -36,7 +36,7 @@
    "ad": "Kanca",
    "cumleler": [
     {
-     "yazi": "Bin şarkılık listen kasette olsaydı, yanında kırk beş kaset taşıman gerekirdi.",
+     "yazi": "Bin şarkılık listen kasette olsaydı, kabaca kırk beş kaset taşıman gerekirdi.",
      "dayanak": "aritmetik: 1.000 / ~22 ≈ 45 (C90, ~4 dk şarkı)",
      "sahne": "s1: Kapsül kollarında sallanan kaset kulesi (ilk kare)"
     }
@@ -46,17 +46,17 @@
    "ad": "Geçmiş",
    "cumleler": [
     {
-     "yazi": "Doksan dakikalık bir kasete ancak yirmi kadar şarkı sığardı.",
+     "yazi": "Doksan dakikalık bir kasete kabaca yirmi şarkı sığardı.",
      "dayanak": "C90: 90 dk; ortalama şarkı ~4 dk",
      "sahne": "s2: tek kaset makro, bant makaraları dönüyor"
     },
     {
-     "yazi": "İstediğin şarkıya gitmek için bandı dakikalarca ileri sarardın.",
+     "yazi": "İstediğin şarkıyı bulmak için bandı ileri geri sarıp dururdun.",
      "dayanak": "kasetçalarda ileri sarma",
      "sahne": "s3: Kapsül teypte ileri sarma tuşuna basılı tutup bekliyor"
     },
     {
-     "yazi": "Radyodan kayıt yaparken de sunucu hep şarkının üstüne konuşurdu.",
+     "yazi": "Radyodan kayıt yaparken de sunucu çoğu zaman şarkının üstüne konuşurdu.",
      "dayanak": "kültürel anlatı",
      "sahne": "s4: Kapsül radyolu teybin başında, kayıt tuşu, yüzünü buruşturuyor"
     }
@@ -66,12 +66,12 @@
    "ad": "Ya olsaydı",
    "cumleler": [
     {
-     "yazi": "Kırk beş kaset üst üste dizilince neredeyse bir metrelik kule olurdu.",
-     "dayanak": "kaset kutusu ~1,7 cm × 45 ≈ 77 cm (doğrulanacak)",
-     "sahne": "s5: Kapsül'ün yanında boyuna yaklaşan kaset kulesi"
+     "yazi": "Kırk beş kaset üst üste dizilince yarım metreyi aşan bir kule olurdu.",
+     "dayanak": "kaset 12,7 mm × 45 ≈ 57 cm (Wikipedia Cassette tape); kutuyla ~16,8 mm × 45 ≈ 76 cm",
+     "sahne": "s5: Kapsül'ün yanında beline gelen kaset kulesi"
     },
     {
-     "yazi": "Bant bir kez teybe dolanırsa, en sevdiğin şarkı bir daha aynı çalmazdı.",
+     "yazi": "Bant bir kez teybe dolanırsa, en sevdiğin şarkı bir daha eskisi gibi çalmayabilirdi.",
      "dayanak": "gerilen/kırışan bant ses bozulması",
      "sahne": "s6: teypten fışkıran dolanmış kahverengi bant, Kapsül dehşet içinde"
     }
@@ -81,11 +81,14 @@
    "ad": "Son",
    "cumleler": [
     {
-     "yazi": "Ama kendi elinle hazırladığın karışık kaset, o zamanın en romantik hediyesiydi.",
+     "yazi": "Ama kendi elinle hazırladığın karışık kaset, o zamanın en içten hediyelerinden biriydi.",
      "dayanak": "kültürel anlatı",
      "sahne": "s7: Kapsül utangaç gülümsemeyle kameraya kalp çizilmiş etiketsiz kaseti uzatıyor (son espri)"
     }
    ]
   }
+ ],
+ "kaynaklar": [
+  "Cassette tape (Wikipedia): https://en.wikipedia.org/wiki/Cassette_tape"
  ]
 }
