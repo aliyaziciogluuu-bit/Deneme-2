@@ -5,11 +5,17 @@
    "gorseller": [
     {
      "gorsel": "s1a",
-     "klip": "s1a"
+     "klip": "s1a",
+     "kz": 1.45,
+     "kx": 0.5,
+     "ky": 0.0
     },
     {
      "gorsel": "s1b",
-     "klip": "s1b"
+     "klip": "s1b",
+     "kz": 1.2,
+     "kx": 0.5,
+     "ky": 0.0
     }
    ]
   },
@@ -48,7 +54,10 @@
    "gorseller": [
     {
      "gorsel": "s5a",
-     "klip": "s5a"
+     "klip": "s5a",
+     "kz": 1.2,
+     "kx": 0.5,
+     "ky": 0.0
     }
    ],
    "kesme": true
@@ -58,7 +67,10 @@
    "gorseller": [
     {
      "gorsel": "s6a",
-     "klip": "s6a"
+     "klip": "s6a",
+     "kz": 1.2,
+     "kx": 0.5,
+     "ky": 0.0
     }
    ],
    "kesme": true

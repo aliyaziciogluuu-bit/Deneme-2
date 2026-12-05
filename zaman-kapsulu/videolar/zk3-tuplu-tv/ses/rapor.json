@@ -29,10 +29,11 @@
  },
  "004": {
   "yazi": "Yani tamir değil, çoğu zaman kısa bir erteleme; arıza yine dönerdi.",
-  "duyulan": "Yani tamir değil, çoğu zaman kısa bir erteleme. Arza yine dönerdi.",
-  "hata": 1,
-  "sure": 4.62,
-  "uygun": true
+  "duyulan": "Yani tamir değil, çoğu zaman kısa bir erteleme, arıza yine dönerdi.",
+  "hata": 0,
+  "sure": 4.24,
+  "uygun": true,
+  "tek_basina": true
  },
  "005": {
   "yazi": "Ama sakın içini açma; tüp, fişten çekilse bile tehlikeli elektrik tutabilir.",
