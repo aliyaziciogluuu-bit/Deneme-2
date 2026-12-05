@@ -115,3 +115,4 @@ Süreç: kanal sahibi "insanlara ne verecek, neden izlesinler?" → spor fikri (
 
 ## 5 Ara — kullanıcı adı
 @zamankapsulu, @zamankapsulutr, @zamankapsulum, @zamankapsulutv ve @zaman.kapsulu alınmış (kanal sahibi ilk ikisini denedi; diğerleri youtube.com/@ad kontrolüyle). Boş görünenler (404): @zamankapsulu.tr (1. öneri), @zaman_kapsulu, @zamankapsulu90, @zamankapsulu.tv. Kanal adı "Zaman Kapsülü" aynen kalabilir; ad benzersiz olmak zorunda değil.
+**Kesinleşti (5 Ara 10:12):** Ad "Zaman Kapsülü", kullanıcı adı @zamankapsulu90 (kanal sahibinin ekran görüntüsü). Açıklama taslağı verildi; profil resmi ve kapak henüz yok.
