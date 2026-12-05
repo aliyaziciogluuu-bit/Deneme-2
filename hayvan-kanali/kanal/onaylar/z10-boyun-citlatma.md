@@ -17,3 +17,7 @@
 | — | patron | düzeltme | yeni s1b (çene + ense eli, klasik çıtlatma pozu) ve s6b (aynı kadraj + Karamel havlıyor) → görsel denetçi tur 2 KABUL; 2 klip 0,70 $; efektler Whisper kelime zamanına göre; c3 "Yırtılan yerde pıhtı oluşup beyne giden kanı azaltabilir.", etiket "PIHTI RİSKİ" |
 | 2 | bilgi kontrol (c3) | **ONAY** (doğruluk 9, güvenlik 9) | |
 | 3 | son kontrol | **GEÇTİ** | 25 sn |
+| 2 | kalite kontrol | **ONAY** (ses 8, görsel 9, teknik 9) | boing vurguya hafif biniyordu → t 1,3 / 0,3 sn; yeniden kuruldu, son kontrol GEÇTİ |
+| — | puan | **83,5 → TESLİM** | en zayıf: kanca 7 (tur 1 metninde; c3 sonradan iyileştirildi) |
+
+## Teslim: teslim/z10-boyun-citlatma/ (cmp doğrulandı; kapak = 0,3 sn karesi)

@@ -151,9 +151,9 @@
             },
             {
               "ad": "freesound/boing.mp3",
-              "t": 1.2,
+              "t": 1.3,
               "db": -21,
-              "sure": 0.8
+              "sure": 0.3
             },
             {
               "ad": "freesound/ding.mp3",
