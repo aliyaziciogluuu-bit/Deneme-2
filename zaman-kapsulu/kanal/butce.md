@@ -13,3 +13,4 @@ Karakter referansları 4 × nano-pro ≈0,6 $ · sahne görselleri 10 ≈1,5 $ �
 - ZK1 sahne görselleri 10 + düzeltme 6 × nano-pro ≈ 2,40 $; klipler 9 × Kling ≈ 3,15 $; ses ≈ 0,05 $
 - **ZK1 toplam ≈ 6,3 $; kanal görselleri ≈ 1,7 $**
 - ZK2–ZK4 bilgi kontrol: ücretsiz · ZK2+ZK3 görselleri 17 × nano-pro ≈ 2,55 $ (5 Ara)
+- ZK3 düzeltme 5 + ZK2 son kare 1 + ZK3 s1a tekrar 1 + ZK4 görselleri 8 × nano-pro ≈ 2,25 $ (5 Ara). Replicate kredisi 5 $'ın altına düştü (hız sınırı uyarısı) → klipler için kanal sahibinden yükleme gerekli (~9,5 $).
