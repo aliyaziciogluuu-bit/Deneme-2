@@ -3,7 +3,21 @@
 ## Kanal adı: **Avludaki Komşular** (kanal sahibi seçti, 16 Kasım 2026)
 Önerilen kullanıcı adı (handle): @AvludakiKomsular — YouTube'da boşta olup olmadığına kanal açılırken bakılmalı.
 
-## Kanal açıklaması – YENİ (24 Kasım, abone raporu; stüdyo asistanı Görev 8 ile yapıştırır)
+## Kanal açıklaması – GÜNCEL (5 Ara 2026, kanal sahibi onayı; YouTube incelemesi Hakkında bölümüne ve ana temaya bakıyor)
+Avludaki Komşular: evinin, avlunun ve vücudunun gizli gerçeklerini Karamel'le anlatıyoruz. 🐶
+
+Bahçendeki kirpiden boynundaki çıtırtıya, bilinen yanlışları kaynaklarıyla düzeltiyoruz. Her videonun açıklamasında kaynaklar yazılır.
+
+Görseller ve seslendirme yapay zekâ ile üretilir; konu, senaryo, araştırma ve bilgi kontrolü bizim.
+
+Buradaki bilgiler genel bilgi amaçlıdır, tıbbi ya da veteriner tavsiyesi değildir. Sağlık sorununda hekime, hayvanın için veteriner hekime danış.
+
+Haftada üç kısa video ve hayvan belgeselleri.
+Abone ol: https://www.youtube.com/@AvludakiKomsular?sub_confirmation=1
+
+Anahtar kelimeler (5 Ara, telefonda virgüllü biçim): avludaki komşular, karamel, ilginç bilgiler, vücut gerçekleri, sağlık efsaneleri, hayvan efsaneleri, hayvan belgeseli, bahçedeki hayvanlar, köpek, kedi
+
+## Kanal açıklaması – ESKİ-2 (24 Kasım, abone raporu; stüdyo asistanı Görev 8 ile yapıştırır)
 Yanlış Tanınan Komşular: evinin çevresindeki hayvanlar hakkındaki bir yanlışı her hafta düzeltiyoruz. Komşunu tanı. 🌿
 
 Bahçende taşın altından çıkan "yılan", çatı arasındaki yarasa, gece duvarda dolaşan kertenkele, kapının önündeki kirpi... Hepsi senin komşun, ama çoğunu yanlış tanıyoruz. Efsaneleri, bilimin söylediklerini ve karşılaşınca ne yapman gerektiğini anlatıyoruz; korkutmak için değil, tanıtmak için. Her bölümün açıklamasında kaynaklar yer alır.
