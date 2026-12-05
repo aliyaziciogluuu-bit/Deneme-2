@@ -1,0 +1,79 @@
+{
+ "model": "kling",
+ "bitis": "ayni",
+ "not": "12 klip; bitiş varsayılan = başlangıç görseli (z5 dersi). s6b bitiş = kendi görseli, döngü için s1a'ya kesilir.",
+ "klipler": [
+  {
+   "ad": "s1a",
+   "gorsel": "s1a",
+   "sure": 5,
+   "istem": "Sudden fast motion in the first second: the man jolts back in alarm and his eyes snap wide toward the camera, the glowing red triangle on his face pulses brighter once, the dog on the sink edge flinches and pricks its ears; quick slight camera push-in, his fingertips stay near the pimple. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no pus, no text."
+  },
+  {
+   "ad": "s1b",
+   "gorsel": "s1b",
+   "sure": 5,
+   "istem": "The glowing red triangle on his face pulses brighter twice, his eyebrows shoot up in alarm, his fingertip pulls slightly away from the pimple; quick slight push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the man keeps the same look, no new people appear, no morphing, no extra fingers, no blood, no pus, no text."
+  },
+  {
+   "ad": "s2a",
+   "gorsel": "s2a",
+   "sure": 5,
+   "istem": "The dog tilts its head strongly to the other side with a puzzled look, the man slowly turns his head from the mirror to the dog, worried; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no pus, no text."
+  },
+  {
+   "ad": "s2b",
+   "gorsel": "s2b",
+   "sure": 5,
+   "istem": "The faint red line beside the nose glows and slowly extends toward the inner corner of the eye, the eye widens; slow push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the man keeps the same look, no new people appear, no morphing, no extra fingers, no blood, no pus, no text."
+  },
+  {
+   "ad": "s3a",
+   "gorsel": "s3a",
+   "sure": 5,
+   "istem": "Glowing green particles travel slowly along the red veins from the spot beside the nose up toward the glowing pocket behind the eye socket, the pocket pulses softly; slow orbit of the camera. Smooth fluid motion, consistent shapes, no morphing, no new objects, no blood, no pus, no text."
+  },
+  {
+   "ad": "s3b",
+   "gorsel": "s3b",
+   "sure": 5,
+   "istem": "The fingertips press down, the red bump flattens and tiny glowing green particles sink downward into the blue vein and flow along it; slow push-in. Smooth fluid motion, consistent shapes, no morphing, no new objects, no blood, no pus, no text."
+  },
+  {
+   "ad": "s4a",
+   "gorsel": "s4a",
+   "sure": 5,
+   "istem": "The dog gently pushes the man's hand down with its front paw, the man lowers his hand and looks at the dog with a sheepish smile; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no pus, no text."
+  },
+  {
+   "ad": "s4b",
+   "gorsel": "s4b",
+   "sure": 5,
+   "istem": "Soft steam rises from the warm towel, the man breathes out calmly, the dog blinks and wags its tail slowly; slow push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no pus, no text."
+  },
+  {
+   "ad": "s5a",
+   "gorsel": "s5a",
+   "sure": 5,
+   "istem": "The man gently touches below his eye and frowns, the thermometer in his mouth moves slightly as he breathes; slow push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the man keeps the same look, no new people appear, no morphing, no extra fingers, no blood, no pus, no text."
+  },
+  {
+   "ad": "s5b",
+   "gorsel": "s5b",
+   "sure": 5,
+   "istem": "The man quickly zips his jacket and turns toward the door, the dog wags its tail holding the leash in its mouth; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no pus, no text."
+  },
+  {
+   "ad": "s6a",
+   "gorsel": "s6a",
+   "sure": 5,
+   "istem": "The man reaches toward his nose, the dog barks sharply with mouth open, the man snaps both hands up in surrender with a guilty grin; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no pus, no text."
+  },
+  {
+   "ad": "s6b",
+   "gorsel": "s6b",
+   "sure": 5,
+   "istem": "The dog tilts its head to one side with a knowing look and gives one short bark, then returns to the same pose; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no pus, no text."
+  }
+ ]
+}
