@@ -13,13 +13,13 @@
  "beyan": "Görseller yapay zekâ ile üretilmiş 3D animasyondur; seslendirme yapay zekâ ile yapılmıştır.",
  "tur": "hikaye",
  "iskelet": "e — Kapsül'ün mini hikâyesi (önceki: ZK1 a, ZK2 a; yayın sırasında ZK2 ile ZK1 arasına girer)",
- "baslik": "Dolmuşta paran nasıl şoföre ulaşırdı? 🚐",
+ "baslik": "Dolmuşta para şoföre nasıl ulaşırdı? 🚐",
  "kanca": [
-  "PARA",
-  "YOLCULUĞU"
+  "YABANCI",
+  "ELLER"
  ],
  "uslup": "Warm, playful young male narrator, native Istanbul Turkish, telling a funny everyday story to a friend, quick natural pace (about 2.6 words per second), teasing on the first line, amused and warm in the middle, comic timing on the last line.",
- "aciklama": "Ne şoför seni tanırdı ne de önündeki yolcular. Ama paran yine de yerini bulurdu. 🚐\nSen dolmuşta en çok kaç kişiden para geçirdin? Yorumlara yaz 👇",
+ "aciklama": "Önce \"şoföre uzatır mısınız\", sonra bir el zinciri… Peki para üstü kime döner? 🚐\nÖnceki kapsül: Ya internet hâlâ çevirmeli olsaydı? 📞\nSen dolmuşta en çok kaç kişiden para geçirdin? Yorumlara yaz 👇",
  "etiketler": [
   "dolmuş",
   "dolmuş kültürü",
@@ -29,19 +29,19 @@
   "zaman kapsülü"
  ],
  "kapsam": "Kültürel anlatı: dolmuşta ücretin yolcuların elinden geçerek şoföre ulaşması, para üstünün aynı yoldan dönmesi; adın 'dolunca kalkma'dan gelmesi (TDK/kaynakla doğrulanacak). Sayı, fiyat, siyaset yok. Kapsül uzman değil, anlatıcı.",
- "ilk_kare": "Dolmuş içi, 90'lar: arka koltuktan şoföre uzanan bir el zinciri, avuçtan avuca geçen bozuk paralar (yalnız eller, bilekten yukarısı yok); en arkada Kapsül şaşkın-gülümser bakıyor; kapak PARA / YOLCULUĞU",
+ "ilk_kare": "Dolmuş içi, 90'lar: arka koltuktan şoföre uzanan el zinciri, avuçtan avuca bozuk para (yalnız eller, bilekten yukarısı yok); en arkada Kapsül sıcak, gururlu gülümsüyor; kapak YABANCI / ELLER",
  "kaynaklar": [
   "Dolmuş (Wikipedia): https://en.wikipedia.org/wiki/Dolmu%C5%9F",
-  "TDK Güncel Türkçe Sözlük, 'dolmuş': https://sozluk.gov.tr/"
+  "İstanbul Ansiklopedisi, \"Dolmuş\": https://istanbulansiklopedisi.org/handle/rek/9053"
  ],
  "sahneler": [
   {
    "ad": "Kanca",
    "cumleler": [
     {
-     "yazi": "Dolmuşta paran, şoföre ulaşana kadar çoğu zaman birkaç yabancının elinden geçerdi.",
-     "dayanak": "kültürel anlatı; ücretin öndeki yolculara uzatılması",
-     "sahne": "s1: arka koltuktan şoföre uzanan el zinciri, avuçtan avuca bozuk para; Kapsül en arkada",
+     "yazi": "Dolmuşta paranı, tanımadığın yolcular şoföre taşırdı.",
+     "dayanak": "kültürel anlatı; ücretin öndeki yolcular eliyle şoföre ulaşması",
+     "sahne": "s1: arka koltuktan şoföre uzanan el zinciri, avuçtan avuca bozuk para; Kapsül en arkada gururlu gülümsüyor",
      "sonra_bekle": 0.3
     }
    ]
@@ -50,19 +50,19 @@
    "ad": "Yolculuk",
    "cumleler": [
     {
-     "yazi": "Üstelik para üstü de aynı yoldan, kaybolmadan geri dönerdi.",
-     "dayanak": "kültürel anlatı",
-     "sahne": "s2: para üstü ters yönde elden ele Kapsül'e dönüyor, Kapsül şaşkın"
+     "yazi": "Üstelik para üstü de çoğu zaman eksiksiz geri dönerdi.",
+     "dayanak": "kültürel anlatı (çekinceli)",
+     "sahne": "s2: para üstü ters yönde elden ele Kapsül'e dönüyor, Kapsül memnun gülümsüyor"
     },
     {
-     "yazi": "Arkadan tek cümle yeterdi: Şoföre uzatır mısınız?",
+     "yazi": "Arkadan genelde şu cümle yeterdi: Şoföre uzatır mısınız?",
      "dayanak": "yaygın kalıp söz",
      "sahne": "s3: Kapsül öne eğilip önündeki omza kibarca dokunuyor, elinde bozuk para"
     },
     {
-     "yazi": "Kimse kimseyi tanımazdı ama para hep yerini bulurdu.",
-     "dayanak": "kültürel anlatı (çekinceli: 'hep' yerine gerekirse 'çoğu zaman')",
-     "sahne": "s4: yakın plan: bozuk paralar avuçtan avuca, dolmuş camından ışık"
+     "yazi": "İneceğin yeri de arkadan seslenirdin: Müsait bir yerde!",
+     "dayanak": "yaygın kalıp söz",
+     "sahne": "s4: Kapsül elini kaldırıp arkadan sesleniyor, keyifli"
     }
    ]
   },
@@ -70,13 +70,13 @@
    "ad": "Bilgi",
    "cumleler": [
     {
-     "yazi": "Bu arada adı, dolmadan yola çıkmamasından gelir.",
-     "dayanak": "TDK: dolmuş — yolcu dolunca kalkan taşıt (doğrulanacak)",
+     "yazi": "Adı da yolcusu dolunca yola çıkmasından gelir.",
+     "dayanak": "Wikipedia Dolmuş: ilk taksi dolmuşlar koltuklar dolmadan kalkmazdı; İstanbul Ansiklopedisi (Kaamûsu Türkî): doluncaya kadar yolcu alıp doldunca hareket eden nöbet kayığı",
      "sahne": "s5: durakta bekleyen sarı dolmuş, son koltuk doluyor, kapı kapanıyor"
     },
     {
-     "yazi": "Şoför de hem direksiyonu çevirir hem hesabı aklında tutardı.",
-     "dayanak": "kültürel anlatı",
+     "yazi": "Şoförlerin çoğu hesabı da aklında tutardı.",
+     "dayanak": "kültürel anlatı (çekinceli)",
      "sahne": "s6: şoförün eli direksiyonda, öbür eli bozuk paraları ayırıyor (yüz yok)"
     }
    ]
@@ -91,5 +91,6 @@
     }
    ]
   }
- ]
+ ],
+ "sabit_yorum": "Dolmuşta para uzatan arkadaşını etiketle 👇"
 }
