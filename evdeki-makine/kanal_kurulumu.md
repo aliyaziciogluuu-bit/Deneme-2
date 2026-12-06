@@ -93,3 +93,4 @@ Bitince yazıyı harf harf kontrol et; bir harf bile yanlışsa yalnızca yazıy
 
 ### Sonuç (6 Ara)
 ChatGPT görselleri kontrol edildi, ikisi de uygun. Banner 1672×941 geldi (YouTube en az 2048×1152 ister) → `marka/banner_2048x1152.png` olarak büyütüldü; yazı orta güvenli alanın içinde. Profil `marka/profil_800x800.png` (yuvarlak kesimde ve küçük boyda ev + dişli seçiliyor).
+- Telefon uygulamasında banner yakınlaştırılmış kesildi (yazı taştı). Yazı ve cihazlar %62'ye küçültülüp kenarları bulanık fonla doldurulan `marka/banner_2048x1152_guvenli.png` hazırlandı; yüklerken kırpma ekranında yakınlaştırma yapılmaz.
