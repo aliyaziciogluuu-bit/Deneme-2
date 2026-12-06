@@ -66,3 +66,7 @@ Karamel/adam karakterleri ve insan yüzü tepkileri (yüzsüz, karaktersiz kanal
 - (6 Ara, em1 metin) Bu ağdan pek çok site açılmıyor (Britannica 403, HowStuffWorks boş): kaynak sayfası senaryo yazılmadan ÖNCE açılıp arşivlenir; ipucu cümlesi açık bir sayfada alıntıyla bulunmadan yazılmaz. Gerekirse ağ izni ilk adımda istenir (6 Ara: explainthatstuff.com, howstuffworks.com eklendi).
 - (6 Ara, em1 metin) Shorts'ta cevap 6. sn'den önce bitmesin: 2. cümle açık döngü kurar ("Nereden mi? Sonda."), cevap son üç cümlede. Son cümle ile sabit yorum aynı soruyu sorar. Bir nesneye tek ad (kapak/tıkaç karışmasın).
 - (6 Ara, em1 metin) Kapak mutlak iddia taşıyorsa ("SOĞUMAZ?") metinde bir çekince cümlesi olur ("yine de sızıyor").
+- (6 Ara, em1 video) Kalite kontrol: efektler ve müzik çok kısık kaldı (konuşmanın 25+ dB altı); müzik -21 dB bile alçak. Sonraki videoda başlangıç: muzik_db -17, alt kesme efektleri -15, cümle efektleri -13…-15; efekt sonrası efektli−efektsiz farkı ölçülür (müzik de bu farkın içinde).
+- (6 Ara, em1 video) Durağan Blender görselleriyle Shorts: uzun cümlede 3 alt çekim (~1,4 sn) + a/b yakınlaşma yeterli tempo veriyor; aynı sahnenin farklı kadrajları kullanılabilir. Blender'da havada duran parçalar yanıltıcı → nesne ya yerinde ya hiç.
+- (6 Ara, em1 video) Yeniden üretimde efekt_ekle.py eski video_efektsiz.mp4'ü kullanır → hat.py'den önce video_efektsiz.mp4 silinir.
+- (6 Ara, em1 video) Seslendirmede "kaçağın" 5 denemede "kaçan" okundu → cümle eş anlamlıyla yeniden yazıldı, ilk denemede doğru.

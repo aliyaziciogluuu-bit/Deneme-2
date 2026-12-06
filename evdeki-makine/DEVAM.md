@@ -50,3 +50,4 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 ## em1 termos (6 Ara)
 - Metin + kaynak + denetim bitti: `videolar/em1-termos/senaryo.json` (8 cümle ≈25 sn), `kaynak_eslesme.md`, `kaynaklar/`, onay `kanal/onaylar/em1-termos.md` (bilgi kontrol ONAY, metin editörü ONAY).
 - Sırada: kanal sahibinin "başla"sı → Blender sahneleri (s1–s8) + Puck ses + kurgu. Eksik CC0 efektler: buz, klik, (gerilim kontrol). Ağ: explainthatstuff.com ve howstuffworks.com izinli (kanal sahibi onayı).
+- ✅ (6 Ara) em1 video teslim edildi: `videolar/em1-termos/em1_termos.mp4` (28 sn), kalite kontrol + metin editörü ONAY. Yükleme/yayın tarihi kanal sahibinde. Kanal 3–4 hazır videoyla açılmalı (README disiplin).
