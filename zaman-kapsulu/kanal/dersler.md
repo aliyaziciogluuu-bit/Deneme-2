@@ -39,3 +39,6 @@ ZK için alınan önlemler:
 5. **Onay dosyasına "Önceki iki videodan farkı:" satırı** (konu, iskelet türü, Kapsül'ün tepkisi). Metin editörü bu satır yoksa RET verir.
 6. **Hakkında metni** kanalın gerçek temasını ve AI kullanımını söyler.
 YPP: 1 Şub 2027 sonrası yeni başvurular 1.000 abone + 8.000 saat/365 gün ya da 20 M Shorts/90 gün; hayran desteği 500 abone + 3.000 saat ya da 3 M Shorts.
+- (6 Ara, ZK5) Puck bazen cümle başında kısa bir "he he"/nefes artığı üretiyor; son_kontrol large-v3 ikinci dinlemeyle geçirebiliyor. İlk dinlemede cümle başında fazladan kelime duyulursa `ses_orijinal/NNN.wav`'ın ilk 1,2 sn enerjisine bak, kelime öncesi patlamayı kes (afade 30 ms), sonra atempo. Kesim yerini ölçmeden tahminle kesme.
+- (6 Ara, ZK5) Senaryoya temaya uygun cümle efektlerini (sfx) yazmayı unutma; Beluga sesleri tek başına ilk 10 sn'de 8 olaya yetmiyor.
+- (6 Ara, ZK5) Kapak/ilk karedeki "kahraman nesneyi" nano-pro düzenlemeyle büyütmek/küçültmek tutmuyor (ışık topu → tava kapağı). İki denemede olmazsa nesneyi sil ya da sıfırdan üret.
