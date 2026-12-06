@@ -55,6 +55,7 @@ Kanal sahibi onayı gereken:
 - **G9 – Yerel halk inancı açılı Shorts alt serisi (3 deneme).**
 - **G10 – Çıyandan sonraki uzun video: karınca (≈444 B aylık arama).**
 Elenenler: yabancı viral konuları Türkçeleştirme, "en zehirli 5" listeleri, 14 gün sonra yeniden üretim, Reels/TikTok (beklemede).
+- (6 Ara, Evdeki Makine oturumundan) **Blender ile iç kesit (0 $):** bulut ortamında `pip install bpy` (Blender 5.3) çalışıyor, ekransız render ≈41 sn/kare (720×1280). Flux'un yapamadığı basit iç kesitler (kene ağzı, dil kancası, kıymık/iğne) ve 3D sayı/grafik kartları için sade 'eğitim modeli' kesiti; Karamel ve adam yine yapay zekâ. Artı: şekil/sayı birebir doğru, yazısız, ücretsiz. Eksi: model kurmak emek, hareketli çekim yavaş (durağan kare + yakınlaşma). Ayrıntı: `evdeki-makine` dalı `evdeki-makine/araclar/blender/BLENDER.md`. Not: o dalda ortak hat.py önek listesine 'evdeki-makine/' eklendi (dallar birleşirken dikkat). Kanal sahibine sunulacak.
 
 ## Onaylanan
 
