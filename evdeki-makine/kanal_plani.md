@@ -1,5 +1,5 @@
 # Evdeki Makine — kanal planı (TASLAK, 6 Ara 2026)
-Durum: taslak. Kanal adı, eski dizi videoları ve ilk harcama kanal sahibinin kararını bekliyor (bkz. DEVAM.md). Hiçbir görsel/ses üretilmedi, para harcanmadı.
+Durum: taslak. **Kanal adı kesin: "Evdeki Makine"** (6 Ara). Kanal boş (yalnız eski profil resmi/banner). İlk harcama onay bekliyor (bkz. DEVAM.md). Hiçbir görsel/ses üretilmedi, para harcanmadı.
 
 ## 1. Konumlandırma
 **Tek cümle:** Evindeki aletin içini aç, nasıl çalıştığını gör, neden bozulduğunu ve nasıl tasarruf edeceğini öğren.
@@ -80,7 +80,7 @@ Kanca türünü döndür: soru · "ya olmasaydı?" · mit/gerçek · karşılaş
 - **Harcama:** her üretimden önce maliyet söylenir, açık "evet/başla" alınır, `butce.md`'ye yazılır (Replicate hesabı ortak).
 
 ## 6. Marka önerileri (yalnız metin; görsel üretilmedi)
-### (a) "Evdeki Makine" (önerilen)
+### (a) "Evdeki Makine" ✅ SEÇİLDİ
 - **Kullanıcı adı:** @evdekimakine (müsaitlik kanal sahibince kontrol edilmeli; değilse @evdekimakinetv).
 - **Logo fikri:** sade ev silüeti; içinde tek bir dişli çark (ya da kesik çizgiyle yarıya bölünmüş ev = "içini görüyoruz"). İki renk: koyu lacivert + turuncu (sıcaklık). Küçükte okunur, yazısız.
 - **Kapak (banner):** solda yarı saydam kombi/buzdolabı kesiti, sağda "Evindeki aletin içini gör." + "Her hafta yeni bir makine". Düz koyu fon.
@@ -97,7 +97,8 @@ Kanca türünü döndür: soru · "ya olmasaydı?" · mit/gerçek · karşılaş
 - **"Kesit"** — kısa, akılda kalır; tek başına anlamı belirsiz.
 Logo/açıklama (a)'daki yapıyla uyarlanır.
 
-**Eski içerik:** kanalda dizi videosu varsa silinmez; en fazla "Liste dışı" yapılır (kanal sahibinin kararı).
+**Eski içerik:** kanalda video yok (6 Ara); yalnız eski profil resmi ve banner değişecek.
+(b) ve (c) seçenekleri kayıt için duruyor; kullanılmayacak.
 
 ## 7. Sonraki adımlar (onaydan sonra)
 1. Kanal adı kararı → kapak/açıklama metni kesinleşir.

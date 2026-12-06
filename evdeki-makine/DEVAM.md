@@ -12,10 +12,10 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 - Zayıf yan: yapay zekâ karmaşık kesiti doğru çizmekte zayıf → basit nesnelerle başla (termos, fermuar, sifon), sonra karmaşık cihaz.
 - Türkiye RPM düşük (uzun ≈0,2–2 $/1.000, Shorts ≈0,02 $/1.000 — tahmin). YouTube otomatik dublaj tehdidi.
 
-## Kanal sahibinin bekleyen kararları (sor, varsayma)
-1. Kanal adı: (a) "Evdeki Makine" (önerilen) · (b) "Tezgâh" kalsın + "Evdeki makinenin içi" · (c) başka.
-2. Kanalda yüklü/planlı dizi videosu var mı? Varsa silme yok, en fazla "Liste dışı".
-3. İlk deneme Shorts: "Termos çayı saatlerce nasıl sıcak tutar?" ≈5 $ — **harcama için açık "başla/evet" gerekir** (henüz verilmedi).
+## Kanal sahibinin kararları
+1. ✅ Kanal adı: **"Evdeki Makine"** (6 Ara, kanal sahibi).
+2. ✅ Kanalda video yok; yalnız eski profil resmi ve banner var (6 Ara) → yeni logo/banner gerekecek (görsel üretimi = harcama, onay ister).
+3. ⏳ İlk deneme Shorts: "Termos çayı saatlerce nasıl sıcak tutar?" ≈5 $ — **harcama için açık "başla/evet" gerekir** (henüz verilmedi).
 
 ## Değişmez kurallar (kanal sahibi; Avlu'dan devralınan)
 - Kanal sahibiyle her zaman Türkçe, kısa ve sade; teknik değil. Komut açıklamaları da Türkçe.
@@ -35,4 +35,4 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 
 ## Oturum notu (6 Ara 2026, Evdeki Makine oturumu)
 - Dal: `evdeki-makine`. `kanal_plani.md` (konumlandırma, 20 konu, Shorts/uzun kalıp, kurallar, ad seçeneklerine göre marka metinleri) ve `butce.md` (0 $) eklendi.
-- 3 karar kanal sahibine soruldu; cevap bekleniyor. Harcama yok.
+- Ad ve boş kanal kararı geldi; termos deneme ve logo/banner harcaması onay bekliyor. Kurulum adımları: `kanal_kurulumu.md`.
