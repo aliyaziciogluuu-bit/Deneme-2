@@ -1,0 +1,95 @@
+{
+ "dikey": true,
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.77,
+ "glitch": false,
+ "muzik_db": -26,
+ "ses_adi": "Puck",
+ "seri": "zamankapsulu",
+ "karakter": "Kapsül (sabit sunucu karakter): 30'lu yaşlarda Türk erkek, kıvırcık koyu saç, ince bıyık, yuvarlak çerçeveli büyük gözlük, hardal sarısı örgü süveter yelek + beyaz gömlek, eski dijital kol saati. Türk 90'ları ev kartı: dantel örtü, tüplü TV, vitrinli büfe, halı, duvar saati. Logo, gerçek banknot deseni, portre, okunur yazı yok.",
+ "imza": "⏳ ZAMAN KAPSÜLÜ\nGeçmişin bilmediğin sırları ve \"ya öyle olsaydı\" soruları. Yeni kapsülleri kaçırmamak için abone ol.",
+ "muzik": "lyria_merak",
+ "bitis_sn": 1.3,
+ "beyan": "Görseller yapay zekâ ile üretilmiş 3D animasyondur; seslendirme yapay zekâ ile yapılmıştır.",
+ "tur": "hikaye",
+ "iskelet": "e — Kapsül'ün mini hikâyesi (önceki: ZK1 a, ZK2 a; yayın sırasında ZK2 ile ZK1 arasına girer)",
+ "baslik": "Dolmuşta paran nasıl şoföre ulaşırdı? 🚐",
+ "kanca": [
+  "PARA",
+  "YOLCULUĞU"
+ ],
+ "uslup": "Warm, playful young male narrator, native Istanbul Turkish, telling a funny everyday story to a friend, quick natural pace (about 2.6 words per second), teasing on the first line, amused and warm in the middle, comic timing on the last line.",
+ "aciklama": "Ne şoför seni tanırdı ne de önündeki yolcular. Ama paran yine de yerini bulurdu. 🚐\nSen dolmuşta en çok kaç kişiden para geçirdin? Yorumlara yaz 👇",
+ "etiketler": [
+  "dolmuş",
+  "dolmuş kültürü",
+  "şoföre uzatır mısınız",
+  "nostalji",
+  "90lar",
+  "zaman kapsülü"
+ ],
+ "kapsam": "Kültürel anlatı: dolmuşta ücretin yolcuların elinden geçerek şoföre ulaşması, para üstünün aynı yoldan dönmesi; adın 'dolunca kalkma'dan gelmesi (TDK/kaynakla doğrulanacak). Sayı, fiyat, siyaset yok. Kapsül uzman değil, anlatıcı.",
+ "ilk_kare": "Dolmuş içi, 90'lar: arka koltuktan şoföre uzanan bir el zinciri, avuçtan avuca geçen bozuk paralar (yalnız eller, bilekten yukarısı yok); en arkada Kapsül şaşkın-gülümser bakıyor; kapak PARA / YOLCULUĞU",
+ "kaynaklar": [
+  "Dolmuş (Wikipedia): https://en.wikipedia.org/wiki/Dolmu%C5%9F",
+  "TDK Güncel Türkçe Sözlük, 'dolmuş': https://sozluk.gov.tr/"
+ ],
+ "sahneler": [
+  {
+   "ad": "Kanca",
+   "cumleler": [
+    {
+     "yazi": "Dolmuşta paran, şoföre ulaşana kadar çoğu zaman birkaç yabancının elinden geçerdi.",
+     "dayanak": "kültürel anlatı; ücretin öndeki yolculara uzatılması",
+     "sahne": "s1: arka koltuktan şoföre uzanan el zinciri, avuçtan avuca bozuk para; Kapsül en arkada",
+     "sonra_bekle": 0.3
+    }
+   ]
+  },
+  {
+   "ad": "Yolculuk",
+   "cumleler": [
+    {
+     "yazi": "Üstelik para üstü de aynı yoldan, kaybolmadan geri dönerdi.",
+     "dayanak": "kültürel anlatı",
+     "sahne": "s2: para üstü ters yönde elden ele Kapsül'e dönüyor, Kapsül şaşkın"
+    },
+    {
+     "yazi": "Arkadan tek cümle yeterdi: Şoföre uzatır mısınız?",
+     "dayanak": "yaygın kalıp söz",
+     "sahne": "s3: Kapsül öne eğilip önündeki omza kibarca dokunuyor, elinde bozuk para"
+    },
+    {
+     "yazi": "Kimse kimseyi tanımazdı ama para hep yerini bulurdu.",
+     "dayanak": "kültürel anlatı (çekinceli: 'hep' yerine gerekirse 'çoğu zaman')",
+     "sahne": "s4: yakın plan: bozuk paralar avuçtan avuca, dolmuş camından ışık"
+    }
+   ]
+  },
+  {
+   "ad": "Bilgi",
+   "cumleler": [
+    {
+     "yazi": "Bu arada adı, dolmadan yola çıkmamasından gelir.",
+     "dayanak": "TDK: dolmuş — yolcu dolunca kalkan taşıt (doğrulanacak)",
+     "sahne": "s5: durakta bekleyen sarı dolmuş, son koltuk doluyor, kapı kapanıyor"
+    },
+    {
+     "yazi": "Şoför de hem direksiyonu çevirir hem hesabı aklında tutardı.",
+     "dayanak": "kültürel anlatı",
+     "sahne": "s6: şoförün eli direksiyonda, öbür eli bozuk paraları ayırıyor (yüz yok)"
+    }
+   ]
+  },
+  {
+   "ad": "Espri",
+   "cumleler": [
+    {
+     "yazi": "Tek sorun, para üstü gelince herkes birbirine bakardı: Bu kimindi?",
+     "dayanak": "espri",
+     "sahne": "s7: Kapsül avucunda para üstüyle, yolcuların elleri ona dönük, Kapsül omuz silkip gülümsüyor"
+    }
+   ]
+  }
+ ]
+}
