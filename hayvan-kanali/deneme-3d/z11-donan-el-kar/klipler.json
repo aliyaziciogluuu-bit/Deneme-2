@@ -1,0 +1,49 @@
+{
+ "model": "kling",
+ "bitis": "ayni",
+ "not": "7 klip (12 çekimin 7'si); bitiş = başlangıç görseli. s6b klibi s1b görselini kullanır: son kare = ilk karedeki ovma anının hemen öncesi (döngü). 5 çekim durağan görsel (klip yok).",
+ "klipler": [
+  {
+   "ad": "s1a",
+   "gorsel": "s1a",
+   "sure": 5,
+   "istem": "Sudden fast motion in the first second: the man's hand rubs the snow back and forth over his other hand, snow crumbs fly, the dog jerks its head and its ears snap up in astonishment; quick slight camera push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no text."
+  },
+  {
+   "ad": "s1b",
+   "gorsel": "s1b",
+   "sure": 5,
+   "istem": "Sudden motion: the man presses the snow onto his other hand and starts rubbing it briskly with a proud smile, the dog tilts its head and pricks its ears; slight push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no text."
+  },
+  {
+   "ad": "s2b",
+   "gorsel": "s2b",
+   "sure": 5,
+   "istem": "The dog tilts its head to the other side with a puzzled look, the man stops rubbing, swallows and his eyes widen; slow push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no text."
+  },
+  {
+   "ad": "s3b",
+   "gorsel": "s3b",
+   "sure": 5,
+   "istem": "The dog slowly presses its paw on the man's wrist, his fingers stop moving, the pale waxy fingertips stay still, a few snow crumbs fall; slow push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no text."
+  },
+  {
+   "ad": "s4b",
+   "gorsel": "s4a",
+   "sure": 5,
+   "istem": "The man jerks his hand back from the radiator side in surprise, the dog shakes its head slowly with a stern look, wagging nothing; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no text."
+  },
+  {
+   "ad": "s5b",
+   "gorsel": "s5b",
+   "sure": 5,
+   "istem": "The man lifts the phone toward his ear and looks at the dog, serious face, the dog nods once; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no text."
+  },
+  {
+   "ad": "s6b",
+   "gorsel": "s1b",
+   "sure": 5,
+   "istem": "The man lowers the snow from his hand and drops it, the dog tilts its head further and lets out a short bark, ears perked, then both freeze looking at each other; the end pose returns exactly to the starting pose. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white tail tip, floppy ears, black nose, red collar with silver tag), the man keeps the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no text."
+  }
+ ]
+}
