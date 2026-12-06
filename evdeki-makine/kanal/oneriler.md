@@ -1,0 +1,59 @@
+# Evdeki Makine — öneri kutusu
+Kanal sahibi (6 Ara): "Bize lazım olanları ve işimize yarayan her şeyi kaydet; üzerine ekleme, geliştirme yapmak istersen yeni fikirlere açığım."
+Biçim: fikir · neden · maliyet · durum (Bekleyen / Onaylandı / Reddedildi). Kanal sahibine her seferinde en çok 1–3 fikir sunulur; kararı buraya işlenir.
+
+## Bekleyen (öncelik sırasıyla)
+
+### 1. Gerçek 3D model ile doğru kesit (en önemli)
+- **Ne:** Kesiti yapay zekâya çizdirmek yerine ücretsiz (CC0) 3D modelleri ya da basit şekillerden kurulan modelleri Blender'da (bu ortamda, ücretsiz) kesip render almak. Yapay zekâ yalnız atmosfer/yakın plan için.
+- **Neden:** Araştırmanın bulduğu en zayıf yan "AI karmaşık kesiti yanlış çizer". Jared Owen / Animagraffs bu yüzden 3D modelle çalışıyor. Doğru kesit = güven + "generic AI" politikası riskine karşı özgünlük.
+- **Maliyet:** 0 $ (yalnız zaman). Önce termosla 1 saatlik deneme: Blender kuruluyor mu, render süresi, görüntü kalitesi.
+- **Durum:** Bekleyen — kanal sahibine sorulacak.
+
+### 2. Oynatma listeleri ve seri adları
+- **Ne:** "Kışın Evde" (kombi, petek, çift cam, termos) · "Mutfaktaki Makineler" (buzdolabı, düdüklü, su ısıtıcı, mikrodalga) · "Banyo ve Su" (rezervuar, çamaşır, bulaşık, güneş enerjisi) · "Küçük Ama Dahi" (fermuar, kilit, termos).
+- **Neden:** Avlu dersi: seri ve aynı gruptan sıradaki video izlenme süresini artırır; bitiş ekranı ve "İlgili video" için hazır bağ.
+- **Maliyet:** 0 $; kanal sahibi Studio'da açar (metinleri biz yazarız).
+- **Durum:** Bekleyen — ilk video yayınlanınca.
+
+### 3. "Sen sor, biz açalım" yorum döngüsü
+- **Ne:** Her videonun sabit yorumunda "Sıradaki hangi aletin içini açalım?"; gelen cevaplar konu listesine; seçilen videonun açıklamasında "Bu videoyu yorumlarda siz istediniz".
+- **Neden:** Topluluk ve yorum sayısı; konu bulmak kolaylaşır; tekrar eden içerik değil, izleyiciye özel cevap izlenimi.
+- **Maliyet:** 0 $.
+- **Durum:** Bekleyen.
+
+### 4. Her uzun videodan 3 farklı Shorts
+- **Ne:** Kombi uzun videosundan "basınç neden düşer", "üç yollu vana ne yapar", "kombi neden ses yapar" gibi her biri ayrı soru soran 3 Shorts; görseller ortak, metin ve ilk kare ayrı.
+- **Neden:** Uzun video görselleri tekrar kullanılır → Shorts maliyeti ≈5 $'dan ≈1–1,5 $'a iner; Shorts uzun videoya trafik taşır (gelir uzun videodan).
+- **Maliyet:** tasarruf ettirir.
+- **Durum:** Bekleyen — ilk uzun video (kombi, Ocak) ile.
+
+### 5. Ses imzası: kabuk kapanma "klik"i
+- **Ne:** Her video, cihazın kabuğu kapanırken aynı kısa mekanik "klik" sesiyle biter (CC0). Görüntü her seferinde farklı cihaz.
+- **Neden:** Tanınırlık (marka sesi) ama görüntü şablonu değil → politika güvenli.
+- **Maliyet:** 0 $.
+- **Durum:** Bekleyen — termos videosunda denenebilir.
+
+### 6. Mevsim takvimi
+- **Ne:** Konu sırası aramaların zirve yaptığı aya göre: Ara–Şub kombi/petek/termos · Mar–Nis kireç/süpürge/çamaşır · May–Ağu klima/buzdolabı/güneş enerjisi · Eyl–Kas kombi bakımı/çift cam. Her konu zirveden 2–3 hafta önce yayında.
+- **Neden:** Türkiye'de ≈18 Mn kombi; "kombi basıncı" gibi aramalar kışın patlıyor.
+- **Maliyet:** 0 $. vidIQ/Google Trends erişilirse arama hacmiyle doğrulanır.
+- **Durum:** Bekleyen (kanal_plani.md'deki sıra buna göre kuruldu).
+
+### 7. Veri okuma
+- **Ne:** Yayından 24 ve 72 saat sonra izlemeye devam ve kopuş saniyesi okunur. Avlu'da Windsor (YouTube bağlantısı) kullanılıyor; bu kanal için bağlanırsa ekran görüntüsü beklemeye gerek kalmaz.
+- **Neden:** "Ne tuttu, ne tutmadı" hızlı görülür.
+- **Maliyet:** 0 $. Kanal bağlamak kanal sahibinin kararı (anonimlik kuralı: TikTok/Instagram bağlanmaz). O zamana kadar ekran görüntüsü.
+- **Durum:** Bekleyen.
+
+### 8. Kanal fragmanı (abone olmayanlara ana sayfada)
+- **Ne:** 3–4 video çıktıktan sonra onların en iyi kesit anlarından 20 sn'lik "Evindeki aletin içini gör" tanıtımı.
+- **Neden:** Kanala ilk gelen ziyaretçiyi aboneye çevirir.
+- **Maliyet:** ≈0–0,5 $ (mevcut görüntülerden kurgu + ses).
+- **Durum:** Bekleyen — 4 videodan sonra.
+
+## Onaylandı
+- (6 Ara) Kanal adı "Evdeki Makine", @evdekimakine, açıklama, profil resmi ve banner (ChatGPT, 0 $).
+
+## Reddedildi
+—

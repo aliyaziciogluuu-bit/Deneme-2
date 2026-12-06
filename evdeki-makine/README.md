@@ -1,0 +1,43 @@
+# Evdeki Makine (@evdekimakine)
+
+Türkçe, yüzsüz YouTube kanalı (eski Tezgâh TV kanalı, 6 Ara 2026'da yeniden kuruldu). Söz: **"Evindeki aletin içini gör."**
+Her video üç soruya cevap verir: **nasıl çalışır · neden bozulur · nasıl tasarruf edilir / ne zaman servis.** Shorts + uzun video (gelir uzun videodan).
+Avludaki Komşular ve Zaman Kapsülü'nden **tamamen ayrı**: aynı video iki kanala gitmez, kanallar birbirine bağlantı vermez, açıklamada başka kanalın imzası olmaz.
+
+## Klasörler
+- `DEVAM.md` — devir notu ve bekleyen kararlar (her oturum önce bunu okur)
+- `kanal_plani.md` — konumlandırma, ilk 20 konu, video kalıbı, marka
+- `kanal_kurulumu.md` — YouTube'da yapılan kurulum (bitti, 6 Ara)
+- `butce.md` — harcama kaydı
+- `marka/` — profil resmi ve banner (yüklendi)
+- `videolar/` — her video bir klasör: `emN-konu` (Shorts), `emUN-konu` (uzun)
+- `kanal/dersler.md` — dersler defteri (diğer kanallardan aktarılanlar + kendi derslerimiz)
+- `kanal/onaylar/` — video başına onay kaydı · `kanal/veri/` — yayın sonrası veri okumaları
+- `araclar/` — kanala özel betikler (Beluga temposu, ZK'dan kopya)
+- Üretim adımları: `.claude/skills/evdeki-makine-yeni-video/SKILL.md`
+
+## Kimlik
+- **Görünüm:** temiz 3D ürün görselleştirmesi. Cihazın kabuğu yarı saydam ya da kesik, iç parçalar renk kodlu: sıcak = turuncu, soğuk = mavi, su = açık mavi, hava/gaz = beyaz duman. Düz koyu lacivert stüdyo fonu (banner'la aynı dil). İnsan karakter yok; gerekirse yalnız el ("hand only, nothing above the wrist").
+- **Renkler:** lacivert + turuncu (logo, banner, kapak yazısı vurgusu).
+- **Ses:** Puck; meraklı, sakin-heyecanlı "bilen komşu". Shorts ×1,08–1,12 hızlandırma denenir (ZK ×1,12).
+- **Süre:** Shorts 22–30 sn (6–7 cümle) · uzun 7–10 dk.
+- **Kapanış imzası:** son sahnede cihazın kabuğu kapanır (kesit → bütün cihaz), 1 sn. Her videoda aynı poz değil: cihaz değiştiği için kare zaten farklı.
+
+## Kırmızı çizgiler
+- Gaz, elektrik, su tesisatında **"kendin sök / tamir et" tarifi yok**; seviye "nasıl çalışır + belirti + yetkili servis/elektrikçi". Kullanıcının yapabildiği işlerde bile "cihazının kılavuzuna bak".
+- Kilit: mekanizma anlatılır, açma/aşma yöntemi yok. Güvenlik düzeneğini (supap, termostat, sigorta) devre dışı bırakmayı ima eden hiçbir şey yok.
+- **Marka, logo, model adı, üretici görseli, kılavuz sayfası yok**; jenerik cihaz. Markaya kanıtsız olumsuz iddia yok ("X marka çabuk bozulur").
+- Korku dili yok; "patlar/zehirler" yalnız kaynaklı ve ölçülü (ör. karbonmonoksit: "yetkili servis + dedektör").
+- Fiyat/fatura TL hesabı yok (enflasyon = siyaset riski); tasarruf yüzde ya da "daha az" diye, kaynaklı.
+- Telefon numarası, kurum adı yazılmaz (gerekirse "yetkili servis", "elektrikçi", "gaz dağıtım şirketinin acil hattı").
+- AI beyanı: gerçekçi görüntüde "Değiştirilmiş/sentetik içerik: Evet". Kitle: çocuklar için değil.
+
+## Disiplin (diğer kanallardan aktarılan KESİN kurallar)
+1. **Denetçiye göstermeden hiçbir şey teslim edilmez** (ZK 5 Ara): yeni video, onaylı videoya yapılan her düzeltme, kapak ve kanal görselleri dahil. Görsel/kurgu → kalite kontrol (gerekirse görsel denetçi); metin → metin editörü; bilgi → bilgi kontrol. "Kendim baktım" yetmez.
+2. **Bilgi ONAY'ı gelmeden görsele para yok.** Bilgi kontrolcüsünün önerisi de doğrulanır (Avlu "Alo 174" dersi).
+3. **İlk kare kapısı:** ilk kare videonun en çarpıcı sonucu/anı olur (kesitte kaynayan su, donan buzdolabı borusu…), hazırlık sahnesi değil. Yazısız ilk kare görsel denetçiye "0,5 sn'de ne görüyorsun?" diye gösterilir; cevap konuyu söylemiyorsa RET, klip parası harcanmaz.
+4. **Her harcama öncesi maliyet + açık "evet/başla"**; `butce.md`'ye yazılır. Replicate hesabı üç kanalla ortak.
+5. **Politika:** her video özce farklı mekanizma; iskelet türü döner; onay dosyasına "Önceki iki videodan farkı:" satırı (yoksa metin editörü RET).
+6. **Veri disiplini:** ilk 5 saat yanıltıcı, hüküm 24 ve 72 saatte. 4 video + 72 saat verisi olmadan yön değişmez. Her videoda tek yeni değişken test edilir.
+7. Planlı videoda "Şimdi yayınla" yok; yayınlanmış/planlı video silinmez, yeniden yüklenmez.
+8. Her değişiklikten sonra commit + push (dal `evdeki-makine`); commit'te model adı yok.

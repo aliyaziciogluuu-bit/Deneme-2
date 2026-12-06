@@ -1,0 +1,64 @@
+# Evdeki Makine — dersler defteri
+Her çalışan ve denetçi işe başlamadan okur. Biçim: tarih · ne oldu · kural. Aynı hata iki kez olursa deftere yazmak yetmez: betik ya da kontrol listesi düzeltilir.
+Kaynaklar (ayrıntı için): Avlu `.claude/skills/avludaki-komsular-yeni-video/references/dersler.md`, `zack_tarzi.md`, `buyume_kurallari.md`; ZK `zaman-kapsulu/kanal/dersler.md`, `zaman-kapsulu/README.md`. Bu kanala uymayanlar alınmadı (aşağıda liste).
+
+## 6 Ara — Avlu ve Zaman Kapsülü'nden aktarılanlar (kanal sahibi: "bilgi birikimini ve çalışma şeklini bu ortama aktar")
+
+### İzleyici verisinden (en değerli)
+- **İlk kare = olayın kendisi.** Avlu: olayı gösteren ilk kare (dil direğe yapışık) izlemeye devam %71, hazırlık karesi (burnunu tutan adam) %31–59. ZK4: zayıf ilk kare %28. → Bizde ilk kare: kesitin en çarpıcı anı (kaynayan su, buzlanan boru, dönen tambur). Sakin dış görünüş ya da "işte bir buzdolabı" karesi YOK.
+- **Büyük kopuş 5–13. saniye** (kanca bitip açıklama başlayınca). 2. cümle açıklama değil, tırmandıran ikinci çarpıcı bilgi ya da "bekle" sözü. "Çünkü…" 3. cümleden sonra ve en çok 1 cümle ≤10 kelime; aynı anda kesitte gösterilir.
+- **İlk cümle kapağı tekrar etmez;** üstüne yeni bir ayrıntı koyar. Merak boşluğu: kapak sorar, ilk cümle cevabın yarısını verir, kalanı videoda mutlaka karşılanır.
+- **Uzun videoda** ana vaadin ilk kanıtı en geç 0:30–0:40'ta; ilk 2 dakikada ansiklopedik blok (teknik özellik listesi, tarihçe) yok; her 20–40 sn yeni soru ya da "ama"; vaat cümlesi ≤10 sn.
+- Shorts hedefi izlemeye devam **%60+**; sürekli %35 altında kalan format bırakılır.
+
+### Kapak ve paketleme
+- Kapak yazısı **en çok 2 satır, satır başı ≤10 harf** (uzun satır 3 satıra taşıyor). Yazı ana nesneyi örtmez; çekince korunur (soru ya da "OLABİLİR").
+- Başlık: arama sorgusu birebir ("Kombi Basıncı Neden Düşer?") + cevabı vermeyen merak; ≤60 karakter; gerçekçi AI görüntüsünü gerçek olay gibi sunan başlık yok.
+- Uzun videoda Test ve karşılaştır için gerçekten farklı 3 küçük resim; kapaktaki cihaz izleyicinin evindekine benzesin (Avlu geko dersi: tanıdık olmayan görünüm tıklanmadı).
+- Sabit yorum: konuya bağlı, tek kelimeyle cevaplanan soru ("Seninki kaç bar gösteriyor?"). Açıklamanın 2. satırı (2. videodan itibaren) önceki videoya yönlendirir; Shorts "İlgili video" = aynı cihazın uzun videosu.
+
+### Senaryo ve Türkçe seslendirme
+- Rakam yazılmaz, sayılar yazıyla; "ise" kullanılmaz; "haneli" yerine "basamaklı". Yabancı/teknik kelimelerin okunuşu `ses` alanına (eşanjör, kompresör, rezistans, termostat — ilk videoda dinlenip listeye eklenir).
+- Birbirine benzeyen iki kelime aynı cümlede art arda gelmez; aynı ifade art arda iki cümlede tekrar edilmez; Shorts cümlesi ≤10 kelime, uzun ≤18.
+- Son kontrolde testi geçen 1 kelimelik farklar da okunur; anlam değişirse `--cumle` ile yeniden; 3 denemede olmazsa cümle yeniden yazılır. Puck bazen cümle başında "he he"/nefes artığı üretir: `ses_orijinal/` ilk 1,2 sn'ye bak, ölçmeden kesme.
+- Tek geçiş loudnorm (-16…-13 LUFS); sınırlayıcı + çift kodlama konuşmayı bozar.
+- Shorts'a kısaltırken çekince ve güvenlik cümlesi korunur; Shorts metni de ayrıca bilgi kontrolünden geçer.
+
+### Bilgi doğruluğu
+- Her cümle → kaynak (`kaynak_eslesme.md`). Doğrulanamayan sayı çıkar ("birçok"); açılamayan kaynak listeye yazılmaz. "Nadiren, çoğu, en" gibi nitelemeler kaynakta aynen geçiyorsa.
+- Bir cihaz tipinin bilgisi hepsine genellenmez (yoğuşmalı/konvansiyonel kombi, no-frost/statik buzdolabı, inverter/on-off klima ayrı söylenir).
+- Bilgi kontrolcüsünün önerisi de doğrulanır.
+
+### Görsel ve klip (AI ile kesit — bu kanalın en zor yanı)
+- Görselde **yazı yok**; yazı taşıyan nesnelerde (ekran, manometre kadranı, düğme, etiket, enerji etiketi) nesnenin kendi tarifine "blank dial, no digits, no labels, no brand" yazılır. Yazı çıkan görsel kullanılmaz, yama yapılmaz; gerekirse aynı görsel referans verilip nano-pro ile "yalnız kadranı boşalt".
+- Kesit yalnız **basit, büyük** yapılarda güvenilir; ince yapı iki denemede olmazsa makro yakın plan ya da sade şema. Kesit görseli görsel denetçiden ayrıca KABUL alır (parça sayısı, akış yönü fiziğe uygun mu: sıcak su yukarı, soğutucu akışkan döngüsü kapalı).
+- Ok, etiket, akış çizgisi, rakam **kurguda** eklenir (video.py `grafik`), yapay zekâya çizdirilmez.
+- Düzenleme modeli yanlış şeyi SİLMEKTE iyi, eksik özelliği EKLEMEKTE kötü; kahraman nesneyi büyütüp küçültmek tutmuyor → iki denemede olmazsa sıfırdan üret.
+- Kling: bitiş karesi varsayılan = başlangıç görseli (uydurma nesne ve morf önlenir); ilerleyen eylemde istenen son durumun görseli. Her klip 0,5–0,6 sn kare şeridiyle taranır; son kare ilk kareyle karşılaştırılır; temiz aralık `kt`, tekrar kullanımda `klip_bol.py`. İlk klip kontrol edilmeden diğerleri üretilmez.
+- Kadraj: ana nesne Shorts'ta altyazının (%70–77) üstünde, kapak yazısının altında; önizleme sayfası her zaman gözle (Read) incelenir.
+- Tutarlılık: tekrar eden cihazın rengi/şekli sahneden sahneye kayabilir → ilk onaylı görsel referans (`ref_<cihaz>.jpg`) her çağrıda verilir; son sahne aynı ışık ve stil isteminden.
+
+### Tempo ve ses (Shorts)
+- Anlatıcı 0,15 sn'de başlar; ilk saniyede olay sesi (kaynama, tık, vınlama, su sesi); ilk 10 sn'de ≥6–8 ses olayı, her biri ekrandaki olaya bağlı; vurgu kelimesinin ±0,3 sn'sine efekt konmaz.
+- Görüntü değişimi ≤1,5 sn (Beluga katmanı: `araclar/beluga_bol.py` + `beluga_ses.py`); kesmeden sonra kare sayfasına bak.
+- Efektler yalnız CC0 (Freesound, `hayvan-kanali/sesler/efekt/freesound/KAYNAK.md`). Müzik telifsiz; uzun videoda sakin merak müziği.
+
+### Teknik ve iş akışı
+- Uzun işler (klip, ses, video, son kontrol) arka planda, ≥1 saat süre sınırıyla; kesilirse Replicate'teki son işlere bak, tahmin oluştuysa yeniden ödeme yapma.
+- `video.py`/son kontrol yalnız `hat.py` ile (tek hat, kilitli; disk ≥5 GB; `_gecici` silinir). Aynı anda iki oluşturma yok — üç kanal aynı hattı paylaşır.
+- `senaryo.json` her zaman `"imza"` alanı taşır (Evdeki Makine imzası); yoksa video.py Avlu imzasını ekler. Teslimden önce `grep -c AVLU yukleme.txt` = 0.
+- Kredi: büyük harcamadan önce kalan kredi kontrol; 402 = kredi bitti → kanal sahibine söyle.
+- Her yeniden üretimden sonra son kontrol baştan; teslim dosyası yeniden kopyalanır ve `cmp` ile doğrulanır; eski sürüm gönderildiyse "eskisini kullanma" denir.
+- Kanal sahibine giden her şey Türkçe; görsel istemleri içeride İngilizce kalabilir.
+
+### Politika (YouTube yardım 1311392; yaptırım aynı sahibin bütün kanallarına uzanabilir)
+- **İskelet döner (5 tür):** (a) nasıl çalışır / süreç, (b) neden bozulur / belirti, (c) mit–gerçek ("Termos ağzına kadar dolu mu tutar?"), (d) eski–yeni ya da iki tip karşılaştırma, (e) "ya olmasaydı?" (ör. supap olmasaydı). Art arda iki videoda aynı iskelet yok.
+- **2. cümle kalıbı ve ara kanca döner** ("Neden mi?" / "Asıl sır şu:" / "Dur, bitmedi."); art arda aynısı yok.
+- Doldurmalı başlık şablonu yok ("X Nasıl Çalışır?" tek kelimesi değişen seri); oynatma listesi adı ortak olabilir.
+- Anlatıcı "usta/uzman" rolüne girmez; tamir tavsiyesi vermez, kararı "yetkili servis"e bırakır.
+
+## Alınmayanlar (bu kanala uymuyor)
+Karamel/adam karakterleri ve insan yüzü tepkileri (yüzsüz, karaktersiz kanal), Zack'in "şok/iğrenç gizli gerçek" konu kuralı (bizde merak + işe yarar bilgi; şok yalnız gerçekse), hayvan kanalına özel kurallar (iNaturalist, tür anatomisi, veteriner), Avlu'nun 14 kişilik tam ofis zinciri ve puan tablosu (ilk 4 videoda hafif zincir; kanal büyüyünce açılır), döngü sonu (Avlu'da da tutmadı), "sakın yapma" başlık kalıbı, Avlu'ya özel disk/kaynak notları.
+
+## Kendi derslerimiz
+- (6 Ara, kanal kurulumu) ChatGPT banner'ı 1672×941 verdi (YouTube ≥2048×1152 ister) ve telefon uygulaması kenarları yakınlaştırıp kesti → yazı ve önemli nesneler görselin ortadaki ~%60'ında kalacak şekilde küçültüldü. Kanal görsellerinde her zaman güvenli alan önizlemesi yapılır.

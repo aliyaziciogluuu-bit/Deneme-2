@@ -37,3 +37,11 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 - Dal: `evdeki-makine`. `kanal_plani.md` (konumlandırma, 20 konu, Shorts/uzun kalıp, kurallar, ad seçeneklerine göre marka metinleri) ve `butce.md` (0 $) eklendi.
 - ✅ Kanal kurulumu bitti (6 Ara 22:44, ekran görüntüsüyle doğrulandı): ad Evdeki Makine, @evdekimakine, açıklama, yeni profil resmi ve güvenli banner (ChatGPT'de kanal sahibi üretti, 0 $). Ayrıntı: `kanal_kurulumu.md`.
 - ⏳ Termos deneme Shorts (≈5 $) onay bekliyor.
+
+## Bilgi aktarımı (6 Ara, kanal sahibi: "diğer kanallardaki bilgi birikimini, tecrübeyi, çalışma şeklini aktar"; "işimize yarayan her şeyi kaydet, yeni fikirlere açığım")
+- `README.md` — kimlik, kırmızı çizgiler, disiplin (Avlu/ZK KESİN kuralları uyarlandı)
+- `kanal/dersler.md` — Avlu ve ZK'dan alınan dersler (veri, kapak, senaryo, ses, görsel/klip, tempo, teknik, politika) + alınmayanlar listesi
+- `.claude/skills/evdeki-makine-yeni-video/SKILL.md` — üretim akışı, kapılar, ajanlar, komutlar, maliyet
+- `araclar/beluga_bol.py`, `beluga_ses.py` — ZK'dan kopya
+- `kanal/oneriler.md` — 8 yeni fikir (en önemlisi: Blender ile gerçek 3D kesit, 0 $)
+- Açık teknik konu: ortak `hat.py` yalnız `deneme-3d/` ve `yeni-kanal/` öneklerini tanıyor; ilk üretimden önce kanal sahibine sorulacak (öneri: `hayvan-kanali/evdeki-makine` bağlantısı + hat.py'ye tek satır önek). Ayrıntı SKILL.md "Klasör yolu".
