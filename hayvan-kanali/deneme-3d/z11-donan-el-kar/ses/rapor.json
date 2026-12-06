@@ -1,0 +1,45 @@
+{
+ "000": {
+  "yazi": "Cevap hayır; ama asıl uyarı sonda.",
+  "duyulan": "Cevap hayır, ama asıl uyarı sonda.",
+  "hata": 0,
+  "sure": 2.24,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Donan eli karla ovmak iyi fikir gibi durur, ama ovmamalısın.",
+  "duyulan": "Donan eli karla ovmak iyi fikir gibi durur ama ovmamalısın.",
+  "hata": 0,
+  "sure": 4.0,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "002": {
+  "yazi": "Çünkü ovmak donmuş dokuya ek zarar verebilir.",
+  "duyulan": "Çünkü ovmak donmuş dokuya ek zarar verebilir.",
+  "hata": 0,
+  "sure": 2.66,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Dur, bitmedi. Eli ateşe ya da radyatöre de tutma.",
+  "duyulan": "Dur bitmedi, eli ateşe ya da radyatöre de tutma.",
+  "hata": 0,
+  "sure": 3.0,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Doğrusu hemen içeri girmek ve sağlık yardımı almaktır.",
+  "duyulan": "doğrusu hemen içeri girmek ve sağlık yardımı almaktır.",
+  "hata": 0,
+  "sure": 2.68,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Ağır donmada doku ölebilir; hekime ya da acile git.",
+  "duyulan": "Ağır donmada doku ölebilir, hekime ya da acile git.",
+  "hata": 0,
+  "sure": 3.0,
+  "uygun": true
+ }
+}
