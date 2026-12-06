@@ -1,0 +1,88 @@
+{
+ "dikey": true,
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.74,
+ "glitch": false,
+ "muzik": "lyria_merak",
+ "muzik_db": -26,
+ "ses_adi": "Puck",
+ "seri": "evdekimakine",
+ "imza": "⚙️ EVDEKİ MAKİNE\nEvindeki aletin içini gör: nasıl çalışır, neden bozulur, nasıl tasarruf edilir. Yeni makineleri kaçırmamak için abone ol.",
+ "beyan": "Kesit görselleri 3D olarak hazırlanmıştır; bazı sahneler ve seslendirme yapay zekâ ile yapılmıştır. Çizimler ölçekli değildir, katmanlar okunurluk için kalın gösterilmiştir.",
+ "tur": "kisa",
+ "iskelet": "a — süreç / nasıl çalışır (kanalın ilk videosu; önceki video yok)",
+ "baslik": "Termos Çayı Saatlerce Nasıl Sıcak Tutar? 🫖",
+ "kanca": ["ÇAY NEDEN", "SOĞUMAZ?"],
+ "uslup": "Curious, warm young male narrator, native Istanbul Turkish, explaining a cool secret to a friend, quick natural pace (about 2.6 words per second), a tiny suspense pause before the reveal in the first two lines, confident and friendly, not shouting.",
+ "ilk_kare": "Blender kesiti: termosun çeyrek kesiti, turuncu ışıyan çay, iki duvar arasındaki mavi ışıklı vakum katmanı parlıyor, çayın üstünden buhar yükseliyor; kamera hızlı bir itişle kesite yaklaşıyor. Kapak ÇAY NEDEN / SOĞUMAZ?",
+ "kapsam": "Vakumlu termosun çalışma ilkesi: iki duvar arasındaki havası alınmış boşluk iletim ve konveksiyonu, parlak/gümüş kaplı yüzey ışınımı azaltır; asıl ısı kaybı boyun ve kapaktan olur; doldurmadan önce sıcak suyla ısıtmak çayın daha uzun sıcak kalmasına yardım eder. Marka yok, saat/derece rakamı yok, tamir tarifi yok.",
+ "aciklama": "Termosun içinde aslında \"hiçlik\" var: iki duvar arasındaki havası alınmış boşluk ısının kaçmasını engelliyor. 🫖\nİpucu: doldurmadan birkaç dakika önce termosu sıcak suyla ısıt, sonra boşalt; kapağı gereksiz açma.\nTermosun dışı ısınıyorsa ya da düştükten sonra eskisi kadar tutmuyorsa vakum bozulmuş olabilir; vakum tamir edilemez.\nSeninki kaç saat sıcak tutuyor? Yorumlara yaz 👇",
+ "sabit_yorum": "Seninki çayı kaç saat sıcak tutuyor? ⏳ Sıradaki hangi aletin içini açalım? 👇",
+ "etiketler": ["termos", "termos nasıl çalışır", "vakumlu termos", "çay neden soğumaz", "termos sıcak tutmuyor", "evdeki makine", "nasıl çalışır"],
+ "kaynaklar": [
+  "Encyclopaedia Britannica, \"vacuum bottle / vacuum flask\": https://www.britannica.com/technology/vacuum-flask",
+  "Wikipedia, \"Vacuum flask\": https://en.wikipedia.org/wiki/Vacuum_flask",
+  "Explain That Stuff, \"Vacuum flasks\": https://www.explainthatstuff.com/vacuumflasks.html",
+  "HowStuffWorks, \"How Thermoses (Vacuum Flasks) Work\": https://home.howstuffworks.com/thermos.htm"
+ ],
+ "sahneler": [
+  {
+   "ad": "Kanca",
+   "cumleler": [
+    {
+     "yazi": "Termosun sırrı, iki duvar arasındaki boşlukta saklı.",
+     "dayanak": "çift cidarlı kap, cidarlar arası boşaltılmış (Britannica, Wikipedia)",
+     "sahne": "s1 (Blender, dikey): kesit + buhar, kamera itişi; mavi vakum katmanı yanıp parlıyor",
+     "sfx": [{"ad": "freesound/whoosh_vurus.mp3", "t": 0, "db": -20, "sure": 0.7}]
+    },
+    {
+     "yazi": "O aralıktaki hava neredeyse tamamen çekilmiş.",
+     "dayanak": "boşluk 'evacuated' / kısmi vakum (Britannica, Wikipedia)",
+     "sahne": "s2 (Blender): vakum katmanına yakın plan; küçük hava parçacıkları dışarı emilip kayboluyor",
+     "sfx": [{"ad": "freesound/kayma.mp3", "t": 0.2, "db": -22, "sure": 0.8}]
+    }
+   ]
+  },
+  {
+   "ad": "Nasıl çalışır",
+   "cumleler": [
+    {
+     "yazi": "Isıyı taşıyacak hava yoksa, sıcaklık dışarı geçemez.",
+     "dayanak": "vakum iletim ve konveksiyonu neredeyse durdurur (Britannica: 'practically a nonconductor'; Wikipedia)",
+     "sahne": "s3 (Blender + kurgu): turuncu ısı okları çaydan çıkıp mavi katmana çarpıyor ve duruyor",
+     "sfx": [{"ad": "freesound/boing.mp3", "t": 0.9, "db": -22, "sure": 0.6}]
+    },
+    {
+     "yazi": "Parlak yüzey de ısıyı çaya geri yansıtır.",
+     "dayanak": "gümüş/parlak kaplama ışınımı azaltır, ısıyı içeri yansıtır (Britannica, Explain That Stuff)",
+     "sahne": "s4 (Blender + kurgu): ayna yüzeyden turuncu ışınlar çaya geri sekiyor",
+     "sfx": [{"ad": "freesound/ding.mp3", "t": 0.8, "db": -22, "sure": 0.6}]
+    }
+   ]
+  },
+  {
+   "ad": "Kaçak ve ipucu",
+   "cumleler": [
+    {
+     "yazi": "Asıl kaçak kapakta; kapağı boşuna açık bırakma.",
+     "dayanak": "ısı en çok boyun ve ağızdan kaçar, burada vakum yok (Wikipedia; Britannica: boyun ana yol; Explain That Stuff: çoğunlukla tıkaçtan)",
+     "sahne": "s5 (Blender): kapak/boyun bölgesi kırmızı-turuncu ısıyla parlıyor, buhar sızıyor",
+     "sfx": [{"ad": "freesound/cizik.mp3", "t": 0.3, "db": -22, "sure": 0.6}]
+    },
+    {
+     "yazi": "Önce sıcak suyla ısıtırsan, çay daha uzun dayanır.",
+     "dayanak": "soğuk iç duvar çaydan ısı çeker; önceden ısıtma kaybı azaltır (Explain That Stuff; üretici kullanım önerileri)",
+     "sahne": "s6 (AI ya da Blender): el, boş termosa sıcak su döküyor (yalnız el, bilekten yukarısı yok), sonra boşaltıyor",
+     "sfx": [{"ad": "freesound/su_dokme.mp3", "t": 0.1, "db": -21, "sure": 1.5}]
+    },
+    {
+     "yazi": "Seninki kaç saat sıcak tutuyor?",
+     "dayanak": "yorum sorusu",
+     "sahne": "s7 (Blender): kabuk kapanıyor, kesit tamamlanıp bütün termos oluyor; kanal imzası 'klik'",
+     "sfx": [{"ad": "freesound/klik.mp3", "t": 1.2, "db": -20, "sure": 0.4}]
+    }
+   ]
+  }
+ ],
+ "bitis_sn": 1.2
+}
