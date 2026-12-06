@@ -19,7 +19,7 @@
  "uslup": "Curious, warm young male narrator, native Istanbul Turkish, explaining a cool secret to a friend, quick natural pace (about 2.6 words per second), a tiny suspense pause before the reveal in the first two lines, confident and friendly, not shouting.",
  "ilk_kare": "Blender kesiti: 0. karede termosun çeyrek kesiti zaten yakın ve kadrajı dolduruyor; turuncu ışıyan çay, iki duvar arasındaki mavi ışıklı vakum katmanı, çaydan buhar. Kapak ÇAY NEDEN / SOĞUMAZ? üstteki boş alanda, vakum katmanını örtmez.",
  "kapsam": "Vakumlu termosun çalışma ilkesi: iki duvar arasındaki havası büyük ölçüde alınmış boşluk iletim ve konveksiyonu azaltır, parlak yüzey ışınımı geri yansıtır; ısı en çok ağız/tıkaçtan kaçar; aynı düzenek soğuğu da korur. Marka yok, saat/derece rakamı yok, tamir tarifi yok. Önceden ısıtma ipucu ve 'vakum tamir edilemez' kaynak açılamadığı için çıkarıldı.",
- "aciklama": "Termosun iki duvarı arasında neredeyse hiçbir şey yok; ısı bu yüzden zor geçiyor. 🫖\nIsı en çok ağızdan ve tıkaçtan kaçar: kapağı sıkı kapat, gereksiz açma. Yine de ısı çok yavaş da olsa kaçar.\nAynı düzenek soğuk içecekleri de soğuk tutar.\nKullanım sınırları için termosunun kılavuzuna bak.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇",
+ "aciklama": "Termosun iki duvarı arasında neredeyse tam bir boşluk var; ısı bu yüzden çok zor geçiyor. 🫖\nIsı en çok ağızdan ve tıkaçtan kaçar: kapağı sıkı kapat, gereksiz açma. Yine de ısı çok yavaş da olsa kaçar.\nAynı düzenek soğuk içecekleri de soğuk tutar.\nSıcak içecekte kullanım sınırları için termosunun kılavuzuna bak.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇",
  "sabit_yorum": "Termosunda en çok ne taşıyorsun: çay mı, kahve mi? ☕👇",
  "etiketler": [
   "termos",
@@ -39,8 +39,8 @@
    "ad": "Kanca",
    "cumleler": [
     {
-     "yazi": "Termosun iki duvarı arasında neredeyse hiçbir şey yok.",
-     "dayanak": "cidarlar arası boşaltılmış: 'partially evacuated' (W), 'a vacuum' (E)",
+     "yazi": "Termosun iki duvarı arasında neredeyse tam bir boşluk var.",
+     "dayanak": "'creating a near-vacuum which significantly reduces heat transfer' (W); 'a vacuum' (E)",
      "sahne": "s1 (Blender, dikey): 0. karede kesit zaten yakın ve dolu; turuncu çay, mavi vakum katmanı parlıyor, buhar; hafif itiş",
      "sfx": [
       {
@@ -96,7 +96,7 @@
      ]
     },
     {
-     "yazi": "Sıkı tıkaç da havayı içeride tutar.",
+     "yazi": "Sıkı kapak da havayı içeride tutar.",
      "dayanak": "'The tight stopper prevents air from entering or leaving the flask' (E)",
      "sahne": "s5 (Blender): tıkaç yerine oturuyor, boyun yakın plan",
      "sfx": [
@@ -114,7 +114,7 @@
    "ad": "Cevap ve kapanış",
    "cumleler": [
     {
-     "yazi": "Kaçağın çoğu ağızdan olur. Kapağı boşuna açma.",
+     "yazi": "Yine de kaçağın çoğu ağızdan olur. Kapağı boşuna açma.",
      "dayanak": "'Most heat transfer occurs through the neck and opening' (W); 'mostly through the stopper' (E)",
      "sahne": "s6 (Blender): kapak açılıyor, boyun bölgesi turuncu-kırmızı parlıyor, buhar sızıyor (ısı nereden kaçıyor sorusunun cevabı)",
      "sfx": [
@@ -140,7 +140,7 @@
      ]
     },
     {
-     "yazi": "Seninki kaç saat sıcak tutuyor?",
+     "yazi": "Termosunda en çok ne taşıyorsun?",
      "dayanak": "yorum sorusu",
      "sahne": "s8 (Blender): kabuk kapanıyor, bütün termos; kanal imzası 'klik'",
      "sfx": [
