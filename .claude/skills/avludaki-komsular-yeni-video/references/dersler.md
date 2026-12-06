@@ -364,3 +364,13 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - Cümle sonu vurgu efekti: sure ≤ (sonraki cümlenin ilk kelimesine kalan boşluk). Videoda cümleler arası boşluk ~0,1 sn olabilir; stinger 0,25 sn'yi geçmesin.
 - efekt_ekle.py video.mp4'ün üstüne yazar; efekt değişince önce hat.py uret (temiz video), sonra efekt_ekle, sonra son_kontrol.
 - Açıklamada ev tedavisi tarifi (kompres, ılık bez) yazma; "hekime git" yeter.
+- z11 bilgi RET (6 Ara): "çünkü" cümlesi kaynakta o NEDENİ söyleyen satıra dayanmalı; yalnız ilgili bir bilgi (deri sert/altı yumuşak) neden gibi sunulamaz. Kaynakta "yardım beklerken" çekinceli ilk yardım Shorts'a çekincesiz taşınmaz: tarif çıkar, "içeri gir + sağlık yardımı al" kalır. Kaynak "açılamadı" demeden önce resmî sayfanın doğru adresini ara (CDC frostbite doğru adresle açıldı).
+
+### 6 Ara – z11 klip ve ses dersleri
+- **Uyarı sahnesi klibi ("…ya tutma"):** başlangıç görselinde el nesneye değiyorsa Kling eli orada bırakıyor (z11 s4b RET: el 0–2,1 sn radyatörde). İstem "in the first second the hand pulls far away and never touches it again" diye yazılır; klip incelemesinde ilk bakılan şey dokunma/dokunmama.
+- **"ovmak" Whisper'da "olmak":** z11 c2 ilk okumada iki kez "olmak" duyuldu; tek cümle yeniden okuma 0 fark verdi. v/l karışan fiillerde ilk okuma şüpheli sayılır, tek cümle yeniden okunur.
+- **Kanca çekiminde kt:** kanca çekimi ≈1,1 sn; klibin şok anı (kırıntı, kulak dikme) 1. saniyeden sonra geliyorsa kt başı ileri alınır (z11 s1a 0,6).
+- **yukleme.txt senaryodan ayrı dosya:** açıklama senaryo.json'da düzeltilince yukleme.txt eski kaldı (z11 metin tur 2 RET). Her metin değişikliğinden sonra `video.yukleme_yaz` ile yeniden üret (ya da hat.py uret) ve karşılaştır; yeniden kurulum son kontrolün "senaryodan yeni" testini de temizler.
+- **Art arda aynı bağlaç:** z11 c1 "…; ama…" + c2 "…, ama…" (iki denetçi de not etti). 2. cümle kalıbı "yaygın yanlış + ama" seçilince kanca cümlesinde "ama" kullanılmaz; c2 c1'in cevabını tekrar etmez, yeni bilgi getirir.
+- **Brifte "değmemeli" gibi şartlar çekim numarasıyla yazılır:** KK, durağan "yanlışı göster + ❌" karesini klip şartına takıp RET verdi. Brif: "4.2 çekim (klip) değmez; 4.1 durağan kare kasıtlı yanlış eylem + ❌".
+- **Shorts teslimi:** teslim.py uzun video (NN-konu) içindir; Zack Shorts elle teslim: teslim/<klasör>/{<ad>.mp4, yukleme.txt, sabit_yorum.txt, kapak.jpg}, cmp ile doğrula.

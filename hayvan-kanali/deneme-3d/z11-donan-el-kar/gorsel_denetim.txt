@@ -1,0 +1,15 @@
+# z11 görsel denetimi (6 Ara) — görsel denetçi KABUL; ilk kare kapısı geçti ('biri elini karla ovuyor')
+s1a: KABUL
+s1b: KABUL
+s2a: KABUL
+s2b: KABUL
+s3a: KABUL
+s3b: KABUL
+s4a: KABUL
+s5a: KABUL
+s5b: KABUL
+s6a: KABUL
+# s3a ikinci üretim (daha net donmuş deri katmanı), patron gözle kontrol etti; ilki adaylar/_s3a_v1.jpg
+# 6 Ara klip taraması (görsel denetçi): s1a, s1b, s2b, s3b, s5b, s6b KABUL; s4b v1 RET (el radyatöre yaslı)
+# s4b v2 (patron kare taraması): 0–0,9 sn el radyatöre yakın; 1,0–3,2 sn el değmeden önünde, sonra geri çekiliyor; 3,4 sn sonrası tekrar yaslı → KIRP [1.0, 3.2]
+# 6 Ara KK tur 1: s4b 11,1–11,4 sn parmak radyatöre çok yakın → kt [1.3, 3.2]; s4a durağan (el radyatörde + köpek çekiyor + ❌ ISITICIYA TUTMA) yanlışı gösterip işaretleyen kare, ilk görsel denetimde KABUL

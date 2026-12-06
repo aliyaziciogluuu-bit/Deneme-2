@@ -1,0 +1,219 @@
+{
+ "dikey": true,
+ "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.77,
+ "glitch": true,
+ "muzik_db": -25,
+ "tur": "bilim",
+ "ses_adi": "Puck",
+ "uslup": "Highly energetic viral animated science Shorts storyteller speaking native Istanbul Turkish: young male voice, genuinely excited and amazed, like telling a friend the coolest fact he just learned; lively upbeat fast pace (about 2.5 words per second), rising excitement on every reveal, strong emphasis on key words, tiny suspense pause right before each surprising fact, smiling voice, natural and conversational, not shouting, not robotic",
+ "seri": "karamelinmaceralari",
+ "karakter": "Karamel ve sahibi (ref_karamel, ref_adam); adam iyi niyetli, halk inancını uygulamaya kalkar ama kötü sonuç YAŞAMAZ; Karamel akıllı uyarıcı, şaşırır, acı çekmez; karakterler tedavi önermez, bilgiyi anlatıcı verir",
+ "iskelet": "mit_curutme",
+ "acilis_parlak": true,
+ "baslik": "Donan Eli Karla Ovmak Doğru mu? 🤔",
+ "kanca": [
+  "KARLA OVMAK",
+  "DOĞRU MU?"
+ ],
+ "muzik": "lyria_merak",
+ "fark_notu": "Önceki iki videodan farkı: iskelet MİT ÇÜRÜTME (z9 ve z10 uyarıydı), ara kanca \"Dur, bitmedi.\" (z9 \"Neden mi?\", z10 \"Asıl sorun şu:\"), adamın sonucu: kötü sonuç YAŞAMAZ, Karamel durdurur ve adam doğrusunu öğrenir (z9 ve z10'da adam korku/acı yaşıyordu), özü farklı olan şey: sorun bir tuzak değil, iyi niyetli bir halk inancı; 2. cümle \"iyi fikir gibi durur, ama\" kalıbı, sözlü yorum sorusu yok.",
+ "ilk_kare": "Aydınlık gök mavisi stüdyo, kontrastlı yakın plan: karla ovulan, beyazlamış ve kızarmış el, parmak uçlarında kar; Karamel yanında şaşkın, kameraya bakıyor (gözler y>=0,32, kapak yazısının altında). Kapak KARLA OVMAK / DOĞRU MU? Kan, yara yok; yalnız beyaz-kırmızı ten rengi.",
+ "kapsam": "Zack tarzı z11 (6 cümle, her biri <=10 kelime, ~22-24 sn). Kanal sahibi 5 Ara kararları: iskelet MİT ÇÜRÜTME; 2. cümle 'yaygın yanlış + ama'; ara kanca 'Dur, bitmedi.'; adam kötü sonuç yaşamaz; Karamel acı çekmez; karakter tedavi önermez; 'çünkü' cümlesi tek cümle <=10 kelime ve çekimi iç kesit; SÖZLÜ yorum sorusu yok (test), son cümle en büyük sonuç + güvenlik; soru yalnız sabit yorumda. Kipler kaynaktaki gibi ('ölebilir'). Kaynak: açılan NHS, Cleveland Clinic ve CDC sayfaları. c3 'ovmak ek zarar verebilir' CDC'ye dayanır; buz kristali mekanizması kaynaksız, kesitte yok. Kurum adı ve telefon yok.",
+ "etiketler": [
+  "donma",
+  "soğuk",
+  "kış",
+  "ilk yardım",
+  "donan el",
+  "sağlık",
+  "ilginç bilgiler",
+  "bilim",
+  "shorts"
+ ],
+ "aciklama": "Donan eli karla ovmak neden önerilmiyor?\nBoynunu çıtlatan adamı da izle 🤔\n\nSağlık kaynakları donan bölgeyi ovmamayı söylüyor. Eli ateşe, radyatöre ya da ısıtıcıya tutmak da önerilmiyor.\n\nKaynaklarda, sağlık yardımı beklenirken içeri girmek ve bölgeyi korumak anlatılıyor; uyuşan deri kolay yanabilir. Bu video tedavi tavsiyesi değildir.\n\nNe zaman hekime gitmeli: deri sert ve donmuş görünüyorsa, şişlik, his kaybı ya da kabarcık varsa ya da donma şüphen varsa beklemeden hekime ya da acil yardıma başvur. Kararı hekim verir.\n\nSoğukta elini ovan bir arkadaşına gönder 🤔\n\n#shorts #donma #kış #ilkyardım #sağlık #bilim #ilginçbilgiler #karamelinmaceralari #avludakikomşular",
+ "kaynaklar": [
+  "NHS, \"Frostbite\" (son gözden geçirme 9 Haziran 2025): https://www.nhs.uk/conditions/frostbite/",
+  "Cleveland Clinic, \"Frostbite Can Happen in Minutes\" (11 Şubat 2020): https://health.clevelandclinic.org/frostbite-101-video",
+  "CDC, \"Preventing Frostbite\" (yayın 15 Mayıs 2024, gözden geçirme 25 Ağustos 2026): https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html"
+ ],
+ "sabit_yorum": "Soğukta eline kar sürdüğün oldu mu? Evet ya da hayır yaz 🤔 Bu video tedavi tavsiyesi değildir; şüphede hekime başvur. Donan bölgeyi ovma; ateşe, radyatöre ya da ısıtıcıya da tutma. Deri sert ve donmuş görünüyorsa, şişlik, his kaybı ya da kabarcık varsa ya da donma şüphen varsa beklemeden hekime ya da acil yardıma başvur.",
+ "sahneler": [
+  {
+   "ad": "Donan el",
+   "cumleler": [
+    {
+     "yazi": "Cevap hayır; ama asıl uyarı sonda.",
+     "dayanak": "NHS/CDC/Cleveland: ovma önerilmez; 'asıl uyarı' c6'da karşılanır (NHS: tissue to die; CDC: seek medical attention)",
+     "sahne": "a çekim: İLK KARE: karla ovulan, beyazlamış ve kızarmış el yakın plan, parmak uçlarında kar parçacıkları; yan tarafta Karamel şaşkın, kafası yana eğik, kameraya bakıyor. Aydınlık gök mavisi fon, kan ve yara yok. | b çekim: adam eline kar alıp ovmaya başlıyor, yüzünde 'iyi iş yapıyorum' ifadesi; Karamel şaşkın bakıyor.",
+     "sfx": [
+      {
+       "ad": "freesound/vurus_stinger.mp3",
+       "t": 0.05,
+       "db": -17,
+       "sure": 1.0
+      },
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 0.0,
+       "db": -19,
+       "sure": 0.6
+      },
+      {
+       "ad": "freesound/soru.mp3",
+       "t": 2.1,
+       "db": -20,
+       "sure": 0.3
+      }
+     ]
+    },
+    {
+     "yazi": "Donan eli karla ovmak iyi fikir gibi durur, ama ovmamalısın.",
+     "dayanak": "CDC 'Preventing Frostbite': «Do not rub the frostbitten area with snow or massage it at all.»; NHS: «do not rub the affected area»; Cleveland: «Don't rub or massage the frostbitten skin.»",
+     "sahne": "a çekim: KARAMEL TEPKİSİ 1: Karamel patisini adamın bileğine koyup ovmayı durdurur; adam şaşırıp eline bakar. | b çekim: Karamel kafasını yana eğer (şaşkın), adam elini ovmayı bırakıp yutkunur.",
+     "grafik": {
+      "metin": "KARLA OVMA",
+      "renk": "kirmizi",
+      "isaret": "carpi",
+      "y": 0.14,
+      "olcek": 1.0,
+      "sure": 2.2
+     },
+     "sfx": [
+      {
+       "ad": "freesound/hata.mp3",
+       "t": 0.1,
+       "db": -20,
+       "sure": 0.45
+      },
+      {
+       "ad": "freesound/yutkunma.mp3",
+       "t": 2.45,
+       "db": -19,
+       "sure": 0.3
+      },
+      {
+       "ad": "freesound/boing.mp3",
+       "t": 3.98,
+       "db": -21,
+       "sure": 0.2
+      }
+     ]
+    },
+    {
+     "yazi": "Çünkü ovmak donmuş dokuya ek zarar verebilir.",
+     "dayanak": "CDC: «Do not rub the frostbitten area with snow or massage it at all. This can cause more damage.»",
+     "sahne": "a çekim: İÇ KESİT (3D eğitim modeli, yazısız, düz arka plan): yarı saydam el kesiti, üstte sert, soluk, mumsu deri katmanı, altında yumuşak doku; BUZ KRİSTALİ YOK, damar ince; kan yok; durağan görsel + yavaş yakınlaşma. | b çekim: karla ovulan elin yakın planı: soluk, mumsu parmak uçları; adam ovmayı bırakır, Karamel patisini koyar.",
+     "grafik": {
+      "metin": "DOKUYA ZARAR VEREBİLİR",
+      "renk": "sari",
+      "y": 0.14,
+      "olcek": 0.85,
+      "sure": 3.0
+     },
+     "sfx": [
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 0.15,
+       "db": -20,
+       "sure": 0.25
+      },
+      {
+       "ad": "freesound/kalp_atisi.mp3",
+       "t": 2.5,
+       "db": -21,
+       "sure": 0.35
+      }
+     ]
+    },
+    {
+     "yazi": "Dur, bitmedi. Eli ateşe ya da radyatöre de tutma.",
+     "dayanak": "NHS: «do not use things like a fire, radiator, hot water bottle or heat lamp to warm the affected area»; CDC: «Affected areas are numb and can easily burn»",
+     "sahne": "a çekim: adam eli soğuktan titreyerek radyatöre uzatır; Karamel kolunu patisiyle çekip durdurur (adama zarar gelmez, ele değmeden). | b çekim: adam şaşkın geri çekilir, Karamel kafasını sallar.",
+     "grafik": {
+      "metin": "ISITICIYA TUTMA",
+      "renk": "kirmizi",
+      "isaret": "carpi",
+      "y": 0.14,
+      "olcek": 1.0,
+      "sure": 2.2
+     },
+     "sfx": [
+      {
+       "ad": "freesound/cizik.mp3",
+       "t": 0.0,
+       "db": -21,
+       "sure": 0.3
+      },
+      {
+       "ad": "freesound/kacis.mp3",
+       "t": 1.5,
+       "db": -21,
+       "sure": 0.35
+      },
+      {
+       "ad": "freesound/havlama_kucuk.mp3",
+       "t": 2.8,
+       "db": -19,
+       "sure": 0.35
+      }
+     ]
+    },
+    {
+     "yazi": "Doğrusu hemen içeri girmek ve sağlık yardımı almaktır.",
+     "dayanak": "NHS: «go indoors or somewhere sheltered as quickly as possible»; «Get medical help if you think you or someone else has frostbite»; CDC: «Seek medical attention as soon as possible.»",
+     "sahne": "a çekim: adam Karamel'le birlikte kapıdan içeri giriyor, Karamel önde, adam elini göğsüne yaslamış, rahat yüz. | b çekim: adam telefonla yardım istiyor (ekran ve numara görünmez), Karamel yanında oturmuş onaylıyor. Su, kap, buhar yok.",
+     "grafik": {
+      "metin": "İÇERİ GİR",
+      "renk": "yesil",
+      "isaret": "onay",
+      "y": 0.14,
+      "olcek": 1.0,
+      "sure": 2.2
+     },
+     "sfx": [
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 0.0,
+       "db": -20,
+       "sure": 0.25
+      },
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 2.6,
+       "db": -20,
+       "sure": 0.25
+      }
+     ]
+    },
+    {
+     "yazi": "Ağır donmada doku ölebilir; hekime ya da acile git.",
+     "dayanak": "NHS 'Frostbite': «It can cause the skin and tissue to die (gangrene)»; «Get medical help if you think you or someone else has frostbite»; «Call 999 or go to A&E if: … have hard, frozen skin»; Cleveland Clinic: «Deep frostbite … Go to the emergency room immediately.»",
+     "sahne": "a çekim: adam içeride battaniyeye sarılı, elleri kucağında, sakin; Karamel yanında dikkatli (tedavi/bez yok). | b çekim: espri karesi: Karamel kafasını yatırıp kısa havlar (imza); son kare = ilk karedeki ovma anının hemen öncesi (adam eline kar almış, Karamel şaşkın) — döngü.",
+     "grafik": {
+      "metin": "HEKİME GİT",
+      "renk": "sari",
+      "y": 0.14,
+      "olcek": 1.0,
+      "sure": 2.4
+     },
+     "sfx": [
+      {
+       "ad": "freesound/tiktak.mp3",
+       "t": 0.4,
+       "db": -21,
+       "sure": 0.7
+      },
+      {
+       "ad": "freesound/havlama.mp3",
+       "t": 3.6,
+       "db": -17,
+       "sure": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

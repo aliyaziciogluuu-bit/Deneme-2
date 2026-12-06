@@ -219,3 +219,17 @@ Her yüklemede: başlık/açıklama/etiketler ilgili _yukleme.txt'den (BAŞLIK, 
  6) "Kırlangıç Her Yıl Aynı Yuvaya mı Dönüyor?" (değiştirme, yalnız oku): İçerikler listesinde "Kısıtlamalar" sütunu ne yazıyor? Kitle ayarı "çocuklara özel" mi? Telif/uygunluk kontrolü sonucu? Analytics → gerçek zamanlı görüntüleme ve gösterim sayısı.
  7) Rapor: her yükleme için planlı tarih/saat (doğrulandı), 5 ve 6'nın sonucu, 4–8 Ara 16:00 listesi (her gün tek Zack videosu olmalı).
 ```
+
+## DOKUZUNCU KOMUT (6 Ara — z9 sivilce + z10 boyun planlama; kanal sahibi onayı 6 Ara)
+```
+YouTube Studio (masaüstü), kanal Avludaki Komşular, İstanbul saati. YASAK: silme, yeniden yükleme, "Şimdi yayınla", yayındaki videoların tarihine dokunma.
+DOSYALAR: kanal sahibinin Claude uygulamasından indirdiği dosyalar — sivilce-ucgen.mp4 + yukleme.txt (sivilce, 6 Ara sürümü), boyun-citlatma.mp4 + yukleme.txt (boyun, 5 Ara akşam YENİ sürüm; eski boyun dosyasını KULLANMA), kapak.jpg'ler.
+Önce iki başlığı kanalda ara ("Bu Sivilceyi Sıkma! Tehlike Üçgeni", "Boynunu Çıtlatma! Nadiren Damar Yırtar"); varsa yükleme yapma, rapor et.
+Her yüklemede: başlık/açıklama/etiketler yukleme.txt'den (SABİT YORUM bölümü açıklamaya girmez). Kitle: "Hayır, çocuklar için yapılmadı". Değiştirilmiş/sentetik içerik (AI use): EVET. Küçük resim: kapak.jpg. Görünürlük → Planla.
+ 0) DİKKAT (6 Ara akşam düzeltmesi): 4 Ara Studio ekranına göre 8 Ara 16:00'da "Çikolata Köpeği Öldürür mü? 😨" planlı. 8 Ara 16:00'da başka bir video varsa sivilceyi PLANLAMA; taslak olarak bırak ve raporda yaz (kanal sahibi yeni tarih seçecek).
+ 1) sivilce-ucgen.mp4 → 8 Ara 2026 Salı 16:00
+ 2) boyun-citlatma.mp4 → 10 Ara 2026 Perşembe 16:00
+ 3) ÇAKIŞMA (yalnız kanal sahibi "evet" dediyse): "Kedinin Tatlı Alıcısı Çalışmıyor!" 10 Ara 16:00 → 21 Ara 2026 16:00 (aynı saatte iki Shorts olmasın). Başka hiçbir şeye dokunma.
+ 4) Rapor: iki videonun "Planlandı: <tarih saat>" ekran görüntüsü; 8 ve 10 Ara'daki bütün planlı yayınların listesi (saatleriyle).
+Yayın günü sonrası (ayrı iş): sabit yorumu sabit_yorum.txt'den yaz ve sabitle; "İlgili video": sivilce → boyun yayına girince boyun, boyun → sivilce.
+```
