@@ -1,6 +1,6 @@
-# Otomatik bekçi raporu – 05.12.2026 06:44
+# Otomatik bekçi raporu – 06.12.2026 06:45
 
-Boş disk: 7.2 GB
+Boş disk: 6.1 GB (HATA: en az 7 GB)
 
 ### 00-fragman
 - Temiz.
