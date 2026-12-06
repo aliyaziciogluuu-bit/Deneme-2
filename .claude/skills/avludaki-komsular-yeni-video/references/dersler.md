@@ -364,3 +364,4 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - Cümle sonu vurgu efekti: sure ≤ (sonraki cümlenin ilk kelimesine kalan boşluk). Videoda cümleler arası boşluk ~0,1 sn olabilir; stinger 0,25 sn'yi geçmesin.
 - efekt_ekle.py video.mp4'ün üstüne yazar; efekt değişince önce hat.py uret (temiz video), sonra efekt_ekle, sonra son_kontrol.
 - Açıklamada ev tedavisi tarifi (kompres, ılık bez) yazma; "hekime git" yeter.
+- z11 bilgi RET (6 Ara): "çünkü" cümlesi kaynakta o NEDENİ söyleyen satıra dayanmalı; yalnız ilgili bir bilgi (deri sert/altı yumuşak) neden gibi sunulamaz. Kaynakta "yardım beklerken" çekinceli ilk yardım Shorts'a çekincesiz taşınmaz: tarif çıkar, "içeri gir + sağlık yardımı al" kalır. Kaynak "açılamadı" demeden önce resmî sayfanın doğru adresini ara (CDC frostbite doğru adresle açıldı).
