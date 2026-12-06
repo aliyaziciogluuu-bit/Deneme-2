@@ -32,3 +32,7 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 
 ## Elindeki araçlar (aynı depoda)
 `hayvan-kanali/` betikleri (nano.py görsel, klip.py Kling, seslendir_bulut.py Puck ses, hat.py uret / efekt_ekle.py / son_kontrol.py, kadraj_kontrol.py) ve Zack tarzı Shorts kalıbı (`.claude/skills/avludaki-komsular-yeni-video/references/zack_tarzi.md`, `dersler.md`). z11 (`hayvan-kanali/deneme-3d/z11-donan-el-kar`) donmuş deri iç kesiti (s3a) bu kanalın kesit tarzına örnek. Zaman Kapsülü'nün kendi kopyası `zaman-kapsulu/araclar/` — ayrı kanal için benzer şekilde `evdeki-makine/araclar/` kurmak düşünülebilir.
+
+## Oturum notu (6 Ara 2026, Evdeki Makine oturumu)
+- Dal: `evdeki-makine`. `kanal_plani.md` (konumlandırma, 20 konu, Shorts/uzun kalıp, kurallar, ad seçeneklerine göre marka metinleri) ve `butce.md` (0 $) eklendi.
+- 3 karar kanal sahibine soruldu; cevap bekleniyor. Harcama yok.
