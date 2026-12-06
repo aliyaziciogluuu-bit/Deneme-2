@@ -1,0 +1,34 @@
+# Evdeki Makine (eski Tezgâh TV kanalı) — devir notu (6 Ara 2026, Avlu oturumundan)
+
+## Ne
+Kanal sahibi Tezgâh TV YouTube kanalını (açık, ≈0 abone, @tezgahtvdizi; TikTok @tezgh.tv) yeni konuya çevirmek istiyor:
+**Evdeki aletlerin içini 3D kesitle anlatan yüzsüz kanal** (kombi, buzdolabı, çamaşır/bulaşık makinesi, klima, termos, fermuar, kilit, sifon…). Her video: nasıl çalışır · neden bozulur · nasıl tasarruf edilir. Yapay zekâ görsel + yapay zekâ seslendirme. Shorts + uzun video (gelir uzun videodan).
+Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince iptal edildi; dosyalar arşiv, dokunma.
+
+## Araştırma
+`hayvan-kanali/kanal/veri/yeni_kanal_konu_arastirmasi_2026-12-06.md` (Evdeki Makine 36/60, birinci). Özet:
+- Türkçe animasyonlu/kesitli rakip bulunamadı (yalnız usta/servis kanalları). Global: Jared Owen ≈4,4 Mn, Animagraffs ≈1,9 Mn, Engineering Mindset ≈4,1–4,5 Mn.
+- Talep göstergesi: Bosch/Arçelik "kombi basıncı neden düşer" rehber sayfaları; ≈18 Mn kombi. Mevsimsel (kış kombi/petek, yaz klima).
+- Zayıf yan: yapay zekâ karmaşık kesiti doğru çizmekte zayıf → basit nesnelerle başla (termos, fermuar, sifon), sonra karmaşık cihaz.
+- Türkiye RPM düşük (uzun ≈0,2–2 $/1.000, Shorts ≈0,02 $/1.000 — tahmin). YouTube otomatik dublaj tehdidi.
+
+## Kanal sahibinin bekleyen kararları (sor, varsayma)
+1. Kanal adı: (a) "Evdeki Makine" (önerilen) · (b) "Tezgâh" kalsın + "Evdeki makinenin içi" · (c) başka.
+2. Kanalda yüklü/planlı dizi videosu var mı? Varsa silme yok, en fazla "Liste dışı".
+3. İlk deneme Shorts: "Termos çayı saatlerce nasıl sıcak tutar?" ≈5 $ — **harcama için açık "başla/evet" gerekir** (henüz verilmedi).
+
+## Değişmez kurallar (kanal sahibi; Avlu'dan devralınan)
+- Kanal sahibiyle her zaman Türkçe, kısa ve sade; teknik değil. Komut açıklamaları da Türkçe.
+- Kişisel bilgi (ad, e-posta, telefon) hiçbir dış servise, dosyaya, içeriğe girmez; tekrar edilmez. Kanal anonim kalır: TikTok/Instagram araçlara bağlanmaz.
+- Her harcama öncesi maliyet söylenir ve açık onay alınır. Replicate hesabı Avlu ve Zaman Kapsülü ile ortak; harcama `evdeki-makine/butce.md`'ye yazılır.
+- Güvenlik: gaz/elektrik/su tesisatında "kendin sök/tamir et" tarifi YOK; "nasıl çalışır / ne zaman yetkili servis" düzeyi. Marka, logo, üretici kılavuz görseli YOK; jenerik cihaz.
+- Politika: YouTube "inauthentic / generic or repetitive content" — her video özce farklı (farklı cihaz/mekanizma); tek şablonu doldurma. Gerçekçi yapay zekâ içeriği "Değiştirilmiş/sentetik: Evet". Yaptırım aynı sahibin bütün kanallarına uzanabilir → Avlu ve Zaman Kapsülü'nü de korur.
+- Avlu ve Zaman Kapsülü'yle çapraz tanıtım/bağlantı yok; aynı video iki kanalda yok.
+- Bilgi her zaman bağımsız kontrol + kaynak arşivi; telefon numarası ve kurum adı yazılmaz.
+- Planlı videoda asla "Şimdi yayınla" yok; yayınlanmış/planlı video silinmez, yeniden yüklenmez.
+- İzin/sınıflandırıcı reddini dolanma; engelli siteyi aşmaya çalışma; kullanıcıdan şifre/anahtar yapıştırmasını isteme.
+- Her değişiklikten sonra commit + push (kendi dalına). Commit'te model adı yok.
+- Bekleyen alt ajan sonucunu uydurma. 2 RET turu sonra farklı yaklaşım.
+
+## Elindeki araçlar (aynı depoda)
+`hayvan-kanali/` betikleri (nano.py görsel, klip.py Kling, seslendir_bulut.py Puck ses, hat.py uret / efekt_ekle.py / son_kontrol.py, kadraj_kontrol.py) ve Zack tarzı Shorts kalıbı (`.claude/skills/avludaki-komsular-yeni-video/references/zack_tarzi.md`, `dersler.md`). z11 (`hayvan-kanali/deneme-3d/z11-donan-el-kar`) donmuş deri iç kesiti (s3a) bu kanalın kesit tarzına örnek. Zaman Kapsülü'nün kendi kopyası `zaman-kapsulu/araclar/` — ayrı kanal için benzer şekilde `evdeki-makine/araclar/` kurmak düşünülebilir.
