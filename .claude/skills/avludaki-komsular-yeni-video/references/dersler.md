@@ -357,3 +357,10 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - Efekt yerleşimi Whisper kelime zamanıyla yapılır ve efektin t+sure aralığı vurgu kelimesine değmez.
 - "Neden mi?" cevabı yeni bilgi taşır; önceki cümleleri tekrar etmez (metin editörü).
 - Ekran yazısı cümlenin kipine uyar ("PIHTI RİSKİ", "DAMARDA YIRTIK" değil); olumsuz işaret (❌) olumlu tavsiyenin yanına konmaz.
+
+## 5 Ara akşam — ofis toplantısı ve z10 tur 3
+- YouTube politika (1311392) bizim kalıba yakın örnekler sayıyor; kurallar zack_tarzi.md "Politika ve çeşitlilik". z9 ve z10 aynı iskelette: z11 farklı iskelet + adam kötü sonuç yaşamaz.
+- Yönetici sahne NOTUNDAN hüküm verdi ("ellerini kaldıran adam"), gerçek klipte yoktu. Karar öncesi kare sayfasına bak; sahne notunu üretimden sonra gerçeğe göre güncelle.
+- Cümle sonu vurgu efekti: sure ≤ (sonraki cümlenin ilk kelimesine kalan boşluk). Videoda cümleler arası boşluk ~0,1 sn olabilir; stinger 0,25 sn'yi geçmesin.
+- efekt_ekle.py video.mp4'ün üstüne yazar; efekt değişince önce hat.py uret (temiz video), sonra efekt_ekle, sonra son_kontrol.
+- Açıklamada ev tedavisi tarifi (kompres, ılık bez) yazma; "hekime git" yeter.

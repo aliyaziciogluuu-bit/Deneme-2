@@ -7,11 +7,12 @@
   "uygun": true
  },
  "001": {
-  "yazi": "Bu da inmeye kadar gidebilir. Neden mi?",
-  "duyulan": "bu da inmeye kadar gidebilir. Neden mi?",
+  "yazi": "Bu da inmeye kadar gidebilir. Asıl sorun şu:",
+  "duyulan": "Bu da inmeye kadar gidebilir, asıl sorun şu.",
   "hata": 0,
-  "sure": 2.64,
-  "uygun": true
+  "sure": 2.58,
+  "uygun": true,
+  "tek_basina": true
  },
  "002": {
   "yazi": "Yırtılan yerde pıhtı oluşup beyne giden kanı azaltabilir.",

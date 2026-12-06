@@ -170,3 +170,9 @@ Neden: YouTube para kazanma politikası (yardım 1311392, 5 Ara'da okundu) şunl
 10. **Maliyet hedefi ≈5 $:** 12 çekimin 4–5'i durağan görsel + yakınlaşma olabilir; ilk iki çekim ve en şok an her zaman Kling; iki durağan çekim üst üste gelmez; klip.py tek seferde çalışır (çakışma yasağı). İlk klip 0,6 sn şeritle kontrol edilmeden diğerleri üretilmez.
 11. **Yayın sıklığı:** haftada 3 Zack Shorts. Sorun adet değil izlemeye devam; sıklık artışı ancak izlemeye devam düzelirse ve kanal sahibi bütçeyi onaylarsa.
 12. **Test disiplini:** her videoda tek yeni değişken; 24 ve 72 saatte okunur; ±10 puandan küçük fark "kanıt yok"; aday kural eşiği 5–13 sn kaybı ≥15 puan azalır ve izlemeye devam ≥%60; kural olması için ikinci videoda tekrarlanır.
+
+## Kanal sahibi onayları (5 Ara akşam — 4 kararın hepsi onaylandı)
+1. Hakkında metni güncellendi (`kanal/kanal_aciklamasi.md` "GÜNCEL" bölümü); Studio'ya kanal sahibi yapıştırır.
+2. **Sözlü yorum sorusu testi:** z11'de son cümle en büyük sonuç + güvenlik (≤10 kelime), sözlü yorum sorusu YOK; soru yalnız ekranda yazı ve sabit yorumda. z12 aynı kuralla (ikinci tekrar). Ölçüt: tekrar izleme (eğrinin başı), ort. izlenme %, son 3 sn tutma; z9/z10 kontrol grubu. Test bitene kadar öteki videolarda "sonda yorum sorusu" kuralı sürer.
+3. **Yayın sıklığı:** haftada 3 Zack Shorts, video başı tavan ≈5 $ (maliyet kuralları yukarıda).
+4. **z10 boyun:** ara kanca "Neden mi?" → "Asıl sorun şu:" (z9'la art arda aynı olmasın); sivilceden en az 3 gün sonra yayın. Son kare zaten z9'dan farklı (omuz çeviren adam + Karamel), yeni klip gerekmedi.
