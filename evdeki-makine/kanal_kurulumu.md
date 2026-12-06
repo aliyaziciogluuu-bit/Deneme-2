@@ -30,11 +30,63 @@ YouTube Studio → **Ayarlar** → **Yükleme varsayılanları**
 
 ## 6. ChatGPT istemleri (kanal sahibi kendisi üretiyor, 6 Ara)
 Durum: ad, @evdekimakine ve açıklama YouTube'da yapıldı (ekran görüntüsüyle doğrulandı). Profil resmi ve banner hâlâ eski Tezgâh TV görselleri.
+Kanal sahibinin isteğiyle bütün dikkat noktaları istemin içine yazıldı (2. sürüm).
 
-**Profil resmi:**
-> Bir YouTube kanalı için kare (1:1) profil logosu çiz. Kanalın adı "Evdeki Makine"; ev aletlerinin içini 3D kesitle anlatıyor. Logo: sade, düz ve modern bir ev silüeti; evin içinde ortada tek bir büyük dişli çark. Evin sağ yarısı kesik çizgiyle "kesit" gibi açılmış, içi görünüyor. Renkler: koyu lacivert zemin, turuncu dişli çark, beyaz ince çizgiler. Düz renkler, gölge az, çok sade; küçük boyutta (telefonda yuvarlak ikon olarak) bile net okunmalı. Logo ortada dursun, kenarlarda boşluk olsun çünkü yuvarlak kesilecek. Hiç yazı, harf, marka ya da logo olmasın.
+### Profil resmi
+```
+Bir YouTube kanalı için profil resmi (logo) çiz. Lütfen aşağıdaki kuralların HEPSİNE uy:
 
-**Banner:**
-> Bir YouTube kanalı için 16:9 yatay banner çiz (2048×1152). Kanal: "Evdeki Makine" — ev aletlerinin içini 3D kesitle anlatıyor. Sahne: koyu lacivert, sade bir stüdyo fonu. Solda yarı saydam bir duvar tipi kombinin 3D kesiti (içinde borular, turuncu sıcak su ve mavi soğuk su akışı görünüyor); sağda yarı saydam bir buzdolabı ve termosun kesiti, iç parçaları ışıl ışıl. Gerçekçi ama temiz ürün görselleştirmesi tarzı, yumuşak ışık. Görselin tam ortasında yatay bir şerit boş kalsın (yazı için). Ortaya yalnızca şu yazıyı yaz: üstte büyük beyaz harflerle "Evdeki Makine", altında daha küçük turuncu harflerle "Evindeki aletin içini gör". Yazı ve önemli her şey görselin tam ortasındaki dar şeritte olsun, kenarlara taşmasın. Başka yazı, marka, logo, model adı olmasın.
+KANAL: "Evdeki Makine" — ev aletlerinin (kombi, buzdolabı, termos) içini 3D kesitle anlatan bir bilim/teknoloji kanalı.
 
-Kontrol: Türkçe harfler (ö, ç, ğ, İ) doğru mu; yazı ortada mı. Yanlışsa ChatGPT'ye "yazıyı düzelt, başka hiçbir şeyi değiştirme" denir. YouTube'a yüklerken önizlemede telefon/TV kesimine bakılır.
+ÇİZİM:
+- Sade, düz (flat) ve modern bir ev silüeti. Evin içinde, tam ortada tek büyük bir dişli çark.
+- Evin sağ yarısı kesik çizgiyle "kesit" gibi açılmış, içi görünüyor.
+- Renkler: koyu lacivert zemin, turuncu dişli çark, beyaz ince çizgiler. En fazla 3 renk.
+- Düz renkler, çok az gölge, ince detay yok.
+
+ÖLÇÜ VE KESİM:
+- Kare görsel, 1:1 oran, 800×800 piksel.
+- YouTube bu resmi YUVARLAK keser: ev ve dişli tam ortada dursun, görselin ortadaki yaklaşık %70'lik dairesinin içinde kalsın; köşelere önemli hiçbir şey koyma.
+- Telefonda çok küçük (yaklaşık 40 piksel) görünecek: o boyutta bile ev ve dişli net seçilmeli.
+
+YASAKLAR:
+- Hiç yazı, harf, rakam olmasın.
+- Hiçbir marka, logo, ürün adı ya da gerçek cihaz modeli olmasın.
+- İnsan, yüz, karakter olmasın.
+- Arka planı şeffaf yapma; zemin düz koyu lacivert olsun.
+
+Bitince görseli kare olarak, yüksek kalitede ver.
+```
+
+### Banner
+```
+Bir YouTube kanalı için kapak görseli (banner) çiz. Lütfen aşağıdaki kuralların HEPSİNE uy:
+
+KANAL: "Evdeki Makine" — ev aletlerinin içini 3D kesitle anlatan bir bilim/teknoloji kanalı.
+
+ÖLÇÜ VE GÜVENLİ ALAN (çok önemli):
+- Yatay görsel, 16:9 oran, 2048×1152 piksel.
+- YouTube bu görseli telefonda ve bilgisayarda kenarlardan keser; her cihazda yalnızca TAM ORTADAKİ 1235×338 piksellik yatay şerit kesin görünür.
+- Bu yüzden YAZININ TAMAMI bu orta şeridin içinde olsun; şeridin kenarlarına yaklaşma, etrafında boşluk bırak.
+- Görselin üst ve alt kısımları (TV'de görünür) yalnızca fon ve süs olsun; oraya önemli bir şey koyma.
+
+SAHNE:
+- Koyu lacivert, sade bir stüdyo fonu, yumuşak ışık.
+- Solda yarı saydam bir duvar tipi kombinin 3D kesiti: içinde borular, turuncu sıcak su ve mavi soğuk su akışı.
+- Sağda yarı saydam bir buzdolabı ve bir termosun 3D kesiti; iç parçaları hafifçe parlıyor.
+- Tarz: gerçekçi ama temiz, sade ürün görselleştirmesi. Kalabalık olmasın.
+- Cihazlar yazının arkasına girmesin; ortadaki yazı alanı sade ve boş fon olsun.
+
+YAZI (harfi harfine, tam olarak böyle):
+- Üst satır, büyük, kalın, beyaz harflerle: Evdeki Makine
+- Alt satır, daha küçük, turuncu harflerle: Evindeki aletin içini gör
+- Türkçe harflere dikkat: "Evindeki" kelimesindeki "i" harfleri noktalı; "gör" kelimesindeki "ö" iki noktalı olmalı. Hiçbir harfi değiştirme, ekleme, eksiltme.
+- Yazı koyu fonda kolay okunsun; okunaklı, düz, sade bir yazı tipi kullan.
+
+YASAKLAR:
+- Bu iki satırdan başka hiçbir yazı, harf, rakam olmasın.
+- Hiçbir marka, logo, ürün adı, gerçek cihaz modeli olmasın.
+- İnsan, yüz, karakter olmasın.
+
+Bitince yazıyı harf harf kontrol et; bir harf bile yanlışsa yalnızca yazıyı düzeltip görseli tekrar ver, başka hiçbir şeyi değiştirme.
+```
