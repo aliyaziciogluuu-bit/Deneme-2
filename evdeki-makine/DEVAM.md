@@ -35,4 +35,5 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 
 ## Oturum notu (6 Ara 2026, Evdeki Makine oturumu)
 - Dal: `evdeki-makine`. `kanal_plani.md` (konumlandırma, 20 konu, Shorts/uzun kalıp, kurallar, ad seçeneklerine göre marka metinleri) ve `butce.md` (0 $) eklendi.
-- Ad ve boş kanal kararı geldi; termos deneme ve logo/banner harcaması onay bekliyor. Kurulum adımları: `kanal_kurulumu.md`.
+- ✅ Kanal kurulumu bitti (6 Ara 22:44, ekran görüntüsüyle doğrulandı): ad Evdeki Makine, @evdekimakine, açıklama, yeni profil resmi ve güvenli banner (ChatGPT'de kanal sahibi üretti, 0 $). Ayrıntı: `kanal_kurulumu.md`.
+- ⏳ Termos deneme Shorts (≈5 $) onay bekliyor.
