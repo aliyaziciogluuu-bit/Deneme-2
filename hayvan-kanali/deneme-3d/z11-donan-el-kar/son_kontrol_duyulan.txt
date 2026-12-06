@@ -3,4 +3,4 @@
 002 fark=0 | Çünkü ovmak donmuş dokuya ek zarar verebilir. || Çünkü ovmak donmuş dokuya ek zarar verebilir.
 003 fark=0 | Dur, bitmedi. Eli ateşe ya da radyatöre de tutma. || Dur bitmedi, eli ateşe ya da radyatöre de tutma.
 004 fark=0 | Doğrusu hemen içeri girmek ve sağlık yardımı almaktır. || Doğrusu hemen içeri girmek ve sağlık yardımı almaktır.
-005 fark=3 | Ağır donmada doku ölebilir; hekime ya da acile git. || Ağır donmada doku ölebilir, hekimeye de acile git. || large-v3: Ağır donmada doku ölebilir. Hekime ya da acile git.
+005 fark=0 | Ağır donmada doku ölebilir; hekime ya da acile git. || Ağır donmada doku ölebilir, hekime ya da acile git.
