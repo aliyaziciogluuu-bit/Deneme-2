@@ -44,4 +44,5 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 - `.claude/skills/evdeki-makine-yeni-video/SKILL.md` — üretim akışı, kapılar, ajanlar, komutlar, maliyet
 - `araclar/beluga_bol.py`, `beluga_ses.py` — ZK'dan kopya
 - `kanal/oneriler.md` — 8 yeni fikir (en önemlisi: Blender ile gerçek 3D kesit, 0 $)
-- Açık teknik konu: ortak `hat.py` yalnız `deneme-3d/` ve `yeni-kanal/` öneklerini tanıyor; ilk üretimden önce kanal sahibine sorulacak (öneri: `hayvan-kanali/evdeki-makine` bağlantısı + hat.py'ye tek satır önek). Ayrıntı SKILL.md "Klasör yolu".
+- ✅ (6 Ara, kanal sahibi izni) `hayvan-kanali/evdeki-makine → ../evdeki-makine/videolar` bağlantısı + `hat.py` önek listesine `evdeki-makine/` eklendi. Komut yolu: `evdeki-makine/emN-konu`.
+- Blender (ücretsiz 3D) bu ortamda çalışıyor; ilk kaba termos kesiti: `araclar/blender/` (BLENDER.md). Kanal sahibi diğer kanallara faydasını sordu → BLENDER.md sonu.

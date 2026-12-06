@@ -32,7 +32,8 @@ Senaryo, istemler ve çekim planını patron yazar (ya da avlu-senarist / avlu-y
 ## Araçlar
 Ortak betikler `hayvan-kanali/` içinde, Python: scratchpad venv (`pip install faster-whisper numpy pillow soundfile`), `HF_HUB_DISABLE_XET=1`. Kanal betikleri `evdeki-makine/araclar/`.
 
-**Klasör yolu (ilk üretimde çözülecek):** betikler klasörü `hayvan-kanali/` köküne göre okur; `hat.py` bekçiyi klasör yolunun ilk parçasıyla çağırır (yalnız `deneme-3d/` ve `yeni-kanal/` [ZK] önekleri tanınıyor). `../evdeki-makine/...` yolu bekçiyi yanlış klasörde çalıştırır. İlk videodan önce, ortak araca dokunmak gerektiği için kanal sahibine sade dille sorulur: (önerilen) `hayvan-kanali/evdeki-makine → ../evdeki-makine/videolar` bağlantısı + `hat.py` önek listesine `"evdeki-makine/"` eklemek (tek satır, Avlu/ZK davranışı değişmez). O zamana kadar aşağıdaki komutlarda yol `evdeki-makine/emN-konu` diye yazıldı.
+**Klasör yolu:** `hayvan-kanali/evdeki-makine` → `../evdeki-makine/videolar` bağlantısı; `hat.py` `evdeki-makine/` önekini tanır (6 Ara, kanal sahibi izni). Komutlarda yol `evdeki-makine/emN-konu`.
+**3D kesit (Blender, 0 $):** `evdeki-makine/araclar/blender/BLENDER.md` — kesit ve mekanizma Blender, atmosfer/el yapay zekâ.
 
 | Adım | Komut (hayvan-kanali/ içinde) | Maliyet |
 |---|---|---|
