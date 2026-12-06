@@ -1,0 +1,8 @@
+000 fark=1 | Termosun iki duvarı arasında neredeyse tam bir boşluk var. || Thermosun iki duvarı arasında neredeyse tam bir boşluk var. || large-v3: Termosun iki duvarı arasında neredeyse tam bir boşluk var.
+001 fark=0 | Ama sıcak yine de sızıyor. Nereden mi? Sonda. || Ama sıcak yine de sızıyor. Nereden mi? Sonda.
+002 fark=0 | Taşıyacak hava azalınca, ısı duvardan zor geçer. || Taşıyacak hava azalınca ısı duvardan zor geçer.
+003 fark=0 | Parlak yüzey de ışımayı geri yansıtıp kaybı azaltır. || parlak yüzeyde ışımayı geri yansıtıp kaybı azaltır.
+004 fark=0 | Sıkı kapak da havayı içeride tutar. || Sıkı kapak da havayı içeride tutar.
+005 fark=0 | Yine de ısının çoğu ağızdan kaçar. Kapağı boşuna açma. || Yine de ısının çoğu ağızdan kaçar. Kapağı boşuna açma.
+006 fark=0 | Aynı düzenek, soğuk içeceği de soğuk tutar. || Aynı düzenek soğuk içeceği de soğuk tutar.
+007 fark=0 | Termosunda en çok ne taşıyorsun? || Termosun da en çok ne taşıyorsun?
