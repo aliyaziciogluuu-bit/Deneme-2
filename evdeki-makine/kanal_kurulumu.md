@@ -27,3 +27,14 @@ YouTube Studio → **Ayarlar** → **Yükleme varsayılanları**
 ## 5. Yapılmayacaklar
 - Yayınlanmış/planlı video silinmez, yeniden yüklenmez; planlıda "Şimdi yayınla" yok.
 - Avludaki Komşular / Zaman Kapsülü ile bağlantı, öne çıkan kanal, ortak oynatma listesi yok.
+
+## 6. ChatGPT istemleri (kanal sahibi kendisi üretiyor, 6 Ara)
+Durum: ad, @evdekimakine ve açıklama YouTube'da yapıldı (ekran görüntüsüyle doğrulandı). Profil resmi ve banner hâlâ eski Tezgâh TV görselleri.
+
+**Profil resmi:**
+> Bir YouTube kanalı için kare (1:1) profil logosu çiz. Kanalın adı "Evdeki Makine"; ev aletlerinin içini 3D kesitle anlatıyor. Logo: sade, düz ve modern bir ev silüeti; evin içinde ortada tek bir büyük dişli çark. Evin sağ yarısı kesik çizgiyle "kesit" gibi açılmış, içi görünüyor. Renkler: koyu lacivert zemin, turuncu dişli çark, beyaz ince çizgiler. Düz renkler, gölge az, çok sade; küçük boyutta (telefonda yuvarlak ikon olarak) bile net okunmalı. Logo ortada dursun, kenarlarda boşluk olsun çünkü yuvarlak kesilecek. Hiç yazı, harf, marka ya da logo olmasın.
+
+**Banner:**
+> Bir YouTube kanalı için 16:9 yatay banner çiz (2048×1152). Kanal: "Evdeki Makine" — ev aletlerinin içini 3D kesitle anlatıyor. Sahne: koyu lacivert, sade bir stüdyo fonu. Solda yarı saydam bir duvar tipi kombinin 3D kesiti (içinde borular, turuncu sıcak su ve mavi soğuk su akışı görünüyor); sağda yarı saydam bir buzdolabı ve termosun kesiti, iç parçaları ışıl ışıl. Gerçekçi ama temiz ürün görselleştirmesi tarzı, yumuşak ışık. Görselin tam ortasında yatay bir şerit boş kalsın (yazı için). Ortaya yalnızca şu yazıyı yaz: üstte büyük beyaz harflerle "Evdeki Makine", altında daha küçük turuncu harflerle "Evindeki aletin içini gör". Yazı ve önemli her şey görselin tam ortasındaki dar şeritte olsun, kenarlara taşmasın. Başka yazı, marka, logo, model adı olmasın.
+
+Kontrol: Türkçe harfler (ö, ç, ğ, İ) doğru mu; yazı ortada mı. Yanlışsa ChatGPT'ye "yazıyı düzelt, başka hiçbir şeyi değiştirme" denir. YouTube'a yüklerken önizlemede telefon/TV kesimine bakılır.
