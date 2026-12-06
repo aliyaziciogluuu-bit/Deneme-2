@@ -11,22 +11,22 @@
  "beyan": "Kesit görselleri 3D olarak hazırlanmıştır; bazı sahneler ve seslendirme yapay zekâ ile yapılmıştır. Çizimler ölçekli değildir, katmanlar okunurluk için kalın gösterilmiştir.",
  "tur": "kisa",
  "iskelet": "a — süreç / nasıl çalışır (kanalın ilk videosu; önceki video yok)",
- "baslik": "Termos Çayı Saatlerce Nasıl Sıcak Tutar? 🫖",
+ "baslik": "Termos Çayı Nasıl Sıcak Tutar? 🫖",
  "kanca": [
   "ÇAY NEDEN",
   "SOĞUMAZ?"
  ],
  "uslup": "Curious, warm young male narrator, native Istanbul Turkish, explaining a cool secret to a friend, quick natural pace (about 2.6 words per second), a tiny suspense pause before the reveal in the first two lines, confident and friendly, not shouting.",
- "ilk_kare": "Blender kesiti: termosun çeyrek kesiti, turuncu ışıyan çay, iki duvar arasındaki mavi ışıklı vakum katmanı parlıyor, çayın üstünden buhar yükseliyor; kamera hızlı bir itişle kesite yaklaşıyor. Kapak ÇAY NEDEN / SOĞUMAZ?",
+ "ilk_kare": "Blender kesiti: 0. karede termosun çeyrek kesiti zaten yakın ve kadrajı dolduruyor; turuncu ışıyan çay, iki duvar arasındaki mavi ışıklı vakum katmanı, çaydan buhar. Kapak ÇAY NEDEN / SOĞUMAZ? üstteki boş alanda, vakum katmanını örtmez.",
  "kapsam": "Vakumlu termosun çalışma ilkesi: iki duvar arasındaki havası büyük ölçüde alınmış boşluk iletim ve konveksiyonu azaltır, parlak yüzey ışınımı geri yansıtır; ısı en çok ağız/tıkaçtan kaçar; aynı düzenek soğuğu da korur. Marka yok, saat/derece rakamı yok, tamir tarifi yok. Önceden ısıtma ipucu ve 'vakum tamir edilemez' kaynak açılamadığı için çıkarıldı.",
- "aciklama": "Termosun iki duvarı arasında havası büyük ölçüde çekilmiş bir boşluk var; bu boşluk ısının geçişini büyük ölçüde azaltıyor. 🫖\nIsı en çok ağızdan ve tıkaçtan kaçar: kapağı sıkı kapat, gereksiz açma.\nAynı düzenek soğuk içecekleri de soğuk tutar.\nSeninki kaç saat sıcak tutuyor? Yorumlara yaz 👇",
- "sabit_yorum": "Seninki çayı kaç saat sıcak tutuyor? ⏳ Sıradaki hangi aletin içini açalım? 👇",
+ "aciklama": "Termosun iki duvarı arasında neredeyse hiçbir şey yok; ısı bu yüzden zor geçiyor. 🫖\nIsı en çok ağızdan ve tıkaçtan kaçar: kapağı sıkı kapat, gereksiz açma. Yine de ısı çok yavaş da olsa kaçar.\nAynı düzenek soğuk içecekleri de soğuk tutar.\nKullanım sınırları için termosunun kılavuzuna bak.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇",
+ "sabit_yorum": "Termosunda en çok ne taşıyorsun: çay mı, kahve mi? ☕👇",
  "etiketler": [
   "termos",
   "termos nasıl çalışır",
+  "termos nasıl sıcak tutar",
+  "termos neden sıcak tutar",
   "vakumlu termos",
-  "çay neden soğumaz",
-  "termos sıcak tutmuyor",
   "evdeki makine",
   "nasıl çalışır"
  ],
@@ -39,9 +39,9 @@
    "ad": "Kanca",
    "cumleler": [
     {
-     "yazi": "Termosun sırrı, iki duvar arasındaki boşlukta saklı.",
-     "dayanak": "çift cidarlı kap, cidarlar arası boşaltılmış (Britannica, Wikipedia)",
-     "sahne": "s1 (Blender, dikey): kesit + buhar, kamera itişi; mavi vakum katmanı yanıp parlıyor",
+     "yazi": "Termosun iki duvarı arasında neredeyse hiçbir şey yok.",
+     "dayanak": "cidarlar arası boşaltılmış: 'partially evacuated' (W), 'a vacuum' (E)",
+     "sahne": "s1 (Blender, dikey): 0. karede kesit zaten yakın ve dolu; turuncu çay, mavi vakum katmanı parlıyor, buhar; hafif itiş",
      "sfx": [
       {
        "ad": "freesound/whoosh_vurus.mp3",
@@ -52,15 +52,15 @@
      ]
     },
     {
-     "yazi": "O aralıktaki havanın büyük kısmı çekilmiş.",
-     "dayanak": "'partially evacuated' (Wikipedia); 'a vacuum' (Explain That Stuff)",
-     "sahne": "s2 (Blender): vakum katmanına yakın plan; küçük hava parçacıkları dışarı emilip kayboluyor",
+     "yazi": "Ama sıcak yine de sızıyor. Nereden mi? Sonda.",
+     "dayanak": "'Some heat still escapes (or gets in) eventually' (E) — açık döngü, cevap 6. cümlede",
+     "sahne": "s2 (Blender + kurgu): turuncu ısı okları kesit içinde çıkış arıyor, mavi katmana çarpıp geri dönüyor",
      "sfx": [
       {
-       "ad": "freesound/kayma.mp3",
+       "ad": "freesound/gerilim.mp3",
        "t": 0.2,
-       "db": -22,
-       "sure": 0.8
+       "db": -23,
+       "sure": 1.2
       }
      ]
     }
@@ -70,9 +70,9 @@
    "ad": "Nasıl çalışır",
    "cumleler": [
     {
-     "yazi": "Isıyı taşıyacak hava olmayınca, ısı dışarı çok zor geçer.",
-     "dayanak": "'reduces heat conduction or convection' (Wikipedia); 'The vacuum prevents conduction' (Explain That Stuff)",
-     "sahne": "s3 (Blender + kurgu): turuncu ısı okları çaydan çıkıp mavi katmana çarpıyor ve duruyor",
+     "yazi": "Taşıyacak hava azalınca, ısı duvardan zor geçer.",
+     "dayanak": "'partial-vacuum which reduces heat conduction or convection' (W); 'The vacuum prevents conduction' (E)",
+     "sahne": "s3 (Blender): vakum katmanına yakın plan; hava parçacıkları seyrek, ısı okları duruyor",
      "sfx": [
       {
        "ad": "freesound/boing.mp3",
@@ -83,9 +83,9 @@
      ]
     },
     {
-     "yazi": "Parlak yüzey de ışıyan ısıyı çaya geri yansıtır.",
-     "dayanak": "'the reflective lining ... reflects it straight back in again' (Explain That Stuff); 'minimized by silvering' (Wikipedia)",
-     "sahne": "s4 (Blender + kurgu): ayna yüzeyden turuncu ışınlar çaya geri sekiyor",
+     "yazi": "Parlak yüzey de ışımayı geri yansıtıp kaybı azaltır.",
+     "dayanak": "'reflects it straight back in again' (E); 'minimized by silvering' (W)",
+     "sahne": "s4 (Blender + kurgu): parlak katman (cidarlar arasında) turuncu ışınları çaya geri sektiriyor",
      "sfx": [
       {
        "ad": "freesound/ding.mp3",
@@ -94,16 +94,11 @@
        "sure": 0.6
       }
      ]
-    }
-   ]
-  },
-  {
-   "ad": "Kaçak ve ipucu",
-   "cumleler": [
+    },
     {
-     "yazi": "Isı en çok ağızdan kaçar; kapağı boşuna açma.",
-     "dayanak": "'Most heat transfer occurs through the neck and opening' (Wikipedia); 'mostly through the stopper' (Explain That Stuff)",
-     "sahne": "s5 (Blender): kapak/boyun bölgesi kırmızı-turuncu ısıyla parlıyor, buhar sızıyor",
+     "yazi": "Sıkı tıkaç da havayı içeride tutar.",
+     "dayanak": "'The tight stopper prevents air from entering or leaving the flask' (E)",
+     "sahne": "s5 (Blender): tıkaç yerine oturuyor, boyun yakın plan",
      "sfx": [
       {
        "ad": "freesound/cizik.mp3",
@@ -112,11 +107,29 @@
        "sure": 0.6
       }
      ]
+    }
+   ]
+  },
+  {
+   "ad": "Cevap ve kapanış",
+   "cumleler": [
+    {
+     "yazi": "Kaçağın çoğu ağızdan olur. Kapağı boşuna açma.",
+     "dayanak": "'Most heat transfer occurs through the neck and opening' (W); 'mostly through the stopper' (E)",
+     "sahne": "s6 (Blender): kapak açılıyor, boyun bölgesi turuncu-kırmızı parlıyor, buhar sızıyor (ısı nereden kaçıyor sorusunun cevabı)",
+     "sfx": [
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 0.2,
+       "db": -22,
+       "sure": 0.6
+      }
+     ]
     },
     {
      "yazi": "Aynı düzenek, soğuk içeceği de soğuk tutar.",
-     "dayanak": "'If you put cold drinks in them, they keep them cool'; 'heat can't penetrate into a flask from outside either' (Explain That Stuff); 'keep contents inside hot or cold' (Wikipedia)",
-     "sahne": "s6 (Blender): aynı kesit, çay maviye döner (buzlu içecek), dıştaki turuncu ısı okları mavi katmanda durur",
+     "dayanak": "'If you put cold drinks in them, they keep them cool' (E); 'keep contents inside hot or cold' (W)",
+     "sahne": "s7 (Blender): aynı kesit, sıvı maviye döner (buzlu içecek), dıştaki turuncu ısı okları mavi katmanda durur",
      "sfx": [
       {
        "ad": "freesound/buz.mp3 (indirilecek, CC0)",
@@ -129,7 +142,7 @@
     {
      "yazi": "Seninki kaç saat sıcak tutuyor?",
      "dayanak": "yorum sorusu",
-     "sahne": "s7 (Blender): kabuk kapanıyor, kesit tamamlanıp bütün termos oluyor; kanal imzası 'klik'",
+     "sahne": "s8 (Blender): kabuk kapanıyor, bütün termos; kanal imzası 'klik'",
      "sfx": [
       {
        "ad": "freesound/klik.mp3 (indirilecek, CC0)",

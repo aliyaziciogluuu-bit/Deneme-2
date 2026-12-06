@@ -57,3 +57,9 @@ Biçim: fikir · neden · maliyet · durum (Bekleyen / Onaylandı / Reddedildi).
 
 ## Reddedildi
 —
+
+### 9. Isı "doluluk çubuğu" (metin editörü önerisi, 6 Ara)
+- **Ne:** Kurguda (yapay zekâ değil) rakamsız turuncu bir çubuk sıvıya bağlanır: vakumda neredeyse hiç düşmez, ağızda hızla düşer. Her cihazda (buzdolabında soğuk, kombide basınç) aynı görsel dil.
+- **Neden:** "Isı nereden kaçıyor" sorusunu sahnenin içinde ödüllendirir; kanala özgü, tekrar kullanılabilen bir imza.
+- **Maliyet:** 0 $ (video.py grafik katmanı).
+- **Durum:** Bekleyen — termos kurgusunda denenebilir.
