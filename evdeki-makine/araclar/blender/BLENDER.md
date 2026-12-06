@@ -13,6 +13,15 @@ Blender: ücretsiz, açık kaynak 3D modelleme ve render programı (film, oyun, 
 - Doğru: katman sırası fiziğe uygun (dış çelik → boşluk [mavi] → cam → çay); çeyrek kesit; marka/yazı yok; koyu lacivert fon banner'la uyumlu.
 - Düzeltilecek: çayın parlaması fazla (beyaza kaçıyor), kapak kutu gibi, boşluk katmanı belirsiz, ısı oku/akış yok (kurguda eklenecek), malzemeler sade.
 
+## v2 (termos_v2.py) — kanal sahibi: "en iyi şekilde güzelleştir"
+- Yöntem: her parça kesit profilinden 270° döndürülüyor (boolean yok → kesit yüzleri temiz, çeyrek boşluk kameraya bakıyor). Katmanlar: çelik gövde + taban halkası, hava boşluğu, çift cidarlı cam şişe (iç yüzler gümüş ayna), cidarlar arası ışıklı mavi vakum, alt mühür ucu + lastik destek, turuncu çay, tıkaç, bardak-kapak + halka.
+- Işık: sıcak ana ışık, mavi dolgu, mavi arka kenar ışığı, üst ışık; AgX renk; alan derinliği; 600 birimlik zemin (ufuk kaybolur).
+- Kadraj: dikey → termos ortada, üstte kapak yazısı boşluğu; yatay → termos sağda (shift_x), sol yarı ok/etiket için boş.
+- Kullanım: `<bpyenv>/bin/python termos_v2.py <çıktı.png> <genişlik> <yükseklik> <örnek>`; önizleme 360×640/32 örnek ≈15 sn, son 1080×1920/128 örnek ≈5 dk.
+- Görsel denetçi (6 Ara): ilk sürüm dikey KABUL, yatay RET (termos küçük, zemin ufku köşeli) → kamera ve zemin düzeltildi; son sürüm yeniden denetlenecek.
+- Dersler: (1) dikey ve yatay kadraj ayrı kurulur, aynı kameranın kırpması yatayda ürünü küçültür; (2) alan ışığı zemine yakın konursa arkası ışık vermediği için zeminde keskin çizgi oluşur → ışıkları yüksekte tut; (3) küçük zemin düzlemi ufukta köşe çizgisi bırakır → çok büyük düzlem; (4) çayın aşırı ışıması AgX'te beyaza kaçar → ışıma ≈0,5, koyu amber taban; (5) açıklayıcı videoda vakum katmanı gerçeğinden kalın çizilir (okunurluk), anlatımda "çizim ölçekli değil" gerekmez ama "abartılı" iddia edilmez.
+- Sıradaki iyileştirmeler (video için): buhar/ısı dalgası, kabuğun açılma animasyonu (EEVEE ile hızlı), ısı okları kurguda.
+
 ## Artı / eksi
 - Artı: kesit HER ZAMAN doğru (biz kuruyoruz); aynı cihaz her sahnede aynı (tutarlılık); maliyet 0 $; kamera hareketi, açılan kabuk, akan sıvı gibi animasyonlar kontrol edilebilir; "generic AI içerik" politikasına karşı özgünlük.
 - Eksi: modeli kurmak emek ister (basit nesneler kod ile, karmaşık cihazlar için ücretsiz CC0 modeller — Sketchfab/Poly Haven erişimi denenmedi); gerçekçi insan/hayvan zor; render süresi.

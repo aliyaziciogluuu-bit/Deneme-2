@@ -62,3 +62,4 @@ Karamel/adam karakterleri ve insan yüzü tepkileri (yüzsüz, karaktersiz kanal
 
 ## Kendi derslerimiz
 - (6 Ara, kanal kurulumu) ChatGPT banner'ı 1672×941 verdi (YouTube ≥2048×1152 ister) ve telefon uygulaması kenarları yakınlaştırıp kesti → yazı ve önemli nesneler görselin ortadaki ~%60'ında kalacak şekilde küçültüldü. Kanal görsellerinde her zaman güvenli alan önizlemesi yapılır.
+- (6 Ara, Blender termos) Dikey ve yatay kadraj ayrı kurulur; ışıkları zemine yakın koyma (zeminde keskin çizgi); küçük zemin düzlemi ufukta köşe bırakır; ayrıntı `araclar/blender/BLENDER.md`.
