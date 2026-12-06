@@ -88,5 +88,7 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 
 - 5 Aralık: z10-boyun-citlatma: nano-banana-pro 2K 14 görsel ≈ 2,1 $ + Kling 14 klip 4,90 $ + çakışmayla yeniden ödenen 3 klip ≈ 1,05 $ (4.'sü iptal) + seslendirme → tahmini ≈ 8,1 $.
 
+- 6 Aralık: z11-donan-el-kar: nano-banana-pro 2K 11 görsel (10 + s3a yeniden) ≈ 1,65 $ + Kling 7 klip 2,45 $ + s4b yeniden 0,35 $ + seslendirme → tahmini ≈ 4,5 $ (≈5 $ hedefinin altında; 5 çekim durağan).
+
 
 ## Yeni kanal (A1 pilotu, Zaman Kapsülü) harcamaları → zaman-kapsulu/kanal/butce.md (5 Ara'da taşındı)

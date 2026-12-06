@@ -313,6 +313,27 @@
      "sonuc": "TESLİM"
     }
    ]
+  },
+  "deneme-3d/z11-donan-el-kar": {
+   "turlar": [
+    {
+     "tur": 2,
+     "tarih": "2026-12-06",
+     "puan": {
+      "dogruluk": 9.0,
+      "guvenlik": 9.0,
+      "kanca": 8.0,
+      "anlatim": 8.0,
+      "baslik": 9.0,
+      "shorts": 8.0,
+      "ses": 8.0,
+      "gorsel": 8.0,
+      "teknik": 8.0
+     },
+     "toplam": 84.0,
+     "sonuc": "TESLİM"
+    }
+   ]
   }
  }
 }
