@@ -7,8 +7,8 @@
      "gorsel": "s1a",
      "klip": "s1a",
      "kt": [
-      0,
-      1.9
+      0.6,
+      2.5
      ]
     },
     {
@@ -43,7 +43,7 @@
      "klip": "s2b",
      "kt": [
       0.3,
-      2.2
+      4.8
      ]
     }
    ]
@@ -70,7 +70,7 @@
      "klip": "s3b",
      "kt": [
       0.2,
-      2.0
+      4.8
      ]
     }
    ]
@@ -97,7 +97,7 @@
      "klip": "s4b",
      "kt": [
       0.2,
-      2.0
+      4.8
      ]
     }
    ]
@@ -124,7 +124,7 @@
      "klip": "s5b",
      "kt": [
       0,
-      2.2
+      4.8
      ]
     }
    ]
@@ -150,11 +150,12 @@
      "gorsel": "s1b",
      "klip": "s6b",
      "kt": [
-      0.2,
-      2.4
+      3.1,
+      5.0
      ]
     }
    ]
   }
- ]
+ ],
+ "not": "6 Ara: kt görsel denetçi kare taramasına göre (s1a 0,6'dan: kar kırıntısı + kulak dikme ilk 1,1 sn'de; s6b 3,1–5,0 döngü kapanışı; s4b yeniden üretildi, kt yeni klibin taramasından sonra kesinleşir)."
 }

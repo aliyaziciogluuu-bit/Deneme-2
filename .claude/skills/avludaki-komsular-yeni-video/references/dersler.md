@@ -365,3 +365,8 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - efekt_ekle.py video.mp4'ün üstüne yazar; efekt değişince önce hat.py uret (temiz video), sonra efekt_ekle, sonra son_kontrol.
 - Açıklamada ev tedavisi tarifi (kompres, ılık bez) yazma; "hekime git" yeter.
 - z11 bilgi RET (6 Ara): "çünkü" cümlesi kaynakta o NEDENİ söyleyen satıra dayanmalı; yalnız ilgili bir bilgi (deri sert/altı yumuşak) neden gibi sunulamaz. Kaynakta "yardım beklerken" çekinceli ilk yardım Shorts'a çekincesiz taşınmaz: tarif çıkar, "içeri gir + sağlık yardımı al" kalır. Kaynak "açılamadı" demeden önce resmî sayfanın doğru adresini ara (CDC frostbite doğru adresle açıldı).
+
+### 6 Ara – z11 klip ve ses dersleri
+- **Uyarı sahnesi klibi ("…ya tutma"):** başlangıç görselinde el nesneye değiyorsa Kling eli orada bırakıyor (z11 s4b RET: el 0–2,1 sn radyatörde). İstem "in the first second the hand pulls far away and never touches it again" diye yazılır; klip incelemesinde ilk bakılan şey dokunma/dokunmama.
+- **"ovmak" Whisper'da "olmak":** z11 c2 ilk okumada iki kez "olmak" duyuldu; tek cümle yeniden okuma 0 fark verdi. v/l karışan fiillerde ilk okuma şüpheli sayılır, tek cümle yeniden okunur.
+- **Kanca çekiminde kt:** kanca çekimi ≈1,1 sn; klibin şok anı (kırıntı, kulak dikme) 1. saniyeden sonra geliyorsa kt başı ileri alınır (z11 s1a 0,6).
