@@ -62,15 +62,9 @@
       },
       {
        "ad": "freesound/soru.mp3",
-       "t": 2.2,
+       "t": 2.1,
        "db": -20,
-       "sure": 0.6
-      },
-      {
-       "ad": "freesound/gerilim.mp3",
-       "t": 3.4,
-       "db": -22,
-       "sure": 1.2
+       "sure": 0.3
       }
      ]
     },
@@ -91,19 +85,19 @@
        "ad": "freesound/hata.mp3",
        "t": 0.1,
        "db": -20,
-       "sure": 0.8
+       "sure": 0.45
       },
       {
        "ad": "freesound/yutkunma.mp3",
-       "t": 2.5,
+       "t": 2.45,
        "db": -19,
        "sure": 0.3
       },
       {
        "ad": "freesound/boing.mp3",
-       "t": 3.2,
+       "t": 3.98,
        "db": -21,
-       "sure": 0.3
+       "sure": 0.2
       }
      ]
     },
@@ -120,22 +114,16 @@
      },
      "sfx": [
       {
-       "ad": "freesound/kayma.mp3",
-       "t": 0.2,
-       "db": -21,
-       "sure": 0.8
-      },
-      {
        "ad": "freesound/plop.mp3",
-       "t": 1.8,
+       "t": 0.15,
        "db": -20,
-       "sure": 0.5
+       "sure": 0.25
       },
       {
        "ad": "freesound/kalp_atisi.mp3",
-       "t": 2.4,
+       "t": 2.5,
        "db": -21,
-       "sure": 1.6
+       "sure": 0.35
       }
      ]
     },
@@ -154,21 +142,21 @@
      "sfx": [
       {
        "ad": "freesound/cizik.mp3",
-       "t": 0.1,
+       "t": 0.0,
        "db": -21,
-       "sure": 0.6
+       "sure": 0.3
       },
       {
        "ad": "freesound/kacis.mp3",
-       "t": 1.6,
+       "t": 1.5,
        "db": -21,
-       "sure": 0.8
+       "sure": 0.35
       },
       {
        "ad": "freesound/havlama_kucuk.mp3",
-       "t": 3.0,
+       "t": 2.8,
        "db": -19,
-       "sure": 0.6
+       "sure": 0.35
       }
      ]
     },
@@ -187,15 +175,15 @@
      "sfx": [
       {
        "ad": "freesound/kayma.mp3",
-       "t": 0.3,
+       "t": 0.0,
        "db": -20,
-       "sure": 0.6
+       "sure": 0.25
       },
       {
        "ad": "freesound/ding.mp3",
-       "t": 2.4,
+       "t": 2.6,
        "db": -20,
-       "sure": 0.8
+       "sure": 0.25
       }
      ]
     },
@@ -213,9 +201,9 @@
      "sfx": [
       {
        "ad": "freesound/tiktak.mp3",
-       "t": 0.2,
+       "t": 0.4,
        "db": -21,
-       "sure": 1.2
+       "sure": 0.7
       },
       {
        "ad": "freesound/havlama.mp3",

@@ -10,3 +10,5 @@ s5a: KABUL
 s5b: KABUL
 s6a: KABUL
 # s3a ikinci üretim (daha net donmuş deri katmanı), patron gözle kontrol etti; ilki adaylar/_s3a_v1.jpg
+# 6 Ara klip taraması (görsel denetçi): s1a, s1b, s2b, s3b, s5b, s6b KABUL; s4b v1 RET (el radyatöre yaslı)
+# s4b v2 (patron kare taraması): 0–0,9 sn el radyatöre yakın; 1,0–3,2 sn el değmeden önünde, sonra geri çekiliyor; 3,4 sn sonrası tekrar yaslı → KIRP [1.0, 3.2]
