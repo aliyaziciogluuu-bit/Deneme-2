@@ -1,0 +1,59 @@
+{
+ "000": {
+  "yazi": "Termosun iki duvarı arasında neredeyse tam bir boşluk var.",
+  "duyulan": "Thermos'un iki duvarı arasında neredeyse tam bir boşluk var.",
+  "hata": 1,
+  "sure": 3.82,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Ama sıcak yine de sızıyor. Nereden mi? Sonda.",
+  "duyulan": "Ama sıcak yine de sızıyor. Nereden mi? Sonda.",
+  "hata": 0,
+  "sure": 3.72,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Taşıyacak hava azalınca, ısı duvardan zor geçer.",
+  "duyulan": "taşıyacak hava azalınca ısı duvardan zor geçer.",
+  "hata": 0,
+  "sure": 3.62,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Parlak yüzey de ışımayı geri yansıtıp kaybı azaltır.",
+  "duyulan": "parlak yüzeyde ışımayı geri yansıtıp kaybı azaltır.",
+  "hata": 0,
+  "sure": 3.68,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Sıkı kapak da havayı içeride tutar.",
+  "duyulan": "Sıkı kapak da havayı içeride tutar.",
+  "hata": 0,
+  "sure": 2.2,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Yine de ısının çoğu ağızdan kaçar. Kapağı boşuna açma.",
+  "duyulan": "Yine de ısının çoğu ağızdan kaçar. Kapağı boşuna açma.",
+  "hata": 0,
+  "sure": 3.38,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "006": {
+  "yazi": "Aynı düzenek, soğuk içeceği de soğuk tutar.",
+  "duyulan": "Aynı düzenek, soğuk içeceği de soğuk tutar.",
+  "hata": 0,
+  "sure": 2.48,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Termosunda en çok ne taşıyorsun?",
+  "duyulan": "Termosun da en çok ne taşıyorsun?",
+  "hata": 0,
+  "sure": 1.44,
+  "uygun": true
+ }
+}
