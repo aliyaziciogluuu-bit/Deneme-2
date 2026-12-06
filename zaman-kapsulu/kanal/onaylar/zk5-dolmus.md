@@ -1,0 +1,6 @@
+# ZK5 "Dolmuşta para şoföre nasıl ulaşırdı?" — onay kaydı
+- Tür: e (Kapsül'ün mini hikâyesi). Önceki iki videodan farkı: ZK3 (b, nostalji neden) ve ZK4 (a, ya olsaydı kaset) karşısında konu ulaşım/toplumsal alışkanlık, hikâye türü; Kapsül sıcak/gururlu, sonda omuz silkme (ZK2'nin çığlığından farklı). Yayın sırası: ZK2 ile ZK1 arası (art arda iki "a" olmasın).
+## Tur 1 (6 Ara) — Bilgi kontrol: RET (doğruluk 6, güvenlik 7): TDK sayfası açılmadı; "hep/kimse/tek" mutlaklıkları. Metin editörü: RET (kanca 6): kanca uzun ve bilinen, kapak "PARA" başlıkla aynı kök, 4. cümle tekrar, önceki kapsül satırı yok, süre 25 sn.
+- Uygulandı: kanca 6 kelime, çekinceler, "kimse kimseyi" cümlesi çıktı, kapak YABANCI / ELLER, başlık yeniden, açıklamada önceki kapsül satırı, sabit yorum, TDK yerine İstanbul Ansiklopedisi.
+## Tur 2 (6 Ara) — Bilgi kontrol: ONAY (doğruluk 8, güvenlik 9). Metin editörü: ONAY (kanca 8, anlatım 8, başlık 8, shorts 8).
+- İkisinin ortak küçük notu: 4. cümle → "İnerken de arkadan seslenirdin: Müsait bir yerde!"; kapsam notu temizlendi. Ad kökeni: Wikipedia (Dolmuş) + İstanbul Ansiklopedisi/Kaamûsu Türkî "doluncaya kadar yolcu alıp doldunca hareket eden nöbet kayığı" (özetten; kanal sahibi sayfayı bir kez açıp baksın).
