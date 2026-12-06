@@ -176,3 +176,10 @@ Neden: YouTube para kazanma politikası (yardım 1311392, 5 Ara'da okundu) şunl
 2. **Sözlü yorum sorusu testi:** z11'de son cümle en büyük sonuç + güvenlik (≤10 kelime), sözlü yorum sorusu YOK; soru yalnız ekranda yazı ve sabit yorumda. z12 aynı kuralla (ikinci tekrar). Ölçüt: tekrar izleme (eğrinin başı), ort. izlenme %, son 3 sn tutma; z9/z10 kontrol grubu. Test bitene kadar öteki videolarda "sonda yorum sorusu" kuralı sürer.
 3. **Yayın sıklığı:** haftada 3 Zack Shorts, video başı tavan ≈5 $ (maliyet kuralları yukarıda).
 4. **z10 boyun:** ara kanca "Neden mi?" → "Asıl sorun şu:" (z9'la art arda aynı olmasın); sivilceden en az 3 gün sonra yayın. Son kare zaten z9'dan farklı (omuz çeviren adam + Karamel), yeni klip gerekmedi.
+
+## Blender ile iç kesit (6 Ara, kanal sahibi onayı: "gerekince kullanalım")
+- Ne zaman: iç kesit/makro çekimi nano-banana ile **iki denemede** olmazsa (şekil, sayı, yapı yanlış) ya da ekranda birebir doğru sayı/şema gerekiyorsa. Karamel ve adam her zaman yapay zekâ ile kalır.
+- Nasıl: bulutta `python3 -m venv <scratchpad>/bpyenv && <scratchpad>/bpyenv/bin/pip install bpy` (Blender 5.3, ≈1 GB; download.blender.org kapalı, PyPI açık). Ekransız Cycles; 720×1280, 48 örnek ≈41 sn/kare → **durağan kare + video.py yakınlaşması**, hareketli çekim yok.
+- Tarz: sade "3D eğitim modeli" kesiti (yazısız, jenerik), sahne ışığı ve renkleri Zack karelerine yakın. Görsel denetçiden yine KABUL alınır.
+- Örnek betik ve notlar: `evdeki-makine` dalı → `evdeki-makine/araclar/blender/BLENDER.md`, `termos_deneme.py` (`git fetch origin evdeki-makine && git show origin/evdeki-makine:evdeki-makine/araclar/blender/BLENDER.md`).
+- Maliyet 0 $; yalnız disk (≈1 GB) ve zaman. Kurmadan önce `df -h /` ≥ 6 GB.
