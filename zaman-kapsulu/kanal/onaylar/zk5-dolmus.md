@@ -5,3 +5,4 @@
 ## Tur 2 (6 Ara) — Bilgi kontrol: ONAY (doğruluk 8, güvenlik 9). Metin editörü: ONAY (kanca 8, anlatım 8, başlık 8, shorts 8).
 - İkisinin ortak küçük notu: 4. cümle → "İnerken de arkadan seslenirdin: Müsait bir yerde!"; kapsam notu temizlendi. Ad kökeni: Wikipedia (Dolmuş) + İstanbul Ansiklopedisi/Kaamûsu Türkî "doluncaya kadar yolcu alıp doldunca hareket eden nöbet kayığı" (özetten; kanal sahibi sayfayı bir kez açıp baksın).
 ## Tur 3 (6 Ara) — Metin editörü: ONAY (4. cümle son hâli; anlatım 9). Senaryo kesinleşti (52 kelime ≈20 sn). Sırada: kanal sahibinin 'başla'sı → görseller (≈8 × 0,15 $) + klipler (≈8 × 0,35 $) + ses ≈ 4,1 $.
+- 6 Ara: İstanbul Ansiklopedisi sayfası açıldı (ortam izin listesine istanbulansiklopedisi.org eklendi, kanal sahibinin izniyle); ad kökeni birebir doğrulandı → kaynaklar/istanbul_ansiklopedisi_dolmus.md.
