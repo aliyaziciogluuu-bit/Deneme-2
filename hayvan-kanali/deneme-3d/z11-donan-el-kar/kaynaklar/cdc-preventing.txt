@@ -1,9 +1,8 @@
 ADRES: https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html
-ALINDI: 2026-12-06
-
-
-Access Denied
-Access Denied
-You don't have permission to access "http://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html" on this server.
-Reference #18.ea680117.1796568524.9117a9c5
-https://errors.edgesuite.net/18.ea680117.1796568524.9117a9c5
+ALINDI: 2026-12-06 (WebFetch ile; curl proxy 403 verdi). Yayın 15 Mayıs 2024, son gözden geçirme 25 Ağustos 2026.
+NOT: WebFetch tam metni değil özet döndürdü. Aşağıdakiler sayfadan doğrulanan ifadeler:
+- "Do not rub the frostbitten area with snow or massage it at all." (WebFetch tırnaklı döndürdü)
+- "Affected areas are numb and can easily burn" (WebFetch tırnaklı döndürdü; ısıtma paneli/soba/radyatör bağlamı)
+- Medical attention: "Seek medical attention as soon as possible."; frostbite should be checked by a health care provider; these first-aid steps do not replace proper medical care.
+- Place frostbitten areas in warm, not hot, water; avoid heating pads, heat lamps, direct heat from stoves, fireplaces, radiators.
+- "This can cause more damage." cümlesi koordinatör tarafından alıntılandı (bilgi kontrol tur 1); WebFetch özetinde ayrıca doğrulanamadı, "rub ... at all" cümlesinin devamı olarak koordinatör teyidine dayanır.
