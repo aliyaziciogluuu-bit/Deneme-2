@@ -42,7 +42,28 @@
      "yazi": "Dolmuşta paranı, tanımadığın yolcular şoföre taşırdı.",
      "dayanak": "kültürel anlatı; ücretin öndeki yolcular eliyle şoföre ulaşması",
      "sahne": "s1: arka koltuktan şoföre uzanan el zinciri, avuçtan avuca bozuk para; Kapsül en arkada gururlu gülümsüyor",
-     "sonra_bekle": 0.3
+     "sonra_bekle": 0.3,
+     "sfx": [
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 0,
+       "db": -21,
+       "sure": 0.7
+      },
+      {
+       "ad": "freesound/bozuk_para.mp3",
+       "t": 0.15,
+       "db": -21,
+       "sure": 1.0
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 1.45,
+       "db": -23,
+       "sure": 0.4,
+       "beluga": true
+      }
+     ]
     }
    ]
   },
@@ -52,17 +73,64 @@
     {
      "yazi": "Üstelik para üstü de çoğu zaman eksiksiz geri dönerdi.",
      "dayanak": "kültürel anlatı (çekinceli)",
-     "sahne": "s2: para üstü ters yönde elden ele Kapsül'e dönüyor, Kapsül memnun gülümsüyor"
+     "sahne": "s2: para üstü ters yönde elden ele Kapsül'e dönüyor, Kapsül memnun gülümsüyor",
+     "sfx": [
+      {
+       "ad": "freesound/para_sayma.mp3",
+       "t": 0.2,
+       "db": -23,
+       "sure": 1.2
+      },
+      {
+       "ad": "freesound/deklansor.mp3",
+       "t": 1.25,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/cizik.mp3",
+       "t": 2.65,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      }
+     ]
     },
     {
      "yazi": "Arkadan genelde şu cümle yeterdi: Şoföre uzatır mısınız?",
      "dayanak": "yaygın kalıp söz",
-     "sahne": "s3: Kapsül öne eğilip önündeki omza kibarca dokunuyor, elinde bozuk para"
+     "sahne": "s3: Kapsül öne eğilip önündeki omza kibarca dokunuyor, elinde bozuk para",
+     "sfx": [
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 1.04,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 2.23,
+       "db": -23,
+       "sure": 0.6,
+       "beluga": true
+      }
+     ]
     },
     {
      "yazi": "İnerken de arkadan seslenirdin: Müsait bir yerde!",
      "dayanak": "yaygın kalıp söz",
-     "sahne": "s4: Kapsül elini kaldırıp arkadan sesleniyor, keyifli"
+     "sahne": "s4: Kapsül elini kaldırıp arkadan sesleniyor, keyifli",
+     "sfx": [
+      {
+       "ad": "freesound/kagit_hisirti.mp3",
+       "t": 1.29,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      }
+     ]
     }
    ]
   },
@@ -72,12 +140,36 @@
     {
      "yazi": "Adı da yolcusu dolunca yola çıkmasından gelir.",
      "dayanak": "Wikipedia Dolmuş: ilk taksi dolmuşlar koltuklar dolmadan kalkmazdı; İstanbul Ansiklopedisi (Kaamûsu Türkî): doluncaya kadar yolcu alıp doldunca hareket eden nöbet kayığı",
-     "sahne": "s5: durakta bekleyen sarı dolmuş, son koltuk doluyor, kapı kapanıyor"
+     "sahne": "s5: durakta bekleyen sarı dolmuş, son koltuk doluyor, kapı kapanıyor",
+     "sfx": [
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 1.25,
+       "db": -23,
+       "sure": 0.4,
+       "beluga": true
+      }
+     ]
     },
     {
      "yazi": "Şoförlerin çoğu hesabı da aklında tutardı.",
      "dayanak": "kültürel anlatı (çekinceli)",
-     "sahne": "s6: şoförün eli direksiyonda, öbür eli bozuk paraları ayırıyor (yüz yok)"
+     "sahne": "s6: şoförün eli direksiyonda, öbür eli bozuk paraları ayırıyor (yüz yok)",
+     "sfx": [
+      {
+       "ad": "freesound/bozuk_para.mp3",
+       "t": 0.3,
+       "db": -24,
+       "sure": 0.8
+      },
+      {
+       "ad": "freesound/deklansor.mp3",
+       "t": 1.07,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      }
+     ]
     }
    ]
   },
@@ -87,7 +179,29 @@
     {
      "yazi": "Tek sorun, para üstü gelince herkes birbirine bakardı: Bu kimindi?",
      "dayanak": "espri",
-     "sahne": "s7: Kapsül avucunda para üstüyle, yolcuların elleri ona dönük, Kapsül omuz silkip gülümsüyor"
+     "sahne": "s7: Kapsül avucunda para üstüyle, yolcuların elleri ona dönük, Kapsül omuz silkip gülümsüyor",
+     "sfx": [
+      {
+       "ad": "freesound/soru.mp3",
+       "t": 3.45,
+       "db": -21,
+       "sure": 0.8
+      },
+      {
+       "ad": "freesound/cizik.mp3",
+       "t": 1.07,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 2.3,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      }
+     ]
     }
    ]
   }

@@ -18,3 +18,4 @@ Karakter referansları 4 × nano-pro ≈0,6 $ · sahne görselleri 10 ≈1,5 $ �
 - Kurgu sırasında 5 cümle yeniden seslendirildi (ZK2 c1-c2, ZK3 c4, ZK4 c1-c5, ses tanıma farkı) ≈ 0,10 $ (5 Ara)
 - **ZK2–ZK4 toplam ≈ 14,7 $** (görseller ≈ 4,8 $ + klipler 8,75 $ + düzeltme ≈ 1,05 $ + ses ≈ 0,1 $)
 - ZK5 dolmuş görselleri (6 Ara): 8 × nano-pro + 3 + 2 düzeltme + 4 ilk kare adayı (biri istem hatasıyla boşa) ≈ 2,55 $ (kanal sahibinin "evet"iyle; toplam iş tahmini ≈ 4,1 $ + düzeltmeler)
+- ZK5 klipler 8 × Kling ≈ 2,80 $ · ses ≈ 0,05 $ · 2. cümle yeniden ≈ 0,02 $. **ZK5 toplam ≈ 5,4 $** (görsellerdeki ilk kare turları dahil)
