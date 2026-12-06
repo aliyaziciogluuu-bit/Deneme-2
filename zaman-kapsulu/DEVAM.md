@@ -40,6 +40,7 @@ Bu dosya, Zaman Kapsülü işinin Avlu sohbetinden ayrı, yeni bir sohbette sür
 - Ses efekti: `freesound.py`, yalnız CC0. İndirilen her sesi `sesler/efekt/freesound/KAYNAK.md` dosyasına yaz.
 
 ## Kesin kurallar
+- **KESİN KURAL (kanal sahibi, 6 Ara): İlk kare ve kapak ilgi çekici olmalı; birinci hedef izlemeye devam oranı.** İlk kare yalnız "anlaşılır" değil, kaydırmayı durduracak kadar çarpıcı olur: büyük, net nesne (180×320 px küçük önizlemede okunur), güçlü duygulu yüz, hareket/an (havada uçan nesne, abartılı durum). Kapak ilk kareyle aynı karedir; yazı en çok 2 kısa satır, yüze/saça değmez. Her videoda en az 2 ilk kare adayı üretilir ve görsel denetçiye küçük önizlemeyle karşılaştırmalı gösterilir; "orta güçte" denen ilk kare kullanılmaz. Klip parası ilk kare + kapak ONAY'ından sonra harcanır. Ölçüt: izlemeye devam %60+ (ZK4: %28 → ilk saniye sorunu).
 - **Denetçilere göstermeden hiçbir şey kanal sahibine teslim edilmez** (her değişiklik, küçük de olsa; kanal görselleri dahil).
 - Kullanıcının e-postası ve telefonu hiçbir yere yazılmaz.
 - Videoda ve görselde İngilizce yazı olmaz.

@@ -6,3 +6,6 @@
 - İkisinin ortak küçük notu: 4. cümle → "İnerken de arkadan seslenirdin: Müsait bir yerde!"; kapsam notu temizlendi. Ad kökeni: Wikipedia (Dolmuş) + İstanbul Ansiklopedisi/Kaamûsu Türkî "doluncaya kadar yolcu alıp doldunca hareket eden nöbet kayığı" (özetten; kanal sahibi sayfayı bir kez açıp baksın).
 ## Tur 3 (6 Ara) — Metin editörü: ONAY (4. cümle son hâli; anlatım 9). Senaryo kesinleşti (52 kelime ≈20 sn). Sırada: kanal sahibinin 'başla'sı → görseller (≈8 × 0,15 $) + klipler (≈8 × 0,35 $) + ses ≈ 4,1 $.
 - 6 Ara: İstanbul Ansiklopedisi sayfası açıldı (ortam izin listesine istanbulansiklopedisi.org eklendi, kanal sahibinin izniyle); ad kökeni birebir doğrulandı → kaynaklar/istanbul_ansiklopedisi_dolmus.md.
+## Video (6 Ara): son kontrol GEÇTİ (24 sn). Metin editörü yükleme metni ONAY. Kalite kontrol bekleniyor.
+## Kalite kontrol (6 Ara) — Tur 1: RET (2. cümle başında "he he" ses artığı). Tur 2: ONAY (ses 8, görsel 8, teknik 9). Artık ölçümle bulunup kesildi (orijinal 0,95 sn'den). Küçük, isteğe bağlı: para_sayma efekti "Üstelik" üstüne düşüyor (8–10 dB altta), 3,0–3,4 sn'de havada 2–3 para (atma hareketi gibi, kabul).
+## Son durum: 23,5 sn, son kontrol BÜTÜN TESTLER GEÇTİ, Avlu yok. Teslim: zk5_dolmus.mp4 + kapak_yazili.jpg. Yayın sırası: ZK2'den sonra, ZK1'den önce.

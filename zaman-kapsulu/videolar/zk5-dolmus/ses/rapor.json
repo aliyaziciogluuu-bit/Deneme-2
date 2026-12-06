@@ -1,0 +1,52 @@
+{
+ "000": {
+  "yazi": "Dolmuşta paranı, tanımadığın yolcular şoföre taşırdı.",
+  "duyulan": "Dolmuş'ta paranı tanımadığın yolcular şoföre taşırdı.",
+  "hata": 0,
+  "sure": 2.92,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Üstelik para üstü de çoğu zaman eksiksiz geri dönerdi.",
+  "duyulan": "Üstelik paraüstü de çoğu zaman eksiksiz geri dönerdi.",
+  "hata": 0,
+  "sure": 4.35,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Arkadan genelde şu cümle yeterdi: Şoföre uzatır mısınız?",
+  "duyulan": "Arkadan genelde şu cümle yeterdi. Şoföre uzatır mısınız?",
+  "hata": 0,
+  "sure": 3.64,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "003": {
+  "yazi": "İnerken de arkadan seslenirdin: Müsait bir yerde!",
+  "duyulan": "İnerken de arkadan seslenirdin. Müsaid bir yerde.",
+  "hata": 1,
+  "sure": 2.9,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Adı da yolcusu dolunca yola çıkmasından gelir.",
+  "duyulan": "Adı da yolcusu Dolunca yola çıkmasından gelir.",
+  "hata": 0,
+  "sure": 2.8,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Şoförlerin çoğu hesabı da aklında tutardı.",
+  "duyulan": "şoförlerin çoğu hesabı da aklında tutardı.",
+  "hata": 0,
+  "sure": 2.4,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Tek sorun, para üstü gelince herkes birbirine bakardı: Bu kimindi?",
+  "duyulan": "Tek sorun, para üstü gelince herkes birbirine bakardı. Bu kimindi?",
+  "hata": 0,
+  "sure": 3.7,
+  "uygun": true
+ }
+}
