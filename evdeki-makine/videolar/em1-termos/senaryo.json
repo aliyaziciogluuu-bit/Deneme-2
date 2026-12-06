@@ -4,7 +4,7 @@
  "altyazi_y": 0.74,
  "glitch": false,
  "muzik": "lyria_merak",
- "muzik_db": -26,
+ "muzik_db": -21,
  "ses_adi": "Puck",
  "seri": "evdekimakine",
  "imza": "⚙️ EVDEKİ MAKİNE\nEvindeki aletin içini gör: nasıl çalışır, neden bozulur, nasıl tasarruf edilir. Yeni makineleri kaçırmamak için abone ol.",
@@ -19,7 +19,7 @@
  "uslup": "Curious, warm young male narrator, native Istanbul Turkish, explaining a cool secret to a friend, quick natural pace (about 2.6 words per second), a tiny suspense pause before the reveal in the first two lines, confident and friendly, not shouting.",
  "ilk_kare": "Blender kesiti: 0. karede termosun çeyrek kesiti zaten yakın ve kadrajı dolduruyor; turuncu ışıyan çay, iki duvar arasındaki mavi ışıklı vakum katmanı, çaydan buhar. Kapak ÇAY NEDEN / SOĞUMAZ? üstteki boş alanda, vakum katmanını örtmez.",
  "kapsam": "Vakumlu termosun çalışma ilkesi: iki duvar arasındaki havası büyük ölçüde alınmış boşluk iletim ve konveksiyonu azaltır, parlak yüzey ışınımı geri yansıtır; ısı en çok ağız/tıkaçtan kaçar; aynı düzenek soğuğu da korur. Marka yok, saat/derece rakamı yok, tamir tarifi yok. Önceden ısıtma ipucu ve 'vakum tamir edilemez' kaynak açılamadığı için çıkarıldı.",
- "aciklama": "Termosun iki duvarı arasında neredeyse tam bir boşluk var; ısı bu yüzden çok zor geçiyor. 🫖\nIsı en çok ağızdan ve tıkaçtan kaçar: kapağı sıkı kapat, gereksiz açma. Yine de çok yavaş da olsa biraz ısı sızar.\nAynı düzenek soğuk içecekleri de soğuk tutar.\nSıcak içecekte kullanım sınırları için termosunun kılavuzuna bak.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇",
+ "aciklama": "Termosun iki duvarı arasında neredeyse tam bir boşluk var; ısı bu yüzden çok zor geçiyor. 🫖\nIsı en çok ağızdan ve kapaktan kaçar: kapağı sıkı kapat, gereksiz açma. Yine de biraz ısı, çok yavaş da olsa, sızar.\nAynı düzenek soğuk içecekleri de soğuk tutar.\nSıcak içecekte kullanım sınırları için termosunun kılavuzuna bak.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇",
  "sabit_yorum": "Termosunda en çok ne taşıyorsun: çay mı, kahve mi? ☕👇",
  "etiketler": [
   "termos",
@@ -46,14 +46,26 @@
       {
        "ad": "freesound/kaynama.mp3",
        "t": 0,
-       "db": -18,
+       "db": -15,
        "sure": 2.0
       },
       {
        "ad": "freesound/whoosh_vurus.mp3",
        "t": 0,
-       "db": -22,
+       "db": -17,
        "sure": 0.7
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 1.27,
+       "db": -19,
+       "sure": 0.4
+      },
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 2.55,
+       "db": -19,
+       "sure": 0.4
       }
      ]
     },
@@ -64,9 +76,21 @@
      "sfx": [
       {
        "ad": "freesound/gerilim.mp3",
-       "t": 0.2,
-       "db": -23,
-       "sure": 1.2
+       "t": 0.1,
+       "db": -17,
+       "sure": 1.4
+      },
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 1.24,
+       "db": -19,
+       "sure": 0.4
+      },
+      {
+       "ad": "freesound/zip_cizgi.mp3",
+       "t": 2.48,
+       "db": -19,
+       "sure": 0.4
       }
      ]
     }
@@ -82,9 +106,21 @@
      "sfx": [
       {
        "ad": "freesound/boing.mp3",
-       "t": 0.9,
-       "db": -22,
+       "t": 3.47,
+       "db": -15,
        "sure": 0.6
+      },
+      {
+       "ad": "freesound/zip_cizgi.mp3",
+       "t": 1.21,
+       "db": -19,
+       "sure": 0.4
+      },
+      {
+       "ad": "freesound/deklansor.mp3",
+       "t": 2.41,
+       "db": -19,
+       "sure": 0.4
       }
      ]
     },
@@ -95,9 +131,21 @@
      "sfx": [
       {
        "ad": "freesound/ding.mp3",
-       "t": 0.8,
-       "db": -22,
+       "t": 3.58,
+       "db": -15,
        "sure": 0.6
+      },
+      {
+       "ad": "freesound/deklansor.mp3",
+       "t": 1.23,
+       "db": -19,
+       "sure": 0.4
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 2.45,
+       "db": -19,
+       "sure": 0.4
       }
      ]
     },
@@ -108,9 +156,15 @@
      "sfx": [
       {
        "ad": "freesound/cizik.mp3",
-       "t": 0.3,
-       "db": -22,
-       "sure": 0.6
+       "t": 2.15,
+       "db": -16,
+       "sure": 0.5
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 1.1,
+       "db": -19,
+       "sure": 0.4
       }
      ]
     }
@@ -125,10 +179,22 @@
      "sahne": "s6 (Blender): kapak açılıyor, boyun bölgesi turuncu-kırmızı parlıyor, buhar sızıyor (ısı nereden kaçıyor sorusunun cevabı)",
      "sfx": [
       {
+       "ad": "freesound/vizilti.mp3",
+       "t": 0.0,
+       "db": -19,
+       "sure": 1.0
+      },
+      {
        "ad": "freesound/kayma.mp3",
-       "t": 0.2,
-       "db": -22,
-       "sure": 0.6
+       "t": 1.13,
+       "db": -19,
+       "sure": 0.4
+      },
+      {
+       "ad": "freesound/zip_cizgi.mp3",
+       "t": 2.25,
+       "db": -19,
+       "sure": 0.4
       }
      ]
     },
@@ -139,9 +205,15 @@
      "sfx": [
       {
        "ad": "freesound/buz.mp3",
-       "t": 0.1,
-       "db": -20,
+       "t": 0.05,
+       "db": -14,
        "sure": 1.2
+      },
+      {
+       "ad": "freesound/zip_cizgi.mp3",
+       "t": 1.24,
+       "db": -19,
+       "sure": 0.4
       }
      ]
     },
@@ -152,8 +224,8 @@
      "sfx": [
       {
        "ad": "freesound/klik.mp3",
-       "t": 1.2,
-       "db": -18,
+       "t": 2.04,
+       "db": -13,
        "sure": 0.6
       }
      ]

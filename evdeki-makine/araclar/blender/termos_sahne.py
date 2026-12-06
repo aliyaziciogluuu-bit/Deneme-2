@@ -122,8 +122,8 @@ dondur("kapak", [(0.0, KZ + 0.62)] + list(reversed(kap_dis[:-1])) + [(0.445, KZ)
 dondur("halka", [(0.495, KZ + 0.12), (0.515, KZ + 0.12), (0.515, KZ + 0.17), (0.495, KZ + 0.17)], celik_koyu)
 
 if KAPAK_ACIK:
-    for ad, dz, dx in (("tikac", 0.55, -0.55), ("kapak", 0.95, 0.85), ("halka", 0.95, 0.85)):
-        o = bpy.data.objects[ad]; o.location = (dx, 0, dz); o.rotation_euler = (0, math.radians(-12 if ad == "tikac" else 18), 0)
+    for ad in ("tikac", "kapak", "halka"):   # kalite kontrol (6 Ara): havada duran parçalar yanıltıcı → kapak tamamen kaldırıldı
+        bpy.data.objects[ad].hide_render = True
 
 # ---------------- oklar, parçacıklar (kesit düzlemi: y=0, x>0 tarafı kameraya bakar)
 import random
@@ -148,10 +148,10 @@ if SAHNE == "s3":
         parcacik(kesit(random.uniform(RI + 0.035, RG - 0.03), random.uniform(0.5, 2.0)), 0.012)
     for _ in range(40):
         parcacik(kesit(random.uniform(RG + 0.012, R_DIS - KAL - 0.01), random.uniform(0.3, 2.2)), 0.012)
-if SAHNE == "s4":
-    for z in (0.75, 1.25, 1.75):
-        ok(kesit(0.10, z), kesit(RI + 0.02, z + 0.12))
-        ok(kesit(RI + 0.0, z + 0.16), kesit(0.12, z + 0.28), kalin=0.025)
+if SAHNE == "s4":   # V biçimli yansıma: çaydan duvara, duvardan çaya geri (kalite kontrol 6 Ara)
+    for z in (0.55, 1.30):
+        ok(kesit(0.03, z), kesit(RI + 0.02, z + 0.30), kalin=0.045)
+        ok(kesit(RI + 0.02, z + 0.38), kesit(0.03, z + 0.68), kalin=0.045)
 if SAHNE == "s5":
     for _ in range(14):
         parcacik(kesit(random.uniform(0.04, 0.27), random.uniform(ZC + 0.05, ZT - 0.12)), 0.014)
@@ -189,7 +189,7 @@ KAMERA = {  # sahne: (kamera konumu, hedef, lens)
     "s3":  ((1.5, -1.9, 1.5), (0.35, 0, 1.25), 55),
     "s4":  ((3.0, -3.7, 2.2), (0.1, 0, 1.30), 52),
     "s5":  ((1.9, -2.4, 3.0), (0.1, 0, 2.30), 50),
-    "s6":  ((4.4, -5.6, 3.6), (0.15, 0, 2.3), 46),
+    "s6":  ((3.4, -4.2, 3.4), (0.05, 0, 2.15), 46),
     "s7":  ((4.4, -5.4, 3.1), (0.2, 0, 1.40), 46),
     "s8":  ((4.4, -5.4, 3.1), (0, 0, 1.55), 52),
 }
@@ -198,7 +198,7 @@ bpy.ops.object.empty_add(location=hp); hedef = bpy.context.object
 bpy.ops.object.camera_add(location=kp); kam = bpy.context.object; sc.camera = kam
 t = kam.constraints.new("TRACK_TO"); t.target = hedef
 kam.data.lens = LENS
-kam.data.dof.use_dof = True; kam.data.dof.focus_distance = (Vector(kp) - Vector(hp)).length; kam.data.dof.aperture_fstop = 5.6
+kam.data.dof.use_dof = SAHNE != "s4"; kam.data.dof.focus_distance = (Vector(kp) - Vector(hp)).length; kam.data.dof.aperture_fstop = 5.6
 
 # ---------------- render
 sc.render.engine = "CYCLES"; sc.cycles.device = "CPU"; sc.cycles.samples = ORNEK
