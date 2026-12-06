@@ -63,3 +63,6 @@ Karamel/adam karakterleri ve insan yüzü tepkileri (yüzsüz, karaktersiz kanal
 ## Kendi derslerimiz
 - (6 Ara, kanal kurulumu) ChatGPT banner'ı 1672×941 verdi (YouTube ≥2048×1152 ister) ve telefon uygulaması kenarları yakınlaştırıp kesti → yazı ve önemli nesneler görselin ortadaki ~%60'ında kalacak şekilde küçültüldü. Kanal görsellerinde her zaman güvenli alan önizlemesi yapılır.
 - (6 Ara, Blender termos) Dikey ve yatay kadraj ayrı kurulur; ışıkları zemine yakın koyma (zeminde keskin çizgi); küçük zemin düzlemi ufukta köşe bırakır; ayrıntı `araclar/blender/BLENDER.md`.
+- (6 Ara, em1 metin) Bu ağdan pek çok site açılmıyor (Britannica 403, HowStuffWorks boş): kaynak sayfası senaryo yazılmadan ÖNCE açılıp arşivlenir; ipucu cümlesi açık bir sayfada alıntıyla bulunmadan yazılmaz. Gerekirse ağ izni ilk adımda istenir (6 Ara: explainthatstuff.com, howstuffworks.com eklendi).
+- (6 Ara, em1 metin) Shorts'ta cevap 6. sn'den önce bitmesin: 2. cümle açık döngü kurar ("Nereden mi? Sonda."), cevap son üç cümlede. Son cümle ile sabit yorum aynı soruyu sorar. Bir nesneye tek ad (kapak/tıkaç karışmasın).
+- (6 Ara, em1 metin) Kapak mutlak iddia taşıyorsa ("SOĞUMAZ?") metinde bir çekince cümlesi olur ("yine de sızıyor").

@@ -46,3 +46,7 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 - `kanal/oneriler.md` — 8 yeni fikir (en önemlisi: Blender ile gerçek 3D kesit, 0 $)
 - ✅ (6 Ara, kanal sahibi izni) `hayvan-kanali/evdeki-makine → ../evdeki-makine/videolar` bağlantısı + `hat.py` önek listesine `evdeki-makine/` eklendi. Komut yolu: `evdeki-makine/emN-konu`.
 - Blender (ücretsiz 3D) bu ortamda çalışıyor; ilk kaba termos kesiti: `araclar/blender/` (BLENDER.md). Kanal sahibi diğer kanallara faydasını sordu → BLENDER.md sonu.
+
+## em1 termos (6 Ara)
+- Metin + kaynak + denetim bitti: `videolar/em1-termos/senaryo.json` (8 cümle ≈25 sn), `kaynak_eslesme.md`, `kaynaklar/`, onay `kanal/onaylar/em1-termos.md` (bilgi kontrol ONAY, metin editörü ONAY).
+- Sırada: kanal sahibinin "başla"sı → Blender sahneleri (s1–s8) + Puck ses + kurgu. Eksik CC0 efektler: buz, klik, (gerilim kontrol). Ağ: explainthatstuff.com ve howstuffworks.com izinli (kanal sahibi onayı).
