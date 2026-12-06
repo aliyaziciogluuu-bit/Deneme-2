@@ -44,9 +44,15 @@
      "sahne": "s1 (Blender, dikey): 0. karede kesit zaten yakın ve dolu; turuncu çay, mavi vakum katmanı parlıyor, buhar; hafif itiş",
      "sfx": [
       {
+       "ad": "freesound/kaynama.mp3",
+       "t": 0,
+       "db": -18,
+       "sure": 2.0
+      },
+      {
        "ad": "freesound/whoosh_vurus.mp3",
        "t": 0,
-       "db": -20,
+       "db": -22,
        "sure": 0.7
       }
      ]
@@ -132,10 +138,10 @@
      "sahne": "s7 (Blender): aynı kesit, sıvı maviye döner (buzlu içecek), dıştaki turuncu ısı okları mavi katmanda durur",
      "sfx": [
       {
-       "ad": "freesound/buz.mp3 (indirilecek, CC0)",
+       "ad": "freesound/buz.mp3",
        "t": 0.1,
-       "db": -21,
-       "sure": 1.0
+       "db": -20,
+       "sure": 1.2
       }
      ]
     },
@@ -145,10 +151,10 @@
      "sahne": "s8 (Blender): kabuk kapanıyor, bütün termos; kanal imzası 'klik'",
      "sfx": [
       {
-       "ad": "freesound/klik.mp3 (indirilecek, CC0)",
+       "ad": "freesound/klik.mp3",
        "t": 1.2,
-       "db": -20,
-       "sure": 0.4
+       "db": -18,
+       "sure": 0.6
       }
      ]
     }

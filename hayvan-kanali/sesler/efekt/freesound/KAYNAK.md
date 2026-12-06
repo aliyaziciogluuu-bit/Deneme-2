@@ -50,3 +50,6 @@
 - mesgul_tr.mp3 ← kanalın kendi sentezi (ffmpeg, 450 Hz 0,5 sn aç/kapa; Türkiye meşgul tonu biçimi), telifsiz (5 Ara, ZK2)
 - tv_karlanma.mp3 ← kanalın kendi sentezi (ffmpeg beyaz gürültü, 300–6000 Hz), telifsiz (ZK3)
 - citirti.mp3 ← Freesound #467198 (ThunderQuads, "Popping Knuckles.wav"), CC0 1.0, https://freesound.org/s/467198/ (z10 boyun)
+- buz.mp3 ← Freesound #437323 (creeeeak, "ice sounds 7.wav"), CC0 1.0, https://freesound.org/s/437323/ (Evdeki Makine em1)
+- klik.mp3 ← Freesound #319803 (zmobie, "Zippo Lighter 2 - Opening"), CC0 1.0, https://freesound.org/s/319803/ (Evdeki Makine imza "klik")
+- kaynama.mp3 ← Freesound #457007 (richwise, "Boiling the kettle"), CC0 1.0, https://freesound.org/s/457007/ (Evdeki Makine em1)
