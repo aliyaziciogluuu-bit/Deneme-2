@@ -1,0 +1,100 @@
+
+Low emissivity - Wikipedia
+Jump to content
+Search
+				Search
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Low emissivity
+4 languages
+العربية
+Español
+Português
+中文
+Edit links
+From Wikipedia, the free encyclopedia
+State of low thermal energy
+This article needs more citations. Please help improve this article by adding citations to reliable sources. Unsourced material may be challenged and removed.
+Find sources: "Low emissivity" – news · newspapers · books · scholar · JSTOR  (August 2009) (Learn how and when to remove this message)
+Low emissivity (low e or low thermal emissivity) refers to a surface condition that emits low levels of radiant thermal (heat) energy.  All materials absorb, reflect, and emit radiant energy according to Planck's law but here, the primary concern is a special wavelength interval of radiant energy, namely thermal radiation of materials.  In common use, especially building applications, the temperature range of approximately -40 to +80 degrees Celsius is the focus, but in aerospace and industrial process engineering, much broader ranges are of practical concern.
+Definition[edit]
+Emissivity is the value given to materials based on the ratio of heat emitted compared to a perfect black body, on a scale from zero to one.  A black body would have an emissivity of 1 and a perfect reflector would have a value of 0.
+Kirchhoff's law of thermal radiation   states that absorption equals emissivity opaque (εopaque) for every specific wavelength/frequency (materials often have quite different emissivities at different wavelengths).  Therefore, if the asphalt has an emissivity value of 0.90 at a specific wavelength (say wavelength of 10 micrometers, or room temperature thermal radiation), its thermal absorptance value would also be 0.90.  This means that it absorbs and emits 90 percent of radiant thermal energy. As it is an opaque material, the remaining 10 percent must be reflected.  Conversely, a low-e material such as aluminum foil has a thermal emissivity/absorptance value of 0.03 and as an opaque material, the thermal reflectance value must be 1.0 - 0.03 =0.97, meaning it reflects 97 percent of radiant thermal energy. Low-emissivity building materials include window glass manufactured with metal-oxide coatings as well as house wrap materials, reflective thermal insulations, and other forms of radiant thermal barriers.
+The thermal emissivity of various surfaces is listed in the following table.[1] 
+Materials surface
+Thermal emissivity
+Silver, polished
+0.02
+Aluminum foil
+0.03
+Marble, smooth
+0.56
+Paper, roofing or white
+0.88 to 0.86
+Asphalt
+0.88
+Plaster, rough
+0.89
+Brick
+0.90
+Marble, polished or white
+0.89 to 0.92
+Concrete, rough
+0.91
+Glass, smooth (uncoated)
+0.91
+Limestone
+0.92
+Low-emissivity windows[edit]
+Window glass is by nature highly thermally emissive, as indicated in the table above. To improve thermal control (insulation and solar optical properties) thin-film coatings are applied to the raw soda–lime glass. There are two primary methods in use: pyrolytic chemical vapor deposition and magnetron sputtering.[2][3] The first involves the deposition of fluorinated tin dioxide at high temperatures. Pyrolytic coatings are usually applied at the float glass plant when the glass is manufactured. The second involves depositing thin silver layers with antireflection layers. Magnetron sputtering uses large vacuum chambers with multiple deposition chambers depositing 5 to 10 or more layers in succession. Silver-based films are environmentally unstable and must be enclosed in insulated glazing or an Insulated Glass Unit (IGU) to maintain their properties over time. Specially designed coatings may be applied to one or more surfaces of insulated glass. 
+One type of coating (low-e coatings) reduces the emission of radiant infrared energy, thus tending to keep the heat on the side of the glass where it originated while letting visible light pass. This results in glazing with better control of energy - heat originating from indoors in winter remains inside (the warm side), while heat during summer does not emit from the exterior, keeping it cooler inside.
+Glass can be made with differing thermal emissivities, but this is not used for windows. Certain properties such as the iron content may be controlled, changing the thermal emissivity properties of glass.  This "naturally" low thermal emissivity is found in some formulations of borosilicate or Pyrex. Naturally, low-e glass does not have the property of reflecting near infrared (NIR)/thermal radiation; instead, this type of glass has higher NIR transmission, leading to undesirable heat loss (or gain) in a building with that type of window.
+Criticism of low-E windows[edit]
+It has been suggested that the high reflectivity of low-E windows can contribute to a concentration of solar radiation which can potentially cause damage to their surroundings; damage to the sidings of homes and to automobiles has been reported not only in news stories,[4][5] but may cause legal issues as well.[6]
+Low-e windows may also block radio frequency signals. Buildings without distributed antenna systems may then suffer degraded cell phone reception.[7]
+Reflective thermal insulation[edit]
+Main article: Radiant barrier
+Reflective thermal insulation is typically fabricated from aluminum foil with a variety of core materials such as low-density polyethylene foam, polyethylene bubbles, fiberglass, or similar materials.  Each core material presents its own set of benefits and drawbacks based on its ability to provide a thermal break, deaden sound, absorb moisture, and resist combustion during a fire. When aluminum foil is used as the facing material, reflective thermal insulation can stop 97% of radiant heat transfer.  Recently, some reflective thermal insulation manufacturers have switched to a metalized polyethylene facing.  The long-term efficiency and durability of such facings are still undetermined.
+Reflective thermal insulation can be installed in a variety of applications and locations including residential, agricultural, commercial, aerospace, and industrial structures.  Some common installations include house wraps, duct wraps, pipe wraps, under radiant floors, inside wall cavities, roof systems, attic systems, aircraft fuselage systems, space probe systems, and crawl spaces.  Reflective thermal insulation can be used as a stand-alone product in many applications but can also be used in combination systems with mass insulation where higher R-values are required.
+Military applications[edit]
+Low emissivity coatings have found applications in stealth technology,  reducing the thermal infrared emissions from military equipment in the short-wave, mid-wave and long-wave infrared portions of the electromagnetic spectrum.[8]
+See also[edit]
+Selective surface
+References[edit]
+↑ 2009 ASHRAE Handbook: Fundamentals - IP Edition. Atlanta: American Society of Heating, Refrigerating and Air-Conditioning Engineers. 2009. ISBN 978-1-933742-56-4. "IP" refers to inch and pound units; a version of the handbook with metric units is also available.
+↑ 
+Hill, Russ (1999). Coated Glass Applications and Markets. Fairfield, CA: BOC Coating Technology. pp. 1–4. ISBN 0-914289-01-2.
+↑ 
+Carmody, John, Stephen Selkowitz, Lisa Heschong (1996). Residential windows : a guide to new technologies and energy performance (1st. ed.). New York: Norton. ISBN 0-393-73004-2.{{cite book}}:  CS1 maint: multiple names: authors list (link)
+↑ 
+Wornick, Susan (July 6, 2012). "Melting cars, homes tied to energy-efficient windows". WCVB. Retrieved 2019-03-22.
+↑ 
+Paige, Randy (January 25, 2012). "Woman Claims Neighbor's Energy Efficient Windows Are Melting Her Toyota Prius". CBS Los Angeles. Retrieved 2014-07-16.
+↑ David N. Crump, Jr. Director, Legal Research: https://www.nahb.org/-/media/NAHB/advocacy/docs/legal-issues/construction-liability/builder-resources/sunlight-double-paned-low-e-windows-2014.pdf www.nahb.org  National Association of Home Builders (NAHB), Legal Advocacy & Education
+↑ 
+Ford, Tracy (June 23, 2011). "DAS In Action: 'Green' buildings at odds with RF propagation". RCR Wireless News. Retrieved 2014-07-16.
+↑ Kelly, Lance C. (2020). Low-Emissivity Topcoats for the Reduction of Thermal Infrared Emissions from Military Platforms .
+External links[edit]
+"Window Technologies: Low-E Coatings". The Efficient Window Collaborative. Website maintained by a trade organization.
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Low_emissivity&oldid=1290650338"
+Categories: 
+Windows
+Thermal protection
+Glass coating and surface modification
+Hidden categories: 
+Articles with short description
+Short description matches Wikidata
+Articles needing additional references from August 2009
+All articles needing additional references
+CS1 maint: multiple names: authors list
+Search
+						Search
+Low emissivity
+4 languages
+Add topic
+
