@@ -56,10 +56,10 @@
   "uygun": true
  },
  "008": {
-  "yazi": "Peki buğuyu nerede görüyorsun: içte mi, dışta mı, arada mı?",
-  "duyulan": "Peki buğuyu nerede görüyorsun? İçte mi, dışta mı, arada mı?",
+  "yazi": "Seninkinde hangisi var: içte mi, dışta mı, arada mı?",
+  "duyulan": "Seninkinde hangisi var? İçte mi, dışta mı, arada mı?",
   "hata": 0,
-  "sure": 3.8,
+  "sure": 2.84,
   "uygun": true,
   "tek_basina": true
  }

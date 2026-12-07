@@ -21,7 +21,7 @@
  "ilk_kare": "Blender: kış gecesi salon penceresi, çift camın iç yüzünde buğu damlacıkları, dışarıda soğuk mavi, içeride sıcak turuncu ışık; 0. karede yakın. Kapak BUĞU / NEREDE? üstte.",
  "kapsam": "Çift camın (yalıtımlı cam ünitesi) yapısı: iki cam, aradaki kapalı kuru hava/gaz boşluğu, kenarda conta ve nem alıcılı ara çıta; boşluk ısıyı zor geçirir. Buğunun yeri: iç yüz = oda nemi (havalandırma), dış yüz = genelde arıza değil, iki cam arası = conta bozulmuş, ünite değişimi için cam servisi. Rakam, marka, tarihçe, 'kendin değiştir' tarifi, Low-E ayrıntısı (zaman) yok.",
  "aciklama": "Çift camında buğu mu var? Yeri, ne olduğunu söyler: içte, dışta ya da iki camın arasında. 🪟\nÖnceki makine: Su ısıtıcı neden kendiliğinden kapanır? ♨️\nİki camın arasındaki kapalı, kuru boşluk ısıyı zor geçirir; kenardaki conta ve nem alıcı onu kuru tutar.\nBuğu içteyse oda havası genelde nemlidir; dıştaysa genelde arıza değildir; iki camın arasındaysa çoğu zaman conta bozulmuştur ve çözümü cam servisi belirler.\nCamı kendin sökmeye çalışma; cam servisine danış.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇",
- "sabit_yorum": "Peki buğuyu nerede görüyorsun: içte mi, dışta mı, arada mı? 👇",
+ "sabit_yorum": "Seninkinde buğu nerede: içte mi, dışta mı, arada mı? 👇",
  "etiketler": [
   "çift cam",
   "çift cam buğu",
@@ -161,8 +161,8 @@
      "sfx": []
     },
     {
-     "yazi": "Peki buğuyu nerede görüyorsun: içte mi, dışta mı, arada mı?",
-     "dayanak": "kapanış sorusu = sabit yorum. 'buğu' ekli biçimde (buğuyu): kalite kontrol 7 Ara, çıplak 'buğu' cümle içinde 'bu' gibi duyuluyordu",
+     "yazi": "Seninkinde hangisi var: içte mi, dışta mı, arada mı?",
+     "dayanak": "kapanış sorusu = sabit yorum. 7 Ara: 'buğu/buğuyu' cümle içinde 3+ denemede 'bu/bu oyu' tanındı (ğ uzatması) → ğ'siz yeniden yazıldı",
      "sahne": "b6 / b7 / b8 hızlı geçiş (içte, dışta, arada), sonra b1'e dönüş (döngü)",
      "sfx": [
       {
