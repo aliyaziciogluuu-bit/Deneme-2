@@ -14,23 +14,25 @@
  "tur": "nasil_calisirdi",
  "iskelet": "f — nasıl çalışırdı (önceki yayın sırası: ZK2 a, ZK5 e, ZK1 a; ZK6 ZK1'den sonra)",
  "seri_adi": "Kapsül 1994'te",
- "baslik": "Çevirmeli telefon nasıl arardı? ☎️",
+ "baslik": "Çevirmeli telefon numarayı nasıl gönderirdi? ☎️",
  "kanca": [
   "SAYI DEĞİL",
   "TIK!"
  ],
  "uslup": "Warm, playful young male narrator speaking in first person as a time-travelling vlogger talking to his phone camera, native Istanbul Turkish, quick natural pace (about 2.6 words per second), excited and conspiratorial on the first line, clear and amazed on the explanation, comic timing on the last line.",
- "aciklama": "Kapsül 1994'te ☎️ Çevirmeli telefon numarayı aslında nasıl gönderiyordu?\nÖnceki kapsül: Dolmuşta para şoföre nasıl ulaşırdı? 🚐\nSen hangi numarayı ezbere çevirirdin? Yorumlara yaz 👇",
- "sabit_yorum": "Çevirmeli telefonda hâlâ numara çevirebilen arkadaşını etiketle 👇",
+ "aciklama": "Kapsül 1994'te ☎️ Santral, hattın kaç kez kesildiğine bakıp rakamı anlıyordu.\nÖnceki kapsül: Ya 6 sıfır hiç atılmasaydı? 💸\nSen hangi numarayı ezbere çevirirdin? Yorumlara yaz 👇",
+ "sabit_yorum": "Çevirmeli telefonu ezbere çeviren arkadaşını etiketle 👇",
  "etiketler": [
   "çevirmeli telefon",
   "eski telefon",
+  "telefon",
+  "santral",
   "nostalji",
   "90lar",
   "nasıl çalışır",
   "zaman kapsülü"
  ],
- "kapsam": "Tek mekanizma: darbeli (pulse) arama — her rakam hattın o kadar kez kesilip açılmasıyla gönderilir, sıfır on darbe; santral darbeleri sayar; çatal (ahize) tuşuna hızla basarak da darbe gönderilebilir. Marka, kurum adı, telefon numarası yok. Kapsül uzman değil, meraklı vlogcu.",
+ "kapsam": "Tek mekanizma: darbeli arama — her rakam hattaki akımın o kadar kez kesilip açılmasıyla gönderilir, çoğu sistemde sıfır on darbe; santral darbeleri sayar; bazı telefonlarda ahize (çatal) tuşuna sayarak basınca da arama yapılabilir. Marka, kurum adı, telefon numarası, ücretsiz arama yok. Kapsül uzman değil, 1994'teki meraklı vlogcu (birinci ağız, şimdiki zaman).",
  "ilk_kare": "Kapsül (1994, Türk salonu) telefonu kameraya doğru tutup parmağıyla çevirmeli diski çeviriyor, kameraya dönük heyecanlı yüz, disk yakın planda büyük ve net (rakamsız, boş disk deliği); kapak SAYI DEĞİL / TIK!",
  "kaynaklar": [
   "Pulse dialing (Wikipedia): https://en.wikipedia.org/wiki/Pulse_dialing",
@@ -41,8 +43,8 @@
    "ad": "Kanca",
    "cumleler": [
     {
-     "yazi": "Bu telefon numarayı sayıyla değil, tık sesleriyle gönderiyor.",
-     "dayanak": "Pulse dialing: rakamlar hattın kesilip açılmasıyla (darbe) iletilir",
+     "yazi": "Bu telefon numarayı sayıyla değil, hattı kesip açarak gönderiyor.",
+     "dayanak": "Pulse dialing: rakamlar hattaki akımın kesilmesiyle (darbe) iletilir",
      "sahne": "s1: Kapsül kameraya dönük, çevirmeli diski parmağıyla çeviriyor, disk büyük ve net",
      "sonra_bekle": 0.3
     }
@@ -52,19 +54,19 @@
    "ad": "Mekanizma",
    "cumleler": [
     {
-     "yazi": "Beşi çevirince hat tam beş kez kesilip açılır.",
-     "dayanak": "Pulse dialing: n rakamı n darbe",
-     "sahne": "s2: diskin geri dönüşü yakın planda, her tıkta küçük ışık/kıvılcımsız vurgu"
+     "yazi": "Doksan dörtteyim, beşi çeviriyorum; akım tam beş kez kesiliyor.",
+     "dayanak": "Pulse dialing: n rakamı n darbe (en yaygın kodlama)",
+     "sahne": "s2: diskin geri dönüşü yakın planda, Kapsül'ün parmağı diskten çekiliyor, disk hızla dönüyor"
     },
     {
-     "yazi": "Santral bu kesintileri sayar ve rakamı öyle anlar.",
-     "dayanak": "Pulse dialing: santral darbeleri sayar",
-     "sahne": "s3: telefon kablosu boyunca ilerleyen tık dalgaları, eski santral rafı (yazısız)"
+     "yazi": "Santral bu kesintileri sayıyor ve rakamı öyle anlıyor.",
+     "dayanak": "Pulse dialing: santral darbeleri çözer",
+     "sahne": "s3: kamera telefon kablosu boyunca kayıyor, eski santral rafı (yazısız), röleler tek tek tıkırdıyor"
     },
     {
-     "yazi": "Sıfır en uzun sürer, çünkü tam on kez tıklar.",
-     "dayanak": "Pulse dialing: 0 = 10 darbe",
-     "sahne": "s4: Kapsül sıfırı çevirip sabırsızca bekliyor, disk yavaş dönüyor"
+     "yazi": "Sıfır en uzun sürüyor, çünkü çoğu sistemde on kez kesiliyor.",
+     "dayanak": "Pulse dialing: 0 = 10 darbe (çoğu sistem)",
+     "sahne": "s4: Kapsül sıfırı çevirip sabırsızca parmaklarını masaya vuruyor, kamera yüzüne yaklaşıyor"
     }
    ]
   },
@@ -72,14 +74,9 @@
    "ad": "Bilmiyordun",
    "cumleler": [
     {
-     "yazi": "Üstelik ahizenin oturduğu tuşa hızla basarak bile arama yapılabilirdi.",
-     "dayanak": "Pulse dialing/switch-hook: çatal tuşuyla darbe gönderilebilir (doğrulanacak)",
-     "sahne": "s5: Kapsül ahizenin yuvasındaki tuşa ritimle basıyor, şaşkın-gururlu"
-    },
-    {
-     "yazi": "Yeter ki tıkları doğru sayıp araya kısa bir mola ver.",
-     "dayanak": "rakamlar arası duraklama gerekir (doğrulanacak)",
-     "sahne": "s6: Kapsül parmaklarıyla sayıyor, kaşlar çatık, konsantre"
+     "yazi": "Üstelik bazı telefonlarda ahize tuşuna sayarak basınca da aranıyor.",
+     "dayanak": "Pulse dialing: çatal tuşuyla ~10/sn basarak arama mümkün; bazı üreticiler engelledi; rakamlar arası duraklama gerekir",
+     "sahne": "s5: Kapsül ahizenin yuvasındaki tuşa ritimle basıyor, dudakları sayıyor, şaşkın-gururlu"
     }
    ]
   },
@@ -87,9 +84,9 @@
    "ad": "Espri",
    "cumleler": [
     {
-     "yazi": "Bir tık kaçırırsan da karşına bambaşka bir teyze çıkardı.",
+     "yazi": "Ben bir basış kaçırdım, karşıma bambaşka bir teyze çıktı.",
      "dayanak": "espri",
-     "sahne": "s7: Kapsül ahizeyi kulağına tutmuş, yüzü 'eyvah' diye buruşuyor, gülümseyerek kameraya bakıyor"
+     "sahne": "s6: Kapsül ahizeyi kulağına tutmuş, yüzü 'eyvah' diye buruşuyor, sonra gülerek kameraya bakıyor"
     }
    ]
   }
