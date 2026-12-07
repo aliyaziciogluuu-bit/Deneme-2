@@ -10,22 +10,22 @@
  "imza": "⚙️ EVDEKİ MAKİNE\nEvindeki aletin içini gör: nasıl çalışır, neden bozulur, nasıl tasarruf edilir. Yeni makineleri kaçırmamak için abone ol.",
  "beyan": "Kesit görselleri 3D olarak hazırlanmıştır; seslendirme yapay zekâ ile yapılmıştır. Çizimler ölçekli değildir, parçalar okunurluk için büyük gösterilmiştir.",
  "tur": "kisa",
- "iskelet": "c — mit–gerçek ('sudan değil buhardan anlar'); önceki em1: a — süreç",
- "baslik": "Su Isıtıcı Kaynayınca Nasıl Kendiliğinden Kapanır? ♨️",
+ "iskelet": "c — mit–gerçek ('sudan değil buhardan anlar'); önceki em1: a — süreç. 2. cümle: 'Ama … Araya biri girer.' açık döngü (em1: 'Nereden mi? Sonda.'); ara kanca: 'Dur, bitmedi.' (em1: soru kalıbı)",
+ "baslik": "Su Isıtıcı Neden Kendiliğinden Kapanır? ♨️",
  "kanca": [
   "KİM",
   "KAPATIYOR?"
  ],
  "uslup": "Curious, warm young male narrator, native Istanbul Turkish, revealing a surprising little secret to a friend, quick natural pace (about 2.6 words per second), a tiny suspense pause before the reveal in the first two lines, confident and friendly, not shouting.",
  "ilk_kare": "Blender kesiti: su ısıtıcının çeyrek kesiti, kaynayan su ve kabarcıklar, buhar kanaldan aşağı inerken tabandaki disk parlıyor; 0. karede yakın ve dolu. Kapak KİM / KAPATIYOR? üstteki boş alanda.",
- "kapsam": "Klasik (bimetal termostatlı) elektrikli su ısıtıcının otomatik kapanması: buhar kanaldan bimetal diske iner, iki metalin farklı genleşmesiyle disk şıklar ve devreyi keser; otomatik kapanma suyun kaynayıp bitmesini önler; gereken kadar su kaynatmak enerji tasarrufu sağlar. Elektronik termostatlı modeller kapsam dışı ('çoğu'). Rakam, marka, mucit adı, tamir/söküm tarifi yok. Kuru çalışma koruması ve kapak açık iddiası kaynak zayıf olduğu için yok.",
- "aciklama": "Su ısıtıcın kaynadığını çoğu zaman buhardan anlar: buhar bir kanaldan iki metalli küçük bir diske iner, disk şıklar ve elektriği keser. ♨️\nYalnızca gereken kadar su kaynatmak daha az enerji harcatır.\nÖnceki makine: Termos çayı nasıl sıcak tutar? 🫖\nElektrikli cihazın içini açma; arıza için yetkili servise başvur.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇",
+ "kapsam": "Klasik (bimetal termostatlı) elektrikli su ısıtıcının otomatik kapanması: buhar kanaldan bimetal diske iner, iki metalin farklı genleşmesiyle disk şıklar ve devreyi keser; otomatik kapanma suyun kaynayıp bitmesini önler; gereken kadar su kaynatmak enerji tasarrufu sağlar. Elektronik termostatlı modeller kapsam dışı ('klasik'). Rakam, marka, mucit adı, tamir/söküm tarifi yok. Kuru çalışma koruması ve kapak açık iddiası kaynak zayıf olduğu için yok.",
+ "aciklama": "Klasik su ısıtıcılar kaynadığını buhardan anlar: buhar bir kanaldan iki metalli küçük bir diske iner, disk şıklar ve elektriği keser. ♨️\nÖnceki makine: Termos çayı nasıl sıcak tutar? 🫖\nYalnızca gereken kadar su kaynatmak daha az enerji gerektirir; cihazının kılavuzundaki su seviyelerine uy.\nElektrikli cihazın içini açma; arıza için yetkili servise başvur.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇",
  "sabit_yorum": "Seninki kaynayınca hemen kapanıyor mu? ✅/❌👇",
  "etiketler": [
   "su ısıtıcı",
-  "kettle nasıl çalışır",
-  "su ısıtıcı nasıl kapanır",
+  "su ısıtıcı nasıl çalışır",
   "su ısıtıcı neden kapanır",
+  "su ısıtıcı kendiliğinden kapanır",
   "bimetal",
   "evdeki makine",
   "nasıl çalışır"
@@ -41,15 +41,15 @@
    "ad": "Kanca",
    "cumleler": [
     {
-     "yazi": "Çoğu su ısıtıcı, kaynadığını sudan değil buhardan anlar.",
-     "dayanak": "'steam whooshes down this tube, heats the thermostat, and makes it flip open' (ETS); 'heated through a pipe by the steam' (W); 'çoğu': ETS 'the simplest ones' bimetal, bazıları elektronik",
+     "yazi": "Klasik su ısıtıcılar, kaynadığını sudan değil buhardan anlar.",
+     "dayanak": "'steam whooshes down this tube, heats the thermostat, and makes it flip open' (ETS); 'heated through a pipe by the steam' (W); 'klasik': ETS 'the simplest ones' bimetal, bazıları elektronik",
      "sahne": "s1 (Blender): ısıtıcının kesiti, kaynayan su, buhar kanaldan aşağı akıyor (turuncu-beyaz), tabandaki disk parlıyor; kapak yazısı üstte",
      "sfx": []
     },
     {
-     "yazi": "Asıl iş, tabandaki küçük bir metal diskte.",
-     "dayanak": "'a bimetal disc ... snaps between two positions as steam from the boiling water pours over it' (ETS thermostats)",
-     "sahne": "s2 (Blender): tabana yakın plan, bimetal disk (iki renkli katman) vurgulu",
+     "yazi": "Ama buhar elektriği kendisi kesmez. Araya biri girer.",
+     "dayanak": "buhar termostatı ısıtır, termostat devreyi açar (ETS); açık döngü — cevap 3. cümlede",
+     "sahne": "s2 (Blender): buhar kanala giriyor, tabandaki parça karanlıkta (henüz gösterilmiyor)",
      "sfx": []
     }
    ]
@@ -58,9 +58,9 @@
    "ad": "Nasıl çalışır",
    "cumleler": [
     {
-     "yazi": "Nasıl mı? Buhar, kapağın altındaki kanaldan diske iner.",
-     "dayanak": "'steam whooshes down this tube, heats the thermostat' (ETS); 'heated through a pipe by the steam' (W)",
-     "sahne": "s3 (Blender): buhar okları kapak altından kanal boyunca diske iniyor",
+     "yazi": "Buhar, üstteki bir kanaldan aşağı, küçük bir diske iner.",
+     "dayanak": "'a steam vent and tube leading down from the top of the water chamber' (ETS); 'heated through a pipe by the steam' (W); 'bimetal disc' (ETS thermostats)",
+     "sahne": "s3 (Blender): buhar okları üstten kanal boyunca aşağı, tabandaki disk parlıyor",
      "sfx": []
     },
     {
@@ -70,7 +70,7 @@
      "sfx": []
     },
     {
-     "yazi": "Isınınca bir anda ters yöne şıklar ve devreyi keser.",
+     "yazi": "Dur, bitmedi. Isınınca şıklar ve elektriği keser.",
      "dayanak": "'makes it suddenly snap and flex in the opposite direction ... pushes a lever that trips the circuit, cuts off the electric current' (ETS)",
      "sahne": "s5 (Blender): disk ters yöne bükülmüş, kolu itmiş, düğme kalkmış; ısıtıcı teli turuncudan koyuya",
      "sfx": []
@@ -81,14 +81,14 @@
    "ad": "Neden ve kapanış",
    "cumleler": [
     {
-     "yazi": "Bu disk olmasaydı, su bitene kadar kaynamaya devam ederdi.",
-     "dayanak": "'preventing the water from boiling away and damaging the heating element' (W); erken ısıtıcılar: 'element might burn out' (ETS)",
+     "yazi": "Otomatik kapanma olmasa, su kaynayıp bitebilirdi.",
+     "dayanak": "'preventing the water from boiling away and damaging the heating element' (W Kettle); ETS: erken ısıtıcılarda eleman yanabilirdi",
      "sahne": "s6 (Blender): ısıtıcı neredeyse boş, buhar bulutu, ısıtıcı teli kızgın kırmızı (abartısız)",
      "sfx": []
     },
     {
-     "yazi": "Sadece gereken kadar su koyarsan, daha az enerji harcar.",
-     "dayanak": "'use no more water than you need and to make sure your kettle switches off as soon as it boils' (ETS)",
+     "yazi": "Yalnız gereken kadar su kaynatırsan, daha az enerji gider.",
+     "dayanak": "'use no more water than you need' (ETS)",
      "sahne": "s7 (Blender): az su seviyesiyle kesit, enerji okları küçük",
      "sfx": []
     },
