@@ -20,3 +20,6 @@
 - 08.12.2026 00:22 bilgi kontrolü tur 3 (kısaltılan cümleler): **ONAY** (9/9); öneriler uygulandı: c3 "Necmi kulaklarını kapatıyor; peki horoz ne yapıyor?", c6 "Bambaşka bir bilgi: …".
 - 08.12.2026 00:35 patron: 6 cümle yeniden seslendirildi (7/7 uygun, ses 24,4 sn); CC0 horoz ötüşü eklendi (Freesound #556913, sesler/efekt/freesound/horoz_otus.mp3, KAYNAK.md); ilk çekim s1b ötüş yakın planı (kz 1,6 → göz kapak yazısının altında), Necmi ikinci çekimde. hat + efekt + son_kontrol **GEÇTİ**, video 26,9 sn. → metin editörü tur 2 + KK kısa tekrar.
 - 08.12.2026 00:36 metin editörü tur 2: **ONAY** (kanca 8, anlatim 9, baslik 9, shorts 8).
+- 08.12.2026 00:37 kalite kontrol tur 2: **ONAY** (ses 8, gorsel 9, teknik 9).
+- 08.12.2026 00:38 puan: **86,5/100** (dogruluk 9, guvenlik 9, kanca 8, anlatim 9, baslik 9, shorts 8, ses 8, gorsel 9, teknik 9).
+- 08.12.2026 00:38 **TESLİM EDİLDİ**: teslim/z12-horoz-sagir/{horoz-sagir.mp4, yukleme.txt, sabit_yorum.txt, kapak.jpg} (cmp doğrulandı). Yayın tarihi kanal sahibi kararı bekliyor (öneri 19 Ara Cmt 16:00).

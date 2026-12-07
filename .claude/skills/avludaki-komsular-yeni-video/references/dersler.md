@@ -374,3 +374,13 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - **Art arda aynı bağlaç:** z11 c1 "…; ama…" + c2 "…, ama…" (iki denetçi de not etti). 2. cümle kalıbı "yaygın yanlış + ama" seçilince kanca cümlesinde "ama" kullanılmaz; c2 c1'in cevabını tekrar etmez, yeni bilgi getirir.
 - **Brifte "değmemeli" gibi şartlar çekim numarasıyla yazılır:** KK, durağan "yanlışı göster + ❌" karesini klip şartına takıp RET verdi. Brif: "4.2 çekim (klip) değmez; 4.1 durağan kare kasıtlı yanlış eylem + ❌".
 - **Shorts teslimi:** teslim.py uzun video (NN-konu) içindir; Zack Shorts elle teslim: teslim/<klasör>/{<ad>.mp4, yukleme.txt, sabit_yorum.txt, kapak.jpg}, cmp ile doğrula.
+
+## 8 Ara 2026 (z12 horoz, Necmi'nin ilk videosu)
+- **Başlık "neden X olmaz?" ise** kaynağın X'in olmadığını ölçüp ölçmediğini ve sebebi çözüp çözmediğini kaynak eşlemede ayrı satıra yaz; ölçmediyse başlık "… olur mu?" (bilgi kontrolü tur 1 RET).
+- **"Çünkü" yalnız kaynağın "kesin" dediği nedende**; "suggest/speculative" ise "Bir ipucu:" gibi yumuşat.
+- **Süre ve kelime seslendirmeden HEMEN sonra ölçülür:** ses/rapor.json toplamı + 0,15 + 0,2×(n−1) + 1,2 ≤ 26 sn ve her cümle ≤10 kelime; değilse klip/kurguya geçmeden metin kısaltılır (z12'de 29 sn → metin RET, ikinci tur).
+- **"…mu?" başlıkta ilk 20 sn içinde mini cevap cümlesi** ("yani cevap henüz tam bilinmiyor" da olur); 5–13 sn arası her cümle yeni bilgi ya da yeni soru taşır (bilgisiz karakter cümlesi yasak).
+- **İlk kare:** eylemi yapan hayvan küçük ve alt köşedeyse "ötüyor" okunmaz → yakın plan + kz ile göz kapak yazısının altına (s1b kz 1,6 ky 0).
+- **Gerçek hayvan sesi:** freesound.org bağlantılı (freesound.py ara/indir, yalnız CC0/CC BY); horoz_otus.mp3 kütüphaneye eklendi. Hayvan Shorts'unda ilk saniyeye gerçek ses.
+- **Tek cümle yeniden seslendirmede sınır 0:** rakam/yazım farkı ("decibeli") yüzünden uygun=False kalırsa tam mod (`seslendir_bulut.py <klasör>`) sınır 1 ile tamamlar.
+- **Metadata düzenlemesi (senaryo.json) videodan sonra yapılırsa son_kontrol "senaryodan yeni" KALDI verir** — onay dosyasındaki notları senaryo yerine onaylar/ dosyasına yaz.
