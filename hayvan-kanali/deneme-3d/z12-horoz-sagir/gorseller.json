@@ -1,0 +1,97 @@
+{
+ "not": "nano-banana-pro 2K, ref_adam + ref_karamel (horoz referanssız, sabit tarifle). 12 görsel. s1a = İLK KARE (öten horoz + kulaklarını kapatan Necmi, Necmi gözü y≈0,34, sol üçte bir boş). Yazısız iç kesitler: s4a (kulak zarı), s5a (kulak kasları), s6a (iç kulak tüy hücreleri), s7a (kuş/insan kulağı). İnce yapı (s4a,s5a,s6a) iki denemede olmazsa: s4b makro yakın plan / s6a-s7a için Blender yedeği (zack_tarzi.md 'Blender ile iç kesit'). 'bas' tahmini, görsel denetçi düzeltecek.",
+ "gorseller": [
+  {
+   "ad": "s1a",
+   "oran": "9:16",
+   "bas": [
+    0.68,
+    0.62,
+    0.55
+   ]
+  },
+  {
+   "ad": "s1b",
+   "oran": "9:16",
+   "bas": [
+    0.66,
+    0.27,
+    0.03
+   ]
+  },
+  {
+   "ad": "s2a",
+   "oran": "9:16",
+   "bas": [
+    0.53,
+    0.35,
+    0.04
+   ]
+  },
+  {
+   "ad": "s2b",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.55,
+    0.4
+   ]
+  },
+  {
+   "ad": "s3a",
+   "oran": "9:16",
+   "bas": [
+    0.46,
+    0.3,
+    0.2
+   ]
+  },
+  {
+   "ad": "s4a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s4b",
+   "oran": "9:16",
+   "bas": [
+    0.71,
+    0.47,
+    0.0
+   ]
+  },
+  {
+   "ad": "s5a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s5b",
+   "oran": "9:16",
+   "bas": [
+    0.55,
+    0.27,
+    0.19
+   ]
+  },
+  {
+   "ad": "s6a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s7a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s7b",
+   "oran": "9:16",
+   "bas": [
+    0.52,
+    0.41,
+    0.33
+   ]
+  }
+ ]
+}

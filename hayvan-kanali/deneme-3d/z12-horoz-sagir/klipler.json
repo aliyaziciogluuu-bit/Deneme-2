@@ -1,0 +1,49 @@
+{
+ "model": "kling",
+ "bitis": "ayni",
+ "not": "7 klip (14 çekimin 9'u; s3a ve s5b klibi iki çekimde farklı kt aralıklarıyla kullanılır: önce python3 klip_bol.py). Bitiş = başlangıç görseli. 5 çekim durağan + yakınlaşma (s2a, s4a, s5a, s6a, s7a). Uyarı ya da dokunma gerektiren klip yok (el kulak üstünde: s1a, s3a; ele/kulağa dokunma şartı yok, ama s3a'da elin horoza değmemesi şart: klip incelemesinde bak).",
+ "klipler": [
+  {
+   "ad": "s1a",
+   "gorsel": "s1a",
+   "sure": 5,
+   "istem": "Sudden fast motion in the first second: the rooster snaps its head forward and crows, beak wide open, neck feathers ruffling, the man behind it flinches, shoulders jump up and his hands press harder on his ears; quick slight camera push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the rooster keeps exactly the same look (chestnut-red and black plumage, golden neck feathers, red comb and wattles, amber eye, two legs), the man and the dog keep exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no text."
+  },
+  {
+   "ad": "s1b",
+   "gorsel": "s1b",
+   "sure": 5,
+   "istem": "Sudden motion: the rooster throws its head up and crows, beak opening wide and closing, throat vibrating, neck feathers ruffling; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the rooster keeps exactly the same look (chestnut-red and black plumage, golden neck feathers, red comb and wattles, amber eye, two legs), no new animals or people appear, no morphing, no extra limbs, no blood, no text."
+  },
+  {
+   "ad": "s2b",
+   "gorsel": "s2b",
+   "sure": 5,
+   "istem": "The dog tilts its head to the other side with a puzzled look, the man blinks and raises his eyebrows higher; slow push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the rooster keeps exactly the same look (chestnut-red and black plumage, golden neck feathers, red comb and wattles, amber eye, two legs), the man and the dog keep exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no text."
+  },
+  {
+   "ad": "s3a",
+   "gorsel": "s3a",
+   "sure": 5,
+   "istem": "The rooster crows, the man presses his ears tight with eyes squeezed, then after a moment lowers his hands, opens his eyes and smiles in amazement, the dog stays calm; the hands come down slowly and never touch the rooster; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the rooster keeps exactly the same look (chestnut-red and black plumage, golden neck feathers, red comb and wattles, amber eye, two legs), the man and the dog keep exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no text."
+  },
+  {
+   "ad": "s4b",
+   "gorsel": "s4b",
+   "sure": 5,
+   "istem": "The rooster's beak slowly opens wider, the small feathers around its ear shift slightly with the jaw movement, then the beak closes; static macro camera, tiny slow push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the rooster keeps exactly the same look (chestnut-red and black plumage, golden neck feathers, red comb and wattles, amber eye, two legs), no new animals or people appear, no morphing, no extra limbs, no blood, no text."
+  },
+  {
+   "ad": "s5b",
+   "gorsel": "s5b",
+   "sure": 5,
+   "istem": "The man tilts his head slowly to the other side, then his eyes widen and his eyebrows rise in amazement; the dog looks up at him; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the rooster keeps exactly the same look (chestnut-red and black plumage, golden neck feathers, red comb and wattles, amber eye, two legs), the man and the dog keep exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no text."
+  },
+  {
+   "ad": "s7b",
+   "gorsel": "s7b",
+   "sure": 5,
+   "istem": "The man tilts his head slightly more with a thoughtful amazed look, his hand stays under his chin; the dog tilts its head further and gives one short bark, ears perked; the rooster stays calm behind the wire; then the pose returns exactly to the starting pose. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the rooster keeps exactly the same look (chestnut-red and black plumage, golden neck feathers, red comb and wattles, amber eye, two legs), the man and the dog keep exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no text."
+  }
+ ]
+}
