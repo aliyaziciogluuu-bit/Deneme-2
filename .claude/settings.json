@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo \"Şu an (İstanbul): $(TZ=Europe/Istanbul date '+%d.%m.%Y %H:%M'). Cevabın ilk satırına bu tarih ve saati yaz.\""
+          }
+        ]
+      }
+    ]
+  }
+}
