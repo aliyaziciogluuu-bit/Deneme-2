@@ -57,6 +57,12 @@ Kanal sahibi onayı gereken:
 Elenenler: yabancı viral konuları Türkçeleştirme, "en zehirli 5" listeleri, 14 gün sonra yeniden üretim, Reels/TikTok (beklemede).
 - (7 Ara, kanal yöneticisi) **Zack tutma karnesi:** her Zack Shorts için 24 ve 72 saatte izlemeye devam % ve ortalama izleme % tek tabloda (iskelet, konu kovası, kanca türüyle). Hangi iskeletin %60'ı geçtiğini veriyle görmek; çeşitlilik kuralları sonuca göre sertleşir. Maliyet 0.
 
+- **07.12.2026 23:23 – "YouTube kanalları stratejisi" oturumundan rakip analizi** (tam rapor: https://claude.ai/artifact/Rmf3pjLMoJ2gFneWqEWoMS). Patron değerlendirmesi:
+  - Zaten kuralımız: kova ≤2/5 (zack_tarzi 5), "Neden mi?" ara kancası (zack_tarzi 4), aylık derleme (büyüme fikri 2), kaynak farkı. Yeni iş yok.
+  - ÇELİŞİYOR: "Sakın …!" sabit alt seri → zack_tarzi 6 "doldurmalı seri şablonu yok" kuralıyla ters. Kanal sahibine sorulmadan değişmez.
+  - Yeni, kanal sahibine sunulacak: (a) adı olan deney kobayı karakter (Karamel dışında, Arnold modeli); (b) sıklık: tutarsa haftada 3, oranlar iyiyse günde 1 (bütçe ≈4,5 $/Shorts → ayda ≈60–135 $); (c) Karamel ayrı kanal açılışını Avlu istikrarlı 1.500+ izlenme alana dek erteleme.
+  - Veri notu: Beluga abone artışı 0 (format yoruluyor) → Beluga katmanını tek başına büyütmeyelim.
+
 ## Onaylanan
 - (6 Ara, Evdeki Makine oturumundan) **Blender ile iç kesit (0 $):** bulut ortamında `pip install bpy` (Blender 5.3) çalışıyor, ekransız render ≈41 sn/kare (720×1280). Flux'un yapamadığı basit iç kesitler (kene ağzı, dil kancası, kıymık/iğne) ve 3D sayı/grafik kartları için sade 'eğitim modeli' kesiti; Karamel ve adam yine yapay zekâ. Artı: şekil/sayı birebir doğru, yazısız, ücretsiz. Eksi: model kurmak emek, hareketli çekim yavaş (durağan kare + yakınlaşma). Ayrıntı: `evdeki-makine` dalı `evdeki-makine/araclar/blender/BLENDER.md`. Not: o dalda ortak hat.py önek listesine 'evdeki-makine/' eklendi (dallar birleşirken dikkat). **Kanal sahibi onayı (6 Ara): "notlara ekle, gerekince kullanalım".**
 
