@@ -4,5 +4,5 @@ Her harcamadan önce maliyet söylenir ve açık "evet/başla" alınır.
 
 | Tarih | İş | Tutar ($) | Onay |
 |---|---|---|---|
-| 6 Ara | em1 termos: Gemini TTS seslendirme (Replicate, 3 sahne + 9 tek cümle tekrar) | ≈0,1 (tahmin; kesin tutar Replicate panelinde) | kanal sahibi "Başla" |
+| 6 Ara | em1 termos: Gemini TTS seslendirme (Replicate, 28 çağrı, toplam ≈3.500 ses çıktı belirteci) | ≈0,04–0,1 (tahmin; Replicate dakika/belirteç fiyatı panelden teyit edilmeli) | kanal sahibi "Başla" |
 | 6 Ara | em1 termos: Blender görselleri, CC0 efektler | 0 | — |
