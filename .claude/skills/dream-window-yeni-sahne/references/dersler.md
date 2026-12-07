@@ -120,3 +120,7 @@ Kuzey ışığı klibinin çokgeninin üst kenarını yatay çizgi olarak (y=34)
 ## Biçim değişince her yeri tara (8 saate çevirme, Kasım 2026)
 
 18 video 3 saatten 8 saate çevrildiğinde takvimde POV Shorts günlerinde 17 not hâlâ "… 3 saatlik videosunu seç" diyordu; kanal yöneticisi yakaladı. Ders: bir sahnenin süresi ya da biçimi değişince aynı turda `kanal/takvim.json` notlarını, küçük resim etiketini (`sure_etiket`), `baslik_4k.json`'u, çevirileri ve `PC_YUKLEME.md`'yi tara. Ses kontrolünde ekleme noktasının yanında aynı uzunlukta ekleme dışı bir pencereyi de ölç; böylece ekleme çukuru ile kaynak sesin doğal sessizliği ayrılır (21'deki 5–10 dB'lik inişler ateş kaynağının kendisindendi).
+
+## Bir Shorts yazısı düzelince hepsini tara (30 İstanbul kafe, Aralık 2026)
+
+Shorts 1'deki "Fireplace" yazısı "Wood Stove" diye düzeltildi. Shorts 2'nin "the stove is warm" yazısına ise kimse bakmadı, oysa o yakın kadrajda soba hiç görünmüyordu. İki denetçi de RET verdi. Bu, 21 Paris'teki hatanın ikinci kez yaşanması. Ders: `sahne.json` > `shorts*` > `alt` yazılarını yan yana koy. Her öğeyi o Shorts'un 1. ve 24. sn karesinde işaretle. Yakın kadrajda (`yakin` ≥1,4) kenardaki öğeler kaybolur. Yazı değişince `shorts*_yukleme.txt` açıklamasını aynı turda eşitle. Kontrol listesine (SKILL.md, adım 4) eklendi.

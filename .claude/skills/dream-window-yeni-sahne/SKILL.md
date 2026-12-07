@@ -155,6 +155,7 @@ Ofise göndermeden önce şunları kendin doğrula:
 - Görsel kontrol:
   - Shorts'lardan 1. ve 24. saniyede kare çıkarıp bak.
   - Yazı okunuyor mu, ateş doğru yerde mi, kadraj güzel bir yerden açılıyor mu?
+  - Her Shorts'un `alt` yazısındaki her öğe (soba, tramvay, kule…) o Shorts'un 1. ya da 24. saniye karesinde görünüyor mu? Bir Shorts'un yazısı düzelince öbürünü de aynı turda kontrol et (21 ve 30'da iki kez kaçtı).
   - Shorts'ta ilk saniye izleyiciyi tutar; en etkileyici kareyle (genelde karlı/yağmurlu pencere) başlamalı.
 
 ## 5) Ofis – kim ne yapar, onay zinciri
