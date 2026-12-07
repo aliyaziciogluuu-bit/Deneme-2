@@ -62,6 +62,7 @@ Uzun işler arka planda, ≥1 saat süre sınırıyla. Kesilirse Replicate'teki 
 6–7 görsel × 2 aday ≈ 1,5–2 $ (nano-pro) · 6–8 Kling klibi ≈ 2–3 $ (bazı çekimler durağan görsel + yakınlaşma) · ses ≈ 0,1 $ → **≈ 4–5 $**. Uzun video ≈ 10–15 $ (çoğu çekim durağan kesit + yakınlaşma; klip yalnız kilit anlarda). Kesin rakam üretimden önce kanal sahibine söylenir.
 
 ## Blender ile üretim (em1'den, 6 Ara — varsayılan yol)
+- **Ortam (kanal sahibi kararı, 7 Ara):** cihaz evde nerede kullanılıyorsa sahne orası — mutfak aletleri mutfak tezgâhı, çamaşır makinesi banyo, kombi/petek salon ya da balkon, çift cam pencere. Koyu, lacivert tonlu, sade; cihaz öne çıkar. Dış görünüş yapay zekâ 3D (TRELLIS) + iç kesit Blender, ikisi aynı silüetle.
 1. **Kaynak önce:** konu seçilince kaynak arşivcisi açılabilen sitelerden (Wikipedia, Explain That Stuff…) alıntıları toplar; senaryo yalnız bulunan alıntılarla yazılır.
 2. **Sahne betiği:** `evdeki-makine/araclar/blender/` altında cihaz başına bir betik (örnek `termos_sahne.py`: sahne adına göre kamera, ok, parçacık, renk, açık/kapalı parça). Profil döndürme (270° çeyrek kesit), oklar emisyonlu silindir+koni, sıvı rengi sıcak turuncu / soğuk mavi; çay üstündeki oklar sarı-beyaz. Havada duran parça yok.
 3. **Önizleme** 270×480/16 örnek (≈5 sn/sahne) → bak → **son** 1215×2160/80 örnek (≈6–7 sn başka iş yokken ≈4 dk, TTS/Whisper ile çakışınca ≈7 dk). Arka planda sırayla.

@@ -17,7 +17,7 @@ Avludaki Komşular ve Zaman Kapsülü'nden **tamamen ayrı**: aynı video iki ka
 - Üretim adımları: `.claude/skills/evdeki-makine-yeni-video/SKILL.md`
 
 ## Kimlik
-- **Görünüm:** temiz 3D ürün görselleştirmesi. Cihazın kabuğu yarı saydam ya da kesik, iç parçalar renk kodlu: sıcak = turuncu, soğuk = mavi, su = açık mavi, hava/gaz = beyaz duman. Düz koyu lacivert stüdyo fonu (banner'la aynı dil). İnsan karakter yok; gerekirse yalnız el ("hand only, nothing above the wrist").
+- **Görünüm:** temiz 3D ürün görselleştirmesi. Cihazın kabuğu yarı saydam ya da kesik, iç parçalar renk kodlu: sıcak = turuncu, soğuk = mavi, su = açık mavi, hava/gaz = beyaz duman. Ortam: cihaz evde nerede kullanılıyorsa orası (kanal sahibi kararı, 7 Ara) — mutfak aletleri mutfak tezgâhında, çamaşır makinesi banyoda, kombi ve petek salonda ya da balkonda, çift cam pencerede. Ortam koyu, lacivert tonlu ve sade; cihaz her zaman öne çıkar. İnsan karakter yok; gerekirse yalnız el ("hand only, nothing above the wrist").
 - **Renkler:** lacivert + turuncu (logo, banner, kapak yazısı vurgusu).
 - **Ses:** Puck; meraklı, sakin-heyecanlı "bilen komşu". Shorts ×1,08–1,12 hızlandırma denenir (ZK ×1,12).
 - **Süre:** Shorts 22–30 sn (6–7 cümle) · uzun 7–10 dk.

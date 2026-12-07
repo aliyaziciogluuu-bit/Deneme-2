@@ -10,7 +10,7 @@ Durum: taslak. **Kanal adı kesin: "Evdeki Makine"** (6 Ara). Kanal boş (yalnı
 - **Yüzsüz:** kimse görünmez; anlatıcı yapay zekâ sesi, görüntü 3D kesit.
 
 ## 2. Görsel tarz (üretim gerçekçiliği)
-- **Görünüm:** temiz 3D ürün görselleştirmesi; cihazın dış kabuğu yarı saydam/kesik, iç parçalar renk kodlu (sıcak = turuncu, soğuk = mavi, su = açık mavi, gaz/hava = beyaz duman). Düz tek renk stüdyo fonu.
+- **Görünüm:** temiz 3D ürün görselleştirmesi; cihazın dış kabuğu yarı saydam/kesik, iç parçalar renk kodlu (sıcak = turuncu, soğuk = mavi, su = açık mavi, gaz/hava = beyaz duman). Ortam: cihaz evde nerede kullanılıyorsa orası (kanal sahibi kararı, 7 Ara) — mutfak aletleri mutfak tezgâhında, çamaşır makinesi banyoda, kombi ve petek salonda ya da balkonda, çift cam pencerede. Ortam koyu, lacivert tonlu ve sade; cihaz her zaman öne çıkar.
 - **Kural:** yapay zekâ karmaşık iç yapıyı yanlış çizer → (a) basit nesnelerle başla, (b) karmaşık cihazı tek bir parçaya böl ("kombinin içi" değil, önce "genleşme tankı"), (c) ok, etiket, akış çizgisi kurguda eklenir (yapay zekâya yazı yazdırılmaz), (d) iki denemede doğru kesit çıkmazsa sade şema/makro yakın plan.
 - **Jenerik cihaz:** marka, logo, model adı, kılavuz görseli yok. Görselde yazı yok.
 - Örnek iç kesit: `hayvan-kanali/deneme-3d/z11-donan-el-kar` (s3a).
