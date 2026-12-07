@@ -180,14 +180,29 @@ def kesit_uygula(nesneler, x=0.0):
     return k
 
 
-def damlalar(y, adet, zmin, zmax, rmin, rmax, yon=-1, ad="damla", xmax=None):
-    n = []
+def su_bugu_m():
+    m = bpy.data.materials.new("su_bugu"); m.use_nodes = True; nt = m.node_tree; b = nt.nodes["Principled BSDF"]
+    lw = nt.nodes.new("ShaderNodeLayerWeight"); lw.inputs["Blend"].default_value = 0.6
+    cr = nt.nodes.new("ShaderNodeValToRGB"); cr.color_ramp.elements[0].color = (0.3, 0.34, 0.42, 1); cr.color_ramp.elements[1].color = (0.04, 0.05, 0.08, 1); cr.color_ramp.elements[1].position = 0.75
+    nt.links.new(lw.outputs["Facing"], cr.inputs[0]); nt.links.new(cr.outputs[0], b.inputs["Base Color"])
+    b.inputs["Roughness"].default_value = 0.12; b.inputs["Coat Weight"].default_value = 1.0; b.inputs["Coat Roughness"].default_value = 0.02
+    if "Specular IOR Level" in b.inputs: b.inputs["Specular IOR Level"].default_value = 0.9
+    return m
+
+
+def damlalar(y, adet, zmin, zmax, rmin, rmax, yon=-1, ad="damla", xmax=None, mat=None, cakisma=False):
+    n = []; izgara = {}
     for _ in range(adet):
         z = zmin + (zmax - zmin) * (random.random() ** 1.15)  # alt kenarda yığılma azaltıldı
         r = random.uniform(rmin, rmax) * (1.25 if z < zmin + 0.2 * (zmax - zmin) else 1.0)
         zs = random.uniform(1.8, 2.6) if random.random() < 0.05 and r > (rmin + rmax) / 2 else 1.0  # birkaç akan damla
-        n.append(((random.uniform(-PW / 2 + 0.06, PW / 2 - 0.06 if xmax is None else xmax), y + yon * r * 0.5, z), r, zs))
-    return kure_bulutu(ad, n, su_m, yolc=0.45, buyume=True)
+        x = random.uniform(-PW / 2 + 0.06, PW / 2 - 0.06 if xmax is None else xmax)
+        if cakisma:  # em3 2. RET: üst üste binen damlalar çift halka yapıyordu → değmeyenler kalır
+            hx, hz = int(x / 0.03), int(z / 0.03); yakin = [q for i in (-1, 0, 1) for j in (-1, 0, 1) for q in izgara.get((hx + i, hz + j), [])]
+            if any((x - qx) ** 2 + (z - qz) ** 2 < (r * zs + qr + 0.002) ** 2 for qx, qz, qr in yakin): continue
+            izgara.setdefault((hx, hz), []).append((x, z, r * zs))
+        n.append(((x, y + yon * r * 0.5, z), r, zs))
+    return kure_bulutu(ad, n, mat or su_m, yolc=0.45, buyume=True)
 
 
 def isik(k, h, g, b, r=(1, 1, 1)):
@@ -313,7 +328,15 @@ else:
         rp.visible_camera = False; rp.visible_diffuse = False; rp.visible_shadow = False
     if SAHNE in ("b1", "b6"):
         bz = kutu("bugu", (0, YI - 0.0004, ZC), (PW, 0.001, PH), buzlu("bugu_m", yogun=1.0))
-        dm = damlalar(YI, 1800, ZC - PH / 2 + 0.05, ZC + PH / 2 - 0.2, 0.004, 0.013, -1)
+        dm = damlalar(YI, 1250, ZC - PH / 2 + 0.05, ZC + PH / 2 - 0.2, 0.004, 0.013, -1, mat=su_bugu_m(), cakisma=True)
+        # her damlada küçük parlak yansıma: yalnız damlaları aydınlatan nokta ışık (ışık bağlama), camda disk yapmaz
+        dk = bpy.data.collections.new("damla_k"); sc.collection.children.link(dk); dk.objects.link(dm)
+        bpy.ops.object.light_add(type="POINT", location=(0.9, -1.6, 1.9)); pp = bpy.context.object; pp.data.energy = 150; pp.data.shadow_soft_size = 0.02
+        pp.data.color = (1.0, 0.92, 0.82); pp.visible_camera = False
+        try:
+            pp.light_linking.receiver_collection = dk
+        except Exception:
+            pass
         if SAHNE == "b1":
             perde_m = malzeme("perde", (0.03, 0.05, 0.14), puruz=0.85)
             for sx in (-1, 1):
