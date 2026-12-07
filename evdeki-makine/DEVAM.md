@@ -70,3 +70,6 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 ## em3 çift cam TESLİM (7 Ara 23:17)
 - videolar/em3-cift-cam/em3_cift_cam.mp4 (28,4 sn). Görsel denetçi KABUL (3. tur), kalite kontrol ONAY (2. tur), metin + bilgi ONAY. Ayrıntı: kanal/onaylar/em3-cift-cam.md.
 - Sırada: kanal sahibinin önerisiyle arama odaklı konu ("Çamaşır makinesi su almıyor" türü) araştırması; büyük kanal düzeni (bir tam animasyon → uzun video + birkaç Shorts).
+
+## Strateji oturumundan öneri (7 Ara 23:23, öneri — karar kanal sahibinin)
+- Rapor: https://claude.ai/artifact/Rmf3pjLMoJ2gFneWqEWoMS. Özet: Türkçede 3D kesit rakibi yok; başlık = Türkçe arama cümlesi; bir model → uzun video + 3–5 Shorts; kış nedeniyle em3'ten sonra KOMBİ öncelikli; kısa "X nedir?" Shorts denemesi; yerel konular (duvar tipi kombi, petek, güneş enerjisi tankı, çay makinesi); gelir modelini erken planla. Gaz/elektrikte tamir tarifi yok kuralı aynen.
