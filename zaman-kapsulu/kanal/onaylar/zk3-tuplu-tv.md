@@ -16,3 +16,4 @@
 - Önceki iki videodan farkı: iskelet b (nostalji neden), ZK4'ün (a) ardından; Kapsül gururlu/espri (babaların avucu).
 ## 7 Ara — Kapak: A seçildi (görsel denetçi 3 tur, yazı saça değmesin diye 94 px); KABUL. Açıklamaya 'Önceki kapsül' (ZK4) ve sabit yorum eklendi, metin editörü ONAY. Yayın: 7 Ara 19:00.
 - 7 Ara: kanal sahibi 19:00'a planladı (yayın sırası: ZK4 5 Ara → ZK3 7 Ara → ZK2 → ZK5 → ZK1).
+- 7 Ara: ZK3 yayında, sabit yorum eklendi (kanal sahibi).
