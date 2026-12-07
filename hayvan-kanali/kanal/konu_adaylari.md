@@ -98,3 +98,12 @@ Kalıp: beden + herkesin yaptığı küçük hareket + "sakın yapma" (hapşır�
 | 5 | Telefonu yastık altında şarj etme | 29 | YASTIK ALTINDA / ŞARJ ETME! | çok güçlü (gençlerin ~yarısı yatakta şarj ediyor) | itfaiye uyarıları viral (NYPD 2015, Newton 2017) | itfaiye açıklamaları — resmî tek kaynak zayıf | kusursuz telefonda olasılık düşük |
 
 Öneri sırası: sivilce → boyun → lens → göz ovma (hepsi genç + beden kalıbı). Donan el (kış) araya mevsim için girer.
+
+## 7 Aralık 2026 – haftalık kontrol (z12 adayları)
+| # | Konu | Tür | Kanca | Not |
+|---|---|---|---|---|
+| 1 | Horoz kendi sesinden neden sağır olmaz | süreç | HOROZ NEDEN / SAĞIR OLMAZ? | A serisi; benzer Shorts 1,4 M |
+| 2 | Mikrodalgada aşırı ısınan su fışkırabilir | süreç | MİKRODALGADA SU / FIŞKIRABİLİR! | 2,6 M ikincil; FDA, McGill |
+| 3 | Donup dirilen kurbağa | süreç | KASKATI DONUYOR / SONRA DİRİLİYOR | B serisi; tür Kuzey Amerika |
+
+Öneri: 1 (horoz). Not: bu turda web taraması çalışmadı; adaylar önceki taramalardan.
