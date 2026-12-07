@@ -38,7 +38,7 @@
      ]
     },
     {
-     "yazi": "Peki basınç neden düşüyor? Önce içine bak.",
+     "yazi": "Peki basınç neden düşüyor? Önce içine bakalım.",
      "dayanak": "açık döngü (cevap 6. cümlede)",
      "sahne": "k1 yakın: kombinin içi açılır",
      "sfx": [
@@ -113,7 +113,7 @@
      ]
     },
     {
-     "yazi": "Başka nedenler de olabilir. Nedenini yetkili servis bulur.",
+     "yazi": "Başka nedenler de olabilir. Sebebini yetkili servis bulur.",
      "dayanak": "bilgi kontrol tur 1: tek neden izlenimi verme; tesisat kırmızı çizgisi: tamir tarifi yok, yetkili servis",
      "sahne": "k6: kombi bütün, kapak kapanır (kapanış imzası)",
      "sfx": []
