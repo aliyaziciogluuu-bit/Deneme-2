@@ -2,8 +2,8 @@
  "000": {
   "yazi": "Ölçülen horoz ötüşü yüz otuz desibeli aştı.",
   "duyulan": "Ölçülen horoz ötüşü 130 dB'li aştı.",
-  "hata": 1,
-  "sure": 3.48,
+  "hata": 0,
+  "sure": 3.18,
   "uygun": true,
   "tek_basina": true
  },

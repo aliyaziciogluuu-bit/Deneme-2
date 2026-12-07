@@ -384,3 +384,5 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - **Gerçek hayvan sesi:** freesound.org bağlantılı (freesound.py ara/indir, yalnız CC0/CC BY); horoz_otus.mp3 kütüphaneye eklendi. Hayvan Shorts'unda ilk saniyeye gerçek ses.
 - **Tek cümle yeniden seslendirmede sınır 0:** rakam/yazım farkı ("decibeli") yüzünden uygun=False kalırsa tam mod (`seslendir_bulut.py <klasör>`) sınır 1 ile tamamlar.
 - **Metadata düzenlemesi (senaryo.json) videodan sonra yapılırsa son_kontrol "senaryodan yeni" KALDI verir** — onay dosyasındaki notları senaryo yerine onaylar/ dosyasına yaz.
+- (08.12.2026 01:20, z12) Anlatımın altındaki gerçek hayvan sesi (ötüş) ilk anahtar kelimeyi maskeliyor ("horoz" → "poroz"). Açılış efekti ilk 1–2 kelimeyle bitsin (≈0,75 sn) ya da anahtar kelime efektten sonra gelsin. Temiz wav'ın geçmesi yetmez; karışımın son kontrolü belirleyici. Sınırda geçen cümle için son kontrolü iki kez çalıştır.
+- (08.12.2026 01:20, z12) Döngü: son alt çekim ilk karenin aynı klibi + aynı kadraj (kz/kx/ky) olursa video başa sardığında kesintisiz görünür; ücretsiz, cekimler.json'a üçüncü alt çekim olarak eklenir.
