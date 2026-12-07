@@ -1,47 +1,51 @@
 {
  "000": {
-  "yazi": "Ölçülen bir horozun kulağının yakınında, ötüş yüz otuz desibeli aştı.",
-  "duyulan": "ölçülen bir horozun kulağının yakınında ötüş 130 decibeli aştı.",
+  "yazi": "Ölçülen horozun ötüşü, kulak yanında yüz otuz desibeli aştı.",
+  "duyulan": "ölçülen horozun ötüşü kulak yanında 130 decibeli aştı.",
   "hata": 1,
-  "sure": 4.38,
-  "uygun": true
+  "sure": 4.12,
+  "uygun": true,
+  "tek_basina": true
  },
  "001": {
-  "yazi": "Yine de horoz ötmeye devam ediyor; bilim insanları cevabı kafasının içinde arıyor.",
-  "duyulan": "Yine de horoz ötmeye devam ediyor. Bilim insanları cevabı kafasının içinde arıyor.",
+  "yazi": "Yine de ötüyor; cevap kafatasının içinde aranıyor.",
+  "duyulan": "Yine de ötüyor, cevap kafatasının içinde aranıyor.",
   "hata": 0,
-  "sure": 4.36,
-  "uygun": true
+  "sure": 3.4,
+  "uygun": true,
+  "tek_basina": true
  },
  "002": {
-  "yazi": "Necmi yakından duyunca kulaklarını kapatıyor.",
-  "duyulan": "Necmi yakından duyunca kulaklarını kapatıyor.",
+  "yazi": "Necmi kulaklarını kapatıyor; peki horoz ne yapıyor?",
+  "duyulan": "Necmi kulaklarını kapatıyor, peki horoz ne yapıyor?",
   "hata": 0,
-  "sure": 2.22,
-  "uygun": true
+  "sure": 2.74,
+  "uygun": true,
+  "tek_basina": true
  },
  "003": {
-  "yazi": "Bir ipucu var: gaga açılınca horozun kulak zarı gevşiyor.",
-  "duyulan": "Bir ipucu var. Gaga açılınca horozun kulak zarı gevşiyor.",
+  "yazi": "Bir ipucu: gaga açılınca horozun kulak zarı gevşiyor.",
+  "duyulan": "Bir ipucu gaga açılınca horozun kulak zarı gevşiyor.",
   "hata": 0,
-  "sure": 4.24,
+  "sure": 3.24,
   "uygun": true,
   "tek_basina": true
  },
  "004": {
-  "yazi": "Ama bu sesi yalnızca az kısıyor; tam koruma henüz çözülmüş değil.",
-  "duyulan": "Ama bu sesi yalnızca az kısıyor. Tam koruma henüz çözülmüş değil.",
+  "yazi": "Ama bu sesi az kısıyor; yani cevap henüz tam bilinmiyor.",
+  "duyulan": "Ama bu sesi az kısıyor. Yani cevap henüz tam bilinmiyor.",
   "hata": 0,
-  "sure": 4.46,
+  "sure": 4.08,
   "uygun": true,
   "tek_basina": true
  },
  "005": {
-  "yazi": "Ayrı bir bilgi daha: kuşlarda hasar gören işitme hücreleri yeniden üretilebiliyor.",
-  "duyulan": "Ayrı bir bilgi daha, kuşlarda hasar gören işitme hücreleri yeniden üretilebiliyor.",
+  "yazi": "Bambaşka bir bilgi: kuşlarda hasarlı işitme hücreleri yenilenebiliyor.",
+  "duyulan": "Bambaşka bir bilgi. Kuşlarda hasarlı işitme hücreleri yenilenebiliyor.",
   "hata": 0,
-  "sure": 4.26,
-  "uygun": true
+  "sure": 4.2,
+  "uygun": true,
+  "tek_basina": true
  },
  "006": {
   "yazi": "İnsan kulağı bu hücreleri büyük ölçüde yenileyemiyor.",

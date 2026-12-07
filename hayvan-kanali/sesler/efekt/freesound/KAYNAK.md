@@ -50,3 +50,4 @@
 - mesgul_tr.mp3 ← kanalın kendi sentezi (ffmpeg, 450 Hz 0,5 sn aç/kapa; Türkiye meşgul tonu biçimi), telifsiz (5 Ara, ZK2)
 - tv_karlanma.mp3 ← kanalın kendi sentezi (ffmpeg beyaz gürültü, 300–6000 Hz), telifsiz (ZK3)
 - citirti.mp3 ← Freesound #467198 (ThunderQuads, "Popping Knuckles.wav"), CC0 1.0, https://freesound.org/s/467198/ (z10 boyun)
+- horoz_otus.mp3 ← Freesound #556913 (pooky1, 'Rooster Crowing'), CC0 1.0, https://freesound.org/s/556913/ (8 Ara 2026, 2,05–4,55 sn kesit)

@@ -1,7 +1,7 @@
-000 fark=0 | Ölçülen bir horozun kulağının yakınında, ötüş yüz otuz desibeli aştı. || Ölçülen bir horozun kulağının yakınında ötüş 130 desibeli aştı.
-001 fark=0 | Yine de horoz ötmeye devam ediyor; bilim insanları cevabı kafasının içinde arıyor. || Yine de horoz ötmeye devam ediyor. Bilim insanları cevabı kafasının içinde arıyor.
-002 fark=0 | Necmi yakından duyunca kulaklarını kapatıyor. || Necmi yakından duyunca kulaklarını kapatıyor.
-003 fark=0 | Bir ipucu var: gaga açılınca horozun kulak zarı gevşiyor. || Bir ipucu var. Gaga açılınca horozun kulak zarı gevşiyor.
-004 fark=0 | Ama bu sesi yalnızca az kısıyor; tam koruma henüz çözülmüş değil. || Ama bu sesi yalnızca az kısıyor. Tam koruma henüz çözülmüş değil.
-005 fark=0 | Ayrı bir bilgi daha: kuşlarda hasar gören işitme hücreleri yeniden üretilebiliyor. || Ayrı bir bilgi daha, kuşlarda hasar gören işitme hücreleri yeniden üretilebiliyor.
+000 fark=1 | Ölçülen horozun ötüşü, kulak yanında yüz otuz desibeli aştı. || Ölçülen horozun ötüşü kulak yanında 130 decibeli aştı. || large-v3: Ölçülen horozun ötüşü kulak yanında 130 desibeli aştı.
+001 fark=0 | Yine de ötüyor; cevap kafatasının içinde aranıyor. || Yine de ötüyor. Cevap kafatasının içinde aranıyor.
+002 fark=0 | Necmi kulaklarını kapatıyor; peki horoz ne yapıyor? || Necmi kulaklarını kapatıyor, peki horoz ne yapıyor?
+003 fark=0 | Bir ipucu: gaga açılınca horozun kulak zarı gevşiyor. || Bir ipucu gaga açılınca horozun kulak zarı gevşiyor.
+004 fark=0 | Ama bu sesi az kısıyor; yani cevap henüz tam bilinmiyor. || Ama bu sesi az kısıyor. Yani cevap henüz tam bilinmiyor.
+005 fark=0 | Bambaşka bir bilgi: kuşlarda hasarlı işitme hücreleri yenilenebiliyor. || Bambaşka bir bilgi. Kuşlarda hasarlı işitme hücreleri yenilenebiliyor.
 006 fark=0 | İnsan kulağı bu hücreleri büyük ölçüde yenileyemiyor. || İnsan kulağı bu hücreleri büyük ölçüde yenileyemiyor.
