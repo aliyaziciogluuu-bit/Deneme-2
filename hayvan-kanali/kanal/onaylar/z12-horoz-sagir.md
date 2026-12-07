@@ -34,3 +34,4 @@
 - 01:10 döngü denemesi: c7'ye 3. alt çekim s1b (ilk kareyle aynı ötüş yakın planı) + ötüş sesi t 2,85; havlama efekti kaldırıldı. Kanca 9 hedefi. Kurulum ve test sürüyor.
 - 01:20 döngü sürümü: ilk kurulumda c1 "horoz" ötüşün altında "poroz/desimeli" duyuldu (KALDI). Ötüş 1,7 → 0,75 sn, -21 dB; c1 yeniden seslendirildi. Son kontrol üst üste iki kez GEÇTİ (7/7, 25,7 sn). KK ve metin editörüne kısa kontrol gönderildi.
 - 01:20 metin editörü tur 6 ONAY: kanca 9, anlatım 9, başlık 9, shorts 9. Patron kararı: döngü, Karamel havlama imzasının yerine geçti (havlama efekti kaldırıldı; son kare = ilk kare).
+- 01:21 KK tur 5 ONAY (ses 8, görsel 9, teknik 9). Puan tur 4: 89 (önceki 86,5). Teslim klasörü yenilendi (25,4 sn, kapak 0,3 sn), cmp tamam.

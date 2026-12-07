@@ -370,6 +370,23 @@
      },
      "toplam": 86.5,
      "sonuc": "TESLİM (çok iyi)"
+    },
+    {
+     "tur": 4,
+     "tarih": "2026-12-07",
+     "puan": {
+      "dogruluk": 9.0,
+      "guvenlik": 9.0,
+      "kanca": 9.0,
+      "anlatim": 9.0,
+      "baslik": 9.0,
+      "shorts": 9.0,
+      "ses": 8.0,
+      "gorsel": 9.0,
+      "teknik": 9.0
+     },
+     "toplam": 89.0,
+     "sonuc": "TESLİM (çok iyi)"
     }
    ]
   }
