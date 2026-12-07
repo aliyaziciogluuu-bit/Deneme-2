@@ -1,4 +1,4 @@
-"""4K olarak yüklenen videoların küçük resimlerine sağ üst köşede "4K" etiketi ekler.
+"""4K olarak yüklenen videoların küçük resimlerine sağ üstte, marka logosunun solunda "4K" etiketi ekler.
 
   kapak_3saat.jpg → kapak_3saat_4K.jpg (B ve C seçenekleri de varsa onlar da)
 Kullanım:  python kapak4k.py 03-christmas-cabin [06-rainy-cafe ...]
@@ -20,7 +20,7 @@ def etiketle(kaynak: pathlib.Path, hedef: pathlib.Path):
     f = ImageFont.truetype(KALIN, int(64 * o))
     ciz = ImageDraw.Draw(im)
     w = ciz.textlength("4K", font=f)
-    x1, y0 = G - int(34 * o), int(30 * o)
+    x1, y0 = G - int(150 * o), int(30 * o)                         # sağ üst köşedeki marka logosunun hemen solunda (kapak.py marka())
     kutu = (x1 - w - int(44 * o), y0, x1, y0 + int(92 * o))
     golge = Image.new("RGBA", im.size, (0, 0, 0, 0))
     ImageDraw.Draw(golge).rounded_rectangle([kutu[0] + 4, kutu[1] + 6, kutu[2] + 4, kutu[3] + 6], radius=int(18 * o), fill=(0, 0, 0, 170))

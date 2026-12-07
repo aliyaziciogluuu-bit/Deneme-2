@@ -109,6 +109,19 @@ def secenek_C(kaynak, baslik, alt, odak_xy, sol_ust=False, sag=False, sure="3 HO
     return im.convert("RGB")
 
 
+def marka(im, sol=False):
+    """Kanalın sabit marka işareti (lacivert-altın pencere logosu): her küçük resimde aynı köşede.
+    Adı bize benzeyen rakip kanaldan (Cozy Dream Window) bir bakışta ayrılmak için (7 Aralık 2026 kararı)."""
+    logo = Image.open(KOK / "kanal" / "filigran.png").convert("RGBA").resize((104, 104), Image.LANCZOS)
+    im = im.convert("RGBA")
+    x = 28 if sol else G - 28 - logo.width
+    golge = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(golge).ellipse((x - 4, 26, x + logo.width + 4, 26 + logo.height + 8), fill=(0, 0, 0, 150))
+    im = Image.alpha_composite(im, golge.filter(ImageFilter.GaussianBlur(8)))
+    im.alpha_composite(logo, (x, 24))
+    return im.convert("RGB")
+
+
 def secenek_D(kaynak):
     im = ImageEnhance.Color(kaynak).enhance(1.12)
     im = ImageEnhance.Contrast(im).enhance(1.06)
@@ -129,9 +142,11 @@ def main():
         kaynak = Image.open(klasor / ayar.get("gorsel_4k", ayar["gorsel"])).convert("RGB").resize((G, Y), Image.LANCZOS)
         gen = cv2.imread(str(klasor / ayar["gorsel"])).shape[1]
         sure = ayar.get("sure_etiket", "3 HOURS")                      # 8 saatlik videoda "8 HOURS"
-        secenek_B(kaynak, baslik, alt, sure).save(klasor / "kapak_3saat_B.jpg", quality=92)
-        secenek_C(kaynak, baslik, alt, odak(ayar, gen), ayar.get("kapak_yazi") in ("sol_ust", "sag_ust"), ayar.get("kapak_yazi") == "sag_ust", sure).save(klasor / "kapak_3saat_C.jpg", quality=92)
-        secenek_D(kaynak).save(klasor / "kapak_3saat_D.jpg", quality=92)
+        sag_ust = ayar.get("kapak_yazi") == "sag_ust"                 # C'de başlık sağ üstteyse marka sol üste geçer
+        marka(secenek_B(kaynak, baslik, alt, sure)).save(klasor / "kapak_3saat_B.jpg", quality=92)
+        marka(secenek_C(kaynak, baslik, alt, odak(ayar, gen), ayar.get("kapak_yazi") in ("sol_ust", "sag_ust"), sag_ust, sure),
+              sol=sag_ust).save(klasor / "kapak_3saat_C.jpg", quality=92)
+        marka(secenek_D(kaynak)).save(klasor / "kapak_3saat_D.jpg", quality=92)
         print(f"{ad}: B, C ve D hazır ({baslik} / {alt})")
 
 

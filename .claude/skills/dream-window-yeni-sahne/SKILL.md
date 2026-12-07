@@ -223,6 +223,16 @@ Kullanıcı, işin "farklı ajanlar ve yöneticiler birbirinin onayını alarak"
    - Tarih önerisi.
 4. Commit at ve oturum talimatındaki dala push'la. Commit mesajında model adı geçmesin.
 
+## Kanal kuralları – rakip analizi (kanal sahibinin onayı, 7 Aralık 2026)
+
+1. **Marka işareti:** Her küçük resmin sağ üst köşesinde lacivert-altın pencere logosu durur (`kapak.py` > `marka()`; C'de başlık sağ üstteyse sol üst). 4K etiketi logonun hemen solundadır (`kapak4k.py`). Sebep: adı bize çok benzeyen "Cozy Dream Window" kanalı (9 bin abone, günde 1 video, aynı Noel/kar teması); izleyici bizi bir bakışta ayırsın.
+2. **"No Ads" başlığı şimdilik kullanılmaz.** Para kazanma açılınca 8 saatlik videoların ana geliri ara reklamlardan gelir; YPP'ye girince "No Mid-Roll Ads" denemesi gelirle karşılaştırılarak kanal sahibine sorulur.
+3. **Müziksizlik ayırt edicidir:** Müzik yoksa başlık ya da açıklama bunu dürüstçe söyleyebilir ("Rain & Café Sounds Only", "no music").
+4. **Kalıcı arama başlıkları:** Uyku sorununu hedefleyen, yıllarca aranacak ifadeler seç ("Rain on Window for Sleep", "Fireplace Sounds for Sleeping"); vidIQ ile ölç (Y10).
+5. **Özgünlük:** Aynı görsel farklı süre ya da adla yeniden yüklenmez (ör. 06 kafe 8 saatlik yapılmaz; yeni bir kafe görseli gerekir). Her sahnenin kendi öyküsü olur.
+6. **Mevsim takvimi:** Noel'e kadar Noel/kar; Ocak–Şubat kış ve yağmur; Mart–Nisan bahar (kiraz çiçeği); Eylül–Ekim sonbahar kafe ve kulübe. Fikirler `kanal/fikirler.json`'da `mevsim` alanıyla.
+7. **Rakip takibi:** Ayda bir Cozy Dream Window ve büyük ambiyans kanallarına bak (`kanal/rakip_analizi.md`).
+
 ## Hatırlanması gerekenler
 
 - Gerçekten 4K yüklenmeyen videoya "4K" yazma; izleyiciyi yanıltır.

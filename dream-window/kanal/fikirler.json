@@ -1,10 +1,71 @@
 [
-  {"klasor": "13-forest-cabin", "ad": "Snowy Forest Cabin", "yagis": "kar", "ates": "var", "noel": false, "ates_klip": "05-snowy-library",
-   "istem": "a small log cabin bedroom deep in a snowy pine forest, a large window on the right looking at tall snow-covered pines and a frozen lake, an open stone fireplace on the left, a bed with wool blankets"},
-  {"klasor": "14-new-year-loft", "ad": "New Year's Eve Loft", "yagis": "kar", "ates": "var", "noel": true, "ates_klip": "07-christmas-eve",
-   "istem": "a cozy city loft apartment on New Year's Eve, a tall arched window overlooking snowy old town rooftops with distant fireworks, an open brick fireplace on the left, a velvet armchair and champagne glasses"},
-  {"klasor": "15-rainy-bookshop", "ad": "Rainy Night Bookshop", "yagis": "yagmur", "ates": "var", "noel": false, "ates_klip": "06-rainy-cafe",
-   "istem": "an old bookshop at night, a big shop window on the right with rain streaming down and a wet cobblestone street with glowing street lamps outside, a small cast-iron wood stove with glass door on the left, shelves full of old books"},
-  {"klasor": "16-mountain-chalet", "ad": "Alpine Chalet", "yagis": "kar", "ates": "var", "noel": false, "ates_klip": "03-christmas-cabin",
-   "istem": "a wooden alpine chalet living room, a panoramic window showing snowy mountain peaks under a full moon, a stone fireplace on the right, sheepskin rugs and a reading chair"}
+  {
+    "klasor": "13-forest-cabin",
+    "ad": "Snowy Forest Cabin",
+    "yagis": "kar",
+    "ates": "var",
+    "noel": false,
+    "ates_klip": "05-snowy-library",
+    "istem": "a small log cabin bedroom deep in a snowy pine forest, a large window on the right looking at tall snow-covered pines and a frozen lake, an open stone fireplace on the left, a bed with wool blankets"
+  },
+  {
+    "klasor": "14-new-year-loft",
+    "ad": "New Year's Eve Loft",
+    "yagis": "kar",
+    "ates": "var",
+    "noel": true,
+    "ates_klip": "07-christmas-eve",
+    "istem": "a cozy city loft apartment on New Year's Eve, a tall arched window overlooking snowy old town rooftops with distant fireworks, an open brick fireplace on the left, a velvet armchair and champagne glasses"
+  },
+  {
+    "klasor": "15-rainy-bookshop",
+    "ad": "Rainy Night Bookshop",
+    "yagis": "yagmur",
+    "ates": "var",
+    "noel": false,
+    "ates_klip": "06-rainy-cafe",
+    "istem": "an old bookshop at night, a big shop window on the right with rain streaming down and a wet cobblestone street with glowing street lamps outside, a small cast-iron wood stove with glass door on the left, shelves full of old books"
+  },
+  {
+    "klasor": "16-mountain-chalet",
+    "ad": "Alpine Chalet",
+    "yagis": "kar",
+    "ates": "var",
+    "noel": false,
+    "ates_klip": "03-christmas-cabin",
+    "istem": "a wooden alpine chalet living room, a panoramic window showing snowy mountain peaks under a full moon, a stone fireplace on the right, sheepskin rugs and a reading chair"
+  },
+  {
+    "klasor": "30-rainy-night-cafe",
+    "ad": "Rainy Night Café",
+    "yagis": "yagmur",
+    "ates": "var",
+    "noel": false,
+    "ates_klip": "06-rainy-cafe",
+    "mevsim": "Ocak–Şubat",
+    "not": "Rakip analizi (7 Ara): 8 saatlik yağmurlu gece kafesi en güçlü aday; 06'dan FARKLI yeni görsel (aynı görüntü yeniden yüklenmez). Başlıkta müziksizlik: 'Rain & Café Sounds Only'.",
+    "istem": "a cozy corner table inside a small old European café at night, a tall rain-streaked window looking out onto a wet cobblestone street with glowing shop signs and an old tram, a cast-iron wood stove glowing at the side, warm Edison bulbs, a cup of coffee and an open book on the marble table, empty wooden chairs, no people"
+  },
+  {
+    "klasor": "31-autumn-bookstore-cafe",
+    "ad": "Autumn Bookstore Café",
+    "yagis": "yagmur",
+    "ates": "var",
+    "noel": false,
+    "ates_klip": "05-snowy-library",
+    "mevsim": "Eylül–Ekim",
+    "not": "Sonbahar kafe teması (rakip analizi: Eylül–Ekim zirvesi).",
+    "istem": "a cozy bookstore café in autumn, tall shelves full of old books, a large window with gentle rain and orange-red maple trees outside, a crackling stone fireplace, pumpkins and candles on the windowsill, a steaming mug of cider on a wooden table, no people"
+  },
+  {
+    "klasor": "32-autumn-cabin-porch",
+    "ad": "Autumn Cabin Window",
+    "yagis": "yagmur",
+    "ates": "var",
+    "noel": false,
+    "ates_klip": "03-christmas-cabin",
+    "mevsim": "Eylül–Ekim",
+    "not": "Sonbahar; 'Rain on Window for Sleep' tarzı kalıcı arama başlığına uygun.",
+    "istem": "inside a small wooden cabin in an autumn forest at dusk, a big window with rain running down the glass, golden and red leaves falling outside, a misty lake in the distance, a wood stove glowing, a knitted blanket on an armchair, a lantern and a cup of tea on the sill, no people"
+  }
 ]

@@ -74,3 +74,6 @@ _(şu an yok)_
   - Neden: Shorts'taki bağlantılar tıklanamıyor. Tek köprü "İlgili video", o da zaten kullanılıyor. Yararlı kısmı Y3'e katıldı.
 
 - 3 Aralık 2026 (aylık rapor önerisi, kanal sahibi 'yapılması gereken her şeyi yap' dedi): Kanal ana sayfası düzenlendi: abone olmayanlara fragman (Noel kulübesi 1 sa), abonelere öne çıkan (Noel arifesi 4K), bölümler Christmas Sleep Windows / Popüler / Shorts / Japan at Night. Etkisi 1 Ocak aylık raporunda 'kanal sayfası → abone' ile ölçülecek. 8 saatlik videolar yayınlanınca '8 Hour Sleep' oynatma listesi kurulacak.
+
+## Onaylanan – rakip analizi önerileri (7 Aralık 2026, kanal sahibi: "kanal kurallarına kaydet ve hepsini yapmaya başla")
+Kurallar SKILL.md > "Kanal kuralları – rakip analizi" bölümünde. Yapılanlar: küçük resimlere sabit marka logosu (yayınlanmamış 14–28 yenilendi; 09, 11, 13, 29 zaten YouTube'a yüklendi, dokunulmadı), 4K etiketi logonun soluna taşındı, fikirler.json'a yeni yağmurlu gece kafesi (8 saat) ve iki sonbahar sahnesi eklendi. "No Ads" şimdilik yok (gerekçe kuralda).
