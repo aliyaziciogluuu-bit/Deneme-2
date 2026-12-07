@@ -166,9 +166,20 @@
       0.2,
       3.0
      ]
+    },
+    {
+     "gorsel": "s1b",
+     "klip": "s1b",
+     "kt": [
+      0.0,
+      1.5
+     ],
+     "kz": 1.6,
+     "kx": 0.5,
+     "ky": 0.0
     }
    ]
   }
  ],
- "not": "07.12.2026: 14 çekim (7 cümle × 2). Klip 9 çekim / 7 klip dosyası (7×0,35 = 2,45 $), durağan 5 çekim; iki durağan üst üste gelmez; ilk iki çekim (s1a, s1b) Kling. kt'ler tahmin: klip taramasından sonra kesinleşir (kanca çekimi ≈1,1 sn; s1a şok anı 1. sn sonrasına kayarsa kt başı ileri). c3'te aynı klip iki aralık (3b kz 1,25 ile farklı kadraj), c5b/c6b aynı klip (s5b), c6b kz 1,25. | 08.12.2026 KK önerisi: ilk çekim s1b ötüş yakın planı (kz 1,6, kx 0,5, ky 0 → göz y≈0,43; 3 satırlık kapak yazısının altında), Necmi ikinci çekimde."
+ "not": "07.12.2026: 14 çekim (7 cümle × 2). Klip 9 çekim / 7 klip dosyası (7×0,35 = 2,45 $), durağan 5 çekim; iki durağan üst üste gelmez; ilk iki çekim (s1a, s1b) Kling. kt'ler tahmin: klip taramasından sonra kesinleşir (kanca çekimi ≈1,1 sn; s1a şok anı 1. sn sonrasına kayarsa kt başı ileri). c3'te aynı klip iki aralık (3b kz 1,25 ile farklı kadraj), c5b/c6b aynı klip (s5b), c6b kz 1,25. | 08.12.2026 KK önerisi: ilk çekim s1b ötüş yakın planı (kz 1,6, kx 0,5, ky 0 → göz y≈0,43; 3 satırlık kapak yazısının altında), Necmi ikinci çekimde. | 08.12.2026 01:10 döngü: c7 üçüncü alt çekim s1b ötüş yakın planı (ilk kareyle aynı kadraj), son kare ilk kareye bağlanır (metin editörü 'kanca 9 için')."
 }

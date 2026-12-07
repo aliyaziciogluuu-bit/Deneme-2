@@ -33,6 +33,7 @@ Her denetçi kendi ölçütlerini 0–10 arası puanlar; ağırlıklı toplam 10
 | deneme-3d/z10-boyun-citlatma | 2 | 2026-12-05 | 9.0 | 9.0 | 7.0 | 9.0 | 8.0 | 8.0 | 8.0 | 9.0 | 9.0 | **83.5** | TESLİM |
 | deneme-3d/z11-donan-el-kar | 2 | 2026-12-06 | 9.0 | 9.0 | 8.0 | 8.0 | 9.0 | 8.0 | 8.0 | 8.0 | 8.0 | **84.0** | TESLİM |
 | deneme-3d/z12-horoz-sagir | 2 | 2026-12-07 | 9.0 | 9.0 | 8.0 | 9.0 | 9.0 | 8.0 | 8.0 | 9.0 | 9.0 | **86.5** | TESLİM (çok iyi) |
+| deneme-3d/z12-horoz-sagir | 3 | 2026-12-07 | 9.0 | 9.0 | 8.0 | 9.0 | 9.0 | 8.0 | 8.0 | 9.0 | 9.0 | **86.5** | TESLİM (çok iyi) |
 | deneme-3d/z9-sivilce-ucgen | 2 | 2026-12-05 | 9.0 | 8.0 | 8.0 | 8.0 | 8.0 | 8.0 | 7.0 | 8.0 | 9.0 | **81.5** | TESLİM |
 | z8-hapsirik-tutma | 2 | 2026-12-03 | 8.0 | 9.0 | 8.0 | 8.0 | 8.0 | 7.0 | 7.0 | 8.0 | 9.0 | **80.0** | TESLİM |
 

@@ -24,3 +24,11 @@
 - 08.12.2026 00:38 puan: **86,5/100** (dogruluk 9, guvenlik 9, kanca 8, anlatim 9, baslik 9, shorts 8, ses 8, gorsel 9, teknik 9).
 - 08.12.2026 00:38 **TESLİM EDİLDİ**: teslim/z12-horoz-sagir/{horoz-sagir.mp4, yukleme.txt, sabit_yorum.txt, kapak.jpg} (cmp doğrulandı). Yayın tarihi kanal sahibi kararı bekliyor (öneri 19 Ara Cmt 16:00).
 - 08.12.2026 00:45 kanal sahibi: 'en zayıf kalemleri iyileştir' → c1 6 kelimeye indi ('Ötüşü kulağında yüz otuz desibeli aşabiliyor.'), ötüş sesi -19 dB / 1,7 sn (anlatıcıyla örtüşme azaldı). Yeniden seslendirme + kurgu: son_kontrol **GEÇTİ**, 25,8 sn. → bilgi + metin + KK kısa tekrar.
+
+## 08.12.2026 01:10 – iyileştirme turu (zayıf kalemler)
+- c1 "Ölçülen horoz ötüşü yüz otuz desibeli aştı." (bilgi tur 5 ONAY, doğruluk 9). c4 "kulak zarı" yeniden seslendirildi (5. deneme fark 0).
+- seslendir_bulut.py ESDEGER: "dB'li" = "desibeli" (yazım farkı).
+- Son kontrol: BÜTÜN TESTLER GEÇTİ (7/7, 25,7 sn, -14,7 LUFS).
+- Metin editörü tur 5 ONAY (anlatım 9), kalite kontrol tur 4 ONAY (ses 8: kanal sahibi dinlemeli).
+- Puan tur 3: 86,5 (değişmedi). Teslim klasörü yenilendi, cmp tamam.
+- 01:10 döngü denemesi: c7'ye 3. alt çekim s1b (ilk kareyle aynı ötüş yakın planı) + ötüş sesi t 2,85; havlama efekti kaldırıldı. Kanca 9 hedefi. Kurulum ve test sürüyor.
