@@ -31,6 +31,7 @@ Ortak betikler `hayvan-kanali/` içinde; ZK klasörleri onlara `yeni-kanal/zkN-k
 | Düzeltme | aynı görseli referans verip nano-pro "keep exactly…, change only…" (Kontext ağız/yazı işlerinde güvenilmez) | ≈0,15 $ |
 | Klip | `python klip.py yeni-kanal/zkN --onay <ad>` — her klip AYRI süreçte paralel; `gorsel_denetim.txt` "ad: KABUL" ister; yalnız cekimler.json'da kullanılan klip üretilir; `"bitis": "ayni"/"yok"/<görsel>` | 0,35 $ |
 | Ses | `python seslendir_bulut.py yeni-kanal/zkN [--cumle i ...]`, sonra `ses_orijinal/`'e kopyala ve `atempo=1.12` | az |
+| Nesne (isteğe bağlı) | Blender `bpy` (yazısız, sayısı birebir nesne; ayrıntı `kanal/dersler.md` 6 Ara) | 0 $ |
 | Video | `python3 hat.py uret yeni-kanal/zkN` → `python efekt_ekle.py yeni-kanal/zkN` → `python son_kontrol.py yeni-kanal/zkN` | yok |
 | Efekt | `python freesound.py ara "q" --sure 0` / `indir id --klasor sesler/efekt/freesound` (yalnız CC0; KAYNAK.md'ye yaz) | yok |
 

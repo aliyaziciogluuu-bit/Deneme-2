@@ -42,3 +42,10 @@ YPP: 1 Şub 2027 sonrası yeni başvurular 1.000 abone + 8.000 saat/365 gün ya 
 - (6 Ara, ZK5) Puck bazen cümle başında kısa bir "he he"/nefes artığı üretiyor; son_kontrol large-v3 ikinci dinlemeyle geçirebiliyor. İlk dinlemede cümle başında fazladan kelime duyulursa `ses_orijinal/NNN.wav`'ın ilk 1,2 sn enerjisine bak, kelime öncesi patlamayı kes (afade 30 ms), sonra atempo. Kesim yerini ölçmeden tahminle kesme.
 - (6 Ara, ZK5) Senaryoya temaya uygun cümle efektlerini (sfx) yazmayı unutma; Beluga sesleri tek başına ilk 10 sn'de 8 olaya yetmiyor.
 - (6 Ara, ZK5) Kapak/ilk karedeki "kahraman nesneyi" nano-pro düzenlemeyle büyütmek/küçültmek tutmuyor (ışık topu → tava kapağı). İki denemede olmazsa nesneyi sil ya da sıfırdan üret.
+
+## 6 Ara — Blender (gerektiğinde kullanılacak araç; Evdeki Makine oturumundan, kanal sahibi: "notlara ekle, gerektiğinde kullanalım")
+- Ücretsiz 3D program, bu bulut ortamında çalışıyor (0 $). download.blender.org kapalı; PyPI `bpy` (Blender 5.3.0) çalışıyor: `python3 -m venv <scratchpad>/bpyenv && <scratchpad>/bpyenv/bin/pip install bpy` (~1 GB, birkaç dk), ekransız render.
+- Hız: 720×1280, Cycles 48 örnek, 4 çekirdek ≈ 41 sn/kare → hareketli çekim yavaş; durağan kare + video.py yakınlaşması (kz/a-b) pratik.
+- Ne zaman: nesne sayısı/şekli birebir doğru ve yazısız olmalıysa (kaset kulesi, para yığını, disket, jeton, tüplü TV yakın planı; "ya olsaydı" sayı sahneleri). Karakter (Kapsül) yine AI ile.
+- Örnek betik ve ayrıntı: `evdeki-makine` dalında `evdeki-makine/araclar/blender/BLENDER.md`, `termos_deneme.py` (`git fetch origin evdeki-makine && git show origin/evdeki-makine:evdeki-makine/araclar/blender/BLENDER.md`).
+- Blender çıktısı da görsel denetçiden geçer (kesin kural).
