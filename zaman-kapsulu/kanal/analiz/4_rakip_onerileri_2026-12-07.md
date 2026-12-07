@@ -1,5 +1,5 @@
 # Rakip analizi önerileri (7 Ara 2026) — "YouTube kanalları stratejisi" oturumundan, kanal sahibinin isteğiyle
-Tam rapor: https://claude.ai/artifact/Rmf3pjLMoJ2gFneWqEWoMS (okunmadı; özet aşağıda, oturumun mesajından). Durum: ÖNERİ — 8 Ara 72 sa verisiyle birlikte değerlendirilecek, yön/harcama için kanal sahibinin onayı gerekir.
+Tam rapor: https://claude.ai/artifact/Rmf3pjLMoJ2gFneWqEWoMS (okunmadı; özet aşağıda, oturumun mesajından). Durum: KANAL KURALI (7 Ara 23:26, kanal sahibi: "önerilerin hepsini kanal kurallarına kaydet ve başla") → README "Format kuralları".
 
 Veri (vidIQ herkese açık, 7 Ara): Chloe VS History (sabit AI karakter, tarihte vlog) 444 B abone, son 48 video ortanca 207 B; What If 9 Mn ama ortanca 53 B (yorulmuş); Türkçe "ya olsaydı" alanı fiilen boş (NASIL OLURDU? 28 gündür yayın yok); Türler Alemi "İki Tank Birbirine Ateş Ederse Ne olur?" 3,9 Mn ("…ne olur?" kalıbı Türkçe'de çalışıyor).
 
