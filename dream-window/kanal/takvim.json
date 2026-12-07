@@ -407,5 +407,8 @@
   },
   "2026-12-18": {
     "not": "Son hatırlatma: iglo 8 saatlik videosu yarın yayında. Bitiş ekranı eklenmediyse bilgisayardaki Claude'a 'kuzey ışıkları bitiş ekranını ekle' yaz. Eklenmese de video zamanında yayınlanır."
+  },
+  "2026-12-08": {
+    "not": "Bilgisayardaysan: bilgisayardaki Claude'a pc_komut_noads_basliklar.txt komutunu ver (9, 13, 16 ve 19 Aralık 8 saatlik videolarının başlıkları 'No Ads' ile başlayacak; ilk video yarın yayında)."
   }
 }
