@@ -41,3 +41,17 @@ Avludaki Komşular ve Zaman Kapsülü'nden **tamamen ayrı**: aynı video iki ka
 6. **Veri disiplini:** ilk 5 saat yanıltıcı, hüküm 24 ve 72 saatte. 4 video + 72 saat verisi olmadan yön değişmez. Her videoda tek yeni değişken test edilir.
 7. Planlı videoda "Şimdi yayınla" yok; yayınlanmış/planlı video silinmez, yeniden yüklenmez.
 8. Her değişiklikten sonra commit + push (dal `evdeki-makine`); commit'te model adı yok.
+
+## Strateji ve üretim kuralları (kanal sahibi kararı, 7 Ara 2026)
+Kaynak: büyük kanal analizi (Animagraffs, Engineering Mindset, Branch Education, Jared Owen) + strateji oturumu raporu (https://claude.ai/artifact/Rmf3pjLMoJ2gFneWqEWoMS). Kanal sahibi: "önerilerin hepsini kanal kurallarına kaydet".
+1. **Kısayol yok, kaliteden ödün yok.** Büyük kanallar nasıl yapıyorsa öyle: her sahne tam Blender animasyonu; "az klip, düşük çözünürlük, fotoğrafla geçiştirme" önerilmez. Seyrek ama çok iyi video (bu türde video başına yüz binler–milyonlar izlenme).
+2. **Bir model, çok çıktı.** Bir alet için tam animasyon bir kez kurulur → 1 uzun video + 3–5 Shorts (her Shorts tek alt konu: ör. kombide basınç, vana, ses). Modeller ve ortamlar (pencere, mutfak, banyo, salon) tekrar kullanılır.
+3. **Başlık = Türkçe arama cümlesi.** "Kombi basıncı neden düşer?", "Buzdolabı nasıl soğutur?", "Çamaşır makinesi su almıyor". Ustaların telefonla aldığı aramalara animasyonla cevap.
+4. **Sorun videosu kalıbı:** sorun → içini göster → neden olur → belirtisi → güvenli kontrol (yalnız kılavuz düzeyinde) → ne zaman yetkili servis. Gaz/elektrik/su tesisatında tamir tarifi YOK (Kırmızı çizgiler aynen).
+5. **Kısa "X nedir? / X nasıl çalışır?" Shorts'ları denenir** (Engineering Mindset'in en çok izlenen videosu bir Shorts: 18 Mn).
+6. **Yerel konular öncelikli:** duvar tipi kombi, petek, güneş enerjisi tankı, çay makinesi, kireç — İngilizce kanallardan ve otomatik dublajdan ayırır. Mevsime uy (kışın kombi/petek).
+7. **Yapılmayacak türler:** "En iyi X 2026" ürün karşılaştırması (marka göstermeden olmaz, elde test yok, satıcı tonu). Markaya özgü hata kodu ("E15") yalnız markadan bağımsız anlatımla ve kaynakla; kod yalnız açıklamada.
+8. **Gelir modeli erken planlanır:** TR reklam geliri düşük → kanal üyeliği, eğitim/sponsor seçenekleri ilk 1.000 abone civarında değerlendirilir (karar kanal sahibinin).
+9. **Ses:** anahtar kelime ğ'li ve kısaysa (buğu) sesli cümlede eş anlamlı kullanılır (ses tanımada tutmuyor); kelime kapak/başlık/altyazı/sabit yorumda kalır.
+10. **Hız:** asıl darboğaz bulutta GPU olmaması. Kanal sahibinin bilgisayarında RTX sınıfı kart olursa işleme orada yapılabilir (şimdilik "Bulutta devam"; GTX 1050 yetersiz). Unreal Engine şu an uygun değil (güçlü GPU şart).
+11. **Sohbet:** her cevap 🕒 GG.AA.YYYY SS:DD (İstanbul) ile başlar.
