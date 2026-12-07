@@ -1,0 +1,208 @@
+{
+ "dikey": true,
+ "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.77,
+ "glitch": true,
+ "muzik_db": -25,
+ "tur": "bilim",
+ "ses_adi": "Puck",
+ "uslup": "Highly energetic viral animated science Shorts storyteller speaking native Istanbul Turkish: young male voice, genuinely excited and amazed, like telling a friend the coolest fact he just learned; lively upbeat fast pace (about 2.5 words per second), rising excitement on every reveal, strong emphasis on key words, tiny suspense pause right before each surprising fact, smiling voice, natural and conversational, not shouting, not robotic",
+ "seri": "karamelinmaceralari",
+ "karakter": "Necmi (kobay karakter, ref_adam) ve Karamel (ref_karamel); Necmi kümeste horozun yanında ötüşle irkilir ama kötü sonuç YAŞAMAZ, sonunda şaşkın ve meraklı; Karamel akıllı ve sakin, acı çekmez; horoz acı çekmez; karakterler tavsiye vermez, bilgiyi anlatıcı verir",
+ "iskelet": "surec",
+ "acilis_parlak": true,
+ "baslik": "Horoz Kendi Sesinden Neden Sağır Olmaz? 🤔",
+ "kanca": [
+  "HOROZ NEDEN",
+  "SAĞIR OLMAZ?"
+ ],
+ "muzik": "lyria_merak",
+ "fark_notu": "Önceki iki videodan farkı: iskelet SÜREÇ (içeride ne oluyor; z11 mit çürütme, z10 uyarı), ara kanca \"Neden mi?\" (z11 \"Dur, bitmedi.\", z10 \"Asıl sorun şu:\"), 2. cümle \"yine de ... bir hile olabilir\" (sonucu söyle, nedeni sakla; z11 \"iyi fikir gibi durur, ama\"), Necmi'nin sonucu: ötüşle irkilir ama zarar görmez, sonu merak ve şaşkınlık (z11'de Karamel durdurup öğretiyordu; son poz çömelip çenesine el koyan Necmi, z9 ellerini kaldıran, z10 omuz çeviren, z11 battaniyeli), özü farklı olan şey: sağlık ya da uyarı yok, hayvanın kulak anatomisi; çekinceli ('olabilir'), sayı yok; sözlü yorum sorusu yok (ikinci test).",
+ "ilk_kare": "Aydınlık gök mavisi stüdyo, kontrastlı yakın plan: gagası açık öten horoz, boynu gergin; arka planda Necmi irkilmiş (gözler y>=0,32, kapak yazısının altında). Kapak HOROZ NEDEN / SAĞIR OLMAZ? Kan yok.",
+ "kapsam": "Zack tarzı z12 (7 cümle, ~25 sn). Tür: evcil horoz (Gallus gallus domesticus); tavuk karşılaştırması yalnız c7. Bilgi kaynakları: PMC'den açılan Claes vd. (J Anat) ve Muyshondt vd. (RSOS). Claes vd. 2018 Zoology ('kulak kanalı kapanıyor' bulgusu) sayfası AÇILAMADI (proxy 403), bu yüzden kulak kanalı kapanması ve desibel sayıları senaryoya ALINMADI; yerine açılan kaynaklardaki kulak zarı gevşemesi kullanıldı. 'Sağır olmaz' kesinliği yok, 'olabilir/az/daha fazla' çekinceleri kaynaktaki gibi. Muyshondt: gaga açma etkisi küçük; bu c5'te açıkça söylenir. Sözlü yorum sorusu yok (test), soru yalnız sabit yorumda. Kurum adı ve telefon yok.",
+ "etiketler": [
+  "horoz",
+  "kulak",
+  "ses",
+  "sağır",
+  "ötüş",
+  "hayvanlar",
+  "ilginç bilgiler",
+  "bilim",
+  "shorts"
+ ],
+ "aciklama": "Horoz kendi sesinden neden sağır olmaz?\nDonan eli karla ovmak doğru mu? videosunu da izle 🤔\n\nHorozun ötüşü kendi kulağı için çok yüksek olabilir. Araştırmalarda horozun gagası açılınca kulak zarının gevşediği görülmüş; bu da sesi bir miktar azaltan pasif bir mekanizma olabilir. Ama ölçülen azalma küçük; kulaktaki küçük bir kasın sesi daha fazla kısabildiği bildiriliyor. Tavukta aynı hareket kulak zarını gevşetmiyor. Bilim henüz her ayrıntıyı bilmiyor; 'sağır olmaz' kesin bir hüküm değil, bu bir özet.\n\nBu video bilgi amaçlıdır; veteriner ya da sağlık tavsiyesi değildir.\n\nSabah horoz sesine uyanan bir arkadaşına gönder 🤔\n\n#shorts #horoz #hayvanlar #bilim #ilginçbilgiler #karamelinmaceralari #avludakikomşular",
+ "kaynaklar": [
+  "Claes R, Muyshondt PGG, Dirckx JJJ, Aerts P. \"The effect of craniokinesis on the middle ear of domestic chickens (Gallus gallus domesticus)\". J Anat. 2016 Kas 29; 230(3): 414–423. doi:10.1111/joa.12566: https://pmc.ncbi.nlm.nih.gov/articles/PMC5314387/",
+  "Muyshondt PGG, Claes R, Aerts P, Dirckx JJJ. \"Sound attenuation in the ear of domestic chickens (Gallus gallus domesticus) as a result of beak opening\". R Soc Open Sci. 2017 Kas 15; 4(11): 171286. doi:10.1098/rsos.171286: https://pmc.ncbi.nlm.nih.gov/articles/PMC5717687/"
+ ],
+ "sabit_yorum": "Horozun yanında hiç ötüşten irkildin mi? Evet ya da hayır yaz 🤔 Bu video bilgi amaçlıdır; araştırmalar küçük örneklerle yapılmıştır ve horozun kulağıyla ilgili her ayrıntı bilinmiyor.",
+ "sahneler": [
+  {
+   "ad": "Horozun kulağı",
+   "cumleler": [
+    {
+     "yazi": "Horozun ötüşü, kendi kulağına zarar verebilecek kadar yüksek.",
+     "dayanak": "Muyshondt vd. 2017 (RSOS, PMC5717687): ötüşte kulak yakınında çok yüksek ses basıncı ölçüldü, 'potentially very loud self-generated vocalizations'; Claes vd. 2016/2017 (J Anat, PMC5314387): 'Passive damping of this intense sound level could be very helpful to protect the inner ear from being damaged.' Sayı kullanılmadı.",
+     "sahne": "a çekim: İLK KARE: horoz yakın plan, gagası açık, boynu gergin, öterken; arka planda Necmi gözleri kısık, omuzları hafif kalkmış (irkilme), gözler y>=0,32. Aydınlık gök mavisi fon, az eşya (tel örgü, saman). Kan yok, horoz acı çekmiyor. | b çekim: horozun başı profilden, ötüş sırasında gaga açılıp kapanıyor.",
+     "sfx": [
+      {
+       "ad": "freesound/vurus_stinger.mp3",
+       "t": 0.05,
+       "db": -17,
+       "sure": 1.0
+      },
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 0.0,
+       "db": -19,
+       "sure": 0.6
+      },
+      {
+       "ad": "freesound/nefes_kesik.mp3",
+       "t": 2.2,
+       "db": -21,
+       "sure": 0.4
+      }
+     ]
+    },
+    {
+     "yazi": "Yine de kafatasının içinde, sesi kısan bir hile olabilir.",
+     "dayanak": "Claes vd. J Anat: 'suggest the presence of a passive sound attenuation mechanism during self-vocalization'; Muyshondt vd.: koruyucu mekanizma hipotezi. 'Olabilir' çekincesi bilerek.",
+     "sahne": "a çekim: horozun başı yakın plan, kulak bölgesi tüylerle örtülü, hafifçe başını çevirir. | b çekim: Karamel kümes telinin önünde başını yana eğer, meraklı; Necmi yanında şaşkın bakar.",
+     "sfx": [
+      {
+       "ad": "freesound/soru.mp3",
+       "t": 0.1,
+       "db": -20,
+       "sure": 0.3
+      },
+      {
+       "ad": "freesound/tiktak.mp3",
+       "t": 2.0,
+       "db": -22,
+       "sure": 0.6
+      }
+     ]
+    },
+    {
+     "yazi": "Necmi horozun yanında durur, ötüşle irkilir.",
+     "dayanak": "Anlatı sahnesi, bilgi iddiası yok (karakter eylemi).",
+     "sahne": "a çekim: Necmi horozun yanında çömelmiş; horoz öter, Necmi omuzlarını kaldırıp gözlerini kısar, sonra gülümseyip merakla bakar. Zarar yok. | b çekim: Karamel Necmi'nin yanında kulaklarını yatırır, ama sakin ve kendinden emin.",
+     "sfx": [
+      {
+       "ad": "freesound/boing.mp3",
+       "t": 0.2,
+       "db": -21,
+       "sure": 0.2
+      },
+      {
+       "ad": "freesound/yutkunma.mp3",
+       "t": 1.8,
+       "db": -19,
+       "sure": 0.3
+      }
+     ]
+    },
+    {
+     "yazi": "Neden mi? Çünkü gaga açılınca horozun kulak zarı gevşiyor.",
+     "dayanak": "Claes vd. J Anat: roosters 'inward displacement of the conical tip of the tympanic membrane ... linked to a flattening and slackening of the eardrum'; 'The coupling between larger maximal upper jaw lifting in roosters and the slackening of the eardrum suggest the presence of a passive sound attenuation mechanism'.",
+     "sahne": "a çekim: İÇ KESİT (3D eğitim modeli, yazısız, düz arka plan): horoz kafatası yan kesit, açık gaga, çene-kuadrat kemiği ve kulak zarı vurgulu; durağan görsel + yavaş yakınlaşma; kan yok. | b çekim: horozun gagası açılırken kulak bölgesi makro yakın plan.",
+     "grafik": {
+      "metin": "KULAK ZARI GEVŞİYOR",
+      "renk": "sari",
+      "y": 0.14,
+      "olcek": 0.85,
+      "sure": 3.2
+     },
+     "sfx": [
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 0.15,
+       "db": -20,
+       "sure": 0.25
+      },
+      {
+       "ad": "freesound/kalp_atisi.mp3",
+       "t": 2.6,
+       "db": -21,
+       "sure": 0.35
+      }
+     ]
+    },
+    {
+     "yazi": "Bu gevşeme sesi az kısıyor; kulaktaki küçük bir kas daha fazla kısabilir.",
+     "dayanak": "Muyshondt vd.: 'The average attenuation was 3.5 dB in roosters ... the amount of attenuation ... is small and will provide little effective protection in addition to other mechanisms such as stapedius muscle activity'; 'stapedius muscle activity in roosters causes attenuations up to 20 dB'. Sayılar metne alınmadı.",
+     "sahne": "a çekim: kesitte kulaktaki küçük kas ve kemikçik vurgulu (3D model, yazısız) yavaş yakınlaşma. | b çekim: Necmi başını yana yatırıp dinler gibi, Karamel yanında.",
+     "grafik": {
+      "metin": "KULAKTA KAS DA VAR",
+      "renk": "krom",
+      "y": 0.14,
+      "olcek": 0.85,
+      "sure": 3.2
+     },
+     "sfx": [
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 0.2,
+       "db": -21,
+       "sure": 0.25
+      },
+      {
+       "ad": "freesound/tiktak.mp3",
+       "t": 2.8,
+       "db": -22,
+       "sure": 0.6
+      }
+     ]
+    },
+    {
+     "yazi": "Yani koruma tek bir hileden gelmiyor olabilir.",
+     "dayanak": "Muyshondt vd.: beak-opening etkisi küçük, 'other mechanisms such as stapedius muscle activity'; Claes vd.: 'more research is needed to support this hypothesis'. Çekinceli çıkarım (c4–c5 özeti).",
+     "sahne": "a çekim: Necmi horozun yanında şaşkın ve meraklı, başı yana, elini çenesine koymuş. | b çekim: Karamel Necmi'ye bakıp 'bak' der gibi kafasını horoza çevirir.",
+     "sfx": [
+      {
+       "ad": "freesound/soru.mp3",
+       "t": 0.1,
+       "db": -20,
+       "sure": 0.3
+      },
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 2.0,
+       "db": -21,
+       "sure": 0.3
+      }
+     ]
+    },
+    {
+     "yazi": "Tavukta aynı hareket zarı gevşetmiyor; hafifçe geriyor olabilir.",
+     "dayanak": "Claes vd. J Anat (PMC5314387): hens: 'craniokinesis caused slight stretching of the eardrum'; tartışma: 'likely indicates an increase in tension of the eardrum'; 'In roosters, however, ... a decrease in tension'. Muyshondt vd.: yalnız horozda belirgin azalma (3,5 dB; tavukta 0,5 dB; sayı alınmadı).",
+     "sahne": "a çekim: yan yana iki iç kesit (3D, yazısız): solda horoz kulak zarı gevşek, sağda tavuk kulak zarı hafif gergin; durağan + yavaş yakınlaşma. | b çekim: SON POZ: Necmi kümes telinin önünde çömelmiş, başı yana eğik, elini çenesine koyup horozun kulak deliğine merakla bakıyor; yanında Karamel kafasını yatırıp kısa havlıyor (imza). Horoz sakin.",
+     "grafik": {
+      "metin": "TAVUKTA FARKLI",
+      "renk": "sari",
+      "y": 0.14,
+      "olcek": 0.9,
+      "sure": 3.0
+     },
+     "sfx": [
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 0.2,
+       "db": -20,
+       "sure": 0.25
+      },
+      {
+       "ad": "freesound/havlama_kucuk.mp3",
+       "t": 3.2,
+       "db": -18,
+       "sure": 0.4
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
