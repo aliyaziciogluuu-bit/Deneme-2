@@ -1,0 +1,6 @@
+# 04 — Wikipedia (en): Window
+Açılma: 2026-12-07 · https://en.wikipedia.org/wiki/Window · Başlık: Window - Wikipedia · Tam metin: wp_window_tam.txt
+- D1: "Double-paned or double-glazed windows have two parallel panes (slabs of glass) with a separation of typically about 1 cm; this space is permanently sealed and filled at the time of manufacture with dry air or other dry nonreactive gas. Such windows provide a marked improvement in thermal insulation (and usually in acoustic insulation as well) and are resistant to fogging and frosting caused by temperature differential." (1 cm: videoda YOK)
+- D2: "Windows can be a significant source of heat transfer. Therefore, insulated glazing units consist of two or more panes to reduce the transfer of heat."
+- D3: "High thermal resistance can be obtained by evacuating or filling the insulated glazing units with gases such as argon or krypton, which reduces conductive heat transfer due to their low thermal conductivity. Performance of such units depends on good window seals and meticulous frame construction to prevent entry of air and loss of efficiency."
+- D4: "Low-emissivity coated panes reduce heat transfer by radiation, which, depending on which surface is coated, helps prevent heat loss (in cold climates) or heat gains (in warm climates)."

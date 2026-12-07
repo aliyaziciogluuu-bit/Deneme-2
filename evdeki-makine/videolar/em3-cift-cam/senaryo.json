@@ -1,0 +1,198 @@
+{
+ "dikey": true,
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.74,
+ "glitch": false,
+ "muzik": "lyria_merak",
+ "muzik_db": -12,
+ "ses_adi": "Puck",
+ "seri": "evdekimakine",
+ "imza": "⚙️ EVDEKİ MAKİNE\nEvindeki aletin içini gör: nasıl çalışır, neden bozulur, nasıl tasarruf edilir. Yeni makineleri kaçırmamak için abone ol.",
+ "beyan": "Kesit görselleri 3D olarak hazırlanmıştır; seslendirme yapay zekâ ile yapılmıştır. Çizimler ölçekli değildir, parçalar okunurluk için büyük gösterilmiştir.",
+ "tur": "kisa",
+ "uslup": "Curious, warm young male narrator, native Istanbul Turkish, revealing a surprising little secret to a friend, quick natural pace (about 2.6 words per second), a tiny suspense pause before the reveal in the first two lines, confident and friendly, not shouting.",
+ "bitis_sn": 1.2,
+ "iskelet": "d — teşhis/soru ('buğu nerede?'); önceki em2: c mit–gerçek, em1: a süreç. 2. cümle açık döngü: 'Çünkü … ele verir.' Ara kanca: 'Ama asıl ipucu …' (rakip analizi: sorundan aç, katman katman kur, yan yana karşılaştır)",
+ "baslik": "Çift Camın Arasında Buğu Varsa Ne Demek? 🪟",
+ "kanca": [
+  "BUĞU",
+  "NEREDE?"
+ ],
+ "ilk_kare": "Blender: kış gecesi salon penceresi, çift camın iç yüzünde buğu damlacıkları, dışarıda soğuk mavi, içeride sıcak turuncu ışık; 0. karede yakın. Kapak BUĞU / NEREDE? üstte.",
+ "kapsam": "Çift camın (yalıtımlı cam ünitesi) yapısı: iki cam, aradaki kapalı kuru hava/gaz boşluğu, kenarda conta ve nem alıcılı ara çıta; boşluk ısıyı zor geçirir. Buğunun yeri: iç yüz = oda nemi (havalandırma), dış yüz = genelde arıza değil, iki cam arası = conta bozulmuş, ünite değişimi için cam servisi. Rakam, marka, tarihçe, 'kendin değiştir' tarifi, Low-E ayrıntısı (zaman) yok.",
+ "aciklama": "Çift camın sırrı iki camın arasındaki kapalı boşlukta: içindeki kuru hava ya da gaz ısıyı zor geçirir, kenardaki conta ve nem alıcı onu kuru tutar. 🪟\nBuğu içteyse oda nemlidir; dıştaysa genelde arıza değildir; iki camın arasındaysa conta bozulmuştur ve cam ünitesinin değişmesi gerekir.\nÖnceki makine: Su ısıtıcı neden kendiliğinden kapanır? ♨️\nCamı kendin sökmeye çalışma; cam servisine danış.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇",
+ "sabit_yorum": "Seninkinde buğu nerede: içte mi, dışta mı, arada mı? 👇",
+ "etiketler": [
+  "çift cam",
+  "çift cam buğu",
+  "cam arası buğu",
+  "ısıcam",
+  "pencere buğusu",
+  "evdeki makine",
+  "nasıl çalışır"
+ ],
+ "kaynaklar": [
+  "Chris Woodford, \"How does heat insulation trap heat?\", Explain that Stuff: https://www.explainthatstuff.com/heatinsulation.html",
+  "Wikipedia, \"Insulated glazing\": https://en.wikipedia.org/wiki/Insulated_glazing",
+  "Live Science, \"Is condensation on windows bad?\": https://www.livescience.com/is-condensation-on-windows-bad",
+  "Live Science, \"How does condensation happen?\": https://www.livescience.com/how-does-condensation-happen"
+ ],
+ "sahneler": [
+  {
+   "ad": "Kanca",
+   "cumleler": [
+    {
+     "yazi": "Camında buğu mu var? Önce neresinde olduğuna bak.",
+     "dayanak": "Buğu yüzeyin yerine göre farklı anlam taşır: iç (5a, 07), dış (9a, 10), iki cam arası (6a, 10). Soru kancası.",
+     "sahne": "b1: kış gecesi salon penceresi, çift camın iç yüzünde buğu, kamera yaklaşıyor",
+     "sfx": [
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 0.0,
+       "db": -15,
+       "sure": 0.7
+      },
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 1.6,
+       "db": -15,
+       "sure": 0.5
+      }
+     ]
+    },
+    {
+     "yazi": "Çünkü buğunun yeri, pencerenin sırrını ele verir.",
+     "dayanak": "açık döngü; cevap 6–8. cümlelerde",
+     "sahne": "b2: pencerenin kenarı karanlık, kesit çizgisi beliriyor",
+     "sfx": [
+      {
+       "ad": "freesound/gerilim.mp3",
+       "t": 0.1,
+       "db": -15,
+       "sure": 1.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Nasıl çalışır",
+   "cumleler": [
+    {
+     "yazi": "Çift camın sırrı, iki camın arasındaki kapalı boşluk.",
+     "dayanak": "'The space in between the panes provides the bulk of the insulation effect' (02 B2); 'two glass panes ... with a seal between the edges' (02)",
+     "sahne": "b3: kesit; iki cam katman katman yerine oturuyor, arada boşluk",
+     "sfx": [
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 0.4,
+       "db": -15,
+       "sure": 0.5
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 1.2,
+       "db": -15,
+       "sure": 0.5
+      }
+     ]
+    },
+    {
+     "yazi": "İçindeki kuru hava ya da gaz, ısıyı zor geçirir.",
+     "dayanak": "'filled ... with dry air or other dry nonreactive gas' (02); 'The air stops heat losses by conduction and convection' (01 A1); argon 'lower thermal conductivity gas' (02 B6)",
+     "sahne": "b4: yan yana tek cam / çift cam; turuncu ısı okları tek camda kalın, çift camda ince",
+     "sfx": [
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 0.3,
+       "db": -15,
+       "sure": 0.5
+      },
+      {
+       "ad": "freesound/zip_cizgi.mp3",
+       "t": 1.4,
+       "db": -15,
+       "sure": 0.5
+      }
+     ]
+    },
+    {
+     "yazi": "Kenardaki conta ve nem alıcı, boşluğu kuru tutar.",
+     "dayanak": "'desiccant to remove moisture ... preventing condensation' (02 B8); seal 'keep insulating gas from escaping and water vapor from entering' (02 B10)",
+     "sahne": "b5: kenar yakın plan; ara çıta, içindeki nem alıcı taneler, conta yerine oturuyor",
+     "sfx": [
+      {
+       "ad": "freesound/klik.mp3",
+       "t": 0.5,
+       "db": -14,
+       "sure": 0.3
+      },
+      {
+       "ad": "freesound/cizik.mp3",
+       "t": 1.5,
+       "db": -15,
+       "sure": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Teşhis ve kapanış",
+   "cumleler": [
+    {
+     "yazi": "Buğu içteyse, oda nemlidir. Havalandırmak işe yarar.",
+     "dayanak": "sıcak nemli hava soğuk yüzeye değer (05 E1, 07 G2); 'opening windows, turning on extractor fans' (07); yeni cam tek başına çözmez (07 G1)",
+     "sahne": "b6: iç yüzde damlacıklar, pencere aralanıyor, nemli hava çıkıyor",
+     "sfx": [
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 0.2,
+       "db": -15,
+       "sure": 0.5
+      }
+     ]
+    },
+    {
+     "yazi": "Dıştaysa, genelde arıza değil. Ama asıl ipucu, iki camın arasındaki buğu.",
+     "dayanak": "dış yüz çiğ noktasının altında (10 J3); 'doesn't mean they are faulty' (10 J4, çekinceli → 'genelde'); ara kanca",
+     "sahne": "b7: dış yüzde sabah çiyi; sonra kamera iki camın arasına giriyor",
+     "sfx": [
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 1.8,
+       "db": -15,
+       "sure": 0.7
+      }
+     ]
+    },
+    {
+     "yazi": "Bu, contanın bozulduğunu gösterir. Camı ancak servis değiştirerek düzeltir.",
+     "dayanak": "'most often caused by the failure of the seal' (10 J9); 'can generally only be eliminated by replacing the IGU' (02 B14); 'call in a professional' (10)",
+     "sahne": "b8: kenarda çatlamış conta, nem içeri sızıyor, iki cam arası buğulanıyor",
+     "sfx": [
+      {
+       "ad": "freesound/hata.mp3",
+       "t": 0.3,
+       "db": -16,
+       "sure": 0.6
+      }
+     ]
+    },
+    {
+     "yazi": "Seninkinde buğu nerede?",
+     "dayanak": "kapanış sorusu, yorum döngüsü",
+     "sahne": "b9: dış görünüş, sıcak ışıklı pencere, kar",
+     "sfx": [
+      {
+       "ad": "freesound/klik.mp3",
+       "t": 1.0,
+       "db": -14,
+       "sure": 0.3
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

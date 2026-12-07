@@ -30,3 +30,9 @@ Blender: ücretsiz, açık kaynak 3D modelleme ve render programı (film, oyun, 
 ## Diğer kanallara faydası (öneri; o kanalların oturumunda kanal sahibine sunulur, buradan uygulanmaz)
 - **Avludaki Komşular:** AI'nın beceremediği iç kesitler (dil kancası, kene ağzı — dersler.md'de "üç denemede yapamadı") için sade 3D anatomi modeli; 3D ekran grafikleri/sayılar. Gerçekçi hayvan modellemek zor → yalnız şema/kesit.
 - **Zaman Kapsülü:** kaset, tüplü TV, disket, telefon jetonu gibi 90'lar nesneleri birebir ve yazısız; "ya olsaydı" hesaplarında 3D grafik (para kulesi, kaset yığını) doğru sayıda nesneyle (AI nesne sayısında hata yapıyor). Kapsül karakteri yine AI ile.
+
+## Cam ve pencere (em3 için, 7 Ara)
+- Büyük kesit kanalları: Animagraffs Blender kullanıyor (kendi "Blender araçları ve iş akışı" videosu var). Jared Owen ve Branch Education için yazılım bu oturumda doğrulanamadı.
+- Pencere basit geometri: kendimiz kuruyoruz (0 $). TRELLIS saydam camda kötü (içi dolu, opak çıkar), kullanma.
+- Cam: Principled BSDF Transmission 1, IOR 1.5, Roughness 0–0.05; kalınlık için gerçek iki yüzlü levha (solidify). Buğu: aynı camda pürüzlülük maskesi (noise → roughness 0.35) + geometri düğümleriyle saçılmış küçük yarım küre damlalar. Isı okları: emisyonlu turuncu/mavi oklar.
+- Ücretsiz model/doku siteleri (Poly Haven CC0 HDRI ve dokular, Sketchfab, BlenderKit) bu ortamın ağından AÇILMIYOR. Gerekirse alan adı izni kanal sahibine sorulur; şimdilik kendi dokularımız yeterli.
