@@ -14,3 +14,4 @@
 ## Son durum: 29 sn, son kontrol BÜTÜN TESTLER GEÇTİ, Avlu imzası yok. Bilmiyordum testi kanal sahibinden bekleniyor. Teslim: zk3_tuplu_tv.mp4
 ## Tur 3 (5 Ara) — Beluga katmanı (kanal sahibinin isteği): alt çekimler ≤1,45 sn (20–22 görüntü değişimi), alt kesmelerde -23 dB olay sesi (ilk 10 sn ≈10–12), son kontrol GEÇTİ. Kalite kontrol: ONAY (ses 8, görsel 8, teknik 9). Metin değişmedi.
 - Önceki iki videodan farkı: iskelet b (nostalji neden), ZK4'ün (a) ardından; Kapsül gururlu/espri (babaların avucu).
+## 7 Ara — Kapak: A seçildi (görsel denetçi 3 tur, yazı saça değmesin diye 94 px); KABUL. Açıklamaya 'Önceki kapsül' (ZK4) ve sabit yorum eklendi, metin editörü ONAY. Yayın: 7 Ara 19:00.
