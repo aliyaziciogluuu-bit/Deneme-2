@@ -114,7 +114,7 @@ gok_m = isik_m("gok", (0.02, 0.04, 0.12), 1.0)
 pencere_uzak = isik_m("uzak", (1.0, 0.6, 0.25), 2.2)
 turuncu = isik_m("turuncu", (1.0, 0.45, 0.08), 8.0)
 soluk = isik_m("soluk", (0.5, 0.35, 0.2), 1.5)
-nem_m = isik_m("nem", (0.5, 0.75, 1.0), 4.0)
+nem_m = isik_m("nem", (0.1, 0.4, 1.0), 1.6)
 hava_m = malzeme("hava", (1, 1, 1), puruz=0.6, isik=0.35, isik_renk=(0.9, 0.95, 1.0), alfa=0.18)
 
 parcalar = []   # kesitte kesilecek nesneler
@@ -179,12 +179,12 @@ def kesit_uygula(nesneler, x=0.0):
     return k
 
 
-def damlalar(y, adet, zmin, zmax, rmin, rmax, yon=-1, ad="damla"):
+def damlalar(y, adet, zmin, zmax, rmin, rmax, yon=-1, ad="damla", xmax=None):
     n = []
     for _ in range(adet):
         z = zmin + (zmax - zmin) * (random.random() ** 1.6)
         r = random.uniform(rmin, rmax) * (1.3 if z < zmin + 0.25 * (zmax - zmin) else 1.0)
-        n.append(((random.uniform(-PW / 2 + 0.06, PW / 2 - 0.06), y + yon * r * 0.5, z), r))
+        n.append(((random.uniform(-PW / 2 + 0.06, PW / 2 - 0.06 if xmax is None else xmax), y + yon * r * 0.5, z), r))
     return kure_bulutu(ad, n, su_m, yolc=0.45, buyume=True)
 
 
@@ -389,13 +389,15 @@ else:
             m = u["conta_a"].modifiers.new("yarik", "BOOLEAN"); m.operation = "DIFFERENCE"; m.object = yk; m.solver = "EXACT"
             ara = kutu("ara_bugu", (0, 0, ZC), (PW - 0.08, 0.002, PH - 0.08), buzlu("ara_m", yogun=1.0))
             # aradaki buğuyu kesitte iki camın iç yüzlerine de damla olarak koy
-            d1 = damlalar(-G / 2, 900, ZC - PH / 2 + 0.06, ZC - 0.1, 0.003, 0.009, +1, "ara_d1"); d2 = damlalar(G / 2, 900, ZC - PH / 2 + 0.06, ZC - 0.1, 0.003, 0.009, -1, "ara_d2")
-            kesit_uygula([d1, d2, ara], x=0.0)
+            # kesit boolean'ı damla bulutunu kesmiyordu (kesilen yarıdaki damlalar havada kalıyordu): damlalar yalnız x<0'a konur
+            d1 = damlalar(-G / 2, 450, ZC - PH / 2 + 0.06, ZC - 0.1, 0.003, 0.009, +1, "ara_d1", xmax=-0.012); d2 = damlalar(G / 2, 450, ZC - PH / 2 + 0.06, ZC - 0.1, 0.003, 0.009, -1, "ara_d2", xmax=-0.012)
+            kesit_uygula([ara], x=0.0)
             nm = []
             for i in range(8):
-                bpy.ops.mesh.primitive_uv_sphere_add(radius=0.012, location=(-0.06 + random.uniform(-0.02, 0.02), random.uniform(-0.02, 0.02), zA - 0.08 - 0.04 * i))
+                bpy.ops.mesh.primitive_uv_sphere_add(radius=0.015, location=(-0.06 + random.uniform(-0.02, 0.02), random.uniform(-0.02, 0.02), zA - 0.08 - 0.04 * i))
                 o = bpy.context.object; o.data.materials.append(nem_m); bpy.ops.object.shade_smooth(); nm.append(o)
             kamera((0.95, -0.5, zA + 0.42), (-0.03, 0, zA + 0.12), 42, 3.2)
+            if "kar" in bpy.data.objects: bpy.data.objects["kar"].hide_render = True  # yakın kar taneleri ekranı dolduruyordu
             if ANIM:
                 yg = ara.data.materials[0].node_tree.nodes["yogun"]
                 yg.inputs[1].default_value = 0.0; yg.inputs[1].keyframe_insert("default_value", frame=1)
