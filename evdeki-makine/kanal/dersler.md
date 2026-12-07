@@ -74,3 +74,10 @@ Karamel/adam karakterleri ve insan yüzü tepkileri (yüzsüz, karaktersiz kanal
 - (7 Ara, em2) Animasyon (2 sn, 48 kare, 720x1280, 24 örnek) ≈20 dk; hareket ilk 0,5 sn'de belirgin olmalı (kabarcık hızı, kamera ilerlemesi ≥%25). t=0 karesi doğrudan yakın kadrajla başlasın (metin editörü).
 - (7 Ara, em2) Uzun sürer: tekrar okunan cümleler uzayabilir → toplam 30 sn'yi aşarsa ses_orijinal yedeği + atempo 1,07; sfx zamanları /1,07.
 - (7 Ara, em2) Müzik -17 dB bile sidechain yüzünden boşlukta -40 dBFS; -12 dB ile ≈ -35 dBFS (hedef). Yeni varsayılan muzik_db -12. Vurgu kelimesinin (ör. "şıklar") üstüne alt kesme efekti düşmesin; o cümlede alt kesme efekti konmaz.
+
+## em2 v3 dersleri (7 Ara)
+- Dış (yapay zekâ 3D) ve iç (Blender) modeli aynı silüet/kapak/sap ile kur; geçişi 0,2–0,3 sn çapraz geçişle bağla.
+- Buhar: küre boylarını çeşitlendir, yukarı doğru sol, kapakta ince sütun — "pamuk top" görünmesin.
+- Kapak yazısının üst satırı Shorts arayüzüne yakın olmasın (%6+ aşağıdan başla).
+- Kesme sonrası tüm ışıklar (LED dahil) sönmeli.
+- Ortam değişirse (lacivert stüdyo → mutfak) README kimlik bölümünü aynı gün güncelle.

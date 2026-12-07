@@ -1,5 +1,5 @@
 {
- "not": "Blender (araclar/blender/isitici_sahne.py), 1215x2160; s1 animasyonu klipler/s1.mp4",
+ "not": "Blender: iç kesit isitici_sahne.py (s1-s8, klipler s1,s5); dış görünüş dis_sahne.py + TRELLIS modeli (d1 klip+kare, d8)",
  "gorseller": [
   {
    "ad": "s1",
@@ -38,6 +38,16 @@
   },
   {
    "ad": "s8",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "d1",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "d8",
    "oran": "9:16",
    "bas": null
   }

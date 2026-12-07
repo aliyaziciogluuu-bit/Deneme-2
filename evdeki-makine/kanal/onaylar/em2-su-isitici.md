@@ -23,3 +23,9 @@
 | 1 | kalite kontrol | ONAY (ses 7, görsel 8, teknik 9) | "şıklar" üstünde plop, müzik kısık |
 | 2 | kalite kontrol | ONAY (ses 8) | plop kaldırıldı, müzik -12 dB (boşlukta ≈ -35 dBFS) |
 Teslim: em2_su_isitici.mp4 (cmp doğrulandı).
+
+## v3 — yeni görünüş (7 Ara)
+- Değişiklik: mutfak ortamlı yeni iç kesit kareleri (s1–s7), disk şıklama animasyonu (s5), yapay zekâ 3D dış görünüş açılış/kapanış (d1 klip, d8). Metin ve ses aynı.
+- Görsel denetçi: KABUL (isteğe bağlı: zemindeki siyah nokta, LED kesmeden sonra sönsün, buhar daha doğal, dış/iç silüet uyumu, yazıyı %4–5 aşağı).
+- Kalite kontrol: ONAY (koşul: teslim dosyası yeniden kopyalanıp cmp — yapıldı, AYNI). Puan ses 8 · görsel 8 · teknik 8.
+- son_kontrol: BÜTÜN TESTLER GEÇTİ. Teslim: em2_su_isitici.mp4 (v3).

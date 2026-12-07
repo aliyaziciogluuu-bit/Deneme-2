@@ -52,3 +52,8 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 - Sırada: kanal sahibinin "başla"sı → Blender sahneleri (s1–s8) + Puck ses + kurgu. Eksik CC0 efektler: buz, klik, (gerilim kontrol). Ağ: explainthatstuff.com ve howstuffworks.com izinli (kanal sahibi onayı).
 - ✅ (6 Ara) em1 video teslim edildi: `videolar/em1-termos/em1_termos.mp4` (28 sn), kalite kontrol + metin editörü ONAY. Yükleme/yayın tarihi kanal sahibinde. Kanal 3–4 hazır videoyla açılmalı (README disiplin).
 - ✅ (7 Ara) em2 su ısıtıcı teslim: `videolar/em2-su-isitici/em2_su_isitici.mp4` (30 sn), bütün denetimler ONAY. Sıradaki: em3 çift cam pencere (kanal_plani #3).
+
+## 7 Ara — em2 v3 teslim
+- Su ısıtıcı videosu yeni görünüşle yeniden üretildi: mutfak ortamlı kesit, disk şıklama animasyonu, yapay zekâ 3D dış görünüş açılış/kapanış. Görsel denetçi KABUL, kalite kontrol ONAY. Teslim: videolar/em2-su-isitici/em2_su_isitici.mp4 (v3, cmp doğrulandı).
+- Açık karar: mutfak ortamı kanalın yeni görsel kimliği mi? (termos lacivert stüdyodaydı.) Kanal sahibine soruldu.
+- Sıradaki: em3 çift cam pencere; dış/iç modelleri aynı silüetle kur (dersler.md em2 v3).

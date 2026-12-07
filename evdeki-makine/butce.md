@@ -9,3 +9,4 @@ Her harcamadan önce maliyet söylenir ve açık "evet/başla" alınır.
 | 7 Ara | em2 su ısıtıcı: Gemini TTS seslendirme (3 sahne + 6 cümle tekrar) | ≈0,03–0,08 (tahmin) | kanal sahibi "Başla" |
 | 7 Ara | em2: Blender görselleri + 2 sn animasyon, CC0 efektler | 0 | — |
 | 7 Ara | 3D model denemesi: nano-banana referans resmi (0,04) + TRELLIS resimden 3D (39 sn GPU) | ≈0,1 (tahmin) | kanal sahibi "Evet" |
+| 7 Ara | em2 v3 yeniden çizim (Blender, yerel) | 0 | kanal sahibi "Evet devam et" |
