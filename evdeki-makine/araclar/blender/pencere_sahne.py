@@ -115,7 +115,7 @@ pencere_uzak = isik_m("uzak", (1.0, 0.6, 0.25), 2.2)
 turuncu = isik_m("turuncu", (1.0, 0.45, 0.08), 8.0)
 soluk = isik_m("soluk", (0.5, 0.35, 0.2), 1.5)
 nem_m = isik_m("nem", (0.5, 0.75, 1.0), 4.0)
-hava_m = malzeme("hava", (1, 1, 1), puruz=0.6, isik=0.8, isik_renk=(0.9, 0.95, 1.0), alfa=0.25)
+hava_m = malzeme("hava", (1, 1, 1), puruz=0.6, isik=0.35, isik_renk=(0.9, 0.95, 1.0), alfa=0.18)
 
 parcalar = []   # kesitte kesilecek nesneler
 
@@ -323,8 +323,9 @@ else:
             k, hd = kamera((0.25, -0.75, 1.05), (0, YI, 0.95), 40, 2.8)
             hd.location = (0, YI, 0.95)
             puf = []
-            for i in range(14):
-                bpy.ops.mesh.primitive_uv_sphere_add(radius=random.uniform(0.05, 0.1), location=(random.uniform(-0.4, 0.4), random.uniform(-0.9, -0.5), random.uniform(0.7, 1.2)))
+            # nemli hava: küçük, soluk kabarcıklar; kameranın önünü kapatmaz (kamera y=-0.75)
+            for i in range(0):  # kabarcıklar odak dışında leke gibi duruyordu; kaldırıldı (em3)
+                bpy.ops.mesh.primitive_uv_sphere_add(radius=random.uniform(0.012, 0.028), location=(random.uniform(-0.35, 0.15), random.uniform(-0.38, -0.22), random.uniform(0.8, 1.12)))
                 o = bpy.context.object; o.data.materials.append(hava_m); bpy.ops.object.shade_smooth(); puf.append(o)
             if ANIM:
                 kb = dm.data.shape_keys.key_blocks["buyuk"]; kb.value = 0.0; kb.keyframe_insert("value", frame=1); kb.value = 1.0; kb.keyframe_insert("value", frame=ANIM)
@@ -333,7 +334,7 @@ else:
                 yg.inputs[1].default_value = 1.0; yg.inputs[1].keyframe_insert("default_value", frame=ANIM)
                 for o in puf:
                     p0 = o.location.copy(); o.keyframe_insert("location", frame=1)
-                    o.location = (p0.x, YI - 0.06, p0.z + 0.05); o.keyframe_insert("location", frame=ANIM)
+                    o.location = (p0.x, YI - 0.02, p0.z + 0.04); o.keyframe_insert("location", frame=ANIM)
     elif SAHNE == "b7":
         damlalar(YO, 1600, ZC - PH / 2 + 0.05, ZC + PH / 2 - 0.1, 0.004, 0.012, +1, "cig")
         bz = kutu("bugu_dis", (0, YO + 0.0004, ZC), (PW, 0.001, PH), buzlu("bugu_dis_m", yogun=0.7, alttan=False))
