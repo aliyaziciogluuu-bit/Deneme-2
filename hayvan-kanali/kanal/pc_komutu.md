@@ -250,3 +250,18 @@ Her yüklemede: başlık/açıklama/etiketler yukleme.txt'den (SABİT YORUM böl
  4) Rapor: üç videonun "Planlandı: <tarih saat>" ekran görüntüsü; 10, 14 ve 21 Ara'daki bütün planlı yayınların listesi (saatleriyle).
 Yayın günü sonrası (ayrı iş): sabit yorumu sabit_yorum.txt'den yaz ve sabitle. "İlgili video": boyun → sivilce yayına girince sivilce; donan el → boyun; sivilce → boyun.
 ```
+
+## ON BİRİNCİ KOMUT (07.12.2026 23:35 — "Sakın!" oynatma listesi; kanal sahibi onayı 07.12.2026 23:29 "hepsini yapmaya başla")
+```
+YouTube Studio (masaüstü), kanal Avludaki Komşular. YASAK: silme, yeniden yükleme, "Şimdi yayınla", video tarihlerine, başlıklarına, açıklamalarına dokunma.
+1) Önce "Sakın!" adlı oynatma listesi var mı bak; varsa yenisini açma.
+2) Yoksa yeni oynatma listesi: Başlık "Sakın! – Yapma, Önce İzle" · Açıklama "Yaptığımız sıradan bir şeyin vücutta ya da evde neye yol açtığını 25 saniyede gösteren Shorts'lar. Kaynaklar her videonun açıklamasında." · Görünürlük: Herkese açık.
+3) Listeye şu videoları ekle (yayında ya da planlı olabilir; bulamadığını raporla):
+   - Ayazda Demir Direği Sakın Yalama!
+   - Fare Pisliğini Sakın Süpürme!
+   - Hapşırığını Tutma! Boğazın Yırtılabilir
+   - Çamdaki Bu Keseden Köpeğini Uzak Tut!
+   - Boynunu Çıtlatma! Nadiren Damar Yırtar (planlı 10 Ara)
+   - Bu Sivilceyi Sıkma! Tehlike Üçgeni (planlı 21 Ara)
+4) Rapor: listenin adresi ve içindeki videoların ekran görüntüsü.
+```

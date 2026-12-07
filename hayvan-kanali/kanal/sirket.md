@@ -243,3 +243,10 @@ Kaynak: kanal/kucuk_kanallar_2026-11-26.md (vidIQ).
 
 - 5 Ara: ofis toplantısı (rakip yöntemleri + YouTube politika riski) → kanal/toplanti_2026-12-05_rakip.md. Masrafsız kurallar zack_tarzi.md'ye işlendi ("Politika ve çeşitlilik", "Rakip yöntemleri"). Analist uzaklığı hesapladı: Shorts ≈1,2 B/gün; 3 M/90 gün bunun ~27 katı, 20 M/90 gün ~180 katı; uzun video saati 20–50 kat uzak (tahmin). Önerilen gerçekçi ara hedefler (kanal sahibi onayı bekliyor): Ocak sonu 500 abone · Şubat sonu Shorts günlük ortalama 5 B · Mart sonu uzun videodan haftada 10 saat · 3 M kademesi 2027 2. yarı.
 - 5 Ara akşam: kanal sahibi toplantının 4 kararını onayladı → Hakkında metni yenilendi (kanal_aciklamasi.md), z11–z12 sözlü yorum sorusu testi, **haftada 3 Zack Shorts, video başı ≈5 $**, z10 ara kanca düzeltmesi.
+
+## Karar (07.12.2026 23:29): rakip analizi önerileri kural oldu
+Kanal sahibi: "kanal kuralına kaydet ve hepsini yapmaya başla". Ayrıntı: `.claude/skills/avludaki-komsular-yeni-video/references/zack_tarzi.md` → "Rakip analizi kararları".
+- Kobay karakter Necmi (adam karakterine ad), "Sakın …!" alt serisi (yalnız uyarı iskeleti) + "Sakın!" oynatma listesi.
+- Sıklık: haftada 3 Zack; son 6 Zack izlemeye devam ≥%55 ve 3 gün ortanca ≥1.500 görüntüleme → günde 1 (≈135 $/ay).
+- Her 10 Zack'te karne; ayda bir derleme.
+- Ayrı Karamel kanalı, Avlu Sakın serisi istikrarlı 1.500+ alana dek ertelendi.

@@ -154,8 +154,8 @@ Neden: YouTube para kazanma politikası (yardım 1311392, 5 Ara'da okundu) şunl
 3. **Karamel acı çekmez:** kan, gözyaşı, yatan/kıvranan hayvan yok; zararlı madde (çikolata, zehir) hayvanla aynı karede ağızda gösterilmez; Karamel uyarır, şaşırır, kaçar. Acıyı (gerekirse) insan karakter yaşar.
 4. **Karakter doktor değildir:** karakterler tedavi/ilaç önermez, kesin hüküm vermez. Anlatıcı kaynaklı bilgiyi verir, kararı "hekime/veteriner hekime danış" ile bırakır. Ev tedavisi tarifi (ılık bez vb.) yerine "hekime git" tercih edilir.
 5. **Üretim notu:** her yeni Shorts'un onay dosyasına tek satır: "Önceki iki videodan farkı: iskelet …, ara kanca …, adamın sonucu …, özü farklı olan şey …". Bu satır yoksa metin editörü RET verir.
-6. **Doldurmalı seri şablonu yok:** "Sakın …!" / "Karamel … yerse?" gibi tek kelimesi değişen cümle şablonları kullanılmaz. Oynatma listesi adı ortak olabilir.
-7. **Adama ad verilmez** (şablon izlenimini güçlendirir); izleyiciye "sen" diye hitap edilir. Adamın görünümü sabit: `ref_adam` her görsel çağrısında verilir.
+6. **Doldurmalı seri şablonu yok** — İSTİSNA 07.12.2026: "Sakın …!" alt serisi (aşağıda "Rakip analizi kararları"). "Karamel … yerse?" gibi öteki tek kelimesi değişen şablonlar yine kullanılmaz.
+7. ~~Adama ad verilmez~~ — DEĞİŞTİ 07.12.2026: adamın adı **Necmi** (kobay karakter, aşağıda). İzleyiciye yine "sen" diye hitap edilir. Görünümü sabit: `ref_adam` her görsel çağrısında verilir.
 
 ## Rakip yöntemleri (5 Ara, Zack D. Films analizi — ZORUNLU)
 1. **Açıklamayı göster:** "çünkü" bölümü en çok 1 cümle ve ≤10 kelime; aynı çekimde iç kesit ya da makro yakın plan, hemen ardından görünür sonuç. Dil–direk bu bölümde (0:07–0:13) %100→%60 kaybetti.
@@ -183,3 +183,14 @@ Neden: YouTube para kazanma politikası (yardım 1311392, 5 Ara'da okundu) şunl
 - Tarz: sade "3D eğitim modeli" kesiti (yazısız, jenerik), sahne ışığı ve renkleri Zack karelerine yakın. Görsel denetçiden yine KABUL alınır.
 - Örnek betik ve notlar: `evdeki-makine` dalı → `evdeki-makine/araclar/blender/BLENDER.md`, `termos_deneme.py` (`git fetch origin evdeki-makine && git show origin/evdeki-makine:evdeki-makine/araclar/blender/BLENDER.md`).
 - Maliyet 0 $; yalnız disk (≈1 GB) ve zaman. Kurmadan önce `df -h /` ≥ 6 GB.
+
+## Rakip analizi kararları (07.12.2026 23:29, kanal sahibi: "kanal kuralına kaydet ve hepsini yapmaya başla") — ZORUNLU
+Kaynak: "YouTube kanalları stratejisi" oturumu raporu (https://claude.ai/artifact/Rmf3pjLMoJ2gFneWqEWoMS), `kanal/oneriler.md` 7 Ara kaydı.
+1. **Kobay karakter Necmi:** Zack'in deney karakteri gibi her şeyi deneyen saf ama sevimli adam; görünüm `ref_adam` (kısa koyu saç, hafif sakal, lacivert tişört, gri eşofman). Anlatıcı adını en çok bir kez söyler ("Necmi yine …"), ilk 3 sn'de değil (ilk cümle iddia kalır). Karamel akıllı uyarıcı, Necmi deneyen. Politika güvencesi sürer: her 5 videonun en az 2'sinde Necmi kötü sonuç yaşamaz (doğru yapan o olur ya da hiç görünmez); son poz her videoda farklı; Necmi doktor değil, tavsiye vermez. Rakip karakterin adı, görünüşü, sözleri kopyalanmaz.
+2. **"Sakın …!" alt serisi:** yalnız **uyarı** iskeletindeki videolar "Sakın …!" başlığı/kancasıyla açılır ve "Sakın!" oynatma listesine girer. İskelet dönüşü sürer (art arda iki uyarı yok), bu yüzden seri en çok her 2 videoda 1. Her bölümün özü farklı olur (onay dosyasındaki "Önceki iki videodan farkı" satırı zorunlu).
+3. **2. cümle "Çoğu kişi … Ama …":** uyarı ve mit çürütme iskeletinde varsayılan; "Neden mi?" ara kancası açıklamadan hemen önce (döngü kuralı sürer: art arda aynı ara kanca yok). "Çünkü" tek cümle + tek iç kesit (Rakip yöntemleri 1–2).
+4. **10 videoda bir karne:** her 10 Zack Shorts'ta izlemeye devam, ort. izlenme %, 3 günlük görüntüleme tablosu (`kanal/veri/zack_karnesi.md`); Necmi'li ve Sakın'lı bölümler ayrıca işaretlenir.
+5. **Sıklık merdiveni:** şimdi haftada 3 Zack (16:00). Son 6 Zack'in izlemeye devam ortalaması ≥%55 **ve** 3 günlük görüntüleme ortancası ≥1.500 olursa günde 1'e çıkılır (≈4,5 $ × 30 ≈ 135 $/ay; çıkmadan önce Replicate bakiyesi kontrol edilir ve kanal sahibine tutar söylenir).
+6. **Aylık derleme:** her ay bir uzun Shorts derlemesi (büyüme fikri 2) — yeni üretim yok, izlenme saati.
+7. **Karamel kanalı ertelendi:** Avlu "Sakın" serisi 3 günde istikrarlı 1.500+ görüntüleme almadan ayrı Karamel kanalı açılmaz.
+8. **Beluga notu:** Beluga'da abone artışı 0 (format yoruluyor) → Beluga katmanı korunur ama tek başına büyütülmez; ses yoğunluğu ilk kareyi kurtarmaz.
