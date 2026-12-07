@@ -14,3 +14,11 @@
 
 ## Politika riski
 YouTube 15 Temmuz 2025'te "tekrarlayan içerik" kuralının adını "özgün olmayan içerik" (inauthentic content) yaptı. Hedefi, yalnızca konusu değişen şablon seri üretim videolar. Savunmamız: her sahnenin özgün öyküsü, farklı mekânlar, sahneye özel canlandırma ve aynı görüntüyü farklı ses ya da sürelerle yeniden yüklememek.
+
+## 7 Aralık 2026 – "YouTube kanalları stratejisi" oturumundan gelen rakip notu (vidIQ herkese açık verisi)
+
+- **Cozy Dream Window** (adı bize çok benziyor): 9.060 abone, 28 günde +4.530, Ekim'den beri günde ~1 uzun video. Başlıklarda "No Ads". En çok izlenen: "No Ads Cozy Christmas Ambience with Falling Snow & Crackling Fireplace…" 1,14 Mn. Son 48 video ortancası 12,6 B.
+- Büyük eski kanallar (Cozy Rain, Coffee Shop Vibes, Autumn Cozy) durgun; güçleri arşivden.
+- Calmed By Nature: "…[No Mid Roll Ads]" başlıklı kafe videosu 8,0 Mn. The Guild of Ambience: 3 saatlik yağmur+fırtına+şömine 48,8 Mn.
+- Öneriler: ad karışıklığına karşı küçük resimde sabit marka öğesi; "No Mid-Roll Ads" denemesi (YPP sonrası reklam geliriyle tartılmalı); 8 saatlik yağmurlu kafe; "Rain on Window for Sleep" gibi kalıcı aramalar; özgünlük; mevsim takvimi (Noel → kış/yağmur → Eylül–Ekim sonbahar kafe).
+- Tam rapor: https://claude.ai/artifact/Rmf3pjLMoJ2gFneWqEWoMS
