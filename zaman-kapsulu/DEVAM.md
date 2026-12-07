@@ -17,7 +17,7 @@ Bu dosya, Zaman Kapsülü işinin Avlu sohbetinden ayrı, yeni bir sohbette sür
 | ZK4 `zk4-kaset` | BİTTİ, onaylı (25 sn). Teslim `zk4_kaset.mp4`. |
 
 ## Sıradaki işler
-4 video hazır (5 Ara). Sırada: kanal sahibinin dinlemesi ve onayı → yayın takvimi (kanal 4 hazır videoyla açılır, sonra haftada 2–3). ZK1 200 TL kontrolü yapıldı.
+Yayında: ZK4 (5 Ara), ZK3 (7 Ara 19:00 planlı). Hazır: ZK2, ZK5, ZK1 (sıra bu; art arda iki "ya olsaydı" yok). Ölçüm: ZK4 72 sa 8 Ara 14:30, ZK3 24 sa 8 Ara 19:00.
 
 ## (Eski) ZK2–ZK4 adımları — tamamlandı
 1. Kliplerden kare sayfası çıkar ve gözle bak: dönme, şekil bozulması, yazı, duman, kıvılcım.
