@@ -63,3 +63,12 @@ Biçim: fikir · neden · maliyet · durum (Bekleyen / Onaylandı / Reddedildi).
 - **Neden:** "Isı nereden kaçıyor" sorusunu sahnenin içinde ödüllendirir; kanala özgü, tekrar kullanılabilen bir imza.
 - **Maliyet:** 0 $ (video.py grafik katmanı).
 - **Durum:** Bekleyen — termos kurgusunda denenebilir.
+
+## Büyük kanallardan alınacaklar (7 Ara, kanal sahibi: "gerçekten izlensin, işinin en iyisi olsun")
+Kaynak: Jared Owen ve Animagraffs (ikisi de Blender), Engineering Mindset, Branch Education, Steve Mould. Hepsi 0 $ (yalnız çizim süresi).
+10. **Patlatılmış görünüm + parça parça kurulum (Jared Owen):** parçalar havada ayrılır, sırayla yerine oturur. em3'te pencere. — Bekleyen (em3'e önerildi)
+11. **Isı kamerası görünümü (Engineering Mindset dili):** sahne bir anda "termal kamera" renklerine döner (mor-turuncu); tek camdan ısı kaçar, çift cam soğuk kalır. Kanalın imzası olabilir (kombi, buzdolabı, termosta da). — Bekleyen
+12. **Yavaş çekim fizik (Steve Mould dili):** buğunun damla damla oluşması, buharın yoğuşması büyütülmüş ve yavaşlatılmış. — Bekleyen
+13. **Döngülü son (Shorts):** son kare ilk kareye bağlanır, video kendiliğinden tekrar başlar → izlenme süresi artar. — Bekleyen
+14. **Ses logosu:** her videonun sonunda aynı kısa "klik + kabuk kapanma" (öneri 5 ile birleşir). — Bekleyen
+15. **Uzun video (Branch Education):** 4–5 Shorts'tan sonra 6–10 dk "Evindeki 5 makinenin içi" derlemesi; gelir uzun videodan. — Bekleyen
