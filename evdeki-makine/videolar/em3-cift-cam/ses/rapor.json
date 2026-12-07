@@ -1,10 +1,11 @@
 {
  "000": {
-  "yazi": "Camında buğu mu var? Üç yerden biri olabilir.",
-  "duyulan": "Camın da buğu mu var? Üç yerden biri olabilir.",
+  "yazi": "Camın terliyor mu? Üç yerden biri olabilir.",
+  "duyulan": "Camın terliyor mu, üç yerden biri olabilir.",
   "hata": 0,
-  "sure": 3.02,
-  "uygun": true
+  "sure": 2.78,
+  "uygun": true,
+  "tek_basina": true
  },
  "001": {
   "yazi": "İki camın arasında kapalı, kuru bir boşluk var.",
