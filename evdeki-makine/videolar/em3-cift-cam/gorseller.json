@@ -1,0 +1,50 @@
+{
+ "not": "Blender: araclar/blender/pencere_sahne.py (b1-b9, klipler b1 b3 b6 b8); son çekim b1 ilk karesiyle biter (döngülü son)",
+ "gorseller": [
+  {
+   "ad": "b1",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "b2",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "b3",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "b4",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "b5",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "b6",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "b7",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "b8",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "b9",
+   "oran": "9:16",
+   "bas": null
+  }
+ ]
+}
