@@ -76,22 +76,29 @@
    "ad": "Mekanizma",
    "cumleler": [
     {
-     "yazi": "Doksan dörtteyim, beşi çeviriyorum; akım tam beş kez kesiliyor.",
+     "yazi": "Yıl doksan dört; beşi çeviriyorum, akım tam beş kez kesiliyor.",
      "dayanak": "Pulse dialing: n rakamı n darbe (en yaygın kodlama)",
      "sahne": "s2: diskin geri dönüşü yakın planda, Kapsül'ün parmağı diskten çekiliyor, disk hızla dönüyor",
      "sfx": [
       {
        "ad": "freesound/cizik.mp3",
-       "t": 1.14,
+       "t": 0.98,
        "db": -23,
        "sure": 0.5,
        "beluga": true
       },
       {
        "ad": "freesound/kayma.mp3",
-       "t": 2.42,
+       "t": 2.11,
        "db": -23,
        "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 3.24,
+       "db": -23,
+       "sure": 0.6,
        "beluga": true
       }
      ]
@@ -108,17 +115,17 @@
        "sure": 0.8
       },
       {
-       "ad": "freesound/ding.mp3",
+       "ad": "freesound/kagit_hisirti.mp3",
        "t": 0.86,
        "db": -23,
-       "sure": 0.6,
+       "sure": 0.5,
        "beluga": true
       },
       {
-       "ad": "freesound/kagit_hisirti.mp3",
+       "ad": "freesound/plop.mp3",
        "t": 1.87,
        "db": -23,
-       "sure": 0.5,
+       "sure": 0.4,
        "beluga": true
       }
      ]
@@ -135,14 +142,14 @@
        "sure": 1.5
       },
       {
-       "ad": "freesound/plop.mp3",
+       "ad": "freesound/deklansor.mp3",
        "t": 1.04,
        "db": -23,
-       "sure": 0.4,
+       "sure": 0.5,
        "beluga": true
       },
       {
-       "ad": "freesound/deklansor.mp3",
+       "ad": "freesound/cizik.mp3",
        "t": 2.23,
        "db": -23,
        "sure": 0.5,
@@ -161,24 +168,24 @@
      "sahne": "s5: Kapsül ahizenin yuvasındaki tuşa ritimle basıyor, dudakları sayıyor, şaşkın-gururlu",
      "sfx": [
       {
-       "ad": "freesound/cizik.mp3",
+       "ad": "freesound/kayma.mp3",
        "t": 0.94,
        "db": -23,
        "sure": 0.5,
        "beluga": true
       },
       {
-       "ad": "freesound/kayma.mp3",
+       "ad": "freesound/ding.mp3",
        "t": 2.03,
        "db": -23,
-       "sure": 0.5,
+       "sure": 0.6,
        "beluga": true
       },
       {
-       "ad": "freesound/ding.mp3",
+       "ad": "freesound/kagit_hisirti.mp3",
        "t": 3.11,
        "db": -23,
-       "sure": 0.6,
+       "sure": 0.5,
        "beluga": true
       }
      ]
@@ -200,17 +207,17 @@
        "sure": 0.8
       },
       {
-       "ad": "freesound/kagit_hisirti.mp3",
+       "ad": "freesound/plop.mp3",
        "t": 1.05,
        "db": -23,
-       "sure": 0.5,
+       "sure": 0.4,
        "beluga": true
       },
       {
-       "ad": "freesound/plop.mp3",
+       "ad": "freesound/deklansor.mp3",
        "t": 2.26,
        "db": -23,
-       "sure": 0.4,
+       "sure": 0.5,
        "beluga": true
       }
      ]
