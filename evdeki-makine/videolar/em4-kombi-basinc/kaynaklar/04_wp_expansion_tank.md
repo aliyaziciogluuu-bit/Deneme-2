@@ -1,0 +1,8 @@
+# 04 — Wikipedia (en): Expansion tank
+Açılma: 2026-12-07 · https://en.wikipedia.org/wiki/Expansion_tank · Başlık: Expansion tank - Wikipedia · Tam metin: wp_expansion_tank_tam.txt
+- D1: "An expansion tank or expansion vessel is a small tank used to protect closed water heating systems and domestic hot water systems from excessive pressure. The tank is partially filled with air, whose compressibility absorbs excess water pressure caused by thermal expansion"
+- D2 (diyafram, iki taraf): "The modern vessel is a small container or tank divided in two by a rubber diaphragm. One side is connected to the pipework of the heating system and therefore contains water. The other, the dry side, contains air under pressure, and normally a Schrader valve (car-tire type valve stem) for checking pressures and adding air when needed."
+- D3 (çalışma): "When the heating system is empty or at the low end of the normal range of working pressure, the diaphragm is pushed against the water inlet; as the water pressure increases, the diaphragm moves, compressing the air on its other side."
+- D4 (eski tip, havası kayar): "This now-obsolete style would gradually transfer air from the tank to the highest point in the system"; modern: "The rubber diaphragm in modern expansion tanks prevents this undesired transfer of air"
+- D5 (SAYI, videoda YOK): "A minimum pressure of 28–34 kPa; 0.28–0.34 bar (4–5 psi) at the top of a closed hydronic system is suggested." (kombi manometre değeri DEĞİL; kullanma)
+- BULUNAMADI: ön basınç (hava tarafı) kaybedilince sistem basıncının nasıl davrandığı bu sayfada yazmıyor; yalnız "air under pressure ... adding air when needed" geçiyor.

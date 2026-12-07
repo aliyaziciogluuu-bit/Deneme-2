@@ -1,0 +1,144 @@
+{
+ "dikey": true,
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.74,
+ "glitch": false,
+ "muzik": "lyria_merak",
+ "muzik_db": -12,
+ "ses_adi": "Puck",
+ "seri": "evdekimakine",
+ "imza": "⚙️ EVDEKİ MAKİNE\nEvindeki aletin içini gör: nasıl çalışır, neden bozulur, nasıl tasarruf edilir. Yeni makineleri kaçırmamak için abone ol.",
+ "beyan": "Kesit görselleri 3D olarak hazırlanmıştır; seslendirme yapay zekâ ile yapılmıştır. Çizimler ölçekli değildir, parçalar okunurluk için büyük gösterilmiştir.",
+ "tur": "kisa",
+ "uslup": "Curious, warm young male narrator, native Istanbul Turkish, revealing a surprising little secret to a friend, quick natural pace (about 2.6 words per second), a tiny suspense pause before the reveal in the first two lines, confident and friendly, not shouting.",
+ "bitis_sn": 1.2,
+ "iskelet": "b — neden bozulur (em3: d teşhis, em2: c mit–gerçek). Kanca: 'su hiç azalmamalı' (beklenmedik bilgi) → çünkü kapalı devre → tank ve ventil → asıl cevap: sürekli su eklemek genelde kaçak. Petek havası ve tank ön basıncı KAYNAKSIZ (arşiv 3.5, 3.7) → metne konmadı.",
+ "baslik": "Kombi Basıncı Neden Düşer? 🔥",
+ "kanca": [
+  "BASINÇ",
+  "NEDEN DÜŞER?"
+ ],
+ "ilk_kare": "Blender: salonda duvar tipi kombi, ön kapak kesik; kapalı devrede dönen açık mavi su ve turuncu ısınan su, peteklere giden borular; 0. karede yakın.",
+ "kapsam": "Kombinin kapalı ısıtma devresi; genleşme tankı (diyafram, hava tarafı) ve emniyet ventilinin görevi; basıncın sürekli düşmesinin genelde kaçak işareti olması; yetkili servis ve kılavuz. Tamir/doldurma/hava alma tarifi YOK; bar değeri YOK.",
+ "sahneler": [
+  {
+   "ad": "Kanca",
+   "cumleler": [
+    {
+     "yazi": "Kombindeki su, aslında hiç azalmamalı.",
+     "dayanak": "'The water is permanently sealed inside the system' (01 A1); 'closed-loop systems normally lose little water' (05 E1)",
+     "sahne": "k1: salonda duvar kombisi, kesik kapak, su dolaşımı; kamera yaklaşıyor",
+     "sfx": [
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 0.0,
+       "db": -15,
+       "sure": 0.7
+      }
+     ]
+    },
+    {
+     "yazi": "Çünkü aynı su, kapalı bir devrede dönüp duruyor.",
+     "dayanak": "'the same water circulates around your home every single day' (01 A1); 'closed loop; the same water is heated and then reheated' (03 C2)",
+     "sahne": "k2: kombi → petekler → kombi döngüsü, akış okları",
+     "sfx": [
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 0.3,
+       "db": -15,
+       "sure": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Nasıl çalışır",
+   "cumleler": [
+    {
+     "yazi": "Isınan su genleşir; tanktaki sıkışan hava bunu emer.",
+     "dayanak": "'divided in two by a rubber diaphragm ... The other, the dry side, contains air under pressure' (04 D2); 'compressibility absorbs excess water pressure caused by thermal expansion' (04 D1)",
+     "sahne": "k3: genleşme tankı kesiti; diyafram hava tarafına doğru esner",
+     "sfx": [
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 0.5,
+       "db": -15,
+       "sure": 0.5
+      }
+     ]
+    },
+    {
+     "yazi": "Basınç çok artarsa, emniyet ventili su atar.",
+     "dayanak": "'A safety valve allows water to escape from the system when pressure becomes too high' (03 C3)",
+     "sahne": "k4: emniyet ventili açılır, birkaç damla dışarı",
+     "sfx": [
+      {
+       "ad": "freesound/klik.mp3",
+       "t": 0.4,
+       "db": -14,
+       "sure": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Neden düşer ve kapanış",
+   "cumleler": [
+    {
+     "yazi": "Sürekli su eklemen gerekiyorsa, genelde bir yerde kaçak vardır.",
+     "dayanak": "'this generally indicates a system leak if new water is needing to be added' (06 F4)",
+     "sahne": "k5: boru bağlantısında küçük damla, devredeki su seviyesi yavaşça iniyor",
+     "sfx": [
+      {
+       "ad": "freesound/hata.mp3",
+       "t": 0.3,
+       "db": -16,
+       "sure": 0.6
+      }
+     ]
+    },
+    {
+     "yazi": "Kaçağı yetkili servis bulur; basınç için kılavuzuna bak.",
+     "dayanak": "Tesisat kırmızı çizgisi (README): tamir tarifi yok, 'yetkili servis' ve 'cihazının kılavuzuna bak'; 'serviced by a qualified technician every year' (12 L4)",
+     "sahne": "k7: kombi bütün, kapak kapanır (kapanış imzası)",
+     "sfx": []
+    },
+    {
+     "yazi": "Senin kombinde en son ne zaman su ekledin?",
+     "dayanak": "kapanış sorusu = sabit yorum",
+     "sahne": "k1'e dönüş (döngü)",
+     "sfx": [
+      {
+       "ad": "freesound/klik.mp3",
+       "t": 1.3,
+       "db": -14,
+       "sure": 0.3
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "aciklama": "Kombinin basıncı neden düşer? Önce şunu bil: kombideki su kapalı bir devrede döner, normalde azalmaz. 🔥\nÖnceki makine: Çift camın arasında buğu varsa ne demek? 🪟\nIsınan su genleşir; genleşme tankındaki sıkışan hava bunu karşılar. Basınç çok artarsa emniyet ventili su atar.\nSürekli su eklemen gerekiyorsa bu genelde bir kaçak işaretidir.\nKombinin içini açma; kaçak ve basınç için yetkili servise danış, basınç aralığı için cihazının kılavuzuna bak.\nKarbonmonoksit renksiz ve kokusuzdur: evde dedektör bulundur, kombine her yıl yetkili servis bakımı yaptır.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇\n",
+ "sabit_yorum": "Senin kombinde en son ne zaman su ekledin? 👇",
+ "etiketler": [
+  "kombi basıncı neden düşer",
+  "kombi basınç düşmesi",
+  "kombi nasıl çalışır",
+  "genleşme tankı",
+  "emniyet ventili",
+  "evdeki makine",
+  "nasıl çalışır"
+ ],
+ "kaynaklar": [
+  "Chris Woodford, \"Gas central heating boilers and furnaces - How do they work?\", Explain that Stuff: https://www.explainthatstuff.com/gasboilers.html",
+  "Wikipedia, \"Central heating\": https://en.wikipedia.org/wiki/Central_heating",
+  "Wikipedia, \"Expansion tank\": https://en.wikipedia.org/wiki/Expansion_tank",
+  "Wikipedia, \"Hydronics\": https://en.wikipedia.org/wiki/Hydronics",
+  "Wikipedia, \"Automatic bleeding valve\": https://en.wikipedia.org/wiki/Automatic_bleeding_valve",
+  "Carbon monoxide poisoning (NHS): https://www.nhs.uk/conditions/carbon-monoxide-poisoning/"
+ ],
+ "atempo": 1.1
+}

@@ -1,0 +1,6 @@
+# 03 — Wikipedia (en): Central heating
+Açılma: 2026-12-07 · https://en.wikipedia.org/wiki/Central_heating · Başlık: Central heating - Wikipedia · Tam metin: wp_central_heating_tam.txt
+- C1 (liste maddeleri ayrı satırlar): "A boiler (or a heat exchanger for district heating) which heats water in the system" · "Pump to circulate the water" · "Radiators through which the heated water passes in order to release heat into rooms."
+- C2 (kapalı devre): "The circulating water systems use a closed loop; the same water is heated and then reheated. A sealed system provides a form of central heating in which the water used for heating circulates independently of the building's normal water supply."
+- C3 (BASINÇ ANAHTARI): "An expansion tank contains compressed gas, separated from the sealed-system water by a diaphragm. This allows for normal variations of pressure in the system. A safety valve allows water to escape from the system when pressure becomes too high, and a valve can open to replenish water from the normal water supply if the pressure drops too low."
+- C4 (resim yazısı): "A straight braided filling loop used to add water to a sealed central heating system in the UK" (doldurma hattı; videoda yöntem anlatılmaz: kılavuz/servis)
