@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="canonical" href="https://www.explainthatstuff.com/how-heat-exchangers-work.html">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+  <title>How do heat exchangers work? - Explain that Stuff</title>
+  <meta name="keywords" content="heat, exchanger, plate, fin, fluid, gas, liquid">
+  <meta name="description" content="An easy-to-understand introduction to how a heat exchanger passes heat energy from one fluid (liquid or gas) to another.">
+<link rel="shortcut icon" href="https://cdn4.explainthatstuff.com/favicon.ico">
+<meta property="og:url" content="http://www.explainthatstuff.com/how-heat-exchangers-work.html">
+<meta property="og:type" content="article">
+<meta property="article:publisher" content="https://www.facebook.com/explainthatstuff">
+<meta property="article:author" content="https://www.chriswoodford.com/">
+<meta property="article:published_time" content="2009-09-19">
+<meta property="article:modified_time" content="2023-02-18">
+<meta property="og:site_name" content="Explain that Stuff">
+<meta property="og:title" content="How do heat exchangers work?">
+<meta property="og:description" content="What are the different types of heat exchangers and what are they used for?">
+<meta property="og:image" content="https://cdn4.explainthatstuff.com/og-large-heat-exchanger.png">
+<meta property="fb:app_id" content="1678539732394615">
+
+<meta name="theme-color" content="#1D3557">
+<meta name="robots" content="max-image-preview:large">
+<!--
+<link href="https://fonts.googleapis.com/css2?family=Lato&display=swap" rel="stylesheet">
+-->
+<link rel="preload" href="https://www.explainthatstuff.com/fonts/lato-v23-latin-regular.woff2" crossorigin="anonymous" as="font" type="font/woff2">
+<link rel="preconnect" href="https://cdn4.explainthatstuff.com/">
+
+<style>
+/* lato-regular - latin */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url('https://www.explainthatstuff.com/fonts/lato-v23-latin-regular.eot'); /* IE9 Compat Modes */
+  src: local(''),
+       url('https://www.explainthatstuff.com/fonts/lato-v23-latin-regular.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+       url('https://www.explainthatstuff.com/fonts/lato-v23-latin-regular.woff2') format('woff2'), /* Super Modern Browsers */
+       url('https://www.explainthatstuff.com/fonts/lato-v23-latin-regular.woff') format('woff'), /* Modern Browsers */
+       url('https://www.explainthatstuff.com/fonts/lato-v23-latin-regular.ttf') format('truetype'), /* Safari, Android, iOS */
+       url('https://www.explainthatstuff.com/fonts/lato-v23-latin-regular.svg#Lato') format('svg'); /* Legacy iOS */
+}
+td.grey{background-color:#eae2b7}div.ymal td{padding:0 1em;text-align:center;border:none}div.ymal table{border:none;background-color:#eae2b7;width: 100%;}div.boxwarning h2{padding:5px;margin:0;background-color:#e63946;color:#eae2b7}div.alsoon a,div.alsoon a:hover{background:0 0;border:0;font-weight:700}div.alsoon a:hover{color:#fff;text-decoration:underline}div.alsoon h2{color:#fff}span.bold{font-weight:700}span.slinks{color:#999}span.chem{font-size:75%;vertical-align:sub}span.super{font-size:75%;vertical-align:super}span.equation{font-size:150%}span.question{float:right;color:#bbb;font-size:300px;line-height:100px}span.pre{font-family:Courier New,Courier,monospace}body,td{font-family:"Lato",sans-serif}span.highlight{font-weight:700;color:#000}mark{background-color:#eae2b7}li.narrow{padding:0}div.boxcw{border:1px solid #999;padding:1em;font-size:80%;margin-top:1em;}div.boxcw h2{font-variant:small-caps;padding-top:0}div.smallrefs{font-size:80%}
+@media screen and (max-width:480px){
+span.credit,span.slinks{font-size:80%}span.credit,span.italic{font-style:italic}table,tbody{max-width:100%}h3,table h2{padding-top:0}p{padding:0}table,td{border:1px solid #999}div.alsoon a{color:#fff;text-decoration:none}td,th{padding:.2em}body{padding:0;margin:0;color:#222;line-height:1.5;overflow-x:hidden}
+table{margin:0}th{border-style:solid;border-width:1px;background-color:#eae2b7}td{background-color:#fff;vertical-align:top;font-size:90%}p.adtop,p.center{text-align:left}textarea{width:100%;font-size:100%}h1,h2,h3,h4{color:#1d3557;line-height:1.2}h2,h3,h4{padding-top:1em}h1{padding:0 0 .2em;margin:0}a:link{color:#457b9d;text-decoration:underline}a:visited{color:#7f3558}div.header{padding:0;margin:0;background-color:#1d3557;float:left;width:210px}div.newsitem{clear:both;margin-bottom:.5em;border:solid #eae2b7;border-width:0 0 1px}div.headwrap{background-color:#1d3557;height:60px;padding:0 .5em}div.container,div.mobilenav a{background-color:#fff}div.adtop{padding:2em 0;text-align:center;width:100%}div.adrightsm{padding:0;margin:0}div.cc{font-size:80%;margin:.5em}div.crumb,div.newsearch{display:none}div.nav{display:none}div.bottom-search2{display:none}div.advinfo2{padding:1em 0;font-weight:700}div.mobilenav{float:right;text-align:center;margin:0;padding:1em .5em .5em;font-weight:700;color:#ddd}div.mobilenav a{color:#1d3557;text-decoration:none;font-weight:700;border:2px solid 1d3557;padding:.2em}
+div.mobilenav2,div.mobilesrch{margin:.5em;padding:0;text-align:center;font-size:150%}div.mobilenav2 a,div.mobilesrch a{color:#fff;text-decoration:none}div.mobilenav2{float:right;background:#1d3557}div.mobilesrch{float:left}div.main2{padding:.2em 1em}div.bottomsquare{padding:1em 0;margin:0 -1em;text-align:center;max-width:100%}div.alsoon,div.footer{text-align:left;text-decoration:none;font-weight:700;clear:both}div.box{padding:1em;background-color:#eae2b7;border-color:#1d3557;border-style:solid;border-width:0;margin:1em}div.box h2{padding:5px;margin:0;background-color:#1d3557;color:#fff}div.box img{border-color:#ccc;border-style:solid;border-width:1px}div.boxwarning{padding:1em;border:5px solid #e63946;background-color:#eae2b7;margin:1em}div.sharesites{margin:1em .5em 0}div.sharesites li.inline2{padding:10px;display:inline}div.googlesearch{margin:2em 0}div.alsoon{padding:.5em;background:#1d3557;margin-top:2em}div.alsoon li.inline{border:solid #666;border-width:0 0 1px;padding:0 1em 1em;margin:0 0 1em}div.alsoon li.inline2{border:solid #666;border-width:0 0 1px;padding:0 1em 1em;display:list-item}
+div.footer{padding:.5em;background-color:#457b9d}div.footer a:hover{color:#eae2b7;text-decoration:underline;font-weight:700;background:0 0;border:0}div.footer a{color:#eae2b7;text-decoration:none;font-weight:700;background:0 0}div.footer li.inline{border:solid #aaa;border-width:0 0 1px;padding:0 1em 1em;margin:1em 0}div.footer ul.nobull{list-style-type:none;padding-bottom:1em}div.totop{clear:both;padding:1em;background:#1d3557;text-align:right;font-weight:700;text-decoration:none;color:#fff}div.totop a,div.totop a:hover{color:#fff;background:0 0;border:0;font-weight:700}div.totop a:hover{text-decoration:underline}div.totop a{text-decoration:none}div.tableft,div.tabright{float:left}div.tabclear{clear:both}div.pullquote{margin:1em;text-align:center;font-size:100%;background-color:#eae2b7;border:0 solid #ccc}div.citation{font-size:70%;color:#666;width:90%;overflow-x:scroll}div.sharebot{padding-top:1em}div.sharetop{padding-top:.5em}div.alphabet{line-height:2;font-size:150%;color:#ccc}span.slinks2{color:#999;font-weight:700}
+li{padding:.5em 0}li.inline{border:solid #aaa;border-width:0;padding:0 1em}li.inline2{padding:0 1em;display:inline}div.sharesites li.inline2{padding:0}li.shr{display:inline;padding:0 1em 0 0}ol,ul{padding:0 0 0 1.5em;margin:0}ul.nobull{list-style-type:none;padding:0;margin:0}img.headlogo{width:200px;height:31px}img{max-width:95%;height:auto;aspect-ratio:attr(width)/attr(height);margin:.5em 0;border:none}img#left,img#right{margin:1em 0;border:none}img.icentno,img.ileftno,img.irightno{padding:1px;border:0 solid #999}img.icentno{margin:.5em}span.desktoponly{display:none}img.footlogo{width:200px;height:31px}}
+@media screen and (min-width: 481px) {html{overflow-y:scroll}span.credit,span.slinks{font-size:85%}div.ymal img{width:150px;height:150px}h1.center,h2.grey,p.adtop,p.center{text-align:center}div.crumb,span.credit,span.italic{font-style:italic}table,td{border:0px solid #999}table.lines,td.lines,tr.lines{border:1px solid #999}h3,table h2{padding-top:0}p{padding:0}a:visited{color:#7f3558}a:link,div.alsoon a{text-decoration:none}div.alsoon a{color:#fff}img#bmk2{vertical-align:middle}img{max-width:100%;height:auto}td{vertical-align:top}img.footlogo{padding:0;width:200px;height:31px}div.headwrap{height:110px;width:100%;background-color:#1d3557;}
+td,th{padding:0em}body{padding:0;margin:0;background-color:#fff;color:#222;line-height:1.5;font-size:larger}table{margin:0em}th{border-style:solid;border-width:1px;background-color:#eae2b7}td.lines{padding:1em;}h2.grey{font-weight:700;padding:.5em;border:solid #eae2b7;border-width:2px 0 0}h2,h3{padding-top:1em}a.butred,a.butred:hover,a.button,a.button:hover{padding:.2em;font-weight:700}h1,h2,h3,h4{color:#1d3557}a:link{color:#457b9d}a:link:hover{color:#e63946;text-decoration:underline}a.butred,a.butred:hover,a.button,a.button:hover,a:visited:hover,div.header a:visited,div.header a:visited:hover,div.nav{text-decoration:none}a:visited:hover{color:#e63946}a.button{color:#fff;background-color:#1d3557}a.button:hover{color:#1d3557;background-color:#fff;border:2px solid navy}a.butred{color:#eae2b7;background-color:#1d3557;font-size:150%;margin-left:2em;}a.butred:hover{color:#fff;background-color:#1d3557}div.newsitem{clear:both;margin-bottom:1em}div.header{padding:0 1em;float:left;background-color:#1d3557;width:50%;}div.alphabet{line-height:2;font-size:150%;color:#ccc}div.container{background-color:#fff;min-height:700px}div.searchtop{background-color:#1d3557;}div.crumb,div.nav{background-color:#457b9d}div.adtop{padding:0 0 .5em;clear:both;text-align:center}div.adrightlg,div.adrightsm{float:right;font-size:90%;color:#999;text-align:center;margin-right:5%}div.adrightsm{width:300px;height:250px;padding:1em 0 2em 2em}div.desktopbtf{height:300px;margin:2em}div.adrightlg{width:350px;height:350px;padding:1em 0 2em 3em}div.cc{text-align:center;margin-left:10%;margin-right:10%;padding-bottom:2em;font-size:80%;color:#444}div.crumb{clear:both;padding-top:.3em;font-size:70%;color:#eae2b7;text-align:center}div.alsoon,div.footer,div.nav{font-size:80%;text-align:center;clear:both}div.advinfo2{text-align:center;padding:2em;font-weight:700}div.nav{font-weight:700;border-width:0;border-style:solid;border-color:#bbb}div.bottomsquare,div.main2{padding-bottom:1em;margin-left:15%;margin-right:15%}
+div.nav a,div.nav a:hover{color:#fff;background:0 0;border:0;font-weight:700}div.nav a:hover{text-decoration:underline}div.alsoon,div.footer,div.nav a{text-decoration:none}div.main2{padding-top:5px}div.bottomsquare{padding-top:1em;padding-right:2em;height:350px}div.box{padding:40px;background-color:#eae2b7;border-color:#1d3557;border-style:solid;border-width:0;margin:2em 15%}div.box h2{padding:5px;margin:0;background-color:#1d3557;color:#fff;border:0 solid #ddd}div.box img{border-color:#ccc;border-style:solid;border-width:1px;max-width:100%;height:auto;}div.boxwarning{padding:40px;border:5px solid #e63946;background-color:#eae2b7;margin-left:15%;margin-right:15%}div.sharesites{margin-top:2em;margin-left:5%;margin-bottom:2em;margin-right:5%}div.bottom-search2{margin-top:1em;margin-left:5%;margin-bottom:1em;margin-right:5%}div.googlesearch{margin:0 20%}div.alsoon{padding:0 0 .5em;background:#1d3557;font-weight:700;line-height:200%}div.footer{padding:1em;background-color:#457b9d;font-weight:700}div.crumb a,div.crumb a:hover{color:#eae2b7}div.footer a,div.footer a:hover{color:#eae2b7;font-weight:700;background:0 0;border:0}
+div.footer a:hover{text-decoration:underline}div.footer a{text-decoration:none}div.footer li.inline{display:inline;border:solid #444;border-width:0 1px 0 0;padding:0 5px}div.tableft{float:left;margin:1em;width:40%}div.tabright{float:right;margin:1em;width:40%}div.tabclear{clear:both;border-width:0 0 1px;border-style:dashed;border-color:#ddd}div.pullquote{width:300px;border:2px solid #fff;background-color:#eae2b7;float:right}div.pullquote{margin:1em 0 1em 1em;text-align:center;font-size:120%;color:#1d3557}div.pullquotebox{border:solid #fff;border-width:1px 0;background-color:#eae2b7}div.sharebot{padding-top:1em}div.totop{clear:both;background-color:#457b9d;text-align:right;font-size:90%;font-weight:700;text-decoration:none;color:#eae2b7;padding-right:.5em}div.totop a,div.totop a:hover{font-weight:700;background:0 0;border:0}div.totop a:hover{color:#eae2b7;text-decoration:underline}div.totop a{color:#eae2b7;text-decoration:none}div.citation{border:1px dotted #ddd;padding:.5em;width:90%}span.slinks2{color:#999}
+span.dropcap{float:left;color:#222;font-size:100px;line-height:70px;padding-top:2px;font-family:serif,Georgia}li{padding:5px}li.inline,li.inline2{padding:0 5px;display:inline}li.inline{border:solid #aaa;border-width:0 1px 0 0}div.sharesites li.inline2{padding:0}li.shr{display:inline;padding:0 5px 0 0}ul.nobull{list-style-type:none;padding:0;margin:0}img{border:none}img.icentno,img.ileftno,img.irightno,img.itopno{padding:1px;border:0 solid #999}img.ileft{float:left;margin:1em 1em 1em 0}img.iright{float:right;margin:1em 0 1em 1em}img.icentno{margin:.5em}img.ileftno{float:left;margin:1em 2em 1em 0}img.irightno{float:right;margin:1em 0 1em 2em}img.itopno{float:left;margin:1em 2em 1em 0}img#left,img.itop{float:left;margin:1em 1em 1em 0}img#right{float:right;margin:1em 0 1em 1em}img#bmk2{width:120px;height:50px;margin-right:1em}div.contentsbox{padding:.5em 1em;margin:1em 2em 1em 0;background-color:#eae2b7;border-color:#f77f00;border-style:solid;border-width:0;font-size:90%;width:30%;float:left}div.newsearch{width:30%;float:left;background-color:#1d3557;}
+div.contentsbox h3{padding:5px;margin:0;color:#222}div.contentsbox ol{padding:0 1em}span.desktoponly{font-size:medium;}div.contentsbox ul{padding:0;margin:0;list-style-type:none}img.headlogo{width:600px;height:94px}div.mobilenav2,div.mobilesrch{display:none}}@media screen and (max-width:350px){div.header{width:150px}img.headlogo{width:150px;height:24px}}@media screen and (min-width:1440px){div.header{width:500px}img.headlogo{width:600px;height:94px}div.headwrap{}body{line-height:1.5;font-size:22px}div.main2{margin-left:20%;margin-right:20%}}
+</style>
+</head>
+
+<body itemscope itemtype="http://schema.org/Article"><a name="pagetop"></a>
+
+
+
+<!-- begin responsive headdt -->
+<div class="headwrap">
+<div class="header">
+<a class="img" href="/"><IMG class="headlogo" ALT="Explain that Stuff" src="https://cdn4.explainthatstuff.com/ets-wide-logo-rgb.png" width="200" height="31"></a>
+</div>
+
+<div class="searchtop">
+<div class="newsearch">
+<script async src="https://cse.google.com/cse.js?cx=a1fbc7fbb62a86362"></script>
+<div class="gcse-search"></div></div>
+<div class="mobilesrch"><a class="butred" href="searchmob.html" title="Site search"><svg class="bi bi-search" width="1em" height="1em" viewBox="0 0 16 16"               fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+               <path fill-rule="evenodd" d="M10.442 10.442a1 1 0 011.415 0l3.85                 3.85a1 1 0 01-1.414 1.415l-3.85-3.85a1 1 0 010-1.415z" clip-                     rule="evenodd"/>
+               <path fill-rule="evenodd" d="M6.5 12a5.5 5.5 0 100-11 5.5 5.5 0                  000 11zM13 6.5a6.5 6.5 0 11-13 0 6.5 6.5 0 0113 0z" clip-                        rule="evenodd"/>
+           </svg></A></div></div>
+           
+<div class="mobilenav2"><a href="#navigation" title="Site navigation"><svg version="1.0" xmlns="http://www.w3.org/2000/svg"
+ width="1em" height="1em" viewBox="0 0 1000.000000 1000.000000"
+ preserveAspectRatio="xMidYMid meet">
+
+<g transform="translate(0.000000,1000.000000) scale(0.100000,-0.100000)"
+fill="currentColor" stroke="none">
+<path d="M1000 8250 l0 -750 4000 0 4000 0 0 750 0 750 -4000 0 -4000 0 0
+-750z"/>
+<path d="M1000 5250 l0 -750 4000 0 4000 0 0 750 0 750 -4000 0 -4000 0 0
+-750z"/>
+<path d="M1000 2250 l0 -750 4000 0 4000 0 0 750 0 750 -4000 0 -4000 0 0
+-750z"/>
+</g>
+</svg></A></div>
+</div>
+
+<div class="nav">
+<ul class="nobull"><li class="inline"><a href="/">Home</a></li>
+<li class="inline"><a href="azindex.html">A-Z index</a></li>
+<li class="inline"><a href="random.php">Random article</a></li>
+<li class="inline"><a href="timeline.html">Timeline</a></li>
+<li class="inline"><a href="teaching-guide.html">Teaching guide</a></li>
+<li class="inline"><a href="aboutus.html">About us</a></li>
+<li class="inline2"><a href="privacy.html">Privacy &amp; cookies</a></li>
+</ul>
+</div>
+<!-- end responsive head -->
+
+
+<!-- Ad placement: engineering -->
+
+
+
+<div class="crumb">
+You are here:
+<a href="/">Home page</a> &gt;
+<a href="articles_energy.html">Energy</A> &gt;
+Heat exchangers
+</div>
+
+
+<!-- old nav bar -->
+
+
+<!-- desktopmid -->
+
+
+
+
+<div class="main2">
+
+<p><img itemprop="image" src="https://cdn4.explainthatstuff.com/heat-exchanger-free-cooling.jpg" class="ileftno" height="320" width="320" ALT="A free cooling heat exchanger. Photo by Dennis Schroeder/NREL. NREL photo id #52857"></p>
+
+<h1 itemprop="headline name">Heat exchangers</H1>
+
+<!-- Share sites top icons-->
+<div class="sharetop">
+<!-- Fb with like button count -->
+<ul class="nobull">
+<!--
+<LI class="shr"><a target="_blank" rel="noopener" href="https://www.patreon.com/explainthatstuff" title="Support us on Patreon"><IMG class="patreon" width=25 height=25 ALT="Tweet" src="https://cdn4.explainthatstuff.com/dot.gif"></a></LI>
+-->
+<!--
+<LI class="shr"><a target="_blank" rel="noopener" href="https://www.twitter.com/home?status=I+am+reading+https%3A%2F%2Fwww.explainthatstuff.com%2Fhow-heat-exchangers-work.html" title="Tweet about this"><IMG class="tweet" width=65 height=22  ALT="Tweet" src="https://cdn4.explainthatstuff.com/dot.gif"></a></LI>
+-->
+<li class="shr"><svg fill="#000000" width="25px" height="25px" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" ><path d="M385 464Q357 464 339 445 320 426 320 399 320 390 321 388L171 303Q154 320 129 320 102 320 83 301 64 282 64 255 64 229 83 211 102 192 129 192 154 192 171 209L321 125Q320 122 320 111 320 85 339 67 357 48 384 48 410 48 429 67 447 85 448 111 448 138 429 157 410 176 384 176 361 176 341 159L191 244Q192 246 192 255 192 265 191 268L341 353Q361 336 385 336 415 336 431 355 447 374 447 400 447 426 431 445 415 464 385 464Z" /></svg></LI>
+<li class="shr"><a title="Share this on WhatsApp" target="_blank" rel="noopener" href="https://api.whatsapp.com/send?text=https%3A%2F%2Fwww.explainthatstuff.com%2Fhow-heat-exchangers-work.html"><svg width="25px" height="25px" viewBox="-2.73 0 1225.016 1225.016" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><path fill="#E0E0E0" d="M1041.858 178.02C927.206 63.289 774.753.07 612.325 0 277.617 0 5.232 272.298 5.098 606.991c-.039 106.986 27.915 211.42 81.048 303.476L0 1225.016l321.898-84.406c88.689 48.368 188.547 73.855 290.166 73.896h.258.003c334.654 0 607.08-272.346 607.222-607.023.056-162.208-63.052-314.724-177.689-429.463zm-429.533 933.963h-.197c-90.578-.048-179.402-24.366-256.878-70.339l-18.438-10.93-191.021 50.083 51-186.176-12.013-19.087c-50.525-80.336-77.198-173.175-77.16-268.504.111-278.186 226.507-504.503 504.898-504.503 134.812.056 261.519 52.604 356.814 147.965 95.289 95.36 147.728 222.128 147.688 356.948-.118 278.195-226.522 504.543-504.693 504.543z"/><linearGradient id="a" gradientUnits="userSpaceOnUse" x1="609.77" y1="1190.114" x2="609.77" y2="21.084"><stop offset="0" stop-color="#20b038"/><stop offset="1" stop-color="#60d66a"/></linearGradient><path fill="url(#a)" d="M27.875 1190.114l82.211-300.18c-50.719-87.852-77.391-187.523-77.359-289.602.133-319.398 260.078-579.25 579.469-579.25 155.016.07 300.508 60.398 409.898 169.891 109.414 109.492 169.633 255.031 169.57 409.812-.133 319.406-260.094 579.281-579.445 579.281-.023 0 .016 0 0 0h-.258c-96.977-.031-192.266-24.375-276.898-70.5l-307.188 80.548z"/><path fill-rule="evenodd" clip-rule="evenodd" fill="#FFF" d="M462.273 349.294c-11.234-24.977-23.062-25.477-33.75-25.914-8.742-.375-18.75-.352-28.742-.352-10 0-26.25 3.758-39.992 18.766-13.75 15.008-52.5 51.289-52.5 125.078 0 73.797 53.75 145.102 61.242 155.117 7.5 10 103.758 166.266 256.203 226.383 126.695 49.961 152.477 40.023 179.977 37.523s88.734-36.273 101.234-71.297c12.5-35.016 12.5-65.031 8.75-71.305-3.75-6.25-13.75-10-28.75-17.5s-88.734-43.789-102.484-48.789-23.75-7.5-33.75 7.516c-10 15-38.727 48.773-47.477 58.773-8.75 10.023-17.5 11.273-32.5 3.773-15-7.523-63.305-23.344-120.609-74.438-44.586-39.75-74.688-88.844-83.438-103.859-8.75-15-.938-23.125 6.586-30.602 6.734-6.719 15-17.508 22.5-26.266 7.484-8.758 9.984-15.008 14.984-25.008 5-10.016 2.5-18.773-1.25-26.273s-32.898-81.67-46.234-111.326z"/><path fill="#FFF" d="M1036.898 176.091C923.562 62.677 772.859.185 612.297.114 281.43.114 12.172 269.286 12.039 600.137 12 705.896 39.633 809.13 92.156 900.13L7 1211.067l318.203-83.438c87.672 47.812 186.383 73.008 286.836 73.047h.255.003c330.812 0 600.109-269.219 600.25-600.055.055-160.343-62.328-311.108-175.649-424.53zm-424.601 923.242h-.195c-89.539-.047-177.344-24.086-253.93-69.531l-18.227-10.805-188.828 49.508 50.414-184.039-11.875-18.867c-49.945-79.414-76.312-171.188-76.273-265.422.109-274.992 223.906-498.711 499.102-498.711 133.266.055 258.516 52 352.719 146.266 94.195 94.266 146.031 219.578 145.992 352.852-.118 274.999-223.923 498.749-498.899 498.749z"/></svg></a></LI>
+<li class="shr"><a target="_blank" rel="noopener" title="Email this page to a friend"
+ href="mailto:?subject=Thought%20you%20might%20like%20this&amp;body=Take%20a%20look%20at%20this%20page:%20https%3A%2F%2Fwww.explainthatstuff.com%2Fhow-heat-exchangers-work.html"><svg width="25px" height="25px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 7.00005L10.2 11.65C11.2667 12.45 12.7333 12.45 13.8 11.65L20 7" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="3" y="5" width="18" height="14" rx="2" stroke="#000000" stroke-width="2" stroke-linecap="round"/>
+</svg></a></li>
+<li class="shr"><a title="Share this on Facebook" target="_blank" rel="noopener" href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.explainthatstuff.com%2Fhow-heat-exchangers-work.html"><svg width="25px" height="25px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">   
+    <g id="Icons" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Color-" transform="translate(-200.000000, -160.000000)" fill="#4460A0">
+            <path d="M225.638355,208 L202.649232,208 C201.185673,208 200,206.813592 200,205.350603 L200,162.649211 C200,161.18585 201.185859,160 202.649232,160 L245.350955,160 C246.813955,160 248,161.18585 248,162.649211 L248,205.350603 C248,206.813778 246.813769,208 245.350955,208 L233.119305,208 L233.119305,189.411755 L239.358521,189.411755 L240.292755,182.167586 L233.119305,182.167586 L233.119305,177.542641 C233.119305,175.445287 233.701712,174.01601 236.70929,174.01601 L240.545311,174.014333 L240.545311,167.535091 C239.881886,167.446808 237.604784,167.24957 234.955552,167.24957 C229.424834,167.24957 225.638355,170.625526 225.638355,176.825209 L225.638355,182.167586 L219.383122,182.167586 L219.383122,189.411755 L225.638355,189.411755 L225.638355,208 L225.638355,208 Z" id="Facebook">
+
+</path>
+        </g>
+    </g>
+</svg></a></LI>
+<iframe src="https://www.facebook.com/plugins/like.php?href=https%3A%2F%2Fwww.explainthatstuff.com%2Fhow-heat-exchangers-work.html&width=90&layout=button_count&action=like&size=small&share=false&height=21&appId=1678539732394615" width="90" height="21" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe></LI>
+</ul>
+</div>
+
+<p itemprop="author" itemscope itemtype="https://schema.org/Person">by <span itemprop="name"><a itemprop="url" href="chris-woodford.html">Chris Woodford</a></span>. <span class="italic">Last updated: February 18, 2023.</span></p>
+<meta itemprop="alternativeHeadline" content="How do heat exchangers work?">
+<meta itemprop="description" content="Describes how a heat exchanger recovers heat from a passing liquid or gas and compares the main types.">
+<meta itemprop="datePublished" content="2009-09-19">
+<meta itemprop="dateModified" content="2023-02-18">
+
+
+<p itemprop="articleBody"><span class="dropcap">H</span>ave you ever watched wisps of smoke drifting from smokestacks and wondered how much <a href="energy.html">energy</A> they're uselessly pumping into the air? Maybe less
+than you might think! Saving energy is a huge and costly problem for factory bosses and it's one reason they
+often install devices called <B>heat exchangers</B> to salvage as much
+heat as possible from waste gases. Heat exchangers have lots of
+other familiar uses too. Engines in cars, <a href="how-ships-work.html">ships</a>, and
+<a href="howplaneswork.html">planes</A> use heat
+exchangers to work more efficiently, <a href="gasboilers.html">gas boilers</A> use them
+to heat up hot water, and if you have a refrigerator
+or an air-conditioner in your home, those are
+using heat exchangers too. So what exactly are heat exchangers
+and how do they work? Let's take a closer look!</P>
+
+<P><span class="credit">Photo: Heat exchangers are used in many engines and machines to improve their efficiency. This one is based on "free cooling," which means using low atmospheric temperatures to
+cool things with less effort and expense. Photo by Dennis Schroder courtesy of <a href="https://www.nrel.gov/" target="_blank" rel="noopener">NREL</a> (image id # 52857).</span></p>
+
+
+
+<!-- desktop-btf1  -->
+
+<div class="desktopbtf">
+<p class="center"><span class="slinks2">Sponsored links</span></P>
+<p class="center">
+<noscript>
+<a href="https://www.explainthatstuff.com/atoms-under-the-floorboards.html"><img src="https://cdn4.explainthatstuff.com/Atoms-Under-the-Floorboards_300x250.gif" alt="Atoms Under the Floorboards banner promotion" width=300 height=250 class="icent"></a>
+</noscript>	
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1030585152417294"
+     crossorigin="anonymous"></script>
+<!-- ets_midright_300x250 -->
+<ins class="adsbygoogle"
+     style="display:inline-block;width:300px;height:250px"
+     data-ad-client="ca-pub-1030585152417294"
+     data-ad-slot="1317849019"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</P>
+</div>
+
+<div class="contentsbox">
+<h3>Contents</h3>
+<OL>
+<LI><a href="#whatis">What is a heat exchanger?</a></li>
+<LI><a href="#uses">What are heat exchangers used for?</a></li>
+<LI><a href="#types">Types of heat exchangers</a></li>
+<LI><a href="#materials">What are the best materials for a heat exchanger?</a></li>
+<LI><a href="#ornot">Heat exchanger... or not?</a></li>
+<LI><a href="#fomo">Find out more</a></li>
+</OL>
+</div>
+
+<a name="whatis"></A><h2>What is a heat exchanger?</h2>
+
+<P>Suppose you have a gas <a href="gasboilers.html">central heating furnace</A> (boiler) that heats hot-water radiators in various
+rooms in your home. It works by burning natural gas, making a line or grid of hot gas jets that fire
+upward over <a href="water.html">water</a> flowing through a network of pipes. As the water <a href="pumpcompressor.html">pumps</A> through the pipes, it
+absorbs the heat energy and heats up. This arrangement is what we mean by a heat exchanger:
+the gas jets cool down and the water heats up.</P>
+
+<P>A <B>heat exchanger</B> is a device that allows <a href="heat.html">heat</a> from a fluid (a liquid or a gas)
+to pass to a second fluid (another liquid or gas) <span class="italic">without the two
+fluids having to mix together or come into direct contact</span>. If that's
+not completely clear, consider this. In theory, we could get the heat from the
+gas jets just by throwing cold water onto them, but then the flames would go out!
+The essential principle of a heat exchanger is that it transfers the heat without
+transferring the fluid that carries the heat.</P>
+
+<p class="center"><IMG loading="lazy" src="https://cdn4.explainthatstuff.com/how-heat-exchangers-work.png" height="250" width="400" ALT="Diagram showing how a simple shell and tube heat exchanger works."><BR>
+<span class="credit">Photo: How a simple heat exchanger works. A hot fluid (shown in red) flows through a tube coiled inside a larger shell through which another, colder fluid (shown in blue) is running in the opposite direction. Heat is exchanged by the fluids: the hot fluid cools down and the cold fluid warms up, without them actually coming into contact and mixing. This is a simplified example of a shell and tube exchanger: generally, heat exchangers of this design have many thin tubes running through a large shell.</span></P>
+
+
+<!-- Desktop slot 3a -->
+<div class="adrightlg">
+<span class="slinks2">Sponsored links</span>
+<P>
+<noscript>
+<a href="https://www.explainthatstuff.com/atoms-under-the-floorboards.html"><img src="https://cdn4.explainthatstuff.com/Atoms-Under-the-Floorboards_300x250.gif" alt="Atoms Under the Floorboards banner promotion" width=300 height=250 class="iright"></a>
+</noscript>	
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1030585152417294"
+     crossorigin="anonymous"></script>
+<!-- etsbottomsquare -->
+<ins class="adsbygoogle"
+     style="display:inline-block;width:336px;height:280px"
+     data-ad-client="ca-pub-1030585152417294"
+     data-ad-slot="9721739364"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</P>
+</div>
+
+
+
+<a name="uses"></A><h2>What are heat exchangers used for?</h2>
+
+<P>
+You can see heat exchangers in all kinds of places, usually working to heat or cool
+buildings or helping engines and machines to work more efficiently.</P>
+<P>
+<a href="refrigerator.html">Refrigerators</A> and <a href="airconditioner.html">air-conditioners</A>, for example, use heat exchangers in the opposite way from central heating systems: they remove heat
+from a compartment or room where it's not wanted and pump it away in
+a fluid to some other place where it can be dumped out of the way. The cooling fluid
+is completely sealed inside a network of pipes, so it never actually comes into contact
+with the air: it takes heat energy from the air inside and dumps it in the air outside,
+but it never mixes directly with that air.</P>
+
+<p class="center"><IMG loading="lazy" src="https://cdn4.explainthatstuff.com/geothermal-copper-heat-exchanger.jpg" class="icentno" height="320" width="400" ALT="Geothermal pool heat exchanger."></p>
+
+<P><span class="credit">Photo: A <a href="heatpumps.html">heat pump</a> extracts heat from a natural geothermal hot spring, used to
+heat buildings at Hot Springs Lodge and Pool in Glenwood Springs, Colorado.
+The exchanger is the algae-covered plate full of <a href="copper.html">copper</A> tubes in the center of the water. Photo by Warren Gretz courtesy of <a href="https://www.nrel.gov/" target="_blank" rel="noopener">US DOE/NREL</A> (Department of Energy/National
+Renewable Energy Laboratory).</span></P>
+
+<P>In <a href="powerplants.html">power plants</A> or <a href="engines.html">engines</A>,
+exhaust gases often contain heat that's heading uselessly
+away into the open air. That's a waste of energy and something a heat
+exchanger can certainly reduce (though not eliminate entirely&mdash;some heat is always
+going to be lost). The way to solve this problem is with heat exchangers positioned inside the exhaust
+tail pipes or smokestacks. As the hot exhaust gases drift upward, they
+brush past <a href="copper.html">copper</A> fins with water flowing through them.
+The water carries the heat away, back into the plant. There, it might be recycled directly,
+maybe warming the cold gases that feed into the engine or furnace,
+saving the energy that would otherwise be needed to heat them up. Or
+it could be put to some other good use, for example, heating an
+office near the smokestack.</P>
+
+<p><IMG loading="lazy" src="https://cdn4.explainthatstuff.com/shower-wastewater-heat-exchanger.png" class="iright" height="390" width="340" ALT="Diagram showing how a shower heat exchanger/heat recoverer works."></p>
+<P>
+<span class="credit">Photo: How a shower waste-water heat exchanger works. Hot outgoing waste-water warms incoming cold water,
+reducing the energy you need to get the water hot and making the whole thing more efficient.</span></p>
+
+<P>In buses, fluid used to cool down the
+<a href="diesel-engines.html">diesel engine</A> is often passed
+through a heat exchanger and the heat it reclaims is used to warm cold air from outside
+that is pumped up from the floor of the passenger compartment. That saves the
+need for having additional, wasteful <a href="electricity.html">electric</A> heaters inside the bus.
+A car radiator is another kind of heat exchanger. Water that cools
+the <a href="carengines.html">engine</A> flows through the radiator, which has lots of parallel,
+<a href="aluminum.html">aluminum</A> fins open to the air. As the car drives along, cold air blowing
+past the radiator removes some of the heat, cooling the water and
+heating the air and keeping the engine working efficiently. The radiator's waste heat is used to
+heat the passenger compartment, just like on a bus.</P>
+
+<P>If you have an energy-efficient shower, it might have a heat exchanger installed in the wastewater outlet.
+As the water drips past your body and down the plug, it runs through the copper coils of a heat exchanger.
+Meanwhile, cold water that's feeding into the shower to be heated pumps up past the same coils, not
+mixing with the dirty water but picking up some of its waste heat and warming slightly&mdash;so the shower doesn't need to heat it so much.</P>
+
+<a name="types"></A><h2>Types of heat exchangers</h2>
+
+<P>All heat exchangers do the same job&mdash;passing heat from one fluid to another&mdash;but they
+work in many different ways. The two most common kinds of heat
+exchanger are the shell-and-tube and plate/fin. In <B>shell and tube</B>
+heat exchangers, one fluid flows through a set of metal tubes while
+the second fluid passes through a sealed shell that surrounds them.
+That's the design shown in our diagram up above. The two fluids can flow in the same direction (known as parallel
+flow), in opposite directions (counterflow or counter-current), or at
+right angles (cross flow). Boilers in <a href="steamengines.html">steam locomotives</A> work this way.</P>
+
+<p class="center"><IMG loading="lazy" src="https://cdn4.explainthatstuff.com/heat-exchanger-counter-flow-shell-tube.gif" height="300" width="600" ALT="Animation showing the fluid flow in a shell and tube heat exchanger."><BR>
+<span class="credit">Animation: How a counterflow shell and tube heat exchanger works. 1) The exchanger consists of a large
+outer shell (light gray) with tubes running through it (dark gray). 2) A hot fluid
+enters the tubes from the top left and exits from the bottom right. 3) A cooler fluid passes
+the opposite way through the shell, entering at the bottom right and exiting at the top left. Baffles (black lines), which deflect the fluid flowing through the shell, help to ensure that it passes its heat evenly to all the tubes.</span></P>
+
+<B>Plate/fin heat exchangers</B> have lots of thin metal plates or fins with a large surface area (because that
+exchanges more heat more quickly); heat exchangers in gas furnaces (gas boilers) work this way.</P>
+
+<p class="center"><IMG loading="lazy" src="https://cdn4.explainthatstuff.com/heat-exchanger-cross-flow-plate-fin.png" height="300" width="600" ALT="Artwork showing a cross-flow plate/fin heat exchanger."><BR>
+<span class="credit">Artwork: A simple example of a plate/fin heat exchanger. This is a cross-flow design with the
+two fluids flowing past one another at right angles.</span></P>
+
+<P>The photos below show some examples of real heat exchangers:</P>
+
+<P class="center">
+<IMG loading="lazy" src="https://cdn4.explainthatstuff.com/nasa-shell-tube-heat-exchangers.jpg" height="200" width="278" class="icentno" ALT="Steel shell-tube heat exchanger.">
+<IMG loading="lazy" src="https://cdn4.explainthatstuff.com/heat-exchanger-fins.jpg" height="200" width="278" class="icentno" ALT="Fins on a heat exchanger.">
+<BR>
+<span class="credit">Photo: Two types of heat exchanger. 1) A shell and tube exchanger. There are lots of tubes in this one and they're easy to see. Photo by Martin Brown and NASA courtesy of
+<a href="https://commons.wikimedia.org/wiki/File:HEAT_EXCHANGER_-_NARA_-_17466901.jpg" target="_blank" rel="noopener">Wikimedia Commons</A>.
+2) The plate and fin heat exchanger from inside a gas central heating boiler/furnace.</span></P>
+
+<P>Heat exchangers used to minimize heat losses from buildings, engines, and machines are sometimes 
+called recuperators or regenerators. These are two quite different things. 
+A <B>recuperator</B> is typically used to capture heat that would otherwise be lost, for example, as 
+stuffy air is ventilated from a building: cold, incoming fluid is channeled in the opposite direction to warm, outgoing fluid
+to minimize the heat loss. The two fluids flow through separate channels, remain separate, and do not mix.
+Since incoming and outgoing fluids move in opposite directions, recuperators are examples of counterflow heat exchangers.
+The heat exchanger in a <a href="heat-recovery-ventilation.html">heat-recovery ventilation (HRV)</a> 
+system is an everyday example of a recuperator. Warm stuffy air flowing out of a building gives up its heat to cold, fresh air flowing in from outside, so the building gets properly ventilated without losing all its heat.</P>
+
+<p><IMG loading="lazy" src="https://cdn4.explainthatstuff.com/shell-tube-heat-exchanger.jpg" class="ileftno" height="400" width="300" ALT="Shell and tube heat exchanger from Idaho National Engineering Laboratory, Test Reactor photographed in 1956."></P>
+<P>
+<span class="credit">Photo: A shell and tube heat exchanger photographed at the 
+Idaho National Engineering Laboratory Test Reactor in 1956. In this unit, a coolant fluid
+enters the exchanger at 26&deg;C (78&deg;F) and leaves at 43&deg;C (110&deg;F), taking heat from
+water that enters at 59&deg;C (137.5&deg;F) and leaves at 43&deg;C (110&deg;F).
+Photo by R.G. Larsen courtesy of <a href="https://www.loc.gov/pictures/item/id0443.photos.220126p/" target="_blank" rel="noopener">Library of Congress</A>, Prints &amp; Photographs Division, HAER, Reproduction number HAER ID-33-G-317.</A>.</span></P>
+
+<P>
+A <B>regenerator</B> is similar, but the incoming and outgoing fluids move through the same channel in opposite directions
+and at different times. So the warm fluid will flow out through the regenerator, giving up some of its heat on the way.
+Later, the cold fluid will flow in through the same channel, back through the regenerator, picking up some of the
+heat stored there. A regenerator is one of the key parts in a highly efficient form of power called a 
+<a href="how-stirling-engines-work.html">Stirling engine</A>, in
+which a piston pushes trapped gas back and forth between a heat source (such as a fire) and a place where
+the heat is lost ("a sink"). The regenerator reduces the heat that would otherwise be lost as the engine
+cycles back and forth.</P>
+
+
+<!-- adslot 4 included -->
+
+<div class="main2">
+<p class="center"><span class="slinks2">Sponsored links</span></P>
+<P class="center">
+<noscript>
+<a href="https://www.explainthatstuff.com/atoms-under-the-floorboards.html"><img src="https://cdn4.explainthatstuff.com/Atoms-Under-the-Floorboards_300x250.gif" alt="Atoms Under the Floorboards banner promotion" width=300 height=250 class="icent"></a>
+</noscript>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1030585152417294"
+     crossorigin="anonymous"></script>
+<ins class="adsbygoogle"
+     style="display:block; text-align:center;"
+     data-ad-layout="in-article"
+     data-ad-format="fluid"
+     data-ad-client="ca-pub-1030585152417294"
+     data-ad-slot="7739737021"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</P>
+</div>
+
+<a name="materials"></A><h2>What are the best materials for a heat exchanger?</h2>
+
+<p><IMG loading="lazy" src="https://cdn4.explainthatstuff.com/heat-exchanger-plastic.jpg" class="irightno" height="300" width="300" ALT="Parts of a plastic heat exchanger."></P>
+<P><span class="credit">Photo: Plastics are perfectly suitable materials for low-temperature heat exchangers.</span></P>
+
+
+<P>
+You might think heat exchangers would always need to be made of <a href="introduction-to-metals.html">metals</A>, which quickly absorb and conduct heat&mdash;and many of them are. But heat exchangers can also be made of <a href="ceramics.html">ceramics</a>, 
+<a href="composites.html">composites</A> (based on either metals or ceramics), and even <a href="plastics.html">plastics</A> (polymers).</P>
+<P>
+All these materials have their advantages. Ceramics are a particularly good choice for the kind of high-temperature applications (over 1000&deg;C or 2000&deg;F) that would melt metals like <a href="copper.html">copper</A>, 
+<a href="ironsteel.html">iron, and steel</A>, though they're also popular for use with
+corrosive and abrasive fluids at either high or low temperatures.
+Plastics generally weigh and cost less than metals, resist corrosion and fouling,
+and can be engineered to have good thermal conductivity, though they tend to be mechanically weak
+and may degrade over time. Although not generally suitable for high-temperature applications, plastic exchangers could be 
+a good choice for something like a swimming pool or shower, operating at everyday, room-temperatures.
+Composite heat exchangers combine the best features of their parent materials&mdash;say, the high thermal conductivity of a metal
+with the reduced weight and better corrosion resistance of a plastic.</P>
+
+<P>In the future, it's distinctly possible we'll be using even more interesting materials in heat sinks.
+Carbon nanotubes, for example (thin hexagonal sheets of carbon wrapped around to make "pipes"), have amazing
+heat conducting properties and are 
+<a href="https://spectrum.ieee.org/nanoclast/semiconductors/nanotechnology/new-carbon-nanotube-sheets-claim-worlds-top-heatsink-performance" target="_blank" rel="noopener" >already being used in heat sinks</A> (heat removal devices used mainly in electronics).
+Lots of research is currently being done to see how they can be deployed in heat exchangers.</P>
+
+</div>
+
+<div class="box">
+<a name="ornot"></A><h2>Heat exchanger... or not?</h2>
+
+<P>You remember that old website called Hot or Not? Well here's my equivalent: heat exchanger or not.</P>
+
+<P>
+If you're still confused about what a heat exchanger is, you might find it helpful to think about two examples of everyday, heat-moving devices that transport heat but aren't really heat exchangers.
+</P>
+
+<P>
+<IMG loading="lazy" src="https://cdn4.explainthatstuff.com/kitchen-extractor-fan.jpg" class="ileftno" height="200" width="150" ALT="Greenwood extractor fan mounted on a kitchen wall.">
+<IMG loading="lazy" src="https://cdn4.explainthatstuff.com/hot-water-radiator.jpg" class="irightno" height="200" width="150" ALT="Central heating radiator photographed from above.">
+</P>
+
+<P>
+A kitchen or bathroom extractor fan (left) is designed to suck hot, moist air from your home and dump it outside. Since
+it takes one fluid (the hot air in your home) and mixes it with another one (the cold air outside), it's not a heat
+exchanger. It's just a heat extractor.</P>
+
+<P>A hot-water radiator (right) is more tricky. Hot water is piped through it from a gas
+<a href="gasboilers.html">central heating boiler</A>, giving up some of its heat to the air in the room in the process and
+returning to the boiler for more. This is a <span class="italic">sort</span> of heat exchanger because the heat from one fluid (the hot water in the pipe) is being given to another fluid (the cold air in the room) without the two fluids mixing. Some people would say this
+isn't a heat exchanger because the second fluid (the cold air) isn't contained and isn't being channeled or pumped past the first one in a systematic way. Then again, however you look at it, heat <span class="italic">is</span> being exchanged!</P>
+
+<P>Anyway, don't get too hung up on words. Just think about where the heat energy is going, how the fluids are behaving, 
+which materials are getting hotter or colder and why, and figure things out from there.</P>
+
+</div>
+
+<div class="main2">
+
+<!-- Share sites bot icons-->
+<div class="sharebot">
+<!-- Fb with like button count -->
+<ul class="nobull">
+<!--
+<LI class="shr"><a target="_blank" rel="noopener" href="https://www.patreon.com/explainthatstuff" title="Support us on Patreon"><IMG class="patreon" width=25 height=25 ALT="Tweet" src="https://cdn4.explainthatstuff.com/dot.gif"></a></LI>
+-->
+<!--
+<LI class="shr"><a target="_blank" rel="noopener" href="https://www.twitter.com/home?status=I+am+reading+https%3A%2F%2Fwww.explainthatstuff.com%2Fhow-heat-exchangers-work.html" title="Tweet about this"><IMG class="tweet" width=65 height=22  ALT="Tweet" src="https://cdn4.explainthatstuff.com/dot.gif"></a></LI>
+-->
+<li class="shr"><svg fill="#000000" width="25px" height="25px" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" ><path d="M385 464Q357 464 339 445 320 426 320 399 320 390 321 388L171 303Q154 320 129 320 102 320 83 301 64 282 64 255 64 229 83 211 102 192 129 192 154 192 171 209L321 125Q320 122 320 111 320 85 339 67 357 48 384 48 410 48 429 67 447 85 448 111 448 138 429 157 410 176 384 176 361 176 341 159L191 244Q192 246 192 255 192 265 191 268L341 353Q361 336 385 336 415 336 431 355 447 374 447 400 447 426 431 445 415 464 385 464Z" /></svg></LI>
+<li class="shr"><a title="Share this on WhatsApp" target="_blank" rel="noopener" href="https://api.whatsapp.com/send?text=https%3A%2F%2Fwww.explainthatstuff.com%2Fhow-heat-exchangers-work.html"><svg width="25px" height="25px" viewBox="-2.73 0 1225.016 1225.016" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><path fill="#E0E0E0" d="M1041.858 178.02C927.206 63.289 774.753.07 612.325 0 277.617 0 5.232 272.298 5.098 606.991c-.039 106.986 27.915 211.42 81.048 303.476L0 1225.016l321.898-84.406c88.689 48.368 188.547 73.855 290.166 73.896h.258.003c334.654 0 607.08-272.346 607.222-607.023.056-162.208-63.052-314.724-177.689-429.463zm-429.533 933.963h-.197c-90.578-.048-179.402-24.366-256.878-70.339l-18.438-10.93-191.021 50.083 51-186.176-12.013-19.087c-50.525-80.336-77.198-173.175-77.16-268.504.111-278.186 226.507-504.503 504.898-504.503 134.812.056 261.519 52.604 356.814 147.965 95.289 95.36 147.728 222.128 147.688 356.948-.118 278.195-226.522 504.543-504.693 504.543z"/><linearGradient id="a" gradientUnits="userSpaceOnUse" x1="609.77" y1="1190.114" x2="609.77" y2="21.084"><stop offset="0" stop-color="#20b038"/><stop offset="1" stop-color="#60d66a"/></linearGradient><path fill="url(#a)" d="M27.875 1190.114l82.211-300.18c-50.719-87.852-77.391-187.523-77.359-289.602.133-319.398 260.078-579.25 579.469-579.25 155.016.07 300.508 60.398 409.898 169.891 109.414 109.492 169.633 255.031 169.57 409.812-.133 319.406-260.094 579.281-579.445 579.281-.023 0 .016 0 0 0h-.258c-96.977-.031-192.266-24.375-276.898-70.5l-307.188 80.548z"/><path fill-rule="evenodd" clip-rule="evenodd" fill="#FFF" d="M462.273 349.294c-11.234-24.977-23.062-25.477-33.75-25.914-8.742-.375-18.75-.352-28.742-.352-10 0-26.25 3.758-39.992 18.766-13.75 15.008-52.5 51.289-52.5 125.078 0 73.797 53.75 145.102 61.242 155.117 7.5 10 103.758 166.266 256.203 226.383 126.695 49.961 152.477 40.023 179.977 37.523s88.734-36.273 101.234-71.297c12.5-35.016 12.5-65.031 8.75-71.305-3.75-6.25-13.75-10-28.75-17.5s-88.734-43.789-102.484-48.789-23.75-7.5-33.75 7.516c-10 15-38.727 48.773-47.477 58.773-8.75 10.023-17.5 11.273-32.5 3.773-15-7.523-63.305-23.344-120.609-74.438-44.586-39.75-74.688-88.844-83.438-103.859-8.75-15-.938-23.125 6.586-30.602 6.734-6.719 15-17.508 22.5-26.266 7.484-8.758 9.984-15.008 14.984-25.008 5-10.016 2.5-18.773-1.25-26.273s-32.898-81.67-46.234-111.326z"/><path fill="#FFF" d="M1036.898 176.091C923.562 62.677 772.859.185 612.297.114 281.43.114 12.172 269.286 12.039 600.137 12 705.896 39.633 809.13 92.156 900.13L7 1211.067l318.203-83.438c87.672 47.812 186.383 73.008 286.836 73.047h.255.003c330.812 0 600.109-269.219 600.25-600.055.055-160.343-62.328-311.108-175.649-424.53zm-424.601 923.242h-.195c-89.539-.047-177.344-24.086-253.93-69.531l-18.227-10.805-188.828 49.508 50.414-184.039-11.875-18.867c-49.945-79.414-76.312-171.188-76.273-265.422.109-274.992 223.906-498.711 499.102-498.711 133.266.055 258.516 52 352.719 146.266 94.195 94.266 146.031 219.578 145.992 352.852-.118 274.999-223.923 498.749-498.899 498.749z"/></svg></a></LI>
+<li class="shr"><a target="_blank" rel="noopener" title="Email this page to a friend"
+ href="mailto:?subject=Thought%20you%20might%20like%20this&amp;body=Take%20a%20look%20at%20this%20page:%20https%3A%2F%2Fwww.explainthatstuff.com%2Fhow-heat-exchangers-work.html"><svg width="25px" height="25px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 7.00005L10.2 11.65C11.2667 12.45 12.7333 12.45 13.8 11.65L20 7" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="3" y="5" width="18" height="14" rx="2" stroke="#000000" stroke-width="2" stroke-linecap="round"/>
+</svg></a></li>
+<li class="shr"><a title="Share this on Facebook" target="_blank" rel="noopener" href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.explainthatstuff.com%2Fhow-heat-exchangers-work.html"><svg width="25px" height="25px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">   
+    <g id="Icons" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Color-" transform="translate(-200.000000, -160.000000)" fill="#4460A0">
+            <path d="M225.638355,208 L202.649232,208 C201.185673,208 200,206.813592 200,205.350603 L200,162.649211 C200,161.18585 201.185859,160 202.649232,160 L245.350955,160 C246.813955,160 248,161.18585 248,162.649211 L248,205.350603 C248,206.813778 246.813769,208 245.350955,208 L233.119305,208 L233.119305,189.411755 L239.358521,189.411755 L240.292755,182.167586 L233.119305,182.167586 L233.119305,177.542641 C233.119305,175.445287 233.701712,174.01601 236.70929,174.01601 L240.545311,174.014333 L240.545311,167.535091 C239.881886,167.446808 237.604784,167.24957 234.955552,167.24957 C229.424834,167.24957 225.638355,170.625526 225.638355,176.825209 L225.638355,182.167586 L219.383122,182.167586 L219.383122,189.411755 L225.638355,189.411755 L225.638355,208 L225.638355,208 Z" id="Facebook">
+
+</path>
+        </g>
+    </g>
+</svg></a></LI>
+<iframe src="https://www.facebook.com/plugins/like.php?href=https%3A%2F%2Fwww.explainthatstuff.com%2Fhow-heat-exchangers-work.html&width=90&layout=button_count&action=like&size=small&share=false&height=21&appId=1678539732394615" width="90" height="21" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe></LI>
+</ul>
+</div>
+
+
+<div class="boxcw">
+<h2>About the author</h2>
+<P>
+<B>Chris Woodford</B> is the author and editor of dozens of science and technology books for adults and children, including DK's worldwide bestselling <I>Cool Stuff</I> series and <I>Atoms Under the Floorboards</I>, which won the American Institute of Physics Science Writing award in 2016. You can hire him to write books, articles, scripts, corporate copy, and more via his website <a href="https://www.chriswoodford.com" target="_blank" rel="noopener" rel="nofollow">chriswoodford.com</A>.</P
+</div>
+</div>
+</div>
+
+<!-- Desktop bottom ad: desktop-bottom-1 -->
+<div class="bottomsquare"><span class="slinks2">Sponsored links</span>
+<P>
+<noscript>
+<a href="https://www.explainthatstuff.com/atoms-under-the-floorboards.html"><img src="https://cdn4.explainthatstuff.com/Atoms-Under-the-Floorboards_728x90.gif" alt="Atoms under the floorboards banner ad." height="90" width="728" class="icentno"></a>
+</noscript>	
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1030585152417294"
+     crossorigin="anonymous"></script>
+<ins class="adsbygoogle"
+     style="display:block; text-align:center;"
+     data-ad-layout="in-article"
+     data-ad-format="fluid"
+     data-ad-client="ca-pub-1030585152417294"
+     data-ad-slot="2592817942"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</P>
+</div>
+
+<div class="main2">
+
+<!--
+<h2>If you liked this article...</h2>
+<P>
+<P>... you might like my books. My latest one is 
+<a href="mybooks.php">Breathless: Why Air Pollution Matters and How it Affects You</a>.</P>
+<p class="center"><IMG loading="lazy" src="https://cdn4.explainthatstuff.com/cw-recent-books.jpg" class="icentno" height="217" width="600"  ALT="Covers of four recent books by Chris Woodford."></p>
+
+-->
+
+
+<!-- podcast -->
+
+<a name="fomo"></A><h2>Find out more</h2>
+
+<h3>On this website</h3>
+<UL>
+<li><a href="airconditioner.html">Air conditioners</a></li>
+<li><a href="heat.html">Heat</a></li>
+<li><a href="heatpumps.html">Heat pumps</a></li>
+<li><a href="heat-recovery-ventilation.html">Heat-recovery ventilation (HRV)</a></li>
+<li><a href="refrigerator.html">Refrigerators</a></li>
+</UL>
+
+<h3>Books</h3>
+<UL>
+<li><a href="https://www.google.com/books/edition/Innovative_Heat_Exchangers/BQcywAEACAAJ" target="_blank" rel="noopener">Innovative Heat Exchangers</a> by
+Hans-J&ouml;rg Bart and Stephan Scholl (eds). Springer, 2017/2019.</li>	
+<li><a href="https://www.google.com/books/edition/Heat_Exchanger_Design_Handbook/STWrtAEACAAJ" target="_blank" rel="noopener">Heat Exchanger Design Handbook</a> by
+Kuppan Thulukkanam. CRC Press, 2017.</li>
+<li><a href="https://www.google.com/books/edition/Fundamentals_of_Heat_Exchanger_Design/beSXNAZblWQC" target="_blank" rel="noopener">Fundamentals of Heat Exchanger Design</A> by R. K. Shah and Du&scaron;an P. Sekuli&#263;. John Wiley and Sons, 2003.</li>
+<li><a href="https://books.google.com/books?id=rdtKXCZMTBwC" target="_blank" rel="noopener">Heat Exchanger Design</A> by Arthur P. Fraas. Wiley-IEEE, 1989.</li>
+<li><a href="https://www.google.com/books/edition/Heat_Transfer_Handbook/d4cgNG_IUq8C" target="_blank" rel="noopener">Heat Transfer Handbook, Volume 1</A> by Adrian Bejan and Allan D. Kraus. John Wiley, 2003. See "Chapter 11: Heat Exchangers" on p.797 for the mathematical theory of heat exchangers.</li>
+</UL>
+
+<h3>Articles</h3>
+<h4>News</h4>
+<UL>
+<li><a href="https://www.wired.com/2014/07/a-jet-engineer-designs-a-saucepan-that-heats-up-super-fast/" target="_blank" rel="noopener">Jet Engineer Designs a Saucepan That Boils Water Ridiculously Fast</a> by Margaret Rhodes. Wired, July 17, 2014. How studies of heat exchange helped Oxford thermodynamics professor Thomas Povey to come up with a new cooking pan.</li>
+</UL>
+<h4>Scientific and technical papers</h4>
+<UL>
+<li><a href="https://doi.org/10.1016/j.proeng.2017.10.283" target="_blank" rel="noopener">Experimental Investigation on Heat Transfer of Carbon Nanotube Membranes</a> by H. Zhang et al. Procedia Engineering
+Volume 205, 2017. Exploring the use of carbon nanotubes for heat recovery in buildings.</li>
+<li><a href="https://www.hindawi.com/journals/jnm/2014/196074/" target="_blank" rel="noopener">Multiwalled Carbon Nanotube Nanofluids Used for Heat Dissipation in Hybrid Green Energy Systems</a> by Yi-Hsuan Hung et al. Journal of Nanomaterials,
+13 July 2014. More recent research into using carbon nanotubes for heat-sink-type heat removal.</li>
+</UL>
+
+
+
+
+<h3>Patents</h3>
+<P>Patents are a great source of detailed technical information. There are thousands covering heat exchangers; here are few typical examples:</P>
+<UL>
+<li><a href="https://patents.google.com/patent/US3168136" target="_blank" rel="noopener">US Patent #3,168,136: Shell and tube-type heat exchanger</A> by Johannes Ammon, Babcock and Wilcox, February 2, 1965.</li>
+<li><a href="https://patents.google.com/patent/US3313344" target="_blank" rel="noopener">US Patent #3,313,344: Plate fin heat exchanger with curved expansion tubes</A> by John Robert Hayden, General Motors, April 11, 1967.</li>
+<li><a href="https://patents.google.com/patent/US3397741" target="_blank" rel="noopener">US Patent #3,397,741: Plate fin tube heat exchanger</A> by Addison Y Gunter, Hudson Engineering, August 20, 1968.</li>
+</UL>
+
+</div>
+
+
+<!-- BTF ad2  -->
+
+
+
+<div class="cc"><P><span class="highlight">Please do NOT copy our articles onto blogs and other websites</span></P>
+<P>Articles from this website are registered at the US Copyright Office. Copying or otherwise using registered works without permission, removing this or other copyright notices, and/or infringing related rights could make you liable to severe civil or criminal penalties.</P>
+
+<p>Text copyright &copy; Chris Woodford 2009, 2021. All rights reserved. <a href="copyright-and-legal-notices.html">Full copyright notice and terms of use</A>.</p>
+
+</div>
+
+<div class="sharesites"><h2>Follow us</h2>
+<ul class="nobull">
+<LI class="inline2">Follow us on <a href="https://www.facebook.com/explainthatstuff/" target="_blank" rel="noopener">&rarr; Facebook</A></li>
+<!-- old google plus button link -->
+<!-- old RSS link -->
+<LI class="inline2">and find our photos on <a href="https://www.flickr.com/photos/explainthatstuff" target="_blank" rel="noopener">&rarr; Flickr</A></li>
+<!-- old ptr social  -->
+</ul>
+</div>
+
+<div class="sharesites"><h2>Rate this page</h2>
+<p>Please <a href="feedback.php?1ex_field1=Heat+exchangers">rate or give feedback on this page</A> and I will make a donation to WaterAid.</P>
+</div>
+
+
+<!-- Share sites icons-->
+<div class="sharesites">
+<h2>Tell your friends</h2>
+
+<p>If you've enjoyed this website, <B>please kindly tell your friends about us on your
+favorite social sites</B>.</P>
+
+<P>Press CTRL + D to bookmark this page for later, 
+or <a target="_blank" rel="noopener" title="Email this page to a friend"
+ href="mailto:?subject=Thought%20you%20might%20like%20this&amp;body=Take%20a%20look%20at%20this%20page:%20https%3A%2F%2Fwww.explainthatstuff.com%2Fhow-heat-exchangers-work.html">email the link to a friend</a>.</P>
+
+
+
+
+<h2>Cite this page</h2>
+<!---Citation-->
+<P>
+<div class="citation"><P>
+Woodford, Chris. (2009/2021) Heat exchangers. Retrieved from https://www.explainthatstuff.com/how-heat-exchangers-work.html. [Accessed (Insert date here)]
+</P>
+</div>
+<h3>Bibtex</h3>
+<div class="citation">
+<P>
+@misc&#123;woodford_heatex,
+    author = "Woodford, Chris",
+    title = "Heat exchangers",
+    publisher = "Explain that Stuff",
+    year = "2009",
+    url = "https://www.explainthatstuff.com/how-heat-exchangers-work.html",
+    urldate = "2023-02-18"
+  &#125;
+</P>
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+<!-- advinfo2 -->
+
+<!-- bottom search position -->
+<div class="bottom-search2">
+<h2 style="text-align:center">Can't find what you want? Search our site below&#8595;</h2>
+<div class="googlesearch">
+<script async src="https://cse.google.com/cse.js?cx=a1fbc7fbb62a86362"></script>
+<div class="gcse-search"></div>
+</div>
+</div>
+
+
+
+
+
+
+<div class="alsoon"><a name="navigation"></a>
+<IMG class="footlogo" ALT="Explain that Stuff" src="https://cdn4.explainthatstuff.com/ets-wide-logo-rgb.png">
+<h2>More to explore on our website...</h2>
+<ul class="nobull">
+<LI class="inline"><a href="articles_communications.html">Communications</A></LI>
+<LI class="inline"><a href="articles_computers.html">Computers</A></LI>
+<LI class="inline"><a href="articles_electricity.html">Electricity &amp; electronics</A></LI>
+<LI class="inline"><a href="articles_energy.html">Energy</A></LI>
+<LI class="inline"><a href="articles_engineering.html">Engineering</A></LI>
+<LI class="inline2"><a href="articles_environment.html">Environment</A></LI><BR>
+<LI class="inline"><a href="articles_gadgets.html">Gadgets</A></LI>
+<LI class="inline"><a href="articles_homelife.html">Home life</A></LI>
+<LI class="inline"><a href="articles_materials.html">Materials</A></LI>
+<LI class="inline"><a href="articles_science.html">Science</A></LI>
+<LI class="inline"><a href="articles_tools.html">Tools &amp; instruments</A></LI>
+<LI class="inline2"><a href="articles_transportation.html">Transportation</A></LI>
+</UL>
+</div>
+
+<div class="footer">
+<ul class="nobull"><li class="inline"><a href="/">Home</a></li>
+<li class="inline"><a href="azindex.html">A-Z index</a></li>
+<!-- <li class="inline"><a href="mybooks.php">Get the book</a></li> -->
+<li class="inline"><a href="feedback.php">Send feedback</a></li>
+<li class="inline"><a href="random.php">Random article</a></li>
+<li class="inline"><a href="timeline.html">Timeline</a></li>
+<li class="inline"><a href="teaching-guide.html">Teaching guide</a></li>
+<li class="inline"><a href="aboutus.html">About us</a></li>
+<li class="inline2"><a href="privacy.html">Privacy &amp; cookies</a></li></ul>
+</div>
+
+<div class="totop">&uarr; <a href="#pagetop">Back to top</a>
+
+</div>
+
+
+
+
+
+
+<!-- old mobile search and plus one -->
+
+</body>
+</html>
