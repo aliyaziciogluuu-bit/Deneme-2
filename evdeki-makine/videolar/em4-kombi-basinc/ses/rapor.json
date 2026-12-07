@@ -1,0 +1,59 @@
+{
+ "000": {
+  "yazi": "Kombindeki su, normalde neredeyse hiç azalmaz.",
+  "duyulan": "Kombindeki su, normalde neredeyse hiç azalmaz.",
+  "hata": 0,
+  "sure": 3.26,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Peki basınç neden düşüyor? Önce içine bakalım.",
+  "duyulan": "Peki, basınç neden düşüyor? Önce içine bakalım.",
+  "hata": 0,
+  "sure": 3.1,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Aynı su, kapalı bir devrede dönüp duruyor.",
+  "duyulan": "Aynı su kapalı bir devrede dönüp duruyor.",
+  "hata": 0,
+  "sure": 2.8,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Isınan su genleşir. Tanktaki sıkışan hava bunu emer.",
+  "duyulan": "ısınan su gelinleşir, tanktaki sıkışan hava bunu emer.",
+  "hata": 1,
+  "sure": 2.96,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Basınç fazla yükselirse, emniyet ventili su atar.",
+  "duyulan": "basınç fazla yükselirse emniyet ventili su atar.",
+  "hata": 0,
+  "sure": 3.66,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "005": {
+  "yazi": "Cevaplardan biri şu: su sürekli eksiliyorsa, sızıntı olabilir.",
+  "duyulan": "Cevaplardan biri şu, sus sürekli eksiliyorsa sızıntı olabilir.",
+  "hata": 1,
+  "sure": 4.86,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Başka nedenler de olabilir. Sebebini yetkili servis bulur.",
+  "duyulan": "Başka nedenler de olabilir. Sebebini yetkili servis bulur.",
+  "hata": 0,
+  "sure": 2.92,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Senin kombinin basıncı ne sıklıkla düşüyor?",
+  "duyulan": "Senin kombinin basıncı ne sıklıkla düşüyor?",
+  "hata": 0,
+  "sure": 2.1,
+  "uygun": true
+ }
+}

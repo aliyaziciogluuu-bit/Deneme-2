@@ -82,7 +82,7 @@
      ]
     },
     {
-     "yazi": "Basınç çok artarsa, emniyet ventili su atar.",
+     "yazi": "Basınç fazla yükselirse, emniyet ventili su atar.",
      "dayanak": "'A safety valve allows water to escape from the system when pressure becomes too high' (03 C3)",
      "sahne": "k4: emniyet ventili açılır, birkaç damla dışarı",
      "sfx": [
@@ -100,7 +100,7 @@
    "ad": "Neden düşer ve kapanış",
    "cumleler": [
     {
-     "yazi": "Bir cevap şu: su sürekli eksiliyorsa, sızıntı olabilir.",
+     "yazi": "Cevaplardan biri şu: su sürekli eksiliyorsa, sızıntı olabilir.",
      "dayanak": "'this generally indicates a system leak if new water is needing to be added' (06 F4, çekinceli: 'olabilir'); ara kanca 'Bir cevap şu' (bilgi kontrol tur 2: 'Asıl' sıralama iddiası)",
      "sahne": "k5: boru bağlantısında küçük damla, devredeki su yavaşça azalıyor",
      "sfx": [

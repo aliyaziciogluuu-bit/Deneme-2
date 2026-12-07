@@ -5,3 +5,4 @@
 - Tur 1: bilgi kontrol RET (c1 mutlak, c5 bağlam kayması, tek neden izlenimi, 'her yıl' kaynak uyumsuz, CO şüphe adımı eksik); metin editörü RET (2. cümle açıklama, ara kanca yok, noktalı virgül, 'kaçak' belirsiz, cümle başı ğ'li 'Kaçağı'). İkisi birlikte düzeltildi.
 - Tur 2: bilgi kontrol ONAY (koşullu: açıklamadan kaynaksız 'sızıntı yavaş…' çıkarıldı, 'Asıl cevap' → 'Bir cevap'; ikisi uygulandı).
 - Tur 2: metin editörü ONAY (öneriler uygulandı: 'Önce içine bakalım', 'Sebebini'; 'Asıl' → bilgi kontrol gereği 'Bir cevap').
+- Seslendirme (7 Ara): 'Basınç çok artarsa' 5 denemede 'Basın' tanındı (ç-ç kaynaşması) → 'Basınç fazla yükselirse' (aynı anlam; 1. denemede fark 0). 'Cevaplardan biri şu' metin editörü önerisi. atempo 1,10.
