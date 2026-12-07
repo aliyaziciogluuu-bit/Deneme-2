@@ -12,3 +12,4 @@
 - 08.12.2026 00:03 ses: 7 cümle; c3 'kulak zarı' ve c4 'çözülmüş' yeniden okutuldu → 7/7 fark 0 (toplam ≈24,8 sn).
 - 08.12.2026 00:13 klip: 7/7 hazır → görsel denetçi kare taraması.
 - 08.12.2026 00:17 klip taraması (görsel denetçi): 7/7 KABUL, kt değişmedi. klip_bol 4 çekim. hat.py uret başlatıldı.
+- 08.12.2026 00:19 video: hat.py uret + efekt_ekle (22 efekt) + son_kontrol **15/15 GEÇTİ** (29,0 sn, 0/65 kelime farkı, 4 kadraj uyarısı ibik ucu). → kalite kontrol + metin editörü (paralel).
