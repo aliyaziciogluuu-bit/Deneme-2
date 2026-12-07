@@ -49,3 +49,4 @@ YPP: 1 Şub 2027 sonrası yeni başvurular 1.000 abone + 8.000 saat/365 gün ya 
 - Ne zaman: nesne sayısı/şekli birebir doğru ve yazısız olmalıysa (kaset kulesi, para yığını, disket, jeton, tüplü TV yakın planı; "ya olsaydı" sayı sahneleri). Karakter (Kapsül) yine AI ile.
 - Örnek betik ve ayrıntı: `evdeki-makine` dalında `evdeki-makine/araclar/blender/BLENDER.md`, `termos_deneme.py` (`git fetch origin evdeki-makine && git show origin/evdeki-makine:evdeki-makine/araclar/blender/BLENDER.md`).
 - Blender çıktısı da görsel denetçiden geçer (kesin kural).
+- (7 Ara) Kapak kadrajını kapak yazısı BÜYÜK hâliyle sığacak şekilde baştan seç (göz ≥ %35, saç tepesi ≥ y 350/1920); sonradan yazıyı küçültmek vuruculuğu düşürüyor. Yeni görsellerde istem: 'top 25% plain background/ceiling for the title'.
