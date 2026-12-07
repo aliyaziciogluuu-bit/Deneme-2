@@ -50,3 +50,10 @@ YPP: 1 Şub 2027 sonrası yeni başvurular 1.000 abone + 8.000 saat/365 gün ya 
 - Örnek betik ve ayrıntı: `evdeki-makine` dalında `evdeki-makine/araclar/blender/BLENDER.md`, `termos_deneme.py` (`git fetch origin evdeki-makine && git show origin/evdeki-makine:evdeki-makine/araclar/blender/BLENDER.md`).
 - Blender çıktısı da görsel denetçiden geçer (kesin kural).
 - (7 Ara) Kapak kadrajını kapak yazısı BÜYÜK hâliyle sığacak şekilde baştan seç (göz ≥ %35, saç tepesi ≥ y 350/1920); sonradan yazıyı küçültmek vuruculuğu düşürüyor. Yeni görsellerde istem: 'top 25% plain background/ceiling for the title'.
+
+## 7 Ara — ElevenLabs denemesi
+- Anahtar ortamda kayıtlı (api.elevenlabs.io, başlık xi-api-key; proxy ekliyor, kodda anahtar yok). Hesap: ücretsiz paket, 10.000 karakter/ay.
+- Ücretsiz pakette **kütüphanedeki Türkçe sesler API'de kullanılamıyor** (402 paid_plan_required). Kullanılabilen: ElevenLabs'in hazır sesleri (İngilizce kökenli) + `eleven_multilingual_v2`, `language_code: tr`.
+- Aday anadili Türkçe ücretsiz-izinli kütüphane sesleri (ücretli pakette): Yunus Q5n6GDIjpN0pLOlycRFT (genç, karizmatik), Fatih Yıldırım 7VqWGAWwo2HMrylfKrcm (enerjik), Arman Yılmazkurt qUGjOGoUuQBTUqwY8n0e (genç, rahat).
+- Kör test (7 Ara): kanal/ses_testi/ses_A/B/C.mp3 — ZK5 ilk iki cümlesi; cevap anahtarı kanal sahibi seçtikten sonra açıklanır. Üçü de ses tanımada birebir.
+- **Sonuç (7 Ara): kanal sahibi kör testte B'yi seçti = Puck (mevcut ses).** A = ElevenLabs Chris, C = ElevenLabs Liam (hazır sesler, Türkçe okutuldu). Karar: Puck ile devam; ElevenLabs aboneliği yok. Anadili Türkçe kütüphane sesleri (ücretli) test edilmedi; istenirse kanal sahibi sitede ücretsiz dinleyebilir.

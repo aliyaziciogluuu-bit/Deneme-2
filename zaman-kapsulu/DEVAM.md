@@ -17,7 +17,7 @@ Bu dosya, Zaman Kapsülü işinin Avlu sohbetinden ayrı, yeni bir sohbette sür
 | ZK4 `zk4-kaset` | BİTTİ, onaylı (25 sn). Teslim `zk4_kaset.mp4`. |
 
 ## Sıradaki işler
-4 video hazır (5 Ara). Sırada: kanal sahibinin dinlemesi ve onayı → yayın takvimi (kanal 4 hazır videoyla açılır, sonra haftada 2–3). ZK1 200 TL kontrolü yapıldı.
+Yayında: ZK4 (5 Ara), ZK3 (7 Ara 19:00 planlı). Hazır: ZK2, ZK5, ZK1 (sıra bu; art arda iki "ya olsaydı" yok). Ölçüm: ZK4 72 sa 8 Ara 14:30, ZK3 24 sa 8 Ara 19:00.
 
 ## (Eski) ZK2–ZK4 adımları — tamamlandı
 1. Kliplerden kare sayfası çıkar ve gözle bak: dönme, şekil bozulması, yazı, duman, kıvılcım.
@@ -40,6 +40,7 @@ Bu dosya, Zaman Kapsülü işinin Avlu sohbetinden ayrı, yeni bir sohbette sür
 - Ses efekti: `freesound.py`, yalnız CC0. İndirilen her sesi `sesler/efekt/freesound/KAYNAK.md` dosyasına yaz.
 
 ## Kesin kurallar
+- **Kanal sahibi (7 Ara): her cevabın başına İstanbul saatiyle tarih ve saat yaz** (ör. "🕒 7 Ara 2026, 17:20"). Saati `TZ=Europe/Istanbul date` ile al, tahmin etme.
 - **KESİN KURAL (kanal sahibi, 6 Ara): İlk kare ve kapak ilgi çekici olmalı; birinci hedef izlemeye devam oranı.** İlk kare yalnız "anlaşılır" değil, kaydırmayı durduracak kadar çarpıcı olur: büyük, net nesne (180×320 px küçük önizlemede okunur), güçlü duygulu yüz, hareket/an (havada uçan nesne, abartılı durum). Kapak ilk kareyle aynı karedir; yazı en çok 2 kısa satır, yüze/saça değmez. Her videoda en az 2 ilk kare adayı üretilir ve görsel denetçiye küçük önizlemeyle karşılaştırmalı gösterilir; "orta güçte" denen ilk kare kullanılmaz. Klip parası ilk kare + kapak ONAY'ından sonra harcanır. Ölçüt: izlemeye devam %60+ (ZK4: %28 → ilk saniye sorunu).
 - **Denetçilere göstermeden hiçbir şey kanal sahibine teslim edilmez** (her değişiklik, küçük de olsa; kanal görselleri dahil).
 - Kullanıcının e-postası ve telefonu hiçbir yere yazılmaz.

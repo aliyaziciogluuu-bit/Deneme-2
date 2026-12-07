@@ -6,7 +6,7 @@ description: Zaman Kapsülü (@zamankapsulu90, Türkçe nostalji + "ya olsaydı"
 # Zaman Kapsülü — yeni Shorts
 
 Önce oku: `zaman-kapsulu/README.md` (kimlik, kırmızı çizgiler), `zaman-kapsulu/kanal/analiz/ANALIZ.md` (format kuralları), `zaman-kapsulu/kanal/dersler.md`. Ortak Kling/görsel dersleri: `.claude/skills/avludaki-komsular-yeni-video/references/dersler.md` (4 Ara).
-Kanal sahibiyle Türkçe, kısa konuş. Kişisel bilgilerini hiçbir dış servise gönderme. Para harcayan işler kanal sahibinin "başla/yap"ı ile; maliyeti söyle, `kanal/butce.md`'ye yaz.
+Kanal sahibiyle Türkçe, kısa konuş; her cevabın başına İstanbul saatiyle tarih ve saat yaz (`TZ=Europe/Istanbul date`). Kişisel bilgilerini hiçbir dış servise gönderme. Para harcayan işler kanal sahibinin "başla/yap"ı ile; maliyeti söyle, `kanal/butce.md`'ye yaz.
 
 ## KESİN KURAL — ilk kare ve kapak (izlemeye devam)
 **KESİN KURAL (kanal sahibi, 6 Ara): İlk kare ve kapak ilgi çekici olmalı; birinci hedef izlemeye devam oranı.** İlk kare yalnız "anlaşılır" değil, kaydırmayı durduracak kadar çarpıcı olur: büyük, net nesne (180×320 px küçük önizlemede okunur), güçlü duygulu yüz, hareket/an (havada uçan nesne, abartılı durum). Kapak ilk kareyle aynı karedir; yazı en çok 2 kısa satır, yüze/saça değmez. Her videoda en az 2 ilk kare adayı üretilir ve görsel denetçiye küçük önizlemeyle karşılaştırmalı gösterilir; "orta güçte" denen ilk kare kullanılmaz. Klip parası ilk kare + kapak ONAY'ından sonra harcanır. Ölçüt: izlemeye devam %60+ (ZK4: %28 → ilk saniye sorunu).

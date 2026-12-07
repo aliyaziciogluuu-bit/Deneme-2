@@ -15,3 +15,5 @@
 ## Tur 3 (5 Ara) — Beluga katmanı (kanal sahibinin isteği): alt çekimler ≤1,45 sn (20–22 görüntü değişimi), alt kesmelerde -23 dB olay sesi (ilk 10 sn ≈10–12), son kontrol GEÇTİ. Kalite kontrol: ONAY (ses 8, görsel 8, teknik 9). Metin değişmedi.
 - Önceki iki videodan farkı: iskelet b (nostalji neden), ZK4'ün (a) ardından; Kapsül gururlu/espri (babaların avucu).
 ## 7 Ara — Kapak: A seçildi (görsel denetçi 3 tur, yazı saça değmesin diye 94 px); KABUL. Açıklamaya 'Önceki kapsül' (ZK4) ve sabit yorum eklendi, metin editörü ONAY. Yayın: 7 Ara 19:00.
+- 7 Ara: kanal sahibi 19:00'a planladı (yayın sırası: ZK4 5 Ara → ZK3 7 Ara → ZK2 → ZK5 → ZK1).
+- 7 Ara: ZK3 yayında, sabit yorum eklendi (kanal sahibi).
