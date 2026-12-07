@@ -81,3 +81,11 @@ Karamel/adam karakterleri ve insan yüzü tepkileri (yüzsüz, karaktersiz kanal
 - Kapak yazısının üst satırı Shorts arayüzüne yakın olmasın (%6+ aşağıdan başla).
 - Kesme sonrası tüm ışıklar (LED dahil) sönmeli.
 - Ortam değişirse (lacivert stüdyo → mutfak) README kimlik bölümünü aynı gün güncelle.
+
+## em3 dersleri (7 Ara)
+- ğ'li kısa kelimeler (buğu, buğuyu) Whisper'da "bu / bu oyu / buuyu" çıkıyor; seslendirme doğru olsa da son kontrolde tutmuyor. Anahtar kelime ğ'li ise sesli cümleyi eş anlamlıyla kur ("terliyor"), kelimeyi kapak/başlık/altyazı/sabit yorumda tut. Bunu metin aşamasında yap.
+- Gece sahnesinde saydam (transmission) damla koyu delik/kir gibi görünür. Buğulu camda damla: buğu renginde dolgu + Layer Weight ile koyu kenar + yalnız damlaları aydınlatan küçük ışık (light linking) + çakışmasız yerleşim. Onaydan önce 180x320 "su mu, kir mi" testi.
+- Kesit (boolean) çok parçalı küre bulutunu kesmeyebilir: kesilen yarıdaki parçalar havada kalır. Bulutu baştan yalnız görünen yarıya yerleştir.
+- Odak dışındaki kameraya yakın nesneler (nem kabarcıkları, kar) ekranı beyaz lekeyle kaplar; kameradan ≥0,3 m uzak tut ya da kaldır.
+- Her büyük çizimden önce düşük çözünürlüklü deneme karesine kendim dikkatle bak; denetçiye giden hataları önce ben yakala (em3'te iki tur yeniden çizim bundan çıktı).
+- Arka planda uzun çizim: tek betik ≤2 sa; ikinci iş beklerken süre sayar → ikinciyi birincisi bitince başlat.

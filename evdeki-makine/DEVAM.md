@@ -66,3 +66,7 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 
 ## Kanal sahibi isteği (7 Ara): her cevabın başına tarih ve saat
 - Her cevaba "🕒 GG.AA.YYYY SS:DD" (İstanbul saati) ile başla; saati `TZ=Europe/Istanbul date "+%d.%m.%Y %H:%M"` ile al, tahmin etme.
+
+## em3 çift cam TESLİM (7 Ara 23:17)
+- videolar/em3-cift-cam/em3_cift_cam.mp4 (28,4 sn). Görsel denetçi KABUL (3. tur), kalite kontrol ONAY (2. tur), metin + bilgi ONAY. Ayrıntı: kanal/onaylar/em3-cift-cam.md.
+- Sırada: kanal sahibinin önerisiyle arama odaklı konu ("Çamaşır makinesi su almıyor" türü) araştırması; büyük kanal düzeni (bir tam animasyon → uzun video + birkaç Shorts).
