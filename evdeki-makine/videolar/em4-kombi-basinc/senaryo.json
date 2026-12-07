@@ -12,7 +12,7 @@
  "tur": "kisa",
  "uslup": "Curious, warm young male narrator, native Istanbul Turkish, revealing a surprising little secret to a friend, quick natural pace (about 2.6 words per second), a tiny suspense pause before the reveal in the first two lines, confident and friendly, not shouting.",
  "bitis_sn": 1.2,
- "iskelet": "b — neden bozulur (em3: d teşhis, em2: c mit–gerçek). Kanca: 'su hiç azalmamalı' (beklenmedik bilgi) → çünkü kapalı devre → tank ve ventil → asıl cevap: sürekli su eklemek genelde kaçak. Petek havası ve tank ön basıncı KAYNAKSIZ (arşiv 3.5, 3.7) → metne konmadı.",
+ "iskelet": "b — neden bozulur (em3: d teşhis, em2: c mit–gerçek). Kanca: 'su normalde neredeyse hiç azalmaz' → açık döngü 'Peki basınç neden düşüyor?' → devre, tank, ventil → ara kanca 'Asıl cevap şu:' sızıntı olabilir → başka nedenler, servis. Petek havası ve tank ön basıncı KAYNAKSIZ → metne konmadı.",
  "baslik": "Kombi Basıncı Neden Düşer? 🔥",
  "kanca": [
   "BASINÇ",
@@ -25,8 +25,8 @@
    "ad": "Kanca",
    "cumleler": [
     {
-     "yazi": "Kombindeki su, aslında hiç azalmamalı.",
-     "dayanak": "'The water is permanently sealed inside the system' (01 A1); 'closed-loop systems normally lose little water' (05 E1)",
+     "yazi": "Kombindeki su, normalde neredeyse hiç azalmaz.",
+     "dayanak": "'closed-loop systems normally lose little water' (05 E1); 'permanently sealed inside the system' (01 A1)",
      "sahne": "k1: salonda duvar kombisi, kesik kapak, su dolaşımı; kamera yaklaşıyor",
      "sfx": [
       {
@@ -38,7 +38,25 @@
      ]
     },
     {
-     "yazi": "Çünkü aynı su, kapalı bir devrede dönüp duruyor.",
+     "yazi": "Peki basınç neden düşüyor? Önce içine bak.",
+     "dayanak": "açık döngü (cevap 6. cümlede)",
+     "sahne": "k1 yakın: kombinin içi açılır",
+     "sfx": [
+      {
+       "ad": "freesound/gerilim.mp3",
+       "t": 0.1,
+       "db": -15,
+       "sure": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Nasıl çalışır",
+   "cumleler": [
+    {
+     "yazi": "Aynı su, kapalı bir devrede dönüp duruyor.",
      "dayanak": "'the same water circulates around your home every single day' (01 A1); 'closed loop; the same water is heated and then reheated' (03 C2)",
      "sahne": "k2: kombi → petekler → kombi döngüsü, akış okları",
      "sfx": [
@@ -49,15 +67,10 @@
        "sure": 0.5
       }
      ]
-    }
-   ]
-  },
-  {
-   "ad": "Nasıl çalışır",
-   "cumleler": [
+    },
     {
-     "yazi": "Isınan su genleşir; tanktaki sıkışan hava bunu emer.",
-     "dayanak": "'divided in two by a rubber diaphragm ... The other, the dry side, contains air under pressure' (04 D2); 'compressibility absorbs excess water pressure caused by thermal expansion' (04 D1)",
+     "yazi": "Isınan su genleşir. Tanktaki sıkışan hava bunu emer.",
+     "dayanak": "'the dry side, contains air under pressure' (04 D2); 'compressibility absorbs excess water pressure caused by thermal expansion' (04 D1)",
      "sahne": "k3: genleşme tankı kesiti; diyafram hava tarafına doğru esner",
      "sfx": [
       {
@@ -87,32 +100,32 @@
    "ad": "Neden düşer ve kapanış",
    "cumleler": [
     {
-     "yazi": "Sürekli su eklemen gerekiyorsa, genelde bir yerde kaçak vardır.",
-     "dayanak": "'this generally indicates a system leak if new water is needing to be added' (06 F4)",
-     "sahne": "k5: boru bağlantısında küçük damla, devredeki su seviyesi yavaşça iniyor",
+     "yazi": "Asıl cevap şu: su sürekli eksiliyorsa, bir yerde sızıntı olabilir.",
+     "dayanak": "'closed-loop systems normally lose little water ... deterioration may occur gradually and remain unnoticed' (05 E1); 'this generally indicates a system leak if new water is needing to be added' (06 F4, çekinceli: 'olabilir'); ara kanca 'Asıl cevap şu'",
+     "sahne": "k5: boru bağlantısında küçük damla, devredeki su yavaşça azalıyor",
      "sfx": [
       {
        "ad": "freesound/hata.mp3",
-       "t": 0.3,
+       "t": 0.9,
        "db": -16,
        "sure": 0.6
       }
      ]
     },
     {
-     "yazi": "Kaçağı yetkili servis bulur; basınç için kılavuzuna bak.",
-     "dayanak": "Tesisat kırmızı çizgisi (README): tamir tarifi yok, 'yetkili servis' ve 'cihazının kılavuzuna bak'; 'serviced by a qualified technician every year' (12 L4)",
-     "sahne": "k7: kombi bütün, kapak kapanır (kapanış imzası)",
+     "yazi": "Başka nedenler de olabilir. Nedenini yetkili servis bulur.",
+     "dayanak": "bilgi kontrol tur 1: tek neden izlenimi verme; tesisat kırmızı çizgisi: tamir tarifi yok, yetkili servis",
+     "sahne": "k6: kombi bütün, kapak kapanır (kapanış imzası)",
      "sfx": []
     },
     {
-     "yazi": "Senin kombinde en son ne zaman su ekledin?",
+     "yazi": "Senin kombinin basıncı ne sıklıkla düşüyor?",
      "dayanak": "kapanış sorusu = sabit yorum",
      "sahne": "k1'e dönüş (döngü)",
      "sfx": [
       {
        "ad": "freesound/klik.mp3",
-       "t": 1.3,
+       "t": 1.2,
        "db": -14,
        "sure": 0.3
       }
@@ -121,8 +134,8 @@
    ]
   }
  ],
- "aciklama": "Kombinin basıncı neden düşer? Önce şunu bil: kombideki su kapalı bir devrede döner, normalde azalmaz. 🔥\nÖnceki makine: Çift camın arasında buğu varsa ne demek? 🪟\nIsınan su genleşir; genleşme tankındaki sıkışan hava bunu karşılar. Basınç çok artarsa emniyet ventili su atar.\nSürekli su eklemen gerekiyorsa bu genelde bir kaçak işaretidir.\nKombinin içini açma; kaçak ve basınç için yetkili servise danış, basınç aralığı için cihazının kılavuzuna bak.\nKarbonmonoksit renksiz ve kokusuzdur: evde dedektör bulundur, kombine her yıl yetkili servis bakımı yaptır.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇\n",
- "sabit_yorum": "Senin kombinde en son ne zaman su ekledin? 👇",
+ "aciklama": "Kombinin basıncı neden düşer? Önce şunu bil: kombideki su kapalı bir devrede döner, normalde çok az azalır. 🔥\nÖnceki makine: Çift camın arasında buğu varsa ne demek? 🪟\nIsınan su genleşir; genleşme tankındaki sıkışan hava bunu karşılar. Basınç çok artarsa emniyet ventili su atar.\nSu sürekli eksiliyorsa bir yerde sızıntı olabilir; sızıntı yavaş olabilir ve uzun süre fark edilmeyebilir. Basıncın düşmesinin başka nedenleri de olabilir.\nKombinin içini açma; nedenini yetkili servis bulur. Basınç aralığı için cihazının kılavuzuna bak.\nKarbonmonoksit renksiz ve kokusuzdur: evde dedektör bulundur, kombine düzenli yetkili servis bakımı yaptır. Şüphede cihazı kullanma, dışarı çık, yardım iste.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇\n",
+ "sabit_yorum": "Senin kombinin basıncı ne sıklıkla düşüyor? 👇",
  "etiketler": [
   "kombi basıncı neden düşer",
   "kombi basınç düşmesi",

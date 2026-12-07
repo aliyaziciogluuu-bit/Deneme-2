@@ -2,3 +2,4 @@
 - Büyük kanal düzeni: tek tam kombi modeli → bu Shorts + uzun video ("Kombinin içinde ne var?") + sonraki Shorts'lar.
 - Kaynak arşivi (7 Ara): 13 sayfa (Explain that Stuff, Wikipedia, NHS/CDC karbonmonoksit, Vikipedi). Petek havası ve tank ön basıncı kaybı → basınç düşer: KAYNAKSIZ, metne konmadı. Bar değeri yok.
 - Önceki iki videodan farkı: em2 c (mit–gerçek), em3 d (teşhis: buğu nerede) → em4 b (neden bozulur: kapalı devre, tank, ventil, kaçak). Yeni ortam salon, yeni cihaz, yeni mekanizma (basınç).
+- Tur 1: bilgi kontrol RET (c1 mutlak, c5 bağlam kayması, tek neden izlenimi, 'her yıl' kaynak uyumsuz, CO şüphe adımı eksik); metin editörü RET (2. cümle açıklama, ara kanca yok, noktalı virgül, 'kaçak' belirsiz, cümle başı ğ'li 'Kaçağı'). İkisi birlikte düzeltildi.
