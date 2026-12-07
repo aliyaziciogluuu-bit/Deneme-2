@@ -1,0 +1,97 @@
+{
+ "dikey": true,
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.77,
+ "glitch": false,
+ "muzik_db": -26,
+ "ses_adi": "Puck",
+ "seri": "zamankapsulu",
+ "karakter": "Kapsül (sabit sunucu karakter): 30'lu yaşlarda Türk erkek, kıvırcık koyu saç, ince bıyık, yuvarlak çerçeveli büyük gözlük, hardal sarısı örgü süveter yelek + beyaz gömlek, eski dijital kol saati. Türk 90'ları ev kartı: dantel örtü, tüplü TV, vitrinli büfe, halı, duvar saati. Logo, gerçek banknot deseni, portre, okunur yazı yok.",
+ "imza": "⏳ ZAMAN KAPSÜLÜ\nGeçmişin bilmediğin sırları ve \"ya öyle olsaydı\" soruları. Yeni kapsülleri kaçırmamak için abone ol.",
+ "muzik": "lyria_merak",
+ "bitis_sn": 1.3,
+ "beyan": "Görseller yapay zekâ ile üretilmiş 3D animasyondur; seslendirme yapay zekâ ile yapılmıştır.",
+ "tur": "nasil_calisirdi",
+ "iskelet": "f — nasıl çalışırdı (önceki yayın sırası: ZK2 a, ZK5 e, ZK1 a; ZK6 ZK1'den sonra)",
+ "seri_adi": "Kapsül 1994'te",
+ "baslik": "Çevirmeli telefon nasıl arardı? ☎️",
+ "kanca": [
+  "SAYI DEĞİL",
+  "TIK!"
+ ],
+ "uslup": "Warm, playful young male narrator speaking in first person as a time-travelling vlogger talking to his phone camera, native Istanbul Turkish, quick natural pace (about 2.6 words per second), excited and conspiratorial on the first line, clear and amazed on the explanation, comic timing on the last line.",
+ "aciklama": "Kapsül 1994'te ☎️ Çevirmeli telefon numarayı aslında nasıl gönderiyordu?\nÖnceki kapsül: Dolmuşta para şoföre nasıl ulaşırdı? 🚐\nSen hangi numarayı ezbere çevirirdin? Yorumlara yaz 👇",
+ "sabit_yorum": "Çevirmeli telefonda hâlâ numara çevirebilen arkadaşını etiketle 👇",
+ "etiketler": [
+  "çevirmeli telefon",
+  "eski telefon",
+  "nostalji",
+  "90lar",
+  "nasıl çalışır",
+  "zaman kapsülü"
+ ],
+ "kapsam": "Tek mekanizma: darbeli (pulse) arama — her rakam hattın o kadar kez kesilip açılmasıyla gönderilir, sıfır on darbe; santral darbeleri sayar; çatal (ahize) tuşuna hızla basarak da darbe gönderilebilir. Marka, kurum adı, telefon numarası yok. Kapsül uzman değil, meraklı vlogcu.",
+ "ilk_kare": "Kapsül (1994, Türk salonu) telefonu kameraya doğru tutup parmağıyla çevirmeli diski çeviriyor, kameraya dönük heyecanlı yüz, disk yakın planda büyük ve net (rakamsız, boş disk deliği); kapak SAYI DEĞİL / TIK!",
+ "kaynaklar": [
+  "Pulse dialing (Wikipedia): https://en.wikipedia.org/wiki/Pulse_dialing",
+  "Rotary dial (Wikipedia): https://en.wikipedia.org/wiki/Rotary_dial"
+ ],
+ "sahneler": [
+  {
+   "ad": "Kanca",
+   "cumleler": [
+    {
+     "yazi": "Bu telefon numarayı sayıyla değil, tık sesleriyle gönderiyor.",
+     "dayanak": "Pulse dialing: rakamlar hattın kesilip açılmasıyla (darbe) iletilir",
+     "sahne": "s1: Kapsül kameraya dönük, çevirmeli diski parmağıyla çeviriyor, disk büyük ve net",
+     "sonra_bekle": 0.3
+    }
+   ]
+  },
+  {
+   "ad": "Mekanizma",
+   "cumleler": [
+    {
+     "yazi": "Beşi çevirince hat tam beş kez kesilip açılır.",
+     "dayanak": "Pulse dialing: n rakamı n darbe",
+     "sahne": "s2: diskin geri dönüşü yakın planda, her tıkta küçük ışık/kıvılcımsız vurgu"
+    },
+    {
+     "yazi": "Santral bu kesintileri sayar ve rakamı öyle anlar.",
+     "dayanak": "Pulse dialing: santral darbeleri sayar",
+     "sahne": "s3: telefon kablosu boyunca ilerleyen tık dalgaları, eski santral rafı (yazısız)"
+    },
+    {
+     "yazi": "Sıfır en uzun sürer, çünkü tam on kez tıklar.",
+     "dayanak": "Pulse dialing: 0 = 10 darbe",
+     "sahne": "s4: Kapsül sıfırı çevirip sabırsızca bekliyor, disk yavaş dönüyor"
+    }
+   ]
+  },
+  {
+   "ad": "Bilmiyordun",
+   "cumleler": [
+    {
+     "yazi": "Üstelik ahizenin oturduğu tuşa hızla basarak bile arama yapılabilirdi.",
+     "dayanak": "Pulse dialing/switch-hook: çatal tuşuyla darbe gönderilebilir (doğrulanacak)",
+     "sahne": "s5: Kapsül ahizenin yuvasındaki tuşa ritimle basıyor, şaşkın-gururlu"
+    },
+    {
+     "yazi": "Yeter ki tıkları doğru sayıp araya kısa bir mola ver.",
+     "dayanak": "rakamlar arası duraklama gerekir (doğrulanacak)",
+     "sahne": "s6: Kapsül parmaklarıyla sayıyor, kaşlar çatık, konsantre"
+    }
+   ]
+  },
+  {
+   "ad": "Espri",
+   "cumleler": [
+    {
+     "yazi": "Bir tık kaçırırsan da karşına bambaşka bir teyze çıkardı.",
+     "dayanak": "espri",
+     "sahne": "s7: Kapsül ahizeyi kulağına tutmuş, yüzü 'eyvah' diye buruşuyor, gülümseyerek kameraya bakıyor"
+    }
+   ]
+  }
+ ]
+}
