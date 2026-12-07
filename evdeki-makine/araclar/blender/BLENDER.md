@@ -36,3 +36,10 @@ Blender: ücretsiz, açık kaynak 3D modelleme ve render programı (film, oyun, 
 - Pencere basit geometri: kendimiz kuruyoruz (0 $). TRELLIS saydam camda kötü (içi dolu, opak çıkar), kullanma.
 - Cam: Principled BSDF Transmission 1, IOR 1.5, Roughness 0–0.05; kalınlık için gerçek iki yüzlü levha (solidify). Buğu: aynı camda pürüzlülük maskesi (noise → roughness 0.35) + geometri düğümleriyle saçılmış küçük yarım küre damlalar. Isı okları: emisyonlu turuncu/mavi oklar.
 - Ücretsiz model/doku siteleri (Poly Haven CC0 HDRI ve dokular, Sketchfab, BlenderKit) bu ortamın ağından AÇILMIYOR. Gerekirse alan adı izni kanal sahibine sorulur; şimdilik kendi dokularımız yeterli.
+
+## Büyük kanalların araçları — genel tablo (7 Ara)
+- Doğrulanan: Animagraffs → Blender. Diğerleri (Jared Owen, Branch Education, Engineering Mindset, Lesics) bu oturumda doğrulanamadı; sektörde yaygın olanlar: Blender (ücretsiz), Cinema 4D + Redshift/Octane, 3ds Max/Maya (ücretli), SolidWorks/Fusion 360 (mühendislik CAD modeli), After Effects (etiket, ok, yazı), Unreal Engine 5 (gerçek zamanlı, GPU ister).
+- Hazır model kaynakları: GrabCAD (ücretsiz mühendislik CAD modelleri, lisans kişisel kullanım — kontrol), Sketchfab, TurboSquid/CGTrader (ücretli), Poly Haven (CC0), BlenderKit, Fab. Bu ortamın ağından hiçbiri açılmıyor (000).
+- Yapay zekâ 3D: TRELLIS (kullanıyoruz, ≈0,1 $/model), alternatifler Hunyuan3D, Meshy, Tripo, Rodin — denenmedi.
+- Hızlı render: Eevee (gerçek zamanlıya yakın) bu ortamda açılmadı (GPU/libEGL yok). Yazılımsal OpenGL (mesa) kurulursa denenebilir; şimdilik Cycles.
+- Yöntemler: patlatılmış görünüm (parçalar ayrılır), çeyrek kesit, yarı saydam (röntgen) kabuk, yavaş kamera dönüşü, renk kodlu akış okları, katman katman kurulum, gerçek görüntüyle karışım.
