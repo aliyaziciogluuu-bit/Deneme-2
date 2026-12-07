@@ -17,6 +17,9 @@ Denetçilere (kalite kontrol / metin editörü / bilgi kontrol / görsel denetç
 ## Para kazanma politikası (zorunlu; ayrıntı `kanal/dersler.md` 5 Ara)
 Konu seçerken iskelet türünü (a ya olsaydı / b nostalji neden / c bilmiyordun / d eski–yeni / e Kapsül hikâyesi) son yayınlanan videodan farklı seç; Kapsül'ün tepkisini değiştir; uzman tavsiyesi yok. Onay dosyasına "Önceki iki videodan farkı:" satırı yazılır, metin editörü yoksa RET verir.
 
+## Format kuralları (7 Ara, zorunlu)
+README "Format kuralları" bölümünü uygula: tür f "nasıl çalışırdı" öne; Kapsül "Kapsül 1994'te" serisinde birinci ağızdan konuşan dönem vlogcusu; 1–2 sn'de hareket; başlık 3–5 kelime + 1 emoji; tür döngüsü a–f.
+
 ## Kanal ayrımı (zorunlu)
 - Dosyalar yalnız `zaman-kapsulu/` altında. Avlu'nun `hayvan-kanali/kanal/` dosyalarına ZK kaydı yazma.
 - `senaryo.json` her zaman `"imza"` alanı taşır (Zaman Kapsülü imzası); yoksa video.py Avlu imzasını açıklamaya ekler. Teslimden önce `grep -c AVLU yukleme.txt` = 0.
