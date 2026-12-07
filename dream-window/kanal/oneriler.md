@@ -77,3 +77,7 @@ _(şu an yok)_
 
 ## Onaylanan – rakip analizi önerileri (7 Aralık 2026, kanal sahibi: "kanal kurallarına kaydet ve hepsini yapmaya başla")
 Kurallar SKILL.md > "Kanal kuralları – rakip analizi" bölümünde. Yapılanlar: küçük resimlere sabit marka logosu (yayınlanmamış 14–28 yenilendi; 09, 11, 13, 29 zaten YouTube'a yüklendi, dokunulmadı), 4K etiketi logonun soluna taşındı, fikirler.json'a yeni yağmurlu gece kafesi (8 saat) ve iki sonbahar sahnesi eklendi. "No Ads" şimdilik yok (gerekçe kuralda).
+
+### Bekleyen (7 Aralık, sahne yapımcısı – sahne 30)
+- **Taslakta POV Shorts'u otomatik farklılaştır:** `yeni_sahne.py taslak` shorts2 için farklı `yakin`/yol üretsin, POV başlığının ilk harfini büyük yazsın (25 ve 30'da elle düzeltildi). Maliyet: küçük kod işi.
+- **Tramvay geçişi (30):** Pencerede tramvayı çok yavaş kaydıran bir ek klip + uzaktan tramvay çanı sesi. Sahnenin imza öğesi; ama gerçekçi yapılamazsa yapılmamalı, öyküde de ancak uygulanırsa yazılır. Maliyet: orta (maske + hareket denemesi).
