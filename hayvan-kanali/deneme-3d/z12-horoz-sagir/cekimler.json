@@ -1,0 +1,187 @@
+{
+ "cekimler": [
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s1a",
+     "klip": "s1a",
+     "kt": [
+      0.3,
+      2.0
+     ]
+    },
+    {
+     "gorsel": "s1b",
+     "klip": "s1b",
+     "kt": [
+      0.0,
+      1.8
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "s2a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.45,
+      0.45,
+      0.65
+     ]
+    },
+    {
+     "gorsel": "s2b",
+     "klip": "s2b",
+     "kt": [
+      0.3,
+      2.1
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "s3a",
+     "klip": "s3a",
+     "kt": [
+      0.0,
+      1.9
+     ]
+    },
+    {
+     "gorsel": "s3a",
+     "klip": "s3a",
+     "kt": [
+      2.2,
+      4.2
+     ],
+     "kz": 1.25,
+     "ky": 0.0
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "s4a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.46,
+      0.45,
+      0.6
+     ]
+    },
+    {
+     "gorsel": "s4b",
+     "klip": "s4b",
+     "kt": [
+      0.3,
+      2.1
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "s5a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.45,
+      0.5,
+      0.6
+     ]
+    },
+    {
+     "gorsel": "s5b",
+     "klip": "s5b",
+     "kt": [
+      0.0,
+      1.8
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "s6a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      0.6
+     ]
+    },
+    {
+     "gorsel": "s5b",
+     "klip": "s5b",
+     "kt": [
+      2.4,
+      4.2
+     ],
+     "kz": 1.25,
+     "ky": 0.0
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "s7a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.47,
+      0.62
+     ]
+    },
+    {
+     "gorsel": "s7b",
+     "klip": "s7b",
+     "kt": [
+      0.2,
+      3.0
+     ]
+    }
+   ]
+  }
+ ],
+ "not": "07.12.2026: 14 çekim (7 cümle × 2). Klip 9 çekim / 7 klip dosyası (7×0,35 = 2,45 $), durağan 5 çekim; iki durağan üst üste gelmez; ilk iki çekim (s1a, s1b) Kling. kt'ler tahmin: klip taramasından sonra kesinleşir (kanca çekimi ≈1,1 sn; s1a şok anı 1. sn sonrasına kayarsa kt başı ileri). c3'te aynı klip iki aralık (3b kz 1,25 ile farklı kadraj), c5b/c6b aynı klip (s5b), c6b kz 1,25."
+}
