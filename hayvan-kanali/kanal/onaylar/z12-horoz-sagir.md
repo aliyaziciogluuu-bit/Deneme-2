@@ -23,3 +23,4 @@
 - 08.12.2026 00:37 kalite kontrol tur 2: **ONAY** (ses 8, gorsel 9, teknik 9).
 - 08.12.2026 00:38 puan: **86,5/100** (dogruluk 9, guvenlik 9, kanca 8, anlatim 9, baslik 9, shorts 8, ses 8, gorsel 9, teknik 9).
 - 08.12.2026 00:38 **TESLİM EDİLDİ**: teslim/z12-horoz-sagir/{horoz-sagir.mp4, yukleme.txt, sabit_yorum.txt, kapak.jpg} (cmp doğrulandı). Yayın tarihi kanal sahibi kararı bekliyor (öneri 19 Ara Cmt 16:00).
+- 08.12.2026 00:45 kanal sahibi: 'en zayıf kalemleri iyileştir' → c1 6 kelimeye indi ('Ötüşü kulağında yüz otuz desibeli aşabiliyor.'), ötüş sesi -19 dB / 1,7 sn (anlatıcıyla örtüşme azaldı). Yeniden seslendirme + kurgu: son_kontrol **GEÇTİ**, 25,8 sn. → bilgi + metin + KK kısa tekrar.

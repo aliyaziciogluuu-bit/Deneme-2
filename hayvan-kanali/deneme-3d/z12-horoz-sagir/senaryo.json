@@ -45,15 +45,15 @@
    "ad": "Horozun kulağı",
    "cumleler": [
     {
-     "yazi": "Ölçülen horozun ötüşü, kulak yanında yüz otuz desibeli aştı.",
+     "yazi": "Ötüşü kulağında yüz otuz desibeli aşabiliyor.",
      "dayanak": "Muyshondt vd. 2017 (R1): 'Sound pressures levels of 133.5 dB were recorded near the ears' (tek horoz kaydı; 'aştı' = 133,5 > 130; karşılaştırma yok). | 07.12.2026 bilgi kontrolü tur 1 RET düzeltmesi (S1–S5): nedensellik kaldırıldı, kaynak \"suggest/little effective protection/remains speculative\".",
      "sahne": "a çekim: İLK KARE: horoz yakın plan, gagası açık, boynu gergin, öterken; arka planda Necmi gözleri kısık, omuzları hafif kalkmış (irkilme), gözler y>=0,32. Aydınlık gök mavisi fon, az eşya (tel örgü, saman). Kan yok, horoz acı çekmiyor. | b çekim: horozun başı profilden, ötüş sırasında gaga açılıp kapanıyor.",
      "sfx": [
       {
        "ad": "freesound/horoz_otus.mp3",
        "t": 0.0,
-       "db": -17,
-       "sure": 2.3
+       "db": -19,
+       "sure": 1.7
       },
       {
        "ad": "freesound/vurus_stinger.mp3",
@@ -63,12 +63,13 @@
       },
       {
        "ad": "freesound/nefes_kesik.mp3",
-       "t": 2.4,
+       "t": 2.2,
        "db": -21,
        "sure": 0.4
       }
      ],
-     "yazi_eski_tur1": "Ölçülen bir horozun kulağının yakınında, ötüş yüz otuz desibeli aştı."
+     "yazi_eski_tur1": "Ölçülen bir horozun kulağının yakınında, ötüş yüz otuz desibeli aştı.",
+     "yazi_eski_tur2": "Ölçülen horozun ötüşü, kulak yanında yüz otuz desibeli aştı."
     },
     {
      "yazi": "Yine de ötüyor; cevap kafatasının içinde aranıyor.",

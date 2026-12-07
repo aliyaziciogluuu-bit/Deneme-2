@@ -1,9 +1,9 @@
 {
  "000": {
-  "yazi": "Ölçülen horozun ötüşü, kulak yanında yüz otuz desibeli aştı.",
-  "duyulan": "ölçülen horozun ötüşü kulak yanında 130 decibeli aştı.",
-  "hata": 1,
-  "sure": 4.12,
+  "yazi": "Ötüşü kulağında yüz otuz desibeli aşabiliyor.",
+  "duyulan": "Ötüşü kulağında 130 desibeli aşabiliyor.",
+  "hata": 0,
+  "sure": 3.04,
   "uygun": true,
   "tek_basina": true
  },
