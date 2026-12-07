@@ -9,3 +9,4 @@
 - 07.12.2026 23:48 s1a + s2b istem düzeltmesiyle yeniden üretildi (≈0,30 $; eski kareler *_ret1.jpg) → görsel denetçi tur 2.
 - 07.12.2026 23:50 görsel denetçi tur 2: s1a, s2b **KABUL** → 12/12 KABUL; adaylar → gorseller kopyalandı, bas değerleri yazıldı.
 - 07.12.2026 23:55 klip: s1a üretildi (0,35 $), 0,5 sn şerit patron kontrolü temiz (ani hareket, morf yok) → kalan 6 klip başlatıldı (≈2,10 $); seslendirme başlatıldı.
+- 08.12.2026 00:03 ses: 7 cümle; c3 'kulak zarı' ve c4 'çözülmüş' yeniden okutuldu → 7/7 fark 0 (toplam ≈24,8 sn).
