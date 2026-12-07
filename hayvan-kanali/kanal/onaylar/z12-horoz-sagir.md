@@ -1,0 +1,6 @@
+# z12-horoz-sagir onay kaydı
+
+- 07.12.2026 23:29 kanal sahibi: "hepsini yapmaya başla" (rakip analizi kuralları; Necmi'nin ilk videosu).
+- 07.12.2026 senarist taslak 1 → patron: kanca zayıf, yeniden yazım (sayılı açılış, tüy hücresi finali).
+- 07.12.2026 bilgi kontrolü tur 1: **RET** (dogruluk 6, guvenlik 9). S1 nedensellik ("çünkü zar gevşiyor" = sebep gibi; kaynak "little effective protection", "remains speculative"), S2 başlık "neden sağır olmaz" kesin hüküm, S3 c6 horoza bağlanıyor, S4 kas rolü tartışmalı, S5 "dibinde"→"yakınında", S6 açıklama çekinceleri.
+- 07.12.2026 23:42 patron düzeltti: başlık "Horoz Kendi Sesinden Sağır Olur mu? 🤔", kanca HOROZ SAĞIR / OLUR MU?, c1/c2/c4/c5/c6 yeniden yazıldı, c5 grafiği TAM ÇÖZÜLMEDİ, açıklamaya tek horoz + laboratuvar + tartışmalı notları. metin_kontrol 0 HATA. → bilgi kontrolü tur 2.
