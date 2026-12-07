@@ -1,0 +1,60 @@
+{
+ "000": {
+  "yazi": "Klasik su ısıtıcılar, kaynadığını sudan değil buhardan anlar.",
+  "duyulan": "Klasik su ısıtıcılar kaynadığını sudan değil, buhardan anlar.",
+  "hata": 0,
+  "sure": 4.22,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "001": {
+  "yazi": "Ama buhar elektriği kendisi kesmez. Araya biri girer.",
+  "duyulan": "Ama buhar elektriği kendisi kesmez. Araya biri girer.",
+  "hata": 0,
+  "sure": 3.26,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Buhar, üstteki bir kanaldan aşağı, küçük bir diske iner.",
+  "duyulan": "Buhar, üstteki bir kanaldan aşağı küçük bir diske iner.",
+  "hata": 0,
+  "sure": 3.54,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Disk iki farklı metalden yapılmış. Biri daha çok genleşir.",
+  "duyulan": "Disk iki farklı metalden yapılmış, biri daha çok genleşir.",
+  "hata": 0,
+  "sure": 4.56,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "004": {
+  "yazi": "Dur, bitmedi. Isınınca disk şıklar ve elektriği keser.",
+  "duyulan": "Dur bitmedi, ısınınca disk şıklar ve elektriği keser.",
+  "hata": 0,
+  "sure": 3.18,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Otomatik kapanma olmasa, su kaynayıp bitebilirdi.",
+  "duyulan": "Otomatik kapanma olmasa su kaynayıp bitebilirdi.",
+  "hata": 0,
+  "sure": 3.52,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Yalnız gereken kadar su kaynatırsan, daha az enerji gider.",
+  "duyulan": "Yalnız gereken kadar su kaynatırsan daha az enerji gider.",
+  "hata": 0,
+  "sure": 3.24,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Seninki kaynayınca hemen kapanıyor mu?",
+  "duyulan": "Seninki kaynayınca hemen kapanıyor mu?",
+  "hata": 0,
+  "sure": 2.04,
+  "uygun": true
+ }
+}

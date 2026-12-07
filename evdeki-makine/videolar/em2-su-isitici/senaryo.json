@@ -44,13 +44,57 @@
      "yazi": "Klasik su ısıtıcılar, kaynadığını sudan değil buhardan anlar.",
      "dayanak": "'steam whooshes down this tube, heats the thermostat, and makes it flip open' (ETS); 'heated through a pipe by the steam' (W); 'klasik': ETS 'the simplest ones' bimetal, bazıları elektronik",
      "sahne": "s1 (Blender): ısıtıcının kesiti, kaynayan su, buhar kanaldan aşağı akıyor (turuncu-beyaz), genellikle tabandaki disk parlıyor; kapak yazısı üstte",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/kaynama.mp3",
+       "t": 0.0,
+       "db": -13,
+       "sure": 2.2
+      },
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 0.0,
+       "db": -15,
+       "sure": 0.7
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 1.32,
+       "db": -15,
+       "sure": 0.4
+      },
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 2.63,
+       "db": -15,
+       "sure": 0.4
+      }
+     ]
     },
     {
      "yazi": "Ama buhar elektriği kendisi kesmez. Araya biri girer.",
      "dayanak": "buhar termostatı ısıtır, termostat devreyi açar (ETS); açık döngü — cevap 3. cümlede",
      "sahne": "s2 (Blender): buhar kanala giriyor, tabandaki parça karanlıkta (henüz gösterilmiyor)",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/gerilim.mp3",
+       "t": 0.09,
+       "db": -15,
+       "sure": 1.4
+      },
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 1.02,
+       "db": -15,
+       "sure": 0.4
+      },
+      {
+       "ad": "freesound/zip_cizgi.mp3",
+       "t": 2.03,
+       "db": -15,
+       "sure": 0.4
+      }
+     ]
     }
    ]
   },
@@ -61,19 +105,70 @@
      "yazi": "Buhar, üstteki bir kanaldan aşağı, küçük bir diske iner.",
      "dayanak": "'a steam vent and tube leading down from the top of the water chamber' (ETS); 'heated through a pipe by the steam' (W); 'bimetal disc' (ETS thermostats)",
      "sahne": "s3 (Blender): buhar okları üstten kanal boyunca aşağı, genellikle tabandaki disk parlıyor",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 3.11,
+       "db": -14,
+       "sure": 0.6
+      },
+      {
+       "ad": "freesound/zip_cizgi.mp3",
+       "t": 1.1,
+       "db": -15,
+       "sure": 0.4
+      },
+      {
+       "ad": "freesound/deklansor.mp3",
+       "t": 2.21,
+       "db": -15,
+       "sure": 0.4
+      }
+     ]
     },
     {
      "yazi": "Disk iki farklı metalden yapılmış. Biri daha çok genleşir.",
      "dayanak": "'two strips of different metals which expand at different rates' (B); 'one of the metals expands more than the other' (ETS thermostats)",
      "sahne": "s4 (Blender): disk kesiti, iki metal katman; biri uzayan oklarla",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/boing.mp3",
+       "t": 4.17,
+       "db": -14,
+       "sure": 0.6
+      },
+      {
+       "ad": "freesound/deklansor.mp3",
+       "t": 1.42,
+       "db": -15,
+       "sure": 0.4
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 2.84,
+       "db": -15,
+       "sure": 0.4
+      }
+     ]
     },
     {
      "yazi": "Dur, bitmedi. Isınınca disk şıklar ve elektriği keser.",
      "dayanak": "'makes it suddenly snap and flex in the opposite direction ... pushes a lever that trips the circuit, cuts off the electric current' (ETS)",
      "sahne": "s5 (Blender): disk ters yöne bükülmüş, kolu itmiş, düğme kalkmış; ısıtıcı teli turuncudan koyuya",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/klik.mp3",
+       "t": 2.93,
+       "db": -12,
+       "sure": 0.6
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 1.49,
+       "db": -15,
+       "sure": 0.4
+      }
+     ]
     }
    ]
   },
@@ -84,19 +179,70 @@
      "yazi": "Otomatik kapanma olmasa, su kaynayıp bitebilirdi.",
      "dayanak": "'preventing the water from boiling away and damaging the heating element' (W Kettle); ETS: erken ısıtıcılarda eleman yanabilirdi",
      "sahne": "s6 (Blender): ısıtıcı neredeyse boş, buhar bulutu, ısıtıcı teli kızgın kırmızı (abartısız)",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/kaynama.mp3",
+       "t": 0.09,
+       "db": -15,
+       "sure": 2.0
+      },
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 1.09,
+       "db": -15,
+       "sure": 0.4
+      },
+      {
+       "ad": "freesound/zip_cizgi.mp3",
+       "t": 2.2,
+       "db": -15,
+       "sure": 0.4
+      }
+     ]
     },
     {
      "yazi": "Yalnız gereken kadar su kaynatırsan, daha az enerji gider.",
      "dayanak": "'use no more water than you need' (ETS)",
      "sahne": "s7 (Blender): az su seviyesiyle kesit, enerji okları küçük",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 2.93,
+       "db": -14,
+       "sure": 0.6
+      },
+      {
+       "ad": "freesound/zip_cizgi.mp3",
+       "t": 1.01,
+       "db": -15,
+       "sure": 0.4
+      },
+      {
+       "ad": "freesound/deklansor.mp3",
+       "t": 2.02,
+       "db": -15,
+       "sure": 0.4
+      }
+     ]
     },
     {
      "yazi": "Seninki kaynayınca hemen kapanıyor mu?",
      "dayanak": "yorum sorusu",
      "sahne": "s8 (Blender): bütün ısıtıcı kapalı, düğme kalkık; imza 'klik'",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/klik.mp3",
+       "t": 2.47,
+       "db": -12,
+       "sure": 0.6
+      },
+      {
+       "ad": "freesound/deklansor.mp3",
+       "t": 0.95,
+       "db": -15,
+       "sure": 0.4
+      }
+     ]
     }
    ]
   }
