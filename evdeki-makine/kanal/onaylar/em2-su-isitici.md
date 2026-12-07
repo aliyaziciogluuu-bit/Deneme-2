@@ -8,3 +8,9 @@
 | 1 | metin editörü | RET (6/8/7/7) | cevap 2. cümlede, ara kanca em1 ile aynı aile, başlık sırası/şablon, İngilizce etiket |
 | 2 | bilgi kontrol | ONAY (9/9) | |
 | 2 | metin editörü | ONAY (8/8/8/8) | sonra küçük: 5. cümleye "disk" öznesi eklendi |
+
+## Görsel aşaması
+| Tur | Kim | Karar | Not |
+|---|---|---|---|
+| 1 | görsel denetçi | RET | ilk kare kavanoz gibi (ağız yok), su soluk, hareket görünmüyor, s2/s4/s5/s6 sorunları |
+| 2 | görsel denetçi | KABUL | ağız, koyu su, 3× kabarcık, hızlı buhar, kamera ilerlemesi, katman renkleri, ters disk, kadraj |
