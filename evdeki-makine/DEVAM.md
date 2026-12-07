@@ -58,3 +58,8 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 - Açık karar: mutfak ortamı kanalın yeni görsel kimliği mi? (termos lacivert stüdyodaydı.) Kanal sahibine soruldu.
 - Sıradaki: em3 çift cam pencere; dış/iç modelleri aynı silüetle kur (dersler.md em2 v3).
 - KARAR (7 Ara, kanal sahibi): "Hangi makine nerede kullanılıyorsa ortam öyle olsun." Mutfak aletleri mutfakta, çamaşır makinesi banyoda, kombi salon/balkonda, çift cam pencerede. README, kanal_plani ve beceri dosyası güncellendi.
+
+## KARAR (7 Ara, kanal sahibi): kısayol yok — büyük kanallar nasıl yapıyorsa öyle
+- Kalite düşürme önerileri (az klip, düşük çözünürlük, fotoğrafla geçiştirme) REDDEDİLDİ: "Diğer büyük kanallar nasıl yapıyorsa aynı şekilde yapalım."
+- Uygulanacak düzen (Jared Owen / Animagraffs): her sahne tam Blender animasyonu; bir alet için tam animasyon bir kez kurulur → ondan 1 uzun video + 3–5 Shorts kesilir; modeller ve ortamlar (mutfak, banyo, pencere) tekrar kullanılır; az ama çok iyi video.
+- Hız darboğazı: bulutta GPU yok (kare 35 sn–2 dk). Gerçek hızlanma yalnız GPU ile; kanal sahibi şimdilik "Bulutta devam" dedi.
