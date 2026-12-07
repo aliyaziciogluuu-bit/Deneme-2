@@ -7,66 +7,60 @@
   "uygun": true
  },
  "001": {
-  "yazi": "Genelde yalnız biri, camda sorun olduğunu söyler.",
-  "duyulan": "Genelde yalnız biri camıda sorun olduğunu söyler.",
-  "hata": 1,
-  "sure": 3.16,
-  "uygun": true
- },
- "002": {
   "yazi": "İki camın arasında kapalı, kuru bir boşluk var.",
   "duyulan": "iki camın arasında kapalı, kuru bir boşluk var.",
   "hata": 0,
   "sure": 3.56,
   "uygun": true
  },
- "003": {
+ "002": {
   "yazi": "Bu boşluk, ısıyı zor geçirir.",
   "duyulan": "Bu boşluk ısıyı zor geçirir.",
   "hata": 0,
   "sure": 1.78,
   "uygun": true
  },
- "004": {
+ "003": {
   "yazi": "Kenardaki conta ve nem alıcı, onu kuru tutar.",
   "duyulan": "Kenardaki jonta ve nem alıcı onu kuru tutar.",
   "hata": 1,
   "sure": 2.82,
   "uygun": true
  },
- "005": {
+ "004": {
   "yazi": "Şimdi buğuya bak. İçteyse, oda havası genelde nemlidir.",
   "duyulan": "Şimdi buğuya bak, içteyse oda havası genelde nemlidir.",
   "hata": 0,
   "sure": 4.1,
   "uygun": true
  },
- "006": {
+ "005": {
   "yazi": "Havalandırmak yardımcı olabilir. Dıştaysa, genelde arıza değil.",
   "duyulan": "havalandırmak yardımcı olabilir, dıştaysa genelde arıza değil.",
   "hata": 0,
   "sure": 3.98,
   "uygun": true
  },
- "007": {
+ "006": {
   "yazi": "İki camın arasındaysa, çoğu zaman conta bozulmuştur.",
   "duyulan": "İki camın arasındaysa çoğu zaman jonta bozulmuştur.",
   "hata": 1,
   "sure": 3.48,
   "uygun": true
  },
- "008": {
+ "007": {
   "yazi": "Çözümü cam servisi belirler.",
   "duyulan": "Çözümü cam servisi belirler.",
   "hata": 0,
   "sure": 1.66,
   "uygun": true
  },
- "009": {
-  "yazi": "Seninkinde buğu nerede: içte mi, dışta mı, arada mı?",
-  "duyulan": "Seninkinde bu nerede? İçte mi? Dışta mı? Arada mı?",
-  "hata": 1,
-  "sure": 3.22,
-  "uygun": true
+ "008": {
+  "yazi": "Peki buğuyu nerede görüyorsun: içte mi, dışta mı, arada mı?",
+  "duyulan": "Peki buğuyu nerede görüyorsun? İçte mi, dışta mı, arada mı?",
+  "hata": 0,
+  "sure": 3.8,
+  "uygun": true,
+  "tek_basina": true
  }
 }

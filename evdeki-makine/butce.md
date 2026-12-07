@@ -11,3 +11,4 @@ Her harcamadan önce maliyet söylenir ve açık "evet/başla" alınır.
 | 7 Ara | 3D model denemesi: nano-banana referans resmi (0,04) + TRELLIS resimden 3D (39 sn GPU) | ≈0,1 (tahmin) | kanal sahibi "Evet" |
 | 7 Ara | em2 v3 yeniden çizim (Blender, yerel) | 0 | kanal sahibi "Evet devam et" |
 | 7 Ara | em3 çift cam seslendirme (Gemini TTS, Puck) | ≈0,03–0,1 (tahmin) | kanal sahibi "Evet" |
+| 7 Ara | em3 son cümle yeniden okuma (Gemini TTS, 5+5+3 deneme, kalite kontrol RET sonrası) | ≈0,02–0,05 (tahmin) | em3 üretim onayı kapsamında |

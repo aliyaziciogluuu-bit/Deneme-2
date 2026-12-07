@@ -84,9 +84,10 @@ def kutu(ad, mrk, olc, mat, bevel=0.0):
 def kure_bulutu(ad, noktalar, mat, alt=2, yolc=1.0, buyume=False):
     """çok sayıda küçük küreyi tek nesnede toplar (hızlı); yolc: y yönünde basıklık; buyume: 'buyuk' şekil anahtarı (küçükten büyümeye)"""
     me = bpy.data.meshes.new(ad); bm = bmesh.new(); merkez = []
-    for (p, r) in noktalar:
+    for nk in noktalar:
+        p, r = nk[0], nk[1]; zs = nk[2] if len(nk) > 2 else 1.0  # zs: dikey uzama (akan damla)
         g = bmesh.ops.create_icosphere(bm, subdivisions=alt, radius=r)
-        for v in g["verts"]: v.co.y *= yolc
+        for v in g["verts"]: v.co.y *= yolc; v.co.z *= zs
         bmesh.ops.translate(bm, verts=g["verts"], vec=Vector(p)); merkez += [Vector(p)] * len(g["verts"])
     bm.to_mesh(me); bm.free(); o = bpy.data.objects.new(ad, me); sc.collection.objects.link(o)
     for p in me.polygons: p.use_smooth = True
@@ -100,7 +101,7 @@ def kure_bulutu(ad, noktalar, mat, alt=2, yolc=1.0, buyume=False):
 
 # ---------------- malzemeler
 cam_m = malzeme("cam", (0.92, 0.97, 1.0), puruz=0.02, gecir=1.0, ior=1.45)
-su_m = malzeme("su", (0.85, 0.9, 0.96), puruz=0.02, gecir=0.85, ior=1.33, kaplama=1.0)
+su_m = malzeme("su", (1.0, 1.0, 1.0), puruz=0.0, gecir=1.0, ior=1.33)  # em3 görsel RET: gri boncuk yerine tam saydam su
 pvc_m = malzeme("pvc", (0.78, 0.79, 0.8), puruz=0.35, kaplama=0.2)
 cita_m = malzeme("cita", (0.75, 0.77, 0.8), metal=1.0, puruz=0.28)
 conta_m = malzeme("conta", (0.02, 0.02, 0.025), puruz=0.7)
@@ -182,9 +183,10 @@ def kesit_uygula(nesneler, x=0.0):
 def damlalar(y, adet, zmin, zmax, rmin, rmax, yon=-1, ad="damla", xmax=None):
     n = []
     for _ in range(adet):
-        z = zmin + (zmax - zmin) * (random.random() ** 1.6)
-        r = random.uniform(rmin, rmax) * (1.3 if z < zmin + 0.25 * (zmax - zmin) else 1.0)
-        n.append(((random.uniform(-PW / 2 + 0.06, PW / 2 - 0.06 if xmax is None else xmax), y + yon * r * 0.5, z), r))
+        z = zmin + (zmax - zmin) * (random.random() ** 1.15)  # alt kenarda yığılma azaltıldı
+        r = random.uniform(rmin, rmax) * (1.25 if z < zmin + 0.2 * (zmax - zmin) else 1.0)
+        zs = random.uniform(1.8, 2.6) if random.random() < 0.05 and r > (rmin + rmax) / 2 else 1.0  # birkaç akan damla
+        n.append(((random.uniform(-PW / 2 + 0.06, PW / 2 - 0.06 if xmax is None else xmax), y + yon * r * 0.5, z), r, zs))
     return kure_bulutu(ad, n, su_m, yolc=0.45, buyume=True)
 
 
@@ -242,42 +244,40 @@ if TERMAL:
     bpy.ops.mesh.primitive_plane_add(size=1, location=(0, 0.3, 2.0)); d = bpy.context.object; d.scale = (8, 6, 1)
     d.rotation_euler = (math.radians(90), 0, 0); d.data.materials.append(duvar_t)
 
-    def sicak_cam(ad, x, merkez, kenar):
+    # em3 görsel RET sonrası: üstte TEK cam, altta ÇİFT cam; ikisi de yandan açılı, kalınlık görünür.
+    # Turuncu ısı okları odadan (arkadan) gelir: tek camdan kalın geçer, çift camda aradaki boşlukta durur. Rakam/yazı yok.
+    d.location = (0, -2.5, 2.0)
+    def gradyan_m(ad, sicak, soguk, guc=1.2):
         m = bpy.data.materials.new(ad); m.use_nodes = True; nt = m.node_tree; nt.nodes.clear()
-        o = nt.nodes.new("ShaderNodeOutputMaterial"); e = nt.nodes.new("ShaderNodeEmission")
-        tc = nt.nodes.new("ShaderNodeTexCoord"); gr = nt.nodes.new("ShaderNodeTexGradient"); gr.gradient_type = "SPHERICAL"
-        mp = nt.nodes.new("ShaderNodeMapping"); mp.inputs["Scale"].default_value = (1.5, 1.1, 1.0)
-        cr = nt.nodes.new("ShaderNodeValToRGB"); cr.color_ramp.elements[0].color = (*kenar, 1); cr.color_ramp.elements[1].color = (*merkez, 1)
-        nt.links.new(tc.outputs["Generated"], mp.inputs["Vector"]); mp.inputs["Location"].default_value = (-0.75 + 0.5 * 0, -0.55 + 0.0, 0)
-        nt.links.new(mp.outputs[0], gr.inputs["Vector"]); nt.links.new(gr.outputs["Fac"], cr.inputs[0])
-        nt.links.new(cr.outputs[0], e.inputs[0]); e.inputs[1].default_value = 1.0; nt.links.new(e.outputs[0], o.inputs[0])
-        bpy.ops.mesh.primitive_plane_add(size=1, location=(x, 0.36, 2.0)); p = bpy.context.object; p.scale = (1.1, 1.5, 1)
-        p.rotation_euler = (math.radians(90), 0, 0); p.data.materials.append(m)
-        cer = isik_m(ad + "_cer", (0.55, 0.08, 0.45), 1.3)
-        for dx, dz, sx, sz in ((0, -0.8, 1.26, 0.1), (0, 0.8, 1.26, 0.1), (-0.6, 0, 0.1, 1.6), (0.6, 0, 0.1, 1.6)):
-            kutu(ad + f"c{dx}{dz}", (x + dx, 0.38, 2.0 + dz), (sx, 0.02, sz), cer)
-        return p
-    sicak_cam("tek", 0.85, (1.0, 0.9, 0.25), (0.95, 0.25, 0.03))      # tek cam: sarı-turuncu, ısı kaçıyor
-    sicak_cam("cift", -0.85, (0.06, 0.02, 0.3), (0.2, 0.04, 0.42))    # çift cam: mor, soğuk
-    # tek camdan dışarı akan ısı dalgaları
-    for i in range(0):
-        bpy.ops.curve.primitive_bezier_curve_add(location=(-0.85 + (i - 2) * 0.22, 0.42, 2.0)); cu = bpy.context.object
-        cu.rotation_euler = (math.radians(90), math.radians(90), 0); cu.data.bevel_depth = 0.012
-        for j, p in enumerate(cu.data.splines[0].bezier_points):
-            p.handle_left_type = p.handle_right_type = "AUTO"
-        cu.data.splines[0].bezier_points[0].co = (0, 0, 0); cu.data.splines[0].bezier_points[1].co = (-0.55 - 0.1 * (i % 2), 0.15 * (-1) ** i, 0)
-        cu.data.materials.append(isik_m(f"dalga{i}", (1.0, 0.55, 0.1), 6.0))
-    # sıcaklık çubuğu (rakamsız)
-    m = bpy.data.materials.new("cubuk"); m.use_nodes = True; nt = m.node_tree; nt.nodes.clear()
-    o = nt.nodes.new("ShaderNodeOutputMaterial"); e = nt.nodes.new("ShaderNodeEmission"); tc = nt.nodes.new("ShaderNodeTexCoord")
-    sp = nt.nodes.new("ShaderNodeSeparateXYZ"); cr = nt.nodes.new("ShaderNodeValToRGB")
-    cr.color_ramp.elements[0].color = (0.15, 0.0, 0.35, 1); cr.color_ramp.elements[1].color = (1.0, 0.95, 0.4, 1)
-    el = cr.color_ramp.elements.new(0.6); el.color = (1.0, 0.3, 0.05, 1)
-    nt.links.new(tc.outputs["Generated"], sp.inputs[0]); nt.links.new(sp.outputs["Y"], cr.inputs[0]); nt.links.new(cr.outputs[0], e.inputs[0])
-    e.inputs[1].default_value = 1.5; nt.links.new(e.outputs[0], o.inputs[0])
-    bpy.ops.mesh.primitive_plane_add(size=1, location=(-1.75, 0.4, 2.0)); cb = bpy.context.object; cb.scale = (0.08, 1.6, 1)
-    cb.rotation_euler = (math.radians(90), 0, 0); cb.data.materials.append(m)
-    kamera((0, 5.2, 2.05), (0, 0, 2.0), 32)
+        o = nt.nodes.new("ShaderNodeOutputMaterial"); e = nt.nodes.new("ShaderNodeEmission"); tc = nt.nodes.new("ShaderNodeTexCoord")
+        gr = nt.nodes.new("ShaderNodeTexGradient"); gr.gradient_type = "SPHERICAL"; mp = nt.nodes.new("ShaderNodeMapping")
+        mp.inputs["Location"].default_value = (-0.5, -0.5, -0.5); mp.inputs["Scale"].default_value = (1.4, 1.4, 1.4)
+        cr = nt.nodes.new("ShaderNodeValToRGB"); cr.color_ramp.elements[0].color = (*soguk, 1); cr.color_ramp.elements[1].color = (*sicak, 1)
+        nt.links.new(tc.outputs["Generated"], mp.inputs["Vector"]); nt.links.new(mp.outputs[0], gr.inputs["Vector"]); nt.links.new(gr.outputs["Fac"], cr.inputs[0])
+        nt.links.new(cr.outputs[0], e.inputs[0]); e.inputs[1].default_value = guc; nt.links.new(e.outputs[0], o.inputs[0]); return m
+    cer_m = isik_m("cer_t", (0.5, 0.08, 0.42), 1.2)
+    ok_m = isik_m("ok_t", (1.0, 0.35, 0.02), 1.6)
+    def ok(ad, x, y0, y1, z, kalin, ust):
+        bpy.ops.mesh.primitive_cylinder_add(radius=kalin, depth=y1 - y0, location=(x, (y0 + y1) / 2, z), rotation=(math.radians(90), 0, 0)); c = bpy.context.object
+        c.data.materials.append(ok_m); c.parent = ust
+        bpy.ops.mesh.primitive_cone_add(radius1=kalin * 2.4, depth=kalin * 4, location=(x, y1 + kalin * 2, z), rotation=(math.radians(-90), 0, 0)); k = bpy.context.object
+        k.data.materials.append(ok_m); k.parent = ust
+    def levha(ad, y, mat, ust):
+        o = kutu(ad, (0, y, 0), (1.3, 0.035, 0.9), mat); o.parent = ust
+        for dx, dz, sx, sz in ((0, -0.48, 1.4, 0.06), (0, 0.48, 1.4, 0.06), (-0.68, 0, 0.06, 1.0), (0.68, 0, 0.06, 1.0)):
+            c = kutu(ad + f"c{dx}{dz}", (dx, y, dz), (sx, 0.05, sz), cer_m); c.parent = ust
+    for ad, z, cift in (("tek", 2.75, False), ("cift", 1.25, True)):
+        bpy.ops.object.empty_add(location=(0, 0, z)); ust = bpy.context.object; ust.rotation_euler = (0, 0, math.radians(-68))
+        if cift:
+            levha("cift_ic", -0.13, gradyan_m("cift_ic_m", (1.0, 0.55, 0.1), (0.85, 0.2, 0.05)), ust)   # oda tarafı: ılık
+            levha("cift_dis", 0.13, gradyan_m("cift_dis_m", (0.25, 0.06, 0.5), (0.1, 0.02, 0.3)), ust)  # dış taraf: soğuk mor
+            for i, (x, zz) in enumerate(((-0.35, 0.18), (0.0, -0.12), (0.35, 0.15))):
+                ok(f"ok_c{i}", x, -0.75, -0.2, zz, 0.018, ust)  # ince oklar, boşluğa varmadan durur
+        else:
+            levha("tek_l", 0.0, gradyan_m("tek_m", (1.0, 0.92, 0.3), (1.0, 0.35, 0.03)), ust)  # sıcak: ısı kaçıyor
+            for i, (x, zz) in enumerate(((-0.35, 0.18), (0.0, -0.12), (0.35, 0.15))):
+                ok(f"ok_t{i}", x, -0.75, 0.62, zz, 0.045, ust)  # kalın oklar camı geçip dışarı çıkar
+    kamera((1.2, 6.5, 2.0), (0.05, 0, 2.0), 58)
     kam = sc.camera
 else:
     sabah = SAHNE == "b7"
@@ -305,7 +305,12 @@ else:
         # damlalarda parlama için küçük, yansımada görünen sıcak/soğuk noktalar
         for pos, renk, e in (((-0.9, -1.6, 2.3), (1.0, 0.75, 0.5), 35), ((0.8, -1.2, 0.9), (1.0, 0.65, 0.4), 20), ((0.6, 1.4, 2.4), (0.6, 0.75, 1.0), 25)):
             bpy.ops.object.light_add(type="POINT", location=pos); pl = bpy.context.object; pl.data.energy = e; pl.data.color = renk; pl.data.shadow_soft_size = 0.05
-            pl.visible_camera = False
+            pl.visible_camera = False; pl.visible_glossy = False; pl.visible_transmission = False  # camda kopuk beyaz disk yapıyordu; yansımayı panel verir
+        # damlalarda oda yansıması: kameranın görmediği, yalnız yansımada görünen geniş, loş panel (em3: damlalar delik gibi kararmasın)
+        yon_y = -1 if SAHNE != "b7" else 1
+        bpy.ops.mesh.primitive_plane_add(size=1, location=(0.3, yon_y * 2.2, 1.7)); rp = bpy.context.object
+        rp.scale = (3.0, 1.6, 1); rp.rotation_euler = (math.radians(90), 0, 0); rp.data.materials.append(isik_m("yansima", (1.0, 0.85, 0.7) if yon_y < 0 else (0.85, 0.9, 1.0), 1.5))
+        rp.visible_camera = False; rp.visible_diffuse = False; rp.visible_shadow = False
     if SAHNE in ("b1", "b6"):
         bz = kutu("bugu", (0, YI - 0.0004, ZC), (PW, 0.001, PH), buzlu("bugu_m", yogun=1.0))
         dm = damlalar(YI, 1800, ZC - PH / 2 + 0.05, ZC + PH / 2 - 0.2, 0.004, 0.013, -1)
@@ -338,7 +343,18 @@ else:
     elif SAHNE == "b7":
         damlalar(YO, 1600, ZC - PH / 2 + 0.05, ZC + PH / 2 - 0.1, 0.004, 0.012, +1, "cig")
         bz = kutu("bugu_dis", (0, YO + 0.0004, ZC), (PW, 0.001, PH), buzlu("bugu_dis_m", yogun=0.7, alttan=False))
-        kamera((-0.35, 3.0, 1.6), (0, 0, 1.45), 32, 5.6)
+        # em3 görsel RET: dışarıda olduğumuz belli olsun → tuğla cephe + alçak, sıcak sabah güneşi
+        tg = bpy.data.materials.new("tugla"); tg.use_nodes = True; nt = tg.node_tree; bs = nt.nodes["Principled BSDF"]
+        br = nt.nodes.new("ShaderNodeTexBrick"); br.inputs["Color1"].default_value = (0.42, 0.17, 0.09, 1); br.inputs["Color2"].default_value = (0.32, 0.12, 0.07, 1)
+        br.inputs["Mortar"].default_value = (0.55, 0.52, 0.48, 1); br.inputs["Scale"].default_value = 3.2; br.inputs["Mortar Size"].default_value = 0.015
+        tcb = nt.nodes.new("ShaderNodeTexCoord"); mpb = nt.nodes.new("ShaderNodeMapping"); mpb.inputs["Rotation"].default_value = (math.radians(90), 0, 0)
+        nt.links.new(tcb.outputs["Object"], mpb.inputs["Vector"]); nt.links.new(mpb.outputs[0], br.inputs["Vector"]); nt.links.new(br.outputs["Color"], bs.inputs["Base Color"])
+        bs.inputs["Roughness"].default_value = 0.85
+        for o in duvar:
+            if o.name.startswith("duv"): o.data.materials[0] = tg
+        bpy.ops.object.light_add(type="SUN", location=(3, 5, 4)); gs = bpy.context.object; gs.data.energy = 1.6; gs.data.color = (1.0, 0.72, 0.45)
+        gs.rotation_euler = (math.radians(75), 0, math.radians(150)); gs.data.angle = math.radians(2)
+        kamera((-0.6, 3.6, 1.55), (0, 0, 1.45), 30, 5.6)
     elif SAHNE == "b9":
         # dışarıdan gece; içeride sıcak oda ışığı
         isik((0.6, -1.8, 2.2), (0, 0, 1.2), 160, 2.5, (1.0, 0.6, 0.3))
@@ -356,13 +372,13 @@ else:
                 p = o.location.copy(); o.location = p + Vector(ofs); o.keyframe_insert("location", frame=1); o.keyframe_insert("location", frame=f0)
                 o.location = p; o.keyframe_insert("location", frame=f1)
             N = ANIM
-            uc(u["ic_cam"], (0, -0.9, 0), 1, int(N * 0.45)); uc(u["dis_cam"], (0, 0.9, 0), 1, int(N * 0.45))
-            for ad, ofs in (("cita_u", (0, 0, 0.5)), ("cita_l", (-0.5, 0, 0)), ("cita_r", (0.5, 0, 0)), ("cita_a1", (0, 0, -0.5)), ("cita_a2", (0, 0, -0.5)), ("cita_a3", (0, 0, -0.5)), ("cita_a4", (0, 0, -0.5)), ("taneler", (0, 0, -0.5))):
-                uc(u[ad], ofs, int(N * 0.15), int(N * 0.6))
-            for ad, ofs in (("conta_u", (0, 0, 0.8)), ("conta_a", (0, 0, -0.8)), ("conta_l", (-0.8, 0, 0)), ("conta_r", (0.8, 0, 0))):
-                uc(u[ad], ofs, int(N * 0.35), int(N * 0.8))
+            uc(u["ic_cam"], (0, -0.45, 0), 1, int(N * 0.4)); uc(u["dis_cam"], (0, 0.45, 0), 1, int(N * 0.4))  # em3 RET: parçalar yakından gelir, havada dağınık durmaz
+            for ad, ofs in (("cita_u", (0, 0, 0.22)), ("cita_l", (-0.22, 0, 0)), ("cita_r", (0.22, 0, 0)), ("cita_a1", (0, 0, -0.22)), ("cita_a2", (0, 0, -0.22)), ("cita_a3", (0, 0, -0.22)), ("cita_a4", (0, 0, -0.22)), ("taneler", (0, 0, -0.22))):
+                uc(u[ad], ofs, 1, int(N * 0.5))
+            for ad, ofs in (("conta_u", (0, 0, 0.3)), ("conta_a", (0, 0, -0.3)), ("conta_l", (-0.3, 0, 0)), ("conta_r", (0.3, 0, 0))):
+                uc(u[ad], ofs, int(N * 0.1), int(N * 0.65))
             b = gaz.data.materials[0].node_tree.nodes["Principled BSDF"].inputs["Alpha"]
-            b.default_value = 0.0; b.keyframe_insert("default_value", frame=int(N * 0.8))
+            b.default_value = 0.0; b.keyframe_insert("default_value", frame=int(N * 0.65))
             b.default_value = 0.35; b.keyframe_insert("default_value", frame=N)
             k.location = Vector(kp); k.keyframe_insert("location", frame=1)
             k.location = Vector((1.5, -3.4, 2.0)); k.keyframe_insert("location", frame=N)
@@ -385,18 +401,20 @@ else:
             isik((1.2, -0.6, 0.9), (0, 0, zA + 0.1), 60, 0.6, (1.0, 0.9, 0.8))
             # çatlak: alt contada yarık (karanlık boşluk) + içeri sızan mavi nem damlaları + aradaki buğu
             u["conta_a"].modifiers["kes"].show_render = True
-            bpy.ops.mesh.primitive_cube_add(size=1, location=(-0.06, 0.0, zA + 0.018)); yk = bpy.context.object; yk.scale = (0.05, G, 0.05); yk.hide_render = True
+            bpy.ops.mesh.primitive_cube_add(size=1, location=(-0.012, 0.0, zA + 0.018)); yk = bpy.context.object; yk.scale = (0.03, G * 0.7, 0.05)  # kesit yüzünde görünür; yk.hide_render = True
             m = u["conta_a"].modifiers.new("yarik", "BOOLEAN"); m.operation = "DIFFERENCE"; m.object = yk; m.solver = "EXACT"
+            # em3 görsel RET: çatlak görünsün → yarığın içinde ince, parlak açık-mavi çizgi (dış nemli havanın girdiği yer)
+            kutu("yarik_isik", (0.003, 0.0, zA + 0.018), (0.004, G * 0.75, 0.012), isik_m("yarik_m", (0.05, 0.45, 1.0), 2.5))
             ara = kutu("ara_bugu", (0, 0, ZC), (PW - 0.08, 0.002, PH - 0.08), buzlu("ara_m", yogun=1.0))
             # aradaki buğuyu kesitte iki camın iç yüzlerine de damla olarak koy
             # kesit boolean'ı damla bulutunu kesmiyordu (kesilen yarıdaki damlalar havada kalıyordu): damlalar yalnız x<0'a konur
             d1 = damlalar(-G / 2, 450, ZC - PH / 2 + 0.06, ZC - 0.1, 0.003, 0.009, +1, "ara_d1", xmax=-0.012); d2 = damlalar(G / 2, 450, ZC - PH / 2 + 0.06, ZC - 0.1, 0.003, 0.009, -1, "ara_d2", xmax=-0.012)
             kesit_uygula([ara], x=0.0)
             nm = []
-            for i in range(8):
-                bpy.ops.mesh.primitive_uv_sphere_add(radius=0.015, location=(-0.06 + random.uniform(-0.02, 0.02), random.uniform(-0.02, 0.02), zA - 0.08 - 0.04 * i))
+            for i in range(12):
+                bpy.ops.mesh.primitive_uv_sphere_add(radius=random.uniform(0.012, 0.018), location=(-0.022 + random.uniform(-0.01, 0.01), random.uniform(-0.02, 0.02), zA - 0.08 - 0.04 * i))
                 o = bpy.context.object; o.data.materials.append(nem_m); bpy.ops.object.shade_smooth(); nm.append(o)
-            kamera((0.95, -0.5, zA + 0.42), (-0.03, 0, zA + 0.12), 42, 3.2)
+            kamera((0.62, -0.34, zA + 0.3), (-0.05, 0, zA + 0.08), 40, 3.2)  # çatlağa yakın
             if "kar" in bpy.data.objects: bpy.data.objects["kar"].hide_render = True  # yakın kar taneleri ekranı dolduruyordu
             if ANIM:
                 yg = ara.data.materials[0].node_tree.nodes["yogun"]
@@ -406,14 +424,14 @@ else:
                     kb = d.data.shape_keys.key_blocks["buyuk"]; kb.value = 0.0; kb.keyframe_insert("value", frame=1); kb.value = 1.0; kb.keyframe_insert("value", frame=ANIM)
                 for i, o in enumerate(nm):
                     p0 = o.location.copy(); o.keyframe_insert("location", frame=1)
-                    o.location = (p0.x, p0.y, zA + 0.03 + 0.03 * i); o.keyframe_insert("location", frame=ANIM)
+                    o.location = (p0.x - random.uniform(0.0, 0.05), p0.y, zA + 0.03 + 0.028 * i); o.keyframe_insert("location", frame=ANIM)
 
 # kar düşüşü (anim)
 if ANIM and "kar" in bpy.data.objects:
     kr = bpy.data.objects["kar"]; kr.keyframe_insert("location", frame=1); kr.location.z -= 0.6; kr.keyframe_insert("location", frame=ANIM)
 
 sc.render.engine = "CYCLES"; sc.cycles.samples = ORNEK; sc.cycles.use_denoising = True
-sc.cycles.max_bounces = 8; sc.cycles.transmission_bounces = 8; sc.cycles.transparent_max_bounces = 16
+sc.cycles.max_bounces = 16; sc.cycles.transmission_bounces = 16; sc.cycles.transparent_max_bounces = 24
 sc.render.resolution_x = W; sc.render.resolution_y = H
 try:
     if TERMAL: raise Exception

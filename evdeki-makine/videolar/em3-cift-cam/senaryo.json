@@ -12,7 +12,7 @@
  "tur": "kisa",
  "uslup": "Curious, warm young male narrator, native Istanbul Turkish, revealing a surprising little secret to a friend, quick natural pace (about 2.6 words per second), a tiny suspense pause before the reveal in the first two lines, confident and friendly, not shouting.",
  "bitis_sn": 1.2,
- "iskelet": "d — teşhis ('üç yerden biri'); em2: c mit–gerçek, em1: a süreç. 2. cümle açık döngü: 'Yalnız biri …' (Ama/sırrı kalıbı yok). Ara kanca: 'Şimdi buğuya bak.' 6. cümle başında (~12 sn). İlk teşhis ~13 sn.",
+ "iskelet": "d — teşhis ('üç yerden biri'); em2: c mit–gerçek, em1: a süreç. (7 Ara RET sonrası: 'Genelde yalnız biri…' cümlesi süre için çıkarıldı; açık döngü 'Üç yerden biri olabilir'.) Ara kanca: 'Şimdi buğuya bak.' 6. cümle başında (~12 sn). İlk teşhis ~13 sn.",
  "baslik": "Çift Camın Arasında Buğu Varsa Ne Demek? 🪟",
  "kanca": [
   "BUĞU",
@@ -21,7 +21,7 @@
  "ilk_kare": "Blender: kış gecesi salon penceresi, çift camın iç yüzünde buğu damlacıkları, dışarıda soğuk mavi, içeride sıcak turuncu ışık; 0. karede yakın. Kapak BUĞU / NEREDE? üstte.",
  "kapsam": "Çift camın (yalıtımlı cam ünitesi) yapısı: iki cam, aradaki kapalı kuru hava/gaz boşluğu, kenarda conta ve nem alıcılı ara çıta; boşluk ısıyı zor geçirir. Buğunun yeri: iç yüz = oda nemi (havalandırma), dış yüz = genelde arıza değil, iki cam arası = conta bozulmuş, ünite değişimi için cam servisi. Rakam, marka, tarihçe, 'kendin değiştir' tarifi, Low-E ayrıntısı (zaman) yok.",
  "aciklama": "Çift camında buğu mu var? Yeri, ne olduğunu söyler: içte, dışta ya da iki camın arasında. 🪟\nÖnceki makine: Su ısıtıcı neden kendiliğinden kapanır? ♨️\nİki camın arasındaki kapalı, kuru boşluk ısıyı zor geçirir; kenardaki conta ve nem alıcı onu kuru tutar.\nBuğu içteyse oda havası genelde nemlidir; dıştaysa genelde arıza değildir; iki camın arasındaysa çoğu zaman conta bozulmuştur ve çözümü cam servisi belirler.\nCamı kendin sökmeye çalışma; cam servisine danış.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇",
- "sabit_yorum": "Seninkinde buğu nerede: içte mi, dışta mı, arada mı? 👇",
+ "sabit_yorum": "Peki buğuyu nerede görüyorsun: içte mi, dışta mı, arada mı? 👇",
  "etiketler": [
   "çift cam",
   "çift cam buğu",
@@ -54,22 +54,9 @@
       },
       {
        "ad": "freesound/ding.mp3",
-       "t": 1.5,
+       "t": 1.51,
        "db": -16,
        "sure": 0.4
-      }
-     ]
-    },
-    {
-     "yazi": "Genelde yalnız biri, camda sorun olduğunu söyler.",
-     "dayanak": "iç/dış buğu cam arızası değil (07 G1, 10 J4 çekinceli); arası çoğunlukla conta (10 J9). Açık döngü; cevap 8. cümlede",
-     "sahne": "b2: üç işaretten ikisi söner, biri (arası) yanıp söner",
-     "sfx": [
-      {
-       "ad": "freesound/gerilim.mp3",
-       "t": 0.09,
-       "db": -15,
-       "sure": 1.4
       }
      ]
     }
@@ -91,7 +78,7 @@
       },
       {
        "ad": "freesound/plop.mp3",
-       "t": 1.06,
+       "t": 1.07,
        "db": -15,
        "sure": 0.5
       }
@@ -174,13 +161,13 @@
      "sfx": []
     },
     {
-     "yazi": "Seninkinde buğu nerede: içte mi, dışta mı, arada mı?",
-     "dayanak": "kapanış sorusu = sabit yorum",
-     "sahne": "b9: dış görünüş, sıcak ışıklı pencere, kar",
+     "yazi": "Peki buğuyu nerede görüyorsun: içte mi, dışta mı, arada mı?",
+     "dayanak": "kapanış sorusu = sabit yorum. 'buğu' ekli biçimde (buğuyu): kalite kontrol 7 Ara, çıplak 'buğu' cümle içinde 'bu' gibi duyuluyordu",
+     "sahne": "b6 / b7 / b8 hızlı geçiş (içte, dışta, arada), sonra b1'e dönüş (döngü)",
      "sfx": [
       {
        "ad": "freesound/klik.mp3",
-       "t": 1.42,
+       "t": 1.43,
        "db": -14,
        "sure": 0.3
       }
@@ -189,5 +176,5 @@
    ]
   }
  ],
- "atempo": 1.13
+ "atempo": 1.12
 }
