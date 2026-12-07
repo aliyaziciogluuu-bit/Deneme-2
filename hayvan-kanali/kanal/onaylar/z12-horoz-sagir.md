@@ -11,3 +11,4 @@
 - 07.12.2026 23:55 klip: s1a üretildi (0,35 $), 0,5 sn şerit patron kontrolü temiz (ani hareket, morf yok) → kalan 6 klip başlatıldı (≈2,10 $); seslendirme başlatıldı.
 - 08.12.2026 00:03 ses: 7 cümle; c3 'kulak zarı' ve c4 'çözülmüş' yeniden okutuldu → 7/7 fark 0 (toplam ≈24,8 sn).
 - 08.12.2026 00:13 klip: 7/7 hazır → görsel denetçi kare taraması.
+- 08.12.2026 00:17 klip taraması (görsel denetçi): 7/7 KABUL, kt değişmedi. klip_bol 4 çekim. hat.py uret başlatıldı.
