@@ -1,0 +1,44 @@
+{
+ "000": {
+  "yazi": "Bu telefon numarayı sayıyla değil, hattı kesip açarak gönderiyor.",
+  "duyulan": "Bu telefon numarayı sayıyla değil, hattı kesip açarak gönderiyor.",
+  "hata": 0,
+  "sure": 4.24,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Doksan dörtteyim, beşi çeviriyorum; akım tam beş kez kesiliyor.",
+  "duyulan": "94'teyim, 5'i çeviriyorum, akım tam 5 kez kesiliyor.",
+  "hata": 0,
+  "sure": 3.98,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Santral bu kesintileri sayıyor ve rakamı öyle anlıyor.",
+  "duyulan": "Santral bu kesintileri sayıyor ve rakamı öyle anlıyor.",
+  "hata": 0,
+  "sure": 3.04,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Sıfır en uzun sürüyor, çünkü çoğu sistemde on kez kesiliyor.",
+  "duyulan": "0 en uzun sürüyor çünkü çoğu sistemde 10 kez kesiliyor.",
+  "hata": 0,
+  "sure": 3.66,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Üstelik bazı telefonlarda ahize tuşuna hızlıca sayarak basınca da aranıyor.",
+  "duyulan": "Üstelik bazı telefonlarda ahize tuşuna hızlıca sayarak basınca da aranıyor.",
+  "hata": 0,
+  "sure": 4.54,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Ben bir basış kaçırdım, karşıma bambaşka bir teyze çıktı.",
+  "duyulan": "Ben bir basış kaçırdım, karşıma bambaşka bir teyze çıktı.",
+  "hata": 0,
+  "sure": 3.6,
+  "uygun": true
+ }
+}

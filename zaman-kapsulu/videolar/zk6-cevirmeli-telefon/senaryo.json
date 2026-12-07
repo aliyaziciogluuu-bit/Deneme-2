@@ -16,8 +16,8 @@
  "seri_adi": "Kapsül 1994'te",
  "baslik": "Çevirmeli telefon numarayı nasıl gönderirdi? ☎️",
  "kanca": [
-  "SAYI DEĞİL",
-  "TIK!"
+  "SAYI YOK",
+  "TIK VAR!"
  ],
  "uslup": "Warm, playful young male narrator speaking in first person as a time-travelling vlogger talking to his phone camera, native Istanbul Turkish, quick natural pace (about 2.6 words per second), excited and conspiratorial on the first line, clear and amazed on the explanation, comic timing on the last line.",
  "aciklama": "Kapsül 1994'te ☎️ Santral, hattın kaç kez kesildiğine bakıp rakamı anlıyordu.\nÖnceki kapsül: Ya 6 sıfır hiç atılmasaydı? 💸\nSen hangi numarayı ezbere çevirirdin? Yorumlara yaz 👇",
@@ -46,7 +46,29 @@
      "yazi": "Bu telefon numarayı sayıyla değil, hattı kesip açarak gönderiyor.",
      "dayanak": "Pulse dialing: rakamlar hattaki akımın kesilmesiyle (darbe) iletilir",
      "sahne": "s1: Kapsül kameraya dönük, çevirmeli diski parmağıyla çeviriyor, disk büyük ve net",
-     "sonra_bekle": 0.3
+     "sonra_bekle": 0.3,
+     "sfx": [
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 0,
+       "db": -21,
+       "sure": 0.7
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 1.36,
+       "db": -23,
+       "sure": 0.4,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/deklansor.mp3",
+       "t": 2.72,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      }
+     ]
     }
    ]
   },
@@ -56,17 +78,77 @@
     {
      "yazi": "Doksan dörtteyim, beşi çeviriyorum; akım tam beş kez kesiliyor.",
      "dayanak": "Pulse dialing: n rakamı n darbe (en yaygın kodlama)",
-     "sahne": "s2: diskin geri dönüşü yakın planda, Kapsül'ün parmağı diskten çekiliyor, disk hızla dönüyor"
+     "sahne": "s2: diskin geri dönüşü yakın planda, Kapsül'ün parmağı diskten çekiliyor, disk hızla dönüyor",
+     "sfx": [
+      {
+       "ad": "freesound/cizik.mp3",
+       "t": 1.14,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 2.42,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      }
+     ]
     },
     {
      "yazi": "Santral bu kesintileri sayıyor ve rakamı öyle anlıyor.",
      "dayanak": "Pulse dialing: santral darbeleri çözer",
-     "sahne": "s3: kamera telefon kablosu boyunca kayıyor, eski santral rafı (yazısız), röleler tek tek tıkırdıyor"
+     "sahne": "s3: kamera telefon kablosu boyunca kayıyor, eski santral rafı (yazısız), röleler tek tek tıkırdıyor",
+     "sfx": [
+      {
+       "ad": "freesound/ahize.mp3",
+       "t": 0.1,
+       "db": -24,
+       "sure": 0.8
+      },
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 0.86,
+       "db": -23,
+       "sure": 0.6,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/kagit_hisirti.mp3",
+       "t": 1.87,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      }
+     ]
     },
     {
      "yazi": "Sıfır en uzun sürüyor, çünkü çoğu sistemde on kez kesiliyor.",
      "dayanak": "Pulse dialing: 0 = 10 darbe (çoğu sistem)",
-     "sahne": "s4: Kapsül sıfırı çevirip sabırsızca parmaklarını masaya vuruyor, kamera yüzüne yaklaşıyor"
+     "sahne": "s4: Kapsül sıfırı çevirip sabırsızca parmaklarını masaya vuruyor, kamera yüzüne yaklaşıyor",
+     "sfx": [
+      {
+       "ad": "freesound/tiktak.mp3",
+       "t": 0.3,
+       "db": -24,
+       "sure": 1.5
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 1.04,
+       "db": -23,
+       "sure": 0.4,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/deklansor.mp3",
+       "t": 2.23,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      }
+     ]
     }
    ]
   },
@@ -76,7 +158,30 @@
     {
      "yazi": "Üstelik bazı telefonlarda ahize tuşuna hızlıca sayarak basınca da aranıyor.",
      "dayanak": "Pulse dialing: çatal tuşuyla ~10/sn basarak arama mümkün; bazı üreticiler engelledi; rakamlar arası duraklama gerekir",
-     "sahne": "s5: Kapsül ahizenin yuvasındaki tuşa ritimle basıyor, dudakları sayıyor, şaşkın-gururlu"
+     "sahne": "s5: Kapsül ahizenin yuvasındaki tuşa ritimle basıyor, dudakları sayıyor, şaşkın-gururlu",
+     "sfx": [
+      {
+       "ad": "freesound/cizik.mp3",
+       "t": 0.94,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 2.03,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 3.11,
+       "db": -23,
+       "sure": 0.6,
+       "beluga": true
+      }
+     ]
     }
    ]
   },
@@ -86,7 +191,29 @@
     {
      "yazi": "Ben bir basış kaçırdım, karşıma bambaşka bir teyze çıktı.",
      "dayanak": "espri",
-     "sahne": "s6: Kapsül ahizeyi kulağına tutmuş, yüzü 'eyvah' diye buruşuyor, sonra gülerek kameraya bakıyor"
+     "sahne": "s6: Kapsül ahizeyi kulağına tutmuş, yüzü 'eyvah' diye buruşuyor, sonra gülerek kameraya bakıyor",
+     "sfx": [
+      {
+       "ad": "freesound/soru.mp3",
+       "t": 3.3,
+       "db": -22,
+       "sure": 0.8
+      },
+      {
+       "ad": "freesound/kagit_hisirti.mp3",
+       "t": 1.05,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 2.26,
+       "db": -23,
+       "sure": 0.4,
+       "beluga": true
+      }
+     ]
     }
    ]
   }
