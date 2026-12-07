@@ -26,18 +26,25 @@
    "gorseller": [
     {
      "gorsel": "s2a",
-     "klip": "s2a__0_1p49"
+     "klip": "s2a__0_1p33"
     },
     {
      "gorsel": "s2a",
-     "klip": "s2a__1p29_2p78",
+     "klip": "s2a__1p13_2p46",
      "kz": 1.3,
      "kx": 0.5,
      "ky": 0.467
     },
     {
      "gorsel": "s2a",
-     "klip": "s2a__2p57_4p06"
+     "klip": "s2a__2p26_3p59"
+    },
+    {
+     "gorsel": "s2a",
+     "klip": "s2a__3p39_4p72",
+     "kz": 1.3,
+     "kx": 0.5,
+     "ky": 0.467
     }
    ]
   },

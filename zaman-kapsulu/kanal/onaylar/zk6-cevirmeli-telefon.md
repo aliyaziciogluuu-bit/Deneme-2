@@ -7,3 +7,4 @@
 ## Görseller (7 Ara): görsel denetçi 2 tur; ilk kare B seçildi, kapak KABUL. s1b/s5a sıfırdan, s4a/s6a düzenleme (diskteki rakamlar, bant).
 ## Video (7 Ara): son kontrol BÜTÜN TESTLER GEÇTİ (24,4 sn, 6/6 cümle fark 0). Kanca "SAYI YOK / TIK VAR!" (videodaki kırılım kapakla aynı olsun diye; metin editörü ONAY). Kalite kontrol: ONAY (ses 8, görsel 9, teknik 9) — disk 0,3 sn aralıklı kesitte temiz, kordon ve eller doğru. İsteğe bağlı: kapak yazısı videodakinden biraz küçük.
 ## Son durum: teslim zk6_cevirmeli_telefon.mp4 + kapak_yazili.jpg. Yayın sırası: ZK1'den sonra.
+## Düzeltme (7 Ara 23:58, kanal sahibi "94'teyim ne demek anlamadım"): 2. cümle → "Yıl doksan dört; beşi çeviriyorum, akım tam beş kez kesiliyor." Yeniden seslendirildi (fark 0), video yeniden kuruldu; metin editörü + kalite kontrol bekleniyor.

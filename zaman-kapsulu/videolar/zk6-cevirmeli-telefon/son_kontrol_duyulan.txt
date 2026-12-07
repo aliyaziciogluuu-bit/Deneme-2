@@ -1,6 +1,6 @@
 000 fark=0 | Bu telefon numarayı sayıyla değil, hattı kesip açarak gönderiyor. || Bu telefon numarayı sayıyla değil, hattı kesip açarak gönderiyor.
-001 fark=0 | Doksan dörtteyim, beşi çeviriyorum; akım tam beş kez kesiliyor. || 94'teyim, 5'i çeviriyorum, akım tam 5 kez kesiliyor.
+001 fark=0 | Yıl doksan dört; beşi çeviriyorum, akım tam beş kez kesiliyor. || Yıl 94, 5'i çeviriyorum, akım tam 5 kez kesiliyor.
 002 fark=0 | Santral bu kesintileri sayıyor ve rakamı öyle anlıyor. || Santral bu kesintileri sayıyor ve rakamı öyle anlıyor.
-003 fark=0 | Sıfır en uzun sürüyor, çünkü çoğu sistemde on kez kesiliyor. || 0 en uzun sürüyor çünkü çoğu sistemde 10 kez kesiliyor.
+003 fark=0 | Sıfır en uzun sürüyor, çünkü çoğu sistemde on kez kesiliyor. || Sıfır en uzun sürüyor çünkü çoğu sistemde 10 kez kesiliyor.
 004 fark=0 | Üstelik bazı telefonlarda ahize tuşuna hızlıca sayarak basınca da aranıyor. || Üstelik bazı telefonlarda ahize tuşuna hızlıca sayarak basınca da aranıyor.
 005 fark=0 | Ben bir basış kaçırdım, karşıma bambaşka bir teyze çıktı. || Ben bir basış kaçırdım, karşıma bambaşka bir teyze çıktı.
