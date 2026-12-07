@@ -596,7 +596,7 @@ class Sahne:
             kanca_oran = 1.0 if t < KANCA_SURE else max(1.0 - (t - KANCA_SURE) / 0.3, 0.0)
             if kanca_oran > 0:
                 kat = soluk(self.kanca, kanca_oran) if kanca_oran < 1 else self.kanca
-                kare.paste(kat, (0, 70), kat)
+                kare.paste(kat, (0, 140), kat)  # 7 Ara (em3, kanal sahibi onayı): üst satır Shorts arayüzünden uzak, açılış vuruşunda bile %6+
         if self.ust is not None and kanca_oran < 1:
             kat = soluk(self.ust, 1 - kanca_oran) if kanca_oran > 0 else self.ust
             kare.paste(kat, (0, 130), kat)

@@ -28,7 +28,7 @@ from PIL import Image, ImageDraw
 KOK = pathlib.Path(__file__).parent
 BANT = 0.22        # baş bu yüksekliğin üstündeyse yazının altına girer
 YARIM = -0.10      # baş bu kadar dışarıdaysa "yarım görünüyor" sayılır
-BANT_KANCA = 0.31  # kanca kapağı (ilk 1,6 sn) ekranın üst ~%30'unu kaplar; ilk çekimin başında göz bunun altında olmalı
+BANT_KANCA = 0.35  # 7 Ara: kanca 70 px aşağı indi (video.py) → kanca kapağı (ilk 1,6 sn) ekranın üst ~%30'unu kaplar; ilk çekimin başında göz bunun altında olmalı
 TEPE = 0.12        # başın tepesi (ibik, kulak ucu) bunun üstündeyse yazıya değer → uyarı
 VARSAYILAN_UST = ([0.5, 0.5, 1.0], [0.5, 0.5, 0.85])
 VARSAYILAN_ALT = ([0.5, 0.5, 0.92], [0.5, 0.5, 0.74])
