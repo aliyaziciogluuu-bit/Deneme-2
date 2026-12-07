@@ -57,7 +57,7 @@ Kanal sahibi onayı gereken:
 Elenenler: yabancı viral konuları Türkçeleştirme, "en zehirli 5" listeleri, 14 gün sonra yeniden üretim, Reels/TikTok (beklemede).
 - (7 Ara, kanal yöneticisi) **Zack tutma karnesi:** her Zack Shorts için 24 ve 72 saatte izlemeye devam % ve ortalama izleme % tek tabloda (iskelet, konu kovası, kanca türüyle). Hangi iskeletin %60'ı geçtiğini veriyle görmek; çeşitlilik kuralları sonuca göre sertleşir. Maliyet 0.
 
-- **07.12.2026 23:23 – "YouTube kanalları stratejisi" oturumundan rakip analizi** (tam rapor: https://claude.ai/artifact/Rmf3pjLMoJ2gFneWqEWoMS). Patron değerlendirmesi:
+- **07.12.2026 23:23 – "YouTube kanalları stratejisi" oturumundan rakip analizi** → 07.12.2026 23:29 KANAL SAHİBİ ONAYI: hepsi kural oldu (zack_tarzi "Rakip analizi kararları", sirket.md). (tam rapor: https://claude.ai/artifact/Rmf3pjLMoJ2gFneWqEWoMS). Patron değerlendirmesi:
   - Zaten kuralımız: kova ≤2/5 (zack_tarzi 5), "Neden mi?" ara kancası (zack_tarzi 4), aylık derleme (büyüme fikri 2), kaynak farkı. Yeni iş yok.
   - ÇELİŞİYOR: "Sakın …!" sabit alt seri → zack_tarzi 6 "doldurmalı seri şablonu yok" kuralıyla ters. Kanal sahibine sorulmadan değişmez.
   - Yeni, kanal sahibine sunulacak: (a) adı olan deney kobayı karakter (Karamel dışında, Arnold modeli); (b) sıklık: tutarsa haftada 3, oranlar iyiyse günde 1 (bütçe ≈4,5 $/Shorts → ayda ≈60–135 $); (c) Karamel ayrı kanal açılışını Avlu istikrarlı 1.500+ izlenme alana dek erteleme.
