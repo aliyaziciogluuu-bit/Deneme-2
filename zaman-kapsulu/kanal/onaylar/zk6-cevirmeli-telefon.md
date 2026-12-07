@@ -3,3 +3,4 @@
 ## Tur 1 (7 Ara) — Bilgi kontrol: ONAY (8/9) ama kanca "tık sesleriyle" yanıltıcı, ahize tuşu çekincesiz. Metin editörü: RET (anlatım 6): birinci ağız yok, başlık özne hatası ("arardı"), önceki kapsül yanlış, süre.
 ## Tur 2 (7 Ara) — Bilgi kontrol: ONAY (9/10). Metin editörü: ONAY (8/8/8/8). Ek: ZK2 ve ZK1 açıklamalarına önceki kapsül + sabit yorum, editör ONAY.
 - Son küçük değişiklik: "ahize tuşuna hızlıca sayarak" (bilgi kontrolü önerisi) → metin editörüne gösterildi.
+## Tur 3 (7 Ara) — Metin editörü: ONAY ('hızlıca' eklendi). Senaryo kesinleşti (≈22 sn). Sırada: kanal sahibinin 'başla'sı (≈4,5 $).
