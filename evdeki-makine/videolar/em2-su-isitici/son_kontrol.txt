@@ -6,7 +6,7 @@
 [GEÇTİ] Ses yüksekliği (-16..-13 LUFS, tepe ≤ -1 dBTP) -14.9 LUFS, tepe -1.4 dBTP
 [GEÇTİ] Siyah kare yok 
 [GEÇTİ] Donmuş görüntü yok (4 sn+) 
-[GEÇTİ] Bitmiş videoda anlatım = senaryo (cümle cümle) 8/8 cümle birebir, toplam 1/62 kelime farkı; large-v3 ikinci dinlemeyle doğrulanan: ['000']
+[GEÇTİ] Bitmiş videoda anlatım = senaryo (cümle cümle) 8/8 cümle birebir, toplam 2/62 kelime farkı; large-v3 ikinci dinlemeyle doğrulanan: ['000', '002']
 [GEÇTİ] Shorts kadrajı: baş yazı bandının altında 
 [GEÇTİ] Altyazı zamanlaması 17 altyazı, son 28.9 sn
 [GEÇTİ] Altyazı uzunluğu en uzun 38 karakter

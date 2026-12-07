@@ -4,7 +4,7 @@
  "altyazi_y": 0.74,
  "glitch": false,
  "muzik": "lyria_merak",
- "muzik_db": -17,
+ "muzik_db": -12,
  "ses_adi": "Puck",
  "seri": "evdekimakine",
  "imza": "⚙️ EVDEKİ MAKİNE\nEvindeki aletin içini gör: nasıl çalışır, neden bozulur, nasıl tasarruf edilir. Yeni makineleri kaçırmamak için abone ol.",
@@ -161,12 +161,6 @@
        "t": 2.93,
        "db": -12,
        "sure": 0.6
-      },
-      {
-       "ad": "freesound/plop.mp3",
-       "t": 1.49,
-       "db": -15,
-       "sure": 0.4
       }
      ]
     }

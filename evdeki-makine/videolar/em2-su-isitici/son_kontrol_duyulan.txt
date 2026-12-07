@@ -1,6 +1,6 @@
 000 fark=1 | Klasik su ısıtıcılar, kaynadığını sudan değil buhardan anlar. || Klasik su ısıtıcılar, kaynadığınız sudan değil, buhardan anlar. || large-v3: Klasik su ısıtıcılar kaynadığını sudan değil, buhardan anlar.
 001 fark=0 | Ama buhar elektriği kendisi kesmez. Araya biri girer. || Ama buhar elektriği kendisi kesmez. Araya biri girer.
-002 fark=0 | Buhar, üstteki bir kanaldan aşağı, küçük bir diske iner. || Buhar üstteki bir kanaldan aşağı küçük bir diske iner.
+002 fark=1 | Buhar, üstteki bir kanaldan aşağı, küçük bir diske iner. || Buhar, üstteki bir kanaldan aşağı küçük bir diskiye iner. || large-v3: Buhar üstteki bir kanaldan aşağı küçük bir diske iner.
 003 fark=0 | Disk iki farklı metalden yapılmış. Biri daha çok genleşir. || Disk iki farklı metalden yapılmış, biri daha çok genleşir.
 004 fark=0 | Dur, bitmedi. Isınınca disk şıklar ve elektriği keser. || Dur bitmedi, ısınınca disk, şıklar ve elektriği keser.
 005 fark=0 | Otomatik kapanma olmasa, su kaynayıp bitebilirdi. || Otomatik kapanma olmasa su kaynayıp bitebilirdi.
