@@ -5,3 +5,5 @@
 - 07.12.2026 bilgi kontrolü tur 1: **RET** (dogruluk 6, guvenlik 9). S1 nedensellik ("çünkü zar gevşiyor" = sebep gibi; kaynak "little effective protection", "remains speculative"), S2 başlık "neden sağır olmaz" kesin hüküm, S3 c6 horoza bağlanıyor, S4 kas rolü tartışmalı, S5 "dibinde"→"yakınında", S6 açıklama çekinceleri.
 - 07.12.2026 23:42 patron düzeltti: başlık "Horoz Kendi Sesinden Sağır Olur mu? 🤔", kanca HOROZ SAĞIR / OLUR MU?, c1/c2/c4/c5/c6 yeniden yazıldı, c5 grafiği TAM ÇÖZÜLMEDİ, açıklamaya tek horoz + laboratuvar + tartışmalı notları. metin_kontrol 0 HATA. → bilgi kontrolü tur 2.
 - 07.12.2026 23:41 bilgi kontrolü tur 2: **ONAY** (dogruluk 9, guvenlik 9). Küçük notlar uygulandı: kaynak_eslesme eski satırları ESKİ işaretlendi, sabit yoruma tek horoz + laboratuvar çekincesi.
+- 07.12.2026 23:46 görsel: 12 aday üretildi (≈1,80 $). Görsel denetçi tur 1: 10 KABUL, **RET s1a** (ilk kare kapısı: iki yüz kapak bandında, horoz dev ölçek), **RET s2b** (Karamel önde kafes içinde gibi, Necmi ayakkabısız).
+- 07.12.2026 23:48 s1a + s2b istem düzeltmesiyle yeniden üretildi (≈0,30 $; eski kareler *_ret1.jpg) → görsel denetçi tur 2.
