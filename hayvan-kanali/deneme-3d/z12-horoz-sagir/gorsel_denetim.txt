@@ -1,3 +1,16 @@
 # z12 görsel denetimi (07.12.2026): henüz görsel üretilmedi; üretim sonrası görsel denetçi doldurur.
 # İlk kare kapısı: s1a yazısız gösterilir, '0,5 sn'de ne görüyorsun?' cevabı 'horoz öterken biri kulaklarını kapatıyor' olmalı.
 # İç kesitler (s4a,s5a,s6a,s7a) ayrıca KABUL; ince yapı iki denemede olmazsa: s4a→s4b makro, s6a/s7a→Blender.
+# 07.12.2026 23:50 görsel denetçi: tur 1 10 KABUL + s1a/s2b RET → yeniden üretim; tur 2 s1a, s2b KABUL. İlk kare kapısı geçti ('horoz ötüyor, adam kulaklarını kapatıyor').
+s1a: KABUL
+s1b: KABUL
+s2a: KABUL
+s2b: KABUL
+s3a: KABUL
+s4a: KABUL
+s4b: KABUL
+s5a: KABUL
+s5b: KABUL
+s6a: KABUL
+s7a: KABUL
+s7b: KABUL

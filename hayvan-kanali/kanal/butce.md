@@ -96,3 +96,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 07.12.2026 23:43 Replicate panel (kanal sahibi ekranı): bu ay kullanım **139,61 $** (Avlu + ZK + Evdeki Makine ortak), kalan kredi **14,35 $**, ödenmemiş bakiye 0. z12 (≈5 $) sığar; haftada 3 Zack (≈13,5 $/hafta) + ZK için kredi ≈1 haftaya yetmez → kredi kararı kanal sahibinde (otomatik yükleme açılmadı).
 - 07.12.2026 23:46 z12-horoz-sagir: nano-banana-pro 2K 12 görsel ≈ 1,80 $ (tahmin).
 - 07.12.2026 23:48 z12: s1a + s2b yeniden ≈ 0,30 $.
+- 07.12.2026 23:55 z12: Kling 7 klip ≈ 2,45 $.
