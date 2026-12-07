@@ -70,3 +70,7 @@ Karamel/adam karakterleri ve insan yüzü tepkileri (yüzsüz, karaktersiz kanal
 - (6 Ara, em1 video) Durağan Blender görselleriyle Shorts: uzun cümlede 3 alt çekim (~1,4 sn) + a/b yakınlaşma yeterli tempo veriyor; aynı sahnenin farklı kadrajları kullanılabilir. Blender'da havada duran parçalar yanıltıcı → nesne ya yerinde ya hiç.
 - (6 Ara, em1 video) Yeniden üretimde efekt_ekle.py eski video_efektsiz.mp4'ü kullanır → hat.py'den önce video_efektsiz.mp4 silinir.
 - (6 Ara, em1 video) Seslendirmede "kaçağın" 5 denemede "kaçan" okundu → cümle eş anlamlıyla yeniden yazıldı, ilk denemede doğru.
+- (7 Ara, em2) Blender cihaz modeli küçük boyutta tanınmalı: imza parça (su ısıtıcıda ağız/gaga) şart; ilk tur "cam kavanoz" dendi. Su gibi sıvılar transmission yüksekken arka plana karışır → koyu renk + ışıklı yüzey çizgisi.
+- (7 Ara, em2) Animasyon (2 sn, 48 kare, 720x1280, 24 örnek) ≈20 dk; hareket ilk 0,5 sn'de belirgin olmalı (kabarcık hızı, kamera ilerlemesi ≥%25). t=0 karesi doğrudan yakın kadrajla başlasın (metin editörü).
+- (7 Ara, em2) Uzun sürer: tekrar okunan cümleler uzayabilir → toplam 30 sn'yi aşarsa ses_orijinal yedeği + atempo 1,07; sfx zamanları /1,07.
+- (7 Ara, em2) Müzik -17 dB bile sidechain yüzünden boşlukta -40 dBFS; -12 dB ile ≈ -35 dBFS (hedef). Yeni varsayılan muzik_db -12. Vurgu kelimesinin (ör. "şıklar") üstüne alt kesme efekti düşmesin; o cümlede alt kesme efekti konmaz.

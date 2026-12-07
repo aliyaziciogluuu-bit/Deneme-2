@@ -14,3 +14,12 @@
 |---|---|---|---|
 | 1 | görsel denetçi | RET | ilk kare kavanoz gibi (ağız yok), su soluk, hareket görünmüyor, s2/s4/s5/s6 sorunları |
 | 2 | görsel denetçi | KABUL | ağız, koyu su, 3× kabarcık, hızlı buhar, kamera ilerlemesi, katman renkleri, ters disk, kadraj |
+
+## Video aşaması (7 Ara)
+| Tur | Kim | Karar | Not |
+|---|---|---|---|
+| — | son_kontrol | GEÇTİ | 15/15, 29,9 sn (atempo 1,07), -14,9 LUFS, 8/8 cümle |
+| 1 | metin editörü | ONAY (8/8/8/7) | t=0 karesi geniş → sonraki videoda ilk kare yakın kadraj |
+| 1 | kalite kontrol | ONAY (ses 7, görsel 8, teknik 9) | "şıklar" üstünde plop, müzik kısık |
+| 2 | kalite kontrol | ONAY (ses 8) | plop kaldırıldı, müzik -12 dB (boşlukta ≈ -35 dBFS) |
+Teslim: em2_su_isitici.mp4 (cmp doğrulandı).

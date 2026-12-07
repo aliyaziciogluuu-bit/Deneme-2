@@ -6,3 +6,5 @@ Her harcamadan önce maliyet söylenir ve açık "evet/başla" alınır.
 |---|---|---|---|
 | 6 Ara | em1 termos: Gemini TTS seslendirme (Replicate, 28 çağrı, toplam ≈3.500 ses çıktı belirteci) | ≈0,04–0,1 (tahmin; Replicate dakika/belirteç fiyatı panelden teyit edilmeli) | kanal sahibi "Başla" |
 | 6 Ara | em1 termos: Blender görselleri, CC0 efektler | 0 | — |
+| 7 Ara | em2 su ısıtıcı: Gemini TTS seslendirme (3 sahne + 6 cümle tekrar) | ≈0,03–0,08 (tahmin) | kanal sahibi "Başla" |
+| 7 Ara | em2: Blender görselleri + 2 sn animasyon, CC0 efektler | 0 | — |
