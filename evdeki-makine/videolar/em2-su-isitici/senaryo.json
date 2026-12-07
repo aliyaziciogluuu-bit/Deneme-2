@@ -43,7 +43,7 @@
     {
      "yazi": "Klasik su ısıtıcılar, kaynadığını sudan değil buhardan anlar.",
      "dayanak": "'steam whooshes down this tube, heats the thermostat, and makes it flip open' (ETS); 'heated through a pipe by the steam' (W); 'klasik': ETS 'the simplest ones' bimetal, bazıları elektronik",
-     "sahne": "s1 (Blender): ısıtıcının kesiti, kaynayan su, buhar kanaldan aşağı akıyor (turuncu-beyaz), tabandaki disk parlıyor; kapak yazısı üstte",
+     "sahne": "s1 (Blender): ısıtıcının kesiti, kaynayan su, buhar kanaldan aşağı akıyor (turuncu-beyaz), genellikle tabandaki disk parlıyor; kapak yazısı üstte",
      "sfx": []
     },
     {
@@ -60,7 +60,7 @@
     {
      "yazi": "Buhar, üstteki bir kanaldan aşağı, küçük bir diske iner.",
      "dayanak": "'a steam vent and tube leading down from the top of the water chamber' (ETS); 'heated through a pipe by the steam' (W); 'bimetal disc' (ETS thermostats)",
-     "sahne": "s3 (Blender): buhar okları üstten kanal boyunca aşağı, tabandaki disk parlıyor",
+     "sahne": "s3 (Blender): buhar okları üstten kanal boyunca aşağı, genellikle tabandaki disk parlıyor",
      "sfx": []
     },
     {
@@ -70,7 +70,7 @@
      "sfx": []
     },
     {
-     "yazi": "Dur, bitmedi. Isınınca şıklar ve elektriği keser.",
+     "yazi": "Dur, bitmedi. Isınınca disk şıklar ve elektriği keser.",
      "dayanak": "'makes it suddenly snap and flex in the opposite direction ... pushes a lever that trips the circuit, cuts off the electric current' (ETS)",
      "sahne": "s5 (Blender): disk ters yöne bükülmüş, kolu itmiş, düğme kalkmış; ısıtıcı teli turuncudan koyuya",
      "sfx": []

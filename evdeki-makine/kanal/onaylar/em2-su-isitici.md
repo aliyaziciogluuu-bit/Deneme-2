@@ -1,0 +1,10 @@
+# em2-su-isitici — onay kaydı (metin aşaması, 7 Ara 2026)
+Önceki iki videodan farkı: em1 termos (iskelet a — süreç; 2. cümle "Nereden mi? Sonda."). em2: iskelet c — mit–gerçek; 2. cümle "Ama buhar elektriği kendisi kesmez. Araya biri girer." (açık döngü, nesne adı 3. cümlede); ara kanca "Dur, bitmedi."; başlık "Neden" kalıbı (em1 "Nasıl").
+
+| Tur | Kim | Karar | Not |
+|---|---|---|---|
+| 0 | kaynak arşivcisi | — | ETS (2), Wikipedia (5), Vikipedi, Scientific American açıldı; kuru çalışma koruması ve kirecin etkisi BULUNAMADI → metne konmadı; "kapak açıkken kapanmaz" tek zayıf kaynak → konmadı |
+| 1 | bilgi kontrol | RET (7/7) | "çoğu" kaynaksız, "kapağın altındaki" kaynaksız, "bu disk olmasaydı" tek koruma imalı, tasarrufa kılavuz çekincesi |
+| 1 | metin editörü | RET (6/8/7/7) | cevap 2. cümlede, ara kanca em1 ile aynı aile, başlık sırası/şablon, İngilizce etiket |
+| 2 | bilgi kontrol | ONAY (9/9) | |
+| 2 | metin editörü | ONAY (8/8/8/8) | sonra küçük: 5. cümleye "disk" öznesi eklendi |
