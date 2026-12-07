@@ -220,7 +220,7 @@ Her yüklemede: başlık/açıklama/etiketler ilgili _yukleme.txt'den (BAŞLIK, 
  7) Rapor: her yükleme için planlı tarih/saat (doğrulandı), 5 ve 6'nın sonucu, 4–8 Ara 16:00 listesi (her gün tek Zack videosu olmalı).
 ```
 
-## DOKUZUNCU KOMUT (6 Ara — z9 sivilce + z10 boyun planlama; kanal sahibi onayı 6 Ara)
+## DOKUZUNCU KOMUT — ESKİ, VERME (yerine ONUNCU KOMUT) (6 Ara — z9 sivilce + z10 boyun planlama; kanal sahibi onayı 6 Ara)
 ```
 YouTube Studio (masaüstü), kanal Avludaki Komşular, İstanbul saati. YASAK: silme, yeniden yükleme, "Şimdi yayınla", yayındaki videoların tarihine dokunma.
 DOSYALAR: kanal sahibinin Claude uygulamasından indirdiği dosyalar — sivilce-ucgen.mp4 + yukleme.txt (sivilce, 6 Ara sürümü), boyun-citlatma.mp4 + yukleme.txt (boyun, 5 Ara akşam YENİ sürüm; eski boyun dosyasını KULLANMA), kapak.jpg'ler.
@@ -232,4 +232,21 @@ Her yüklemede: başlık/açıklama/etiketler yukleme.txt'den (SABİT YORUM böl
  3) ÇAKIŞMA (yalnız kanal sahibi "evet" dediyse): "Kedinin Tatlı Alıcısı Çalışmıyor!" 10 Ara 16:00 → 21 Ara 2026 16:00 (aynı saatte iki Shorts olmasın). Başka hiçbir şeye dokunma.
  4) Rapor: iki videonun "Planlandı: <tarih saat>" ekran görüntüsü; 8 ve 10 Ara'daki bütün planlı yayınların listesi (saatleriyle).
 Yayın günü sonrası (ayrı iş): sabit yorumu sabit_yorum.txt'den yaz ve sabitle; "İlgili video": sivilce → boyun yayına girince boyun, boyun → sivilce.
+```
+
+## ONUNCU KOMUT (7 Ara — boyun + donan el + sivilce; kanal sahibi onayı 7 Ara "Olsun"). Bunu verince DOKUZUNCU KOMUT'u AYRICA verme.
+```
+YouTube Studio (masaüstü), kanal Avludaki Komşular, İstanbul saati. YASAK: silme, yeniden yükleme, "Şimdi yayınla", yayındaki ya da planlı başka videoların tarihine dokunma.
+DOSYALAR: kanal sahibinin Claude uygulamasından indirdiği dosyalar:
+ - boyun-citlatma.mp4 + yukleme.txt + kapak.jpg (5 Ara akşam YENİ sürüm; eski boyun dosyasını KULLANMA)
+ - donan-el-kar.mp4 + yukleme.txt + kapak.jpg (6 Ara)
+ - sivilce-ucgen.mp4 + yukleme.txt + kapak.jpg (6 Ara sürümü)
+Önce üç başlığı kanalda ara ("Boynunu Çıtlatma! Nadiren Damar Yırtar", "Donan Eli Karla Ovmak Doğru mu?", "Bu Sivilceyi Sıkma! Tehlike Üçgeni"); varsa o videoyu yükleme, rapor et.
+Her yüklemede: başlık/açıklama/etiketler yukleme.txt'den (SABİT YORUM bölümü açıklamaya girmez). Kitle: "Hayır, çocuklar için yapılmadı". Değiştirilmiş/sentetik içerik: EVET. Küçük resim: kapak.jpg. Görünürlük → Planla.
+ 1) boyun-citlatma.mp4 → 10 Ara 2026 Perşembe 16:00
+ 2) donan-el-kar.mp4 → 14 Ara 2026 Pazartesi 16:00
+ 3) sivilce-ucgen.mp4 → 21 Ara 2026 Pazartesi 16:00
+ Planlamadan önce o gün 16:00'da başka video var mı bak; varsa o videoyu PLANLAMA, taslak bırak ve raporda yaz.
+ 4) Rapor: üç videonun "Planlandı: <tarih saat>" ekran görüntüsü; 10, 14 ve 21 Ara'daki bütün planlı yayınların listesi (saatleriyle).
+Yayın günü sonrası (ayrı iş): sabit yorumu sabit_yorum.txt'den yaz ve sabitle. "İlgili video": boyun → sivilce yayına girince sivilce; donan el → boyun; sivilce → boyun.
 ```
