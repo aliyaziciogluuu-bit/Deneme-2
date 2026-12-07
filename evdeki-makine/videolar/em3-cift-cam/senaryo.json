@@ -54,7 +54,7 @@
       },
       {
        "ad": "freesound/ding.mp3",
-       "t": 1.7,
+       "t": 1.5,
        "db": -16,
        "sure": 0.4
       }
@@ -67,7 +67,7 @@
      "sfx": [
       {
        "ad": "freesound/gerilim.mp3",
-       "t": 0.1,
+       "t": 0.09,
        "db": -15,
        "sure": 1.4
       }
@@ -85,13 +85,13 @@
      "sfx": [
       {
        "ad": "freesound/plop.mp3",
-       "t": 0.4,
+       "t": 0.35,
        "db": -15,
        "sure": 0.5
       },
       {
        "ad": "freesound/plop.mp3",
-       "t": 1.2,
+       "t": 1.06,
        "db": -15,
        "sure": 0.5
       }
@@ -104,7 +104,7 @@
      "sfx": [
       {
        "ad": "freesound/kayma.mp3",
-       "t": 0.3,
+       "t": 0.27,
        "db": -15,
        "sure": 0.5
       }
@@ -117,7 +117,7 @@
      "sfx": [
       {
        "ad": "freesound/klik.mp3",
-       "t": 0.5,
+       "t": 0.44,
        "db": -14,
        "sure": 0.3
       }
@@ -148,7 +148,7 @@
      "sfx": [
       {
        "ad": "freesound/kayma.mp3",
-       "t": 0.2,
+       "t": 0.18,
        "db": -15,
        "sure": 0.5
       }
@@ -161,7 +161,7 @@
      "sfx": [
       {
        "ad": "freesound/hata.mp3",
-       "t": 0.3,
+       "t": 0.27,
        "db": -16,
        "sure": 0.6
       }
@@ -180,7 +180,7 @@
      "sfx": [
       {
        "ad": "freesound/klik.mp3",
-       "t": 1.6,
+       "t": 1.42,
        "db": -14,
        "sure": 0.3
       }
@@ -188,5 +188,6 @@
     }
    ]
   }
- ]
+ ],
+ "atempo": 1.13
 }
