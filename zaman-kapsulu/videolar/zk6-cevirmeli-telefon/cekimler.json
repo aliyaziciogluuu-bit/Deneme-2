@@ -1,0 +1,143 @@
+{
+ "cekimler": [
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s1a",
+     "klip": "s1a__0_1p56"
+    },
+    {
+     "gorsel": "s1a",
+     "klip": "s1a__1p36_2p92",
+     "kz": 1.3,
+     "kx": 0.43,
+     "ky": 0.553
+    },
+    {
+     "gorsel": "s1b",
+     "klip": "s1b__0_1p56"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "s2a",
+     "klip": "s2a__0_1p49"
+    },
+    {
+     "gorsel": "s2a",
+     "klip": "s2a__1p29_2p78",
+     "kz": 1.3,
+     "kx": 0.5,
+     "ky": 0.467
+    },
+    {
+     "gorsel": "s2a",
+     "klip": "s2a__2p57_4p06"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "s3a",
+     "klip": "s3a__0_1p21"
+    },
+    {
+     "gorsel": "s3a",
+     "klip": "s3a__1p01_2p22",
+     "kz": 1.25,
+     "kx": 0.5,
+     "ky": 0.5
+    },
+    {
+     "gorsel": "s3a",
+     "klip": "s3a__2p02_3p23"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "s4a",
+     "klip": "s4a__0_1p39"
+    },
+    {
+     "gorsel": "s4a",
+     "klip": "s4a__1p19_2p58",
+     "kz": 1.3,
+     "kx": 0.5,
+     "ky": 0.25
+    },
+    {
+     "gorsel": "s4a",
+     "klip": "s4a__2p38_3p77"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "s5a",
+     "klip": "s5a__0_1p29"
+    },
+    {
+     "gorsel": "s5a",
+     "klip": "s5a__1p09_2p38",
+     "kz": 1.3,
+     "kx": 0.5,
+     "ky": 0.055
+    },
+    {
+     "gorsel": "s5a",
+     "klip": "s5a__2p18_3p47"
+    },
+    {
+     "gorsel": "s5a",
+     "klip": "s5a__3p26_4p55",
+     "kz": 1.3,
+     "kx": 0.5,
+     "ky": 0.055
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "gorsel": "s6a",
+     "klip": "s6a__0_1p4"
+    },
+    {
+     "gorsel": "s6a",
+     "klip": "s6a__1p2_2p6",
+     "kz": 1.3,
+     "kx": 0.48,
+     "ky": 0.532
+    },
+    {
+     "gorsel": "s6a",
+     "klip": "s6a__2p41_3p81"
+    },
+    {
+     "gorsel": "s6a",
+     "klip": "s6a__3p61_5p01",
+     "kz": 1.3,
+     "kx": 0.48,
+     "ky": 0.532
+    }
+   ]
+  }
+ ]
+}
