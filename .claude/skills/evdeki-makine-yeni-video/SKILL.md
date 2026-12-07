@@ -60,3 +60,12 @@ Uzun işler arka planda, ≥1 saat süre sınırıyla. Kesilirse Replicate'teki 
 
 ## Maliyet (Shorts, tahmin)
 6–7 görsel × 2 aday ≈ 1,5–2 $ (nano-pro) · 6–8 Kling klibi ≈ 2–3 $ (bazı çekimler durağan görsel + yakınlaşma) · ses ≈ 0,1 $ → **≈ 4–5 $**. Uzun video ≈ 10–15 $ (çoğu çekim durağan kesit + yakınlaşma; klip yalnız kilit anlarda). Kesin rakam üretimden önce kanal sahibine söylenir.
+
+## Blender ile üretim (em1'den, 6 Ara — varsayılan yol)
+1. **Kaynak önce:** konu seçilince kaynak arşivcisi açılabilen sitelerden (Wikipedia, Explain That Stuff…) alıntıları toplar; senaryo yalnız bulunan alıntılarla yazılır.
+2. **Sahne betiği:** `evdeki-makine/araclar/blender/` altında cihaz başına bir betik (örnek `termos_sahne.py`: sahne adına göre kamera, ok, parçacık, renk, açık/kapalı parça). Profil döndürme (270° çeyrek kesit), oklar emisyonlu silindir+koni, sıvı rengi sıcak turuncu / soğuk mavi; çay üstündeki oklar sarı-beyaz. Havada duran parça yok.
+3. **Önizleme** 270×480/16 örnek (≈5 sn/sahne) → bak → **son** 1215×2160/80 örnek (≈6–7 sn başka iş yokken ≈4 dk, TTS/Whisper ile çakışınca ≈7 dk). Arka planda sırayla.
+4. **Çekim planı:** klip yok; `cekimler.json` → her cümlede 2–3 alt çekim `{"gorsel","a":[cx,cy,w],"b":[...]}` (≈1,4 sn), ilk çekim kapak yazısına üstte yer bırakan geniş kare.
+5. **Ses/miks başlangıcı:** `muzik_db` -17, cümle efektleri -13…-15 (cümle sonunda, vurgu kelimesinden uzak), alt kesme efektleri -15; ilk 10 sn ≥6 duyulur olay. Yeniden üretimde önce `video_efektsiz.mp4` silinir.
+6. Komutlar (hayvan-kanali/ içinde): `AVLU_PYTHON=<venv>/bin/python HF_HUB_DISABLE_XET=1 python3 hat.py uret evdeki-makine/emN-konu` → `<venv>/bin/python efekt_ekle.py evdeki-makine/emN-konu` → `<venv>/bin/python son_kontrol.py evdeki-makine/emN-konu`.
+7. Maliyet: yalnız seslendirme ≈0,1 $.
