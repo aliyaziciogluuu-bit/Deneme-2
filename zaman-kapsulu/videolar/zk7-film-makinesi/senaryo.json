@@ -45,7 +45,21 @@
      "yazi": "Bu kapağı şimdi açarsam, tatil fotoğraflarımın çoğu yanar.",
      "dayanak": "Photographic film: ışık alan emülsiyon kararır; 135 film: kartuşa sarılı kareler korunabilir → 'çoğu'",
      "sahne": "s1: Kapsül kameraya dönük, makinenin arka kapağını açıyor, ışık doluyor, film sarkıyor, dehşet",
-     "sonra_bekle": 0.3
+     "sonra_bekle": 0.3,
+     "sfx": [
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 0,
+       "db": -21,
+       "sure": 0.7
+      },
+      {
+       "ad": "freesound/kilit_acma.mp3",
+       "t": 0.15,
+       "db": -23,
+       "sure": 0.6
+      }
+     ]
     }
    ]
   },
@@ -55,12 +69,28 @@
     {
      "yazi": "Üstelik çektiğin kareleri, banyo edilene kadar hiç göremezsin.",
      "dayanak": "film makinesinde ekran yok; görüntü banyodan sonra görünür (gizli görüntü)",
-     "sahne": "s2: Kapsül makinenin arkasına bakıyor: ekran yok, yalnız küçük vizör; omuz silkip kameraya bakıyor"
+     "sahne": "s2: Kapsül makinenin arkasına bakıyor: ekran yok, yalnız küçük vizör; omuz silkip kameraya bakıyor",
+     "sfx": [
+      {
+       "ad": "freesound/deklansor.mp3",
+       "t": 0.1,
+       "db": -22,
+       "sure": 0.5
+      }
+     ]
     },
     {
      "yazi": "Yıl doksan dört; film ışıkta kararır, o yüzden çoğu zaman geri sarılır.",
      "dayanak": "135 film: çoğu makine kapak açılmadan önce geri sarmayı ister",
-     "sahne": "s3: Kapsül geri sarma kolunu hızla çeviriyor, kamera makineye yaklaşıyor"
+     "sahne": "s3: Kapsül geri sarma kolunu hızla çeviriyor, kamera makineye yaklaşıyor",
+     "sfx": [
+      {
+       "ad": "freesound/kaset_sarma.mp3",
+       "t": 1.6,
+       "db": -25,
+       "sure": 1.4
+      }
+     ]
     }
    ]
   },
@@ -70,12 +100,28 @@
     {
      "yazi": "Sonra filmi stüdyoya verirsin ve fotoğrafları beklersin.",
      "dayanak": "kültürel anlatı (süre iddiası yok)",
-     "sahne": "s4: fotoğrafçı tezgâhında küçük film kutusu bir elden diğerine (yalnız eller), kamera kayıyor, arkada Kapsül sabırsız"
+     "sahne": "s4: fotoğrafçı tezgâhında küçük film kutusu bir elden diğerine (yalnız eller), kamera kayıyor, arkada Kapsül sabırsız",
+     "sfx": [
+      {
+       "ad": "freesound/tiktak.mp3",
+       "t": 0.3,
+       "db": -24,
+       "sure": 1.5
+      }
+     ]
     },
     {
      "yazi": "Hangisinin güzel çıktığını çoğu zaman ancak zarfı açınca görürsün.",
      "dayanak": "kültürel anlatı (çekinceli)",
-     "sahne": "s5: Kapsül fotoğraf zarfını heyecanla açıyor, baskılara bakıyor (fotoğraflarda yüz yok, bulanık manzara)"
+     "sahne": "s5: Kapsül fotoğraf zarfını heyecanla açıyor, baskılara bakıyor (fotoğraflarda yüz yok, bulanık manzara)",
+     "sfx": [
+      {
+       "ad": "freesound/kagit_hisirti.mp3",
+       "t": 0.1,
+       "db": -22,
+       "sure": 0.8
+      }
+     ]
     }
    ]
   },
@@ -85,7 +131,15 @@
     {
      "yazi": "Benim tatilden çıkan otuz altı fotoğrafın yarısında gözüm kapalı.",
      "dayanak": "espri (36 pozluk rulo standart: 135 film)",
-     "sahne": "s6: Kapsül baskıları tek tek kameraya gösteriyor, hepsinde kendisi gözleri kapalı, yüzü buruşuyor, sonra gülüyor"
+     "sahne": "s6: Kapsül baskıları tek tek kameraya gösteriyor, hepsinde kendisi gözleri kapalı, yüzü buruşuyor, sonra gülüyor",
+     "sfx": [
+      {
+       "ad": "freesound/hayal_kirikligi.mp3",
+       "t": 3.0,
+       "db": -22,
+       "sure": 1.0
+      }
+     ]
     }
    ]
   }
