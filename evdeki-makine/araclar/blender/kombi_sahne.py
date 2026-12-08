@@ -287,7 +287,30 @@ elif SAHNE == "k3":
     # su tarafı (ön, -y): açık mavi dolgu; diyafram (koyu lastik) hava tarafına esner
     dy = disk_mesh("diyafram", 0.0, -0.01, lastik)
     dy.modifiers.new("kal", "SOLIDIFY").thickness = 0.006
-    su_dolu = silindir("su_dolu", (0, -L / 4, 0), R * 0.99, L / 2 - 0.004, malzeme("su_t", (0.2, 0.55, 1.0), puruz=0.2, isik=0.12, isik_renk=(0.2, 0.5, 1.0), alfa=0.85), "y", 96)
+    su_t = malzeme("su_t", (0.2, 0.55, 1.0), puruz=0.2, isik=0.12, isik_renk=(0.2, 0.5, 1.0), alfa=0.85)
+    YON = -0.012
+    su_dolu = silindir("su_dolu", (0, (-L / 2 + YON) / 2, 0), R * 0.99, L / 2 + YON, su_t, "y", 96)
+    # su merceği: düz ön yüz (YON) ile diyafram arasını doldurur; diyafram esneyince birlikte büyür (siyah boşluk olmasın)
+    me = bpy.data.meshes.new("su_mercek"); bm = bmesh.new(); halka, seg = 10, 64
+    on_m = bm.verts.new((0, YON, 0)); ar_m = bm.verts.new((0, -0.01, 0)); on_p = ar_p = None; arka_v = [ar_m]
+    for h in range(1, halka + 1):
+        r = R * 0.985 * h / halka; on_c, ar_c = [], []
+        for s_ in range(seg):
+            a_ = 2 * math.pi * s_ / seg; x_, z_ = r * math.cos(a_), r * math.sin(a_)
+            on_c.append(bm.verts.new((x_, YON, z_))); ar_c.append(bm.verts.new((x_, -0.01 * (1 - (r / R) ** 2), z_)))
+        arka_v += ar_c
+        for s_ in range(seg):
+            n_ = (s_ + 1) % seg
+            if on_p is None:
+                bm.faces.new((on_m, on_c[n_], on_c[s_])); bm.faces.new((ar_m, ar_c[s_], ar_c[n_]))
+            else:
+                bm.faces.new((on_p[s_], on_p[n_], on_c[n_], on_c[s_])); bm.faces.new((ar_p[s_], ar_c[s_], ar_c[n_], ar_p[n_]))
+        on_p, ar_p = on_c, ar_c
+    for s_ in range(seg):
+        n_ = (s_ + 1) % seg; bm.faces.new((on_p[s_], ar_p[s_], ar_p[n_], on_p[n_]))
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces); bm.verts.index_update()
+    arka_idx = [v.index for v in arka_v]; bm.to_mesh(me); bm.free()
+    mercek = bpy.data.objects.new("su_mercek", me); sc.collection.objects.link(mercek); mercek.data.materials.append(su_t)
     # hava tarafı: küçük beyaz zerreler
     hava = []
     for i in range(60):
@@ -297,7 +320,7 @@ elif SAHNE == "k3":
     # bağlantı borusu (su tarafı) ve hava ventili (arka)
     silindir("t_boru", (0, -L / 2 - 0.08, 0), 0.02, 0.16, bakir, "y")
     silindir("t_ventil", (0, L / 2 + 0.04, 0), 0.012, 0.06, pirinc, "y")
-    for o in (dis, dy, su_dolu):
+    for o in (dis, dy, su_dolu, mercek):
         mm = o.modifiers.new("kes", "BOOLEAN"); mm.operation = "DIFFERENCE"; mm.object = kes; mm.solver = "EXACT"
     for o in hava:
         if o.location.x > 0: o.hide_render = True
@@ -308,6 +331,10 @@ elif SAHNE == "k3":
         for v_b, v_k in zip(dy.data.shape_keys.key_blocks["Basis"].data, kb.data):
             r = math.hypot(v_b.co.x, v_b.co.z); v_k.co.y = 0.035 * (1 - (r / R) ** 2)
         kb.value = 0; kb.keyframe_insert("value", frame=1); kb.value = 1; kb.keyframe_insert("value", frame=ANIM)
+        mercek.shape_key_add(name="Basis"); km = mercek.shape_key_add(name="esner")
+        for i_ in arka_idx:
+            v_ = km.data[i_]; r = math.hypot(v_.co.x, v_.co.z); v_.co.y = 0.035 * (1 - (r / R) ** 2)
+        km.value = 0; km.keyframe_insert("value", frame=1); km.value = 1; km.keyframe_insert("value", frame=ANIM)
         for o in hava:
             o.keyframe_insert("location", frame=1); r = math.hypot(o.location.x, o.location.z)
             o.location.y = max(o.location.y, 0.035 * (1 - (r / R) ** 2) + 0.012) + (L / 2 - 0.008 - o.location.y) * 0.45; o.keyframe_insert("location", frame=ANIM)
