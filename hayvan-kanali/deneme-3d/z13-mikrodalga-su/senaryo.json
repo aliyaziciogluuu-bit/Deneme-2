@@ -15,15 +15,14 @@
  "baslik": "Suyu Mikrodalgada Sakın Böyle Isıtma! 😨",
  "baslik_alternatif": "Mikrodalgada Su Neden Fışkırır? 😨 (arama sorgusu birebir; Sakın alt serisi dışı)",
  "kanca": [
-  "MİKRODALGADA",
-  "SU",
-  "FIŞKIRABİLİR!"
+  "SU BİRDEN",
+  "FIŞKIRIR!"
  ],
- "kanca_notu": "Kapak kuralı: satır başı ≤10 harf; MİKRODALGADA ve FIŞKIRABİLİR! 12 harf, sığmayabilir. Sığan yedek: [\"SAKIN ISITMA!\"] değil (anlam kaybı) → [\"SU BİRDEN\",\"FIŞKIRIR?\"] (9/9 harf, soru ile çekince). Karar görsel denetçide.",
+ "kanca_notu": "Satır başı ≤10 harf (9/9). Kapak 'fışkırır' kesin okunur; kaynaklar 'may/possibility' diyor. Çekince sabit yorumda ve açıklamada; istenirse yedek [\"SU BİRDEN\",\"FIŞKIRIR MI?\"] (11 harf, sığmaz).",
  "muzik": "lyria_gerilim",
  "fark_notu": "Önceki iki videodan farkı: iskelet UYARI (z12 süreç; z11 mit çürütme), 2. cümle \"Çoğu kişi … ama …\" (z12 'yine de … cevabı arıyor'), ara kanca \"Neden mi?\" (z12 'Bir ipucu:', z11 'Dur, bitmedi.', z10 'Asıl sorun şu:'), Necmi'nin sonucu: doğru yapan o, kötü sonuç yaşamaz (son poz: kaşığı gösteren Necmi + rahatlayan Karamel), özü farklı olan şey: ev mutfağı fiziği (hayvan ya da insan vücudu iç kesiti yok; iç kesit bardak içi). 'Sakın …!' alt serisi bölümü.",
- "ilk_kare": "Aydınlık gök mavisi stüdyo: mikrodalga içinden alınmış sade, pürüzsüz cam bardak; su yüzeyi sakin, bir saniye içinde bardaktan sıcak su ve buhar yukarı fışkırıyor (yakın plan, kontrastlı). Elde ya da yüzde yanık yok; Necmi kadrajda değil. Kapak MİKRODALGADA / SU / FIŞKIRABİLİR! Klip istemi: sudden fast motion in the first second (water erupts upward out of the cup).",
- "kapsam": "Zack tarzı z13 (7 cümle, 53 kelime, ~24 sn). Tür: mikrodalga ve su fiziği (ev eşyası, hayvan yok). KAYNAK DURUMU: fda.gov, mcgill.ca ve PubMed ağ ilkesiyle engelli, AÇILAMADI. Açılan: Vikipedi 'Superheating' (ikincil; FDA'ya atıf yapıyor). FDA bilgileri yalnız web arama özetinden. Bilgi kontrolcüsü FDA metnini bir ortamda açıp doğrulamalıdır. Hakem denetimli aşırı ısınma makalesi bulunamadı. Sözlü yorum sorusu yok (test sürüyor). Tıbbi tavsiye yok: yanıkta yalnız 'hekim ya da sağlık kuruluşu'. Kurum adı, telefon yok.",
+ "ilk_kare": "Aydınlık gök mavisi stüdyo: mikrodalga içinden alınmış sade, pürüzsüz cam bardak; su yüzeyi sakin, bir saniye içinde bardaktan sıcak su ve buhar yukarı fışkırıyor (yakın plan, kontrastlı). Elde ya da yüzde yanık yok; Necmi kadrajda değil. Kapak SU BİRDEN / FIŞKIRIR! Klip istemi: sudden fast motion in the first second (water erupts upward out of the cup).",
+ "kapsam": "Zack tarzı z13 (7 cümle, 52 kelime, ~24 sn). Tür: mikrodalga ve su fiziği (ev eşyası, hayvan yok). Kaynaklar AÇILDI 08.12.2026: FDA 'Microwave Ovens' (Avoiding Injuries from Super-Heated Water), McGill OSS 'Can Coffee Really Explode in the Microwave?' ve 'Can coffee explode in the microwave?', Vikipedi 'Superheating'. Hakem denetimli makale bulunamadı. Sözlü yorum sorusu yok (test). Tıbbi tavsiye yok; kurum, telefon yok.",
  "etiketler": [
   "mikrodalga",
   "mikrodalgada su",
@@ -37,12 +36,13 @@
   "karamelinmaceralari",
   "shorts"
  ],
- "aciklama": "Mikrodalgada ısıttığın su kaynamadan fışkırabilir mi?\nSıradaki merak: Kedinin Dili Neden Zımpara Gibi? 😮\n\nMikrodalgada, kıpırdamadan duran bir bardak su, kaynama noktasını geçtiği hâlde kabarcık yapmayabilir. Bardak oynayınca ya da içine bir şey girince su birden buhara dönüp bardaktan fışkırabilir. Amerikan Gıda ve İlaç Dairesi (FDA), böyle fışkırmalarda ellerde ve yüzde yanık bildirildiğini yazıyor. Önlem olarak üreticinin kılavuzundaki süreye uymak, gereğinden uzun ısıtmamak ve bardağa metal olmayan bir kaşık ya da çubuk koymak öneriliyor.\n\nBu video bilgi amaçlıdır; sağlık tavsiyesi değildir. Yanık olursa hekime ya da bir sağlık kuruluşuna başvur.\n\nMikrodalgada hep su ısıtan bir arkadaşına gönder 😨\n\nBitiş ekranı: sıradaki video\n\n#shorts #mikrodalga #sakın #bilim #ilginçbilgiler #karamelinmaceralari #avludakikomşular",
+ "aciklama": "Mikrodalgada ısıttığın su kaynamadan fışkırabilir mi?\nSıradaki merak: Kedinin Dili Neden Zımpara Gibi? 😮\n\nMikrodalgada, kıpırdamadan duran bir bardak su, kaynama noktasını geçtiği hâlde kabarcık yapmayabilir. Bardak oynayınca ya da içine bir şey girince su birden buhara dönüp bardaktan fışkırabilir. Amerikan Gıda ve İlaç Dairesi (FDA), geçmişte böyle fışkırmalarda ellerde ve yüzde ciddi yanık bildirildiğini yazıyor. FDA kılavuzdaki ısıtma süresini aşmamayı öneriyor; McGill Üniversitesi'nden bir kimya profesörü de ısıtırken bardağa plastik kaşık koymanın kazaları önleyebileceğini yazıyor.\n\nBu video bilgi amaçlıdır; sağlık tavsiyesi değildir. Yanık olursa hekime ya da bir sağlık kuruluşuna başvur.\n\nMikrodalgada hep su ısıtan bir arkadaşına gönder 😨\n\nBitiş ekranı: sıradaki video\n\n#shorts #mikrodalga #sakın #bilim #ilginçbilgiler #karamelinmaceralari #avludakikomşular",
  "kaynaklar": [
-  "U.S. FDA. \"Risk of Burns from Eruptions of Hot Water Overheated in Microwave Ovens\" (AÇILAMADI, ağ engeli; bilgi kontrolcüsü açıp doğrulamalı): https://www.fda.gov/radiation-emitting-products/home-business-and-entertainment-products/risk-burns-eruptions-hot-water-overheated-microwave-ovens",
-  "Vikipedi (İngilizce). \"Superheating\", 'Occurrence via microwave oven' bölümü (AÇILDI 08.12.2026; ikincil kaynak): https://en.wikipedia.org/wiki/Superheating"
+  "U.S. FDA. \"Microwave Ovens\", bölüm 'Avoiding Injuries from Super-Heated Water in Microwave Ovens': https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+  "Schwarcz J. \"Can Coffee Really Explode in the Microwave?\" McGill Üniversitesi Bilim ve Toplum Ofisi, 6 Ara 2018: https://www.mcgill.ca/oss/article/you-asked/can-coffee-really-explode-microwave",
+  "Vikipedi (İngilizce). \"Superheating\", 'Occurrence via microwave oven': https://en.wikipedia.org/wiki/Superheating"
  ],
- "sabit_yorum": "Mikrodalgada suyu hiç gereğinden uzun ısıttın mı? Evet ya da hayır yaz 😨 Bu video bilgi amaçlıdır; her mikrodalga ve her bardakta aynı şey olmaz, sağlık tavsiyesi değildir. Yanık olursa hekime ya da bir sağlık kuruluşuna başvur. Mikrodalgada hep su ısıtan bir arkadaşına gönder.",
+ "sabit_yorum": "Mikrodalgada suyu hiç gereğinden uzun ısıttın mı? Evet ya da hayır yaz 😨 Bu video bilgi amaçlıdır; her mikrodalga ve her bardakta aynı şey olmaz; fışkırma bir ihtimaldir, sağlık tavsiyesi değildir. Yanık olursa hekime ya da bir sağlık kuruluşuna başvur. Mikrodalgada hep su ısıtan bir arkadaşına gönder.",
  "sahneler": [
   {
    "ad": "Mikrodalgada su",
@@ -50,17 +50,17 @@
     {
      "yazi": "Mikrodalgadaki su kaynamadan fışkırabilir.",
      "kelime": 4,
-     "dayanak": "FDA (arama özeti, sayfa açılmadı): kapta aşırı ısınan su kaynamış görünmeden kaynama noktasını geçebilir, hafif bir kıpırdamayla kaptan şiddetle fışkırabilir. Vikipedi (açıldı): 'the lack of nucleation sites prevents boiling, leaving the surface calm. However, once the water is disturbed, some of it violently flashes to steam, potentially spraying boiling water out of the container.' 'Fışkırabilir' çekinceli; 'kaynamadan' = 'leaving the surface calm'.",
+     "dayanak": "FDA 'Microwave Ovens' sayfası, 'Avoiding Injuries from Super-Heated Water in Microwave Ovens' (AÇILDI 08.12.2026, kaynaklar/fda_microwave_ovens.txt): 'Super-heated water (water heated past its boiling temperature) does not appear to be boiling'; 'a slight disturbance or movement such as picking up the cup ... may result in a violent eruption with the boiling water exploding out of the cup.' McGill OSS, J. Schwarcz 'Can Coffee Really Explode in the Microwave?' 6 Ara 2018 (AÇILDI, kaynaklar/mcgill_coffee_really.txt): 'Explode is probably too strong a term, but spurting and frothing is a real possibility.' 'Fışkırabilir' çekinceli (may/possibility).",
      "sahne": "a çekim: İLK KARE: mikrodalgadan alınmış pürüzsüz cam bardakta su, yakın plan, sıcak su ve buhar bardaktan yukarı fışkırıyor; aydınlık gök mavisi fon, yanık yok, kimse yok. | b çekim: bardak kenarından makro, fışkıran damlalar.",
      "sfx": []
     },
     {
      "yazi": "Çoğu kişi kabarcık arar; ama su sessizce aşırı ısınabilir.",
      "kelime": 9,
-     "dayanak": "FDA (arama özeti, sayfa açılmadı): 'superheated water ... without appearing to boil'. Vikipedi (açıldı): 'Superheating can occur when an undisturbed container of water is heated in a microwave oven.' 'Çoğu kişi kabarcık arar' izleyicinin yaygın sanısı; bilgi iddiası değil, çerçeve (kaynak yok; çekinceli ifade).",
+     "dayanak": "FDA 'Microwave Ovens' sayfası, 'Avoiding Injuries from Super-Heated Water in Microwave Ovens' (AÇILDI 08.12.2026, kaynaklar/fda_microwave_ovens.txt): 'Super-heated water ... does not appear to be boiling and occurs when water is heated by itself in a clean cup.' McGill OSS, J. Schwarcz 'Can Coffee Really Explode in the Microwave?' 6 Ara 2018 (AÇILDI, kaynaklar/mcgill_coffee_really.txt): 'By the time the liquid near the edge of the container reaches the boiling point, the liquid in the middle is considerably hotter; it is superheated.' 'Çoğu kişi kabarcık arar' kaynaksız çerçeve, bilgi iddiası değil.",
      "sahne": "a çekim: Necmi'siz; mikrodalga camından pürüzsüz bardak, su sakin, kabarcık yok; kamera yakınlaşır. | b çekim: Karamel mikrodalganın önünde başını yana eğer, meraklı ve temkinli.",
      "grafik": {
-      "metin": "KABARCIK YOK",
+      "metin": "AŞIRI ISINMIŞ",
       "renk": "sari",
       "y": 0.14,
       "olcek": 0.85,
@@ -71,17 +71,17 @@
     {
      "yazi": "Küçük bir kıpırdama, suyu bardaktan fışkırtabilir.",
      "kelime": 6,
-     "dayanak": "FDA (arama özeti, sayfa açılmadı): 'A slight disturbance or movement may cause the water to violently explode out of the cup.' Vikipedi (açıldı): 'The boiling can be triggered by jostling the cup, inserting a stirring device, or adding a substance like instant coffee or sugar.' 'Fışkırtabilir' çekinceli. Yanık bildirimi (eller ve yüz) FDA özetinde.",
+     "dayanak": "FDA 'Microwave Ovens' sayfası, 'Avoiding Injuries from Super-Heated Water in Microwave Ovens' (AÇILDI 08.12.2026, kaynaklar/fda_microwave_ovens.txt): 'If super-heating has occurred, a slight disturbance or movement such as picking up the cup ... may result in a violent eruption'. McGill OSS, J. Schwarcz 'Can Coffee Really Explode in the Microwave?' 6 Ara 2018 (AÇILDI, kaynaklar/mcgill_coffee_really.txt): 'Sometimes just picking up the container can have an explosive effect'. Çekinceli.",
      "sahne": "a çekim: iki el sınırı kadrajda yok; bardak tabağa bırakılırken hafif sallanır, su aniden yukarı fışkırır (bardak yakın plan). | b çekim: Karamel irkilip bir adım geri çekilir (acı yok).",
      "sfx": []
     },
     {
-     "yazi": "Neden mi? Çünkü pürüzsüz bardakta kabarcığı başlatacak nokta olmaz.",
+     "yazi": "Neden mi? Çünkü ortadaki suyun buharlaşacağı hava kabarcığı yok.",
      "kelime": 9,
-     "dayanak": "Vikipedi (açıldı): 'the lack of nucleation sites prevents boiling'; 'In practice, most containers have scratches or other imperfections which trap pockets of air ... Only a smooth container of purified liquid can reliably superheat.' 'Pürüzsüz bardakta ... olmaz' = 'smooth container ... lack of nucleation sites'. ÇÜNKÜ kesinliği: Vikipedi düz cümleyle yazıyor, FDA metni açılamadı; bilgi kontrolcüsü teyit etmeli, teyit olmazsa 'Bir ipucu:' yumuşatması.",
-     "sahne": "a çekim: İÇ KESİT (3D eğitim modeli, yazısız, düz arka plan): pürüzsüz bardak yan kesiti, su içinde kabarcık başlatacak çıkıntı yok, cam duvar düz; durağan görsel + yavaş yakınlaşma. | b çekim: Necmi mutfakta bardağa merakla bakar (zarar yok), Karamel yanında.",
+     "dayanak": "McGill OSS, J. Schwarcz 'Can Coffee Really Explode in the Microwave?' 6 Ara 2018 (AÇILDI, kaynaklar/mcgill_coffee_really.txt): 'the liquid in the center cannot boil, because there are no air bubbles for it to evaporate into.' Düz nedensel cümle; ÇÜNKÜ korunur. Ek: Vikipedi 'the lack of nucleation sites prevents boiling'.",
+     "sahne": "a çekim: İÇ KESİT (3D eğitim modeli, yazısız, düz arka plan): bardak yan kesiti, ortadaki su sıcak (turuncu ton), kenarlar daha serin, içinde kabarcık yok; durağan görsel + yavaş yakınlaşma. | b çekim: Necmi mutfakta bardağa merakla bakar (zarar yok), Karamel yanında.",
      "grafik": {
-      "metin": "PÜRÜZSÜZ BARDAK",
+      "metin": "KABARCIK YOK",
       "renk": "sari",
       "y": 0.14,
       "olcek": 0.85,
@@ -90,12 +90,12 @@
      "sfx": []
     },
     {
-     "yazi": "Gereğinden uzun ısıtma; bardağa metal olmayan bir kaşık koy.",
-     "kelime": 9,
-     "dayanak": "Vikipedi (açıldı): 'putting a spoon or stir stick (note that it is unsafe to use metal utensils for this purpose) into the container beforehand'; 'it is recommended not to microwave water for an excessive amount of time.' FDA (arama özeti, sayfa açılmadı): üreticinin kılavuzundaki ısıtma süresine uy. Kaşığın kesin koruma sağlayıp sağlamadığı iddia edilmiyor; yalnız öneri.",
-     "sahne": "a çekim: Necmi mutfak tezgâhında ahşap kaşığı bardağa koyuyor, sakin ve dikkatli, gülümser. | b çekim: bardak yakın plan, içinde ahşap kaşık, su sakin.",
+     "yazi": "Gereğinden uzun ısıtma; ısıtırken bardağa plastik kaşık koy.",
+     "kelime": 8,
+     "dayanak": "FDA 'Microwave Ovens' sayfası, 'Avoiding Injuries from Super-Heated Water in Microwave Ovens' (AÇILDI 08.12.2026, kaynaklar/fda_microwave_ovens.txt): 'Users should make sure that they do not exceed the recommended heating times'; 'closely follow the precautions ... in the microwave oven instruction manuals, specifically regarding heating times.' McGill OSS, J. Schwarcz 'Can Coffee Really Explode in the Microwave?' 6 Ara 2018 (AÇILDI, kaynaklar/mcgill_coffee_really.txt): 'Accidents can be prevented by putting a plastic spoon into the mug or glass while it is heating in the microwave.' (aynı yazıda: 'If you are concerned about chemicals leaching out from the plastic spoon ... you can use a glass rod.')",
+     "sahne": "a çekim: Necmi mutfak tezgâhında plastik kaşığı bardağa koyuyor, sakin ve dikkatli, gülümser. | b çekim: bardak yakın plan, içinde plastik kaşık, su sakin.",
      "grafik": {
-      "metin": "METAL OLMAYAN KAŞIK",
+      "metin": "PLASTİK KAŞIK",
       "renk": "yesil",
       "isaret": "onay",
       "y": 0.14,
@@ -107,7 +107,7 @@
     {
      "yazi": "Su fışkırıp yaktıysa hekime ya da sağlık kuruluşuna git.",
      "kelime": 9,
-     "dayanak": "Genel güvenlik cümlesi, tıbbi hüküm yok; kaynak: FDA (arama özeti, sayfa açılmadı) yanık bildirimlerinden söz eder. Kurum adı ve telefon yok. Tedavi tarifi yok.",
+     "dayanak": "Genel güvenlik cümlesi, tıbbi hüküm yok. Gerekçe: FDA 'Microwave Ovens' sayfası, 'Avoiding Injuries from Super-Heated Water in Microwave Ovens' (AÇILDI 08.12.2026, kaynaklar/fda_microwave_ovens.txt): 'The FDA received reports in the past of serious skin burns or scalding injuries around people's hands and faces as a result of hot water erupting out of a cup after it had been overheated in a microwave oven.' Kurum adı, telefon, tedavi tarifi yok.",
      "sahne": "a çekim: Karamel mutfak kapısında dikkatle bakar, Necmi bardağı tezgâhta bekletir; yakın plan bardak. | b çekim: sade düz fonda bardak ve kaşık, kimse yaralı değil.",
      "sfx": []
     },
