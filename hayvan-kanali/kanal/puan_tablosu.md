@@ -35,6 +35,7 @@ Her denetçi kendi ölçütlerini 0–10 arası puanlar; ağırlıklı toplam 10
 | deneme-3d/z12-horoz-sagir | 2 | 2026-12-07 | 9.0 | 9.0 | 8.0 | 9.0 | 9.0 | 8.0 | 8.0 | 9.0 | 9.0 | **86.5** | TESLİM (çok iyi) |
 | deneme-3d/z12-horoz-sagir | 3 | 2026-12-07 | 9.0 | 9.0 | 8.0 | 9.0 | 9.0 | 8.0 | 8.0 | 9.0 | 9.0 | **86.5** | TESLİM (çok iyi) |
 | deneme-3d/z12-horoz-sagir | 4 | 2026-12-07 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 8.0 | 9.0 | 9.0 | **89.0** | TESLİM (çok iyi) |
+| deneme-3d/z12-horoz-sagir | 5 | 2026-12-08 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | 9.0 | **90.0** | TESLİM (çok iyi) |
 | deneme-3d/z9-sivilce-ucgen | 2 | 2026-12-05 | 9.0 | 8.0 | 8.0 | 8.0 | 8.0 | 8.0 | 7.0 | 8.0 | 9.0 | **81.5** | TESLİM |
 | z8-hapsirik-tutma | 2 | 2026-12-03 | 8.0 | 9.0 | 8.0 | 8.0 | 8.0 | 7.0 | 7.0 | 8.0 | 9.0 | **80.0** | TESLİM |
 
@@ -70,7 +71,7 @@ Hedef: her ölçütte ilk turda 9. Bir ölçüt yerinde sayıyorsa dersler defte
 | Anlatım ve Türkçe | 8 | 8 | 8 | 8 | 9 | 8 | 9 | 8 | 9 | 8 | 9 | 8 | 8 |
 | Başlık, küçük resim, açıklama | 6 → 8 | 8 | 7 → 8 | 7 → 8 | 8 | 8 | 9 | 8 | 8 | 9 | 9 | 8 | 8 |
 | Shorts kancası | 6 → 7 | 8 | 7 → 8 | 5 → 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 → 9 | 8 | 7 |
-| Seslendirme ve ses | 8 | 8 | 8 | 8 → 9 | 7 | 8 | 8 | 8 | 8 | 8 | 8 | 7 | 7 |
+| Seslendirme ve ses | 8 | 8 | 8 | 8 → 9 | 7 | 8 | 8 | 8 | 8 | 8 | 8 → 9 | 7 | 7 |
 | Görsel, anatomi, kadraj | 7 → 8 | 8 | 7 → 8 | 6 → 8 | 8 | 8 | 8 | 8 | 9 | 8 | 9 | 8 | 8 |
 | Testler ve teslim | 9 | 9 | 8 → 9 | 8 | 8 | 10 | 10 | 9 | 9 | 8 | 9 | 9 | 9 |
 
