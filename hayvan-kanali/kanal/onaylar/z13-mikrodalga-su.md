@@ -7,3 +7,4 @@
 - 08.12.2026 12:05 seslendirme 7/7 uygun; c6 'fışkırıp' yeniden okundu (fark 0); c1 duraklama nedeniyle 'Mikrodalgada sakin görünen su bile fışkırabilir.' yapıldı ve seslendirildi (fark 0); bilgi kontrolüne kısa soruldu.
 - 08.12.2026 12:04 bilgi kontrolü tur 4 (c1): ONAY (doğruluk 9, güvenlik 9).
 - 08.12.2026 12:35 klip taraması: 6 KABUL, s3a RET (kulp) → s1a 2,2–4,0 ile değiştirildi (ücretsiz). Kurulum başladı.
+- 08.12.2026 12:45 video kuruldu (24,6 sn); kadraj düzeltmeleri (s4b, s5a, s1a kz 1,15/ky 0,67); son kontrol BÜTÜN TESTLER GEÇTİ (7/7, 0/55 fark). KK + metin editörüne gönderildi.
