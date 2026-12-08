@@ -5,3 +5,4 @@
 ## Tur 3 (08.12.2026 18:24) — Görsel denetçi: görseller 3 turda KABUL (s4a üçüncüde), klipler 2 turda KABUL (s1a, s6a yeniden; s4a 0–2,5 sn). son_kontrol BÜTÜN TESTLER GEÇTİ. Metin editörü RET → yukleme.txt'ye SABİT YORUM eklendi → ONAY (editörün şartı). Kalite kontrol bekleniyor.
 ## Tur 4 (08.12.2026 18:55) — Kalite kontrol tur 1 RET (kanca YANDI! saça 5–15 px, kare 0 üst şerit, kapak ≠ ilk kare) → ilk çekim yeniden düzenlendi, kanca bandı y=0, kapak = kare 0 → tur 2 ONAY (ses 8, görsel 9, teknik 9). Metin editörü ONAY. **TESLİM** — yayın Cum 18 Ara 19:00.
 ## Tur 5 (08.12.2026 22:35) — Kanal sahibi "değiştir": açılış klibi s1a Seedance 2.0 (A/B test klibi, görsel denetçi KABUL; ek maliyet yok). Video yeniden kuruldu, son_kontrol GEÇTİ, kapak = yeni kare 0. Kalite kontrol tur 3 bekleniyor.
+## Tur 6 (08.12.2026 22:40) — Kalite kontrol tur 3 ONAY (Seedance açılış; yazı-saç ≥80 px, kapak = kare 0; ses 8, görsel 9, teknik 9). **YENİDEN TESLİM** — Cum 18 Ara 19:00.
