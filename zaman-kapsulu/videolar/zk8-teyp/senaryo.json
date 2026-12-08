@@ -49,7 +49,34 @@
      "dayanak": "Compact Cassette (Flaws): arızalı çalar/bant yolu direnci sarma tarafında yetersiz gerilim → bant dışarı akar, çalar bandı 'yer'; 'çoğu zaman' çekincesi (kasetin kendisi de neden olabilir)",
      "sahne": "s1: Kapsül kameraya dönük, teypten fışkıran bant, kalem, öfkeli-şaşkın",
      "sonra_bekle": 0.3,
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 0,
+       "db": -21,
+       "sure": 0.7
+      },
+      {
+       "ad": "freesound/kaset_sarma.mp3",
+       "t": 0.2,
+       "db": -24,
+       "sure": 1.0
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 1.32,
+       "db": -23,
+       "sure": 0.4,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/deklansor.mp3",
+       "t": 2.65,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      }
+     ]
     }
    ]
   },
@@ -61,7 +88,28 @@
      "dayanak": "Tape transport (Capstan, Pinch roller): bant metal mil ile lastik kaplı baskı makarası arasından sürtünmeyle çekilir",
      "sahne": "s2: makro, teybin içi: dönen metal mil ve siyah lastik makara arasında akan kahverengi bant",
      "sonra_bekle": 0.3,
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/kaset_tak.mp3",
+       "t": 0.2,
+       "db": -23,
+       "sure": 0.6
+      },
+      {
+       "ad": "freesound/cizik.mp3",
+       "t": 1.29,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 2.72,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      }
+     ]
     }
    ]
   },
@@ -73,7 +121,21 @@
      "dayanak": "Compact Cassette (Flaws): sarma makarasında yetersiz gerilim",
      "sahne": "s3: Kapsül teybe eğilmiş, kasetin dönmeyen sağ makarasını parmağıyla gösteriyor, kaşları çatık",
      "sonra_bekle": 0.3,
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/hata.mp3",
+       "t": 2.2,
+       "db": -24,
+       "sure": 0.7
+      },
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 0.96,
+       "db": -23,
+       "sure": 0.6,
+       "beluga": true
+      }
+     ]
     }
    ]
   },
@@ -85,7 +147,28 @@
      "dayanak": "Compact Cassette (Flaws): bant mekanizmada dolaşır; mil/lastik ayrıntısı yaygın anlatım, 'kalabilir' çekinceli",
      "sahne": "s4: makro, bant milin ve lastiğin etrafına dolanmış, kırış kırış",
      "sonra_bekle": 0.3,
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/cizik.mp3",
+       "t": 0.3,
+       "db": -24,
+       "sure": 0.6
+      },
+      {
+       "ad": "freesound/kagit_hisirti.mp3",
+       "t": 1.03,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 2.22,
+       "db": -23,
+       "sure": 0.4,
+       "beluga": true
+      }
+     ]
     }
    ]
   },
@@ -97,7 +180,21 @@
      "dayanak": "Kültürel anlatı: kalemle kaset sarma (tamir tavsiyesi değil, Kapsül'ün anısı)",
      "sahne": "s5: Kapsül kaseti kaleme takmış, dili dışarıda, dikkatle geri sarıyor",
      "sonra_bekle": 0.3,
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/kaset_sarma.mp3",
+       "t": 0.8,
+       "db": -24,
+       "sure": 1.4
+      },
+      {
+       "ad": "freesound/deklansor.mp3",
+       "t": 1.87,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      }
+     ]
     }
    ]
   },
@@ -109,7 +206,35 @@
      "dayanak": "Kişisel anı; düzensiz bant hareketi ses dalgalanması (flutter) yaratır — Tape transport",
      "sahne": "s6: Kapsül kulaklıkla dinliyor, hüzünlü-komik gülümseme, omuz silkme",
      "sonra_bekle": 0.3,
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/hayal_kirikligi.mp3",
+       "t": 3.0,
+       "db": -23,
+       "sure": 1.0
+      },
+      {
+       "ad": "freesound/cizik.mp3",
+       "t": 1.18,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 2.51,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 3.84,
+       "db": -23,
+       "sure": 0.6,
+       "beluga": true
+      }
+     ]
     }
    ]
   }

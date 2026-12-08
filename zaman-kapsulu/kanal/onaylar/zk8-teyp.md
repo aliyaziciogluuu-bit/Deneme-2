@@ -5,3 +5,4 @@
 ## Tur 1 sonucu (09.12.2026 01:58) — Bilgi kontrol RET (6/10: 'iki makara' abartı, Capstan sayfası yok, 'yorulunca' kaynaksız). Metin editörü RET (kanca 7, akış 6: iki/üç parça, geçmiş zaman, ≈26 sn). Tur 2: kaynaklı tek akış (mil+lastik çeker, öbür makara sarmazsa bant birikir), şimdiki zaman, 'çoğu zaman' çekincesi, 57 kelime, kaynak Tape transport.
 ## Tur 2 (09.12.2026 02:03) — Metin editörü ONAY (kanca 7, akış 7, Türkçe 8, paket 8); öneriyle 3. cümle "Bandı toplayan makara…", açıklama sadeleşti.
 - Bilgi kontrol tur 2 ONAY (doğruluk 9, güvenlik 9); öneriyle 5. cümle "sararım" (birinci ağız, talimat gibi okunmasın). **Senaryo ONAYLI.**
+## Tur 3 (09.12.2026 02:25) — Görseller ve klipler görsel denetçiden KABUL (s6a 0–3,75 sn). Video 23,3 sn kuruldu, son_kontrol GEÇTİ, kanca-saç ≈200 px, kapak = kare 0. Kalite kontrol + metin editörü bekleniyor.

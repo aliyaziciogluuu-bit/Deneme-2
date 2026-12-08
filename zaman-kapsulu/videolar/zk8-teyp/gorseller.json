@@ -1,0 +1,56 @@
+{
+ "not": "nano-banana-pro 2K; s1a = kapak (SUÇLU / BAŞKA!); karakter sayfası referanslı; bas görsel denetçi 9 Ara",
+ "gorseller": [
+  {
+   "ad": "s1a",
+   "oran": "9:16",
+   "bas": [
+    0.51,
+    0.43,
+    0.29
+   ]
+  },
+  {
+   "ad": "s1b",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s2a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s3a",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.415,
+    0.26
+   ]
+  },
+  {
+   "ad": "s4a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s5a",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.43,
+    0.31
+   ]
+  },
+  {
+   "ad": "s6a",
+   "oran": "9:16",
+   "bas": [
+    0.62,
+    0.47,
+    0.335
+   ]
+  }
+ ]
+}

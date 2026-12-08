@@ -1,10 +1,11 @@
 {
  "000": {
   "yazi": "Teyp kaseti yediğinde suçlu çoğu zaman kaset değil, teybin kendisi.",
-  "duyulan": "Tape kaseti yediğinde, suçlu çoğu zaman kaset değil, tape'in kendisi.",
-  "hata": 2,
-  "sure": 5.28,
-  "uygun": false
+  "duyulan": "Teyp kaseti yediğinde suçlu çoğu zaman kaset değil, teybin kendisi.",
+  "hata": 0,
+  "sure": 4.12,
+  "uygun": true,
+  "tek_basina": true
  },
  "001": {
   "yazi": "Yıl doksan dört; bant, dönen bir mille lastik makaranın arasında çekilir.",
