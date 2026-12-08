@@ -60,3 +60,8 @@ YPP: 1 Şub 2027 sonrası yeni başvurular 1.000 abone + 8.000 saat/365 gün ya 
 - (7 Ara, ZK6) video.py kanca yazısını genişliğe göre kırar (170 px, 930 px sınır): kapak satırını ≤8–9 harf tut ki videodaki kırılım kapakla aynı olsun; kapağı yazmadan önce videonun ilk karesine bak. Disk/saat gibi rakamlı nesnelerde 'no numbers' yetmez; olumlu tarif ('plain blank white circles').
 - (08.12.2026 17:06, ZK4 72 sa) Elde tutmada en sert düşüş 3–8 sn, kancadan hemen sonraki hesap cümlesinde (%115 → %68). 'Ya olsaydı' videolarında 2. cümle hesap değil çarpıcı görüntü/olay olsun; sayı tek ve kısa.
 - (08.12.2026 17:08) ZK3 (ilk kare olay + merak kapağı, tür b) 22 sa'te izlemeye devam %58,9; ZK4 (durum karesi, bağlamsız kapak, tür a) %29,6. İlk kare kapısı ve 'neden/nasıl' türü işe yarıyor (2 video, güçlü işaret).
+
+## ZK7 klip dersleri (08.12.2026 18:20)
+- Kling'de serbest sallanan film şeridi / kurdele + parlak ışık → şerit ışık kurdelesine dönüşüp ele dolanıyor. İstem: "hangs straight, never touching his hands or wrist; the light stays inside the camera"; "pulls the camera back" gibi el hareketi verme.
+- Elinde baskı tutan yüz + "shake head / lower prints" → ağız kayboluyor, çene gri lekeye dönüyor; baskılardaki kapalı gözler açılıyor. Yüz sabit, yalnız baskı eğilsin; olumsuza "open eyes on the prints, missing mouth".
+- Elden ele nesne geçen klipte 2,5 sn sonrası parmak karışması: kaynak klibi temiz aralığa kırpıp beluga_bol'u öyle çalıştır.
