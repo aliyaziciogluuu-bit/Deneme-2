@@ -6,3 +6,4 @@
 - 08.12.2026 23:17 (geç kayıt) görsel denetçi tur 2: KABUL (s1a, s3a, s7b); 14/14 görsel hazır.
 - 08.12.2026 23:14 görsel denetçi klip taraması: ONAY, 7/7 klip KABUL (0,3 sn şerit, şüpheli aralıklar 0,1–0,2 sn büyütüldü); panik/acı, yazı, morf yok.
 - 08.12.2026 23:17 kt aralıkları, grafik gecikmeleri (kelime başı − 0,2) ve SFX (c1 fisek_roket + fisek_islik_patlama) ayarlandı; hat uret → efekt_ekle → son_kontrol başlatıldı.
+- 08.12.2026 23:28 video kuruldu (26,2 sn): son kontrol 15/15 GEÇTİ (ilk kurulumda kadraj KALDI → s4b, s6b düzeltildi; göz kontrolünde s3b/s5b baş kesilmesi ve c3 grafiğin Necmi'ye binmesi düzeltildi). KK + metin editörüne gönderildi.
