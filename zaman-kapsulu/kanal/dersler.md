@@ -73,3 +73,4 @@ YPP: 1 Şub 2027 sonrası yeni başvurular 1.000 abone + 8.000 saat/365 gün ya 
 - Seedance KABUL: kamera 5 sn yaklaşıyor, ifade şaşkından çığlığa artıyor, yüz/el tutarlı, duvar saati boşaldı. Kling: sabit kamera, tek ifade, daha keskin (1080p).
 - Eksi: 720p (1,5× büyütme, saçta hafif yumuşama), ≈0,90 $/klip (Kling 0,35 $); film şeridi "kameraya akan ışıklı bant"a dönüştü.
 - Denetçi puanı 6/10. Öneri: yalnız kanca çekiminde Seedance, gerisi Kling (video başı +0,55 $). Tek klip testi; karar kanal sahibinin.
+- (08.12.2026 22:30) Kanal sahibi kararı: yeni videolarda yalnız kanca klibi Seedance 2.0 (araclar/seedance_klip.py), gerisi Kling. ZK1–ZK7 olduğu gibi kalır.
