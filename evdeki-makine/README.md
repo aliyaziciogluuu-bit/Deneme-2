@@ -63,3 +63,17 @@ Kaynak: büyük kanal analizi (Animagraffs, Engineering Mindset, Branch Educatio
    - (d) **Her iddiaya birincil kaynak:** üretici kılavuzu, standart, kurum ya da akademik kaynak. Kaynak arşivine kaydedilir.
    - (e) **Ortam yerel olur:** alet Türkiye'de nerede kullanılıyorsa orada gösterilir (duvar tipi kombi, panel petek, çatıda güneş enerjisi tankı).
    - (f) **Açıklamada ileride üyelik veya sponsor satırı için yer düşünülür.** Şimdilik yalnız not; 8. kural geçerlidir.
+14. **Araç ve model hattı (rakip araçları: Animagraffs Blender + kendi araç seti, 8 Ara).** Kısa "X nedir / nasıl çalışır" Shorts'u 5. kuralda zaten var. Yeni maddeler:
+   - (a) **Ortak Blender kütüphanesi:** `araclar/blender/ortak.py`. Her yeni alette sıfırdan başlanmaz. Kombide kurulanlar (kombi_sahne.py) yeni aletten önce buraya taşınır:
+     - parça kaydı (PARCA) ve etiket ile çağrı çizgisi düzeni (etiketleri_kur)
+     - x-ray vurgu (vurgula)
+     - kontur (Freestyle)
+     - kesit (Boolean)
+     - su, gaz ve ısı oku ile akış noktaları
+     - ışık ve kamera şablonu
+   - (b) **Ücretsiz varlık yalnız CC0 ya da lisansı açık olan:** Poly Haven (HDRI, doku). BlenderKit'te yalnız ücretsiz ve lisansı uygun olanlar alınır. Marka ya da logo içeren model alınmaz. Lisans, kaynak arşivine yazılır.
+   - (c) **Önce araştırma, sonra model:** model kurulmadan önce şunlar toplanıp kaynak klasörüne konur:
+     - üretici kullanım kılavuzu
+     - kesit fotoğrafları ve patent çizimleri (parça biçimi ve yerleşimi için)
+     Modeldeki her parça bu kaynaklara dayanır. Tamir tarifi yasağı aynen geçerlidir.
+   - (d) **EEVEE denemesi:** GPU'suz bulutta EEVEE yazılımla çalışır, büyük olasılıkla yavaş ya da kalitesiz olur. Bir sahnede Cycles ile karşılaştırılır. Uygunsa ara sahnelerde EEVEE, kahraman karelerde Cycles kullanılır. Sonuç dersler.md dosyasına yazılır.
