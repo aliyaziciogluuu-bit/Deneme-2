@@ -59,9 +59,9 @@
       },
       {
        "ad": "freesound/fisek_islik_patlama.mp3",
-       "t": 0.12,
-       "db": -24,
-       "sure": 1.7
+       "t": 2.25,
+       "db": -18,
+       "sure": 1.6
       }
      ]
     },
@@ -88,17 +88,17 @@
      ]
     },
     {
-     "yazi": "Dur, bitmedi: fişek köpeğin kulağında çınlamaya, hatta işitme kaybına yol açabilir.",
-     "kelime": 11,
-     "dayanak": "RSPCA pets sayfası (AÇILDI 08.12.2026, kaynaklar/rspca_fireworks_pets.txt): 'Dogs can also suffer from tinnitus, hearing loss and long-term hearing damage caused by fireworks.' 'yol açabilir' çekinceli. | 08.12.2026 22:25 bilgi kontrolü tur 1 RET: 'dört kat uzaktan' sayısı tek kurumda, ikinci kaynakla doğrulanamadı → çıkarıldı (baykuş dersi); öneri B uygulandı, alıntı patron tarafından yerel metinde doğrulandı.",
+     "yazi": "Dur, bitmedi: fişek kulakta çınlamaya, hatta işitme kaybına yol açabilir.",
+     "kelime": 10,
+     "dayanak": "RSPCA pets sayfası (AÇILDI 08.12.2026, kaynaklar/rspca_fireworks_pets.txt): 'Dogs can also suffer from tinnitus, hearing loss and long-term hearing damage caused by fireworks.' 'yol açabilir' çekinceli. | 08.12.2026 22:25 bilgi kontrolü tur 1 RET: 'dört kat uzaktan' sayısı tek kurumda, ikinci kaynakla doğrulanamadı → çıkarıldı (baykuş dersi); öneri B uygulandı, alıntı patron tarafından yerel metinde doğrulandı. | 08.12.2026 23:33 metin editörü RET (11 kelime > 10): 'köpeğin kulağında' → 'kulakta' (bağlam köpek; RSPCA 'Dogs can also suffer from tinnitus, hearing loss').",
      "sahne": "a çekim: Karamel'in kulağı makro yakın plan (3D eğitim modeli tarzı yazısız, düz arka plan), ses dalgası halkaları kulağa dolar; durağan görsel + yavaş yakınlaşma. Macro close-up, shallow depth of field, soft studio key light, hyper-realistic 3D render. | b çekim: Necmi kulaklarını kapatıp gülümseyerek şaşkın, Karamel dikkatle yan bakar. | 08.12.2026 22:25: çekim makro kulak planı (Karamel'in kulağı yakın, pencerede uzak fişek ışığı); acı/yara yok.",
      "grafik": {
       "metin": "KULAK ÇINLAMASI",
       "renk": "sari",
       "y": 0.14,
       "olcek": 0.85,
-      "sure": 1.25,
-      "gecikme": 1.1
+      "sure": 1.1,
+      "gecikme": 1.25
      },
      "sfx": [
       {
@@ -117,7 +117,7 @@
      "grafik": {
       "metin": "GÜN IŞIĞINDA YÜRÜYÜŞ",
       "renk": "yesil",
-      "y": 0.14,
+      "y": 0.11,
       "olcek": 0.85,
       "sure": 1.6,
       "gecikme": 1.0,
@@ -164,8 +164,8 @@
       "renk": "yesil",
       "y": 0.14,
       "olcek": 0.85,
-      "sure": 2.4,
-      "gecikme": 0.4,
+      "sure": 2.5,
+      "gecikme": 0.7,
       "isaret": "onay"
      },
      "sfx": [
@@ -184,10 +184,10 @@
      "sahne": "a çekim: Necmi battaniyede oturur, Karamel köşesinde kıvrılmış, kulakları rahat; dışarıda perde arkasında fişek ışığı. | b çekim: SON POZ: Karamel başını yana yatırıp kısa havlar (imza), pencere-fişek ışığı ilk kare kadrajına geri (döngü).",
      "sfx": [
       {
-       "ad": "freesound/havlama_kucuk.mp3",
-       "t": 3.25,
-       "db": -21,
-       "sure": 0.4
+       "ad": "freesound/havlama.mp3",
+       "t": 2.75,
+       "db": -18,
+       "sure": 1.1
       }
      ]
     }

@@ -15,11 +15,12 @@
   "uygun": true
  },
  "002": {
-  "yazi": "Dur, bitmedi: fişek köpeğin kulağında çınlamaya, hatta işitme kaybına yol açabilir.",
-  "duyulan": "Dur bitmedi, fişek köpeğin kulağında çınlamaya hatta işitme kaybına yol açabilir.",
+  "yazi": "Dur, bitmedi: fişek kulakta çınlamaya, hatta işitme kaybına yol açabilir.",
+  "duyulan": "Dur, bitmedi. Fişek kulakta çınlamaya, hatta işitme kaybına yol açabilir.",
   "hata": 0,
-  "sure": 4.76,
-  "uygun": true
+  "sure": 4.74,
+  "uygun": true,
+  "tek_basina": true
  },
  "003": {
   "yazi": "Fişekler başlamadan önce, gün ışığında yürüyüşe çık.",
