@@ -1,0 +1,49 @@
+{
+ "model": "kling",
+ "bitis": "ayni",
+ "not": "7 klip dosyası (14 çekimin 8'i: s1a döngüde c7'de ikinci kez kullanılır); 6 çekim durağan + yakınlaşma (s1b, s2a, s3b, s4b, s5b, s6b, s7a = 7 durağan). Elsiz klipler: s1a, s3a, s4a (insan eli yok). s5a'da kaşık yalnız beyaz plastik; incelemede metal parıltısı ara.",
+ "klipler": [
+  {
+   "ad": "s1a",
+   "gorsel": "s1a",
+   "sure": 5,
+   "istem": "Sudden fast motion in the first second: the hot water in the cup suddenly erupts upward out of the cup in a fountain of water and white steam with flying droplets, then settles back down; static camera, tiny push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the glass cup keeps exactly the same look (plain smooth clear glass, no handle, no print), no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no burns, no text."
+  },
+  {
+   "ad": "s2b",
+   "gorsel": "s2b",
+   "sure": 5,
+   "istem": "The dog tilts its head to the other side with a curious, careful look, ears shifting slightly, then blinks; slow push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the glass cup keeps exactly the same look (plain smooth clear glass, no handle, no print), the dog keeps exactly the same look (caramel fur, white chest blaze, white face stripe, white tail tip, floppy ears, black nose, red collar with silver tag, four legs), no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no burns, no text."
+  },
+  {
+   "ad": "s3a",
+   "gorsel": "s3a",
+   "sure": 5,
+   "istem": "The cup on the saucer wobbles slightly and the hot water suddenly bursts upward out of the cup in a fountain of water and steam, droplets flying, then it calms; static camera, nobody and no hands appear. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the glass cup keeps exactly the same look (plain smooth clear glass, no handle, no print), no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no burns, no text."
+  },
+  {
+   "ad": "s4a",
+   "gorsel": "s4a",
+   "sure": 5,
+   "istem": "Very slow push-in on the cross-section; the orange glow in the center of the water pulses gently warmer and brighter while the edges stay cooler; the surface stays perfectly calm, no bubbles appear. Smooth, fluid motion, the glass and water keep exactly the same look, no text, no labels, no particles."
+  },
+  {
+   "ad": "s5a",
+   "gorsel": "s5a",
+   "sure": 5,
+   "istem": "The man slowly lowers the white plastic spoon into the cup of water and lets it rest against the rim, then lifts his eyes and smiles calmly; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the glass cup keeps exactly the same look (plain smooth clear glass, no handle, no print), the spoon stays plain white plastic, the man keeps exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no burns, no text."
+  },
+  {
+   "ad": "s6a",
+   "gorsel": "s6a",
+   "sure": 5,
+   "istem": "The dog slowly takes one careful step forward in the doorway, ears up, sniffs toward the counter and stops, staying at a safe distance; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the glass cup keeps exactly the same look (plain smooth clear glass, no handle, no print), the dog keeps exactly the same look (caramel fur, white chest blaze, white face stripe, white tail tip, floppy ears, black nose, red collar with silver tag, four legs), no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no burns, no text."
+  },
+  {
+   "ad": "s7b",
+   "gorsel": "s7b",
+   "sure": 5,
+   "istem": "The dog tilts its head further and gives one short bark, ears perked; the man shrugs with a small amazed smile; then the pose returns exactly to the starting pose. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the glass cup keeps exactly the same look (plain smooth clear glass, no handle, no print), the man keeps exactly the same look, exactly two hands with five fingers, the dog keeps exactly the same look (caramel fur, white chest blaze, white face stripe, white tail tip, floppy ears, black nose, red collar with silver tag, four legs), no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no burns, no text."
+  }
+ ]
+}
