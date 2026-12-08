@@ -15,10 +15,11 @@
  },
  "002": {
   "yazi": "Kombindeki su, her gün evi dolaşıp aynı kutuya geri döner.",
-  "duyulan": "Kombindeki su, her gün evi dolaşıp aynı kutuya geri göner.",
-  "hata": 1,
-  "sure": 3.54,
-  "uygun": true
+  "duyulan": "kombindeki su her gün evi dolaşıp aynı kutuya geri döner.",
+  "hata": 0,
+  "sure": 4.16,
+  "uygun": true,
+  "tek_basina": true
  },
  "003": {
   "yazi": "Bugün kombinin kesitini alıp suyun yolunu baştan sona izliyoruz.",
@@ -51,9 +52,10 @@
  "007": {
   "yazi": "Ortada brülör, üstünde kanatlı eşanjör, arkada da genleşme tankı duruyor.",
   "duyulan": "Ortada bürülör, üstünde kanatlı eşanjör, arkada da genleşme tankı duruyor.",
-  "hata": 1,
-  "sure": 4.78,
-  "uygun": true
+  "hata": 0,
+  "sure": 5.94,
+  "uygun": true,
+  "tek_basina": true
  },
  "008": {
   "yazi": "Peki bu parçalar birlikte nasıl çalışır?",
@@ -114,10 +116,11 @@
  },
  "016": {
   "yazi": "Alevin ısısı, eşanjörün içinden geçen suya aktarılır.",
-  "duyulan": "Alemin ısısı eşanjörün içinden geçen suya aktarılır.",
-  "hata": 1,
-  "sure": 3.24,
-  "uygun": true
+  "duyulan": "Alevin ısısı eşanjörün içinden geçen suya aktarılır.",
+  "hata": 0,
+  "sure": 3.66,
+  "uygun": true,
+  "tek_basina": true
  },
  "017": {
   "yazi": "Pompa, suyu borulardan peteklere iter.",
@@ -247,10 +250,11 @@
  },
  "035": {
   "yazi": "Atık gaz, dönen serin suyu önceden ısıtan bir eşanjörden geçer.",
-  "duyulan": "Atık gaz, dönen serin suyu önceden ısıtan bir eşenjörden geçer.",
-  "hata": 1,
-  "sure": 3.94,
-  "uygun": true
+  "duyulan": "Atık gaz, dönen serin suyu önceden ısıtan bir eşanjörden geçer.",
+  "hata": 0,
+  "sure": 4.96,
+  "uygun": true,
+  "tek_basina": true
  },
  "036": {
   "yazi": "Gazdaki buhar yoğuşur ve su olur. Bu su ince bir borudan akar.",

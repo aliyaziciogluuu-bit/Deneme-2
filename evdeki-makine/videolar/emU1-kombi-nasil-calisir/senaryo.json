@@ -64,7 +64,8 @@
      "yazi": "Ortada brülör, üstünde kanatlı eşanjör, arkada da genleşme tankı duruyor.",
      "dayanak": "01 A9 (brülör + birincil eşanjör), 04 D2 (tank)",
      "sahne": "k1b orta/arka",
-     "sfx": []
+     "sfx": [],
+     "ses": "Ortada bürülör, üstünde kanatlı eşanjör, arkada da genleşme tankı duruyor."
     },
     {
      "yazi": "Peki bu parçalar birlikte nasıl çalışır?",
