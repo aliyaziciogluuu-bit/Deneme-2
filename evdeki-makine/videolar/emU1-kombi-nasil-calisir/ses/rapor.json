@@ -64,10 +64,11 @@
  },
  "009": {
   "yazi": "Her şey odadaki termostatla başlar.",
-  "duyulan": "Her şey odadaki termoslatla başlar.",
-  "hata": 1,
-  "sure": 2.18,
-  "uygun": false
+  "duyulan": "Her şey odadaki termostatla başlar.",
+  "hata": 0,
+  "sure": 2.28,
+  "uygun": true,
+  "tek_basina": true
  },
  "010": {
   "yazi": "Oda soğuyunca termostat kombiye haber verir ve kombi çalışır.",
