@@ -82,3 +82,58 @@ Kurallar: videoda MARKA, kurum adı (NHS, CDC), telefon numarası YOK. Bar/derec
 
 ## Açılamayan
 ACILAMADI.md: tr.wikipedia kombi sayfaları (404), gov.uk/hse/gassaferegister, mmo.org.tr, epa/osha vb. (proxy 403), önceki oturumlardan energy.gov, nachi, tomsguide, csb.
+
+## Ek (uzun video) — 8 Aralık 2026
+Yeni dosyalar: kaynaklar/14_… 21_… (alıntılar betikle sayfa metninden birebir doğrulandı) ve *_tam.txt. Marka/kurum/telefon yok; tamir tarifi toplanmadı. Yüzde/derece rakamı "SAYI" işaretlidir, videoya konmaz.
+
+### 1. Tasarruf
+| # | İddia | Sonuç | Alıntı (özet) | Kaynak |
+|---|---|---|---|---|
+| T1 | Oda termostatı: oda soğuyunca kazanı açar, ısınınca kapatır | BULUNDU | "when the temperature falls too much, the thermostat activates and switches on an electric circuit; when the temperature rises, the thermostat switches the circuit off." | 16 E2, 14 T1, 21 S1 (TR) |
+| T2 | Termostatik radyatör vanası (TRV): odayı tek tek ayarlar, kazanın harcadığı enerjiyi azaltır | BULUNDU | "help to reduce the energy your boiler uses, saving you money." · "This allows a maximum temperature to be set for each room." | 16 E3, 15 V2 |
+| T3 | TRV kısılınca kazan daha seyrek yanar | BULUNDU | "they begin to switch off so the boiler fires less often." | 16 E4 |
+| T4 | TRV ana termostatın olduğu odaya takılmaz (iki cihaz birbirine ters çalışır) | BULUNDU | "the two will work to oppose one another" | 16 E5, 15 V3 |
+| T5 | Boş odada/gece sıcaklığı düşürmek enerji tasarrufu sağlar | BULUNDU (çekinceli, rakamsız) | "compared with maintaining at the original setpoint, substantial energy consumption can be saved." Rakam: "five to fifteen percent" (SAYI, videoya konmaz) | 14 T2, 21 S3 |
+| T5b | "Termostatı bir derece düşürmek şu kadar kazandırır" | BULUNAMADI | Açık sayfada derece başına oran yok. "Programlanabilir termostat kesin tasarruf getirir" de KULLANMA: aynı sayfa "no savings" çalışmaları da veriyor (21 S4). | — |
+| T6 | Yoğuşmalı kazan, dönüş suyu düşükken yoğuşur, verimli | BULUNDU | "The lower the return temperature to the boiler the more likely it will be in condensing mode." · eşik "around 55 °C" (SAYI, videoya konmaz) | 19 R3, R2 |
+| T7 | Dönüş suyu yüksekse yoğuşma azalır, verim düşer | BULUNDU | "return water ... temperatures at the boiler of over 55 °C ..., which prevents significant condensation" | 19 R4 |
+| T8 | Modülasyon: kazan gücü talebe göre kısar; talep çok düşükse söner, su soğuyunca yeniden yanar | BULUNDU (yoğuşmalı kazan için) | "Almost all have modulating burners. These allow the power to be reduced to match the demand." | 19 R5, R6 |
+| T9 | Düzenli bakım verimi yükseltir | BULUNAMADI (doğrudan) / KISMEN | Açık sayfada "bakım verimi artırır" cümlesi yok. Dolaylı: kireç ısı aktarımını/ verimi düşürür (genel eşanjör, kombi değil); kirli alev sensörü kazanın yanık kalmamasına yol açabilir. "Bakım verimi artırır" DEME; "kireç ve kir eşanjörde ısı aktarımını bozar, bu yüzden periyodik kontrol" de. | 20 P2, P3, P4 |
+| T10 | Yoğuşmalı kazan bakımı daha sık/zor değil | BULUNDU | "no more difficult to service, nor do they require more frequent servicing" | 19 R7 |
+| T11 | Petek önünü kapatma (perde, mobilya) | KISMEN | Sayfa baseboard (süpürgelik) konvektörü için: "If the radiator is blocked either from above or below, this air movement is prevented". Panel petek/perde için doğrudan yok: "hava akışı engellenirse ısıtma düşer" çekinceli de. | 20 P1 |
+
+### 2. Çalışma sırası
+| # | Adım | Sonuç | Alıntı | Kaynak |
+|---|---|---|---|---|
+| S1 | Termostat ısı ister, kazan açılır | BULUNDU | 16 E2 (yukarı) | 16 E2 |
+| S2 | Gaz vanası açılır, elektrikli ateşleme jetleri tutuşturur | BULUNDU | "A valve opens, gas enters a sealed combustion chamber in the boiler through lots of small jets, and an electric ignition system sets them alight." | 17 A11; kıvılcım: 17 A2 |
+| S3 | Alev algılama: iyonizasyon (alev çubuğu) | BULUNDU | "They are also common in a variety of household gas furnaces and boilers, where they are called flame rods." · "This effect is used by rectification flame sensors to detect the presence of flame." | 17 A4, A10, A3 |
+| S4 | Alev sönerse gaz kesilir | BULUNDU | "designed to stop flammable gas going to the burner of a gas appliance if the flame is extinguished" · "to prevent a dangerous buildup of gas" | 17 A7, A8 |
+| S5 | Termokupl ile alev denetimi | BULUNDU (genel; eski/pilot alevli sistemlerde) | "A common use ... is to cut off the supply of fuel if the flame fails" | 17 A6 |
+| S6 | Pompa suyu dolaştırır | BULUNDU (arşiv 2.4) | "An electric pump pushes the heated water through the system." | 01 A3 |
+| S7 | Fan egzozu atar (yoğuşmalıda her zaman) | BULUNDU (yoğuşmalı) | "a mechanical fan is always required to expel it" · "helped on their way by an electric fan" | 18 B5, B6 |
+| S8 | Hedef sıcaklıkta brülör kısılır/durur | BULUNDU (modülasyon + termostat) | 19 R5, R6; 16 E2 | |
+| S9 | Sıra: "pompa → fan → ateşleme" tek kaynakta bu sırayla YOK | BULUNAMADI | Hiçbir sayfa adımların kesin sırasını (önce fan ön havalandırma gibi) vermiyor. Videoda sırayı "kabaca" ve rakamsız anlat; "önce fan, sonra kıvılcım" DEME. | — |
+| S10 | Kıvılcım yerine sürekli pilot alev eski; yeni cihaz elektrikle tutuşturur | BULUNDU | "Now it is more common to light a burner electrically" | 17 A1 |
+
+### 3. Baca (hermetik)
+| # | İddia | Sonuç | Alıntı | Kaynak |
+|---|---|---|---|---|
+| B1 | Baca = yanma ürünlerini dışarıya taşıyan geçit | BULUNDU | 18 B1 | 18 |
+| B2 | Hermetik (kapalı yanma) = havayı doğrudan dışarıdan alır, gazı dışarı verir, yanma odası odadan yalıtılı | BULUNDU ("direct-vent / sealed combustion") | "all combustion air is taken directly from outdoors and all flue gases are discharged outdoors; the combustion system is sealed from the room." | 18 B3 |
+| B3 | Odadaki havayı kullanmadığı için yatak odası/banyoya konabilir | BULUNDU (ABD kod metni; "genelde" de) | 18 B4 | 18 B4 |
+| B4 | "Hermetik" sözcüğü kaynakta yok | NOT | Kaynak "direct-vent / sealed combustion" diyor; videoda "kapalı yanma odalı" de. | |
+| B5 | Fan "atık gazı dışarı atar" | BULUNDU | 18 B2, B5 | |
+
+### 4. Sık sorun belirtileri (tamir YOK)
+| # | Belirti | Sonuç | Alıntı | Kaynak |
+|---|---|---|---|---|
+| Y1 | Petek üstü soğuk, altı sıcak: hava | BULUNDU (arşivde) | "no hot water circulates in the upper part" | 06 F2 |
+| Y2 | Kombi su atıyor / damlama: emniyet ventili | KISMEN | Ventil işlevi (08 H2/H3, 03 C3) var; "damlama = ventil açmış, kılavuza/servise bak" çıkarım. Neden listesi kaynakta yok. | 08 |
+| Y3 | Kombi kilitleniyor/hata | KISMEN | "A frozen condensate drain can cause boiler lockout" (10 J3); kirli alev sensörü: "failing to stay lit can often be due to dirty flame sensors" (17 A5, 20 P4). Hata kodu yok. | 10 J3, 17 A5 |
+| Y4 | Basınç düşüşü | BULUNDU (arşiv Konu 3) | | |
+
+### Ek bulunamayanlar / kullanma
+- "Termostatı bir derece düşürmek yüzde kaç kazandırır" · "bakım verimi yüzde kaç artırır" · "pompa→fan→ateşleme" kesin sırası · panel petek önü kapatmanın etkisi (doğrudan) · "hermetik" sözcüğü · kombide damlama/kilitlenme nedenlerinin listesi: BULUNAMADI.
+- Programlanabilir termostat tasarrufu tartışmalı (aynı sayfada hem "5-15%" hem "no savings"): videoda "kesin tasarruf" denmez.
+- Bu turda açılan: 13 yeni sayfa (Wikipedia en: Thermostat, TRV, Programmable thermostat, Flame detector, FSD, Flame rectification, Pilot light, Flue, Radiator, Limescale, Fouling; ETS thermostats; Vikipedi Termostat). Engelli alan adlarına yeniden gidilmedi.

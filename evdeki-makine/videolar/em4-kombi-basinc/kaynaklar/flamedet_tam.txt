@@ -1,0 +1,437 @@
+https://en.wikipedia.org/wiki/Flame_detector
+Açılma: 2026-12-08
+Başlık: Flame detector - Wikipedia
+
+Flame detector - Wikipedia
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+Optical flame detectors
+Toggle Optical flame detectors subsection
+1.1
+Ultraviolet detector
+1.2
+Near IR array
+1.3
+Infrared
+1.4
+Infrared thermal cameras
+1.5
+UV/IR
+1.6
+IR/IR flame detection
+1.7
+IR3 flame detection
+1.8
+3IR+UV flame detection
+1.9
+Visible sensors
+1.10
+Video
+2
+Other types
+Toggle Other types subsection
+2.1
+Ionization current flame detection
+2.2
+Thermocouple flame detection
+3
+Applications
+4
+Emission of radiation
+5
+Sunlight
+6
+Heat radiation
+7
+Cone of vision
+8
+The detection range
+9
+The square law
+10
+See also
+11
+References
+Toggle the table of contents
+Flame detector
+8 languages
+Català
+Deutsch
+فارسی
+日本語
+한국어
+Nederlands
+Русский
+Srpskohrvatski / српскохрватски
+Edit links
+Article
+Talk
+English
+Read
+Edit
+View history
+Save
+Tools
+Tools
+move to sidebar
+hide
+Actions
+Read
+Edit
+View history
+Save
+General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+Print/export
+Download as PDF
+Printable version
+In other projects
+Wikidata item
+Appearance
+move to sidebar
+hide
+From Wikipedia, the free encyclopedia
+Sensor designed to detect flame or fire
+This article has multiple issues. Please help improve it or discuss these issues on the talk page. (Learn how and when to remove these messages)
+This article is missing information about the history of the subject. Please expand the article to include this information. Further details may exist on the talk page. (June 2014)
+This article needs more citations. Please help improve this article by adding citations to reliable sources. Unsourced material may be challenged and removed.Find sources: "Flame detector" – news · newspapers · books · scholar · JSTOR (April 2022) (Learn how and when to remove this message)
+(Learn how and when to remove this message)
+A flame detector is a sensor designed to detect and respond to the presence of a flame or fire, providing flame detection. Responses to a detected flame depend on the installation, but can include sounding an alarm, deactivating a fuel line (such as a propane or a natural gas line), and activating a fire suppression system. When used in applications such as industrial furnaces, their role is to provide confirmation that the furnace is working properly; it can be used to turn off the ignition system though in many cases they take no direct action beyond notifying the operator or control system. A flame detector can often respond faster and more accurately than a smoke or heat detector due to the mechanisms it uses to detect the flame.
+Optical flame detectors
+[edit]
+Flame detector type regions
+Ultraviolet detector
+[edit]
+Ultraviolet (UV) detectors work by detecting the UV radiation emitted at the instant of ignition. While capable of detecting fires and explosions within 3–4 milliseconds, a time delay of 2–3 seconds is often included to minimize false alarms which can be triggered by other UV sources such as lightning, arc welding, radiation, and sunlight. UV detectors typically operate with wavelengths shorter than 300 nm to minimize the effects of natural background radiation. The solar blind UV wavelength band is also easily blinded by oily contaminants.
+Near IR array
+[edit]
+Near infrared (IR) array flame detectors (0.7 to 1.1 μm), also known as visual flame detectors, employ flame recognition technology to confirm fire by analyzing near IR radiation using a charge-coupled device (CCD). A near infrared (IR) sensor is especially able to monitor flame phenomena, without too much hindrance from water and water vapour. Pyroelectric sensors operating at this wavelength can be relatively cheap. Multiple channel or pixel array sensors monitoring flames in the near IR band are arguably the most reliable technologies available for detection of fires. Light emission from a fire forms an image of the flame at a particular instant. Digital image processing can be utilized to recognize flames through analysis of the video created from the near IR images.
+Infrared
+[edit]
+Infrared (IR) or wideband infrared (1.1 μm and higher) flame detectors monitor the infrared spectral band for specific patterns given off by hot gases. These are sensed using a specialized fire-fighting thermal imaging camera (TIC), a type of thermographic camera. False alarms can be caused by other hot surfaces and background thermal radiation in the area. Water on the detector's lens will greatly reduce the accuracy of the detector, as will exposure to direct sunlight. A special frequency range is 4.3 to 4.4 μm. This is a resonance frequency of CO2. During burning of a hydrocarbon (for example, wood or fossil fuels such as oil and natural gas) much heat and CO2 is released. The hot CO2 emits much energy at its resonance frequency of 4.3 μm. This causes a peak in the total radiation emission and can be well detected. Moreover, the "cold" CO2 in the air is taking care that the sunlight and other IR radiation is filtered. This makes the sensor in this frequency "solar blind"; however, sensitivity is reduced by sunlight. By observing the flicker frequency of a fire (1 to 20 Hz) the detector is made less sensitive to false alarms caused by heat radiation, for example caused by hot machinery.
+A severe disadvantage is that almost all radiation can be absorbed by water or water vapour; this is particularly valid for infrared flame detection in the 4.3 to 4.4 μm region. From approx. 3.5 μm and higher the absorption by water or ice is practically 100%. This makes infrared sensors for use in outdoor applications very unresponsive to fires. The biggest problem is our ignorance; some infrared detectors have an (automatic) detector window self test, but this self test only monitors the occurrence of water or ice on the detector window.
+A salt film is also harmful, because salt absorbs water. However, water vapour, fog or light rain also makes the sensor almost blind, without the user knowing. The cause is similar to what a fire fighter does if he approaches a hot fire: he protects himself by means of a water vapour screen against the enormous infrared heat radiation. The presence of water vapor, fog, or light rain will then also "protect" the monitor causing it to not see the fire. Visible light will, however be transmitted through the water vapour screen, as can easily been seen by the fact that a human can still see the flames through the water vapour screen.
+The usual response time of an IR detector is 3–5 seconds.
+Infrared thermal cameras
+[edit]
+MWIR infrared (IR) cameras can be used to detect heat and with particular algorithms can detect hot-spots within a scene as well as flames for both detection and prevention of fire and risks of fire. These cameras can be used in complete darkness and operate both inside and outside.
+UV/IR
+[edit]
+These detectors are sensitive to both UV and IR wavelengths, and detect flame by comparing the threshold signal of both ranges. This helps minimize false alarms.
+IR/IR flame detection
+[edit]
+Dual IR (IR/IR) flame detectors compare the threshold signal in two infrared ranges. Often one sensor looks at the 4.4 micrometer carbon dioxide (CO2), while the other sensor looks at a reference frequency. Sensing the CO2 emission is appropriate for hydrocarbon fuels; for non-carbon based fuels, e.g., hydrogen, the broadband water bands are sensed.
+IR3 flame detection
+[edit]
+Multi-infrared detectors make use of algorithms to suppress the effects of background radiation (blackbody radiation), again sensitivity is reduced by this radiation.
+Triple-IR flame detectors compare three specific wavelength bands within the IR spectral region and their ratio to each other. In this case one sensor looks at the 4.4 micrometer range while the other sensors look at reference wavelengths both above and below 4.4. This allows the detector to distinguish between non-flame IR sources and actual flames which emit hot CO2 in the combustion process. As a result, both detection range and immunity to false alarms can be significantly increased. IR3 detectors can detect a 0.1m2 (1 ft2) gasoline pan fire at up to 65 m (215 ft) in less than 5 seconds. Triple IRs, like other IR detector types, are susceptible to blinding by a layer of water on the detector's window.
+Most IR detectors are designed to ignore constant background IR radiation, which is present in all environments. Instead they are designed to detect suddenly changing or increasing sources of the radiation. When exposed to changing patterns of non-flame IR radiation, IR and UV/IR detectors become more prone to false alarms, while IR3 detectors become somewhat less sensitive but are more immune to false alarms.
+3IR+UV flame detection
+[edit]
+Multi-Infrared (Multi-IR/3IR) detectors use algorithms to determine the presence of fire and tell them apart from background noise known to as black-body radiation, which in generally reduce the range and accuracy of the detector.
+Black-body radiation is constantly present in all environments, but is given off especially strongly by objects at high temperature.  this makes high temperature environments, or areas where high temperature material is handled especially challenging for IR only detectors. Thus, one additional UV-C band sensor is sometimes included in flame detectors to add another layer of confirmation, as black-body radiation does not impact UV sensors unless the temperature is extremely high, such as the plasma glow from an Arc welding machine.
+Multi-wavelength detectors vary in sensor configuration. 1 IR+UV, or UVIR being the most common and low cost. 2 IR + UV being a compromise between cost and False alarm immunity and 3 IR + UV, which combines past 3IR technology with the additional layer of identification from the UV sensor.
+Multi-Wavelength or Multi-spectral detectors such as 3IR+UV and UVIR are an improvement over their IR-only detectors counterparts which have been known to either false alarm or lose sensitivity and range in the presence of strong background noise such as direct or reflected light sources or even sun exposure.  IR detectors have often relied on Infrared bulk energy growth to as their primary determining factor for fire detection, declaring an alarm when the sensors exceed a given range and ratio. This approach however is prone to trigger from non-fire noise. whether from blackbody radiation, high temperature environments, or simply changes in the ambient lighting. alternatively in another design approach, IR-only detectors may only alarm given perfect conditions and clear signal matches, which results in missing the fire when there is too much noise, such as looking into the sunset.
+Modern Flame detectors may also make use of high speed sensors, which allow the capture of the flickering movement of flame, and monitor the pattern and ratios of the spectral output for patterns unique to fire. Higher speed sensors allow for not only faster reaction times, but also more data per second, increasing the level of confidence in fire identification, or false alarm rejection.
+Visible sensors
+[edit]
+A visible light sensor (for example a camera: 0.4 to 0.7 μm) is able to present an image, which can be understood by a human being. Furthermore, complex image processing analysis can be executed by computers, which can recognize a flame or even smoke. Unfortunately, a camera can be blinded, like a human, by heavy smoke and by fog. It is also possible to mix visible light information (monitor) with UV or infrared information, in order to better discriminate against false alarms or to improve the detection range. The corona camera is an example of this equipment. In this equipment the information of a UV camera mixed with visible image information. It is used for tracing defects in high voltage equipment and fire detection over high distances.
+In some detectors, a sensor for visible radiation (light) is added to the design.
+Video
+[edit]
+Closed-circuit television or a web camera can be used for visual detection of (wavelengths between 0.4 and 0.7 μm). Smoke or fog can limit the effective range of these, since they operate solely in the visible spectrum.
+Other types
+[edit]
+Ionization current flame detection
+[edit]
+The intense ionization within the body of a flame can be measured by means by the phenomena of flame rectification whereby an AC current flows more easily in one direction when a voltage is applied. This current can be used to verify flame presence and quality.
+Such detectors can be used in large industrial process gas heaters and are connected to the flame control system. They usually act as both flame quality monitors and for flame failure detection. They are also common in a variety of household gas furnaces and boilers, where they are called flame rods.
+Problems with boilers failing to stay lit can often be due to dirty flame sensors or to a poor burner surface with which to complete the electrical circuit. A poor flame or one that is lifting off the burner may also interrupt the continuity.
+Flame igniter (top) and flame rod (bottom)
+Thermocouple flame detection
+[edit]
+Thermocouples are used extensively for monitoring flame presence in combustion heating systems and gas cookers. A common use in these installations is to cut off the supply of fuel if the flame fails, in order to prevent unburned fuel from accumulating. These sensors measure heat and therefore are commonly used to determine the absence of a flame. This can be used to verify the presence of a pilot flame.
+Applications
+[edit]
+UV/IR flame detectors are used in:
+Hydrogen stations.
+Gas-fueled cookers
+Industrial heating and drying systems
+Domestic heating systems
+Industrial gas turbines
+Emission of radiation
+[edit]
+Emission of radiation
+A fire emits radiation, which the human eye experiences as the visible yellow red flames and heat. In fact, during a fire, relatively sparsely UV energy and visible light energy is emitted, as compared to the emission of Infrared radiation. A non-hydrocarbon fire, for example, one from hydrogen, does not show a CO2 peak on 4.3 μm because during the burning of hydrogen no CO2 is released. The 4.3 μm CO2 peak in the picture is exaggerated, and is in reality less than 2% of the total energy of the fire. A multi-frequency-detector with sensors for UV, visible light, near IR and/or wideband IR thus have much more "sensor data" to calculate with and therefore are able to detect more types of fires and to detect these types of fires better: hydrogen, methanol, ether or sulphur. It looks like a static picture, but in reality the energy fluctuates, or flickers. This flickering is caused by the fact that the aspirated oxygen and the present combustible are burning and concurrently aspirate new oxygen and new combustible material. These little explosions cause the flickering of the flame.
+Sunlight
+[edit]
+Sunlight transmission
+The sun emits an enormous amount of energy, which would be harmful to human beings if not for the vapours and gases in the atmosphere, like water (clouds), ozone, and others, through which the sunlight is filtered. In the figure it can clearly be seen that "cold" CO2 filters the solar radiation around 4.3 μm. An Infrared detector which uses this frequency is therefore solar blind. Not all manufacturers of flame detectors use sharp filters for the 4.3 μm radiation and thus still pick up quite an amount of sunlight. These cheap flame detectors are hardly usable for outdoor applications. Between 0.7 μm and approx. 3 μm there is relatively large absorption of sunlight. Hence, this frequency range is used for flame detection by a few flame detector manufacturers (in combination with other sensors like ultraviolet, visible light, or near infrared). The big economical advantage is that detector windows can be made of quartz instead of expensive sapphire. These electro-optical sensor combinations also enable the detection of non-hydrocarbons like hydrogen fires without the risk of false alarms caused by artificial light or electrical welding.
+Heat radiation
+[edit]
+Heat radiation
+Infrared flame detectors suffer from Infrared heat radiation which is not emitted by the possible fire. One could say that the fire can be masked by other heat sources. All objects which have a temperature higher than the absolute minimum temperature (0 kelvins or −273.15 °C) emit energy and at room temperature (300 K) this heat is already a problem for the infrared flame detectors with the highest sensitivity. Sometimes a moving hand is sufficient to trigger an IR flame detector. At 700 K a hot object (black body) starts to emit visible light (glow). Dual- or multi-infrared detectors suppress the effects of heat radiation by means of sensors which detect just off the CO2 peak; for example at 4.1 μm. Here it is necessary that there is a large difference in output between the applied sensors (for example sensor S1 and S2 in the picture). A disadvantage is that the radiation energy of a possible fire must be much bigger than the present background heat radiation. In other words, the flame detector becomes less sensitive. Every multi infrared flame detector is negatively influenced by this effect, regardless how expensive it is.
+Cone of vision
+[edit]
+Cone of Vision (Field of View)
+The cone of vision of a flame detector is determined by the shape and size of the window and the housing and the location of the sensor in the housing. For infrared sensors also the lamination of the sensor material plays a part; it limits the cone of vision of the flame detector. A wide cone of vision does not automatically mean that the flame detector is better. For some applications the flame detector needs to be aligned precisely to take care that it does not detect potential background radiation sources. The cone of vision of the flame detector is three dimensional and is not necessarily perfectly round. The horizontal angle of vision and the vertical angle of vision often differ; this is mostly caused by the shape of the housing and by mirroring parts (meant for the self test). Different combustibles can even have a different angle of vision in the same flame detector. Very important is the sensitivity at angles of 45°. Here at least 50% of the maximum sensitivity at the central axis must be achieved. Some flame detectors here achieve 70% or more. In fact these flame detectors have a total horizontal angle of vision of more than 90°, but most of the manufacturers do not mention this. A high sensitivity on the edges of the angle of vision provides advantages for the projection of a flame detector.
+The detection range
+[edit]
+Detection range
+The range of a flame detector is highly determined by the mounting location. In fact, when making a projection, one should imagine in what the flame detector "sees". A rule of thumb is, that the mounting height of the flame detector is twice as high as the highest object in the field of view. Also the accessibility of the flame detector must be taken into account, because of maintenance and/or repairs. A rigid light-mast with a pivot point is for this reason recommendable. A "roof" on top of the flame detector (30 x 30 cm, 1 x 1-foot) prevents quick pollution in outdoor applications. Also the shadow effect must be considered. The shadow effect can be minimized by mounting a second flame detector in the opposite of the first detector. A second advantage of this approach is, that the second flame detector is a redundant one, in case the first one is not working or is blinded. In general, when mounting several flame detectors, one should let them "look" to each other not let them look to the walls. Following this procedure blind spots (caused by the shadow effect) can be avoided and a better redundancy can be achieved than if the flame detectors would "look" from the central position into the area to be protected. The range of flame detectors to the 30 x 30 cm, 1 x 1-foot industry standard fire is stated within the manufacturers data sheets and manuals, this range can be affected by the previously stated de-sensitizing effects of sunlight, water, fog, steam and blackbody radiation.
+The square law
+[edit]
+Square Law
+If the distance between the flame and the flame detector is large compared to the dimension of the fire then the square law applies: If a flame detector can detect a fire with an area A on a certain distance, then a 4 times bigger flame area is necessary if the distance between the flame detector and the fire is doubled. In short:
+Double distance = four times bigger flame area (fire).
+This law is equally valid for all optical flame detectors, including video based ones. The maximum sensitivity can be estimated by dividing the maximum flame area A by the square of the distance between the fire and the flame detector: c = A/d2. With this constant c can, for the same flame detector and the same type of fire, the maximum distance or the minimum fire area be calculated:
+A=cd 2 and d=√⁠A/c⁠
+It must be emphasized, however, that the square root in reality is not valid anymore at very high distances. At long distances other parameters are playing a significant part; like the occurrence of water vapour and of cold CO2 in the air. In the case of a very small flame, on the other hand, the decreasing flickering of the flame will play an increasing part.
+A more exact relation - valid when the distance between the flame and the flame detector is small - between the radiation density, E, at the detector and the distance, D, between the detector and a flame of effective radius, R, emitting energy density, M, is given by
+2</sup>|(''R''<sup>2</sup>+''D''<sup>2</sup>)}} "}},"i":0}}]}'/>E = ⁠2πMR2/(R2+D2)⁠
+When R<<D then the relation reduces to the (inverse) square law
+2</sup>|''D''<sup>2</sup>}} "}},"i":0}}]}'/>E = ⁠2πMR2/D2⁠
+See also
+[edit]
+Flame
+Active fire protection
+Flame ionization detector
+Gas detector
+Fire alarm system
+References
+[edit]
+↑ Barrie Jenkins, Peter Mullinger. 2011. Industrial and Process Furnaces: Principles, Design and Operation, Butterworth-Heinemann/IChemE series, p.329. Butterworth-Heinemann. ISBN 0080558062
+↑ S. P. Bag. 1995. Fire Services in India: History, Detection, Protection, Management, Environment, Training and Loss Prevention, p. 49. Mittal Publications. ISBN 8170995981
+1 2 Chenebert, A.; Breckon, T.P.; Gaszczak, A. (September 2011). "A non-temporal texture driven approach to real-time fire detection" (PDF). 2011 18th IEEE International Conference on Image Processing. pp. 1781–1784. doi:10.1109/ICIP.2011.6115796. hdl:1826/7588. ISBN 978-1-4577-1303-3. S2CID 11394788.
+↑
+Töreyin, B. Ugur; Dedeoglu, Yigithan; Cetin, A. Enis (2005). "Flame detection in video using hidden Markov models". IEEE International Conference on Image Processing 2005 (PDF). Vol. 2. pp. 1230–3. doi:10.1109/ICIP.2005.1530284. hdl:11693/27294. ISBN 978-0-7803-9134-5. S2CID 13205011.
+↑ Dunnings, A., Breckon, T.P. (2018). "Experimentally Defined Convolutional Neural Network Architecture Variants for Non-temporal Real-time Fire Detection" (PDF). Proc. International Conference on Image Processing. IEEE. Retrieved 9 August 2018.{{cite book}}: CS1 maint: multiple names: authors list (link)
+↑ "Why Flame Rod Failures Happen and How to Prevent Them. | HVAC Service Mentor".
+↑ Karner, Don; Francfort, James (December 2003). "Arizona Public Service—Alternative Fuel (Hydrogen) Pilot Plant Design Report" (Document). U.S. Department of Energy FreedomCAR & Vehicle Technologies Program. pp. Appendix F (pdf).
+v
+t
+e
+Fire protection
+Fundamental concepts
+Backdraft
+Boiling liquid expanding vapor explosion (BLEVE)
+Boilover
+Combustibility and flammability
+Conflagration
+Dangerous goods (HAZMAT)
+Deflagration
+Detonation
+Dust explosion
+Enthalpy of vaporization
+Explosive
+Fire classification
+Fire control
+Fire loading
+Fire point
+Fire triangle
+Flammability diagram
+Flammability limit
+Flammable liquid
+Flashover
+Flash point
+Friction loss
+Gas leak
+Heat transfer
+Jet fire
+K-factor (fire protection)
+Pool fire
+Pyrolysis
+Spontaneous combustion
+Structure fire
+Thermal radiation
+Water pressure
+Technology
+Active fire protection
+Automatic fire suppression
+Condensed aerosol fire suppression
+Detonation flame arrester
+External water spray system
+Fire bucket
+Fire prevention
+Fire protection
+Fire retardant
+Fire-retardant fabric
+Fire retardant gel
+Fire-safe polymers
+Fire safety
+Fire sprinkler system
+Fire suppression system
+Firefighting foam
+Flame arrester
+Flame retardant
+Flashback arrestor
+Fusible link
+Gaseous fire suppression
+Hypoxic air technology for fire prevention
+Inerting system
+Intumescent
+Passive fire protection
+Personal protective equipment (PPE)
+Relief valve
+Spark arrestor
+Tank blanketing
+Vehicle fire suppression system
+Building design
+Annulus (firestop)
+Area of refuge
+Booster pump
+Compartmentation
+Crash bar
+Electromagnetic door holder
+Electromagnetic lock
+Emergency exit
+Emergency light
+Exit sign
+Fire curtain
+Fire cut
+Fire damper
+Fire door
+Fire escape
+Fire extinguisher
+Fire hose
+Fire hydrant
+Fire pump
+Fire sprinkler
+Firestop
+Firestop pillow
+Firewall (construction)
+Grease duct
+Heat and smoke vent
+Packing (firestopping)
+Penetrant (mechanical, electrical, or structural)
+Penetration (firestop)
+Pressurisation ductwork
+Safety glass
+Smoke control
+Smoke damper
+Smoke exhaust ductwork
+Smokeproof enclosure
+Standpipe (firefighting)
+Fire alarm systems
+Aspirating smoke detector
+Carbon monoxide detector
+Circuit integrity
+Explosive gas leak detector
+Fire alarm call box
+Fire alarm control panel
+Fire alarm notification appliance
+Fire drill
+Flame detector
+Heat detector
+Manual fire alarm activation
+Smoke detector
+Professions, trades,and services
+Duct cleaning
+Fire insurance
+Fire protection engineering
+Fireproofing
+Fire-resistance rating
+Fire Safety Evaluation System (FSES)
+Fire test
+Kitchen exhaust cleaning
+Listing and approval use and compliance
+Sprinkler fitting
+Industry organizations
+Institution of Fire Engineers (IFE)
+National Council of Examiners for Engineering and Surveying (NCEES)
+National Fire Protection Association (NFPA)
+Society of Fire Protection Engineers (SFPE)
+Underwriters Laboratories (UL)
+Standards
+CE marking
+EN 3
+EN 54
+EN 16034
+Flame spread
+GHS hazard statements
+GHS precautionary statements
+Life Safety Code (NFPA 101)
+List of R-phrases
+List of S-phrases
+Safety data sheet
+UL 94
+Awards
+Arthur B. Guise Medal
+Harry C. Bigglestone Award
+See also
+Template:Fire
+Template:Firefighting
+Template:HVAC
+Category
+Commons
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Flame_detector&oldid=1374575265"
+Categories: Detectors
+Fire detection and alarm
+Fire protection
+Natural gas safety
+Hidden categories: Articles with short description
+Short description is different from Wikidata
+Articles to be expanded from June 2014
+Articles needing additional references from April 2022
+All articles needing additional references
+Articles with multiple maintenance issues
+CS1 maint: multiple names: authors list
+This page was last edited on 12 September 2026, at 22:01 (UTC).
+Page was rendered with Parsoid.
+Text is available under the Creative Commons Attribution-ShareAlike 4.0 License;
+additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy. Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc., a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+Flame detector
+8 languages
+Add topic

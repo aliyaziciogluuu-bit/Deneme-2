@@ -1,0 +1,10 @@
+# 16 — Explain that Stuff: How do thermostats work? + Gas central heating (termostat ve TRV bölümü)
+Açılma: 2026-12-08 · curl -sSL ile açıldı · Alıntılar sayfa metninden betikle BİREBİR doğrulandı (dipnot işaretleri [n] çıkarıldı).
+- Adres: https://www.explainthatstuff.com/gasboilers.html · Başlık: Gas central heating boilers and furnaces - How do they work? · Tam metin: ets_ch_tam.txt
+- Adres: https://www.explainthatstuff.com/thermostats.html · Başlık: How do thermostats work? - Explain that Stuff · Tam metin: ets_thermo_tam.txt
+- E1 [ets_thermo]: "Typically, we'll have a programmer or thermotstat at home that switches the heating on or off either according to the time of day or the inside temperature."
+- E2 [ets_ch]: "A thermostat is like a thermometer crossed with an electric switch: when the temperature falls too much, the thermostat activates and switches on an electric circuit; when the temperature rises, the thermostat switches the circuit off. So the thermostat switches the boiler on when the room gets too cold and switches it off again when things are warm enough."
+- E3 [ets_ch]: "Thermostatic valves (sometimes called TRVs) fitted to radiators give you more control over the temperature in individual rooms of your home and help to reduce the energy your boiler uses, saving you money."
+- E4 [ets_ch]: "Then, depending on how high you've set the radiator valves, they begin to switch off so the boiler fires less often. That reduces the temperature of the hot water flowing through the radiators and makes them feel somewhat cooler."
+- E5 [ets_ch]: "it's not a good idea to fit them in a room where you have your main wall thermostat, because the two will work to oppose one another"
+- E6 [ets_thermo]: "When the radiators heat up to the level you've set, the wax valves expand and reduce the flow of water through the radiator until the temperature falls back down again. Coupled with room thermostats, valves like these can stop your home from overheating—and that's a good way both to save energy and money"

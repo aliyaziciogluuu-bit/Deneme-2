@@ -10,3 +10,11 @@
 | nachi.org, tomsguide.com, energy.gov, webdosya.csb.gov.tr, britannica.com | Daha önce 403 (em3); yeniden denenmedi |
 Açılan yeni kamu kaynakları: nhs.uk, cdc.gov.
 Bu listedeki hiçbir adres kaynak listesine girmez.
+
+## Ek (uzun video, 8 Aralık 2026)
+| Adres | Hata |
+|---|---|
+| en.wikipedia.org: Heating_control, Balanced_flue, Room_thermostat, Short_cycling, Hydronic_balancing | HTTP 404 (sayfa yok) |
+| tr.wikipedia.org: Radyatör_(ısıtma), Termostatik_radyatör_vanası, Kireç_(su) | HTTP 404 (Türkçe sayfa yok) |
+| https://www.explainthatstuff.com/boilers.html | HTTP 404 |
+| Önceki engelli alan adları (gov.uk, hse.gov.uk, energysavingtrust, epa.gov, bbc, mmo.org.tr, energy.gov, britannica, nachi) bu turda yeniden denenmedi | Proxy 403 (bkz. yukarı) |
