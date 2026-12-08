@@ -90,12 +90,12 @@
      "sfx": []
     },
     {
-     "yazi": "Önerilen süreyi aşma; bir uzman kaşık koymayı öneriyor.",
-     "kelime": 8,
+     "yazi": "Önerilen süreyi aşma; bir uzman plastik kaşık koymayı öneriyor.",
+     "kelime": 9,
      "dayanak": "FDA: 'do not exceed the recommended heating times'; McGill (Schwarcz, uzman): 'Accidents can be prevented by putting a plastic spoon into the mug'. | 08.12.2026 11:50 bilgi kontrolü tur 1 RET düzeltmesi: FDA 'Microwave Ovens' sayfası, 'Avoiding Injuries from Super-Heated Water in Microwave Ovens' (AÇILDI 08.12.2026, kaynaklar/fda_microwave_ovens.txt): 'Users should make sure that they do not exceed the recommended heating times'; 'closely follow the precautions ... in the microwave oven instruction manuals, specifically regarding heating times.' McGill OSS, J. Schwarcz 'Can Coffee Really Explode in the Microwave?' 6 Ara 2018 (AÇILDI, kaynaklar/mcgill_coffee_really.txt): 'Accidents can be prevented by putting a plastic spoon into the mug or glass while it is heating in the microwave.' (aynı yazıda: 'If you are concerned about chemicals leaching out from the plastic spoon ... you can use a glass rod.')",
      "sahne": "a çekim: Necmi mutfak tezgâhında plastik kaşığı bardağa koyuyor, sakin ve dikkatli, gülümser. | b çekim: bardak yakın plan, içinde plastik kaşık, su sakin.",
      "grafik": {
-      "metin": "KAŞIK KOY",
+      "metin": "PLASTİK KAŞIK",
       "renk": "yesil",
       "isaret": "onay",
       "y": 0.14,
