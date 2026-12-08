@@ -5,11 +5,7 @@
    "gorseller": [
     {
      "gorsel": "s1a",
-     "klip": "s1a",
-     "kt": [
-      0.0,
-      1.8
-     ],
+     "klip": "s1a__0_1p8",
      "kz": 1.3,
      "kx": 0.5,
      "ky": 0.0
@@ -61,12 +57,8 @@
    "kesme": true,
    "gorseller": [
     {
-     "gorsel": "s3a",
-     "klip": "s3a",
-     "kt": [
-      0.0,
-      2.0
-     ]
+     "gorsel": "s1a",
+     "klip": "s1a__2p2_4"
     },
     {
      "gorsel": "s3b",
@@ -191,11 +183,7 @@
     },
     {
      "gorsel": "s1a",
-     "klip": "s1a",
-     "kt": [
-      0.0,
-      1.5
-     ],
+     "klip": "s1a__0_1p5",
      "kz": 1.3,
      "kx": 0.5,
      "ky": 0.0
@@ -203,5 +191,5 @@
    ]
   }
  ],
- "not": "08.12.2026 11:5x: 14 çekim (7 cümle × 2) + c7'de döngü üçüncü alt çekimi (s1a, ilk kareyle aynı kadraj, son kare ilk kareye bağlanır). Klip 8 çekim / 7 dosya (7×0,35 = 2,45 $); iki durağan üst üste gelmez. kt'ler tahmin: klip taramasından sonra kesinleşir. 'bas' değerleri gorseller.json'da görsel denetçide."
+ "not": "08.12.2026 11:5x: 14 çekim (7 cümle × 2) + c7'de döngü üçüncü alt çekimi (s1a, ilk kareyle aynı kadraj, son kare ilk kareye bağlanır). Klip 8 çekim / 7 dosya (7×0,35 = 2,45 $); iki durağan üst üste gelmez. kt'ler tahmin: klip taramasından sonra kesinleşir. 'bas' değerleri gorseller.json'da görsel denetçide. | 08.12.2026 12:35 klip taraması: s3a RET (kulp) → c3a yerine s1a klibinin 2,2–4,0 sn aralığı (ikinci taşma, tam kadraj; ücretsiz)."
 }
