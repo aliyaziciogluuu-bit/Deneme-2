@@ -35,7 +35,7 @@
   "shorts",
   "avludakikomşular"
  ],
- "aciklama": "Yılbaşı fişek gecesinde köpeğini nasıl sakin tutarsın?\nSıradaki merak: Çikolata Köpeği Öldürür mü? 😨\n\nİngiltere'deki hayvan hakları kuruluşu RSPCA, havai fişeğin köpekleri korkutabildiğini ve en tehlikeli durumda köpeğin fırlayıp kaçabildiğini yazıyor. Köpekler sesleri insandan dört kat uzaktan duyabilir; bu yüzden bize sıradan gelen sesler onlara dayanılmaz gelebilir. RSPCA şunları öneriyor: fişekler başlamadan gün ışığında yürüyüşe çıkmak, pencere ve perdeleri kapatmak, köpeğin kaçamayacağından emin olmak, sevdiği oyuncaklarla güvenli bir köşe hazırlamak ve köpeği çipli tutmak. Korkan köpeği saklandığı yerden çıkarmaya zorlamamak da öneriler arasında. Köpeğin tepkisinden endişeleniyorsan veteriner hekime danışmayı öneriyor.\n\nBu video bilgi amaçlıdır; veteriner tavsiyesi değildir. Köpeğin fişekten çok korkuyorsa veteriner hekime danış.\n\nKöpeği olan bir arkadaşına gönder 🐶\n\nBitiş ekranı: sıradaki video\n\n#shorts #köpek #yılbaşı #bilim #ilginçbilgiler #karamelinmaceralari #avludakikomşular",
+ "aciklama": "Yılbaşı fişek gecesinde köpeğini nasıl sakin tutarsın?\nSıradaki merak: Çikolata Köpeği Öldürür mü? 😨\n\nİngiltere'deki hayvan refahı kuruluşu RSPCA, havai fişeğin köpekleri korkutabildiğini ve en tehlikeli durumda köpeğin fırlayıp kaçabildiğini yazıyor. RSPCA'ya göre köpekler bizim duyamadığımız tiz sesleri de duyabilir ve fişek sesleri kulakta çınlamaya, hatta işitme kaybına yol açabilir. RSPCA şunları öneriyor: fişekler başlamadan gün ışığında yürüyüşe çıkmak, pencere ve perdeleri kapatmak, köpeğin kaçamayacağından emin olmak, sevdiği oyuncaklarla güvenli bir köşe hazırlamak ve köpeği çipli tutmak. Korkan köpeği saklandığı yerden çıkarmaya zorlamamak, mümkünse onu yalnız bırakmamak ve dışarıda bağlamamak da öneriler arasında. Köpeğin tepkisinden endişeleniyorsan veteriner hekime danışmayı öneriyor.\n\nBu video bilgi amaçlıdır; veteriner tavsiyesi değildir. Köpeğin fişekten çok korkuyorsa veteriner hekime danış.\n\nKöpeği olan bir arkadaşına gönder 🐶\n\n\n#shorts #köpek #yılbaşı #bilim #ilginçbilgiler #karamelinmaceralari #avludakikomşular",
  "kaynaklar": [
   "RSPCA. \"Keeping dogs, cats and other small pets safe during fireworks\", erişim 08.12.2026: https://www.rspca.org.uk/adviceandwelfare/fireworks/pets",
   "RSPCA. \"Fireworks\" (hayvanlar üzerindeki etkisi), erişim 08.12.2026: https://www.rspca.org.uk/adviceandwelfare/pets/general/fireworks/safety"
@@ -82,12 +82,12 @@
      ]
     },
     {
-     "yazi": "Dur, bitmedi: köpek sesleri senden dört kat uzaktan duyar.",
-     "kelime": 9,
-     "dayanak": "RSPCA pets sayfası (AÇILDI 08.12.2026): 'Dogs can hear sounds that are four times further away and in much higher frequencies than us, meaning sounds that we are comfortable with may be intolerable for them.' RSPCA safety sayfası: 'Cats and dogs have a greater hearing range and higher sensitivity than humans'. Ara kanca 'Dur, bitmedi.' (z14 'Asıl sorun şu:', z13 'Neden mi?'); sonrasında yeni bilgi (dört kat). | 08.12.2026 22:30 senarist taslağı.",
-     "sahne": "a çekim: Karamel'in kulağı makro yakın plan (3D eğitim modeli tarzı yazısız, düz arka plan), ses dalgası halkaları kulağa dolar; durağan görsel + yavaş yakınlaşma. Macro close-up, shallow depth of field, soft studio key light, hyper-realistic 3D render. | b çekim: Necmi kulaklarını kapatıp gülümseyerek şaşkın, Karamel dikkatle yan bakar.",
+     "yazi": "Dur, bitmedi: fişek köpeğin kulağında çınlamaya, hatta işitme kaybına yol açabilir.",
+     "kelime": 11,
+     "dayanak": "RSPCA pets sayfası (AÇILDI 08.12.2026, kaynaklar/rspca_fireworks_pets.txt): 'Dogs can also suffer from tinnitus, hearing loss and long-term hearing damage caused by fireworks.' 'yol açabilir' çekinceli. | 08.12.2026 22:25 bilgi kontrolü tur 1 RET: 'dört kat uzaktan' sayısı tek kurumda, ikinci kaynakla doğrulanamadı → çıkarıldı (baykuş dersi); öneri B uygulandı, alıntı patron tarafından yerel metinde doğrulandı.",
+     "sahne": "a çekim: Karamel'in kulağı makro yakın plan (3D eğitim modeli tarzı yazısız, düz arka plan), ses dalgası halkaları kulağa dolar; durağan görsel + yavaş yakınlaşma. Macro close-up, shallow depth of field, soft studio key light, hyper-realistic 3D render. | b çekim: Necmi kulaklarını kapatıp gülümseyerek şaşkın, Karamel dikkatle yan bakar. | 08.12.2026 22:25: çekim makro kulak planı (Karamel'in kulağı yakın, pencerede uzak fişek ışığı); acı/yara yok.",
      "grafik": {
-      "metin": "DÖRT KAT UZAKTAN",
+      "metin": "KULAK ÇINLAMASI",
       "renk": "sari",
       "y": 0.14,
       "olcek": 0.85,
@@ -127,9 +127,9 @@
      ]
     },
     {
-     "yazi": "Sonra pencereleri ve perdeyi kapat; kapıdan kaçmasın.",
-     "kelime": 7,
-     "dayanak": "RSPCA pets sayfası (AÇILDI 08.12.2026): 'Close windows and curtains to muffle the sounds' ve 'Keep your environment secure: Make sure your dog can’t escape if there’s a sudden noise.' Not: köpek bölümünde 'kapı' kelimesi geçmez (kedi bölümünde 'Close all windows and doors'); 'kapıdan kaçmasın' = 'make sure your dog can't escape' yorumudur, kaynak kontrolü baksın. | 08.12.2026 22:30 senarist taslağı.",
+     "yazi": "Sonra pencereleri ve perdeyi kapat; köpeğin kaçamayacağından emin ol.",
+     "kelime": 9,
+     "dayanak": "RSPCA pets sayfası (AÇILDI 08.12.2026): 'Close windows and curtains to muffle the sounds' ve 'Keep your environment secure: Make sure your dog can’t escape if there’s a sudden noise.' Not: köpek bölümünde 'kapı' kelimesi geçmez (kedi bölümünde 'Close all windows and doors'); 'kapıdan kaçmasın' = 'make sure your dog can't escape' yorumudur, kaynak kontrolü baksın. | 08.12.2026 22:30 senarist taslağı. | 08.12.2026 22:25 bilgi kontrolü tur 1: 'kapıdan' köpek bölümünde yok → RSPCA 'Make sure your dog can't escape if there's a sudden noise' + 'Close windows and curtains'.",
      "sahne": "a çekim: Necmi pencerenin perdesini çeker, dışarıdaki fişek ışığı perdenin arkasında soluk; Karamel yanında oturur. | b çekim: Necmi kapıyı kapatır, kapı kilitli, Karamel sakin kalır.",
      "grafik": {
       "metin": "PENCERE + PERDE",
