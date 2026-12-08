@@ -9,3 +9,10 @@
 - Görsel denetçi tur 1: RET (u3b hava seçilmiyor, u4 dış hava akışı yok, u5b lavabo/su, u6 yoğuşma görünmüyor + açık uç, u6b buz pamuk gibi, k1b yatay kadraj kırpık). Hepsi düzeltildi, yeniden çiziliyor.
 - Görsel denetçi tur 2: KABUL (u4 yönü nokta takibiyle doğrulandı). Notlar: u7 baş dönüşü simetrik oluklar yüzünden zor seçiliyor; u6 borudaki damla küçük (sonraki sürümde).
 - Teslim (8 Ara): emU1_kombi_nasil_calisir.mp4 (= video.mp4, cmp aynı), 4:46, 1920x1080, -14,9 LUFS, testler GEÇTİ. Kapak A/B/C. Harcama: seslendirme ≈0,3–0,6 $ + yeniden okumalar.
+
+## v2 — okunurluk (8 Ara)
+- Ayrıntılı model, Türkçe etiketler (aday taramalı yerleşim), x-ray parça yakın planları (kp_), kontur. Ses ve metin değişmedi.
+- Görsel denetçi: KABUL. Kalite kontrol: ONAY (ses 8, görsel 8, teknik 8; öneri: 19 sn'lik yoğuşma bloğu bölünsün).
+- Düzeltme: yoğuşma bölümü 5 çekime bölündü; kapak B (alev + eşanjör, yazısız) ve C (kombi→petek, yazısız) görselle farklılaştırıldı (ETIKETSIZ=1). Görsel denetçi kısa tur: KABUL.
+- Son kontrol: 17/17 GEÇTİ, 286,1 sn, -14,9 LUFS. Bölüm saatleri aşağı yuvarlandı.
+- Teslim (8 Ara): emU1_kombi_nasil_calisir.mp4 (= video.mp4, cmp aynı). Ek harcama yok.
