@@ -1,0 +1,7 @@
+000 fark=0 | Ölçülen horoz ötüşü yüz otuz desibeli aştı. || Ölçülen horoz ötüşü 130 dB'li aştı.
+001 fark=0 | Yine de ötüyor; cevap kafatasının içinde aranıyor. || Yine de ötüyor. Cevap kafatasının içinde aranıyor.
+002 fark=0 | Necmi kulaklarını kapatıyor; peki horoz ne yapıyor? || Necmi kulaklarını kapatıyor, peki horoz ne yapıyor?
+003 fark=0 | Bir ipucu: gaga açılınca horozun kulak zarı gevşiyor. || Bir ipucu gaga açılınca horozun kulak zarı gevşiyor.
+004 fark=0 | Ama bu sesi az kısıyor; yani cevap henüz tam bilinmiyor. || Ama bu sesi az kısıyor. Yani cevap henüz tam bilinmiyor.
+005 fark=0 | Bambaşka bir bilgi: kuşlarda hasarlı işitme hücreleri yenilenebiliyor. || Bambaşka bir bilgi, kuşlarda hasarlı işitme hücreleri yenilenebiliyor.
+006 fark=1 | İnsan kulağı bu hücreleri büyük ölçüde yenileyemiyor. || İnsan kulağı bu yüceleri büyük ölçüde yenileyemiyor. || large-v3: İnsan kulağı bu hücreleri büyük ölçüde yenileyemiyor.

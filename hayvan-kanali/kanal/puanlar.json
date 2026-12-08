@@ -334,6 +334,78 @@
      "sonuc": "TESLİM"
     }
    ]
+  },
+  "deneme-3d/z12-horoz-sagir": {
+   "turlar": [
+    {
+     "tur": 2,
+     "tarih": "2026-12-07",
+     "puan": {
+      "dogruluk": 9.0,
+      "guvenlik": 9.0,
+      "kanca": 8.0,
+      "anlatim": 9.0,
+      "baslik": 9.0,
+      "shorts": 8.0,
+      "ses": 8.0,
+      "gorsel": 9.0,
+      "teknik": 9.0
+     },
+     "toplam": 86.5,
+     "sonuc": "TESLİM (çok iyi)"
+    },
+    {
+     "tur": 3,
+     "tarih": "2026-12-07",
+     "puan": {
+      "dogruluk": 9.0,
+      "guvenlik": 9.0,
+      "kanca": 8.0,
+      "anlatim": 9.0,
+      "baslik": 9.0,
+      "shorts": 8.0,
+      "ses": 8.0,
+      "gorsel": 9.0,
+      "teknik": 9.0
+     },
+     "toplam": 86.5,
+     "sonuc": "TESLİM (çok iyi)"
+    },
+    {
+     "tur": 4,
+     "tarih": "2026-12-07",
+     "puan": {
+      "dogruluk": 9.0,
+      "guvenlik": 9.0,
+      "kanca": 9.0,
+      "anlatim": 9.0,
+      "baslik": 9.0,
+      "shorts": 9.0,
+      "ses": 8.0,
+      "gorsel": 9.0,
+      "teknik": 9.0
+     },
+     "toplam": 89.0,
+     "sonuc": "TESLİM (çok iyi)"
+    },
+    {
+     "tur": 5,
+     "tarih": "2026-12-08",
+     "puan": {
+      "dogruluk": 9.0,
+      "guvenlik": 9.0,
+      "kanca": 9.0,
+      "anlatim": 9.0,
+      "baslik": 9.0,
+      "shorts": 9.0,
+      "ses": 9.0,
+      "gorsel": 9.0,
+      "teknik": 9.0
+     },
+     "toplam": 90.0,
+     "sonuc": "TESLİM (çok iyi)"
+    }
+   ]
   }
  }
 }

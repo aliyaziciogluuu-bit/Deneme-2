@@ -97,3 +97,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 07.12.2026 23:46 z12-horoz-sagir: nano-banana-pro 2K 12 görsel ≈ 1,80 $ (tahmin).
 - 07.12.2026 23:48 z12: s1a + s2b yeniden ≈ 0,30 $.
 - 07.12.2026 23:55 z12: Kling 7 klip ≈ 2,45 $.
+- 08.12.2026 00:38 z12-horoz-sagir toplam: görsel 14 (12 + 2 yeniden) ≈ 2,10 $ + Kling 7 klip 2,45 $ + seslendirme → tahmini ≈ 4,6 $. Kalan kredi tahmini ≈ 9,7 $ (14,35 − 4,6).
