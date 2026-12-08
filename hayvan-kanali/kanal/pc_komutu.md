@@ -312,3 +312,20 @@ Başlamadan: İçerikler → süzgeç "Planlandı" listesinin ekran görüntüs�
 3) RAPOR: "Planlandı: 23 Ara 2026 18:00" görünen ekran görüntüsü + 23 Ara'daki toplam yayın listesi.
 Sabit yorum yayın günü (23 Ara 18:00 sonrası) eklenecek: İndirilenler\yara-yalatma_sabit_yorum.txt.
 ```
+
+## ON BEŞİNCİ KOMUT (08.12.2026 18:22 — yılan–inek yayın günü işleri; 8 Ara 18:00'de yayına girdi)
+```
+YouTube Studio (masaüstü), kanal: Avludaki Komşular. Saatler İstanbul saati.
+YASAKLAR: video silme yok, yeniden yükleme yok, hiçbir videoda "Şimdi yayınla" yok. Planlı videoların GÖRÜNÜRLÜK ekranını AÇMA (yalnız "Ayrıntılar" sekmesinde İlgili video alanı); başka videoların tarihine dokunma.
+Başlamadan: "Yılan İneği Sağar mı? (Boş Kalan Memenin Şüphelileri)" listede "Herkese açık" mı, ekran görüntüsü al. Değilse DUR, raporla.
+
+1) SABİT YORUM — "Yılan İneği Sağar mı? (Boş Kalan Memenin Şüphelileri)" videosuna kanal adıyla şu yorumu yaz ve SABİTLE:
+   Senin köyünde yılan ve inek hakkında neler anlatılır? 🐍🐄 Ahırda hiç yılan gördün mü, sütü kim içiyordu sence? Ahırda yılan görürsen elle yakalamaya çalışma, mesafeni koru; ısırıldıysan hemen sağlık kuruluşuna, hayvanın ısırıldıysa veterinere danış. Yaz, konuşalım 🌿 Sıradaki komşu: yağmurdan sonra çıkan siyah sarı semender.
+2) İLGİLİ VIDEO — şu üç Shorts'ta Ayrıntılar → "İlgili video" = "Yılan İneği Sağar mı? (Boş Kalan Memenin Şüphelileri)", Kaydet:
+   a) "Yılanın Ağzı Süt Emmeye Uygun mu? 🐍" (9 Ara 12:00, planlı)
+   b) "Kirpi İneğin Sütünü Emer mi? 🦔" (10 Ara 12:00, planlı)
+   c) "Boş Kalan Meme: Buzağı mı? 🐄" (15 Ara, planlı)
+   Planlı Shorts'ta yalnız Ayrıntılar sekmesi; Görünürlük sekmesine girme, tarih değişmesin.
+3) BİTİŞ EKRANI — "Kurbağaya Dokunursan Siğil Olur mu? (Elini Yıkaman Gereken Asıl Neden)" → Düzenleyici → Bitiş ekranı: VİDEO öğesini "Belirli video" = "Yılan İneği Sağar mı? (Boş Kalan Memenin Şüphelileri)" yap; abone öğesi kalsın; Kaydet.
+4) RAPOR: sabitlenmiş yorum, üç Shorts'ın İlgili video alanı (ve tarihlerinin değişmediği "Planlandı" satırları), kara kurbağası bitiş ekranının ekran görüntüsü.
+```
