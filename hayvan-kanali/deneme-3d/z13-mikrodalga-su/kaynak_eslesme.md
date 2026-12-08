@@ -24,7 +24,7 @@ McGill = https://www.mcgill.ca/oss/article/you-asked/can-coffee-really-explode-m
 ## 08.12.2026 11:50 – bilgi kontrolü tur 1 RET düzeltmeleri
 | Cümle | Yeni metin | Kaynak | Alıntı |
 |---|---|---|---|
-| c1 | Mikrodalgada kaynıyor görünmeyen su bile fışkırabilir. | FDA | "does not appear to be boiling" … "may result in a violent eruption" |
+| c1 | Mikrodalgada sakin görünen su bile fışkırabilir. (12:05, seslendirme duraklaması nedeniyle) | FDA | "does not appear to be boiling" … "may result in a violent eruption" |
 | c2 | Kabarcık yoksa su kaynamıyor sanırsın; ama aşırı ısınmış olabilir. | FDA | "Super-heated water (water heated past its boiling temperature) does not appear to be boiling" ("sanırsın" kişisel dil; davranış iddiası yok) |
 | c4 | Neden mi? Çünkü pürüzsüz bardakta kabarcık başlayacak yer yok. | Vikipedi + McGill | "lack of nucleation sites"; "no air bubbles for it to evaporate into" |
 | c5 | Önerilen süreyi aşma; bir uzman plastik kaşık koymayı öneriyor. | FDA + McGill | "do not exceed the recommended heating times"; "putting a plastic spoon into the mug" |

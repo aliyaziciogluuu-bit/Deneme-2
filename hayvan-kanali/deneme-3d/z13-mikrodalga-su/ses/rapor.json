@@ -1,0 +1,53 @@
+{
+ "000": {
+  "yazi": "Mikrodalgada sakin görünen su bile fışkırabilir.",
+  "duyulan": "Mikrodalgada sakin görünen su bile fışkırabilir.",
+  "hata": 0,
+  "sure": 2.98,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "001": {
+  "yazi": "Kabarcık yoksa su kaynamıyor sanırsın; ama aşırı ısınmış olabilir.",
+  "duyulan": "Kabarcık yoksa su kaynamıyor sanırsın ama aşırı ısınmış olabilir.",
+  "hata": 0,
+  "sure": 3.6,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Küçük bir kıpırdama, suyu bardaktan fışkırtabilir.",
+  "duyulan": "Küçük bir kıpırdama suyu bardaktan fışkırtabilir.",
+  "hata": 0,
+  "sure": 2.86,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Neden mi? Çünkü pürüzsüz bardakta kabarcık başlayacak yer yok.",
+  "duyulan": "Neden mi? Çünkü pürüzsüz bardakta kabarcık başlayacak yer yok.",
+  "hata": 0,
+  "sure": 3.74,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Önerilen süreyi aşma; bir uzman plastik kaşık koymayı öneriyor.",
+  "duyulan": "Önerilen süreyi aşma, bir uzman plastik kaşık koymayı öneriyor.",
+  "hata": 0,
+  "sure": 3.48,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Su fışkırıp yaktıysa hekime ya da sağlık kuruluşuna git.",
+  "duyulan": "Su fışkırıp yaktıysa hekime ya da sağlık kuruluşuna git.",
+  "hata": 0,
+  "sure": 2.98,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "006": {
+  "yazi": "Necmi kaşık koydu; Karamel yine de uzakta.",
+  "duyulan": "Necmi kaşık koydu, karamel yine de uzakta.",
+  "hata": 0,
+  "sure": 2.38,
+  "uygun": true
+ }
+}
