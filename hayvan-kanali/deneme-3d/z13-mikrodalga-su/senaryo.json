@@ -36,13 +36,13 @@
   "karamelinmaceralari",
   "shorts"
  ],
- "aciklama": "Mikrodalgada ısıttığın su, kaynıyor görünmeden fışkırabilir mi?\nSıradaki merak: Kedinin Dili Neden Zımpara Gibi? 😮\n\nMikrodalgada tek başına, temiz bir bardakta ısıtılan su, kaynama noktasını geçtiği hâlde kabarcık yapmayabilir. Bardak oynayınca ya da içine bir şey girince su birden buhara dönüp bardaktan fışkırabilir. Amerikan Gıda ve İlaç Dairesi (FDA), geçmişte böyle fışkırmalarda ellerde ve yüzde ciddi yanık bildirildiğini yazıyor. FDA kılavuzdaki ısıtma süresini aşmamayı öneriyor; McGill Üniversitesi Bilim ve Toplum Ofisi'nden bir uzman da ısıtırken bardağa plastik kaşık koymanın kazaları önleyebileceğini yazıyor.\n\nBu video bilgi amaçlıdır; sağlık tavsiyesi değildir. Yanık olursa hekime ya da bir sağlık kuruluşuna başvur.\n\nMikrodalgada hep su ısıtan bir arkadaşına gönder 😨\n\nBitiş ekranı: sıradaki video\n\n#shorts #mikrodalga #sakın #bilim #ilginçbilgiler #karamelinmaceralari #avludakikomşular",
+ "aciklama": "Mikrodalgada ısıttığın su, kaynıyor görünmeden fışkırabilir mi?\nSıradaki merak: Ayazda Demir Direği Sakın Yalama! 🥶\n\nMikrodalgada tek başına, temiz bir bardakta ısıtılan su, kaynama noktasını geçtiği hâlde kabarcık yapmayabilir. Bardak oynayınca ya da içine bir şey girince su birden buhara dönüp bardaktan fışkırabilir. Amerikan Gıda ve İlaç Dairesi (FDA), geçmişte böyle fışkırmalarda ellerde ve yüzde ciddi yanık bildirildiğini yazıyor. FDA kılavuzdaki ısıtma süresini aşmamayı öneriyor; McGill Üniversitesi Bilim ve Toplum Ofisi'nden bir uzman da ısıtırken bardağa plastik kaşık koymanın kazaları önleyebileceğini yazıyor.\n\nBu video bilgi amaçlıdır; sağlık tavsiyesi değildir. Yanık olursa hekime ya da bir sağlık kuruluşuna başvur.\n\nMikrodalgada hep su ısıtan bir arkadaşına gönder 😨\n\nBitiş ekranı: sıradaki video\n\n#shorts #mikrodalga #sakın #bilim #ilginçbilgiler #karamelinmaceralari #avludakikomşular",
  "kaynaklar": [
   "U.S. FDA. \"Microwave Ovens\", bölüm 'Avoiding Injuries from Super-Heated Water in Microwave Ovens': https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
   "Schwarcz J. \"Can Coffee Really Explode in the Microwave?\" McGill Üniversitesi Bilim ve Toplum Ofisi, 6 Ara 2018: https://www.mcgill.ca/oss/article/you-asked/can-coffee-really-explode-microwave",
   "Vikipedi (İngilizce). \"Superheating\", 'Occurrence via microwave oven': https://en.wikipedia.org/wiki/Superheating"
  ],
- "sabit_yorum": "Mikrodalgada suyu hiç gereğinden uzun ısıttın mı? Evet ya da hayır yaz 😨 Bu video bilgi amaçlıdır; her mikrodalga ve her bardakta aynı şey olmaz; fışkırma bir ihtimaldir, sağlık tavsiyesi değildir. Yanık olursa hekime ya da bir sağlık kuruluşuna başvur. Mikrodalgada hep su ısıtan bir arkadaşına gönder.",
+ "sabit_yorum": "Mikrodalgada suyu hiç fazla ısıttın mı? Evet ya da hayır yaz 😨 Fışkırma bir ihtimaldir, her mikrodalgada aynı olmaz; sağlık tavsiyesi değildir.",
  "sahneler": [
   {
    "ad": "Mikrodalgada su",
@@ -56,14 +56,8 @@
       {
        "ad": "freesound/su_sicrama.mp3",
        "t": 0.0,
-       "db": -21,
-       "sure": 0.7
-      },
-      {
-       "ad": "freesound/mikrodalga_ding.mp3",
-       "t": 2.85,
-       "db": -23,
-       "sure": 0.9
+       "db": -22,
+       "sure": 0.5
       }
      ]
     },
@@ -77,7 +71,8 @@
       "renk": "sari",
       "y": 0.14,
       "olcek": 0.85,
-      "sure": 2.4
+      "sure": 1.5,
+      "gecikme": 1.8
      },
      "sfx": []
     },
@@ -89,9 +84,9 @@
      "sfx": [
       {
        "ad": "freesound/su_sicrama.mp3",
-       "t": 2.7,
-       "db": -21,
-       "sure": 0.7
+       "t": 1.25,
+       "db": -25,
+       "sure": 0.6
       }
      ]
     },
@@ -105,7 +100,8 @@
       "renk": "sari",
       "y": 0.14,
       "olcek": 0.85,
-      "sure": 2.4
+      "sure": 2.0,
+      "gecikme": 1.72
      },
      "sfx": [
       {
@@ -127,14 +123,15 @@
       "isaret": "onay",
       "y": 0.14,
       "olcek": 0.85,
-      "sure": 2.4
+      "sure": 1.5,
+      "gecikme": 1.72
      },
      "sfx": [
       {
        "ad": "freesound/plop.mp3",
-       "t": 0.3,
-       "db": -20,
-       "sure": 0.25
+       "t": 1.16,
+       "db": -22,
+       "sure": 0.2
       }
      ]
     },
@@ -153,15 +150,15 @@
      "sfx": [
       {
        "ad": "freesound/havlama_kucuk.mp3",
-       "t": 1.9,
+       "t": 2.18,
        "db": -20,
        "sure": 0.4
       },
       {
        "ad": "freesound/su_sicrama.mp3",
-       "t": 2.5,
+       "t": 2.45,
        "db": -22,
-       "sure": 0.7
+       "sure": 0.6
       }
      ]
     }

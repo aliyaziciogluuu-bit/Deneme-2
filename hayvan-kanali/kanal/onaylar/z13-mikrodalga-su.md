@@ -8,3 +8,7 @@
 - 08.12.2026 12:04 bilgi kontrolü tur 4 (c1): ONAY (doğruluk 9, güvenlik 9).
 - 08.12.2026 12:35 klip taraması: 6 KABUL, s3a RET (kulp) → s1a 2,2–4,0 ile değiştirildi (ücretsiz). Kurulum başladı.
 - 08.12.2026 12:45 video kuruldu (24,6 sn); kadraj düzeltmeleri (s4b, s5a, s1a kz 1,15/ky 0,67); son kontrol BÜTÜN TESTLER GEÇTİ (7/7, 0/55 fark). KK + metin editörüne gönderildi.
+
+- 08.12.2026 12:45 metin editörü tur 1: **ONAY** (kanca 8, anlatım 8, başlık 7, shorts 8). Not: "Sıradaki merak: Kedinin Dili…" z12'den kopya ve aynı vaat değil → "Ayazda Demir Direği Sakın Yalama! 🥶"; sabit yorum 2 cümleye indi. Önceki iki videodan farkı: z12 süreç, z11 mit çürütme, z13 uyarı; ara kanca "Neden mi?".
+- 08.12.2026 12:51 kalite kontrol tur 1: **RET** (ses 8, görsel 7, teknik 9). Üç grafik etiketi sözden ≈1,5–1,8 sn önce çıkıp kayboluyor; ding "fışkırabilir" sonuna, plop "süreyi"ye, havlama "uzakta"ya biniyor; c3 splash görselden 1 sn kayık.
+- 08.12.2026 13:04 düzeltme (ücretsiz): grafikler kelime zamanına bağlandı (gecikme), ding çıkarıldı, efektler kelime boşluklarına alındı, metin editörü düzeltmesi uygulandı. Video yeniden kuruldu, son kontrol BÜTÜN TESTLER GEÇTİ (7/7, 0/55). Kalite kontrole tur 2 gönderildi.
