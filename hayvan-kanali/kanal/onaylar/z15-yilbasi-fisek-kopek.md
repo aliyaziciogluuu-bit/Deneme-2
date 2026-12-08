@@ -11,3 +11,4 @@
 - 08.12.2026 23:37 düzeltmeler: c3 "Dur, bitmedi: fişek kulakta çınlamaya, hatta işitme kaybına yol açabilir." (10 kelime; yeniden seslendirildi, istemsiz large-v3 fark 0). KK önerileri: c3/c6 grafik kelime zamanına, c4 grafik y 0,11 + s4b daha yakın, s3b köpek kesilmesin, s6b künye görünsün, c1 patlama cümle sonuna (-18 dB, c2'ye köprü), c7 havlama.mp3 söz bittikten sonra (-18 dB). Son kontrol 15/15 GEÇTİ, kadraj temiz. Tur 2: bilgi (yalnız c3) + metin editörü.
 - 08.12.2026 23:39 denetim tur 2: metin editörü ONAY (kanca 9, anlatim 9, baslik 8, shorts 8); bilgi kontrolü (yalnız c3) ONAY (dogruluk 9, guvenlik 9). Puan: tur 1 81,0 → tur 2 85,0 (çok iyi) → TESLİM.
 - 08.12.2026 23:39 teslim: teslim/z15-yilbasi-fisek-kopek (fisek-kopek.mp4, yukleme.txt, sabit_yorum.txt, kapak.jpg 0,3 sn + fisek-kopek_ önekli kopyalar), cmp TAMAM. Tarih kanal sahibine soruldu (öneri 28 Ara Pzt 16:00).
+- 08.12.2026 23:41 KARAR: tarih 28 Ara Pzt 16:00 (kanal sahibi).
