@@ -9,3 +9,5 @@
 ## Video (6 Ara): son kontrol GEÇTİ (24 sn). Metin editörü yükleme metni ONAY. Kalite kontrol bekleniyor.
 ## Kalite kontrol (6 Ara) — Tur 1: RET (2. cümle başında "he he" ses artığı). Tur 2: ONAY (ses 8, görsel 8, teknik 9). Artık ölçümle bulunup kesildi (orijinal 0,95 sn'den). Küçük, isteğe bağlı: para_sayma efekti "Üstelik" üstüne düşüyor (8–10 dB altta), 3,0–3,4 sn'de havada 2–3 para (atma hareketi gibi, kabul).
 ## Son durum: 23,5 sn, son kontrol BÜTÜN TESTLER GEÇTİ, Avlu yok. Teslim: zk5_dolmus.mp4 + kapak_yazili.jpg. Yayın sırası: ZK2'den sonra, ZK1'den önce.
+
+## 09.12.2026 00:40 — Yeniden kurulum: kanca yazısı saça değiyordu (video kare 0 ≠ kapak). kanca_punto + üstten kırpma, video.py bant y=0, kapak = kare 0. Kalite kontrol ONAY. **YENİDEN TESLİM.**

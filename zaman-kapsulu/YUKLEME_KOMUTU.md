@@ -1,5 +1,5 @@
 # Bilgisayardaki Claude için yükleme komutu (Zaman Kapsülü)
-Hazırlayan: Zaman Kapsülü bulut oturumu · 09.12.2026 00:55 (İstanbul)
+Hazırlayan: Zaman Kapsülü bulut oturumu · güncelleme 09.12.2026 00:40 (İstanbul)
 
 Aşağıdaki metnin tamamını bilgisayardaki Claude'a yapıştır.
 
@@ -17,10 +17,10 @@ Her video klasörü `zaman-kapsulu/videolar/<klasör>/` altında; içinde video 
 ## 2. Hangi video, hangi gün (saat hep 19:00, Türkiye saati)
 | Sıra | Klasör | Video dosyası | Yayın | Durum |
 |---|---|---|---|---|
-| ZK2 | zk2-cevirmeli | zk2_cevirmeli.mp4 | Çar 9 Ara 19:00 | DÜZELTİLİYOR — bu satırı "HAZIR" görmeden yükleme |
-| ZK5 | zk5-dolmus | zk5_dolmus.mp4 | Cum 11 Ara 19:00 | DÜZELTİLİYOR |
+| ZK2 | zk2-cevirmeli | zk2_cevirmeli.mp4 | Çar 9 Ara 19:00 | **HAZIR** (bugün — önce bunu yükle) |
+| ZK5 | zk5-dolmus | zk5_dolmus.mp4 | Cum 11 Ara 19:00 | **HAZIR** |
 | ZK1 | zk1-sifir | zk1_6_sifir.mp4 | Pzt 14 Ara 19:00 | DÜZELTİLİYOR (kapak eklenecek) |
-| ZK6 | zk6-cevirmeli-telefon | zk6_cevirmeli_telefon.mp4 | Çar 16 Ara 19:00 | DÜZELTİLİYOR |
+| ZK6 | zk6-cevirmeli-telefon | zk6_cevirmeli_telefon.mp4 | Çar 16 Ara 19:00 | **HAZIR** |
 | ZK7 | zk7-film-makinesi | zk7_film_makinesi.mp4 | Cum 18 Ara 19:00 | **HAZIR** |
 
 Yalnız "HAZIR" yazanları yükle. Dosyayı indirmeden önce `git pull` yap ki son sürümü alasın.

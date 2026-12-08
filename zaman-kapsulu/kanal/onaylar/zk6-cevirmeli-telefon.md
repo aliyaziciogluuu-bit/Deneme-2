@@ -9,3 +9,5 @@
 ## Son durum: teslim zk6_cevirmeli_telefon.mp4 + kapak_yazili.jpg. Yayın sırası: ZK1'den sonra.
 ## Düzeltme (7 Ara 23:58, kanal sahibi "94'teyim ne demek anlamadım"): 2. cümle → "Yıl doksan dört; beşi çeviriyorum, akım tam beş kez kesiliyor." Yeniden seslendirildi (fark 0), video yeniden kuruldu; metin editörü + kalite kontrol bekleniyor.
 - Tur 4 (8 Ara 00:09): metin editörü ONAY, kalite kontrol ONAY (ses 8, görsel 9, teknik 9; 2. cümle girişi/çıkışı temiz, efektler senkron). Teslim dosyası güncellendi (25 sn).
+
+## 09.12.2026 00:40 — Yeniden kurulum: kanca yazısı saça değiyordu (video kare 0 ≠ kapak). kanca_punto + üstten kırpma, video.py bant y=0, kapak = kare 0. Kalite kontrol ONAY. **YENİDEN TESLİM.**

@@ -11,3 +11,5 @@
 ## Son durum: 27 sn, son kontrol BÜTÜN TESTLER GEÇTİ, açıklamada Avlu imzası yok. Teslim: zk1_6_sifir.mp4. Yayından önce TCMB'de en büyük banknot 200 TL mi, tekrar bak.
 ## 5 Ara — Kanal sahibi doğruladı: en büyük banknot hâlâ 200 TL. Yayına hazır.
 - Önceki iki videodan farkı: kanalın ilk videosu (iskelet a: ya olsaydı hesap; para tarihi; Kapsül şaşkın).
+
+## 09.12.2026 00:40 — Yeniden kurulum (Beluga ilk kez, kanca küçültme, kapak = kare 0). Kalite kontrol RET: MİLYARDER saça 0–10 px. Punto 125 + kz 1,32 ile yeniden kuruluyor.
