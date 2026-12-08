@@ -10,3 +10,4 @@
 ## Tur 4 (5 Ara) — İlk kare kapısı (Avlu aktarımı): eski ilk kare (kum saatiyle bekleme) hazırlık sahnesiydi → ilk 1,3 sn'ye s8'deki çığlık anı (s8_acilis, kz 1,45 ky 0) kondu; kapak yazısı yüzü örtmüyor. Son kontrol GEÇTİ. Ücretsiz.
 - Tur 4 kalite kontrol: ONAY (ses 8, görsel 9, teknik 9). İlk kare kapısını geçiyor; açılış ile son aynı an, döngü gibi okunuyor.
 - Önceki iki videodan farkı: ZK4'ten sonra; konu internet (kaset değil), iskelet a ama sonuç süre/bekleme, Kapsül öfke-çığlık (ZK4'te panik+sıcak son). Yayın sırasında ZK3'ten sonra konması önerildi (art arda iki a olmasın).
+## 08.12.2026 11:31 — Kapak A (ilk kareyle aynı çığlık anı) görsel denetçi KABUL. Yayın planı: Çar 9 Ara 19:00.
