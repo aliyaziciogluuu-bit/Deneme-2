@@ -1,2 +1,1 @@
-# z15 yılbaşı fişeği ve köpek – onay kaydı
-- 08.12.2026 22:18 konu seçimi: kanal sahibi 'Yılbaşı fişeği ve köpek'. İskelet iyi sonuç. Senariste verildi.
+- 08.12.2026 22:22 z15 senarist: 7 cümle, 52 kelime, metin_kontrol 0 HATA. Önceki iki videodan farkı: iskelet iyi sonuç, ara kanca 'Dur, bitmedi:', 2. cümle tehlikeyi tırmandır, Necmi doğru yapan, öz fişek gecesi hazırlığı. Kaynak yalnız RSPCA (iki sayfa); diğerleri proxy nedeniyle açılmadı.
