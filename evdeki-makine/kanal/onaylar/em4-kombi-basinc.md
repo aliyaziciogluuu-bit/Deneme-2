@@ -7,3 +7,4 @@
 - Tur 2: metin editörü ONAY (öneriler uygulandı: 'Önce içine bakalım', 'Sebebini'; 'Asıl' → bilgi kontrol gereği 'Bir cevap').
 - Seslendirme (7 Ara): 'Basınç çok artarsa' 5 denemede 'Basın' tanındı (ç-ç kaynaşması) → 'Basınç fazla yükselirse' (aynı anlam; 1. denemede fark 0). 'Cevaplardan biri şu' metin editörü önerisi. atempo 1,10.
 - Kalite kontrol tur 1: ONAY (ses 8, görsel 8, teknik 9). Açıklama 'fazla yükselirse' ile eşitlendi.
+- Görsel denetçi tur 1: RET (k1b kopuk borular + havada akış noktaları; k4 su atma görünmüyor; manometre sahnesi yok). Düzeltme: iç borular bağlandı, k1b'de akış yok, iç akış boru üstünden; k4 kırmızı başlık kalkar + 9 iri damla; yeni k7 manometre (rakamsız, ibre yeşilden kırmızıya) s1 ve s7'de; kombi panelinde manometre.

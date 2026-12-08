@@ -8,6 +8,7 @@ Sahneler:
   k4  emniyet ventili: basınç yükselince açılır, tahliye borusundan su damlar (anim)
   k5  boru bağlantısında sızıntı: damla oluşur ve düşer (anim)
   k6  kombi bütün: ön kapak kapanır (kapanış imzası, anim)
+  k7  manometre yakın plan: ibre yeşilden kırmızıya iner (rakamsız, anim)
 Ölçek gerçek değil; parçalar okunurluk için sadeleştirilmiştir. Marka, yazı, rakam yok.
 """
 import bpy, bmesh, math, sys, random
@@ -143,6 +144,21 @@ parke = malzeme("parke", (0.13, 0.075, 0.04), puruz=0.35, kaplama=0.3)
 petek_m = malzeme("petek", (0.88, 0.89, 0.9), puruz=0.3, kaplama=0.3)
 
 
+# ---------------- manometre (rakamsız: beyaz kadran, kırmızı-yeşil-kırmızı yay, ibre)
+def manometre(c, r, aci):
+    cx, cy, cz = c
+    silindir("mano_yuz", (cx, cy, cz), r, 0.006, malzeme("mano_beyaz", (0.95, 0.95, 0.94), puruz=0.25), "y", 64)
+    bpy.ops.mesh.primitive_torus_add(major_radius=r, minor_radius=r * 0.08, location=(cx, cy - 0.002, cz), rotation=(math.radians(90), 0, 0))
+    bz = bpy.context.object; bz.data.materials.append(celik); bpy.ops.object.shade_smooth()
+    for ad, a0, a1, renk in (("dusuk", -125, -80, (0.85, 0.12, 0.08)), ("normal", -55, 45, (0.15, 0.7, 0.25)), ("yuksek", 85, 125, (0.85, 0.12, 0.08))):
+        nk = [(cx + r * 0.78 * math.sin(math.radians(t)), cy - 0.0045, cz + r * 0.78 * math.cos(math.radians(t))) for t in range(a0, a1 + 1, 5)]
+        boru("yay_" + ad, nk, r * 0.07, malzeme("yay_m_" + ad, renk, puruz=0.4))
+    bpy.ops.object.empty_add(location=(cx, cy - 0.007, cz)); piv = bpy.context.object; piv.rotation_euler = (0, math.radians(aci), 0)
+    ib = kutu("ibre", (0, 0, r * 0.32), (r * 0.06, 0.002, r * 0.7), malzeme("ibre_m", (0.08, 0.08, 0.09), puruz=0.4)); ib.parent = piv
+    silindir("ibre_merkez", (cx, cy - 0.008, cz), r * 0.09, 0.004, koyu, "y")
+    return piv
+
+
 # ---------------- oda
 def oda():
     kutu("duvar", (0, 0.05, 1.5), (8, 0.1, 4), duvar_m)
@@ -168,9 +184,7 @@ def kombi(kapakli=False, ic=True):
     if not kapakli and SAHNE != "k6": p["kapak"].hide_render = True  # kesit: ön kapak yok (sütlü görünüyordu)
     # alt kontrol şeridi + boş gösterge (rakamsız)
     kutu("k_panel", (x0, YF - 0.005, z0 - KH / 2 + 0.05), (KW - 0.04, 0.012, 0.07), malzeme("panel", (0.75, 0.76, 0.78), puruz=0.3))
-    silindir("k_gosterge", (x0 - 0.1, YF - 0.012, z0 - KH / 2 + 0.05), 0.022, 0.006, malzeme("gost", (0.95, 0.95, 0.95), puruz=0.2), "y")
-    bpy.ops.mesh.primitive_cube_add(size=1, location=(x0 - 0.1, YF - 0.016, z0 - KH / 2 + 0.055)); ib = bpy.context.object; ib.scale = (0.002, 0.002, 0.016)
-    ib.rotation_euler = (0, math.radians(30), 0); ib.data.materials.append(koyu)
+    manometre((x0 - 0.1, YF - 0.012, z0 - KH / 2 + 0.05), 0.026, 0)
     if not ic:
         return p
     # brülör ve alevler
@@ -192,7 +206,7 @@ def kombi(kapakli=False, ic=True):
     silindir("baca", (x0 - 0.05, KY, z0 + KH / 2 + 0.12), 0.04, 0.32, celik)
     # genleşme tankı (arka sağ, kırmızı yassı)
     p["tank"] = silindir("tank", (x0 + 0.13, -0.02 - 0.05, z0 + 0.12), 0.075, 0.05, tank_m, "y", 48)
-    silindir("tank_boru", (x0 + 0.13, -0.02 - 0.05, z0 + 0.02), 0.006, 0.14, bakir)
+    boru("tank_boru", [(x0 + 0.13, -0.07, z0 + 0.06), (x0 + 0.13, -0.07, z0 - 0.05), (x0 + 0.1, KY, z0 - 0.05)], 0.006, bakir)  # tank → eşanjör çıkış hattı
     # pompa (alt sol): gövde + motor
     zp = z0 - KH / 2 + 0.14
     p["pompa"] = silindir("pompa", (x0 - 0.12, KY, zp), 0.04, 0.06, pompa_m, "y")
@@ -206,8 +220,12 @@ def kombi(kapakli=False, ic=True):
     silindir("ventil_kol", (x0 + 0.17, KY + 0.03, zp + 0.005), 0.008, 0.02, malzeme("kirmizi_kol", (0.75, 0.1, 0.08), puruz=0.4))
     boru("tahliye", [(x0 + 0.17, KY + 0.03, zp - 0.055), (x0 + 0.17, KY + 0.03, z0 - KH / 2 - 0.25)], 0.006, malzeme("plastik", (0.85, 0.85, 0.85), puruz=0.5))
     # iç bakır borular
-    boru("ic1", [(x0 - 0.12, KY, zp + 0.04), (x0 - 0.12, KY, ze - 0.03), (x0 - 0.17, KY, ze - 0.03)], 0.007, bakir)
+    # em4 görsel RET: açık uç yok — pompa → (brülörün yanından) eşanjör girişi; eşanjör çıkışı → vana; vana → plakalı eşanjör → pompa; vana → ventil
+    boru("ic1", [(x0 - 0.12, KY, zp + 0.04), (x0 - 0.195, KY, zp + 0.04), (x0 - 0.195, KY, ze - 0.03), (x0 - 0.17, KY, ze - 0.03)], 0.007, bakir)
     boru("ic2", [(x0 + 0.07, KY, ze + 0.03), (x0 + 0.1, KY, ze + 0.03), (x0 + 0.1, KY, zp + 0.005)], 0.007, bakir)
+    boru("ic3", [(x0 + 0.075, KY, zp - 0.02), (x0 + 0.046, KY, zp - 0.02)], 0.007, bakir)
+    boru("ic4", [(x0 - 0.024, KY, zp), (x0 - 0.08, KY, zp)], 0.007, bakir)
+    boru("ic5", [(x0 + 0.125, KY, zp - 0.02), (x0 + 0.17, KY, zp - 0.02), (x0 + 0.17, KY + 0.03, zp - 0.02)], 0.006, bakir)
     return p
 
 
@@ -240,9 +258,11 @@ if SAHNE in ("k1", "k1b", "k2", "k6"):
     bpy.ops.object.light_add(type="POINT", location=(KX - 0.05, KY, KZ - 0.05)); al = bpy.context.object
     al.data.energy = 6 if SAHNE != "k6" else 0; al.data.color = (1.0, 0.55, 0.2); al.data.shadow_soft_size = 0.05
     # akış: gidiş turuncu, dönüş mavi (kombinin içinde de devam eder)
-    ic_git = [(KX - 0.12, KY, ZA + 0.14), (KX - 0.12, KY, KZ), (KX + 0.06, KY, KZ + 0.06), (KX + 0.06, KY, ZA + 0.02)] + git
-    akis("g", ic_git if SAHNE != "k6" else git, 26, 0.012, sicak_m, 0.025)
-    akis("d", don + [(KX - 0.12, KY + 0.04, ZA + 0.14)], 22, 0.012, soguk_m, 0.025)
+    zp_, ze_ = ZA + 0.14, KZ + 0.03
+    ic_git = [(KX - 0.195, KY, zp_ + 0.04), (KX - 0.195, KY, ze_ - 0.03), (KX + 0.07, KY, ze_ - 0.03), (KX + 0.1, KY, ze_ + 0.03), (KX + 0.1, KY, zp_ - 0.02), (KX + 0.06, KY + 0.04, ZA)] + git
+    if SAHNE != "k1b":  # durağan iç yakın planda akış noktaları havada asılı görünüyordu
+        akis("g", ic_git if SAHNE != "k6" else git, 26, 0.012, sicak_m, 0.025)
+        akis("d", don + [(KX - 0.12, KY + 0.04, zp_ - 0.04)], 22, 0.012, soguk_m, 0.025)
     if SAHNE == "k1":
         k, hd = kamera((0.45, -1.9, 1.3), (0.12, -0.1, 1.72), 32, 5.6)
         if ANIM:
@@ -352,8 +372,9 @@ elif SAHNE in ("k4", "k5"):
         ty = silindir("v_tipa", (0, 0.0, 0.0), 0.02, 0.02, lastik)
         ok("ok_basinc", (-0.26, 0, 0.0), (-0.1, 0, 0.0), 0.012, sicak_m)
         dam = []
-        for i in range(5):
-            bpy.ops.mesh.primitive_uv_sphere_add(radius=0.012, location=(0, 0, -0.2)); d = bpy.context.object
+        kol = bpy.data.objects["v_kol"]
+        for i in range(9):
+            bpy.ops.mesh.primitive_uv_sphere_add(radius=0.016, location=(0, 0, -0.2)); d = bpy.context.object
             d.scale = (1, 1, 1.4); d.data.materials.append(su_m); bpy.ops.object.shade_smooth(); dam.append(d)
         cam = ((0.42, -0.5, 0.12), (0, 0, -0.02), 55)
     else:
@@ -371,7 +392,7 @@ elif SAHNE in ("k4", "k5"):
         cam = ((0.38, -0.55, 0.05), (0, 0, -0.12), 45)
     if ANIM:
         for i, d in enumerate(dam):
-            f0 = 1 + int(i * ANIM / len(dam)); z0 = d.location.z
+            f0 = (4 + int(i * (ANIM - 16) / len(dam))) if SAHNE == "k4" else 1 + int(i * ANIM / len(dam)); z0 = d.location.z
             d.scale = (0.01, 0.01, 0.01); d.keyframe_insert("scale", frame=1); d.keyframe_insert("scale", frame=max(f0, 1))
             d.location.z = z0; d.keyframe_insert("location", frame=max(f0, 1))
             d.scale = (1, 1, 1.4); d.keyframe_insert("scale", frame=f0 + 6)
@@ -379,11 +400,21 @@ elif SAHNE in ("k4", "k5"):
             d.location.z = z0 - 0.42; d.keyframe_insert("location", frame=f0 + 14)
             d.scale = (0.01, 0.01, 0.01); d.keyframe_insert("scale", frame=f0 + 15)
         if SAHNE == "k4":
-            ty.keyframe_insert("location", frame=1); ty.location.z = 0.03; ty.keyframe_insert("location", frame=6)
+            ty.keyframe_insert("location", frame=1); ty.location.z = 0.03; ty.keyframe_insert("location", frame=5)
+            kol.keyframe_insert("location", frame=1); kol.location.z += 0.03; kol.keyframe_insert("location", frame=5)  # kırmızı başlık kalkar
     else:
         for i, d in enumerate(dam): d.location.z -= 0.06 * i; d.scale = (1, 1, 1.4) if i < 3 else (0.01,) * 3
     isik((0.8, -0.8, 0.6), (0, 0, 0), 45, 1.0, (1.0, 0.9, 0.8)); isik((-0.8, -0.4, 0.2), (0, 0, 0), 20, 1.2, (0.5, 0.65, 1.0))
     kamera(*cam, 5.0)
+
+if SAHNE == "k7":
+    # manometre yakın plan: ibre yeşil bölgeden kırmızıya iner (rakam yok)
+    kutu("panel7", (0, 0.02, 0), (0.6, 0.03, 0.36), beyaz, 0.01)
+    piv = manometre((0, 0.0, 0.0), 0.09, 20)
+    if ANIM:
+        piv.keyframe_insert("rotation_euler", frame=1); piv.rotation_euler = (0, math.radians(-105), 0); piv.keyframe_insert("rotation_euler", frame=ANIM)
+    isik((0.5, -0.8, 0.5), (0, 0, 0), 30, 1.0, (1.0, 0.92, 0.85)); isik((-0.6, -0.5, -0.2), (0, 0, 0), 12, 1.2, (0.6, 0.7, 1.0))
+    kamera((0.1, -0.42, 0.06), (0, 0, 0), 50, 8.0)
 
 sc.render.engine = "CYCLES"; sc.cycles.samples = ORNEK; sc.cycles.use_denoising = True
 sc.cycles.max_bounces = 12; sc.cycles.transmission_bounces = 12; sc.cycles.transparent_max_bounces = 16
