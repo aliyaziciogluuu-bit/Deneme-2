@@ -250,3 +250,6 @@ Kanal sahibi: "kanal kuralına kaydet ve hepsini yapmaya başla". Ayrıntı: `.c
 - Sıklık: haftada 3 Zack; son 6 Zack izlemeye devam ≥%55 ve 3 gün ortanca ≥1.500 görüntüleme → günde 1 (≈135 $/ay).
 - Her 10 Zack'te karne; ayda bir derleme.
 - Ayrı Karamel kanalı, Avlu Sakın serisi istikrarlı 1.500+ alana dek ertelendi.
+
+## 08.12.2026 08:52 – 90 günlük plan kararı (strateji oturumu)
+Aralık haftada 4 Shorts, Ocak'tan sonra günde 1 + aylık derleme; Avlu ≈150 $/ay; Karamel kanalı 1.000 aboneye kadar ertelendi. Hedef 8 Mart 2027: 5.000 abone, 28 günde 1 Mn izlenme. Ayrıntı: zack_tarzi.md "90 günlük plan". Açık soru: yayın saati 16:00 mı 18:00–20:00 mı.

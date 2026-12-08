@@ -194,3 +194,12 @@ Kaynak: "YouTube kanalları stratejisi" oturumu raporu (https://claude.ai/artifa
 6. **Aylık derleme:** her ay bir uzun Shorts derlemesi (büyüme fikri 2) — yeni üretim yok, izlenme saati.
 7. **Karamel kanalı ertelendi:** Avlu "Sakın" serisi 3 günde istikrarlı 1.500+ görüntüleme almadan ayrı Karamel kanalı açılmaz.
 8. **Beluga notu:** Beluga'da abone artışı 0 (format yoruluyor) → Beluga katmanı korunur ama tek başına büyütülmez; ses yoğunluğu ilk kareyi kurtarmaz.
+
+## 90 günlük plan (08.12.2026 08:52, kanal sahibi strateji oturumunda onayladı; doc "4 Kanal: Alanında 1 Numara Planı")
+- Sıklık: Aralık haftada 4 Shorts; Ocak'tan sonra günde 1 Shorts + ayda bir 8–10 dk Shorts derlemesi. (Önceki "haftada 3 + sıklık merdiveni" kuralının yerini alır; merdiven eşikleri artık takip eşiği olarak kalır.)
+- Bütçe: Avlu ≈150 $/ay (video başına ≈5 $), toplam plan ≈215 $/ay, Replicate ortak hesap. Her harcamadan önce maliyet söylenip onay alınmaya devam.
+- Karamel kedi kanalı: Avlu 1.000 aboneyi geçene kadar ertelendi; hazırlık dosyaları silinmez, arşivde kalır.
+- Hedefler (8 Mart 2027): 5.000 abone, 28 günde 1 Mn izlenme. Ara taşlar: 15 Ara "Sakın …!" seri adı + kapak şablonu; 31 Ara haftada 4 düzeni + ilk derleme; 15 Oca 1.000 abone; 31 Oca günde 1 Shorts ve 28 günde 300 B; 28 Şub 700 B.
+- Kalıp: ilk karede olay; 2. cümle "Çoğu kişi… Ama…"; "çünkü" tek cümle + tek iç kesit; başlık 5–6 kelime + tek emoji; her 5 videonun en çok 2'si aynı kalıp.
+- Yayın saati planda 18:00–20:00. Mevcut kural 16:00 (kedi dili verisi). Kanal sahibine soruldu; karar gelene kadar planlı videolar 16:00'da kalır.
+- Takip eşiği: 3 video üst üste izlemeye devam %45 altı → kalıp/ilk kare değişir; haftalık 28 günlük izlenme kilometre taşının %50 altındaysa kanal sahibine bildir.
