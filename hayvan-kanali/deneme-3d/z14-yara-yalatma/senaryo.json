@@ -62,7 +62,7 @@
     },
     {
      "yazi": "Köpek suçlu değil; ağzında yaşayan bakteriler yaraya sorun çıkarabilir.",
-     "kelime": 10,
+     "kelime": 9,
      "dayanak": "CDC 'About Capnocytophaga' (AÇILDI 08.12.2026): 'Many kinds of bacteria are found in the mouths of dogs and cats. One common group of bacteria are called Capnocytophaga.' 'Capnocytophaga bacteria are commonly found in the mouths of dogs and cats.' 'Yara temizlenir sanırsın' kaynaksız çerçeve (yaygın inanış), bilgi iddiası değil; konu avcısı notu: 'köpek tükürüğü iyileştirir' inancı yaygın (konu_adaylari.md). 'birçok' CDC 'many' karşılığı. | 08.12.2026 15:50 patron: z13 ile aynı 'sanırsın; ama' kalıbı kaldırıldı (çeşitlilik kuralı), mit çerçevesi 'diye bilinir; oysa'. | 08.12.2026 15:52 bilgi kontrolü tur 1 ONAY önerisi uygulandı. | 08.12.2026 16:45 metin editörü RET düzeltmesi: iskelet süreç, 2. cümle 'sonucu söyle nedeni sakla', ara kanca 'Asıl sorun şu:', c1 kapağı tekrar etmez, çekince yalnız c1'de 'nadiren'. | 08.12.2026 16:48 bilgi kontrolü tur 2 RET önerisi (kaynaksız dışlama yok; 'bulunabilir' çekincesi).",
      "sahne": "a çekim: Necmi'nin dizine bakıp 'iyidir' diye gülümseyen yüzü; Karamel yanında oturur. | b çekim: 3D eğitim modeli tarzı, yazısız: köpek ağzı/dişleri makro, düz arka plan, küçük renkli bakteri benzeri noktalar; durağan görsel + yavaş yakınlaşma.",
      "grafik": {
