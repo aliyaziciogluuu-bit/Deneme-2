@@ -105,6 +105,56 @@
    "ad": "u9",
    "oran": "16:9",
    "bas": null
+  },
+  {
+   "ad": "kp_pompa",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "kp_plaka",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "kp_vana",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "kp_brulor",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "kp_esanjor",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "kp_tank",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "kp_fan",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "kp_cubuk",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "kp_gazvana",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "kp_purjor",
+   "oran": "16:9",
+   "bas": null
   }
  ]
 }
