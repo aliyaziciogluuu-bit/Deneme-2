@@ -76,4 +76,10 @@ Kaynak: büyük kanal analizi (Animagraffs, Engineering Mindset, Branch Educatio
      - üretici kullanım kılavuzu
      - kesit fotoğrafları ve patent çizimleri (parça biçimi ve yerleşimi için)
      Modeldeki her parça bu kaynaklara dayanır. Tamir tarifi yasağı aynen geçerlidir.
+     - **Araştırma özeti dosyası:** `videolar/<klasör>/arastirma_ozeti.md`. İçeriği:
+       - parçalar ve çalışma sırası
+       - kaynaklar (patent numarası, kılavuz, bağlantı)
+       - "ders kitabı şemalarındaki yaygın hatalar"
+       Özet hazır olmadan modele başlanmaz.
+     - **Teknisyen forumları:** yalnız çalışma ilkesini doğrulamak için kullanılır. Videoya iddia olarak birincil kaynak girer. Tamir tarifi alınmaz.
    - (d) **EEVEE denemesi:** GPU'suz bulutta EEVEE yazılımla çalışır, büyük olasılıkla yavaş ya da kalitesiz olur. Bir sahnede Cycles ile karşılaştırılır. Uygunsa ara sahnelerde EEVEE, kahraman karelerde Cycles kullanılır. Sonuç dersler.md dosyasına yazılır.
