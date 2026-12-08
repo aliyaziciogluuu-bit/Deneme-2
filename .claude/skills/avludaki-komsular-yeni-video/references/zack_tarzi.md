@@ -203,3 +203,14 @@ Kaynak: "YouTube kanalları stratejisi" oturumu raporu (https://claude.ai/artifa
 - Kalıp: ilk karede olay; 2. cümle "Çoğu kişi… Ama…"; "çünkü" tek cümle + tek iç kesit; başlık 5–6 kelime + tek emoji; her 5 videonun en çok 2'si aynı kalıp.
 - Yayın saati: 08.12.2026 09:10 kanal sahibi kararı — yeni Shorts 18:00 (aynı saatte uzun video varsa 20:00); önceden planlananlar 16:00da kalır.
 - Takip eşiği: 3 video üst üste izlemeye devam %45 altı → kalıp/ilk kare değişir; haftalık 28 günlük izlenme kilometre taşının %50 altındaysa kanal sahibine bildir.
+
+## Rakip yöntemleri kontrol listesi — eksik kalan maddeler (08.12.2026 21:42, "YouTube kanalları stratejisi" oturumu; kanal sahibi 8 Ara: "rakiplerin en iyi videolarının yöntemlerini entegre edelim") — ZORUNLU
+Listenin geri kalanı yukarıda zaten var (konu kovası, ilk kare kapısı, 2. cümle ve ara kanca dönüşü, "çünkü" tek cümle + iç kesit, süre, döngü, başlık, Sakın serisi + Necmi, 18:00–20:00). Yalnız eksikler:
+1. **1. cümle izleyiciye:** c1 "sen" hitabıyla ya da izleyicinin yaptığı eylemle kurulur ("Köpeğin yaranı yalarsa…", "Suyu fazla ısıtırsan…"). "Bunu biliyor muydun?" türü açılış yok.
+2. **Kapak kartı yok:** kanca yazısı ayrı bir kart/ekran değildir; olay ya da sonuç karesinin ÜSTÜNE biner (İlk kare kapısı).
+3. **Tempo ölçüsü:** anlatım saniyede 2,2–2,9 kelime (son kontrol çıktısındaki kelime / süre ile metin editörü ölçer); her cümlede ekranda yeni bir aşama; kamera ya da nesne her 1–2 sn'de hareket eder (durağan çekim yakınlaşmalı, iki durağan üst üste yok).
+4. **Kapanışta sözlü abone çağrısı yok;** video en büyük sonuçta/güvenlik cümlesinde kesilir, son kare ilk kareye döner.
+5. **Başlık verisi:** "…rsa/…rsan Ne Olur?" kalıbı rakip kanal ortancasının ≈2,8 katı; düz "Neden/Nasıl" başlıklar ortancanın altında → başlık 5–6 kelime + sonda tek emoji, eylem + sonuç sorusu tercih edilir ("Ne olur" da 5 videoda en çok 2 kez, çeşitlilik kuralı).
+6. **Kopya yok:** rakibin metni, karakteri, sahnesi, kurgusu birebir kullanılmaz; yalnız yöntem alınır. Her iddia kendi kaynağına dayanır (kaynak_eslesme.md).
+Not (çakışma çözümü): "2. cümle Çoğu kişi… Ama…" ve "Neden mi?" varsayılan kalıplardır ama **art arda iki videoda aynısı kullanılmaz** (Politika ve çeşitlilik + 08.12.2026 z14 metin editörü RET'i). Süre: 18–31 sn izinli aralık, varsayılan 22–26 sn.
+Denetim: senarist taslakta, metin editörü RET gerekçesi olarak, görsel denetçi ilk kare ve hareket maddeleri için bu bölümü kullanır.
