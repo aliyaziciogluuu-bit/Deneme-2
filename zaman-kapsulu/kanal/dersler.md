@@ -74,3 +74,4 @@ YPP: 1 Şub 2027 sonrası yeni başvurular 1.000 abone + 8.000 saat/365 gün ya 
 - Eksi: 720p (1,5× büyütme, saçta hafif yumuşama), ≈0,90 $/klip (Kling 0,35 $); film şeridi "kameraya akan ışıklı bant"a dönüştü.
 - Denetçi puanı 6/10. Öneri: yalnız kanca çekiminde Seedance, gerisi Kling (video başı +0,55 $). Tek klip testi; karar kanal sahibinin.
 - (08.12.2026 22:30) Kanal sahibi kararı: yeni videolarda yalnız kanca klibi Seedance 2.0 (araclar/seedance_klip.py), gerisi Kling. ZK1–ZK7 olduğu gibi kalır.
+- (09.12.2026 01:02) Kanca puntosu ile ilk çekim kırpmasını baştan birlikte seç: yüz yakın plansa senaryoya "kanca_punto" ≤125–150 ve ilk alt çekimde kz ≥1,25 ky≈0,03; kancanın görünür olduğu 0–1,9 sn'de yakın vuruş yok, yüzsüz ara plan. Kapak = video kare 0.
