@@ -46,7 +46,7 @@
    ]
   },
   {
-   "ad": "Kapağın altında",
+   "ad": "Kombinin parçaları",
    "cumleler": [
     {
      "yazi": "Kombi iki işi tek kutuda yapar: evi ısıtır ve sıcak su verir.",
@@ -230,7 +230,7 @@
    ]
   },
   {
-   "ad": "Yoğuşma",
+   "ad": "Yoğuşmalı kombi nedir?",
    "cumleler": [
     {
      "yazi": "Bazı kombilerde bir ince hesap daha var.",
@@ -312,7 +312,7 @@
    ]
   },
   {
-   "ad": "Üç tanıdık sorun",
+   "ad": "Petek soğuk, basınç düşük, kombi duruyor",
    "cumleler": [
     {
      "yazi": "Gelelim üç tanıdık şikâyete. Tamir değil, nedenlerini göreceğiz.",
@@ -442,7 +442,7 @@
    ]
   },
   {
-   "ad": "Güvenlik",
+   "ad": "Güvenlik ve karbonmonoksit",
    "cumleler": [
     {
      "yazi": "Kombine düzenli olarak yetkili servis bakımı yaptır.",
@@ -513,11 +513,11 @@
    "KOMBİNİN",
    "İÇİ"
   ],
-  "kucuk": "Suyun yolu 3D kesitte",
+  "kucuk": "Alev ve su aynı kutuda",
   "konum": "sag"
  },
  "iskelet": "a — süreç (uzun video): kanca (gündelik an) → harita → ısıtma yolu → sıcak su → yoğuşma → basınç → üç sorun (neden, tamir yok) → tasarruf (çekinceli, rakamsız) → güvenlik → kapanış. Aynı kombi modeli (kombi_sahne.py).",
- "aciklama": "Kombi nasıl çalışır? Duvardaki beyaz kutunun 3D kesitini aldık ve suyun yolunu baştan sona izledik. 🔥\nÖnceki video: Kombi basıncı neden düşer?\n\nBu videoda: termostat ısı isteyince ne olur, alev nasıl yanar ve neden söner, su peteklere nasıl gider, sıcak su nasıl ısınır, yoğuşmalı kombi ne yapar, basıncı kim dengeler; petek üstünün soğuk kalması, basınç düşmesi ve soğukta kombinin durması gibi tanıdık sorunların nedenleri; kaynaklı tasarruf ipuçları ve güvenlik.\n\nKombinin içini açma; arıza ve basınç sorunlarında yetkili servise danış, ayarlar için cihazının kılavuzuna bak.\nKarbonmonoksit renksiz ve kokusuzdur: evde dedektör bulundur, kombine düzenli yetkili servis bakımı yaptır. Şüphede cihazı kullanma, dışarı çık, yardım iste.\n\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇\n",
+ "aciklama": "Kombi nasıl çalışır? Duvardaki beyaz kutunun 3D kesitini aldık ve suyun yolunu baştan sona izledik. 🔥\nÖnceki video: Kombi basıncı neden düşer?\n\nBu videoda: termostat ısı isteyince ne olur, alev nasıl yanar ve neden söner, su peteklere nasıl gider, sıcak su nasıl ısınır, yoğuşmalı kombi ne yapar, basıncı kim dengeler; petek üstünün soğuk kalması, basınç düşmesi ve soğukta kombinin durması gibi tanıdık sorunların nedenleri; kaynaklı tasarruf ipuçları ve güvenlik.\n\nKombinin içini açma; arıza ve basınç sorunlarında yetkili servise danış, ayarlar için cihazının kılavuzuna bak.\nKarbonmonoksit renksiz ve kokusuzdur: evde dedektör bulundur, kombine düzenli yetkili servis bakımı yaptır. Şüphede cihazı kullanma, dışarı çık, yardım iste.\n\nSıradaki hangi aletin içini kesitle gösterelim? Yorumlara yaz 👇\n",
  "sabit_yorum": "Senin kombin en çok hangi sorunu çıkarıyor? 👇",
  "etiketler": [
   "kombi nasıl çalışır",
@@ -545,7 +545,7 @@
   "Wikipedia, \"Plate heat exchanger\": https://en.wikipedia.org/wiki/Plate_heat_exchanger",
   "Wikipedia, \"Thermostat\": https://en.wikipedia.org/wiki/Thermostat",
   "Carbon monoxide poisoning basics (CDC): https://www.cdc.gov/carbon-monoxide/about/index.html",
-  "Wikipedia, \"Tankless water heating\" (Combi boiler): https://en.wikipedia.org/wiki/Combi_boiler",
+  "Wikipedia, \"Combi boiler\": https://en.wikipedia.org/wiki/Combi_boiler",
   "Wikipedia, \"Relief valve\": https://en.wikipedia.org/wiki/Relief_valve",
   "Wikipedia, \"Flame supervision device\": https://en.wikipedia.org/wiki/Flame_supervision_device",
   "Wikipedia, \"Flame rectification\": https://en.wikipedia.org/wiki/Flame_rectification",
@@ -554,18 +554,20 @@
   "Wikipedia, \"Fouling\": https://en.wikipedia.org/wiki/Fouling"
  ],
  "kaynak_klasoru": "../em4-kombi-basinc/kaynaklar (ortak arşiv)",
- "kapak_alternatif": [
-  [
-   "KOMBİNİN",
-   "İÇİ"
-  ],
-  [
-   "İÇİNDE",
-   "NE VAR?"
-  ],
-  [
-   "SUYUN",
-   "YOLU"
-  ]
+ "kapak_alternatifler": [
+  {
+   "buyuk": [
+    "İÇİNDE",
+    "NE VAR?"
+   ],
+   "kucuk": "Kombi 3D kesit"
+  },
+  {
+   "buyuk": [
+    "SUYUN",
+    "YOLU"
+   ],
+   "kucuk": "Kombiden peteğe"
+  }
  ]
 }
