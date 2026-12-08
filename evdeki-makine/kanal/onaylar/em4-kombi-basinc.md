@@ -6,3 +6,4 @@
 - Tur 2: bilgi kontrol ONAY (koşullu: açıklamadan kaynaksız 'sızıntı yavaş…' çıkarıldı, 'Asıl cevap' → 'Bir cevap'; ikisi uygulandı).
 - Tur 2: metin editörü ONAY (öneriler uygulandı: 'Önce içine bakalım', 'Sebebini'; 'Asıl' → bilgi kontrol gereği 'Bir cevap').
 - Seslendirme (7 Ara): 'Basınç çok artarsa' 5 denemede 'Basın' tanındı (ç-ç kaynaşması) → 'Basınç fazla yükselirse' (aynı anlam; 1. denemede fark 0). 'Cevaplardan biri şu' metin editörü önerisi. atempo 1,10.
+- Kalite kontrol tur 1: ONAY (ses 8, görsel 8, teknik 9). Açıklama 'fazla yükselirse' ile eşitlendi.
