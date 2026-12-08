@@ -67,7 +67,15 @@ def boru(ad, noktalar, r, mat):
     o = bpy.data.objects.new(ad, cu); sc.collection.objects.link(o); o.data.materials.append(mat); return o
 
 
+YATAY = W > H   # uzun video (16:9): sahne başına yatay kadraj
+YATAY_KAM = {"k1": ((0.55, -2.7, 1.38), (0.38, -0.1, 1.3), 26), "k1b": ((0.3, -1.2, 1.55), (KX, KY, KZ), 30),
+             "k2": ((0.6, -3.1, 1.12), (0.42, -0.05, 1.06), 24), "k6": ((0.6, -2.5, 1.42), (0.3, KY, 1.36), 28)}
+
+
 def kamera(kp, hp, lens, f=None):
+    if YATAY:
+        if SAHNE in YATAY_KAM: kp, hp, lens = YATAY_KAM[SAHNE]
+        else: lens = lens * 0.72   # ayrıntı çekimleri: yatayda biraz geniş
     bpy.ops.object.empty_add(location=hp); hd = bpy.context.object
     bpy.ops.object.camera_add(location=kp); k = bpy.context.object; sc.camera = k
     k.constraints.new("TRACK_TO").target = hd; k.data.lens = lens
@@ -266,8 +274,8 @@ if SAHNE in ("k1", "k1b", "k2", "k6"):
     if SAHNE == "k1":
         k, hd = kamera((0.45, -1.9, 1.3), (0.12, -0.1, 1.72), 32, 5.6)
         if ANIM:
-            k.location = (0.45, -1.9, 1.3); k.keyframe_insert("location", frame=1)
-            k.location = (0.32, -1.4, 1.35); k.keyframe_insert("location", frame=ANIM)
+            k0 = Vector(k.location); hdv = Vector(hd.location)
+            k.keyframe_insert("location", frame=1); k.location = k0 + (hdv - k0) * 0.28; k.keyframe_insert("location", frame=ANIM)
     elif SAHNE == "k1b":
         kamera((0.32, -0.95, 1.45), (KX, KY, KZ - 0.02), 40, 4.0)
     elif SAHNE == "k2":
