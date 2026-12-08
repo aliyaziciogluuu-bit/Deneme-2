@@ -58,6 +58,20 @@
        "t": 0.15,
        "db": -23,
        "sure": 0.6
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 1.25,
+       "db": -23,
+       "sure": 0.4,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/deklansor.mp3",
+       "t": 2.49,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
       }
      ]
     }
@@ -76,6 +90,20 @@
        "t": 0.1,
        "db": -22,
        "sure": 0.5
+      },
+      {
+       "ad": "freesound/cizik.mp3",
+       "t": 1.0,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 2.15,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
       }
      ]
     },
@@ -89,6 +117,13 @@
        "t": 1.6,
        "db": -25,
        "sure": 1.4
+      },
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 2.67,
+       "db": -23,
+       "sure": 0.6,
+       "beluga": true
       }
      ]
     }
@@ -107,6 +142,20 @@
        "t": 0.3,
        "db": -24,
        "sure": 1.5
+      },
+      {
+       "ad": "freesound/kagit_hisirti.mp3",
+       "t": 0.88,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 1.91,
+       "db": -23,
+       "sure": 0.4,
+       "beluga": true
       }
      ]
     },
@@ -120,6 +169,20 @@
        "t": 0.1,
        "db": -22,
        "sure": 0.8
+      },
+      {
+       "ad": "freesound/deklansor.mp3",
+       "t": 0.96,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/cizik.mp3",
+       "t": 2.08,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
       }
      ]
     }
@@ -138,6 +201,20 @@
        "t": 3.0,
        "db": -22,
        "sure": 1.0
+      },
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 1.05,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 2.24,
+       "db": -23,
+       "sure": 0.6,
+       "beluga": true
       }
      ]
     }

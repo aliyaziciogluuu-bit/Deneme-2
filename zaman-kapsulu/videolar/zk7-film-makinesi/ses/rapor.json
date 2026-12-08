@@ -8,10 +8,11 @@
  },
  "001": {
   "yazi": "Üstelik çektiğin kareleri, banyo edilene kadar hiç göremezsin.",
-  "duyulan": "İstelik çektiğin kareleri banyo edilene kadar hiç göremezsin.",
-  "hata": 1,
-  "sure": 3.52,
-  "uygun": true
+  "duyulan": "Üstelik çektiğin kareleri banyo edilene kadar hiç göremezsin.",
+  "hata": 0,
+  "sure": 3.82,
+  "uygun": true,
+  "tek_basina": true
  },
  "002": {
   "yazi": "Yıl doksan dört; film ışıkta kararır, o yüzden çoğu zaman geri sarılır.",
