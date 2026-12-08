@@ -36,12 +36,13 @@
   "karamelinmaceralari",
   "shorts"
  ],
- "aciklama": "Köpeğin yaladığı yaraya mikrop girer mi?\nSıradaki merak: Fare Pisliğini Sakın Süpürme! 🐭\n\nKöpeklerin ve kedilerin ağzında birçok bakteri yaşar; Capnocytophaga bunlardan biridir. Amerika Hastalık Kontrol ve Önleme Merkezleri (CDC), bu bakterinin ısırık ya da tükürüğün açık yaraya girmesiyle hastalık yapabildiğini, ama köpek ve kedilerle temas eden çoğu insanın hastalanmadığını yazıyor. Enfeksiyon nadirdir; bağışıklığı zayıf olanlarda ya da dalağı olmayanlarda ağır seyredebilir. CDC, hekime başvurmayı öneriyor.\n\nBu video bilgi amaçlıdır; sağlık tavsiyesi değildir. Köpeğini sevmen sorun değil; yaran varsa ya da yara kızarır, şişer, ateş çıkarsa hekime ya da bir sağlık kuruluşuna başvur.\n\nKöpeği olan bir arkadaşına gönder 🐶\n\nBitiş ekranı: sıradaki video\n\n#shorts #köpek #sakın #bilim #ilginçbilgiler #karamelinmaceralari #avludakikomşular",
+ "aciklama": "Köpeğin yaladığı yaraya mikrop girer mi?\nSıradaki merak: Fare Pisliğini Sakın Süpürme! 🐭\n\nKöpeklerin ve kedilerin ağzında birçok bakteri yaşar; Capnocytophaga bunlardan biridir. Amerika Hastalık Kontrol ve Önleme Merkezleri (CDC), bu bakterinin ısırık ya da tükürüğün açık yaraya girmesiyle hastalık yapabildiğini, ama köpek ve kedilerle temas eden çoğu insanın hastalanmadığını yazıyor. Enfeksiyon nadirdir; bağışıklığı zayıf olanlarda ya da dalağı olmayanlarda ağır seyredebilir. CDC, köpek ya da kedi tarafından ısırılan kişinin hemen hekime başvurmasını öneriyor.\n\nBu video bilgi amaçlıdır; sağlık tavsiyesi değildir. Köpeğini sevmen sorun değil; yaran kötüleşir ya da ateşin çıkarsa hekime ya da bir sağlık kuruluşuna başvur.\n\nKöpeği olan bir arkadaşına gönder 🐶\n\nBitiş ekranı: sıradaki video\n\n#shorts #köpek #sakın #bilim #ilginçbilgiler #karamelinmaceralari #avludakikomşular",
  "kaynaklar": [
   "U.S. CDC. \"About Capnocytophaga\", 26 Ağu 2025: https://www.cdc.gov/capnocytophaga/about/index.html",
-  "U.S. CDC. \"Clinical Overview of Capnocytophaga\" (sağlık çalışanları sayfası): https://www.cdc.gov/capnocytophaga/hcp/clinical-overview/index.html"
+  "U.S. CDC. \"Clinical Overview of Capnocytophaga\" (sağlık çalışanları sayfası): https://www.cdc.gov/capnocytophaga/hcp/clinical-overview/index.html",
+  "NHS. \"Animal and human bites\" (belirtiler: kızarıklık, şişlik, yüksek ateş): https://www.nhs.uk/conditions/animal-and-human-bites/"
  ],
- "sabit_yorum": "Köpeğin yarana yaklaşırsa yalatır mısın? Evet ya da hayır yaz 🐶 Enfeksiyon nadirdir, çoğu insan hastalanmaz; bu video sağlık tavsiyesi değildir. Yaran kızarır, şişer ya da ateşin olursa hekime ya da bir sağlık kuruluşuna başvur.",
+ "sabit_yorum": "Köpeğin yarana yaklaşırsa yalatır mısın? Evet ya da hayır yaz 🐶 Enfeksiyon nadirdir, çoğu insan hastalanmaz; bu video sağlık tavsiyesi değildir. Yaran kötüleşir ya da ateşin çıkarsa hekime ya da bir sağlık kuruluşuna başvur.",
  "sahneler": [
   {
    "ad": "Köpek ve yara",
@@ -61,9 +62,9 @@
      ]
     },
     {
-     "yazi": "Köpek tükürüğü yarayı iyileştirir diye bilinir; oysa ağzında birçok bakteri yaşar.",
-     "kelime": 12,
-     "dayanak": "CDC 'About Capnocytophaga' (AÇILDI 08.12.2026): 'Many kinds of bacteria are found in the mouths of dogs and cats. One common group of bacteria are called Capnocytophaga.' 'Capnocytophaga bacteria are commonly found in the mouths of dogs and cats.' 'Yara temizlenir sanırsın' kaynaksız çerçeve (yaygın inanış), bilgi iddiası değil; konu avcısı notu: 'köpek tükürüğü iyileştirir' inancı yaygın (konu_adaylari.md). 'birçok' CDC 'many' karşılığı. | 08.12.2026 15:50 patron: z13 ile aynı 'sanırsın; ama' kalıbı kaldırıldı (çeşitlilik kuralı), mit çerçevesi 'diye bilinir; oysa'.",
+     "yazi": "Köpek tükürüğü yarayı iyileştirir sanılır; oysa ağzında birçok bakteri yaşar.",
+     "kelime": 11,
+     "dayanak": "CDC 'About Capnocytophaga' (AÇILDI 08.12.2026): 'Many kinds of bacteria are found in the mouths of dogs and cats. One common group of bacteria are called Capnocytophaga.' 'Capnocytophaga bacteria are commonly found in the mouths of dogs and cats.' 'Yara temizlenir sanırsın' kaynaksız çerçeve (yaygın inanış), bilgi iddiası değil; konu avcısı notu: 'köpek tükürüğü iyileştirir' inancı yaygın (konu_adaylari.md). 'birçok' CDC 'many' karşılığı. | 08.12.2026 15:50 patron: z13 ile aynı 'sanırsın; ama' kalıbı kaldırıldı (çeşitlilik kuralı), mit çerçevesi 'diye bilinir; oysa'. | 08.12.2026 15:52 bilgi kontrolü tur 1 ONAY önerisi uygulandı.",
      "sahne": "a çekim: Necmi'nin dizine bakıp 'iyidir' diye gülümseyen yüzü; Karamel yanında oturur. | b çekim: 3D eğitim modeli tarzı, yazısız: köpek ağzı/dişleri makro, düz arka plan, küçük renkli bakteri benzeri noktalar; durağan görsel + yavaş yakınlaşma.",
      "grafik": {
       "metin": "AĞIZDA BAKTERİ",
@@ -75,9 +76,9 @@
      "sfx": []
     },
     {
-     "yazi": "Çoğu insan hastalanmaz; enfeksiyon nadirdir.",
-     "kelime": 5,
-     "dayanak": "CDC 'About Capnocytophaga' (AÇILDI 08.12.2026): 'Capnocytophaga bacteria can cause a rare but potentially serious infection.' 'Most people who have contact with a dog or cat do not become sick.' 'Most dog or cat bites do not lead to a Capnocytophaga infection or any illness.' CDC klinik özet (AÇILDI 08.12.2026): 'Capnocytophaga is a rare opportunistic infection'. Mini cevap (20 sn içinde), panik yok.",
+     "yazi": "Çoğu insan hastalanmaz; bu enfeksiyon nadirdir.",
+     "kelime": 6,
+     "dayanak": "CDC 'About Capnocytophaga' (AÇILDI 08.12.2026): 'Capnocytophaga bacteria can cause a rare but potentially serious infection.' 'Most people who have contact with a dog or cat do not become sick.' 'Most dog or cat bites do not lead to a Capnocytophaga infection or any illness.' CDC klinik özet (AÇILDI 08.12.2026): 'Capnocytophaga is a rare opportunistic infection'. Mini cevap (20 sn içinde), panik yok. | 08.12.2026 15:52 bilgi kontrolü tur 1 ONAY önerisi uygulandı.",
      "sahne": "a çekim: Karamel kuyruğunu sallayarak Necmi'ye bakar, mutlu ve sakin; Necmi gülümser. | b çekim: Karamel başını yana eğer (merak).",
      "sfx": [
       {
@@ -117,9 +118,9 @@
      "sfx": []
     },
     {
-     "yazi": "Yara kızarır, şişer ya da ateş çıkarsa hekime git.",
-     "kelime": 9,
-     "dayanak": "Genel güvenlik cümlesi, tıbbi hüküm ve ev tedavisi yok. CDC 'About Capnocytophaga' (AÇILDI 08.12.2026), Signs and symptoms: 'Redness, swelling, draining pus, or pain at the bite area'; 'Fever'; 'contact a healthcare provider immediately'. Not: CDC belirtileri ısırık bağlamında sayar; cümle yalnız genel 'hekime git' yönlendirmesidir (kaynak kontrolü: çekince korunur). Kurum adı, telefon yok.",
+     "yazi": "Yara kötüleşir ya da ateş çıkarsa hekime git.",
+     "kelime": 8,
+     "dayanak": "Genel güvenlik cümlesi, tıbbi hüküm ve ev tedavisi yok. CDC 'About Capnocytophaga' (AÇILDI 08.12.2026), Signs and symptoms: 'Redness, swelling, draining pus, or pain at the bite area'; 'Fever'; 'contact a healthcare provider immediately'. Not: CDC belirtileri ısırık bağlamında sayar; cümle yalnız genel 'hekime git' yönlendirmesidir (kaynak kontrolü: çekince korunur). Kurum adı, telefon yok. | 08.12.2026 15:52 bilgi kontrolü tur 1 ONAY önerisi uygulandı. Isırık bağlamındaki belirti listesi yerine ortak ifade (CDC + NHS).",
      "sahne": "a çekim: Necmi dizindeki sıyrığa bakıp sakin başını sallar (zarar yok), Karamel yanında. | b çekim: sade düz fonda kapalı temiz diz, kimse yaralı değil.",
      "grafik": {
       "metin": "HEKİME GİT",

@@ -2,3 +2,4 @@
 
 - 08.12.2026 15:47 senaryo (senarist): 7 cümle, 53 kelime, metin_kontrol 0 HATA. Kaynak: CDC iki sayfa (açıldı); PMC7950179 reCAPTCHA (kullanılmadı), theconversation ağ dışı.
 - 08.12.2026 15:50 patron: c2 ve c4 z13 ile aynı kalıptaydı (sanırsın; ama / Neden mi?) → "diye bilinir; oysa" ve "Peki nasıl?". metin_kontrol 0 HATA. Bilgi kontrolüne gönderildi.
+- 08.12.2026 15:49 bilgi kontrolü tur 1: **ONAY** (doğruluk 8, güvenlik 8). 15:52 önerileri uygulandı: c2 'sanılır', c3 'bu enfeksiyon', c6 'Yara kötüleşir ya da ateş çıkarsa hekime git.', açıklamada CDC ısırık cümlesi, NHS ikinci kaynak (arşivlendi). 52 kelime, metin_kontrol 0 HATA.
