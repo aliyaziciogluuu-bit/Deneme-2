@@ -1,0 +1,110 @@
+{
+ "not": "Blender: araclar/blender/kombi_sahne.py yatay (1920x1080 görsel, 1280x720 klip); k1–k7 + u1–u9",
+ "gorseller": [
+  {
+   "ad": "k1",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "k1b",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "k2",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "k3",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "k4",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "k5",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "k6",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "k7",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "u1",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "u2",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "u2b",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "u3",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "u3b",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "u4",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "u5",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "u5b",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "u6",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "u6b",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "u7",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "u8",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "u9",
+   "oran": "16:9",
+   "bas": null
+  }
+ ]
+}

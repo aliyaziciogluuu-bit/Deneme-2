@@ -187,5 +187,47 @@
   "hata": 1,
   "sure": 3.36,
   "uygun": true
+ },
+ "027": {
+  "yazi": "Şimdi banyoda sıcak suyu açalım.",
+  "duyulan": "Şimdi banyoda sıcak suyu açalım.",
+  "hata": 0,
+  "sure": 2.92,
+  "uygun": true
+ },
+ "028": {
+  "yazi": "Kombi ısıtmayı bir süre bırakır ve gücünü sıcak suya verir.",
+  "duyulan": "Kombi ısıtmayı bir süre bırakır ve gücünü sıcak suya verir.",
+  "hata": 0,
+  "sure": 3.78,
+  "uygun": true
+ },
+ "029": {
+  "yazi": "Bir vana, eşanjörden gelen sıcak suyu plakalı eşanjöre çevirir.",
+  "duyulan": "Bir vana eşanjörden gelen sıcak suyu plakalı eşanjöre çevirir.",
+  "hata": 0,
+  "sure": 4.3,
+  "uygun": true
+ },
+ "030": {
+  "yazi": "Şebekeden gelen soğuk su, plakaların öbür yanından geçer.",
+  "duyulan": "Şebeke'den gelen soğuk su, plakaların öbür yanından geçer.",
+  "hata": 0,
+  "sure": 3.32,
+  "uygun": true
+ },
+ "031": {
+  "yazi": "İki su birbirine karışmaz, aralarından yalnız ısı geçer.",
+  "duyulan": "İki su birbirine karışmaz, aralarından yalnız ısı geçer.",
+  "hata": 0,
+  "sure": 3.7,
+  "uygun": true
+ },
+ "032": {
+  "yazi": "Büyük bir depo gerekmez. Su, sen musluğu açınca ısınır.",
+  "duyulan": "Büyük bir depo gerekmez. Su, sen musluğu açınca ısınır.",
+  "hata": 0,
+  "sure": 3.5,
+  "uygun": true
  }
 }
