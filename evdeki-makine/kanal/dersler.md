@@ -89,3 +89,11 @@ Karamel/adam karakterleri ve insan yüzü tepkileri (yüzsüz, karaktersiz kanal
 - Odak dışındaki kameraya yakın nesneler (nem kabarcıkları, kar) ekranı beyaz lekeyle kaplar; kameradan ≥0,3 m uzak tut ya da kaldır.
 - Her büyük çizimden önce düşük çözünürlüklü deneme karesine kendim dikkatle bak; denetçiye giden hataları önce ben yakala (em3'te iki tur yeniden çizim bundan çıktı).
 - Arka planda uzun çizim: tek betik ≤2 sa; ikinci iş beklerken süre sayar → ikinciyi birincisi bitince başlat.
+
+## em4 dersleri (8 Ara)
+- Kesit modelinde her borunun iki ucu bir parçaya bağlı olmalı; kurulumdan sonra yakın kamerayla "açık uç" turu at. Akış noktaları borunun üstünden gitsin; durağan karede akış noktası koyma (havada disk gibi görünür).
+- Hareketli parçada (kalkan başlık, açılan kapak) gövdeye bağlı mil/menteşe/yay olsun.
+- Konu bir ölçüyse (basınç, sıcaklık) gösterge sahnesi senaryo aşamasında planlanır (rakamsız kadran, renkli bölge, ibre).
+- ç-ç kaynaşması ("Basınç çok") ses tanımada bozulur; 2 denemede tutmazsa eş anlamlıyla yeniden kur ("fazla yükselirse").
+- "Kaçak" kombi bağlamında gaz kaçağı çağrışımı yapar → su için "sızıntı". Kaynakta olmayan sıralama sözü ("asıl", "en sık") kullanma.
+- Detay sahnelerinde karanlık dünya metalleri siyah gösterir; dünya ışığını biraz aç, metalliği 0,6–0,7'ye indir.
