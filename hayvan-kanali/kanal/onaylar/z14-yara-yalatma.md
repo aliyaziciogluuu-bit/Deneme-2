@@ -17,3 +17,4 @@
 - 08.12.2026 17:05 kalite kontrol tur 2: **ONAY** (ses 8, görsel 8, teknik 9). 54/54 kelime, c7 'yaranı' 0,96; c5 altyazı tasmada; döngü dikişsiz. Not: yalama ve ding kelimenin son hecesine biniyor (çok kısık).
 - 08.12.2026 17:08 puan tur 1: **79,0 → DÜZELTME** (sınır 80). En zayıf: kanca 7, shorts 7.
 - 08.12.2026 17:15 puan düzeltme turu (bedava): c3 'Çoğu insan hastalanmaz; ama risk gerçek.' (metin editörünün kendi önerisi; çift çekince gitti), kapak YARAYA / MİKROP? (başlıkla ortak kelime yok), yalama t 3,42 ve ding t 2,30 (kelime sonrası). c3 yeniden seslendirildi (2. deneme fark 0; istemsiz large-v3 6/6). Video 22,6 sn, son kontrol BÜTÜN TESTLER GEÇTİ (0/52). Bilgi kontrolü (yalnız c3) ve metin editörüne yeniden puan için gönderildi.
+- 08.12.2026 17:12 bilgi kontrolü tur 4 (yalnız c3): **ONAY** (doğruluk 9, güvenlik 9). 'risk gerçek' = CDC 'rare but potentially serious'; korku dili yok; çekince zinciri yerinde.
