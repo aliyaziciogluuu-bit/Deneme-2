@@ -19,3 +19,13 @@ Uyarılar: s3b/s5b adam yüzü bandında (bas köpekten), s6b göz y 0,085 (kadr
 s1a: KABUL (ilk kare kapısı geçti)
 s3a: KABUL
 s7b: KABUL (döngü; sakinlik ince)
+
+# KLİP TARAMASI (08.12.2026 23:14, görsel denetçi; 0,3 sn şerit + şüpheli aralıklar 0,1–0,2 sn)
+s1a: KABUL (ilk saniyede irkilme + fişek ışığı; acı/panik yok)
+s2a: KABUL
+s3a: KABUL (ses dalgası halkaları c3 "çınlama" ile uyumlu; yarı dik kulak tutarlı)
+s4a: KABUL
+s5a: KABUL
+s6a: KABUL
+s7a: KABUL
+KARAR: ONAY

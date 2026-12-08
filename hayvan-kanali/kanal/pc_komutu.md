@@ -331,3 +331,5 @@ Başlamadan: "Yılan İneği Sağar mı? (Boş Kalan Memenin Şüphelileri)" lis
 ```
 
 ## TEK KOMUT (08.12.2026 22:40) — ONUNCU…ON BEŞİNCİ komutların yerine geçer: kanal/pc_tek_komut.md
+
+**08.12.2026 23:18 — TEK KOMUT UYGULANDI** (PC Claude raporu): 6 video planlandı ve doğrulandı; Sakın! listesi 6 video; yılan–inek işleri tamam. Ayrıntı: shorts_plani.md 23:18 notu.
