@@ -19,6 +19,8 @@ McGill = https://www.mcgill.ca/oss/article/you-asked/can-coffee-really-explode-m
 | 6 | Su fışkırıp yaktıysa hekime ya da sağlık kuruluşuna git. | FDA | "serious skin burns or scalding injuries around people's hands and faces as a result of hot water erupting out of a cup" | açıldı; genel güvenlik cümlesi, tıbbi hüküm yok |
 | 7 | Necmi bu kez kaşık koydu; Karamel rahatladı. | – | karakter eylemi | – |
 
+> Not (08.12.2026 11:49): yukarıdaki tablodaki c1, c2, c4, c5, c7 ve kapak satırları aşağıdaki tabloyla YERİNE GEÇTİ.
+
 ## 08.12.2026 11:50 – bilgi kontrolü tur 1 RET düzeltmeleri
 | Cümle | Yeni metin | Kaynak | Alıntı |
 |---|---|---|---|
