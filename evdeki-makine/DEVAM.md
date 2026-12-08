@@ -95,3 +95,14 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 ## emU1 kombi nasıl çalışır (ilk uzun video) TESLİM (8 Ara)
 - videolar/emU1-kombi-nasil-calisir/emU1_kombi_nasil_calisir.mp4 (4:46). Görsel KABUL (2. tur), kalite ONAY, bilgi + metin ONAY. Kapak A/B/C (Test ve karşılaştır).
 - Sırada (22 Ara hedefi): aynı kombi modelinden 2 Shorts daha (öneri: "Kombi alevi neden söner?/alev çubuğu", "Yoğuşmalı kombi nedir?" veya "Petek üstü neden soğuk?") → sonra "petek neden ısınmaz" uzun videosu (kapanışta söz verildi).
+
+## YouTube'a planlı yüklendi (8 Ara, kanal sahibinin bilgisayarındaki oturum)
+| Video | Plan (TR saati) | Bağlantı |
+|---|---|---|
+| em1 Termos | Cuma 11 Ara 18:45 | youtube.com/shorts/enlA3d-y1S0 |
+| em2 Su ısıtıcı | Cuma 11 Ara 20:15 | youtube.com/shorts/XXnFFrOs5UE |
+| em3 Çift cam | Cumartesi 12 Ara 19:10 | youtube.com/shorts/9ae_tdmROB0 |
+| em4 Kombi basıncı (v2 etiketli) | Pazartesi 14 Ara 11:40 | youtube.com/shorts/zwe4APgIH6I |
+- Sentetik içerik: Evet; çocuklara özel değil; "Şimdi yayınla" yok. Shorts kapağı YouTube'un seçtiği kare.
+- Açıklamadaki bağlantılar tıklanmıyor: kanal sahibi YouTube'da tek seferlik doğrulamayı yapmalı (Studio → Ayarlar → Kanal → Özellik uygunluğu).
+- emU1 kombi uzun video henüz yüklenmedi → Salı 22 Ara akşam; dosya 50 MB (tarayıcı eklentisi sınırı 10,4 MB) → kanal sahibi dosyayı yükleme penceresine kendisi bırakır, bilgisayardaki oturum alanları doldurur. Test ve karşılaştır: kapak.jpg, kapak_B.jpg, kapak_C.jpg.
