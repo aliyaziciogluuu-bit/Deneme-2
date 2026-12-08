@@ -1,0 +1,52 @@
+{
+ "000": {
+  "yazi": "Köpeğin yaladığı yaradan, nadiren de olsa kana mikrop geçebilir.",
+  "duyulan": "Köpeğin yaladığı yaradan nadiren de olsa kanamikrop geçebilir.",
+  "hata": 0,
+  "sure": 3.38,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Köpek suçlu değil; ağzında yaşayan bakteriler yaraya sorun çıkarabilir.",
+  "duyulan": "Köpek suçlu değil, ağzında yaşayan bakteriler yaraya sorun çıkarabilir.",
+  "hata": 0,
+  "sure": 3.7,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Çoğu insan hastalanmaz; benzerleri insan ağzında da bulunabilir.",
+  "duyulan": "Çoğu insan hastalanmaz, benzerleri insan ağzında da bulunabilir.",
+  "hata": 0,
+  "sure": 3.44,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Asıl sorun şu: bakteri açık yaradan içeri geçebilir.",
+  "duyulan": "Asıl sorun şu, bakteri açık yaradan içeri geçebilir.",
+  "hata": 0,
+  "sure": 3.16,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "004": {
+  "yazi": "Bağışıklığı zayıfsa kana karışıp ağır hastalık yapabilir.",
+  "duyulan": "Bağışıklığı zayıfsa kana karışıp ağır hastalık yapabilir.",
+  "hata": 0,
+  "sure": 2.96,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Yara kötüleşir ya da ateş çıkarsa hekime git.",
+  "duyulan": "Yara kötüleşir ya da ateş çıkarsa hekime git.",
+  "hata": 0,
+  "sure": 2.34,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Köpeğini sev ama yaranı yalatma.",
+  "duyulan": "Köpeğini sev ama yaranı yalatma.",
+  "hata": 0,
+  "sure": 1.92,
+  "uygun": true
+ }
+}

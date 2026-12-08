@@ -51,3 +51,6 @@
 - tv_karlanma.mp3 ← kanalın kendi sentezi (ffmpeg beyaz gürültü, 300–6000 Hz), telifsiz (ZK3)
 - citirti.mp3 ← Freesound #467198 (ThunderQuads, "Popping Knuckles.wav"), CC0 1.0, https://freesound.org/s/467198/ (z10 boyun)
 - horoz_otus.mp3 ← Freesound #556913 (pooky1, 'Rooster Crowing'), CC0 1.0, https://freesound.org/s/556913/ (8 Ara 2026, 2,05–4,55 sn kesit)
+- mikrodalga_ding.mp3 ← Freesound #699188 (wormer2, "Microwave Ding"), CC0 1.0, https://freesound.org/s/699188/ (08.12.2026 z13, 0–1,2 sn)
+- su_sicrama.mp3 ← Freesound #398039 (swordofkings128, "water splash 2"), CC0 1.0, https://freesound.org/s/398039/ (08.12.2026 z13, 0–0,9 sn)
+- buhar_tissama.mp3 ← Freesound #479295 (craigsmith, "R19-37-Steam Hiss.wav"), CC0 1.0, https://freesound.org/s/479295/ (08.12.2026 z13, 0–2,0 sn)

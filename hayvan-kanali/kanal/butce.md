@@ -98,3 +98,12 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 07.12.2026 23:48 z12: s1a + s2b yeniden ≈ 0,30 $.
 - 07.12.2026 23:55 z12: Kling 7 klip ≈ 2,45 $.
 - 08.12.2026 00:38 z12-horoz-sagir toplam: görsel 14 (12 + 2 yeniden) ≈ 2,10 $ + Kling 7 klip 2,45 $ + seslendirme → tahmini ≈ 4,6 $. Kalan kredi tahmini ≈ 9,7 $ (14,35 − 4,6).
+- 08.12.2026 11:53 z13-mikrodalga-su: nano-banana-pro 2K 14 görsel ≈ 2,10 $ (tahmin; kanal sahibi onayı 11:50).
+- 08.12.2026 11:57 z13: 5 görsel yeniden (s1a, s2a, s2b, s4a, s5a) ≈ 0,75 $.
+- 08.12.2026 12:01 z13: Kling 7 klip ≈ 2,45 $.
+- 08.12.2026 13:04 z13-mikrodalga-su toplam: görsel 19 (14 + 5 yeniden) ≈ 2,85 $ + Kling 7 klip 2,45 $ + seslendirme → tahmini ≈ 5,3 $. Kalan kredi tahmini ≈ 4,4 $ (9,7 − 5,3). Bir sonraki Zack Shorts (≈4,6–5 $) için kredi yetmeyebilir.
+- 08.12.2026 15:27 kanal sahibi Replicate'e 50 $ yükledi (beyan). Kalan kredi tahmini ≈ 54,4 $ (4,4 + 50).
+- 08.12.2026 15:52 z14-yara-yalatma: nano-banana-pro 2K 14 görsel ≈ 2,10 $ (kanal sahibi onayı 15:5x).
+- 08.12.2026 15:57 z14: 4 görsel yeniden (s1a, s3a, s7a, s7b) ≈ 0,60 $.
+- 08.12.2026 15:59 z14: s3a 3. deneme ≈ 0,15 $ (s7b ücretsiz kırpıldı).
+- 08.12.2026 16:02 z14: Kling 7 klip ≈ 2,45 $.

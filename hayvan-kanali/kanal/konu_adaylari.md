@@ -107,3 +107,6 @@ Kalıp: beden + herkesin yaptığı küçük hareket + "sakın yapma" (hapşır�
 | 3 | Donup dirilen kurbağa | süreç | KASKATI DONUYOR / SONRA DİRİLİYOR | B serisi; tür Kuzey Amerika |
 
 Öneri: 1 (horoz). Not: bu turda web taraması çalışmadı; adaylar önceki taramalardan.
+
+## 08.12.2026 15:44 – z14 seçimi
+- z14: **Köpeğine yaranı yalatma** (3 Aralık ikinci tarama 1. sıra, puan 32; CDC Capnocytophaga). Gerekçe: kedi/köpek payı (son 4 video insan bedeni/ev), Karamel doğal olarak sahnede, iskelet mit çürütme (21 Ara sivilce uyarısından sonra çeşitlilik). Kanal sahibi "z14'e başla" dedi; senaryo senaristte.

@@ -1,0 +1,103 @@
+{
+ "not": "08.12.2026 12:00 nano-banana-pro 2K, ref_adam + ref_karamel. 14 görsel; bardak sahneleri (s1a,s1b,s2a,s3a,s4a,s5b,s6b) yüzsüz → bas null. Görsel denetim tur 2 ile 14/14 KABUL.",
+ "gorseller": [
+  {
+   "ad": "s1a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s1b",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s2a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s2b",
+   "oran": "9:16",
+   "bas": [
+    0.28,
+    0.35,
+    0.25
+   ]
+  },
+  {
+   "ad": "s3a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s3b",
+   "oran": "9:16",
+   "bas": [
+    0.28,
+    0.37,
+    0.29
+   ]
+  },
+  {
+   "ad": "s4a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s4b",
+   "oran": "9:16",
+   "bas": [
+    0.52,
+    0.205,
+    0.09
+   ]
+  },
+  {
+   "ad": "s5a",
+   "oran": "9:16",
+   "bas": [
+    0.57,
+    0.21,
+    0.1
+   ]
+  },
+  {
+   "ad": "s5b",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s6a",
+   "oran": "9:16",
+   "bas": [
+    0.38,
+    0.46,
+    0.42
+   ]
+  },
+  {
+   "ad": "s6b",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s7a",
+   "oran": "9:16",
+   "bas": [
+    0.61,
+    0.23,
+    0.125
+   ]
+  },
+  {
+   "ad": "s7b",
+   "oran": "9:16",
+   "bas": [
+    0.34,
+    0.25,
+    0.18
+   ]
+  }
+ ]
+}

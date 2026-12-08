@@ -1,0 +1,34 @@
+# z14 görsel denetimi
+## Tur 1 (08.12.2026 15:57)
+s1a: RET — ağız/çene dize yaslanıyor, dil çıkık ("yalıyor" okuması); sıyrık kabuklu
+s1b: KABUL
+s2a: KABUL
+s2b: KABUL — kafa sol kenardan kesik, kullanılabilir
+s3a: RET — sıyrık eşofman kumaşı üstünde; göz 0,21 bantta
+s3b: KABUL
+s4a: KABUL
+s4b: KABUL
+s5a: KABUL — göz 0,23 sınırda, kadraj kontrolü
+s5b: KABUL
+s6a: KABUL (tur 1) → 08.12.2026 16:26 GERİ ALINDI: sıyrık kumaşta (klip taramasında görüldü)
+s6b: KABUL
+s7a: RET — bant kumaş üstünde
+s7b: RET — köpekte genital görünüyor; göz 0,19 bantta
+## Tur 2 (08.12.2026 15:59)
+s1a: KABUL — temas yok, sıyrık soluk; bas [0.48,0.39,0.26]
+s3a: RET — köpekte genital kılıf
+s7a: KABUL — bant çıplak deride; göz 0,22 sınırda (kadraj kontrolü)
+s7b: RET — genital alt kenarda
+## Patron (08.12.2026 16:05)
+s3a 3. deneme de genitalli → üretim durduruldu, ücretsiz kırpma adaylar/s3a_kirp.jpg; s7b ücretsiz kırpma adaylar/s7b_kirp.jpg. Tur 3 denetimde.
+## Tur 3 (08.12.2026 16:01)
+s3a_kirp: RET — sıyrık kan gibi, kafa kenardan kesik, kuyruk yok (klibe uygun değil) → s3a düşürüldü, c3 s3b klibiyle (denetçi önerisi 2)
+s7b: KABUL — kırpma (gorseller/s7b.jpg = adaylar/s7b_kirp.jpg); bas [0.26,0.36,0.14]
+## Klip taraması (08.12.2026 16:26)
+s1a: KABUL kt [0, 1.1] (1,2–1,8 çene kumaş sınırına yaslanıyor; döngüde de [0, 1.1])
+s2a: KABUL kt [0.2, 2.4]
+s3b: KABUL kt [0.2, 2.2] ve [2.4, 4.4]
+s4b: KABUL kt [0.2, 2.6]; ayrıca [2.6, 4.8] c6'da s6a yerine
+s5a: KABUL kt [0.2, 2.4] (göz 0,22 sınırda, kadraj kontrolü)
+s6a: RET (sıyrık kumaşta, kan lekesi gibi) → c6 a çekimi s4b [2.6, 4.8] (ücretsiz)
+s7a: KABUL kt [0.2, 2.2] (göz 0,21–0,22 sınırda)

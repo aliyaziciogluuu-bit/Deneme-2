@@ -1,0 +1,111 @@
+{
+ "not": "08.12.2026 15:5x nano-banana-pro 2K, ref_adam + ref_karamel. 14 görsel; iç kesitler (s2b,s4a,s5b) ve s6b yüzsüz/insansız → bas null. s1b (el + burun) bas null. 'bas' değerleri TAHMİN, görsel denetçi düzeltir.",
+ "gorseller": [
+  {
+   "ad": "s1a",
+   "oran": "9:16",
+   "bas": [
+    0.48,
+    0.39,
+    0.26
+   ]
+  },
+  {
+   "ad": "s1b",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s2a",
+   "oran": "9:16",
+   "bas": [
+    0.61,
+    0.26,
+    0.19
+   ]
+  },
+  {
+   "ad": "s2b",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s3a",
+   "oran": "9:16",
+   "bas": [
+    0.38,
+    0.37,
+    0.28
+   ]
+  },
+  {
+   "ad": "s3b",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.28,
+    0.19
+   ]
+  },
+  {
+   "ad": "s4a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s4b",
+   "oran": "9:16",
+   "bas": [
+    0.45,
+    0.26,
+    0.16
+   ]
+  },
+  {
+   "ad": "s5a",
+   "oran": "9:16",
+   "bas": [
+    0.68,
+    0.23,
+    0.09
+   ]
+  },
+  {
+   "ad": "s5b",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s6a",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.29,
+    0.15
+   ]
+  },
+  {
+   "ad": "s6b",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s7a",
+   "oran": "9:16",
+   "bas": [
+    0.46,
+    0.22,
+    0.09
+   ]
+  },
+  {
+   "ad": "s7b",
+   "oran": "9:16",
+   "bas": [
+    0.26,
+    0.36,
+    0.14
+   ]
+  }
+ ]
+}
