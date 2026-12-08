@@ -15,6 +15,9 @@ Bu dosya, Zaman Kapsülü işinin Avlu sohbetinden ayrı, yeni bir sohbette sür
 | ZK2 `zk2-cevirmeli` | BİTTİ, onaylı (28 sn). Teslim `zk2_cevirmeli.mp4`. Kanal sahibi "kilobitti"yi dinlesin. |
 | ZK3 `zk3-tuplu-tv` | BİTTİ, onaylı (29 sn). Teslim `zk3_tuplu_tv.mp4`. Bilmiyordum testi hâlâ bekleniyor. |
 | ZK4 `zk4-kaset` | BİTTİ, onaylı (25 sn). Teslim `zk4_kaset.mp4`. |
+| ZK5 `zk5-dolmus` | BİTTİ, onaylı. Teslim `zk5_dolmus.mp4` + kapak. Cum 11 Ara. |
+| ZK6 `zk6-cevirmeli-telefon` | BİTTİ, onaylı. Teslim `zk6_cevirmeli_telefon.mp4` + kapak. Çar 16 Ara. |
+| ZK7 `zk7-film-makinesi` | BİTTİ, onaylı (24 sn, 08.12.2026 18:55). Teslim `zk7_film_makinesi.mp4` + `kapak_yazili.jpg`. Cum 18 Ara. |
 
 ## Sıradaki işler
 Yayında: ZK4 (5 Ara), ZK3 (7 Ara 19:00 planlı). Hazır: ZK2, ZK5, ZK1 (sıra bu; art arda iki "ya olsaydı" yok). Ölçüm: ZK4 72 sa 8 Ara 14:30, ZK3 24 sa 8 Ara 19:00.
