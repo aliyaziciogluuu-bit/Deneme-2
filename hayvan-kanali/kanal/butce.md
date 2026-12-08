@@ -106,3 +106,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 08.12.2026 15:52 z14-yara-yalatma: nano-banana-pro 2K 14 görsel ≈ 2,10 $ (kanal sahibi onayı 15:5x).
 - 08.12.2026 15:57 z14: 4 görsel yeniden (s1a, s3a, s7a, s7b) ≈ 0,60 $.
 - 08.12.2026 15:59 z14: s3a 3. deneme ≈ 0,15 $ (s7b ücretsiz kırpıldı).
+- 08.12.2026 16:02 z14: Kling 7 klip ≈ 2,45 $.
