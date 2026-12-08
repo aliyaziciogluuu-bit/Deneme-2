@@ -15,13 +15,13 @@
  "baslik": "Köpek Yaranı Yalarsa Ne Olur? 😬",
  "baslik_alternatif": "Köpeğin Yalaması Yarayı İyileştirir mi? 😬",
  "kanca": [
-  "YARANI",
-  "YALARSA?"
+  "YARAYA",
+  "MİKROP?"
  ],
- "kanca_notu": "08.12.2026 16:45: 'Sakın' yalnız uyarı iskeletinde (zack_tarzi Politika 2) → z14 süreç iskeleti, kapak soru. Satır başı 6/9 harf. Kapak ve başlık aynı vaadi farklı kelimelerle taşır; c1 kapağı tekrar etmez; çekince c1'de 'nadiren'. | 08.12.2026 16:55: 'MASUM MU?' 170 pt'de 1103 px (sınır 930) → 3 satıra kırılıp 'MU?' köpeğin gözüne biniyordu; YARANI / YALARSA? (667/912 px, 2 satır).",
+ "kanca_notu": "08.12.2026 16:45: 'Sakın' yalnız uyarı iskeletinde (zack_tarzi Politika 2) → z14 süreç iskeleti, kapak soru. Satır başı 6/9 harf. Kapak ve başlık aynı vaadi farklı kelimelerle taşır; c1 kapağı tekrar etmez; çekince c1'de 'nadiren'. | 08.12.2026 16:55: 'MASUM MU?' 170 pt'de 1103 px (sınır 930) → 3 satıra kırılıp 'MU?' köpeğin gözüne biniyordu; YARANI / YALARSA? (667/912 px, 2 satır). | 08.12.2026 17:10: metin editörü (9 için) 'kapak başlıkla ortak kelime taşımasın' → YARAYA / MİKROP? (720/788 px, 2 satır).",
  "muzik": "lyria_merak",
  "fark_notu": "Önceki iki videodan farkı: iskelet SÜREÇ (z13 uyarı; yayın sırasında önceki 21 Ara sivilce uyarı), 2. cümle kalıbı 'sonucu söyle, nedeni sakla' (z13: 'yaygın yanlış + Ama'), ara kanca 'Asıl sorun şu:' (z13 'Neden mi?'), Necmi doğru yapan (Karamel'e sarılır), öz: köpek ağzındaki bakterinin yaradan kana yolu (z13 mutfak fiziği). Başlık Sakın serisi DEĞİL.",
- "ilk_kare": "Aydınlık gök mavisi stüdyo, yakın plan: Karamel Necmi'nin dizindeki soluk sıyrığın yanında, ağzı kapalı, temas yok; gözler kapak yazısının altında. Kapak YALAMA / MASUM MU?. Klip s1a kt [0,1.1].",
+ "ilk_kare": "Aydınlık gök mavisi stüdyo, yakın plan: Karamel Necmi'nin dizindeki soluk sıyrığın yanında, ağzı kapalı, temas yok; gözler kapak yazısının altında. Kapak YARAYA / MİKROP?. Klip s1a kt [0,1.1].",
  "kapsam": "Zack tarzı z14 (7 cümle, 53 kelime, ~23 sn). Tür: köpek ağzı bakterisi ve açık yara (insan sağlığı + ev hayvanı). Kaynak AÇILDI 08.12.2026: CDC 'About Capnocytophaga' (26 Ağu 2025) ve CDC 'Clinical Overview of Capnocytophaga'. PMC makalesi (PMC7950179) reCAPTCHA ile engelli, açılamadı, KULLANILMADI; theconversation.com ağ izni dışı. Hakem denetimli makale ve 'iyileştirir inancı' kaynağı yok; c2 çerçevesi kaynaksız, bilgi iddiası değil. Sözlü yorum sorusu yok (test). Tıbbi tavsiye yok; kurum, telefon yok.",
  "etiketler": [
   "köpek",
@@ -54,7 +54,7 @@
      "sfx": [
       {
        "ad": "freesound/yalama_kisa.mp3",
-       "t": 3.23,
+       "t": 3.42,
        "db": -22,
        "sure": 0.2
       }
@@ -76,14 +76,14 @@
      "sfx": []
     },
     {
-     "yazi": "Çoğu insan hastalanmaz; benzerleri insan ağzında da bulunabilir.",
-     "kelime": 8,
-     "dayanak": "CDC 'About Capnocytophaga' (AÇILDI 08.12.2026): 'Capnocytophaga bacteria can cause a rare but potentially serious infection.' 'Most people who have contact with a dog or cat do not become sick.' 'Most dog or cat bites do not lead to a Capnocytophaga infection or any illness.' CDC klinik özet (AÇILDI 08.12.2026): 'Capnocytophaga is a rare opportunistic infection'. Mini cevap (20 sn içinde), panik yok. | 08.12.2026 15:52 bilgi kontrolü tur 1 ONAY önerisi uygulandı. | 08.12.2026 16:45 metin editörü RET düzeltmesi: iskelet süreç, 2. cümle 'sonucu söyle nedeni sakla', ara kanca 'Asıl sorun şu:', c1 kapağı tekrar etmez, çekince yalnız c1'de 'nadiren'. | 08.12.2026 16:48 bilgi kontrolü tur 2 RET önerisi (kaynaksız dışlama yok; 'bulunabilir' çekincesi).",
+     "yazi": "Çoğu insan hastalanmaz; ama risk gerçek.",
+     "kelime": 6,
+     "dayanak": "CDC 'About Capnocytophaga' (AÇILDI 08.12.2026): 'Capnocytophaga bacteria can cause a rare but potentially serious infection.' 'Most people who have contact with a dog or cat do not become sick.' 'Most dog or cat bites do not lead to a Capnocytophaga infection or any illness.' CDC klinik özet (AÇILDI 08.12.2026): 'Capnocytophaga is a rare opportunistic infection'. Mini cevap (20 sn içinde), panik yok. | 08.12.2026 15:52 bilgi kontrolü tur 1 ONAY önerisi uygulandı. | 08.12.2026 16:45 metin editörü RET düzeltmesi: iskelet süreç, 2. cümle 'sonucu söyle nedeni sakla', ara kanca 'Asıl sorun şu:', c1 kapağı tekrar etmez, çekince yalnız c1'de 'nadiren'. | 08.12.2026 16:48 bilgi kontrolü tur 2 RET önerisi (kaynaksız dışlama yok; 'bulunabilir' çekincesi). | 08.12.2026 17:10 puan düzeltme turu (79<80): metin editörü önerisi 'c3 tek kısa çekince' — 'benzerleri insan ağzında da bulunabilir' (bilgi vermeyen yumuşatma) çıkarıldı; 'risk gerçek' = CDC 'rare but potentially serious infection'.",
      "sahne": "a çekim: Karamel kuyruğunu sallayarak Necmi'ye bakar, mutlu ve sakin; Necmi gülümser. | b çekim: Karamel başını yana eğer (merak).",
      "sfx": [
       {
        "ad": "freesound/ding.mp3",
-       "t": 1.25,
+       "t": 2.3,
        "db": -24,
        "sure": 0.22
       }
