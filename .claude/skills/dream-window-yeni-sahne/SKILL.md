@@ -233,6 +233,14 @@ Kullanıcı, işin "farklı ajanlar ve yöneticiler birbirinin onayını alarak"
 5. **Özgünlük:** Aynı görsel farklı süre ya da adla yeniden yüklenmez (ör. 06 kafe 8 saatlik yapılmaz; yeni bir kafe görseli gerekir). Her sahnenin kendi öyküsü olur.
 6. **Mevsim takvimi:** Noel'e kadar Noel/kar; Ocak–Şubat kış ve yağmur; Mart–Nisan bahar (kiraz çiçeği); Eylül–Ekim sonbahar kafe ve kulübe. Fikirler `kanal/fikirler.json`'da `mevsim` alanıyla.
 7. **Rakip takibi:** Ayda bir Cozy Dream Window ve büyük ambiyans kanallarına bak (`kanal/rakip_analizi.md`).
+8. **Rakip hitlerinin yöntemleri (kanal sahibinin onayı, 8 Aralık; vidIQ 7 Aralık).** Her yeni başlık, küçük resim ve sahne şu listeden geçer:
+   - **Başlık:** Aranan ifade gerekirse "[hava] [mekân] Ambience" biçiminde olur (ör. "Rainy Café Ambience"), ardından ses öğeleri ve kullanım ("for Sleep", "for Study") gelir.
+   - **Ses:** En çok izlenen birleşim yağmur ya da fırtına ile şömine çıtırtısı; mekân olarak kulübe, kafe ve pencere önü. Fikir seçerken bu birleşime öncelik ver.
+   - **Sahneye özel gerçek sesler:** freesound.org'dan uzak tramvay, gök gürültüsü, kafe uğultusu gibi kayıtlar eklenebilir. Yalnızca CC0 ya da CC BY kullan; CC BY ise atıfı açıklamaya ve `KAYNAKLAR.md`'ye yaz.
+   - **Küçük resim:** Yazısız ya da az yazılı; içeride sıcak ışık, dışarıda soğuk mavi; pencere manzarası açık ve aydınlık; marka logosu sabit.
+   - **ChatGPT istemine iki satır:** "Behind the window there are bright points of light (street lamps, city lights or a reflected lamp), so the raindrops on the glass catch the light." ve "Keep the window and the main subject near the center of the frame, so a vertical 9:16 crop still shows them."
+   - **Az ama emekli:** Hız için kaliteden ödün verme. Kısa klibi (6–10 sn) art arda tekrarlayan rakip yöntemini kullanma; 96 sn'lik karışık döngü ve tekrar testi bu yüzden var.
+9. **"No Ads" kaldırma kararı (kanal sahibi, 8 Aralık):** Para kazanma açılınca "No Ads" başlıklardan, çevirilerden ve etiketlerden kaldırılır (2. maddedeki soru yanıtlandı).
 
 ## Hatırlanması gerekenler
 
