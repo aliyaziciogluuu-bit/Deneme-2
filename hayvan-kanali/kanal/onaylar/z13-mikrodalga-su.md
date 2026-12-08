@@ -5,3 +5,4 @@
 - 08.12.2026 11:50 kanal sahibi: '3. kontrol, sonra görsel' (ONAY gelirse ≈4,6 $ görsel+klip harcamasına izin).
 - 08.12.2026 11:49 bilgi kontrolü tur 3: ONAY (doğruluk 9, güvenlik 9). Görsel ve klip üretimine geçildi.
 - 08.12.2026 12:05 seslendirme 7/7 uygun; c6 'fışkırıp' yeniden okundu (fark 0); c1 duraklama nedeniyle 'Mikrodalgada sakin görünen su bile fışkırabilir.' yapıldı ve seslendirildi (fark 0); bilgi kontrolüne kısa soruldu.
+- 08.12.2026 12:04 bilgi kontrolü tur 4 (c1): ONAY (doğruluk 9, güvenlik 9).

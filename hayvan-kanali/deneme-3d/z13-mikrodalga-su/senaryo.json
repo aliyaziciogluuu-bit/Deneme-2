@@ -52,7 +52,20 @@
      "kelime": 6,
      "dayanak": "08.12.2026 12:05 seslendirme: 'kaynıyor görünmeyen' okunuşta 'kaynıyor, görünmeyen' diye duraklı çıktı (anlam kayması) → 'sakin görünen' (FDA: 'does not appear to be boiling'). | 08.12.2026 11:50 bilgi kontrolü tur 1 RET düzeltmesi: FDA 'Microwave Ovens' sayfası, 'Avoiding Injuries from Super-Heated Water in Microwave Ovens' (AÇILDI 08.12.2026, kaynaklar/fda_microwave_ovens.txt): 'Super-heated water (water heated past its boiling temperature) does not appear to be boiling'; 'a slight disturbance or movement such as picking up the cup ... may result in a violent eruption with the boiling water exploding out of the cup.' McGill OSS, J. Schwarcz 'Can Coffee Really Explode in the Microwave?' 6 Ara 2018 (AÇILDI, kaynaklar/mcgill_coffee_really.txt): 'Explode is probably too strong a term, but spurting and frothing is a real possibility.' 'Fışkırabilir' çekinceli (may/possibility).",
      "sahne": "a çekim: İLK KARE: mikrodalgadan alınmış pürüzsüz cam bardakta su, yakın plan, sıcak su ve buhar bardaktan yukarı fışkırıyor; aydınlık gök mavisi fon, yanık yok, kimse yok. | b çekim: bardak kenarından makro, fışkıran damlalar.",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/su_sicrama.mp3",
+       "t": 0.0,
+       "db": -21,
+       "sure": 0.7
+      },
+      {
+       "ad": "freesound/mikrodalga_ding.mp3",
+       "t": 2.85,
+       "db": -23,
+       "sure": 0.9
+      }
+     ]
     },
     {
      "yazi": "Kabarcık yoksa su kaynamıyor sanırsın; ama aşırı ısınmış olabilir.",
@@ -73,7 +86,14 @@
      "kelime": 6,
      "dayanak": "FDA 'Microwave Ovens' sayfası, 'Avoiding Injuries from Super-Heated Water in Microwave Ovens' (AÇILDI 08.12.2026, kaynaklar/fda_microwave_ovens.txt): 'If super-heating has occurred, a slight disturbance or movement such as picking up the cup ... may result in a violent eruption'. McGill OSS, J. Schwarcz 'Can Coffee Really Explode in the Microwave?' 6 Ara 2018 (AÇILDI, kaynaklar/mcgill_coffee_really.txt): 'Sometimes just picking up the container can have an explosive effect'. Çekinceli.",
      "sahne": "a çekim: iki el sınırı kadrajda yok; bardak tabağa bırakılırken hafif sallanır, su aniden yukarı fışkırır (bardak yakın plan). | b çekim: Karamel irkilip bir adım geri çekilir (acı yok).",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/su_sicrama.mp3",
+       "t": 2.7,
+       "db": -21,
+       "sure": 0.7
+      }
+     ]
     },
     {
      "yazi": "Neden mi? Çünkü pürüzsüz bardakta kabarcık başlayacak yer yok.",
@@ -87,7 +107,14 @@
       "olcek": 0.85,
       "sure": 2.4
      },
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/buhar_tissama.mp3",
+       "t": 0.0,
+       "db": -30,
+       "sure": 1.2
+      }
+     ]
     },
     {
      "yazi": "Önerilen süreyi aşma; bir uzman plastik kaşık koymayı öneriyor.",
@@ -102,7 +129,14 @@
       "olcek": 0.85,
       "sure": 2.4
      },
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 0.3,
+       "db": -20,
+       "sure": 0.25
+      }
+     ]
     },
     {
      "yazi": "Su fışkırıp yaktıysa hekime ya da sağlık kuruluşuna git.",
@@ -116,7 +150,20 @@
      "kelime": 7,
      "dayanak": "08.12.2026 11:50 bilgi kontrolü tur 1 RET düzeltmesi: Karakter eylemi, bilgi/sağlık iddiası yok. Döngü: son kare ilk kareyle aynı bardak/kadraj; sözlü yorum sorusu yok (test).",
      "sahne": "a çekim: Necmi bardağı gösterir, kaşık içinde, şaşkın-gülümseyen; Karamel birkaç adım geride, temkinli. | b çekim: SON POZ: Karamel kafasını yana yatırıp kısa havlar (imza); Necmi omuz silker; ilk kare bardağına geri kadraj (döngü).",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/havlama_kucuk.mp3",
+       "t": 1.9,
+       "db": -20,
+       "sure": 0.4
+      },
+      {
+       "ad": "freesound/su_sicrama.mp3",
+       "t": 2.5,
+       "db": -22,
+       "sure": 0.7
+      }
+     ]
     }
    ]
   }
