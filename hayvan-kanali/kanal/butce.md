@@ -103,3 +103,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 08.12.2026 12:01 z13: Kling 7 klip ≈ 2,45 $.
 - 08.12.2026 13:04 z13-mikrodalga-su toplam: görsel 19 (14 + 5 yeniden) ≈ 2,85 $ + Kling 7 klip 2,45 $ + seslendirme → tahmini ≈ 5,3 $. Kalan kredi tahmini ≈ 4,4 $ (9,7 − 5,3). Bir sonraki Zack Shorts (≈4,6–5 $) için kredi yetmeyebilir.
 - 08.12.2026 15:27 kanal sahibi Replicate'e 50 $ yükledi (beyan). Kalan kredi tahmini ≈ 54,4 $ (4,4 + 50).
+- 08.12.2026 15:52 z14-yara-yalatma: nano-banana-pro 2K 14 görsel ≈ 2,10 $ (kanal sahibi onayı 15:5x).
