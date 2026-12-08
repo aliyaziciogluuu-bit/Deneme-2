@@ -5,3 +5,4 @@
 - Tur 1: bilgi kontrol RET (depo genellemesi, modülasyon/fan/purjör genelleme, 'bakır' kaynaksız, eksik kaynak listesi, TRV montajı, ventil uyarısı); metin editörü RET (kanca vaadi tutmuyor, parça envanteri, 0:36–1:25 soru yok, 'İçini Açtık' yanıltıcı, 6 noktalı virgül, 3 cümle başı ğ, genelleme). İkisi birlikte düzeltildi: 74 cümle, başlık '3D Kesitle İzledik'.
 - Tur 2: bilgi kontrol ONAY (9/9), metin editörü ONAY (8/8/8). Küçük öneriler uygulandı (c16 'Amaç…', 'Bazı kombiler', 'buhar o kadar kolay yoğuşur').
 - Yükleme paketi (metin editörü): ONAY. Bölüm adları arama niyetli yapıldı, kapak şeridi 'Alev ve su aynı kutuda', kaynak etiketi düzeltildi, 3 kapak (A/B/C) üretildi.
+- Kalite kontrol: ONAY (ses 8, görsel 8, teknik 9). Bölüm damgaları gerçek başlangıca (aşağı) çekildi.
