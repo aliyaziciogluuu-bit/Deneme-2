@@ -201,5 +201,5 @@ Kaynak: "YouTube kanalları stratejisi" oturumu raporu (https://claude.ai/artifa
 - Karamel kedi kanalı: Avlu 1.000 aboneyi geçene kadar ertelendi; hazırlık dosyaları silinmez, arşivde kalır.
 - Hedefler (8 Mart 2027): 5.000 abone, 28 günde 1 Mn izlenme. Ara taşlar: 15 Ara "Sakın …!" seri adı + kapak şablonu; 31 Ara haftada 4 düzeni + ilk derleme; 15 Oca 1.000 abone; 31 Oca günde 1 Shorts ve 28 günde 300 B; 28 Şub 700 B.
 - Kalıp: ilk karede olay; 2. cümle "Çoğu kişi… Ama…"; "çünkü" tek cümle + tek iç kesit; başlık 5–6 kelime + tek emoji; her 5 videonun en çok 2'si aynı kalıp.
-- Yayın saati planda 18:00–20:00. Mevcut kural 16:00 (kedi dili verisi). Kanal sahibine soruldu; karar gelene kadar planlı videolar 16:00'da kalır.
+- Yayın saati: 08.12.2026 09:10 kanal sahibi kararı — yeni Shorts 18:00 (aynı saatte uzun video varsa 20:00); önceden planlananlar 16:00da kalır.
 - Takip eşiği: 3 video üst üste izlemeye devam %45 altı → kalıp/ilk kare değişir; haftalık 28 günlük izlenme kilometre taşının %50 altındaysa kanal sahibine bildir.

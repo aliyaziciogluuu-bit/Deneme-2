@@ -265,3 +265,20 @@ YouTube Studio (masaüstü), kanal Avludaki Komşular. YASAK: silme, yeniden yü
    - Bu Sivilceyi Sıkma! Tehlike Üçgeni (planlı 21 Ara)
 4) Rapor: listenin adresi ve içindeki videoların ekran görüntüsü.
 ```
+
+## ON İKİNCİ KOMUT (08.12.2026 09:10 — z12 horoz yükleme + planlama; kanal sahibi onayı 08.12.2026 "19 Ara Cumartesi", saat 18:00–20:00 aralığı, "Seriyi kaydır")
+```
+YouTube Studio (masaüstü), kanal: Avludaki Komşular. Saatler İstanbul saati.
+YASAKLAR: video silme yok, yeniden yükleme yok (yalnız aşağıdaki 1 YENİ yükleme), hiçbir videoda "Şimdi yayınla" yok, planlı videoyu "Herkese açık"a çevirme yok.
+Başlamadan: İçerikler → süzgeç "Planlandı" listesinin ekran görüntüsünü al (14–21 Ara görünsün).
+
+1) KONTROL: 19 Ara 2026'da planlı videoları yaz. Beklenen: 12:00 bir Shorts + 18:00 örümcek uzun video.
+   "Arılar Çiçeğin Adresini Dansla Nasıl Veriyor?" hâlâ 19 Ara 19:00'daysa → Planla ile 18 Oca 2027 19:00 yap (yedinci komuttaki karar). Ocak'taysa dokunma.
+2) YÜKLE: dosya İndirilenler\horoz-sagir.mp4; başlık/açıklama/etiketler İndirilenler\horoz-sagir_yukleme.txt (BAŞLIK, AÇIKLAMA, ETİKETLER; SABİT YORUM bölümünü açıklamaya KOYMA).
+   Kitle: "Hayır, çocuklar için yapılmadı". Değiştirilmiş/sentetik içerik: EVET. Küçük resim seçeneği çıkarsa İndirilenler\horoz-sagir_kapak.jpg.
+   Görünürlük → Planla → 19 Ara 2026 20:00.
+   Başlık: "Horoz Kendi Sesinden Sağır Olur mu? 🤔"
+3) LİSTE: Bu video "Sakın!" listesine EKLENMEZ (uyarı değil, merak videosu).
+4) RAPOR: "Planlandı: 19 Ara 2026 20:00" görünen ekran görüntüsü + 19 Ara'daki toplam yayın listesi.
+Sabit yorum yayın günü (19 Ara 20:00 sonrası) eklenecek: İndirilenler\horoz-sagir_sabit_yorum.txt.
+```

@@ -1,6 +1,6 @@
-# Otomatik bekçi raporu – 07.12.2026 06:48
+# Otomatik bekçi raporu – 08.12.2026 06:43
 
-Boş disk: 7.2 GB
+Boş disk: 6.7 GB (HATA: en az 7 GB)
 
 ### 00-fragman
 - Temiz.
@@ -15,12 +15,16 @@ Boş disk: 7.2 GB
 - Temiz.
 
 ### 01-sagir-yilan
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.turkherptil.org — açılamayan kaynak listede kalmaz
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.woodlandtrust.org.uk — açılamayan kaynak listede kalmaz
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.guinnessworldrecords.com — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 02-ev-kertenkelesi
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 03-kirpi
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.rspca.org.uk/adviceandwelfare/wildlife/hedgehogs/garden — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 04-yarasa
@@ -30,38 +34,48 @@ Boş disk: 7.2 GB
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 06-karga
+- UYARI: kaynak açılamıyor (HTTP 301): https://www.digital.lib.washington.edu/researchworks/handle/1773/33178 — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 07-kirlangic
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.rspca.org.uk/adviceandwelfare/wildlife/birds/baby/swifts — açılamayan kaynak listede kalmaz
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.rspca.org.uk/adviceandwelfare/wildlife/birds/baby — açılamayan kaynak listede kalmaz
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.rspca.org.uk/adviceandwelfare/wildlife/birds/injured — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 08-kara-kurbagasi
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.rspca.org.uk/adviceandwelfare/wildlife/amphibians — açılamayan kaynak listede kalmaz
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/firstaid — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 09-yilan-inek
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.doi.org/10.3168/jdsc.2023-0480 — açılamayan kaynak listede kalmaz
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.doi.org/10.1093/jas/skae287 — açılamayan kaynak listede kalmaz
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.doi.org/10.1371/journal.pone.0286466 — açılamayan kaynak listede kalmaz
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.doi.org/10.3390/ani12040487 — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 10-semender
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 11-bahce-yilani
-- Temiz.
-
-### 12-ev-orumcegi
-- Temiz.
-
-### 13-ciyan
-- Temiz.
-
-### 14-karinca
-- Temiz.
-
-### 15-kis-derlemesi
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
+### 12-ev-orumcegi
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.doi.org/10.12956/tchd.562470 — açılamayan kaynak listede kalmaz
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.doi.org/10.1590/1678-9199-JVATITD-2019-0100 — açılamayan kaynak listede kalmaz
+- UYARI: kaynak açılamıyor (HTTP 404): https://www.en.wikipedia.org/wiki/List_of_common_misconceptions_about_science — açılamayan kaynak listede kalmaz
+- UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
-## Patron notu (7 Ara bekçi turu)
-- 10-semender ve 15-kis-derlemesi "video eski" uyarısı: senaryo değişikliği yalnız metadata (Shorts tarihi; açıklamadaki kaynak bağlantısı) — ikisi de Studio'da planlı; yeniden üretim yapılmadı. Onay kayıtlarına TESLİM EDİLDİ işareti yazıldı.
-- 11–14 panoda "Bilgi onayı" görünüyordu: Studio'da planlı oldukları (15/19/22/29 Ara) shorts_plani PC raporlarıyla doğrulandı; TESLİM EDİLDİ işareti yazıldı. Pano: 15 teslim edilmiş video.
-- "Kaynak açılamıyor (HTTP 000)": rspca.org.uk, doi.org vb. bu ortamın ağından erişilemiyor (bağlantı yok, 404 değil); yayındaki videolara dokunulmaz.
-- Üretim müdürü ayrıca çalıştırılmadı: sıradaki işler aynı sabah kanal yöneticisinin haftalık raporunda (kanal/haftalik/2026-12-07.md).
+### 13-ciyan
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.inaturalist.org/observations/253992882 — açılamayan kaynak listede kalmaz
+- UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
+
+### 14-karinca
+- UYARI: kaynak açılamıyor (HTTP 404): https://www.doi.org/10.33706/jemcr.1614170 — açılamayan kaynak listede kalmaz
+- UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
+
+### 15-kis-derlemesi
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.rspca.org.uk/adviceandwelfare/wildlife — açılamayan kaynak listede kalmaz
+- UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
+
