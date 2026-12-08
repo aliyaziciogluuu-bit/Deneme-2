@@ -4,3 +4,4 @@
 - 08.12.2026 15:50 patron: c2 ve c4 z13 ile aynı kalıptaydı (sanırsın; ama / Neden mi?) → "diye bilinir; oysa" ve "Peki nasıl?". metin_kontrol 0 HATA. Bilgi kontrolüne gönderildi.
 - 08.12.2026 15:49 bilgi kontrolü tur 1: **ONAY** (doğruluk 8, güvenlik 8). 15:52 önerileri uygulandı: c2 'sanılır', c3 'bu enfeksiyon', c6 'Yara kötüleşir ya da ateş çıkarsa hekime git.', açıklamada CDC ısırık cümlesi, NHS ikinci kaynak (arşivlendi). 52 kelime, metin_kontrol 0 HATA.
 - 08.12.2026 15:51 kanal sahibi onayı: görsel + klip üretimi ≈4,6–5 $ ("Evet, üret").
+- 08.12.2026 15:58 görsel denetim tur 1: 10 KABUL, 4 RET (s1a dil/çene teması, s3a sıyrık kumaşta, s7a bant kumaşta, s7b genital). 4 görsel yeniden üretildi (≈0,60 $), tur 2 denetimde.
