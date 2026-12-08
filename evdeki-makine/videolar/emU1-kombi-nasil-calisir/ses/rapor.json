@@ -229,5 +229,292 @@
   "hata": 0,
   "sure": 3.5,
   "uygun": true
+ },
+ "033": {
+  "yazi": "Bazı kombilerde bir ince hesap daha var.",
+  "duyulan": "bazı kombilerde bir ince hesap daha var.",
+  "hata": 0,
+  "sure": 2.38,
+  "uygun": true
+ },
+ "034": {
+  "yazi": "Bunlara yoğuşmalı kombi denir.",
+  "duyulan": "Bunlara yoğuşmalı kombi denir.",
+  "hata": 0,
+  "sure": 2.0,
+  "uygun": true
+ },
+ "035": {
+  "yazi": "Atık gaz, dönen serin suyu önceden ısıtan bir eşanjörden geçer.",
+  "duyulan": "Atık gaz, dönen serin suyu önceden ısıtan bir eşenjörden geçer.",
+  "hata": 1,
+  "sure": 3.94,
+  "uygun": true
+ },
+ "036": {
+  "yazi": "Gazdaki buhar yoğuşur ve su olur. Bu su ince bir borudan akar.",
+  "duyulan": "gazdaki buhar yoğuşur ve su olur. Bu su ince bir borudan akar.",
+  "hata": 0,
+  "sure": 4.46,
+  "uygun": true
+ },
+ "037": {
+  "yazi": "Dönen su ne kadar serinse, buhar o kadar kolay yoğuşur.",
+  "duyulan": "Dönen su ne kadar serinse, buhar o kadar kolay yoğuşur.",
+  "hata": 0,
+  "sure": 3.38,
+  "uygun": true
+ },
+ "038": {
+  "yazi": "Peki ısınan suyun yaptığı basınç nereye gider?",
+  "duyulan": "Peki, ısınan suyun yaptığı basınç nereye gider?",
+  "hata": 0,
+  "sure": 2.66,
+  "uygun": true
+ },
+ "039": {
+  "yazi": "Isınan su genleşir. Genleşme tankındaki sıkışan hava bunu karşılar.",
+  "duyulan": "ısınan su genleşir. Genleşme tankındaki sıkışan hava bunu karşılar.",
+  "hata": 0,
+  "sure": 4.48,
+  "uygun": true
+ },
+ "040": {
+  "yazi": "Tankın ortasında lastik bir zar var: bir yanda su, öbür yanda hava.",
+  "duyulan": "Tankın ortasında lastik bir zar var, bir yanda su, öbür yanda hava.",
+  "hata": 0,
+  "sure": 4.66,
+  "uygun": true
+ },
+ "041": {
+  "yazi": "Basınç fazla yükselirse, emniyet ventili biraz su atar.",
+  "duyulan": "Basınç fazla yükselirse emniyet ventili biraz su atar.",
+  "hata": 0,
+  "sure": 3.64,
+  "uygun": true
+ },
+ "042": {
+  "yazi": "Basınç yeniden düşünce ventil kendiliğinden kapanır.",
+  "duyulan": "Basınç yeniden düşünce ventil kendiliğinden kapanır.",
+  "hata": 0,
+  "sure": 2.7,
+  "uygun": true
+ },
+ "043": {
+  "yazi": "Ventil sürekli su atıyorsa yetkili servise haber ver.",
+  "duyulan": "Ventil sürekli su atıyorsa yetkili servise haber ver.",
+  "hata": 0,
+  "sure": 2.76,
+  "uygun": true
+ },
+ "044": {
+  "yazi": "Birçok kombide otomatik hava purjörü de devredeki havayı dışarı verir.",
+  "duyulan": "Birçok kombide otomatik hava purjörü de devredeki havayı dışarı verir.",
+  "hata": 0,
+  "sure": 3.82,
+  "uygun": true
+ },
+ "045": {
+  "yazi": "Gelelim üç tanıdık şikâyete. Tamir değil, nedenlerini göreceğiz.",
+  "duyulan": "Gelelim 3 tanıdık şikayeti, tamir değil nedenlerini göreceğiz.",
+  "hata": 1,
+  "sure": 4.4,
+  "uygun": true
+ },
+ "046": {
+  "yazi": "Birincisi: petek aşağıdan sıcak, yukarıdan soğuk.",
+  "duyulan": "Birincisi, petek aşağıdan sıcak yukarıdan soğuk.",
+  "hata": 0,
+  "sure": 4.08,
+  "uygun": true
+ },
+ "047": {
+  "yazi": "Üst kısımda hava sıkışınca, sıcak su oraya çıkamayabilir.",
+  "duyulan": "Üst kısımda hava sıkışınca sıcak su oraya çıkamayabilir.",
+  "hata": 0,
+  "sure": 4.04,
+  "uygun": true
+ },
+ "048": {
+  "yazi": "Hava ayrıca can sıkıcı sesler de çıkarabilir.",
+  "duyulan": "Hava ayrıca can sıkıcı sesler de çıkarabilir.",
+  "hata": 0,
+  "sure": 2.86,
+  "uygun": true
+ },
+ "049": {
+  "yazi": "İkincisi: basınç sürekli düşüyor.",
+  "duyulan": "İkincisi basınç sürekli düşüyor.",
+  "hata": 0,
+  "sure": 3.06,
+  "uygun": true
+ },
+ "050": {
+  "yazi": "Kapalı devrede su normalde neredeyse hiç azalmaz.",
+  "duyulan": "Kapalı devrede su normalde neredeyse hiç azalmaz.",
+  "hata": 0,
+  "sure": 3.16,
+  "uygun": true
+ },
+ "051": {
+  "yazi": "Su sürekli eksiliyorsa sızıntı olabilir. Başka nedenler de olabilir.",
+  "duyulan": "Su sürekli eksiliyorsa sızıntı olabilir, başka nedenler de olabilir.",
+  "hata": 0,
+  "sure": 4.54,
+  "uygun": true
+ },
+ "052": {
+  "yazi": "Üçüncüsü: ayaz bir gecede yoğuşmalı kombi duruyor.",
+  "duyulan": "Üçüncüsü, ayaz bir gecede yoğuşmalı kombi duruyor.",
+  "hata": 0,
+  "sure": 3.92,
+  "uygun": true
+ },
+ "053": {
+  "yazi": "Dışarıdaki ince yoğuşma borusu donarsa su akamaz.",
+  "duyulan": "dışarıdaki ince yoğuşma borusu donarsa su akamaz.",
+  "hata": 0,
+  "sure": 3.22,
+  "uygun": true
+ },
+ "054": {
+  "yazi": "O zaman kombi kilitlenebilir. Tek neden bu değildir.",
+  "duyulan": "O zaman komik kilitlenebilir. Tek neden bu değildir.",
+  "hata": 1,
+  "sure": 3.4,
+  "uygun": true
+ },
+ "055": {
+  "yazi": "Hiçbirinde kombinin içini açma. Sebebini yetkili servis bulur.",
+  "duyulan": "Hiçbirinde kombinin içini açma. Sebebini yetkili servis bulur.",
+  "hata": 0,
+  "sure": 3.74,
+  "uygun": true
+ },
+ "056": {
+  "yazi": "Tasarruf için bazı seçenekler de var.",
+  "duyulan": "Tasarruf için bazı seçenekler de var.",
+  "hata": 0,
+  "sure": 2.3,
+  "uygun": true
+ },
+ "057": {
+  "yazi": "Termostatik radyatör vanası, her odayı ayrı ayarlamanı sağlar.",
+  "duyulan": "termostatik radyatör vanası her odayı ayrı ayarlamanı sağlar.",
+  "hata": 0,
+  "sure": 3.98,
+  "uygun": true
+ },
+ "058": {
+  "yazi": "Takılmasını tesisatçı yapar.",
+  "duyulan": "takılmasını tesisatçı yapar.",
+  "hata": 0,
+  "sure": 1.64,
+  "uygun": true
+ },
+ "059": {
+  "yazi": "Oda ısınınca vana kısılır ve kombi daha seyrek yanar.",
+  "duyulan": "Oda ısınınca vanak ısılır ve kombi daha seyrek yanar.",
+  "hata": 0,
+  "sure": 3.34,
+  "uygun": true
+ },
+ "060": {
+  "yazi": "Oda termostatı olan odaya bu vananın takılması önerilmez.",
+  "duyulan": "Oda termostatı olan odaya buvananın takılması önerilmez.",
+  "hata": 0,
+  "sure": 3.26,
+  "uygun": true
+ },
+ "061": {
+  "yazi": "İkisi birbirine ters çalışabilir.",
+  "duyulan": "ikisi birbirine ters çalışabilir.",
+  "hata": 0,
+  "sure": 1.68,
+  "uygun": true
+ },
+ "062": {
+  "yazi": "Boş odaları ya da geceleri biraz serin tutmak, enerji harcamasını azaltabilir.",
+  "duyulan": "Boş odaları ya da geceleri biraz serin tutmak enerji harcamasını azaltabilir.",
+  "hata": 0,
+  "sure": 4.1,
+  "uygun": true
+ },
+ "063": {
+  "yazi": "Dönen su serin kalırsa, yoğuşmalı kombi daha verimli çalışabilir.",
+  "duyulan": "Dönen su serin kalırsa yoğuşmalı kombi daha verimli çalışabilir.",
+  "hata": 0,
+  "sure": 3.62,
+  "uygun": true
+ },
+ "064": {
+  "yazi": "Peteklerin önünü kapatma. Hava akışı engellenirse ısıtma düşebilir.",
+  "duyulan": "Peteklerin önünü kapatma, hava akışa engellenirse ısıtma düşebilir.",
+  "hata": 1,
+  "sure": 4.26,
+  "uygun": true
+ },
+ "065": {
+  "yazi": "Kombine düzenli olarak yetkili servis bakımı yaptır.",
+  "duyulan": "kombine düzenli olarak yetkili servis bakımı yaptır.",
+  "hata": 0,
+  "sure": 2.76,
+  "uygun": true
+ },
+ "066": {
+  "yazi": "Eşanjörde biriken kireç ve kir, ısı geçişini bozabilir.",
+  "duyulan": "Eşanjörde biriken kireç ve kir ısı geçişini bozabilir.",
+  "hata": 0,
+  "sure": 3.64,
+  "uygun": true
+ },
+ "067": {
+  "yazi": "Bir de karbonmonoksit var: renksizdir ve kokusuzdur.",
+  "duyulan": "Bir de karbonmonoksit var, renksizdir ve kokusuzdur.",
+  "hata": 0,
+  "sure": 3.52,
+  "uygun": true
+ },
+ "068": {
+  "yazi": "Bakımsız ya da arızalı gazlı cihazlar onu üretebilir.",
+  "duyulan": "bakımsız ya da arızalı gazı cihazlar onu üretebilir.",
+  "hata": 1,
+  "sure": 3.18,
+  "uygun": true
+ },
+ "069": {
+  "yazi": "Evde karbonmonoksit dedektörü bulundur.",
+  "duyulan": "evde karbon monoksit dedektörü bulundur.",
+  "hata": 0,
+  "sure": 2.08,
+  "uygun": true
+ },
+ "070": {
+  "yazi": "Baş ağrısı ya da baş dönmesinden şüphelenirsen, cihazı kullanma, dışarı çık ve yardım iste.",
+  "duyulan": "Baş ağrısı ya da baş dönmesinden şöpelenirsen, cihazı kullanma, dışarı çık ve yardım iste.",
+  "hata": 1,
+  "sure": 5.26,
+  "uygun": true
+ },
+ "071": {
+  "yazi": "Duvardaki beyaz kutu artık o kadar gizemli değil.",
+  "duyulan": "Duvardaki beyaz kutu artık o kadar gizemli değil.",
+  "hata": 0,
+  "sure": 3.08,
+  "uygun": true
+ },
+ "072": {
+  "yazi": "Senin kombin en çok hangi sorunu çıkarıyor? Yorumlara yaz.",
+  "duyulan": "Senin kombin en çok hangi sorunu çıkarıyor? Yorumlara yaz.",
+  "hata": 0,
+  "sure": 3.3,
+  "uygun": true
+ },
+ "073": {
+  "yazi": "Sıradaki videoda peteğe yakından bakıyoruz: petek neden ısınmaz?",
+  "duyulan": "Sıradaki videoda peteye yakından bakıyoruz. Petek neden ısınmaz?",
+  "hata": 1,
+  "sure": 5.06,
+  "uygun": true
  }
 }
