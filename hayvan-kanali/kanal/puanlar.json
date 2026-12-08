@@ -406,6 +406,27 @@
      "sonuc": "TESLİM (çok iyi)"
     }
    ]
+  },
+  "deneme-3d/z13-mikrodalga-su": {
+   "turlar": [
+    {
+     "tur": 1,
+     "tarih": "2026-12-08",
+     "puan": {
+      "dogruluk": 9.0,
+      "guvenlik": 9.0,
+      "kanca": 8.0,
+      "anlatim": 8.0,
+      "baslik": 7.0,
+      "shorts": 8.0,
+      "ses": 8.0,
+      "gorsel": 8.0,
+      "teknik": 9.0
+     },
+     "toplam": 82.5,
+     "sonuc": "TESLİM"
+    }
+   ]
   }
  }
 }

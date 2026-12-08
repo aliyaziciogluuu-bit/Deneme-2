@@ -101,3 +101,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 08.12.2026 11:53 z13-mikrodalga-su: nano-banana-pro 2K 14 görsel ≈ 2,10 $ (tahmin; kanal sahibi onayı 11:50).
 - 08.12.2026 11:57 z13: 5 görsel yeniden (s1a, s2a, s2b, s4a, s5a) ≈ 0,75 $.
 - 08.12.2026 12:01 z13: Kling 7 klip ≈ 2,45 $.
+- 08.12.2026 13:04 z13-mikrodalga-su toplam: görsel 19 (14 + 5 yeniden) ≈ 2,85 $ + Kling 7 klip 2,45 $ + seslendirme → tahmini ≈ 5,3 $. Kalan kredi tahmini ≈ 4,4 $ (9,7 − 5,3). Bir sonraki Zack Shorts (≈4,6–5 $) için kredi yetmeyebilir.
