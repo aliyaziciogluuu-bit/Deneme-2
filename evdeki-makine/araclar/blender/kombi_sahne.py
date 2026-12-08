@@ -18,6 +18,7 @@ a = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else sys.argv[1:]
 SAHNE, CIKTI, W, H, ORNEK = a[0], a[1], int(a[2]), int(a[3]), int(a[4])
 ANIM = int(a[a.index("--anim") + 1]) if "--anim" in a else 0
 bpy.ops.wm.read_factory_settings(use_empty=True); sc = bpy.context.scene
+sc.render.resolution_x = W; sc.render.resolution_y = H; sc.render.resolution_percentage = 100  # etiket yerleşimi kadraj oranını bilsin
 random.seed(11)
 
 # kombi: duvar y=0 (oda -y), kombi merkezi
@@ -80,7 +81,7 @@ def kamera(kp, hp, lens, f=None):
     bpy.ops.object.camera_add(location=kp); k = bpy.context.object; sc.camera = k
     k.constraints.new("TRACK_TO").target = hd; k.data.lens = lens
     if f:
-        k.data.dof.use_dof = True; k.data.dof.focus_object = hd; k.data.dof.aperture_fstop = f
+        k.data.dof.use_dof = True; k.data.dof.focus_object = hd; k.data.dof.aperture_fstop = f * 2.2  # 8 Ara: yakın planlar daha net
     return k, hd
 
 
@@ -178,63 +179,234 @@ def oda():
 PETEK = (0.72, 0.45)   # petek merkezi x, alt z
 
 
+PARCA = {}      # ad → {"nes": [nesneler], "hedef": (x,y,z), "yazi": "Türkçe ad"}
+ETIKET = []     # (yazi, hedef, yön) — sahne sonunda kameraya dönük kurulur
+VURGU = set()   # öne çıkan parça adları (boşsa hiçbiri soluk değil)
+
+
+def parca(ad, yazi, hedef):
+    PARCA.setdefault(ad, {"nes": [], "hedef": hedef, "yazi": yazi})
+    return PARCA[ad]["nes"]
+
+
+def topla(liste, *nes):
+    for o in nes: liste.append(o)
+    return nes[0] if len(nes) == 1 else nes
+
+
+def somun(ad, mrk, r, eksen, liste):
+    return topla(liste, silindir(ad, mrk, r, r * 0.9, pirinc, eksen, 6))
+
+
 def kombi(kapakli=False, ic=True):
+    """Ayrıntılı kombi (8 Ara, kanal sahibi: 'modeller düz, ne nedir anlaşılmıyor'). Parçalar PARCA'ya kayıtlı → etiket + vurgu."""
     p = {}
     t = 0.012
     x0, z0 = KX, KZ
-    p["arka"] = kutu("k_arka", (x0, -0.02 - t / 2, z0), (KW, t, KH), beyaz)
-    for s in (-1, 1):
-        p[f"yan{s}"] = kutu(f"k_yan{s}", (x0 + s * (KW / 2 - t / 2), KY, z0), (t, KD, KH), beyaz, 0.004)
-    p["ust"] = kutu("k_ust", (x0, KY, z0 + KH / 2 - t / 2), (KW, KD, t), beyaz, 0.004)
-    p["alt"] = kutu("k_alt", (x0, KY, z0 - KH / 2 + t / 2), (KW, KD, t), beyaz, 0.004)
-    # ön kapak: kesitte yarı saydam, kapalıda opak
+    gv = parca("govde", "Kombi", (x0 + KW / 2, YF, z0 + 0.2))
+    p["arka"] = topla(gv, kutu("k_arka", (x0, -0.02 - t / 2, z0), (KW, t, KH), beyaz))
+    for s_ in (-1, 1):
+        p[f"yan{s_}"] = topla(gv, kutu(f"k_yan{s_}", (x0 + s_ * (KW / 2 - t / 2), KY, z0), (t, KD, KH), beyaz, 0.004))
+    p["ust"] = topla(gv, kutu("k_ust", (x0, KY, z0 + KH / 2 - t / 2), (KW, KD, t), beyaz, 0.004))
+    p["alt"] = topla(gv, kutu("k_alt", (x0, KY, z0 - KH / 2 + t / 2), (KW, KD, t), beyaz, 0.004))
     p["kapak"] = kutu("k_kapak", (x0, YF + t / 2, z0), (KW, t, KH), beyaz if kapakli else kapak_m, 0.006)
-    if not kapakli and SAHNE != "k6": p["kapak"].hide_render = True  # kesit: ön kapak yok (sütlü görünüyordu)
-    # alt kontrol şeridi + boş gösterge (rakamsız)
-    kutu("k_panel", (x0, YF - 0.005, z0 - KH / 2 + 0.05), (KW - 0.04, 0.012, 0.07), malzeme("panel", (0.75, 0.76, 0.78), puruz=0.3))
-    manometre((x0 - 0.1, YF - 0.012, z0 - KH / 2 + 0.05), 0.026, 0)
+    if not kapakli and SAHNE != "k6": p["kapak"].hide_render = True
+    topla(gv, kutu("k_panel", (x0, YF - 0.005, z0 - KH / 2 + 0.05), (KW - 0.04, 0.012, 0.07), malzeme("panel", (0.75, 0.76, 0.78), puruz=0.3), 0.004))
+    mn = parca("gosterge", "Basınç göstergesi", (x0 - 0.1, YF - 0.015, z0 - KH / 2 + 0.05))
+    n0 = len(bpy.data.objects); manometre((x0 - 0.1, YF - 0.012, z0 - KH / 2 + 0.05), 0.026, 0); mn += list(bpy.data.objects)[n0:]
     if not ic:
         return p
-    # brülör ve alevler
-    zb = z0 - 0.1
-    p["brulor"] = kutu("brulor", (x0 - 0.05, KY, zb), (0.22, 0.12, 0.035), celik, 0.003)
+    zb, ze, zp = z0 - 0.1, z0 + 0.03, z0 - KH / 2 + 0.14
+    yalitim = malzeme("yalitim", (0.62, 0.6, 0.56), puruz=0.9)
+    # yanma odası: arka ve yan yalıtım levhaları
+    yo = parca("yanma", "Yanma odası", (x0 - 0.17, KY - 0.06, zb + 0.07))
+    topla(yo, kutu("yo_arka", (x0 - 0.05, -0.05, ze - 0.04), (0.27, 0.01, 0.26), yalitim, 0.003))
+    for s_ in (-1, 1): topla(yo, kutu(f"yo_yan{s_}", (x0 - 0.05 + s_ * 0.135, KY + 0.03, ze - 0.04), (0.008, 0.2, 0.26), yalitim, 0.003))
+    # brülör: 7 rampa + manifold, her rampada alev sırası
+    br = parca("brulor", "Brülör", (x0 + 0.06, KY - 0.06, zb))
+    topla(br, kutu("br_manifold", (x0 - 0.05, KY + 0.075, zb - 0.012), (0.24, 0.02, 0.02), celik, 0.004))
     for i in range(7):
-        for j in range(2):
-            bx = x0 - 0.05 - 0.09 + i * 0.03; by = KY - 0.025 + j * 0.05
-            bpy.ops.mesh.primitive_cone_add(radius1=0.009, depth=0.035, location=(bx, by, zb + 0.035)); c = bpy.context.object; c.data.materials.append(alev_m)
-            bpy.ops.mesh.primitive_cone_add(radius1=0.006, depth=0.03, location=(bx, by, zb + 0.06)); c = bpy.context.object; c.data.materials.append(alev2_m)
-    # birincil eşanjör: bakır kanatlar + içinden geçen boru
-    ze = z0 + 0.03
-    for i in range(16):
-        kutu(f"kanat{i}", (x0 - 0.05 - 0.1 + i * 0.0133, KY, ze), (0.004, 0.12, 0.1), bakir)
-    for dz in (-0.03, 0.03):
-        silindir(f"es_boru{dz}", (x0 - 0.05, KY, ze + dz), 0.009, 0.24, bakir, "x")
-    # baca davlumbazı ve bacası
-    kutu("davlumbaz", (x0 - 0.05, KY, z0 + 0.15), (0.24, 0.16, 0.06), celik, 0.004)
-    silindir("baca", (x0 - 0.05, KY, z0 + KH / 2 + 0.12), 0.04, 0.32, celik)
-    # genleşme tankı (arka sağ, kırmızı yassı)
-    p["tank"] = silindir("tank", (x0 + 0.13, -0.02 - 0.05, z0 + 0.12), 0.075, 0.05, tank_m, "y", 48)
-    boru("tank_boru", [(x0 + 0.13, -0.07, z0 + 0.06), (x0 + 0.13, -0.07, z0 - 0.05), (x0 + 0.1, KY, z0 - 0.05)], 0.006, bakir)  # tank → eşanjör çıkış hattı
-    # pompa (alt sol): gövde + motor
-    zp = z0 - KH / 2 + 0.14
-    p["pompa"] = silindir("pompa", (x0 - 0.12, KY, zp), 0.04, 0.06, pompa_m, "y")
-    silindir("pompa_motor", (x0 - 0.12, KY - 0.06, zp), 0.03, 0.07, koyu, "y")
-    # plakalı eşanjör (alt orta)
+        bx = x0 - 0.05 - 0.09 + i * 0.03
+        topla(br, kutu(f"br_rampa{i}", (bx, KY, zb), (0.018, 0.15, 0.022), malzeme("rampa", (0.7, 0.72, 0.75), metal=0.8, puruz=0.3), 0.006))
+        for j in range(5):
+            by = KY - 0.06 + j * 0.03
+            bpy.ops.mesh.primitive_cone_add(radius1=0.007, depth=0.03, location=(bx, by, zb + 0.026)); c = bpy.context.object; c.data.materials.append(alev_m)
+            bpy.ops.mesh.primitive_cone_add(radius1=0.004, depth=0.022, location=(bx, by, zb + 0.048)); c = bpy.context.object; c.data.materials.append(alev2_m)
+    # gaz vanası (brülörün solunda, siyah gövde + bobin)
+    gvn = parca("gazvana", "Gaz vanası", (x0 - 0.2, KY - 0.04, zb - 0.06))
+    topla(gvn, kutu("gaz_vanasi", (x0 - 0.17, KY + 0.02, zb - 0.06), (0.05, 0.05, 0.04), koyu, 0.005))
+    topla(gvn, silindir("gaz_bobin", (x0 - 0.17, KY - 0.015, zb - 0.06), 0.014, 0.025, malzeme("bobin", (0.15, 0.15, 0.17), puruz=0.5), "y"))
+    topla(gvn, boru("gaz_hatti", [(x0 - 0.17, KY + 0.02, zb - 0.08), (x0 - 0.17, KY + 0.02, z0 - KH / 2 - 0.2)], 0.007, malzeme("gaz_boru", (0.85, 0.75, 0.2), metal=0.5, puruz=0.35)))
+    topla(gvn, boru("gaz_br", [(x0 - 0.145, KY + 0.02, zb - 0.06), (x0 - 0.12, KY + 0.075, zb - 0.06), (x0 - 0.12, KY + 0.075, zb - 0.02)], 0.006, celik))
+    # alev çubuğu ve ateşleme elektrodu (seramik tabanlı)
+    ac = parca("cubuk", "Alev çubuğu", (x0 + 0.085, KY - 0.02, zb + 0.06))
+    topla(ac, silindir("alev_cubugu_k", (x0 + 0.075, KY - 0.03, zb + 0.04), 0.0025, 0.07, celik), silindir("cubuk_seramik", (x0 + 0.075, KY - 0.03, zb + 0.0), 0.007, 0.02, malzeme("seramik_k", (0.93, 0.91, 0.86), puruz=0.6)))
+    # birincil eşanjör: ince kanatlar + kıvrımlı bakır boru (U dönüşler)
+    es = parca("esanjor", "Eşanjör", (x0 + 0.08, KY - 0.06, ze + 0.02))
+    for i in range(24):
+        topla(es, kutu(f"kanat{i}", (x0 - 0.05 - 0.11 + i * 0.0096, KY, ze), (0.0025, 0.13, 0.1), malzeme("kanat_m", (0.78, 0.8, 0.83), metal=0.7, puruz=0.3)))
+    for k, dz in enumerate((-0.03, 0.0, 0.03)):
+        topla(es, silindir(f"es_boru{k}", (x0 - 0.05, KY + (-0.035 if k % 2 == 0 else 0.035), ze + dz), 0.008, 0.26, bakir, "x"))
+    for k, (xx, dz) in enumerate(((x0 + 0.08, -0.015), (x0 - 0.18, 0.015))):
+        bpy.ops.mesh.primitive_torus_add(major_radius=0.035, minor_radius=0.008, location=(xx, KY, ze + dz), rotation=(0, 0, 0)); u_ = bpy.context.object
+        u_.rotation_euler = (0, math.radians(90), 0); u_.data.materials.append(bakir); bpy.ops.object.shade_smooth(); topla(es, u_)
+    # fan (salyangoz gövde) ve eş merkezli baca
+    fn = parca("fan", "Fan", (x0 + 0.06, KY - 0.04, z0 + 0.2))
+    topla(fn, silindir("fan_govde", (x0 - 0.05, KY, z0 + 0.2), 0.055, 0.07, malzeme("fan_m", (0.25, 0.27, 0.3), puruz=0.4), "y", 48))
+    topla(fn, kutu("fan_cikis", (x0 - 0.05, KY, z0 + 0.26), (0.06, 0.06, 0.06), malzeme("fan_m2", (0.25, 0.27, 0.3), puruz=0.4), 0.006))
+    topla(fn, silindir("fan_motor", (x0 - 0.05, KY - 0.05, z0 + 0.2), 0.025, 0.04, koyu, "y"))
+    topla(fn, kutu("davlumbaz", (x0 - 0.05, KY, z0 + 0.135), (0.27, 0.15, 0.04), celik, 0.006))
+    bc = parca("baca", "Baca", (x0 - 0.0, KY, z0 + KH / 2 + 0.2))
+    topla(bc, silindir("baca", (x0 - 0.05, KY, z0 + KH / 2 + 0.12), 0.05, 0.32, beyaz), silindir("baca_ic", (x0 - 0.05, KY, z0 + KH / 2 + 0.29), 0.03, 0.02, celik))
+    # genleşme tankı: yuvarlak kenarlı kırmızı, kelepçe ve hava ventili
+    tk = parca("tank", "Genleşme tankı", (x0 + 0.21, -0.07, z0 + 0.17))
+    tnk = silindir("tank", (x0 + 0.13, -0.02 - 0.05, z0 + 0.12), 0.075, 0.05, tank_m, "y", 64)
+    bv = tnk.modifiers.new("bv", "BEVEL"); bv.width = 0.018; bv.segments = 6; topla(tk, tnk); p["tank"] = tnk
+    topla(tk, silindir("tank_ventil", (x0 + 0.13, -0.1, z0 + 0.12), 0.006, 0.015, pirinc, "y"))
+    bpy.ops.mesh.primitive_torus_add(major_radius=0.077, minor_radius=0.004, location=(x0 + 0.13, -0.07, z0 + 0.12), rotation=(math.radians(90), 0, 0)); kl = bpy.context.object
+    kl.data.materials.append(celik); topla(tk, kl)
+    topla(tk, boru("tank_boru", [(x0 + 0.13, -0.07, z0 + 0.045), (x0 + 0.13, -0.07, z0 - 0.05), (x0 + 0.1, KY, z0 - 0.05)], 0.006, bakir))
+    # pompa: salyangoz gövde + çıkış ağzı + kanatlı motor + klemens kutusu
+    pm = parca("pompa", "Pompa", (x0 - 0.2, KY - 0.07, zp + 0.02))
+    pg = silindir("pompa", (x0 - 0.12, KY, zp), 0.038, 0.05, pompa_m, "y", 48); bv = pg.modifiers.new("bv", "BEVEL"); bv.width = 0.006; bv.segments = 3; topla(pm, pg); p["pompa"] = pg
+    topla(pm, silindir("pompa_agiz", (x0 - 0.12, KY, zp + 0.045), 0.014, 0.03, pompa_m))
+    topla(pm, silindir("pompa_motor", (x0 - 0.12, KY - 0.06, zp), 0.03, 0.07, koyu, "y", 32))
     for i in range(10):
-        kutu(f"plaka{i}", (x0 + 0.01, KY - 0.04 + i * 0.008, zp), (0.07, 0.005, 0.1), celik)
-    # yönlendirme vanası + emniyet ventili (alt sağ)
-    kutu("vana", (x0 + 0.1, KY, zp - 0.02), (0.05, 0.05, 0.05), pirinc, 0.004)
-    p["ventil"] = silindir("ventil", (x0 + 0.17, KY + 0.03, zp - 0.03), 0.014, 0.05, pirinc)
-    silindir("ventil_kol", (x0 + 0.17, KY + 0.03, zp + 0.005), 0.008, 0.02, malzeme("kirmizi_kol", (0.75, 0.1, 0.08), puruz=0.4))
-    boru("tahliye", [(x0 + 0.17, KY + 0.03, zp - 0.055), (x0 + 0.17, KY + 0.03, z0 - KH / 2 - 0.25)], 0.006, malzeme("plastik", (0.85, 0.85, 0.85), puruz=0.5))
-    # iç bakır borular
-    # em4 görsel RET: açık uç yok — pompa → (brülörün yanından) eşanjör girişi; eşanjör çıkışı → vana; vana → plakalı eşanjör → pompa; vana → ventil
-    boru("ic1", [(x0 - 0.12, KY, zp + 0.04), (x0 - 0.195, KY, zp + 0.04), (x0 - 0.195, KY, ze - 0.03), (x0 - 0.17, KY, ze - 0.03)], 0.007, bakir)
-    boru("ic2", [(x0 + 0.07, KY, ze + 0.03), (x0 + 0.1, KY, ze + 0.03), (x0 + 0.1, KY, zp + 0.005)], 0.007, bakir)
-    boru("ic3", [(x0 + 0.075, KY, zp - 0.02), (x0 + 0.046, KY, zp - 0.02)], 0.007, bakir)
-    boru("ic4", [(x0 - 0.024, KY, zp), (x0 - 0.08, KY, zp)], 0.007, bakir)
-    boru("ic5", [(x0 + 0.125, KY, zp - 0.02), (x0 + 0.17, KY, zp - 0.02), (x0 + 0.17, KY + 0.03, zp - 0.02)], 0.006, bakir)
+        a_ = i * math.pi / 5; topla(pm, kutu(f"pm_kanat{i}", (x0 - 0.12 + 0.031 * math.cos(a_), KY - 0.06, zp + 0.031 * math.sin(a_)), (0.004, 0.06, 0.004), koyu))
+    topla(pm, kutu("pm_klemens", (x0 - 0.12, KY - 0.06, zp + 0.038), (0.03, 0.035, 0.016), malzeme("klemens", (0.12, 0.12, 0.13), puruz=0.5), 0.003))
+    # otomatik hava purjörü (pompa üstünde küçük pirinç)
+    pj = parca("purjor", "Otomatik purjör", (x0 - 0.17, KY + 0.02, zp + 0.1))
+    topla(pj, silindir("purjor", (x0 - 0.12, KY, zp + 0.075), 0.01, 0.028, pirinc), silindir("purjor_kapak", (x0 - 0.12, KY, zp + 0.093), 0.006, 0.008, malzeme("pj_kapak", (0.1, 0.1, 0.1), puruz=0.5)))
+    # plakalı eşanjör: dalgalı plakalar, uç plakalar, cıvatalar, bağlantı ağızları
+    pl = parca("plaka", "Plakalı eşanjör", (x0 + 0.01, KY - 0.08, zp + 0.07))
+    for i in range(14):
+        topla(pl, kutu(f"plaka{i}", (x0 + 0.01, KY - 0.04 + i * 0.006, zp), (0.07, 0.0035, 0.11), malzeme("plaka_m", (0.8, 0.82, 0.85), metal=0.8, puruz=0.25), 0.002))
+    for yy in (KY - 0.048, KY + 0.044): topla(pl, kutu(f"uc_plaka{yy}", (x0 + 0.01, yy, zp), (0.08, 0.008, 0.12), malzeme("uc_plaka", (0.35, 0.37, 0.4), puruz=0.4), 0.003))
+    for dx in (-0.034, 0.034):
+        for dz in (-0.054, 0.054): topla(pl, silindir(f"civata{dx}{dz}", (x0 + 0.01 + dx, KY, zp + dz), 0.003, 0.1, celik, "y", 12))
+    for dx in (-0.02, 0.02):
+        for dz in (-0.035, 0.035): topla(pl, silindir(f"pl_agiz{dx}{dz}", (x0 + 0.01 + dx, KY - 0.06, zp + dz), 0.006, 0.02, pirinc, "y"))
+    # yönlendirme vanası: pirinç gövde + beyaz motor başlığı + kablo
+    vn = parca("vana", "Yönlendirme vanası", (x0 + 0.1, KY - 0.06, zp + 0.06))
+    topla(vn, kutu("vana", (x0 + 0.1, KY, zp - 0.02), (0.045, 0.045, 0.04), pirinc, 0.006))
+    topla(vn, silindir("vana_motor", (x0 + 0.1, KY, zp + 0.02), 0.02, 0.04, beyaz))
+    topla(vn, boru("vana_kablo", [(x0 + 0.1, KY, zp + 0.04), (x0 + 0.1, KY + 0.05, zp + 0.06), (x0 + 0.05, KY + 0.1, zp + 0.06)], 0.002, koyu))
+    # emniyet ventili: altıgen pirinç gövde + kırmızı başlık
+    vt = parca("ventil", "Emniyet ventili", (x0 + 0.2, KY - 0.03, zp + 0.02))
+    vtl = silindir("ventil", (x0 + 0.17, KY + 0.03, zp - 0.03), 0.014, 0.05, pirinc, "z", 6); topla(vt, vtl); p["ventil"] = vtl
+    topla(vt, silindir("ventil_kol", (x0 + 0.17, KY + 0.03, zp + 0.005), 0.01, 0.02, malzeme("kirmizi_kol", (0.75, 0.1, 0.08), puruz=0.4)))
+    topla(vt, boru("tahliye", [(x0 + 0.17, KY + 0.03, zp - 0.055), (x0 + 0.17, KY + 0.03, z0 - KH / 2 - 0.25)], 0.006, malzeme("plastik", (0.85, 0.85, 0.85), puruz=0.5)))
+    # elektronik kart (arka alt, yeşil)
+    ek = parca("kart", "Elektronik kart", (x0 - 0.02, -0.04, zp - 0.07))
+    topla(ek, kutu("kart", (x0 + 0.02, -0.03, zp - 0.065), (0.16, 0.006, 0.06), malzeme("pcb", (0.05, 0.3, 0.12), puruz=0.5), 0.002))
+    for i in range(9):
+        topla(ek, kutu(f"kart_parca{i}", (x0 - 0.05 + i * 0.018, -0.036, zp - 0.065 + (0.012 if i % 2 else -0.01)), (0.01, 0.006, 0.01), malzeme(f"kp{i % 3}", ((0.1, 0.1, 0.1), (0.75, 0.75, 0.78), (0.7, 0.55, 0.2))[i % 3], puruz=0.4)))
+    # iç bakır borular + rakor somunları (açık uç yok)
+    bo = parca("boru", "Borular", (x0 - 0.2, KY, ze - 0.03))
+    topla(bo, boru("ic1", [(x0 - 0.12, KY, zp + 0.06), (x0 - 0.195, KY, zp + 0.06), (x0 - 0.195, KY, ze - 0.03), (x0 - 0.17, KY, ze - 0.03)], 0.007, bakir))
+    topla(bo, boru("ic2", [(x0 + 0.07, KY, ze + 0.03), (x0 + 0.1, KY, ze + 0.03), (x0 + 0.1, KY, zp)], 0.007, bakir))
+    topla(bo, boru("ic3", [(x0 + 0.078, KY, zp - 0.02), (x0 + 0.05, KY, zp - 0.02)], 0.007, bakir))
+    topla(bo, boru("ic4", [(x0 - 0.03, KY, zp), (x0 - 0.082, KY, zp)], 0.007, bakir))
+    topla(bo, boru("ic5", [(x0 + 0.122, KY, zp - 0.02), (x0 + 0.17, KY, zp - 0.02), (x0 + 0.17, KY + 0.03, zp - 0.02)], 0.006, bakir))
+    for i, (pp, ek_) in enumerate((((x0 - 0.17, KY, ze - 0.03), "x"), ((x0 + 0.07, KY, ze + 0.03), "x"), ((x0 + 0.1, KY, zp + 0.0), "z"), ((x0 - 0.082, KY, zp), "x"), ((x0 + 0.05, KY, zp - 0.02), "x"))):
+        somun(f"somun{i}", pp, 0.011, ek_, bo)
+    # alttan çıkan bağlantılar: rakorlar
+    for i, xx in enumerate((x0 - 0.06, x0 + 0.06, x0 - 0.17, x0 + 0.17)):
+        somun(f"alt_rakor{i}", (xx, KY + 0.04 if abs(xx - x0) < 0.1 else KY + 0.02, ZA_ - 0.008), 0.014, "z", bo)
     return p
+
+
+ZA_ = KZ - KH / 2
+
+
+def merkez(ad):
+    bpy.context.view_layer.update(); pts = []
+    for o in PARCA[ad]["nes"]:
+        if o is None or o.type not in ("MESH", "CURVE"): continue
+        pts += [o.matrix_world @ Vector(c) for c in o.bound_box]
+    if not pts: return Vector(PARCA[ad]["hedef"])
+    return sum(pts, Vector()) / len(pts)
+
+
+def etiket(ad, yon=(0.12, 0.0, 0.06)):
+    """PARCA'daki parçanın adını, yanına ince çizgiyle koy (sahne sonunda kurulur)."""
+    if ad in PARCA: ETIKET.append((PARCA[ad]["yazi"], ("parca", ad), yon))
+
+
+def etiket_serbest(yazi, hedef, yon=(0.12, 0.0, 0.06)):
+    ETIKET.append((yazi, hedef, yon))
+
+
+def etiketleri_kur(kam, olcek=1.0):
+    """Etiketleri ekran düzleminde yerleştir: kadraj içinde, birbirine binmeden, kameraya yakın (hiçbir parçanın arkasında kalmaz)."""
+    if not ETIKET: return
+    kam.data.dof.use_dof = False   # etiketler kameraya yakın: bulanık kalmasın
+    from bpy_extras.object_utils import world_to_camera_view
+    font = bpy.data.fonts.load("/usr/share/fonts/opentype/inter/Inter-SemiBold.otf")
+    yaz_m = isik_m("etiket_yazi", (1, 1, 1), 2.2); hap_m = isik_m("etiket_hap", (0.02, 0.035, 0.09), 1.0); cizgi_m = isik_m("etiket_cizgi", (1.0, 0.75, 0.3), 2.0)
+    kol = bpy.data.collections.new("etiketler"); sc.collection.children.link(kol)
+    bpy.context.view_layer.update()
+    mw = kam.matrix_world; kl = Vector(mw.translation)
+    sag = (mw.to_3x3() @ Vector((1, 0, 0))).normalized(); ust = (mw.to_3x3() @ Vector((0, 1, 0))).normalized(); ileri = (mw.to_3x3() @ Vector((0, 0, -1))).normalized()
+    def olcu(D):   # D derinliğinde kadrajın gerçek genişlik/yüksekliği (projeksiyonla ölçülür)
+        c = kl + ileri * D; qx = world_to_camera_view(sc, kam, c + sag * 0.01); qy = world_to_camera_view(sc, kam, c + ust * 0.01)
+        return 0.01 / max(abs(qx.x - 0.5), 1e-6), 0.01 / max(abs(qy.y - 0.5), 1e-6)
+    def ekrandan(x, y, D):
+        fw_, fh_ = olcu(D); return kl + ileri * D + sag * (x - 0.5) * fw_ + ust * (y - 0.5) * fh_
+    yerlesen = []
+    for i, (yazi, hedef, yon) in enumerate(ETIKET):
+        h = merkez(hedef[1]) if isinstance(hedef, tuple) and hedef and hedef[0] == "parca" else Vector(hedef)
+        q = world_to_camera_view(sc, kam, h + Vector(yon) * olcek); qh = world_to_camera_view(sc, kam, h)
+        D = max(qh.z * 0.45, 0.05)                      # kameraya yakın derinlik
+        fw, fh = olcu(D)
+        boy = fh * (0.04 if YATAY else 0.031)
+        cu = bpy.data.curves.new(f"et{i}", "FONT"); cu.body = yazi; cu.font = font; cu.size = boy; cu.align_x = "CENTER"; cu.align_y = "CENTER"
+        to = bpy.data.objects.new(f"et{i}", cu); kol.objects.link(to); to.data.materials.append(yaz_m)
+        bpy.context.view_layer.update()
+        gen_ = max(to.dimensions.x, len(yazi) * boy * 0.56)
+        wn = (gen_ + boy * 1.0) / fw; hn = boy * 1.7 / fh
+        x = min(max(q.x, 0.05 + wn / 2), 0.95 - wn / 2); y = min(max(q.y, 0.06 + hn / 2), 0.94 - hn / 2)
+        for _ in range(30):   # binmesin: dikeyde kaydır
+            cak = [b_ for b_ in yerlesen if abs(b_[0] - x) < (b_[2] + wn) / 2 + 0.01 and abs(b_[1] - y) < (b_[3] + hn) / 2 + 0.006]
+            if not cak: break
+            y += (hn + 0.012) * (1 if y < 0.5 else -1)
+            y = min(max(y, 0.06 + hn / 2), 0.94 - hn / 2)
+        yerlesen.append((x, y, wn, hn))
+        uc = ekrandan(x, y, D)
+        bpy.ops.object.empty_add(location=uc); em = bpy.context.object
+        em.rotation_euler = mw.to_euler()               # kamerayla aynı yöne bakar
+        to.parent = em; to.location = (0, 0, boy * 0.05)
+        bpy.ops.mesh.primitive_plane_add(size=1); hp = bpy.context.object; kol.objects.link(hp); sc.collection.objects.unlink(hp)
+        hp.parent = em; hp.scale = (gen_ + boy * 1.0, boy * 1.7, 1); hp.data.materials.append(hap_m)
+        bv = hp.modifiers.new("bv", "BEVEL"); bv.affect = "VERTICES"; bv.width = boy * 0.5; bv.segments = 6
+        # çizgi: hedeften hapın kenarına
+        hd_ = ekrandan(qh.x, qh.y, D * 1.02); uc2 = ekrandan(x, y, D * 1.02)   # çizgi hapın arkasında: yazının üstünden geçmez
+        v = uc2 - hd_; L = v.length
+        if L > boy:
+            bpy.ops.mesh.primitive_cylinder_add(radius=boy * 0.06, depth=L, location=hd_ + v / 2); cz = bpy.context.object
+            cz.rotation_euler = v.to_track_quat("Z", "Y").to_euler(); cz.data.materials.append(cizgi_m); kol.objects.link(cz); sc.collection.objects.unlink(cz); cz.visible_shadow = False
+        bpy.ops.mesh.primitive_uv_sphere_add(radius=boy * 0.2, location=hd_); nk = bpy.context.object; nk.data.materials.append(cizgi_m)
+        kol.objects.link(nk); sc.collection.objects.unlink(nk)
+        for o in (to, hp, nk): o.visible_shadow = False
+    try:   # konturu etiketlere çizme
+        ls = sc.view_layers[0].freestyle_settings.linesets
+        if not ls: ls.new("kontur")
+        ls[0].select_by_collection = True; ls[0].collection = kol; ls[0].collection_negation = "EXCLUSIVE"
+    except Exception as e_:
+        print("etiket kontur", e_)
+
+
+def vurgula():
+    """VURGU dışındaki kombi parçaları soluk, yarı saydam (x-ray); vurgulanan parça hafif parlar."""
+    if not VURGU: return
+    hayalet = malzeme("hayalet", (0.45, 0.5, 0.6), puruz=0.5, alfa=0.07)
+    for ad, v in PARCA.items():
+        for o in v["nes"]:
+            if o is None or not hasattr(o, "data") or o.data is None: continue
+            if ad in VURGU:
+                continue
+            if ad in ("govde", "yanma") : continue
+            o.data.materials.clear(); o.data.materials.append(hayalet); o.visible_shadow = False
 
 
 ZA = KZ - KH / 2   # kombi alt z
@@ -256,8 +428,9 @@ def tesisat():
 
 
 # ---------------- sahneler
-dunya_rengi((0.008, 0.01, 0.02) if SAHNE in ("k1", "k1b", "k2", "k6") else (0.03, 0.035, 0.055))  # ayrıntı çekimlerinde metal kararmasın
-if SAHNE in ("k1", "k1b", "k2", "k6"):
+dunya_rengi((0.008, 0.01, 0.02) if (SAHNE in ("k1", "k1b", "k2", "k6") or SAHNE.startswith("kp_")) else (0.03, 0.035, 0.055))  # ayrıntı çekimlerinde metal kararmasın
+KP = SAHNE.startswith("kp_")
+if SAHNE in ("k1", "k1b", "k2", "k6") or KP:
     oda()
     p = kombi(kapakli=(SAHNE == "k6"), ic=True)
     git, don = tesisat()
@@ -268,7 +441,7 @@ if SAHNE in ("k1", "k1b", "k2", "k6"):
     # akış: gidiş turuncu, dönüş mavi (kombinin içinde de devam eder)
     zp_, ze_ = ZA + 0.14, KZ + 0.03
     ic_git = [(KX - 0.195, KY, zp_ + 0.04), (KX - 0.195, KY, ze_ - 0.03), (KX + 0.07, KY, ze_ - 0.03), (KX + 0.1, KY, ze_ + 0.03), (KX + 0.1, KY, zp_ - 0.02), (KX + 0.06, KY + 0.04, ZA)] + git
-    if SAHNE != "k1b":  # durağan iç yakın planda akış noktaları havada asılı görünüyordu
+    if SAHNE != "k1b" and not KP:  # durağan iç yakın planda akış noktaları havada asılı görünüyordu
         akis("g", ic_git if SAHNE != "k6" else git, 26, 0.012, sicak_m, 0.025)
         akis("d", don + [(KX - 0.12, KY + 0.04, zp_ - 0.04)], 22, 0.012, soguk_m, 0.025)
     if SAHNE == "k1":
@@ -278,11 +451,24 @@ if SAHNE in ("k1", "k1b", "k2", "k6"):
             k.keyframe_insert("location", frame=1); k.location = k0 + (hdv - k0) * 0.28; k.keyframe_insert("location", frame=ANIM)
     elif SAHNE == "k1b":
         kamera((0.32, -0.95, 1.45), (KX, KY, KZ - 0.02), 40, 4.0)
+        for ad, yon in (("pompa", (-0.06, -0.04, -0.09)), ("plaka", (0.0, -0.06, -0.12)), ("vana", (0.07, -0.04, -0.11)), ("brulor", (-0.1, -0.04, -0.06)),
+                        ("esanjor", (-0.1, -0.04, 0.08)), ("tank", (0.02, -0.04, 0.12)), ("fan", (0.1, -0.04, 0.05))):
+            etiket(ad, yon)
+    elif KP:
+        ad = SAHNE[3:]; VURGU.add(ad); h = merkez(ad)
+        kamera(tuple(h + Vector((0.12, -0.5, 0.05))), tuple(h), 45, 9.0)
+        for nm in ("k_yan1", "k_yan-1", "yo_yan1", "yo_yan-1"): bpy.data.objects[nm].hide_render = True
+        if ad not in ("brulor", "cubuk", "esanjor", "gazvana"):
+            for o in bpy.data.objects:
+                if o.name.startswith("Cone"): o.hide_render = True
+        etiket(ad, (0.07, -0.04, 0.07))
     elif SAHNE == "k2":
         k, hd = kamera((0.95, -2.7, 1.0), (0.38, -0.05, 0.98), 30, 8.0)
         for i, (b, s, mm) in enumerate((((KX + 0.13, -0.12, 0.6), (KX + 0.13, -0.12, 0.3), sicak_m), ((PETEK[0] - 0.55, -0.12, 0.3), (PETEK[0] - 0.45, -0.12, 0.3), sicak_m),
                                          ((PETEK[0] + 0.45, -0.12, 0.12), (PETEK[0] + 0.3, -0.12, 0.12), soguk_m), ((KX - 0.13, -0.12, 0.3), (KX - 0.13, -0.12, 0.6), soguk_m))):
             ok(f"ok{i}", b, s, 0.02, mm)
+        etiket_serbest("Kombi", (KX + KW / 2, KY, KZ + 0.2), (0.2, 0, 0.1)); etiket_serbest("Petek", (PETEK[0] + 0.3, -0.07, PETEK[1] + 0.45), (0.15, 0, 0.12))
+        etiket_serbest("Sıcak gidiş", (KX + 0.13, -0.12, 0.45), (-0.3, 0, 0.05)); etiket_serbest("Soğuk dönüş", (PETEK[0] + 0.36, -0.06, 0.12), (0.15, 0, 0.12))
     else:  # k6: kapak kapanır
         kamera((0.5, -2.2, 1.35), (KX, KY, KZ - 0.05), 34, 5.6)
         kp = p["kapak"]
@@ -622,6 +808,19 @@ if SAHNE == "k7":
     isik((0.5, -0.8, 0.5), (0, 0, 0), 30, 1.0, (1.0, 0.92, 0.85)); isik((-0.6, -0.5, -0.2), (0, 0, 0), 12, 1.2, (0.6, 0.7, 1.0))
     kamera((0.1, -0.42, 0.06), (0, 0, 0), 50, 8.0)
 
+vurgula()
+if sc.camera is not None: etiketleri_kur(sc.camera)
+# ince kontur (parçalar birbirinden ayrışsın); etiketler ve soluk parçalar hariç değil — x-ray görünümü
+sc.render.use_freestyle = True; sc.view_layers[0].use_freestyle = True
+if not sc.view_layers[0].freestyle_settings.linesets: sc.view_layers[0].freestyle_settings.linesets.new("kontur")
+sc.render.line_thickness_mode = "ABSOLUTE"; sc.render.line_thickness = max(1.0, max(W, H) / 1100)
+try:
+    ls = sc.view_layers[0].freestyle_settings.linesets[0]
+    if ls.linestyle is None: ls.linestyle = bpy.data.linestyles.new("kontur_stil")
+    ls.linestyle.color = (0.04, 0.05, 0.09); ls.linestyle.thickness = max(1.0, max(W, H) / 1100)
+    ls.select_by_visibility = True; ls.select_by_edge_types = True; ls.select_silhouette = True; ls.select_border = True; ls.select_crease = False
+except Exception as e_:
+    print("freestyle ayar", e_)
 sc.render.engine = "CYCLES"; sc.cycles.samples = ORNEK; sc.cycles.use_denoising = True
 sc.cycles.max_bounces = 12; sc.cycles.transmission_bounces = 12; sc.cycles.transparent_max_bounces = 16
 sc.render.resolution_x = W; sc.render.resolution_y = H
