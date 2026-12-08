@@ -77,3 +77,4 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 ## Kanal sahibi kararı (8 Ara): harcama dışı işlerde sormadan devam
 - "Bazı şeyleri bana sormadan yap." Para gerektirmeyen her adım (modelleme, çizim, kurgu, denetim turları, düzeltmeler, commit) sorulmadan yürür; soru beklerken iş durmaz. Harcama (görsel, klip, ses) ve kırmızı çizgiler için onay kuralı AYNEN geçerli.
 - Ders: 7 Ara gecesi cevabı "Başlayayım mı?" sorusuyla bitirince iş sabaha kadar durdu. Harcama içermeyen sıradaki işi sormadan başlat.
+- GÜNCELLEME (8 Ara 08:40, kanal sahibi): "Hayır para isteyenleri de yap." → Harcamalar da sorulmadan yapılır. Sınır (skill tahmini): Shorts başına ≈5 $, uzun video başına ≈15 $; bunu aşacaksa ya da Avlu/ZK ile ortak Replicate bakiyesini zorlayacaksa önce sorulur. Her harcama yine butce.md'ye yazılır ve kanal sahibine sonradan bildirilir. Kırmızı çizgiler (marka, tamir tarifi, kişisel bilgi) aynen geçerli.

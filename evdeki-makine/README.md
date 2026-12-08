@@ -36,7 +36,7 @@ Avludaki Komşular ve Zaman Kapsülü'nden **tamamen ayrı**: aynı video iki ka
 1. **Denetçiye göstermeden hiçbir şey teslim edilmez** (ZK 5 Ara): yeni video, onaylı videoya yapılan her düzeltme, kapak ve kanal görselleri dahil. Görsel/kurgu → kalite kontrol (gerekirse görsel denetçi); metin → metin editörü; bilgi → bilgi kontrol. "Kendim baktım" yetmez.
 2. **Bilgi ONAY'ı gelmeden görsele para yok.** Bilgi kontrolcüsünün önerisi de doğrulanır (Avlu "Alo 174" dersi).
 3. **İlk kare kapısı:** ilk kare videonun en çarpıcı sonucu/anı olur (kesitte kaynayan su, donan buzdolabı borusu…), hazırlık sahnesi değil. Yazısız ilk kare görsel denetçiye "0,5 sn'de ne görüyorsun?" diye gösterilir; cevap konuyu söylemiyorsa RET, klip parası harcanmaz.
-4. **Her harcama öncesi maliyet + açık "evet/başla"**; `butce.md`'ye yazılır. Replicate hesabı üç kanalla ortak.
+4. **Harcama (8 Ara kanal sahibi kararı):** onay beklemeden yapılır; sınır Shorts ≈5 $, uzun video ≈15 $ (aşarsa önce sorulur). Her harcama `butce.md`ye yazılır ve sonradan bildirilir. Replicate hesabı üç kanalla ortak.
 5. **Politika:** her video özce farklı mekanizma; iskelet türü döner; onay dosyasına "Önceki iki videodan farkı:" satırı (yoksa metin editörü RET).
 6. **Veri disiplini:** ilk 5 saat yanıltıcı, hüküm 24 ve 72 saatte. 4 video + 72 saat verisi olmadan yön değişmez. Her videoda tek yeni değişken test edilir.
 7. Planlı videoda "Şimdi yayınla" yok; yayınlanmış/planlı video silinmez, yeniden yüklenmez.
