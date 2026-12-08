@@ -298,7 +298,7 @@ Başlamadan: İçerikler → süzgeç "Planlandı" listesinin ekran görüntüs�
 Sabit yorum yayın günü (18 Ara 18:00 sonrası) eklenecek: İndirilenler\mikrodalga-su_sabit_yorum.txt.
 ```
 
-## ON DÖRDÜNCÜ KOMUT (08.12.2026 17:20 — z14 yara yalatma yükleme + planlama; kanal sahibi onayı 08.12.2026 "23 Ara Çar 18:00")
+## ON DÖRDÜNCÜ KOMUT (08.12.2026 17:11 — z14 yara yalatma yükleme + planlama; kanal sahibi onayı 08.12.2026 "23 Ara Çar 18:00")
 ```
 YouTube Studio (masaüstü), kanal: Avludaki Komşular. Saatler İstanbul saati.
 YASAKLAR: video silme yok, yeniden yükleme yok (yalnız aşağıdaki 1 YENİ yükleme), hiçbir videoda "Şimdi yayınla" yok, planlı videoyu "Herkese açık"a çevirme yok, başka videoların tarihine dokunma.
