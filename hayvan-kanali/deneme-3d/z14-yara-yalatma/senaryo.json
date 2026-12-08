@@ -41,7 +41,7 @@
   "U.S. CDC. \"Clinical Overview of Capnocytophaga\" (sağlık çalışanları sayfası): https://www.cdc.gov/capnocytophaga/hcp/clinical-overview/index.html",
   "NHS. \"Animal and human bites\" (belirtiler: kızarıklık, şişlik, yüksek ateş): https://www.nhs.uk/conditions/animal-and-human-bites/"
  ],
- "sabit_yorum": "Köpeğin yarana yaklaşırsa yalatır mısın? Evet ya da hayır yaz 🐶 Bu video sağlık tavsiyesi değildir.",
+ "sabit_yorum": "Köpeğin yarana yaklaşırsa yalatır mısın? Evet ya da hayır yaz 🐶 Enfeksiyon nadirdir, çoğu insan hastalanmaz; bu video sağlık tavsiyesi değildir.",
  "sahneler": [
   {
    "ad": "Köpek ve yara",
@@ -61,9 +61,9 @@
      ]
     },
     {
-     "yazi": "Suçlu ne köpek ne de kir; ağzında yaşayan bir bakteri.",
+     "yazi": "Köpek suçlu değil; ağzında yaşayan bakteriler yaraya sorun çıkarabilir.",
      "kelime": 10,
-     "dayanak": "CDC 'About Capnocytophaga' (AÇILDI 08.12.2026): 'Many kinds of bacteria are found in the mouths of dogs and cats. One common group of bacteria are called Capnocytophaga.' 'Capnocytophaga bacteria are commonly found in the mouths of dogs and cats.' 'Yara temizlenir sanırsın' kaynaksız çerçeve (yaygın inanış), bilgi iddiası değil; konu avcısı notu: 'köpek tükürüğü iyileştirir' inancı yaygın (konu_adaylari.md). 'birçok' CDC 'many' karşılığı. | 08.12.2026 15:50 patron: z13 ile aynı 'sanırsın; ama' kalıbı kaldırıldı (çeşitlilik kuralı), mit çerçevesi 'diye bilinir; oysa'. | 08.12.2026 15:52 bilgi kontrolü tur 1 ONAY önerisi uygulandı. | 08.12.2026 16:45 metin editörü RET düzeltmesi: iskelet süreç, 2. cümle 'sonucu söyle nedeni sakla', ara kanca 'Asıl sorun şu:', c1 kapağı tekrar etmez, çekince yalnız c1'de 'nadiren'.",
+     "dayanak": "CDC 'About Capnocytophaga' (AÇILDI 08.12.2026): 'Many kinds of bacteria are found in the mouths of dogs and cats. One common group of bacteria are called Capnocytophaga.' 'Capnocytophaga bacteria are commonly found in the mouths of dogs and cats.' 'Yara temizlenir sanırsın' kaynaksız çerçeve (yaygın inanış), bilgi iddiası değil; konu avcısı notu: 'köpek tükürüğü iyileştirir' inancı yaygın (konu_adaylari.md). 'birçok' CDC 'many' karşılığı. | 08.12.2026 15:50 patron: z13 ile aynı 'sanırsın; ama' kalıbı kaldırıldı (çeşitlilik kuralı), mit çerçevesi 'diye bilinir; oysa'. | 08.12.2026 15:52 bilgi kontrolü tur 1 ONAY önerisi uygulandı. | 08.12.2026 16:45 metin editörü RET düzeltmesi: iskelet süreç, 2. cümle 'sonucu söyle nedeni sakla', ara kanca 'Asıl sorun şu:', c1 kapağı tekrar etmez, çekince yalnız c1'de 'nadiren'. | 08.12.2026 16:48 bilgi kontrolü tur 2 RET önerisi (kaynaksız dışlama yok; 'bulunabilir' çekincesi).",
      "sahne": "a çekim: Necmi'nin dizine bakıp 'iyidir' diye gülümseyen yüzü; Karamel yanında oturur. | b çekim: 3D eğitim modeli tarzı, yazısız: köpek ağzı/dişleri makro, düz arka plan, küçük renkli bakteri benzeri noktalar; durağan görsel + yavaş yakınlaşma.",
      "grafik": {
       "metin": "AĞIZDA BAKTERİ",
@@ -75,9 +75,9 @@
      "sfx": []
     },
     {
-     "yazi": "Çoğu insan hastalanmaz; benzerleri senin ağzında da yaşar.",
+     "yazi": "Çoğu insan hastalanmaz; benzerleri insan ağzında da bulunabilir.",
      "kelime": 8,
-     "dayanak": "CDC 'About Capnocytophaga' (AÇILDI 08.12.2026): 'Capnocytophaga bacteria can cause a rare but potentially serious infection.' 'Most people who have contact with a dog or cat do not become sick.' 'Most dog or cat bites do not lead to a Capnocytophaga infection or any illness.' CDC klinik özet (AÇILDI 08.12.2026): 'Capnocytophaga is a rare opportunistic infection'. Mini cevap (20 sn içinde), panik yok. | 08.12.2026 15:52 bilgi kontrolü tur 1 ONAY önerisi uygulandı. | 08.12.2026 16:45 metin editörü RET düzeltmesi: iskelet süreç, 2. cümle 'sonucu söyle nedeni sakla', ara kanca 'Asıl sorun şu:', c1 kapağı tekrar etmez, çekince yalnız c1'de 'nadiren'.",
+     "dayanak": "CDC 'About Capnocytophaga' (AÇILDI 08.12.2026): 'Capnocytophaga bacteria can cause a rare but potentially serious infection.' 'Most people who have contact with a dog or cat do not become sick.' 'Most dog or cat bites do not lead to a Capnocytophaga infection or any illness.' CDC klinik özet (AÇILDI 08.12.2026): 'Capnocytophaga is a rare opportunistic infection'. Mini cevap (20 sn içinde), panik yok. | 08.12.2026 15:52 bilgi kontrolü tur 1 ONAY önerisi uygulandı. | 08.12.2026 16:45 metin editörü RET düzeltmesi: iskelet süreç, 2. cümle 'sonucu söyle nedeni sakla', ara kanca 'Asıl sorun şu:', c1 kapağı tekrar etmez, çekince yalnız c1'de 'nadiren'. | 08.12.2026 16:48 bilgi kontrolü tur 2 RET önerisi (kaynaksız dışlama yok; 'bulunabilir' çekincesi).",
      "sahne": "a çekim: Karamel kuyruğunu sallayarak Necmi'ye bakar, mutlu ve sakin; Necmi gülümser. | b çekim: Karamel başını yana eğer (merak).",
      "sfx": []
     },

@@ -25,8 +25,8 @@ CDC-HCP = https://www.cdc.gov/capnocytophaga/hcp/clinical-overview/index.html
 | # | Cümle | Kaynak | Alıntı |
 |---|---|---|---|
 | 1 | Köpeğin yaladığı yaradan, nadiren de olsa kana mikrop geçebilir. | CDC About | "...if ... the dog or cat's saliva (spit) gets into an open wound or sore." + "can spread to ... blood stream (sepsis)" + "rare but potentially serious infection" |
-| 2 | Suçlu ne köpek ne de kir; ağzında yaşayan bir bakteri. | CDC About | "Capnocytophaga bacteria are commonly found in the mouths of dogs and cats." |
-| 3 | Çoğu insan hastalanmaz; benzerleri senin ağzında da yaşar. | CDC About | "Most people who have contact with a dog or cat do not become sick." / "the kinds of Capnocytophaga found in people's mouths" (köpeği hasta etmez iddiası arşiv metninde yok → kullanılmadı) |
+| 2 | Köpek suçlu değil; ağzında yaşayan bakteriler yaraya sorun çıkarabilir. (16:48) | CDC About | "Many kinds of bacteria are found in the mouths of dogs and cats." + "saliva (spit) gets into an open wound or sore" |
+| 3 | Çoğu insan hastalanmaz; benzerleri insan ağzında da bulunabilir. (16:48) | CDC About | "Most people who have contact with a dog or cat do not become sick." / "the kinds of Capnocytophaga found in people's mouths" (köpeği hasta etmez iddiası arşiv metninde yok → kullanılmadı) |
 | 4 | Asıl sorun şu: bakteri açık yaradan içeri geçebilir. | CDC About | "saliva (spit) gets into an open wound or sore" |
 | 5 | Bağışıklığı zayıfsa kana karışıp ağır hastalık yapabilir. | CDC About | "weakened immune systems ... higher risk"; "blood stream (sepsis)" |
 | 7 | Köpeğini sev ama yaranı yalatma. | — | öğüt, bilgi iddiası değil |
