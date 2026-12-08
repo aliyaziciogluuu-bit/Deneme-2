@@ -55,9 +55,9 @@
      "sfx": [
       {
        "ad": "freesound/yalama_kisa.mp3",
-       "t": 0.0,
-       "db": -20,
-       "sure": 0.6
+       "t": 1.93,
+       "db": -22,
+       "sure": 0.25
       }
      ]
     },
@@ -71,7 +71,8 @@
       "renk": "sari",
       "y": 0.14,
       "olcek": 0.85,
-      "sure": 2.0
+      "sure": 1.7,
+      "gecikme": 2.46
      },
      "sfx": []
     },
@@ -80,14 +81,7 @@
      "kelime": 6,
      "dayanak": "CDC 'About Capnocytophaga' (AÇILDI 08.12.2026): 'Capnocytophaga bacteria can cause a rare but potentially serious infection.' 'Most people who have contact with a dog or cat do not become sick.' 'Most dog or cat bites do not lead to a Capnocytophaga infection or any illness.' CDC klinik özet (AÇILDI 08.12.2026): 'Capnocytophaga is a rare opportunistic infection'. Mini cevap (20 sn içinde), panik yok. | 08.12.2026 15:52 bilgi kontrolü tur 1 ONAY önerisi uygulandı.",
      "sahne": "a çekim: Karamel kuyruğunu sallayarak Necmi'ye bakar, mutlu ve sakin; Necmi gülümser. | b çekim: Karamel başını yana eğer (merak).",
-     "sfx": [
-      {
-       "ad": "freesound/ding.mp3",
-       "t": 0.0,
-       "db": -24,
-       "sure": 0.4
-      }
-     ]
+     "sfx": []
     },
     {
      "yazi": "Peki nasıl? Bakteri açık yaradan içeri geçebilir.",
@@ -99,9 +93,17 @@
       "renk": "sari",
       "y": 0.14,
       "olcek": 0.85,
-      "sure": 2.0
+      "sure": 1.3,
+      "gecikme": 1.48
      },
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 0.55,
+       "db": -24,
+       "sure": 0.4
+      }
+     ]
     },
     {
      "yazi": "Bağışıklığı zayıfsa bakteri kana karışıp ağır hastalık yapabilir.",
@@ -113,7 +115,8 @@
       "renk": "sari",
       "y": 0.14,
       "olcek": 0.85,
-      "sure": 2.0
+      "sure": 1.6,
+      "gecikme": 1.28
      },
      "sfx": []
     },
@@ -128,7 +131,8 @@
       "isaret": "onay",
       "y": 0.14,
       "olcek": 0.85,
-      "sure": 1.8
+      "sure": 1.2,
+      "gecikme": 1.2
      },
      "sfx": []
     },
@@ -140,7 +144,7 @@
      "sfx": [
       {
        "ad": "freesound/havlama_kucuk.mp3",
-       "t": 2.0,
+       "t": 1.98,
        "db": -20,
        "sure": 0.4
       }
