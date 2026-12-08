@@ -1,0 +1,51 @@
+{
+ "000": {
+  "yazi": "Köpeğini önceden hazırlarsan, fişek gecesi sakin kalabilir.",
+  "duyulan": "Köpeğini önceden hazırlarsam fişek gecesi sakin kalabilir.",
+  "hata": 1,
+  "sure": 3.42,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Korkan köpek, kaçmak için aniden fırlayabilir.",
+  "duyulan": "Korkan köpek kaçmak için aniden fırlayabilir.",
+  "hata": 0,
+  "sure": 2.62,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Dur, bitmedi: fişek köpeğin kulağında çınlamaya, hatta işitme kaybına yol açabilir.",
+  "duyulan": "Dur bitmedi, fişek köpeğin kulağında çınlamaya hatta işitme kaybına yol açabilir.",
+  "hata": 0,
+  "sure": 4.76,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Fişekler başlamadan önce, gün ışığında yürüyüşe çık.",
+  "duyulan": "Fişekler başlamadan önce gün ışığında yürüyüşe çık.",
+  "hata": 0,
+  "sure": 2.8,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Sonra pencereleri ve perdeyi kapat; köpeğin kaçamayacağından emin ol.",
+  "duyulan": "Sonra pencereleri ve perdeyi kapat, köpeğin kaçamayacağından emin ol.",
+  "hata": 0,
+  "sure": 3.58,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Oyuncaklı, güvenli bir köşe hazırla; köpeğin çipli de olsun.",
+  "duyulan": "oyuncaklığı güvenli bir köşe hazırla. Köpeğin çipli de olsun.",
+  "hata": 1,
+  "sure": 3.22,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Korkarsa zorlama; çok korkuyorsa veteriner hekime danış.",
+  "duyulan": "Korkarsa zorlama, çok korkuyorsa veteriner hekime danış.",
+  "hata": 0,
+  "sure": 3.34,
+  "uygun": true
+ }
+}

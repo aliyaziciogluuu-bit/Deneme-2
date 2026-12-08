@@ -1,0 +1,49 @@
+{
+ "model": "kling",
+ "bitis": "ayni",
+ "not": "08.12.2026 22:30: 7 klip (maks.), her 'a' çekimi klip, her 'b' durağan + yakınlaşma; iki durağan art arda yok; s7b durağan döngü karesi (s1a kadrajı, Karamel sakın), ayrı klip yok. Hepsinde start = end_image = aynı görsel (morf önleme). s1a ilk saniyede belirgin hareket; ilk 0,6 sn şeritle kontrol edilmeden diğerleri üretilmez.",
+ "klipler": [
+  {
+   "ad": "s1a",
+   "gorsel": "s1a",
+   "sure": 5,
+   "istem": "Sudden fast motion in the first second: a firework flashes in the window, the dog flinches and quickly turns its head toward the closed door while still glancing at the camera, ears pulled back, the man tightens his grip on the leash, then the dog settles back to the starting pose; static camera, tiny push-in. The door stays closed. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white face stripe, white tail tip, floppy ears, black nose, red collar with silver tag, four legs), the man keeps exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no genitals, no blood, no text, no letters, no smoke."
+  },
+  {
+   "ad": "s2a",
+   "gorsel": "s2a",
+   "sure": 5,
+   "istem": "The dog leans eagerly forward through the doorway pulling on the leash, the man's hand holds the leash taut and firm so the dog stays in the doorway, then the dog eases back to the starting pose; static camera. The dog never leaves the doorway. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white face stripe, white tail tip, floppy ears, black nose, red collar with silver tag, four legs), the man keeps exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no genitals, no blood, no text, no letters, no smoke."
+  },
+  {
+   "ad": "s3a",
+   "gorsel": "s3a",
+   "sure": 5,
+   "istem": "The dog's ear twitches gently and the soft rings of light pulse slowly into the ear, the far window glow flickers faintly; static macro camera, very slow push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white face stripe, white tail tip, floppy ears, black nose, red collar with silver tag, four legs), the man keeps exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no genitals, no blood, no text, no letters, no smoke."
+  },
+  {
+   "ad": "s4a",
+   "gorsel": "s4a",
+   "sure": 5,
+   "istem": "The dog wags its tail happily and looks up at the man with a smile, ears bouncing softly, the man smiles back; they stay in place, static camera, slow push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white face stripe, white tail tip, floppy ears, black nose, red collar with silver tag, four legs), the man keeps exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no genitals, no blood, no text, no letters, no smoke."
+  },
+  {
+   "ad": "s5a",
+   "gorsel": "s5a",
+   "sure": 5,
+   "istem": "The man smooths the curtain edge with his hand, the faint firework glow flickers softly behind the curtain, the dog glances at the window then back up at him; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white face stripe, white tail tip, floppy ears, black nose, red collar with silver tag, four legs), the man keeps exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no genitals, no blood, no text, no letters, no smoke."
+  },
+  {
+   "ad": "s6a",
+   "gorsel": "s6a",
+   "sure": 5,
+   "istem": "The dog sniffs the soft toy on the cushion bed and wags its tail, the man pats the blanket with a smile; static camera, slow push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white face stripe, white tail tip, floppy ears, black nose, red collar with silver tag, four legs), the man keeps exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no genitals, no blood, no text, no letters, no smoke."
+  },
+  {
+   "ad": "s7a",
+   "gorsel": "s7a",
+   "sure": 5,
+   "istem": "The dog breathes slowly, one ear twitches, it slowly blinks, the man gently strokes its head, the curtain glow flickers faintly; static camera, very slow push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog keeps exactly the same look (caramel fur, white chest blaze, white face stripe, white tail tip, floppy ears, black nose, red collar with silver tag, four legs), the man keeps exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no genitals, no blood, no text, no letters, no smoke."
+  }
+ ]
+}
