@@ -10,3 +10,10 @@
 - Görsel denetçi tur 1: RET (k1b kopuk borular + havada akış noktaları; k4 su atma görünmüyor; manometre sahnesi yok). Düzeltme: iç borular bağlandı, k1b'de akış yok, iç akış boru üstünden; k4 kırmızı başlık kalkar + 9 iri damla; yeni k7 manometre (rakamsız, ibre yeşilden kırmızıya) s1 ve s7'de; kombi panelinde manometre.
 - Görsel denetçi tur 2: RET (yalnız k4 başlığı havada) → mil eklendi → tur 3 KABUL.
 - Teslim (8 Ara): em4_kombi_basinc.mp4 (= video.mp4, cmp aynı), 27,4 sn, -14,7 LUFS, 15/15 test GEÇTİ. Harcama: yalnız seslendirme (≈0,03–0,1 $).
+
+## v2 — okunurluk (kanal sahibi: "modeller düz, ne nedir anlaşılmıyor")
+- Ayrıntılı kombi modeli, Türkçe parça etiketleri (çizgili), ince kontur, net yakın planlar. Ses ve metin değişmedi.
+- Kalite kontrol: ONAY (ses 8, görsel 8, teknik 9).
+- Görsel denetçi tur 1: RET (k4 tahliye etiketi damlayı örtüyor; k2 sıcak gidiş çizgisiz, boruları örtüyor; k1b etiketler parçaları örtüyor, alt etiketler Shorts arayüzünde). Düzeltme: aday taramalı etiket yerleşimi (engel: parça, ok, damla, alev; çizgiler kesişmez; dikeyde alt %21 ve sağ %14 yasak), dikey k1b 4 etiket, k2 dikey geniş açı.
+- Görsel denetçi tur 2: KABUL (küçük notlar: k1b eşanjör çizgisi genleşme etiketinin arkasından geçiyor, pompa etiketi bakır boruya biniyor).
+- Teslim (8 Ara): em4_kombi_basinc.mp4 (= video.mp4, cmp aynı), 27,4 sn, -14,7 LUFS, 15/15 test GEÇTİ. Ek harcama yok.

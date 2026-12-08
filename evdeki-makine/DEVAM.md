@@ -86,7 +86,7 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 - Kış konu sırası: kombi basıncı → petek neden ısınmaz → buzdolabı nasıl soğutur → çamaşır makinesi → çay makinesi.
 - Not: o mesaj "harcama öncesi onay" diyor; kanal sahibinin bana doğrudan 8 Ara 08:40 talimatı "para isteyenleri de yap" (sınırlı). Doğrudan talimat uygulanır; çelişki kanal sahibine bildirildi.
 
-## em4 kombi basıncı TESLİM (8 Ara)
+## em4 kombi basıncı TESLİM (8 Ara) — v2 okunurluk sürümü teslim edildi (8 Ara akşam): ayrıntılı model + etiketler
 - videolar/em4-kombi-basinc/em4_kombi_basinc.mp4 (27,4 sn). Görsel KABUL (3. tur), kalite ONAY, bilgi + metin ONAY. Kombi modeli: araclar/blender/kombi_sahne.py (k1–k7) → uzun video ve sonraki 2 Shorts bu modelle (22 Ara hedefi: uzun video + 3 Shorts).
 
 ## Yayın takvimi önerisi (8 Ara 11:21, kanal sahibine sunuldu; uygulama kanal sahibinde, Studio'da "Planla")
