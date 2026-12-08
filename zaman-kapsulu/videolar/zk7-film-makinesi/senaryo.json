@@ -1,0 +1,93 @@
+{
+ "dikey": true,
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.77,
+ "glitch": false,
+ "muzik_db": -26,
+ "ses_adi": "Puck",
+ "seri": "zamankapsulu",
+ "karakter": "Kapsül (sabit sunucu karakter): 30'lu yaşlarda Türk erkek, kıvırcık koyu saç, ince bıyık, yuvarlak çerçeveli büyük gözlük, hardal sarısı örgü süveter yelek + beyaz gömlek, eski dijital kol saati. Türk 90'ları ev kartı: dantel örtü, tüplü TV, vitrinli büfe, halı, duvar saati. Logo, gerçek banknot deseni, portre, okunur yazı yok.",
+ "imza": "⏳ ZAMAN KAPSÜLÜ\nGeçmişin bilmediğin sırları ve \"ya öyle olsaydı\" soruları. Yeni kapsülleri kaçırmamak için abone ol.",
+ "muzik": "lyria_merak",
+ "bitis_sn": 1.3,
+ "beyan": "Görseller yapay zekâ ile üretilmiş 3D animasyondur; seslendirme yapay zekâ ile yapılmıştır.",
+ "uslup": "Warm, playful young male narrator speaking in first person as a time-travelling vlogger talking to his phone camera, native Istanbul Turkish, quick natural pace (about 2.6 words per second), excited and conspiratorial on the first line, clear and amazed on the explanation, comic timing on the last line.",
+ "seri_adi": "Kapsül 1994'te",
+ "tur": "bilmiyordun",
+ "iskelet": "c — bilmiyordun (önceki yayın sırası: ZK1 a, ZK6 f; ZK7 ZK6'dan sonra)",
+ "baslik": "Fotoğraf makinesini açarsan ne olurdu? 📷",
+ "kanca": [
+  "HEPSİ",
+  "GİTTİ!"
+ ],
+ "aciklama": "Kapsül 1994'te 📷 Bir kapak, bir ışık… ve bütün tatil fotoğrafları.\nÖnceki kapsül: Çevirmeli telefon numarayı nasıl gönderirdi? ☎️\nSen hiç film yaktın mı? Yorumlara yaz 👇",
+ "sabit_yorum": "Fotoğraflarda hep gözü kapalı çıkan arkadaşını etiketle 👇",
+ "etiketler": [
+  "film makinesi",
+  "analog fotoğraf",
+  "fotoğraf filmi",
+  "nostalji",
+  "90lar",
+  "eski fotoğraf",
+  "zaman kapsülü"
+ ],
+ "kapsam": "Tek bilgi: fotoğraf filmi ışığa duyarlıdır; çekilmiş ama banyo edilmemiş film ışık görürse kareler bozulur (film 'yanar'). Film bitince makaraya geri sarılıp öyle çıkarılır; banyo ve baskı için laboratuvara verilir, sonuç ancak o zaman görülür. Marka yok, fiyat yok. Kapsül 1994'te birinci ağızdan konuşan vlogcu; yıl açık söylenir.",
+ "ilk_kare": "Kapsül (1994, Türk salonu) film makinesinin arka kapağını açmış, içeri parlak ışık doluyor, kahverengi film şeridi makineden sarkıyor, Kapsül dehşetle kameraya bakıyor (ağzı açık); makine büyük ve yakın planda, markasız ve yazısız; kapak HEPSİ / GİTTİ!",
+ "kaynaklar": [
+  "Photographic film (Wikipedia): https://en.wikipedia.org/wiki/Photographic_film",
+  "135 film (Wikipedia): https://en.wikipedia.org/wiki/135_film"
+ ],
+ "sahneler": [
+  {
+   "ad": "Kanca",
+   "cumleler": [
+    {
+     "yazi": "Bu kapağı şimdi açarsam, bütün tatil fotoğraflarım bir anda gider.",
+     "dayanak": "Photographic film: banyo edilmemiş film ışıkta bozulur",
+     "sahne": "s1: Kapsül kameraya dönük, makinenin arka kapağını açıyor, ışık doluyor, film sarkıyor, dehşet",
+     "sonra_bekle": 0.3
+    }
+   ]
+  },
+  {
+   "ad": "Neden",
+   "cumleler": [
+    {
+     "yazi": "Çünkü film ışığı görür görmez yanar ve kareler silinir.",
+     "dayanak": "film ışığa duyarlı; ışık alan kareler bozulur (doğrulanacak: 'silinir' ifadesi)",
+     "sahne": "s2: film şeridinin yakın planı, ışık vurdukça kareler beyazlaşıyor"
+    },
+    {
+     "yazi": "Yıl doksan dört; o yüzden film bitince önce geri sarılır.",
+     "dayanak": "135 film: film bitince kartuşa geri sarılır, sonra çıkarılır",
+     "sahne": "s3: Kapsül makinenin geri sarma kolunu çeviriyor, film içeri sarılıyor"
+    }
+   ]
+  },
+  {
+   "ad": "Bekleme",
+   "cumleler": [
+    {
+     "yazi": "Sonra filmi stüdyoya verirsin ve çoğu zaman günlerce beklersin.",
+     "dayanak": "banyo/baskı süresi (doğrulanacak: 90'larda 1 saatlik lab da vardı → çekince)",
+     "sahne": "s4: fotoğrafçı tezgâhında küçük film kutusu bir elden diğerine (yalnız eller), arkada Kapsül sabırsız"
+    },
+    {
+     "yazi": "Hangi fotoğrafın güzel çıktığını ancak zarfı açınca görürsün.",
+     "dayanak": "baskılar zarfta teslim edilirdi (kültürel)",
+     "sahne": "s5: Kapsül fotoğraf zarfını heyecanla açıyor, baskılara bakıyor (fotoğraflarda yüz yok, bulanık manzara)"
+    }
+   ]
+  },
+  {
+   "ad": "Espri",
+   "cumleler": [
+    {
+     "yazi": "Benim tatilden çıkan otuz altı fotoğrafın yarısında gözüm kapalı.",
+     "dayanak": "espri (36 pozluk film yaygın)",
+     "sahne": "s6: Kapsül baskıları tek tek kameraya gösteriyor, hepsinde kendisi gözleri kapalı, yüzü buruşuyor, sonra gülüyor"
+    }
+   ]
+  }
+ ]
+}
