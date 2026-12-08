@@ -97,3 +97,13 @@ Karamel/adam karakterleri ve insan yüzü tepkileri (yüzsüz, karaktersiz kanal
 - ç-ç kaynaşması ("Basınç çok") ses tanımada bozulur; 2 denemede tutmazsa eş anlamlıyla yeniden kur ("fazla yükselirse").
 - "Kaçak" kombi bağlamında gaz kaçağı çağrışımı yapar → su için "sızıntı". Kaynakta olmayan sıralama sözü ("asıl", "en sık") kullanma.
 - Detay sahnelerinde karanlık dünya metalleri siyah gösterir; dünya ışığını biraz aç, metalliği 0,6–0,7'ye indir.
+
+## emU1 dersleri (8 Ara, ilk uzun video)
+- Uzun videoda her mekanizma cümlesinin öznesi cihaz tipiyle yazılır ("yoğuşmalı", "fanlı", "bazı kombiler"); "kombi" tek başına genelleme yapmaz.
+- Kanca vaadindeki her şikâyet videoda cevaplanır; 15–20 sn'den uzun sorusuz dizi olmaz ("Peki …?").
+- Başlıkta "İçini açtık" gibi gerçek söküm çağrıştıran söz yok; "3D kesitle" de.
+- Bölüm adları izleyiciye görünür: iç terim ("Kanca") yok, arama niyetli ad. hat.py zaman damgalarını yukarı yuvarlıyor → yükleme öncesi gerçek başlangıca (aşağı) çek.
+- Kapak şeridi başlığı tekrar etmez; uzun videoda A/B/C kapak (kapak_alternatifler).
+- Akış yönü iddia edilen sahnede iki yön de belirgin (iri, ışıklı, farklı renk) + ok; yön nokta takibiyle doğrulanır.
+- Yatay için her sahneye yerli yatay kadraj (YATAY_KAM); dikey görseli kırpma.
+- Müzikli bitmiş videoda ses tanıma her kurulumda biraz değişir: tutmayan cümle tek tek yeniden okunur; "brülör" gibi kelimede `ses` alanına Türkçe okunuş ("bürülör").

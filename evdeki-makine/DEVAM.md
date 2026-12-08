@@ -91,3 +91,7 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 
 ## Yayın takvimi önerisi (8 Ara 11:21, kanal sahibine sunuldu; uygulama kanal sahibinde, Studio'da "Planla")
 - Per 11 Ara 18:45 em1 termos · Per 11 Ara 20:15 em2 su ısıtıcı · Cum 12 Ara 19:10 em3 çift cam · Paz 14 Ara 11:40 em4 kombi basıncı · 22 Ara kombi uzun video + Shorts · sonra Salı/Cuma akşamı Shorts, 2 haftada 1 uzun.
+
+## emU1 kombi nasıl çalışır (ilk uzun video) TESLİM (8 Ara)
+- videolar/emU1-kombi-nasil-calisir/emU1_kombi_nasil_calisir.mp4 (4:46). Görsel KABUL (2. tur), kalite ONAY, bilgi + metin ONAY. Kapak A/B/C (Test ve karşılaştır).
+- Sırada (22 Ara hedefi): aynı kombi modelinden 2 Shorts daha (öneri: "Kombi alevi neden söner?/alev çubuğu", "Yoğuşmalı kombi nedir?" veya "Petek üstü neden soğuk?") → sonra "petek neden ısınmaz" uzun videosu (kapanışta söz verildi).

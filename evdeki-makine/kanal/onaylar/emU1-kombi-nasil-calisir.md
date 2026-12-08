@@ -7,3 +7,5 @@
 - Yükleme paketi (metin editörü): ONAY. Bölüm adları arama niyetli yapıldı, kapak şeridi 'Alev ve su aynı kutuda', kaynak etiketi düzeltildi, 3 kapak (A/B/C) üretildi.
 - Kalite kontrol: ONAY (ses 8, görsel 8, teknik 9). Bölüm damgaları gerçek başlangıca (aşağı) çekildi.
 - Görsel denetçi tur 1: RET (u3b hava seçilmiyor, u4 dış hava akışı yok, u5b lavabo/su, u6 yoğuşma görünmüyor + açık uç, u6b buz pamuk gibi, k1b yatay kadraj kırpık). Hepsi düzeltildi, yeniden çiziliyor.
+- Görsel denetçi tur 2: KABUL (u4 yönü nokta takibiyle doğrulandı). Notlar: u7 baş dönüşü simetrik oluklar yüzünden zor seçiliyor; u6 borudaki damla küçük (sonraki sürümde).
+- Teslim (8 Ara): emU1_kombi_nasil_calisir.mp4 (= video.mp4, cmp aynı), 4:46, 1920x1080, -14,9 LUFS, testler GEÇTİ. Kapak A/B/C. Harcama: seslendirme ≈0,3–0,6 $ + yeniden okumalar.
