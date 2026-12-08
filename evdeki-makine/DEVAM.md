@@ -73,3 +73,7 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 
 ## Strateji oturumundan öneri (7 Ara 23:23, öneri — karar kanal sahibinin)
 - Rapor: https://claude.ai/artifact/Rmf3pjLMoJ2gFneWqEWoMS. Özet: Türkçede 3D kesit rakibi yok; başlık = Türkçe arama cümlesi; bir model → uzun video + 3–5 Shorts; kış nedeniyle em3'ten sonra KOMBİ öncelikli; kısa "X nedir?" Shorts denemesi; yerel konular (duvar tipi kombi, petek, güneş enerjisi tankı, çay makinesi); gelir modelini erken planla. Gaz/elektrikte tamir tarifi yok kuralı aynen.
+
+## Kanal sahibi kararı (8 Ara): harcama dışı işlerde sormadan devam
+- "Bazı şeyleri bana sormadan yap." Para gerektirmeyen her adım (modelleme, çizim, kurgu, denetim turları, düzeltmeler, commit) sorulmadan yürür; soru beklerken iş durmaz. Harcama (görsel, klip, ses) ve kırmızı çizgiler için onay kuralı AYNEN geçerli.
+- Ders: 7 Ara gecesi cevabı "Başlayayım mı?" sorusuyla bitirince iş sabaha kadar durdu. Harcama içermeyen sıradaki işi sormadan başlat.
