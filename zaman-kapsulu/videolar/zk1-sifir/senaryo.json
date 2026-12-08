@@ -39,6 +39,20 @@
        "t": 0.0,
        "db": -20,
        "sure": 0.8
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 1.31,
+       "db": -23,
+       "sure": 0.4,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/deklansor.mp3",
+       "t": 2.62,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
       }
      ],
      "sonra_bekle": 0.3
@@ -58,6 +72,20 @@
        "t": 1.7,
        "db": -15,
        "sure": 0.55
+      },
+      {
+       "ad": "freesound/cizik.mp3",
+       "t": 1.16,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 2.48,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
       }
      ]
     },
@@ -71,6 +99,20 @@
        "t": 0.0,
        "db": -21,
        "sure": 3.0
+      },
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 1.0,
+       "db": -23,
+       "sure": 0.6,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/kagit_hisirti.mp3",
+       "t": 2.16,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
       }
      ],
      "sonra_bekle": 0.3
@@ -96,6 +138,20 @@
        "t": 0.9,
        "db": -21,
        "sure": 0.6
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 2.12,
+       "db": -23,
+       "sure": 0.4,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/deklansor.mp3",
+       "t": 3.25,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
       }
      ]
     },
@@ -109,6 +165,20 @@
        "t": 0.0,
        "db": -19,
        "sure": 2.2
+      },
+      {
+       "ad": "freesound/cizik.mp3",
+       "t": 0.97,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 2.1,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
       }
      ]
     },
@@ -122,6 +192,13 @@
        "t": 2.6,
        "db": -24,
        "sure": 1.0
+      },
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 1.07,
+       "db": -23,
+       "sure": 0.6,
+       "beluga": true
       }
      ]
     },
@@ -141,6 +218,27 @@
        "t": 2.9,
        "db": -19,
        "sure": 0.7
+      },
+      {
+       "ad": "freesound/kagit_hisirti.mp3",
+       "t": 1.08,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 2.31,
+       "db": -23,
+       "sure": 0.4,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/deklansor.mp3",
+       "t": 3.54,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
       }
      ]
     }
@@ -165,5 +263,6 @@
   "zaman kapsülü"
  ],
  "arsiv_cikan": "Cüzdanlarda yirmi milyonluk banknotlar dolaşıyordu.",
- "sabit_yorum": "Hesap makinesi sıfırlara yetmeyen arkadaşını etiketle 👇"
+ "sabit_yorum": "Hesap makinesi sıfırlara yetmeyen arkadaşını etiketle 👇",
+ "kanca_punto": 150
 }
