@@ -1,10 +1,11 @@
 {
  "000": {
   "yazi": "Köpeğini önceden hazırlarsan, fişek gecesi sakin kalabilir.",
-  "duyulan": "Köpeğini önceden hazırlarsam fişek gecesi sakin kalabilir.",
-  "hata": 1,
-  "sure": 3.42,
-  "uygun": true
+  "duyulan": "Köpeğini önceden hazırlarsan fişek gecesi sakin kalabilir.",
+  "hata": 0,
+  "sure": 3.34,
+  "uygun": true,
+  "tek_basina": true
  },
  "001": {
   "yazi": "Korkan köpek, kaçmak için aniden fırlayabilir.",
@@ -36,10 +37,11 @@
  },
  "005": {
   "yazi": "Oyuncaklı, güvenli bir köşe hazırla; köpeğin çipli de olsun.",
-  "duyulan": "oyuncaklığı güvenli bir köşe hazırla. Köpeğin çipli de olsun.",
-  "hata": 1,
+  "duyulan": "Oyuncaklı güvenli bir köşe hazırla. Köpeğin çipli de olsun.",
+  "hata": 0,
   "sure": 3.22,
-  "uygun": true
+  "uygun": true,
+  "tek_basina": true
  },
  "006": {
   "yazi": "Korkarsa zorlama; çok korkuyorsa veteriner hekime danış.",

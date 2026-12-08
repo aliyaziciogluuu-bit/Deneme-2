@@ -1,0 +1,16 @@
+## Tur 1 (08.12.2026 22:39, görsel denetçi)
+s1a: RET (ilk kare kapısı: köpek küçük, irkilme okunmuyor)
+s1b: KABUL
+s2a: KABUL
+s2b: KABUL
+s3a: RET (kulak dik/sivri, Karamel sarkık kulaklı)
+s3b: KABUL
+s4a: KABUL
+s4b: KABUL
+s5a: KABUL
+s5b: KABUL
+s6a: KABUL
+s6b: KABUL
+s7a: KABUL
+s7b: RET (tasma kahverengi-pembe, kapı gri; döngü s1a'ya uymalı)
+Uyarılar: s3b/s5b adam yüzü bandında (bas köpekten), s6b göz y 0,085 (kadraj_kontrol), s1b tasma kayışı kahverengi.

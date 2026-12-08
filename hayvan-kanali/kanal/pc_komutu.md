@@ -329,3 +329,5 @@ Başlamadan: "Yılan İneği Sağar mı? (Boş Kalan Memenin Şüphelileri)" lis
 3) BİTİŞ EKRANI — "Kurbağaya Dokunursan Siğil Olur mu? (Elini Yıkaman Gereken Asıl Neden)" → Düzenleyici → Bitiş ekranı: VİDEO öğesini "Belirli video" = "Yılan İneği Sağar mı? (Boş Kalan Memenin Şüphelileri)" yap; abone öğesi kalsın; Kaydet.
 4) RAPOR: sabitlenmiş yorum, üç Shorts'ın İlgili video alanı (ve tarihlerinin değişmediği "Planlandı" satırları), kara kurbağası bitiş ekranının ekran görüntüsü.
 ```
+
+## TEK KOMUT (08.12.2026 22:40) — ONUNCU…ON BEŞİNCİ komutların yerine geçer: kanal/pc_tek_komut.md
