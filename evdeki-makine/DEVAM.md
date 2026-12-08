@@ -78,3 +78,10 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 - "Bazı şeyleri bana sormadan yap." Para gerektirmeyen her adım (modelleme, çizim, kurgu, denetim turları, düzeltmeler, commit) sorulmadan yürür; soru beklerken iş durmaz. Harcama (görsel, klip, ses) ve kırmızı çizgiler için onay kuralı AYNEN geçerli.
 - Ders: 7 Ara gecesi cevabı "Başlayayım mı?" sorusuyla bitirince iş sabaha kadar durdu. Harcama içermeyen sıradaki işi sormadan başlat.
 - GÜNCELLEME (8 Ara 08:40, kanal sahibi): "Hayır para isteyenleri de yap." → Harcamalar da sorulmadan yapılır. Sınır (skill tahmini): Shorts başına ≈5 $, uzun video başına ≈15 $; bunu aşacaksa ya da Avlu/ZK ile ortak Replicate bakiyesini zorlayacaksa önce sorulur. Her harcama yine butce.md'ye yazılır ve kanal sahibine sonradan bildirilir. Kırmızı çizgiler (marka, tamir tarifi, kişisel bilgi) aynen geçerli.
+
+## 90 günlük plan (strateji oturumundan, 8 Ara; kanal sahibi onaylı) — https://claude.ai/artifact/HUNXTGHGrPD8vUMqUFv2Ng
+- Tempo: haftada 2 Shorts + 2 haftada 1 uzun video (4–8 dk, tam Blender; 1 model → 1 uzun + 3–5 Shorts).
+- Hedef 8 Mart 2027: 12 uzun video, 1.000 abone, "kombi basıncı neden düşer" aramasında ilk sayfa.
+- Kilometre taşları: 15 Ara kanal 3 Shorts ile açılır (termos, su ısıtıcı, çift cam) · 22 Ara kombi basıncı uzun video + 3 Shorts · 31 Oca 6 uzun video, ilk 100 abone.
+- Kış konu sırası: kombi basıncı → petek neden ısınmaz → buzdolabı nasıl soğutur → çamaşır makinesi → çay makinesi.
+- Not: o mesaj "harcama öncesi onay" diyor; kanal sahibinin bana doğrudan 8 Ara 08:40 talimatı "para isteyenleri de yap" (sınırlı). Doğrudan talimat uygulanır; çelişki kanal sahibine bildirildi.
