@@ -15,32 +15,32 @@
    "cumleler": [
     {
      "yazi": "Sabah kombinin göstergesine baktın, ibre aşağıda.",
-     "dayanak": "sahne kurgusu (iddia yok)",
-     "sahne": "U-k7 manometre, ibre düşük",
-     "sfx": []
-    },
-    {
-     "yazi": "Ya da petekler ısınıyor ama banyoda sıcak su gecikiyor.",
-     "dayanak": "kombi önce birini sonra öbürünü ısıtır (01 A11) — burada yalnız gündelik an",
-     "sahne": "salon, petek; banyo musluğu (kısa)",
-     "sfx": []
-    },
-    {
-     "yazi": "Bu duvardaki beyaz kutunun içinde küçük bir tesisat saklı.",
      "dayanak": "sahne kurgusu",
-     "sahne": "U-k6 kapalı kombi",
+     "sahne": "k7 ibre düşük",
      "sfx": []
     },
     {
-     "yazi": "Bugün kapağını açıyoruz ve suyun yolunu baştan sona izliyoruz.",
-     "dayanak": "sahne kurgusu",
-     "sahne": "kapak kalkar (k6 tersi)",
+     "yazi": "Ya da petekler aşağıdan sıcak, yukarıdan soğuk.",
+     "dayanak": "06 F2 (bölüm 7'de cevap)",
+     "sahne": "petek: alt turuncu üst mavi",
+     "sfx": []
+    },
+    {
+     "yazi": "Kombindeki su, her gün evi dolaşıp aynı kutuya geri döner.",
+     "dayanak": "'the same water circulates around your home every single day' (01 A1)",
+     "sahne": "k2 akış",
+     "sfx": []
+    },
+    {
+     "yazi": "Bugün kombinin kesitini alıp suyun yolunu baştan sona izliyoruz.",
+     "dayanak": "sahne kurgusu (3D kesit)",
+     "sahne": "k6 kapak kalkar (ters)",
      "sfx": []
     },
     {
      "yazi": "Sonunda da üç tanıdık sorunun nedenini göreceksin.",
-     "dayanak": "vaat; bölüm 4",
-     "sahne": "k1 geniş",
+     "dayanak": "vaat: bölüm 'Üç tanıdık sorun'",
+     "sahne": "k1",
      "sfx": []
     }
    ]
@@ -55,27 +55,21 @@
      "sfx": []
     },
     {
-     "yazi": "En altta pompa, yanında küçük bir plakalı eşanjör ve bir vana var.",
-     "dayanak": "pompa (01 A3), plakalı eşanjör (09 I2), yönlendirme vanası (01 A8)",
-     "sahne": "k1b alt: pompa, plaka, vana etiket oku",
+     "yazi": "Bu kesitte altta pompa, plakalı eşanjör ve bir vana var.",
+     "dayanak": "pompa (01 A3), plakalı eşanjör (09 I2), vana (01 A8); yerleşim kesit tasarımıdır",
+     "sahne": "k1b alt",
      "sfx": []
     },
     {
-     "yazi": "Ortada mavi alevli brülör, hemen üstünde bakır kanatlı eşanjör.",
-     "dayanak": "'burners inside the boiler (2), which power the primary heat exchanger (3)' (01 A9)",
-     "sahne": "k1b orta",
+     "yazi": "Ortada brülör, üstünde kanatlı eşanjör, arkada da genleşme tankı duruyor.",
+     "dayanak": "01 A9 (brülör + birincil eşanjör), 04 D2 (tank)",
+     "sahne": "k1b orta/arka",
      "sfx": []
     },
     {
-     "yazi": "Arkada kırmızı, yassı bir tank duruyor: genleşme tankı.",
-     "dayanak": "04 D2 (tank yapısı)",
-     "sahne": "k1b tank",
-     "sfx": []
-    },
-    {
-     "yazi": "En üstte de yanma gazlarını dışarı taşıyan baca.",
-     "dayanak": "baca tanımı (18 B1)",
-     "sahne": "k1 üst baca",
+     "yazi": "Peki bu parçalar birlikte nasıl çalışır?",
+     "dayanak": "ara kanca",
+     "sahne": "k1b",
      "sfx": []
     }
    ]
@@ -86,97 +80,109 @@
     {
      "yazi": "Her şey odadaki termostatla başlar.",
      "dayanak": "16 E2",
-     "sahne": "termostat duvarda",
+     "sahne": "termostat",
      "sfx": []
     },
     {
      "yazi": "Oda soğuyunca termostat kombiye haber verir ve kombi çalışır.",
      "dayanak": "'when the temperature falls too much, the thermostat activates and switches on an electric circuit' (16 E2)",
-     "sahne": "termostattan kombiye ışık çizgisi",
+     "sahne": "termostat → kombi",
      "sfx": []
     },
     {
      "yazi": "Bir vana açılır ve gaz, küçük memelerden yanma odasına girer.",
      "dayanak": "'A valve opens, gas enters a sealed combustion chamber in the boiler through lots of small jets' (17 A11)",
-     "sahne": "brülör yakın: gaz (soluk mavi) memelerden",
+     "sahne": "brülör yakın",
      "sfx": []
     },
     {
      "yazi": "Elektrikli bir ateşleme sistemi bu gazı tutuşturur.",
      "dayanak": "'an electric ignition system sets them alight' (17 A11)",
-     "sahne": "kıvılcım, alevler yanar",
+     "sahne": "kıvılcım, alev",
      "sfx": []
     },
     {
-     "yazi": "Alevin yanında ince bir çubuk durur ve alevin yandığını algılar.",
-     "dayanak": "'household gas furnaces and boilers, where they are called flame rods' (17 A4); rectification flame sensors (17 A3)",
-     "sahne": "alev çubuğu yakın",
+     "yazi": "Peki alev sönerse ne olur?",
+     "dayanak": "ara kanca",
+     "sahne": "alev yakın",
      "sfx": []
     },
     {
-     "yazi": "Alev sönerse gaz kesilir, böylece yanmamış gaz birikmez.",
+     "yazi": "Bir çubuk, alevin yandığını algılar.",
+     "dayanak": "'gas furnaces and boilers, where they are called flame rods' (17 A4); 'rectification flame sensors ... detect the presence of flame' (17 A3)",
+     "sahne": "alev çubuğu",
+     "sfx": []
+    },
+    {
+     "yazi": "Alev sönerse gaz kesilir. Böylece yanmamış gazın birikmesi önlenir.",
      "dayanak": "'stop flammable gas going to the burner ... if the flame is extinguished' (17 A7); 'to prevent a dangerous buildup of gas' (17 A8)",
      "sahne": "alev söner, vana kapanır",
      "sfx": []
     },
     {
-     "yazi": "Alevin ısısı, bakır eşanjörün içinden geçen suya aktarılır.",
+     "yazi": "Alevin ısısı, eşanjörün içinden geçen suya aktarılır.",
      "dayanak": "'The heat energy from the gas is transferred to the water.' (01 A2)",
-     "sahne": "eşanjörde su turuncuya döner",
+     "sahne": "eşanjörde su ısınır",
      "sfx": []
     },
     {
-     "yazi": "Pompa, ısınan suyu borulardan peteklere iter.",
+     "yazi": "Pompa, suyu borulardan peteklere iter.",
      "dayanak": "'An electric pump pushes the heated water through the system.' (01 A3)",
-     "sahne": "k2 akış",
+     "sahne": "k2",
      "sfx": []
     },
     {
      "yazi": "Petekte su bir uçtan girer, öbür uçtan çıkar.",
      "dayanak": "'entering at one side and leaving at the other' (01 A4)",
-     "sahne": "petek yakın, akış",
+     "sahne": "petek akış",
      "sfx": []
     },
     {
      "yazi": "Isısını odaya verir ve serinleyerek kombiye geri döner.",
-     "dayanak": "13 M1 (petek ısıyı ortama iletir); kapalı döngü (01 A1)",
-     "sahne": "dönüş hattı mavi",
+     "dayanak": "13 M1; kapalı döngü (01 A1)",
+     "sahne": "dönüş hattı",
      "sfx": []
     },
     {
-     "yazi": "Kombide yeniden ısınır. Evde dönen hep aynı sudur.",
-     "dayanak": "'the same water circulates around your home every single day' (01 A1); 'the same water is heated and then reheated' (03 C2)",
+     "yazi": "Kombide yeniden ısınır. Evde dönen su normalde hep aynıdır.",
+     "dayanak": "01 A1; 03 C2; 05 E1 ('normally lose little water')",
      "sahne": "k2 tam döngü",
      "sfx": []
     },
     {
-     "yazi": "Oda istenen sıcaklığa yaklaşınca kombi alevi kısar.",
+     "yazi": "Modüle eden kombiler, ihtiyaç azalınca alevi kısar.",
      "dayanak": "'modulating burners. These allow the power to be reduced to match the demand' (19 R5)",
-     "sahne": "alevler küçülür",
+     "sahne": "alev küçülür",
      "sfx": []
     },
     {
-     "yazi": "İhtiyaç iyice azalırsa brülör söner, su soğuyunca yeniden yanar.",
-     "dayanak": "19 R6 (talep çok düşükse söner, yeniden yanar)",
-     "sahne": "alev söner / yanar",
+     "yazi": "Bu kombilerde ihtiyaç iyice düşerse brülör söner, su soğuyunca yeniden yanar.",
+     "dayanak": "19 R6",
+     "sahne": "alev söner/yanar",
      "sfx": []
     },
     {
-     "yazi": "Yanma gazlarını bir fan, bacadan dışarı atar.",
-     "dayanak": "'helped on their way by an electric fan' (18 B6)",
-     "sahne": "baca kesit, fan döner",
+     "yazi": "Peki yanma gazları nereye gider?",
+     "dayanak": "ara kanca",
+     "sahne": "baca",
+     "sfx": []
+    },
+    {
+     "yazi": "Baca onları dışarı taşır. Fanlı kombilerde bunu bir fan hızlandırır.",
+     "dayanak": "baca tanımı (18 B1); 'helped on their way by an electric fan' (18 B6)",
+     "sahne": "baca kesit, fan",
      "sfx": []
     },
     {
      "yazi": "Kapalı yanma odalı kombiler, yanma havasını da dışarıdan alır.",
      "dayanak": "'all combustion air is taken directly from outdoors and all flue gases are discharged outdoors' (18 B3)",
-     "sahne": "baca çift boru: içe hava, dışa gaz",
+     "sahne": "çift boru baca",
      "sfx": []
     },
     {
-     "yazi": "Yanma odası odadan ayrıdır, yani odandaki havayı yakmaz.",
+     "yazi": "Yanma odaları odadan ayrıdır, yani odandaki havayı yakmazlar.",
      "dayanak": "'the combustion system is sealed from the room' (18 B3)",
-     "sahne": "yanma odası kapalı kutu vurgusu",
+     "sahne": "kapalı yanma odası",
      "sfx": []
     }
    ]
@@ -187,7 +193,7 @@
     {
      "yazi": "Şimdi banyoda sıcak suyu açalım.",
      "dayanak": "sahne kurgusu",
-     "sahne": "musluk açılır",
+     "sahne": "musluk",
      "sfx": []
     },
     {
@@ -198,25 +204,25 @@
     },
     {
      "yazi": "Bir vana, eşanjörden gelen sıcak suyu plakalı eşanjöre çevirir.",
-     "dayanak": "'a valve (8) diverts the hot water coming from the primary heat exchanger (3) through a secondary heat exchanger (9)' (01 A8)",
-     "sahne": "vana döner, akış plakaya",
+     "dayanak": "'a valve (8) diverts the hot water ... through a secondary heat exchanger (9)' (01 A8)",
+     "sahne": "vana döner",
      "sfx": []
     },
     {
-     "yazi": "Şebekeden gelen soğuk su, ince plakaların öbür yanından geçer.",
-     "dayanak": "'Hot water is made from a separate cold-water supply flowing into the boiler' (01 A10); plakalı eşanjör (09 I1)",
-     "sahne": "plaka kesit: turuncu / mavi katmanlar",
+     "yazi": "Şebekeden gelen soğuk su, plakaların öbür yanından geçer.",
+     "dayanak": "'a separate cold-water supply flowing into the boiler' (01 A10); 09 I1",
+     "sahne": "plaka kesit",
      "sfx": []
     },
     {
      "yazi": "İki su birbirine karışmaz, aralarından yalnız ısı geçer.",
      "dayanak": "'uses metal plates to transfer heat between two fluids' (09 I1)",
-     "sahne": "plakalar arası ısı okları",
+     "sahne": "ısı okları",
      "sfx": []
     },
     {
-     "yazi": "Depo yoktur; su, sen musluğu açınca ısınır.",
-     "dayanak": "'others (combi boilers) heat water on demand' (02 B2); depo gerekmez (01 A6)",
+     "yazi": "Büyük bir depo gerekmez. Su, sen musluğu açınca ısınır.",
+     "dayanak": "'heat water on demand' (02 B2); 'water tanks ... are not required' (01 A6); bazı kombilerde küçük iç hazne olabilir (02)",
      "sahne": "musluktan sıcak su",
      "sfx": []
     }
@@ -226,27 +232,33 @@
    "ad": "Yoğuşma",
    "cumleler": [
     {
-     "yazi": "Bazı kombilerde bir ince hesap daha var: yoğuşma.",
-     "dayanak": "10 J1/J2 (yoğuşmalı kazan)",
-     "sahne": "yoğuşmalı ikinci eşanjör",
+     "yazi": "Bazı kombilerde bir ince hesap daha var.",
+     "dayanak": "ara kanca",
+     "sahne": "yoğuşmalı eşanjör",
+     "sfx": []
+    },
+    {
+     "yazi": "Bunlara yoğuşmalı kombi denir.",
+     "dayanak": "10 J1/J2",
+     "sahne": "yoğuşmalı kombi",
      "sfx": []
     },
     {
      "yazi": "Atık gaz, dönen serin suyu önceden ısıtan bir eşanjörden geçer.",
      "dayanak": "'the flue gases pass out through a heat exchanger that warms the cold water returning from the radiators' (01 A12)",
-     "sahne": "gaz ↘ eşanjör, dönüş suyu ısınır",
+     "sahne": "gaz → eşanjör",
      "sfx": []
     },
     {
-     "yazi": "Gazdaki buhar yoğuşur ve su olur; bu su ince bir borudan akar.",
+     "yazi": "Gazdaki buhar yoğuşur ve su olur. Bu su ince bir borudan akar.",
      "dayanak": "'Condensing the flue gases produces moisture, which usually drains away harmlessly through a thin pipe.' (01 A13)",
-     "sahne": "damlalar, yoğuşma borusu",
+     "sahne": "yoğuşma borusu",
      "sfx": []
     },
     {
      "yazi": "Dönen su ne kadar serinse, yoğuşma o kadar kolay olur.",
      "dayanak": "'The lower the return temperature to the boiler the more likely it will be in condensing mode.' (19 R3)",
-     "sahne": "termometre yerine renk: mavi dönüş",
+     "sahne": "mavi dönüş",
      "sfx": []
     }
    ]
@@ -256,25 +268,25 @@
    "cumleler": [
     {
      "yazi": "Peki ısınan suyun yaptığı basınç nereye gider?",
-     "dayanak": "soru",
-     "sahne": "k7 ibre yukarı",
+     "dayanak": "ara kanca",
+     "sahne": "k7",
      "sfx": []
     },
     {
      "yazi": "Isınan su genleşir. Genleşme tankındaki sıkışan hava bunu karşılar.",
-     "dayanak": "'compressibility absorbs excess water pressure caused by thermal expansion' (04 D1)",
+     "dayanak": "04 D1",
      "sahne": "k3",
      "sfx": []
     },
     {
      "yazi": "Tankın ortasında lastik bir zar var: bir yanda su, öbür yanda hava.",
-     "dayanak": "'divided in two by a rubber diaphragm. One side ... contains water. The other ... contains air under pressure' (04 D2)",
+     "dayanak": "04 D2",
      "sahne": "k3 yakın",
      "sfx": []
     },
     {
      "yazi": "Basınç fazla yükselirse, emniyet ventili biraz su atar.",
-     "dayanak": "'A safety valve allows water to escape from the system when pressure becomes too high' (03 C3)",
+     "dayanak": "03 C3",
      "sahne": "k4",
      "sfx": []
     },
@@ -285,9 +297,15 @@
      "sfx": []
     },
     {
-     "yazi": "Devreye karışan havayı da otomatik purjör dışarı verir.",
-     "dayanak": "'used to automatically release trapped air from a heating system' (06 F1); kombi içinde olabilir (06 F3)",
-     "sahne": "purjör yakın, kabarcık çıkar",
+     "yazi": "Ventil sürekli su atıyorsa yetkili servise haber ver.",
+     "dayanak": "tesisat kırmızı çizgisi (README); iddia değil, yönlendirme",
+     "sahne": "k6",
+     "sfx": []
+    },
+    {
+     "yazi": "Birçok kombide otomatik hava purjörü de devredeki havayı dışarı verir.",
+     "dayanak": "'automatically release trapped air from a heating system' (06 F1); 'European domestic gas boilers often include such a valve' (06 F3)",
+     "sahne": "purjör",
      "sfx": []
     }
    ]
@@ -297,31 +315,31 @@
    "cumleler": [
     {
      "yazi": "Gelelim üç tanıdık şikâyete. Tamir değil, nedenlerini göreceğiz.",
-     "dayanak": "bölüm girişi; tamir tarifi yok (README)",
+     "dayanak": "bölüm girişi",
      "sahne": "üç simge",
      "sfx": []
     },
     {
-     "yazi": "Birincisi: petek üstü soğuk, altı sıcak.",
+     "yazi": "Birincisi: petek aşağıdan sıcak, yukarıdan soğuk.",
      "dayanak": "06 F2",
-     "sahne": "petek, üst mavi alt turuncu",
+     "sahne": "petek",
      "sfx": []
     },
     {
-     "yazi": "Peteğin üst kısmında hava sıkışınca sıcak su oraya çıkamaz.",
+     "yazi": "Üst kısımda hava sıkışınca, sıcak su oraya çıkamayabilir.",
      "dayanak": "'An air bubble trapped within a radiator means that no hot water circulates in the upper part' (06 F2)",
-     "sahne": "petek kesit: üstte hava kabarcığı",
+     "sahne": "petek kesit: hava",
      "sfx": []
     },
     {
      "yazi": "Hava ayrıca can sıkıcı sesler de çıkarabilir.",
      "dayanak": "'Air causes irritating system noises' (05 E4)",
-     "sahne": "kabarcık sesi",
+     "sahne": "kabarcık",
      "sfx": []
     },
     {
      "yazi": "İkincisi: basınç sürekli düşüyor.",
-     "dayanak": "em4 konusu",
+     "dayanak": "em4",
      "sahne": "k7 ibre düşer",
      "sfx": []
     },
@@ -332,32 +350,32 @@
      "sfx": []
     },
     {
-     "yazi": "Su sürekli eksiliyorsa sızıntı olabilir; başka nedenler de olabilir.",
-     "dayanak": "'this generally indicates a system leak if new water is needing to be added' (06 F4, çekinceli)",
+     "yazi": "Su sürekli eksiliyorsa sızıntı olabilir. Başka nedenler de olabilir.",
+     "dayanak": "06 F4 (çekinceli)",
      "sahne": "k5",
      "sfx": []
     },
     {
-     "yazi": "Üçüncüsü: soğuk bir gecede kombi kendiliğinden duruyor.",
+     "yazi": "Üçüncüsü: ayaz bir gecede yoğuşmalı kombi duruyor.",
      "dayanak": "10 J3",
-     "sahne": "kar, dış duvar",
+     "sahne": "kar",
      "sfx": []
     },
     {
      "yazi": "Dışarıdaki ince yoğuşma borusu donarsa su akamaz.",
-     "dayanak": "'In cold weather, however, the moisture can freeze inside the pipe' (01 A13)",
+     "dayanak": "'the moisture can freeze inside the pipe' (01 A13)",
      "sahne": "donmuş boru",
      "sfx": []
     },
     {
-     "yazi": "O zaman kombi kendini kilitleyebilir.",
-     "dayanak": "'A frozen condensate drain can cause boiler lockout' (10 J3); 'cause the entire boiler to shut down' (01 A13)",
-     "sahne": "kombi alevi söner",
+     "yazi": "O zaman kombi kilitlenebilir. Tek neden bu değildir.",
+     "dayanak": "'A frozen condensate drain can cause boiler lockout' (10 J3)",
+     "sahne": "alev söner",
      "sfx": []
     },
     {
-     "yazi": "Hiçbirinde kombinin içini açma; sebebini yetkili servis bulur.",
-     "dayanak": "tesisat kırmızı çizgisi (README)",
+     "yazi": "Hiçbirinde kombinin içini açma. Sebebini yetkili servis bulur.",
+     "dayanak": "tesisat kırmızı çizgisi",
      "sahne": "k6 kapak kapanır",
      "sfx": []
     }
@@ -367,45 +385,57 @@
    "ad": "Tasarruf",
    "cumleler": [
     {
-     "yazi": "Tasarruf için kombiye hiç dokunmadan yapabileceklerin var.",
+     "yazi": "Tasarruf için bazı seçenekler de var.",
      "dayanak": "bölüm girişi",
      "sahne": "salon",
      "sfx": []
     },
     {
-     "yazi": "Termostatik radyatör vanaları her odayı ayrı ayarlamanı sağlar.",
+     "yazi": "Termostatik radyatör vanası, her odayı ayrı ayarlamanı sağlar.",
      "dayanak": "'This allows a maximum temperature to be set for each room.' (15 V2)",
-     "sahne": "petek vanası yakın",
+     "sahne": "vana yakın",
+     "sfx": []
+    },
+    {
+     "yazi": "Takılmasını tesisatçı yapar.",
+     "dayanak": "tesisat kırmızı çizgisi (kendin tak yok)",
+     "sahne": "vana",
      "sfx": []
     },
     {
      "yazi": "Oda ısınınca vana kısılır ve kombi daha seyrek yanar.",
      "dayanak": "'they begin to switch off so the boiler fires less often' (16 E4)",
-     "sahne": "vana kısılır, alev söner",
+     "sahne": "vana kısılır",
      "sfx": []
     },
     {
-     "yazi": "Ama oda termostatının olduğu odaya bu vana takılmaz; ikisi birbirine ters çalışır.",
-     "dayanak": "'the two will work to oppose one another' (16 E5, 15 V3)",
-     "sahne": "termostat + vana, çarpı",
+     "yazi": "Oda termostatı olan odaya bu vananın takılması önerilmez.",
+     "dayanak": "'not a good idea to fit them' (16 E5); 15 V3",
+     "sahne": "termostat + vana",
      "sfx": []
     },
     {
-     "yazi": "Boş odaları ya da geceleri biraz serin tutmak enerji harcamasını azaltabilir.",
-     "dayanak": "'substantial energy consumption can be saved' (14 T2, çekinceli, rakamsız)",
-     "sahne": "boş oda karanlık, petek kısık",
+     "yazi": "İkisi birbirine ters çalışabilir.",
+     "dayanak": "'the two will work to oppose one another' (16 E5)",
+     "sahne": "çarpı",
      "sfx": []
     },
     {
-     "yazi": "Yoğuşmalı kombide dönen su serin kalırsa kombi daha verimli çalışır.",
+     "yazi": "Boş odaları ya da geceleri biraz serin tutmak, enerji harcamasını azaltabilir.",
+     "dayanak": "'substantial energy consumption can be saved' (14 T2, rakamsız)",
+     "sahne": "boş oda",
+     "sfx": []
+    },
+    {
+     "yazi": "Dönen su serin kalırsa, yoğuşmalı kombi daha verimli çalışabilir.",
      "dayanak": "19 R3, R4",
-     "sahne": "mavi dönüş, yoğuşma damlaları",
+     "sahne": "mavi dönüş",
      "sfx": []
     },
     {
-     "yazi": "Peteklerin önünü kapatma; hava akışı engellenirse ısıtma düşebilir.",
-     "dayanak": "20 P1 (çekinceli: süpürgelik konvektörü sayfası)",
-     "sahne": "petek önünde perde, sonra açılır",
+     "yazi": "Peteklerin önünü kapatma. Hava akışı engellenirse ısıtma düşebilir.",
+     "dayanak": "20 P1 (çekinceli)",
+     "sahne": "petek önü perde",
      "sfx": []
     }
    ]
@@ -416,37 +446,37 @@
     {
      "yazi": "Kombine düzenli olarak yetkili servis bakımı yaptır.",
      "dayanak": "'serviced regularly by a qualified and registered engineer' (11 K6)",
-     "sahne": "servis çantası (el yok) / kombi",
+     "sahne": "kombi",
      "sfx": []
     },
     {
      "yazi": "Eşanjörde biriken kireç ve kir, ısı geçişini bozabilir.",
-     "dayanak": "kireç/kir ısı aktarımını bozar (20 P2, P3; genel eşanjör, çekinceli)",
-     "sahne": "eşanjör kanatlarında kireç",
+     "dayanak": "20 P2, P3 (genel eşanjör, çekinceli)",
+     "sahne": "kireç",
      "sfx": []
     },
     {
      "yazi": "Bir de karbonmonoksit var: renksizdir ve kokusuzdur.",
-     "dayanak": "'colourless and does not smell' (11 K1)",
-     "sahne": "şeffaf gaz silüeti",
+     "dayanak": "11 K1",
+     "sahne": "şeffaf gaz",
      "sfx": []
     },
     {
      "yazi": "Bakımsız ya da arızalı gazlı cihazlar onu üretebilir.",
-     "dayanak": "'can produce carbon monoxide if they are not installed properly, are faulty or are poorly maintained' (11 K2)",
+     "dayanak": "11 K2",
      "sahne": "kombi",
      "sfx": []
     },
     {
      "yazi": "Evde karbonmonoksit dedektörü bulundur.",
-     "dayanak": "'Install battery-operated or battery back-up CO detectors near every sleeping area' (12 L3)",
-     "sahne": "dedektör duvarda",
+     "dayanak": "12 L3",
+     "sahne": "dedektör",
      "sfx": []
     },
     {
      "yazi": "Baş ağrısı ya da baş dönmesinden şüphelenirsen, cihazı kullanma, dışarı çık ve yardım iste.",
-     "dayanak": "belirtiler (11 K3, 12 L2); 'stop using appliances', 'go outside', 'get medical advice' (11 K5)",
-     "sahne": "kapı açılır, dışarı",
+     "dayanak": "11 K3, 12 L2, 11 K5",
+     "sahne": "kapı",
      "sfx": []
     }
    ]
@@ -462,26 +492,26 @@
     },
     {
      "yazi": "Senin kombin en çok hangi sorunu çıkarıyor? Yorumlara yaz.",
-     "dayanak": "kapanış sorusu = sabit yorum",
+     "dayanak": "sabit yorum",
      "sahne": "k1",
      "sfx": []
     },
     {
-     "yazi": "Sıradaki videoda peteğin içine giriyoruz: petek neden ısınmaz?",
-     "dayanak": "90 günlük plan konu sırası",
-     "sahne": "petek kesit",
+     "yazi": "Sıradaki videoda peteğe yakından bakıyoruz: petek neden ısınmaz?",
+     "dayanak": "90 günlük plan",
+     "sahne": "petek",
      "sfx": []
     }
    ]
   }
  ],
- "baslik": "Kombi Nasıl Çalışır? İçini Açtık, Suyun Yolunu İzledik 🔥",
+ "baslik": "Kombi Nasıl Çalışır? Suyun Yolunu 3D Kesitle İzledik 🔥",
  "kapak": [
   "KOMBİNİN",
   "İÇİ"
  ],
  "iskelet": "a — süreç (uzun video): kanca (gündelik an) → harita → ısıtma yolu → sıcak su → yoğuşma → basınç → üç sorun (neden, tamir yok) → tasarruf (çekinceli, rakamsız) → güvenlik → kapanış. Aynı kombi modeli (kombi_sahne.py).",
- "aciklama": "Kombi nasıl çalışır? Duvardaki beyaz kutunun kapağını açtık ve suyun yolunu baştan sona izledik. 🔥\nÖnceki video: Kombi basıncı neden düşer?\n\nBu videoda: termostat ısı isteyince ne olur, alev nasıl yanar ve neden söner, su peteklere nasıl gider, sıcak su nasıl ısınır, yoğuşmalı kombi ne yapar, basıncı kim dengeler; petek üstünün soğuk kalması, basınç düşmesi ve soğukta kombinin durması gibi tanıdık sorunların nedenleri; kaynaklı tasarruf ipuçları ve güvenlik.\n\nKombinin içini açma; arıza ve basınç sorunlarında yetkili servise danış, ayarlar için cihazının kılavuzuna bak.\nKarbonmonoksit renksiz ve kokusuzdur: evde dedektör bulundur, kombine düzenli yetkili servis bakımı yaptır. Şüphede cihazı kullanma, dışarı çık, yardım iste.\n\nBÖLÜMLER (seslendirmeden sonra zaman damgaları eklenecek)\n\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇\n",
+ "aciklama": "Kombi nasıl çalışır? Duvardaki beyaz kutunun 3D kesitini aldık ve suyun yolunu baştan sona izledik. 🔥\nÖnceki video: Kombi basıncı neden düşer?\n\nBu videoda: termostat ısı isteyince ne olur, alev nasıl yanar ve neden söner, su peteklere nasıl gider, sıcak su nasıl ısınır, yoğuşmalı kombi ne yapar, basıncı kim dengeler; petek üstünün soğuk kalması, basınç düşmesi ve soğukta kombinin durması gibi tanıdık sorunların nedenleri; kaynaklı tasarruf ipuçları ve güvenlik.\n\nKombinin içini açma; arıza ve basınç sorunlarında yetkili servise danış, ayarlar için cihazının kılavuzuna bak.\nKarbonmonoksit renksiz ve kokusuzdur: evde dedektör bulundur, kombine düzenli yetkili servis bakımı yaptır. Şüphede cihazı kullanma, dışarı çık, yardım iste.\n\nBÖLÜMLER (seslendirmeden sonra zaman damgaları eklenecek)\n\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇\n",
  "sabit_yorum": "Senin kombin en çok hangi sorunu çıkarıyor? 👇",
  "etiketler": [
   "kombi nasıl çalışır",
@@ -508,7 +538,28 @@
   "Wikipedia, \"Condensing boiler\": https://en.wikipedia.org/wiki/Condensing_boiler",
   "Wikipedia, \"Plate heat exchanger\": https://en.wikipedia.org/wiki/Plate_heat_exchanger",
   "Wikipedia, \"Thermostat\": https://en.wikipedia.org/wiki/Thermostat",
-  "Carbon monoxide poisoning basics (CDC): https://www.cdc.gov/carbon-monoxide/about/index.html"
+  "Carbon monoxide poisoning basics (CDC): https://www.cdc.gov/carbon-monoxide/about/index.html",
+  "Wikipedia, \"Tankless water heating\" (Combi boiler): https://en.wikipedia.org/wiki/Combi_boiler",
+  "Wikipedia, \"Relief valve\": https://en.wikipedia.org/wiki/Relief_valve",
+  "Wikipedia, \"Flame supervision device\": https://en.wikipedia.org/wiki/Flame_supervision_device",
+  "Wikipedia, \"Flame rectification\": https://en.wikipedia.org/wiki/Flame_rectification",
+  "Wikipedia, \"Radiator (heating)\": https://en.wikipedia.org/wiki/Radiator_(heating)",
+  "Wikipedia, \"Limescale\": https://en.wikipedia.org/wiki/Limescale",
+  "Wikipedia, \"Fouling\": https://en.wikipedia.org/wiki/Fouling"
  ],
- "kaynak_klasoru": "../em4-kombi-basinc/kaynaklar (ortak arşiv)"
+ "kaynak_klasoru": "../em4-kombi-basinc/kaynaklar (ortak arşiv)",
+ "kapak_alternatif": [
+  [
+   "KOMBİNİN",
+   "İÇİ"
+  ],
+  [
+   "İÇİNDE",
+   "NE VAR?"
+  ],
+  [
+   "SUYUN",
+   "YOLU"
+  ]
+ ]
 }
