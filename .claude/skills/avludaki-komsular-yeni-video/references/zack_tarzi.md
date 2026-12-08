@@ -214,3 +214,11 @@ Listenin geri kalanı yukarıda zaten var (konu kovası, ilk kare kapısı, 2. c
 6. **Kopya yok:** rakibin metni, karakteri, sahnesi, kurgusu birebir kullanılmaz; yalnız yöntem alınır. Her iddia kendi kaynağına dayanır (kaynak_eslesme.md).
 Not (çakışma çözümü): "2. cümle Çoğu kişi… Ama…" ve "Neden mi?" varsayılan kalıplardır ama **art arda iki videoda aynısı kullanılmaz** (Politika ve çeşitlilik + 08.12.2026 z14 metin editörü RET'i). Süre: 18–31 sn izinli aralık, varsayılan 22–26 sn.
 Denetim: senarist taslakta, metin editörü RET gerekçesi olarak, görsel denetçi ilk kare ve hareket maddeleri için bu bölümü kullanır.
+
+## Rakip araç ve çizim teknikleri (08.12.2026 21:51, "YouTube kanalları stratejisi" oturumu; Zack'in araç listesi açıklanmamış, Blender + Mixamo + Character Creator tahmini doğrulanmamış)
+Zaten var: her istemde ref_adam / ref_karamel referansı; ilk kare küçük resim gibi tasarlanıp image-to-video (Kling başlangıç + bitiş karesi); tek baskın fon + gerçekçi 3D stil bloğu; çekim geçişlerinde yumuşak whoosh (efekt_ekle.py); Freesound CC0.
+Yeni:
+1. **Yakın çekim stil eki:** yakın/makro çekim istemlerine sabit ek: `macro close-up, shallow depth of field, soft studio key light, hyper-realistic 3D render` (stil bloğuna ek, Pixar'a kaymayı önleyen "not Pixar, not cartoon" ifadesi kalır). Tek ana özne; arka plan sade.
+2. **Karakter sayfası (ön, yan, 3/4):** Karamel ve Necmi için tek görselde üç görünüm; üretilirse ref_karamel / ref_adam yanında her görsel ve klip çağrısına referans verilir. MALİYET: ≈0,30 $ (2 görsel) — kanal sahibi onayı olmadan üretilmez.
+3. **Ses lisansı:** varsayılan CC0. CC-BY ses yalnız `sesler/efekt/freesound/KAYNAK.md`'ye yazar + lisans + bağlantı ile kaydedilip videonun açıklamasına atıf satırı eklenirse kullanılır.
+Uygulanmayan: "her kesmeye efekt sesi" — kanal sahibi 28 Kasım'da cümle içi sert kesmelerdeki efektleri "rahatsız edici" bulduğu için yalnız cümle geçişlerinde yumuşak whoosh kalır.
