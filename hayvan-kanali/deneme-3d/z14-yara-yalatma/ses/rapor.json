@@ -22,10 +22,11 @@
  },
  "003": {
   "yazi": "Asıl sorun şu: bakteri açık yaradan içeri geçebilir.",
-  "duyulan": "Asıl sorun şu, bakteri açık yaratan içeri geçebilir.",
-  "hata": 1,
-  "sure": 3.2,
-  "uygun": true
+  "duyulan": "Asıl sorun şu, bakteri açık yaradan içeri geçebilir.",
+  "hata": 0,
+  "sure": 3.16,
+  "uygun": true,
+  "tek_basina": true
  },
  "004": {
   "yazi": "Bağışıklığı zayıfsa kana karışıp ağır hastalık yapabilir.",

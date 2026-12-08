@@ -1,7 +1,7 @@
-000 fark=0 | Köpeğin yalaması yaraya mikrop sokabilir. || Köpeğin yalaması yaraya mikrop sokabilir.
-001 fark=0 | Köpek tükürüğü yarayı iyileştirir sanılır; oysa ağzında birçok bakteri yaşar. || Köpek tükürüğü yarayı iyileştirir sanılır, oysa ağzında birçok bakteri yaşar.
-002 fark=0 | Çoğu insan hastalanmaz; bu enfeksiyon nadirdir. || Çoğu insan hastalanmaz. Bu enfeksiyon nadirdir.
-003 fark=0 | Peki nasıl? Bakteri açık yaradan içeri geçebilir. || Peki nasıl? Bakteri açık yaradan içeri geçebilir.
-004 fark=0 | Bağışıklığı zayıfsa bakteri kana karışıp ağır hastalık yapabilir. || Bağışıklığı zayıfsa bakteri kana karışıp ağır hastalık yapabilir.
+000 fark=0 | Köpeğin yaladığı yaradan, nadiren de olsa kana mikrop geçebilir. || Köpeğin yaladığı yaradan nadiren de olsa kana mikrop geçebilir.
+001 fark=0 | Köpek suçlu değil; ağzında yaşayan bakteriler yaraya sorun çıkarabilir. || Köpek suçlu değil, ağzında yaşayan bakteriler yaraya sorun çıkarabilir.
+002 fark=0 | Çoğu insan hastalanmaz; benzerleri insan ağzında da bulunabilir. || Çoğu insan hastalanmaz, benzerleri insan ağzında da bulunabilir.
+003 fark=0 | Asıl sorun şu: bakteri açık yaradan içeri geçebilir. || Asıl sorun şu, bakteri açık yaradan içeri geçebilir.
+004 fark=0 | Bağışıklığı zayıfsa kana karışıp ağır hastalık yapabilir. || Bağışıklığı zayıfsa, kana karışıp ağır hastalık yapabilir.
 005 fark=0 | Yara kötüleşir ya da ateş çıkarsa hekime git. || Yara kötüleşir ya da ateş çıkarsa hekime git.
-006 fark=0 | Bu yüzden köpeğini sev, yaranı yalatma. || Bu yüzden köpeğini sev, yaranı yalatma.
+006 fark=0 | Köpeğini sev ama yaranı yalatma. || Köpeğini sev ama yaranı yalatma.
