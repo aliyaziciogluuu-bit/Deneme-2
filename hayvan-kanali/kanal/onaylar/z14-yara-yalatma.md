@@ -6,3 +6,4 @@
 - 08.12.2026 15:51 kanal sahibi onayı: görsel + klip üretimi ≈4,6–5 $ ("Evet, üret").
 - 08.12.2026 15:58 görsel denetim tur 1: 10 KABUL, 4 RET (s1a dil/çene teması, s3a sıyrık kumaşta, s7a bant kumaşta, s7b genital). 4 görsel yeniden üretildi (≈0,60 $), tur 2 denetimde.
 - 08.12.2026 16:02 görsel tur 3: s7b kırpma KABUL; s3a (3 deneme + kırpma) RET → düşürüldü, c3 s3b klibi. 14 görsel KABUL tamam (s3a hariç). Klipler üretiliyor.
+- 08.12.2026 16:07 seslendirme: 7/7 fark 0 (c2 'yaraya' → yeniden; c4 'Peki nasıl?' duraklı yeniden). Toplam ≈19,9 sn konuşma.

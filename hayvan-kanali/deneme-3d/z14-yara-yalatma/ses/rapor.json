@@ -1,0 +1,54 @@
+{
+ "000": {
+  "yazi": "Köpeğin yalaması yaraya mikrop sokabilir.",
+  "duyulan": "Köpeğin yalaması yaraya mikrop sokabilir.",
+  "hata": 0,
+  "sure": 2.14,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "001": {
+  "yazi": "Köpek tükürüğü yarayı iyileştirir sanılır; oysa ağzında birçok bakteri yaşar.",
+  "duyulan": "Köpek tükürüğü yarayı iyileştirir sanılır, oysa ağzında birçok bakteri yaşar.",
+  "hata": 0,
+  "sure": 4.5,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "002": {
+  "yazi": "Çoğu insan hastalanmaz; bu enfeksiyon nadirdir.",
+  "duyulan": "Çoğu insan hastalanmaz. Bu enfeksiyon nadirdir.",
+  "hata": 0,
+  "sure": 2.26,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Peki nasıl? Bakteri açık yaradan içeri geçebilir.",
+  "duyulan": "Peki nasıl? Bakteri açık yaradan içeri geçebilir.",
+  "hata": 0,
+  "sure": 3.28,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "004": {
+  "yazi": "Bağışıklığı zayıfsa bakteri kana karışıp ağır hastalık yapabilir.",
+  "duyulan": "Bağışıklığı zayıfsa, bakteri kana karışıp ağır hastalık yapabilir.",
+  "hata": 0,
+  "sure": 3.36,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Yara kötüleşir ya da ateş çıkarsa hekime git.",
+  "duyulan": "Yara kötüleşir ya da ateş çıkarsa hekime git.",
+  "hata": 0,
+  "sure": 2.21,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Bu yüzden köpeğini sev, yaranı yalatma.",
+  "duyulan": "Bu yüzden köpeğini sev, yaranı yalatma.",
+  "hata": 0,
+  "sure": 2.1,
+  "uygun": true
+ }
+}
