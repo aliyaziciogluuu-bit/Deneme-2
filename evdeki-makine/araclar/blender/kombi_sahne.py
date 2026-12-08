@@ -366,6 +366,8 @@ def etiketleri_kur(kam, olcek=1.0):
         gen_ = max(to.dimensions.x, len(yazi) * boy * 0.56)
         wn = (gen_ + boy * 1.0) / fw; hn = boy * 1.7 / fh
         x = min(max(q.x, 0.05 + wn / 2), 0.95 - wn / 2); y = min(max(q.y, 0.06 + hn / 2), 0.94 - hn / 2)
+        bant = (0.06, 0.2) if YATAY else (0.17, 0.33)   # altyazı bandı (dikey: %74, yatay: alt) — etiket girmesin
+        if bant[0] - hn / 2 < y < bant[1] + hn / 2: y = bant[1] + hn / 2 + 0.01 if y > (bant[0] + bant[1]) / 2 else bant[0] - hn / 2 - 0.01
         for _ in range(30):   # binmesin: dikeyde kaydır
             cak = [b_ for b_ in yerlesen if abs(b_[0] - x) < (b_[2] + wn) / 2 + 0.01 and abs(b_[1] - y) < (b_[3] + hn) / 2 + 0.006]
             if not cak: break

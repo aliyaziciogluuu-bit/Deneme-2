@@ -107,3 +107,4 @@ Karamel/adam karakterleri ve insan yüzü tepkileri (yüzsüz, karaktersiz kanal
 - Akış yönü iddia edilen sahnede iki yön de belirgin (iri, ışıklı, farklı renk) + ok; yön nokta takibiyle doğrulanır.
 - Yatay için her sahneye yerli yatay kadraj (YATAY_KAM); dikey görseli kırpma.
 - Müzikli bitmiş videoda ses tanıma her kurulumda biraz değişir: tutmayan cümle tek tek yeniden okunur; "brülör" gibi kelimede `ses` alanına Türkçe okunuş ("bürülör").
+- (8 Ara) Etiketler görselin içine çizilir → çekim planında etiketli görsele yakınlaştırma (kırpma) yapılmaz; yalnız hafif hareket (1.0 → 0.95). Yakın plan gerekiyorsa Blender'da ayrı kadraj (kp_ sahnesi) çizilir.
