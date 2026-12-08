@@ -15,24 +15,24 @@
  "seri_adi": "Kapsül 1994'te",
  "tur": "bilmiyordun",
  "iskelet": "c — bilmiyordun (önceki yayın sırası: ZK1 a, ZK6 f; ZK7 ZK6'dan sonra)",
- "baslik": "Fotoğraf makinesini açarsan ne olurdu? 📷",
+ "baslik": "Fotoğraf makinesinin kapağını açarsan? 📷",
  "kanca": [
-  "HEPSİ",
-  "GİTTİ!"
+  "FİLM",
+  "YANDI!"
  ],
- "aciklama": "Kapsül 1994'te 📷 Bir kapak, bir ışık… ve bütün tatil fotoğrafları.\nÖnceki kapsül: Çevirmeli telefon numarayı nasıl gönderirdi? ☎️\nSen hiç film yaktın mı? Yorumlara yaz 👇",
- "sabit_yorum": "Fotoğraflarda hep gözü kapalı çıkan arkadaşını etiketle 👇",
+ "aciklama": "Kapsül 1994'te 📷 Bir kapak, bir ışık… ve tatil fotoğraflarının çoğu.\nÖnceki kapsül: Çevirmeli telefon numarayı nasıl gönderirdi? ☎️\nSen hiç film yaktın mı? Yorumlara yaz 👇",
+ "sabit_yorum": "Fotoğraflarda sık sık gözü kapalı çıkan arkadaşını etiketle 👇",
  "etiketler": [
+  "fotoğraf makinesi",
   "film makinesi",
   "analog fotoğraf",
   "fotoğraf filmi",
   "nostalji",
   "90lar",
-  "eski fotoğraf",
   "zaman kapsülü"
  ],
- "kapsam": "Tek bilgi: fotoğraf filmi ışığa duyarlıdır; çekilmiş ama banyo edilmemiş film ışık görürse kareler bozulur (film 'yanar'). Film bitince makaraya geri sarılıp öyle çıkarılır; banyo ve baskı için laboratuvara verilir, sonuç ancak o zaman görülür. Marka yok, fiyat yok. Kapsül 1994'te birinci ağızdan konuşan vlogcu; yıl açık söylenir.",
- "ilk_kare": "Kapsül (1994, Türk salonu) film makinesinin arka kapağını açmış, içeri parlak ışık doluyor, kahverengi film şeridi makineden sarkıyor, Kapsül dehşetle kameraya bakıyor (ağzı açık); makine büyük ve yakın planda, markasız ve yazısız; kapak HEPSİ / GİTTİ!",
+ "kapsam": "Tek bilgi: fotoğraf filmi ışığa duyarlıdır; çekilmiş ama banyo edilmemiş film ışık alırsa açıkta kalan kareler kararır ve bozulur (halk dilinde 'film yanar'); kartuşa sarılı kısım korunabilir. Çoğu makinede film bitince kartuşa geri sarılıp öyle çıkarılır. Film makinesinde ekran yoktur: kareler banyo ve baskıdan sonra görülür. Banyo süresi iddiası yok. Marka, fiyat yok. Kapsül 1994'te birinci ağızdan konuşan vlogcu.",
+ "ilk_kare": "Kapsül (1994, Türk salonu) film makinesinin arka kapağını açmış, içeri parlak ışık doluyor, kahverengi film şeridi makineden sarkıyor, Kapsül dehşetle kameraya bakıyor (ağzı açık); makine büyük ve yakın planda, markasız ve yazısız; kapak FİLM / YANDI!",
  "kaynaklar": [
   "Photographic film (Wikipedia): https://en.wikipedia.org/wiki/Photographic_film",
   "135 film (Wikipedia): https://en.wikipedia.org/wiki/135_film"
@@ -42,8 +42,8 @@
    "ad": "Kanca",
    "cumleler": [
     {
-     "yazi": "Bu kapağı şimdi açarsam, bütün tatil fotoğraflarım bir anda gider.",
-     "dayanak": "Photographic film: banyo edilmemiş film ışıkta bozulur",
+     "yazi": "Bu kapağı şimdi açarsam, tatil fotoğraflarımın çoğu yanar.",
+     "dayanak": "Photographic film: ışık alan emülsiyon kararır; 135 film: kartuşa sarılı kareler korunabilir → 'çoğu'",
      "sahne": "s1: Kapsül kameraya dönük, makinenin arka kapağını açıyor, ışık doluyor, film sarkıyor, dehşet",
      "sonra_bekle": 0.3
     }
@@ -53,14 +53,14 @@
    "ad": "Neden",
    "cumleler": [
     {
-     "yazi": "Çünkü film ışığı görür görmez yanar ve kareler silinir.",
-     "dayanak": "film ışığa duyarlı; ışık alan kareler bozulur (doğrulanacak: 'silinir' ifadesi)",
-     "sahne": "s2: film şeridinin yakın planı, ışık vurdukça kareler beyazlaşıyor"
+     "yazi": "Üstelik çektiğin kareleri, banyo edilene kadar hiç göremezsin.",
+     "dayanak": "film makinesinde ekran yok; görüntü banyodan sonra görünür (gizli görüntü)",
+     "sahne": "s2: Kapsül makinenin arkasına bakıyor: ekran yok, yalnız küçük vizör; omuz silkip kameraya bakıyor"
     },
     {
-     "yazi": "Yıl doksan dört; o yüzden film bitince önce geri sarılır.",
-     "dayanak": "135 film: film bitince kartuşa geri sarılır, sonra çıkarılır",
-     "sahne": "s3: Kapsül makinenin geri sarma kolunu çeviriyor, film içeri sarılıyor"
+     "yazi": "Yıl doksan dört; film ışıkta kararır, o yüzden çoğu zaman önce geri sarılır.",
+     "dayanak": "135 film: çoğu makine kapak açılmadan önce geri sarmayı ister",
+     "sahne": "s3: Kapsül geri sarma kolunu hızla çeviriyor, kamera makineye yaklaşıyor"
     }
    ]
   },
@@ -68,13 +68,13 @@
    "ad": "Bekleme",
    "cumleler": [
     {
-     "yazi": "Sonra filmi stüdyoya verirsin ve çoğu zaman günlerce beklersin.",
-     "dayanak": "banyo/baskı süresi (doğrulanacak: 90'larda 1 saatlik lab da vardı → çekince)",
-     "sahne": "s4: fotoğrafçı tezgâhında küçük film kutusu bir elden diğerine (yalnız eller), arkada Kapsül sabırsız"
+     "yazi": "Sonra filmi stüdyoya verirsin ve fotoğrafları beklersin.",
+     "dayanak": "kültürel anlatı (süre iddiası yok)",
+     "sahne": "s4: fotoğrafçı tezgâhında küçük film kutusu bir elden diğerine (yalnız eller), kamera kayıyor, arkada Kapsül sabırsız"
     },
     {
-     "yazi": "Hangi fotoğrafın güzel çıktığını ancak zarfı açınca görürsün.",
-     "dayanak": "baskılar zarfta teslim edilirdi (kültürel)",
+     "yazi": "Hangisinin güzel çıktığını çoğu zaman ancak zarfı açınca görürsün.",
+     "dayanak": "kültürel anlatı (çekinceli)",
      "sahne": "s5: Kapsül fotoğraf zarfını heyecanla açıyor, baskılara bakıyor (fotoğraflarda yüz yok, bulanık manzara)"
     }
    ]
@@ -84,7 +84,7 @@
    "cumleler": [
     {
      "yazi": "Benim tatilden çıkan otuz altı fotoğrafın yarısında gözüm kapalı.",
-     "dayanak": "espri (36 pozluk film yaygın)",
+     "dayanak": "espri (36 pozluk rulo standart: 135 film)",
      "sahne": "s6: Kapsül baskıları tek tek kameraya gösteriyor, hepsinde kendisi gözleri kapalı, yüzü buruşuyor, sonra gülüyor"
     }
    ]
