@@ -14,3 +14,8 @@ s6b: KABUL
 s7a: KABUL
 s7b: RET (tasma kahverengi-pembe, kapı gri; döngü s1a'ya uymalı)
 Uyarılar: s3b/s5b adam yüzü bandında (bas köpekten), s6b göz y 0,085 (kadraj_kontrol), s1b tasma kayışı kahverengi.
+
+## Tur 2 (08.12.2026 22:42, görsel denetçi)
+s1a: KABUL (ilk kare kapısı geçti)
+s3a: KABUL
+s7b: KABUL (döngü; sakinlik ince)

@@ -1,4 +1,4 @@
-# PC'deki Claude için TEK KOMUT (08.12.2026 22:40)
+# PC'deki Claude için TEK KOMUT (08.12.2026 22:40; 22:52 Drive indirmesi eklendi)
 
 Bu komut ONUNCU–ON BEŞİNCİ komutların hepsinin yerine geçer; onları ayrıca verme. Aşağıdaki kod bloğunu olduğu gibi bilgisayardaki Claude'a yapıştır.
 
@@ -7,9 +7,14 @@ YouTube Studio (masaüstü), kanal: Avludaki Komşular. Bütün saatler İstanbu
 
 KESİN YASAKLAR: hiçbir videoyu silme; yayındaki ya da planlı videoyu yeniden yükleme; hiçbir videoda "Şimdi yayınla" yok; planlı videoyu "Herkese açık"a çevirme; aşağıda yazmayan videoların tarihine, başlığına, açıklamasına dokunma. Planlı videolarda yalnız "Ayrıntılar" sekmesini kullan, Görünürlük ekranını açma (yeni yüklemeler hariç).
 
-DOSYALAR (kanal sahibi Claude uygulamasından İndirilenler klasörüne indirdi):
-  sivilce-ucgen.mp4, boyun-citlatma.mp4, donan-el-kar.mp4, horoz-sagir.mp4, mikrodalga-su.mp4, yara-yalatma.mp4
-  ve her biri için <ad>_yukleme.txt, <ad>_kapak.jpg, <ad>_sabit_yorum.txt
+DOSYALAR (Google Drive'da):
+  Drive → teslim → "pc-yukleme-08-aralik" klasörünü aç: https://drive.google.com/drive/folders/14oeFXZ60bOALPygzmnP-qJhhuCSYoFVC
+  İçindeki 6 alt klasörü (1-boyun-citlatma, 2-donan-el-kar, 3-mikrodalga-su, 4-horoz-sagir, 5-sivilce-ucgen, 6-yara-yalatma) bilgisayara indir (klasöre sağ tık → İndir; zip gelirse aç).
+  Videolar 3 MB'lık parçalar hâlinde (<ad>.mp4.parca01, parca02 ...). Her alt klasörde PowerShell aç ve çalıştır:
+     powershell -ExecutionPolicy Bypass -File BIRLESTIR.ps1
+  "<ad>.mp4 TAMAM" yazmalı (betik parçaları birleştirir ve SHA-256 özetini doğrular). "BOZUK" ya da "Eksik parca" yazarsa o klasörü Drive'dan yeniden indir ve tekrar çalıştır; yine olmazsa o videoyu atla, raporla.
+  Sonuç: sivilce-ucgen.mp4, boyun-citlatma.mp4, donan-el-kar.mp4, horoz-sagir.mp4, mikrodalga-su.mp4, yara-yalatma.mp4
+  ve her biri için <ad>_yukleme.txt, <ad>_kapak.jpg, <ad>_sabit_yorum.txt (aynı alt klasörde).
   Bir dosya eksikse o videoyu atla ve raporda yaz.
 
 0) BAŞLAMADAN: İçerikler → süzgeç "Planlandı" → 9 Ara–31 Ara arasının ekran görüntüsünü al.
