@@ -1,54 +1,51 @@
 {
  "000": {
-  "yazi": "Köpeğin yalaması yaraya mikrop sokabilir.",
-  "duyulan": "Köpeğin yalaması yaraya mikrop sokabilir.",
+  "yazi": "Köpeğin yaladığı yaradan, nadiren de olsa kana mikrop geçebilir.",
+  "duyulan": "Köpeğin yaladığı yaradan nadiren de olsa kanamikrop geçebilir.",
   "hata": 0,
-  "sure": 2.14,
-  "uygun": true,
-  "tek_basina": true
+  "sure": 3.38,
+  "uygun": true
  },
  "001": {
-  "yazi": "Köpek tükürüğü yarayı iyileştirir sanılır; oysa ağzında birçok bakteri yaşar.",
-  "duyulan": "Köpek tükürüğü yarayı iyileştirir sanılır, oysa ağzında birçok bakteri yaşar.",
+  "yazi": "Köpek suçlu değil; ağzında yaşayan bakteriler yaraya sorun çıkarabilir.",
+  "duyulan": "Köpek suçlu değil, ağzında yaşayan bakteriler yaraya sorun çıkarabilir.",
   "hata": 0,
-  "sure": 4.5,
-  "uygun": true,
-  "tek_basina": true
+  "sure": 3.7,
+  "uygun": true
  },
  "002": {
-  "yazi": "Çoğu insan hastalanmaz; bu enfeksiyon nadirdir.",
-  "duyulan": "Çoğu insan hastalanmaz. Bu enfeksiyon nadirdir.",
+  "yazi": "Çoğu insan hastalanmaz; benzerleri insan ağzında da bulunabilir.",
+  "duyulan": "Çoğu insan hastalanmaz, benzerleri insan ağzında da bulunabilir.",
   "hata": 0,
-  "sure": 2.26,
+  "sure": 3.44,
   "uygun": true
  },
  "003": {
-  "yazi": "Peki nasıl? Bakteri açık yaradan içeri geçebilir.",
-  "duyulan": "Peki nasıl? Bakteri açık yaradan içeri geçebilir.",
-  "hata": 0,
-  "sure": 3.28,
-  "uygun": true,
-  "tek_basina": true
+  "yazi": "Asıl sorun şu: bakteri açık yaradan içeri geçebilir.",
+  "duyulan": "Asıl sorun şu, bakteri açık yaratan içeri geçebilir.",
+  "hata": 1,
+  "sure": 3.2,
+  "uygun": true
  },
  "004": {
-  "yazi": "Bağışıklığı zayıfsa bakteri kana karışıp ağır hastalık yapabilir.",
-  "duyulan": "Bağışıklığı zayıfsa, bakteri kana karışıp ağır hastalık yapabilir.",
+  "yazi": "Bağışıklığı zayıfsa kana karışıp ağır hastalık yapabilir.",
+  "duyulan": "Bağışıklığı zayıfsa kana karışıp ağır hastalık yapabilir.",
   "hata": 0,
-  "sure": 3.36,
+  "sure": 2.96,
   "uygun": true
  },
  "005": {
   "yazi": "Yara kötüleşir ya da ateş çıkarsa hekime git.",
   "duyulan": "Yara kötüleşir ya da ateş çıkarsa hekime git.",
   "hata": 0,
-  "sure": 2.21,
+  "sure": 2.34,
   "uygun": true
  },
  "006": {
-  "yazi": "Bu yüzden köpeğini sev, yaranı yalatma.",
-  "duyulan": "Bu yüzden köpeğini sev, yaranı yalatma.",
+  "yazi": "Köpeğini sev ama yaranı yalatma.",
+  "duyulan": "Köpeğini sev ama yaranı yalatma.",
   "hata": 0,
-  "sure": 2.1,
+  "sure": 1.92,
   "uygun": true
  }
 }
