@@ -54,3 +54,5 @@
 - mikrodalga_ding.mp3 ← Freesound #699188 (wormer2, "Microwave Ding"), CC0 1.0, https://freesound.org/s/699188/ (08.12.2026 z13, 0–1,2 sn)
 - su_sicrama.mp3 ← Freesound #398039 (swordofkings128, "water splash 2"), CC0 1.0, https://freesound.org/s/398039/ (08.12.2026 z13, 0–0,9 sn)
 - buhar_tissama.mp3 ← Freesound #479295 (craigsmith, "R19-37-Steam Hiss.wav"), CC0 1.0, https://freesound.org/s/479295/ (08.12.2026 z13, 0–2,0 sn)
+- fisek_roket.mp3 ← Freesound #347163 (Kinoton, "Firework Single Rocket #1"), CC0 1.0, https://freesound.org/s/347163/ (08.12.2026 22:29 z15)
+- fisek_islik_patlama.mp3 ← Freesound #336008 (Rudmer_Rotteveel, "Whistle and Explosion Single_Firework"), CC0 1.0, https://freesound.org/s/336008/ (08.12.2026 22:29 z15)
