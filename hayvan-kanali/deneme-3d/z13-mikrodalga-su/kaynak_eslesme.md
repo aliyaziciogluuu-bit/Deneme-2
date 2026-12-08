@@ -18,3 +18,14 @@ McGill = https://www.mcgill.ca/oss/article/you-asked/can-coffee-really-explode-m
 | 5 | aynı | McGill | "Accidents can be prevented by putting a plastic spoon into the mug or glass while it is heating in the microwave." | açıldı (tek birincil/uzman kaynak; FDA kaşık demiyor) |
 | 6 | Su fışkırıp yaktıysa hekime ya da sağlık kuruluşuna git. | FDA | "serious skin burns or scalding injuries around people's hands and faces as a result of hot water erupting out of a cup" | açıldı; genel güvenlik cümlesi, tıbbi hüküm yok |
 | 7 | Necmi bu kez kaşık koydu; Karamel rahatladı. | – | karakter eylemi | – |
+
+## 08.12.2026 11:50 – bilgi kontrolü tur 1 RET düzeltmeleri
+| Cümle | Yeni metin | Kaynak | Alıntı |
+|---|---|---|---|
+| c1 | Mikrodalgada kaynıyor görünmeyen su bile fışkırabilir. | FDA | "does not appear to be boiling" … "may result in a violent eruption" |
+| c2 | Kabarcık yoksa su kaynamıyor sanırsın; ama aşırı ısınmış olabilir. | FDA | "Super-heated water (water heated past its boiling temperature) does not appear to be boiling" ("sanırsın" kişisel dil; davranış iddiası yok) |
+| c4 | Neden mi? Çünkü pürüzsüz bardakta kabarcık başlayacak yer yok. | Vikipedi + McGill | "lack of nucleation sites"; "no air bubbles for it to evaporate into" |
+| c5 | Önerilen süreyi aşma; bir uzman kaşık koymayı öneriyor. | FDA + McGill | "do not exceed the recommended heating times"; "putting a plastic spoon into the mug" |
+| c7 | Necmi kaşık koydu; Karamel yine de uzakta. | – | kapanış; kaşık = tam güvence izlenimi verilmez |
+| Kapak | BAZEN SU / FIŞKIRIR! | McGill | "spurting and frothing is a real possibility" |
+| Başlık | Suyu Mikrodalgada Sakın Fazla Isıtma! 😨 | FDA | "do not exceed the recommended heating times" |
