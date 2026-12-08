@@ -1,0 +1,191 @@
+{
+ "dikey": true,
+ "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.77,
+ "glitch": true,
+ "muzik_db": -25,
+ "tur": "bilim",
+ "ses_adi": "Puck",
+ "uslup": "Highly energetic viral animated science Shorts storyteller speaking native Istanbul Turkish: young male voice, genuinely excited and amazed, like telling a friend the coolest fact he just learned; lively upbeat fast pace (about 2.5 words per second), rising excitement on every reveal, strong emphasis on key words, tiny suspense pause right before each surprising fact, smiling voice, natural and conversational, not shouting, not robotic",
+ "seri": "karamelinmaceralari",
+ "karakter": "Necmi (kobay karakter, ref_adam) ve Karamel (ref_karamel); Necmi bu videoda doğru yapan, kötü sonuç yaşamaz; Karamel hafif ve kısa irkilir, acı çekmez, kimse yaralanmaz, sonunda sakin; karakterler tedavi/ilaç önermez, bilgiyi anlatıcı verir; Necmi adı anlatımda geçmez",
+ "iskelet": "iyi_sonuc",
+ "acilis_parlak": true,
+ "baslik": "Fişek Gecesi Köpek Nasıl Sakin Kalır? 🎆",
+ "baslik_alternatif": "Fişek Gecesi Köpeğini Nasıl Korursun? 🎆",
+ "kanca": [
+  "YILBAŞI",
+  "KÂBUSU?"
+ ],
+ "kanca_notu": "08.12.2026 22:30: iskelet iyi sonuç → başlık 'Sakın' değil. Kapak YILBAŞI / KÂBUSU? (170 pt Inter-ExtraBold: YILBAŞI 673 px, KÂBUSU? 827 px, sınır 930; 2 satır); başlıkla ortak kelime yok (başlık: Fişek Gecesi Köpek Nasıl Sakin Kalır). Soru işareti çekincedir. c1 kapağı tekrar etmez: kapak korkuyu sorar, c1 sakin kalma vaadini verir. Başlıkta 'Ne Olur' kullanılmadı (z13/z14 kullandı).",
+ "muzik": "lyria_merak",
+ "fark_notu": "Önceki iki videodan farkı: iskelet İYİ SONUÇ (z14 süreç, z13 uyarı), 2. cümle kalıbı 'tehlikeyi tırmandır' (z14 'sonucu söyle nedeni sakla', z13 'yaygın yanlış + Ama'), ara kanca 'Dur, bitmedi:' (z14 'Asıl sorun şu:', z13 'Neden mi?'), Necmi doğru yapan (kötü sonuç yok), Karamel hafif irkilir ve sonunda sakin, öz: fişek gecesi hazırlık adımları (yürüyüş, pencere/perde, güvenli köşe, çip). Başlık 'Ne Olur' ve 'Sakın' kalıbı değil.",
+ "ilk_kare": "Aydınlık gök mavisi stüdyo, geniş kadraj: arkada pencerede renkli fişek patlıyor, Karamel irkilip kapıya doğru dönmüş (kısa, acısız), Necmi tasmayı sıkı tutuyor, kapı kapalı; gözler kapak yazısının altında. Kapak YILBAŞI / KÂBUSU?. Klip s1a kt [0,1.1].",
+ "kapsam": "Zack tarzı z15 (7 cümle, 52 kelime, ~23 sn). Konu: yılbaşı fişeği ve köpek. Kaynaklar AÇILDI 08.12.2026: RSPCA 'Keeping dogs, cats and other small pets safe during fireworks' ve RSPCA 'Fireworks'. AÇILMADI (ağ izni/proxy 403): AVMA, ASPCA, Blue Cross, Dogs Trust, PDSA, RSPCA Avustralya, VCA, Europe PMC; koruma aşılmadı, kullanılmadı. Tek kurum kaynağı: RSPCA (iki sayfa). Künye ve tasma sıkılığı kaynakta geçmez → senaryodan çıkarıldı. RSPCA İngiltere'ye göre yazar (çip yasası İngiltere); cümle 'çipli olsun' genel öğüt. Sözlü yorum sorusu yok (test). Tıbbi tavsiye yok; kurum, telefon yok.",
+ "etiketler": [
+  "köpek",
+  "yılbaşı",
+  "havai fişek",
+  "fişek korkusu",
+  "köpek güvenliği",
+  "ilginç bilgiler",
+  "bilim",
+  "karamelinmaceralari",
+  "shorts",
+  "avludakikomşular"
+ ],
+ "aciklama": "Yılbaşı fişek gecesinde köpeğini nasıl sakin tutarsın?\nSıradaki merak: Çikolata Köpeği Öldürür mü? 😨\n\nİngiltere'deki hayvan refahı kuruluşu RSPCA, havai fişeğin köpekleri korkutabildiğini ve en tehlikeli durumda köpeğin fırlayıp kaçabildiğini yazıyor. RSPCA'ya göre köpekler bizim duyamadığımız tiz sesleri de duyabilir ve fişek sesleri kulakta çınlamaya, hatta işitme kaybına yol açabilir. RSPCA şunları öneriyor: fişekler başlamadan gün ışığında yürüyüşe çıkmak, pencere ve perdeleri kapatmak, köpeğin kaçamayacağından emin olmak, sevdiği oyuncaklarla güvenli bir köşe hazırlamak ve köpeği çipli tutmak. Korkan köpeği saklandığı yerden çıkarmaya zorlamamak, mümkünse onu yalnız bırakmamak ve dışarıda bağlamamak da öneriler arasında. Köpeğin tepkisinden endişeleniyorsan veteriner hekime danışmayı öneriyor.\n\nBu video bilgi amaçlıdır; veteriner tavsiyesi değildir. Köpeğin fişekten çok korkuyorsa veteriner hekime danış.\n\nKöpeği olan bir arkadaşına gönder 🐶\n\n\n#shorts #köpek #yılbaşı #bilim #ilginçbilgiler #karamelinmaceralari #avludakikomşular",
+ "kaynaklar": [
+  "RSPCA. \"Keeping dogs, cats and other small pets safe during fireworks\", erişim 08.12.2026: https://www.rspca.org.uk/adviceandwelfare/fireworks/pets",
+  "RSPCA. \"Fireworks\" (hayvanlar üzerindeki etkisi), erişim 08.12.2026: https://www.rspca.org.uk/adviceandwelfare/pets/general/fireworks/safety"
+ ],
+ "sabit_yorum": "Fişek gecesi köpeğini evde tutuyor musun? Evet ya da hayır yaz 🐶 Bu video veteriner tavsiyesi değildir; köpeğin çok korkuyorsa veteriner hekime danış.",
+ "sahneler": [
+  {
+   "ad": "Fişek gecesi",
+   "cumleler": [
+    {
+     "yazi": "Köpeğini önceden hazırlarsan, fişek gecesi sakin kalabilir.",
+     "kelime": 7,
+     "dayanak": "RSPCA 'Keeping dogs, cats and other small pets safe during fireworks' (AÇILDI 08.12.2026, kaynaklar/rspca_fireworks_pets.txt): 'Here’s what you can do as a dog owner to help to keep your dog relaxed: Before fireworks…'. 'Sakin kalabilir' çekinceli (help to keep relaxed). Vaat cümlesi; kapak YILBAŞI / KÂBUSU? olayı, c1 kapağı tekrar etmez. | 08.12.2026 22:30 senarist taslağı.",
+     "sahne": "a çekim: İLK KARE: aydınlık gök mavisi stüdyo, geniş kadraj: arkada pencerede renkli fişek patlıyor, Karamel kapıya doğru irkilip dönmüş (kulaklar hafif geride, kısa), Necmi tasmayı sıkı tutmuş, kapı aralık değil kapalı; kan, yaralanma yok. Kapak YILBAŞI / KÂBUSU?. Klip istemi: sudden fast motion in the first second (a firework flashes in the window and the dog flinches toward the man). | b çekim: Necmi eğilip Karamel'i nazikçe tutar, Karamel ona yaslanır, rahatlar.",
+     "sfx": [
+      {
+       "ad": "freesound/vurus_stinger.mp3",
+       "t": 0.0,
+       "db": -16,
+       "sure": 0.5
+      }
+     ]
+    },
+    {
+     "yazi": "Korkan köpek, kaçmak için aniden fırlayabilir.",
+     "kelime": 6,
+     "dayanak": "RSPCA pets sayfası (AÇILDI 08.12.2026): 'Owners will often see their pets struggling, either frozen with fear or, in the most dangerous circumstances - bolting, rearing up or charging fences.' 'Bolting' = fırlama/kaçma; 'in the most dangerous circumstances' → 'fırlayabilir' çekinceli. Tehlikeyi tırmandıran 2. cümle (z14: sonucu söyle nedeni sakla; z13: yaygın yanlış + Ama). | 08.12.2026 22:30 senarist taslağı.",
+     "sahne": "a çekim: yakın plan: açık kapı eşiğinde Karamel'in arka bacakları fırlamak üzere, Necmi'nin tasma tutan eli gergin (Karamel hiçbir yerinden yaralı değil, kaçış anı tek kare; sonra durur). Aydınlık fon. | b çekim: geniş: Necmi tasmayı tutup kapıyı kapatır, Karamel durur, hafif şaşkın.",
+     "grafik": {
+      "metin": "KAÇABİLİR",
+      "renk": "kirmizi",
+      "y": 0.14,
+      "olcek": 0.85,
+      "sure": 1.2,
+      "gecikme": 0.6
+     },
+     "sfx": [
+      {
+       "ad": "freesound/kacis.mp3",
+       "t": 0.5,
+       "db": -20,
+       "sure": 0.5
+      }
+     ]
+    },
+    {
+     "yazi": "Dur, bitmedi: fişek köpeğin kulağında çınlamaya, hatta işitme kaybına yol açabilir.",
+     "kelime": 11,
+     "dayanak": "RSPCA pets sayfası (AÇILDI 08.12.2026, kaynaklar/rspca_fireworks_pets.txt): 'Dogs can also suffer from tinnitus, hearing loss and long-term hearing damage caused by fireworks.' 'yol açabilir' çekinceli. | 08.12.2026 22:25 bilgi kontrolü tur 1 RET: 'dört kat uzaktan' sayısı tek kurumda, ikinci kaynakla doğrulanamadı → çıkarıldı (baykuş dersi); öneri B uygulandı, alıntı patron tarafından yerel metinde doğrulandı.",
+     "sahne": "a çekim: Karamel'in kulağı makro yakın plan (3D eğitim modeli tarzı yazısız, düz arka plan), ses dalgası halkaları kulağa dolar; durağan görsel + yavaş yakınlaşma. Macro close-up, shallow depth of field, soft studio key light, hyper-realistic 3D render. | b çekim: Necmi kulaklarını kapatıp gülümseyerek şaşkın, Karamel dikkatle yan bakar. | 08.12.2026 22:25: çekim makro kulak planı (Karamel'in kulağı yakın, pencerede uzak fişek ışığı); acı/yara yok.",
+     "grafik": {
+      "metin": "KULAK ÇINLAMASI",
+      "renk": "sari",
+      "y": 0.14,
+      "olcek": 0.85,
+      "sure": 1.8,
+      "gecikme": 1.3
+     },
+     "sfx": [
+      {
+       "ad": "freesound/soru.mp3",
+       "t": 0.1,
+       "db": -22,
+       "sure": 0.5
+      }
+     ]
+    },
+    {
+     "yazi": "Fişekler başlamadan önce, gün ışığında yürüyüşe çık.",
+     "kelime": 7,
+     "dayanak": "RSPCA pets sayfası (AÇILDI 08.12.2026): 'Walk your dog during daylight hours: This helps you avoid times when fireworks are likely to be set off.' Çözümün 1. adımı; 'önce' = 'avoid times when fireworks are likely'. | 08.12.2026 22:30 senarist taslağı.",
+     "sahne": "a çekim: gün batımından önce, Necmi ve Karamel parkta tasmalı yürür, Karamel keyifli, kuyruk sallar; aydınlık mavi fon. | b çekim: Karamel'in koşarken yakın planı, dili dışarıda mutlu.",
+     "grafik": {
+      "metin": "GÜN IŞIĞINDA YÜRÜYÜŞ",
+      "renk": "yesil",
+      "y": 0.14,
+      "olcek": 0.85,
+      "sure": 1.8,
+      "gecikme": 0.5,
+      "isaret": "onay"
+     },
+     "sfx": [
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 0.2,
+       "db": -24,
+       "sure": 0.25
+      }
+     ]
+    },
+    {
+     "yazi": "Sonra pencereleri ve perdeyi kapat; köpeğin kaçamayacağından emin ol.",
+     "kelime": 9,
+     "dayanak": "RSPCA pets sayfası (AÇILDI 08.12.2026): 'Close windows and curtains to muffle the sounds' ve 'Keep your environment secure: Make sure your dog can’t escape if there’s a sudden noise.' Not: köpek bölümünde 'kapı' kelimesi geçmez (kedi bölümünde 'Close all windows and doors'); 'kapıdan kaçmasın' = 'make sure your dog can't escape' yorumudur, kaynak kontrolü baksın. | 08.12.2026 22:30 senarist taslağı. | 08.12.2026 22:25 bilgi kontrolü tur 1: 'kapıdan' köpek bölümünde yok → RSPCA 'Make sure your dog can't escape if there's a sudden noise' + 'Close windows and curtains'.",
+     "sahne": "a çekim: Necmi pencerenin perdesini çeker, dışarıdaki fişek ışığı perdenin arkasında soluk; Karamel yanında oturur. | b çekim: Necmi kapıyı kapatır, kapı kilitli, Karamel sakin kalır.",
+     "grafik": {
+      "metin": "PENCERE + PERDE",
+      "renk": "sari",
+      "y": 0.14,
+      "olcek": 0.85,
+      "sure": 1.4,
+      "gecikme": 0.5
+     },
+     "sfx": [
+      {
+       "ad": "freesound/kilit_acma.mp3",
+       "t": 1.9,
+       "db": -22,
+       "sure": 0.4
+      }
+     ]
+    },
+    {
+     "yazi": "Oyuncaklı, güvenli bir köşe hazırla; köpeğin çipli de olsun.",
+     "kelime": 9,
+     "dayanak": "RSPCA pets sayfası (AÇILDI 08.12.2026): 'Create a safe space for your dog: Fill it with their favourite toys and other things they love … a safe place that they can go to when fireworks go off.' ve 'Make sure your dog is microchipped: In case they bolt and escape during the commotion'. 'Çipli' = microchipped; künye/tasma kaynakta geçmez (cümleye alınmadı). | 08.12.2026 22:30 senarist taslağı.",
+     "sahne": "a çekim: Necmi köşeye battaniye ve oyuncak koyar, Karamel kuyruk sallayarak yanına gider. | b çekim: makro yakın plan: Necmi'nin eli Karamel'in omzunda, boynunda tasma ve künye parlıyor (yalnız görsel, anlatımda söz yok); durağan görsel + yavaş yakınlaşma.",
+     "grafik": {
+      "metin": "GÜVENLİ KÖŞE + ÇİP",
+      "renk": "yesil",
+      "y": 0.14,
+      "olcek": 0.85,
+      "sure": 1.6,
+      "gecikme": 0.5,
+      "isaret": "onay"
+     },
+     "sfx": [
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 0.3,
+       "db": -22,
+       "sure": 0.25
+      }
+     ]
+    },
+    {
+     "yazi": "Korkarsa zorlama; çok korkuyorsa veteriner hekime danış.",
+     "kelime": 7,
+     "dayanak": "RSPCA pets sayfası (AÇILDI 08.12.2026): 'Let your dog pace around: If they’re whining, barking or hiding, let them. Don’t try to coax them out, they’re just trying to find safety.' ve 'If you’re concerned about your pet’s reaction to fireworks, seek advice from your vet'. İlaç/sakinleştirici önerilmez; karar veterinere bırakılır. Son poz: Necmi ve Karamel battaniyede yan yana (z14'te sarılma/baş yatırma; z15 farklı: battaniye altında dinlenir), Karamel başını yana yatırıp kısa havlar (imza); son alt çekim ilk karenin kadrajına döner (pencere, fişek ışığı). | 08.12.2026 22:30 senarist taslağı.",
+     "sahne": "a çekim: Necmi battaniyede oturur, Karamel köşesinde kıvrılmış, kulakları rahat; dışarıda perde arkasında fişek ışığı. | b çekim: SON POZ: Karamel başını yana yatırıp kısa havlar (imza), pencere-fişek ışığı ilk kare kadrajına geri (döngü).",
+     "sfx": [
+      {
+       "ad": "freesound/havlama_kucuk.mp3",
+       "t": 1.8,
+       "db": -20,
+       "sure": 0.4
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
