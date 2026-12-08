@@ -3,3 +3,4 @@
 - Önceki iki videodan farkı: em3 d (teşhis), em4 b (neden bozulur) → emU1 a (süreç, uzun): termostat → ateşleme/alev algılama → eşanjör → pompa → petek → sıcak su modu → yoğuşma → tank/ventil/purjör → 3 sorun → tasarruf → güvenlik. İlk yatay uzun video.
 - Kaynaksız (konmadı): pompa→fan→ateşleme kesin sırası, derece başına tasarruf oranı, bakımın verime doğrudan etkisi, manometre normal aralığı, "en sık" sıralaması, bar/derece/yüzde rakamları.
 - Tur 1: bilgi kontrol RET (depo genellemesi, modülasyon/fan/purjör genelleme, 'bakır' kaynaksız, eksik kaynak listesi, TRV montajı, ventil uyarısı); metin editörü RET (kanca vaadi tutmuyor, parça envanteri, 0:36–1:25 soru yok, 'İçini Açtık' yanıltıcı, 6 noktalı virgül, 3 cümle başı ğ, genelleme). İkisi birlikte düzeltildi: 74 cümle, başlık '3D Kesitle İzledik'.
+- Tur 2: bilgi kontrol ONAY (9/9), metin editörü ONAY (8/8/8). Küçük öneriler uygulandı (c16 'Amaç…', 'Bazı kombiler', 'buhar o kadar kolay yoğuşur').

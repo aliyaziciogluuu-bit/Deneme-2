@@ -114,7 +114,7 @@
      "sfx": []
     },
     {
-     "yazi": "Alev sönerse gaz kesilir. Böylece yanmamış gazın birikmesi önlenir.",
+     "yazi": "Alev sönerse gaz kesilir. Amaç, gazın birikmesini önlemek.",
      "dayanak": "'stop flammable gas going to the burner ... if the flame is extinguished' (17 A7); 'to prevent a dangerous buildup of gas' (17 A8)",
      "sahne": "alev söner, vana kapanır",
      "sfx": []
@@ -150,7 +150,7 @@
      "sfx": []
     },
     {
-     "yazi": "Modüle eden kombiler, ihtiyaç azalınca alevi kısar.",
+     "yazi": "Bazı kombiler, ihtiyaç azalınca alevi kısar.",
      "dayanak": "'modulating burners. These allow the power to be reduced to match the demand' (19 R5)",
      "sahne": "alev küçülür",
      "sfx": []
@@ -256,7 +256,7 @@
      "sfx": []
     },
     {
-     "yazi": "Dönen su ne kadar serinse, yoğuşma o kadar kolay olur.",
+     "yazi": "Dönen su ne kadar serinse, buhar o kadar kolay yoğuşur.",
      "dayanak": "'The lower the return temperature to the boiler the more likely it will be in condensing mode.' (19 R3)",
      "sahne": "mavi dönüş",
      "sfx": []

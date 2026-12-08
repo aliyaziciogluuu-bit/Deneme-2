@@ -1,0 +1,37 @@
+{
+ "000": {
+  "yazi": "Sabah kombinin göstergesine baktın, ibre aşağıda.",
+  "duyulan": "Sabah kombinin göstergesine baktın, ibre aşağıda.",
+  "hata": 0,
+  "sure": 3.82,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Ya da petekler aşağıdan sıcak, yukarıdan soğuk.",
+  "duyulan": "Ya da petekler aşağıdan sıcak, yukarıdan soğuk.",
+  "hata": 0,
+  "sure": 3.9,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Kombindeki su, her gün evi dolaşıp aynı kutuya geri döner.",
+  "duyulan": "Kombindeki su, her gün evi dolaşıp aynı kutuya geri göner.",
+  "hata": 1,
+  "sure": 3.54,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Bugün kombinin kesitini alıp suyun yolunu baştan sona izliyoruz.",
+  "duyulan": "Bugün kombinin kesitini alıp suyun yolunu baştan sona izliyoruz.",
+  "hata": 0,
+  "sure": 4.08,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Sonunda da üç tanıdık sorunun nedenini göreceksin.",
+  "duyulan": "Sonunda da 3 tanıdık sorunun nedenini göreceksin.",
+  "hata": 0,
+  "sure": 2.78,
+  "uygun": true
+ }
+}
