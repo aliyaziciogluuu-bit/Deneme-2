@@ -61,5 +61,131 @@
   "hata": 0,
   "sure": 2.3,
   "uygun": true
+ },
+ "009": {
+  "yazi": "Her şey odadaki termostatla başlar.",
+  "duyulan": "Her şey odadaki termoslatla başlar.",
+  "hata": 1,
+  "sure": 2.18,
+  "uygun": false
+ },
+ "010": {
+  "yazi": "Oda soğuyunca termostat kombiye haber verir ve kombi çalışır.",
+  "duyulan": "Oda soğuyunca termostat kombiye haber verir ve kombi çalışır.",
+  "hata": 0,
+  "sure": 3.38,
+  "uygun": true
+ },
+ "011": {
+  "yazi": "Bir vana açılır ve gaz, küçük memelerden yanma odasına girer.",
+  "duyulan": "bir vana açılır ve gaz küçükmemelerden yanma odasına girer.",
+  "hata": 0,
+  "sure": 3.68,
+  "uygun": true
+ },
+ "012": {
+  "yazi": "Elektrikli bir ateşleme sistemi bu gazı tutuşturur.",
+  "duyulan": "Elektrikli bir ateşleme sistemi bu gazı tutuşturur.",
+  "hata": 0,
+  "sure": 2.7,
+  "uygun": true
+ },
+ "013": {
+  "yazi": "Peki alev sönerse ne olur?",
+  "duyulan": "Peki alev sönerse ne olur?",
+  "hata": 0,
+  "sure": 1.5,
+  "uygun": true
+ },
+ "014": {
+  "yazi": "Bir çubuk, alevin yandığını algılar.",
+  "duyulan": "bir çubuk alevin yandığını algılar.",
+  "hata": 0,
+  "sure": 1.92,
+  "uygun": true
+ },
+ "015": {
+  "yazi": "Alev sönerse gaz kesilir. Amaç, gazın birikmesini önlemek.",
+  "duyulan": "Alev sönerse gaz kesilir. Amaç gazın birikmesini önlemek.",
+  "hata": 0,
+  "sure": 3.26,
+  "uygun": true
+ },
+ "016": {
+  "yazi": "Alevin ısısı, eşanjörün içinden geçen suya aktarılır.",
+  "duyulan": "Alemin ısısı eşanjörün içinden geçen suya aktarılır.",
+  "hata": 1,
+  "sure": 3.24,
+  "uygun": true
+ },
+ "017": {
+  "yazi": "Pompa, suyu borulardan peteklere iter.",
+  "duyulan": "pompa, suyu borulardan peteklere iter.",
+  "hata": 0,
+  "sure": 2.46,
+  "uygun": true
+ },
+ "018": {
+  "yazi": "Petekte su bir uçtan girer, öbür uçtan çıkar.",
+  "duyulan": "Petek'te su bir uçtan girer, öbür uçtan çıkar.",
+  "hata": 0,
+  "sure": 2.76,
+  "uygun": true
+ },
+ "019": {
+  "yazi": "Isısını odaya verir ve serinleyerek kombiye geri döner.",
+  "duyulan": "ısısını odaya verir ve serinleyerek kombiye geri döner.",
+  "hata": 0,
+  "sure": 3.2,
+  "uygun": true
+ },
+ "020": {
+  "yazi": "Kombide yeniden ısınır. Evde dönen su normalde hep aynıdır.",
+  "duyulan": "Kombi de yeniden ısınır. Evde dönen su normalde hep aynıdır.",
+  "hata": 0,
+  "sure": 3.6,
+  "uygun": true
+ },
+ "021": {
+  "yazi": "Bazı kombiler, ihtiyaç azalınca alevi kısar.",
+  "duyulan": "Bazı kombiler ihtiyaç azalınca alevi kısar.",
+  "hata": 0,
+  "sure": 2.8,
+  "uygun": true
+ },
+ "022": {
+  "yazi": "Bu kombilerde ihtiyaç iyice düşerse brülör söner, su soğuyunca yeniden yanar.",
+  "duyulan": "Bu kombilerde ihtiyaç iyice düşerse buralar söner, su soğuyunca yeniden yanar.",
+  "hata": 1,
+  "sure": 4.76,
+  "uygun": true
+ },
+ "023": {
+  "yazi": "Peki yanma gazları nereye gider?",
+  "duyulan": "Peki yanma gazları nereye gider?",
+  "hata": 0,
+  "sure": 1.88,
+  "uygun": true
+ },
+ "024": {
+  "yazi": "Baca onları dışarı taşır. Fanlı kombilerde bunu bir fan hızlandırır.",
+  "duyulan": "Baca onları dışarı taşır. Fanlı kombiler de bunu bir fan hızlandırır.",
+  "hata": 0,
+  "sure": 3.88,
+  "uygun": true
+ },
+ "025": {
+  "yazi": "Kapalı yanma odalı kombiler, yanma havasını da dışarıdan alır.",
+  "duyulan": "Kapalı yanma odalı kombiler yanma havasını da dışarıdan alır.",
+  "hata": 0,
+  "sure": 3.32,
+  "uygun": true
+ },
+ "026": {
+  "yazi": "Yanma odaları odadan ayrıdır, yani odandaki havayı yakmazlar.",
+  "duyulan": "Yanlı odaları odadan ayrıdır, yani odandaki havayı yakmazlar.",
+  "hata": 1,
+  "sure": 3.36,
+  "uygun": true
  }
 }
