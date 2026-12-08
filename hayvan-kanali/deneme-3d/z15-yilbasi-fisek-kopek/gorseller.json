@@ -1,0 +1,115 @@
+{
+ "not": "08.12.2026 22:30 YER TUTUCU: 'bas' değerleri TAHMİN (Necmi/insan başı [x,y,genişlik]); görseller üretilince görsel denetçi düzeltir. s2a,s3a,s4b,s6b insan yüzsüz/yalnız hayvan → null.",
+ "gorseller": [
+  {
+   "ad": "s1a",
+   "oran": "9:16",
+   "bas": [
+    0.35,
+    0.38,
+    0.14
+   ]
+  },
+  {
+   "ad": "s1b",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.34,
+    0.17
+   ]
+  },
+  {
+   "ad": "s2a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s2b",
+   "oran": "9:16",
+   "bas": [
+    0.45,
+    0.37,
+    0.12
+   ]
+  },
+  {
+   "ad": "s3a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s3b",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.35,
+    0.16
+   ]
+  },
+  {
+   "ad": "s4a",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.36,
+    0.14
+   ]
+  },
+  {
+   "ad": "s4b",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s5a",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.34,
+    0.14
+   ]
+  },
+  {
+   "ad": "s5b",
+   "oran": "9:16",
+   "bas": [
+    0.45,
+    0.37,
+    0.12
+   ]
+  },
+  {
+   "ad": "s6a",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.36,
+    0.12
+   ]
+  },
+  {
+   "ad": "s6b",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s7a",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.38,
+    0.14
+   ]
+  },
+  {
+   "ad": "s7b",
+   "oran": "9:16",
+   "bas": [
+    0.4,
+    0.37,
+    0.14
+   ]
+  }
+ ]
+}

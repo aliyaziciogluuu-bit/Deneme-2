@@ -1,0 +1,202 @@
+{
+ "cekimler": [
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s1a",
+     "klip": "s1a",
+     "kt": [
+      0.0,
+      1.1
+     ],
+     "kz": 1.1,
+     "kx": 0.5,
+     "ky": 0.5
+    },
+    {
+     "gorsel": "s1b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.48,
+      0.62
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s2a",
+     "klip": "s2a",
+     "kt": [
+      0.2,
+      2.4
+     ]
+    },
+    {
+     "gorsel": "s2b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.48,
+      0.62
+     ]
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s3a",
+     "klip": "s3a",
+     "kt": [
+      0.2,
+      2.4
+     ],
+     "kz": 1.0,
+     "kx": 0.5,
+     "ky": 0.0
+    },
+    {
+     "gorsel": "s3b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.48,
+      0.62
+     ]
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s4a",
+     "klip": "s4a",
+     "kt": [
+      0.2,
+      2.4
+     ]
+    },
+    {
+     "gorsel": "s4b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.48,
+      0.62
+     ]
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s5a",
+     "klip": "s5a",
+     "kt": [
+      0.2,
+      2.4
+     ]
+    },
+    {
+     "gorsel": "s5b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.48,
+      0.62
+     ]
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s6a",
+     "klip": "s6a",
+     "kt": [
+      0.2,
+      2.4
+     ]
+    },
+    {
+     "gorsel": "s6b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.48,
+      0.62
+     ]
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s7a",
+     "klip": "s7a",
+     "kt": [
+      0.2,
+      2.2
+     ],
+     "kz": 1.2,
+     "kx": 0.5,
+     "ky": 0.0
+    },
+    {
+     "gorsel": "s7b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.48,
+      0.62
+     ]
+    }
+   ],
+   "kesme": true
+  }
+ ],
+ "not": "08.12.2026 22:30: 14 çekim (7 cümle × 2). Klip 7 dosya; durağan a/b çekimler yavaş yakınlaşma. c7 b = s7b döngü karesi (s1a kadrajı, Karamel sakın). kt/kz/kx/ky/a/b TAHMİN: kare taramasından sonra kesinleşir; c1a şok anı 1. saniyede, kt başı gerekirse ileri. İlk çekim gözleri y≥0,32. Etiketler (grafik) senaryo.json'da, kelime zamanına bağlanacak (gecikme = kelime başı − 0,2); c2'de KAÇABİLİR y 0,14, c3'te KULAK ÇINLAMASI makro kulakta yüze binmez."
+}
