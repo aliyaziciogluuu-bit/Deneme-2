@@ -39,6 +39,9 @@ Yayında: ZK4 (5 Ara), ZK3 (7 Ara 19:00 planlı). Hazır: ZK2, ZK5, ZK1 (sıra b
 - Ses: `seslendir_bulut.py yeni-kanal/zkN [--cumle i j]` (ses: Puck). Çıktıyı `ses_orijinal/` klasörüne kopyala, sonra `ffmpeg -filter:a atempo=1.12` ile `ses/` klasörüne yaz.
 - Ses efekti: `freesound.py`, yalnız CC0. İndirilen her sesi `sesler/efekt/freesound/KAYNAK.md` dosyasına yaz.
 
+## 90 günlük plan (08.12.2026 onaylı)
+Haftada 3 Shorts 19:00 (Pzt/Çar/Cum), ayda bir derleme, ≈55–65 $/ay. Hedef 8 Mart 2027: 2.000 abone, izlemeye devam ortancası %55+. Ayrıntı ve takvim: kanal/plan_90gun.md.
+
 ## Kesin kurallar
 - **Format kuralları (7 Ara):** "nasıl çalışırdı" türü öne, Kapsül dönem vlogcusu ("Kapsül 1994'te", birinci ağız), 1–2 sn'de hareket, başlık 3–5 kelime + 1 emoji, tür döngüsü. Ayrıntı README "Format kuralları".
 - **Kanal sahibi (7 Ara): her cevabın başına İstanbul saatiyle tarih ve saat yaz** (ör. "🕒 7 Ara 2026, 17:20"). Saati `TZ=Europe/Istanbul date` ile al, tahmin etme.
