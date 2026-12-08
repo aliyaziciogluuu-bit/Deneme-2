@@ -6,3 +6,4 @@
 ## Tur 2 (09.12.2026 02:03) — Metin editörü ONAY (kanca 7, akış 7, Türkçe 8, paket 8); öneriyle 3. cümle "Bandı toplayan makara…", açıklama sadeleşti.
 - Bilgi kontrol tur 2 ONAY (doğruluk 9, güvenlik 9); öneriyle 5. cümle "sararım" (birinci ağız, talimat gibi okunmasın). **Senaryo ONAYLI.**
 ## Tur 3 (09.12.2026 02:25) — Görseller ve klipler görsel denetçiden KABUL (s6a 0–3,75 sn). Video 23,3 sn kuruldu, son_kontrol GEÇTİ, kanca-saç ≈200 px, kapak = kare 0. Kalite kontrol + metin editörü bekleniyor.
+## Tur 4 (09.12.2026 02:30) — Metin editörü ONAY (kanca 8, akış 8, Türkçe 8, paket 9). Kalite kontrol ONAY (ses 8, görsel 8, teknik 9; s2a makro 4–8 sn ve son 2,3 sn durağan — ret değil). **TESLİM** — Pzt 21 Ara 19:00.
