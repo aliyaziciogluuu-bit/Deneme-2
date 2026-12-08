@@ -24,3 +24,4 @@ Karakter referansları 4 × nano-pro ≈0,6 $ · sahne görselleri 10 ≈1,5 $ �
 - ZK karakter sayfaları (08.12.2026 22:25): gövde sayfası + yüz sayfası 2 × nano-pro ≈ 0,30 $ (kanal sahibi "ikisini de yap")
 - Seedance 2.0 A/B testi (08.12.2026 22:22): 1 klip 5 sn 720p ≈ 0,90 $ (kanal sahibi "evet yap")
 - ZK8 teyp ilk kare adayları (09.12.2026 01:50): 2 × nano-pro ≈ 0,30 $ (kanal sahibi "ZK8 konusunu seç başla")
+- ZK8 görseller (09.12.2026 01:50): 6 sahne + 3 düzeltme (s1a skala, s2a yeniden, s3a skala) ≈ 1,35 $ · ses ≈ 0,07 $

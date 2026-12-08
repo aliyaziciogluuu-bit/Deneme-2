@@ -69,7 +69,7 @@
    "ad": "Sorun",
    "cumleler": [
     {
-     "yazi": "Bandı toplayan makara yeterince sarmayınca, çıkan bant birikir.",
+     "yazi": "Bandı toplayan makara sarmayınca, çıkan bant birikir.",
      "dayanak": "Compact Cassette (Flaws): sarma makarasında yetersiz gerilim",
      "sahne": "s3: Kapsül teybe eğilmiş, kasetin dönmeyen sağ makarasını parmağıyla gösteriyor, kaşları çatık",
      "sonra_bekle": 0.3,
