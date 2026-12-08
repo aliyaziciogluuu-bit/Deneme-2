@@ -1,0 +1,151 @@
+{
+ "dikey": true,
+ "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.77,
+ "glitch": true,
+ "muzik_db": -25,
+ "tur": "bilim",
+ "ses_adi": "Puck",
+ "uslup": "Highly energetic viral animated science Shorts storyteller speaking native Istanbul Turkish: young male voice, genuinely excited and amazed, like telling a friend the coolest fact he just learned; lively upbeat fast pace (about 2.5 words per second), rising excitement on every reveal, strong emphasis on key words, tiny suspense pause right before each surprising fact, smiling voice, natural and conversational, not shouting, not robotic",
+ "seri": "karamelinmaceralari",
+ "karakter": "Necmi (kobay karakter, ref_adam) ve Karamel (ref_karamel); Necmi bu videoda kötü sonuç YAŞAMAZ (dizinde küçük sıyrık var, kan yok; sakin ve iyi, doğru karar veren o); Karamel yalamak üzere yaklaşır ama acı çekmez, kimse yaralanmaz; Karamel kötülenmez, sevimli kalır; karakterler tedavi/ilaç/ev tedavisi önermez, bilgiyi anlatıcı verir; Necmi adı anlatımda geçmez",
+ "iskelet": "mit_curutme",
+ "acilis_parlak": true,
+ "baslik": "Köpeğine Yaranı Sakın Yalatma! 😬",
+ "baslik_alternatif": "Köpek Yaranı Yalarsa Ne Olur? 😬",
+ "kanca": [
+  "YARANI",
+  "YALATMA!"
+ ],
+ "kanca_notu": "Satır başı ≤10 harf (6/8). Kapak 'Sakın' öğüdü (kesin hüküm değil); kaynağın 'nadir / çoğu insan hastalanmaz' çekincesi c3'te, açıklamada ve sabit yorumda. Yedek: [\"YARAYI\",\"YALATTIN MI?\"] (11 harf, sığmaz).",
+ "muzik": "lyria_merak",
+ "fark_notu": "Önceki iki videodan farkı: iskelet MİT ÇÜRÜTME (z13 uyarı, z12 süreç), 2. cümle mit çerçevesi 'diye bilinir; oysa' (z13 'sanırsın; ama'), ara kanca 'Peki nasıl?' (z13 'Neden mi?'), Necmi doğru yapan (Karamel'e sarılır), öz: köpek ağzındaki bakteri ve açık yara (z13 mutfak fiziği).",
+ "ilk_kare": "Aydınlık gök mavisi stüdyo, kontrastlı yakın plan: Karamel'in burnu/dili Necmi'nin dizindeki küçük sıyrığa uzanır (temas anından hemen önce, kan yok); Karamel'in gözleri kapak yazısının altında (y>=0,32). Kapak YARANI / YALATMA!. Klip: sudden fast motion in the first second (the dog leans toward the knee).",
+ "kapsam": "Zack tarzı z14 (7 cümle, 53 kelime, ~23 sn). Tür: köpek ağzı bakterisi ve açık yara (insan sağlığı + ev hayvanı). Kaynak AÇILDI 08.12.2026: CDC 'About Capnocytophaga' (26 Ağu 2025) ve CDC 'Clinical Overview of Capnocytophaga'. PMC makalesi (PMC7950179) reCAPTCHA ile engelli, açılamadı, KULLANILMADI; theconversation.com ağ izni dışı. Hakem denetimli makale ve 'iyileştirir inancı' kaynağı yok; c2 çerçevesi kaynaksız, bilgi iddiası değil. Sözlü yorum sorusu yok (test). Tıbbi tavsiye yok; kurum, telefon yok.",
+ "etiketler": [
+  "köpek",
+  "yara",
+  "köpek tükürüğü",
+  "capnocytophaga",
+  "bakteri",
+  "güvenlik",
+  "ilginç bilgiler",
+  "bilim",
+  "sakın",
+  "karamelinmaceralari",
+  "shorts"
+ ],
+ "aciklama": "Köpeğin yaladığı yaraya mikrop girer mi?\nSıradaki merak: Fare Pisliğini Sakın Süpürme! 🐭\n\nKöpeklerin ve kedilerin ağzında birçok bakteri yaşar; Capnocytophaga bunlardan biridir. Amerika Hastalık Kontrol ve Önleme Merkezleri (CDC), bu bakterinin ısırık ya da tükürüğün açık yaraya girmesiyle hastalık yapabildiğini, ama köpek ve kedilerle temas eden çoğu insanın hastalanmadığını yazıyor. Enfeksiyon nadirdir; bağışıklığı zayıf olanlarda ya da dalağı olmayanlarda ağır seyredebilir. CDC, hekime başvurmayı öneriyor.\n\nBu video bilgi amaçlıdır; sağlık tavsiyesi değildir. Köpeğini sevmen sorun değil; yaran varsa ya da yara kızarır, şişer, ateş çıkarsa hekime ya da bir sağlık kuruluşuna başvur.\n\nKöpeği olan bir arkadaşına gönder 🐶\n\nBitiş ekranı: sıradaki video\n\n#shorts #köpek #sakın #bilim #ilginçbilgiler #karamelinmaceralari #avludakikomşular",
+ "kaynaklar": [
+  "U.S. CDC. \"About Capnocytophaga\", 26 Ağu 2025: https://www.cdc.gov/capnocytophaga/about/index.html",
+  "U.S. CDC. \"Clinical Overview of Capnocytophaga\" (sağlık çalışanları sayfası): https://www.cdc.gov/capnocytophaga/hcp/clinical-overview/index.html"
+ ],
+ "sabit_yorum": "Köpeğin yarana yaklaşırsa yalatır mısın? Evet ya da hayır yaz 🐶 Enfeksiyon nadirdir, çoğu insan hastalanmaz; bu video sağlık tavsiyesi değildir. Yaran kızarır, şişer ya da ateşin olursa hekime ya da bir sağlık kuruluşuna başvur.",
+ "sahneler": [
+  {
+   "ad": "Köpek ve yara",
+   "cumleler": [
+    {
+     "yazi": "Köpeğin yalaması yaraya mikrop sokabilir.",
+     "kelime": 6,
+     "dayanak": "CDC 'About Capnocytophaga' (AÇILDI 08.12.2026, kaynaklar/capnocytophaga_about_index.html.txt): 'Capnocytophaga germs can make people sick if they're bitten or the dog or cat's saliva (spit) gets into an open wound or sore.' 'Many kinds of bacteria are found in the mouths of dogs and cats.' 'sokabilir' çekinceli (can/may); CDC ısırık vurgusu yapar, açık yaraya tükürük girmesini de ayrıca yazar. Başlıktaki 'Sakın' öğüttür, hüküm değil.",
+     "sahne": "a çekim: İLK KARE: aydınlık gök mavisi stüdyo, Karamel'in dili/burnu yakın plan, dizinde küçük sıyrık olan Necmi'nin bacağına doğru uzanıyor (yalama anından hemen önce; temas yok, sıyrıkta kan yok, yalnız hafif kızarıklık); Karamel acı çekmez. Kapak YARANI / YALATMA!. Klip istemi: sudden fast motion in the first second (the dog leans in toward the knee). | b çekim: yakın plan sıyrıklı diz, Necmi'nin eli Karamel'in burnunu nazikçe geri iter.",
+     "sfx": [
+      {
+       "ad": "freesound/yalama_kisa.mp3",
+       "t": 0.0,
+       "db": -20,
+       "sure": 0.6
+      }
+     ]
+    },
+    {
+     "yazi": "Köpek tükürüğü yarayı iyileştirir diye bilinir; oysa ağzında birçok bakteri yaşar.",
+     "kelime": 12,
+     "dayanak": "CDC 'About Capnocytophaga' (AÇILDI 08.12.2026): 'Many kinds of bacteria are found in the mouths of dogs and cats. One common group of bacteria are called Capnocytophaga.' 'Capnocytophaga bacteria are commonly found in the mouths of dogs and cats.' 'Yara temizlenir sanırsın' kaynaksız çerçeve (yaygın inanış), bilgi iddiası değil; konu avcısı notu: 'köpek tükürüğü iyileştirir' inancı yaygın (konu_adaylari.md). 'birçok' CDC 'many' karşılığı. | 08.12.2026 15:50 patron: z13 ile aynı 'sanırsın; ama' kalıbı kaldırıldı (çeşitlilik kuralı), mit çerçevesi 'diye bilinir; oysa'.",
+     "sahne": "a çekim: Necmi'nin dizine bakıp 'iyidir' diye gülümseyen yüzü; Karamel yanında oturur. | b çekim: 3D eğitim modeli tarzı, yazısız: köpek ağzı/dişleri makro, düz arka plan, küçük renkli bakteri benzeri noktalar; durağan görsel + yavaş yakınlaşma.",
+     "grafik": {
+      "metin": "AĞIZDA BAKTERİ",
+      "renk": "sari",
+      "y": 0.14,
+      "olcek": 0.85,
+      "sure": 2.0
+     },
+     "sfx": []
+    },
+    {
+     "yazi": "Çoğu insan hastalanmaz; enfeksiyon nadirdir.",
+     "kelime": 5,
+     "dayanak": "CDC 'About Capnocytophaga' (AÇILDI 08.12.2026): 'Capnocytophaga bacteria can cause a rare but potentially serious infection.' 'Most people who have contact with a dog or cat do not become sick.' 'Most dog or cat bites do not lead to a Capnocytophaga infection or any illness.' CDC klinik özet (AÇILDI 08.12.2026): 'Capnocytophaga is a rare opportunistic infection'. Mini cevap (20 sn içinde), panik yok.",
+     "sahne": "a çekim: Karamel kuyruğunu sallayarak Necmi'ye bakar, mutlu ve sakin; Necmi gülümser. | b çekim: Karamel başını yana eğer (merak).",
+     "sfx": [
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 0.0,
+       "db": -24,
+       "sure": 0.4
+      }
+     ]
+    },
+    {
+     "yazi": "Peki nasıl? Bakteri açık yaradan içeri geçebilir.",
+     "kelime": 7,
+     "dayanak": "CDC 'About Capnocytophaga' (AÇILDI 08.12.2026): 'Capnocytophaga germs can make people sick if ... the dog or cat's saliva (spit) gets into an open wound or sore.' Düz nedensel cümle (CDC bulaş yolunu açıkça yazıyor); 'çünkü' 'bu bakteriler yara yoluyla girebilir' için korunur, 'geçebilir' çekinceli. CDC 'çoğu insan hasta olmaz' c3'te verildi. | 08.12.2026 15:50 patron: ara kanca z13 'Neden mi?' yerine 'Peki nasıl?'.",
+     "sahne": "a çekim: İÇ KESİT (3D eğitim modeli, yazısız, düz arka plan): cilt kesiti, açık sıyrık, üstünden küçük renkli bakteri noktaları içeri süzülür; durağan görsel + yavaş yakınlaşma. | b çekim: Necmi sıyrığa bakar, Karamel yanında uzak durur.",
+     "grafik": {
+      "metin": "AÇIK YARA",
+      "renk": "sari",
+      "y": 0.14,
+      "olcek": 0.85,
+      "sure": 2.0
+     },
+     "sfx": []
+    },
+    {
+     "yazi": "Bağışıklığı zayıfsa bakteri kana karışıp ağır hastalık yapabilir.",
+     "kelime": 8,
+     "dayanak": "CDC 'About Capnocytophaga' (AÇILDI 08.12.2026): 'People with weakened immune systems ... are at higher risk for infection and serious illness.' 'In all Capnocytophaga infections the bacteria can enter the blood stream, which can lead to infection in various parts of the body (sepsis).' 'Conditions: weakened immune system from conditions like cancer, diabetes, or HIV ... not having a spleen, alcohol use disorders.' Çekinceli ('can'); risk grubu: nadir, genel ifade, tıbbi hüküm yok. 'Ağır' = CDC 'serious'.",
+     "sahne": "a çekim: yakın plan Karamel, dikkatle bakıyor (uyarıcı); Necmi şaşkın. | b çekim: 3D eğitim modeli, yazısız: damar kesiti içinde renkli noktalar akıyor; durağan görsel + yavaş yakınlaşma (yalnız basit damar; olmazsa makro Necmi yüz yakın plan).",
+     "grafik": {
+      "metin": "KANA KARIŞABİLİR",
+      "renk": "sari",
+      "y": 0.14,
+      "olcek": 0.85,
+      "sure": 2.0
+     },
+     "sfx": []
+    },
+    {
+     "yazi": "Yara kızarır, şişer ya da ateş çıkarsa hekime git.",
+     "kelime": 9,
+     "dayanak": "Genel güvenlik cümlesi, tıbbi hüküm ve ev tedavisi yok. CDC 'About Capnocytophaga' (AÇILDI 08.12.2026), Signs and symptoms: 'Redness, swelling, draining pus, or pain at the bite area'; 'Fever'; 'contact a healthcare provider immediately'. Not: CDC belirtileri ısırık bağlamında sayar; cümle yalnız genel 'hekime git' yönlendirmesidir (kaynak kontrolü: çekince korunur). Kurum adı, telefon yok.",
+     "sahne": "a çekim: Necmi dizindeki sıyrığa bakıp sakin başını sallar (zarar yok), Karamel yanında. | b çekim: sade düz fonda kapalı temiz diz, kimse yaralı değil.",
+     "grafik": {
+      "metin": "HEKİME GİT",
+      "renk": "yesil",
+      "isaret": "onay",
+      "y": 0.14,
+      "olcek": 0.85,
+      "sure": 1.8
+     },
+     "sfx": []
+    },
+    {
+     "yazi": "Bu yüzden köpeğini sev, yaranı yalatma.",
+     "kelime": 6,
+     "dayanak": "Karakter kapanışı ve döngü: 'Bu yüzden' c1'e bağlanır (yaraya mikrop sokabilir); bilgi iddiası yok, c1-c6 kaynakları geçerli. Son poz: Necmi Karamel'e sarılırken dizi yalnızca sakin, Karamel başını yana yatırıp kısa havlar (imza); son alt çekim ilk karenin aynı kadrajı (döngü). Sözlü yorum sorusu yok (test).",
+     "sahne": "a çekim: Necmi Karamel'in başını okşar, dizi karede yok ya da pantolonla kapalı; Karamel mutlu. | b çekim: SON POZ: Karamel kafasını yana yatırıp kısa havlar (imza); ilk kare kadrajına geri (burun-diz yakın planı, döngü).",
+     "sfx": [
+      {
+       "ad": "freesound/havlama_kucuk.mp3",
+       "t": 2.0,
+       "db": -20,
+       "sure": 0.4
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
