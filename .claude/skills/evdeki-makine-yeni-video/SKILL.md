@@ -9,7 +9,7 @@ description: Evdeki Makine (@evdekimakine, ev aletlerinin içini 3D kesitle anla
 Kanal sahibiyle Türkçe, kısa, sade; teknik değil. Kişisel bilgisini hiçbir dış servise, dosyaya, içeriğe koyma. Para harcayan her iş: önce maliyet, sonra açık "evet/başla", sonra `evdeki-makine/butce.md`.
 Avlu ve ZK dosyalarına yazma; ortak betikleri (`hayvan-kanali/*.py`) değiştirmeden kullan.
 
-> **Önce oku:** `evdeki-makine/README.md` → "Strateji ve üretim kuralları (7 Ara 2026)": kısayol yok; bir model → uzun video + 3–5 Shorts; başlık = Türkçe arama cümlesi; sorun videosu kalıbı; "en iyi X" yok; ğ’li anahtar kelime sesli cümlede eş anlamlıyla.
+> **Önce oku:** `evdeki-makine/README.md` → "Strateji ve üretim kuralları (7 Ara 2026)": kısayol yok; bir model → uzun video + 3–5 Shorts; başlık = Türkçe arama cümlesi; sorun videosu kalıbı; "en iyi X" yok; ğ’li anahtar kelime sesli cümlede eş anlamlıyla. Ayrıca 12 (okunurluk: etiket, x-ray, ayrıntılı model) ve 13 (rakip yöntemleri kontrol listesi: ilk kare alet + kabuk açılır, anlatım sırası, uzun 4–8 dk, birincil kaynak, yerel ortam) — her senaryo ve görsel denetimine bu iki kural verilir.
 
 ## KESİN KURALLAR (diğer kanalların kanal sahibi kararları, buraya da geçerli)
 1. **Denetim:** denetçilere göstermeden hiçbir dosya kanal sahibine "taslak" diye bile gönderilmez; onaylı videoya sonradan yapılan her düzeltme dahil. RET → düzelt → yalnız RET verene yeniden göster. En çok 2 tur; sonra kanal sahibine durumu anlat, kararı ona bırak.

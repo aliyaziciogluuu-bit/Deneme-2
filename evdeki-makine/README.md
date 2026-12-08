@@ -56,3 +56,10 @@ Kaynak: büyük kanal analizi (Animagraffs, Engineering Mindset, Branch Educatio
 10. **Hız:** asıl darboğaz bulutta GPU olmaması. Kanal sahibinin bilgisayarında RTX sınıfı kart olursa işleme orada yapılabilir (şimdilik "Bulutta devam"; GTX 1050 yetersiz). Unreal Engine şu an uygun değil (güçlü GPU şart).
 11. **Sohbet:** her cevap 🕒 GG.AA.YYYY SS:DD (İstanbul) ile başlar.
 12. **Okunurluk (kanal sahibi geri bildirimi, 8 Ara: "modeller çok düz, ne nedir anlaşılmıyor"):** her videoda (a) anlatılan parçanın Türkçe adı + ince işaret çizgisi (Blender'da, temiz yazı tipi), (b) anlatılan parça öne çıkar, diğerleri yarı saydam/soluk (x-ray), kamera ona gider, (c) parçalar gerçekçi biçimde modellenir (yuvarlatılmış kenar, vida/rakor, gerçek gövde biçimi, gerçekçi malzeme), (d) ince dış çizgi (kontur) ile parçalar ayrışır, (e) yakın planda bulanıklık az. Primitif kutu/silindirle "temsili" parça yok.
+13. **Rakip yöntemleri kontrol listesi (kanal sahibi, 8 Ara: "rakiplerin en iyi videolarının yöntemlerini entegre edelim").** Her senaryo ve görsel denetimi bu listeden geçer. 1, 2, 3, 5 ve 6. kurallar zaten listenin parçasıdır. Ek maddeler:
+   - (a) **İlk kare = aletin kendisi;** ilk saniyelerde kabuk açılır ve içi görünür.
+   - (b) **Uzun anlatım sırası:** ne işe yarar → içinde ne var (kesit) → adım adım nasıl çalışır → neden bozulur, belirtisi ne → ne zaman yetkili servis. Sorun videosunda 4. kural geçerlidir.
+   - (c) **Uzun video 4–8 dk** (rakipler 7–25 dk). Kalite hacimden önemlidir.
+   - (d) **Her iddiaya birincil kaynak:** üretici kılavuzu, standart, kurum ya da akademik kaynak. Kaynak arşivine kaydedilir.
+   - (e) **Ortam yerel olur:** alet Türkiye'de nerede kullanılıyorsa orada gösterilir (duvar tipi kombi, panel petek, çatıda güneş enerjisi tankı).
+   - (f) **Açıklamada ileride üyelik veya sponsor satırı için yer düşünülür.** Şimdilik yalnız not; 8. kural geçerlidir.
