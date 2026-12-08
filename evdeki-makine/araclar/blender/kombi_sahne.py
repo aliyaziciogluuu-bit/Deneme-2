@@ -353,7 +353,50 @@ def etiketleri_kur(kam, olcek=1.0):
         return 0.01 / max(abs(qx.x - 0.5), 1e-6), 0.01 / max(abs(qy.y - 0.5), 1e-6)
     def ekrandan(x, y, D):
         fw_, fh_ = olcu(D); return kl + ileri * D + sag * (x - 0.5) * fw_ + ust * (y - 0.5) * fh_
-    yerlesen = []
+    yerlesen = []; cizgiler = []
+    bant = (0.06, 0.2) if YATAY else (0.17, 0.33)   # altyazı bandı — etiket girmesin
+    X_LIM = (0.04, 0.96) if YATAY else (0.05, 0.86)  # dikey: sağdaki Shorts düğmeleri
+    Y_LIM = (0.06, 0.94) if YATAY else (0.21, 0.93)  # dikey: alt %20 Shorts başlık/kanal adı alanı
+    def ekran_kutu(nesneler, pay=0.0):
+        xs_, ys_ = [], []
+        for o in nesneler:
+            if o is None or o.type not in ("MESH", "CURVE") or o.hide_render: continue
+            for c in o.bound_box:
+                v_ = world_to_camera_view(sc, kam, o.matrix_world @ Vector(c))
+                if v_.z > 0: xs_.append(v_.x); ys_.append(v_.y)
+        if not xs_: return None
+        return (min(xs_) - pay, min(ys_) - pay, max(xs_) + pay, max(ys_) + pay)
+    def nokta_kutu(p_, r_=0.03):
+        v_ = world_to_camera_view(sc, kam, Vector(p_)); ry_ = r_ * (W / H if not YATAY else 1.0) if False else r_
+        return (v_.x - r_, v_.y - ry_, v_.x + r_, v_.y + ry_)
+    def ortu(a, b):
+        return max(0.0, min(a[2], b[2]) - max(a[0], b[0])) * max(0.0, min(a[3], b[3]) - max(a[1], b[1]))
+    def kesisir(r_, x1, y1, x2, y2):
+        for t_ in [k_ / 12 for k_ in range(13)]:
+            px_, py_ = x1 + (x2 - x1) * t_, y1 + (y2 - y1) * t_
+            if r_[0] < px_ < r_[2] and r_[1] < py_ < r_[3]: return True
+        return False
+    def capraz(a, b, c, d):
+        def yon_(p, q, r): return (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0])
+        return yon_(a, b, c) * yon_(a, b, d) < 0 and yon_(c, d, a) * yon_(c, d, b) < 0
+    engeller = []   # (ekran kutusu, ağırlık)
+    for ad_, v_ in PARCA.items():
+        if ad_ in ("govde", "yanma", "boru"): continue
+        k_ = ekran_kutu(v_["nes"])
+        if k_ and (k_[2] - k_[0]) < 0.6: engeller.append((k_, 1.0))
+    for (_, hedef_, _) in ETIKET:
+        if isinstance(hedef_, tuple) and hedef_ and hedef_[0] == "parca":
+            k_ = ekran_kutu(PARCA[hedef_[1]]["nes"], 0.01)
+        else:
+            k_ = nokta_kutu(hedef_)
+        if k_: engeller.append((k_, 3.0))
+    for o in sc.objects:   # eylem nesneleri: oklar, damlalar, petek, gösterge
+        if o.type == "MESH" and not o.hide_render and o.name.startswith(("ok", "Sphere", "petek", "mano", "ibre", "v_")):
+            k_ = ekran_kutu([o], 0.008)
+            if k_ and (k_[2] - k_[0]) < 0.5: engeller.append((k_, 2.0))
+    k_ = ekran_kutu([o for o in sc.objects if o.name.startswith("Cone")], 0.005)   # alevler
+    if k_ and (k_[2] - k_[0]) < 0.7: engeller.append((k_, 3.0))
+    for p_ in ENGEL.get(SAHNE, []): engeller.append((nokta_kutu(p_, 0.03), 1.2 if SAHNE == "k2" else 4.0))
     for i, (yazi, hedef, yon) in enumerate(ETIKET):
         h = merkez(hedef[1]) if isinstance(hedef, tuple) and hedef and hedef[0] == "parca" else Vector(hedef)
         q = world_to_camera_view(sc, kam, h + Vector(yon) * olcek); qh = world_to_camera_view(sc, kam, h)
@@ -365,14 +408,30 @@ def etiketleri_kur(kam, olcek=1.0):
         bpy.context.view_layer.update()
         gen_ = max(to.dimensions.x, len(yazi) * boy * 0.56)
         wn = (gen_ + boy * 1.0) / fw; hn = boy * 1.7 / fh
-        x = min(max(q.x, 0.05 + wn / 2), 0.95 - wn / 2); y = min(max(q.y, 0.06 + hn / 2), 0.94 - hn / 2)
-        bant = (0.06, 0.2) if YATAY else (0.17, 0.33)   # altyazı bandı (dikey: %74, yatay: alt) — etiket girmesin
-        if bant[0] - hn / 2 < y < bant[1] + hn / 2: y = bant[1] + hn / 2 + 0.01 if y > (bant[0] + bant[1]) / 2 else bant[0] - hn / 2 - 0.01
-        for _ in range(30):   # binmesin: dikeyde kaydır
-            cak = [b_ for b_ in yerlesen if abs(b_[0] - x) < (b_[2] + wn) / 2 + 0.01 and abs(b_[1] - y) < (b_[3] + hn) / 2 + 0.006]
-            if not cak: break
-            y += (hn + 0.012) * (1 if y < 0.5 else -1)
-            y = min(max(y, 0.06 + hn / 2), 0.94 - hn / 2)
+        # aday tarama: etiket hiçbir hedefin, parçanın ya da eylemin (damla, ok) üstüne binmesin; kenar boşluklarına, uzun çizgiyle
+        best = None
+        xs = [x0_ + k_ * 0.025 for k_ in range(41) for x0_ in [X_LIM[0] + wn / 2] if x0_ + k_ * 0.025 <= X_LIM[1] - wn / 2] or [0.5]
+        ys = [Y_LIM[0] + hn / 2 + k_ * 0.02 for k_ in range(60) if Y_LIM[0] + hn / 2 + k_ * 0.02 <= Y_LIM[1] - hn / 2] or [0.5]
+        for x_ in xs:
+            for y_ in ys:
+                if bant[0] - hn / 2 - 0.005 < y_ < bant[1] + hn / 2 + 0.005: continue
+                r_ = (x_ - wn / 2 - 0.008, y_ - hn / 2 - 0.006, x_ + wn / 2 + 0.008, y_ + hn / 2 + 0.006)
+                c_ = sum(ortu(r_, e_) * w_ for e_, w_ in engeller) * 40
+                c_ += sum(ortu(r_, (b_[0] - b_[2] / 2 - 0.012, b_[1] - b_[3] / 2 - 0.01, b_[0] + b_[2] / 2 + 0.012, b_[1] + b_[3] / 2 + 0.01)) for b_ in yerlesen) * 4000
+                for (cx_, cy_, ex_, ey_) in cizgiler:   # başka etiketin çizgisini kesmesin, çizgiler çaprazlanmasın
+                    if kesisir(r_, cx_, cy_, ex_, ey_): c_ += 0.6
+                    if capraz((qh.x, qh.y), (x_, y_), (cx_, cy_), (ex_, ey_)): c_ += 0.8
+                for b_ in yerlesen:   # kendi çizgisi başka etiketin üstünden geçmesin
+                    if kesisir((b_[0] - b_[2] / 2, b_[1] - b_[3] / 2, b_[0] + b_[2] / 2, b_[1] + b_[3] / 2), qh.x, qh.y, x_, y_): c_ += 0.6
+                for e_, w_ in engeller:   # çizgi parçaların/eylemin üstünden geçmesin (kendi hedefi hariç)
+                    if w_ >= 2 and not (e_[0] <= qh.x <= e_[2] and e_[1] <= qh.y <= e_[3]):
+                        ic_ = (e_[0] + 0.25 * (e_[2] - e_[0]), e_[1] + 0.25 * (e_[3] - e_[1]), e_[2] - 0.25 * (e_[2] - e_[0]), e_[3] - 0.25 * (e_[3] - e_[1]))
+                        if kesisir(ic_, qh.x, qh.y, x_, y_): c_ += 0.15
+                d_ = math.hypot(x_ - qh.x, (y_ - qh.y) * (H / W)); c_ += 1.5 * max(0.0, d_ - 0.13) + 0.6 * max(0.0, 0.06 - d_) + 0.15 * math.hypot(x_ - q.x, y_ - q.y)
+                if best is None or c_ < best[0]: best = (c_, x_, y_)
+        x, y = best[1], best[2]
+        print("ETIKET", yazi, "hedef", round(qh.x, 3), round(qh.y, 3), "yer", round(x, 3), round(y, 3), "maliyet", round(best[0], 3))
+        cizgiler.append((qh.x, qh.y, x, y))
         yerlesen.append((x, y, wn, hn))
         uc = ekrandan(x, y, D)
         bpy.ops.object.empty_add(location=uc); em = bpy.context.object
@@ -452,10 +511,12 @@ if SAHNE in ("k1", "k1b", "k2", "k6") or KP:
             k0 = Vector(k.location); hdv = Vector(hd.location)
             k.keyframe_insert("location", frame=1); k.location = k0 + (hdv - k0) * 0.28; k.keyframe_insert("location", frame=ANIM)
     elif SAHNE == "k1b":
-        kamera((0.32, -0.95, 1.45), (KX, KY, KZ - 0.02), 40, 4.0)
-        for ad, yon in (("pompa", (-0.06, -0.04, -0.09)), ("plaka", (0.0, -0.06, -0.12)), ("vana", (0.07, -0.04, -0.11)), ("brulor", (-0.1, -0.04, -0.06)),
-                        ("esanjor", (-0.1, -0.04, 0.08)), ("tank", (0.02, -0.04, 0.12)), ("fan", (0.1, -0.04, 0.05))):
-            etiket(ad, yon)
+        kamera((0.32, -0.95, 1.45), (KX, KY, KZ - 0.02), 40 if YATAY else 34, 4.0)   # dikey: geri çekildi, etiketlere kenar boşluğu
+        k1b_et = (("pompa", (-0.06, -0.04, -0.09)), ("plaka", (0.0, -0.06, -0.12)), ("vana", (0.07, -0.04, -0.11)), ("brulor", (-0.1, -0.04, -0.06)),
+                  ("esanjor", (-0.1, -0.04, 0.08)), ("tank", (0.02, -0.04, 0.12)), ("fan", (0.1, -0.04, 0.05)))
+        for ad, yon in k1b_et:
+            if YATAY or ad in ("pompa", "brulor", "esanjor", "tank"):   # dikey Shorts: basınç hikâyesinin 4 parçası (7 etiket kalabalıktı)
+                etiket(ad, yon)
     elif KP:
         ad = SAHNE[3:]; VURGU.add(ad); h = merkez(ad)
         kamera(tuple(h + Vector((0.12, -0.5, 0.05))), tuple(h), 45, 9.0)
@@ -465,12 +526,12 @@ if SAHNE in ("k1", "k1b", "k2", "k6") or KP:
                 if o.name.startswith("Cone"): o.hide_render = True
         etiket(ad, (0.07, -0.04, 0.07))
     elif SAHNE == "k2":
-        k, hd = kamera((0.95, -2.7, 1.0), (0.38, -0.05, 0.98), 30, 8.0)
+        k, hd = kamera((0.95, -2.7, 1.0), (0.38, -0.05, 0.98), 30 if YATAY else 25, 8.0)   # dikey: etiketlere duvar boşluğu
         for i, (b, s, mm) in enumerate((((KX + 0.13, -0.12, 0.6), (KX + 0.13, -0.12, 0.3), sicak_m), ((PETEK[0] - 0.55, -0.12, 0.3), (PETEK[0] - 0.45, -0.12, 0.3), sicak_m),
                                          ((PETEK[0] + 0.45, -0.12, 0.12), (PETEK[0] + 0.3, -0.12, 0.12), soguk_m), ((KX - 0.13, -0.12, 0.3), (KX - 0.13, -0.12, 0.6), soguk_m))):
             ok(f"ok{i}", b, s, 0.02, mm)
         etiket_serbest("Kombi", (KX + KW / 2, KY, KZ + 0.2), (0.2, 0, 0.1)); etiket_serbest("Petek", (PETEK[0] + 0.3, -0.07, PETEK[1] + 0.45), (0.15, 0, 0.12))
-        etiket_serbest("Sıcak gidiş", (KX + 0.13, -0.12, 0.45), (-0.3, 0, 0.05)); etiket_serbest("Soğuk dönüş", (PETEK[0] + 0.36, -0.06, 0.12), (0.15, 0, 0.12))
+        etiket_serbest("Sıcak gidiş", (KX + 0.13, -0.12, 0.45), (0.25, 0, 0.05)); etiket_serbest("Soğuk dönüş", (KX - 0.13, -0.12, 0.45), (-0.25, 0, 0.05))   # görsel RET: soğuk dönüş mavi oka bağlı
     else:  # k6: kapak kapanır
         kamera((0.5, -2.2, 1.35), (KX, KY, KZ - 0.05), 34, 5.6)
         kp = p["kapak"]
@@ -810,6 +871,12 @@ if SAHNE == "k7":
     isik((0.5, -0.8, 0.5), (0, 0, 0), 30, 1.0, (1.0, 0.92, 0.85)); isik((-0.6, -0.5, -0.2), (0, 0, 0), 12, 1.2, (0.6, 0.7, 1.0))
     kamera((0.1, -0.42, 0.06), (0, 0, 0), 50, 8.0)
 
+ENGEL = {   # etiketin örtmemesi gereken eylem noktaları (dünya koordinatı)
+    "k4": [(0, 0, -0.2 - 0.04 * i) for i in range(8)],
+    "k5": [(0.005, 0, -0.05 - 0.05 * i) for i in range(8)],
+    "k2": [(x_, KY + 0.04, ZA - (ZA - 0.22) * t_ / 6) for x_ in (KX + 0.06, KX - 0.06) for t_ in range(7)]
+          + [(PETEK[0] - 0.36, -0.04, 0.22 + (PETEK[1] + 0.48 - 0.22) * t_ / 6) for t_ in range(7)],
+}
 SERBEST = {   # sahne başına serbest etiketler: (yazı, hedef, yön)
     "k3": [("Su", (0.0, -0.03, 0.06), (-0.15, 0, 0.1)), ("Lastik zar", (0.0, 0.01, -0.02), (0.06, 0, -0.17)), ("Sıkışan hava", (0.0, 0.045, 0.06), (0.12, 0, 0.12))],
     "k4": [("Emniyet ventili", (0, 0, 0.03), (0.12, 0, 0.1)), ("Tahliye borusu", (0, 0, -0.16), (0.1, 0, -0.04))],

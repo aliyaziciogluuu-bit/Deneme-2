@@ -108,3 +108,9 @@ Karamel/adam karakterleri ve insan yüzü tepkileri (yüzsüz, karaktersiz kanal
 - Yatay için her sahneye yerli yatay kadraj (YATAY_KAM); dikey görseli kırpma.
 - Müzikli bitmiş videoda ses tanıma her kurulumda biraz değişir: tutmayan cümle tek tek yeniden okunur; "brülör" gibi kelimede `ses` alanına Türkçe okunuş ("bürülör").
 - (8 Ara) Etiketler görselin içine çizilir → çekim planında etiketli görsele yakınlaştırma (kırpma) yapılmaz; yalnız hafif hareket (1.0 → 0.95). Yakın plan gerekiyorsa Blender'da ayrı kadraj (kp_ sahnesi) çizilir.
+
+## Etiket yerleşimi (em4 v2 görsel RET, 08.12.2026)
+- Etiket hedef parçanın, başka etiketli parçanın ya da eylemin (damla, ok, ibre, alev) üstüne konmaz. Boş alana konur, parçaya uzun ince çizgiyle bağlanır. Çizgiler birbirini kesmez.
+- Dikey Shorts'ta etiket alt %21'e (başlık ve kanal adı alanı) ve sağ %14'e (düğmeler) girmez. Altyazı bandı (%17–33) de boş kalır.
+- Dikey kesitte en fazla 4 etiket olur; yalnız anlatılan hikâyenin parçaları etiketlenir. Yatayda 7 etiket sığar.
+- kombi_sahne.py içindeki etiketleri_kur aday taraması yapar (engeller, çizgi kesişmesi, mesafe). Sahneye özel eylem noktaları ENGEL sözlüğüne yazılır.
