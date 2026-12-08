@@ -11,7 +11,7 @@ Sahneler:
   k7  manometre yakın plan: ibre yeşilden kırmızıya iner (rakamsız, anim)
 Ölçek gerçek değil; parçalar okunurluk için sadeleştirilmiştir. Marka, yazı, rakam yok.
 """
-import bpy, bmesh, math, sys, random
+import bpy, bmesh, math, sys, random, os
 from mathutils import Vector
 
 a = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else sys.argv[1:]
@@ -898,7 +898,7 @@ SERBEST = {   # sahne başına serbest etiketler: (yazı, hedef, yön)
 }
 for (y_, h_, yon_) in SERBEST.get(SAHNE, []): etiket_serbest(y_, h_, yon_)
 vurgula()
-if sc.camera is not None: etiketleri_kur(sc.camera)
+if sc.camera is not None and not os.environ.get("ETIKETSIZ"): etiketleri_kur(sc.camera)   # ETIKETSIZ=1: küçük resim için yazısız
 # ince kontur (parçalar birbirinden ayrışsın); etiketler ve soluk parçalar hariç değil — x-ray görünümü
 sc.render.use_freestyle = True; sc.view_layers[0].use_freestyle = True
 if not sc.view_layers[0].freestyle_settings.linesets: sc.view_layers[0].freestyle_settings.linesets.new("kontur")
