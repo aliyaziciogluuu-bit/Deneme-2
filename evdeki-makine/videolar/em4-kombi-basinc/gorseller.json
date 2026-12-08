@@ -1,0 +1,40 @@
+{
+ "not": "Blender: araclar/blender/kombi_sahne.py (k1-k6, k1b; klipler k1-k6); son çekim k1 ile biter (döngülü son). Aynı model uzun videoda kullanılacak.",
+ "gorseller": [
+  {
+   "ad": "k1",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "k1b",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "k2",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "k3",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "k4",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "k5",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "k6",
+   "oran": "9:16",
+   "bas": null
+  }
+ ]
+}

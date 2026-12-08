@@ -128,8 +128,8 @@ beyaz = malzeme("govde", (0.9, 0.91, 0.92), puruz=0.35, kaplama=0.3)
 kapak_m = malzeme("kapak", (0.92, 0.93, 0.95), puruz=0.3, alfa=0.12)
 celik = malzeme("celik", (0.55, 0.57, 0.6), metal=1.0, puruz=0.35)
 koyu = malzeme("koyu", (0.06, 0.07, 0.08), puruz=0.5)
-bakir = malzeme("bakir", (0.85, 0.42, 0.22), metal=1.0, puruz=0.3)
-pirinc = malzeme("pirinc", (0.85, 0.65, 0.3), metal=1.0, puruz=0.3)
+bakir = malzeme("bakir", (0.85, 0.42, 0.22), metal=0.7, puruz=0.32)
+pirinc = malzeme("pirinc", (0.85, 0.65, 0.3), metal=0.6, puruz=0.35)
 pompa_m = malzeme("pompa", (0.12, 0.2, 0.42), puruz=0.4, kaplama=0.4)
 tank_m = malzeme("tank", (0.7, 0.08, 0.06), puruz=0.35, kaplama=0.5)
 lastik = malzeme("lastik", (0.04, 0.04, 0.045), puruz=0.6)
@@ -165,6 +165,7 @@ def kombi(kapakli=False, ic=True):
     p["alt"] = kutu("k_alt", (x0, KY, z0 - KH / 2 + t / 2), (KW, KD, t), beyaz, 0.004)
     # ön kapak: kesitte yarı saydam, kapalıda opak
     p["kapak"] = kutu("k_kapak", (x0, YF + t / 2, z0), (KW, t, KH), beyaz if kapakli else kapak_m, 0.006)
+    if not kapakli and SAHNE != "k6": p["kapak"].hide_render = True  # kesit: ön kapak yok (sütlü görünüyordu)
     # alt kontrol şeridi + boş gösterge (rakamsız)
     kutu("k_panel", (x0, YF - 0.005, z0 - KH / 2 + 0.05), (KW - 0.04, 0.012, 0.07), malzeme("panel", (0.75, 0.76, 0.78), puruz=0.3))
     silindir("k_gosterge", (x0 - 0.1, YF - 0.012, z0 - KH / 2 + 0.05), 0.022, 0.006, malzeme("gost", (0.95, 0.95, 0.95), puruz=0.2), "y")
@@ -229,7 +230,7 @@ def tesisat():
 
 
 # ---------------- sahneler
-dunya_rengi((0.008, 0.01, 0.02))
+dunya_rengi((0.008, 0.01, 0.02) if SAHNE in ("k1", "k1b", "k2", "k6") else (0.03, 0.035, 0.055))  # ayrıntı çekimlerinde metal kararmasın
 if SAHNE in ("k1", "k1b", "k2", "k6"):
     oda()
     p = kombi(kapakli=(SAHNE == "k6"), ic=True)
@@ -243,17 +244,17 @@ if SAHNE in ("k1", "k1b", "k2", "k6"):
     akis("g", ic_git if SAHNE != "k6" else git, 26, 0.012, sicak_m, 0.025)
     akis("d", don + [(KX - 0.12, KY + 0.04, ZA + 0.14)], 22, 0.012, soguk_m, 0.025)
     if SAHNE == "k1":
-        k, hd = kamera((0.55, -2.6, 1.15), (0.2, -0.1, 1.2), 32, 5.6)
+        k, hd = kamera((0.45, -1.9, 1.3), (0.12, -0.1, 1.72), 32, 5.6)
         if ANIM:
-            k.location = (0.55, -2.6, 1.15); k.keyframe_insert("location", frame=1)
-            k.location = (0.35, -1.9, 1.2); k.keyframe_insert("location", frame=ANIM)
+            k.location = (0.45, -1.9, 1.3); k.keyframe_insert("location", frame=1)
+            k.location = (0.32, -1.4, 1.35); k.keyframe_insert("location", frame=ANIM)
     elif SAHNE == "k1b":
         kamera((0.32, -0.95, 1.45), (KX, KY, KZ - 0.02), 40, 4.0)
     elif SAHNE == "k2":
-        k, hd = kamera((1.0, -3.3, 1.0), (0.38, -0.05, 0.95), 30, 8.0)
+        k, hd = kamera((0.95, -2.7, 1.0), (0.38, -0.05, 0.98), 30, 8.0)
         for i, (b, s, mm) in enumerate((((KX + 0.13, -0.12, 0.6), (KX + 0.13, -0.12, 0.3), sicak_m), ((PETEK[0] - 0.55, -0.12, 0.3), (PETEK[0] - 0.45, -0.12, 0.3), sicak_m),
                                          ((PETEK[0] + 0.45, -0.12, 0.12), (PETEK[0] + 0.3, -0.12, 0.12), soguk_m), ((KX - 0.13, -0.12, 0.3), (KX - 0.13, -0.12, 0.6), soguk_m))):
-            ok(f"ok{i}", b, s, 0.012, mm)
+            ok(f"ok{i}", b, s, 0.02, mm)
     else:  # k6: kapak kapanır
         kamera((0.5, -2.2, 1.35), (KX, KY, KZ - 0.05), 34, 5.6)
         kp = p["kapak"]
@@ -286,7 +287,7 @@ elif SAHNE == "k3":
     # su tarafı (ön, -y): açık mavi dolgu; diyafram (koyu lastik) hava tarafına esner
     dy = disk_mesh("diyafram", 0.0, -0.01, lastik)
     dy.modifiers.new("kal", "SOLIDIFY").thickness = 0.006
-    su_dolu = silindir("su_dolu", (0, -L / 4, 0), R * 0.99, L / 2 - 0.004, su_m, "y", 96)
+    su_dolu = silindir("su_dolu", (0, -L / 4, 0), R * 0.99, L / 2 - 0.004, malzeme("su_t", (0.2, 0.55, 1.0), puruz=0.2, isik=0.12, isik_renk=(0.2, 0.5, 1.0), alfa=0.85), "y", 96)
     # hava tarafı: küçük beyaz zerreler
     hava = []
     for i in range(60):
