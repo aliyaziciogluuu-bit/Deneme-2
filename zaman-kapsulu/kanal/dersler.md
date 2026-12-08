@@ -68,3 +68,8 @@ YPP: 1 Şub 2027 sonrası yeni başvurular 1.000 abone + 8.000 saat/365 gün ya 
 - (08.12.2026 18:50) Kapağı kurgu bittikten sonra videonun gerçek kare 0'ından üret (altyazı 0,15 sn'de başlar, kare 0 temiz). Kancanın görünür olduğu 0–1,9 sn boyunca yazı-saç aralığını ölç: klipteki "push-in" ve Beluga yakın vuruşu kafayı yazıya taşır. Çözüm: ilk alt çekimde üstten kırpma (ky≈0, kz≈1,25), kanca süresince ikinci alt çekim yüzsüz olsun, yakın vuruşu kancadan sonra.
 - (08.12.2026 18:50) video.py kanca bandı artık y=0'dan başlıyor (önceden 70 px'ten; açılış vuruşunda üstte açık şerit görünüyordu).
 - (08.12.2026 20:21) Yorum cevabı: kanal sahibi ZK3 ilk yoruma cevap yazdı (yorumdaki "telefon" aslında "televizyon" — yazım hatası; cevap: şaplak geleneği + gevşek bağlantı + soru). Ders: yorumu cevaplamadan önce cümle cümle oku, yazım hatası olabilecek kelimeyi bağlama göre düşün.
+
+## Seedance 2.0 A/B testi (08.12.2026 22:25, ZK7 s1a, aynı görsel + istem)
+- Seedance KABUL: kamera 5 sn yaklaşıyor, ifade şaşkından çığlığa artıyor, yüz/el tutarlı, duvar saati boşaldı. Kling: sabit kamera, tek ifade, daha keskin (1080p).
+- Eksi: 720p (1,5× büyütme, saçta hafif yumuşama), ≈0,90 $/klip (Kling 0,35 $); film şeridi "kameraya akan ışıklı bant"a dönüştü.
+- Denetçi puanı 6/10. Öneri: yalnız kanca çekiminde Seedance, gerisi Kling (video başı +0,55 $). Tek klip testi; karar kanal sahibinin.
