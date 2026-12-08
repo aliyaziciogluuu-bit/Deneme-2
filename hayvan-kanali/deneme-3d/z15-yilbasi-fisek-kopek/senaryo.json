@@ -52,10 +52,16 @@
      "sahne": "a çekim: İLK KARE: aydınlık gök mavisi stüdyo, geniş kadraj: arkada pencerede renkli fişek patlıyor, Karamel kapıya doğru irkilip dönmüş (kulaklar hafif geride, kısa), Necmi tasmayı sıkı tutmuş, kapı aralık değil kapalı; kan, yaralanma yok. Kapak YILBAŞI / KÂBUSU?. Klip istemi: sudden fast motion in the first second (a firework flashes in the window and the dog flinches toward the man). | b çekim: Necmi eğilip Karamel'i nazikçe tutar, Karamel ona yaslanır, rahatlar.",
      "sfx": [
       {
-       "ad": "freesound/vurus_stinger.mp3",
+       "ad": "freesound/fisek_roket.mp3",
        "t": 0.0,
        "db": -16,
-       "sure": 0.5
+       "sure": 1.0
+      },
+      {
+       "ad": "freesound/fisek_islik_patlama.mp3",
+       "t": 0.12,
+       "db": -24,
+       "sure": 1.7
       }
      ]
     },
@@ -69,13 +75,13 @@
       "renk": "kirmizi",
       "y": 0.14,
       "olcek": 0.85,
-      "sure": 1.2,
-      "gecikme": 0.6
+      "sure": 1.9,
+      "gecikme": 0.52
      },
      "sfx": [
       {
        "ad": "freesound/kacis.mp3",
-       "t": 0.5,
+       "t": 0.55,
        "db": -20,
        "sure": 0.5
       }
@@ -91,8 +97,8 @@
       "renk": "sari",
       "y": 0.14,
       "olcek": 0.85,
-      "sure": 1.8,
-      "gecikme": 1.3
+      "sure": 2.0,
+      "gecikme": 1.5
      },
      "sfx": [
       {
@@ -113,14 +119,14 @@
       "renk": "yesil",
       "y": 0.14,
       "olcek": 0.85,
-      "sure": 1.8,
-      "gecikme": 0.5,
+      "sure": 1.6,
+      "gecikme": 1.0,
       "isaret": "onay"
      },
      "sfx": [
       {
        "ad": "freesound/ding.mp3",
-       "t": 0.2,
+       "t": 1.0,
        "db": -24,
        "sure": 0.25
       }
@@ -136,13 +142,13 @@
       "renk": "sari",
       "y": 0.14,
       "olcek": 0.85,
-      "sure": 1.4,
-      "gecikme": 0.5
+      "sure": 1.6,
+      "gecikme": 0.05
      },
      "sfx": [
       {
        "ad": "freesound/kilit_acma.mp3",
-       "t": 1.9,
+       "t": 1.85,
        "db": -22,
        "sure": 0.4
       }
@@ -158,14 +164,14 @@
       "renk": "yesil",
       "y": 0.14,
       "olcek": 0.85,
-      "sure": 1.6,
-      "gecikme": 0.5,
+      "sure": 2.4,
+      "gecikme": 0.4,
       "isaret": "onay"
      },
      "sfx": [
       {
        "ad": "freesound/plop.mp3",
-       "t": 0.3,
+       "t": 0.4,
        "db": -22,
        "sure": 0.25
       }
@@ -179,8 +185,8 @@
      "sfx": [
       {
        "ad": "freesound/havlama_kucuk.mp3",
-       "t": 1.8,
-       "db": -20,
+       "t": 3.25,
+       "db": -21,
        "sure": 0.4
       }
      ]

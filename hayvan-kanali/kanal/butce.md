@@ -111,3 +111,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 08.12.2026 22:08 karakter sayfaları (Karamel + Necmi, nano-banana-pro 2K) ≈ 0,30 $. Kalan ≈ 48,7 $.
 - 08.12.2026 22:34 z15: 14 görsel (nano-banana-pro 2K) ≈ 2,10 $.
 - 08.12.2026 22:41 z15: 3 görsel yeniden (s1a, s3a, s7b) ≈ 0,45 $.
+- 08.12.2026 23:22 z15: 7 Kling klip (s1a + 6 klip) ≈ 2,45 $. z15 toplam ≈ 5,0 $ (görsel 2,55 + klip 2,45; ses ≈ 0).
