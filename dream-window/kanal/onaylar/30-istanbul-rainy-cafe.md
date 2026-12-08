@@ -15,4 +15,4 @@
 - Kanal yöneticisi: ÖNERİ ONAY. Önerilen takvim: 17 Şubat Shorts 1, 20 Şubat 8 saatlik video, 22 Şubat POV. Küçük resimde tramvay ve Galata görünür kalsın (06 kafeden ayrışma).
 
 ## Patron kararı
-ONAY. Tarihler kullanıcı onayını bekliyor.
+ONAY. Takvim (kullanıcı onayladı, 8 Aralık): 22 Ocak Shorts 1, 29 Ocak 20:00 8 saatlik video, 5 Şubat POV Shorts.

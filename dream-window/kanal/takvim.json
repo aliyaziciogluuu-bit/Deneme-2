@@ -86,6 +86,9 @@
     "not": "Kontrol: bugünkü Shorts'un İlgili videosu Japon bahçesi 3 saatlik videosu olmalı; boşsa bağla.",
     "planli_shorts": true
   },
+  "2026-12-08": {
+    "not": "Bilgisayardaysan: bilgisayardaki Claude'a pc_komut_noads_basliklar.txt komutunu ver (9, 13, 16 ve 19 Aralık 8 saatlik videolarının başlıkları 'No Ads' ile başlayacak; ilk video yarın yayında)."
+  },
   "2026-12-09": {
     "not": "Deniz feneri uzun videosu bilgisayardaki Claude tarafından YouTube'da planlandı, bugün 20:00'de kendiliğinden yayınlanacak (tekrar yükleme). 20:00'den sonra videoya şu yorumu yazıp sabitle: \"Where are you listening from tonight? 🌙 Sleep well.\" Deniz feneri Shorts'unun (21 Kasım) İlgili videosu olarak bugünkü videoyu bağla. Haftalık tutma verisini (K3) Claude Windsor'dan kendisi çekiyor; ekran görüntüsü gerekmez.",
     "planli_uzun": "09-lighthouse"
@@ -96,6 +99,9 @@
   "2026-12-11": {
     "not": "Kontrol: bugünkü Shorts'un İlgili videosu Deniz feneri 8 saatlik videosu olmalı; boşsa bağla.",
     "planli_shorts": true
+  },
+  "2026-12-12": {
+    "not": "Kontrol: yarın yayınlanacak Orman kulübesi 8 saatlik videosunun telif ve topluluk kontrolü planlama sırasında henüz bitmemişti. Studio > İçerik > videonun 'Kısıtlamalar' sütununda 'Yok' yazdığını kontrol et; sorun varsa Claude'a yaz. Ayrıca bilgisayardaysan bilgisayardaki Claude'a 'kuzey ışıkları bitiş ekranını ekle' yaz (19 Aralık iglo 8 saatlik videosunun bitiş ekranı işleme bittiği için eklenemedi; 2 dk)."
   },
   "2026-12-13": {
     "not": "Karlı orman kulübesi uzun videosu bilgisayardaki Claude tarafından YouTube'da planlandı, bugün 20:00'de kendiliğinden yayınlanacak (tekrar yükleme). 20:00'den sonra videoya şu yorumu yazıp sabitle: \"Where are you listening from tonight? 🌙 Sleep well.\" Karlı orman kulübesi Shorts'unun (10 Aralık) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra).",
@@ -116,6 +122,9 @@
   "2026-12-17": {
     "not": "Kontrol: bugünkü Shorts'un İlgili videosu Fiyort Noel kulübesi 8 saatlik videosu olmalı; boşsa bağla.",
     "planli_shorts": true
+  },
+  "2026-12-18": {
+    "not": "Son hatırlatma: iglo 8 saatlik videosu yarın yayında. Bitiş ekranı eklenmediyse bilgisayardaki Claude'a 'kuzey ışıkları bitiş ekranını ekle' yaz. Eklenmese de video zamanında yayınlanır."
   },
   "2026-12-19": {
     "not": "Kuzey ışıkları iglo uzun videosu bilgisayardaki Claude tarafından YouTube'da planlandı, bugün 20:00'de kendiliğinden yayınlanacak (tekrar yükleme). 20:00'den sonra videoya şu yorumu yazıp sabitle: \"Where are you listening from tonight? 🌙 Sleep well.\" Kuzey ışıkları Shorts'larının (17 ve 29 Kasım) İlgili videosu olarak bugünkü iglo videosunu bağla. Bu videoyu yüklerken/düzenlerken 'Christmas Sleep Windows 🎄' oynatma listesine ekle.",
@@ -263,6 +272,12 @@
     ],
     "not": "Bu Shorts'u yüklerken İlgili video olarak Kale kütüphanesi 8 saatlik videosunu seç (o video yayında)."
   },
+  "2027-01-22": {
+    "shorts": [
+      "30-istanbul-rainy-cafe",
+      "shorts"
+    ]
+  },
   "2027-01-23": {
     "uzun": "21-paris-apartment",
     "not": "Karlı Paris dairesi Shorts'unun (20 Ocak) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra)."
@@ -298,6 +313,10 @@
     ],
     "not": "Bu Shorts'u yüklerken İlgili video olarak Yağmurlu Tokyo dairesi 8 saatlik videosunu seç (o video yayında)."
   },
+  "2027-01-29": {
+    "uzun": "30-istanbul-rainy-cafe",
+    "not": "İstanbul yağmurlu kafe Shorts'unun (22 Ocak) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra). Sabit yorum: \"Where are you listening from tonight? 🌙 Sleep well.\" Videoyu yağmur oynatma listesine ekle."
+  },
   "2027-01-30": {
     "uzun": "26-mountain-temple",
     "not": "Karlı dağ tapınağı Shorts'unun (27 Ocak) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra). Bu videoyu 'Japan at Night 🏯' oynatma listesine de ekle."
@@ -332,6 +351,13 @@
       "shorts2"
     ],
     "not": "Bu Shorts'u yüklerken İlgili video olarak Yağmur ormanı ağaç evi 8 saatlik videosunu seç (o video yayında)."
+  },
+  "2027-02-05": {
+    "shorts": [
+      "30-istanbul-rainy-cafe",
+      "shorts2"
+    ],
+    "not": "Bu Shorts'u yüklerken İlgili video olarak İstanbul yağmurlu kafe 8 saatlik videosunu seç (o video yayında)."
   },
   "2027-02-06": {
     "uzun": "27-snowy-observatory",
@@ -401,14 +427,5 @@
   },
   "2027-02-27": {
     "not": "Başlık denemesi (Y4): Studio > Kiraz çiçekli çay evi > Analytics > Erişim'de 'Gösterimler' ve 'Gösterimlerin tıklama oranı'nın ekran görüntüsünü Claude'a gönder."
-  },
-  "2026-12-12": {
-    "not": "Kontrol: yarın yayınlanacak Orman kulübesi 8 saatlik videosunun telif ve topluluk kontrolü planlama sırasında henüz bitmemişti. Studio > İçerik > videonun 'Kısıtlamalar' sütununda 'Yok' yazdığını kontrol et; sorun varsa Claude'a yaz. Ayrıca bilgisayardaysan bilgisayardaki Claude'a 'kuzey ışıkları bitiş ekranını ekle' yaz (19 Aralık iglo 8 saatlik videosunun bitiş ekranı işleme bittiği için eklenemedi; 2 dk)."
-  },
-  "2026-12-18": {
-    "not": "Son hatırlatma: iglo 8 saatlik videosu yarın yayında. Bitiş ekranı eklenmediyse bilgisayardaki Claude'a 'kuzey ışıkları bitiş ekranını ekle' yaz. Eklenmese de video zamanında yayınlanır."
-  },
-  "2026-12-08": {
-    "not": "Bilgisayardaysan: bilgisayardaki Claude'a pc_komut_noads_basliklar.txt komutunu ver (9, 13, 16 ve 19 Aralık 8 saatlik videolarının başlıkları 'No Ads' ile başlayacak; ilk video yarın yayında)."
   }
 }
