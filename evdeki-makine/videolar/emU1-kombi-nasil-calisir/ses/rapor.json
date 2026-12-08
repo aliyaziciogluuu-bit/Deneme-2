@@ -33,5 +33,33 @@
   "hata": 0,
   "sure": 2.78,
   "uygun": true
+ },
+ "005": {
+  "yazi": "Kombi iki işi tek kutuda yapar: evi ısıtır ve sıcak su verir.",
+  "duyulan": "Kombi iki işi tek kutuda yapar, evi ısıtır ve sıcak su verir.",
+  "hata": 0,
+  "sure": 4.6,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Bu kesitte altta pompa, plakalı eşanjör ve bir vana var.",
+  "duyulan": "Bu kesitte altta pompa, plakalı eşanjör ve bir vana var.",
+  "hata": 0,
+  "sure": 4.24,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Ortada brülör, üstünde kanatlı eşanjör, arkada da genleşme tankı duruyor.",
+  "duyulan": "Ortada bürülör, üstünde kanatlı eşanjör, arkada da genleşme tankı duruyor.",
+  "hata": 1,
+  "sure": 4.78,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Peki bu parçalar birlikte nasıl çalışır?",
+  "duyulan": "Peki bu parçalar birlikte nasıl çalışır?",
+  "hata": 0,
+  "sure": 2.3,
+  "uygun": true
  }
 }
