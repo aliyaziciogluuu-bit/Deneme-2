@@ -1,0 +1,45 @@
+{
+ "000": {
+  "yazi": "Bu kapağı şimdi açarsam, tatil fotoğraflarımın çoğu yanar.",
+  "duyulan": "Bu kapağı şimdi açarsam tatil fotoğraflarımın çoğu yanar.",
+  "hata": 0,
+  "sure": 3.84,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Üstelik çektiğin kareleri, banyo edilene kadar hiç göremezsin.",
+  "duyulan": "Üstelik çektiğin kareleri banyo edilene kadar hiç göremezsin.",
+  "hata": 0,
+  "sure": 3.82,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "002": {
+  "yazi": "Yıl doksan dört; film ışıkta kararır, o yüzden çoğu zaman geri sarılır.",
+  "duyulan": "Yıl 94, film ışıkta kararır. O yüzden çoğu zaman geri sarılır.",
+  "hata": 0,
+  "sure": 4.38,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Sonra filmi stüdyoya verirsin ve fotoğrafları beklersin.",
+  "duyulan": "Sonra filmi stüdyoya verirsin ve fotoğrafları beklersin.",
+  "hata": 0,
+  "sure": 3.12,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Hangisinin güzel çıktığını çoğu zaman ancak zarfı açınca görürsün.",
+  "duyulan": "Hangisinin güzel çıktığını çoğu zaman ancak zarfı açınca görürsün.",
+  "hata": 0,
+  "sure": 3.4,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Benim tatilden çıkan otuz altı fotoğrafın yarısında gözüm kapalı.",
+  "duyulan": "Benim tatilden çıkan 36 fotoğrafın yarısında gözüm kapalı.",
+  "hata": 0,
+  "sure": 3.56,
+  "uygun": true
+ }
+}

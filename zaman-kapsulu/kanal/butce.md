@@ -20,3 +20,4 @@ Karakter referansları 4 × nano-pro ≈0,6 $ · sahne görselleri 10 ≈1,5 $ �
 - ZK5 dolmuş görselleri (6 Ara): 8 × nano-pro + 3 + 2 düzeltme + 4 ilk kare adayı (biri istem hatasıyla boşa) ≈ 2,55 $ (kanal sahibinin "evet"iyle; toplam iş tahmini ≈ 4,1 $ + düzeltmeler)
 - ZK5 klipler 8 × Kling ≈ 2,80 $ · ses ≈ 0,05 $ · 2. cümle yeniden ≈ 0,02 $. **ZK5 toplam ≈ 5,4 $** (görsellerdeki ilk kare turları dahil)
 - ZK6 çevirmeli telefon (7 Ara): görseller 8 + 4 düzeltme ve yeniden üretim ≈ 1,8 $ · klipler 7 × Kling ≈ 2,45 $ · ses ≈ 0,05 $ → **≈ 4,3 $**
+- ZK7 film makinesi (08.12.2026 18:20): görseller 8 + 5 düzeltme ve yeniden üretim ≈ 1,95 $ · klipler 7 + 2 yeniden (s1a film ele dolandı, s6a ağız bozuldu) ≈ 3,15 $ · ses + 1 cümle yeniden ≈ 0,07 $ → **≈ 5,2 $** (tahmin 4,5 $ idi)

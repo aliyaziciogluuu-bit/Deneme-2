@@ -1,0 +1,67 @@
+{
+ "cekimler": [
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s1a",
+     "klip": "s1a"
+    },
+    {
+     "gorsel": "s1b",
+     "klip": "s1b"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s2a",
+     "klip": "s2a"
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s3a",
+     "klip": "s3a"
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s4a",
+     "klip": "s4a"
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s5a",
+     "klip": "s5a"
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s6a",
+     "klip": "s6a"
+    }
+   ],
+   "kesme": true
+  }
+ ]
+}
