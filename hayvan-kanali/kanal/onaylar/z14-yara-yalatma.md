@@ -18,3 +18,6 @@
 - 08.12.2026 17:08 puan tur 1: **79,0 → DÜZELTME** (sınır 80). En zayıf: kanca 7, shorts 7.
 - 08.12.2026 17:15 puan düzeltme turu (bedava): c3 'Çoğu insan hastalanmaz; ama risk gerçek.' (metin editörünün kendi önerisi; çift çekince gitti), kapak YARAYA / MİKROP? (başlıkla ortak kelime yok), yalama t 3,42 ve ding t 2,30 (kelime sonrası). c3 yeniden seslendirildi (2. deneme fark 0; istemsiz large-v3 6/6). Video 22,6 sn, son kontrol BÜTÜN TESTLER GEÇTİ (0/52). Bilgi kontrolü (yalnız c3) ve metin editörüne yeniden puan için gönderildi.
 - 08.12.2026 17:12 bilgi kontrolü tur 4 (yalnız c3): **ONAY** (doğruluk 9, güvenlik 9). 'risk gerçek' = CDC 'rare but potentially serious'; korku dili yok; çekince zinciri yerinde.
+- 08.12.2026 17:13 metin editörü tur 3: **ONAY** (kanca 8, anlatım 8, başlık 8, shorts 8). Kalan not: c1 9 kelime ve çekinceli (bilgi kontrolünün güvenlik şartı; değiştirilmedi).
+- 08.12.2026 17:14 puan tur 2: **83,5 → TESLİM** (doğruluk 9, güvenlik 9, kanca 8, anlatım 8, başlık 8, shorts 8, ses 8, görsel 8, teknik 9).
+- 08.12.2026 17:15 teslim: teslim/z14-yara-yalatma (yara-yalatma.mp4, yukleme.txt, sabit_yorum.txt, kapak.jpg 0,3 sn + yara-yalatma_ önekli kopyalar), cmp TAMAM. Tarih kanal sahibine soruldu (öneri 23 Ara Çar 18:00).

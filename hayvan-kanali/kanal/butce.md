@@ -107,3 +107,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 08.12.2026 15:57 z14: 4 görsel yeniden (s1a, s3a, s7a, s7b) ≈ 0,60 $.
 - 08.12.2026 15:59 z14: s3a 3. deneme ≈ 0,15 $ (s7b ücretsiz kırpıldı).
 - 08.12.2026 16:02 z14: Kling 7 klip ≈ 2,45 $.
+- 08.12.2026 17:15 z14 seslendirme düzeltmeleri ≈ 0,05 $. **z14 toplam ≈ 5,35 $; kalan ≈ 49 $.**
