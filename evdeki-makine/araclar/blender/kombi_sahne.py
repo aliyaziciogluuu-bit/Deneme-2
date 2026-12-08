@@ -373,6 +373,7 @@ elif SAHNE in ("k4", "k5"):
         ok("ok_basinc", (-0.26, 0, 0.0), (-0.1, 0, 0.0), 0.012, sicak_m)
         dam = []
         kol = bpy.data.objects["v_kol"]
+        silindir("v_mil", (0, 0, 0.08), 0.008, 0.06, celik)  # em4 görsel RET: başlık kalkınca mil görünür, havada durmaz
         for i in range(9):
             bpy.ops.mesh.primitive_uv_sphere_add(radius=0.016, location=(0, 0, -0.2)); d = bpy.context.object
             d.scale = (1, 1, 1.4); d.data.materials.append(su_m); bpy.ops.object.shade_smooth(); dam.append(d)
