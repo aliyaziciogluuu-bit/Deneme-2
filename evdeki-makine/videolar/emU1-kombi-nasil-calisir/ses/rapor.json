@@ -405,10 +405,11 @@
  },
  "057": {
   "yazi": "Termostatik radyatör vanası, her odayı ayrı ayarlamanı sağlar.",
-  "duyulan": "termostatik radyatör vanası her odayı ayrı ayarlamanı sağlar.",
+  "duyulan": "Termostatik radyatör vanası her odayı ayrı ayarlamanı sağlar.",
   "hata": 0,
-  "sure": 3.98,
-  "uygun": true
+  "sure": 4.06,
+  "uygun": true,
+  "tek_basina": true
  },
  "058": {
   "yazi": "Takılmasını tesisatçı yapar.",
