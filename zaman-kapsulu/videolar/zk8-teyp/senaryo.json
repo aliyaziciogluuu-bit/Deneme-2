@@ -1,0 +1,116 @@
+{
+ "dikey": true,
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.77,
+ "glitch": false,
+ "muzik_db": -26,
+ "ses_adi": "Puck",
+ "seri": "zamankapsulu",
+ "karakter": "Kapsül (sabit sunucu karakter): 30'lu yaşlarda Türk erkek, kıvırcık koyu saç, ince bıyık, yuvarlak çerçeveli büyük gözlük, hardal sarısı örgü süveter yelek + beyaz gömlek, eski dijital kol saati. Türk 90'ları ev kartı: dantel örtü, tüplü TV, vitrinli büfe, halı, duvar saati. Logo, gerçek banknot deseni, portre, okunur yazı yok.",
+ "imza": "⏳ ZAMAN KAPSÜLÜ\nGeçmişin bilmediğin sırları ve \"ya öyle olsaydı\" soruları. Yeni kapsülleri kaçırmamak için abone ol.",
+ "muzik": "lyria_merak",
+ "bitis_sn": 1.3,
+ "beyan": "Görseller yapay zekâ ile üretilmiş 3D animasyondur; seslendirme yapay zekâ ile yapılmıştır.",
+ "uslup": "Warm, playful young male narrator speaking in first person as a time-travelling vlogger talking to his phone camera, native Istanbul Turkish, quick natural pace (about 2.6 words per second), excited and conspiratorial on the first line, clear and amazed on the explanation, comic timing on the last line.",
+ "seri_adi": "Kapsül 1994'te",
+ "tur": "nasil_calisirdi",
+ "iskelet": "f — nasıl çalışırdı (önceki yayın sırası: ZK1 a, ZK6 f, ZK7 c; ZK8 f, ZK7'den farklı tür)",
+ "baslik": "Teyp kaseti neden yerdi? 📼",
+ "kanca": [
+  "SUÇLU",
+  "BAŞKA!"
+ ],
+ "kanca_punto": 150,
+ "aciklama": "Kapsül 1994'te 📼 Kaseti yiyen aslında teyp değil, içindeki iki küçük makaraydı.\nÖnceki kapsül: Fotoğraf makinesinin kapağını açarsan? 📷\nSenin hangi kasetin teybe yem oldu? Yorumlara yaz 👇",
+ "sabit_yorum": "Kaseti kalemle sarmayı bilen arkadaşını etiketle 👇",
+ "etiketler": [
+  "teyp",
+  "kaset",
+  "kasetçalar",
+  "teyp kaseti yedi",
+  "nostalji",
+  "90lar",
+  "nasıl çalışır",
+  "zaman kapsülü"
+ ],
+ "kapsam": "Tek mekanizma: kasetçalarda bandı sabit hızla çeken ince metal mil (capstan) ve bandı ona bastıran lastik makara (pinch roller); sarma makarası bandı toplayamazsa (aşınmış kayış/kavrama) ya da lastik kirli/yapışkan olursa çıkan bant mile ve lastiğe dolanır, kırışır. Kırışan bant çalınca ses titrer. Marka, model, tamir tavsiyesi yok. Kapsül uzman değil, 1994'teki meraklı vlogcu (birinci ağız).",
+ "ilk_kare": "Kapsül (1994, Türk salonu) kameraya dönük, teybin kapağı açık, içinden kaset bandı spagetti gibi fışkırmış; Kapsül bir elinde kalemle bandı tutuyor, öfkeli-şaşkın yüz; teyp ve bant yakın planda büyük ve net (yazısız, markasız). Kapak SUÇLU / BAŞKA!",
+ "kaynaklar": [
+  "Compact Cassette (Wikipedia): https://en.wikipedia.org/wiki/Compact_Cassette",
+  "Capstan (tape drive) (Wikipedia): https://en.wikipedia.org/wiki/Capstan_(tape_drive)"
+ ],
+ "sahneler": [
+  {
+   "ad": "Kanca",
+   "cumleler": [
+    {
+     "yazi": "Teyp kaseti yediğinde suçlu aslında içindeki iki küçük makaraydı.",
+     "dayanak": "Capstan/pinch roller: bant mil ile lastik makara arasında sıkışarak çekilir; lastik/sarma arızası bant yemenin bilinen nedeni",
+     "sahne": "s1: Kapsül kameraya dönük, teypten fışkıran bant, kalem, öfkeli-şaşkın",
+     "sonra_bekle": 0.3,
+     "sfx": []
+    }
+   ]
+  },
+  {
+   "ad": "Mekanizma",
+   "cumleler": [
+    {
+     "yazi": "Bant, sabit dönen ince bir milin önünden bu lastikle sıkıştırılıp çekilirdi.",
+     "dayanak": "Capstan (tape drive): capstan + pinch roller bandı sabit hızla çeker",
+     "sahne": "s2: makro, teybin içi: dönen metal mil ve siyah lastik makara arasında akan kahverengi bant",
+     "sonra_bekle": 0.3,
+     "sfx": []
+    }
+   ]
+  },
+  {
+   "ad": "Sorun",
+   "cumleler": [
+    {
+     "yazi": "Yıl doksan dört; sarma makarası yorulunca çıkan bandı toplayamazdı.",
+     "dayanak": "Sarma (take-up) makarası kayış/kavrama aşınınca bandı sarmaz; çıkan bant birikir",
+     "sahne": "s3: Kapsül teybe eğilmiş, kaset camından duran makarayı gösteriyor, kaşları çatık",
+     "sonra_bekle": 0.3,
+     "sfx": []
+    }
+   ]
+  },
+  {
+   "ad": "Dolanma",
+   "cumleler": [
+    {
+     "yazi": "Toplanamayan bant da mile ve lastiğe dolanıp teybin içinde kalırdı.",
+     "dayanak": "Bant milin/lastiğin etrafına sarılır, kırışır (tape eating)",
+     "sahne": "s4: makro, bant milin ve lastiğin etrafına dolanmış, kırış kırış",
+     "sonra_bekle": 0.3,
+     "sfx": []
+    }
+   ]
+  },
+  {
+   "ad": "Kurtarma",
+   "cumleler": [
+    {
+     "yazi": "Kaseti kurtarmak için bandı dikkatle çıkarıp kalemle geri sarardın.",
+     "dayanak": "Kültürel anlatı: kalemle kaset sarma",
+     "sahne": "s5: Kapsül kaseti kaleme takmış, dili dışarıda, dikkatle geri sarıyor",
+     "sonra_bekle": 0.3,
+     "sfx": []
+    }
+   ]
+  },
+  {
+   "ad": "Son",
+   "cumleler": [
+    {
+     "yazi": "Benim en sevdiğim şarkının nakaratı o günden beri hep biraz titrek.",
+     "dayanak": "Kırışmış bant çalınca ses dalgalanır (wow/flutter); kişisel anı",
+     "sahne": "s6: Kapsül kulaklıkla dinliyor, hüzünlü-komik gülümseme, omuz silkme",
+     "sonra_bekle": 0.3,
+     "sfx": []
+    }
+   ]
+  }
+ ]
+}
