@@ -507,14 +507,15 @@ class Sahne:
                 satirlar_k = kir(f)
             renkler = [(255, 255, 255), (255, 214, 64), (255, 72, 56), (255, 255, 255)]
             katlar = [yazi_katmani([x], f, renkler[i % 4], 12) for i, x in enumerate(satirlar_k)]
-            yuk = sum(k.height for k in katlar) - 34 * (len(katlar) - 1) + 60
+            UST = 70  # 8 Ara (ZK7 kalite kontrol): bant ekranın en üstünden başlasın; açılış vuruşunda üstte açık şerit kalıyordu
+            yuk = sum(k.height for k in katlar) - 34 * (len(katlar) - 1) + 60 + UST
             self.kanca = Image.new("RGBA", (G, yuk), (0, 0, 0, 0))
             # okunurluk için üstten aşağı kararan yumuşak bant
             bant = Image.new("L", (1, yuk))
             for yy in range(yuk):
                 bant.putpixel((0, yy), int(150 * (1 - yy / yuk) ** 0.8))
             self.kanca.paste(Image.new("RGBA", (G, yuk), (0, 0, 0, 255)), (0, 0), bant.resize((G, yuk)))
-            y = 20
+            y = 20 + UST
             for k in katlar:
                 self.kanca.alpha_composite(k, ((G - k.width) // 2, y))
                 y += k.height - 34
@@ -596,7 +597,7 @@ class Sahne:
             kanca_oran = 1.0 if t < KANCA_SURE else max(1.0 - (t - KANCA_SURE) / 0.3, 0.0)
             if kanca_oran > 0:
                 kat = soluk(self.kanca, kanca_oran) if kanca_oran < 1 else self.kanca
-                kare.paste(kat, (0, 70), kat)
+                kare.paste(kat, (0, 0), kat)
         if self.ust is not None and kanca_oran < 1:
             kat = soluk(self.ust, 1 - kanca_oran) if kanca_oran > 0 else self.ust
             kare.paste(kat, (0, 130), kat)
