@@ -8,7 +8,7 @@
      "klip": "s1a",
      "kt": [
       0.0,
-      1.1
+      1.8
      ],
      "kz": 1.1,
      "kx": 0.5,
@@ -36,8 +36,8 @@
      "gorsel": "s2a",
      "klip": "s2a",
      "kt": [
-      0.2,
-      2.4
+      1.0,
+      2.6
      ]
     },
     {
@@ -63,8 +63,8 @@
      "gorsel": "s3a",
      "klip": "s3a",
      "kt": [
-      0.2,
-      2.4
+      2.4,
+      4.9
      ],
      "kz": 1.0,
      "kx": 0.5,
@@ -79,8 +79,8 @@
      ],
      "b": [
       0.5,
-      0.48,
-      0.62
+      0.5,
+      0.9
      ]
     }
    ],
@@ -94,20 +94,20 @@
      "klip": "s4a",
      "kt": [
       0.2,
-      2.4
+      1.8
      ]
     },
     {
      "gorsel": "s4b",
      "a": [
       0.5,
-      0.5,
-      1.0
+      0.0,
+      0.8
      ],
      "b": [
       0.5,
-      0.48,
-      0.62
+      0.0,
+      0.7
      ]
     }
    ],
@@ -121,7 +121,7 @@
      "klip": "s5a",
      "kt": [
       0.2,
-      2.4
+      2.1
      ]
     },
     {
@@ -133,8 +133,8 @@
      ],
      "b": [
       0.5,
-      0.48,
-      0.62
+      0.3,
+      0.8
      ]
     }
    ],
@@ -147,21 +147,21 @@
      "gorsel": "s6a",
      "klip": "s6a",
      "kt": [
-      0.2,
-      2.4
+      0.9,
+      2.6
      ]
     },
     {
      "gorsel": "s6b",
      "a": [
-      0.5,
-      0.5,
-      1.0
+      0.3,
+      0.57,
+      0.8
      ],
      "b": [
-      0.5,
-      0.48,
-      0.62
+      0.3,
+      0.6,
+      0.7
      ]
     }
    ],
@@ -175,7 +175,7 @@
      "klip": "s7a",
      "kt": [
       0.2,
-      2.2
+      2.0
      ],
      "kz": 1.2,
      "kx": 0.5,
@@ -198,5 +198,5 @@
    "kesme": true
   }
  ],
- "not": "08.12.2026 22:30: 14 çekim (7 cümle × 2). Klip 7 dosya; durağan a/b çekimler yavaş yakınlaşma. c7 b = s7b döngü karesi (s1a kadrajı, Karamel sakın). kt/kz/kx/ky/a/b TAHMİN: kare taramasından sonra kesinleşir; c1a şok anı 1. saniyede, kt başı gerekirse ileri. İlk çekim gözleri y≥0,32. Etiketler (grafik) senaryo.json'da, kelime zamanına bağlanacak (gecikme = kelime başı − 0,2); c2'de KAÇABİLİR y 0,14, c3'te KULAK ÇINLAMASI makro kulakta yüze binmez."
+ "not": "08.12.2026 22:30: 14 çekim (7 cümle × 2). Klip 7 dosya; durağan a/b çekimler yavaş yakınlaşma. c7 b = s7b döngü karesi (s1a kadrajı, Karamel sakın). kt/kz/kx/ky/a/b TAHMİN: kare taramasından sonra kesinleşir; c1a şok anı 1. saniyede, kt başı gerekirse ileri. İlk çekim gözleri y≥0,32. Etiketler (grafik) senaryo.json'da, kelime zamanına bağlanacak (gecikme = kelime başı − 0,2); c2'de KAÇABİLİR y 0,14, c3'te KULAK ÇINLAMASI makro kulakta yüze binmez. | 08.12.2026 23:17: kt kelime zamanı ve klip taramasına göre (alt çekim = cümlenin yarısı): s1a 0–1,8 (irkilme+fişek ışığı 1,2), s2a 1,0–2,6 (fırlama), s3a 2,4–4,9 (halkalar belirgin), s6a 0,9–2,6 (köşeye yürüyüş). Grafik gecikme = anahtar kelime başı − 0,2; c7 havlama söz bittikten sonra (3,25). | 08.12.2026 23:21: son kontrol kadraj KALDI → s4b kadraj üstte sabit (b [0.5,0.0,0.85], göz ≈%29); s6b tasma+el yakın planı, yarım baş tamamen dışarıda (göz ≈−%25). | 08.12.2026 23:25: göz kontrolü — s3b, s5b yakınlaşması Necmi'nin başını kesiyordu → b [0.5,0.3,0.8]. | 08.12.2026 23:33: KK önerileri — s4b daha yakın üst sabit (baş aşağı iner), s3b köpek alttan kesilmesin (b 0.9), s6b künye ve tasma görünsün (sol, baş dışarıda)."
 }

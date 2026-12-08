@@ -52,10 +52,16 @@
      "sahne": "a çekim: İLK KARE: aydınlık gök mavisi stüdyo, geniş kadraj: arkada pencerede renkli fişek patlıyor, Karamel kapıya doğru irkilip dönmüş (kulaklar hafif geride, kısa), Necmi tasmayı sıkı tutmuş, kapı aralık değil kapalı; kan, yaralanma yok. Kapak YILBAŞI / KÂBUSU?. Klip istemi: sudden fast motion in the first second (a firework flashes in the window and the dog flinches toward the man). | b çekim: Necmi eğilip Karamel'i nazikçe tutar, Karamel ona yaslanır, rahatlar.",
      "sfx": [
       {
-       "ad": "freesound/vurus_stinger.mp3",
+       "ad": "freesound/fisek_roket.mp3",
        "t": 0.0,
        "db": -16,
-       "sure": 0.5
+       "sure": 1.0
+      },
+      {
+       "ad": "freesound/fisek_islik_patlama.mp3",
+       "t": 2.25,
+       "db": -18,
+       "sure": 1.6
       }
      ]
     },
@@ -69,30 +75,30 @@
       "renk": "kirmizi",
       "y": 0.14,
       "olcek": 0.85,
-      "sure": 1.2,
-      "gecikme": 0.6
+      "sure": 1.9,
+      "gecikme": 0.52
      },
      "sfx": [
       {
        "ad": "freesound/kacis.mp3",
-       "t": 0.5,
+       "t": 0.55,
        "db": -20,
        "sure": 0.5
       }
      ]
     },
     {
-     "yazi": "Dur, bitmedi: fişek köpeğin kulağında çınlamaya, hatta işitme kaybına yol açabilir.",
-     "kelime": 11,
-     "dayanak": "RSPCA pets sayfası (AÇILDI 08.12.2026, kaynaklar/rspca_fireworks_pets.txt): 'Dogs can also suffer from tinnitus, hearing loss and long-term hearing damage caused by fireworks.' 'yol açabilir' çekinceli. | 08.12.2026 22:25 bilgi kontrolü tur 1 RET: 'dört kat uzaktan' sayısı tek kurumda, ikinci kaynakla doğrulanamadı → çıkarıldı (baykuş dersi); öneri B uygulandı, alıntı patron tarafından yerel metinde doğrulandı.",
+     "yazi": "Dur, bitmedi: fişek kulakta çınlamaya, hatta işitme kaybına yol açabilir.",
+     "kelime": 10,
+     "dayanak": "RSPCA pets sayfası (AÇILDI 08.12.2026, kaynaklar/rspca_fireworks_pets.txt): 'Dogs can also suffer from tinnitus, hearing loss and long-term hearing damage caused by fireworks.' 'yol açabilir' çekinceli. | 08.12.2026 22:25 bilgi kontrolü tur 1 RET: 'dört kat uzaktan' sayısı tek kurumda, ikinci kaynakla doğrulanamadı → çıkarıldı (baykuş dersi); öneri B uygulandı, alıntı patron tarafından yerel metinde doğrulandı. | 08.12.2026 23:33 metin editörü RET (11 kelime > 10): 'köpeğin kulağında' → 'kulakta' (bağlam köpek; RSPCA 'Dogs can also suffer from tinnitus, hearing loss').",
      "sahne": "a çekim: Karamel'in kulağı makro yakın plan (3D eğitim modeli tarzı yazısız, düz arka plan), ses dalgası halkaları kulağa dolar; durağan görsel + yavaş yakınlaşma. Macro close-up, shallow depth of field, soft studio key light, hyper-realistic 3D render. | b çekim: Necmi kulaklarını kapatıp gülümseyerek şaşkın, Karamel dikkatle yan bakar. | 08.12.2026 22:25: çekim makro kulak planı (Karamel'in kulağı yakın, pencerede uzak fişek ışığı); acı/yara yok.",
      "grafik": {
       "metin": "KULAK ÇINLAMASI",
       "renk": "sari",
       "y": 0.14,
       "olcek": 0.85,
-      "sure": 1.8,
-      "gecikme": 1.3
+      "sure": 1.1,
+      "gecikme": 1.25
      },
      "sfx": [
       {
@@ -111,16 +117,16 @@
      "grafik": {
       "metin": "GÜN IŞIĞINDA YÜRÜYÜŞ",
       "renk": "yesil",
-      "y": 0.14,
+      "y": 0.11,
       "olcek": 0.85,
-      "sure": 1.8,
-      "gecikme": 0.5,
+      "sure": 1.6,
+      "gecikme": 1.0,
       "isaret": "onay"
      },
      "sfx": [
       {
        "ad": "freesound/ding.mp3",
-       "t": 0.2,
+       "t": 1.0,
        "db": -24,
        "sure": 0.25
       }
@@ -136,13 +142,13 @@
       "renk": "sari",
       "y": 0.14,
       "olcek": 0.85,
-      "sure": 1.4,
-      "gecikme": 0.5
+      "sure": 1.6,
+      "gecikme": 0.05
      },
      "sfx": [
       {
        "ad": "freesound/kilit_acma.mp3",
-       "t": 1.9,
+       "t": 1.85,
        "db": -22,
        "sure": 0.4
       }
@@ -158,14 +164,14 @@
       "renk": "yesil",
       "y": 0.14,
       "olcek": 0.85,
-      "sure": 1.6,
-      "gecikme": 0.5,
+      "sure": 2.5,
+      "gecikme": 0.7,
       "isaret": "onay"
      },
      "sfx": [
       {
        "ad": "freesound/plop.mp3",
-       "t": 0.3,
+       "t": 0.4,
        "db": -22,
        "sure": 0.25
       }
@@ -178,10 +184,10 @@
      "sahne": "a çekim: Necmi battaniyede oturur, Karamel köşesinde kıvrılmış, kulakları rahat; dışarıda perde arkasında fişek ışığı. | b çekim: SON POZ: Karamel başını yana yatırıp kısa havlar (imza), pencere-fişek ışığı ilk kare kadrajına geri (döngü).",
      "sfx": [
       {
-       "ad": "freesound/havlama_kucuk.mp3",
-       "t": 1.8,
-       "db": -20,
-       "sure": 0.4
+       "ad": "freesound/havlama.mp3",
+       "t": 2.75,
+       "db": -18,
+       "sure": 1.1
       }
      ]
     }

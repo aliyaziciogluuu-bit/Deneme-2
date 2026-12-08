@@ -398,3 +398,11 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - 08.12.2026 17:11 (z14 KK): Efekt `t` değeri cümle wav başına göredir ve wav başında 0,2–0,3 sn boşluk olabilir; efekti kelime bitişinden sonraya (cümle sonu boşluğuna) koy.
 - 08.12.2026 17:11 (z14 puan 79→83,5): Puan 80 altında kalırsa önce denetçilerin bedava "9 için" maddeleri uygulanır (tek cümle, kapak, efekt zamanı), yalnız ilgili denetçiler yeniden puanlar.
 - 08.12.2026 20:26 (kanal sahibi): Kertenkele uzun videosunun (7.754 izlenme, ort. 3 dk 16 sn) rakamları REKLAM kaynaklı. Organik karşılaştırmada ölçüt olarak kullanılmaz; uzun videolarda organik ölçüt sağır yılan (≈1.700, ort. 46 sn) ve kırlangıç (419).
+
+## z15 yılbaşı fişeği (08.12.2026 23:39)
+- Taslakta her cümlenin kelime sayısını seslendirmeden önce say; ara kancalı cümle 10 kelimeyi geçmesin (c3 11 kelime → metin editörü RET).
+- Kelime sınırı için tür adı atılırsa aynı karedeki görsel/yazı türü taşısın (c3 "kulakta": makro köpek kulağı + KULAK ÇINLAMASI).
+- Grafik gecikmesi = Whisper kelime başı (Whisper başları ~0,2 sn erken verir; "−0,2" ekleme). Grafik, insan başının yazı bandına girdiği alt çekime taşmasın (sure'yu alt çekim sınırında bitir).
+- Kadraj: üstte sabit kırpmada (cy küçük) yakınlaşmak başı AŞAĞI indirir; yarım baş HATA'sında ya göz %22 altına ya da baş tamamen dışarı (−%10) alınır.
+- Kısa SFX (havlama_kucuk 0,22 sn) duyulmuyor: söz bittikten sonra havlama.mp3 (#630648, havlama 0,7 sn'de) -18 dB. Söz altındaki -24 dB efekt duyulmaz; patlamayı cümle sonuna koy (sonraki cümleye köprü).
+- faster_whisper'a dosya yolu verme (av sürüm hatası: metadata_errors); ffmpeg s16le 16 kHz → numpy dizisi.
