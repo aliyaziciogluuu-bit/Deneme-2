@@ -297,3 +297,18 @@ Başlamadan: İçerikler → süzgeç "Planlandı" listesinin ekran görüntüs�
 3) RAPOR: "Planlandı: 18 Ara 2026 18:00" görünen ekran görüntüsü + 18 Ara'daki toplam yayın listesi + Sakın! listesinin içeriği.
 Sabit yorum yayın günü (18 Ara 18:00 sonrası) eklenecek: İndirilenler\mikrodalga-su_sabit_yorum.txt.
 ```
+
+## ON DÖRDÜNCÜ KOMUT (08.12.2026 17:11 — z14 yara yalatma yükleme + planlama; kanal sahibi onayı 08.12.2026 "23 Ara Çar 18:00")
+```
+YouTube Studio (masaüstü), kanal: Avludaki Komşular. Saatler İstanbul saati.
+YASAKLAR: video silme yok, yeniden yükleme yok (yalnız aşağıdaki 1 YENİ yükleme), hiçbir videoda "Şimdi yayınla" yok, planlı videoyu "Herkese açık"a çevirme yok, başka videoların tarihine dokunma.
+Başlamadan: İçerikler → süzgeç "Planlandı" listesinin ekran görüntüsünü al (23 Ara görünsün). Beklenen 23 Ara: 12:00 çıyan Shorts + 19:00 3D seri-2 Shorts. 18:00'de başka video varsa YÜKLEMEYİ PLANLAMA, raporla.
+
+1) YÜKLE: dosya İndirilenler\yara-yalatma.mp4; başlık/açıklama/etiketler İndirilenler\yara-yalatma_yukleme.txt (BAŞLIK, AÇIKLAMA, ETİKETLER; SABİT YORUM bölümünü açıklamaya KOYMA).
+   Kitle: "Hayır, çocuklar için yapılmadı". Değiştirilmiş/sentetik içerik: EVET. Küçük resim seçeneği çıkarsa İndirilenler\yara-yalatma_kapak.jpg.
+   Görünürlük → Planla → 23 Ara 2026 18:00.
+   Başlık: "Köpek Yaranı Yalarsa Ne Olur? 😬"
+2) LİSTE: "Sakın! – Yapma, Önce İzle" listesine EKLEME (bu video Sakın serisi değil).
+3) RAPOR: "Planlandı: 23 Ara 2026 18:00" görünen ekran görüntüsü + 23 Ara'daki toplam yayın listesi.
+Sabit yorum yayın günü (23 Ara 18:00 sonrası) eklenecek: İndirilenler\yara-yalatma_sabit_yorum.txt.
+```

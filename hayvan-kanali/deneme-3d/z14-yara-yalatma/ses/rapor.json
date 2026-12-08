@@ -14,11 +14,12 @@
   "uygun": true
  },
  "002": {
-  "yazi": "Çoğu insan hastalanmaz; benzerleri insan ağzında da bulunabilir.",
-  "duyulan": "Çoğu insan hastalanmaz, benzerleri insan ağzında da bulunabilir.",
+  "yazi": "Çoğu insan hastalanmaz; ama risk gerçek.",
+  "duyulan": "Çoğu insan hastalanmaz. Ama risk gerçek.",
   "hata": 0,
-  "sure": 3.44,
-  "uygun": true
+  "sure": 2.56,
+  "uygun": true,
+  "tek_basina": true
  },
  "003": {
   "yazi": "Asıl sorun şu: bakteri açık yaradan içeri geçebilir.",
