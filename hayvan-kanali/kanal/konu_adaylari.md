@@ -110,3 +110,6 @@ Kalıp: beden + herkesin yaptığı küçük hareket + "sakın yapma" (hapşır�
 
 ## 08.12.2026 15:44 – z14 seçimi
 - z14: **Köpeğine yaranı yalatma** (3 Aralık ikinci tarama 1. sıra, puan 32; CDC Capnocytophaga). Gerekçe: kedi/köpek payı (son 4 video insan bedeni/ev), Karamel doğal olarak sahnede, iskelet mit çürütme (21 Ara sivilce uyarısından sonra çeşitlilik). Kanal sahibi "z14'e başla" dedi; senaryo senaristte.
+
+## 08.12.2026 22:18 – z15 seçimi
+- z15: **Yılbaşı fişeği ve köpek** (3 Ara tarama 13. sıra; mevsim). Kanal sahibi seçti. İskelet: iyi sonuç (doğru yapınca ne olur) — z13 uyarı, z12 süreç, z9 uyarı, z14 süreç sonrası. Yayın hedefi 28–30 Ara (31 Ara öncesi).
