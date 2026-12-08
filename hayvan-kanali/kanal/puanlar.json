@@ -465,6 +465,44 @@
      "sonuc": "TESLİM"
     }
    ]
+  },
+  "deneme-3d/z15-yilbasi-fisek-kopek": {
+   "turlar": [
+    {
+     "tur": 1,
+     "tarih": "2026-12-08",
+     "puan": {
+      "dogruluk": 9.0,
+      "guvenlik": 9.0,
+      "kanca": 8.0,
+      "anlatim": 7.0,
+      "baslik": 8.0,
+      "shorts": 8.0,
+      "ses": 8.0,
+      "gorsel": 7.0,
+      "teknik": 8.0
+     },
+     "toplam": 81.0,
+     "sonuc": "TESLİM"
+    },
+    {
+     "tur": 2,
+     "tarih": "2026-12-08",
+     "puan": {
+      "dogruluk": 9.0,
+      "guvenlik": 9.0,
+      "kanca": 9.0,
+      "anlatim": 9.0,
+      "baslik": 8.0,
+      "shorts": 8.0,
+      "ses": 8.0,
+      "gorsel": 7.0,
+      "teknik": 8.0
+     },
+     "toplam": 85.0,
+     "sonuc": "TESLİM (çok iyi)"
+    }
+   ]
   }
  }
 }
