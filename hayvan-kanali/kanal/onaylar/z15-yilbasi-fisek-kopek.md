@@ -3,6 +3,6 @@
 - 08.12.2026 22:26 bilgi kontrolü tur 2: **ONAY** (doğruluk 9, güvenlik 9). Tek kurum (RSPCA) notu; görsel harcaması için kanal sahibi onayı istenecek.
 - 08.12.2026 22:34 görseller üretildi (14), seslendirme 7/7 uygun (fark 2, yönetmen/istemsiz kontrol bekliyor). Görsel denetçiye gönderildi.
 - 08.12.2026 22:41 görsel denetçi tur 1: RET (s1a ilk kare kapısı, s3a kulak tipi, s7b tasma/döngü); 11 KABUL. Üçü düzeltilmiş istemle yeniden üretildi; c1 'hazırlarsam' ve c6 'oyuncaklığı' yeniden seslendirildi (istemsiz large-v3: hazırlarsan 1,00, oyuncaklı 1,00). Tur 2'ye gönderildi.
-- 08.12.2026 23:22 (geç kayıt) görsel denetçi tur 2: KABUL (s1a, s3a, s7b); 14/14 görsel hazır.
+- 08.12.2026 23:17 (geç kayıt) görsel denetçi tur 2: KABUL (s1a, s3a, s7b); 14/14 görsel hazır.
 - 08.12.2026 23:14 görsel denetçi klip taraması: ONAY, 7/7 klip KABUL (0,3 sn şerit, şüpheli aralıklar 0,1–0,2 sn büyütüldü); panik/acı, yazı, morf yok.
-- 08.12.2026 23:22 kt aralıkları, grafik gecikmeleri (kelime başı − 0,2) ve SFX (c1 fisek_roket + fisek_islik_patlama) ayarlandı; hat uret → efekt_ekle → son_kontrol başlatıldı.
+- 08.12.2026 23:17 kt aralıkları, grafik gecikmeleri (kelime başı − 0,2) ve SFX (c1 fisek_roket + fisek_islik_patlama) ayarlandı; hat uret → efekt_ekle → son_kontrol başlatıldı.
