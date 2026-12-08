@@ -88,3 +88,6 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 
 ## em4 kombi basıncı TESLİM (8 Ara)
 - videolar/em4-kombi-basinc/em4_kombi_basinc.mp4 (27,4 sn). Görsel KABUL (3. tur), kalite ONAY, bilgi + metin ONAY. Kombi modeli: araclar/blender/kombi_sahne.py (k1–k7) → uzun video ve sonraki 2 Shorts bu modelle (22 Ara hedefi: uzun video + 3 Shorts).
+
+## Yayın takvimi önerisi (8 Ara 11:21, kanal sahibine sunuldu; uygulama kanal sahibinde, Studio'da "Planla")
+- Per 11 Ara 18:45 em1 termos · Per 11 Ara 20:15 em2 su ısıtıcı · Cum 12 Ara 19:10 em3 çift cam · Paz 14 Ara 11:40 em4 kombi basıncı · 22 Ara kombi uzun video + Shorts · sonra Salı/Cuma akşamı Shorts, 2 haftada 1 uzun.
