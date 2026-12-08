@@ -108,3 +108,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 08.12.2026 15:59 z14: s3a 3. deneme ≈ 0,15 $ (s7b ücretsiz kırpıldı).
 - 08.12.2026 16:02 z14: Kling 7 klip ≈ 2,45 $.
 - 08.12.2026 17:11 z14 seslendirme düzeltmeleri ≈ 0,05 $. **z14 toplam ≈ 5,35 $; kalan ≈ 49 $.**
+- 08.12.2026 22:08 karakter sayfaları (Karamel + Necmi, nano-banana-pro 2K) ≈ 0,30 $. Kalan ≈ 48,7 $.
