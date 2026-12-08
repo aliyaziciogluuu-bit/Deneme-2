@@ -11,7 +11,7 @@
  "glitch": false,
  "sahneler": [
   {
-   "ad": "Kanca",
+   "ad": "Giriş",
    "cumleler": [
     {
      "yazi": "Sabah kombinin göstergesine baktın, ibre aşağıda.",
@@ -517,7 +517,7 @@
   "konum": "sag"
  },
  "iskelet": "a — süreç (uzun video): kanca (gündelik an) → harita → ısıtma yolu → sıcak su → yoğuşma → basınç → üç sorun (neden, tamir yok) → tasarruf (çekinceli, rakamsız) → güvenlik → kapanış. Aynı kombi modeli (kombi_sahne.py).",
- "aciklama": "Kombi nasıl çalışır? Duvardaki beyaz kutunun 3D kesitini aldık ve suyun yolunu baştan sona izledik. 🔥\nÖnceki video: Kombi basıncı neden düşer?\n\nBu videoda: termostat ısı isteyince ne olur, alev nasıl yanar ve neden söner, su peteklere nasıl gider, sıcak su nasıl ısınır, yoğuşmalı kombi ne yapar, basıncı kim dengeler; petek üstünün soğuk kalması, basınç düşmesi ve soğukta kombinin durması gibi tanıdık sorunların nedenleri; kaynaklı tasarruf ipuçları ve güvenlik.\n\nKombinin içini açma; arıza ve basınç sorunlarında yetkili servise danış, ayarlar için cihazının kılavuzuna bak.\nKarbonmonoksit renksiz ve kokusuzdur: evde dedektör bulundur, kombine düzenli yetkili servis bakımı yaptır. Şüphede cihazı kullanma, dışarı çık, yardım iste.\n\nBÖLÜMLER (seslendirmeden sonra zaman damgaları eklenecek)\n\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇\n",
+ "aciklama": "Kombi nasıl çalışır? Duvardaki beyaz kutunun 3D kesitini aldık ve suyun yolunu baştan sona izledik. 🔥\nÖnceki video: Kombi basıncı neden düşer?\n\nBu videoda: termostat ısı isteyince ne olur, alev nasıl yanar ve neden söner, su peteklere nasıl gider, sıcak su nasıl ısınır, yoğuşmalı kombi ne yapar, basıncı kim dengeler; petek üstünün soğuk kalması, basınç düşmesi ve soğukta kombinin durması gibi tanıdık sorunların nedenleri; kaynaklı tasarruf ipuçları ve güvenlik.\n\nKombinin içini açma; arıza ve basınç sorunlarında yetkili servise danış, ayarlar için cihazının kılavuzuna bak.\nKarbonmonoksit renksiz ve kokusuzdur: evde dedektör bulundur, kombine düzenli yetkili servis bakımı yaptır. Şüphede cihazı kullanma, dışarı çık, yardım iste.\n\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇\n",
  "sabit_yorum": "Senin kombin en çok hangi sorunu çıkarıyor? 👇",
  "etiketler": [
   "kombi nasıl çalışır",
