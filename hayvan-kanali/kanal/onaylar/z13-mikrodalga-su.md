@@ -15,3 +15,4 @@
 - 08.12.2026 13:04 kalite kontrol tur 2: **ONAY** (ses 8, görsel 8, teknik 9). Etiketler sözün üstünde (AŞIRI ISINMIŞ 5,2–6,5 / KABARCIK YOK 12,0–13,8 / PLASTİK KAŞIK 15,9–17,2), efektler kelime dışında. Küçük not: KABARCIK YOK saç tepesine hafif değiyor.
 - 08.12.2026 13:04 puan tur 1: **82,5** (doğruluk 9, güvenlik 9, kanca 8, anlatım 8, başlık 7, shorts 8, ses 8, görsel 8, teknik 9) → TESLİM. "Ayazda Demir Direği Sakın Yalama!" yayımlanmış (Windsor 2–8 Ara: 1.563 izlenme), sıradaki merak satırı geçerli.
 - 08.12.2026 13:04 teslim: teslim/z13-mikrodalga-su (mikrodalga-su.mp4, yukleme.txt, sabit_yorum.txt, kapak.jpg 0,3 sn + mikrodalga-su_ önekli kopyalar), cmp TAMAM.
+- 08.12.2026 13:16 tarih kararı (kanal sahibi): 18 Ara Cum 18:00; pc_komutu.md ON ÜÇÜNCÜ KOMUT yazıldı.

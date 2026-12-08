@@ -282,3 +282,18 @@ Başlamadan: İçerikler → süzgeç "Planlandı" listesinin ekran görüntüs�
 4) RAPOR: "Planlandı: 19 Ara 2026 20:00" görünen ekran görüntüsü + 19 Ara'daki toplam yayın listesi.
 Sabit yorum yayın günü (19 Ara 20:00 sonrası) eklenecek: İndirilenler\horoz-sagir_sabit_yorum.txt.
 ```
+
+## ON ÜÇÜNCÜ KOMUT (08.12.2026 13:16 — z13 mikrodalga su yükleme + planlama + Sakın! listesi; kanal sahibi onayı 08.12.2026 "18 Ara Cuma 18:00")
+```
+YouTube Studio (masaüstü), kanal: Avludaki Komşular. Saatler İstanbul saati.
+YASAKLAR: video silme yok, yeniden yükleme yok (yalnız aşağıdaki 1 YENİ yükleme), hiçbir videoda "Şimdi yayınla" yok, planlı videoyu "Herkese açık"a çevirme yok, başka videoların tarihine dokunma.
+Başlamadan: İçerikler → süzgeç "Planlandı" listesinin ekran görüntüsünü al (18 Ara görünsün). Beklenen 18 Ara: 12:00 bahçe yılanı Shorts + 16:00 "Tavuk Dinozorların Soyundan Geliyor!". 18:00'de başka video varsa YÜKLEMEYİ PLANLAMA, raporla.
+
+1) YÜKLE: dosya İndirilenler\mikrodalga-su.mp4; başlık/açıklama/etiketler İndirilenler\mikrodalga-su_yukleme.txt (BAŞLIK, AÇIKLAMA, ETİKETLER; SABİT YORUM bölümünü açıklamaya KOYMA).
+   Kitle: "Hayır, çocuklar için yapılmadı". Değiştirilmiş/sentetik içerik: EVET. Küçük resim seçeneği çıkarsa İndirilenler\mikrodalga-su_kapak.jpg.
+   Görünürlük → Planla → 18 Ara 2026 18:00.
+   Başlık: "Suyu Mikrodalgada Sakın Fazla Isıtma! 😨"
+2) LİSTE: Videoyu "Sakın! – Yapma, Önce İzle" listesine ekle (liste ON BİRİNCİ KOMUT'la açılmadıysa önce o komutu uygula).
+3) RAPOR: "Planlandı: 18 Ara 2026 18:00" görünen ekran görüntüsü + 18 Ara'daki toplam yayın listesi + Sakın! listesinin içeriği.
+Sabit yorum yayın günü (18 Ara 18:00 sonrası) eklenecek: İndirilenler\mikrodalga-su_sabit_yorum.txt.
+```
