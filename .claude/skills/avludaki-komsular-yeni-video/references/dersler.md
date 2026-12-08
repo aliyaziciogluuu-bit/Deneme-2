@@ -397,3 +397,4 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - 08.12.2026 17:11 (z14 görsel denetçi): Sıyrık/bant her görselde çıplak deride olmalı (kumaşta sıyrık RET). Oturan köpekte genital görünürse belden yukarı kırp ya da kuyruk/baş hareketli başka kareye geç.
 - 08.12.2026 17:11 (z14 KK): Efekt `t` değeri cümle wav başına göredir ve wav başında 0,2–0,3 sn boşluk olabilir; efekti kelime bitişinden sonraya (cümle sonu boşluğuna) koy.
 - 08.12.2026 17:11 (z14 puan 79→83,5): Puan 80 altında kalırsa önce denetçilerin bedava "9 için" maddeleri uygulanır (tek cümle, kapak, efekt zamanı), yalnız ilgili denetçiler yeniden puanlar.
+- 08.12.2026 20:26 (kanal sahibi): Kertenkele uzun videosunun (7.754 izlenme, ort. 3 dk 16 sn) rakamları REKLAM kaynaklı. Organik karşılaştırmada ölçüt olarak kullanılmaz; uzun videolarda organik ölçüt sağır yılan (≈1.700, ort. 46 sn) ve kırlangıç (419).
