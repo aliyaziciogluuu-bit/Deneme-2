@@ -6,3 +6,4 @@
 - Tur 2: bilgi kontrol ONAY (9/9), metin editörü ONAY (8/8/8). Küçük öneriler uygulandı (c16 'Amaç…', 'Bazı kombiler', 'buhar o kadar kolay yoğuşur').
 - Yükleme paketi (metin editörü): ONAY. Bölüm adları arama niyetli yapıldı, kapak şeridi 'Alev ve su aynı kutuda', kaynak etiketi düzeltildi, 3 kapak (A/B/C) üretildi.
 - Kalite kontrol: ONAY (ses 8, görsel 8, teknik 9). Bölüm damgaları gerçek başlangıca (aşağı) çekildi.
+- Görsel denetçi tur 1: RET (u3b hava seçilmiyor, u4 dış hava akışı yok, u5b lavabo/su, u6 yoğuşma görünmüyor + açık uç, u6b buz pamuk gibi, k1b yatay kadraj kırpık). Hepsi düzeltildi, yeniden çiziliyor.

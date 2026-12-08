@@ -68,7 +68,7 @@ def boru(ad, noktalar, r, mat):
 
 
 YATAY = W > H   # uzun video (16:9): sahne başına yatay kadraj
-YATAY_KAM = {"k1": ((0.55, -2.7, 1.38), (0.38, -0.1, 1.3), 26), "k1b": ((0.3, -1.2, 1.55), (KX, KY, KZ), 30),
+YATAY_KAM = {"k1": ((0.55, -2.7, 1.38), (0.38, -0.1, 1.3), 26), "k1b": ((0.3, -1.45, 1.58), (KX, KY, KZ + 0.02), 30),
              "k2": ((0.6, -3.1, 1.12), (0.42, -0.05, 1.06), 24), "k6": ((0.6, -2.5, 1.42), (0.3, KY, 1.36), 28)}
 
 
@@ -494,9 +494,9 @@ elif SAHNE in ("u3", "u3b"):   # petek: su girer/çıkar · üstte hava
         for i in range(10):
             x = -0.27 + i * 0.06
             akis(f"pk{i}", [(x, 0, 0.36), (x, 0, 0.07)], 4, 0.01, sicak_m, 0.008)
-        hv = isik_m("hava_p", (0.85, 0.92, 1.0), 0.8)
-        for i in range(60):
-            bpy.ops.mesh.primitive_uv_sphere_add(radius=random.uniform(0.008, 0.018), location=(random.uniform(-0.29, 0.29), random.uniform(-0.02, 0.02), random.uniform(0.42, 0.54)))
+        hv = malzeme("hava_p", (0.35, 0.5, 0.75), puruz=0.2, isik=0.6, isik_renk=(0.3, 0.5, 0.9), alfa=0.9)  # em: beyaz petekte seçilsin
+        for i in range(110):
+            bpy.ops.mesh.primitive_uv_sphere_add(radius=random.uniform(0.01, 0.019), location=(-0.27 + random.randint(0, 9) * 0.06 + random.uniform(-0.01, 0.01), random.uniform(-0.015, 0.015), random.uniform(0.39, 0.51)))
             o = bpy.context.object; o.data.materials.append(hv)
             if ANIM: anahtar(o, "location", [(1, Vector(o.location)), (ANIM, Vector(o.location) + Vector((0, 0, 0.01)))])
     isik((0.6, -1.4, 1.0), (0, 0, 0.3), 70, 1.5, (1.0, 0.88, 0.75)); isik((-0.8, -1.0, 0.5), (0, 0, 0.3), 25, 1.5, (0.5, 0.65, 1.0))
@@ -513,7 +513,9 @@ elif SAHNE == "u4":   # eş merkezli baca kesiti: içte atık gaz dışarı, dı
         mm = o.modifiers.new("kes", "BOOLEAN"); mm.operation = "DIFFERENCE"; mm.object = kes; mm.solver = "EXACT"
     akis("gaz_c", [(-0.25, 0.0, 0.0), (0.65, 0.0, 0.0)], 18, 0.012, isik_m("atik", (0.95, 0.55, 0.25), 2.5), 0.03)
     for zz in (0.058, -0.058):
-        akis(f"hava_g{zz}", [(0.65, 0.0, zz), (-0.25, 0.0, zz)], 12, 0.008, soguk_m, 0.03)
+        akis(f"hava_g{zz}", [(0.65, -0.01, zz), (-0.25, -0.01, zz)], 10, 0.012, isik_m(f"hava_b{zz}", (0.3, 0.7, 1.0), 4.0), 0.02)
+        ok(f"ok_hava{zz}", (0.6, -0.03, zz * 1.0), (0.45, -0.03, zz * 1.0), 0.008, isik_m(f"okh{zz}", (0.3, 0.7, 1.0), 4.0))
+    ok("ok_gaz", (0.45, -0.03, 0.0), (0.6, -0.03, 0.0), 0.01, isik_m("okg", (1.0, 0.55, 0.2), 4.0))
     piv_f = bpy.data.objects.new("fan_p", None); sc.collection.objects.link(piv_f); piv_f.location = (-0.3, 0, 0)
     for i in range(6):
         kp_ = kutu(f"kanat_f{i}", (0, 0, 0.04), (0.006, 0.03, 0.07), celik); kp_.parent = piv_f; kp_.rotation_euler = (0, 0, 0)
@@ -533,43 +535,61 @@ elif SAHNE in ("u5", "u5b"):   # plakalı eşanjör kesiti · musluktan sıcak s
         kamera((0.62, -0.18, 0.12), (0.0, 0.0, 0.0), 40, 8.0)
     else:
         kutu("lavabo", (0, 0.02, -0.12), (0.5, 0.35, 0.06), beyaz, 0.02)
+        bpy.ops.mesh.primitive_uv_sphere_add(radius=0.15, location=(0, -0.02, -0.09)); can = bpy.context.object; can.scale = (1, 0.8, 0.45)
+        m_ = bpy.data.objects["lavabo"].modifiers.new("canak", "BOOLEAN"); m_.operation = "DIFFERENCE"; m_.object = can; m_.solver = "EXACT"; can.hide_render = True
+        silindir("gider", (0, -0.02, -0.155), 0.018, 0.004, malzeme("krom_g", (0.85, 0.85, 0.88), metal=1.0, puruz=0.15))
         krom = malzeme("krom", (0.9, 0.9, 0.92), metal=1.0, puruz=0.1)
         silindir("batarya", (0, 0.12, 0.0), 0.022, 0.22, krom); boru("agiz", [(0, 0.12, 0.1), (0, 0.04, 0.12), (0, -0.02, 0.09)], 0.014, krom)
-        akim = silindir("akim", (0, -0.02, -0.01), 0.008, 0.18, malzeme("su_akim", (0.75, 0.88, 1.0), puruz=0.05, gecir=0.6, alfa=0.7, isik=0.2, isik_renk=(1.0, 0.7, 0.4)))
+        akim = silindir("akim", (0, -0.02, -0.03), 0.006, 0.22, malzeme("su_akim", (0.85, 0.93, 1.0), puruz=0.0, gecir=1.0, ior=1.33, alfa=0.55))
         if ANIM: anahtar(akim, "scale", [(1, (1, 1, 0.01)), (8, (1, 1, 1))])
         buh = []
         for i in range(10):
             bpy.ops.mesh.primitive_uv_sphere_add(radius=random.uniform(0.01, 0.025), location=(random.uniform(-0.04, 0.04), random.uniform(-0.05, 0.0), -0.08)); o = bpy.context.object
-            o.data.materials.append(malzeme(f"buhar{i}", (1, 1, 1), puruz=0.6, isik=0.3, alfa=0.15))
+            o.data.materials.append(malzeme(f"buhar{i}", (0.9, 0.92, 0.95), puruz=0.8, alfa=0.08))
             if ANIM: anahtar(o, "location", [(1 + i, Vector(o.location)), (ANIM, Vector(o.location) + Vector((0, 0, 0.18)))])
-        kutu("u5_duvar", (0, 0.2, 0.2), (1.5, 0.02, 1), malzeme("fayans", (0.22, 0.28, 0.36), puruz=0.3))
+        kutu("u5_duvar", (0, 0.2, 0.2), (3, 0.02, 2), malzeme("fayans", (0.22, 0.28, 0.36), puruz=0.3)); kutu("u5_yan", (-0.6, -0.4, 0.2), (0.02, 1.5, 2), malzeme("fayans2", (0.22, 0.28, 0.36), puruz=0.3))
         kamera((0.5, -0.12, 0.1), (0, 0.05, 0.0), 40, 5.0)
     isiklar_detay()
 elif SAHNE in ("u6", "u6b"):   # yoğuşma suyu borudan akar · dışarıda donmuş yoğuşma borusu
     if SAHNE == "u6":
         for i in range(14):
             kutu(f"y_kanat{i}", (-0.15 + i * 0.023, 0, 0.15), (0.005, 0.12, 0.12), malzeme("y_k", (0.6, 0.62, 0.66), puruz=0.35))
-        boru("y_boru", [(0.0, 0, 0.08), (0.0, 0, -0.1), (0.25, 0, -0.18), (0.45, 0, -0.18)], 0.01, malzeme("y_plastik", (0.9, 0.9, 0.9), puruz=0.5))
+        boru("y_boru", [(0.0, 0, 0.08), (0.0, 0, -0.1), (0.25, 0, -0.18), (0.9, 0, -0.18)], 0.01, malzeme("y_plastik", (0.9, 0.9, 0.9), puruz=0.5))
+        kutu("y_toplama", (0.0, 0, 0.085), (0.34, 0.12, 0.01), malzeme("y_tava", (0.55, 0.57, 0.6), puruz=0.4))
+        dmat = malzeme("y_damla", (0.4, 0.7, 1.0), puruz=0.05, isik=0.5, isik_renk=(0.3, 0.6, 1.0))
+        for i in range(40):
+            bpy.ops.mesh.primitive_uv_sphere_add(radius=0.006, location=(-0.15 + random.randint(0, 13) * 0.023 + 0.004, random.uniform(-0.05, 0.05), random.uniform(0.1, 0.2)))
+            o = bpy.context.object; o.data.materials.append(dmat)
+            if ANIM:
+                f0 = random.randint(1, ANIM - 10); z0 = o.location.z
+                anahtar(o, "scale", [(1, (0.01,) * 3), (f0, (0.01,) * 3), (f0 + 6, (1, 1, 1.3))])
+                anahtar(o, "location", [(f0 + 6, Vector(o.location)), (min(f0 + 12, ANIM), Vector((o.location.x, o.location.y, 0.09)))])
         dam = []
         for i in range(8):
             bpy.ops.mesh.primitive_uv_sphere_add(radius=0.01, location=(random.uniform(-0.1, 0.1), 0, 0.09)); d_ = bpy.context.object; d_.data.materials.append(su_m); dam.append(d_)
             if ANIM: anahtar(d_, "location", [(1 + i * 4, Vector(d_.location)), (8 + i * 4, Vector((0, 0, 0.0))), (12 + i * 4, Vector((0.0, 0, -0.08)))])
-        akis("atik_y", [(-0.2, 0, 0.35), (0.2, 0, 0.35)], 8, 0.01, isik_m("atik_y_m", (0.95, 0.6, 0.3), 2.0), 0.02)
+        for zz in (0.12, 0.17, 0.22): akis(f"atik_y{zz}", [(-0.3, 0, zz), (0.3, 0, zz)], 8, 0.01, isik_m(f"atik_y_m{zz}", (0.95, 0.6, 0.3), 2.0), 0.02)
         kamera((0.25, -0.75, 0.15), (0.05, 0, 0.05), 38, 6.0)
     else:
         dunya_rengi((0.01, 0.015, 0.035))
-        kutu("d_duvar", (0, 0.1, 0.5), (2, 0.2, 2), malzeme("d_tugla", (0.16, 0.08, 0.05), puruz=0.85))
+        tg = bpy.data.materials.new("d_tugla"); tg.use_nodes = True; nt = tg.node_tree; bs = nt.nodes["Principled BSDF"]
+        br = nt.nodes.new("ShaderNodeTexBrick"); br.inputs["Color1"].default_value = (0.3, 0.13, 0.08, 1); br.inputs["Color2"].default_value = (0.22, 0.1, 0.06, 1)
+        br.inputs["Mortar"].default_value = (0.4, 0.38, 0.36, 1); br.inputs["Scale"].default_value = 4.0
+        tcb = nt.nodes.new("ShaderNodeTexCoord"); mpb = nt.nodes.new("ShaderNodeMapping"); mpb.inputs["Rotation"].default_value = (math.radians(90), 0, 0)
+        nt.links.new(tcb.outputs["Object"], mpb.inputs["Vector"]); nt.links.new(mpb.outputs[0], br.inputs["Vector"]); nt.links.new(br.outputs["Color"], bs.inputs["Base Color"])
+        kutu("d_duvar", (0, 0.1, 0.5), (2, 0.2, 2), tg)
         boru("d_boru", [(0.0, 0.0, 0.4), (0.0, -0.08, 0.4), (0.0, -0.08, 0.0)], 0.012, malzeme("d_plastik", (0.85, 0.85, 0.85), puruz=0.5))
-        buz = malzeme("buz", (0.8, 0.9, 1.0), puruz=0.15, gecir=0.6, alfa=0.85)
+        buz = malzeme("buz", (0.85, 0.94, 1.0), puruz=0.08, gecir=1.0, ior=1.31)
         for i in range(25):
-            bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2, radius=random.uniform(0.012, 0.02), location=(random.uniform(-0.012, 0.012), -0.08 + random.uniform(-0.012, 0.012), random.uniform(0.0, 0.25)))
-            bpy.context.object.data.materials.append(buz)
+            bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=3, radius=random.uniform(0.014, 0.02), location=(random.uniform(-0.006, 0.006), -0.08 + random.uniform(-0.006, 0.006), random.uniform(0.0, 0.25)))
+            bpy.context.object.data.materials.append(buz); bpy.ops.object.shade_smooth()
         bpy.ops.mesh.primitive_cone_add(radius1=0.012, depth=0.08, location=(0, -0.08, -0.04), rotation=(math.pi, 0, 0)); bpy.context.object.data.materials.append(buz)
         kar = [((random.uniform(-0.8, 0.8), random.uniform(-0.8, -0.1), random.uniform(-0.3, 1.2)), random.uniform(0.004, 0.009)) for _ in range(150)]
         kr = kure_bulut = None
         kutu("d_zemin", (0, -0.5, -0.3), (2, 1.2, 0.05), malzeme("karli", (0.85, 0.88, 0.95), puruz=0.8))
         for (pp, rr) in kar:
-            bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=rr, location=pp); bpy.context.object.data.materials.append(isik_m("kar_t", (0.85, 0.9, 1.0), 1.2))
+            bpy.ops.mesh.primitive_uv_sphere_add(radius=rr * 0.6, segments=8, ring_count=6, location=pp); bpy.context.object.data.materials.append(isik_m("kar_t", (0.85, 0.9, 1.0), 0.8)); bpy.ops.object.shade_smooth()
+        bpy.ops.object.light_add(type="POINT", location=(0.2, -0.4, 0.4)); pb = bpy.context.object; pb.data.energy = 8; pb.data.color = (0.7, 0.85, 1.0)
         isik((0.6, -1.0, 0.8), (0, 0, 0.2), 30, 1.5, (0.6, 0.75, 1.0))
         kamera((0.28, -0.75, 0.25), (0, -0.05, 0.15), 38, 5.0)
     isiklar_detay()
@@ -582,7 +602,7 @@ elif SAHNE == "u7":   # termostatik radyatör vanası: kafa döner (rakamsız)
     for i in range(12):
         a_ = i * math.pi / 6; kk = kutu(f"t7tirtik{i}", (-0.05 + 0.031 * math.cos(a_), 0.031 * math.sin(a_), -0.09), (0.004, 0.004, 0.08), malzeme("gri7", (0.8, 0.8, 0.82), puruz=0.4))
         bpy.context.view_layer.update(); kk.parent = kafa; kk.matrix_parent_inverse = kafa.matrix_world.inverted()
-    if ANIM: anahtar(kafa, "rotation_euler", [(1, (0, 0, 0)), (ANIM, (0, 0, math.radians(-120)))])
+    if ANIM: anahtar(kafa, "rotation_euler", [(1, (0, 0, 0)), (ANIM, (0, 0, math.radians(-300)))])
     kutu("t7duvar", (0, 0.08, 0), (1.5, 0.02, 1), duvar_m)
     isiklar_detay(); kamera((0.15, -0.5, 0.0), (0.02, 0, -0.1), 40, 5.0)
 elif SAHNE == "u8":   # karbonmonoksit dedektörü (yazısız)
