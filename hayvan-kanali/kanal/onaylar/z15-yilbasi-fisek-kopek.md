@@ -12,3 +12,4 @@
 - 08.12.2026 23:39 denetim tur 2: metin editörü ONAY (kanca 9, anlatim 9, baslik 8, shorts 8); bilgi kontrolü (yalnız c3) ONAY (dogruluk 9, guvenlik 9). Puan: tur 1 81,0 → tur 2 85,0 (çok iyi) → TESLİM.
 - 08.12.2026 23:39 teslim: teslim/z15-yilbasi-fisek-kopek (fisek-kopek.mp4, yukleme.txt, sabit_yorum.txt, kapak.jpg 0,3 sn + fisek-kopek_ önekli kopyalar), cmp TAMAM. Tarih kanal sahibine soruldu (öneri 28 Ara Pzt 16:00).
 - 08.12.2026 23:41 KARAR: tarih 28 Ara Pzt 16:00 (kanal sahibi).
+- 09.12.2026 22:32 PC raporu: YouTube'a yüklendi, **Planlandı: 28 Ara 2026 16:00** doğrulandı (ekran görüntüsü PC'de). Sabit yorum 28 Ara 16:00 sonrası.
