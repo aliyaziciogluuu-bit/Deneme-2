@@ -241,6 +241,7 @@ Kullanıcı, işin "farklı ajanlar ve yöneticiler birbirinin onayını alarak"
    - **ChatGPT istemine iki satır:** "Behind the window there are bright points of light (street lamps, city lights or a reflected lamp), so the raindrops on the glass catch the light." ve "Keep the window and the main subject near the center of the frame, so a vertical 9:16 crop still shows them."
    - **Az ama emekli:** Hız için kaliteden ödün verme. Kısa klibi (6–10 sn) art arda tekrarlayan rakip yöntemini kullanma; 96 sn'lik karışık döngü ve tekrar testi bu yüzden var.
 9. **"No Ads" kaldırma kararı (kanal sahibi, 8 Aralık):** Para kazanma açılınca "No Ads" başlıklardan, çevirilerden ve etiketlerden kaldırılır (2. maddedeki soru yanıtlandı).
+10. **Fikir puanı (kanal sahibinin kararı, 10 Aralık):** Her yeni sahne fikri, görsel istenmeden önce 10 üzerinden puanlanır. Soru şu: "Ambiyans izlemeyen biri bile bu başlığı ve küçük resmi görünce 'uyurken bunu açarım' ya da 'orada olmak isterim' der mi?" Evrensel ihtiyaçlar uyku, odaklanma, sakinleşme ve kış ya da yağmur hissidir; niş mekân ancak bunlardan birine bağlanırsa puan alır. **9'un altında kalan fikir üretilmez.** Puan ve gerekçe `kanal/fikirler.json`'da `puan` alanına yazılır.
 
 ## Hatırlanması gerekenler
 
