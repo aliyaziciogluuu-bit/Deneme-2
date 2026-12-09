@@ -222,3 +222,9 @@ Yeni:
 2. **Karakter sayfası (ön, yan, 3/4):** ÜRETİLDİ (08.12.2026 22:08, kanal sahibi onayı, ≈0,30 $): `hayvan-kanali/deneme-3d/_karakter/gorseller/sayfa_karamel.jpg`, `sayfa_necmi.jpg`. Sıradaki videodan itibaren ref_karamel / ref_adam ile birlikte her görsel çağrısına referans verilir.
 3. **Ses lisansı:** varsayılan CC0. CC-BY ses yalnız `sesler/efekt/freesound/KAYNAK.md`'ye yazar + lisans + bağlantı ile kaydedilip videonun açıklamasına atıf satırı eklenirse kullanılır.
 Uygulanmayan: "her kesmeye efekt sesi" — kanal sahibi 28 Kasım'da cümle içi sert kesmelerdeki efektleri "rahatsız edici" bulduğu için yalnız cümle geçişlerinde yumuşak whoosh kalır.
+
+## Veri döngüsü kararı (09.12.2026 10:10, Windsor tutma eğrisi; ayrıntı kanal/veri/tutma_egrisi_2026-12-09.md)
+1. **3–8. saniye = ikinci, daha kötü sonuç (tırmanma).** Kancadan sonraki cümle mekanizma, sayı ya da bilgi vermez; ilk sonucun daha kötüsünü gösterir (dil–direk: "Sert çekersen dilinin bir parçası direkte kalabilir" → 3–7 sn kayıpsız). Hapşırık, fare ve karbonmonoksitte bu aralıkta "çünkü"/bilgi cümlesi geldi; her birinde 0,4–0,5 kayıp.
+2. **"Çünkü" en erken 7. saniyede** başlar (mevcut "tek cümle ≤10 kelime + iç kesit" kuralı aynen kalır). "Neden mi?" sorusu da bu yüzden 7. sn'den önce gelmez.
+3. **Beluga katmanı:** ilk saniyede ölçülebilir kazanç yok (3. sn eğrisi ve kalma Beluga'sız videolarla aynı). Kalıp korunur, ek maliyet ya da süre gerektiren parçaları zorunlu değil; öncelik 1. ve 2. maddede.
+4. Denetim: metin editörü 2. cümleye bakar; mekanizma/sayıysa RET.

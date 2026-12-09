@@ -25,3 +25,7 @@ Sıklık merdiveni kontrolü (son 6 Zack): izlemeye devam ort. ≥%55 VE 3 gün 
 - "Sakın"/uyarı videoları (dil–direk, fare, hapşırık) ort. kalma ≈%55; süreç videoları (kedi dili, karbonmonoksit) ≈%47. Uyarı iskeleti öne → z13 "Sakın" ile doğru.
 - Kanal geneli: Zack dışı Shorts'lar 840–1.030 bandında; Zack'ler bandın üstüne çıkıyor ama 2.000'i geçen yok.
 - Takip eşiği (%45 altı 3 video üst üste): tetiklenmedi (yalnız karbonmonoksit altında).
+
+### 09.12.2026 10:10 Windsor okuması (2–9 Ara)
+- Hapşırık 2.132 (%53,9), kedi dili 1.684 (%51,1), dil–direk 1.558 (%57,7), fare 982 (%53,3), karbonmonoksit 411 (%40,6). Kalp kurdu/çikolata/kene henüz yok.
+- Tutma eğrisi: ortak kopuş 4–8 sn (mekanizma cümlesi); dil–direk istisna. Beluga katmanı kazanç göstermedi. Ayrıntı: tutma_egrisi_2026-12-09.md.
