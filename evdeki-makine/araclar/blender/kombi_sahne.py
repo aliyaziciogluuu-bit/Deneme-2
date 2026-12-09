@@ -74,7 +74,7 @@ YATAY_KAM = {"k1": ((0.55, -2.7, 1.38), (0.38, -0.1, 1.3), 26), "k1b": ((0.3, -1
 
 
 DIKEY_KAM = {   # Shorts (dikey) için yatay tasarlanan ayrıntı sahnelerinin kadrajı
-    "u6": ((0.12, -1.35, 0.1), (0.02, 0, 0.03), 48),
+    "u6": ((0.05, -1.35, 0.1), (-0.04, 0, 0.04), 52),
     "u4": ((0.1, -1.45, 0.2), (0.07, 0, 0.0), 34),
     "u3": ((0.15, -1.8, 0.3), (0, 0, 0.2), 38),
 }
@@ -331,6 +331,7 @@ def merkez(ad):
     bpy.context.view_layer.update(); pts = []
     for o in PARCA[ad]["nes"]:
         if o is None or o.type not in ("MESH", "CURVE"): continue
+        if ad == "gazvana" and not o.name.startswith(("gaz_vanasi", "gaz_bobin")): continue   # çizgi vana gövdesinde bitsin, boruda değil
         pts += [o.matrix_world @ Vector(c) for c in o.bound_box]
     if not pts: return Vector(PARCA[ad]["hedef"])
     return sum(pts, Vector()) / len(pts)
@@ -411,8 +412,10 @@ def etiketleri_kur(kam, olcek=1.0):
             if o.type == "MESH" and not o.hide_render and not o.name.startswith(("Cone", "akim")):
                 k_ = ekran_kutu([o], 0.004)
                 if k_ and (k_[2] - k_[0]) < 0.6 and (k_[3] - k_[1]) < 0.6: engeller.append((k_, 1.5))
-    k_ = ekran_kutu([o for o in sc.objects if o.name.startswith(("Cone", "akim"))], 0.005)   # alevler ve akım
-    if k_ and (k_[2] - k_[0]) < 0.7: engeller.append((k_, 3.0))
+    for o in sc.objects:   # alevler ve akım: her biri ayrı yasak bölge (görsel RET: etiket alevlerin üstüne biniyordu)
+        if o.type == "MESH" and not o.hide_render and o.name.startswith(("Cone", "akim")):
+            k_ = ekran_kutu([o], 0.006)
+            if k_: engeller.append((k_, 3.0))
     for p_ in ENGEL.get(SAHNE, []): engeller.append((nokta_kutu(p_, 0.03), 1.2 if SAHNE == "k2" else 4.0))
     for i, (yazi, hedef, yon) in enumerate(ETIKET):
         h = merkez(hedef[1]) if isinstance(hedef, tuple) and hedef and hedef[0] == "parca" else Vector(hedef)
@@ -718,6 +721,8 @@ elif SAHNE in ("u2", "u2b", "u2c", "u9"):   # ateşleme / alev söner, gaz vanas
     vana = kutu("gaz_vana", (-0.3, 0, -0.06), (0.07, 0.06, 0.06), pirinc, 0.005)
     silindir("gaz_boru", (-0.45, 0, -0.06), 0.012, 0.24, celik, "x"); boru("gaz_boru2", [(-0.265, 0, -0.06), (-0.2, 0, -0.06), (-0.2, 0, -0.025)], 0.01, celik)
     kol = kutu("vana_kolu", (-0.3, -0.045, -0.06), (0.012, 0.01, 0.07), malzeme("sari_kol", (0.95, 0.75, 0.1), puruz=0.4))
+    bpy.ops.object.select_all(action="DESELECT"); kol.select_set(True); bpy.context.view_layer.objects.active = kol
+    bpy.ops.object.origin_set(type="ORIGIN_GEOMETRY", center="BOUNDS")   # görsel RET: kol dünya merkezi etrafında dönüp havaya uçuyordu
     if SAHNE == "u9":
         for i in range(140):
             bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=random.uniform(0.003, 0.008), location=(-0.19 + random.randint(0, 17) * 0.022 + random.choice((-0.003, 0.003)), random.uniform(-0.07, 0.07), random.uniform(0.165, 0.28)))
@@ -725,10 +730,13 @@ elif SAHNE in ("u2", "u2b", "u2c", "u9"):   # ateşleme / alev söner, gaz vanas
         for a_ in alevler: a_.hide_render = True
         kamera((0.25, -0.55, 0.35), (0, 0, 0.2), 45, 6.0)
     else:
+        if SAHNE in ("u2b", "u2c") and not YATAY:   # dikey: eşanjör gizli, etiketlere yer (alev ve akım öne çıkar)
+            for o in bpy.data.objects:
+                if o.name.startswith(("u_kanat", "u_esb")): o.hide_render = True
         if SAHNE in ("u2b", "u2c"):   # em5: çubuk → alev → brülör akımı + kontrol kartı ve kablolar (kart gaz vanasını kapatır)
-            akim_m = isik_m("akim_m", (1.0, 0.9, 0.25), 6.0)
-            akim_yol = [(0.2, 0.02, 0.112), (0.17, 0.0, 0.09), (0.14, 0.0, 0.06), (0.12, 0.0, 0.028)]
-            akis("akim", akim_yol, 7, 0.0035, akim_m, 0.004)
+            akim_m = isik_m("akim_m", (1.0, 0.85, 0.1), 12.0)
+            akim_yol = [(0.12, 0.0, 0.03), (0.14, 0.0, 0.06), (0.17, 0.0, 0.09), (0.2, 0.02, 0.112), (0.2, 0.02, 0.03), (0.2, 0.06, -0.02), (0.12, 0.085, -0.09)]   # brülör → alev → çubuk → kablo → kontrol devresi
+            akis("akim", akim_yol, 14, 0.008, akim_m, 0.006)
             kart_ = kutu("u_kart", (0.05, 0.09, -0.11), (0.14, 0.008, 0.07), malzeme("pcb_u", (0.05, 0.3, 0.12), puruz=0.5), 0.002)
             for i in range(6):
                 kutu(f"u_kp{i}", (-0.0 + i * 0.02, 0.084, -0.11 + (0.012 if i % 2 else -0.01)), (0.01, 0.006, 0.01), malzeme(f"ukp{i % 3}", ((0.1, 0.1, 0.1), (0.75, 0.75, 0.78), (0.7, 0.55, 0.2))[i % 3], puruz=0.4))
@@ -751,13 +759,13 @@ elif SAHNE in ("u2", "u2b", "u2c", "u9"):   # ateşleme / alev söner, gaz vanas
                 for a_ in alevler: anahtar(a_, "scale", [(1, (0.01, 0.01, 0.01)), (12, (0.01, 0.01, 0.01)), (20, (1, 1, 1))])
             else:
                 kv.hide_render = True
-        else:   # u2b: alev söner, vana kolu kapanır
+        elif SAHNE == "u2b":   # alev söner, vana kolu kapanır (u2c'de alev hep yanar)
             if ANIM:
                 for a_ in alevler: anahtar(a_, "scale", [(1, (1, 1, 1)), (10, (1, 1, 1)), (16, (0.01, 0.01, 0.01))])
                 anahtar(kol, "rotation_euler", [(1, (0, 0, 0)), (18, (0, 0, 0)), (26, (0, math.radians(90), 0))])
         bpy.ops.object.light_add(type="POINT", location=(0, -0.12, 0.08)); pl = bpy.context.object; pl.data.energy = 3; pl.data.color = (0.5, 0.65, 1.0)
         if YATAY: kamera((0.12, -0.62, 0.16), (-0.03, 0, 0.06), 40, 5.0)
-        else: kamera((0.03, -1.25, 0.14), (-0.035, 0, 0.05), 40, 5.0)   # dikey: çubuk, alev, kart ve vana birlikte
+        else: kamera((0.03, -1.25, 0.1), (-0.05, 0, 0.0), 36, 5.0)   # dikey: çubuk, alev, kart ve vana birlikte
     isiklar_detay()
 elif SAHNE in ("u3", "u3b"):   # petek: su girer/çıkar · üstte hava
     kutu("p_duvar", (0, 0.08, 0.3), (4, 0.02, 3.0), duvar_m)
@@ -834,7 +842,12 @@ elif SAHNE in ("u5", "u5b"):   # plakalı eşanjör kesiti · musluktan sıcak s
 elif SAHNE in ("u6", "u6b"):   # yoğuşma suyu borudan akar · dışarıda donmuş yoğuşma borusu
     if SAHNE == "u6":
         for i in range(14):
-            kutu(f"y_kanat{i}", (-0.15 + i * 0.023, 0, 0.15), (0.005, 0.12, 0.12), malzeme("y_k", (0.6, 0.62, 0.66), puruz=0.35))
+            kutu(f"y_kanat{i}", (-0.15 + i * 0.023, 0, 0.15), (0.005, 0.12, 0.12), malzeme("y_k", (0.62, 0.64, 0.68), metal=0.7, puruz=0.3), 0.0015)
+        for zz in (0.125, 0.175):   # görsel RET (model düz): kanatların içinden geçen, dönen suyu taşıyan bakır borular + U dönüşü
+            silindir(f"y_bakir{zz}", (0.0, 0, zz), 0.011, 0.38, bakir, "x")
+        boru("y_udonus", [(0.19, 0, 0.125), (0.215, 0, 0.125), (0.215, 0, 0.175), (0.19, 0, 0.175)], 0.011, bakir)
+        for i, xx in enumerate((-0.1, 0.0, 0.1)):   # atık gazın ısısı borudaki suya geçer
+            ok(f"isi_y{i}", (xx, -0.075, 0.26), (xx, -0.075, 0.2), 0.006, isik_m(f"isi_y_m{i}", (1.0, 0.55, 0.2), 4.0))
         boru("y_boru", [(0.0, 0, 0.08), (0.0, 0, -0.1), (0.25, 0, -0.18), (0.9, 0, -0.18)], 0.01, malzeme("y_plastik", (0.9, 0.9, 0.9), puruz=0.5))
         kutu("y_toplama", (0.0, 0, 0.085), (0.34, 0.12, 0.01), malzeme("y_tava", (0.55, 0.57, 0.6), puruz=0.4))
         dmat = malzeme("y_damla", (0.4, 0.7, 1.0), puruz=0.05, isik=0.5, isik_renk=(0.3, 0.6, 1.0))
@@ -930,11 +943,11 @@ SERBEST = {   # sahne başına serbest etiketler: (yazı, hedef, yön)
     "u8": [("Karbonmonoksit dedektörü", (0, -0.02, 2.1), (0, 0, 0.08))],
 }
 SERBEST_SABIT = {   # dikey (Shorts) elle konumlar: (yazı → (x, y))
-    "u2c": {"Alev çubuğu": (0.72, 0.89), "Akım": (0.36, 0.89), "Kontrol devresi": (0.36, 0.37)},
-    "u2b": {"Alev çubuğu": (0.72, 0.89), "Gaz vanası": (0.24, 0.89)},
+    "u2c": {"Alev çubuğu": (0.72, 0.74), "Akım": (0.42, 0.74), "Kontrol devresi": (0.58, 0.355)},
+    "u2b": {"Alev çubuğu": (0.72, 0.74), "Gaz vanası": (0.24, 0.74)},
     "u6b": {"Donmuş yoğuşma borusu": (0.5, 0.82)},
-    "u6": {"Yoğuşan su": (0.5, 0.84), "Tahliye borusu": (0.7, 0.47)},
-    "u3": {"Sıcak su girer": (0.3, 0.86), "Serinleyen su çıkar": (0.6, 0.36)},
+    "u6": {"Yoğuşan su": (0.5, 0.84), "Tahliye borusu": (0.25, 0.42)},
+    "u3": {"Sıcak su girer": (0.3, 0.86), "Serinleyen su çıkar": (0.55, 0.36)},
 }
 for (y_, h_, yon_) in SERBEST.get(SAHNE, []): etiket_serbest(y_, h_, yon_, None if YATAY else SERBEST_SABIT.get(SAHNE, {}).get(y_))
 vurgula()
@@ -958,6 +971,11 @@ try:
     sc.view_settings.look = "AgX - Medium High Contrast"
 except Exception:
     pass
+if os.environ.get("KOLDBG"):
+    for f_ in (1, 18, 26, ANIM or 1):
+        sc.frame_set(f_); o_ = bpy.data.objects.get("vana_kolu")
+        if o_: print("KOLDBG", f_, tuple(round(v, 3) for v in o_.matrix_world.translation), tuple(round(v, 2) for v in o_.rotation_euler), o_.parent)
+    sys.exit(0)
 if ANIM:
     sc.frame_start, sc.frame_end = 1, ANIM; sc.render.filepath = CIKTI + "_"; bpy.ops.render.render(animation=True)
 else:
