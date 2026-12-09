@@ -2,11 +2,6 @@
  "not": "Blender: araclar/blender/kombi_sahne.py (dikey); *_yazisiz = ETIKETSIZ=1 ilk kare; k1/k6 em4'ten.",
  "gorseller": [
   {
-   "ad": "u2c_yazisiz",
-   "oran": "9:16",
-   "bas": null
-  },
-  {
    "ad": "u2c",
    "oran": "9:16",
    "bas": null
@@ -38,6 +33,11 @@
   },
   {
    "ad": "k6",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "k1b_yazisiz",
    "oran": "9:16",
    "bas": null
   }
