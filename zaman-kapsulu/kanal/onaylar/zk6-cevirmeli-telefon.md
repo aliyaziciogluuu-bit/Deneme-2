@@ -11,3 +11,4 @@
 - Tur 4 (8 Ara 00:09): metin editörü ONAY, kalite kontrol ONAY (ses 8, görsel 9, teknik 9; 2. cümle girişi/çıkışı temiz, efektler senkron). Teslim dosyası güncellendi (25 sn).
 
 ## 09.12.2026 00:40 — Yeniden kurulum: kanca yazısı saça değiyordu (video kare 0 ≠ kapak). kanca_punto + üstten kırpma, video.py bant y=0, kapak = kare 0. Kalite kontrol ONAY. **YENİDEN TESLİM.**
+## 10.12.2026 00:30 — "Herkes Merak Eder mi?" 6 puan; metin editörü 3 aday: en iyi 8 → kanal sahibi "yeni başlıkla yayınlansın". Başlık: "Telefon numarayı hattı keserek yollardı ☎️"; açıklama 1. satırı yeni; ZK7 'Önceki kapsül' güncellendi. Video/kapak aynı. Bilgisayar komutu: PC_KOMUTU_10ARA.md.
