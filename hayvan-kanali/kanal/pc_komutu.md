@@ -335,3 +335,5 @@ Başlamadan: "Yılan İneği Sağar mı? (Boş Kalan Memenin Şüphelileri)" lis
 **08.12.2026 23:16 — TEK KOMUT UYGULANDI** (PC Claude raporu): 6 video planlandı ve doğrulandı; Sakın! listesi 6 video; yılan–inek işleri tamam. Ayrıntı: shorts_plani.md 23:18 notu.
 
 **08.12.2026 23:42 — z15 KOMUTU:** kanal/pc_komut_z15.md (fişek–köpek 28 Ara Pzt 16:00; dosyalar Drive pc-yukleme-z15-fisek-kopek).
+
+## ON ALTINCI KOMUT (09.12.2026 14:15 — abone dönüşümü: açıklama seri satırı, sabit yorum, kanal sayfası; kanal sahibi onayı "Hepsini yap") → kanal/pc_komut_abone.md
