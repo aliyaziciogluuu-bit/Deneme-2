@@ -13,7 +13,7 @@
  "uslup": "Curious, warm young male narrator, native Istanbul Turkish, revealing a surprising little secret to a friend, quick natural pace (about 2.6 words per second), a tiny suspense pause before the reveal in the first two lines, confident and friendly, not shouting.",
  "bitis_sn": 1.2,
  "iskelet": "b — neden bozulur (em3: d teşhis, em2: c mit–gerçek). Kanca: 'su normalde neredeyse hiç azalmaz' → açık döngü 'Peki basınç neden düşüyor?' → devre, tank, ventil → ara kanca 'Asıl cevap şu:' sızıntı olabilir → başka nedenler, servis. Petek havası ve tank ön basıncı KAYNAKSIZ → metne konmadı.",
- "baslik": "Kombi Basıncı Neden Düşer? 🔥",
+ "baslik": "Kombi Basıncı Düşüyorsa Su Nereye Gidiyor? 🔥",
  "kanca": [
   "BASINÇ",
   "NEDEN DÜŞER?"
@@ -134,7 +134,7 @@
    ]
   }
  ],
- "aciklama": "Kombinin basıncı neden düşer? Önce şunu bil: kombideki su kapalı bir devrede döner, normalde çok az azalır. 🔥\nÖnceki makine: Çift camın arasında buğu varsa ne demek? 🪟\nIsınan su genleşir; genleşme tankındaki sıkışan hava bunu karşılar. Basınç fazla yükselirse emniyet ventili su atar.\nSu sürekli eksiliyorsa bir yerde sızıntı olabilir. Basıncın düşmesinin başka nedenleri de olabilir.\nKombinin içini açma; nedenini yetkili servis bulur. Basınç aralığı için cihazının kılavuzuna bak.\nKarbonmonoksit renksiz ve kokusuzdur: evde dedektör bulundur, kombine düzenli yetkili servis bakımı yaptır. Şüphede cihazı kullanma, dışarı çık, yardım iste.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇\n",
+ "aciklama": "Kombinin basıncı neden düşer? Önce şunu bil: kombideki su kapalı bir devrede döner, normalde çok az azalır. 🔥\nÖnceki makine: Çift cam neden buğu yapar? Yeri çok şey söyler 🪟\nIsınan su genleşir; genleşme tankındaki sıkışan hava bunu karşılar. Basınç fazla yükselirse emniyet ventili su atar.\nSu sürekli eksiliyorsa bir yerde sızıntı olabilir. Basıncın düşmesinin başka nedenleri de olabilir.\nKombinin içini açma; nedenini yetkili servis bulur. Basınç aralığı için cihazının kılavuzuna bak.\nKarbonmonoksit renksiz ve kokusuzdur: evde dedektör bulundur, kombine düzenli yetkili servis bakımı yaptır. Şüphede cihazı kullanma, dışarı çık, yardım iste.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇\n",
  "sabit_yorum": "Senin kombinin basıncı ne sıklıkla düşüyor? 👇",
  "etiketler": [
   "kombi basıncı neden düşer",

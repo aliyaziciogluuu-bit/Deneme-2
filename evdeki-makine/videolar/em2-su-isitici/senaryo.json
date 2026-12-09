@@ -11,7 +11,7 @@
  "beyan": "Kesit görselleri 3D olarak hazırlanmıştır; seslendirme yapay zekâ ile yapılmıştır. Çizimler ölçekli değildir, parçalar okunurluk için büyük gösterilmiştir.",
  "tur": "kisa",
  "iskelet": "c — mit–gerçek ('sudan değil buhardan anlar'); önceki em1: a — süreç. 2. cümle: 'Ama … Araya biri girer.' açık döngü (em1: 'Nereden mi? Sonda.'); ara kanca: 'Dur, bitmedi.' (em1: soru kalıbı)",
- "baslik": "Su Isıtıcı Neden Kendiliğinden Kapanır? ♨️",
+ "baslik": "Su Isıtıcı Kaynadığını Nereden Anlıyor? ♨️",
  "kanca": [
   "KİM",
   "KAPATIYOR?"
@@ -19,7 +19,7 @@
  "uslup": "Curious, warm young male narrator, native Istanbul Turkish, revealing a surprising little secret to a friend, quick natural pace (about 2.6 words per second), a tiny suspense pause before the reveal in the first two lines, confident and friendly, not shouting.",
  "ilk_kare": "Blender kesiti: su ısıtıcının çeyrek kesiti, kaynayan su ve kabarcıklar, buhar kanaldan aşağı inerken tabandaki disk parlıyor; 0. karede yakın ve dolu. Kapak KİM / KAPATIYOR? üstteki boş alanda.",
  "kapsam": "Klasik (bimetal termostatlı) elektrikli su ısıtıcının otomatik kapanması: buhar kanaldan bimetal diske iner, iki metalin farklı genleşmesiyle disk şıklar ve devreyi keser; otomatik kapanma suyun kaynayıp bitmesini önler; gereken kadar su kaynatmak enerji tasarrufu sağlar. Elektronik termostatlı modeller kapsam dışı ('klasik'). Rakam, marka, mucit adı, tamir/söküm tarifi yok. Kuru çalışma koruması ve kapak açık iddiası kaynak zayıf olduğu için yok.",
- "aciklama": "Klasik su ısıtıcılar kaynadığını buhardan anlar: buhar bir kanaldan iki metalli küçük bir diske iner, disk şıklar ve elektriği keser. ♨️\nÖnceki makine: Termos çayı nasıl sıcak tutar? 🫖\nYalnızca gereken kadar su kaynatmak daha az enerji gerektirir; cihazının kılavuzundaki su seviyelerine uy.\nElektrikli cihazın içini açma; arıza için yetkili servise başvur.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇",
+ "aciklama": "Klasik su ısıtıcılar kaynadığını buhardan anlar: buhar bir kanaldan iki metalli küçük bir diske iner, disk şıklar ve elektriği keser. ♨️\nÖnceki makine: Termos sıcağı da soğuğu da nasıl tutuyor? 🫖\nYalnızca gereken kadar su kaynatmak daha az enerji gerektirir; cihazının kılavuzundaki su seviyelerine uy.\nElektrikli cihazın içini açma; arıza için yetkili servise başvur.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇",
  "sabit_yorum": "Seninki kaynayınca hemen kapanıyor mu? ✅/❌👇",
  "etiketler": [
   "su ısıtıcı",

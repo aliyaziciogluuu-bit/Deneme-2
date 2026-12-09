@@ -90,4 +90,4 @@ Kaynak: büyük kanal analizi (Animagraffs, Engineering Mindset, Branch Educatio
    3. Şaşırtma var mı? ("Sanıyordun ki X, aslında Y" ya da "Bunu yaparsan ne olur?")
    4. Sonuç ilk karede gösterilebiliyor mu?
    5. Biri bunu ailesine gönderir mi?
-   Karar: 8–10 puan alan konu üretilir. 6–7 puanda çerçeve yeniden yazılır. 0–5 puan alan konu üretilmez. Shorts başlığı merak sorusu olur ("Su ısıtıcının dibindeki beyaz taş zararlı mı?"). Uzun videoda arama başlığı kalır. Puan, onay dosyasına yazılır. Güvenlik kuralları aynen geçerlidir.
+   Karar (kanal sahibi, 10 Ara: "puanlamada 9 altında kalanı yapmayalım"): yalnız 9–10 puan alan konu üretilir. 9 altında kalan konuda önce başlık ya da çerçeve yeniden yazılıp tekrar puanlanır. 9 olmuyorsa konu üretilmez; hazır videoda kanal sahibine sorulur. Shorts başlığı merak sorusu olur ("Su ısıtıcının dibindeki beyaz taş zararlı mı?"). Uzun videoda arama başlığı kalır. Puan, onay dosyasına yazılır. Güvenlik kuralları aynen geçerlidir.
