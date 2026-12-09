@@ -1,51 +1,65 @@
 {
  "000": {
   "yazi": "Alev sönerse, kombi gazı kesecek şekilde tasarlanmıştır.",
-  "duyulan": "Alev sönerse kombi gazı kesecek şekilde tasarlanmıştır.",
+  "duyulan": "Alev sönerse, kombi gazı kesecek şekilde tasarlanmıştır.",
   "hata": 0,
-  "sure": 3.18,
+  "sure": 3.54,
   "uygun": true
  },
  "001": {
-  "yazi": "Birçok kombide bunu, alevi algılayan ince bir çubuk sağlar.",
-  "duyulan": "Birçok kombide bunu alevi algılayan ince bir çubuk sağlar.",
+  "yazi": "Peki kombi, alevi nasıl görür?",
+  "duyulan": "Peki kombi alevi nasıl görür?",
   "hata": 0,
-  "sure": 3.48,
+  "sure": 1.96,
   "uygun": true
  },
  "002": {
-  "yazi": "Alevden bu çubuğa elektrik akımı geçer.",
-  "duyulan": "Alev'den bu çubuğa elektrik akımı geçer.",
+  "yazi": "Birçok kombide bunu, alevi algılayan ince bir çubuk sağlar.",
+  "duyulan": "Birçok kombide bunu Alevi algılayan ince bir çubuk sağlar.",
   "hata": 0,
-  "sure": 2.68,
+  "sure": 3.24,
   "uygun": true
  },
  "003": {
-  "yazi": "Alev sönünce akım kesilir. Kontrol devresi gaz vanasını kapatır.",
-  "duyulan": "Alev sönünce akım kesilir, kontrol devresi gaz vanasını kapatır.",
+  "yazi": "Alevden bu çubuğa elektrik akımı geçer.",
+  "duyulan": "Alev'den bu çubuğa elektrik akımı geçer.",
   "hata": 0,
-  "sure": 4.08,
+  "sure": 2.12,
   "uygun": true
  },
  "004": {
-  "yazi": "Amaç, gazın kombide ya da odada birikmesini önlemek.",
-  "duyulan": "Amaç, gazın kombide ya da odada birikmesini önlemek.",
+  "yazi": "Şimdi alevi söndürelim.",
+  "duyulan": "Şimdi alevi söndürelim.",
   "hata": 0,
-  "sure": 2.91,
+  "sure": 1.2,
   "uygun": true
  },
  "005": {
-  "yazi": "Sık sönüyorsa, kirli çubuk nedenlerden biri olabilir. Sebebini yetkili servis bulur.",
-  "duyulan": "Sık sönüyorsa, kirli çubuk nedenlerden biri olabilir. Sebebini yetkili servis bulur.",
-  "hata": 0,
-  "sure": 5.44,
+  "yazi": "Alev sönünce akım kesilir. Kontrol devresi gaz vanasını kapatır.",
+  "duyulan": "Alev sönünce akım kesilir, kontrol devresi gaz vanısını kapatır.",
+  "hata": 1,
+  "sure": 4.3,
   "uygun": true
  },
  "006": {
+  "yazi": "Amaç, gazın kombide ya da odada birikmesini önlemek.",
+  "duyulan": "Amaç, kızın kombide ya da odada birikmesini önlemek.",
+  "hata": 1,
+  "sure": 3.13,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Sık sönüyorsa, kirli çubuk nedenlerden biri olabilir. Sebebini yetkili servis bulur.",
+  "duyulan": "Sık sönüyorsa kirli çubuk nedenlerden biri olabilir, sebebini yetkili servis bulur.",
+  "hata": 0,
+  "sure": 5.48,
+  "uygun": true
+ },
+ "008": {
   "yazi": "Senin kombin hiç kendiliğinden durdu mu?",
   "duyulan": "Senin kombin hiç kendiliğinden durdu mu?",
   "hata": 0,
-  "sure": 1.74,
+  "sure": 2.52,
   "uygun": true
  }
 }

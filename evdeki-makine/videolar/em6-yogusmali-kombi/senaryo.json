@@ -57,7 +57,7 @@
    "ad": "Farkı",
    "cumleler": [
     {
-     "yazi": "Bunda atık gaz, dönen serin suyu ısıtan bir eşanjörden geçer.",
+     "yazi": "Burada atık gaz, dönen serin suyu ısıtan bir eşanjörden geçer.",
      "dayanak": "'the flue gases pass out through a heat exchanger that warms the cold water returning from the radiators' (01 A12)",
      "sahne": "kp_esanjor x-ray; u6",
      "sfx": [
@@ -90,19 +90,6 @@
       {
        "ad": "freesound/plop.mp3",
        "t": 0.4,
-       "db": -15,
-       "sure": 0.5
-      }
-     ]
-    },
-    {
-     "yazi": "Dönen su ne kadar serinse, buhar o kadar kolay yoğuşur.",
-     "dayanak": "'The lower the return temperature to the boiler the more likely it will be in condensing mode.' (19 R3)",
-     "sahne": "u3 klibi: petekten serinleyen su çıkar",
-     "sfx": [
-      {
-       "ad": "freesound/kayma.mp3",
-       "t": 0.3,
        "db": -15,
        "sure": 0.5
       }
@@ -142,7 +129,7 @@
    ]
   }
  ],
- "aciklama": "Yoğuşmalı kombi nedir? Uygun koşullarda bacadan kaçacak ısının bir kısmını geri alan kombi. 💧\nÖnceki makine: Kombide alev sönerse ne olur? 🔥\nKlasik kombide bu ısı atık gazla dışarı gider. Yoğuşmalı kombide atık gaz, peteklerden dönen serin suyu ısıtan bir eşanjörden geçer; gazdaki buhar su olurken ısısını dönen suya verir.\nOluşan su ince bir borudan akıp gider. Dönen su ne kadar serinse buhar o kadar kolay yoğuşur.\nSoğuk havada bu boru donarsa kombi durabilir. Kombinin içini açma; nedenini yetkili servis bulur.\nKarbonmonoksit renksiz ve kokusuzdur: evde dedektör bulundur, kombine düzenli yetkili servis bakımı yaptır. Şüphede cihazı kullanma, dışarı çık, yardım iste.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇\n",
+ "aciklama": "Yoğuşmalı kombi nedir? Uygun koşullarda bacadan kaçacak ısının bir kısmını geri alan kombi. 💧\nÖnceki makine: Kombide alev sönerse ne olur? 🔥\nKlasik kombide bu ısı atık gazla dışarı gider. Yoğuşmalı kombide atık gaz, peteklerden dönen serin suyu ısıtan bir eşanjörden geçer; gazdaki buhar su olurken ısısını dönen suya verir.\nOluşan su ince bir borudan akıp gider.\nSoğuk havada bu boru donarsa kombi durabilir. Kombinin içini açma; nedenini yetkili servis bulur.\nKarbonmonoksit renksiz ve kokusuzdur: evde dedektör bulundur, kombine düzenli yetkili servis bakımı yaptır. Şüphede cihazı kullanma, dışarı çık, yardım iste.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇\n",
  "sabit_yorum": "Senin kombin hangisi, klasik mi yoğuşmalı mı? 👇",
  "etiketler": [
   "yoğuşmalı kombi nedir",

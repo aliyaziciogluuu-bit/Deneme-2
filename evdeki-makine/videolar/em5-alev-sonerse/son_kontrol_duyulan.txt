@@ -1,7 +1,8 @@
-000 fark=0 | Alev sönerse, kombi gazı kesecek şekilde tasarlanmıştır. || Alev sönerse kombi gazı kesecek şekilde tasarlanmıştır.
-001 fark=0 | Birçok kombide bunu, alevi algılayan ince bir çubuk sağlar. || Birçok kombide bunu alevi algılayan ince bir çubuk sağlar.
-002 fark=0 | Alevden bu çubuğa elektrik akımı geçer. || Alev'den bu çubuğa elektrik akımı geçer.
-003 fark=0 | Alev sönünce akım kesilir. Kontrol devresi gaz vanasını kapatır. || Alev sönünce akım kesilir, kontrol devresi gaz vanasını kapatır.
-004 fark=0 | Amaç, gazın kombide ya da odada birikmesini önlemek. || Amaç, gazın kombide ya da odada birikmesini önlemek.
-005 fark=0 | Sık sönüyorsa, kirli çubuk nedenlerden biri olabilir. Sebebini yetkili servis bulur. || Sık sönüyorsa, kirli çubuk nedenlerden biri olabilir. Sebebini yetkili servis bulur.
-006 fark=0 | Senin kombin hiç kendiliğinden durdu mu? || Senin kombin hiç kendiliğinden durdu mu?
+000 fark=0 | Alev sönerse, kombi gazı kesecek şekilde tasarlanmıştır. || Alev sönerse kombigazı kesecek şekilde tasarlanmıştır.
+001 fark=0 | Peki kombi, alevi nasıl görür? || Peki kombi Alev'i nasıl görür?
+002 fark=0 | Birçok kombide bunu, alevi algılayan ince bir çubuk sağlar. || Birçok kombide bunu Alev'i algılayan ince bir çubuk sağlar.
+003 fark=0 | Alevden bu çubuğa elektrik akımı geçer. || Alev'den bu çubuğa elektrik akımı geçer.
+004 fark=0 | Alev sönünce akım kesilir. Kontrol devresi gaz vanasını kapatır. || Alev sönünce akım kesilir, kontrol devresi gaz vanasını kapatır.
+005 fark=1 | Amaç, gazın kombide ya da odada birikmesini önlemek. || Amaç, kızın kombide ya da odada birikmesini önlemek. || large-v3: Amaç, gazın kombide ya da odada birikmesini önlemek.
+006 fark=0 | Sık sönüyorsa, kirli çubuk nedenlerden biri olabilir. Sebebini yetkili servis bulur. || Sık sönüyorsa kirli çubuk nedenlerden biri olabilir. Sebebini yetkili servis bulur.
+007 fark=0 | Senin kombin hiç kendiliğinden durdu mu? || Senin kombin hiç kendiliğinden durdu mu?

@@ -15,11 +15,12 @@
   "uygun": true
  },
  "002": {
-  "yazi": "Bunda atık gaz, dönen serin suyu ısıtan bir eşanjörden geçer.",
-  "duyulan": "Bunda atık gaz, dönen serin suyu ısıtan bir eşanjörden geçer.",
+  "yazi": "Burada atık gaz, dönen serin suyu ısıtan bir eşanjörden geçer.",
+  "duyulan": "Burada atık gaz, dönen serin suyu ısıtan bir eşanjörden geçer.",
   "hata": 0,
-  "sure": 4.0,
-  "uygun": true
+  "sure": 4.12,
+  "uygun": true,
+  "tek_basina": true
  },
  "003": {
   "yazi": "Gazdaki buhar su olurken ısısını dönen suya verir.",

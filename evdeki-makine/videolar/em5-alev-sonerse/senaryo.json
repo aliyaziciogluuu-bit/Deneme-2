@@ -11,9 +11,9 @@
  "beyan": "Kesit görselleri 3D olarak hazırlanmıştır; seslendirme yapay zekâ ile yapılmıştır. Çizimler ölçekli değildir, parçalar okunurluk için büyük gösterilmiştir.",
  "tur": "kisa",
  "uslup": "Curious, warm young male narrator, native Istanbul Turkish, revealing a surprising little secret to a friend, quick natural pace (about 2.6 words per second), a tiny suspense pause before the reveal in the first two lines, confident and friendly, not shouting.",
- "bitis_sn": 1.2,
+ "bitis_sn": 0.6,
  "atempo": 1.1,
- "iskelet": "a — süreç (em4: b neden bozulur, em3: d teşhis). Kanca: cevabın yarısı 'gazı kendiliğinden keser' → kim yapar (çubuk) → nasıl (akım) → sönünce zincir (akım kesilir → kart → vana) → amaç (birikme) → sık sönme nedeni + servis → soru.",
+ "iskelet": "a — süreç (em4: b neden bozulur, em3: d teşhis). Kanca: cevabın yarısı 'gazı kendiliğinden keser' → kim yapar (çubuk) → nasıl (akım) → sönünce zincir (akım kesilir → kart → vana) → amaç (birikme) → sık sönme nedeni + servis → soru. Metin editörü tur 1 RET: 2. cümle açık döngü 'Peki kombi, alevi nasıl görür?'; ara kanca süre sınırı (≤30 sn) yüzünden çıkarıldı",
  "baslik": "Kombide Alev Sönerse Ne Olur? 🔥",
  "kanca": [
   "ALEV",
@@ -35,6 +35,19 @@
        "t": 0.0,
        "db": -15,
        "sure": 0.7
+      }
+     ]
+    },
+    {
+     "yazi": "Peki kombi, alevi nasıl görür?",
+     "dayanak": "açık döngü (metin editörü tur 1); cevap sonraki cümlede",
+     "sahne": "kp_brulor_yazisiz → u2c_yazisiz",
+     "sfx": [
+      {
+       "ad": "freesound/gerilim.mp3",
+       "t": 0.1,
+       "db": -15,
+       "sure": 1.2
       }
      ]
     },
