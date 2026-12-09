@@ -74,7 +74,7 @@ YATAY_KAM = {"k1": ((0.55, -2.7, 1.38), (0.38, -0.1, 1.3), 26), "k1b": ((0.3, -1
 
 
 DIKEY_KAM = {   # Shorts (dikey) için yatay tasarlanan ayrıntı sahnelerinin kadrajı
-    "u6": ((0.2, -1.15, 0.12), (0.03, 0, 0.03), 38),
+    "u6": ((0.12, -1.35, 0.1), (0.02, 0, 0.03), 48),
     "u4": ((0.1, -1.45, 0.2), (0.07, 0, 0.0), 34),
     "u3": ((0.15, -1.8, 0.3), (0, 0, 0.2), 38),
 }
@@ -933,6 +933,7 @@ SERBEST_SABIT = {   # dikey (Shorts) elle konumlar: (yazı → (x, y))
     "u2c": {"Alev çubuğu": (0.72, 0.89), "Akım": (0.36, 0.89), "Kontrol devresi": (0.36, 0.37)},
     "u2b": {"Alev çubuğu": (0.72, 0.89), "Gaz vanası": (0.24, 0.89)},
     "u6b": {"Donmuş yoğuşma borusu": (0.5, 0.82)},
+    "u6": {"Yoğuşan su": (0.5, 0.84), "Tahliye borusu": (0.7, 0.47)},
     "u3": {"Sıcak su girer": (0.3, 0.86), "Serinleyen su çıkar": (0.6, 0.36)},
 }
 for (y_, h_, yon_) in SERBEST.get(SAHNE, []): etiket_serbest(y_, h_, yon_, None if YATAY else SERBEST_SABIT.get(SAHNE, {}).get(y_))
