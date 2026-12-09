@@ -48,3 +48,29 @@ Yalnız "HAZIR" yazanları yükle. Dosyayı indirmeden önce `git pull` yap ki s
 
 ## 5. Rapor
 Her video için: başlık, planlanan tarih-saat, "Planlandı" görünüyor mu, kapak yüklendi mi. Sonucu kanal sahibine kısa liste olarak yaz.
+
+---
+
+# EK GÖREV (09.12.2026 14:20): abone dönüşümü — kanal sahibi onayladı
+Bilgisayardaki Claude için. Videolara (dosya, başlık, açıklama, tarih) dokunma; yalnız aşağıdakileri yap.
+
+## A. "İlgili video" bağlantıları (Studio > İçerik > video > Ayrıntılar > "İlgili video")
+Her Shorts'a bir önceki kapsülü bağla:
+| Video | İlgili video |
+|---|---|
+| Tüplü TV'ye vurunca neden düzelirdi? 📺 (yayında) | Ya bütün şarkıların kasette olsaydı? (yayında) |
+| Ya bütün şarkıların kasette olsaydı? (yayında) | Tüplü TV'ye vurunca neden düzelirdi? 📺 |
+| Ya internet hâlâ çevirmeli olsaydı? 📞 | Tüplü TV'ye vurunca neden düzelirdi? 📺 |
+| Dolmuşta para şoföre nasıl ulaşırdı? 🚐 | Ya internet hâlâ çevirmeli olsaydı? 📞 |
+| Ya 6 sıfır hiç atılmasaydı? 💸 | Dolmuşta para şoföre nasıl ulaşırdı? 🚐 |
+| Çevirmeli telefon numarayı nasıl gönderirdi? ☎️ | Ya 6 sıfır hiç atılmasaydı? 💸 |
+| Fotoğraf makinesinin kapağını açarsan? 📷 | Çevirmeli telefon numarayı nasıl gönderirdi? ☎️ |
+| Teyp kaseti neden yerdi? 📼 (yüklenince) | Fotoğraf makinesinin kapağını açarsan? 📷 |
+Planlı (henüz yayınlanmamış) bir video listede seçilemiyorsa o satırı atla ve raporda "hedef yayınlanınca yapılacak" diye yaz.
+
+## B. Oynatma listesi
+- Ad: **Kapsül 1994'te** · Açıklama: "Kapsül 1994'ten telefon kamerasına konuşuyor: eski aletler nasıl çalışırdı?" · Görünürlük: Herkese açık.
+- Sırayla ekle: Çevirmeli telefon numarayı nasıl gönderirdi? ☎️ → Fotoğraf makinesinin kapağını açarsan? 📷 → Teyp kaseti neden yerdi? 📼 (yüklenince).
+
+## C. Rapor
+Hangi bağlantı yapıldı / atlandı, liste oluştu mu; ekran görüntüsü.

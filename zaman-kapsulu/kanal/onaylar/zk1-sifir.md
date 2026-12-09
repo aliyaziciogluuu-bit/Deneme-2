@@ -14,3 +14,4 @@
 
 ## 09.12.2026 00:40 — Yeniden kurulum (Beluga ilk kez, kanca küçültme, kapak = kare 0). Kalite kontrol RET: MİLYARDER saça 0–10 px. Punto 125 + kz 1,32 ile yeniden kuruluyor.
 ## 09.12.2026 01:02 — Kalite kontrol tur 2 ONAY (yazı-saç ≈70 px, kapak = kare 0; ses 8, görsel 9, teknik 9). **TESLİM** — Pzt 14 Ara 19:00.
+## 09.12.2026 14:20 — Strateji oturumu kırmızı çizgi uyarısı (enflasyon/fiyat). Yeniden okundu: fiyat/enflasyon rakamı yok, saf aritmetik; 3 cümle çizgiye yakın. Kanal sahibi kararı: **A — olduğu gibi kalsın.**
