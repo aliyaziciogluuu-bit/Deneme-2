@@ -23,3 +23,11 @@ Kanal, YouTube'un "önerilen videolar" alanında başka Noel ve kulübe videolar
    - İglo: "No Ads Cozy Christmas Ambience 4K 🎄🌌 Glass Igloo, Northern Lights & Snowfall for Sleep 8 Hours" (94). İglo sahnesinde ateş yok, bu yüzden "Fireplace" yazılmadı.
 2. Yeni Noel videolarının bitiş ekranı ve Shorts'larının İlgili videosu 1 saatlik iki kazanan kulübe videosunu ya da yeni 8 saatlik Noel videosunu göstersin. "Christmas Sleep Windows 🎄" oynatma listesinde kazanan iki video en üstte olsun.
 3. Küçük resim: kazanan iki 1 saatlik videonun küçük resim tarzı (kulübe içi, pencerede karlı köy, ateş) Noel videolarında korunuyor; değişiklik gerekmiyor. CTR verisi Windsor'da yok.
+
+## Küçük resim A/B testi (Çatı katı, 9 Aralık 20:32'de bitti)
+- Sonuç: "Kazananı açıklamak için yeterli gösterim yok." YouTube yazılı B sürümünü bıraktı.
+- Karar: Şimdilik ana küçük resim yazılı B kalır. Test, daha çok gösterim alan Noel videolarında (fiyort, iglo) B ve yazısız D ile tekrar denensin.
+
+## Japon bahçesi POV Shorts (7 Aralık)
+- 2 gün sonunda 0 izlenme. Herkese açık, bildirim yok. İlk Shorts da 1 izlenmede kalmıştı.
+- Ders: Aralık'ta izleyici Noel, kar ve kulübe istiyor. Noel'e kadar yalnızca bu temalar. Silip yeniden yükleme yok.
