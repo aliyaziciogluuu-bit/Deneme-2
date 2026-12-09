@@ -406,3 +406,6 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - Kadraj: üstte sabit kırpmada (cy küçük) yakınlaşmak başı AŞAĞI indirir; yarım baş HATA'sında ya göz %22 altına ya da baş tamamen dışarı (−%10) alınır.
 - Kısa SFX (havlama_kucuk 0,22 sn) duyulmuyor: söz bittikten sonra havlama.mp3 (#630648, havlama 0,7 sn'de) -18 dB. Söz altındaki -24 dB efekt duyulmaz; patlamayı cümle sonuna koy (sonraki cümleye köprü).
 - faster_whisper'a dosya yolu verme (av sürüm hatası: metadata_errors); ffmpeg s16le 16 kHz → numpy dizisi.
+
+### Başlık sorusu (10.12.2026 00:21, bilgi kontrolü RET'i)
+- Başlıkta "neden / kim / ne olur" sorusu varsa videoda cevabı gerçekten verilmeli. Videoda çözülmeyen konu bu kalıplarla sorulmaz; izleyiciye (ör. "sağır olursun") ima edilen sonuç kaynakta yoksa başlık yanıltıcıdır. "Herkes Merak Eder mi?" puanı başlıkla yapay olarak yükseltilmez; konu seçiminde 9 aranır.
