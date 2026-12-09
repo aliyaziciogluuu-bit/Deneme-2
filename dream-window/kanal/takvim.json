@@ -90,7 +90,7 @@
     "not": "YAPILDI (8 Aralık): 9, 13, 16 ve 19 Aralık videolarının başlıklarına ve 5 dil çevirisine 'No Ads' eklendi."
   },
   "2026-12-09": {
-    "not": "Deniz feneri uzun videosu bilgisayardaki Claude tarafından YouTube'da planlandı, bugün 20:00'de kendiliğinden yayınlanacak (tekrar yükleme). 20:00'den sonra videoya şu yorumu yazıp sabitle: \"Where are you listening from tonight? 🌙 Sleep well.\" Deniz feneri Shorts'unun (21 Kasım) İlgili videosu olarak bugünkü videoyu bağla. Haftalık tutma verisini (K3) Claude Windsor'dan kendisi çekiyor; ekran görüntüsü gerekmez.",
+    "not": "YAPILDI (9 Aralık): Deniz feneri 8 saatlik videosu yayında; sabit yorum yazıldı, 21 Kasım Shorts'u bağlandı.",
     "planli_uzun": "09-lighthouse"
   },
   "2026-12-10": {
@@ -116,7 +116,7 @@
     "planli_shorts": true
   },
   "2026-12-16": {
-    "not": "Fiyort Noel kulübesi (8 saat) uzun videosu bilgisayardaki Claude tarafından YouTube'da planlandı, bugün 20:00'de kendiliğinden yayınlanacak (tekrar yükleme). 20:00'den sonra videoya şu yorumu yazıp sabitle: \"Where are you listening from tonight? 🌙 Sleep well.\" 8 saatlik videodan sonra (20:00'den sonra) 14 Aralık'taki Fiyort Noel kulübesi Shorts'unun İlgili videosu olarak bugünkü videoyu bağla. İlk hafta izleyici tutma grafiğinde 2:40 ve 5:20 civarına bak. Haftalık tutma verisini (K3) Claude Windsor'dan kendisi çekiyor; ekran görüntüsü gerekmez. 'Christmas Sleep Windows 🎄' listesinde fiyort videosu, en üstteki iki 1 saatlik kulübe videosunun hemen altında (3. sırada) olmalı; değilse taşı. Bitiş ekranının eklendiğini kontrol et.",
+    "not": "Fiyort Noel kulübesi (8 saat) uzun videosu bilgisayardaki Claude tarafından YouTube'da planlandı, bugün 20:00'de kendiliğinden yayınlanacak (tekrar yükleme). 20:00'den sonra videoya şu yorumu yazıp sabitle: \"Where are you listening from tonight? 🌙 Sleep well.\" 8 saatlik videodan sonra (20:00'den sonra) 14 Aralık'taki Fiyort Noel kulübesi Shorts'unun İlgili videosu olarak bugünkü videoyu bağla. İlk hafta izleyici tutma grafiğinde 2:40 ve 5:20 civarına bak. Haftalık tutma verisini (K3) Claude Windsor'dan kendisi çekiyor; ekran görüntüsü gerekmez. Oynatma listesi sırası 9 Aralık'ta ayarlandı (fiyort 3. sırada). Bitiş ekranının eklendiğini kontrol et.",
     "planli_uzun": "29-fjord-christmas-cabin"
   },
   "2026-12-17": {
@@ -127,31 +127,25 @@
     "not": "YAPILDI (8 Aralık): iglo bitiş ekranı eklendi. Bugün bir şey yapma."
   },
   "2026-12-19": {
-    "not": "Kuzey ışıkları iglo uzun videosu bilgisayardaki Claude tarafından YouTube'da planlandı, bugün 20:00'de kendiliğinden yayınlanacak (tekrar yükleme). 20:00'den sonra videoya şu yorumu yazıp sabitle: \"Where are you listening from tonight? 🌙 Sleep well.\" Kuzey ışıkları Shorts'larının (17 ve 29 Kasım) İlgili videosu olarak bugünkü iglo videosunu bağla. 'Christmas Sleep Windows 🎄' listesinde iglo videosu fiyort videosunun hemen altında olmalı; değilse ekle ya da taşı.",
+    "not": "Kuzey ışıkları iglo uzun videosu bilgisayardaki Claude tarafından YouTube'da planlandı, bugün 20:00'de kendiliğinden yayınlanacak (tekrar yükleme). 20:00'den sonra videoya şu yorumu yazıp sabitle: \"Where are you listening from tonight? 🌙 Sleep well.\" Kuzey ışıkları Shorts'larının (17 ve 29 Kasım) İlgili videosu olarak bugünkü iglo videosunu bağla. Oynatma listesi sırası 9 Aralık'ta ayarlandı (iglo 4. sırada).",
     "planli_uzun": "11-aurora-igloo"
   },
   "2026-12-20": {
     "planli_shorts": true
   },
   "2026-12-23": {
-    "not": "Noel treni (4K) 14 Kasım'da yüklendi ve bugün 20:00'de kendiliğinden yayınlanacak; bugün bir şey YÜKLEME. Yayından sonra videonun açıldığını ve Kısıtlamalar sütununda 'Yok' yazdığını kontrol et. Noel treni Shorts'unun (20 Aralık) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra). Haftalık tutma verisini (K3) Claude Windsor'dan kendisi çekiyor; ekran görüntüsü gerekmez. 20:00'den sonra Noel treni videosunu aç > Kaydet > 'Christmas Sleep Windows 🎄' listesine ekle."
+    "not": "Noel treni (4K) 14 Kasım'da yüklendi ve bugün 20:00'de kendiliğinden yayınlanacak; bugün bir şey YÜKLEME. Yayından sonra videonun açıldığını ve Kısıtlamalar sütununda 'Yok' yazdığını kontrol et. Yayından sonra iki Noel treni Shorts'unun (20 Aralık ve yarın, 24 Aralık'ta yayınlanacak POV) İlgili videosu olarak bugünkü videoyu bağla. 24 Aralık POV'u planlı olduğu için şimdiden düzenlenebilir. Haftalık tutma verisini (K3) Claude Windsor'dan kendisi çekiyor; ekran görüntüsü gerekmez. 20:00'den sonra Noel treni videosunu aç > Kaydet > 'Christmas Sleep Windows 🎄' listesine ekle."
   },
   "2026-12-24": {
-    "shorts": [
-      "12-christmas-train",
-      "shorts2"
-    ],
-    "not": "Bu Shorts'u yüklerken İlgili video olarak Noel treni 3 saatlik videosunu seç (o video yayında)."
+    "not": "Kontrol: bugünkü Shorts'un İlgili videosu Noel treni 3 saatlik videosu olmalı; boşsa bağla.",
+    "planli_shorts": true
   },
   "2026-12-26": {
-    "shorts": [
-      "14-new-year-loft",
-      "shorts"
-    ]
+    "planli_shorts": true
   },
   "2026-12-28": {
-    "uzun": "14-new-year-loft",
-    "not": "Yılbaşı çatı katı Shorts'unun (26 Aralık) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra). Bu videoyu yüklerken/düzenlerken 'Christmas Sleep Windows 🎄' oynatma listesine ekle."
+    "not": "Yılbaşı çatı katı uzun videosu bilgisayardaki Claude tarafından YouTube'da planlandı, bugün 20:00'de kendiliğinden yayınlanacak (tekrar yükleme). 20:00'den sonra videoya şu yorumu yazıp sabitle: \"Where are you listening from tonight? 🌙 Sleep well.\" Yılbaşı çatı katı Shorts'unun (26 Aralık) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra). Video 'Christmas Sleep Windows 🎄' listesine zaten eklendi.",
+    "planli_uzun": "14-new-year-loft"
   },
   "2026-12-30": {
     "shorts": [
