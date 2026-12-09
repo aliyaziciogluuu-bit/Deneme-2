@@ -133,4 +133,5 @@ Karamel/adam karakterleri ve insan yüzü tepkileri (yüzsüz, karaktersiz kanal
 | em3 | Çift Camın Arasında Buğu Varsa Ne Demek? | 1/2/1/2/1 = 7 | yeniden çerçeve: "Çift Cam Neden Buğu Yapar? Yeri Çok Şey Söyler" (9) |
 | em4 | Kombi Basıncı Neden Düşer? | 2/2/1/2/1 = 8 | kalsın (arama sorgusu) |
 | em5 | Kombide Alev Sönerse Ne Olur? | 2/2/2/1/2 = 9 | kalsın |
-| em6 | Yoğuşmalı Kombi Nedir? Farkı Ne? | 1/1/1/1/1 = 5 | yeniden çerçeve: "Kombinin Borusundan Akan Su Ne? 💧" (8; videoda "oluşan su ince bir borudan akıp gider") |
+| em6 | Yoğuşmalı Kombi Nedir? Farkı Ne? | 1/1/1/1/1 = 5 | → "Yoğuşmalı Kombinin Borusundan Akan Su Nedir? 💧" (metin editörü: kapak YOĞUŞMALI/NEDİR? ile uyum) |
+- Başlık, kapak ve ilk 10 sn'deki cümle aynı soruyu sorar; başlığın cevabı ilk 8 sn içinde duyulur (metin editörü, 10 Ara).
