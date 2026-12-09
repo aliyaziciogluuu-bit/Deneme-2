@@ -1,0 +1,59 @@
+{
+ "000": {
+  "yazi": "Yoğuşmalı kombi, uygun koşullarda kaçan ısının bir kısmını geri alır.",
+  "duyulan": "Yoğuşmalı kombi, uygun koşullarda kaçan ısının bir kısmını geri alır.",
+  "hata": 0,
+  "sure": 4.1,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "001": {
+  "yazi": "Klasik kombide bu ısı, atık gazla dışarı gider.",
+  "duyulan": "Klasik kombide bu ısı atık gazla dışarı gider.",
+  "hata": 0,
+  "sure": 2.33,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Bunda atık gaz, dönen serin suyu ısıtan bir eşanjörden geçer.",
+  "duyulan": "Bunda atık gaz, dönen serin suyu ısıtan bir eşanjörden geçer.",
+  "hata": 0,
+  "sure": 4.0,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Gazdaki buhar su olurken ısısını dönen suya verir.",
+  "duyulan": "gazdaki buhar su olurken ısısını dönen suya verir.",
+  "hata": 0,
+  "sure": 3.24,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Oluşan su, ince bir borudan akıp gider.",
+  "duyulan": "oluşan su ince bir borudan akıp gider.",
+  "hata": 0,
+  "sure": 2.68,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Dönen su ne kadar serinse, buhar o kadar kolay yoğuşur.",
+  "duyulan": "Dönen sun ne kadar serinse, buhar o kadar kolay yoğuşur.",
+  "hata": 1,
+  "sure": 3.64,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Soğukta bu boru donarsa, kombi durabilir. Sebebini yetkili servis bulur.",
+  "duyulan": "Soğukta bu boru donarsa, kombi durabilir. Sebebini yetkili servis bulur.",
+  "hata": 0,
+  "sure": 4.58,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Senin kombin hangisi, klasik mi yoğuşmalı mı?",
+  "duyulan": "Senin kombin hangisi? Klasik mi, yoğuşmalı mı?",
+  "hata": 0,
+  "sure": 2.36,
+  "uygun": true
+ }
+}

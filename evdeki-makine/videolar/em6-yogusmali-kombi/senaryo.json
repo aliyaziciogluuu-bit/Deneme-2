@@ -26,8 +26,8 @@
    "ad": "Kanca",
    "cumleler": [
     {
-     "yazi": "Yoğuşmalı kombi, bacadan kaçacak ısının bir kısmını geri alır.",
-     "dayanak": "'This recovers the latent heat of vaporisation, which would otherwise have been wasted.' (19 R1)",
+     "yazi": "Yoğuşmalı kombi, uygun koşullarda kaçan ısının bir kısmını geri alır.",
+     "dayanak": "'This recovers the latent heat of vaporisation, which would otherwise have been wasted.' (19 R1); 'When operated in the correct circumstances' (10 J1)",
      "sahne": "u6 klibi: kanatlarda damlalar, atık gaz noktaları",
      "sfx": [
       {
@@ -70,7 +70,7 @@
      ]
     },
     {
-     "yazi": "Gazdaki buhar su olur ve ısısını suya bırakır.",
+     "yazi": "Gazdaki buhar su olurken ısısını dönen suya verir.",
      "dayanak": "'condensing water vapour found in the exhaust gases in a heat exchanger to preheat the circulating water' (10 J1 / 19 R1)",
      "sahne": "u6 klibi yakın: damlalar oluşur",
      "sfx": [
@@ -83,7 +83,7 @@
      ]
     },
     {
-     "yazi": "Oluşan su, ince bir borudan dışarı akar.",
+     "yazi": "Oluşan su, ince bir borudan akıp gider.",
      "dayanak": "'Condensing the flue gases produces moisture, which usually drains away harmlessly through a thin pipe.' (01 A13)",
      "sahne": "u6: Tahliye borusu etiketi",
      "sfx": [
@@ -142,7 +142,7 @@
    ]
   }
  ],
- "aciklama": "Yoğuşmalı kombi nedir? Bacadan kaçacak ısının bir kısmını geri alan kombi. 💧\nÖnceki makine: Kombide alev sönerse ne olur? 🔥\nKlasik kombide bu ısı atık gazla dışarı gider. Yoğuşmalı kombide atık gaz, peteklerden dönen serin suyu ısıtan bir eşanjörden geçer; gazdaki buhar yoğuşur ve ısısını suya bırakır.\nOluşan su ince bir borudan atılır. Dönen su ne kadar serinse buhar o kadar kolay yoğuşur.\nSoğuk havada bu boru donarsa kombi durabilir. Kombinin içini açma; nedenini yetkili servis bulur.\nKarbonmonoksit renksiz ve kokusuzdur: evde dedektör bulundur, kombine düzenli yetkili servis bakımı yaptır. Şüphede cihazı kullanma, dışarı çık, yardım iste.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇\n",
+ "aciklama": "Yoğuşmalı kombi nedir? Uygun koşullarda bacadan kaçacak ısının bir kısmını geri alan kombi. 💧\nÖnceki makine: Kombide alev sönerse ne olur? 🔥\nKlasik kombide bu ısı atık gazla dışarı gider. Yoğuşmalı kombide atık gaz, peteklerden dönen serin suyu ısıtan bir eşanjörden geçer; gazdaki buhar su olurken ısısını dönen suya verir.\nOluşan su ince bir borudan akıp gider. Dönen su ne kadar serinse buhar o kadar kolay yoğuşur.\nSoğuk havada bu boru donarsa kombi durabilir. Kombinin içini açma; nedenini yetkili servis bulur.\nKarbonmonoksit renksiz ve kokusuzdur: evde dedektör bulundur, kombine düzenli yetkili servis bakımı yaptır. Şüphede cihazı kullanma, dışarı çık, yardım iste.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇\n",
  "sabit_yorum": "Senin kombin hangisi, klasik mi yoğuşmalı mı? 👇",
  "etiketler": [
   "yoğuşmalı kombi nedir",

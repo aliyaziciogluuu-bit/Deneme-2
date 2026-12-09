@@ -73,7 +73,15 @@ YATAY_KAM = {"k1": ((0.55, -2.7, 1.38), (0.38, -0.1, 1.3), 26), "k1b": ((0.3, -1
              "k2": ((0.6, -3.1, 1.12), (0.42, -0.05, 1.06), 24), "k6": ((0.6, -2.5, 1.42), (0.3, KY, 1.36), 28)}
 
 
+DIKEY_KAM = {   # Shorts (dikey) için yatay tasarlanan ayrıntı sahnelerinin kadrajı
+    "u6": ((0.2, -1.15, 0.12), (0.03, 0, 0.03), 38),
+    "u4": ((0.1, -1.45, 0.2), (0.07, 0, 0.0), 34),
+    "u3": ((0.15, -1.8, 0.3), (0, 0, 0.2), 38),
+}
+
+
 def kamera(kp, hp, lens, f=None):
+    if not YATAY and SAHNE in DIKEY_KAM: kp, hp, lens = DIKEY_KAM[SAHNE]
     if YATAY:
         if SAHNE in YATAY_KAM: kp, hp, lens = YATAY_KAM[SAHNE]
         else: lens = lens * 0.72   # ayrıntı çekimleri: yatayda biraz geniş
@@ -752,7 +760,7 @@ elif SAHNE in ("u2", "u2b", "u2c", "u9"):   # ateşleme / alev söner, gaz vanas
         else: kamera((0.03, -1.25, 0.14), (-0.035, 0, 0.05), 40, 5.0)   # dikey: çubuk, alev, kart ve vana birlikte
     isiklar_detay()
 elif SAHNE in ("u3", "u3b"):   # petek: su girer/çıkar · üstte hava
-    kutu("p_duvar", (0, 0.08, 0.3), (2, 0.02, 1.2), duvar_m)
+    kutu("p_duvar", (0, 0.08, 0.3), (4, 0.02, 3.0), duvar_m)
     for i in range(10):
         kutu(f"pd{i}", (-0.27 + i * 0.06, 0, 0.3), (0.045, 0.07, 0.5), malzeme(f"pd_m{i}", (0.88, 0.89, 0.9), puruz=0.3, alfa=0.35), 0.01)
     silindir("p_ust", (0, 0, 0.53), 0.018, 0.64, petek_m, "x"); silindir("p_alt", (0, 0, 0.07), 0.018, 0.64, petek_m, "x")
@@ -909,11 +917,7 @@ SERBEST = {   # sahne başına serbest etiketler: (yazı, hedef, yön)
     "u1": [("Oda termostatı", (-0.9, -0.03, 1.5), (0, 0, 0.15)), ("Kombi", (KX, YF, KZ + 0.2), (0, 0, 0.25))],
     "u2": [("Gaz memeleri", (-0.1, 0, 0.035), (-0.08, 0, -0.12)), ("Alev çubuğu", (0.2, 0.02, 0.1), (0.06, 0, 0.12)), ("Gaz vanası", (-0.3, 0, -0.06), (-0.02, 0, -0.1))],
     "u2b": [("Alev çubuğu", (0.2, 0.02, 0.1), (0.06, 0, 0.12)), ("Gaz vanası", (-0.3, 0, -0.06), (-0.02, 0, -0.1))],
-    "u2c": [("Alev çubuğu", (0.2, 0.02, 0.1), (0.06, 0, 0.12)), ("Akım", (0.15, 0.0, 0.07), (-0.1, 0, 0.1)), ("Elektronik kart", (0.05, 0.09, -0.11), (0.05, 0, -0.1))],
-}
-SERBEST_SABIT = {   # dikey (Shorts) elle konumlar: (yazı → (x, y))
-    "u2c": {"Alev çubuğu": (0.72, 0.89), "Akım": (0.36, 0.89), "Elektronik kart": (0.36, 0.37)},
-    "u2b": {"Alev çubuğu": (0.72, 0.89), "Gaz vanası": (0.24, 0.89)},
+    "u2c": [("Alev çubuğu", (0.2, 0.02, 0.1), (0.06, 0, 0.12)), ("Akım", (0.15, 0.0, 0.07), (-0.1, 0, 0.1)), ("Kontrol devresi", (0.05, 0.09, -0.11), (0.05, 0, -0.1))],
     "u9": [("Kireç", (0, 0, 0.2), (0.12, 0, 0.12))],
     "u3": [("Sıcak su girer", (-0.42, 0, 0.53), (0, 0, 0.1)), ("Serinleyen su çıkar", (0.42, 0, 0.07), (0, 0, -0.1))],
     "u3b": [("Sıkışan hava", (0, 0, 0.47), (0.1, 0, 0.12))],
@@ -924,6 +928,12 @@ SERBEST_SABIT = {   # dikey (Shorts) elle konumlar: (yazı → (x, y))
     "u6b": [("Donmuş yoğuşma borusu", (0, -0.08, 0.15), (0.12, 0, 0.08))],
     "u7": [("Termostatik vana", (-0.05, 0, -0.09), (0, 0, 0.12))],
     "u8": [("Karbonmonoksit dedektörü", (0, -0.02, 2.1), (0, 0, 0.08))],
+}
+SERBEST_SABIT = {   # dikey (Shorts) elle konumlar: (yazı → (x, y))
+    "u2c": {"Alev çubuğu": (0.72, 0.89), "Akım": (0.36, 0.89), "Kontrol devresi": (0.36, 0.37)},
+    "u2b": {"Alev çubuğu": (0.72, 0.89), "Gaz vanası": (0.24, 0.89)},
+    "u6b": {"Donmuş yoğuşma borusu": (0.5, 0.82)},
+    "u3": {"Sıcak su girer": (0.3, 0.86), "Serinleyen su çıkar": (0.6, 0.36)},
 }
 for (y_, h_, yon_) in SERBEST.get(SAHNE, []): etiket_serbest(y_, h_, yon_, None if YATAY else SERBEST_SABIT.get(SAHNE, {}).get(y_))
 vurgula()

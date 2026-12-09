@@ -26,7 +26,7 @@
    "ad": "Kanca",
    "cumleler": [
     {
-     "yazi": "Alev sönerse, kombi gazı kendiliğinden keser.",
+     "yazi": "Alev sönerse, kombi gazı kesecek şekilde tasarlanmıştır.",
      "dayanak": "'designed to stop flammable gas going to the burner of a gas appliance if the flame is extinguished' (17 A7)",
      "sahne": "u2b klibi: alevler söner, vana kolu döner",
      "sfx": [
@@ -39,8 +39,8 @@
      ]
     },
     {
-     "yazi": "Bunu sağlayan, alevin içine uzanan ince bir çubuk.",
-     "dayanak": "'household gas furnaces and boilers, where they are called flame rods' (17 A4)",
+     "yazi": "Birçok kombide bunu, alevi algılayan ince bir çubuk sağlar.",
+     "dayanak": "'household gas furnaces and boilers, where they are called flame rods' (17 A4); A9: birden çok yöntem var → 'birçok'",
      "sahne": "kp_cubuk x-ray + u2c (Alev çubuğu etiketi)",
      "sfx": [
       {
@@ -57,7 +57,7 @@
    "ad": "Nasıl çalışır",
    "cumleler": [
     {
-     "yazi": "Çubuktan alevin içine küçük bir elektrik akımı geçer.",
+     "yazi": "Alevden bu çubuğa elektrik akımı geçer.",
      "dayanak": "'the burner flame to be detected by passing an electric current through the flame' (17 A3)",
      "sahne": "u2c klibi: sarı akım noktaları çubuktan aleve, brülöre",
      "sfx": [
@@ -70,7 +70,7 @@
      ]
     },
     {
-     "yazi": "Alev sönünce akım kesilir. Kart, gaz vanasını kapatır.",
+     "yazi": "Alev sönünce akım kesilir. Kontrol devresi gaz vanasını kapatır.",
      "dayanak": "'received by the flame rectification circuit inside an ignition controller connected to the gas valve' (17 A3); 'cut off the supply of fuel if the flame fails' (17 A6)",
      "sahne": "u2b klibi: alev ve akım kaybolur, vana kolu kapanır; u2c kart",
      "sfx": [
@@ -129,7 +129,7 @@
    ]
   }
  ],
- "aciklama": "Kombide alev sönerse ne olur? Kombi gazı kendiliğinden keser. 🔥\nÖnceki makine: Kombi basıncı neden düşer? 🔥\nAlevin içine uzanan ince bir çubuktan küçük bir elektrik akımı geçer. Alev sönünce akım kesilir ve kart gaz vanasını kapatır. Amaç, gazın cihazda ya da odada birikmesini önlemek.\nAlev sık sönüyorsa kirli çubuk olası nedenlerden biridir; başka nedenler de olabilir. Kombinin içini açma, nedenini yetkili servis bulur.\nGaz kokusu alırsan cihazı kullanma, elektrik düğmelerine dokunma, ortamı havalandır ve gaz acil hattını ara.\nKarbonmonoksit renksiz ve kokusuzdur: evde dedektör bulundur, kombine düzenli yetkili servis bakımı yaptır. Şüphede cihazı kullanma, dışarı çık, yardım iste.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇\n",
+ "aciklama": "Kombide alev sönerse ne olur? Kombiler, alev sönünce gazı kesecek şekilde tasarlanır. 🔥\nÖnceki makine: Kombi basıncı neden düşer? 🔥\nBirçok kombide alevi ince bir çubuk algılar: alevden bu çubuğa elektrik akımı geçer. Alev sönünce akım kesilir ve kontrol devresi gaz vanasını kapatır. Amaç, gazın cihazda ya da odada birikmesini önlemek.\nAlev sık sönüyorsa kirli çubuk olası nedenlerden biridir; başka nedenler de olabilir. Kombinin içini açma, nedenini yetkili servis bulur.\nKarbonmonoksit renksiz ve kokusuzdur: evde dedektör bulundur, kombine düzenli yetkili servis bakımı yaptır. Şüphede cihazı kullanma, dışarı çık, yardım iste.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇\n",
  "sabit_yorum": "Senin kombin hiç kendiliğinden durdu mu? 👇",
  "etiketler": [
   "kombide alev sönerse ne olur",
