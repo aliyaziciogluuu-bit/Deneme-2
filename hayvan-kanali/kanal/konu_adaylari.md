@@ -113,3 +113,45 @@ Kalıp: beden + herkesin yaptığı küçük hareket + "sakın yapma" (hapşır�
 
 ## 08.12.2026 22:18 – z15 seçimi
 - z15: **Yılbaşı fişeği ve köpek** (3 Ara tarama 13. sıra; mevsim). Kanal sahibi seçti. İskelet: iyi sonuç (doğru yapınca ne olur) — z13 uyarı, z12 süreç, z9 uyarı, z14 süreç sonrası. Yayın hedefi 28–30 Ara (31 Ara öncesi).
+
+## 10.12.2026 00:08 – "Herkes Merak Eder mi?" (HM) puanlaması (kanal sahibi kuralı; ölçüt: avlu-konu-avcisi SKILL.md)
+Sıra: sen · tek soru · şaşırtma · ilk kare · paylaşma (her biri 0–2).
+
+### Planlı (teslim edildi; yayın tarihine dokunulmadı)
+| Video | Yayın | HM | Not |
+|---|---|---|---|
+| Boynunu Çıtlatma! | 10 Ara | 2+2+2+1+2 = 9 | üret ✓ |
+| Donan Eli Karla Ovmak Doğru mu? | 14 Ara | 2+2+2+1+2 = 9 | ✓ |
+| Suyu Mikrodalgada Sakın Fazla Isıtma! | 18 Ara | 2+2+2+2+2 = 10 | ✓ |
+| Horoz Kendi Sesinden Sağır Olur mu? | 19 Ara | 1+2+2+1+1 = **7** | çerçeve zayıf: izleyicinin kendisine dokunmuyor. Öneri (yalnız başlık, video aynı): "Horoz Kulağının Dibinde Ötse Ne Olur? 🐓" → sen 2 · paylaşma 2 → 9. Başlık iddiası videodaki bilgiyle uyumlu mu bilgi kontrolüne sorulacak. Kanal sahibi kararı bekleniyor. |
+| Bu Sivilceyi Sıkma! | 21 Ara | 2+2+2+2+2 = 10 | ✓ |
+| Köpek Yaranı Yalarsa Ne Olur? | 23 Ara | 2+2+2+1+2 = 9 | ✓ |
+| Fişek Gecesi Köpek Nasıl Sakin Kalır? | 28 Ara | 2+2+1+1+2 = 8 | ✓ (şaşırtma zayıf) |
+
+### Bekleyen adaylar
+| Konu | HM | Karar |
+|---|---|---|
+| Telefonu yastık altında şarj etme | 10 | üret |
+| Kulağa pamuklu çubuk sokma | 10 | üret |
+| Çiğ tavuğu yıkama | 10 | üret |
+| Sinek yemeğe kusar | 10 | üret (6 bacak denetimi) |
+| Gözünü ovma | 9 | üret |
+| Yüz akarı | 9 | üret (8 bacak denetimi) |
+| Yastıktaki akarlar | 9 | üret (8 bacak denetimi) |
+| Kaputtaki kedi (kış) | 9 | üret; kaynak zayıftı → kaynak aranmalı |
+| Sifon bulutu – diş fırçası | 9 | üret |
+| Lensle duş / uyuma | 8 | üret |
+| Kedi kumu – Toxoplasma | 8 | üret |
+| Kediye insan ağrı kesicisi | 8 | üret |
+| Kar küresi antifriz | 8 | üret |
+| Donmuş cama sıcak su | 8 | üret |
+| Kuru çam ağacı yangını | 8 | üret (mevsim) |
+| z6 Çamdaki Bu Keseden Köpeğini Uzak Tut! (bilgi ONAY) | 1+1+2+2+2 = **7** | çerçeve: yalnız köpek sahibine hitap ediyor → "Çamdaki Bu Beyaz Keseye Dokunma!" (tüyler insanda da kaşıntı/döküntü yapar + köpek) → 9. İnsan iddiası için bilgi kontrolü yeniden. |
+| Kuduz: belirti çıkınca geç | 7 | çerçeve: "Seni Kedi Isırırsa İlk Ne Yaparsın?" → tekrar puan |
+| Donup dirilen kurbağa | 7 | çerçeve zor (tür Türkiye'de yok, "sen" yok) → beklemede |
+| Kafasız tavuk 18 ay | 7 | şiddet/yaş riski → sıradan çıkar |
+| Kar tuzu – pati | 6 | çerçeve: "Kışın Köpeğinin Patisini Yıka" → tekrar puan |
+| İneğe mıknatıs | 5 | üretme (sıradan çıkar) |
+| Teflon dumanı – muhabbet kuşu | 5 | üretme (sıradan çıkar) |
+
+Not (Windsor sorusu): "Duvardaki Kertenkele Yemeğe Düşerse Zehirler mi?" uzun videosunun 7,7 B izlenmesinin ≈%98'i ücretli tanıtımdan (ilerleme.md 21–22 Kas: 4,1 B reklam, organik 54). Organik başarı sayılmaz.

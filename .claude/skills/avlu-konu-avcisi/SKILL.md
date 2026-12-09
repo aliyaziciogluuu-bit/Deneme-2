@@ -7,6 +7,16 @@ description: Avludaki Komşular Zack tarzı Shorts'ları için haftalık konu ad
 
 Veri şunu gösteriyor: izlenmeyi en çok **konu + kapak yazısı** belirliyor (Instagram: salyangoz parazit 1.278, bilinen bilgi kedi dili 120; YouTube: "sen" + tehdit içeren sivrisinek %69). Konu seçimi işin en değerli adımı.
 
+## HERKES MERAK EDER Mİ? TESTİ (10.12.2026 00:08, kanal sahibi: "Konu seçerken 'bu soruyu konuyla ilgilenmeyen biri bile merak eder mi?' sorusu en önemlisi") — EN ÜST ŞART
+Veri (Windsor, son 30 gün): Shorts'lar 1.000–2.000 izlenmede tavan yapıyor; izleme oranı (%43–%88) tavanı değiştirmiyor. Tavanı aşan konu: herkesin hayatına dokunan (hapşırık, kedi dili, dil–direk). En kötüler tür bilgisi isteyen niş konular (göz kapağı olmayan kertenkele 41, kirpi köpük 50, salyangoz 70).
+Her soru 0–2, toplam 10:
+1. **Sen/ben:** izleyicinin bedenine, evine, evcil hayvanına, çocukluğuna ya da günlük hayatına dokunuyor mu?
+2. **Tek cümle soru:** başlık, konuyu bilmeyen 12 yaşındaki çocuğun da 60 yaşındakinin de anlayacağı tek soru mu? Tür adı bilmek gerekmez.
+3. **Şaşırtma:** "Sanıyordun ki X, aslında Y" ya da "Bunu yaparsan ne olur?" sonucu var mı?
+4. **Görsel kanca:** sonuç ilk karede gösterilebiliyor mu?
+5. **Paylaşma:** biri bunu "bunu bilmiyordun" diye ailesine gönderir mi?
+Karar: **8–10 üret · 6–7 çerçeveyi yeniden yaz, tekrar puanla · 0–5 üretme.** Elenen konu atılmaz, evrensel çerçeveye çevrilir (ör. "Göz Kapağı Olmayan Kertenkele" → "Tavandaki Kertenkele Üstüne Düşer mi?"). Puan aday tablosunda "HM" sütununa yazılır; diğer puanlar bundan sonra gelir. Çerçeve değişince bilgi kontrolü yeniden yapılır.
+
 ## ŞART: her konu için en yüksek izlenme + tıklanma olasılığı (2 Ara, kanal sahibi: "viral ya da viral olabilecek, izlenmesi ve tıklanması en olası olanlar — bunu her konu için")
 Bu şart istisnasız HER konu aramasında ve HER aday için geçerlidir. Amaç: izlenme ve tıklanma olasılığı en yüksek konuları seçmek. Aday iki yoldan biriyle girer:
 - **A) Viral olmuş:** aynı konu/soru üzerine en az 2 video ya da Shorts küresel ≥ 1 milyon veya Türkçe ≥ 100 bin görüntüleme almış (bağlantı + sayı + nereden okunduğu). Küçük kanalda (≤ 50 bin abone) patlamışsa artı.
