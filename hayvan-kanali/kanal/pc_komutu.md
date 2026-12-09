@@ -337,3 +337,5 @@ Başlamadan: "Yılan İneği Sağar mı? (Boş Kalan Memenin Şüphelileri)" lis
 **08.12.2026 23:42 — z15 KOMUTU:** kanal/pc_komut_z15.md (fişek–köpek 28 Ara Pzt 16:00; dosyalar Drive pc-yukleme-z15-fisek-kopek).
 
 ## ON ALTINCI KOMUT (09.12.2026 14:15 — abone dönüşümü: açıklama seri satırı, sabit yorum, kanal sayfası; kanal sahibi onayı "Hepsini yap") → kanal/pc_komut_abone.md
+
+## TEK KOMUT 2 (09.12.2026 22:05 — z15 yükleme + abone işleri + boyun sabit yorumu; PC_KOMUT_Z15 ve PC_KOMUT_ABONE yerine) → kanal/pc_komut_09aralik.md
