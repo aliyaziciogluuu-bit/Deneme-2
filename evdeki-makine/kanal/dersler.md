@@ -116,3 +116,11 @@ Karamel/adam karakterleri ve insan yüzü tepkileri (yüzsüz, karaktersiz kanal
 - kombi_sahne.py içindeki etiketleri_kur aday taraması yapar (engeller, çizgi kesişmesi, mesafe). Sahneye özel eylem noktaları ENGEL sözlüğüne yazılır.
 - Uzun videoda bir görüntü 8–10 sn'den uzun durmaz; aynı görsel tekrar edecekse x-ray yakın plan ya da klip ile bölünür (emU1 v2 kalite notu).
 - Kapak A/B/C yalnız yazıyla değil görselle de farklı olur; kapak görseli etiketsiz çizilir (`ETIKETSIZ=1`).
+
+## em5/em6 dersleri (9 Ara)
+- Animasyonlu parçanın dönme noktası kontrol edilir (kutu() nesnesinin merkezi dünya merkezinde kalabiliyor → `origin_set(ORIGIN_GEOMETRY)`); klipten sonra 6+ karelik şeritle bakılır.
+- Soru kapaklı Shorts: 1. cümle cevabın yarısı, 2. cümle açık döngü; kalıp her videoda değişir ("Peki…?" em4 ve em5'te kullanıldı → sıradakinde "Nasıl mı?", "Dur, bitmedi.", "Asıl ipucu şu:").
+- Shorts ≤30 sn: ara kanca eklemeden önce süre hesabı (ham ses / atempo + duraklar); `bitis_sn` 0,6'ya inebilir.
+- Kapak yazısı sönerken (ilk ≈2 sn) etiketli görüntü konmaz; ilk iki çekim yazısız.
+- Dikey ayrıntı sahnelerinde otomatik etiket taraması yetmezse `SERBEST_SABIT` ile elle konum verilir; tek görüntü ≤3,5 sn (yazısız yakın plan kırpmaları kullanılabilir).
+- "gaz" gibi kısa anahtar kelimeler müzikle yanlış duyulabilir ("kızın"); large-v3 doğrular, kanal sahibine dinletilir.

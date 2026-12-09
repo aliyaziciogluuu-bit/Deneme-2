@@ -5,3 +5,4 @@
 - Ses: Gemini TTS Puck, 7/7 cümle ilk denemede uygun. Son kontrol: BÜTÜN TESTLER GEÇTİ.
 - Kalite kontrol tur 1: ONAY (ses 8, görsel 7, teknik 9). Notlar: akım bloğu 4,9 sn, kapak sönerken etiket üstüne biniyor, ilk 10 sn 5 olay.
 - Metin editörü tur 1: RET (cevap 3 sn'de, açık döngü yok — tekrarlanan kusur). Düzeltme: 2. cümle "Peki kombi, alevi nasıl görür?" (açık döngü, gerilim efekti = 6. olay). Ara kanca "Şimdi alevi söndürelim." de denendi, süre 31,7 sn olduğu için çıkarıldı. İlk iki çekim yazısız (kapak/etiket çakışması yok), akım bloğu ikiye bölündü, bitiş 0,6 sn → 29,8 sn. 5. cümle yeniden okundu ("vanısını"). Son kontrol: BÜTÜN TESTLER GEÇTİ.
+- Metin editörü / kalite kontrol tur 2: ONAY. Teslim (9 Ara): em5_alev_sonerse.mp4 (= video.mp4, cmp aynı). Ek harcama: yalnız seslendirme.
