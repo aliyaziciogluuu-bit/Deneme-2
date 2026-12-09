@@ -111,5 +111,5 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 - Windsor: Evdeki Makine YouTube bağlı (hesap 173844, 9 Ara: 0 abone/0 izlenme). İlk Shorts 11 Ara'dan 2–3 gün sonra (≈14 Ara) izleme oranını Windsor'dan çek → kanal/veri/.
 ## em5 + em6 TESLİM (9 Ara)
 - em5_alev_sonerse.mp4 (29,8 sn) ve em6_yogusmali_kombi.mp4 (27,2 sn): bilgi ONAY, görsel KABUL, metin ONAY, kalite ONAY. 22 Ara hedefi (kombi uzun + 3 Shorts) tamam: em4, em5, em6 + emU1.
-- Yayın önerisi (kanal sahibi onayı bekleniyor): em5 Perşembe 17 Ara 19:10, em6 Pazar 20 Ara 19:10.
+- Yayın (kanal sahibi "Tamam", 9 Ara): em5 Perşembe 17 Ara 19:10, em6 Pazar 20 Ara 19:10 — bilgisayardaki oturum planlı yükleyecek.
 - Sıradaki: "petek neden ısınmaz" uzun video (emU1 kapanışında söz verildi) + petek Shorts'ları.
