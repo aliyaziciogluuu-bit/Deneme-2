@@ -1,0 +1,47 @@
+{
+ "000": {
+  "yazi": "Teyp kaseti yediğinde suçlu çoğu zaman kaset değil, teybin kendisi.",
+  "duyulan": "Teyp kaseti yediğinde suçlu çoğu zaman kaset değil, teybin kendisi.",
+  "hata": 0,
+  "sure": 4.12,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "001": {
+  "yazi": "Yıl doksan dört; bant, dönen bir mille lastik makaranın arasında çekilir.",
+  "duyulan": "Yıl 94, bant dönen bir mille lastik makaranın arasında çekilir.",
+  "hata": 0,
+  "sure": 4.48,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Bandı toplayan makara sarmayınca, çıkan bant birikir.",
+  "duyulan": "Bandı toplayan Makara sarmayınca, çıkan bant birikir.",
+  "hata": 0,
+  "sure": 3.4,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "003": {
+  "yazi": "Biriken bant teybin içinde mile ve lastiğe dolanıp kalabilir.",
+  "duyulan": "Biriken bant teybin içinde mile ve lastiğe dolanıp kalabilir.",
+  "hata": 0,
+  "sure": 3.64,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Sonra bandı çıkarıp kalemle dikkatle geri sararım.",
+  "duyulan": "Sonra bandı çıkarıp kalemle dikkatle geri sararım.",
+  "hata": 0,
+  "sure": 3.04,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Sevdiğim şarkının nakaratı o günden beri titrek; ben ona da alıştım.",
+  "duyulan": "Sevdiğim şarkının nakaratı o günden beri titrek, ben ona da alıştım.",
+  "hata": 0,
+  "sure": 4.16,
+  "uygun": true,
+  "tek_basina": true
+ }
+}

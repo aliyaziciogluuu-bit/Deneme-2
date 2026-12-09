@@ -486,7 +486,7 @@ class Sahne:
         # İlk KANCA_SURE saniye ekranın üst üçte birini dev, konturlu, renkli yazı kaplar; sonra solup sabit üst yazıya döner.
         self.kanca = None
         if DIKEY and self.senaryo.get("kanca"):
-            f = ImageFont.truetype(YAZI_KALIN, 170)
+            f = ImageFont.truetype(YAZI_KALIN, int(self.senaryo.get("kanca_punto", 170)))  # 9 Ara: senaryo "kanca_punto" ile küçültülebilir (2 satırda kalsın, saça değmesin)
             kelimeler = " ".join(self.senaryo["kanca"]).split()
             PAY = 150  # 3 Ara (z8): açılış vuruşu ilk 0,4 sn %7 büyütür; uzun kanca kelimesi (HAPŞIRIĞINI) kenardan taşıyordu
             while max(f.getlength(k) for k in kelimeler) > G - PAY and f.size > 96:
@@ -505,6 +505,8 @@ class Sahne:
             while len(satirlar_k) > 3 and f.size > 110:  # en çok 3 satır: hayvanın gözü yazının altında kalsın
                 f = ImageFont.truetype(YAZI_KALIN, f.size - 8)
                 satirlar_k = kir(f)
+            if self.senaryo.get("kanca_punto") and all(f.getlength(x) <= G - PAY for x in self.senaryo["kanca"]):
+                satirlar_k = list(self.senaryo["kanca"])  # 9 Ara: punto verilince satırlar kapakla aynı kırılır
             renkler = [(255, 255, 255), (255, 214, 64), (255, 72, 56), (255, 255, 255)]
             katlar = [yazi_katmani([x], f, renkler[i % 4], 12) for i, x in enumerate(satirlar_k)]
             UST = 70  # 8 Ara (ZK7 kalite kontrol): bant ekranın en üstünden başlasın; açılış vuruşunda üstte açık şerit kalıyordu

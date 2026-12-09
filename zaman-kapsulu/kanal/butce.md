@@ -23,3 +23,6 @@ Karakter referansları 4 × nano-pro ≈0,6 $ · sahne görselleri 10 ≈1,5 $ �
 - ZK7 film makinesi (08.12.2026 18:20): görseller 8 + 5 düzeltme ve yeniden üretim ≈ 1,95 $ · klipler 7 + 2 yeniden (s1a film ele dolandı, s6a ağız bozuldu) ≈ 3,15 $ · ses + 1 cümle yeniden ≈ 0,07 $ → **≈ 5,2 $** (tahmin 4,5 $ idi)
 - ZK karakter sayfaları (08.12.2026 22:25): gövde sayfası + yüz sayfası 2 × nano-pro ≈ 0,30 $ (kanal sahibi "ikisini de yap")
 - Seedance 2.0 A/B testi (08.12.2026 22:22): 1 klip 5 sn 720p ≈ 0,90 $ (kanal sahibi "evet yap")
+- ZK8 teyp ilk kare adayları (09.12.2026 01:50): 2 × nano-pro ≈ 0,30 $ (kanal sahibi "ZK8 konusunu seç başla")
+- ZK8 görseller (09.12.2026 01:50): 6 sahne + 3 düzeltme (s1a skala, s2a yeniden, s3a skala) ≈ 1,35 $ · ses ≈ 0,07 $
+- ZK8 klipler (09.12.2026 02:25): Seedance s1a ≈ 0,90 $ + Kling 6 × 0,35 = 2,10 $ · ses yeniden 3 cümle ≈ 0,03 $ → **ZK8 toplam ≈ 4,7 $**

@@ -74,3 +74,6 @@ YPP: 1 Şub 2027 sonrası yeni başvurular 1.000 abone + 8.000 saat/365 gün ya 
 - Eksi: 720p (1,5× büyütme, saçta hafif yumuşama), ≈0,90 $/klip (Kling 0,35 $); film şeridi "kameraya akan ışıklı bant"a dönüştü.
 - Denetçi puanı 6/10. Öneri: yalnız kanca çekiminde Seedance, gerisi Kling (video başı +0,55 $). Tek klip testi; karar kanal sahibinin.
 - (08.12.2026 22:30) Kanal sahibi kararı: yeni videolarda yalnız kanca klibi Seedance 2.0 (araclar/seedance_klip.py), gerisi Kling. ZK1–ZK7 olduğu gibi kalır.
+- (09.12.2026 01:02) Kanca puntosu ile ilk çekim kırpmasını baştan birlikte seç: yüz yakın plansa senaryoya "kanca_punto" ≤125–150 ve ilk alt çekimde kz ≥1,25 ky≈0,03; kancanın görünür olduğu 0–1,9 sn'de yakın vuruş yok, yüzsüz ara plan. Kapak = video kare 0.
+- (09.12.2026 01:50) Kapsül kameraya bakarken saat SOL bilekte = karenin izleyiciye göre SAĞ tarafı; model ters koyabiliyor (ZK8 s3a, s6a). İstemde "wristwatch on his left wrist, on the viewer's right side of the frame" yaz; yanlışsa görseli yatay çevir (içinde yazı yoksa).
+- (09.12.2026 02:30, ZK8) Makro nesne klipleri (Kling) neredeyse durağan çıkıyor: 4 sn'lik çekimde 2 sn'den uzun düşük hareket kalıyor. Makro çekimi ≤3 sn tut ya da araya Kapsül alt çekimi koy; istemde "the camera slowly orbits" gibi kamera hareketi iste.

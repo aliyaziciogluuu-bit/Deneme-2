@@ -1,0 +1,169 @@
+{
+ "dikey": true,
+ "beyan": "Görseller yapay zekâ ile üretilmiş 3D animasyondur; seslendirme yapay zekâ ile yapılmıştır. 'Ya olsaydı' bölümü basit bir hesaptır, gerçek fiyat iddiası değildir.",
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.77,
+ "glitch": false,
+ "muzik_db": -26,
+ "tur": "yaolsaydi",
+ "ses_adi": "Puck",
+ "uslup": "Energetic, curious young male narrator, native Istanbul Turkish, storyteller revealing a surprising fact to a friend, quick natural pace (about 2.6 words per second), amazed on the first line, nostalgic warmth on the 2005 lines, playful math on the what-if lines, calm wise tone on the value line, deadpan funny on the last line, smiling voice, natural, not cartoonish, not shouting, not robotic",
+ "seri": "zamankapsulu",
+ "karakter": "Kapsül (sabit sunucu karakter): 30'lu yaşlarda Türk erkek, kıvırcık koyu saç, ince bıyık, yuvarlak çerçeveli büyük gözlük, hardal sarısı örgü süveter yelek + beyaz gömlek, eski dijital kol saati. Türk 90'ları ev kartı: dantel örtü, tüplü TV, vitrinli büfe, halı, duvar saati. Logo, gerçek banknot deseni, portre, okunur yazı yok.",
+ "bitis_sn": 1.3,
+ "baslik": "Ya 6 sıfır hiç atılmasaydı? 💸",
+ "kanca": [
+  "HERKES",
+  "MİLYARDER"
+ ],
+ "muzik": "lyria_merak",
+ "ilk_kare": "Türk 90'ları salonu: Kapsül'ün küçük cüzdanından çığ gibi para fışkırıyor, ağzı açık kameraya bakıyor; kapak HERKES / MİLYARDER",
+ "kapsam": "Tek bilgi: 1 Ocak 2005'te 6 sıfır atıldı (1.000.000 TL = 1 YTL, 5083 sayılı Kanun). Ya olsaydı bölümü saf aritmetik (1 TL = 1.000.000 eski TL); gerçek fiyat rakamı yok. Ana ders: sıfır atmak paranın alım gücünü değiştirmez. Siyaset/hükümet yorumu, enflasyon suçlaması, 'ay sonu' esprisi YOK.",
+ "sahneler": [
+  {
+   "ad": "Kanca",
+   "cumleler": [
+    {
+     "yazi": "Altı sıfır atılmasaydı, cebinde bin lira olan herkes milyarder olurdu.",
+     "dayanak": "aritmetik: 1.000 TL × 1.000.000 = 1.000.000.000 eski TL (5083 s. Kanun oranı)",
+     "sahne": "s1: salonda cüzdandan para çığı, şaşkın yüz (ilk kare)",
+     "sfx": [
+      {
+       "ad": "freesound/kagit_hisirti.mp3",
+       "t": 0,
+       "db": -15,
+       "sure": 1.6
+      },
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 0.0,
+       "db": -20,
+       "sure": 0.8
+      }
+     ],
+     "sonra_bekle": 0.3
+    }
+   ]
+  },
+  {
+   "ad": "Geçmiş",
+   "cumleler": [
+    {
+     "yazi": "İki bin beşte bir milyon lira, tek bir Yeni Türk Lirası oldu.",
+     "dayanak": "TCMB Cumhuriyet Dönemi Banknotları: 6 sıfır, 1 Ocak 2005; 5083 s. Kanun (RG 31.01.2004/25363)",
+     "sahne": "s2: terazide dev eski para destesi = tek madeni para",
+     "sfx": [
+      {
+       "ad": "freesound/bozuk_para.mp3",
+       "t": 1.7,
+       "db": -15,
+       "sure": 0.55
+      }
+     ]
+    },
+    {
+     "yazi": "Paramız, dünyanın en değersiz paraları arasında sayılıyordu.",
+     "dayanak": "Basında Guinness 'en değersiz para' 1999–2004 (Wikipedia Turkish lira); 2000'de 1 $ ≈ 620.000 TL. Guinness birincil kaynak DEĞİL (doğrulanamadı)",
+     "sahne": "s4: Kapsül para yığınının üstünde, paralar rüzgârda uçuşuyor",
+     "sfx": [
+      {
+       "ad": "freesound/ruzgar.mp3",
+       "t": 0.0,
+       "db": -21,
+       "sure": 3.0
+      }
+     ],
+     "sonra_bekle": 0.3
+    }
+   ]
+  },
+  {
+   "ad": "Ya olsaydı",
+   "cumleler": [
+    {
+     "yazi": "Sıfırlar dursaydı, bugünkü iki yüzlük banknot iki yüz milyon olurdu.",
+     "dayanak": "aritmetik; TCMB Dolaşımdaki Banknotlar: E9 en büyük 200 TL (5 Ara 2026) — yayından önce yeniden bak",
+     "sahne": "s5: genel banknotun arkasından parlayan 3D sıfırlar dizilip uzuyor",
+     "sfx": [
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 0.2,
+       "db": -22,
+       "sure": 1.0
+      },
+      {
+       "ad": "freesound/zip_cizgi.mp3",
+       "t": 0.9,
+       "db": -21,
+       "sure": 0.6
+      }
+     ]
+    },
+    {
+     "yazi": "Bir simit için milyonlar sayar, maaşını milyarla alırdın.",
+     "dayanak": "aritmetik: simit > 1 TL → > 1.000.000 eski TL; maaş > 1.000 TL → > 1 milyar eski TL",
+     "sahne": "s6: simitçi tezgâhı, Kapsül tek simit için deste sayıyor",
+     "sfx": [
+      {
+       "ad": "freesound/para_sayma.mp3",
+       "t": 0.0,
+       "db": -19,
+       "sure": 2.2
+      }
+     ]
+    },
+    {
+     "yazi": "Ama simit yine aynı simit; sıfır atmak alım gücünü değiştirmez.",
+     "dayanak": "genel redenominasyon tanımı (Wikipedia Redenomination / Revaluation of the Turkish lira)",
+     "sahne": "s7: Kapsül simiti kaldırıp omuz silker",
+     "sfx": [
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 2.6,
+       "db": -24,
+       "sure": 1.0
+      }
+     ]
+    },
+    {
+     "yazi": "Üstelik sekiz basamaklı hesap makinen bu sıfırlara yetmezdi.",
+     "dayanak": "8 haneli cep hesap makinesi: 200.000.000 = 9 hane",
+     "sahne": "s8: Kapsül eski hesap makinesine sıfır basıyor, makine titreyip yayı fırlıyor (sessiz son espri)",
+     "sfx": [
+      {
+       "ad": "freesound/hesap_makinesi.mp3",
+       "t": 0.0,
+       "db": -22,
+       "sure": 0.7
+      },
+      {
+       "ad": "freesound/boing.mp3",
+       "t": 2.9,
+       "db": -19,
+       "sure": 0.7
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "kaynaklar": [
+  "TCMB — Cumhuriyet Dönemi Banknotları (emisyon grupları): https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Banknotlar/Cumhuriyet+Donemi+Banknotlari",
+  "TCMB — Dolaşımdaki Banknotlar: https://tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Banknotlar/Dolasimdaki+Banknotlar"
+ ],
+ "aciklama": "2005'te paramızdan 6 sıfır atıldı: 1.000.000 lira = 1 Yeni Türk Lirası. Peki o sıfırlar bugün hâlâ yerinde olsaydı? 💸\nÖnceki kapsül: Dolmuşta para şoföre nasıl ulaşırdı? 🚐\nSenin ilk hatırladığın banknot kaç milyonluktu? Yorumlara yaz 👇",
+ "imza": "⏳ ZAMAN KAPSÜLÜ\nGeçmişin bilmediğin sırları ve \"ya öyle olsaydı\" soruları. Yeni kapsülleri kaçırmamak için abone ol.",
+ "etiketler": [
+  "6 sıfır",
+  "yeni türk lirası",
+  "2005",
+  "nostalji",
+  "ya olsaydı",
+  "türk lirası",
+  "eski para",
+  "90lar",
+  "zaman kapsülü"
+ ],
+ "arsiv_cikan": "Cüzdanlarda yirmi milyonluk banknotlar dolaşıyordu.",
+ "sabit_yorum": "Hesap makinesi sıfırlara yetmeyen arkadaşını etiketle 👇"
+}
