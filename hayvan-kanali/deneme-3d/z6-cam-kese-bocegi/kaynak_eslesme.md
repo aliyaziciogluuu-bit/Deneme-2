@@ -22,5 +22,5 @@ TOPLAM: 9/10 (köpek çerçevesi 7 idi; yalnız köpek sahiplerine dokunuyordu).
 
 Önceki iki videodan farkı: z14 süreç, z15 iyi sonuç; bu video uyarı iskeleti (son uyarı z13, art arda değil). 2. ve 3. cümle iki ayrı daha kötü sonuç (göz, köpek dili), "çünkü" 4. cümlede (~9. sn); ara kanca "Dokunmasan bile" (z14 "Asıl sorun şu:", z15 "Dur, bitmedi:"). Hedef kitle insan + köpek sahibi.
 
-- Mevsim notu (10.12.2026): Bonamonte 2013 (açıldı): «The greatest part takes place from March to June, with a peak in April and May» (insan teması); Karakurum 2022: köpek teması Mart–Nisan.
+- Mevsim notu (10.12.2026): Bonamonte 2013 (açıldı): «The greatest part takes place from March to June, with a peak in April and May» (insan teması); Karakurum 2022: köpek başvuruları Nisan (2) ve Mayıs (1). Not: Bonamonte alıntıları bilgi kontrolünde tam metinden bağımsız açılamadı (PMC captcha), özetten doğrulandı; c4 ayrıca İlçin 2023 yerel dosyasıyla doğrulandı.
 - Revizyon 10.12.2026 (tur 1 RET): c3 'yalama' çıkarıldı, c4 ikinci kaynak eklendi, c5 yakınlık çekincesi, c6 ikiye bölündü (gecikmeden, temas), açıklamada 'yalayıp' ve 'kalıcı doku kaybı' düzeltildi.
