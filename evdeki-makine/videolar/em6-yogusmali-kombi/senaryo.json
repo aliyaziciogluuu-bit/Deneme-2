@@ -1,0 +1,162 @@
+{
+ "dikey": true,
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.74,
+ "glitch": false,
+ "muzik": "lyria_merak",
+ "muzik_db": -12,
+ "ses_adi": "Puck",
+ "seri": "evdekimakine",
+ "imza": "⚙️ EVDEKİ MAKİNE\nEvindeki aletin içini gör: nasıl çalışır, neden bozulur, nasıl tasarruf edilir. Yeni makineleri kaçırmamak için abone ol.",
+ "beyan": "Kesit görselleri 3D olarak hazırlanmıştır; seslendirme yapay zekâ ile yapılmıştır. Çizimler ölçekli değildir, parçalar okunurluk için büyük gösterilmiştir.",
+ "tur": "kisa",
+ "uslup": "Curious, warm young male narrator, native Istanbul Turkish, revealing a surprising little secret to a friend, quick natural pace (about 2.6 words per second), a tiny suspense pause before the reveal in the first two lines, confident and friendly, not shouting.",
+ "bitis_sn": 1.2,
+ "atempo": 1.1,
+ "iskelet": "d — karşılaştırma (em5: a süreç, em4: b neden bozulur). Kanca: cevabın yarısı 'kaçan ısının bir kısmını geri alır' → klasikte ısı atık gazla gider → yoğuşmalıda ek eşanjör → buhar yoğuşur, ısı suya → su borudan akar → serin dönüş daha iyi → kışın boru donarsa durabilir + servis → soru.",
+ "baslik": "Yoğuşmalı Kombi Nedir? Farkı Ne? 💧",
+ "kanca": [
+  "YOĞUŞMALI",
+  "NEDİR?"
+ ],
+ "ilk_kare": "Blender: yoğuşma eşanjörü yakın planı; kanatlarda mavi damlalar, turuncu atık gaz noktaları, beyaz tahliye borusu (u6), yazısız 0. kare.",
+ "kapsam": "Yoğuşmalı kombinin farkı: atık gazdaki su buharını yoğuşturup ısısını dönüş suyuna vermesi; yoğuşma suyunun ince borudan atılması; dönüş suyu serin oldukça daha iyi yoğuşma; kışın borunun donmasıyla durabilmesi. Verim yüzdesi ve derece YOK; boru çözme tarifi YOK.",
+ "sahneler": [
+  {
+   "ad": "Kanca",
+   "cumleler": [
+    {
+     "yazi": "Yoğuşmalı kombi, bacadan kaçacak ısının bir kısmını geri alır.",
+     "dayanak": "'This recovers the latent heat of vaporisation, which would otherwise have been wasted.' (19 R1)",
+     "sahne": "u6 klibi: kanatlarda damlalar, atık gaz noktaları",
+     "sfx": [
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 0.0,
+       "db": -15,
+       "sure": 0.7
+      }
+     ]
+    },
+    {
+     "yazi": "Klasik kombide bu ısı, atık gazla dışarı gider.",
+     "dayanak": "'which would otherwise have been wasted' (19 R1); baca atık gazı dışarı taşır (18 B1)",
+     "sahne": "u4 klibi: turuncu atık gaz bacadan dışarı",
+     "sfx": [
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 0.3,
+       "db": -15,
+       "sure": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Farkı",
+   "cumleler": [
+    {
+     "yazi": "Bunda atık gaz, dönen serin suyu ısıtan bir eşanjörden geçer.",
+     "dayanak": "'the flue gases pass out through a heat exchanger that warms the cold water returning from the radiators' (01 A12)",
+     "sahne": "kp_esanjor x-ray; u6",
+     "sfx": [
+      {
+       "ad": "freesound/klik.mp3",
+       "t": 0.4,
+       "db": -14,
+       "sure": 0.3
+      }
+     ]
+    },
+    {
+     "yazi": "Gazdaki buhar su olur ve ısısını suya bırakır.",
+     "dayanak": "'condensing water vapour found in the exhaust gases in a heat exchanger to preheat the circulating water' (10 J1 / 19 R1)",
+     "sahne": "u6 klibi yakın: damlalar oluşur",
+     "sfx": [
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 0.5,
+       "db": -15,
+       "sure": 0.5
+      }
+     ]
+    },
+    {
+     "yazi": "Oluşan su, ince bir borudan dışarı akar.",
+     "dayanak": "'Condensing the flue gases produces moisture, which usually drains away harmlessly through a thin pipe.' (01 A13)",
+     "sahne": "u6: Tahliye borusu etiketi",
+     "sfx": [
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 0.4,
+       "db": -15,
+       "sure": 0.5
+      }
+     ]
+    },
+    {
+     "yazi": "Dönen su ne kadar serinse, buhar o kadar kolay yoğuşur.",
+     "dayanak": "'The lower the return temperature to the boiler the more likely it will be in condensing mode.' (19 R3)",
+     "sahne": "u3 klibi: petekten serinleyen su çıkar",
+     "sfx": [
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 0.3,
+       "db": -15,
+       "sure": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Dikkat ve kapanış",
+   "cumleler": [
+    {
+     "yazi": "Soğukta bu boru donarsa, kombi durabilir. Sebebini yetkili servis bulur.",
+     "dayanak": "'In cold weather, however, the moisture can freeze inside the pipe and cause the entire boiler to shut down' (01 A13); 'A frozen condensate drain can cause boiler lockout' (10 J3); tamir tarifi yok",
+     "sahne": "u6b: dışarıda donmuş boru; k6",
+     "sfx": [
+      {
+       "ad": "freesound/hata.mp3",
+       "t": 0.9,
+       "db": -16,
+       "sure": 0.6
+      }
+     ]
+    },
+    {
+     "yazi": "Senin kombin hangisi, klasik mi yoğuşmalı mı?",
+     "dayanak": "kapanış sorusu = sabit yorum",
+     "sahne": "k1'e dönüş",
+     "sfx": [
+      {
+       "ad": "freesound/klik.mp3",
+       "t": 1.0,
+       "db": -14,
+       "sure": 0.3
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "aciklama": "Yoğuşmalı kombi nedir? Bacadan kaçacak ısının bir kısmını geri alan kombi. 💧\nÖnceki makine: Kombide alev sönerse ne olur? 🔥\nKlasik kombide bu ısı atık gazla dışarı gider. Yoğuşmalı kombide atık gaz, peteklerden dönen serin suyu ısıtan bir eşanjörden geçer; gazdaki buhar yoğuşur ve ısısını suya bırakır.\nOluşan su ince bir borudan atılır. Dönen su ne kadar serinse buhar o kadar kolay yoğuşur.\nSoğuk havada bu boru donarsa kombi durabilir. Kombinin içini açma; nedenini yetkili servis bulur.\nKarbonmonoksit renksiz ve kokusuzdur: evde dedektör bulundur, kombine düzenli yetkili servis bakımı yaptır. Şüphede cihazı kullanma, dışarı çık, yardım iste.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇\n",
+ "sabit_yorum": "Senin kombin hangisi, klasik mi yoğuşmalı mı? 👇",
+ "etiketler": [
+  "yoğuşmalı kombi nedir",
+  "yoğuşmalı kombi farkı",
+  "yoğuşma borusu",
+  "kombi nasıl çalışır",
+  "yoğuşmalı kombi",
+  "evdeki makine",
+  "nasıl çalışır"
+ ],
+ "kaynaklar": [
+  "Chris Woodford, \"Gas central heating boilers and furnaces - How do they work?\", Explain that Stuff: https://www.explainthatstuff.com/gasboilers.html",
+  "Wikipedia, \"Condensing boiler\": https://en.wikipedia.org/wiki/Condensing_boiler",
+  "Wikipedia, \"Flue\": https://en.wikipedia.org/wiki/Flue",
+  "Carbon monoxide poisoning (NHS): https://www.nhs.uk/conditions/carbon-monoxide-poisoning/"
+ ]
+}

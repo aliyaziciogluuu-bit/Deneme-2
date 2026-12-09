@@ -333,8 +333,12 @@ def etiket(ad, yon=(0.12, 0.0, 0.06)):
     if ad in PARCA: ETIKET.append((PARCA[ad]["yazi"], ("parca", ad), yon))
 
 
-def etiket_serbest(yazi, hedef, yon=(0.12, 0.0, 0.06)):
+SABIT = {}   # etiket yazısı → elle verilen ekran konumu (x, y), sahne/yön bazında
+
+
+def etiket_serbest(yazi, hedef, yon=(0.12, 0.0, 0.06), sabit=None):
     ETIKET.append((yazi, hedef, yon))
+    if sabit: SABIT[yazi] = sabit
 
 
 def etiketleri_kur(kam, olcek=1.0):
@@ -394,7 +398,12 @@ def etiketleri_kur(kam, olcek=1.0):
         if o.type == "MESH" and not o.hide_render and o.name.startswith(("ok", "Sphere", "petek", "mano", "ibre", "v_")):
             k_ = ekran_kutu([o], 0.008)
             if k_ and (k_[2] - k_[0]) < 0.5: engeller.append((k_, 2.0))
-    k_ = ekran_kutu([o for o in sc.objects if o.name.startswith("Cone")], 0.005)   # alevler
+    if not any(v["nes"] for v in PARCA.values()):   # ayrıntı sahnesi (kombi yok): görünen her nesne engel
+        for o in sc.objects:
+            if o.type == "MESH" and not o.hide_render and not o.name.startswith(("Cone", "akim")):
+                k_ = ekran_kutu([o], 0.004)
+                if k_ and (k_[2] - k_[0]) < 0.6 and (k_[3] - k_[1]) < 0.6: engeller.append((k_, 1.5))
+    k_ = ekran_kutu([o for o in sc.objects if o.name.startswith(("Cone", "akim"))], 0.005)   # alevler ve akım
     if k_ and (k_[2] - k_[0]) < 0.7: engeller.append((k_, 3.0))
     for p_ in ENGEL.get(SAHNE, []): engeller.append((nokta_kutu(p_, 0.03), 1.2 if SAHNE == "k2" else 4.0))
     for i, (yazi, hedef, yon) in enumerate(ETIKET):
@@ -430,6 +439,7 @@ def etiketleri_kur(kam, olcek=1.0):
                 d_ = math.hypot(x_ - qh.x, (y_ - qh.y) * (H / W)); c_ += 1.5 * max(0.0, d_ - 0.13) + 0.6 * max(0.0, 0.06 - d_) + 0.15 * math.hypot(x_ - q.x, y_ - q.y)
                 if best is None or c_ < best[0]: best = (c_, x_, y_)
         x, y = best[1], best[2]
+        if yazi in SABIT: x, y = SABIT[yazi]   # elle yerleşim (otomatik tarama bu sahnede yetersiz)
         print("ETIKET", yazi, "hedef", round(qh.x, 3), round(qh.y, 3), "yer", round(x, 3), round(y, 3), "maliyet", round(best[0], 3))
         cizgiler.append((qh.x, qh.y, x, y))
         yerlesen.append((x, y, wn, hn))
@@ -684,7 +694,7 @@ if SAHNE == "u1":   # termostat ısı ister → kombiye sinyal
     akis("sinyal", yol, 10, 0.008, isik_m("sinyal_m", (1.0, 0.6, 0.2), 5.0), 0.03)
     isik((-1.2, -2.2, 2.4), (-0.4, 0, 1.5), 220, 2.0, (1.0, 0.8, 0.6)); isik((1.0, -2.0, 1.6), (-0.4, 0, 1.5), 60, 2.0, (0.5, 0.65, 1.0))
     kamera((-0.45, -2.0, 1.45), (-0.42, 0, 1.5), 32, 5.6)
-elif SAHNE in ("u2", "u2b", "u9"):   # ateşleme / alev söner, gaz vanası kapanır / eşanjörde kireç
+elif SAHNE in ("u2", "u2b", "u2c", "u9"):   # ateşleme / alev söner, gaz vanası kapanır / u2c: alevden akım geçer / eşanjörde kireç
     kutu("u_brulor", (0, 0, 0), (0.42, 0.14, 0.05), celik, 0.004)
     alevler = []; alev_m.node_tree.nodes["Emission"].inputs[1].default_value = 2.2; alev2_m.node_tree.nodes["Emission"].inputs[1].default_value = 2.0
     for i in range(9):
@@ -707,6 +717,19 @@ elif SAHNE in ("u2", "u2b", "u9"):   # ateşleme / alev söner, gaz vanası kapa
         for a_ in alevler: a_.hide_render = True
         kamera((0.25, -0.55, 0.35), (0, 0, 0.2), 45, 6.0)
     else:
+        if SAHNE in ("u2b", "u2c"):   # em5: çubuk → alev → brülör akımı + kontrol kartı ve kablolar (kart gaz vanasını kapatır)
+            akim_m = isik_m("akim_m", (1.0, 0.9, 0.25), 6.0)
+            akim_yol = [(0.2, 0.02, 0.112), (0.17, 0.0, 0.09), (0.14, 0.0, 0.06), (0.12, 0.0, 0.028)]
+            akis("akim", akim_yol, 7, 0.0035, akim_m, 0.004)
+            kart_ = kutu("u_kart", (0.05, 0.09, -0.11), (0.14, 0.008, 0.07), malzeme("pcb_u", (0.05, 0.3, 0.12), puruz=0.5), 0.002)
+            for i in range(6):
+                kutu(f"u_kp{i}", (-0.0 + i * 0.02, 0.084, -0.11 + (0.012 if i % 2 else -0.01)), (0.01, 0.006, 0.01), malzeme(f"ukp{i % 3}", ((0.1, 0.1, 0.1), (0.75, 0.75, 0.78), (0.7, 0.55, 0.2))[i % 3], puruz=0.4))
+            kablo_m = malzeme("kablo_u", (0.08, 0.08, 0.09), puruz=0.5)
+            boru("kablo1", [(0.2, 0.02, 0.01), (0.2, 0.06, -0.02), (0.12, 0.085, -0.09)], 0.0025, kablo_m)
+            boru("kablo2", [(-0.02, 0.085, -0.11), (-0.2, 0.06, -0.08), (-0.3, 0.03, -0.03)], 0.0025, kablo_m)
+            if SAHNE == "u2b" and ANIM:   # alev sönünce akım da kesilir
+                for o in bpy.data.objects:
+                    if o.name.startswith("akim") and o.type == "MESH": anahtar(o, "hide_render", [(1, False), (14, True)])
         if SAHNE == "u2":
             gaz_m = isik_m("gaz", (0.55, 0.75, 1.0), 0.6); gz = []
             for i in range(30):
@@ -725,7 +748,8 @@ elif SAHNE in ("u2", "u2b", "u9"):   # ateşleme / alev söner, gaz vanası kapa
                 for a_ in alevler: anahtar(a_, "scale", [(1, (1, 1, 1)), (10, (1, 1, 1)), (16, (0.01, 0.01, 0.01))])
                 anahtar(kol, "rotation_euler", [(1, (0, 0, 0)), (18, (0, 0, 0)), (26, (0, math.radians(90), 0))])
         bpy.ops.object.light_add(type="POINT", location=(0, -0.12, 0.08)); pl = bpy.context.object; pl.data.energy = 3; pl.data.color = (0.5, 0.65, 1.0)
-        kamera((0.12, -0.62, 0.16), (-0.03, 0, 0.06), 40, 5.0)
+        if YATAY: kamera((0.12, -0.62, 0.16), (-0.03, 0, 0.06), 40, 5.0)
+        else: kamera((0.03, -1.25, 0.14), (-0.035, 0, 0.05), 40, 5.0)   # dikey: çubuk, alev, kart ve vana birlikte
     isiklar_detay()
 elif SAHNE in ("u3", "u3b"):   # petek: su girer/çıkar · üstte hava
     kutu("p_duvar", (0, 0.08, 0.3), (2, 0.02, 1.2), duvar_m)
@@ -885,6 +909,11 @@ SERBEST = {   # sahne başına serbest etiketler: (yazı, hedef, yön)
     "u1": [("Oda termostatı", (-0.9, -0.03, 1.5), (0, 0, 0.15)), ("Kombi", (KX, YF, KZ + 0.2), (0, 0, 0.25))],
     "u2": [("Gaz memeleri", (-0.1, 0, 0.035), (-0.08, 0, -0.12)), ("Alev çubuğu", (0.2, 0.02, 0.1), (0.06, 0, 0.12)), ("Gaz vanası", (-0.3, 0, -0.06), (-0.02, 0, -0.1))],
     "u2b": [("Alev çubuğu", (0.2, 0.02, 0.1), (0.06, 0, 0.12)), ("Gaz vanası", (-0.3, 0, -0.06), (-0.02, 0, -0.1))],
+    "u2c": [("Alev çubuğu", (0.2, 0.02, 0.1), (0.06, 0, 0.12)), ("Akım", (0.15, 0.0, 0.07), (-0.1, 0, 0.1)), ("Elektronik kart", (0.05, 0.09, -0.11), (0.05, 0, -0.1))],
+}
+SERBEST_SABIT = {   # dikey (Shorts) elle konumlar: (yazı → (x, y))
+    "u2c": {"Alev çubuğu": (0.72, 0.89), "Akım": (0.36, 0.89), "Elektronik kart": (0.36, 0.37)},
+    "u2b": {"Alev çubuğu": (0.72, 0.89), "Gaz vanası": (0.24, 0.89)},
     "u9": [("Kireç", (0, 0, 0.2), (0.12, 0, 0.12))],
     "u3": [("Sıcak su girer", (-0.42, 0, 0.53), (0, 0, 0.1)), ("Serinleyen su çıkar", (0.42, 0, 0.07), (0, 0, -0.1))],
     "u3b": [("Sıkışan hava", (0, 0, 0.47), (0.1, 0, 0.12))],
@@ -896,7 +925,7 @@ SERBEST = {   # sahne başına serbest etiketler: (yazı, hedef, yön)
     "u7": [("Termostatik vana", (-0.05, 0, -0.09), (0, 0, 0.12))],
     "u8": [("Karbonmonoksit dedektörü", (0, -0.02, 2.1), (0, 0, 0.08))],
 }
-for (y_, h_, yon_) in SERBEST.get(SAHNE, []): etiket_serbest(y_, h_, yon_)
+for (y_, h_, yon_) in SERBEST.get(SAHNE, []): etiket_serbest(y_, h_, yon_, None if YATAY else SERBEST_SABIT.get(SAHNE, {}).get(y_))
 vurgula()
 if sc.camera is not None and not os.environ.get("ETIKETSIZ"): etiketleri_kur(sc.camera)   # ETIKETSIZ=1: küçük resim için yazısız
 # ince kontur (parçalar birbirinden ayrışsın); etiketler ve soluk parçalar hariç değil — x-ray görünümü

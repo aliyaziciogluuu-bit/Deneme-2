@@ -1,0 +1,151 @@
+{
+ "dikey": true,
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.74,
+ "glitch": false,
+ "muzik": "lyria_merak",
+ "muzik_db": -12,
+ "ses_adi": "Puck",
+ "seri": "evdekimakine",
+ "imza": "⚙️ EVDEKİ MAKİNE\nEvindeki aletin içini gör: nasıl çalışır, neden bozulur, nasıl tasarruf edilir. Yeni makineleri kaçırmamak için abone ol.",
+ "beyan": "Kesit görselleri 3D olarak hazırlanmıştır; seslendirme yapay zekâ ile yapılmıştır. Çizimler ölçekli değildir, parçalar okunurluk için büyük gösterilmiştir.",
+ "tur": "kisa",
+ "uslup": "Curious, warm young male narrator, native Istanbul Turkish, revealing a surprising little secret to a friend, quick natural pace (about 2.6 words per second), a tiny suspense pause before the reveal in the first two lines, confident and friendly, not shouting.",
+ "bitis_sn": 1.2,
+ "atempo": 1.1,
+ "iskelet": "a — süreç (em4: b neden bozulur, em3: d teşhis). Kanca: cevabın yarısı 'gazı kendiliğinden keser' → kim yapar (çubuk) → nasıl (akım) → sönünce zincir (akım kesilir → kart → vana) → amaç (birikme) → sık sönme nedeni + servis → soru.",
+ "baslik": "Kombide Alev Sönerse Ne Olur? 🔥",
+ "kanca": [
+  "ALEV",
+  "SÖNERSE?"
+ ],
+ "ilk_kare": "Blender: brülör yakın planı, mavi alevler, sağda alev çubuğu ve alevden geçen sarı akım noktaları (u2c), yazısız 0. kare.",
+ "kapsam": "Alev denetimi (alev çubuğu, alev doğrultma akımı), alev sönünce gaz vanasının kapanması, amacın gaz birikmesini önlemek olması, sık sönmede kirli çubuğun olası nedenlerden biri olması. Kendin temizle/ayarla tarifi YOK; reset tarifi YOK; yetkili servis.",
+ "sahneler": [
+  {
+   "ad": "Kanca",
+   "cumleler": [
+    {
+     "yazi": "Alev sönerse, kombi gazı kendiliğinden keser.",
+     "dayanak": "'designed to stop flammable gas going to the burner of a gas appliance if the flame is extinguished' (17 A7)",
+     "sahne": "u2b klibi: alevler söner, vana kolu döner",
+     "sfx": [
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 0.0,
+       "db": -15,
+       "sure": 0.7
+      }
+     ]
+    },
+    {
+     "yazi": "Bunu sağlayan, alevin içine uzanan ince bir çubuk.",
+     "dayanak": "'household gas furnaces and boilers, where they are called flame rods' (17 A4)",
+     "sahne": "kp_cubuk x-ray + u2c (Alev çubuğu etiketi)",
+     "sfx": [
+      {
+       "ad": "freesound/klik.mp3",
+       "t": 0.4,
+       "db": -14,
+       "sure": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Nasıl çalışır",
+   "cumleler": [
+    {
+     "yazi": "Çubuktan alevin içine küçük bir elektrik akımı geçer.",
+     "dayanak": "'the burner flame to be detected by passing an electric current through the flame' (17 A3)",
+     "sahne": "u2c klibi: sarı akım noktaları çubuktan aleve, brülöre",
+     "sfx": [
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 0.3,
+       "db": -15,
+       "sure": 0.5
+      }
+     ]
+    },
+    {
+     "yazi": "Alev sönünce akım kesilir. Kart, gaz vanasını kapatır.",
+     "dayanak": "'received by the flame rectification circuit inside an ignition controller connected to the gas valve' (17 A3); 'cut off the supply of fuel if the flame fails' (17 A6)",
+     "sahne": "u2b klibi: alev ve akım kaybolur, vana kolu kapanır; u2c kart",
+     "sfx": [
+      {
+       "ad": "freesound/klik.mp3",
+       "t": 0.5,
+       "db": -14,
+       "sure": 0.3
+      }
+     ]
+    },
+    {
+     "yazi": "Amaç, gazın kombide ya da odada birikmesini önlemek.",
+     "dayanak": "'to prevent a dangerous buildup of gas within the appliance, its chimney or the room' (17 A8)",
+     "sahne": "kp_gazvana x-ray; k1 kombi",
+     "sfx": [
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 0.4,
+       "db": -15,
+       "sure": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Neden olur ve kapanış",
+   "cumleler": [
+    {
+     "yazi": "Sık sönüyorsa, kirli çubuk nedenlerden biri olabilir. Sebebini yetkili servis bulur.",
+     "dayanak": "'Problems with boilers failing to stay lit can often be due to dirty flame sensors' (17 A5, çekinceli: 'olabilir'); tesisat kırmızı çizgisi: tamir tarifi yok",
+     "sahne": "kp_cubuk yakın; k6 kombi kapak kapanır",
+     "sfx": [
+      {
+       "ad": "freesound/hata.mp3",
+       "t": 0.9,
+       "db": -16,
+       "sure": 0.6
+      }
+     ]
+    },
+    {
+     "yazi": "Senin kombin hiç kendiliğinden durdu mu?",
+     "dayanak": "kapanış sorusu = sabit yorum",
+     "sahne": "k1'e dönüş",
+     "sfx": [
+      {
+       "ad": "freesound/klik.mp3",
+       "t": 1.0,
+       "db": -14,
+       "sure": 0.3
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "aciklama": "Kombide alev sönerse ne olur? Kombi gazı kendiliğinden keser. 🔥\nÖnceki makine: Kombi basıncı neden düşer? 🔥\nAlevin içine uzanan ince bir çubuktan küçük bir elektrik akımı geçer. Alev sönünce akım kesilir ve kart gaz vanasını kapatır. Amaç, gazın cihazda ya da odada birikmesini önlemek.\nAlev sık sönüyorsa kirli çubuk olası nedenlerden biridir; başka nedenler de olabilir. Kombinin içini açma, nedenini yetkili servis bulur.\nGaz kokusu alırsan cihazı kullanma, elektrik düğmelerine dokunma, ortamı havalandır ve gaz acil hattını ara.\nKarbonmonoksit renksiz ve kokusuzdur: evde dedektör bulundur, kombine düzenli yetkili servis bakımı yaptır. Şüphede cihazı kullanma, dışarı çık, yardım iste.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇\n",
+ "sabit_yorum": "Senin kombin hiç kendiliğinden durdu mu? 👇",
+ "etiketler": [
+  "kombide alev sönerse ne olur",
+  "kombi alev sönüyor",
+  "alev çubuğu",
+  "kombi nasıl çalışır",
+  "gaz vanası",
+  "evdeki makine",
+  "nasıl çalışır"
+ ],
+ "kaynaklar": [
+  "Chris Woodford, \"Gas central heating boilers and furnaces - How do they work?\", Explain that Stuff: https://www.explainthatstuff.com/gasboilers.html",
+  "Wikipedia, \"Flame supervision device\": https://en.wikipedia.org/wiki/Flame_supervision_device",
+  "Wikipedia, \"Flame detector\": https://en.wikipedia.org/wiki/Flame_detector",
+  "Wikipedia, \"Pilot light\" (elektrikli ateşleme ve alev doğrultma): https://en.wikipedia.org/wiki/Pilot_light",
+  "Wikipedia, \"Flame rectification\": https://en.wikipedia.org/wiki/Flame_rectification",
+  "Carbon monoxide poisoning (NHS): https://www.nhs.uk/conditions/carbon-monoxide-poisoning/"
+ ]
+}
