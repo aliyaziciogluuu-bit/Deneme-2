@@ -108,3 +108,4 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 - emU1 kombi uzun video henüz yüklenmedi → Salı 22 Ara akşam; dosya 50 MB (tarayıcı eklentisi sınırı 10,4 MB) → kanal sahibi dosyayı yükleme penceresine kendisi bırakır, bilgisayardaki oturum alanları doldurur. Test ve karşılaştır: kapak.jpg, kapak_B.jpg, kapak_C.jpg.
 - emU1 kombi uzun video planlı yüklendi: Salı 22 Ara 19:30 — youtu.be/2MNGLucvK-0 (sentetik Evet, çocuklara özel değil, 10 bölüm açıklamada, 9 etiket).
 - TAMAM (9 Ara, kanal sahibi doğruladı): YouTube telefon doğrulaması (studio.youtube.com/verify). Sonra bilgisayardaki oturum emU1 için Test ve karşılaştır'ı açıp kapak.jpg/kapak_B.jpg/kapak_C.jpg yükler. Doğrulama açıklamadaki bağlantıları da tıklanabilir yapar. Son tarih: 22 Ara 19:30'dan önce.
+- Windsor: Evdeki Makine YouTube bağlı (hesap 173844, 9 Ara: 0 abone/0 izlenme). İlk Shorts 11 Ara'dan 2–3 gün sonra (≈14 Ara) izleme oranını Windsor'dan çek → kanal/veri/.
