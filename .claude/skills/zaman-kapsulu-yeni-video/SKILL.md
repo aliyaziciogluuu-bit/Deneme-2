@@ -39,6 +39,7 @@ Ortak betikler `hayvan-kanali/` içinde; ZK klasörleri onlara `yeni-kanal/zkN-k
 | Efekt | `python freesound.py ara "q" --sure 0` / `indir id --klasor sesler/efekt/freesound` (yalnız CC0; KAYNAK.md'ye yaz) | yok |
 
 ## Akış ve kapılar
+0. **HERKES MERAK EDER Mİ? TESTİ (10.12.2026, zorunlu):** README md. 15 — 5 soru × 0–2; 8–10 üret, 6–7 yeniden çerçevele, 0–5 üretme; puanı onay kaydına yaz.
 1. **Konu:** `kanal/analiz/3_elestiri_konu_havuzu.md`. Nostaljide "bilmiyordum testi" (30+ yaş 3 kişiden ≥2'si bilmiyor) + ≥1 güvenilir kaynak. Enflasyon/fiyat karşılaştırması = siyaset riski, seçme.
 2. **Senaryo** (`senaryo.json`, örnek `videolar/zk1-sifir`): 7–8 cümle, ≤10–12 kelime, yazi'da rakam ve "ise" yok, kanca iddia, son cümle farklı bir espri; `kanca` başlığı tekrar etmez; `aciklama` + yorum sorusu; `imza`; `beyan`; `kaynaklar`; Türkçe etiketler.
 3. **Bilgi kontrolü** (avlu-bilgi-kontrol ajanı): ONAY gelmeden görsele para yok. "Ya olsaydı" hesapları en düşük ve en yüksek girdiyle denenir; çekinceler ("yaklaşık", "çoğu zaman").
