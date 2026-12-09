@@ -83,3 +83,11 @@ Kaynak: büyük kanal analizi (Animagraffs, Engineering Mindset, Branch Educatio
        Özet hazır olmadan modele başlanmaz.
      - **Teknisyen forumları:** yalnız çalışma ilkesini doğrulamak için kullanılır. Videoya iddia olarak birincil kaynak girer. Tamir tarifi alınmaz.
    - (d) **EEVEE denemesi:** GPU'suz bulutta EEVEE yazılımla çalışır, büyük olasılıkla yavaş ya da kalitesiz olur. Bir sahnede Cycles ile karşılaştırılır. Uygunsa ara sahnelerde EEVEE, kahraman karelerde Cycles kullanılır. Sonuç dersler.md dosyasına yazılır.
+
+15. **Konu testi: "Herkes Merak Eder mi?" (kanal sahibi, 9 Ara: "konuyla ilgilenmeyen biri bile merak eder mi, en önemlisi bu").** Her soru 0–2 puan alır, toplam 10:
+   1. Konu izleyicinin kendi evine ve gününe dokunuyor mu?
+   2. Başlık tek cümle mi, teknik bilmeyen biri de anlar mı?
+   3. Şaşırtma var mı? ("Sanıyordun ki X, aslında Y" ya da "Bunu yaparsan ne olur?")
+   4. Sonuç ilk karede gösterilebiliyor mu?
+   5. Biri bunu ailesine gönderir mi?
+   Karar: 8–10 puan alan konu üretilir. 6–7 puanda çerçeve yeniden yazılır. 0–5 puan alan konu üretilmez. Shorts başlığı merak sorusu olur ("Su ısıtıcının dibindeki beyaz taş zararlı mı?"). Uzun videoda arama başlığı kalır. Puan, onay dosyasına yazılır. Güvenlik kuralları aynen geçerlidir.
