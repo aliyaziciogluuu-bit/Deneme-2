@@ -155,3 +155,7 @@ Sıra: sen · tek soru · şaşırtma · ilk kare · paylaşma (her biri 0–2).
 | Teflon dumanı – muhabbet kuşu | 5 | üretme (sıradan çıkar) |
 
 Not (Windsor sorusu): "Duvardaki Kertenkele Yemeğe Düşerse Zehirler mi?" uzun videosunun 7,7 B izlenmesinin ≈%98'i ücretli tanıtımdan (ilerleme.md 21–22 Kas: 4,1 B reklam, organik 54). Organik başarı sayılmaz.
+
+### 10.12.2026 00:19 KARAR (kanal sahibi, doğrudan onay)
+- Eşik 9: yalnız HM 9–10 üretilir. Yukarıdaki tabloda 8 alan adaylar (lens, kedi kumu, kediye ağrı kesici, kar küresi, donmuş cam, kuru çam) çerçeve yeniden yazılmadan üretime girmez.
+- Horoz başlığı değişecek; z6 "dokunma" çerçevesiyle yeniden yazılacak; fişek–köpek başlığı "Fişek Gecesi Köpeğin Neden Kaçar? 🎆" olacak. Başlıklar önce bilgi kontrolünden geçer.

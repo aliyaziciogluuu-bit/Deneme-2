@@ -15,7 +15,7 @@ Her soru 0–2, toplam 10:
 3. **Şaşırtma:** "Sanıyordun ki X, aslında Y" ya da "Bunu yaparsan ne olur?" sonucu var mı?
 4. **Görsel kanca:** sonuç ilk karede gösterilebiliyor mu?
 5. **Paylaşma:** biri bunu "bunu bilmiyordun" diye ailesine gönderir mi?
-Karar: **8–10 üret · 6–7 çerçeveyi yeniden yaz, tekrar puanla · 0–5 üretme.** Elenen konu atılmaz, evrensel çerçeveye çevrilir (ör. "Göz Kapağı Olmayan Kertenkele" → "Tavandaki Kertenkele Üstüne Düşer mi?"). Puan aday tablosunda "HM" sütununa yazılır; diğer puanlar bundan sonra gelir. Çerçeve değişince bilgi kontrolü yeniden yapılır.
+Karar (10.12.2026 00:19 kanal sahibi onayı, eşik yükseltildi): **yalnız 9–10 üretilir. 8 ve altı yeni üretime girmez; çerçevesi yeniden yazılıp 9'a çıkarsa girer.** Planlı/hazır video 9'un altındaysa önce başlık ya da çerçeve değiştirilerek 9'a çıkarılır; çıkmazsa yayından çekmeden önce kanal sahibine sorulur (hazır video kendiliğinden iptal edilmez). Elenen konu atılmaz, evrensel çerçeveye çevrilir (ör. "Göz Kapağı Olmayan Kertenkele" → "Tavandaki Kertenkele Üstüne Düşer mi?"). Puan aday tablosunda "HM" sütununa yazılır; diğer puanlar bundan sonra gelir. Çerçeve değişince bilgi kontrolü yeniden yapılır.
 
 ## ŞART: her konu için en yüksek izlenme + tıklanma olasılığı (2 Ara, kanal sahibi: "viral ya da viral olabilecek, izlenmesi ve tıklanması en olası olanlar — bunu her konu için")
 Bu şart istisnasız HER konu aramasında ve HER aday için geçerlidir. Amaç: izlenme ve tıklanma olasılığı en yüksek konuları seçmek. Aday iki yoldan biriyle girer:
