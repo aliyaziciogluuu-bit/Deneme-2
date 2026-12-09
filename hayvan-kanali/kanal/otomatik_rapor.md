@@ -1,6 +1,6 @@
-# Otomatik bekçi raporu – 08.12.2026 06:43
+# Otomatik bekçi raporu – 09.12.2026 06:46
 
-Boş disk: 6.7 GB (HATA: en az 7 GB)
+Boş disk: 5.7 GB (HATA: en az 7 GB)
 
 ### 00-fragman
 - Temiz.
@@ -34,7 +34,6 @@ Boş disk: 6.7 GB (HATA: en az 7 GB)
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 06-karga
-- UYARI: kaynak açılamıyor (HTTP 301): https://www.digital.lib.washington.edu/researchworks/handle/1773/33178 — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 07-kirlangic
