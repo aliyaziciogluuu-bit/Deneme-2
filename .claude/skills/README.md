@@ -2,6 +2,7 @@
 
 | Departman | Komut |
 |---|---|
+| Yönetim | `/genel-mudur`, `/deney-defteri` |
 | Rakip istihbaratı | `/rakip-takip` |
 | Performans masası | `/yayin-sonrasi-48s` |
 | Paketleme stüdyosu | `/baslik-kapak-lab` |
@@ -25,3 +26,5 @@
 
 Üretim hatları kanal dallarında: `avludaki-komsular-yeni-video`, `zaman-kapsulu-yeni-video`, `evdeki-makine-yeni-video`, `dream-window-yeni-sahne`.
 Para harcayan her adım kanal sahibinin onayını ister.
+
+Otomatik zamanlama (strateji oturumu): Pzt+Per 09:48 rakip takip; Pzt 10:23 genel müdür; Çar+Cmt 11:17 yayın sonrası 48 saat; ayın 1'i 10:37 eski video yenileme + bütçe + para kazanma yolu (İstanbul saati).
