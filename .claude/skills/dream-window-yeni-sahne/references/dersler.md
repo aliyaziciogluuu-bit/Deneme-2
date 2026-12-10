@@ -124,3 +124,7 @@ Kuzey ışığı klibinin çokgeninin üst kenarını yatay çizgi olarak (y=34)
 ## Bir Shorts yazısı düzelince hepsini tara (30 İstanbul kafe, Aralık 2026)
 
 Shorts 1'deki "Fireplace" yazısı "Wood Stove" diye düzeltildi. Shorts 2'nin "the stove is warm" yazısına ise kimse bakmadı, oysa o yakın kadrajda soba hiç görünmüyordu. İki denetçi de RET verdi. Bu, 21 Paris'teki hatanın ikinci kez yaşanması. Ders: `sahne.json` > `shorts*` > `alt` yazılarını yan yana koy. Her öğeyi o Shorts'un 1. ve 24. sn karesinde işaretle. Yakın kadrajda (`yakin` ≥1,4) kenardaki öğeler kaybolur. Yazı değişince `shorts*_yukleme.txt` açıklamasını aynı turda eşitle. Kontrol listesine (SKILL.md, adım 4) eklendi.
+
+## Kısa Shorts (12–15 sn) nasıl yapılır (10 Aralık)
+- `sahne.json` > `shortsN` içine `"sure": 12` yaz; `tur` yerine geçer, bütün hareketler 12 sn'de kusursuz başa döner.
+- Kontrol: `kontrol.py <video> --sure 12 --en-az 12`. İlk kare yağmurlu/karlı pencere olmalı; yazı ilk saniyede okunmalı.

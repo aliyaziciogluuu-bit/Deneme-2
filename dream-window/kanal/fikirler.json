@@ -114,6 +114,21 @@
     "puan": {
       "deger": 9,
       "neden": "Doğrudan uyku hissi; 08 çatı katından farklı olmalı (çatı eğimi yok, büyük orta pencere)."
+    },
+    "not": "PİYANO TESTİ (kullanıcı onayı 10 Aralık): bu sahne kanalda tek müzikli video olacak; arka planda çok kısık, yumuşak piyano (Pixabay, kullanıcı indirir). Başlık/açıklamada 'No Music' YAZILMAZ; 'Soft Piano' yazılır. Diğer videolar müziksiz kalır."
+  },
+  {
+    "klasor": "36-valentines-candlelit-window",
+    "ad": "Valentine's Candlelit Window",
+    "yagis": "kar",
+    "ates": "var",
+    "noel": false,
+    "mevsim": "Şubat (14 Şubat'tan 1 hafta önce yayın)",
+    "istem": "a cozy small living room on a snowy February night, two steaming mugs of cocoa on a low wooden table in front of a huge window in the center with gentle snowfall over a quiet snowy village, a few red candles and a small vase of red roses on the windowsill, a cast-iron wood stove glowing to one side, two soft blankets on a loveseat. No people. Very dark, low-key cinematic lighting: no ceiling lights, the room is lit only by candles, tiny fairy lights and the fire, creating a deep warm red-amber glow with soft deep shadows. Outside the window, a cool deep-blue night for contrast. Behind the window there are bright points of light, so the snow catches the light. Keep the window and the main subject near the center of the frame, so a vertical 9:16 crop still shows them. Calm, minimal, uncluttered composition.",
+    "not": "Kullanıcı onayı 10 Aralık ('Hepsi evet'). Başlıkta 'Valentine's Day Ambience' aranan ifadesi; yayın 7 Şubat civarı.",
+    "puan": {
+      "deger": 9,
+      "neden": "Yılda bir kez güçlü arama (Valentine's ambience); kanalda tek; mevsim takvimine (Şubat) uyuyor."
     }
   }
 ]

@@ -126,5 +126,14 @@
   },
   "gorsel_4k": "sahne_4k.png",
   "sure_etiket": "8 HOURS",
-  "sure_dakika": 480
+  "sure_dakika": 480,
+  "shorts3": {
+    "bas": 1282,
+    "son": 1150,
+    "sure": 12,
+    "baslik": "Rain on the Bookshop Window",
+    "alt": "12 seconds of calm",
+    "ses_kazanc": 1.5,
+    "ses_tohum": 5
+  }
 }

@@ -66,6 +66,12 @@ _(şu an yok)_
 - **P2 – 8 saatlik Noel videosu (yapımcı).** Kanal sahibi 22 Kasım'da onayladı (rakip kanalın 8 saatlik videosu 6 günde 262 bin izlendi). Var olan görüntü kullanılmayacak; tamamen yeni bir sahne (Norveç fiyordu kulübesi) yeni karanlık ışık tarzıyla yapılacak. İstem: `kanal/noel_8saat_istemi.md`.
 - **Yeni görsel tarzı ve yazısız küçük resim (D).** Kanal sahibi 22 Kasım'da "bundan sonraki videoları böyle yapalım" dedi. Kurallar SKILL.md > Görsel tarzı bölümünde.
 
+- **10 Aralık – dört deneme (kanal sahibi: "Hepsi evet"):**
+  - **Kısa Shorts (12–15 sn):** `shorts.py` artık `"sure": 12` kabul ediyor; video bu sürede kusursuz döner. İlk örnek: `15-rainy-bookshop/shorts3.mp4` (12 sn, yağmurlu pencere ilk karede, tekrar testi TAMAM). Yayın tarihi kanal sahibinin onayını bekliyor (öneri: 1 Ocak, boş gün). İzlenme ve "izlemeye devam" oranı 48 sn'lik Shorts'larla karşılaştırılacak.
+  - **8 saat mı 1 saat mi:** 2 hafta beklenir; 23 Aralık'ta Windsor'dan (hesap 124320) izlenme süresi karşılaştırılır.
+  - **Piyano testi:** 35 karlı gece yatak odası kanalın tek yumuşak piyanolu videosu olur (Pixabay, kanal sahibi indirir). O videoda "No Music" yazılmaz.
+  - **Sevgililer Günü sahnesi:** `fikirler.json` > 36-valentines-candlelit-window (puan 9), yayın 7 Şubat civarı.
+
 ## Reddedilen
 
 - **P3 – Aynı görüntüden farklı ses varyantlarıyla ayrı videolar (yapımcı).** Ofis eledi, kanal sahibi de 18 Kasım'da eledi.

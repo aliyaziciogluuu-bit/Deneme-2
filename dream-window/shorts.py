@@ -8,6 +8,7 @@ Kullanım:  python shorts.py 03-christmas-cabin            # sahne.json'daki "sh
 Ayarlar sahne.json içindeki "shorts" bölümündedir:
   "bas", "son": kadraj merkezinin başlangıç ve dönüş noktası (kaynak görseldeki x pikseli)
   "baslik", "alt": üstte duran yazılar;  "tur": kaç görüntü döngüsü sürsün (2 = 48 sn)
+  "sure": kısa Shorts için saniye (ör. 12); verilirse "tur" yerine geçer ve video bu sürede kusursuz döner
   "yakin": yakınlaştırma (1 = tam yükseklik, 1.5 = sahnenin üçte ikisi; eski Shorts'lardan farklı bir kadraj için)
   "y", "y_son": kadraj merkezinin dikey konumu ve dönüş noktası (kaynak görseldeki y pikseli; yalnızca yakin > 1 iken)
   "ses_tohum": sesin düzeni (aynı sahnenin diğer Shorts'larından farklı olsun diye 0'dan farklı bir sayı)
@@ -48,8 +49,11 @@ def main():
     klasor = uret.KOK / sys.argv[1]
     anahtar = sys.argv[2] if len(sys.argv) > 2 else "shorts"
     import json
-    tur = int(json.loads((klasor / "sahne.json").read_text(encoding="utf-8"))[anahtar].get("tur", 2))
-    uret.DONGU = tur * uret.T                                 # Shorts boyunca hiçbir hareket tekrar etmesin (ateş, kar, kuzey ışıkları)
+    ayar = json.loads((klasor / "sahne.json").read_text(encoding="utf-8"))[anahtar]
+    if "sure" in ayar:                                        # kısa Shorts (ör. 12 sn): bütün hareketler bu sürede kusursuz başa döner
+        uret.T = uret.DONGU = int(ayar["sure"])
+    else:
+        uret.DONGU = int(ayar.get("tur", 2)) * uret.T         # Shorts boyunca hiçbir hareket tekrar etmesin (ateş, kar, kuzey ışıkları)
     sahne = uret.Sahne(klasor)
     a = sahne.ayar[anahtar]
     kare_sayisi = uret.DONGU * uret.FPS
