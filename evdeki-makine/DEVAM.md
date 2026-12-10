@@ -117,5 +117,5 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 
 ## emU2 petek neden ısınmaz (uzun video) TESLİM (10 Ara)
 - videolar/emU2-petek-neden-isinmaz/emU2_petek_neden_isinmaz.mp4 (4:22). Bilgi ONAY, metin ONAY, görsel KABUL, kalite ONAY (2. tur), güvenlik denetimi GEÇTİ. Kapak A/B/C. Yükleme metni yukleme.txt.
-- Önerilen yayın: Salı 29 Ara 19:30 (emU1'den bir hafta sonra). Sentetik: Evet; çocuklara özel değil; planlı, "Şimdi yayınla" yok.
+- Yayın: Salı 29 Ara 19:30 — kanal sahibi ONAYLADI (10 Ara). Henüz yüklenmedi; dosya ~51 MB, kanal sahibi yükleme penceresine kendisi bırakır, bilgisayardaki oturum alanları yukleme.txt'den doldurur. Sentetik: Evet; çocuklara özel değil; planlı. Test ve karşılaştır: kapak.jpg, kapak_B.jpg, kapak_C.jpg.
 - Sıradaki: petek Shorts'ları (aynı modellerden).
