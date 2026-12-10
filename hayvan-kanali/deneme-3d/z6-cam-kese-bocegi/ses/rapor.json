@@ -36,10 +36,11 @@
  },
  "005": {
   "yazi": "Göze tüy kaçtıysa vakit kaybetmeden hekime başvur.",
-  "duyulan": "Göze tüyü kaçtıysa vakit kaybetmeden hekime başvur.",
-  "hata": 1,
-  "sure": 2.66,
-  "uygun": true
+  "duyulan": "Göze tüy kaçtıysa vakit kaybetmeden hekime başvur.",
+  "hata": 0,
+  "sure": 2.8,
+  "uygun": true,
+  "tek_basina": true
  },
  "006": {
   "yazi": "Köpek tırtılla temas ettiyse gecikmeden veteriner hekime götür.",
