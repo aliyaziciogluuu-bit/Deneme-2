@@ -29,3 +29,8 @@ Karakter referansları 4 × nano-pro ≈0,6 $ · sahne görselleri 10 ≈1,5 $ �
 - ZK9 ilk kare adayları (10.12.2026 11:00): 2 × nano-pro ≈ 0,30 $ (kanal sahibi "cep telefonu, başla")
 - ZK9 görseller (10.12.2026 11:15): ilk kare 2 düzenleme + 6 sahne ≈ 1,2 $
 - ZK9 klipler (10.12.2026 10:50): Seedance s1a ≈ 0,90 $ + Kling 6 × 0,35 = 2,10 $ · ses ≈ 0,05 $
+
+## Bütçe dağılımı (10.12.2026 22:00, kanal sahibi strateji oturumunda onayladı — rapor: ccr-3800271a-jy59n7 dalı raporlar/butce/2026-12-10_dagilim.md)
+- Pay: Avlu ~%70, **Zaman Kapsülü ~%15**, Evdeki Makine ~%5, Dream Window ~%5, yedek ~%5 (aylık toplam tutar belirlenmedi).
+- ZK son 30 gün: ≈60 $ harcama, 2.620 izlenme, +5 abone → 1.000 izlenme ≈19–23 $ (Avlu ≈3 $).
+- Sonuç: ZK temposu **haftada 1 video** (stok 23 Ara'ya kadar planlı; ZK8, ZK9 dokunulmaz). Seedance kanca deneyi (karar 26.12) izlemeye devamda net artış gösterirse pay yeniden artırılır. Yeniden değerlendirme 15.01.2027. Harcama onay kuralı aynen.
