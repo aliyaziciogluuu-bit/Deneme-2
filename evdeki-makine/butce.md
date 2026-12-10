@@ -1,5 +1,6 @@
 # Evdeki Makine — harcama kaydı
 Replicate hesabı Avludaki Komşular ve Zaman Kapsülü ile ortak (Aralık tavanı 100 $, üç kanal toplamı — kanal sahibinin kararına göre güncellenir).
+Bütçe dağılımı (10 Ara, strateji oturumu bildirdi; kanal sahibi o oturumda onayladı): aylık üretim bütçesinin ~%5'i Evdeki Makine'ye (Avlu ~%70, ZK ~%15, DW ~%5, yedek ~%5). Tam tempo devam; video sınırları (Shorts ≈5 $, uzun ≈15 $) bu payı aşacaksa önce kanal sahibine sorulur. Yeniden değerlendirme 15.01.2027.
 Her harcamadan önce maliyet söylenir ve açık "evet/başla" alınır.
 
 | Tarih | İş | Tutar ($) | Onay |
