@@ -1,6 +1,6 @@
-# Otomatik bekçi raporu – 09.12.2026 06:46
+# Otomatik bekçi raporu – 10.12.2026 06:44
 
-Boş disk: 5.7 GB (HATA: en az 7 GB)
+Boş disk: 5.6 GB (HATA: en az 7 GB)
 
 ### 00-fragman
 - Temiz.
@@ -28,12 +28,16 @@ Boş disk: 5.7 GB (HATA: en az 7 GB)
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 04-yarasa
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.tarimorman.gov.tr/DKMP — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 05-baykus
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.tarimorman.gov.tr/DKMP — açılamayan kaynak listede kalmaz
+- UYARI: kaynak açılamıyor (HTTP 403): https://www.islamansiklopedisi.org.tr/ugursuzluk — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 06-karga
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.tarimorman.gov.tr/DKMP/Belgeler/AV%20YÖNETİMİ%20DAİRESİ/8626.pdf — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 07-kirlangic
