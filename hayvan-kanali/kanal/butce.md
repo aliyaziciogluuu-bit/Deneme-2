@@ -119,3 +119,9 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 10.12.2026 10:43 z6 s7b güvenlik için yeniden ≈ 0,15 $; z6 ilk klip s1a (Kling) ≈ 0,35 $. z16 görsel denetim tur 1: 7 KABUL, 7 RET + s2b süreklilik → 8 görsel yeniden ≈ 1,20 $.
 - 10.12.2026 11:20 z6 kalan 7 klip ≈ 2,45 $ (z6 toplam ≈ 2,25+0,75+2,80 = 5,80 $). z16 ilk klip ≈ 0,35 $, kalan 6 ≈ 2,10 $ üretiliyor.
 - 10.12.2026 12:17 z6: 2 görsel üst uzatma (nano-banana-pro 2K) ≈ 0,30 $ (kanal sahibi onayı). z6 toplam ≈ 6,10 $.
+
+## Bütçe dağılımı (10.12.2026 22:00, kanal sahibi doğrudan onayı; strateji oturumu raporu raporlar/butce/2026-12-10_dagilim.md)
+- Aylık üretim bütçesinin payı: Avlu ≈%70 · Zaman Kapsülü ≈%15 · Evdeki Makine ≈%5 · Dream Window ≈%5 · yedek ≈%5. Aylık toplam tutar belirlenmedi (örnek 100 $ → Avlu ≈70 $ ≈ 20–25 Short); tutar gerekirse kanal sahibine sorulur.
+- Hedef: Short başına ≤4 $ (şu an ≈5 $). Yol: yeniden üretim/RET israfını azalt — istemleri ilk turda kontrol et (oturan köpek, şerit fon dersleri), uygun sahnede gerçek fotoğraf, 2 RET alan görseli 3. kez üretme.
+- Ücretli tanıtım YOK (kanal sahibi kararı aynen sürer; organik tutan video için bile önerilmez).
+- Harcama onay kuralları aynen. Yeniden değerlendirme 15.01.2027.
