@@ -9,3 +9,4 @@
 - Senarist: insan + köpek çerçevesi, 7 cümle ≤10 kelime, Bonamonte 2013 eklendi; metin_kontrol 0 HATA.
 - Bilgi kontrol tur 1: **RET** (doğruluk 6, güvenlik 8). c4 "fırlatır" tek kaynak (Wikipedia); c3 "dilinin ucu ölebilir" belirsiz, kaynakta "yalama" yok; c5 yakınlık çekincesi; c6 "gecikmeden" + "temas ettiyse"; açıklamada "kalıcı" çıkarım. Düzeltme senariste verildi.
 - 10.12.2026 00:27 Senarist düzeltti (8 cümle ≤10 kelime). Bilgi kontrol tur 2: **ONAY** (doğruluk 8, güvenlik 9). Patron iki küçük kusuru düzeltti: açıklama "yalarsa" → "temas ederse"; mevsim notu köpek Nisan–Mayıs. Sırada: görsel/klip/ses (ücretli, kanal sahibi bütçe onayı bekleniyor).
+- 10.12.2026 10:40 Görsel denetim tur 1: 11 KABUL, 4 RET (s1a, s3b, s4a, s8a); düzeltilip yeniden üretildi, tur 2 denetimde.

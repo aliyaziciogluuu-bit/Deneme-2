@@ -115,3 +115,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 10.12.2026 10:24 Onay: z6 çam kesesi ≈5 $ + z16 hapşırık–göz ≈5 $ (kanal sahibi "Hepsini onaylıyorum").
 - 10.12.2026 10:28 z6: 15 görsel (nano-banana-pro 2K, aday 1) başlatıldı ≈ 2,25 $.
 - 10.12.2026 10:34 z16: 14 görsel (nano-banana-pro 2K) başlatıldı ≈ 2,10 $ (s1a deneme: gore yok, göz fırlamış etki iyi).
+- 10.12.2026 10:40 z6 görsel denetim tur 1: 11 KABUL, 4 RET (s1a/s3b köpek cinsel organ, s4a ikinci köpek+poşet kese, s8a fazladan adam). 4 görsel yeniden ≈ 0,60 $.
