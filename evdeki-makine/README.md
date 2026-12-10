@@ -95,5 +95,8 @@ Kaynak: büyük kanal analizi (Animagraffs, Engineering Mindset, Branch Educatio
    - (a) **Hareketli kamera:** kliplerde yalnız yavaş zoom kullanılmaz. Orbital dönüş, parçaya yaklaşma ve "kapak açılır, kesit alınır" geçişi kullanılır; sahne 2–3 sn.
    - (b) **Korkulan sahneyle açılış (mit–gerçek Shorts'ları):** ilk ≈1,5 sn'de yaygın korku abartılı gösterilir, sonra kesitle gerçek anlatılır ve rahatlatan bir son cümle gelir. Korku yalnız efsaneyi göstermek içindir; tamir tarifi yoktur, gaz ve elektrikte güvenlik cümlesi kalır. İlk deneme kanal sahibine ayrıca gösterilir.
    - (c) **Anına oturan efekt sesi:** eylem karesinde çalar (vana "klik", alev "püf", su "damla").
+   - (e) **Açılış (kanal sahibi, 10 Ara: "Bu hâliyle evet"):** her video şaşırtan bir sonuçla açılır, örneğin "peteğin üstü buz gibi, altı sıcak". Korku sahnesi yalnız gerçek ve yaygın bir efsane varsa kullanılır ve hemen kesitle çürütülür. Gaz, elektrik ve basınçta olmayan bir tehlike gösterilmez.
+   - (f) **İlk cümle tezat kurar:** "Peteğin üstü soğuksa, sorun kombide değil, peteğin içinde."
+   - (g) **Shorts'ta döngü:** son kare ilk kareye bağlanır. Kapanış sorusu seslendirilmez; ekranda yazı olarak ve sabit yorumda verilir. **Uzun videoda** döngü yoktur, sesli kapanış sorusu kalır.
    - (d) **Renkli vurgu:** zack altyazı stilinde söylenen kelime zaten sarı yanıyor (video.py, (250,204,72)); bu yeterli, ortak betik değiştirilmez.
 
