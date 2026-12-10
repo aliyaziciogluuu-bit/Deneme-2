@@ -913,7 +913,7 @@ def isi_m(ad, mod, zmin, zmax, guc=0.7):
     m = bpy.data.materials.new(ad); m.use_nodes = True; nt = m.node_tree; b = nt.nodes["Principled BSDF"]
     tc = nt.nodes.new("ShaderNodeNewGeometry"); sx = nt.nodes.new("ShaderNodeSeparateXYZ"); mr = nt.nodes.new("ShaderNodeMapRange"); cr = nt.nodes.new("ShaderNodeValToRGB")
     mr.inputs[1].default_value = zmin; mr.inputs[2].default_value = zmax
-    nt.links.new(tc.outputs["Position"], sx.inputs[0])   # dünya konumu: ısı haritası petek yüksekliğine göre; nt.links.new(sx.outputs[2], mr.inputs[0]); nt.links.new(mr.outputs[0], cr.inputs[0])
+    nt.links.new(tc.outputs["Position"], sx.inputs[0]); nt.links.new(sx.outputs[2], mr.inputs[0]); nt.links.new(mr.outputs[0], cr.inputs[0])   # dünya konumu: ısı haritası petek yüksekliğine göre
     S = (1.0, 0.33, 0.05, 1); C = (0.15, 0.45, 1.0, 1); I = (0.95, 0.65, 0.35, 1)
     el = cr.color_ramp.elements
     renk = {"sicak": [(0.0, S), (1.0, S)], "soguk": [(0.0, C), (1.0, C)], "ilik": [(0.0, I), (1.0, I)],
@@ -1090,7 +1090,7 @@ SERBEST.update({
     "p_hava_akim": [("Isınan hava", (0.0, -0.18, 1.0), (0.25, 0, 0.1)), ("Serin hava", (0.2, -0.4, 0.08), (0.2, 0, 0.12))],
     "p_perde": [("Perde", (0.3, -0.21, 0.9), (0.25, 0, 0.1))],
     "p_vida": [("Hava alma vidası", (0.283, 0, 0.685), (0.1, 0, 0.12)), ("Ayar vanası", (0.305, 0, 0.17), (0.1, 0, -0.12)), ("Termostatik vana", (-0.305, 0, 0.21), (-0.1, 0, 0.12))],
-    "dort_petek": [("Üstü soğuk", (-0.9, -0.04, 0.72), (0, 0, 0.15)), ("Altı soğuk", (-0.3, -0.04, 0.72), (0, 0, 0.15)), ("Hepsi soğuk", (0.3, -0.04, 0.72), (0, 0, 0.15)), ("Ilık", (0.9, -0.04, 0.72), (0, 0, 0.15))],
+    "dort_petek": [("Üstü soğuk", (-0.9, -0.04, 0.72), (0, 0, 0.15)), ("Altı soğuk", (-0.3, -0.04, 0.72), (0, 0, 0.15)), ("Buz gibi", (0.3, -0.04, 0.72), (0, 0, 0.15)), ("Ilık", (0.9, -0.04, 0.72), (0, 0, 0.15))],
 })
 SERBEST_SABIT = {   # dikey (Shorts) elle konumlar: (yazı → (x, y))
     "u2c": {"Alev çubuğu": (0.72, 0.74), "Akım": (0.42, 0.74), "Kontrol devresi": (0.58, 0.355)},
@@ -1121,6 +1121,7 @@ try:
     sc.view_settings.look = "AgX - Medium High Contrast"
 except Exception:
     pass
+if os.environ.get("ISIDBG"): exec(open(os.environ["ISIDBG"]).read()); sys.exit(0)
 if os.environ.get("KOLDBG"):
     for f_ in (1, 18, 26, ANIM or 1):
         sc.frame_set(f_); o_ = bpy.data.objects.get("vana_kolu")

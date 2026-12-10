@@ -1,0 +1,105 @@
+{
+ "not": "Blender kombi_sahne.py petek sahneleri (p_*), k*/u* emU1'den",
+ "gorseller": [
+  {
+   "ad": "dort_petek",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "k1",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "k2",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "k6",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "k7",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "p_alt_soguk",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "p_denge",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "p_denge2",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "p_hava",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "p_hava_akim",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "p_perde",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "p_saglam",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "p_soguk",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "p_tortu",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "p_trv",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "p_ust_soguk",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "p_ust_soguk_yazisiz",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "p_vida",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "u3",
+   "oran": "16:9",
+   "bas": null
+  },
+  {
+   "ad": "u7",
+   "oran": "16:9",
+   "bas": null
+  }
+ ]
+}
