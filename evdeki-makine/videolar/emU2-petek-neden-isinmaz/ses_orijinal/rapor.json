@@ -267,10 +267,11 @@
  },
  "038": {
   "yazi": "Ama bu pim zamanla takılıp kalabilir.",
-  "duyulan": "ama bu Pym zamanla takılıp kalabilir.",
-  "hata": 1,
-  "sure": 2.65,
-  "uygun": false
+  "duyulan": "Ama bu Pim zamanla takılıp kalabilir.",
+  "hata": 0,
+  "sure": 2.84,
+  "uygun": true,
+  "tek_basina": true
  },
  "039": {
   "yazi": "Özellikle petek uzun süre kullanılmadıysa bu daha sık olur.",
