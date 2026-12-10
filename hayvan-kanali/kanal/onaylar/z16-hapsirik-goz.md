@@ -12,3 +12,4 @@
 - 10.12.2026 12:11 Denetim tur 1: KK ONAY (ses 8, görsel 8, teknik 9); metin editörü ONAY (kanca 8, anlatım 8, başlık 8, shorts 9; HM 9). Bilgi: doğruluk 8, güvenlik 8. Puan 81/100 → TESLİM.
 - 10.12.2026 12:11 Teslim: teslim/z16-hapsirik-goz (hapsirik-goz.mp4, yukleme.txt, sabit_yorum.txt, kapak.jpg 0,3 sn + önekli kopyalar), cmp TAMAM. Drive: teslim/z16-hapsirik-goz (1C_fVGy7QTGW_3Me3tnrEiLfIHHRU3MHw), 14 dosya (7 parça + BIRLESTIR.ps1), red yok. Yayın tarihi kanal sahibine sorulacak.
 - Not (metin editörü, sonraki videolar için): "Ne Olur" kalıbı son 5 videoda 2 (z14, z16) — sıradakinde kullanma; efsane videolarında cevaptan sonra da her cümlede yeni şaşırtma.
+- 10.12.2026 13:50 Yayın kararı: 24 Ara Per 18:00 (Sakın! listesine girmez). Komut: kanal/pc_komut_z16_z6.md.

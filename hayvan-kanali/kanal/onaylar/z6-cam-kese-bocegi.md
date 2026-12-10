@@ -21,3 +21,4 @@
 - 10.12.2026 12:19 KK tur 3: **ONAY** (ses 8, görsel 8, teknik 9). Not: s1a–s1b saç rengi az farklı; döngüde hafif ölçek sıçraması (kusur değil).
 - 10.12.2026 12:19 Puan tur 3: **81,5/100 → TESLİM** (doğruluk 8, güvenlik 9, kanca 8, anlatım 8, başlık 8, shorts 8, ses 8, görsel 8, teknik 9).
 - 10.12.2026 12:21 TESLİM: teslim/z6-cam-kese-bocegi (cam-kese.mp4, yukleme.txt, sabit_yorum.txt, kapak.jpg 0,3 sn; cmp TAMAM). Sabit yorum metin editörü sürümü yalnız teslim klasöründe (senaryo.json'a dokunulmadı, tazelik testi bozulmasın). Drive: teslim/z6-cam-kese-bocegi (id 1u0EGGzBDgTE6lv3DMRKfKzZ7KayZfBOw), 17 dosya yüklendi (10 parça + BIRLESTIR.ps1). Yayın tarihi kanal sahibi kararı bekliyor; uyarı videosu → Sakın! listesine eklenecek.
+- 10.12.2026 13:50 Yayın kararı: 27 Ara Paz 18:00, Sakın! listesine eklenecek. Komut: kanal/pc_komut_z16_z6.md.
