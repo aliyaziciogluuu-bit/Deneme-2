@@ -9,3 +9,6 @@
 - 10.12.2026 11:33 Klip denetimi: 7/7 KABUL. hat.py uret + efekt + son_kontrol başlatıldı.
 - 10.12.2026 11:42 Patron kare kontrolü: ilk karede kapak 'MI?' gözleri örtüyordu → ilk klip kz1.2/ky0/kx0.45, son durağan aynı pencere. Dikiş düzeltme: görsel+klip s1a, s7a. Yeniden kuruluyor.
 - 10.12.2026 11:58 Yeniden kurgu: son kontrol GEÇTİ (0 kelime farkı). Patron kare kontrolü: ilk karede gözler kapak yazısının altında, döngü tamam. KK + metin editörü tur 1'e.
+- 10.12.2026 12:11 Denetim tur 1: KK ONAY (ses 8, görsel 8, teknik 9); metin editörü ONAY (kanca 8, anlatım 8, başlık 8, shorts 9; HM 9). Bilgi: doğruluk 8, güvenlik 8. Puan 81/100 → TESLİM.
+- 10.12.2026 12:11 Teslim: teslim/z16-hapsirik-goz (hapsirik-goz.mp4, yukleme.txt, sabit_yorum.txt, kapak.jpg 0,3 sn + önekli kopyalar), cmp TAMAM. Drive: teslim/z16-hapsirik-goz (1C_fVGy7QTGW_3Me3tnrEiLfIHHRU3MHw), 14 dosya (7 parça + BIRLESTIR.ps1), red yok. Yayın tarihi kanal sahibine sorulacak.
+- Not (metin editörü, sonraki videolar için): "Ne Olur" kalıbı son 5 videoda 2 (z14, z16) — sıradakinde kullanma; efsane videolarında cevaptan sonra da her cümlede yeni şaşırtma.

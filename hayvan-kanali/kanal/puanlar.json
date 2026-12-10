@@ -503,6 +503,27 @@
      "sonuc": "TESLİM (çok iyi)"
     }
    ]
+  },
+  "deneme-3d/z16-hapsirik-goz": {
+   "turlar": [
+    {
+     "tur": 1,
+     "tarih": "2026-12-10",
+     "puan": {
+      "dogruluk": 8.0,
+      "guvenlik": 8.0,
+      "kanca": 8.0,
+      "anlatim": 8.0,
+      "baslik": 8.0,
+      "shorts": 9.0,
+      "ses": 8.0,
+      "gorsel": 8.0,
+      "teknik": 9.0
+     },
+     "toplam": 81.0,
+     "sonuc": "TESLİM"
+    }
+   ]
   }
  }
 }

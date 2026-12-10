@@ -118,3 +118,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 10.12.2026 10:40 z6 görsel denetim tur 1: 11 KABUL, 4 RET (s1a/s3b köpek cinsel organ, s4a ikinci köpek+poşet kese, s8a fazladan adam). 4 görsel yeniden ≈ 0,60 $.
 - 10.12.2026 10:43 z6 s7b güvenlik için yeniden ≈ 0,15 $; z6 ilk klip s1a (Kling) ≈ 0,35 $. z16 görsel denetim tur 1: 7 KABUL, 7 RET + s2b süreklilik → 8 görsel yeniden ≈ 1,20 $.
 - 10.12.2026 11:20 z6 kalan 7 klip ≈ 2,45 $ (z6 toplam ≈ 2,25+0,75+2,80 = 5,80 $). z16 ilk klip ≈ 0,35 $, kalan 6 ≈ 2,10 $ üretiliyor.
+- 10.12.2026 12:17 z6: 2 görsel üst uzatma (nano-banana-pro 2K) ≈ 0,30 $ (kanal sahibi onayı). z6 toplam ≈ 6,10 $.
