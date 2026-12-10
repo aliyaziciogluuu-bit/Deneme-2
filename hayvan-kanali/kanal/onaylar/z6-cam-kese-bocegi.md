@@ -14,3 +14,4 @@
 - 10.12.2026 10:49 İlk klip s1a şerit kontrolü temiz (morf yok, köpek sabit) → kalan 7 klip üretiliyor. Seslendirme: 8/8 uygun, tek fark c6 'tüy'→'tüyü' (anlam aynı, son kontrolde large-v3 ile tekrar dinlenecek).
 - 10.12.2026 11:21 Klip denetimi: 8/8 KABUL (s5a kt [1.2,3.3]). hat.py uret + efekt + son_kontrol başlatıldı.
 - 10.12.2026 11:36 Son kontrol: BÜTÜN TESTLER GEÇTİ (onar tur 1: c5 yeniden okundu; s1b b zoom 0.78). Kare sayfası patron kontrolü: döngü ve altyazı iyi; bazı karelerde üst gök bandında sert dikiş → KK'ya soruldu. KK + metin editörü başlatıldı.
+- 10.12.2026 11:42 Denetim tur 1: metin editörü ONAY (kanca 8, anlatım 8, başlık 8, shorts 8; HM 9); KK RET (ses 8, görsel 6, teknik 8): üst gök bandında sert dikiş, kırmızı etiketler küçük. Düzeltme: yeni dikis_duzelt.py (bandı tek parça gradyanla doldurur; görsel s1a/s1b/s2a/s4a/s5a + klip s1a/s2a/s4a/s5a; özgünler _dikisli/), etiket ölçeği 1.0. Video yeniden kuruluyor → KK tur 2.

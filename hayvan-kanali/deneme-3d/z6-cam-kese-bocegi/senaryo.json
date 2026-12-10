@@ -63,7 +63,7 @@
       "renk": "kirmizi",
       "sure": 1.8,
       "y": 0.12,
-      "olcek": 0.8,
+      "olcek": 1.0,
       "gecikme": 0.6
      },
      "sahne": "a çekim: Necmi gözünü ovuşturup yüzünü buruşturuyor (hafif, gözyaşı/kan yok). | b çekim: makro göz, göz akı hafif pembe (abartısız)."
@@ -76,7 +76,7 @@
       "renk": "kirmizi",
       "sure": 1.8,
       "y": 0.12,
-      "olcek": 0.7,
+      "olcek": 1.0,
       "gecikme": 1.0
      },
      "sfx": [
@@ -97,7 +97,7 @@
       "renk": "sari",
       "sure": 1.8,
       "y": 0.3,
-      "olcek": 0.85,
+      "olcek": 1.0,
       "gecikme": 1.2
      },
      "sahne": "a çekim: yakın: dalda beyaz kese, rüzgâr ince altın toz bulutunu havaya savuruyor (tırtıl görünmez). | b çekim: makro çam iğneleri + ipek köşesi, güneş ışığında toz parçacıkları (tırtıl yok)."
@@ -115,7 +115,7 @@
       "renk": "yesil",
       "isaret": "onay",
       "y": 0.12,
-      "olcek": 0.75,
+      "olcek": 1.0,
       "sure": 1.8
      },
      "sahne": "a çekim: Necmi çamlardan hızla uzaklaşıyor, eli gözünde. | b çekim: Necmi telefonu kulağında (logosuz), diğer eli gözünde, ciddi."

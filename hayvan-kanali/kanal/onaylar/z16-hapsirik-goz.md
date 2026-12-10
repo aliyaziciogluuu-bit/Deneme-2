@@ -7,3 +7,4 @@
 - 10.12.2026 10:51 Görsel denetim tur 2: s2b, s4a, s6b, s7a KABUL; s3b, s5b, s6a, s7b ikinci kez RET. Durma kuralı: 3. tur üretim yok, bu dört görsel çıkarıldı; yerine kabul edilen karelerin farklı kadrajları, c6 klibi s6b'den (yapımcı planı güncelliyor). Ders: oturan köpek pozu → genital riski; varsayılan 'göğüs kesiti / ayakta önden', dikey karede 'full-bleed'.
 - 10.12.2026 10:55 Yapımcı planı sadeleştirdi (10 görsel, 7 klip; c6 klibi s6b). İlk klip s1a üretiliyor. Seslendirme 7/7 uygun; c0 başındaki fazladan 'Hah' ve c6 'ağırır' yeniden okutuldu → c6 0 fark, c0 'hapşururken' (Whisper yazımı olabilir; son kontrolde large-v3 ile bakılacak).
 - 10.12.2026 11:33 Klip denetimi: 7/7 KABUL. hat.py uret + efekt + son_kontrol başlatıldı.
+- 10.12.2026 11:42 Patron kare kontrolü: ilk karede kapak 'MI?' gözleri örtüyordu → ilk klip kz1.2/ky0/kx0.45, son durağan aynı pencere. Dikiş düzeltme: görsel+klip s1a, s7a. Yeniden kuruluyor.
