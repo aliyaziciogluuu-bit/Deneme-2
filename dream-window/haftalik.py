@@ -33,14 +33,16 @@ def bolum(metin: str, ad: str) -> str:
 
 
 def test(dosya: pathlib.Path, uzun: bool):
-    arg = ["--sure", "240"] if uzun else ["--sure", "48", "--en-az", "48"]
+    sure = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(dosya)],
+                                capture_output=True, text=True).stdout or 0)
+    kisa = not uzun and 11 <= sure <= 16                                   # kısa Shorts (sahne.json "sure": 12–15)
+    hedef = round(sure) if kisa else 48
+    arg = ["--sure", "240"] if uzun else ["--sure", str(hedef), "--en-az", str(hedef)]
     r = subprocess.run([sys.executable, "kontrol.py", str(dosya), *arg], cwd=KOK, capture_output=True, text=True)
     son = (r.stdout + r.stderr).strip().splitlines()[-1] if (r.stdout + r.stderr).strip() else ""
     if "SORUN" in r.stdout + r.stderr or r.returncode != 0:
         raise SystemExit(f"TEKRAR TESTİ GEÇMEDİ: {dosya.name}\n{r.stdout}{r.stderr}")
-    sure = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(dosya)],
-                                capture_output=True, text=True).stdout or 0)
-    if (uzun and sure < 10800) or (not uzun and abs(sure - 48) > 1):
+    if (uzun and sure < 10800) or (not uzun and abs(sure - hedef) > 1):
         raise SystemExit(f"SÜRE HATALI: {dosya.name} {sure:.0f} sn")
     return son
 

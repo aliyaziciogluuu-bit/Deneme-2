@@ -161,9 +161,16 @@
     ],
     "not": "Bu Shorts'u yüklerken İlgili video olarak Yılbaşı çatı katı 8 saatlik videosunu seç (o video yayında)."
   },
+  "2027-01-01": {
+    "shorts": [
+      "15-rainy-bookshop",
+      "shorts3"
+    ],
+    "not": "Kısa Shorts denemesi (12 sn, kanal sahibi onayı 10 Aralık). İlgili video: Yağmurlu kitapçı 8 saatlik videosu 2 Ocak'ta yayınlanınca bu Shorts'a bağla. 15 Ocak civarı izlenme ve 'izlemeye devam' oranı 30 Aralık'taki 48 sn'lik kitapçı Shorts'uyla karşılaştırılacak."
+  },
   "2027-01-02": {
     "uzun": "15-rainy-bookshop",
-    "not": "Yağmurlu kitapçı Shorts'unun (30 Aralık) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra)."
+    "not": "Yağmurlu kitapçı Shorts'larının (30 Aralık ve 1 Ocak'taki 12 sn'lik) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra)."
   },
   "2027-01-03": {
     "shorts": [
