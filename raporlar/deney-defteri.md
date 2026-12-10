@@ -6,5 +6,6 @@
 | 2 | Dream Window | Kısa döngü Short daha uzun izlenir | 12 sn döngü (1 Oca) vs 48 sn (30 Ara), ikisi de yağmurlu kitapçı | Ortalama izlenme oranı, izlenme | 30.12.2026 | ~15.01.2027 | Planlı | | |
 | 3 | Avlu | Liste formatı kanal medyanını geçer | 2 liste Short vs son 10 Short medyanı | 7 günlük organik izlenme, abone | (üretim onayı bekliyor) | yayından +7 gün | Planlı | | |
 | 4 | Tüm kanallar | Patlama sırları izlenme oranını ve izlenmeyi artırır | Sırlar uygulanan videolar vs önceki 10 video medyanı | Ortalama izlenme oranı, organik izlenme | 10.12.2026 | 3 video yayınlandıktan +7 gün | Açık | | |
+| 5 | Zaman Kapsülü | Seedance 2.0 kanca klibi ilk 3 sn'de izleyiciyi Kling'den iyi tutar | Kanca: Seedance (ZK8, ZK9) vs Kling (ZK3 %61,1; ZK2 2 sa %47,2) | İzlemeye devam oranı, 0–3 sn tutma eğrisi (Studio) | ZK8 yayını | ZK9 +72 sa (26.12.2026) | Açık | | |
 
 Kurallar: tek değişken; ölçüt baştan yazılır; reklam izlenmesi hariç; 1'e 1 kıyas işaret sayılır, kurala dönüşmek için ≥3 tekrar ya da ≥2 kat fark. Kural kararı kanal sahibinindir.
