@@ -1,0 +1,58 @@
+{
+ "000": {
+  "yazi": "Bu kesedeki tırtılların tüyleri ciltte yoğun kaşıntı yapabilir.",
+  "duyulan": "bu kesedeki tırtılların tüyleri ciltte yoğun kaşıntı yapabilir.",
+  "hata": 0,
+  "sure": 3.5,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Göze kaçarsa gözde yanma ve şişlik yapabilir.",
+  "duyulan": "Göze kaçarsa gözde yanma ve şişlik yapabilir.",
+  "hata": 0,
+  "sure": 2.86,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Köpekte ağır temas, dilde doku ölümüne yol açabilir.",
+  "duyulan": "köpekte ağır temas, dilde doku ölümüne yol açabilir.",
+  "hata": 0,
+  "sure": 2.82,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Çünkü tehdit edilen tırtıl, sivri tüylerini havaya savurur.",
+  "duyulan": "Çünkü tehdit edilen tırtıl sivri tüylerini havaya savurur.",
+  "hata": 0,
+  "sure": 3.2,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Kesenin yakınındaysan, dokunmasan bile tüyler havayla ulaşabilir.",
+  "duyulan": "kesenin yakınındaysan, dokunmasan bile tüyler hava ile ulaşabilir.",
+  "hata": 0,
+  "sure": 3.46,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Göze tüy kaçtıysa vakit kaybetmeden hekime başvur.",
+  "duyulan": "Göze tüyü kaçtıysa vakit kaybetmeden hekime başvur.",
+  "hata": 1,
+  "sure": 2.66,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Köpek tırtılla temas ettiyse gecikmeden veteriner hekime götür.",
+  "duyulan": "köpek tırtılla temas ettiyse gecikmeden veteriner hekime götür.",
+  "hata": 0,
+  "sure": 3.16,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Karamel artık çam altında koklamıyor; çünkü…",
+  "duyulan": "Karamel artık çam altında koklamıyor. Çünkü...",
+  "hata": 0,
+  "sure": 2.91,
+  "uygun": true
+ }
+}
