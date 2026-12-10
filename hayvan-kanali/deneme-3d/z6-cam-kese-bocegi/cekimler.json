@@ -38,7 +38,10 @@
      "kt": [
       0.4,
       2.0
-     ]
+     ],
+     "kz": 1.3,
+     "ky": 1.0,
+     "kx": 0.5
     },
     {
      "gorsel": "s2b",
@@ -92,7 +95,10 @@
      "kt": [
       0.5,
       2.2
-     ]
+     ],
+     "kz": 1.3,
+     "ky": 1.0,
+     "kx": 0.5
     },
     {
      "gorsel": "s4b",
@@ -119,7 +125,10 @@
      "kt": [
       1.2,
       3.3
-     ]
+     ],
+     "kz": 1.3,
+     "ky": 1.0,
+     "kx": 0.5
     },
     {
      "gorsel": "s5b",
@@ -219,5 +228,5 @@
    "kesme": true
   }
  ],
- "not": "10.12.2026: klip denetimi KABUL (8/8); s5a kt [1.2,3.3] (jest zamanı). c8 b = s1a ayni kadraj (dongu).  16 cekim (8 cumle x 2), toplam n=8. kt/kz/kx/ky/a/b TAHMIN; klip serit taramasindan sonra kesinlesir. c8 b = s1a ayni kadraj (kusursuz dongu: son kare = ilk kare; yakinlasma yok, b=a). Ilk cekim goz y>=0,32 ve ust %24 bos. Etiketler (grafik) senaryo.json'da; c2/c3/c4/c6 etiketleri yuz bandina girmesin, yalniz ilgili alt cekimde (sure). Onizleme gorseller gelince."
+ "not": "10.12.2026: klip denetimi KABUL (8/8); s5a kt [1.2,3.3] (jest zamanı). c8 b = s1a ayni kadraj (dongu).  16 cekim (8 cumle x 2), toplam n=8. kt/kz/kx/ky/a/b TAHMIN; klip serit taramasindan sonra kesinlesir. c8 b = s1a ayni kadraj (kusursuz dongu: son kare = ilk kare; yakinlasma yok, b=a). Ilk cekim goz y>=0,32 ve ust %24 bos. Etiketler (grafik) senaryo.json'da; c2/c3/c4/c6 etiketleri yuz bandina girmesin, yalniz ilgili alt cekimde (sure). Onizleme gorseller gelince. | 10.12 patron: s2a/s4a/s5a kliplerinde ağaç tepeleri dikişte düz kesik (dolgu yetmedi) → kz1.3 ky1.0 ile dikiş kadraj dışı, klipler özgün hâline döndü."
 }

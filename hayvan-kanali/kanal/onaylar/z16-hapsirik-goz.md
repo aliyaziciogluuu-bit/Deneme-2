@@ -8,3 +8,4 @@
 - 10.12.2026 10:55 Yapımcı planı sadeleştirdi (10 görsel, 7 klip; c6 klibi s6b). İlk klip s1a üretiliyor. Seslendirme 7/7 uygun; c0 başındaki fazladan 'Hah' ve c6 'ağırır' yeniden okutuldu → c6 0 fark, c0 'hapşururken' (Whisper yazımı olabilir; son kontrolde large-v3 ile bakılacak).
 - 10.12.2026 11:33 Klip denetimi: 7/7 KABUL. hat.py uret + efekt + son_kontrol başlatıldı.
 - 10.12.2026 11:42 Patron kare kontrolü: ilk karede kapak 'MI?' gözleri örtüyordu → ilk klip kz1.2/ky0/kx0.45, son durağan aynı pencere. Dikiş düzeltme: görsel+klip s1a, s7a. Yeniden kuruluyor.
+- 10.12.2026 11:58 Yeniden kurgu: son kontrol GEÇTİ (0 kelime farkı). Patron kare kontrolü: ilk karede gözler kapak yazısının altında, döngü tamam. KK + metin editörü tur 1'e.
