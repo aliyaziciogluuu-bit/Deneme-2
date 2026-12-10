@@ -6,3 +6,4 @@
 ## Tur 1 bilgi kontrol RET (doğruluk 6: 'ilk görüşmeler' analog dönemle çelişebilir, şehir ve pil iddiası kaynaksız, Mobile phone kaynağı ilgisiz) → düzeltildi (10.12.2026 10:50): 2. cümle 'yeni şebeke bu yıl açıldı', 3. yumuşatıldı, 5. kişisel anı, başlık 'Cep telefonu neden çekmezdi? 📱', kaynak tr Vikipedi (operatör sayfası çıkarıldı).
 - Bilgi kontrol tur 2 ONAY (doğruluk 8, güvenlik 9); öneriyle 3. cümle "Şebeke daha yeni kuruldu; her yerde çekmiyor." (kaynaksız şehir bilgisi çıktı).
 - Metin editörü tur 2 ONAY (kanca 8, akış 8, Türkçe 8, paket 8); 'yeni' tekrarı için 3. cümle "Bu yüzden henüz her yerde çekmiyor." **Senaryo ONAYLI** (10.12.2026 11:00).
+## Tur 3 (10.12.2026 11:05) — Görseller (ilk kare 3 tur, s1b/s2a/s3a 2 tur) ve 7 klip görsel denetçiden KABUL. Video 23,2 sn, son_kontrol GEÇTİ; sarı vurgu, son yazılı soru, döngülü son kare çalışıyor. Kalite kontrol + metin editörü bekleniyor.
