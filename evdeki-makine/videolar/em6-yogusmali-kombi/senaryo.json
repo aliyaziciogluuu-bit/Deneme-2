@@ -19,7 +19,7 @@
   "BORUDAKİ",
   "SU NE?"
  ],
- "ilk_kare": "Blender: yoğuşma eşanjörü yakın planı; kanatlarda mavi damlalar, turuncu atık gaz noktaları, beyaz tahliye borusu (u6), yazısız 0. kare.",
+ "ilk_kare": "Blender: yoğuşma eşanjörü kanatlarından inen mavi damlalar ve beyaz tahliye borusu (u6_yazisiz), yazısız 0. kare; son kare aynı kadraja geri açılır (döngü).",
  "kapsam": "Yoğuşmalı kombinin farkı: atık gazdaki su buharını yoğuşturup ısısını dönüş suyuna vermesi; yoğuşma suyunun ince borudan atılması; dönüş suyu serin oldukça daha iyi yoğuşma; kışın borunun donmasıyla durabilmesi. Verim yüzdesi ve derece YOK; boru çözme tarifi YOK.",
  "sahneler": [
   {
@@ -62,7 +62,7 @@
    "ad": "Farkı",
    "cumleler": [
     {
-     "yazi": "Yoğuşmalı kombide ise atık gaz, dönen serin suyu ısıtan bir eşanjörden geçer.",
+     "yazi": "Ama yoğuşmalıda atık gaz, dönen suyu ısıtan eşanjörden geçer.",
      "dayanak": "'the flue gases pass out through a heat exchanger that warms the cold water returning from the radiators' (01 A12)",
      "sahne": "kp_esanjor x-ray; u6",
      "sfx": [

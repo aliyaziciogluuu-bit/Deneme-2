@@ -23,10 +23,10 @@
   "uygun": true
  },
  "003": {
-  "yazi": "Yoğuşmalı kombide ise atık gaz, dönen serin suyu ısıtan bir eşanjörden geçer.",
-  "duyulan": "Yoğuşmalı kombide ise atık gaz, dönen serin suyu ısıtan bir eşanjörden geçer.",
+  "yazi": "Ama yoğuşmalıda atık gaz, dönen suyu ısıtan eşanjörden geçer.",
+  "duyulan": "Ama yoğuşmalı da atık gaz, dönen suyu ısıtan eşanjörden geçer.",
   "hata": 0,
-  "sure": 4.88,
+  "sure": 3.98,
   "uygun": true,
   "tek_basina": true
  },

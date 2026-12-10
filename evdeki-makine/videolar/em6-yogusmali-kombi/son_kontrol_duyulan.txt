@@ -1,7 +1,7 @@
 000 fark=0 | Bu su, yoğuşmalı kombide atık gazdaki buhardan oluşur. || Bu su, yoğuşmalı kombide atık gazdaki buhardan oluşur.
 001 fark=0 | Böylece bu kombi, uygun koşullarda ısının bir kısmını geri alır. || Böylece bu kombi, uygun koşullarda ısının bir kısmını geri alır.
 002 fark=0 | Klasik kombide bu ısı, atık gazla dışarı gider. || Klasik kombide bu ısı atık gazla dışarı gider.
-003 fark=0 | Yoğuşmalı kombide ise atık gaz, dönen serin suyu ısıtan bir eşanjörden geçer. || Yoğuşmalı kombide ise atık gaz, dönen serin suyu ısıtan bir eşanjörden geçer.
+003 fark=0 | Ama yoğuşmalıda atık gaz, dönen suyu ısıtan eşanjörden geçer. || Ama yoğuşmalı da atık gaz, dönen suyu ısıtan eşanjörden geçer.
 004 fark=0 | Gazdaki buhar su olurken ısısını dönen suya verir. || Gazdaki buhar su olurken ısısını dönen suya verir.
 005 fark=0 | Soğukta bu suyun borusu donarsa, kombi durabilir. Sebebini yetkili servis bulur. || Soğukta bu suyun borusu donarsa kombi durabilir. Sebebini yetkili servis bulur.
 006 fark=0 | Senin kombinin borusundan hiç su damladı mı? || Senin kombinin borusundan hiç su damladı mı?
