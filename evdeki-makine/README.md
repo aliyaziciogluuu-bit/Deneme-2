@@ -91,3 +91,9 @@ Kaynak: büyük kanal analizi (Animagraffs, Engineering Mindset, Branch Educatio
    4. Sonuç ilk karede gösterilebiliyor mu?
    5. Biri bunu ailesine gönderir mi?
    Karar (kanal sahibi, 10 Ara: "puanlamada 9 altında kalanı yapmayalım"): yalnız 9–10 puan alan konu üretilir. 9 altında kalan konuda önce başlık ya da çerçeve yeniden yazılıp tekrar puanlanır. 9 olmuyorsa konu üretilmez; hazır videoda kanal sahibine sorulur. Shorts başlığı merak sorusu olur ("Su ısıtıcının dibindeki beyaz taş zararlı mı?"). Uzun videoda arama başlığı kalır. Puan, onay dosyasına yazılır. Güvenlik kuralları aynen geçerlidir.
+16. **Rakip teknikleri (kanal sahibi, 10 Ara: "Hepsini yap").** Kaynak: kare kare analiz (3D kesitli Shorts, 1,4 Mn).
+   - (a) **Hareketli kamera:** kliplerde yalnız yavaş zoom kullanılmaz. Orbital dönüş, parçaya yaklaşma ve "kapak açılır, kesit alınır" geçişi kullanılır; sahne 2–3 sn.
+   - (b) **Korkulan sahneyle açılış (mit–gerçek Shorts'ları):** ilk ≈1,5 sn'de yaygın korku abartılı gösterilir, sonra kesitle gerçek anlatılır ve rahatlatan bir son cümle gelir. Korku yalnız efsaneyi göstermek içindir; tamir tarifi yoktur, gaz ve elektrikte güvenlik cümlesi kalır. İlk deneme kanal sahibine ayrıca gösterilir.
+   - (c) **Anına oturan efekt sesi:** eylem karesinde çalar (vana "klik", alev "püf", su "damla").
+   - (d) **Renkli vurgu:** altyazıda anahtar kelime sarı renkte vurgulanır (destekleniyorsa). Ortak betik değiştirilmez; desteklenmiyorsa kanal betiği yazılır.
+
