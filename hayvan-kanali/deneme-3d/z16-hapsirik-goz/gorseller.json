@@ -1,17 +1,8 @@
 {
- "not": "10.12.2026: 'bas'=[x,y_goz,y_tepe] TAHMIN. s4a/s5b basiz (makro goz). s6a'da Karamel on planda (bas=Karamel degil Necmi geri plan). Ust %24 bos (kapak bandi, goz girmez). Dongu: son cekim s1a duragan (yeni gorsel yok). 14 gorsel.",
+ "not": "10.12.2026: bas=[x,y_goz,y_tepe] OLCULMUS. s4a basiz (goz y~.49). s3b/s5b/s6a/s7b RET, cikarildi. s1a/s2a/s7a y~.22-.26 fon dikisi: bu karelerde zoom-out/yukari kaydirma yok. 10 gorsel.",
  "gorseller": [
   {
    "ad": "s1a",
-   "oran": "9:16",
-   "bas": [
-    0.42,
-    0.38,
-    0.26
-   ]
-  },
-  {
-   "ad": "s1b",
    "oran": "9:16",
    "bas": [
     0.5,
@@ -20,12 +11,21 @@
    ]
   },
   {
+   "ad": "s1b",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.51,
+    0.22
+   ]
+  },
+  {
    "ad": "s2a",
    "oran": "9:16",
    "bas": [
-    0.35,
+    0.29,
     0.4,
-    0.27
+    0.3
    ]
   },
   {
@@ -33,26 +33,17 @@
    "oran": "9:16",
    "bas": [
     0.5,
-    0.4,
-    0.27
+    0.335,
+    0.22
    ]
   },
   {
    "ad": "s3a",
    "oran": "9:16",
    "bas": [
-    0.45,
-    0.4,
+    0.58,
+    0.41,
     0.27
-   ]
-  },
-  {
-   "ad": "s3b",
-   "oran": "9:16",
-   "bas": [
-    0.5,
-    0.5,
-    0.3
    ]
   },
   {
@@ -65,9 +56,9 @@
    "ad": "s4b",
    "oran": "9:16",
    "bas": [
-    0.5,
-    0.42,
-    0.28
+    0.4,
+    0.44,
+    0.31
    ]
   },
   {
@@ -75,50 +66,26 @@
    "oran": "9:16",
    "bas": [
     0.5,
-    0.4,
-    0.25
-   ]
-  },
-  {
-   "ad": "s5b",
-   "oran": "9:16",
-   "bas": null,
-   "aday": 1
-  },
-  {
-   "ad": "s6a",
-   "oran": "9:16",
-   "bas": [
-    0.5,
-    0.42,
-    0.28
+    0.43,
+    0.29
    ]
   },
   {
    "ad": "s6b",
    "oran": "9:16",
    "bas": [
-    0.5,
-    0.4,
-    0.27
+    0.49,
+    0.36,
+    0.25
    ]
   },
   {
    "ad": "s7a",
    "oran": "9:16",
    "bas": [
-    0.55,
-    0.45,
-    0.3
-   ]
-  },
-  {
-   "ad": "s7b",
-   "oran": "9:16",
-   "bas": [
-    0.42,
-    0.38,
-    0.26
+    0.24,
+    0.475,
+    0.39
    ]
   }
  ]

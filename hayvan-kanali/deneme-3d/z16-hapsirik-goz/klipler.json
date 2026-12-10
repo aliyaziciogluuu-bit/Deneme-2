@@ -1,7 +1,7 @@
 {
  "model": "kling",
  "bitis": "ayni",
- "not": "10.12.2026: 7 klip (her cumleye 1, a cekimleri). Hepsinde start=end_image=ayni gorsel. s1a ilk saniyede belirgin hareket; ilk 0,6 sn seritle kontrol edilmeden digerleri uretilmez. Riskler: s1a gozler morf/sarkma (kt<=1.8, bozulursa s1a yerine s1b duragan); s3a/s5a yuz hapsirik bozulmasi (z8 dersi: yuz deformasyonu ~1,7 sn sonrasi, kt<=1.5); s4a goz buyume/ikinci goz; s6a Karamel agiz/dil; s7a hekim eli/parmak. Loop: c7 sonunda s1a duragan.",
+ "not": "10.12.2026: 7 klip (her cumleye 1, a cekimleri). Hepsinde start=end_image=ayni gorsel. s1a ilk saniyede belirgin hareket; ilk 0,6 sn seritle kontrol edilmeden digerleri uretilmez. Riskler: s1a gozler morf/sarkma (kt<=1.8, bozulursa s1a yerine s1b duragan); s3a/s5a yuz hapsirik bozulmasi (z8 dersi: yuz deformasyonu ~1,7 sn sonrasi, kt<=1.5); s4a goz buyume/ikinci goz; s6b yuz morfu (sade hareket, gozler kapali); s7a hekim eli/parmak. Loop: c7 sonunda s1a duragan. 10.12.2026: s6a RET, c6 klibi s6b (Necmi isiga gozunu kisiyor).",
  "klipler": [
   {
    "ad": "s1a",
@@ -34,10 +34,10 @@
    "istem": "Slow-motion sneeze: the man's eyelids stay firmly shut through the sneeze, head tips forward slightly, tiny droplets drift in the air, then his face relaxes and he opens his normal eyes; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the man keeps exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no gore, no text, no letters."
   },
   {
-   "ad": "s6a",
-   "gorsel": "s6a",
+   "ad": "s6b",
+   "gorsel": "s6b",
    "sure": 5,
-   "istem": "The dog sneezes: head jerks forward once, ears flap, eyes squeeze shut, nose scrunches, then it shakes its head lightly and settles back to the starting pose; the man chuckles in the background; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog (caramel fur, white chest blaze, white face stripe, white tail tip, floppy ears, black nose, red collar with silver tag, four legs) and the man keep exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no genitals, no blood, no gore, eyeballs never detach or stretch, no text, no letters."
+   "istem": "The man keeps his eyes gently closed, squinting against the bright light, his raised hand stays shielding his forehead and he slightly scrunches his nose once, head tilts a tiny bit and settles back to the starting pose; very simple small motion, static camera, face keeps exactly the same look. Smooth, natural motion, realistic movement, consistent anatomy throughout, the man keeps exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no gore, no text, no letters."
   },
   {
    "ad": "s7a",
