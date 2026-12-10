@@ -1,0 +1,630 @@
+https://en.wikipedia.org/wiki/Hydronic_balancing
+Açılış: 2026-12-10
+Başlık: Hydronic balancing - Wikipedia
+
+Hydronic balancing - Wikipedia
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+System imbalances
+2
+Balancing
+3
+Mechanisms
+4
+See also
+5
+References
+Toggle the table of contents
+Hydronic balancing
+3 languages
+Deutsch
+Français
+Nederlands
+Edit links
+Article
+Talk
+English
+Read
+Edit
+View history
+Save
+Tools
+Tools
+move to sidebar
+hide
+Actions
+Read
+Edit
+View history
+Save
+General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+Print/export
+Download as PDF
+Printable version
+In other projects
+Wikidata item
+Appearance
+move to sidebar
+hide
+From Wikipedia, the free encyclopedia
+Optimization of the distribution of water in a building's heating or cooling system
+This article needs more citations. Please help improve this article by adding citations to reliable sources. Unsourced material may be challenged and removed.Find sources: "Hydronic balancing" – news · newspapers · books · scholar · JSTOR (March 2026) (Learn how and when to remove this message)
+You can help expand this article with text translated from the corresponding article in German. (January 2026) Click [show] for important translation instructions.
+Machine translation, like DeepL or Google Translate, is a useful starting point for translations, but translators must follow the LLM translation guideline, revise errors as necessary and confirm that the translation is accurate, rather than simply copy-pasting machine-translated text into the English Wikipedia.
+Consider adding a topic to this template: there are already 2,387 articles in the main category, and specifying|topic= will aid in categorization.
+Do not translate text that appears unreliable or low-quality. If possible, verify the text with references provided in the foreign-language article.
+You must provide copyright attribution in the edit summary accompanying your translation by providing an interlanguage link to the source of your translation. A model attribution edit summary is Content in this edit is translated from the existing German Wikipedia article at [[:de:Hydraulischer Abgleich]]; see its history for attribution.
+You may also add the template {{Translated|de|Hydraulischer Abgleich}} to the talk page.
+For more guidance, see Wikipedia:Translation.
+Hydronic balancing
+Hydronic balancing, also called hydraulic balancing, is the process of optimizing the distribution of water in a building's hydronic heating or cooling system by equalizing the system pressure. In a balanced system every radiator is set to receive the proper amount of fluid in order to provide the intended indoor climate at optimum energy efficiency and minimal operating cost.
+System imbalances
+[edit]
+To provide the correct power output, heating or cooling devices require a design flow. Theoretically, it is possible to design plants that deliver the design flow at each terminal unit (heating or cooling device). In reality, this is not possible because pipes and valves only come in certain sizes. Moreover, predicting the real flow in a system is prohibitively complex. Some circuits (typically those closest to the pump) will be favored by higher than required flows at the expense of other circuits that will have underflows.
+Control valves may temporarily help by gradually reducing the flow in favoured circuits, thus allowing unfavored circuits to achieve the correct flow. This will, however, cause long delays in reaching the set temperature in the building after night setback and will make the installation very inefficient.[citation needed ]
+Balancing
+[edit]
+Balancing limits the flow in favoured circuits, forcing water through unfavored circuits. As a result, the required design flows are available to all circuits and the system can provide the required indoor air quality. Avoiding overflows means the pump is not doing unnecessary work which saves energy, reduces operating cost and can reduce the size of the pump required (saving on the initial pump investment). Balancing also saves energy and operating costs by reducing the amount of time between starting a plant and reaching the required indoor climate. For example, after every set back unbalanced plants must start earlier and run at maximum capacity for longer than balanced plants thereby using more energy.[citation needed ]
+In small heating systems (e.g. domestic systems), balancing is quite easy because of the small number of terminal units and relatively simple distribution network. Balancing can normally be achieved by simply pre-setting the flow through the radiators.
+Larger buildings, such as offices or hospitals, have more complicated heating and cooling systems and require a more accurate balancing technique. To obtain a plant with the correct design flows, consultants design systems to include balancing valves, differential pressure controllers or pressure independent control valves.
+Mechanisms
+[edit]
+Balancing valves allow the measurement of differential pressures, which can be used to calculate a flow. There are various balancing methods, but all involve measuring differential pressures and adjusting them to the correct value by calculating the flow which each one represents.
+Differential pressure controllers are usually membrane- or spring-driven valves that control the differential pressures in the installation. This simplifies balancing procedures and enables the installation to be more precisely controlled.
+Pressure-independent valves combine the balancing and control functions in one valve and use springs or membranes to precisely control the flows in the distribution network. As such they need no measuring or balancing procedure.
+See also
+[edit]
+Hydronics
+Hydraulics
+References
+[edit]
+↑ "Basics of hydronic balancing and types of hydronic balancing". www.danfoss.com. Retrieved 2026-03-06.
+v
+t
+e
+Heating, ventilation, and air conditioning
+Fundamental concepts
+Air changes per hour (ACH)
+Bake-out
+Building envelope
+Convection
+Dilution
+Domestic energy consumption
+Enthalpy
+Fluid dynamics
+Gas compressor
+Heat pump and refrigeration cycle
+Heat transfer
+Humidity
+Infiltration
+Latent heat
+Noise control
+Outgassing
+Particulates
+Psychrometrics
+Sensible heat
+Stack effect
+Thermal comfort
+Thermal destratification
+Thermal mass
+Thermodynamics
+Vapour pressure of water
+Technology
+Absorption–compression heat pump
+Absorption refrigerator
+Air barrier
+Air conditioning
+Antifreeze
+Automobile air conditioning
+Autonomous building
+Building insulation materials
+Central heating
+Central solar heating
+Chilled beam
+Chilled water
+Constant air volume (CAV)
+Coolant
+Cross ventilation
+Dedicated outdoor air system (DOAS)
+Deep water source cooling
+Demand controlled ventilation (DCV)
+Displacement ventilation
+District cooling
+District heating
+Electric heating
+Energy recovery ventilation (ERV)
+Firestop
+Forced-air
+Forced-air gas
+Free cooling
+Heat recovery ventilation (HRV)
+Hybrid heat
+Hydronics
+Ice storage air conditioning
+Kitchen ventilation
+Mixed-mode ventilation
+Microgeneration
+Passive cooling
+Passive daytime radiative cooling
+Passive house
+Passive ventilation
+Radiant heating and cooling
+Radiant cooling
+Radiant heating
+Radon mitigation
+Raised floor
+Refrigeration
+Renewable heat
+Room air distribution
+Solar air heat
+Solar combisystem
+Solar cooling
+Solar heating
+Thermal energy storage
+Thermal insulation
+Thermosiphon
+Underfloor air distribution
+Underfloor heating
+Vapor barrier
+Vapor-compression refrigeration (VCRS)
+Variable air volume (VAV)
+Variable refrigerant flow (VRF)
+Ventilation
+Water heat recycling
+Components
+Air conditioner inverter
+Air door
+Air filter
+Air handler
+Air ionizer
+Air-mixing plenum
+Air purifier
+Air source heat pump
+Attic fan
+Automatic balancing valve
+Back boiler
+Barrier pipe
+Blast damper
+Boiler
+Centrifugal fan
+Ceramic heater
+Chiller
+Condensate pump
+Condenser
+Condensing boiler
+Convection heater
+Compressor
+Cooling tower
+Damper
+Dehumidifier
+Duct
+Economizer
+Electrostatic precipitator
+Evaporative cooler
+Evaporator
+Exhaust hood
+Expansion tank
+Fan
+Fan coil unit
+Fan filter unit
+Fan heater
+Fire damper
+Fireplace
+Fireplace insert
+Freeze stat
+Flue
+Freon
+Fume hood
+Furnace
+Gas compressor
+Gas heater
+Gasoline heater
+Grease duct
+Grille
+Ground-coupled heat exchanger
+Ground source heat pump
+Heat exchanger
+Heat pipe
+Heat pump
+Heating film
+Heating system
+HEPA
+High efficiency glandless circulating pump
+High-pressure cut-off switch
+Humidifier
+Infrared heater
+Inverter compressor
+Kerosene heater
+Louver
+Mechanical room
+Oil heater
+Packaged terminal air conditioner
+Plenum space
+Pressurisation ductwork
+Process duct work
+Radiator
+Radiator reflector
+Recuperator
+Refrigerant
+Register
+Reversing valve
+Run-around coil
+Sail switch
+Scroll compressor
+Solar chimney
+Solar-assisted heat pump
+Space heater
+Smoke canopy
+Smoke damper
+Smoke exhaust ductwork
+Thermal expansion valve
+Thermal wheel
+Thermostatic radiator valve
+Trickle vent
+Trombe wall
+TurboSwing
+Turning vanes
+Ultra-low particulate air (ULPA)
+Whole-house fan
+Windcatcher
+Wood-burning stove
+Zone valve
+Measurementand control
+Air flow meter
+Aquastat
+BACnet
+Blower door
+Building automation
+Carbon dioxide sensor
+Clean air delivery rate (CADR)
+Control valve
+Gas detector
+Home energy monitor
+Humidistat
+HVAC control system
+Infrared thermometer
+Intelligent buildings
+LonWorks
+Minimum efficiency reporting value (MERV)
+Normal temperature and pressure (NTP)
+OpenTherm
+Programmable communicating thermostat
+Programmable thermostat
+Psychrometrics
+Room temperature
+Smart thermostat
+Standard temperature and pressure (STP)
+Thermographic camera
+Thermostat
+Thermostatic radiator valve
+Professions,trades,and services
+Architectural acoustics
+Architectural engineering
+Architectural technologist
+Building services engineering
+Building information modeling (BIM)
+Deep energy retrofit
+Duct cleaning
+Duct leakage testing
+Environmental engineering
+Hydronic balancing
+Kitchen exhaust cleaning
+Mechanical engineering
+Mechanical, electrical, and plumbing
+Mold growth, assessment, and remediation
+Refrigerant reclamation
+Testing, adjusting, balancing
+Industry organizations
+AHRI
+AMCA
+ASHRAE
+ASTM International
+BRE
+BSRIA
+CIBSE
+Institute of Refrigeration
+IIR
+LEED
+SMACNA
+UMC
+Health and safety
+Indoor air quality (IAQ)
+Passive smoking
+Sick building syndrome (SBS)
+Volatile organic compound (VOC)
+See also
+ASHRAE Handbook
+Building science
+Fireproofing
+Glossary of HVAC terms
+Warm Spaces
+World Refrigeration Day
+Template:Fire protection
+Template:Home automation
+Template:Plumbing
+Template:Solar energy
+v
+t
+e
+Plumbing
+Fundamentalconcepts
+Air gap (plumbing)
+Backflow
+Compatibility (chemical)
+Corrosion
+Drain (plumbing)
+Drinking water
+Fuel gas
+Friction loss
+Grade (slope)
+Greywater
+Heat trap
+Hydrostatic loop
+Leak
+Neutral axis
+Onsite sewage facility
+Pressure
+Sanitary sewer
+Sewer gas
+Sewage
+Sewerage
+Siphon
+Storm sewer
+Stormwater
+Surface tension
+Tap water
+Thermal expansion
+Thermal insulation
+Thermosiphon
+Trap (plumbing)
+Venturi effect
+Wastewater
+Water hammer
+Water supply network
+Water table
+Well
+Technology
+Brazing
+British Standard Pipe (BSP)
+Cast iron pipe
+Chemical drain cleaners
+Compression fitting
+Copper tubing
+Crimp (joining)
+Drain-waste-vent system
+Ductile iron pipe
+Flare fitting
+Garden Hose Thread (GHT)
+Gasket
+Hydronics
+Leak detection
+National pipe thread (NPT)
+Nominal Pipe Size (NPS)
+O-ring
+Oakum
+Pipe (fluid conveyance)
+Pipe dope
+Pipe support
+Plastic pipework
+Push-to-pull compression fittings
+Putty
+Sealant
+Sewage pumping
+Soldering
+Solvent welding
+Swaging
+Thread seal tape
+Threaded pipe
+Tube bending
+Water heat recycling
+Components
+Atmospheric vacuum breaker
+Automatic bleeding valve
+Automatic faucet
+Backflow prevention device
+Ball valve
+Bleed screw
+Booster pump
+Butterfly valve
+Check valve
+Chemigation valve
+Chopper pump
+Circulator pump
+Cistern
+Closet flange
+Concentric reducer
+Condensate pump
+Coupling (piping)
+Diaphragm valve
+Dielectric union
+Double check valve
+Eccentric reducer
+Expansion tank
+Faucet aerator
+Float switch
+Float valve
+Floor drain
+Flow limiter
+Flushing trough
+Flushometer
+Gate valve
+Globe valve
+Grease trap
+Grinder pump
+Hose coupling
+Manifold
+Needle valve
+Nipple (plumbing)
+Pinch valve
+Piping and plumbing fitting
+Plug (sanitation)
+Pressure regulator
+Pressure vacuum breaker
+Pressure-balanced valve
+Pump
+Radiator (heating)
+Reduced pressure zone device
+Reducer
+Relief valve
+Riser clamp
+Rooftop water tower
+Safety valve
+sewage pumping
+Street elbow
+Submersible pump
+Tap (valve)
+Thermostatic mixing valve
+Trench drain
+Vacuum breaker
+Vacuum ejector
+Valve
+Water tank
+Zone valve
+Plumbing fixtures
+Accessible bathtub
+Bathtub
+Bidet
+Dehumidifier
+Dishwasher
+Drinking fountain
+Electric water boiler
+Evaporative cooler
+Flush toilet
+Garbage disposal unit
+Hot water storage tank
+Humidifier
+Icemaker
+Instant hot water dispenser
+Laundry tub
+Shower
+water recycling shower
+Sink
+Storage water heater
+Sump pump
+Tankless water heating
+Urinal
+Washing machine
+Washlet
+Water dispenser
+Water filter
+Water heating
+Water softening
+Specialized tools
+Basin wrench
+Blowtorch
+Borescope
+Core drill
+Drain cleaner
+Driving cap
+Flare-nut wrench
+Pipecutter
+Pipe wrench
+Plumber's snake
+Plumber wrench
+Plunger
+Strap wrench
+Tap and die
+Measurementand control
+Control valve
+Flow sensor
+Pressure sensor
+Water detector
+Water metering
+Professions,trades,and services
+Hydronic balancing
+Hydrostatic testing
+Leak detection
+Mechanical, electrical, and plumbing
+Pipe marking
+Pipefitter
+Pipelayer
+Plumber
+Industry organizations and standards
+International Association of Plumbing and Mechanical Officials (IAPMO)
+NSF International
+Plumbing & Drainage Institute (PDI)
+Uniform Plumbing Code (UPC)
+World Plumbing Council (WPC)
+Health and safety
+Plumbing code
+Scalding
+Waterborne disease
+See also
+Fire sprinkler system
+Piping
+Template:HVAC
+Template:Public health
+Template:Sewerage
+Template:Human waste elimination
+Template:Wastewater
+Category
+Commons
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Hydronic_balancing&oldid=1342075306"
+Category: Heating, ventilation, and air conditioning
+Hidden categories: Articles with short description
+Short description is different from Wikidata
+Articles needing additional references from March 2026
+All articles needing additional references
+Articles needing translation from German Wikipedia
+All articles with unsourced statements
+Articles with unsourced statements from September 2023
+This page was last edited on 6 March 2026, at 21:01 (UTC).
+Page was rendered with Parsoid.
+Text is available under the Creative Commons Attribution-ShareAlike 4.0 License;
+additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy. Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc., a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+Hydronic balancing
+3 languages
+Add topic
