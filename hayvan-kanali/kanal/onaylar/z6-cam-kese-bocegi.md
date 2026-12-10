@@ -13,3 +13,4 @@
 - 10.12.2026 10:43 Görsel denetim tur 2: 15/15 KABUL (s7b patron güvenlik için yeniden üretti, temiz). gorsel_denetim.txt yazıldı, ilk klip s1a üretiliyor.
 - 10.12.2026 10:49 İlk klip s1a şerit kontrolü temiz (morf yok, köpek sabit) → kalan 7 klip üretiliyor. Seslendirme: 8/8 uygun, tek fark c6 'tüy'→'tüyü' (anlam aynı, son kontrolde large-v3 ile tekrar dinlenecek).
 - 10.12.2026 11:21 Klip denetimi: 8/8 KABUL (s5a kt [1.2,3.3]). hat.py uret + efekt + son_kontrol başlatıldı.
+- 10.12.2026 11:36 Son kontrol: BÜTÜN TESTLER GEÇTİ (onar tur 1: c5 yeniden okundu; s1b b zoom 0.78). Kare sayfası patron kontrolü: döngü ve altyazı iyi; bazı karelerde üst gök bandında sert dikiş → KK'ya soruldu. KK + metin editörü başlatıldı.
