@@ -31,13 +31,13 @@
  "kanca_punto": 150,
  "vurgu_kelimeler": [
   "arayamıyorum",
-  "ilk",
-  "şehirlerde",
+  "yeni",
+  "yalnız",
   "balkona",
   "pil",
   "annem"
  ],
- "son_soru": "Sizde ilk kim aldı?",
+ "son_soru": "Sizin evde ilk kim aldı?",
  "aciklama": "Kapsül 1994'te 📱 Cep telefonu geldi ama şebeke daha yeni kuruluyordu.\nÖnceki kapsül: Teyp kaseti neden yerdi? 📼\nSen ilk cep telefonunu hangi yıl gördün? Yorumlara yaz 👇",
  "sabit_yorum": "Sinyal için balkona çıkan arkadaşını etiketle 👇",
  "etiketler": [
@@ -51,7 +51,7 @@
   "zaman kapsülü"
  ],
  "kapsam": "Tek konu: Türkiye'de GSM cep telefonu şebekesi 1994'te açıldı (ilk görüşmeler); kapsama başta büyük şehirlerle sınırlı; erken cep telefonlarında konuşma süresi kısa. Marka, model, operatör adı, fiyat YOK (kırmızı çizgi). Kapsül 1994'te birinci ağız, şimdiki zaman; komik son.",
- "ilk_kare": "Kapsül (1994) balkonda, kameraya dönük, iri gri 'tuğla' cep telefonunu antenini çekip gökyüzüne kaldırmış, ekranda çizgi yok, çaresiz-öfkeli yüz; arkada apartmanlar. Kapak ŞEBEKE / YOK!",
+ "ilk_kare": "Kapsül (1994) balkonda, kameraya dönük, iri gri 'tuğla' cep telefonunu antenini çekip gökyüzüne kaldırmış, ekranda çizgi yok, sabırsız-umutlu yüz, gözleri telefona dikili, dil dışarıda; arkada apartmanlar. Kapak ŞEBEKE / YOK!",
  "kaynaklar": [
   "Turkcell (Wikipedia, tarihçe): https://en.wikipedia.org/wiki/Turkcell",
   "Mobile phone (Wikipedia, history): https://en.wikipedia.org/wiki/Mobile_phone"
@@ -63,7 +63,7 @@
     {
      "yazi": "Yıl doksan dört; elimde cep telefonu var ama kimseyi arayamıyorum.",
      "dayanak": "Türkiye'de GSM 1994'te açıldı (doğrulanacak); kapsama sınırlı",
-     "sahne": "s1: Kapsül balkonda iri telefonu havaya kaldırmış, çaresiz-öfkeli, kameraya dönük",
+     "sahne": "s1: Kapsül balkonda iri telefonu antenini çekip havaya kaldırmış, sabırsız-umutlu yüz, gözleri telefona dikili, dil dışarıda, kameraya dönük",
      "sonra_bekle": 0.3,
      "sfx": []
     }
@@ -73,8 +73,8 @@
    "ad": "Yeni",
    "cumleler": [
     {
-     "yazi": "Çünkü bu yıl ülkede cep telefonuyla ilk görüşmeler daha yeni yapılıyor.",
-     "dayanak": "Türkiye'de ilk GSM görüşmesi 1994 (doğrulanacak)",
+     "yazi": "Çünkü ülkede cep telefonu şebekesi daha yeni kuruluyor.",
+     "dayanak": "Türkiye'de GSM şebekesi 1994'te açıldı (analog araç/cep telefonu 1986'dan beri vardı; 'şebeke yeni kuruluyor' GSM için)",
      "sahne": "s2: Kapsül iri telefonu kulağına dayamış, ekranı boş, şaşkın",
      "sonra_bekle": 0.3,
      "sfx": []
@@ -85,7 +85,7 @@
    "ad": "Kapsama",
    "cumleler": [
     {
-     "yazi": "Şebeke şimdilik yalnız büyük şehirlerde çekiyor, o da her yerde değil.",
+     "yazi": "Şebeke yalnız büyük şehirlerde çekiyor, o da her yerde değil.",
      "dayanak": "Erken GSM kapsaması büyük şehirlerle sınırlı (doğrulanacak)",
      "sahne": "s3: makro: telefonun ekranında boş sinyal çubukları (yazısız, rakamsız)",
      "sonra_bekle": 0.3,
@@ -123,7 +123,7 @@
     {
      "yazi": "Sonunda bağlandım; annem açtı ve 'evin telefonundan ara' dedi.",
      "dayanak": "Kişisel anı (komik son)",
-     "sahne": "s6: Kapsül telefonu kulağında, utangaç gülümseme, kameraya bakıp sessiz göz kırpıyor (ilk kare kadrajı)",
+     "sahne": "s6: Kapsül aynı balkonda, ilk karedeki kadraj ve pozda, telefon kulağında, utangaç gülümseme, kameraya bakıp sessiz göz kırpıyor",
      "sonra_bekle": 0.3,
      "sfx": []
     }
