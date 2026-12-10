@@ -235,3 +235,14 @@ Uygulanmayan: "her kesmeye efekt sesi" — kanal sahibi 28 Kasım'da cümle içi
 2. **Efsane konusunda ilk cümle tezat:** "…denir" / "…sanılır" kalıbıyla efsane söylenir, video gerçeği gösterip rahatlatıcı ya da şaşırtıcı cevapla biter (tehlike → çözüm eğrisi).
 3. **Kelime kelime renkli altyazı:** altyazı konuşulan kelimeyle birlikte ilerler; kalın, siyah konturlu; o an söylenen kelime sarı vurgulu. Uygulama: senaryo.json `"kelime_vurgu": true` (video.py, z6 ve sonrası zorunlu).
 4. **Son kare ilk kareye döner:** son çekimin bitiş karesi ilk karenin kadrajına/konusuna bağlanır (kusursuz döngü).
+
+## Patlamanın sırları (10.12.2026 14:02, kanal sahibi doğrudan onayı "Evet, hepsini onaylıyorum"; strateji oturumu iletti) — ZORUNLU
+1. İlk kare korkulan/şaşırtan sonucu gösterir, bilgi sonra (İLK KARE KAPISI ile aynı yönde).
+2. İlk cümle tezat ya da efsane kurar ("Bu sevimli hayvan zehirli yılan avlıyor", "… denir").
+3. Önce korku/tehlike, sonra çözüm: mini gerilim eğrisi.
+4. Sahne ortalama 2,5–3,3 sn'de kesilir; her çekimde kamera hareketi (zoom, kaydırma, dönüş). Yapımcı cekimler.json'da çekim sürelerini buna göre böler.
+5. Altyazı kelime kelime, kalın + kontur, konuşulan kelime sarı: senaryo.json'a `"kelime_vurgu": true` (video.py destekliyor).
+6. Son kare ilk kareye bağlanır (döngü). Günlük hayattan soru varsa yalnız ekran yazısıyla. Ses kuralları aynen; 28 Kas "cümle içi kesme efekti yok" kararı sürer.
+- Konu sırları: "ne olur?" + büyük tehlike/ölçek; çatışma ve hayatta kalma (kirpi–yılan, kedi–yılan); insan bedeni; duygu. Not (metin editörü, z16): "Ne Olur" başlık kalıbı art arda kullanılmaz.
+- **Liste formatı denemesi:** 2 video (ör. "Kirpinin Bilmediğin 3 Sırrı"); her biri ≈5 $, konu ve harcama üretimden önce kanal sahibine ayrıca sorulur. Ölçüt: aynı haftanın Zack Shorts'larına göre izlemeye devam ve görüntüleme; iyi giderse devam.
+- Bilgi kontrolü, HM ≥9 eşiği ve harcama onayı aynen geçerli. "Hapşırığını Tutma!" – Türler Alemi karşılaştırması: kanal/veri/hapsirik_rakip_karsilastirma_2026-12-10.md (aynı gün yapıldı).
