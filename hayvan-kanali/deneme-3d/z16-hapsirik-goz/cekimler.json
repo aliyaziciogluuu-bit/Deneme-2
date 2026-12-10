@@ -1,0 +1,209 @@
+{
+ "cekimler": [
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s1a",
+     "klip": "s1a",
+     "kt": [
+      0,
+      1.8
+     ],
+     "kz": 1.1,
+     "kx": 0.5,
+     "ky": 0.5
+    },
+    {
+     "gorsel": "s1b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.48,
+      0.62
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s2a",
+     "klip": "s2a",
+     "kt": [
+      0.4,
+      2.0
+     ]
+    },
+    {
+     "gorsel": "s2b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.48,
+      0.7
+     ]
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s3a",
+     "klip": "s3a",
+     "kt": [
+      0.5,
+      1.9
+     ]
+    },
+    {
+     "gorsel": "s3b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.45,
+      0.8
+     ]
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s4a",
+     "klip": "s4a",
+     "kt": [
+      0.5,
+      2.2
+     ]
+    },
+    {
+     "gorsel": "s4b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.45,
+      0.7
+     ]
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s5a",
+     "klip": "s5a",
+     "kt": [
+      0.4,
+      1.9
+     ]
+    },
+    {
+     "gorsel": "s5b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.45,
+      0.8
+     ]
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s6a",
+     "klip": "s6a",
+     "kt": [
+      0.5,
+      2.3
+     ]
+    },
+    {
+     "gorsel": "s6b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.45,
+      0.8
+     ]
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s7a",
+     "klip": "s7a",
+     "kt": [
+      0.5,
+      2.3
+     ]
+    },
+    {
+     "gorsel": "s7b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.45,
+      0.8
+     ]
+    },
+    {
+     "gorsel": "s1a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ]
+    }
+   ],
+   "kesme": true
+  }
+ ],
+ "not": "10.12.2026 TASLAK: 7 cekim (7 cumle), toplam n=7. kt/kz/kx/ky/a/b TAHMIN; klip seridi taramasindan sonra kesinlesir. Son alt cekim s1a duragan a=b (kusursuz dongu: son kare = ilk kare, yakinlasma yok). c4 s4a/s4b mekanizma gorseli (makro goz, damarlar). c7 hekim muayenesi. Ilk cekim goz y>=0,32, ust %24 bos. Etiketler senaryo.json'da yoksa eklenmez (yalniz dogrulanmis: c3 'yuvadan cikmaz', c4 'basinc damarlarda'); c4 etiketi yuz bandina girmesin. Onizleme gorseller gelince."
+}

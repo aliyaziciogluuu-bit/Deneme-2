@@ -114,3 +114,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 08.12.2026 23:17 z15: 7 Kling klip (s1a + 6 klip) ≈ 2,45 $. z15 toplam ≈ 5,0 $ (görsel 2,55 + klip 2,45; ses ≈ 0).
 - 10.12.2026 10:24 Onay: z6 çam kesesi ≈5 $ + z16 hapşırık–göz ≈5 $ (kanal sahibi "Hepsini onaylıyorum").
 - 10.12.2026 10:28 z6: 15 görsel (nano-banana-pro 2K, aday 1) başlatıldı ≈ 2,25 $.
+- 10.12.2026 10:34 z16: 14 görsel (nano-banana-pro 2K) başlatıldı ≈ 2,10 $ (s1a deneme: gore yok, göz fırlamış etki iyi).
