@@ -196,7 +196,8 @@ def kelime_katmani(kelimeler, aktif: int, font, kontur=8):
         ciz = ImageDraw.Draw(katman)
         x = 30
         for i, (k, b) in enumerate(zip(kelimeler, boy)):
-            renk = ((250, 204, 72) if i == aktif else (255, 255, 255)) if katman is kat else (0, 0, 0)
+            sec = (i in aktif) if isinstance(aktif, (set, frozenset)) else (i == aktif)  # 10 Ara: küme = sarı anahtar kelimeler
+            renk = ((250, 204, 72) if sec else (255, 255, 255)) if katman is kat else (0, 0, 0)
             ciz.text((x + kaydir, 15 + kaydir), k, font=font, fill=renk + (alfa,), stroke_width=kontur, stroke_fill=(0, 0, 0, alfa))
             x += b + aralik
     golge = golge.filter(ImageFilter.GaussianBlur(6))
@@ -614,6 +615,9 @@ class Sahne:
                 if cik_g < 1:
                     kat = soluk(kat, max(cik_g, 0))
                 kare.paste(kat, ((G - kat.width) // 2, int(Y * gc.get("y", 0.30)) - kat.height // 2), kat)
+        if DIKEY and self.senaryo.get("son_soru") and t >= self.toplam - float(self.senaryo.get("son_soru_sn", 1.2)):  # 10 Ara: son saniyede yalnız ekran yazısı soru (seste yok)
+            kat = self.katman(("soru", self.senaryo["son_soru"]), lambda: yazi_katmani(satirla(self.senaryo["son_soru"], ImageFont.truetype(YAZI_KALIN, 96), G - 160), ImageFont.truetype(YAZI_KALIN, 96), (255, 214, 64), 10))
+            kare.paste(kat, ((G - kat.width) // 2, int(Y * 0.16)), kat)
         if self.kelime is not None:
             g = next((g for g in self.kelime if g[0][1] <= t < g[-1][2]), None)
             if g:
@@ -624,7 +628,11 @@ class Sahne:
                     f = ImageFont.truetype(YAZI_KALIN, f.size - 6)
                 if self.senaryo.get("altyazi_stili") == "zack":  # Zack tarzı: konuşulan kelime renklenmez, hepsi beyaz, kalın kontur
                     aktif = -1
-                kat = self.katman(("k", metin, aktif, f.size), lambda: kelime_katmani(list(metin), aktif, f, kontur=10 if aktif < 0 else 8))
+                    vur = {v.lower() for v in self.senaryo.get("vurgu_kelimeler", [])}  # 10 Ara: anahtar kelimeler sarı
+                    if vur:
+                        aktif = frozenset(i for i, w in enumerate(metin) if w.lower().strip(".,;:?!'\"") in vur)
+                kk = 10 if (isinstance(aktif, frozenset) or aktif < 0) else 8
+                kat = self.katman(("k", metin, aktif, f.size), lambda: kelime_katmani(list(metin), aktif, f, kontur=kk))
                 kare.paste(kat, ((G - kat.width) // 2, int(Y * self.senaryo.get("altyazi_y", 0.64)) - kat.height // 2), kat)
             return kare
         a = next((a for a in self.alt if a["bas"] <= t < a["bit"]), None)
