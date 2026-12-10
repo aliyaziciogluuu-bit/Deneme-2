@@ -1,0 +1,4 @@
+# z16 Hapşırırken Gözünü Açık Tutarsan Ne Olur? — onay kaydı
+- 10.12.2026 10:30 Kanal sahibi onayı ("Hepsini onaylıyorum", ≈5 $). HM 10 (senarist), dürüst tahmin 9.
+- Senarist taslak: ilk denemede kaynak hostları kapalıydı; izinli hostlardan Live Science (Huston, 2016) + Cleveland Clinic açıldı; "altı kas" iddiası kaynakta yok → çıkarıldı. metin_kontrol 0 HATA.
+- 10.12.2026 10:30 Bilgi kontrol tur 1: **ONAY** (doğruluk 8, güvenlik 8). Öneriler senariste verildi: c3/c4 yer değişimi ("kan damarlarında birikebilir"), c5 "mümkün ama zor" çekincesi, kanca FIRLAR MI?, açıklamaya kırmızı leke notu, Cleveland başlığı.
