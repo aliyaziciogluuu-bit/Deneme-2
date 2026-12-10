@@ -84,3 +84,12 @@ Kaynak: strateji oturumu rakip raporu (Engineering Mindset "What is a resistor?"
 | Wi-Fi sinyali duvardan nasıl geçer? | 2/2/2/1/2 = 9 | görsel soyut; dalga animasyonu |
 | Çamaşır makinesi suyu nasıl ısıtır? | 2/2/1/2/1 = 8 | çerçeve yeniden yazılacak |
 Seri ilkesi: her yeni modelden 3–5 Shorts + 1 uzun (Animagraffs örneği).
+
+## Rakip kare kare analizi (10 Ara, Türler Alemi "Hapşırırken gözünü açık tutarsan…" 1,4 Mn) — bizdeki karşılığı
+| Teknik | Bizde | Eksik / öneri |
+|---|---|---|
+| a) 0–2 sn korkulan sonuç abartılı, sonra kesitle gerçek | yok (kanca soru + kesit) | mit–gerçek Shorts'ta (iskelet c) korkulan sahne ilk 1,5 sn; güvenlik: yalnız efsane, tamir tarifi yok. Aday: "Kombi basıncı sıfır olursa patlar mı?" |
+| b) Kamera hep hareketli (zoom, orbit, kesit geçişi), 2–3 sn sahne | sahne 2–3 sn var; kliplerde çoğu sabit + yavaş zoom | Blender kliplerine orbital dönüş ve "kabuk açılır" kesit geçişi eklenecek (0 $) |
+| c) Anlık efekt sesi (pıt, hava) | var (cümle başı sfx) | eylem anına (vana klik, alev söner) kare-senkron efekt |
+| d) Kelime kelime kalın altyazı, kontur, renk vurgusu | var (zack stili) | anahtar kelime renk vurgusu (sarı) denenebilir |
+| e) Efsane → korku → kesitle gerçek → rahatlatan son | kısmen (em2 c) | bir sonraki mit Shorts'unda tam yapı |
