@@ -23,3 +23,13 @@ Not: ZK4 (5 puan) testin öngördüğü gibi en zayıf; ZK3 (10) en güçlü —
 | Su kesilince neden küvet doldurulurdu? | 2 | 2 | 1 | 2 | 2 | 9 | üret (afet çağrışımı yok, sadece kesinti) |
 | Jetonlar neden üç boydu? | 1 | 1 | 1 | 1 | 1 | 5 | üretme |
 | Misafire neden kolonya ikram edilirdi? | 2 | 2 | 1 | 2 | 2 | 9 | üret (sağlık iddiası yok) |
+
+## Rakip takibi 1. rapor sonrası adaylar (10.12.2026 08:55) — "büyük an/nesne" + Kapsül aktif rolde ("ilk kez denedim")
+| Aday | 1 | 2 | 3 | 4 | 5 | Toplam | Not |
+|---|---|---|---|---|---|---|---|
+| Kapsül 1994'te ilk cep telefonunu deniyor (tuğla telefon, çekmiyor) | 2 | 2 | 2 | 2 | 2 | **10** | marka/model yok; fiyat yok (kırmızı çizgi) |
+| Kapsül ilk kez internete bağlanıyor (modem sesi, telefon meşgul) | 2 | 2 | 1 | 2 | 2 | 9 | ZK2'ye yakın; aradan zaman geçsin |
+| Kapsül ilk kez kumandalı TV'yi deniyor | 2 | 2 | 1 | 2 | 2 | 9 | |
+| 1999 güneş tutulması | 2 | 2 | 1 | 2 | 2 | (9) | ÇIKAR: göz sağlığı uyarısı (sağlık kırmızı çizgisi) ve aynı ayın 17 Ağustos depremi çağrışımı |
+| Ünlü şarkı/sanatçı anları (ör. 90'lar pop) | — | — | — | — | — | — | ÇIKAR: gerçek ünlü kırmızı çizgisi |
+Uzun vlog formatı ve güncel dizi bağlantısı: kural değişikliği → kanal sahibine sorulacak (şimdilik yok).
