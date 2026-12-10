@@ -7,5 +7,7 @@
 | 3 | Avlu | Liste formatı kanal medyanını geçer | 2 liste Short vs son 10 Short medyanı | 7 günlük organik izlenme, abone | (üretim onayı bekliyor) | yayından +7 gün | Planlı | | |
 | 4 | Tüm kanallar | Patlama sırları izlenme oranını ve izlenmeyi artırır | Sırlar uygulanan videolar vs önceki 10 video medyanı | Ortalama izlenme oranı, organik izlenme | 10.12.2026 | 3 video yayınlandıktan +7 gün | Açık | | |
 | 5 | Zaman Kapsülü | Seedance 2.0 kanca klibi ilk 3 sn'de izleyiciyi Kling'den iyi tutar | Kanca: Seedance (ZK8, ZK9) vs Kling (ZK3 %61,1; ZK2 2 sa %47,2) | İzlemeye devam oranı, 0–3 sn tutma eğrisi (Studio) | ZK8 yayını | ZK9 +72 sa (26.12.2026) | Açık | | |
+| 6 | Evdeki Makine | Yeni şablon (kural 16e–g) Shorts'ta izlenme oranını artırır | em5 ve em6 v2 (şaşırtan açılış, tezat ilk cümle, döngü, yazılı soru) vs em1–em4 | İzlemeye devam oranı, ortalama izlenme oranı, döngü/tekrar izleme | em5 yayını | em6 (20.12) +7 gün = 27.12.2026 | Açık | | |
+| 7 | Evdeki Makine | Uzun videoda ilk kanıtı erken vermek izleyiciyi tutar | emU2 petek (ilk kanıt ≤0:20) vs önceki yapı (ilk kanıt 0:52) | 0:20–0:50 tutma eğrisi (Studio) | 29.12.2026 | +7 gün = 05.01.2027 | Planlı | | |
 
 Kurallar: tek değişken; ölçüt baştan yazılır; reklam izlenmesi hariç; 1'e 1 kıyas işaret sayılır, kurala dönüşmek için ≥3 tekrar ya da ≥2 kat fark. Kural kararı kanal sahibinindir.
