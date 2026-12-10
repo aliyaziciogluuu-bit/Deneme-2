@@ -11,7 +11,7 @@
  "glitch": false,
  "baslik": "Petek Neden Isınmaz? Soğuk Yer İpucu Verir 🔥",
  "kapak": {
-  "gorsel": "p_ust_soguk",
+  "gorsel": "kapak_ust",
   "buyuk": [
    "PETEK",
    "NEDEN",
@@ -26,14 +26,16 @@
     "ÜSTÜ",
     "SOĞUK?"
    ],
-   "kucuk": "Petekte hava"
+   "kucuk": "Petekte hava",
+   "gorsel": "kapak_ust"
   },
   {
    "buyuk": [
     "ALTI",
     "SOĞUK?"
    ],
-   "kucuk": "Petekte tortu"
+   "kucuk": "Petekte tortu",
+   "gorsel": "kapak_alt"
   }
  ],
  "iskelet": "b — neden bozulur (uzun video; emU1 a süreç). Şaşırtan açılış (üstü buz gibi), tezat ilk cümle, dört belirti × neden (hava, tortu, takılı vana, dengeleme) + hepsi soğuk (kombi/basınç), her bölümde tamir tarifi yok → yetkili servis. Merak testi: 2/2/1/2/2 = 9.",
