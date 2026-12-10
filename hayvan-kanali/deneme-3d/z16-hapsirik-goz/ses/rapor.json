@@ -1,10 +1,10 @@
 {
  "000": {
   "yazi": "Hapşırırken gözünü açık tutarsan gözlerin fırlar denir.",
-  "duyulan": "hapşururken gözünü açık tutarsan gözlerin fırlar denir.",
-  "hata": 1,
-  "sure": 2.96,
-  "uygun": false,
+  "duyulan": "hapşırırken gözünü açık tutarsan gözlerin fırlar denir.",
+  "hata": 0,
+  "sure": 3.46,
+  "uygun": true,
   "tek_basina": true
  },
  "001": {

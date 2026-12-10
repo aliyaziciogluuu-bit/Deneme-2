@@ -38,6 +38,13 @@ def main():
     asil, yedek = k / "video.mp4", k / "video_efektsiz.mp4"
     if not yedek.exists():
         shutil.copy2(asil, yedek)
+    # 10.12.2026 (Avlu): hat.py uret durunca eski efektsiz kopyadan efekt basılıp video.mp4'ün tarihi yenileniyor,
+    # son_kontrol'ün tazelik testi eski kurguyu yeni sanıyordu. Kurgu girdileri efektsiz kopyadan yeniyse dur.
+    girdiler = [k / "senaryo.json", k / "cekimler.json", *(k / "ses").glob("[0-9][0-9][0-9].wav"),
+                *(k / "gorseller").glob("*.jpg"), *(k / "klipler").glob("*.mp4")]
+    eskimis = [p.name for p in girdiler if p.exists() and p.stat().st_mtime > yedek.stat().st_mtime + 1]
+    if eskimis:
+        raise SystemExit(f"Efekt eklenmedi: kurgu eski (efektsiz kopyadan sonra değişen: {eskimis[:6]}). Önce python3 hat.py uret {g.klasor}")
     plan = gecisler(k)
     kesimler = [t for t, _ in plan]
     sahne_bas = [0.0] + kesimler
