@@ -9,7 +9,7 @@
  "bitis_sn": 1.2,
  "dikey": false,
  "glitch": false,
- "baslik": "Petek Neden Isınmaz? Soğuk Yer Nedeni Söylüyor 🔥",
+ "baslik": "Petek Neden Isınmaz? Soğuk Yer İpucu Verir 🔥",
  "kapak": {
   "gorsel": "p_ust_soguk",
   "buyuk": [
@@ -17,7 +17,7 @@
    "NEDEN",
    "ISINMAZ?"
   ],
-  "kucuk": "Soğuk yer nedeni söyler",
+  "kucuk": "Soğuk yer ipucu verir",
   "konum": "sag"
  },
  "kapak_alternatifler": [
@@ -37,7 +37,7 @@
   }
  ],
  "iskelet": "b — neden bozulur (uzun video; emU1 a süreç). Şaşırtan açılış (üstü buz gibi), tezat ilk cümle, dört belirti × neden (hava, tortu, takılı vana, dengeleme) + hepsi soğuk (kombi/basınç), her bölümde tamir tarifi yok → yetkili servis. Merak testi: 2/2/1/2/2 = 9.",
- "aciklama": "Petek neden ısınmaz? Peteğin hangi tarafının soğuk kaldığı, nedeni hakkında çok şey söyler. 🔥\nÖnceki video: Kombi Nasıl Çalışır? Suyun Yolunu 3D Kesitle İzledik\n\nBu videoda peteğin içini kesitle açıyoruz: üstü soğuksa hava, altı soğuksa tortu, tek petek soğuksa takılı termostatik vana, uzaktaki petekler ılıksa dengeleme sorunu olabilir; petek sıcak ama oda soğuksa önü kapanmış olabilir. Hepsi soğuksa önce kombiye ve basınç göstergesine bakılır. Başka nedenler de olabilir.\n\nPeteği, vanayı ya da kombiyi kendin sökme; hava alma, dengeleme ve temizlik için cihazının kılavuzuna bak ya da yetkili servise danış.\nKarbonmonoksit renksiz ve kokusuzdur: evde dedektör bulundur, kombine düzenli yetkili servis bakımı yaptır. Şüphede cihazı kullanma, dışarı çık, yardım iste.\n\nSıradaki hangi aletin içini kesitle gösterelim? Yorumlara yaz 👇\n",
+ "aciklama": "Petek neden ısınmaz? Peteğin hangi tarafının soğuk kaldığı, nedeni hakkında çok şey söyler. 🔥\nÖnceki video: Kombi Nasıl Çalışır? Suyun Yolunu 3D Kesitle İzledik\n\nBu videoda peteğin içini kesitle açıyoruz: üstü soğuksa hava, altı soğuksa tortu, tek petek soğuksa takılı termostatik vana, uzaktaki petekler ılıksa dengeleme sorunu olabilir; petek sıcak ama oda zor ısınıyorsa çevresi kapanmış olabilir. Hepsi soğuksa önce kombiye ve basınç göstergesine bakılır. Başka nedenler de olabilir.\n\nPeteği, vanayı ya da kombiyi kendin sökme; hava alma, dengeleme ve temizlik için cihazının kılavuzuna bak ya da yetkili servise danış.\nKarbonmonoksit renksiz ve kokusuzdur: evde dedektör bulundur, kombine düzenli yetkili servis bakımı yaptır. Şüphede cihazı kullanma, dışarı çık, yardım iste.\n\nSıradaki hangi aletin içini kesitle gösterelim? Yorumlara yaz 👇\n",
  "sabit_yorum": "Senin evinde en çok hangi petek soğuk kalıyor? 👇",
  "etiketler": [
   "petek neden ısınmaz",
@@ -62,8 +62,12 @@
   "Wikipedia, \"Corrosion inhibitor\": https://en.wikipedia.org/wiki/Corrosion_inhibitor",
   "Wikipedia, \"Circulator pump\": https://en.wikipedia.org/wiki/Circulator_pump",
   "Chris Woodford, \"Gas central heating boilers and furnaces - How do they work?\", Explain that Stuff: https://www.explainthatstuff.com/gasboilers.html",
-  "Kombi üreticilerinin kullanıcı yardım sayfaları (petek soğuk kalma nedenleri, dengeleme, radyatör vanaları)",
-  "Carbon monoxide poisoning (NHS): https://www.nhs.uk/conditions/carbon-monoxide-poisoning/"
+  "Carbon monoxide poisoning (NHS): https://www.nhs.uk/conditions/carbon-monoxide-poisoning/",
+  "Baxi, \"Why are my radiators cold?\": https://www.baxi.co.uk/help-and-advice/faqs/why-are-my-radiators-cold",
+  "Viessmann, \"Why is my radiator cold?\": https://www.viessmann.co.uk/en/heating-advice/boilers/why-is-my-radiator-cold.html",
+  "Viessmann, \"How to balance radiators\": https://www.viessmann.co.uk/en/heating-advice/boilers/how-to-balance-radiators.html",
+  "Viessmann, \"Radiator valves explained\": https://www.viessmann.co.uk/en/heating-advice/boilers/radiator-valves-explained.html",
+  "British Gas, \"What are thermostatic radiator valves?\": https://www.britishgas.co.uk/heating/guides/what-are-thermostatic-radiator-valves.html"
  ],
  "sahneler": [
   {
@@ -96,8 +100,8 @@
      ]
     },
     {
-     "yazi": "Elini peteğe koy. Soğuk kalan yer, sana nedeni söyler.",
-     "dayanak": "07 B1, B2, B4, B12 (belirti → olası neden)",
+     "yazi": "Elini dikkatle peteğe koy. Soğuk kalan yer, sana nedene dair ipucu verir.",
+     "dayanak": "07 B1, B2, B4, B12 (belirti → olası neden) | bilgi kontrol tur 1 düzeltmesi",
      "sahne": "el silueti petekte, ısı haritası",
      "sfx": []
     },
@@ -169,8 +173,8 @@
      "sfx": []
     },
     {
-     "yazi": "Sağlam bir petekte bu akış bütün dilimlere yayılır.",
-     "dayanak": "07 B11 ('correct distribution of heating water'); 04 D5",
+     "yazi": "Sağlıklı bir petekte sıcak su her yere ulaşır.",
+     "dayanak": "07 B11 ('correct distribution of heating water'); 04 D5 | bilgi kontrol tur 1 düzeltmesi",
      "sahne": "p_saglam: bütün dilimler turuncu",
      "sfx": []
     },
@@ -231,8 +235,8 @@
      "sfx": []
     },
     {
-     "yazi": "Kapalı bir tesisatta havanın kendiliğinden çıkacak yeri yoktur.",
-     "dayanak": "'In a closed heating system though, it has no other means of escape and builds up.' (02 B1)",
+     "yazi": "Kapalı tesisatta hava kolay kolay kendiliğinden çıkamaz.",
+     "dayanak": "'In a closed heating system though, it has no other means of escape and builds up.' (02 B1) | bilgi kontrol tur 1 düzeltmesi",
      "sahne": "k2 kapalı devre",
      "sfx": []
     },
@@ -311,8 +315,8 @@
      ]
     },
     {
-     "yazi": "Sıcak su peteğe girer, ama ortada takılıp aşağı inemez.",
-     "dayanak": "'hot water is able to flow into the radiator but is getting stuck somewhere in the middle' (07 B8)",
+     "yazi": "Sıcak su peteğe girer, ama ortada takılıp kalabilir.",
+     "dayanak": "'hot water is able to flow into the radiator but is getting stuck somewhere in the middle' (07 B8) | bilgi kontrol tur 1 düzeltmesi",
      "sahne": "p_tortu: akış okları ortada durur",
      "sfx": []
     },
@@ -341,8 +345,8 @@
      "sfx": []
     },
     {
-     "yazi": "Tesisatın temizlenmesine yetkili servis karar verir.",
-     "dayanak": "07 B3 (temizlik gerekliliği), tarif yok — servis",
+     "yazi": "Temizliğe ve katkıya yetkili servis karar verir.",
+     "dayanak": "07 B3 (temizlik gerekliliği), tarif yok — servis | bilgi kontrol tur 1 düzeltmesi",
      "sahne": "k6",
      "sfx": [
       {
@@ -372,8 +376,8 @@
      ]
     },
     {
-     "yazi": "Bunun iki olası nedeni var: hava ya da takılı bir vana.",
-     "dayanak": "'either there is air in the system or there is a stuck valve' (07 B9)",
+     "yazi": "Bunun çoğu zaman iki nedeni olur: hava ya da takılı vana.",
+     "dayanak": "'either there is air in the system or there is a stuck valve' (07 B9) | bilgi kontrol tur 1 düzeltmesi",
      "sahne": "p_vana genel",
      "sfx": []
     },
@@ -384,8 +388,8 @@
      "sfx": []
     },
     {
-     "yazi": "Vananın başında, ısınınca genleşen bir dolgu vardır.",
-     "dayanak": "'contains a plug, typically made of wax ... which expands or contracts' (05 E2); 07 B18",
+     "yazi": "Birçok vananın başında, ısınınca genleşen bir dolgu vardır.",
+     "dayanak": "'contains a plug, typically made of wax ... which expands or contracts' (05 E2); 07 B18 | bilgi kontrol tur 1 düzeltmesi",
      "sahne": "p_trv kesit: dolgu genleşir",
      "sfx": []
     },
@@ -463,8 +467,8 @@
      "sfx": []
     },
     {
-     "yazi": "Uzaktakiler ise yeterli su alamaz ve ılık kalır.",
-     "dayanak": "'at the expense of other circuits that will have underflows' (04 D2); D6",
+     "yazi": "Uzaktakiler ise az su alıp ılık kalabilir.",
+     "dayanak": "'at the expense of other circuits that will have underflows' (04 D2); D6 | bilgi kontrol tur 1 düzeltmesi",
      "sahne": "p_denge: uzak petek ince akış",
      "sfx": []
     },
@@ -523,20 +527,20 @@
      ]
     },
     {
-     "yazi": "Petek havayı dolaştırarak ısıttığı için, önü ve üstü açık kalmalı.",
-     "dayanak": "'If the radiator is blocked either from above or below, this air movement is prevented' (01 A3)",
+     "yazi": "Petek havayı dolaştırarak ısıttığı için, çevresi açık kalmalı.",
+     "dayanak": "'If the radiator is blocked either from above or below, this air movement is prevented' (01 A3) | bilgi kontrol tur 1 düzeltmesi",
      "sahne": "p_hava_akim: oklar",
      "sfx": []
     },
     {
-     "yazi": "Önüne kalın bir perde ya da büyük bir mobilya gelirse, hava dolaşamaz.",
-     "dayanak": "01 A3 (blocked → air movement prevented)",
+     "yazi": "Önü ya da üstü kapanırsa, hava dolaşımı azalabilir.",
+     "dayanak": "01 A3 (blocked → air movement prevented) | bilgi kontrol tur 1 düzeltmesi",
      "sahne": "p_perde: perde iner, oklar durur",
      "sfx": []
     },
     {
-     "yazi": "O zaman petek sıcak kalır, ama ısı odaya yayılamaz.",
-     "dayanak": "'the heater will not work' (01 A3) — çekinceli anlatım",
+     "yazi": "O zaman petek sıcak olsa da oda zor ısınabilir.",
+     "dayanak": "'the heater will not work' (01 A3) — çekinceli anlatım | bilgi kontrol tur 1 düzeltmesi",
      "sahne": "p_perde klibi",
      "sfx": []
     },
@@ -613,14 +617,14 @@
      "sfx": []
     },
     {
-     "yazi": "Tek petek soğuksa, vana takılmış olabilir.",
-     "dayanak": "07 B4, B9, B10",
+     "yazi": "Tek petek soğuksa, hava ya da takılı vana olabilir.",
+     "dayanak": "07 B4, B9, B10 | bilgi kontrol tur 1 düzeltmesi",
      "sahne": "p_trv",
      "sfx": []
     },
     {
-     "yazi": "Uzaktakiler ılıksa, tesisat dengesizdir.",
-     "dayanak": "04 D2; 07 B12, B15",
+     "yazi": "Uzaktakiler ılıksa, tesisat dengesiz olabilir.",
+     "dayanak": "04 D2; 07 B12, B15 | bilgi kontrol tur 1 düzeltmesi",
      "sahne": "p_denge",
      "sfx": []
     },
