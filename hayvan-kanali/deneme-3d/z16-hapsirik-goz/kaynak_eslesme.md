@@ -4,7 +4,7 @@ Açılan sayfalar (metinler kaynaklar/): LS = https://www.livescience.com/32108-
 | No | Cümle | Kaynak | Kaynakta geçen ifade | Durum |
 |---|---|---|---|---|
 | 1 | Hapşırırken gözünü açık tutarsan gözlerin fırlar denir. | CC | "Contrary to popular belief, your eyes won't pop out" (efsanenin varlığı) | açıldı |
-| 2 | Hatta gözün yuvasından çıkıp yanağına sarkar, diye korkulur. | LS | "irresponsible to claim that such pressure could dislodge the eye from its socket" (efsane abartısı; "yanağa sarkar" kaynakta yok, efsane anlatımı) | açıldı; abartı efsane |
+| 2 | Hatta gözler yanağına kadar sarkar, diye korkulur. | LS | "irresponsible to claim that such pressure could dislodge the eye from its socket" (efsane abartısı; "yanağa sarkar" kaynakta yok, efsane anlatımı) | açıldı; abartı efsane |
 | 3 | Gözün yuvasından çıkması son derece düşük ihtimal. | LS; CC | "Pressure released from a sneeze is extremely unlikely to cause an eyeball to pop out, even if your eyes are open"; "your eyes won’t pop out" | açıldı |
 | 4 | Neden mi? Basınç gözde değil, kan damarlarında birikebilir. | LS | "increased pressure from a violent sneeze can build in the blood vessels, not in the eyes or the muscles surrounding them" ("can" = çekince) | açıldı |
 | 5 | Gözü kapatmak bir refleks; açık tutmak mümkün ama zor. | CC; LS | "automatic reflex reaction… possible to sneeze with the eyes open. But it takes a lot of concentration"; "not hardwired or mandatory" | açıldı |
