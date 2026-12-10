@@ -1,13 +1,14 @@
-# z16 kaynak eşleme (10.12.2026) — DOĞRULANMADI
+# z16 kaynak eşleme (10.12.2026 11:00)
+Açılan sayfalar (metinler kaynaklar/): LS = https://www.livescience.com/32108-why-do-my-eyes-close-when-i-sneeze.html (kaynaklar/livescience_gozler_kapanir.txt, 22.12.2016, Dr. David Huston, Texas A&M Tıp Fakültesi) AÇILDI; CC = https://my.clevelandclinic.org/health/symptoms/sneezing (kaynaklar/clevelandclinic_sneezing.txt) AÇILDI. Wikipedia yok. Hakemli makale yok. "Altı kas" iddiası kaynakta bulunamadı → videodan çıkarıldı.
 
-Ağ engeli: sciencedaily.com, nbcnews.com, healthline.com, archive.imascientist.org.uk açılamadı (proxy 403 / DNS). Hiçbir sayfa açılmadı, kaynaklar/ boş. Aşağıdaki satırlar web arama özetinden; bilgi kontrolcüsü sayfa açılmadan ONAY vermemeli. Wikipedia kullanılmadı.
-
-| No | Cümle | Kaynak (aday) | Kaynakta geçmesi beklenen ifade | Durum |
+| No | Cümle | Kaynak | Kaynakta geçen ifade | Durum |
 |---|---|---|---|---|
-| 1 | gözlerin fırlar denir | yaygın inanış | — | efsane; kaynak gerekmez |
-| 2 | ... yanağına sarkar, diye korkulur | yaygın inanış | — | abartı efsane |
-| 3 | Göz yuvasında altı kasla tutulur | arama özeti (bilim siteleri) | six muscles hold each eye in its socket | açılmadı, özetten |
-| 4 | basıncın gözü çıkarması çok düşük ihtimal | https://sciencedaily.com/releases/2016/12/161209081007.htm (Texas A&M açıklaması) | "extremely unlikely" to pop eye | açılmadı, özetten |
-| 5 | kendiliğinden kapanma bir refleks | https://www.healthline.com/health/can-you-sneeze-with-your-eyes-open | autonomic reflex; açık tutmak bilinçli çaba ister | açılmadı, özetten |
-| 6 | nedeni tam bilinmiyor; belki gözü korumak | ScienceDaily (aynı) | "likely ... protect itself from germs" (kuram) | açılmadı; "tam bilinmiyor" doğrulanmadı |
-| 7 | ağrı/görme sorunu → hekim | genel güvenlik | — | kesin hüküm yok |
+| 1 | Hapşırırken gözünü açık tutarsan gözlerin fırlar denir. | CC | "Contrary to popular belief, your eyes won't pop out" (efsanenin varlığı) | açıldı |
+| 2 | Hatta gözler yanağına kadar sarkar, diye korkulur. | LS | "irresponsible to claim that such pressure could dislodge the eye from its socket" (efsane abartısı; "yanağa sarkar" kaynakta yok, efsane anlatımı) | açıldı; abartı efsane |
+| 3 | Gözün yuvasından çıkması son derece düşük ihtimal. | LS; CC | "Pressure released from a sneeze is extremely unlikely to cause an eyeball to pop out, even if your eyes are open"; "your eyes won’t pop out" | açıldı |
+| 4 | Neden mi? Basınç gözde değil, kan damarlarında birikebilir. | LS | "increased pressure from a violent sneeze can build in the blood vessels, not in the eyes or the muscles surrounding them" ("can" = çekince) | açıldı |
+| 5 | Gözü kapatmak bir refleks; açık tutmak mümkün ama zor. | CC; LS | "automatic reflex reaction… possible to sneeze with the eyes open. But it takes a lot of concentration"; "not hardwired or mandatory" | açıldı |
+| 6 | Nedeni tam açık değil; büyük olasılıkla gözü korur. | LS | "It's not entirely clear why people blink while sneezing, but it likely plays a protective role" | açıldı |
+| 7 | Gözün ağrır ya da görmen bulanırsa hekime git. | genel güvenlik | kaynakta yok; kesin hüküm değil, karar hekime | çekinceli öneri |
+
+| Açıklama | Şiddetli hapşırıkta bazen küçük damarlar çatlayıp gözde ya da yüzde kırmızı leke bırakabilir. | LS | "increased vascular pressure can lead to ruptured capillaries… often visible in the eyeballs or on a person’s face" | açıldı; c7 hekim uyarısıyla bağlı |

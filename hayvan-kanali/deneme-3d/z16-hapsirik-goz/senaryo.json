@@ -16,11 +16,11 @@
  "baslik": "Hapşırırken Gözünü Açık Tutarsan Ne Olur? 👀",
  "kanca": [
   "GÖZ",
-  "PATLAR MI?"
+  "FIRLAR MI?"
  ],
  "fark_notu": "Önceki iki videodan farkı: iskelet MİT ÇÜRÜTME (z15 iyi sonuç, z14 süreç); ara kanca 'Neden mi?' (z15 'Dur, bitmedi', z14 'Asıl sorun şu'); Necmi kötü sonuç yaşamaz; özü: gözün yuvadan fırlaması efsanesi (z8: burnu tutmanın boğaz riski; tekrar yok).",
  "ilk_kare": "Aydınlık gök mavisi stüdyo: Necmi gözleri abartıyla yuvadan fırlamış hapşırmak üzere (efsane, kan yok), Karamel yanında şaşkın. Son çekim bitiş karesi = bu kadraj.",
- "kaynak_durumu": "BLOKE: sciencedaily, nbcnews, healthline, imascientist proxy 403 / DNS; sayfalar AÇILMADI. Bilgi cümleleri DOĞRULANMAMIŞTIR; kaynaklar listesi bilerek boş.",
+ "kaynak_durumu": "AÇILDI 10.12.2026: Live Science ve Cleveland Clinic (metinler kaynaklar/). Hakemli makale yok.",
  "etiketler": [
   "hapşırık",
   "göz",
@@ -32,8 +32,11 @@
   "shorts",
   "avludakikomşular"
  ],
- "aciklama": "Hapşırırken gözünü açık tutarsan gözler yuvadan fırlar mı?\nSıradaki merak: Çikolata Köpeği Öldürür mü? 😨\n\n[KAYNAK AÇILINCA YAZILACAK]\n\nBu video bilgi amaçlıdır; tıbbi tavsiye değildir. Gözünde ağrı ya da görme sorunu olursa hekime danış.\n\nBu efsaneyi bilen bir arkadaşına gönder 👀\n\n#shorts #hapşırık #bilim #ilginçbilgiler #karamelinmaceralari #avludakikomşular",
- "kaynaklar": [],
+ "aciklama": "Hapşırırken gözünü açık tutarsan gözler yuvadan fırlar mı?\nSıradaki merak: Çikolata Köpeği Öldürür mü? 😨\n\nCleveland Clinic, hapşırırken gözü kapatmanın otomatik bir refleks olduğunu ve gözün yuvasından çıkmayacağını yazıyor. Texas A&M Tıp Fakültesi'nden alerji uzmanı Dr. David Huston'a göre hapşırık basıncının gözü yuvasından çıkarması son derece düşük ihtimal; basınç gözde değil kılcal damarlarda birikir. Şiddetli hapşırıkta bazen küçük damarlar çatlayıp gözde ya da yüzde kırmızı leke bırakabilir (Live Science). Gözünde ağrı ya da görme sorunu olursa hekime danış. Gözlerin neden kapandığı tam açık değil, büyük olasılıkla koruyucu bir rolü var.\n\nBu video bilgi amaçlıdır; tıbbi tavsiye değildir. Gözünde ağrı ya da görme sorunu olursa hekime danış.\n\nBu efsaneyi bilen bir arkadaşına gönder 👀\n\n#shorts #hapşırık #bilim #ilginçbilgiler #karamelinmaceralari #avludakikomşular",
+ "kaynaklar": [
+  "Laura Geggel, \"Why do my eyes close when I sneeze?\", Live Science, 22 Aralık 2016 (Texas A&M Tıp Fakültesi'nden alerji uzmanı Dr. David Huston'a dayanır), erişim 10.12.2026: https://www.livescience.com/32108-why-do-my-eyes-close-when-i-sneeze.html",
+  "Cleveland Clinic, \"Sneezing: Causes and How To Make It Stop\" (\"Can you sneeze with your eyes open?\"), erişim 10.12.2026: https://my.clevelandclinic.org/health/symptoms/sneezing"
+ ],
  "sabit_yorum": "Hapşırırken gözünü hiç açık tutmayı denedin mi? Evet ya da hayır yaz 👀 Bu video tıbbi tavsiye değildir; gözünde ağrı ya da görme sorunu olursa hekime danış.",
  "sahneler": [
   {
@@ -46,34 +49,34 @@
      "dayanak": "efsane tezatı (denir); yaygın inanış, yalanlama c3-c4."
     },
     {
-     "yazi": "Hatta gözün yuvasından çıkıp yanağına sarkar, diye korkulur.",
-     "kelime": 8,
+     "yazi": "Hatta gözler yanağına kadar sarkar, diye korkulur.",
+     "kelime": 7,
      "sahne": "a: Karamel kafasını yana yatırıp şaşkın bakar. | b: Necmi'nin elleri yanaklarda.",
      "dayanak": "efsanenin tırmanışı (3-8. sn, mekanizma yok)."
     },
     {
-     "yazi": "Neden mi? Göz yuvasında altı kasla sıkıca tutulur.",
-     "kelime": 8,
-     "sahne": "a: iç kesit: gözün altı kasla tutulduğu 3D eğitim modeli, yazısız, düz arka plan, yavaş yakınlaşma (macro close-up, soft studio key light, hyper-realistic 3D render). | b: Necmi aynada gözünü oynatır.",
-     "dayanak": "KAYNAK BEKLİYOR: 'six muscles anchor each eye' (arama özeti); sayfa AÇILMADI."
-    },
-    {
-     "yazi": "Hapşırığın basıncının gözü çıkarması çok düşük ihtimaldir.",
+     "yazi": "Gözün yuvasından çıkması son derece düşük ihtimal.",
      "kelime": 7,
      "sahne": "a: Necmi hapşırır, gözler kapalı, yerinde. | b: Karamel rahat, kuyruk sallar.",
-     "dayanak": "KAYNAK BEKLİYOR: Texas A&M uzmanı (ScienceDaily 2016) 'extremely unlikely'; AÇILMADI."
+     "dayanak": "Live Science: 'Pressure released from a sneeze is extremely unlikely to cause an eyeball to pop out, even if your eyes are open' ve Cleveland Clinic: 'your eyes won't pop out' (AÇILDI)."
     },
     {
-     "yazi": "Gözlerin hapşırırken kendiliğinden kapanması bir refleks.",
-     "kelime": 6,
+     "yazi": "Neden mi? Basınç gözde değil, kan damarlarında birikebilir.",
+     "kelime": 8,
+     "sahne": "a: iç kesit: kan damarlarında basınç birikimi, 3D eğitim modeli, yazısız, düz arka plan, yavaş yakınlaşma (macro close-up, soft studio key light, hyper-realistic 3D render). | b: Necmi aynada gözünü oynatır.",
+     "dayanak": "Live Science 22.12.2016 (Dr. David Huston, Texas A&M): 'increased pressure from a violent sneeze can build in the blood vessels, not in the eyes or the muscles surrounding them' (AÇILDI)."
+    },
+    {
+     "yazi": "Gözü kapatmak bir refleks; açık tutmak mümkün ama zor.",
+     "kelime": 9,
      "sahne": "a: yavaşlatılmış hapşırık, göz kapakları kapanır. | b: makro göz kapağı.",
-     "dayanak": "KAYNAK BEKLİYOR: Healthline 'autonomic reflex'; AÇILMADI."
+     "dayanak": "Cleveland Clinic: 'automatic reflex reaction... possible to sneeze with your eyes open. But it takes a lot of concentration'; Live Science: 'not hardwired or mandatory' (AÇILDI)."
     },
     {
-     "yazi": "Nedeni tam bilinmiyor; belki gözü korumak içindir.",
-     "kelime": 7,
+     "yazi": "Nedeni tam açık değil; büyük olasılıkla gözü korur.",
+     "kelime": 8,
      "sahne": "a: Karamel kafa yatırır. | b: damlacık temsili (mikrop, yazısız).",
-     "dayanak": "KAYNAK BEKLİYOR: ScienceDaily 'likely ... protect itself from germs'; 'tam bilinmiyor' doğrulanmadı."
+     "dayanak": "Live Science: 'It's not entirely clear why people blink while sneezing, but it likely plays a protective role' (AÇILDI)."
     },
     {
      "yazi": "Gözün ağrır ya da görmen bulanırsa hekime git.",

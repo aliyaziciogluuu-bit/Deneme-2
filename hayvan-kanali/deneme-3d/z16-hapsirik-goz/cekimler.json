@@ -1,0 +1,196 @@
+{
+ "cekimler": [
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s1a",
+     "klip": "s1a",
+     "kt": [
+      0,
+      1.8
+     ],
+     "kz": 1.1,
+     "kx": 0.5,
+     "ky": 0.5
+    },
+    {
+     "gorsel": "s1b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      0.62
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s2a",
+     "klip": "s2a",
+     "kt": [
+      0.4,
+      2.0
+     ]
+    },
+    {
+     "gorsel": "s2b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.46,
+      0.7
+     ]
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s3a",
+     "klip": "s3a",
+     "kt": [
+      0.5,
+      1.9
+     ]
+    },
+    {
+     "gorsel": "s3a",
+     "a": [
+      0.78,
+      0.77,
+      0.42
+     ],
+     "b": [
+      0.78,
+      0.77,
+      0.42
+     ]
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s4a",
+     "klip": "s4a",
+     "kt": [
+      0.5,
+      2.2
+     ]
+    },
+    {
+     "gorsel": "s4b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.42,
+      0.5,
+      0.7
+     ]
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s5a",
+     "klip": "s5a",
+     "kt": [
+      0.4,
+      1.9
+     ]
+    },
+    {
+     "gorsel": "s5a",
+     "a": [
+      0.5,
+      0.47,
+      0.5
+     ],
+     "b": [
+      0.5,
+      0.47,
+      0.5
+     ]
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s6b",
+     "klip": "s6b",
+     "kt": [
+      0.5,
+      2.3
+     ]
+    },
+    {
+     "gorsel": "s6b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.47,
+      0.55
+     ]
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "s7a",
+     "klip": "s7a",
+     "kt": [
+      0.5,
+      2.3
+     ]
+    },
+    {
+     "gorsel": "s1a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ]
+    }
+   ],
+   "kesme": true
+  }
+ ],
+ "not": "10.12.2026: 7 cekim, n=7. s3b/s5b/s6a/s7b RET, kullanilmiyor. c3 2.: s3a Karamel'e yakinlasma (durag, goz y~.39 kadrajda); c5 2.: s5a yuz yakin (durag); c6: s6b klip + s6b yakin; c7: s7a + s1a durag dongu (a=b). Tum kadrajlarda goz ust %22 bandina girmez (kontrol: (y_goz-(cy-w/2))/w>=.22). Etiket: c3 'yuvadan cikmaz', c4 'basinc damarlarda' yalniz dogrulanmissa; yuze binmesin."
+}

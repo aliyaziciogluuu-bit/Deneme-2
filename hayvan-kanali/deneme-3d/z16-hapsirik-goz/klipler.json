@@ -1,0 +1,49 @@
+{
+ "model": "kling",
+ "bitis": "ayni",
+ "not": "10.12.2026: 7 klip (her cumleye 1, a cekimleri). Hepsinde start=end_image=ayni gorsel. s1a ilk saniyede belirgin hareket; ilk 0,6 sn seritle kontrol edilmeden digerleri uretilmez. Riskler: s1a gozler morf/sarkma (kt<=1.8, bozulursa s1a yerine s1b duragan); s3a/s5a yuz hapsirik bozulmasi (z8 dersi: yuz deformasyonu ~1,7 sn sonrasi, kt<=1.5); s4a goz buyume/ikinci goz; s6b yuz morfu (sade hareket, gozler kapali); s7a hekim eli/parmak. Loop: c7 sonunda s1a duragan. 10.12.2026: s6a RET, c6 klibi s6b (Necmi isiga gozunu kisiyor).",
+ "klipler": [
+  {
+   "ad": "s1a",
+   "gorsel": "s1a",
+   "sure": 5,
+   "istem": "Sudden fast motion in the first second: the man's head jerks as he inhales sharply, face scrunching, his fist trembles near his chin, the dog flinches and blinks astonished; eyes keep the same shape; static camera, quick tiny push-in, then everything settles back to the starting pose. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog (caramel fur, white chest blaze, white face stripe, white tail tip, floppy ears, black nose, red collar with silver tag, four legs) and the man keep exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no genitals, no blood, no gore, eyeballs never detach or stretch, no text, no letters."
+  },
+  {
+   "ad": "s2a",
+   "gorsel": "s2a",
+   "sure": 5,
+   "istem": "The dog tilts its head to the other side and blinks, the man pats his cheeks once with both hands and holds them there, eyes unchanged; static camera, slight push-in, then back to the starting pose. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog (caramel fur, white chest blaze, white face stripe, white tail tip, floppy ears, black nose, red collar with silver tag, four legs) and the man keep exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no genitals, no blood, no gore, eyeballs never detach or stretch, no text, no letters."
+  },
+  {
+   "ad": "s3a",
+   "gorsel": "s3a",
+   "sure": 5,
+   "istem": "The man sneezes into his elbow with eyes tightly shut, head jolts slightly forward and back, then relaxes and opens normal eyes; the dog stays calm; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog (caramel fur, white chest blaze, white face stripe, white tail tip, floppy ears, black nose, red collar with silver tag, four legs) and the man keep exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no genitals, no blood, no gore, eyeballs never detach or stretch, no text, no letters."
+  },
+  {
+   "ad": "s4a",
+   "gorsel": "s4a",
+   "sure": 5,
+   "istem": "Very slow gentle push-in on the macro eye: the eye stays still and natural, the fine capillary lines glow very slightly warmer then settle back, a slow natural blink is NOT needed; no extra eyes, no growth, no bulging. Static camera. Smooth, realistic, consistent anatomy, single eye only, no blood, no gore, no text, no letters."
+  },
+  {
+   "ad": "s5a",
+   "gorsel": "s5a",
+   "sure": 5,
+   "istem": "Slow-motion sneeze: the man's eyelids stay firmly shut through the sneeze, head tips forward slightly, tiny droplets drift in the air, then his face relaxes and he opens his normal eyes; static camera. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the man keeps exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no gore, no text, no letters."
+  },
+  {
+   "ad": "s6b",
+   "gorsel": "s6b",
+   "sure": 5,
+   "istem": "The man keeps his eyes gently closed, squinting against the bright light, his raised hand stays shielding his forehead and he slightly scrunches his nose once, head tilts a tiny bit and settles back to the starting pose; very simple small motion, static camera, face keeps exactly the same look. Smooth, natural motion, realistic movement, consistent anatomy throughout, the man keeps exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no gore, no text, no letters."
+  },
+  {
+   "ad": "s7a",
+   "gorsel": "s7a",
+   "sure": 5,
+   "istem": "The eye doctor lightly adjusts the slit lamp knob and leans in slightly, the man keeps still, chin on the rest, then blinks once naturally; static camera, tiny push-in. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the man keeps exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no blood, no gore, no text, no letters. No text on the machine."
+  }
+ ]
+}

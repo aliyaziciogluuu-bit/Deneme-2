@@ -1,0 +1,53 @@
+{
+ "000": {
+  "yazi": "Hapşırırken gözünü açık tutarsan gözlerin fırlar denir.",
+  "duyulan": "hapşururken gözünü açık tutarsan gözlerin fırlar denir.",
+  "hata": 1,
+  "sure": 2.96,
+  "uygun": false,
+  "tek_basina": true
+ },
+ "001": {
+  "yazi": "Hatta gözler yanağına kadar sarkar, diye korkulur.",
+  "duyulan": "Hatta gözler yanağına kadar sarkar diye korkulur.",
+  "hata": 0,
+  "sure": 2.5,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Gözün yuvasından çıkması son derece düşük ihtimal.",
+  "duyulan": "Gözün yuvasından çıkması son derece düşük ihtimal.",
+  "hata": 0,
+  "sure": 3.24,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Neden mi? Basınç gözde değil, kan damarlarında birikebilir.",
+  "duyulan": "Neden mi? Basınç gözde değil, kan damarlarında birikebilir.",
+  "hata": 0,
+  "sure": 3.32,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Gözü kapatmak bir refleks; açık tutmak mümkün ama zor.",
+  "duyulan": "Gözü kapatmak bir refleks. Açık tutmak mümkün ama zor.",
+  "hata": 0,
+  "sure": 2.96,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Nedeni tam açık değil; büyük olasılıkla gözü korur.",
+  "duyulan": "nedeni tam açık değil, büyük olasılıkla gözü korur.",
+  "hata": 0,
+  "sure": 2.82,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Gözün ağrır ya da görmen bulanırsa hekime git.",
+  "duyulan": "Gözün ağrır ya da görmen bulanırsa hekime git.",
+  "hata": 0,
+  "sure": 2.9,
+  "uygun": true,
+  "tek_basina": true
+ }
+}
