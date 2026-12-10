@@ -117,8 +117,8 @@
      "gorsel": "s5a",
      "klip": "s5a",
      "kt": [
-      0.4,
-      2.2
+      1.2,
+      3.3
      ]
     },
     {
@@ -219,5 +219,5 @@
    "kesme": true
   }
  ],
- "not": "10.12.2026 TASLAK: 16 cekim (8 cumle x 2), toplam n=8. kt/kz/kx/ky/a/b TAHMIN; klip serit taramasindan sonra kesinlesir. c8 b = s1a ayni kadraj (kusursuz dongu: son kare = ilk kare; yakinlasma yok, b=a). Ilk cekim goz y>=0,32 ve ust %24 bos. Etiketler (grafik) senaryo.json'da; c2/c3/c4/c6 etiketleri yuz bandina girmesin, yalniz ilgili alt cekimde (sure). Onizleme gorseller gelince."
+ "not": "10.12.2026: klip denetimi KABUL (8/8); s5a kt [1.2,3.3] (jest zamanı). c8 b = s1a ayni kadraj (dongu).  16 cekim (8 cumle x 2), toplam n=8. kt/kz/kx/ky/a/b TAHMIN; klip serit taramasindan sonra kesinlesir. c8 b = s1a ayni kadraj (kusursuz dongu: son kare = ilk kare; yakinlasma yok, b=a). Ilk cekim goz y>=0,32 ve ust %24 bos. Etiketler (grafik) senaryo.json'da; c2/c3/c4/c6 etiketleri yuz bandina girmesin, yalniz ilgili alt cekimde (sure). Onizleme gorseller gelince."
 }
