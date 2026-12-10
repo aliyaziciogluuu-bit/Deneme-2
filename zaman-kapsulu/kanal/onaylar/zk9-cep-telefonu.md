@@ -7,3 +7,4 @@
 - Bilgi kontrol tur 2 ONAY (doğruluk 8, güvenlik 9); öneriyle 3. cümle "Şebeke daha yeni kuruldu; her yerde çekmiyor." (kaynaksız şehir bilgisi çıktı).
 - Metin editörü tur 2 ONAY (kanca 8, akış 8, Türkçe 8, paket 8); 'yeni' tekrarı için 3. cümle "Bu yüzden henüz her yerde çekmiyor." **Senaryo ONAYLI** (10.12.2026 11:00).
 ## Tur 3 (10.12.2026 11:05) — Görseller (ilk kare 3 tur, s1b/s2a/s3a 2 tur) ve 7 klip görsel denetçiden KABUL. Video 23,2 sn, son_kontrol GEÇTİ; sarı vurgu, son yazılı soru, döngülü son kare çalışıyor. Kalite kontrol + metin editörü bekleniyor.
+## Tur 4 (10.12.2026 11:10) — Metin editörü ONAY (kanca 8, akış 8, Türkçe 8, paket 9). Kalite kontrol ONAY (ses 8, görsel 8, teknik 8); öneriyle yazılı soru süresi 1,1 → 1,8 sn (son_soru_sn), yeniden kuruldu, son_kontrol GEÇTİ. Not: döngü aynı poz/mekân ama kamera açısı farklı (sert kesme), son 2 sn durağan — sonraki videolarda son klibe hafif kamera hareketi. **TESLİM** — Çar 23 Ara 19:00.
