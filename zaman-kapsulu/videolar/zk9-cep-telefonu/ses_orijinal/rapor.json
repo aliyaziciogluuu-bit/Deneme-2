@@ -1,0 +1,44 @@
+{
+ "000": {
+  "yazi": "Yıl doksan dört; elimde cep telefonu var ama kimseyi arayamıyorum.",
+  "duyulan": "Yıl 94, elimde cep telefonu var ama kimseyi arayamıyorum.",
+  "hata": 0,
+  "sure": 4.2,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Çünkü ülkede yeni cep telefonu şebekesi bu yıl açıldı.",
+  "duyulan": "Çünkü ülkede yeni cep telefonu şebekesi bu yıl açıldı.",
+  "hata": 0,
+  "sure": 2.91,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Bu yüzden henüz her yerde çekmiyor.",
+  "duyulan": "Bu yüzden henüz her yerde çekmiyor.",
+  "hata": 0,
+  "sure": 2.06,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Çeken yeri bulmak için balkona çıkıp telefonu havaya kaldırıyorum.",
+  "duyulan": "Çeken yeri bulmak için balkona çıkıp telefonu havaya kaldırıyorum.",
+  "hata": 0,
+  "sure": 3.46,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Telefon elimde tuğla gibi ağır; pil de beni üzüyor.",
+  "duyulan": "Telefon elimde tuğla gibi ağır, pil de beni üzüyor.",
+  "hata": 0,
+  "sure": 3.72,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Sonunda bağlandım; annem açtı ve 'evin telefonundan ara' dedi.",
+  "duyulan": "Sonunda bağlandım, annem açtı ve evin telefonundan ara dedi.",
+  "hata": 0,
+  "sure": 6.35,
+  "uygun": true
+ }
+}
