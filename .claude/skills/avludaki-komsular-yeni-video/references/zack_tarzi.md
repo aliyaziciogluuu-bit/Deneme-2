@@ -229,3 +229,9 @@ Uygulanmayan: "her kesmeye efekt sesi" — kanal sahibi 28 Kasım'da cümle içi
 2. **"Çünkü" en erken 7. saniyede** başlar (mevcut "tek cümle ≤10 kelime + iç kesit" kuralı aynen kalır). "Neden mi?" sorusu da bu yüzden 7. sn'den önce gelmez.
 3. **Beluga katmanı:** ilk saniyede ölçülebilir kazanç yok (3. sn eğrisi ve kalma Beluga'sız videolarla aynı). Kalıp korunur, ek maliyet ya da süre gerektiren parçaları zorunlu değil; öncelik 1. ve 2. maddede.
 4. Denetim: metin editörü 2. cümleye bakar; mekanizma/sayıysa RET.
+
+## Rakip döküm kuralları (10.12.2026 10:24, kanal sahibi onayı "Hepsini onaylıyorum"; ayrıntı kanal/veri/hapsirik_rakip_karsilastirma_2026-12-10.md)
+1. **İlk kare = korkulan ya da şaşırtan sonuç.** Eylem değil sonucu göster (rakip: hapşırırken gözler yuvadan fırlıyor; bizim z8: yalnız burnu sıkan adam). Efsane konusunda abartılı efsane görüntüsü ilk karede olabilir, çözüm sonra gelir.
+2. **Efsane konusunda ilk cümle tezat:** "…denir" / "…sanılır" kalıbıyla efsane söylenir, video gerçeği gösterip rahatlatıcı ya da şaşırtıcı cevapla biter (tehlike → çözüm eğrisi).
+3. **Kelime kelime renkli altyazı:** altyazı konuşulan kelimeyle birlikte ilerler; kalın, siyah konturlu; o an söylenen kelime sarı vurgulu. Uygulama: senaryo.json `"kelime_vurgu": true` (video.py, z6 ve sonrası zorunlu).
+4. **Son kare ilk kareye döner:** son çekimin bitiş karesi ilk karenin kadrajına/konusuna bağlanır (kusursuz döngü).

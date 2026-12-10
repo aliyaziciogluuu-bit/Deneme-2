@@ -622,8 +622,8 @@ class Sahne:
                 f = self.f_kelime
                 while sum(f.getlength(x) for x in metin) + f.getlength(" ") * (len(metin) - 1) > G - 140 and f.size > 60:
                     f = ImageFont.truetype(YAZI_KALIN, f.size - 6)
-                if self.senaryo.get("altyazi_stili") == "zack":  # Zack tarzı: konuşulan kelime renklenmez, hepsi beyaz, kalın kontur
-                    aktif = -1
+                if self.senaryo.get("altyazi_stili") == "zack" and not self.senaryo.get("kelime_vurgu"):  # Zack tarzı: konuşulan kelime renklenmez, hepsi beyaz, kalın kontur
+                    aktif = -1  # 10.12.2026: senaryo "kelime_vurgu": true → konuşulan kelime sarı (rakip döküm kuralı 3; z6 ve sonrası)
                 kat = self.katman(("k", metin, aktif, f.size), lambda: kelime_katmani(list(metin), aktif, f, kontur=10 if aktif < 0 else 8))
                 kare.paste(kat, ((G - kat.width) // 2, int(Y * self.senaryo.get("altyazi_y", 0.64)) - kat.height // 2), kat)
             return kare
