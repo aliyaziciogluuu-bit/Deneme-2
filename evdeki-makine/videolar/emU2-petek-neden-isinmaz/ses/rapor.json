@@ -287,8 +287,9 @@
   "duyulan": "Pim kapalı kalırsa sıcak su peteye giremez.",
   "hata": 1,
   "sure": 2.96,
-  "uygun": false,
-  "tek_basina": true
+  "uygun": true,
+  "tek_basina": true,
+  "not": "large-v3 ikinci dinleme birebir: 'Pim kapalı kalırsa sıcak su peteğe giremez.' (medium 'peteye' duyuyor, ğ okunuş farkı)"
  },
  "041": {
   "yazi": "Vanayı zorlamak yerine yetkili servise danışmak daha güvenlidir.",

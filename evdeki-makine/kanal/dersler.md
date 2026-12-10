@@ -135,3 +135,9 @@ Karamel/adam karakterleri ve insan yüzü tepkileri (yüzsüz, karaktersiz kanal
 | em5 | Kombide Alev Sönerse Ne Olur? | 2/2/2/1/2 = 9 | kalsın |
 | em6 | Yoğuşmalı Kombi Nedir? Farkı Ne? | 1/1/1/1/1 = 5 | → "Yoğuşmalı Kombinin Borusundan Akan Su Nedir? 💧" (metin editörü: kapak YOĞUŞMALI/NEDİR? ile uyum) → 10 Ara: terim çıkarıldı (HM 2. soru) "Kombinin Borusundan Neden Su Akıyor? 💧", kanca BORUDAN SU/NEDEN AKAR? |
 - Başlık, kapak ve ilk 10 sn'deki cümle aynı soruyu sorar; başlığın cevabı ilk 8 sn içinde duyulur (metin editörü, 10 Ara).
+
+### em6 v2 dersleri (10 Ara)
+- Başlıktan terim çıkarılınca ilk konuşulan cümle, kanca yazısı ve İLK KARE aynı nesneyi (burada boru ve su) göstermeli; kanca değişince çekim planı da yeniden kurulur.
+- Karşıt iki cihaz tipinde "burada/bunda" yerine tipin adı; "Bu su" gibi göndermeler başlıkta olmayan kapsama dayanmaz.
+- Cümle değiştirirken "ise" ve ≤10 kelime betikle denetlenir; bilgi ve metin istekleri çatışırsa ikisini karşılayan üçüncü ifade aranır.
+- Bir model yeniden çizilince bütün türevleri (yazısız, yakın plan) aynı işte yeniden üretilir; dosya tarihleri kontrol edilir.

@@ -112,4 +112,5 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 ## em5 + em6 TESLİM (9 Ara)
 - em5_alev_sonerse.mp4 (29,8 sn) ve em6_yogusmali_kombi.mp4 (27,2 sn): bilgi ONAY, görsel KABUL, metin ONAY, kalite ONAY. 22 Ara hedefi (kombi uzun + 3 Shorts) tamam: em4, em5, em6 + emU1.
 - Yayın (kanal sahibi "Tamam", 9 Ara): em5 Perşembe 17 Ara 19:10, em6 Pazar 20 Ara 19:10 — bilgisayardaki oturum planlı yükleyecek.
+- 10 Ara em6 v2: başlık "Kombinin Borusundan Neden Su Akıyor? 💧", yeni dosya em6_yogusmali_kombi.mp4 (28,9 sn), açıklama/etiket/sabit yorum yukleme.txt'de. Eski dosya yüklendiyse Studio'da değiştirilmeli (yayından önce dosya değiştirilemiyorsa planlı taslak silinip yenisi aynı saate planlanır — yayınlanmamış taslak).
 - Sıradaki: "petek neden ısınmaz" uzun video (emU1 kapanışında söz verildi) + petek Shorts'ları.
