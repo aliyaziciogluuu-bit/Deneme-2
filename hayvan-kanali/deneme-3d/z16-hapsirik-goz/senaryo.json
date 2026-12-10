@@ -1,0 +1,87 @@
+{
+ "dikey": true,
+ "beyan": "Görseller yapay zekâ ile üretilmiş 3D görüntülerdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "zack",
+ "kelime_vurgu": true,
+ "altyazi_y": 0.77,
+ "glitch": true,
+ "muzik_db": -25,
+ "tur": "bilim",
+ "ses_adi": "Puck",
+ "uslup": "Highly energetic viral animated science Shorts storyteller speaking native Istanbul Turkish: young male voice, genuinely excited and amazed, like telling a friend the coolest fact he just learned; lively upbeat fast pace (about 2.5 words per second), rising excitement on every reveal, strong emphasis on key words, tiny suspense pause right before each surprising fact, smiling voice, natural and conversational, not shouting, not robotic",
+ "seri": "karamelinmaceralari",
+ "karakter": "Necmi (ref_adam) ve Karamel (ref_karamel); kimse yaralanmaz, Karamel acı çekmez; Necmi adı anlatımda geçmez",
+ "iskelet": "mit_curutme",
+ "acilis_parlak": true,
+ "baslik": "Hapşırırken Gözünü Açık Tutarsan Ne Olur? 👀",
+ "kanca": [
+  "GÖZ",
+  "PATLAR MI?"
+ ],
+ "fark_notu": "Önceki iki videodan farkı: iskelet MİT ÇÜRÜTME (z15 iyi sonuç, z14 süreç); ara kanca 'Neden mi?' (z15 'Dur, bitmedi', z14 'Asıl sorun şu'); Necmi kötü sonuç yaşamaz; özü: gözün yuvadan fırlaması efsanesi (z8: burnu tutmanın boğaz riski; tekrar yok).",
+ "ilk_kare": "Aydınlık gök mavisi stüdyo: Necmi gözleri abartıyla yuvadan fırlamış hapşırmak üzere (efsane, kan yok), Karamel yanında şaşkın. Son çekim bitiş karesi = bu kadraj.",
+ "kaynak_durumu": "BLOKE: sciencedaily, nbcnews, healthline, imascientist proxy 403 / DNS; sayfalar AÇILMADI. Bilgi cümleleri DOĞRULANMAMIŞTIR; kaynaklar listesi bilerek boş.",
+ "etiketler": [
+  "hapşırık",
+  "göz",
+  "hapşırırken göz",
+  "efsane",
+  "ilginç bilgiler",
+  "bilim",
+  "karamelinmaceralari",
+  "shorts",
+  "avludakikomşular"
+ ],
+ "aciklama": "Hapşırırken gözünü açık tutarsan gözler yuvadan fırlar mı?\nSıradaki merak: Çikolata Köpeği Öldürür mü? 😨\n\n[KAYNAK AÇILINCA YAZILACAK]\n\nBu video bilgi amaçlıdır; tıbbi tavsiye değildir. Gözünde ağrı ya da görme sorunu olursa hekime danış.\n\nBu efsaneyi bilen bir arkadaşına gönder 👀\n\n#shorts #hapşırık #bilim #ilginçbilgiler #karamelinmaceralari #avludakikomşular",
+ "kaynaklar": [],
+ "sabit_yorum": "Hapşırırken gözünü hiç açık tutmayı denedin mi? Evet ya da hayır yaz 👀 Bu video tıbbi tavsiye değildir; gözünde ağrı ya da görme sorunu olursa hekime danış.",
+ "sahneler": [
+  {
+   "ad": "Hapşırık efsanesi",
+   "cumleler": [
+    {
+     "yazi": "Hapşırırken gözünü açık tutarsan gözlerin fırlar denir.",
+     "kelime": 7,
+     "sahne": "a: İLK KARE: Necmi gözleri abartıyla yuvadan fırlamış, hapşırmak üzere (efsane görüntüsü, kan yok), aydınlık gök mavisi stüdyo, Karamel şaşkın. Sudden fast motion in the first second. | b: yakın plan yüz, gözler irileşir.",
+     "dayanak": "efsane tezatı (denir); yaygın inanış, yalanlama c3-c4."
+    },
+    {
+     "yazi": "Hatta gözün yuvasından çıkıp yanağına sarkar, diye korkulur.",
+     "kelime": 8,
+     "sahne": "a: Karamel kafasını yana yatırıp şaşkın bakar. | b: Necmi'nin elleri yanaklarda.",
+     "dayanak": "efsanenin tırmanışı (3-8. sn, mekanizma yok)."
+    },
+    {
+     "yazi": "Neden mi? Göz yuvasında altı kasla sıkıca tutulur.",
+     "kelime": 8,
+     "sahne": "a: iç kesit: gözün altı kasla tutulduğu 3D eğitim modeli, yazısız, düz arka plan, yavaş yakınlaşma (macro close-up, soft studio key light, hyper-realistic 3D render). | b: Necmi aynada gözünü oynatır.",
+     "dayanak": "KAYNAK BEKLİYOR: 'six muscles anchor each eye' (arama özeti); sayfa AÇILMADI."
+    },
+    {
+     "yazi": "Hapşırığın basıncının gözü çıkarması çok düşük ihtimaldir.",
+     "kelime": 7,
+     "sahne": "a: Necmi hapşırır, gözler kapalı, yerinde. | b: Karamel rahat, kuyruk sallar.",
+     "dayanak": "KAYNAK BEKLİYOR: Texas A&M uzmanı (ScienceDaily 2016) 'extremely unlikely'; AÇILMADI."
+    },
+    {
+     "yazi": "Gözlerin hapşırırken kendiliğinden kapanması bir refleks.",
+     "kelime": 6,
+     "sahne": "a: yavaşlatılmış hapşırık, göz kapakları kapanır. | b: makro göz kapağı.",
+     "dayanak": "KAYNAK BEKLİYOR: Healthline 'autonomic reflex'; AÇILMADI."
+    },
+    {
+     "yazi": "Nedeni tam bilinmiyor; belki gözü korumak içindir.",
+     "kelime": 7,
+     "sahne": "a: Karamel kafa yatırır. | b: damlacık temsili (mikrop, yazısız).",
+     "dayanak": "KAYNAK BEKLİYOR: ScienceDaily 'likely ... protect itself from germs'; 'tam bilinmiyor' doğrulanmadı."
+    },
+    {
+     "yazi": "Gözün ağrır ya da görmen bulanırsa hekime git.",
+     "kelime": 8,
+     "sahne": "a: Necmi gözleri kapalı nazikçe hapşırır. | b: SON POZ: ilk kare kadrajına döner; Karamel kafasını yana yatırıp kısa havlar (imza).",
+     "dayanak": "güvenlik: kesin hüküm yok."
+    }
+   ]
+  }
+ ]
+}
