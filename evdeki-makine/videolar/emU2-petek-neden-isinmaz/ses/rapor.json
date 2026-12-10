@@ -27,14 +27,14 @@
   "sure": 3.24,
   "uygun": true
  },
- "004": {
+ "005": {
   "yazi": "Ama önce, sağlam bir petek nasıl ısınır, ona bakalım.",
   "duyulan": "Ama önce sağlam bir petek nasıl ısınır ona bakalım.",
   "hata": 0,
   "sure": 2.92,
   "uygun": true
  },
- "005": {
+ "006": {
   "yazi": "Kombide ısınan su, pompayla borulardan peteklere gider.",
   "duyulan": "Kombide ısınan su, pompa ile borulardan peteklere gider.",
   "hata": 0,
@@ -42,161 +42,161 @@
   "uygun": true,
   "tek_basina": true
  },
- "006": {
+ "007": {
   "yazi": "Petek aslında içi su dolu, kapalı bir metal kutudur.",
   "duyulan": "Petek aslında içi su dolu kapalı bir metal kutudur.",
   "hata": 0,
   "sure": 3.28,
   "uygun": true
  },
- "007": {
+ "008": {
   "yazi": "Sıcak su bir uçtan girer, ısısını metale ve odaya verir.",
   "duyulan": "Sıcak su bir uçtan girer, ısısını metale ve odaya verir.",
   "hata": 0,
   "sure": 3.74,
   "uygun": true
  },
- "008": {
+ "009": {
   "yazi": "Isısını veren su soğur, aşağı çöker ve öbür uçtan çıkar.",
   "duyulan": "Isısını veren su soğur, aşağı çöker ve öbür uçtan çıkar.",
   "hata": 0,
   "sure": 3.96,
   "uygun": true
  },
- "009": {
+ "010": {
   "yazi": "Petek, odayı çoğunlukla ısınan havayı dolaştırarak ısıtır.",
   "duyulan": "Petek odayı çoğunlukla ısınan havayı dolaştırarak ısıtır.",
   "hata": 0,
   "sure": 3.08,
   "uygun": true
  },
- "010": {
+ "011": {
   "yazi": "Isınan hava yükselir, serin hava alttan peteğe gelir.",
   "duyulan": "Isınan hava yükselir, serin hava alttan peteye gelir.",
   "hata": 1,
   "sure": 3.12,
   "uygun": true
  },
- "011": {
+ "012": {
   "yazi": "Sağlıklı bir petekte sıcak su her yere ulaşır.",
   "duyulan": "Sağlıklı bir petekte sıcak su her yere ulaşır.",
   "hata": 0,
   "sure": 2.76,
   "uygun": true
  },
- "012": {
+ "013": {
   "yazi": "Peki bu akış nerede bozulur?",
   "duyulan": "Peki bu akış nerede bozulur?",
   "hata": 0,
   "sure": 1.66,
   "uygun": true
  },
- "013": {
+ "014": {
   "yazi": "İlk belirti: peteğin üstü soğuk, altı sıcak.",
   "duyulan": "İlk belirti, peteğin üstü soğuk, altı sıcak.",
   "hata": 0,
   "sure": 3.58,
   "uygun": true
  },
- "014": {
+ "015": {
   "yazi": "En olası neden, peteğin içinde sıkışan havadır.",
   "duyulan": "En olası neden, peteğin içinde sıkışan havadır.",
   "hata": 0,
   "sure": 3.74,
   "uygun": true
  },
- "015": {
+ "016": {
   "yazi": "Hava sudan hafiftir, peteğin en üstünde toplanır.",
   "duyulan": "Hava sudan hafiftir, beteğin en üstünde toplanır.",
   "hata": 1,
   "sure": 3.32,
   "uygun": true
  },
- "016": {
+ "017": {
   "yazi": "Orada sıcak su dolaşamaz, peteğin üst kısmı ısınmaz.",
   "duyulan": "Orada sıcak su dolaşamaz, peteğin üst kısmı ısınmaz.",
   "hata": 0,
   "sure": 3.2,
   "uygun": true
  },
- "017": {
+ "018": {
   "yazi": "Kapalı tesisatta hava kolay kolay kendiliğinden çıkamaz.",
   "duyulan": "Kapalı tesisatta hava kolay kolay kendiliğinden çıkamaz.",
   "hata": 0,
   "sure": 3.5,
   "uygun": true
  },
- "018": {
+ "019": {
   "yazi": "Hava, tesisatta şırıltı gibi rahatsız edici sesler de çıkarabilir.",
   "duyulan": "Hava, tesisatta şırıltı gibi rahatsız edici sesler de çıkarabilir.",
   "hata": 0,
   "sure": 4.38,
   "uygun": true
  },
- "019": {
+ "020": {
   "yazi": "Peteklerde bu havayı almak için küçük bir vida bulunur.",
   "duyulan": "peteklerde bu havayı almak için küçük bir vida bulunur.",
   "hata": 0,
   "sure": 3.58,
   "uygun": true
  },
- "020": {
+ "021": {
   "yazi": "Nasıl yapılacağını cihazının kılavuzu ya da yetkili servis söyler.",
   "duyulan": "Nasıl yapılacağını cihazının kılavuzu ya da yetkili servis söyler.",
   "hata": 0,
   "sure": 3.88,
   "uygun": true
  },
- "021": {
+ "022": {
   "yazi": "Hava sık sık birikiyorsa, bu başka bir sorunun işareti olabilir.",
   "duyulan": "Hava sık sık birikiyorsa, bu başka bir sorunun işareti olabilir.",
   "hata": 0,
   "sure": 4.15,
   "uygun": true
  },
- "022": {
+ "023": {
   "yazi": "İkinci belirti tam tersi: üstü sıcak, altı soğuk.",
   "duyulan": "İkinci belirti tam tersi. Üstü sıcak, altı soğuk.",
   "hata": 0,
   "sure": 3.46,
   "uygun": true
  },
- "023": {
+ "024": {
   "yazi": "Bu çoğu zaman, peteğin dibinde biriken tortuyu gösterir.",
   "duyulan": "Bu çoğu zaman peteğin dibinde biriken tortuyu gösterir.",
   "hata": 0,
   "sure": 3.76,
   "uygun": true
  },
- "024": {
+ "025": {
   "yazi": "Borular ve petekler yıllar içinde içeriden paslanır.",
   "duyulan": "Borular ve petekler yıllar içinde içeriden paslanır.",
   "hata": 0,
   "sure": 3.44,
   "uygun": true
  },
- "025": {
+ "026": {
   "yazi": "Kopan pas parçaları suyla dolaşır ve peteğin dibine çöker.",
   "duyulan": "Kopan pas parçaları suyla dolaşır ve peteğin dibine çöker.",
   "hata": 0,
   "sure": 3.5,
   "uygun": true
  },
- "026": {
+ "027": {
   "yazi": "Sıcak su peteğe girer, ama ortada takılıp kalabilir.",
   "duyulan": "Sıcak su peteye girer ama ortada takılıp kalabilir.",
   "hata": 1,
   "sure": 3.34,
   "uygun": true
  },
- "027": {
+ "028": {
   "yazi": "Tortu, ısının geçişini azaltır ve akışı kısabilir.",
   "duyulan": "Tortu ısının geçişini asaltır ve akışı kısabilir.",
   "hata": 1,
   "sure": 3.32,
   "uygun": true
  },
- "028": {
+ "029": {
   "yazi": "Kapalı tesisata sık sık taze su eklemek, paslanmayı artırabilir.",
   "duyulan": "kapalı tesisata sık sık taze su eklemek, paslanmayı artırabilir.",
   "hata": 0,
@@ -204,70 +204,70 @@
   "uygun": true,
   "tek_basina": true
  },
- "029": {
+ "030": {
   "yazi": "Bu yüzden suya pası azaltan koruyucu bir katkı eklenebilir.",
   "duyulan": "Bu yüzden suya pası azaltan koruyucu bir katkı eklenebilir.",
   "hata": 0,
   "sure": 3.9,
   "uygun": true
  },
- "030": {
+ "031": {
   "yazi": "Bazı tesisatlarda bu parçaları yakalayan mıknatıslı bir süzgeç de bulunur.",
   "duyulan": "Bazı tesisatlarda bu parçaları yakalayan mıknatıslı bir süzgeç de bulunur.",
   "hata": 0,
   "sure": 4.12,
   "uygun": true
  },
- "031": {
+ "032": {
   "yazi": "Temizliğe ve katkıya yetkili servis karar verir.",
   "duyulan": "Temizliğe ve katkıya yetkili servis karar verir.",
   "hata": 0,
   "sure": 2.73,
   "uygun": true
  },
- "032": {
+ "033": {
   "yazi": "Üçüncü belirti: bütün petekler ısınıyor, biri buz gibi.",
   "duyulan": "Üçüncü belirti, bütün petekler ısınıyor, biri buz gibi.",
   "hata": 0,
   "sure": 3.84,
   "uygun": true
  },
- "033": {
+ "034": {
   "yazi": "Bunun çoğu zaman iki nedeni olur: hava ya da takılı vana.",
   "duyulan": "Bunun çoğu zaman iki nedeni olur, hava ya da takılı bana.",
   "hata": 1,
   "sure": 3.84,
   "uygun": true
  },
- "034": {
+ "035": {
   "yazi": "Peteğin yanındaki termostatik vana, odanın sıcaklığına göre suyu ayarlar.",
   "duyulan": "peteğin yanındaki termostatik vana odanın sıcaklığına göre suyu ayarlar.",
   "hata": 0,
   "sure": 4.4,
   "uygun": true
  },
- "035": {
+ "036": {
   "yazi": "Birçok vananın başında, ısınınca genleşen bir dolgu vardır.",
   "duyulan": "birçok vananın başında ısınınca genleşen bir dolgu vardır.",
   "hata": 0,
   "sure": 3.46,
   "uygun": true
  },
- "036": {
+ "037": {
   "yazi": "Oda ısınınca dolgu genleşir, bir pimi iter ve vana kapanır.",
   "duyulan": "Oda ısınınca dolgu genleşir, bir pimi iter ve vana kapanır.",
   "hata": 0,
   "sure": 4.0,
   "uygun": true
  },
- "037": {
+ "038": {
   "yazi": "Oda soğuyunca pim geri çıkar, sıcak su yeniden girer.",
   "duyulan": "Oda soğuyunca pim geri çıkar. Sıcak su yeniden girer.",
   "hata": 0,
   "sure": 3.22,
   "uygun": true
  },
- "038": {
+ "039": {
   "yazi": "Ama bu pim zamanla takılıp kalabilir.",
   "duyulan": "Ama bu Pim zamanla takılıp kalabilir.",
   "hata": 0,
@@ -275,14 +275,14 @@
   "uygun": true,
   "tek_basina": true
  },
- "039": {
+ "040": {
   "yazi": "Özellikle petek uzun süre kullanılmadıysa bu daha sık olur.",
   "duyulan": "özellikle petek uzun süre kullanılmadıysa bu daha sık olur.",
   "hata": 0,
   "sure": 3.44,
   "uygun": true
  },
- "040": {
+ "041": {
   "yazi": "Pim kapalı kalırsa sıcak su peteğe giremez.",
   "duyulan": "Pim kapalı kalırsa sıcak su peteye giremez.",
   "hata": 1,
@@ -291,200 +291,209 @@
   "tek_basina": true,
   "not": "large-v3 ikinci dinleme birebir: 'Pim kapalı kalırsa sıcak su peteğe giremez.' (medium 'peteye' duyuyor, ğ okunuş farkı)"
  },
- "041": {
+ "042": {
   "yazi": "Vanayı zorlamak yerine yetkili servise danışmak daha güvenlidir.",
   "duyulan": "Vanayı zorlamak yerine yetkili servise danışmak daha güvenlidir.",
   "hata": 0,
   "sure": 3.35,
   "uygun": true
  },
- "042": {
+ "043": {
   "yazi": "Dördüncü belirti: bazı petekler kaynar, bazıları hep ılık kalır.",
   "duyulan": "Dördüncü belirti, bazı petekler kaynar, bazıları hep ılık kalır.",
   "hata": 0,
   "sure": 4.66,
   "uygun": true
  },
- "043": {
+ "044": {
   "yazi": "Su, en kolay yolu seçer.",
   "duyulan": "Su en kolay yolu seçer.",
   "hata": 0,
   "sure": 1.58,
   "uygun": true
  },
- "044": {
+ "045": {
   "yazi": "Pompaya yakın petekler, gerekenden fazla su alabilir.",
   "duyulan": "Pompaya yakın petekler, gerekenden fazla su alabilir.",
   "hata": 0,
   "sure": 3.32,
   "uygun": true
  },
- "045": {
-  "yazi": "Uzaktakiler ise az su alıp ılık kalabilir.",
-  "duyulan": "Uzaktakilerse az su alıp ılık kalabilir.",
-  "hata": 0,
-  "sure": 2.52,
-  "uygun": true
- },
  "046": {
+  "yazi": "Uzaktakiler az su alıp ılık kalabilir.",
+  "duyulan": "Uzaktakiler az su alıp ılık kalabilir.",
+  "hata": 0,
+  "sure": 3.73,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "047": {
   "yazi": "Buna dengeleme sorunu denir.",
   "duyulan": "Buna dengeleme sorunu denir.",
   "hata": 0,
   "sure": 1.58,
   "uygun": true
  },
- "047": {
+ "048": {
   "yazi": "Dengelemede sıcak peteklere giden su biraz kısılır.",
   "duyulan": "dengelemede sıcak peteklere giden su biraz kısılır.",
   "hata": 0,
   "sure": 2.92,
   "uygun": true
  },
- "048": {
+ "049": {
   "yazi": "Böylece su, uzaktaki peteklere de ulaşır.",
   "duyulan": "Böylece su uzaktaki peteklere de ulaşır.",
   "hata": 0,
   "sure": 2.66,
   "uygun": true
  },
- "049": {
+ "050": {
   "yazi": "Bunun için peteğin öbür ucunda, ayar vanası denen küçük bir vana bulunur.",
   "duyulan": "Bunun için peteğin öbür ucunda ayar vanası denen küçük bir vana bulunur.",
   "hata": 0,
   "sure": 4.14,
   "uygun": true
  },
- "050": {
+ "051": {
   "yazi": "Dengeleme, hava almaktan farklı bir iştir.",
   "duyulan": "dengeleme hava almaktan farklı bir iştir.",
   "hata": 0,
   "sure": 2.58,
   "uygun": true
  },
- "051": {
+ "052": {
   "yazi": "Tesisatın dengelenmesini yetkili servis yapar.",
   "duyulan": "tesisatın dengelenmesini yetkili servis yapar.",
   "hata": 0,
   "sure": 2.69,
   "uygun": true
  },
- "052": {
+ "053": {
   "yazi": "Bir de şu var: petek sıcak, ama oda bir türlü ısınmıyor.",
   "duyulan": "Bir de şu var, petek sıcak ama o da bir türlü ısınmıyor.",
   "hata": 0,
   "sure": 3.64,
   "uygun": true
  },
- "053": {
+ "054": {
   "yazi": "Petek havayı dolaştırarak ısıttığı için, çevresi açık kalmalı.",
   "duyulan": "Petek havayı dolaştırarak ısıttığı için çevresi açık kalmalı.",
   "hata": 0,
   "sure": 3.46,
   "uygun": true
  },
- "054": {
+ "055": {
   "yazi": "Önü ya da üstü kapanırsa, hava dolaşımı azalabilir.",
   "duyulan": "Önü ya da üstü kapanırsa hava dolaşımı azalabilir.",
   "hata": 0,
   "sure": 3.0,
   "uygun": true
  },
- "055": {
+ "056": {
   "yazi": "O zaman petek sıcak olsa da oda zor ısınabilir.",
   "duyulan": "O zaman petek sıcak olsa da o da zor ısınabilir.",
   "hata": 0,
   "sure": 2.88,
   "uygun": true
  },
- "056": {
+ "057": {
   "yazi": "Peteğin önünü açık tutmak, en kolay ilk adımdır.",
   "duyulan": "peteğin önünü açık tutmak en kolay ilk adımdır.",
   "hata": 0,
   "sure": 3.02,
   "uygun": true
  },
- "057": {
+ "058": {
   "yazi": "Peki bütün petekler aynı anda soğuksa?",
   "duyulan": "Peki bütün petekler aynı anda soğuksa?",
   "hata": 0,
   "sure": 2.56,
   "uygun": true
  },
- "058": {
+ "059": {
   "yazi": "O zaman önce kombinin kendisine bakmak gerekir.",
   "duyulan": "O zaman önce kombinin kendisine bakmak gerekir.",
   "hata": 0,
   "sure": 2.92,
   "uygun": true
  },
- "059": {
+ "060": {
   "yazi": "Kombi çalışıyor görünüyorsa, sıradaki bakılacak şey basınç göstergesidir.",
   "duyulan": "Kombi çalışıyor görünüyorsa, sıradaki bakılacak şey basınç göstergesidir.",
   "hata": 0,
   "sure": 4.34,
   "uygun": true
  },
- "060": {
+ "061": {
   "yazi": "Basıncın neden düştüğünü, önceki kısa videomuzda anlattık.",
   "duyulan": "basıncın neden düştüğünü önceki kısa videomuzda anlattık.",
   "hata": 0,
   "sure": 3.3,
   "uygun": true
  },
- "061": {
+ "062": {
   "yazi": "Kombinin içini açma. Sebebini yetkili servis bulur.",
   "duyulan": "Kombinin içini açma. Sebebini yetkili servis bulur.",
   "hata": 0,
   "sure": 3.02,
   "uygun": true
  },
- "062": {
+ "063": {
   "yazi": "Özetle: üstü soğuksa çoğu zaman hava vardır.",
   "duyulan": "Özetle üstü soğuksa çoğu zaman hava vardır.",
   "hata": 0,
   "sure": 3.1,
   "uygun": true
  },
- "063": {
+ "064": {
   "yazi": "Altı soğuksa, dipte tortu birikmiş olabilir.",
   "duyulan": "Altı soğuksa dipte tortu birikmiş olabilir.",
   "hata": 0,
   "sure": 2.58,
   "uygun": true
  },
- "064": {
+ "065": {
   "yazi": "Tek petek soğuksa, hava ya da takılı vana olabilir.",
   "duyulan": "Tek petek soğuksa hava ya da takılı vana olabilir.",
   "hata": 0,
   "sure": 3.04,
   "uygun": true
  },
- "065": {
+ "066": {
   "yazi": "Uzaktakiler ılıksa, tesisat dengesiz olabilir.",
   "duyulan": "Uzaktakiler ılıksa, tesisat dengesiz olabilir.",
   "hata": 0,
   "sure": 2.9,
   "uygun": true
  },
- "066": {
+ "067": {
   "yazi": "Petek sıcak ama oda soğuksa, önünü kapatan bir şey olabilir.",
   "duyulan": "Petek sıcak ama oda soğuksa önünü kapatan bir şey olabilir.",
   "hata": 0,
   "sure": 3.76,
   "uygun": true
  },
- "067": {
+ "068": {
   "yazi": "Hepsi soğuksa, kombiye ve basınca bakılır.",
   "duyulan": "Hepsi soğuksa kombiye ve basınca bakılır.",
   "hata": 0,
   "sure": 2.32,
   "uygun": true
  },
- "068": {
+ "069": {
   "yazi": "Senin evinde en çok hangi petek soğuk kalıyor?",
   "duyulan": "Senin evinde en çok hangi petek soğuk kalıyor?",
   "hata": 0,
   "sure": 2.43,
   "uygun": true
+ },
+ "004": {
+  "yazi": "Üstü soğuksa, çoğu zaman içeride hava sıkışmıştır.",
+  "duyulan": "Üstü soğuksa, çoğu zaman içeride hava sıkışmıştır.",
+  "hata": 0,
+  "sure": 3.16,
+  "uygun": true,
+  "tek_basina": true
  }
 }

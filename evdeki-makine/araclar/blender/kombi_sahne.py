@@ -936,7 +936,12 @@ def petek_kur(ad, x0=0.0, z0=0.12, mod="sicak", n=10, W=0.055, H=0.6, cam=False,
     if valf:
         L = x0 - n * W / 2; R = x0 + n * W / 2
         silindir(f"{ad}_trv_g", (L - 0.03, 0, z0 + 0.035), 0.016, 0.05, pirinc, "x")
-        silindir(f"{ad}_trv_bas", (L - 0.03, 0, z0 + 0.09), 0.024, 0.08, beyaz)
+        silindir(f"{ad}_trv_bas", (L - 0.03, 0, z0 + 0.1), 0.024, 0.09, beyaz)
+        silindir(f"{ad}_trv_somun", (L - 0.03, 0, z0 + 0.06), 0.02, 0.014, pirinc, kose=6)
+        silindir(f"{ad}_trv_kapak", (L - 0.03, 0, z0 + 0.15), 0.021, 0.008, beyaz)
+        for j in range(14):
+            a_ = 2 * math.pi * j / 14
+            kb = kutu(f"{ad}_trv_kb{j}", (L - 0.03 + 0.024 * math.cos(a_), 0.024 * math.sin(a_), z0 + 0.1), (0.005, 0.005, 0.08), beyaz, 0.002)
         silindir(f"{ad}_ayar", (R + 0.03, 0, z0 + 0.035), 0.016, 0.05, pirinc, "x"); silindir(f"{ad}_ayar_kap", (R + 0.03, 0, z0 + 0.07), 0.014, 0.03, beyaz)
         silindir(f"{ad}_vida", (R + 0.008, 0, z0 + H - 0.035), 0.008, 0.02, pirinc, "x")
         for xx in (L - 0.03, R + 0.03): silindir(f"{ad}_boru{xx:.2f}", (xx, 0, (z0 - 0.0) / 2 + 0.0), 0.011, z0 + 0.02, celik)
@@ -973,11 +978,11 @@ elif SAHNE == "dort_petek":
         petek_kur(f"dp{i}", x0=-0.9 + i * 0.6, mod=md, n=6)
     isik((0.9, -2.2, 1.4), (0, 0, 0.4), 90, 2.5, (1.0, 0.9, 0.8)); isik((-1.2, -1.6, 0.8), (0, 0, 0.4), 35, 2.0, (0.5, 0.65, 1.0))
     k, hd = kamera((0.1, -2.6, 0.75), (0, 0, 0.42), 34, 8.0); yorunge(k, hd, 8, 0.08)
-elif SAHNE in ("p_hava", "p_tortu"):   # şeffaf petek kesiti: içte su; üstte hava ya da dipte tortu
+elif SAHNE in ("p_hava", "p_tortu", "p_tortu_yakin", "p_hava_yakin"):   # şeffaf petek kesiti: içte su; üstte hava ya da dipte tortu
     petek_oda(); petek_kur("pc", cam=True)
     su_s = malzeme("su_sicak", (1.0, 0.45, 0.12), puruz=0.1, isik=0.6, isik_renk=(1.0, 0.4, 0.1), alfa=0.55)
     su_c = malzeme("su_soguk", (0.3, 0.55, 1.0), puruz=0.1, isik=0.4, isik_renk=(0.2, 0.5, 1.0), alfa=0.55)
-    if SAHNE == "p_hava":
+    if SAHNE in ("p_hava", "p_hava_yakin"):
         kutu("su_alt", (0, 0, 0.12 + 0.2), (0.53, 0.06, 0.38), su_s)          # sıcak su altta
         hv = malzeme("hava_kab", (0.92, 0.95, 1.0), puruz=0.05, isik=0.3, alfa=0.7)
         for i in range(70):
@@ -987,16 +992,24 @@ elif SAHNE in ("p_hava", "p_tortu"):   # şeffaf petek kesiti: içte su; üstte 
                 z1 = o.location.z; anahtar(o, "location", [(1, Vector((o.location.x, o.location.y, random.uniform(0.18, 0.45)))), (int(ANIM * random.uniform(0.4, 0.9)), Vector((o.location.x, o.location.y, z1)))])
     else:
         kutu("su_ust", (0, 0, 0.12 + 0.36), (0.53, 0.06, 0.42), su_s); kutu("su_alt2", (0, 0, 0.12 + 0.09), (0.53, 0.06, 0.12), su_c)
-        tr = malzeme("tortu", (0.16, 0.09, 0.05), puruz=0.9)
-        for i in range(220):
-            bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=random.uniform(0.004, 0.009), location=(random.uniform(-0.26, 0.26), random.uniform(-0.025, 0.025), random.uniform(0.13, 0.2)))
-            o = bpy.context.object; o.data.materials.append(tr)
-            if ANIM and i % 3 == 0:
-                z1 = o.location.z; anahtar(o, "location", [(1, Vector((o.location.x, o.location.y, random.uniform(0.35, 0.6)))), (int(ANIM * random.uniform(0.5, 0.95)), Vector((o.location.x, o.location.y, z1)))])
-        akis("giris_ak", [(-0.36, -0.05, 0.69), (-0.27, -0.05, 0.69), (-0.2, -0.05, 0.62), (-0.1, -0.05, 0.42)], 6, 0.01, sicak_m, 0.012)
+        camur = malzeme("camur", (0.07, 0.04, 0.025), puruz=0.95)
+        for i in range(90):   # dipte topak topak koyu çamur tabakası
+            bpy.ops.mesh.primitive_uv_sphere_add(radius=1, segments=12, ring_count=8, location=(random.uniform(-0.25, 0.25), random.uniform(-0.022, 0.022), random.uniform(0.125, 0.15)))
+            o = bpy.context.object; o.scale = (random.uniform(0.018, 0.035), random.uniform(0.012, 0.02), random.uniform(0.008, 0.016)); o.data.materials.append(camur); bpy.ops.object.shade_smooth()
+        pas = malzeme("pas_pulu", (0.5, 0.2, 0.06), metal=0.3, puruz=0.7)
+        for i in range(110):  # pas pulları: yassı, düzensiz; suyla iner ve dibe çöker
+            bpy.ops.mesh.primitive_cube_add(size=1, location=(random.uniform(-0.25, 0.25), random.uniform(-0.024, 0.024), random.uniform(0.15, 0.2)))
+            o = bpy.context.object; o.scale = (random.uniform(0.004, 0.009), random.uniform(0.003, 0.007), 0.0012)
+            o.rotation_euler = (random.uniform(0, 3), random.uniform(0, 3), random.uniform(0, 3)); o.data.materials.append(pas)
+            if ANIM and i % 2 == 0:
+                z1 = o.location.z; anahtar(o, "location", [(1, Vector((o.location.x, o.location.y, random.uniform(0.3, 0.62)))), (int(ANIM * random.uniform(0.5, 0.95)), Vector((o.location.x, o.location.y, z1)))])
+                anahtar(o, "rotation_euler", [(1, (0, 0, 0)), (ANIM, (random.uniform(1, 4), random.uniform(1, 4), 0))])
+        akis("giris_ak", [(-0.24, -0.05, 0.69), (0.0, -0.05, 0.69), (0.05, -0.05, 0.52), (0.08, -0.05, 0.34)], 6, 0.01, sicak_m, 0.012)
     isik((0.9, -1.4, 1.2), (0, 0, 0.4), 60, 1.5, (1.0, 0.9, 0.8)); isik((-1.0, -1.0, 0.6), (0, 0, 0.4), 25, 1.5, (0.5, 0.65, 1.0))
-    k, hd = kamera((0.3, -1.2, 0.55), (0, 0, 0.42), 42, 6.0); yorunge(k, hd)
-elif SAHNE == "p_trv":   # termostatik vana kesiti: dolgu genleşir, pim iner, su durur
+    if SAHNE == "p_tortu_yakin": k, hd = kamera((0.16, -0.5, 0.26), (0.04, 0, 0.16), 46, 6.0); yorunge(k, hd, 12, 0.08)
+    elif SAHNE == "p_hava_yakin": k, hd = kamera((0.14, -0.5, 0.72), (0.04, 0, 0.6), 46, 6.0); yorunge(k, hd, 12, 0.08)
+    else: k, hd = kamera((0.3, -1.2, 0.55), (0, 0, 0.42), 42, 6.0); yorunge(k, hd)
+elif SAHNE == "p_trv_eski":   # termostatik vana kesiti: dolgu genleşir, pim iner, su durur
     dunya_rengi((0.03, 0.04, 0.08))
     govde = malzeme("trv_govde", (0.85, 0.65, 0.3), metal=0.8, puruz=0.3, alfa=0.35)
     kutu("trv_kanal", (0, 0, 0), (0.36, 0.06, 0.06), govde, 0.01)
@@ -1025,7 +1038,109 @@ elif SAHNE in ("p_denge", "p_denge2"):   # kombi → dört petek; yakınlar çok
         akis(f"dk_ak{i}", [(-1.3, -0.07, 0.08), (x - 0.19, -0.07, 0.08), (x - 0.19, -0.07, 0.24)], ad_, 0.012, sicak_m, 0.015)
     isik((0.6, -2.4, 1.6), (0, 0, 0.4), 110, 3.0, (1.0, 0.9, 0.8)); isik((-1.4, -1.8, 0.9), (0, 0, 0.4), 40, 2.0, (0.5, 0.65, 1.0))
     k, hd = kamera((0.05, -2.9, 1.0), (-0.1, 0, 0.45), 32, 8.0); yorunge(k, hd, 8, 0.06)
-elif SAHNE in ("p_perde", "p_hava_akim"):   # petek önü açık: sıcak hava yükselir / perde iner, dolaşım durur
+elif SAHNE in ("p_trv", "p_trv_takili"):   # termostatik vana kesiti: pirinç gövde, kaburgalı baş, körüklü dolgu, pim, yay, tapa ve yuva
+    dunya_rengi((0.03, 0.04, 0.08))
+    pir_s = malzeme("trv_pirinc_s", (0.88, 0.64, 0.28), metal=0.8, puruz=0.3, alfa=0.28)
+    pir = malzeme("trv_pirinc", (0.85, 0.6, 0.25), metal=0.9, puruz=0.3)
+    silindir("trv_kanal", (0, 0, 0), 0.034, 0.36, pir_s, "x")
+    for sx in (-0.19, 0.19): silindir(f"trv_somun{sx:+.2f}", (sx, 0, 0), 0.042, 0.04, pir, "x", 6)
+    silindir("trv_boyun", (0, 0, 0.065), 0.026, 0.07, pir_s)
+    silindir("trv_bag", (0, 0, 0.105), 0.034, 0.02, pir, kose=6)
+    bpy.ops.mesh.primitive_torus_add(major_radius=0.017, minor_radius=0.004, location=(0, 0, -0.004)); o = bpy.context.object; o.name = "trv_yuva"; o.data.materials.append(pir)
+    kutu("trv_bolme", (0.0, 0, -0.022), (0.006, 0.05, 0.03), pir)
+    bas_m = malzeme("trv_bas_m", (0.96, 0.96, 0.97), puruz=0.3, alfa=0.22)
+    silindir("trv_bas", (0, 0, 0.2), 0.05, 0.16, bas_m); silindir("trv_kapak", (0, 0, 0.285), 0.046, 0.012, bas_m)
+    for j in range(18):
+        a_ = 2 * math.pi * j / 18; kb = kutu(f"trv_kb{j}", (0.05 * math.cos(a_), 0.05 * math.sin(a_), 0.2), (0.007, 0.007, 0.15), bas_m, 0.002)
+    dl = malzeme("dolgu", (0.95, 0.75, 0.25), metal=0.4, puruz=0.35, isik=0.35, isik_renk=(1.0, 0.7, 0.2))
+    parcalar = [silindir("trv_dolgu", (0, 0, 0.205), 0.027, 0.07, dl)]
+    for j in range(7):
+        bpy.ops.mesh.primitive_torus_add(major_radius=0.029, minor_radius=0.005, location=(0, 0, 0.175 + j * 0.01)); o = bpy.context.object; o.data.materials.append(dl); parcalar.append(o)
+    bpy.ops.object.select_all(action="DESELECT")
+    for o in parcalar: o.select_set(True)
+    bpy.context.view_layer.objects.active = parcalar[0]; bpy.ops.object.join(); dolgu = bpy.context.object; dolgu.name = "trv_dolgu"
+    sc.cursor.location = (0, 0, 0.243); bpy.ops.object.origin_set(type="ORIGIN_CURSOR"); sc.cursor.location = (0, 0, 0)
+    takili = SAHNE == "p_trv_takili"
+    pim_m = isik_m("pim_kirmizi", (1.0, 0.15, 0.1), 2.5) if takili else celik
+    pim = silindir("trv_pim", (0, 0, 0.1), 0.006, 0.13, pim_m)
+    yay = boru("trv_yay", [(0.014 * math.cos(t_ * 0.5), 0.014 * math.sin(t_ * 0.5), 0.05 + t_ * 0.0012) for t_ in range(60)], 0.0022, celik)
+    tapa = silindir("trv_tapa", (0, 0, 0.032), 0.02, 0.01, lastik)
+    if takili:
+        bpy.ops.mesh.primitive_torus_add(major_radius=0.009, minor_radius=0.0035, location=(0, 0, 0.12)); o = bpy.context.object; o.name = "trv_pas"; o.data.materials.append(malzeme("pas_h", (0.5, 0.2, 0.06), puruz=0.9))
+        pim.location.z -= 0.024; tapa.location.z -= 0.024
+        akis("trv_su", [(-0.2, 0, 0.0), (-0.03, 0, 0.0)], 6, 0.01, sicak_m, 0.004)
+    else:
+        su = akis("trv_su", [(-0.2, 0, 0.0), (-0.01, 0, 0.0), (0.0, 0, -0.012), (0.01, 0, 0.0), (0.2, 0, 0.0)], 12, 0.01, sicak_m, 0.012)
+        if ANIM:
+            anahtar(dolgu, "scale", [(1, (1, 1, 1)), (int(ANIM * 0.3), (1, 1, 1)), (int(ANIM * 0.7), (1, 1, 1.35))])
+            for o_ in (pim, tapa):
+                z0_ = o_.location.z; anahtar(o_, "location", [(int(ANIM * 0.3), Vector((0, 0, z0_))), (int(ANIM * 0.7), Vector((0, 0, z0_ - 0.024)))])
+            for o in su: anahtar(o, "hide_render", [(1, False), (int(ANIM * 0.72), True)])
+    isiklar_detay(); k, hd = kamera((0.3, -0.62, 0.24), (0, 0, 0.1), 42, 6.0); yorunge(k, hd, 18, 0.1)
+elif SAHNE == "p_trv_dis":   # petek köşesinde termostatik vana, yakın
+    petek_oda(); petek_kur("pt", mod="soguk")
+    isik((0.6, -1.2, 0.8), (-0.3, 0, 0.2), 60, 1.2, (1.0, 0.9, 0.8)); isik((-1.0, -0.8, 0.5), (-0.3, 0, 0.2), 25, 1.2, (0.5, 0.65, 1.0))
+    k, hd = kamera((-0.08, -0.62, 0.36), (-0.3, 0, 0.2), 44, 6.0); yorunge(k, hd, 14, 0.1)
+elif SAHNE == "p_suzgec":   # kombi altı dönüş borusunda mıknatıslı süzgeç: parçacıklar mıknatısa yapışır
+    dunya_rengi((0.03, 0.04, 0.08))
+    boru("sz_boru", [(-0.4, 0, 0.0), (-0.06, 0, 0.0)], 0.018, celik); boru("sz_boru2", [(0.06, 0, 0.0), (0.4, 0, 0.0)], 0.018, celik)
+    silindir("sz_kap", (0, 0, 0.09), 0.055, 0.2, malzeme("sz_cam", (0.85, 0.88, 0.92), puruz=0.1, alfa=0.2))
+    silindir("sz_ust", (0, 0, 0.2), 0.058, 0.025, malzeme("sz_siyah", (0.08, 0.08, 0.09), puruz=0.4))
+    silindir("sz_alt", (0, 0, -0.012), 0.058, 0.02, malzeme("sz_siyah2", (0.08, 0.08, 0.09), puruz=0.4))
+    silindir("sz_miknatis", (0, 0, 0.1), 0.013, 0.17, malzeme("miknatis", (0.6, 0.62, 0.66), metal=0.9, puruz=0.25))
+    kp = malzeme("kara_parca", (0.05, 0.04, 0.035), puruz=0.9)
+    for i in range(140):
+        a_ = random.uniform(0, 6.28); r_ = random.uniform(0.014, 0.022); z_ = random.uniform(0.03, 0.17)
+        bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=random.uniform(0.002, 0.004), location=(r_ * math.cos(a_), r_ * math.sin(a_), z_)); o = bpy.context.object; o.data.materials.append(kp)
+        if ANIM and i % 3 == 0: anahtar(o, "location", [(1, Vector((random.uniform(-0.35, -0.1), 0, 0.0))), (int(ANIM * random.uniform(0.4, 0.95)), Vector(o.location))])
+    akis("sz_su", [(-0.4, 0, 0.0), (-0.04, 0, 0.0), (0, 0, 0.06), (0.04, 0, 0.0), (0.4, 0, 0.0)], 14, 0.008, isik_m("donus_su", (0.4, 0.65, 1.0), 4.0), 0.012)
+    isiklar_detay(); k, hd = kamera((0.25, -0.75, 0.25), (0, 0, 0.08), 40, 6.0); yorunge(k, hd, 16, 0.1)
+elif SAHNE == "p_biri_soguk":   # bütün petekler sıcak, biri buz gibi
+    petek_oda()
+    for i, md in enumerate(("sicak", "sicak", "soguk", "sicak")):
+        petek_kur(f"bs{i}", x0=-0.75 + i * 0.5, mod=md, n=7, W=0.05, H=0.5)
+    isik((0.8, -2.0, 1.3), (0, 0, 0.4), 90, 2.5, (1.0, 0.9, 0.8)); isik((-1.2, -1.5, 0.8), (0, 0, 0.4), 35, 2.0, (0.5, 0.65, 1.0))
+    k, hd = kamera((0.15, -2.1, 0.7), (0, 0, 0.38), 34, 8.0); yorunge(k, hd, 8, 0.08)
+elif SAHNE in ("p_perde", "p_hava_akim", "p_mobilya"):   # petek önü açık: sıcak hava yükselir / perde kapanır / kanepe önünü keser
+    petek_oda(); petek_kur("pp", mod="sicak")
+    kutu("pp_pencere", (0, 0.07, 1.25), (0.9, 0.02, 0.7), malzeme("cam_p", (0.55, 0.7, 0.9), puruz=0.05, isik=0.5, alfa=0.6))
+    for (x_, z_, w_, h_) in ((0, 1.61, 0.98, 0.04), (0, 0.89, 0.98, 0.04), (-0.47, 1.25, 0.04, 0.74), (0.47, 1.25, 0.04, 0.74), (0, 1.25, 0.025, 0.7)):
+        kutu(f"pp_cerceve{x_}{z_}", (x_, 0.05, z_), (w_, 0.05, h_), beyaz, 0.005)
+    kutu("pp_denizlik", (0, 0.0, 0.86), (1.1, 0.16, 0.03), beyaz, 0.006)
+    oklar = []
+    for i, xx in enumerate((-0.2, 0.0, 0.2)):
+        oklar += ok(f"sicak_hava{i}", (xx, -0.12, 0.78), (xx, -0.2, 1.1), 0.012, isik_m(f"shv{i}", (1.0, 0.5, 0.15), 3.5))
+        oklar += ok(f"serin_hava{i}", (xx, -0.6, 0.06), (xx, -0.18, 0.1), 0.01, isik_m(f"chv{i}", (0.3, 0.6, 1.0), 3.5))
+    if SAHNE == "p_perde":
+        silindir("korniz", (0, -0.24, 1.74), 0.012, 1.7, celik, "x")
+        kumas = malzeme("kumas", (0.62, 0.38, 0.3), puruz=0.95)
+        yarilar = []
+        for yan in (-1, 1):
+            bos = bpy.data.objects.new(f"perde_{yan}", None); sc.collection.objects.link(bos); yarilar.append(bos)
+            for j in range(10):
+                kv = kutu(f"perde_{yan}_{j}", (yan * (0.04 + j * 0.062), -0.24 + (0.012 if j % 2 else -0.012), 0.9), (0.075, 0.01, 1.66), kumas, 0.004)
+                kv.parent = bos
+                if j % 2: kv.scale.y = 1.0
+            for j in range(10): silindir(f"halka_{yan}_{j}", (yan * (0.04 + j * 0.066), -0.24, 1.74), 0.016, 0.006, celik, "y")
+        if ANIM:
+            for yan, bos in zip((-1, 1), yarilar):
+                anahtar(bos, "location", [(1, Vector((yan * 0.55, 0, 0))), (int(ANIM * 0.55), Vector((0, 0, 0)))])
+            for o in oklar:
+                if o.name.startswith("sicak_hava"): anahtar(o, "hide_render", [(1, False), (int(ANIM * 0.6), True)])
+    elif SAHNE == "p_mobilya":
+        kn = malzeme("kanepe", (0.32, 0.4, 0.5), puruz=0.9)
+        kutu("kn_taban", (0, -0.38, 0.2), (1.2, 0.55, 0.22), kn, 0.04); kutu("kn_sirt", (0, -0.16, 0.48), (1.2, 0.16, 0.42), kn, 0.05)
+        for sx in (-0.62, 0.62): kutu(f"kn_kol{sx}", (sx, -0.38, 0.36), (0.14, 0.55, 0.36), kn, 0.05)
+        for sx in (-0.28, 0.28): kutu(f"kn_minder{sx}", (sx, -0.42, 0.36), (0.54, 0.45, 0.11), kn, 0.04)
+        for sx in (-0.55, 0.55):
+            for sy in (-0.6, -0.18): silindir(f"kn_ayak{sx}{sy}", (sx, sy, 0.045), 0.02, 0.09, malzeme("ahsap", (0.35, 0.2, 0.1), puruz=0.6))
+        for o in oklar:
+            if o.name.startswith("serin_hava"): o.hide_render = True
+    isik((0.9, -1.6, 1.4), (0, 0, 0.5), 70, 1.8, (1.0, 0.9, 0.8)); isik((-1.0, -1.2, 0.7), (0, 0, 0.5), 25, 1.5, (0.5, 0.65, 1.0))
+    if SAHNE == "p_mobilya": k, hd = kamera((1.1, -2.3, 1.45), (0, -0.15, 0.45), 32, 6.0)
+    else: k, hd = kamera((0.7, -1.9, 0.9), (0, -0.1, 0.6), 34, 6.0)
+    yorunge(k, hd)
+elif SAHNE == "p_perde_eski":
     petek_oda(); petek_kur("pp", mod="sicak")
     kutu("pp_pencere", (0, 0.07, 1.25), (0.9, 0.02, 0.7), malzeme("cam_p", (0.55, 0.7, 0.9), puruz=0.05, isik=0.5, alfa=0.6))
     oklar = []
@@ -1083,12 +1198,19 @@ SERBEST.update({
     "p_ust_soguk": [("Soğuk", (0.0, -0.04, 0.62), (0.2, 0, 0.12)), ("Sıcak", (0.0, -0.04, 0.22), (0.2, 0, -0.1))],
     "p_alt_soguk": [("Sıcak", (0.0, -0.04, 0.62), (0.2, 0, 0.12)), ("Soğuk", (0.0, -0.04, 0.22), (0.2, 0, -0.1))],
     "p_hava": [("Hava", (0.1, -0.03, 0.63), (0.15, 0, 0.12)), ("Sıcak su", (-0.1, -0.03, 0.3), (-0.15, 0, -0.1))],
-    "p_tortu": [("Tortu", (0.1, -0.03, 0.16), (0.15, 0, -0.08)), ("Sıcak su", (-0.15, -0.03, 0.55), (-0.15, 0, 0.12))],
-    "p_trv": [("Dolgu", (0, 0, 0.2), (0.15, 0, 0.08)), ("Pim", (0, 0, 0.09), (0.15, 0, 0.0)), ("Sıcak su", (-0.15, 0, 0.0), (-0.05, 0, -0.1))],
+    "p_tortu": [("Tortu", (0.1, -0.03, 0.14), (0.15, 0, -0.08)), ("Sıcak su", (-0.15, -0.03, 0.55), (-0.15, 0, 0.12))],
+    "p_tortu_yakin": [("Pas parçaları", (-0.05, -0.025, 0.19), (-0.1, 0, 0.1)), ("Tortu", (0.12, -0.025, 0.135), (0.08, 0, -0.08))],
+    "p_hava_yakin": [("Sıkışan hava", (0.05, -0.02, 0.63), (0.1, 0, 0.1))],
+    "p_trv": [("Dolgu", (0, 0, 0.21), (0.15, 0, 0.08)), ("Pim", (0, 0, 0.09), (0.15, 0, 0.0)), ("Sıcak su", (-0.15, 0, 0.0), (-0.05, 0, -0.1))],
+    "p_trv_takili": [("Takılı pim", (0, 0, 0.09), (0.15, 0, 0.04)), ("Su geçemez", (-0.06, 0, 0.0), (-0.05, 0, -0.11))],
+    "p_trv_dis": [("Termostatik vana", (-0.305, -0.02, 0.24), (-0.08, 0, 0.12))],
+    "p_suzgec": [("Mıknatıslı süzgeç", (0, -0.05, 0.19), (0.14, 0, 0.08)), ("Yakalanan parçacıklar", (0.0, -0.02, 0.06), (0.15, 0, -0.08))],
+    "p_biri_soguk": [("Buz gibi", (0.25, -0.04, 0.62), (0, 0, 0.15))],
+    "p_mobilya": [("Kanepe önünü kapatıyor", (0, -0.4, 0.5), (0.3, 0, 0.2))],
     "p_denge": [("Pompaya yakın", (-0.75, -0.04, 0.5), (0, 0, 0.3)), ("Uzak", (1.05, -0.04, 0.5), (0, 0, 0.3))],
-    "p_denge2": [("Dengeli", (0.15, -0.04, 0.5), (0, 0, 0.3))],
+    "p_denge2": [("Dengeli", (-0.15, -0.04, 0.55), (0, 0, 0.25))],
     "p_hava_akim": [("Isınan hava", (0.0, -0.18, 1.0), (0.25, 0, 0.1)), ("Serin hava", (0.2, -0.4, 0.08), (0.2, 0, 0.12))],
-    "p_perde": [("Perde", (0.3, -0.21, 0.9), (0.25, 0, 0.1))],
+    "p_perde": [("Perde", (0.45, -0.25, 1.2), (0.25, 0, 0.1))],
     "p_vida": [("Hava alma vidası", (0.283, 0, 0.685), (0.1, 0, 0.12)), ("Ayar vanası", (0.305, 0, 0.17), (0.1, 0, -0.12)), ("Termostatik vana", (-0.305, 0, 0.21), (-0.1, 0, 0.12))],
     "dort_petek": [("Üstü soğuk", (-0.9, -0.04, 0.72), (0, 0, 0.15)), ("Altı soğuk", (-0.3, -0.04, 0.72), (0, 0, 0.15)), ("Buz gibi", (0.3, -0.04, 0.72), (0, 0, 0.15)), ("Ilık", (0.9, -0.04, 0.72), (0, 0, 0.15))],
 })

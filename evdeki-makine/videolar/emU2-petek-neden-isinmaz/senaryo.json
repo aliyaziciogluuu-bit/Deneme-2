@@ -13,11 +13,10 @@
  "kapak": {
   "gorsel": "kapak_ust",
   "buyuk": [
-   "PETEK",
-   "NEDEN",
-   "ISINMAZ?"
+   "ÜSTÜ BUZ",
+   "ALTI SICAK?"
   ],
-  "kucuk": "Soğuk yer ipucu verir",
+  "kucuk": "Neden?",
   "konum": "sag"
  },
  "kapak_alternatifler": [
@@ -119,6 +118,12 @@
        "sure": 0.3
       }
      ]
+    },
+    {
+     "yazi": "Üstü soğuksa, çoğu zaman içeride hava sıkışmıştır.",
+     "dayanak": "'The most likely explanation ... bubbles of air trapped inside your radiator.' (07 B1) — 'cold at the top' belirtisi",
+     "sahne": "p_hava klibi: üstte hava kabarcıkları",
+     "sfx": []
     },
     {
      "yazi": "Ama önce, sağlam bir petek nasıl ısınır, ona bakalım.",
@@ -469,7 +474,7 @@
      "sfx": []
     },
     {
-     "yazi": "Uzaktakiler ise az su alıp ılık kalabilir.",
+     "yazi": "Uzaktakiler az su alıp ılık kalabilir.",
      "dayanak": "'at the expense of other circuits that will have underflows' (04 D2); D6 | bilgi kontrol tur 1 düzeltmesi",
      "sahne": "p_denge: uzak petek ince akış",
      "sfx": []
