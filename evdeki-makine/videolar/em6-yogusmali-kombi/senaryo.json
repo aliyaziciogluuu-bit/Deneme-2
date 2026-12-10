@@ -11,7 +11,7 @@
  "beyan": "Kesit görselleri 3D olarak hazırlanmıştır; seslendirme yapay zekâ ile yapılmıştır. Çizimler ölçekli değildir, parçalar okunurluk için büyük gösterilmiştir.",
  "tur": "kisa",
  "uslup": "Curious, warm young male narrator, native Istanbul Turkish, revealing a surprising little secret to a friend, quick natural pace (about 2.6 words per second), a tiny suspense pause before the reveal in the first two lines, confident and friendly, not shouting.",
- "bitis_sn": 1.2,
+ "bitis_sn": 0.6,
  "atempo": 1.1,
  "iskelet": "d — karşılaştırma (em5: a süreç, em4: b neden bozulur). Kanca: cevabın yarısı 'kaçan ısının bir kısmını geri alır' → klasikte ısı atık gazla gider → yoğuşmalıda ek eşanjör → buhar yoğuşur, ısı suya → su borudan akar → serin dönüş daha iyi → kışın boru donarsa durabilir + servis → soru.",
  "baslik": "Kombinin Borusundan Neden Su Akıyor? 💧",
@@ -62,7 +62,7 @@
    "ad": "Farkı",
    "cumleler": [
     {
-     "yazi": "Burada atık gaz, dönen serin suyu ısıtan bir eşanjörden geçer.",
+     "yazi": "Yoğuşmalı kombide ise atık gaz, dönen serin suyu ısıtan bir eşanjörden geçer.",
      "dayanak": "'the flue gases pass out through a heat exchanger that warms the cold water returning from the radiators' (01 A12)",
      "sahne": "kp_esanjor x-ray; u6",
      "sfx": [
@@ -86,19 +86,6 @@
        "sure": 0.5
       }
      ]
-    },
-    {
-     "yazi": "Oluşan su, ince bir borudan akıp gider.",
-     "dayanak": "'Condensing the flue gases produces moisture, which usually drains away harmlessly through a thin pipe.' (01 A13)",
-     "sahne": "u6: Tahliye borusu etiketi",
-     "sfx": [
-      {
-       "ad": "freesound/plop.mp3",
-       "t": 0.4,
-       "db": -15,
-       "sure": 0.5
-      }
-     ]
     }
    ]
   },
@@ -106,7 +93,7 @@
    "ad": "Dikkat ve kapanış",
    "cumleler": [
     {
-     "yazi": "Soğukta bu boru donarsa, kombi durabilir. Sebebini yetkili servis bulur.",
+     "yazi": "Soğukta bu suyun borusu donarsa, kombi durabilir. Sebebini yetkili servis bulur.",
      "dayanak": "'In cold weather, however, the moisture can freeze inside the pipe and cause the entire boiler to shut down' (01 A13); 'A frozen condensate drain can cause boiler lockout' (10 J3); tamir tarifi yok",
      "sahne": "u6b: dışarıda donmuş boru; k6",
      "sfx": [
