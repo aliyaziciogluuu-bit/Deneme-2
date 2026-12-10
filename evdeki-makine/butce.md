@@ -15,3 +15,4 @@ Her harcamadan önce maliyet söylenir ve açık "evet/başla" alınır.
 | 7 Ara | em4 kombi basıncı seslendirme (Gemini TTS, Puck) | ≈0,03–0,1 (tahmin) | kanal sahibi "Evet seslendirmeye başla" |
 | 8 Ara | emU1 kombi uzun video seslendirme (Gemini TTS, Puck, 74 cümle) | ≈0,3–0,6 (tahmin) | kanal sahibi: harcamalar sorulmadan (sınır uzun video ≈15 $) |
 | 9 Ara | em5 alev sönerse + em6 yoğuşmalı kombi seslendirme (Gemini TTS, Puck; em6 1. cümle 2 yeniden okuma) | ≈0,05–0,2 (tahmin) | kanal sahibi "Tamam başla"; sınır Shorts ≈5 $ |
+| 10 Ara | emU2 petek uzun video seslendirme (Gemini TTS, Puck, 69 cümle) | ≈0,3–0,6 (tahmin) | kanal sahibi: harcamalar sorulmadan (sınır uzun video ≈15 $) |
