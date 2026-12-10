@@ -1,0 +1,6 @@
+000 fark=0 | Yıl doksan dört; elimde cep telefonu var ama kimseyi arayamıyorum. || Yıl 94, elimde cep telefonu var ama kimseyi arayamıyorum.
+001 fark=0 | Çünkü ülkede yeni cep telefonu şebekesi bu yıl açıldı. || Çünkü ülkede yeni cep telefonu şebekesi bu yıl açıldı.
+002 fark=0 | Bu yüzden henüz her yerde çekmiyor. || Bu yüzden henüz her yerde çekmiyor.
+003 fark=1 | Çeken yeri bulmak için balkona çıkıp telefonu havaya kaldırıyorum. || Çeken yeri bulmak için balkona çıkıp telefona havaya kaldırıyorum. || large-v3: Çeken yeri bulmak için balkona çıkıp telefonu havaya kaldırıyorum.
+004 fark=1 | Telefon elimde tuğla gibi ağır; pil de beni üzüyor. || Telefon elimde tuğla gibi ağar, pil de beni üzüyor. || large-v3: Telefon elimde tuğla gibi ağır, pil de beni üzüyor.
+005 fark=0 | Sonunda bağlandım; annem açtı ve 'evin telefonundan ara' dedi. || Sonunda bağlandım, annem açtı ve evin telefonundan ara dedi.
