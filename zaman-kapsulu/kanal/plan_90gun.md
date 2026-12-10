@@ -31,3 +31,6 @@ Plan belgesi: https://claude.ai/artifact/HUNXTGHGrPD8vUMqUFv2Ng (Zaman Kapsülü
 | Pzt 14 Ara | ZK1 6 sıfır | a |
 | Çar 16 Ara | ZK6 çevirmeli telefon (Kapsül 1994'te #1) | f |
 | Cum 18 Ara | ZK7 — üretilecek (f: tüplü TV ya da kaset nasıl çalışırdı) | f/c |
+
+## Değişiklik (10.12.2026 22:00, bütçe dağılımı onayı)
+3 Shorts/hafta → **haftada 1 Shorts** (bütçe payı ~%15). Planlı stok: ZK5 11 Ara, ZK1 14, ZK6 16, ZK7 18, ZK8 21, ZK9 23 Ara. Sonraki üretim ZK10 → ~30 Ara (Çar) ya da kanal sahibinin seçtiği gün. 15.01.2027'de yeniden değerlendirme; Seedance deneyi olumluysa tempo artabilir.
