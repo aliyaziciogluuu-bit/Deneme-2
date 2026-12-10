@@ -3,6 +3,6 @@
 002 fark=2 | Köpekte ağır temas, dilde doku ölümüne yol açabilir. || Köpek de ağır temas, dilde doku ölümüne yol açabilir. || large-v3: Köpekte ağır temas dilde doku ölümüne yol açabilir.
 003 fark=0 | Çünkü tehdit edilen tırtıl, sivri tüylerini havaya savurur. || Çünkü tehdit edilen tırtıl, sivri tüylerini havaya savurur.
 004 fark=0 | Kesenin yakınındaysan, dokunmasan bile tüyler havayla ulaşabilir. || Kesenin yakınındaysan, dokunmasan bile tüyler hava ile ulaşabilir.
-005 fark=1 | Göze tüy kaçtıysa vakit kaybetmeden hekime başvur. || Göze tüyü kaçtıysa vakit kaybetmeden hekime başvur.
+005 fark=1 | Göze tüy kaçtıysa vakit kaybetmeden hekime başvur. || Göze tüy kaçtıysa vakit kaybetmeden hekime başvurun. || large-v3: Göze tüy kaçtıysa vakit kaybetmeden hekime başvur.
 006 fark=0 | Köpek tırtılla temas ettiyse gecikmeden veteriner hekime götür. || Köpek tırtıl ile temas ettiyse gecikmeden veteriner hekime götür.
 007 fark=0 | Karamel artık çam altında koklamıyor; çünkü… || Karamel artık çam altında koklamıyor. Çünkü...
