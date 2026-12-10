@@ -47,3 +47,13 @@ Petek havası alma, basınç doldurma, vana sökme, güç yıkama, inhibitör ek
 ## 7. Şüphe ve izin isteği
 - Şüphe: Kaynak tabanı ansiklopedi düzeyinde; en çarpıcı belirti ("alt soğuk, tortu") doğrudan kaynaksız. Bu belirtiyi videonun kalbi yaparsan bilgi kontrolü RET verebilir.
 - Patrondan izin istenen alan adları: screwfix.com ve homebuilding.co.uk (403, proxy reddi). Üretici/enerji kurumu sayfaları için (ör. gov.uk, energysavingtrust.org.uk, energy.gov, carbontrust.com) alan adı izni verilirse tortu, dengeleme ve termostatik vana için birincil kaynak aranır.
+
+## Tur 3 (10 Ara) — üretici yardım sayfaları eklendi (07_uretici_petek_soguk.md)
+Kanal sahibi ek siteleri izinli listeye ekledi ve "kaynakları onaylıyorum" dedi. Artık KAYNAKLI:
+- **Alt soğuk, üst sıcak → tortu/çamur/pas birikimi** (B2, B3, B6, B7, B8; çekince: "most likely", "suggests" → videoda "çoğu zaman", "olabilir").
+- **Tek petek soğuk → hava ya da takılı vana** (B4, B9); termostatik vana pimi zamanla takılabilir, özellikle uzun süre kullanılmayınca (B5, B10).
+- **Bazı petekler diğerlerinden sıcak → dengeleme sorunu** (B12, B14, B15); dengeleme ile hava almak farklı işlerdir (B16). Lockshield vanası akışı ayarlar (B17).
+- **Hava yüksek noktalarda toplanır, sıcak su dağılımını bozar** (B11).
+- **Kombi çalışıyorsa sıradaki kontrol basınç** (B13; bar değeri videoya GİRMEZ).
+- Termostatik vananın başı oda sıcaklığıyla genleşir (B18).
+GÜVENLİK: üretici sayfalarındaki hava alma, sökme, pim yağlama, power flush, basınç artırma ADIMLARI videoya GİRMEZ; yalnız "sebebini yetkili servis bulur / kılavuza bak". Marka adı görünmez.
