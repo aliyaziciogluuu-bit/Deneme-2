@@ -1,0 +1,655 @@
+{
+ "muzik": "lyria_merak",
+ "muzik_db": -12,
+ "ses_adi": "Puck",
+ "seri": "evdekimakine",
+ "imza": "⚙️ EVDEKİ MAKİNE\nEvindeki aletin içini gör: nasıl çalışır, neden bozulur, nasıl tasarruf edilir. Yeni makineleri kaçırmamak için abone ol.",
+ "beyan": "Kesit görselleri 3D olarak hazırlanmıştır; seslendirme yapay zekâ ile yapılmıştır. Çizimler ölçekli değildir, parçalar okunurluk için büyük gösterilmiştir.",
+ "uslup": "Curious, warm young male narrator, native Istanbul Turkish, explaining calmly to a friend while showing the inside of a machine, natural pace (about 2.5 words per second), clear articulation",
+ "bitis_sn": 1.2,
+ "dikey": false,
+ "glitch": false,
+ "baslik": "Petek Neden Isınmaz? Soğuk Yer Nedeni Söylüyor 🔥",
+ "kapak": {
+  "gorsel": "p_ust_soguk",
+  "buyuk": [
+   "PETEK",
+   "NEDEN",
+   "ISINMAZ?"
+  ],
+  "kucuk": "Soğuk yer nedeni söyler",
+  "konum": "sag"
+ },
+ "kapak_alternatifler": [
+  {
+   "buyuk": [
+    "ÜSTÜ",
+    "SOĞUK?"
+   ],
+   "kucuk": "Petekte hava"
+  },
+  {
+   "buyuk": [
+    "ALTI",
+    "SOĞUK?"
+   ],
+   "kucuk": "Petekte tortu"
+  }
+ ],
+ "iskelet": "b — neden bozulur (uzun video; emU1 a süreç). Şaşırtan açılış (üstü buz gibi), tezat ilk cümle, dört belirti × neden (hava, tortu, takılı vana, dengeleme) + hepsi soğuk (kombi/basınç), her bölümde tamir tarifi yok → yetkili servis. Merak testi: 2/2/1/2/2 = 9.",
+ "aciklama": "Petek neden ısınmaz? Peteğin hangi tarafının soğuk kaldığı, nedeni hakkında çok şey söyler. 🔥\nÖnceki video: Kombi Nasıl Çalışır? Suyun Yolunu 3D Kesitle İzledik\n\nBu videoda peteğin içini kesitle açıyoruz: üstü soğuksa hava, altı soğuksa tortu, tek petek soğuksa takılı termostatik vana, uzaktaki petekler ılıksa dengeleme sorunu olabilir; petek sıcak ama oda soğuksa önü kapanmış olabilir. Hepsi soğuksa önce kombiye ve basınç göstergesine bakılır. Başka nedenler de olabilir.\n\nPeteği, vanayı ya da kombiyi kendin sökme; hava alma, dengeleme ve temizlik için cihazının kılavuzuna bak ya da yetkili servise danış.\nKarbonmonoksit renksiz ve kokusuzdur: evde dedektör bulundur, kombine düzenli yetkili servis bakımı yaptır. Şüphede cihazı kullanma, dışarı çık, yardım iste.\n\nSıradaki hangi aletin içini kesitle gösterelim? Yorumlara yaz 👇\n",
+ "sabit_yorum": "Senin evinde en çok hangi petek soğuk kalıyor? 👇",
+ "etiketler": [
+  "petek neden ısınmaz",
+  "petek üstü soğuk",
+  "petek altı soğuk",
+  "petek ısınmıyor",
+  "termostatik vana",
+  "petek dengeleme",
+  "kombi petek",
+  "evdeki makine",
+  "nasıl çalışır"
+ ],
+ "kaynak_klasoru": "kaynaklar",
+ "kaynaklar": [
+  "Wikipedia, \"Radiator (heating)\": https://en.wikipedia.org/wiki/Radiator_(heating)",
+  "Vikipedi, \"Kalorifer\": https://tr.wikipedia.org/wiki/Kalorifer",
+  "Wikipedia, \"Automatic bleeding valve\": https://en.wikipedia.org/wiki/Automatic_bleeding_valve",
+  "Wikipedia, \"Bleed screw\": https://en.wikipedia.org/wiki/Bleed_screw",
+  "Wikipedia, \"Hydronics\": https://en.wikipedia.org/wiki/Hydronics",
+  "Wikipedia, \"Hydronic balancing\": https://en.wikipedia.org/wiki/Hydronic_balancing",
+  "Wikipedia, \"Thermostatic radiator valve\": https://en.wikipedia.org/wiki/Thermostatic_radiator_valve",
+  "Wikipedia, \"Corrosion inhibitor\": https://en.wikipedia.org/wiki/Corrosion_inhibitor",
+  "Wikipedia, \"Circulator pump\": https://en.wikipedia.org/wiki/Circulator_pump",
+  "Chris Woodford, \"Gas central heating boilers and furnaces - How do they work?\", Explain that Stuff: https://www.explainthatstuff.com/gasboilers.html",
+  "Kombi üreticilerinin kullanıcı yardım sayfaları (petek soğuk kalma nedenleri, dengeleme, radyatör vanaları)",
+  "Carbon monoxide poisoning (NHS): https://www.nhs.uk/conditions/carbon-monoxide-poisoning/"
+ ],
+ "sahneler": [
+  {
+   "ad": "Giriş",
+   "cumleler": [
+    {
+     "yazi": "Peteğin üstü buz gibi, altı sıcak.",
+     "dayanak": "şaşırtan açılış (kural 16e); 07 B1, 02 B1",
+     "sahne": "p_ust_soguk: ısı haritası, üstte mavi altta turuncu",
+     "sfx": [
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 0.0,
+       "db": -15,
+       "sure": 0.7
+      }
+     ]
+    },
+    {
+     "yazi": "Sorun çoğu zaman kombide değil, peteğin içindedir.",
+     "dayanak": "tezat (16f); 07 B1/B2/B9 (çekince 'çoğu zaman')",
+     "sahne": "kamera petek içine dalar (kesit geçişi)",
+     "sfx": [
+      {
+       "ad": "freesound/gerilim.mp3",
+       "t": 0.2,
+       "db": -15,
+       "sure": 1.2
+      }
+     ]
+    },
+    {
+     "yazi": "Elini peteğe koy. Soğuk kalan yer, sana nedeni söyler.",
+     "dayanak": "07 B1, B2, B4, B12 (belirti → olası neden)",
+     "sahne": "el silueti petekte, ısı haritası",
+     "sfx": []
+    },
+    {
+     "yazi": "Bugün soğuk kalan petekleri tek tek kesitle açıyoruz.",
+     "dayanak": "bölüm vaadi",
+     "sahne": "petekler yan yana: üst, alt, tek, uzak soğuk",
+     "sfx": [
+      {
+       "ad": "freesound/klik.mp3",
+       "t": 0.4,
+       "db": -14,
+       "sure": 0.3
+      }
+     ]
+    },
+    {
+     "yazi": "Ama önce, sağlam bir petek nasıl ısınır, ona bakalım.",
+     "dayanak": "geçiş",
+     "sahne": "k2: kombi → petek",
+     "sfx": []
+    }
+   ]
+  },
+  {
+   "ad": "Petek nasıl ısınır?",
+   "cumleler": [
+    {
+     "yazi": "Kombide ısınan su, pompayla borulardan peteklere gider.",
+     "dayanak": "'An electric pump pushes the heated water through the system.' (em4 01 A3); 06 F1, F2",
+     "sahne": "k2 akış okları",
+     "sfx": [
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 0.3,
+       "db": -15,
+       "sure": 0.5
+      }
+     ]
+    },
+    {
+     "yazi": "Petek aslında içi su dolu, kapalı bir metal kutudur.",
+     "dayanak": "'a sealed hollow metal container filled with hot water' (01 A1)",
+     "sahne": "p_kesit: petek kesiti, içi su",
+     "sfx": []
+    },
+    {
+     "yazi": "Sıcak su bir uçtan girer, ısısını metale ve odaya verir.",
+     "dayanak": "01 A1, A2, A4 ('sıcak sudan aldığı ısıyı ortama iletir')",
+     "sahne": "u3 klibi: sıcak su girer",
+     "sfx": []
+    },
+    {
+     "yazi": "Isısını veren su soğur, aşağı çöker ve öbür uçtan çıkar.",
+     "dayanak": "'As it gives out heat, the hot water cools and sinks to the bottom' (01 A1)",
+     "sahne": "u3: serinleyen su çıkar",
+     "sfx": []
+    },
+    {
+     "yazi": "Petek, odayı çoğunlukla ısınan havayı dolaştırarak ısıtır.",
+     "dayanak": "'such devices tend to transfer heat mainly by convection' (01 radiator_tam); 'ısı transferini konveksiyon yolu ile' (01 A4)",
+     "sahne": "p_hava_akim: petek üstünden yükselen sıcak hava okları",
+     "sfx": []
+    },
+    {
+     "yazi": "Isınan hava yükselir, serin hava alttan peteğe gelir.",
+     "dayanak": "konveksiyon döngüsü (01 radiator_tam 'air movement'; A3)",
+     "sahne": "p_hava_akim klibi",
+     "sfx": []
+    },
+    {
+     "yazi": "Sağlam bir petekte bu akış bütün dilimlere yayılır.",
+     "dayanak": "07 B11 ('correct distribution of heating water'); 04 D5",
+     "sahne": "p_saglam: bütün dilimler turuncu",
+     "sfx": []
+    },
+    {
+     "yazi": "Peki bu akış nerede bozulur?",
+     "dayanak": "ara kanca",
+     "sahne": "p_ust_soguk yakın",
+     "sfx": [
+      {
+       "ad": "freesound/gerilim.mp3",
+       "t": 0.1,
+       "db": -15,
+       "sure": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Üstü soğuk: hava",
+   "cumleler": [
+    {
+     "yazi": "İlk belirti: peteğin üstü soğuk, altı sıcak.",
+     "dayanak": "07 B1",
+     "sahne": "p_ust_soguk: üst mavi",
+     "sfx": [
+      {
+       "ad": "freesound/klik.mp3",
+       "t": 0.3,
+       "db": -14,
+       "sure": 0.3
+      }
+     ]
+    },
+    {
+     "yazi": "En olası neden, peteğin içinde sıkışan havadır.",
+     "dayanak": "'The most likely explanation ... bubbles of air trapped inside your radiator.' (07 B1)",
+     "sahne": "p_hava: üstte hava kabarcıkları",
+     "sfx": []
+    },
+    {
+     "yazi": "Hava sudan hafiftir, peteğin en üstünde toplanır.",
+     "dayanak": "'Air in the system tends to gather at higher points' (07 B11)",
+     "sahne": "p_hava klibi: kabarcıklar yükselir",
+     "sfx": [
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 0.4,
+       "db": -15,
+       "sure": 0.5
+      }
+     ]
+    },
+    {
+     "yazi": "Orada sıcak su dolaşamaz, peteğin üst kısmı ısınmaz.",
+     "dayanak": "'no hot water circulates in the upper part' (02 B1)",
+     "sahne": "p_hava: üst soğuk",
+     "sfx": []
+    },
+    {
+     "yazi": "Kapalı bir tesisatta havanın kendiliğinden çıkacak yeri yoktur.",
+     "dayanak": "'In a closed heating system though, it has no other means of escape and builds up.' (02 B1)",
+     "sahne": "k2 kapalı devre",
+     "sfx": []
+    },
+    {
+     "yazi": "Hava, tesisatta şırıltı gibi rahatsız edici sesler de çıkarabilir.",
+     "dayanak": "'Air causes irritating system noises' (02 B4)",
+     "sahne": "p_hava yakın",
+     "sfx": [
+      {
+       "ad": "freesound/damla.mp3",
+       "t": 0.5,
+       "db": -16,
+       "sure": 0.5
+      }
+     ]
+    },
+    {
+     "yazi": "Peteklerde bu havayı almak için küçük bir vida bulunur.",
+     "dayanak": "'the bleed screw can be opened ... to allow unwanted air to escape' (02 B2) — adım YOK",
+     "sahne": "p_vida: hava alma vidası etiketi",
+     "sfx": []
+    },
+    {
+     "yazi": "Nasıl yapılacağını cihazının kılavuzu ya da yetkili servis söyler.",
+     "dayanak": "tesisat kırmızı çizgisi: tarif yok",
+     "sahne": "k6",
+     "sfx": []
+    },
+    {
+     "yazi": "Hava sık sık birikiyorsa, bu başka bir sorunun işareti olabilir.",
+     "dayanak": "'need to bleed your radiators more often, then you may have sludge' (07 B6, çekinceli)",
+     "sahne": "p_alt_soguk geçişi",
+     "sfx": []
+    }
+   ]
+  },
+  {
+   "ad": "Altı soğuk: tortu",
+   "cumleler": [
+    {
+     "yazi": "İkinci belirti tam tersi: üstü sıcak, altı soğuk.",
+     "dayanak": "07 B2",
+     "sahne": "p_alt_soguk: alt mavi",
+     "sfx": [
+      {
+       "ad": "freesound/klik.mp3",
+       "t": 0.3,
+       "db": -14,
+       "sure": 0.3
+      }
+     ]
+    },
+    {
+     "yazi": "Bu çoğu zaman, peteğin dibinde biriken tortuyu gösterir.",
+     "dayanak": "'most likely residue build-up inside the radiator – usually sludge' (07 B2)",
+     "sahne": "p_tortu: dipte koyu çamur",
+     "sfx": []
+    },
+    {
+     "yazi": "Borular ve petekler yıllar içinde içeriden paslanır.",
+     "dayanak": "'Pipe metal degrades over the years and could start to send rust flakes through the system' (07 B3); 03 C2",
+     "sahne": "p_tortu yakın: pas pulları",
+     "sfx": []
+    },
+    {
+     "yazi": "Kopan pas parçaları suyla dolaşır ve peteğin dibine çöker.",
+     "dayanak": "'where it gathers in layers of gunk – at the bottom of the radiator' (07 B3); 03 C2",
+     "sahne": "p_tortu klibi: parçacıklar çöker",
+     "sfx": [
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 0.3,
+       "db": -15,
+       "sure": 0.5
+      }
+     ]
+    },
+    {
+     "yazi": "Sıcak su peteğe girer, ama ortada takılıp aşağı inemez.",
+     "dayanak": "'hot water is able to flow into the radiator but is getting stuck somewhere in the middle' (07 B8)",
+     "sahne": "p_tortu: akış okları ortada durur",
+     "sfx": []
+    },
+    {
+     "yazi": "Tortu, ısının geçişini azaltır ve akışı kısabilir.",
+     "dayanak": "'reducing heat transfer or restricting flow' (03 C1); 07 B7",
+     "sahne": "p_tortu",
+     "sfx": []
+    },
+    {
+     "yazi": "Kapalı tesisata sık sık taze su eklemek, paslanmayı artırabilir.",
+     "dayanak": "'Frequent additions of fresh water can introduce oxygen' (03 C5); oksijen paslanma (03 C2)",
+     "sahne": "k7 gösterge",
+     "sfx": []
+    },
+    {
+     "yazi": "Bu yüzden suya pası azaltan koruyucu bir katkı eklenebilir.",
+     "dayanak": "'Corrosion inhibitors may be added to reduce corrosion' (03 C3, C4)",
+     "sahne": "p_tortu → temiz su",
+     "sfx": []
+    },
+    {
+     "yazi": "Bazı tesisatlarda bu parçaları yakalayan mıknatıslı bir süzgeç de bulunur.",
+     "dayanak": "'A magnetic filter captures these particles' (07 baxi, tam metin)",
+     "sahne": "p_tortu: süzgeç",
+     "sfx": []
+    },
+    {
+     "yazi": "Tesisatın temizlenmesine yetkili servis karar verir.",
+     "dayanak": "07 B3 (temizlik gerekliliği), tarif yok — servis",
+     "sahne": "k6",
+     "sfx": [
+      {
+       "ad": "freesound/hata.mp3",
+       "t": 0.8,
+       "db": -16,
+       "sure": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Tek petek soğuk: vana",
+   "cumleler": [
+    {
+     "yazi": "Üçüncü belirti: bütün petekler ısınıyor, biri buz gibi.",
+     "dayanak": "07 B4, B9",
+     "sahne": "dört petek: biri mavi",
+     "sfx": [
+      {
+       "ad": "freesound/klik.mp3",
+       "t": 0.3,
+       "db": -14,
+       "sure": 0.3
+      }
+     ]
+    },
+    {
+     "yazi": "Bunun iki olası nedeni var: hava ya da takılı bir vana.",
+     "dayanak": "'either there is air in the system or there is a stuck valve' (07 B9)",
+     "sahne": "p_vana genel",
+     "sfx": []
+    },
+    {
+     "yazi": "Peteğin yanındaki termostatik vana, odanın sıcaklığına göre suyu ayarlar.",
+     "dayanak": "'control the temperature of a room by changing the flow of hot water' (05 E1)",
+     "sahne": "u7: Termostatik vana",
+     "sfx": []
+    },
+    {
+     "yazi": "Vananın başında, ısınınca genleşen bir dolgu vardır.",
+     "dayanak": "'contains a plug, typically made of wax ... which expands or contracts' (05 E2); 07 B18",
+     "sahne": "p_trv kesit: dolgu genleşir",
+     "sfx": []
+    },
+    {
+     "yazi": "Oda ısınınca dolgu genleşir, bir pimi iter ve vana kapanır.",
+     "dayanak": "'the wax motor depresses the protruding pin, closing the valve' (05 E3)",
+     "sahne": "p_trv klibi: pim iner",
+     "sfx": [
+      {
+       "ad": "freesound/klik.mp3",
+       "t": 0.5,
+       "db": -14,
+       "sure": 0.3
+      }
+     ]
+    },
+    {
+     "yazi": "Oda soğuyunca pim geri çıkar, sıcak su yeniden girer.",
+     "dayanak": "05 E2 (contracts → valve opens)",
+     "sahne": "p_trv: pim çıkar, su akar",
+     "sfx": []
+    },
+    {
+     "yazi": "Ama bu pim zamanla takılıp kalabilir.",
+     "dayanak": "'it can seize and get stuck' (07 B10)",
+     "sahne": "p_trv: pim aşağıda kalır",
+     "sfx": []
+    },
+    {
+     "yazi": "Özellikle petek uzun süre kullanılmadıysa bu daha sık olur.",
+     "dayanak": "'particularly if the radiator’s not been in use for a while' (07 B5)",
+     "sahne": "takvim/yaz geçişi yok → p_trv yakın",
+     "sfx": []
+    },
+    {
+     "yazi": "Pim kapalı kalırsa sıcak su peteğe giremez.",
+     "dayanak": "'it cannot open to allow the hot water in' (07 B10)",
+     "sahne": "p_trv: su girişte durur",
+     "sfx": []
+    },
+    {
+     "yazi": "Vanayı zorlamak yerine yetkili servise danışmak daha güvenlidir.",
+     "dayanak": "07 (excessive force may damage) — tarif yok",
+     "sahne": "k6",
+     "sfx": []
+    }
+   ]
+  },
+  {
+   "ad": "Bazıları sıcak, bazıları soğuk: dengeleme",
+   "cumleler": [
+    {
+     "yazi": "Dördüncü belirti: bazı petekler kaynar, bazıları hep ılık kalır.",
+     "dayanak": "'some radiators in your property are warmer than others' (07 B15)",
+     "sahne": "dört petek: sıcaklık farkı",
+     "sfx": [
+      {
+       "ad": "freesound/klik.mp3",
+       "t": 0.3,
+       "db": -14,
+       "sure": 0.3
+      }
+     ]
+    },
+    {
+     "yazi": "Su, en kolay yolu seçer.",
+     "dayanak": "basitleştirme: D2/D3 (favored circuits)",
+     "sahne": "k2: su kısa yoldan döner",
+     "sfx": []
+    },
+    {
+     "yazi": "Pompaya yakın petekler, gerekenden fazla su alabilir.",
+     "dayanak": "'Some circuits (typically those closest to the pump) will be favored by higher than required flows' (04 D2)",
+     "sahne": "p_denge klibi: yakın petek kalın akış",
+     "sfx": []
+    },
+    {
+     "yazi": "Uzaktakiler ise yeterli su alamaz ve ılık kalır.",
+     "dayanak": "'at the expense of other circuits that will have underflows' (04 D2); D6",
+     "sahne": "p_denge: uzak petek ince akış",
+     "sfx": []
+    },
+    {
+     "yazi": "Buna dengeleme sorunu denir.",
+     "dayanak": "'Cold radiators downstairs can demonstrate a balancing issue.' (07 B12); 04 D1",
+     "sahne": "p_denge etiket",
+     "sfx": []
+    },
+    {
+     "yazi": "Dengelemede sıcak peteklere giden su biraz kısılır.",
+     "dayanak": "'Balancing limits the flow in favoured circuits, forcing water through unfavored circuits.' (04 D3); 07 B14",
+     "sahne": "p_denge klibi: akış eşitlenir",
+     "sfx": []
+    },
+    {
+     "yazi": "Böylece su, uzaktaki peteklere de ulaşır.",
+     "dayanak": "04 D3, D5 ('every radiator gets just enough hot water')",
+     "sahne": "p_denge: hepsi turuncu",
+     "sfx": []
+    },
+    {
+     "yazi": "Bunun için peteğin öbür ucunda, ayar vanası denen küçük bir vana bulunur.",
+     "dayanak": "'This is known as the lockshield valve' (07 B17)",
+     "sahne": "p_vida/ayar vanası etiketi",
+     "sfx": []
+    },
+    {
+     "yazi": "Dengeleme, hava almaktan farklı bir iştir.",
+     "dayanak": "'balancing and bleeding radiators are different processes' (07 B16)",
+     "sahne": "p_denge",
+     "sfx": []
+    },
+    {
+     "yazi": "Tesisatın dengelenmesini yetkili servis yapar.",
+     "dayanak": "04 D7 ('installer ... properly testing'); tarif yok",
+     "sahne": "k6",
+     "sfx": []
+    }
+   ]
+  },
+  {
+   "ad": "Petek sıcak, oda soğuk",
+   "cumleler": [
+    {
+     "yazi": "Bir de şu var: petek sıcak, ama oda bir türlü ısınmıyor.",
+     "dayanak": "ara kanca; 01 A3",
+     "sahne": "oda: petek önünde kanepe ve perde",
+     "sfx": [
+      {
+       "ad": "freesound/gerilim.mp3",
+       "t": 0.1,
+       "db": -15,
+       "sure": 1.0
+      }
+     ]
+    },
+    {
+     "yazi": "Petek havayı dolaştırarak ısıttığı için, önü ve üstü açık kalmalı.",
+     "dayanak": "'If the radiator is blocked either from above or below, this air movement is prevented' (01 A3)",
+     "sahne": "p_hava_akim: oklar",
+     "sfx": []
+    },
+    {
+     "yazi": "Önüne kalın bir perde ya da büyük bir mobilya gelirse, hava dolaşamaz.",
+     "dayanak": "01 A3 (blocked → air movement prevented)",
+     "sahne": "p_perde: perde iner, oklar durur",
+     "sfx": []
+    },
+    {
+     "yazi": "O zaman petek sıcak kalır, ama ısı odaya yayılamaz.",
+     "dayanak": "'the heater will not work' (01 A3) — çekinceli anlatım",
+     "sahne": "p_perde klibi",
+     "sfx": []
+    },
+    {
+     "yazi": "Peteğin önünü açık tutmak, en kolay ilk adımdır.",
+     "dayanak": "01 A3; güvenli, tesisata dokunmaz",
+     "sahne": "p_perde: perde kalkar, oklar akar",
+     "sfx": [
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 0.4,
+       "db": -15,
+       "sure": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Hepsi soğuk: kombi ve basınç",
+   "cumleler": [
+    {
+     "yazi": "Peki bütün petekler aynı anda soğuksa?",
+     "dayanak": "ara kanca",
+     "sahne": "dört petek mavi",
+     "sfx": [
+      {
+       "ad": "freesound/gerilim.mp3",
+       "t": 0.1,
+       "db": -15,
+       "sure": 1.0
+      }
+     ]
+    },
+    {
+     "yazi": "O zaman önce kombinin kendisine bakmak gerekir.",
+     "dayanak": "07 viessmann 'check that your boiler ... is working properly' (B13 bağlamı)",
+     "sahne": "k1",
+     "sfx": []
+    },
+    {
+     "yazi": "Kombi çalışıyor görünüyorsa, sıradaki bakılacak şey basınç göstergesidir.",
+     "dayanak": "'the next thing to check is your water pressure' (07 B13)",
+     "sahne": "k7 gösterge",
+     "sfx": []
+    },
+    {
+     "yazi": "Basıncın neden düştüğünü, önceki kısa videomuzda anlattık.",
+     "dayanak": "em4 bağlantısı",
+     "sahne": "k7 → k3",
+     "sfx": []
+    },
+    {
+     "yazi": "Kombinin içini açma. Sebebini yetkili servis bulur.",
+     "dayanak": "tesisat kırmızı çizgisi",
+     "sahne": "k6",
+     "sfx": []
+    }
+   ]
+  },
+  {
+   "ad": "Kapanış",
+   "cumleler": [
+    {
+     "yazi": "Özetle: üstü soğuksa çoğu zaman hava vardır.",
+     "dayanak": "07 B1",
+     "sahne": "p_ust_soguk",
+     "sfx": []
+    },
+    {
+     "yazi": "Altı soğuksa, dipte tortu birikmiş olabilir.",
+     "dayanak": "07 B2, B8",
+     "sahne": "p_alt_soguk",
+     "sfx": []
+    },
+    {
+     "yazi": "Tek petek soğuksa, vana takılmış olabilir.",
+     "dayanak": "07 B4, B9, B10",
+     "sahne": "p_trv",
+     "sfx": []
+    },
+    {
+     "yazi": "Uzaktakiler ılıksa, tesisat dengesizdir.",
+     "dayanak": "04 D2; 07 B12, B15",
+     "sahne": "p_denge",
+     "sfx": []
+    },
+    {
+     "yazi": "Petek sıcak ama oda soğuksa, önünü kapatan bir şey olabilir.",
+     "dayanak": "01 A3",
+     "sahne": "p_perde",
+     "sfx": []
+    },
+    {
+     "yazi": "Hepsi soğuksa, kombiye ve basınca bakılır.",
+     "dayanak": "07 B13",
+     "sahne": "k7",
+     "sfx": []
+    },
+    {
+     "yazi": "Senin evinde en çok hangi petek soğuk kalıyor?",
+     "dayanak": "kapanış sorusu (uzun video: sesli, kural 16g) = sabit yorum",
+     "sahne": "p_ust_soguk → dört petek",
+     "sfx": [
+      {
+       "ad": "freesound/klik.mp3",
+       "t": 1.0,
+       "db": -14,
+       "sure": 0.3
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
