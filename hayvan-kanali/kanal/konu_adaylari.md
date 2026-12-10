@@ -159,3 +159,13 @@ Not (Windsor sorusu): "Duvardaki Kertenkele Yemeğe Düşerse Zehirler mi?" uzun
 ### 10.12.2026 00:19 KARAR (kanal sahibi, doğrudan onay)
 - Eşik 9: yalnız HM 9–10 üretilir. Yukarıdaki tabloda 8 alan adaylar (lens, kedi kumu, kediye ağrı kesici, kar küresi, donmuş cam, kuru çam) çerçeve yeniden yazılmadan üretime girmez.
 - Horoz başlığı değişecek; z6 "dokunma" çerçevesiyle yeniden yazılacak; fişek–köpek başlığı "Fişek Gecesi Köpeğin Neden Kaçar? 🎆" olacak. Başlıklar önce bilgi kontrolünden geçer.
+
+## 10.12.2026 08:50 – Rakip takibi 1. rapor (strateji oturumu, 10 Ara) → HM puanı (eşik 9; kaynak araması yapılmadı, bilgi kontrolü sonra)
+| Aday | Çıkış noktası | HM (sen·soru·şaşırt·kare·paylaş) | Karar |
+|---|---|---|---|
+| Kirpi Yılan Zehrine Nasıl Dayanıyor? | 60 Saniyede 306 B (41×), kendi kanal boyumuzda | 1+2+2+2+2 = 9 | aday ✓ (kanal kimliği: avlu kirpisi; "bağışık" değil "kısmen dayanıklı" kipi kaynakla netleşmeli) |
+| Hapşırırken Gözünü Açık Tutarsan Ne Olur? | Türler Alemi 1,4 Mn; bizde hapşırık en iyi | 2+2+2+2+2 = 10 | aday ✓ (mit çürütme; z8 ile arka arkaya olmasın) |
+| Kedi Yılanla Karşılaşırsa Ne Olur? | çatışma çerçevesi | 2+2+2+2+2 = 10 | aday ✓ (kaynak bulunmazsa düşer; kedi güvenliği + "yakalamaya çalışma") |
+| Karga Şahini Neden Kovalar? | çatışma çerçevesi | 1+2+2+2+1 = 8 | çerçeve: "Kargalar Seni de Kovalar mı?" → tekrar puan |
+| Tilkinin Kuyruğuna Asla Dokunma! | Araştırmacının Günlüğü 2,4 Mn | 1+2+1+2+1 = 7 | bekle (iddia belirsiz) |
+| "En hüzünlü / dili sığmayan 5 hayvan" listeleri | Kırmızı Pencere 3,4 Mn | — | Zack tek-olay kalıbına uymuyor; liste formatı kural değişikliği → kanal sahibine sorulmadan yok |
