@@ -16,7 +16,7 @@
   "TEHLİKELİ!"
  ],
  "muzik": "lyria_gerilim",
- "ilk_kare": "Gündüz aydınlık çam ormanı, yakın plan: dalda beyaz ipek kese, önde Necmi eliyle cildini kaşıyor (kolunda kızarıklık, acısız çizgi film dili), arkada Karamel kameraya bakıyor; kapak BU KESE / TEHLİKELİ!",
+ "ilk_kare": "Gündüz aydınlık çam ormanı, yakın plan: dalda beyaz ipek kese, önde Necmi eliyle cildini kaşıyor (kolunda kızarıklık, hafif pembe, acısız gerçekçi CGI), arkada Karamel kameraya bakıyor; kapak BU KESE / TEHLİKELİ!",
  "kapsam": "Kaynaklar: Bonamonte ve ark. 2013 (Sci. World J., hakemli dermatoloji derlemesi, Bari Üniv.; AÇILDI 10.12.2026) insan cilt/göz bulguları; Karakurum ve ark. 2022 (3 köpek, dil nekrozu); İlçin 2023; Wikipedia 'Pine processionary'. Tedavi ayrıntısı (ilaç, doz) ve evde müdahale önerisi yok; karar hekim ve veteriner hekimde. Mevsim: insan temasının çoğu Mart–Haziran, en yoğun Nisan–Mayıs (Bonamonte 2013); köpek vakaları Nisan–Mayıs (Karakurum 2022); video genel uyarı. Kurum adı ve telefon yok.",
  "etiketler": [
   "çam kese böceği",
@@ -52,7 +52,8 @@
        "db": -16,
        "sure": 1.0
       }
-     ]
+     ],
+     "sahne": "a çekim: İLK KARE: aydınlık çam parkı, orta yakın plan: Necmi kolunu kaşıyor (kolda hafif pembe kızarıklık, abartısız), arkada dalda beyaz ipek kese, sağ altta Karamel kameraya bakıyor; kapak BU KESE / TEHLİKELİ! üstteki boş gökyüzünde. Klip: kaşıma + irkilme. | b çekim: Necmi boynunu ve kolunu kaşıyor, kese arkada bulanık."
     },
     {
      "yazi": "Göze kaçarsa gözde yanma ve şişlik yapabilir.",
@@ -60,8 +61,12 @@
      "grafik": {
       "metin": "GÖZDE YANMA",
       "renk": "kirmizi",
-      "sure": 2.0
-     }
+      "sure": 1.8,
+      "y": 0.12,
+      "olcek": 0.8,
+      "gecikme": 0.6
+     },
+     "sahne": "a çekim: Necmi gözünü ovuşturup yüzünü buruşturuyor (hafif, gözyaşı/kan yok). | b çekim: makro göz, göz akı hafif pembe (abartısız)."
     },
     {
      "yazi": "Köpekte ağır temas, dilde doku ölümüne yol açabilir.",
@@ -69,7 +74,10 @@
      "grafik": {
       "metin": "DİLDE DOKU ÖLÜMÜ",
       "renk": "kirmizi",
-      "sure": 2.2
+      "sure": 1.8,
+      "y": 0.12,
+      "olcek": 0.7,
+      "gecikme": 1.0
      },
      "sfx": [
       {
@@ -78,7 +86,8 @@
        "db": -21,
        "sure": 2.0
       }
-     ]
+     ],
+     "sahne": "a çekim: alçak açı: Karamel çam gövdesini kokluyor, gövdede çok uzakta ince tırtıl sırası (sade, bacak vurgusu yok); ağız kapalı, dil görünmez. | b çekim: Necmi elleri yanaklarında endişeli, Karamel yanında sakin, ağzı kapalı (yara/kan/dil yok)."
     },
     {
      "yazi": "Çünkü tehdit edilen tırtıl, sivri tüylerini havaya savurur.",
@@ -86,12 +95,17 @@
      "grafik": {
       "metin": "SİVRİ TÜY",
       "renk": "sari",
-      "sure": 2.2
-     }
+      "sure": 1.8,
+      "y": 0.3,
+      "olcek": 0.85,
+      "gecikme": 1.2
+     },
+     "sahne": "a çekim: yakın: dalda beyaz kese, rüzgâr ince altın toz bulutunu havaya savuruyor (tırtıl görünmez). | b çekim: makro çam iğneleri + ipek köşesi, güneş ışığında toz parçacıkları (tırtıl yok)."
     },
     {
      "yazi": "Kesenin yakınındaysan, dokunmasan bile tüyler havayla ulaşabilir.",
-     "dayanak": "Bonamonte ve ark. 2013 (Sci World J 2013:867431, PMC3678440; AÇILDI 10.12.2026): «Means of contamination comprise direct contact with the nest or the processional caterpillar and indirect contact with air dispersed hairs.» ; «Aeromediated contamination is favored by the wind» ; İlçin 2023: «binlercesi ince bir toz olarak havaya yansıtılır» (açıldı)"
+     "dayanak": "Bonamonte ve ark. 2013 (Sci World J 2013:867431, PMC3678440; AÇILDI 10.12.2026): «Means of contamination comprise direct contact with the nest or the processional caterpillar and indirect contact with air dispersed hairs.» ; «Aeromediated contamination is favored by the wind» ; İlçin 2023: «binlercesi ince bir toz olarak havaya yansıtılır» (açıldı)",
+     "sahne": "a çekim: Necmi kesenin üç adım uzağında, dokunmuyor, rüzgârda saçı savruluyor, toz ona doğru süzülüyor. | b çekim: Karamel rüzgârda kulakları hafif uçuşuyor, ağaca temkinli bakıyor."
     },
     {
      "yazi": "Göze tüy kaçtıysa vakit kaybetmeden hekime başvur.",
@@ -102,12 +116,14 @@
       "isaret": "onay",
       "y": 0.12,
       "olcek": 0.75,
-      "sure": 2.0
-     }
+      "sure": 1.8
+     },
+     "sahne": "a çekim: Necmi çamlardan hızla uzaklaşıyor, eli gözünde. | b çekim: Necmi telefonu kulağında (logosuz), diğer eli gözünde, ciddi."
     },
     {
      "yazi": "Köpek tırtılla temas ettiyse gecikmeden veteriner hekime götür.",
-     "dayanak": "Kaynakta tedavi hekim işlemi; karar hekimde. Bonamonte ve ark. 2013 (Sci World J 2013:867431, PMC3678440; AÇILDI 10.12.2026): «Treatment is mainly supportive…»; ocular involvement «can be tricky to diagnose correctly» ; Karakurum ve ark. 2022: «The clinical signs included excessive salivation…» ; «Such lesions should be kept in mind in animals with excessive ptyalism.» ; tedavi veteriner işlemi; Pouzot-Nevoret 2017 (özet, açılmadı): ağız yıkamada gecikme nekroz riskini artırır."
+     "dayanak": "Kaynakta tedavi hekim işlemi; karar hekimde. Bonamonte ve ark. 2013 (Sci World J 2013:867431, PMC3678440; AÇILDI 10.12.2026): «Treatment is mainly supportive…»; ocular involvement «can be tricky to diagnose correctly» ; Karakurum ve ark. 2022: «The clinical signs included excessive salivation…» ; «Such lesions should be kept in mind in animals with excessive ptyalism.» ; tedavi veteriner işlemi; Pouzot-Nevoret 2017 (özet, açılmadı): ağız yıkamada gecikme nekroz riskini artırır.",
+     "sahne": "a çekim: Necmi tasmayla Karamel'i hızlı adımlarla çamlardan uzaklaştırıyor, Karamel ağzı kapalı. | b çekim: Karamel ciddi bakışla kameraya oturuyor, ağzı kapalı, el tasmada."
     },
     {
      "yazi": "Karamel artık çam altında koklamıyor; çünkü…",
@@ -119,7 +135,8 @@
        "db": -21,
        "sure": 0.8
       }
-     ]
+     ],
+     "sahne": "a çekim: Karamel çamdan güvenli uzaklıkta oturuyor, başını yana eğmiş, bilmiş bakış (imza). | b çekim: DÖNGÜ: c1 a görseli (s1a) aynen; son kare = ilk kare."
     }
    ]
   }
@@ -137,5 +154,6 @@
   "not": "Sen/ben 2: insanın cildi, gözü ve köpeği; soru: 'Bu beyaz keseye dokunsam ne olur?' tür adı gerekmez; şaşırtma: tüyler dokunmasan da havayla ulaşabilir; görsel: kaşınan kol ilk karede (1, kızarıklık yapay zekâ görselinde abartısız); paylaşma: çam olan her yerde komşuya gönderilir. Köpek çerçevesi 7'ydi (yalnız köpek sahibi)."
  },
  "fark_notu": "Önceki iki videodan farkı: z14 süreç (yara yalatma), z15 iyi sonuç (fişek gecesi); bu video UYARI iskeleti (art arda iki uyarı yok, son uyarı z13). 2. cümle 'ikinci, daha kötü sonuç' (göze kaçarsa), 3. cümle üçüncü ve en kötü sonuç (köpeğin dili), 'çünkü' 4. cümlede (~9. sn). Ara kanca 'Dokunmasan bile', z14 'Asıl sorun şu:', z15 'Dur, bitmedi:'. Hedef kitle insan + köpek sahibi (z14/z15 yalnız köpek ya da kişi-köpek). Özü: çam kesesinin tırtıl tüyleri.",
- "kelime_vurgu": true
+ "kelime_vurgu": true,
+ "ilk_kare_sahne_notu": "10.12.2026: sahne alanları yeni 8 cümleye göre yazıldı (metne dokunulmadı). Grafik y/ölçek/gecikme tahmin; c4 etiketi toz/kese çekiminde (yüzsüz) y 0,30, kalanlarda yüz altında/üstte y 0,12."
 }

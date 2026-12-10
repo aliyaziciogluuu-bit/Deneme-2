@@ -1,0 +1,134 @@
+{
+ "not": "10.12.2026: 'bas' = [x, y_goz, y_tepe] TAHMIN (istem yerlesimi); gorsel denetci olcumunden sonra guncellenir. s4a/s4b basiz (kese+toz). s8b = s1a (dongu, yeni gorsel yok). Tum karelerde ust %24 bos gok (kapak/etiket bandi).",
+ "gorseller": [
+  {
+   "ad": "s1a",
+   "oran": "9:16",
+   "bas": [
+    0.42,
+    0.36,
+    0.24
+   ]
+  },
+  {
+   "ad": "s1b",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.36,
+    0.25
+   ]
+  },
+  {
+   "ad": "s2a",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.38,
+    0.26
+   ]
+  },
+  {
+   "ad": "s2b",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.45,
+    0.3
+   ]
+  },
+  {
+   "ad": "s3a",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.4,
+    0.26
+   ]
+  },
+  {
+   "ad": "s3b",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.38,
+    0.26
+   ]
+  },
+  {
+   "ad": "s4a",
+   "oran": "9:16",
+   "bas": null,
+   "aday": 1
+  },
+  {
+   "ad": "s4b",
+   "oran": "9:16",
+   "bas": null,
+   "aday": 1
+  },
+  {
+   "ad": "s5a",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.4,
+    0.28
+   ]
+  },
+  {
+   "ad": "s5b",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.4,
+    0.26
+   ]
+  },
+  {
+   "ad": "s6a",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.38,
+    0.26
+   ]
+  },
+  {
+   "ad": "s6b",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.38,
+    0.26
+   ]
+  },
+  {
+   "ad": "s7a",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.4,
+    0.28
+   ]
+  },
+  {
+   "ad": "s7b",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.38,
+    0.26
+   ]
+  },
+  {
+   "ad": "s8a",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.4,
+    0.28
+   ]
+  }
+ ]
+}

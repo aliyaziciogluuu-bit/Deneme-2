@@ -1,0 +1,55 @@
+{
+ "model": "kling",
+ "bitis": "ayni",
+ "not": "10.12.2026: 8 klip (z15'ten 1 fazla; 'a' cekimleri klip, 'b' duragan + yakinlasma; iki duragan art arda yok). Hepsinde start = end_image = ayni gorsel (morf onleme). s1a ilk saniyede belirgin hareket; ilk 0,6 sn seritle kontrol edilmeden digerleri uretilmez. s8b = s1a duragan (dongu), ayri klip yok. Tirtil: yalniz s3a'da cok uzak ince cizgi; s4a/s4b tirtilsiz. Kling riski: s4a toz kume halinde bocege donusebilir -> sade tut, kt ile temiz arali al; s6a'da el goze gelirken el/parmak morfu.",
+ "klipler": [
+  {
+   "ad": "s1a",
+   "gorsel": "s1a",
+   "sure": 5,
+   "istem": "Sudden fast motion in the first second: the man scratches his forearm quickly with his fingers and flinches, glancing at the white nest, the dog tilts its head and blinks; static camera, quick tiny push-in, then everything settles back to the starting pose looking at the camera. The nest stays in place on the branch. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog (caramel fur, white chest blaze, white face stripe, white tail tip, floppy ears, black nose, red collar with silver tag, four legs) and the man keep exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no genitals, no blood, no text, no letters."
+  },
+  {
+   "ad": "s2a",
+   "gorsel": "s2a",
+   "sure": 5,
+   "istem": "The man rubs his eye quickly and winces, blinks hard, then lowers his hand and settles back to the starting pose; static camera, slight push-in. The nest stays on the branch. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the man keep exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no genitals, no blood, no text, no letters."
+  },
+  {
+   "ad": "s3a",
+   "gorsel": "s3a",
+   "sure": 5,
+   "istem": "The dog sniffs along the bark with its nose moving slightly, then lifts its head a little and looks at the camera, ears twitching; static camera, very slow push-in; the thin dark line of caterpillars stays tiny and unchanged on the trunk, nothing else appears. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog (caramel fur, white chest blaze, white face stripe, white tail tip, floppy ears, black nose, red collar with silver tag, four legs) and the man keep exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no genitals, no blood, no text, no letters."
+  },
+  {
+   "ad": "s4a",
+   "gorsel": "s4a",
+   "sure": 5,
+   "istem": "Wind gusts and a soft cloud of fine golden dust specks puffs out of the white nest and drifts toward the camera through the sunbeam; the branch sways gently; static camera. Only dust specks, no insects, no caterpillars appear. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the nest and branch keep exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no genitals, no blood, no text, no letters."
+  },
+  {
+   "ad": "s5a",
+   "gorsel": "s5a",
+   "sure": 5,
+   "istem": "A gust of wind blows the man's hair and shirt, he glances toward the nest and wipes his eyes with a quick blink, then settles back to the starting pose; fine golden dust specks drift in the sunbeam; static camera. He keeps his distance and never touches the nest. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the man keep exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no genitals, no blood, no text, no letters."
+  },
+  {
+   "ad": "s6a",
+   "gorsel": "s6a",
+   "sure": 5,
+   "istem": "The man walks briskly toward the camera with a hand over his eye, the framing stays steady on his face (slow push-in), he settles back near the starting pose at the end; blurred pines stay still behind. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the man keep exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no genitals, no blood, no text, no letters."
+  },
+  {
+   "ad": "s7a",
+   "gorsel": "s7a",
+   "sure": 5,
+   "istem": "The man and the dog walk briskly toward the camera, the dog trots beside him on the leash with ears bouncing, they slow to the starting pose at the end; static camera; the dog's mouth stays closed. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog (caramel fur, white chest blaze, white face stripe, white tail tip, floppy ears, black nose, red collar with silver tag, four legs) and the man keep exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no genitals, no blood, no text, no letters."
+  },
+  {
+   "ad": "s8a",
+   "gorsel": "s8a",
+   "sure": 5,
+   "istem": "The dog tilts its head to the other side with a knowing look, ears flick once, then returns to the starting pose looking at the camera; static camera, tiny push-in; the pine and nest stay in the background unchanged. Smooth, fluid, natural motion, realistic movement, consistent anatomy throughout, the dog (caramel fur, white chest blaze, white face stripe, white tail tip, floppy ears, black nose, red collar with silver tag, four legs) and the man keep exactly the same look, exactly two hands with five fingers, no new animals or people appear, no morphing, no extra limbs or fingers, no genitals, no blood, no text, no letters."
+  }
+ ]
+}
