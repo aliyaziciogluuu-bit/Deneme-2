@@ -36,10 +36,11 @@
  },
  "005": {
   "yazi": "Kombide ısınan su, pompayla borulardan peteklere gider.",
-  "duyulan": "Kombide ısınan su, pompayla burulardan peteklere gider.",
-  "hata": 1,
-  "sure": 3.56,
-  "uygun": true
+  "duyulan": "Kombide ısınan su, pompa ile borulardan peteklere gider.",
+  "hata": 0,
+  "sure": 3.91,
+  "uygun": true,
+  "tek_basina": true
  },
  "006": {
   "yazi": "Petek aslında içi su dolu, kapalı bir metal kutudur.",
@@ -197,10 +198,11 @@
  },
  "028": {
   "yazi": "Kapalı tesisata sık sık taze su eklemek, paslanmayı artırabilir.",
-  "duyulan": "Kapalı tesisata sık sık taze su eklemek paslanmayı artırıyor.",
-  "hata": 1,
-  "sure": 3.56,
-  "uygun": true
+  "duyulan": "kapalı tesisata sık sık taze su eklemek, paslanmayı artırabilir.",
+  "hata": 0,
+  "sure": 4.34,
+  "uygun": true,
+  "tek_basina": true
  },
  "029": {
   "yazi": "Bu yüzden suya pası azaltan koruyucu bir katkı eklenebilir.",
@@ -284,8 +286,9 @@
   "yazi": "Pim kapalı kalırsa sıcak su peteğe giremez.",
   "duyulan": "Pim kapalı kalırsa sıcak su peteye giremez.",
   "hata": 1,
-  "sure": 2.58,
-  "uygun": true
+  "sure": 2.96,
+  "uygun": false,
+  "tek_basina": true
  },
  "041": {
   "yazi": "Vanayı zorlamak yerine yetkili servise danışmak daha güvenlidir.",
