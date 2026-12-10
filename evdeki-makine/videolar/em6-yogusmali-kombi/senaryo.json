@@ -16,8 +16,8 @@
  "iskelet": "d — karşılaştırma (em5: a süreç, em4: b neden bozulur). Kanca: cevabın yarısı 'kaçan ısının bir kısmını geri alır' → klasikte ısı atık gazla gider → yoğuşmalıda ek eşanjör → buhar yoğuşur, ısı suya → su borudan akar → serin dönüş daha iyi → kışın boru donarsa durabilir + servis → soru.",
  "baslik": "Kombinin Borusundan Neden Su Akıyor? 💧",
  "kanca": [
-  "BORUDAN SU",
-  "NEDEN AKAR?"
+  "BORUDAKİ",
+  "SU NE?"
  ],
  "ilk_kare": "Blender: yoğuşma eşanjörü yakın planı; kanatlarda mavi damlalar, turuncu atık gaz noktaları, beyaz tahliye borusu (u6), yazısız 0. kare.",
  "kapsam": "Yoğuşmalı kombinin farkı: atık gazdaki su buharını yoğuşturup ısısını dönüş suyuna vermesi; yoğuşma suyunun ince borudan atılması; dönüş suyu serin oldukça daha iyi yoğuşma; kışın borunun donmasıyla durabilmesi. Verim yüzdesi ve derece YOK; boru çözme tarifi YOK.",
@@ -26,8 +26,8 @@
    "ad": "Kanca",
    "cumleler": [
     {
-     "yazi": "Yoğuşmalı kombi, uygun koşullarda kaçan ısının bir kısmını geri alır.",
-     "dayanak": "'This recovers the latent heat of vaporisation, which would otherwise have been wasted.' (19 R1); 'When operated in the correct circumstances' (10 J1)",
+     "yazi": "Bu su, atık gazdaki buhardan oluşur.",
+     "dayanak": "'condensing water vapour found in the exhaust gases in a heat exchanger to preheat the circulating water' (10 J1 / 19 R1)",
      "sahne": "u6 klibi: kanatlarda damlalar, atık gaz noktaları",
      "sfx": [
       {
@@ -37,6 +37,11 @@
        "sure": 0.7
       }
      ]
+    },
+    {
+     "yazi": "Böylece kombi, uygun koşullarda ısının bir kısmını geri alır.",
+     "dayanak": "'This recovers the latent heat of vaporisation, which would otherwise have been wasted.' (19 R1); 'When operated in the correct circumstances' (10 J1)",
+     "sahne": "u6 klibi: kanatlarda damlalar, atık gaz noktaları"
     },
     {
      "yazi": "Klasik kombide bu ısı, atık gazla dışarı gider.",
@@ -114,7 +119,7 @@
      ]
     },
     {
-     "yazi": "Senin kombin hangisi, klasik mi yoğuşmalı mı?",
+     "yazi": "Senin kombinin borusundan hiç su damladı mı?",
      "dayanak": "kapanış sorusu = sabit yorum",
      "sahne": "k1'e dönüş",
      "sfx": [
@@ -129,8 +134,8 @@
    ]
   }
  ],
- "aciklama": "Yoğuşmalı kombi nedir? Uygun koşullarda bacadan kaçacak ısının bir kısmını geri alan kombi. 💧\nÖnceki makine: Kombide alev sönerse ne olur? 🔥\nKlasik kombide bu ısı atık gazla dışarı gider. Yoğuşmalı kombide atık gaz, peteklerden dönen serin suyu ısıtan bir eşanjörden geçer; gazdaki buhar su olurken ısısını dönen suya verir.\nOluşan su ince bir borudan akıp gider.\nSoğuk havada bu boru donarsa kombi durabilir. Kombinin içini açma; nedenini yetkili servis bulur.\nKarbonmonoksit renksiz ve kokusuzdur: evde dedektör bulundur, kombine düzenli yetkili servis bakımı yaptır. Şüphede cihazı kullanma, dışarı çık, yardım iste.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇\n",
- "sabit_yorum": "Senin kombin hangisi, klasik mi yoğuşmalı mı? 👇",
+ "aciklama": "Kombinin borusundan neden su akar? Yoğuşmalı kombilerde atık gazdaki buhar su olur ve ince bir borudan akar. 💧\nÖnceki makine: Kombide alev sönerse ne olur? 🔥\nKlasik kombide bu ısı atık gazla dışarı gider. Yoğuşmalı kombide atık gaz, peteklerden dönen serin suyu ısıtan bir eşanjörden geçer; gazdaki buhar su olurken ısısını dönen suya verir.\nOluşan su ince bir borudan akıp gider. Yoğuşmalı kombilerde bu borudan su gelmesi beklenir; kombinin başka bir yerinden su sızıyorsa yetkili servise haber ver.\nSoğuk havada bu boru donarsa kombi durabilir. Kombinin içini açma; nedenini yetkili servis bulur.\nKarbonmonoksit renksiz ve kokusuzdur: evde dedektör bulundur, kombine düzenli yetkili servis bakımı yaptır. Şüphede cihazı kullanma, dışarı çık, yardım iste.\nSıradaki hangi aletin içini açalım? Yorumlara yaz 👇\n",
+ "sabit_yorum": "Kombinin borusundan hiç su damladığını gördün mü? 👇",
  "etiketler": [
   "yoğuşmalı kombi nedir",
   "yoğuşmalı kombi farkı",
@@ -138,7 +143,10 @@
   "kombi nasıl çalışır",
   "yoğuşmalı kombi",
   "evdeki makine",
-  "nasıl çalışır"
+  "nasıl çalışır",
+  "kombi borusundan su akıyor",
+  "kombi tahliye borusu",
+  "kombi yoğuşma suyu"
  ],
  "kaynaklar": [
   "Chris Woodford, \"Gas central heating boilers and furnaces - How do they work?\", Explain that Stuff: https://www.explainthatstuff.com/gasboilers.html",
