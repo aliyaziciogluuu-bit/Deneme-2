@@ -1084,17 +1084,18 @@ elif SAHNE == "p_trv_dis":   # petek köşesinde termostatik vana, yakın
 elif SAHNE == "p_suzgec":   # kombi altı dönüş borusunda mıknatıslı süzgeç: parçacıklar mıknatısa yapışır
     dunya_rengi((0.03, 0.04, 0.08))
     boru("sz_boru", [(-0.4, 0, 0.0), (-0.06, 0, 0.0)], 0.018, celik); boru("sz_boru2", [(0.06, 0, 0.0), (0.4, 0, 0.0)], 0.018, celik)
-    silindir("sz_kap", (0, 0, 0.09), 0.055, 0.2, malzeme("sz_cam", (0.85, 0.88, 0.92), puruz=0.1, alfa=0.2))
+    silindir("sz_kap", (0, 0, 0.09), 0.055, 0.2, malzeme("sz_cam", (0.85, 0.88, 0.92), puruz=0.02, alfa=0.06))
     silindir("sz_ust", (0, 0, 0.2), 0.058, 0.025, malzeme("sz_siyah", (0.08, 0.08, 0.09), puruz=0.4))
     silindir("sz_alt", (0, 0, -0.012), 0.058, 0.02, malzeme("sz_siyah2", (0.08, 0.08, 0.09), puruz=0.4))
     silindir("sz_miknatis", (0, 0, 0.1), 0.013, 0.17, malzeme("miknatis", (0.6, 0.62, 0.66), metal=0.9, puruz=0.25))
-    kp = malzeme("kara_parca", (0.05, 0.04, 0.035), puruz=0.9)
-    for i in range(140):
-        a_ = random.uniform(0, 6.28); r_ = random.uniform(0.014, 0.022); z_ = random.uniform(0.03, 0.17)
-        bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=random.uniform(0.002, 0.004), location=(r_ * math.cos(a_), r_ * math.sin(a_), z_)); o = bpy.context.object; o.data.materials.append(kp)
+    kp = malzeme("kara_parca", (0.06, 0.035, 0.02), puruz=0.6)
+    for i in range(160):
+        a_ = random.uniform(0, 6.28); r_ = random.uniform(0.014, 0.02); z_ = random.uniform(0.03, 0.17)
+        bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=random.uniform(0.004, 0.0065), location=(r_ * math.cos(a_), r_ * math.sin(a_), z_)); o = bpy.context.object; o.data.materials.append(kp)
         if ANIM and i % 3 == 0: anahtar(o, "location", [(1, Vector((random.uniform(-0.35, -0.1), 0, 0.0))), (int(ANIM * random.uniform(0.4, 0.95)), Vector(o.location))])
     akis("sz_su", [(-0.4, 0, 0.0), (-0.04, 0, 0.0), (0, 0, 0.06), (0.04, 0, 0.0), (0.4, 0, 0.0)], 14, 0.008, isik_m("donus_su", (0.4, 0.65, 1.0), 4.0), 0.012)
-    isiklar_detay(); k, hd = kamera((0.25, -0.75, 0.25), (0, 0, 0.08), 40, 6.0); yorunge(k, hd, 16, 0.1)
+    isiklar_detay(); isik((0.0, 0.5, 0.3), (0, 0, 0.1), 40, 1.5, (0.8, 0.9, 1.0))
+    k, hd = kamera((0.2, -0.6, 0.2), (0, 0, 0.09), 50, 6.0); yorunge(k, hd, 16, 0.1)
 elif SAHNE == "p_biri_soguk":   # bütün petekler sıcak, biri buz gibi
     petek_oda()
     for i, md in enumerate(("sicak", "sicak", "soguk", "sicak")):
