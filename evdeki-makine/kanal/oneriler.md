@@ -72,3 +72,15 @@ Kaynak: Jared Owen ve Animagraffs (ikisi de Blender), Engineering Mindset, Branc
 13. **Döngülü son (Shorts):** son kare ilk kareye bağlanır, video kendiliğinden tekrar başlar → izlenme süresi artar. — Bekleyen
 14. **Ses logosu:** her videonun sonunda aynı kısa "klik + kabuk kapanma" (öneri 5 ile birleşir). — Bekleyen
 15. **Uzun video (Branch Education):** 4–5 Shorts'tan sonra 6–10 dk "Evindeki 5 makinenin içi" derlemesi; gelir uzun videodan. — Bekleyen
+
+## Konu havuzu — rakip takip raporu (10 Ara) + "Herkes Merak Eder mi?" puanı (eşik 9)
+Kaynak: strateji oturumu rakip raporu (Engineering Mindset "What is a resistor?" 18 Mn; Animagraffs tek modelden 4 Shorts; Jared Owen "Inside of…" kalıbı).
+| Konu (Shorts/uzun) | Puan (ev/tek cümle/şaşırtma/ilk kare/paylaşma) | Not |
+|---|---|---|
+| Mikrodalga yemeği içten mi ısıtır? | 2/2/2/2/2 = 10 | mit–gerçek; kesit + dalga |
+| Sigorta neden atar? | 2/2/2/1/2 = 9 | elektrik: tamir tarifi yok, yalnız çalışma ilkesi + elektrikçi |
+| Petek neden ısınmaz? (uzun, söz verildi) | 2/2/1/2/2 = 9 | kombi modeli + petek; hava, tortu, vana |
+| Buzdolabının içinde ne var? / Buzdolabı nasıl soğutur? | 2/2/2/2/1 = 9 | "Inside of" kalıbı; yeni model (kompresör, gaz döngüsü) |
+| Wi-Fi sinyali duvardan nasıl geçer? | 2/2/2/1/2 = 9 | görsel soyut; dalga animasyonu |
+| Çamaşır makinesi suyu nasıl ısıtır? | 2/2/1/2/1 = 8 | çerçeve yeniden yazılacak |
+Seri ilkesi: her yeni modelden 3–5 Shorts + 1 uzun (Animagraffs örneği).
