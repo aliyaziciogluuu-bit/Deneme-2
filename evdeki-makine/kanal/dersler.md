@@ -141,3 +141,10 @@ Karamel/adam karakterleri ve insan yüzü tepkileri (yüzsüz, karaktersiz kanal
 - Karşıt iki cihaz tipinde "burada/bunda" yerine tipin adı; "Bu su" gibi göndermeler başlıkta olmayan kapsama dayanmaz.
 - Cümle değiştirirken "ise" ve ≤10 kelime betikle denetlenir; bilgi ve metin istekleri çatışırsa ikisini karşılayan üçüncü ifade aranır.
 - Bir model yeniden çizilince bütün türevleri (yazısız, yakın plan) aynı işte yeniden üretilir; dosya tarihleri kontrol edilir.
+
+### emU2 dersleri (10 Ara)
+- Uzun videoda arka plan bloğundan önce vaadin ilk kanıtı tek cümleyle verilir (≤0:20); arka plan sonra derinleştirir.
+- Çok nesneli sahneler (dengeleme gibi) planlamada 3 yakın plana bölünür; aynı kadraj ≤8 sn, hiçbir zaman ≥12 sn.
+- A/B/C kapakları gerçekten farklı kompozisyon olmalı (yalnız yazı değil).
+- Buzlu cam içinde küçük parçacıklar kaybolur: alfa ≤0,06, parça yarıçapı ≥0,004, arkadan ışık.
+- Döndürülmüş kutu + uygulanmış konum = dünya merkezinde dönen çubuklar; döndürmeden önce konumu nesneye ver.
