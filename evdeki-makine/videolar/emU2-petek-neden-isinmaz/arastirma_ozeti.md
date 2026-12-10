@@ -4,7 +4,7 @@ Kaynaklar: `kaynaklar/01_…06_*.md` (alıntılar A1…F5 tam metinden betikle b
 ## 1. Parçalar (kaynaklı)
 - Petek: içinde sıcak su dolaşan kapalı içi boş metal kap; su kazandan pompayla gelir, ısı verdikçe soğur, alta çöker ve öbür uçtaki borudan çıkar (01 A1). Isıyı ortama konveksiyonla verir (01 A2, A4).
 - Termostatik vana: petek girişinde; içindeki balmumu tıkaç genleşip pimi iter, vana kısılır (05 E1, E2).
-- Havalık (purjör): petekte hava çıkış vidası; üstte, giriş borusu tarafında (02 B2, 07). Otomatik purjör havayı kendiliğinden toplar atar (02 B7).
+- Havalık (purjör): petekte hava çıkış vidası; üstte, giriş borusu tarafında (02 B2). Otomatik purjör havayı kendiliğinden toplar atar (02 B7).
 - Sirkülasyon pompası: kapalı devrede suyu dolaştırır (06 F1, F2). Genleşme tankı: aşırı basıncı emer (06 F4).
 - Dengeleme/ön ayar: "petekten geçen akışı önceden ayarlamak" (04 D4). "Lockshield" adı kaynakta YOK (aşağıda).
 
