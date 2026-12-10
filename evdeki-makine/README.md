@@ -95,5 +95,5 @@ Kaynak: büyük kanal analizi (Animagraffs, Engineering Mindset, Branch Educatio
    - (a) **Hareketli kamera:** kliplerde yalnız yavaş zoom kullanılmaz. Orbital dönüş, parçaya yaklaşma ve "kapak açılır, kesit alınır" geçişi kullanılır; sahne 2–3 sn.
    - (b) **Korkulan sahneyle açılış (mit–gerçek Shorts'ları):** ilk ≈1,5 sn'de yaygın korku abartılı gösterilir, sonra kesitle gerçek anlatılır ve rahatlatan bir son cümle gelir. Korku yalnız efsaneyi göstermek içindir; tamir tarifi yoktur, gaz ve elektrikte güvenlik cümlesi kalır. İlk deneme kanal sahibine ayrıca gösterilir.
    - (c) **Anına oturan efekt sesi:** eylem karesinde çalar (vana "klik", alev "püf", su "damla").
-   - (d) **Renkli vurgu:** altyazıda anahtar kelime sarı renkte vurgulanır (destekleniyorsa). Ortak betik değiştirilmez; desteklenmiyorsa kanal betiği yazılır.
+   - (d) **Renkli vurgu:** zack altyazı stilinde söylenen kelime zaten sarı yanıyor (video.py, (250,204,72)); bu yeterli, ortak betik değiştirilmez.
 
