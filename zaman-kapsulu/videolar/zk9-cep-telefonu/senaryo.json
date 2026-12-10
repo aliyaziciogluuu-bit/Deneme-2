@@ -84,8 +84,8 @@
    "ad": "Kapsama",
    "cumleler": [
     {
-     "yazi": "Şebeke büyük şehirlerde başladı; her yerde çekmiyor.",
-     "dayanak": "Yumuşatılmış: başlangıçta kapsama sınırlı (şehir adı yok, 'yalnız' yok)",
+     "yazi": "Bu yüzden henüz her yerde çekmiyor.",
+     "dayanak": "tr.wikipedia Cep telefonu: şebeke Şubat 1994'te açıldı → 'yeni kuruldu'; kapsama ayrıntısı (şehir) iddia edilmiyor",
      "sahne": "s3: makro: telefonun ekranında boş sinyal çubukları (yazısız, rakamsız)",
      "sonra_bekle": 0.3,
      "sfx": []
