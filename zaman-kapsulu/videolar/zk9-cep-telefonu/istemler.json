@@ -1,0 +1,10 @@
+{
+ "stil": "Photorealistic cinematic 3D CGI, video game cutscene quality, same character as the reference images (first image = main reference, second image = face sheet: keep exactly this face, short tight dark curls, thick dark tortoiseshell round glasses, round soft chin): Kapsul, Turkish man in his early thirties, short curly dark brown hair, thin neat mustache, big round tortoiseshell glasses, mustard-yellow knitted sweater vest over a white collared shirt, chunky black retro digital wristwatch. Vertical 9:16 frame, The TOP 25% of the frame is plain, uncluttered background (wall or ceiling) reserved for a title; his eyes sit at about 40% from the top. Warm late-afternoon light, shallow depth of field.",
+ "son": "Any screen, calendar, circuit board, cable or device is completely blank of writing: no text, no letters, no numbers, no labels, no logos, no brand names, no printed markings anywhere in the image. Only one human (Kapsul) unless a hand is described. No mirrors, no reflections.",
+ "balkon": "small 1990s Turkish apartment balcony with a simple metal railing, a few potted geraniums, laundry line, neighbouring concrete apartment blocks with balconies behind, warm late-afternoon sky",
+ "tel": "a big heavy grey 1990s brick-shaped mobile phone with a long pull-out antenna extended, a small blank green screen and plain unmarked rubber keys, no brand, no logo, no numbers on the keys",
+ "sahneler": {
+  "s1a": "Vlog-style medium close shot on a [balkon]: Kapsul faces the camera and stretches [tel] high up toward the sky with one arm, standing on tiptoe; his face is impatient and hopeful, eyes fixed on the phone, tongue sticking out in concentration; the phone is large and sharp in the upper-middle of the frame below the title area. Bright, high-contrast, readable as a small thumbnail.",
+  "s1a_alt": "Dramatic low-angle shot on a [balkon]: in the sharp foreground [tel] held up against the bright sky by Kapsul's hand, its small blank screen showing nothing; behind it Kapsul leans far over the railing on tiptoe, eyes wide and hopeful, tongue out, looking at the camera. Bright, high-contrast, readable as a small thumbnail."
+ }
+}

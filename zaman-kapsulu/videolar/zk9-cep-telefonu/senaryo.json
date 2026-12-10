@@ -1,0 +1,132 @@
+{
+ "dikey": true,
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.77,
+ "glitch": false,
+ "muzik_db": -26,
+ "ses_adi": "Puck",
+ "seri": "zamankapsulu",
+ "karakter": "Kapsül (sabit sunucu karakter): 30'lu yaşlarda Türk erkek, kıvırcık koyu saç, ince bıyık, yuvarlak çerçeveli büyük gözlük, hardal sarısı örgü süveter yelek + beyaz gömlek, eski dijital kol saati. Türk 90'ları ev kartı: dantel örtü, tüplü TV, vitrinli büfe, halı, duvar saati. Logo, gerçek banknot deseni, portre, okunur yazı yok.",
+ "imza": "⏳ ZAMAN KAPSÜLÜ\nGeçmişin bilmediğin sırları ve \"ya öyle olsaydı\" soruları. Yeni kapsülleri kaçırmamak için abone ol.",
+ "muzik": "lyria_merak",
+ "bitis_sn": 1.3,
+ "beyan": "Görseller yapay zekâ ile üretilmiş 3D animasyondur; seslendirme yapay zekâ ile yapılmıştır.",
+ "uslup": "Warm, playful young male narrator speaking in first person as a time-travelling vlogger talking to his phone camera, native Istanbul Turkish, quick natural pace (about 2.6 words per second), excited and conspiratorial on the first line, clear and amazed on the explanation, comic timing on the last line.",
+ "seri_adi": "Kapsül 1994'te",
+ "tur": "kapsul_hikayesi",
+ "iskelet": "e — Kapsül'ün hikâyesi / 'ilk kez denedim' (önceki: ZK7 c, ZK8 f; ZK9 e)",
+ "merak_testi": {
+  "sen_ben": 2,
+  "tek_cumle": 2,
+  "sasirtma": 2,
+  "gorsel_kanca": 2,
+  "paylasma": 2,
+  "toplam": 10
+ },
+ "baslik": "Cep telefonu neden çekmezdi? 📱",
+ "kanca": [
+  "ŞEBEKE",
+  "YOK!"
+ ],
+ "kanca_punto": 150,
+ "vurgu_kelimeler": [
+  "arayamıyorum",
+  "yeni",
+  "çekmiyor",
+  "balkona",
+  "tuğla",
+  "annem"
+ ],
+ "son_soru": "Sizin evde ilk kim aldı?",
+ "aciklama": "Kapsül 1994'te 📱 Cep telefonu geldi ama şebeke daha yeni kuruluyordu.\nÖnceki kapsül: Teyp kaseti neden yerdi? 📼\nSen ilk cep telefonunu hangi yıl gördün? Yorumlara yaz 👇",
+ "sabit_yorum": "Sinyal için balkona çıkan arkadaşını etiketle 👇",
+ "etiketler": [
+  "cep telefonu",
+  "ilk cep telefonu",
+  "gsm",
+  "şebeke",
+  "nostalji",
+  "90lar",
+  "1994",
+  "zaman kapsülü"
+ ],
+ "kapsam": "Tek konu: Türkiye'de yeni (GSM) cep telefonu şebekesi 1994'te açıldı; başta kapsama sınırlı. Pil/konuşma süresi bilgi iddiası yok (anı). Marka, model, operatör adı, fiyat YOK. Kapsül 1994'te birinci ağız, şimdiki zaman; komik son.",
+ "ilk_kare": "Kapsül (1994) balkonda, kameraya dönük, iri gri 'tuğla' cep telefonunu antenini çekip gökyüzüne kaldırmış, ekranda çizgi yok, sabırsız-umutlu yüz, gözleri telefona dikili, dil dışarıda; arkada apartmanlar. Kapak ŞEBEKE / YOK!",
+ "kaynaklar": [
+  "Cep telefonu (Türkçe Vikipedi, Türkiye'de ilk görüşme 23 Şubat 1994): https://tr.wikipedia.org/wiki/Cep_telefonu"
+ ],
+ "sahneler": [
+  {
+   "ad": "Kanca",
+   "cumleler": [
+    {
+     "yazi": "Yıl doksan dört; elimde cep telefonu var ama kimseyi arayamıyorum.",
+     "dayanak": "Kişisel anı (Kapsül'ün komik durumu); 1994 GSM bağlamı — tr.wikipedia Cep telefonu",
+     "sahne": "s1: Kapsül balkonda iri telefonu antenini çekip havaya kaldırmış, sabırsız-umutlu yüz, gözleri telefona dikili, dil dışarıda, kameraya dönük",
+     "sonra_bekle": 0.3,
+     "sfx": []
+    }
+   ]
+  },
+  {
+   "ad": "Yeni",
+   "cumleler": [
+    {
+     "yazi": "Çünkü ülkede yeni cep telefonu şebekesi bu yıl açıldı.",
+     "dayanak": "tr.wikipedia Cep telefonu: Türkiye'de ilk (GSM) cep telefonu görüşmesi 23 Şubat 1994; sayısal şebeke 1994'te açıldı",
+     "sahne": "s2: Kapsül iri telefonu kulağına dayamış, ekranı boş, şaşkın",
+     "sonra_bekle": 0.3,
+     "sfx": []
+    }
+   ]
+  },
+  {
+   "ad": "Kapsama",
+   "cumleler": [
+    {
+     "yazi": "Bu yüzden henüz her yerde çekmiyor.",
+     "dayanak": "tr.wikipedia Cep telefonu: şebeke Şubat 1994'te açıldı → 'yeni kuruldu'; kapsama ayrıntısı (şehir) iddia edilmiyor",
+     "sahne": "s3: makro: telefonun ekranında boş sinyal çubukları (yazısız, rakamsız)",
+     "sonra_bekle": 0.3,
+     "sfx": []
+    }
+   ]
+  },
+  {
+   "ad": "Balkon",
+   "cumleler": [
+    {
+     "yazi": "Çeken yeri bulmak için balkona çıkıp telefonu havaya kaldırıyorum.",
+     "dayanak": "Kültürel anlatı / kişisel anı",
+     "sahne": "s4: Kapsül balkon korkuluğuna tırmanmış gibi telefonu en yükseğe uzatıyor, komşu pencereler",
+     "sonra_bekle": 0.3,
+     "sfx": []
+    }
+   ]
+  },
+  {
+   "ad": "Pil",
+   "cumleler": [
+    {
+     "yazi": "Telefon elimde tuğla gibi ağır; pil de beni üzüyor.",
+     "dayanak": "Kişisel anı (pil/konuşma süresi iddiası yok)",
+     "sahne": "s5: Kapsül iri telefonu iki eliyle tartar gibi tutuyor, sönük ekrana bakıp yüzünü buruşturuyor",
+     "sonra_bekle": 0.3,
+     "sfx": []
+    }
+   ]
+  },
+  {
+   "ad": "Son",
+   "cumleler": [
+    {
+     "yazi": "Sonunda bağlandım; annem açtı ve 'evin telefonundan ara' dedi.",
+     "dayanak": "Kişisel anı (komik son)",
+     "sahne": "s6: Kapsül aynı balkonda, ilk karedeki kadraj ve pozda, telefon kulağında, utangaç gülümseme, kameraya bakıp sessiz göz kırpıyor",
+     "sonra_bekle": 0.3,
+     "sfx": []
+    }
+   ]
+  }
+ ]
+}
