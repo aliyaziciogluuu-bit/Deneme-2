@@ -409,3 +409,8 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 
 ### Başlık sorusu (10.12.2026 00:21, bilgi kontrolü RET'i)
 - Başlıkta "neden / kim / ne olur" sorusu varsa videoda cevabı gerçekten verilmeli. Videoda çözülmeyen konu bu kalıplarla sorulmaz; izleyiciye (ör. "sağır olursun") ima edilen sonuç kaynakta yoksa başlık yanıltıcıdır. "Herkes Merak Eder mi?" puanı başlıkla yapay olarak yükseltilmez; konu seçiminde 9 aranır.
+
+## Oturan köpek ve şerit dolgu (10.12.2026 10:51, z6 + z16)
+- nano-banana-pro oturan köpekte karın altına genital çiziyor: z6'da 2 kare, z16'da 2 kare iki tur üst üste. KURAL: Karamel varsayılan olarak **göğüs kesiti** (alt kenar tasma hizasında) ya da **ayakta önden**; oturan tam boy köpek istemi yazılmaz. Denetçi her köpekli karede karın altını yakın kesitle kontrol eder.
+- "Üst %24 boş gök" yazınca model dikey kareye yatay şerit yapıştırıyor (sert dikiş, kesik kaş). KURAL: istemde "one seamless continuous backdrop, no horizontal line"; makro karelerde "full-bleed, skin continues to all edges".
+- İki tur RET alan görsel üçüncü kez üretilmez; kabul edilen karelerin farklı kadrajıyla değiştirilir.

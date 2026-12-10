@@ -56,3 +56,7 @@ Kanal sahibinin isteği: "Çalışanlar bu puanlamalardan dersler çıkarsın ve
    ```
    Tahminin denetçinin puanıyla karşılaştırılır. Kendini olduğundan yüksek görmek de bir kusurdur; dürüst ol.
 4. Aynı kusur iki videoda tekrar ederse patron onu ajan tanımına kesin kural olarak ekler.
+
+## Kesin kural (10.12.2026): köpek pozu ve fon
+- Karamel istemlerde göğüs kesiti (alt kenar tasma hizası) ya da ayakta önden; oturan tam boy köpek yazma (nano-banana-pro karın altına genital çiziyor, z6+z16 dört kare).
+- Dikey karede üst boşluk için "one seamless continuous backdrop, no horizontal line"; makroda "full-bleed". Şerit dolgu yasak.
