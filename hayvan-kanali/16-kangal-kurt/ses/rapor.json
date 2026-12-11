@@ -267,10 +267,11 @@
  },
  "038": {
   "yazi": "Neden boyun?",
-  "duyulan": "Neden bu oyun?",
-  "hata": 2,
-  "sure": 0.88,
-  "uygun": false
+  "duyulan": "Neden boyun...",
+  "hata": 0,
+  "sure": 1.71,
+  "uygun": true,
+  "tek_basina": true
  },
  "039": {
   "yazi": "Kurtlar iri avlarda boğaza, başa ve buruna yöneliyor.",
