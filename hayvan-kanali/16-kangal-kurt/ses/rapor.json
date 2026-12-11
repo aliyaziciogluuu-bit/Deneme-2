@@ -200,11 +200,11 @@
  },
  "028": {
   "yazi": "Gece ağılda ne oluyor?",
-  "duyulan": "Gece alda ne oluyor?",
-  "hata": 1,
-  "sure": 1.3,
+  "duyulan": "Gece ağılda ne oluyor?",
+  "hata": 0,
+  "sure": 1.34,
   "uygun": true,
-  "yonetmen": "12.12.2026 02:00 seslendirme yönetmeni: YAZIM farkı (large-v3, 6 koşu; ses doğru). 028 sınırda, kanal sahibi dinleme listesinde."
+  "tek_basina": true
  },
  "029": {
   "yazi": "Başta anlattığım gece sahnesi, Ankara'daki çobanlara göre neredeyse hiç yaşanmıyor.",
@@ -737,10 +737,11 @@
  },
  "104": {
   "yazi": "İkisinde de kangalın en büyük silahı, orada olması.",
-  "duyulan": "İkisinde de Kangal'ın en büyük silahı ordu olması.",
-  "hata": 1,
-  "sure": 3.18,
-  "uygun": true
+  "duyulan": "İkisinde de Kangal'ın en büyük silahı orada olması.",
+  "hata": 0,
+  "sure": 3.52,
+  "uygun": true,
+  "tek_basina": true
  },
  "105": {
   "yazi": "Üçüncü yolun kapısı nasıl açılıyor?",
@@ -912,10 +913,12 @@
  },
  "129": {
   "yazi": "Büyük etçillerle ilgili geniş bir derleme yalnızca beş uygun çalışma bulabilmiş.",
-  "duyulan": "Büyük Etçilerle ilgili geniş bir derleme yalnızca beş uygun çalışma bulabilmiş.",
+  "duyulan": "Büyük etçilerle ilgili geniş bir derleme yalnızca beş uygun çalışma bulabilmiş.",
   "hata": 1,
-  "sure": 4.46,
-  "uygun": true
+  "sure": 5.32,
+  "uygun": true,
+  "tek_basina": true,
+  "yonetmen": "12.12.2026 02:52 patron: 5 denemede aynı yazım (etçiler/etçiller, çift l) → YAZIM; ESDEGER'e eklendi."
  },
  "130": {
   "yazi": "Beşten dördü, köpek olan yerde koyun kaybı riskinin daha düşük olabileceğine işaret ediyor.",
