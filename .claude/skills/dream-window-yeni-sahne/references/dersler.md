@@ -128,3 +128,11 @@ Shorts 1'deki "Fireplace" yazısı "Wood Stove" diye düzeltildi. Shorts 2'nin "
 ## Kısa Shorts (12–15 sn) nasıl yapılır (10 Aralık)
 - `sahne.json` > `shortsN` içine `"sure": 12` yaz; `tur` yerine geçer, bütün hareketler 12 sn'de kusursuz başa döner.
 - Kontrol: `kontrol.py <video> --sure 12 --en-az 12`. İlk kare yağmurlu/karlı pencere olmalı; yazı ilk saniyede okunmalı.
+
+## Görseldeki sabit olaylar canlandırılmalı ya da silinmeli (11 Aralık, 14 yılbaşı çatı katı)
+Kanal sahibi, görsele çizili havai fişeklerin videoda kıpırdamadan durduğunu yakaladı. Video ve Shorts zaten planlanmıştı, yeniden üretildi. Eskiler silinmedi, "Özel" yapıldı.
+- **Kural:** Taslakta görseldeki "olay" öğelerini (havai fişek, şimşek, kayan yıldız, uçan kuş, duman) ara. Her biri ya canlandırılır ya da `inpaint` ile silinir. Hareketsiz bir olay yapay görünür.
+- **Havai fişek:** `sahne.json` > `havai_fisek` (`tip: "renkli"`) çizili fişeği siler ve döngüye uyan gerçek patlamalar çizer. Ayarları `14-new-year-loft/sahne.json` dosyasında.
+- **Kanal sahibinin isteği:** büyük, renkli ve doğal fişek. Kalın çizgi ve neon renk "yapay" bulundu. İnce iz, parlayan uç, hafif duman ve renkli gök parlaması beğenildi.
+- **Karıncalanma:** Kıvılcımın parlaklığı her karede rastgele değişirse ya da ince çizgiler pikselden piksele atlarsa görüntü titrer. Parıltı yavaş bir sinüsle yapılır, çizim 2 kat büyük yapılıp küçültülür.
+- **Ölçüm:** titreşim kar kapalıyken ölçülür. Eski ayarlarla 0,77, yenilerle 0,29.
