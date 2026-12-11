@@ -61,3 +61,9 @@
 - Künyeler gercek_kaynaklar.json'da. Commons API 429 verdiği için bazı yazar adları eksik (yazar_kontrol alanı); yayından önce doldurulacak.
 - LİSANS: CC BY-SA fotoğrafları Kling ile canlandırmak uyarlama sayılır. 7 klip iptal (foto_p29_k, p14_k, p27_k, p18_k, p14b_k, kuzu_k, p19c_k); bu sahnelerde fotoğraf yavaş kaydırma/yakınlaştırma ile, atıfla kullanılır. foto_disi_k da iptal (fotoğrafta insan bacakları ve tasma ipi). Klip sayısı 24 → 16 (≈5,6 $; onaylı bütçenin altında).
 - Yapımcı eşleşmesi düzeltmesi: p18 = "Kangal köpeği 01" (dikey), p18g = "Anatolian głowa 057", p24 = "Anatoljski ovčar v teku" (yapımcının sandığı "guarding goats" değil).
+
+## 12.12.2026 00:30 – Klip denetimi (avlu-gorsel-denetci)
+- 23 klip, 0,3 sn kare taraması: 23 KABUL, KIRP/RET yok. kapak_k: temas yok, salya beyaz. yz_p14b_k: gözyaşı yok.
+- Not: klipler çok durağan; montajda yavaş zoom/kayma ve sık kesme ritmi şart (ilk 2 dk).
+- kurt_yan_k Replicate kredisi bittiği için üretilemedi (402).
+- Ders: Kling istemine somut fiil ("walks, turns head") yazılırsa durağanlık azalır.
