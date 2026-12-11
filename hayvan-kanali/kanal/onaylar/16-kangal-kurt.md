@@ -67,3 +67,4 @@
 - Not: klipler çok durağan; montajda yavaş zoom/kayma ve sık kesme ritmi şart (ilk 2 dk).
 - kurt_yan_k Replicate kredisi bittiği için üretilemedi (402).
 - Ders: Kling istemine somut fiil ("walks, turns head") yazılırsa durağanlık azalır.
+- 12.12.2026 00:54 kurt_yan_k (kredi sonrası) patron kare kontrolü: kurt yürüyor, 4 bacak, bozulma yok → KABUL (kalite kontrolde tekrar bakılacak). 24/24 klip hazır.
