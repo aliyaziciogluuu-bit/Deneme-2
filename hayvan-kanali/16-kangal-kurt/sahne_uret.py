@@ -55,7 +55,7 @@ S = [
 ("Vikipedi'ye göre kurtlar çoğunlukla", "CV", "cv_brol_03", "Wolf b-roll: otlak/açık alanda yürüyen kurt", dict(yab="abd")),
 ("İkinci yol: açık mera", "GR", "kart_yol2", "Bölüm kartı: '2. YOL' / 'AÇIK MERA'", dict(bas=("2. YOL", "AÇIK MERA"))),
 ("Sistemin zayıf yanı", "YG", "hava_mera", "Havadan gün batımı: açık mera, sürü, kenarda nöbet tutan 2 köpek", dict(plus="hava_mera_k")),
-("Vikipedi'ye göre sürü köpekleri yırtıcıya", "CF", "foto_p24", "Commons 'guarding goats, N. California' (720x540 DÜŞÜK çözünürlük; ABD'de sürü köpeği; yer adı yok)", dict(dusuk=True)),
+("Vikipedi'ye göre sürü köpekleri yırtıcıya", "CF", "foto_p15", "Kangal ayakta (Anatolian Shepherd Dog 01; p24 kangal tipi değil diye RET)", {}),
 ("Meranın çevresinde", "CFK", "foto_p0e", "APHIS (PD) sürü içinde kangal; klip: sürü otlarken kangal yavaş yürür", dict(k="foto_p0e_k")),
 ("Kangal gibi bazı ırklar", "CF", "foto_p30b", "Kozan 02 farklı kesit", {}),
 ("Karşıdaki kurt ne kadar", "CV", "cv_brol_04", "Wolf b-roll: kurt ailesi/yavrular", dict(yab="abd")),

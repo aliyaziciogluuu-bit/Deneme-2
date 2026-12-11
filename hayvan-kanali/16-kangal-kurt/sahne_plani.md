@@ -63,7 +63,7 @@ Tür kısaltmaları tabloda açık yazılı. `$`: paket A tutarı (YZ-KLİP = g�
 | 37 | 63–64 | 10 | COMMONS-VİDEO | cv_brol_03 | Wolf b-roll: otlak/açık alanda yürüyen kurt | 0.00 |
 | 38 | 65–66 | 7 | GRAFİK | kart_yol2 | Bölüm kartı: '2. YOL' / 'AÇIK MERA' | 0.00 |
 | 39 | 67–68 | 8 | YZ-GÖRSEL | hava_mera + klip hava_mera_k | Havadan gün batımı: açık mera, sürü, kenarda nöbet tutan 2 köpek | 0.15 (paket B) |
-| 40 | 69–70 | 12 | COMMONS-FOTO | foto_p24 | Commons 'guarding goats, N. California' (720x540 DÜŞÜK çözünürlük; ABD'de sürü köpeği; yer adı yok) | 0.00 |
+| 40 | 69–70 | 12 | COMMONS-FOTO | foto_p15 | Kangal ayakta (p24 kangal tipi değil, RET) | 0.00 |
 | 41 | 71–71 | 5 | COMMONS-FOTO+KLİP | foto_p0e + klip foto_p0e_k | APHIS (PD) sürü içinde kangal; klip: sürü otlarken kangal yavaş yürür | 0.35 |
 | 42 | 72–72 | 6 | COMMONS-FOTO | foto_p30b | Kozan 02 farklı kesit | 0.00 (paket C) |
 | 43 | 73–75 | 10 | COMMONS-VİDEO | cv_brol_04 | Wolf b-roll: kurt ailesi/yavrular | 0.00 |

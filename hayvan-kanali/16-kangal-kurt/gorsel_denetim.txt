@@ -20,3 +20,10 @@ yuruyen_kisi: KABUL
 kapak_agil_gece: RET – kurt gözleri koyun üstünde
 kapak_yuzyuze_2: RET – kırmızı ışık kan gibi, oran
 # gunbatimi (ilk sürüm): RET – köpek ölçeği büyük; yeni sürüm denetimde
+# 11.12.2026 23:51 turu (avlu-gorsel-denetci)
+kapak_vahsi_A3: KABUL (klipte salya kırmızılaşması ve temas için 0,3 sn tarama)
+gunbatimi: KABUL (yeni sürüm; bitiş yazısı üstte/sağ %30'da)
+foto_p0: KABUL
+foto_p0e: KABUL (tercih)
+foto_p24: RET – kangal tipi değil (dik kulaklı, maskesiz)
+# foto_p28: köpek tipik kangal değil, yalnız manzara/arka plan; foto_p19/p29-32/disi/kuzu/p8/p14/p15/p18/p18g/p27: kaydırma için KABUL
