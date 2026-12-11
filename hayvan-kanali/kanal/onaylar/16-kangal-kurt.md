@@ -68,3 +68,4 @@
 - kurt_yan_k Replicate kredisi bittiği için üretilemedi (402).
 - Ders: Kling istemine somut fiil ("walks, turns head") yazılırsa durağanlık azalır.
 - 12.12.2026 00:54 kurt_yan_k (kredi sonrası) patron kare kontrolü: kurt yürüyor, 4 bacak, bozulma yok → KABUL (kalite kontrolde tekrar bakılacak). 24/24 klip hazır.
+- 12.12.2026 01:41 Commons video indirici 2 saatlik üst sınıra ulaşıp durdu: upload.wikimedia.org her denemede 429 (Retry-After 600) verdi, 7 videodan hiçbiri inmedi. Yeniden başlatılmadı. Videolu sahneler için yedek (klip/fotoğraf) ya da kanal sahibinin kendi bilgisayarından indirmesi (indirilecekler.md) seçeneği soruldu.
