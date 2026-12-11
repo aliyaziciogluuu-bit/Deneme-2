@@ -45,3 +45,8 @@
 - "1 güzel": ana kapak **kapak_yuzyuze_1** (kurt ve kangal yüz yüze, dişler görünüyor, temas yok, kan yok).
 - Test ve karşılaştır alternatifi: kapak_vahsi_A2 (soğuk ışık).
 - Videonun 0:00 sahnesi aynı görselden klip (kapak_k): yerinde hırlama, temas ve ısırma yok. Kapak vaadi videoda gerçekten var.
+
+## 11.12.2026 23:45 – Vahşi kapak A3
+- Kanal sahibi: "Neden salyaları çıkardın, ilk görüntüyle aynı değil" (A2 farklı pozdu).
+- kapak_vahsi_A, nano-banana-pro düzenlemesiyle aynı poz korunarak yeniden yapıldı: salya beyaz/şeffaf, kırmızı ışık yok, kan yok, temas yok → kapak_vahsi_A3 (+ yazılı deneme kapak_deneme_A3.jpg). Maliyet ≈0,15 $.
+- Ayrıca gunbatimi2 (ölçek düzeltmesi: köpek omzu çobanın uyluğunda) üretildi, ≈0,15 $. Görsel denetçiye gidecek.
