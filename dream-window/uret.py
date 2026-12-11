@@ -384,8 +384,9 @@ class Sahne:
             return
         # renkli: her fişek parçacıklardan çizilir (canlı renkler, parlak çekirdek, iz bırakan kıvılcımlar, gökyüzü parlaması)
         self.fisek_renkli = True
-        PALET = {"kirmizi": (0.22, 0.25, 1.0), "yesil": (0.35, 1.0, 0.3), "mavi": (1.0, 0.6, 0.2), "mor": (1.0, 0.3, 0.85),
-                 "altin": (0.3, 0.78, 1.0), "pembe": (0.85, 0.45, 1.0), "gumus": (1.0, 1.0, 1.0), "turkuaz": (0.95, 0.9, 0.25)}
+        PALET = {k: tuple(0.82 * np.array(v) + 0.18 * np.array((0.75, 0.88, 1.0))) for k, v in {   # %18 sıcak beyaza: neon değil, gerçek fişek rengi
+                 "kirmizi": (0.25, 0.3, 1.0), "yesil": (0.4, 1.0, 0.45), "mavi": (1.0, 0.7, 0.35), "mor": (1.0, 0.45, 0.8),
+                 "altin": (0.35, 0.75, 1.0), "pembe": (0.8, 0.55, 1.0), "gumus": (1.0, 1.0, 1.0), "altin2": (0.4, 0.8, 1.0)}.items()}
         adlar = list(PALET)
         rng = np.random.default_rng(h.get("tohum", 88))
         a0, a1 = h.get("aralik", [2.0, 4.5])
@@ -394,15 +395,15 @@ class Sahne:
         t = rng.uniform(0, a1)
         while t < DONGU:
             for _ in range(2 if rng.random() < 0.22 else 1):
-                tip = rng.choice(["kure", "kure", "iki_renk", "cok_renk", "sogut", "halka"], p=[0.22, 0.13, 0.22, 0.18, 0.15, 0.10])
-                n = int(rng.integers(90, 150)) if tip != "halka" else int(rng.integers(60, 90))
+                tip = rng.choice(["kure", "iki_renk", "sogut"], p=[0.45, 0.33, 0.22])
+                n = int(rng.integers(170, 250)) if tip != "sogut" else int(rng.integers(110, 160))
                 if tip == "halka":                                   # düz halka, hafif eğik
                     aci = np.linspace(0, 2 * np.pi, n, endpoint=False) + rng.uniform(0, 1)
                     yon = np.stack([np.cos(aci), np.sin(aci) * rng.uniform(0.45, 0.9)], 1)
                 else:                                                # küre: üç boyutlu yönlerin izdüşümü (kenarda yoğun, gerçek fişek gibi)
                     v = rng.normal(size=(n, 3)); v /= np.linalg.norm(v, axis=1, keepdims=True)
                     yon = v[:, :2]
-                hiz = rng.uniform(0.85, 1.0, n)[:, None]
+                hiz = rng.uniform(0.72, 1.0, n)[:, None]
                 ana = adlar[int(rng.integers(len(adlar)))] if tip != "sogut" else "altin"
                 ikinci = adlar[int(rng.integers(len(adlar)))]
                 if tip == "cok_renk":
@@ -416,7 +417,7 @@ class Sahne:
                     "t0": (t + rng.uniform(0, 0.7)) % DONGU, "tip": tip, "yon": (yon * hiz).astype(np.float32), "renk": renk,
                     "R": float(rng.uniform(r0, r1)) * self.olcek, "omur": omur, "roket": float(rng.uniform(0.7, 1.0)),
                     "yer": (rng.uniform(x0_, x1_) * self.olcek, rng.uniform(y0_, y1_) * self.olcek),
-                    "parlak": float(rng.uniform(1.2, 1.5)), "ciziltı": rng.random(n).astype(np.float32),
+                    "parlak": float(rng.uniform(1.4, 1.8)), "ciziltı": rng.random(n).astype(np.float32),
                     "roket_renk": np.array(PALET[ana], np.float32) * 0.5 + 0.5})
             t += rng.uniform(a0, a1)
 
@@ -456,7 +457,8 @@ class Sahne:
 
     def _fisek_renkli_ciz(self, kare, t):
         K_ = self.olcek
-        kalin = max(2, int(round(2.2 * K_)))
+        ince = max(1, int(round(0.9 * K_)))
+        uc = max(1, int(round(1.3 * K_)))
         for f in self.fisekler:
             yas = (t - f["t0"]) % DONGU - f["roket"]
             if yas < -f["roket"] or yas > f["omur"]:
@@ -481,29 +483,37 @@ class Sahne:
             tuval = np.zeros((by1 - by0, bx1 - bx0, 3), np.float32)
             konum = lambda a: (np.array([cx - bx0, cy - by0], np.float32) + f["yon"] * (R * (1 - np.exp(-max(a, 0) / tau)))
                                + np.array([0, g * max(a, 0) ** 2 / 2], np.float32))
-            guc = f["parlak"] * min(yas / 0.05, 1.0) * np.exp(-yas / (L * 0.65)) * min((L - yas) / 0.7, 1.0)
-            beyaz = np.exp(-yas / 0.08)                            # patlama anında beyaza yakın parlak çekirdek
+            guc = f["parlak"] * min(yas / 0.06, 1.0) * np.exp(-yas / (L * 0.6)) * min((L - yas) / 0.8, 1.0)
+            beyaz = np.exp(-yas / 0.1)
             renk = f["renk"] * (1 - beyaz) + beyaz
-            if yas > L * 0.55:                                     # sönerken çıtırdayan pırıltı
-                kare_no = int(yas * 24)
-                acik = ((f["ciziltı"] * 7.3 + kare_no * 0.618) % 1.0) > 0.45
-                renk = renk * acik[:, None]
-            adim, iz = (0.05, 16) if tip == "sogut" else (0.04, 9)
-            onceki = konum(yas)
-            for k in range(1, iz + 1):
+            kare_no = int(yas * 24)
+            titrek = 0.75 + 0.25 * ((f["ciziltı"] * 13.7 + kare_no * 0.381) % 1.0)          # her kıvılcım kendi kendine titrer
+            if yas > L * 0.5:                                      # sönerken çıtırdama
+                titrek = titrek * (((f["ciziltı"] * 7.3 + kare_no * 0.618) % 1.0) > 0.5)
+            renk = renk * titrek[:, None]
+            adim, iz = (0.06, 14) if tip == "sogut" else (0.03, 7)
+            bas = konum(yas)
+            onceki = bas
+            for k in range(1, iz + 1):                            # ince, uca doğru parlaklaşan ışık izi
                 sonraki = konum(yas - k * adim)
-                w = guc * (1 - (k - 1) / iz) ** 1.5
-                if w < 0.02:
+                w = guc * 1.0 * (1 - k / (iz + 1)) ** 1.6
+                if w < 0.015:
                     break
                 for (xa, ya), (xb, yb), c in zip(onceki, sonraki, renk):
-                    cv2.line(tuval, (int(xa), int(ya)), (int(xb), int(yb)), (float(c[0] * w), float(c[1] * w), float(c[2] * w)), kalin)
+                    cv2.line(tuval, (int(xa), int(ya)), (int(xb), int(yb)), (float(c[0] * w), float(c[1] * w), float(c[2] * w)), ince, cv2.LINE_8)
                 onceki = sonraki
-            isik = tuval + cv2.GaussianBlur(tuval, (0, 0), 3.0 * K_) * 0.9 + cv2.GaussianBlur(tuval, (0, 0), 10 * K_) * 0.8
-            isik = (1 - np.exp(-isik * 1.3)) * 0.95                # yumuşak doyma: üst üste binen kıvılcımlar beyaz lekeye dönmesin
-            ort = f["renk"].mean(0)                               # gökyüzüne vuran yumuşak renkli parlama
+            for (xa, ya), c in zip(bas, renk):                     # kıvılcımın parlak ucu
+                cv2.circle(tuval, (int(xa), int(ya)), uc, (float(c[0] * guc * 1.8), float(c[1] * guc * 1.8), float(c[2] * guc * 1.8)), -1)
+            tuval = cv2.GaussianBlur(tuval, (0, 0), 0.9 * K_)      # resmin yumuşaklığına uysun
+            isik = tuval + cv2.GaussianBlur(tuval, (0, 0), 4 * K_) * 1.1 + cv2.GaussianBlur(tuval, (0, 0), 14 * K_) * 1.0
+            isik = 1 - np.exp(-isik * 1.6)
+            ort = f["renk"].mean(0)
             yy, xx = np.ogrid[0:by1 - by0, 0:bx1 - bx0]
-            parlama = np.exp(-(((xx - (cx - bx0)) ** 2 + (yy - (cy - by0)) ** 2) / (2 * (R * 0.8) ** 2))).astype(np.float32)
-            isik += parlama[..., None] * (ort * 0.10 * guc * (0.4 + 0.6 * beyaz))
+            mesafe = ((xx - (cx - bx0)) ** 2 + (yy - (cy - by0 + g * yas * yas / 3)) ** 2) / (2 * (R * 0.85) ** 2)
+            parlama = np.exp(-mesafe).astype(np.float32)
+            isik += parlama[..., None] * (ort * (0.07 * guc * (0.3 + 0.7 * beyaz)))
+            duman = min(yas / 0.8, 1.0) * max(0.0, 1 - yas / (L + 1.0))     # patlamadan kalan, fişeğin rengini alan ince duman
+            isik += parlama[..., None] * (ort * 0.5 + 0.5) * (0.035 * duman)
             kx0, ky0, kx1, ky1 = max(bx0, 0), max(by0, 0), min(bx1, G), min(by1, Y)   # görüntü dışına taşan kısım kesilir
             kare[ky0:ky1, kx0:kx1] += isik[ky0 - by0:ky1 - by0, kx0 - bx0:kx1 - bx0] * self.cam[ky0:ky1, kx0:kx1, None]
 
