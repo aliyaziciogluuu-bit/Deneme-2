@@ -480,16 +480,17 @@ class Sahne:
             bx1, by1 = bx0 + 2 * B, by0 + 2 * B + int(g * L * L / 2)
             if bx1 <= 0 or by1 <= 0 or bx0 >= G or by0 >= Y:
                 continue
-            tuval = np.zeros((by1 - by0, bx1 - bx0, 3), np.float32)
+            SS = 2                                                 # 2 kat büyük çizip küçült: kıvılcımlar piksel piksel atlamasın (karıncalanma olmasın)
+            tuval = np.zeros(((by1 - by0) * SS, (bx1 - bx0) * SS, 3), np.float32)
             konum = lambda a: (np.array([cx - bx0, cy - by0], np.float32) + f["yon"] * (R * (1 - np.exp(-max(a, 0) / tau)))
-                               + np.array([0, g * max(a, 0) ** 2 / 2], np.float32))
+                               + np.array([0, g * max(a, 0) ** 2 / 2], np.float32)) * SS
             guc = f["parlak"] * min(yas / 0.06, 1.0) * np.exp(-yas / (L * 0.6)) * min((L - yas) / 0.8, 1.0)
             beyaz = np.exp(-yas / 0.1)
             renk = f["renk"] * (1 - beyaz) + beyaz
-            kare_no = int(yas * 24)
-            titrek = 0.75 + 0.25 * ((f["ciziltı"] * 13.7 + kare_no * 0.381) % 1.0)          # her kıvılcım kendi kendine titrer
-            if yas > L * 0.5:                                      # sönerken çıtırdama
-                titrek = titrek * (((f["ciziltı"] * 7.3 + kare_no * 0.618) % 1.0) > 0.5)
+            faz = f["ciziltı"]
+            titrek = 0.88 + 0.12 * np.sin(2 * np.pi * (faz * 5.0 + yas * (1.5 + 2.0 * faz)))   # yavaş, yumuşak parıltı (kareden kareye zıplamaz)
+            olum = L * (0.55 + 0.45 * faz)                         # her kıvılcım kendi zamanında yumuşakça söner
+            titrek = titrek * np.clip((olum - yas) / 0.35, 0, 1)
             renk = renk * titrek[:, None]
             adim, iz = (0.06, 14) if tip == "sogut" else (0.03, 7)
             bas = konum(yas)
@@ -500,10 +501,13 @@ class Sahne:
                 if w < 0.015:
                     break
                 for (xa, ya), (xb, yb), c in zip(onceki, sonraki, renk):
-                    cv2.line(tuval, (int(xa), int(ya)), (int(xb), int(yb)), (float(c[0] * w), float(c[1] * w), float(c[2] * w)), ince, cv2.LINE_8)
+                    if c[1] > 0.004:
+                        cv2.line(tuval, (int(xa), int(ya)), (int(xb), int(yb)), (float(c[0] * w), float(c[1] * w), float(c[2] * w)), ince * SS, cv2.LINE_8)
                 onceki = sonraki
             for (xa, ya), c in zip(bas, renk):                     # kıvılcımın parlak ucu
-                cv2.circle(tuval, (int(xa), int(ya)), uc, (float(c[0] * guc * 1.8), float(c[1] * guc * 1.8), float(c[2] * guc * 1.8)), -1)
+                if c[1] > 0.004:
+                    cv2.circle(tuval, (int(xa), int(ya)), uc * SS, (float(c[0] * guc * 1.8), float(c[1] * guc * 1.8), float(c[2] * guc * 1.8)), -1)
+            tuval = cv2.resize(tuval, (bx1 - bx0, by1 - by0), interpolation=cv2.INTER_AREA)
             tuval = cv2.GaussianBlur(tuval, (0, 0), 0.9 * K_)      # resmin yumuşaklığına uysun
             isik = tuval + cv2.GaussianBlur(tuval, (0, 0), 4 * K_) * 1.1 + cv2.GaussianBlur(tuval, (0, 0), 14 * K_) * 1.0
             isik = 1 - np.exp(-isik * 1.6)
