@@ -74,3 +74,9 @@
 - 182/182 cümle (Gemini TTS, Charon). Ses tanıma farkı 7 cümle; seslendirme yönetmeni large-v3 ile 6'şar koşuda dinledi: 6 YAZIM, 1 GERÇEK HATA (038 "Neden boyun?" → "bu oyun"). 038 "ses": "Neden, boyun?" ile yeniden okutuldu, 3. denemede fark 0.
 - Kanal sahibi dinleme listesi: 000, 038, 028 (ağılda/alda sınırda), 027, 008, 034.
 - ESDEGER'e "bikipediyeye" eklendi.
+
+## 12.12.2026 02:12 – Çekim planı (yapımcı) ve patron notu
+- cekim_kur.py → cekimler.json: 130 çekim, n=182, eksik dosya yok, CV/CD yok (yedeklere çevrildi), ≈12,6 dk. İlk 2 dk en uzun çekim 5,7 sn.
+- Patron ölçümü: tavsiye bloğu 154–157 ≈16 sn ses + boşluklar ≈17–18 sn → 20 sn sınırı içinde (yapımcının 28 sn'si 158–159 "kurt insandan korkar mı" cümlelerini de saymış; onlar tavsiye değil).
+- Erken abone çağrısı (0:39–0:45) metin editörüne soruldu.
+- Gerçek kurt videosu gelirse ilk yenilenecek yer: cümle 73–102 ve 147–154.
