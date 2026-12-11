@@ -187,5 +187,264 @@
   "hata": 0,
   "sure": 2.47,
   "uygun": true
+ },
+ "027": {
+  "yazi": "Birinci yol: gece ağıl.",
+  "duyulan": "Birinci yol",
+  "hata": 2,
+  "sure": 0.74,
+  "uygun": false
+ },
+ "028": {
+  "yazi": "Gece ağılda ne oluyor?",
+  "duyulan": "Gece ağılda ne oluyor?",
+  "hata": 0,
+  "sure": 2.92,
+  "uygun": true
+ },
+ "029": {
+  "yazi": "Başta anlattığım gece sahnesi, Ankara'daki çobanlara göre neredeyse hiç yaşanmıyor.",
+  "duyulan": "Başta anlattığım gece sahnesi Ankara'daki çobanlara göre neredeyse hiç yaşanmıyor.",
+  "hata": 0,
+  "sure": 4.7,
+  "uygun": true
+ },
+ "030": {
+  "yazi": "Ağılda sürüyü koruyan yalnızca çoban değil.",
+  "duyulan": "Ağılda sürüyü koruyan yalnızca çoban değil.",
+  "hata": 0,
+  "sure": 2.16,
+  "uygun": true
+ },
+ "031": {
+  "yazi": "Sarıyar çevresinde bir sürüye sürünün büyüklüğüne göre iki ile altı köpek düşüyor.",
+  "duyulan": "Sarıyer çevresinde bir sürüye, sürü'nün büyüklüğüne göre iki ile altı köpek düşüyor.",
+  "hata": 1,
+  "sure": 4.68,
+  "uygun": true
+ },
+ "032": {
+  "yazi": "Yanlarında genellikle sürü başına bir çoban da bulunuyor.",
+  "duyulan": "Yanlarında genellikle sürü başına bir çoban da bulunuyor.",
+  "hata": 0,
+  "sure": 2.86,
+  "uygun": true
+ },
+ "033": {
+  "yazi": "Gece sürüyü bekleyen tek bir kangal değil, köpeklerden ve çobandan oluşan bir ekip.",
+  "duyulan": "Gece sürüyü bekleyen tek bir kangal değil, köpeklerden ve çobandan oluşan bir ekip.",
+  "hata": 0,
+  "sure": 4.36,
+  "uygun": true
+ },
+ "034": {
+  "yazi": "Boynundaki çivili tasma süs mü?",
+  "duyulan": "Boynundaki çivili tasma süslü mü?",
+  "hata": 1,
+  "sure": 1.86,
+  "uygun": false
+ },
+ "035": {
+  "yazi": "Hayır; ona kurt tasması da deniyor.",
+  "duyulan": "Hayır, ona kurt tasması da deniyor.",
+  "hata": 0,
+  "sure": 2.16,
+  "uygun": true
+ },
+ "036": {
+  "yazi": "Vikipedi'ye göre bu tasmaların işi, başka bir hayvanın köpeğin boynunu ısırmasını önlemek.",
+  "duyulan": "Wikipedia'ya göre bu tasmaların işi başka bir hayvanın köpeğin boynunu ısırmasını önlemek.",
+  "hata": 0,
+  "sure": 4.68,
+  "uygun": true
+ },
+ "037": {
+  "yazi": "Aynı sayfa, bu tür tasmaların eski Yunan'a kadar uzandığını yazıyor.",
+  "duyulan": "Aynı sayfa bu tür tasmaların eski Yunan'a kadar uzandığını yazıyor.",
+  "hata": 0,
+  "sure": 3.44,
+  "uygun": true
+ },
+ "038": {
+  "yazi": "Neden boyun?",
+  "duyulan": "Neden boyun?",
+  "hata": 0,
+  "sure": 0.76,
+  "uygun": true
+ },
+ "039": {
+  "yazi": "Kurtlar iri avlarda boğaza, başa ve buruna yöneliyor.",
+  "duyulan": "Kurtlar iri avlarda boğaza, başa ve buruna yöneliyor.",
+  "hata": 0,
+  "sure": 3.38,
+  "uygun": true
+ },
+ "040": {
+  "yazi": "Bize göre tasma, kurdun en çok yöneldiği yeri kapatmaya çalışıyor.",
+  "duyulan": "Bize göre tasma kurdun en çok yöneldiği yeri kapatmaya çalışıyor.",
+  "hata": 0,
+  "sure": 3.46,
+  "uygun": true
+ },
+ "041": {
+  "yazi": "Çivili tasmanın gerçekte ne kadar koruduğunu ölçen bir çalışma bulamadık.",
+  "duyulan": "Çivili tasmanın gerçekte ne kadar koruduğunu ölçen bir çalışma bulamadık.",
+  "hata": 0,
+  "sure": 3.44,
+  "uygun": true
+ },
+ "042": {
+  "yazi": "Tasma bir zırh değil; köpeğin de risk altında olduğunun işareti.",
+  "duyulan": "Tasma bir zırh değil, köpeğin de risk altında olduğunun işareti.",
+  "hata": 0,
+  "sure": 3.14,
+  "uygun": true
+ },
+ "043": {
+  "yazi": "Kangal tam olarak nasıl bir hayvan?",
+  "duyulan": "Kangal tam olarak nasıl bir hayvan?",
+  "hata": 0,
+  "sure": 1.8,
+  "uygun": true
+ },
+ "044": {
+  "yazi": "Bir Türk makalesi kangalın görünüşünü adeta bir aslana benzetiyor.",
+  "duyulan": "Bir Türk makalesi, Kangal'ın görünüşünü adeta bir aslana benzetiyor.",
+  "hata": 0,
+  "sure": 3.66,
+  "uygun": true
+ },
+ "045": {
+  "yazi": "Kafası iri; göz, kulak ve ağız çevresinden burnunun üstüne kadar inen siyah bir maskesi var.",
+  "duyulan": "Kafası iri, göz, kulak ve ağız çevresinden burnunun üstüne kadar inen siyah bir maskesi var.",
+  "hata": 0,
+  "sure": 5.24,
+  "uygun": true
+ },
+ "046": {
+  "yazi": "Zor koşullara, aşırı sıcağa ve soğuğa dayanıklı olduğu yazılıyor.",
+  "duyulan": "zor koşullara aşırı sıcağa ve soğuğa dayanıklı olduğu yazılıyor.",
+  "hata": 0,
+  "sure": 3.62,
+  "uygun": true
+ },
+ "047": {
+  "yazi": "Güçlü yapısına rağmen çok hızlı koşabildiği de belirtiliyor.",
+  "duyulan": "güçlü yapısına rağmen çok hızlı koşabildiği de belirtiliyor.",
+  "hata": 0,
+  "sure": 2.78,
+  "uygun": true
+ },
+ "048": {
+  "yazi": "Yetişkin kangallar ihtiyatlı oluşlarıyla dikkat çekiyor.",
+  "duyulan": "Yetişkin kangallar ihtiyatlı oluşlarıyla dikkat çekiyor.",
+  "hata": 0,
+  "sure": 2.78,
+  "uygun": true
+ },
+ "049": {
+  "yazi": "Ne kadar iri?",
+  "duyulan": "Ne kadar iri?",
+  "hata": 0,
+  "sure": 0.72,
+  "uygun": true
+ },
+ "050": {
+  "yazi": "Irk tarifine göre erkek bir kangal elli ile altmış kilo geliyor.",
+  "duyulan": "Irk tarifine göre erkek bir kangal 50 ile 60 kilo geliyor.",
+  "hata": 0,
+  "sure": 3.32,
+  "uygun": true
+ },
+ "051": {
+  "yazi": "Omuz yüksekliği yetmiş dört ile seksen bir santimetre arasında.",
+  "duyulan": "Omuz yüksekliği 74 ila 81 cm arasında.",
+  "hata": 0,
+  "sure": 3.12,
+  "uygun": true
+ },
+ "052": {
+  "yazi": "Dişiler biraz daha hafif: kırk bir ile elli dokuz kilo.",
+  "duyulan": "Dişiler biraz daha hafif, 41 ile 59 kilo.",
+  "hata": 0,
+  "sure": 3.02,
+  "uygun": true
+ },
+ "053": {
+  "yazi": "Kurt da küçük bir rakip değil: köpekgiller ailesinin en büyük yaşayan yabani üyesi.",
+  "duyulan": "Kurt da küçük bir rakip değil, köpekgiller ailesinin en büyük yaşayan yabani üyesi.",
+  "hata": 0,
+  "sure": 4.64,
+  "uygun": true
+ },
+ "054": {
+  "yazi": "Karşı karşıya gelen iki iri ve hazırlıklı hayvan var.",
+  "duyulan": "karşı karşıya gelen iki iri ve hazırlıklı hayvanlar.",
+  "hata": 2,
+  "sure": 3.16,
+  "uygun": false
+ },
+ "055": {
+  "yazi": "Köpeğin bekçilik becerisi büyük ölçüde içgüdüsel; yavruyken sürüye bağlanmasına dayanıyor.",
+  "duyulan": "Köpeğin bekçilik becerisi büyük ölçüde içgüdüsel, yavru iken sürüye bağlanmasına dayanıyor.",
+  "hata": 2,
+  "sure": 4.86,
+  "uygun": false
+ },
+ "056": {
+  "yazi": "Uzmanlar yavruların dört beş haftalıkken sürüyle yaşamaya başlamasını öneriyor.",
+  "duyulan": "Uzmanlar, yavruların 4-5 haftalıkken sürüyle yaşamaya başlamasını öneriyor.",
+  "hata": 0,
+  "sure": 3.94,
+  "uygun": true
+ },
+ "057": {
+  "yazi": "Bağlanmanın büyük ölçüde koku yoluyla olduğu düşünülüyor.",
+  "duyulan": "bağlanmanın büyük ölçüde koku yoluyla olduğu düşünülüyor.",
+  "hata": 0,
+  "sure": 3.35,
+  "uygun": true
+ },
+ "058": {
+  "yazi": "Köpeğin sürüye bağlanma dönemi üç ile on altı haftalık arasında.",
+  "duyulan": "Köpeğin süreye bağlanma dönemi 3 ila 16 haftalık arasında.",
+  "hata": 1,
+  "sure": 3.84,
+  "uygun": true
+ },
+ "059": {
+  "yazi": "Eğitim, mümkünse doğumdan itibaren her gün düzenli ilgi ve yönetim gerektiriyor.",
+  "duyulan": "Eğitim, mümkünse doğumdan itibaren her gün düzenli ilgi ve yönetim gerektiriyor.",
+  "hata": 0,
+  "sure": 4.84,
+  "uygun": true
+ },
+ "060": {
+  "yazi": "Köpek iki yaşına gelmeden güvenilir sayılmıyor.",
+  "duyulan": "köpek iki yaşına gelmeden güvenilir sayılmıyor.",
+  "hata": 0,
+  "sure": 2.74,
+  "uygun": true
+ },
+ "061": {
+  "yazi": "Ankara'daki çobanlara göre birinci yol kapalı görünüyor: ağılın çevresi köpek, çoban ve tasmayla dolu.",
+  "duyulan": "Ankara'daki çobanlara göre birinci yol kapalı görünüyor. Ağalın çevresi köpek, çoban ve tasmayla dolu.",
+  "hata": 1,
+  "sure": 6.36,
+  "uygun": true
+ },
+ "062": {
+  "yazi": "Vikipedi'ye göre kurtlar çoğunlukla hayvanlar otlarken saldırıyor, ama ara sıra çitli ağıla da giriyor.",
+  "duyulan": "Wikipedia'ya göre kurtlar çoğunlukla hayvandan otlarken saldırıyor ama ara sıra çitli ağla da giriyor.",
+  "hata": 2,
+  "sure": 5.66,
+  "uygun": false
+ },
+ "063": {
+  "yazi": "Kurt ağıldan geçemezse nereye yönelir?",
+  "duyulan": "Kurt ağıldan geçemezse nereye yönelir?",
+  "hata": 0,
+  "sure": 2.38,
+  "uygun": true
  }
 }

@@ -126,3 +126,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - Ücretli tanıtım YOK (kanal sahibi kararı aynen sürer; organik tutan video için bile önerilmez).
 - Harcama onay kuralları aynen. Yeniden değerlendirme 15.01.2027.
 - 11.12.2026 23:59 16-kangal-kurt (uzun video, paket B onaylı 15–17 $): 19 nano-pro görsel ≈2,85 $ + kapak denemeleri (4+A2+A3) ≈0,90 $ + gunbatimi2 ≈0,15 $ + 12 Kling klip ≈4,20 $ (üretiliyor). Toplam ≈8,10 $. Kalan planlı: 4 klip (kapak_k, foto_p0_k, foto_p0e_k, gunbatimi_k) ≈1,40 $ + seslendirme. Lisans nedeniyle 8 klip iptal (≈2,80 $ tasarruf).
+- 12.12.2026 00:28 16-kangal-kurt: Replicate kredisi bitti (402). 23/24 klip hazır; kurt_yan_k üretilemedi. Seslendirme 3. sahnede, sonraki sahneler kredi gelene kadar duracak. Kanal sahibinden kredi yüklemesi istendi.
