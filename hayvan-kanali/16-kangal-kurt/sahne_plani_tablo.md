@@ -4,20 +4,20 @@
 |---|---|---|---|---|---|---|
 | 1 | 1–2 | 7 | YZ-KLİP | kapak_kangal_kurt + klip kapak_k | KAPAK sahnesi: siyah zeminde önde kangal göğüs kesiti, arkada karanlıkta iki kurt gözü; ağır yakınlaşma (kapak vaadi = ilk 6 sn) | 0.35 |
 | 2 | 3–3 | 3 | YZ-KLİP | goz_gece + klip goz_k | Gece, yalnız bir çift kehribar kurt gözü parlıyor (gövde yok) | 0.50 |
-| 3 | 4–4 | 4 | COMMONS-FOTO | foto_p29 + klip foto_p29_k | Kozan fotoğrafı: çoban sırtı dönük yürüyor, kangal yanında (sheet #29) ⚠ BY-SA uyarlama: lisans kararı | 0.00 (paket B) |
+| 3 | 4–4 | 4 | YZ-GÖRSEL | yz_p29 + klip yz_p29_k | YZ: çoban uzakta sırtı dönük, önde kangal göğüs kesiti, arkada sürü (yer adı yok) | 0.15 (paket B) |
 | 4 | 5–5 | 3 | COMMONS-DİĞER | cd_havadan_surgu | Commons ara: 'sheep flock steppe aerial', 'drone sheep Turkey' — YEDEK: YG hava_surgu 0,15 | 0.00 |
 | 5 | 6–7 | 7 | GRAFİK | gr_yol_haritasi | Harita kartı: sürü simgesi, 3 ok (AĞIL / AÇIK MERA / GERİDE KALAN) | 0.00 |
 | 6 | 8–8 | 8 | COMMONS-DİĞER | cd_nallihan | Commons ara: 'Nallıhan', 'Sarıyar Barajı', 'Ankara Nallıhan mountain' — YEDEK: CF foto_p8 | 0.00 |
 | 7 | 9–9 | 8 | GRAFİK | gr_nokta_12 | 100 noktadan 12 altın (yüzde 12) / 200 noktadan 7 altın (yüzde 3,5) | 0.00 |
 | 8 | 10–11 | 8 | COMMONS-FOTO | foto_p0 + klip foto_p0_k | APHIS sürü + kangal (PD, 5184 px; sheet #0) | 0.00 (paket B) |
 | 9 | 12–13 | 9 | COMMONS-FOTO | foto_p30 | Kozan 02: çoban + kangal + keçiler (sheet #30) | 0.00 |
-| 10 | 14–15 | 6 | COMMONS-FOTO | foto_p14 + klip foto_p14_k | Kangal baş yakın çekim, siyah maske (brewbooks; sheet #14) ⚠ BY-SA uyarlama: lisans kararı | 0.00 (paket B) |
-| 11 | 16–16 | 8 | COMMONS-DİĞER | cd_hitit_arsiv | Commons ara: 'Hittite relief Alaca Höyük', 'Hittite seal'; yalnız künyesi açık, tarihi belli — YEDEK: GR zaman çizgisi (Hitit dönemi → 2004 makalesi) | 0.00 |
+| 10 | 14–15 | 6 | COMMONS-FOTO | foto_p14 | Kangal baş yakın çekim, siyah maske (brewbooks; sheet #14); Sivas cümlesi: gerçek foto, kaydırma | 0.00 (paket C) |
+| 11 | 16–16 | 8 | YZ-GÖRSEL | yz_p14 + klip yz_p14_k | YZ: kangal baş portresi (yer adı geçmeyen komşu cümle; Sivas cümlesinde foto_p14 sabit kalır) | 0.15 (paket B) |
 | 12 | 17–17 | 5 | COMMONS-DİĞER | cd_bozkir_yayla | Commons ara: 'Central Anatolia steppe', 'Anatolian highland pasture' — YEDEK: CF foto_p8 | 0.00 |
 | 13 | 18–19 | 10 | COMMONS-FOTO | foto_p8 | Gölet yamacında kangal + koyun (3258 px; sheet #8) | 0.00 |
-| 14 | 20–20 | 6 | COMMONS-FOTO+KLİP | foto_disi + klip foto_disi_k | Commons 'Kangal female.jpg' (CC0, 4560x2992; temas sayfasında yok, kare kontrolü gerek); klip: soluk alma, kulak oynatma — YEDEK: CF foto_p19 | 0.35 |
+| 14 | 20–20 | 6 | YZ-GÖRSEL | yz_disi + klip yz_disi_k | YZ: dişi kangal sakin portre (foto_disi insan bacağı/ip nedeniyle bırakıldı) | 0.15 (paket B) |
 | 15 | 21–21 | 6 | COMMONS-FOTO | foto_p18 | Kangal köpeği 01 (2250x3346 dikey; sheet #18) yavaş dikey kayma | 0.00 (paket C) |
-| 16 | 22–22 | 6 | COMMONS-FOTO | foto_p27 + klip foto_p27_k | Kozan: sakin kangal ve keçiler (sheet #27) ⚠ BY-SA uyarlama: lisans kararı | 0.00 (paket B) |
+| 16 | 22–22 | 6 | YZ-GÖRSEL | yz_p27 + klip yz_p27_k | YZ: sakin kangal, arkada keçiler (yer adı yok) | 0.15 (paket B) |
 | 17 | 23–24 | 5 | COMMONS-FOTO | foto_p32 | Kozan 04: çoban + kangal (sheet #32) | 0.00 (paket C) |
 | 18 | 25–27 | 12 | COMMONS-DİĞER | cd_coban_portre | Commons ara: 'Turkish shepherd', 'çoban Anadolu yayla'; yaşlı çoban portresi — YEDEK: CF foto_p31 | 0.00 |
 | 19 | 28–29 | 4 | GRAFİK | kart_yol1 | Bölüm kartı: '1. YOL' / 'GECE AĞIL' (koyu lacivert, baslik alanı) | 0.00 |
@@ -28,20 +28,20 @@
 | 24 | 38–39 | 6 | COMMONS-FOTO | foto_tasma | Commons 'Kangal dog with spikey collar, Turkey' (692x641, DÜŞÜK çözünürlük, kısa ve küçük yakınlaşma) — YEDEK: YG tasma_makro2 0,15 | 0.00 |
 | 25 | 40–41 | 9 | COMMONS-VİDEO | cv_brol_01 | Wolf b-roll: kurt yürüyüşü/yan profil (genel; yer adı yok) | 0.00 |
 | 26 | 42–43 | 10 | COMMONS-FOTO | foto_p19b | Kangal profil, farklı kesit + tasma (sheet #19 geniş) | 0.00 |
-| 27 | 44–45 | 8 | COMMONS-FOTO | foto_p18b + klip foto_p18_k | Kangal köpeği 01 geniş, aslan benzetmesi (sheet #18) ⚠ BY-SA uyarlama: lisans kararı | 0.00 (paket B) |
-| 28 | 46–46 | 7 | COMMONS-FOTO | foto_p14b + klip foto_p14b_k | Baş yakın kesit: siyah maske net (sheet #14) ⚠ BY-SA uyarlama: lisans kararı | 0.00 (paket B) |
+| 27 | 44–45 | 8 | YZ-GÖRSEL | yz_p18 + klip yz_p18_k | YZ: kangal göğüs kesiti, kalın boyun tüyü (aslan benzetmesi) | 0.15 (paket B) |
+| 28 | 46–46 | 7 | YZ-GÖRSEL | yz_p14b + klip yz_p14b_k | YZ: baş yakın kesit, siyah maske net | 0.15 (paket B) |
 | 29 | 47–49 | 12 | COMMONS-FOTO | foto_p28 | Doğubayazıt: karlı yamaçta kangal, arkada kale (sheet #28); yer iddiası yok | 0.00 |
 | 30 | 50–52 | 12 | GRAFİK | gr_olcek | Büyük altın '74–81 cm' + alt: erkek 50–60 kg, dişi 41–59 kg | 0.00 |
 | 31 | 53–53 | 5 | COMMONS-FOTO | foto_p27b | Kozan: kangal yan görünüş (sheet #27) | 0.00 (paket C) |
 | 32 | 54–55 | 11 | COMMONS-VİDEO | cv_brol_02 | Wolf b-roll: iri kurt yakın/orta plan | 0.00 |
-| 33 | 56–57 | 10 | COMMONS-FOTO | foto_kuzu + klip foto_kuzu_k | Commons 'Kangal and Lamb.jpg' (1242x1178; CC BY-SA 4.0) ⚠ BY-SA uyarlama: lisans kararı | 0.00 (paket B) |
+| 33 | 56–57 | 10 | YZ-GÖRSEL | yz_kuzu + klip yz_kuzu_k | YZ: kangal göğüs kesiti, yanında bir kuzu (temas yok) | 0.15 (paket B) |
 | 34 | 58–59 | 9 | COMMONS-FOTO | foto_6ay | Commons 'Kangal at 6 months old.jpg' (3164 px) | 0.00 |
 | 35 | 60–61 | 9 | COMMONS-FOTO | foto_yavrular | Commons 'Kangal puppies.jpg' (1241 px) | 0.00 |
 | 36 | 62–62 | 7 | YZ-GÖRSEL | agil_kapali | Gece ağıl çevresi: çit, 3 köpek (biri tasmalı), çoban fenerle; sakin, kapalı çember | 0.15 (paket C) |
 | 37 | 63–64 | 10 | COMMONS-VİDEO | cv_brol_03 | Wolf b-roll: otlak/açık alanda yürüyen kurt | 0.00 |
 | 38 | 65–66 | 7 | GRAFİK | kart_yol2 | Bölüm kartı: '2. YOL' / 'AÇIK MERA' | 0.00 |
 | 39 | 67–68 | 8 | YZ-GÖRSEL | hava_mera + klip hava_mera_k | Havadan gün batımı: açık mera, sürü, kenarda nöbet tutan 2 köpek | 0.15 (paket B) |
-| 40 | 69–70 | 12 | COMMONS-FOTO | foto_p24 | Commons 'guarding goats, N. California' (720x540 DÜŞÜK çözünürlük; ABD'de sürü köpeği; yer adı yok) | 0.00 |
+| 40 | 69–70 | 12 | COMMONS-FOTO | foto_p15 | Kangal ayakta (Anatolian Shepherd Dog 01; p24 kangal tipi değil diye RET) | 0.00 |
 | 41 | 71–71 | 5 | COMMONS-FOTO+KLİP | foto_p0e + klip foto_p0e_k | APHIS (PD) sürü içinde kangal; klip: sürü otlarken kangal yavaş yürür | 0.35 |
 | 42 | 72–72 | 6 | COMMONS-FOTO | foto_p30b | Kozan 02 farklı kesit | 0.00 (paket C) |
 | 43 | 73–75 | 10 | COMMONS-VİDEO | cv_brol_04 | Wolf b-roll: kurt ailesi/yavrular | 0.00 |
@@ -110,7 +110,7 @@
 | 106 | 170–170 | 7 | YZ-KLİP | kurt_uzaklasir + klip kurt_uzaklasir_k | Siyah arka: yalnız iki kehribar göz karanlıkta yavaşça uzaklaşıp sönüyor; önde bulanık kangal omzu | 0.50 |
 | 107 | 171–171 | 8 | COMMONS-FOTO | foto_p0d | APHIS sürü + kangal 4. kesit | 0.00 (paket C) |
 | 108 | 172–173 | 14 | GRAFİK | gr_yol_ozet | Yol haritası özeti: 2 ok soluk, 3. ok altın; alt satır boş (animasyonlu klip önerilir) | 0.00 |
-| 109 | 174–175 | 9 | COMMONS-FOTO | foto_p19c + klip foto_p19c_k | Kangal profil, tasma ve bakış ⚠ BY-SA uyarlama: lisans kararı | 0.00 (paket B) |
+| 109 | 174–175 | 9 | YZ-GÖRSEL | yz_p19c + klip yz_p19c_k | YZ: kangal profil, çivili tasma ve bakış | 0.15 (paket B) |
 | 110 | 176–176 | 8 | YZ-GÖRSEL | kurt_yan + klip kurt_yan_k | Gri kurt yan profil gün ışığı, ağzı kapalı; uzun bacak, düz sarkık kuyruk, kehribar göz | 0.15 (paket B) |
 | 111 | 177–177 | 5 | COMMONS-FOTO | foto_p14d | Kangal portre | 0.00 (paket C) |
 | 112 | 178–179 | 13 | COMMONS-VİDEO | cv_song | 'Song by Wolf at Twilight' (CC BY 4.0, Shiv's fotografia; sessiz): alacakaranlıkta uluyan kurt; yer adı yok | 0.00 |
