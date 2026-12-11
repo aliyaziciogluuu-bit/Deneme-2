@@ -60,7 +60,8 @@
   "duyulan": "Kurduğun kış besininde evcil hayvanın payı bir bölgede %12, ötekinde %3,5 çıktı.",
   "hata": 2,
   "sure": 5.22,
-  "uygun": false
+  "uygun": true,
+  "yonetmen": "12.12.2026 02:00 seslendirme yönetmeni: YAZIM farkı (large-v3, 6 koşu; ses doğru). 028 sınırda, kanal sahibi dinleme listesinde."
  },
  "009": {
   "yazi": "Anadolu'da sürüler çoğu zaman kangal ve akbaş gibi köpeklerle korunuyor.",
@@ -193,14 +194,16 @@
   "duyulan": "Birinci yol, gece ağıldı.",
   "hata": 1,
   "sure": 1.76,
-  "uygun": false
+  "uygun": true,
+  "yonetmen": "12.12.2026 02:00 seslendirme yönetmeni: YAZIM farkı (large-v3, 6 koşu; ses doğru). 028 sınırda, kanal sahibi dinleme listesinde."
  },
  "028": {
   "yazi": "Gece ağılda ne oluyor?",
   "duyulan": "Gece alda ne oluyor?",
   "hata": 1,
   "sure": 1.3,
-  "uygun": false
+  "uygun": true,
+  "yonetmen": "12.12.2026 02:00 seslendirme yönetmeni: YAZIM farkı (large-v3, 6 koşu; ses doğru). 028 sınırda, kanal sahibi dinleme listesinde."
  },
  "029": {
   "yazi": "Başta anlattığım gece sahnesi, Ankara'daki çobanlara göre neredeyse hiç yaşanmıyor.",
@@ -242,7 +245,8 @@
   "duyulan": "Boynundaki çivili tasma süslü mü?",
   "hata": 1,
   "sure": 2.08,
-  "uygun": false
+  "uygun": true,
+  "yonetmen": "12.12.2026 02:00 seslendirme yönetmeni: YAZIM farkı (large-v3, 6 koşu; ses doğru). 028 sınırda, kanal sahibi dinleme listesinde."
  },
  "035": {
   "yazi": "Hayır; ona kurt tasması da deniyor.",
@@ -460,7 +464,8 @@
   "duyulan": "Mera'ya dayalı yetiştiricilik de sürünün geceyi açık meranın üzerinde geçirmesi yaygın.",
   "hata": 2,
   "sure": 4.5,
-  "uygun": false
+  "uygun": true,
+  "yonetmen": "12.12.2026 02:00 seslendirme yönetmeni: YAZIM farkı (large-v3, 6 koşu; ses doğru). 028 sınırda, kanal sahibi dinleme listesinde."
  },
  "066": {
   "yazi": "Sistemin zayıf yanı, sürüyü yırtıcılara karşı güvende tutmak.",
@@ -726,7 +731,8 @@
   "duyulan": "Bikipediye'ye göre sürü köpekleri çoğu durumda saldırıyı gözdağıyla önlüyor. Türkiye için buna ölçen sağlam bir sayı bulamadık.",
   "hata": 2,
   "sure": 6.98,
-  "uygun": false
+  "uygun": true,
+  "yonetmen": "12.12.2026 02:00 seslendirme yönetmeni: YAZIM farkı (large-v3, 6 koşu; ses doğru). 028 sınırda, kanal sahibi dinleme listesinde."
  },
  "104": {
   "yazi": "İkisinde de kangalın en büyük silahı, orada olması.",

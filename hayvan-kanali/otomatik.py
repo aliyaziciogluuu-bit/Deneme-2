@@ -97,7 +97,7 @@ def dosya_denetle(d, klasor, cek, yer):
             c.pop("klip"), c.pop("kx", None)
             degisti = True
         g = c.get("gorsel")
-        if g and not (klasor / "gorseller" / f"{g}.jpg").exists():
+        if g and not any((klasor / "gorseller").glob(f"{g}.*")):  # 12 Ara: grafik kartları .png (video.py her uzantıyı okur)
             d.hata.append(f"{yer} çekim {j}: görsel '{g}' yok")
         if c.get("klip") and not (klasor / "klipler" / f"{c['klip']}.mp4").exists():
             d.hata.append(f"{yer} çekim {j}: klip '{c['klip']}' yok")
@@ -111,7 +111,7 @@ def guncellik(d, klasor, yer):
         d.yapilacak.append(f"{yer}: video yok → üretim hattı")
         return "uret"
     kaynaklar = [klasor / "senaryo.json", klasor / "cekimler.json"]
-    gorsel = list((klasor / "gorseller").glob("*.jpg")) + list((klasor / "klipler").glob("*.mp4"))
+    gorsel = list((klasor / "gorseller").glob("*.jpg")) + list((klasor / "gorseller").glob("*.png")) + list((klasor / "klipler").glob("*.mp4"))
     cek = oku(klasor / "cekimler.json")
     if cek:  # Shorts'un gorseller/ klasörü ana videoya bağlı: yalnızca bu videonun kullandığı dosyalar sayılır
         ad = {x for c in cek.get("cekimler", []) for x in (c.get("gorsel"), c.get("klip")) if x}
