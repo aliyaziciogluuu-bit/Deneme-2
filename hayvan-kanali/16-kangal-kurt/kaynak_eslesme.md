@@ -21,6 +21,28 @@ Etiketler: **G** geçiş/soru/kanal sözü/çerçeve (bilgi içermez); **BG** 'B
 Açılamayan siteler (ağ kısıtı: 'getaddrinfo ENOTFOUND'): cheetah.org, pbs.org, cambridge.org, bioone.org, link.springer.com, agris.fao.org, open.metu.edu.tr, acikerisim.cumhuriyet.edu.tr, vetzoo.lsmuni.lt, eurekalert.org, nature.com, nps.gov, aphis.usda.gov, sanangelo.tamu.edu, irep.ntu.ac.uk, ticino.ch, agrilifeextension.tamu.edu, wilderness-society.org, journals.uair.arizona.edu, alomaliye.com, normkararlarbilgibankasi.anayasa.gov.tr. Bu siteler için başka siteden aynı içerik aranmadı.
 Not: Wikipedia sayfaları ikincil kaynaktır; cümlelerde 'Vikipedi'ye göre' ibaresi korundu. Kangal için asıl bilimsel dayanak Türkçe makale (DK04), kurt için PeerJ (PJ19) ve Türkiye derlemesi (OD24).
 
+## ARŞİVCİ DOĞRULAMASI (11.12.2026, kaynak arşivcisi)
+
+Bütün açılan sayfalar curl ile yeniden açıldı ve `kaynaklar/` klasörüne adres, tarih ve başlıkla kaydedildi (11 dosya + ACILAMADI.md). Her alıntı arşivlenmiş metinde aranarak sınandı; birebir çıkmayanlar kaynaktaki cümleyle değiştirildi. DK04 taranmış PDF'tir (OCR); alıntılar sayfa görüntüsünden (s.36, 37, 41) doğrulandı. Kaynak kısaltması WAS (Vikipedi 'Anatolian Shepherd') Kangal Shepherd Dog sayfasına yönlendiren bir adrestir; WKAN ile aynı sayfadır. WGW sayfasının başlığı 'Wolf - Wikipedia'dır. Crossref API'si engelli (403); künye makale sayfasından alındı.
+
+**Durum özeti (TAMAM / KISMEN / YOK):**
+- **TAMAM** (alıntı açılan sayfada, sayı birebir): 8-10, 15-16, 18-22, 24-26, 29-30, 35-37, 39-40, 43-45, 47, 52-61, 63-68, 71-72, 74-77, 79-84, 86-90, 93-95, 99-101, 104-107, 121, 124, 128, 136-139, 142-145, 147-150, 152, 154-156, 159-160, 162, 165-167, 174, 176, 191-193, 195-196, 202, 205-206, 217-219, 222, 225-230, 237, 240.
+- **KISMEN:** 
+  - 207 ('çoğu zaman' → kaynak 'may be preceded', yani 'bazen'): 'Saldırgan davranışlardan önce bazen uzun bir alışma dönemi yaşanıyor' yaz.
+  - 161 (80 %'ten fazla çiftlik: yalnızca Vikipedi aktarımı; CCF sayfası açılamadı): 'Vikipedi'nin aktardığına göre' ibaresi kalsın.
+  - 142-143 (yüzde altmış-yetmiş: Türk makalesinin 1988 tarihli Coppinger çalışmasına atfı, ikincil): 'bir Türk makalesi ... aktarıyor' çerçevesi korunsun; 183 ('sağlam sayı bulamadık') ile çelişmediğini cümle sırası göstersin.
+  - 203 (kuduz konusunda kararı doktor verir: WHO 'seek medical attention' der, 'karar doktor verir' cümlesi sayfada yok): 'sağlık kuruluşuna git' kısmı TAMAM, ikinci yarı kanal çerçevesi.
+  - 210 (yavru karıştırma kısmı TAMAM; 'dokunma' önerisi kaynaksız, kanal çerçevesi).
+  - 130, 241 ('sonucu belirleyen şey hazırlık ve sayı'): kaynakta bu çıkarım yok; PJ19/WLGD yalnızca ortam bilgisi veriyor. Öneri: 'bize göre' çerçevesi ya da 'sonucu etkileyen şeylerden biri' diye yumuşat.
+  - 140, 178 (UNOP'a yaslanan genelleme): EK17 kısmı TAMAM, ikinci yarı için kaynak yok; 178'i yalnızca EK17'ye dayandırıp 'kanıt sınırlı' diye bırak.
+  - 36, 37, 119, 121, 128 (Ankara'daki çobanlar): PJ19 çobanların beyanını aktarıyor; 'çobanlara göre' ibaresi korunmalı (korunuyor).
+- **YOK (açılan sayfada dayanak yok; UNOP):** 108, 109, 110, 163, 169, 170, 171, 173, 187 ve onlara yaslanan 111, 172. Öneri: hepsi çıkarılsın ya da kaynak patron izniyle açılana kadar seslendirilmesin. 187 (dövüştürme yasağı) güvenlik/hukuk cümlesi: kaynak açılana kadar 'hayvanları birbiriyle dövüştürmek yanlıştır ve yasaklanmıştır' gibi kesin hüküm yerine 'Bu video dövüşü özendirmez' (açıklamadaki çerçeve) kalabilir; yasa maddesini kaynak açılmadan söyleme.
+- **YOK (kaynaksız tavsiye/yorum, 'Bize göre' çerçevesinde):** 131 (iyi çoban geceleri sürüyü yalnız bırakmamaya çalışıyor), 197 (veteriner), 199-201 (sürü köpeği yaklaşırsa dur, bağırma, koşma, çobanı ara, geri dön). Öneri: 'Bize göre' çerçevesi korunsun, 'uzmanlar önerir' denmesin; mümkünse açık bir resmî kaynak sonradan eklensin. 131 çıkarılabilir.
+- **ARAMA (olumsuz bulgu, kaynak yok):** 31, 49, 91, 180-183, 189, 190, 245. 'Bulamadık' cümlelerinin dayanağı arama kaydıdır; sayfa alıntısı yoktur. 31 DK04 metni okunarak sınandı (sıklık bilgisi yok).
+- **G / BG (bilgi içermeyen geçiş ya da yorum):** geri kalan numaralar.
+
+Not (açık kusur): Önceki sürümde 8, 16, 40, 43, 77, 88, 89, 93, 100, 124, 137, 151, 153, 156, 159, 162, 165, 166, 174, 191, 195, 196, 203, 205, 206, 207, 210, 218, 219, 222 numaralı alıntılar birebir değil, çevirili ya da özetlenmişti; bu turda kaynaktaki cümleyle değiştirildi.
+
 ## Cümle cümle
 
 
