@@ -32,3 +32,15 @@ Kural değişikliği yapılmadı; öneriler kanal sahibine sunuldu.
 - **Kapak yazısı**: 1–3 kelime, çok kalın dar (condensed) blok harf, kırmızı ana + beyaz yardımcı, bazen sarı rakam ("100°C"); duygu/tehdit kelimesi: "CANLI CANLI YEDİ Mİ?", "SAKIN GİRME!", "KAÇ!", "AV SENSİN", "SEN – YEMSİN!", "ÖLDÜ?", "4 SANİYE…!".
 - Kapak vaadi ile video içi birebir değil (kapakta sahnelenmiş çatışma, videoda belgesel) → izleyici güveni riski; bizde "kapak = videoda gerçekten olan an" kuralı korunmalı.
 - Bize uygulanabilir (ücretsiz/az maliyetli): siyah fon + dekupe hayvan + tek tehdit + 1–3 kelime dar kalın kırmızı/beyaz yazı + kırmızı ok + ölçek için Karamel/insan. Uygulama kanal sahibinin kararına bırakıldı.
+
+## 508 B videonun teknikleri ("Kongo Ormanına Neden Hâlâ Giremiyoruz?", 11.12.2026 22:53)
+Kaynak: videonun 18 storyboard sayfası (her ~10 sn bir kare, 26:42). Seslendirme metni alınamadı (YouTube bot doğrulaması, vidIQ kredisi yok), anlatım tekniği karelerden çıkarıldı.
+1. **İlk kare tehlike yakın çekimi:** Gabon engereği gözü, tam ekran. Sonra sırtı dönük bir kâşif ormana giriyor (izleyici kendini koyar), sonra havadan geniş görüntü.
+2. **"Görev" kurgusu:** ~0:20'de siyah zeminde harita kartı: 4 ok, 4 giriş yolu (YUKARIDAN / NEHİR / YAYAN / BATAKLIK). Video bu yolları tek tek dener, her biri kapanır. Bölümler "deneme" gibi akar. Amazon videosu da aynı kalıp ("5 yol, dördü kapandı").
+3. **Koyu lacivert, sade grafik + büyük altın rakam:** ölçek karşılaştırması (220 m derinlik = üst üste 3 adet 67 m kule), nokta sayaçları (11 deneme → 9 ve 2), tarih damgası ("12.2010", "2008"), birimli hız ("29 km/sa"). Her 1–2 dakikada bir grafik.
+4. **Arşiv gravürleri ve eski fotoğraflar:** 19. yüzyıl kâşif gravürleri, eski portre. Tarih anlatımında gerçek "geçmiş" dokusu.
+5. **Görüntü çeşitliliği her ~10 sn:** havadan → makro (sinek, yaprak, yılan) → grafik → insan → manzara. Aynı türden iki kare art arda pek gelmiyor.
+6. **"Nasıl biliyoruz" sahneleri:** araştırmacı ekip ormanda, bilgisayarda kamera tuzağı görüntüsü inceleyen kişi.
+7. **Numaralı bölüm kartı:** "7 – ORMANIN SIRLARI" gibi sade başlık kartları.
+8. **Kapanış:** gün batımında siluet ağaç + abone/zil son ekranı.
+Avlu uyarlaması: görüntülerin çoğu gerçek (bizde Commons, telifsiz ve künyeli), YZ yalnız eksik sahnelerde; kapakta kan yok, kapak vaadi videoda geçen an olmalı.
