@@ -24,3 +24,8 @@
 - Bilgi kontrolü: **KARAR: ONAY**. dogruluk 8 (6→8), guvenlik 8 (7→8). Kırmızı çizgi yok.
 - Patron son düzeltmeleri uyguladı: alışma cümlesi "bazı saldırıların öncesinde görülebiliyor"; açıklamadan "altın çakal" çıktı; MacNulty bizon videosu yalnız büyük grup/bizon cümlelerine (tek kurt yüzdeleri grafikle); fotokapan ve Hint kurdu görüntülerine ZORUNLU "örnek görüntü" etiketi; Hint kurdu videosu sessiz (müzik ayrı lisanslı). metin_kontrol 0 hata.
 - Senaryo 15:33 (204 cümle). Sıradaki: yapımcı sahne planı + kesin maliyet → kanal sahibi harcama onayı.
+
+## Tur 4 – 11.12.2026 23:15 (izleyici kaybı taraması)
+- Senarist metni yasak listesine (buyume_kurallari bölüm 0) göre taradı. Köken bloğu 4 cümleye indi, "Nasıl biliyoruz" ≈97 sn, dolgu ve kaynak anlatan cümleler çıktı, Marker cümlesi de çıktı (açılmamış kaynak kalmadı). 178 cümle, ≈13:30. metin_kontrol 0 hata.
+- Patron kararı: 13:30 kabul. 14 dk sınırını doldurmak için dolgu geri eklenmeyecek (yasak madde 6). Birleştirilen cümleler için bilgi kontrolüne kısa ek kontrol.
+- Commons: API ve özgün dosya indirmeleri 429 (Retry-After 600 sn, paylaşılan çıkış IP'si). Videolar için kanal sahibine indirme listesi verildi (16-kangal-kurt/indirilecekler.md → Drive kangal-videolari).
