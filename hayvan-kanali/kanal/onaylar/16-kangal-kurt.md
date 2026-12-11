@@ -19,3 +19,8 @@
 ## 11.12.2026 23:01 – Kanal sahibi kararı
 - Öncelik tamamen izleyici tutma. Güvenlik ve tavsiye kısmı en çok 20 sn (hikâye içinde), ayrıntı açıklamada; "kurt neden korunmalı" en çok 40 sn; dövüş yasağı tek cümle kalır. Süre alt sınırı 14 dk.
 - Leş yeme sahnesi ("Wolves in Yellowstone", CC BY 2.0): sorun çıkarmayacaksa kullanılabilir. Patron karelere bakacak; kan ya da iç organ görünürse kullanılmaz (yaş sınırı / sınırlı reklam riski).
+
+## Tur 2 – 11.12.2026 23:08
+- Bilgi kontrolü: **KARAR: ONAY**. dogruluk 8 (6→8), guvenlik 8 (7→8). Kırmızı çizgi yok.
+- Patron son düzeltmeleri uyguladı: alışma cümlesi "bazı saldırıların öncesinde görülebiliyor"; açıklamadan "altın çakal" çıktı; MacNulty bizon videosu yalnız büyük grup/bizon cümlelerine (tek kurt yüzdeleri grafikle); fotokapan ve Hint kurdu görüntülerine ZORUNLU "örnek görüntü" etiketi; Hint kurdu videosu sessiz (müzik ayrı lisanslı). metin_kontrol 0 hata.
+- Senaryo 15:33 (204 cümle). Sıradaki: yapımcı sahne planı + kesin maliyet → kanal sahibi harcama onayı.
