@@ -25,3 +25,10 @@ Zayıflar: "Kraken'i Yiyen Canavar…" 1,4 B, "Çizgi Filmdeki Bip Bip…" 1,7 B
 3. Uzun video: Türkçe vahşi yaşam uzun videosu 18–27 dk ve büyük/dramatik konuyla organik olarak çalışabiliyor. Bizim uzunlar (8–12 dk, küçük avlu hayvanları) çalışmıyor. Fark: konu ölçeği + süre + çatışma. Bizim ölçekte tekrar üretim maliyeti yüksek; kanal sahibi kararı gerekir.
 4. Çok dilli dublaj kullanıyorlar → `/cok-dilli-ses` fikriyle uyumlu.
 Kural değişikliği yapılmadı; öneriler kanal sahibine sunuldu.
+
+## Görsel inceleme (11.12.2026 22:25; 12 kapak + 3 videonun önizleme kareleri, i.ytimg.com kanal sahibinin isteğiyle ağa eklendi)
+- **Video içi = gerçek belgesel görüntüsü**, 3D model değil: drone çekimleri, tuzak kamerası (gece, siyah-beyaz), klasik doğa belgeseli klipleri (goril, leopar, gökdoğan), bilim insanı/köy görüntüleri. Araya **düz 2D hareketli grafik**: koyu lacivert/siyah zemin, harita, ikon, altın sarısı rakam ("125 000 goril", "%2", "≈270 kg", "742 tür", "4 cm"). Görüntüler büyük olasılıkla başka belgesellerden derleme → telif (Content ID) riski yüksek; bizim için uygun yol değil.
+- **Kapak = yapay zekâ ile üretilmiş hiper-gerçekçi görsel**: tamamen siyah fon, stüdyo ışığında kesik (dekupe) hayvanlar, gerçekte görülmemiş çatışma (albino goril leoparı boğazlıyor, böcek yılana alev püskürtüyor, kutup ayısı dalgıca saldırıyor), kan detayı, kırmızı ok, ölçek için küçük insan (dalgıç, sırt çantalı adam = "sen").
+- **Kapak yazısı**: 1–3 kelime, çok kalın dar (condensed) blok harf, kırmızı ana + beyaz yardımcı, bazen sarı rakam ("100°C"); duygu/tehdit kelimesi: "CANLI CANLI YEDİ Mİ?", "SAKIN GİRME!", "KAÇ!", "AV SENSİN", "SEN – YEMSİN!", "ÖLDÜ?", "4 SANİYE…!".
+- Kapak vaadi ile video içi birebir değil (kapakta sahnelenmiş çatışma, videoda belgesel) → izleyici güveni riski; bizde "kapak = videoda gerçekten olan an" kuralı korunmalı.
+- Bize uygulanabilir (ücretsiz/az maliyetli): siyah fon + dekupe hayvan + tek tehdit + 1–3 kelime dar kalın kırmızı/beyaz yazı + kırmızı ok + ölçek için Karamel/insan. Uygulama kanal sahibinin kararına bırakıldı.
