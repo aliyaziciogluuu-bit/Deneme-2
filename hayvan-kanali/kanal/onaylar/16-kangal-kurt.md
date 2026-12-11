@@ -29,3 +29,4 @@
 - Senarist metni yasak listesine (buyume_kurallari bölüm 0) göre taradı. Köken bloğu 4 cümleye indi, "Nasıl biliyoruz" ≈97 sn, dolgu ve kaynak anlatan cümleler çıktı, Marker cümlesi de çıktı (açılmamış kaynak kalmadı). 178 cümle, ≈13:30. metin_kontrol 0 hata.
 - Patron kararı: 13:30 kabul. 14 dk sınırını doldurmak için dolgu geri eklenmeyecek (yasak madde 6). Birleştirilen cümleler için bilgi kontrolüne kısa ek kontrol.
 - Commons: API ve özgün dosya indirmeleri 429 (Retry-After 600 sn, paylaşılan çıkış IP'si). Videolar için kanal sahibine indirme listesi verildi (16-kangal-kurt/indirilecekler.md → Drive kangal-videolari).
+- 23:17 Bilgi kontrolü tur 4 ek kontrol: **ONAY** (dogruluk 8, guvenlik 8). Patron 6 düzeltmeyi uyguladı (Türkiye oranı çekincesi, Eklund "işaret ediyor", "ölçüm bulamadık" gerekçesi, Yamanlar kurtları, Vikipedi ibaresi, kurt yıkma sıklığı çekincesi) ve açıklamadan altın çakalı çıkardı. 182 cümle, metin_kontrol 0 hata.

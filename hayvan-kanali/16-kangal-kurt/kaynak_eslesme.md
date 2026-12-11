@@ -245,3 +245,13 @@ Not: Wikipedia sayfaları ikincil kaynaktır; cümlelerde 'Vikipedi'ye göre' ib
 176. [G] Avludaki Komşular'da, evinin çevresindeki yanlış tanınan komşuları anlatmaya devam edeceğiz.
 177. [G] Sıradaki komşuyu yorumlarda sen seç.
 178. [G] Komşunu tanı.
+
+## Patron düzeltmeleri – 11.12.2026 23:17 (bilgi kontrolü tur 4 ek, ONAY)
+Cümle sayısı 178 → 182. Yeni ya da değişen cümleler, metne göre:
+- "Ama Türkiye için böyle bir oran bulunmadığını da yazıyor." → DK04: "Oransal olarak her ne kadar ülkemizde bu konuda bir bilgi yoksa da…" (Coppinger ve ark. 1988 atfı)
+- "Büyük etçillerle ilgili geniş bir derleme yalnızca beş uygun çalışma bulabilmiş." / "Beşten dördü … daha düşük olabileceğine işaret ediyor." → EK17: "Five studies met our requirements", "Four studies suggest a lower risk"
+- "Tek kurtla tek kangalı karşılaştıran bir ölçüm de bulamadık." → OWN (kendi aramamız, "bulamadık")
+- "Vikipedi'ye göre sürü köpeklerinin yırtıcılarla ölümüne çarpıştığı da biliniyor." → Vikipedi, Livestock guardian dog
+- "Araştırmacılar, Yamanlar'da kaydedilen kurtların …" → OD24: "bu bireylerin kurdun Batı Anadolu'ya yeniden yerleşmesinde çok önemli olabileceği bildirilmiştir"
+- "Makale bunun ne sıklıkla yaşandığını yazmıyor." → DK04 (tur 1'de doğrulandı)
+- Açıklamadan "altın çakal" çıkarıldı.
