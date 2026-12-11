@@ -101,6 +101,9 @@ class Sahne:
         self.temiz = buyut(ham)
         self.acilis_gorseli = buyut(cv2.imread(str(klasor / self.ayar["acilis_gorseli"]))) if self.ayar.get("acilis_gorseli") else None
         self.acilis_yazi = self._yazi() if self.ayar.get("acilis_yazi") else None
+        self.fisekler = []
+        if "havai_fisek" in self.ayar:       # resimde duran havai fişekler silinir, patlayıp sönen fişekler olarak geri gelir
+            self._havai_fisek()
         self._cam()
         self.klip, self.ates_kutu = None, None
         if "ates" in self.ayar:              # şöminesi olmayan sahnelerde ateş adımı atlanır
@@ -332,6 +335,86 @@ class Sahne:
             self.piriltilar.append(((x0, y0, x1, y1), maske * p.get("genlik", 0.4),
                                     buyut(rng.uniform(0, 2 * np.pi, (ky, kx)).astype(np.float32)), buyut(uzun(rng.integers(3, 11, (ky, kx))).astype(np.float32))))
 
+    def _havai_fisek(self):
+        """Görseldeki sabit havai fişekleri gökyüzünden siler; her birini ayrı bir 'patlama' görüntüsü olarak saklar.
+        Videoda roket yükselir, fişek açılır, yavaşça düşerek söner; zamanlar ve yerler DONGU içinde rastgele, döngü kusursuz."""
+        h = self.ayar["havai_fisek"]
+        x0, y0, x1, y1 = self.o(*h["sil"])
+        parca = self.temiz[y0:y1, x0:x1]
+        b, g, r = cv2.split(parca)
+        maske = (((r - b) > h.get("sicak", 0.0)) & ((0.114 * b + 0.587 * g + 0.299 * r) > h.get("esik", 0.16))).astype(np.uint8)
+        d = max(int(round(7 * self.olcek)), 3) | 1
+        maske = cv2.dilate(maske, np.ones((d, d), np.uint8))
+        u8 = (np.clip(parca, 0, 1) * 255 + 0.5).astype(np.uint8)
+        zemin = cv2.inpaint(u8, maske, max(int(round(9 * self.olcek)), 3), cv2.INPAINT_TELEA).astype(np.float32) / 255
+        isik = np.clip(parca - zemin, 0, None) * cv2.GaussianBlur(maske.astype(np.float32), (0, 0), 1.0)[..., None]
+        self.temiz[y0:y1, x0:x1] = zemin
+        merkez = [self.o(*m) for m in h["merkezler"]]
+        R = int(round(h.get("yaricap", 42) * self.olcek))
+        yy, xx = np.mgrid[y0:y1, x0:x1]
+        uzak = np.stack([(xx - cx) ** 2 + (yy - cy) ** 2 for cx, cy in merkez])
+        en_yakin = uzak.argmin(0)
+        self.fisek_resim = []
+        for i, (cx, cy) in enumerate(merkez):
+            sec = ((en_yakin == i) & (uzak[i] <= R * R)).astype(np.float32)
+            sec = cv2.GaussianBlur(sec, (0, 0), 2.0 * self.olcek)[..., None]
+            tam = np.zeros((2 * R + 1, 2 * R + 1, 3), np.float32)
+            katman = isik * sec
+            for yy0 in range(2 * R + 1):                       # merkez etrafında (2R+1)² karelik görüntü
+                sy = cy - R + yy0 - y0
+                if 0 <= sy < y1 - y0:
+                    sx0, sx1 = max(cx - R - x0, 0), min(cx + R + 1 - x0, x1 - x0)
+                    tam[yy0, sx0 - (cx - R - x0):sx1 - (cx - R - x0)] = katman[sy, sx0:sx1]
+            self.fisek_resim.append(tam)
+        self.fisek_R = R
+        self.fisek_ufuk = self.o(0, h.get("ufuk", 395))[1]
+        yerler = [self.o(*m) for m in h.get("yerler", h["merkezler"])]
+        rng = np.random.default_rng(h.get("tohum", 88))
+        a0, a1 = h.get("aralik", [2.5, 6.0])
+        renkler = [np.array(c, np.float32) for c in ([1, 1, 1], [1.3, 0.85, 0.95], [1.1, 1.05, 1.0], [0.8, 1.0, 1.05])]   # BGR: altın, pembe, beyaz, turuncu
+        t = rng.uniform(0, a1)
+        while t < DONGU:
+            for _ in range(2 if rng.random() < 0.18 else 1):     # bazen iki fişek birden
+                self.fisekler.append({"t0": (t + rng.uniform(0, 0.6)) % DONGU, "resim": int(rng.integers(len(self.fisek_resim))),
+                                      "yer": yerler[int(rng.integers(len(yerler)))], "olcek": float(rng.uniform(*h.get("olcek", [0.9, 1.3]))),
+                                      "renk": renkler[int(rng.integers(len(renkler)))], "parlak": float(rng.uniform(0.95, 1.3)),
+                                      "roket": float(rng.uniform(0.6, 0.9)), "kay": (float(rng.uniform(-6, 6)), float(rng.uniform(-6, 6)))})
+            t += rng.uniform(a0, a1)
+
+    def _havai_fisek_ciz(self, kare, t):
+        R, OMUR = self.fisek_R, 3.2
+        for f in self.fisekler:
+            yas = (t - f["t0"]) % DONGU                       # döngü sonunda yarıda kalan fişek başta devam eder
+            yas -= f["roket"]
+            if yas < -f["roket"] or yas > OMUR:
+                continue
+            cx = f["yer"][0] + f["kay"][0] * self.olcek
+            cy = f["yer"][1] + f["kay"][1] * self.olcek
+            if yas < 0:                                        # roket: ufuktan yükselen küçük ışık
+                p = 1 + yas / f["roket"]
+                p = 1 - (1 - p) ** 2
+                ry = self.fisek_ufuk + (cy - self.fisek_ufuk) * p
+                for iz in range(5):
+                    yy_ = int(ry + iz * 3 * self.olcek)
+                    xx_ = int(cx)
+                    if 1 <= yy_ < Y - 1 and 1 <= xx_ < G - 1:
+                        kare[yy_ - 1:yy_ + 2, xx_ - 1:xx_ + 2] += (np.array([0.35, 0.7, 1.0], np.float32) * 0.45 * (1 - iz / 5)
+                                                                  * self.cam[yy_ - 1:yy_ + 2, xx_ - 1:xx_ + 2, None])
+                continue
+            s = f["olcek"] * (0.2 + 0.85 * (1 - np.exp(-yas / 0.22)) + 0.04 * yas)
+            guc = f["parlak"] * min(yas / 0.07, 1.0) * np.exp(-yas / 1.05) * (0.85 + 0.15 * np.sin(yas * 23 + f["t0"]))
+            if yas > 2.2:
+                guc *= max(0.0, (OMUR - yas) / (OMUR - 2.2))
+            dus = 7 * self.olcek * yas * yas                       # yerçekimi: kıvılcımlar yavaşça aşağı süzülür
+            B = int(np.ceil(R * s * 1.2)) + 2
+            x0, y0 = int(cx) - B, int(cy + dus) - B
+            x1, y1 = x0 + 2 * B + 1, y0 + 2 * B + 1
+            if x0 < 0 or y0 < 0 or x1 > G or y1 > Y:
+                continue
+            M = np.float32([[s, 0, B - s * R + (cx - int(cx))], [0, s, B - s * R + (cy + dus - int(cy + dus))]])
+            yama = cv2.warpAffine(self.fisek_resim[f["resim"]], M, (2 * B + 1, 2 * B + 1), flags=cv2.INTER_LINEAR)
+            kare[y0:y1, x0:x1] += yama * (guc * f["renk"]) * self.cam[y0:y1, x0:x1, None]
+
     def _su_ve_buhar(self):
         self.su_kutu = self.buhar_kutu = None
         if "su" in self.ayar:
@@ -468,6 +551,8 @@ class Sahne:
         kare[self.isik_dilim] *= 1 + kazanc[..., None] * self.sicak
         for (px0, py0, px1, py1), guc, faz, hiz in self.piriltilar:
             kare[py0:py1, px0:px1] *= (1 + guc * np.sin(faz + np.float32(2 * np.pi * t / DONGU) * hiz))[..., None]
+        if self.fisekler:
+            self._havai_fisek_ciz(kare, t)
 
         # yağmur ya da kar
         x0, y0, x1, y1 = self.cam_kutu
