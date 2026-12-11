@@ -89,5 +89,103 @@
   "hata": 0,
   "sure": 4.67,
   "uygun": true
+ },
+ "013": {
+  "yazi": "Kangal kurt öldürmek için mi yetiştirildi?",
+  "duyulan": "Kangal kurt öldürmek için mi yetiştirildi?",
+  "hata": 0,
+  "sure": 2.4,
+  "uygun": true
+ },
+ "014": {
+  "yazi": "Adını Sivas'ın Kangal ilçesinden alıyor.",
+  "duyulan": "Adını Sivas'ın Kangal ilçesinden alıyor.",
+  "hata": 0,
+  "sure": 2.26,
+  "uygun": true
+ },
+ "015": {
+  "yazi": "Bir Türk makalesi ona benzeyen çoban köpeği kalıntılarına Hitit döneminde, üç bin yıldan fazla önce rastlandığını yazıyor.",
+  "duyulan": "Bir Türk makalesi ona benzeyen çoban köpeği kalıntılarına Hitit döneminde 3000 yıldan fazla önce rastlandığını yazıyor.",
+  "hata": 0,
+  "sure": 7.16,
+  "uygun": true
+ },
+ "016": {
+  "yazi": "Bazı araştırmacılar, Avrupa'daki çoban köpeklerinin birçoğunun Anadolu kökenli olduğunu savunuyor.",
+  "duyulan": "Bazı araştırmacılar Avrupa'daki çoban köpeklerinin birçoğunun Anadolu kökenli olduğunu savunuyor.",
+  "hata": 0,
+  "sure": 5.34,
+  "uygun": true
+ },
+ "017": {
+  "yazi": "Onu seçilen bir köpek yapan şey kurtla dövüşmesi mi?",
+  "duyulan": "Onu seçilen bir köpek yapan şey kurtla dövüşmesi mi?",
+  "hata": 0,
+  "sure": 3.02,
+  "uygun": true
+ },
+ "018": {
+  "yazi": "Bir Türk makalesine göre kangalı tercih edilir yapan şey bu değil.",
+  "duyulan": "Bir Türk makalesine göre Kangalı tercih edilir yapan şey bu değil.",
+  "hata": 0,
+  "sure": 3.38,
+  "uygun": true
+ },
+ "019": {
+  "yazi": "Koruma güdüsü çok gelişmiş; üstelik cesur olduğu hâlde zarar verme eğilimi düşük.",
+  "duyulan": "Koruma güdüsü çok gelişmiş, üstelik cesur olduğu halde zarar verme eğilimi düşük.",
+  "hata": 0,
+  "sure": 4.78,
+  "uygun": true
+ },
+ "020": {
+  "yazi": "Irk tarifi mizacını şöyle yazıyor: saldırgan olmamakla beraber cesur ve gözü pek.",
+  "duyulan": "Irk tarifi, mizacını şöyle yazıyor. Saldırgan olmamakla beraber cesur ve gözü pek.",
+  "hata": 0,
+  "sure": 5.76,
+  "uygun": true
+ },
+ "021": {
+  "yazi": "İlk cevap şu: kangal bir dövüşçü olarak değil, bir bekçi olarak seçilmiş.",
+  "duyulan": "İlk cevap şu, Kangal bir dövüşçü olarak değil, bir bekçi olarak seçilmiş.",
+  "hata": 0,
+  "sure": 4.48,
+  "uygun": true
+ },
+ "022": {
+  "yazi": "Köylerde anlatılanlar ne diyor?",
+  "duyulan": "Köylerde anlatılanlar ne diyor?",
+  "hata": 0,
+  "sure": 1.54,
+  "uygun": true
+ },
+ "023": {
+  "yazi": "Başka bir söz dolaşıyor: kurt yıkma.",
+  "duyulan": "Başka bir söz dolaşıyor, kurt yıkma.",
+  "hata": 0,
+  "sure": 2.2,
+  "uygun": true
+ },
+ "024": {
+  "yazi": "Kurtla mücadeleden galip çıkan köpeğe et ya da kuyruk yağı verilirmiş.",
+  "duyulan": "Kurtla mücadeleden garip çıkan köpeğe et ya da kuyruk yağı verilirmiş.",
+  "hata": 1,
+  "sure": 4.04,
+  "uygun": true
+ },
+ "025": {
+  "yazi": "Makale bunun ne sıklıkla yaşandığını yazmıyor.",
+  "duyulan": "Makale bunun ne sıklıkla yaşandığını yazmıyor.",
+  "hata": 0,
+  "sure": 2.22,
+  "uygun": true
+ },
+ "026": {
+  "yazi": "Köy anlatısıyla bilimsel ölçüm aynı şey mi?",
+  "duyulan": "Köy anlatısıyla bilimsel ölçüm aynı şey mi?",
+  "hata": 0,
+  "sure": 2.47,
+  "uygun": true
  }
 }
