@@ -423,7 +423,7 @@ def klipleri_hazirla(klasor: pathlib.Path, zamanli_plan=None):
         if c.get("klip"):  # kz: yakınlaştırma (1 = yok), ky: yakınlaştırınca hangi dikey bölüm (0 üst, 0,5 orta, 1 alt)
             kx.setdefault(c["klip"], (c.get("kx", 0.5), max(1.0, c.get("kz", 1.0)), c.get("ky", 0.5), c.get("kt")))
     for ad in sorted(kx):
-        hedef = gecici / f"klip_{ad}.rgb"
+        hedef = gecici / f"klip_{ad}.mkv"  # 11 Ara: ham .rgb yerine kayıpsıza yakın sıkıştırılmış önbellek (kangal: 41 GB ham istiyordu, disk 5 GB)
         if not (klasor / "klipler" / f"{ad}.mp4").exists():
             print(f"UYARI: klipler/{ad}.mp4 yok, o çekimde görsel kullanılacak")
             continue
@@ -440,7 +440,40 @@ def klipleri_hazirla(klasor: pathlib.Path, zamanli_plan=None):
             subprocess.run(["ffmpeg", "-v", "error", "-y", *aralik, "-i", str(klasor / "klipler" / f"{ad}.mp4"), "-an", "-vf",
                             f"scale={round(G * kx[ad][1])}:{round(Y * kx[ad][1])}:force_original_aspect_ratio=increase:flags=lanczos,"
                             f"crop={G}:{Y}:(iw-{G})*{kx[ad][0]}:(ih-{Y})*{kx[ad][2]}{keskin},fps={KLIP_FPS}",
-                            "-pix_fmt", "rgb24", "-f", "rawvideo", str(hedef)], check=True)
+                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "10", "-pix_fmt", "yuv444p", str(hedef)], check=True)
+
+
+class KlipAkis:
+    """11 Ara: önbellek klibini ffmpeg borusundan sırayla okur (diskte ham kare yok). Kareler hep ileri istenir;
+    geri gidilirse akış baştan açılır. Son okunan kare tutulur (aynı kare tekrar istenince yeniden okunmaz)."""
+
+    def __init__(self, yol: pathlib.Path):
+        self.yol = yol
+        self.kare_sayisi = int(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-count_packets",
+                                               "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", str(yol)],
+                                              capture_output=True, text=True).stdout.strip() or 1)
+        self.ff, self.sira, self.son = None, -1, None
+
+    def _ac(self):
+        if self.ff:
+            self.ff.kill(); self.ff.wait()
+        self.ff = subprocess.Popen(["ffmpeg", "-v", "error", "-i", str(self.yol), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                                   stdout=subprocess.PIPE, bufsize=G * Y * 3)
+        self.sira, self.son = -1, None
+
+    def kapat(self):
+        if self.ff:
+            self.ff.kill(); self.ff.wait(); self.ff = None
+
+    def kare(self, i: int) -> np.ndarray:
+        if self.ff is None or i < self.sira:
+            self._ac()
+        while self.sira < i:
+            b = self.ff.stdout.read(G * Y * 3)
+            if len(b) < G * Y * 3:
+                break
+            self.son, self.sira = np.frombuffer(b, dtype=np.uint8).reshape(Y, G, 3), self.sira + 1
+        return self.son if self.son is not None else np.zeros((Y, G, 3), np.uint8)
 
 
 class Sahne:
@@ -542,17 +575,18 @@ class Sahne:
         """Klipli çekimde t anındaki kare. Klip çekimden kısaysa çekime yayılacak kadar yavaşlatılır."""
         ad = c["klip"]
         if ad not in self._klip:
-            yol = self.klasor / "_gecici" / f"klip_{ad}.rgb"
-            self._klip[ad] = np.memmap(yol, dtype=np.uint8, mode="r").reshape(-1, Y, G, 3)
-        kareler = self._klip[ad]
-        uzunluk, sure = len(kareler) / KLIP_FPS, c["bit"] - c["bas"]
+            if len(self._klip) >= 3:  # açık ffmpeg sayısını sınırla: en eski akışı kapat
+                eski = next(iter(self._klip)); self._klip.pop(eski).kapat()
+            self._klip[ad] = KlipAkis(self.klasor / "_gecici" / f"klip_{ad}.mkv")
+        akis = self._klip[ad]
+        uzunluk, sure = akis.kare_sayisi / KLIP_FPS, c["bit"] - c["bas"]
         hiz = min(1.0, uzunluk / sure)
-        i = min(int((t - c["bas"]) * KLIP_FPS * hiz), len(kareler) - 1)
-        return Image.fromarray(np.ascontiguousarray(kareler[max(i, 0)]))
+        i = min(int((t - c["bas"]) * KLIP_FPS * hiz), akis.kare_sayisi - 1)
+        return Image.fromarray(akis.kare(max(i, 0)))
 
     def kamera(self, c, t):
         """t anında c çekiminin görüntüsü (kamera hareketi uygulanmış, 1920x1080)."""
-        if c.get("klip") and (self.klasor / "_gecici" / f"klip_{c['klip']}.rgb").exists():
+        if c.get("klip") and (self.klasor / "_gecici" / f"klip_{c['klip']}.mkv").exists():
             kare = self.klip_kare(c, t)
             return Image.blend(kare, self.siyah, c["karart"]) if c.get("karart") else kare
         g = self.gorsel(c)
@@ -777,7 +811,7 @@ def main():
     gorevler = [(klasor, sinir[i], sinir[i + 1], gecici / f"p{i}.mp4") for i in range(isci)]
     with mp.Pool(isci) as havuz:
         parcalar = havuz.map(parca_uret, gorevler)
-    for f in gecici.glob("klip_*.rgb"):  # kareler işlendi; birleştirmeden önce diski boşalt (uzun videoda ~8 GB)
+    for f in gecici.glob("klip_*.mkv"):  # kareler işlendi; birleştirmeden önce diski boşalt (uzun videoda ~8 GB)
         f.unlink()
     (gecici / "liste.txt").write_text("".join(f"file '{p.name}'\n" for p in parcalar))
     amb = sahne.senaryo.get("ambiyans")

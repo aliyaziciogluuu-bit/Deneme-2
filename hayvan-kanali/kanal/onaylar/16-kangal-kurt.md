@@ -30,3 +30,8 @@
 - Patron kararı: 13:30 kabul. 14 dk sınırını doldurmak için dolgu geri eklenmeyecek (yasak madde 6). Birleştirilen cümleler için bilgi kontrolüne kısa ek kontrol.
 - Commons: API ve özgün dosya indirmeleri 429 (Retry-After 600 sn, paylaşılan çıkış IP'si). Videolar için kanal sahibine indirme listesi verildi (16-kangal-kurt/indirilecekler.md → Drive kangal-videolari).
 - 23:17 Bilgi kontrolü tur 4 ek kontrol: **ONAY** (dogruluk 8, guvenlik 8). Patron 6 düzeltmeyi uyguladı (Türkiye oranı çekincesi, Eklund "işaret ediyor", "ölçüm bulamadık" gerekçesi, Yamanlar kurtları, Vikipedi ibaresi, kurt yıkma sıklığı çekincesi) ve açıklamadan altın çakalı çıkardı. 182 cümle, metin_kontrol 0 hata.
+
+## 11.12.2026 23:24 – Kanal sahibi harcama onayı
+- Paket B (24 Kling klibi + 19 nano-banana-pro görseli + kapak + seslendirme), tahmini 15–17 $. Doğrudan onay ("Onaylıyorum, 24 klipli seçenekle devam et").
+- Ekranda "Canlandırma" yazısı yok; YZ kullanımı YouTube yüklemede "değiştirilmiş içerik" kutusuyla bildirilecek.
+- Sıra: YZ görselleri → görsel denetçi → kanal sahibine gösterim → klipler.
