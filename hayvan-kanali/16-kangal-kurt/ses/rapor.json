@@ -1,0 +1,93 @@
+{
+ "000": {
+  "yazi": "Kangal kurdu tek hamlede yener, derler.",
+  "duyulan": "Kangal kurdu tek hamlede yener derler.",
+  "hata": 0,
+  "sure": 2.3,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Peki bir kangal kurtla karşılaşırsa kim kazanır?",
+  "duyulan": "Peki bir kangal kurtla karşılaşırsa kim kazanır?",
+  "hata": 0,
+  "sure": 2.86,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Düşün: karanlıkta bir çift göz parlıyor.",
+  "duyulan": "Düşün, karanlıkta bir çift göz parlıyor.",
+  "hata": 0,
+  "sure": 2.48,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Çoban sırtını dönmüş; kangal sürünün önünde bekliyor.",
+  "duyulan": "Çoban sırtını dönmüş. Kangal sürünün önünde bekliyor.",
+  "hata": 0,
+  "sure": 3.14,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Yukarıdan bakınca bozkırda küçük bir sürü.",
+  "duyulan": "Yukarıdan bakınca Bosker'da küçük bir sürü.",
+  "hata": 1,
+  "sure": 2.16,
+  "uygun": false
+ },
+ "005": {
+  "yazi": "Kurt bu sürüye hangi yollardan ulaşmaya çalışır?",
+  "duyulan": "Kurt bu süreye hangi yollardan ulaşmaya çalışır?",
+  "hata": 1,
+  "sure": 2.5,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Üç yolu deneyeceğiz; birinin kapısı açık kalıyor.",
+  "duyulan": "Üç yolu deneyeceğiz. Birinin kapısı açık kalıyor.",
+  "hata": 0,
+  "sure": 2.82,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "İlk kanıt hemen burada: Ankara'nın Nallıhan ilçesinde bilim insanları kış ve erken bahar aylarında kurt dışkıları topladı.",
+  "duyulan": "İlk kanıt hemen burada. Ankara'nın Nallıhan ilçesinde bilim insanları, kış ve erkenbahar aylarında kurt dışkıları topladı.",
+  "hata": 0,
+  "sure": 6.92,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Kurdun kış besininde evcil hayvanın payı bir bölgede yüzde on iki, ötekinde yüzde üç buçuk çıktı.",
+  "duyulan": "kurdun kış besininde evcil hayvanın payı bir bölgede %12, ötekinde %3,5 çıktı.",
+  "hata": 1,
+  "sure": 6.2,
+  "uygun": true
+ },
+ "009": {
+  "yazi": "Anadolu'da sürüler çoğu zaman kangal ve akbaş gibi köpeklerle korunuyor.",
+  "duyulan": "Anadolu'da sürüler çoğu zaman kangal ve akbaş gibi köpeklerle korunuyor.",
+  "hata": 0,
+  "sure": 3.84,
+  "uygun": true
+ },
+ "010": {
+  "yazi": "Bunda köpeklerin payı var mı?",
+  "duyulan": "Bunda köpeklerin payı var mı?",
+  "hata": 0,
+  "sure": 1.32,
+  "uygun": true
+ },
+ "011": {
+  "yazi": "Böyle bir yanlışı her hafta düzeltiyoruz.",
+  "duyulan": "Böyle bir yanlışı her hafta düzeltiyoruz.",
+  "hata": 0,
+  "sure": 2.06,
+  "uygun": true
+ },
+ "012": {
+  "yazi": "Sıradakini kaçırmamak için abone ol; salı ve cumartesi akşamı yeni komşu geliyor.",
+  "duyulan": "Sıradakini kaçırmamak için abone ol. Salı ve Cumartesi akşamı yeni komşu geliyor.",
+  "hata": 0,
+  "sure": 4.67,
+  "uygun": true
+ }
+}
