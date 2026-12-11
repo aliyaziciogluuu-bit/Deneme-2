@@ -170,10 +170,11 @@
  },
  "024": {
   "yazi": "Kurtla mücadeleden galip çıkan köpeğe et ya da kuyruk yağı verilirmiş.",
-  "duyulan": "Kurtla mücadeleden garip çıkan köpeğe et ya da kuyruk yağı verilirmiş.",
-  "hata": 1,
-  "sure": 4.04,
-  "uygun": true
+  "duyulan": "Kurtla mücadeleden galip çıkan köpeğe et ya da kuyruk yağı verilirmiş.",
+  "hata": 0,
+  "sure": 4.91,
+  "uygun": true,
+  "tek_basina": true
  },
  "025": {
   "yazi": "Makale bunun ne sıklıkla yaşandığını yazmıyor.",
