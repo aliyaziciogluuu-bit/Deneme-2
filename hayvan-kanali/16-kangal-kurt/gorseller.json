@@ -1,0 +1,139 @@
+{
+ "stil": "Photorealistic cinematic wildlife-documentary photograph, natural low-key light, 35mm lens, fine realistic fur texture, scientifically accurate anatomy, calm tense mood. No text, no letters, no numbers, no watermark, no logo, no blood, no wounds, no open mouth, no teeth, no physical contact between animals.",
+ "model": "nano-banana-pro 2K (nano.py; NANO_MODEL=google/nano-banana-pro NANO_ORAN=16:9; gorsel.py yalnız Flux)",
+ "gorseller": [
+  {
+   "ad": "kapak_kangal_kurt",
+   "oran": "16:9",
+   "istem": "One seamless continuous pure black backdrop, no horizontal line, no floor. On the RIGHT half of the frame a chest-up portrait (bottom edge at the collar line) of an Anatolian Shepherd dog (Kangal): large powerful dog with a short dense pale sand-fawn coat, a solid black mask covering the muzzle and around the eyes, black drop ears hanging down (natural, uncropped), dark brown eyes, broad strong head, standing and facing the camera at a slight angle, head high, calm alert expression, mouth closed, wearing a wide steel-studded collar with a ring of short blunt conical spikes pointing outward, cold studio rim light from the left. Far behind it in the pitch-black darkness on the left side only two small amber-yellow glowing wolf eyes only (no head, no body outline visible). The left 40% of the frame is empty black.",
+   "aday": 1,
+   "not": "KAPAK A + video 0:00 ve 'Başa dönelim' sahnesi. Siyah maske, sarkık kulak, çivili tasma, ağız kapalı. Arkada yalnız iki kurt gözü, gövde yok. Sol %40 boş (yazı). Kan/diş/temas yok."
+  },
+  {
+   "ad": "kapak_kangal_tasma",
+   "oran": "16:9",
+   "istem": "Pure black seamless backdrop, no horizontal line. On the LEFT half, extreme close-up full-bleed of the neck and shoulder of an Anatolian Shepherd dog (Kangal): large powerful dog with a short dense pale sand-fawn coat, a solid black mask covering the muzzle and around the eyes, black drop ears hanging down (natural, uncropped), dark brown eyes, broad strong head, wearing a wide steel-studded collar with a ring of short blunt conical spikes pointing outward, spikes and leather razor sharp, fur texture visible, rim light; the dog's head turned slightly away, calm. Far out of focus in the upper right darkness only two small amber-yellow glowing wolf eyes only (no head, no body outline visible) as soft bokeh. Right 40% empty black.",
+   "aday": 1,
+   "not": "KAPAK B ('ÇİVİLİ TASMA / Boğaz için mi?', yazı sağda). Yakın çekimde köpeğin yüzü görünmez ya da bulanık; tasma net. Anatomi kontrolü: tasma boyunda, çiviler dışa bakan kısa konik."
+  },
+  {
+   "ad": "kapak_agil_gece",
+   "oran": "16:9",
+   "istem": "Pure black night, no horizontal line. On the RIGHT half a chest-up silhouette-lit portrait of an Anatolian Shepherd dog (Kangal): large powerful dog with a short dense pale sand-fawn coat, a solid black mask covering the muzzle and around the eyes, black drop ears hanging down (natural, uncropped), dark brown eyes, broad strong head, wearing a wide steel-studded collar with a ring of short blunt conical spikes pointing outward, facing left toward the dark, only edge-lit by cold moonless blue rim light. Behind it a faint rim-lit wooden fence and barely visible sheep silhouettes; beyond the fence in the deep darkness on the left only two small amber-yellow glowing wolf eyes only (no head, no body outline visible). Left 40% mostly black.",
+   "aday": 1,
+   "not": "KAPAK C ('GECE YARISI / Ağılın kenarında'). Videodaki 'gece yarısı, çitin kenarında' anıyla aynı; 'canlandırma' açıklamada."
+  },
+  {
+   "ad": "goz_gece",
+   "oran": "16:9",
+   "istem": "Total darkness, extreme close-up macro of only two small amber-yellow glowing wolf eyes with realistic round pupils, slightly reflective, faint cold rim light on a few fur hairs around them, the rest of the frame pitch black, full-bleed.",
+   "aday": 1,
+   "not": "Açılış 0:07. Yalnız göz; gövde/diş yok. Klip: gözler yavaşça yaklaşır, bir kez parlar."
+  },
+  {
+   "ad": "agil_gece_hava",
+   "oran": "16:9",
+   "istem": "Aerial view at dusk of a stone-walled rural sheepfold in an Anatolian steppe, around 40 sheep inside, two Kangal dogs (pale sand coat, black mask) standing guard near the wall and one shepherd with a staff standing with his back to the camera, no moon, deep blue sky fading to orange on the horizon, realistic wide shot, animals small but anatomically correct.",
+   "aday": 1,
+   "not": "1. yol açılış. Ay yok. Köpekler uzaktan küçük; siyah maske ve açık kahve tüy."
+  },
+  {
+   "ad": "agil_ekip",
+   "oran": "16:9",
+   "istem": "Night, a wooden and stone sheepfold fence with sheep silhouettes behind. In the foreground at medium distance a an Anatolian Shepherd dog (Kangal): large powerful dog with a short dense pale sand-fawn coat, a solid black mask covering the muzzle and around the eyes, black drop ears hanging down (natural, uncropped), dark brown eyes, broad strong head, wearing a wide steel-studded collar with a ring of short blunt conical spikes pointing outward, standing and facing the camera calmly, a second Kangal beside it slightly behind, and a shepherd with a staff far at the side seen from behind. Cool blue night light with a warm lantern glow, chest-up framing of the main dog (bottom edge at the collar line).",
+   "aday": 1,
+   "not": "'Gece sürüyü bekleyen ekip'. Köpek göğüs kesiti; ikinci köpek de kadrajda kesik/küçük. Karın altı görünmemeli."
+  },
+  {
+   "ad": "tasma_makro",
+   "oran": "16:9",
+   "istem": "Full-bleed extreme close-up macro of the neck of an Anatolian Shepherd dog (Kangal): large powerful dog with a short dense pale sand-fawn coat, a solid black mask covering the muzzle and around the eyes, black drop ears hanging down (natural, uncropped), dark brown eyes, broad strong head showing a wide steel-studded collar with short blunt conical spikes, dense fur around it, shallow depth of field, dark blurred night background, soft rim light; calm, no head visible except a hint of the black jaw line.",
+   "aday": 1,
+   "not": "Çivili tasma yakın çekim. Çiviler kısa ve künt; yazı/damga yok."
+  },
+  {
+   "ad": "agil_kapali",
+   "oran": "16:9",
+   "istem": "Night at a village sheepfold: a low stone and wooden fence enclosing sheep, three Kangal dogs (one wearing a spiked collar) standing around the fence at spaced positions facing outward, a shepherd with a lantern standing with his back to the camera. Wide shot, cool blue light, no moon, calm closed circle.",
+   "aday": 1,
+   "not": "Birinci yol kapalı: köpek, çoban, tasma. Kurt yok."
+  },
+  {
+   "ad": "hava_mera",
+   "oran": "16:9",
+   "istem": "Aerial golden-hour view of an open mountain pasture with a flock of about 60 sheep grazing in a loose group and two Kangal dogs (pale sand coat, black mask) standing at the edge of the flock keeping watch, long shadows, realistic documentary drone shot.",
+   "aday": 1,
+   "not": "2. yol: açık mera."
+  },
+  {
+   "ad": "kurt_bakis",
+   "oran": "16:9",
+   "istem": "Cold blue night, wide shot across an open field: far away a low fence with several Kangal dogs standing alert in a line, and much farther in the dark a lone gray wolf silhouette standing still looking toward them, long legs, narrow chest, tail hanging straight down; large empty distance between them, no motion.",
+   "aday": 1,
+   "not": "Kurt/köpek arası geniş mesafe; temas yok. Gri kurt: ince göğüs, uzun bacak, düz sarkık kuyruk."
+  },
+  {
+   "ad": "kangal_sakin",
+   "oran": "16:9",
+   "istem": "Chest-up portrait (bottom edge at the collar line) of an Anatolian Shepherd dog (Kangal): large powerful dog with a short dense pale sand-fawn coat, a solid black mask covering the muzzle and around the eyes, black drop ears hanging down (natural, uncropped), dark brown eyes, broad strong head, wearing a wide steel-studded collar with a ring of short blunt conical spikes pointing outward, standing and looking calmly past the camera, golden sunset rim light, blurred flock of sheep and a hill far behind, mouth closed.",
+   "aday": 1,
+   "not": "'En büyük silahı orada olması'. Ayakta önden göğüs kesiti."
+  },
+  {
+   "ad": "gece1",
+   "oran": "16:9",
+   "istem": "Night inside a small sheepfold: a young Kangal dog (about 18 months, slightly lanky, pale sand coat, black mask, black drop ears) standing alone, chest-up framing, looking toward the dark fence, a few sheep sleeping blurred behind, cool blue light. No other dog, no shepherd.",
+   "aday": 1,
+   "not": "Canlandırma birinci gece. Genç köpek, tek başına."
+  },
+  {
+   "ad": "gece2",
+   "oran": "16:9",
+   "istem": "Night at the sheepfold fence: in the foreground three Kangal dogs standing in a spaced line facing out into the dark, chest-up for the nearest one with a spiked collar; far away beyond the fence at the field's edge two gray wolf silhouettes (a pair) standing still, only their outlines and faint amber eyes visible; no contact, big gap, calm tense mood.",
+   "aday": 1,
+   "not": "Canlandırma ikinci gece. Kurt çifti uzak siluet."
+  },
+  {
+   "ad": "gece3",
+   "oran": "16:9",
+   "istem": "Dusk on a rocky hillside: a single small lamb separated from a distant flock, standing alone on a rocky slope, the flock and a shepherd far away at the top of the frame with his back turned, blue-grey light, no predator visible, quiet lonely mood, wide shot.",
+   "aday": 1,
+   "not": "Canlandırma üçüncü gece: kuzu geride kaldı. Kurt görünmez (gözler/siluet bile yok), gerilim yalnızca yalnızlıkla."
+  },
+  {
+   "ad": "kangal_gece_nobet",
+   "oran": "16:9",
+   "istem": "Chest-up portrait (bottom edge at the collar line) of an Anatolian Shepherd dog (Kangal): large powerful dog with a short dense pale sand-fawn coat, a solid black mask covering the muzzle and around the eyes, black drop ears hanging down (natural, uncropped), dark brown eyes, broad strong head, wearing a wide steel-studded collar with a ring of short blunt conical spikes pointing outward, at night, serious steady gaze toward the dark, cold blue rim light, blurred pitch-black background, mouth closed.",
+   "aday": 1,
+   "not": "'Kurt köpeği bazen öldürebiliyor' cümlesine temassız ciddi plan."
+  },
+  {
+   "ad": "yuruyen_kisi",
+   "oran": "16:9",
+   "istem": "A person in dark casual clothes seen from behind standing still on a dirt path in an open Anatolian pasture, hands relaxed at sides, in the far distance a Kangal dog and a flock approaching slowly, soft overcast daylight, wide shot, person small in frame, no face visible.",
+   "aday": 1,
+   "not": "Canlandırma: köpek yaklaşırken duran yürüyüşçü. Köpek çok uzak, genital riski yok."
+  },
+  {
+   "ad": "kurt_yan",
+   "oran": "16:9",
+   "istem": "A gray wolf (Canis lupus) in profile walking calmly on a snowy forest edge in soft daylight: narrow chest, long legs, tail hanging straight down with a dark tip, grizzled gray-brown fur, pale muzzle, amber eyes, mouth closed, ears upright, realistic wildlife photograph.",
+   "aday": 1,
+   "not": "Kurt, çoğu avı başarısız avcı: sakin yan profil."
+  },
+  {
+   "ad": "kurt_uzaklasir",
+   "oran": "16:9",
+   "istem": "Pitch black full frame, only two small amber-yellow glowing wolf eyes at the center-left of the dark, very faint; at the extreme bottom right corner the soft out-of-focus edge of a Kangal dog's shoulder with pale fur catches a little rim light; vast empty darkness.",
+   "aday": 1,
+   "not": "'Kimse dövüşmeden kazanıyor': gözler uzaklaşıp sönüyor. Klip: gözler küçülür ve söner."
+  },
+  {
+   "ad": "gunbatimi",
+   "oran": "16:9",
+   "istem": "Wide sunset shot on a grassy hilltop: silhouettes of a Kangal dog (curled tail visible, pointed against the sky) standing on the left third, a flock of sheep and a shepherd with a staff beside it, warm orange sky; the right half of the frame is open empty sky and soft hills (space for end screen).",
+   "aday": 1,
+   "not": "Kapanış; sağ yarı boş (bitiş ekranı)."
+  }
+ ]
+}

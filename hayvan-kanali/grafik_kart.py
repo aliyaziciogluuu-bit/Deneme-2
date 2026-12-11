@@ -63,9 +63,9 @@ def ust_baslik(d, ust):
 
 def nokta_izgara(d, x0, y0, toplam, altin, boy):
     """toplam noktayı 10 sütunlu ızgarada çizer; ilk 'altin' nokta altın, kalanı soluk."""
-    sut = 10 if toplam <= 100 else 20
+    sut = toplam if toplam <= 10 else (10 if toplam <= 100 else 20)
     sat = -(-toplam // sut)
-    adim = boy / sat
+    adim = min(boy / sat, 150)
     r = adim * 0.34
     gen = adim * (sut - 1)
     for i in range(toplam):
@@ -130,13 +130,13 @@ def zaman(a):
 def egri(a):
     im = zemin(); d = ImageDraw.Draw(im)
     ust_baslik(d, a.get("ust"))
-    x0, y0, x1, y1 = 360, 1180, W - 360, 380
+    x0, y0, x1, y1 = 360, 1240, W - 360, 560
     d.line([(x0, y0), (x1, y0)], fill=SOLUK, width=6)
     d.line([(x0, y0), (x0, y1)], fill=SOLUK, width=6)
-    for veri, renk, ad, dy in ((a["a"], ALTIN, a.get("a_ad", ""), 0), (a["b"], BEYAZ, a.get("b_ad", ""), 0)):
+    for veri, renk, ad, dy in ((a["a"], ALTIN, a.get("a_ad", ""), 0), (a["b"], BEYAZ, a.get("b_ad", ""), 90)):
         pts = [(x0 + (x1 - x0) * i / (len(veri) - 1), y0 + (y1 - y0) * v) for i, v in enumerate(veri)]
         d.line(pts, fill=renk, width=14, joint="curve")
-        yaz(d, (pts[-1][0] - 20, pts[-1][1] - 60), ad, f(60, False), renk, "rm")
+        yaz(d, (x0 + 60, 360 + dy), ad, f(64, False), renk, "lm")
     return im
 
 

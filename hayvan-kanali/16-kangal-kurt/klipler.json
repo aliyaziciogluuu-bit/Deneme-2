@@ -1,0 +1,174 @@
+{
+ "model": "kling",
+ "not": "Paket A = 8 klip (zorunlu), B = +16 (önerilen). Paket C: sahne_uret.py --paket C 'ad_k' adlı ek klipler ister; aynı genel istem şablonu (GEN) kullanılır. Kling klibi çekim süresinden kısaysa video.py yavaşlatır; klipli çekimler ≤7,5 sn tutuldu. klip.py kullanılmayan klibi üretmez (cekimler.json'a göre). Gerçek (Commons) fotoğrafı animasyona çevirmeden önce lisansa bak: BY-SA uyarlama notu.",
+ "klipler": [
+  {
+   "ad": "kapak_k",
+   "gorsel": "kapak_kangal_kurt",
+   "sure": 5,
+   "paket": "A",
+   "istem": "The dog stands still breathing gently, its chest rising slightly and ears twitching once, the two amber eyes in the far dark slowly blink their glow and drift very slightly closer, rim light steady. Static camera, gentle natural motion only, nothing new appears, no cut, dog keeps solid black mask, drop ears and exactly four legs."
+  },
+  {
+   "ad": "goz_k",
+   "gorsel": "goz_gece",
+   "sure": 5,
+   "paket": "A",
+   "istem": "The two amber glowing eyes slowly move closer and grow slightly larger in the darkness, one soft flicker of reflection, nothing else appears. Static camera, gentle natural motion only, nothing new appears, no cut, dog keeps solid black mask, drop ears and exactly four legs."
+  },
+  {
+   "ad": "agil_ekip_k",
+   "gorsel": "agil_ekip",
+   "sure": 5,
+   "paket": "A",
+   "istem": "The Kangal in front keeps watch, slow breathing, ears turning slightly toward the dark, sheep shift softly in the background, lantern light flickers gently. Static camera, gentle natural motion only, nothing new appears, no cut, dog keeps solid black mask, drop ears and exactly four legs."
+  },
+  {
+   "ad": "gece2_k",
+   "gorsel": "gece2",
+   "sure": 5,
+   "paket": "A",
+   "istem": "The three dogs stay at their posts with subtle breathing and ear movements, the two distant wolf silhouettes stand still and one turns its head slightly; no wolf moves closer. Static camera, gentle natural motion only, nothing new appears, no cut, dog keeps solid black mask, drop ears and exactly four legs."
+  },
+  {
+   "ad": "gece3_k",
+   "gorsel": "gece3",
+   "sure": 5,
+   "paket": "A",
+   "istem": "The lone lamb looks around and bleats silently, small ear flick, wind moves grass, the distant flock does not move. Static camera, gentle natural motion only, nothing new appears, no cut, dog keeps solid black mask, drop ears and exactly four legs."
+  },
+  {
+   "ad": "kurt_uzaklasir_k",
+   "gorsel": "kurt_uzaklasir",
+   "sure": 5,
+   "paket": "A",
+   "istem": "The two amber eyes slowly shrink and fade into the darkness as if moving away; the dog's shoulder breathes gently. Static camera, gentle natural motion only, nothing new appears, no cut, dog keeps solid black mask, drop ears and exactly four legs."
+  },
+  {
+   "ad": "foto_disi_k",
+   "gorsel": "foto_disi",
+   "sure": 5,
+   "paket": "A",
+   "istem": "The Kangal breathes gently and slowly turns its head a few degrees, ears twitch, natural idle motion, fur moves slightly in the wind. Static camera, gentle natural motion only, nothing new appears, no cut, dog keeps solid black mask, drop ears and exactly four legs."
+  },
+  {
+   "ad": "foto_p0e_k",
+   "gorsel": "foto_p0e",
+   "sure": 5,
+   "paket": "A",
+   "istem": "The Kangal walks slowly among the sheep, the sheep graze and move softly, dust drifts; keep the dog's black mask and curled tail unchanged. Static camera, gentle natural motion only, nothing new appears, no cut, dog keeps solid black mask, drop ears and exactly four legs."
+  },
+  {
+   "ad": "foto_p29_k",
+   "gorsel": "foto_p29",
+   "sure": 5,
+   "paket": "B",
+   "istem": "Subtle motion for the scene: Static camera, gentle natural idle motion only (breathing, ear twitch, grass or fur moving in the wind), nothing new appears, no cut, animal anatomy and markings unchanged."
+  },
+  {
+   "ad": "foto_p0_k",
+   "gorsel": "foto_p0",
+   "sure": 5,
+   "paket": "B",
+   "istem": "Subtle motion for the scene: Static camera, gentle natural idle motion only (breathing, ear twitch, grass or fur moving in the wind), nothing new appears, no cut, animal anatomy and markings unchanged."
+  },
+  {
+   "ad": "foto_p14_k",
+   "gorsel": "foto_p14",
+   "sure": 5,
+   "paket": "B",
+   "istem": "Subtle motion for the scene: Static camera, gentle natural idle motion only (breathing, ear twitch, grass or fur moving in the wind), nothing new appears, no cut, animal anatomy and markings unchanged."
+  },
+  {
+   "ad": "foto_p27_k",
+   "gorsel": "foto_p27",
+   "sure": 5,
+   "paket": "B",
+   "istem": "Subtle motion for the scene: Static camera, gentle natural idle motion only (breathing, ear twitch, grass or fur moving in the wind), nothing new appears, no cut, animal anatomy and markings unchanged."
+  },
+  {
+   "ad": "agil_gece_hava_k",
+   "gorsel": "agil_gece_hava",
+   "sure": 5,
+   "paket": "B",
+   "istem": "Subtle motion for the scene: Static camera, gentle natural idle motion only (breathing, ear twitch, grass or fur moving in the wind), nothing new appears, no cut, animal anatomy and markings unchanged."
+  },
+  {
+   "ad": "tasma_makro_k",
+   "gorsel": "tasma_makro",
+   "sure": 5,
+   "paket": "B",
+   "istem": "Subtle motion for the scene: Static camera, gentle natural idle motion only (breathing, ear twitch, grass or fur moving in the wind), nothing new appears, no cut, animal anatomy and markings unchanged."
+  },
+  {
+   "ad": "foto_p18_k",
+   "gorsel": "foto_p18b",
+   "sure": 5,
+   "paket": "B",
+   "istem": "Subtle motion for the scene: Static camera, gentle natural idle motion only (breathing, ear twitch, grass or fur moving in the wind), nothing new appears, no cut, animal anatomy and markings unchanged."
+  },
+  {
+   "ad": "foto_p14b_k",
+   "gorsel": "foto_p14b",
+   "sure": 5,
+   "paket": "B",
+   "istem": "Subtle motion for the scene: Static camera, gentle natural idle motion only (breathing, ear twitch, grass or fur moving in the wind), nothing new appears, no cut, animal anatomy and markings unchanged."
+  },
+  {
+   "ad": "foto_kuzu_k",
+   "gorsel": "foto_kuzu",
+   "sure": 5,
+   "paket": "B",
+   "istem": "Subtle motion for the scene: Static camera, gentle natural idle motion only (breathing, ear twitch, grass or fur moving in the wind), nothing new appears, no cut, animal anatomy and markings unchanged."
+  },
+  {
+   "ad": "hava_mera_k",
+   "gorsel": "hava_mera",
+   "sure": 5,
+   "paket": "B",
+   "istem": "Subtle motion for the scene: Static camera, gentle natural idle motion only (breathing, ear twitch, grass or fur moving in the wind), nothing new appears, no cut, animal anatomy and markings unchanged."
+  },
+  {
+   "ad": "kangal_sakin_k",
+   "gorsel": "kangal_sakin",
+   "sure": 5,
+   "paket": "B",
+   "istem": "Subtle motion for the scene: Static camera, gentle natural idle motion only (breathing, ear twitch, grass or fur moving in the wind), nothing new appears, no cut, animal anatomy and markings unchanged."
+  },
+  {
+   "ad": "gece1_k",
+   "gorsel": "gece1",
+   "sure": 5,
+   "paket": "B",
+   "istem": "Subtle motion for the scene: Static camera, gentle natural idle motion only (breathing, ear twitch, grass or fur moving in the wind), nothing new appears, no cut, animal anatomy and markings unchanged."
+  },
+  {
+   "ad": "kangal_gece_nobet_k",
+   "gorsel": "kangal_gece_nobet",
+   "sure": 5,
+   "paket": "B",
+   "istem": "Subtle motion for the scene: Static camera, gentle natural idle motion only (breathing, ear twitch, grass or fur moving in the wind), nothing new appears, no cut, animal anatomy and markings unchanged."
+  },
+  {
+   "ad": "foto_p19c_k",
+   "gorsel": "foto_p19c",
+   "sure": 5,
+   "paket": "B",
+   "istem": "Subtle motion for the scene: Static camera, gentle natural idle motion only (breathing, ear twitch, grass or fur moving in the wind), nothing new appears, no cut, animal anatomy and markings unchanged."
+  },
+  {
+   "ad": "kurt_yan_k",
+   "gorsel": "kurt_yan",
+   "sure": 5,
+   "paket": "B",
+   "istem": "Subtle motion for the scene: Static camera, gentle natural idle motion only (breathing, ear twitch, grass or fur moving in the wind), nothing new appears, no cut, animal anatomy and markings unchanged."
+  },
+  {
+   "ad": "gunbatimi_k",
+   "gorsel": "gunbatimi",
+   "sure": 5,
+   "paket": "B",
+   "istem": "Subtle motion for the scene: Static camera, gentle natural idle motion only (breathing, ear twitch, grass or fur moving in the wind), nothing new appears, no cut, animal anatomy and markings unchanged."
+  }
+ ]
+}
