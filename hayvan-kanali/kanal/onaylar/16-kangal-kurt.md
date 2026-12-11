@@ -50,3 +50,8 @@
 - Kanal sahibi: "Neden salyaları çıkardın, ilk görüntüyle aynı değil" (A2 farklı pozdu).
 - kapak_vahsi_A, nano-banana-pro düzenlemesiyle aynı poz korunarak yeniden yapıldı: salya beyaz/şeffaf, kırmızı ışık yok, kan yok, temas yok → kapak_vahsi_A3 (+ yazılı deneme kapak_deneme_A3.jpg). Maliyet ≈0,15 $.
 - Ayrıca gunbatimi2 (ölçek düzeltmesi: köpek omzu çobanın uyluğunda) üretildi, ≈0,15 $. Görsel denetçiye gidecek.
+
+## 11.12.2026 23:46 – Ana kapak değişti (kanal sahibi)
+- "A3 ana kapak olsun, devam et": ana kapak **kapak_vahsi_A3**; kapak_yuzyuze_1 Test ve karşılaştır alternatifi.
+- A3'ün üstündeki hafif kahverengi şerit (0–283. satır) gorseller/ kopyasında siyaha boyandı.
+- kapak_k klibi A3'ten: yerinde hırlama, beyaz salya, mesafe sabit, temas yok.

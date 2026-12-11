@@ -24,7 +24,7 @@ Tür kısaltmaları tabloda açık yazılı. `$`: paket A tutarı (YZ-KLİP = g�
 
 | Sahne | Cümleler (şimdiki no) | sn | Tür | Kaynak / ad | Özet | $ |
 |---|---|---|---|---|---|---|
-| 1 | 1–2 | 7 | YZ-KLİP | kapak_yuzyuze_1 + klip kapak_k | KAPAK sahnesi: siyah zeminde önde kangal göğüs kesiti, arkada karanlıkta iki kurt gözü; ağır yakınlaşma (kapak vaadi = ilk 6 sn) | 0.35 |
+| 1 | 1–2 | 7 | YZ-KLİP | kapak_vahsi_A3 + klip kapak_k | KAPAK sahnesi: siyah zeminde önde kangal göğüs kesiti, arkada karanlıkta iki kurt gözü; ağır yakınlaşma (kapak vaadi = ilk 6 sn) | 0.35 |
 | 2 | 3–3 | 3 | YZ-KLİP | goz_gece + klip goz_k | Gece, yalnız bir çift kehribar kurt gözü parlıyor (gövde yok) | 0.50 |
 | 3 | 4–4 | 4 | COMMONS-FOTO | foto_p29 + klip foto_p29_k | Kozan fotoğrafı: çoban sırtı dönük yürüyor, kangal yanında (sheet #29) ⚠ BY-SA uyarlama: lisans kararı | 0.00 (paket B) |
 | 4 | 5–5 | 3 | COMMONS-DİĞER | cd_havadan_surgu | Commons ara: 'sheep flock steppe aerial', 'drone sheep Turkey' — YEDEK: YG hava_surgu 0,15 | 0.00 |
@@ -128,7 +128,7 @@ Tür kısaltmaları tabloda açık yazılı. `$`: paket A tutarı (YZ-KLİP = g�
 | 102 | 164–165 | 11 | COMMONS-DİĞER | cd_dag_orman2 | Commons ara: 'Anatolia forest mountain' — YEDEK: YG dag_orman2 0,15 | 0.00 |
 | 103 | 166–167 | 8 | GRAFİK | gr_turkiye_bati | Türkiye haritası, Batı Anadolu vurgusu (Commons boş harita) — YEDEK: GR nokta/çubuk kartı | 0.00 |
 | 104 | 168–168 | 7 | COMMONS-VİDEO | cv_brol_12 | Wolf b-roll: kurt yan profil, sakin (genel) | 0.00 |
-| 105 | 169–169 | 4 | YZ-GÖRSEL | kapak_yuzyuze_1 | TEKRAR KULLANIM: kapak görseli (ücretsiz), ağır geri yakınlaşma | 0.00 |
+| 105 | 169–169 | 4 | YZ-GÖRSEL | kapak_vahsi_A3 | TEKRAR KULLANIM: kapak görseli (ücretsiz), ağır geri yakınlaşma | 0.00 |
 | 106 | 170–170 | 7 | YZ-KLİP | kurt_uzaklasir + klip kurt_uzaklasir_k | Siyah arka: yalnız iki kehribar göz karanlıkta yavaşça uzaklaşıp sönüyor; önde bulanık kangal omzu | 0.50 |
 | 107 | 171–171 | 8 | COMMONS-FOTO | foto_p0d | APHIS sürü + kangal 4. kesit | 0.00 (paket C) |
 | 108 | 172–173 | 14 | GRAFİK | gr_yol_ozet | Yol haritası özeti: 2 ok soluk, 3. ok altın; alt satır boş (animasyonlu klip önerilir) | 0.00 |
@@ -161,7 +161,7 @@ Görsel üretimi: 19 resim (11 YG + 5 YK + 3 kapak) = 2,85 $.
 Kapak: 3 görsel = 0,45 $ (kapak A video 0:00'daki görselle AYNI; çifte ödeme yok). Seslendirme tahmini: 182 cümle ≈ 14,75 dk, 08 kurbağa (9 dk) ≈ 0,5 $ ölçeğinden ≈ 1,0–1,5 $; "tahminlerde 0 sayılıyordu" dersi nedeniyle 3 $'a kadar pay bırak. Daha pahalı seçenek disk çözülmeden anlamsız (≈ 57 GB önbellek).
 Öneri: B (24 klip) — kancayı (ilk 90 sn: kapak sahnesi, göz, harita) ve 3 gece canlandırmasını canlandırır; kalan bütçe seslendirme düzeltmeleri ve yeniden üretime kalır.
 
-## Kapak istemleri (hepsi: siyah zemin, önde kangal, arkada karanlıkta yalnız kurt gözleri; `gorseller.json` içinde `kapak_yuzyuze_1`, `kapak_kangal_tasma`, `kapak_agil_gece`)
+## Kapak istemleri (hepsi: siyah zemin, önde kangal, arkada karanlıkta yalnız kurt gözleri; `gorseller.json` içinde `kapak_vahsi_A3`, `kapak_kangal_tasma`, `kapak_agil_gece`)
 Kapak vaadi = videonun ilk sahnesi (sahne 1 aynı görselin klibi; "Başa dönelim" sahnesinde yeniden kullanılır).
 - **A (ana, "KİM KAZANIR?" yazı solda):** One seamless continuous pure black backdrop, no horizontal line, no floor. On the RIGHT half a chest-up portrait (bottom edge at the collar line) of an Anatolian Shepherd dog (Kangal): large powerful dog, short dense pale sand-fawn coat, solid black mask over the muzzle and around the eyes, black drop ears hanging down, dark brown eyes, standing facing the camera at a slight angle, head high, calm alert, mouth closed, wearing a wide steel-studded collar with short blunt conical spikes, cold studio rim light from the left. Far behind it in the pitch-black darkness on the left only two small amber-yellow glowing wolf eyes (no head, no body outline). Left 40% empty black. No text, no blood, no teeth, no contact.
 - **B ("ÇİVİLİ TASMA", yazı sağda):** Pure black seamless backdrop. LEFT half: full-bleed extreme close-up of a Kangal's neck and shoulder with the spiked collar razor sharp, fur texture, head turned away; far out of focus upper right darkness: two amber wolf eyes as soft bokeh. Right 40% empty black.

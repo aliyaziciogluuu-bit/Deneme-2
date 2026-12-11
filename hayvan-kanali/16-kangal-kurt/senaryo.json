@@ -32,14 +32,14 @@
     "Avludaki Komşular"
   ],
   "kapak": {
-    "gorsel": "kapak_yuzyuze_1",
+    "gorsel": "kapak_vahsi_A3",
     "buyuk": [
       "KİM KAZANIR?"
     ],
     "kucuk": "Çivili tasmanın sırrı",
     "konum": "sol",
     "genislik": 440,
-    "gorsel_notu": "Siyah fon: önde iri kangal (çivili tasmalı), arkada karanlıkta yalnızca iki kurt gözü (kurt gövdesi belirsiz). Eski not: karşılıklı iki dekupe hayvan: solda boynunda çivili tasma olan iri bir kangal (sakin, dik duruş, kulaklar yarı sarkık, siyah maske net), sağda uzakta ve daha küçük gri bir kurt (ağzı kapalı, diş yok). Aralarında boşluk; temas, kovalama, kan, havlama/hırlama yok. Kangal bekçi gibi dursun, kurt dikkatle bakıyor olsun; yazı üstte ya da solda, hayvanların yüzlerine binmesin. Ölçek için küçük bir çoban silueti (sırt çantasız, köylü kıyafeti) uzakta olabilir. Kapak vaadi videoda gerçekten anlatılan an: 'gece yarısı, ağılın kenarında karşı karşıya geliş' (canlandırma). Görselde İngilizce yazı yok. Kaynaksız iddia kapağa konmaz: 'KİM KAZANIR?' soru, iddia değil."
+    "gorsel_notu": "Kanal sahibi kararı 11.12 23:46: ana kapak kapak_vahsi_A3 (siyah fon, solda eğilmiş hırlayan kurt, sağda çivili tasmalı kangal, ağızlar açık, salya beyaz/şeffaf; kan yok, temas yok). Test ve karşılaştır alternatifi: kapak_yuzyuze_1. Aynı görüntü 0:00 klibinde (kapak_k) gerçekten var."
   },
   "ambiyans": {
     "dosya": "../sesler/gece_cirit.ogg",
@@ -54,6 +54,14 @@
   ],
   "baslik_notu": "Öneri; son karar paketleme uzmanında ve kanal sahibinde. A (ana): patronun verdiği başlık + 'Görev' kurgusunu anlatan, cevabı vermeyen parantez ('Kurdun Üç Yolu'). A2: 'Cevap Sandığın Gibi Değil' (videonun vaadi: saldırıların çoğu gözdağıyla önleniyor). B: arama sorgusu 'kangal kurdu yener mi' birebir + parantez videonun en merak uyandıran bölümü (çivili tasma). C: tek bölüme odaklı uzun kuyruk arama ('çivili tasma ne işe yarar'). Üçü de aramada başka şeyle karışmıyor; hiçbirinde gerçekçi yapay zekâ görseli gerçek olay gibi sunulmuyor; kapak vaadi (gece, ağılın kenarı, karşı karşıya) videonun ilk 30 saniyesinde anlatılıyor ve 'canlandırma' diye işaretleniyor. Kan, diş gösterme, temas anı kapakta yok. FAUNABLINK kalıbı (çatışma + 'ne olur?') kullanıldı; kanal sahibinin kuralı gereği 'Ne Olur' başlık kalıbı art arda iki videoda kullanılmaz.",
   "kapak_alternatifler": [
+    {
+      "gorsel": "kapak_yuzyuze_1",
+      "buyuk": [
+        "KİM KAZANIR?"
+      ],
+      "konum": "sol",
+      "genislik": 440
+    },
     {
       "buyuk": [
         "ÇİVİLİ TASMA"
