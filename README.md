@@ -6,7 +6,7 @@
 TL kasası, kendi alış–satış kur tablonuz, arbitraj, kupür bazında kasa sayımı, masraf ve
 net kâr, cari (borç–alacak) defteri, çevirici, müşteri kur panosu, gün sonu özeti ve aylık rapor.
 Uygulamada beş ana sekme vardır: Ana sayfa (günün kârı ve yeni işlem), Hesap, Kasa (Bakiyeler · Kurlarım · Vitrin),
-Defter (Cari · Toptancı · Bekleyenler) ve Rapor (Rapor · İşlemler).
+Defter (Cari · Toptancı · Bekleyenler · İşler) ve Rapor (Rapor · İşlemler).
 
 Kuyum tarafı:
 
@@ -51,6 +51,9 @@ Günlük işler için:
   Aşılınca uyarı çıkar; sınırı aşacak işlemi kaydederken sorulur.
 - **Bekleyen müşteri** (Defter → Bekleyenler): “dolar 50’ye inerse haber verin” diyen müşteriyi ve hedef fiyatı yazın; kurunuz
   hedefe gelince uygulamanın üstünde uyarı çıkar, “Mesaj gönder” hazır WhatsApp mesajını açar.
+- **İş defteri** (Defter → İşler): müşteriden alınan tamir, verilen sipariş ve emanet bırakılan mal; teslim tarihi, ücret ve
+  kapora. Teslim günü gelince uygulamanın üstünde uyarı çıkar; “Hazır” işaretlenince “Haber ver” hazır WhatsApp mesajını açar.
+  Kapora ve teslimde alınan tutar isteğe bağlı olarak TL kasasına giriş yazılır (kâr sayılmaz).
 - **Yorum ve yol tarifi bağlantısı:** hesap dökümünde “Bağlantılar” ile Google yorum ve harita bağlantınızı bir kez yazın;
   müşteriye gönderilen her dökümün altına eklenir.
 - **Borç hatırlatma** (Defter → Cari): size borcu olan müşteriye hazır WhatsApp mesajı.
@@ -81,6 +84,10 @@ Güvenilirlik:
 - **Yedek:** son yedekten beri işlem varsa her gün (20 işlem birikirse hemen) hatırlatır; gün kapatılınca yedek göndermeyi önerir.
 - **Şifreli yedek** (Rapor → İşlemler → Yedek parolası): parola belirlenirse yedekler şifrelenir (AES-GCM, PBKDF2 600.000 tur);
   dosya parolasız açılamaz. Parola yalnızca bu telefonda durur; unutulursa yedek açılamaz.
+- **Değişiklik geçmişi** (Rapor → İşlemler): silinen ve düzenlenen işlemlerin eski hali saklanır (son 200); silinen işlem
+  “Geri yükle” ile geri getirilir. “Geri al” ile geri alınan değişiklik ve yedek yükleme geçmişe yazılmaz.
+- **Uygulama kilidi** (Rapor → İşlemler): 4–8 rakamlı PIN; açılışta ve 2 dakikadan uzun arka planda kalınca sorulur.
+  Meraklı gözlere karşı bir perdedir, kayıtları şifrelemez. PIN unutulursa kilit 60 saniye beklenerek kaldırılır; kayıtlar silinmez.
 - **Otomatik kopyalar** (Rapor → İşlemler): telefon içinde her günün bir kopyası (son 7 gün) ve yedek yükleme / geri yükleme
   öncesi durum (son 3) saklanır; tek dokunuşla geri yüklenir, geri alınabilir.
 

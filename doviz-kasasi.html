@@ -6,7 +6,7 @@
 <title>Yazıcıoğlu Çilek Döviz</title>
 <meta name="description" content="Döviz ve altın alış–satışlarınızı, kasanızı ve günlük kârınızı takip edin.">
 <!-- Her yayında bu değeri değiştirin: açık duran uygulama yeni sürümü bununla fark eder. -->
-<meta name="surum" content="2026-11-20.15">
+<meta name="surum" content="2026-12-11.1">
 <meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0d1012" media="(prefers-color-scheme: dark)">
 <meta name="mobile-web-app-capable" content="yes">
@@ -777,6 +777,20 @@
   .acc-row button::before { content: ""; width: 18px; height: 18px; border-radius: 50%; background: var(--sw); }
   .acc-row button[aria-pressed="true"] { outline: 2px solid var(--accent); outline-offset: 1px; }
   .receipt .rc-links:empty { display: none; }
+  /* İş defteri, değişiklik geçmişi, uygulama kilidi */
+  .recent li.late { border-left: 4px solid var(--neg); }
+  .recent li.ready { border-left: 4px solid var(--pos); }
+  .recent li.closed { opacity: .6; }
+  .kind { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; background: var(--surface-2); color: var(--muted); margin-right: 6px; }
+  .lock {
+    position: fixed; inset: 0; z-index: 90; background: var(--bg); display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 12px; padding: 24px; text-align: center;
+  }
+  .lock[hidden] { display: none; }
+  .lock h2 { margin: 0; font-size: 24px; }
+  .lock form { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+  .lock input { width: 220px; text-align: center; font-size: 24px; letter-spacing: .3em; background: var(--surface); border: 1.5px solid var(--line); }
+  .lock .link { background: none; border: 0; color: var(--muted); text-decoration: underline; min-height: 0; padding: 4px; font-weight: 500; }
 </style>
 <script>
   // Görünüm tercihi sayfa çizilmeden uygulansın (açılışta renk sıçraması olmasın)
@@ -815,6 +829,11 @@
   <div class="banner good" id="alertBanner" role="status" hidden>
     <span id="alertText"></span>
     <button type="button" class="small primary" id="btnAlertGo">Göster</button>
+  </div>
+
+  <div class="banner warn" id="jobBanner" role="status" hidden>
+    <span id="jobText"></span>
+    <button type="button" class="small primary" id="btnJobGo">Göster</button>
   </div>
 
   <div class="banner warn" id="spreadBanner" role="status" hidden>
@@ -1220,6 +1239,60 @@
     </div>
     <ul class="recent" id="aList"></ul>
     <div class="empty" id="aEmpty">Bekleyen müşteri yok.</div>
+  </section>
+
+  <section class="card" data-view="isler">
+    <div class="head">
+      <h2>Tamir, sipariş ve emanet</h2>
+      <button type="button" class="small" data-toggle="isler" data-label="＋ İş ekle"></button>
+    </div>
+    <div class="body" data-fold="isler">
+      <p class="hint lead">Müşteriden alınan tamiri, verilen siparişi ya da emanet bırakılan malı kaydedin; teslim günü gelince
+        uygulama hatırlatır. Kapora ve teslimde alınan tutar isterseniz TL kasasına işlenir. Telefon isteğe bağlıdır.</p>
+      <form class="tx" id="jForm" novalidate>
+        <div class="f wide">
+          <span class="lbl">Tür</span>
+          <div class="seg">
+            <input type="radio" name="jkind" id="jTamir" value="tamir" checked><label for="jTamir">Tamir</label>
+            <input type="radio" name="jkind" id="jSiparis" value="siparis"><label for="jSiparis">Sipariş</label>
+            <input type="radio" name="jkind" id="jEmanet" value="emanet"><label for="jEmanet">Emanet</label>
+          </div>
+        </div>
+        <div class="f wide">
+          <label for="jName">Müşteri</label>
+          <input type="text" id="jName" maxlength="60" autocomplete="off" placeholder="Ad soyad">
+        </div>
+        <div class="f">
+          <label for="jPhone">Telefon (isteğe bağlı)</label>
+          <input type="tel" id="jPhone" maxlength="16" autocomplete="off" placeholder="05xx…">
+        </div>
+        <div class="f">
+          <label for="jDue">Teslim tarihi</label>
+          <input type="date" id="jDue">
+        </div>
+        <div class="f full">
+          <label for="jWhat">İş / mal</label>
+          <input type="text" id="jWhat" maxlength="120" autocomplete="off" placeholder="Örn. 22 ayar bilezik lehim, 5 gr künye siparişi">
+        </div>
+        <div class="f">
+          <label for="jPrice">Ücret (₺, isteğe bağlı)</label>
+          <input type="text" id="jPrice" inputmode="decimal" autocomplete="off" placeholder="0">
+        </div>
+        <div class="f">
+          <label for="jDeposit">Kapora (₺, isteğe bağlı)</label>
+          <input type="text" id="jDeposit" inputmode="decimal" autocomplete="off" placeholder="0">
+        </div>
+        <div class="f full">
+          <label class="check" for="jPost"><input type="checkbox" id="jPost" checked> Kaporayı TL kasasına işle</label>
+        </div>
+        <div class="f full form-foot">
+          <div><div class="msg err" id="jMsg" role="status"></div></div>
+          <button type="submit" class="primary">Kaydet</button>
+        </div>
+      </form>
+    </div>
+    <ul class="recent" id="jList"></ul>
+    <div class="empty" id="jEmpty">Kayıtlı iş yok.</div>
   </section>
 
   <section class="card" data-view="toptanci">
@@ -1653,6 +1726,33 @@
   </section>
 
   <section class="card" data-view="liste">
+    <div class="head">
+      <h2>Değişiklik geçmişi</h2>
+      <button type="button" class="small" data-toggle="gecmis" data-label="Göster"></button>
+    </div>
+    <div data-fold="gecmis">
+      <div class="body">
+        <p class="hint lead">Silinen ve düzenlenen işlemlerin eski hali burada saklanır (son 200). Silinen işlem “Geri yükle” ile
+          geri getirilebilir.</p>
+      </div>
+      <ul class="recent" id="logList"></ul>
+      <div class="empty" id="logEmpty">Silinen ya da düzenlenen işlem yok.</div>
+    </div>
+  </section>
+
+  <section class="card" data-view="liste">
+    <div class="head"><h2>Uygulama kilidi</h2></div>
+    <div class="body">
+      <p class="hint lead" id="lockInfo"></p>
+      <div class="tools">
+        <button type="button" class="small" id="btnLockSet">PIN belirle</button>
+        <button type="button" class="small" id="btnLockNow" hidden>Şimdi kilitle</button>
+        <button type="button" class="small danger" id="btnLockOff" hidden>Kilidi kaldır</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" data-view="liste">
     <div class="head"><h2>Görünüm</h2></div>
     <div class="body theme-set">
       <span class="lbl">Tema</span>
@@ -1677,6 +1777,17 @@
     <p>Bu sayfa bir takip aracıdır; resmî fiş ve yasal bildirimlerin yerini tutmaz.</p>
     <p id="iosHint" hidden>iPhone’da ana ekrana eklemek için Safari’de Paylaş düğmesine, sonra “Ana Ekrana Ekle”ye dokunun.</p>
   </footer>
+</div>
+
+<div class="lock" id="lock" hidden>
+  <h2 id="lockTitle">Yazıcıoğlu Çilek Döviz</h2>
+  <p class="hint">Uygulama kilitli. PIN’inizi yazın.</p>
+  <form id="lockForm" novalidate>
+    <input type="password" id="lockPin" inputmode="numeric" autocomplete="off" maxlength="8" aria-label="PIN">
+    <div class="msg err" id="lockMsg" role="status"></div>
+    <button type="submit" class="primary">Aç</button>
+  </form>
+  <button type="button" class="link" id="btnLockForgot">PIN’imi unuttum</button>
 </div>
 
 <dialog id="dlg">
@@ -1834,7 +1945,7 @@
     count: { cur: TL, qty: {}, last: {} }, calc: cleanCalc(null), whole: [], items: [], fx: {},
     auto: {}, worn: {}, tpl: [], closed: [], hasLink: false,
     weekend: { on: false, fri: '18:00', mon: '09:30' }, alerts: [], links: { review: '', maps: '' },
-    limits: { max: {}, minTL: null }
+    limits: { max: {}, minTL: null }, jobs: [], log: []
   };
   var balOpen = {};                   // Kasa bakiyelerinde ayrıntısı açık varlıklar
   var lastRes = { tl: 0, acc: {} };   // son hesaplanan bakiyeler (kasa sayımı bunlarla karşılaştırır)
@@ -1860,10 +1971,32 @@
       }
     }
     ensureTable();
+    logRebuild();
+  }
+  // Değişiklik geçmişi: kayıttan hemen önce, bir önceki kayda göre silinen ve düzenlenen işlemler state.log'a yazılır.
+  // Yedek yükleme, kopyadan dönme ve "Geri al" gibi toplu değişimler yazılmaz.
+  var logIndex = null, logState = null, logMute = false;
+  function logRebuild() {
+    logIndex = {};
+    state.tx.forEach(function (t) { logIndex[t.id] = JSON.stringify(t); });
+    logState = state;
+  }
+  function logChanges() {
+    if (logState !== state || !logIndex || logMute) { logMute = false; return logRebuild(); }
+    var now = {}, at = new Date().toISOString();
+    state.tx.forEach(function (t) { now[t.id] = t; });
+    Object.keys(logIndex).forEach(function (id) {
+      var before = logIndex[id], t = now[id];
+      if (!t) state.log.push({ at: at, kind: 'sil', b: JSON.parse(before), a: null, back: false });
+      else if (JSON.stringify(t) !== before) state.log.push({ at: at, kind: 'degis', b: JSON.parse(before), a: JSON.parse(JSON.stringify(t)), back: false });
+    });
+    if (state.log.length > LOG_MAX) state.log = state.log.slice(-LOG_MAX);
+    logRebuild();
   }
   function save() {
     if (loadFailed) return;   // bozuk kayıt çözülene kadar hiçbir şey yazılmaz
     snapFx();
+    logChanges();
     try {
       localStorage.setItem(STORE_KEY, JSON.stringify(state));
       snapSchedule();
@@ -1905,33 +2038,64 @@
     DEFAULT_TABLE.forEach(function (c) { state.myRates[c] = { buy: null, sell: null }; });
   }
   function posOrNull(v) { v = Number(v); return v > 0 && isFinite(v) ? v : null; }
+  // Tek bir işlem satırını denetleyip temizler; geçersizse null döner
+  function cleanTx(t, i) {
+    t = t || {};
+    var amount = Number(t.amount), rate = isCash(t.cur) ? 1 : Number(t.rate);
+    if (!ASSETS[t.cur] || (t.type !== 'in' && t.type !== 'out') ||
+        !/^\d{4}-\d{2}-\d{2}$/.test(t.date) || !(amount > 0) || !(rate > 0)) {
+      return null;
+    }
+    var o = {
+      id: String(t.id || uid()), seq: Number(t.seq) || i, date: t.date, type: t.type,
+      cur: t.cur, amount: amount, rate: rate, note: String(t.note || '').slice(0, 120)
+    };
+    if (t.arb) o.arb = String(t.arb);   // arbitrajın iki ayağını birbirine bağlar
+    if (t.adj) o.adj = true;            // kasa sayımı farkı
+    if (t.cari) o.cari = String(t.cari).slice(0, 60);   // cari hareket: kişi adı
+    if (t.exp && isCash(t.cur) && t.type === 'out') o.exp = true;   // masraf: net kârdan düşülür
+    if (t.doc) o.doc = String(t.doc).slice(0, 30);                    // resmî belge no (elle yazılır)
+    if (t.ref && t.type === 'out' && !isCash(t.cur) && posOrNull(t.ref)) o.ref = Number(t.ref);   // satış anındaki alış kurunuz
+    if (t.loss && t.type === 'out' && !isCash(t.cur)) o.loss = true;   // kayıp: maliyeti kârdan düşer
+    if (t.old && COINS.indexOf(t.cur) >= 0) o.old = true;              // eski tarihli ziynet
+    if (t.grp) o.grp = String(t.grp).slice(0, 40);                     // aynı müşteriye sepetle girilen işlemler
+    if (t.ret && t.type === 'in' && !isCash(t.cur)) {                 // iade: hangi satışın iadesi, satıştaki birim maliyet
+      o.ret = String(t.ret);
+      o.basis = Number(t.basis) > 0 && isFinite(Number(t.basis)) ? Number(t.basis) : rate;
+    }
+    return o;
+  }
+  // jobs: tamir, sipariş ve emanet takibi (kasayı kendiliğinden etkilemez)
+  var JOB_KINDS = { tamir: 'Tamir', siparis: 'Sipariş', emanet: 'Emanet' };
+  function cleanJobs(list) {
+    return (Array.isArray(list) ? list : []).filter(function (j) {
+      return j && typeof j.name === 'string' && j.name.trim() && JOB_KINDS[j.kind];
+    }).slice(-300).map(function (j) {
+      return {
+        id: String(j.id || uid()), kind: j.kind, name: j.name.trim().slice(0, 60),
+        phone: String(j.phone || '').replace(/[^\d+]/g, '').slice(0, 16), what: String(j.what || '').slice(0, 120),
+        due: /^\d{4}-\d{2}-\d{2}$/.test(j.due) ? j.due : '', price: posOrNull(j.price), deposit: posOrNull(j.deposit),
+        status: j.status === 'ready' || j.status === 'done' ? j.status : 'open', at: String(j.at || ''), doneAt: String(j.doneAt || '')
+      };
+    });
+  }
+  // log: silinen ve düzenlenen işlemlerin eski hali (son 200); b: önceki, a: sonraki (yalnızca düzenlemede)
+  var LOG_MAX = 200;
+  function cleanLog(list) {
+    return (Array.isArray(list) ? list : []).map(function (e) {
+      var b = e && cleanTx(e.b, 0), a = e && e.kind === 'degis' ? cleanTx(e.a, 0) : null;
+      if (!b || (e.kind !== 'sil' && !(e.kind === 'degis' && a))) return null;
+      return { at: String(e.at || ''), kind: e.kind, b: b, a: a, back: !!e.back };
+    }).filter(Boolean).slice(-LOG_MAX);
+  }
   // skipped verilirse bozuk işlem satırları hata yerine atlanır ve sayılır (kurtarma için)
   function applyData(data, skipped) {
     if (!data || !Array.isArray(data.tx)) throw new Error('Geçersiz dosya');
     var tx = data.tx.map(function (t, i) {
-      t = t || {};
-      var amount = Number(t.amount), rate = isCash(t.cur) ? 1 : Number(t.rate);
-      if (!ASSETS[t.cur] || (t.type !== 'in' && t.type !== 'out') ||
-          !/^\d{4}-\d{2}-\d{2}$/.test(t.date) || !(amount > 0) || !(rate > 0)) {
+      var o = cleanTx(t, i);
+      if (!o) {
         if (skipped) { skipped.n++; return null; }
         throw new Error('Geçersiz işlem kaydı (satır ' + (i + 1) + ')');
-      }
-      var o = {
-        id: String(t.id || uid()), seq: Number(t.seq) || i, date: t.date, type: t.type,
-        cur: t.cur, amount: amount, rate: rate, note: String(t.note || '').slice(0, 120)
-      };
-      if (t.arb) o.arb = String(t.arb);   // arbitrajın iki ayağını birbirine bağlar
-      if (t.adj) o.adj = true;            // kasa sayımı farkı
-      if (t.cari) o.cari = String(t.cari).slice(0, 60);   // cari hareket: kişi adı
-      if (t.exp && isCash(t.cur) && t.type === 'out') o.exp = true;   // masraf: net kârdan düşülür
-      if (t.doc) o.doc = String(t.doc).slice(0, 30);                    // resmî belge no (elle yazılır)
-      if (t.ref && t.type === 'out' && !isCash(t.cur) && posOrNull(t.ref)) o.ref = Number(t.ref);   // satış anındaki alış kurunuz
-      if (t.loss && t.type === 'out' && !isCash(t.cur)) o.loss = true;   // kayıp: maliyeti kârdan düşer
-      if (t.old && COINS.indexOf(t.cur) >= 0) o.old = true;              // eski tarihli ziynet
-      if (t.grp) o.grp = String(t.grp).slice(0, 40);                     // aynı müşteriye sepetle girilen işlemler
-      if (t.ret && t.type === 'in' && !isCash(t.cur)) {                 // iade: hangi satışın iadesi, satıştaki birim maliyet
-        o.ret = String(t.ret);
-        o.basis = Number(t.basis) > 0 && isFinite(Number(t.basis)) ? Number(t.basis) : rate;
       }
       return o;
     });
@@ -1958,7 +2122,7 @@
       whole: cleanWhole(data.whole), items: cleanItems(data.items), fx: cleanFx(data.fx),
       auto: cleanAuto(data.auto), worn: cleanWorn(data.worn), tpl: cleanTpl(data.tpl), closed: cleanClosed(data.closed),
       hasLink: !!data.hasLink, weekend: cleanWeekend(data.weekend), alerts: cleanAlerts(data.alerts), links: cleanLinks(data.links),
-      limits: cleanLimits(data.limits)
+      limits: cleanLimits(data.limits), jobs: cleanJobs(data.jobs), log: cleanLog(data.log)
     };
   }
   function finiteOr0(v) { v = Number(v); return isFinite(v) ? v : 0; }
@@ -2463,6 +2627,8 @@
     renderMyRates();
     renderAuto();
     renderAlerts();
+    renderJobs();
+    renderLog();
     renderSpread();
     renderLimits();
     renderInventory();
@@ -5192,6 +5358,276 @@
     toast(name + ' için alarm kaydedildi.');
   }
 
+  // ---------- İş defteri: tamir, sipariş, emanet ----------
+  function jobLate(j) { return j.status === 'open' && !!j.due && j.due <= today(); }
+  function jobRemaining(j) { return Math.max(0, (j.price || 0) - (j.deposit || 0)); }
+  function jobMessage(j) {
+    var what = j.kind === 'tamir' ? 'tamire bıraktığınız' : j.kind === 'siparis' ? 'sipariş verdiğiniz' : 'emanet bıraktığınız';
+    var rem = jobRemaining(j);
+    return 'Merhaba ' + j.name + ', ' + $('bizName').textContent + ' olarak haber vermek istedik: ' + what +
+           (j.what ? ' “' + j.what + '”' : ' ürün') + ' hazır, uygun olduğunuzda teslim alabilirsiniz.' +
+           (rem > 0 ? ' Kalan tutar: ' + fmtTL(rem) + '.' : '') + ' İyi günler.';
+  }
+  function waOpen(phone, text) {
+    var digits = String(phone || '').replace(/\D/g, '');
+    if (digits.length >= 10) {
+      var n = digits.length === 10 ? '90' + digits : digits.charAt(0) === '0' ? '9' + digits : digits;
+      window.open('https://wa.me/' + n + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
+    } else {
+      shareText(text);
+    }
+  }
+  // TL kasasına giriş yazar (kapora, teslimde alınan tutar); hata metni ya da boş döner
+  function jobCash(amount, note) {
+    var next = state.tx.concat([{ id: uid(), seq: nextSeq(), date: today(), type: 'in', cur: TL, amount: amount, rate: 1, note: note.slice(0, 120) }]);
+    var res = validate(next);
+    if (res.error) return res.error;
+    state.tx = next;
+    return '';
+  }
+  function checkJobs() {
+    var late = state.jobs.filter(jobLate);
+    $('jobBanner').hidden = !late.length;
+    if (late.length) $('jobText').textContent = late.length === 1
+      ? late[0].name + ' için ' + JOB_KINDS[late[0].kind].toLocaleLowerCase('tr') + ' teslim günü geldi.'
+      : late.length + ' işin teslim günü geldi ya da geçti.';
+  }
+  function finishJob(j, taken) {
+    var before = snapshot(), was = j.status;
+    if (taken > 0) {
+      var err = jobCash(taken, JOB_KINDS[j.kind] + ' teslim: ' + j.name + (j.what ? ' — ' + j.what : ''));
+      if (err) return err;
+    }
+    j.status = 'done';
+    j.doneAt = new Date().toISOString();
+    save();
+    render();
+    toast(j.name + ' teslim edildi.' + (taken > 0 ? ' ' + fmtTL(taken) + ' TL kasasına işlendi.' : ''), before, function () {
+      j.status = was; j.doneAt = ''; save(); render();
+    });
+    return null;
+  }
+  function deliverJob(j) {
+    if (j.kind === 'emanet' && !j.price) { finishJob(j, 0); return; }
+    var rem = jobRemaining(j);
+    askNumber(j.name + ' — teslim', (j.price ? 'Ücret ' + fmtTL(j.price) + (j.deposit ? ', kapora ' + fmtTL(j.deposit) + '. ' : '. ') : '') +
+      'Teslimde aldığınız tutarı yazın; TL kasasına işlenir. Para almadıysanız 0 yazın.', 'Alınan tutar (₺)', function (v) {
+        if (!(v >= 0)) return 'Geçerli bir tutar yazın (almadıysanız 0).';
+        return finishJob(j, v);
+      });
+    $('dlgInput').value = fmtInput(rem);
+  }
+  function renderJobs() {
+    var ul = $('jList'), rank = function (j) { return j.status === 'done' ? 3 : jobLate(j) ? 0 : j.status === 'ready' ? 1 : 2; };
+    ul.textContent = '';
+    var done = 0;
+    state.jobs.slice().sort(function (x, y) {
+      return (rank(x) - rank(y)) || (x.status === 'done' ? (x.doneAt < y.doneAt ? 1 : -1) : ((x.due || '9') < (y.due || '9') ? -1 : 1));
+    }).forEach(function (j) {
+      if (j.status === 'done' && ++done > 15) return;   // teslim edilenlerin yalnızca son 15'i gösterilir
+      var tools = el('div', { class: 'r' }), late = jobLate(j), rem = jobRemaining(j);
+      var btn = function (text, fn, cls) { var b = el('button', { type: 'button', class: 'small' + (cls ? ' ' + cls : ''), text: text }); b.addEventListener('click', fn); tools.appendChild(b); };
+      if (j.status === 'open') btn('Hazır', function () { j.status = 'ready'; save(); render(); toast(j.name + ' hazır olarak işaretlendi.'); });
+      if (j.status === 'ready') btn('Haber ver', function () { waOpen(j.phone, jobMessage(j)); }, 'primary');
+      if (j.status !== 'done') btn('Teslim et', function () { deliverJob(j); });
+      btn('×', function () {
+        if (!confirm(j.name + ' kaydı silinsin mi?')) return;
+        state.jobs = state.jobs.filter(function (x) { return x.id !== j.id; }); save(); render();
+      }, 'x');
+      var info = [];
+      if (j.due) info.push('Teslim ' + fmtDate(j.due) + (late ? (j.due === today() ? ' · BUGÜN' : ' · GECİKTİ') : ''));
+      if (j.price) info.push('Ücret ' + fmtTL(j.price));
+      if (j.deposit) info.push('Kapora ' + fmtTL(j.deposit));
+      if (j.price && j.status !== 'done') info.push('Kalan ' + fmtTL(rem));
+      info.push(j.status === 'done' ? 'teslim edildi' : j.status === 'ready' ? 'HAZIR, teslim bekliyor' : 'yapılıyor');
+      ul.appendChild(el('li', { class: j.status === 'done' ? 'closed' : late ? 'late' : j.status === 'ready' ? 'ready' : '' }, [
+        el('div', { class: 'l' }, [
+          el('span', { class: 'kind', text: JOB_KINDS[j.kind] }), el('b', { text: j.name }),
+          document.createTextNode(j.what ? ' ' + j.what : ''),
+          el('small', { text: info.join(' · ') })
+        ]),
+        tools
+      ]));
+    });
+    $('jEmpty').hidden = state.jobs.length > 0;
+    checkJobs();
+  }
+  function submitJob(ev) {
+    ev.preventDefault();
+    var msg = function (t) { $('jMsg').textContent = t; };
+    var money = function (id) { var raw = $(id).value.trim(); return raw ? num(id) : 0; };
+    var name = $('jName').value.trim().replace(/\s+/g, ' '), what = $('jWhat').value.trim().replace(/\s+/g, ' ');
+    var price = money('jPrice'), deposit = money('jDeposit'), due = $('jDue').value;
+    var kind = $('jSiparis').checked ? 'siparis' : $('jEmanet').checked ? 'emanet' : 'tamir';
+    if (!name) return msg('Müşterinin adını yazın.');
+    if (!what) return msg('İşi ya da malı kısaca yazın.');
+    if (!(price >= 0) || !(deposit >= 0)) return msg('Ücret ve kapora için geçerli tutar yazın.');
+    if (price > 0 && deposit > price) return msg('Kapora ücretten büyük olamaz.');
+    var before = snapshot(), posted = deposit > 0 && $('jPost').checked;
+    if (posted) {
+      var err = jobCash(deposit, 'Kapora: ' + name + ' — ' + what);
+      if (err) return msg(err);
+    }
+    var job = { id: uid(), kind: kind, name: name.slice(0, 60), phone: $('jPhone').value.replace(/[^\d+]/g, '').slice(0, 16),
+                what: what.slice(0, 120), due: /^\d{4}-\d{2}-\d{2}$/.test(due) ? due : '', price: price || null, deposit: deposit || null,
+                status: 'open', at: new Date().toISOString(), doneAt: '' };
+    state.jobs.push(job);
+    save();
+    ['jName', 'jPhone', 'jWhat', 'jPrice', 'jDeposit', 'jDue'].forEach(function (id) { $(id).value = ''; });
+    msg('');
+    render();
+    toast(name + ' için ' + JOB_KINDS[kind].toLocaleLowerCase('tr') + ' kaydedildi.' + (posted ? ' Kapora TL kasasına işlendi.' : ''),
+          posted ? before : null, function () {
+            state.jobs = state.jobs.filter(function (x) { return x.id !== job.id; }); save(); render();
+          });
+  }
+  function initJobs() {
+    $('jForm').addEventListener('submit', submitJob);
+    $('btnJobGo').addEventListener('click', function () { setView('isler'); });
+  }
+
+  // ---------- Değişiklik geçmişi ----------
+  function logLine(t) {
+    return describeTx(t) + (isCash(t.cur) || t.adj || t.cari ? '' : ' · kur ' + fmtRate(t.rate, t.cur)) + (noteOf(t) ? ' · ' + noteOf(t) : '');
+  }
+  function restoreLogged(e) {
+    if (state.tx.some(function (x) { return x.id === e.b.id; })) return;
+    var next = state.tx.concat([JSON.parse(JSON.stringify(e.b))]);
+    var res = validate(next);
+    if (res.error) return alert('Geri yüklenemedi: ' + res.error);
+    var before = snapshot();
+    state.tx = next;
+    e.back = true;
+    save();
+    render();
+    toast('İşlem geri yüklendi.', before, function () { e.back = false; save(); renderLog(); });
+  }
+  function renderLog() {
+    var ul = $('logList');
+    ul.textContent = '';
+    state.log.slice().reverse().forEach(function (e) {
+      var d = new Date(e.at), tools = el('div', { class: 'r' });
+      var when = isNaN(d) ? '' : d.toLocaleString('tr-TR', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+      if (e.kind === 'sil' && !state.tx.some(function (x) { return x.id === e.b.id; })) {
+        var b = el('button', { type: 'button', class: 'small', text: 'Geri yükle' });
+        b.addEventListener('click', function () { restoreLogged(e); });
+        tools.appendChild(b);
+      }
+      var left = el('div', { class: 'l' }, [
+        el('b', { text: e.kind === 'sil' ? 'Silindi' : 'Düzenlendi' }), document.createTextNode(' ' + when),
+        el('small', { text: (e.kind === 'degis' ? 'Eski: ' : '') + logLine(e.b) })
+      ]);
+      if (e.kind === 'degis') left.appendChild(el('small', { text: 'Yeni: ' + logLine(e.a) }));
+      if (e.back) left.appendChild(el('small', { text: 'Geri yüklendi' }));
+      ul.appendChild(el('li', {}, [left, tools]));
+    });
+    $('logEmpty').hidden = state.log.length > 0;
+  }
+
+  // ---------- Uygulama kilidi (PIN) ----------
+  // Meraklı gözlere karşı bir perdedir: PIN'in özeti bu cihazda durur, veriler şifrelenmez.
+  // PIN unutulursa veriler kaybolmasın diye kilit 60 saniye beklenerek kaldırılabilir.
+  var LOCK_AFTER_MS = 2 * 60 * 1000, lockHiddenAt = 0, forgotTimer = null;
+  function pinHash(pin, salt) {
+    var text = salt + ':' + pin;
+    if (cryptoOk()) {
+      return crypto.subtle.digest('SHA-256', new TextEncoder().encode(text)).then(function (buf) {
+        return Array.prototype.map.call(new Uint8Array(buf), function (b) { return ('0' + b.toString(16)).slice(-2); }).join('');
+      });
+    }
+    var h = 5381;   // güvenli bağlam yoksa basit özet
+    for (var i = 0; i < text.length; i++) h = ((h << 5) + h + text.charCodeAt(i)) | 0;
+    return Promise.resolve('x' + (h >>> 0).toString(16));
+  }
+  function stopForgot() { clearInterval(forgotTimer); forgotTimer = null; }
+  function showLock() {
+    if (!ui.lock) return;
+    stopForgot();
+    $('lockTitle').textContent = $('bizName').textContent;
+    $('lockPin').value = '';
+    $('lockMsg').textContent = '';
+    $('lock').hidden = false;
+    setTimeout(function () { try { $('lockPin').focus(); } catch (e) { /* yoksay */ } }, 0);
+  }
+  function tryUnlock(ev) {
+    ev.preventDefault();
+    if (!ui.lock) { $('lock').hidden = true; return; }
+    pinHash($('lockPin').value, ui.lock.salt).then(function (h) {
+      if (ui.lock && h !== ui.lock.hash) {
+        $('lockMsg').textContent = 'PIN yanlış.';
+        $('lockPin').value = '';
+        return;
+      }
+      stopForgot();
+      $('lock').hidden = true;
+    });
+  }
+  function forgotPin() {
+    if (forgotTimer) return;
+    var left = 60;
+    var tick = function () {
+      if (left <= 0) {
+        stopForgot();
+        ui.lock = null;
+        saveUI();
+        $('lock').hidden = true;
+        renderLock();
+        toast('Kilit kaldırıldı. Rapor → İşlemler bölümünden yeni PIN belirleyebilirsiniz.');
+        return;
+      }
+      $('lockMsg').textContent = 'Kilit ' + left + ' saniye sonra kaldırılacak; kayıtlarınız silinmez. PIN’i hatırlarsanız yazıp açabilirsiniz.';
+      left--;
+    };
+    tick();
+    forgotTimer = setInterval(tick, 1000);
+  }
+  function setPin() {
+    askText(ui.lock ? 'PIN’i değiştir' : 'PIN belirle',
+      '4–8 rakam yazın. Uygulama açılırken ve 2 dakikadan uzun arka planda kalınca sorulur. Yedek dosyalarını korumaz; onun için yedek parolası kullanın.',
+      'Yeni PIN', true, function (pin) {
+        pin = String(pin || '').trim();
+        if (!/^\d{4,8}$/.test(pin)) return 'PIN 4–8 rakam olmalı.';
+        var salt = uid();
+        return pinHash(pin, salt).then(function (h) {
+          ui.lock = { salt: salt, hash: h };
+          saveUI();
+          renderLock();
+          toast('PIN kaydedildi; uygulama artık kilitli açılacak.');
+          return null;
+        });
+      });
+    $('dlgInput').setAttribute('inputmode', 'numeric');
+  }
+  function removePin() {
+    if (!ui.lock || !confirm('Uygulama kilidi kaldırılsın mı?')) return;
+    ui.lock = null;
+    saveUI();
+    renderLock();
+    toast('Uygulama kilidi kaldırıldı.');
+  }
+  function renderLock() {
+    var on = !!ui.lock;
+    $('lockInfo').textContent = on
+      ? 'Kilit açık: uygulama açılırken ve 2 dakikadan uzun arka planda kalınca PIN sorulur.'
+      : 'Tezgâhta duran telefona ya da tablete başkası bakmasın diye açılışta PIN sorulmasını sağlar. Meraklı gözlere karşı bir perdedir; kayıtları şifrelemez.';
+    $('btnLockSet').textContent = on ? 'PIN’i değiştir' : 'PIN belirle';
+    $('btnLockNow').hidden = !on;
+    $('btnLockOff').hidden = !on;
+  }
+  function initLock() {
+    $('lockForm').addEventListener('submit', tryUnlock);
+    $('btnLockForgot').addEventListener('click', forgotPin);
+    $('btnLockSet').addEventListener('click', setPin);
+    $('btnLockNow').addEventListener('click', showLock);
+    $('btnLockOff').addEventListener('click', removePin);
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) { lockHiddenAt = Date.now(); return; }
+      if (ui.lock && lockHiddenAt && Date.now() - lockHiddenAt > LOCK_AFTER_MS) showLock();
+    });
+    renderLock();
+    showLock();
+  }
+
   // ---------- Çevirici ve kur panosu ----------
   function renderConv() {
     var a = num('cvAmount'), f = $('cvFrom').value, t = $('cvTo').value, out = $('cvOut');
@@ -5272,7 +5708,7 @@
 
   // ---------- Geri al ----------
   var toastTimer = null, undoData = null, undoHook = null;
-  function snapshot() { return JSON.stringify({ tx: state.tx, count: state.count }); }
+  function snapshot() { return JSON.stringify({ tx: state.tx, count: state.count, logN: state.log.length }); }
   // hook: geri alınınca işlem defteri dışında düzeltilmesi gereken şey (ör. hesap listesindeki işaret)
   function toast(text, undo, hook) {
     // Kayıt, silme gibi geri alınabilir her değişiklikte kısa titreşim (destekleyen telefonlarda; iPhone desteklemez)
@@ -5294,6 +5730,8 @@
     if (locked) { $('toast').hidden = true; return alert('Geri alınamadı: ' + locked); }
     state.tx = prev.tx;
     state.count = prev.count;
+    if (typeof prev.logN === 'number') state.log = state.log.slice(0, prev.logN);   // geri alınan değişiklik geçmişte kalmaz
+    logMute = true;
     save();
     resetForm();
     render();
@@ -5668,6 +6106,8 @@
       ui.snooze = typeof u.snooze === 'string' ? u.snooze : null;
       ui.theme = u.theme === 'light' || u.theme === 'dark' ? u.theme : 'auto';
       ui.accent = ACCENTS.indexOf(u.accent) >= 0 ? u.accent : 'yesil';
+      ui.lock = u.lock && typeof u.lock.salt === 'string' && typeof u.lock.hash === 'string'
+        ? { salt: u.lock.salt, hash: u.lock.hash } : null;
       if (u.fold && typeof u.fold === 'object') Object.keys(u.fold).forEach(function (k) { ui.fold[k] = !!u.fold[k]; });
       // Kuyum hesabı listesi: uygulama arka planda kapanırsa yarım kalan hesap kaybolmasın
       kList = (Array.isArray(u.calcList) ? u.calcList : []).filter(function (x) {
@@ -5686,8 +6126,8 @@
     try { localStorage.setItem(UI_KEY, JSON.stringify(ui)); } catch (e) { /* yoksay */ }
   }
   // Beş ana sekme; bazılarının alt sekmeleri var (ilk öğe ana sekmenin kendisidir)
-  var GROUPS = [['islem'], ['hesap'], ['kasa', 'kurlar', 'vitrin'], ['cari', 'toptanci', 'alarm'], ['gun', 'liste']];
-  var VIEW_NAMES = { kasa: 'Bakiyeler', kurlar: 'Kurlarım', vitrin: 'Vitrin', cari: 'Cari', toptanci: 'Toptancı', alarm: 'Bekleyenler',
+  var GROUPS = [['islem'], ['hesap'], ['kasa', 'kurlar', 'vitrin'], ['cari', 'toptanci', 'alarm', 'isler'], ['gun', 'liste']];
+  var VIEW_NAMES = { kasa: 'Bakiyeler', kurlar: 'Kurlarım', vitrin: 'Vitrin', cari: 'Cari', toptanci: 'Toptancı', alarm: 'Bekleyenler', isler: 'İşler',
                      gun: 'Rapor', liste: 'İşlemler' };
   function setView(v) {
     var group = GROUPS.filter(function (g) { return g.indexOf(v) >= 0; })[0] || GROUPS[0];
@@ -5849,6 +6289,8 @@
     try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {}); } catch (e) { /* yoksay */ }
     loadUI();
     initFolds();
+    initJobs();
+    initLock();
     setHidden(ui.hide, true);
     setBig(ui.big, true);
     applyTheme();
