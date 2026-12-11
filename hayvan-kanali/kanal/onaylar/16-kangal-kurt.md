@@ -15,3 +15,7 @@
 - Bilgi kontrolü: **KARAR: RET**. dogruluk 6, guvenlik 7. Namibya %80 (gazete haberi), Tuğ iddiası, Karabaş, ağıl yolu genellemesi (karşıt kanıt yok), sürü köpeği tavsiyesi kaynaksız. 187 (5199 m.11 ve m.28) mevzuat.gov.tr'den doğrulandı.
 - Patron kararı: Landry 2020 ve Ambarlı 2019 yalnız arama özetinden geldiği için ÇIKAR ("açılamayan kaynak yazılmaz" kuralı). Tuğ ÇIKAR. Namibya sayısı ve Karabaş ÇIKAR. Karşıt kanıt açılan kaynaklardan (Wolf sayfası, Eklund) verilecek. Diğer öneriler uygulanacak. Senariste düzeltme turu verildi.
 - Gerçek av görüntüleri (Commons): MacNulty 2014 ek videosu (CC0, bizon avı, 3 dk), "Elk faces off against a wolf" ve "Standing Her Ground" (USFWS, kamu malı), "Wolf b-roll footage" (Yellowstone NPS, kamu malı, 5:47), 907F fotokapan (NPS, kamu malı), Hint kurdu uluma (CC BY 4.0). "Wolves in Yellowstone" (leş yeme) kullanılmayacak.
+
+## 11.12.2026 23:01 – Kanal sahibi kararı
+- Öncelik tamamen izleyici tutma. Güvenlik ve tavsiye kısmı en çok 20 sn (hikâye içinde), ayrıntı açıklamada; "kurt neden korunmalı" en çok 40 sn; dövüş yasağı tek cümle kalır. Süre alt sınırı 14 dk.
+- Leş yeme sahnesi ("Wolves in Yellowstone", CC BY 2.0): sorun çıkarmayacaksa kullanılabilir. Patron karelere bakacak; kan ya da iç organ görünürse kullanılmaz (yaş sınırı / sınırlı reklam riski).
