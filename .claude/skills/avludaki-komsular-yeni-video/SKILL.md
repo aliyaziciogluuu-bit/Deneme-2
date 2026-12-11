@@ -31,6 +31,8 @@ Ofisin hafızası `references/dersler.md` dosyasında. İşe başlamadan oku, aj
 
 Kanal sahibi büyük kanalların analizindeki bütün önerileri onayladı ve haftada 2 uzun videoya geçildi. Senaryo yapısı (ana cevap 2.–4. dakikada, kimlik kartı bloğu yok), kanca, başlık, küçük resim, Shorts (uzun videodan türetilir, ilk cümle iddia), seri ve oynatma listeleri, açıklama, topluluk ve takvim kuralları `references/buyume_kurallari.md` dosyasında. Senarist, paketleme, Shorts uzmanı, metin editörü ve yönetici işe başlamadan okur; metin editörü RET gerekçesi olarak kullanır.
 
+**İzleyici kaybettiren davranışlar yasak (11.12.2026, kanal sahibi):** `references/buyume_kurallari.md` bölüm 0'daki 10 madde (kuru bilgi bloğu, geç vaat, erken tam cevap, uzun tavsiye/nasihat, boş sahne kurma, dolgu, 40 sn+ soru boşluğu, soruyla açılan Shorts, ekran kalabalığı, silip yeniden yükleme). Her videoda tek tek taranır; bir madde varsa RET.
+
 ## Ön kontrol (her seferinde)
 
 1. `df -h /`: en az 5 GB boş yer.
