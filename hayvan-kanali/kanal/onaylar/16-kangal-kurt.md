@@ -9,3 +9,9 @@
 - Kurtların av hayvanı kovaladığı gerçek doğa görüntüleri videoya girecek. Kan, yaralı ya da parçalanan hayvan karesi yok; kovalama ve kaçış var.
 - Kan ve dövüş yok kararı sürüyor (YouTube hayvan istismarı kuralı, yaş sınırı/sınırlı reklam riski, köpek dövüştürme yasağı). Gerilim karşılaşma anı, kovalama ve kapakla verilecek.
 - Senaryo FAUNABLINK 508 B video teknikleriyle yeniden kuruldu ("Kurdun Üç Yolu"), metin_kontrol 0 hata.
+
+## Tur 1 – 11.12.2026 22:58
+- Kaynak arşivcisi: 11 kaynak açıldı ve arşivlendi, 22 alan adı açılamadı. 30 alıntı birebir kaynak cümlesiyle değiştirildi. UNOP: 108–110, 163, 169–171, 173, 187.
+- Bilgi kontrolü: **KARAR: RET**. dogruluk 6, guvenlik 7. Namibya %80 (gazete haberi), Tuğ iddiası, Karabaş, ağıl yolu genellemesi (karşıt kanıt yok), sürü köpeği tavsiyesi kaynaksız. 187 (5199 m.11 ve m.28) mevzuat.gov.tr'den doğrulandı.
+- Patron kararı: Landry 2020 ve Ambarlı 2019 yalnız arama özetinden geldiği için ÇIKAR ("açılamayan kaynak yazılmaz" kuralı). Tuğ ÇIKAR. Namibya sayısı ve Karabaş ÇIKAR. Karşıt kanıt açılan kaynaklardan (Wolf sayfası, Eklund) verilecek. Diğer öneriler uygulanacak. Senariste düzeltme turu verildi.
+- Gerçek av görüntüleri (Commons): MacNulty 2014 ek videosu (CC0, bizon avı, 3 dk), "Elk faces off against a wolf" ve "Standing Her Ground" (USFWS, kamu malı), "Wolf b-roll footage" (Yellowstone NPS, kamu malı, 5:47), 907F fotokapan (NPS, kamu malı), Hint kurdu uluma (CC BY 4.0). "Wolves in Yellowstone" (leş yeme) kullanılmayacak.
