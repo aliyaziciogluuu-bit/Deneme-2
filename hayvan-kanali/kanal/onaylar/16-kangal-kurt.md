@@ -35,3 +35,8 @@
 - Paket B (24 Kling klibi + 19 nano-banana-pro görseli + kapak + seslendirme), tahmini 15–17 $. Doğrudan onay ("Onaylıyorum, 24 klipli seçenekle devam et").
 - Ekranda "Canlandırma" yazısı yok; YZ kullanımı YouTube yüklemede "değiştirilmiş içerik" kutusuyla bildirilecek.
 - Sıra: YZ görselleri → görsel denetçi → kanal sahibine gösterim → klipler.
+
+## Görsel giriş denetimi – 11.12.2026 23:42
+- Görsel denetçi: 21 adaydan 18 KABUL, 3 RET (kapak_agil_gece: kurt gözleri koyun üstünde; kapak_yuzyuze_2: kırmızı ışık kan gibi + genital + oran; gunbatimi: köpek ölçeği büyük).
+- Kanal sahibi daha vahşi kapak istedi ("birbirlerine diş geçirsinler"). Patron: temas/ısırma yok (kapak şiddet politikası + videoda olmayan an). Denendi: kapak_vahsi_A (kırmızı ışık salyayı kan gibi gösterdi → atıldı), kapak_vahsi_B (kovalama, kurt duruşu zayıf), kapak_vahsi_A2 (soğuk ışık, salya şeffaf, temas yok) → kanal sahibine gösterildi.
+- Ders: kapak istemlerinde kırmızı/turuncu ışık yok ("no red light on fur or mouth"); kapakta yalnız baş-omuz kadrajı.
