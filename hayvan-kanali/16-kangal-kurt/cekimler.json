@@ -1,5 +1,5 @@
 {
- "not": "TASLAK (paket C); sahne_uret.py üretir. Senarist metni bitirince yeniden üret. Gerçek video sahnelerinde 'gorsel' = klipten çıkarılan ilk kare (jpg), 'klip' = kırpılmış mp4.",
+ "not": "TASLAK (paket B); sahne_uret.py üretir. Senarist metni bitirince yeniden üret. Gerçek video sahnelerinde 'gorsel' = klipten çıkarılan ilk kare (jpg), 'klip' = kırpılmış mp4.",
  "cekimler": [
   {
    "n": 2,
@@ -215,8 +215,7 @@
     0.54,
     0.48,
     0.82
-   ],
-   "klip": "foto_p18_k"
+   ]
   },
   {
    "n": 1,
@@ -245,8 +244,7 @@
     0.54,
     0.48,
     0.82
-   ],
-   "klip": "foto_p32_k"
+   ]
   },
   {
    "n": 3,
@@ -452,8 +450,7 @@
     0.54,
     0.48,
     0.82
-   ],
-   "klip": "foto_p27b_k"
+   ]
   },
   {
    "n": 2,
@@ -525,8 +522,7 @@
     0.47,
     0.5,
     1.0
-   ],
-   "klip": "agil_kapali_k"
+   ]
   },
   {
    "n": 2,
@@ -617,8 +613,7 @@
     0.47,
     0.5,
     1.0
-   ],
-   "klip": "foto_p30b_k"
+   ]
   },
   {
    "n": 3,
@@ -748,8 +743,7 @@
     0.54,
     0.48,
     0.82
-   ],
-   "klip": "foto_p29b_k"
+   ]
   },
   {
    "n": 1,
@@ -807,8 +801,7 @@
     0.54,
     0.48,
     0.82
-   ],
-   "klip": "foto_domuz_k"
+   ]
   },
   {
    "n": 2,
@@ -850,8 +843,7 @@
     0.47,
     0.5,
     1.0
-   ],
-   "klip": "kurt_bakis_k"
+   ]
   },
   {
    "n": 1,
@@ -895,8 +887,7 @@
     0.54,
     0.48,
     0.82
-   ],
-   "klip": "foto_p32b_k"
+   ]
   },
   {
    "n": 2,
@@ -925,8 +916,7 @@
     0.54,
     0.48,
     0.82
-   ],
-   "klip": "foto_p0c_k"
+   ]
   },
   {
    "n": 2,
@@ -987,8 +977,7 @@
     0.54,
     0.48,
     0.82
-   ],
-   "klip": "foto_6ayb_k"
+   ]
   },
   {
    "n": 2,
@@ -1046,8 +1035,7 @@
     0.54,
     0.48,
     0.82
-   ],
-   "klip": "foto_p30c_k"
+   ]
   },
   {
    "n": 1,
@@ -1061,8 +1049,7 @@
     0.47,
     0.5,
     1.0
-   ],
-   "klip": "foto_p29c_k"
+   ]
   },
   {
    "n": 2,
@@ -1267,8 +1254,7 @@
     0.47,
     0.5,
     1.0
-   ],
-   "klip": "foto_working_k"
+   ]
   },
   {
    "n": 1,
@@ -1282,8 +1268,7 @@
     0.54,
     0.48,
     0.82
-   ],
-   "klip": "foto_p28b_k"
+   ]
   },
   {
    "n": 1,
@@ -1311,8 +1296,7 @@
     0.54,
     0.48,
     0.82
-   ],
-   "klip": "foto_p27c_k"
+   ]
   },
   {
    "n": 2,
@@ -1340,8 +1324,7 @@
     0.54,
     0.48,
     0.82
-   ],
-   "klip": "foto_p14c_k"
+   ]
   },
   {
    "n": 1,
@@ -1403,8 +1386,7 @@
     0.54,
     0.48,
     0.82
-   ],
-   "klip": "foto_p27d_k"
+   ]
   },
   {
    "n": 2,
@@ -1476,8 +1458,7 @@
     0.47,
     0.5,
     1.0
-   ],
-   "klip": "foto_p31c_k"
+   ]
   },
   {
    "n": 2,
@@ -1581,8 +1562,7 @@
     0.54,
     0.48,
     0.82
-   ],
-   "klip": "foto_p0d_k"
+   ]
   },
   {
    "n": 2,
@@ -1640,8 +1620,7 @@
     0.54,
     0.48,
     0.82
-   ],
-   "klip": "foto_p14d_k"
+   ]
   },
   {
    "n": 2,

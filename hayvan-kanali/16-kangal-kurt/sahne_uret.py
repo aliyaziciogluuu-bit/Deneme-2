@@ -182,7 +182,7 @@ def main():
         pk = ("B" if plus and not has_k else ("C" if auto_c else ""))
         sa = " ⚠ BY-SA uyarlama: lisans kararı" if klip_ad and (ad.startswith("foto_p") and not ad.startswith("foto_p0") or ad in ("foto_kuzu","foto_6ay","foto_yavrular")) else ""
         ozet = ozet + sa
-        satir.append(f"| {n+1} | {i0+1}–{i1+1} | {sure:.0f} | {AD[tur]} | {ad}{(' + klip ' + (o.get('k') or plus)) if (has_k or plus) else ''} | {ozet}{(' — YEDEK: ' + o['yedek']) if o.get('yedek') else ''} | {maliyet + (KLIP if (plus and not has_k) else 0):.2f}{(' (+klip paket ' + pk + ')') if pk else ''} |".replace("+klip paket", "paket"))
+        satir.append(f"| {n+1} | {i0+1}–{i1+1} | {sure:.0f} | {AD[tur]} | {ad}{(' + klip ' + (o.get('k') or plus)) if (has_k or plus) else ''} | {ozet}{(' — YEDEK: ' + o['yedek']) if o.get('yedek') else ''} | {maliyet:.2f}{(' (+klip paket ' + pk + ')') if pk else ''} |".replace("+klip paket", "paket"))
         c = {"n": i1 - i0 + 1, "gorsel": ad}
         a, b = o.get("ab") or (([.5, .5, 1.0], [.54, .48, .82]) if n % 2 == 0 else ([.52, .5, .86], [.47, .5, 1.0]))
         c["a"], c["b"] = list(a), list(b)
