@@ -55,3 +55,9 @@
 - "A3 ana kapak olsun, devam et": ana kapak **kapak_vahsi_A3**; kapak_yuzyuze_1 Test ve karşılaştır alternatifi.
 - A3'ün üstündeki hafif kahverengi şerit (0–283. satır) gorseller/ kopyasında siyaha boyandı.
 - kapak_k klibi A3'ten: yerinde hırlama, beyaz salya, mesafe sabit, temas yok.
+
+## 11.12.2026 23:58 – Gerçek fotoğraflar ve lisans kararı (patron)
+- Commons'tan 16 fotoğraf indi (thumb sunucusu, 1920 px; kuzu 960 px). "Guarding goats" (720 px) indirilemedi/düşük, kullanılmıyor.
+- Künyeler gercek_kaynaklar.json'da. Commons API 429 verdiği için bazı yazar adları eksik (yazar_kontrol alanı); yayından önce doldurulacak.
+- LİSANS: CC BY-SA fotoğrafları Kling ile canlandırmak uyarlama sayılır. 7 klip iptal (foto_p29_k, p14_k, p27_k, p18_k, p14b_k, kuzu_k, p19c_k); bu sahnelerde fotoğraf yavaş kaydırma/yakınlaştırma ile, atıfla kullanılır. foto_disi_k da iptal (fotoğrafta insan bacakları ve tasma ipi). Klip sayısı 24 → 16 (≈5,6 $; onaylı bütçenin altında).
+- Yapımcı eşleşmesi düzeltmesi: p18 = "Kangal köpeği 01" (dikey), p18g = "Anatolian głowa 057", p24 = "Anatoljski ovčar v teku" (yapımcının sandığı "guarding goats" değil).
