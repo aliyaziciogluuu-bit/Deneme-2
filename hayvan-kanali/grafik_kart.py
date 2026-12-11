@@ -180,7 +180,7 @@ def harita(a):
     arka.thumbnail((W - 300, H - 360))
     renk = ImageOps.colorize(arka, black=LAC, white=(70, 96, 150))
     ox, oy = (W - renk.width) // 2, 300 + (H - 360 - renk.height) // 2
-    im.paste(renk, (ox, oy))
+    im.paste(renk, (ox, oy), mask=arka)  # 12 Ara: maske ile; haritanın siyah zemini kart üstünde kutu gibi görünmesin
     for x, y, ad in a.get("noktalar", []):
         cx, cy = ox + x * renk.width, oy + y * renk.height
         d.ellipse((cx - 26, cy - 26, cx + 26, cy + 26), fill=ALTIN, outline=BEYAZ, width=6)
