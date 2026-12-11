@@ -1,0 +1,37 @@
+DREAM WINDOW – BİLGİSAYARDAKİ CLAUDE İÇİN KOMUT: YILBAŞI VİDEOLARINI DEĞİŞTİR
+
+Sebep: Yılbaşı çatı katı videosunda pencereden görünen havai fişekler sabit duruyordu. Bulut oturumu sahneyi yeniden üretti: fişekler artık yükselip patlıyor ve sönüyor. YouTube'da planlı iki yükleme bu yeni dosyalarla değiştirilecek. İkisi de henüz hiç yayınlanmadı, izlenmeleri yok.
+
+KANAL SAHİBİNİN KARARI: Eski yüklemeler SİLİNMEYECEK, "Özel" yapılacak. Kanal sahibi daha sonra isterse siler. Liste dışı YAPMA (aynı videonun herkese açık iki kopyası olmasın).
+
+Her adımdan önce kanalın Dream Window (@DreamWindowNature) olduğunu kontrol et. Başka bir kanala dokunma. Şifre, doğrulama ya da ödeme adımı çıkarsa dur ve kanal sahibine sor.
+
+════════════════════════════
+ADIM 0 – Dosyalar
+════════════════════════════
+Kanal sahibi sana DreamWindow_2026-12-26_2026-12-28 ile başlayan zip(ler)i verecek. Hepsini AYNI klasöre aç. İçindeki "_4K_paket*.zip" dosyalarını da aynı klasöre aç, ffmpeg.exe'yi koy ve BIRLESTIR.bat'ı çalıştır (diskte en az 20 GB boş yer olsun). Klasördeki PC_YUKLEME.md'yi oku; yükleme kurallarının hepsi aynen geçerli.
+
+════════════════════════════
+ADIM 1 – Eskileri Özel yap (SİLME)
+════════════════════════════
+Studio > İçerik:
+a) "Videolar" sekmesinde 28 Aralık 20:00'ye planlı, başlığı "No Ads New Year's Eve Ambience 4K ✨🔥 Cozy Loft 8 Hours…" olan video > Görünürlük > Özel > Kaydet.
+   - Başlığının sonuna " (eski)" ekle ki karışmasın. Bu videoyu "Christmas Sleep Windows 🎄" oynatma listesinden çıkar.
+b) "Shorts" sekmesinde 26 Aralık 19:30'a planlı Yılbaşı çatı katı Shorts'u (başlığında "New Year's Eve Loft" geçer) > Görünürlük > Özel > Kaydet. Başlığının sonuna " (eski)" ekle.
+c) İkisinin de artık "Özel" göründüğünü ve planlı olmadığını kontrol et.
+
+════════════════════════════
+ADIM 2 – Yenileri yükle ve AYNI saate planla
+════════════════════════════
+plan.json'daki iki yüklemeyi PC_YUKLEME.md'ye göre yükle:
+- 26 Aralık 19:30 Shorts: Yılbaşı çatı katı (yeni dosya).
+- 28 Aralık 20:00 8 saatlik 4K video: Yılbaşı çatı katı (yeni 4K paket). Başlık: plan.json > baslik_4K, küçük resim _kucuk_resim_B_4K.jpg, etiketlere 4k ekle, 5 dil çevirisi, bitiş ekranı ("İzleyici için en iyisi") ve "Christmas Sleep Windows 🎄" oynatma listesi.
+Başlık, açıklama, etiket ve küçük resim eskisinin aynısı; değişen yalnızca video dosyası.
+
+════════════════════════════
+ADIM 3 – Bağlantıları kontrol et
+════════════════════════════
+- Eski Shorts'ların ya da başka videoların İlgili video / bitiş ekranı ayarında ESKİ yılbaşı videosu seçiliyse YENİ videoyla değiştir.
+- Bitiş tablosu: hangi eski video Özel yapıldı, hangi yeni video hangi saate planlandı, hangileri bağlanamadı.
+
+Bitince kanal sahibine şunu yazmasını söyle: "yılbaşı değiştirildi".
