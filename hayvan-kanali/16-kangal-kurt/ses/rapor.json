@@ -561,66 +561,75 @@
  },
  "074": {
   "yazi": "Çita ağıla yaklaşırsa, çiftçi ne yapar?",
-  "duyulan": "",
-  "hata": 9,
-  "sure": 3.3,
-  "uygun": false
+  "duyulan": "Çita ağla yaklaşırsa çiftçi ne yapar?",
+  "hata": 1,
+  "sure": 2.89,
+  "uygun": false,
+  "tek_basina": true
  },
  "075": {
   "yazi": "Düşün: Namibya'da bir çiftçi, ağılın yanında çita izi görüyor.",
-  "duyulan": "",
-  "hata": 9,
-  "sure": 3.3,
-  "uygun": false
+  "duyulan": "Düşün, Namibya'da bir çiftçi, ağılın yanında çita izi görüyor.",
+  "hata": 0,
+  "sure": 4.46,
+  "uygun": true,
+  "tek_basina": true
  },
  "076": {
   "yazi": "Eskiden çiftliğe yaklaşan çita çoğu zaman izlenip öldürülürmüş.",
-  "duyulan": "",
-  "hata": 9,
-  "sure": 3.3,
-  "uygun": false
+  "duyulan": "Eskiden çiftliğe yaklaşan çita çoğu zaman izlenip öldürülürmüş.",
+  "hata": 0,
+  "sure": 4.04,
+  "uygun": true,
+  "tek_basina": true
  },
  "077": {
   "yazi": "Sonra bu çiftçilere kangal köpekleri vermeye başlandı.",
-  "duyulan": "",
-  "hata": 9,
-  "sure": 3.3,
-  "uygun": false
+  "duyulan": "Sonra bu çiftçilere kangal köpekleri vermeye başlandı.",
+  "hata": 0,
+  "sure": 2.96,
+  "uygun": true,
+  "tek_basina": true
  },
  "078": {
   "yazi": "Köpekleri Çita Koruma Vakfı dağıtıyor; iş bin dokuz yüz doksan dörtte başladı.",
-  "duyulan": "",
-  "hata": 9,
-  "sure": 3.3,
-  "uygun": false
+  "duyulan": "Köpekleri Çita Koruma Vakfı dağıtıyor. İş 1994'te başladı.",
+  "hata": 0,
+  "sure": 5.07,
+  "uygun": true,
+  "tek_basina": true
  },
  "079": {
   "yazi": "Başlangıçtan beri yüzlerce köpek verilmiş.",
-  "duyulan": "",
-  "hata": 9,
-  "sure": 3.3,
-  "uygun": false
+  "duyulan": "Başlangıçtan beri yüzlerce köpek verilmiş.",
+  "hata": 0,
+  "sure": 2.78,
+  "uygun": true,
+  "tek_basina": true
  },
  "080": {
   "yazi": "Hesaplara göre çiftçilerin öldürdüğü çita sayısı belirgin düştü.",
-  "duyulan": "",
-  "hata": 9,
-  "sure": 3.3,
-  "uygun": false
+  "duyulan": "Hesaplara göre çiftçilerin öldürdüğü çita sayısı belirgin düştü.",
+  "hata": 0,
+  "sure": 4.16,
+  "uygun": true,
+  "tek_basina": true
  },
  "081": {
   "yazi": "Bildirilene göre köpek alan çiftliklerin yüzde sekseninden fazlasında kayıplar azaldı.",
-  "duyulan": "",
-  "hata": 9,
-  "sure": 3.3,
-  "uygun": false
+  "duyulan": "bildirilene göre köpek alan çiftliklerin %80'inden fazlasında kayıplar azaldı.",
+  "hata": 0,
+  "sure": 5.5,
+  "uygun": true,
+  "tek_basina": true
  },
  "082": {
   "yazi": "Çitalar hâlâ öldürülüyor, ama çoğu yalnızca belli saldırılardan sonra.",
-  "duyulan": "",
-  "hata": 9,
-  "sure": 3.3,
-  "uygun": false
+  "duyulan": "Çitalar hala öldürülüyor ama çoğu yalnızca belli saldırılardan sonra.",
+  "hata": 0,
+  "sure": 5.07,
+  "uygun": true,
+  "tek_basina": true
  },
  "083": {
   "yazi": "Görünen o ki köpek çitayı yenmiyor, öldürme nedenini azaltıyor.",

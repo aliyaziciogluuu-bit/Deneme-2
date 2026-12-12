@@ -6,7 +6,7 @@ K = pathlib.Path(__file__).parent
 # pan kalıpları (a, b): [merkez_x, merkez_y, genişlik]
 P = [([.5, .5, 1.0], [.56, .48, .80]), ([.54, .5, .84], [.46, .5, 1.0]), ([.46, .46, .9], [.58, .52, .74]), ([.5, .54, 1.0], [.44, .46, .78]), ([.58, .5, .78], [.5, .5, 1.0])]
 SABIT = ([.5, .5, 1.0], [.5, .5, 1.0])
-S = [  # 12 Ara 4. tur: 103 cümle (tutma için kısaltma; eski 148'lik plandan _harita_tur4.json ile eşlendi)
+S = [  # 12 Ara 5. tur: 117 cümle (Namibya 75–85, Yamanlar 100–108 hikâyeleri; köpekli Namibya karelerinde kadraj üst gövdede)
 (1, 2, 'kapak_vahsi_A3', {'klip': 'kapak_k'}),
 (3, 4, 'gr_yol_haritasi', {}),
 (5, 5, 'gr_nokta_12', {}),
@@ -68,25 +68,42 @@ S = [  # 12 Ara 4. tur: 103 cümle (tutma için kısaltma; eski 148'lik plandan 
 (71, 72, ['foto_p31', 'foto_p32'], {'bas': ('YÜZDE 60–70', '1988 çalışmasına dayanılarak aktarılıyor'), 'kr': 0.5}),
 (73, 73, 'gr_nokta_5', {}),
 (74, 74, ['yz_kuzu', 'foto_kuzu'], {}),
-(75, 77, 'gr_harita_namibya', {}),
-(78, 78, 'foto_p15', {}),
-(79, 79, 'kapak_kangal_tasma', {}),
-(80, 81, ['foto_p29', 'tasma_makro'], {}),
-(82, 82, 'kapak_yuzyuze_1', {}),
-(83, 83, 'kart_karsilasma', {'bas': ('GERÇEK BİR KARŞILAŞMA', '')}),
-(84, 85, [('kangal_gece_nobet', 'kangal_gece_nobet_k'), 'foto_p0e'], {}),
-(86, 88, ['foto_p0', 'kurt_cift', 'gece2'], {}),
-(89, 89, 'kurt_bakis', {}),
-(90, 90, 'kart_korunmali', {'bas': ('KURT NEDEN KORUNMALI?', '')}),
-(91, 92, ['kurt_iz', 'foto_p8'], {}),
-(93, 94, 'gr_turkiye_bati', {}),
-(95, 95, 'kurt_bozkir', {}),
-(96, 96, 'kapak_vahsi_A3', {'ab': ([0.62, 0.5, 0.8], [0.5, 0.5, 1.0])}),
-(97, 97, [('kurt_uzaklasir', 'kurt_uzaklasir_k'), 'kangal_sakin'], {}),
-(98, 98, ['hava_mera', 'agil_kapali'], {}),
-(99, 99, 'yz_p19c', {'klip': 'yz_p19c_k'}),
-(100, 101, ['kurt_yan', 'foto_p18g'], {}),
-(102, 103, 'gunbatimi', {'klip': 'gunbatimi_k', 'ab': ([0.5, 0.5, 1.0], [0.5, 0.5, 1.0])}),
+(75, 75, 'nam_cita_savan', {}),
+(76, 76, 'nam_iz', {}),
+(77, 77, 'nam_cita_savan', {'ab': ([0.35, 0.62, 0.55], [0.3, 0.6, 0.45])}),
+(78, 78, 'nam_kangal_teslim', {'ab': ([0.5, 0.33, 0.52], [0.56, 0.31, 0.46])}),
+(79, 79, 'gr_harita_namibya', {}),
+(80, 80, 'nam_kangal_nobet', {'ab': ([0.48, 0.38, 0.5], [0.54, 0.36, 0.44])}),
+(81, 81, 'nam_cita_savan', {'ab': ([0.6, 0.4, 0.8], [0.5, 0.45, 0.7])}),
+(82, 82, 'nam_kangal_nobet', {'ab': ([0.54, 0.36, 0.44], [0.46, 0.38, 0.5])}),
+(83, 83, 'nam_iz', {'ab': ([0.65, 0.7, 0.6], [0.6, 0.65, 0.75])}),
+(84, 84, 'nam_kangal_teslim', {'ab': ([0.56, 0.31, 0.46], [0.5, 0.33, 0.52])}),
+(85, 85, 'nam_gunbatimi', {'ab': ([0.5, 0.3, 0.48], [0.47, 0.28, 0.42])}),
+(86, 86, 'kapak_kangal_tasma', {}),
+(87, 88, ['foto_p29', 'tasma_makro'], {}),
+(89, 89, 'kapak_yuzyuze_1', {}),
+(90, 90, 'kart_karsilasma', {'bas': ('GERÇEK BİR KARŞILAŞMA', '')}),
+(91, 92, [('kangal_gece_nobet', 'kangal_gece_nobet_k'), 'foto_p0e'], {}),
+(93, 95, ['foto_p0', 'kurt_cift', 'gece2'], {}),
+(96, 96, 'kurt_bakis', {}),
+(97, 97, 'kart_korunmali', {'bas': ('KURT NEDEN KORUNMALI?', '')}),
+(98, 99, ['kurt_iz', 'foto_p8'], {}),
+(100, 100, 'yam_dag', {}),
+(101, 101, 'gr_harita_yamanlar', {}),
+(102, 102, 'yam_fotokapan', {}),
+(103, 103, 'yam_kurt_kamera', {}),
+(104, 104, 'kurt_cift', {}),
+(105, 105, 'gr_turkiye_bati', {}),
+(106, 106, 'yam_kurt_kamera', {'ab': ([0.6, 0.55, 0.6], [0.55, 0.5, 0.8])}),
+(107, 107, 'yuruyen_kisi', {}),
+(108, 108, 'kangal_gece_nobet', {}),
+(109, 109, 'kurt_bozkir', {}),
+(110, 110, 'kapak_vahsi_A3', {'ab': ([0.62, 0.5, 0.8], [0.5, 0.5, 1.0])}),
+(111, 111, [('kurt_uzaklasir', 'kurt_uzaklasir_k'), 'kangal_sakin'], {}),
+(112, 112, ['hava_mera', 'agil_kapali'], {}),
+(113, 113, 'yz_p19c', {'klip': 'yz_p19c_k'}),
+(114, 115, ['kurt_yan', 'foto_p18g'], {}),
+(116, 117, 'gunbatimi', {'klip': 'gunbatimi_k', 'ab': ([0.5, 0.5, 1.0], [0.5, 0.5, 1.0])}),
 ]
 def main():
     s = json.load(open(K / "senaryo.json", encoding="utf-8"))
@@ -130,7 +147,7 @@ def main():
         if sure_e > lim and not (isinstance(g, str) and g.startswith(("gr_", "kart_"))): uyar.append(f"uzun çekim {sure_e:.1f}sn @{t:.0f}sn cümle {i0}-{i1}")
         if (o.get("klip") or isinstance(g, list)) and sure_e > 5.6: uyar.append(f"klip çekimden kısa (yavaşlar) {sure:.1f}sn cümle {i0}")
         cek.append(c); t += sure
-    assert sirasi == len(cum) == 103 and sum(c["n"] for c in cek) == 103
+    assert sirasi == len(cum) == 117 and sum(c["n"] for c in cek) == 117
     (K / "cekimler.json").write_text(json.dumps({"not": "cekim_kur.py üretir (12.12.2026): CV/CD yok; klipli çekimde a/b uygulanmaz (video.py), fotoğraf/görselde uygulanır.", "cekimler": cek}, ensure_ascii=False, indent=1), encoding="utf-8")
     print("çekim", len(cek), "n", sum(c["n"] for c in cek), f"tahmini {t/60:.1f} dk")
     for u in uyar: print("UYARI:", u)
