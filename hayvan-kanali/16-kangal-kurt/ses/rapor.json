@@ -633,17 +633,19 @@
  },
  "083": {
   "yazi": "Görünen o ki köpek çitayı yenmiyor, öldürme nedenini azaltıyor.",
-  "duyulan": "",
-  "hata": 9,
-  "sure": 3.3,
-  "uygun": false
+  "duyulan": "Görünen o ki, köpek çitayı yenmiyor. Öldürme nedenini azaltıyor.",
+  "hata": 0,
+  "sure": 4.34,
+  "uygun": true,
+  "tek_basina": true
  },
  "084": {
   "yazi": "Kim kazandığı belli değil; kangal bekçi olarak işe yarıyor görünüyor.",
-  "duyulan": "",
-  "hata": 9,
-  "sure": 3.3,
-  "uygun": false
+  "duyulan": "Kim kazandığı belli değil. Kangal bekçi olarak işe yarıyor görünüyor.",
+  "hata": 0,
+  "sure": 4.21,
+  "uygun": true,
+  "tek_basina": true
  },
  "085": {
   "yazi": "Tek kurtla tek kangalı karşılaştıran bir ölçüm bulamadık.",
@@ -707,10 +709,10 @@
  },
  "093": {
   "yazi": "İnsan baskısının yüksek olduğu yerlerde kurtlar genellikle çift ya da küçük sürüyle yaşıyor.",
-  "duyulan": "İnsanların kurdu çok avladığı yerlerde kurtlar genellikle çift ya da küçük sürüyle yaşıyor.",
+  "duyulan": "insan baskısının yüksek olduğu yerlerde kurtlar genellikle çift ya da küçük sürüyle yaşıyor.",
   "hata": 0,
-  "sure": 6.08,
-  "uygun": false,
+  "sure": 5.72,
+  "uygun": true,
   "tek_basina": true
  },
  "094": {
@@ -751,10 +753,11 @@
  },
  "099": {
   "yazi": "Anadolu'nun batısında kurt kalmadığı sanılıyordu.",
-  "duyulan": "",
-  "hata": 9,
-  "sure": 3.3,
-  "uygun": false
+  "duyulan": "Anadolu'nun batısında kurt kalmadığı sanılıyordu.",
+  "hata": 0,
+  "sure": 2.9,
+  "uygun": true,
+  "tek_basina": true
  },
  "100": {
   "yazi": "Sonra İzmir'deki Yamanlar Önemli Doğa Alanı'nda fotokapan çalışması yapıldı.",
