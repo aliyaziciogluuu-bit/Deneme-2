@@ -18,3 +18,13 @@ Kanal sahibi: "aynı yap diyorum" (kapağı da kendisi söylemek zorunda kaldı)
 | 13 | Süre 18–27 dk | bizde ≈14 dk | ⚠️ bilinçli: metin 213 cümle; uzatmak için dolgu yazılmaz, tutma önce gelir. Kanal sahibi isterse ek bölüm (ör. "ayı izi nasıl tanınır") eklenebilir |
 | 14 | Kapakta sahnelenmiş kavga/kan | YOK | ❌ bilinçli: YouTube politikası + kanal kuralı (kan/dövüş yok); kapakta koşan ayı + insan, temas yok |
 | 15 | Başka belgesellerden derleme görüntü | YOK | ❌ bilinçli: telif (Content ID) riski; bizde lisanslı Commons |
+
+## 12.12.2026 22:32 – Paleoz'dan eklenenler (kanal sahibi: "İkisinin de iyi yönlerini uygula")
+Kaynak: kanal/veri/paleoz_analizi_2026-12-12.md (Paleoz 31,9 B abone, video medyanı ~193 B; FAUNABLINK 4,2 B, ~34 B).
+16. [x] Kapak seri imzası "BİR AVLU BELGESELİ" (sol alt, AVLU altın) → kapak.jpg
+17. [x] Roma rakamlı bölüm adları (YouTube bölümleri: Giriş, I. Kovan … VII. Kaçmalı mısın? Tam cevap) → senaryo sahne "ad"
+18. [x] Bölüm kartları gr2_bolum_i…vii (her bölümün ilk cümlesinde ~2 sn)
+19. [x] "İLK AKLA GELEN ✗ / DERLEMEYE GÖRE ✓" kartı: gr2_ayakta_ayi (cümle 43), gr2_cekingen (cümle 155) – yalnız onaylı cümleler
+20. [x] "Karşılaşırsan" serisi adayları kanal/fikirler.json (17–20)
+21. [ ] Soğuk açılış "yer + zaman + gerçek olay" – kaynaklı bir Türkiye olayı gerekir; metin ve bilgi onayı değişir, kanal sahibine soruldu
+Alınmayanlar: başka belgesellerden görüntü (telif), canavarlaştıran kapak ("ölüm makinesi", kırmızı göz), 4 günde bir 25 dk tempo.

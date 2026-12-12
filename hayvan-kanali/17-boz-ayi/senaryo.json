@@ -314,7 +314,7 @@
  ],
  "sahneler": [
   {
-   "ad": "Kanca",
+   "ad": "Giriş",
    "cumleler": [
     {
      "yazi": "Türkiye'nin en büyük yabani kara memelisi, köyünün kıyısında dolaşıyor olabilir.",
@@ -360,10 +360,11 @@
      "yazi": "Sonunda kaçıp kaçmama sorusunun cevabını da vereceğiz.",
      "goruntu": "brown bear walking away forest"
     }
-   ]
+   ],
+   "ad_eski": "Kanca"
   },
   {
-   "ad": "1. YOL – KOVAN",
+   "ad": "I. Kovan",
    "cumleler": [
     {
      "yazi": "Düşün: dağ köyünde bir arıcı, kovanlarının başında.",
@@ -473,10 +474,11 @@
      "yazi": "Peki o kovanın başında ayıyla göz göze gelirsen?",
      "goruntu": "brown bear eye contact close up"
     }
-   ]
+   ],
+   "ad_eski": "1. YOL – KOVAN"
   },
   {
-   "ad": "Göz göze gelince kaçmak ne yapar?",
+   "ad": "II. Göz göze gelince kaçmak ne yapar?",
    "cumleler": [
     {
      "yazi": "Düşün: akşam patikasında yürüyorsun, ileride koyu bir gölge kıpırdıyor.",
@@ -626,10 +628,11 @@
      "yazi": "Ayıdan hızlı koşamayacağını da hızlı tırmanamayacağını da yazıyor.",
      "goruntu": "hiker forest tree trunk looking up"
     }
-   ]
+   ],
+   "ad_eski": "Göz göze gelince kaçmak ne yapar?"
   },
   {
-   "ad": "2. YOL – BAHÇE VE TARLA",
+   "ad": "III. Bahçe ve tarla",
    "cumleler": [
     {
      "yazi": "Düşün: gece yarısı, köyün kıyısında bir meyve bahçesi.",
@@ -783,10 +786,11 @@
      "yazi": "Peki ülkede kaç ayı var?",
      "goruntu": "brown bear forest"
     }
-   ]
+   ],
+   "ad_eski": "2. YOL – BAHÇE VE TARLA"
   },
   {
-   "ad": "Türkiye'de kaç ayı var?",
+   "ad": "IV. Türkiye'de kaç ayı var?",
    "cumleler": [
     {
      "yazi": "Bir derleme üç bin dört yüz ile dört bin arası tahmin ediyor.",
@@ -892,10 +896,11 @@
      "yazi": "Ayı sana düşündüğünden yakın olabilir.",
      "goruntu": "mountain village forest edge"
     }
-   ]
+   ],
+   "ad_eski": "Türkiye'de kaç ayı var?"
   },
   {
-   "ad": "3. YOL – YAYLA SOFRASI",
+   "ad": "V. Yayla sofrası",
    "cumleler": [
     {
      "yazi": "Düşün: yaylada akşam, ocakta yemek kaynıyor.",
@@ -973,10 +978,11 @@
      "yazi": "Cevap üçlü: açlık, koku ve daralan yaşam alanı.",
      "goruntu": "grafik: üç ok kartı, üç yol birleşiyor"
     }
-   ]
+   ],
+   "ad_eski": "3. YOL – YAYLA SOFRASI"
   },
   {
-   "ad": "Kış gelince ayı nerede?",
+   "ad": "VI. Kış gelince ayı nerede?",
    "cumleler": [
     {
      "yazi": "Köye inen ayı kışın ortadan kayboluyor.",
@@ -1094,10 +1100,11 @@
      "yazi": "Anne seni yavrusuna tehdit sayarsa saldırı ihtimali çok artıyor, diyor rehber.",
      "goruntu": "brown bear mother alert"
     }
-   ]
+   ],
+   "ad_eski": "Kış gelince ayı nerede?"
   },
   {
-   "ad": "Kaçmalı mısın? Tam cevap",
+   "ad": "VII. Kaçmalı mısın? Tam cevap",
    "cumleler": [
     {
      "yazi": "Başa dönelim: karşında boz ayı varsa kaçmalı mısın?",
@@ -1203,7 +1210,8 @@
      "yazi": "Komşunu tanı.",
      "goruntu": "mountain sunset silhouette"
     }
-   ]
+   ],
+   "ad_eski": "Kaçmalı mısın? Tam cevap"
   }
  ],
  "beyan": "Gerçek çekimler serbest lisanslı arşivlerden (Pexels, Wikimedia Commons) alınır; sahipleri ve lisanslar açıklamaya yazılır. Grafik kartları kanal yapımıdır. Seslendirme yapay zekâ sesidir. Bilgiler yukarıdaki kaynaklardan.",
@@ -1220,5 +1228,6 @@
   "C": "kapak_C.jpg (ayakta ayı, KAÇMALI MISIN?)",
   "not": "Kan/temas yok. Kapak vaadi: ayıyla karşılaşma anı (video 0:00–0:20 ve 'kaçmalı mısın' bölümü). YZ kullanımı 'değiştirilmiş içerik' bildirimiyle.",
   "secilen": "A (kanal sahibi 12.12.2026) → kapak.jpg; yazı KAÇMALI MISIN? + SEN oku; 12.12.2026 22:18 'BİR AVLU BELGESELİ' seri imzası sol alta eklendi (Paleoz dersi, kanal sahibi onayı) → kapak_A_imza.jpg = kapak.jpg"
- }
+ },
+ "grafik_isaretleri_v2": "Bölüm kartları gr2_bolum_i…vii her bölümün ilk cümlesinde (≈2 sn, Paleoz dersi); karşılaştırma kartları gr2_ayakta_ayi (cümle 43) ve gr2_cekingen (cümle 155). Hepsi grafikler2.json. 12.12.2026 22:30"
 }

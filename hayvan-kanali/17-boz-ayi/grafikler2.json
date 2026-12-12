@@ -72,6 +72,70 @@
    "alt": "BİR TÜRK DERLEMESİNE GÖRE",
    "uzerine": "footage/px_yaprak_a.mp4",
    "sure": 6.5
+  },
+  {
+   "ad": "gr2_bolum_i",
+   "tur": "bolum",
+   "no": "I",
+   "yazi": "KOVAN"
+  },
+  {
+   "ad": "gr2_bolum_ii",
+   "tur": "bolum",
+   "no": "II",
+   "yazi": "KAÇMAK|NE YAPAR?"
+  },
+  {
+   "ad": "gr2_bolum_iii",
+   "tur": "bolum",
+   "no": "III",
+   "yazi": "BAHÇE VE TARLA"
+  },
+  {
+   "ad": "gr2_bolum_iv",
+   "tur": "bolum",
+   "no": "IV",
+   "yazi": "TÜRKİYE'DE|KAÇ AYI VAR?"
+  },
+  {
+   "ad": "gr2_bolum_v",
+   "tur": "bolum",
+   "no": "V",
+   "yazi": "YAYLA SOFRASI"
+  },
+  {
+   "ad": "gr2_bolum_vi",
+   "tur": "bolum",
+   "no": "VI",
+   "yazi": "KIŞ GELİNCE|AYI NEREDE?"
+  },
+  {
+   "ad": "gr2_bolum_vii",
+   "tur": "bolum",
+   "no": "VII",
+   "yazi": "KAÇMALI MISIN?|TAM CEVAP"
+  },
+  {
+   "ad": "gr2_ayakta_ayi",
+   "tur": "karsilastir",
+   "baslik": "AYAĞA KALKAN AYI",
+   "sol": "SALDIRIYA|HAZIRLANIYOR",
+   "sag": "ÇOĞU ZAMAN|MERAKLI",
+   "sol_etiket": "İLK AKLA GELEN",
+   "sag_etiket": "DERLEMEYE GÖRE",
+   "kaynak": "Kaynak: Erkan ve ark. 2018",
+   "cumle": 43
+  },
+  {
+   "ad": "gr2_cekingen",
+   "tur": "karsilastir",
+   "baslik": "KÖYE İNEN AYI",
+   "sol": "SALDIRGAN|BİR HAYVAN",
+   "sag": "ÇEKİNGEN|BİR HAYVAN",
+   "sol_etiket": "İLK AKLA GELEN",
+   "sag_etiket": "DERLEMEYE GÖRE",
+   "kaynak": "Kaynak: Erkan ve ark. 2018",
+   "cumle": 155
   }
  ]
 }

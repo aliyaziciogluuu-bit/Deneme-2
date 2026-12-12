@@ -10,6 +10,8 @@ Kullanım (hayvan-kanali/ içinde):
      <video>/grafikler2.json > "grafikler": [{"ad","tur",...}]
      tur "yol_ikon":  {"baslik","kaynak_ikon":"ayi","hedef":"KÖY","yollar":[["KOVAN","kovan"],["BAHÇE VE TARLA","agac"],["YAYLA SOFRASI","dag"]]}
      tur "mevsim":    {"baslik","vurgu":["İLKBAHAR","SONBAHAR"],"vurgu_yazi":"BASKIN","soluk_yazi":{"KIŞ":"kış uykusu"}}
+     tur "bolum":      {"no":"I","yazi":"KOVAN"}  ("|" = alt satır)
+     tur "karsilastir": {"baslik","sol","sag","sol_etiket","sag_etiket","kaynak"}  (sol ✗ soluk, sag ✓ altın)
      tur "ust_rakam": {"buyuk","birim","alt","konum":"sol"}  → saydam PNG (RGBA); "uzerine": "footage/x.mp4" verilirse
                       ffmpeg ile görüntünün üstüne basılır → klipler/<ad>.mp4 (ses yok, 30 fps, "sure" sn)
 Çıktı kartlar 2560x1440 PNG → gorseller/<ad>.png; video.py normal görsel gibi okur.
@@ -232,7 +234,54 @@ def ust_rakam(a):
     return im.resize((w, h), Image.LANCZOS)
 
 
-TURLER = {"yol_ikon": yol_ikon, "mevsim": mevsim, "ust_rakam": ust_rakam}
+
+def bolum(a):
+    """Paleoz tarzı numaralı bölüm kartı: büyük altın Roma rakamı + bölüm adı + seri imzası (12 Ara)."""
+    im = zemin(); d = ImageDraw.Draw(im)
+    metin(d, (W / 2, 520), a["no"], fa(300), ALTIN, aralik=10)
+    d.line([P(W / 2 - 140, 735), P(W / 2 + 140, 735)], fill=ALTIN, width=6 * S)
+    satirlar = a["yazi"].split("|")
+    y = 870 if len(satirlar) == 1 else 840
+    for t in satirlar:
+        metin(d, (W / 2, y), t, fa(120), BEYAZ, aralik=6)
+        y += 150
+    imza = a.get("imza", "BİR AVLU BELGESELİ").split()
+    f = fa(44); gen = sum(f.getlength(k + " ") for k in imza) / S
+    x = W / 2 - gen / 2
+    for j, k in enumerate(imza):
+        d.text(P(x, 1290), k, font=f, fill=ALTIN if j == 1 else SOLUK, anchor="lm")
+        x += f.getlength(k + " ") / S
+    return bitir(im)
+
+
+def karsilastir(a):
+    """"Yanlış tanınan" kartı: solda soluk ✗ (ilk akla gelen), sağda altın ✓ (kaynağa göre). Yalnız senaryodaki kaynaklı cümle yazılır (12 Ara)."""
+    im = zemin(); d = ImageDraw.Draw(im)
+    metin(d, (W / 2, 190), a.get("baslik", ""), fa(76), BEYAZ, aralik=6)
+    d.line([P(W / 2 - 90, 262), P(W / 2 + 90, 262)], fill=ALTIN, width=5 * S)
+    for i, (etiket, yazi, dogru) in enumerate(((a.get("sol_etiket", "İLK AKLA GELEN"), a["sol"], False),
+                                              (a.get("sag_etiket", "KAYNAĞA GÖRE"), a["sag"], True))):
+        cx = W / 2 + (-1 if i == 0 else 1) * 560
+        renk = ALTIN if dogru else SOLUK
+        d.rounded_rectangle([P(cx - 470, 380), P(cx + 470, 1100)], radius=40 * S,
+                            fill=(14, 22, 36) if dogru else (10, 14, 22), outline=renk, width=(6 if dogru else 3) * S)
+        r = 78; cy = 520
+        d.ellipse([P(cx - r, cy - r), P(cx + r, cy + r)], outline=renk, width=7 * S)
+        if dogru:
+            d.line([P(cx - 38, cy + 2), P(cx - 8, cy + 34), P(cx + 42, cy - 30)], fill=renk, width=12 * S, joint="curve")
+        else:
+            d.line([P(cx - 34, cy - 34), P(cx + 34, cy + 34)], fill=renk, width=11 * S)
+            d.line([P(cx - 34, cy + 34), P(cx + 34, cy - 34)], fill=renk, width=11 * S)
+        metin(d, (cx, 680), etiket, fa(54), renk, aralik=5)
+        y = 830 if len(yazi.split("|")) > 1 else 880
+        for t in yazi.split("|"):
+            metin(d, (cx, y), t, fa(92), BEYAZ if dogru else SOLUK, aralik=3)
+            y += 120
+    if a.get("kaynak"):
+        metin(d, (W / 2, 1180), a["kaynak"], fi(40), SOLUK)
+    return bitir(im)
+
+TURLER = {"yol_ikon": yol_ikon, "mevsim": mevsim, "ust_rakam": ust_rakam, "bolum": bolum, "karsilastir": karsilastir}
 
 
 def bas(klasor, g, png):

@@ -46,3 +46,6 @@
 
 ## 12.12.2026 22:18 – Kapak seri imzası
 - Kanal sahibi "Ekle" dedi: kapak A sol altına "BİR AVLU BELGESELİ" (AVLU altın). kapak2.py --imza. kapak.jpg güncellendi. Kaynak: kanal/veri/paleoz_analizi_2026-12-12.md
+
+## 12.12.2026 22:32 – Paleoz + FAUNABLINK birleşimi
+- Kanal sahibi: "İkisinin de iyi yönlerini uygula". Roma rakamlı bölümler, bölüm kartları, İLK AKLA GELEN/DERLEMEYE GÖRE kartları (cümle 43, 155), kapak imzası, Karşılaşırsan serisi adayları. metin_kontrol 0 hata 0 uyarı. Ayrıntı faunablink_birebir.md 16–21.
