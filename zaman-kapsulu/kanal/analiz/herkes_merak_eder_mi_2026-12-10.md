@@ -33,3 +33,10 @@ Not: ZK4 (5 puan) testin öngördüğü gibi en zayıf; ZK3 (10) en güçlü —
 | 1999 güneş tutulması | 2 | 2 | 1 | 2 | 2 | (9) | ÇIKAR: göz sağlığı uyarısı (sağlık kırmızı çizgisi) ve aynı ayın 17 Ağustos depremi çağrışımı |
 | Ünlü şarkı/sanatçı anları (ör. 90'lar pop) | — | — | — | — | — | — | ÇIKAR: gerçek ünlü kırmızı çizgisi |
 Uzun vlog formatı ve güncel dizi bağlantısı: kural değişikliği → kanal sahibine sorulacak (şimdilik yok).
+
+## Trend radarı adayları (12.12.2026 13:05, strateji oturumu)
+| Aday | Puan | Kırmızı çizgi kontrolü | Zaman |
+|---|---|---|---|
+| Ya yılbaşı tebriklerini hâlâ kartpostalla gönderseydik? 💌 | 9 | fiyat/posta ücreti karşılaştırması YOK olmalı; marka/ünlü yok → uygun | en geç 27–28 Ara |
+| Kar tatili radyodan nasıl öğrenilirdi? 📻 | 9 | kurum adı/kişi yok, siyaset yok; afet çağrışımı yok (yalnız kar tatili) → uygun | ilk kar / Ocak |
+| Karne günü neden herkes heyecanlıydı? | 8 | eşik altı → açı geliştirilmeli | Ocak sonu |
