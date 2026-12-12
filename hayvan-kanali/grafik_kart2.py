@@ -11,6 +11,7 @@ Kullanım (hayvan-kanali/ içinde):
      tur "yol_ikon":  {"baslik","kaynak_ikon":"ayi","hedef":"KÖY","yollar":[["KOVAN","kovan"],["BAHÇE VE TARLA","agac"],["YAYLA SOFRASI","dag"]]}
      tur "mevsim":    {"baslik","vurgu":["İLKBAHAR","SONBAHAR"],"vurgu_yazi":"BASKIN","soluk_yazi":{"KIŞ":"kış uykusu"}}
      tur "bolum":      {"no":"I","yazi":"KOVAN"}  ("|" = alt satır)
+     tur "ust_bolum":  {"no":"I","yazi":"KOVAN","uzerine":"footage/x.mp4","sure":3}  → görüntü üstüne bölüm kartı
      tur "karsilastir": {"baslik","sol","sag","sol_etiket","sag_etiket","kaynak"}  (sol ✗ soluk, sag ✓ altın)
      tur "ust_rakam": {"buyuk","birim","alt","konum":"sol"}  → saydam PNG (RGBA); "uzerine": "footage/x.mp4" verilirse
                       ffmpeg ile görüntünün üstüne basılır → klipler/<ad>.mp4 (ses yok, 30 fps, "sure" sn)
@@ -281,7 +282,38 @@ def karsilastir(a):
         metin(d, (W / 2, 1180), a["kaynak"], fi(40), SOLUK)
     return bitir(im)
 
-TURLER = {"yol_ikon": yol_ikon, "mevsim": mevsim, "ust_rakam": ust_rakam, "bolum": bolum, "karsilastir": karsilastir}
+
+def ust_bolum(a):
+    """Bölüm kartı, gerçek görüntünün ÜSTÜNE (kanal sahibi 12 Ara: "görüntünün üstüne al").
+    Saydam RGBA 1920x1080: görüntü hafif kararır (ortası daha koyu), ortada altın Roma rakamı + bölüm adı + seri imzası."""
+    w, h = 1920, 1080
+    im = Image.new("RGBA", (w * S, h * S), (0, 0, 0, 0))
+    gol = Image.new("L", (w * S, h * S), 95)  # her yer hafif koyu
+    ImageDraw.Draw(gol).ellipse([int(0.18 * w * S), int(0.12 * h * S), int(0.82 * w * S), int(0.92 * h * S)], fill=175)
+    im.putalpha(gol.filter(ImageFilter.GaussianBlur(120 * S)))
+    d = ImageDraw.Draw(im)
+    def orta(y, s_, f, renk, aralik=0):
+        gen = sum(f.getlength(c) for c in s_) + aralik * S * (len(s_) - 1)
+        x = w * S / 2 - gen / 2
+        for c in s_:
+            d.text((x, y * S), c, font=f, fill=renk + (255,), anchor="lm")
+            x += f.getlength(c) + aralik * S
+    orta(330, a["no"], fa(230), ALTIN, 8)
+    d.line([P(w / 2 - 110, 498), P(w / 2 + 110, 498)], fill=ALTIN + (255,), width=5 * S)
+    satirlar = a["yazi"].split("|")
+    y = 600
+    for t in satirlar:
+        orta(y, t, fa(104), BEYAZ, 5)
+        y += 128
+    imza = a.get("imza", "BİR AVLU BELGESELİ").split()
+    f = fa(38); gen = sum(f.getlength(k + " ") for k in imza) / S
+    x = w / 2 - gen / 2
+    for j, k in enumerate(imza):
+        d.text(P(x, y + 30), k, font=f, fill=(ALTIN if j == 1 else (215, 218, 226)) + (255,), anchor="lm")
+        x += f.getlength(k + " ") / S
+    return im.resize((w, h), Image.LANCZOS)
+
+TURLER = {"yol_ikon": yol_ikon, "mevsim": mevsim, "ust_rakam": ust_rakam, "bolum": bolum, "karsilastir": karsilastir, "ust_bolum": ust_bolum}
 
 
 def bas(klasor, g, png):
@@ -309,10 +341,11 @@ def main():
     for g in json.loads((klasor / "grafikler2.json").read_text(encoding="utf-8"))["grafikler"]:
         if len(arg) > 1 and g["ad"] not in arg[1:]:
             continue
-        png = cikti / (f"_{g['ad']}_katman.png" if g["tur"] == "ust_rakam" else f"{g['ad']}.png")
+        ust = g["tur"] in ("ust_rakam", "ust_bolum")  # saydam katman → görüntü üstüne basılır
+        png = cikti / (f"_{g['ad']}_katman.png" if ust else f"{g['ad']}.png")
         TURLER[g["tur"]](g).save(png)
         print("yazıldı:", png)
-        if g["tur"] == "ust_rakam" and g.get("uzerine") and (klasor / g["uzerine"]).exists():
+        if ust and g.get("uzerine") and (klasor / g["uzerine"]).exists():
             bas(klasor, g, png)
 
 

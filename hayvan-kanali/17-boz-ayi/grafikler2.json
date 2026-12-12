@@ -74,46 +74,67 @@
    "sure": 6.5
   },
   {
-   "ad": "gr2_bolum_i",
-   "tur": "bolum",
+   "ad": "ub_i",
+   "tur": "ust_bolum",
    "no": "I",
-   "yazi": "KOVAN"
+   "yazi": "KOVAN",
+   "sure": 3,
+   "giris": 0.2,
+   "uzerine": "footage/px_yuz_c.mp4"
   },
   {
-   "ad": "gr2_bolum_ii",
-   "tur": "bolum",
+   "ad": "ub_ii",
+   "tur": "ust_bolum",
    "no": "II",
-   "yazi": "KAÇMAK|NE YAPAR?"
+   "yazi": "KAÇMAK|NE YAPAR?",
+   "sure": 3,
+   "giris": 0.2,
+   "uzerine": "footage/px_yatan_a.mp4"
   },
   {
-   "ad": "gr2_bolum_iii",
-   "tur": "bolum",
+   "ad": "ub_iii",
+   "tur": "ust_bolum",
    "no": "III",
-   "yazi": "BAHÇE VE TARLA"
+   "yazi": "BAHÇE VE TARLA",
+   "sure": 3,
+   "giris": 0.2,
+   "not": "uzerine: bölümün ilk cümlesinin görüntüsü (Commons indirmesi bekleniyor)"
   },
   {
-   "ad": "gr2_bolum_iv",
-   "tur": "bolum",
+   "ad": "ub_iv",
+   "tur": "ust_bolum",
    "no": "IV",
-   "yazi": "TÜRKİYE'DE|KAÇ AYI VAR?"
+   "yazi": "TÜRKİYE'DE|KAÇ AYI VAR?",
+   "sure": 3,
+   "giris": 0.2,
+   "not": "uzerine: bölümün ilk cümlesinin görüntüsü (Commons indirmesi bekleniyor)"
   },
   {
-   "ad": "gr2_bolum_v",
-   "tur": "bolum",
+   "ad": "ub_v",
+   "tur": "ust_bolum",
    "no": "V",
-   "yazi": "YAYLA SOFRASI"
+   "yazi": "YAYLA SOFRASI",
+   "sure": 3,
+   "giris": 0.2,
+   "not": "uzerine: bölümün ilk cümlesinin görüntüsü (Commons indirmesi bekleniyor)"
   },
   {
-   "ad": "gr2_bolum_vi",
-   "tur": "bolum",
+   "ad": "ub_vi",
+   "tur": "ust_bolum",
    "no": "VI",
-   "yazi": "KIŞ GELİNCE|AYI NEREDE?"
+   "yazi": "KIŞ GELİNCE|AYI NEREDE?",
+   "sure": 3,
+   "giris": 0.2,
+   "not": "uzerine: bölümün ilk cümlesinin görüntüsü (Commons indirmesi bekleniyor)"
   },
   {
-   "ad": "gr2_bolum_vii",
-   "tur": "bolum",
+   "ad": "ub_vii",
+   "tur": "ust_bolum",
    "no": "VII",
-   "yazi": "KAÇMALI MISIN?|TAM CEVAP"
+   "yazi": "KAÇMALI MISIN?|TAM CEVAP",
+   "sure": 3,
+   "giris": 0.2,
+   "not": "uzerine: bölümün ilk cümlesinin görüntüsü (Commons indirmesi bekleniyor)"
   },
   {
    "ad": "gr2_ayakta_ayi",
