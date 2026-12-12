@@ -75,5 +75,82 @@
   "hata": 0,
   "sure": 3.25,
   "uygun": true
+ },
+ "011": {
+  "yazi": "Düşün: dağ köyünde bir arıcı, kovanlarının başında.",
+  "duyulan": "Düşün, dağ köyünde bir arıcı, kovanlarının başında.",
+  "hata": 0,
+  "sure": 4.68,
+  "uygun": true
+ },
+ "012": {
+  "yazi": "Akşam inmiş, her yer sessiz.",
+  "duyulan": "Akşam inmiş, her yer sessiz.",
+  "hata": 0,
+  "sure": 4.08,
+  "uygun": true
+ },
+ "013": {
+  "yazi": "Ayı kovandan ne istiyor?",
+  "duyulan": "Ayı kovandan ne istiyor?",
+  "hata": 0,
+  "sure": 2.06,
+  "uygun": true
+ },
+ "014": {
+  "yazi": "Kovanlarda petek ve bal var.",
+  "duyulan": "Kovanlarda petek ve bal var.",
+  "hata": 0,
+  "sure": 2.7,
+  "uygun": true
+ },
+ "015": {
+  "yazi": "Ayı balı çok seviyor.",
+  "duyulan": "Ayı balı çok seviyor.",
+  "hata": 0,
+  "sure": 2.2,
+  "uygun": true
+ },
+ "016": {
+  "yazi": "Bir başka kaynağa göre ayı, kovandaki larvaları da yiyebiliyor.",
+  "duyulan": "bir başka kaynağa göre ayı kovandaki larvaları da yiyebiliyor.",
+  "hata": 0,
+  "sure": 4.38,
+  "uygun": true
+ },
+ "017": {
+  "yazi": "Ayı kovana rastgele mi geliyor?",
+  "duyulan": "Ayı kovana rastgele mi geliyor?",
+  "hata": 0,
+  "sure": 2.14,
+  "uygun": true
+ },
+ "018": {
+  "yazi": "Derlemeye göre baskınlar iki mevsimde yoğunlaşıyor.",
+  "duyulan": "derlemeye göre baskınlar iki mevsimde yoğunlaşıyor.",
+  "hata": 0,
+  "sure": 3.6,
+  "uygun": true
+ },
+ "019": {
+  "yazi": "İlkbaharda ayı kış uykusundan aç çıkıyor.",
+  "duyulan": "ilkbaharda ayı kış uykusundan aç çıkıyor.",
+  "hata": 0,
+  "sure": 3.36,
+  "uygun": true
+ },
+ "020": {
+  "yazi": "Sonbaharda kış için enerji depoluyor.",
+  "duyulan": "sonbaharda kış için enerji depoluyor.",
+  "hata": 0,
+  "sure": 3.22,
+  "uygun": true
+ },
+ "021": {
+  "yazi": "Kovan, ayı için bir enerji deposu.",
+  "duyulan": "Kovan Ayı için bir enerji deposu.",
+  "hata": 0,
+  "sure": 2.6,
+  "uygun": true
  }
 }
