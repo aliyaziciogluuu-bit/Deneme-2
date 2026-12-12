@@ -98,3 +98,6 @@
 - gr_olcek kartı "50–60 kg" (cümleyle uyumlu). 3 yeni kurt görseli (kurt_bozkir, kurt_cift, kurt_iz; ≈0,45 $): her görsel en çok 4 çekim.
 - Kapak alt yazısı "Tasma neden çivili?" (sır vaadi kalktı); B: "KURDUN 3 YOLU / Biri açık kalıyor". Açıklamaya seri satırı ve öğretmen satırı.
 - 12.12.2026 06:14 son kontrol (2. tur yapım): onar.py 025 yeniden okundu; **15/15 GEÇTİ**. Video 10:38 (638 sn), açıklama 4939 karakter, 9 bölüm. Kapaklar gözle kontrol edildi (A: KİM KAZANIR? / Tasma neden çivili?, B: KURDUN 3 YOLU / Biri açık kalıyor, C: ÇİVİLİ TASMA / Boğaz için mi?). Commons video indirici süre sınırında durdu (sürekli 429, video yok); yeniden başlatılmadı.
+
+## Tur 2 denetim – 12.12.2026 06:14
+- Metin editörü: **RET** (kanca 7, anlatım 7, başlık 8; tur 1: 6/7/7). Gerekçe: §0.6 kaynağı anlatan cümleler art arda (099–103 beş cümle, 071–073 üç cümle); 007 "İlk kanıt hemen burada" kuru; 018 dolgu; kapanışta iki yorum çağrısı. Önerilen düzeltme: 5 noktada birleştirme/kısaltma (≈6 yeni cümle seslendirme). Durma kuralı: 2. RET → karar kanal sahibinde.
