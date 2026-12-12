@@ -414,3 +414,33 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - nano-banana-pro oturan köpekte karın altına genital çiziyor: z6'da 2 kare, z16'da 2 kare iki tur üst üste. KURAL: Karamel varsayılan olarak **göğüs kesiti** (alt kenar tasma hizasında) ya da **ayakta önden**; oturan tam boy köpek istemi yazılmaz. Denetçi her köpekli karede karın altını yakın kesitle kontrol eder.
 - "Üst %24 boş gök" yazınca model dikey kareye yatay şerit yapıştırıyor (sert dikiş, kesik kaş). KURAL: istemde "one seamless continuous backdrop, no horizontal line"; makro karelerde "full-bleed, skin continues to all edges".
 - İki tur RET alan görsel üçüncü kez üretilmez; kabul edilen karelerin farklı kadrajıyla değiştirilir.
+- (11.12.2026 23:14, kanal sahibi) "Hatalarımızdan ders alalım, izleyiciyi kaybettiğimiz her davranışı artık yapmayalım." İzleyici kaybettiren 10 davranış buyume_kurallari.md "0. İZLEYİCİ KAYBETTİREN DAVRANIŞLAR – YASAK" bölümüne toplandı. Senarist, metin editörü ve yönetici bu listeyi her videoda tek tek tarar; bir madde varsa RET.
+- 12.12.2026 00:30 (16-kangal-kurt): Kling 'gentle natural motion only' istemleri neredeyse durağan klip veriyor; harekette somut fiil yaz (walks a few steps, turns head), montajda yavaş zoom/kayma planla. Replicate kredisini büyük üretimden önce kontrol et (24 klip ortasında 402).
+
+## 16-kangal-kurt (12.12.2026 08:50, 3 tur, puan 80.5)
+- 12.12.2026 12:40: Kısaltma ya da yeniden sıralamadan sonra parası ödenmiş her klibin çekim planında olduğu sayılır (klipler/ ile cekimler.json karşılaştırılır). 16'da 7 klip sessizce düşmüştü; kanal sahibi "sadece fotoğraf var" diye fark etti.
+- 12.12.2026 11:10 (tur 5–7, hikâyeyle uzatma): Hikâye eklerken en az 8 farklı görsel üret. Namibya'da 6 görselden 11 çekim çıktı ve kalite kontrol tekrarı not etti.
+- 12.12.2026 11:10: Hikâye eklendiği turda kaynak_eslesme.md tablosu da güncellenir; sonraya bırakılmaz.
+- 12.12.2026 11:10: Vikipedi'deki sayı (ör. "yaklaşık 300 köpek", "19→2,4") kurumun kendi sayfasıyla karşılaştırılır. Bilgi kontrol tur 6'yı bu yüzden RET etti.
+- 12.12.2026 11:10: Hikâye bölümünün ilk üç cümlesinden biri soru olur; iki soru arası 40 sn'yi geçmez. "Başa dönelim" gibi dolgu yazılmaz (metin editörü tur 5 RET).
+- 12.12.2026 11:10: "Abone ol" çağrısı ilk 40 sn'ye konmaz; 0:20–0:40 yalnız merak ve kanıt taşır (yönetici, kanca 9 için).
+- 12.12.2026 11:10: Açıklama 5000 karakter sınırı son kontrolde KALDI'ya yol açtı. Açıklamaya not eklerken uzunluğu say.
+- 12.12.2026 11:10: Uzatma kararı tek başına tutmayı artırmaz; bölüm başına tutma eşiği (ör. 2:00, 4:35) konur ve veriyle ölçülür.
+- Senarist: art arda 3 ya da daha fazla "kaynak cümlesi" (X'e göre…, bir çalışmada…) yazılmaz. Her kaynak bloğunun arasına izleyiciye dönük bir cümle girer: soru, "yani" özeti ya da sahne. Metin editörü tur 2'yi bu yüzden RET etti (§0.6).
+- Senarist: köken, kilo, yavru gibi kuru ayrıntı blokları ana cevabı geciktirir. Tur 2'de 182 cümle 153'e indi ve akış düzeldi. İlk taslak 150 cümleyi geçerse önce kes, sonra denetime gönder.
+- Kapak ve başlık vaadi ("Kim kazanır?", "3 yol") ilk 1 dakikada açıkça cevaplanmaya başlar. Cevap 2.–4. dakikada tamamlanır.
+- Kapak: yazı hayvanın yüzüne biniyorsa üst siyah banda alınır (kapak "y" + "golge": false).
+- Çekim planı: aynı görsel en fazla 4 kez kullanılır. Grafik kartlar "ust_kart" kipiyle küçültülür; böylece altyazı kartın sayılarını kapatmaz.
+- Künye: alt çekimlerde ("gorseller" listesi) kullanılan fotoğrafların atıfı da açıklamaya girer (video.py gercek_kunye düzeltildi). CC BY-SA fotoğraf yalnız pan/zoom ile kullanılır.
+- Son kontrol için eklenecek testler: (1) alt çekim atfı eksik mi, (2) altyazı grafik kartın yazısıyla çakışıyor mu.
+- Ses: "yüzde ... beşin dördü" gibi sayılar Whisper'da "5'in 4'ü" diye duyuluyor; "beş çalışmanın dördü" biçimi geçti. "ağılda" bir kez "ağıldı" duyuldu ve onar.py ile düzeldi.
+- Teslim: disk 7 GB'ın altındaysa ve video küçükse `HAT_EN_AZ_GB=3` ile çalıştırılır (322 MB video).
+- puan.py artık `--shorts yok` kabul ediyor: Shorts'u olmayan uzun videoda ağırlıklar 100'e ölçeklenir.
+
+### Puandan dersler (16-kangal-kurt, bütün zayıf ölçütler 8)
+- kanca 9 için: ilk 15 saniyede vaat + "üç yol" sayacı + abone çağrısı 1. dakikadan sonra.
+- anlatım 9 için: kaynak cümleleri ikişerli; her bloğun sonunda tek cümlelik "yani…".
+- başlık 9 için: kapak A/B/C'nin her biri başlıktaki soruyla aynı vaadi taşısın, B ve C aynı metni tekrar etmesin.
+- görsel 9 için: hareketli klip oranı artsın (bu videoda klipler durağan kaldı); yavaş zoom her durağan karede.
+- ses 9 için: rakamlı cümleler seslendirmeden önce yazıyla ("altmış ile yetmiş") yazılır.
+- 12.12.2026 09:50 (16-kangal-kurt tur 4, tekrarlanan kusur): kısaltınca çekinceler düşüyor ("bazen", "çoğu", "yaşayan", "tuzak ve zehrin tersine", "geleneksel olarak"). KURAL: kısaltma turundan sonra eski ve yeni cümle yan yana konur, düşen niteleyici tek kelimeyle geri eklenir ("muhtemelen", "belki de", "bazen"); bu tarama yapılmadan bilgi onayına gönderilmez. Kanal sahibinin kısa cümle/öğütsüz kuralı çekinceyi kaldırmaz, kısaltır.

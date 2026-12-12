@@ -17,6 +17,7 @@ Ofisteki herkes kanalı büyütecek fikirleri buraya önerir: çalışanlar, den
 ---
 
 ## Bekleyen
+- 12.12.2026 13:05 (strateji oturumundan, kanal sahibinin istediği ücretsiz analizler; ayrıntı o oturumun ccr-3800271a-jy59n7 dalında raporlar/analiz/2026-12-12_ucretsiz_analizler.md): (1) eski video başlık yenileme: salyangoz → "Salyangozun Ağzında Binlerce Diş Var!" (bilgi kontrolü gerekir), kirpi elma → "…Çizgi Filmler Yanıltmış", kirpi süt Short → "Kirpiye Süt Verirsen Ne Olur?"; kertenkele tavan dokunulmaz; 14 günde en fazla 1 değişiklik. (2) 26–30 Kas toplu Shorts'lar ~0–3 izlenme, köpek–kurbağa (7 Ara) 5 izlenme: görünürlük/kısıtlama/"çocuklara özel" ayarı kanal sahibine kontrol ettirilsin. (3) Çikolata Short'u %38: sıradaki köpek Short'undan önce kanca doktoru. (4) Konu adayları (HM kendi kontrolümüzle doğrulanacak): kedi kışın araba motoruna girer (HM 10), kar yersen ne olur, kuş ayakları kışın donmaz, kış uykusundaki kirpiyi uyandırırsan. Yönetici puanlasın.
 
 - **P1 – Girişi yeniden kurgulama kuralı (patron, 19 Kasım):** Yılan videosunda izleyicilerin yarıdan fazlası 0:30–1:20 arasında ayrıldı. Sonraki videolarda başlığın cevabının ilk kanıtı en geç 0:40'ta verilir, ansiklopedi bilgileri sonraya alınır. Baykuş videosu yayından önce bu kurala göre yeniden sıralanacak.
   - Değerlendirme (yönetici, 19 Kasım): etki 5, emek 2, maliyet yok ya da çok az → **sun**. Geko, kirpi ve yarasaya da uygulanması önerildi.

@@ -7,6 +7,22 @@ Ana teşhis: Darboğaz görünürlük değil, tutma. Sağır yılan aramada ilk 
 ortalama izleme %18. Para kazanma hedefi 1.000 abone + **8.000 saat** (1 Şubat 2027 sonrası başvurular; **YouTube Yardım 12843009 ile doğrulandı, 23 Kasım**).
 İlk kazanç kapısı değişmiyor: **500 abone + 3.000 saat** (ya da 90 günde 3 milyon Shorts) → hayran desteği (Süper Teşekkürler vb.), Creator Partnerships, Shopping. İzleme oranı %18 → %30, gereken yıllık izlenmeyi ≈444 binden ≈267 bine indirir. Bu kurallar o yüzden zorunludur.
 
+## 0. İZLEYİCİ KAYBETTİREN DAVRANIŞLAR – YASAK (11.12.2026 23:14, kanal sahibi kararı: "izleyiciyi kaybettiğimiz her davranışı artık yapmayalım")
+Her madde kendi verimizden ya da kanal sahibinin gözleminden geliyor. Senarist yazmadan önce, metin editörü ve yönetici denetimde bu listeyi tek tek tarar; bir madde varsa **RET**.
+1. **Kuru bilgi bloğu:** ilk 2 dakikada art arda bilimsel ad, boy, kilo, renk, yayılış, tarih ya da köken sıralamak. (Sağır yılan: 0:24–1:00 arası %65'ten %27'ye.) Bu bilgiler hikâyeye dağıtılır, tek cümleye iner ya da çıkar.
+2. **Geç vaat ya da geç kanıt:** vaat 0:25'ten, ilk kanıt 0:40'tan sonra geliyorsa. (Yılan: vaat 1:18'de.)
+3. **Cevabı çok erken bitirmek:** ilk 15 saniyede tam cevap vermek merakı öldürür ("Oysa o hayvan bir yılan değil. Sağır da değil.": 0:11–0:15 arası %85'ten %71'e). Kısmi cevap + yeni soru.
+4. **Tavsiye, güvenlik ya da nasihat bloğu:** uzun videoda en çok 20 sn, hikâyenin içinde ("Sen orada olsan…"). Ayrıntı açıklamaya. "Neden korumalıyız" bölümü en çok 40 sn, vaaz yok. (Kanal sahibi gözlemi, 11.12.)
+5. **Boş sahne kurma:** ilk 8 saniyede soru ya da iddia yoksa (geko: ilk 11 sn yalnız sahne).
+6. **Tekrar ve dolgu:** soruyu birden çok kez sormak; "Gelelim…", "Şimdi bakalım…" gibi boş geçişler; kaynağın kendisini anlatan cümleler ("Makale bunu … yazıyor", "Derleme … bulmuş") art arda ikiden fazla.
+7. **Soru boşluğu:** 40 saniyeden uzun, yeni soru ya da şaşırtıcı bilgi gelmeyen aralık. Her bölüm bir sonraki bölümü açan soruyla biter.
+8. **Shorts soruyla açılmak:** "…nasıl yürüyor?" ile açılan Shorts %18 izlemeye devam aldı; iddiayla açılanlar %50+. İlk kare sakin ya da uzak plan olmaz; yanlış okunan hazırlık sahnesi olmaz (hapşırık %31).
+9. **Ekran kalabalığı:** gereksiz etiket ve yazı. Yabancı gerçek görüntü, yer adı geçmeyen genel cümleye konur; etiket gerekmez.
+10. **Silip yeniden yükleme:** yayınlanmış ya da planlanmış video silinmez, yeniden yüklenmez (yarasa s2: 2 günde 6 görüntüleme).
+11. **Öğüt ve nasihat (12.12.2026 09:22, kanal sahibi: "güvenlik önerilerini, nasihatları unut; izleyenleri sıkacak uzun bilgi cümlelerini kısalt; önemli olan kitleyi tutmak"):** anlatımda "şunu yap, bunu yapma, ısırırsa yıka, yaklaşma" gibi tavsiye bloğu, yasa/ceza hatırlatması ve "bize göre / Vikipedi'ye göre" kalıpları yok. Zorunlu yasal not (ör. hayvan dövüştürme yasağı) yalnız açıklamaya yazılır. Eski videoların uzun, temkinli anlatımı örnek alınmaz.
+12. **Uzun bilgi cümlesi:** bir cümle en fazla ~12 kelime ve tek bilgi taşır; iki sayı ya da iki kaynak tek cümleye sokulmaz. Yöntem anlatımı ("dışkıları şuradan topladılar"), kapanışta 30 sn özet ve yan konular çıkar. Kaynak adı yalnız tartışmalı iddiada, kısa ("Araştırmacılara göre").
+Yeni bir düşüş verisi geldikçe (izleyici-kopma-haritasi) bu listeye madde eklenir.
+
 ## 1. Senaryo yapısı (senarist, metin editörü denetler)
 - **Ana cevap 2.–4. dakikada.** İlk 15 saniyede yalnızca kısmi cevap + ikinci soru. Örnek: "Yılan değil. Peki bacakları nereye gitti?"
 - **Kimlik kartı bloğu yasak.** İlk 2 dakikada art arda bilimsel ad, boy, renk, yayılış, yükseklik sıralanmaz. Bu bilgiler hikâyeye dağıtılır:

@@ -1,0 +1,53 @@
+# 16-kangal-kurt görsel denetim (avlu-gorsel-denetci) – 11.12.2026 23:42 turu, 21 aday: 18 KABUL, 3 RET
+agil_ekip: KABUL
+agil_gece_hava: KABUL
+agil_kapali: KABUL
+gece1: KABUL
+gece2: KABUL
+gece3: KABUL
+goz_gece: KABUL
+hava_mera: KABUL
+kangal_gece_nobet: KABUL
+kangal_sakin: KABUL
+kapak_kangal_kurt: KABUL
+kapak_kangal_tasma: KABUL
+kapak_yuzyuze_1: KABUL
+kurt_bakis: KABUL
+kurt_uzaklasir: KABUL
+kurt_yan: KABUL
+tasma_makro: KABUL
+yuruyen_kisi: KABUL
+kapak_agil_gece: RET – kurt gözleri koyun üstünde
+kapak_yuzyuze_2: RET – kırmızı ışık kan gibi, oran
+# gunbatimi (ilk sürüm): RET – köpek ölçeği büyük; yeni sürüm denetimde
+# 11.12.2026 23:51 turu (avlu-gorsel-denetci)
+kapak_vahsi_A3: KABUL (klipte salya kırmızılaşması ve temas için 0,3 sn tarama)
+gunbatimi: KABUL (yeni sürüm; bitiş yazısı üstte/sağ %30'da)
+foto_p0: KABUL
+foto_p0e: KABUL (tercih)
+foto_p24: RET – kangal tipi değil (dik kulaklı, maskesiz)
+# foto_p28: köpek tipik kangal değil, yalnız manzara/arka plan; foto_p19/p29-32/disi/kuzu/p8/p14/p15/p18/p18g/p27: kaydırma için KABUL
+# 11.12.2026 23:57 turu (avlu-gorsel-denetci) – 8 YZ yedek görsel
+yz_p29: KABUL
+yz_p14: KABUL (göz çevresi klipte izlenecek)
+yz_disi: KABUL
+yz_p27: KABUL
+yz_p18: KABUL
+yz_kuzu: KABUL
+yz_p19c: KABUL (çivili tasma)
+# yz_p14b: RET – gözlerin altında gözyaşı damlası; düzenleniyor
+yz_p14b: KABUL (yz_p14b2 düzenlenmiş sürüm, gözyaşı silindi; klipte ilk 1 sn izlenecek)
+# 12.12.2026 05:04 turu (3 yeni kurt görseli, tekrar azaltma)
+kurt_bozkir: KABUL – tek gri kurt yan profil, 4 bacak, kurt tipi, kan/temas yok
+kurt_cift: KABUL – kayalık sırtta uzak kurt çifti, anatomi doğru, ölçek sağlam
+kurt_iz: KABUL – karda kurt izleri (4 parmak + tırnak), hayvan yok, arkada ağıl çiti
+12.12.2026 10:02 görsel denetçi: nam_cita_savan, nam_iz, nam_kangal_teslim, nam_kangal_nobet, nam_gunbatimi, yam_dag, yam_fotokapan, yam_kurt_kamera KABUL. Köpekli karelerde karın altı kesite girmiyor (ab ile üst gövde); 85. çekim cy 0,28.
+# 12.12.2026 12:45 – 10:02 KABUL'ün satır biçimi (klip.py okur); köpekli karelerde klipte de üst gövde kırpılır, klip kareleri ayrıca denetlenecek
+nam_cita_savan: KABUL
+nam_iz: KABUL
+nam_kangal_teslim: KABUL – kırpma şartlı (karın altı kadraja girmez)
+nam_kangal_nobet: KABUL – kırpma şartlı (karın altı kadraja girmez)
+nam_gunbatimi: KABUL – kırpma şartlı (karın altı kadraja girmez)
+yam_dag: KABUL
+yam_fotokapan: KABUL
+yam_kurt_kamera: KABUL
