@@ -157,3 +157,8 @@ Karamel/adam karakterleri ve insan yüzü tepkileri (yüzsüz, karaktersiz kanal
 - 2. cümle 1. cümleyi tekrarlamamalı, açık döngü kurmalı. "Peki…?" kalıbı dönüşümlü kullanılır.
 - Mutlak cevap ("hiçbir yere") yerine kaynağın dili kullanılır ("gidecek yer bulamayınca").
 - hat.py yukleme.txt dosyasını yeniden yazar. Sabit yorum ve ayarlar kurgudan sonra eklenir.
+
+### em8 dersleri (12 Ara 2026)
+- Blender etiketleri 3D nesne olarak ilk kare kamerasına göre kurulur; kamera hareket eden klipte etiket hedefinden kayar. Hareketli klipler her zaman ETIKETSIZ=1 ile çizilir; etiket yalnız durağan görselde.
+- Hareketli klip 720×1280/24 örnek/48 kare, 4 paralel işte çok yavaş (≈4 dk/kare); 540×960/16 örnek/36 kare ≈1 saatte biter.
+- İlk kare kurulurken kanca yazısı için üstte ~%28'e kadar boş alan bırakılır (ses halkası, ok gibi anahtar nesne bu çizginin altında).
