@@ -435,3 +435,4 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - başlık 9 için: kapak A/B/C'nin her biri başlıktaki soruyla aynı vaadi taşısın, B ve C aynı metni tekrar etmesin.
 - görsel 9 için: hareketli klip oranı artsın (bu videoda klipler durağan kaldı); yavaş zoom her durağan karede.
 - ses 9 için: rakamlı cümleler seslendirmeden önce yazıyla ("altmış ile yetmiş") yazılır.
+- 12.12.2026 09:50 (16-kangal-kurt tur 4, tekrarlanan kusur): kısaltınca çekinceler düşüyor ("bazen", "çoğu", "yaşayan", "tuzak ve zehrin tersine", "geleneksel olarak"). KURAL: kısaltma turundan sonra eski ve yeni cümle yan yana konur, düşen niteleyici tek kelimeyle geri eklenir ("muhtemelen", "belki de", "bazen"); bu tarama yapılmadan bilgi onayına gönderilmez. Kanal sahibinin kısa cümle/öğütsüz kuralı çekinceyi kaldırmaz, kısaltır.
