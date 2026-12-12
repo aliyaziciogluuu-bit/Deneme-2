@@ -123,3 +123,5 @@
 - 12.12.2026 10:29 son kontrol (117 cümle, 7:42): 15/15 GEÇTİ. Görsel denetçi 8 hikâye görseline KABUL verdi.
 - Metin editörü tur 5: **RET** (kanca 7, anlatım 7, başlık 8). Gerekçeler: Y4'te kancada rakam, Namibya'da 62 sn soru boşluğu, "Kurt neden korunmalı?" bölümünde vaaz tonu, art arda 3 kaynak cümlesi (tekrarlanan kusur), 12 kelimeyi aşan 6 cümle, "bekçi" tekrarı, kapak B başlıkla aynı kelimeler.
 - Patron (tur 6): 117→112 cümle. 12 cümle değişti, 2 cümle eklendi, 7 cümle silindi. Yeni bölümler: Namibya / Kurt batıya dönüyor mu? / Sonuç: kim kazanır?. Kapak B "BİR KAPI AÇIK". Çita Koruma Vakfı kaynaklara eklendi. 5. cümlede rakam kartı yerine kurt görseli kullanıldı.
+- Kalite kontrol tur 5 (117 cümle): **ONAY** (ses 8, görsel 8, teknik 9). Notlar: Namibya 6 görselden 11 çekim; foto_p31/foto_p0 tekrar; p18'de yüz kesik (tur 6'da düzeltildi); 1:24 ve 3:54'te iki cümle −19 LUFS.
+- 12.12.2026 10:51 metin editörü tur 6 (112 cümle): **ONAY** (kanca 8, anlatım 8, başlık 8). Koşul: yeni yukleme.txt bölüm saatleri altyazıyla ±2 sn eşleşsin, Çita Koruma Vakfı kaynakta olsun. 9 için: N8 sorusu 0:15'e; N107 "Başa dönelim" dolgusu; bölümlere Namibya ve Yamanlar.
