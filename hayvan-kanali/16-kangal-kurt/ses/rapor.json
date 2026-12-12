@@ -1,738 +1,738 @@
 {
-  "000": {
-    "yazi": "Kangal kurdu tek hamlede yener, derler.",
-    "duyulan": "Kangal kurdu tek hamlede yener derler.",
-    "hata": 0,
-    "sure": 2.36,
-    "uygun": true
-  },
-  "001": {
-    "yazi": "Peki bir kangal kurtla karşılaşırsa kim kazanır?",
-    "duyulan": "Peki bir kangal kurtla karşılaşırsa kim kazanır?",
-    "hata": 0,
-    "sure": 2.66,
-    "uygun": true
-  },
-  "002": {
-    "yazi": "Kurt bu sürüye hangi yollardan ulaşmaya çalışır?",
-    "duyulan": "Kurt bu sürüye hangi yollardan ulaşmaya çalışır?",
-    "hata": 0,
-    "sure": 2.42,
-    "uygun": true
-  },
-  "003": {
-    "yazi": "Üç yolu deneyeceğiz; birinin kapısı açık kalıyor.",
-    "duyulan": "Üç yolu deneyeceğiz, birinin kapısı açık kalıyor.",
-    "hata": 0,
-    "sure": 2.52,
-    "uygun": true
-  },
-  "004": {
-    "yazi": "Ankara'da kurdun kış yemeğine bakıldı: evcil hayvanın payı yüzde on ikiyi geçmedi.",
-    "duyulan": "Ankara'nın Nallıhan İlçesi'nde bilim insanları kurt dışkılarına baktı. Kurdun kış besininde evcil hayvanın payı yüzde 12'yi geçmedi.",
-    "hata": 0,
-    "sure": 9.48,
-    "uygun": false,
-    "tek_basina": true
-  },
-  "005": {
-    "yazi": "Anadolu'da sürüler çoğu zaman kangal ve akbaş gibi köpeklerle korunuyor.",
-    "duyulan": "Anadolu'da sürüler çoğu zaman Kangal ve Akbaş gibi köpeklerle korunuyor.",
-    "hata": 0,
-    "sure": 3.62,
-    "uygun": true
-  },
-  "006": {
-    "yazi": "Bunda köpeklerin payı var mı?",
-    "duyulan": "Bunda köpeklerin payı var mı?",
-    "hata": 0,
-    "sure": 1.42,
-    "uygun": true
-  },
-  "007": {
-    "yazi": "Kangal kurt öldürmek için mi yetiştirildi?",
-    "duyulan": "Kangal kurt öldürmek için mi yetiştirildi?",
-    "hata": 0,
-    "sure": 2.4,
-    "uygun": true
-  },
-  "008": {
-    "yazi": "Adını Sivas'ın Kangal ilçesinden alıyor.",
-    "duyulan": "Adını Sivas'ın Kangal ilçesinden alıyor.",
-    "hata": 0,
-    "sure": 2.26,
-    "uygun": true
-  },
-  "009": {
-    "yazi": "Onu seçilen bir köpek yapan şey kurtla dövüşmesi mi?",
-    "duyulan": "Onu seçilen bir köpek yapan şey kurtla dövüşmesi mi?",
-    "hata": 0,
-    "sure": 3.02,
-    "uygun": true
-  },
-  "010": {
-    "yazi": "Bir Türk makalesine göre cevap hayır.",
-    "duyulan": "Bir Türk makalesine göre Kangalı tercih edilir yapan şey bu değil.",
-    "hata": 0,
-    "sure": 3.38,
-    "uygun": false
-  },
-  "011": {
-    "yazi": "Koruma güdüsü güçlü, ama zarar verme eğilimi düşük.",
-    "duyulan": "Koruma güdüsü çok gelişmiş, üstelik cesur olduğu halde zarar verme eğilimi düşük.",
-    "hata": 0,
-    "sure": 4.78,
-    "uygun": false
-  },
-  "012": {
-    "yazi": "İlk cevap: kangal bir dövüşçü değil, bir bekçi olarak seçilmiş.",
-    "duyulan": "İlk cevap şu, Kangal bir dövüşçü olarak değil, bir bekçi olarak seçilmiş.",
-    "hata": 0,
-    "sure": 4.48,
-    "uygun": false
-  },
-  "013": {
-    "yazi": "Sıradaki komşuyu kaçırmamak için abone ol.",
-    "duyulan": "Sıradaki komşuyu kaçırmamak için abone ol!",
-    "hata": 0,
-    "sure": 2.34,
-    "uygun": true,
-    "tek_basina": true
-  },
-  "014": {
-    "yazi": "Köylerde anlatılanlar ne diyor?",
-    "duyulan": "Köylerde anlatılanlar ne diyor?",
-    "hata": 0,
-    "sure": 1.54,
-    "uygun": true
-  },
-  "015": {
-    "yazi": "Başka bir söz dolaşıyor: kurt yıkma.",
-    "duyulan": "Başka bir söz dolaşıyor, kurt yıkma.",
-    "hata": 0,
-    "sure": 2.2,
-    "uygun": true
-  },
-  "016": {
-    "yazi": "Kurtla mücadeleden galip çıkan köpeğe et ya da kuyruk yağı verilirmiş.",
-    "duyulan": "Kurtla mücadeleden galip çıkan köpeğe et ya da kuyruk yağı verilirmiş.",
-    "hata": 0,
-    "sure": 4.91,
-    "uygun": true,
-    "tek_basina": true
-  },
-  "017": {
-    "yazi": "Birinci yol: gece ağıl.",
-    "duyulan": "Birinci Yol, Gece Ağal",
-    "hata": 0,
-    "sure": 1.84,
-    "uygun": true,
-    "tek_basina": true
-  },
-  "018": {
-    "yazi": "Ankara'daki çobanlara göre gece ağıl başında saldırı neredeyse hiç yaşanmıyor.",
-    "duyulan": "Başta anlattığım gece sahnesi Ankara'daki çobanlara göre neredeyse hiç yaşanmıyor.",
-    "hata": 0,
-    "sure": 5.0,
-    "uygun": false
-  },
-  "019": {
-    "yazi": "Sarıyar çevresinde bir sürüye iki ile altı köpek düşüyor.",
-    "duyulan": "Sarıyer çevresinde bir sürüye, sürü'nün büyüklüğüne göre iki ila altı köpek düşüyor.",
-    "hata": 1,
-    "sure": 4.9,
-    "uygun": false
-  },
-  "020": {
-    "yazi": "Yanlarında genellikle bir çoban da var.",
-    "duyulan": "Yanlarında genellikle sürü başına bir çoban da bulunuyor.",
-    "hata": 0,
-    "sure": 2.92,
-    "uygun": false
-  },
-  "021": {
-    "yazi": "Yani sürüyü tek bir kangal değil, bir ekip bekliyor.",
-    "duyulan": "gece sürüyü bekleyen tek bir kangal değil, köpeklerden ve çobandan oluşan bir ekip.",
-    "hata": 0,
-    "sure": 5.28,
-    "uygun": false
-  },
-  "022": {
-    "yazi": "Boynundaki çivili tasma süs mü?",
-    "duyulan": "Boynundaki çivili tasma süslü mü?",
-    "hata": 1,
-    "sure": 2.08,
-    "uygun": true,
-    "yonetmen": "12.12.2026 02:00 seslendirme yönetmeni: YAZIM farkı (large-v3, 6 koşu; ses doğru). 028 sınırda, kanal sahibi dinleme listesinde."
-  },
-  "023": {
-    "yazi": "Hayır; ona kurt tasması da deniyor.",
-    "duyulan": "Hayır, ona kurt tasması da deniyor.",
-    "hata": 0,
-    "sure": 2.22,
-    "uygun": true
-  },
-  "024": {
-    "yazi": "İşi, başka bir hayvanın köpeğin boynunu ısırmasını önlemek.",
-    "duyulan": "Wikipedia'ya göre bu tasmaların işi başka bir hayvanın köpeğin boynunu ısırmasını önlemek.",
-    "hata": 0,
-    "sure": 5.98,
-    "uygun": false
-  },
-  "025": {
-    "yazi": "Neden boyun?",
-    "duyulan": "Neden boyun...",
-    "hata": 0,
-    "sure": 1.71,
-    "uygun": true,
-    "tek_basina": true
-  },
-  "026": {
-    "yazi": "Kurtlar iri avlarda boğaza, başa ve buruna yöneliyor.",
-    "duyulan": "Kurtlar iri avlarda boğaza, başa ve buruna yöneliyor.",
-    "hata": 0,
-    "sure": 3.6,
-    "uygun": true
-  },
-  "027": {
-    "yazi": "Tasma tam o noktayı kapatmaya çalışıyor.",
-    "duyulan": "Bize göre tasma kurdun en çok yöneldiği yeri kapatmaya çalışıyor.",
-    "hata": 0,
-    "sure": 3.98,
-    "uygun": false
-  },
-  "028": {
-    "yazi": "Tasma bir zırh değil; köpeğin de risk altında olduğunun işareti.",
-    "duyulan": "Tasma bir zırh değil, köpeğin de risk altında olduğunun işareti.",
-    "hata": 0,
-    "sure": 4.25,
-    "uygun": true
-  },
-  "029": {
-    "yazi": "Peki kangal ne kadar iri?",
-    "duyulan": "Peki kangal ne kadar iri?",
-    "hata": 0,
-    "sure": 1.75,
-    "uygun": true,
-    "tek_basina": true
-  },
-  "030": {
-    "yazi": "Erkek bir kangal elli ile altmış kilo geliyor.",
-    "duyulan": "Irk tarifine göre erkek bir kangal 50 ila 60 kilo geliyor.",
-    "hata": 0,
-    "sure": 4.18,
-    "uygun": false
-  },
-  "031": {
-    "yazi": "Kurt da küçük değil: köpekgillerin en büyük yabani üyesi.",
-    "duyulan": "Kurt da küçük bir rakip değil, köpekgiller ailesinin en büyük yaşayan yabani üyesi.",
-    "hata": 0,
-    "sure": 5.4,
-    "uygun": false
-  },
-  "032": {
-    "yazi": "Çobanlara göre birinci yol kapalı: ağılın çevresi köpek ve çobanla dolu.",
-    "duyulan": "Ankara'daki çobanlara göre birinci yol kapalı görünüyor. Ağıl'ın çevresi köpek, çoban ve tasma ile dolu.",
-    "hata": 0,
-    "sure": 6.52,
-    "uygun": false
-  },
-  "033": {
-    "yazi": "Kurtlar çoğunlukla hayvanlar otlarken saldırıyor.",
-    "duyulan": "Wikipedia'ya göre kurtlar çoğunlukla hayvanlar otlarken saldırıyor ama ara sıra çitli ağıla da giriyor.",
-    "hata": 0,
-    "sure": 6.08,
-    "uygun": false
-  },
-  "034": {
-    "yazi": "Kurt ağıldan geçemezse nereye yönelir?",
-    "duyulan": "kurt ağıldan geçemezse nereye yönelir?",
-    "hata": 0,
-    "sure": 2.63,
-    "uygun": true
-  },
-  "035": {
-    "yazi": "İkinci yol: açık mera.",
-    "duyulan": "İkinci yol, açık mera.",
-    "hata": 0,
-    "sure": 1.46,
-    "uygun": true
-  },
-  "036": {
-    "yazi": "Sürüler geceyi çoğu zaman açık merada geçiriyor.",
-    "duyulan": "Mera'ya dayalı yetiştiricilik de sürünün geceyi açık meranın üzerinde geçirmesi yaygın.",
-    "hata": 2,
-    "sure": 4.5,
-    "uygun": false,
-    "yonetmen": "12.12.2026 02:00 seslendirme yönetmeni: YAZIM farkı (large-v3, 6 koşu; ses doğru). 028 sınırda, kanal sahibi dinleme listesinde."
-  },
-  "037": {
-    "yazi": "Açık merada nöbet tutan köpek ne yapıyor?",
-    "duyulan": "Açık merada nöbet tutan köpek ne yapıyor?",
-    "hata": 0,
-    "sure": 2.22,
-    "uygun": true
-  },
-  "038": {
-    "yazi": "Sürü köpeği önce havlar, gözdağı verir.",
-    "duyulan": "Wikipedia'ya göre sürü köpekleri yırtıcıya sesle gözdağı veriyor, havlıyor ve saldırgan bir tavır gösteriyor.",
-    "hata": 0,
-    "sure": 6.12,
-    "uygun": false
-  },
-  "039": {
-    "yazi": "Çoğu saldırı daha orada önleniyor.",
-    "duyulan": "Aynı kaynak çoğu durumda saldırıların bu gözdağıyla önlendiğini yazıyor.",
-    "hata": 0,
-    "sure": 3.64,
-    "uygun": false
-  },
-  "040": {
-    "yazi": "Karşıdaki kurt ne kadar usta bir avcı?",
-    "duyulan": "Karşıdaki kurt ne kadar usta bir avcı?",
-    "hata": 0,
-    "sure": 2.1,
-    "uygun": true
-  },
-  "041": {
-    "yazi": "Kurt sürüsü genellikle bir aile: bir çift ve yavruları.",
-    "duyulan": "Kurt sürüsü dediğimiz şey genellikle bir aile.",
-    "hata": 0,
-    "sure": 2.32,
-    "uygun": false
-  },
-  "042": {
-    "yazi": "Türkiye'de bu aileler çoğu zaman üç ile beş kurttan oluşuyor.",
-    "duyulan": "Türkiye'deki kurtlar için bir derleme, sürülerin genellikle 3 ila 5 kurttan oluştuğunu yazıyor.",
-    "hata": 0,
-    "sure": 5.26,
-    "uygun": false
-  },
-  "043": {
-    "yazi": "Kurdun iri av denemelerinin çoğu başarısız bitiyor.",
-    "duyulan": "Wikipedia'ya göre, toynaklı hayvan avlarının çoğu başarısızlıkla bitiyor.",
-    "hata": 0,
-    "sure": 4.0,
-    "uygun": false
-  },
-  "044": {
-    "yazi": "Kurt, iri avların genellikle en zayıf olanını seçiyor.",
-    "duyulan": "Kurt iri avların genellikle en zayıf olanını seçiyor.",
-    "hata": 0,
-    "sure": 2.96,
-    "uygun": true
-  },
-  "045": {
-    "yazi": "Kurt kışın en çok ne yiyor?",
-    "duyulan": "Kurt kışın en çok ne yiyor?",
-    "hata": 0,
-    "sure": 1.86,
-    "uygun": true
-  },
-  "046": {
-    "yazi": "En çok yaban domuzu yemiş: bir bölgede kış yemeğinin yüzde yetmiş beşi.",
-    "duyulan": "en çok yaban domuzu yenmiş. Kış besininin bir bölgede %75'i, ötekinde %68'i.",
-    "hata": 0,
-    "sure": 6.64,
-    "uygun": false
-  },
-  "047": {
-    "yazi": "Evcil hayvan bu listede çok geride kalmış.",
-    "duyulan": "Evcil hayvan bu listede çok yeride kalmış.",
-    "hata": 1,
-    "sure": 2.44,
-    "uygun": true
-  },
-  "048": {
-    "yazi": "Dışkılarda köpek kalıntısı da çıkmış, ama payı yüzde üçü geçmemiş.",
-    "duyulan": "Ankara'daki dışkılarda köpek kalıntısı da çıkmış, payı iki bölgede de %3'ü geçmemiş.",
-    "hata": 0,
-    "sure": 5.28,
-    "uygun": false
-  },
-  "049": {
-    "yazi": "Demek ki kurt için köpek bazen av da olabiliyor.",
-    "duyulan": "Demek ki kurt için köpek bazen av da olabiliyor.",
-    "hata": 0,
-    "sure": 2.98,
-    "uygun": true
-  },
-  "050": {
-    "yazi": "Kurt bu ekibin karşısında ne yapıyor?",
-    "duyulan": "Kurt bu ekibin karşısında ne yapıyor?",
-    "hata": 0,
-    "sure": 2.18,
-    "uygun": true
-  },
-  "051": {
-    "yazi": "Araştırmacılara göre kurtlar, yaralanma riskine girmek yerine yaban hayvanını seçiyor olabilir.",
-    "duyulan": "Ankara'daki çalışmanın yazarlarına göre kurtlar, yaralanma ve ölme riskine girmek yerine yaban hayvanlarını tercih ediyor olabilir.",
-    "hata": 0,
-    "sure": 8.07,
-    "uygun": false,
-    "tek_basina": true
-  },
-  "052": {
-    "yazi": "Orada köpekler kurtları sık sık kovalıyor.",
-    "duyulan": "Orada köpekler kurtları sık sık kovalıyor.",
-    "hata": 0,
-    "sure": 2.51,
-    "uygun": true,
-    "tek_basina": true
-  },
-  "053": {
-    "yazi": "Bu kovalamalarda genç kurtlar yaralanabilir, hatta ölebilir.",
-    "duyulan": "Yavru ve genç kurtlar bu karşılaşmalarda doğrudan yaralanabilir ya da ölebilir.",
-    "hata": 0,
-    "sure": 4.64,
-    "uygun": false
-  },
-  "054": {
-    "yazi": "Kurt için de bu bir hesap: kazancı küçük, riski büyük olabilir.",
-    "duyulan": "Kurt için de bu bir hesap, kazancı küçük, riski büyük olabilir.",
-    "hata": 0,
-    "sure": 3.68,
-    "uygun": true
-  },
-  "055": {
-    "yazi": "Kangalın en büyük silahı belki de dişi değil, orada olması.",
-    "duyulan": "Kangal'ın en büyük silahı belki de dişi değil, orada olması.",
-    "hata": 0,
-    "sure": 3.66,
-    "uygun": true
-  },
-  "056": {
-    "yazi": "Üçüncü yolun kapısı nasıl açılıyor?",
-    "duyulan": "Üçüncü yolun kapısı nasıl açılıyor?",
-    "hata": 0,
-    "sure": 2.17,
-    "uygun": true
-  },
-  "057": {
-    "yazi": "Üçüncü yol: sürüden geride kalan hayvan.",
-    "duyulan": "Üçüncü yol, sürüden geride kalan hayvan.",
-    "hata": 0,
-    "sure": 2.48,
-    "uygun": true
-  },
-  "058": {
-    "yazi": "Ankara'daki çobanların anlattığı tek zayıf nokta bu.",
-    "duyulan": "Ankara'daki çobanların anlattığı tek zayıf nokta bu.",
-    "hata": 0,
-    "sure": 2.82,
-    "uygun": true
-  },
-  "059": {
-    "yazi": "Saldırılar kayalık arazide, sürüden geride kalan koyun ve keçilere oluyor.",
-    "duyulan": "Saldırılar Sarıyer çevresinde, kayalık arazide geride kalan koyun ve keçilere oluyormuş.",
-    "hata": 1,
-    "sure": 5.06,
-    "uygun": false
-  },
-  "060": {
-    "yazi": "Şimdi üç gece düşünelim.",
-    "duyulan": "Şimdi 3 gece düşünelim, bunlar ölçüm değil, bilinenlerden kurduğumuz canlandırmalar.",
-    "hata": 0,
-    "sure": 5.08,
-    "uygun": false
-  },
-  "061": {
-    "yazi": "Birinci gece: ağılda tek bir genç köpek var, henüz iki yaşında değil.",
-    "duyulan": "Birinci gece, ağılda tek bir genç köpek var. Henüz iki yaşında değil.",
-    "hata": 0,
-    "sure": 3.94,
-    "uygun": true
-  },
-  "062": {
-    "yazi": "Bu yaştaki köpek hâlâ gözetim istiyor.",
-    "duyulan": "Wikipedia'ya göre bu yaşa kadar köpeğin gözetim ve düzeltmeye ihtiyacı var.",
-    "hata": 0,
-    "sure": 3.92,
-    "uygun": false
-  },
-  "063": {
-    "yazi": "İkinci gece: birkaç köpek nöbette, kurt çifti uzaktan bakıyor.",
-    "duyulan": "İkinci gece, ağalın önünde birkaç köpek nöbet tutuyor ve kurt çifti uzaktan bakıyor.",
-    "hata": 1,
-    "sure": 4.84,
-    "uygun": false
-  },
-  "064": {
-    "yazi": "Kurdun önünde riskli bir hesap var.",
-    "duyulan": "kurdun önünde riskli bir hesap var.",
-    "hata": 0,
-    "sure": 1.8,
-    "uygun": true
-  },
-  "065": {
-    "yazi": "Üçüncü gece: kayalıkta bir kuzu geride kalmış, çoban fark etmemiş.",
-    "duyulan": "Üçüncü gece, kayalık arazide bir kuzu sürüden geride kalmış ve çoban onu fark etmemiş.",
-    "hata": 0,
-    "sure": 5.28,
-    "uygun": false
-  },
-  "066": {
-    "yazi": "Ankara'daki çobanlara göre saldırılar tam böyle anlarda oluyor.",
-    "duyulan": "Ankara'daki çobanlara göre saldırılar tam böyle anlarda oluyor.",
-    "hata": 0,
-    "sure": 3.42,
-    "uygun": true
-  },
-  "067": {
-    "yazi": "Sürü bir aradayken koruma güçlü; kopan hayvan açık kapı.",
-    "duyulan": "Koruma sürü bir arada ve çoban yanındayken güçlü. Kopan hayvan açık kapı.",
-    "hata": 0,
-    "sure": 4.34,
-    "uygun": false
-  },
-  "068": {
-    "yazi": "Haritada kapanmayan tek ok bu.",
-    "duyulan": "Haritada kapanmayan tek ok bu, kurt içinde en az riskli yol olabilir.",
-    "hata": 0,
-    "sure": 4.4,
-    "uygun": false
-  },
-  "069": {
-    "yazi": "Köpeklerin işe yaradığını bilim ne kadar kanıtlıyor?",
-    "duyulan": "Köpeklerin işe yaradığını bilim ne kadar kanıtlıyor?",
-    "hata": 0,
-    "sure": 2.88,
-    "uygun": true
-  },
-  "070": {
-    "yazi": "Eski bir sonuca göre çoban köpekleri kaybı yüzde altmış ile yetmiş azaltıyor.",
-    "duyulan": "Eski bir sonuca göre çoban köpekleri sürü kaybını %60 ile %70 azaltıyor.",
-    "hata": 0,
-    "sure": 5.62,
-    "uygun": false,
-    "tek_basina": true
-  },
-  "071": {
-    "yazi": "Ama Türkiye için böyle bir oran yok.",
-    "duyulan": "Ama Türkiye için böyle bir oran yok.",
-    "hata": 0,
-    "sure": 2.05,
-    "uygun": true,
-    "tek_basina": true
-  },
-  "072": {
-    "yazi": "Geniş bir derlemede beş çalışmanın dördü, köpekli yerde kaybın daha düşük olabileceğini gösteriyor.",
-    "duyulan": "Geniş bir derlemede beş uygun çalışmanın dördü, köpek olan yerde koyun kaybının daha düşük olabileceğine işaret ediyor.",
-    "hata": 0,
-    "sure": 7.6,
-    "uygun": false,
-    "tek_basina": true
-  },
-  "073": {
-    "yazi": "Yani kanıt var, ama sınırlı.",
-    "duyulan": "Yani kanıt var ama sınırlı.",
-    "hata": 0,
-    "sure": 2.22,
-    "uygun": true,
-    "tek_basina": true
-  },
-  "074": {
-    "yazi": "Afrika'da ne oluyor?",
-    "duyulan": "Afrika'da ne oluyor?",
-    "hata": 0,
-    "sure": 1.06,
-    "uygun": true
-  },
-  "075": {
-    "yazi": "Namibya'da çiftçilere çitaya karşı kangal köpekleri veriliyor.",
-    "duyulan": "Wikipedia'ya göre ÇİTA Koruma Vakfı uzun yıllardır Namibiyadaki çiftçilere kangal köpekleri veriyor.",
-    "hata": 1,
-    "sure": 5.54,
-    "uygun": false
-  },
-  "076": {
-    "yazi": "Haberlere göre bu çiftliklerde kayıplar belirgin biçimde azalmış.",
-    "duyulan": "Wikipedia, köpek verilen çiftliklerde hayvan kayıplarının belirgin biçimde azaldığını yazıyor ama bu bilgiyi bir gazete haberine dayandırıyor.",
-    "hata": 0,
-    "sure": 7.72,
-    "uygun": false
-  },
-  "077": {
-    "yazi": "Amaç çitayı yenmek değil, çiftçinin onu öldürmesini önlemek.",
-    "duyulan": "Bize göre amaç çıtayı köpekle yenmek değil, çiftçinin yırtıcıyı öldürme ihtiyacını azaltmak.",
-    "hata": 1,
-    "sure": 5.52,
-    "uygun": false
-  },
-  "078": {
-    "yazi": "Tek kurtla tek kangalı karşılaştıran bir ölçüm bulamadık.",
-    "duyulan": "tek kurtla tek kangalı karşılaştıran bir ölçümde bulamadık.",
-    "hata": 0,
-    "sure": 3.22,
-    "uygun": false
-  },
-  "079": {
-    "yazi": "O yüzden 'kangal kurdu yener' sözü bilimsel değil, bir köy cümlesi.",
-    "duyulan": "O yüzden Kangal kurdu Yener sözü bilimsel değil, bir köy cümlesi.",
-    "hata": 0,
-    "sure": 4.14,
-    "uygun": true
-  },
-  "080": {
-    "yazi": "Ama köy cümlesi boş da değil; içinde uzun bir çobanlık deneyimi var.",
-    "duyulan": "Ama köy cümlesi boş da değil, içinde uzun bir çobanlık deneyimi var.",
-    "hata": 0,
-    "sure": 4.04,
-    "uygun": true
-  },
-  "081": {
-    "yazi": "Peki gerçekten karşılaşırlarsa ne olur?",
-    "duyulan": "Peki bilim bunları söylüyorsa, gerçekten karşılaşırlarsa ne olur?",
-    "hata": 0,
-    "sure": 3.58,
-    "uygun": false
-  },
-  "082": {
-    "yazi": "Bildiğimiz şu: kurt köpeği bazen öldürebiliyor.",
-    "duyulan": "Bildiğimiz şu, kurt köpeği bazen öldürebiliyor.",
-    "hata": 0,
-    "sure": 3.04,
-    "uygun": true
-  },
-  "083": {
-    "yazi": "Sürü köpeklerinin yırtıcıyla ölümüne çarpıştığı da biliniyor.",
-    "duyulan": "Wikipedia'ya göre sürü köpeklerinin yırtıcılarla ölümüne çarpıştığı da biliniyor.",
-    "hata": 0,
-    "sure": 4.1,
-    "uygun": false
-  },
-  "084": {
-    "yazi": "Ama köpekler yırtıcıyı nadiren öldürüyor.",
-    "duyulan": "Ama aynı kaynak, tuzak ve zehrin tersine köpeklerin yırtıcıyı nadiren öldürdüğünü yazıyor.",
-    "hata": 0,
-    "sure": 5.22,
-    "uygun": false
-  },
-  "085": {
-    "yazi": "Sayılar da sonucu etkiliyor.",
-    "duyulan": "Sayılar da sonucu etkiliyor.",
-    "hata": 0,
-    "sure": 1.3,
-    "uygun": true
-  },
-  "086": {
-    "yazi": "İnsan olan yerlerde kurtlar genellikle çift ya da küçük sürüyle geziyor.",
-    "duyulan": "İnsan baskısı olan yerlerde kurtlar genellikle çift ya da küçük sürü halinde yaşıyor.",
-    "hata": 0,
-    "sure": 4.66,
-    "uygun": false
-  },
-  "087": {
-    "yazi": "Büyük köpek gruplarının karşısında dezavantajlı kalıyorlar.",
-    "duyulan": "büyük köpek gruplarının karşısında dezavantajlı kalıyorlar.",
-    "hata": 0,
-    "sure": 3.12,
-    "uygun": true
-  },
-  "088": {
-    "yazi": "Peki kangal çobanın dostuysa kurt düşman mı?",
-    "duyulan": "Peki Kangal Çoban'ın dostuysa Kurt düşman mı?",
-    "hata": 0,
-    "sure": 3.22,
-    "uygun": true
-  },
-  "089": {
-    "yazi": "Çoban için kayıp gerçek.",
-    "duyulan": "Çoban İçin Kayıp Gerçek",
-    "hata": 0,
-    "sure": 1.4,
-    "uygun": true
-  },
-  "090": {
-    "yazi": "Kurt da doğanın dışında bırakılacak bir hayvan değil.",
-    "duyulan": "Kurt da doğanın dışında bırakılacak bir hayvan değil.",
-    "hata": 0,
-    "sure": 2.66,
-    "uygun": true
-  },
-  "091": {
-    "yazi": "Kurt bir şemsiye tür: onu korumak, çevresindeki doğayı da korumak demek.",
-    "duyulan": "Bir derlemeye göre kurt, şemsiye tür. Onu korumak, onunla yaşayan doğayı korumak demek.",
-    "hata": 0,
-    "sure": 5.74,
-    "uygun": false
-  },
-  "092": {
-    "yazi": "Kurdun Anadolu'nun batısından silindiği biliniyordu.",
-    "duyulan": "kurdun Anadolu'nun batısından silindiği biliniyordu.",
-    "hata": 0,
-    "sure": 2.74,
-    "uygun": true
-  },
-  "093": {
-    "yazi": "Araştırmacılara göre Yamanlar'daki kurtlar, batıya geri dönüşte önemli olabilir.",
-    "duyulan": "Araştırmacılar, yamanlarda kaydedilen kurtların Batı Anadolu'ya yeniden yerleşmesinde önemli olabileceğini yazıyor.",
-    "hata": 0,
-    "sure": 6.04,
-    "uygun": false
-  },
-  "094": {
-    "yazi": "Çözüm kurdu yok etmek değil; çobanı da kurdu da hesaba katmak.",
-    "duyulan": "Bize göre çözüm kurdu ortadan kaldırmak değil, çobanı da kurdu da hesaba katmak.",
-    "hata": 0,
-    "sure": 4.86,
-    "uygun": false
-  },
-  "095": {
-    "yazi": "Başa dönelim: gece yarısı, çitin kenarında kim kazanır?",
-    "duyulan": "Başa dönelim, gece yarısı Çit'in kenarında kim kazanır?",
-    "hata": 0,
-    "sure": 3.52,
-    "uygun": true
-  },
-  "096": {
-    "yazi": "Çoğu zaman saldırı gözdağıyla önleniyor; yani kimse dövüşmeden kazanıyor.",
-    "duyulan": "Wikipedia'ya göre çoğu durumda saldırı köpeğin gözdağıyla önleniyor. Yani bazen kimse dövüşmeden kazanıyor.",
-    "hata": 0,
-    "sure": 6.6,
-    "uygun": false
-  },
-  "097": {
-    "yazi": "Dövüşe varırsa da tek başına güç belirlemiyor; sayı, hazırlık ve çoban da belirliyor.",
-    "duyulan": "Dövüşe varırsa da sonucu etkileyen şeylerden biri güç, sayı, hazırlık, çoban ve yaban avda hesaba giriyor.",
-    "hata": 0,
-    "sure": 7.09,
-    "uygun": false
-  },
-  "098": {
-    "yazi": "Kangal bir dövüşçü değil, bir bekçi.",
-    "duyulan": "Kangal bir dövüşçü değil, bir bekçi.",
-    "hata": 0,
-    "sure": 1.94,
-    "uygun": true
-  },
-  "099": {
-    "yazi": "Kangal yenilmez değil, kurt da bir canavar değil.",
-    "duyulan": "Kangal yenilmez değil, kurt da bir canavar değil.",
-    "hata": 0,
-    "sure": 2.76,
-    "uygun": true
-  },
-  "100": {
-    "yazi": "Senin oralarda kangala ve kurda ne derler? Yorumlara yaz.",
-    "duyulan": "Sen sürü köpeğiyle kurt karşılaşmasını çobanlardan dinledin mi? Senin oralarda kangala ve kurda ne derler? Yorumlara yaz.",
-    "hata": 0,
-    "sure": 6.8,
-    "uygun": false
-  },
-  "101": {
-    "yazi": "Sıradaki komşu bahçende: gördüğün yılan zehirli mi, uzaktan nasıl anlarsın?",
-    "duyulan": "Sıradaki komşu bahçende gördüğün yılan zehirli mi? Uzaktan nasıl anlarsın?",
-    "hata": 0,
-    "sure": 5.57,
-    "uygun": true,
-    "tek_basina": true
-  },
-  "102": {
-    "yazi": "Komşunu tanı.",
-    "duyulan": "Komşunu tanı.",
-    "hata": 0,
-    "sure": 0.76,
-    "uygun": true
-  }
+ "000": {
+  "yazi": "Kangal kurdu tek hamlede yener, derler.",
+  "duyulan": "Kangal kurdu tek hamlede yener derler.",
+  "hata": 0,
+  "sure": 2.36,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Peki bir kangal kurtla karşılaşırsa kim kazanır?",
+  "duyulan": "Peki bir kangal kurtla karşılaşırsa kim kazanır?",
+  "hata": 0,
+  "sure": 2.66,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Kurt bu sürüye hangi yollardan ulaşmaya çalışır?",
+  "duyulan": "Kurt bu sürüye hangi yollardan ulaşmaya çalışır?",
+  "hata": 0,
+  "sure": 2.42,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Üç yolu deneyeceğiz; birinin kapısı açık kalıyor.",
+  "duyulan": "Üç yolu deneyeceğiz, birinin kapısı açık kalıyor.",
+  "hata": 0,
+  "sure": 2.52,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Ankara Nallıhan'da kurdun kış yemeğine bakıldı: evcil hayvanın payı yüzde on ikiyi geçmedi.",
+  "duyulan": "Ankara'nın Nallıhan İlçesi'nde bilim insanları kurt dışkılarına baktı. Kurdun kış besininde evcil hayvanın payı yüzde 12'yi geçmedi.",
+  "hata": 0,
+  "sure": 9.48,
+  "uygun": false,
+  "tek_basina": true
+ },
+ "005": {
+  "yazi": "Anadolu'da sürüler çoğu zaman kangal ve akbaş gibi köpeklerle korunuyor.",
+  "duyulan": "Anadolu'da sürüler çoğu zaman Kangal ve Akbaş gibi köpeklerle korunuyor.",
+  "hata": 0,
+  "sure": 3.62,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Bunda köpeklerin payı var mı?",
+  "duyulan": "Bunda köpeklerin payı var mı?",
+  "hata": 0,
+  "sure": 1.42,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Kangal kurt öldürmek için mi yetiştirildi?",
+  "duyulan": "Kangal kurt öldürmek için mi yetiştirildi?",
+  "hata": 0,
+  "sure": 2.4,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Adını Sivas'ın Kangal ilçesinden alıyor.",
+  "duyulan": "Adını Sivas'ın Kangal ilçesinden alıyor.",
+  "hata": 0,
+  "sure": 2.26,
+  "uygun": true
+ },
+ "009": {
+  "yazi": "Onu seçilen bir köpek yapan şey kurtla dövüşmesi mi?",
+  "duyulan": "Onu seçilen bir köpek yapan şey kurtla dövüşmesi mi?",
+  "hata": 0,
+  "sure": 3.02,
+  "uygun": true
+ },
+ "010": {
+  "yazi": "Bir Türk makalesi tercih nedenlerini sayıyor; kurtla dövüşmek aralarında yok.",
+  "duyulan": "Bir Türk makalesine göre Kangalı tercih edilir yapan şey bu değil.",
+  "hata": 0,
+  "sure": 3.38,
+  "uygun": false
+ },
+ "011": {
+  "yazi": "Tercih nedeni: güçlü koruma güdüsü, cesaret ve düşük zarar verme özelliği.",
+  "duyulan": "Koruma güdüsü çok gelişmiş, üstelik cesur olduğu halde zarar verme eğilimi düşük.",
+  "hata": 0,
+  "sure": 4.78,
+  "uygun": false
+ },
+ "012": {
+  "yazi": "İlk cevap: kangal büyük ihtimalle dövüşçü değil, bekçi olarak seçilmiş.",
+  "duyulan": "İlk cevap şu, Kangal bir dövüşçü olarak değil, bir bekçi olarak seçilmiş.",
+  "hata": 0,
+  "sure": 4.48,
+  "uygun": false
+ },
+ "013": {
+  "yazi": "Sıradaki komşuyu kaçırmamak için abone ol.",
+  "duyulan": "Sıradaki komşuyu kaçırmamak için abone ol!",
+  "hata": 0,
+  "sure": 2.34,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "014": {
+  "yazi": "Köylerde anlatılanlar ne diyor?",
+  "duyulan": "Köylerde anlatılanlar ne diyor?",
+  "hata": 0,
+  "sure": 1.54,
+  "uygun": true
+ },
+ "015": {
+  "yazi": "Başka bir söz dolaşıyor: kurt yıkma.",
+  "duyulan": "Başka bir söz dolaşıyor, kurt yıkma.",
+  "hata": 0,
+  "sure": 2.2,
+  "uygun": true
+ },
+ "016": {
+  "yazi": "Kurtla mücadeleden galip çıkan köpeğe et ya da kuyruk yağı verilirmiş.",
+  "duyulan": "Kurtla mücadeleden galip çıkan köpeğe et ya da kuyruk yağı verilirmiş.",
+  "hata": 0,
+  "sure": 4.91,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "017": {
+  "yazi": "Birinci yol: gece ağıl.",
+  "duyulan": "Birinci Yol, Gece Ağal",
+  "hata": 0,
+  "sure": 1.84,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "018": {
+  "yazi": "Nallıhan'daki çobanlara göre gece ağıl başında saldırı neredeyse hiç yaşanmıyor.",
+  "duyulan": "Başta anlattığım gece sahnesi Ankara'daki çobanlara göre neredeyse hiç yaşanmıyor.",
+  "hata": 0,
+  "sure": 5.0,
+  "uygun": false
+ },
+ "019": {
+  "yazi": "Sarıyar çevresinde sürünün büyüklüğüne göre iki ile altı köpek düşüyor.",
+  "duyulan": "Sarıyer çevresinde bir sürüye, sürü'nün büyüklüğüne göre iki ila altı köpek düşüyor.",
+  "hata": 1,
+  "sure": 4.9,
+  "uygun": false
+ },
+ "020": {
+  "yazi": "Yanlarında genellikle bir çoban da var.",
+  "duyulan": "Yanlarında genellikle sürü başına bir çoban da bulunuyor.",
+  "hata": 0,
+  "sure": 2.92,
+  "uygun": false
+ },
+ "021": {
+  "yazi": "Yani gece sürüyü tek bir kangal değil, köpekler ve çoban bekliyor.",
+  "duyulan": "gece sürüyü bekleyen tek bir kangal değil, köpeklerden ve çobandan oluşan bir ekip.",
+  "hata": 0,
+  "sure": 5.28,
+  "uygun": false
+ },
+ "022": {
+  "yazi": "Boynundaki çivili tasma süs mü?",
+  "duyulan": "Boynundaki çivili tasma süslü mü?",
+  "hata": 1,
+  "sure": 2.08,
+  "uygun": true,
+  "yonetmen": "12.12.2026 02:00 seslendirme yönetmeni: YAZIM farkı (large-v3, 6 koşu; ses doğru). 028 sınırda, kanal sahibi dinleme listesinde."
+ },
+ "023": {
+  "yazi": "Hayır; ona kurt tasması da deniyor.",
+  "duyulan": "Hayır, ona kurt tasması da deniyor.",
+  "hata": 0,
+  "sure": 2.22,
+  "uygun": true
+ },
+ "024": {
+  "yazi": "Geleneksel olarak işi, köpeğin boynunu ısırılmaktan korumak.",
+  "duyulan": "Wikipedia'ya göre bu tasmaların işi başka bir hayvanın köpeğin boynunu ısırmasını önlemek.",
+  "hata": 0,
+  "sure": 5.98,
+  "uygun": false
+ },
+ "025": {
+  "yazi": "Neden boyun?",
+  "duyulan": "Neden boyun...",
+  "hata": 0,
+  "sure": 1.71,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "026": {
+  "yazi": "Kurtlar iri avlarda boğaza, başa ve buruna yöneliyor.",
+  "duyulan": "Kurtlar iri avlarda boğaza, başa ve buruna yöneliyor.",
+  "hata": 0,
+  "sure": 3.6,
+  "uygun": true
+ },
+ "027": {
+  "yazi": "Tasma muhtemelen tam o noktayı korumaya çalışıyor.",
+  "duyulan": "Bize göre tasma kurdun en çok yöneldiği yeri kapatmaya çalışıyor.",
+  "hata": 0,
+  "sure": 3.98,
+  "uygun": false
+ },
+ "028": {
+  "yazi": "Tasma bir zırh değil; köpeğin de risk altında olduğunun işareti.",
+  "duyulan": "Tasma bir zırh değil, köpeğin de risk altında olduğunun işareti.",
+  "hata": 0,
+  "sure": 4.25,
+  "uygun": true
+ },
+ "029": {
+  "yazi": "Peki kangal ne kadar iri?",
+  "duyulan": "Peki kangal ne kadar iri?",
+  "hata": 0,
+  "sure": 1.75,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "030": {
+  "yazi": "Irk tarifine göre erkek bir kangal elli ile altmış kilo geliyor.",
+  "duyulan": "Irk tarifine göre erkek bir kangal 50 ila 60 kilo geliyor.",
+  "hata": 0,
+  "sure": 4.18,
+  "uygun": false
+ },
+ "031": {
+  "yazi": "Kurt da küçük değil: köpekgillerin yaşayan en büyük yabani üyesi.",
+  "duyulan": "Kurt da küçük bir rakip değil, köpekgiller ailesinin en büyük yaşayan yabani üyesi.",
+  "hata": 0,
+  "sure": 5.4,
+  "uygun": false
+ },
+ "032": {
+  "yazi": "Çobanlara göre birinci yol kapalı görünüyor: ağılın çevresi köpek ve çobanla dolu.",
+  "duyulan": "Ankara'daki çobanlara göre birinci yol kapalı görünüyor. Ağıl'ın çevresi köpek, çoban ve tasma ile dolu.",
+  "hata": 0,
+  "sure": 6.52,
+  "uygun": false
+ },
+ "033": {
+  "yazi": "Kurtlar çoğunlukla hayvanlar otlarken saldırıyor; ara sıra çitli ağıla da giriyor.",
+  "duyulan": "Wikipedia'ya göre kurtlar çoğunlukla hayvanlar otlarken saldırıyor ama ara sıra çitli ağıla da giriyor.",
+  "hata": 0,
+  "sure": 6.08,
+  "uygun": false
+ },
+ "034": {
+  "yazi": "Kurt ağıldan geçemezse nereye yönelir?",
+  "duyulan": "kurt ağıldan geçemezse nereye yönelir?",
+  "hata": 0,
+  "sure": 2.63,
+  "uygun": true
+ },
+ "035": {
+  "yazi": "İkinci yol: açık mera.",
+  "duyulan": "İkinci yol, açık mera.",
+  "hata": 0,
+  "sure": 1.46,
+  "uygun": true
+ },
+ "036": {
+  "yazi": "Meraya dayalı yetiştiricilikte sürüler geceyi çoğu zaman açık merada geçiriyor.",
+  "duyulan": "Mera'ya dayalı yetiştiricilik de sürünün geceyi açık meranın üzerinde geçirmesi yaygın.",
+  "hata": 2,
+  "sure": 4.5,
+  "uygun": false,
+  "yonetmen": "12.12.2026 02:00 seslendirme yönetmeni: YAZIM farkı (large-v3, 6 koşu; ses doğru). 028 sınırda, kanal sahibi dinleme listesinde."
+ },
+ "037": {
+  "yazi": "Açık merada nöbet tutan köpek ne yapıyor?",
+  "duyulan": "Açık merada nöbet tutan köpek ne yapıyor?",
+  "hata": 0,
+  "sure": 2.22,
+  "uygun": true
+ },
+ "038": {
+  "yazi": "Sürü köpeği önce havlar, gözdağı verir.",
+  "duyulan": "Wikipedia'ya göre sürü köpekleri yırtıcıya sesle gözdağı veriyor, havlıyor ve saldırgan bir tavır gösteriyor.",
+  "hata": 0,
+  "sure": 6.12,
+  "uygun": false
+ },
+ "039": {
+  "yazi": "Sürü köpekleri üzerine yazılanlara göre çoğu saldırı daha orada önleniyor.",
+  "duyulan": "Aynı kaynak çoğu durumda saldırıların bu gözdağıyla önlendiğini yazıyor.",
+  "hata": 0,
+  "sure": 3.64,
+  "uygun": false
+ },
+ "040": {
+  "yazi": "Karşıdaki kurt ne kadar usta bir avcı?",
+  "duyulan": "Karşıdaki kurt ne kadar usta bir avcı?",
+  "hata": 0,
+  "sure": 2.1,
+  "uygun": true
+ },
+ "041": {
+  "yazi": "Kurt sürüsü genellikle bir aile: bir çift ve yavruları.",
+  "duyulan": "Kurt sürüsü dediğimiz şey genellikle bir aile.",
+  "hata": 0,
+  "sure": 2.32,
+  "uygun": false
+ },
+ "042": {
+  "yazi": "Türkiye'de bu aileler çoğu zaman üç ile beş kurttan oluşuyor.",
+  "duyulan": "Türkiye'deki kurtlar için bir derleme, sürülerin genellikle 3 ila 5 kurttan oluştuğunu yazıyor.",
+  "hata": 0,
+  "sure": 5.26,
+  "uygun": false
+ },
+ "043": {
+  "yazi": "Kurdun iri av denemelerinin çoğu başarısız bitiyor.",
+  "duyulan": "Wikipedia'ya göre, toynaklı hayvan avlarının çoğu başarısızlıkla bitiyor.",
+  "hata": 0,
+  "sure": 4.0,
+  "uygun": false
+ },
+ "044": {
+  "yazi": "Kurt, iri avların genellikle en zayıf olanını seçiyor.",
+  "duyulan": "Kurt iri avların genellikle en zayıf olanını seçiyor.",
+  "hata": 0,
+  "sure": 2.96,
+  "uygun": true
+ },
+ "045": {
+  "yazi": "Kurt kışın en çok ne yiyor?",
+  "duyulan": "Kurt kışın en çok ne yiyor?",
+  "hata": 0,
+  "sure": 1.86,
+  "uygun": true
+ },
+ "046": {
+  "yazi": "En çok yaban domuzu yemiş: bir bölgede kış yemeğinin yüzde yetmiş beşi.",
+  "duyulan": "en çok yaban domuzu yenmiş. Kış besininin bir bölgede %75'i, ötekinde %68'i.",
+  "hata": 0,
+  "sure": 6.64,
+  "uygun": false
+ },
+ "047": {
+  "yazi": "Evcil hayvan bu listede çok geride kalmış.",
+  "duyulan": "Evcil hayvan bu listede çok yeride kalmış.",
+  "hata": 1,
+  "sure": 2.44,
+  "uygun": true
+ },
+ "048": {
+  "yazi": "Dışkılarda köpek kalıntısı da çıkmış, ama payı yüzde üçü geçmemiş.",
+  "duyulan": "Ankara'daki dışkılarda köpek kalıntısı da çıkmış, payı iki bölgede de %3'ü geçmemiş.",
+  "hata": 0,
+  "sure": 5.28,
+  "uygun": false
+ },
+ "049": {
+  "yazi": "Demek ki kurt için köpek bazen av da olabiliyor.",
+  "duyulan": "Demek ki kurt için köpek bazen av da olabiliyor.",
+  "hata": 0,
+  "sure": 2.98,
+  "uygun": true
+ },
+ "050": {
+  "yazi": "Kurt bu ekibin karşısında ne yapıyor?",
+  "duyulan": "Kurt bu ekibin karşısında ne yapıyor?",
+  "hata": 0,
+  "sure": 2.18,
+  "uygun": true
+ },
+ "051": {
+  "yazi": "Araştırmacılara göre kurtlar, yaralanma riskine girmek yerine yaban hayvanını seçiyor olabilir.",
+  "duyulan": "Ankara'daki çalışmanın yazarlarına göre kurtlar, yaralanma ve ölme riskine girmek yerine yaban hayvanlarını tercih ediyor olabilir.",
+  "hata": 0,
+  "sure": 8.07,
+  "uygun": false,
+  "tek_basina": true
+ },
+ "052": {
+  "yazi": "Orada köpekler kurtları sık sık kovalıyor.",
+  "duyulan": "Orada köpekler kurtları sık sık kovalıyor.",
+  "hata": 0,
+  "sure": 2.51,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "053": {
+  "yazi": "Bu kovalamalarda genç kurtlar yaralanabilir, hatta ölebilir.",
+  "duyulan": "Yavru ve genç kurtlar bu karşılaşmalarda doğrudan yaralanabilir ya da ölebilir.",
+  "hata": 0,
+  "sure": 4.64,
+  "uygun": false
+ },
+ "054": {
+  "yazi": "Kurt için de bu bir hesap: kazancı küçük, riski büyük olabilir.",
+  "duyulan": "Kurt için de bu bir hesap, kazancı küçük, riski büyük olabilir.",
+  "hata": 0,
+  "sure": 3.68,
+  "uygun": true
+ },
+ "055": {
+  "yazi": "Kangalın en büyük silahı belki de dişi değil, orada olması.",
+  "duyulan": "Kangal'ın en büyük silahı belki de dişi değil, orada olması.",
+  "hata": 0,
+  "sure": 3.66,
+  "uygun": true
+ },
+ "056": {
+  "yazi": "Üçüncü yolun kapısı nasıl açılıyor?",
+  "duyulan": "Üçüncü yolun kapısı nasıl açılıyor?",
+  "hata": 0,
+  "sure": 2.17,
+  "uygun": true
+ },
+ "057": {
+  "yazi": "Üçüncü yol: sürüden geride kalan hayvan.",
+  "duyulan": "Üçüncü yol, sürüden geride kalan hayvan.",
+  "hata": 0,
+  "sure": 2.48,
+  "uygun": true
+ },
+ "058": {
+  "yazi": "Ankara'daki çobanların anlattığı tek zayıf nokta bu.",
+  "duyulan": "Ankara'daki çobanların anlattığı tek zayıf nokta bu.",
+  "hata": 0,
+  "sure": 2.82,
+  "uygun": true
+ },
+ "059": {
+  "yazi": "Çobanlara göre saldırılar, kayalık arazide geride kalan bazı koyun ve keçilere oluyor.",
+  "duyulan": "Saldırılar Sarıyer çevresinde, kayalık arazide geride kalan koyun ve keçilere oluyormuş.",
+  "hata": 1,
+  "sure": 5.06,
+  "uygun": false
+ },
+ "060": {
+  "yazi": "Şimdi üç gece canlandıralım.",
+  "duyulan": "Şimdi 3 gece düşünelim, bunlar ölçüm değil, bilinenlerden kurduğumuz canlandırmalar.",
+  "hata": 0,
+  "sure": 5.08,
+  "uygun": false
+ },
+ "061": {
+  "yazi": "Birinci gece: ağılda tek bir genç köpek var, henüz iki yaşında değil.",
+  "duyulan": "Birinci gece, ağılda tek bir genç köpek var. Henüz iki yaşında değil.",
+  "hata": 0,
+  "sure": 3.94,
+  "uygun": true
+ },
+ "062": {
+  "yazi": "Bu yaştaki köpek hâlâ gözetim istiyor.",
+  "duyulan": "Wikipedia'ya göre bu yaşa kadar köpeğin gözetim ve düzeltmeye ihtiyacı var.",
+  "hata": 0,
+  "sure": 3.92,
+  "uygun": false
+ },
+ "063": {
+  "yazi": "İkinci gece: birkaç köpek nöbette, kurt çifti uzaktan bakıyor.",
+  "duyulan": "İkinci gece, ağalın önünde birkaç köpek nöbet tutuyor ve kurt çifti uzaktan bakıyor.",
+  "hata": 1,
+  "sure": 4.84,
+  "uygun": false
+ },
+ "064": {
+  "yazi": "Kurdun önünde riskli bir hesap var.",
+  "duyulan": "kurdun önünde riskli bir hesap var.",
+  "hata": 0,
+  "sure": 1.8,
+  "uygun": true
+ },
+ "065": {
+  "yazi": "Üçüncü gece: kayalıkta bir kuzu geride kalmış, çoban fark etmemiş.",
+  "duyulan": "Üçüncü gece, kayalık arazide bir kuzu sürüden geride kalmış ve çoban onu fark etmemiş.",
+  "hata": 0,
+  "sure": 5.28,
+  "uygun": false
+ },
+ "066": {
+  "yazi": "Ankara'daki çobanlara göre saldırılar tam böyle anlarda oluyor.",
+  "duyulan": "Ankara'daki çobanlara göre saldırılar tam böyle anlarda oluyor.",
+  "hata": 0,
+  "sure": 3.42,
+  "uygun": true
+ },
+ "067": {
+  "yazi": "Sürü bir aradayken koruma güçlü; kopan hayvan açık kapı.",
+  "duyulan": "Koruma sürü bir arada ve çoban yanındayken güçlü. Kopan hayvan açık kapı.",
+  "hata": 0,
+  "sure": 4.34,
+  "uygun": false
+ },
+ "068": {
+  "yazi": "Haritada kapanmayan tek ok bu.",
+  "duyulan": "Haritada kapanmayan tek ok bu, kurt içinde en az riskli yol olabilir.",
+  "hata": 0,
+  "sure": 4.4,
+  "uygun": false
+ },
+ "069": {
+  "yazi": "Köpeklerin işe yaradığını bilim ne kadar kanıtlıyor?",
+  "duyulan": "Köpeklerin işe yaradığını bilim ne kadar kanıtlıyor?",
+  "hata": 0,
+  "sure": 2.88,
+  "uygun": true
+ },
+ "070": {
+  "yazi": "Eski sonuçlara göre çoban köpekleri sürü kaybını yüzde altmış ile yetmiş azaltmış.",
+  "duyulan": "Eski bir sonuca göre çoban köpekleri sürü kaybını %60 ile %70 azaltıyor.",
+  "hata": 0,
+  "sure": 5.62,
+  "uygun": false,
+  "tek_basina": true
+ },
+ "071": {
+  "yazi": "Ama Türkiye için böyle bir oran yok.",
+  "duyulan": "Ama Türkiye için böyle bir oran yok.",
+  "hata": 0,
+  "sure": 2.05,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "072": {
+  "yazi": "Bir derleme yalnızca beş uygun çalışma bulmuş; dördü köpekli yerde daha az koyun kaybına işaret ediyor.",
+  "duyulan": "Geniş bir derlemede beş uygun çalışmanın dördü, köpek olan yerde koyun kaybının daha düşük olabileceğine işaret ediyor.",
+  "hata": 0,
+  "sure": 7.6,
+  "uygun": false,
+  "tek_basina": true
+ },
+ "073": {
+  "yazi": "Yani kanıt var, ama sınırlı.",
+  "duyulan": "Yani kanıt var ama sınırlı.",
+  "hata": 0,
+  "sure": 2.22,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "074": {
+  "yazi": "Afrika'da ne oluyor?",
+  "duyulan": "Afrika'da ne oluyor?",
+  "hata": 0,
+  "sure": 1.06,
+  "uygun": true
+ },
+ "075": {
+  "yazi": "Namibya'da çiftçilere çitaya karşı kangal köpekleri veriliyor.",
+  "duyulan": "Wikipedia'ya göre ÇİTA Koruma Vakfı uzun yıllardır Namibiyadaki çiftçilere kangal köpekleri veriyor.",
+  "hata": 1,
+  "sure": 5.54,
+  "uygun": false
+ },
+ "076": {
+  "yazi": "Bir habere göre köpek alan çiftliklerin çoğunda kayıplar belirgin biçimde azalmış.",
+  "duyulan": "Wikipedia, köpek verilen çiftliklerde hayvan kayıplarının belirgin biçimde azaldığını yazıyor ama bu bilgiyi bir gazete haberine dayandırıyor.",
+  "hata": 0,
+  "sure": 7.72,
+  "uygun": false
+ },
+ "077": {
+  "yazi": "Amaç çitayı yenmek değil, çiftçinin onu öldürmesini önlemek.",
+  "duyulan": "Bize göre amaç çıtayı köpekle yenmek değil, çiftçinin yırtıcıyı öldürme ihtiyacını azaltmak.",
+  "hata": 1,
+  "sure": 5.52,
+  "uygun": false
+ },
+ "078": {
+  "yazi": "Tek kurtla tek kangalı karşılaştıran bir ölçüm bulamadık.",
+  "duyulan": "tek kurtla tek kangalı karşılaştıran bir ölçümde bulamadık.",
+  "hata": 0,
+  "sure": 3.22,
+  "uygun": false
+ },
+ "079": {
+  "yazi": "O yüzden 'kangal kurdu yener' sözü bilimsel değil, bir köy cümlesi.",
+  "duyulan": "O yüzden Kangal kurdu Yener sözü bilimsel değil, bir köy cümlesi.",
+  "hata": 0,
+  "sure": 4.14,
+  "uygun": true
+ },
+ "080": {
+  "yazi": "Ama köy cümlesi boş da değil; içinde uzun bir çobanlık deneyimi var.",
+  "duyulan": "Ama köy cümlesi boş da değil, içinde uzun bir çobanlık deneyimi var.",
+  "hata": 0,
+  "sure": 4.04,
+  "uygun": true
+ },
+ "081": {
+  "yazi": "Peki gerçekten karşılaşırlarsa ne olur?",
+  "duyulan": "Peki bilim bunları söylüyorsa, gerçekten karşılaşırlarsa ne olur?",
+  "hata": 0,
+  "sure": 3.58,
+  "uygun": false
+ },
+ "082": {
+  "yazi": "Bildiğimiz şu: kurt köpeği bazen öldürebiliyor.",
+  "duyulan": "Bildiğimiz şu, kurt köpeği bazen öldürebiliyor.",
+  "hata": 0,
+  "sure": 3.04,
+  "uygun": true
+ },
+ "083": {
+  "yazi": "Sürü köpeklerinin yırtıcıyla ölümüne çarpıştığı da biliniyor.",
+  "duyulan": "Wikipedia'ya göre sürü köpeklerinin yırtıcılarla ölümüne çarpıştığı da biliniyor.",
+  "hata": 0,
+  "sure": 4.1,
+  "uygun": false
+ },
+ "084": {
+  "yazi": "Ama tuzak ve zehrin tersine, köpekler yırtıcıyı nadiren öldürüyor.",
+  "duyulan": "Ama aynı kaynak, tuzak ve zehrin tersine köpeklerin yırtıcıyı nadiren öldürdüğünü yazıyor.",
+  "hata": 0,
+  "sure": 5.22,
+  "uygun": false
+ },
+ "085": {
+  "yazi": "Sayılar da sonucu etkiliyor.",
+  "duyulan": "Sayılar da sonucu etkiliyor.",
+  "hata": 0,
+  "sure": 1.3,
+  "uygun": true
+ },
+ "086": {
+  "yazi": "İnsanların kurdu çok avladığı yerlerde kurtlar genellikle çift ya da küçük sürüyle yaşıyor.",
+  "duyulan": "İnsan baskısı olan yerlerde kurtlar genellikle çift ya da küçük sürü halinde yaşıyor.",
+  "hata": 0,
+  "sure": 4.66,
+  "uygun": false
+ },
+ "087": {
+  "yazi": "Büyük köpek gruplarının karşısında dezavantajlı kalıyorlar.",
+  "duyulan": "büyük köpek gruplarının karşısında dezavantajlı kalıyorlar.",
+  "hata": 0,
+  "sure": 3.12,
+  "uygun": true
+ },
+ "088": {
+  "yazi": "Peki kangal çobanın dostuysa kurt düşman mı?",
+  "duyulan": "Peki Kangal Çoban'ın dostuysa Kurt düşman mı?",
+  "hata": 0,
+  "sure": 3.22,
+  "uygun": true
+ },
+ "089": {
+  "yazi": "Çoban için kayıp gerçek.",
+  "duyulan": "Çoban İçin Kayıp Gerçek",
+  "hata": 0,
+  "sure": 1.4,
+  "uygun": true
+ },
+ "090": {
+  "yazi": "Kurt da doğanın dışında bırakılacak bir hayvan değil.",
+  "duyulan": "Kurt da doğanın dışında bırakılacak bir hayvan değil.",
+  "hata": 0,
+  "sure": 2.66,
+  "uygun": true
+ },
+ "091": {
+  "yazi": "Bir derlemeye göre kurt bir şemsiye tür: onu korumak, çevresindeki doğayı da korumak demek.",
+  "duyulan": "Bir derlemeye göre kurt, şemsiye tür. Onu korumak, onunla yaşayan doğayı korumak demek.",
+  "hata": 0,
+  "sure": 5.74,
+  "uygun": false
+ },
+ "092": {
+  "yazi": "Kurdun Anadolu'nun batısından silindiği biliniyordu.",
+  "duyulan": "kurdun Anadolu'nun batısından silindiği biliniyordu.",
+  "hata": 0,
+  "sure": 2.74,
+  "uygun": true
+ },
+ "093": {
+  "yazi": "Araştırmacılara göre Yamanlar'daki kurtlar, batıya geri dönüşte önemli olabilir.",
+  "duyulan": "Araştırmacılar, yamanlarda kaydedilen kurtların Batı Anadolu'ya yeniden yerleşmesinde önemli olabileceğini yazıyor.",
+  "hata": 0,
+  "sure": 6.04,
+  "uygun": false
+ },
+ "094": {
+  "yazi": "Çözüm belki de kurdu yok etmek değil; çobanı da kurdu da hesaba katmak.",
+  "duyulan": "Bize göre çözüm kurdu ortadan kaldırmak değil, çobanı da kurdu da hesaba katmak.",
+  "hata": 0,
+  "sure": 4.86,
+  "uygun": false
+ },
+ "095": {
+  "yazi": "Başa dönelim: gece yarısı, çitin kenarında kim kazanır?",
+  "duyulan": "Başa dönelim, gece yarısı Çit'in kenarında kim kazanır?",
+  "hata": 0,
+  "sure": 3.52,
+  "uygun": true
+ },
+ "096": {
+  "yazi": "Çoğu zaman saldırı gözdağıyla önleniyor; yani bazen kimse dövüşmeden kazanıyor.",
+  "duyulan": "Wikipedia'ya göre çoğu durumda saldırı köpeğin gözdağıyla önleniyor. Yani bazen kimse dövüşmeden kazanıyor.",
+  "hata": 0,
+  "sure": 6.6,
+  "uygun": false
+ },
+ "097": {
+  "yazi": "Dövüşe varırsa da güç tek etken değil; sayı, hazırlık ve çoban da sonucu etkileyebilir.",
+  "duyulan": "Dövüşe varırsa da sonucu etkileyen şeylerden biri güç, sayı, hazırlık, çoban ve yaban avda hesaba giriyor.",
+  "hata": 0,
+  "sure": 7.09,
+  "uygun": false
+ },
+ "098": {
+  "yazi": "Kangal bir dövüşçü değil, bir bekçi.",
+  "duyulan": "Kangal bir dövüşçü değil, bir bekçi.",
+  "hata": 0,
+  "sure": 1.94,
+  "uygun": true
+ },
+ "099": {
+  "yazi": "Kangal yenilmez değil, kurt da bir canavar değil.",
+  "duyulan": "Kangal yenilmez değil, kurt da bir canavar değil.",
+  "hata": 0,
+  "sure": 2.76,
+  "uygun": true
+ },
+ "100": {
+  "yazi": "Senin oralarda kangala ve kurda ne derler? Yorumlara yaz.",
+  "duyulan": "Sen sürü köpeğiyle kurt karşılaşmasını çobanlardan dinledin mi? Senin oralarda kangala ve kurda ne derler? Yorumlara yaz.",
+  "hata": 0,
+  "sure": 6.8,
+  "uygun": false
+ },
+ "101": {
+  "yazi": "Sıradaki komşu bahçende: gördüğün yılan zehirli mi, uzaktan nasıl anlarsın?",
+  "duyulan": "Sıradaki komşu bahçende gördüğün yılan zehirli mi? Uzaktan nasıl anlarsın?",
+  "hata": 0,
+  "sure": 5.57,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "102": {
+  "yazi": "Komşunu tanı.",
+  "duyulan": "Komşunu tanı.",
+  "hata": 0,
+  "sure": 0.76,
+  "uygun": true
+ }
 }

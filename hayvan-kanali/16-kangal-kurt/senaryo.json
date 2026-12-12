@@ -20,7 +20,6 @@
     "çivili tasma ne işe yarar",
     "çoban köpeği kurt",
     "kurt sürüye saldırır mı",
-    "kangal kurda karşı nasıl davranır",
     "kurt Türkiye'de korunuyor mu",
     "kurt ve çoban köpeği",
     "sürü köpeği",
@@ -297,7 +296,7 @@
           "yazi": "Üç yolu deneyeceğiz; birinin kapısı açık kalıyor."
         },
         {
-          "yazi": "Ankara'da kurdun kış yemeğine bakıldı: evcil hayvanın payı yüzde on ikiyi geçmedi."
+          "yazi": "Ankara Nallıhan'da kurdun kış yemeğine bakıldı: evcil hayvanın payı yüzde on ikiyi geçmedi."
         },
         {
           "yazi": "Anadolu'da sürüler çoğu zaman kangal ve akbaş gibi köpeklerle korunuyor."
@@ -320,13 +319,13 @@
           "yazi": "Onu seçilen bir köpek yapan şey kurtla dövüşmesi mi?"
         },
         {
-          "yazi": "Bir Türk makalesine göre cevap hayır."
+          "yazi": "Bir Türk makalesi tercih nedenlerini sayıyor; kurtla dövüşmek aralarında yok."
         },
         {
-          "yazi": "Koruma güdüsü güçlü, ama zarar verme eğilimi düşük."
+          "yazi": "Tercih nedeni: güçlü koruma güdüsü, cesaret ve düşük zarar verme özelliği."
         },
         {
-          "yazi": "İlk cevap: kangal bir dövüşçü değil, bir bekçi olarak seçilmiş."
+          "yazi": "İlk cevap: kangal büyük ihtimalle dövüşçü değil, bekçi olarak seçilmiş."
         },
         {
           "yazi": "Sıradaki komşuyu kaçırmamak için abone ol."
@@ -349,16 +348,16 @@
           "yazi": "Birinci yol: gece ağıl."
         },
         {
-          "yazi": "Ankara'daki çobanlara göre gece ağıl başında saldırı neredeyse hiç yaşanmıyor."
+          "yazi": "Nallıhan'daki çobanlara göre gece ağıl başında saldırı neredeyse hiç yaşanmıyor."
         },
         {
-          "yazi": "Sarıyar çevresinde bir sürüye iki ile altı köpek düşüyor."
+          "yazi": "Sarıyar çevresinde sürünün büyüklüğüne göre iki ile altı köpek düşüyor."
         },
         {
           "yazi": "Yanlarında genellikle bir çoban da var."
         },
         {
-          "yazi": "Yani sürüyü tek bir kangal değil, bir ekip bekliyor."
+          "yazi": "Yani gece sürüyü tek bir kangal değil, köpekler ve çoban bekliyor."
         },
         {
           "yazi": "Boynundaki çivili tasma süs mü?"
@@ -367,7 +366,7 @@
           "yazi": "Hayır; ona kurt tasması da deniyor."
         },
         {
-          "yazi": "İşi, başka bir hayvanın köpeğin boynunu ısırmasını önlemek."
+          "yazi": "Geleneksel olarak işi, köpeğin boynunu ısırılmaktan korumak."
         },
         {
           "yazi": "Neden boyun?",
@@ -377,7 +376,7 @@
           "yazi": "Kurtlar iri avlarda boğaza, başa ve buruna yöneliyor."
         },
         {
-          "yazi": "Tasma tam o noktayı kapatmaya çalışıyor."
+          "yazi": "Tasma muhtemelen tam o noktayı korumaya çalışıyor."
         },
         {
           "yazi": "Tasma bir zırh değil; köpeğin de risk altında olduğunun işareti."
@@ -386,16 +385,16 @@
           "yazi": "Peki kangal ne kadar iri?"
         },
         {
-          "yazi": "Erkek bir kangal elli ile altmış kilo geliyor."
+          "yazi": "Irk tarifine göre erkek bir kangal elli ile altmış kilo geliyor."
         },
         {
-          "yazi": "Kurt da küçük değil: köpekgillerin en büyük yabani üyesi."
+          "yazi": "Kurt da küçük değil: köpekgillerin yaşayan en büyük yabani üyesi."
         },
         {
-          "yazi": "Çobanlara göre birinci yol kapalı: ağılın çevresi köpek ve çobanla dolu."
+          "yazi": "Çobanlara göre birinci yol kapalı görünüyor: ağılın çevresi köpek ve çobanla dolu."
         },
         {
-          "yazi": "Kurtlar çoğunlukla hayvanlar otlarken saldırıyor."
+          "yazi": "Kurtlar çoğunlukla hayvanlar otlarken saldırıyor; ara sıra çitli ağıla da giriyor."
         },
         {
           "yazi": "Kurt ağıldan geçemezse nereye yönelir?"
@@ -409,7 +408,7 @@
           "yazi": "İkinci yol: açık mera."
         },
         {
-          "yazi": "Sürüler geceyi çoğu zaman açık merada geçiriyor."
+          "yazi": "Meraya dayalı yetiştiricilikte sürüler geceyi çoğu zaman açık merada geçiriyor."
         },
         {
           "yazi": "Açık merada nöbet tutan köpek ne yapıyor?"
@@ -418,7 +417,7 @@
           "yazi": "Sürü köpeği önce havlar, gözdağı verir."
         },
         {
-          "yazi": "Çoğu saldırı daha orada önleniyor."
+          "yazi": "Sürü köpekleri üzerine yazılanlara göre çoğu saldırı daha orada önleniyor."
         },
         {
           "yazi": "Karşıdaki kurt ne kadar usta bir avcı?"
@@ -483,10 +482,10 @@
           "yazi": "Ankara'daki çobanların anlattığı tek zayıf nokta bu."
         },
         {
-          "yazi": "Saldırılar kayalık arazide, sürüden geride kalan koyun ve keçilere oluyor."
+          "yazi": "Çobanlara göre saldırılar, kayalık arazide geride kalan bazı koyun ve keçilere oluyor."
         },
         {
-          "yazi": "Şimdi üç gece düşünelim."
+          "yazi": "Şimdi üç gece canlandıralım."
         },
         {
           "yazi": "Birinci gece: ağılda tek bir genç köpek var, henüz iki yaşında değil."
@@ -521,13 +520,13 @@
           "yazi": "Köpeklerin işe yaradığını bilim ne kadar kanıtlıyor?"
         },
         {
-          "yazi": "Eski bir sonuca göre çoban köpekleri kaybı yüzde altmış ile yetmiş azaltıyor."
+          "yazi": "Eski sonuçlara göre çoban köpekleri sürü kaybını yüzde altmış ile yetmiş azaltmış."
         },
         {
           "yazi": "Ama Türkiye için böyle bir oran yok."
         },
         {
-          "yazi": "Geniş bir derlemede beş çalışmanın dördü, köpekli yerde kaybın daha düşük olabileceğini gösteriyor."
+          "yazi": "Bir derleme yalnızca beş uygun çalışma bulmuş; dördü köpekli yerde daha az koyun kaybına işaret ediyor."
         },
         {
           "yazi": "Yani kanıt var, ama sınırlı."
@@ -539,7 +538,7 @@
           "yazi": "Namibya'da çiftçilere çitaya karşı kangal köpekleri veriliyor."
         },
         {
-          "yazi": "Haberlere göre bu çiftliklerde kayıplar belirgin biçimde azalmış."
+          "yazi": "Bir habere göre köpek alan çiftliklerin çoğunda kayıplar belirgin biçimde azalmış."
         },
         {
           "yazi": "Amaç çitayı yenmek değil, çiftçinin onu öldürmesini önlemek."
@@ -568,13 +567,13 @@
           "yazi": "Sürü köpeklerinin yırtıcıyla ölümüne çarpıştığı da biliniyor."
         },
         {
-          "yazi": "Ama köpekler yırtıcıyı nadiren öldürüyor."
+          "yazi": "Ama tuzak ve zehrin tersine, köpekler yırtıcıyı nadiren öldürüyor."
         },
         {
           "yazi": "Sayılar da sonucu etkiliyor."
         },
         {
-          "yazi": "İnsan olan yerlerde kurtlar genellikle çift ya da küçük sürüyle geziyor."
+          "yazi": "İnsanların kurdu çok avladığı yerlerde kurtlar genellikle çift ya da küçük sürüyle yaşıyor."
         },
         {
           "yazi": "Büyük köpek gruplarının karşısında dezavantajlı kalıyorlar."
@@ -594,7 +593,7 @@
           "yazi": "Kurt da doğanın dışında bırakılacak bir hayvan değil."
         },
         {
-          "yazi": "Kurt bir şemsiye tür: onu korumak, çevresindeki doğayı da korumak demek."
+          "yazi": "Bir derlemeye göre kurt bir şemsiye tür: onu korumak, çevresindeki doğayı da korumak demek."
         },
         {
           "yazi": "Kurdun Anadolu'nun batısından silindiği biliniyordu."
@@ -603,16 +602,16 @@
           "yazi": "Araştırmacılara göre Yamanlar'daki kurtlar, batıya geri dönüşte önemli olabilir."
         },
         {
-          "yazi": "Çözüm kurdu yok etmek değil; çobanı da kurdu da hesaba katmak."
+          "yazi": "Çözüm belki de kurdu yok etmek değil; çobanı da kurdu da hesaba katmak."
         },
         {
           "yazi": "Başa dönelim: gece yarısı, çitin kenarında kim kazanır?"
         },
         {
-          "yazi": "Çoğu zaman saldırı gözdağıyla önleniyor; yani kimse dövüşmeden kazanıyor."
+          "yazi": "Çoğu zaman saldırı gözdağıyla önleniyor; yani bazen kimse dövüşmeden kazanıyor."
         },
         {
-          "yazi": "Dövüşe varırsa da tek başına güç belirlemiyor; sayı, hazırlık ve çoban da belirliyor."
+          "yazi": "Dövüşe varırsa da güç tek etken değil; sayı, hazırlık ve çoban da sonucu etkileyebilir."
         }
       ]
     },
