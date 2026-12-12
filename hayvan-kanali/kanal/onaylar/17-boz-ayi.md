@@ -77,3 +77,5 @@
 - Yürüyüşçü görüntüsü: Commons adayları görüntü ajanına verildi (Commons 429, bekleniyor).
 
 - 12.12.2026 23:32 — Kanca v3 (ses 15 ve 18): dogal_akis (sahne kaydı kesilmeden), tek seferde seslendirme, NPS yürüyüşçü açılışı. son_kontrol 14/14, 0/110. Kanal sahibine gönderildi; ses seçimi bekleniyor. Görüntü ajanı: NPS grizzly ve kovan parçaları footage/ içinde (cümle 12,13,16,20,22,23).
+
+- 13.12.2026 01:10 — Tam seslendirme (Algenib/18): 213/220 uygun. Okunuş için metin düzeltmesi (anlam aynı): 031 beslenmeyi, 033 "Ona dokunan ayı, düşük gerilimle uyarılıyor.", 122 virgül, 196 olduğunu, 216 "Sen hiç boz ayı gördün mü?" (yorum_sorusu da), 035 sonuna "ama yetiyor mu?" (soru boşluğu uyarısı). metin_kontrol 0/0. Bölüm 1, 4, 7 yeniden seslendiriliyor.
