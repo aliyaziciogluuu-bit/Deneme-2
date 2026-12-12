@@ -43,3 +43,4 @@
 - 30 Kasım: teslim/5-halk-inanisi Drive klasörü 1fp4oJZF8eNOoTBD1qqdP699vpfK3VRfc (22 dosya, red yok).
 - 30 Kasım: teslim/5-halk-inanisi güncel hâli (karga/kırlangıçta Samsun ifadesi çeşitlendirildi) Drive '5-halk-inanisi-v2' 14aHUTsXjbjGQPnl413eF3Ofa6pTzbLD_ (22 dosya, red yok). Eski '5-halk-inanisi' klasörü KULLANILMAZ.
 - 30 Kasım: teslim/6-kedi-kopek Drive klasörü 1ycdcNOiF1lRB7UX2KEHI2HSrNCfqEoL0 (27 dosya, red yok).
+- 12.12.2026 08:56: teslim/16-kangal-kurt Drive klasörü 1pPpU0m7DJK_Zy6yYTDvUq0uozadTP8UI (115 dosya: video 108 parça, 3 kapak, altyazı, yükleme metni, BIRLESTIR.ps1, YUKLEME_LISTESI.txt; red yok).
