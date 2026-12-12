@@ -721,7 +721,8 @@ def kapak(sahne: Sahne, yol: pathlib.Path, k=None):
     golge = np.zeros((720, 1280, 4), dtype=np.uint8)
     golge[..., 3] = (np.clip(1 - uzaklik / 820, 0, 1) ** 0.9 * 200).astype(np.uint8)
     golge = Image.fromarray(golge, "RGBA")
-    kare.paste(golge, (0, 0), golge)
+    if k.get("golge", True):  # 12 Ara: yazı üstteki siyah banttaysa hayvanı karartma
+        kare.paste(golge, (0, 0), golge)
     ciz = ImageDraw.Draw(kare)
     buyuk = ImageFont.truetype(YAZI_KALIN, 150)
     while max(buyuk.getlength(s) for s in k["buyuk"]) > k.get("genislik", 580) and buyuk.size > 80:

@@ -84,3 +84,5 @@
 ## 12.12.2026 04:48 – Son kontrol GEÇTİ (15/15)
 - video.mp4 12:48 (767,6 sn), 1920x1080 30 fps, -15,7 LUFS; 182/182 cümle birebir; açıklama 4879 karakter; 9 bölüm.
 - Sırada: kalite kontrol + metin editörü (paralel).
+
+- 12.12.2026 04:52 — Kapak yazısı kurdun yüzünden alındı: üstteki siyah banda taşındı (y=118, gölge kapalı). kapak, kapak_B, kapak_C gözle kontrol edildi; yüz çakışması yok.

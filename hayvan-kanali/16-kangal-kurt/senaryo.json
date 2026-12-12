@@ -38,8 +38,10 @@
     ],
     "kucuk": "Çivili tasmanın sırrı",
     "konum": "sol",
-    "genislik": 440,
-    "gorsel_notu": "Kanal sahibi kararı 11.12 23:46: ana kapak kapak_vahsi_A3 (siyah fon, solda eğilmiş hırlayan kurt, sağda çivili tasmalı kangal, ağızlar açık, salya beyaz/şeffaf; kan yok, temas yok). Test ve karşılaştır alternatifi: kapak_yuzyuze_1. Aynı görüntü 0:00 klibinde (kapak_k) gerçekten var."
+    "genislik": 1100,
+    "gorsel_notu": "Kanal sahibi kararı 11.12 23:46: ana kapak kapak_vahsi_A3 (siyah fon, solda eğilmiş hırlayan kurt, sağda çivili tasmalı kangal, ağızlar açık, salya beyaz/şeffaf; kan yok, temas yok). Test ve karşılaştır alternatifi: kapak_yuzyuze_1. Aynı görüntü 0:00 klibinde (kapak_k) gerçekten var.",
+    "y": 118,
+    "golge": false
   },
   "ambiyans": {
     "dosya": "../sesler/gece_cirit.ogg",
