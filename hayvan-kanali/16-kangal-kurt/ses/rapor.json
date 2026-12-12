@@ -574,7 +574,7 @@
   "uygun": false
  },
  "076": {
-  "yazi": "Eskiden çiftliğe yaklaşan çita genellikle öldürülürdü.",
+  "yazi": "Eskiden çiftliğe yaklaşan çita çoğu zaman izlenip öldürülürmüş.",
   "duyulan": "",
   "hata": 9,
   "sure": 3.3,
@@ -595,14 +595,14 @@
   "uygun": false
  },
  "079": {
-  "yazi": "Bugüne kadar yaklaşık üç yüz köpek verilmiş.",
+  "yazi": "Başlangıçtan beri yüzlerce köpek verilmiş.",
   "duyulan": "",
   "hata": 9,
   "sure": 3.3,
   "uygun": false
  },
  "080": {
-  "yazi": "Hesaplara göre çiftçi başına çita ölümü yılda on dokuzdan iki virgül dörde indi.",
+  "yazi": "Hesaplara göre çiftçilerin öldürdüğü çita sayısı belirgin düştü.",
   "duyulan": "",
   "hata": 9,
   "sure": 3.3,
@@ -623,14 +623,14 @@
   "uygun": false
  },
  "083": {
-  "yazi": "Yani köpeğin işi çitayı yenmek değil; çiftçinin öldürme nedenini azaltmak.",
+  "yazi": "Görünen o ki köpek çitayı yenmiyor, öldürme nedenini azaltıyor.",
   "duyulan": "",
   "hata": 9,
   "sure": 3.3,
   "uygun": false
  },
  "084": {
-  "yazi": "Kim kazandığı belli değil, ama kangal bekçi olarak işe yarıyor.",
+  "yazi": "Kim kazandığı belli değil; kangal bekçi olarak işe yarıyor görünüyor.",
   "duyulan": "",
   "hata": 9,
   "sure": 3.3,
@@ -741,7 +741,7 @@
   "tek_basina": true
  },
  "099": {
-  "yazi": "Batıda kurt yok sanılıyordu.",
+  "yazi": "Anadolu'nun batısında kurt kalmadığı sanılıyordu.",
   "duyulan": "",
   "hata": 9,
   "sure": 3.3,
@@ -776,7 +776,7 @@
   "uygun": false
  },
  "104": {
-  "yazi": "Üstelik batıdaki kurtların genetiği hakkında bilgi bile yok.",
+  "yazi": "Makaleye göre batı Anadolu kurtlarının genetik bilgisi yok.",
   "duyulan": "",
   "hata": 9,
   "sure": 3.3,
@@ -790,7 +790,7 @@
   "uygun": false
  },
  "106": {
-  "yazi": "Ama iki kurt küçük bir sayı; yazarlar kapsamlı çalışma öneriyor.",
+  "yazi": "Ama iki kurt küçük bir sayı; makale kapsamlı çalışma öneriyor.",
   "duyulan": "",
   "hata": 9,
   "sure": 3.3,
