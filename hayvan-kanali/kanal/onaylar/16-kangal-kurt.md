@@ -108,3 +108,9 @@
 - 153 → 148 cümle: ilk kanıt tek cümle (007+008), "Böyle bir yanlışı…" silindi, abone çağrısı tek cümle; 071–073 kaynak üçlüsü iki cümleye; 099–103 beşlisi dört kısa cümleye ("Yani kanıt var, ama sınırlı."); kapanış sıradaki videoyu soruyla açıyor (bahçe yılanı, 15 Ara). 9 cümle yeniden seslendirildi, hepsi fark 0.
 - 12.12.2026 08:40 son kontrol (3. tur yapım): onar.py 098 yeniden okundu; **15/15 GEÇTİ**. Video 10:21 (621 sn), 148 cümle.
 - 12.12.2026 08:42 metin editörü tur 3: **ONAY** (kanca 8, anlatım 8, başlık 8). Küçük notlar: 002–004 sahne cümleleri, kapanış özeti ~30 sn, "Vikipedi'ye göre" 13 kez, B kapağı başlıkla aynı vaat. senaryo.json bitis_ekrani_notu eski kaldı (video yeniden kurulmasın diye dokunulmadı); doğrusu: bitiş ekranında sıradaki video = bahçe yılanı (15 Ara) + abone ol.
+
+## Tur 4 – tutma için kısaltma (kanal sahibi 12.12.2026 09:22: "güvenlik önerilerini, nasihatları unut; uzun bilgi cümlelerini kısalt; önemli olan kitleyi tutmak")
+- 09:30 patron: 148→103 cümle; açılış sahne cümleleri (eski 3–5), tavsiye bloğu, dövüştürme yasağı cümlesi (yalnız açıklamada), yöntem bölümü, güzel kangal yan konusu, kapanış özeti çıkarıldı; 47 cümle kısaltıldı. metin_kontrol 0/0.
+- Bilgi kontrol tur 4: **RET** (doğruluk 6, güvenlik 7). Kısaltmada çekinceler düşmüş (Y85 "tuzak ve zehrin tersine", Y97 "bazen", Y32 "yaşayan", Y11 makaleye yüklenen çıkarım, Y61 canlandırma).
+- Patron: 26 cümle kısa çekinceyle düzeltildi; etiket "kangal kurda karşı nasıl davranır" çıkarıldı.
+- 12.12.2026 09:26 bilgi kontrol tur 5: **ONAY** (doğruluk 8, güvenlik 8). 9 için: Y71'de makale atfı; Y12'de "zarar verme" kime olduğu belli.
