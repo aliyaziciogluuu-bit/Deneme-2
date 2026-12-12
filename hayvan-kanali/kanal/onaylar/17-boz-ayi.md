@@ -35,3 +35,5 @@
 12.12.2026 21:28 Kanal sahibi: "kapak da aynı tarz" + "bilgi kartları daha özenli, rakibi incele". Rakip kare sayfası (Kongo videosu) incelendi: rakam gerçek görüntü üstünde, simgeli yol kartı, dar kalın yazı. Yeni araçlar: grafik_kart2.py (yol_ikon, mevsim, ust_rakam), kapak2.py (Anton kırmızı + SEN oku), fontlar/Anton-TR.ttf (OFL). Kapak görseli nano-banana-pro 2 adet ≈0,30 $. 3 kapak + kart örneği kanal sahibine gönderildi.
 
 12.12.2026 21:31 Kanal sahibi: "KAÇ MI ne demek" (anlaşılmadı). Kapak yazısı değişti: A/C "KAÇMALI MISIN?" (başlıkla aynı), B "KAÇ MI, DUR MU?". Ders: kapak yazısı tek başına okununca anlamlı tam soru olmalı; kısaltma için anlam feda edilmez.
+
+12.12.2026 21:32 Kanal sahibi kapak **A**yı seçti (koşan ayı + KAÇMALI MISIN? + SEN oku) → kapak.jpg. B/C yedek (Test ve karşılaştır için).

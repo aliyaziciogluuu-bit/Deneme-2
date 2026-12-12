@@ -1215,9 +1215,10 @@
   },
   "kapak_v2": {
     "yontem": "kapak2.py (FAUNABLINK tarzı: siyah fon YZ görseli nano-banana-pro + Anton kırmızı yazı + SEN oku)",
-    "A": "kapak_A.jpg (koşan ayı, SEN oku)",
-    "B": "kapak_B.jpg (koşan ayı, yalnız yazı)",
-    "C": "kapak_C.jpg (ayağa kalkmış ayı, SEN oku)",
-    "not": "Kan/temas yok. Kapak vaadi: ayıyla karşılaşma anı (video 0:00–0:20 ve 'kaçmalı mısın' bölümü). YZ kullanımı 'değiştirilmiş içerik' bildirimiyle."
+    "A": "kapak_A.jpg (koşan ayı, KAÇMALI MISIN?, SEN oku)",
+    "B": "kapak_B.jpg (KAÇ MI, DUR MU?)",
+    "C": "kapak_C.jpg (ayakta ayı, KAÇMALI MISIN?)",
+    "not": "Kan/temas yok. Kapak vaadi: ayıyla karşılaşma anı (video 0:00–0:20 ve 'kaçmalı mısın' bölümü). YZ kullanımı 'değiştirilmiş içerik' bildirimiyle.",
+    "secilen": "A (kanal sahibi 12.12.2026) → kapak.jpg; yazı KAÇMALI MISIN? + SEN oku"
   }
 }
