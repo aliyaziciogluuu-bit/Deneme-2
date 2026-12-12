@@ -466,7 +466,7 @@ SERBEST = {}
 SERBEST_SABIT = {}
 if SAHNE in ("s1", "s1y"):   # ilk kare: buz tıkacı üstte, çatlaktan su fışkırır
     ortam(); boru_kur(catlak=True)
-    buz_kur(ZB, ZU + 0.02); kristaller(ZB, ZU)
+    buz_kur(ZB, ZU - 0.01); kristaller(ZB, ZU)
     su_kur(ZA, ZB)
     fiskirma("fis", (BR * 0.75, BY - 0.01, ZC), (0.75, -0.6, 0.3), 26, 0.45)
     kesit_kutu()
@@ -475,7 +475,7 @@ if SAHNE in ("s1", "s1y"):   # ilk kare: buz tıkacı üstte, çatlaktan su fı�
 elif SAHNE == "s2":   # su donar, buz genleşerek büyür
     ortam(); boru_kur()
     from mathutils import Matrix
-    b = buz_kur(ZB, ZU + 0.02); su_kur(ZA, ZB); s_ = su_kur(ZB, ZU + 0.02)
+    b = buz_kur(ZB, ZU - 0.01); su_kur(ZA, ZB); s_ = su_kur(ZB, ZU + 0.02)
     h_ = ZU + 0.02 - ZB
     b.data.transform(Matrix.Translation((0, 0, -h_ / 2))); b.location.z += h_ / 2      # kök üstte
     s_.data.transform(Matrix.Translation((0, 0, h_ / 2))); s_.location.z -= h_ / 2     # kök altta
@@ -489,7 +489,7 @@ elif SAHNE == "s2":   # su donar, buz genleşerek büyür
     k, hd = kamera((0.32, -0.95, 1.2), (0.0, BY, 1.05), 34, 6.0); yorunge(k, hd, 10, 0.1)
 elif SAHNE == "s3":   # buz tıkacı ile kapalı musluk arasında sıkışan su, basınç artar
     ortam(); boru_kur()
-    buz_kur(ZB, ZU + 0.02); kristaller(ZB, ZU, 25); su_kur(ZA, ZB)
+    buz_kur(ZB, ZU - 0.01); kristaller(ZB, ZU, 25); su_kur(ZA, ZB)
     oklar = basinc_oklari(ZA + 0.05, ZB - 0.05, 5)
     if ANIM:
         for o in oklar: anahtar(o, "scale", [(1, Vector((0.3, 0.3, 0.3))), (ANIM, Vector((1.25, 1.25, 1.25)))])
@@ -498,28 +498,42 @@ elif SAHNE == "s3":   # buz tıkacı ile kapalı musluk arasında sıkışan su,
     k, hd = kamera((0.36, -1.35, 0.95), (0.0, BY, 0.72), 30, 6.0); yorunge(k, hd, 8, 0.08)
 elif SAHNE == "s4":   # su bölümünde çatlak açılır, su fışkırır
     ortam(); boru_kur(catlak=True)
-    buz_kur(ZB, ZU + 0.02); su_kur(ZA, ZB)
+    buz_kur(ZB, ZU - 0.01); su_kur(ZA, ZB)
     fiskirma("fis", (BR * 0.75, BY - 0.01, ZC), (0.75, -0.6, 0.3), 26, 0.45, anim0=max(1, int(ANIM * 0.3)) if ANIM else 1)
     kesit_kutu()
     SERBEST["s4"] = [("Çatlak", (BR * 0.8, BY, ZC), (0.2, 0, -0.05)), ("Buz", (0, BY, ZB + 0.2), (0.15, 0, 0.05))]
     k, hd = kamera((0.3, -0.75, 0.72), (0.03, BY, 0.64), 36, 5.0); yorunge(k, hd, 10, 0.12)
-elif SAHNE == "s5":   # nerede donar: dış duvar kesiti, dışarıda kar, borunun dışa yakın kısmı buz
+elif SAHNE == "s5":   # nerede donar: dış duvarın kesit ucu; borunun dışa yakın kısmı buz, içerisi sıcak
     dunya_rengi((0.012, 0.018, 0.04))
-    kutu("duvar_ic", (-0.9, 0.15, 1.2), (1.2, 0.3, 3), duvar_m); kutu("duvar_kesit", (0.15, 0.15, 1.2), (0.9, 0.3, 3), malzeme("tugla", (0.42, 0.25, 0.18), puruz=0.9))
-    kutu("zemin", (0, -1.5, -0.05), (4, 3, 0.1), beton); kutu("dis_zemin", (0, 1.8, -0.05), (4, 3, 0.1), kar_m)
-    # duvar içinden geçen boru (dış yüze yakın): dış taraf buz, iç taraf su
-    silindir("boru_duvar", (0.15, 0.22, 0.9), 0.04, 1.4, bakir, "z", 40)
-    silindir("buz_d", (0.15, 0.22, 1.25), 0.035, 0.7, buz_m, "z", 40)
-    silindir("su_d", (0.15, 0.22, 0.55), 0.035, 0.7, su_m, "z", 40)
-    for i in range(160):
-        bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=0.008, location=(random.uniform(-1.5, 1.5), random.uniform(0.4, 2.5), random.uniform(0.0, 2.5)))
+    # duvar x<0'da; ucu x=0'da kesit yüzü: iç sıva / tuğla / dış sıva
+    kutu("sıva_ic", (-1.0, 0.01, 1.2), (2.0, 0.02, 2.6), malzeme("siva_ic", (0.75, 0.72, 0.68), puruz=0.8))
+    kutu("tugla", (-1.0, 0.16, 1.2), (2.0, 0.28, 2.6), malzeme("tugla", (0.45, 0.22, 0.14), puruz=0.9))
+    kutu("sıva_dis", (-1.0, 0.31, 1.2), (2.0, 0.02, 2.6), malzeme("siva_dis", (0.55, 0.6, 0.68), puruz=0.85))
+    kutu("zemin_ic", (0, -1.0, -0.05), (4, 2.0, 0.1), malzeme("parke", (0.13, 0.075, 0.04), puruz=0.35))
+    kutu("zemin_dis", (0, 1.7, -0.04), (4, 2.8, 0.1), kar_m)
+    # boru: duvarın dış yüzüne yakın (y=0.24), kesit yüzünde yarısı görünür
+    BX, BYY, RR = -0.0, 0.235, 0.045
+    silindir("boru_d", (BX, BYY, 1.0), RR, 1.9, bakir, "z", 40); bpy.ops.object.modifier_add(type="SOLIDIFY"); bpy.context.object.modifiers["Solidify"].thickness = 0.007; kd = [bpy.context.object]
+    silindir("buz_d", (BX, BYY, 1.0), RR - 0.008, 1.9, buz_m, "z", 40); kd.append(bpy.context.object)
+    bpy.ops.mesh.primitive_cube_add(size=1, location=(1.0, 0, 1)); kk = bpy.context.object; kk.scale = (2, 4, 4); kk.hide_render = True; kk.hide_viewport = True
+    for o in kd:
+        m = o.modifiers.new("kes", "BOOLEAN"); m.operation = "DIFFERENCE"; m.object = kk; m.solver = "EXACT"
+    for i in range(30):
+        z_ = random.uniform(0.1, 1.9); bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=random.uniform(0.004, 0.008), location=(BX - 0.001, BYY + random.uniform(-0.03, 0.03), z_))
+        bpy.context.object.data.materials.append(isik_m(f"kr{i}", (0.9, 0.97, 1.0), 2.0))
+    # duvar ucunun sağı boş; kar yağışı dışarıda
+    for i in range(220):
+        bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=0.007, location=(random.uniform(-1.5, 1.5), random.uniform(0.45, 2.5), random.uniform(0.0, 2.6)))
         bpy.context.object.data.materials.append(kar_m)
-    isik((-0.8, -1.5, 1.6), (0, 0, 1.0), 90, 1.5, (1.0, 0.75, 0.5)); isik((1.2, 2.0, 2.0), (0.1, 0.2, 1.0), 140, 2.0, (0.45, 0.65, 1.0))
-    SERBEST["s5"] = [("Dışarısı", (0.4, 0.9, 1.6), (0.1, 0, 0.1)), ("Dış duvardaki boru", (0.15, 0.22, 1.2), (-0.2, 0, 0.05))]
-    k, hd = kamera((-0.55, -1.6, 1.3), (0.12, 0.25, 1.0), 30, 6.0); yorunge(k, hd, 8, 0.08)
+    ok("soguk_ok", (0.25, 0.9, 1.5), (0.25, 0.42, 1.35), 0.012, isik_m("soguk_ok", (0.3, 0.65, 1.0), 4.0))
+    ok("soguk_ok2", (0.25, 0.9, 0.9), (0.25, 0.42, 0.85), 0.012, isik_m("soguk_ok2", (0.3, 0.65, 1.0), 4.0))
+    isik((0.6, -1.4, 1.6), (-0.2, 0.1, 1.0), 110, 1.5, (1.0, 0.75, 0.5)); isik((0.8, 2.0, 2.0), (0, 0.3, 1.0), 160, 2.0, (0.45, 0.65, 1.0))
+    isik((1.2, 0.2, 2.2), (0, 0.2, 1.0), 40, 1.0, (0.9, 0.95, 1.0))
+    SERBEST["s5"] = [("Dışarısı", (0.3, 1.2, 1.8), (0.1, 0, 0.1)), ("Donan boru", (BX, BYY, 1.2), (0.15, 0, 0.05)), ("Oda", (0.3, -0.6, 1.6), (0.1, 0, 0.1))]
+    k, hd = kamera((1.15, -0.55, 1.35), (-0.05, 0.2, 1.0), 28, 6.0); yorunge(k, hd, 8, 0.08)
 elif SAHNE == "s6":   # buz erir, çatlaktan su akar ve yere damlar
     ortam(); boru_kur(catlak=True)
-    b = buz_kur(ZB, ZU + 0.02); su_kur(ZA, ZU + 0.02)
+    b = buz_kur(ZB, ZU - 0.01); su_kur(ZA, ZU + 0.02)
     if ANIM: anahtar(b, "scale", [(1, Vector((1, 1, 1))), (int(ANIM * 0.7), Vector((0.2, 0.2, 0.2)))])
     else: b.scale = (0.5, 0.5, 0.5)
     fiskirma("akan", (BR * 0.75, BY - 0.01, ZC), (0.25, -0.25, -0.2), 22, 0.5)
