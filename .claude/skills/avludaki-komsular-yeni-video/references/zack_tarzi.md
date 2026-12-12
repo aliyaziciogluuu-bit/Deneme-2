@@ -246,3 +246,5 @@ Uygulanmayan: "her kesmeye efekt sesi" — kanal sahibi 28 Kasım'da cümle içi
 - Konu sırları: "ne olur?" + büyük tehlike/ölçek; çatışma ve hayatta kalma (kirpi–yılan, kedi–yılan); insan bedeni; duygu. Not (metin editörü, z16): "Ne Olur" başlık kalıbı art arda kullanılmaz.
 - **Liste formatı denemesi:** 2 video (ör. "Kirpinin Bilmediğin 3 Sırrı"); her biri ≈5 $, konu ve harcama üretimden önce kanal sahibine ayrıca sorulur. Ölçüt: aynı haftanın Zack Shorts'larına göre izlemeye devam ve görüntüleme; iyi giderse devam.
 - Bilgi kontrolü, HM ≥9 eşiği ve harcama onayı aynen geçerli. "Hapşırığını Tutma!" – Türler Alemi karşılaştırması: kanal/veri/hapsirik_rakip_karsilastirma_2026-12-10.md (aynı gün yapıldı).
+
+- 12.12.2026 16:35 (kanca doktoru, boyun 8/10): Shorts'un ilk kelimeleri çekince olmaz ("Çok nadir de olsa…"). İddia önce, çekince cümlenin sonunda. İlk 0,5 sn'de kamera ya da özne hareket eder.
