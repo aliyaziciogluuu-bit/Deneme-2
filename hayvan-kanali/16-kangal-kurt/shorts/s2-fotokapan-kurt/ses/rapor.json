@@ -1,0 +1,79 @@
+{
+ "000": {
+  "yazi": "İzmir'de fotokapan toplam iki ayrı kurt kaydetti.",
+  "duyulan": "İzmir'de FotoKapan toplam iki ayrı kurt kaydetti.",
+  "hata": 0,
+  "sure": 3.14,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Anadolu'nun batısında kurt kalmadığı sanılıyordu.",
+  "duyulan": "Anadolu'nun batısında kurt kalmadığı sanılıyordu.",
+  "hata": 0,
+  "sure": 2.6,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Sonra İzmir'deki Yamanlar Önemli Doğa Alanı'nda fotokapan çalışması yapıldı.",
+  "duyulan": "Sonra İzmir'deki yamanlar önemli doğa alanında fotokapan çalışması yapıldı.",
+  "hata": 0,
+  "sure": 4.68,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Düşün: dağın içinde ağaca bağlı, sessiz bir kamera bekliyor.",
+  "duyulan": "Düşün, dağın içinde ağaca bağlı, sessiz bir kamera bekliyor.",
+  "hata": 0,
+  "sure": 3.98,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Kameranın önünden bir kurt geçiyor.",
+  "duyulan": "Kameranın önünden bir kurt geçiyor.",
+  "hata": 0,
+  "sure": 1.84,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Bu iki kurt, batıya dönüşte önemli olabilir.",
+  "duyulan": "bu iki kurt batıya dönüşte önemli olabilir.",
+  "hata": 0,
+  "sure": 2.54,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Ama iki kurt çok az.",
+  "duyulan": "Ama iki kurt çok az.",
+  "hata": 0,
+  "sure": 1.92,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "İnsan baskısı yüksekse kurtlar genellikle çift ya da küçük sürüyle yaşıyor.",
+  "duyulan": "İnsan baskısı yüksekse kurtlar genellikle çift ya da küçük sürüyle yaşıyor.",
+  "hata": 0,
+  "sure": 4.62,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Büyük köpek gruplarının karşısında dezavantajlı kalıyorlar.",
+  "duyulan": "büyük köpek gruplarının karşısında dezavantajlı kalıyorlar.",
+  "hata": 0,
+  "sure": 3.16,
+  "uygun": true
+ },
+ "009": {
+  "yazi": "Kurt batıya dönerse, kangalın nöbeti yeniden daha önemli olur mu?",
+  "duyulan": "Kurt batıya dönerse Kangal'ın nöbeti yeniden daha önemli olur mu?",
+  "hata": 0,
+  "sure": 3.84,
+  "uygun": true
+ },
+ "010": {
+  "yazi": "Tam videosu kanalımızda.",
+  "duyulan": "Tam videosu kanalımızda.",
+  "hata": 0,
+  "sure": 1.23,
+  "uygun": true
+ }
+}

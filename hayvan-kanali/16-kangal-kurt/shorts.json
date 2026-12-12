@@ -91,7 +91,9 @@
      "gorsel": "kurt_bozkir",
      "x": 0.42,
      "aw": 0.7,
-     "ay": 0.6
+     "ay": 0.6,
+     "w": 0.7,
+     "y": 0.6
     }
    ]
   },
@@ -129,7 +131,9 @@
      "gorsel": "kurt_bozkir",
      "x": 0.42,
      "aw": 0.7,
-     "ay": 0.6
+     "ay": 0.6,
+     "w": 0.7,
+     "y": 0.6
     },
     {
      "yazi": "Sonra İzmir'deki Yamanlar Önemli Doğa Alanı'nda fotokapan çalışması yapıldı.",
