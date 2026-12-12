@@ -1,8 +1,7 @@
 000 fark=0 | Çoğu madde donunca küçülür, su tam tersine büyür. || Çoğu madde donunca küçülür, su tam tersine büyür.
-001 fark=0 | Buz, donduğu sudan daha fazla yer kaplar. || Buz donduğusudan daha fazla yer kaplar.
-002 fark=0 | Kapalı bir boruda bu fazlalığa yer yoktur. || Kapalı bir boruda bu fazlalığa yer yoktur.
+001 fark=0 | Peki kapalı bir boruda bu fazlalık nereye gider? || Peki kapalı bir boruda bu fazlalık nereye gider?
+002 fark=0 | Gidecek yer bulamayınca, boruyu zorlar. || Gidecek yer bulamayınca boruyu zorlar.
 003 fark=0 | Genleşen su, boruya çok büyük bir basınç yapar. || Genleşen su boruya çok büyük bir basınç yapar.
 004 fark=0 | Metal ya da plastik, boru çatlayabilir. || metal ya da plastik boru çatlayabilir.
 005 fark=0 | En çok dışarıdaki ve ısıtılmayan yerlerdeki borular donar. || en çok dışarıdaki ve ısıtılmayan yerlerdeki borular donar.
 006 fark=0 | Musluktan çok az su geliyorsa boru donmuş olabilir. Çözme işini tesisatçıya bırak. || Musluktan çok az su geliyorsa boru donmuş olabilir. Çözme işini tesisatçıya bırak.
-007 fark=0 | Senin evinde dış duvardan geçen boru var mı? || Senin evinde dış duvardan geçen boru var mı?
