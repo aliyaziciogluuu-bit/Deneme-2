@@ -4,7 +4,7 @@ Kullanım:  python metin_kontrol.py 05-baykus        # senaryo.json + shorts.jso
 Çıkış kodu: HATA varsa 1 (seslendirmeye geçilmez), yalnızca UYARI varsa 0.
 
 Denetimler (her biri dersler defterindeki bir olaydan doğdu):
-  HATA  : "ise" kalıbı · seslendirilen metinde rakam · telefon numarası / "Alo" hattı · Shorts son cümlesi
+  HATA  : ilk 60 sn abone çağrısı · "ise" kalıbı · seslendirilen metinde rakam · telefon numarası / "Alo" hattı · Shorts son cümlesi
           "Tam videosu kanalımızda." değil · Shorts'ta uzun videodaki risk grubu uyarısı eksik
   UYARI : 18 kelimeden uzun cümle · art arda aynı kelimeyle başlayan cümle (Ama… Ama…) · art arda iki cümlede aynı
           özel ad ya da içerik kelimesi · ilk soru 10 sn'den geç · ilk 90 sn'de ansiklopedi kalıbı (bilimsel ad,
@@ -84,6 +84,8 @@ def uzun_video(klasor, sen):
                     ekle("UYARI", f"uzun {son_soru_i:03d}–{i:03d} ({int(son_soru_t) // 60}:{int(son_soru_t) % 60:02d}–{int(t) // 60}:{int(t) % 60:02d})",
                          f"{t - son_soru_t:.0f} sn boyunca soru yok (ilk 3 dakikada hedef: en çok 40 sn; yarasa, kirpi ve kargada izleyici kaybı riski)")
                 son_soru_t, son_soru_i = t, i
+            if t < 60 and re.search(r"abone", c["yazi"], re.I):  # 12 Ara kanal sahibi: kanca bitmeden abone çağrısı yasak (izleyici 0:24–1:00'da çıkıyor)
+                ekle("HATA", yer, "ilk 60 saniyede abone çağrısı; çağrıyı videonun ortasına (ana cevaptan sonra) ya da bitişe taşı")
             if t < 90:
                 for d in ANSIKLOPEDI:
                     if re.search(d, c["yazi"]):

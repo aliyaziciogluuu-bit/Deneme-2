@@ -138,3 +138,4 @@
 - 12.12.2026 14:37 kanal sahibi: telefondan yükledi, **12 Ara 16:00** planladı (31 klipli sürüm bağlantısı verildi). Kalan: açıklama, kapak A, değiştirilmiş içerik Evet, kitle; yayından sonra sabit yorum; bilgisayarda altyazı, A/B/C testi, bitiş ekranı; 15 Ara bitiş ekranı → bahçe yılanı.
 - 12.12.2026 14:42 kanal sahibi: değiştirilmiş içerik EVET açıldı ve kaydedildi (telefondan). Kapak A ve açıklama dosyası gönderildi.
 - 12.12.2026 15:17 kanal sahibi: açıklama ve kapak A eklendi (telefondan). Kalan: yayından sonra sabit yorum; bilgisayarda altyazı, A/B/C testi, bitiş ekranı.
+- 12.12.2026 15:20 kanal sahibi: "Neden buralarda çıkacağını bile bile ekledin". Abone çağrısı 0:44'te (yöneticinin '0:20' notu yanlıştı). Kural §0.13 + metin_kontrol HATA eklendi. Aynı kusur planlı 11 (0:51), 12 (0:48), 13 (0:37), 14 (0:54)'te de var; Studio Düzenleyici 'Kes' ile cümle çıkarılabilir (kanal sahibi kararı).
