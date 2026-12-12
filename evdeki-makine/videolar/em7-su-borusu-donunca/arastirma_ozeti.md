@@ -25,3 +25,19 @@ Boru boşaltma, donmuş boruyu eritme, boru değiştirme/yönlendirme (D5, D6), 
 
 ## Şüphe
 Shorts'un "asıl sürprizi" (iddia 2) kaynaksız; videoyu yalnız iddia 1 ile kurmak "herkes merak eder mi?" testinde şaşırtma puanını düşürebilir ("buz sudan hafif" yaygın bilinir). Çerçeve kararı kanal sahibine ait.
+
+## TUR 2 (12 Aralık 2026) — ek kaynak: Red Cross (06_redcross_frozen_pipes.md)
+Açılan sayfa toplamı: 12. Red Cross sayfası açıldı; Alaska (gi.alaska.edu) hâlâ 403, IBHS ibhs.org'a yönleniyor ve 403; Illinois/Cornell/NIST alanları açılıyor ama tahmin ettiğim adresler 404 (ACILAMADI.md Tur 2).
+
+Güncellenen durumlar:
+| # | İddia | Yeni durum |
+|---|---|---|
+| 1 | Genleşme, yoğunluk | BULUNDU (değişmedi; Red Cross F1 genel basınç sözünü ekliyor) |
+| 2 | Buz tıkacı-kapalı musluk arası sıvı bölümden patlama | **HÂLÂ BULUNAMADI.** Red Cross: yalnız "This expansion puts tremendous pressure on whatever is containing it" (F1), yer söylemiyor. NYT'nin "at the frozen spot" ifadesi (02 B1) duruyor. Birincil kaynak (Alaska, Illinois, Cornell, NIST, IBHS) açılamadı |
+| 3 | Hangi borular | BULUNDU (Red Cross F2-F4): dışarıdaki borular; bodrum, tavan arası, garaj, mutfak dolabı gibi ısıtılmayan iç alanlar; yalıtımsız dış duvar boruları ("Pipes that freeze most frequently are:") |
+| 4 | Önleme | KISMEN: yalıtım, ısıtılmayan alanlarda sıcaklık koruma (F5, F6), "let the cold water drip… helps prevent pipes from freezing" (F7). "Musluğu açmak basıncı azaltır" BULUNAMADI (F7 yalnız donmayı önleme der; F8 dış vana açık kalsın, kalan su genleşebilsin = yalnız dış vana) |
+| 5 | Hasar buz erince fark edilir | BULUNAMADI (F9, F10 yalnız belirti ve çözülme akışı; hasarın erime anında fark edildiği yazmıyor) |
+
+Güvenlik: Red Cross sayfasındaki çözme adımları (ısıtıcı, saç kurutma, vana açık tutma) videoya GİRMEZ.
+
+Karar önerisi (değişmedi): Shorts'u iddia 2'ye kurma. Kaynaklı çerçeve: "su donarken büyür, buz hafiftir; genleşen suyun basıncı boruyu zorlar; dışarıdaki, ısıtılmayan alandaki ve yalıtımsız dış duvardaki borular daha çok donar". İddia 2 için patrondan şunlar gerekli: gi.alaska.edu'nun gerçekten açılması (403 sürüyor), ibhs.org izni ve Illinois/Cornell/NIST için doğru sayfa adresi.

@@ -17,3 +17,13 @@
 | https://www.energy.gov/energysaver/... (tahmini 4 adres) | HTTP 404 |
 | https://www.explainthatstuff.com/insulation.html · plumbing.html · waterpipes.html | HTTP 404 |
 Bu listedeki hiçbir adres kaynağa girmez ve hiçbir cümlenin dayanağı olamaz. İddia 2 için patrondan alan adı izni gerekir: gi.alaska.edu, extension.illinois.edu, nist.gov, blogs.cornell.edu (ve istenirse redcross.org, disastersafety.org, ready.gov).
+
+## Tur 2 (12 Aralık 2026, kanal sahibi "Evet araştırsın"; yeni izinli alan adları denendi)
+| Adres | Sonuç |
+|---|---|
+| https://www.gi.alaska.edu/ScienceForum/ASF4/443.html ve https://gi.alaska.edu/... (Alaska makalesi) | Proxy 403 (iki kez, 30 sn arayla) — izin henüz işlemiyor ya da ana makine adı farklı |
+| https://disastersafety.org/... (IBHS) | 403; adres ibhs.org'a yönleniyor, ibhs.org proxy reddi 403. Patrondan ibhs.org izni gerekir |
+| https://extension.illinois.edu/blogs/house-and-home/2019-01-23-protect-your-pipes-freezing-weather | HTTP 404 (sayfa adresi yanlış; site açılıyor ama gerçek donmuş boru sayfasının adresi bulunamadı, site araması JS ile çalışıyor) |
+| https://blogs.cornell.edu/frozenpipes | HTTP 404 (site açılıyor, doğru adres bulunamadı) |
+| https://www.nist.gov/system/files/documents/2017/05/09/ir_5038.pdf | HTTP 404 (alan açılıyor; adres yanlış tahmin) |
+Not: Web araması (arama sonucu özeti) yalnız tüketici sitelerini döndürdü; arama özeti doğrulama sayılmaz ve alıntı alınmadı. Gerçek Illinois/Cornell/NIST sayfa adresi kanal sahibinden/patrondan istenmeli.
