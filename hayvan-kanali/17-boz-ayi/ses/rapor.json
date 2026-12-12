@@ -99,191 +99,191 @@
  },
  "014": {
   "yazi": "Düşün: dağ köyünde bir arıcı, kovanlarının başında.",
-  "duyulan": "Düşün, dağ köyünde bir arıcı, kovanlarının başında.",
-  "hata": 0,
-  "sure": 3.78,
+  "duyulan": "Düşün, dağ köyünde bir ağrıcı, kovanlarının başında.",
+  "hata": 1,
+  "sure": 4.5,
   "uygun": true
  },
  "015": {
   "yazi": "Akşam inmiş, her yer sessiz.",
-  "duyulan": "Akşam inmiş. Her yer sessiz.",
+  "duyulan": "Akşam inmiş, her yer sessiz.",
   "hata": 0,
-  "sure": 2.72,
+  "sure": 2.64,
   "uygun": true
  },
  "016": {
   "yazi": "Ayı kovandan ne istiyor?",
   "duyulan": "Ayı kovandan ne istiyor?",
   "hata": 0,
-  "sure": 1.74,
+  "sure": 1.68,
   "uygun": true
  },
  "017": {
   "yazi": "Kovanlarda petek ve bal var.",
   "duyulan": "Kovanlarda petek ve bal var.",
   "hata": 0,
-  "sure": 2.08,
+  "sure": 2.3,
   "uygun": true
  },
  "018": {
   "yazi": "Ayı balı çok seviyor.",
   "duyulan": "Ayıbalı çok seviyor.",
   "hata": 0,
-  "sure": 1.92,
+  "sure": 1.72,
   "uygun": true
  },
  "019": {
   "yazi": "Bir başka kaynağa göre ayı, kovandaki larvaları da yiyebiliyor.",
-  "duyulan": "bir başka kaynağa göre ayı kovandaki larvaları da yiyebiliyor.",
+  "duyulan": "bir başka kaynağa göre ayı, kovandaki larvaları da yiyebiliyor.",
   "hata": 0,
-  "sure": 3.96,
+  "sure": 3.46,
   "uygun": true
  },
  "020": {
   "yazi": "Ayı kovana rastgele mi geliyor?",
   "duyulan": "Ayı kovana rastgele mi geliyor?",
   "hata": 0,
-  "sure": 2.04,
+  "sure": 1.82,
   "uygun": true
  },
  "021": {
   "yazi": "Derlemeye göre baskınlar iki mevsimde yoğunlaşıyor.",
   "duyulan": "Derlemeye göre baskınlar iki mevsimde yoğunlaşıyor.",
   "hata": 0,
-  "sure": 3.46,
+  "sure": 3.54,
   "uygun": true
  },
  "022": {
   "yazi": "İlkbaharda ayı kış uykusundan aç çıkıyor.",
   "duyulan": "ilkbaharda ayı kış uykusundan aç çıkıyor.",
   "hata": 0,
-  "sure": 3.46,
+  "sure": 3.04,
   "uygun": true
  },
  "023": {
   "yazi": "Sonbaharda kış için enerji depoluyor.",
-  "duyulan": "Sonbaharda kış için enerji de buluyor.",
-  "hata": 2,
-  "sure": 2.92,
-  "uygun": false
+  "duyulan": "Sonbaharda kış için enerji depoluyor.",
+  "hata": 0,
+  "sure": 3.16,
+  "uygun": true
  },
  "024": {
   "yazi": "Kovan, ayı için bir enerji deposu.",
   "duyulan": "Kovan, ayı için bir enerji deposu.",
   "hata": 0,
-  "sure": 2.62,
+  "sure": 3.02,
   "uygun": true
  },
  "025": {
   "yazi": "Gezgin arıcılar çiçeklenmeyi izleyip kovanlarını taşıyor.",
   "duyulan": "Gezgin arıcılar çiçeklenmeyi izleyip kovanlarını taşıyor.",
   "hata": 0,
-  "sure": 3.74,
+  "sure": 3.14,
   "uygun": true
  },
  "026": {
   "yazi": "Arıcı kovanını nereye kuracak?",
-  "duyulan": "arıcı kovanını nereye kuracak?",
+  "duyulan": "Arıcı kovanını nereye kuracak?",
   "hata": 0,
-  "sure": 2.02,
+  "sure": 2.2,
   "uygun": true
  },
  "027": {
   "yazi": "Ayıların yaşam alanı da daralıyor.",
-  "duyulan": "ayıların yaşam alanı da daralıyor.",
+  "duyulan": "Ayıların yaşam alanı da daralıyor.",
   "hata": 0,
-  "sure": 2.28,
+  "sure": 2.12,
   "uygun": true
  },
  "028": {
   "yazi": "Arıcılar kovanlarını çoğu zaman kırsala kurmak zorunda.",
-  "duyulan": "arıcılar kovanlarını çoğu zaman kırsala kurmak zorunda.",
+  "duyulan": "Arıcılar kovanlarını çoğu zaman kırsala kurmak zorunda.",
   "hata": 0,
-  "sure": 3.78,
+  "sure": 3.46,
   "uygun": true
  },
  "029": {
   "yazi": "Kovan böylece ayının yoluna mı çıkıyor?",
   "duyulan": "Kovan böylece ayının yoluna mı çıkıyor?",
   "hata": 0,
-  "sure": 2.58,
+  "sure": 2.5,
   "uygun": true
  },
  "030": {
   "yazi": "Derleme bunu bir iş güvenliği sorunu sayıyor.",
-  "duyulan": "Derleme bunu bir iş güvenliği sorunu sayıyor.",
-  "hata": 0,
-  "sure": 2.9,
+  "duyulan": "Derleme bunu bir iş güvenliği sorumu sayıyor.",
+  "hata": 1,
+  "sure": 3.2,
   "uygun": true
  },
  "031": {
-  "yazi": "Ayının geceleri yemeyi sevdiği de yazılıyor.",
-  "duyulan": "Ayının geceleri yemeği sevdiği de yazılıyor.",
-  "hata": 1,
-  "sure": 2.5,
-  "uygun": false
+  "yazi": "Ayının geceleri beslenmeyi sevdiği de yazılıyor.",
+  "duyulan": "Ayının geceleri beslenmeyi sevdiği de yazılıyor.",
+  "hata": 0,
+  "sure": 2.56,
+  "uygun": true
  },
  "032": {
   "yazi": "Arıcılar bu yüzden elektrikli çit kuruyor.",
   "duyulan": "Arıcılar bu yüzden elektrikli çit kuruyor.",
   "hata": 0,
-  "sure": 2.78,
+  "sure": 2.5,
   "uygun": true
  },
  "033": {
-  "yazi": "Çit, dokunan ayıyı düşük gerilimle uyarıyor.",
-  "duyulan": "kit, dokunana yayıp düşük gerilimle uyarıyor.",
-  "hata": 3,
-  "sure": 3.16,
-  "uygun": false
+  "yazi": "Ona dokunan ayı, düşük gerilimle uyarılıyor.",
+  "duyulan": "Ona dokunan ayı düşük gerilimle uyarılıyor.",
+  "hata": 0,
+  "sure": 2.84,
+  "uygun": true
  },
  "034": {
   "yazi": "Bazıları kovanı ayının ulaşamayacağı yüksekliğe koyuyor.",
-  "duyulan": "bazıları kovanı ayının ulaşamayacağı yüksekliğe koyuyor.",
+  "duyulan": "Bazıları kovanı ayının ulaşamayacağı yüksekliğe koyuyor.",
   "hata": 0,
-  "sure": 3.58,
+  "sure": 3.46,
   "uygun": true
  },
  "035": {
-  "yazi": "Bekçi köpeği ve gürültü de deneniyor.",
-  "duyulan": "Bekçi köpeği ve gürültü de deneniyor.",
+  "yazi": "Bekçi köpeği ve gürültü de deneniyor, ama yetiyor mu?",
+  "duyulan": "...bekçi köpeği ve gürültü de deneniyor. Ama yetiyor mu?",
   "hata": 0,
-  "sure": 2.12,
+  "sure": 3.08,
   "uygun": true
  },
  "036": {
   "yazi": "Yine de karşılaşma ihtimali artıyor, diyor derleme.",
   "duyulan": "yine de karşılaşma ihtimali artıyor, diyor derleme.",
   "hata": 0,
-  "sure": 3.6,
+  "sure": 3.73,
   "uygun": true
  },
  "037": {
   "yazi": "Derleme, arıcıların bazen en verimli yerlere kovan koyamadığını da yazıyor.",
   "duyulan": "Derleme arıcıların bazen en verimli yerlere kovan koyamadığını da yazıyor.",
   "hata": 0,
-  "sure": 5.06,
+  "sure": 4.96,
   "uygun": true
  },
  "038": {
   "yazi": "Ayı yalnız balı değil, arıcının işini de etkiliyor.",
   "duyulan": "Ayı yalnız balı değil, arıcının işini de etkiliyor.",
   "hata": 0,
-  "sure": 3.9,
+  "sure": 3.42,
   "uygun": true
  },
  "039": {
   "yazi": "Ayılar ekili alana, hayvana ve kovana zarar veriyor.",
-  "duyulan": "Ayılar, ekili alana, hayvana ve kovana zarar veriyor.",
+  "duyulan": "Ayılar ekili alana, hayvana ve kovana zarar veriyor.",
   "hata": 0,
-  "sure": 4.52,
+  "sure": 4.28,
   "uygun": true
  },
  "040": {
   "yazi": "Peki o kovanın başında ayıyla göz göze gelirsen?",
   "duyulan": "Peki o kovanın başında ayıyla göz göze gelirsen?",
   "hata": 0,
-  "sure": 3.86,
+  "sure": 3.65,
   "uygun": true
  },
  "041": {
@@ -813,86 +813,86 @@
  },
  "116": {
   "yazi": "Bir derleme üç bin dört yüz ile dört bin arası tahmin ediyor.",
-  "duyulan": "bir darleme 3400 ile 4000 arası tahmin ediyor.",
-  "hata": 1,
-  "sure": 3.88,
+  "duyulan": "Bir derleme 3400 ile 4000 arası tahmin ediyor.",
+  "hata": 0,
+  "sure": 4.36,
   "uygun": true
  },
  "117": {
   "yazi": "Ayı en çok Karadeniz ve Doğu Anadolu bölgelerinde yaşıyor.",
   "duyulan": "Ayı en çok Karadeniz ve Doğu Anadolu bölgelerinde yaşıyor.",
   "hata": 0,
-  "sure": 4.15,
+  "sure": 4.61,
   "uygun": true
  },
  "118": {
   "yazi": "Kuzeybatı Anadolu ve Akdeniz'de kısmen görülüyor.",
   "duyulan": "Kuzeybatı Anadolu ve Akdeniz'de kısmen görülüyor.",
   "hata": 0,
-  "sure": 3.46,
+  "sure": 3.42,
   "uygun": true
  },
  "119": {
   "yazi": "Aynı derleme güncel veri olmadığını da yazıyor.",
-  "duyulan": "Aynı derleme, güncel veri olmadığını da yazıyor.",
-  "hata": 0,
-  "sure": 3.0,
+  "duyulan": "Aynı değerleme, güncel veri olmadığını da yazıyor.",
+  "hata": 1,
+  "sure": 3.2,
   "uygun": true
  },
  "120": {
   "yazi": "Başka bir çalışma, Kuzeydoğu Anadolu'daki ana nüfusu iki binden fazla birey yazıyor.",
   "duyulan": "Başka bir çalışma, Kuzeydoğu Anadolu'daki ana nüfusu 2000'den fazla birey yazıyor.",
   "hata": 0,
-  "sure": 5.64,
+  "sure": 5.58,
   "uygun": true
  },
  "121": {
   "yazi": "Kesin sayıyı kimse bilmiyor.",
   "duyulan": "kesin sayıyı kimse bilmiyor.",
   "hata": 0,
-  "sure": 1.9,
+  "sure": 2.22,
   "uygun": true
  },
  "122": {
-  "yazi": "Kuzeydoğu Anadolu'daki ana nüfusun yuvası Büyük Kaçkar Dağları.",
-  "duyulan": "Kuzeydoğu Anadolu'daki ana nüfusun yuvası büyük bir yer.",
-  "hata": 2,
-  "sure": 3.2,
-  "uygun": false
+  "yazi": "Kuzeydoğu Anadolu'daki ana nüfusun yuvası, Büyük Kaçkar Dağları.",
+  "duyulan": "Kuzeydoğu Anadolu'daki ana nüfusun yuvası Büyük Kaçkar Dağları.",
+  "hata": 0,
+  "sure": 4.84,
+  "uygun": true
  },
  "123": {
   "yazi": "Güneybatı Asya'nın en büyük bozulmamış ayı nüfusu orada yaşıyor.",
-  "duyulan": "Kaçkardağları, Güneybatı Asya'nın en büyük bozulmamış ayı nüfusu orada yaşıyor.",
-  "hata": 1,
-  "sure": 6.16,
+  "duyulan": "Güneybatı Asya'nın en büyük bozulmamış ayın üfusu orada yaşıyor.",
+  "hata": 0,
+  "sure": 4.22,
   "uygun": true
  },
  "124": {
   "yazi": "Bir araştırmada Artvin ve Bayburt'ta en az kırk sekiz ayı saptandı.",
-  "duyulan": "bir araştırmada Artvin ve Bayburt'ta en az 48 ayı saptandı.",
+  "duyulan": "Bir araştırmada Artvin ve Bayburt'ta en az 48 ayı saptandı.",
   "hata": 0,
-  "sure": 5.06,
+  "sure": 4.99,
   "uygun": true
  },
  "125": {
   "yazi": "Artvin'de bir vadideki örneklemeden yüz kilometrekareye yirmi ayı düşebileceği çıkıyor.",
-  "duyulan": "Artfin'de bir vadideki örneklemeden 100 kilometre kareye 20 ayı düşebileceği çıkıyor.",
-  "hata": 3,
-  "sure": 5.76,
-  "uygun": false
+  "duyulan": "Artvin'de bir vadideki örneklemeden 100 kilometre kareye 20 ayı düşebileceği çıkıyor.",
+  "hata": 0,
+  "sure": 5.94,
+  "uygun": true
  },
  "126": {
   "yazi": "Artvin'de ayı yoğunluğu, dünyanın en yüksekleri arasında olabilir.",
-  "duyulan": "Artfin'de ayı yoğunluğu dünyanın en yüksekleri arasında olabilir.",
+  "duyulan": "artfinde ayı yoğunluğu dünyanın en yüksekleri arasında olabilir.",
   "hata": 1,
-  "sure": 4.7,
+  "sure": 4.72,
   "uygun": true
  },
  "127": {
   "yazi": "Kaçkar çalışması, ayıların geleceğini tam değerlendirmenin henüz mümkün olmadığını söylüyor.",
-  "duyulan": "Kaçkar çalışması ayıların geleceğini tam değerlendirmenin henüz mümkün olmadığını söylüyor.",
+  "duyulan": "Kaçkar çalışması, ayıların geleceğini tam değerlendirmenin henüz mümkün olmadığını söylüyor.",
   "hata": 0,
-  "sure": 5.54,
+  "sure": 6.33,
   "uygun": true
  },
  "128": {
@@ -904,16 +904,16 @@
  },
  "129": {
   "yazi": "Araştırmacılar ayıların kaşındığı ağaçlardan kıl topladı.",
-  "duyulan": "Araştırmacılar, ayıların kaşındığı ağaçlardan kıl topladı.",
+  "duyulan": "Araştırmacılar ayıların kaşındığı ağaçlardan kıl topladı.",
   "hata": 0,
-  "sure": 3.92,
+  "sure": 4.08,
   "uygun": true
  },
  "130": {
   "yazi": "Genetik sonuçlar ayıların yaşam alanı parçaları arasında gezdiğini gösterdi.",
-  "duyulan": "Genetik sonuçlar ayıların yaşam alanı parçaları arasında gezdiğini gösterdi.",
+  "duyulan": "genetik sonuçlar ayıların yaşam alanı parçaları arasında gezdiğini gösterdi.",
   "hata": 0,
-  "sure": 4.68,
+  "sure": 4.58,
   "uygun": true
  },
  "131": {
@@ -925,72 +925,72 @@
  },
  "132": {
   "yazi": "Derleme ayının evini küçülten nedenleri tek tek sayıyor.",
-  "duyulan": "Derleme, ayının evini küçülten nedenleri tek tek sayıyor.",
+  "duyulan": "Derleme ayının evini küçülten nedenleri tek tek sayıyor.",
   "hata": 0,
-  "sure": 4.04,
+  "sure": 3.9,
   "uygun": true
  },
  "133": {
   "yazi": "Hidroelektrik santralleri, yol yapımı ve madencilik bunların arasında.",
-  "duyulan": "Hidroelektrik santralleri, yol yapımı ve madencilik bunların arasında.",
+  "duyulan": "hidroelektrik santralleri, yol yapımı ve madencilik bunların arasında.",
   "hata": 0,
-  "sure": 4.6,
+  "sure": 4.68,
   "uygun": true
  },
  "134": {
   "yazi": "Kentleşme ve korunan alanlardaki yapılaşma da listede.",
   "duyulan": "Kentleşme ve korunan alanlardaki yapılaşma da listede.",
   "hata": 0,
-  "sure": 3.18,
+  "sure": 3.6,
   "uygun": true
  },
  "135": {
   "yazi": "Orman kesimi, kış uykusu ve yavru yetiştirme alanlarını yok edebiliyor.",
   "duyulan": "orman kesimi, kış uykusu ve yavru yetiştirme alanlarını yok edebiliyor.",
   "hata": 0,
-  "sure": 4.5,
+  "sure": 4.78,
   "uygun": true
  },
  "136": {
   "yazi": "Yüksek rakıma açılan yollar da tehdit olarak anılıyor.",
   "duyulan": "Yüksek rakımı açılan yollar da tehdit olarak anılıyor.",
   "hata": 1,
-  "sure": 3.22,
+  "sure": 3.26,
   "uygun": true
  },
  "137": {
   "yazi": "Zarar veren ayı, insandan da zarar görüyor.",
   "duyulan": "Zarar veren ayı, insandan da zarar görüyor.",
   "hata": 0,
-  "sure": 3.0,
+  "sure": 3.14,
   "uygun": true
  },
  "138": {
   "yazi": "Öte yandan koruma çalışmaları bir şeyi değiştirdi.",
   "duyulan": "Öte yandan koruma çalışmaları bir şeyi değiştirdi.",
   "hata": 0,
-  "sure": 3.0,
+  "sure": 2.72,
   "uygun": true
  },
  "139": {
   "yazi": "Derlemeye göre ayı sayısının Orta Anadolu'da arttığı gözlendi.",
   "duyulan": "Derlemeye göre ayı sayısının Orta Anadolu'da arttığı gözlendi.",
   "hata": 0,
-  "sure": 4.14,
+  "sure": 4.01,
   "uygun": true
  },
  "140": {
   "yazi": "Akdeniz ve Ege'de de aynı gözlem var.",
   "duyulan": "Akdeniz ve Ege'de de aynı gözlem var.",
   "hata": 0,
-  "sure": 2.4,
+  "sure": 2.78,
   "uygun": true
  },
  "141": {
   "yazi": "Ayı sana düşündüğünden yakın olabilir.",
   "duyulan": "Ayı sana düşündüğünden yakın olabilir.",
   "hata": 0,
-  "sure": 2.46,
+  "sure": 2.75,
   "uygun": true
  },
  "142": {
@@ -1331,212 +1331,212 @@
  },
  "190": {
   "yazi": "Başa dönelim: karşında boz ayı varsa kaçmalı mısın?",
-  "duyulan": "Başa dönelim, karşında boz ayı varsa kaçmalı mısın?",
+  "duyulan": "Başa dönelim, karşında Boza'yı varsa kaçmalı mısın?",
   "hata": 0,
-  "sure": 3.78,
+  "sure": 3.62,
   "uygun": true
  },
  "191": {
   "yazi": "Baştaki Montana patikasına dönelim: gruptakiler ayıyı ayı spreyiyle uzaklaştırdı.",
-  "duyulan": "Baştaki Montana patikasına dönelim, gruptakiler ayıyı ayı spreyi ile uzaklaştırdı.",
+  "duyulan": "Baştaki Montana patikasına dönelim. Gruptakiler ayıyı ayı spreyi ile uzaklaştırdı.",
   "hata": 0,
-  "sure": 5.98,
+  "sure": 5.94,
   "uygun": true
  },
  "192": {
   "yazi": "Bir yürüyüşçü yaralandı.",
   "duyulan": "bir yürüyüşçü yaralandı.",
   "hata": 0,
-  "sure": 1.6,
+  "sure": 1.64,
   "uygun": true
  },
  "193": {
   "yazi": "Park biyoloğu, grubun hazırlıklı olduğunu ve soğukkanlı kaldığını söyledi.",
-  "duyulan": "Park biyologu, grubun hazırlıklı olduğunu ve soğukkanlı kaldığını söyledi.",
+  "duyulan": "Park biyoloğu, grubun hazırlıklı olduğunu ve soğukkanlı kaldığını söylüyor.",
   "hata": 1,
-  "sure": 4.48,
+  "sure": 4.4,
   "uygun": true
  },
  "194": {
   "yazi": "Bildiri, grubun kaçıp kaçmadığını yazmıyor.",
-  "duyulan": "bildiri, grubun kaçıp kaçmadığını yazmıyor.",
+  "duyulan": "bildiri grubun kaçıp kaçmadığını yazmıyor.",
   "hata": 0,
-  "sure": 2.74,
+  "sure": 2.62,
   "uygun": true
  },
  "195": {
   "yazi": "Rehber, çoğu ayı karşılaşmasının yaralanmasız bittiğini de yazıyor.",
-  "duyulan": "rehber çoğu ayı karşılaşmasının yaralanmasız bittiğini de yazıyor.",
+  "duyulan": "Rehber çoğu ayı karşılaşmasının yaralanmasız bittiğini de yazıyor.",
   "hata": 0,
-  "sure": 3.9,
+  "sure": 4.02,
   "uygun": true
  },
  "196": {
-  "yazi": "Saldırıların nadir olduğu da yazıyor.",
-  "duyulan": "saldırıların nadir olduğunu da yazıyor.",
-  "hata": 1,
-  "sure": 2.32,
-  "uygun": false
+  "yazi": "Saldırıların nadir olduğunu da yazıyor.",
+  "duyulan": "Saldırıların nadir olduğunu da yazıyor.",
+  "hata": 0,
+  "sure": 2.14,
+  "uygun": true
  },
  "197": {
   "yazi": "Ama ağır yaralanmaya ve ölüme yol açabildiği de belirtiliyor.",
   "duyulan": "ama ağır yaralanmaya ve ölüme yol açabildiği de belirtiliyor.",
   "hata": 0,
-  "sure": 4.2,
+  "sure": 3.66,
   "uygun": true
  },
  "198": {
   "yazi": "Okuduğumuz derleme kaçmanın saldırıya yol açabileceğini yazıyor.",
   "duyulan": "Okuduğumuz derleme kaçmanın saldırıya yol açabileceğini yazıyor.",
   "hata": 0,
-  "sure": 4.04,
+  "sure": 3.62,
   "uygun": true
  },
  "199": {
   "yazi": "Ayının hızı kaçanın işini zorlaştırıyor.",
   "duyulan": "ayının hızı kaçanın işini zorlaştırıyor.",
   "hata": 0,
-  "sure": 2.96,
+  "sure": 2.38,
   "uygun": true
  },
  "200": {
   "yazi": "Ayağa kalkan ayı çoğu zaman meraklı.",
   "duyulan": "Ayağa kalkan ayı çoğu zaman meraklı.",
   "hata": 0,
-  "sure": 2.14,
+  "sure": 2.36,
   "uygun": true
  },
  "201": {
   "yazi": "Alçak sesle konuşmak öneriliyor.",
-  "duyulan": "alçak sesle konuşmak öneriliyor.",
+  "duyulan": "Alçak sesle konuşmak öneriliyor.",
   "hata": 0,
-  "sure": 1.82,
+  "sure": 1.72,
   "uygun": true
  },
  "202": {
   "yazi": "Yavrulu anneyle yavrunun arasına girmek özellikle anılıyor.",
   "duyulan": "Yavrulu anne ile yavrunun arasına girmek özellikle anılıyor.",
   "hata": 0,
-  "sure": 4.0,
+  "sure": 3.64,
   "uygun": true
  },
  "203": {
   "yazi": "Ayı gerçekten saldırırsa ne olur?",
   "duyulan": "Ayı gerçekten saldırırsa ne olur?",
   "hata": 0,
-  "sure": 2.12,
+  "sure": 2.16,
   "uygun": true
  },
  "204": {
   "yazi": "Rehber boz ayıda çantayı sırtta tutup yüzüstü yatmayı yazıyor.",
   "duyulan": "Rehber Boza'yı da çantayı sırtta tutup yüzüstü yatmayı yazıyor.",
   "hata": 0,
-  "sure": 4.3,
+  "sure": 3.94,
   "uygun": true
  },
  "205": {
   "yazi": "Eller ense üstünde, hareketsiz kalmayı da yazıyor.",
   "duyulan": "Eller ense üstünde hareketsiz kalmayı da yazıyor.",
   "hata": 0,
-  "sure": 3.52,
+  "sure": 3.12,
   "uygun": true
  },
  "206": {
   "yazi": "Saldırı sürerse var gücüyle karşı koymayı yazıyor.",
   "duyulan": "saldırı sürerse var gücüyle karşı koymayı yazıyor.",
   "hata": 0,
-  "sure": 3.38,
+  "sure": 3.48,
   "uygun": true
  },
  "207": {
   "yazi": "Ayı gittiğinden emin olana kadar hemen kalkmamayı, birkaç dakika beklemeyi de yazıyor.",
   "duyulan": "Ayı gittiğinden emin olana kadar hemen kalkmamayı, birkaç dakika beklemeyi de yazıyor.",
   "hata": 0,
-  "sure": 5.78,
+  "sure": 5.06,
   "uygun": true
  },
  "208": {
   "yazi": "Amerika'daki kara ayıda tam tersi: karşı koymak.",
   "duyulan": "Amerika'daki kara ayı da tam tersi. Karşı koymak.",
   "hata": 0,
-  "sure": 3.18,
+  "sure": 2.96,
   "uygun": true
  },
  "209": {
   "yazi": "Sinsice izleyen ayıda rehber, yatmayı değil mücadele etmeyi yazıyor.",
-  "duyulan": "Sinsice izleyen ayıda rehber yatmayı değil mücadele etmeyi yazıyor.",
-  "hata": 0,
-  "sure": 4.9,
+  "duyulan": "Sinsice izleyen ayda rehber, yatmayı değil mücadele etmeyi yazıyor.",
+  "hata": 1,
+  "sure": 4.44,
   "uygun": true
  },
  "210": {
   "yazi": "Dikkat: saldırı anına dair bu bölüm yalnızca Amerikan rehberine dayanıyor.",
   "duyulan": "Dikkat, saldırı anına dair bu bölüm yalnızca Amerikan rehberine dayanıyor.",
   "hata": 0,
-  "sure": 5.02,
+  "sure": 4.52,
   "uygun": true
  },
  "211": {
   "yazi": "Türkiye'de sınandığına dair bir kaynak bulamadık.",
   "duyulan": "Türkiye'de sınandığına dair bir kaynak bulamadık.",
   "hata": 0,
-  "sure": 3.18,
+  "sure": 2.44,
   "uygun": true
  },
  "212": {
   "yazi": "Yerel durum için adres: bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğü.",
-  "duyulan": "Yerel Durum İçin Adres, Bölgendeki Doğa Koruma ve Milli Parklar Şube Müdürlüğü",
+  "duyulan": "Yerel durum için adres Bölgendeki Doğa Koruma ve Milli Parklar Şube Müdürlüğü.",
   "hata": 0,
-  "sure": 5.1,
+  "sure": 5.2,
   "uygun": true
  },
  "213": {
   "yazi": "Kovan, bal ve larva demek; bahçe, meyve ve tohum demek.",
-  "duyulan": "Kovan, bal ve larva demek. Bahçe, meyve ve tohum demek.",
-  "hata": 0,
-  "sure": 4.72,
+  "duyulan": "Kovan, bal ve larva demek, bahçe, meyve ve tuhum demek.",
+  "hata": 1,
+  "sure": 4.28,
   "uygun": true
  },
  "214": {
   "yazi": "Yayla sofrası, insanın kendi yemeğinin kokusu demek.",
   "duyulan": "Yayla sofrası insanın kendi yemeğinin kokusu demek.",
   "hata": 0,
-  "sure": 3.7,
+  "sure": 3.36,
   "uygun": true
  },
  "215": {
   "yazi": "Köye inen ayıya gelince, üç yolun ortak noktası yiyecek.",
-  "duyulan": "köye inen ayıya gelince üç yolun ortak noktası yiyecek.",
-  "hata": 0,
-  "sure": 4.18,
+  "duyulan": "Köye inen ayya gelince üç yolun ortak noktası yiyecek.",
+  "hata": 1,
+  "sure": 3.82,
   "uygun": true
  },
  "216": {
-  "yazi": "Sen bir boz ayıyı hiç gördün mü?",
-  "duyulan": "Sen bir Boza'yı hiç gördün mü?",
-  "hata": 2,
-  "sure": 1.86,
-  "uygun": false
+  "yazi": "Sen hiç boz ayı gördün mü?",
+  "duyulan": "Sen hiç Boza'yı gördün mü?",
+  "hata": 0,
+  "sure": 1.52,
+  "uygun": true
  },
  "217": {
   "yazi": "Senin oralarda ayıya ne derler? Yorumlara yaz.",
   "duyulan": "Senin oralarda ayıya ne derler? Yorumlara yaz.",
   "hata": 0,
-  "sure": 3.56,
+  "sure": 2.78,
   "uygun": true
  },
  "218": {
   "yazi": "Sıradaki komşu: bahçendeki yılan zehirli mi, uzaktan nasıl anlarsın?",
-  "duyulan": "Sıradaki komşu, bahçendeki yılan zehirlimi uzaktan nasıl anlarsın?",
+  "duyulan": "Sıradaki komşu, bahçendeki yılan zehirli mi, uzaktan nasıl anlarsın?",
   "hata": 0,
-  "sure": 4.66,
+  "sure": 4.48,
   "uygun": true
  },
  "219": {
   "yazi": "Komşunu tanı.",
-  "duyulan": "komşunu tanı.",
+  "duyulan": "Komşunu tanı.",
   "hata": 0,
-  "sure": 0.78,
+  "sure": 0.82,
   "uygun": true
  }
 }
