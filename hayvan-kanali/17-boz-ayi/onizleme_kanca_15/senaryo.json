@@ -372,5 +372,6 @@
   "ses_adi": "Enceladus",
   "uslup": "(ses_yarisma/uret.py BEL)"
  },
- "grafik_isaretleri_v2": "Bölüm kartları gr2_bolum_i…vii her bölümün ilk cümlesinde (≈2 sn, Paleoz dersi); karşılaştırma kartları gr2_ayakta_ayi (cümle 43) ve gr2_cekingen (cümle 155). Hepsi grafikler2.json. 12.12.2026 22:30 | 12.12.2026 22:48: giriş 14 cümle oldu; karşılaştırma kartı cümleleri grafikler2.json 'cumle' alanında güncel."
+ "grafik_isaretleri_v2": "Bölüm kartları gr2_bolum_i…vii her bölümün ilk cümlesinde (≈2 sn, Paleoz dersi); karşılaştırma kartları gr2_ayakta_ayi (cümle 43) ve gr2_cekingen (cümle 155). Hepsi grafikler2.json. 12.12.2026 22:30 | 12.12.2026 22:48: giriş 14 cümle oldu; karşılaştırma kartı cümleleri grafikler2.json 'cumle' alanında güncel.",
+ "dogal_akis": true
 }

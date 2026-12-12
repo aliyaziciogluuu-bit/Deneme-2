@@ -71,3 +71,7 @@
 
 ## 12.12.2026 22:58 – Kanca önizleme v2 (ABD açılış) hazır
 - 15 ve 18 seslerle 14/14 cümle birebir (18: 1 rakam yazım farkı large-v3 doğruladı). Cümle 2 "bir boz ayıyı" yapıldı (ses tanıma "Bozay" duyuyordu). Süre 18: 63,9 sn, 15: 61,5 sn. Kanal sahibine gönderildi.
+
+## 12.12.2026 23:15 – Nefes kesintisi düzeltmesi
+- Kanal sahibi: "geçişlerde nefes kesintisi mi oluyor, bir gariplik var". Ölçüm: cümle kesimlerinde yarım nefes (bazı cümle başı/sonu -29…-39 dB, 0 pay) + cümle 2 ayrı okuma. Çözüm: video.py "dogal_akis" (sahne kaydı kesilmeden çalınır, cümle yerleri çapraz ilintiyle). 17-boz-ayi ve önizlemelerde açık. Açılış iki seste tek okumayla yeniden seslendiriliyor.
+- Yürüyüşçü görüntüsü: Commons adayları görüntü ajanına verildi (Commons 429, bekleniyor).

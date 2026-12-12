@@ -459,3 +459,5 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - 12.12.2026 22:36 – Kanal sahibi "aynı yap" dediğinde rakibin tarzını kendi yorumumla yumuşatma; önce birebirini yap, farkı (risk) tek cümleyle söyle (17-boz-ayi kapak: gravür ama kırmızı gözsüz P reddedildi, P2 birebir).
 
 - 12.12.2026 22:46 – Rakip kapağını "birebir" uygularken kapakları tek tek ölç: yazı bloğunun yeri (dikey orta mı üst mü), satır genişlikleri, imza yazı tipi, kapak yazısı başlığı tekrar ediyor mu. Kalıp kapak_paleoz.py başında.
+
+- 12.12.2026 23:15 – Cümle cümle kesip sabit sessizlikle birleştirmek nefesleri yarıda bırakır; kanal sahibi "gariplik" duydu. Uzun belgeselde video.py "dogal_akis": true kullan; tek cümle yeniden okutma o sahnede doğal akışı bozar, gerekirse sahneyi baştan okut.

@@ -63,12 +63,54 @@ def sesi_oku(yol: pathlib.Path) -> np.ndarray:
     return ses
 
 
+
+def dogal_yerlesim(klasor: pathlib.Path, sk: int, ilk: int, adet: int):
+    """Doğal akış (12 Ara, kanal sahibi: "geçişlerde nefes kesintisi mi var, bir gariplik var").
+    Cümleler sahne kaydından kesilip aralarına sabit sessizlik konunca nefesler yarıda kalıyordu.
+    Burada sahne kaydı (ses/sahne_NN.wav) olduğu gibi çalınır; her cümlenin yeri, kendi dosyasının
+    sahne kaydı içinde bulunmasıyla (çapraz ilinti) belirlenir. Bir cümle tek başına yeniden
+    seslendirildiyse sahne kaydında bulunamaz: o zaman None döner ve eski yönteme düşülür."""
+    yol = klasor / "ses" / f"sahne_{sk:02d}.wav"
+    if not yol.exists():
+        return None
+    sahne = sesi_oku(yol)
+    F = np.fft.rfft(sahne, n=1 << int(np.ceil(np.log2(len(sahne) + SR))))
+    ofsetler, onceki = [], -1
+    for i in range(ilk, ilk + adet):
+        d = next((d for d in sorted((klasor / "ses").glob(f"{i:03d}.*")) if d.suffix != ".json"), None)
+        if d is None:
+            return None
+        c = sesi_oku(d)
+        parca = c[int(0.05 * SR):int(0.05 * SR) + min(len(c) - int(0.1 * SR), SR)]
+        n = len(F) * 2 - 2
+        ilinti = np.fft.irfft(F * np.conj(np.fft.rfft(parca, n=n)), n=n)[:len(sahne)]
+        k = int(np.argmax(ilinti))
+        guc = np.sqrt(np.sum(parca ** 2) * np.sum(sahne[k:k + len(parca)] ** 2)) + 1e-9
+        if ilinti[k] / guc < 0.9 or k <= onceki:
+            return None
+        o = (k - int(0.05 * SR)) / SR
+        ofsetler.append((max(o, 0.0), len(c) / SR))
+        onceki = k
+    return sahne, ofsetler
+
 def cizelge(klasor: pathlib.Path):
     """Cümlelerin başlangıç/bitiş zamanlarını ve birleşik ses kaydını döndürür."""
     senaryo = json.loads((klasor / "senaryo.json").read_text(encoding="utf-8"))
     bicim_ayarla(senaryo)
     cumleler, t, parcalar = [], GIRIS, []
-    for sahne in senaryo["sahneler"]:
+    for sk, sahne in enumerate(senaryo["sahneler"]):
+        if senaryo.get("dogal_akis"):  # 12 Ara: sahne kaydı kesilmeden, kendi nefes ve duraklarıyla
+            yer = dogal_yerlesim(klasor, sk, len(cumleler), len(sahne["cumleler"]))
+            if yer:
+                kayit_s, ofsetler = yer
+                parcalar.append((t, kayit_s))
+                for j, (c, (o, sure)) in enumerate(zip(sahne["cumleler"], ofsetler)):
+                    bas = t + o
+                    sonraki = t + ofsetler[j + 1][0] if j + 1 < len(ofsetler) else t + len(kayit_s) / SR + ARA_SAHNE
+                    cumleler.append({"yazi": c["yazi"], "bas": bas, "bit": bas + sure, "ara": sonraki - (bas + sure),
+                                     "bolum": sahne["ad"] if j == 0 else None})
+                t = cumleler[-1]["bit"] + cumleler[-1]["ara"]
+                continue
         for j, c in enumerate(sahne["cumleler"]):
             i = len(cumleler)
             dosya = next((d for d in sorted((klasor / "ses").glob(f"{i:03d}.*")) if d.suffix != ".json"), None)
