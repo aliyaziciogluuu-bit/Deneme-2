@@ -70,6 +70,8 @@ def main():
             denetlenen = set()
             for d in klasorler:
                 ana = "/".join(d.split("/")[:2]) if d.startswith(("deneme-3d/", "yeni-kanal/")) else d.split("/")[0]  # 3 Ara: Zack klasörleri deneme-3d/<ad>; 4 Ara: yeni-kanal/<ad>
+                if d.rstrip("/").split("/")[-1].startswith(("onizleme_", "ilk1dk")):  # 12 Ara: kısa önizleme klasörü kendi senaryosuyla denetlenir (ana video henüz seslendirilmedi)
+                    ana = d.rstrip("/")
                 if is_ == "uret" and ana not in denetlenen:  # otomatik bekçi: oluşturmadan önce makinenin yakalayabileceği hatalar
                     denetlenen.add(ana)
                     ok = subprocess.run([sys.executable, "otomatik.py", "kontrol", ana, "--onkontrol"], cwd=KOK, capture_output=True, text=True)

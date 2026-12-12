@@ -159,9 +159,10 @@ def ok_ucu(d, p0, p1, renk, boy=34):
 # ---------------------------------------------------------------- kart türleri
 def yol_ikon(a):
     im = zemin(); d = ImageDraw.Draw(im)
+    YM = 680  # 12 Ara: alt yazı bandına (alt %15) girmesin diye yukarı alındı, aralık 400→320
     metin(d, (W / 2, 110), a.get("baslik", ""), fa(66), BEYAZ, aralik=6)
     d.line([P(W / 2 - 90, 172), P(W / 2 + 90, 172)], fill=ALTIN, width=5 * S)
-    sol, sag = (330, 760), (2230, 760)
+    sol, sag = (330, YM), (2230, YM)
     # kaynak ve hedef rozetleri
     for (x, y), ik, yazi in ((sol, a.get("kaynak_ikon", "ayi"), a.get("kaynak", "")), (sag, "koy", a.get("hedef", "KÖY"))):
         d.ellipse([P(x - 150, y - 150), P(x + 150, y + 150)], fill=(16, 26, 42), outline=(70, 84, 110), width=4 * S)
@@ -169,16 +170,16 @@ def yol_ikon(a):
         if yazi:
             metin(d, (x, y + 215), yazi, fa(56), BEYAZ, aralik=4)
     yollar = a["yollar"]
-    ys = [760 + (i - (len(yollar) - 1) / 2) * 400 for i in range(len(yollar))]
+    ys = [YM + (i - (len(yollar) - 1) / 2) * 320 for i in range(len(yollar))]
     for (ad, ik), y in zip(yollar, ys):
-        kontrol = (W / 2, y + (y - 760) * 1.0)  # eğrinin ortası tam y'de
+        kontrol = (W / 2, y + (y - YM) * 1.0)  # eğrinin ortası tam y'de
         nok = egri(d, (sol[0] + 160, sol[1]), kontrol, (sag[0] - 175, sag[1]), ALTIN, 9)
         ok_ucu(d, nok[-4], nok[-1], ALTIN, 44)
         orta = nok[len(nok) // 2]
         cx, cy = orta[0], orta[1]
         d.ellipse([P(cx - 112, cy - 112), P(cx + 112, cy + 112)], fill=(10, 16, 26), outline=ALTIN, width=6 * S)
         IKON[ik](d, cx, cy, 70)
-        metin(d, (cx, cy + 168), ad, fa(60), BEYAZ, aralik=3)
+        metin(d, (cx, cy + 150), ad, fa(58), BEYAZ, aralik=3)
     return bitir(im)
 
 
