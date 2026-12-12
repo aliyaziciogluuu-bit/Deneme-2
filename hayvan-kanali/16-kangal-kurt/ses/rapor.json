@@ -178,11 +178,11 @@
  },
  "025": {
   "yazi": "Birinci yol: gece ağıl.",
-  "duyulan": "Birinci yol, gece ağıldı.",
-  "hata": 1,
-  "sure": 1.76,
+  "duyulan": "Birinci Yol, Gece Ağal",
+  "hata": 0,
+  "sure": 1.84,
   "uygun": true,
-  "yonetmen": "12.12.2026 02:00 seslendirme yönetmeni: YAZIM farkı (large-v3, 6 koşu; ses doğru). 028 sınırda, kanal sahibi dinleme listesinde."
+  "tek_basina": true
  },
  "026": {
   "yazi": "Gece ağılda ne oluyor?",
