@@ -1,0 +1,75 @@
+{
+ "not": "Blender: araclar/blender/kombi_sahne.py t1–t7 (dikey); sN_yazisiz = ETIKETSIZ=1 (ilk kare ve yakınlaşma çekimleri).",
+ "gorseller": [
+  {
+   "ad": "t1",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "t1_yazisiz",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "t2",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "t2_yazisiz",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "t3",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "t3_yazisiz",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "t4",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "t4_yazisiz",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "t5",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "t5_yazisiz",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "t6",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "t6_yazisiz",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "t7",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "t7_yazisiz",
+   "oran": "9:16",
+   "bas": null
+  }
+ ]
+}
