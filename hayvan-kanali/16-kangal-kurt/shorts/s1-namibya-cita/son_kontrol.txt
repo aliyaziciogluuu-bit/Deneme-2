@@ -1,14 +1,14 @@
 [GEÇTİ] Video, ses ve senaryodan yeni 
 [GEÇTİ] Cümle cümle ses doğrulaması 9/9 cümle doğrulandı
 [GEÇTİ] Görüntü biçimi 1080x1920 30 fps h264/aac
-[GEÇTİ] Video ve ses süresi tutarlı video 34.4 sn, ses 34.4 sn
-[GEÇTİ] Shorts süresi (≤ 60 sn) 34.4 sn
-[GEÇTİ] Ses yüksekliği (-16..-13 LUFS, tepe ≤ -1 dBTP) -15.1 LUFS, tepe -1.4 dBTP
+[GEÇTİ] Video ve ses süresi tutarlı video 34.8 sn, ses 34.8 sn
+[GEÇTİ] Shorts süresi (≤ 60 sn) 34.8 sn
+[GEÇTİ] Ses yüksekliği (-16..-13 LUFS, tepe ≤ -1 dBTP) -15.0 LUFS, tepe -1.4 dBTP
 [GEÇTİ] Siyah kare yok 
 [GEÇTİ] Donmuş görüntü yok (4 sn+) 
-[KALDI] Bitmiş videoda anlatım = senaryo (cümle cümle) 8/9 cümle birebir, toplam 2/65 kelime farkı; large-v3 ikinci dinlemeyle doğrulanan: ['002']
+[GEÇTİ] Bitmiş videoda anlatım = senaryo (cümle cümle) 9/9 cümle birebir, toplam 1/65 kelime farkı; large-v3 ikinci dinlemeyle doğrulanan: ['002']
 [GEÇTİ] Shorts kadrajı: baş yazı bandının altında 
-[GEÇTİ] Altyazı zamanlaması 17 altyazı, son 32.2 sn
+[GEÇTİ] Altyazı zamanlaması 17 altyazı, son 32.6 sn
 [GEÇTİ] Altyazı uzunluğu en uzun 38 karakter
 [GEÇTİ] Başlık uzunluğu 40 karakter
 [GEÇTİ] Açıklama uzunluğu ve karakterleri 913 karakter

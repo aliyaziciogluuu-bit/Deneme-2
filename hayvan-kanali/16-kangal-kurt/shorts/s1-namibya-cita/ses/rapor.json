@@ -43,10 +43,11 @@
  },
  "006": {
   "yazi": "Görünen o ki köpek çitayı yenmiyor, öldürme nedenini azaltıyor.",
-  "duyulan": "Görünen o ki, köpek çıtayı yenmiyor, öldürme nedenini azaltıyor.",
-  "hata": 1,
-  "sure": 3.82,
-  "uygun": true
+  "duyulan": "Görünen o ki, köpek çitayı yenmiyor, öldürme nedenini azaltıyor.",
+  "hata": 0,
+  "sure": 4.28,
+  "uygun": true,
+  "tek_basina": true
  },
  "007": {
   "yazi": "Peki kangal bir kurtla karşılaşırsa ne olur?",

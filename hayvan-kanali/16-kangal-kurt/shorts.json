@@ -16,18 +16,17 @@
     "KANGAL ÇİTAYI",
     "KURTARDI!"
    ],
-   "kapsam": "Uzun videodaki 72-85 numaralı cümleler (senaryo.json 0 tabanlı), kısaltılmış. İlk cümle 78'in başına 'Namibya'da' eklenerek; 'hesaplara göre' çekincesi korundu. 75'ten 'Sonra bu' atıldı. 79'daki 'Bildirilene göre ... yüzde sekseninden fazlasında' çekincesi korundu. Yeni bilgi yok; 'kim kazanır' cevabı verilmiyor, uzun videoya yönlendiriliyor. Dövüş/ısırma/kan görseli yok. Patron 12.12 17:50: 'Kim kazandığı belli değil' cümlesi (belirsiz, kopma riski) çıkarıldı; kapanış sorusu uzun videonun başlığına bağlandı.",
+   "kapsam": "Uzun videodaki 72-85 numaralı cümleler (senaryo.json 0 tabanlı), kısaltılmış. İlk cümle 78'in başına 'Namibya'da' eklenerek; 'hesaplara göre' çekincesi korundu. 75'ten 'Sonra bu' atıldı. 79'daki 'Bildirilene göre ... yüzde sekseninden fazlasında' çekincesi korundu. Yeni bilgi yok; 'kim kazanır' cevabı verilmiyor, uzun videoya yönlendiriliyor. Dövüş/ısırma/kan görseli yok. Patron 12.12 17:50: 'Kim kazandığı belli değil' cümlesi (belirsiz, kopma riski) çıkarıldı; kapanış sorusu uzun videonun başlığına bağlandı. 18:05 patron: ilk kare klipte çita küçük ve çalının arkasındaydı; yakın plan durağan görsel + hızlı yakınlaşmayla değiştirildi.",
    "cumleler": [
     {
      "yazi": "Namibya'da çiftçilerin öldürdüğü çita sayısı hesaplara göre belirgin düştü.",
      "gorsel": "nam_cita_savan",
-     "x": 0.35,
-     "klip": "nam_cita_savan_k",
-     "kx": 0.28,
-     "kz": 1.7,
-     "ky": 0.62,
-     "aw": 0.5,
-     "ay": 0.6
+     "x": 0.33,
+     "aw": 0.6,
+     "ay": 0.6,
+     "x2": 0.35,
+     "w": 0.38,
+     "y": 0.58
     },
     {
      "yazi": "Çiftçilere kangal köpekleri vermeye başlandı.",
