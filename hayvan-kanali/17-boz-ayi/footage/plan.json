@@ -3,19 +3,19 @@
   "cumle": 0,
   "dosya": "footage/yz_patika_a.mp4",
   "sure": 3.2,
-  "not": "Yürüyüşçü patikada, arkadan görünüyor, yüz yok (NPS Visitors Hiking, Colorado, Montana değil). Numaralama: senaryo.json'da tüm bölümlerin cümleleri düz sırayla, 0'dan."
+  "not": "önceki tur (ayrıntı aşağıdaki önceki tur tablosunda)"
  },
  {
   "cumle": 1,
   "dosya": "footage/yz_patika_b.mp4",
   "sure": 5.5,
-  "not": "İki yürüyüşçü uzaklaşıyor, yüz yok. Çantadaki küçük yazı okunmuyor. Ayı yok."
+  "not": "önceki tur (ayrıntı aşağıdaki önceki tur tablosunda)"
  },
  {
   "cumle": 2,
-  "dosya": null,
-  "sure": null,
-  "not": "patronun px_ parçaları (bu listede atanmadı)"
+  "dosya": "footage/px_yuz_a.mp4",
+  "sure": 6.0,
+  "not": "patronun Pexels parçası (lisans: footage/lisanslar_pexels.md); kurguda cümle süresine kısaltılacak"
  },
  {
   "cumle": 3,
@@ -33,25 +33,25 @@
   "cumle": 5,
   "dosya": null,
   "sure": null,
-  "not": "patronun px_ parçaları (bu listede atanmadı)"
+  "not": "yok: bu davranışı (koşma, ayağa kalkma, koklama, dönme, sinsi izleme vb.) gösteren temiz boz ayı çekimi kalmadı. NPS adaylarının uygun bölümleri başka cümlelerde kullanıldı, kalanlar karlı, yazılı, kafes/tasma ya da üçüncü taraf. Commons USFWS boz ayı videoları (PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
  },
  {
   "cumle": 6,
-  "dosya": null,
-  "sure": null,
-  "not": "patronun px_ parçaları (bu listede atanmadı)"
+  "dosya": "footage/nps_yuruyen_orman_a.mp4",
+  "sure": 3.5,
+  "not": "yürüyüşçü orman patikasında arkadan, yüz yok | kaynak: Mount Rainier Experience: Eastside Trail (mora-EastsideTrailFinal_1280x720.mp4)"
  },
  {
   "cumle": 7,
-  "dosya": null,
-  "sure": null,
-  "not": "patronun px_ parçaları (bu listede atanmadı)"
+  "dosya": "footage/px_yaprak_a.mp4",
+  "sure": 6.5,
+  "not": "patronun Pexels parçası (lisans: footage/lisanslar_pexels.md); kurguda cümle süresine kısaltılacak"
  },
  {
   "cumle": 8,
-  "dosya": null,
-  "sure": null,
-  "not": "patronun px_ parçaları (bu listede atanmadı)"
+  "dosya": "footage/px_yaprak_b.mp4",
+  "sure": 6.0,
+  "not": "patronun Pexels parçası (lisans: footage/lisanslar_pexels.md); kurguda cümle süresine kısaltılacak"
  },
  {
   "cumle": 9,
@@ -75,55 +75,55 @@
   "cumle": 12,
   "dosya": "footage/nps_kovan_giris.mp4",
   "sure": 6.5,
-  "not": "Bal arıları polenle kovan girişinde (Keweenaw NHP). Dağ ya da arılık genel planı değil, yakın çekim."
+  "not": "önceki tur (ayrıntı aşağıdaki önceki tur tablosunda)"
  },
  {
   "cumle": 13,
-  "dosya": "footage/nps_boz_uzaklas.mp4",
-  "sure": 7.0,
-  "not": "Grizzly karlı ağaçların arasına yürüyüp uzaklaşıyor (Yellowstone, erken ilkbahar)."
+  "dosya": null,
+  "sure": null,
+  "not": "yok: bu davranışı (koşma, ayağa kalkma, koklama, dönme, sinsi izleme vb.) gösteren temiz boz ayı çekimi kalmadı. NPS adaylarının uygun bölümleri başka cümlelerde kullanıldı, kalanlar karlı, yazılı, kafes/tasma ya da üçüncü taraf. Commons USFWS boz ayı videoları (PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
  },
  {
   "cumle": 14,
   "dosya": null,
   "sure": null,
-  "not": "yok: NPS'de uygun görüntü yok; Commons adayları 429 yüzünden indirilemedi (arıcı: Kodune mee võtmine CC0, Manually honey extraction CC BY-SA 4.0)."
+  "not": "yok: arıcılık/kovan/petek görüntüsü. NPS'te kullanılabilir arıcı çekimi yok (yalnız Keweenaw kovan girişi, 12'de kullanıldı). Commons adayları (Kodune mee võtmine CC0, Désoperculage manuel de cadres CC BY-SA, USDA NRCS apiary PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
  },
  {
   "cumle": 15,
-  "dosya": null,
-  "sure": null,
-  "not": "yok: NPS'de uygun görüntü yok; Commons adayları 429 yüzünden indirilemedi (köy: Бозовце 03 CC BY-SA 4.0)."
+  "dosya": "footage/nps_aksam_cayir.mp4",
+  "sure": 3.2,
+  "not": "akşam güneşi, sessiz dağ çayırı (köy görünmüyor) | kaynak: Fall B-roll (Great Smoky Mountains NP, 1080p)"
  },
  {
   "cumle": 16,
-  "dosya": "footage/nps_boz_orman_a.mp4",
-  "sure": 6.0,
-  "not": "Grizzly karlı orman kenarında yürüyor."
+  "dosya": "footage/nps_boz_dere_a.mp4",
+  "sure": 3.0,
+  "not": "kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
  },
  {
   "cumle": 17,
   "dosya": null,
   "sure": null,
-  "not": "yok: NPS'de uygun görüntü yok; Commons adayları 429 yüzünden indirilemedi (petek: Désoperculage manuel de cadres CC BY-SA 4.0)."
+  "not": "yok: arıcılık/kovan/petek görüntüsü. NPS'te kullanılabilir arıcı çekimi yok (yalnız Keweenaw kovan girişi, 12'de kullanıldı). Commons adayları (Kodune mee võtmine CC0, Désoperculage manuel de cadres CC BY-SA, USDA NRCS apiary PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
  },
  {
   "cumle": 18,
   "dosya": null,
   "sure": null,
-  "not": "yok: NPS'de uygun görüntü yok; Commons adayları 429 yüzünden indirilemedi (bal: Manually honey extraction CC BY-SA 4.0)."
+  "not": "yok: arıcılık/kovan/petek görüntüsü. NPS'te kullanılabilir arıcı çekimi yok (yalnız Keweenaw kovan girişi, 12'de kullanıldı). Commons adayları (Kodune mee võtmine CC0, Désoperculage manuel de cadres CC BY-SA, USDA NRCS apiary PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
  },
  {
   "cumle": 19,
   "dosya": null,
   "sure": null,
-  "not": "yok: NPS'de uygun görüntü yok; Commons adayları 429 yüzünden indirilemedi (larva: Queen honey bee laying eggs CC BY-SA 3.0)."
+  "not": "yok: arıcılık/kovan/petek görüntüsü. NPS'te kullanılabilir arıcı çekimi yok (yalnız Keweenaw kovan girişi, 12'de kullanıldı). Commons adayları (Kodune mee võtmine CC0, Désoperculage manuel de cadres CC BY-SA, USDA NRCS apiary PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
  },
  {
   "cumle": 20,
-  "dosya": "footage/nps_boz_orman_b.mp4",
-  "sure": 4.9,
-  "not": "Grizzly karlı nehir kıyısında kameraya doğru yürüyor, tek çekim."
+  "dosya": "footage/nps_boz_sazlik_a.mp4",
+  "sure": 3.0,
+  "not": "kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
  },
  {
   "cumle": 21,
@@ -135,132 +135,1188 @@
   "cumle": 22,
   "dosya": "footage/nps_boz_cayir_a.mp4",
   "sure": 4.2,
-  "not": "Grizzly yeşil çayırda otluyor, arkası orman kenarı."
+  "not": "önceki tur (ayrıntı aşağıdaki önceki tur tablosunda)"
  },
  {
   "cumle": 23,
   "dosya": "footage/nps_boz_sonbahar_a.mp4",
   "sure": 5.3,
-  "not": "Dişi grizzly ve yavruları sarı-turuncu sonbahar çalılığında. Yavrulardan biri ayağa kalkıyor. Kaynak biraz yumuşak."
+  "not": "önceki tur (ayrıntı aşağıdaki önceki tur tablosunda)"
  },
  {
   "cumle": 24,
   "dosya": null,
   "sure": null,
-  "not": "yok: NPS'de uygun görüntü yok; Commons adayları 429 yüzünden indirilemedi (çerçeveli petek ve arıcı)."
+  "not": "yok: arıcılık/kovan/petek görüntüsü. NPS'te kullanılabilir arıcı çekimi yok (yalnız Keweenaw kovan girişi, 12'de kullanıldı). Commons adayları (Kodune mee võtmine CC0, Désoperculage manuel de cadres CC BY-SA, USDA NRCS apiary PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
  },
  {
   "cumle": 25,
   "dosya": null,
   "sure": null,
-  "not": "yok: arıcılık/köy/çit/yol görüntüsü NPS'de yok, Commons indirilemedi"
+  "not": "yok: arıcılık/kovan/petek görüntüsü. NPS'te kullanılabilir arıcı çekimi yok (yalnız Keweenaw kovan girişi, 12'de kullanıldı). Commons adayları (Kodune mee võtmine CC0, Désoperculage manuel de cadres CC BY-SA, USDA NRCS apiary PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
  },
  {
   "cumle": 26,
   "dosya": null,
   "sure": null,
-  "not": "yok: arıcılık/köy/çit/yol görüntüsü NPS'de yok, Commons indirilemedi"
+  "not": "yok: arıcılık/kovan/petek görüntüsü. NPS'te kullanılabilir arıcı çekimi yok (yalnız Keweenaw kovan girişi, 12'de kullanıldı). Commons adayları (Kodune mee võtmine CC0, Désoperculage manuel de cadres CC BY-SA, USDA NRCS apiary PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
  },
  {
   "cumle": 27,
-  "dosya": null,
-  "sure": null,
-  "not": "yok: arıcılık/köy/çit/yol görüntüsü NPS'de yok, Commons indirilemedi"
+  "dosya": "footage/nps_orman_yolu_a.mp4",
+  "sure": 3.2,
+  "not": "ormanın içinden geçen yol (havadan değil) | kaynak: Fall B-roll (Great Smoky Mountains NP, 1080p)"
  },
  {
   "cumle": 28,
   "dosya": null,
   "sure": null,
-  "not": "yok: arıcılık/köy/çit/yol görüntüsü NPS'de yok, Commons indirilemedi"
+  "not": "yok: arıcılık/kovan/petek görüntüsü. NPS'te kullanılabilir arıcı çekimi yok (yalnız Keweenaw kovan girişi, 12'de kullanıldı). Commons adayları (Kodune mee võtmine CC0, Désoperculage manuel de cadres CC BY-SA, USDA NRCS apiary PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
  },
  {
   "cumle": 29,
   "dosya": null,
   "sure": null,
-  "not": "yok: arıcılık/köy/çit/yol görüntüsü NPS'de yok, Commons indirilemedi"
+  "not": "yok: arıcılık/kovan/petek görüntüsü. NPS'te kullanılabilir arıcı çekimi yok (yalnız Keweenaw kovan girişi, 12'de kullanıldı). Commons adayları (Kodune mee võtmine CC0, Désoperculage manuel de cadres CC BY-SA, USDA NRCS apiary PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
  },
  {
   "cumle": 30,
   "dosya": null,
   "sure": null,
-  "not": "yok: arıcılık/köy/çit/yol görüntüsü NPS'de yok, Commons indirilemedi"
+  "not": "yok: arıcılık/kovan/petek görüntüsü. NPS'te kullanılabilir arıcı çekimi yok (yalnız Keweenaw kovan girişi, 12'de kullanıldı). Commons adayları (Kodune mee võtmine CC0, Désoperculage manuel de cadres CC BY-SA, USDA NRCS apiary PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
  },
  {
   "cumle": 31,
-  "dosya": null,
-  "sure": null,
-  "not": "yok: arıcılık/köy/çit/yol görüntüsü NPS'de yok, Commons indirilemedi"
+  "dosya": "footage/nps_gece_orman_a.mp4",
+  "sure": 3.0,
+  "not": "alacakaranlık→gece zaman atlamalı, ağaç siluetleri | kaynak: Instead, Your Own Campfire"
  },
  {
   "cumle": 32,
   "dosya": null,
   "sure": null,
-  "not": "yok: arıcılık/köy/çit/yol görüntüsü NPS'de yok, Commons indirilemedi"
+  "not": "yok: elektrikli çit / güneş paneli / bekçi köpeği görüntüsü NPS'te bulunamadı. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
  },
  {
   "cumle": 33,
   "dosya": null,
   "sure": null,
-  "not": "yok: arıcılık/köy/çit/yol görüntüsü NPS'de yok, Commons indirilemedi"
+  "not": "yok: elektrikli çit / güneş paneli / bekçi köpeği görüntüsü NPS'te bulunamadı. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
  },
  {
   "cumle": 34,
   "dosya": null,
   "sure": null,
-  "not": "yok: arıcılık/köy/çit/yol görüntüsü NPS'de yok, Commons indirilemedi"
+  "not": "yok: arıcılık/kovan/petek görüntüsü. NPS'te kullanılabilir arıcı çekimi yok (yalnız Keweenaw kovan girişi, 12'de kullanıldı). Commons adayları (Kodune mee võtmine CC0, Désoperculage manuel de cadres CC BY-SA, USDA NRCS apiary PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
  },
  {
   "cumle": 35,
   "dosya": null,
   "sure": null,
-  "not": "yok: arıcılık/köy/çit/yol görüntüsü NPS'de yok, Commons indirilemedi"
+  "not": "yok: elektrikli çit / güneş paneli / bekçi köpeği görüntüsü NPS'te bulunamadı. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
  },
  {
   "cumle": 36,
-  "dosya": null,
-  "sure": null,
-  "not": "yok: alacakaranlıkta ayı bulunamadı. İstenirse nps_boz_bahar ya da nps_boz_cali_a kullanılabilir (ama başka cümleye ayrıldılar)."
+  "dosya": "footage/nps_orman_calilik.mp4",
+  "sure": 3.8,
+  "not": "kaynak 720p, 1080p'ye büyütüldü | kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
  },
  {
   "cumle": 37,
-  "dosya": null,
-  "sure": null,
-  "not": "yok"
+  "dosya": "footage/nps_cicek_a.mp4",
+  "sure": 5.0,
+  "not": "çiçekli yamaç (arı kovanı yok) | kaynak: Grizzly Bear Research, GlacierCast (glac-GNPSL-GrizzlyBearResearch2_1280x720.mp4, altyazısız 720p sürüm)"
  },
  {
   "cumle": 38,
   "dosya": null,
   "sure": null,
-  "not": "yok"
+  "not": "yok: arıcılık/kovan/petek görüntüsü. NPS'te kullanılabilir arıcı çekimi yok (yalnız Keweenaw kovan girişi, 12'de kullanıldı). Commons adayları (Kodune mee võtmine CC0, Désoperculage manuel de cadres CC BY-SA, USDA NRCS apiary PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
  },
  {
   "cumle": 39,
   "dosya": null,
   "sure": null,
-  "not": "yok"
+  "not": "yok: Türkiye/Kafkasya köy, mezra ya da tarla nöbeti görüntüsü gerekiyor. Yalnız Commons'ta aday var, indirilemedi. ABD görüntüsüyle doldurulmadı. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
  },
  {
   "cumle": 40,
-  "dosya": null,
-  "sure": null,
-  "not": "yok: göz göze yakın çekim bulunamadı"
+  "dosya": "footage/px_yuz_b.mp4",
+  "sure": 8.03,
+  "not": "patronun Pexels parçası (lisans: footage/lisanslar_pexels.md); kurguda cümle süresine kısaltılacak"
+ },
+ {
+  "cumle": 41,
+  "dosya": "footage/nps_boz_karanlik_a.mp4",
+  "sure": 4.2,
+  "not": "koyu ormanda kıpırdayan ayı gölgesi, hareket bulanık | kaynak: Minute Out In It: A Bear Spray Story (Yellowstone)"
  },
  {
   "cumle": 42,
-  "dosya": "footage/nps_boz_bahar.mp4",
-  "sure": 6.0,
-  "not": "Öneri (ilk 75 sn dışında): grizzly karlı ormanda yürüyor, kameraya bakıyor."
+  "dosya": null,
+  "sure": null,
+  "not": "yok: bu davranışı (koşma, ayağa kalkma, koklama, dönme, sinsi izleme vb.) gösteren temiz boz ayı çekimi kalmadı. NPS adaylarının uygun bölümleri başka cümlelerde kullanıldı, kalanlar karlı, yazılı, kafes/tasma ya da üçüncü taraf. Commons USFWS boz ayı videoları (PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 43,
+  "dosya": "footage/px_yuz_c.mp4",
+  "sure": 8.03,
+  "not": "patronun Pexels parçası (lisans: footage/lisanslar_pexels.md); kurguda cümle süresine kısaltılacak"
+ },
+ {
+  "cumle": 44,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: bu davranışı (koşma, ayağa kalkma, koklama, dönme, sinsi izleme vb.) gösteren temiz boz ayı çekimi kalmadı. NPS adaylarının uygun bölümleri başka cümlelerde kullanıldı, kalanlar karlı, yazılı, kafes/tasma ya da üçüncü taraf. Commons USFWS boz ayı videoları (PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 45,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: bu davranışı (koşma, ayağa kalkma, koklama, dönme, sinsi izleme vb.) gösteren temiz boz ayı çekimi kalmadı. NPS adaylarının uygun bölümleri başka cümlelerde kullanıldı, kalanlar karlı, yazılı, kafes/tasma ya da üçüncü taraf. Commons USFWS boz ayı videoları (PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 46,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: bu davranışı (koşma, ayağa kalkma, koklama, dönme, sinsi izleme vb.) gösteren temiz boz ayı çekimi kalmadı. NPS adaylarının uygun bölümleri başka cümlelerde kullanıldı, kalanlar karlı, yazılı, kafes/tasma ya da üçüncü taraf. Commons USFWS boz ayı videoları (PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 47,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: bu davranışı (koşma, ayağa kalkma, koklama, dönme, sinsi izleme vb.) gösteren temiz boz ayı çekimi kalmadı. NPS adaylarının uygun bölümleri başka cümlelerde kullanıldı, kalanlar karlı, yazılı, kafes/tasma ya da üçüncü taraf. Commons USFWS boz ayı videoları (PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 48,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: bu davranışı (koşma, ayağa kalkma, koklama, dönme, sinsi izleme vb.) gösteren temiz boz ayı çekimi kalmadı. NPS adaylarının uygun bölümleri başka cümlelerde kullanıldı, kalanlar karlı, yazılı, kafes/tasma ya da üçüncü taraf. Commons USFWS boz ayı videoları (PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 49,
+  "dosya": "footage/nps_boz_cimen_yuruyus.mp4",
+  "sure": 3.9,
+  "not": "kaynak 720p, 1080p'ye büyütüldü | kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
+ },
+ {
+  "cumle": 50,
+  "dosya": "footage/nps_cayir_yuruyen_insan.mp4",
+  "sure": 3.0,
+  "not": "tek kişi arkadan, uzaklaşıyor | kaynak: Salt Marsh Short: Rhythms and Rewards, Lake Clark NP&P"
+ },
+ {
+  "cumle": 51,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 52,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: bu davranışı (koşma, ayağa kalkma, koklama, dönme, sinsi izleme vb.) gösteren temiz boz ayı çekimi kalmadı. NPS adaylarının uygun bölümleri başka cümlelerde kullanıldı, kalanlar karlı, yazılı, kafes/tasma ya da üçüncü taraf. Commons USFWS boz ayı videoları (PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 53,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: bu davranışı (koşma, ayağa kalkma, koklama, dönme, sinsi izleme vb.) gösteren temiz boz ayı çekimi kalmadı. NPS adaylarının uygun bölümleri başka cümlelerde kullanıldı, kalanlar karlı, yazılı, kafes/tasma ya da üçüncü taraf. Commons USFWS boz ayı videoları (PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 54,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 55,
+  "dosya": "footage/nps_yuruyen_tahta_a.mp4",
+  "sure": 3.7,
+  "not": "yürüyüşçü arkadan, tahta patika | kaynak: Peace on the Mountain, Mount Rainier NP"
+ },
+ {
+  "cumle": 56,
+  "dosya": "footage/nps_yuruyen_dere_a.mp4",
+  "sure": 4.5,
+  "not": "yürüyüşçü dere taşlarında yavaşça ilerliyor, arkadan | kaynak: Mount Rainier Experience: Eastside Trail (mora-EastsideTrailFinal_1280x720.mp4)"
  },
  {
   "cumle": 57,
   "dosya": "footage/nps_boz_cali_a.mp4",
   "sure": 3.7,
-  "not": "Öneri (ilk 75 sn dışında): grizzly yeşil çalılıkta sakin yürüyor."
+  "not": "önceki tur (ayrıntı aşağıdaki önceki tur tablosunda)"
+ },
+ {
+  "cumle": 58,
+  "dosya": "footage/nps_yuruyen_egrelti.mp4",
+  "sure": 4.4,
+  "not": "eğrelti otlu patikada yürüyüşçü uzaklaşıyor | kaynak: Mount Rainier Experience: Eastside Trail (mora-EastsideTrailFinal_1280x720.mp4)"
+ },
+ {
+  "cumle": 59,
+  "dosya": "footage/nps_yuruyen_dar_c.mp4",
+  "sure": 4.5,
+  "not": "yürüyüşçü patikada uzakta | kaynak: Mount Rainier Experience: Eastside Trail (mora-EastsideTrailFinal_1280x720.mp4)"
+ },
+ {
+  "cumle": 60,
+  "dosya": "footage/nps_dere_sabah.mp4",
+  "sure": 3.2,
+  "not": "sabah ormanda dere ve patika kenarı | kaynak: Fall B-roll (Great Smoky Mountains NP, 1080p)"
+ },
+ {
+  "cumle": 61,
+  "dosya": "footage/nps_boz_meyve_b.mp4",
+  "sure": 4.4,
+  "not": "grizzly meyve çalısında, sonbahar renkleri | kaynak: Grizzly Bear Research, GlacierCast (glac-GNPSL-GrizzlyBearResearch2_1280x720.mp4, altyazısız 720p sürüm)"
+ },
+ {
+  "cumle": 62,
+  "dosya": "footage/nps_cayir_yuruyen_insan_b.mp4",
+  "sure": 4.87,
+  "not": "kaynak 720p; kişi arkadan, uzakta, yüz yok | kaynak: Salt Marsh Short: Rhythms and Rewards, Lake Clark NP&P"
+ },
+ {
+  "cumle": 63,
+  "dosya": "footage/nps_orman_patika_bos.mp4",
+  "sure": 4.3,
+  "not": "boş tahta patika, sessiz orman | kaynak: Mount Rainier Experience: Eastside Trail (mora-EastsideTrailFinal_1280x720.mp4)"
+ },
+ {
+  "cumle": 64,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: bu davranışı (koşma, ayağa kalkma, koklama, dönme, sinsi izleme vb.) gösteren temiz boz ayı çekimi kalmadı. NPS adaylarının uygun bölümleri başka cümlelerde kullanıldı, kalanlar karlı, yazılı, kafes/tasma ya da üçüncü taraf. Commons USFWS boz ayı videoları (PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 65,
+  "dosya": "footage/nps_yuruyen_tahta_b.mp4",
+  "sure": 4.1,
+  "not": "yürüyüşçü arkadan, uzakta | kaynak: Peace on the Mountain, Mount Rainier NP"
+ },
+ {
+  "cumle": 66,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 67,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
  },
  {
   "cumle": 68,
   "dosya": "footage/nps_boz_yavru_a.mp4",
   "sure": 5.6,
-  "not": "Öneri (ilk 75 sn dışında): dişi grizzly ve yavrusu uzakta, devrik ağaçlı çayırda yürüyor. Ayılar karede küçük."
+  "not": "önceki tur (ayrıntı aşağıdaki önceki tur tablosunda)"
+ },
+ {
+  "cumle": 69,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 70,
+  "dosya": "footage/nps_dag_gol_yansima.mp4",
+  "sure": 6.47,
+  "not": "kaynak 720p | kaynak: Salt Marsh Short: Rhythms and Rewards, Lake Clark NP&P"
+ },
+ {
+  "cumle": 71,
+  "dosya": "footage/nps_gol_yansima_aksam.mp4",
+  "sure": 4.5,
+  "not": "kaynak 720p | kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
+ },
+ {
+  "cumle": 72,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: bu davranışı (koşma, ayağa kalkma, koklama, dönme, sinsi izleme vb.) gösteren temiz boz ayı çekimi kalmadı. NPS adaylarının uygun bölümleri başka cümlelerde kullanıldı, kalanlar karlı, yazılı, kafes/tasma ya da üçüncü taraf. Commons USFWS boz ayı videoları (PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 73,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: bu davranışı (koşma, ayağa kalkma, koklama, dönme, sinsi izleme vb.) gösteren temiz boz ayı çekimi kalmadı. NPS adaylarının uygun bölümleri başka cümlelerde kullanıldı, kalanlar karlı, yazılı, kafes/tasma ya da üçüncü taraf. Commons USFWS boz ayı videoları (PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 74,
+  "dosya": "footage/nps_agac_yukari_a.mp4",
+  "sure": 3.2,
+  "not": "ulu ağaçlara aşağıdan bakış | kaynak: Mount Rainier Experience: Eastside Trail (mora-EastsideTrailFinal_1280x720.mp4)"
+ },
+ {
+  "cumle": 75,
+  "dosya": "footage/nps_kara_ayi_agac_a.mp4",
+  "sure": 3.13,
+  "not": "Amerikan kara ayısı (boz ayı değil); üstteki siyah şerit kırpıldı | kaynak: American Black Bear B-Roll, Great Smoky Mountains NP"
+ },
+ {
+  "cumle": 76,
+  "dosya": "footage/nps_kara_ayi_agac_b.mp4",
+  "sure": 4.2,
+  "not": "Amerikan kara ayısı, ağaçta; üstteki siyah şerit kırpıldı | kaynak: American Black Bear B-Roll, Great Smoky Mountains NP"
+ },
+ {
+  "cumle": 77,
+  "dosya": "footage/nps_agac_yukari_b.mp4",
+  "sure": 4.3,
+  "not": "yüksek ağaç gövdelerine aşağıdan bakış | kaynak: Mount Rainier Experience: Eastside Trail (mora-EastsideTrailFinal_1280x720.mp4)"
+ },
+ {
+  "cumle": 78,
+  "dosya": "footage/nps_meyve_bahcesi_gece.mp4",
+  "sure": 5.5,
+  "not": "gündüz çekimi renk ayarıyla gece etkisi verildi (gerçek gece değil); zaman atlamalı | kaynak: A Year on the Fence, Capitol Reef NP"
+ },
+ {
+  "cumle": 79,
+  "dosya": "footage/nps_arastirmaci_cayir.mp4",
+  "sure": 4.87,
+  "not": "araştırmacılar uzakta, çayırda ölçüm (yüzler seçilmiyor) | kaynak: Salt Marsh Short: Meet Us at the Meadow, Lake Clark NP&P"
+ },
+ {
+  "cumle": 80,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 81,
+  "dosya": "footage/nps_orman_sik.mp4",
+  "sure": 4.5,
+  "not": "sık, ulu orman (gündüz) | kaynak: Mount Rainier Experience: Eastside Trail (mora-EastsideTrailFinal_1280x720.mp4)"
+ },
+ {
+  "cumle": 82,
+  "dosya": "footage/nps_bahce_geyik.mp4",
+  "sure": 3.3,
+  "not": "eski meyve ağaçları altında yatan wapiti geyiği (yaban hayatı bahçede) | kaynak: Historic Orchards: Wildlife Impacts, Redwood NP"
+ },
+ {
+  "cumle": 83,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 84,
+  "dosya": "footage/nps_meyve_bahcesi_sonbahar.mp4",
+  "sure": 4.13,
+  "not": "zaman atlamalı (günlük kare), titreme olabilir | kaynak: A Year on the Fence, Capitol Reef NP"
+ },
+ {
+  "cumle": 85,
+  "dosya": "footage/nps_dag_cayir_b.mp4",
+  "sure": 6.0,
+  "not": "dağ eteğinde geniş çayır (köy yok) | kaynak: Fall B-roll (Great Smoky Mountains NP, 1080p)"
+ },
+ {
+  "cumle": 86,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: Türkiye/Kafkasya köy, mezra ya da tarla nöbeti görüntüsü gerekiyor. Yalnız Commons'ta aday var, indirilemedi. ABD görüntüsüyle doldurulmadı. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 87,
+  "dosya": "footage/nps_kir_yolu_cit.mp4",
+  "sure": 5.0,
+  "not": "kırsal yol, çit, tarla ve dağ (ABD, Cades Cove) | kaynak: Fall B-roll (Great Smoky Mountains NP, 1080p)"
+ },
+ {
+  "cumle": 88,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: Türkiye/Kafkasya köy, mezra ya da tarla nöbeti görüntüsü gerekiyor. Yalnız Commons'ta aday var, indirilemedi. ABD görüntüsüyle doldurulmadı. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 89,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: Türkiye/Kafkasya köy, mezra ya da tarla nöbeti görüntüsü gerekiyor. Yalnız Commons'ta aday var, indirilemedi. ABD görüntüsüyle doldurulmadı. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 90,
+  "dosya": "footage/nps_dag_cayir_a.mp4",
+  "sure": 4.8,
+  "not": "Glacier: dağ ve orman kenarı çayır | kaynak: Grizzly Bear Research, GlacierCast (glac-GNPSL-GrizzlyBearResearch2_1280x720.mp4, altyazısız 720p sürüm)"
+ },
+ {
+  "cumle": 91,
+  "dosya": "footage/nps_orman_hava_a.mp4",
+  "sure": 4.0,
+  "not": "havadan iğne yapraklı orman ve kıvrımlı dere | kaynak: Lake Clark Virtual Field Trip (Lake Clark NP&P, 1080p)"
+ },
+ {
+  "cumle": 92,
+  "dosya": "footage/nps_orman_kiyisi_bahce.mp4",
+  "sure": 4.47,
+  "not": "orman kıyısında tarihi meyve bahçesi/çayır | kaynak: Historic Orchards: Wildlife Impacts, Redwood NP"
+ },
+ {
+  "cumle": 93,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: Türkiye/Kafkasya köy, mezra ya da tarla nöbeti görüntüsü gerekiyor. Yalnız Commons'ta aday var, indirilemedi. ABD görüntüsüyle doldurulmadı. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 94,
+  "dosya": "footage/nps_boz_meyve_a.mp4",
+  "sure": 3.2,
+  "not": "genç grizzly çalılıkta meyve yiyor | kaynak: Grizzly Bear Research, GlacierCast (glac-GNPSL-GrizzlyBearResearch2_1280x720.mp4, altyazısız 720p sürüm)"
+ },
+ {
+  "cumle": 95,
+  "dosya": "footage/nps_yaban_mersini.mp4",
+  "sure": 3.8,
+  "not": "kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
+ },
+ {
+  "cumle": 96,
+  "dosya": "footage/nps_sonbahar_orman_a.mp4",
+  "sure": 5.0,
+  "not": "sonbahar renkli dağ ormanı, önden düşen yaprak | kaynak: Fall B-roll (Great Smoky Mountains NP, 1080p)"
+ },
+ {
+  "cumle": 97,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: bu davranışı (koşma, ayağa kalkma, koklama, dönme, sinsi izleme vb.) gösteren temiz boz ayı çekimi kalmadı. NPS adaylarının uygun bölümleri başka cümlelerde kullanıldı, kalanlar karlı, yazılı, kafes/tasma ya da üçüncü taraf. Commons USFWS boz ayı videoları (PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 98,
+  "dosya": "footage/nps_boz_yakin_a.mp4",
+  "sure": 5.2,
+  "not": "yakın: çukur yüz, uzun pençe | kaynak: Short: When Bears Come Out Of Hibernation (Yellowstone)"
+ },
+ {
+  "cumle": 99,
+  "dosya": "footage/nps_boz_kazi_a.mp4",
+  "sure": 4.6,
+  "not": "grizzly toprak kazıyor | kaynak: Short: When Bears Come Out Of Hibernation (Yellowstone)"
+ },
+ {
+  "cumle": 100,
+  "dosya": "footage/nps_boz_sari_tuy.mp4",
+  "sure": 3.0,
+  "not": "açık (sarımsı) tüylü dişi, yakın | kaynak: Lake Clark Virtual Field Trip"
+ },
+ {
+  "cumle": 101,
+  "dosya": "footage/nps_kirmizi_meyve.mp4",
+  "sure": 3.2,
+  "not": "kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
+ },
+ {
+  "cumle": 102,
+  "dosya": "footage/nps_boz_otlak_a.mp4",
+  "sure": 5.0,
+  "not": "grizzly baharda otluyor, arkada küçük kar lekesi | kaynak: Short: When Bears Come Out Of Hibernation (Yellowstone)"
+ },
+ {
+  "cumle": 103,
+  "dosya": "footage/nps_boz_besin_a.mp4",
+  "sure": 3.0,
+  "not": "boz ayı sığ suda pençesiyle midye kazıyor (kan yok) | kaynak: Lake Clark Virtual Field Trip (Lake Clark NP&P, 1080p)"
+ },
+ {
+  "cumle": 104,
+  "dosya": "footage/nps_boz_yamac_a.mp4",
+  "sure": 5.0,
+  "not": "grizzly dağ yamacında yürüyor | kaynak: Grizzly Bear Research, GlacierCast (glac-GNPSL-GrizzlyBearResearch2_1280x720.mp4, altyazısız 720p sürüm)"
+ },
+ {
+  "cumle": 105,
+  "dosya": "footage/nps_boz_uzun_ot_bakis.mp4",
+  "sure": 5.9,
+  "not": "kaynak: Salt Marsh Short: Meet Us at the Meadow, Lake Clark NP&P"
+ },
+ {
+  "cumle": 106,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: mısır/buğday/tarım alanı. NPS'te temiz tarla çekimi bulunamadı (Cuyahoga B-roll ve Antietam taraması sonuçsuz). Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 107,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: mısır/buğday/tarım alanı. NPS'te temiz tarla çekimi bulunamadı (Cuyahoga B-roll ve Antietam taraması sonuçsuz). Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 108,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: mısır/buğday/tarım alanı. NPS'te temiz tarla çekimi bulunamadı (Cuyahoga B-roll ve Antietam taraması sonuçsuz). Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 109,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: mısır/buğday/tarım alanı. NPS'te temiz tarla çekimi bulunamadı (Cuyahoga B-roll ve Antietam taraması sonuçsuz). Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 110,
+  "dosya": "footage/nps_boz_nehir_aksam.mp4",
+  "sure": 6.0,
+  "not": "alacakaranlıkta nehir kıyısında boz ayı, uzak | kaynak: Katmai Virtual Field Trip (Katmai NP&P, 1080p)"
+ },
+ {
+  "cumle": 111,
+  "dosya": "footage/nps_gece_orman_b.mp4",
+  "sure": 4.4,
+  "not": "zaman atlamalı gece göğü, orman siluet | kaynak: Instead, Your Own Campfire"
+ },
+ {
+  "cumle": 112,
+  "dosya": "footage/nps_boz_yuruyus_a.mp4",
+  "sure": 4.6,
+  "not": "grizzly çayırda yürüyor | kaynak: Short: When Bears Come Out Of Hibernation (Yellowstone)"
+ },
+ {
+  "cumle": 113,
+  "dosya": "footage/nps_somon_nehir.mp4",
+  "sure": 4.6,
+  "not": "nehirde kırmızı somon sürüsü (canlı) | kaynak: Katmai Virtual Field Trip (Katmai NP&P, 1080p)"
+ },
+ {
+  "cumle": 114,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 115,
+  "dosya": "footage/nps_boz_orman_c.mp4",
+  "sure": 3.5,
+  "not": "ayı ormanda yürüyor, uzak | kaynak: Grizzly Bear Research, GlacierCast (glac-GNPSL-GrizzlyBearResearch2_1280x720.mp4, altyazısız 720p sürüm)"
+ },
+ {
+  "cumle": 116,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 117,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 118,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 119,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 120,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 121,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 122,
+  "dosya": "footage/nps_dag_gol_orman.mp4",
+  "sure": 5.27,
+  "not": "kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
+ },
+ {
+  "cumle": 123,
+  "dosya": "footage/nps_vadi_hava_a.mp4",
+  "sure": 4.5,
+  "not": "havadan dağ vadisi ve orman (logo bitmiş) | kaynak: Lake Clark Virtual Field Trip (Lake Clark NP&P, 1080p)"
+ },
+ {
+  "cumle": 124,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 125,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 126,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 127,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 128,
+  "dosya": "footage/nps_dag_bulut_orman.mp4",
+  "sure": 5.1,
+  "not": "kaynak: Peace on the Mountain, Mount Rainier NP"
+ },
+ {
+  "cumle": 129,
+  "dosya": "footage/nps_kasinma_agac.mp4",
+  "sure": 4.5,
+  "not": "ayı ağaca sırtını sürtüyor (kıl tuzağı ağacı); tür kesin değil, kara ayı olabilir | kaynak: Grizzly Bear Research, GlacierCast (glac-GNPSL-GrizzlyBearResearch2_1280x720.mp4, altyazısız 720p sürüm)"
+ },
+ {
+  "cumle": 130,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 131,
+  "dosya": "footage/nps_yol_nehir_hava.mp4",
+  "sure": 3.7,
+  "not": "üstten 1440x810 kırpma (alttaki gömülü altyazı dışarıda) | kaynak: US Highway 26/89/191 Construction, Grand Teton NP"
+ },
+ {
+  "cumle": 132,
+  "dosya": "footage/nps_orman_nehir_hava.mp4",
+  "sure": 4.3,
+  "not": "kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
+ },
+ {
+  "cumle": 133,
+  "dosya": "footage/nps_yol_nehir_hava_b.mp4",
+  "sure": 5.07,
+  "not": "üstten 1440x810 kırpma (alttaki gömülü altyazı dışarıda) | kaynak: US Highway 26/89/191 Construction, Grand Teton NP"
+ },
+ {
+  "cumle": 134,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: inşaat/yapılaşma görüntüsü bulunamadı (Grand Teton yol videosunda yalnız nehir ve yol var). Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 135,
+  "dosya": "footage/nps_orman_nehir_hava_b.mp4",
+  "sure": 4.7,
+  "not": "kaynak 720p; bozulmamış orman (kesim görüntüsü değil) | kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
+ },
+ {
+  "cumle": 136,
+  "dosya": "footage/nps_dag_yolu_a.mp4",
+  "sure": 3.7,
+  "not": "ormandan geçen boş dağ yolu | kaynak: Fall B-roll (Great Smoky Mountains NP, 1080p)"
+ },
+ {
+  "cumle": 137,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: bu davranışı (koşma, ayağa kalkma, koklama, dönme, sinsi izleme vb.) gösteren temiz boz ayı çekimi kalmadı. NPS adaylarının uygun bölümleri başka cümlelerde kullanıldı, kalanlar karlı, yazılı, kafes/tasma ya da üçüncü taraf. Commons USFWS boz ayı videoları (PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 138,
+  "dosya": "footage/nps_sonbahar_orman_b.mp4",
+  "sure": 3.2,
+  "not": "korunan sonbahar ormanı; sağ kenarda taş duvar | kaynak: Fall B-roll (Great Smoky Mountains NP, 1080p)"
+ },
+ {
+  "cumle": 139,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 140,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 141,
+  "dosya": "footage/nps_cayir_orman_kiyisi.mp4",
+  "sure": 3.17,
+  "not": "kaynak 720p | kaynak: Salt Marsh Short: Rhythms and Rewards, Lake Clark NP&P"
+ },
+ {
+  "cumle": 142,
+  "dosya": "footage/nps_kamp_yemek_a.mp4",
+  "sure": 3.1,
+  "not": "kamp ocağında tencere, yalnız eller | kaynak: Camping in Parks"
+ },
+ {
+  "cumle": 143,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: yayla, piknik artığı, çadır ya da yayla sofrası. NPS kamp videosunda (Camping in Parks) yalnız iki el çekimi temiz (142 ve 155'te kullanıldı), kalanında yüzler ve yazı var. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 144,
+  "dosya": "footage/nps_kamp_gece.mp4",
+  "sure": 4.8,
+  "not": "gece, ağaçların ardında çadır/ateş ışığı | kaynak: Instead, Your Own Campfire"
+ },
+ {
+  "cumle": 145,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: yayla, piknik artığı, çadır ya da yayla sofrası. NPS kamp videosunda (Camping in Parks) yalnız iki el çekimi temiz (142 ve 155'te kullanıldı), kalanında yüzler ve yazı var. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 146,
+  "dosya": "footage/nps_yamac_hava.mp4",
+  "sure": 5.0,
+  "not": "yüksek yeşil dağ yamacı | kaynak: Katmai Virtual Field Trip (Katmai NP&P, 1080p)"
+ },
+ {
+  "cumle": 147,
+  "dosya": "footage/nps_dag_cayir_cicek.mp4",
+  "sure": 4.27,
+  "not": "yazın dağ çayırı, acı bakla çiçekleri | kaynak: Salt Marsh Short: Meet Us at the Meadow, Lake Clark NP&P"
+ },
+ {
+  "cumle": 148,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: mısır/buğday/tarım alanı. NPS'te temiz tarla çekimi bulunamadı (Cuyahoga B-roll ve Antietam taraması sonuçsuz). Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 149,
+  "dosya": "footage/nps_dag_cayir_uzak_ayi.mp4",
+  "sure": 3.83,
+  "not": "geniş çayır, çok uzakta küçük ayı | kaynak: Salt Marsh Short: Meet Us at the Meadow, Lake Clark NP&P"
+ },
+ {
+  "cumle": 150,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 151,
+  "dosya": "footage/nps_boz_cayir_b.mp4",
+  "sure": 6.0,
+  "not": "grizzly yeşil çayırda yürüyor | kaynak: Minute Out In It: A Bear Spray Story (Yellowstone)"
+ },
+ {
+  "cumle": 152,
+  "dosya": "footage/px_yol.mp4",
+  "sure": 6.5,
+  "not": "patronun Pexels parçası (lisans: footage/lisanslar_pexels.md); kurguda cümle süresine kısaltılacak"
+ },
+ {
+  "cumle": 153,
+  "dosya": "footage/nps_boz_lamar_uzak.mp4",
+  "sure": 4.67,
+  "not": "ortadan %70 kırpma (ayı uzakta) | kaynak: Grizzly #211 in Lamar Valley"
+ },
+ {
+  "cumle": 154,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: bu davranışı (koşma, ayağa kalkma, koklama, dönme, sinsi izleme vb.) gösteren temiz boz ayı çekimi kalmadı. NPS adaylarının uygun bölümleri başka cümlelerde kullanıldı, kalanlar karlı, yazılı, kafes/tasma ya da üçüncü taraf. Commons USFWS boz ayı videoları (PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 155,
+  "dosya": "footage/nps_kamp_yemek_b.mp4",
+  "sure": 3.1,
+  "not": "kamp ocağında yemek, yalnız eller | kaynak: Camping in Parks"
+ },
+ {
+  "cumle": 156,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: yayla, piknik artığı, çadır ya da yayla sofrası. NPS kamp videosunda (Camping in Parks) yalnız iki el çekimi temiz (142 ve 155'te kullanıldı), kalanında yüzler ve yazı var. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 157,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: yayla, piknik artığı, çadır ya da yayla sofrası. NPS kamp videosunda (Camping in Parks) yalnız iki el çekimi temiz (142 ve 155'te kullanıldı), kalanında yüzler ve yazı var. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 158,
+  "dosya": "footage/px_yaprak_c.mp4",
+  "sure": 6.0,
+  "not": "patronun Pexels parçası (lisans: footage/lisanslar_pexels.md); kurguda cümle süresine kısaltılacak"
+ },
+ {
+  "cumle": 159,
+  "dosya": "footage/nps_alacakaranlik_cayir.mp4",
+  "sure": 3.57,
+  "not": "ayı çok uzakta, küçük | kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
+ },
+ {
+  "cumle": 160,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 161,
+  "dosya": "footage/nps_boz_uzaklas.mp4",
+  "sure": 7.0,
+  "not": "önceki tur (ayrıntı aşağıdaki önceki tur tablosunda)"
+ },
+ {
+  "cumle": 162,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: in/kaya yarığı (karlı) görüntüsü bulunamadı. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 163,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 164,
+  "dosya": "footage/nps_boz_bahar.mp4",
+  "sure": 6.0,
+  "not": "önceki tur (ayrıntı aşağıdaki önceki tur tablosunda)"
+ },
+ {
+  "cumle": 165,
+  "dosya": "footage/nps_boz_yatan_a.mp4",
+  "sure": 3.6,
+  "not": "grizzly çimende yatıyor | kaynak: Short: When Bears Come Out Of Hibernation (Yellowstone)"
+ },
+ {
+  "cumle": 166,
+  "dosya": "footage/nps_boz_ruzgar_cimen.mp4",
+  "sure": 3.2,
+  "not": "kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
+ },
+ {
+  "cumle": 167,
+  "dosya": "footage/px_yatan_a.mp4",
+  "sure": 7.53,
+  "not": "patronun Pexels parçası (lisans: footage/lisanslar_pexels.md); kurguda cümle süresine kısaltılacak"
+ },
+ {
+  "cumle": 168,
+  "dosya": "footage/nps_sisli_bataklik_orman.mp4",
+  "sure": 4.07,
+  "not": "sisli hava, orman kıyısı (kar yok) | kaynak: Salt Marsh Short: Rhythms and Rewards, Lake Clark NP&P"
+ },
+ {
+  "cumle": 169,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: in/kaya yarığı (karlı) görüntüsü bulunamadı. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 170,
+  "dosya": "footage/nps_kayalik_alpin.mp4",
+  "sure": 4.0,
+  "not": "kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
+ },
+ {
+  "cumle": 171,
+  "dosya": "footage/nps_seyrek_ladin.mp4",
+  "sure": 3.6,
+  "not": "kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
+ },
+ {
+  "cumle": 172,
+  "dosya": "footage/nps_boz_cift_a.mp4",
+  "sure": 5.0,
+  "not": "iki yetişkin ayı birlikte, kırağılı çalılık | kaynak: Minute Out In It: A Bear Spray Story (Yellowstone)"
+ },
+ {
+  "cumle": 173,
+  "dosya": "footage/nps_cayir_susen.mp4",
+  "sure": 5.9,
+  "not": "bahar çayırı, süsen çiçeği (ayı yok) | kaynak: Salt Marsh Short: Meet Us at the Meadow, Lake Clark NP&P"
+ },
+ {
+  "cumle": 174,
+  "dosya": "footage/nps_sisli_orman.mp4",
+  "sure": 3.37,
+  "not": "sisli orman (kar yok) | kaynak: Peace on the Mountain, Mount Rainier NP"
+ },
+ {
+  "cumle": 175,
+  "dosya": "footage/nps_anne_yavru_kiyi_a.mp4",
+  "sure": 4.0,
+  "not": "kaynak: Salt Marsh Short: Rhythms and Rewards, Lake Clark NP&P"
+ },
+ {
+  "cumle": 176,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 177,
+  "dosya": "footage/nps_boz_uzun_cimen.mp4",
+  "sure": 4.67,
+  "not": "kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
+ },
+ {
+  "cumle": 178,
+  "dosya": "footage/nps_sonbahar_tepe.mp4",
+  "sure": 4.4,
+  "not": "sonbahar renkli orman tepesi | kaynak: Fall B-roll (Great Smoky Mountains NP, 1080p)"
+ },
+ {
+  "cumle": 179,
+  "dosya": "footage/nps_yavru_kumsal.mp4",
+  "sure": 3.2,
+  "not": "küçük yavru kumsalda koşuyor | kaynak: Lake Clark Virtual Field Trip (Lake Clark NP&P, 1080p)"
+ },
+ {
+  "cumle": 180,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 181,
+  "dosya": "footage/nps_anne_yavru_a.mp4",
+  "sure": 4.77,
+  "not": "dişi grizzly ve iki yavru, sarı çayır | kaynak: Minute Out In It: A Bear Spray Story (Yellowstone)"
+ },
+ {
+  "cumle": 182,
+  "dosya": "footage/nps_anne_yavru_cayir_a.mp4",
+  "sure": 4.57,
+  "not": "kaynak: Salt Marsh Short: Meet Us at the Meadow, Lake Clark NP&P"
+ },
+ {
+  "cumle": 183,
+  "dosya": "footage/nps_anne_yavru_b.mp4",
+  "sure": 3.6,
+  "not": "anne ve yavru uzakta yürüyor, kaynak yumuşak | kaynak: Minute Out In It: A Bear Spray Story (Yellowstone)"
+ },
+ {
+  "cumle": 184,
+  "dosya": "footage/nps_yavru_kumsal_b.mp4",
+  "sure": 3.4,
+  "not": "kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
+ },
+ {
+  "cumle": 185,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: bu davranışı (koşma, ayağa kalkma, koklama, dönme, sinsi izleme vb.) gösteren temiz boz ayı çekimi kalmadı. NPS adaylarının uygun bölümleri başka cümlelerde kullanıldı, kalanlar karlı, yazılı, kafes/tasma ya da üçüncü taraf. Commons USFWS boz ayı videoları (PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 186,
+  "dosya": "footage/nps_anne_yavru_d.mp4",
+  "sure": 3.6,
+  "not": "anne ve yavrular orman kenarında (balıklı kısım kesimin dışında) | kaynak: Katmai Virtual Field Trip (Katmai NP&P, 1080p)"
+ },
+ {
+  "cumle": 187,
+  "dosya": "footage/nps_anne_yavru_c.mp4",
+  "sure": 4.6,
+  "not": "dişi boz ayı ve yavrular sazlık çayırda, yakın | kaynak: Lake Clark Virtual Field Trip (Lake Clark NP&P, 1080p)"
+ },
+ {
+  "cumle": 188,
+  "dosya": "footage/nps_yavru_cayir.mp4",
+  "sure": 4.0,
+  "not": "yavru tek başına çiçekli çayırda | kaynak: Katmai Virtual Field Trip (Katmai NP&P, 1080p)"
+ },
+ {
+  "cumle": 189,
+  "dosya": "footage/nps_anne_dikkat_a.mp4",
+  "sure": 5.0,
+  "not": "anne kameraya bakıyor, yavrusu yanında | kaynak: Lake Clark Virtual Field Trip (Lake Clark NP&P, 1080p)"
+ },
+ {
+  "cumle": 190,
+  "dosya": "footage/nps_boz_bakis_a.mp4",
+  "sure": 4.2,
+  "not": "grizzly patikada dönüp bakıyor | kaynak: Short: When Bears Come Out Of Hibernation (Yellowstone)"
+ },
+ {
+  "cumle": 191,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: sisli patikada yürüyüşçü grubu. Uygun NPS çekimi başta (0, 1, 6, 55, 56, 58, 59, 65, 193, 194, 201) kullanıldı. Glacier Bear Safety baştan sona altyazılı olduğu için kullanılmadı."
+ },
+ {
+  "cumle": 192,
+  "dosya": "footage/nps_sis_yamac.mp4",
+  "sure": 3.5,
+  "not": "sisli yamaçta tek, çok küçük yürüyüş silueti; yüz yok | kaynak: Katmai Virtual Field Trip (Katmai NP&P, 1080p)"
+ },
+ {
+  "cumle": 193,
+  "dosya": "footage/nps_yuruyen_dar_a.mp4",
+  "sure": 4.4,
+  "not": "dar patikada yürüyüşçü, önde bulanık yosun | kaynak: Mount Rainier Experience: Eastside Trail (mora-EastsideTrailFinal_1280x720.mp4)"
+ },
+ {
+  "cumle": 194,
+  "dosya": "footage/nps_yuruyen_dar_b.mp4",
+  "sure": 3.5,
+  "not": "yürüyüşçü yeşil patikada uzaklaşıyor | kaynak: Mount Rainier Experience: Eastside Trail (mora-EastsideTrailFinal_1280x720.mp4)"
+ },
+ {
+  "cumle": 195,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: bu davranışı (koşma, ayağa kalkma, koklama, dönme, sinsi izleme vb.) gösteren temiz boz ayı çekimi kalmadı. NPS adaylarının uygun bölümleri başka cümlelerde kullanıldı, kalanlar karlı, yazılı, kafes/tasma ya da üçüncü taraf. Commons USFWS boz ayı videoları (PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 196,
+  "dosya": "footage/nps_boz_gelgit_yuruyus.mp4",
+  "sure": 3.0,
+  "not": "ayı uzakta, gelgit düzlüğünde yürüyor | kaynak: Salt Marsh Short: Meet Us at the Meadow, Lake Clark NP&P"
+ },
+ {
+  "cumle": 197,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 198,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 199,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: bu davranışı (koşma, ayağa kalkma, koklama, dönme, sinsi izleme vb.) gösteren temiz boz ayı çekimi kalmadı. NPS adaylarının uygun bölümleri başka cümlelerde kullanıldı, kalanlar karlı, yazılı, kafes/tasma ya da üçüncü taraf. Commons USFWS boz ayı videoları (PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 200,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: bu davranışı (koşma, ayağa kalkma, koklama, dönme, sinsi izleme vb.) gösteren temiz boz ayı çekimi kalmadı. NPS adaylarının uygun bölümleri başka cümlelerde kullanıldı, kalanlar karlı, yazılı, kafes/tasma ya da üçüncü taraf. Commons USFWS boz ayı videoları (PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 201,
+  "dosya": "footage/nps_yuruyen_uzak.mp4",
+  "sure": 3.5,
+  "not": "büyük ormanda uzaktaki tek yürüyüşçü (yüz seçilmiyor) | kaynak: Mount Rainier Experience: Eastside Trail (mora-EastsideTrailFinal_1280x720.mp4)"
+ },
+ {
+  "cumle": 202,
+  "dosya": "footage/nps_anne_yavru_cayir_b.mp4",
+  "sure": 4.07,
+  "not": "kaynak: Salt Marsh Short: Meet Us at the Meadow, Lake Clark NP&P"
+ },
+ {
+  "cumle": 203,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: bu davranışı (koşma, ayağa kalkma, koklama, dönme, sinsi izleme vb.) gösteren temiz boz ayı çekimi kalmadı. NPS adaylarının uygun bölümleri başka cümlelerde kullanıldı, kalanlar karlı, yazılı, kafes/tasma ya da üçüncü taraf. Commons USFWS boz ayı videoları (PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 204,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 205,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 206,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 207,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 208,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 209,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: bu davranışı (koşma, ayağa kalkma, koklama, dönme, sinsi izleme vb.) gösteren temiz boz ayı çekimi kalmadı. NPS adaylarının uygun bölümleri başka cümlelerde kullanıldı, kalanlar karlı, yazılı, kafes/tasma ya da üçüncü taraf. Commons USFWS boz ayı videoları (PD) indirilemedi. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 210,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 211,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 212,
+  "dosya": "footage/nps_gun_dogumu.mp4",
+  "sure": 3.2,
+  "not": "dağların üstünde gün doğumu | kaynak: Fall B-roll (Great Smoky Mountains NP, 1080p)"
+ },
+ {
+  "cumle": 213,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 214,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: yayla, piknik artığı, çadır ya da yayla sofrası. NPS kamp videosunda (Camping in Parks) yalnız iki el çekimi temiz (142 ve 155'te kullanıldı), kalanında yüzler ve yazı var. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 215,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 216,
+  "dosya": "footage/nps_anne_yavru_kiyi_b.mp4",
+  "sure": 3.0,
+  "not": "kaynak: Salt Marsh Short: Rhythms and Rewards, Lake Clark NP&P"
+ },
+ {
+  "cumle": 217,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: Türkiye/Kafkasya köy, mezra ya da tarla nöbeti görüntüsü gerekiyor. Yalnız Commons'ta aday var, indirilemedi. ABD görüntüsüyle doldurulmadı. Commons indirme sunucusu (upload.wikimedia.org) bu turda her denemede 429 verdi (Retry-After 600); kurala uyup yalnız beklendi."
+ },
+ {
+  "cumle": 218,
+  "dosya": "footage/nps_yilan_cimen.mp4",
+  "sure": 4.87,
+  "not": "garter yılanı (zehirsiz), Acadia | kaynak: Garter Snake Slithering, Acadia NP"
+ },
+ {
+  "cumle": 219,
+  "dosya": "footage/nps_gun_batimi.mp4",
+  "sure": 3.6,
+  "not": "gün batımında dağ silueti | kaynak: Katmai Virtual Field Trip (Katmai NP&P, 1080p)"
  }
 ]
