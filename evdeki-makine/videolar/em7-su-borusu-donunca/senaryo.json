@@ -17,7 +17,7 @@
  "baslik": "Su Borusu Donunca Neden Patlar? 🥶",
  "kanca": [
   "DONAN SU",
-  "BÜYÜR MÜ?"
+  "BÜYÜR?"
  ],
  "ilk_kare": "Blender s1_yazisiz: dikey bakır boru kesiti, üstte buz tıkacı, alttaki su bölümünde çatlaktan fışkıran su (sonuç ilk karede); son kare aynı kadraja döner (döngü).",
  "kapsam": "Suyun donarken genleşmesi (çoğu sıvının tersine), buzun borudaki basıncı, borunun çatlaması, en sık donan borular, belirti. Rakam YOK. Patlama YERİ iddiası YOK (doğrulanamadı). Çözme/boşaltma/tamir tarifi YOK.",
@@ -60,8 +60,8 @@
      ]
     },
     {
-     "yazi": "Buz, donduğu sudan daha fazla yer kaplar.",
-     "dayanak": "A7 'Donduğunda ise hacmi sıvı hâle göre daha fazladır.'; A2 'When water freezes, it increases in volume'",
+     "yazi": "Peki kapalı bir boruda bu fazlalık nereye gider?",
+     "dayanak": "açık döngü sorusu; cevabı 3. cümlede (B1 'it has nowhere to go but out')",
      "sahne": "s2 klibi: buz yukarıdan aşağı büyür"
     }
    ]
@@ -70,7 +70,7 @@
    "ad": "Neden",
    "cumleler": [
     {
-     "yazi": "Kapalı bir boruda bu fazlalığa yer yoktur.",
+     "yazi": "Hiçbir yere. Boruda ona yer yoktur.",
      "dayanak": "B4 'prevent a rigid enclosure from bursting due to expansion when water freezes'; B1 'it has nowhere to go but out'",
      "sahne": "s2 sonu / s3 geniş",
      "sfx": [
@@ -128,19 +128,6 @@
        "t": 0.5,
        "db": -15,
        "sure": 0.5
-      }
-     ]
-    },
-    {
-     "yazi": "Senin evinde dış duvardan geçen boru var mı?",
-     "dayanak": "kapanış sorusu = sabit yorum",
-     "sahne": "s1'e dönüş (döngü)",
-     "sfx": [
-      {
-       "ad": "freesound/klik.mp3",
-       "t": 1.0,
-       "db": -14,
-       "sure": 0.3
       }
      ]
     }

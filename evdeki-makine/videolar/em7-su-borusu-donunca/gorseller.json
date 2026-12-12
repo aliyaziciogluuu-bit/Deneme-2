@@ -1,5 +1,5 @@
 {
- "not": "Blender: araclar/blender/boru_sahne.py (dikey); s1_yazisiz = ETIKETSIZ=1 ilk kare.",
+ "not": "Blender: araclar/blender/boru_sahne.py (dikey); s1_yazisiz = ETIKETSIZ=1 ilk kare. sN_yazisiz = yakınlaşma çekimleri için etiketsiz.",
  "gorseller": [
   {
    "ad": "s1",
@@ -33,6 +33,31 @@
   },
   {
    "ad": "s6",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s2_yazisiz",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s3_yazisiz",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s4_yazisiz",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s5_yazisiz",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s6_yazisiz",
    "oran": "9:16",
    "bas": null
   }

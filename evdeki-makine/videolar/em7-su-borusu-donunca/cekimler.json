@@ -51,7 +51,7 @@
      "klip": "s2"
     },
     {
-     "gorsel": "s2",
+     "gorsel": "s2_yazisiz",
      "a": [
       0.45,
       0.3,
@@ -116,7 +116,7 @@
      "klip": "s3"
     },
     {
-     "gorsel": "s3",
+     "gorsel": "s3_yazisiz",
      "a": [
       0.45,
       0.45,
@@ -149,7 +149,7 @@
      "klip": "s4"
     },
     {
-     "gorsel": "s4",
+     "gorsel": "s4_yazisiz",
      "a": [
       0.5,
       0.55,
@@ -181,7 +181,7 @@
      ]
     },
     {
-     "gorsel": "s5",
+     "gorsel": "s5_yazisiz",
      "a": [
       0.5,
       0.6,
@@ -214,7 +214,7 @@
      "klip": "s6"
     },
     {
-     "gorsel": "s6",
+     "gorsel": "s6_yazisiz",
      "a": [
       0.5,
       0.7,
@@ -226,25 +226,6 @@
       0.6
      ]
     },
-    {
-     "gorsel": "s1",
-     "a": [
-      0.5,
-      0.62,
-      0.6
-     ],
-     "b": [
-      0.5,
-      0.62,
-      0.55
-     ]
-    }
-   ]
-  },
-  {
-   "n": 1,
-   "kesme": true,
-   "gorseller": [
     {
      "gorsel": "s1_yazisiz",
      "a": [

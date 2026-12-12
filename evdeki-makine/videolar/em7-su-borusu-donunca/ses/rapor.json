@@ -8,18 +8,20 @@
   "tek_basina": true
  },
  "001": {
-  "yazi": "Buz, donduğu sudan daha fazla yer kaplar.",
-  "duyulan": "buz donduğusudan daha fazla yer kaplar.",
+  "yazi": "Peki kapalı bir boruda bu fazlalık nereye gider?",
+  "duyulan": "Peki kapalı bir boruda bu fazlalık nereye gider?",
   "hata": 0,
-  "sure": 2.41,
-  "uygun": true
+  "sure": 2.35,
+  "uygun": true,
+  "tek_basina": true
  },
  "002": {
-  "yazi": "Kapalı bir boruda bu fazlalığa yer yoktur.",
-  "duyulan": "Kapalı bir boruda bu fazlalığa yer yoktur.",
+  "yazi": "Hiçbir yere. Boruda ona yer yoktur.",
+  "duyulan": "Hiçbir yere, boruda ona yer yoktur.",
   "hata": 0,
-  "sure": 2.44,
-  "uygun": true
+  "sure": 2.82,
+  "uygun": true,
+  "tek_basina": true
  },
  "003": {
   "yazi": "Genleşen su, boruya çok büyük bir basınç yapar.",

@@ -478,7 +478,7 @@ def basinc_oklari(z0, z1, n=4, olcek=1.0):
 
 
 SERBEST = {}
-SERBEST_SABIT = {"s3": {"Buz tıkacı": (0.3, 0.88), "Sıkışan su": (0.72, 0.52), "Kapalı musluk": (0.32, 0.24)}}
+SERBEST_SABIT = {"s3": {"Buz tıkacı": (0.3, 0.88), "Sıkışan su": (0.72, 0.52), "Kapalı musluk": (0.3, 0.13)}}
 if SAHNE in ("s1", "s1y"):   # ilk kare: buz tıkacı üstte, çatlaktan su fışkırır
     ortam(); boru_kur(catlak=True)
     buz_kur(ZB, ZU - 0.01); kristaller(ZB, ZU); kiragi(ZB + 0.03, ZU - 0.05)
