@@ -14,7 +14,7 @@
     0.5,
     1.0
    ],
-   "klip": "px_yol"
+   "klip": "yz_patika_a"
   },
   {
    "n": 1,
@@ -29,7 +29,7 @@
     0.5,
     1.0
    ],
-   "klip": "px_yaprak_c"
+   "klip": "yz_patika_b"
   },
   {
    "n": 1,
@@ -193,7 +193,7 @@
     0.5,
     1.0
    ],
-   "klip": "px_yaprak_c"
+   "klip": "px_yol"
   }
  ]
 }
