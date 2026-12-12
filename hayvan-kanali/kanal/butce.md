@@ -129,3 +129,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 12.12.2026 00:28 16-kangal-kurt: Replicate kredisi bitti (402). 23/24 klip hazır; kurt_yan_k üretilemedi. Seslendirme 3. sahnede, sonraki sahneler kredi gelene kadar duracak. Kanal sahibinden kredi yüklemesi istendi. 12.12.2026 00:41 kanal sahibi 50 $ yükledi.
 - 12.12.2026 05:25 | 16-kangal-kurt düzeltme turu: 3 kurt görseli (nano-banana-pro 2K) ≈0,45 $, 2 cümle seslendirme ≈0,02 $
 - 12.12.2026 09:59 | 16-kangal-kurt tur 4–5 (kanal sahibi: kısalt, sonra hikâyeyle uzat): 47+29 cümle seslendirme ≈0,75 $, 8 hikâye görseli (nano-banana-pro 2K) ≈1,20 $. Video toplamı ≈14,9 $ (paket 15–17 $ içinde).
+| 12.12.2026 13:08 | 16-kangal-kurt: 8 hikâye klibi (Namibya 5, Yamanlar 3), kanal sahibi onayı 12:38 | ≈2,80 $ |
