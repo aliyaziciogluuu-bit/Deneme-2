@@ -33,3 +33,5 @@
 12.12.2026 21:19 Kanal sahibi (tekrar): "videoyu birebir aynı planda yapıyoruz" (FAUNABLINK planı). Kural: yapay zekâ çizimi YOK; her cümlede gerçek hareketli görüntü ya da 2D bilgi kartı; büyük hayvan, 12–15 dk, büyük net kapak. Görüntü toplama başladı (Commons, lisanslı; ilk 22 cümle).
 
 12.12.2026 21:28 Kanal sahibi: "kapak da aynı tarz" + "bilgi kartları daha özenli, rakibi incele". Rakip kare sayfası (Kongo videosu) incelendi: rakam gerçek görüntü üstünde, simgeli yol kartı, dar kalın yazı. Yeni araçlar: grafik_kart2.py (yol_ikon, mevsim, ust_rakam), kapak2.py (Anton kırmızı + SEN oku), fontlar/Anton-TR.ttf (OFL). Kapak görseli nano-banana-pro 2 adet ≈0,30 $. 3 kapak + kart örneği kanal sahibine gönderildi.
+
+12.12.2026 21:31 Kanal sahibi: "KAÇ MI ne demek" (anlaşılmadı). Kapak yazısı değişti: A/C "KAÇMALI MISIN?" (başlıkla aynı), B "KAÇ MI, DUR MU?". Ders: kapak yazısı tek başına okununca anlamlı tam soru olmalı; kısaltma için anlam feda edilmez.

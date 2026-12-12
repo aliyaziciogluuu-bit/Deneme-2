@@ -54,12 +54,16 @@ def main():
         golge(im, (x, y), beyaz, fb)
         d.text((x, y), beyaz, font=fb, fill=BEYAZ, anchor="lt")
         y += 118 * S
-    fk = ImageFont.truetype(ANTON, 200 * S)
-    while fk.getlength(kirmizi) > W * S * 0.52 and fk.size > 80 * S:
+    satirlar = kirmizi.split("|")  # "|" = alt satır (ör. "KAÇMALI|MISIN?")
+    fk = ImageFont.truetype(ANTON, 200 * S if len(satirlar) == 1 else 170 * S)
+    while max(fk.getlength(t) for t in satirlar) > W * S * 0.52 and fk.size > 80 * S:
         fk = ImageFont.truetype(ANTON, fk.size - 6 * S)
-    golge(im, (x, y), kirmizi, fk)
-    d.text((x, y), kirmizi, font=fk, fill=KIRMIZI, anchor="lt")
-    alt = y + fk.getbbox(kirmizi, anchor="lt")[3]
+    for t in satirlar:
+        golge(im, (x, y), t, fk)
+        d.text((x, y), t, font=fk, fill=KIRMIZI, anchor="lt")
+        alt = y + fk.getbbox(t, anchor="lt")[3]
+        y = alt + 18 * S
+    kirmizi = satirlar[-1]
     if ok:
         uc = (ok[0] * W * S, ok[1] * H * S)
         bas = etiket_alt or (x + fk.getlength(kirmizi) * 0.85, alt + 30 * S)  # Ç kuyruğundan uzak, sağ alttan
