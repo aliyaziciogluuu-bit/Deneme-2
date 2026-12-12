@@ -142,3 +142,4 @@
 - 12.12.2026 15:35 kanal sahibi: "Öncelik kangal videosuydu". 14. cümle (abone çağrısı) senaryo, ses ve plandan çıkarıldı (111 cümle); yeniden üretim başladı. Eski yükleme (16:00 planlı) silinip yenisinin yüklenmesi kanal sahibinin kararına bırakılacak (kural istisnası).
 - 12.12.2026 15:40 kanal sahibi: "öncelik kitleyi tutma ve izlenme". Patron kararı (sormadan): 14 (abone), 72–73 (kaynak ikilisi), 88 (dolgu), 96–97 (cevapsız soru + kopuk cümle) silindi → 106 cümle ≈6:40. Yeni ses yok, yeni bilgi yok. Yeniden üretim başladı.
 - 12.12.2026 15:37 kanal sahibi: eski yükleme (16:00 planlı, 112 cümle) Gizli yapıldı. Yeni 106 cümlelik sürüm 17:00'ye yüklenecek.
+- 12.12.2026 15:58 106 cümlelik sürüm (6:44): son kontrol 15/15 GEÇTİ, kesim geçişleri patron gözüyle temiz, teslim.py güncellendi, vidIQ bağlantısı (aa7c47f8…) kanal sahibine verildi; 17:00 planlanacak.
