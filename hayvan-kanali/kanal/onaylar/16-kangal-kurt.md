@@ -80,3 +80,7 @@
 - Patron ölçümü: tavsiye bloğu 154–157 ≈16 sn ses + boşluklar ≈17–18 sn → 20 sn sınırı içinde (yapımcının 28 sn'si 158–159 "kurt insandan korkar mı" cümlelerini de saymış; onlar tavsiye değil).
 - Erken abone çağrısı (0:39–0:45) metin editörüne soruldu.
 - Gerçek kurt videosu gelirse ilk yenilenecek yer: cümle 73–102 ve 147–154.
+
+## 12.12.2026 04:48 – Son kontrol GEÇTİ (15/15)
+- video.mp4 12:48 (767,6 sn), 1920x1080 30 fps, -15,7 LUFS; 182/182 cümle birebir; açıklama 4879 karakter; 9 bölüm.
+- Sırada: kalite kontrol + metin editörü (paralel).
