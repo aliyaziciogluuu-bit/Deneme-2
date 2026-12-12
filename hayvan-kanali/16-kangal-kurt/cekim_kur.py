@@ -71,13 +71,13 @@ S = [  # 12 Ara 6. tur: 112 cümle (metin editörü düzeltmeleri; _harita_tur6.
 (76, 76, 'nam_cita_savan', {'klip': 'nam_cita_savan_k'}),
 (77, 77, 'nam_iz', {'klip': 'nam_iz_k'}),
 (78, 78, 'nam_cita_savan', {'ab': ([0.35, 0.62, 0.55], [0.3, 0.6, 0.45])}),
-(79, 79, 'nam_kangal_teslim', {'klip': 'nam_kangal_teslim_k', 'kz': 1.3, 'ky': 0.3}),
+(79, 79, 'nam_kangal_teslim', {'klip': 'nam_kangal_teslim_k', 'kz': 1.7, 'ky': 0}),
 (80, 81, 'gr_harita_namibya', {}),
 (82, 82, 'nam_cita_savan', {'ab': ([0.6, 0.4, 0.8], [0.5, 0.45, 0.7])}),
-(83, 83, 'nam_kangal_nobet', {'klip': 'nam_kangal_nobet_k', 'kz': 1.3, 'ky': 0.3}),
+(83, 83, 'nam_kangal_nobet', {'klip': 'nam_kangal_nobet_k', 'kz': 1.6, 'ky': 0}),
 (84, 84, 'nam_iz', {'ab': ([0.65, 0.7, 0.6], [0.6, 0.65, 0.75])}),
 (85, 85, 'nam_kangal_teslim', {'ab': ([0.56, 0.31, 0.46], [0.5, 0.33, 0.52])}),
-(86, 86, 'nam_gunbatimi', {'klip': 'nam_gunbatimi_k', 'kz': 1.3, 'ky': 0.3}),
+(86, 86, 'nam_gunbatimi', {'klip': 'nam_gunbatimi_k', 'kz': 1.7, 'ky': 0, 'kx': 0.3}),
 (87, 87, 'kapak_kangal_tasma', {}),
 (88, 89, ['foto_p29', 'tasma_makro'], {}),
 (90, 90, 'kapak_yuzyuze_1', {}),
@@ -134,7 +134,7 @@ def main():
             ilk = son = g
         if o.get("bas"): c["baslik"] = {"buyuk": o["bas"][0], "kucuk": o["bas"][1] or " "}
         if o.get("kr"): c["karart"] = o["kr"]
-        if o.get("kz"): c["kz"] = o["kz"]; c["ky"] = o.get("ky", 0.5)  # 12 Ara: klipte yakınlaştırma (köpek karnı kadraj dışı)
+        if o.get("kz"): c["kz"] = o["kz"]; c["ky"] = o.get("ky", 0.5); c["kx"] = o.get("kx", 0.5)  # 12 Ara: klipte yakınlaştırma (köpek karnı kadraj dışı)
         if onceki == ilk: uyar.append(f"art arda aynı görsel {ilk} @cümle {i0}")
         onceki = son
         ns = len(g) if isinstance(g, list) else 1

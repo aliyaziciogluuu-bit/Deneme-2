@@ -418,6 +418,7 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - 12.12.2026 00:30 (16-kangal-kurt): Kling 'gentle natural motion only' istemleri neredeyse durağan klip veriyor; harekette somut fiil yaz (walks a few steps, turns head), montajda yavaş zoom/kayma planla. Replicate kredisini büyük üretimden önce kontrol et (24 klip ortasında 402).
 
 ## 16-kangal-kurt (12.12.2026 08:50, 3 tur, puan 80.5)
+- 12.12.2026 13:30: Köpekli klipte kz/ky kırpması klibi üretmeden önce hesaplanır ve kırpılmış kare gözle kontrol edilir. kz 1,3 / ky 0,3 karın altını gösterdi; ky 0 ve kz 1,6–1,7 temiz. Bekleme döngüsünde klip sayısı sayılırken _tahmin.txt dosyaları sayılmaz.
 - 12.12.2026 12:40: Kısaltma ya da yeniden sıralamadan sonra parası ödenmiş her klibin çekim planında olduğu sayılır (klipler/ ile cekimler.json karşılaştırılır). 16'da 7 klip sessizce düşmüştü; kanal sahibi "sadece fotoğraf var" diye fark etti.
 - 12.12.2026 11:10 (tur 5–7, hikâyeyle uzatma): Hikâye eklerken en az 8 farklı görsel üret. Namibya'da 6 görselden 11 çekim çıktı ve kalite kontrol tekrarı not etti.
 - 12.12.2026 11:10: Hikâye eklendiği turda kaynak_eslesme.md tablosu da güncellenir; sonraya bırakılmaz.
