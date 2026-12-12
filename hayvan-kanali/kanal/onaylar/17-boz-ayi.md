@@ -27,3 +27,5 @@
 12.12.2026 21:15 Senarist tur 2: RET 19 maddeden 18i uygulandı (212 cümle ≈13:56, metin_kontrol 0 HATA). 19. madde (172–173 ek kaynak) açılamadı → "deniyor" çekincesiyle, eşlemede KISMEN. Başlık parantezsiz bırakıldı (patron kararı). Bilgi kontrolü tur 2 başladı (son tur; RET olursa kanal sahibine sorulur).
 
 12.12.2026 21:18 Bilgi kontrolü tur 2: **ONAY** (doğruluk 8, güvenlik 8; tur 1: 7/6). Kapı 3 ✓. Patron 7 küçük öneriyi kaynak alıntısını kendisi bulup uyguladı (çığlık, "bazıları", hemen kalkma uyarısı, larva çekincesi, "tutunmayabiliyor", "ayrıntısı", "adres"). Öneri 4 alıntısı kaynak dosyasında bulunamadı → uygulanmadı. 213 cümle, metin_kontrol 0 HATA.
+
+12.12.2026 21:18 Kanal sahibi ses tur 2den **15 ve 18**i seçti (15 Gemini Enceladus belgesel; 18 Gemini Algenib "ünlü TV belgesel sesi" üslubu). Karar: ilk 1 dakika iki sesle yapılır, kanal sahibi videonun içinde dinleyip tekini seçer. Varsayılan senaryo.json = 18.

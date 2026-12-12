@@ -1208,5 +1208,9 @@
   ],
   "beyan": "Gerçek çekimler serbest lisanslı arşivlerden (Pexels, Wikimedia Commons) alınır; sahipleri ve lisanslar açıklamaya yazılır. Grafik kartları kanal yapımıdır. Seslendirme yapay zekâ sesidir. Bilgiler yukarıdaki kaynaklardan.",
   "ses_adi": "Algenib",
-  "uslup": "Turkish wildlife documentary narrator, deep low voice, tense and suspenseful, short dramatic pauses, native Istanbul Turkish accent"
+  "uslup": "Turkish nature documentary narrator, like a famous TV documentary voice, deep, warm, slow and confident, natural breathing, native Istanbul Turkish",
+  "ses_alternatif": {
+    "ses_adi": "Enceladus",
+    "uslup": "(ses_yarisma/uret.py BEL)"
+  }
 }
