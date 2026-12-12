@@ -137,3 +137,4 @@
 - 12.12.2026 13:32 31 klipli sürüm: son kontrol 15/15 GEÇTİ (7:05), patron son video karelerini kontrol etti (Namibya, Yamanlar temiz). teslim.py güncellendi. Yeni telefon bağlantısı (vidIQ, 19.12'ye kadar) rehberde; 11:52 bağlantısı eski.
 - 12.12.2026 14:37 kanal sahibi: telefondan yükledi, **12 Ara 16:00** planladı (31 klipli sürüm bağlantısı verildi). Kalan: açıklama, kapak A, değiştirilmiş içerik Evet, kitle; yayından sonra sabit yorum; bilgisayarda altyazı, A/B/C testi, bitiş ekranı; 15 Ara bitiş ekranı → bahçe yılanı.
 - 12.12.2026 14:42 kanal sahibi: değiştirilmiş içerik EVET açıldı ve kaydedildi (telefondan). Kapak A ve açıklama dosyası gönderildi.
+- 12.12.2026 15:17 kanal sahibi: açıklama ve kapak A eklendi (telefondan). Kalan: yayından sonra sabit yorum; bilgisayarda altyazı, A/B/C testi, bitiş ekranı.
