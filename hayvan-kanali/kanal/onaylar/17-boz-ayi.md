@@ -37,3 +37,5 @@
 12.12.2026 21:31 Kanal sahibi: "KAÇ MI ne demek" (anlaşılmadı). Kapak yazısı değişti: A/C "KAÇMALI MISIN?" (başlıkla aynı), B "KAÇ MI, DUR MU?". Ders: kapak yazısı tek başına okununca anlamlı tam soru olmalı; kısaltma için anlam feda edilmez.
 
 12.12.2026 21:32 Kanal sahibi kapak **A**yı seçti (koşan ayı + KAÇMALI MISIN? + SEN oku) → kapak.jpg. B/C yedek (Test ve karşılaştır için).
+
+12.12.2026 21:33 Kanal sahibi: "bunu da ben söyledim, aynı yap diyorum". Patron kusuru kabul etti; 17-boz-ayi/faunablink_birebir.md listesi açıldı, rakibin her tekniği sorulmadan uygulanacak.

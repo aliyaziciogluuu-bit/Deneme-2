@@ -451,3 +451,5 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - 12.12.2026 21:18 (17-boz-ayi) Çeviride kuvvet/kapsam sözcüğünü kaynaktakiyle birebir karşılaştır: "some of" → "bazıları", "scream" → "çığlık" (bağırmak değil), "may" → "-abilir" ("hiç" değil). Denetçinin önerdiği alıntıyı da kaynak dosyasında grep ile bul; bulunmayanı uygulama.
 
 - 12.12.2026 21:31 (17-boz-ayi) Kapak yazısı kısaltılırken anlamı bozulmamalı ("KAÇ MI?" anlaşılmadı). Yazıyı başlıktan bağımsız okuyup "bu ne demek?" testi yap.
+
+- 12.12.2026 21:33 (17-boz-ayi) Kanal sahibi "rakip gibi yap" dediğinde video, kapak, kart, müzik, kapanış dahil HER parçayı rakiple karşılaştır; kanal sahibinin tek tek söylemesini bekleme (kapak ve kartları kendisi istemek zorunda kaldı). Liste: 17-boz-ayi/faunablink_birebir.md.
