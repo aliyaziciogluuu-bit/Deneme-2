@@ -1,5 +1,5 @@
 {
- "not": "ilk dakika önizleme (Kanca, 11 cümle), 12.12.2026",
+ "not": "Kanca önizleme v2 (ABD gerçek olaylı açılış, 14 cümle), 12.12.2026 22:40",
  "cekimler": [
   {
    "n": 1,
@@ -14,7 +14,7 @@
     0.5,
     1.0
    ],
-   "klip": "px_yuz_a"
+   "klip": "px_yol"
   },
   {
    "n": 1,
@@ -29,7 +29,22 @@
     0.5,
     1.0
    ],
-   "klip": "px_yuz_b"
+   "klip": "px_yaprak_c"
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "klip": "px_yuz_a"
   },
   {
    "n": 1,
@@ -89,7 +104,37 @@
     0.5,
     1.0
    ],
-   "klip": "px_yol"
+   "klip": "px_yuz_b"
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "klip": "px_yuz_c"
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "klip": "px_yatan_b"
   },
   {
    "n": 2,
@@ -133,7 +178,7 @@
     0.5,
     1.0
    ],
-   "klip": "px_yuz_c"
+   "klip": "px_yatan_a"
   },
   {
    "n": 1,

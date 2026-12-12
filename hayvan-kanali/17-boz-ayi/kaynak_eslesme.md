@@ -284,3 +284,10 @@ Son bölüm (VII) eklenen cümleler:
 | Park biyoloğu, grubun hazırlıklı olduğunu ve soğukkanlı kaldığını söyledi. | P | "They were well prepared with bear spray, a satellite communication device, a first aid kit, were hiking as a group, and kept their cool when dealing with the bear." — John Waller, supervisory wildlife biologist | TAMAM |
 
 Not: Bildiri, grubun ayıya karşı kaçıp kaçmadığını yazmıyor; videoda bu konuda iddia yok. Ayının nasıl geri çekildiği de yazılı değil ("to drive the bear away" yeterli).
+
+### Tur 4 – bilgi kontrolü önerileri (patron, 12.12.2026 22:35)
+- Cümle 2 → "Bir grup yürüyüşçüden biri, patikada boz ayıyı çok yakından şaşırtıyor." ← NPS: "hiking on Highline Trail with his hiking party ... when he surprised a bear at close range"
+- Cümle 14 kısaltıldı (vaat tek kısa cümle).
+- VII'ye eklendi: "Bildiri, grubun kaçıp kaçmadığını yazmıyor." ← bildiride kaçma kararına dair ifade yok (sayfa metni kaynaklar/nps_glacier_highline_2024.txt).
+- grizzly = boz ayı: KISMEN (ikinci el: Vikipedi; NPS "Brown Bears" metni "Yellowstone grizzly" ve "Alaskan brown bear"ı birlikte anıyor).
+- Açıklamaya sprey çekincesi eklendi (kaynakta olmayan iddia yok).
