@@ -93,3 +93,10 @@ Seri ilkesi: her yeni modelden 3–5 Shorts + 1 uzun (Animagraffs örneği).
 | c) Anlık efekt sesi (pıt, hava) | var (cümle başı sfx) | eylem anına (vana klik, alev söner) kare-senkron efekt |
 | d) Kelime kelime kalın altyazı, kontur, renk vurgusu | var (zack stili) | anahtar kelime renk vurgusu (sarı) denenebilir |
 | e) Efsane → korku → kesitle gerçek → rahatlatan son | kısmen (em2 c) | bir sonraki mit Shorts'unda tam yapı |
+
+## Trend radarı adayları (12 Ara, strateji oturumu raporu; üretim kanal sahibi onayına bağlı)
+| Konu | HM | Not |
+|---|---|---|
+| Su Borusu Donunca Neden Patlar? 🥶 | 10 | ilk ayazdan önce yayında olmalı; yalnız genleşme açıklaması, çözme/tamir tarifi yok; em-guvenlik-denetci |
+| Buzdolabı Kışın da Neden Çalışır? ❄️ | 9 | tezat açılış; buzdolabı modeli gerekir (havuzdaki buzdolabı konusuyla birleşir) |
+| Petek Neden Tıkırdar? | 9 | emU2 petek modelinden Short; petek Shorts'larından biri olabilir |
