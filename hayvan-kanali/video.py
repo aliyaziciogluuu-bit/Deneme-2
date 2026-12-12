@@ -224,6 +224,8 @@ def gercek_kunye(klasor: pathlib.Path):
                 kullanilan = set()
                 for c in json.loads(cek.read_text(encoding="utf-8")).get("cekimler", []):
                     kullanilan.update(x for x in (c.get("gorsel"), c.get("klip")) if x)
+                    for a in c.get("gorseller", []):  # 12 Ara: alt çekimdeki fotoğraflar da atıf ister (kangal: p8, p19 atıfsız kaldı)
+                        kullanilan.update(x for x in ((a,) if isinstance(a, str) else (a.get("gorsel"), a.get("klip"))) if x)
                 sj = klasor / "senaryo.json"  # küçük resimde kullanılan gerçek fotoğrafların da atfı yazılır
                 if sj.exists():
                     s = json.loads(sj.read_text(encoding="utf-8"))
@@ -563,6 +565,13 @@ class Sahne:
             if yol is None:  # StopIteration işçi süreçte sessizce yutuluyor ve video yarıda kesiliyordu (28 Kasım)
                 raise FileNotFoundError(f"görsel yok: {c['gorsel']}")
             g = Image.open(yol).convert("RGB")
+            if c.get("kip") == "ust_kart":  # 12 Ara: grafik kartı küçülüp üste çıkar; alt şerit altyazıya kalır (rakam kesilmez, altyazı etikete binmez)
+                arka = g.crop((0, 0, 1, g.height)).resize(g.size)
+                k = g.resize((round(g.width * 0.84), round(g.height * 0.84)), Image.LANCZOS)
+                m = Image.new("L", k.size, 0)
+                ImageDraw.Draw(m).rectangle((24, 24, k.width - 25, k.height - 25), fill=255)
+                arka.paste(k, ((g.width - k.width) // 2, 0), m.filter(ImageFilter.GaussianBlur(12)))
+                g = arka
             self._gorsel[anahtar] = sigdir_tuvali(g) if c.get("kip") == "sigdir" else g
         return self._gorsel[anahtar]
 

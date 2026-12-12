@@ -1,241 +1,241 @@
 {
-  "not": "grafik_kart.py girdisi. Harita kartları için Commons'tan boş Türkiye ve Namibya haritası (PD/CC) gorseller/_harita_*.png olarak konur. Noktalar yalnız kaynakta geçen sayıdır. Bölüm kartlarına cekimler.json 'baslik' alanı yazı ekler.",
-  "grafikler": [
+ "not": "grafik_kart.py girdisi. Harita kartları için Commons'tan boş Türkiye ve Namibya haritası (PD/CC) gorseller/_harita_*.png olarak konur. Noktalar yalnız kaynakta geçen sayıdır. Bölüm kartlarına cekimler.json 'baslik' alanı yazı ekler.",
+ "grafikler": [
+  {
+   "ad": "gr_yol_haritasi",
+   "tur": "harita_ok",
+   "soru": "Kurt bir sürüye hangi yollardan ulaşmaya çalışır?",
+   "kapali": [
+    "AĞIL",
+    "AÇIK MERA"
+   ],
+   "acik": "GERİDE KALAN"
+  },
+  {
+   "ad": "gr_nokta_12",
+   "tur": "nokta",
+   "ust": "Kurdun kış besininde evcil hayvan",
+   "satirlar": [
     {
-      "ad": "gr_yol_haritasi",
-      "tur": "harita_ok",
-      "soru": "Kurt bir sürüye hangi yollardan ulaşmaya çalışır?",
-      "kapali": [
-        "AĞIL",
-        "AÇIK MERA"
-      ],
-      "acik": "GERİDE KALAN"
+     "toplam": 100,
+     "altin": 12,
+     "buyuk": "%12",
+     "alt": "Bir bölge"
     },
     {
-      "ad": "gr_nokta_12",
-      "tur": "nokta",
-      "ust": "Kurdun kış besininde evcil hayvan",
-      "satirlar": [
-        {
-          "toplam": 100,
-          "altin": 12,
-          "buyuk": "%12",
-          "alt": "Bir bölge"
-        },
-        {
-          "toplam": 200,
-          "altin": 7,
-          "buyuk": "%3,5",
-          "alt": "Öteki bölge"
-        }
-      ]
-    },
-    {
-      "ad": "gr_olcek",
-      "tur": "rakam",
-      "ust": "Erkek kangal",
-      "buyuk": "74–81 cm",
-      "alt": "Omuz yüksekliği · 50–60 kg (dişi 41–59 kg)"
-    },
-    {
-      "ad": "gr_nokta_surusu",
-      "tur": "nokta",
-      "ust": "Kurt sürüsü kaç kurt?",
-      "satirlar": [
-        {
-          "toplam": 5,
-          "altin": 5,
-          "buyuk": "3–5",
-          "alt": "Türkiye derlemesi"
-        },
-        {
-          "toplam": 8,
-          "altin": 8,
-          "buyuk": "4–8",
-          "alt": "Nallıhan dağları"
-        }
-      ]
-    },
-    {
-      "ad": "gr_nokta_14_1",
-      "tur": "nokta",
-      "ust": "100 av denemesi, tek kurt (Yellowstone)",
-      "satirlar": [
-        {
-          "toplam": 100,
-          "altin": 14,
-          "buyuk": "%14",
-          "alt": "Geyik"
-        },
-        {
-          "toplam": 100,
-          "altin": 1,
-          "buyuk": "%1",
-          "alt": "Bizon"
-        }
-      ]
-    },
-    {
-      "ad": "gr_egri",
-      "tur": "egri",
-      "ust": "Sürü büyüdükçe av başarısı",
-      "a": [
-        0.05,
-        0.45,
-        0.75,
-        0.8,
-        0.8,
-        0.8
-      ],
-      "b": [
-        0.02,
-        0.03,
-        0.05,
-        0.2,
-        0.55,
-        0.8
-      ],
-      "a_ad": "Geyik: 2–6 kurtta düzleşir",
-      "b_ad": "Bizon: 9–13 kurda kadar artar"
-    },
-    {
-      "ad": "gr_nokta_domuz",
-      "tur": "nokta",
-      "ust": "Kurdun kış besininde yaban domuzu",
-      "satirlar": [
-        {
-          "toplam": 100,
-          "altin": 75,
-          "buyuk": "%75",
-          "alt": "Bir bölge"
-        },
-        {
-          "toplam": 100,
-          "altin": 68,
-          "buyuk": "%68",
-          "alt": "Öteki bölge"
-        }
-      ]
-    },
-    {
-      "ad": "gr_nokta_5",
-      "tur": "nokta",
-      "ust": "Köpek üzerine uygun çalışmalar",
-      "satirlar": [
-        {
-          "toplam": 5,
-          "altin": 4,
-          "buyuk": "5'te 4",
-          "alt": "Köpek olan yerde koyun kaybı riski daha düşük görünüyor"
-        }
-      ]
-    },
-    {
-      "ad": "gr_harita_yamanlar",
-      "tur": "harita",
-      "ust": "Anlattığımız yerler",
-      "arka": "gorseller/_harita_turkiye.png",
-      "ters": false,
-      "noktalar": [
-        [
-          0.312,
-          0.342,
-          "Nallıhan"
-        ],
-        [
-          0.111,
-          0.553,
-          "Yamanlar"
-        ],
-        [
-          0.604,
-          0.466,
-          "Kangal"
-        ]
-      ]
-    },
-    {
-      "ad": "gr_harita_namibya",
-      "tur": "harita",
-      "ust": "Çita Koruma Vakfı",
-      "arka": "gorseller/_harita_namibya.png",
-      "ters": false,
-      "noktalar": [
-        [
-          0.374,
-          0.309,
-          "Namibya"
-        ]
-      ]
-    },
-    {
-      "ad": "gr_turkiye_bati",
-      "tur": "harita",
-      "ust": "Batı Anadolu",
-      "arka": "gorseller/_harita_turkiye.png",
-      "ters": false,
-      "noktalar": [
-        [
-          0.208,
-          0.521,
-          "Batı Anadolu"
-        ]
-      ]
-    },
-    {
-      "ad": "gr_liste",
-      "tur": "liste",
-      "ust": "Bilmediklerimiz",
-      "maddeler": [
-        "Çivili tasma ne kadar koruyor?",
-        "Tek kurt, tek kangal: kim kazanır?",
-        "Türkiye'de kurdun av başarısı?"
-      ]
-    },
-    {
-      "ad": "gr_yol_sonuc",
-      "tur": "harita_ok",
-      "soru": "Haritada kapanmayan tek ok",
-      "kapali": [
-        "AĞIL",
-        "AÇIK MERA"
-      ],
-      "acik": "GERİDE KALAN"
-    },
-    {
-      "ad": "gr_yol_ozet",
-      "tur": "harita_ok",
-      "soru": "Üç yol, bir açık kapı",
-      "kapali": [
-        "AĞIL",
-        "AÇIK MERA"
-      ],
-      "acik": "GERİDE KALAN"
-    },
-    {
-      "ad": "kart_yol1",
-      "tur": "kart"
-    },
-    {
-      "ad": "kart_yol2",
-      "tur": "kart"
-    },
-    {
-      "ad": "kart_yol3",
-      "tur": "kart"
-    },
-    {
-      "ad": "kart_nasil",
-      "tur": "kart"
-    },
-    {
-      "ad": "kart_karsilasma",
-      "tur": "kart"
-    },
-    {
-      "ad": "kart_korunmali",
-      "tur": "kart"
+     "toplam": 200,
+     "altin": 7,
+     "buyuk": "%3,5",
+     "alt": "Öteki bölge"
     }
-  ],
-  "harita_kaynak": "Sınırlar: Natural Earth 1:50m (kamu malı). Noktalar gerçek enlem-boylamdan: Nallıhan 40.19K 31.35D, Yamanlar 38.55K 27.20D, Kangal 39.23K 37.39D; Namibya noktası Çita Koruma Vakfı (Otjiwarongo yakını, 20.46G 16.65D)."
+   ]
+  },
+  {
+   "ad": "gr_olcek",
+   "tur": "rakam",
+   "ust": "Erkek kangal",
+   "buyuk": "50–60 kg",
+   "alt": "Omuz yüksekliği 74–81 cm (dişi 41–59 kg)"
+  },
+  {
+   "ad": "gr_nokta_surusu",
+   "tur": "nokta",
+   "ust": "Kurt sürüsü kaç kurt?",
+   "satirlar": [
+    {
+     "toplam": 5,
+     "altin": 5,
+     "buyuk": "3–5",
+     "alt": "Türkiye derlemesi"
+    },
+    {
+     "toplam": 8,
+     "altin": 8,
+     "buyuk": "4–8",
+     "alt": "Nallıhan dağları"
+    }
+   ]
+  },
+  {
+   "ad": "gr_nokta_14_1",
+   "tur": "nokta",
+   "ust": "100 av denemesi, tek kurt (Yellowstone)",
+   "satirlar": [
+    {
+     "toplam": 100,
+     "altin": 14,
+     "buyuk": "%14",
+     "alt": "Geyik"
+    },
+    {
+     "toplam": 100,
+     "altin": 1,
+     "buyuk": "%1",
+     "alt": "Bizon"
+    }
+   ]
+  },
+  {
+   "ad": "gr_egri",
+   "tur": "egri",
+   "ust": "Sürü büyüdükçe av başarısı",
+   "a": [
+    0.05,
+    0.45,
+    0.75,
+    0.8,
+    0.8,
+    0.8
+   ],
+   "b": [
+    0.02,
+    0.03,
+    0.05,
+    0.2,
+    0.55,
+    0.8
+   ],
+   "a_ad": "Geyik: 2–6 kurtta düzleşir",
+   "b_ad": "Bizon: 9–13 kurda kadar artar"
+  },
+  {
+   "ad": "gr_nokta_domuz",
+   "tur": "nokta",
+   "ust": "Kurdun kış besininde yaban domuzu",
+   "satirlar": [
+    {
+     "toplam": 100,
+     "altin": 75,
+     "buyuk": "%75",
+     "alt": "Bir bölge"
+    },
+    {
+     "toplam": 100,
+     "altin": 68,
+     "buyuk": "%68",
+     "alt": "Öteki bölge"
+    }
+   ]
+  },
+  {
+   "ad": "gr_nokta_5",
+   "tur": "nokta",
+   "ust": "Köpek üzerine uygun çalışmalar",
+   "satirlar": [
+    {
+     "toplam": 5,
+     "altin": 4,
+     "buyuk": "5'te 4",
+     "alt": "Köpek olan yerde koyun kaybı riski daha düşük görünüyor"
+    }
+   ]
+  },
+  {
+   "ad": "gr_harita_yamanlar",
+   "tur": "harita",
+   "ust": "Anlattığımız yerler",
+   "arka": "gorseller/_harita_turkiye.png",
+   "ters": false,
+   "noktalar": [
+    [
+     0.312,
+     0.342,
+     "Nallıhan"
+    ],
+    [
+     0.111,
+     0.553,
+     "Yamanlar"
+    ],
+    [
+     0.604,
+     0.466,
+     "Kangal"
+    ]
+   ]
+  },
+  {
+   "ad": "gr_harita_namibya",
+   "tur": "harita",
+   "ust": "Çita Koruma Vakfı",
+   "arka": "gorseller/_harita_namibya.png",
+   "ters": false,
+   "noktalar": [
+    [
+     0.374,
+     0.309,
+     "Namibya"
+    ]
+   ]
+  },
+  {
+   "ad": "gr_turkiye_bati",
+   "tur": "harita",
+   "ust": "Batı Anadolu",
+   "arka": "gorseller/_harita_turkiye.png",
+   "ters": false,
+   "noktalar": [
+    [
+     0.208,
+     0.521,
+     "Batı Anadolu"
+    ]
+   ]
+  },
+  {
+   "ad": "gr_liste",
+   "tur": "liste",
+   "ust": "Bilmediklerimiz",
+   "maddeler": [
+    "Çivili tasma ne kadar koruyor?",
+    "Tek kurt, tek kangal: kim kazanır?",
+    "Türkiye'de kurdun av başarısı?"
+   ]
+  },
+  {
+   "ad": "gr_yol_sonuc",
+   "tur": "harita_ok",
+   "soru": "Haritada kapanmayan tek ok",
+   "kapali": [
+    "AĞIL",
+    "AÇIK MERA"
+   ],
+   "acik": "GERİDE KALAN"
+  },
+  {
+   "ad": "gr_yol_ozet",
+   "tur": "harita_ok",
+   "soru": "Üç yol, bir açık kapı",
+   "kapali": [
+    "AĞIL",
+    "AÇIK MERA"
+   ],
+   "acik": "GERİDE KALAN"
+  },
+  {
+   "ad": "kart_yol1",
+   "tur": "kart"
+  },
+  {
+   "ad": "kart_yol2",
+   "tur": "kart"
+  },
+  {
+   "ad": "kart_yol3",
+   "tur": "kart"
+  },
+  {
+   "ad": "kart_nasil",
+   "tur": "kart"
+  },
+  {
+   "ad": "kart_karsilasma",
+   "tur": "kart"
+  },
+  {
+   "ad": "kart_korunmali",
+   "tur": "kart"
+  }
+ ],
+ "harita_kaynak": "Sınırlar: Natural Earth 1:50m (kamu malı). Noktalar gerçek enlem-boylamdan: Nallıhan 40.19K 31.35D, Yamanlar 38.55K 27.20D, Kangal 39.23K 37.39D; Namibya noktası Çita Koruma Vakfı (Otjiwarongo yakını, 20.46G 16.65D)."
 }

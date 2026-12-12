@@ -86,3 +86,14 @@
 - Sırada: kalite kontrol + metin editörü (paralel).
 
 - 12.12.2026 04:52 — Kapak yazısı kurdun yüzünden alındı: üstteki siyah banda taşındı (y=118, gölge kapalı). kapak, kapak_B, kapak_C gözle kontrol edildi; yüz çakışması yok.
+
+## Tur 1 denetim – 12.12.2026 04:58
+- Metin editörü: **RET** (kanca 6, anlatım 7, başlık 7). Kuru bloklar 2:44–4:03 ve 4:52–6:07, abone çağrısı açık sorunun üstünde, tekrar cümleler (102/104, 141/146), kapak "sırrı" aşırı vaat, B kapağı A ile aynı yazı, onay kaydında "önceki iki videodan farkı" yok, açıklamada seri adı ve öğretmen satırı yok.
+- Kalite kontrol: **RET** (ses 8, görsel 7, teknik 6). foto_p8 ve foto_p19 atıfsız (video.py alt çekimleri saymıyordu), kart yakınlaştırması rakam kesiyor (74–81 cm, %75), altyazı kart etiketine biniyor, aynı fotoğraf/kurt görseli 8–16 çekim, 3. YOL bölüm zamanı 6 sn kaymış.
+- Önceki iki videodan farkı: 15 (kış derlemesi) çok türlü takvim/derleme, 14 (karınca) tek tür davranış anlatısı; 16 "görev" kurgusu: harita kartında 3 yol, her bölüm bir yol, iki hayvan karşılaştırması, cevap "kimse dövüşmeden kazanabiliyor".
+
+## Düzeltme – 12.12.2026 05:25 (patron)
+- 182 → 153 cümle (≈10:30): köken (Hitit/Avrupa), aslan/maske/dayanıklılık, omuz/dişi kilosu, yavru bağlanma bloğu, sürü/geniş alan cümleleri, Yellowstone rakamları ve tekrar cümleleri kesildi. Abone çağrısı "İlk cevap şu: bekçi" ardına. Karşılaşma bölümü önce cevap (kurt köpeği bazen öldürebiliyor / köpek yırtıcıyı nadiren öldürüyor), sonra yasak notu; tavsiye bloğu "Kurt insandan korkar mı?" ardına. "Kangal tam olarak nasıl bir hayvan?" → "Peki kangal ne kadar iri?", "Önce bir not:" → "Bir not:" (2 cümle yeniden seslendirildi, fark 0).
+- video.py: alt çekimlerdeki fotoğraflar da atıfa giriyor; gr_ kartları "ust_kart" kipinde (küçülüp üste, yakınlaştırma yok denecek kadar az, alt şerit altyazıya).
+- gr_olcek kartı "50–60 kg" (cümleyle uyumlu). 3 yeni kurt görseli (kurt_bozkir, kurt_cift, kurt_iz; ≈0,45 $): her görsel en çok 4 çekim.
+- Kapak alt yazısı "Tasma neden çivili?" (sır vaadi kalktı); B: "KURDUN 3 YOLU / Biri açık kalıyor". Açıklamaya seri satırı ve öğretmen satırı.
