@@ -42,3 +42,12 @@ kurt_bozkir: KABUL – tek gri kurt yan profil, 4 bacak, kurt tipi, kan/temas yo
 kurt_cift: KABUL – kayalık sırtta uzak kurt çifti, anatomi doğru, ölçek sağlam
 kurt_iz: KABUL – karda kurt izleri (4 parmak + tırnak), hayvan yok, arkada ağıl çiti
 12.12.2026 10:02 görsel denetçi: nam_cita_savan, nam_iz, nam_kangal_teslim, nam_kangal_nobet, nam_gunbatimi, yam_dag, yam_fotokapan, yam_kurt_kamera KABUL. Köpekli karelerde karın altı kesite girmiyor (ab ile üst gövde); 85. çekim cy 0,28.
+# 12.12.2026 12:45 – 10:02 KABUL'ün satır biçimi (klip.py okur); köpekli karelerde klipte de üst gövde kırpılır, klip kareleri ayrıca denetlenecek
+nam_cita_savan: KABUL
+nam_iz: KABUL
+nam_kangal_teslim: KABUL – kırpma şartlı (karın altı kadraja girmez)
+nam_kangal_nobet: KABUL – kırpma şartlı (karın altı kadraja girmez)
+nam_gunbatimi: KABUL – kırpma şartlı (karın altı kadraja girmez)
+yam_dag: KABUL
+yam_fotokapan: KABUL
+yam_kurt_kamera: KABUL
