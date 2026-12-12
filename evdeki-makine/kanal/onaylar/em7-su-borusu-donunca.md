@@ -53,3 +53,14 @@ Puanlar: ses 8, görsel 6, teknik 7.
 ## Bilgi kontrolü, değişen cümleler: ONAY
 - "Hiçbir yere. Boruda ona yer yoktur." mutlak bir ifadeydi ve dayanağı yanlış etiketlenmişti.
 - 3. cümle "Gidecek yer bulamayınca, boruyu zorlar." yapıldı. Dayanak artık Red Cross F1 ve Antifreeze B4.
+
+## Tur 2 (12 Ara): hepsi ONAY
+- Metin editörü ONAY (kanca 8, anlatım 8, başlık 8, shorts 8).
+- Kalite kontrol ONAY (ses 8, görsel 8, teknik 9).
+- Bilgi ONAY, görsel KABUL, güvenlik GEÇTİ.
+
+Teslim dosyası: em7_su_borusu_donunca.mp4 (29,9 sn, video.mp4 ile cmp aynı).
+
+Engel olmayan notlar:
+- "Peki…" kalıbını sonraki Shorts'ta değiştir.
+- "Buz sarkıtı" etiketinin çizgisi altyazının üstünden geçiyor.

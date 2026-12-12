@@ -148,3 +148,12 @@ Karamel/adam karakterleri ve insan yüzü tepkileri (yüzsüz, karaktersiz kanal
 - A/B/C kapakları gerçekten farklı kompozisyon olmalı (yalnız yazı değil).
 - Buzlu cam içinde küçük parçacıklar kaybolur: alfa ≤0,06, parça yarıçapı ≥0,004, arkadan ışık.
 - Döndürülmüş kutu + uygulanmış konum = dünya merkezinde dönen çubuklar; döndürmeden önce konumu nesneye ver.
+
+## em7 dersleri (12 Ara)
+- Kapanış sorusu seslendirilmez (README 16g). Ekranda yazı olarak verilir ve son 0,4 sn'de söner, böylece döngü karesi temiz kalır. Aracı: araclar/em7_kapanis_sorusu.py. Okunması için bitis_sn ≈2,2 olmalı.
+- Yakınlaşan çekimlerde etiketli görsel kullanılmaz, sN_yazisiz kullanılır. Yoksa etiketler kadraj kenarında kesilir.
+- Altyazı bandı (%72–80) etiket yasağı bölgesidir.
+- İlk kare adayı, kanca yazısı simülasyonuyla seçilir. Ana nesne yazının arkasında kalmamalı.
+- 2. cümle 1. cümleyi tekrarlamamalı, açık döngü kurmalı. "Peki…?" kalıbı dönüşümlü kullanılır.
+- Mutlak cevap ("hiçbir yere") yerine kaynağın dili kullanılır ("gidecek yer bulamayınca").
+- hat.py yukleme.txt dosyasını yeniden yazar. Sabit yorum ve ayarlar kurgudan sonra eklenir.

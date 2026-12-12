@@ -118,4 +118,10 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 ## emU2 petek neden ısınmaz (uzun video) TESLİM (10 Ara)
 - videolar/emU2-petek-neden-isinmaz/emU2_petek_neden_isinmaz.mp4 (4:22). Bilgi ONAY, metin ONAY, görsel KABUL, kalite ONAY (2. tur), güvenlik denetimi GEÇTİ. Kapak A/B/C. Yükleme metni yukleme.txt.
 - Yayın: Salı 29 Ara 19:30 — kanal sahibi ONAYLADI (10 Ara). Henüz yüklenmedi; dosya ~51 MB, kanal sahibi yükleme penceresine kendisi bırakır, bilgisayardaki oturum alanları yukleme.txt'den doldurur. Sentetik: Evet; çocuklara özel değil; planlı. Test ve karşılaştır: kapak.jpg, kapak_B.jpg, kapak_C.jpg.
+
+## em7 su borusu Shorts — TESLİM (12 Ara)
+- Dosya: videolar/em7-su-borusu-donunca/em7_su_borusu_donunca.mp4 (29,9 sn).
+- Denetim: bilgi, görsel, metin, kalite ve güvenlik hepsi ONAY. Ayrıntı: kanal/onaylar/em7-su-borusu-donunca.md.
+- Yükleme alanları: yukleme.txt (başlık, açıklama, etiketler, sabit yorum, ayarlar).
+- Önerilen yayın: Çarşamba 23 Ara 19:10. Kanal sahibinin onayı bekleniyor.
 - Sıradaki: petek Shorts'ları (aynı modellerden).
