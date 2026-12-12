@@ -1,0 +1,127 @@
+{
+ "dikey": true,
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.74,
+ "glitch": false,
+ "muzik": "lyria_merak",
+ "muzik_db": -12,
+ "ses_adi": "Puck",
+ "seri": "evdekimakine",
+ "imza": "⚙️ EVDEKİ MAKİNE\nEvindeki aletin içini gör: nasıl çalışır, neden bozulur, nasıl tasarruf edilir. Yeni makineleri kaçırmamak için abone ol.",
+ "beyan": "Kesit görselleri 3D olarak hazırlanmıştır; seslendirme yapay zekâ ile yapılmıştır. Çizimler ölçekli değildir, parçalar okunurluk için büyük gösterilmiştir.",
+ "tur": "kisa",
+ "uslup": "Curious, warm young male narrator, native Istanbul Turkish, revealing a surprising little secret to a friend, quick natural pace (about 2.6 words per second), a tiny suspense pause before the reveal in the first two lines, confident and friendly, not shouting.",
+ "bitis_sn": 2.2,
+ "atempo": 1.1,
+ "iskelet": "c — mit–gerçek (em7: b neden bozulur, em6: d karşılaştırma). Mit: tıkırdayan petek bozuktur → gerçek: ısınan metal genleşir → tıkırtı genleşme sesi → boru askısına/duvara sürtebilir → soğurken büzülür, yine ses → fokurtu farklı (hava) → geçmeyen vuruntu: tesisatçı. Kapanış sorusu yalnız ekran yazısı.",
+ "baslik": "Petek Neden Tıkırdar? 🔊",
+ "kanca": [
+  "TIK TIK",
+  "BOZUK MU?"
+ ],
+ "ilk_kare": "Blender: petek kesiti, içine turuncu sıcak su giriyor, metal kenarlarından ve askıdan çıkan ses halkaları (tık anı); son kare aynı kadraja döner.",
+ "kapsam": "Isınan/soğuyan metalin genleşip büzülmesi, tıkırtının sebebi, boru sürtünmesi, havanın fokurtusundan farkı, geçmeyen vuruntuda tesisatçı. Rakam YOK. 'Takılıp kayar' mekanizması YOK (kaynaksız). 'Her zaman zararsız' YOK (çoğu zaman). Keçe/braket sıkma gibi tamir tarifi YOK.",
+ "sabit_yorum": "Senin peteğin de ısınırken tıkırdıyor mu? 👇",
+ "kaynak_klasoru": "kaynaklar",
+ "aciklama": "Petek neden tıkırdar? Tıkırdayan petek çoğu zaman bozuk değildir: sıcak su gelince soğuk metal ısınır ve biraz genleşir, kombi kapanınca soğuyup büzülür. 🔊\nÖnceki makine: Su borusu donunca neden patlar? 🥶\n\nUzayan borular duvara, döşemeye ya da askısına sürtünebilir; bu sesler genelde ısıtma açılırken ve kapanırken duyulur. Fokurtu ya da gurultu çoğu zaman petekteki havadan gelir.\n\nSes geçmiyorsa, sürekli vuruntu varsa boruları kendin sökmeye çalışma; bir tesisatçıya danış.\n\nSıradaki hangi aletin içini kesitle gösterelim? Yorumlara yaz 👇",
+ "etiketler": [
+  "petek neden tıkırdar",
+  "petek tıkırdıyor",
+  "kalorifer peteği ses yapıyor",
+  "petekten tık tık sesi",
+  "kombi açılınca petek ses",
+  "kalorifer borusu ses",
+  "evdeki makine",
+  "nasıl çalışır"
+ ],
+ "kaynaklar": [
+  "Wikipedia, \"Thermal expansion\": https://en.wikipedia.org/wiki/Thermal_expansion",
+  "Vikipedi, \"Isıl genleşme\": https://tr.wikipedia.org/wiki/Isıl_genleşme",
+  "Wikipedia, \"Radiator (heating)\": https://en.wikipedia.org/wiki/Radiator_(heating)",
+  "Wikipedia, \"Water hammer\": https://en.wikipedia.org/wiki/Water_hammer"
+ ],
+ "sahneler": [
+  {
+   "ad": "Kanca",
+   "cumleler": [
+    {
+     "yazi": "Tıkırdayan petek çoğu zaman bozuk değil, sadece ısınıyor.",
+     "dayanak": "10 Viessmann petek: 'this may be caused by the metal expanding and contracting as it heats up or cools down' ve 'quite normal'; 01 WP Thermal expansion",
+     "sahne": "t1: petek kesiti, sıcak su, ses halkaları",
+     "sfx": [
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 0.0,
+       "db": -15,
+       "sure": 0.7
+      }
+     ]
+    },
+    {
+     "yazi": "Sıcak su gelince soğuk metal ısınır ve biraz genleşir.",
+     "dayanak": "10: 'As the hot water comes into contact with the cold metal, the metal will begin to warm up.'; 01 WP: 'Thermal expansion is the tendency of matter to increase in length, area, or volume ... in response to an increase in temperature'",
+     "sahne": "t2: turuncu su soğuk mavi peteğe girer, renk ısınır"
+    }
+   ]
+  },
+  {
+   "ad": "Gerçek",
+   "cumleler": [
+    {
+     "yazi": "Duyduğun tıkırtı, işte bu genleşen metalin sesi.",
+     "dayanak": "10: 'The clicking or creaking noise that you can hear is the metal expanding.'; 12 Screwfix: 'The clicking is most likely caused by the thermal expansion of metal'",
+     "sahne": "t3: genleşme okları, soğuk hâlin silik çizgisi, ses halkaları",
+     "sfx": [
+      {
+       "ad": "freesound/klik.mp3",
+       "t": 0.5,
+       "db": -14,
+       "sure": 0.4
+      }
+     ]
+    },
+    {
+     "yazi": "Uzayan boru duvara ya da askısına sürtünebilir.",
+     "dayanak": "09 Viessmann borular: 'As the pipes expand, they may be able to brush against other surfaces, like walls, joists, brackets and floorboards, causing a creaking, groaning or gurgling noise.'; 11 Vaillant",
+     "sahne": "t4: duvardan geçen boru, kelepçe/askı temas noktasında ses halkaları"
+    },
+    {
+     "yazi": "Kombi kapanınca metal soğur, büzülür, yine ses yapabilir.",
+     "dayanak": "10: 'once the heating goes off, the metal will begin to contract as it cools down. You may find that these noises only occur when the heating is first coming on or going off'; 12: 'You'll also hear clicking when the reverse happens.'",
+     "sahne": "t5: petek maviye döner, içe büzülme okları"
+    }
+   ]
+  },
+  {
+   "ad": "Ayırt et ve kapanış",
+   "cumleler": [
+    {
+     "yazi": "Fokurtu sesi farklıdır, çoğu zaman petekteki havadan gelir.",
+     "dayanak": "10 ve 12: hava 'gurgling'; 11 Vaillant 'whooshing'. Not: hava tıkırtı yapmaz DENMİYOR.",
+     "sahne": "t6: peteğin üstünde hava cebi, kabarcıklar",
+     "sfx": [
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 0.3,
+       "db": -15,
+       "sure": 0.5
+      }
+     ]
+    },
+    {
+     "yazi": "Vuruntu hiç geçmiyorsa sökmeye çalışma, tesisatçıya danış.",
+     "dayanak": "11 Vaillant: 'long-term vibrations, knocking or creaking' → uzman; 09 ve 12 aynı yönde. Tamir tarifi yok.",
+     "sahne": "t7 geniş: salonda petek; sonra t1'e dönüş (döngü)",
+     "sfx": [
+      {
+       "ad": "freesound/hata.mp3",
+       "t": 0.9,
+       "db": -16,
+       "sure": 0.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
