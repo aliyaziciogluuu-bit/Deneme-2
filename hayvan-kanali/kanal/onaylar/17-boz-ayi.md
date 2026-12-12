@@ -41,3 +41,5 @@
 12.12.2026 21:33 Kanal sahibi: "bunu da ben söyledim, aynı yap diyorum". Patron kusuru kabul etti; 17-boz-ayi/faunablink_birebir.md listesi açıldı, rakibin her tekniği sorulmadan uygulanacak.
 
 12.12.2026 21:50 Kanal sahibi: "Storyblocks yapalım". Patron: satın alma ve indirme kanal sahibinde (giriş bilgisi sohbete istenmez; Storyblocks abonelere API vermiyor). Önerilen akış: patron klip listesini bağlantıyla verir → kanal sahibi telefondan indirir → Google Drive klasörüne kaydeder → patron Drive bağlantısından alır. Kanal sahibinin onayı bekleniyor.
+
+12.12.2026 21:54 Pexels: yeni API anahtarı verilmiyor ("New API key issuance is currently paused", kanal sahibinin ekran görüntüsü). Storyblocks reddedildi (indirmeyi kanal sahibi yapmak zorunda kalırdı). Kalan otomatik yol: Wikimedia Commons + ABD kamu kurumu (NPS/USFWS) kamu malı videolar; Commons indirmeleri 429 (Retry-After 600) nedeniyle yavaş, yalnız bekleniyor.
