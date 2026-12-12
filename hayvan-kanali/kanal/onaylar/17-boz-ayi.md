@@ -29,3 +29,5 @@
 12.12.2026 21:18 Bilgi kontrolü tur 2: **ONAY** (doğruluk 8, güvenlik 8; tur 1: 7/6). Kapı 3 ✓. Patron 7 küçük öneriyi kaynak alıntısını kendisi bulup uyguladı (çığlık, "bazıları", hemen kalkma uyarısı, larva çekincesi, "tutunmayabiliyor", "ayrıntısı", "adres"). Öneri 4 alıntısı kaynak dosyasında bulunamadı → uygulanmadı. 213 cümle, metin_kontrol 0 HATA.
 
 12.12.2026 21:18 Kanal sahibi ses tur 2den **15 ve 18**i seçti (15 Gemini Enceladus belgesel; 18 Gemini Algenib "ünlü TV belgesel sesi" üslubu). Karar: ilk 1 dakika iki sesle yapılır, kanal sahibi videonun içinde dinleyip tekini seçer. Varsayılan senaryo.json = 18.
+
+12.12.2026 21:19 Kanal sahibi (tekrar): "videoyu birebir aynı planda yapıyoruz" (FAUNABLINK planı). Kural: yapay zekâ çizimi YOK; her cümlede gerçek hareketli görüntü ya da 2D bilgi kartı; büyük hayvan, 12–15 dk, büyük net kapak. Görüntü toplama başladı (Commons, lisanslı; ilk 22 cümle).
