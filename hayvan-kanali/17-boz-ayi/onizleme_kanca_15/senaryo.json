@@ -30,18 +30,6 @@
     "Yanlış Tanınan Komşular",
     "Avludaki Komşular"
   ],
-  "kapak": {
-    "gorsel": "kapak_boz_ayi",
-    "buyuk": [
-      "KAÇMALI MISIN?"
-    ],
-    "kucuk": "At kadar hızlı",
-    "konum": "sol",
-    "genislik": 900,
-    "y": 118,
-    "golge": false,
-    "gorsel_notu": "Gerçek stok fotoğraf/kare (Pexels ya da Commons): boz ayı yakın plan, yüz ve göz net, ağız kapalı; kan, diş gösterme, temas yok. Yazı hayvanın yüzüne değmez. Kapak vaadi videoda 0:00–0:20 arasında geçer."
-  },
   "ambiyans": {
     "dosya": "../../sesler/boz_muzik_ilk1dk.ogg",
     "seviye": 0.12,
