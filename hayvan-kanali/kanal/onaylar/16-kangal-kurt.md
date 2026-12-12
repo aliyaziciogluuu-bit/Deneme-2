@@ -130,3 +130,4 @@
 - 12.12.2026 11:10 teslim.py: 6 dosya kopyalandı ve doğrulandı. drive_parca: 81 dosya (video 74 parça). Drive'a yükleniyor (yeni alt klasör; 08:56 klasörü eski sürüm).
 - 12.12.2026 11:15 Drive v2: 81/81 dosya yüklendi, boyutlar doğrulandı (16T5vh-lA-OjvqeUAjRGba5nNf_MkzCyn).
 - 12.12.2026 11:25 kanal sahibi: yayın **12 Ara Cmt 15:00** (bugün). Komut kanal/pc_komut_kangal.md.
+- 12.12.2026 11:52 kanal sahibi bilgisayardan yükleyemiyor: video tek parça vidIQ deposuna kondu (kanal sahibi izniyle), telefon rehberi kanal/telefon_yukleme_kangal.md (bağlantı 19.12'ye kadar).
