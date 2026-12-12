@@ -23,7 +23,7 @@
  "kapsam": "Isınan/soğuyan metalin genleşip büzülmesi, tıkırtının sebebi, boru sürtünmesi, havanın fokurtusundan farkı, geçmeyen vuruntuda tesisatçı. Rakam YOK. 'Takılıp kayar' mekanizması YOK (kaynaksız). 'Her zaman zararsız' YOK (çoğu zaman). Keçe/braket sıkma gibi tamir tarifi YOK.",
  "sabit_yorum": "Senin peteğin de ısınırken tıkırdıyor mu? 👇",
  "kaynak_klasoru": "kaynaklar",
- "aciklama": "Petek neden tıkırdar? Tıkırdayan petek çoğu zaman bozuk değildir: sıcak su gelince soğuk metal ısınır ve biraz genleşir, kombi kapanınca soğuyup büzülür. 🔊\nÖnceki makine: Su borusu donunca neden patlar? 🥶\n\nUzayan borular duvara, döşemeye ya da askısına sürtünebilir; bu sesler genelde ısıtma açılırken ve kapanırken duyulur. Fokurtu ya da gurultu çoğu zaman petekteki havadan gelir.\n\nSes geçmiyorsa, sürekli vuruntu varsa boruları kendin sökmeye çalışma; bir tesisatçıya danış.\n\nSıradaki hangi aletin içini kesitle gösterelim? Yorumlara yaz 👇",
+ "aciklama": "Petek neden tıkırdar? Tıkırdayan petek çoğu zaman bozuk değildir: sıcak su gelince soğuk metal ısınır ve biraz genleşir, kombi kapanınca soğuyup büzülür. 🔊\nÖnceki makine: Su borusu donunca neden patlar? 🥶\n\nUzayan borular duvara, döşemeye ya da askısına sürtünebilir; bu sesler genelde ısıtma açılırken ve kapanırken duyulur. Fokurtu ya da gurultu çoğu zaman petekteki havadan gelir.\n\nSes sürekli ya da giderek artıyorsa boruları kendin sökmeye çalışma; bir tesisatçıya danış.\n\nSıradaki hangi aletin içini kesitle gösterelim? Yorumlara yaz 👇",
  "etiketler": [
   "petek neden tıkırdar",
   "petek tıkırdıyor",
@@ -38,14 +38,17 @@
   "Wikipedia, \"Thermal expansion\": https://en.wikipedia.org/wiki/Thermal_expansion",
   "Vikipedi, \"Isıl genleşme\": https://tr.wikipedia.org/wiki/Isıl_genleşme",
   "Wikipedia, \"Radiator (heating)\": https://en.wikipedia.org/wiki/Radiator_(heating)",
-  "Wikipedia, \"Water hammer\": https://en.wikipedia.org/wiki/Water_hammer"
+  "Viessmann UK, \"Why is my radiator so noisy?\": https://www.viessmann.co.uk/en/heating-advice/home/why-is-my-radiator-making-noises.html",
+  "Viessmann UK, \"How to stop noisy central heating pipes\": https://www.viessmann.co.uk/en/heating-advice/boilers/how-to-stop-noisy-central-heating-pipes.html",
+  "Vaillant UK, \"How to fix noise in central heating pipes?\": https://www.vaillant.co.uk/advice/heating-tips/home-advice/how-to-fix-noise-in-central-heating-pipes/",
+  "Screwfix, \"Noisy Radiators: Common Causes & Solutions\": https://www.screwfix.com/guides/heating-plumbing/radiators/noisy-radiators-common-causes-solutions"
  ],
  "sahneler": [
   {
    "ad": "Kanca",
    "cumleler": [
     {
-     "yazi": "Tıkırdayan petek çoğu zaman bozuk değil, sadece ısınıyor.",
+     "yazi": "Tıkırdayan petek çoğu zaman bozuk değil, ısınıyor.",
      "dayanak": "10 Viessmann petek: 'this may be caused by the metal expanding and contracting as it heats up or cools down' ve 'quite normal'; 01 WP Thermal expansion",
      "sahne": "t1: petek kesiti, sıcak su, ses halkaları",
      "sfx": [
@@ -68,7 +71,7 @@
    "ad": "Gerçek",
    "cumleler": [
     {
-     "yazi": "Duyduğun tıkırtı, işte bu genleşen metalin sesi.",
+     "yazi": "Duyduğun tıkırtı çoğu zaman genleşen metalin sesidir.",
      "dayanak": "10: 'The clicking or creaking noise that you can hear is the metal expanding.'; 12 Screwfix: 'The clicking is most likely caused by the thermal expansion of metal'",
      "sahne": "t3: genleşme okları, soğuk hâlin silik çizgisi, ses halkaları",
      "sfx": [
@@ -96,7 +99,7 @@
    "ad": "Ayırt et ve kapanış",
    "cumleler": [
     {
-     "yazi": "Fokurtu sesi farklıdır, çoğu zaman petekteki havadan gelir.",
+     "yazi": "Fokurtu ya da gurultu çoğu zaman petekteki havadan gelir.",
      "dayanak": "10 ve 12: hava 'gurgling'; 11 Vaillant 'whooshing'. Not: hava tıkırtı yapmaz DENMİYOR.",
      "sahne": "t6: peteğin üstünde hava cebi, kabarcıklar",
      "sfx": [
@@ -109,7 +112,7 @@
      ]
     },
     {
-     "yazi": "Vuruntu hiç geçmiyorsa sökmeye çalışma, tesisatçıya danış.",
+     "yazi": "Ses sürekli ya da giderek artıyorsa sökmeye çalışma, tesisatçıya danış.",
      "dayanak": "11 Vaillant: 'long-term vibrations, knocking or creaking' → uzman; 09 ve 12 aynı yönde. Tamir tarifi yok.",
      "sahne": "t7 geniş: salonda petek; sonra t1'e dönüş (döngü)",
      "sfx": [

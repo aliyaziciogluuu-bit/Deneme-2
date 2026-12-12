@@ -10,3 +10,18 @@
 - Kaynak arşivi (12 Ara): 13 kaynak (Wikipedia/Vikipedi 8, üretici 4, ticari 1).
   - "Takılıp kayar" mekanizması kaynaksız, senaryoya girmedi.
   - Tıkırtı = genleşme bilgisi üretici sayfasından geliyor (Viessmann). Genel ilke Wikipedia'dan.
+
+## Bilgi kontrolü, tur 1 (12 Ara): ONAY, düzeltmelerle
+Puanlar: doğruluk 7, güvenlik 8.
+
+| Cümle | Düzeltme |
+|---|---|
+| c1 | "sadece" çıkarıldı. Yeni hâli: "çoğu zaman bozuk değil, ısınıyor". |
+| c3 | "çoğu zaman" eklendi. |
+| c6 | "farklıdır" çıkarıldı. Kaynakta hava da tıkırtı yapabiliyor. |
+| c7 | "sürekli ya da giderek artıyorsa" yapıldı. |
+
+Kaynak listesi:
+- Üretici ve ticari 4 sayfa, sayfadaki özgün başlıklarıyla eklendi (Viessmann ×2, Vaillant, Screwfix).
+- Water hammer çıkarıldı.
+- Görselde marka yok.

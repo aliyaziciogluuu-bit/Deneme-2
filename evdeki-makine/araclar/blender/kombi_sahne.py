@@ -978,11 +978,11 @@ elif SAHNE == "dort_petek":
         petek_kur(f"dp{i}", x0=-0.9 + i * 0.6, mod=md, n=6)
     isik((0.9, -2.2, 1.4), (0, 0, 0.4), 90, 2.5, (1.0, 0.9, 0.8)); isik((-1.2, -1.6, 0.8), (0, 0, 0.4), 35, 2.0, (0.5, 0.65, 1.0))
     k, hd = kamera((0.1, -2.6, 0.75), (0, 0, 0.42), 34, 8.0); yorunge(k, hd, 8, 0.08)
-elif SAHNE in ("p_hava", "p_tortu", "p_tortu_yakin", "p_hava_yakin"):   # şeffaf petek kesiti: içte su; üstte hava ya da dipte tortu
+elif SAHNE in ("p_hava", "p_tortu", "p_tortu_yakin", "p_hava_yakin", "t6"):   # şeffaf petek kesiti: içte su; üstte hava ya da dipte tortu
     petek_oda(); petek_kur("pc", cam=True)
     su_s = malzeme("su_sicak", (1.0, 0.45, 0.12), puruz=0.1, isik=0.6, isik_renk=(1.0, 0.4, 0.1), alfa=0.55)
     su_c = malzeme("su_soguk", (0.3, 0.55, 1.0), puruz=0.1, isik=0.4, isik_renk=(0.2, 0.5, 1.0), alfa=0.55)
-    if SAHNE in ("p_hava", "p_hava_yakin"):
+    if SAHNE in ("p_hava", "p_hava_yakin", "t6"):
         kutu("su_alt", (0, 0, 0.12 + 0.2), (0.53, 0.06, 0.38), su_s)          # sıcak su altta
         hv = malzeme("hava_kab", (0.92, 0.95, 1.0), puruz=0.05, isik=0.3, alfa=0.7)
         for i in range(70):
@@ -1008,6 +1008,7 @@ elif SAHNE in ("p_hava", "p_tortu", "p_tortu_yakin", "p_hava_yakin"):   # şeffa
     isik((0.9, -1.4, 1.2), (0, 0, 0.4), 60, 1.5, (1.0, 0.9, 0.8)); isik((-1.0, -1.0, 0.6), (0, 0, 0.4), 25, 1.5, (0.5, 0.65, 1.0))
     if SAHNE == "p_tortu_yakin": k, hd = kamera((0.16, -0.5, 0.26), (0.04, 0, 0.16), 46, 6.0); yorunge(k, hd, 12, 0.08)
     elif SAHNE == "p_hava_yakin": k, hd = kamera((0.14, -0.5, 0.72), (0.04, 0, 0.6), 46, 6.0); yorunge(k, hd, 12, 0.08)
+    elif SAHNE == "t6": k, hd = kamera((0.2, -0.9, 0.62), (0.02, 0, 0.5), 38, 6.0); yorunge(k, hd, 10, 0.08)
     else: k, hd = kamera((0.3, -1.2, 0.55), (0, 0, 0.42), 42, 6.0); yorunge(k, hd)
 elif SAHNE == "p_trv_eski":   # termostatik vana kesiti: dolgu genleşir, pim iner, su durur
     dunya_rengi((0.03, 0.04, 0.08))
@@ -1160,6 +1161,88 @@ elif SAHNE == "p_vida":
     petek_oda(); petek_kur("pv", mod="sicak")
     isik((0.9, -1.4, 1.2), (0, 0, 0.4), 60, 1.5, (1.0, 0.9, 0.8)); isik((-1.0, -1.0, 0.6), (0, 0, 0.4), 25, 1.5, (0.5, 0.65, 1.0))
     k, hd = kamera((0.75, -0.95, 0.5), (0.12, 0, 0.4), 40, 6.0); yorunge(k, hd, 10, 0.1)
+# ---------------- em8 petek tıkırdar (Shorts): genleşme, askı, boru sürtünmesi, büzülme, hava
+ses_m = isik_m("ses_halka", (1.0, 0.82, 0.3), 3.0)
+
+
+def ses_halkasi(ad, mrk, r0=0.03, n=3, gecikme=0):
+    """temas noktasından yayılan ses halkaları (kameraya bakan ince torus); animde büyüyüp söner"""
+    hs = []
+    for i in range(n):
+        bpy.ops.mesh.primitive_torus_add(major_radius=r0 * (1 + 0.7 * i), minor_radius=0.0028, major_segments=48, minor_segments=8, location=mrk, rotation=(math.radians(90), 0, 0))
+        o = bpy.context.object; o.name = f"{ad}{i}"; o.data.materials.append(ses_m); hs.append(o)
+        if ANIM:
+            per = max(ANIM // 2, 8)
+            for f0 in range(1 + gecikme + i * per // n, ANIM + 1, per):
+                anahtar(o, "scale", [(f0, Vector((0.35, 0.35, 0.35))), (min(f0 + per - 1, ANIM), Vector((1.5, 1.5, 1.5)))])
+    return hs
+
+
+def askilar(z0=0.12, H=0.6, xs=(-0.2, 0.2)):
+    """peteği duvara tutan çelik askılar (petek üst kolektörünün arkasında)"""
+    for x_ in xs:
+        kutu(f"aski_d{x_}", (x_, 0.07, z0 + H - 0.05), (0.03, 0.012, 0.09), celik, 0.003)       # duvar plakası
+        kutu(f"aski_k{x_}", (x_, 0.052, z0 + H - 0.02), (0.022, 0.04, 0.012), celik, 0.002)     # kanca kolu
+    return [(x_, 0.045, z0 + H - 0.02) for x_ in xs]
+
+
+EM8_ISIK = lambda: (isik((0.9, -1.4, 1.2), (0, 0, 0.4), 60, 1.5, (1.0, 0.9, 0.8)), isik((-1.0, -1.0, 0.6), (0, 0, 0.4), 25, 1.5, (0.5, 0.65, 1.0)))
+if SAHNE in ("t1", "t3", "t5"):
+    petek_oda()
+    bos = bpy.data.objects.new("petek_bos", None); sc.collection.objects.link(bos); bos.location = (0, 0, 0.12)
+    ad0 = set(o.name for o in bpy.data.objects)
+    petek_kur("t", mod={"t1": "sicak", "t3": "sicak", "t5": "soguk"}[SAHNE])
+    for o in bpy.data.objects:
+        if o.name not in ad0 and o.name.startswith("t_d"): pass
+    noktalar = askilar()
+    if SAHNE == "t1":
+        ses_halkasi("sh1", (noktalar[1][0], -0.05, noktalar[1][2]), 0.03); ses_halkasi("sh2", (0.33, -0.05, 0.06), 0.025, 3, 6)
+        k, hd = kamera((0.42, -1.25, 0.62), (0.06, 0, 0.43), 34, 6.0); yorunge(k, hd, 10, 0.08)
+    elif SAHNE == "t3":   # genleşme: soğuk hâlin silik çerçevesi + dışa oklar
+        cerceve = malzeme("soguk_cerceve", (0.3, 0.6, 1.0), puruz=0.3, isik=1.5, isik_renk=(0.3, 0.6, 1.0), alfa=0.9)
+        W_, H_ = 0.52, 0.56
+        for (x_, z_, w_, h_) in ((0, 0.12 + 0.02 + H_, W_, 0.006), (0, 0.14, W_, 0.006), (-W_ / 2, 0.14 + H_ / 2, 0.006, H_), (W_ / 2, 0.14 + H_ / 2, 0.006, H_)):
+            kutu(f"cer{x_}{z_}", (x_, -0.045, z_), (w_, 0.004, h_), cerceve)
+        gm = isik_m("genles_ok", (1.0, 0.45, 0.08), 3.5)
+        for zz in (0.3, 0.55):
+            ok("okL", (-0.25, -0.06, zz), (-0.36, -0.06, zz), 0.006, gm); ok("okR", (0.25, -0.06, zz), (0.36, -0.06, zz), 0.006, gm)
+        ok("okU", (0.0, -0.06, 0.7), (0.0, -0.06, 0.8), 0.006, gm)
+        ses_halkasi("sh1", (noktalar[1][0], -0.05, noktalar[1][2]), 0.03)
+        k, hd = kamera((0.3, -1.3, 0.55), (0, 0, 0.45), 36, 6.0); yorunge(k, hd, 8, 0.08)
+    else:   # t5 büzülme: içe oklar
+        bm = isik_m("buzul_ok", (0.2, 0.6, 1.0), 3.5)
+        for zz in (0.3, 0.55):
+            ok("okL", (-0.38, -0.06, zz), (-0.28, -0.06, zz), 0.006, bm); ok("okR", (0.38, -0.06, zz), (0.28, -0.06, zz), 0.006, bm)
+        ses_halkasi("sh1", (noktalar[0][0], -0.05, noktalar[0][2]), 0.025, 2)
+        k, hd = kamera((-0.3, -1.3, 0.55), (0, 0, 0.45), 36, 6.0); yorunge(k, hd, 8, 0.08)
+    EM8_ISIK()
+elif SAHNE == "t2":   # sıcak su soğuk peteğe girer: üst sıcak, alt soğuk; üst kolektörde akış
+    petek_oda(); petek_kur("t", mod="alt"); askilar()
+    akis("giris_ak", [(-0.31, -0.05, 0.0), (-0.31, -0.05, 0.69), (0.24, -0.05, 0.69)], 10, 0.011, sicak_m, 0.012)
+    EM8_ISIK(); k, hd = kamera((0.25, -1.2, 0.6), (0, 0, 0.44), 36, 6.0); yorunge(k, hd, 10, 0.08)
+elif SAHNE == "t4":   # duvar boyunca giden boru, kelepçe (askı) noktasında sürtünme
+    petek_oda()
+    bk = malzeme("bakir8", (0.72, 0.36, 0.2), metal=0.9, puruz=0.3)
+    silindir("t4_boru", (0.0, 0.035, 0.25), 0.016, 1.6, bk, "x")
+    for x_ in (-0.25, 0.25):
+        silindir(f"t4_kel{x_}", (x_, 0.035, 0.25), 0.021, 0.022, celik, "x")
+        kutu(f"t4_kelayak{x_}", (x_, 0.065, 0.25), (0.018, 0.03, 0.012), celik, 0.002)
+        silindir(f"t4_vida{x_}", (x_, 0.075, 0.25), 0.006, 0.012, celik, "y")
+    gm = isik_m("uzama_ok", (1.0, 0.45, 0.08), 3.5)
+    ok("t4_ok1", (-0.12, -0.01, 0.30), (0.12, -0.01, 0.30), 0.005, gm)
+    ses_halkasi("sh4", (0.25, -0.0, 0.25), 0.035)
+    if ANIM:
+        b_ = bpy.data.objects["t4_boru"]; anahtar(b_, "location", [(1, Vector((-0.012, 0.035, 0.25))), (ANIM, Vector((0.012, 0.035, 0.25)))])
+    isik((0.5, -0.8, 0.6), (0, 0, 0.25), 40, 1.2, (1.0, 0.9, 0.8)); isik((-0.6, -0.6, 0.3), (0, 0, 0.25), 15, 1.2, (0.5, 0.65, 1.0))
+    k, hd = kamera((0.28, -0.6, 0.38), (0.12, 0.03, 0.25), 40, 5.0); yorunge(k, hd, 10, 0.1)
+elif SAHNE == "t7":   # salonda petek, pencere altı, ısınırken ses halkaları
+    petek_oda(); petek_kur("t", mod="sicak"); nk = askilar()
+    kutu("t7_pencere", (0, 0.07, 1.25), (0.9, 0.02, 0.7), malzeme("cam_t7", (0.35, 0.5, 0.75), puruz=0.05, isik=0.3, alfa=0.6))
+    for (x_, z_, w_, h_) in ((0, 1.61, 0.98, 0.04), (0, 0.89, 0.98, 0.04), (-0.47, 1.25, 0.04, 0.74), (0.47, 1.25, 0.04, 0.74), (0, 1.25, 0.025, 0.7)):
+        kutu(f"t7_cerceve{x_}{z_}", (x_, 0.05, z_), (w_, 0.05, h_), beyaz, 0.005)
+    kutu("t7_denizlik", (0, 0.0, 0.86), (1.1, 0.16, 0.03), beyaz, 0.006)
+    ses_halkasi("sh7", (nk[1][0], -0.05, nk[1][2]), 0.03)
+    EM8_ISIK(); k, hd = kamera((0.6, -2.2, 0.95), (0, 0, 0.7), 32, 6.0); yorunge(k, hd, 8, 0.06)
 if SAHNE == "k7":
     # manometre yakın plan: ibre yeşil bölgeden kırmızıya iner (rakam yok)
     kutu("panel7", (0, 0.02, 0), (0.6, 0.03, 0.36), beyaz, 0.01)
@@ -1214,6 +1297,14 @@ SERBEST.update({
     "p_perde": [("Perde", (0.45, -0.25, 1.2), (0.25, 0, 0.1))],
     "p_vida": [("Hava alma vidası", (0.283, 0, 0.685), (0.1, 0, 0.12)), ("Ayar vanası", (0.305, 0, 0.17), (0.1, 0, -0.12)), ("Termostatik vana", (-0.305, 0, 0.21), (-0.1, 0, 0.12))],
     "dort_petek": [("Üstü soğuk", (-0.9, -0.04, 0.72), (0, 0, 0.15)), ("Altı soğuk", (-0.3, -0.04, 0.72), (0, 0, 0.15)), ("Buz gibi", (0.3, -0.04, 0.72), (0, 0, 0.15)), ("Ilık", (0.9, -0.04, 0.72), (0, 0, 0.15))],
+})
+SERBEST.update({
+    "t1": [("Askı", (0.2, 0.045, 0.70), (0.12, 0, 0.12))],
+    "t2": [("Sıcak su", (0.0, -0.04, 0.64), (0.2, 0, 0.12)), ("Soğuk metal", (0.0, -0.04, 0.22), (0.2, 0, -0.1))],
+    "t3": [("Genleşen metal", (0.25, -0.05, 0.55), (0.12, 0, 0.12)), ("Soğukken", (-0.26, -0.045, 0.3), (-0.1, 0, -0.12))],
+    "t4": [("Boru", (-0.1, 0.035, 0.25), (-0.05, 0, 0.12)), ("Askı", (0.25, 0.035, 0.25), (0.05, 0, -0.1))],
+    "t5": [("Soğuyan metal", (-0.25, -0.05, 0.55), (-0.12, 0, 0.12))],
+    "t6": [("Hava", (0.1, -0.03, 0.63), (0.12, 0, 0.12)), ("Sıcak su", (-0.1, -0.03, 0.3), (-0.12, 0, -0.1))],
 })
 SERBEST_SABIT = {   # dikey (Shorts) elle konumlar: (yazı → (x, y))
     "u2c": {"Alev çubuğu": (0.72, 0.74), "Akım": (0.42, 0.74), "Kontrol devresi": (0.58, 0.355)},
