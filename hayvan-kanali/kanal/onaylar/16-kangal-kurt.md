@@ -143,3 +143,4 @@
 - 12.12.2026 15:40 kanal sahibi: "öncelik kitleyi tutma ve izlenme". Patron kararı (sormadan): 14 (abone), 72–73 (kaynak ikilisi), 88 (dolgu), 96–97 (cevapsız soru + kopuk cümle) silindi → 106 cümle ≈6:40. Yeni ses yok, yeni bilgi yok. Yeniden üretim başladı.
 - 12.12.2026 15:37 kanal sahibi: eski yükleme (16:00 planlı, 112 cümle) Gizli yapıldı. Yeni 106 cümlelik sürüm 17:00'ye yüklenecek.
 - 12.12.2026 15:58 106 cümlelik sürüm (6:44): son kontrol 15/15 GEÇTİ, kesim geçişleri patron gözüyle temiz, teslim.py güncellendi, vidIQ bağlantısı (aa7c47f8…) kanal sahibine verildi; 17:00 planlanacak.
+- 12.12.2026 17:06 kanal sahibi Studio ekran görüntüsü: 'Kangal Bir Kurtla Karşılaşırsa…' 106 cümlelik sürüm 12 Ara 17:00'de yayına girdi (kapak A 'KİM KAZANIR?'). İlk 5 dk 1 izlenme (kanal sahibinin kendisi). Sıradaki: sabit yorum; 2 saat ve 24 saat ekran görüntüsü.

@@ -6,7 +6,7 @@ Video silinmez, yeniden yüklenmez, planlaması değişmez. İşlenmesi birkaç 
 **Kesmeden önce doğrula:** başlangıç saniyesinde "önce duyulan" cümle bitmiş, bitiş saniyesinde "sonra duyulan" cümle başlamak üzere olmalı. Uymuyorsa kesme, bana yaz.
 **Kestikten sonra:** açıklamadaki bölüm saatlerini aşağıdaki yeni listeyle değiştir (kesimden sonraki bölümler birkaç saniye öne kayar).
 
-## 16-kangal-kurt (bugün 12 Ara 16:00)
+## 16-kangal-kurt — KESİM GEREKMEZ (12.12.2026 17:05: 106 cümlelik sürüm abone çağrısı olmadan yayınlandı; aşağısı eski)
 - **KES: 0:44.7 → 0:47.3** (2.6 sn)
 - Önce duyulan: "…bekçi olarak seçilmiş."
 - Kesilen: "Sıradaki komşuyu kaçırmamak için abone ol."
@@ -102,4 +102,4 @@ Kesimden sonra eski altyazı birkaç saniye geç kalır. Studio → Altyazılar 
 
 ## Not
 - Açıklamada yalnız bölüm satırlarını değiştir; geri kalanına (seri satırı vb.) dokunma.
-- Sırayla önce **bahçe yılanı** (15 Ara, en yakın), sonra kangal, örümcek, çıyan, karınca.
+- Sırayla önce **bahçe yılanı** (15 Ara, en yakın), sonra örümcek, çıyan, karınca (kangal artık gerekmez).

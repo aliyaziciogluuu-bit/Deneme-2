@@ -1,9 +1,11 @@
+> 12.12.2026 17:05 notu: Yayındaki sürüm 106 cümlelik (6:44, vidIQ aa7c47f8…). Aşağıdaki 31 klipli bağlantı eskidir.
+
 # Kangal videosu – telefondan yükleme (12.12.2026 13:32, YENİ SÜRÜM: 31 hareketli klip)
 
 ⚠️ 11:52'de gönderilen eski bağlantıyı kullanma.
 
 ## 1. Videoyu telefona indir (203 MB, 7:05)
-[Videoyu indir – YENİ, 31 klipli](https://storage.googleapis.com/vidiq-user-videos/a9886507-7766-4cba-9671-6d476e5604b2/ce5ff223-461c-4f5e-b502-358a8cfdd7d5.mp4?GoogleAccessId=ai-proxy-20261001%40studious-pen-429.vid.io.iam.gserviceaccount.com&Expires=1797676184&Signature=cxaFAtOQFdi0huoZcuN6KJjvEvfUvhSNr8vZVS5DJQwq7PNXpvizDLSs%2B6hAwZgIz9eiKjO7nrPWmHRsNfSN1hcqLk31P0xPQ%2FNj6%2BpnEIdWCe6g%2BQ8%2ByBG8PDqlc9%2F%2FAbib6TsNUK0vp%2B6nt4Vf9PaBHYLWUZSVr8oIoRQGYj1Dte%2FR7Hv4xIXbFIStYpZeIY7ypDYY%2F%2Brsb2F2dCaCLFW7UQO%2Fv3HXvmjeor%2FwEbkzvECcipUX6%2FvalUSI4dRLht9MVqDMg3S0u%2FJP80hK9WsscX%2FZIVaFxSx%2FI2urk2tmflu%2BPXOPdYK%2Bc1h9mR6YnLxMiIyx7oF60sn5z9PaaA%3D%3D)
+[ESKİ – kullanma (112 cümle, Gizli yapıldı)](https://storage.googleapis.com/vidiq-user-videos/a9886507-7766-4cba-9671-6d476e5604b2/ce5ff223-461c-4f5e-b502-358a8cfdd7d5.mp4?GoogleAccessId=ai-proxy-20261001%40studious-pen-429.vid.io.iam.gserviceaccount.com&Expires=1797676184&Signature=cxaFAtOQFdi0huoZcuN6KJjvEvfUvhSNr8vZVS5DJQwq7PNXpvizDLSs%2B6hAwZgIz9eiKjO7nrPWmHRsNfSN1hcqLk31P0xPQ%2FNj6%2BpnEIdWCe6g%2BQ8%2ByBG8PDqlc9%2F%2FAbib6TsNUK0vp%2B6nt4Vf9PaBHYLWUZSVr8oIoRQGYj1Dte%2FR7Hv4xIXbFIStYpZeIY7ypDYY%2F%2Brsb2F2dCaCLFW7UQO%2Fv3HXvmjeor%2FwEbkzvECcipUX6%2FvalUSI4dRLht9MVqDMg3S0u%2FJP80hK9WsscX%2FZIVaFxSx%2FI2urk2tmflu%2BPXOPdYK%2Bc1h9mR6YnLxMiIyx7oF60sn5z9PaaA%3D%3D)
 
 Bağlantı 19.12.2026'ya kadar çalışır. Açılınca video oynarsa: üç nokta → İndir.
 
