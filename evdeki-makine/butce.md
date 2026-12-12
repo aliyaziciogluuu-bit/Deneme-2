@@ -21,3 +21,4 @@ Her harcamadan önce maliyet söylenir ve açık "evet/başla" alınır.
 | 10 Ara | emU2 metin RET düzeltmesi: 2 cümle seslendirme + 3 yeniden okuma (Gemini TTS, Puck) | ≈0,01–0,03 (tahmin) | kanal sahibi: harcamalar sorulmadan (sınır uzun video ≈15 $) |
 | 12 Ara | em7 su borusu: Gemini TTS seslendirme (8 cümle + 3 cümle yeniden okuma) | ≈0,03–0,1 (tahmin) | kanal sahibi "Evet önce su borusunu yap" |
 | 12 Ara | em7 RET düzeltmesi: 2 cümle yeniden seslendirme (Gemini TTS, Puck) | ≈0,01 (tahmin) | kanal sahibi "Evet önce su borusunu yap" |
+| 12 Ara | em8 petek tıkırdar: Gemini TTS seslendirme (7 cümle + 1 sahne yeniden okuma) | ≈0,03–0,1 (tahmin) | kanal sahibi "Evet petek tıkırdar videosuna başla" |

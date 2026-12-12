@@ -1,0 +1,51 @@
+{
+ "000": {
+  "yazi": "Tıkırdayan petek çoğu zaman bozuk değil, ısınıyor.",
+  "duyulan": "Tıkırdayan petek çoğu zaman bozuk değil, ısınıyor.",
+  "hata": 0,
+  "sure": 3.3,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Sıcak su gelince soğuk metal ısınır ve biraz genleşir.",
+  "duyulan": "Sıcak su gelince soğuk metal ısınır ve biraz genleşir.",
+  "hata": 0,
+  "sure": 3.54,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Duyduğun tıkırtı çoğu zaman genleşen metalin sesidir.",
+  "duyulan": "duyduğun tıkırtı çoğu zaman genleşen metalin sesidir.",
+  "hata": 0,
+  "sure": 3.24,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Uzayan boru duvara ya da askısına sürtünebilir.",
+  "duyulan": "Uzayan boru duvara ya da askısına sürtünebilir.",
+  "hata": 0,
+  "sure": 2.78,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Kombi kapanınca metal soğur, büzülür, yine ses yapabilir.",
+  "duyulan": "Kombi kapanınca metal soğur, büzülür, yine ses yapabilir.",
+  "hata": 0,
+  "sure": 3.55,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Fokurtu ya da gurultu çoğu zaman petekteki havadan gelir.",
+  "duyulan": "Fokurtu ya da gurultu çoğu zaman petekteki havadan gelir.",
+  "hata": 0,
+  "sure": 3.22,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Ses sürekli ya da giderek artıyorsa sökmeye çalışma, tesisatçıya danış.",
+  "duyulan": "Ses sürekli ya da giderek artıyorsa, sökmeye çalışma. Teşhisatçıya danış.",
+  "hata": 1,
+  "sure": 4.3,
+  "uygun": true
+ }
+}

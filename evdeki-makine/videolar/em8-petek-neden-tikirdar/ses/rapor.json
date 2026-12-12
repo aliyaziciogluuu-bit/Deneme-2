@@ -33,5 +33,19 @@
   "hata": 0,
   "sure": 3.55,
   "uygun": true
+ },
+ "005": {
+  "yazi": "Fokurtu ya da gurultu çoğu zaman petekteki havadan gelir.",
+  "duyulan": "Fokurtu ya da gurultu çoğu zaman petekteki havadan gelir.",
+  "hata": 0,
+  "sure": 3.22,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Ses sürekli ya da giderek artıyorsa sökmeye çalışma, tesisatçıya danış.",
+  "duyulan": "Ses sürekli ya da giderek artıyorsa, sökmeye çalışma. Teşhisatçıya danış.",
+  "hata": 1,
+  "sure": 4.3,
+  "uygun": true
  }
 }
