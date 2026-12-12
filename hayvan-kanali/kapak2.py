@@ -3,6 +3,7 @@
 Kullanım: python3 kapak2.py <video> <gorsel.jpg> <cikti.jpg> "<KIRMIZI>" ["<BEYAZ>"] [--ok x,y] [--etiket x,y] [--kirp x0,y0,x1,y1]
   --etiket x,y : BEYAZ kelime yazının üstü yerine bu noktaya (ör. kişinin yanına "SEN"); ok buradan çıkar.
   --ok x,y : okun ucu (0–1 oran, 1280x720 kapak üstünde); ok yazının altından oraya kavisle iner.
+  --imza "BİR AVLU BELGESELİ" : kırmızı yazının altına küçük seri etiketi (orta kelime altın, 12 Ara).
 Her kapak için <cikti>_telefon.png (168x94, telefon listesindeki boy) de yazılır; gözle kontrol edilir.
 """
 import math
@@ -23,6 +24,9 @@ def main():
         if ad in a:
             i = a.index(ad); v = a[i + 1]; del a[i:i + 2]; return [float(t) for t in v.split(",")]
     ok, kirp, etiket = sec("--ok"), sec("--kirp"), sec("--etiket")
+    imza = None
+    if "--imza" in a:
+        i = a.index("--imza"); imza = a[i + 1]; del a[i:i + 2]
     video, gorsel, cikti, kirmizi = a[0], a[1], a[2], a[3]
     beyaz = a[4] if len(a) > 4 else ""
     klasor = KOK / video
@@ -64,6 +68,12 @@ def main():
         alt = y + fk.getbbox(t, anchor="lt")[3]
         y = alt + 18 * S
     kirmizi = satirlar[-1]
+    if imza:  # "BİR AVLU BELGESELİ": ikinci kelime altın
+        fi = ImageFont.truetype(ANTON, 38 * S); ix = x + 4 * S; iy = (H - 78) * S if etiket else alt + 16 * S  # SEN etiketi varsa sol alta
+        for j, kel in enumerate(imza.split()):
+            golge(im, (ix, iy), kel, fi)
+            d.text((ix, iy), kel, font=fi, fill=(240, 186, 60) if j == 1 else BEYAZ, anchor="lt")
+            ix += fi.getlength(kel + " ") + 4 * S
     if ok:
         uc = (ok[0] * W * S, ok[1] * H * S)
         bas = etiket_alt or (x + fk.getlength(kirmizi) * 0.85, alt + 30 * S)  # Ç kuyruğundan uzak, sağ alttan
