@@ -131,3 +131,5 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 12.12.2026 09:59 | 16-kangal-kurt tur 4–5 (kanal sahibi: kısalt, sonra hikâyeyle uzat): 47+29 cümle seslendirme ≈0,75 $, 8 hikâye görseli (nano-banana-pro 2K) ≈1,20 $. Video toplamı ≈14,9 $ (paket 15–17 $ içinde).
 | 12.12.2026 13:08 | 16-kangal-kurt: 8 hikâye klibi (Namibya 5, Yamanlar 3), kanal sahibi onayı 12:38 | ≈2,80 $ |
 - 12.12.2026 20:55 | 17-boz-ayi ses yarışması: 6 aday × ~28 sn (Gemini ×4, ElevenLabs v3, Minimax 2.8 HD) ≈0,30 $
+
+- 12.12.2026 21:14 · 17-boz-ayi ses yarışması tur 2 (8 aday, Replicate Minimax/Gemini/ElevenLabs v3) ≈0,25 $
