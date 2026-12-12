@@ -101,3 +101,5 @@
 
 ## Tur 2 denetim – 12.12.2026 06:14
 - Metin editörü: **RET** (kanca 7, anlatım 7, başlık 8; tur 1: 6/7/7). Gerekçe: §0.6 kaynağı anlatan cümleler art arda (099–103 beş cümle, 071–073 üç cümle); 007 "İlk kanıt hemen burada" kuru; 018 dolgu; kapanışta iki yorum çağrısı. Önerilen düzeltme: 5 noktada birleştirme/kısaltma (≈6 yeni cümle seslendirme). Durma kuralı: 2. RET → karar kanal sahibinde.
+- Kalite kontrol: **ONAY** (ses 8, görsel 8, teknik 9; tur 1: 8/7/6). Notlar: klipler durağan, B kapağında kırmızı/turuncu kenar ışığı (11.12 dersi), kapanışta sıradaki videoyu açan soru yok, disk 3,9 GB.
+- 12.12.2026 06:18 patron: 2 tur doldu (metin editörü RET) → karar kanal sahibine soruldu.
