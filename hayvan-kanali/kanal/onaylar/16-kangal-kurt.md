@@ -103,3 +103,6 @@
 - Metin editörü: **RET** (kanca 7, anlatım 7, başlık 8; tur 1: 6/7/7). Gerekçe: §0.6 kaynağı anlatan cümleler art arda (099–103 beş cümle, 071–073 üç cümle); 007 "İlk kanıt hemen burada" kuru; 018 dolgu; kapanışta iki yorum çağrısı. Önerilen düzeltme: 5 noktada birleştirme/kısaltma (≈6 yeni cümle seslendirme). Durma kuralı: 2. RET → karar kanal sahibinde.
 - Kalite kontrol: **ONAY** (ses 8, görsel 8, teknik 9; tur 1: 8/7/6). Notlar: klipler durağan, B kapağında kırmızı/turuncu kenar ışığı (11.12 dersi), kapanışta sıradaki videoyu açan soru yok, disk 3,9 GB.
 - 12.12.2026 06:18 patron: 2 tur doldu (metin editörü RET) → karar kanal sahibine soruldu.
+
+## Tur 3 düzeltme – 12.12.2026 07:40 (kanal sahibi kararı: "Düzelt"; kapak testi A, B, C üçü)
+- 153 → 148 cümle: ilk kanıt tek cümle (007+008), "Böyle bir yanlışı…" silindi, abone çağrısı tek cümle; 071–073 kaynak üçlüsü iki cümleye; 099–103 beşlisi dört kısa cümleye ("Yani kanıt var, ama sınırlı."); kapanış sıradaki videoyu soruyla açıyor (bahçe yılanı, 15 Ara). 9 cümle yeniden seslendirildi, hepsi fark 0.
