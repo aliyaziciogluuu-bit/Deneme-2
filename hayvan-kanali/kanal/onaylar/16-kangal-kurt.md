@@ -107,3 +107,4 @@
 ## Tur 3 düzeltme – 12.12.2026 07:40 (kanal sahibi kararı: "Düzelt"; kapak testi A, B, C üçü)
 - 153 → 148 cümle: ilk kanıt tek cümle (007+008), "Böyle bir yanlışı…" silindi, abone çağrısı tek cümle; 071–073 kaynak üçlüsü iki cümleye; 099–103 beşlisi dört kısa cümleye ("Yani kanıt var, ama sınırlı."); kapanış sıradaki videoyu soruyla açıyor (bahçe yılanı, 15 Ara). 9 cümle yeniden seslendirildi, hepsi fark 0.
 - 12.12.2026 08:40 son kontrol (3. tur yapım): onar.py 098 yeniden okundu; **15/15 GEÇTİ**. Video 10:21 (621 sn), 148 cümle.
+- 12.12.2026 08:42 metin editörü tur 3: **ONAY** (kanca 8, anlatım 8, başlık 8). Küçük notlar: 002–004 sahne cümleleri, kapanış özeti ~30 sn, "Vikipedi'ye göre" 13 kez, B kapağı başlıkla aynı vaat. senaryo.json bitis_ekrani_notu eski kaldı (video yeniden kurulmasın diye dokunulmadı); doğrusu: bitiş ekranında sıradaki video = bahçe yılanı (15 Ara) + abone ol.
