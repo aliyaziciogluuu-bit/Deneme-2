@@ -114,3 +114,9 @@
 - Bilgi kontrol tur 4: **RET** (doğruluk 6, güvenlik 7). Kısaltmada çekinceler düşmüş (Y85 "tuzak ve zehrin tersine", Y97 "bazen", Y32 "yaşayan", Y11 makaleye yüklenen çıkarım, Y61 canlandırma).
 - Patron: 26 cümle kısa çekinceyle düzeltildi; etiket "kangal kurda karşı nasıl davranır" çıkarıldı.
 - 12.12.2026 09:26 bilgi kontrol tur 5: **ONAY** (doğruluk 8, güvenlik 8). 9 için: Y71'de makale atfı; Y12'de "zarar verme" kime olduğu belli.
+
+## Tur 5–7 – hikâyeyle uzatma (kanal sahibi 12.12.2026 09:55: "uzatalım videoyu")
+- Senarist: Namibya çita–kangal (11 cümle, eski 75–78 yerine) ve Yamanlar fotokapanı (9 cümle, eski 93–94 yerine). "Kurt yıkma" sahnesi dövüş anlattığı için seçilmedi. 103→117 cümle.
+- 6. turda bilgi kontrol **RET** verdi (doğruluk 6): "yaklaşık 300 köpek" eski, "çiftçi başına 19→2,4" doğrulanamadı, birkaç çıkarım kesindi. Patron önerilen cümleleri uyguladı, açıklamadaki canlandırma notu genişletildi.
+- 7. tur bilgi kontrol, 12.12.2026 09:59: **ONAY** (doğruluk 8, güvenlik 8).
+- 5. tur son kontrolü (103 cümle, 6:41): 14/15. Y87 "avladığı" "havladığı" diye duyuldu; cümle "İnsan baskısının yüksek olduğu yerlerde…" olarak yeniden yazıldı.
