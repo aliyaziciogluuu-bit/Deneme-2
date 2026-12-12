@@ -46,3 +46,8 @@ Kaynak listesi:
 ## Metin editörü — tur 1: ONAY (kanca 7, anlatım 8, başlık 8, shorts 8)
 - Uygulanan: Screwfix (perakendeci) kaynağı açıklamadan çıkarıldı (üretici sayfaları izinli, perakendeci kapsam dışı).
 - Uygulanmadı (isteğe bağlı, yeniden seslendirme gerektirir): "çoğu zaman" çeşitlemesi, c3 ğ'li başlangıç, c7 "kendin sökme". Ders olarak kaydedildi.
+
+## Kalite kontrol — tur 1: ONAY (ses 8, görsel 8, teknik 9)
+- Notlar (küçük): ilk karede peteğin sol kenarı hafif kırpık; c4'te askı küçük; döngü farkı 19,4/255 kabul.
+## Teslim (12 Ara 2026)
+- em8_petek_neden_tikirdar.mp4 = video.mp4 (cmp aynı), AVLU 0. Yayın önerisi Cmt 26 Ara 19:10.

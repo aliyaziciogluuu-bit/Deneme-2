@@ -125,8 +125,8 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 - Yükleme alanları: yukleme.txt (başlık, açıklama, etiketler, sabit yorum, ayarlar).
 - Yayın: Çarşamba 23 Ara 19:10 — kanal sahibi ONAYLADI (12 Ara). Henüz yüklenmedi; bilgisayardaki oturum planlı yükler. Sentetik: Evet; çocuklara özel değil; "Şimdi yayınla" yok; sabit yorum yukleme.txt içinde.
 
-## em8 petek tıkırdar Shorts — BAŞLADI (12 Ara, kanal sahibi "Evet petek tıkırdar videosuna başla")
-- Klasör: videolar/em8-petek-neden-tikirdar/. İskelet c (mit–gerçek: "tıkırdıyorsa bozuk mu?"), em7 b iskeletinden farklı.
-- Adım 1: kaynak arşivcisi çalışıyor (genleşme, askıya sürtünme, havadan ve su koçundan ayırt etme).
-- Model: emU2 petek (kombi_sahne.py) + boru_sahne.py. Maliyet: yalnız seslendirme ≈0,1 $.
+## em8 petek tıkırdar Shorts — TESLİM (12 Ara)
+- videolar/em8-petek-neden-tikirdar/em8_petek_neden_tikirdar.mp4 (28,8 sn, cmp aynı). Bilgi ONAY, görsel KABUL (ilk kare A2, klipler), metin ONAY, kalite ONAY, güvenlik GEÇTİ. Yükleme metni yukleme.txt.
+- Yayın önerisi: Cumartesi 26 Ara 19:10 — kanal sahibinin onayı bekleniyor. Sentetik: Evet; çocuklara özel değil; planlı.
+- Maliyet: yalnız seslendirme ≈0,03–0,1 $ (Blender 0 $).
 - Sıradaki: petek Shorts'ları (aynı modellerden).
