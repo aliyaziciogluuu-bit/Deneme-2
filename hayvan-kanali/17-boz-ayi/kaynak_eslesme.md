@@ -262,3 +262,25 @@ Hâlâ KISMEN: 9, 17, 93, 105, 106, 109, 167, 174, 175.
 - YENİ "Ayı gittiğinden emin olana kadar hemen kalkmamayı, birkaç dakika beklemeyi de yazıyor." → nps_ayi_saldirilari.txt "Do not get up right away because the bear may still be in the area. Wait several minutes until you are sure that the bear is gone." (TAMAM)
 - "…embriyo tutunmayabiliyor, deniyor." (mutlaklık kaldırıldı, KISMEN)
 - Öneri 4 (gecikmiş yerleşmeyi Erkan'a taşı) UYGULANMADI: önerilen alıntı kaynaklar/erkan2018_dergipark.txt içinde bulunamadı; cümle "Başka bir kaynakta" çekincesiyle kaldı.
+
+## Tur 4 – gerçek olaylı açılış (ABD) (12.12.2026 22:40, senarist)
+Kaynak P: NPS Glacier Milli Parkı basın bildirisi, "Section of Highline Trail remains closed after bear encounter", yayın tarihi 23 Eylül 2024. https://www.nps.gov/glac/learn/news/section-of-highline-trail-remains-closed-after-bear-encounter.htm — açıldı (curl, 12.12.2026); metin kaynaklar/nps_glacier_highline_2024.txt. Kişi adı yok; bildiri 35 yaşında bir erkek diyor, videoda yaş ve cinsiyet yazılmadı.
+
+Yeni giriş (14 cümle; numaralar girişteki sıra):
+| G# | Cümle | Kaynak | Sayfadaki alıntı | Durum |
+| 1 | Montana, bir eylül sabahı. | P | "WEST GLACIER, Mont. [September 23, 2024] ... encounter with a bear on the morning of September 19." | TAMAM |
+| 2 | Patikada bir grup yürüyüşçü, çok yakınlarında bir boz ayı. | P | "hiking on Highline Trail with his hiking party ... when he surprised a bear at close range." ; "it was a grizzly bear, most likely a male." | TAMAM |
+| 3 | Karşılaşırsan kaçmalı mısın? | G | – | geçiş/soru |
+| 4–6 | 150–250 kg; 600 kg; at kadar hızlı | E / N7 | (Tur 1–3 satırları, değişmedi; kartlar ur_agirlik, ur_agirlik_600, ur_at_hizi) | önceki durum |
+| 7 | Bu yarışı baştan kazanmak kolay görünmüyor. | C | çıkarım (önceki cümle) | – |
+| 8 | Aynı tür Türkiye'de de yaşıyor. | A / Y / E | Y: "Bozayı, Türkiye'nin en büyük yabani karasal memelisi"; E: "The largest carnivore in Turkey, brown bears" (yeni cümle; 1 numaralı eski cümlenin kaynağı) | TAMAM |
+| 9–13 | Türkiye'nin en büyük…; üç yol; kovan, bahçe, yayla; yüzde seksen beş; "Peki bitki yiyen…" | Y / E (eski 1, 6–9) | değişmedi | önceki durum |
+| 14 | Sonunda o yürüyüşçülerin ne yaptığını… vereceğiz. | G | – | vaat |
+
+Son bölüm (VII) eklenen cümleler:
+| Cümle | Kaynak | Sayfadaki alıntı | Durum |
+| Baştaki Montana patikasına dönelim: gruptakiler ayıyı ayı spreyiyle uzaklaştırdı. | P | "Members of the hiking party used bear spray to drive the bear away." | TAMAM |
+| Bir yürüyüşçü yaralandı. | P | "The man was bitten below the knee." ; "The injuries were non-life threatening." (ayrıntı videoya konmadı) | TAMAM |
+| Park biyoloğu, grubun hazırlıklı olduğunu ve soğukkanlı kaldığını söyledi. | P | "They were well prepared with bear spray, a satellite communication device, a first aid kit, were hiking as a group, and kept their cool when dealing with the bear." — John Waller, supervisory wildlife biologist | TAMAM |
+
+Not: Bildiri, grubun ayıya karşı kaçıp kaçmadığını yazmıyor; videoda bu konuda iddia yok. Ayının nasıl geri çekildiği de yazılı değil ("to drive the bear away" yeterli).

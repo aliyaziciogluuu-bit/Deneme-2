@@ -55,3 +55,6 @@
 
 ## 12.12.2026 22:33 – Paleoz tarzı kapak P
 - Kanal sahibi: "Paleoz kapakları daha çok izlenmeye yarayacaksa öyle yapalım". Gravür ayı (nano-banana-pro 2K, ≈0,15 $), beyaz KAÇMALI + kırmızı MISIN? + BİR AVLU BELGESELİ → kapak_P.jpg. Kırmızı göz/diş/kan yok. Öneri: YouTube Test ve karşılaştır ile A (kapak.jpg) – P. senaryo.json kapak_v2 senarist işi bitince işlenecek.
+
+## 12.12.2026 22:50 – Senarist tur 4: ABD gerçek olaylı açılış
+- Olay: Glacier MP, Highline Trail, 19 Eyl 2024 (NPS bildirisi). Giriş 14 cümle, VII bölümüne 3 sonuç cümlesi. Alıntılar patron grep ile doğruladı. grafik_isaretleri ve karşılaştırma kartı cümle numaraları kaydırıldı. metin_kontrol 0/0. Sıradaki: bilgi kontrolü (yalnız değişen cümleler).
