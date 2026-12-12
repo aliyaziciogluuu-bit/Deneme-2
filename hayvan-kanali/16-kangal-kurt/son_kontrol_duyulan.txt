@@ -125,7 +125,7 @@
 124 fark=0 | Her yöntemin sınırı var: bu veri yalnızca kışın ne yendiğini gösteriyor. || Her yöntemin sınırı var. Bu veri yalnızca kışın ne yendiğini gösteriyor.
 125 fark=0 | İzmir'deki Yamanlar'da kurtları bir fotokapan kaydetti. || İzmir'deki yamanlarda kurtları bir fotokapan kaydetti.
 126 fark=0 | Köpeklerin işe yaradığını bilim ne kadar kanıtlıyor? || Köpeklerin işe yaradığını bilim ne kadar kanıtlıyor?
-127 fark=1 | Bir Türk makale, çoban köpeklerinin sürü kaybını yüzde altmış ile yetmiş azalttığına dair eski sonuçlara değiniyor. || Bir Türk makale, çoban köpeklerinin sürü kaybını %60 ile %70 azalttığına dair eski sonuçlara değiniyor.
+127 fark=0 | Bir Türk makale, çoban köpeklerinin sürü kaybını yüzde altmış ile yetmiş azalttığına dair eski sonuçlara değiniyor. || Bir Türk makale, çoban köpeklerinin sürü kaybını %60 ile %70 azalttığına dair eski sonuçlara değiniyor.
 128 fark=0 | Ama Türkiye için böyle bir oran bulunmadığını da yazıyor. || Ama Türkiye için böyle bir oran bulunmadığını da yazıyor.
 129 fark=0 | Büyük etçillerle ilgili geniş bir derleme yalnızca beş uygun çalışma bulabilmiş. || Büyük etçilerle ilgili geniş bir derleme yalnızca beş uygun çalışma bulabilmiş.
 130 fark=1 | Beşten dördü, köpek olan yerde koyun kaybı riskinin daha düşük olabileceğine işaret ediyor. || 5'ten 4'ü, köpek olan yerde koyun kaybı riskinin daha düşük olabileceğine işaret ediyor. || large-v3: Beşten dördü, köpek olan yerde koyun kaybı riskinin daha düşük olabileceğine işaret ediyor.
@@ -157,7 +157,7 @@
 156 fark=0 | Köpek yatışmazsa yavaşça geldiğin yoldan geri çekil. || Köpek yatışmazsa, yavaşça geldiğin yoldan geri çekil.
 157 fark=0 | Isırık olursa yarayı sabunlu suyla yıka, hemen bir sağlık kuruluşuna git. || Isırık olursa yarayı sabunlu suyla yıka, hemen bir sağlık kuruluşuna git.
 158 fark=0 | Kurt insandan korkar mı? || Kurt insandan korkar mı?
-159 fark=1 | Vikipedi'ye göre kurdun insandan korkmayı bırakacağı uzun bir alışma dönemi, saldırı olasılığını artırıyor. || Wikipedia'ya göre kurdun insandan korkmayı bırakacağı uzun bir alışma dönemi saldırı olasılığını arttırıyor.
+159 fark=0 | Vikipedi'ye göre kurdun insandan korkmayı bırakacağı uzun bir alışma dönemi, saldırı olasılığını artırıyor. || Wikipedia'ya göre kurdun insandan korkmayı bırakacağı uzun bir alışma dönemi saldırı olasılığını arttırıyor.
 160 fark=0 | Peki kangal çobanın dostuysa kurt düşman mı? || Peki Kangal Çoban'ın dostuysa Kurt düşman mı?
 161 fark=0 | Çoban için kayıp gerçek. || Çoban İçin Kayıp Gerçek
 162 fark=0 | Vikipedi'ye göre kayıpların çoğu yaz otlatma döneminde yaşanıyor. || Wikipedia'ya göre kayıpların çoğu yaz otlatma döneminde yaşanıyor.
