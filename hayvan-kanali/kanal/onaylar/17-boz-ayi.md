@@ -19,3 +19,5 @@
 12.12.2026 20:48 Kanal sahibi: 'anlatım dili ve ses bu işin neresinde'. Karar: ilk 1 dakika örneği **iki sesle** yapılacak (A: Charon, belgesel sakin – kanalın sesi; B: Puck, heyecanlı hikâyeci – Zack Shorts sesi), kanal sahibi kulakla seçer (≈0,2 $). Anlatım: ilk 8 sn'de mekanizma/bilgi cümlesi yok (tutma eğrisi 09.12: kopuş 4–8 sn bilgi cümlesinde); önce olay/hikâye, sonra bilgi. FAUNABLINK'in anlatım metni alınamadı (YouTube bot doğrulaması) — onların sesi hakkında iddia yok.
 
 12.12.2026 20:55 Senaryo hazır (195 cümle ≈12 dk, metin_kontrol 0 HATA; kapı 1 ✓). Kör ses yarışması 6 aday kanal sahibine gönderildi (anahtar 17-boz-ayi/ses_yarisma/ANAHTAR.md).
+
+12.12.2026 21:00 Kanal sahibi kör ses yarışmasında **3 numarayı** seçti = Gemini Algenib, gerilimli belgesel üslubu. senaryo.json ses_adi/uslup yazıldı.
