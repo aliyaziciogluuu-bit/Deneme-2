@@ -31,3 +31,4 @@ Kaynak listesi:
 - t1–t7 ve yazısız sürümleri: KABUL (küçük notlar: t2 "Soğuk metal" kutusu peteğin altını örtüyor; t3 sağ oklar kenara yakın).
 - Düzeltme: t1 kamerası 0,09 yukarı (peteğin üstünde kanca yazısına boşluk); t1 ve t1_yazisiz yeniden çiziliyor.
 - Şüphe notu: ilk saniyede metalik "tık" efekti şart (halkaların anlamı için).
+- Tur 1 düzeltme kontrolü: ilk_kare_A2, t1, t1_yazisiz KABUL (kanca–halka arası ~%3 boşluk). İlk kare kapısı GEÇTİ.

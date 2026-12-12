@@ -65,6 +65,26 @@
      "dayanak": "10: 'As the hot water comes into contact with the cold metal, the metal will begin to warm up.'; 01 WP: 'Thermal expansion is the tendency of matter to increase in length, area, or volume ... in response to an increase in temperature'",
      "sahne": "t2: turuncu su soğuk mavi peteğe girer, renk ısınır"
     }
+   ],
+   "sfx": [
+    {
+     "ad": "freesound/whoosh_vurus.mp3",
+     "t": 0.0,
+     "db": -18,
+     "sure": 0.5
+    },
+    {
+     "ad": "freesound/klik.mp3",
+     "t": 0.05,
+     "db": -13,
+     "sure": 0.3
+    },
+    {
+     "ad": "freesound/klik.mp3",
+     "t": 0.35,
+     "db": -13,
+     "sure": 0.3
+    }
    ]
   },
   {
