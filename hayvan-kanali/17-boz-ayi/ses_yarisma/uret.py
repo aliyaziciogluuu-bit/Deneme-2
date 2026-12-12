@@ -14,6 +14,15 @@ ADAY = {
  "4": ("google/gemini-3.8-flash-tts", {"text": METIN, "voice": "Orus", "style": BEL, "output_format": "wav"}),
  "5": ("elevenlabs/v3", {"prompt": METIN, "voice": "Clyde", "language_code": "tr", "stability": 0.5}),
  "6": ("minimax/speech-2.8-hd", {"text": METIN, "voice_id": "English_Deep-VoicedGentleman", "language_boost": "Turkish", "emotion": "calm", "audio_format": "mp3"}),
+
+ "13": ("minimax/speech-2.8-hd", {"text": METIN, "voice_id": "Turkish_Trustworthyman", "language_boost": "Turkish", "emotion": "calm", "audio_format": "mp3"}),
+ "14": ("minimax/speech-2.8-hd", {"text": METIN, "voice_id": "Turkish_CalmWoman", "language_boost": "Turkish", "emotion": "calm", "audio_format": "mp3"}),
+ "15": ("google/gemini-3.8-flash-tts", {"text": METIN, "voice": "Enceladus", "style": BEL, "output_format": "wav"}),
+ "16": ("google/gemini-3.8-flash-tts", {"text": METIN, "voice": "Iapetus", "style": BEL, "output_format": "wav"}),
+ "17": ("google/gemini-3.8-flash-tts", {"text": METIN, "voice": "Rasalgethi", "style": BEL, "output_format": "wav"}),
+ "18": ("google/gemini-3.8-flash-tts", {"text": METIN, "voice": "Algenib", "style": "Turkish nature documentary narrator, like a famous TV documentary voice, deep, warm, slow and confident, natural breathing, native Istanbul Turkish", "output_format": "wav"}),
+ "19": ("elevenlabs/v3", {"prompt": METIN, "voice": "Roger", "language_code": "tr", "stability": 0.5}),
+ "20": ("elevenlabs/v3", {"prompt": METIN, "voice": "Bradford", "language_code": "tr", "stability": 0.5}),
 }
 def curl(*a):
     return json.loads(subprocess.run(["curl","-sS","-m","300",*a],capture_output=True,text=True).stdout)
