@@ -19,6 +19,8 @@ Her madde kendi verimizden ya da kanal sahibinin gözleminden geliyor. Senarist 
 8. **Shorts soruyla açılmak:** "…nasıl yürüyor?" ile açılan Shorts %18 izlemeye devam aldı; iddiayla açılanlar %50+. İlk kare sakin ya da uzak plan olmaz; yanlış okunan hazırlık sahnesi olmaz (hapşırık %31).
 9. **Ekran kalabalığı:** gereksiz etiket ve yazı. Yabancı gerçek görüntü, yer adı geçmeyen genel cümleye konur; etiket gerekmez.
 10. **Silip yeniden yükleme:** yayınlanmış ya da planlanmış video silinmez, yeniden yüklenmez (yarasa s2: 2 günde 6 görüntüleme).
+11. **Öğüt ve nasihat (12.12.2026 09:22, kanal sahibi: "güvenlik önerilerini, nasihatları unut; izleyenleri sıkacak uzun bilgi cümlelerini kısalt; önemli olan kitleyi tutmak"):** anlatımda "şunu yap, bunu yapma, ısırırsa yıka, yaklaşma" gibi tavsiye bloğu, yasa/ceza hatırlatması ve "bize göre / Vikipedi'ye göre" kalıpları yok. Zorunlu yasal not (ör. hayvan dövüştürme yasağı) yalnız açıklamaya yazılır. Eski videoların uzun, temkinli anlatımı örnek alınmaz.
+12. **Uzun bilgi cümlesi:** bir cümle en fazla ~12 kelime ve tek bilgi taşır; iki sayı ya da iki kaynak tek cümleye sokulmaz. Yöntem anlatımı ("dışkıları şuradan topladılar"), kapanışta 30 sn özet ve yan konular çıkar. Kaynak adı yalnız tartışmalı iddiada, kısa ("Araştırmacılara göre").
 Yeni bir düşüş verisi geldikçe (izleyici-kopma-haritasi) bu listeye madde eklenir.
 
 ## 1. Senaryo yapısı (senarist, metin editörü denetler)
