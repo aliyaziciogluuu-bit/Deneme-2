@@ -1,9 +1,77 @@
-{"not": "grafik_kart2.py girdisi (FAUNABLINK tarzı v2, 12.12.2026). Rakamlar: 150–250 kg ve 600 kg Erkan 2018; %85+ Yüksel & Ambarlı 2024; iki mevsim ve kış uykusu Erkan 2018. ust_rakam kartları gerçek görüntünün üstüne basılır ('uzerine' footage seçilince).",
+{
+ "not": "grafik_kart2.py girdisi (FAUNABLINK tarzı v2, 12.12.2026). Rakamlar: 150–250 kg ve 600 kg Erkan 2018; %85+ Yüksel & Ambarlı 2024; iki mevsim ve kış uykusu Erkan 2018. ust_rakam kartları gerçek görüntünün üstüne basılır ('uzerine' footage seçilince).",
  "grafikler": [
-  {"ad": "gr2_uc_yol", "tur": "yol_ikon", "baslik": "AYI KÖYE NEREDEN İNER?", "kaynak": "AYI", "hedef": "KÖY", "yollar": [["KOVAN", "kovan"], ["BAHÇE VE TARLA", "agac"], ["YAYLA SOFRASI", "dag"]]},
-  {"ad": "gr2_iki_mevsim", "tur": "mevsim", "baslik": "KOVAN BASKINLARI NE ZAMAN?", "vurgu": ["İLKBAHAR", "SONBAHAR"], "vurgu_yazi": "BASKIN", "soluk_yazi": {"KIŞ": "kış uykusu"}},
-  {"ad": "ur_agirlik", "tur": "ust_rakam", "buyuk": "150–250", "birim": "KG", "alt": "ERKEK BOZ AYI, ORTALAMA", "alt2": "Bir Türk derlemesine göre"},
-  {"ad": "ur_agirlik_600", "tur": "ust_rakam", "buyuk": "600", "birim": "KG'A KADAR", "alt": "TÜRKİYE'DE SÖZ EDİLEN ERKEKLER", "alt2": "Bir derlemeye göre"},
-  {"ad": "ur_bitki_85", "tur": "ust_rakam", "buyuk": "%85+", "alt": "BESİNİ BİTKİ", "alt2": "Kuzeydoğu Türkiye"},
-  {"ad": "ur_at_hizi", "tur": "ust_rakam", "buyuk": "AT KADAR", "birim": "HIZLI", "alt": "BİR TÜRK DERLEMESİNE GÖRE"}
- ]}
+  {
+   "ad": "gr2_uc_yol",
+   "tur": "yol_ikon",
+   "baslik": "AYI KÖYE NEREDEN İNER?",
+   "kaynak": "AYI",
+   "hedef": "KÖY",
+   "yollar": [
+    [
+     "KOVAN",
+     "kovan"
+    ],
+    [
+     "BAHÇE VE TARLA",
+     "agac"
+    ],
+    [
+     "YAYLA SOFRASI",
+     "dag"
+    ]
+   ]
+  },
+  {
+   "ad": "gr2_iki_mevsim",
+   "tur": "mevsim",
+   "baslik": "KOVAN BASKINLARI NE ZAMAN?",
+   "vurgu": [
+    "İLKBAHAR",
+    "SONBAHAR"
+   ],
+   "vurgu_yazi": "BASKIN",
+   "soluk_yazi": {
+    "KIŞ": "kış uykusu"
+   }
+  },
+  {
+   "ad": "ur_agirlik",
+   "tur": "ust_rakam",
+   "buyuk": "150–250",
+   "birim": "KG",
+   "alt": "ERKEK BOZ AYI, ORTALAMA",
+   "alt2": "Bir Türk derlemesine göre",
+   "uzerine": "footage/px_yatan_a.mp4",
+   "sure": 7.4
+  },
+  {
+   "ad": "ur_agirlik_600",
+   "tur": "ust_rakam",
+   "buyuk": "600",
+   "birim": "KG'A KADAR",
+   "alt": "TÜRKİYE'DE SÖZ EDİLEN ERKEKLER",
+   "alt2": "Bir derlemeye göre",
+   "uzerine": "footage/px_yatan_b.mp4",
+   "sure": 7.4
+  },
+  {
+   "ad": "ur_bitki_85",
+   "tur": "ust_rakam",
+   "buyuk": "%85+",
+   "alt": "BESİNİ BİTKİ",
+   "alt2": "Kuzeydoğu Türkiye",
+   "uzerine": "footage/px_yaprak_b.mp4",
+   "sure": 6.0
+  },
+  {
+   "ad": "ur_at_hizi",
+   "tur": "ust_rakam",
+   "buyuk": "AT KADAR",
+   "birim": "HIZLI",
+   "alt": "BİR TÜRK DERLEMESİNE GÖRE",
+   "uzerine": "footage/px_yaprak_a.mp4",
+   "sure": 6.5
+  }
+ ]
+}
