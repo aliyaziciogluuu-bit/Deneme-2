@@ -11,3 +11,6 @@
 | 7 | Evdeki Makine | Uzun videoda ilk kanıtı erken vermek izleyiciyi tutar | emU2 petek (ilk kanıt ≤0:20) vs önceki yapı (ilk kanıt 0:52) | 0:20–0:50 tutma eğrisi (Studio) | 29.12.2026 | +7 gün = 05.01.2027 | Planlı | | |
 
 Kurallar: tek değişken; ölçüt baştan yazılır; reklam izlenmesi hariç; 1'e 1 kıyas işaret sayılır, kurala dönüşmek için ≥3 tekrar ya da ≥2 kat fark. Kural kararı kanal sahibinindir.
+
+## Veri notları
+- 12.12.2026 (yayın sonrası kontrol): Deney 5 için Kling tabanı genişledi — Tüplü TV (07.12) %76,9 ort. izlenme, 2.108 izlenme; kaset (05.12) %63,0; çevirmeli internet (09.12) %65,9 (veri eksik). ZK8/ZK9 (Seedance) henüz yayında değil.
