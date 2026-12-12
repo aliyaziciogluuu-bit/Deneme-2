@@ -45,8 +45,10 @@ def kaydet(veri):
 
 
 def hesapla(p):
-    toplam = round(sum(p[k] * a / 10 for k, a, *_ in OLCUTLER), 1)
-    kirmizi = [k for k, *_ in OLCUTLER if p[k] <= 3] + [k for k in ("dogruluk", "guvenlik") if p[k] <= 5]
+    # 12 Ara: Shorts'suz uzun videoda "--shorts yok" → o ölçüt dışarıda, kalan ağırlıklar 100'e ölçeklenir
+    var = [(k, a) for k, a, *_ in OLCUTLER if p.get(k) is not None]
+    toplam = round(sum(p[k] * a / 10 for k, a in var) * 100 / sum(a for _, a in var), 1)
+    kirmizi = [k for k, _ in var if p[k] <= 3] + [k for k in ("dogruluk", "guvenlik") if p[k] <= 5]
     if kirmizi:
         sonuc = "RET (kırmızı çizgi: " + ", ".join(sorted(set(kirmizi))) + ")"
     elif toplam >= 85:
@@ -74,7 +76,7 @@ def tablo_yaz(veri):
         for t in v.get("turlar", []):
             p = t["puan"]
             t["toplam"], t["sonuc"] = hesapla(p)
-            s.append(f"| {ad} | {t['tur']} | {t['tarih']} | " + " | ".join(str(p[k]) for k, *_ in OLCUTLER)
+            s.append(f"| {ad} | {t['tur']} | {t['tarih']} | " + " | ".join("yok" if p.get(k) is None else str(p[k]) for k, *_ in OLCUTLER)
                      + f" | **{t['toplam']}** | {t['sonuc']} |")
     s += ["", "## Gerçek performans (yayından sonra)", "",
           "Puanın işe yarayıp yaramadığını burada görürüz: kanca puanı yüksek videoların 0:30 ve 1:20 tutması da yüksek mi?", "",
@@ -95,8 +97,11 @@ def tablo_yaz(veri):
         ilkler = [v["turlar"][0] for v in veri["videolar"].values() if v.get("turlar")]
         if not ilkler:
             continue
-        ort = sum(sum(t["puan"][k] for k in anahtarlar) / len(anahtarlar) for t in ilkler) / len(ilkler)
-        kotu = sum(1 for t in ilkler if any(t["puan"][k] < 7 for k in anahtarlar))
+        ilkler = [t for t in ilkler if any(t["puan"].get(k) is not None for k in anahtarlar)]
+        if not ilkler:
+            continue
+        ort = sum(sum(t["puan"][k] for k in anahtarlar if t["puan"].get(k) is not None) / sum(1 for k in anahtarlar if t["puan"].get(k) is not None) for t in ilkler) / len(ilkler)
+        kotu = sum(1 for t in ilkler if any(t["puan"].get(k) is not None and t["puan"][k] < 7 for k in anahtarlar))
         s.append(f"| {calisan} | {len(ilkler)} | {ort:.1f} | {kotu} |")
     # Ölçüt eğilimi: çalışanların ilk turda ne kadar iyi iş teslim ettiği videodan videoya izlenir
     s += ["", "## Ölçüt eğilimi (ilk tur → son tur, videolar tarih sırasıyla)", "",
@@ -108,8 +113,9 @@ def tablo_yaz(veri):
         for ad, v in sorted(veri["videolar"].items()):
             if not v.get("turlar"):
                 continue
-            ilk, son = v["turlar"][0]["puan"][k], v["turlar"][-1]["puan"][k]
-            hucre.append(f"{ilk:g} → {son:g}" if ilk != son else f"{ilk:g}")
+            ilk, son = v["turlar"][0]["puan"].get(k), v["turlar"][-1]["puan"].get(k)
+            yaz = lambda x: "yok" if x is None else f"{x:g}"
+            hucre.append(f"{yaz(ilk)} → {yaz(son)}" if ilk != son else yaz(ilk))
         s.append(f"| {acik} | " + " | ".join(hucre) + " |")
     kacan = [(ad, k) for ad, v in veri["videolar"].items() for k in v.get("kacirilan", [])]
     s += ["", "## Denetçilerin kaçırdığı hatalar", "",
@@ -125,7 +131,7 @@ def main():
     e = alt.add_parser("ekle")
     e.add_argument("video"); e.add_argument("--tur", type=int, required=True)
     for k, *_ in OLCUTLER:
-        e.add_argument(f"--{k}", type=float, required=True)
+        e.add_argument(f"--{k}", type=lambda x: None if x == "yok" else float(x), required=True)  # --shorts yok
     g = alt.add_parser("gercek")
     g.add_argument("video")
     for k in ("to", "tutma30", "tutma80", "ortizleme"):
@@ -137,7 +143,7 @@ def main():
     veri = yukle()
     if a.komut == "ekle":
         p = {k: getattr(a, k) for k, *_ in OLCUTLER}
-        assert all(0 <= x <= 10 for x in p.values()), "puanlar 0-10 arası olmalı"
+        assert all(x is None or 0 <= x <= 10 for x in p.values()), "puanlar 0-10 arası olmalı"
         toplam, sonuc = hesapla(p)
         v = veri["videolar"].setdefault(a.video, {"turlar": []})
         v["turlar"] = [t for t in v["turlar"] if t["tur"] != a.tur] + [
