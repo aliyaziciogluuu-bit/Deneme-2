@@ -25,3 +25,9 @@ Kaynak listesi:
 - Üretici ve ticari 4 sayfa, sayfadaki özgün başlıklarıyla eklendi (Viessmann ×2, Vaillant, Screwfix).
 - Water hammer çıkarıldı.
 - Görselde marka yok.
+
+## Görsel denetçi — tur 1 (12 Ara 2026)
+- İlk kare: A (t1_yazisiz) KABUL, B (t3_yazisiz) RET (soyut, kalabalık). Not: kanca yazısı askı halkasına hafif biniyor.
+- t1–t7 ve yazısız sürümleri: KABUL (küçük notlar: t2 "Soğuk metal" kutusu peteğin altını örtüyor; t3 sağ oklar kenara yakın).
+- Düzeltme: t1 kamerası 0,09 yukarı (peteğin üstünde kanca yazısına boşluk); t1 ve t1_yazisiz yeniden çiziliyor.
+- Şüphe notu: ilk saniyede metalik "tık" efekti şart (halkaların anlamı için).

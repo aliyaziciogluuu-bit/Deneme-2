@@ -1198,7 +1198,7 @@ if SAHNE in ("t1", "t3", "t5"):
     noktalar = askilar()
     if SAHNE == "t1":
         ses_halkasi("sh1", (noktalar[1][0], -0.05, noktalar[1][2]), 0.03); ses_halkasi("sh2", (0.33, -0.05, 0.06), 0.025, 3, 6)
-        k, hd = kamera((0.42, -1.25, 0.62), (0.06, 0, 0.43), 34, 6.0); yorunge(k, hd, 10, 0.08)
+        k, hd = kamera((0.42, -1.25, 0.71), (0.06, 0, 0.52), 34, 6.0); yorunge(k, hd, 10, 0.08)   # em8 ilk kare: kanca yazısına üstte boşluk
     elif SAHNE == "t3":   # genleşme: soğuk hâlin silik çerçevesi + dışa oklar
         cerceve = malzeme("soguk_cerceve", (0.3, 0.6, 1.0), puruz=0.3, isik=1.5, isik_renk=(0.3, 0.6, 1.0), alfa=0.9)
         W_, H_ = 0.52, 0.56
