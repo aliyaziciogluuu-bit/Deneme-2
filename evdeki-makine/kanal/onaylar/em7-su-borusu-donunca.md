@@ -20,3 +20,13 @@ Merak testi: ev 2 / tek cümle 2 / şaşırtma 1 / ilk kare 2 / paylaşma 2 = 9 
   - s5'teki buz kabuğu plastik boru gibi duruyor.
   - Damlalar boncuk gibi görünüyor.
   - s4'te "Çatlak" etiketi çatlağın alt kısmını örtüyor.
+
+## Güvenlik denetimi (em-guvenlik-denetci, 12 Ara): GEÇTİ
+| Madde | Sonuç | Not |
+|---|---|---|
+| 1. Tamir/söküm talimatı | GEÇTİ | "Çözme işini tesisatçıya bırak"; açıklamada "kendin çözmeye, sökmeye çalışma". Çözme yöntemi (ısıtıcı, alev vb.) yok. |
+| 2. Tehlike gösterimi | GEÇTİ | Donan borunun çatlaması gerçek ve yaygın (Red Cross). Patlama/yangın abartısı yok. |
+| 3. Yanlış güven | GEÇTİ | Koşullu dil kullanılmış: "çatlayabilir", "donmuş olabilir". Mutlak güvence yok. |
+| 4. Servis/uzman notu | GEÇTİ | Hem seslendirmede hem açıklamada tesisatçı notu var. |
+| 5. Bilgi kontrolü | GEÇTİ | Bilgi kontrolü tur 1 ONAY verdi. |
+Önerilen değişiklik yok.
