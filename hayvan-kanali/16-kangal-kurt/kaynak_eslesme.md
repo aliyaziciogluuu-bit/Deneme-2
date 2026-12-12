@@ -1,3 +1,5 @@
+> 12.12.2026 05:40 not: 2. turda 182 → 153 cümle; aşağıdaki numaralar ESKİ sıradır. MN14 (MacNulty) ile bağlı cümleler (82–89) kesildi, kaynak listeden çıkarıldı.
+
 # Kaynak eşleme – 16-kangal-kurt (11.12.2026)
 
 Biçim: cümle no → kaynak → kaynakta geçen ifade (ya da dayanak). 178 cümle, 1 tabanlı; sıra senaryo.json'daki sıradır.

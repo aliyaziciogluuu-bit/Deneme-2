@@ -1511,7 +1511,7 @@
    "karart": 0.5
   },
   {
-   "n": 1,
+   "n": 2,
    "gorsel": "gr_nokta_5",
    "a": [
     0.5,
@@ -1526,7 +1526,7 @@
    "kip": "ust_kart"
   },
   {
-   "n": 2,
+   "n": 1,
    "gorseller": [
     {
      "gorsel": "yz_kuzu",
