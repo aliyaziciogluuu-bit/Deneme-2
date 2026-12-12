@@ -1,0 +1,61 @@
+{
+ "000": {
+  "yazi": "Çoğu madde donunca küçülür, su tam tersine büyür.",
+  "duyulan": "Çoğu madde donunca küçülür, su tam tersine büyür.",
+  "hata": 0,
+  "sure": 4.02,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "001": {
+  "yazi": "Buz, donduğu sudan daha fazla yer kaplar.",
+  "duyulan": "buz donduğusudan daha fazla yer kaplar.",
+  "hata": 0,
+  "sure": 2.41,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Kapalı bir boruda bu fazlalığa yer yoktur.",
+  "duyulan": "Kapalı bir boruda bu fazlalığa yer yoktur.",
+  "hata": 0,
+  "sure": 2.44,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Genleşen su, boruya çok büyük bir basınç yapar.",
+  "duyulan": "Genleşen su boruya çok büyük bir basınç yapar.",
+  "hata": 0,
+  "sure": 3.38,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "004": {
+  "yazi": "Metal ya da plastik, boru çatlayabilir.",
+  "duyulan": "metal ya da plastik boru çatlayabilir.",
+  "hata": 0,
+  "sure": 2.32,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "En çok dışarıdaki ve ısıtılmayan yerlerdeki borular donar.",
+  "duyulan": "en çok dışarıdaki ve ısıtılmayan yerlerdeki borular donar.",
+  "hata": 0,
+  "sure": 4.2,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "006": {
+  "yazi": "Musluktan çok az su geliyorsa boru donmuş olabilir. Çözme işini tesisatçıya bırak.",
+  "duyulan": "Musluktan çok az su geliyorsa, boru donmuş olabilir. Çözme işini tesisatçıya bırak.",
+  "hata": 0,
+  "sure": 5.92,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Senin evinde dış duvardan geçen boru var mı?",
+  "duyulan": "Senin evinde dış duvardan geçen boru var mı?",
+  "hata": 0,
+  "sure": 2.33,
+  "uygun": true
+ }
+}
