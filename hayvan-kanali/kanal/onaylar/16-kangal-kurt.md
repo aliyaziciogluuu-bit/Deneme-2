@@ -144,3 +144,4 @@
 - 12.12.2026 15:37 kanal sahibi: eski yükleme (16:00 planlı, 112 cümle) Gizli yapıldı. Yeni 106 cümlelik sürüm 17:00'ye yüklenecek.
 - 12.12.2026 15:58 106 cümlelik sürüm (6:44): son kontrol 15/15 GEÇTİ, kesim geçişleri patron gözüyle temiz, teslim.py güncellendi, vidIQ bağlantısı (aa7c47f8…) kanal sahibine verildi; 17:00 planlanacak.
 - 12.12.2026 17:06 kanal sahibi Studio ekran görüntüsü: 'Kangal Bir Kurtla Karşılaşırsa…' 106 cümlelik sürüm 12 Ara 17:00'de yayına girdi (kapak A 'KİM KAZANIR?'). İlk 5 dk 1 izlenme (kanal sahibinin kendisi). Sıradaki: sabit yorum; 2 saat ve 24 saat ekran görüntüsü.
+- 12.12.2026 17:47 Shorts köprüsü: s1-namibya-cita (9 cümle), s2-fotokapan-kurt (11 cümle) shorts.json; patron düzeltmesi: 'Kim kazandığı belli değil' çıkarıldı, kapanış sorusu uzun videonun başlığına bağlandı, s2 başlığı 'İzmir'de 2 Kurt Kameraya Yakalandı!'. metin_kontrol 0 HATA. Seslendirme başladı (≈0,2 $, paket içinde).
