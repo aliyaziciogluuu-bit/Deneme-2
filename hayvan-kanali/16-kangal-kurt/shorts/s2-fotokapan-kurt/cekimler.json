@@ -108,18 +108,19 @@
   },
   {
    "n": 1,
-   "gorsel": "kurt_uzaklasir",
+   "gorsel": "kurt_yan",
    "a": [
-    0.5,
+    0.8,
     0.5,
     1.0
    ],
    "b": [
-    0.5,
+    0.8,
     0.5,
     0.85
    ],
-   "klip": "kurt_uzaklasir_k"
+   "klip": "kurt_yan_k",
+   "kx": 0.85
   },
   {
    "n": 1,

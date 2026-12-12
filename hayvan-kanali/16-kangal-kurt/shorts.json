@@ -179,9 +179,10 @@
     },
     {
      "yazi": "İnsan baskısı yüksekse kurtlar genellikle çift ya da küçük sürüyle yaşıyor.",
-     "gorsel": "kurt_uzaklasir",
-     "x": 0.5,
-     "klip": "kurt_uzaklasir_k"
+     "gorsel": "kurt_yan",
+     "x": 0.8,
+     "klip": "kurt_yan_k",
+     "kx": 0.85
     },
     {
      "yazi": "Büyük köpek gruplarının karşısında dezavantajlı kalıyorlar.",
