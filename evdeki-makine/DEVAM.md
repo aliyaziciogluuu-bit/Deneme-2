@@ -123,5 +123,5 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 - Dosya: videolar/em7-su-borusu-donunca/em7_su_borusu_donunca.mp4 (29,9 sn).
 - Denetim: bilgi, görsel, metin, kalite ve güvenlik hepsi ONAY. Ayrıntı: kanal/onaylar/em7-su-borusu-donunca.md.
 - Yükleme alanları: yukleme.txt (başlık, açıklama, etiketler, sabit yorum, ayarlar).
-- Önerilen yayın: Çarşamba 23 Ara 19:10. Kanal sahibinin onayı bekleniyor.
+- Yayın: Çarşamba 23 Ara 19:10 — kanal sahibi ONAYLADI (12 Ara). Henüz yüklenmedi; bilgisayardaki oturum planlı yükler. Sentetik: Evet; çocuklara özel değil; "Şimdi yayınla" yok; sabit yorum yukleme.txt içinde.
 - Sıradaki: petek Shorts'ları (aynı modellerden).
