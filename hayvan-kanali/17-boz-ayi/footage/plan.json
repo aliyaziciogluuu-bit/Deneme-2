@@ -1,134 +1,14 @@
 [
  {
+  "cumle": 0,
+  "dosya": "footage/yz_patika_a.mp4",
+  "sure": 3.2,
+  "not": "Yürüyüşçü patikada arkadan, yüz yok (NPS Visitors Hiking). Numaralama: senaryo.json sahneler düz sırası, 0'dan."
+ },
+ {
   "cumle": 1,
-  "dosya": null,
-  "sure": null,
-  "not": "GEÇİCİ: aday: Grizzly Bear Near Hidden Lake (GlacierNPS, PD, 1080p) / Yellowstone grizzly (kennejima, CC BY 2.0) - indirme Commons 429 yüzünden bekliyor"
- },
- {
-  "cumle": 2,
-  "dosya": null,
-  "sure": null,
-  "not": "GEÇİCİ: aday: Brown Bear (Ursus arctos).webm (USFWS, PD, 1080p) yakın kare - indirme bekliyor"
- },
- {
-  "cumle": 3,
-  "dosya": null,
-  "sure": null,
-  "not": "grafik (patron çizecek)"
- },
- {
-  "cumle": 4,
-  "dosya": null,
-  "sure": null,
-  "not": "grafik (patron çizecek)"
- },
- {
-  "cumle": 5,
-  "dosya": null,
-  "sure": null,
-  "not": "GEÇİCİ: aday: koşan ayı henüz bulunamadı; arama sürüyor"
- },
- {
-  "cumle": 6,
-  "dosya": null,
-  "sure": null,
-  "not": "GEÇİCİ: aday: yürüyüş patikası arkadan - arama sürüyor"
- },
- {
-  "cumle": 7,
-  "dosya": null,
-  "sure": null,
-  "not": "grafik (patron çizecek)"
- },
- {
-  "cumle": 8,
-  "dosya": null,
-  "sure": null,
-  "not": "grafik (patron çizecek)"
- },
- {
-  "cumle": 9,
-  "dosya": null,
-  "sure": null,
-  "not": "grafik (patron çizecek)"
- },
- {
-  "cumle": 10,
-  "dosya": null,
-  "sure": null,
-  "not": "GEÇİCİ: aday aranıyor; indirme Commons 429 yüzünden bekliyor"
- },
- {
-  "cumle": 11,
-  "dosya": null,
-  "sure": null,
-  "not": "GEÇİCİ: aday aranıyor; indirme Commons 429 yüzünden bekliyor"
- },
- {
-  "cumle": 12,
-  "dosya": null,
-  "sure": null,
-  "not": "GEÇİCİ: aday aranıyor; indirme Commons 429 yüzünden bekliyor"
- },
- {
-  "cumle": 13,
-  "dosya": null,
-  "sure": null,
-  "not": "GEÇİCİ: aday aranıyor; indirme Commons 429 yüzünden bekliyor"
- },
- {
-  "cumle": 14,
-  "dosya": null,
-  "sure": null,
-  "not": "GEÇİCİ: aday aranıyor; indirme Commons 429 yüzünden bekliyor"
- },
- {
-  "cumle": 15,
-  "dosya": null,
-  "sure": null,
-  "not": "GEÇİCİ: aday aranıyor; indirme Commons 429 yüzünden bekliyor"
- },
- {
-  "cumle": 16,
-  "dosya": null,
-  "sure": null,
-  "not": "GEÇİCİ: aday aranıyor; indirme Commons 429 yüzünden bekliyor"
- },
- {
-  "cumle": 17,
-  "dosya": null,
-  "sure": null,
-  "not": "GEÇİCİ: aday aranıyor; indirme Commons 429 yüzünden bekliyor"
- },
- {
-  "cumle": 18,
-  "dosya": null,
-  "sure": null,
-  "not": "GEÇİCİ: aday aranıyor; indirme Commons 429 yüzünden bekliyor"
- },
- {
-  "cumle": 19,
-  "dosya": null,
-  "sure": null,
-  "not": "grafik (patron çizecek)"
- },
- {
-  "cumle": 20,
-  "dosya": null,
-  "sure": null,
-  "not": "GEÇİCİ: aday aranıyor; indirme Commons 429 yüzünden bekliyor"
- },
- {
-  "cumle": 21,
-  "dosya": null,
-  "sure": null,
-  "not": "GEÇİCİ: aday aranıyor; indirme Commons 429 yüzünden bekliyor"
- },
- {
-  "cumle": 22,
-  "dosya": null,
-  "sure": null,
-  "not": "GEÇİCİ: aday aranıyor; indirme Commons 429 yüzünden bekliyor"
+  "dosya": "footage/yz_patika_b.mp4",
+  "sure": 5.5,
+  "not": "İki yürüyüşçü uzaklaşıyor, yüz yok; çantadaki küçük yazı okunmuyor."
  }
 ]

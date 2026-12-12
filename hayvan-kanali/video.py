@@ -81,14 +81,18 @@ def dogal_yerlesim(klasor: pathlib.Path, sk: int, ilk: int, adet: int):
         if d is None:
             return None
         c = sesi_oku(d)
-        parca = c[int(0.05 * SR):int(0.05 * SR) + min(len(c) - int(0.1 * SR), SR)]
+        boy = min(len(c) - int(0.1 * SR), SR)
+        kum = np.concatenate([[0.0], np.cumsum(c.astype(np.float64) ** 2)])
+        enerji = kum[boy:] - kum[:-boy]  # sessiz baş yerine cümlenin en dolu 1 saniyesi
+        ps = int(np.argmax(enerji[::480])) * 480
+        parca = c[ps:ps + boy]
         n = len(F) * 2 - 2
         ilinti = np.fft.irfft(F * np.conj(np.fft.rfft(parca, n=n)), n=n)[:len(sahne)]
         k = int(np.argmax(ilinti))
         guc = np.sqrt(np.sum(parca ** 2) * np.sum(sahne[k:k + len(parca)] ** 2)) + 1e-9
         if ilinti[k] / guc < 0.9 or k <= onceki:
             return None
-        o = (k - int(0.05 * SR)) / SR
+        o = (k - ps) / SR
         ofsetler.append((max(o, 0.0), len(c) / SR))
         onceki = k
     return sahne, ofsetler
