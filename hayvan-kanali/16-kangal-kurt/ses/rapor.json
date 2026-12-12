@@ -29,10 +29,10 @@
  },
  "004": {
   "yazi": "Ankara Nallıhan'da kurdun kış yemeğine bakıldı: evcil hayvanın payı yüzde on ikiyi geçmedi.",
-  "duyulan": "Ankara'nın Nallıhan İlçesi'nde bilim insanları kurt dışkılarına baktı. Kurdun kış besininde evcil hayvanın payı yüzde 12'yi geçmedi.",
+  "duyulan": "Ankara Nallıhan'da kurdun kış yemeğine bakıldı, evcil hayvanın payı %12'yi geçmedi.",
   "hata": 0,
-  "sure": 9.48,
-  "uygun": false,
+  "sure": 6.26,
+  "uygun": true,
   "tek_basina": true
  },
  "005": {
