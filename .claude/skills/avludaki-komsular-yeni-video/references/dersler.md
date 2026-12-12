@@ -453,3 +453,5 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - 12.12.2026 21:31 (17-boz-ayi) Kapak yazısı kısaltılırken anlamı bozulmamalı ("KAÇ MI?" anlaşılmadı). Yazıyı başlıktan bağımsız okuyup "bu ne demek?" testi yap.
 
 - 12.12.2026 21:33 (17-boz-ayi) Kanal sahibi "rakip gibi yap" dediğinde video, kapak, kart, müzik, kapanış dahil HER parçayı rakiple karşılaştır; kanal sahibinin tek tek söylemesini bekleme (kapak ve kartları kendisi istemek zorunda kaldı). Liste: 17-boz-ayi/faunablink_birebir.md.
+
+- 12.12.2026 22:27 – "Gerçek olay" gibi kaynak gerektiren işi vermeden önce izinli ağ listesinin işi karşılayıp karşılamadığına bak (17-boz-ayi: haber siteleri, mdpi, bioone kapalı; senarist 2 tur boşuna aradı).
