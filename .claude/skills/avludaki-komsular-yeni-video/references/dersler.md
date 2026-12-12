@@ -416,3 +416,22 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - İki tur RET alan görsel üçüncü kez üretilmez; kabul edilen karelerin farklı kadrajıyla değiştirilir.
 - (11.12.2026 23:14, kanal sahibi) "Hatalarımızdan ders alalım, izleyiciyi kaybettiğimiz her davranışı artık yapmayalım." İzleyici kaybettiren 10 davranış buyume_kurallari.md "0. İZLEYİCİ KAYBETTİREN DAVRANIŞLAR – YASAK" bölümüne toplandı. Senarist, metin editörü ve yönetici bu listeyi her videoda tek tek tarar; bir madde varsa RET.
 - 12.12.2026 00:30 (16-kangal-kurt): Kling 'gentle natural motion only' istemleri neredeyse durağan klip veriyor; harekette somut fiil yaz (walks a few steps, turns head), montajda yavaş zoom/kayma planla. Replicate kredisini büyük üretimden önce kontrol et (24 klip ortasında 402).
+
+## 16-kangal-kurt (12.12.2026 08:50, 3 tur, puan 80.5)
+- Senarist: art arda 3 ya da daha fazla "kaynak cümlesi" (X'e göre…, bir çalışmada…) yazılmaz. Her kaynak bloğunun arasına izleyiciye dönük bir cümle girer: soru, "yani" özeti ya da sahne. Metin editörü tur 2'yi bu yüzden RET etti (§0.6).
+- Senarist: köken, kilo, yavru gibi kuru ayrıntı blokları ana cevabı geciktirir. Tur 2'de 182 cümle 153'e indi ve akış düzeldi. İlk taslak 150 cümleyi geçerse önce kes, sonra denetime gönder.
+- Kapak ve başlık vaadi ("Kim kazanır?", "3 yol") ilk 1 dakikada açıkça cevaplanmaya başlar. Cevap 2.–4. dakikada tamamlanır.
+- Kapak: yazı hayvanın yüzüne biniyorsa üst siyah banda alınır (kapak "y" + "golge": false).
+- Çekim planı: aynı görsel en fazla 4 kez kullanılır. Grafik kartlar "ust_kart" kipiyle küçültülür; böylece altyazı kartın sayılarını kapatmaz.
+- Künye: alt çekimlerde ("gorseller" listesi) kullanılan fotoğrafların atıfı da açıklamaya girer (video.py gercek_kunye düzeltildi). CC BY-SA fotoğraf yalnız pan/zoom ile kullanılır.
+- Son kontrol için eklenecek testler: (1) alt çekim atfı eksik mi, (2) altyazı grafik kartın yazısıyla çakışıyor mu.
+- Ses: "yüzde ... beşin dördü" gibi sayılar Whisper'da "5'in 4'ü" diye duyuluyor; "beş çalışmanın dördü" biçimi geçti. "ağılda" bir kez "ağıldı" duyuldu ve onar.py ile düzeldi.
+- Teslim: disk 7 GB'ın altındaysa ve video küçükse `HAT_EN_AZ_GB=3` ile çalıştırılır (322 MB video).
+- puan.py artık `--shorts yok` kabul ediyor: Shorts'u olmayan uzun videoda ağırlıklar 100'e ölçeklenir.
+
+### Puandan dersler (16-kangal-kurt, bütün zayıf ölçütler 8)
+- kanca 9 için: ilk 15 saniyede vaat + "üç yol" sayacı + abone çağrısı 1. dakikadan sonra.
+- anlatım 9 için: kaynak cümleleri ikişerli; her bloğun sonunda tek cümlelik "yani…".
+- başlık 9 için: kapak A/B/C'nin her biri başlıktaki soruyla aynı vaadi taşısın, B ve C aynı metni tekrar etmesin.
+- görsel 9 için: hareketli klip oranı artsın (bu videoda klipler durağan kaldı); yavaş zoom her durağan karede.
+- ses 9 için: rakamlı cümleler seslendirmeden önce yazıyla ("altmış ile yetmiş") yazılır.
