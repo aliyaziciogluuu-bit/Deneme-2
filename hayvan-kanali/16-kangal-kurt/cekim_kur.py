@@ -55,7 +55,7 @@ S = [  # 12 Ara 4. tur: 103 cümle (tutma için kısaltma; eski 148'lik plandan 
 (56, 56, ['foto_p14', 'foto_p0e'], {}),
 (57, 58, 'kart_yol3', {'bas': ('3. YOL – AÇIK KAPI', 'GERİDE KALAN HAYVAN')}),
 (59, 59, 'foto_p31', {}),
-(60, 60, 'foto_p29', {}),
+(60, 60, ['foto_p29', 'foto_p28'], {}),
 (61, 61, 'agil_gece_hava', {}),
 (62, 62, 'gece1', {'klip': 'gece1_k'}),
 (63, 63, 'foto_p18', {}),
