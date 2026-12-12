@@ -52,3 +52,6 @@
 
 ## 12.12.2026 22:27 – Gerçek olaylı açılış: BULUNAMADI (2 tur)
 - Haber siteleri ağda kapalı; update_environment servis tarafından reddedildi. Dergipark/PMC/doi taramasında Türkiye tek olay yok (yalnız ölüm vakası toplamları). Uydurulmadı; senaryo değişmedi. Karar kanal sahibinde.
+
+## 12.12.2026 22:33 – Paleoz tarzı kapak P
+- Kanal sahibi: "Paleoz kapakları daha çok izlenmeye yarayacaksa öyle yapalım". Gravür ayı (nano-banana-pro 2K, ≈0,15 $), beyaz KAÇMALI + kırmızı MISIN? + BİR AVLU BELGESELİ → kapak_P.jpg. Kırmızı göz/diş/kan yok. Öneri: YouTube Test ve karşılaştır ile A (kapak.jpg) – P. senaryo.json kapak_v2 senarist işi bitince işlenecek.

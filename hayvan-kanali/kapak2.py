@@ -3,6 +3,7 @@
 Kullanım: python3 kapak2.py <video> <gorsel.jpg> <cikti.jpg> "<KIRMIZI>" ["<BEYAZ>"] [--ok x,y] [--etiket x,y] [--kirp x0,y0,x1,y1]
   --etiket x,y : BEYAZ kelime yazının üstü yerine bu noktaya (ör. kişinin yanına "SEN"); ok buradan çıkar.
   --ok x,y : okun ucu (0–1 oran, 1280x720 kapak üstünde); ok yazının altından oraya kavisle iner.
+  --ilk_beyaz : ilk satır beyaz (Paleoz tarzı).
   --imza "BİR AVLU BELGESELİ" : kırmızı yazının altına küçük seri etiketi (orta kelime altın, 12 Ara).
 Her kapak için <cikti>_telefon.png (168x94, telefon listesindeki boy) de yazılır; gözle kontrol edilir.
 """
@@ -20,6 +21,8 @@ KIRMIZI, BEYAZ = (236, 28, 28), (255, 255, 255)
 
 def main():
     a = [x for x in sys.argv[1:]]
+    ilk_beyaz = "--ilk_beyaz" in a  # Paleoz tarzı: ilk satır beyaz, sonraki kırmızı (12 Ara)
+    a = [x for x in a if x != "--ilk_beyaz"]
     def sec(ad):
         if ad in a:
             i = a.index(ad); v = a[i + 1]; del a[i:i + 2]; return [float(t) for t in v.split(",")]
@@ -62,9 +65,9 @@ def main():
     fk = ImageFont.truetype(ANTON, 200 * S if len(satirlar) == 1 else 170 * S)
     while max(fk.getlength(t) for t in satirlar) > W * S * 0.52 and fk.size > 80 * S:
         fk = ImageFont.truetype(ANTON, fk.size - 6 * S)
-    for t in satirlar:
+    for n, t in enumerate(satirlar):
         golge(im, (x, y), t, fk)
-        d.text((x, y), t, font=fk, fill=KIRMIZI, anchor="lt")
+        d.text((x, y), t, font=fk, fill=BEYAZ if (ilk_beyaz and n == 0) else KIRMIZI, anchor="lt")
         alt = y + fk.getbbox(t, anchor="lt")[3]
         y = alt + 18 * S
     kirmizi = satirlar[-1]
