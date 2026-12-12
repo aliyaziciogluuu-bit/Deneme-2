@@ -354,16 +354,17 @@ pirinc = malzeme("pirinc", (0.85, 0.65, 0.3), metal=0.7, puruz=0.3)
 buz_m = malzeme("buz", (0.82, 0.92, 1.0), puruz=0.18, isik=0.25, isik_renk=(0.75, 0.9, 1.0), kaplama=0.6)
 su_m = isik_m("su", (0.12, 0.5, 1.0), 1.6)
 damla_m = malzeme("damla", (0.45, 0.75, 1.0), puruz=0.05, isik=0.8, isik_renk=(0.3, 0.65, 1.0))
-basinc_m = isik_m("basinc", (1.0, 0.25, 0.1), 5.0)
+basinc_m = isik_m("basinc", (1.0, 0.08, 0.02), 14.0)
 duvar_m = malzeme("duvar", (0.06, 0.075, 0.12), puruz=0.85)
 beton = malzeme("beton", (0.16, 0.17, 0.2), puruz=0.9)
 kar_m = isik_m("kar", (0.85, 0.92, 1.0), 1.3)
 kirmizi_m = malzeme("kol", (0.7, 0.08, 0.06), puruz=0.35, kaplama=0.5)
-kesik = []    # öndeki yarısı kesilecek nesneler (kesit)
+kesik = []    # sol-ön çeyreği kesilecek nesneler (kesit)
+CATLAK = [0.0, 0.0, 0.0]
 
 
 def kesit_kutu():
-    bpy.ops.mesh.primitive_cube_add(size=1, location=(0, BY - 1.0, 1.0)); k = bpy.context.object; k.scale = (4, 2.0, 4)
+    bpy.ops.mesh.primitive_cube_add(size=1, location=(-1.0, BY - 1.0, 1.0)); k = bpy.context.object; k.scale = (2.0, 2.0, 4)
     k.hide_render = True; k.hide_viewport = True; k.name = "kesit_kutu"
     for o in kesik:
         m = o.modifiers.new("kes", "BOOLEAN"); m.operation = "DIFFERENCE"; m.object = k; m.solver = "EXACT"
@@ -390,11 +391,15 @@ def boru_kur(catlak=False):
     silindir("musluk_mil", (0, BY - 0.09, ZA - 0.05), 0.012, 0.08, pirinc, "y")
     kutu("musluk_kol", (0, BY - 0.135, ZA - 0.05), (0.2, 0.025, 0.035), kirmizi_m, 0.006)
     if catlak:
-        # çatlak: boru duvarında dikey ince yarık (su bölümünde) — kesitin arka yarısında, kameraya dönük kenarda
-        bpy.ops.mesh.primitive_cube_add(size=1, location=(BR * 0.72, BY + BR * 0.62, ZC)); y_ = bpy.context.object
-        y_.scale = (0.03, 0.03, 0.12); y_.rotation_euler = (0, 0, math.radians(40)); y_.hide_render = True; y_.hide_viewport = True
-        m = o.modifiers.new("yarik", "BOOLEAN"); m.operation = "DIFFERENCE"; m.object = y_; m.solver = "EXACT"
-        o.modifiers.move(o.modifiers.find("yarik"), 0)
+        # çatlak: kameraya bakan dış yüzde (sağ-ön) koyu zikzak yarık
+        aci = math.radians(-70); nx, ny = math.cos(aci), math.sin(aci)
+        cm = isik_m("catlak_m", (0.25, 0.7, 1.0), 2.5)
+        zz = [(ZC - 0.1 + 0.02 * i, random.uniform(-0.007, 0.007)) for i in range(11)]
+        for i in range(len(zz) - 1):
+            (z0, d0), (z1, d1) = zz[i], zz[i + 1]
+            t0 = (nx * BR * 1.002 - ny * d0, BY + ny * BR * 1.002 + nx * d0, z0); t1 = (nx * BR * 1.002 - ny * d1, BY + ny * BR * 1.002 + nx * d1, z1)
+            boru(f"catlak{i}", [t0, t1], 0.0022, cm)
+        CATLAK[:] = [nx * BR * 1.03, BY + ny * BR * 1.03, ZC]
     return o
 
 
@@ -412,8 +417,7 @@ def buz_kur(z0, z1, ad="buz"):
     """buz tıkacı: boru içini dolduran düzensiz yüzeyli silindir"""
     bpy.ops.mesh.primitive_cylinder_add(vertices=40, radius=BR - BT - 0.001, depth=z1 - z0, location=(0, BY, (z0 + z1) / 2))
     o = bpy.context.object; o.name = ad; o.data.materials.append(buz_m)
-    d = o.modifiers.new("dl", "DISPLACE"); t = bpy.data.textures.new("buz_t", "VORONOI"); t.noise_scale = 0.03; d.texture = t; d.strength = 0.004
-    o.modifiers.new("sub", "SUBSURF").levels = 1
+    d = o.modifiers.new("dl", "DISPLACE"); t = bpy.data.textures.new("buz_t", "VORONOI"); t.noise_scale = 0.03; d.texture = t; d.strength = 0.0025
     kesik.append(o); return o
 
 
@@ -426,8 +430,8 @@ def kristaller(z0, z1, n=40):
     """buzun kesit yüzünde parlak kristal izleri"""
     out = []
     for i in range(n):
-        z_ = random.uniform(z0 + 0.01, z1 - 0.01); x_ = random.uniform(-BR + 0.015, BR - 0.015)
-        bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=random.uniform(0.004, 0.008), location=(x_, BY - 0.001, z_))
+        z_ = random.uniform(z0 + 0.01, z1 - 0.01); y_ = random.uniform(BY - BR + 0.015, BY - 0.004)
+        bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=random.uniform(0.004, 0.008), location=(-0.001, y_, z_))
         o = bpy.context.object; o.data.materials.append(isik_m(f"kr{i}", (0.9, 0.97, 1.0), 2.0)); out.append(o)
     return out
 
@@ -454,11 +458,13 @@ def fiskirma(ad, kok, yon, adet, uzun, anim0=1):
 
 
 def basinc_oklari(z0, z1, n=4, olcek=1.0):
-    oklar = []
+    """basınç okları kesit yüzünde (y=BY düzlemi, x<0 açık çeyrek): sola duvara, uçlarda yukarı/aşağı"""
+    oklar = []; yy = BY - 0.003; xr = BR - BT - 0.004
     for i in range(n):
         z_ = z0 + (z1 - z0) * (i + 0.5) / n
-        for sx in (-1, 1):
-            oklar += ok(f"okb{i}{sx}", (sx * 0.006, BY - 0.002, z_), (sx * (BR - BT - 0.004) * olcek, BY - 0.002, z_), 0.0035, basinc_m)
+        oklar += ok(f"okb{i}", (-0.004, yy, z_), (-xr * olcek, yy, z_), 0.004, basinc_m)
+    oklar += ok("okb_ust", (-xr / 2, yy, z1 - 0.06), (-xr / 2, yy, z1 + 0.0), 0.004, basinc_m)
+    oklar += ok("okb_alt", (-xr / 2, yy, z0 + 0.06), (-xr / 2, yy, z0 - 0.0), 0.004, basinc_m)
     return oklar
 
 
@@ -468,10 +474,10 @@ if SAHNE in ("s1", "s1y"):   # ilk kare: buz tıkacı üstte, çatlaktan su fı�
     ortam(); boru_kur(catlak=True)
     buz_kur(ZB, ZU - 0.01); kristaller(ZB, ZU)
     su_kur(ZA, ZB)
-    fiskirma("fis", (BR * 0.75, BY - 0.01, ZC), (0.75, -0.6, 0.3), 26, 0.45)
+    fiskirma("fis", tuple(CATLAK), (0.15, -0.9, 0.35), 30, 0.42)
     kesit_kutu()
-    SERBEST["s1"] = [("Buz", (0, BY, ZB + 0.2), (0.15, 0, 0.05)), ("Çatlak", (BR * 0.8, BY, ZC), (0.2, 0, -0.05))]
-    k, hd = kamera((0.42, -1.05, 0.95), (0.02, BY, 0.78), 30, 6.0); yorunge(k, hd, 10, 0.08)
+    SERBEST["s1"] = [("Buz", (0, BY, ZB + 0.2), (0.15, 0, 0.05)), ("Çatlak", tuple(CATLAK), (0.15, -0.1, -0.05))]
+    k, hd = kamera((-0.42, -1.05, 0.95), (0.02, BY, 0.78), 30, 6.0); yorunge(k, hd, 10, 0.08)
 elif SAHNE == "s2":   # su donar, buz genleşerek büyür
     ortam(); boru_kur()
     from mathutils import Matrix
@@ -486,7 +492,7 @@ elif SAHNE == "s2":   # su donar, buz genleşerek büyür
         b.scale.z = 0.6; s_.scale.z = 0.4
     kesit_kutu()
     SERBEST["s2"] = [("Donan su", (0, BY, ZB + 0.15), (0.18, 0, 0.05)), ("Su", (0, BY, 0.55), (0.18, 0, 0))]
-    k, hd = kamera((0.32, -0.95, 1.2), (0.0, BY, 1.05), 34, 6.0); yorunge(k, hd, 10, 0.1)
+    k, hd = kamera((-0.32, -0.95, 1.2), (0.0, BY, 1.05), 34, 6.0); yorunge(k, hd, 10, 0.1)
 elif SAHNE == "s3":   # buz tıkacı ile kapalı musluk arasında sıkışan su, basınç artar
     ortam(); boru_kur()
     buz_kur(ZB, ZU - 0.01); kristaller(ZB, ZU, 25); su_kur(ZA, ZB)
@@ -495,54 +501,51 @@ elif SAHNE == "s3":   # buz tıkacı ile kapalı musluk arasında sıkışan su,
         for o in oklar: anahtar(o, "scale", [(1, Vector((0.3, 0.3, 0.3))), (ANIM, Vector((1.25, 1.25, 1.25)))])
     kesit_kutu()
     SERBEST["s3"] = [("Buz tıkacı", (0, BY, ZB + 0.15), (0.18, 0, 0.05)), ("Sıkışan su", (0, BY, 0.68), (0.2, 0, 0)), ("Kapalı musluk", (0, BY - 0.13, ZA - 0.05), (0.2, 0, -0.05))]
-    k, hd = kamera((0.36, -1.35, 0.95), (0.0, BY, 0.72), 30, 6.0); yorunge(k, hd, 8, 0.08)
+    k, hd = kamera((-0.42, -0.95, 0.85), (-0.02, BY, 0.68), 36, 6.0); yorunge(k, hd, 8, 0.08)
 elif SAHNE == "s4":   # su bölümünde çatlak açılır, su fışkırır
     ortam(); boru_kur(catlak=True)
     buz_kur(ZB, ZU - 0.01); su_kur(ZA, ZB)
-    fiskirma("fis", (BR * 0.75, BY - 0.01, ZC), (0.75, -0.6, 0.3), 26, 0.45, anim0=max(1, int(ANIM * 0.3)) if ANIM else 1)
+    fiskirma("fis", tuple(CATLAK), (0.15, -0.9, 0.35), 30, 0.42, anim0=max(1, int(ANIM * 0.3)) if ANIM else 1)
     kesit_kutu()
-    SERBEST["s4"] = [("Çatlak", (BR * 0.8, BY, ZC), (0.2, 0, -0.05)), ("Buz", (0, BY, ZB + 0.2), (0.15, 0, 0.05))]
-    k, hd = kamera((0.3, -0.75, 0.72), (0.03, BY, 0.64), 36, 5.0); yorunge(k, hd, 10, 0.12)
-elif SAHNE == "s5":   # nerede donar: dış duvarın kesit ucu; borunun dışa yakın kısmı buz, içerisi sıcak
-    dunya_rengi((0.012, 0.018, 0.04))
-    # duvar x<0'da; ucu x=0'da kesit yüzü: iç sıva / tuğla / dış sıva
-    kutu("sıva_ic", (-1.0, 0.01, 1.2), (2.0, 0.02, 2.6), malzeme("siva_ic", (0.75, 0.72, 0.68), puruz=0.8))
-    kutu("tugla", (-1.0, 0.16, 1.2), (2.0, 0.28, 2.6), malzeme("tugla", (0.45, 0.22, 0.14), puruz=0.9))
-    kutu("sıva_dis", (-1.0, 0.31, 1.2), (2.0, 0.02, 2.6), malzeme("siva_dis", (0.55, 0.6, 0.68), puruz=0.85))
-    kutu("zemin_ic", (0, -1.0, -0.05), (4, 2.0, 0.1), malzeme("parke", (0.13, 0.075, 0.04), puruz=0.35))
-    kutu("zemin_dis", (0, 1.7, -0.04), (4, 2.8, 0.1), kar_m)
-    # boru: duvarın dış yüzüne yakın (y=0.24), kesit yüzünde yarısı görünür
-    BX, BYY, RR = -0.0, 0.235, 0.045
-    silindir("boru_d", (BX, BYY, 1.0), RR, 1.9, bakir, "z", 40); bpy.ops.object.modifier_add(type="SOLIDIFY"); bpy.context.object.modifiers["Solidify"].thickness = 0.007; kd = [bpy.context.object]
-    silindir("buz_d", (BX, BYY, 1.0), RR - 0.008, 1.9, buz_m, "z", 40); kd.append(bpy.context.object)
-    bpy.ops.mesh.primitive_cube_add(size=1, location=(1.0, 0, 1)); kk = bpy.context.object; kk.scale = (2, 4, 4); kk.hide_render = True; kk.hide_viewport = True
-    for o in kd:
-        m = o.modifiers.new("kes", "BOOLEAN"); m.operation = "DIFFERENCE"; m.object = kk; m.solver = "EXACT"
-    for i in range(30):
-        z_ = random.uniform(0.1, 1.9); bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=random.uniform(0.004, 0.008), location=(BX - 0.001, BYY + random.uniform(-0.03, 0.03), z_))
-        bpy.context.object.data.materials.append(isik_m(f"kr{i}", (0.9, 0.97, 1.0), 2.0))
-    # duvar ucunun sağı boş; kar yağışı dışarıda
-    for i in range(220):
-        bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=0.007, location=(random.uniform(-1.5, 1.5), random.uniform(0.45, 2.5), random.uniform(0.0, 2.6)))
+    SERBEST["s4"] = [("Çatlak", tuple(CATLAK), (0.15, -0.1, -0.05)), ("Buz", (0, BY, ZB + 0.2), (0.15, 0, 0.05))]
+    k, hd = kamera((-0.3, -0.75, 0.72), (0.03, BY, 0.64), 36, 5.0); yorunge(k, hd, 10, 0.12)
+elif SAHNE == "s5":   # dışarıdaki musluk: duvardan çıkan boru, buz sarkıtları, kar; duvar içinde x-ray buz
+    dunya_rengi((0.01, 0.02, 0.05))
+    kutu("dis_duvar", (0, 0.1, 1.2), (4, 0.2, 3), malzeme("dis_siva", (0.16, 0.19, 0.26), puruz=0.9))
+    kutu("kar_zemin", (0, -1.5, -0.03), (4, 3, 0.06), kar_m)
+    for i in range(9):   # kar yığını
+        bpy.ops.mesh.primitive_uv_sphere_add(radius=random.uniform(0.12, 0.22), location=(random.uniform(-0.5, 0.5), random.uniform(-0.25, 0.0), -0.06)); bpy.context.object.scale.z = 0.45
+        bpy.context.object.data.materials.append(kar_m); bpy.ops.object.shade_smooth()
+    MZ = 0.62
+    silindir("dis_boru", (0, -0.06, MZ), 0.035, 0.14, bakir, "y", 40)
+    silindir("dis_musluk", (0, -0.15, MZ), 0.05, 0.08, pirinc, "y", 6)
+    silindir("dis_agiz", (0, -0.2, MZ - 0.06), 0.022, 0.12, pirinc, "z", 32)
+    silindir("dis_mil", (0, -0.15, MZ + 0.06), 0.01, 0.06, pirinc, "z"); kutu("dis_kol", (0, -0.15, MZ + 0.095), (0.12, 0.02, 0.02), kirmizi_m, 0.004)
+    for i, (x_, L_) in enumerate(((-0.008, 0.16), (0.01, 0.11), (0.0, 0.22))):   # buz sarkıtları
+        bpy.ops.mesh.primitive_cone_add(vertices=16, radius1=0.012, radius2=0.0, depth=L_, location=(x_, -0.2 + 0.006 * i, MZ - 0.12 - L_ / 2), rotation=(math.radians(180), 0, 0))
+        bpy.context.object.data.materials.append(buz_m); bpy.ops.object.shade_smooth()
+    # duvar içinde x-ray: buzlu boru (yarı saydam duvar penceresi)
+    kutu("xray", (0, -0.002, MZ + 0.35), (0.22, 0.004, 0.9), malzeme("xray_m", (0.03, 0.05, 0.1), puruz=0.3, alfa=0.55))
+    silindir("ic_boru", (0, 0.05, MZ + 0.37), 0.035, 0.75, isik_m("ic_buz", (0.75, 0.9, 1.0), 1.4), "z", 32)
+    silindir("ic_dirsek", (0, 0.02, MZ), 0.035, 0.07, isik_m("ic_buz2", (0.75, 0.9, 1.0), 1.4), "y", 32)
+    for i in range(260):
+        bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=0.0035, location=(random.uniform(-1.2, 1.2), random.uniform(-2.0, -0.1), random.uniform(0.0, 2.2)))
         bpy.context.object.data.materials.append(kar_m)
-    ok("soguk_ok", (0.25, 0.9, 1.5), (0.25, 0.42, 1.35), 0.012, isik_m("soguk_ok", (0.3, 0.65, 1.0), 4.0))
-    ok("soguk_ok2", (0.25, 0.9, 0.9), (0.25, 0.42, 0.85), 0.012, isik_m("soguk_ok2", (0.3, 0.65, 1.0), 4.0))
-    isik((0.6, -1.4, 1.6), (-0.2, 0.1, 1.0), 110, 1.5, (1.0, 0.75, 0.5)); isik((0.8, 2.0, 2.0), (0, 0.3, 1.0), 160, 2.0, (0.45, 0.65, 1.0))
-    isik((1.2, 0.2, 2.2), (0, 0.2, 1.0), 40, 1.0, (0.9, 0.95, 1.0))
-    SERBEST["s5"] = [("Dışarısı", (0.3, 1.2, 1.8), (0.1, 0, 0.1)), ("Donan boru", (BX, BYY, 1.2), (0.15, 0, 0.05)), ("Oda", (0.3, -0.6, 1.6), (0.1, 0, 0.1))]
-    k, hd = kamera((1.15, -0.55, 1.35), (-0.05, 0.2, 1.0), 28, 6.0); yorunge(k, hd, 8, 0.08)
+    isik((-0.8, -1.4, 1.8), (0, 0, MZ), 70, 1.6, (0.55, 0.75, 1.0)); isik((0.9, -1.0, 0.5), (0, 0, MZ), 15, 1.0, (1.0, 0.8, 0.6))
+    SERBEST["s5"] = [("Dışarıdaki boru", (0, -0.06, MZ), (0.2, 0, 0.05)), ("Duvardaki buz", (0, 0.05, MZ + 0.5), (-0.2, 0, 0.05))]
+    k, hd = kamera((0.42, -1.25, 0.85), (0.0, -0.05, MZ + 0.12), 32, 6.0); yorunge(k, hd, 10, 0.08)
 elif SAHNE == "s6":   # buz erir, çatlaktan su akar ve yere damlar
     ortam(); boru_kur(catlak=True)
     b = buz_kur(ZB, ZU - 0.01); su_kur(ZA, ZU + 0.02)
     if ANIM: anahtar(b, "scale", [(1, Vector((1, 1, 1))), (int(ANIM * 0.7), Vector((0.2, 0.2, 0.2)))])
     else: b.scale = (0.5, 0.5, 0.5)
-    fiskirma("akan", (BR * 0.75, BY - 0.01, ZC), (0.25, -0.25, -0.2), 22, 0.5)
+    fiskirma("akan", tuple(CATLAK), (0.05, -0.35, -0.25), 22, 0.5)
     bpy.ops.mesh.primitive_cylinder_add(vertices=48, radius=0.28, depth=0.004, location=(0.12, -0.3, 0.002)); bk = bpy.context.object
     bk.data.materials.append(malzeme("birikinti", (0.2, 0.5, 0.9), puruz=0.03, isik=0.4, isik_renk=(0.2, 0.5, 1.0)))
     if ANIM: anahtar(bk, "scale", [(1, Vector((0.2, 0.2, 1))), (ANIM, Vector((1, 1, 1)))])
     kesit_kutu()
     SERBEST["s6"] = [("Eriyen buz", (0, BY, ZB + 0.2), (0.15, 0, 0.05)), ("Sızan su", (0.12, -0.3, 0.01), (0.2, 0, 0.05))]
-    k, hd = kamera((0.45, -1.4, 0.95), (0.04, BY - 0.05, 0.55), 30, 6.0); yorunge(k, hd, 8, 0.08)
+    k, hd = kamera((-0.45, -1.4, 0.95), (0.04, BY - 0.05, 0.55), 30, 6.0); yorunge(k, hd, 8, 0.08)
 
 for (y_, h_, yon_) in SERBEST.get(SAHNE, []): etiket_serbest(y_, h_, yon_, None if YATAY else SERBEST_SABIT.get(SAHNE, {}).get(y_))
 if sc.camera is not None and not os.environ.get("ETIKETSIZ"): etiketleri_kur(sc.camera)   # ETIKETSIZ=1: küçük resim için yazısız
