@@ -162,3 +162,5 @@ Karamel/adam karakterleri ve insan yüzü tepkileri (yüzsüz, karaktersiz kanal
 - Blender etiketleri 3D nesne olarak ilk kare kamerasına göre kurulur; kamera hareket eden klipte etiket hedefinden kayar. Hareketli klipler her zaman ETIKETSIZ=1 ile çizilir; etiket yalnız durağan görselde.
 - Hareketli klip 720×1280/24 örnek/48 kare, 4 paralel işte çok yavaş (≈4 dk/kare); 540×960/16 örnek/36 kare ≈1 saatte biter.
 - İlk kare kurulurken kanca yazısı için üstte ~%28'e kadar boş alan bırakılır (ses halkası, ok gibi anahtar nesne bu çizginin altında).
+- "çoğu zaman" gibi koşul sözcüğü bir Shorts'ta en çok iki kez; cümle başı ğ'siz kurulur ("Duyduğun" yerine "Bu tıkırtı").
+- Açıklama kaynak listesinde üretici yardım sayfası olabilir, perakendeci (mağaza) sayfası olmaz.

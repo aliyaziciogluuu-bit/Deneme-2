@@ -42,3 +42,7 @@ Kaynak listesi:
 | 3. Yanlış güven | GEÇTİ | "çoğu zaman" koşullu; sürekli/artan ses için uyarı var. |
 | 4. Açıklama notu | GEÇTİ | "Ses sürekli ya da giderek artıyorsa… bir tesisatçıya danış." |
 | 5. Teknik doğruluk | GEÇTİ | Bilgi kontrolü tur 1 ONAY. |
+
+## Metin editörü — tur 1: ONAY (kanca 7, anlatım 8, başlık 8, shorts 8)
+- Uygulanan: Screwfix (perakendeci) kaynağı açıklamadan çıkarıldı (üretici sayfaları izinli, perakendeci kapsam dışı).
+- Uygulanmadı (isteğe bağlı, yeniden seslendirme gerektirir): "çoğu zaman" çeşitlemesi, c3 ğ'li başlangıç, c7 "kendin sökme". Ders olarak kaydedildi.
