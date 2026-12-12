@@ -129,3 +129,4 @@
 - 12.12.2026 11:08 yönetici: **ÖNERİ: ONAY**. Puan 80,5 (tur 7 kaydı). Takvim önerisi 14 Ara Pzt 18:00 (kapanış değişmez; 3D seri Shorts 21:00'e alınmalı). Riskler: 0:20 abone çağrısı, 4:13 "Köpek işe yarıyor mu?" bölümü, Shorts köprüsü yok. Sun: G2, G5, Y1.
 - 12.12.2026 11:10 teslim.py: 6 dosya kopyalandı ve doğrulandı. drive_parca: 81 dosya (video 74 parça). Drive'a yükleniyor (yeni alt klasör; 08:56 klasörü eski sürüm).
 - 12.12.2026 11:15 Drive v2: 81/81 dosya yüklendi, boyutlar doğrulandı (16T5vh-lA-OjvqeUAjRGba5nNf_MkzCyn).
+- 12.12.2026 11:25 kanal sahibi: yayın **12 Ara Cmt 15:00** (bugün). Komut kanal/pc_komut_kangal.md.
