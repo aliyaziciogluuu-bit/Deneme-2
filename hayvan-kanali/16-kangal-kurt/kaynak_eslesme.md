@@ -1,3 +1,29 @@
+> 12.12.2026 10:40 not: 6. tur sonunda video 112 cümle. Aşağıdaki ilk bölüm GÜNCEL sıradır (Namibya ve Yamanlar hikâyeleri, tur 5–6); alttaki eski tablolar eski sıradır.
+
+## GÜNCEL – hikâye sahneleri (112 cümlelik sıra)
+
+| No | Cümle | Kaynak / dayanak |
+|---|---|---|
+| 76 | Daha somut bir örnek Namibya'da: orada kangal çitaya karşı denendi. | G geçiş + WKAN (Namibya'da CCF programı) |
+| 77 | Düşün: Namibya'da bir çiftçi, ağılın yanında çita izi görüyor. | BG canlandırma (açıklamada not) |
+| 78 | Eskiden çiftliğe yaklaşan çita çoğu zaman izlenip öldürülürmüş. | WKAN: 'any cat that approached a farm was tracked and killed' |
+| 79 | Sonra bu çiftçilere kangal köpekleri vermeye başlandı. | WKAN / WAS |
+| 80 | Köpekleri Çita Koruma Vakfı dağıtıyor. | WKAN: Cheetah Conservation Fund (+ CCF sayfası) |
+| 81 | Sonuç ne oldu? | G |
+| 82 | Hesaplara göre çiftçilerin öldürdüğü çita sayısı belirgin düştü. | WKAN: 'calculated to have fallen' (sayı söylenmedi) |
+| 83 | Bildirilene göre köpek alan çiftliklerin yüzde sekseninden fazlasında kayıplar azaldı. | WKAN (BBC haberine dayanıyor): 'over 80%' |
+| 84 | Çitalar hâlâ öldürülüyor, ama çoğu yalnızca belli saldırılardan sonra. | WKAN |
+| 85 | Görünen o ki köpek çitayı yenmiyor, öldürme nedenini azaltıyor. | BG çıkarım |
+| 86 | Kim kazandığı belli değil; kangal bekçi olarak işe yarıyor görünüyor. | BG çıkarım; Y74 'kanıt sınırlı' ile tutarlı |
+| 99 | Anadolu'nun batısında kurt kalmadığı sanılıyordu. | OD24 |
+| 100 | Sonra İzmir'deki Yamanlar Önemli Doğa Alanı'nda fotokapan çalışması yapıldı. | OD24 |
+| 101 | Düşün: dağın içinde ağaca bağlı, sessiz bir kamera bekliyor. | BG canlandırma |
+| 102 | Kameranın önünden bir kurt geçiyor. | BG canlandırma (OD24 fotokapan kaydı) |
+| 103 | Toplam iki ayrı kurt kaydedildi. | OD24: iki bireysel kurt |
+| 104 | Bu iki kurt, batıya dönüşte önemli olabilir. | OD24: 'çok önemli olabileceği' |
+| 105 | Ama iki kurt çok az. | OD24 (kapsamlı çalışma önerisi) |
+| 106 | Kurt batıya dönerse, kangalın nöbeti yeniden daha önemli olur mu? | G soru |
+
 > 12.12.2026 05:40 not: 2. turda 182 → 153 cümle; aşağıdaki numaralar ESKİ sıradır. MN14 (MacNulty) ile bağlı cümleler (82–89) kesildi, kaynak listeden çıkarıldı.
 
 # Kaynak eşleme – 16-kangal-kurt (11.12.2026)
