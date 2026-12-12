@@ -131,3 +131,4 @@
 - 12.12.2026 11:15 Drive v2: 81/81 dosya yüklendi, boyutlar doğrulandı (16T5vh-lA-OjvqeUAjRGba5nNf_MkzCyn).
 - 12.12.2026 11:25 kanal sahibi: yayın **12 Ara Cmt 15:00** (bugün). Komut kanal/pc_komut_kangal.md.
 - 12.12.2026 11:52 kanal sahibi bilgisayardan yükleyemiyor: video tek parça vidIQ deposuna kondu (kanal sahibi izniyle), telefon rehberi kanal/telefon_yukleme_kangal.md (bağlantı 19.12'ye kadar).
+- 12.12.2026 12:40 kanal sahibi: "sadece fotoğraf var / 24 klip demedin mi". Tespit: 24 klipten 7'si tur 4 kısaltmasında çekim planından düşmüş, geri konmamış (patron hatası). 6'sı geri kondu (yz_p14, yz_p19c, goz, yz_p14b, foto_p0e, yz_p29; hepsi görsel denetçi KABUL'lü), yz_p18 uygun cümle kalmadığı için dışarıda. 23/24 klip kullanımda. Yeniden üretim başladı; telefondaki eski bağlantı geçersiz olacak.
