@@ -13,3 +13,10 @@ Merak testi: ev 2 / tek cümle 2 / şaşırtma 1 / ilk kare 2 / paylaşma 2 = 9 
   - s6: eriyen buz görünmüyordu. Buz yukarıdan küçülüyor, erimiş su alttan yükseliyor. Damla ve birikinti daha mavi.
   - s4 klibi: s4 ile aynı sorun.
 - Düzeltmeler render ediliyor, sonra 2. tur.
+
+## Görsel denetçi, tur 2 (12 Ara): KABUL
+- s4, s5, s6 görselleri ve s4, s6 klipleri: KABUL. Önceki kabuller (s1–s3, ilk kare A) aynen geçerli.
+- Engel olmayan notlar:
+  - s5'teki buz kabuğu plastik boru gibi duruyor.
+  - Damlalar boncuk gibi görünüyor.
+  - s4'te "Çatlak" etiketi çatlağın alt kısmını örtüyor.
