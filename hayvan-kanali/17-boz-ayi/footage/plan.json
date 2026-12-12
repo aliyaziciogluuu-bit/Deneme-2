@@ -3,12 +3,264 @@
   "cumle": 0,
   "dosya": "footage/yz_patika_a.mp4",
   "sure": 3.2,
-  "not": "Yürüyüşçü patikada arkadan, yüz yok (NPS Visitors Hiking). Numaralama: senaryo.json sahneler düz sırası, 0'dan."
+  "not": "Yürüyüşçü patikada, arkadan görünüyor, yüz yok (NPS Visitors Hiking, Colorado, Montana değil). Numaralama: senaryo.json'da tüm bölümlerin cümleleri düz sırayla, 0'dan."
  },
  {
   "cumle": 1,
   "dosya": "footage/yz_patika_b.mp4",
   "sure": 5.5,
-  "not": "İki yürüyüşçü uzaklaşıyor, yüz yok; çantadaki küçük yazı okunmuyor."
+  "not": "İki yürüyüşçü uzaklaşıyor, yüz yok. Çantadaki küçük yazı okunmuyor. Ayı yok."
+ },
+ {
+  "cumle": 2,
+  "dosya": null,
+  "sure": null,
+  "not": "patronun px_ parçaları (bu listede atanmadı)"
+ },
+ {
+  "cumle": 3,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 4,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 5,
+  "dosya": null,
+  "sure": null,
+  "not": "patronun px_ parçaları (bu listede atanmadı)"
+ },
+ {
+  "cumle": 6,
+  "dosya": null,
+  "sure": null,
+  "not": "patronun px_ parçaları (bu listede atanmadı)"
+ },
+ {
+  "cumle": 7,
+  "dosya": null,
+  "sure": null,
+  "not": "patronun px_ parçaları (bu listede atanmadı)"
+ },
+ {
+  "cumle": 8,
+  "dosya": null,
+  "sure": null,
+  "not": "patronun px_ parçaları (bu listede atanmadı)"
+ },
+ {
+  "cumle": 9,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 10,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 11,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 12,
+  "dosya": "footage/nps_kovan_giris.mp4",
+  "sure": 6.5,
+  "not": "Bal arıları polenle kovan girişinde (Keweenaw NHP). Dağ ya da arılık genel planı değil, yakın çekim."
+ },
+ {
+  "cumle": 13,
+  "dosya": "footage/nps_boz_uzaklas.mp4",
+  "sure": 7.0,
+  "not": "Grizzly karlı ağaçların arasına yürüyüp uzaklaşıyor (Yellowstone, erken ilkbahar)."
+ },
+ {
+  "cumle": 14,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: NPS'de uygun görüntü yok; Commons adayları 429 yüzünden indirilemedi (arıcı: Kodune mee võtmine CC0, Manually honey extraction CC BY-SA 4.0)."
+ },
+ {
+  "cumle": 15,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: NPS'de uygun görüntü yok; Commons adayları 429 yüzünden indirilemedi (köy: Бозовце 03 CC BY-SA 4.0)."
+ },
+ {
+  "cumle": 16,
+  "dosya": "footage/nps_boz_orman_a.mp4",
+  "sure": 6.0,
+  "not": "Grizzly karlı orman kenarında yürüyor."
+ },
+ {
+  "cumle": 17,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: NPS'de uygun görüntü yok; Commons adayları 429 yüzünden indirilemedi (petek: Désoperculage manuel de cadres CC BY-SA 4.0)."
+ },
+ {
+  "cumle": 18,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: NPS'de uygun görüntü yok; Commons adayları 429 yüzünden indirilemedi (bal: Manually honey extraction CC BY-SA 4.0)."
+ },
+ {
+  "cumle": 19,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: NPS'de uygun görüntü yok; Commons adayları 429 yüzünden indirilemedi (larva: Queen honey bee laying eggs CC BY-SA 3.0)."
+ },
+ {
+  "cumle": 20,
+  "dosya": "footage/nps_boz_orman_b.mp4",
+  "sure": 4.9,
+  "not": "Grizzly karlı nehir kıyısında kameraya doğru yürüyor, tek çekim."
+ },
+ {
+  "cumle": 21,
+  "dosya": null,
+  "sure": null,
+  "not": "grafik"
+ },
+ {
+  "cumle": 22,
+  "dosya": "footage/nps_boz_cayir_a.mp4",
+  "sure": 4.2,
+  "not": "Grizzly yeşil çayırda otluyor, arkası orman kenarı."
+ },
+ {
+  "cumle": 23,
+  "dosya": "footage/nps_boz_sonbahar_a.mp4",
+  "sure": 5.3,
+  "not": "Dişi grizzly ve yavruları sarı-turuncu sonbahar çalılığında. Yavrulardan biri ayağa kalkıyor. Kaynak biraz yumuşak."
+ },
+ {
+  "cumle": 24,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: NPS'de uygun görüntü yok; Commons adayları 429 yüzünden indirilemedi (çerçeveli petek ve arıcı)."
+ },
+ {
+  "cumle": 25,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: arıcılık/köy/çit/yol görüntüsü NPS'de yok, Commons indirilemedi"
+ },
+ {
+  "cumle": 26,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: arıcılık/köy/çit/yol görüntüsü NPS'de yok, Commons indirilemedi"
+ },
+ {
+  "cumle": 27,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: arıcılık/köy/çit/yol görüntüsü NPS'de yok, Commons indirilemedi"
+ },
+ {
+  "cumle": 28,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: arıcılık/köy/çit/yol görüntüsü NPS'de yok, Commons indirilemedi"
+ },
+ {
+  "cumle": 29,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: arıcılık/köy/çit/yol görüntüsü NPS'de yok, Commons indirilemedi"
+ },
+ {
+  "cumle": 30,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: arıcılık/köy/çit/yol görüntüsü NPS'de yok, Commons indirilemedi"
+ },
+ {
+  "cumle": 31,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: arıcılık/köy/çit/yol görüntüsü NPS'de yok, Commons indirilemedi"
+ },
+ {
+  "cumle": 32,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: arıcılık/köy/çit/yol görüntüsü NPS'de yok, Commons indirilemedi"
+ },
+ {
+  "cumle": 33,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: arıcılık/köy/çit/yol görüntüsü NPS'de yok, Commons indirilemedi"
+ },
+ {
+  "cumle": 34,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: arıcılık/köy/çit/yol görüntüsü NPS'de yok, Commons indirilemedi"
+ },
+ {
+  "cumle": 35,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: arıcılık/köy/çit/yol görüntüsü NPS'de yok, Commons indirilemedi"
+ },
+ {
+  "cumle": 36,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: alacakaranlıkta ayı bulunamadı. İstenirse nps_boz_bahar ya da nps_boz_cali_a kullanılabilir (ama başka cümleye ayrıldılar)."
+ },
+ {
+  "cumle": 37,
+  "dosya": null,
+  "sure": null,
+  "not": "yok"
+ },
+ {
+  "cumle": 38,
+  "dosya": null,
+  "sure": null,
+  "not": "yok"
+ },
+ {
+  "cumle": 39,
+  "dosya": null,
+  "sure": null,
+  "not": "yok"
+ },
+ {
+  "cumle": 40,
+  "dosya": null,
+  "sure": null,
+  "not": "yok: göz göze yakın çekim bulunamadı"
+ },
+ {
+  "cumle": 42,
+  "dosya": "footage/nps_boz_bahar.mp4",
+  "sure": 6.0,
+  "not": "Öneri (ilk 75 sn dışında): grizzly karlı ormanda yürüyor, kameraya bakıyor."
+ },
+ {
+  "cumle": 57,
+  "dosya": "footage/nps_boz_cali_a.mp4",
+  "sure": 3.7,
+  "not": "Öneri (ilk 75 sn dışında): grizzly yeşil çalılıkta sakin yürüyor."
+ },
+ {
+  "cumle": 68,
+  "dosya": "footage/nps_boz_yavru_a.mp4",
+  "sure": 5.6,
+  "not": "Öneri (ilk 75 sn dışında): dişi grizzly ve yavrusu uzakta, devrik ağaçlı çayırda yürüyor. Ayılar karede küçük."
  }
 ]

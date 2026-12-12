@@ -75,3 +75,5 @@
 ## 12.12.2026 23:15 – Nefes kesintisi düzeltmesi
 - Kanal sahibi: "geçişlerde nefes kesintisi mi oluyor, bir gariplik var". Ölçüm: cümle kesimlerinde yarım nefes (bazı cümle başı/sonu -29…-39 dB, 0 pay) + cümle 2 ayrı okuma. Çözüm: video.py "dogal_akis" (sahne kaydı kesilmeden çalınır, cümle yerleri çapraz ilintiyle). 17-boz-ayi ve önizlemelerde açık. Açılış iki seste tek okumayla yeniden seslendiriliyor.
 - Yürüyüşçü görüntüsü: Commons adayları görüntü ajanına verildi (Commons 429, bekleniyor).
+
+- 12.12.2026 23:32 — Kanca v3 (ses 15 ve 18): dogal_akis (sahne kaydı kesilmeden), tek seferde seslendirme, NPS yürüyüşçü açılışı. son_kontrol 14/14, 0/110. Kanal sahibine gönderildi; ses seçimi bekleniyor. Görüntü ajanı: NPS grizzly ve kovan parçaları footage/ içinde (cümle 12,13,16,20,22,23).
