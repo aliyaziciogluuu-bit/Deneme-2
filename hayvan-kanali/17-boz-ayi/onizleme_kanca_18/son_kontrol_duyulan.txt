@@ -1,0 +1,14 @@
+000 fark=0 | Montana, bir eylül sabahı. || Montana 1 Eylül Sabahı
+001 fark=0 | Bir grup yürüyüşçüden biri, patikada bir boz ayıyı çok yakından şaşırtıyor. || Bir grup yürüyüşçüden biri patikada bir boz ayıyı çok yakından şaşırtıyor.
+002 fark=0 | Karşılaşırsan kaçmalı mısın? || Karşılaşırsan kaçmalı mısın?
+003 fark=0 | Erkek boz ayının ortalama ağırlığı yüz elli ile iki yüz elli kilo. || Erkek boz ayının ortalama ağırlığı 150 ile 250 kilo.
+004 fark=1 | Bir derleme, Türkiye'de altı yüz kiloya varan erkeklerden söz edildiğini yazıyor. || Bir derleme, Türkiye'de 600 kiloya baran erkeklerden söz edildiğini yazıyor. || large-v3: Bir derleme, Türkiye'de 600 kiloya varan erkeklerden söz edildiğini yazıyor.
+005 fark=0 | Bir Türk derlemesi, ayının at kadar hızlı koşabildiğini de yazıyor. || Bir Türk derlemesi ayının at kadar hızlı koşabildiğini de yazıyor.
+006 fark=0 | Bu yarışı baştan kazanmak kolay görünmüyor. || Bu yarışı baştan kazanmak kolay görünmüyor.
+007 fark=0 | Aynı tür Türkiye'de de yaşıyor. || Aynı tür Türkiye'de de yaşıyor.
+008 fark=0 | Türkiye'nin en büyük yabani kara memelisi, köyünün kıyısında dolaşıyor olabilir. || Türkiye'nin en büyük yabani kara memelisi, köyünün kıyısında dolaşıyor olabilir.
+009 fark=0 | Ayının köye inmek için üç yolu var. || Ayının köye inmek için 3 yolu var.
+010 fark=0 | Kovan, bahçe ve yayla sofrası. || Kovan, bahçe ve yayla sofrası.
+011 fark=0 | Üstelik Kuzeydoğu Türkiye'de ayının besininin yüzde seksen beşten fazlası bitki. || Üstelik Kuzeydoğu Türkiye'de ayının besininin %85'ten fazlası bitki.
+012 fark=0 | Peki bitki yiyen bu dev, kovana neden yürüyor? || Peki, bitki yiyen bu dev, kovana neden yürüyor?
+013 fark=0 | Sonunda o grubun ne yaptığını ve sorunun cevabını göreceğiz. || Sonunda o grubun ne yaptığını ve sorunun cevabını göreceğiz.

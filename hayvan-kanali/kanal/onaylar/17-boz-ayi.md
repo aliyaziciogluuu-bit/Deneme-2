@@ -68,3 +68,6 @@
 ## 12.12.2026 22:46 – Kapak P3 (Paleoz her ayrıntı) + başlık kalıbı
 - Kanal sahibi: "Paleoz un kapağındaki her ayrıntıyı yap". 17 Paleoz kapağı incelendi; ayrıntılar kapak_paleoz.py başında. P3: yazı solda dikey ortada, eşit genişlikte iki satır (beyaz KÖYDEKİ / kırmızı DEV), harf aralıklı imza, ok yok, kapak yazısı başlıktan farklı. kapak.jpg = P3.
 - Başlık Paleoz kalıbına: "Karşılaşırsan Kaçmalı mısın? | Boz Ayı" (eski başlık seçeneklerde). metin_kontrol 0/0.
+
+## 12.12.2026 22:58 – Kanca önizleme v2 (ABD açılış) hazır
+- 15 ve 18 seslerle 14/14 cümle birebir (18: 1 rakam yazım farkı large-v3 doğruladı). Cümle 2 "bir boz ayıyı" yapıldı (ses tanıma "Bozay" duyuyordu). Süre 18: 63,9 sn, 15: 61,5 sn. Kanal sahibine gönderildi.

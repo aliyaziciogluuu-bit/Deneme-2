@@ -1,0 +1,101 @@
+{
+ "000": {
+  "yazi": "Montana, bir eylül sabahı.",
+  "duyulan": "Montana, bir Eylül sabahı.",
+  "hata": 0,
+  "sure": 3.44,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Bir grup yürüyüşçüden biri, patikada bir boz ayıyı çok yakından şaşırtıyor.",
+  "duyulan": "Bir grup yürüyüşçüden biri patikada bir boz ayıyı çok yakından şaşırtıyor.",
+  "hata": 0,
+  "sure": 5.46,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "002": {
+  "yazi": "Karşılaşırsan kaçmalı mısın?",
+  "duyulan": "Karşılaşırsan kaçmalı mısın?",
+  "hata": 0,
+  "sure": 2.0,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Erkek boz ayının ortalama ağırlığı yüz elli ile iki yüz elli kilo.",
+  "duyulan": "Erkek boz ayının ortalama ağırlığı 150 ile 250 kilo.",
+  "hata": 0,
+  "sure": 4.4,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Bir derleme, Türkiye'de altı yüz kiloya varan erkeklerden söz edildiğini yazıyor.",
+  "duyulan": "bir derleme Türkiye'de 600 kiloya varan erkeklerden söz edildiğini yazıyor.",
+  "hata": 0,
+  "sure": 5.01,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Bir Türk derlemesi, ayının at kadar hızlı koşabildiğini de yazıyor.",
+  "duyulan": "bir Türk derlemesi ayının at kadar hızlı koşabildiğini de yazıyor.",
+  "hata": 0,
+  "sure": 4.32,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Bu yarışı baştan kazanmak kolay görünmüyor.",
+  "duyulan": "Bu yarışı baştan kazanmak kolay görünmüyor.",
+  "hata": 0,
+  "sure": 3.42,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Aynı tür Türkiye'de de yaşıyor.",
+  "duyulan": "aynı tür Türkiye'de de yaşıyor.",
+  "hata": 0,
+  "sure": 2.28,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Türkiye'nin en büyük yabani kara memelisi, köyünün kıyısında dolaşıyor olabilir.",
+  "duyulan": "Türkiye'nin en büyük yabani kara memelisi köyünün kıyısında dolaşıyor olabilir.",
+  "hata": 0,
+  "sure": 5.28,
+  "uygun": true
+ },
+ "009": {
+  "yazi": "Ayının köye inmek için üç yolu var.",
+  "duyulan": "Ayının köye inmek için üç yolu var.",
+  "hata": 0,
+  "sure": 2.41,
+  "uygun": true
+ },
+ "010": {
+  "yazi": "Kovan, bahçe ve yayla sofrası.",
+  "duyulan": "Kovan, bahçe ve yayla sofrası.",
+  "hata": 0,
+  "sure": 2.56,
+  "uygun": true
+ },
+ "011": {
+  "yazi": "Üstelik Kuzeydoğu Türkiye'de ayının besininin yüzde seksen beşten fazlası bitki.",
+  "duyulan": "Üstelik Kuzeydoğu Türkiye'de ayının besininin %85'ten fazlası bitki.",
+  "hata": 0,
+  "sure": 5.28,
+  "uygun": true
+ },
+ "012": {
+  "yazi": "Peki bitki yiyen bu dev, kovana neden yürüyor?",
+  "duyulan": "Peki, bitki yiyen bu dev, kovana neden yürüyor?",
+  "hata": 0,
+  "sure": 3.84,
+  "uygun": true
+ },
+ "013": {
+  "yazi": "Sonunda o grubun ne yaptığını ve sorunun cevabını göreceğiz.",
+  "duyulan": "Sonunda o grubun ne yaptığını ve sorunun cevabını göreceğiz.",
+  "hata": 0,
+  "sure": 4.08,
+  "uygun": true
+ }
+}
