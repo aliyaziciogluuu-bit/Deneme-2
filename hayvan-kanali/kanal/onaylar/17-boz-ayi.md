@@ -39,3 +39,5 @@
 12.12.2026 21:32 Kanal sahibi kapak **A**yı seçti (koşan ayı + KAÇMALI MISIN? + SEN oku) → kapak.jpg. B/C yedek (Test ve karşılaştır için).
 
 12.12.2026 21:33 Kanal sahibi: "bunu da ben söyledim, aynı yap diyorum". Patron kusuru kabul etti; 17-boz-ayi/faunablink_birebir.md listesi açıldı, rakibin her tekniği sorulmadan uygulanacak.
+
+12.12.2026 21:50 Kanal sahibi: "Storyblocks yapalım". Patron: satın alma ve indirme kanal sahibinde (giriş bilgisi sohbete istenmez; Storyblocks abonelere API vermiyor). Önerilen akış: patron klip listesini bağlantıyla verir → kanal sahibi telefondan indirir → Google Drive klasörüne kaydeder → patron Drive bağlantısından alır. Kanal sahibinin onayı bekleniyor.
