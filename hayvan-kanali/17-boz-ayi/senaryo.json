@@ -1212,5 +1212,12 @@
   "ses_alternatif": {
     "ses_adi": "Enceladus",
     "uslup": "(ses_yarisma/uret.py BEL)"
+  },
+  "kapak_v2": {
+    "yontem": "kapak2.py (FAUNABLINK tarzı: siyah fon YZ görseli nano-banana-pro + Anton kırmızı yazı + SEN oku)",
+    "A": "kapak_A.jpg (koşan ayı, SEN oku)",
+    "B": "kapak_B.jpg (koşan ayı, yalnız yazı)",
+    "C": "kapak_C.jpg (ayağa kalkmış ayı, SEN oku)",
+    "not": "Kan/temas yok. Kapak vaadi: ayıyla karşılaşma anı (video 0:00–0:20 ve 'kaçmalı mısın' bölümü). YZ kullanımı 'değiştirilmiş içerik' bildirimiyle."
   }
 }

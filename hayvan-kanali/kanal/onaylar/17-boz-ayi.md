@@ -31,3 +31,5 @@
 12.12.2026 21:18 Kanal sahibi ses tur 2den **15 ve 18**i seçti (15 Gemini Enceladus belgesel; 18 Gemini Algenib "ünlü TV belgesel sesi" üslubu). Karar: ilk 1 dakika iki sesle yapılır, kanal sahibi videonun içinde dinleyip tekini seçer. Varsayılan senaryo.json = 18.
 
 12.12.2026 21:19 Kanal sahibi (tekrar): "videoyu birebir aynı planda yapıyoruz" (FAUNABLINK planı). Kural: yapay zekâ çizimi YOK; her cümlede gerçek hareketli görüntü ya da 2D bilgi kartı; büyük hayvan, 12–15 dk, büyük net kapak. Görüntü toplama başladı (Commons, lisanslı; ilk 22 cümle).
+
+12.12.2026 21:28 Kanal sahibi: "kapak da aynı tarz" + "bilgi kartları daha özenli, rakibi incele". Rakip kare sayfası (Kongo videosu) incelendi: rakam gerçek görüntü üstünde, simgeli yol kartı, dar kalın yazı. Yeni araçlar: grafik_kart2.py (yol_ikon, mevsim, ust_rakam), kapak2.py (Anton kırmızı + SEN oku), fontlar/Anton-TR.ttf (OFL). Kapak görseli nano-banana-pro 2 adet ≈0,30 $. 3 kapak + kart örneği kanal sahibine gönderildi.

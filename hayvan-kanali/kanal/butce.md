@@ -133,3 +133,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 12.12.2026 20:55 | 17-boz-ayi ses yarışması: 6 aday × ~28 sn (Gemini ×4, ElevenLabs v3, Minimax 2.8 HD) ≈0,30 $
 
 - 12.12.2026 21:14 · 17-boz-ayi ses yarışması tur 2 (8 aday, Replicate Minimax/Gemini/ElevenLabs v3) ≈0,25 $
+- 12.12.2026 21:28 · 17-boz-ayi kapak görseli nano-banana-pro ×2 ≈0,30 $
