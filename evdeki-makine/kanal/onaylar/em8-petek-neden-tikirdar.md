@@ -33,3 +33,12 @@ Kaynak listesi:
 - Şüphe notu: ilk saniyede metalik "tık" efekti şart (halkaların anlamı için).
 - Tur 1 düzeltme kontrolü: ilk_kare_A2, t1, t1_yazisiz KABUL (kanca–halka arası ~%3 boşluk). İlk kare kapısı GEÇTİ.
 - Klipler (t1, t2, t4, t6; etiketsiz, 1,5 sn): KABUL. Notlar: t1 klibi ilk kareden geniş başlıyor (kesme kabul); t2'de ısınma sınırı sabit (isteğe bağlı).
+
+## Güvenlik denetimi (em-guvenlik-denetci, 12 Ara 2026) — GEÇTİ
+| Madde | Sonuç | Not |
+|---|---|---|
+| 1. Talimat dili | GEÇTİ | Söküm/tamir adımı yok; c7 "sökmeye çalışma, tesisatçıya danış" yasaklayıcı. |
+| 2. Tehlike gösterimi | GEÇTİ | Korku/patlama sahnesi yok; ilk cümle efsaneyi ("bozuk") hemen çürütüyor. |
+| 3. Yanlış güven | GEÇTİ | "çoğu zaman" koşullu; sürekli/artan ses için uyarı var. |
+| 4. Açıklama notu | GEÇTİ | "Ses sürekli ya da giderek artıyorsa… bir tesisatçıya danış." |
+| 5. Teknik doğruluk | GEÇTİ | Bilgi kontrolü tur 1 ONAY. |
