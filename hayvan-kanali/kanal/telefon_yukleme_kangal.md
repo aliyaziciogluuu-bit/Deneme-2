@@ -1,7 +1,9 @@
-# Kangal videosu – telefondan yükleme (12.12.2026 11:52)
+# Kangal videosu – telefondan yükleme (12.12.2026 13:32, YENİ SÜRÜM: 31 hareketli klip)
 
-## 1. Videoyu telefona indir (221 MB, 7:05)
-[Videoyu indir](https://storage.googleapis.com/vidiq-user-videos/a9886507-7766-4cba-9671-6d476e5604b2/2cfefd93-78a3-4b6e-a44b-cb494ff7aa99.mp4?GoogleAccessId=ai-proxy-20261001%40studious-pen-429.vid.io.iam.gserviceaccount.com&Expires=1797670179&Signature=JUUVarmbuYmG8MKUHiqW8g%2FCKZAl8Q%2FLchgSrDafRW%2BIwKSJvIIWNqfPS0jmXjtM2K%2BtGzV%2FxrXTuyQ%2FsH03YDRbklplDbodoe%2FNKfLJ6Vae00Ih%2Bkg6UUvo25hCAgvjtfgrm%2F2iKo1b%2FVu9mam2%2F%2BkEWJm0BgK5KzvOXe4bmwZgFqt96o8cg%2BDj9iiFa%2BY7K9NfJaxkyUaj6MKqSoYKu%2BHJC4uwa28WMwYclxYJLknzwF491sjMLWvwt8Jowb8v%2FmJHLXuUea1n9SZTCQX6benL4nt5g6wVmlVfTi90%2BgjFpKc3qKrgJsrG55%2Fd1EWsD%2BBcj3ZT9HPGo80q%2FYEVKA%3D%3D)
+⚠️ 11:52'de gönderilen eski bağlantıyı kullanma.
+
+## 1. Videoyu telefona indir (203 MB, 7:05)
+[Videoyu indir – YENİ, 31 klipli](https://storage.googleapis.com/vidiq-user-videos/a9886507-7766-4cba-9671-6d476e5604b2/ce5ff223-461c-4f5e-b502-358a8cfdd7d5.mp4?GoogleAccessId=ai-proxy-20261001%40studious-pen-429.vid.io.iam.gserviceaccount.com&Expires=1797676184&Signature=cxaFAtOQFdi0huoZcuN6KJjvEvfUvhSNr8vZVS5DJQwq7PNXpvizDLSs%2B6hAwZgIz9eiKjO7nrPWmHRsNfSN1hcqLk31P0xPQ%2FNj6%2BpnEIdWCe6g%2BQ8%2ByBG8PDqlc9%2F%2FAbib6TsNUK0vp%2B6nt4Vf9PaBHYLWUZSVr8oIoRQGYj1Dte%2FR7Hv4xIXbFIStYpZeIY7ypDYY%2F%2Brsb2F2dCaCLFW7UQO%2Fv3HXvmjeor%2FwEbkzvECcipUX6%2FvalUSI4dRLht9MVqDMg3S0u%2FJP80hK9WsscX%2FZIVaFxSx%2FI2urk2tmflu%2BPXOPdYK%2Bc1h9mR6YnLxMiIyx7oF60sn5z9PaaA%3D%3D)
 
 Bağlantı 19.12.2026'ya kadar çalışır. Açılınca video oynarsa: üç nokta → İndir.
 
@@ -13,7 +15,7 @@ https://drive.google.com/drive/folders/16T5vh-lA-OjvqeUAjRGba5nNf_MkzCyn
 1. + → Video yükle → indirdiğin videoyu seç. Kısa video olarak kırpmayı önerirse KABUL ETME.
 2. Başlık: (aşağıdan kopyala)
 3. Açıklama ekle: (aşağıdaki açıklamanın tamamını yapıştır)
-4. Görünürlük → **Planla** → 12 Ara 2026, **15:00**. ("Şimdi yayınla" değil.) Saat 14:45'i geçtiyse 16:00.
+4. Görünürlük → **Planla** → 12 Ara 2026, **15:00**. ("Şimdi yayınla" değil.) Yükleme 14:45'i geçerse 16:00.
 5. Kitle: "Hayır, çocuklar için yapılmamış".
 6. Daha fazla seçenek / Ayarlar'da "Değiştirilmiş içerik" görürsen **Evet**.
 7. Yükle. Yükleme bitince videoya gir → kalem → Küçük resmi düzenle → kapak A.
