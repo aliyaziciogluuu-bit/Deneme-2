@@ -1,0 +1,40 @@
+{
+ "not": "Blender: araclar/blender/boru_sahne.py (dikey); s1_yazisiz = ETIKETSIZ=1 ilk kare.",
+ "gorseller": [
+  {
+   "ad": "s1",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s1_yazisiz",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s2",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s3",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s4",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s5",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s6",
+   "oran": "9:16",
+   "bas": null
+  }
+ ]
+}

@@ -344,17 +344,18 @@ def yorunge(k, hd, derece=14, yakinlas=0.12):
 
 # ---------------- em7 boru sahneleri
 # Dikey boru duvar önünde: x=0, y=BY; z ZA..ZU. Üstte duvara girer (dışarı, soğuk). Altta kapalı musluk.
-BY, BR, BT = -0.12, 0.055, 0.008      # boru merkez y, dış yarıçap, et kalınlığı
+BY, BR, BT = -0.14, 0.085, 0.01      # boru merkez y, dış yarıçap, et kalınlığı
 ZA, ZU = 0.32, 1.42                   # su bölümü alt (musluk üstü), boru üst (dirsek)
 ZB = 0.98                             # buz tıkacının alt ucu (tam donmuş hâl)
 ZC = 0.62                             # çatlak yüksekliği (su bölümünde)
 bakir = malzeme("bakir", (0.85, 0.42, 0.22), metal=0.85, puruz=0.3)
 bakir_ic = malzeme("bakir_ic", (0.55, 0.25, 0.12), metal=0.6, puruz=0.45)
 pirinc = malzeme("pirinc", (0.85, 0.65, 0.3), metal=0.7, puruz=0.3)
-buz_m = malzeme("buz", (0.82, 0.92, 1.0), puruz=0.18, isik=0.25, isik_renk=(0.75, 0.9, 1.0), kaplama=0.6)
-su_m = isik_m("su", (0.12, 0.5, 1.0), 1.6)
+buz_m = malzeme("buz", (0.78, 0.92, 1.0), puruz=0.1, isik=0.2, isik_renk=(0.7, 0.9, 1.0), kaplama=0.8)
+kiragi_m = malzeme("kiragi", (0.85, 0.92, 1.0), puruz=0.95, alfa=0.55)
+su_m = isik_m("su", (0.03, 0.28, 1.0), 1.4)
 damla_m = malzeme("damla", (0.45, 0.75, 1.0), puruz=0.05, isik=0.8, isik_renk=(0.3, 0.65, 1.0))
-basinc_m = isik_m("basinc", (1.0, 0.08, 0.02), 14.0)
+basinc_m = isik_m("basinc", (1.0, 0.18, 0.0), 4.0)
 duvar_m = malzeme("duvar", (0.06, 0.075, 0.12), puruz=0.85)
 beton = malzeme("beton", (0.16, 0.17, 0.2), puruz=0.9)
 kar_m = isik_m("kar", (0.85, 0.92, 1.0), 1.3)
@@ -421,6 +422,14 @@ def buz_kur(z0, z1, ad="buz"):
     kesik.append(o); return o
 
 
+def kiragi(z0, z1):
+    """buzlu bölümde borunun dış yüzünde kırağı (pürüzlü beyaz kabuk)"""
+    bpy.ops.mesh.primitive_cylinder_add(vertices=48, radius=BR + 0.004, depth=z1 - z0, location=(0, BY, (z0 + z1) / 2)); o = bpy.context.object
+    o.data.materials.append(kiragi_m); o.modifiers.new("so", "SOLIDIFY").thickness = 0.004
+    d = o.modifiers.new("dl", "DISPLACE"); t = bpy.data.textures.new("kir_t", "CLOUDS"); t.noise_scale = 0.01; d.texture = t; d.strength = 0.004
+    kesik.append(o); return o
+
+
 def su_kur(z0, z1):
     silindir("su", (0, BY, (z0 + z1) / 2), BR - BT - 0.001, z1 - z0, su_m, "z", 40); kesik.append(bpy.context.object)
     return bpy.context.object
@@ -440,7 +449,7 @@ def fiskirma(ad, kok, yon, adet, uzun, anim0=1):
     """çatlaktan fışkıran su damlaları: parabol boyunca"""
     ds = []
     for i in range(adet):
-        bpy.ops.mesh.primitive_uv_sphere_add(radius=random.uniform(0.006, 0.012), segments=12, ring_count=8)
+        bpy.ops.mesh.primitive_uv_sphere_add(radius=random.uniform(0.004, 0.009), segments=12, ring_count=8)
         o = bpy.context.object; o.name = f"{ad}{i}"; o.data.materials.append(damla_m); bpy.ops.object.shade_smooth(); ds.append(o)
         def yer(t):
             return Vector(kok) + Vector(yon) * (uzun * t) + Vector((random.uniform(-0.01, 0.01), 0, -0.9 * (uzun * t) ** 2))
@@ -469,15 +478,15 @@ def basinc_oklari(z0, z1, n=4, olcek=1.0):
 
 
 SERBEST = {}
-SERBEST_SABIT = {}
+SERBEST_SABIT = {"s3": {"Buz tıkacı": (0.3, 0.88), "Sıkışan su": (0.72, 0.52), "Kapalı musluk": (0.32, 0.24)}}
 if SAHNE in ("s1", "s1y"):   # ilk kare: buz tıkacı üstte, çatlaktan su fışkırır
     ortam(); boru_kur(catlak=True)
-    buz_kur(ZB, ZU - 0.01); kristaller(ZB, ZU)
+    buz_kur(ZB, ZU - 0.01); kristaller(ZB, ZU); kiragi(ZB + 0.03, ZU - 0.05)
     su_kur(ZA, ZB)
     fiskirma("fis", tuple(CATLAK), (0.15, -0.9, 0.35), 30, 0.42)
     kesit_kutu()
     SERBEST["s1"] = [("Buz", (0, BY, ZB + 0.2), (0.15, 0, 0.05)), ("Çatlak", tuple(CATLAK), (0.15, -0.1, -0.05))]
-    k, hd = kamera((-0.42, -1.05, 0.95), (0.02, BY, 0.78), 30, 6.0); yorunge(k, hd, 10, 0.08)
+    k, hd = kamera((-0.3, -0.78, 0.86), (0.0, BY, 0.84), 30, 6.0); yorunge(k, hd, 10, 0.08)
 elif SAHNE == "s2":   # su donar, buz genleşerek büyür
     ortam(); boru_kur()
     from mathutils import Matrix
@@ -495,7 +504,7 @@ elif SAHNE == "s2":   # su donar, buz genleşerek büyür
     k, hd = kamera((-0.32, -0.95, 1.2), (0.0, BY, 1.05), 34, 6.0); yorunge(k, hd, 10, 0.1)
 elif SAHNE == "s3":   # buz tıkacı ile kapalı musluk arasında sıkışan su, basınç artar
     ortam(); boru_kur()
-    buz_kur(ZB, ZU - 0.01); kristaller(ZB, ZU, 25); su_kur(ZA, ZB)
+    buz_kur(ZB, ZU - 0.01); kristaller(ZB, ZU, 25); su_kur(ZA, ZB); kiragi(ZB + 0.03, ZU - 0.05)
     oklar = basinc_oklari(ZA + 0.05, ZB - 0.05, 5)
     if ANIM:
         for o in oklar: anahtar(o, "scale", [(1, Vector((0.3, 0.3, 0.3))), (ANIM, Vector((1.25, 1.25, 1.25)))])
@@ -504,7 +513,7 @@ elif SAHNE == "s3":   # buz tıkacı ile kapalı musluk arasında sıkışan su,
     k, hd = kamera((-0.42, -0.95, 0.85), (-0.02, BY, 0.68), 36, 6.0); yorunge(k, hd, 8, 0.08)
 elif SAHNE == "s4":   # su bölümünde çatlak açılır, su fışkırır
     ortam(); boru_kur(catlak=True)
-    buz_kur(ZB, ZU - 0.01); su_kur(ZA, ZB)
+    buz_kur(ZB, ZU - 0.01); su_kur(ZA, ZB); kiragi(ZB + 0.03, ZU - 0.05)
     fiskirma("fis", tuple(CATLAK), (0.15, -0.9, 0.35), 30, 0.42, anim0=max(1, int(ANIM * 0.3)) if ANIM else 1)
     kesit_kutu()
     SERBEST["s4"] = [("Çatlak", tuple(CATLAK), (0.15, -0.1, -0.05)), ("Buz", (0, BY, ZB + 0.2), (0.15, 0, 0.05))]
