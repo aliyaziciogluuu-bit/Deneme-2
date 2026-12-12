@@ -61,7 +61,7 @@
     },
     {
      "yazi": "Peki kapalı bir boruda bu fazlalık nereye gider?",
-     "dayanak": "açık döngü sorusu; cevabı 3. cümlede (B1 'it has nowhere to go but out')",
+     "dayanak": "açık döngü sorusu; cevabı 3. cümlede (F1)",
      "sahne": "s2 klibi: buz yukarıdan aşağı büyür"
     }
    ]
@@ -70,8 +70,8 @@
    "ad": "Neden",
    "cumleler": [
     {
-     "yazi": "Hiçbir yere. Boruda ona yer yoktur.",
-     "dayanak": "B4 'prevent a rigid enclosure from bursting due to expansion when water freezes'; B1 'it has nowhere to go but out'",
+     "yazi": "Gidecek yer bulamayınca, boruyu zorlar.",
+     "dayanak": "F1 'This expansion puts tremendous pressure on whatever is containing it' (Red Cross); B4 'prevent a rigid enclosure from bursting due to expansion when water freezes' (Antifreeze)",
      "sahne": "s2 sonu / s3 geniş",
      "sfx": [
       {

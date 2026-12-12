@@ -16,10 +16,10 @@
   "tek_basina": true
  },
  "002": {
-  "yazi": "Hiçbir yere. Boruda ona yer yoktur.",
-  "duyulan": "Hiçbir yere, boruda ona yer yoktur.",
+  "yazi": "Gidecek yer bulamayınca, boruyu zorlar.",
+  "duyulan": "Gidecek yer bulamayınca boruyu zorlar.",
   "hata": 0,
-  "sure": 2.82,
+  "sure": 2.85,
   "uygun": true,
   "tek_basina": true
  },

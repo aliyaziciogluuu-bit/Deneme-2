@@ -30,3 +30,26 @@ Merak testi: ev 2 / tek cümle 2 / şaşırtma 1 / ilk kare 2 / paylaşma 2 = 9 
 | 4. Servis/uzman notu | GEÇTİ | Hem seslendirmede hem açıklamada tesisatçı notu var. |
 | 5. Bilgi kontrolü | GEÇTİ | Bilgi kontrolü tur 1 ONAY verdi. |
 Önerilen değişiklik yok.
+
+## Metin editörü, tur 1: RET → düzeltildi
+Puanlar: kanca 7, anlatım 8, başlık 8, shorts 6.
+
+| Sorun | Düzeltme |
+|---|---|
+| Kapanış sorusu seslendirilmişti (README 16g). | Seslendirmeden çıkarıldı. Artık yalnız ekran yazısı ve sabit yorum olarak duruyor. |
+| Süre 30,4 sn. | Kapanış sorusu çıkınca süre kısaldı. |
+| Kanca 3 satıra kırılıyordu. | Kanca "DONAN SU / BÜYÜR?" yapıldı. |
+| 2. cümle 1. cümlenin tekrarıydı. | 2. cümle açık döngü sorusu oldu: "Peki kapalı bir boruda bu fazlalık nereye gider?" |
+
+## Kalite kontrol, tur 1: RET → düzeltildi
+Puanlar: ses 8, görsel 6, teknik 7.
+
+| Sorun | Düzeltme |
+|---|---|
+| Altyazı ile "Kapalı musluk" etiketi çakışıyordu. | s3'te etiket aşağı taşındı. |
+| Yakın çekimlerde etiketler kadraj kenarında kesiliyordu. | Yakın çekimler etiketsiz (sN_yazisiz) görsellere çevrildi. |
+| Kanca ve süre. | Yukarıdaki metin düzeltmeleriyle çözüldü. |
+
+## Bilgi kontrolü, değişen cümleler: ONAY
+- "Hiçbir yere. Boruda ona yer yoktur." mutlak bir ifadeydi ve dayanağı yanlış etiketlenmişti.
+- 3. cümle "Gidecek yer bulamayınca, boruyu zorlar." yapıldı. Dayanak artık Red Cross F1 ve Antifreeze B4.
