@@ -21,3 +21,5 @@
 12.12.2026 20:55 Senaryo hazır (195 cümle ≈12 dk, metin_kontrol 0 HATA; kapı 1 ✓). Kör ses yarışması 6 aday kanal sahibine gönderildi (anahtar 17-boz-ayi/ses_yarisma/ANAHTAR.md).
 
 12.12.2026 21:00 Kanal sahibi kör ses yarışmasında **3 numarayı** seçti = Gemini Algenib, gerilimli belgesel üslubu. senaryo.json ses_adi/uslup yazıldı.
+
+12.12.2026 21:12 Kaynak arşivcisi: 14 kaynak (NPS 8 sayfa) açıldı; 12 düzeltme senaristçe uygulandı (205 cümle ≈13:17). Bilgi kontrolü tur 1: **RET** (doğruluk 7, güvenlik 6): saldırı anı talimatı yarım, 197 yanlış atıf, ağırlık cümlesi yok, mesafe uyarısı yok, 'en büyük yabani hayvan' kapsam dışı, yerel veriler genellenmiş, Shorts 1 sesli çekincesiz. 19 madde senariste verildi; başlık patron kararıyla 'Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın?'.
