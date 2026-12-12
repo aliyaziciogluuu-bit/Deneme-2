@@ -1181,9 +1181,10 @@ def ses_halkasi(ad, mrk, r0=0.03, n=3, gecikme=0):
 def askilar(z0=0.12, H=0.6, xs=(-0.2, 0.2)):
     """peteği duvara tutan çelik askılar (petek üst kolektörünün arkasında)"""
     for x_ in xs:
-        kutu(f"aski_d{x_}", (x_, 0.07, z0 + H - 0.05), (0.03, 0.012, 0.09), celik, 0.003)       # duvar plakası
-        kutu(f"aski_k{x_}", (x_, 0.052, z0 + H - 0.02), (0.022, 0.04, 0.012), celik, 0.002)     # kanca kolu
-    return [(x_, 0.045, z0 + H - 0.02) for x_ in xs]
+        kutu(f"aski_d{x_}", (x_, 0.072, z0 + H - 0.0), (0.035, 0.012, 0.12), celik, 0.003)       # duvar plakası (petek üstünden görünür)
+        kutu(f"aski_k{x_}", (x_, 0.04, z0 + H + 0.035), (0.026, 0.07, 0.014), celik, 0.002)      # kanca kolu, kolektörün üstüne biner
+        kutu(f"aski_u{x_}", (x_, 0.006, z0 + H + 0.012), (0.026, 0.012, 0.04), celik, 0.002)     # kanca ucu, önden kolektörü tutar
+    return [(x_, 0.02, z0 + H + 0.03) for x_ in xs]
 
 
 EM8_ISIK = lambda: (isik((0.9, -1.4, 1.2), (0, 0, 0.4), 60, 1.5, (1.0, 0.9, 0.8)), isik((-1.0, -1.0, 0.6), (0, 0, 0.4), 25, 1.5, (0.5, 0.65, 1.0)))
@@ -1218,7 +1219,7 @@ if SAHNE in ("t1", "t3", "t5"):
     EM8_ISIK()
 elif SAHNE == "t2":   # sıcak su soğuk peteğe girer: üst sıcak, alt soğuk; üst kolektörde akış
     petek_oda(); petek_kur("t", mod="alt"); askilar()
-    akis("giris_ak", [(-0.31, -0.05, 0.0), (-0.31, -0.05, 0.69), (0.24, -0.05, 0.69)], 10, 0.011, sicak_m, 0.012)
+    akis("giris_ak", [(-0.27, -0.03, 0.69), (0.26, -0.03, 0.69)], 8, 0.011, sicak_m, 0.008)
     EM8_ISIK(); k, hd = kamera((0.25, -1.2, 0.6), (0, 0, 0.44), 36, 6.0); yorunge(k, hd, 10, 0.08)
 elif SAHNE == "t4":   # duvar boyunca giden boru, kelepçe (askı) noktasında sürtünme
     petek_oda()
@@ -1229,12 +1230,12 @@ elif SAHNE == "t4":   # duvar boyunca giden boru, kelepçe (askı) noktasında s
         kutu(f"t4_kelayak{x_}", (x_, 0.065, 0.25), (0.018, 0.03, 0.012), celik, 0.002)
         silindir(f"t4_vida{x_}", (x_, 0.075, 0.25), 0.006, 0.012, celik, "y")
     gm = isik_m("uzama_ok", (1.0, 0.45, 0.08), 3.5)
-    ok("t4_ok1", (-0.12, -0.01, 0.30), (0.12, -0.01, 0.30), 0.005, gm)
-    ses_halkasi("sh4", (0.25, -0.0, 0.25), 0.035)
+    ok("t4_ok1", (-0.05, -0.01, 0.29), (0.08, -0.01, 0.29), 0.004, gm)
+    ses_halkasi("sh4", (0.25, -0.0, 0.25), 0.022)
     if ANIM:
         b_ = bpy.data.objects["t4_boru"]; anahtar(b_, "location", [(1, Vector((-0.012, 0.035, 0.25))), (ANIM, Vector((0.012, 0.035, 0.25)))])
     isik((0.5, -0.8, 0.6), (0, 0, 0.25), 40, 1.2, (1.0, 0.9, 0.8)); isik((-0.6, -0.6, 0.3), (0, 0, 0.25), 15, 1.2, (0.5, 0.65, 1.0))
-    k, hd = kamera((0.28, -0.6, 0.38), (0.12, 0.03, 0.25), 40, 5.0); yorunge(k, hd, 10, 0.1)
+    k, hd = kamera((0.32, -0.85, 0.42), (0.14, 0.03, 0.25), 40, 5.0); yorunge(k, hd, 10, 0.1)
 elif SAHNE == "t7":   # salonda petek, pencere altı, ısınırken ses halkaları
     petek_oda(); petek_kur("t", mod="sicak"); nk = askilar()
     kutu("t7_pencere", (0, 0.07, 1.25), (0.9, 0.02, 0.7), malzeme("cam_t7", (0.35, 0.5, 0.75), puruz=0.05, isik=0.3, alfa=0.6))
@@ -1299,7 +1300,7 @@ SERBEST.update({
     "dort_petek": [("Üstü soğuk", (-0.9, -0.04, 0.72), (0, 0, 0.15)), ("Altı soğuk", (-0.3, -0.04, 0.72), (0, 0, 0.15)), ("Buz gibi", (0.3, -0.04, 0.72), (0, 0, 0.15)), ("Ilık", (0.9, -0.04, 0.72), (0, 0, 0.15))],
 })
 SERBEST.update({
-    "t1": [("Askı", (0.2, 0.045, 0.70), (0.12, 0, 0.12))],
+    "t1": [("Askı", (0.2, 0.04, 0.76), (0.12, 0, 0.12))],
     "t2": [("Sıcak su", (0.0, -0.04, 0.64), (0.2, 0, 0.12)), ("Soğuk metal", (0.0, -0.04, 0.22), (0.2, 0, -0.1))],
     "t3": [("Genleşen metal", (0.25, -0.05, 0.55), (0.12, 0, 0.12)), ("Soğukken", (-0.26, -0.045, 0.3), (-0.1, 0, -0.12))],
     "t4": [("Boru", (-0.1, 0.035, 0.25), (-0.05, 0, 0.12)), ("Askı", (0.25, 0.035, 0.25), (0.05, 0, -0.1))],
@@ -1312,6 +1313,8 @@ SERBEST_SABIT = {   # dikey (Shorts) elle konumlar: (yazı → (x, y))
     "u6b": {"Donmuş yoğuşma borusu": (0.5, 0.82)},
     "u6": {"Yoğuşan su": (0.5, 0.84), "Tahliye borusu": (0.25, 0.42)},
     "u3": {"Sıcak su girer": (0.3, 0.86), "Serinleyen su çıkar": (0.55, 0.36)},
+    "t2": {"Sıcak su": (0.6, 0.86), "Soğuk metal": (0.62, 0.42)},
+    "t4": {"Boru": (0.28, 0.7), "Askı": (0.7, 0.42)},
 }
 for (y_, h_, yon_) in SERBEST.get(SAHNE, []): etiket_serbest(y_, h_, yon_, None if YATAY else SERBEST_SABIT.get(SAHNE, {}).get(y_))
 vurgula()
