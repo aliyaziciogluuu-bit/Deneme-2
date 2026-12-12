@@ -45,7 +45,7 @@ Studio adımı (her Short için): İçerik > Shorts > Ayrıntılar > **İlgili v
 | Cozy Attic Bedroom #shorts | Cozy Attic Bedroom 4K 3 Hours (66srj9Aaqxc) |
 | POV: no alarm tomorrow and it's snowing all night | Cozy Attic Bedroom 4K 3 Hours (66srj9Aaqxc) |
 
-Boşluk (uzun videosu yok): Northern Lights Igloo #shorts, POV: you wake up under the northern lights → 11-aurora-igloo için uzun video adayı (kuzey ışıkları aramaları Ocak–Şubat'ta güçlü).
+Northern Lights Igloo #shorts ve POV: you wake up under the northern lights → 8 saatlik 4K "No Ads Cozy Christmas Ambience 4K 🎄🌌 Glass Igloo…" (11-aurora-igloo, 19.12.2026 20:00 planlı). İlgili video bağlantısı 19 Aralık'tan sonra yapılır. (Düzeltme: Dream Window oturumu, 12.12.)
 Oynatma listeleri önerisi: "Christmas Ambience", "Rain & Storm for Sleep", "Snowy Cabin & Library". Her listenin başına izlenme süresi en yüksek video (Cozy Winter Cabin Snowy Village 1 Hour).
 14 gün sonra ölçüm: uzun videoların trafik kaynağında SHORTS_CONTENT_LINKS payı.
 
@@ -63,9 +63,8 @@ Oynatma listeleri önerisi: "Christmas Ambience", "Rain & Storm for Sleep", "Sno
 | Evdeki Makine | Su Borusu Donunca Neden Patlar? 🥶 | ilk ayaz | hemen | 10 | Yalnız açıklama; tamir tarifi yok (güvenlik denetçisi) |
 | Evdeki Makine | Buzdolabı Kışın da Neden Çalışır? ❄️ | Ocak | 20 Ara | 9 | Tezat: dışarısı buz gibi |
 | Evdeki Makine | Petek Neden Tıkırdar? | Aralık–Ocak | petek modeli hazır | 9 | emU2 modelinden Short |
-| Dream Window | New Year's Eve Fireworks from a Cozy Window | 27 Ara | hemen | 9 | Arama zirvesi 30–31 Ara |
+| Dream Window | New Year's Eve Fireworks from a Cozy Window | 27 Ara | hazır | 9 | Zaten planlı: 14 New Year's Eve Loft, 28 Ara 20:00 |
 | Dream Window | January Blizzard Cabin / Snowstorm Night | 3 Oca | 20 Ara | 9 | Fırtına sahneleri en iyi izlenme oranı |
-| Dream Window | Northern Lights Igloo (uzun sürüm) | 10 Oca | 28 Ara | 9 | Shorts köprüsündeki boşluğu da kapatır |
 | Dream Window | Valentine's Candlelit Window | 7 Şub | 24 Oca | 9 | Zaten planlı (fikir 36) |
 
 HM ≥9 olmayanlar üretim listesine girmez (karne günü: açı geliştirilirse).
