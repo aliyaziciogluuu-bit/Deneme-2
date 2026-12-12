@@ -120,3 +120,6 @@
 - 6. turda bilgi kontrol **RET** verdi (doğruluk 6): "yaklaşık 300 köpek" eski, "çiftçi başına 19→2,4" doğrulanamadı, birkaç çıkarım kesindi. Patron önerilen cümleleri uyguladı, açıklamadaki canlandırma notu genişletildi.
 - 7. tur bilgi kontrol, 12.12.2026 09:59: **ONAY** (doğruluk 8, güvenlik 8).
 - 5. tur son kontrolü (103 cümle, 6:41): 14/15. Y87 "avladığı" "havladığı" diye duyuldu; cümle "İnsan baskısının yüksek olduğu yerlerde…" olarak yeniden yazıldı.
+- 12.12.2026 10:29 son kontrol (117 cümle, 7:42): 15/15 GEÇTİ. Görsel denetçi 8 hikâye görseline KABUL verdi.
+- Metin editörü tur 5: **RET** (kanca 7, anlatım 7, başlık 8). Gerekçeler: Y4'te kancada rakam, Namibya'da 62 sn soru boşluğu, "Kurt neden korunmalı?" bölümünde vaaz tonu, art arda 3 kaynak cümlesi (tekrarlanan kusur), 12 kelimeyi aşan 6 cümle, "bekçi" tekrarı, kapak B başlıkla aynı kelimeler.
+- Patron (tur 6): 117→112 cümle. 12 cümle değişti, 2 cümle eklendi, 7 cümle silindi. Yeni bölümler: Namibya / Kurt batıya dönüyor mu? / Sonuç: kim kazanır?. Kapak B "BİR KAPI AÇIK". Çita Koruma Vakfı kaynaklara eklendi. 5. cümlede rakam kartı yerine kurt görseli kullanıldı.

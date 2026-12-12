@@ -10,7 +10,8 @@
     "Eklund, A. ve ark. (2017). Limited evidence on the effectiveness of interventions to reduce livestock predation by large carnivores. Scientific Reports 7: 2097. doi:10.1038/s41598-017-02323-w (pmc.ncbi.nlm.nih.gov/articles/PMC5437004)",
     "Dünya Sağlık Örgütü: Rabies fact sheet. who.int/news-room/fact-sheets/detail/rabies",
     "Hayvanları Koruma Kanunu, 5199 sayılı, m.11 ve m.28. mevzuat.gov.tr/mevzuatmetin/1.5.5199.pdf",
-    "Vikipedi (İngilizce): Kangal Shepherd Dog (Anatolian Shepherd yönlendirmesiyle), Livestock guardian dog, Wolf, Wolf attack, Dog collar. en.wikipedia.org"
+    "Vikipedi (İngilizce): Kangal Shepherd Dog (Anatolian Shepherd yönlendirmesiyle), Livestock guardian dog, Wolf, Wolf attack, Dog collar. en.wikipedia.org",
+    "Cheetah Conservation Fund. Dogs Saving Cheetahs: 25 Years of Livestock Guarding Dog Success. cheetah.org/ccf-blog/research/dogs-saving-cheetahs-25-years-of-livestock-guarding-dog-success/"
   ],
   "etiketler": [
     "kangal bir kurtla karşılaşırsa ne olur",
@@ -57,11 +58,11 @@
     {
       "gorsel": "kapak_yuzyuze_1",
       "buyuk": [
-        "KURDUN 3 YOLU"
+        "BİR KAPI AÇIK"
       ],
       "konum": "sol",
       "genislik": 700,
-      "kucuk": "Biri açık kalıyor"
+      "kucuk": "Kurt nereden girer?"
     },
     {
       "buyuk": [
@@ -296,10 +297,10 @@
           "yazi": "Üç yolu deneyeceğiz; birinin kapısı açık kalıyor."
         },
         {
-          "yazi": "Ankara Nallıhan'da kurdun kış yemeğine bakıldı: evcil hayvanın payı yüzde on ikiyi geçmedi."
+          "yazi": "Kurdun kış yemeğinde evcil hayvanın payı küçük."
         },
         {
-          "yazi": "Anadolu'da sürüler çoğu zaman kangal ve akbaş gibi köpeklerle korunuyor."
+          "yazi": "Anadolu'da sürüleri çoğu zaman kangal gibi köpekler koruyor."
         },
         {
           "yazi": "Bunda köpeklerin payı var mı?"
@@ -319,10 +320,10 @@
           "yazi": "Onu seçilen bir köpek yapan şey kurtla dövüşmesi mi?"
         },
         {
-          "yazi": "Bir Türk makalesi tercih nedenlerini sayıyor; kurtla dövüşmek aralarında yok."
+          "yazi": "Bir Türk makalesi kangalın tercih nedenlerini sayıyor."
         },
         {
-          "yazi": "Tercih nedeni: güçlü koruma güdüsü, cesaret ve düşük zarar verme özelliği."
+          "yazi": "Koruma güdüsü, cesaret, düşük zarar verme; kurtla dövüşmek listede yok."
         },
         {
           "yazi": "İlk cevap: kangal büyük ihtimalle dövüşçü değil, bekçi olarak seçilmiş."
@@ -526,13 +527,21 @@
           "yazi": "Ama Türkiye için böyle bir oran yok."
         },
         {
-          "yazi": "Bir derleme yalnızca beş uygun çalışma bulmuş; dördü köpekli yerde daha az koyun kaybına işaret ediyor."
+          "yazi": "Bir derleme yalnızca beş uygun çalışma bulmuş."
+        },
+        {
+          "yazi": "Dördü, köpekli yerde daha az koyun kaybına işaret ediyor."
         },
         {
           "yazi": "Yani kanıt var, ama sınırlı."
-        },
+        }
+      ]
+    },
+    {
+      "ad": "Namibya'da kangal çitayı kurtardı mı?",
+      "cumleler": [
         {
-          "yazi": "Çita sürüye yaklaşırsa, çiftçi ne yapar?"
+          "yazi": "Daha somut bir örnek Namibya'da: orada kangal çitaya karşı denendi."
         },
         {
           "yazi": "Düşün: Namibya'da bir çiftçi, ağılın yanında çita izi görüyor."
@@ -544,10 +553,10 @@
           "yazi": "Sonra bu çiftçilere kangal köpekleri vermeye başlandı."
         },
         {
-          "yazi": "Köpekleri Çita Koruma Vakfı dağıtıyor; iş bin dokuz yüz doksan dörtte başladı."
+          "yazi": "Köpekleri Çita Koruma Vakfı dağıtıyor."
         },
         {
-          "yazi": "Başlangıçtan beri yüzlerce köpek verilmiş."
+          "yazi": "Sonuç ne oldu?"
         },
         {
           "yazi": "Hesaplara göre çiftçilerin öldürdüğü çita sayısı belirgin düştü."
@@ -591,31 +600,25 @@
           "yazi": "Ama tuzak ve zehrin tersine, köpekler yırtıcıyı nadiren öldürüyor."
         },
         {
-          "yazi": "Sayılar da sonucu etkiliyor."
+          "yazi": "Sayı neden bu kadar önemli?"
         },
         {
-          "yazi": "İnsan baskısının yüksek olduğu yerlerde kurtlar genellikle çift ya da küçük sürüyle yaşıyor."
+          "yazi": "İnsan baskısı yüksekse kurtlar genellikle çift ya da küçük sürüyle yaşıyor."
         },
         {
           "yazi": "Büyük köpek gruplarının karşısında dezavantajlı kalıyorlar."
         },
         {
           "yazi": "Peki kangal çobanın dostuysa kurt düşman mı?"
+        },
+        {
+          "yazi": "Çoban için kayıp gerçek."
         }
       ]
     },
     {
-      "ad": "Kurt neden korunmalı?",
+      "ad": "Kurt batıya dönüyor mu?",
       "cumleler": [
-        {
-          "yazi": "Çoban için kayıp gerçek."
-        },
-        {
-          "yazi": "Kurt da doğanın dışında bırakılacak bir hayvan değil."
-        },
-        {
-          "yazi": "Bir derlemeye göre kurt bir şemsiye tür: onu korumak, çevresindeki doğayı da korumak demek."
-        },
         {
           "yazi": "Anadolu'nun batısında kurt kalmadığı sanılıyordu."
         },
@@ -632,20 +635,19 @@
           "yazi": "Toplam iki ayrı kurt kaydedildi."
         },
         {
-          "yazi": "Makaleye göre batı Anadolu kurtlarının genetik bilgisi yok."
+          "yazi": "Bu iki kurt, batıya dönüşte önemli olabilir."
         },
         {
-          "yazi": "Araştırmacılara göre bu iki kurt, batıya geri dönüşte çok önemli olabilir."
-        },
-        {
-          "yazi": "Ama iki kurt küçük bir sayı; makale kapsamlı çalışma öneriyor."
+          "yazi": "Ama iki kurt çok az."
         },
         {
           "yazi": "Kurt batıya dönerse, kangalın nöbeti yeniden daha önemli olur mu?"
-        },
-        {
-          "yazi": "Çözüm belki de kurdu yok etmek değil; çobanı da kurdu da hesaba katmak."
-        },
+        }
+      ]
+    },
+    {
+      "ad": "Sonuç: kim kazanır?",
+      "cumleler": [
         {
           "yazi": "Başa dönelim: gece yarısı, çitin kenarında kim kazanır?"
         },
@@ -653,19 +655,13 @@
           "yazi": "Çoğu zaman saldırı gözdağıyla önleniyor; yani bazen kimse dövüşmeden kazanıyor."
         },
         {
-          "yazi": "Dövüşe varırsa da güç tek etken değil; sayı, hazırlık ve çoban da sonucu etkileyebilir."
+          "yazi": "Dövüşe varırsa güç tek etken değil; sayı ve çoban da etkileyebilir."
         }
       ]
     },
     {
       "ad": "Komşunu tanı",
       "cumleler": [
-        {
-          "yazi": "Kangal bir dövüşçü değil, bir bekçi."
-        },
-        {
-          "yazi": "Kangal yenilmez değil, kurt da bir canavar değil."
-        },
         {
           "yazi": "Senin oralarda kangala ve kurda ne derler? Yorumlara yaz."
         },
