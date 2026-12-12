@@ -64,3 +64,7 @@
 
 ## 12.12.2026 22:41 – Bilgi kontrolü tur 3: ONAY (doğruluk 9, güvenlik 9)
 - Uygulanan öneriler: cümle 2 (tek yürüyüşçü şaşırttı), cümle 14 kısaldı, VII "Bildiri, grubun kaçıp kaçmadığını yazmıyor.", açıklamaya sprey çekincesi, eşlemede grizzly=boz ayı KISMEN. metin_kontrol 0/0. Kanca önizlemeleri 14 cümleyle yeniden seslendiriliyor (15 ve 18).
+
+## 12.12.2026 22:46 – Kapak P3 (Paleoz her ayrıntı) + başlık kalıbı
+- Kanal sahibi: "Paleoz un kapağındaki her ayrıntıyı yap". 17 Paleoz kapağı incelendi; ayrıntılar kapak_paleoz.py başında. P3: yazı solda dikey ortada, eşit genişlikte iki satır (beyaz KÖYDEKİ / kırmızı DEV), harf aralıklı imza, ok yok, kapak yazısı başlıktan farklı. kapak.jpg = P3.
+- Başlık Paleoz kalıbına: "Karşılaşırsan Kaçmalı mısın? | Boz Ayı" (eski başlık seçeneklerde). metin_kontrol 0/0.

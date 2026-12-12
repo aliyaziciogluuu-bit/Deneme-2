@@ -457,3 +457,5 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - 12.12.2026 22:27 – "Gerçek olay" gibi kaynak gerektiren işi vermeden önce izinli ağ listesinin işi karşılayıp karşılamadığına bak (17-boz-ayi: haber siteleri, mdpi, bioone kapalı; senarist 2 tur boşuna aradı).
 
 - 12.12.2026 22:36 – Kanal sahibi "aynı yap" dediğinde rakibin tarzını kendi yorumumla yumuşatma; önce birebirini yap, farkı (risk) tek cümleyle söyle (17-boz-ayi kapak: gravür ama kırmızı gözsüz P reddedildi, P2 birebir).
+
+- 12.12.2026 22:46 – Rakip kapağını "birebir" uygularken kapakları tek tek ölç: yazı bloğunun yeri (dikey orta mı üst mü), satır genişlikleri, imza yazı tipi, kapak yazısı başlığı tekrar ediyor mu. Kalıp kapak_paleoz.py başında.
