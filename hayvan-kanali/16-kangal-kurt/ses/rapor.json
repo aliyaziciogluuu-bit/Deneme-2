@@ -651,11 +651,11 @@
   "uygun": true
  },
  "086": {
-  "yazi": "İnsanların kurdu çok avladığı yerlerde kurtlar genellikle çift ya da küçük sürüyle yaşıyor.",
+  "yazi": "İnsan baskısının yüksek olduğu yerlerde kurtlar genellikle çift ya da küçük sürüyle yaşıyor.",
   "duyulan": "İnsanların kurdu çok avladığı yerlerde kurtlar genellikle çift ya da küçük sürüyle yaşıyor.",
   "hata": 0,
   "sure": 6.08,
-  "uygun": true,
+  "uygun": false,
   "tek_basina": true
  },
  "087": {
