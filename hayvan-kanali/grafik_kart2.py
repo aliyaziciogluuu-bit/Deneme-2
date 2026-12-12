@@ -1,0 +1,270 @@
+"""Bilgi kartları v2 (12.12.2026, kanal sahibi: "daha özenli, daha anlaşılır, rakip kanal gibi").
+FAUNABLINK'in kare sayfalarından çıkan kurallar:
+  1) Rakam çoğu zaman GERÇEK GÖRÜNTÜNÜN ÜSTÜNE yazılır (sol üst, altın, dar kalın yazı, küçük birim, altta küçük açıklama).
+  2) Harita/yol kartlarında her seçeneğin SİMGESİ olur; yazılar küçük ve zarif, bol boşluk.
+  3) Zemin neredeyse siyah, hafif lacivert; tek vurgu rengi altın.
+ÜCRETSİZ (yalnız PIL + ffmpeg). Yazı tipi: fontlar/Anton-TR.ttf (OFL) + Inter.
+
+Kullanım (hayvan-kanali/ içinde):
+  python3 grafik_kart2.py <video> [ad ...] [--cikti klasör]
+     <video>/grafikler2.json > "grafikler": [{"ad","tur",...}]
+     tur "yol_ikon":  {"baslik","kaynak_ikon":"ayi","hedef":"KÖY","yollar":[["KOVAN","kovan"],["BAHÇE VE TARLA","agac"],["YAYLA SOFRASI","dag"]]}
+     tur "mevsim":    {"baslik","vurgu":["İLKBAHAR","SONBAHAR"],"vurgu_yazi":"BASKIN","soluk_yazi":{"KIŞ":"kış uykusu"}}
+     tur "ust_rakam": {"buyuk","birim","alt","konum":"sol"}  → saydam PNG (RGBA); "uzerine": "footage/x.mp4" verilirse
+                      ffmpeg ile görüntünün üstüne basılır → klipler/<ad>.mp4 (ses yok, 30 fps, "sure" sn)
+Çıktı kartlar 2560x1440 PNG → gorseller/<ad>.png; video.py normal görsel gibi okur.
+Yalnız kaynakta geçen rakam yazılır.
+"""
+import json
+import math
+import pathlib
+import subprocess
+import sys
+
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+KOK = pathlib.Path(__file__).parent
+W, H = 2560, 1440
+S = 2  # çift çözünürlükte çiz, küçült (yumuşak kenar)
+ALTIN, BEYAZ, SOLUK, KOYU = (242, 190, 70), (244, 240, 232), (120, 132, 156), (52, 62, 84)
+ANTON = str(KOK / "fontlar" / "Anton-TR.ttf")
+INTER = "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf"
+
+
+def fa(px):
+    return ImageFont.truetype(ANTON, int(px * S))
+
+
+def fi(px):
+    return ImageFont.truetype(INTER, int(px * S))
+
+
+def P(*xy):
+    return tuple(int(v * S) for v in xy)
+
+
+def zemin():
+    """Neredeyse siyah, ortası hafif lacivert (vinyet) + çok soluk ızgara."""
+    im = Image.new("RGB", (W * S // 4, H * S // 4))
+    px = im.load()
+    for y in range(im.height):
+        for x in range(im.width):
+            dx, dy = (x / im.width - 0.5) * 1.6, (y / im.height - 0.45) * 1.9
+            t = max(0.0, 1 - math.hypot(dx, dy))
+            px[x, y] = (int(5 + 14 * t), int(9 + 22 * t), int(16 + 38 * t))
+    im = im.resize((W * S, H * S), Image.BICUBIC)
+    d = ImageDraw.Draw(im)
+    for x in range(0, W, 160):
+        d.line([P(x, 0), P(x, H)], fill=(20, 30, 46), width=S)
+    for y in range(0, H, 160):
+        d.line([P(0, y), P(W, y)], fill=(20, 30, 46), width=S)
+    return im
+
+
+def bitir(im):
+    return im.resize((W, H), Image.LANCZOS)
+
+
+def metin(d, xy, s, font, renk=BEYAZ, ankor="mm", aralik=0):
+    if not aralik:
+        d.text(P(*xy), s, font=font, fill=renk, anchor=ankor)
+        return
+    # harf aralıklı (başlıklar): toplam genişliği hesapla, ortala
+    gen = sum(font.getlength(c) for c in s) + aralik * S * (len(s) - 1)
+    x = xy[0] * S - (gen / 2 if ankor[0] == "m" else 0)
+    for c in s:
+        d.text((x, xy[1] * S), c, font=font, fill=renk, anchor="l" + ankor[1])
+        x += font.getlength(c) + aralik * S
+
+
+# ---------------------------------------------------------------- simgeler (merkez cx,cy; boy r)
+def ikon_ayi(d, cx, cy, r, renk=(150, 98, 58)):  # boz renk (beyaz kutup ayısına benziyordu)
+    for ex in (-0.62, 0.62):  # kulaklar
+        d.ellipse([P(cx + ex * r - 0.3 * r, cy - 0.78 * r - 0.3 * r), P(cx + ex * r + 0.3 * r, cy - 0.78 * r + 0.3 * r)], fill=renk)
+    d.ellipse([P(cx - r, cy - 0.9 * r), P(cx + r, cy + 0.85 * r)], fill=renk)  # baş
+    d.ellipse([P(cx - 0.42 * r, cy + 0.02 * r), P(cx + 0.42 * r, cy + 0.62 * r)], fill=(196, 150, 104))  # burun bölgesi
+    d.ellipse([P(cx - 0.17 * r, cy + 0.08 * r), P(cx + 0.17 * r, cy + 0.27 * r)], fill=(14, 20, 30))  # burun
+    for ex in (-0.42, 0.42):  # gözler
+        d.ellipse([P(cx + ex * r - 0.09 * r, cy - 0.28 * r), P(cx + ex * r + 0.09 * r, cy - 0.1 * r)], fill=(14, 20, 30))
+
+
+def ikon_koy(d, cx, cy, r, renk=BEYAZ):
+    for ox, oy, k in ((-0.75, 0.15, 0.62), (0.0, -0.05, 0.85), (0.78, 0.2, 0.55)):
+        x, y, s = cx + ox * r, cy + oy * r, k * r
+        d.polygon([P(x - 0.62 * s, y), P(x, y - 0.62 * s), P(x + 0.62 * s, y)], fill=renk)  # çatı
+        d.rectangle([P(x - 0.48 * s, y), P(x + 0.48 * s, y + 0.7 * s)], fill=renk)  # gövde
+        d.rectangle([P(x - 0.12 * s, y + 0.32 * s), P(x + 0.12 * s, y + 0.7 * s)], fill=(14, 20, 30))  # kapı
+
+
+def altigen(d, cx, cy, r, renk, kalin):
+    n = [P(cx + r * math.cos(math.radians(60 * i + 30)), cy + r * math.sin(math.radians(60 * i + 30))) for i in range(6)]
+    d.polygon(n, outline=renk, width=int(kalin * S))
+
+
+def ikon_kovan(d, cx, cy, r, renk=ALTIN):
+    a = r * 0.36
+    dx, dy = a * math.sqrt(3), a * 1.5
+    for ox, oy in ((0, 0), (dx, 0), (-dx, 0), (dx / 2, -dy), (-dx / 2, -dy), (dx / 2, dy), (-dx / 2, dy)):
+        altigen(d, cx + ox, cy + oy, a * 0.92, renk, 7)
+    altigen(d, cx, cy, a * 0.55, renk, 0)
+    d.regular_polygon((P(cx, cy)[0], P(cx, cy)[1], int(a * 0.55 * S)), 6, rotation=30, fill=renk)
+
+
+def ikon_agac(d, cx, cy, r, renk=ALTIN):
+    d.rectangle([P(cx - 0.09 * r, cy + 0.1 * r), P(cx + 0.09 * r, cy + 0.85 * r)], fill=renk)
+    for ox, oy, k in ((0, -0.3, 0.55), (-0.38, 0.0, 0.4), (0.38, 0.0, 0.4)):
+        d.ellipse([P(cx + ox * r - k * r, cy + oy * r - k * r), P(cx + ox * r + k * r, cy + oy * r + k * r)], fill=renk)
+    for ex in (-0.75, 0.75):  # iki yanda ekin sapı
+        d.line([P(cx + ex * r, cy + 0.85 * r), P(cx + ex * r, cy + 0.25 * r)], fill=renk, width=6 * S)
+        for k in range(3):
+            y = cy + (0.3 + 0.17 * k) * r
+            d.ellipse([P(cx + ex * r - 0.1 * r, y - 0.07 * r), P(cx + ex * r + 0.1 * r, y + 0.07 * r)], fill=renk)
+
+
+def ikon_dag(d, cx, cy, r, renk=ALTIN):
+    d.polygon([P(cx - 1.0 * r, cy + 0.7 * r), P(cx - 0.3 * r, cy - 0.55 * r), P(cx + 0.35 * r, cy + 0.7 * r)], fill=renk)
+    d.polygon([P(cx - 0.15 * r, cy + 0.7 * r), P(cx + 0.45 * r, cy - 0.25 * r), P(cx + 1.0 * r, cy + 0.7 * r)], fill=renk)
+    d.polygon([P(cx - 0.3 * r, cy - 0.55 * r), P(cx - 0.47 * r, cy - 0.28 * r), P(cx - 0.13 * r, cy - 0.28 * r)], fill=BEYAZ)  # kar
+    # önde küçük çadır (yayla)
+    d.polygon([P(cx + 0.25 * r, cy + 0.7 * r), P(cx + 0.55 * r, cy + 0.22 * r), P(cx + 0.85 * r, cy + 0.7 * r)], fill=BEYAZ)
+
+
+def ikon_ay(d, cx, cy, r, renk=SOLUK):
+    d.ellipse([P(cx - r, cy - r), P(cx + r, cy + r)], fill=renk)
+    d.ellipse([P(cx - r + 0.45 * r, cy - r - 0.15 * r), P(cx + r + 0.45 * r, cy + r - 0.15 * r)], fill=(10, 16, 26))
+
+
+IKON = {"ayi": ikon_ayi, "koy": ikon_koy, "kovan": ikon_kovan, "agac": ikon_agac, "dag": ikon_dag, "ay": ikon_ay}
+
+
+def egri(d, a, b, c, renk, kalin, adim=60):
+    """a→b(kontrol)→c ikinci derece Bezier; noktaları döndürür."""
+    nok = []
+    for i in range(adim + 1):
+        t = i / adim
+        x = (1 - t) ** 2 * a[0] + 2 * (1 - t) * t * b[0] + t * t * c[0]
+        y = (1 - t) ** 2 * a[1] + 2 * (1 - t) * t * b[1] + t * t * c[1]
+        nok.append((x, y))
+    d.line([P(*p) for p in nok], fill=renk, width=int(kalin * S), joint="curve")
+    return nok
+
+
+def ok_ucu(d, p0, p1, renk, boy=34):
+    aci = math.atan2(p1[1] - p0[1], p1[0] - p0[0])
+    u = [p1, (p1[0] - boy * math.cos(aci - 0.45), p1[1] - boy * math.sin(aci - 0.45)),
+         (p1[0] - boy * math.cos(aci + 0.45), p1[1] - boy * math.sin(aci + 0.45))]
+    d.polygon([P(*p) for p in u], fill=renk)
+
+
+# ---------------------------------------------------------------- kart türleri
+def yol_ikon(a):
+    im = zemin(); d = ImageDraw.Draw(im)
+    metin(d, (W / 2, 110), a.get("baslik", ""), fa(66), BEYAZ, aralik=6)
+    d.line([P(W / 2 - 90, 172), P(W / 2 + 90, 172)], fill=ALTIN, width=5 * S)
+    sol, sag = (330, 760), (2230, 760)
+    # kaynak ve hedef rozetleri
+    for (x, y), ik, yazi in ((sol, a.get("kaynak_ikon", "ayi"), a.get("kaynak", "")), (sag, "koy", a.get("hedef", "KÖY"))):
+        d.ellipse([P(x - 150, y - 150), P(x + 150, y + 150)], fill=(16, 26, 42), outline=(70, 84, 110), width=4 * S)
+        IKON[ik](d, x, y + 8, 88)
+        if yazi:
+            metin(d, (x, y + 215), yazi, fa(56), BEYAZ, aralik=4)
+    yollar = a["yollar"]
+    ys = [760 + (i - (len(yollar) - 1) / 2) * 400 for i in range(len(yollar))]
+    for (ad, ik), y in zip(yollar, ys):
+        kontrol = (W / 2, y + (y - 760) * 1.0)  # eğrinin ortası tam y'de
+        nok = egri(d, (sol[0] + 160, sol[1]), kontrol, (sag[0] - 175, sag[1]), ALTIN, 9)
+        ok_ucu(d, nok[-4], nok[-1], ALTIN, 44)
+        orta = nok[len(nok) // 2]
+        cx, cy = orta[0], orta[1]
+        d.ellipse([P(cx - 112, cy - 112), P(cx + 112, cy + 112)], fill=(10, 16, 26), outline=ALTIN, width=6 * S)
+        IKON[ik](d, cx, cy, 70)
+        metin(d, (cx, cy + 168), ad, fa(60), BEYAZ, aralik=3)
+    return bitir(im)
+
+
+def mevsim(a):
+    im = zemin(); d = ImageDraw.Draw(im)
+    metin(d, (W / 2, 190), a.get("baslik", ""), fa(70), BEYAZ, aralik=6)
+    d.line([P(W / 2 - 90, 260), P(W / 2 + 90, 260)], fill=ALTIN, width=5 * S)
+    adlar = ["KIŞ", "İLKBAHAR", "YAZ", "SONBAHAR"]
+    vurgu = set(a.get("vurgu", []))
+    x0, x1, y = 260, W - 260, 820
+    gen = (x1 - x0) / 4
+    for i, ad in enumerate(adlar):
+        xa, xb = x0 + i * gen + 14, x0 + (i + 1) * gen - 14
+        v = ad in vurgu
+        d.rounded_rectangle([P(xa, y - 34), P(xb, y + 34)], radius=34 * S, fill=ALTIN if v else KOYU)
+        metin(d, ((xa + xb) / 2, y + 120), ad, fa(78), ALTIN if v else SOLUK, aralik=4)
+        alt = a.get("soluk_yazi", {}).get(ad)
+        if alt:
+            metin(d, ((xa + xb) / 2, y + 215), alt, fi(50), SOLUK)
+        cx = (xa + xb) / 2
+        if v:  # üstte kovan simgesi + işaret
+            IKON["kovan"](d, cx, y - 250, 92)
+            metin(d, (cx, y - 105), a.get("vurgu_yazi", ""), fa(52), BEYAZ, aralik=5)
+        elif ad == "KIŞ":
+            IKON["ay"](d, cx, y - 230, 62)
+    return bitir(im)
+
+
+def ust_rakam(a):
+    """Görüntü üstüne basılacak saydam katman (RGBA, 1920x1080)."""
+    w, h = 1920, 1080
+    im = Image.new("RGBA", (w * S, h * S), (0, 0, 0, 0))
+    # sol üstte okunurluk için yumuşak koyu degrade
+    gol = Image.new("L", (w * S, h * S), 0)
+    gd = ImageDraw.Draw(gol)
+    gd.ellipse([-int(0.35 * w * S), -int(0.55 * h * S), int(0.75 * w * S), int(0.75 * h * S)], fill=150)
+    gol = gol.filter(ImageFilter.GaussianBlur(160 * S))
+    im.putalpha(gol)  # siyah, saydamlığı degrade kadar
+    d = ImageDraw.Draw(im)
+    x, y = 120, 110
+    buyuk = fa(190)
+    d.text(P(x, y), a["buyuk"], font=buyuk, fill=ALTIN + (255,), anchor="lt")
+    bx = x + buyuk.getlength(a["buyuk"]) / S + 22
+    if a.get("birim"):
+        d.text(P(bx, y + 18), a["birim"], font=fa(74), fill=ALTIN + (255,), anchor="lt")
+    if a.get("alt"):
+        d.text(P(x + 4, y + 255), a["alt"], font=fa(54), fill=BEYAZ + (255,), anchor="lt")
+    if a.get("alt2"):
+        d.text(P(x + 4, y + 335), a["alt2"], font=fi(38), fill=(200, 204, 214, 255), anchor="lt")
+    return im.resize((w, h), Image.LANCZOS)
+
+
+TURLER = {"yol_ikon": yol_ikon, "mevsim": mevsim, "ust_rakam": ust_rakam}
+
+
+def bas(klasor, g, png):
+    """ust_rakam katmanını footage üstüne basar → klipler/<ad>.mp4"""
+    kaynak = klasor / g["uzerine"]
+    hedef = klasor / "klipler" / f"{g['ad']}.mp4"
+    hedef.parent.mkdir(exist_ok=True)
+    sure = str(g.get("sure", 6))
+    giris = g.get("giris", 0.4)  # yazı 0,4 sn'de yumuşak belirir
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(kaynak), "-loop", "1", "-i", str(png), "-t", sure,
+                    "-filter_complex",
+                    f"[0:v]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30[v];"
+                    f"[1:v]format=rgba,fade=t=in:st={giris}:d=0.35:alpha=1[y];[v][y]overlay=0:0:shortest=1,format=yuv420p",
+                    "-an", "-c:v", "libx264", "-crf", "18", "-preset", "medium", str(hedef)], check=True)
+    print("basıldı:", hedef)
+
+
+def main():
+    arg = [x for x in sys.argv[1:] if not x.startswith("--")]
+    klasor = KOK / arg[0]
+    cikti = pathlib.Path(sys.argv[sys.argv.index("--cikti") + 1]) if "--cikti" in sys.argv else klasor / "gorseller"
+    if "--cikti" in sys.argv:
+        arg = [x for x in arg if x != str(cikti)]
+    cikti.mkdir(parents=True, exist_ok=True)
+    for g in json.loads((klasor / "grafikler2.json").read_text(encoding="utf-8"))["grafikler"]:
+        if len(arg) > 1 and g["ad"] not in arg[1:]:
+            continue
+        png = cikti / (f"_{g['ad']}_katman.png" if g["tur"] == "ust_rakam" else f"{g['ad']}.png")
+        TURLER[g["tur"]](g).save(png)
+        print("yazıldı:", png)
+        if g["tur"] == "ust_rakam" and g.get("uzerine") and (klasor / g["uzerine"]).exists():
+            bas(klasor, g, png)
+
+
+if __name__ == "__main__":
+    main()

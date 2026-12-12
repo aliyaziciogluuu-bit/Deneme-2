@@ -1,0 +1,79 @@
+{
+ "000": {
+  "yazi": "Türkiye'nin en büyük yabani kara memelisi, köyünün kıyısında dolaşıyor olabilir.",
+  "duyulan": "Türkiye'nin en büyük yabani karamemelisi köyünün kıyısında dolaşıyor olabilir.",
+  "hata": 0,
+  "sure": 6.36,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Karşılaşırsan kaçmalı mısın?",
+  "duyulan": "Karşılaşırsan kaçmalı mısın?",
+  "hata": 0,
+  "sure": 2.56,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Erkek boz ayının ortalama ağırlığı yüz elli ile iki yüz elli kilo.",
+  "duyulan": "Erkek Bozay'ının ortalama ağırlığı 150 ile 250 kilo.",
+  "hata": 0,
+  "sure": 5.8,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Bir derleme, Türkiye'de altı yüz kiloya varan erkeklerden söz edildiğini yazıyor.",
+  "duyulan": "bir derleme Türkiye'de 600 kiloya varan erkeklerden söz edildiğini yazıyor.",
+  "hata": 0,
+  "sure": 5.76,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Bir Türk derlemesi, ayının at kadar hızlı koşabildiğini de yazıyor.",
+  "duyulan": "Bir Türk derlemesi ayının at kadar hızlı koşabildiğini de yazıyor.",
+  "hata": 0,
+  "sure": 4.58,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Bu yarışı baştan kazanmak kolay görünmüyor.",
+  "duyulan": "Bu yarışı baştan kazanmak kolay görünmüyor.",
+  "hata": 0,
+  "sure": 3.8,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Ayının köye inmek için üç yolu var.",
+  "duyulan": "Ayının köye inmek için üç yolu var.",
+  "hata": 0,
+  "sure": 2.92,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Kovan, bahçe ve yayla sofrası.",
+  "duyulan": "Kovan, bahçe ve yayla sofrası.",
+  "hata": 0,
+  "sure": 3.24,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Üstelik Kuzeydoğu Türkiye'de ayının besininin yüzde seksen beşten fazlası bitki.",
+  "duyulan": "Üstelik Kuzeydoğu Türkiye'de ayının besininin %85'ten fazlası bitki.",
+  "hata": 0,
+  "sure": 6.0,
+  "uygun": true
+ },
+ "009": {
+  "yazi": "Peki bitki yiyen bu dev, kovana neden yürüyor?",
+  "duyulan": "Peki, bitki yiyen bu dev, kovana neden yürüyor?",
+  "hata": 0,
+  "sure": 4.4,
+  "uygun": true
+ },
+ "010": {
+  "yazi": "Sonunda kaçıp kaçmama sorusunun cevabını da vereceğiz.",
+  "duyulan": "Sonunda kaçıp kaçmama sorusunun cevabını da vereceğiz.",
+  "hata": 0,
+  "sure": 3.25,
+  "uygun": true
+ }
+}

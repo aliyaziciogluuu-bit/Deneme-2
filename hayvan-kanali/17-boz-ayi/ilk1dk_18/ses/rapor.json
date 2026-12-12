@@ -1,0 +1,156 @@
+{
+ "000": {
+  "yazi": "Türkiye'nin en büyük yabani kara memelisi, köyünün kıyısında dolaşıyor olabilir.",
+  "duyulan": "Türkiye'nin en büyük yabani kara memelisi köyünün kıyısında dolaşıyor olabilir.",
+  "hata": 0,
+  "sure": 6.2,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Karşılaşırsan kaçmalı mısın?",
+  "duyulan": "Karşılaşırsan kaçmalı mısın?",
+  "hata": 0,
+  "sure": 1.84,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Erkek boz ayının ortalama ağırlığı yüz elli ile iki yüz elli kilo.",
+  "duyulan": "Erkek boz ayının ortalama ağırlığı 150 ile 250 kilo.",
+  "hata": 0,
+  "sure": 4.76,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Bir derleme, Türkiye'de altı yüz kiloya varan erkeklerden söz edildiğini yazıyor.",
+  "duyulan": "Bir derleme, Türkiye'de 600 kiloya varan erkeklerden söz edildiğini yazıyor.",
+  "hata": 0,
+  "sure": 5.04,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Bir Türk derlemesi, ayının at kadar hızlı koşabildiğini de yazıyor.",
+  "duyulan": "Bir Türk derlemesi ayının at kadar hızlı koşabildiğini de yazıyor.",
+  "hata": 0,
+  "sure": 4.08,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Bu yarışı baştan kazanmak kolay görünmüyor.",
+  "duyulan": "Bu yarışı baştan kazanmak kolay görünmüyor.",
+  "hata": 0,
+  "sure": 2.48,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Ayının köye inmek için üç yolu var.",
+  "duyulan": "Ayının köye inmek için üç yolu var.",
+  "hata": 0,
+  "sure": 2.68,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Kovan, bahçe ve yayla sofrası.",
+  "duyulan": "Kovan, bahçe ve yayla sofrası.",
+  "hata": 0,
+  "sure": 2.84,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Üstelik Kuzeydoğu Türkiye'de ayının besininin yüzde seksen beşten fazlası bitki.",
+  "duyulan": "Üstelik Kuzeydoğu Türkiye'de ayının desininin %85'ten fazlası bitki.",
+  "hata": 1,
+  "sure": 5.56,
+  "uygun": true
+ },
+ "009": {
+  "yazi": "Peki bitki yiyen bu dev, kovana neden yürüyor?",
+  "duyulan": "Peki bitki yiyen bu dev, kovana neden yürüyor?",
+  "hata": 0,
+  "sure": 3.36,
+  "uygun": true
+ },
+ "010": {
+  "yazi": "Sonunda kaçıp kaçmama sorusunun cevabını da vereceğiz.",
+  "duyulan": "sonunda kaçıp kaçmama sorusunun cevabını da vereceğiz.",
+  "hata": 0,
+  "sure": 3.5,
+  "uygun": true
+ },
+ "011": {
+  "yazi": "Düşün: dağ köyünde bir arıcı, kovanlarının başında.",
+  "duyulan": "Düşün, dağ köyünde bir arıcı, kovanlarının başında.",
+  "hata": 0,
+  "sure": 3.88,
+  "uygun": true
+ },
+ "012": {
+  "yazi": "Akşam inmiş, her yer sessiz.",
+  "duyulan": "Akşam inmiş. Her yer sessiz.",
+  "hata": 0,
+  "sure": 2.66,
+  "uygun": true
+ },
+ "013": {
+  "yazi": "Ayı kovandan ne istiyor?",
+  "duyulan": "Ayı kovandan ne istiyor?",
+  "hata": 0,
+  "sure": 1.48,
+  "uygun": true
+ },
+ "014": {
+  "yazi": "Kovanlarda petek ve bal var.",
+  "duyulan": "Kovanlarda petek ve bal var.",
+  "hata": 0,
+  "sure": 1.94,
+  "uygun": true
+ },
+ "015": {
+  "yazi": "Ayı balı çok seviyor.",
+  "duyulan": "Ayı balı çok seviyor.",
+  "hata": 0,
+  "sure": 1.63,
+  "uygun": true
+ },
+ "016": {
+  "yazi": "Bir başka kaynağa göre ayı, kovandaki larvaları da yiyebiliyor.",
+  "duyulan": "bir başka kaynağa göre ayı, kovandaki larvaları da yiyebiliyor.",
+  "hata": 0,
+  "sure": 4.16,
+  "uygun": true
+ },
+ "017": {
+  "yazi": "Ayı kovana rastgele mi geliyor?",
+  "duyulan": "Ayı kovana rastgele mi geliyor?",
+  "hata": 0,
+  "sure": 1.64,
+  "uygun": true
+ },
+ "018": {
+  "yazi": "Derlemeye göre baskınlar iki mevsimde yoğunlaşıyor.",
+  "duyulan": "Derlemeye göre baskınlar iki mevsimde yoğunlaşıyor.",
+  "hata": 0,
+  "sure": 3.52,
+  "uygun": true
+ },
+ "019": {
+  "yazi": "İlkbaharda ayı kış uykusundan aç çıkıyor.",
+  "duyulan": "İlkbaharda ayı kış uykusundan aç çıkıyor.",
+  "hata": 0,
+  "sure": 3.22,
+  "uygun": true
+ },
+ "020": {
+  "yazi": "Sonbaharda kış için enerji depoluyor.",
+  "duyulan": "Sonbaharda kış için enerji depoluyor.",
+  "hata": 0,
+  "sure": 2.56,
+  "uygun": true
+ },
+ "021": {
+  "yazi": "Kovan, ayı için bir enerji deposu.",
+  "duyulan": "Kovan, ayı için bir enerji deposu.",
+  "hata": 0,
+  "sure": 2.75,
+  "uygun": true
+ }
+}
