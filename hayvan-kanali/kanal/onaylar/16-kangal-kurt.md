@@ -126,3 +126,5 @@
 - Kalite kontrol tur 5 (117 cümle): **ONAY** (ses 8, görsel 8, teknik 9). Notlar: Namibya 6 görselden 11 çekim; foto_p31/foto_p0 tekrar; p18'de yüz kesik (tur 6'da düzeltildi); 1:24 ve 3:54'te iki cümle −19 LUFS.
 - 12.12.2026 10:51 metin editörü tur 6 (112 cümle): **ONAY** (kanca 8, anlatım 8, başlık 8). Koşul: yeni yukleme.txt bölüm saatleri altyazıyla ±2 sn eşleşsin, Çita Koruma Vakfı kaynakta olsun. 9 için: N8 sorusu 0:15'e; N107 "Başa dönelim" dolgusu; bölümlere Namibya ve Yamanlar.
 - 12.12.2026 11:07 son kontrol (112 cümle, 7:05): **15/15 GEÇTİ**. Editör koşulu kontrol edildi: 11 bölüm saati altyazıyla ±1 sn içinde; Cheetah Conservation Fund kaynağı yukleme.txt'de var. Kapak B göz kontrolü temiz.
+- 12.12.2026 11:08 yönetici: **ÖNERİ: ONAY**. Puan 80,5 (tur 7 kaydı). Takvim önerisi 14 Ara Pzt 18:00 (kapanış değişmez; 3D seri Shorts 21:00'e alınmalı). Riskler: 0:20 abone çağrısı, 4:13 "Köpek işe yarıyor mu?" bölümü, Shorts köprüsü yok. Sun: G2, G5, Y1.
+- 12.12.2026 11:10 teslim.py: 6 dosya kopyalandı ve doğrulandı. drive_parca: 81 dosya (video 74 parça). Drive'a yükleniyor (yeni alt klasör; 08:56 klasörü eski sürüm).
