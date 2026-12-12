@@ -560,11 +560,11 @@
   "tek_basina": true
  },
  "074": {
-  "yazi": "Çita ağıla yaklaşırsa, çiftçi ne yapar?",
-  "duyulan": "Çita ağla yaklaşırsa çiftçi ne yapar?",
-  "hata": 1,
-  "sure": 2.89,
-  "uygun": false,
+  "yazi": "Çita sürüye yaklaşırsa, çiftçi ne yapar?",
+  "duyulan": "Çita sürüye yaklaşırsa çiftçi ne yapar?",
+  "hata": 0,
+  "sure": 2.84,
+  "uygun": true,
   "tek_basina": true
  },
  "075": {
@@ -761,59 +761,67 @@
  },
  "100": {
   "yazi": "Sonra İzmir'deki Yamanlar Önemli Doğa Alanı'nda fotokapan çalışması yapıldı.",
-  "duyulan": "",
-  "hata": 9,
-  "sure": 3.3,
-  "uygun": false
+  "duyulan": "Sonra İzmir'deki yamanlar önemli doğa alanında foto kapan çalışması yapıldı.",
+  "hata": 0,
+  "sure": 4.98,
+  "uygun": true,
+  "tek_basina": true
  },
  "101": {
   "yazi": "Düşün: dağın içinde ağaca bağlı, sessiz bir kamera bekliyor.",
-  "duyulan": "",
-  "hata": 9,
-  "sure": 3.3,
-  "uygun": false
+  "duyulan": "Düşün, dağın içinde ağaca bağlı, sessiz bir kamera bekliyor.",
+  "hata": 0,
+  "sure": 4.48,
+  "uygun": true,
+  "tek_basina": true
  },
  "102": {
   "yazi": "Kameranın önünden bir kurt geçiyor.",
-  "duyulan": "",
-  "hata": 9,
-  "sure": 3.3,
-  "uygun": false
+  "duyulan": "Kameranın önünden bir kurt geçiyor.",
+  "hata": 0,
+  "sure": 1.92,
+  "uygun": true,
+  "tek_basina": true
  },
  "103": {
   "yazi": "Toplam iki ayrı kurt kaydedildi.",
-  "duyulan": "",
-  "hata": 9,
-  "sure": 3.3,
-  "uygun": false
+  "duyulan": "Toplam iki ayrı kurt kaydedildi.",
+  "hata": 0,
+  "sure": 2.01,
+  "uygun": true,
+  "tek_basina": true
  },
  "104": {
   "yazi": "Makaleye göre batı Anadolu kurtlarının genetik bilgisi yok.",
-  "duyulan": "",
-  "hata": 9,
-  "sure": 3.3,
-  "uygun": false
+  "duyulan": "Makaleye göre Batı Anadolu kurtlarının genetik bilgisi yok.",
+  "hata": 0,
+  "sure": 3.61,
+  "uygun": true,
+  "tek_basina": true
  },
  "105": {
   "yazi": "Araştırmacılara göre bu iki kurt, batıya geri dönüşte çok önemli olabilir.",
-  "duyulan": "",
-  "hata": 9,
-  "sure": 3.3,
-  "uygun": false
+  "duyulan": "Araştırmacılara göre bu iki kurt, batıya geri dönüşte çok önemli olabilir.",
+  "hata": 0,
+  "sure": 4.6,
+  "uygun": true,
+  "tek_basina": true
  },
  "106": {
   "yazi": "Ama iki kurt küçük bir sayı; makale kapsamlı çalışma öneriyor.",
-  "duyulan": "",
-  "hata": 9,
-  "sure": 3.3,
-  "uygun": false
+  "duyulan": "Ama iki kurt küçük bir sayı. Makale kapsamlı çalışma öneriyor.",
+  "hata": 0,
+  "sure": 4.1,
+  "uygun": true,
+  "tek_basina": true
  },
  "107": {
   "yazi": "Kurt batıya dönerse, kangalın nöbeti yeniden daha önemli olur mu?",
-  "duyulan": "",
-  "hata": 9,
-  "sure": 3.3,
-  "uygun": false
+  "duyulan": "Kurt batıya dönerse Kangal'ın nöbeti yeniden daha önemli olur mu?",
+  "hata": 0,
+  "sure": 4.6,
+  "uygun": true,
+  "tek_basina": true
  },
  "108": {
   "yazi": "Çözüm belki de kurdu yok etmek değil; çobanı da kurdu da hesaba katmak.",
