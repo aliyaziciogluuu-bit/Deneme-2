@@ -58,3 +58,6 @@
 
 ## 12.12.2026 22:50 – Senarist tur 4: ABD gerçek olaylı açılış
 - Olay: Glacier MP, Highline Trail, 19 Eyl 2024 (NPS bildirisi). Giriş 14 cümle, VII bölümüne 3 sonuç cümlesi. Alıntılar patron grep ile doğruladı. grafik_isaretleri ve karşılaştırma kartı cümle numaraları kaydırıldı. metin_kontrol 0/0. Sıradaki: bilgi kontrolü (yalnız değişen cümleler).
+
+## 12.12.2026 22:36 – Kapak P2 (Paleoz birebir) seçildi
+- Kanal sahibi: "Tekrar söylüyorum aynı Paleozdaki gibi yap". Kırmızı gözlü gravür ayı (nano-banana-pro 2K ≈0,15 $) → kapak_P2.jpg = kapak.jpg. Kan yok. A test seçeneği.

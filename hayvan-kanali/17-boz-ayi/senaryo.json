@@ -1251,10 +1251,11 @@
   "A": "kapak_A.jpg (koşan ayı, KAÇMALI MISIN?, SEN oku)",
   "B": "kapak_B.jpg (KAÇ MI, DUR MU?)",
   "C": "kapak_C.jpg (ayakta ayı, KAÇMALI MISIN?)",
-  "not": "Kan/temas yok. Kapak vaadi: ayıyla karşılaşma anı (video 0:00–0:20 ve 'kaçmalı mısın' bölümü). YZ kullanımı 'değiştirilmiş içerik' bildirimiyle.",
-  "secilen": "A (kanal sahibi 12.12.2026) → kapak.jpg; yazı KAÇMALI MISIN? + SEN oku; 12.12.2026 22:18 'BİR AVLU BELGESELİ' seri imzası sol alta eklendi (Paleoz dersi, kanal sahibi onayı) → kapak_A_imza.jpg = kapak.jpg",
+  "not": "Kan/temas yok. Kapak vaadi: ayıyla karşılaşma anı (video 0:00–0:20 ve 'kaçmalı mısın' bölümü). YZ kullanımı 'değiştirilmiş içerik' bildirimiyle. P2'de kırmızı göz ve dişler var (Paleoz tarzı, kanal sahibi kararı); kan/temas yok.",
+  "secilen": "P2 (kanal sahibi 12.12.2026 22:30: 'aynı Paleozdaki gibi yap') → kapak.jpg. A (kapak_A_imza.jpg) Test ve karşılaştır seçeneği olarak duruyor.",
   "P": "kapak_P.jpg (Paleoz tarzı gravür ayı, beyaz KAÇMALI + kırmızı MISIN? + BİR AVLU BELGESELİ; 12.12.2026 22:33)",
-  "test": "YouTube Test ve karşılaştır: A (kapak.jpg) – P (kapak_P.jpg)"
+  "test": "İsteğe bağlı: YouTube Test ve karşılaştır P2 – A",
+  "P2": "kapak_P2.jpg (Paleoz birebir: gravür ayı, kırmızı göz, beyaz KAÇMALI + kırmızı MISIN? + BİR AVLU BELGESELİ)"
  },
  "grafik_isaretleri_v2": "Bölüm kartları gr2_bolum_i…vii her bölümün ilk cümlesinde (≈2 sn, Paleoz dersi); karşılaştırma kartları gr2_ayakta_ayi (cümle 43) ve gr2_cekingen (cümle 155). Hepsi grafikler2.json. 12.12.2026 22:30 | 12.12.2026 22:48: giriş 14 cümle oldu; karşılaştırma kartı cümleleri grafikler2.json 'cumle' alanında güncel.",
  "giris_eski": [

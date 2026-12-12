@@ -136,3 +136,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 12.12.2026 21:28 · 17-boz-ayi kapak görseli nano-banana-pro ×2 ≈0,30 $
 
 - 12.12.2026 22:33 · 17-boz-ayi · Paleoz tarzı gravür kapak görseli (nano-banana-pro 2K) · ≈0,15 $
+- 12.12.2026 22:36 · 17-boz-ayi · Paleoz birebir gravür kapak görseli P2 · ≈0,15 $

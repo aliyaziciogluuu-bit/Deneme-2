@@ -455,3 +455,5 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - 12.12.2026 21:33 (17-boz-ayi) Kanal sahibi "rakip gibi yap" dediğinde video, kapak, kart, müzik, kapanış dahil HER parçayı rakiple karşılaştır; kanal sahibinin tek tek söylemesini bekleme (kapak ve kartları kendisi istemek zorunda kaldı). Liste: 17-boz-ayi/faunablink_birebir.md.
 
 - 12.12.2026 22:27 – "Gerçek olay" gibi kaynak gerektiren işi vermeden önce izinli ağ listesinin işi karşılayıp karşılamadığına bak (17-boz-ayi: haber siteleri, mdpi, bioone kapalı; senarist 2 tur boşuna aradı).
+
+- 12.12.2026 22:36 – Kanal sahibi "aynı yap" dediğinde rakibin tarzını kendi yorumumla yumuşatma; önce birebirini yap, farkı (risk) tek cümleyle söyle (17-boz-ayi kapak: gravür ama kırmızı gözsüz P reddedildi, P2 birebir).
