@@ -254,3 +254,11 @@ Doğruluk: başlık "Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın?"; cüm
 Açılamayanlar: PMC4079694 (reCAPTCHA sayfası döndü) ve bearbiology.org (ağ kısıtı) açılamadı; 172–173 (gecikmiş yerleşme) çekinceli kaldı.
 
 Hâlâ KISMEN: 9, 17, 93, 105, 106, 109, 167, 174, 175.
+
+## Tur 3 – patron düzeltmeleri (12.12.2026 21:18, bilgi kontrolü tur 2 önerileri)
+- "Bir başka kaynağa göre ayı, kovandaki larvaları da yiyebiliyor." → vikipedi_en_brown_bear.txt "grubs and pupae" (KISMEN, çekinceli)
+- "Çığlık ve ani hareket…" (uzun + Shorts s1) → nps_ayi_guvenligi.txt "A scream or sudden movement may trigger an attack."
+- "…en önemli şeylerden bazıları…" → nps_ayi_guvenligi.txt "some of the most important things you can do."
+- YENİ "Ayı gittiğinden emin olana kadar hemen kalkmamayı, birkaç dakika beklemeyi de yazıyor." → nps_ayi_saldirilari.txt "Do not get up right away because the bear may still be in the area. Wait several minutes until you are sure that the bear is gone." (TAMAM)
+- "…embriyo tutunmayabiliyor, deniyor." (mutlaklık kaldırıldı, KISMEN)
+- Öneri 4 (gecikmiş yerleşmeyi Erkan'a taşı) UYGULANMADI: önerilen alıntı kaynaklar/erkan2018_dergipark.txt içinde bulunamadı; cümle "Başka bir kaynakta" çekincesiyle kaldı.

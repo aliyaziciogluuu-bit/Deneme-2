@@ -447,3 +447,5 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - ses 9 için: rakamlı cümleler seslendirmeden önce yazıyla ("altmış ile yetmiş") yazılır.
 - 12.12.2026 09:50 (16-kangal-kurt tur 4, tekrarlanan kusur): kısaltınca çekinceler düşüyor ("bazen", "çoğu", "yaşayan", "tuzak ve zehrin tersine", "geleneksel olarak"). KURAL: kısaltma turundan sonra eski ve yeni cümle yan yana konur, düşen niteleyici tek kelimeyle geri eklenir ("muhtemelen", "belki de", "bazen"); bu tarama yapılmadan bilgi onayına gönderilmez. Kanal sahibinin kısa cümle/öğütsüz kuralı çekinceyi kaldırmaz, kısaltır.
 - 12.12.2026 17:47 Scratchpad'e yazılan betiklere benzersiz ad ver (ör. shorts_yaz_<video>.py): Shorts uzmanı başka ajanın yaz.py'sini çalıştırıp z6'nın 3 json'unu ezdi (git checkout ile geri alındı). Uzun video çıkınca Shorts köprüsü aynı gün hazır olmalı (kangal 43 dk 2 görüntüleme).
+
+- 12.12.2026 21:18 (17-boz-ayi) Çeviride kuvvet/kapsam sözcüğünü kaynaktakiyle birebir karşılaştır: "some of" → "bazıları", "scream" → "çığlık" (bağırmak değil), "may" → "-abilir" ("hiç" değil). Denetçinin önerdiği alıntıyı da kaynak dosyasında grep ile bul; bulunmayanı uygulama.

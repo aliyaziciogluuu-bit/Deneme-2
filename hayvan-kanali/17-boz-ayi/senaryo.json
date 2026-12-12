@@ -386,7 +386,7 @@
           "goruntu": "honey dripping honeycomb"
         },
         {
-          "yazi": "Kovandaki larvaları da yiyebiliyor.",
+          "yazi": "Bir başka kaynağa göre ayı, kovandaki larvaları da yiyebiliyor.",
           "goruntu": "bee larvae honeycomb frame"
         },
         {
@@ -567,7 +567,7 @@
           "goruntu": "man talking mountain trail"
         },
         {
-          "yazi": "Bağırmak ve ani hareket saldırıyı tetikleyebilir, diyor rehber.",
+          "yazi": "Çığlık ve ani hareket saldırıyı tetikleyebilir, diyor rehber.",
           "goruntu": "forest trail quiet"
         },
         {
@@ -587,7 +587,7 @@
           "goruntu": "grafik: harita kartı, Amerika ve Türkiye işaretli"
         },
         {
-          "yazi": "Rehbere göre en önemli şeyler: uzak durmak ve ayıyı şaşırtmamak.",
+          "yazi": "Rehbere göre en önemli şeylerden bazıları: uzak durmak ve ayıyı şaşırtmamak.",
           "goruntu": "brown bear forest edge distance"
         },
         {
@@ -1031,7 +1031,7 @@
           "goruntu": "brown bear spring meadow flowers"
         },
         {
-          "yazi": "Şimdi kışın en şaşırtıcı sırrı geliyor.",
+          "yazi": "Şimdi kışın şaşırtıcı bir ayrıntısı geliyor.",
           "goruntu": "snow forest winter dark"
         },
         {
@@ -1043,7 +1043,7 @@
           "goruntu": "grafik: altı aylık gecikme çubuğu"
         },
         {
-          "yazi": "Anne yeterince kilo almadıysa embriyo hiç tutunmuyor, deniyor.",
+          "yazi": "Anne yeterince kilo almadıysa embriyo tutunmayabiliyor, deniyor.",
           "goruntu": "brown bear feeding autumn"
         },
         {
@@ -1152,6 +1152,10 @@
           "goruntu": "grafik: aynı kart, üçüncü kural"
         },
         {
+          "yazi": "Ayı gittiğinden emin olana kadar hemen kalkmamayı, birkaç dakika beklemeyi de yazıyor.",
+          "goruntu": "grafik: aynı kart, dördüncü kural"
+        },
+        {
           "yazi": "Amerika'daki kara ayıda tam tersi: karşı koymak.",
           "goruntu": "grafik: aynı kart, KARA AYI"
         },
@@ -1168,7 +1172,7 @@
           "goruntu": "grafik: kaynak kartı"
         },
         {
-          "yazi": "Yerel durum için kapı: bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğü.",
+          "yazi": "Yerel durum için adres: bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğü.",
           "goruntu": "mountain forest sunrise"
         },
         {
