@@ -124,4 +124,9 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 - Denetim: bilgi, görsel, metin, kalite ve güvenlik hepsi ONAY. Ayrıntı: kanal/onaylar/em7-su-borusu-donunca.md.
 - Yükleme alanları: yukleme.txt (başlık, açıklama, etiketler, sabit yorum, ayarlar).
 - Yayın: Çarşamba 23 Ara 19:10 — kanal sahibi ONAYLADI (12 Ara). Henüz yüklenmedi; bilgisayardaki oturum planlı yükler. Sentetik: Evet; çocuklara özel değil; "Şimdi yayınla" yok; sabit yorum yukleme.txt içinde.
+
+## em8 petek tıkırdar Shorts — BAŞLADI (12 Ara, kanal sahibi "Evet petek tıkırdar videosuna başla")
+- Klasör: videolar/em8-petek-neden-tikirdar/. İskelet c (mit–gerçek: "tıkırdıyorsa bozuk mu?"), em7 b iskeletinden farklı.
+- Adım 1: kaynak arşivcisi çalışıyor (genleşme, askıya sürtünme, havadan ve su koçundan ayırt etme).
+- Model: emU2 petek (kombi_sahne.py) + boru_sahne.py. Maliyet: yalnız seslendirme ≈0,1 $.
 - Sıradaki: petek Shorts'ları (aynı modellerden).
