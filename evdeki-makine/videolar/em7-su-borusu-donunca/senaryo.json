@@ -1,0 +1,151 @@
+{
+ "dikey": true,
+ "altyazi_stili": "zack",
+ "altyazi_y": 0.74,
+ "glitch": false,
+ "muzik": "lyria_merak",
+ "muzik_db": -12,
+ "ses_adi": "Puck",
+ "seri": "evdekimakine",
+ "imza": "⚙️ EVDEKİ MAKİNE\nEvindeki aletin içini gör: nasıl çalışır, neden bozulur, nasıl tasarruf edilir. Yeni makineleri kaçırmamak için abone ol.",
+ "beyan": "Kesit görselleri 3D olarak hazırlanmıştır; seslendirme yapay zekâ ile yapılmıştır. Çizimler ölçekli değildir, parçalar okunurluk için büyük gösterilmiştir.",
+ "tur": "kisa",
+ "uslup": "Curious, warm young male narrator, native Istanbul Turkish, revealing a surprising little secret to a friend, quick natural pace (about 2.6 words per second), a tiny suspense pause before the reveal in the first two lines, confident and friendly, not shouting.",
+ "bitis_sn": 0.6,
+ "atempo": 1.1,
+ "iskelet": "b — neden bozulur (em6: d karşılaştırma, em5: a süreç). Tezat açılış: çoğu sıvı donunca küçülür, su büyür → buz daha çok yer kaplar → kapalı boruda yer yok → büyük basınç → boru çatlar → en çok nerede donar → belirti + tesisatçı → soru.",
+ "baslik": "Su Borusu Donunca Neden Patlar? 🥶",
+ "kanca": [
+  "DONAN SU",
+  "BÜYÜR MÜ?"
+ ],
+ "ilk_kare": "Blender s1_yazisiz: dikey bakır boru kesiti, üstte buz tıkacı, alttaki su bölümünde çatlaktan fışkıran su (sonuç ilk karede); son kare aynı kadraja döner (döngü).",
+ "kapsam": "Suyun donarken genleşmesi (çoğu sıvının tersine), buzun borudaki basıncı, borunun çatlaması, en sık donan borular, belirti. Rakam YOK. Patlama YERİ iddiası YOK (doğrulanamadı). Çözme/boşaltma/tamir tarifi YOK.",
+ "aciklama": "Su borusu donunca neden patlar? Çoğu sıvı donunca küçülür; su donarken büyür ve kapalı borunun içinde yer bulamaz. 🥶\nÖnceki makine: Kombinin borusundan neden su akıyor? 💧\n\nBuz, donduğu sudan daha fazla yer kaplar. Genleşen su boruya çok büyük bir basınç yapar; metal ya da plastik boru çatlayabilir. En sık dışarıdaki borular, bodrum, tavan arası ve garaj gibi ısıtılmayan yerlerdeki borular ve yalıtımsız dış duvar boyunca giden borular donar.\n\nMusluktan çok az su geliyorsa boru donmuş olabilir. Boruyu kendin çözmeye, sökmeye çalışma; bir tesisatçıya haber ver.\n\nSıradaki hangi aletin içini kesitle gösterelim? Yorumlara yaz 👇",
+ "sabit_yorum": "Senin evinde dış duvardan geçen boru var mı? 👇",
+ "etiketler": [
+  "su borusu donunca neden patlar",
+  "boru donması",
+  "donan boru",
+  "su donunca genleşir",
+  "kışın su borusu",
+  "boru patlaması",
+  "evdeki makine",
+  "nasıl çalışır"
+ ],
+ "kaynak_klasoru": "kaynaklar",
+ "kaynaklar": [
+  "American Red Cross, \"Preventing & Thawing Frozen Pipes\": https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/winter-storm/frozen-pipes.html",
+  "Wikipedia, \"Ice\": https://en.wikipedia.org/wiki/Ice",
+  "Wikipedia, \"Frost heaving\": https://en.wikipedia.org/wiki/Frost_heaving",
+  "Wikipedia, \"Pipe insulation\": https://en.wikipedia.org/wiki/Pipe_insulation",
+  "Wikipedia, \"Antifreeze\": https://en.wikipedia.org/wiki/Antifreeze",
+  "Vikipedi, \"Su\": https://tr.wikipedia.org/wiki/Su",
+  "Vikipedi, \"Buz\": https://tr.wikipedia.org/wiki/Buz"
+ ],
+ "sahneler": [
+  {
+   "ad": "Kanca",
+   "cumleler": [
+    {
+     "yazi": "Çoğu sıvı donunca küçülür, su tam tersine büyür.",
+     "dayanak": "'Ice is unusual among compounds because it increases in molar volume from its liquid state, water. Most compounds decrease in volume when changing phase from liquid to solid.' (wp_frost_heaving_tam); A2",
+     "sahne": "s1_yazisiz → s1: çatlak boru, buz, fışkıran su",
+     "sfx": [
+      {
+       "ad": "freesound/whoosh_vurus.mp3",
+       "t": 0.0,
+       "db": -15,
+       "sure": 0.7
+      }
+     ]
+    },
+    {
+     "yazi": "Buz, donduğu sudan daha fazla yer kaplar.",
+     "dayanak": "A7 'Donduğunda ise hacmi sıvı hâle göre daha fazladır.'; A2 'When water freezes, it increases in volume'",
+     "sahne": "s2 klibi: buz yukarıdan aşağı büyür"
+    }
+   ]
+  },
+  {
+   "ad": "Neden",
+   "cumleler": [
+    {
+     "yazi": "Kapalı bir boruda bu fazlalığa yer yoktur.",
+     "dayanak": "B4 'prevent a rigid enclosure from bursting due to expansion when water freezes'; B1 'it has nowhere to go but out'",
+     "sahne": "s2 sonu / s3 geniş",
+     "sfx": [
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 0.3,
+       "db": -15,
+       "sure": 0.5
+      }
+     ]
+    },
+    {
+     "yazi": "Genleşen su, boruya çok büyük bir basınç yapar.",
+     "dayanak": "F1 'This expansion puts tremendous pressure on whatever is containing it'; A4",
+     "sahne": "s3 klibi: basınç okları büyür"
+    },
+    {
+     "yazi": "Metal ya da plastik fark etmez, boru çatlayabilir.",
+     "dayanak": "F1 'including metal or plastic pipes. No matter the strength of a container, expanding water can cause pipes to break.'",
+     "sahne": "s4 klibi: çatlak açılır, su fışkırır",
+     "sfx": [
+      {
+       "ad": "freesound/hata.mp3",
+       "t": 0.6,
+       "db": -14,
+       "sure": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Nerede ve dikkat",
+   "cumleler": [
+    {
+     "yazi": "En çok dışarıdaki ve ısıtılmayan yerlerdeki borular donar.",
+     "dayanak": "F2, F3, F4 (Red Cross: 'Pipes that freeze most frequently are'); C1",
+     "sahne": "s5: dış duvar, kar",
+     "sfx": [
+      {
+       "ad": "freesound/klik.mp3",
+       "t": 0.4,
+       "db": -14,
+       "sure": 0.3
+      }
+     ]
+    },
+    {
+     "yazi": "Musluktan çok az su geliyorsa boru donmuş olabilir. Çözme işini tesisatçıya bırak.",
+     "dayanak": "F9 'If you turn on a faucet and only a trickle comes out, suspect a frozen pipe.'; kanal kuralı: tesisatta kendin-tamir tarifi yok",
+     "sahne": "s6: musluk, az su; eriyen buz",
+     "sfx": [
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 0.5,
+       "db": -15,
+       "sure": 0.5
+      }
+     ]
+    },
+    {
+     "yazi": "Senin evinde dış duvardan geçen boru var mı?",
+     "dayanak": "kapanış sorusu = sabit yorum",
+     "sahne": "s1'e dönüş (döngü)",
+     "sfx": [
+      {
+       "ad": "freesound/klik.mp3",
+       "t": 1.0,
+       "db": -14,
+       "sure": 0.3
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
