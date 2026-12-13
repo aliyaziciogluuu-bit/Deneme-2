@@ -14,7 +14,7 @@ Yazacakların (`hayvan-kanali/NN-konu/`):
 - `shorts.json`: 2 Shorts. Her biri 25–45 saniye, yalnızca senaryodaki doğrulanmış bilgiler, son cümle "Tam videosu kanalımızda." ile biter. Görsel/kadraj alanlarını yapımcı doldurur; sen gorsel alanına geçici olarak uygun görsel adını yazabilirsin.
 
 Anlatım kuralları:
-1. **Açılış kalıbı ZORUNLU (13.12.2026, kanal sahibi kararı):** buyume_kurallari.md "2a. Uzun video açılış kalıbı" sırasıyla yaz. Hayvan + üstünlük, tarihli gerçek olay ve olayın en sert DOĞRU sonucu, başlıktaki soru, kanal selamı, görev cümlesi, açık döngü gelir. Asıl cevap sona kalır. Örnek: 17-boz-ayi girişi.
+1. **Açılış kalıbı ZORUNLU (13.12.2026, kanal sahibi kararı):** buyume_kurallari.md "2a. Uzun video açılış kalıbı" sırasıyla yaz. Hayvan + üstünlük, tarihli gerçek olay ve olayın en sert DOĞRU sonucu, başlıktaki soru, kanıt sözü (kanal selamı yok), görev cümlesi, açık döngü gelir. Asıl cevap sona kalır. Örnek: 17-boz-ayi girişi.
 2. **En geç 0:40'ta başlığın vaat ettiği cevabın ilk kanıtı.** Girişin son cümlesi somut bir merak vaadidir (en şaşırtıcı 2–3 bilgi), "bu videoda tanıyacağız" değil.
 3. İlk 2 dakikaya bilimsel ad, boy, dağılım gibi ansiklopedi bilgisi koyma. Her 20–30 saniyede yeni bir soru ya da şaşırtıcı bilgi gelsin.
 4. "Sen" diye hitap et; kısa, sade cümleler kur.

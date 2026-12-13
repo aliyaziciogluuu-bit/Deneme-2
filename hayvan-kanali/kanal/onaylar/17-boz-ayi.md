@@ -145,3 +145,16 @@
   - Bu 4 cümle ses_yama ile yeniden okunuyor. Önceki kurulum durduruldu, video yeniden kuruluyor.
 - Tıklama oranı: F kapağındaki "SAKIN KAÇMA!" başlıktaki sorunun cevabını veriyor. Kangal kalıbında üçüncü seçenek K2 eklendi: "KAÇARSAN NE OLUR?" + "Ağaca çıkmak kurtarır mı?". Test ve karşılaştır: P3 – F – K2.
 - İlk 30 sn: konuşma 0,7. saniyede başlıyor, ilk karede ayı yüzü var, rakamlar sayarak çıkıyor, 17. saniyede tarihli olay geliyor. Değişiklik gerekmedi.
+
+## 13.12.2026 22:26 – Kanal sahibi: "sürekli video içerikleri aynı olsun", "açılış kuvvetli mi, hoş geldin rakiplerde var mı?"
+- Kanal selamı ("Avludaki Komşular'a hoş geldin") açılıştan çıkarıldı. FAUNABLINK ilk 2 dakikada kanal adını hiç söylemiyor. Kural 2a/5 de güncellendi.
+- Görüntü–anlatım denetimi yapıldı (154 cümle). Uyuşmayan sahneler:
+  - koşucular (117–120)
+  - kovan ve arıcı (11–22)
+  - çit (19–20)
+  - bekçi köpeği (21)
+  - mısır tarlası (45–46)
+  - bahçe ve çiftçi (37–42)
+  - yayla sofrası (60–65)
+  - Karadeniz ormanı (6, 41, 52)
+- Bu sahneler için Pexels'ten yeni görüntü aranıyor. Kurulum durduruldu, eski izleme kopyası silindi (kanal sahibinde var).

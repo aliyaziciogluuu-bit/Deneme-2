@@ -46,7 +46,7 @@ Her uzun video şu sırayla açılır:
 2. **Tarihli gerçek olay ve en sert doğru ayrıntı:** Ay, yıl, yer ve geçmiş zaman kullanılır. Olayın çarpıcı SONUCU hemen söylenir ("Ayı onu dizinin altından ısırdı."). Bu cevap değil kancadır. Ayrıntı kaynak sayfasında birebir yazılı olmalıdır. Abartı yasak, en sert doğru ayrıntı serbest.
 3. **Başlıktaki soru:** "O anda çoğumuzun aklından aynı soru geçer: …?"
 4. **Bize bağla:** "Bu hayvan yalnız orada yaşamıyor; … senin köyünün kıyısında da."
-5. **Kanal selamı + kanıt sözü:** "Avludaki Komşular'a hoş geldin. Bugün korku hikâyelerini bir kenara bırakıp kayıtlara ve araştırmalara kulak vereceğiz."
+5. **Kanıt sözü (kanal selamı YOK):** "Bugün korku hikâyelerini bir kenara bırakıp kayıtlara ve araştırmalara kulak vereceğiz." 13.12.2026 22:26 kanal sahibi: "Avludaki Komşular'a hoş geldin" kancayı bölüyor. FAUNABLINK ilk 2 dakikada kanal adını hiç söylemiyor. Kanal adı yalnız filigranda ve kapakta.
 6. **Görev cümlesi + ters köşe sorusu:** "X'in üç yolunu izleyeceğiz…" ve "Oysa … Peki neden …?"
 7. **Açık döngü:** "Sonunda da o grubun / o kişinin ne yaptığını göreceğiz." Asıl cevap (ne yapılmalı, olay nasıl bitti) videonun sonuna saklanır. Kapanışta bu olaya dönülür.
 - Girişte sonuç verilir, cevap verilmez. "Kaçma, sprey kullan" gibi asıl cevap girişte YASAKTIR.
