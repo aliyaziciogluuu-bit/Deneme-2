@@ -309,3 +309,5 @@ G = geçiş, soru ya da kimlik cümlesi (bilgi iddiası taşımaz). Durum: TAMAM
 
 
 > 14.12.2026 01:05 patron: arşivci önerileriyle No 3, 12, 107, 110, 119, 141, 153, 255 metni düzeltildi (mevsim söylenmiyor; 'hemen her gün'; 'olabilir'; 'görülmedi'; 'yuvadaki' çıktı; 'bini aşabilen'; hac inancı kaynaktaki nedenle). Alıntılar aynı kaldı.
+
+> 14.12.2026 01:15 patron: bilgi kontrolü 1. tur RET maddeleri uygulandı (No 2, 10, 32, 46–47, 91, 123, 143–145, 175, 187–188, 190, 202, 219, 245–246, 255, 265–266; açıklama notu). Akış için silinen cümleler: eski No 102 (1761 kaydı), 111 (340.000 çelişkisi), 114 (yöntem), 121 (saat yüzdesi). Bu satırdan sonraki numaralar 4'e kadar kaydı; tablo bir sonraki arşiv turunda yeniden numaralanacak.
