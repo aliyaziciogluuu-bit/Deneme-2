@@ -4,7 +4,7 @@ Kullanım:  python metin_kontrol.py 05-baykus        # senaryo.json + shorts.jso
 Çıkış kodu: HATA varsa 1 (seslendirmeye geçilmez), yalnızca UYARI varsa 0.
 
 Denetimler (her biri dersler defterindeki bir olaydan doğdu):
-  HATA  : uzun videoda sözlü abone çağrısı · "ise" kalıbı · seslendirilen metinde rakam · telefon numarası / "Alo" hattı · Shorts son cümlesi
+  HATA  : uzun videoda sözlü abone çağrısı (son cümle hariç) · "ise" kalıbı · seslendirilen metinde rakam · telefon numarası / "Alo" hattı · Shorts son cümlesi
           "Tam videosu kanalımızda." değil · Shorts'ta uzun videodaki risk grubu uyarısı eksik
   UYARI : 18 kelimeden uzun cümle · art arda aynı kelimeyle başlayan cümle (Ama… Ama…) · art arda iki cümlede aynı
           özel ad ya da içerik kelimesi · ilk soru 10 sn'den geç · ilk 90 sn'de ansiklopedi kalıbı (bilimsel ad,
@@ -84,8 +84,11 @@ def uzun_video(klasor, sen):
                     ekle("UYARI", f"uzun {son_soru_i:03d}–{i:03d} ({int(son_soru_t) // 60}:{int(son_soru_t) % 60:02d}–{int(t) // 60}:{int(t) % 60:02d})",
                          f"{t - son_soru_t:.0f} sn boyunca soru yok (ilk 3 dakikada hedef: en çok 40 sn; yarasa, kirpi ve kargada izleyici kaybı riski)")
                 son_soru_t, son_soru_i = t, i
-            if re.search(r"abone|her hafta düzeltiyoruz", c["yazi"], re.I):  # 13 Ara kanal sahibi: "kitle burada gider"; FAUNABLINK birebir: sözlü çağrı yok, yalnız bitiş ekranı
-                ekle("HATA", yer, "uzun videoda sözlü abone/vaat çağrısı yasak; abone yalnız bitiş ekranında")
+            son_cumle = i == sum(len(x["cumleler"]) for x in sen["sahneler"]) - 1
+            if re.search(r"abone|her hafta düzeltiyoruz", c["yazi"], re.I) and not son_cumle:
+                # 13 Ara kanal sahibi: "kitle burada gider" (videonun ortasındaki çağrı). 13 Ara 18:05: rakip transkriptleri
+                # (FAUNABLINK, Paleoz) abone cümlesini yalnız EN SON cümlede söylüyor; kanal sahibi "hiçbir eksik olmasın" → son cümlede serbest
+                ekle("HATA", yer, "uzun videoda sözlü abone/vaat çağrısı yasak; yalnız videonun en son cümlesinde olabilir")
             if t < 90:
                 for d in ANSIKLOPEDI:
                     if re.search(d, c["yazi"]):

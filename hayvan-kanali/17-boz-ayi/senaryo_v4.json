@@ -372,7 +372,7 @@
           ]
         },
         {
-          "yazi": "Aynı tür Türkiye'de de yaşıyor ve belki senin köyünün kıyısında bile dolaşıyor olabilir.",
+          "yazi": "Aynı tür Türkiye'de de yaşıyor; peki belki senin köyünün kıyısında bile dolaşıyor olabilir mi?",
           "kaynak": [
             7,
             8
@@ -387,7 +387,7 @@
           "kaynak": []
         },
         {
-          "yazi": "Ayının köye inen üç yolunu izleyeceğiz: kovan, bahçe ve yayla sofrası; bakalım her biri nerede insanla kesişiyor.",
+          "yazi": "Ayının köye inen üç yolunu izleyeceğiz: kovan, bahçe ve yayla sofrası; her biri nerede insanla kesişiyor?",
           "kaynak": [
             9,
             10
@@ -421,7 +421,7 @@
           ]
         },
         {
-          "yazi": "Ayı kovandan ne istiyor? Cevap basit: kovanlarda petek ve bal var.",
+          "yazi": "Kovanlarda petek ve bal var; peki ayı kovandan tam olarak ne istiyor?",
           "kaynak": [
             16,
             17
@@ -435,7 +435,7 @@
           ]
         },
         {
-          "yazi": "Peki ayı kovana rastgele mi geliyor? Derleme, baskınların iki mevsimde yoğunlaştığını yazıyor.",
+          "yazi": "Erkan ve arkadaşlarının derlemesi baskınların iki mevsimde yoğunlaştığını yazıyor; peki ayı kovana rastgele mi geliyor?",
           "kaynak": [
             20,
             21
@@ -456,7 +456,7 @@
           ]
         },
         {
-          "yazi": "Arıcı kovanını nereye kuracak? Üstelik ayıların yaşam alanı da daralıyor.",
+          "yazi": "Üstelik ayıların yaşam alanı da daralıyor; peki arıcı kovanını nereye kuracak?",
           "kaynak": [
             26,
             27
@@ -484,21 +484,21 @@
           ]
         },
         {
-          "yazi": "Bekçi köpeği ve gürültü de deneniyor ama yetiyor mu? Derleme, karşılaşma ihtimalinin yine de arttığını yazıyor.",
+          "yazi": "Bekçi köpeği ve gürültü de deneniyor, derleme yine de karşılaşma ihtimalinin arttığını yazıyor; peki yetiyor mu?",
           "kaynak": [
             34,
             35
           ]
         },
         {
-          "yazi": "Arıcılar bazen en verimli yerlere kovan koyamıyor; ayı yalnız balı değil, arıcının işini de etkiliyor.",
+          "yazi": "Arıcılar bazen en verimli yerlere kovan koyamıyor; kısacası ayı yalnız balı değil, arıcının işini de etkiliyor.",
           "kaynak": [
             36,
             37
           ]
         },
         {
-          "yazi": "Peki o kovanın başında ayıyla göz göze gelirsen?",
+          "yazi": "Peki o kovanın başında ayıyla göz göze gelirsen? Şimdi bir an durup derin bir nefes alalım.",
           "kaynak": [
             38
           ]
@@ -518,31 +518,36 @@
           ]
         },
         {
-          "yazi": "Ayının görmesi oldukça zayıf; seni tanımak için ayağa kalkabiliyor ve ayakta duran ayı çoğu zaman meraklı.",
+          "yazi": "Ayının görmesi oldukça zayıf; seni tanımak için ayağa kalkabiliyor.",
           "kaynak": [
             41,
-            42,
-            43
+            42
           ]
         },
         {
-          "yazi": "Ayı seni tanıyınca ne yapıyor? Çoğu ayı, insanı duyunca uzaklaşmayı tercih ediyor.",
+          "yazi": "Ayakta duran ayı çoğu zaman meraklı; peki seni tanıyınca ne yapıyor?",
           "kaynak": [
-            44,
-            45
+            43,
+            44
           ]
         },
         {
-          "yazi": "O zaman kaçmak neden sorun olsun? Amerikan Milli Park Servisi'ne göre kaçmak saldırıya yol açabilir.",
+          "yazi": "Çoğu ayı, insanı duyunca uzaklaşmayı tercih ediyor; o zaman kaçmak neden sorun olsun?",
           "kaynak": [
-            46,
-            47
+            45,
+            46
           ]
         },
         {
-          "yazi": "Ayı köpekler gibi kaçanı kovalıyor; demek ki ilk içgüdün tehlikeli olabilir. Peki kaçmak olmazsa elinde ne var?",
+          "yazi": "Amerikan Milli Park Servisi'ne göre kaçmak saldırıya yol açabilir; ayı köpekler gibi kaçanı kovalıyor.",
           "kaynak": [
-            48,
+            47,
+            48
+          ]
+        },
+        {
+          "yazi": "Demek ki ilk içgüdün tehlikeli olabilir. Peki kaçmak olmazsa elinde ne var?",
+          "kaynak": [
             49
           ]
         },
@@ -582,7 +587,7 @@
           ]
         },
         {
-          "yazi": "İnsan ne ayıdan hızlı koşabilir ne de hızlı tırmanabilir; peki geceleri bu ayı nerede?",
+          "yazi": "Kısacası insan ayıdan ne hızlı koşabilir ne hızlı tırmanabilir; peki geceleri ayı nerede? Hadi bir nefes alalım.",
           "kaynak": [
             60
           ]
@@ -595,9 +600,14 @@
       "ad": "III. Gece Hasadı",
       "cumleler": [
         {
-          "yazi": "Gece yarısı, köyün kıyısındaki bir meyve bahçesinde ne oluyor? Artvin'in Şavşat ilçesinde ayılara konum vericili tasma takıldı.",
+          "yazi": "Çünkü cevap gece yarısı, köyün kıyısındaki bir meyve bahçesinde saklı.",
           "kaynak": [
-            61,
+            61
+          ]
+        },
+        {
+          "yazi": "Yüksel ve Ambarlı'nın iki bin yirmi dört çalışmasında Artvin'in Şavşat ilçesinde ayılara konum vericili tasma takıldı.",
+          "kaynak": [
             62
           ]
         },
@@ -636,7 +646,7 @@
           ]
         },
         {
-          "yazi": "Peki ayı bahçede ne arıyor? Kuzeydoğu Türkiye'de ayının besini başta meyve ve tohum.",
+          "yazi": "Ayı bahçede tam olarak ne arıyor? Kuzeydoğu Türkiye'de ayının besini başta meyve ve tohum.",
           "kaynak": [
             72,
             73
@@ -679,7 +689,7 @@
           ]
         },
         {
-          "yazi": "Bir nedeni, somon ve et bulmanın zor olması sayılıyor; peki ülkede kaç ayı var?",
+          "yazi": "Bir nedeni, somon ve et bulmanın zor olması sayılıyor; peki ülkede kaç ayı var? Hadi bir nefes alalım.",
           "kaynak": [
             85,
             86
@@ -736,35 +746,35 @@
           ]
         },
         {
-          "yazi": "Araştırmacılar ayıların kaşındığı ağaçlardan kıl topladı; genetik sonuçlar ayıların yaşam alanı parçaları arasında gezdiğini gösterdi.",
+          "yazi": "Ambarlı ve arkadaşları iki bin on sekizde ayıların kaşındığı ağaçlardan kıl topladı.",
           "kaynak": [
-            98,
-            99
+            98
           ]
         },
         {
-          "yazi": "Yol ve baraj yapımı bu geçitleri tehdit ediyor; hidroelektrik santralleri de yaşam alanını bölebilir.",
+          "yazi": "Genetik sonuçlar ayıların yaşam alanı parçaları arasında gezdiğini gösterdi; yol ve baraj yapımı bu geçitleri tehdit ediyor.",
           "kaynak": [
-            100,
-            101
+            99,
+            100
           ]
         },
         {
-          "yazi": "Zarar veren ayı, insandan da zarar görüyor; öte yandan koruma çalışmaları bir şeyi değiştirdi.",
+          "yazi": "Hidroelektrik santralleri de yaşam alanını bölebilir; zarar veren ayı, insandan da zarar görüyor.",
           "kaynak": [
-            102,
-            103
+            101,
+            102
           ]
         },
         {
-          "yazi": "Orta Anadolu'da ayı sayısının arttığı gözlendi; Akdeniz ve Ege'de de aynı gözlem var.",
+          "yazi": "Koruma çalışmaları bir şeyi değiştirdi: Orta Anadolu'da, Akdeniz'de ve Ege'de ayı sayısının arttığı gözlendi.",
           "kaynak": [
+            103,
             104,
             105
           ]
         },
         {
-          "yazi": "Ayı sana düşündüğünden yakın olabilir. Peki onu sana kim yaklaştırıyor?",
+          "yazi": "Kısacası ayı sana düşündüğünden yakın olabilir. Peki onu sana kim yaklaştırıyor? Hadi bir nefes alalım.",
           "kaynak": [
             106
           ]
@@ -777,7 +787,7 @@
       "ad": "V. Sofra Artığı",
       "cumleler": [
         {
-          "yazi": "Burası yayla: akşam olmuş, ocakta yemek kaynıyor; sofra toplanınca çimenlerde artıklar kalmış.",
+          "yazi": "Cevap bir yaylada gizli: akşam olmuş, ocakta yemek kaynıyor, sofra toplanınca çimenlerde artıklar kalmış.",
           "kaynak": [
             107,
             108
@@ -826,7 +836,7 @@
           ]
         },
         {
-          "yazi": "Cevap üçlü: açlık, koku ve daralan yaşam alanı.",
+          "yazi": "Kısacası cevap üçlü: açlık, koku ve daralan yaşam alanı.",
           "kaynak": [
             121
           ]
@@ -910,7 +920,7 @@
           ]
         },
         {
-          "yazi": "Rehbere göre anne seni yavrusuna tehdit sayarsa saldırı ihtimali çok artıyor. Peki iki iri ayı karşılaşınca ne oluyor?",
+          "yazi": "Rehbere göre anne seni yavrusuna tehdit sayarsa saldırı ihtimali çok artıyor; iki iri ayı karşılaşınca ne oluyor?",
           "kaynak": [
             143
           ]
@@ -923,7 +933,7 @@
       "ad": "VII. Şelale Kavgası",
       "cumleler": [
         {
-          "yazi": "Alaska'da bir şelalenin başındayız; somonlar suyun üstünde sıçrıyor ve iki iri erkek ayı aynı taşa doğru yürüyor.",
+          "yazi": "Cevap Alaska'da, bir şelalenin başında: somonlar suyun üstünde sıçrıyor ve iki iri erkek ayı aynı taşa doğru yürüyor.",
           "kaynak": [
             144,
             145
@@ -1062,15 +1072,15 @@
           "ses": "Katmay'da büyük bir erkek bile başka ayılarla oynarken görüldü; peki bunun seninle ne ilgisi var?"
         },
         {
-          "yazi": "Katmai rehberine göre ayı, insanın yanında da kulaklarını yatırabiliyor; sana tepki veriyorsa fazla yakınsın.",
+          "yazi": "Katmai rehberine göre ayı insanın yanında da kulaklarını yatırabiliyor; kısacası sana tepki veriyorsa fazla yakınsın.",
           "kaynak": [
             183,
             184
           ],
-          "ses": "Katmay rehberine göre ayı, insanın yanında da kulaklarını yatırabiliyor; sana tepki veriyorsa fazla yakınsın."
+          "ses": "Katmay rehberine göre ayı insanın yanında da kulaklarını yatırabiliyor; kısacası sana tepki veriyorsa fazla yakınsın."
         },
         {
-          "yazi": "Gerçek karşılaşmalarda insanlar ne yaptı, ayılar ne yaptı?",
+          "yazi": "Gerçek karşılaşmalarda insanlar ne yaptı, ayılar ne yaptı? Hadi bir an durup nefes alalım.",
           "kaynak": [
             185
           ]
@@ -1169,7 +1179,7 @@
           ]
         },
         {
-          "yazi": "Öğleden sonra aynı iki kişi şelalenin altında yemek yerken iki yavrulu bir dişi ayı onlara doğru geldi.",
+          "yazi": "Öğleden sonra aynı iki kişi şelalenin altında yemek yerken iki yavrulu bir dişi ayı yaklaştı.",
           "kaynak": [
             209,
             210
@@ -1357,7 +1367,7 @@
           ]
         },
         {
-          "yazi": "Peki en baştaki Montana patikasında o grup ne yaptı?",
+          "yazi": "En baştaki Montana patikasında o grup ne yaptı? Şimdi derin bir nefes alalım.",
           "kaynak": [
             257
           ]
@@ -1424,6 +1434,10 @@
           ]
         },
         {
+          "yazi": "Montana'daki patikadan Artvin'in vadilerine kadar, Türkiye'nin en büyük yabani kara memelisi insana düşündüğünden yakın yaşıyor olabilir.",
+          "kaynak": []
+        },
+        {
           "yazi": "Senin oralarda ayıya ne derler? Yerel durum için adres: bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğü.",
           "kaynak": [
             274,
@@ -1437,10 +1451,14 @@
           ]
         },
         {
-          "yazi": "Komşunu tanı.",
+          "yazi": "Komşunu tanı; bir kangal bir kurtla karşılaşınca neler olduğunu ekrandaki videoda izleyebilirsin.",
           "kaynak": [
             277
           ]
+        },
+        {
+          "yazi": "Bir sonraki videoyu kaçırmamak için abone ol.",
+          "kaynak": []
         }
       ],
       "ad_eski": "Kaçmalı mısın? Tam cevap",
