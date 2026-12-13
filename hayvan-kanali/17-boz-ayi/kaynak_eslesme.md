@@ -378,3 +378,95 @@ Not: Yellowstone ve Glacier sayfaları bu sahnede kullanılmadı; ayı–ayı ka
 Eksik/çıkarılan konular: (1) "yan durma" tehdit işareti: hiçbir NPS sayfasında bulunamadı, yazılmadı. (2) "baş eğme": yalnız kara ayı saldırı bölümünde ("head down and ears pointed back"), boz ayı için yazılmadı; yerine kulakları yatırma kullanıldı. (3) "Kavgaların çoğu kısa sürer ve tehditle biter": süre bilgisi kaynakta yok; yalnız "çoğu karşılaşma kavgasız biter" yazıldı (K1). (4) "Kavga izleri yaygın": yalnız tek tek ayılar için (kırık çene, kırık diş) ve izlerle tanıma yazıldı; yaygınlık oranı kaynakta yok. (5) "Anne ayının yavruyu erkeklerden koruması": kaynakta erkeklerden koruma ifadesi yok; yalnız yavrulu bir dişinin yanından geçen ayılara hamle ettiği (K4) ve yavrulu dişilerin hiyerarşide ikinci sırada olduğu (K1) yazıldı. (6) Ayı sesi "kükreme" (K10) bir ses kaydı açıklaması; yer adı yazılmadı.
 - Cümle 191'deki "Alaska": NPS Katmai sayfaları (Alaska); metinde ayrıca "Alaskan brown bear" geçiyor.
 - Cümle 203 (Katmai'daki kulak yatırma): NPS fotoğraf alt yazısı, "likely a sign of defensiveness" → "büyük olasılıkla".
+
+## Tur 6 – yeni VIII. sahne "Gerçek Karşılaşmalar" (13.12.2026, senarist)
+70 cümle; senaryo sırasında numaralar 187–256 (VII. sahneden sonra, Epilog'dan önce). Önceki turlardaki Epilog numaraları bu ekleme yüzünden kayar.
+Tüm kaynaklar `curl -sSL` ile açıldı (açıldı, 13.12.2026); düz metin `kaynaklar/` altında.
+**Türkiye hikâyesi YOK:** AA, TRT Haber, DHA, NTV, Hürriyet, CNN Türk, Daily Sabah, haberler.com, gzt.com, metu.edu.tr, bearbiology.org, nature.com, europepmc.org bu oturumun ağ izninde değil (CONNECT 403 / ENOTFOUND). Açılamayan sayfadan cümle yazılmadı; arama sonucu özetleri kaynak sayılmadı. Türkiye'de olay anlatan açılabilir kaynak bulunamadı (kaynaklar/ içindeki Erkan 2018 ve Yüksel 2024 olay anlatmıyor).
+
+| Kod | Kaynak | Dosya |
+|---|---|---|
+| T1 | NPS https://www.nps.gov/katm/blogs/brooks-camp-week-one.htm (blog, 23.05.2016) | kaynaklar/nps_katm_week_one.txt |
+| T2 | NPS https://www.nps.gov/katm/blogs/the-last-bear-killed-at-brooks-camp.htm (blog, 29.01.2014) | kaynaklar/nps_katm_last_bear_1983.txt |
+| T3 | NPS https://www.nps.gov/katm/learn/news/no-injuries-in-two-minor-bear-incidents.htm (26.07.2018) | kaynaklar/nps_katm_iki_olay.txt |
+| T4 | NPS https://www.nps.gov/glac/learn/news/media20-15.htm (13.07.2020) | kaynaklar/nps_glac_huckleberry_2020.txt |
+| T5 | NPS https://www.nps.gov/yell/learn/news/062420.htm (24.06.2020) | kaynaklar/nps_yell_fairy_falls_2020.txt |
+| T6 | NPS https://www.nps.gov/yell/learn/news/210528.htm (28.05.2021) | kaynaklar/nps_yell_beaver_ponds_2021.txt |
+| T7 | NPS https://www.nps.gov/yell/learn/news/250916.htm (16–17.09.2025) | kaynaklar/nps_yell_turbid_lake_2025.txt |
+| T8 | NPS https://www.nps.gov/grte/learn/news/visitor-injured-in-incident-with-bear.htm (20.05.2024) | kaynaklar/nps_grte_signal_mountain.txt |
+| T9 | NPS https://www.nps.gov/yell/learn/news/26008.htm (05.05–06.07.2026) | kaynaklar/nps_yell_mystic_falls_2026_update.txt |
+
+Durum: TAMAM = açılan sayfada alıntı var, cümle aşmıyor; KISMEN = iki kaynağın birleşimi/çıkarım.
+
+| No | Cümle | Kaynak | Sayfadaki alıntı | Durum | Not |
+|---|---|---|---|---|---|
+| 187 | Katmai'da yağmurlu bir mayıs günü, yeni bir park görevlisi patikada yürüyor. | T1 | I follow a faint trail and shout out loud every few moments ... This is my first week here | TAMAM | Mayıs 2016, ilk hafta; 'yağmurlu' = misty rain |
+| 188 | Ayı irkilmesin diye arada bir yüksek sesle bağırıyor. | T1 | shout out loud every few moments in attempt to alert any nearby bears to my presence | TAMAM |  |
+| 189 | Şelalenin gürültüsü sesini yutuyor. | T1 | the deep thunder of Brooks Falls ... the thunder of the falls is all either of us hear | TAMAM | 'sesini yutuyor' = 'all either of us hear' |
+| 190 | Ağaç öbeğinin ardından dönünce, nehir kıyısında iri bir ayı görüyor. | T1 | I round a thick clump of trees ... I only see a hulking mass of a brown bear at the edge of the river | TAMAM |  |
+| 191 | Rüzgâr ters esiyor, ayı da başka yöne bakıyor. | T1 | This bear can't smell me and it's not looking toward me. | TAMAM | Görevlinin kendi değerlendirmesi |
+| 192 | Görevli koşmamaya çalışarak yan yan uzaklaşıyor. | T1 | I side step through thick vegetation as quickly as I can, trying to not run, if the bear sees any frantic movement it could trigger a defensive or predatory instinct | TAMAM |  |
+| 193 | Platforma az kala kuralı bozup ayıdan gözünü ayırıyor. | T1 | with only fifteen yards to safety I break this cardinal rule and look away as I scramble onto the platform | TAMAM | Kural: gözünü ayıdan ayırma |
+| 194 | Platformdan aşağı bakınca ayı gitmiş. | T1 | I run to the railing and look down for the bear but it's gone. | TAMAM |  |
+| 195 | Görevlinin hayatında gördüğü en iri ayı bu. | T1 | this is the biggest bear I've ever seen. | TAMAM | Görevlinin kendi sözü |
+| 196 | Ayı onu fark etti mi, belli değil. | T1 | (kaynakta ayının fark edip etmediği yazılı değil) | G/B | Cümle bilginin olmadığını söylüyor |
+| 197 | Yellowstone'da bir haziran sabahı, bir kadın patikada yalnız yürüyor. | T5 | On the morning of June 22, 2020, a woman, age 37 ... hiking on the Fairy Falls Trail near Old Faithful | TAMAM | Yaş, şehir, patika adı yazılmadı; ses: Yelovstoun |
+| 198 | Birden iki boz ayıyla çok yakın mesafede karşılaşıyor. | T5 | The visitor was hiking alone when she encountered two grizzly bears at very close range. | TAMAM |  |
+| 199 | Dişi ayı kadını yere deviriyor. | T5 | The female bear knocked the woman down | TAMAM |  |
+| 200 | Kadın ayı spreyini kullanmaya çalışıyor. | T5 | The hiker attempted to use her bear spray. | TAMAM | Sonucu kaynakta yok; 'çalışıyor' denildi |
+| 201 | Hafif yaralanıyor, sonradan tıbbi yardımı reddediyor. | T5 | sustained a minor injury ... She later declined medical attention. | TAMAM |  |
+| 202 | Park biyoloğuna göre bu, büyük olasılıkla yavrusunu koruyan bir annenin tepkisi. | T5 | From the injured person's statements, this appears to be a typical case of a mother grizzly bear protecting her offspring (biyolog) | TAMAM | 'büyük olasılıkla' = 'appears to be'; ad yazılmadı |
+| 203 | Park, doğal koruma davranışı gösteren ayıya işlem yapmıyor. | T5 | Because this bear was displaying natural protective behavior for its cub, no action will be taken against the bear. | TAMAM |  |
+| 204 | O yıl parkta ayının insanı yaraladığı tek olay buydu. | T5 + T6 | T5: 'first incident of a bear injuring a visitor in Yellowstone in 2020'; T6: 'The last incident was in June 2020, when a grizzly bear knocked a woman to the ground' | KISMEN | Çıkarım: iki bildirinin birleşimi, 2020'de başka yaralanma yok |
+| 205 | Bin dokuz yüz seksen üç haziranında, Brooks Nehri'nde iki balıkçı olta atıyor. | T2 | On June 12th, 1983 ... two people were fishing in the upper Brooks River | TAMAM | ses: Bruks |
+| 206 | Kıyıda iki yavrusuyla gezen bir dişi ayı var. | T2 | observed a light brown sow with two yearlings on the bank | TAMAM | 'yearlings' bir yaşını geçmiş yavru; 'iki yavru' denildi |
+| 207 | Balıkçılar nehrin içinde biraz daha açılıyor. | T2 | The anglers moved farther into the river. | TAMAM |  |
+| 208 | Ayılar onlara doğru ilerliyor, sonra nehir boyunca yürüyüp gidiyor. | T2 | The bears advanced toward them and then resumed walking downstream. | TAMAM |  |
+| 209 | Öğleden sonra aynı iki kişi, şelalenin altında yemek yiyor. | T2 | the two anglers who had met the bears at 11:00 AM stopped to have a picnic lunch beneath the platform at Brooks Falls | TAMAM |  |
+| 210 | İki yavrulu bir dişi ayı onlara doğru geliyor. | T2 | a sow with two yearlings nearby and moving toward them | TAMAM | Aynı ayı olduğu söylenmedi |
+| 211 | Yemeği bırakıp uzaklaşıyorlar; ayılar yemeği yiyor. | T2 | They abandoned their food and moved away. ... the anglers watched as the bears ate their abandoned food. | TAMAM |  |
+| 212 | Aynı gün nehrin dirseğinde, iki balıkçı yavrulu bir dişi ayı görüyor. | T2 | At about 2:30 pm, two people were fishing in the oxbow area ... saw a female with two yearlings | TAMAM | Aynı iki kişi olduğu söylenmedi |
+| 213 | Karşı kıyıya geçiyorlar; ayılar da nehri geçiyor. | T2 | The anglers moved to the opposite shore, and the bears crossed the river and continued to approaching them. | TAMAM |  |
+| 214 | Dik bir yamaca tırmanıyorlar, biri zorlanıp arkadaşından yardım alıyor. | T2 | climbed up a steep, eroding hillside. One of them had difficulty ... being hoisted up by the other person | TAMAM |  |
+| 215 | Ertesi gün park, o dişi ayının öldürülmesine karar veriyor. | T2 | On June 13th, the decision was made to destroy the sow | TAMAM | 12 Haziran olaylarından sonraki gün |
+| 216 | Park, o ayının bir yıl önce de insanlardan yiyecek aldığını yazıyor. | T2 | After obtaining food and equipment from people, Sister became the last bear destroyed ... On July 6th, 1982, a sow with two cubs obtained fish ... from a group of anglers | TAMAM | Park blogunun anlatımı; 'yazıyor' çerçevesi |
+| 217 | Postu, ziyaretçi merkezinde bir hatırlatma olarak asılıydı. | T2 | In the Brooks Camp Visitor Center, a bear pelt hangs in the rafters ... as a reminder of our mistakes. | TAMAM | 2014 blogu; bugünkü durum doğrulanmadı, geçmiş zaman kullanıldı |
+| 218 | Glacier Milli Parkı'nda bir temmuz sabahı, üç kişi patikada koşuyor. | T4 | A Kalispell woman in her thirties collided with what is believed to be a young grizzly bear while trail running ... running the trail with two other people | TAMAM | Şehir yazılmadı; 'Montana' yazılmadı |
+| 219 | En öndeki kadın bir ayıyla çarpışıyor. | T4 | she was the lead runner when she and the bear collided | TAMAM |  |
+| 220 | Ayının genç bir boz ayı olduğu sanılıyor. | T4 | what is believed to be a young grizzly bear | TAMAM |  |
+| 221 | İkisi birlikte patikanın dışına yuvarlanıyor. | T4 | The woman and the bear tumbled together off the trail. | TAMAM |  |
+| 222 | Ayrılınca ayı koşarak uzaklaşıyor. | T4 | Once separated, the bear ran off. | TAMAM |  |
+| 223 | Kadın hafif yaralanıyor ve arkadaşlarıyla yürüyerek iniyor. | T4 | minor, non-life-threatening injuries ... She was able to walk back down the trail with friends | TAMAM |  |
+| 224 | Görevliler bunu bir sürpriz karşılaşma sayıyor. | T4 | Rangers checked the scene and determined it was a surprise encounter | TAMAM |  |
+| 225 | Hızlı ve sessiz koşanların ayıyı yakından şaşırtma riski daha yüksek. | T4 | runners traveling quickly and quietly through bear habitat have a higher risk of surprising grizzly bears at close range | TAMAM |  |
+| 226 | Parkta bir önceki boz ayı yaralanması dört yıl önceydi. | T4 | The last injury by a grizzly bear was on August 27, 2016 | TAMAM | 2016 → 2020 = dört yıl |
+| 227 | Eylül ayında Yellowstone'da, yalnız bir yürüyüşçü göl yakınında yürüyor. | T7 | The male was hiking alone when he encountered the bear near Turbid Lake. | TAMAM | Yaş ve göl adı yazılmadı |
+| 228 | Karşısına bir ayı çıkıyor. | T7 | he encountered the bear near Turbid Lake | TAMAM |  |
+| 229 | Adam ayı spreyini hazırlamaya başlıyor. | T7 | The hiker began to deploy bear spray when the bear made contact | TAMAM |  |
+| 230 | Tam o sırada ayı ona temas ediyor. | T7 | The hiker began to deploy bear spray when the bear made contact | TAMAM |  |
+| 231 | Ağır ama yaşamı tehdit etmeyen bir yaralanma oluyor. | T7 | significant but non-life-threatening injuries | TAMAM | Yaralanma yeri yazılmadı |
+| 232 | Tedavi edilip hastaneden çıkıyor. | T7 | The hiker was treated for his injuries and released from the hospital. | TAMAM |  |
+| 233 | Adam, karşısındakinin kara ayı olduğunu sanıyordu. | T7 | The hiker thought the bear was a black bear | TAMAM |  |
+| 234 | Tarif edilen ayının boyu ve davranışı, boz ayı ihtimalini düşündürüyor. | T7 | the location, size, and behavior of the described bear suggest it might have been a grizzly bear | TAMAM | 'ihtimalini düşündürüyor' = 'might' |
+| 235 | Sürpriz karşılaşmadaki savunma tepkisi sayıldığı için ayıya işlem yapılmıyor. | T7 | this incident was a defensive reaction by the bear during a surprise encounter, the park will not be taking any management action against the bear | TAMAM |  |
+| 236 | Bir önceki ayı yaralanması, parkta dört yıldan fazla önceydi. | T7 | The last incident was in May 2021 | TAMAM | Mayıs 2021 → Eylül 2025 = dört yıldan fazla |
+| 237 | İki bin on sekiz yazında Brooks Kampı'nda iki küçük olay oluyor. | T3 | In the past week at Brooks Camp there have been two minor incidents in which bears made contact with humans. | TAMAM | Temmuz 2018 bildirisi; 'yaz' denildi; ses: Bruks |
+| 238 | Genç bir ayı meraklı biçimde bir ziyaretçiye yaklaşıyor. | T3 | a bear pawed a visitor's pant leg after approaching the visitor in a curious manner ... Both cases involved young bears | TAMAM |  |
+| 239 | Ayı, ziyaretçinin pantolonuna pençe atıyor. | T3 | a bear pawed a visitor's pant leg | TAMAM |  |
+| 240 | Kovalanan başka bir genç ayı, tesis çalışanına pençesini vuruyor. | T3 | a bear that was being chased by another bear pawed an employee of Katmailand's Brooks Lodge | TAMAM | 'tesis çalışanı' |
+| 241 | İkisinde de kimse yaralanmıyor. | T3 | neither resulted in injury | TAMAM |  |
+| 242 | Bir ayının ziyaretçiye temas ettiği önceki olay, yirmi yıldan eskiydi. | T3 | The last known incident in which a bear contacted a visitor was over 20 years ago. | TAMAM |  |
+| 243 | O yaz anneden yeni ayrılmış genç ayılar çoktu. | T3 | This summer has seen high number of young bears that have recently been separated from their mothers. | TAMAM |  |
+| 244 | Gençler yerlerini belirlerken bazen insanlara da meydan okuyor. | T3 | young bears occasionally challenge people as they determine their place in the social hierarchy | TAMAM |  |
+| 245 | Grand Teton'da bir mayıs öğleden sonrası, Sinyal Dağı yakınında bir ziyaretçi yaralanıyor. | T8 | On the afternoon of Sunday, May 19 ... a bear in the area of the Signal Mountain Summit Road | TAMAM | 2024; yaş ve şehir yazılmadı; ses: Grend Tiyton |
+| 246 | Görevliler bunun iki boz ayıyla sürpriz bir karşılaşma olduğunu düşünüyor. | T8 | law enforcement rangers and park biologists believe the incident was a surprise encounter with two grizzly bears | TAMAM |  |
+| 247 | Ayılardan biri ziyaretçiye temas ediyor. | T8 | one of the bears contacting and injuring the visitor | TAMAM |  |
+| 248 | Ziyaretçi helikopterle ambulansa taşınıyor. | T8 | air lifted the patient via helicopter to an awaiting ambulance | TAMAM |  |
+| 249 | Durumu stabil, tamamen iyileşmesi bekleniyor. | T8 | The patient is in stable condition and is expected to fully recover. | TAMAM |  |
+| 250 | Park, zirve yolunu ve patikayı herkese kapatıyor. | T8 | The Signal Mountain Summit Road and Signal Mountain Trail are currently closed to all public entry. | TAMAM |  |
+| 251 | İki bin yirmi altı mayısında Yellowstone'da, iki yürüyüşçü bir şelale patikasında yaralanıyor. | T9 | On the afternoon of May 4, two hikers sustained injuries by one or more bears on the Mystic Falls Trail | TAMAM | 2026; patika adı yazılmadı |
+| 252 | Görevliler, olaya yavrulu bir dişi boz ayının karıştığını düşünüyor. | T9 | park staff believe a female grizzly bear with two or three cubs-of-the-year were involved in the encounter | TAMAM |  |
+| 253 | Yaralılar helikopterle bölgeden çıkarılıyor. | T9 | transporting two male hikers ... from the area by helicopter | TAMAM | Yaşlar yazılmadı |
+| 254 | Park çevredeki patikaları ve kamp alanlarını kapatıyor. | T9 | Temporary trail, backcountry campsite, and fishing closures | TAMAM |  |
+| 255 | Sonra ekipler bölgeyi tarıyor ama taze ayı izi bulamıyor. | T9 | Staff have not documented recent bear activity, including fresh tracks, scat or feeding sites. | TAMAM | Temmuz 2026 güncellemesi |
+| 256 | Montana patikasındaki o grup ne yaptı? | G/B | — | G/B | Köprü sorusu: Giriş'teki Montana patikası (Glacier, Highline) Epilog'da cevaplanıyor |

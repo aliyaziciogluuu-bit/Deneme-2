@@ -25,7 +25,16 @@
   "U.S. National Park Service, Katmai. Bear Encounters in Katmai (son güncelleme 19 Mart 2026). nps.gov/katm/planyourvisit/bear-encounters-in-katmai.htm (erişim 13.12.2026)",
   "U.S. National Park Service, Katmai. 2021 Bear Behavior Alert (8 Temmuz 2021). nps.gov/katm/planyourvisit/2021-bear-behavior-alert.htm (erişim 13.12.2026)",
   "U.S. National Park Service. Bear Sounds (1 Mayıs 2023). nps.gov/subjects/bears/sounds.htm (erişim 13.12.2026)",
-  "U.S. National Park Service, Katmai. Brooks Falls Photography - Know before you go! (blog, 29 Nisan 2021). nps.gov/katm/blogs/brooks-falls-photography-know-before-you-go.htm (erişim 13.12.2026)"
+  "U.S. National Park Service, Katmai. Brooks Falls Photography - Know before you go! (blog, 29 Nisan 2021). nps.gov/katm/blogs/brooks-falls-photography-know-before-you-go.htm (erişim 13.12.2026)",
+  "U.S. National Park Service, Katmai. Brooks Camp, Week One (blog, 23 Mayıs 2016). nps.gov/katm/blogs/brooks-camp-week-one.htm (erişim 13.12.2026)",
+  "U.S. National Park Service, Katmai. The Last Bear Killed at Brooks Camp (blog, 29 Ocak 2014). nps.gov/katm/blogs/the-last-bear-killed-at-brooks-camp.htm (erişim 13.12.2026)",
+  "U.S. National Park Service, Katmai. No Injuries in Two Minor Bear Incidents (basın bildirisi, 26 Temmuz 2018). nps.gov/katm/learn/news/no-injuries-in-two-minor-bear-incidents.htm (erişim 13.12.2026)",
+  "U.S. National Park Service, Glacier. Woman Collides with Bear on Huckleberry Lookout Trail (basın bildirisi, 13 Temmuz 2020). nps.gov/glac/learn/news/media20-15.htm (erişim 13.12.2026)",
+  "U.S. National Park Service, Yellowstone. Visitor injured by a grizzly bear while hiking near Fairy Falls (basın bildirisi, 24 Haziran 2020). nps.gov/yell/learn/news/062420.htm (erişim 13.12.2026)",
+  "U.S. National Park Service, Yellowstone. Solo hiker injured by bear on Beaver Ponds Trail (basın bildirisi, 28 Mayıs 2021). nps.gov/yell/learn/news/210528.htm (erişim 13.12.2026)",
+  "U.S. National Park Service, Yellowstone. Update: Hiker released from hospital following grizzly encounter in Yellowstone National Park (basın bildirisi, 17 Eylül 2025). nps.gov/yell/learn/news/250916.htm (erişim 13.12.2026)",
+  "U.S. National Park Service, Grand Teton. Visitor Injured in Incident with Bear (basın bildirisi, 20 Mayıs 2024). nps.gov/grte/learn/news/visitor-injured-in-incident-with-bear.htm (erişim 13.12.2026)",
+  "U.S. National Park Service, Yellowstone. Update: Yellowstone lifts remaining temporary closures near Old Faithful following May 4 bear incident (basın bildirisi, 6 Temmuz 2026). nps.gov/yell/learn/news/26008.htm (erişim 13.12.2026)"
  ],
  "etiketler": [
   "boz ayı kaçana saldırır mı",
@@ -1181,11 +1190,304 @@
      "eski_yazi": "Katmai rehberi, ayı sana tepki veriyorsa fazla yakın olduğunu yazıyor."
     },
     {
-     "yazi": "Montana'daki grup ayıyla ne yaptı?",
+     "yazi": "Gerçek karşılaşmalarda insanlar ne yaptı, ayılar ne yaptı?",
      "goruntu": "mountain trail fog hikers group"
     }
    ],
    "ad_soru": "VII. Ayılar birbiriyle kavga edince"
+  },
+  {
+   "ad": "VIII. Gerçek Karşılaşmalar",
+   "cumleler": [
+    {
+     "yazi": "Katmai'da yağmurlu bir mayıs günü, yeni bir park görevlisi patikada yürüyor.",
+     "goruntu": "Katmai forest trail misty rain ranger walking",
+     "ses": "Katmay'da yağmurlu bir mayıs günü, yeni bir park görevlisi patikada yürüyor."
+    },
+    {
+     "yazi": "Ayı irkilmesin diye arada bir yüksek sesle bağırıyor.",
+     "goruntu": "ranger walking forest trail bear country"
+    },
+    {
+     "yazi": "Şelalenin gürültüsü sesini yutuyor.",
+     "goruntu": "Brooks Falls waterfall roaring water"
+    },
+    {
+     "yazi": "Ağaç öbeğinin ardından dönünce, nehir kıyısında iri bir ayı görüyor.",
+     "goruntu": "Katmai brown bear at river edge"
+    },
+    {
+     "yazi": "Rüzgâr ters esiyor, ayı da başka yöne bakıyor.",
+     "goruntu": "brown bear riverbank looking away"
+    },
+    {
+     "yazi": "Görevli koşmamaya çalışarak yan yan uzaklaşıyor.",
+     "goruntu": "ranger walking away slowly forest Katmai"
+    },
+    {
+     "yazi": "Platforma az kala kuralı bozup ayıdan gözünü ayırıyor.",
+     "goruntu": "Brooks Falls viewing platform wooden"
+    },
+    {
+     "yazi": "Platformdan aşağı bakınca ayı gitmiş.",
+     "goruntu": "Katmai river bank empty after bear left"
+    },
+    {
+     "yazi": "Görevlinin hayatında gördüğü en iri ayı bu.",
+     "goruntu": "Katmai large brown bear close portrait"
+    },
+    {
+     "yazi": "Ayı onu fark etti mi, belli değil.",
+     "goruntu": "brown bear head turning forest edge"
+    },
+    {
+     "yazi": "Yellowstone'da bir haziran sabahı, bir kadın patikada yalnız yürüyor.",
+     "goruntu": "Yellowstone forest trail morning hiker",
+     "ses": "Yelovstoun'da bir haziran sabahı, bir kadın patikada yalnız yürüyor."
+    },
+    {
+     "yazi": "Birden iki boz ayıyla çok yakın mesafede karşılaşıyor.",
+     "goruntu": "Yellowstone grizzly bear mother cub close"
+    },
+    {
+     "yazi": "Dişi ayı kadını yere deviriyor.",
+     "goruntu": "grizzly bear sow standing alert"
+    },
+    {
+     "yazi": "Kadın ayı spreyini kullanmaya çalışıyor.",
+     "goruntu": "bear spray canister hand"
+    },
+    {
+     "yazi": "Hafif yaralanıyor, sonradan tıbbi yardımı reddediyor.",
+     "goruntu": "Yellowstone trail empty closed sign"
+    },
+    {
+     "yazi": "Park biyoloğuna göre bu, büyük olasılıkla yavrusunu koruyan bir annenin tepkisi.",
+     "goruntu": "grizzly sow with cub meadow Yellowstone"
+    },
+    {
+     "yazi": "Park, doğal koruma davranışı gösteren ayıya işlem yapmıyor.",
+     "goruntu": "grizzly bear mother walking away with cub"
+    },
+    {
+     "yazi": "O yıl parkta ayının insanı yaraladığı tek olay buydu.",
+     "goruntu": "Yellowstone valley grizzly distance"
+    },
+    {
+     "yazi": "Bin dokuz yüz seksen üç haziranında, Brooks Nehri'nde iki balıkçı olta atıyor.",
+     "goruntu": "Brooks River anglers fishing Katmai",
+     "ses": "Bin dokuz yüz seksen üç haziranında, Bruks Nehri'nde iki balıkçı olta atıyor."
+    },
+    {
+     "yazi": "Kıyıda iki yavrusuyla gezen bir dişi ayı var.",
+     "goruntu": "Katmai sow bear two cubs riverbank"
+    },
+    {
+     "yazi": "Balıkçılar nehrin içinde biraz daha açılıyor.",
+     "goruntu": "anglers wading river Brooks"
+    },
+    {
+     "yazi": "Ayılar onlara doğru ilerliyor, sonra nehir boyunca yürüyüp gidiyor.",
+     "goruntu": "bear family walking along river bank"
+    },
+    {
+     "yazi": "Öğleden sonra aynı iki kişi, şelalenin altında yemek yiyor.",
+     "goruntu": "Brooks Falls platform base picnic area"
+    },
+    {
+     "yazi": "İki yavrulu bir dişi ayı onlara doğru geliyor.",
+     "goruntu": "bear sow cubs approaching Katmai"
+    },
+    {
+     "yazi": "Yemeği bırakıp uzaklaşıyorlar; ayılar yemeği yiyor.",
+     "goruntu": "bears eating abandoned food Katmai"
+    },
+    {
+     "yazi": "Aynı gün nehrin dirseğinde, iki balıkçı yavrulu bir dişi ayı görüyor.",
+     "goruntu": "Brooks River oxbow bend bear"
+    },
+    {
+     "yazi": "Karşı kıyıya geçiyorlar; ayılar da nehri geçiyor.",
+     "goruntu": "bears crossing river Katmai"
+    },
+    {
+     "yazi": "Dik bir yamaca tırmanıyorlar, biri zorlanıp arkadaşından yardım alıyor.",
+     "goruntu": "steep eroding hillside river Katmai"
+    },
+    {
+     "yazi": "Ertesi gün park, o dişi ayının öldürülmesine karar veriyor.",
+     "goruntu": "Katmai forest bear sow cubs walking"
+    },
+    {
+     "yazi": "Park, o ayının bir yıl önce de insanlardan yiyecek aldığını yazıyor.",
+     "goruntu": "Katmai brown bear sow river"
+    },
+    {
+     "yazi": "Postu, ziyaretçi merkezinde bir hatırlatma olarak asılıydı.",
+     "goruntu": "Brooks Camp visitor center interior"
+    },
+    {
+     "yazi": "Glacier Milli Parkı'nda bir temmuz sabahı, üç kişi patikada koşuyor.",
+     "goruntu": "Glacier National Park forest trail runners",
+     "ses": "Gleysır Milli Parkı'nda bir temmuz sabahı, üç kişi patikada koşuyor."
+    },
+    {
+     "yazi": "En öndeki kadın bir ayıyla çarpışıyor.",
+     "goruntu": "Glacier grizzly bear young forest"
+    },
+    {
+     "yazi": "Ayının genç bir boz ayı olduğu sanılıyor.",
+     "goruntu": "young grizzly bear walking trail"
+    },
+    {
+     "yazi": "İkisi birlikte patikanın dışına yuvarlanıyor.",
+     "goruntu": "forest trail slope bear brush"
+    },
+    {
+     "yazi": "Ayrılınca ayı koşarak uzaklaşıyor.",
+     "goruntu": "grizzly bear running away forest"
+    },
+    {
+     "yazi": "Kadın hafif yaralanıyor ve arkadaşlarıyla yürüyerek iniyor.",
+     "goruntu": "hikers walking down forest trail"
+    },
+    {
+     "yazi": "Görevliler bunu bir sürpriz karşılaşma sayıyor.",
+     "goruntu": "Glacier trail ranger sign bear frequenting"
+    },
+    {
+     "yazi": "Hızlı ve sessiz koşanların ayıyı yakından şaşırtma riski daha yüksek.",
+     "goruntu": "Glacier trail dense vegetation"
+    },
+    {
+     "yazi": "Parkta bir önceki boz ayı yaralanması dört yıl önceydi.",
+     "goruntu": "Glacier valley grizzly distance"
+    },
+    {
+     "yazi": "Eylül ayında Yellowstone'da, yalnız bir yürüyüşçü göl yakınında yürüyor.",
+     "goruntu": "Yellowstone lake shore trail hiker",
+     "ses": "Eylül ayında Yelovstoun'da, yalnız bir yürüyüşçü göl yakınında yürüyor."
+    },
+    {
+     "yazi": "Karşısına bir ayı çıkıyor.",
+     "goruntu": "Yellowstone bear walking lakeshore"
+    },
+    {
+     "yazi": "Adam ayı spreyini hazırlamaya başlıyor.",
+     "goruntu": "bear spray hand holster"
+    },
+    {
+     "yazi": "Tam o sırada ayı ona temas ediyor.",
+     "goruntu": "bear charging meadow dust"
+    },
+    {
+     "yazi": "Ağır ama yaşamı tehdit etmeyen bir yaralanma oluyor.",
+     "goruntu": "Yellowstone ranger helicopter rescue"
+    },
+    {
+     "yazi": "Tedavi edilip hastaneden çıkıyor.",
+     "goruntu": "hospital entrance exterior"
+    },
+    {
+     "yazi": "Adam, karşısındakinin kara ayı olduğunu sanıyordu.",
+     "goruntu": "black bear walking forest"
+    },
+    {
+     "yazi": "Tarif edilen ayının boyu ve davranışı, boz ayı ihtimalini düşündürüyor.",
+     "goruntu": "grizzly bear large Yellowstone"
+    },
+    {
+     "yazi": "Sürpriz karşılaşmadaki savunma tepkisi sayıldığı için ayıya işlem yapılmıyor.",
+     "goruntu": "grizzly bear walking away meadow"
+    },
+    {
+     "yazi": "Bir önceki ayı yaralanması, parkta dört yıldan fazla önceydi.",
+     "goruntu": "Yellowstone trail closed sign"
+    },
+    {
+     "yazi": "İki bin on sekiz yazında Brooks Kampı'nda iki küçük olay oluyor.",
+     "goruntu": "Brooks Camp lodge area bear walking",
+     "ses": "İki bin on sekiz yazında Bruks Kampı'nda iki küçük olay oluyor."
+    },
+    {
+     "yazi": "Genç bir ayı meraklı biçimde bir ziyaretçiye yaklaşıyor.",
+     "goruntu": "Katmai subadult bear curious approaching"
+    },
+    {
+     "yazi": "Ayı, ziyaretçinin pantolonuna pençe atıyor.",
+     "goruntu": "subadult bear paw close up"
+    },
+    {
+     "yazi": "Kovalanan başka bir genç ayı, tesis çalışanına pençesini vuruyor.",
+     "goruntu": "two young bears chasing Brooks Camp"
+    },
+    {
+     "yazi": "İkisinde de kimse yaralanmıyor.",
+     "goruntu": "Brooks Camp bear walking past lodge"
+    },
+    {
+     "yazi": "Bir ayının ziyaretçiye temas ettiği önceki olay, yirmi yıldan eskiydi.",
+     "goruntu": "Brooks Camp path visitors bear distance"
+    },
+    {
+     "yazi": "O yaz anneden yeni ayrılmış genç ayılar çoktu.",
+     "goruntu": "Katmai subadult bears playing river"
+    },
+    {
+     "yazi": "Gençler yerlerini belirlerken bazen insanlara da meydan okuyor.",
+     "goruntu": "Katmai young bear standing river"
+    },
+    {
+     "yazi": "Grand Teton'da bir mayıs öğleden sonrası, Sinyal Dağı yakınında bir ziyaretçi yaralanıyor.",
+     "goruntu": "Grand Teton mountain forest road",
+     "ses": "Grend Tiyton'da bir mayıs öğleden sonrası, Sinyal Dağı yakınında bir ziyaretçi yaralanıyor."
+    },
+    {
+     "yazi": "Görevliler bunun iki boz ayıyla sürpriz bir karşılaşma olduğunu düşünüyor.",
+     "goruntu": "Grand Teton grizzly bears sagebrush"
+    },
+    {
+     "yazi": "Ayılardan biri ziyaretçiye temas ediyor.",
+     "goruntu": "grizzly bear standing forest edge"
+    },
+    {
+     "yazi": "Ziyaretçi helikopterle ambulansa taşınıyor.",
+     "goruntu": "rescue helicopter mountains"
+    },
+    {
+     "yazi": "Durumu stabil, tamamen iyileşmesi bekleniyor.",
+     "goruntu": "Grand Teton mountains Teton range"
+    },
+    {
+     "yazi": "Park, zirve yolunu ve patikayı herkese kapatıyor.",
+     "goruntu": "road closed sign mountain"
+    },
+    {
+     "yazi": "İki bin yirmi altı mayısında Yellowstone'da, iki yürüyüşçü bir şelale patikasında yaralanıyor.",
+     "goruntu": "Yellowstone waterfall trail forest",
+     "ses": "İki bin yirmi altı mayısında Yelovstoun'da, iki yürüyüşçü bir şelale patikasında yaralanıyor."
+    },
+    {
+     "yazi": "Görevliler, olaya yavrulu bir dişi boz ayının karıştığını düşünüyor.",
+     "goruntu": "grizzly sow cubs of the year Yellowstone"
+    },
+    {
+     "yazi": "Yaralılar helikopterle bölgeden çıkarılıyor.",
+     "goruntu": "rescue helicopter Yellowstone"
+    },
+    {
+     "yazi": "Park çevredeki patikaları ve kamp alanlarını kapatıyor.",
+     "goruntu": "Yellowstone trail closure sign"
+    },
+    {
+     "yazi": "Sonra ekipler bölgeyi tarıyor ama taze ayı izi bulamıyor.",
+     "goruntu": "ranger searching forest ground tracks"
+    },
+    {
+     "yazi": "Montana patikasındaki o grup ne yaptı?",
+     "goruntu": "grizzly on trail, hiker back view"
+    }
+   ]
   },
   {
    "ad": "Epilog · Patikaya Dönüş",
