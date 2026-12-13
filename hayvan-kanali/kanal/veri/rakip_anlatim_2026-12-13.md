@@ -27,3 +27,12 @@
 - Kaynak her cümlede tekrar ("Bir derleme … yazıyor", "Bir başka kaynağa göre"): akışı bozuyor. Rakipte kaynak bir kez, özneyle.
 - Tanıdık ölçek benzetmesi bizde 1 ("at kadar hızlı").
 - Kanal selamı ve "efsane değil kanıt" sözü yok. İlk kare ve ilk cümle ayı değil.
+
+## Ek (13.12.2026 18:00) – Paleoz Titanoboa: bölüm geçişi, kapanış, müzik
+- Bölüm sonu: soru + nefes: "Peki bu yaratık gerçekte ne kadar büyüktü? Şimdi burada bir an durup derin bir nefes alalım."
+- Bölüm başı "Çünkü …" ile önceki soruya bağlanır; "Gelin … bakalım"; ekrandaki grafiğe gönderme ("Şimdi ekrana getirdiğimiz şu grafik …").
+- Çift soru açılışı: "Neden? Neden bugün … göremiyoruz da, altmış milyon yıl önce vardı?" → "Cevap, … gizli."
+- Kapanış: (1) soğuk açılışa dönen halka ("Ta ki altmış milyon yıl sonra, Florida'da tozlu bir bodrum katında … kutunun kapağı aralanana kadar."), (2) izleyiciye soru ("Peki sizce; …?"), (3) EN SON cümle: "Fikirlerinizi yorumlarda paylaşmayı ve Paleoz'a abone olmayı unutmayın. Bir sonraki videoda, … başka bir sırrın peşinde görüşmek üzere."
+- Müzik (YouTube "Müzik: 2 şarkı"): Kevin MacLeod "Deep Haze" (Dark World) ve "Despair and Triumph" (YouTube Ses Kitaplığı). Kevin MacLeod parçaları atıfla ücretsiz (CC BY). incompetech.com bu ortamın ağında kapalı (403).
+- Video ayrıntısında "Yapay zekâ ile oluşturuldu" etiketi açık.
+- Karar: kapanıştaki abone cümlesi yalnız videonun EN SON cümlesi olarak eklenir (kanal sahibi: "hiçbir eksik olmasın"); videonun içinde sözlü abone çağrısı yasağı sürer.
