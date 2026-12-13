@@ -474,5 +474,82 @@
   "hata": 0,
   "sure": 5.74,
   "uygun": true
+ },
+ "068": {
+  "yazi": "Peki köye inen ayı kışın nereye kayboluyor? Karlı yamaçta bir kaya yarığı var, içeride bir ayı nefes alıyor.",
+  "duyulan": "Peki köye inen ayı, kışın nereye kayboluyor? Karlı Yamaç'ta bir kaya yarığı var, içeride bir ayı nefes alıyor.",
+  "hata": 0,
+  "sure": 9.13,
+  "uygun": true
+ },
+ "069": {
+  "yazi": "Kış uykusu genellikle aralıkta başlıyor ve nisan sonuna kadar sürebiliyor.",
+  "duyulan": "Kış uykusu genellikle Aralık'ta başlıyor ve Nisan sonuna kadar sürebiliyor.",
+  "hata": 0,
+  "sure": 4.9,
+  "uygun": true
+ },
+ "070": {
+  "yazi": "Bu tam bir uyku değil. Ayı vücuttaki yağı yakarak yaşıyor ve bazen kışın ortasında uyanabiliyor.",
+  "duyulan": "Bu tam bir uyku değil, ayı vücuttaki yağı yakarak yaşıyor ve bazen kışın ortasında uyanabiliyor.",
+  "hata": 0,
+  "sure": 6.78,
+  "uygun": true
+ },
+ "071": {
+  "yazi": "Yavru ne zaman doğuyor? Dişi ayı yavruyu kış uykusunun ortasında doğuruyor.",
+  "duyulan": "Yavru ne zaman doğuyor? Dişi ayı, yavruyu kış uykusunun ortasında doğuruyor.",
+  "hata": 0,
+  "sure": 5.44,
+  "uygun": true
+ },
+ "072": {
+  "yazi": "Döllenmiş yumurta uzun süre rahme tutunmuyor. Bir başka kaynağa göre anne yeterince kilo almadıysa embriyo tutunmayabilir.",
+  "duyulan": "Döllenmiş yumurta uzun süre rahmet tutunmuyor. Bir başka kaynağa göre anne yeterince kilo almadıysa embriyo tutunmayabilir.",
+  "hata": 1,
+  "sure": 9.36,
+  "uygun": true
+ },
+ "073": {
+  "yazi": "Sonbahardaki yemek bir sonraki yavrunun kaderini belirleyebiliyor. Yavru minicik ve tüysüz doğuyor.",
+  "duyulan": "Sonbahar'daki yemek, bir sonraki yavrunun kaderini belirleyebiliyor. Yavru minicik ve tüysüz doğuyor.",
+  "hata": 0,
+  "sure": 7.82,
+  "uygun": true
+ },
+ "074": {
+  "yazi": "Kimi zaman birkaç yüz gramdan bile hafif. Türk derlemesine göre dişi genellikle bir ya da iki yavru doğuruyor.",
+  "duyulan": "...kimi zaman birkaç yüz gramdan bile hafif. Türk derlemesine göre dişi genellikle bir ya da iki yavru doğuruyor.",
+  "hata": 0,
+  "sure": 7.34,
+  "uygun": true
+ },
+ "075": {
+  "yazi": "Yavrular baharda yuvadan anneyle çıkıyor. Dişi, yavrusunu yaklaşık iki yıl yanında tutuyor.",
+  "duyulan": "Yavrular baharda yuvadan anne ile çıkıyor. Dişi yavrusunu yaklaşık 2 yıl yanında tutuyor.",
+  "hata": 0,
+  "sure": 6.48,
+  "uygun": true
+ },
+ "076": {
+  "yazi": "Erkek ayı yavrulara tehdit olabiliyor. Yavrulu anneyle karşılaşırsan ne olur?",
+  "duyulan": "Erkek ayı, yavrulara tehdit olabiliyor. Yavrulu anne ile karşılaşırsan ne olur?",
+  "hata": 0,
+  "sure": 5.62,
+  "uygun": true
+ },
+ "077": {
+  "yazi": "Anneyle yavrunun arasına girilmemesi özellikle vurgulanıyor. Yavru tek başına görünse bile anne yakında olabilir.",
+  "duyulan": "Anne ile yavrunun arasına girilmemesi özellikle vurgulanıyor. Yavru tek başına görünse bile anne yakında olabilir.",
+  "hata": 0,
+  "sure": 7.54,
+  "uygun": true
+ },
+ "078": {
+  "yazi": "Rehbere göre anne seni yavrusuna tehdit sayarsa saldırı ihtimali çok artıyor. İki iri ayı karşılaşınca ne oluyor?",
+  "duyulan": "Rehbere göre, anne seni yavrusuna tehdit sayarsa, saldırı ihtimali çok artıyor. İki iri ayı karşılaşınca ne oluyor?",
+  "hata": 0,
+  "sure": 8.24,
+  "uygun": true
  }
 }
