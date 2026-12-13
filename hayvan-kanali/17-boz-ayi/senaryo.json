@@ -430,14 +430,14 @@
           ]
         },
         {
-          "yazi": "Ayı balı çok seviyor. Bir başka kaynağa göre kovandaki larvaları da yiyebiliyor.",
+          "yazi": "Ayı balı çok seviyor. Kovandaki larvaları da yiyebiliyor.",
           "kaynak": [
             18,
             19
           ]
         },
         {
-          "yazi": "Ayı kovana rastgele mi geliyor? Erkan ve arkadaşlarının derlemesine göre baskınlar iki mevsimde yoğunlaşıyor.",
+          "yazi": "Ayı kovana rastgele mi geliyor? Baskınlar iki mevsimde yoğunlaşıyor.",
           "kaynak": [
             20,
             21
@@ -486,7 +486,7 @@
           ]
         },
         {
-          "yazi": "Bekçi köpeği ve gürültü de deneniyor. Yine de derleme, daralan yaşam alanı ve yiyecek isteği yüzünden karşılaşma ihtimalinin arttığını yazıyor.",
+          "yazi": "Bekçi köpeği ve gürültü de deneniyor. Yine de daralan yaşam alanı ve yiyecek isteği, karşılaşma ihtimalini artırıyor.",
           "kaynak": [
             34,
             35
@@ -556,7 +556,7 @@
           ]
         },
         {
-          "yazi": "Rehbere göre konuşma ve alkış zilden daha etkili. Geç yaz ve sonbaharda ayı yemeğe dalıyor, seni fark etmeyebilir.",
+          "yazi": "Konuşma ve alkış, zilden daha etkili. Geç yaz ve sonbaharda ayı yemeğe dalıyor, seni fark etmeyebilir.",
           "kaynak": [
             52,
             53
@@ -616,14 +616,14 @@
           ]
         },
         {
-          "yazi": "Araştırmacılar bunun nedenini beslenme olarak düşünüyor. Meyve bahçeleri ve meralar, ayının en çok bulunduğu yerler arasında.",
+          "yazi": "Nedeni büyük ihtimalle beslenme. Meyve bahçeleri ve meralar, ayının en çok bulunduğu yerler arasında.",
           "kaynak": [
             65,
             66
           ]
         },
         {
-          "yazi": "Ayının bu tercihi insan-ayı çatışmasına yol açabilir. Araştırmacılara göre bu tercih, ayının mevsimlik yerleşimlere ve köylere itilmesiyle açıklanabilir.",
+          "yazi": "Ayının bu tercihi insan-ayı çatışmasına yol açabilir. Bu tercih, ayının mevsimlik yerleşimlere ve köylere itilmesiyle açıklanabilir.",
           "kaynak": [
             67,
             68
@@ -672,7 +672,7 @@
           ]
         },
         {
-          "yazi": "Bir başka kaynağa göre boz ayılar ekili mısırı da yiyebiliyor. Buğday ve karpuz da aynı listede.",
+          "yazi": "Boz ayılar ekili mısırı da yiyebiliyor. Buğday ve karpuz da aynı listede.",
           "kaynak": [
             81,
             82
@@ -798,7 +798,7 @@
           ]
         },
         {
-          "yazi": "Derlemeye göre tarım alanlarının genişlemesi de ayıyı insana yaklaştıran nedenlerden biri.",
+          "yazi": "Tarım alanlarının genişlemesi de ayıyı insana yaklaştıran nedenlerden biri.",
           "kaynak": [
             111,
             112
@@ -826,7 +826,7 @@
           ]
         },
         {
-          "yazi": "Oysa derlemeye göre ayı çekingen bir hayvan. Çekingen ayı o zaman neden köye iniyor?",
+          "yazi": "Oysa ayı aslında çekingen bir hayvan. Çekingen ayı o zaman neden köye iniyor?",
           "kaynak": [
             119,
             120
@@ -875,7 +875,7 @@
           ]
         },
         {
-          "yazi": "Döllenmiş yumurta uzun süre rahme tutunmuyor. Bir başka kaynağa göre anne yeterince kilo almadıysa embriyo tutunmayabilir.",
+          "yazi": "Döllenmiş yumurta uzun süre rahme tutunmuyor. Anne yeterince kilo almadıysa embriyo tutunmayabilir.",
           "kaynak": [
             131,
             132
@@ -889,7 +889,7 @@
           ]
         },
         {
-          "yazi": "Kimi zaman birkaç yüz gramdan bile hafif. Türk derlemesine göre dişi genellikle bir ya da iki yavru doğuruyor.",
+          "yazi": "Kimi zaman birkaç yüz gramdan bile hafif. Dişi genellikle bir ya da iki yavru doğuruyor.",
           "kaynak": [
             135,
             136
@@ -1070,12 +1070,11 @@
           "ses": "Katmay'da büyük bir erkek bile başka ayılarla oynarken görüldü. Peki bunun seninle ne ilgisi var?"
         },
         {
-          "yazi": "Katmai rehberine göre ayı insanın yanında da kulaklarını yatırabiliyor. Kısacası sana tepki veriyorsa fazla yakınsın.",
+          "yazi": "Ayı insanın yanında da kulaklarını yatırabiliyor. Kısacası sana tepki veriyorsa fazla yakınsın.",
           "kaynak": [
             183,
             184
-          ],
-          "ses": "Katmay rehberine göre ayı insanın yanında da kulaklarını yatırabiliyor. Kısacası sana tepki veriyorsa fazla yakınsın."
+          ]
         },
         {
           "yazi": "Gerçek karşılaşmalarda insanlar ne yaptı, ayılar ne yaptı? Hadi bir an durup nefes alalım.",
@@ -1204,7 +1203,7 @@
           ]
         },
         {
-          "yazi": "Parkın yazdığına göre ayı, bir yıl önce de insanlardan yiyecek almıştı. Bir gün sonra öldürüldü.",
+          "yazi": "Ayı, bir yıl önce de insanlardan yiyecek almıştı. Bir gün sonra öldürüldü.",
           "kaynak": [
             216,
             217
