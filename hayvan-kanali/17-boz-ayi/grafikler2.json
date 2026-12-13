@@ -665,6 +665,40 @@
    "uzerine": "footage/yn_225_glacier_patika_b.mp4",
    "cumle": 3,
    "not": "13.12.2026 19:2x FAUNABLINK birebir: açılış olayında yer+tarih bandı; görüntü gerçek Glacier patikası (NPS/Renata Harrison)"
+  },
+  {
+   "ad": "ur_yukseklik",
+   "tur": "ust_rakam",
+   "buyuk": "1.000–2.000",
+   "birim": "M",
+   "alt": "ŞAVŞAT'TA AYI İÇİN EN UYGUN YÜKSEKLİK",
+   "alt2": "Yüksel ve Ambarlı 2024",
+   "uzerine": "footage/nps_boz_kiyi_dag_a.mp4",
+   "sure": 6,
+   "giris": 0.3,
+   "sayac": true
+  },
+  {
+   "ad": "ur_ciftlesme",
+   "tur": "ust_rakam",
+   "buyuk": "MAYIS–AĞUSTOS",
+   "alt": "KATMAI'DA ÇİFTLEŞME DÖNEMİ",
+   "alt2": "Katmai Milli Parkı",
+   "uzerine": "footage/yn_155_cayir_sari_ayilar.mp4",
+   "sure": 6,
+   "giris": 0.3
+  },
+  {
+   "ad": "ur_grup",
+   "tur": "ust_rakam",
+   "buyuk": "3+",
+   "birim": "KİŞİ",
+   "alt": "PARKIN ÖNERDİĞİ YÜRÜYÜŞ GRUBU",
+   "alt2": "Yellowstone Milli Parkı",
+   "uzerine": "footage/yn_204_grup_cayir.mp4",
+   "sure": 6,
+   "giris": 0.3,
+   "sayac": true
   }
  ]
 }

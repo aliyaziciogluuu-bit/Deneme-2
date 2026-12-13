@@ -453,7 +453,10 @@ def sayac_kareleri(g, klasor_tmp, giris, fps=30, sure_say=0.9):
     for i in range(n_say + 1):
         p = i / n_say
         e = 1 - (1 - p) ** 3  # yavaşlayarak dur
-        yazi = _re.sub(r"\d+", lambda m: str(int(round(int(m.group()) * e))), g["buyuk"])
+        def _say(m):  # "1.000" gibi binlik noktalı sayıları tek sayı say, sonucu yine noktalı yaz
+            ham = m.group(); n = int(ham.replace(".", "")); v = int(round(n * e))
+            return f"{v:,}".replace(",", ".") if "." in ham else str(v)
+        yazi = _re.sub(r"\d{1,3}(?:\.\d{3})+|\d+", _say, g["buyuk"])
         im = ust_rakam(dict(g, buyuk=yazi))
         a = min(1.0, (i / fps) / 0.35)  # ilk 0,35 sn yumuşak beliriş
         if a < 1:
