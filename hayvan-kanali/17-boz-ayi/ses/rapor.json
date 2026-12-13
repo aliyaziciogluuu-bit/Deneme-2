@@ -199,11 +199,12 @@
   "yama": "sahne_02.wav içine yamandı (19.22 sn)"
  },
  "027": {
-  "yazi": "O zaman kaçmak neden sorun olsun? Amerikan Milli Park Servisi'ne göre kaçmak saldırıya yol açabilir.",
-  "duyulan": "O zaman kaçmak neden sorun olsun? Amerikan Milli Park Servisi'ne göre kaçmak saldırıya yol açabilir.",
+  "yazi": "O zaman kaçmak neden sorun olsun? Çünkü kaçmak, saldırıyı başlatabilir.",
+  "duyulan": "O zaman kaçmak neden sorun olsun? Çünkü kaçmak saldırıyı başlatabilir.",
   "hata": 0,
-  "sure": 7.55,
-  "uygun": true
+  "sure": 5.98,
+  "uygun": true,
+  "tek_basina": true
  },
  "028": {
   "yazi": "Ayı köpekler gibi kaçanı kovalıyor, demek ki ilk içgüdün tehlikeli olabilir. Kaçmak olmazsa elinde ne var?",
@@ -213,11 +214,12 @@
   "uygun": true
  },
  "029": {
-  "yazi": "Rehbere göre ayı hareketsizse yavaşça yana çekilmek öneriliyor. Yürürken önceden ses çıkarmak da ayının seni fark etmesini sağlıyor.",
-  "duyulan": "Rehbere göre, ayı hareketsizse yavaşça yana çekilmek öneriliyor. Yürürken önceden ses çıkarmak da ayının seni fark etmesini sağlıyor.",
+  "yazi": "Ayı hareketsizse yavaşça yana çekilmek en iyisi. Yürürken ses çıkarırsan ayı seni önceden fark ediyor.",
+  "duyulan": "Ayı hareketsizse, yavaşça yana çekilmek en iyisi. Yürürken ses çıkarırsan, ayı seni önceden fark ediyor.",
   "hata": 0,
-  "sure": 9.56,
-  "uygun": true
+  "sure": 10.0,
+  "uygun": true,
+  "tek_basina": true
  },
  "030": {
   "yazi": "Konuşma ve alkış, zilden daha etkili. Geç yaz ve sonbaharda ayı yemeğe dalıyor, seni fark etmeyebilir.",
@@ -263,12 +265,12 @@
   "uygun": true
  },
  "036": {
-  "yazi": "Yüksel ve Ambarlı'nın iki bin yirmi dört çalışması, Artvin'in Şavşat ilçesinde tasmalı ayıların konum verilerini kullandı.",
-  "duyulan": "Yüksel ve Ambarlı'nın 2024 çalışması, Artvin'in Şavşat ilçesinde tasmalı ayıların konum verilerini kullandı.",
+  "yazi": "Şavşat'ta araştırmacılar tasmalı ayıların izini gece gündüz sürdü.",
+  "duyulan": "Şavşat'ta araştırmacılar tasmalı ayıların izini gece gündüz sürdü.",
   "hata": 0,
-  "sure": 9.14,
+  "sure": 5.72,
   "uygun": true,
-  "yama": "sahne_03.wav içine yamandı (6.28 sn)"
+  "tek_basina": true
  },
  "037": {
   "yazi": "Sonuç şaşırtıcı: ayı gündüz orman örtüsüne saklanıyor, geceleri meyve ve sebze bahçelerine yaklaşıyor.",
@@ -344,11 +346,12 @@
   "yama": "sahne_03.wav içine yamandı (96.33 sn)"
  },
  "047": {
-  "yazi": "Türkiye'de bunun payını ölçen bir çalışma bulamadık. Türkiye'deki ayılar somonu bol bazı akrabalarından küçük.",
-  "duyulan": "Türkiye'de bunun payını ölçen bir çalışma bulamadık. Türkiye'deki ayılar, somonu bol bazı akrabalarından küçük.",
+  "yazi": "Türkiye'deki ayılar, somonu bol bazı akrabalarından küçük.",
+  "duyulan": "Türkiye'deki ayılar, somonu bol bazı akrabalarından küçük.",
   "hata": 0,
-  "sure": 7.78,
-  "uygun": true
+  "sure": 5.03,
+  "uygun": true,
+  "tek_basina": true
  },
  "048": {
   "yazi": "Bir nedeni, somon ve et bulmanın zor olması sayılıyor. Peki ülkede kaç ayı var?",
@@ -404,12 +407,12 @@
   "yama": "sahne_04.wav içine yamandı (42.84 sn)"
  },
  "055": {
-  "yazi": "Ambarlı ve arkadaşlarının iki bin on sekizde yayımlanan çalışması, ayıların kaşındığı ağaçlardan toplanan kılları inceledi.",
-  "duyulan": "Ambarlı ve arkadaşlarının 2018'de yayımlanan çalışması, ayıların kaşındığı ağaçlardan toplanan kılları inceledi.",
+  "yazi": "Araştırmacılar, ayıların kaşındığı ağaçlardaki kılları inceledi.",
+  "duyulan": "Araştırmacılar ayıların kaşındığı ağaçlardaki kılları inceledi.",
   "hata": 0,
-  "sure": 8.81,
+  "sure": 4.5,
   "uygun": true,
-  "yama": "sahne_04.wav içine yamandı (51.42 sn)"
+  "tek_basina": true
  },
  "056": {
   "yazi": "Genetik sonuçlar ayıların yaşam alanı parçaları arasında gezdiğini gösterdi. Yol ve baraj yapımı bu geçitleri tehdit ediyor.",
@@ -564,18 +567,20 @@
   "yama": "sahne_06.wav içine yamandı (61.71 sn)"
  },
  "077": {
-  "yazi": "Anneyle yavrunun arasına girilmemesi özellikle vurgulanıyor. Yavru tek başına görünse bile anne yakında olabilir.",
-  "duyulan": "Anne ile yavrunun arasına girilmemesi özellikle vurgulanıyor. Yavru tek başına görünse bile anne yakında olabilir.",
+  "yazi": "En tehlikelisi, anneyle yavrunun arasında kalmak. Yavru tek başına görünse bile anne yakında olabilir.",
+  "duyulan": "En tehlikelisi, anne ile yavrunun arasında kalmak. Yavru tek başına görünse bile anne yakında olabilir.",
   "hata": 0,
-  "sure": 7.54,
-  "uygun": true
+  "sure": 9.1,
+  "uygun": true,
+  "tek_basina": true
  },
  "078": {
-  "yazi": "Rehbere göre anne seni yavrusuna tehdit sayarsa saldırı ihtimali çok artıyor. İki iri ayı karşılaşınca ne oluyor?",
-  "duyulan": "Rehbere göre, anne seni yavrusuna tehdit sayarsa, saldırı ihtimali çok artıyor. İki iri ayı karşılaşınca ne oluyor?",
+  "yazi": "Anne seni yavrusuna tehdit sayarsa saldırı ihtimali çok artıyor. İki iri ayı karşılaşınca ne oluyor?",
+  "duyulan": "Anne seni, yavrusuna tehdit sayarsa, saldırı ihtimali çok artıyor. İki iri ayı karşılaşınca ne oluyor?",
   "hata": 0,
-  "sure": 8.24,
-  "uygun": true
+  "sure": 8.77,
+  "uygun": true,
+  "tek_basina": true
  },
  "079": {
   "yazi": "Cevap Alaska'da, bir şelalenin başında: somonlar suyun üstünde sıçrıyor ve iki iri erkek ayı aynı taşa doğru yürüyor.",
@@ -776,12 +781,12 @@
   "uygun": true
  },
  "107": {
-  "yazi": "Kadın hafif yaralandı, sonradan tıbbi yardımı reddetti. Park biyoloğuna göre bu, büyük olasılıkla yavrusunu koruyan bir annenin tepkisiydi.",
-  "duyulan": "Kadın hafif yaralandı. Sonradan tıbbi yardımı reddetti. Park biyoloğuna göre bu büyük olasılıkla yavrusunu koruyan bir annenin tepkisiydi.",
+  "yazi": "Kadın hafif yaralandı, sonradan tıbbi yardımı reddetti. Büyük olasılıkla yavrusunu koruyan bir anneydi.",
+  "duyulan": "Kadın hafif yaralandı, sonradan tıbbi yardımı reddetti. Büyük olasılıkla yavrusunu koruyan bir anneydi.",
   "hata": 0,
-  "sure": 11.74,
+  "sure": 8.75,
   "uygun": true,
-  "yama": "sahne_08.wav içine yamandı (54.72 sn)"
+  "tek_basina": true
  },
  "108": {
   "yazi": "Park, doğal koruma davranışı gösteren ayıya işlem yapmadı. O yıl Yellowstone'da bildirilen ilk ayı yaralanması buydu.",
@@ -1022,18 +1027,20 @@
   "yama": "sahne_09.wav içine yamandı (0.00 sn)"
  },
  "141": {
-  "yazi": "Park biyoloğuna göre grup hazırlıklı ve soğukkanlıydı. Bildiri, grubun kaçıp kaçmadığını yazmıyor.",
-  "duyulan": "Park biyoloğuna göre grup hazırlıklı ve soğukkanlıydı. Bildiri grubun kaçıp kaçmadığını yazmıyor.",
+  "yazi": "Grup hazırlıklı ve soğukkanlıydı.",
+  "duyulan": "Grup hazırlıklı ve soğukkanlıydı.",
   "hata": 0,
-  "sure": 6.46,
-  "uygun": true
+  "sure": 3.46,
+  "uygun": true,
+  "tek_basina": true
  },
  "142": {
-  "yazi": "Amerikan parklarında çoğu karşılaşma yaralanmasız bitiyor ve saldırılar nadir. Ama ağır yaralanma ve ölüm de olabiliyor.",
-  "duyulan": "Amerikan parklarında çoğu karşılaşma yaralanmasız bitiyor ve saldırılar nadir ama ağır yaralanma ve ölüm de olabiliyor.",
+  "yazi": "Çoğu karşılaşma yaralanmasız bitiyor. Ama bazıları ağır yaralanmayla, hatta ölümle bitiyor.",
+  "duyulan": "Çoğu karşılaşma, yaralanmasız bitiyor ama bazıları ağır yaralanmayla hatta ölümle bitiyor.",
   "hata": 0,
-  "sure": 8.66,
-  "uygun": true
+  "sure": 9.12,
+  "uygun": true,
+  "tek_basina": true
  },
  "143": {
   "yazi": "Kaçmalı mıydın? Kısa cevap: kaçmak saldırıya yol açabilir. Peki ayı gerçekten saldırırsa ne olur?",
@@ -1043,11 +1050,12 @@
   "uygun": true
  },
  "144": {
-  "yazi": "Rehbere göre boz ayı saldırırsa yüzüstü yatılıyor, eller ensede, çanta sırtta. Saldırı sürerse var gücüyle karşı konuluyor.",
-  "duyulan": "Rehbere göre Boza'yı saldırırsa yüzüstü yatılıyor, eller ense de çanta sırtta. Saldırı sürerse var gücüyle karşı konuluyor.",
+  "yazi": "Boz ayı saldırırsa yüzüstü yatılıyor, eller ensede, çanta sırtta. Saldırı sürerse var gücüyle karşı konuluyor.",
+  "duyulan": "Boza'yı saldırırsa yüzüstü yatılıyor, eller ense de çanta sırtta. Saldırı sürerse var gücüyle karşı konuluyor.",
   "hata": 0,
-  "sure": 9.14,
-  "uygun": true
+  "sure": 10.27,
+  "uygun": true,
+  "tek_basina": true
  },
  "145": {
   "yazi": "Ayı gittiğinden emin olunana kadar birkaç dakika kalkılmıyor. Amerika'daki kara ayıda tam tersi: karşı koymak.",
