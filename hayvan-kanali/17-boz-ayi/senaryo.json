@@ -415,16 +415,18 @@
      "goruntu": "honey dripping honeycomb"
     },
     {
-     "yazi": "Bir başka kaynağa göre ayı, kovandaki larvaları da yiyebiliyor.",
-     "goruntu": "bee larvae honeycomb frame"
+     "yazi": "Kovandaki larvaları da yiyebiliyor.",
+     "goruntu": "bee larvae honeycomb frame",
+     "eski_yazi": "Bir başka kaynağa göre ayı, kovandaki larvaları da yiyebiliyor."
     },
     {
      "yazi": "Ayı kovana rastgele mi geliyor?",
      "goruntu": "brown bear forest edge"
     },
     {
-     "yazi": "Derlemeye göre baskınlar iki mevsimde yoğunlaşıyor.",
-     "goruntu": "grafik: iki mevsim kartı, ilkbahar ve sonbahar"
+     "yazi": "Baskınlar iki mevsimde yoğunlaşıyor.",
+     "goruntu": "grafik: iki mevsim kartı, ilkbahar ve sonbahar",
+     "eski_yazi": "Derlemeye göre baskınlar iki mevsimde yoğunlaşıyor."
     },
     {
      "yazi": "İlkbaharda ayı kış uykusundan aç çıkıyor.",
@@ -459,12 +461,9 @@
      "goruntu": "hives hillside"
     },
     {
-     "yazi": "Derleme bunu bir iş güvenliği sorunu sayıyor.",
-     "goruntu": "beekeeper working hives"
-    },
-    {
-     "yazi": "Ayının geceleri beslenmeyi sevdiği de yazılıyor.",
-     "goruntu": "dark forest night"
+     "yazi": "Ayı geceleri beslenmeyi seviyor.",
+     "goruntu": "dark forest night",
+     "eski_yazi": "Ayının geceleri beslenmeyi sevdiği de yazılıyor."
     },
     {
      "yazi": "Arıcılar bu yüzden elektrikli çit kuruyor.",
@@ -483,20 +482,18 @@
      "goruntu": "guard dog mountain pasture"
     },
     {
-     "yazi": "Yine de karşılaşma ihtimali artıyor, diyor derleme.",
-     "goruntu": "brown bear forest edge dusk"
+     "yazi": "Yine de karşılaşma ihtimali artıyor.",
+     "goruntu": "brown bear forest edge dusk",
+     "eski_yazi": "Yine de karşılaşma ihtimali artıyor, diyor derleme."
     },
     {
-     "yazi": "Derleme, arıcıların bazen en verimli yerlere kovan koyamadığını da yazıyor.",
-     "goruntu": "apiary meadow flowers"
+     "yazi": "Arıcılar bazen en verimli yerlere kovan koyamıyor.",
+     "goruntu": "apiary meadow flowers",
+     "eski_yazi": "Derleme, arıcıların bazen en verimli yerlere kovan koyamadığını da yazıyor."
     },
     {
      "yazi": "Ayı yalnız balı değil, arıcının işini de etkiliyor.",
      "goruntu": "beekeeper hives meadow"
-    },
-    {
-     "yazi": "Ayılar ekili alana, hayvana ve kovana zarar veriyor.",
-     "goruntu": "farm mountain village"
     },
     {
      "yazi": "Peki o kovanın başında ayıyla göz göze gelirsen?",
@@ -518,10 +515,6 @@
      "goruntu": "brown bear turning head forest"
     },
     {
-     "yazi": "Derleme önce ayının gözünden başlıyor.",
-     "goruntu": "brown bear eye close up"
-    },
-    {
      "yazi": "Ayının görmesi oldukça zayıf.",
      "goruntu": "brown bear sniffing air"
     },
@@ -530,124 +523,88 @@
      "goruntu": "brown bear standing on hind legs"
     },
     {
-     "yazi": "Ayakta duran ayı çoğu zaman meraklı, diyor derleme.",
-     "goruntu": "brown bear standing meadow"
-    },
-    {
-     "yazi": "Rehbere göre ayağa kalkmak, daha iyi görmek ve koklamak için.",
-     "goruntu": "brown bear standing on hind legs"
+     "yazi": "Ayakta duran ayı çoğu zaman meraklı.",
+     "goruntu": "brown bear standing meadow",
+     "eski_yazi": "Ayakta duran ayı çoğu zaman meraklı, diyor derleme."
     },
     {
      "yazi": "Ayı seni tanıyınca ne yapıyor?",
      "goruntu": "brown bear looking"
     },
     {
-     "yazi": "Derlemeye göre ayı, insanı tanıyınca uzaklaşmayı tercih ediyor.",
-     "goruntu": "brown bear walking away forest"
+     "yazi": "İnsanı tanıyınca uzaklaşmayı tercih ediyor.",
+     "goruntu": "brown bear walking away forest",
+     "eski_yazi": "Derlemeye göre ayı, insanı tanıyınca uzaklaşmayı tercih ediyor."
     },
     {
      "yazi": "O zaman kaçmak neden sorun olsun?",
      "goruntu": "hiker running forest back view"
     },
     {
-     "yazi": "Derleme açık yazıyor: kaçmak ayı saldırısına yol açabilir.",
-     "goruntu": "grafik: kaynak kartı, tek alıntı"
+     "yazi": "Amerikan Milli Park Servisi'ne göre kaçmak saldırıya yol açabilir.",
+     "goruntu": "grafik: kaynak kartı, tek alıntı",
+     "eski_yazi": "Derleme açık yazıyor: kaçmak ayı saldırısına yol açabilir."
     },
     {
-     "yazi": "Gerekçesini ayının hızıyla açıklıyor.",
-     "goruntu": "brown bear running grass"
+     "yazi": "Ayı, köpekler gibi kaçanı kovalıyor.",
+     "goruntu": "brown bear running grass",
+     "eski_yazi": "Rehber ayrıca, ayının köpekler gibi kaçanı kovaladığını yazıyor."
     },
     {
-     "yazi": "Rehber ayrıca, ayının köpekler gibi kaçanı kovaladığını yazıyor.",
-     "goruntu": "brown bear running grass"
+     "yazi": "Demek ki ilk içgüdün tehlikeli olabilir. Kaçmak olmazsa elinde ne var?",
+     "goruntu": "hiker stopping forest back view",
+     "eski_yazi": "Demek ki bu kaynağa göre ilk içgüdün tehlikeli olabilir."
     },
     {
-     "yazi": "Bu bölümde Amerikan Milli Park Servisi'ni kaynak gösteriyor.",
-     "goruntu": "grafik: kaynak kartı: derleme, iki bin on sekiz"
-    },
-    {
-     "yazi": "Demek ki bu kaynağa göre ilk içgüdün tehlikeli olabilir.",
-     "goruntu": "hiker stopping forest back view"
-    },
-    {
-     "yazi": "Derleme ayı hareketsizse yavaşça yana çekilmeyi anlatıyor.",
-     "goruntu": "hiker walking slowly mountain trail"
-    },
-    {
-     "yazi": "Rehbere göre çoğu ayı saldırmak istemiyor, yalnız bırakılmak istiyor.",
-     "goruntu": "brown bear forest shy"
+     "yazi": "Ayı hareketsizse yavaşça yana çekilmek öneriliyor.",
+     "goruntu": "hiker walking slowly mountain trail",
+     "eski_yazi": "Derleme ayı hareketsizse yavaşça yana çekilmeyi anlatıyor."
     },
     {
      "yazi": "Yürürken önceden ses çıkarmak, ayının seni fark etmesini sağlıyor.",
      "goruntu": "mountain trail walking hikers"
     },
     {
-     "yazi": "Rehber, konuşmanın ve alkışın zilden daha etkili olduğunu yazıyor.",
-     "goruntu": "hikers walking trail forest group"
-    },
-    {
-     "yazi": "Amaç ayının seni önceden fark etmesi.",
-     "goruntu": "forest trail morning"
+     "yazi": "Rehbere göre konuşma ve alkış zilden daha etkili.",
+     "goruntu": "hikers walking trail forest group",
+     "eski_yazi": "Rehber, konuşmanın ve alkışın zilden daha etkili olduğunu yazıyor."
     },
     {
      "yazi": "Geç yaz ve sonbaharda ayı yemeğe dalıyor, seni fark etmeyebilir.",
      "goruntu": "brown bear eating berries autumn"
     },
     {
-     "yazi": "Ayı seni fark ettikten sonra rehber alçak sesle konuşmayı yazıyor.",
-     "goruntu": "man talking mountain trail"
+     "yazi": "Ayı seni fark edince alçak sesle konuşmak öneriliyor.",
+     "goruntu": "man talking mountain trail",
+     "eski_yazi": "Ayı seni fark ettikten sonra rehber alçak sesle konuşmayı yazıyor."
     },
     {
-     "yazi": "Çığlık ve ani hareket saldırıyı tetikleyebilir, diyor rehber.",
-     "goruntu": "forest trail quiet"
+     "yazi": "Çığlık ve ani hareket saldırıyı tetikleyebilir.",
+     "goruntu": "forest trail quiet",
+     "eski_yazi": "Çığlık ve ani hareket saldırıyı tetikleyebilir, diyor rehber."
     },
     {
-     "yazi": "Ayı bazen yaklaşıp son anda dönüyor; buna blöf saldırısı diyorlar.",
-     "goruntu": "brown bear standing meadow distance"
-    },
-    {
-     "yazi": "Rehbere göre blöf sırasında bile kaçmak saldırıyı tetikleyebilir.",
-     "goruntu": "hiker standing still forest back view"
-    },
-    {
-     "yazi": "Bu bölüm derlemeye ve Amerikan Milli Park Servisi rehberine dayanıyor.",
-     "goruntu": "grafik: kaynak kartı: derleme ve rehber"
-    },
-    {
-     "yazi": "Rehber Amerika'daki parklar için yazılmış; öneriler bölgeden bölgeye değişiyor.",
-     "goruntu": "grafik: harita kartı, Amerika ve Türkiye işaretli"
-    },
-    {
-     "yazi": "Rehbere göre en önemli şeylerden bazıları: uzak durmak ve ayıyı şaşırtmamak.",
-     "goruntu": "brown bear forest edge distance"
-    },
-    {
-     "yazi": "Rehberin kendi sözü: hiçbir yöntem güvenliği garanti etmiyor.",
-     "goruntu": "grafik: büyük kart: GARANTİ YOK"
-    },
-    {
-     "yazi": "Düşün: ayı ayakta duruyor, sen yerinden kıpırdamıyorsun.",
-     "goruntu": "brown bear standing meadow distance"
-    },
-    {
-     "yazi": "Derleme bu anı ayının seni anlamaya çalıştığı an olarak anlatıyor.",
-     "goruntu": "brown bear standing looking"
+     "yazi": "Ayı bazen yaklaşıp son anda dönüyor: blöf saldırısı.",
+     "goruntu": "brown bear standing meadow distance",
+     "eski_yazi": "Ayı bazen yaklaşıp son anda dönüyor; buna blöf saldırısı diyorlar."
     },
     {
      "yazi": "Ağaca çıkarsan kurtulur musun?",
      "goruntu": "forest tree trunk looking up"
     },
     {
-     "yazi": "Rehber açıkça ağaca çıkma diyor.",
-     "goruntu": "bear climbing tree"
+     "yazi": "Rehber ağaca çıkmayı önermiyor.",
+     "goruntu": "bear climbing tree",
+     "eski_yazi": "Rehber açıkça ağaca çıkma diyor."
     },
     {
      "yazi": "Boz ayı da Amerika'daki kara ayı da ağaca tırmanabilir.",
      "goruntu": "bear climbing tree"
     },
     {
-     "yazi": "Ayıdan hızlı koşamayacağını da hızlı tırmanamayacağını da yazıyor.",
-     "goruntu": "hiker forest tree trunk looking up"
+     "yazi": "İnsan ne ayıdan hızlı koşabilir ne hızlı tırmanabilir. Ayı geceleri nerede?",
+     "goruntu": "hiker forest tree trunk looking up",
+     "eski_yazi": "Ayıdan hızlı koşamayacağını da hızlı tırmanamayacağını da yazıyor."
     }
    ],
    "ad_eski": "Göz göze gelince kaçmak ne yapar?",
@@ -665,10 +622,6 @@
      "goruntu": "wildlife researcher forest"
     },
     {
-     "yazi": "Veriler iki bin yirmi bir ile iki bin yirmi üç arasında toplandı.",
-     "goruntu": "grafik: tarih damgası, 2021–2023"
-    },
-    {
      "yazi": "Sonuç şaşırtıcı: ayı gündüz orman örtüsüne saklanıyor.",
      "goruntu": "dense forest daylight"
     },
@@ -677,24 +630,18 @@
      "goruntu": "vegetable garden night"
     },
     {
-     "yazi": "Ayı gündüz ormanda, gece köyün kıyısında.",
-     "goruntu": "grafik: gündüz-gece iki kart, orman ve bahçe"
-    },
-    {
      "yazi": "Araştırmacılar bunun nedenini beslenme olarak düşünüyor.",
      "goruntu": "apple tree orchard mountain"
     },
     {
-     "yazi": "Çalışmada meyve bahçeleri ve meralar, ayının en çok bulunduğu yerler arasında.",
-     "goruntu": "mountain pasture meadow village"
+     "yazi": "Meyve bahçeleri ve meralar, ayının en çok bulunduğu yerler arasında.",
+     "goruntu": "mountain pasture meadow village",
+     "eski_yazi": "Çalışmada meyve bahçeleri ve meralar, ayının en çok bulunduğu yerler arasında."
     },
     {
-     "yazi": "Üçüncü sınıf, çoğu ormanla kaplı dağınık kırsal yapı.",
-     "goruntu": "mountain hamlet wooden houses"
-    },
-    {
-     "yazi": "Çalışma, bu tercihin insan-ayı çatışmasına yol açabileceğini söylüyor.",
-     "goruntu": "mountain village fence"
+     "yazi": "Bu tercih insan-ayı çatışmasına yol açabilir.",
+     "goruntu": "mountain village fence",
+     "eski_yazi": "Çalışma, bu tercihin insan-ayı çatışmasına yol açabileceğini söylüyor."
     },
     {
      "yazi": "Araştırmacılar bunu, ayının mevsimlik yerleşimlere ve köylere itilmesiyle açıklıyor.",
@@ -705,20 +652,13 @@
      "goruntu": "farmer night watch field"
     },
     {
-     "yazi": "Çalışma ayı için en uygun yüksekliği bin ile iki bin metre buldu.",
-     "goruntu": "mountain forest slope aerial"
+     "yazi": "Ayı için en uygun yükseklik bin ile iki bin metre.",
+     "goruntu": "mountain forest slope aerial",
+     "eski_yazi": "Çalışma ayı için en uygun yüksekliği bin ile iki bin metre buldu."
     },
     {
      "yazi": "Ayının asıl evi hâlâ ibreli ve yapraklı ormanlar.",
      "goruntu": "coniferous deciduous forest aerial"
-    },
-    {
-     "yazi": "Sonuç, ayıların insandan tamamen kopuk yaşamadığını gösteriyor.",
-     "goruntu": "mountain village forest edge"
-    },
-    {
-     "yazi": "Şavşat'ın nüfusu yazın yaylacılarla ve gurbetçilerle belirgin artıyor.",
-     "goruntu": "highland village summer"
     },
     {
      "yazi": "Peki ayı bahçede ne arıyor?",
@@ -733,79 +673,57 @@
      "goruntu": "oak forest autumn acorns"
     },
     {
-     "yazi": "Amerika'da bir parkta boz ayılar günde yaklaşık on dört kiloya kadar yiyor.",
-     "goruntu": "brown bear feeding autumn"
-    },
-    {
      "yazi": "Boz ayı kamburlu omuzu, çukur yüzü ve uzun pençeleriyle tanınıyor.",
      "goruntu": "brown bear face profile"
     },
     {
-     "yazi": "Uzun ve güçlü pençeleriyle yiyecek kazıyor, meyve topluyor.",
-     "goruntu": "brown bear digging ground"
+     "yazi": "Boz ayı karışık beslenen bir hayvan.",
+     "goruntu": "wild berries forest",
+     "eski_yazi": "Rehbere göre boz ayı karışık beslenen bir hayvan."
     },
     {
-     "yazi": "Renkleri siyahtan sarıya kadar değişebiliyor.",
-     "goruntu": "brown bear blonde fur meadow"
-    },
-    {
-     "yazi": "Rehbere göre boz ayı karışık beslenen bir hayvan.",
-     "goruntu": "wild berries forest"
-    },
-    {
-     "yazi": "Rehbere göre ayılar baharda çayırlarda ot ve kök kazıyor.",
-     "goruntu": "spring meadow grass shoots"
+     "yazi": "Baharda çayırlarda ot ve kök kazıyor.",
+     "goruntu": "spring meadow grass shoots",
+     "eski_yazi": "Rehbere göre ayılar baharda çayırlarda ot ve kök kazıyor."
     },
     {
      "yazi": "Böcek ve leşle de besleniyor.",
      "goruntu": "brown bear foraging forest"
     },
     {
-     "yazi": "Hem otçul hem etçil olması, onu farklı yaşam alanlarına uydurmuş.",
-     "goruntu": "brown bear mountain meadow"
-    },
-    {
-     "yazi": "Rehbere göre boz ayı zeki, meraklı ve yiyecek bulmakta usta.",
-     "goruntu": "brown bear face close up"
+     "yazi": "Boz ayı zeki ve yiyecek bulmakta usta.",
+     "goruntu": "brown bear face close up",
+     "eski_yazi": "Rehbere göre boz ayı zeki, meraklı ve yiyecek bulmakta usta."
     },
     {
      "yazi": "Mısır tarlası ne olacak?",
      "goruntu": "corn field night"
     },
     {
-     "yazi": "Bir başka kaynağa göre boz ayılar insanın ektiği mısırı da yiyor.",
-     "goruntu": "corn field close up"
+     "yazi": "Boz ayılar insanın ektiği mısırı da yiyor.",
+     "goruntu": "corn field close up",
+     "eski_yazi": "Bir başka kaynağa göre boz ayılar insanın ektiği mısırı da yiyor."
     },
     {
      "yazi": "Buğday ve karpuz da aynı listede.",
      "goruntu": "wheat field"
     },
     {
-     "yazi": "Türkiye'de ayının mısırdaki payını ölçen bir çalışma bulamadık.",
-     "goruntu": "corn field aerial"
-    },
-    {
-     "yazi": "Rehber, ayıların en çok şafakta, akşam ve gece hareketli olduğunu yazıyor.",
-     "goruntu": "brown bear dusk forest"
-    },
-    {
-     "yazi": "İnsana yakın yaşayanlar daha çok geceleri hareket ediyor, deniyor.",
-     "goruntu": "night forest dark"
+     "yazi": "Türkiye'de bunun payını ölçen bir çalışma bulamadık.",
+     "goruntu": "corn field aerial",
+     "eski_yazi": "Türkiye'de ayının mısırdaki payını ölçen bir çalışma bulamadık."
     },
     {
      "yazi": "Türkiye'deki ayılar, somonu bol bazı akrabalarından küçük.",
      "goruntu": "brown bear walking meadow"
     },
     {
-     "yazi": "Derlemeye göre bunun bir nedeni, somon ve et bulmanın zor olması.",
-     "goruntu": "salmon river"
+     "yazi": "Bir nedeni, somon ve et bulmanın zor olması.",
+     "goruntu": "salmon river",
+     "eski_yazi": "Derlemeye göre bunun bir nedeni, somon ve et bulmanın zor olması."
     },
     {
-     "yazi": "Dişiler erkeklerden yüzde sekiz ile on kadar küçük.",
-     "goruntu": "grafik: iki çubuk, dişi ve erkek"
-    },
-    {
-     "yazi": "Peki ülkede kaç ayı var?",
+     "yazi": "Ülkede kaç ayı var?",
      "goruntu": "brown bear forest"
     }
    ],
@@ -816,8 +734,9 @@
    "ad": "IV. Sayım",
    "cumleler": [
     {
-     "yazi": "Bir derleme üç bin dört yüz ile dört bin arası tahmin ediyor.",
-     "goruntu": "grafik: büyük rakam aralığı, 3400–4000"
+     "yazi": "Tahminler üç bin dört yüz ile dört bin arasında.",
+     "goruntu": "grafik: büyük rakam aralığı, 3400–4000",
+     "eski_yazi": "Bir derleme üç bin dört yüz ile dört bin arası tahmin ediyor."
     },
     {
      "yazi": "Ayı en çok Karadeniz ve Doğu Anadolu bölgelerinde yaşıyor.",
@@ -828,12 +747,14 @@
      "goruntu": "grafik: aynı harita, Kuzeybatı Anadolu ve Akdeniz açık altın"
     },
     {
-     "yazi": "Aynı derleme güncel veri olmadığını da yazıyor.",
-     "goruntu": "grafik: aynı kart, soru işareti"
+     "yazi": "Ama güncel veri yok.",
+     "goruntu": "grafik: aynı kart, soru işareti",
+     "eski_yazi": "Aynı derleme güncel veri olmadığını da yazıyor."
     },
     {
-     "yazi": "Başka bir çalışma, Kuzeydoğu Anadolu'daki ana nüfusu iki binden fazla birey yazıyor.",
-     "goruntu": "grafik: aralığın yanında iki bin çizgisi"
+     "yazi": "Kuzeydoğu Anadolu'daki ana nüfus için iki binden fazla birey deniyor.",
+     "goruntu": "grafik: aralığın yanında iki bin çizgisi",
+     "eski_yazi": "Başka bir çalışma, Kuzeydoğu Anadolu'daki ana nüfusu iki binden fazla birey yazıyor."
     },
     {
      "yazi": "Kesin sayıyı kimse bilmiyor.",
@@ -848,10 +769,6 @@
      "goruntu": "mountain valley aerial"
     },
     {
-     "yazi": "Bir araştırmada Artvin ve Bayburt'ta en az kırk sekiz ayı saptandı.",
-     "goruntu": "grafik: büyük rakam, 48"
-    },
-    {
      "yazi": "Artvin'de bir vadideki örneklemeden yüz kilometrekareye yirmi ayı düşebileceği çıkıyor.",
      "goruntu": "grafik: yüz kilometrekare karesi, yirmi nokta"
     },
@@ -860,12 +777,9 @@
      "goruntu": "grafik: harita, Artvin işaretli"
     },
     {
-     "yazi": "Kaçkar çalışması, ayıların geleceğini tam değerlendirmenin henüz mümkün olmadığını söylüyor.",
-     "goruntu": "grafik: soru işareti kartı"
-    },
-    {
-     "yazi": "Araştırmacılar bu nüfusun gelecekte genetik yedek olabileceğini yazıyor.",
-     "goruntu": "brown bear forest mountains"
+     "yazi": "Bu nüfus gelecekte genetik yedek olabilir.",
+     "goruntu": "brown bear forest mountains",
+     "eski_yazi": "Araştırmacılar bu nüfusun gelecekte genetik yedek olabileceğini yazıyor."
     },
     {
      "yazi": "Araştırmacılar ayıların kaşındığı ağaçlardan kıl topladı.",
@@ -880,24 +794,9 @@
      "goruntu": "dam construction aerial"
     },
     {
-     "yazi": "Derleme ayının evini küçülten nedenleri tek tek sayıyor.",
-     "goruntu": "forest clearing aerial"
-    },
-    {
-     "yazi": "Hidroelektrik santralleri, yol yapımı ve madencilik bunların arasında.",
-     "goruntu": "road construction mountain aerial"
-    },
-    {
-     "yazi": "Kentleşme ve korunan alanlardaki yapılaşma da listede.",
-     "goruntu": "construction site mountain"
-    },
-    {
-     "yazi": "Orman kesimi, kış uykusu ve yavru yetiştirme alanlarını yok edebiliyor.",
-     "goruntu": "logging forest aerial"
-    },
-    {
-     "yazi": "Yüksek rakıma açılan yollar da tehdit olarak anılıyor.",
-     "goruntu": "mountain road aerial"
+     "yazi": "Hidroelektrik santralleri, yol yapımı ve madencilik ayının evini küçültüyor.",
+     "goruntu": "road construction mountain aerial",
+     "eski_yazi": "Hidroelektrik santralleri, yol yapımı ve madencilik bunların arasında."
     },
     {
      "yazi": "Zarar veren ayı, insandan da zarar görüyor.",
@@ -908,16 +807,18 @@
      "goruntu": "national park forest"
     },
     {
-     "yazi": "Derlemeye göre ayı sayısının Orta Anadolu'da arttığı gözlendi.",
-     "goruntu": "grafik: Türkiye haritası, Orta Anadolu işaretli"
+     "yazi": "Orta Anadolu'da ayı sayısının arttığı gözlendi.",
+     "goruntu": "grafik: Türkiye haritası, Orta Anadolu işaretli",
+     "eski_yazi": "Derlemeye göre ayı sayısının Orta Anadolu'da arttığı gözlendi."
     },
     {
      "yazi": "Akdeniz ve Ege'de de aynı gözlem var.",
      "goruntu": "grafik: aynı harita, kıyı bölgeleri yanıyor"
     },
     {
-     "yazi": "Ayı sana düşündüğünden yakın olabilir.",
-     "goruntu": "mountain village forest edge"
+     "yazi": "Ayı sana düşündüğünden yakın olabilir. Peki onu sana kim yaklaştırıyor?",
+     "goruntu": "mountain village forest edge",
+     "eski_yazi": "Ayı sana düşündüğünden yakın olabilir."
     }
    ],
    "ad_eski": "Türkiye'de kaç ayı var?",
@@ -935,16 +836,14 @@
      "goruntu": "highland meadow picnic evening"
     },
     {
-     "yazi": "Derlemeye göre yemek kokuları, ayının arılık çevresinde görülmesini artırıyor.",
-     "goruntu": "highland plateau tents evening"
+     "yazi": "Yemek kokuları, ayının arılık çevresinde görülmesini artırıyor.",
+     "goruntu": "highland plateau tents evening",
+     "eski_yazi": "Derlemeye göre yemek kokuları, ayının arılık çevresinde görülmesini artırıyor."
     },
     {
-     "yazi": "Yayla turizmi arttı, derleme bunu da sebep sayıyor.",
-     "goruntu": "highland plateau tents"
-    },
-    {
-     "yazi": "Şavşat çalışmasında iki bin metrenin üstü ayıya az uygun çıktı.",
-     "goruntu": "high alpine meadow aerial"
+     "yazi": "Yayla turizmi arttı; bu da nedenlerden biri.",
+     "goruntu": "highland plateau tents",
+     "eski_yazi": "Yayla turizmi arttı, derleme bunu da sebep sayıyor."
     },
     {
      "yazi": "Yazın yaylacıların baskısı bunun nedenlerinden biri olabilir.",
@@ -959,12 +858,9 @@
      "goruntu": "brown bear forest edge"
     },
     {
-     "yazi": "Başka ülkelerden bir uyarı daha var.",
-     "goruntu": "grafik: harita kartı, Amerika işaretli"
-    },
-    {
-     "yazi": "Amerikan rehberine göre insan yemeği ayıyı doğal besinden uzaklaştırıyor.",
-     "goruntu": "brown bear walking meadow"
+     "yazi": "İnsan yemeği ayıyı doğal besinden uzaklaştırıyor.",
+     "goruntu": "brown bear walking meadow",
+     "eski_yazi": "Amerikan rehberine göre insan yemeği ayıyı doğal besinden uzaklaştırıyor."
     },
     {
      "yazi": "Ayılar insanı yemekle eşleştirip doğal korkusunu yitirebiliyor.",
@@ -975,16 +871,13 @@
      "goruntu": "brown bear walking meadow evening"
     },
     {
-     "yazi": "Rehber, ayının koku duyusunu mükemmel diye anlatıyor.",
-     "goruntu": "brown bear sniffing air"
+     "yazi": "Ayının koku duyusu mükemmel.",
+     "goruntu": "brown bear sniffing air",
+     "eski_yazi": "Rehber, ayının koku duyusunu mükemmel diye anlatıyor."
     },
     {
      "yazi": "Kokusu olan her şeyi yiyecek sayabiliyor.",
      "goruntu": "highland campfire cooking"
-    },
-    {
-     "yazi": "Geride kalan yemek artığı ayıyı çekebiliyor.",
-     "goruntu": "highland meadow picnic leftovers"
     },
     {
      "yazi": "Demek ki ayıyı insana yaklaştıran çoğu zaman sofra.",
@@ -1010,8 +903,9 @@
    "ad": "VI. Uzun Uyku",
    "cumleler": [
     {
-     "yazi": "Köye inen ayı kışın ortadan kayboluyor.",
-     "goruntu": "snow forest winter"
+     "yazi": "Peki köye inen ayı kışın nereye kayboluyor?",
+     "goruntu": "snow forest winter",
+     "eski_yazi": "Köye inen ayı kışın ortadan kayboluyor."
     },
     {
      "yazi": "Düşün: karlı yamaçta bir kaya yarığı, içeride bir ayı nefes alıyor.",
@@ -1038,44 +932,23 @@
      "goruntu": "bear den cave snow"
     },
     {
-     "yazi": "Besin eksikliği, hava ve insan etkisi uyandırabiliyor.",
-     "goruntu": "snowy forest road"
-    },
-    {
-     "yazi": "Bir başka kaynak, yuvanın mağara ya da kaya yarığı olabileceğini yazıyor.",
-     "goruntu": "cave entrance forest snow"
-    },
-    {
-     "yazi": "Çalışmaya göre kayalık alpin çayırlar, en yaygın kış uykusu ve bahar alanı.",
-     "goruntu": "rocky alpine meadow"
-    },
-    {
-     "yazi": "Ladin ve göknar ormanları da bu alanlar arasında.",
-     "goruntu": "spruce fir forest snow"
-    },
-    {
-     "yazi": "Yetişkin ayılar çoğunlukla yalnız; bol yiyecek bulunca bir araya gelebiliyor.",
-     "goruntu": "brown bear alone forest"
-    },
-    {
-     "yazi": "Çiftleşme mayıs ortasında başlıyor, temmuzun başı ile ortası arasında sona eriyor.",
-     "goruntu": "brown bear spring meadow flowers"
-    },
-    {
-     "yazi": "Şimdi kışın şaşırtıcı bir ayrıntısı geliyor.",
-     "goruntu": "snow forest winter dark"
+     "yazi": "Yavru ne zaman doğuyor?",
+     "goruntu": "snow forest winter dark",
+     "eski_yazi": "Şimdi kışın şaşırtıcı bir ayrıntısı geliyor."
     },
     {
      "yazi": "Dişi ayı yavruyu kış uykusunun ortasında doğuruyor.",
      "goruntu": "bear cub forest"
     },
     {
-     "yazi": "Başka bir kaynakta döllenmiş yumurta aylarca rahme tutunmuyor.",
-     "goruntu": "grafik: altı aylık gecikme çubuğu"
+     "yazi": "Döllenmiş yumurta aylarca rahme tutunmuyor.",
+     "goruntu": "grafik: altı aylık gecikme çubuğu",
+     "eski_yazi": "Başka bir kaynakta döllenmiş yumurta aylarca rahme tutunmuyor."
     },
     {
-     "yazi": "Anne yeterince kilo almadıysa embriyo tutunmayabiliyor, deniyor.",
-     "goruntu": "brown bear feeding autumn"
+     "yazi": "Anne yeterince kilo almadıysa embriyo tutunmayabilir.",
+     "goruntu": "brown bear feeding autumn",
+     "eski_yazi": "Anne yeterince kilo almadıysa embriyo tutunmayabiliyor, deniyor."
     },
     {
      "yazi": "Sonbahardaki yemek, bir sonraki yavrunun kaderini belirleyebiliyor.",
@@ -1090,12 +963,9 @@
      "goruntu": "grafik: gram kartı, yarım poundtan az (≈ 227 g altı)"
     },
     {
-     "yazi": "Bir Türk derlemesi, dişinin genellikle bir ya da iki yavru doğurduğunu yazıyor.",
-     "goruntu": "bear cubs mother meadow"
-    },
-    {
-     "yazi": "Yavrular annesinin yanında hayatta kalma becerilerini öğreniyor.",
-     "goruntu": "bear cubs foraging mother"
+     "yazi": "Dişi genellikle bir ya da iki yavru doğuruyor.",
+     "goruntu": "bear cubs mother meadow",
+     "eski_yazi": "Bir Türk derlemesi, dişinin genellikle bir ya da iki yavru doğurduğunu yazıyor."
     },
     {
      "yazi": "Yavrular baharda yuvadan anneyle çıkıyor.",
@@ -1106,24 +976,27 @@
      "goruntu": "bear cubs playing meadow"
     },
     {
-     "yazi": "Rehber, erkek ayının yavrulara tehdit olabildiğini yazıyor.",
-     "goruntu": "brown bear male forest"
+     "yazi": "Erkek ayı yavrulara tehdit olabiliyor.",
+     "goruntu": "brown bear male forest",
+     "eski_yazi": "Rehber, erkek ayının yavrulara tehdit olabildiğini yazıyor."
     },
     {
      "yazi": "Yavrulu anneyle karşılaşırsan ne olur?",
      "goruntu": "mother bear cubs forest"
     },
     {
-     "yazi": "Derleme, anneyle yavrunun arasına girilmemesini özellikle vurguluyor.",
-     "goruntu": "mother bear cubs meadow"
+     "yazi": "Anneyle yavrunun arasına girilmemesi özellikle vurgulanıyor.",
+     "goruntu": "mother bear cubs meadow",
+     "eski_yazi": "Derleme, anneyle yavrunun arasına girilmemesini özellikle vurguluyor."
     },
     {
      "yazi": "Yavru tek başına görünse bile anne yakında olabilir.",
      "goruntu": "bear cub alone meadow"
     },
     {
-     "yazi": "Anne seni yavrusuna tehdit sayarsa saldırı ihtimali çok artıyor, diyor rehber.",
-     "goruntu": "brown bear mother alert"
+     "yazi": "Rehbere göre anne seni yavrusuna tehdit sayarsa saldırı ihtimali çok artıyor. Peki iki iri ayı karşılaşınca ne oluyor?",
+     "goruntu": "brown bear mother alert",
+     "eski_yazi": "Anne seni yavrusuna tehdit sayarsa saldırı ihtimali çok artıyor, diyor rehber."
     }
    ],
    "ad_eski": "Kış gelince ayı nerede?",
@@ -1146,10 +1019,6 @@
      "ses": "Burası Katmay Milli Parkı'ndaki Bruks Şelalesi."
     },
     {
-     "yazi": "Park yönetimi orayı dünyanın en iyi ayı izleme yerlerinden biri sayıyor.",
-     "goruntu": "Katmai Brooks Falls bears fishing wide"
-    },
-    {
      "yazi": "Çünkü şelale, göç eden somonlara geçici bir engel oluşturuyor.",
      "goruntu": "Brooks Falls waterfall salmon leaping barrier"
     },
@@ -1162,8 +1031,9 @@
      "goruntu": "Katmai two bears near falls"
     },
     {
-     "yazi": "Park yönetimine göre ayılar çoğu durumda kavgadan kaçınıyor.",
-     "goruntu": "Katmai bears standing apart falls"
+     "yazi": "Ayılar çoğu durumda kavgadan kaçınıyor.",
+     "goruntu": "Katmai bears standing apart falls",
+     "eski_yazi": "Park yönetimine göre ayılar çoğu durumda kavgadan kaçınıyor."
     },
     {
      "yazi": "Çünkü pençeleri ve dişleri birbirine ciddi yara açabiliyor.",
@@ -1182,26 +1052,18 @@
      "goruntu": "Katmai bears confronting river"
     },
     {
-     "yazi": "İkincisi çiftleşme dönemi: Katmai'da en yoğun ay haziran.",
+     "yazi": "İkincisi çiftleşme dönemi.",
      "goruntu": "Katmai bears meadow summer",
-     "ses": "İkincisi çiftleşme dönemi: Katmay'da en yoğun ay haziran."
+     "ses": "İkincisi çiftleşme dönemi.",
+     "eski_yazi": "İkincisi çiftleşme dönemi: Katmai'da en yoğun ay haziran."
     },
     {
      "yazi": "Erkekler dişiyi bir hafta ya da daha uzun kovalayabiliyor.",
      "goruntu": "Katmai male bear following female"
     },
     {
-     "yazi": "Katmai'daki baskın bir erkek, dişileri de savunabiliyor.",
-     "goruntu": "Katmai large male bear standing",
-     "ses": "Katmay'daki baskın bir erkek, dişileri de savunabiliyor."
-    },
-    {
      "yazi": "Bunu yatıştıran şey, ayıların kendi aralarındaki sıralama.",
      "goruntu": "Brooks Falls bears on lip hierarchy"
-    },
-    {
-     "yazi": "Biyologlar buna hiyerarşi diyor.",
-     "goruntu": "Katmai bears at falls"
     },
     {
      "yazi": "Genel olarak büyük ve olgun erkekler en üstte.",
@@ -1216,20 +1078,12 @@
      "goruntu": "Katmai subadult bear river bank"
     },
     {
-     "yazi": "Sıra sağlığa, yaşa, bedene ve huya bağlı.",
-     "goruntu": "Katmai bears river"
-    },
-    {
      "yazi": "En baskın ayı, istediği balık yerini seçiyor.",
      "goruntu": "Brooks Falls dominant bear fishing lip"
     },
     {
      "yazi": "Alttakiler ona yer veriyor.",
      "goruntu": "Katmai bear leaving fishing spot"
-    },
-    {
-     "yazi": "Şelale altındaki havuzları çoğunlukla en baskın ayılar tutuyor.",
-     "goruntu": "Brooks Falls plunge pool bear sitting"
     },
     {
      "yazi": "Sıra sabit değil; yıldan yıla, hatta mevsimden mevsime değişebiliyor.",
@@ -1261,22 +1115,20 @@
      "goruntu": "Katmai dominant bear ears upright"
     },
     {
-     "yazi": "Katmai rehberi bunu büyük olasılıkla savunma işareti sayıyor.",
+     "yazi": "Büyük olasılıkla bir savunma işareti.",
      "goruntu": "Katmai bear ears flattened close up",
-     "ses": "Katmay rehberi bunu büyük olasılıkla savunma işareti sayıyor."
+     "ses": "Büyük olasılıkla bir savunma işareti.",
+     "eski_yazi": "Katmai rehberi bunu büyük olasılıkla savunma işareti sayıyor."
     },
     {
      "yazi": "Gergin ayılar üfleyebiliyor, çenelerini çatırdatabiliyor.",
      "goruntu": "bear yawning close up"
     },
     {
-     "yazi": "Katmai rehberine göre üfleme ve çene çatırtısı neredeyse hep gerginlik demek.",
+     "yazi": "Üfleme ve çene çatırtısı neredeyse hep gerginlik demek.",
      "goruntu": "Katmai bear huffing jaw popping",
-     "ses": "Katmay rehberine göre üfleme ve çene çatırtısı neredeyse hep gerginlik demek."
-    },
-    {
-     "yazi": "Ulusal Park Servisi'nin ses sayfasında, iki boz ayının leş başında kükreştiği kayıt var.",
-     "goruntu": "grizzly bears roaring at each other carcass"
+     "ses": "Üfleme ve çene çatırtısı neredeyse hep gerginlik demek.",
+     "eski_yazi": "Katmai rehberine göre üfleme ve çene çatırtısı neredeyse hep gerginlik demek."
     },
     {
      "yazi": "Sonra çoğu karşılaşma kavgasız bitiyor.",
@@ -1287,17 +1139,9 @@
      "goruntu": "Katmai bear retreating from falls"
     },
     {
-     "yazi": "Brooks Kampı'nda temmuzun başında daha sert karşılaşmalar görülüyor.",
-     "goruntu": "Brooks Falls July bears falls crowded",
-     "ses": "Bruks Kampı'nda temmuzun başında daha sert karşılaşmalar görülüyor."
-    },
-    {
-     "yazi": "Eylülde ayılar genellikle birbirine daha az sert davranıyor.",
-     "goruntu": "Katmai bears September river fat"
-    },
-    {
-     "yazi": "Park belgesine göre şiddetli kavgada ayılar çenelerini kilitleyebiliyor.",
-     "goruntu": "Katmai two bears face to face rearing"
+     "yazi": "Şiddetli kavgada ayılar çenelerini kilitleyebiliyor.",
+     "goruntu": "Katmai two bears face to face rearing",
+     "eski_yazi": "Park belgesine göre şiddetli kavgada ayılar çenelerini kilitleyebiliyor."
     },
     {
      "yazi": "Başka bir erkek, çenesi kırık hâlde nehre döndü.",
@@ -1316,43 +1160,14 @@
      "goruntu": "Katmai subadult bears play fighting river"
     },
     {
-     "yazi": "Genç ayı, anneden ayrılmış ama henüz yetişkin olmamış ayı demek.",
-     "goruntu": "Katmai subadult bears play"
-    },
-    {
-     "yazi": "Bir park çalışanı, suya çarpıp sarılır gibi güreşen iki genç ayıyı anlattı.",
-     "goruntu": "Katmai two young bears rearing wrestling water"
+     "yazi": "İki genç ayı, suya çarpıp sarılır gibi güreşmiş.",
+     "goruntu": "Katmai two young bears rearing wrestling water",
+     "eski_yazi": "Bir park çalışanı, suya çarpıp sarılır gibi güreşen iki genç ayıyı anlattı."
     },
     {
      "yazi": "Katmai'da büyük bir erkek bile başka ayılarla oynarken görüldü.",
      "goruntu": "Katmai large male bear play fighting",
      "ses": "Katmay'da büyük bir erkek bile başka ayılarla oynarken görüldü."
-    },
-    {
-     "yazi": "Genç ayılar için bu, yaşamın en zorlu yılları.",
-     "goruntu": "Katmai subadult bear alone river bank"
-    },
-    {
-     "yazi": "Brooks Nehri'nde büyük erkekler genç ayının en büyük tehdidi.",
-     "goruntu": "Katmai young bear watching large bear",
-     "ses": "Bruks Nehri'nde büyük erkekler genç ayının en büyük tehdidi."
-    },
-    {
-     "yazi": "Yavrulu bir dişi, yanından geçen ayılara bile hamle etti.",
-     "goruntu": "Katmai mother bear cubs river"
-    },
-    {
-     "yazi": "Katmai sayfası, erkeklerin yavru öldürebildiğini yazıyor.",
-     "goruntu": "Katmai mother bear and cubs bank",
-     "ses": "Katmay sayfası, erkeklerin yavru öldürebildiğini yazıyor."
-    },
-    {
-     "yazi": "Ama bunun nadir olduğunu da yazıyor.",
-     "goruntu": "Katmai cubs following mother"
-    },
-    {
-     "yazi": "Dişi ayıların da yavru öldürdüğü görülmüş.",
-     "goruntu": "Katmai bear cubs meadow"
     },
     {
      "yazi": "Bunun seninle ne ilgisi var?",
@@ -1364,26 +1179,10 @@
      "ses": "Katmay rehberine göre ayı, insanın yanında da kulaklarını yatırabiliyor."
     },
     {
-     "yazi": "Genel güvenlik rehberi esnemeyi ve çene çatırtısını da savunma işareti sayıyor.",
-     "goruntu": "bear yawning ears back"
-    },
-    {
-     "yazi": "Katmai rehberi, ayı sana tepki veriyorsa fazla yakın olduğunu yazıyor.",
+     "yazi": "Ayı sana tepki veriyorsa fazla yakınsın.",
      "goruntu": "Katmai bear reacting toward viewers distance",
-     "ses": "Katmay rehberi, ayı sana tepki veriyorsa fazla yakın olduğunu yazıyor."
-    },
-    {
-     "yazi": "Katmai rehberine göre: sakin kal, koşma, mümkünse yavaşça geri çekil.",
-     "ses": "Katmay rehberine göre: sakin kal, koşma, mümkünse yavaşça geri çekil."
-    },
-    {
-     "yazi": "Katmai'da yiyecek başındaki ayının yanında kalmak yasak.",
-     "goruntu": "Katmai bear eating salmon river",
-     "ses": "Katmay'da yiyecek başındaki ayının yanında kalmak yasak."
-    },
-    {
-     "yazi": "Somonun geç geldiği o yaz park, ziyaretçilerden ekstra dikkat istedi.",
-     "goruntu": "Katmai viewing platform bears river"
+     "ses": "Ayı sana tepki veriyorsa fazla yakınsın.",
+     "eski_yazi": "Katmai rehberi, ayı sana tepki veriyorsa fazla yakın olduğunu yazıyor."
     },
     {
      "yazi": "Montana'daki grup ayıyla ne yaptı?",
@@ -1396,12 +1195,9 @@
    "ad": "Epilog · Patikaya Dönüş",
    "cumleler": [
     {
-     "yazi": "Başa dönelim. Boz ayıyla karşılaşırsan kaçmalı mısın?",
-     "goruntu": "brown bear forest looking"
-    },
-    {
-     "yazi": "Baştaki Montana patikasına dönelim: gruptakiler ayıyı ayı spreyiyle uzaklaştırdı.",
-     "goruntu": "hikers mountain trail group fog"
+     "yazi": "Gruptakiler ayıyı ayı spreyiyle uzaklaştırdı.",
+     "goruntu": "hikers mountain trail group fog",
+     "eski_yazi": "Baştaki Montana patikasına dönelim: gruptakiler ayıyı ayı spreyiyle uzaklaştırdı."
     },
     {
      "yazi": "Bir yürüyüşçü yaralandı.",
@@ -1416,96 +1212,66 @@
      "goruntu": "hikers mountain trail group"
     },
     {
-     "yazi": "Rehber, çoğu ayı karşılaşmasının yaralanmasız bittiğini de yazıyor.",
-     "goruntu": "brown bear walking away forest"
+     "yazi": "Çoğu karşılaşma yaralanmasız bitiyor, saldırılar nadir.",
+     "goruntu": "brown bear walking away forest",
+     "eski_yazi": "Rehber, çoğu ayı karşılaşmasının yaralanmasız bittiğini de yazıyor."
     },
     {
-     "yazi": "Saldırıların nadir olduğunu da yazıyor.",
-     "goruntu": "brown bear walking forest"
+     "yazi": "Ama ağır yaralanma ve ölüm de olabiliyor.",
+     "goruntu": "grafik: kaynak kartı, alıntı",
+     "eski_yazi": "Ama ağır yaralanmaya ve ölüme yol açabildiği de belirtiliyor."
     },
     {
-     "yazi": "Ama ağır yaralanmaya ve ölüme yol açabildiği de belirtiliyor.",
-     "goruntu": "grafik: kaynak kartı, alıntı"
-    },
-    {
-     "yazi": "Okuduğumuz derleme kaçmanın saldırıya yol açabileceğini yazıyor.",
-     "goruntu": "grafik: büyük kart: KAÇMAK?"
-    },
-    {
-     "yazi": "Ayının hızı kaçanın işini zorlaştırıyor.",
-     "goruntu": "brown bear running meadow"
-    },
-    {
-     "yazi": "Ayağa kalkan ayı çoğu zaman meraklı.",
-     "goruntu": "brown bear standing curious"
-    },
-    {
-     "yazi": "Alçak sesle konuşmak öneriliyor.",
-     "goruntu": "man talking mountain trail"
-    },
-    {
-     "yazi": "Yavrulu anneyle yavrunun arasına girmek özellikle anılıyor.",
-     "goruntu": "mother bear cubs meadow"
+     "yazi": "Kısa cevap: kaçmak saldırıya yol açabilir.",
+     "goruntu": "grafik: büyük kart: KAÇMAK?",
+     "eski_yazi": "Okuduğumuz derleme kaçmanın saldırıya yol açabileceğini yazıyor."
     },
     {
      "yazi": "Ayı gerçekten saldırırsa ne olur?",
      "goruntu": "brown bear forest looking"
     },
     {
-     "yazi": "Rehbere göre boz ayı saldırırsa: çanta sırtta, yüzüstü yat.",
-     "goruntu": "grafik: kaynak kartı: BOZ AYI, iki kural"
+     "yazi": "Rehbere göre boz ayı saldırırsa yüzüstü yatılıyor, eller ensede, çanta sırtta.",
+     "goruntu": "grafik: kaynak kartı: BOZ AYI, iki kural",
+     "eski_yazi": "Rehbere göre boz ayı saldırırsa: çanta sırtta, yüzüstü yat."
     },
     {
-     "yazi": "Eller ense üstünde, hareketsiz kalmayı da yazıyor.",
-     "goruntu": "grafik: aynı kart, ikinci kural"
+     "yazi": "Saldırı sürerse var gücüyle karşı konuluyor.",
+     "goruntu": "grafik: aynı kart, üçüncü kural",
+     "eski_yazi": "Saldırı sürerse var gücüyle karşı koymayı yazıyor."
     },
     {
-     "yazi": "Saldırı sürerse var gücüyle karşı koymayı yazıyor.",
-     "goruntu": "grafik: aynı kart, üçüncü kural"
-    },
-    {
-     "yazi": "Ayı gittiğinden emin olana kadar hemen kalkmamayı, birkaç dakika beklemeyi de yazıyor.",
-     "goruntu": "grafik: aynı kart, dördüncü kural"
+     "yazi": "Ayı gittiğinden emin olunana kadar birkaç dakika kalkılmıyor.",
+     "goruntu": "grafik: aynı kart, dördüncü kural",
+     "eski_yazi": "Ayı gittiğinden emin olana kadar hemen kalkmamayı, birkaç dakika beklemeyi de yazıyor."
     },
     {
      "yazi": "Amerika'daki kara ayıda tam tersi: karşı koymak.",
      "goruntu": "grafik: aynı kart, KARA AYI"
     },
     {
-     "yazi": "Sinsice izleyen ayıda rehber, yatmayı değil mücadele etmeyi yazıyor.",
-     "goruntu": "brown bear stalking grass distance"
+     "yazi": "Sinsice izleyen ayıda da rehber mücadeleyi yazıyor.",
+     "goruntu": "brown bear stalking grass distance",
+     "eski_yazi": "Sinsice izleyen ayıda rehber, yatmayı değil mücadele etmeyi yazıyor."
     },
     {
-     "yazi": "Dikkat: saldırı anına dair bu bölüm yalnızca Amerikan rehberine dayanıyor.",
-     "goruntu": "grafik: kaynak kartı"
+     "yazi": "Saldırı anı bilgisi yalnızca Amerikan rehberine dayanıyor.",
+     "goruntu": "grafik: kaynak kartı",
+     "eski_yazi": "Dikkat: saldırı anına dair bu bölüm yalnızca Amerikan rehberine dayanıyor."
     },
     {
      "yazi": "Türkiye'de sınandığına dair bir kaynak bulamadık.",
      "goruntu": "grafik: kaynak kartı"
     },
     {
-     "yazi": "Yerel durum için adres: bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğü.",
-     "goruntu": "mountain forest sunrise"
+     "yazi": "Köye inen ayı için üç yolun ortak noktası yiyecek.",
+     "goruntu": "grafik: üç ok kartı, ortada yiyecek simgesi",
+     "eski_yazi": "Köye inen ayıya gelince, üç yolun ortak noktası yiyecek."
     },
     {
-     "yazi": "Kovan, bal ve larva demek; bahçe, meyve ve tohum demek.",
-     "goruntu": "grafik: üç ok kartı, her okun yanında yiyecek simgesi"
-    },
-    {
-     "yazi": "Yayla sofrası, insanın kendi yemeğinin kokusu demek.",
-     "goruntu": "highland campfire cooking"
-    },
-    {
-     "yazi": "Köye inen ayıya gelince, üç yolun ortak noktası yiyecek.",
-     "goruntu": "grafik: üç ok kartı, ortada yiyecek simgesi"
-    },
-    {
-     "yazi": "Sen hiç boz ayı gördün mü?",
-     "goruntu": "brown bear forest evening"
-    },
-    {
-     "yazi": "Senin oralarda ayıya ne derler? Yorumlara yaz.",
-     "goruntu": "mountain village evening"
+     "yazi": "Senin oralarda ayıya ne derler?",
+     "goruntu": "mountain village evening",
+     "eski_yazi": "Senin oralarda ayıya ne derler? Yorumlara yaz."
     },
     {
      "yazi": "Sıradaki komşu: bahçendeki yılan zehirli mi, uzaktan nasıl anlarsın?",
