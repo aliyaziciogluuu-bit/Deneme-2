@@ -74,76 +74,6 @@
    "sure": 6.5
   },
   {
-   "ad": "ub_i",
-   "tur": "ust_bolum",
-   "no": "I",
-   "yazi": "KOVAN",
-   "sure": 4.9,
-   "giris": 0.2,
-   "uzerine": "footage/nps_kovan_giris_d.mp4",
-   "cumle": 14
-  },
-  {
-   "ad": "ub_ii",
-   "tur": "ust_bolum",
-   "no": "II",
-   "yazi": "KAÇMAK|NE YAPAR?",
-   "sure": 4.2,
-   "giris": 0.2,
-   "uzerine": "footage/nps_boz_karanlik_a.mp4",
-   "cumle": 41
-  },
-  {
-   "ad": "ub_iii",
-   "tur": "ust_bolum",
-   "no": "III",
-   "yazi": "BAHÇE VE TARLA",
-   "sure": 5.5,
-   "giris": 0.2,
-   "uzerine": "footage/nps_meyve_bahcesi_gece.mp4",
-   "cumle": 78
-  },
-  {
-   "ad": "ub_iv",
-   "tur": "ust_bolum",
-   "no": "IV",
-   "yazi": "TÜRKİYE'DE|KAÇ AYI VAR?",
-   "sure": 3,
-   "giris": 0.2,
-   "uzerine": "footage/px_yatan_b.mp4",
-   "cumle": 116
-  },
-  {
-   "ad": "ub_v",
-   "tur": "ust_bolum",
-   "no": "V",
-   "yazi": "YAYLA SOFRASI",
-   "sure": 3.1,
-   "giris": 0.2,
-   "uzerine": "footage/nps_kamp_yemek_a.mp4",
-   "cumle": 142
-  },
-  {
-   "ad": "ub_vi",
-   "tur": "ust_bolum",
-   "no": "VI",
-   "yazi": "KIŞ GELİNCE|AYI NEREDE?",
-   "sure": 7.0,
-   "giris": 0.2,
-   "uzerine": "footage/nps_boz_uzaklas.mp4",
-   "cumle": 161
-  },
-  {
-   "ad": "ub_vii",
-   "tur": "ust_bolum",
-   "no": "VII",
-   "yazi": "KAÇMALI MISIN?|TAM CEVAP",
-   "sure": 4.2,
-   "giris": 0.2,
-   "uzerine": "footage/nps_boz_bakis_a.mp4",
-   "cumle": 190
-  },
-  {
    "ad": "gr2_ayakta_ayi",
    "tur": "karsilastir",
    "baslik": "AYAĞA KALKAN AYI",
@@ -531,6 +461,196 @@
    "cumle": 215,
    "buyuk": "YİYECEK",
    "alt": "ÜÇ YOLUN ORTAK NOKTASI"
+  },
+  {
+   "ad": "ub_i",
+   "tur": "ust_bolum",
+   "no": "I",
+   "yazi": "BAL KOKUSU",
+   "sure": 6.5,
+   "giris": 0.2,
+   "uzerine": "footage/nps_kovan_giris_d.mp4",
+   "cumle": 14
+  },
+  {
+   "ad": "ub_ii",
+   "tur": "ust_bolum",
+   "no": "II",
+   "yazi": "KAÇIŞ REFLEKSİ",
+   "sure": 6.5,
+   "giris": 0.2,
+   "uzerine": "footage/nps_boz_karanlik_a.mp4",
+   "cumle": 39
+  },
+  {
+   "ad": "ub_iii",
+   "tur": "ust_bolum",
+   "no": "III",
+   "yazi": "GECE HASADI",
+   "sure": 6.5,
+   "giris": 0.2,
+   "uzerine": "footage/nps_meyve_bahcesi_gece.mp4",
+   "cumle": 61
+  },
+  {
+   "ad": "ub_iv",
+   "tur": "ust_bolum",
+   "no": "IV",
+   "yazi": "SAYIM",
+   "sure": 6.5,
+   "giris": 0.2,
+   "uzerine": "footage/px_yatan_b.mp4",
+   "cumle": 87
+  },
+  {
+   "ad": "ub_v",
+   "tur": "ust_bolum",
+   "no": "V",
+   "yazi": "SOFRA ARTIĞI",
+   "sure": 6.5,
+   "giris": 0.2,
+   "uzerine": "footage/nps_kamp_yemek_a.mp4",
+   "cumle": 107
+  },
+  {
+   "ad": "ub_vi",
+   "tur": "ust_bolum",
+   "no": "VI",
+   "yazi": "UZUN UYKU",
+   "sure": 6.5,
+   "giris": 0.2,
+   "uzerine": "footage/nps_boz_uzaklas.mp4",
+   "cumle": 122
+  },
+  {
+   "ad": "ub_vii",
+   "tur": "ust_bolum",
+   "no": "VII",
+   "yazi": "ŞELALE KAVGASI",
+   "sure": 6.5,
+   "giris": 0.2,
+   "uzerine": "footage/yn_144_selale_somon_ayi.mp4",
+   "cumle": 144
+  },
+  {
+   "ad": "ub_viii",
+   "tur": "ust_bolum",
+   "no": "VIII",
+   "yazi": "GERÇEK KARŞILAŞMALAR",
+   "sure": 6.5,
+   "giris": 0.2,
+   "uzerine": "footage/yn_186_bos_orman_patika.mp4",
+   "cumle": 186
+  },
+  {
+   "ad": "ub_epilog",
+   "tur": "ust_bolum",
+   "no": "EPİLOG",
+   "yazi": "PATİKAYA DÖNÜŞ",
+   "sure": 6.5,
+   "giris": 0.2,
+   "uzerine": "footage/nps_boz_tasmali_uzaklasan.mp4",
+   "cumle": 258
+  },
+  {
+   "ad": "uy_1",
+   "tur": "ust_yer",
+   "yer": "KATMAI MİLLİ PARKI",
+   "alt": "ALASKA · MAYIS 2016",
+   "sure": 8.0,
+   "giris": 0.3,
+   "uzerine": "footage/yn_187_ormanda_grup_uzak.mp4",
+   "cumle": 187
+  },
+  {
+   "ad": "uy_2",
+   "tur": "ust_yer",
+   "yer": "YELLOWSTONE MİLLİ PARKI",
+   "alt": "ABD · HAZİRAN 2020",
+   "sure": 8.0,
+   "giris": 0.3,
+   "uzerine": "footage/yn_196_cayir_patika_yalniz.mp4",
+   "cumle": 196
+  },
+  {
+   "ad": "uy_3",
+   "tur": "ust_yer",
+   "yer": "BROOKS NEHRİ · KATMAI",
+   "alt": "ALASKA · HAZİRAN 1983",
+   "sure": 8.0,
+   "giris": 0.3,
+   "uzerine": "footage/yn_205_balikci_karsi_kiyi_ayi.mp4",
+   "cumle": 205
+  },
+  {
+   "ad": "uy_4",
+   "tur": "ust_yer",
+   "yer": "GLACIER MİLLİ PARKI",
+   "alt": "MONTANA · TEMMUZ 2020",
+   "sure": 8.0,
+   "giris": 0.3,
+   "uzerine": "footage/yn_218_glacier_patika_grup.mp4",
+   "cumle": 218
+  },
+  {
+   "ad": "uy_5",
+   "tur": "ust_yer",
+   "yer": "YELLOWSTONE MİLLİ PARKI",
+   "alt": "ABD · EYLÜL 2025",
+   "sure": 8.0,
+   "giris": 0.3,
+   "uzerine": "footage/yn_227_gol_kiyisi_yuruyusci.mp4",
+   "cumle": 227
+  },
+  {
+   "ad": "uy_6",
+   "tur": "ust_yer",
+   "yer": "BROOKS KAMPI · KATMAI",
+   "alt": "ALASKA · YAZ 2018",
+   "sure": 8.0,
+   "giris": 0.3,
+   "uzerine": "footage/yn_238_brooks_kamp_ayi.mp4",
+   "cumle": 238
+  },
+  {
+   "ad": "uy_7",
+   "tur": "ust_yer",
+   "yer": "GRAND TETON MİLLİ PARKI",
+   "alt": "WYOMING · MAYIS 2024",
+   "sure": 8.0,
+   "giris": 0.3,
+   "uzerine": "footage/yn_246_teton_zirve.mp4",
+   "cumle": 246
+  },
+  {
+   "ad": "uy_8",
+   "tur": "ust_yer",
+   "yer": "YELLOWSTONE MİLLİ PARKI",
+   "alt": "ABD · MAYIS 2026",
+   "sure": 8.0,
+   "giris": 0.3,
+   "uzerine": "footage/yn_252_selale_lower_falls.mp4",
+   "cumle": 252
+  },
+  {
+   "ad": "uy_9",
+   "tur": "ust_yer",
+   "yer": "BROOKS ŞELALESİ",
+   "alt": "KATMAI MİLLİ PARKI · ALASKA",
+   "sure": 8.0,
+   "giris": 0.3,
+   "uzerine": "footage/yn_146_brooks_selalesi_genis.mp4",
+   "cumle": 146
+  },
+  {
+   "ad": "uy_10",
+   "tur": "ust_yer",
+   "yer": "ŞAVŞAT",
+   "alt": "ARTVİN · KUZEYDOĞU TÜRKİYE",
+   "sure": 8.0,
+   "giris": 0.3,
+   "uzerine": "footage/nps_arastirmaci_cayir.mp4",
+   "cumle": 62
   }
  ]
 }

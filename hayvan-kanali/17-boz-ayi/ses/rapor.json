@@ -607,5 +607,250 @@
   "hata": 0,
   "sure": 1.22,
   "uygun": true
+ },
+ "087": {
+  "yazi": "Tahminler üç bin dört yüz ile dört bin arasında.",
+  "duyulan": "Tahminler 3400 ila 4000 arasında.",
+  "hata": 0,
+  "sure": 3.5,
+  "uygun": true
+ },
+ "088": {
+  "yazi": "Ayı en çok Karadeniz ve Doğu Anadolu bölgelerinde yaşıyor.",
+  "duyulan": "Ayı en çok Karadeniz ve Doğu Anadolu bölgelerinde yaşıyor.",
+  "hata": 0,
+  "sure": 3.82,
+  "uygun": true
+ },
+ "089": {
+  "yazi": "Kuzeybatı Anadolu ve Akdeniz'de kısmen görülüyor.",
+  "duyulan": "Kuzeybatı Anadolu ve Akdeniz'de kısmen görülüyor.",
+  "hata": 0,
+  "sure": 3.48,
+  "uygun": true
+ },
+ "090": {
+  "yazi": "Ama bu tahminin dayandığı güncel veri eksik.",
+  "duyulan": "Ama bu tahminin dayandığı güncel veri eksik.",
+  "hata": 0,
+  "sure": 3.95,
+  "uygun": true
+ },
+ "091": {
+  "yazi": "Kuzeydoğu Anadolu'daki ana nüfus için iki binden fazla birey deniyor.",
+  "duyulan": "Kuzeydoğu Anadolu'daki ana nüfus için 2000'den fazla birey deniyor.",
+  "hata": 0,
+  "sure": 4.36,
+  "uygun": true
+ },
+ "092": {
+  "yazi": "Kesin sayıyı kimse bilmiyor.",
+  "duyulan": "Kesin Sayı'yı kimse bilmiyor.",
+  "hata": 0,
+  "sure": 2.14,
+  "uygun": true
+ },
+ "093": {
+  "yazi": "Kuzeydoğu Anadolu'daki ana nüfusun yuvası, Büyük Kaçkar Dağları.",
+  "duyulan": "Kuzeydoğu Anadolu'daki ana nüfusun yuvası Büyük Kaçkardağları.",
+  "hata": 0,
+  "sure": 4.06,
+  "uygun": true
+ },
+ "094": {
+  "yazi": "Güneybatı Asya'nın en büyük bozulmamış ayı nüfusu orada yaşıyor.",
+  "duyulan": "Güneybatı Asya'nın en büyük bozulmamış ayı nüfusu orada yaşıyor.",
+  "hata": 0,
+  "sure": 5.0,
+  "uygun": true
+ },
+ "095": {
+  "yazi": "Artvin'de bir vadideki örneklemeden yüz kilometrekareye yirmi ayı düşebileceği çıkıyor.",
+  "duyulan": "Artvin'de bir vadidiki örneklemeden 100 km²'ye 20 ayı düşebileceği çıkıyor.",
+  "hata": 3,
+  "sure": 5.72,
+  "uygun": false
+ },
+ "096": {
+  "yazi": "Artvin'de ayı yoğunluğu, dünyanın en yüksekleri arasında olabilir.",
+  "duyulan": "Artvin'de ayı yoğunluğu dünyanın en yüksekleri arasında olabilir.",
+  "hata": 0,
+  "sure": 4.7,
+  "uygun": true
+ },
+ "097": {
+  "yazi": "Bu nüfus gelecekte genetik yedek olabilir.",
+  "duyulan": "Bu nüfus gelecekte genetik yedek olabilir.",
+  "hata": 0,
+  "sure": 2.92,
+  "uygun": true
+ },
+ "098": {
+  "yazi": "Araştırmacılar ayıların kaşındığı ağaçlardan kıl topladı.",
+  "duyulan": "Araştırmacılar ayıların kaşındığı ağaçlardan kıl topladı.",
+  "hata": 0,
+  "sure": 3.5,
+  "uygun": true
+ },
+ "099": {
+  "yazi": "Genetik sonuçlar ayıların yaşam alanı parçaları arasında gezdiğini gösterdi.",
+  "duyulan": "Genetik sonuçlar ayıların yaşam alını parçaları arasında gezdiğini gösterdi.",
+  "hata": 1,
+  "sure": 4.92,
+  "uygun": true
+ },
+ "100": {
+  "yazi": "Yol ve baraj yapımı bu geçitleri tehdit ediyor.",
+  "duyulan": "Yol ve baraj yapımı bu geçitleri tehdit ediyor.",
+  "hata": 0,
+  "sure": 2.88,
+  "uygun": true
+ },
+ "101": {
+  "yazi": "Hidroelektrik santralleri ve madencilik de ayının evini küçültebilir.",
+  "duyulan": "hidroelektrik santralleri ve madencilik de ayının evini küçültebilir.",
+  "hata": 0,
+  "sure": 4.34,
+  "uygun": true
+ },
+ "102": {
+  "yazi": "Zarar veren ayı, insandan da zarar görüyor.",
+  "duyulan": "Zarar veren ayı, insandan da zarar görüyor.",
+  "hata": 0,
+  "sure": 3.1,
+  "uygun": true
+ },
+ "103": {
+  "yazi": "Öte yandan koruma çalışmaları bir şeyi değiştirdi.",
+  "duyulan": "Öte yandan koruma çalışmaları bir şey değiştirdi.",
+  "hata": 1,
+  "sure": 2.88,
+  "uygun": true
+ },
+ "104": {
+  "yazi": "Orta Anadolu'da ayı sayısının arttığı gözlendi.",
+  "duyulan": "Orta Anadolu'da ayı sayısının arttığı gözlendi.",
+  "hata": 0,
+  "sure": 3.26,
+  "uygun": true
+ },
+ "105": {
+  "yazi": "Akdeniz ve Ege'de de aynı gözlem var.",
+  "duyulan": "Akdeniz ve Ege'de de aynı gözlem var.",
+  "hata": 0,
+  "sure": 2.46,
+  "uygun": true
+ },
+ "106": {
+  "yazi": "Ayı sana düşündüğünden yakın olabilir. Peki onu sana kim yaklaştırıyor?",
+  "duyulan": "Ayı sana düşündüğünden yakın olabilir. Peki onu sana kim yaklaştırıyor?",
+  "hata": 0,
+  "sure": 4.86,
+  "uygun": true
+ },
+ "107": {
+  "yazi": "Düşün: yaylada akşam, ocakta yemek kaynıyor.",
+  "duyulan": "Düşün, yaylada akşam, ocakta yemek kaynıyor.",
+  "hata": 0,
+  "sure": 4.08,
+  "uygun": true
+ },
+ "108": {
+  "yazi": "Sofra toplanmış, çimenlerde artıklar kalmış.",
+  "duyulan": "Sofra toplanmış, çimenlerde artıklar kalmış.",
+  "hata": 0,
+  "sure": 3.6,
+  "uygun": true
+ },
+ "109": {
+  "yazi": "Yemek kokuları, ayının arılık çevresinde görülmesini artırıyor.",
+  "duyulan": "yemek kokuları ayının arılık çevresinde görülmesini artırıyor.",
+  "hata": 0,
+  "sure": 4.76,
+  "uygun": true
+ },
+ "110": {
+  "yazi": "Yayla turizmi arttı; bu da ayının yaklaşmasının nedenlerinden biri olabilir.",
+  "duyulan": "Yayla turizmi arttı, bu da ayının yaklaşmasının nedenlerinden biri olabilir.",
+  "hata": 0,
+  "sure": 5.22,
+  "uygun": true
+ },
+ "111": {
+  "yazi": "Tarım alanları da genişledi.",
+  "duyulan": "tarım alanları da genişledi.",
+  "hata": 0,
+  "sure": 1.52,
+  "uygun": true
+ },
+ "112": {
+  "yazi": "Sonuç: ayı insana daha yakın yaşıyor.",
+  "duyulan": "Sonuç, ayı insana daha yakın yaşıyor.",
+  "hata": 0,
+  "sure": 3.44,
+  "uygun": true
+ },
+ "113": {
+  "yazi": "İnsan yemeği ayıyı doğal besinden uzaklaştırıyor.",
+  "duyulan": "insan yemeği, ayıyı doğal besinden uzaklaştırıyor.",
+  "hata": 0,
+  "sure": 4.1,
+  "uygun": true
+ },
+ "114": {
+  "yazi": "Ayılar insanı yemekle eşleştirip doğal korkusunu yitirebiliyor.",
+  "duyulan": "Ayılar insanı yemekle eşleştirip doğal korkusunu yitirebiliyor.",
+  "hata": 0,
+  "sure": 4.28,
+  "uygun": true
+ },
+ "115": {
+  "yazi": "Ayılar çabuk öğreniyor ve yemek bulduğu yere geri dönüyor.",
+  "duyulan": "Ayılar çabuk öğreniyor ve yemek bulduğu yere geri dönüyor.",
+  "hata": 0,
+  "sure": 4.7,
+  "uygun": true
+ },
+ "116": {
+  "yazi": "Ayının koku duyusu mükemmel.",
+  "duyulan": "Ayının koku duyusu mükemmel.",
+  "hata": 0,
+  "sure": 2.04,
+  "uygun": true
+ },
+ "117": {
+  "yazi": "Kokusu olan her şeyi yiyecek sayabiliyor.",
+  "duyulan": "kokusu olan her şeyi yiyecek sayabiliyor.",
+  "hata": 0,
+  "sure": 2.52,
+  "uygun": true
+ },
+ "118": {
+  "yazi": "Demek ki ayıyı insana yaklaştıran çoğu zaman sofra.",
+  "duyulan": "Demek ki ayıyı insana yaklaştıran çoğu zaman sofra.",
+  "hata": 0,
+  "sure": 4.0,
+  "uygun": true
+ },
+ "119": {
+  "yazi": "Oysa derlemeye göre ayı çekingen bir hayvan.",
+  "duyulan": "Oysa derlemeye göre ayı çekingen bir hayvan.",
+  "hata": 0,
+  "sure": 2.96,
+  "uygun": true
+ },
+ "120": {
+  "yazi": "Çekingen ayı o zaman neden köye iniyor?",
+  "duyulan": "Çekingen ayı o zaman neden köye iniyor?",
+  "hata": 0,
+  "sure": 2.5,
+  "uygun": true
+ },
+ "121": {
+  "yazi": "Cevap üçlü: açlık, koku ve daralan yaşam alanı.",
+  "duyulan": "CEVAP ÜÇLÜ AÇLIK, KOKU VE DARALAN YAŞAM ALANI",
+  "hata": 0,
+  "sure": 5.16,
+  "uygun": true
  }
 }

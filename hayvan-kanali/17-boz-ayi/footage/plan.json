@@ -1464,5 +1464,1032 @@
    }
   ],
   "not": "havuz_ek: 13.12.2026 12:45 — kapanis (B), hava (E), arastirmaci (F). tuzak (D): NPS'te gece/kızılötesi boz ayı kamera tuzağı görüntüsü yok (yalnız Glacier Bay kurt kameraları); 0 parça. arsiv (G): NPGallery'de bulunan kamu malı tarihî Yellowstone ayı fotoğraflarında ayılar kara ayı görünümünde ve kadrajda 'Lunch Counter' tabelası var; tür boz ayı olmadığı için alınmadı; 0 parça. Öneriler: ~10 sn'de bir çekim türü değişsin diye bölüm açılışlarına hava, 'nasıl biliyoruz' cümlelerine araştırmacı konuldu."
+ },
+ {
+  "cumle": null,
+  "yeni_numara": {
+   "144": {
+    "dosya": "footage/yn_144_selale_somon_ayi.mp4",
+    "sure": 4.37,
+    "not": "Brooks Şelalesi'nin ucunda iri boz ayı, önünden somonlar sıçrıyor (yakın) | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "65.0-67.9",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek",
+    "acilis_onerisi": "Bölüm VII açılışı: önce hava havuzundan footage/hava_katmai_volkan_tepeler.mp4 ya da footage/hava_katmai_buzul.mp4, sonra bu parça."
+   },
+   "145": {
+    "dosya": "footage/yn_145_iki_erkek_yuruyor.mp4",
+    "sure": 3.47,
+    "not": "gün batımı ışığında iki iri boz ayı kıyı boyunca kameraya doğru yürüyor | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "551.0-554.47",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "146": {
+    "dosya": "footage/yn_146_brooks_selalesi_genis.mp4",
+    "sure": 3.83,
+    "not": "Brooks Şelalesi geniş plan, şelalede birkaç ayı | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "69.0-72.81",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "147": {
+    "dosya": "footage/yn_147_selale_ucu_somon.mp4",
+    "sure": 4.8,
+    "not": "şelale ucunda bekleyen ayı, sıçrayan somonlar | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "406.0-410.2",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "148": {
+    "dosya": "footage/yn_148_somon_birikmis.mp4",
+    "sure": 3.07,
+    "not": "çağlayanın dibinde birikmiş kırmızı somon sürüsü | kaynak: Katmai Virtual Field Trip",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=5E5C2E41-E0D4-44AD-B8D1-13596483B3F5",
+    "kredi": "NPS Video By T. Vaughn and J. Pfeiffenberger",
+    "aralik": "175.3-178.35"
+   },
+   "149": {
+    "dosya": "footage/yn_149_nehir_uzak_ayilar.mp4",
+    "sure": 3.47,
+    "not": "nehir ve ormanlık kıyı, uzakta ayılar | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "49.0-52.47",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "150": {
+    "dosya": "footage/yn_150_kumsal_uzak_ayilar.mp4",
+    "sure": 3.9,
+    "not": "sisli kumsalda uzak, ayrık duran ayılar | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "634.1-636.9",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "151": {
+    "dosya": "footage/yn_151_pence_yakin.mp4",
+    "sure": 4.6,
+    "not": "suda kazan boz ayının pençeleri yakın plan | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "110.5-113.6",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "152": {
+    "dosya": "footage/yn_152_somon_cavlan_ayi.mp4",
+    "sure": 4.8,
+    "not": "somonla dolu çağlayan, kıyıda uzakta ayı | kaynak: Katmai Virtual Field Trip",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=5E5C2E41-E0D4-44AD-B8D1-13596483B3F5",
+    "kredi": "NPS Video By T. Vaughn and J. Pfeiffenberger",
+    "aralik": "184.2-187.4"
+   },
+   "153": {
+    "dosya": "footage/yn_153_selale_balik_yeri.mp4",
+    "sure": 3.77,
+    "not": "somonla dolu çağlayan, uzak kıyıda küçük bir ayı | kaynak: Katmai Virtual Field Trip",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=5E5C2E41-E0D4-44AD-B8D1-13596483B3F5",
+    "kredi": "NPS Video By T. Vaughn and J. Pfeiffenberger",
+    "aralik": "187.5-190.4"
+   },
+   "154": {
+    "dosya": "footage/yn_154_kavga_hucum.mp4",
+    "sure": 5.5,
+    "not": "KAVGA: sığ suda bir ayı diğer ayıların üstüne hücum ediyor, su sıçrıyor | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "371.3-376.77",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek",
+    "uyari": "kavga (hücum, kan yok)"
+   },
+   "155": {
+    "dosya": "footage/yn_155_cayir_sari_ayilar.mp4",
+    "sure": 3.0,
+    "not": "yazın çayırda iki açık renkli boz ayı | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "276.2-279.2",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "156": {
+    "dosya": "footage/yn_156_erkek_disiyi_izliyor.mp4",
+    "sure": 4.5,
+    "not": "çayırda bir ayı diğerinin peşinden gidiyor | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "358.7-362.3",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "157": {
+    "dosya": "footage/yn_157_sisli_kumsal_aile_a.mp4",
+    "sure": 4.5,
+    "not": "sisli kumsalda dişi ve yavrular, uzak | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "637.6-641.5",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "158": {
+    "dosya": "footage/yn_158_iri_erkek_kulube.mp4",
+    "sure": 3.7,
+    "not": "kulübenin önünden geçen iri erkek ayı (Brooks Kampı) | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "240.5-243.8",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "159": {
+    "dosya": "footage/yn_159_anne_yavru_yansima.mp4",
+    "sure": 3.0,
+    "not": "dişi ve yavrusu sığ suda yürüyor, yansıma | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "224.1-227.1",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "160": {
+    "dosya": "footage/yn_160_genc_sari_ayi.mp4",
+    "sure": 3.0,
+    "not": "çayırda genç, açık renkli ayı | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "273.4-275.9",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "161": {
+    "dosya": "footage/yn_161_baskin_ayi_selale.mp4",
+    "sure": 3.6,
+    "not": "şelale ucunda baskın ayı somon kolluyor | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "438.3-440.9",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "162": {
+    "dosya": "footage/yn_162_sisli_uzaklasan.mp4",
+    "sure": 3.0,
+    "not": "siste uzaklaşan ayı ve yavru | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "215.8-218.8",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "163": {
+    "dosya": "footage/yn_163_karli_vadi_uzak_ayi.mp4",
+    "sure": 5.27,
+    "not": "karlı Yellowstone vadisinde uzak boz ayı, buhar | kaynak: Minute Out In It: Spring Bears, Yellowstone",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=2BA10559-A0AC-4C20-8822-8329117C0B5D",
+    "kredi": "NPS / Neal Herbert",
+    "aralik": "60.6-65.86"
+   },
+   "164": {
+    "dosya": "footage/yn_164_cayirda_iri_erkek.mp4",
+    "sure": 5.53,
+    "not": "çayırda ayağa kalkan, sonra yürüyen iri boz ayı | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "23.0-28.4",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "165": {
+    "dosya": "footage/yn_165_cayir_otlayan.mp4",
+    "sure": 3.47,
+    "not": "çayırda otlayan açık renkli ayılar | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "279.4-281.7",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "166": {
+    "dosya": "footage/yn_166_kavga_baslangic.mp4",
+    "sure": 3.0,
+    "not": "KAVGA: şelalede iki iri erkek ağız ağıza, ayakta itişme (biri ağzında somon tutuyor) | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "429.6-432.0",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek",
+    "uyari": "kavga (iki erkek, şelale; sağdaki ayının ağzında somon görünüyor, kan yok)"
+   },
+   "167": {
+    "dosya": "footage/yn_167_ayakta_yavrular.mp4",
+    "sure": 4.63,
+    "not": "kumsalda ayakta duran yavrular, martılar | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "231.1-235.6",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "168": {
+    "dosya": "footage/yn_168_anne_yavrular_sis.mp4",
+    "sure": 4.8,
+    "not": "siste dişi ve yanındaki yavrular yakın | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "220.1-223.9",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "169": {
+    "dosya": "footage/yn_169_yuz_kulak_dik.mp4",
+    "sure": 3.0,
+    "not": "boz ayı yüzü yakın plan, kulaklar dik | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "208.1-210.9",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek",
+    "uyari": "pencere/vizör kenarları kırpıldı (merkez %64)"
+   },
+   "170": {
+    "dosya": "footage/yn_170_bas_kutuk.mp4",
+    "sure": 3.0,
+    "not": "kütük yanında boz ayının başı yakın | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "77.9-79.9",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "171": {
+    "dosya": "footage/yn_171_disi_yavrular_otluk.mp4",
+    "sure": 4.43,
+    "not": "orman kenarında otlayan iri dişi ve yavruları (sakin; ağızda balık yok) | kaynak: Katmai Virtual Field Trip",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=5E5C2E41-E0D4-44AD-B8D1-13596483B3F5",
+    "kredi": "NPS Video By T. Vaughn and J. Pfeiffenberger",
+    "aralik": "199.7-203.6",
+    "uyari": "zayıf eşleşme: kaynaklarda balıksız üfleme/çene yakın planı bulunamadı (KATMAI 3:25 ağızda somon var), sakin otlayan dişi kondu; daha uygun görüntü bulunursa değiştirin"
+   },
+   "172": {
+    "dosya": "footage/yn_172_iri_ayi_karsi.mp4",
+    "sure": 3.3,
+    "not": "nehir kıyısında kameraya bakan iri ayı | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "37.9-40.1",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "173": {
+    "dosya": "footage/yn_173_cayir_dag_ayilar.mp4",
+    "sure": 3.17,
+    "not": "dağ önündeki çayırda iki açık renkli ayı | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "288.7-290.8",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "174": {
+    "dosya": "footage/yn_174_suda_kosan_a.mp4",
+    "sure": 3.0,
+    "not": "sığ suda koşarak uzaklaşan ayı | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "497.2-500.2",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "175": {
+    "dosya": "footage/yn_175_kavga_cene.mp4",
+    "sure": 3.47,
+    "not": "KAVGA: şelalede iki erkek ağız ağıza, çene çeneye (ağızda somon görünüyor) | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "432.1-434.4",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek",
+    "uyari": "kavga (iki erkek, şelale; ağızda somon görünüyor, kan yok)"
+   },
+   "176": {
+    "dosya": "footage/yn_176_karanlik_su_ayi.mp4",
+    "sure": 3.8,
+    "not": "karanlık, ışıltılı suda ayı | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "535.4-538.3",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "177": {
+    "dosya": "footage/yn_177_suda_atilma.mp4",
+    "sure": 4.2,
+    "not": "nehirde suya atılan ayı, sıçrama | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "441.0-443.8",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "178": {
+    "dosya": "footage/yn_178_anne_yavru_sokulma.mp4",
+    "sure": 3.0,
+    "not": "kumsalda anne ve yavrular sokuluyor | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "523.1-526.1",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "179": {
+    "dosya": "footage/yn_179_oyun_gures_a.mp4",
+    "sure": 3.0,
+    "not": "OYUN GÜREŞİ: kumsalda anne ayı yavrusuyla güreşiyor | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "528.0-531.0",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek",
+    "uyari": "kavga/oyun güreşi (anne ve yavru)"
+   },
+   "180": {
+    "dosya": "footage/yn_180_genc_gures.mp4",
+    "sure": 3.83,
+    "not": "OYUN GÜREŞİ: patikada iki genç ayı ayağa kalkıp sarılır gibi güreşiyor | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "315.0-318.0",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek",
+    "uyari": "kavga/oyun güreşi (iki genç ayı ayakta), vinyet kırpıldı"
+   },
+   "181": {
+    "dosya": "footage/yn_181_oyun_gures_b.mp4",
+    "sure": 4.87,
+    "not": "OYUN GÜREŞİ: iri ayı sırtüstü yatmış, yavruyla oynuyor | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "531.1-534.6",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek",
+    "uyari": "kavga/oyun güreşi (büyük ayı sırtüstü oynuyor)"
+   },
+   "182": {
+    "dosya": "footage/yn_182_ayakta_yakin.mp4",
+    "sure": 3.0,
+    "not": "ayakta duran boz ayı yakın plan | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "20.4-22.8",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "183": {
+    "dosya": "footage/yn_183_disi_bakiyor.mp4",
+    "sure": 4.5,
+    "not": "çayırda kameraya bakan açık renkli dişi, yanında yavru | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "129.9-132.9",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "184": {
+    "dosya": "footage/yn_184_cimende_ayi_on_plan_bas.mp4",
+    "sure": 3.27,
+    "not": "çimende ayı, ön planda bulanık bir başın arkası (izleyici) | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "390.5-393.76",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "185": {
+    "dosya": "footage/yn_185_sisli_tepeler.mp4",
+    "sure": 4.5,
+    "not": "Yellowstone, sisli tepeler | kaynak: Minute Out In It: Morning Fog, Yellowstone",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=6E849522-3232-4269-B487-21DD8E7F4022",
+    "kredi": "NPS/Neal Herbert & Jennifer Jerrett",
+    "aralik": "22.4-26.5"
+   },
+   "186": {
+    "dosya": "footage/yn_186_bos_orman_patika.mp4",
+    "sure": 5.77,
+    "not": "Brooks Kampı'nda boş orman patikası | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "228.2-232.8",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek",
+    "acilis_onerisi": "Bölüm VIII açılışı: önce hava havuzundan footage/hava_katmai_karli_sirt.mp4 ya da footage/hava_laclark_orman_nehir.mp4, sonra bu parça."
+   },
+   "187": {
+    "dosya": "footage/yn_187_ormanda_grup_uzak.mp4",
+    "sure": 4.17,
+    "not": "ormanda uzaktan yürüyen grup (yüzler seçilmiyor) | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "276.2-280.36",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "188": {
+    "dosya": "footage/yn_188_cavlan_gurultu.mp4",
+    "sure": 3.0,
+    "not": "gürleyen çağlayan, somonlar | kaynak: Katmai Virtual Field Trip",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=5E5C2E41-E0D4-44AD-B8D1-13596483B3F5",
+    "kredi": "NPS Video By T. Vaughn and J. Pfeiffenberger",
+    "aralik": "179.0-182.0"
+   },
+   "189": {
+    "dosya": "footage/yn_189_kiyida_iri_ayi.mp4",
+    "sure": 5.2,
+    "not": "kıyıda suya eğilmiş iri boz ayı | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "252.3-257.49",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "190": {
+    "dosya": "footage/yn_190_camurda_ayi.mp4",
+    "sure": 4.2,
+    "not": "çamur düzlüğünde yansımalı ayı, başını eğmiş | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "19.6-22.4",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "191": {
+    "dosya": "footage/yn_191_patikada_uzaklasan.mp4",
+    "sure": 3.8,
+    "not": "orman patikasında arkası dönük uzaklaşan kişi (Glacier) | kaynak: Day Hike Safety: Bear Encounters, Glacier NP",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=9BE45489-B19F-4AEB-97D0-54EB5DD8F85A",
+    "kredi": "Sayfada kredi satırı BOŞ; son kart NPS ve Glacier ortak kuruluş logosu",
+    "aralik": "102.2-106.0",
+    "uyari": "alt altyazı bandı kırpıldı"
+   },
+   "192": {
+    "dosya": "footage/yn_192_seyir_platformu.mp4",
+    "sure": 3.0,
+    "not": "Brooks Şelalesi seyir platformu, arkadan ziyaretçiler | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "366.3-368.3",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "193": {
+    "dosya": "footage/yn_193_bos_nehir.mp4",
+    "sure": 3.07,
+    "not": "boş nehir ve dağ manzarası | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "507.0-510.05",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "194": {
+    "dosya": "footage/yn_194_en_iri_ayi.mp4",
+    "sure": 3.47,
+    "not": "nehirde yürüyen çok iri boz ayı | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "481.3-484.77",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "195": {
+    "dosya": "footage/yn_195_cimende_ayi_omuz.mp4",
+    "sure": 3.0,
+    "not": "çimende ayı, ön planda bir omuz (fark edildi mi belirsiz) | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "291.6-293.6",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "196": {
+    "dosya": "footage/yn_196_cayir_patika_yalniz.mp4",
+    "sure": 4.07,
+    "not": "Yellowstone, sisli çayır patikasında uzakta tek yürüyüşçü (arkadan) | kaynak: Backcountry Safety, Yellowstone",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=8B7B63D3-E4F9-4CEE-A04F-2837F071189A",
+    "kredi": "NPS / Jacob W. Frank (yapım Jacob W. Frank, Brett Raeburn)",
+    "aralik": "286.6-289.3"
+   },
+   "197": {
+    "dosya": "footage/yn_197_derede_anne_yavru.mp4",
+    "sure": 4.2,
+    "not": "derede dişi ayı ve yavruları | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "137.1-139.9",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "198": {
+    "dosya": "footage/yn_198_suda_kosan_b.mp4",
+    "sure": 3.0,
+    "not": "sığ suda koşan ayı (insan yok) | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "500.5-503.5",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "199": {
+    "dosya": "footage/yn_199_sprey_bulutu.mp4",
+    "sure": 3.27,
+    "not": "ayı spreyi bulutu yayılıyor (uzaktaki kişi sıkıyor) | kaynak: Short: How to Use Bear Spray, Yellowstone",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=4502706B-8499-4D73-9DFA-EC3664872A3D",
+    "kredi": "NPS / Jacob W. Frank",
+    "aralik": "42.0-45.26"
+   },
+   "200": {
+    "dosya": "footage/yn_200_bos_cayir_orman.mp4",
+    "sure": 4.17,
+    "not": "yağmurlu boş çayır ve orman (insan ve ayı yok) | kaynak: Backcountry Safety, Yellowstone",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=8B7B63D3-E4F9-4CEE-A04F-2837F071189A",
+    "kredi": "NPS / Jacob W. Frank (yapım Jacob W. Frank, Brett Raeburn)",
+    "aralik": "272.1-274.9"
+   },
+   "201": {
+    "dosya": "footage/yn_201_anne_yavrular_yakin.mp4",
+    "sure": 5.7,
+    "not": "dişi ayı ve yavruları yakın, çayır | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "133.1-136.9",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "202": {
+    "dosya": "footage/yn_202_karda_anne_yavru_a.mp4",
+    "sure": 4.57,
+    "not": "karlı yamaçta anne ve yavruları uzaklaşıyor (Glacier) | kaynak: Grizzly Bear Research, GlacierCast",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=48298D33-8CA3-4448-8589-AE8FAA2D9CFE",
+    "kredi": "Glacier National Park (NPS)",
+    "aralik": "41.3-45.87"
+   },
+   "203": {
+    "dosya": "footage/yn_203_karli_dere_uzak_ayi.mp4",
+    "sure": 4.5,
+    "not": "karlı derenin ötesinde uzak boz ayı (Yellowstone) | kaynak: Minute Out In It: Spring Bears, Yellowstone",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=2BA10559-A0AC-4C20-8822-8329117C0B5D",
+    "kredi": "NPS / Neal Herbert",
+    "aralik": "6.2-10.7"
+   },
+   "204": {
+    "dosya": "footage/yn_204_grup_cayir.mp4",
+    "sure": 4.67,
+    "not": "dağ önündeki çayırda yürüyen kalabalık grup (uzak) | kaynak: Backcountry Safety, Yellowstone",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=8B7B63D3-E4F9-4CEE-A04F-2837F071189A",
+    "kredi": "NPS / Jacob W. Frank (yapım Jacob W. Frank, Brett Raeburn)",
+    "aralik": "328.8-332.8"
+   },
+   "205": {
+    "dosya": "footage/yn_205_balikci_karsi_kiyi_ayi.mp4",
+    "sure": 5.87,
+    "not": "nehirde olta atan balıkçı, karşı kıyıda ayı (uzak) | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "500.4-506.28",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "206": {
+    "dosya": "footage/yn_206_sisli_kumsal_aile_b.mp4",
+    "sure": 3.17,
+    "not": "sisli kumsalda dişi ve iki yavrusu | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "641.9-644.0",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "207": {
+    "dosya": "footage/yn_207_nehirde_balikci_uzak.mp4",
+    "sure": 3.6,
+    "not": "nehrin ortasında uzak balıkçı | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "511.5-515.1",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "208": {
+    "dosya": "footage/yn_208_derede_yuzen.mp4",
+    "sure": 5.13,
+    "not": "derede yüzen ayı | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "474.2-477.8",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "209": {
+    "dosya": "footage/yn_209_nehir_kumsal_dag.mp4",
+    "sure": 4.6,
+    "not": "nehir kıyısı kumsal ve dağlar (Katmai) | kaynak: Katmai Virtual Field Trip",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=5E5C2E41-E0D4-44AD-B8D1-13596483B3F5",
+    "kredi": "NPS Video By T. Vaughn and J. Pfeiffenberger",
+    "aralik": "154.3-158.87"
+   },
+   "210": {
+    "dosya": "footage/yn_210_anne_yavrular_kiyi.mp4",
+    "sure": 3.7,
+    "not": "kıyıda otların yanında anne ve yavruları | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "456.0-458.9",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "211": {
+    "dosya": "footage/yn_211_canta_birakma.mp4",
+    "sure": 4.03,
+    "not": "bir kişi çantasını alıp kalkıyor (yalnız eller/bacaklar) | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "212.1-214.9",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "212": {
+    "dosya": "footage/yn_212_derede_anne_yavrular.mp4",
+    "sure": 5.27,
+    "not": "derede anne ayı ve yavruları | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "143.6-147.9",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "213": {
+    "dosya": "footage/yn_213_nehri_gecen.mp4",
+    "sure": 3.9,
+    "not": "nehri geçen ayı | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "471.1-473.9",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "214": {
+    "dosya": "footage/yn_214_dik_yamac_kanyon.mp4",
+    "sure": 5.4,
+    "not": "aşınmış dik yamaçlar, kanyon (Katmai) | kaynak: Katmai Virtual Field Trip",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=5E5C2E41-E0D4-44AD-B8D1-13596483B3F5",
+    "kredi": "NPS Video By T. Vaughn and J. Pfeiffenberger",
+    "aralik": "67.3-72.7"
+   },
+   "215": {
+    "dosya": "footage/yn_215_sisli_orman.mp4",
+    "sure": 4.1,
+    "not": "sisli orman ve dağ (ayı ve insan yok) | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "66.1-69.9",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek",
+    "uyari": "ayı ve insan yok (öldürme kararı)"
+   },
+   "216": {
+    "dosya": "footage/yn_216_kumsalda_ayilar.mp4",
+    "sure": 4.2,
+    "not": "kumsalda yürüyen genç ayılar | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "247.1-249.9",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek",
+    "uyari": "vinyet kırpıldı"
+   },
+   "217": {
+    "dosya": "footage/yn_217_karanlik_kiyi.mp4",
+    "sure": 3.0,
+    "not": "karanlık, fırtınalı kıyı (ayı ve insan yok) | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "80.6-83.4",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek",
+    "uyari": "ayı ve insan yok (öldürülüyor)"
+   },
+   "218": {
+    "dosya": "footage/yn_218_glacier_patika_grup.mp4",
+    "sure": 5.2,
+    "not": "Glacier, dağ önündeki çayırda yürüyen küçük grup (uzak) | kaynak: Day Hike Safety: Bear Encounters, Glacier NP",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=9BE45489-B19F-4AEB-97D0-54EB5DD8F85A",
+    "kredi": "Sayfada kredi satırı BOŞ; son kart NPS ve Glacier ortak kuruluş logosu",
+    "aralik": "62.4-65.9",
+    "uyari": "alt altyazı bandı kırpıldı"
+   },
+   "219": {
+    "dosya": "footage/yn_219_ormanda_boz_ayi.mp4",
+    "sure": 3.13,
+    "not": "ormanda yürüyen boz ayı (Glacier, sabit kamera) | kaynak: Grizzly Bear Research, GlacierCast",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=48298D33-8CA3-4448-8589-AE8FAA2D9CFE",
+    "kredi": "Glacier National Park (NPS)",
+    "aralik": "162.6-165.72"
+   },
+   "220": {
+    "dosya": "footage/yn_220_genc_boz_yamac.mp4",
+    "sure": 3.33,
+    "not": "yamaçta genç boz ayı (Glacier) | kaynak: Grizzly Bear Research, GlacierCast",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=48298D33-8CA3-4448-8589-AE8FAA2D9CFE",
+    "kredi": "Glacier National Park (NPS)",
+    "aralik": "209.1-212.4"
+   },
+   "221": {
+    "dosya": "footage/yn_221_glacier_patika_a.mp4",
+    "sure": 3.6,
+    "not": "Glacier, dağ manzaralı boş patika | kaynak: Glacier's Bears with John Waller, Glacier NP",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=83AC2484-9278-4289-A77B-3176CFA011B4",
+    "kredi": "NPS/Renata Harrison",
+    "aralik": "597.2-600.8",
+    "uyari": "ayı ve insan yok"
+   },
+   "222": {
+    "dosya": "footage/yn_222_suda_kosan_c.mp4",
+    "sure": 3.0,
+    "not": "sığ suda koşarak uzaklaşan ayı | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "503.8-506.8",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "223": {
+    "dosya": "footage/yn_223_karanlik_patika.mp4",
+    "sure": 3.47,
+    "not": "karanlık, boş orman patikası (Glacier) | kaynak: Day Hike Safety: Bear Encounters, Glacier NP",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=9BE45489-B19F-4AEB-97D0-54EB5DD8F85A",
+    "kredi": "Sayfada kredi satırı BOŞ; son kart NPS ve Glacier ortak kuruluş logosu",
+    "aralik": "86.5-88.8",
+    "uyari": "ayı ve insan yok (yaralanıyor)"
+   },
+   "224": {
+    "dosya": "footage/yn_224_ormanda_yuruyen.mp4",
+    "sure": 3.77,
+    "not": "ormanda yürüyen tek kişi, uzak (Glacier) | kaynak: Day Hike Safety: Bear Encounters, Glacier NP",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=9BE45489-B19F-4AEB-97D0-54EB5DD8F85A",
+    "kredi": "Sayfada kredi satırı BOŞ; son kart NPS ve Glacier ortak kuruluş logosu",
+    "aralik": "97.4-101.14",
+    "uyari": "alt altyazı bandı kırpıldı"
+   },
+   "225": {
+    "dosya": "footage/yn_225_glacier_patika_b.mp4",
+    "sure": 5.27,
+    "not": "Glacier, sık bitkili boş patika ve dağ | kaynak: Glacier's Bears with John Waller, Glacier NP",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=83AC2484-9278-4289-A77B-3176CFA011B4",
+    "kredi": "NPS/Renata Harrison",
+    "aralik": "601.0-605.6"
+   },
+   "226": {
+    "dosya": "footage/yn_226_glacier_karda_ayilar.mp4",
+    "sure": 6.03,
+    "not": "Glacier, karlı yamaçta anne ve yavrular (uzak) | kaynak: Grizzly Bear Research, GlacierCast",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=48298D33-8CA3-4448-8589-AE8FAA2D9CFE",
+    "kredi": "Glacier National Park (NPS)",
+    "aralik": "50.0-56.0"
+   },
+   "227": {
+    "dosya": "footage/yn_227_gol_kiyisi_yuruyusci.mp4",
+    "sure": 5.47,
+    "not": "göl kıyısı patikasında arkası dönük yürüyüşçü (Yellowstone) | kaynak: Backcountry Safety, Yellowstone",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=8B7B63D3-E4F9-4CEE-A04F-2837F071189A",
+    "kredi": "NPS / Jacob W. Frank (yapım Jacob W. Frank, Brett Raeburn)",
+    "aralik": "278.4-282.6"
+   },
+   "228": {
+    "dosya": "footage/yn_228_karsida_ayi.mp4",
+    "sure": 3.0,
+    "not": "karlı ormanda kameraya dönük boz ayı (Yellowstone) | kaynak: Minute Out In It: Spring Bears, Yellowstone",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=2BA10559-A0AC-4C20-8822-8329117C0B5D",
+    "kredi": "NPS / Neal Herbert",
+    "aralik": "18.6-21.6"
+   },
+   "229": {
+    "dosya": "footage/yn_229_sprey_kilif.mp4",
+    "sure": 3.0,
+    "not": "kemerdeki sprey kılıfına uzanan el | kaynak: Short: How to Use Bear Spray, Yellowstone",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=4502706B-8499-4D73-9DFA-EC3664872A3D",
+    "kredi": "NPS / Jacob W. Frank",
+    "aralik": "13.95-15.95"
+   },
+   "230": {
+    "dosya": "footage/yn_230_suda_hucum.mp4",
+    "sure": 3.0,
+    "not": "sığ suda hücum eden ayı (insan yok) | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "378.6-380.6",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "231": {
+    "dosya": "footage/yn_231_helikopter.mp4",
+    "sure": 4.17,
+    "not": "gökyüzünde helikopter (insan görünmüyor) | kaynak: Grand Teton National Park Short-Haul Program",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=17CEDFC1-ECD2-48F1-AFF6-3E9E3A67ADDD",
+    "kredi": "Sayfa kredisi \"Naaman Horn\"; son kart: \"Video footage provided by Naaman Horn and Mik Shain\", NPS Fire Communication and Education Grant Program ile üretildi; müzik CC BY (kullanılmadı)",
+    "aralik": "71.5-74.9",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek",
+    "uyari": "insan yok (yaralanma)"
+   },
+   "232": {
+    "dosya": "footage/yn_232_sakin_cayir_gol.mp4",
+    "sure": 3.0,
+    "not": "sakin, sisli çayır ve gölet | kaynak: Minute Out In It: Morning Fog, Yellowstone",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=6E849522-3232-4269-B487-21DD8E7F4022",
+    "kredi": "NPS/Neal Herbert & Jennifer Jerrett",
+    "aralik": "28.4-31.4"
+   },
+   "233": {
+    "dosya": "footage/yn_233_kara_ayi.mp4",
+    "sure": 3.97,
+    "not": "KARA AYI, ormanda yakın (Glacier) | kaynak: Grizzly Bear Research, GlacierCast",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=48298D33-8CA3-4448-8589-AE8FAA2D9CFE",
+    "kredi": "Glacier National Park (NPS)",
+    "aralik": "203.9-207.85",
+    "uyari": "kara ayı (cümle kara ayıyı anıyor)"
+   },
+   "234": {
+    "dosya": "footage/yn_234_karda_iri_boz.mp4",
+    "sure": 5.4,
+    "not": "karda yürüyen iri boz ayı (Yellowstone) | kaynak: Grizzly Bear",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=33B6D18B-8420-4B6F-B1DF-CA1311461886",
+    "kredi": "NPS/Neal Herbert",
+    "aralik": "9.0-14.4"
+   },
+   "235": {
+    "dosya": "footage/yn_235_yolu_gecip_giden.mp4",
+    "sure": 5.8,
+    "not": "karlı yolu geçip uzaklaşan boz ayı (Yellowstone) | kaynak: Minute Out In It: Spring Bears, Yellowstone",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=2BA10559-A0AC-4C20-8822-8329117C0B5D",
+    "kredi": "NPS / Neal Herbert",
+    "aralik": "46.2-51.9"
+   },
+   "236": {
+    "dosya": "footage/yn_236_sisli_vadi.mp4",
+    "sure": 4.73,
+    "not": "sisli vadi ve orman (Yellowstone) | kaynak: Minute Out In It: Morning Fog, Yellowstone",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=6E849522-3232-4269-B487-21DD8E7F4022",
+    "kredi": "NPS/Neal Herbert & Jennifer Jerrett",
+    "aralik": "52.5-57.0"
+   },
+   "237": {
+    "dosya": "footage/yn_237_sprey_grup.mp4",
+    "sure": 5.07,
+    "not": "patikada ayı spreyi bulutu, grup uzakta | kaynak: Backcountry Safety, Yellowstone",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=8B7B63D3-E4F9-4CEE-A04F-2837F071189A",
+    "kredi": "NPS / Jacob W. Frank (yapım Jacob W. Frank, Brett Raeburn)",
+    "aralik": "351.0-354.9"
+   },
+   "238": {
+    "dosya": "footage/yn_238_brooks_kamp_ayi.mp4",
+    "sure": 5.73,
+    "not": "Brooks Kampı'nda uçağın yanından geçen ayı | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "177.8-182.0",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "239": {
+    "dosya": "footage/yn_239_kumsalda_genc.mp4",
+    "sure": 3.0,
+    "not": "kumsalda genç ayı | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "470.9-472.9",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "240": {
+    "dosya": "footage/yn_240_pence_su.mp4",
+    "sure": 4.03,
+    "not": "suda kazan ayının pençesi yakın | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "113.7-116.7",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "241": {
+    "dosya": "footage/yn_241_kumsal_uzak_ayi.mp4",
+    "sure": 4.07,
+    "not": "kumsalda uzak ayı | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "74.2-76.9",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "242": {
+    "dosya": "footage/yn_242_yolda_uzak_ayi.mp4",
+    "sure": 3.0,
+    "not": "yolun ucunda uzak ayı (Brooks Kampı) | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "319.0-321.4",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek",
+    "uyari": "vinyet kırpıldı"
+   },
+   "243": {
+    "dosya": "footage/yn_243_yolda_grup_gorevli.mp4",
+    "sure": 5.4,
+    "not": "yolda park görevlisi ve ziyaretçi grubu, uzak | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "300.2-303.8",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "244": {
+    "dosya": "footage/yn_244_genc_ayilar_cayir.mp4",
+    "sure": 3.67,
+    "not": "çayırda başını kaldırmış genç ayılar | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "595.3-598.97",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "245": {
+    "dosya": "footage/yn_245_ayakta_genc.mp4",
+    "sure": 4.2,
+    "not": "kumsalda ayakta duran genç ayı | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "228.1-230.9",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "246": {
+    "dosya": "footage/yn_246_teton_zirve.mp4",
+    "sure": 4.5,
+    "not": "Teton zirvesi ve bulutlar (ayı ve insan yok) | kaynak: Grand Teton National Park Short-Haul Program",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=17CEDFC1-ECD2-48F1-AFF6-3E9E3A67ADDD",
+    "kredi": "Sayfa kredisi \"Naaman Horn\"; son kart: \"Video footage provided by Naaman Horn and Mik Shain\", NPS Fire Communication and Education Grant Program ile üretildi; müzik CC BY (kullanılmadı)",
+    "aralik": "86.3-89.3",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek",
+    "uyari": "ayı ve insan yok (yaralanıyor)"
+   },
+   "247": {
+    "dosya": "footage/yn_247_iki_ayi_yol.mp4",
+    "sure": 4.2,
+    "not": "çakıllı yolda iki ayı | kaynak: Brooks Camp Bear School 101, Katmai NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=D3EB8991-E1A2-4A2A-9A98-2F1C45991B0E",
+    "kredi": "Sayfa kredisi \"NPS\". Jenerik: Katmai NP&P ve Harpers Ferry Center for Interpretive Design; yapımcı/yönetmen Sarah Gulick; ek görüntü Mark Emery; \"Photos & Videos: Ed Camilleri, Jon Lam, Costel Necula\"; müzik Musicbed/Shutterstock/Freesound",
+    "aralik": "244.1-246.9",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek",
+    "uyari": "vizör köşe çizgileri kırpıldı"
+   },
+   "248": {
+    "dosya": "footage/yn_248_kutukler_arasi_ayi.mp4",
+    "sure": 3.27,
+    "not": "karlı kütükler arasında boz ayı (Yellowstone) | kaynak: Minute Out In It: Spring Bears, Yellowstone",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=2BA10559-A0AC-4C20-8822-8329117C0B5D",
+    "kredi": "NPS / Neal Herbert",
+    "aralik": "13.2-16.46"
+   },
+   "249": {
+    "dosya": "footage/yn_249_helikopter_ip.mp4",
+    "sure": 3.47,
+    "not": "helikopterin altında ipte taşınan kişi, bulutlar arasında (uzak) | kaynak: Grand Teton National Park Short-Haul Program",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=17CEDFC1-ECD2-48F1-AFF6-3E9E3A67ADDD",
+    "kredi": "Sayfa kredisi \"Naaman Horn\"; son kart: \"Video footage provided by Naaman Horn and Mik Shain\", NPS Fire Communication and Education Grant Program ile üretildi; müzik CC BY (kullanılmadı)",
+    "aralik": "249.6-253.0",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "250": {
+    "dosya": "footage/yn_250_teton_cayir.mp4",
+    "sure": 3.6,
+    "not": "Teton dağları önünde çayır | kaynak: Grand Teton National Park Short-Haul Program",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=17CEDFC1-ECD2-48F1-AFF6-3E9E3A67ADDD",
+    "kredi": "Sayfa kredisi \"Naaman Horn\"; son kart: \"Video footage provided by Naaman Horn and Mik Shain\", NPS Fire Communication and Education Grant Program ile üretildi; müzik CC BY (kullanılmadı)",
+    "aralik": "153.5-157.1",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "251": {
+    "dosya": "footage/yn_251_bos_yol_teton.mp4",
+    "sure": 3.6,
+    "not": "Teton'a giden boş yol | kaynak: Grand Teton National Park Short-Haul Program",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=17CEDFC1-ECD2-48F1-AFF6-3E9E3A67ADDD",
+    "kredi": "Sayfa kredisi \"Naaman Horn\"; son kart: \"Video footage provided by Naaman Horn and Mik Shain\", NPS Fire Communication and Education Grant Program ile üretildi; müzik CC BY (kullanılmadı)",
+    "aralik": "143.4-145.8",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "252": {
+    "dosya": "footage/yn_252_selale_lower_falls.mp4",
+    "sure": 6.97,
+    "not": "Yellowstone Lower Falls şelalesi (ayı ve insan yok) | kaynak: Lower Falls of the Yellowstone",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=DA88A39A-11E3-439B-9CFD-E56913A4BBDD",
+    "kredi": "NPS / Jacob W. Frank",
+    "aralik": "2.0-8.98",
+    "uyari": "ayı ve insan yok (yaralanıyor)"
+   },
+   "253": {
+    "dosya": "footage/yn_253_sisli_anne_yavrular.mp4",
+    "sure": 5.2,
+    "not": "siste dişi ayı ve yavruları | kaynak: A Day on the Lake Clark National Park Coastline, Lake Clark NP&P",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=BCB49D5D-4F52-4F99-8D01-CE6ECA7EC1EE",
+    "kredi": "Sayfada kredi satırı BOŞ; film jeneriği Silver Fir Media (yüklenici), NPS logolu",
+    "aralik": "236.1-239.9",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "254": {
+    "dosya": "footage/yn_254_helikopter_sedye.mp4",
+    "sure": 3.53,
+    "not": "helikopterin altında sedye, vadi üzerinde | kaynak: Grand Teton National Park Short-Haul Program",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=17CEDFC1-ECD2-48F1-AFF6-3E9E3A67ADDD",
+    "kredi": "Sayfa kredisi \"Naaman Horn\"; son kart: \"Video footage provided by Naaman Horn and Mik Shain\", NPS Fire Communication and Education Grant Program ile üretildi; müzik CC BY (kullanılmadı)",
+    "aralik": "232.3-235.8",
+    "lisans_supheli": "LİSANS ŞÜPHELİ – kanal sahibi onayı gerek"
+   },
+   "255": {
+    "dosya": "footage/yn_255_yagmurlu_orman.mp4",
+    "sure": 4.3,
+    "not": "yağmurlu, sisli orman (Yellowstone) | kaynak: Backcountry Safety, Yellowstone",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=8B7B63D3-E4F9-4CEE-A04F-2837F071189A",
+    "kredi": "NPS / Jacob W. Frank (yapım Jacob W. Frank, Brett Raeburn)",
+    "aralik": "268.4-271.8"
+   },
+   "256": {
+    "dosya": "footage/yn_256_pence_izi_agac.mp4",
+    "sure": 4.43,
+    "not": "ağaç kabuğunda ayı pençe izleri | kaynak: Backcountry Safety, Yellowstone",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=8B7B63D3-E4F9-4CEE-A04F-2837F071189A",
+    "kredi": "NPS / Jacob W. Frank (yapım Jacob W. Frank, Brett Raeburn)",
+    "aralik": "333.9-337.8"
+   },
+   "257": {
+    "dosya": "footage/yn_257_patikada_uzaklasan_b.mp4",
+    "sure": 3.73,
+    "not": "orman patikasında arkası dönük uzaklaşan kişi (Glacier) | kaynak: Day Hike Safety: Bear Encounters, Glacier NP",
+    "kaynak": "https://www.nps.gov/media/video/view.htm?id=9BE45489-B19F-4AEB-97D0-54EB5DD8F85A",
+    "kredi": "Sayfada kredi satırı BOŞ; son kart NPS ve Glacier ortak kuruluş logosu",
+    "aralik": "107.0-110.74",
+    "uyari": "alt altyazı bandı kırpıldı"
+   }
+  },
+  "kavga_parcalari": [
+   "footage/yn_154_kavga_hucum.mp4",
+   "footage/yn_166_kavga_baslangic.mp4",
+   "footage/yn_175_kavga_cene.mp4",
+   "footage/yn_179_oyun_gures_a.mp4",
+   "footage/yn_180_genc_gures.mp4",
+   "footage/yn_181_oyun_gures_b.mp4"
+  ],
+  "not": "13.12.2026 13:37: yeni bölümler VII (144–185) ve VIII (186–257), yeni numaralama; eski 0–219 girişlerine dokunulmadı. Kavga parçaları 6 adet. Lisansı şüpheli parçalar (lisans_supheli alanı): 144, 145, 146, 147, 149, 150, 151, 154, 155, 156, 157, 158, 159, 160, 161, 162, 164, 165, 166, 167, 168, 169, 170, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 186, 187, 189, 190, 192, 193, 194, 195, 197, 198, 201, 205, 206, 207, 208, 210, 211, 212, 213, 215, 216, 217, 222, 230, 231, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 249, 250, 251, 253, 254. Hava havuzu açılış önerileri 144 ve 186 girişlerinde."
  }
 ]
