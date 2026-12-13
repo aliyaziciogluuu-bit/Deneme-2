@@ -133,11 +133,12 @@
   "uygun": true
  },
  "019": {
-  "yazi": "Kovandaki larvaları da yiyebiliyor.",
-  "duyulan": "Kovandaki larvaları da yiyebiliyor.",
+  "yazi": "Bir başka kaynağa göre kovandaki larvaları da yiyebiliyor.",
+  "duyulan": "bir başka kaynağa göre kovandaki larvaları da yiyebiliyor.",
   "hata": 0,
-  "sure": 1.8,
-  "uygun": true
+  "sure": 4.34,
+  "uygun": true,
+  "tek_basina": true
  },
  "020": {
   "yazi": "Ayı kovana rastgele mi geliyor?",
@@ -218,10 +219,11 @@
  },
  "031": {
   "yazi": "Arıcılar bu yüzden elektrikli çit kuruyor.",
-  "duyulan": "Arıcılar bu yüzden elektrikli çift kuruyor.",
-  "hata": 1,
-  "sure": 2.95,
-  "uygun": false
+  "duyulan": "Arıcılar bu yüzden elektrikli çit kuruyor.",
+  "hata": 0,
+  "sure": 3.38,
+  "uygun": true,
+  "tek_basina": true
  },
  "032": {
   "yazi": "Ona dokunan ayı, düşük gerilimle uyarılıyor.",
@@ -567,11 +569,12 @@
   "uygun": true
  },
  "081": {
-  "yazi": "Dünyada boz ayılar insanın ektiği mısırı da yiyebiliyor.",
-  "duyulan": "Dünyada boz ayılar insanın ektiği mısırı da yiyebiliyor.",
+  "yazi": "Bir başka kaynağa göre boz ayılar ekili mısırı da yiyebiliyor.",
+  "duyulan": "bir başka kaynağa göre boz ayılar ekili mısırı da yiyebiliyor.",
   "hata": 0,
-  "sure": 3.68,
-  "uygun": true
+  "sure": 4.52,
+  "uygun": true,
+  "tek_basina": true
  },
  "082": {
   "yazi": "Buğday ve karpuz da aynı listede.",
@@ -666,10 +669,11 @@
  },
  "095": {
   "yazi": "Artvin'de bir vadideki örneklemeden yüz kilometrekareye yirmi ayı düşebileceği çıkıyor.",
-  "duyulan": "Artvin'de bir vadidiki örneklemeden 100 km²'ye 20 ayı düşebileceği çıkıyor.",
-  "hata": 3,
-  "sure": 5.72,
-  "uygun": false
+  "duyulan": "Artvin'de bir vadideki örneklemeden 100 kilometre kareye 20 ayı düşebileceği çıkıyor.",
+  "hata": 0,
+  "sure": 7.33,
+  "uygun": true,
+  "tek_basina": true
  },
  "096": {
   "yazi": "Artvin'de ayı yoğunluğu, dünyanın en yüksekleri arasında olabilir.",
