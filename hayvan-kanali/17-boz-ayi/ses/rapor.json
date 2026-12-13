@@ -1124,10 +1124,11 @@
   "yama": "sahne_09.wav içine yamandı (81.09 sn)"
  },
  "153": {
-  "yazi": "Bir sonraki videoyu kaçırmamak için abone ol.",
-  "duyulan": "bir sonraki videoyu kaçırmamak için abone ol.",
+  "yazi": "Komşunu tanı.",
+  "duyulan": "Komşunu tanı.",
   "hata": 0,
-  "sure": 2.04,
-  "uygun": true
+  "sure": 1.04,
+  "uygun": true,
+  "yama": "sahne_09.wav içine yamandı (89.17 sn)"
  }
 }
