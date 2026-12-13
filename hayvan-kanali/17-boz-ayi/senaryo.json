@@ -1175,7 +1175,7 @@
      "goruntu": "Katmai bears gathered river salmon"
     },
     {
-     "yazi": "Birincisi: en verimli balık yeri.",
+     "yazi": "Gerginliğin ilk kaynağı: en verimli balık yeri.",
      "goruntu": "Brooks Falls bear standing at lip of falls"
     },
     {
@@ -1183,20 +1183,21 @@
      "goruntu": "Katmai bears confronting river"
     },
     {
-     "yazi": "İkincisi çiftleşme dönemi: mayıstan ağustosun başına kadar sürüyor.",
-     "goruntu": "Katmai bears meadow summer"
+     "yazi": "İkincisi çiftleşme dönemi: Katmai'da en yoğun ay haziran.",
+     "goruntu": "Katmai bears meadow summer",
+     "ses": "İkincisi çiftleşme dönemi: Katmay'da en yoğun ay haziran."
     },
     {
      "yazi": "Erkekler dişiyi bir hafta ya da daha uzun kovalayabiliyor.",
      "goruntu": "Katmai male bear following female"
     },
     {
-     "yazi": "Katmai'daki baskın bir erkek, dişileri de sahiplenebiliyor.",
+     "yazi": "Katmai'daki baskın bir erkek, dişileri de savunabiliyor.",
      "goruntu": "Katmai large male bear standing",
-     "ses": "Katmay'daki baskın bir erkek, dişileri de sahiplenebiliyor."
+     "ses": "Katmay'daki baskın bir erkek, dişileri de savunabiliyor."
     },
     {
-     "yazi": "Üçüncüsü, ayıların kendi aralarındaki sıralama.",
+     "yazi": "Bunu yatıştıran şey, ayıların kendi aralarındaki sıralama.",
      "goruntu": "Brooks Falls bears on lip hierarchy"
     },
     {
@@ -1204,7 +1205,7 @@
      "goruntu": "Katmai bears at falls"
     },
     {
-     "yazi": "Büyük ve olgun erkekler en üstte.",
+     "yazi": "Genel olarak büyük ve olgun erkekler en üstte.",
      "goruntu": "Katmai large male bear fishing falls"
     },
     {
@@ -1248,7 +1249,7 @@
      "goruntu": "Katmai two bears facing each other"
     },
     {
-     "yazi": "Ayılar önce beden dili ve sesle anlaşıyor.",
+     "yazi": "Ayılar kavgadan kaçınmak için beden dili ve sesle anlaşıyor.",
      "goruntu": "Katmai bears posture face to face"
     },
     {
@@ -1261,11 +1262,12 @@
      "goruntu": "Katmai dominant bear ears upright"
     },
     {
-     "yazi": "Rehber bunu büyük olasılıkla savunma işareti sayıyor.",
-     "goruntu": "Katmai bear ears flattened close up"
+     "yazi": "Katmai rehberi bunu büyük olasılıkla savunma işareti sayıyor.",
+     "goruntu": "Katmai bear ears flattened close up",
+     "ses": "Katmay rehberi bunu büyük olasılıkla savunma işareti sayıyor."
     },
     {
-     "yazi": "Ayılar esneyebiliyor, çenelerini çatırdatabiliyor.",
+     "yazi": "Gergin ayılar üfleyebiliyor, çenelerini çatırdatabiliyor.",
      "goruntu": "bear yawning close up"
     },
     {
@@ -1274,7 +1276,7 @@
      "ses": "Katmay rehberine göre üfleme ve çene çatırtısı neredeyse hep gerginlik demek."
     },
     {
-     "yazi": "Park ses arşivinde, leş başında iki boz ayının birbirine kükrediği kayıt var.",
+     "yazi": "Ulusal Park Servisi'nin ses sayfasında, iki boz ayının leş başında kükreştiği kayıt var.",
      "goruntu": "grizzly bears roaring at each other carcass"
     },
     {
@@ -1282,15 +1284,16 @@
      "goruntu": "Katmai bears separating river"
     },
     {
-     "yazi": "Zayıf olan geri çekiliyor.",
+     "yazi": "Daha az baskın olan geri çekiliyor.",
      "goruntu": "Katmai bear retreating from falls"
     },
     {
-     "yazi": "Temmuzun başında daha sert karşılaşmalar görülüyor.",
-     "goruntu": "Brooks Falls July bears falls crowded"
+     "yazi": "Brooks Kampı'nda temmuzun başında daha sert karşılaşmalar görülüyor.",
+     "goruntu": "Brooks Falls July bears falls crowded",
+     "ses": "Bruks Kampı'nda temmuzun başında daha sert karşılaşmalar görülüyor."
     },
     {
-     "yazi": "Eylülde ayılar birbirine daha az sert davranıyor.",
+     "yazi": "Eylülde ayılar genellikle birbirine daha az sert davranıyor.",
      "goruntu": "Katmai bears September river fat"
     },
     {
@@ -1310,7 +1313,7 @@
      "goruntu": "Katmai two young bears pushing play"
     },
     {
-     "yazi": "Gençler sık sık oyun güreşi yapıyor.",
+     "yazi": "Gençler oyun güreşi de yapıyor.",
      "goruntu": "Katmai subadult bears play fighting river"
     },
     {
@@ -1318,20 +1321,22 @@
      "goruntu": "Katmai subadult bears play"
     },
     {
-     "yazi": "Bir park çalışanı, iki gencin suya çarpıp sarılır gibi güreştiğini anlattı.",
+     "yazi": "Bir park çalışanı, suya çarpıp sarılır gibi güreşen iki genç ayıyı anlattı.",
      "goruntu": "Katmai two young bears rearing wrestling water"
     },
     {
-     "yazi": "Büyük bir erkek bile bazen oyuna katılıyor.",
-     "goruntu": "Katmai large male bear play fighting"
+     "yazi": "Katmai'da büyük bir erkek bile başka ayılarla oynarken görüldü.",
+     "goruntu": "Katmai large male bear play fighting",
+     "ses": "Katmay'da büyük bir erkek bile başka ayılarla oynarken görüldü."
     },
     {
      "yazi": "Genç ayılar için bu, yaşamın en zorlu yılları.",
      "goruntu": "Katmai subadult bear alone river bank"
     },
     {
-     "yazi": "Çünkü büyük erkekler genç ayının en büyük tehdidi.",
-     "goruntu": "Katmai young bear watching large bear"
+     "yazi": "Brooks Nehri'nde büyük erkekler genç ayının en büyük tehdidi.",
+     "goruntu": "Katmai young bear watching large bear",
+     "ses": "Bruks Nehri'nde büyük erkekler genç ayının en büyük tehdidi."
     },
     {
      "yazi": "Yavrulu bir dişi, yanından geçen ayılara bile hamle etti.",
@@ -1343,7 +1348,7 @@
      "ses": "Katmay sayfası, erkeklerin yavru öldürebildiğini yazıyor."
     },
     {
-     "yazi": "Ama bunun çok nadir olduğunu da yazıyor.",
+     "yazi": "Ama bunun nadir olduğunu da yazıyor.",
      "goruntu": "Katmai cubs following mother"
     },
     {
@@ -1355,11 +1360,12 @@
      "goruntu": "Katmai bear looking toward camera"
     },
     {
-     "yazi": "Rehbere göre ayı aynı işaretleri insana da gösterebilir.",
-     "goruntu": "Katmai bear ears back close up"
+     "yazi": "Katmai rehberine göre ayı, insanın yanında da kulaklarını yatırabiliyor.",
+     "goruntu": "Katmai bear ears back close up",
+     "ses": "Katmay rehberine göre ayı, insanın yanında da kulaklarını yatırabiliyor."
     },
     {
-     "yazi": "Kulaklarını yatırabilir, esneyebilir, çenesini çatırdatabilir.",
+     "yazi": "Genel güvenlik rehberi esnemeyi ve çene çatırtısını da savunma işareti sayıyor.",
      "goruntu": "bear yawning ears back"
     },
     {
@@ -1368,12 +1374,16 @@
      "ses": "Katmay rehberi, ayı sana tepki veriyorsa fazla yakın olduğunu yazıyor."
     },
     {
-     "yazi": "Katmai'da yiyecek kaynağındaki ayıya yaklaşmak yasak.",
-     "goruntu": "Katmai bear eating salmon river",
-     "ses": "Katmay'da yiyecek kaynağındaki ayıya yaklaşmak yasak."
+     "yazi": "Katmai rehberine göre: sakin kal, koşma, yavaşça geri çekil.",
+     "ses": "Katmay rehberine göre: sakin kal, koşma, yavaşça geri çekil."
     },
     {
-     "yazi": "Kavgaların görüldüğü o yaz park, ziyaretçilerden ekstra dikkat istedi.",
+     "yazi": "Katmai'da yiyecek başındaki ayının yanında kalmak yasak.",
+     "goruntu": "Katmai bear eating salmon river",
+     "ses": "Katmay'da yiyecek başındaki ayının yanında kalmak yasak."
+    },
+    {
+     "yazi": "Somonun geç geldiği o yaz park, ziyaretçilerden ekstra dikkat istedi.",
      "goruntu": "Katmai viewing platform bears river"
     },
     {
