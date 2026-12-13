@@ -424,9 +424,10 @@
      "goruntu": "honey dripping honeycomb"
     },
     {
-     "yazi": "Kovandaki larvaları da yiyebiliyor.",
+     "yazi": "Bir başka kaynağa göre kovandaki larvaları da yiyebiliyor.",
      "goruntu": "bee larvae honeycomb frame",
-     "eski_yazi": "Bir başka kaynağa göre ayı, kovandaki larvaları da yiyebiliyor."
+     "eski_yazi": "Bir başka kaynağa göre ayı, kovandaki larvaları da yiyebiliyor.",
+     "eski_yazi_2": "Kovandaki larvaları da yiyebiliyor."
     },
     {
      "yazi": "Ayı kovana rastgele mi geliyor?",
@@ -709,9 +710,10 @@
      "goruntu": "corn field night"
     },
     {
-     "yazi": "Dünyada boz ayılar insanın ektiği mısırı da yiyebiliyor.",
+     "yazi": "Bir başka kaynağa göre boz ayılar ekili mısırı da yiyebiliyor.",
      "goruntu": "corn field close up",
-     "eski_yazi": "Bir başka kaynağa göre boz ayılar insanın ektiği mısırı da yiyor."
+     "eski_yazi": "Bir başka kaynağa göre boz ayılar insanın ektiği mısırı da yiyor.",
+     "eski_yazi_2": "Dünyada boz ayılar insanın ektiği mısırı da yiyebiliyor."
     },
     {
      "yazi": "Buğday ve karpuz da aynı listede.",
@@ -803,9 +805,10 @@
      "goruntu": "dam construction aerial"
     },
     {
-     "yazi": "Hidroelektrik santralleri ve madencilik de ayının evini küçültebilir.",
+     "yazi": "Hidroelektrik santralleri de yaşam alanını bölebilir.",
      "goruntu": "road construction mountain aerial",
-     "eski_yazi": "Hidroelektrik santralleri, yol yapımı ve madencilik bunların arasında."
+     "eski_yazi": "Hidroelektrik santralleri, yol yapımı ve madencilik bunların arasında.",
+     "eski_yazi_2": "Hidroelektrik santralleri ve madencilik de ayının evini küçültebilir."
     },
     {
      "yazi": "Zarar veren ayı, insandan da zarar görüyor.",
@@ -863,9 +866,10 @@
      "goruntu": "brown bear forest edge"
     },
     {
-     "yazi": "İnsan yemeği ayıyı doğal besinden uzaklaştırıyor.",
+     "yazi": "İnsan yemeği ayıyı doğal besinden uzaklaştırabiliyor.",
      "goruntu": "brown bear walking meadow",
-     "eski_yazi": "Amerikan rehberine göre insan yemeği ayıyı doğal besinden uzaklaştırıyor."
+     "eski_yazi": "Amerikan rehberine göre insan yemeği ayıyı doğal besinden uzaklaştırıyor.",
+     "eski_yazi_2": "İnsan yemeği ayıyı doğal besinden uzaklaştırıyor."
     },
     {
      "yazi": "Ayılar insanı yemekle eşleştirip doğal korkusunu yitirebiliyor.",
@@ -946,14 +950,16 @@
      "goruntu": "bear cub forest"
     },
     {
-     "yazi": "Döllenmiş yumurta aylarca rahme tutunmuyor.",
+     "yazi": "Döllenmiş yumurta uzun süre rahme tutunmuyor.",
      "goruntu": "grafik: altı aylık gecikme çubuğu",
-     "eski_yazi": "Başka bir kaynakta döllenmiş yumurta aylarca rahme tutunmuyor."
+     "eski_yazi": "Başka bir kaynakta döllenmiş yumurta aylarca rahme tutunmuyor.",
+     "eski_yazi_2": "Döllenmiş yumurta aylarca rahme tutunmuyor."
     },
     {
-     "yazi": "Anne yeterince kilo almadıysa embriyo tutunmayabilir.",
+     "yazi": "Bir başka kaynağa göre anne yeterince kilo almadıysa embriyo tutunmayabilir.",
      "goruntu": "brown bear feeding autumn",
-     "eski_yazi": "Anne yeterince kilo almadıysa embriyo tutunmayabiliyor, deniyor."
+     "eski_yazi": "Anne yeterince kilo almadıysa embriyo tutunmayabiliyor, deniyor.",
+     "eski_yazi_2": "Anne yeterince kilo almadıysa embriyo tutunmayabilir."
     },
     {
      "yazi": "Sonbahardaki yemek, bir sonraki yavrunun kaderini belirleyebiliyor.",
@@ -968,9 +974,10 @@
      "goruntu": "grafik: gram kartı, yarım poundtan az (≈ 227 g altı)"
     },
     {
-     "yazi": "Dişi genellikle bir ya da iki yavru doğuruyor.",
+     "yazi": "Bir Türk derlemesine göre dişi genellikle bir ya da iki yavru doğuruyor.",
      "goruntu": "bear cubs mother meadow",
-     "eski_yazi": "Bir Türk derlemesi, dişinin genellikle bir ya da iki yavru doğurduğunu yazıyor."
+     "eski_yazi": "Bir Türk derlemesi, dişinin genellikle bir ya da iki yavru doğurduğunu yazıyor.",
+     "eski_yazi_2": "Dişi genellikle bir ya da iki yavru doğuruyor."
     },
     {
      "yazi": "Yavrular baharda yuvadan anneyle çıkıyor.",
@@ -1050,18 +1057,20 @@
      "goruntu": "Katmai bears gathered river salmon"
     },
     {
-     "yazi": "Gerginliğin ilk kaynağı: en verimli balık yeri.",
-     "goruntu": "Brooks Falls bear standing at lip of falls"
+     "yazi": "Gerginliğin bir kaynağı: en verimli balık yeri.",
+     "goruntu": "Brooks Falls bear standing at lip of falls",
+     "eski_yazi_2": "Gerginliğin ilk kaynağı: en verimli balık yeri."
     },
     {
      "yazi": "Somonun geç geldiği bir yaz, birbirini hoş gören ayılar bile kavga etti.",
      "goruntu": "Katmai bears confronting river"
     },
     {
-     "yazi": "İkincisi çiftleşme dönemi.",
+     "yazi": "Katmai'da çiftleşme mayıstan ağustos başına kadar görülüyor.",
      "goruntu": "Katmai bears meadow summer",
-     "ses": "İkincisi çiftleşme dönemi.",
-     "eski_yazi": "İkincisi çiftleşme dönemi: Katmai'da en yoğun ay haziran."
+     "ses": "Katmay'da çiftleşme mayıstan ağustos başına kadar görülüyor.",
+     "eski_yazi": "İkincisi çiftleşme dönemi: Katmai'da en yoğun ay haziran.",
+     "eski_yazi_2": "İkincisi çiftleşme dönemi."
     },
     {
      "yazi": "Erkekler dişiyi bir hafta ya da daha uzun kovalayabiliyor.",
@@ -1270,9 +1279,10 @@
      "goruntu": "grizzly bear mother walking away with cub"
     },
     {
-     "yazi": "O yıl Yellowstone'da bildirilen tek ayı yaralanması buydu.",
+     "yazi": "O yıl Yellowstone'da bildirilen ilk ayı yaralanması buydu.",
      "goruntu": "Yellowstone valley grizzly distance",
-     "ses": "O yıl Yelovstoun'da bildirilen tek ayı yaralanması buydu."
+     "ses": "O yıl Yelovstoun'da bildirilen ilk ayı yaralanması buydu.",
+     "eski_yazi_2": "O yıl Yellowstone'da bildirilen tek ayı yaralanması buydu."
     },
     {
      "yazi": "Park, yürüyüşe üç ya da daha fazla kişiyle çıkmayı öneriyor.",

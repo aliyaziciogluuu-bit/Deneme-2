@@ -250,7 +250,9 @@ def main():
 
     def uslup_of(sahne):  # bölüm başına duygu talimatı (senaryo "sahneler[i].duygu")
         return taban + (". " + sahne["duygu"] if sahne.get("duygu") else "")
-    zorla = set() if tek else {int(x) for x in sys.argv[2:]}
+    # 13 Ara: --sahne 8 9 → yalnız bu sahneler (yarıda kalan uzun işi sürdürmek için; diğer sahneler yeniden denenmez)
+    sadece = {int(x) for x in sys.argv[sys.argv.index("--sahne") + 1:]} if "--sahne" in sys.argv else None
+    zorla = set() if (tek or sadece is not None) else {int(x) for x in sys.argv[2:]}
     # 3 Ara: çok sesli dizi (Tezgâh TV) — cümlede "ses_adi"/"uslup" varsa her cümle kendi sesiyle tek tek üretilir
     hepsi_c = [c for s in senaryo["sahneler"] for c in s["cumleler"]]
     if not tek and any(c.get("ses_adi") for c in hepsi_c):
@@ -312,6 +314,8 @@ def main():
                 r["hata"] = min(fark(r["duyulan"], ok), fark(r["duyulan"], yz))
                 r["uygun"] = r["hata"] <= (0 if len(sade(yz)) <= 6 else 1)
         hazir = all((hedef / f"{a}.wav").exists() and rapor.get(a, {}).get("uygun") for a in adlar)
+        if sadece is not None and s_i not in sadece:
+            continue
         if hazir and s_i not in zorla:
             continue
         en_iyi = None
