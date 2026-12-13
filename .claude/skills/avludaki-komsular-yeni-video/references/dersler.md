@@ -471,3 +471,5 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - 13.12.2026 12:12 — Bilgi kontrolü: tek bir yere (Katmai/Brooks) ait kaynak bilgisi cümlede "Katmaide/Brooksta" çerçevesini kaybetmesin; yeni sahne eklenince eski sahnelerle tarih/sayı çelişkisi taranır; düzeltmede eklenen cümle kaynağın koşul sözcüğünü (mümkünse, bazen) korur.
 
 - 13.12.2026 12:36 — İzleyici kaybı denetiminde (metin editörü) silinen cümleler arasında uyarı, kapsam ("Amerikan rehberi", "Şavşat çalışması") ve başvuru ("bölgendeki … şube müdürlüğü") cümleleri KORUNUR; atıf kaldırılan her cümle "tek bölge/tek kaynak mı?" diye taranır, öyleyse bölge adı ya da "çoğu/bazı/-abilir" tek kelimeyle geri eklenir. Silme listesi eski+yeni metinle bilgi kontrolüne verilir.
+
+- 13.12.2026 13:13 – Kanal sahibi "rakip gibi kapak" dediğinde rakibin ÜRETİM YÖNTEMİNİ de birebir al: FAUNABLINK kapakları YZ (siyah fon, stüdyo ışıklı dekupe, çatışma anı, küçük insan + SEN oku). Görüntüdeki "yalnız ücretsiz" kuralı kapağa otomatik uygulanmaz; kapakta YZ 12.12 kararıyla serbest.

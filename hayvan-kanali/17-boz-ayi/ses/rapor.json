@@ -271,5 +271,159 @@
   "hata": 0,
   "sure": 3.86,
   "uygun": true
+ },
+ "039": {
+  "yazi": "Düşün: akşam patikasında yürüyorsun, ileride koyu bir gölge kıpırdıyor.",
+  "duyulan": "Düşün, akşam patikasında yürüyorsun, ileride koyu bir gölge kıpırdıyor.",
+  "hata": 0,
+  "sure": 6.14,
+  "uygun": true
+ },
+ "040": {
+  "yazi": "Gölge dönüyor, ayı seni fark ediyor.",
+  "duyulan": "Gölge dönüyor, ayı seni fark ediyor.",
+  "hata": 0,
+  "sure": 3.2,
+  "uygun": true
+ },
+ "041": {
+  "yazi": "Ayının görmesi oldukça zayıf.",
+  "duyulan": "Ayının görmesi oldukça zayıf.",
+  "hata": 0,
+  "sure": 2.22,
+  "uygun": true
+ },
+ "042": {
+  "yazi": "Seni tanımak için ayağa kalkabiliyor.",
+  "duyulan": "...seni tanımak için ayağa kalkabiliyor.",
+  "hata": 0,
+  "sure": 2.28,
+  "uygun": true
+ },
+ "043": {
+  "yazi": "Ayakta duran ayı çoğu zaman meraklı.",
+  "duyulan": "Ayakta duran ayı çoğu zaman meraklı.",
+  "hata": 0,
+  "sure": 2.52,
+  "uygun": true
+ },
+ "044": {
+  "yazi": "Ayı seni tanıyınca ne yapıyor?",
+  "duyulan": "Ayı seni tanıyınca ne yapıyor?",
+  "hata": 0,
+  "sure": 2.02,
+  "uygun": true
+ },
+ "045": {
+  "yazi": "Çoğu ayı, insanı duyunca uzaklaşmayı tercih ediyor.",
+  "duyulan": "çoğu ayı insanı duyunca uzaklaşmayı tercih ediyor.",
+  "hata": 0,
+  "sure": 3.38,
+  "uygun": true
+ },
+ "046": {
+  "yazi": "O zaman kaçmak neden sorun olsun?",
+  "duyulan": "O zaman kaçmak neden sorun olsun?",
+  "hata": 0,
+  "sure": 2.21,
+  "uygun": true
+ },
+ "047": {
+  "yazi": "Amerikan Milli Park Servisi'ne göre kaçmak saldırıya yol açabilir.",
+  "duyulan": "Amerikan Milli Park Servisine göre kaçmak saldırıya yol açabilir.",
+  "hata": 0,
+  "sure": 5.08,
+  "uygun": true
+ },
+ "048": {
+  "yazi": "Ayı, köpekler gibi kaçanı kovalıyor.",
+  "duyulan": "ayı köpekler gibi kaçanı kovalıyor.",
+  "hata": 0,
+  "sure": 2.64,
+  "uygun": true
+ },
+ "049": {
+  "yazi": "Demek ki ilk içgüdün tehlikeli olabilir. Kaçmak olmazsa elinde ne var?",
+  "duyulan": "...demek ki ilk içgüdün tehlikeli olabilir. Kaçmak olmazsa elinde ne var?",
+  "hata": 0,
+  "sure": 5.76,
+  "uygun": true
+ },
+ "050": {
+  "yazi": "Ayı hareketsizse yavaşça yana çekilmek öneriliyor.",
+  "duyulan": "Ayı hareketsizse yavaşça yana çekilmek öneriliyor.",
+  "hata": 0,
+  "sure": 3.56,
+  "uygun": true
+ },
+ "051": {
+  "yazi": "Yürürken önceden ses çıkarmak, ayının seni fark etmesini sağlıyor.",
+  "duyulan": "Yürürken önceden ses çıkarmak, ayının seni fark etmesini sağlıyor.",
+  "hata": 0,
+  "sure": 4.46,
+  "uygun": true
+ },
+ "052": {
+  "yazi": "Rehbere göre konuşma ve alkış zilden daha etkili.",
+  "duyulan": "Rehbere göre konuşma ve alkış zilden daha etkili.",
+  "hata": 0,
+  "sure": 4.06,
+  "uygun": true
+ },
+ "053": {
+  "yazi": "Geç yaz ve sonbaharda ayı yemeğe dalıyor, seni fark etmeyebilir.",
+  "duyulan": "Geç yaz ve sonbaharda ayı yemeğe dalıyor, seni fark etmeyebilir.",
+  "hata": 0,
+  "sure": 4.66,
+  "uygun": true
+ },
+ "054": {
+  "yazi": "Ayı seni fark edince alçak sesle konuşmak öneriliyor.",
+  "duyulan": "Ayı seni fark edince alçak sesle konuşmak öneriliyor.",
+  "hata": 0,
+  "sure": 3.72,
+  "uygun": true
+ },
+ "055": {
+  "yazi": "Çığlık ve ani hareket saldırıyı tetikleyebilir.",
+  "duyulan": "çığlık ve ani hareket saldırıyı tetikleyebilir.",
+  "hata": 0,
+  "sure": 3.36,
+  "uygun": true
+ },
+ "056": {
+  "yazi": "Ayı bazen yaklaşıp son anda dönüyor: blöf saldırısı.",
+  "duyulan": "Ayı bazen yaklaşıp son anda dönüyor. Bilöf saldırısı.",
+  "hata": 1,
+  "sure": 4.2,
+  "uygun": true
+ },
+ "057": {
+  "yazi": "Ağaca çıkarsan kurtulur musun?",
+  "duyulan": "Ağaca çıkarsan kurtulur musun?",
+  "hata": 0,
+  "sure": 2.1,
+  "uygun": true
+ },
+ "058": {
+  "yazi": "Rehber ağaca çıkmayı önermiyor.",
+  "duyulan": "rehber ağaca çıkmayı önermiyor.",
+  "hata": 0,
+  "sure": 2.34,
+  "uygun": true
+ },
+ "059": {
+  "yazi": "Boz ayı da Amerika'daki kara ayı da ağaca tırmanabilir.",
+  "duyulan": "Bozayı da Amerika'daki kara ayı da ağaca tırmanabilir.",
+  "hata": 0,
+  "sure": 3.93,
+  "uygun": true
+ },
+ "060": {
+  "yazi": "İnsan ne ayıdan hızlı koşabilir ne hızlı tırmanabilir. Ayı geceleri nerede?",
+  "duyulan": "...insan ne ayıdan hızlı koşabilir, ne hızlı tırmanabilir. Ayı geceleri nerede?",
+  "hata": 0,
+  "sure": 6.49,
+  "uygun": true
  }
 }

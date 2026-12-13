@@ -103,3 +103,5 @@
 - 13.12.2026 12:45 — Bilgi kontrolü VIII tur 2: ONAY (dogruluk 9, guvenlik 8 → grup önerisi cümlesi eklendi, kaynak Yellowstone 2020 bildirisi). Metin tamam: 10 sahne, 277 cümle, metin_kontrol 0/0. Bütün video (kanca hariç, kanca onaylı kayıt korundu) tek seferde seslendiriliyor.
 
 - 13.12.2026 13:03 · Kanal sahibi: "Evet ikinci kapağı yap, Shorts kalsın". kapak_F.jpg (FAUNABLINK tarzı, gerçek ayı + NPS yürüyüşçü dekupesi, KAÇMA! / AT KADAR HIZLI) yapıldı; telefon boyu okunuyor. A/B: P3 – F. 2 Shorts plandan çıkmadı.
+
+- 13.12.2026 13:13 · Kanal sahibi: "O kapağı yapay zekayla yapıyordu birebir aynı özelliklerde yap". nano-banana-pro 2 aday (≈0,30 $): F1 koşan ayı + kaçan yürüyüşçü → kapak_F.jpg (KAÇMA! + SEN oku); F2 yedek. Gerçek görüntülü sürüm kapak_F_gercek.jpg olarak saklandı. A/B: P3 – F.
