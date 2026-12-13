@@ -750,7 +750,7 @@
      "goruntu": "spring meadow grass shoots"
     },
     {
-     "yazi": "Böcek ve leş de yiyor.",
+     "yazi": "Böcek ve leşle de besleniyor.",
      "goruntu": "brown bear foraging forest"
     },
     {
@@ -1178,7 +1178,7 @@
      "goruntu": "brown bear forest looking"
     },
     {
-     "yazi": "Rehber boz ayıda çantayı sırtta tutup yüzüstü yatmayı yazıyor.",
+     "yazi": "Rehbere göre boz ayı saldırırsa: çanta sırtta, yüzüstü yat.",
      "goruntu": "grafik: kaynak kartı: BOZ AYI, iki kural"
     },
     {

@@ -335,11 +335,12 @@ def main():
             print(f"sahne {s_i} deneme {deneme}: toplam kelime farkı {toplam}, "
                   f"uygun {sum(r['uygun'] for r in sonuc)}/{len(sonuc)}", flush=True)
             if en_iyi is None or (sum(r["uygun"] for r in sonuc), -toplam) > (sum(r["uygun"] for r in en_iyi[1]), -sum(r["hata"] for r in en_iyi[1])):
-                en_iyi = (parcalar, sonuc)
+                en_iyi = (parcalar, sonuc, ses)  # 13 Ara: sahne kaydı da en iyi denemeden saklanır (dogal_akis bunu çalar)
             if all(r["uygun"] for r in sonuc):
                 break
         if en_iyi is None:
             raise SystemExit(f"sahne {s_i} bölünemedi; metni kontrol et")
+        sf.write(hedef / f"sahne_{s_i:02d}.wav", en_iyi[2], SR)  # eskiden son denemenin kaydı kalıyordu; cümleler en iyi denemedendi → doğal akış bozuluyordu
         for a, p, r, yz in zip(adlar, en_iyi[0], en_iyi[1], yazilan):
             sf.write(hedef / f"{a}.wav", p, SR)
             rapor[a] = {"yazi": yz, **r}
