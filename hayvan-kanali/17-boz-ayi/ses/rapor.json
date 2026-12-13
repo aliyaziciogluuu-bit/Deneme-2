@@ -138,7 +138,7 @@
   "hata": 0,
   "sure": 4.34,
   "uygun": true,
-  "tek_basina": true
+  "yama": "sahne_01.wav içine yamandı (15.72 sn)"
  },
  "020": {
   "yazi": "Ayı kovana rastgele mi geliyor?",
@@ -223,7 +223,7 @@
   "hata": 0,
   "sure": 3.38,
   "uygun": true,
-  "tek_basina": true
+  "yama": "sahne_01.wav içine yamandı (53.85 sn)"
  },
  "032": {
   "yazi": "Ona dokunan ayı, düşük gerilimle uyarılıyor.",
@@ -574,7 +574,7 @@
   "hata": 0,
   "sure": 4.52,
   "uygun": true,
-  "tek_basina": true
+  "yama": "sahne_03.wav içine yamandı (86.70 sn)"
  },
  "082": {
   "yazi": "Buğday ve karpuz da aynı listede.",
@@ -673,7 +673,7 @@
   "hata": 0,
   "sure": 7.33,
   "uygun": true,
-  "tek_basina": true
+  "yama": "sahne_04.wav içine yamandı (34.57 sn)"
  },
  "096": {
   "yazi": "Artvin'de ayı yoğunluğu, dünyanın en yüksekleri arasında olabilir.",
@@ -716,7 +716,7 @@
   "hata": 0,
   "sure": 3.73,
   "uygun": true,
-  "tek_basina": true
+  "yama": "sahne_04.wav içine yamandı (62.08 sn)"
  },
  "102": {
   "yazi": "Zarar veren ayı, insandan da zarar görüyor.",
@@ -796,11 +796,12 @@
   "uygun": true
  },
  "113": {
-  "yazi": "İnsan yemeği ayıyı doğal besinden uzaklaştırıyor.",
-  "duyulan": "insan yemeği, ayıyı doğal besinden uzaklaştırıyor.",
+  "yazi": "İnsan yemeği ayıyı doğal besinden uzaklaştırabiliyor.",
+  "duyulan": "insan yemeği, ayıyı doğal besinden uzaklaştırabiliyor.",
   "hata": 0,
   "sure": 4.1,
-  "uygun": true
+  "uygun": true,
+  "yama": "sahne_05.wav içine yamandı (26.26 sn)"
  },
  "114": {
   "yazi": "Ayılar insanı yemekle eşleştirip doğal korkusunu yitirebiliyor.",
@@ -922,18 +923,20 @@
   "uygun": true
  },
  "131": {
-  "yazi": "Döllenmiş yumurta aylarca rahme tutunmuyor.",
-  "duyulan": "Döllenmiş yumurta aylarca rahme tutunmuyor.",
+  "yazi": "Döllenmiş yumurta uzun süre rahme tutunmuyor.",
+  "duyulan": "Döllenmiş yumurta uzun süre rahme tutunmuyor.",
   "hata": 0,
-  "sure": 3.69,
-  "uygun": true
+  "sure": 3.76,
+  "uygun": true,
+  "yama": "sahne_06.wav içine yamandı (28.24 sn)"
  },
  "132": {
-  "yazi": "Anne yeterince kilo almadıysa embriyo tutunmayabilir.",
-  "duyulan": "Anne yeterince kilo almadıysa embriyo tutunmayabilir.",
+  "yazi": "Bir başka kaynağa göre anne yeterince kilo almadıysa embriyo tutunmayabilir.",
+  "duyulan": "Bir başka kaynağa göre anne yeterince kilo almadıysa embriyo tutunmayabilir.",
   "hata": 0,
-  "sure": 3.6,
-  "uygun": true
+  "sure": 5.72,
+  "uygun": true,
+  "yama": "sahne_06.wav içine yamandı (31.93 sn)"
  },
  "133": {
   "yazi": "Sonbahardaki yemek, bir sonraki yavrunun kaderini belirleyebiliyor.",
@@ -957,11 +960,12 @@
   "uygun": true
  },
  "136": {
-  "yazi": "Dişi genellikle bir ya da iki yavru doğuruyor.",
-  "duyulan": "dişi genellikle bir ya da iki yavru doğuruyor.",
+  "yazi": "Bir Türk derlemesine göre dişi genellikle bir ya da iki yavru doğuruyor.",
+  "duyulan": "bir Türk derlemesine göre dişi genellikle bir ya da iki yavru doğuruyor.",
   "hata": 0,
-  "sure": 3.22,
-  "uygun": true
+  "sure": 6.06,
+  "uygun": true,
+  "yama": "sahne_06.wav içine yamandı (46.21 sn)"
  },
  "137": {
   "yazi": "Yavrular baharda yuvadan anneyle çıkıyor.",
@@ -1028,10 +1032,11 @@
  },
  "146": {
   "yazi": "Burası Katmai Milli Parkı'ndaki Brooks Şelalesi.",
-  "duyulan": "Burası Katmai Milli Parkı'ndaki Brooks şelalisi.",
-  "hata": 1,
-  "sure": 3.28,
-  "uygun": false
+  "duyulan": "Burası Katmai Milli Parkı'ndaki Brooks şelalesi.",
+  "hata": 0,
+  "sure": 3.97,
+  "uygun": true,
+  "yama": "sahne_07.wav içine yamandı (9.33 sn)"
  },
  "147": {
   "yazi": "Çünkü şelale, göç eden somonlara geçici bir engel oluşturuyor.",
@@ -1076,11 +1081,12 @@
   "uygun": true
  },
  "153": {
-  "yazi": "Gerginliğin ilk kaynağı: en verimli balık yeri.",
-  "duyulan": "Gerginliğin ilk kaynağı en verimli balık yeri.",
+  "yazi": "Gerginliğin bir kaynağı: en verimli balık yeri.",
+  "duyulan": "Gerginliğin bir kaynağı en verimli balık yeri.",
   "hata": 0,
-  "sure": 3.82,
-  "uygun": true
+  "sure": 3.55,
+  "uygun": true,
+  "yama": "sahne_07.wav içine yamandı (37.11 sn)"
  },
  "154": {
   "yazi": "Somonun geç geldiği bir yaz, birbirini hoş gören ayılar bile kavga etti.",
@@ -1090,11 +1096,12 @@
   "uygun": true
  },
  "155": {
-  "yazi": "İkincisi çiftleşme dönemi.",
-  "duyulan": "İkincisi çiftleşme dönemi.",
+  "yazi": "Katmai'da çiftleşme mayıstan ağustos başına kadar görülüyor.",
+  "duyulan": "Kat-May'da çiftleşme Mayıs'tan Ağustos başına kadar görülüyor.",
   "hata": 0,
-  "sure": 1.58,
-  "uygun": true
+  "sure": 4.56,
+  "uygun": true,
+  "yama": "sahne_07.wav içine yamandı (46.09 sn)"
  },
  "156": {
   "yazi": "Erkekler dişiyi bir hafta ya da daha uzun kovalayabiliyor.",
@@ -1154,10 +1161,11 @@
  },
  "164": {
   "yazi": "Yıllarca şelalenin en baskın ayısı olan bir erkek, bir yaz zayıf göründü.",
-  "duyulan": "Yıllarca Şelale'nin en baskın ayısı olan bir erkek biraz zayıf göründü.",
-  "hata": 2,
-  "sure": 5.1,
-  "uygun": false
+  "duyulan": "Yıllarca, şelalenin en baskın ayısı olan bir erkek bir yaz zayıf göründü.",
+  "hata": 0,
+  "sure": 7.8,
+  "uygun": true,
+  "yama": "sahne_07.wav içine yamandı (73.70 sn)"
  },
  "165": {
   "yazi": "Eskiden ondan kaçan ayılar artık onu umursamadı.",
@@ -1252,10 +1260,11 @@
  },
  "178": {
   "yazi": "Ama her itişme kavga değil.",
-  "duyulan": "Ama her yetişme kavga değil.",
-  "hata": 1,
-  "sure": 1.54,
-  "uygun": false
+  "duyulan": "Ama her itişme kavga değil.",
+  "hata": 0,
+  "sure": 1.98,
+  "uygun": true,
+  "yama": "sahne_07.wav içine yamandı (124.19 sn)"
  },
  "179": {
   "yazi": "Gençler oyun güreşi de yapıyor.",
