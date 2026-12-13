@@ -189,10 +189,11 @@
  },
  "026": {
   "yazi": "Ayı seni tanıyınca ne yapıyor? Çoğu ayı insanı duyunca uzaklaşmayı tercih ediyor.",
-  "duyulan": "Ayı seni tanıyınca ne yapıyor? Çoğu ayı insanı duyunca uzaklaşmayı tercih edebilir.",
-  "hata": 1,
-  "sure": 6.16,
-  "uygun": true
+  "duyulan": "Ayı seni tanıyınca ne yapıyor? Çoğu ayı insanı duyunca uzaklaşmayı tercih ediyor.",
+  "hata": 0,
+  "sure": 6.78,
+  "uygun": true,
+  "yama": "sahne_02.wav içine yamandı (19.22 sn)"
  },
  "027": {
   "yazi": "O zaman kaçmak neden sorun olsun? Amerikan Milli Park Servisi'ne göre kaçmak saldırıya yol açabilir.",
@@ -382,10 +383,11 @@
  },
  "053": {
   "yazi": "Artvin'de bir vadideki örneklemeden yüz kilometrekareye yirmi ayı, yani beş kilometrekareye bir ayı düşebileceği çıkıyor.",
-  "duyulan": "Artvin'de bir vadideki örneklemeden 100 kilometre kareye 20 ayı, yani 5 kilometre kareye 1 ayı düşebileceği çıkıyor.",
+  "duyulan": "Artvin'de bir vadideki örneklemeden 100 kilometre kareye 20 ayı yani 5 kilometre kareye 1 ayı düşebileceği çıkıyor.",
   "hata": 0,
-  "sure": 8.46,
-  "uygun": true
+  "sure": 10.4,
+  "uygun": true,
+  "yama": "sahne_04.wav içine yamandı (36.27 sn)"
  },
  "054": {
   "yazi": "Artvin'de ayı yoğunluğu dünyanın en yüksekleri arasında olabilir, bu nüfus da gelecekte genetik yedek olabilir.",
@@ -518,10 +520,11 @@
  },
  "072": {
   "yazi": "Döllenmiş yumurta uzun süre rahme tutunmuyor. Bir başka kaynağa göre anne yeterince kilo almadıysa embriyo tutunmayabilir.",
-  "duyulan": "Döllenmiş yumurta uzun süre rahmet tutunmuyor. Bir başka kaynağa göre anne yeterince kilo almadıysa embriyo tutunmayabilir.",
-  "hata": 1,
-  "sure": 9.36,
-  "uygun": true
+  "duyulan": "Döllenmiş yumurta, uzun süre rahme tutunmuyor. Bir başka kaynağa göre, anne yeterince kilo almadıysa, embriyo tutunmayabilir.",
+  "hata": 0,
+  "sure": 10.45,
+  "uygun": true,
+  "yama": "sahne_06.wav içine yamandı (28.10 sn)"
  },
  "073": {
   "yazi": "Sonbahardaki yemek bir sonraki yavrunun kaderini belirleyebiliyor. Yavru minicik ve tüysüz doğuyor.",
@@ -913,10 +916,11 @@
  },
  "128": {
   "yazi": "İki bin on sekiz yazında Katmai'daki Brooks Kampı'nda iki küçük olay yaşandı.",
-  "duyulan": "2018 yazında Katmai'daki Brooks Campı'nda iki küçük olay yaşandı.",
-  "hata": 1,
-  "sure": 4.9,
-  "uygun": true
+  "duyulan": "2018 yazında Katmai'daki Brooks Kampı'nda iki küçük olay yaşandı.",
+  "hata": 0,
+  "sure": 5.82,
+  "uygun": true,
+  "yama": "sahne_08.wav içine yamandı (207.43 sn)"
  },
  "129": {
   "yazi": "Genç bir ayı meraklı biçimde bir ziyaretçiye yaklaştı ve pençesiyle pantolonuna dokundu.",
