@@ -345,23 +345,23 @@
           "kaynak": []
         },
         {
-          "yazi": "Erkekleri ortalama yüz elli ile iki yüz elli kilo geliyor.",
+          "yazi": "Burada erkekler ortalama yüz elli ile iki yüz elli kilo geliyor.",
           "kaynak": []
         },
         {
-          "yazi": "Bir Türk derlemesi altı yüz kiloya varanlardan söz ediyor, üstelik at kadar hızlı koşabildiğini yazıyor.",
+          "yazi": "Bir Türk derlemesi bu topraklarda altı yüz kiloya varan erkeklerden söz ediyor, at kadar hızlı koşabildiğini de yazıyor.",
           "kaynak": []
         },
         {
-          "yazi": "Eylül iki bin yirmi dörtte Montana'daki Glacier Milli Parkı'nda yürüyüşçü grubu patikada böyle bir ayıyla burun buruna geldi.",
+          "yazi": "Eylül iki bin yirmi dörtte Montana'daki Glacier Milli Parkı'nda yürüyüşçü grubu, patikada böyle bir ayıyla çok yakından karşılaştı.",
           "kaynak": [
             0,
             1
           ],
-          "ses": "Eylül iki bin yirmi dörtte Montana'daki Gleysır Milli Parkı'nda yürüyüşçü grubu patikada böyle bir ayıyla burun buruna geldi."
+          "ses": "Eylül iki bin yirmi dörtte Montana'daki Gleysır Milli Parkı'nda yürüyüşçü grubu, patikada böyle bir ayıyla çok yakından karşılaştı."
         },
         {
-          "yazi": "O anda herkesin aklından aynı soru geçer: Kaçmalı mısın?",
+          "yazi": "O anda çoğumuzun aklından aynı soru geçer: Kaçmalı mısın?",
           "kaynak": [
             2
           ]
@@ -470,7 +470,7 @@
           ]
         },
         {
-          "yazi": "Bazı ayılar geceleri beslenmeyi tercih ediyor, arıcılar da bu yüzden elektrikli çit kuruyor.",
+          "yazi": "Bazı ayılar geceleri beslenmeyi tercih ediyor. Bazı arıcılar elektrikli çit de kuruyor.",
           "kaynak": [
             30,
             31
@@ -484,7 +484,7 @@
           ]
         },
         {
-          "yazi": "Bekçi köpeği ve gürültü de deneniyor ama yetiyor mu? Derleme, karşılaşma ihtimalinin arttığını yazıyor.",
+          "yazi": "Bekçi köpeği ve gürültü de deneniyor. Yine de derleme, daralan yaşam alanı ve yiyecek isteği yüzünden karşılaşma ihtimalinin arttığını yazıyor.",
           "kaynak": [
             34,
             35
@@ -601,7 +601,7 @@
           ]
         },
         {
-          "yazi": "Yüksel ve Ambarlı'nın iki bin yirmi dört çalışmasında Artvin'in Şavşat ilçesinde ayılara konum vericili tasma takıldı.",
+          "yazi": "Yüksel ve Ambarlı'nın iki bin yirmi dört çalışması, Artvin'in Şavşat ilçesinde tasmalı ayıların konum verilerini kullandı.",
           "kaynak": [
             62
           ]
@@ -621,7 +621,7 @@
           ]
         },
         {
-          "yazi": "Ayının bu tercihi insan-ayı çatışmasına yol açabilir, çünkü araştırmacılara göre ayı mevsimlik yerleşimlere ve köylere itiliyor.",
+          "yazi": "Ayının bu tercihi insan-ayı çatışmasına yol açabilir. Nedeni, ayının mevsimlik yerleşimlere ve köylere itilmesi olabilir.",
           "kaynak": [
             67,
             68
@@ -712,7 +712,7 @@
           ]
         },
         {
-          "yazi": "Kuzeydoğu'daki ana nüfus için iki binden fazla birey deniyor, yani ülke tahmininin yarısından fazlası. Kesin sayıyı kimse bilmiyor.",
+          "yazi": "Kuzeydoğu'daki ana nüfus için iki binden fazla birey deniyor, bu da ülke tahmininin kabaca yarısı. Kesin sayıyı kimse bilmiyor.",
           "kaynak": [
             91,
             92
@@ -741,7 +741,7 @@
           ]
         },
         {
-          "yazi": "Ambarlı ve arkadaşları iki bin on sekizde ayıların kaşındığı ağaçlardan kıl topladı.",
+          "yazi": "Ambarlı ve arkadaşlarının iki bin on sekizde yayımlanan çalışması, ayıların kaşındığı ağaçlardan toplanan kılları inceledi.",
           "kaynak": [
             98
           ]
@@ -796,7 +796,7 @@
           ]
         },
         {
-          "yazi": "Tarım alanları da genişledi, sonuç olarak ayı insana daha yakın yaşıyor.",
+          "yazi": "Derlemeye göre tarım alanlarının genişlemesi de ayıyı insana yaklaştıran nedenlerden biri.",
           "kaynak": [
             111,
             112
@@ -1181,7 +1181,7 @@
           ]
         },
         {
-          "yazi": "Yemeği bırakıp uzaklaştılar, ayılar yemeği yedi. Aynı gün nehrin dirseğinde iki balıkçı yavrulu bir dişi ayı gördü.",
+          "yazi": "Yemeği bırakıp uzaklaştılar, ayılar yemeği yedi. Aynı gün nehrin dirseğinde balık tutan iki kişi, yavrulu bir dişi ayı gördü.",
           "kaynak": [
             211,
             212
@@ -1428,7 +1428,7 @@
           ]
         },
         {
-          "yazi": "Köye inen ayı için üç yolun ortak noktası yiyecek.",
+          "yazi": "Üç yolda da köye inen ayıyı çoğunlukla yiyecek çekiyor.",
           "kaynak": [
             273
           ]
