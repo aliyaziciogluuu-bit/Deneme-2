@@ -138,3 +138,10 @@
 - [140]: "…ayı spreyiyle uzaklaştırdı, sonra yaralı arkadaşlarının kanamasını durdurdular."
 - Patron ikisini de kaynaklar/nps_glacier_highline_2024.txt ile birebir doğruladı: "surprised a bear at close range", "bitten below the knee", "used bear spray", "able to stop the bleeding".
 - Yeniden okunacak cümleler: 1, 2, 3, 4, 19, 21, 36, 39, 51, 55, 62, 113, 140, 148.
+
+## 13.12.2026 21:20 – Yayın öncesi ölçü kontrolü (kanal sahibi: "ölçülere uymayan varsa yayından önce çözelim")
+- İzleme süresi: altyazıdan ölçüldü, 13,5–18,4. dakika arası 5 dakika hiç soru yoktu (VIII. bölüm, art arda 6 olay).
+  - 117, 122, 128 ve 133. cümlelerin başına merak sorusu eklendi. Hepsinin cevabı devamındaki cümlelerde var, yeni iddia yok.
+  - Bu 4 cümle ses_yama ile yeniden okunuyor. Önceki kurulum durduruldu, video yeniden kuruluyor.
+- Tıklama oranı: F kapağındaki "SAKIN KAÇMA!" başlıktaki sorunun cevabını veriyor. Kangal kalıbında üçüncü seçenek K2 eklendi: "KAÇARSAN NE OLUR?" + "Ağaca çıkmak kurtarır mı?". Test ve karşılaştır: P3 – F – K2.
+- İlk 30 sn: konuşma 0,7. saniyede başlıyor, ilk karede ayı yüzü var, rakamlar sayarak çıkıyor, 17. saniyede tarihli olay geliyor. Değişiklik gerekmedi.
