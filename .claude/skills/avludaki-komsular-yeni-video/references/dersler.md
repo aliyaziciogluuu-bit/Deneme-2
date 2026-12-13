@@ -465,3 +465,5 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - 13.12.2026 09:55 — Gemini/Algenib bazı kalıpları hep yanlış okuyor: "söyledi"→"söylüyor", "kaçmalı mısın" (cümle ortasında)→"kaçmalamasın", "boz ayıyı"→"bozayı/Boza'yı", "geceleyin"→"geceliğin", "sorunlu"→"sorumlu", "dokunan ayıyı"→"dokunana yayıp". Seslendirmeden ÖNCE metni bu listeye göre tara ve sadeleştir (fiilsiz cümle, "boz ayı" yalın hâl); aynı kelime iki turda yanlışsa yeniden okutma, metni değiştir.
 
 - 13.12.2026 12:00 — "Birebir" kontrolü yalnız kart/kapak/ses için yapıldı, GÖRÜNTÜ ORANI ve MÜZİK atlandı: kanca önizlemesinde müzik vardı, tam videoda yoktu; ayı görüntüsü %42 kaldı. Kural: tam videoyu kurmadan önce faunablink_birebir.md her satırı sayıyla kontrol edilir (konu hayvan oranı ≥%75, müzik bütün videoda).
+
+- 13.12.2026 11:55 — Abone kuralını "ilk 60 sn yok" diye dar okudum, 3:56da çağrı bıraktım. Kanal sahibinin isteği çağrının hiç olmaması (FAUNABLINK da sözlü çağrı yapmıyor). Kural metin_kontrol HATAsına çevrildi.
