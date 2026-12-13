@@ -37,9 +37,9 @@
  },
  {
   "cumle": 6,
-  "dosya": "footage/nps_yuruyen_orman_a.mp4",
-  "sure": 3.5,
-  "not": "yürüyüşçü orman patikasında arkadan, yüz yok | kaynak: Mount Rainier Experience: Eastside Trail (mora-EastsideTrailFinal_1280x720.mp4)"
+  "dosya": "footage/nps_boz_cayir_gelen.mp4",
+  "sure": 3.0,
+  "not": "çayırda yürüyen boz ayı | kaynak: Changing Tides: Bear Collaring, Katmai NP&P"
  },
  {
   "cumle": 7,
@@ -73,9 +73,9 @@
  },
  {
   "cumle": 12,
-  "dosya": "footage/nps_kovan_giris.mp4",
-  "sure": 6.5,
-  "not": "önceki tur (ayrıntı aşağıdaki önceki tur tablosunda)"
+  "dosya": "footage/nps_boz_gelgit_yuruyen.mp4",
+  "sure": 3.73,
+  "not": "gelgit kayalarında yürüyüp besin arayan boz ayı (iç çerçeve kırpması) | kaynak: Glacier Bay bears eat seafood, Glacier Bay NP&P"
  },
  {
   "cumle": 13,
@@ -109,15 +109,15 @@
  },
  {
   "cumle": 18,
-  "dosya": "footage/nps_kovan_giris_e.mp4",
+  "dosya": "footage/nps_boz_kil_tuzagi.mp4",
   "sure": 3.0,
-  "not": "kovan girişinde bal arıları (önden bulanık bir arı geçiyor) | kaynak: Honey bees and an intruder"
+  "not": "kıl tuzağı telinin önünde yem kokusuna eğilen ayı (eski SD görüntü); alt kenardaki kamera yazısı kırpıldı | kaynak: Glacier's Bears with John Waller, Glacier NP"
  },
  {
   "cumle": 19,
-  "dosya": "footage/nps_kovan_giris_b.mp4",
-  "sure": 3.7,
-  "not": "kovan girişinde bal arıları (12'deki çekimin başka aralığı; 2-4 sn'deki boğuşma dışarıda) | kaynak: Honey bees and an intruder"
+  "dosya": "footage/nps_boz_gelgit_kazi_a.mp4",
+  "sure": 3.87,
+  "not": "kayalarda besin arayan boz ayı, yakın kırpma | kaynak: Glacier Bay bears eat seafood, Glacier Bay NP&P"
  },
  {
   "cumle": 20,
@@ -145,9 +145,9 @@
  },
  {
   "cumle": 24,
-  "dosya": "footage/nps_ates_otu_a.mp4",
+  "dosya": "footage/nps_boz_camur_kazi_a.mp4",
   "sure": 3.43,
-  "not": "ateş otu çiçekleri yakın (arı yok) | kaynak: Salt Marsh Short: Meet Us at the Meadow, Lake Clark NP&P"
+  "not": "gelgit düzlüğünde midye kazan boz ayılar | kaynak: Changing Tides: Bear Observations, Lake Clark NP&P"
  },
  {
   "cumle": 25,
@@ -157,27 +157,27 @@
  },
  {
   "cumle": 26,
-  "dosya": "footage/nps_dag_cayir_cicek_b.mp4",
+  "dosya": "footage/nps_boz_uzak_cayir_c.mp4",
   "sure": 3.0,
-  "not": "dağ önünde acı bakla çiçekli çayır (147'nin devamı) | kaynak: Salt Marsh Short: Meet Us at the Meadow, Lake Clark NP&P"
+  "not": "kıyı çayırında uzak boz ayı | kaynak: Changing Tides: Bear Observations, Lake Clark NP&P"
  },
  {
   "cumle": 27,
-  "dosya": "footage/nps_orman_yolu_a.mp4",
-  "sure": 3.2,
-  "not": "ormanın içinden geçen yol (havadan değil) | kaynak: Fall B-roll (Great Smoky Mountains NP, 1080p)"
+  "dosya": "footage/nps_boz_kumsal_uclu.mp4",
+  "sure": 3.0,
+  "not": "kumsalda boz ayılar | kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
  },
  {
   "cumle": 28,
-  "dosya": "footage/nps_kir_otu_tepe.mp4",
+  "dosya": "footage/nps_boz_uzak_cayir_b.mp4",
   "sure": 3.87,
-  "not": "dağ eteğinde kır otları, akşam ışığı | kaynak: Fall B-roll"
+  "not": "sazlık çayırda uzak boz ayılar | kaynak: Changing Tides: Bear Observations, Lake Clark NP&P"
  },
  {
   "cumle": 29,
-  "dosya": "footage/nps_dag_vadi_hava_b.mp4",
+  "dosya": "footage/nps_boz_cayir_kisa.mp4",
   "sure": 3.0,
-  "not": "dağ vadisi, havadan (123'ün devamı; logo dışarıda) | kaynak: Lake Clark Virtual Field Trip"
+  "not": "çayırda boz ayı | kaynak: Salt Marsh Short: Meet Us at the Meadow, Lake Clark NP&P"
  },
  {
   "cumle": 30,
@@ -217,27 +217,27 @@
  },
  {
   "cumle": 36,
-  "dosya": "footage/nps_orman_calilik.mp4",
-  "sure": 3.8,
-  "not": "kaynak 720p, 1080p'ye büyütüldü | kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
+  "dosya": "footage/nps_boz_camur_uzak_yuruyen.mp4",
+  "sure": 4.1,
+  "not": "düzlükte yürüyen uzak boz ayı | kaynak: Changing Tides: Bear Observations, Lake Clark NP&P"
  },
  {
   "cumle": 37,
-  "dosya": "footage/nps_cicek_a.mp4",
-  "sure": 5.0,
-  "not": "çiçekli yamaç (arı kovanı yok) | kaynak: Grizzly Bear Research, GlacierCast (glac-GNPSL-GrizzlyBearResearch2_1280x720.mp4, altyazısız 720p sürüm)"
+  "dosya": "footage/nps_boz_gelgit_kazi_b.mp4",
+  "sure": 5.37,
+  "not": "kayalarda besin arayan boz ayı | kaynak: Glacier Bay bears eat seafood, Glacier Bay NP&P"
  },
  {
   "cumle": 38,
-  "dosya": "footage/nps_ates_otu_b.mp4",
+  "dosya": "footage/nps_boz_camur_yuruyen_a.mp4",
   "sure": 3.83,
-  "not": "ateş otu çiçekleri yakın (arı yok; 24'ün devamı) | kaynak: Salt Marsh Short: Meet Us at the Meadow, Lake Clark NP&P"
+  "not": "gelgit düzlüğünde yürüyen boz ayılar | kaynak: Changing Tides: Bear Collaring, Katmai NP&P"
  },
  {
   "cumle": 39,
-  "dosya": "footage/nps_bahce_geyik_b.mp4",
-  "sure": 4.7,
-  "not": "eski meyve bahçesinde yatan geyik (wapiti) | kaynak: Historic Orchards: Wildlife Impacts, Redwood NP"
+  "dosya": "footage/nps_boz_cayir_otlayan_c.mp4",
+  "sure": 4.67,
+  "not": "çayırda otlayan boz ayı | kaynak: Changing Tides: Bear Collaring, Katmai NP&P"
  },
  {
   "cumle": 40,
@@ -361,9 +361,9 @@
  },
  {
   "cumle": 60,
-  "dosya": "footage/nps_dere_sabah.mp4",
-  "sure": 3.2,
-  "not": "sabah ormanda dere ve patika kenarı | kaynak: Fall B-roll (Great Smoky Mountains NP, 1080p)"
+  "dosya": "footage/nps_boz_suda_bakan.mp4",
+  "sure": 3.0,
+  "not": "suda duran, çevreyi kollayan boz ayı | kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
  },
  {
   "cumle": 61,
@@ -379,9 +379,9 @@
  },
  {
   "cumle": 63,
-  "dosya": "footage/nps_orman_patika_bos.mp4",
-  "sure": 4.3,
-  "not": "boş tahta patika, sessiz orman | kaynak: Mount Rainier Experience: Eastside Trail (mora-EastsideTrailFinal_1280x720.mp4)"
+  "dosya": "footage/nps_anne_yavru_cayir_c.mp4",
+  "sure": 4.33,
+  "not": "çayırda anne ve yavrular | kaynak: Changing Tides: Bear Observations, Lake Clark NP&P"
  },
  {
   "cumle": 64,
@@ -391,9 +391,9 @@
  },
  {
   "cumle": 65,
-  "dosya": "footage/nps_yuruyen_tahta_b.mp4",
+  "dosya": "footage/nps_boz_gelgit_kazi_c.mp4",
   "sure": 4.1,
-  "not": "yürüyüşçü arkadan, uzakta | kaynak: Peace on the Mountain, Mount Rainier NP"
+  "not": "kayalarda boz ayı, yakın kırpma | kaynak: Glacier Bay bears eat seafood, Glacier Bay NP&P"
  },
  {
   "cumle": 66,
@@ -445,15 +445,15 @@
  },
  {
   "cumle": 74,
-  "dosya": "footage/nps_agac_yukari_a.mp4",
-  "sure": 3.2,
-  "not": "ulu ağaçlara aşağıdan bakış | kaynak: Mount Rainier Experience: Eastside Trail (mora-EastsideTrailFinal_1280x720.mp4)"
+  "dosya": "footage/nps_boz_orman_agac_b.mp4",
+  "sure": 3.0,
+  "not": "ormanda ağaçların arasında boz ayı (sabit kamera) | kaynak: Grizzly Bear Research, GlacierCast"
  },
  {
   "cumle": 75,
-  "dosya": "footage/nps_agac_govde_yukari.mp4",
-  "sure": 3.13,
-  "not": "kaynak 720p; dev ağaç gövdesi, aşağıdan yukarı | kaynak: Mount Rainier Experience: Eastside Trail"
+  "dosya": "footage/nps_boz_iki_yuzen.mp4",
+  "sure": 3.07,
+  "not": "suda yüzen iki boz ayı | kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
  },
  {
   "cumle": 76,
@@ -463,9 +463,9 @@
  },
  {
   "cumle": 77,
-  "dosya": "footage/nps_agac_yukari_b.mp4",
-  "sure": 4.3,
-  "not": "yüksek ağaç gövdelerine aşağıdan bakış | kaynak: Mount Rainier Experience: Eastside Trail (mora-EastsideTrailFinal_1280x720.mp4)"
+  "dosya": "footage/nps_boz_camur_yuruyen_b.mp4",
+  "sure": 4.9,
+  "not": "gelgit düzlüğünde yürüyen boz ayılar | kaynak: Changing Tides: Bear Collaring, Katmai NP&P"
  },
  {
   "cumle": 78,
@@ -487,15 +487,15 @@
  },
  {
   "cumle": 81,
-  "dosya": "footage/nps_orman_sik.mp4",
-  "sure": 4.5,
-  "not": "sık, ulu orman (gündüz) | kaynak: Mount Rainier Experience: Eastside Trail (mora-EastsideTrailFinal_1280x720.mp4)"
+  "dosya": "footage/nps_boz_cali_yakin.mp4",
+  "sure": 4.63,
+  "not": "çalılıkta yakın boz ayı | kaynak: Grizzly Bear Research, GlacierCast"
  },
  {
   "cumle": 82,
-  "dosya": "footage/nps_bahce_geyik.mp4",
-  "sure": 3.3,
-  "not": "eski meyve ağaçları altında yatan wapiti geyiği (yaban hayatı bahçede) | kaynak: Historic Orchards: Wildlife Impacts, Redwood NP"
+  "dosya": "footage/nps_boz_uzun_ot_c.mp4",
+  "sure": 3.13,
+  "not": "uzun otlar arasında boz ayı | kaynak: Changing Tides: Bear Observations, Lake Clark NP&P"
  },
  {
   "cumle": 83,
@@ -505,27 +505,27 @@
  },
  {
   "cumle": 84,
-  "dosya": "footage/nps_meyve_bahcesi_sonbahar.mp4",
-  "sure": 4.13,
-  "not": "zaman atlamalı (günlük kare), titreme olabilir | kaynak: A Year on the Fence, Capitol Reef NP"
+  "dosya": "footage/nps_boz_camur_kazi_b.mp4",
+  "sure": 4.17,
+  "not": "gelgit düzlüğünde kazan boz ayılar | kaynak: Changing Tides: Bear Observations, Lake Clark NP&P"
  },
  {
   "cumle": 85,
-  "dosya": "footage/nps_dag_cayir_b.mp4",
-  "sure": 6.0,
-  "not": "dağ eteğinde geniş çayır (köy yok) | kaynak: Fall B-roll (Great Smoky Mountains NP, 1080p)"
+  "dosya": "footage/nps_boz_uzak_cayir_a.mp4",
+  "sure": 6.07,
+  "not": "sazlık çayırda uzak boz ayılar | kaynak: Changing Tides: Bear Observations, Lake Clark NP&P"
  },
  {
   "cumle": 86,
-  "dosya": "footage/nps_vadi_cayir_b.mp4",
+  "dosya": "footage/nps_boz_uzak_cayir_orman.mp4",
   "sure": 4.23,
-  "not": "dağ eteğinde geniş vadi çayırı, Cades Cove (85'in devamı) | kaynak: Fall B-roll"
+  "not": "orman kenarındaki çayırda uzak boz ayı | kaynak: Changing Tides: Bear Observations, Lake Clark NP&P"
  },
  {
   "cumle": 87,
-  "dosya": "footage/nps_kir_yolu_cit.mp4",
-  "sure": 5.0,
-  "not": "kırsal yol, çit, tarla ve dağ (ABD, Cades Cove) | kaynak: Fall B-roll (Great Smoky Mountains NP, 1080p)"
+  "dosya": "footage/nps_boz_camur_suru_b.mp4",
+  "sure": 5.37,
+  "not": "düzlükte birkaç boz ayı (uzak) | kaynak: Changing Tides: Bear Observations, Lake Clark NP&P"
  },
  {
   "cumle": 88,
@@ -541,21 +541,21 @@
  },
  {
   "cumle": 90,
-  "dosya": "footage/nps_dag_cayir_a.mp4",
-  "sure": 4.8,
-  "not": "Glacier: dağ ve orman kenarı çayır | kaynak: Grizzly Bear Research, GlacierCast (glac-GNPSL-GrizzlyBearResearch2_1280x720.mp4, altyazısız 720p sürüm)"
+  "dosya": "footage/nps_boz_kiyi_dag_a.mp4",
+  "sure": 4.87,
+  "not": "dağ eteğindeki kıyıda boz ayı (uzak) | kaynak: Glacier Bay bears eat seafood, Glacier Bay NP&P"
  },
  {
   "cumle": 91,
-  "dosya": "footage/nps_orman_hava_a.mp4",
-  "sure": 4.0,
-  "not": "havadan iğne yapraklı orman ve kıvrımlı dere | kaynak: Lake Clark Virtual Field Trip (Lake Clark NP&P, 1080p)"
+  "dosya": "footage/nps_boz_orman_yuvarlanan.mp4",
+  "sure": 4.13,
+  "not": "orman tabanında boz ayı (sabit kamera) | kaynak: Grizzly Bear Research, GlacierCast"
  },
  {
   "cumle": 92,
-  "dosya": "footage/nps_orman_kiyisi_bahce.mp4",
+  "dosya": "footage/nps_boz_su_tekne.mp4",
   "sure": 4.47,
-  "not": "orman kıyısında tarihi meyve bahçesi/çayır | kaynak: Historic Orchards: Wildlife Impacts, Redwood NP"
+  "not": "suda boz ayı, arkada tekne | kaynak: Katmai Virtual Field Trip"
  },
  {
   "cumle": 93,
@@ -571,15 +571,15 @@
  },
  {
   "cumle": 95,
-  "dosya": "footage/nps_yaban_mersini.mp4",
-  "sure": 3.8,
-  "not": "kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
+  "dosya": "footage/nps_boz_camur_suru_d.mp4",
+  "sure": 4.2,
+  "not": "gelgit düzlüğünde beslenen boz ayılar | kaynak: Changing Tides: Bear Observations, Lake Clark NP&P"
  },
  {
   "cumle": 96,
-  "dosya": "footage/nps_sonbahar_orman_a.mp4",
-  "sure": 5.0,
-  "not": "sonbahar renkli dağ ormanı, önden düşen yaprak | kaynak: Fall B-roll (Great Smoky Mountains NP, 1080p)"
+  "dosya": "footage/nps_boz_gelgit_kazi_d.mp4",
+  "sure": 5.23,
+  "not": "kayalarda besin arayan boz ayı | kaynak: Glacier Bay bears eat seafood, Glacier Bay NP&P"
  },
  {
   "cumle": 97,
@@ -607,9 +607,9 @@
  },
  {
   "cumle": 101,
-  "dosya": "footage/nps_kirmizi_meyve.mp4",
-  "sure": 3.2,
-  "not": "kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
+  "dosya": "footage/nps_boz_camur_kazi_c.mp4",
+  "sure": 3.97,
+  "not": "midye kazan boz ayı | kaynak: Changing Tides: Bear Observations, Lake Clark NP&P"
  },
  {
   "cumle": 102,
@@ -637,27 +637,27 @@
  },
  {
   "cumle": 106,
-  "dosya": "footage/nps_kuru_ot_yakin.mp4",
+  "dosya": "footage/nps_boz_uzun_ot_b.mp4",
   "sure": 3.0,
-  "not": "uzun kuru otlar yakın, alacakaranlık (mısır tarlası yerine) | kaynak: Fall B-roll"
+  "not": "uzun otlar arasında boz ayılar | kaynak: Changing Tides: Bear Observations, Lake Clark NP&P"
  },
  {
   "cumle": 107,
-  "dosya": "footage/nps_devedikeni_tarla.mp4",
+  "dosya": "footage/nps_boz_camur_suru_a.mp4",
   "sure": 4.77,
-  "not": "devedikeni dolu kır tarlası, arkada tepeler (mısır tarlası yerine) | kaynak: Fall B-roll"
+  "not": "gelgit düzlüğünde beslenen boz ayılar | kaynak: Changing Tides: Bear Observations, Lake Clark NP&P"
  },
  {
   "cumle": 108,
-  "dosya": "footage/nps_ot_basak_yakin.mp4",
+  "dosya": "footage/nps_boz_gelgit_kazi_e.mp4",
   "sure": 3.0,
-  "not": "altın renkli devedikeni başları yakın (buğday yerine) | kaynak: Fall B-roll"
+  "not": "kayalarda besin arayan boz ayı, yakın kırpma | kaynak: Glacier Bay bears eat seafood, Glacier Bay NP&P"
  },
  {
   "cumle": 109,
-  "dosya": "footage/nps_tepe_vadi_hava.mp4",
+  "dosya": "footage/nps_boz_cayir_suru.mp4",
   "sure": 4.23,
-  "not": "uçaktan geniş tepe ve vadi arazisi | kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
+  "not": "çayırda otlayan birkaç boz ayı (uzak) | kaynak: Changing Tides: Bear Collaring, Katmai NP&P"
  },
  {
   "cumle": 110,
@@ -679,9 +679,9 @@
  },
  {
   "cumle": 113,
-  "dosya": "footage/nps_somon_nehir.mp4",
-  "sure": 4.6,
-  "not": "nehirde kırmızı somon sürüsü (canlı) | kaynak: Katmai Virtual Field Trip (Katmai NP&P, 1080p)"
+  "dosya": "footage/nps_boz_gelgit_kazi_f.mp4",
+  "sure": 4.83,
+  "not": "gelgit kayalarında besin arayan boz ayı (balık yok) | kaynak: Glacier Bay bears eat seafood, Glacier Bay NP&P"
  },
  {
   "cumle": 114,
@@ -733,15 +733,15 @@
  },
  {
   "cumle": 122,
-  "dosya": "footage/nps_dag_gol_orman.mp4",
-  "sure": 5.27,
-  "not": "kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
+  "dosya": "footage/nps_boz_kiyi_dag_b.mp4",
+  "sure": 5.23,
+  "not": "dağların önündeki kıyıda boz ayı (uzak) | kaynak: Glacier Bay bears eat seafood, Glacier Bay NP&P"
  },
  {
   "cumle": 123,
-  "dosya": "footage/nps_vadi_hava_a.mp4",
-  "sure": 4.5,
-  "not": "havadan dağ vadisi ve orman (logo bitmiş) | kaynak: Lake Clark Virtual Field Trip (Lake Clark NP&P, 1080p)"
+  "dosya": "footage/nps_boz_camur_suru_c.mp4",
+  "sure": 4.63,
+  "not": "düzlükte birkaç boz ayı (uzak) | kaynak: Changing Tides: Bear Observations, Lake Clark NP&P"
  },
  {
   "cumle": 124,
@@ -769,9 +769,9 @@
  },
  {
   "cumle": 128,
-  "dosya": "footage/nps_dag_bulut_orman.mp4",
+  "dosya": "footage/nps_anne_yavru_cayir_d.mp4",
   "sure": 5.1,
-  "not": "kaynak: Peace on the Mountain, Mount Rainier NP"
+  "not": "çayırda anne ve yavrular | kaynak: Changing Tides: Bear Observations, Lake Clark NP&P"
  },
  {
   "cumle": 129,
@@ -793,9 +793,9 @@
  },
  {
   "cumle": 132,
-  "dosya": "footage/nps_orman_nehir_hava.mp4",
+  "dosya": "footage/nps_boz_camur_uzak_b.mp4",
   "sure": 4.3,
-  "not": "kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
+  "not": "düzlükte boz ayılar (uzak) | kaynak: Changing Tides: Bear Observations, Lake Clark NP&P"
  },
  {
   "cumle": 133,
@@ -829,9 +829,9 @@
  },
  {
   "cumle": 138,
-  "dosya": "footage/nps_sonbahar_orman_b.mp4",
-  "sure": 3.2,
-  "not": "korunan sonbahar ormanı; sağ kenarda taş duvar | kaynak: Fall B-roll (Great Smoky Mountains NP, 1080p)"
+  "dosya": "footage/nps_boz_camur_ikili_a.mp4",
+  "sure": 3.13,
+  "not": "gelgit düzlüğünde iki boz ayı | kaynak: Changing Tides: Bear Observations, Lake Clark NP&P"
  },
  {
   "cumle": 139,
@@ -847,9 +847,9 @@
  },
  {
   "cumle": 141,
-  "dosya": "footage/nps_cayir_orman_kiyisi.mp4",
+  "dosya": "footage/nps_boz_gelgit_yakin_a.mp4",
   "sure": 3.17,
-  "not": "kaynak 720p | kaynak: Salt Marsh Short: Rhythms and Rewards, Lake Clark NP&P"
+  "not": "yakın plan boz ayı | kaynak: Glacier Bay bears eat seafood, Glacier Bay NP&P"
  },
  {
   "cumle": 142,
@@ -877,27 +877,27 @@
  },
  {
   "cumle": 146,
-  "dosya": "footage/nps_yamac_hava.mp4",
-  "sure": 5.0,
-  "not": "yüksek yeşil dağ yamacı | kaynak: Katmai Virtual Field Trip (Katmai NP&P, 1080p)"
+  "dosya": "footage/nps_boz_cayir_ikili_b.mp4",
+  "sure": 5.4,
+  "not": "çayırda iki boz ayı | kaynak: Changing Tides: Bear Collaring, Katmai NP&P"
  },
  {
   "cumle": 147,
-  "dosya": "footage/nps_dag_cayir_cicek.mp4",
+  "dosya": "footage/nps_boz_su_tekne_b.mp4",
   "sure": 4.27,
-  "not": "yazın dağ çayırı, acı bakla çiçekleri | kaynak: Salt Marsh Short: Meet Us at the Meadow, Lake Clark NP&P"
+  "not": "suda boz ayı, arkada tekne | kaynak: Katmai Virtual Field Trip"
  },
  {
   "cumle": 148,
-  "dosya": "footage/nps_genis_ova_dag.mp4",
+  "dosya": "footage/nps_boz_camur_kazi_d.mp4",
   "sure": 3.0,
-  "not": "bulutlu dağların önünde geniş ova | kaynak: Katmai Virtual Field Trip"
+  "not": "midye kazan boz ayı | kaynak: Changing Tides: Bear Observations, Lake Clark NP&P"
  },
  {
   "cumle": 149,
-  "dosya": "footage/nps_dag_cayir_uzak_ayi.mp4",
+  "dosya": "footage/nps_boz_camur_ikili_b.mp4",
   "sure": 3.83,
-  "not": "geniş çayır, çok uzakta küçük ayı | kaynak: Salt Marsh Short: Meet Us at the Meadow, Lake Clark NP&P"
+  "not": "gelgit düzlüğünde iki boz ayı, orta mesafe | kaynak: Changing Tides: Bear Observations, Lake Clark NP&P"
  },
  {
   "cumle": 150,
@@ -943,9 +943,9 @@
  },
  {
   "cumle": 157,
-  "dosya": "footage/nps_cayir_orman_kiyisi_b.mp4",
+  "dosya": "footage/nps_boz_camur_ikili_c.mp4",
   "sure": 4.43,
-  "not": "çiçekli çayır, orman kıyısı ve dağlar (141'in devamı) | kaynak: Salt Marsh Short: Rhythms and Rewards, Lake Clark NP&P"
+  "not": "gelgit düzlüğünde beslenen iki boz ayı | kaynak: Changing Tides: Bear Observations, Lake Clark NP&P"
  },
  {
   "cumle": 158,
@@ -973,9 +973,9 @@
  },
  {
   "cumle": 162,
-  "dosya": "footage/nps_kayalik_yamac_b.mp4",
-  "sure": 3.0,
-  "not": "kayalık yamaç, kaya yığını (170'in devamı; karsız) | kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
+  "dosya": "footage/nps_boz_kar_toz.mp4",
+  "sure": 5.6,
+  "not": "derin karda boz ayı | kaynak: Minute Out In It: Spring Bears, Yellowstone"
  },
  {
   "cumle": 163,
@@ -1009,27 +1009,27 @@
  },
  {
   "cumle": 168,
-  "dosya": "footage/nps_sisli_bataklik_orman.mp4",
-  "sure": 4.07,
-  "not": "sisli hava, orman kıyısı (kar yok) | kaynak: Salt Marsh Short: Rhythms and Rewards, Lake Clark NP&P"
+  "dosya": "footage/nps_boz_kar_yol.mp4",
+  "sure": 4.03,
+  "not": "karlı yolda yürüyen boz ayı | kaynak: Minute Out In It: Spring Bears, Yellowstone"
  },
  {
   "cumle": 169,
-  "dosya": "footage/nps_dere_kaya_alttan.mp4",
+  "dosya": "footage/nps_boz_kar_orman_a.mp4",
   "sure": 4.67,
-  "not": "kayaların arasından akan dere, alttan bakış | kaynak: Fall B-roll"
+  "not": "karlı ormanda boz ayı | kaynak: Grizzly Bear"
  },
  {
   "cumle": 170,
-  "dosya": "footage/nps_kayalik_alpin.mp4",
-  "sure": 4.0,
-  "not": "kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
+  "dosya": "footage/nps_boz_bahar_kar.mp4",
+  "sure": 5.3,
+  "not": "baharda erimekte olan karın üstünde boz ayı | kaynak: Glacier's Bears with John Waller, Glacier NP"
  },
  {
   "cumle": 171,
-  "dosya": "footage/nps_seyrek_ladin.mp4",
+  "dosya": "footage/nps_boz_kar_ladin.mp4",
   "sure": 3.6,
-  "not": "kaynak: Over the Mountains: The Lives of Inland Brown Bears in Lake Clark"
+  "not": "karlı genç ladinler arasında boz ayı | kaynak: Grizzly Bear"
  },
  {
   "cumle": 172,
@@ -1039,15 +1039,15 @@
  },
  {
   "cumle": 173,
-  "dosya": "footage/nps_cayir_susen.mp4",
+  "dosya": "footage/nps_boz_cayir_ikili_a.mp4",
   "sure": 5.9,
-  "not": "bahar çayırı, süsen çiçeği (ayı yok) | kaynak: Salt Marsh Short: Meet Us at the Meadow, Lake Clark NP&P"
+  "not": "çayırda iki boz ayı | kaynak: Changing Tides: Bear Collaring, Katmai NP&P"
  },
  {
   "cumle": 174,
-  "dosya": "footage/nps_sisli_orman.mp4",
-  "sure": 3.37,
-  "not": "sisli orman (kar yok) | kaynak: Peace on the Mountain, Mount Rainier NP"
+  "dosya": "footage/nps_boz_kar_dere.mp4",
+  "sure": 3.4,
+  "not": "karlı dere kıyısında boz ayı | kaynak: Minute Out In It: Spring Bears, Yellowstone"
  },
  {
   "cumle": 175,
@@ -1069,9 +1069,9 @@
  },
  {
   "cumle": 178,
-  "dosya": "footage/nps_sonbahar_tepe.mp4",
-  "sure": 4.4,
-  "not": "sonbahar renkli orman tepesi | kaynak: Fall B-roll (Great Smoky Mountains NP, 1080p)"
+  "dosya": "footage/nps_boz_cayir_otlayan_d.mp4",
+  "sure": 4.8,
+  "not": "çayırda otlayan boz ayı (sonbahar beslenmesi yerine yaz otlağı) | kaynak: Changing Tides: Bear Collaring, Katmai NP&P"
  },
  {
   "cumle": 179,
@@ -1147,15 +1147,15 @@
  },
  {
   "cumle": 191,
-  "dosya": "footage/nps_sis_yamac.mp4",
-  "sure": 3.5,
-  "not": "sisli yamaçta tek, çok küçük yürüyüş silueti; yüz yok | kaynak: Katmai Virtual Field Trip (Katmai NP&P, 1080p)"
+  "dosya": "footage/nps_boz_tasmali_uzaklasan.mp4",
+  "sure": 6.0,
+  "not": "tasmalı grizzly uzaklaşıyor | kaynak: Minute Out In It: Collaring a Grizzly Bear, Yellowstone"
  },
  {
   "cumle": 192,
-  "dosya": "footage/nps_sis_yamac_b.mp4",
+  "dosya": "footage/nps_boz_spray_kacan.mp4",
   "sure": 3.0,
-  "not": "sisli yamaçta tek yürüyüşçü, çok uzakta (191'deki çekimin devamı) | kaynak: Katmai Virtual Field Trip"
+  "not": "boz ayı (Bear Spray Story) | kaynak: Minute Out In It: A Bear Spray Story, Yellowstone"
  },
  {
   "cumle": 193,
@@ -1273,9 +1273,9 @@
  },
  {
   "cumle": 212,
-  "dosya": "footage/nps_gun_dogumu.mp4",
-  "sure": 3.2,
-  "not": "dağların üstünde gün doğumu | kaynak: Fall B-roll (Great Smoky Mountains NP, 1080p)"
+  "dosya": "footage/nps_boz_gelgit_kazi_g.mp4",
+  "sure": 5.37,
+  "not": "kayalarda besin arayan boz ayı | kaynak: Glacier Bay bears eat seafood, Glacier Bay NP&P"
  },
  {
   "cumle": 213,
@@ -1303,9 +1303,9 @@
  },
  {
   "cumle": 217,
-  "dosya": "footage/nps_dag_su_yansima_b.mp4",
-  "sure": 3.2,
-  "not": "dağ ve su yansıması (70'in devamı) | kaynak: Salt Marsh Short: Rhythms and Rewards, Lake Clark NP&P"
+  "dosya": "footage/nps_boz_gelgit_yakin_b.mp4",
+  "sure": 3.17,
+  "not": "kayalarda boz ayı, yakın kırpma | kaynak: Glacier Bay bears eat seafood, Glacier Bay NP&P"
  },
  {
   "cumle": 218,
@@ -1315,8 +1315,154 @@
  },
  {
   "cumle": 219,
-  "dosya": "footage/nps_gun_batimi.mp4",
-  "sure": 3.6,
-  "not": "gün batımında dağ silueti | kaynak: Katmai Virtual Field Trip (Katmai NP&P, 1080p)"
+  "dosya": "footage/nps_boz_gelgit_yakin_c.mp4",
+  "sure": 3.0,
+  "not": "boz ayı | kaynak: Glacier Bay bears eat seafood, Glacier Bay NP&P"
+ },
+ {
+  "cumle": null,
+  "havuz_kavga": [],
+  "not": "havuz_kavga: 13.12.2026 12:45 — NPS'te kansız, temiz boz ayı kavgası/itişmesi çekimi bulunamadı. İndirilen 17 NPS filmi tarandı: tek itişme sahnesi (Over the Mountains 5:30–5:38) kanlı somon/et içerdiği için alınmadı. Katmai collar-cam 'Bears Playing' sayfası boş (dosya yok). Commons'a tek deneme yapıldı, 429 bekleme döngüsünde kaldı, bırakıldı."
+ },
+ {
+  "cumle": null,
+  "havuz_ek": [
+   {
+    "havuz": "kapanis",
+    "dosya": "footage/kapanis_dag_gunbatimi.mp4",
+    "kaynak": "Katmai Virtual Field Trip — https://www.nps.gov/media/video/view.htm?id=5E5C2E41-E0D4-44AD-B8D1-13596483B3F5",
+    "kredi": "NPS Video By T. Vaughn and J. Pfeiffenberger",
+    "gosterdigi": "gün batımında dağ silueti, turuncu gökyüzü (Katmai, havadan)",
+    "sure": 5.0,
+    "oneri": "219'dan sonra kapanış / son kart arkası"
+   },
+   {
+    "havuz": "kapanis",
+    "dosya": "footage/kapanis_ayi_kararan.mp4",
+    "kaynak": "Katmai Virtual Field Trip — https://www.nps.gov/media/video/view.htm?id=5E5C2E41-E0D4-44AD-B8D1-13596483B3F5",
+    "kredi": "NPS Video By T. Vaughn and J. Pfeiffenberger",
+    "gosterdigi": "çayırda boz ayı yavrusu, görüntü yavaşça kararıyor (kapanış geçişi)",
+    "sure": 3.4,
+    "oneri": "219'un son karesi olarak (kararmayla biter)"
+   },
+   {
+    "havuz": "hava",
+    "dosya": "footage/hava_katmai_buzul.mp4",
+    "kaynak": "Katmai Virtual Field Trip — https://www.nps.gov/media/video/view.htm?id=5E5C2E41-E0D4-44AD-B8D1-13596483B3F5",
+    "kredi": "NPS Video By T. Vaughn and J. Pfeiffenberger",
+    "gosterdigi": "buzul ve buzul gölü üzerinde uçuş (Katmai)",
+    "sure": 6.4,
+    "oneri": "I. bölüm açılışı (14'ten önce geçiş) ya da 13"
+   },
+   {
+    "havuz": "hava",
+    "dosya": "footage/hava_katmai_volkan_tepeler.mp4",
+    "kaynak": "Katmai Virtual Field Trip — https://www.nps.gov/media/video/view.htm?id=5E5C2E41-E0D4-44AD-B8D1-13596483B3F5",
+    "kredi": "NPS Video By T. Vaughn and J. Pfeiffenberger",
+    "gosterdigi": "volkanik tepeler ve vadi üzerinde uçuş (Katmai)",
+    "sure": 5.2,
+    "oneri": "IV. bölüm açılışı (116 grafiğinden önce); alternatif 122 (Kaçkar)"
+   },
+   {
+    "havuz": "hava",
+    "dosya": "footage/hava_katmai_karli_sirt.mp4",
+    "kaynak": "Katmai Virtual Field Trip — https://www.nps.gov/media/video/view.htm?id=5E5C2E41-E0D4-44AD-B8D1-13596483B3F5",
+    "kredi": "NPS Video By T. Vaughn and J. Pfeiffenberger",
+    "gosterdigi": "karlı dağ sırtı ve bulutlar üzerinde uçuş (Katmai)",
+    "sure": 7.5,
+    "oneri": "VI. bölüm açılışı (161'den önce geçiş)"
+   },
+   {
+    "havuz": "hava",
+    "dosya": "footage/hava_laclark_orgulu_nehir.mp4",
+    "kaynak": "Over the Mountains: The Lives of Inland Brown Bears in Lake Clark — https://www.nps.gov/media/video/view.htm?id=0A869C3A-1CE7-4BA3-ABFA-32B85D39C494",
+    "kredi": "T. Vaughn & L. Westcott (sayfa kredisi; film jeneriği: NPS yapımı, görüntü K. Lewandowski, B. Mangipane, T. Vaughn, L. Westcott)",
+    "gosterdigi": "dağların önünde örgülü nehir, güneş yansıması (Lake Clark, havadan)",
+    "sure": 6.2,
+    "oneri": "V. bölüm açılışı (142'den önce geçiş) ya da VII. bölüm açılışı (190'dan önce)"
+   },
+   {
+    "havuz": "hava",
+    "dosya": "footage/hava_laclark_orman_nehir.mp4",
+    "kaynak": "Over the Mountains: The Lives of Inland Brown Bears in Lake Clark — https://www.nps.gov/media/video/view.htm?id=0A869C3A-1CE7-4BA3-ABFA-32B85D39C494",
+    "kredi": "T. Vaughn & L. Westcott (sayfa kredisi; film jeneriği: NPS yapımı, görüntü K. Lewandowski, B. Mangipane, T. Vaughn, L. Westcott)",
+    "gosterdigi": "ladin ormanı içinde kıvrılan nehir (Lake Clark, havadan)",
+    "sure": 3.7,
+    "oneri": "III. bölüm açılışı (78'den önce geçiş); alternatif 91 (asıl ev ormanlar)"
+   },
+   {
+    "havuz": "hava",
+    "dosya": "footage/hava_laclark_karli_gol.mp4",
+    "kaynak": "Upper Twin Lakes aerial arrival, Lake Clark NP&P — https://www.nps.gov/media/video/view.htm?id=AD9B4BED-A86D-4BA2-A933-0202448363F7",
+    "kredi": "NPS Video / Lucas Westcott",
+    "gosterdigi": "karlı dağlar ve göl üzerinde uçuş (Lake Clark, Upper Twin)",
+    "sure": 5.0,
+    "oneri": "VI. bölümde 170 ya da 174 alternatifi; II. bölüm açılışı için uygun değil (karlı)"
+   },
+   {
+    "havuz": "arastirmaci",
+    "dosya": "footage/arastirmaci_kil_ornegi.mp4",
+    "kaynak": "Glacier's Bears with John Waller, Glacier NP — https://www.nps.gov/media/video/view.htm?id=83AC2484-9278-4289-A77B-3176CFA011B4",
+    "kredi": "NPS/Renata Harrison",
+    "gosterdigi": "kıl tuzağından alınan kıl örneği zarfa konuyor (yalnız eller, eski SD görüntü)",
+    "sure": 4.7,
+    "oneri": "128 (genetik yedek)"
+   },
+   {
+    "havuz": "arastirmaci",
+    "dosya": "footage/arastirmaci_kumsal_yuruyus.mp4",
+    "kaynak": "Changing Tides: Bear Observations, Lake Clark NP&P — https://www.nps.gov/media/video/view.htm?id=575C86E5-0593-4480-9991-CF4D585EF930",
+    "kredi": "sayfada kredi satırı boş; film sonu \"Video by Kaiti Chritz\" (aynı yapımcının Lake Clark sayfasındaki kredisi: \"NPS Video/ Kaiti Chritz- Ocean Alaska Science and Learning Center\", NPS araştırma-öğrenme merkezi)",
+    "gosterdigi": "iki araştırmacı gelgit düzlüğünde yürüyor (uzak)",
+    "sure": 4.3,
+    "oneri": "132 ya da 109 (ölçen çalışma bulamadık)"
+   },
+   {
+    "havuz": "arastirmaci",
+    "dosya": "footage/arastirmaci_kumsal_gozlem.mp4",
+    "kaynak": "Changing Tides: Bear Observations, Lake Clark NP&P — https://www.nps.gov/media/video/view.htm?id=575C86E5-0593-4480-9991-CF4D585EF930",
+    "kredi": "sayfada kredi satırı boş; film sonu \"Video by Kaiti Chritz\" (aynı yapımcının Lake Clark sayfasındaki kredisi: \"NPS Video/ Kaiti Chritz- Ocean Alaska Science and Learning Center\", NPS araştırma-öğrenme merkezi)",
+    "gosterdigi": "araştırmacı kumsalda dürbünle (spotting scope) ayı sayıyor, sırtı dönük geniş plan",
+    "sure": 6.9,
+    "oneri": "85 (çalışmada en çok bulunduğu yerler) ya da 123 (nüfus)"
+   },
+   {
+    "havuz": "arastirmaci",
+    "dosya": "footage/arastirmaci_veri_kaydi.mp4",
+    "kaynak": "Changing Tides: Bear Collaring, Katmai NP&P — https://www.nps.gov/media/video/view.htm?id=863B32F6-AE90-4AE2-BBCF-8522FDCC4530",
+    "kredi": "OASLC (NPS Ocean Alaska Science and Learning Center); film sonu \"Video by Kaiti Chritz\"",
+    "gosterdigi": "sahada veri formuna not alınıyor (yalnız eller)",
+    "sure": 5.7,
+    "oneri": "146 (Şavşat çalışmasında iki bin metre) ya da 90"
+   },
+   {
+    "havuz": "arastirmaci",
+    "dosya": "footage/arastirmaci_ekip_yuruyus.mp4",
+    "kaynak": "Minute Out In It: Collaring a Grizzly Bear, Yellowstone — https://www.nps.gov/media/video/view.htm?id=CA6CE8B7-723A-4B4F-9A9C-A901CB2FEF84",
+    "kredi": "NPS / Jacob W. Frank",
+    "gosterdigi": "Yellowstone ayı ekibi kapan alanına yürüyor",
+    "sure": 7.0,
+    "oneri": "79 (Şavşat'ta tasma takıldı)"
+   },
+   {
+    "havuz": "kapanis",
+    "dosya": "footage/kapanis_alacakaranlik_ova.mp4",
+    "kaynak": "Katmai Virtual Field Trip — https://www.nps.gov/media/video/view.htm?id=5E5C2E41-E0D4-44AD-B8D1-13596483B3F5",
+    "kredi": "NPS Video By T. Vaughn and J. Pfeiffenberger",
+    "gosterdigi": "alacakaranlıkta pembe ufuk ve geniş ova (Katmai, havadan)",
+    "sure": 3.1,
+    "oneri": "15 (Akşam inmiş) alternatifi ya da kapanış"
+   },
+   {
+    "havuz": "arastirmaci",
+    "dosya": "footage/arastirmaci_kamera_tuzagi.mp4",
+    "kaynak": "Glacier's Bears with John Waller, Glacier NP — https://www.nps.gov/media/video/view.htm?id=83AC2484-9278-4289-A77B-3176CFA011B4",
+    "kredi": "NPS/Renata Harrison",
+    "gosterdigi": "araştırmacı ağaca otomatik kamera (kamera tuzağı) takıyor; profilden, orta plan",
+    "sure": 3.7,
+    "oneri": "81 (gündüz orman örtüsüne saklanıyor: nasıl biliyoruz) ya da 111"
+   }
+  ],
+  "not": "havuz_ek: 13.12.2026 12:45 — kapanis (B), hava (E), arastirmaci (F). tuzak (D): NPS'te gece/kızılötesi boz ayı kamera tuzağı görüntüsü yok (yalnız Glacier Bay kurt kameraları); 0 parça. arsiv (G): NPGallery'de bulunan kamu malı tarihî Yellowstone ayı fotoğraflarında ayılar kara ayı görünümünde ve kadrajda 'Lunch Counter' tabelası var; tür boz ayı olmadığı için alınmadı; 0 parça. Öneriler: ~10 sn'de bir çekim türü değişsin diye bölüm açılışlarına hava, 'nasıl biliyoruz' cümlelerine araştırmacı konuldu."
  }
 ]

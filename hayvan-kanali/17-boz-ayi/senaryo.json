@@ -1275,6 +1275,10 @@
      "ses": "O yıl Yelovstoun'da bildirilen tek ayı yaralanması buydu."
     },
     {
+     "yazi": "Park, yürüyüşe üç ya da daha fazla kişiyle çıkmayı öneriyor.",
+     "goruntu": "group of hikers trail"
+    },
+    {
      "yazi": "Bin dokuz yüz seksen üç haziranında, Brooks Nehri'nde iki balıkçı olta atıyor.",
      "goruntu": "Brooks River anglers fishing Katmai",
      "ses": "Bin dokuz yüz seksen üç haziranında, Bruks Nehri'nde iki balıkçı olta atıyor."
@@ -1361,7 +1365,7 @@
      "goruntu": "Glacier trail dense vegetation"
     },
     {
-     "yazi": "Önceki yaralanma yaklaşık dört yıl önceydi, ayının boz ayı olduğu sanılıyordu.",
+     "yazi": "Önceki yaralanma yaklaşık dört yıl önceydi; o ayının boz ayı olduğu sanılıyordu.",
      "goruntu": "Glacier valley grizzly distance"
     },
     {
@@ -1464,7 +1468,7 @@
      "goruntu": "Grand Teton mountains Teton range"
     },
     {
-     "yazi": "Park, zirve yolunu ve patikayı herkese kapatıyor.",
+     "yazi": "Park, olay yerindeki yolu ve patikayı herkese kapatıyor.",
      "goruntu": "road closed sign mountain"
     },
     {
