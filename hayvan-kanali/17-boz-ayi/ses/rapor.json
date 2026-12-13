@@ -551,8 +551,9 @@
   "yazi": "Erkek ayı yavrulara tehdit olabiliyor. Yavrulu anneyle karşılaşırsan ne olur?",
   "duyulan": "Erkek ayı, yavrulara tehdit olabiliyor. Yavrulu anne ile karşılaşırsan ne olur?",
   "hata": 0,
-  "sure": 5.62,
-  "uygun": true
+  "sure": 6.64,
+  "uygun": true,
+  "yama": "sahne_06.wav içine yamandı (61.71 sn)"
  },
  "077": {
   "yazi": "Anneyle yavrunun arasına girilmemesi özellikle vurgulanıyor. Yavru tek başına görünse bile anne yakında olabilir.",
@@ -920,9 +921,9 @@
   "yazi": "Peki ayı hep saldırmak için mi yaklaşır? İki bin on sekiz yazında Katmai'daki Brooks Kampı'nda iki küçük olay yaşandı.",
   "duyulan": "Peki, ayı hep saldırmak için mi yaklaşır? 2018 yazında Katmai'daki Brooks Kampı'nda iki küçük olay yaşandı.",
   "hata": 0,
-  "sure": 9.92,
+  "sure": 9.5,
   "uygun": true,
-  "yama": "sahne_08.wav içine yamandı (207.43 sn)"
+  "yama": "sahne_08.wav içine yamandı (215.95 sn)"
  },
  "129": {
   "yazi": "Genç bir ayı meraklı biçimde bir ziyaretçiye yaklaştı ve pençesiyle pantolonuna dokundu.",
