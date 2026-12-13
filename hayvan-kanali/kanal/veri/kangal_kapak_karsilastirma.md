@@ -11,3 +11,11 @@
 - Semender Ateşten mi Doğar (uzun): 26 saatte 3 görüntüleme. ALARM: kapak, üç parçalı karışık görsel.
 - Kanal, son 28 gün: 44,2 B görüntüleme, 376 saat izlenme.
 - Ön sonuç: yeni kapaktan sonra öneri trafiği açıldı. Görüntüleme 103 gösterimden 167 görüntülemeye çıktı. Kesin karar için Erişim sekmesindeki gösterim ve TO gerekli.
+
+## 13.12.2026 20:31 – Erişim sekmesi
+- Küçük resim gösterimi toplam 1,7 B, TO %3,1. Grafikte TO %3,3'e çıkıp son saatte %2,5'e iniyor.
+- Hesap: eski kapakla 103 gösterimde %1,0, yani ≈ 1 tık. Yeni kapakla ≈ 1.600 gösterimde ≈ 52 tık, yani ≈ %3,2. TO yaklaşık 3 katına çıktı.
+- Gösterim, kapak değişiminden birkaç saat sonra ≈ 150'den ≈ 800'e sıçradı. YouTube daha çok gösteriyor.
+- Keşif yolları: göz atma (ana sayfa) %64,1, önerilen videolar %28,1, arama %6,6.
+- Karar: kapak kalıbı tuttu ama %4 hedefinin altında. Kalıp öteki videolarda kullanılacak: tek büyük çatışma ya da yüz yüze görüntü, en fazla 2 kelimelik büyük soru, kırmızı bantta alt soru. Kangal kapağına dokunulmuyor, öneri trafiği yeni açıldı.
+- Sıradaki: izleyici tutma verisi (2 gün sonra). İzlenme başına ≈ 67 sn (%16) düşük; başlık/kapak vaadi ile açılış uyumu kontrol edilecek.
