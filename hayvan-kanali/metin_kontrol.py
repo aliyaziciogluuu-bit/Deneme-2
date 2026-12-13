@@ -68,7 +68,8 @@ SOZLU_KAYNAK = re.compile(r"(derleme|makale|araştırma|çalışma|kaynak|rapor|
                           r"|\bbir (türk |başka )?(derleme|makale|araştırma|çalışma)(si|sı)?\b"
                           r"|(makale|derleme|bildiri)(si)?\s+(bunu|şunu|bulmuş|yazıyor|yazmıyor)"
                           r"|(kaynak|çalışma)\w*\s+bulamadık"
-                          r"|(rehber|servis|biyolog|görevli|uzman)[\w']*\s+göre|garanti etmiyor|şube müdürlüğü", re.I)  # 23:55 madde 16
+                          r"|(rehber|servis|biyolog|görevli|uzman)[\w']*\s+göre|garanti etmiyor|şube müdürlüğü"
+                          r"|\böner(il)?iyor\b|\bönermiyor\b|\brehber\b|güncel veri eksik|kimse bilmiyor", re.I)  # 14 Ara 00:45 kare taraması  # 23:55 madde 16
 
 
 def uzun_video(klasor, sen):
