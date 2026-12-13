@@ -31,7 +31,7 @@ Bilgi kuralları:
 - Her iddia için güvenilir kaynak bul ve `kaynaklar` listesine yaz. Açamadığın kaynağı yazma.
 - Doğrulayamadığın sayıyı yazma; "birçok", "pek çok" de.
 - Bir türe ait bilgiyi bütün gruba genelleme.
-- **Anlatımda sözlü kaynak yok (13.12.2026):** "Bir derlemeye göre", "X'in 2024 çalışması", "kaynak bulamadık" yazma. Kaynak `kaynaklar` listesine, ekran kartının küçük satırına ve açıklamaya gider; dürüstlük notu açıklamadaki "Not:" satırına. Araştırmayı hikâye gibi anlat ("Şavşat'ta araştırmacılar tasmalı ayıların izini sürdü."). "Rehbere göre", "Park biyoloğuna göre" ve nasihat cümleleri de yok; 1. öncelik izlenme (kanal sahibi, 13.12.2026 23:55). Ayrıntı: buyume_kurallari.md madde 14–16.
+- **Anlatımda sözlü kaynak yok (13.12.2026):** "Bir derlemeye göre", "X'in 2024 çalışması", "kaynak bulamadık" yazma. Kaynak `kaynaklar` listesine, ekran kartının küçük satırına ve açıklamaya gider; dürüstlük notu açıklamadaki "Not:" satırına. Araştırmayı hikâye gibi anlat ("Şavşat'ta araştırmacılar tasmalı ayıların izini sürdü."). "Rehbere göre" gibi atıf ve nasihat çok çok az (ilk 2 dk hiç, videoda atıf ≤2, nasihat ≤4 kısa cümle); 1. öncelik izlenme (kanal sahibi, 13.12.2026 23:55). Ayrıntı: buyume_kurallari.md madde 14–16.
 - **Akışı bozan hiçbir şey yazma (kanal sahibi, 13.12.2026):** izleyiciyi bekleten, konuyu kesen ya da hikâyeden çıkaran cümle şüpheliyse çıkar.
 
 Raporun: yazdığın dosyalar, cümle sayısı, tahmini süre, kanca ve ilk 40 saniyenin özeti, emin olmadığın bilgiler.

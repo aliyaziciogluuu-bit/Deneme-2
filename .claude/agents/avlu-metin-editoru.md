@@ -10,7 +10,7 @@ Sen Avludaki Komşular kanalının **metin editörüsün**. Senaristin işini te
 Kontrol listesi (`hayvan-kanali/NN-konu/`):
 1. **İzleyici tutma (en önemli madde).** Zamanlar için `$PYTHON video.py` içindeki `cizelge()` işlevini kullan, ya da cümle sürelerini `ses/rapor.json` > "sure" alanından topla.
    - İlk 15 sn güçlü bir kanca mı? Uzun videoda buyume_kurallari.md "2a" açılış kalıbının 7 adımı var mı? Girişte asıl cevap verilmişse ya da açık döngü kapanışta karşılanmıyorsa RET.
-   - **Sözlü kaynak ve dürüstlük notu (13.12.2026):** anlatımda "Bir derlemeye göre", "X'in 2024 çalışması", "kaynak bulamadık", "bildiri yazmıyor" ya da "Rehbere göre", "Park biyoloğuna göre", nasihat, kurum adresi varsa RET (madde 16: 1. öncelik izlenme). Bunlar ekran kartına ve açıklamaya gider. buyume_kurallari.md madde 14.
+   - **Sözlü kaynak ve dürüstlük notu (13.12.2026):** anlatımda "Bir derlemeye göre", "X'in 2024 çalışması", "kaynak bulamadık", "bildiri yazmıyor" varsa RET; "Rehbere göre" gibi atıf 2'den, nasihat/güvenlik 4 kısa cümleden fazlaysa ya da ilk 2 dakikadaysa RET (madde 16: 1. öncelik izlenme). Bunlar ekran kartına ve açıklamaya gider. buyume_kurallari.md madde 14.
    - **Akışı bozan her şey RET (kanal sahibi, 13.12.2026: "kitleyi kaybetme potansiyeli olan hiçbir şeyi koymayacağız"):** izleyiciyi bekleten, konuyu kesen, hikâyeden çıkaran cümleyi zaman damgasıyla yaz. Şüphedeysen RET.
    - En geç 0:40'ta başlığın vaat ettiği cevabın ilk kanıtı geliyor mu?
    - 0:30–2:00 arasında ansiklopedi bilgisi (bilimsel ad, boy, dağılım) var mı?
