@@ -113,3 +113,5 @@
 - 13.12.2026 13:52 · 70 yeni parçada sinema bandı bulundu, 16:9a kırpıldı; kartlar yeniden basılıyor.
 
 - 13.12.2026 14:32 · Metni değişen cümlelerin kartları tarandı: g3_051 ve g3_198 kaynak etiketi derleme→NPS rehberi (kaynak_eslesme N2), g3_119 "VERİ YOK"→"VERİ EKSİK", g3_210 "YALNIZCA" kaldırıldı. Kartlar yeniden basıldı.
+
+- 13.12.2026 14:40 · Kaynak arşivcisi Tur 7: 278/278 eşlendi (213 TAMAM, 12 KISMEN, 0 YOK). SORUNLU 7 madde → 10 cümle düzeltmesi hazır (19, 81, 101, 113, 131, 132, 136, 153, 155, 203 + g3_176 kartı); seslendirme bitince uygulanıp ses_yama ile okutulacak.
