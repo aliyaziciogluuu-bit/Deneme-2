@@ -290,259 +290,259 @@
   "yazi": "Düşün: akşam patikasında yürüyorsun, ileride koyu bir gölge kıpırdıyor.",
   "duyulan": "Düşün, akşam patikasında yürüyorsun, ileride koyu bir gölge kıpırdıyor.",
   "hata": 0,
-  "sure": 5.9,
+  "sure": 5.54,
   "uygun": true
  },
  "042": {
   "yazi": "Gölge dönüyor, ayı seni fark ediyor.",
-  "duyulan": "Gölge dönüyor. Ayı seni fark ediyor.",
+  "duyulan": "Gölge dönüyor, ayı seni fark ediyor.",
   "hata": 0,
-  "sure": 3.04,
+  "sure": 2.84,
   "uygun": true
  },
  "043": {
   "yazi": "Derleme önce ayının gözünden başlıyor.",
   "duyulan": "Derleme önce ayının gözünden başlıyor.",
   "hata": 0,
-  "sure": 2.5,
+  "sure": 2.96,
   "uygun": true
  },
  "044": {
   "yazi": "Ayının görmesi oldukça zayıf.",
   "duyulan": "Ayının görmesi oldukça zayıf.",
   "hata": 0,
-  "sure": 2.18,
+  "sure": 2.63,
   "uygun": true
  },
  "045": {
   "yazi": "Seni tanımak için ayağa kalkabiliyor.",
   "duyulan": "seni tanımak için ayağa kalkabiliyor.",
   "hata": 0,
-  "sure": 2.42,
+  "sure": 2.06,
   "uygun": true
  },
  "046": {
   "yazi": "Ayakta duran ayı çoğu zaman meraklı, diyor derleme.",
   "duyulan": "Ayakta duran ayı çoğu zaman meraklı, diyor derleme.",
   "hata": 0,
-  "sure": 3.28,
+  "sure": 3.52,
   "uygun": true
  },
  "047": {
   "yazi": "Rehbere göre ayağa kalkmak, daha iyi görmek ve koklamak için.",
-  "duyulan": "rehbere göre ayağa kalkmak, daha iyi görmek ve koklamak için.",
-  "hata": 0,
-  "sure": 4.18,
+  "duyulan": "Rehpere göre ayağa kalkmak, daha iyi görmek ve koklamak için.",
+  "hata": 1,
+  "sure": 3.94,
   "uygun": true
  },
  "048": {
   "yazi": "Ayı seni tanıyınca ne yapıyor?",
   "duyulan": "Ayı seni tanıyınca ne yapıyor?",
   "hata": 0,
-  "sure": 2.24,
+  "sure": 2.04,
   "uygun": true
  },
  "049": {
   "yazi": "Derlemeye göre ayı, insanı tanıyınca uzaklaşmayı tercih ediyor.",
-  "duyulan": "Derlemeye göre ayı insanı tanıyınca uzaklaşmayı tercih ediyor.",
-  "hata": 0,
-  "sure": 3.86,
+  "duyulan": "İhterlemeye göre ayı, insanı tanıyınca uzaklaşmayı tercih ediyor.",
+  "hata": 1,
+  "sure": 3.46,
   "uygun": true
  },
  "050": {
   "yazi": "O zaman kaçmak neden sorun olsun?",
   "duyulan": "O zaman kaçmak neden sorun olsun?",
   "hata": 0,
-  "sure": 2.4,
+  "sure": 2.38,
   "uygun": true
  },
  "051": {
   "yazi": "Derleme açık yazıyor: kaçmak ayı saldırısına yol açabilir.",
   "duyulan": "Derleme açık yazıyor. Kaçmak ayı saldırısına yol açabilir.",
   "hata": 0,
-  "sure": 4.46,
+  "sure": 3.94,
   "uygun": true
  },
  "052": {
   "yazi": "Gerekçesini ayının hızıyla açıklıyor.",
   "duyulan": "gerekçesini ayının hızıyla açıklıyor.",
   "hata": 0,
-  "sure": 2.32,
+  "sure": 2.52,
   "uygun": true
  },
  "053": {
   "yazi": "Rehber ayrıca, ayının köpekler gibi kaçanı kovaladığını yazıyor.",
   "duyulan": "Rehber ayrıca ayının köpekler gibi kaçanı kovaladığını yazıyor.",
   "hata": 0,
-  "sure": 3.84,
+  "sure": 3.6,
   "uygun": true
  },
  "054": {
   "yazi": "Bu bölümde Amerikan Milli Park Servisi'ni kaynak gösteriyor.",
   "duyulan": "Bu bölümde Amerikan Milli Park Servisi'ni kaynak gösteriyor.",
   "hata": 0,
-  "sure": 3.62,
+  "sure": 3.18,
   "uygun": true
  },
  "055": {
-  "yazi": "Demek ki ilk içgüdün, bu kaynağa göre sorunlu.",
-  "duyulan": "Demek ki ilk içgüdün bu kaynağa göre sorumlu.",
-  "hata": 1,
-  "sure": 3.3,
+  "yazi": "Demek ki bu kaynağa göre ilk içgüdün tehlikeli olabilir.",
+  "duyulan": "Demek ki bu kaynağa göre ilk içgüdün tehlikeli olabilir.",
+  "hata": 0,
+  "sure": 3.98,
   "uygun": true
  },
  "056": {
   "yazi": "Derleme ayı hareketsizse yavaşça yana çekilmeyi anlatıyor.",
-  "duyulan": "Derleme, ayı hareketsizse yavaşça yana çekilmeye anlatıyor.",
-  "hata": 1,
-  "sure": 4.14,
+  "duyulan": "Derleme, ayı hareketsizse, yavaşça yana çekilmeyi anlatıyor.",
+  "hata": 0,
+  "sure": 3.8,
   "uygun": true
  },
  "057": {
   "yazi": "Rehbere göre çoğu ayı saldırmak istemiyor, yalnız bırakılmak istiyor.",
-  "duyulan": "rehbere göre çoğu ayı saldırmak istemiyor, yalnız bırakılmak istiyor.",
+  "duyulan": "Rehbere göre çoğu ayı saldırmak istemiyor. Yalnız bırakılmak istiyor.",
   "hata": 0,
-  "sure": 4.36,
+  "sure": 3.78,
   "uygun": true
  },
  "058": {
   "yazi": "Yürürken önceden ses çıkarmak, ayının seni fark etmesini sağlıyor.",
   "duyulan": "Yürürken önceden ses çıkarmak, ayının seni fark etmesini sağlıyor.",
   "hata": 0,
-  "sure": 4.04,
+  "sure": 3.72,
   "uygun": true
  },
  "059": {
   "yazi": "Rehber, konuşmanın ve alkışın zilden daha etkili olduğunu yazıyor.",
-  "duyulan": "Rehber, konuşmanın ve alkışın zilden daha etkili olduğunu yazıyor.",
+  "duyulan": "rehber konuşmanın ve alkışın zilden daha etkili olduğunu yazıyor.",
   "hata": 0,
-  "sure": 4.38,
+  "sure": 3.66,
   "uygun": true
  },
  "060": {
   "yazi": "Amaç ayının seni önceden fark etmesi.",
   "duyulan": "Amaç, ayının seni önceden fark etmesi.",
   "hata": 0,
-  "sure": 2.6,
+  "sure": 2.34,
   "uygun": true
  },
  "061": {
   "yazi": "Geç yaz ve sonbaharda ayı yemeğe dalıyor, seni fark etmeyebilir.",
-  "duyulan": "Geç yaz ve sonbaharda ayı yemeğe dalıyor, seni fark etmeyebilir.",
+  "duyulan": "Geç yaz ve sonbaharda ayı yemeğe dalıyor. Seni fark etmeyebilir.",
   "hata": 0,
-  "sure": 4.02,
+  "sure": 3.68,
   "uygun": true
  },
  "062": {
   "yazi": "Ayı seni fark ettikten sonra rehber alçak sesle konuşmayı yazıyor.",
   "duyulan": "Ayı seni fark ettikten sonra rehber alçak sesle konuşmayı yazıyor.",
   "hata": 0,
-  "sure": 4.46,
+  "sure": 3.62,
   "uygun": true
  },
  "063": {
   "yazi": "Çığlık ve ani hareket saldırıyı tetikleyebilir, diyor rehber.",
-  "duyulan": "çığlık ve ani hareket saldırıyı tetikleyebilir, dör rehber.",
-  "hata": 1,
-  "sure": 3.92,
+  "duyulan": "Çığlık ve ani hareket saldırıyı tetikleyebilir, diyor rehber.",
+  "hata": 0,
+  "sure": 3.6,
   "uygun": true
  },
  "064": {
   "yazi": "Ayı bazen yaklaşıp son anda dönüyor; buna blöf saldırısı diyorlar.",
   "duyulan": "Ayı bazen yaklaşıp son anda dönüyor. Buna blöf saldırısı diyorlar.",
   "hata": 0,
-  "sure": 5.5,
+  "sure": 4.16,
   "uygun": true
  },
  "065": {
   "yazi": "Rehbere göre blöf sırasında bile kaçmak saldırıyı tetikleyebilir.",
-  "duyulan": "rehbere göre blöf sırasında bile kaçmak saldırıyı tetikleyebilir.",
+  "duyulan": "Rehbere göre blöf sırasında bile kaçmak saldırıyı tetikleyebilir.",
   "hata": 0,
-  "sure": 3.7,
+  "sure": 3.4,
   "uygun": true
  },
  "066": {
   "yazi": "Bu bölüm derlemeye ve Amerikan Milli Park Servisi rehberine dayanıyor.",
   "duyulan": "Bu bölüm derlemeye ve Amerikan Milli Park Servisi rehberine dayanıyor.",
   "hata": 0,
-  "sure": 4.26,
+  "sure": 3.74,
   "uygun": true
  },
  "067": {
   "yazi": "Rehber Amerika'daki parklar için yazılmış; öneriler bölgeden bölgeye değişiyor.",
   "duyulan": "Rehber Amerika'daki parklar için yazılmış. Öneriler bölgeden bölgeye değişiyor.",
   "hata": 0,
-  "sure": 5.59,
+  "sure": 4.6,
   "uygun": true
  },
  "068": {
   "yazi": "Rehbere göre en önemli şeylerden bazıları: uzak durmak ve ayıyı şaşırtmamak.",
-  "duyulan": "Rehbere göre en önemli şeylerden bazıları uzak durmak ve ayıyı şaşırtmamak.",
+  "duyulan": "rehbere göre en önemli şeylerden bazıları uzak durmak ve ayıyı şaşırtmamak.",
   "hata": 0,
-  "sure": 4.96,
+  "sure": 4.62,
   "uygun": true
  },
  "069": {
   "yazi": "Rehberin kendi sözü: hiçbir yöntem güvenliği garanti etmiyor.",
-  "duyulan": "Rehberin kendi sözü. Hiçbir yöntem güvenliği garanti etmiyor.",
+  "duyulan": "Rehberin kendi sözü, hiçbir yöntem güvenliği garanti etmiyor.",
   "hata": 0,
-  "sure": 4.46,
+  "sure": 3.74,
   "uygun": true
  },
  "070": {
   "yazi": "Yanlış Tanınan Komşular: evinin çevresindeki hayvanlar hakkındaki bir yanlışı her hafta düzeltiyoruz.",
   "duyulan": "Yanlış tanınan komşular, evinin çevresindeki hayvanlar hakkındaki bir yanlışı her hafta düzeltiyoruz.",
   "hata": 0,
-  "sure": 6.08,
+  "sure": 5.98,
   "uygun": true
  },
  "071": {
   "yazi": "Sıradakini kaçırmamak için abone ol; salı ve cumartesi akşamı yeni komşu geliyor.",
   "duyulan": "...sıradakini kaçırmamak için abone ol. Salı ve Cumartesi akşamı yeni komşu geliyor.",
   "hata": 0,
-  "sure": 6.21,
+  "sure": 6.36,
   "uygun": true
  },
  "072": {
   "yazi": "Düşün: ayı ayakta duruyor, sen yerinden kıpırdamıyorsun.",
   "duyulan": "Düşün, ayı ayakta duruyor, sen yerinden kıpırdamıyorsun.",
   "hata": 0,
-  "sure": 4.56,
+  "sure": 4.84,
   "uygun": true
  },
  "073": {
   "yazi": "Derleme bu anı ayının seni anlamaya çalıştığı an olarak anlatıyor.",
   "duyulan": "Derleme bu anı ayının seni anlamaya çalıştığı an olarak anlatıyor.",
   "hata": 0,
-  "sure": 5.24,
+  "sure": 5.08,
   "uygun": true
  },
  "074": {
   "yazi": "Ağaca çıkarsan kurtulur musun?",
-  "duyulan": "Ağaca çıkarsan kurtulur musun?",
+  "duyulan": "ağaca çıkarsan kurtulur musun?",
   "hata": 0,
-  "sure": 1.92,
+  "sure": 1.9,
   "uygun": true
  },
  "075": {
   "yazi": "Rehber açıkça ağaca çıkma diyor.",
   "duyulan": "Rehber açıkça ağaca çıkma diyor.",
   "hata": 0,
-  "sure": 2.72,
+  "sure": 3.0,
   "uygun": true
  },
  "076": {
   "yazi": "Boz ayı da Amerika'daki kara ayı da ağaca tırmanabilir.",
-  "duyulan": "Boz ayı da, Amerika'daki kara ayı da ağaca tırmanabilir.",
+  "duyulan": "Boz ayıda, Amerika'daki Kara ayıda ağaca tırmanabilir.",
   "hata": 0,
-  "sure": 3.78,
+  "sure": 4.0,
   "uygun": true
  },
  "077": {
   "yazi": "Ayıdan hızlı koşamayacağını da hızlı tırmanamayacağını da yazıyor.",
   "duyulan": "ayıdan hızlı koşamayacağını da hızlı tırmanamayacağını da yazıyor.",
   "hata": 0,
-  "sure": 4.73,
+  "sure": 4.72,
   "uygun": true
  },
  "078": {
