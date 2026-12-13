@@ -327,7 +327,8 @@ def yukleme_yaz(senaryo, cumleler, yol: pathlib.Path):
     if beyan not in "\n".join(satirlar):  # 3 Ara: açıklamada zaten varsa ikinci kez yazma
         satirlar += ["", beyan]
     if senaryo.get("ambiyans", {}).get("kaynak"):
-        satirlar += ["Doğa sesi: " + senaryo["ambiyans"]["kaynak"]]
+        k = senaryo["ambiyans"]["kaynak"]  # 13 Ara: "Müzik: …" ile başlayan kaynağa "Doğa sesi:" öneki eklenmez
+        satirlar += [k if k.startswith("Müzik") else "Doğa sesi: " + k]
     imza = (KOK / "kanal" / "imza.txt")
     if "imza" in senaryo:  # 5 Ara: yeni kanal (Zaman Kapsülü) kendi imzasını taşır; Avlu imzası ASLA girmez
         if senaryo["imza"]:
