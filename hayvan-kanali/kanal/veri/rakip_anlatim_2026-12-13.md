@@ -36,3 +36,10 @@
 - Müzik (YouTube "Müzik: 2 şarkı"): Kevin MacLeod "Deep Haze" (Dark World) ve "Despair and Triumph" (YouTube Ses Kitaplığı). Kevin MacLeod parçaları atıfla ücretsiz (CC BY). incompetech.com bu ortamın ağında kapalı (403).
 - Video ayrıntısında "Yapay zekâ ile oluşturuldu" etiketi açık.
 - Karar: kapanıştaki abone cümlesi yalnız videonun EN SON cümlesi olarak eklenir (kanal sahibi: "hiçbir eksik olmasın"); videonun içinde sözlü abone çağrısı yasağı sürer.
+
+## Ek (13.12.2026 18:01) – FAUNABLINK Kongo: kapanış ve bölüm kalıbı
+- Kapanış: başa dönen halka (Emin Paşa kafilesi) → en çarpıcı sayıların özeti ("125.000 goril ve 18 yıl aranan bir maymun yaşıyor") → "… ekrandaki videoda izleyebilirsin. Bir sonraki videoyu kaçırmamak için abone ol." (son ekran videosu + abone, sen hitabı).
+- Yol sonunda "Kısacası …" özeti ("Kısacası nehirden ormanın derinlerine girmek mümkün değil.").
+- "Nasıl biliyoruz" anlatısı adla ve yılla: "2012'de Greta Dargie ve Simon Lewis önderliğinde İngiliz ve Kongolu bilim insanları oraya gitti."
+- Görüntü üstünde dev rakam kartı ("125.000 goril"). Video ayrıntısında "Bu içerik nasıl oluşturuldu: Otomatik…" etiketi (seslendirme bildirimi olabilir).
+- Bizde son ekran videosu: 16-kangal-kurt (12 Ara yayında). Studio'da son ekran bu videoya bağlanmalı.
