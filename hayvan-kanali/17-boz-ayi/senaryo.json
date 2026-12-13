@@ -1217,7 +1217,7 @@
      "goruntu": "Katmai brown bear at river edge"
     },
     {
-     "yazi": "Rüzgâr ters esiyor, ayı da başka yöne bakıyor.",
+     "yazi": "Rüzgâr kokuyu ayıya taşımıyor, ayı da başka yöne bakıyor.",
      "goruntu": "brown bear riverbank looking away"
     },
     {
@@ -1270,8 +1270,9 @@
      "goruntu": "grizzly bear mother walking away with cub"
     },
     {
-     "yazi": "O yıl parkta ayının insanı yaraladığı tek olay buydu.",
-     "goruntu": "Yellowstone valley grizzly distance"
+     "yazi": "O yıl Yellowstone'da bildirilen tek ayı yaralanması buydu.",
+     "goruntu": "Yellowstone valley grizzly distance",
+     "ses": "O yıl Yelovstoun'da bildirilen tek ayı yaralanması buydu."
     },
     {
      "yazi": "Bin dokuz yüz seksen üç haziranında, Brooks Nehri'nde iki balıkçı olta atıyor.",
@@ -1315,7 +1316,7 @@
      "goruntu": "steep eroding hillside river Katmai"
     },
     {
-     "yazi": "Ertesi gün park, o dişi ayının öldürülmesine karar veriyor.",
+     "yazi": "Ertesi gün park, o dişi ayıyı öldürme kararı alıyor.",
      "goruntu": "Katmai forest bear sow cubs walking"
     },
     {
@@ -1323,7 +1324,7 @@
      "goruntu": "Katmai brown bear sow river"
     },
     {
-     "yazi": "Postu, ziyaretçi merkezinde bir hatırlatma olarak asılıydı.",
+     "yazi": "Ayı bir gün sonra öldürülüyor.",
      "goruntu": "Brooks Camp visitor center interior"
     },
     {
@@ -1348,7 +1349,7 @@
      "goruntu": "grizzly bear running away forest"
     },
     {
-     "yazi": "Kadın hafif yaralanıyor ve arkadaşlarıyla yürüyerek iniyor.",
+     "yazi": "Kadın hafif yaralanıyor, yürüyerek iniyor ve hastaneye gidiyor.",
      "goruntu": "hikers walking down forest trail"
     },
     {
@@ -1360,7 +1361,7 @@
      "goruntu": "Glacier trail dense vegetation"
     },
     {
-     "yazi": "Parkta bir önceki boz ayı yaralanması dört yıl önceydi.",
+     "yazi": "Önceki yaralanma yaklaşık dört yıl önceydi, ayının boz ayı olduğu sanılıyordu.",
      "goruntu": "Glacier valley grizzly distance"
     },
     {
@@ -1381,7 +1382,7 @@
      "goruntu": "bear charging meadow dust"
     },
     {
-     "yazi": "Ağır ama yaşamı tehdit etmeyen bir yaralanma oluyor.",
+     "yazi": "Ciddi ama yaşamı tehdit etmeyen bir yaralanma oluyor.",
      "goruntu": "Yellowstone ranger helicopter rescue"
     },
     {
@@ -1405,20 +1406,24 @@
      "goruntu": "Yellowstone trail closed sign"
     },
     {
-     "yazi": "İki bin on sekiz yazında Brooks Kampı'nda iki küçük olay oluyor.",
+     "yazi": "Park yine de ayı spreyini taşımayı ve kullanmayı bilmeyi öneriyor.",
+     "goruntu": "bear spray hiker trail"
+    },
+    {
+     "yazi": "İki bin on sekiz yazında Katmai'daki Brooks Kampı'nda iki küçük olay oluyor.",
      "goruntu": "Brooks Camp lodge area bear walking",
-     "ses": "İki bin on sekiz yazında Bruks Kampı'nda iki küçük olay oluyor."
+     "ses": "İki bin on sekiz yazında Katmay'daki Bruks Kampı'nda iki küçük olay oluyor."
     },
     {
      "yazi": "Genç bir ayı meraklı biçimde bir ziyaretçiye yaklaşıyor.",
      "goruntu": "Katmai subadult bear curious approaching"
     },
     {
-     "yazi": "Ayı, ziyaretçinin pantolonuna pençe atıyor.",
+     "yazi": "Ayı, ziyaretçinin pantolonuna pençesiyle dokunuyor.",
      "goruntu": "subadult bear paw close up"
     },
     {
-     "yazi": "Kovalanan başka bir genç ayı, tesis çalışanına pençesini vuruyor.",
+     "yazi": "Kovalanan başka bir genç ayı da bir tesis çalışanına temas ediyor.",
      "goruntu": "two young bears chasing Brooks Camp"
     },
     {
@@ -1426,7 +1431,7 @@
      "goruntu": "Brooks Camp bear walking past lodge"
     },
     {
-     "yazi": "Bir ayının ziyaretçiye temas ettiği önceki olay, yirmi yıldan eskiydi.",
+     "yazi": "Ayının ziyaretçiye temas ettiği bilinen önceki olay, yirmi yıldan eskiydi.",
      "goruntu": "Brooks Camp path visitors bear distance"
     },
     {
@@ -1438,9 +1443,9 @@
      "goruntu": "Katmai young bear standing river"
     },
     {
-     "yazi": "Grand Teton'da bir mayıs öğleden sonrası, Sinyal Dağı yakınında bir ziyaretçi yaralanıyor.",
+     "yazi": "Grand Teton'da bir mayıs günü, bir ziyaretçi ciddi biçimde yaralanıyor.",
      "goruntu": "Grand Teton mountain forest road",
-     "ses": "Grend Tiyton'da bir mayıs öğleden sonrası, Sinyal Dağı yakınında bir ziyaretçi yaralanıyor."
+     "ses": "Grend Tiyton'da bir mayıs günü, bir ziyaretçi ciddi biçimde yaralanıyor."
     },
     {
      "yazi": "Görevliler bunun iki boz ayıyla sürpriz bir karşılaşma olduğunu düşünüyor.",
@@ -1484,7 +1489,7 @@
      "goruntu": "ranger searching forest ground tracks"
     },
     {
-     "yazi": "Montana patikasındaki o grup ne yaptı?",
+     "yazi": "En baştaki Montana patikasında o grup ne yaptı?",
      "goruntu": "grizzly on trail, hiker back view"
     }
    ]
