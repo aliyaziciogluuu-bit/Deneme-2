@@ -616,11 +616,12 @@
   "uygun": true
  },
  "088": {
-  "yazi": "Araştırmacılar bunu, ayının mezralara ve yerleşim yerlerine itilmesiyle açıklıyor.",
-  "duyulan": "Araştırmacılar bunu ayının mezarlara ve yerleşim yerlerine itilmesiyle açıklıyor.",
-  "hata": 1,
-  "sure": 5.16,
-  "uygun": true
+  "yazi": "Araştırmacılar bunu, ayının mevsimlik yerleşimlere ve köylere itilmesiyle açıklıyor.",
+  "duyulan": "Araştırmacılar bunu, ayının mevsimlik yerleşimlere ve köylere itilmesiyle açıklıyor.",
+  "hata": 0,
+  "sure": 6.32,
+  "uygun": true,
+  "yama": "sahne_03.wav içine yamandı (42.80 sn)"
  },
  "089": {
   "yazi": "Çiftçiler tarlalarını nöbetle, dikenli telle ve gürültüyle korumaya çalışıyor.",
