@@ -15,12 +15,12 @@
   "yama": "sahne_00.wav içine yamandı (5.43 sn)"
  },
  "002": {
-  "yazi": "Bir Türk derlemesi bu topraklarda altı yüz kiloya varan erkeklerden söz ediyor, at kadar hızlı koşabildiğini de yazıyor.",
-  "duyulan": "Bir Türk derlemesi bu topraklarda altı yüz kiloya varan erkeklerden söz ediyor. At kadar hızlı koşabildiğini de yazıyor.",
+  "yazi": "Bu topraklarda altı yüz kiloya varan erkekler anlatılıyor. Üstelik at kadar hızlı koşabiliyor, bir Türk derlemesine göre.",
+  "duyulan": "Bu topraklarda 600 kiloya varan erkekler anlatılıyor. Üstelik at kadar hızlı koşabiliyor. Bir Türk derlemesine göre.",
   "hata": 0,
-  "sure": 9.82,
+  "sure": 9.92,
   "uygun": true,
-  "yama": "sahne_00.wav içine yamandı (9.94 sn)"
+  "yama": "sahne_00.wav içine yamandı (11.20 sn)"
  },
  "003": {
   "yazi": "Eylül iki bin yirmi dörtte Montana'daki Glacier Milli Parkı'nda yürüyüşçü grubundaki bir adam, patikada böyle bir ayıyı çok yakından şaşırttı. Ayı onu dizinin altından ısırdı.",
