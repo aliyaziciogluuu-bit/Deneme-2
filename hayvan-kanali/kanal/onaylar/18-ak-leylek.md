@@ -5,3 +5,8 @@
 | 14.12.2026 01:11 | 1 | Bilgi kontrolcüsü | RET (doğruluk 6, güvenlik 9) | 190 desteksiz "eğilim", 97/111 sayı çelişkisi, 91 zaman, 187–188 yazım (ürüyen), mutlak ifadeler (2, 123, 246, 202), açıklama eski kalmış |
 | 14.12.2026 01:15 | 1→2 | Patron | düzeltildi | 21 cümle + açıklama + kapak B; akış için 4 cümle silindi (1761, 340.000, yöntem, saat yüzdesi). 269 cümle, metin_kontrol 0 HATA |
 | 14.12.2026 01:12 | 2 | Bilgi kontrolcüsü | ONAY (doğruluk 8, güvenlik 9) | Tüm RET maddeleri uygulandı; patron notta '80 cm'yi çıkardı, ana başlık 'Boynunda Mızrakla Dönen Kuş' oldu (olgu gibi 'Afrika'dan dönen' yok) |
+
+## Akış ön denetimi (seslendirmeden önce) – metin editörü, tur 1: RET (14.12.2026 01:18 kayıt)
+- Puan: kanca 6, anlatım 7, başlık 8. Gerekçe: 0:05'te cevap sızıyor, giriş ≈0:47, 80 sn kuru sayı bloğu (Boğaz), Yaren vaadi 13. dakikada, sözlü abone çağrısı ve 30 sn özet kapanış, "Komşunu tanı." yok.
+- Patron uyguladı (kural 15–16: şüphede sil): ≈270 → 160 cümle, tahmini ≈10,5 dk. Giriş 2. cümle artık cevap vermiyor; yan konular (Aristoteles, Rossitten, Kaliningrad, orman kartalı, Lilienthal, yuva trivia), sayı blokları, özet ve abone çağrısı silindi; 89. cümlede Yaren önizlemesi; kapanış "Komşunu tanı.". Kapak ana yazı B "BOYNUNDA MIZRAK" (A başlığı tekrar ediyordu). Yeni olgu eklenmedi. metin_kontrol: 0 hata.
+- Editörün önerdiği "Bursa'da başka bir köyde" ifadesi kullanılmadı (iki köyün farklı olduğu doğrulanmadı). Madeira cümlesinde "üç gün" çıkarıldı (kısaltınca yanlış zamana bağlanıyordu).
