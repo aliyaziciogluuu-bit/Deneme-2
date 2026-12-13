@@ -1,0 +1,29 @@
+# Rakip anlatım analizi (kanal sahibinin telefondan gönderdiği "Konuşma metni" ekran görüntüleri) — 13.12.2026 17:47
+
+## FAUNABLINK – Kongo ormanı videosu (0:00–3:05)
+- 0:00 ilk cümle = hayvan + üstünlük: "Bu bir gabon engereği. Dünyada hiçbir yılanın dişleri bu kadar uzun değil."
+- "sen" hitabı: "Yaşadığı ormana bugün bile elini kolunu sallayarak giremezsin."
+- Tarihli, sayılı gerçek olay: "1887'de Emin Paşa'yı kurtarmaya giden 389 kişiden ormanı ancak 169'u geçebildi."
+- Güncel haber kancası: "Bu yaz ise burada tek bir bulanık fotoğrafla 18 yıl aranan bir maymuna sonunda isim verildi."
+- Görev cümlesi, giriş 33 sn'de biter: "Bu ormana dört yoldan girmeye çalışacağız. Bakalım her biri nerede tıkanıyor."
+- Türk izleyiciye tanıdık ölçek: Galata Kulesi, İstanbul–Kinşasa uçuşu, "Türkiye'nin üç katı", "Belçika'dan bile büyük", "futbol topundan biraz büyük".
+- Bağlaçlarla akan cümleler (8–20 kelime): "Yani ilk yolumuz nehir.", "Çünkü daha yukarıda…", "Bu yüzden…".
+- Kaynak tek kez, özneyle: "Araştırmacıların hesabına göre", "Bilim insanları burada en az 220 metre derinlik ölçtü."
+- Görsel: harita kartı yer+tarih etiketi ("LUKUGA 12.2010", "999 GÜN 1874–1877"), arşiv gravürü üstünde dev rakam ("114 kişi").
+
+## Paleoz – Titanoboa videosu (0:02–2:35)
+- Soğuk açılış = geçmiş zamanda gerçek sahne: "İki bin yedi yılında, Florida Doğa Tarihi Müzesi'nin bodrum katında tozlu bir karton kutu açıldı."
+- Duyusal ayrıntı + gerilim + ters köşe: "odadaki hava bir anda buz kesti", "O kutudaki etiket koca bir yanılgıydı."
+- 1:09 kanal selamı: "Paleoz'a hoş geldiniz. Bugün … o kadim gölgenin peşindeyiz."
+- Efsane yerine kanıt sözü: "Hollywood'un … canavarlarını … bir kenara bırakacağız. Doğrudan taşların … söylediklerine kulak vereceğiz."
+- Üç soru + "Ve en önemlisi:" (1:31–1:42), sonra "Cevapları bulmak için zamanı altmış milyon yıl geriye sarıyoruz".
+- Bölüm başı mekân tasviri, uzun edebi cümle (15–25 kelime): "Burası bugün rüzgârın kavurucu kumu savurduğu, kaktüslerin bittiği … yarı kurak bir çöl coğrafyası."
+- Ölçek benzetmesi: "yolcu otobüsü kadar uzun", "iki katlı müstakil ev büyüklüğündeki kamyonlar".
+- "biz" anlatıcı. Video ayrıntısında "Yapay zekâ ile oluşturuldu" etiketi ve 2 şarkı var.
+
+## Bizim 17-boz-ayi metnimizle fark
+- Bizde ortalama 7,2 kelime/cümle (rakiplerde ~12–20): kesik kesik.
+- 9 bölümün 6'sı "Düşün: …" ile varsayımsal açılıyor; rakipler tarihli gerçek olayla açıyor.
+- Kaynak her cümlede tekrar ("Bir derleme … yazıyor", "Bir başka kaynağa göre"): akışı bozuyor. Rakipte kaynak bir kez, özneyle.
+- Tanıdık ölçek benzetmesi bizde 1 ("at kadar hızlı").
+- Kanal selamı ve "efsane değil kanıt" sözü yok. İlk kare ve ilk cümle ayı değil.
