@@ -4286,8 +4286,7 @@
   },
   {
    "n": 1,
-   "gorsel": "gr2_uc_yol",
-   "klip": "nps_boz_gelgit_yakin_b",
+   "klip": "yn_182_ayakta_yakin",
    "a": [
     0.5,
     0.5,
@@ -4296,13 +4295,12 @@
    "b": [
     0.5,
     0.5,
-    1.0
+    1.06
    ]
   },
   {
    "n": 1,
-   "gorsel": "gr2_uc_yol",
-   "klip": "nps_boz_gelgit_kazi_g",
+   "klip": "yn_255_yagmurlu_orman",
    "a": [
     0.5,
     0.5,
@@ -4311,13 +4309,12 @@
    "b": [
     0.5,
     0.5,
-    1.0
+    1.06
    ]
   },
   {
    "n": 1,
-   "gorsel": "gr2_uc_yol",
-   "klip": "nps_boz_gelgit_yakin_b",
+   "klip": "yn_164_cayirda_iri_erkek",
    "a": [
     0.5,
     0.5,
@@ -4326,7 +4323,7 @@
    "b": [
     0.5,
     0.5,
-    1.0
+    1.06
    ]
   },
   {
@@ -4342,11 +4339,11 @@
      "b": [
       0.5,
       0.5,
-      1.0
+      1.06
      ]
     },
     {
-     "klip": "nps_boz_gelgit_yakin_c",
+     "klip": "yn_197_derede_anne_yavru",
      "a": [
       0.5,
       0.5,
@@ -4355,7 +4352,7 @@
      "b": [
       0.5,
       0.5,
-      1.0
+      1.06
      ]
     }
    ]
