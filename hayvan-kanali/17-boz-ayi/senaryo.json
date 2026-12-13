@@ -1614,7 +1614,7 @@
   "test": "YouTube Test ve karşılaştır: P3 (Paleoz) – F (FAUNABLINK) (13.12.2026 13:03, kanal sahibi onayı)",
   "P2": "kapak_P2.jpg (Paleoz birebir: gravür ayı, kırmızı göz, beyaz KAÇMALI + kırmızı MISIN? + BİR AVLU BELGESELİ)",
   "P3": "kapak_P3.jpg – Paleoz birebir (kapak_paleoz.py): yazı solda dikey ortada, iki satır eşit genişlik, beyaz KÖYDEKİ + kırmızı DEV, harf aralıklı imza, ok/SEN yok, kapak yazısı başlığı tekrar etmez.",
-  "F": "kapak_F.jpg – FAUNABLINK birebir YZ kapak (13.12.2026 13:13, kanal sahibi: 'yapay zekayla yapıyordu birebir aynı özelliklerde yap'): nano-banana-pro adaylar/kapak_boz_F1.jpg, siyah fon, stüdyo ışıklı dekupe görünüm, koşan ayı + ondan kaçan küçük yürüyüşçü, kırmızı KAÇMA! + beyaz SEN + kırmızı ok (kapak2.py). Kan/temas yok. Vaat videoda: koşmanın kovalamayı tetikleyebileceği, Glacier'de koşan üç kişi. Yedek F2 (pençe kalkık). Gerçek görüntülü eski sürüm kapak_F_gercek.jpg."
+  "F": "kapak_F.jpg – FAUNABLINK birebir (13.12.2026 13:15): YZ görsel adaylar/kapak_boz_F1.jpg + yazı yöntemi birebir (kapak_fb.py; rakibin 25 kapağı ölçüldü): beyaz SAKIN + kırmızı KAÇMA! iki ortalı satır ('SAKIN GİRME!' kalıbı), gölgesiz düz renk, büyük harf ≈%15 kapak yüksekliği, boş siyah alanda dikey ortada, ince kırmızı ok yürüyüşçüye. Kan/temas yok. Yedek görsel F2. Gerçek görüntülü sürüm kapak_F_gercek.jpg."
  },
  "grafik_isaretleri_v2": "Bölüm kartları gr2_bolum_i…vii her bölümün ilk cümlesinde (≈2 sn, Paleoz dersi); karşılaştırma kartları gr2_ayakta_ayi (cümle 43) ve gr2_cekingen (cümle 155). Hepsi grafikler2.json. 12.12.2026 22:30 | 12.12.2026 22:48: giriş 14 cümle oldu; karşılaştırma kartı cümleleri grafikler2.json 'cumle' alanında güncel.",
  "giris_eski": [

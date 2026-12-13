@@ -105,3 +105,5 @@
 - 13.12.2026 13:03 · Kanal sahibi: "Evet ikinci kapağı yap, Shorts kalsın". kapak_F.jpg (FAUNABLINK tarzı, gerçek ayı + NPS yürüyüşçü dekupesi, KAÇMA! / AT KADAR HIZLI) yapıldı; telefon boyu okunuyor. A/B: P3 – F. 2 Shorts plandan çıkmadı.
 
 - 13.12.2026 13:13 · Kanal sahibi: "O kapağı yapay zekayla yapıyordu birebir aynı özelliklerde yap". nano-banana-pro 2 aday (≈0,30 $): F1 koşan ayı + kaçan yürüyüşçü → kapak_F.jpg (KAÇMA! + SEN oku); F2 yedek. Gerçek görüntülü sürüm kapak_F_gercek.jpg olarak saklandı. A/B: P3 – F.
+
+- 13.12.2026 13:15 · Kanal sahibi: "Kapak güzel ama yazıda aynı metot olsun". Rakibin 25 kapağı indirildi, ölçüldü (gölgesiz düz kırmızı/beyaz, ortalı 1–2 satır, büyük harf ≈%12–15, özne kelimesi beyaz, ince ok). kapak_fb.py yazıldı; kapak_F.jpg = beyaz SAKIN + kırmızı KAÇMA! + ince ok.

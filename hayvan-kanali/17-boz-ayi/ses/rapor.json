@@ -425,5 +425,187 @@
   "hata": 0,
   "sure": 6.49,
   "uygun": true
+ },
+ "061": {
+  "yazi": "Düşün: gece yarısı, köyün kıyısında bir meyve bahçesi.",
+  "duyulan": "Düşün, gece yarısı köyün kıyısında bir meyve bahçesi.",
+  "hata": 0,
+  "sure": 4.94,
+  "uygun": true
+ },
+ "062": {
+  "yazi": "Artvin'in Şavşat ilçesinde ayılara konum vericili tasma takıldı.",
+  "duyulan": "Artvin'in Şavşat ilçesinde ayılara konum vericili tasma takıldı.",
+  "hata": 0,
+  "sure": 4.9,
+  "uygun": true
+ },
+ "063": {
+  "yazi": "Sonuç şaşırtıcı: ayı gündüz orman örtüsüne saklanıyor.",
+  "duyulan": "Sonuç yaşırtıcı, ayı gündüz orman örtüsüne saklanıyor.",
+  "hata": 1,
+  "sure": 4.04,
+  "uygun": true
+ },
+ "064": {
+  "yazi": "Geceleri meyve-sebze bahçelerine yaklaşıyor.",
+  "duyulan": "Geceleri meyve sebze bahçelerine yaklaşıyor.",
+  "hata": 0,
+  "sure": 3.36,
+  "uygun": true
+ },
+ "065": {
+  "yazi": "Araştırmacılar bunun nedenini beslenme olarak düşünüyor.",
+  "duyulan": "Araştırmacılar bunun nedenini beslenme olarak düşünüyor.",
+  "hata": 0,
+  "sure": 3.82,
+  "uygun": true
+ },
+ "066": {
+  "yazi": "Meyve bahçeleri ve meralar, ayının en çok bulunduğu yerler arasında.",
+  "duyulan": "Meyve bahçeleri ve meralar ayının en çok bulunduğu yerler arasında.",
+  "hata": 0,
+  "sure": 4.96,
+  "uygun": true
+ },
+ "067": {
+  "yazi": "Bu tercih insan-ayı çatışmasına yol açabilir.",
+  "duyulan": "Bu tercih, insan ayı çalışmasına yol açabilir.",
+  "hata": 1,
+  "sure": 3.14,
+  "uygun": true
+ },
+ "068": {
+  "yazi": "Araştırmacılar bunu, ayının mevsimlik yerleşimlere ve köylere itilmesiyle açıklıyor.",
+  "duyulan": "Araştırmacılar bunu ayının mevsimlik yerleşimlere ve köylere itilmesiyle açıklıyor.",
+  "hata": 0,
+  "sure": 5.08,
+  "uygun": true
+ },
+ "069": {
+  "yazi": "Çiftçiler tarlalarını nöbetle, dikenli telle ve gürültüyle korumaya çalışıyor.",
+  "duyulan": "Çiftçiler tarlalarını nöbetle, dikenli telle ve gürültüyle korumaya çalışıyor.",
+  "hata": 0,
+  "sure": 5.56,
+  "uygun": true
+ },
+ "070": {
+  "yazi": "Şavşat'ta ayı için en uygun yükseklik bin ile iki bin metre.",
+  "duyulan": "Şavşat'ta ayı için en uygun yükseklik 1000 ile 2000 metre.",
+  "hata": 0,
+  "sure": 4.08,
+  "uygun": true
+ },
+ "071": {
+  "yazi": "Ayının asıl evi hâlâ ibreli ve yapraklı ormanlar.",
+  "duyulan": "Ayı'nın asıl evi hâlâ ibreli ve yapraklı ormanlar.",
+  "hata": 0,
+  "sure": 4.22,
+  "uygun": true
+ },
+ "072": {
+  "yazi": "Peki ayı bahçede ne arıyor?",
+  "duyulan": "Peki ayı bahçede ne arıyor?",
+  "hata": 0,
+  "sure": 1.86,
+  "uygun": true
+ },
+ "073": {
+  "yazi": "Kuzeydoğu Türkiye'de ayının besini başta meyve ve tohum.",
+  "duyulan": "Kuzeydoğu Türkiye'de ayının besini başta meyve ve tohum.",
+  "hata": 0,
+  "sure": 4.74,
+  "uygun": true
+ },
+ "074": {
+  "yazi": "Sonbaharda gürgen, meşe ve kayın tohumlarıyla besleniyor.",
+  "duyulan": "sonbaharda gürgen, meşe ve kayın tohumlarıyla besleniyor.",
+  "hata": 0,
+  "sure": 4.0,
+  "uygun": true
+ },
+ "075": {
+  "yazi": "Boz ayı kamburlu omuzu, çukur yüzü ve uzun pençeleriyle tanınıyor.",
+  "duyulan": "Boz ayı, kamburlu omuzu, çukur yüzü ve uzun pençeleriyle tanınıyor.",
+  "hata": 0,
+  "sure": 5.72,
+  "uygun": true
+ },
+ "076": {
+  "yazi": "Boz ayı karışık beslenen bir hayvan.",
+  "duyulan": "Bozayı karışık beslenen bir hayvan.",
+  "hata": 0,
+  "sure": 2.3,
+  "uygun": true
+ },
+ "077": {
+  "yazi": "Baharda çayırlarda ot ve kök kazıyabiliyor.",
+  "duyulan": "baharda çayırlarda ot ve kök kazıyabiliyor.",
+  "hata": 0,
+  "sure": 2.9,
+  "uygun": true
+ },
+ "078": {
+  "yazi": "Böcek ve leşle de besleniyor.",
+  "duyulan": "Böcek ve leşle de besleniyor.",
+  "hata": 0,
+  "sure": 1.94,
+  "uygun": true
+ },
+ "079": {
+  "yazi": "Boz ayı zeki ve yiyecek bulmakta usta.",
+  "duyulan": "Boza'yı zeki ve yiyecek bulmakta usta.",
+  "hata": 0,
+  "sure": 3.1,
+  "uygun": true
+ },
+ "080": {
+  "yazi": "Mısır tarlası ne olacak?",
+  "duyulan": "Mısır tarlası ne olacak?",
+  "hata": 0,
+  "sure": 1.28,
+  "uygun": true
+ },
+ "081": {
+  "yazi": "Dünyada boz ayılar insanın ektiği mısırı da yiyebiliyor.",
+  "duyulan": "Dünyada boz ayılar insanın ektiği mısırı da yiyebiliyor.",
+  "hata": 0,
+  "sure": 3.68,
+  "uygun": true
+ },
+ "082": {
+  "yazi": "Buğday ve karpuz da aynı listede.",
+  "duyulan": "Buğday ve karpuz da aynı listede.",
+  "hata": 0,
+  "sure": 2.22,
+  "uygun": true
+ },
+ "083": {
+  "yazi": "Türkiye'de bunun payını ölçen bir çalışma bulamadık.",
+  "duyulan": "Türkiye'de bunun payını ölçen bir çalışma bulamadık.",
+  "hata": 0,
+  "sure": 2.56,
+  "uygun": true
+ },
+ "084": {
+  "yazi": "Türkiye'deki ayılar, somonu bol bazı akrabalarından küçük.",
+  "duyulan": "Türkiye'deki ayılar somunu bol bazı akrabalarından küçük.",
+  "hata": 1,
+  "sure": 4.2,
+  "uygun": true
+ },
+ "085": {
+  "yazi": "Bir nedeni, somon ve et bulmanın zor olması sayılıyor.",
+  "duyulan": "bir nedeni somon ve et bulmanın zor olması sayılıyor.",
+  "hata": 0,
+  "sure": 3.28,
+  "uygun": true
+ },
+ "086": {
+  "yazi": "Ülkede kaç ayı var?",
+  "duyulan": "Ülkede kaç ayı var?",
+  "hata": 0,
+  "sure": 1.22,
+  "uygun": true
  }
 }
