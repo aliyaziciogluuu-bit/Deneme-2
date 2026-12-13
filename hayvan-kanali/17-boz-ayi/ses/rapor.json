@@ -7,32 +7,36 @@
   "uygun": true
  },
  "001": {
-  "yazi": "Erkekleri ortalama yüz elli ile iki yüz elli kilo geliyor.",
-  "duyulan": "erkekleri ortalama 150 ile 250 kilo geliyor.",
+  "yazi": "Burada erkekler ortalama yüz elli ile iki yüz elli kilo geliyor.",
+  "duyulan": "Burada erkekler ortalama 150 ile 250 kilo geliyor.",
   "hata": 0,
-  "sure": 4.1,
-  "uygun": true
+  "sure": 5.36,
+  "uygun": true,
+  "yama": "sahne_00.wav içine yamandı (5.43 sn)"
  },
  "002": {
-  "yazi": "Bir Türk derlemesi altı yüz kiloya varanlardan söz ediyor, üstelik at kadar hızlı koşabildiğini yazıyor.",
-  "duyulan": "Bir Türk derlemesi 600 kiloya varanlardan söz ediyor. Üstelik at kadar hızlı koşabildiğini yazıyor.",
+  "yazi": "Bir Türk derlemesi bu topraklarda altı yüz kiloya varan erkeklerden söz ediyor, at kadar hızlı koşabildiğini de yazıyor.",
+  "duyulan": "Bir Türk derlemesi bu topraklarda altı yüz kiloya varan erkeklerden söz ediyor. At kadar hızlı koşabildiğini de yazıyor.",
   "hata": 0,
-  "sure": 6.94,
-  "uygun": true
+  "sure": 9.82,
+  "uygun": true,
+  "yama": "sahne_00.wav içine yamandı (9.94 sn)"
  },
  "003": {
-  "yazi": "Eylül iki bin yirmi dörtte Montana'daki Glacier Milli Parkı'nda yürüyüşçü grubu patikada böyle bir ayıyla burun buruna geldi.",
-  "duyulan": "Eylül 2024'te Montana'daki Glacier Milli Parkı'nda yürüyüşçü grubu Patika'da böyle bir ayıyla burun buruna geldi.",
+  "yazi": "Eylül iki bin yirmi dörtte Montana'daki Glacier Milli Parkı'nda yürüyüşçü grubundaki bir adam, patikada böyle bir ayıyı çok yakından şaşırttı. Ayı onu dizinin altından ısırdı.",
+  "duyulan": "Eylül 2024'te, Montana'daki Glacier Milli Parkı'nda yürüyüşçü grubundaki bir adam patikada böyle bir ayıyı çok yakından şaşırttı. Ayı onu dizinin altından ısırdı.",
   "hata": 0,
-  "sure": 7.64,
-  "uygun": true
+  "sure": 14.8,
+  "uygun": true,
+  "yama": "sahne_00.wav içine yamandı (17.77 sn)"
  },
  "004": {
-  "yazi": "O anda herkesin aklından aynı soru geçer: Kaçmalı mısın?",
-  "duyulan": "O anda herkesin aklından aynı soru geçer. Kaçmalı mısın?",
+  "yazi": "O anda çoğumuzun aklından aynı soru geçer: Kaçmalı mısın?",
+  "duyulan": "...o anda çoğumuzun aklından aynı soru geçer. Kaçmalı mısın?",
   "hata": 0,
-  "sure": 4.24,
-  "uygun": true
+  "sure": 5.12,
+  "uygun": true,
+  "yama": "sahne_00.wav içine yamandı (26.08 sn)"
  },
  "005": {
   "yazi": "Bu ayı yalnız Amerika'da yaşamıyor.",
@@ -133,11 +137,12 @@
   "uygun": true
  },
  "019": {
-  "yazi": "Bazı ayılar geceleri beslenmeyi tercih ediyor, arıcılar da bu yüzden elektrikli çit kuruyor.",
-  "duyulan": "Bazı ayılar geceleri beslenmeyi tercih ediyor, arıcılarda bu yüzden elektrikli çit kuruyor.",
+  "yazi": "Bazı ayılar geceleri beslenmeyi tercih ediyor. Bazı arıcılar elektrikli çit de kuruyor.",
+  "duyulan": "Bazı ayılar geceleri beslenmeyi tercih ediyor. Bazı arıcılar elektrikli çit de kuruyor.",
   "hata": 0,
-  "sure": 5.66,
-  "uygun": true
+  "sure": 7.33,
+  "uygun": true,
+  "yama": "sahne_01.wav içine yamandı (57.45 sn)"
  },
  "020": {
   "yazi": "Çite dokunan ayı düşük gerilimle uyarılıyor. Bazıları kovanı ayının ulaşamayacağı yüksekliğe de koyuyor.",
@@ -147,11 +152,12 @@
   "uygun": true
  },
  "021": {
-  "yazi": "Bekçi köpeği ve gürültü de deneniyor ama yetiyor mu? Derleme, karşılaşma ihtimalinin arttığını yazıyor.",
-  "duyulan": "...bekçi köpeği ve gürültü de deneniyor ama yetiyor mu? Derleme, karşılaşma ihtimalinin arttığını yazıyor.",
+  "yazi": "Bekçi köpeği ve gürültü de deneniyor. Yine de derleme, daralan yaşam alanı ve yiyecek isteği yüzünden karşılaşma ihtimalinin arttığını yazıyor.",
+  "duyulan": "Bekçi köpeği ve gürültü de deneniyor. Yine de derleme, daralan yaşam alanı ve yiyecek isteği yüzünden karşılaşma ihtimalinin arttığını yazıyor.",
   "hata": 0,
-  "sure": 7.66,
-  "uygun": true
+  "sure": 11.71,
+  "uygun": true,
+  "yama": "sahne_01.wav içine yamandı (71.70 sn)"
  },
  "022": {
   "yazi": "Arıcılar bazen en verimli yerlere kovan koyamıyor. Kısacası ayı yalnız balı değil, arıcının işini de etkiliyor.",
@@ -252,11 +258,12 @@
   "uygun": true
  },
  "036": {
-  "yazi": "Yüksel ve Ambarlı'nın iki bin yirmi dört çalışmasında Artvin'in Şavşat ilçesinde ayılara konum vericili tasma takıldı.",
-  "duyulan": "Yüksel ve Ambarlı'nın 2024 çalışmasında, Artfi'nin Şavşat ilçesinde ayılara konum vericili tasma takıldı.",
-  "hata": 1,
-  "sure": 8.6,
-  "uygun": true
+  "yazi": "Yüksel ve Ambarlı'nın iki bin yirmi dört çalışması, Artvin'in Şavşat ilçesinde tasmalı ayıların konum verilerini kullandı.",
+  "duyulan": "Yüksel ve Ambarlı'nın 2024 çalışması, Artvin'in Şavşat ilçesinde tasmalı ayıların konum verilerini kullandı.",
+  "hata": 0,
+  "sure": 9.14,
+  "uygun": true,
+  "yama": "sahne_03.wav içine yamandı (6.28 sn)"
  },
  "037": {
   "yazi": "Sonuç şaşırtıcı: ayı gündüz orman örtüsüne saklanıyor, geceleri meyve ve sebze bahçelerine yaklaşıyor.",
@@ -273,11 +280,12 @@
   "uygun": true
  },
  "039": {
-  "yazi": "Ayının bu tercihi insan-ayı çatışmasına yol açabilir, çünkü araştırmacılara göre ayı mevsimlik yerleşimlere ve köylere itiliyor.",
-  "duyulan": "Ayının bu tercihi, insan ayı çatışmasına yol açabilir. Çünkü araştırmacılara göre, ayı mevsimlik yerleşimlere ve köylere itiliyor.",
+  "yazi": "Ayının bu tercihi insan-ayı çatışmasına yol açabilir. Araştırmacılara göre bu tercih, ayının mevsimlik yerleşimlere ve köylere itilmesiyle açıklanabilir.",
+  "duyulan": "Ayının bu tercihi, insan ayı çatışmasına yol açabilir. Araştırmacılara göre bu tercih, ayının mevsimlik yerleşimlere ve köylere itilmesiyle açıklanabilir.",
   "hata": 0,
-  "sure": 9.0,
-  "uygun": true
+  "sure": 12.82,
+  "uygun": true,
+  "yama": "sahne_03.wav içine yamandı (33.69 sn)"
  },
  "040": {
   "yazi": "Çiftçiler tarlalarını nöbetle, dikenli telle ve gürültüyle korumaya çalışıyor.",
@@ -357,18 +365,20 @@
   "uygun": true
  },
  "051": {
-  "yazi": "Kuzeydoğu'daki ana nüfus için iki binden fazla birey deniyor, yani ülke tahmininin yarısından fazlası. Kesin sayıyı kimse bilmiyor.",
-  "duyulan": "Kuzeyduğu'daki ana nüfus için 2.000'den fazla birey deniyor. Yani ülke tahmininin yarısından fazlası. Kesin sayıyı kimse bilmiyor.",
-  "hata": 1,
-  "sure": 9.3,
-  "uygun": true
+  "yazi": "Kuzeydoğu'daki ana nüfus için iki binden fazla birey deniyor, bu da ülke tahmininin kabaca yarısı. Kesin sayıyı kimse bilmiyor.",
+  "duyulan": "Kuzeydoğu'daki ana nüfus için 2.000'den fazla birey deniyor. Bu da ülke tahmininin kabaca yarısı. Kesin sayıyı kimse bilmiyor.",
+  "hata": 0,
+  "sure": 10.58,
+  "uygun": true,
+  "yama": "sahne_04.wav içine yamandı (15.51 sn)"
  },
  "052": {
   "yazi": "Ana nüfusun yuvası Büyük Kaçkar Dağları. Güneybatı Asya'nın en büyük bozulmamış ayı nüfusu orada yaşıyor.",
-  "duyulan": "Ana nüfusunun yuvası Büyük Kaçkardağları. Güneybatı Asya'nın en büyük bozulmamış ayı nüfusu orada yaşıyor.",
-  "hata": 3,
-  "sure": 7.82,
-  "uygun": false
+  "duyulan": "Ana nüfusun yuvası Büyük Kaçkardağları. Güneybatı Asya'nın en büyük, bozulmamış ayı nüfusu orada yaşıyor.",
+  "hata": 0,
+  "sure": 9.11,
+  "uygun": true,
+  "yama": "sahne_04.wav içine yamandı (25.27 sn)"
  },
  "053": {
   "yazi": "Artvin'de bir vadideki örneklemeden yüz kilometrekareye yirmi ayı, yani beş kilometrekareye bir ayı düşebileceği çıkıyor.",
@@ -379,17 +389,19 @@
  },
  "054": {
   "yazi": "Artvin'de ayı yoğunluğu dünyanın en yüksekleri arasında olabilir, bu nüfus da gelecekte genetik yedek olabilir.",
-  "duyulan": "Artvin'de ayı yoğunluğu dünyanın en yükseklere arasında olabilir. Bu nüfusta gelecekte genetik yedek olabilir.",
-  "hata": 3,
-  "sure": 7.66,
-  "uygun": false
+  "duyulan": "Artvin'de ayı yoğunluğu dünyanın en yüksekleri arasında olabilir. Bu nüfus da gelecekte genetik yedek olabilir.",
+  "hata": 0,
+  "sure": 9.88,
+  "uygun": true,
+  "yama": "sahne_04.wav içine yamandı (42.84 sn)"
  },
  "055": {
-  "yazi": "Ambarlı ve arkadaşları iki bin on sekizde ayıların kaşındığı ağaçlardan kıl topladı.",
-  "duyulan": "Ambarli ve arkadaşları 2018'de ayıların kaşındığı ağaçlardan kıl topladı.",
-  "hata": 1,
-  "sure": 4.76,
-  "uygun": true
+  "yazi": "Ambarlı ve arkadaşlarının iki bin on sekizde yayımlanan çalışması, ayıların kaşındığı ağaçlardan toplanan kılları inceledi.",
+  "duyulan": "Ambarlı ve arkadaşlarının 2018'de yayımlanan çalışması, ayıların kaşındığı ağaçlardan toplanan kılları inceledi.",
+  "hata": 0,
+  "sure": 8.81,
+  "uygun": true,
+  "yama": "sahne_04.wav içine yamandı (51.42 sn)"
  },
  "056": {
   "yazi": "Genetik sonuçlar ayıların yaşam alanı parçaları arasında gezdiğini gösterdi. Yol ve baraj yapımı bu geçitleri tehdit ediyor.",
@@ -434,11 +446,12 @@
   "uygun": true
  },
  "062": {
-  "yazi": "Tarım alanları da genişledi, sonuç olarak ayı insana daha yakın yaşıyor.",
-  "duyulan": "...tarım alanları da genişledi. Sonuç olarak ayı insana daha yakın yaşıyor.",
+  "yazi": "Derlemeye göre tarım alanlarının genişlemesi de ayıyı insana yaklaştıran nedenlerden biri.",
+  "duyulan": "Derlemeye göre tarım alanlarının genişlemesi de ayıyı insana yaklaştıran nedenlerden biri.",
   "hata": 0,
-  "sure": 5.3,
-  "uygun": true
+  "sure": 6.99,
+  "uygun": true,
+  "yama": "sahne_05.wav içine yamandı (21.55 sn)"
  },
  "063": {
   "yazi": "İnsan yemeği ayıyı doğal besinden uzaklaştırabiliyor. Ayılar insanı yemekle eşleştirip doğal korkusunu yitirebiliyor.",
@@ -624,10 +637,11 @@
  },
  "089": {
   "yazi": "Yıllarca şelalenin en baskın ayısı olan bir erkek bir yaz zayıf göründü. Eskiden ondan kaçanlar artık onu umursamadı.",
-  "duyulan": "Yıllarca Şelale'nin en baskın ayısı olan bir erkek biraz zayıf göründü. Eskiden ondan kaçanlar artık onu umursamadı.",
-  "hata": 2,
-  "sure": 8.88,
-  "uygun": false
+  "duyulan": "Yıllarca Şelale'nin en baskın ayısı olan bir erkek, bir yaz zayıf göründü. Eskiden ondan kaçanlar artık onu umursamadı.",
+  "hata": 0,
+  "sure": 11.68,
+  "uygun": true,
+  "yama": "sahne_07.wav içine yamandı (79.13 sn)"
  },
  "090": {
   "yazi": "Kavga başlamadan önce ne oluyor? Ayılar kavgadan kaçınmak için beden dili ve sesle anlaşıyor.",
@@ -750,10 +764,11 @@
  },
  "107": {
   "yazi": "Kadın hafif yaralandı, sonradan tıbbi yardımı reddetti. Park biyoloğuna göre bu, büyük olasılıkla yavrusunu koruyan bir annenin tepkisiydi.",
-  "duyulan": "Kadın hafif yaralandı, sonradan tıbbi yardımı reddetti. Park biyolu ona göre, bu büyük olasılıkla yavrusunu koruyan bir annenin tepkisiydi.",
-  "hata": 2,
-  "sure": 8.9,
-  "uygun": false
+  "duyulan": "Kadın hafif yaralandı. Sonradan tıbbi yardımı reddetti. Park biyoloğuna göre bu büyük olasılıkla yavrusunu koruyan bir annenin tepkisiydi.",
+  "hata": 0,
+  "sure": 11.74,
+  "uygun": true,
+  "yama": "sahne_08.wav içine yamandı (54.72 sn)"
  },
  "108": {
   "yazi": "Park, doğal koruma davranışı gösteren ayıya işlem yapmadı. O yıl Yellowstone'da bildirilen ilk ayı yaralanması buydu.",
@@ -791,11 +806,12 @@
   "uygun": true
  },
  "113": {
-  "yazi": "Yemeği bırakıp uzaklaştılar, ayılar yemeği yedi. Aynı gün nehrin dirseğinde iki balıkçı yavrulu bir dişi ayı gördü.",
-  "duyulan": "Yemeyi bırakıp uzaklaştılar, ayılar yemeği yedi. Aynı gün nehrin dirseğinde iki balıkçı, yavrulu bir dişi ayı gördü.",
-  "hata": 1,
-  "sure": 7.66,
-  "uygun": true
+  "yazi": "Yemeği bırakıp uzaklaştılar, ayılar yemeği yedi. Aynı gün nehrin dirseğinde balık tutan iki kişi, yavrulu bir dişi ayı gördü.",
+  "duyulan": "Yemeği bırakıp uzaklaştılar. Ayılar yemeği yedi. Aynı gün, nehrin dirseğinde balık tutan iki kişi yavrulu bir dişi ayı gördü.",
+  "hata": 0,
+  "sure": 11.16,
+  "uygun": true,
+  "yama": "sahne_08.wav içine yamandı (98.96 sn)"
  },
  "114": {
   "yazi": "Karşı kıyıya geçtiler, ayılar da nehri geçti. Dik bir yamaca tırmandılar, biri zorlanıp arkadaşından yardım aldı.",
@@ -980,11 +996,12 @@
   "uygun": true
  },
  "140": {
-  "yazi": "Montana'daki gruptakiler ayıyı ayı spreyiyle uzaklaştırdı ve bir yürüyüşçü yaralandı.",
-  "duyulan": "Montana'daki gruptakiler, ayıyı ayı sprayiyle uzaklaştırdı ve bir yürüyüşçü yaralandı.",
-  "hata": 1,
-  "sure": 6.32,
-  "uygun": true
+  "yazi": "Montana'daki gruptakiler ayıyı ayı spreyiyle uzaklaştırdı, sonra yaralı arkadaşlarının kanamasını durdurdular.",
+  "duyulan": "Montana'daki gruptakiler, ayıyı ayı spreyiyle uzaklaştırdı. Sonra yaralı arkadaşlarının kanamasını durdurdular.",
+  "hata": 0,
+  "sure": 8.37,
+  "uygun": true,
+  "yama": "sahne_09.wav içine yamandı (0.00 sn)"
  },
  "141": {
   "yazi": "Park biyoloğuna göre grup hazırlıklı ve soğukkanlıydı. Bildiri, grubun kaçıp kaçmadığını yazmıyor.",
@@ -1036,11 +1053,12 @@
   "uygun": true
  },
  "148": {
-  "yazi": "Köye inen ayı için üç yolun ortak noktası yiyecek.",
-  "duyulan": "Köye inen ayı için üç yolun ortak noktası yiyecek.",
+  "yazi": "Üç yolda da köye inen ayıyı çoğunlukla yiyecek çekiyor.",
+  "duyulan": "Üç yolda da köye inen ayıyı çoğunlukla yiyecek çekiyor.",
   "hata": 0,
-  "sure": 3.34,
-  "uygun": true
+  "sure": 4.72,
+  "uygun": true,
+  "yama": "sahne_09.wav içine yamandı (61.10 sn)"
  },
  "149": {
   "yazi": "Senin oralarda ayıya ne derler?",
