@@ -169,7 +169,7 @@ def kapak_denetle(d, klasor, sen):
         ozet[h] = f.name
     kapak = sen.get("kapak") or {}
     for alt in sen.get("kapak_alternatifler", []):
-        if alt.get("buyuk") == kapak.get("buyuk") and alt.get("kucuk") == kapak.get("kucuk"):
+        if alt.get("buyuk") == kapak.get("buyuk") and alt.get("kucuk") == kapak.get("kucuk") and alt.get("gorsel") == kapak.get("gorsel"):  # 13 Ara: aynı yazı + farklı görsel = gerçek A/B (kangal A3 vs yüz yüze)
             d.hata.append("kapak: kapak_alternatifler içinde ana kapağın aynısı var")
     baslik = sen.get("baslik", "")
     if "(" in baslik and kapak.get("kucuk"):

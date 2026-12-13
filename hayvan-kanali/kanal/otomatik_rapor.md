@@ -1,7 +1,7 @@
-# Otomatik bekçi raporu – 12.12.2026 12:52
+# Otomatik bekçi raporu – 13.12.2026 06:48
 
-Boş disk: 4.0 GB
+Boş disk: 2.1 GB (HATA: en az 7 GB)
 
 ### 16-kangal-kurt
-- Temiz.
+- YAPILACAK: uzun: video, kaynaklarından eski (12.12 12:41) → yeniden üretilmeli
 

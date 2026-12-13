@@ -547,268 +547,268 @@
  },
  "078": {
   "yazi": "Düşün: gece yarısı, köyün kıyısında bir meyve bahçesi.",
-  "duyulan": "Düşün, gece yarısı, köyün kıyısında bir meyve bahçesi.",
+  "duyulan": "Düşün! Gece yarısı köyün kıyısında bir meyve bahçesi.",
   "hata": 0,
-  "sure": 4.42,
+  "sure": 4.54,
   "uygun": true
  },
  "079": {
   "yazi": "Artvin'in Şavşat ilçesinde ayılara konum vericili tasma takıldı.",
-  "duyulan": "Artvin'in Şavşat ilçesinde ayılara konum vericili tasmada kaldı.",
-  "hata": 2,
-  "sure": 4.04,
-  "uygun": false
+  "duyulan": "Artvin'in Şavşat ilçesinde ayılara konum vericili tasma takıldı.",
+  "hata": 0,
+  "sure": 4.1,
+  "uygun": true
  },
  "080": {
   "yazi": "Veriler iki bin yirmi bir ile iki bin yirmi üç arasında toplandı.",
   "duyulan": "Veriler 2021 ile 2023 arasında toplandı.",
   "hata": 0,
-  "sure": 3.8,
+  "sure": 3.44,
   "uygun": true
  },
  "081": {
   "yazi": "Sonuç şaşırtıcı: ayı gündüz orman örtüsüne saklanıyor.",
-  "duyulan": "Sonuç şaşırtıcı, ayı gündüz orman örtüsüne saklanıyor.",
+  "duyulan": "Sonuç şaşırtıcı. Ayı gündüz orman örtüsüne saklanıyor.",
   "hata": 0,
-  "sure": 4.59,
+  "sure": 3.92,
   "uygun": true
  },
  "082": {
   "yazi": "Geceleri meyve-sebze bahçelerine yaklaşıyor.",
-  "duyulan": "Geceleri meyve sebze bahçelerine yaklaşıyor.",
+  "duyulan": "geceleri meyve sebze bahçelerine yaklaşıyor.",
   "hata": 0,
-  "sure": 2.54,
+  "sure": 2.58,
   "uygun": true
  },
  "083": {
   "yazi": "Ayı gündüz ormanda, gece köyün kıyısında.",
   "duyulan": "Ayı gündüz ormanda, gece köyün kıyısında.",
   "hata": 0,
-  "sure": 3.64,
+  "sure": 3.16,
   "uygun": true
  },
  "084": {
   "yazi": "Araştırmacılar bunun nedenini beslenme olarak düşünüyor.",
   "duyulan": "Araştırmacılar bunun nedenini beslenme olarak düşünüyor.",
   "hata": 0,
-  "sure": 3.06,
+  "sure": 3.15,
   "uygun": true
  },
  "085": {
   "yazi": "Çalışmada meyve bahçeleri ve meralar, ayının en çok bulunduğu yerler arasında.",
-  "duyulan": "çalışmada meyve bahçeleri ve meralar ayının en çok bulunduğu yerler arasında.",
+  "duyulan": "Çalışmada meyve bahçeleri ve meralar ayının en çok bulunduğu yerler arasında.",
   "hata": 0,
-  "sure": 5.12,
+  "sure": 4.98,
   "uygun": true
  },
  "086": {
   "yazi": "Üçüncü sınıf, çoğu ormanla kaplı dağınık kırsal yapı.",
   "duyulan": "Üçüncü sınıf çoğu ormanla kaplı dağınık kırsal yapı.",
   "hata": 0,
-  "sure": 3.84,
+  "sure": 4.13,
   "uygun": true
  },
  "087": {
   "yazi": "Çalışma, bu tercihin insan-ayı çatışmasına yol açabileceğini söylüyor.",
-  "duyulan": "Çalışma bu tercihin insan-ayı çatışmasına yol açabileceğini söylüyor.",
+  "duyulan": "çalışma bu tercihin insan ayı çatışmasına yol açabileceğini söylüyor.",
   "hata": 0,
-  "sure": 4.1,
+  "sure": 4.04,
   "uygun": true
  },
  "088": {
   "yazi": "Araştırmacılar bunu, ayının mezralara ve yerleşim yerlerine itilmesiyle açıklıyor.",
   "duyulan": "Araştırmacılar bunu ayının mezralara ve yerleşim yerlerine itilmesiyle açıklıyor.",
   "hata": 0,
-  "sure": 5.06,
+  "sure": 5.04,
   "uygun": true
  },
  "089": {
   "yazi": "Çiftçiler tarlalarını nöbetle, dikenli telle ve gürültüyle korumaya çalışıyor.",
-  "duyulan": "Çiftçiler tarlalarını nöbetle, dikenli telle ve gürültüyle korumaya çalışıyor.",
+  "duyulan": "çiftçiler tarlalarını nöbetle, dikenli telle ve gürültüyle korumaya çalışıyor.",
   "hata": 0,
-  "sure": 5.42,
+  "sure": 5.04,
   "uygun": true
  },
  "090": {
   "yazi": "Çalışma ayı için en uygun yüksekliği bin ile iki bin metre buldu.",
-  "duyulan": "çalışma ayı için en uygun yüksekliği 1000 ile 2000 metre buldu.",
+  "duyulan": "Çalışma ayı için en uygun yüksekliği 1000 ile 2000 metre buldu.",
   "hata": 0,
-  "sure": 4.48,
+  "sure": 4.52,
   "uygun": true
  },
  "091": {
   "yazi": "Ayının asıl evi hâlâ ibreli ve yapraklı ormanlar.",
   "duyulan": "Ayının asıl evi hâlâ ibreli ve yapraklı ormanlar.",
   "hata": 0,
-  "sure": 3.96,
+  "sure": 4.3,
   "uygun": true
  },
  "092": {
   "yazi": "Sonuç, ayıların insandan tamamen kopuk yaşamadığını gösteriyor.",
-  "duyulan": "Sonuç, ayıların insandan tamamen kopuk yaşamadığını gösteriyor.",
+  "duyulan": "sonuç ayıların insandan tamamen kopuk yaşamadığını gösteriyor.",
   "hata": 0,
-  "sure": 4.08,
+  "sure": 4.1,
   "uygun": true
  },
  "093": {
   "yazi": "Şavşat'ın nüfusu yazın yaylacılarla ve gurbetçilerle belirgin artıyor.",
-  "duyulan": "Şafşad'ın nüfusu yazın yaylacılarla ve gurbetçilerle belirgin artıyor.",
-  "hata": 1,
-  "sure": 4.24,
+  "duyulan": "Şavşat'ın nüfusu yazın yaylacılarla ve gurbetçilerle belirgin artıyor.",
+  "hata": 0,
+  "sure": 4.48,
   "uygun": true
  },
  "094": {
   "yazi": "Peki ayı bahçede ne arıyor?",
   "duyulan": "Peki, ayı bahçede ne arıyor?",
   "hata": 0,
-  "sure": 2.14,
+  "sure": 1.82,
   "uygun": true
  },
  "095": {
   "yazi": "Kuzeydoğu Türkiye'de ayının besini başta meyve ve tohum.",
   "duyulan": "Kuzeydoğu Türkiye'de ayının besini başta meyve ve tohum.",
   "hata": 0,
-  "sure": 3.8,
+  "sure": 3.82,
   "uygun": true
  },
  "096": {
   "yazi": "Sonbaharda gürgen, meşe ve kayın tohumlarıyla besleniyor.",
-  "duyulan": "sonbaharda gürgen, meşe ve kayın tohumlarıyla besleniyor.",
+  "duyulan": "Sonbaharda gürgen, meşe ve kayın tohumları ile besleniyor.",
   "hata": 0,
-  "sure": 4.08,
+  "sure": 4.02,
   "uygun": true
  },
  "097": {
   "yazi": "Amerika'da bir parkta boz ayılar günde yaklaşık on dört kiloya kadar yiyor.",
   "duyulan": "Amerika'da bir parkta boz ayılar günde yaklaşık 14 kiloya kadar yiyor.",
   "hata": 0,
-  "sure": 4.34,
+  "sure": 4.54,
   "uygun": true
  },
  "098": {
   "yazi": "Boz ayı kamburlu omuzu, çukur yüzü ve uzun pençeleriyle tanınıyor.",
-  "duyulan": "Bozayı, kamburlu omuzu, çukur yüzü ve uzun pençeleri ile tanınıyor.",
+  "duyulan": "Bozayı, kamburlu omuzu, çukur yüzü ve uzun pençeleriyle tanınıyor.",
   "hata": 0,
-  "sure": 4.74,
+  "sure": 5.09,
   "uygun": true
  },
  "099": {
   "yazi": "Uzun ve güçlü pençeleriyle yiyecek kazıyor, meyve topluyor.",
   "duyulan": "Uzun ve güçlü pençeleriyle yiyecek kazıyor, meyve topluyor.",
   "hata": 0,
-  "sure": 3.66,
+  "sure": 3.88,
   "uygun": true
  },
  "100": {
   "yazi": "Renkleri siyahtan sarıya kadar değişebiliyor.",
   "duyulan": "renkleri siyahtan sarıya kadar değişebiliyor.",
   "hata": 0,
-  "sure": 2.4,
+  "sure": 2.6,
   "uygun": true
  },
  "101": {
   "yazi": "Rehber boz ayıyı karışık beslenen bir hayvan olarak anlatıyor.",
-  "duyulan": "rehber bozayı yıkarışık beslenen bir hayvan olarak anlatıyor.",
+  "duyulan": "rehber Boz ayıyı karışık beslenen bir hayvan olarak anlatıyor.",
   "hata": 0,
-  "sure": 3.38,
+  "sure": 3.4,
   "uygun": true
  },
  "102": {
   "yazi": "Rehbere göre ayılar baharda çayırlarda ot ve kök kazıyor.",
-  "duyulan": "Rehbere göre ayılar baharda, çayırlarda ot ve kök kazıyor.",
+  "duyulan": "Rehbere göre ayılar baharda çayırlarda ot ve kök kazıyor.",
   "hata": 0,
-  "sure": 3.84,
+  "sure": 4.37,
   "uygun": true
  },
  "103": {
   "yazi": "Böcek ve leş de yiyor.",
-  "duyulan": "Böcek ve leş deyiyor.",
-  "hata": 0,
-  "sure": 1.32,
-  "uygun": true
+  "duyulan": "Böcek ve leş değiyor.",
+  "hata": 2,
+  "sure": 1.64,
+  "uygun": false
  },
  "104": {
   "yazi": "Hem otçul hem etçil olması, onu farklı yaşam alanlarına uydurmuş.",
   "duyulan": "hem otçul hem etçil olması onu farklı yaşam alanlarına uydurmuş.",
   "hata": 0,
-  "sure": 4.38,
+  "sure": 4.18,
   "uygun": true
  },
  "105": {
-  "yazi": "Rehber boz ayıyı zeki, meraklı ve yiyecek bulmakta usta diye anlatıyor.",
-  "duyulan": "rehber bozayı zeki, meraklı ve yiyecek bulmakta usta diye anlatıyor.",
-  "hata": 2,
-  "sure": 4.86,
-  "uygun": false
+  "yazi": "Rehbere göre boz ayı zeki, meraklı ve yiyecek bulmakta usta.",
+  "duyulan": "Rehbere göre Bozayı zeki, meraklı ve yiyecek bulmakta usta.",
+  "hata": 0,
+  "sure": 4.46,
+  "uygun": true
  },
  "106": {
   "yazi": "Mısır tarlası ne olacak?",
-  "duyulan": "Mısır Tarlası'nı olacak.",
-  "hata": 2,
-  "sure": 1.18,
-  "uygun": false
+  "duyulan": "Mısır Tarlası ne olacak?",
+  "hata": 0,
+  "sure": 1.61,
+  "uygun": true
  },
  "107": {
   "yazi": "Bir başka kaynağa göre boz ayılar insanın ektiği mısırı da yiyor.",
-  "duyulan": "Bir başka kaynağa göre boz ayılar insanın ektiği mısır da yiyor.",
-  "hata": 1,
-  "sure": 3.54,
+  "duyulan": "Bir başka kaynağa göre boz ayılar insanın ektiği mısırı da yiyor.",
+  "hata": 0,
+  "sure": 3.65,
   "uygun": true
  },
  "108": {
   "yazi": "Buğday ve karpuz da aynı listede.",
-  "duyulan": "Buğday ve Karpuz da aynı listede.",
+  "duyulan": "Buğday ve karpuz da aynı listede.",
   "hata": 0,
-  "sure": 2.5,
+  "sure": 2.28,
   "uygun": true
  },
  "109": {
   "yazi": "Türkiye'de ayının mısırdaki payını ölçen bir çalışma bulamadık.",
   "duyulan": "Türkiye'de ayının Mısır'daki payını ölçen bir çalışma bulamadık.",
   "hata": 0,
-  "sure": 4.44,
+  "sure": 4.92,
   "uygun": true
  },
  "110": {
   "yazi": "Rehber, ayıların en çok şafakta, akşam ve gece hareketli olduğunu yazıyor.",
-  "duyulan": "Rehber, ayıların en çok şafakta akşam ve gece hareketli olduğunu yazıyor.",
+  "duyulan": "Rehber ayıların en çok şafakta akşam ve gece hareketli olduğunu yazıyor.",
   "hata": 0,
-  "sure": 5.7,
+  "sure": 5.66,
   "uygun": true
  },
  "111": {
   "yazi": "İnsana yakın yaşayanlar daha çok geceleri hareket ediyor, deniyor.",
-  "duyulan": "insana yakın yaşayanlar daha çok geceleri hareket ediyor deniyor.",
+  "duyulan": "İnsana yakın yaşayanlar daha çok geceleri hareket ediyor, deniyor.",
   "hata": 0,
-  "sure": 4.42,
+  "sure": 4.56,
   "uygun": true
  },
  "112": {
   "yazi": "Türkiye'deki ayılar, somonu bol bazı akrabalarından küçük.",
   "duyulan": "Türkiye'deki ayılar, somonu bol bazı akrabalarından küçük.",
   "hata": 0,
-  "sure": 4.46,
+  "sure": 4.56,
   "uygun": true
  },
  "113": {
   "yazi": "Derlemeye göre bunun bir nedeni, somon ve et bulmanın zor olması.",
   "duyulan": "Derlemeye göre bunun bir nedeni somon ve et bulmanın zor olması.",
   "hata": 0,
-  "sure": 4.58,
+  "sure": 4.94,
   "uygun": true
  },
  "114": {
   "yazi": "Dişiler erkeklerden yüzde sekiz ile on kadar küçük.",
-  "duyulan": "dişiler erkeklerden %8 ile 10 kadar küçük.",
+  "duyulan": "dişiler erkeklerden %8 ile %10 kadar küçük.",
   "hata": 0,
-  "sure": 3.96,
+  "sure": 4.22,
   "uygun": true
  },
  "115": {
   "yazi": "Peki ülkede kaç ayı var?",
   "duyulan": "Peki ülkede kaç ayı var?",
   "hata": 0,
-  "sure": 2.36,
+  "sure": 2.5,
   "uygun": true
  },
  "116": {
