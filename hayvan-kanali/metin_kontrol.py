@@ -67,7 +67,8 @@ def cumle_denetle(yer, c, onceki):
 SOZLU_KAYNAK = re.compile(r"(derleme|makale|araştırma|çalışma|kaynak|rapor|araştırmacı|bilim insan|uzman)\w*\s+göre"
                           r"|\bbir (türk |başka )?(derleme|makale|araştırma|çalışma)(si|sı)?\b"
                           r"|(makale|derleme|bildiri)(si)?\s+(bunu|şunu|bulmuş|yazıyor|yazmıyor)"
-                          r"|(kaynak|çalışma)\w*\s+bulamadık", re.I)
+                          r"|(kaynak|çalışma)\w*\s+bulamadık"
+                          r"|(rehber|servis|biyolog|görevli|uzman)[\w']*\s+göre|garanti etmiyor|şube müdürlüğü", re.I)  # 23:55 madde 16
 
 
 def uzun_video(klasor, sen):
