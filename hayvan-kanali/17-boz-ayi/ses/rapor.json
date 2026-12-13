@@ -852,5 +852,159 @@
   "hata": 0,
   "sure": 5.16,
   "uygun": true
+ },
+ "122": {
+  "yazi": "Peki köye inen ayı kışın nereye kayboluyor?",
+  "duyulan": "Peki köye inen ayı kışın nereye kayboluyor?",
+  "hata": 0,
+  "sure": 3.18,
+  "uygun": true
+ },
+ "123": {
+  "yazi": "Düşün: karlı yamaçta bir kaya yarığı, içeride bir ayı nefes alıyor.",
+  "duyulan": "Düşün, karlı yamaçta bir kaya yarığı, içeride bir ayı nefes alıyor.",
+  "hata": 0,
+  "sure": 5.58,
+  "uygun": true
+ },
+ "124": {
+  "yazi": "Kış uykusu genellikle aralıkta başlıyor.",
+  "duyulan": "Kış uykusu genellikle Aralık'ta başlıyor.",
+  "hata": 0,
+  "sure": 2.48,
+  "uygun": true
+ },
+ "125": {
+  "yazi": "Nisan sonuna kadar sürebiliyor.",
+  "duyulan": "Nisan sonuna kadar sürebiliyor.",
+  "hata": 0,
+  "sure": 1.86,
+  "uygun": true
+ },
+ "126": {
+  "yazi": "Bu, tam bir uyku değil.",
+  "duyulan": "Bu, tam bir uyku değil.",
+  "hata": 0,
+  "sure": 1.42,
+  "uygun": true
+ },
+ "127": {
+  "yazi": "Ayı vücuttaki yağı yakarak yaşıyor.",
+  "duyulan": "Ayı vücuttaki yağı yakarak yaşıyor.",
+  "hata": 0,
+  "sure": 2.88,
+  "uygun": true
+ },
+ "128": {
+  "yazi": "Bazen kışın ortasında uyanabiliyor.",
+  "duyulan": "bazen kışın ortasında uyanabiliyor.",
+  "hata": 0,
+  "sure": 1.98,
+  "uygun": true
+ },
+ "129": {
+  "yazi": "Yavru ne zaman doğuyor?",
+  "duyulan": "Yavru ne zaman doğuyor?",
+  "hata": 0,
+  "sure": 1.24,
+  "uygun": true
+ },
+ "130": {
+  "yazi": "Dişi ayı yavruyu kış uykusunun ortasında doğuruyor.",
+  "duyulan": "Dişi ayı, yavruyu kış uykusunun ortasında doğuruyor.",
+  "hata": 0,
+  "sure": 3.78,
+  "uygun": true
+ },
+ "131": {
+  "yazi": "Döllenmiş yumurta aylarca rahme tutunmuyor.",
+  "duyulan": "Döllenmiş yumurta aylarca rahme tutunmuyor.",
+  "hata": 0,
+  "sure": 3.69,
+  "uygun": true
+ },
+ "132": {
+  "yazi": "Anne yeterince kilo almadıysa embriyo tutunmayabilir.",
+  "duyulan": "Anne yeterince kilo almadıysa embriyo tutunmayabilir.",
+  "hata": 0,
+  "sure": 3.6,
+  "uygun": true
+ },
+ "133": {
+  "yazi": "Sonbahardaki yemek, bir sonraki yavrunun kaderini belirleyebiliyor.",
+  "duyulan": "sonbahardaki yemek bir sonraki yavrunun kaderini belirleyebiliyor.",
+  "hata": 0,
+  "sure": 4.18,
+  "uygun": true
+ },
+ "134": {
+  "yazi": "Yavru minicik ve tüysüz doğuyor.",
+  "duyulan": "Yavru minicik ve tüysüz doğuyor.",
+  "hata": 0,
+  "sure": 2.53,
+  "uygun": true
+ },
+ "135": {
+  "yazi": "Kimi zaman birkaç yüz gramdan bile hafif.",
+  "duyulan": "kimi zaman birkaç yüz gramdan bile hafif.",
+  "hata": 0,
+  "sure": 2.96,
+  "uygun": true
+ },
+ "136": {
+  "yazi": "Dişi genellikle bir ya da iki yavru doğuruyor.",
+  "duyulan": "dişi genellikle bir ya da iki yavru doğuruyor.",
+  "hata": 0,
+  "sure": 3.22,
+  "uygun": true
+ },
+ "137": {
+  "yazi": "Yavrular baharda yuvadan anneyle çıkıyor.",
+  "duyulan": "Yavrular baharda yuvadan anne ile çıkıyor.",
+  "hata": 0,
+  "sure": 2.78,
+  "uygun": true
+ },
+ "138": {
+  "yazi": "Dişi, yavrusunu yaklaşık iki yıl yanında tutuyor.",
+  "duyulan": "dişi yavrusunu yaklaşık 2 yıl yanında tutuyor.",
+  "hata": 0,
+  "sure": 3.1,
+  "uygun": true
+ },
+ "139": {
+  "yazi": "Erkek ayı yavrulara tehdit olabiliyor.",
+  "duyulan": "Erkek ayı yavrulara tehdit olabiliyor.",
+  "hata": 0,
+  "sure": 2.12,
+  "uygun": true
+ },
+ "140": {
+  "yazi": "Yavrulu anneyle karşılaşırsan ne olur?",
+  "duyulan": "Yavrulu anne ile karşılaşırsan ne olur?",
+  "hata": 0,
+  "sure": 2.24,
+  "uygun": true
+ },
+ "141": {
+  "yazi": "Anneyle yavrunun arasına girilmemesi özellikle vurgulanıyor.",
+  "duyulan": "Anne ile yavrunun arasına girilmemesi özellikle vurgulanıyor.",
+  "hata": 0,
+  "sure": 4.08,
+  "uygun": true
+ },
+ "142": {
+  "yazi": "Yavru tek başına görünse bile anne yakında olabilir.",
+  "duyulan": "Yavru tek başına görünse bile anne yakında olabilir.",
+  "hata": 0,
+  "sure": 3.08,
+  "uygun": true
+ },
+ "143": {
+  "yazi": "Rehbere göre anne seni yavrusuna tehdit sayarsa saldırı ihtimali çok artıyor. Peki iki iri ayı karşılaşınca ne oluyor?",
+  "duyulan": "Rehber'e göre anne seni yavrusuna tehdit sayarsa saldırı ihtimali çok artıyor. Peki iki iri ayı karşılaşınca ne oluyor?",
+  "hata": 0,
+  "sure": 8.49,
+  "uygun": true
  }
 }

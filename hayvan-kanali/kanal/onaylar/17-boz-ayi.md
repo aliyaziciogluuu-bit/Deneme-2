@@ -109,3 +109,5 @@
 - 13.12.2026 13:15 · Kanal sahibi: "Kapak güzel ama yazıda aynı metot olsun". Rakibin 25 kapağı indirildi, ölçüldü (gölgesiz düz kırmızı/beyaz, ortalı 1–2 satır, büyük harf ≈%12–15, özne kelimesi beyaz, ince ok). kapak_fb.py yazıldı; kapak_F.jpg = beyaz SAKIN + kırmızı KAÇMA! + ince ok.
 
 - 13.12.2026 13:39 · Görüntü ajanı VII–VIII için 114/114 parça getirdi (6 kavga, 2si gerçek şelale kavgası; kan yok). 76 parça lisansı şüpheli (BSCH 30, LCCOAST 40, GTSH 6: jenerikte dış katkı). Kanal sahibi kararı: "Kullan". Açıklamaya film katkı kredileri eklendi; şikâyet gelirse sahne kısaltılır. cekimler.json v3 kuruldu (278 cümle, ub_/uy_ kartları).
+
+- 13.12.2026 13:52 · 70 yeni parçada sinema bandı bulundu, 16:9a kırpıldı; kartlar yeniden basılıyor.
