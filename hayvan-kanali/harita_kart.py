@@ -115,7 +115,7 @@ def kare(cfg, ul, ey, kutu, t):
         for ad, halkalar in ey:
             for r in halkalar:
                 if len(r) > 2 and ic(r):
-                    d.line([P(*p) for p in r] + [P(*r[0])], fill=(80, 94, 118), width=1 * S)
+                    d.line([P(*p) for p in r] + [P(*r[0])], fill=(128, 142, 168), width=2 * S)
         for ad, halkalar in ey:
             if ad in ve:
                 for r in halkalar:

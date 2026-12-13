@@ -1091,11 +1091,12 @@
   "uygun": true
  },
  "152": {
-  "yazi": "Sıradaki komşu: bahçendeki yılan zehirli mi, uzaktan nasıl anlarsın? Komşunu tanı.",
-  "duyulan": "Sıradaki komşu, bahçendeki yılan zehirli mi, uzaktan nasıl anlarsın? Komşun utanı.",
+  "yazi": "Sıradaki komşu: bahçendeki yılan zehirli mi, uzaktan nasıl anlarsın? Ondan sonrakini sen seç: kurt mu, yaban domuzu mu, çoban köpeği mi? Yorumlara yaz.",
+  "duyulan": "Sıradaki komşu, bahçendeki yılan zehirli mi? Uzaktan nasıl anlarsın? Ondan sonrakini sen seç. Kurt mu, yaban domuzu mu, çoban köpeği mi? Yorumlara yaz.",
   "hata": 0,
-  "sure": 5.6,
-  "uygun": true
+  "sure": 13.45,
+  "uygun": true,
+  "yama": "sahne_09.wav içine yamandı (81.09 sn)"
  },
  "153": {
   "yazi": "Bir sonraki videoyu kaçırmamak için abone ol.",

@@ -273,6 +273,8 @@ def gercek_kunye(klasor: pathlib.Path):
                     kullanilan.update(x for x in (c.get("gorsel"), c.get("klip")) if x)
                     for a in c.get("gorseller", []):  # 12 Ara: alt çekimdeki fotoğraflar da atıf ister (kangal: p8, p19 atıfsız kaldı)
                         kullanilan.update(x for x in ((a,) if isinstance(a, str) else (a.get("gorsel"), a.get("klip"))) if x)
+                        if isinstance(a, dict):  # 13 Ara: birleşik kartın (oylama kartı) içindeki gerçek fotoğraflar da atıf ister
+                            kullanilan.update(a.get("icindeki", []))
                 sj = klasor / "senaryo.json"  # küçük resimde kullanılan gerçek fotoğrafların da atfı yazılır
                 if sj.exists():
                     s = json.loads(sj.read_text(encoding="utf-8"))
