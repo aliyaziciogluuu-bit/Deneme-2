@@ -291,3 +291,90 @@ Not: Bildiri, grubun ayıya karşı kaçıp kaçmadığını yazmıyor; videoda 
 - VII'ye eklendi: "Bildiri, grubun kaçıp kaçmadığını yazmıyor." ← bildiride kaçma kararına dair ifade yok (sayfa metni kaynaklar/nps_glacier_highline_2024.txt).
 - grizzly = boz ayı: KISMEN (ikinci el: Vikipedi; NPS "Brown Bears" metni "Yellowstone grizzly" ve "Alaskan brown bear"ı birlikte anıyor).
 - Açıklamaya sprey çekincesi eklendi (kaynakta olmayan iddia yok).
+
+## Tur 5 – yeni VII. sahne "Ayılar birbiriyle kavga edince" (13.12.2026, senarist)
+Yeni sahne 60 cümle; senaryodaki numaralar 191–250 (eski VII. sahne artık VIII. ve 251–280). Hepsi `curl -sSL` ile açıldı (açıldı); düz metin `kaynaklar/` altında, ilk iki satır adres ve tarih.
+
+| Kod | Kaynak | Dosya |
+|---|---|---|
+| K1 | NPS Katmai, "Brown Bear Frequently Asked Questions". https://www.nps.gov/katm/learn/photosmultimedia/brown-bear-frequently-asked-questions.htm | kaynaklar/nps_katmai_sss.txt |
+| K2 | NPS Katmai, "July in Review: #32 Chunk as Most Dominant Bear" (15.08.2017). https://www.nps.gov/katm/blogs/july-in-review-32-chunk-as-most-dominant-bear.htm | kaynaklar/nps_katmai_chunk_baskin.txt |
+| K3 | NPS Katmai, "Bear Viewing at Brooks Camp" (PDF). https://www.nps.gov/katm/planyourvisit/upload/bear-viewing-at-brooks-camp.pdf | kaynaklar/nps_katmai_brooks_izleme.txt |
+| K4 | NPS Katmai, "Bears of Brooks River: Nostalgia Edition" (2022, PDF). https://www.nps.gov/katm/learn/photosmultimedia/upload/BearsNoLongerSeen2022-Final-2.pdf | kaynaklar/nps_katmai_brooks_nostalji2022.txt |
+| K5 | NPS Katmai, "Subadult Summer" (18.07.2017). https://www.nps.gov/katm/blogs/subadult-summer.htm | kaynaklar/nps_katmai_subadult.txt |
+| K6 | NPS Katmai, "Bear 32 Chunk". https://www.nps.gov/katm/bear-32-chunk.htm | kaynaklar/nps_katmai_bear32.txt |
+| K7 | NPS Katmai, "One Fish, Two Fish..." (blog). https://www.nps.gov/katm/blogs/one-fish-two-fish.htm | kaynaklar/nps_katmai_onefish.txt |
+| K8 | NPS Katmai, "Bear Encounters in Katmai" (19.03.2026). https://www.nps.gov/katm/planyourvisit/bear-encounters-in-katmai.htm | kaynaklar/nps_katmai_karsilasma.txt |
+| K9 | NPS Katmai, "2021 Bear Behavior Alert" (08.07.2021). https://www.nps.gov/katm/planyourvisit/2021-bear-behavior-alert.htm | kaynaklar/nps_katmai_uyari2021.txt |
+| K10 | NPS, "Bear Sounds" (01.05.2023). https://www.nps.gov/subjects/bears/sounds.htm | kaynaklar/nps_ayi_sesler.txt |
+| K11 | NPS Katmai, "Brooks Falls Photography- Know before you go!" (29.04.2021). https://www.nps.gov/katm/blogs/brooks-falls-photography-know-before-you-go.htm | kaynaklar/nps_katmai_fotograf.txt |
+| N1 | (mevcut) NPS "Staying Safe Around Bears", kaynaklar/nps_ayi_guvenligi.txt | açıldı 12.12.2026 |
+
+Not: Yellowstone ve Glacier sayfaları bu sahnede kullanılmadı; ayı–ayı kavgası, hiyerarşi ve oyun bilgisi yalnızca Katmai (Brooks Nehri) sayfalarında bulundu. Katmai ayıları kıyı (somon) ayıları; Türkiye ve iç bölge boz ayıları için genelleme yapılmadı, cümleler "Katmai'da" çerçevesindedir.
+
+| No | Cümle | Kaynak | Sayfadaki alıntı | Durum | Not |
+|---|---|---|---|---|---|
+| 191 | Düşün: Alaska'da bir şelale, somonlar suyun üstünde sıçrıyor. | K1 | Stand and wait: Bears will stand on top of Brooks Falls and wait for sockeye salmon to jump close enough to catch in their mouths. | TAMAM | Alaska: NPS Katmai sayfası (Alaska Yarımadası/AK adresi) |
+| 192 | İki iri erkek ayı, aynı taşa doğru yürüyor. | G/B | canlandırma (Düşün) | – (geçiş/soru/canlandırma) | |
+| 193 | Burası Katmai Milli Parkı'ndaki Brooks Şelalesi. | K1 | Brooks Falls ... Katmai National Park and Preserve | TAMAM | ses: Katmay, Bruks |
+| 194 | Park yönetimi orayı dünyanın en iyi ayı izleme yerlerinden biri sayıyor. | K1 | Brooks Falls is one of the best places in the world to watch brown bears | TAMAM | ses: Bruks |
+| 195 | Çünkü şelale, göç eden somonlara geçici bir engel oluşturuyor. | K1 | The falls creates a temporary barrier to migrating salmon. | TAMAM |  |
+| 196 | Balıklar şelalenin dibinde birikiyor. | K2 | As salmon prepare to jump the six foot waterfall, they pool up in larger numbers than anywhere else on the river. | TAMAM |  |
+| 197 | İri hayvanlar bu tek yeri nasıl paylaşıyor? | G/B | geçiş/soru | – (geçiş/soru/canlandırma) | |
+| 198 | Park yönetimine göre ayılar çoğu durumda kavgadan kaçınıyor. | K1 | Not often. ... bears avoid fighting in most cases. | TAMAM |  |
+| 199 | Çünkü pençeleri ve dişleri birbirine ciddi yara açabiliyor. | K1 | They can inflict severe injuries to each other. | TAMAM |  |
+| 200 | Ayılar genelde yalnız ama bol yiyecek onları bir araya getiriyor. | K1 | Bears are generally solitary creatures, but they predictably congregate around high quality food sources. | TAMAM |  |
+| 201 | Birincisi: en verimli balık yeri. | K2 | Fierce competition over limited fishing locations results in a hierarchy among the bears; the most productive are located at Brooks Falls. | TAMAM |  |
+| 202 | Somonun geç geldiği bir yaz, birbirini hoş gören ayılar bile kavga etti. | K9 | This year, with the later return of large numbers of salmon ... bears fighting who normally tolerate each other. | TAMAM | Çekinceli: tek yıl (2021) bildirisi |
+| 203 | İkincisi çiftleşme dönemi: mayıstan ağustosun başına kadar sürüyor. | K1 | Bears in Katmai have been observed mating from May through early August, but June is the peak. | TAMAM |  |
+| 204 | Erkekler dişiyi bir hafta ya da daha uzun kovalayabiliyor. | K1 | Male bears sometimes pursue females for a week or more before mating occurs. | TAMAM |  |
+| 205 | Katmai'daki baskın bir erkek, dişileri de sahiplenebiliyor. | K6 | 32 has been seen courting many females and can be defensive over females as well. | TAMAM | Bear 32 sayfası; bireysel ayı |
+| 206 | Üçüncüsü, ayıların kendi aralarındaki sıralama. | K1 | What is the bear hierarchy? | TAMAM |  |
+| 207 | Biyologlar buna hiyerarşi diyor. | K1 | Bears establish a hierarchy which allows them to interact with each other without violence (usually). | TAMAM |  |
+| 208 | Büyük ve olgun erkekler en üstte. | K1 | In general large and mature males are most dominant | TAMAM |  |
+| 209 | Sonra yavrulu dişiler geliyor. | K1 | followed by females with cubs, other adult males and females, and subadults. | TAMAM |  |
+| 210 | Gençler en altta. | K1 | followed by ... subadults. | TAMAM |  |
+| 211 | Sıra sağlığa, yaşa, bedene ve huya bağlı. | K1 | A bear's place in the hierarchy is based on its health, age, size, and disposition. | TAMAM |  |
+| 212 | En baskın ayı, istediği balık yerini seçiyor. | K2 | The largest and most dominant individuals have free reign over any fishing location they choose, and less dominant bears consistently yield to them. | TAMAM |  |
+| 213 | Alttakiler ona yer veriyor. | K2 | less dominant bears consistently yield to them. | TAMAM |  |
+| 214 | Şelale altındaki havuzları çoğunlukla en baskın ayılar tutuyor. | K1 | The plunge pools below the falls are the most coveted fishing spots and are typically occupied by the most dominant bears. | TAMAM |  |
+| 215 | Sıra sabit değil; yıldan yıla, hatta mevsimden mevsime değişebiliyor. | K1 | The hierarchy is fluid and the rank of a bear can change from year to year or even season to season. | TAMAM |  |
+| 216 | Yıllarca şelalenin en baskın ayısı olan bir erkek, bir yaz zayıf göründü. | K2 | #856 looked surprisingly skinny ... He moved slowly, and without confidence. | TAMAM | İsim/numara kullanılmadı |
+| 217 | Eskiden ondan kaçan ayılar artık onu umursamadı. | K2 | Bears that were once quick to retreat from his approach now ignored #856. | TAMAM |  |
+| 218 | Kavga başlamadan önce ne oluyor? | G/B | geçiş/soru | – (geçiş/soru/canlandırma) | |
+| 219 | Ayılar önce beden dili ve sesle anlaşıyor. | K1 | bears use a series of vocalizations and body posturing to express temperament and dominance. | TAMAM |  |
+| 220 | Katmai'da küçük ayı, büyük ayı yaklaşınca kulaklarını yatırdı. | K8 | The bear on the left lowered his ears against his skull when the larger and more dominant bear on the right approached. | TAMAM | NPS fotoğraf alt yazısı |
+| 221 | Büyük ayının kulakları dik kaldı. | K8 | Note that the more dominant bear's ears are still upright. | TAMAM |  |
+| 222 | Rehber bunu büyük olasılıkla savunma işareti sayıyor. | K8 | This was likely a sign of defensiveness. | TAMAM |  |
+| 223 | Ayılar esneyebiliyor, çenelerini çatırdatabiliyor. | N1 | Bears may also react defensively by woofing, yawning, salivating, growling, snapping their jaws, and laying their ears back. | TAMAM | N1 genel 'bears'; E2: jaw popping = stress |
+| 224 | Katmai rehberine göre üfleme ve çene çatırtısı neredeyse hep gerginlik demek. | K8 | Vocalizations like woofing, huffing, and jaw popping are almost always indications of stress. | TAMAM |  |
+| 225 | Park ses arşivinde, leş başında iki boz ayının birbirine kükrediği kayıt var. | K10 | Two grizzly bears feed on a bison carcass, pausing to roar at each other. | TAMAM | Ses kaydı; yer adı yazılmadı |
+| 226 | Sonra çoğu karşılaşma kavgasız bitiyor. | K1 | a social adaptation that allows them to avoid fighting in most instances. | TAMAM | 'Kısa sürme' kaynakta yok; yalnız 'çoğu kavgasız' yazıldı |
+| 227 | Zayıf olan geri çekiliyor. | K1 | Less dominant bears ... yield space, like fishing spots, and resources ... to more dominant bears. | TAMAM |  |
+| 228 | Temmuzun başında daha sert karşılaşmalar görülüyor. | K3 | In July, more aggressive interactions between bears are observed, especially at the beginning of the month. | TAMAM |  |
+| 229 | Eylülde ayılar birbirine daha az sert davranıyor. | K3 | In September, bears at Brooks Camp are typically less aggressive towards each other. | TAMAM |  |
+| 230 | Park belgesine göre şiddetli kavgada ayılar çenelerini kilitleyebiliyor. | K4 | During intense fights, bears will sometimes lock jaws and vigorously twist their heads and neck in an attempt to injure their opponent. | TAMAM |  |
+| 231 | Başka bir erkek, çenesi kırık hâlde nehre döndü. | K6 | In early summer 2025, 32 returned to the Brooks River with a broken jaw. | TAMAM |  |
+| 232 | Park nedenini bilmiyor ama büyük olasılıkla başka bir erkekle kavga. | K6 | Park staff are unsure how this happened, but was likely due to a fight with another male bear. | TAMAM |  |
+| 233 | Ama her itişme kavga değil. | G/B | geçiş | – (geçiş/soru/canlandırma) | |
+| 234 | Gençler sık sık oyun güreşi yapıyor. | K11 | Subadults ... make great subjects as they play fight and try out fishing techniques | TAMAM |  |
+| 235 | Genç ayı, anneden ayrılmış ama henüz yetişkin olmamış ayı demek. | K1 | Subadults are young brown bears ... independent of their mothers but have not reached sexual maturity. | TAMAM |  |
+| 236 | Bir park çalışanı, iki gencin suya çarpıp sarılır gibi güreştiğini anlattı. | K7 | Another bear of about the same age emerges ... both rear up in mock battle, crashing into the water in a loose bear hug. | TAMAM |  |
+| 237 | Büyük bir erkek bile bazen oyuna katılıyor. | K2 | Chunk frequently ... plays with other bears – not the most dominant behavior for a large boar. | TAMAM | İsim kullanılmadı |
+| 238 | Genç ayılar için bu, yaşamın en zorlu yılları. | K5 | Subadult bears face the most challenging and dangerous years of their lives. | TAMAM |  |
+| 239 | Çünkü büyük erkekler genç ayının en büyük tehdidi. | K5 | large male bears – the biggest threat to a young bear. | TAMAM |  |
+| 240 | Yavrulu bir dişi, yanından geçen ayılara bile hamle etti. | K4 | She was very attentive to these three cubs and occasionally charged other bears that were simply walking by. | TAMAM | Bireysel ayı; 'bir dişi' |
+| 241 | Katmai sayfası, erkeklerin yavru öldürebildiğini yazıyor. | K1 | Do male bears kill cubs? Yes | TAMAM |  |
+| 242 | Ama bunun çok nadir olduğunu da yazıyor. | K1 | overall infanticide in bears rarely occurs. | TAMAM |  |
+| 243 | Dişi ayıların da yavru öldürdüğü görülmüş. | K1 | Female bears have been observed killing cubs as well | TAMAM |  |
+| 244 | Bunun seninle ne ilgisi var? | G/B | geçiş/soru | – (geçiş/soru/canlandırma) | |
+| 245 | Rehbere göre ayı aynı işaretleri insana da gösterebilir. | K8 | Bears will lower their ears when they react defensively around people too. | TAMAM | N1: yawning, snapping jaws, ears back (insana karşı savunma) |
+| 246 | Kulaklarını yatırabilir, esneyebilir, çenesini çatırdatabilir. | N1 | Bears may also react defensively by woofing, yawning, salivating, growling, snapping their jaws, and laying their ears back. | TAMAM |  |
+| 247 | Katmai rehberi, ayı sana tepki veriyorsa fazla yakın olduğunu yazıyor. | K8 | If a bear reacts to your presence you are too close. | TAMAM |  |
+| 248 | Katmai'da yiyecek kaynağındaki ayıya yaklaşmak yasak. | K8 | people are prohibited from approaching bears within 50 yards or remaining within 50 yards of a bear using a concentrated food source | TAMAM | Sayı (elli yarda) söylenmedi |
+| 249 | Kavgaların görüldüğü o yaz park, ziyaretçilerden ekstra dikkat istedi. | K9 | The park staff request that every visitor exercise extra caution as some bears may be less tolerant of humans given current conditions. | TAMAM | Tek yıl (2021) |
+| 250 | Montana'daki grup ayıyla ne yaptı? | G/B | geçiş/soru; son sahneye bağ | – (geçiş/soru/canlandırma) | |
+
+Eksik/çıkarılan konular: (1) "yan durma" tehdit işareti: hiçbir NPS sayfasında bulunamadı, yazılmadı. (2) "baş eğme": yalnız kara ayı saldırı bölümünde ("head down and ears pointed back"), boz ayı için yazılmadı; yerine kulakları yatırma kullanıldı. (3) "Kavgaların çoğu kısa sürer ve tehditle biter": süre bilgisi kaynakta yok; yalnız "çoğu karşılaşma kavgasız biter" yazıldı (K1). (4) "Kavga izleri yaygın": yalnız tek tek ayılar için (kırık çene, kırık diş) ve izlerle tanıma yazıldı; yaygınlık oranı kaynakta yok. (5) "Anne ayının yavruyu erkeklerden koruması": kaynakta erkeklerden koruma ifadesi yok; yalnız yavrulu bir dişinin yanından geçen ayılara hamle ettiği (K4) ve yavrulu dişilerin hiyerarşide ikinci sırada olduğu (K1) yazıldı. (6) Ayı sesi "kükreme" (K10) bir ses kaydı açıklaması; yer adı yazılmadı.
+- Cümle 191'deki "Alaska": NPS Katmai sayfaları (Alaska); metinde ayrıca "Alaskan brown bear" geçiyor.
+- Cümle 203 (Katmai'daki kulak yatırma): NPS fotoğraf alt yazısı, "likely a sign of defensiveness" → "büyük olasılıkla".

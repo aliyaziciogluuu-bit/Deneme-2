@@ -14,7 +14,18 @@
   "U.S. National Park Service. Viewing Bears. nps.gov/articles/viewingbears.htm (13 Eylül 2021)",
   "U.S. National Park Service. Bear Safety: Storing Food. nps.gov/articles/bearsafetyfood.htm (13 Mayıs 2025)",
   "U.S. National Park Service. Brown Bears. nps.gov/subjects/bears/brown-bears.htm (5 Nisan 2022)",
-  "U.S. National Park Service, Glacier National Park. Section of Highline Trail remains closed after bear encounter (basın bildirisi, 23 Eylül 2024). nps.gov/glac/learn/news/section-of-highline-trail-remains-closed-after-bear-encounter.htm (erişim 12.12.2026)"
+  "U.S. National Park Service, Glacier National Park. Section of Highline Trail remains closed after bear encounter (basın bildirisi, 23 Eylül 2024). nps.gov/glac/learn/news/section-of-highline-trail-remains-closed-after-bear-encounter.htm (erişim 12.12.2026)",
+  "U.S. National Park Service, Katmai. Brown Bear Frequently Asked Questions. nps.gov/katm/learn/photosmultimedia/brown-bear-frequently-asked-questions.htm (erişim 13.12.2026)",
+  "U.S. National Park Service, Katmai. July in Review: #32 Chunk as Most Dominant Bear (blog, 15 Ağustos 2017). nps.gov/katm/blogs/july-in-review-32-chunk-as-most-dominant-bear.htm (erişim 13.12.2026)",
+  "U.S. National Park Service, Katmai. Bear Viewing at Brooks Camp. nps.gov/katm/planyourvisit/upload/bear-viewing-at-brooks-camp.pdf (erişim 13.12.2026)",
+  "U.S. National Park Service, Katmai. Bears of Brooks River: Nostalgia Edition (2022). nps.gov/katm/learn/photosmultimedia/upload/BearsNoLongerSeen2022-Final-2.pdf (erişim 13.12.2026)",
+  "U.S. National Park Service, Katmai. Subadult Summer (blog, 18 Temmuz 2017). nps.gov/katm/blogs/subadult-summer.htm (erişim 13.12.2026)",
+  "U.S. National Park Service, Katmai. Bear 32 \"Chunk\". nps.gov/katm/bear-32-chunk.htm (erişim 13.12.2026)",
+  "U.S. National Park Service, Katmai. One Fish, Two Fish... (blog). nps.gov/katm/blogs/one-fish-two-fish.htm (erişim 13.12.2026)",
+  "U.S. National Park Service, Katmai. Bear Encounters in Katmai (son güncelleme 19 Mart 2026). nps.gov/katm/planyourvisit/bear-encounters-in-katmai.htm (erişim 13.12.2026)",
+  "U.S. National Park Service, Katmai. 2021 Bear Behavior Alert (8 Temmuz 2021). nps.gov/katm/planyourvisit/2021-bear-behavior-alert.htm (erişim 13.12.2026)",
+  "U.S. National Park Service. Bear Sounds (1 Mayıs 2023). nps.gov/subjects/bears/sounds.htm (erişim 13.12.2026)",
+  "U.S. National Park Service, Katmai. Brooks Falls Photography - Know before you go! (blog, 29 Nisan 2021). nps.gov/katm/blogs/brooks-falls-photography-know-before-you-go.htm (erişim 13.12.2026)"
  ],
  "etiketler": [
   "boz ayı kaçana saldırır mı",
@@ -1120,7 +1131,259 @@
    "ad_eski": "Kış gelince ayı nerede?"
   },
   {
-   "ad": "VII. Kaçmalı mısın? Tam cevap",
+   "ad": "VII. Ayılar birbiriyle kavga edince",
+   "cumleler": [
+    {
+     "yazi": "Düşün: Alaska'da bir şelale, somonlar suyun üstünde sıçrıyor.",
+     "goruntu": "Katmai Brooks Falls salmon jumping bear waiting"
+    },
+    {
+     "yazi": "İki iri erkek ayı, aynı taşa doğru yürüyor.",
+     "goruntu": "Katmai Brooks Falls two large bears walking toward same rock"
+    },
+    {
+     "yazi": "Burası Katmai Milli Parkı'ndaki Brooks Şelalesi.",
+     "goruntu": "Katmai Brooks Falls wide view bears platform",
+     "ses": "Burası Katmay Milli Parkı'ndaki Bruks Şelalesi."
+    },
+    {
+     "yazi": "Park yönetimi orayı dünyanın en iyi ayı izleme yerlerinden biri sayıyor.",
+     "goruntu": "Katmai Brooks Falls bears fishing wide"
+    },
+    {
+     "yazi": "Çünkü şelale, göç eden somonlara geçici bir engel oluşturuyor.",
+     "goruntu": "Brooks Falls waterfall salmon leaping barrier"
+    },
+    {
+     "yazi": "Balıklar şelalenin dibinde birikiyor.",
+     "goruntu": "Brooks Falls salmon pooled below falls"
+    },
+    {
+     "yazi": "İri hayvanlar bu tek yeri nasıl paylaşıyor?",
+     "goruntu": "Katmai two bears near falls"
+    },
+    {
+     "yazi": "Park yönetimine göre ayılar çoğu durumda kavgadan kaçınıyor.",
+     "goruntu": "Katmai bears standing apart falls"
+    },
+    {
+     "yazi": "Çünkü pençeleri ve dişleri birbirine ciddi yara açabiliyor.",
+     "goruntu": "Katmai bear close up claws"
+    },
+    {
+     "yazi": "Ayılar genelde yalnız ama bol yiyecek onları bir araya getiriyor.",
+     "goruntu": "Katmai bears gathered river salmon"
+    },
+    {
+     "yazi": "Birincisi: en verimli balık yeri.",
+     "goruntu": "Brooks Falls bear standing at lip of falls"
+    },
+    {
+     "yazi": "Somonun geç geldiği bir yaz, birbirini hoş gören ayılar bile kavga etti.",
+     "goruntu": "Katmai bears confronting river"
+    },
+    {
+     "yazi": "İkincisi çiftleşme dönemi: mayıstan ağustosun başına kadar sürüyor.",
+     "goruntu": "Katmai bears meadow summer"
+    },
+    {
+     "yazi": "Erkekler dişiyi bir hafta ya da daha uzun kovalayabiliyor.",
+     "goruntu": "Katmai male bear following female"
+    },
+    {
+     "yazi": "Katmai'daki baskın bir erkek, dişileri de sahiplenebiliyor.",
+     "goruntu": "Katmai large male bear standing",
+     "ses": "Katmay'daki baskın bir erkek, dişileri de sahiplenebiliyor."
+    },
+    {
+     "yazi": "Üçüncüsü, ayıların kendi aralarındaki sıralama.",
+     "goruntu": "Brooks Falls bears on lip hierarchy"
+    },
+    {
+     "yazi": "Biyologlar buna hiyerarşi diyor.",
+     "goruntu": "Katmai bears at falls"
+    },
+    {
+     "yazi": "Büyük ve olgun erkekler en üstte.",
+     "goruntu": "Katmai large male bear fishing falls"
+    },
+    {
+     "yazi": "Sonra yavrulu dişiler geliyor.",
+     "goruntu": "Katmai mother bear cubs river"
+    },
+    {
+     "yazi": "Gençler en altta.",
+     "goruntu": "Katmai subadult bear river bank"
+    },
+    {
+     "yazi": "Sıra sağlığa, yaşa, bedene ve huya bağlı.",
+     "goruntu": "Katmai bears river"
+    },
+    {
+     "yazi": "En baskın ayı, istediği balık yerini seçiyor.",
+     "goruntu": "Brooks Falls dominant bear fishing lip"
+    },
+    {
+     "yazi": "Alttakiler ona yer veriyor.",
+     "goruntu": "Katmai bear leaving fishing spot"
+    },
+    {
+     "yazi": "Şelale altındaki havuzları çoğunlukla en baskın ayılar tutuyor.",
+     "goruntu": "Brooks Falls plunge pool bear sitting"
+    },
+    {
+     "yazi": "Sıra sabit değil; yıldan yıla, hatta mevsimden mevsime değişebiliyor.",
+     "goruntu": "Katmai bears river autumn"
+    },
+    {
+     "yazi": "Yıllarca şelalenin en baskın ayısı olan bir erkek, bir yaz zayıf göründü.",
+     "goruntu": "Katmai thin male bear walking slowly"
+    },
+    {
+     "yazi": "Eskiden ondan kaçan ayılar artık onu umursamadı.",
+     "goruntu": "Katmai bears ignoring other bear"
+    },
+    {
+     "yazi": "Kavga başlamadan önce ne oluyor?",
+     "goruntu": "Katmai two bears facing each other"
+    },
+    {
+     "yazi": "Ayılar önce beden dili ve sesle anlaşıyor.",
+     "goruntu": "Katmai bears posture face to face"
+    },
+    {
+     "yazi": "Katmai'da küçük ayı, büyük ayı yaklaşınca kulaklarını yatırdı.",
+     "goruntu": "Katmai smaller bear ears back larger bear approaching",
+     "ses": "Katmay'da küçük ayı, büyük ayı yaklaşınca kulaklarını yatırdı."
+    },
+    {
+     "yazi": "Büyük ayının kulakları dik kaldı.",
+     "goruntu": "Katmai dominant bear ears upright"
+    },
+    {
+     "yazi": "Rehber bunu büyük olasılıkla savunma işareti sayıyor.",
+     "goruntu": "Katmai bear ears flattened close up"
+    },
+    {
+     "yazi": "Ayılar esneyebiliyor, çenelerini çatırdatabiliyor.",
+     "goruntu": "bear yawning close up"
+    },
+    {
+     "yazi": "Katmai rehberine göre üfleme ve çene çatırtısı neredeyse hep gerginlik demek.",
+     "goruntu": "Katmai bear huffing jaw popping",
+     "ses": "Katmay rehberine göre üfleme ve çene çatırtısı neredeyse hep gerginlik demek."
+    },
+    {
+     "yazi": "Park ses arşivinde, leş başında iki boz ayının birbirine kükrediği kayıt var.",
+     "goruntu": "grizzly bears roaring at each other carcass"
+    },
+    {
+     "yazi": "Sonra çoğu karşılaşma kavgasız bitiyor.",
+     "goruntu": "Katmai bears separating river"
+    },
+    {
+     "yazi": "Zayıf olan geri çekiliyor.",
+     "goruntu": "Katmai bear retreating from falls"
+    },
+    {
+     "yazi": "Temmuzun başında daha sert karşılaşmalar görülüyor.",
+     "goruntu": "Brooks Falls July bears falls crowded"
+    },
+    {
+     "yazi": "Eylülde ayılar birbirine daha az sert davranıyor.",
+     "goruntu": "Katmai bears September river fat"
+    },
+    {
+     "yazi": "Park belgesine göre şiddetli kavgada ayılar çenelerini kilitleyebiliyor.",
+     "goruntu": "Katmai two bears face to face rearing"
+    },
+    {
+     "yazi": "Başka bir erkek, çenesi kırık hâlde nehre döndü.",
+     "goruntu": "Katmai large male bear broken jaw"
+    },
+    {
+     "yazi": "Park nedenini bilmiyor ama büyük olasılıkla başka bir erkekle kavga.",
+     "goruntu": "Katmai large male bear standing river"
+    },
+    {
+     "yazi": "Ama her itişme kavga değil.",
+     "goruntu": "Katmai two young bears pushing play"
+    },
+    {
+     "yazi": "Gençler sık sık oyun güreşi yapıyor.",
+     "goruntu": "Katmai subadult bears play fighting river"
+    },
+    {
+     "yazi": "Genç ayı, anneden ayrılmış ama henüz yetişkin olmamış ayı demek.",
+     "goruntu": "Katmai subadult bears play"
+    },
+    {
+     "yazi": "Bir park çalışanı, iki gencin suya çarpıp sarılır gibi güreştiğini anlattı.",
+     "goruntu": "Katmai two young bears rearing wrestling water"
+    },
+    {
+     "yazi": "Büyük bir erkek bile bazen oyuna katılıyor.",
+     "goruntu": "Katmai large male bear play fighting"
+    },
+    {
+     "yazi": "Genç ayılar için bu, yaşamın en zorlu yılları.",
+     "goruntu": "Katmai subadult bear alone river bank"
+    },
+    {
+     "yazi": "Çünkü büyük erkekler genç ayının en büyük tehdidi.",
+     "goruntu": "Katmai young bear watching large bear"
+    },
+    {
+     "yazi": "Yavrulu bir dişi, yanından geçen ayılara bile hamle etti.",
+     "goruntu": "Katmai mother bear cubs river"
+    },
+    {
+     "yazi": "Katmai sayfası, erkeklerin yavru öldürebildiğini yazıyor.",
+     "goruntu": "Katmai mother bear and cubs bank",
+     "ses": "Katmay sayfası, erkeklerin yavru öldürebildiğini yazıyor."
+    },
+    {
+     "yazi": "Ama bunun çok nadir olduğunu da yazıyor.",
+     "goruntu": "Katmai cubs following mother"
+    },
+    {
+     "yazi": "Dişi ayıların da yavru öldürdüğü görülmüş.",
+     "goruntu": "Katmai bear cubs meadow"
+    },
+    {
+     "yazi": "Bunun seninle ne ilgisi var?",
+     "goruntu": "Katmai bear looking toward camera"
+    },
+    {
+     "yazi": "Rehbere göre ayı aynı işaretleri insana da gösterebilir.",
+     "goruntu": "Katmai bear ears back close up"
+    },
+    {
+     "yazi": "Kulaklarını yatırabilir, esneyebilir, çenesini çatırdatabilir.",
+     "goruntu": "bear yawning ears back"
+    },
+    {
+     "yazi": "Katmai rehberi, ayı sana tepki veriyorsa fazla yakın olduğunu yazıyor.",
+     "goruntu": "Katmai bear reacting toward viewers distance",
+     "ses": "Katmay rehberi, ayı sana tepki veriyorsa fazla yakın olduğunu yazıyor."
+    },
+    {
+     "yazi": "Katmai'da yiyecek kaynağındaki ayıya yaklaşmak yasak.",
+     "goruntu": "Katmai bear eating salmon river",
+     "ses": "Katmay'da yiyecek kaynağındaki ayıya yaklaşmak yasak."
+    },
+    {
+     "yazi": "Kavgaların görüldüğü o yaz park, ziyaretçilerden ekstra dikkat istedi.",
+     "goruntu": "Katmai viewing platform bears river"
+    },
+    {
+     "yazi": "Montana'daki grup ayıyla ne yaptı?",
+     "goruntu": "mountain trail fog hikers group"
+    }
+   ]
+  },
+  {
+   "ad": "VIII. Kaçmalı mısın? Tam cevap",
    "cumleler": [
     {
      "yazi": "Başa dönelim. Boz ayıyla karşılaşırsan kaçmalı mısın?",
