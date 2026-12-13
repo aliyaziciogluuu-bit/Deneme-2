@@ -14,6 +14,7 @@ Dikey (Shorts): senaryo.json'da "dikey": true → 1080x1920, üstte sabit "ust_y
 Gerekenler: ffmpeg, pip install pillow numpy
 """
 import json
+import os
 import re
 import multiprocessing as mp
 import pathlib
@@ -450,6 +451,7 @@ def sigdir_tuvali(gorsel: Image.Image) -> Image.Image:
     return zemin
 
 
+KLIP_DOGRUDAN = os.environ.get("KLIP_DOGRUDAN") == "1"  # 13 Ara: disk dar olunca klip önbelleği yazılmaz
 KLIP_FPS = 24  # Kling klipleri 24 kare/sn; önbellek klibin kendi hızında tutulur (30'a çevirmek %25 fazla disk harcıyordu, 28 Kasım)
 
 
@@ -485,9 +487,18 @@ def klipleri_hazirla(klasor: pathlib.Path, zamanli_plan=None):
                                              "-of", "csv=p=0", str(klasor / "klipler" / f"{ad}.mp4")],
                                             capture_output=True, text=True).stdout.strip() or G)
             keskin = ",unsharp=5:5:0.6:5:5:0.0" if kaynak_gen < 0.8 * min(G, Y) * 1.2 and kaynak_gen < 1000 else ""  # 720p (Wan) büyütülürken keskinleştir
-            subprocess.run(["ffmpeg", "-v", "error", "-y", *aralik, "-i", str(klasor / "klipler" / f"{ad}.mp4"), "-an", "-vf",
-                            f"scale={round(G * kx[ad][1])}:{round(Y * kx[ad][1])}:force_original_aspect_ratio=increase:flags=lanczos,"
-                            f"crop={G}:{Y}:(iw-{G})*{kx[ad][0]}:(ih-{Y})*{kx[ad][2]}{keskin},fps={KLIP_FPS}",
+            vf = (f"scale={round(G * kx[ad][1])}:{round(Y * kx[ad][1])}:force_original_aspect_ratio=increase:flags=lanczos,"
+                  f"crop={G}:{Y}:(iw-{G})*{kx[ad][0]}:(ih-{Y})*{kx[ad][2]}{keskin},fps={KLIP_FPS}")
+            if KLIP_DOGRUDAN:  # 13 Ara: önbelleksiz; kare akışı kaynak mp4'ten doğrudan okunur (177 klipte önbellek ~3,5 GB istiyordu)
+                kaynak = klasor / "klipler" / f"{ad}.mp4"
+                uz = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(kaynak)],
+                                          capture_output=True, text=True).stdout.strip() or 0)
+                ss = float(aralik[aralik.index("-ss") + 1]) if "-ss" in aralik else 0.0
+                t = float(aralik[aralik.index("-t") + 1]) if "-t" in aralik else (float(aralik[aralik.index("-to") + 1]) - ss if "-to" in aralik else uz - ss)
+                (gecici / f"klip_{ad}.json").write_text(json.dumps({"girdi": str(kaynak), "aralik": aralik, "vf": vf,
+                                                                    "kare": max(1, int(min(t, uz - ss) * KLIP_FPS))}))
+                continue
+            subprocess.run(["ffmpeg", "-v", "error", "-y", *aralik, "-i", str(klasor / "klipler" / f"{ad}.mp4"), "-an", "-vf", vf,
                             "-c:v", "libx264", "-preset", "veryfast", "-crf", "10", "-pix_fmt", "yuv444p", str(hedef)], check=True)
 
 
@@ -497,6 +508,11 @@ class KlipAkis:
 
     def __init__(self, yol: pathlib.Path):
         self.yol = yol
+        self.dogrudan = json.loads(yol.read_text()) if yol.suffix == ".json" else None
+        if self.dogrudan:
+            self.kare_sayisi = self.dogrudan["kare"]
+            self.ff, self.sira, self.son = None, -1, None
+            return
         self.kare_sayisi = int(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-count_packets",
                                                "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", str(yol)],
                                               capture_output=True, text=True).stdout.strip() or 1)
@@ -505,7 +521,9 @@ class KlipAkis:
     def _ac(self):
         if self.ff:
             self.ff.kill(); self.ff.wait()
-        self.ff = subprocess.Popen(["ffmpeg", "-v", "error", "-i", str(self.yol), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+        d = self.dogrudan
+        girdi = [*d["aralik"], "-i", d["girdi"], "-an", "-vf", d["vf"]] if d else ["-i", str(self.yol)]
+        self.ff = subprocess.Popen(["ffmpeg", "-v", "error", *girdi, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
                                    stdout=subprocess.PIPE, bufsize=G * Y * 3)
         self.sira, self.son = -1, None
 
@@ -632,7 +650,8 @@ class Sahne:
         if ad not in self._klip:
             if len(self._klip) >= 3:  # açık ffmpeg sayısını sınırla: en eski akışı kapat
                 eski = next(iter(self._klip)); self._klip.pop(eski).kapat()
-            self._klip[ad] = KlipAkis(self.klasor / "_gecici" / f"klip_{ad}.mkv")
+            j = self.klasor / "_gecici" / f"klip_{ad}.json"
+            self._klip[ad] = KlipAkis(j if j.exists() else self.klasor / "_gecici" / f"klip_{ad}.mkv")
         akis = self._klip[ad]
         uzunluk, sure = akis.kare_sayisi / KLIP_FPS, c["bit"] - c["bas"]
         hiz = min(1.0, uzunluk / sure)
@@ -641,7 +660,7 @@ class Sahne:
 
     def kamera(self, c, t):
         """t anında c çekiminin görüntüsü (kamera hareketi uygulanmış, 1920x1080)."""
-        if c.get("klip") and (self.klasor / "_gecici" / f"klip_{c['klip']}.mkv").exists():
+        if c.get("klip") and any((self.klasor / "_gecici" / f"klip_{c['klip']}.{u}").exists() for u in ("mkv", "json")):
             kare = self.klip_kare(c, t)
             return Image.blend(kare, self.siyah, c["karart"]) if c.get("karart") else kare
         g = self.gorsel(c)

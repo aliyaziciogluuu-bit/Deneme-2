@@ -82,3 +82,4 @@
 
 - 13.12.2026 06:38 — Görüntü: 120 dolu, 43 grafik, 57 boş. Kanal sahibi "karışık yol" seçti: önce Commons + NPS (ücretsiz), kalan köy/yayla/arıcı boşluklarına yapay zekâ görseli (≈30 × 0,15 $ ≈ 4,5 $ onaylı). Commons 06:37 itibarıyla 200.
 - 13.12.2026 06:39 — Kanal sahibi düzeltti: YALNIZ ÜCRETSİZ. Yapay zekâ görseli yok; boşluklar Commons/NPS ve mevcut parçaların farklı aralıklarıyla dolacak.
+- 13.12.2026 07:55 — Tam video v1 kuruluyor: 33 yeni bilgi kartı (g3_*, alıntı/rakam/liste/ikili/bölge), 7 bölüm kartı görüntü üstüne basıldı, cekimler.json 220 cümle (0–13 onaylı kanca birebir). Disk dar: video.py KLIP_DOGRUDAN=1 (önbelleksiz klip okuma) eklendi.

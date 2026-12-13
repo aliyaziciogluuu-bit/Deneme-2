@@ -78,27 +78,30 @@
    "tur": "ust_bolum",
    "no": "I",
    "yazi": "KOVAN",
-   "sure": 3,
+   "sure": 4.9,
    "giris": 0.2,
-   "uzerine": "footage/px_yuz_c.mp4"
+   "uzerine": "footage/nps_kovan_giris_d.mp4",
+   "cumle": 14
   },
   {
    "ad": "ub_ii",
    "tur": "ust_bolum",
    "no": "II",
    "yazi": "KAÇMAK|NE YAPAR?",
-   "sure": 3,
+   "sure": 4.2,
    "giris": 0.2,
-   "uzerine": "footage/px_yatan_a.mp4"
+   "uzerine": "footage/nps_boz_karanlik_a.mp4",
+   "cumle": 41
   },
   {
    "ad": "ub_iii",
    "tur": "ust_bolum",
    "no": "III",
    "yazi": "BAHÇE VE TARLA",
-   "sure": 3,
+   "sure": 5.5,
    "giris": 0.2,
-   "not": "uzerine: bölümün ilk cümlesinin görüntüsü (Commons indirmesi bekleniyor)"
+   "uzerine": "footage/nps_meyve_bahcesi_gece.mp4",
+   "cumle": 78
   },
   {
    "ad": "ub_iv",
@@ -107,34 +110,38 @@
    "yazi": "TÜRKİYE'DE|KAÇ AYI VAR?",
    "sure": 3,
    "giris": 0.2,
-   "not": "uzerine: bölümün ilk cümlesinin görüntüsü (Commons indirmesi bekleniyor)"
+   "uzerine": "footage/px_yatan_b.mp4",
+   "cumle": 116
   },
   {
    "ad": "ub_v",
    "tur": "ust_bolum",
    "no": "V",
    "yazi": "YAYLA SOFRASI",
-   "sure": 3,
+   "sure": 3.1,
    "giris": 0.2,
-   "not": "uzerine: bölümün ilk cümlesinin görüntüsü (Commons indirmesi bekleniyor)"
+   "uzerine": "footage/nps_kamp_yemek_a.mp4",
+   "cumle": 142
   },
   {
    "ad": "ub_vi",
    "tur": "ust_bolum",
    "no": "VI",
    "yazi": "KIŞ GELİNCE|AYI NEREDE?",
-   "sure": 3,
+   "sure": 7.0,
    "giris": 0.2,
-   "not": "uzerine: bölümün ilk cümlesinin görüntüsü (Commons indirmesi bekleniyor)"
+   "uzerine": "footage/nps_boz_uzaklas.mp4",
+   "cumle": 161
   },
   {
    "ad": "ub_vii",
    "tur": "ust_bolum",
    "no": "VII",
    "yazi": "KAÇMALI MISIN?|TAM CEVAP",
-   "sure": 3,
+   "sure": 4.2,
    "giris": 0.2,
-   "not": "uzerine: bölümün ilk cümlesinin görüntüsü (Commons indirmesi bekleniyor)"
+   "uzerine": "footage/nps_boz_bakis_a.mp4",
+   "cumle": 190
   },
   {
    "ad": "gr2_ayakta_ayi",
@@ -157,6 +164,373 @@
    "sag_etiket": "DERLEMEYE GÖRE",
    "kaynak": "Kaynak: Erkan ve ark. 2018",
    "cumle": 158
+  },
+  {
+   "ad": "g3_051",
+   "tur": "alinti",
+   "cumle": 51,
+   "etiket": "DERLEME",
+   "yazi": "KAÇMAK|*AYI SALDIRISINA|YOL AÇABİLİR",
+   "kaynak": "Kaynak: Erkan ve ark. 2018"
+  },
+  {
+   "ad": "g3_054",
+   "tur": "alinti",
+   "cumle": 54,
+   "etiket": "BU BÖLÜMÜN KAYNAĞI",
+   "yazi": "AMERİKAN|*MİLLİ PARK SERVİSİ",
+   "kaynak": "Kaynak: Erkan ve ark. 2018"
+  },
+  {
+   "ad": "g3_066",
+   "tur": "liste",
+   "cumle": 66,
+   "baslik": "BU BÖLÜM NEYE DAYANIYOR?",
+   "ogeler": [
+    "TÜRKÇE DERLEME (2018)",
+    "AMERİKAN MİLLİ PARK SERVİSİ REHBERİ"
+   ],
+   "boy": 80
+  },
+  {
+   "ad": "g3_067",
+   "tur": "alinti",
+   "cumle": 67,
+   "etiket": "REHBER",
+   "yazi": "AMERİKA'DAKİ|*PARKLAR İÇİN YAZILDI|ÖNERİLER BÖLGEYE GÖRE DEĞİŞİR",
+   "boy": 100,
+   "kaynak": "Kaynak: Amerikan Milli Park Servisi"
+  },
+  {
+   "ad": "g3_069",
+   "tur": "alinti",
+   "cumle": 69,
+   "etiket": "REHBERİN KENDİ SÖZÜ",
+   "yazi": "HİÇBİR YÖNTEM|*GÜVENLİĞİ GARANTİ|ETMİYOR",
+   "kaynak": "Kaynak: Amerikan Milli Park Servisi"
+  },
+  {
+   "ad": "g3_080",
+   "tur": "rakam",
+   "cumle": 80,
+   "buyuk": "2021–2023",
+   "boy": 280,
+   "alt": "ŞAVŞAT'TA TASMA VERİLERİNİN TOPLANDIĞI YILLAR",
+   "kaynak": "Kaynak: Yüksel ve Ambarlı 2024"
+  },
+  {
+   "ad": "g3_083",
+   "tur": "ikili",
+   "cumle": 83,
+   "sol_etiket": "GÜNDÜZ",
+   "sol": "ORMANDA",
+   "sol_ikon": "gunes",
+   "sag_etiket": "GECE",
+   "sag": "KÖYÜN|KIYISINDA",
+   "sag_ikon": "ay",
+   "kaynak": "Kaynak: Yüksel ve Ambarlı 2024"
+  },
+  {
+   "ad": "g3_114",
+   "tur": "rakam",
+   "cumle": 114,
+   "buyuk": "%8–10",
+   "alt": "DİŞİLER ERKEKLERDEN BU KADAR KÜÇÜK",
+   "kaynak": "Kaynak: Erkan ve ark. 2018"
+  },
+  {
+   "ad": "g3_116",
+   "tur": "rakam",
+   "cumle": 116,
+   "buyuk": "3.400–4.000",
+   "boy": 260,
+   "birim": "AYI",
+   "alt": "TÜRKİYE İÇİN BİR TAHMİN",
+   "kaynak": "Kaynak: Erkan ve ark. 2018"
+  },
+  {
+   "ad": "g3_117",
+   "tur": "bolgeler",
+   "cumle": 117,
+   "baslik": "AYI EN ÇOK NEREDE YAŞIYOR?",
+   "altin": [
+    "KARADENİZ",
+    "DOĞU ANADOLU"
+   ],
+   "kaynak": "Kaynak: Yüksel ve Ambarlı 2024"
+  },
+  {
+   "ad": "g3_118",
+   "tur": "bolgeler",
+   "cumle": 118,
+   "baslik": "AYI EN ÇOK NEREDE YAŞIYOR?",
+   "altin": [
+    "KARADENİZ",
+    "DOĞU ANADOLU"
+   ],
+   "soluk": [
+    "KUZEYBATI ANADOLU",
+    "AKDENİZ"
+   ],
+   "soluk_etiket": "kısmen",
+   "kaynak": "Kaynak: Yüksel ve Ambarlı 2024"
+  },
+  {
+   "ad": "g3_119",
+   "tur": "alinti",
+   "cumle": 119,
+   "etiket": "AYNI DERLEME",
+   "yazi": "GÜNCEL|*VERİ YOK",
+   "boy": 150,
+   "kaynak": "Kaynak: Erkan ve ark. 2018"
+  },
+  {
+   "ad": "g3_120",
+   "tur": "rakam",
+   "cumle": 120,
+   "buyuk": "2.000+",
+   "birim": "AYI",
+   "alt": "KUZEYDOĞU ANADOLU'DAKİ ANA NÜFUS",
+   "kaynak": "Kaynak: Ambarlı ve ark. 2018"
+  },
+  {
+   "ad": "g3_121",
+   "tur": "alinti",
+   "cumle": 121,
+   "yazi": "KESİN SAYIYI|*KİMSE BİLMİYOR",
+   "boy": 140
+  },
+  {
+   "ad": "g3_124",
+   "tur": "rakam",
+   "cumle": 124,
+   "buyuk": "48",
+   "birim": "AYI",
+   "alt": "ARTVİN VE BAYBURT'TA EN AZ",
+   "kaynak": "Kaynak: Ambarlı ve ark. 2018"
+  },
+  {
+   "ad": "g3_125",
+   "tur": "rakam",
+   "cumle": 125,
+   "buyuk": "20",
+   "birim": "AYI / 100 KM²",
+   "alt": "ARTVİN'DE BİR VADİDEKİ ÖRNEKLEMEDEN",
+   "kaynak": "Kaynak: Ambarlı ve ark. 2018"
+  },
+  {
+   "ad": "g3_126",
+   "tur": "alinti",
+   "cumle": 126,
+   "etiket": "ARTVİN",
+   "yazi": "AYI YOĞUNLUĞU|*DÜNYANIN EN YÜKSEKLERİ|ARASINDA OLABİLİR",
+   "kaynak": "Kaynak: Ambarlı ve ark. 2018"
+  },
+  {
+   "ad": "g3_127",
+   "tur": "alinti",
+   "cumle": 127,
+   "etiket": "KAÇKAR ÇALIŞMASI",
+   "yazi": "GELECEKLERİNİ|TAM DEĞERLENDİRMEK|*HENÜZ MÜMKÜN DEĞİL",
+   "kaynak": "Kaynak: Ambarlı ve ark. 2018"
+  },
+  {
+   "ad": "g3_130",
+   "tur": "alinti",
+   "cumle": 130,
+   "etiket": "GENETİK SONUÇLAR",
+   "yazi": "AYILAR|YAŞAM ALANI PARÇALARI|*ARASINDA GEZİYOR",
+   "kaynak": "Kaynak: Ambarlı ve ark. 2018"
+  },
+  {
+   "ad": "g3_139",
+   "tur": "bolgeler",
+   "cumle": 139,
+   "baslik": "SAYISININ ARTTIĞI GÖZLENEN YERLER",
+   "altin": [
+    "ORTA ANADOLU"
+   ],
+   "kaynak": "Kaynak: Erkan ve ark. 2018"
+  },
+  {
+   "ad": "g3_140",
+   "tur": "bolgeler",
+   "cumle": 140,
+   "baslik": "SAYISININ ARTTIĞI GÖZLENEN YERLER",
+   "altin": [
+    "ORTA ANADOLU",
+    "AKDENİZ",
+    "EGE"
+   ],
+   "kaynak": "Kaynak: Erkan ve ark. 2018"
+  },
+  {
+   "ad": "g3_150",
+   "tur": "alinti",
+   "cumle": 150,
+   "yazi": "BAŞKA ÜLKELERDEN|*BİR UYARI",
+   "boy": 140
+  },
+  {
+   "ad": "g3_160",
+   "tur": "liste",
+   "cumle": 160,
+   "baslik": "CEVAP ÜÇLÜ",
+   "ogeler": [
+    "AÇLIK",
+    "KOKU",
+    "DARALAN YAŞAM ALANI"
+   ]
+  },
+  {
+   "ad": "g3_163",
+   "tur": "rakam",
+   "cumle": 163,
+   "buyuk": "ARALIK",
+   "alt": "KIŞ UYKUSU GENELLİKLE BU AYDA BAŞLIYOR",
+   "kaynak": "Kaynak: Erkan ve ark. 2018"
+  },
+  {
+   "ad": "g3_176",
+   "tur": "alinti",
+   "cumle": 176,
+   "etiket": "BAŞKA BİR KAYNAK",
+   "yazi": "DÖLLENMİŞ YUMURTA|*AYLARCA|RAHME TUTUNMUYOR",
+   "kaynak": "Kaynak: Amerikan Milli Park Servisi"
+  },
+  {
+   "ad": "g3_180",
+   "tur": "rakam",
+   "cumle": 180,
+   "buyuk": "BİRKAÇ YÜZ",
+   "birim": "GRAM",
+   "boy": 250,
+   "alt": "YENİ DOĞAN YAVRU|KİMİ ZAMAN DAHA DA HAFİF",
+   "kaynak": "Kaynak: Amerikan Milli Park Servisi"
+  },
+  {
+   "ad": "g3_197",
+   "tur": "alinti",
+   "cumle": 197,
+   "etiket": "REHBER",
+   "yazi": "NADİR AMA|*AĞIR YARALANMAYA VE|ÖLÜME YOL AÇABİLİR",
+   "boy": 100,
+   "kaynak": "Kaynak: Amerikan Milli Park Servisi"
+  },
+  {
+   "ad": "g3_198",
+   "tur": "alinti",
+   "cumle": 198,
+   "etiket": "DERLEME",
+   "yazi": "KAÇMAK|*SALDIRIYA|YOL AÇABİLİR",
+   "kaynak": "Kaynak: Erkan ve ark. 2018"
+  },
+  {
+   "ad": "g3_204",
+   "tur": "liste",
+   "cumle": 204,
+   "baslik": "REHBER: BOZ AYI SALDIRIRSA",
+   "ogeler": [
+    "ÇANTA SIRTTA, YÜZÜSTÜ YAT",
+    "ELLER ENSE ÜSTÜNDE, HAREKETSİZ KAL",
+    "SALDIRI SÜRERSE KARŞI KOY",
+    "BİRKAÇ DAKİKA KALKMA, BEKLE"
+   ],
+   "goster": 1,
+   "vurgu": 0,
+   "boy": 80,
+   "kaynak": "Kaynak: Amerikan Milli Park Servisi"
+  },
+  {
+   "ad": "g3_205",
+   "tur": "liste",
+   "cumle": 205,
+   "baslik": "REHBER: BOZ AYI SALDIRIRSA",
+   "ogeler": [
+    "ÇANTA SIRTTA, YÜZÜSTÜ YAT",
+    "ELLER ENSE ÜSTÜNDE, HAREKETSİZ KAL",
+    "SALDIRI SÜRERSE KARŞI KOY",
+    "BİRKAÇ DAKİKA KALKMA, BEKLE"
+   ],
+   "goster": 2,
+   "vurgu": 1,
+   "boy": 80,
+   "kaynak": "Kaynak: Amerikan Milli Park Servisi"
+  },
+  {
+   "ad": "g3_206",
+   "tur": "liste",
+   "cumle": 206,
+   "baslik": "REHBER: BOZ AYI SALDIRIRSA",
+   "ogeler": [
+    "ÇANTA SIRTTA, YÜZÜSTÜ YAT",
+    "ELLER ENSE ÜSTÜNDE, HAREKETSİZ KAL",
+    "SALDIRI SÜRERSE KARŞI KOY",
+    "BİRKAÇ DAKİKA KALKMA, BEKLE"
+   ],
+   "goster": 3,
+   "vurgu": 2,
+   "boy": 80,
+   "kaynak": "Kaynak: Amerikan Milli Park Servisi"
+  },
+  {
+   "ad": "g3_207",
+   "tur": "liste",
+   "cumle": 207,
+   "baslik": "REHBER: BOZ AYI SALDIRIRSA",
+   "ogeler": [
+    "ÇANTA SIRTTA, YÜZÜSTÜ YAT",
+    "ELLER ENSE ÜSTÜNDE, HAREKETSİZ KAL",
+    "SALDIRI SÜRERSE KARŞI KOY",
+    "BİRKAÇ DAKİKA KALKMA, BEKLE"
+   ],
+   "goster": 4,
+   "vurgu": 3,
+   "boy": 80,
+   "kaynak": "Kaynak: Amerikan Milli Park Servisi"
+  },
+  {
+   "ad": "g3_208",
+   "tur": "ikili",
+   "cumle": 208,
+   "baslik": "REHBERE GÖRE SALDIRI ANINDA",
+   "sol_etiket": "BOZ AYI",
+   "sol": "YÜZÜSTÜ|YAT",
+   "sag_etiket": "KARA AYI (AMERİKA)",
+   "sag": "KARŞI|KOY",
+   "kaynak": "Kaynak: Amerikan Milli Park Servisi"
+  },
+  {
+   "ad": "g3_210",
+   "tur": "alinti",
+   "cumle": 210,
+   "etiket": "DİKKAT",
+   "yazi": "BU BÖLÜM YALNIZCA|*AMERİKAN REHBERİNE|DAYANIYOR"
+  },
+  {
+   "ad": "g3_211",
+   "tur": "alinti",
+   "cumle": 211,
+   "yazi": "TÜRKİYE'DE SINANDIĞINA DAİR|*KAYNAK BULAMADIK",
+   "boy": 100
+  },
+  {
+   "ad": "g3_213",
+   "tur": "ikili",
+   "cumle": 213,
+   "sol_etiket": "KOVAN",
+   "sol": "BAL VE|LARVA",
+   "sol_ikon": "kovan",
+   "sag_etiket": "BAHÇE",
+   "sag": "MEYVE VE|TOHUM",
+   "sag_ikon": "agac"
+  },
+  {
+   "ad": "g3_215",
+   "tur": "rakam",
+   "cumle": 215,
+   "buyuk": "YİYECEK",
+   "alt": "ÜÇ YOLUN ORTAK NOKTASI"
   }
  ]
 }

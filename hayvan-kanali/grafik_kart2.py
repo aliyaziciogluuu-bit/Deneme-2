@@ -313,7 +313,114 @@ def ust_bolum(a):
         x += f.getlength(k + " ") / S
     return im.resize((w, h), Image.LANCZOS)
 
-TURLER = {"yol_ikon": yol_ikon, "mevsim": mevsim, "ust_rakam": ust_rakam, "bolum": bolum, "karsilastir": karsilastir, "ust_bolum": ust_bolum}
+def _baslik(d, s, y=190):
+    if s:
+        metin(d, (W / 2, y), s, fa(70), BEYAZ, aralik=6)
+        d.line([P(W / 2 - 90, y + 72), P(W / 2 + 90, y + 72)], fill=ALTIN, width=5 * S)
+
+
+def _kaynak(d, s):
+    if s:
+        metin(d, (W / 2, 1180), s, fi(40), SOLUK)
+
+
+def rakam(a):
+    """Tam ekran rakam kartı (13 Ara): büyük altın rakam + küçük birim, altında açıklama ve kaynak."""
+    im = zemin(); d = ImageDraw.Draw(im)
+    _baslik(d, a.get("baslik"))
+    f = fa(a.get("boy", 330)); fb = fa(110)
+    gen = f.getlength(a["buyuk"]) / S + (fb.getlength(" " + a["birim"]) / S if a.get("birim") else 0)
+    x = W / 2 - gen / 2
+    d.text(P(x, 640), a["buyuk"], font=f, fill=ALTIN, anchor="lm")
+    if a.get("birim"):
+        d.text(P(x + f.getlength(a["buyuk"]) / S + 30, 690), a["birim"], font=fb, fill=ALTIN, anchor="lm")
+    y = 900
+    for t in a.get("alt", "").split("|"):
+        if t:
+            metin(d, (W / 2, y), t, fa(72), BEYAZ, aralik=4); y += 100
+    _kaynak(d, a.get("kaynak"))
+    return bitir(im)
+
+
+def alinti(a):
+    """Kaynak/alıntı kartı (13 Ara): üstte küçük altın etiket, ortada büyük beyaz yazı ("|" satır, "*" ile başlayan satır altın)."""
+    im = zemin(); d = ImageDraw.Draw(im)
+    satirlar = a["yazi"].split("|")
+    boy = a.get("boy", 120 if len(satirlar) <= 3 else 100)
+    ara = boy * 1.25
+    y0 = 700 - (len(satirlar) - 1) * ara / 2
+    if a.get("etiket"):
+        metin(d, (W / 2, y0 - 190), a["etiket"], fa(54), ALTIN, aralik=8)
+        d.line([P(W / 2 - 70, y0 - 130), P(W / 2 + 70, y0 - 130)], fill=ALTIN, width=4 * S)
+    for i, t in enumerate(satirlar):
+        altin = t.startswith("*")
+        metin(d, (W / 2, y0 + i * ara), t.lstrip("*"), fa(boy), ALTIN if altin else BEYAZ, aralik=4)
+    _kaynak(d, a.get("kaynak"))
+    return bitir(im)
+
+
+def liste(a):
+    """Numaralı liste (13 Ara). "vurgu": kaçıncı madde altın (0'dan); "goster": ilk kaç madde görünsün (artarak açılan liste)."""
+    im = zemin(); d = ImageDraw.Draw(im)
+    _baslik(d, a.get("baslik"))
+    ogeler = a["ogeler"][: a.get("goster", len(a["ogeler"]))]
+    n = len(a["ogeler"])
+    ara = min(200, 700 / max(1, n))
+    y0 = 680 - (n - 1) * ara / 2
+    vurgu = a.get("vurgu", -1)
+    for i, t in enumerate(ogeler):
+        y = y0 + i * ara
+        v = i == vurgu or vurgu == -1
+        renk = ALTIN if v else SOLUK
+        d.ellipse([P(420 - 58, y - 58), P(420 + 58, y + 58)], outline=renk, width=6 * S)
+        metin(d, (420, y + 4), str(i + 1), fa(70), renk)
+        d.text(P(540, y + 4), t, font=fa(a.get("boy", 92)), fill=BEYAZ if v else SOLUK, anchor="lm")
+    _kaynak(d, a.get("kaynak"))
+    return bitir(im)
+
+
+def ikili(a):
+    """İki yan yana kutu, ikisi de doğru bilgi (✗/✓ yok) (13 Ara): gündüz/gece, boz/kara ayı."""
+    im = zemin(); d = ImageDraw.Draw(im)
+    _baslik(d, a.get("baslik"))
+    for i, (etiket, yazi, ik) in enumerate(((a["sol_etiket"], a["sol"], a.get("sol_ikon")),
+                                            (a["sag_etiket"], a["sag"], a.get("sag_ikon")))):
+        cx = W / 2 + (-1 if i == 0 else 1) * 560
+        d.rounded_rectangle([P(cx - 470, 380), P(cx + 470, 1100)], radius=40 * S, fill=(14, 22, 36), outline=ALTIN, width=5 * S)
+        if ik == "gunes":
+            d.ellipse([P(cx - 70, 450), P(cx + 70, 590)], fill=ALTIN)
+        elif ik:
+            IKON[ik](d, cx, 520, 75)
+        metin(d, (cx, 680), etiket, fa(58), ALTIN, aralik=5)
+        y = 830 if len(yazi.split("|")) > 1 else 880
+        for t in yazi.split("|"):
+            metin(d, (cx, y), t, fa(92), BEYAZ, aralik=3); y += 120
+    _kaynak(d, a.get("kaynak"))
+    return bitir(im)
+
+
+def bolgeler(a):
+    """Bölge kartı (13 Ara): altın kutular = ana bölgeler, soluk çerçeveli kutular = "kısmen" (harita yerine; sınır çizmiyoruz)."""
+    im = zemin(); d = ImageDraw.Draw(im)
+    _baslik(d, a.get("baslik"))
+    sira = [(t, True) for t in a.get("altin", [])] + [(t, False) for t in a.get("soluk", [])]
+    f = fa(84)
+    ara = 190
+    y0 = 720 - (len(sira) - 1) * ara / 2
+    for i, (t, ana) in enumerate(sira):
+        y = y0 + i * ara
+        gen = f.getlength(t) / S + 140
+        d.rounded_rectangle([P(W / 2 - gen / 2, y - 72), P(W / 2 + gen / 2, y + 72)], radius=72 * S,
+                            fill=ALTIN if ana else None, outline=ALTIN if ana else SOLUK, width=5 * S)
+        metin(d, (W / 2, y + 4), t, f, (12, 16, 24) if ana else SOLUK, aralik=3)
+        if not ana and a.get("soluk_etiket"):
+            d.text(P(W / 2 + gen / 2 + 40, y + 4), a["soluk_etiket"], font=fi(46), fill=SOLUK, anchor="lm")
+    _kaynak(d, a.get("kaynak"))
+    return bitir(im)
+
+
+TURLER = {"yol_ikon": yol_ikon, "mevsim": mevsim, "ust_rakam": ust_rakam, "bolum": bolum, "karsilastir": karsilastir,
+          "ust_bolum": ust_bolum, "rakam": rakam, "alinti": alinti, "liste": liste, "ikili": ikili, "bolgeler": bolgeler}
 
 
 def bas(klasor, g, png):
