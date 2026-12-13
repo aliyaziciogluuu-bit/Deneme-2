@@ -463,3 +463,5 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - 12.12.2026 23:15 – Cümle cümle kesip sabit sessizlikle birleştirmek nefesleri yarıda bırakır; kanal sahibi "gariplik" duydu. Uzun belgeselde video.py "dogal_akis": true kullan; tek cümle yeniden okutma o sahnede doğal akışı bozar, gerekirse sahneyi baştan okut.
 
 - 13.12.2026 09:55 — Gemini/Algenib bazı kalıpları hep yanlış okuyor: "söyledi"→"söylüyor", "kaçmalı mısın" (cümle ortasında)→"kaçmalamasın", "boz ayıyı"→"bozayı/Boza'yı", "geceleyin"→"geceliğin", "sorunlu"→"sorumlu", "dokunan ayıyı"→"dokunana yayıp". Seslendirmeden ÖNCE metni bu listeye göre tara ve sadeleştir (fiilsiz cümle, "boz ayı" yalın hâl); aynı kelime iki turda yanlışsa yeniden okutma, metni değiştir.
+
+- 13.12.2026 12:00 — "Birebir" kontrolü yalnız kart/kapak/ses için yapıldı, GÖRÜNTÜ ORANI ve MÜZİK atlandı: kanca önizlemesinde müzik vardı, tam videoda yoktu; ayı görüntüsü %42 kaldı. Kural: tam videoyu kurmadan önce faunablink_birebir.md her satırı sayıyla kontrol edilir (konu hayvan oranı ≥%75, müzik bütün videoda).

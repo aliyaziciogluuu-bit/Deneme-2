@@ -45,9 +45,10 @@
   "hazir": "kapak.jpg = kapak_P3.jpg (kapak_paleoz.py, 12.12.2026); video.py kapak yazmaz"
  },
  "ambiyans": {
-  "dosya": "../sesler/bahce_kuslar.ogg",
-  "seviye": 0.05,
-  "kaynak": "Kanal tarafından sentezlendi, telifsiz"
+  "dosya": "../sesler/boz_muzik_ilk1dk.ogg",
+  "seviye": 0.12,
+  "kaynak": "Müzik: awrmacd 'Orchestral Suspense Loop 1' (CC0), doğa sesi: neverak 'Forest Night Ambience' (CC0), Freesound",
+  "not": "13.12.2026: kancadaki gerilimli müzik bütün videoya (FAUNABLINK #10: sessiz an yok)"
  },
  "baslik_secenekleri": [
   "Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın?",
