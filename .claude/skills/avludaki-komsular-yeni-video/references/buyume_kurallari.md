@@ -40,6 +40,19 @@ Yeni bir düşüş verisi geldikçe (izleyici-kopma-haritasi) bu listeye madde e
 - 15–30 sn: videonun vaadi (ne öğreneceğini söyle), cevabı verme.
 - Shorts'ta verilen vaat, bağlı uzun videonun ilk 5–10 saniyesinde karşılanır.
 
+### 2a. Uzun video açılış kalıbı (13.12.2026 18:44, kanal sahibi kararı: "bundan sonra açılışı bu şekilde kural ekle"; kaynak: FAUNABLINK ve Paleoz transkriptleri, kanal/veri/rakip_anlatim_2026-12-13.md; ilk uygulama 17-boz-ayi)
+Her uzun video şu sırayla açılır:
+1. **0. sn – hayvan + üstünlük:** İlk kare hayvanın yüzü. İlk cümle "Bu bir X." ve tek bir üstünlük ya da şaşırtıcı ölçü verir ("Türkiye'de ondan büyük yabani kara memelisi yok.").
+2. **Tarihli gerçek olay ve en sert doğru ayrıntı:** Ay, yıl, yer ve geçmiş zaman kullanılır. Olayın çarpıcı SONUCU hemen söylenir ("Ayı onu dizinin altından ısırdı."). Bu cevap değil kancadır. Ayrıntı kaynak sayfasında birebir yazılı olmalıdır. Abartı yasak, en sert doğru ayrıntı serbest.
+3. **Başlıktaki soru:** "O anda çoğumuzun aklından aynı soru geçer: …?"
+4. **Bize bağla:** "Bu hayvan yalnız orada yaşamıyor; … senin köyünün kıyısında da."
+5. **Kanal selamı + kanıt sözü:** "Avludaki Komşular'a hoş geldin. Bugün korku hikâyelerini bir kenara bırakıp kayıtlara ve araştırmalara kulak vereceğiz."
+6. **Görev cümlesi + ters köşe sorusu:** "X'in üç yolunu izleyeceğiz…" ve "Oysa … Peki neden …?"
+7. **Açık döngü:** "Sonunda da o grubun / o kişinin ne yaptığını göreceğiz." Asıl cevap (ne yapılmalı, olay nasıl bitti) videonun sonuna saklanır. Kapanışta bu olaya dönülür.
+- Girişte sonuç verilir, cevap verilmez. "Kaçma, sprey kullan" gibi asıl cevap girişte YASAKTIR.
+- Giriş en geç 0:40'ta biter.
+- Olay yoksa (tarihli kayıt bulunamazsa) 2. adımda kaynaklı en çarpıcı tek bulgu kullanılır. Varsayımsal "Düşün:" sahnesiyle açılmaz.
+
 ## 3. Başlık (paketleme, metin editörü denetler)
 - Arama sorgusu başlıkta birebir: "Yarasa Saça Yapışır mı?", "Kurbağaya Dokunmak Siğil Yapar mı?".
 - Ardından **cevabı vermeyen** merak parantezi: "(Bacaklarına Ne Oldu?)" doğru, "(Yılan Bile Değil)" yanlış.

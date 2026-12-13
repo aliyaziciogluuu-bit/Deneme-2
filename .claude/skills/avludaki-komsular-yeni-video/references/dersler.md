@@ -115,6 +115,14 @@ Biçim: tarih ve video · ne oldu · kural · sorumlu.
 
 ## Ofis onay turlarından gelen dersler
 
+- **13.12.2026 18:44 – Açılış kalıbı (17-boz-ayi):**
+  - Rakipler (FAUNABLINK, Paleoz) tarihli gerçek olayla açıyor ve olayın çarpıcı sonucunu hemen söylüyor. Asıl cevabı sona saklıyorlar.
+  - Kanal sahibi bunu kural yaptı (buyume_kurallari 2a).
+  - Ders: "Çarpıcı" ile "abartı" farklı. "Burun buruna geldi" abartıydı ve kontrolcü RET verdi. "Ayı onu dizinin altından ısırdı" kaynakta birebir yazıyor ve daha çarpıcı. Önce kaynaktaki en sert doğru ayrıntıyı ara.
+- **13.12.2026 18:44 – Rakip tarzı yeniden yazım (bilgi kontrolü 1. tur RET):**
+  - Akıcılık için eklenen "çünkü / bu yüzden / yani / sonuç olarak" bağları ve yeni ad-yıl atıfları yeni iddia sayılır. Her biri kaynak sayfasında ayrıca doğrulanır.
+  - Örnek hata: makalenin yayın yılı, örnek toplama yılı yerine yazılmıştı.
+
 - **19 Kasım, 05 baykuş, Tur 1 (metin editörü RET):** Shorts'un ilk cümlesi uzun videodan olduğu gibi alınmıştı ("Anadolu'da baykuşun ötmesi…"). Başlığın sorusunu cevaplamıyordu, cevap en sondaydı.
   - **Kural:** Shorts'un ilk cümlesi başlığın sorusunu doğrudan cevaplar ya da şaşırtıcı bir sayı verir. Uzun videodan kopyalanan ilk cümle Shorts kancası sayılmaz.
   - Sorumlu: senarist, metin editörü.
