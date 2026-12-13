@@ -296,9 +296,20 @@ def yukleme_yaz(senaryo, cumleler, yol: pathlib.Path):
     satirlar = ["BAŞLIK", senaryo["baslik"], "", "AÇIKLAMA", senaryo.get("aciklama", "")]
     if not senaryo.get("dikey") and len(bolumler) >= 3:  # Shorts'ta bölüm olmaz; YouTube en az 3 bölüm ister (fragman tek bölüm)
         satirlar += ["", "Bölümler:"] + [f"{t // 60}:{t % 60:02d} {ad}" for t, ad in bolumler]
-    if senaryo.get("yorum_sorusu"):
+    paleoz = bool(senaryo.get("kaynak_gruplari"))  # 13 Ara: Paleoz birebir — konuya göre gruplu kaynak, yorum sorusu en sonda
+    if senaryo.get("yorum_sorusu") and not paleoz:
         satirlar += ["", "🌿 " + senaryo["yorum_sorusu"]]
-    if senaryo.get("kaynaklar"):  # Shorts'ta kaynak açıklamanın içinde
+    if senaryo.get("kaynaklar") and paleoz:
+        kalan = list(senaryo["kaynaklar"])
+        satirlar += ["", "KAYNAKLAR"]
+        for grup, desenler in senaryo["kaynak_gruplari"].items():
+            secilen = [k for k in kalan if any(re.search(d, k, re.I) for d in desenler)]
+            if secilen:
+                satirlar += ["", grup] + [f"- {k}" for k in secilen]
+                kalan = [k for k in kalan if k not in secilen]
+        if kalan:
+            satirlar += ["", "Diğer"] + [f"- {k}" for k in kalan]
+    elif senaryo.get("kaynaklar"):  # Shorts'ta kaynak açıklamanın içinde
         satirlar += ["", "Kaynaklar:"] + [f"- {k}" for k in senaryo["kaynaklar"]]
     gercek = gercek_kunye(yol.parent)
     if gercek:  # gerçek fotoğraf atıfları (CC BY / BY-SA lisansı gereği yazar + lisans + adres)
@@ -323,6 +334,8 @@ def yukleme_yaz(senaryo, cumleler, yol: pathlib.Path):
             satirlar += ["", senaryo["imza"].strip()]
     elif imza.exists() and senaryo.get("tur") != "dizi":  # 3 Ara: kanal imzası dizi (Tezgâh TV) videolarına girmesin
         satirlar += ["", imza.read_text(encoding="utf-8").strip()]
+    if paleoz and senaryo.get("yorum_sorusu"):  # Paleoz: açıklamanın son satırı tek yorum sorusu
+        satirlar += ["", "🌿 " + senaryo["yorum_sorusu"]]
     satirlar += ["", "ETİKETLER", ", ".join(senaryo.get("etiketler", []))]
     yol.write_text("\n".join(satirlar) + "\n", encoding="utf-8")
 

@@ -419,8 +419,24 @@ def bolgeler(a):
     return bitir(im)
 
 
+def ust_yer(a):
+    """Paleoz tarzı yer/zaman bandı (13 Ara): sol üstte altın çizgi + büyük beyaz yer adı + altın tarih. Altyazıya (alt kenar) değmez."""
+    w, h = 1920, 1080
+    im = Image.new("RGBA", (w * S, h * S), (0, 0, 0, 0))
+    gol = Image.new("L", (w * S, h * S), 0)
+    ImageDraw.Draw(gol).ellipse([-int(0.30 * w * S), -int(0.45 * h * S), int(0.60 * w * S), int(0.45 * h * S)], fill=140)
+    im.putalpha(gol.filter(ImageFilter.GaussianBlur(140 * S)))
+    d = ImageDraw.Draw(im)
+    x, y = 110, 96
+    d.line([P(x, y), P(x + 90, y)], fill=ALTIN + (255,), width=5 * S)
+    d.text(P(x, y + 26), a["yer"], font=fa(64), fill=BEYAZ + (255,), anchor="lt")
+    if a.get("alt"):
+        d.text(P(x + 2, y + 112), a["alt"], font=fa(42), fill=ALTIN + (255,), anchor="lt")
+    return im.resize((w, h), Image.LANCZOS)
+
+
 TURLER = {"yol_ikon": yol_ikon, "mevsim": mevsim, "ust_rakam": ust_rakam, "bolum": bolum, "karsilastir": karsilastir,
-          "ust_bolum": ust_bolum, "rakam": rakam, "alinti": alinti, "liste": liste, "ikili": ikili, "bolgeler": bolgeler}
+          "ust_bolum": ust_bolum, "rakam": rakam, "alinti": alinti, "liste": liste, "ikili": ikili, "bolgeler": bolgeler, "ust_yer": ust_yer}
 
 
 def bas(klasor, g, png):
@@ -448,7 +464,7 @@ def main():
     for g in json.loads((klasor / "grafikler2.json").read_text(encoding="utf-8"))["grafikler"]:
         if len(arg) > 1 and g["ad"] not in arg[1:]:
             continue
-        ust = g["tur"] in ("ust_rakam", "ust_bolum")  # saydam katman → görüntü üstüne basılır
+        ust = g["tur"] in ("ust_rakam", "ust_bolum", "ust_yer")  # saydam katman → görüntü üstüne basılır
         png = cikti / (f"_{g['ad']}_katman.png" if ust else f"{g['ad']}.png")
         TURLER[g["tur"]](g).save(png)
         print("yazıldı:", png)
