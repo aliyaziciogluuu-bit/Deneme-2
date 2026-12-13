@@ -469,3 +469,5 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - 13.12.2026 11:55 — Abone kuralını "ilk 60 sn yok" diye dar okudum, 3:56da çağrı bıraktım. Kanal sahibinin isteği çağrının hiç olmaması (FAUNABLINK da sözlü çağrı yapmıyor). Kural metin_kontrol HATAsına çevrildi.
 
 - 13.12.2026 12:12 — Bilgi kontrolü: tek bir yere (Katmai/Brooks) ait kaynak bilgisi cümlede "Katmaide/Brooksta" çerçevesini kaybetmesin; yeni sahne eklenince eski sahnelerle tarih/sayı çelişkisi taranır; düzeltmede eklenen cümle kaynağın koşul sözcüğünü (mümkünse, bazen) korur.
+
+- 13.12.2026 12:36 — İzleyici kaybı denetiminde (metin editörü) silinen cümleler arasında uyarı, kapsam ("Amerikan rehberi", "Şavşat çalışması") ve başvuru ("bölgendeki … şube müdürlüğü") cümleleri KORUNUR; atıf kaldırılan her cümle "tek bölge/tek kaynak mı?" diye taranır, öyleyse bölge adı ya da "çoğu/bazı/-abilir" tek kelimeyle geri eklenir. Silme listesi eski+yeni metinle bilgi kontrolüne verilir.

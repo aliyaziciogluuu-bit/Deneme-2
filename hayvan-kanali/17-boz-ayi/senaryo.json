@@ -461,7 +461,7 @@
      "goruntu": "hives hillside"
     },
     {
-     "yazi": "Ayı geceleri beslenmeyi seviyor.",
+     "yazi": "Bazı ayılar geceleri beslenmeyi tercih ediyor.",
      "goruntu": "dark forest night",
      "eski_yazi": "Ayının geceleri beslenmeyi sevdiği de yazılıyor."
     },
@@ -532,7 +532,7 @@
      "goruntu": "brown bear looking"
     },
     {
-     "yazi": "İnsanı tanıyınca uzaklaşmayı tercih ediyor.",
+     "yazi": "Çoğu ayı, insanı duyunca uzaklaşmayı tercih ediyor.",
      "goruntu": "brown bear walking away forest",
      "eski_yazi": "Derlemeye göre ayı, insanı tanıyınca uzaklaşmayı tercih ediyor."
     },
@@ -652,7 +652,7 @@
      "goruntu": "farmer night watch field"
     },
     {
-     "yazi": "Ayı için en uygun yükseklik bin ile iki bin metre.",
+     "yazi": "Şavşat'ta ayı için en uygun yükseklik bin ile iki bin metre.",
      "goruntu": "mountain forest slope aerial",
      "eski_yazi": "Çalışma ayı için en uygun yüksekliği bin ile iki bin metre buldu."
     },
@@ -682,7 +682,7 @@
      "eski_yazi": "Rehbere göre boz ayı karışık beslenen bir hayvan."
     },
     {
-     "yazi": "Baharda çayırlarda ot ve kök kazıyor.",
+     "yazi": "Baharda çayırlarda ot ve kök kazıyabiliyor.",
      "goruntu": "spring meadow grass shoots",
      "eski_yazi": "Rehbere göre ayılar baharda çayırlarda ot ve kök kazıyor."
     },
@@ -700,7 +700,7 @@
      "goruntu": "corn field night"
     },
     {
-     "yazi": "Boz ayılar insanın ektiği mısırı da yiyor.",
+     "yazi": "Dünyada boz ayılar insanın ektiği mısırı da yiyebiliyor.",
      "goruntu": "corn field close up",
      "eski_yazi": "Bir başka kaynağa göre boz ayılar insanın ektiği mısırı da yiyor."
     },
@@ -718,7 +718,7 @@
      "goruntu": "brown bear walking meadow"
     },
     {
-     "yazi": "Bir nedeni, somon ve et bulmanın zor olması.",
+     "yazi": "Bir nedeni, somon ve et bulmanın zor olması sayılıyor.",
      "goruntu": "salmon river",
      "eski_yazi": "Derlemeye göre bunun bir nedeni, somon ve et bulmanın zor olması."
     },
@@ -747,7 +747,7 @@
      "goruntu": "grafik: aynı harita, Kuzeybatı Anadolu ve Akdeniz açık altın"
     },
     {
-     "yazi": "Ama güncel veri yok.",
+     "yazi": "Ama bu tahminin dayandığı güncel veri eksik.",
      "goruntu": "grafik: aynı kart, soru işareti",
      "eski_yazi": "Aynı derleme güncel veri olmadığını da yazıyor."
     },
@@ -794,7 +794,7 @@
      "goruntu": "dam construction aerial"
     },
     {
-     "yazi": "Hidroelektrik santralleri, yol yapımı ve madencilik ayının evini küçültüyor.",
+     "yazi": "Hidroelektrik santralleri, yol yapımı ve madencilik ayının evini küçültebilir.",
      "goruntu": "road construction mountain aerial",
      "eski_yazi": "Hidroelektrik santralleri, yol yapımı ve madencilik bunların arasında."
     },
@@ -841,13 +841,9 @@
      "eski_yazi": "Derlemeye göre yemek kokuları, ayının arılık çevresinde görülmesini artırıyor."
     },
     {
-     "yazi": "Yayla turizmi arttı; bu da nedenlerden biri.",
+     "yazi": "Yayla turizmi arttı; bu da ayının yaklaşmasının nedenlerinden biri olabilir.",
      "goruntu": "highland plateau tents",
      "eski_yazi": "Yayla turizmi arttı, derleme bunu da sebep sayıyor."
-    },
-    {
-     "yazi": "Yazın yaylacıların baskısı bunun nedenlerinden biri olabilir.",
-     "goruntu": "highland village summer herd"
     },
     {
      "yazi": "Tarım alanları da genişledi.",
@@ -1031,9 +1027,10 @@
      "goruntu": "Katmai two bears near falls"
     },
     {
-     "yazi": "Ayılar çoğu durumda kavgadan kaçınıyor.",
+     "yazi": "Katmai'da ayılar çoğu durumda kavgadan kaçınıyor.",
      "goruntu": "Katmai bears standing apart falls",
-     "eski_yazi": "Park yönetimine göre ayılar çoğu durumda kavgadan kaçınıyor."
+     "eski_yazi": "Park yönetimine göre ayılar çoğu durumda kavgadan kaçınıyor.",
+     "ses": "Katmay'da ayılar çoğu durumda kavgadan kaçınıyor."
     },
     {
      "yazi": "Çünkü pençeleri ve dişleri birbirine ciddi yara açabiliyor.",
@@ -1115,9 +1112,8 @@
      "goruntu": "Katmai dominant bear ears upright"
     },
     {
-     "yazi": "Büyük olasılıkla bir savunma işareti.",
+     "yazi": "Yatık kulaklar büyük olasılıkla bir savunma işareti.",
      "goruntu": "Katmai bear ears flattened close up",
-     "ses": "Büyük olasılıkla bir savunma işareti.",
      "eski_yazi": "Katmai rehberi bunu büyük olasılıkla savunma işareti sayıyor."
     },
     {
@@ -1212,7 +1208,7 @@
      "goruntu": "hikers mountain trail group"
     },
     {
-     "yazi": "Çoğu karşılaşma yaralanmasız bitiyor, saldırılar nadir.",
+     "yazi": "Amerikan parklarında çoğu karşılaşma yaralanmasız bitiyor, saldırılar nadir.",
      "goruntu": "brown bear walking away forest",
      "eski_yazi": "Rehber, çoğu ayı karşılaşmasının yaralanmasız bittiğini de yazıyor."
     },
@@ -1222,7 +1218,7 @@
      "eski_yazi": "Ama ağır yaralanmaya ve ölüme yol açabildiği de belirtiliyor."
     },
     {
-     "yazi": "Kısa cevap: kaçmak saldırıya yol açabilir.",
+     "yazi": "Kaçmalı mıydın? Kısa cevap: kaçmak saldırıya yol açabilir.",
      "goruntu": "grafik: büyük kart: KAÇMAK?",
      "eski_yazi": "Okuduğumuz derleme kaçmanın saldırıya yol açabileceğini yazıyor."
     },
@@ -1250,12 +1246,12 @@
      "goruntu": "grafik: aynı kart, KARA AYI"
     },
     {
-     "yazi": "Sinsice izleyen ayıda da rehber mücadeleyi yazıyor.",
+     "yazi": "Sinsice izleyip saldırana yatmak değil, mücadele öneriliyor.",
      "goruntu": "brown bear stalking grass distance",
      "eski_yazi": "Sinsice izleyen ayıda rehber, yatmayı değil mücadele etmeyi yazıyor."
     },
     {
-     "yazi": "Saldırı anı bilgisi yalnızca Amerikan rehberine dayanıyor.",
+     "yazi": "Karşılaşma ve saldırı önerileri Amerikan rehberlerine dayanıyor; hiçbir yöntem güvenliği garanti etmiyor.",
      "goruntu": "grafik: kaynak kartı",
      "eski_yazi": "Dikkat: saldırı anına dair bu bölüm yalnızca Amerikan rehberine dayanıyor."
     },
@@ -1272,6 +1268,9 @@
      "yazi": "Senin oralarda ayıya ne derler?",
      "goruntu": "mountain village evening",
      "eski_yazi": "Senin oralarda ayıya ne derler? Yorumlara yaz."
+    },
+    {
+     "yazi": "Yerel durum için adres: bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğü."
     },
     {
      "yazi": "Sıradaki komşu: bahçendeki yılan zehirli mi, uzaktan nasıl anlarsın?",
