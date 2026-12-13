@@ -132,3 +132,9 @@
 - Puanlar: doğruluk 9, güvenlik 9.
 - [39] için gelen küçük öneri uygulandı ("açıklanabilir" kalıbı).
 - Yükleme listesine not: bitiş ekranına kangal–kurt videosu eklenmezse [151] yanlış olur.
+
+## 13.12.2026 18:40 – Giriş "çarpıcı" sürüm (kanal sahibi: "Evet çarpıcı ol")
+- [3]: "…yürüyüşçü grubundaki bir adam, patikada böyle bir ayıyı çok yakından şaşırttı. Ayı onu dizinin altından ısırdı."
+- [140]: "…ayı spreyiyle uzaklaştırdı, sonra yaralı arkadaşlarının kanamasını durdurdular."
+- Patron ikisini de kaynaklar/nps_glacier_highline_2024.txt ile birebir doğruladı: "surprised a bear at close range", "bitten below the knee", "used bear spray", "able to stop the bleeding".
+- Yeniden okunacak cümleler: 1, 2, 3, 4, 19, 21, 36, 39, 51, 55, 62, 113, 140, 148.

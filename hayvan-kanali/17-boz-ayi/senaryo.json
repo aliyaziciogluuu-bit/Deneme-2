@@ -353,12 +353,12 @@
           "kaynak": []
         },
         {
-          "yazi": "Eylül iki bin yirmi dörtte Montana'daki Glacier Milli Parkı'nda yürüyüşçü grubu, patikada böyle bir ayıyla çok yakından karşılaştı.",
+          "yazi": "Eylül iki bin yirmi dörtte Montana'daki Glacier Milli Parkı'nda yürüyüşçü grubundaki bir adam, patikada böyle bir ayıyı çok yakından şaşırttı. Ayı onu dizinin altından ısırdı.",
           "kaynak": [
             0,
             1
           ],
-          "ses": "Eylül iki bin yirmi dörtte Montana'daki Gleysır Milli Parkı'nda yürüyüşçü grubu, patikada böyle bir ayıyla çok yakından karşılaştı."
+          "ses": "Eylül iki bin yirmi dörtte Montana'daki Gleysır Milli Parkı'nda yürüyüşçü grubundaki bir adam, patikada böyle bir ayıyı çok yakından şaşırttı. Ayı onu dizinin altından ısırdı."
         },
         {
           "yazi": "O anda çoğumuzun aklından aynı soru geçer: Kaçmalı mısın?",
@@ -1373,7 +1373,7 @@
       "ad": "Epilog · Patikaya Dönüş",
       "cumleler": [
         {
-          "yazi": "Montana'daki gruptakiler ayıyı ayı spreyiyle uzaklaştırdı ve bir yürüyüşçü yaralandı.",
+          "yazi": "Montana'daki gruptakiler ayıyı ayı spreyiyle uzaklaştırdı, sonra yaralı arkadaşlarının kanamasını durdurdular.",
           "kaynak": [
             258,
             259
