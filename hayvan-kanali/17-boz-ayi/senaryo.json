@@ -41,7 +41,8 @@
   "genislik": 900,
   "y": 118,
   "golge": false,
-  "gorsel_notu": "Gerçek stok fotoğraf/kare (Pexels ya da Commons): boz ayı yakın plan, yüz ve göz net, ağız kapalı; kan, diş gösterme, temas yok. Yazı hayvanın yüzüne değmez. Kapak vaadi videoda 0:00–0:20 arasında geçer."
+  "gorsel_notu": "Gerçek stok fotoğraf/kare (Pexels ya da Commons): boz ayı yakın plan, yüz ve göz net, ağız kapalı; kan, diş gösterme, temas yok. Yazı hayvanın yüzüne değmez. Kapak vaadi videoda 0:00–0:20 arasında geçer.",
+  "hazir": "kapak.jpg = kapak_P3.jpg (kapak_paleoz.py, 12.12.2026); video.py kapak yazmaz"
  },
  "ambiyans": {
   "dosya": "../sesler/bahce_kuslar.ogg",

@@ -875,7 +875,7 @@ def main():
 
     gecici = klasor / "_gecici"
     srt_yaz(sahne.alt, klasor / "altyazi.srt")
-    if sahne.senaryo.get("kapak") and not DIKEY:
+    if sahne.senaryo.get("kapak") and not DIKEY and not sahne.senaryo["kapak"].get("hazir"):  # 13 Ara: elle yapılmış kapak (kapak_paleoz.py) ezilmesin
         kapaklari_yaz(sahne.senaryo, klasor)
     yukleme_yaz(sahne.senaryo, sahne.cumleler, klasor / "yukleme.txt")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", str(gecici / "ses.wav")],
