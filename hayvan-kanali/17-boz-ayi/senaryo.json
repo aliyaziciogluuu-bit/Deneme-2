@@ -63,8 +63,8 @@
     "golge": false,
     "gorsel_notu": "Gerçek stok fotoğraf/kare (Pexels ya da Commons): boz ayı yakın plan, yüz ve göz net, ağız kapalı; kan, diş gösterme, temas yok. Yazı hayvanın yüzüne değmez. Kapak vaadi videoda 0:00–0:20 arasında geçer.",
     "hazir": "kapak.jpg = kapak_P3.jpg (kapak_paleoz.py, 12.12.2026); video.py kapak yazmaz",
-    "K2": "kapak_K2.jpg – 13.12.2026 21:20 kangal verisine göre (yeni kapak TO ≈3 kat): büyük soru + kırmızı bantta alt soru. 'KAÇARSAN / NE OLUR?' + 'Ağaca çıkmak kurtarır mı?'. Görsel F ile aynı (adaylar/kapak_boz_F1.jpg). Cevap vermez; videoda iki sorunun da cevabı var (NPS: kaçma, ağaca çıkma).",
-    "test": "YouTube Test ve karşılaştır: P3 – F – K2 (3 seçenek; K2 13.12.2026 21:20 eklendi)"
+    "K2": "kapak_K2.jpg – 13.12.2026 21:12 kangal verisine göre (yeni kapak TO ≈3 kat): büyük soru + kırmızı bantta alt soru. 'KAÇARSAN / NE OLUR?' + 'Ağaca çıkmak kurtarır mı?'. Görsel F ile aynı (adaylar/kapak_boz_F1.jpg). Cevap vermez; videoda iki sorunun da cevabı var (NPS: kaçma, ağaca çıkma).",
+    "test": "YouTube Test ve karşılaştır: P3 – F – K2 (3 seçenek; K2 13.12.2026 21:12 eklendi)"
   },
   "ambiyans": {
     "dosya": "../sesler/boz_muzik_km.ogg",

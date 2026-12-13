@@ -139,7 +139,7 @@
 - Patron ikisini de kaynaklar/nps_glacier_highline_2024.txt ile birebir doğruladı: "surprised a bear at close range", "bitten below the knee", "used bear spray", "able to stop the bleeding".
 - Yeniden okunacak cümleler: 1, 2, 3, 4, 19, 21, 36, 39, 51, 55, 62, 113, 140, 148.
 
-## 13.12.2026 21:20 – Yayın öncesi ölçü kontrolü (kanal sahibi: "ölçülere uymayan varsa yayından önce çözelim")
+## 13.12.2026 21:12 – Yayın öncesi ölçü kontrolü (kanal sahibi: "ölçülere uymayan varsa yayından önce çözelim")
 - İzleme süresi: altyazıdan ölçüldü, 13,5–18,4. dakika arası 5 dakika hiç soru yoktu (VIII. bölüm, art arda 6 olay).
   - 117, 122, 128 ve 133. cümlelerin başına merak sorusu eklendi. Hepsinin cevabı devamındaki cümlelerde var, yeni iddia yok.
   - Bu 4 cümle ses_yama ile yeniden okunuyor. Önceki kurulum durduruldu, video yeniden kuruluyor.
