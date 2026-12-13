@@ -96,5 +96,180 @@
   "hata": 0,
   "sure": 3.82,
   "uygun": true
+ },
+ "014": {
+  "yazi": "Düşün: dağ köyünde bir arıcı, kovanlarının başında.",
+  "duyulan": "Düşün, dağ köyünde bir arıcı, kovanlarının başında.",
+  "hata": 0,
+  "sure": 4.2,
+  "uygun": true
+ },
+ "015": {
+  "yazi": "Akşam inmiş, her yer sessiz.",
+  "duyulan": "Akşam inmiş. Her yer sessiz.",
+  "hata": 0,
+  "sure": 2.64,
+  "uygun": true
+ },
+ "016": {
+  "yazi": "Ayı kovandan ne istiyor?",
+  "duyulan": "Ayı kovandan ne istiyor?",
+  "hata": 0,
+  "sure": 1.68,
+  "uygun": true
+ },
+ "017": {
+  "yazi": "Kovanlarda petek ve bal var.",
+  "duyulan": "Kovanlarda petek ve bal var.",
+  "hata": 0,
+  "sure": 1.84,
+  "uygun": true
+ },
+ "018": {
+  "yazi": "Ayı balı çok seviyor.",
+  "duyulan": "Ayı balı çok seviyor.",
+  "hata": 0,
+  "sure": 1.58,
+  "uygun": true
+ },
+ "019": {
+  "yazi": "Kovandaki larvaları da yiyebiliyor.",
+  "duyulan": "Kovandaki larvaları da yiyebiliyor.",
+  "hata": 0,
+  "sure": 1.8,
+  "uygun": true
+ },
+ "020": {
+  "yazi": "Ayı kovana rastgele mi geliyor?",
+  "duyulan": "Ayı kovana rastgele mi geliyor?",
+  "hata": 0,
+  "sure": 1.62,
+  "uygun": true
+ },
+ "021": {
+  "yazi": "Baskınlar iki mevsimde yoğunlaşıyor.",
+  "duyulan": "Baskınlar iki mevsimde yoğunlaşıyor.",
+  "hata": 0,
+  "sure": 2.64,
+  "uygun": true
+ },
+ "022": {
+  "yazi": "İlkbaharda ayı kış uykusundan aç çıkıyor.",
+  "duyulan": "İlk baharda ayı kış uykusundan aç çıkıyor.",
+  "hata": 0,
+  "sure": 3.2,
+  "uygun": true
+ },
+ "023": {
+  "yazi": "Sonbaharda kış için enerji depoluyor.",
+  "duyulan": "sonbaharda kış için enerji depoluyor.",
+  "hata": 0,
+  "sure": 2.48,
+  "uygun": true
+ },
+ "024": {
+  "yazi": "Kovan, ayı için bir enerji deposu.",
+  "duyulan": "Kovan, ayı için bir enerji deposu.",
+  "hata": 0,
+  "sure": 2.2,
+  "uygun": true
+ },
+ "025": {
+  "yazi": "Gezgin arıcılar çiçeklenmeyi izleyip kovanlarını taşıyor.",
+  "duyulan": "Gezgin arıcılar çiçeklenmeyi izleyip kovanlarını taşıyor.",
+  "hata": 0,
+  "sure": 4.04,
+  "uygun": true
+ },
+ "026": {
+  "yazi": "Arıcı kovanını nereye kuracak?",
+  "duyulan": "Arıcı kovanını nereye kuracak?",
+  "hata": 0,
+  "sure": 1.86,
+  "uygun": true
+ },
+ "027": {
+  "yazi": "Ayıların yaşam alanı da daralıyor.",
+  "duyulan": "Ayıların yaşam alanı da daralıyor.",
+  "hata": 0,
+  "sure": 1.78,
+  "uygun": true
+ },
+ "028": {
+  "yazi": "Arıcılar kovanlarını çoğu zaman kırsala kurmak zorunda.",
+  "duyulan": "Arıcılar kovanlarını çoğu zaman kırsala kurmak zorunda.",
+  "hata": 0,
+  "sure": 3.6,
+  "uygun": true
+ },
+ "029": {
+  "yazi": "Kovan böylece ayının yoluna mı çıkıyor?",
+  "duyulan": "Kovan böylece ayının yoluna mı çıkıyor?",
+  "hata": 0,
+  "sure": 2.62,
+  "uygun": true
+ },
+ "030": {
+  "yazi": "Bazı ayılar geceleri beslenmeyi tercih ediyor.",
+  "duyulan": "Bazı ayılar geceleri beslenmeyi tercih ediyor.",
+  "hata": 0,
+  "sure": 2.85,
+  "uygun": true
+ },
+ "031": {
+  "yazi": "Arıcılar bu yüzden elektrikli çit kuruyor.",
+  "duyulan": "Arıcılar bu yüzden elektrikli çift kuruyor.",
+  "hata": 1,
+  "sure": 2.95,
+  "uygun": false
+ },
+ "032": {
+  "yazi": "Ona dokunan ayı, düşük gerilimle uyarılıyor.",
+  "duyulan": "Ona dokunan ayı düşük gerilimle uyarılıyor.",
+  "hata": 0,
+  "sure": 2.86,
+  "uygun": true
+ },
+ "033": {
+  "yazi": "Bazıları kovanı ayının ulaşamayacağı yüksekliğe koyuyor.",
+  "duyulan": "Bazıları kovanı ayının ulaşamayacağı yüksekliğe koyuyor.",
+  "hata": 0,
+  "sure": 3.75,
+  "uygun": true
+ },
+ "034": {
+  "yazi": "Bekçi köpeği ve gürültü de deneniyor, ama yetiyor mu?",
+  "duyulan": "bekçi köpeği ve gürültü de deneniyor ama yetiyor mu?",
+  "hata": 0,
+  "sure": 3.68,
+  "uygun": true
+ },
+ "035": {
+  "yazi": "Yine de karşılaşma ihtimali artıyor.",
+  "duyulan": "yine de karşılaşma ihtimali artıyor.",
+  "hata": 0,
+  "sure": 1.78,
+  "uygun": true
+ },
+ "036": {
+  "yazi": "Arıcılar bazen en verimli yerlere kovan koyamıyor.",
+  "duyulan": "Arıcılar bazen en verimli yerlere kovan koyamıyor.",
+  "hata": 0,
+  "sure": 3.32,
+  "uygun": true
+ },
+ "037": {
+  "yazi": "Ayı yalnız balı değil, arıcının işini de etkiliyor.",
+  "duyulan": "Ayı yalnız balı değil, arıcının işini de etkiliyor.",
+  "hata": 0,
+  "sure": 3.66,
+  "uygun": true
+ },
+ "038": {
+  "yazi": "Peki o kovanın başında ayıyla göz göze gelirsen?",
+  "duyulan": "Peki o kovanın başında ayıyla göz göze gelirsen?",
+  "hata": 0,
+  "sure": 3.86,
+  "uygun": true
  }
 }

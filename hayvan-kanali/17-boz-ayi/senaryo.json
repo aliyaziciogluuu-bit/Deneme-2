@@ -1611,9 +1611,10 @@
   "not": "Kan/temas yok. Kapak vaadi: ayıyla karşılaşma anı (video 0:00–0:20 ve 'kaçmalı mısın' bölümü). YZ kullanımı 'değiştirilmiş içerik' bildirimiyle. P2'de kırmızı göz ve dişler var (Paleoz tarzı, kanal sahibi kararı); kan/temas yok.",
   "secilen": "P3 (kanal sahibi 12.12.2026 22:35: 'Paleoz'un kapağındaki her ayrıntıyı yap') → kapak.jpg. Yedek: P2, A.",
   "P": "kapak_P.jpg (Paleoz tarzı gravür ayı, beyaz KAÇMALI + kırmızı MISIN? + BİR AVLU BELGESELİ; 12.12.2026 22:33)",
-  "test": "İsteğe bağlı: YouTube Test ve karşılaştır P2 – A",
+  "test": "YouTube Test ve karşılaştır: P3 (Paleoz) – F (FAUNABLINK) (13.12.2026 13:03, kanal sahibi onayı)",
   "P2": "kapak_P2.jpg (Paleoz birebir: gravür ayı, kırmızı göz, beyaz KAÇMALI + kırmızı MISIN? + BİR AVLU BELGESELİ)",
-  "P3": "kapak_P3.jpg – Paleoz birebir (kapak_paleoz.py): yazı solda dikey ortada, iki satır eşit genişlik, beyaz KÖYDEKİ + kırmızı DEV, harf aralıklı imza, ok/SEN yok, kapak yazısı başlığı tekrar etmez."
+  "P3": "kapak_P3.jpg – Paleoz birebir (kapak_paleoz.py): yazı solda dikey ortada, iki satır eşit genişlik, beyaz KÖYDEKİ + kırmızı DEV, harf aralıklı imza, ok/SEN yok, kapak yazısı başlığı tekrar etmez.",
+  "F": "kapak_F.jpg – FAUNABLINK tarzı ikinci kapak (kapak_faunablink.py, 13.12.2026 13:03): koyu fon, dekupe gerçek ayı (Pexels px_yuz_a 3,0 sn), küçük NPS yürüyüşçü (nps_yuruyen_dar_b 1,5 sn, kamu malı), kırmızı KAÇMA! + beyaz AT KADAR HIZLI + kırmızı ok. YZ yok. Vaat videoda var: 'ayının at kadar hızlı koşabildiği', 'kaçmak saldırıya yol açabilir'."
  },
  "grafik_isaretleri_v2": "Bölüm kartları gr2_bolum_i…vii her bölümün ilk cümlesinde (≈2 sn, Paleoz dersi); karşılaştırma kartları gr2_ayakta_ayi (cümle 43) ve gr2_cekingen (cümle 155). Hepsi grafikler2.json. 12.12.2026 22:30 | 12.12.2026 22:48: giriş 14 cümle oldu; karşılaştırma kartı cümleleri grafikler2.json 'cumle' alanında güncel.",
  "giris_eski": [

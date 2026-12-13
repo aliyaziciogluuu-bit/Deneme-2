@@ -101,3 +101,5 @@
 - 13.12.2026 12:41 — Senarist: "VIII. Gerçek Karşılaşmalar" (70 cümle, 8 NPS olayı). Türkiye olayları yazılamadı: aa.com.tr, trthaber.com, dha.com.tr vb. ortamın ağ izninde yok (403). VII sonu köprüsü "Gerçek karşılaşmalarda insanlar ne yaptı, ayılar ne yaptı?" oldu (Montana sorusu VIII sonunda). Toplam 276 cümle, tahmini ≈20,7 dk. VIII bilgi kontrolünde.
 - 13.12.2026 12:44 — Bilgi kontrolü VIII tur 1: RET (dogruluk 7, guvenlik 6): derece kaymaları (known/seriously/significant/pawed), doğrulanmamış post iddiası, sprey iki hikâyede de işe yaramamış gibi. Patron hepsini uyguladı + sprey önerisi cümlesi; tur 2 gönderildi.
 - 13.12.2026 12:45 — Bilgi kontrolü VIII tur 2: ONAY (dogruluk 9, guvenlik 8 → grup önerisi cümlesi eklendi, kaynak Yellowstone 2020 bildirisi). Metin tamam: 10 sahne, 277 cümle, metin_kontrol 0/0. Bütün video (kanca hariç, kanca onaylı kayıt korundu) tek seferde seslendiriliyor.
+
+- 13.12.2026 13:03 · Kanal sahibi: "Evet ikinci kapağı yap, Shorts kalsın". kapak_F.jpg (FAUNABLINK tarzı, gerçek ayı + NPS yürüyüşçü dekupesi, KAÇMA! / AT KADAR HIZLI) yapıldı; telefon boyu okunuyor. A/B: P3 – F. 2 Shorts plandan çıkmadı.
