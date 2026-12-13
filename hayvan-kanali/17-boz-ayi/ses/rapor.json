@@ -204,7 +204,7 @@
   "hata": 0,
   "sure": 5.98,
   "uygun": true,
-  "tek_basina": true
+  "yama": "sahne_02.wav içine yamandı (26.48 sn)"
  },
  "028": {
   "yazi": "Ayı köpekler gibi kaçanı kovalıyor, demek ki ilk içgüdün tehlikeli olabilir. Kaçmak olmazsa elinde ne var?",
@@ -219,7 +219,7 @@
   "hata": 0,
   "sure": 10.0,
   "uygun": true,
-  "tek_basina": true
+  "yama": "sahne_02.wav içine yamandı (42.19 sn)"
  },
  "030": {
   "yazi": "Konuşma ve alkış, zilden daha etkili. Geç yaz ve sonbaharda ayı yemeğe dalıyor, seni fark etmeyebilir.",
@@ -270,7 +270,7 @@
   "hata": 0,
   "sure": 5.72,
   "uygun": true,
-  "tek_basina": true
+  "yama": "sahne_03.wav içine yamandı (6.28 sn)"
  },
  "037": {
   "yazi": "Sonuç şaşırtıcı: ayı gündüz orman örtüsüne saklanıyor, geceleri meyve ve sebze bahçelerine yaklaşıyor.",
@@ -351,7 +351,7 @@
   "hata": 0,
   "sure": 5.03,
   "uygun": true,
-  "tek_basina": true
+  "yama": "sahne_03.wav içine yamandı (98.30 sn)"
  },
  "048": {
   "yazi": "Bir nedeni, somon ve et bulmanın zor olması sayılıyor. Peki ülkede kaç ayı var?",
@@ -412,7 +412,7 @@
   "hata": 0,
   "sure": 4.5,
   "uygun": true,
-  "tek_basina": true
+  "yama": "sahne_04.wav içine yamandı (58.15 sn)"
  },
  "056": {
   "yazi": "Genetik sonuçlar ayıların yaşam alanı parçaları arasında gezdiğini gösterdi. Yol ve baraj yapımı bu geçitleri tehdit ediyor.",
@@ -572,7 +572,7 @@
   "hata": 0,
   "sure": 9.1,
   "uygun": true,
-  "tek_basina": true
+  "yama": "sahne_06.wav içine yamandı (67.25 sn)"
  },
  "078": {
   "yazi": "Anne seni yavrusuna tehdit sayarsa saldırı ihtimali çok artıyor. İki iri ayı karşılaşınca ne oluyor?",
@@ -580,7 +580,7 @@
   "hata": 0,
   "sure": 8.77,
   "uygun": true,
-  "tek_basina": true
+  "yama": "sahne_06.wav içine yamandı (75.39 sn)"
  },
  "079": {
   "yazi": "Cevap Alaska'da, bir şelalenin başında: somonlar suyun üstünde sıçrıyor ve iki iri erkek ayı aynı taşa doğru yürüyor.",
@@ -786,7 +786,7 @@
   "hata": 0,
   "sure": 8.75,
   "uygun": true,
-  "tek_basina": true
+  "yama": "sahne_08.wav içine yamandı (54.72 sn)"
  },
  "108": {
   "yazi": "Park, doğal koruma davranışı gösteren ayıya işlem yapmadı. O yıl Yellowstone'da bildirilen ilk ayı yaralanması buydu.",
@@ -1032,7 +1032,7 @@
   "hata": 0,
   "sure": 3.46,
   "uygun": true,
-  "tek_basina": true
+  "yama": "sahne_09.wav içine yamandı (8.39 sn)"
  },
  "142": {
   "yazi": "Çoğu karşılaşma yaralanmasız bitiyor. Ama bazıları ağır yaralanmayla, hatta ölümle bitiyor.",
@@ -1040,7 +1040,7 @@
   "hata": 0,
   "sure": 9.12,
   "uygun": true,
-  "tek_basina": true
+  "yama": "sahne_09.wav içine yamandı (15.27 sn)"
  },
  "143": {
   "yazi": "Kaçmalı mıydın? Kısa cevap: kaçmak saldırıya yol açabilir. Peki ayı gerçekten saldırırsa ne olur?",
@@ -1055,7 +1055,7 @@
   "hata": 0,
   "sure": 10.27,
   "uygun": true,
-  "tek_basina": true
+  "yama": "sahne_09.wav içine yamandı (32.31 sn)"
  },
  "145": {
   "yazi": "Ayı gittiğinden emin olunana kadar birkaç dakika kalkılmıyor. Amerika'daki kara ayıda tam tersi: karşı koymak.",
@@ -1070,14 +1070,15 @@
   "hata": 0,
   "sure": 4.96,
   "uygun": true,
-  "tek_basina": true
+  "yama": "sahne_09.wav içine yamandı (49.75 sn)"
  },
  "147": {
-  "yazi": "Türkiye'de sınandığına dair bir kaynak bulamadık.",
-  "duyulan": "Türkiye'de sınandığına dair bir kaynak bulamadık.",
+  "yazi": "Yani hangi ayıyla karşılaştığın, hayatta kalma yolunu değiştiriyor.",
+  "duyulan": "Yani hangi ayıyla karşılaştığın hayatta kalma yolunu değiştiriyor.",
   "hata": 0,
-  "sure": 2.86,
-  "uygun": true
+  "sure": 5.58,
+  "uygun": true,
+  "yama": "sahne_09.wav içine yamandı (59.95 sn)"
  },
  "148": {
   "yazi": "Üç yolda da köye inen ayıyı çoğunlukla yiyecek çekiyor.",
@@ -1095,11 +1096,12 @@
   "uygun": true
  },
  "150": {
-  "yazi": "Yerel durum için adres: bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğü.",
-  "duyulan": "Yerel durum için adres Bölgendeki Doğa Koruma ve Milli Parklar Şube Müdürlüğü.",
+  "yazi": "Köyünün adını da yanına ekle.",
+  "duyulan": "Köyünün adını da yanına ekle.",
   "hata": 0,
-  "sure": 4.68,
-  "uygun": true
+  "sure": 2.58,
+  "uygun": true,
+  "yama": "sahne_09.wav içine yamandı (71.07 sn)"
  },
  "151": {
   "yazi": "Bir kangal bir kurtla karşılaşınca neler olduğunu ekrandaki videoda izleyebilirsin.",
