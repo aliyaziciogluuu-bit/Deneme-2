@@ -134,5 +134,10 @@
     "no": 21,
     "konu": "Kara akrep (rekor açısı)",
     "durum": "beklemede: ücretsiz hareketli kara akrep görüntüsü yok (14.12.2026 00:01, kanal sahibi: rekor videosu başka hayvanla)"
+  },
+  {
+    "no": 22,
+    "konu": "Ak leylek (rekor ve göçün gizemi)",
+    "durum": "14.12.2026 00:22 kanal sahibi onayı: rekor videosu ak leylek, rakip kanal yöntemleriyle (Donca/FAUNABLINK/Paleoz). Plan yazılıyor: kanal/plan_ak_leylek.md"
   }
 ]
