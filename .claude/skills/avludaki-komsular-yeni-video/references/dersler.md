@@ -496,3 +496,5 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 ## 13.12.2026 22:48 – Saat yine tahmin edildi; rakipte olan her şey sorulmadan eklenir
 - Uzun işlerin arasında verilen kısa durum mesajlarında saat tahmin edildi (22:45, 22:48, 22:52 yazıldı; gerçek saat 22:44–22:48). Kural: her mesajdan önce `TZ=Europe/Istanbul date` çalıştır, kanca saatini kullan. Ara mesaj da istisna değil.
 - Kanal sahibi: "Sormadan ekle ama sakın gözden kaçırma." Rakipte görülen bir yapı (harita kartı, sayaç, yer bandı, 2–4 sn kesme) bizde yoksa sorulmaz, eklenir. Kurulumdan önce rakip listesiyle tek tek karşılaştırılır: görüntü–cümle uyumu, çekim başına ≤4,5 sn, tekrar eden görüntü yok, her yer adında harita, her tarihli olayda yer bandı.
+- 13.12.2026 23:41: Aynı gece ikinci kez saat tahmin edildi (23:40 ve 23:47 yazıldı, gerçek 23:41). Kanca saati verilmeyen ara mesajlarda da `date` çalıştırılmadan saat yazılmaz.
+- 13.12.2026 23:41 kare kontrolü: "ayı onu ısırdı" cümlesinde bulanık, ayısız orman (nps_boz_kosu_agac_arasi) → net ayı. Oylama kartı eşit bölmede 3 sn geç çıktı → video.py "pay" alanı (alt çekim süresi paya göre).

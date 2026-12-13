@@ -151,7 +151,7 @@
      ]
     },
     {
-     "klip": "nps_boz_kosu_agac_arasi",
+     "klip": "yn_228_karsida_ayi",
      "a": [
       0.5,
       0.5,
@@ -4146,7 +4146,7 @@
      ]
     },
     {
-     "klip": "yn_228_karsida_ayi",
+     "klip": "nps_boz_kumsal_bakis",
      "a": [
       0.5,
       0.5,
@@ -5025,7 +5025,8 @@
       0.5,
       0.5,
       1.04
-     ]
+     ],
+     "pay": 0.4
     },
     {
      "gorsel": "oy_kart",
@@ -5041,7 +5042,8 @@
      ],
      "icindeki": [
       "oy_domuz"
-     ]
+     ],
+     "pay": 0.6
     }
    ]
   },

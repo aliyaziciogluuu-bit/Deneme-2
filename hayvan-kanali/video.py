@@ -155,13 +155,18 @@ def cekimleri_kur(klasor: pathlib.Path, cumleler, toplam):
         if not liste:
             acik.append(c)
             continue
-        d = (c["bit"] - c["bas"]) / len(liste)
+        # 13 Ara: "pay" verilirse alt çekim süresi paya göre (ör. oylama kartı tam "sen seç" sözünde girsin)
+        paylar = [(g.get("pay", 1.0) if isinstance(g, dict) else 1.0) for g in liste]
+        birim = (c["bit"] - c["bas"]) / sum(paylar)
+        t0 = c["bas"]
         for j, g in enumerate(liste):
             g = {"gorsel": g} if isinstance(g, str) else dict(g)
+            g.pop("pay", None)
             alt = {k: v for k, v in c.items() if k not in ("gorseller", "gorsel", "klip", "a", "b", "kesme")}
             alt.update({"a": [0.5, 0.5, 0.92], "b": [0.5, 0.5, 0.74]})
             alt.update(g)
-            alt["bas"], alt["bit"] = c["bas"] + j * d, c["bas"] + (j + 1) * d
+            alt["bas"], alt["bit"] = t0, t0 + paylar[j] * birim
+            t0 = alt["bit"]
             alt["kesme"] = j > 0 or c.get("kesme", False)
             acik.append(alt)
     return acik
