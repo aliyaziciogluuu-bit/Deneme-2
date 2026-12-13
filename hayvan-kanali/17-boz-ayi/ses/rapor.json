@@ -1314,5 +1314,649 @@
   "hata": 0,
   "sure": 5.26,
   "uygun": true
+ },
+ "186": {
+  "yazi": "Katmai'da yağmurlu bir mayıs günü, yeni bir park görevlisi patikada yürüyor.",
+  "duyulan": "Kat May'da yağmurlu bir Mayıs günü yeni bir park görevlisi patikada yürüyor.",
+  "hata": 0,
+  "sure": 4.98,
+  "uygun": true
+ },
+ "187": {
+  "yazi": "Ayı irkilmesin diye arada bir yüksek sesle bağırıyor.",
+  "duyulan": "Ayı irkilmesin diye arada bir yüksek sesle bağırıyor.",
+  "hata": 0,
+  "sure": 3.28,
+  "uygun": true
+ },
+ "188": {
+  "yazi": "Şelalenin gürültüsü sesini yutuyor.",
+  "duyulan": "Şelalinin gürültüsü sesini yutuyor.",
+  "hata": 1,
+  "sure": 2.36,
+  "uygun": false
+ },
+ "189": {
+  "yazi": "Ağaç öbeğinin ardından dönünce, nehir kıyısında iri bir ayı görüyor.",
+  "duyulan": "Ağa çöbeğinin ardından dönünce nehir kıyısında iri bir ayı görüyor.",
+  "hata": 0,
+  "sure": 4.46,
+  "uygun": true
+ },
+ "190": {
+  "yazi": "Rüzgâr kokuyu ayıya taşımıyor, ayı da başka yöne bakıyor.",
+  "duyulan": "Rüzgar kokuyu ayıya taşımıyor, ayı da başka yöne bakıyor.",
+  "hata": 0,
+  "sure": 3.86,
+  "uygun": true
+ },
+ "191": {
+  "yazi": "Görevli koşmamaya çalışarak yan yan uzaklaşıyor.",
+  "duyulan": "görevli koşmamaya çalışarak yan yan uzaklaşıyor.",
+  "hata": 0,
+  "sure": 3.28,
+  "uygun": true
+ },
+ "192": {
+  "yazi": "Platforma az kala kuralı bozup ayıdan gözünü ayırıyor.",
+  "duyulan": "...platforma az kala kuralı bozup, ayıdan gözünü ayırıyor.",
+  "hata": 0,
+  "sure": 3.5,
+  "uygun": true
+ },
+ "193": {
+  "yazi": "Platformdan aşağı bakınca ayı gitmiş.",
+  "duyulan": "platformdan aşağı bakınca ayı gitmiş.",
+  "hata": 0,
+  "sure": 2.54,
+  "uygun": true
+ },
+ "194": {
+  "yazi": "Görevlinin hayatında gördüğü en iri ayı bu.",
+  "duyulan": "Görevlinin hayatında gördüğü en iri ayı bu.",
+  "hata": 0,
+  "sure": 2.94,
+  "uygun": true
+ },
+ "195": {
+  "yazi": "Ayı onu fark etti mi, belli değil.",
+  "duyulan": "Ayı onu fark etti mi belli değil.",
+  "hata": 0,
+  "sure": 2.16,
+  "uygun": true
+ },
+ "196": {
+  "yazi": "Yellowstone'da bir haziran sabahı, bir kadın patikada yalnız yürüyor.",
+  "duyulan": "Yellowstone'da bir haziran sabahı bir kadın patikada yalnız yürüyor.",
+  "hata": 0,
+  "sure": 3.92,
+  "uygun": true
+ },
+ "197": {
+  "yazi": "Birden iki boz ayıyla çok yakın mesafede karşılaşıyor.",
+  "duyulan": "birden iki boz ayıyla çok yakın mesafede karşılaşıyor.",
+  "hata": 0,
+  "sure": 3.36,
+  "uygun": true
+ },
+ "198": {
+  "yazi": "Dişi ayı kadını yere deviriyor.",
+  "duyulan": "dişi ayı kadını yere deviriyor.",
+  "hata": 0,
+  "sure": 1.52,
+  "uygun": true
+ },
+ "199": {
+  "yazi": "Kadın ayı spreyini kullanmaya çalışıyor.",
+  "duyulan": "kadın ayı spreyini kullanmaya çalışıyor.",
+  "hata": 0,
+  "sure": 2.12,
+  "uygun": true
+ },
+ "200": {
+  "yazi": "Hafif yaralanıyor, sonradan tıbbi yardımı reddediyor.",
+  "duyulan": "Hafif yaralanıyor, sonradan tıbbi yardımı reddediyor.",
+  "hata": 0,
+  "sure": 3.18,
+  "uygun": true
+ },
+ "201": {
+  "yazi": "Park biyoloğuna göre bu, büyük olasılıkla yavrusunu koruyan bir annenin tepkisi.",
+  "duyulan": "Park biyoloğuna göre bu, büyük olasılıkla yavrusunu koruyan bir annenin tepkisi.",
+  "hata": 0,
+  "sure": 5.14,
+  "uygun": true
+ },
+ "202": {
+  "yazi": "Park, doğal koruma davranışı gösteren ayıya işlem yapmıyor.",
+  "duyulan": "Park doğal koruma davranışı gösteren ayıya işlem yapmıyor.",
+  "hata": 0,
+  "sure": 3.14,
+  "uygun": true
+ },
+ "203": {
+  "yazi": "O yıl Yellowstone'da bildirilen ilk ayı yaralanması buydu.",
+  "duyulan": "O yıl Yellowstone'da bildirilen ilk ayı yaralanması buydu.",
+  "hata": 0,
+  "sure": 2.96,
+  "uygun": true
+ },
+ "204": {
+  "yazi": "Park, yürüyüşe üç ya da daha fazla kişiyle çıkmayı öneriyor.",
+  "duyulan": "Park yürüyüşe üç ya da daha fazla kişiyle çıkmayı öneriyor.",
+  "hata": 0,
+  "sure": 3.34,
+  "uygun": true
+ },
+ "205": {
+  "yazi": "Bin dokuz yüz seksen üç haziranında, Brooks Nehri'nde iki balıkçı olta atıyor.",
+  "duyulan": "1983 Haziran'ında Brooks Nehri'nde iki balıkçı oltu atıyor.",
+  "hata": 1,
+  "sure": 4.72,
+  "uygun": true
+ },
+ "206": {
+  "yazi": "Kıyıda iki yavrusuyla gezen bir dişi ayı var.",
+  "duyulan": "Kıyıda iki yavrusuyla gezen bir dişi ayı var.",
+  "hata": 0,
+  "sure": 2.52,
+  "uygun": true
+ },
+ "207": {
+  "yazi": "Balıkçılar nehrin içinde biraz daha açılıyor.",
+  "duyulan": "Balıkçılar nehrin içinde biraz daha açılıyor.",
+  "hata": 0,
+  "sure": 2.28,
+  "uygun": true
+ },
+ "208": {
+  "yazi": "Ayılar onlara doğru ilerliyor, sonra nehir boyunca yürüyüp gidiyor.",
+  "duyulan": "Ayılar onlara doğru ilerliyor, sonra nehir boyunca yürüyüp gidiyor.",
+  "hata": 0,
+  "sure": 4.26,
+  "uygun": true
+ },
+ "209": {
+  "yazi": "Öğleden sonra aynı iki kişi, şelalenin altında yemek yiyor.",
+  "duyulan": "Öğleden sonra aynı iki kişi şelalenin altında yemek yiyor.",
+  "hata": 0,
+  "sure": 4.04,
+  "uygun": true
+ },
+ "210": {
+  "yazi": "İki yavrulu bir dişi ayı onlara doğru geliyor.",
+  "duyulan": "iki yavrulu didişi ayı onlara doğru geliyor.",
+  "hata": 2,
+  "sure": 2.58,
+  "uygun": false
+ },
+ "211": {
+  "yazi": "Yemeği bırakıp uzaklaşıyorlar; ayılar yemeği yiyor.",
+  "duyulan": "Yemeği bırakıp uzaklaşıyorlar. Ayılar yemeği yiyor.",
+  "hata": 0,
+  "sure": 3.26,
+  "uygun": true
+ },
+ "212": {
+  "yazi": "Aynı gün nehrin dirseğinde, iki balıkçı yavrulu bir dişi ayı görüyor.",
+  "duyulan": "Aynı gün nehrin dirseğinde iki balıkçı yavrulu bir dişi ayı görüyor.",
+  "hata": 0,
+  "sure": 4.04,
+  "uygun": true
+ },
+ "213": {
+  "yazi": "Karşı kıyıya geçiyorlar; ayılar da nehri geçiyor.",
+  "duyulan": "Karşı kıyıya geçiyorlar, ayılar da nehri geçiyor.",
+  "hata": 0,
+  "sure": 2.98,
+  "uygun": true
+ },
+ "214": {
+  "yazi": "Dik bir yamaca tırmanıyorlar, biri zorlanıp arkadaşından yardım alıyor.",
+  "duyulan": "...dik bir yamaca tırmanıyorlar. Biri zorlanıp arkadaşından yardım alıyor.",
+  "hata": 0,
+  "sure": 4.06,
+  "uygun": true
+ },
+ "215": {
+  "yazi": "Ertesi gün park, o dişi ayıyı öldürme kararı alıyor.",
+  "duyulan": "Ertesi gün Park, o dişi ayıyı öldürme kararı alıyor.",
+  "hata": 0,
+  "sure": 3.28,
+  "uygun": true
+ },
+ "216": {
+  "yazi": "Park, o ayının bir yıl önce de insanlardan yiyecek aldığını yazıyor.",
+  "duyulan": "Park, o ayının bir yıl önce de insanlardan yiyecek aldığını yazıyor.",
+  "hata": 0,
+  "sure": 3.48,
+  "uygun": true
+ },
+ "217": {
+  "yazi": "Ayı bir gün sonra öldürülüyor.",
+  "duyulan": "Ayı bir gün sonra öldürülüyor.",
+  "hata": 0,
+  "sure": 1.46,
+  "uygun": true
+ },
+ "218": {
+  "yazi": "Glacier Milli Parkı'nda bir temmuz sabahı, üç kişi patikada koşuyor.",
+  "duyulan": "Glacier Milli Parkı'nda bir Temmuz sabahı, üç kişi patikada koşuyor.",
+  "hata": 0,
+  "sure": 5.72,
+  "uygun": true
+ },
+ "219": {
+  "yazi": "En öndeki kadın bir ayıyla çarpışıyor.",
+  "duyulan": "en öndeki kadın bir ayıyla çarpışıyor.",
+  "hata": 0,
+  "sure": 2.64,
+  "uygun": true
+ },
+ "220": {
+  "yazi": "Ayının genç bir boz ayı olduğu sanılıyor.",
+  "duyulan": "ayının genç bir boz ayı olduğu sanılıyor.",
+  "hata": 0,
+  "sure": 2.68,
+  "uygun": true
+ },
+ "221": {
+  "yazi": "İkisi birlikte patikanın dışına yuvarlanıyor.",
+  "duyulan": "...ikisi birlikte patikanın dışına yuvarlanıyor.",
+  "hata": 0,
+  "sure": 3.09,
+  "uygun": true
+ },
+ "222": {
+  "yazi": "Ayrılınca ayı koşarak uzaklaşıyor.",
+  "duyulan": "Ayrılınca ayı koşarak uzaklaşıyor.",
+  "hata": 0,
+  "sure": 2.8,
+  "uygun": true
+ },
+ "223": {
+  "yazi": "Kadın hafif yaralanıyor, yürüyerek iniyor ve hastaneye gidiyor.",
+  "duyulan": "Kadın hafif yaralanıyor, yürüyerek iniyor ve hastaneye gidiyor.",
+  "hata": 0,
+  "sure": 4.5,
+  "uygun": true
+ },
+ "224": {
+  "yazi": "Görevliler bunu bir sürpriz karşılaşma sayıyor.",
+  "duyulan": "Görevliler bunu bir sürpriz karşılaşma sayıyor.",
+  "hata": 0,
+  "sure": 3.22,
+  "uygun": true
+ },
+ "225": {
+  "yazi": "Hızlı ve sessiz koşanların ayıyı yakından şaşırtma riski daha yüksek.",
+  "duyulan": "Hızlı ve sessiz koşanların ayıyı yakından şaşırtma riski daha yüksek.",
+  "hata": 0,
+  "sure": 4.6,
+  "uygun": true
+ },
+ "226": {
+  "yazi": "Önceki yaralanma yaklaşık dört yıl önceydi; o ayının boz ayı olduğu sanılıyordu.",
+  "duyulan": "Önceki yaralanma yaklaşık dört yıl önceydi. O ayının Boz ayı olduğu sanılıyordu.",
+  "hata": 0,
+  "sure": 5.72,
+  "uygun": true
+ },
+ "227": {
+  "yazi": "Eylül ayında Yellowstone'da, yalnız bir yürüyüşçü göl yakınında yürüyor.",
+  "duyulan": "Eylül ayında Yellowstone'da yalnız bir yürüyüşçü göl yakınında yürüyor.",
+  "hata": 0,
+  "sure": 5.24,
+  "uygun": true
+ },
+ "228": {
+  "yazi": "Karşısına bir ayı çıkıyor.",
+  "duyulan": "karşısına bir ayı çıkıyor.",
+  "hata": 0,
+  "sure": 1.62,
+  "uygun": true
+ },
+ "229": {
+  "yazi": "Adam ayı spreyini hazırlamaya başlıyor.",
+  "duyulan": "Adam ayı spreyini hazırlamaya başlıyor.",
+  "hata": 0,
+  "sure": 2.48,
+  "uygun": true
+ },
+ "230": {
+  "yazi": "Tam o sırada ayı ona temas ediyor.",
+  "duyulan": "Tam o sırada ayı ona temas ediyor.",
+  "hata": 0,
+  "sure": 2.82,
+  "uygun": true
+ },
+ "231": {
+  "yazi": "Ciddi ama yaşamı tehdit etmeyen bir yaralanma oluyor.",
+  "duyulan": "ciddi ama yaşamı tehdit etmeyen bir yaralanma oluyor.",
+  "hata": 0,
+  "sure": 4.04,
+  "uygun": true
+ },
+ "232": {
+  "yazi": "Tedavi edilip hastaneden çıkıyor.",
+  "duyulan": "Tedavi edilip hastaneden çıkıyor.",
+  "hata": 0,
+  "sure": 1.98,
+  "uygun": true
+ },
+ "233": {
+  "yazi": "Adam, karşısındakinin kara ayı olduğunu sanıyordu.",
+  "duyulan": "Adam karşısındakinin kara ayı olduğunu sanıyordu.",
+  "hata": 0,
+  "sure": 3.32,
+  "uygun": true
+ },
+ "234": {
+  "yazi": "Tarif edilen ayının boyu ve davranışı, boz ayı ihtimalini düşündürüyor.",
+  "duyulan": "Tarif edilen ayının boyu ve davranışı, boz ayı ihtimalini düşündürüyor.",
+  "hata": 0,
+  "sure": 4.6,
+  "uygun": true
+ },
+ "235": {
+  "yazi": "Sürpriz karşılaşmadaki savunma tepkisi sayıldığı için ayıya işlem yapılmıyor.",
+  "duyulan": "Sürpriz karşılaşmadaki savunma tepkisi sayıldığı için ayıya işlem yapılmıyor.",
+  "hata": 0,
+  "sure": 4.74,
+  "uygun": true
+ },
+ "236": {
+  "yazi": "Bir önceki ayı yaralanması, parkta dört yıldan fazla önceydi.",
+  "duyulan": "Bir önceki ayı yaralanması parkta dört yıldan fazla önceydi.",
+  "hata": 0,
+  "sure": 4.0,
+  "uygun": true
+ },
+ "237": {
+  "yazi": "Park yine de ayı spreyini taşımayı ve kullanmayı bilmeyi öneriyor.",
+  "duyulan": "Park yine de ayı spreyini taşımayı ve kullanmayı bilmeyi öneriyor.",
+  "hata": 0,
+  "sure": 4.54,
+  "uygun": true
+ },
+ "238": {
+  "yazi": "İki bin on sekiz yazında Katmai'daki Brooks Kampı'nda iki küçük olay oluyor.",
+  "duyulan": "2018 yazında Katmai'daki Brooks Campı'nda iki küçük olay oluyor.",
+  "hata": 1,
+  "sure": 4.76,
+  "uygun": true
+ },
+ "239": {
+  "yazi": "Genç bir ayı meraklı biçimde bir ziyaretçiye yaklaşıyor.",
+  "duyulan": "Genç bir ayı meraklı biçimde bir ziyaretçiye yaklaşıyor.",
+  "hata": 0,
+  "sure": 3.56,
+  "uygun": true
+ },
+ "240": {
+  "yazi": "Ayı, ziyaretçinin pantolonuna pençesiyle dokunuyor.",
+  "duyulan": "Ayı ziyaretçinin pantolonuna pençesiyle dokunuyor.",
+  "hata": 0,
+  "sure": 3.58,
+  "uygun": true
+ },
+ "241": {
+  "yazi": "Kovalanan başka bir genç ayı da bir tesis çalışanına temas ediyor.",
+  "duyulan": "kovalanan başka bir genç ayı da bir tesis çalışanına temas ediyor.",
+  "hata": 0,
+  "sure": 4.1,
+  "uygun": true
+ },
+ "242": {
+  "yazi": "İkisinde de kimse yaralanmıyor.",
+  "duyulan": "İkisinde de kimse yaralanmıyor.",
+  "hata": 0,
+  "sure": 1.96,
+  "uygun": true
+ },
+ "243": {
+  "yazi": "Ayının ziyaretçiye temas ettiği bilinen önceki olay, yirmi yıldan eskiydi.",
+  "duyulan": "Ayının ziyaretçiye temas ettiği bilinen önceki olay 20 yıldan eskiydi.",
+  "hata": 0,
+  "sure": 4.88,
+  "uygun": true
+ },
+ "244": {
+  "yazi": "O yaz anneden yeni ayrılmış genç ayılar çoktu.",
+  "duyulan": "O yaz, anneden yeni ayrılmış genç ayılar çoktu.",
+  "hata": 0,
+  "sure": 3.26,
+  "uygun": true
+ },
+ "245": {
+  "yazi": "Gençler yerlerini belirlerken bazen insanlara da meydan okuyor.",
+  "duyulan": "Gençler yerlerini belirlerken bazen insanları da meydan okuyor.",
+  "hata": 1,
+  "sure": 4.3,
+  "uygun": true
+ },
+ "246": {
+  "yazi": "Grand Teton'da bir mayıs günü, bir ziyaretçi ciddi biçimde yaralanıyor.",
+  "duyulan": "Grand Teton'da bir Mayıs günü bir ziyaretçi ciddi biçimde yaralanıyor.",
+  "hata": 0,
+  "sure": 4.48,
+  "uygun": true
+ },
+ "247": {
+  "yazi": "Görevliler bunun iki boz ayıyla sürpriz bir karşılaşma olduğunu düşünüyor.",
+  "duyulan": "Görevliler bunun iki Boza'yı ile sürpriz bir karşılaşma olduğunu düşünüyor.",
+  "hata": 0,
+  "sure": 4.74,
+  "uygun": true
+ },
+ "248": {
+  "yazi": "Ayılardan biri ziyaretçiye temas ediyor.",
+  "duyulan": "ayılardan biri ziyareççiye temas ediyor.",
+  "hata": 1,
+  "sure": 2.84,
+  "uygun": false
+ },
+ "249": {
+  "yazi": "Ziyaretçi helikopterle ambulansa taşınıyor.",
+  "duyulan": "Ziyaretçi helikopterle ambulansa taşınıyor.",
+  "hata": 0,
+  "sure": 3.06,
+  "uygun": true
+ },
+ "250": {
+  "yazi": "Durumu stabil, tamamen iyileşmesi bekleniyor.",
+  "duyulan": "Durumu stabil, tamamen iyileşmesi bekleniyor.",
+  "hata": 0,
+  "sure": 3.58,
+  "uygun": true
+ },
+ "251": {
+  "yazi": "Park, olay yerindeki yolu ve patikayı herkese kapatıyor.",
+  "duyulan": "Park, olay yerindeki yolu ve patikayı herkese kapatıyor.",
+  "hata": 0,
+  "sure": 4.1,
+  "uygun": true
+ },
+ "252": {
+  "yazi": "İki bin yirmi altı mayısında Yellowstone'da, iki yürüyüşçü bir şelale patikasında yaralanıyor.",
+  "duyulan": "2026 mayısında Yellowstone'da iki yürüyüşçü bir şelale patikasında yaralanıyor.",
+  "hata": 0,
+  "sure": 6.16,
+  "uygun": true
+ },
+ "253": {
+  "yazi": "Görevliler, olaya yavrulu bir dişi boz ayının karıştığını düşünüyor.",
+  "duyulan": "Görevliler olaya yavrulu bir dişi bozayının karıştığını düşünüyor.",
+  "hata": 0,
+  "sure": 4.3,
+  "uygun": true
+ },
+ "254": {
+  "yazi": "Yaralılar helikopterle bölgeden çıkarılıyor.",
+  "duyulan": "Yaralılar helikopterle bölgeden çıkarılıyor.",
+  "hata": 0,
+  "sure": 3.11,
+  "uygun": true
+ },
+ "255": {
+  "yazi": "Park çevredeki patikaları ve kamp alanlarını kapatıyor.",
+  "duyulan": "Park, çevredeki patikaları ve kamp alanlarını kapatıyor.",
+  "hata": 0,
+  "sure": 3.46,
+  "uygun": true
+ },
+ "256": {
+  "yazi": "Sonra ekipler bölgeyi tarıyor ama taze ayı izi bulamıyor.",
+  "duyulan": "Sonra ekipler bölgeyi tarıyor ama taze ayı izi bulamıyor.",
+  "hata": 0,
+  "sure": 4.1,
+  "uygun": true
+ },
+ "257": {
+  "yazi": "En baştaki Montana patikasında o grup ne yaptı?",
+  "duyulan": "En baştaki Montana Patikası'nda o grup ne yaptı?",
+  "hata": 0,
+  "sure": 3.59,
+  "uygun": true
+ },
+ "258": {
+  "yazi": "Gruptakiler ayıyı ayı spreyiyle uzaklaştırdı.",
+  "duyulan": "Gruptakiler ayıyı ayı spreyi ile uzaklaştırdı.",
+  "hata": 0,
+  "sure": 3.68,
+  "uygun": true
+ },
+ "259": {
+  "yazi": "Bir yürüyüşçü yaralandı.",
+  "duyulan": "bir yürüyüşçü yaralandı.",
+  "hata": 0,
+  "sure": 2.06,
+  "uygun": true
+ },
+ "260": {
+  "yazi": "Park biyoloğuna göre grup hazırlıklı ve soğukkanlıydı.",
+  "duyulan": "Park biyoloğuna göre grup hazırlıklı ve soğukkanlıydı.",
+  "hata": 0,
+  "sure": 3.6,
+  "uygun": true
+ },
+ "261": {
+  "yazi": "Bildiri, grubun kaçıp kaçmadığını yazmıyor.",
+  "duyulan": "bildiri grubun kaçıp kaçmadığını yazmıyor.",
+  "hata": 0,
+  "sure": 3.22,
+  "uygun": true
+ },
+ "262": {
+  "yazi": "Amerikan parklarında çoğu karşılaşma yaralanmasız bitiyor, saldırılar nadir.",
+  "duyulan": "Amerikan parklarında çoğu karşılaşma yaralanmasız bitiyor, saldırılar nadir.",
+  "hata": 0,
+  "sure": 4.88,
+  "uygun": true
+ },
+ "263": {
+  "yazi": "Ama ağır yaralanma ve ölüm de olabiliyor.",
+  "duyulan": "ama ağır yaralanma ve ölüm de olabiliyor.",
+  "hata": 0,
+  "sure": 3.46,
+  "uygun": true
+ },
+ "264": {
+  "yazi": "Kaçmalı mıydın? Kısa cevap: kaçmak saldırıya yol açabilir.",
+  "duyulan": "Kaçmalı mıydın? Kısa cevap, kaçmak saldırıya yol açabilir.",
+  "hata": 0,
+  "sure": 4.0,
+  "uygun": true
+ },
+ "265": {
+  "yazi": "Ayı gerçekten saldırırsa ne olur?",
+  "duyulan": "Ayı gerçekten saldırırsa ne olur?",
+  "hata": 0,
+  "sure": 2.04,
+  "uygun": true
+ },
+ "266": {
+  "yazi": "Rehbere göre boz ayı saldırırsa yüzüstü yatılıyor, eller ensede, çanta sırtta.",
+  "duyulan": "Rehbere göre Boza'yı saldırırsa yüz üstü yatılıyor, eller ense de, çanta sırtta.",
+  "hata": 0,
+  "sure": 5.96,
+  "uygun": true
+ },
+ "267": {
+  "yazi": "Saldırı sürerse var gücüyle karşı konuluyor.",
+  "duyulan": "saldırı sürerse var gücüyle karşı konuluyor.",
+  "hata": 0,
+  "sure": 2.88,
+  "uygun": true
+ },
+ "268": {
+  "yazi": "Ayı gittiğinden emin olunana kadar birkaç dakika kalkılmıyor.",
+  "duyulan": "Ayı gittiğinden emin olunana kadar birkaç dakika kalkılmıyor.",
+  "hata": 0,
+  "sure": 3.66,
+  "uygun": true
+ },
+ "269": {
+  "yazi": "Amerika'daki kara ayıda tam tersi: karşı koymak.",
+  "duyulan": "Amerika'daki kara ayı da tam tersi, karşı koymak.",
+  "hata": 0,
+  "sure": 3.93,
+  "uygun": true
+ },
+ "270": {
+  "yazi": "Sinsice izleyip saldırana yatmak değil, mücadele öneriliyor.",
+  "duyulan": "sinsice izleyip saldırana yatmak değil, mücadele öneriliyor.",
+  "hata": 0,
+  "sure": 4.16,
+  "uygun": true
+ },
+ "271": {
+  "yazi": "Karşılaşma ve saldırı önerileri Amerikan rehberlerine dayanıyor; hiçbir yöntem güvenliği garanti etmiyor.",
+  "duyulan": "Karşılaşma ve saldırı önerileri, Amerikan rehberlerine dayanıyor, hiçbir yöntem güvenliği garanti etmiyor.",
+  "hata": 0,
+  "sure": 6.94,
+  "uygun": true
+ },
+ "272": {
+  "yazi": "Türkiye'de sınandığına dair bir kaynak bulamadık.",
+  "duyulan": "Türkiye'de sınandığına dair bir kaynak bulamadık.",
+  "hata": 0,
+  "sure": 2.44,
+  "uygun": true
+ },
+ "273": {
+  "yazi": "Köye inen ayı için üç yolun ortak noktası yiyecek.",
+  "duyulan": "köye inen ayı için 3 yolun ortak noktası yiyecek.",
+  "hata": 0,
+  "sure": 3.2,
+  "uygun": true
+ },
+ "274": {
+  "yazi": "Senin oralarda ayıya ne derler?",
+  "duyulan": "Senin oralarda ayıya ne derler?",
+  "hata": 0,
+  "sure": 1.94,
+  "uygun": true
+ },
+ "275": {
+  "yazi": "Yerel durum için adres: bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğü.",
+  "duyulan": "Yerel Durum için adres, Bölgendeki Doğa Koruma ve Milli Parklar Şube Müdürlüğü.",
+  "hata": 0,
+  "sure": 4.96,
+  "uygun": true
+ },
+ "276": {
+  "yazi": "Sıradaki komşu: bahçendeki yılan zehirli mi, uzaktan nasıl anlarsın?",
+  "duyulan": "Sıradaki komşu, bahçendeki yılan zehirli mi, uzaktan nasıl anlarsın?",
+  "hata": 0,
+  "sure": 5.2,
+  "uygun": true
+ },
+ "277": {
+  "yazi": "Komşunu tanı.",
+  "duyulan": "komşunu tanı.",
+  "hata": 0,
+  "sure": 0.81,
+  "uygun": true
  }
 }
