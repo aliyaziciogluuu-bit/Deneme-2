@@ -624,14 +624,6 @@
      "goruntu": "grafik: büyük kart: GARANTİ YOK"
     },
     {
-     "yazi": "Yanlış Tanınan Komşular: evinin çevresindeki hayvanlar hakkındaki bir yanlışı her hafta düzeltiyoruz.",
-     "goruntu": "mountain village morning"
-    },
-    {
-     "yazi": "Sıradakini kaçırmamak için abone ol; salı ve cumartesi akşamı yeni komşu geliyor.",
-     "goruntu": "mountain village evening"
-    },
-    {
      "yazi": "Düşün: ayı ayakta duruyor, sen yerinden kıpırdamıyorsun.",
      "goruntu": "brown bear standing meadow distance"
     },
@@ -1374,8 +1366,8 @@
      "ses": "Katmay rehberi, ayı sana tepki veriyorsa fazla yakın olduğunu yazıyor."
     },
     {
-     "yazi": "Katmai rehberine göre: sakin kal, koşma, yavaşça geri çekil.",
-     "ses": "Katmay rehberine göre: sakin kal, koşma, yavaşça geri çekil."
+     "yazi": "Katmai rehberine göre: sakin kal, koşma, mümkünse yavaşça geri çekil.",
+     "ses": "Katmay rehberine göre: sakin kal, koşma, mümkünse yavaşça geri çekil."
     },
     {
      "yazi": "Katmai'da yiyecek başındaki ayının yanında kalmak yasak.",
