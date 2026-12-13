@@ -1331,10 +1331,11 @@
  },
  "188": {
   "yazi": "Şelalenin gürültüsü sesini yutuyor.",
-  "duyulan": "Şelalinin gürültüsü sesini yutuyor.",
-  "hata": 1,
-  "sure": 2.36,
-  "uygun": false
+  "duyulan": "Şelalenin gürültüsü sesini yutuyor.",
+  "hata": 0,
+  "sure": 2.96,
+  "uygun": true,
+  "yama": "sahne_08.wav içine yamandı (9.68 sn)"
  },
  "189": {
   "yazi": "Ağaç öbeğinin ardından dönünce, nehir kıyısında iri bir ayı görüyor.",
@@ -1485,10 +1486,11 @@
  },
  "210": {
   "yazi": "İki yavrulu bir dişi ayı onlara doğru geliyor.",
-  "duyulan": "iki yavrulu didişi ayı onlara doğru geliyor.",
-  "hata": 2,
-  "sure": 2.58,
-  "uygun": false
+  "duyulan": "iki yavrulu bir dişi ayı onlara doğru geliyor.",
+  "hata": 0,
+  "sure": 3.84,
+  "uygun": true,
+  "yama": "sahne_08.wav içine yamandı (97.37 sn)"
  },
  "211": {
   "yazi": "Yemeği bırakıp uzaklaşıyorlar; ayılar yemeği yiyor.",
@@ -1751,10 +1753,11 @@
  },
  "248": {
   "yazi": "Ayılardan biri ziyaretçiye temas ediyor.",
-  "duyulan": "ayılardan biri ziyareççiye temas ediyor.",
-  "hata": 1,
-  "sure": 2.84,
-  "uygun": false
+  "duyulan": "ayılardan biri ziyaretçiye temas ediyor.",
+  "hata": 0,
+  "sure": 3.3,
+  "uygun": true,
+  "yama": "sahne_08.wav içine yamandı (262.25 sn)"
  },
  "249": {
   "yazi": "Ziyaretçi helikopterle ambulansa taşınıyor.",
