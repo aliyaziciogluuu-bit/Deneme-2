@@ -698,5 +698,285 @@
   "hata": 0,
   "sure": 6.76,
   "uygun": true
+ },
+ "100": {
+  "yazi": "Katmai'da yağmurlu bir mayıs günü, yeni bir park görevlisi patikada yürürken ayı irkilmesin diye arada yüksek sesle bağırıyordu.",
+  "duyulan": "Kat May'da yağmurlu bir Mayıs günü yeni bir park görevlisi patikada yürürken ayı irkilmesin diye arada yüksek sesle bağırıyordu.",
+  "hata": 0,
+  "sure": 9.54,
+  "uygun": true
+ },
+ "101": {
+  "yazi": "Şelalenin gürültüsü sesini yutuyordu. Ağaç öbeğinin ardından dönünce nehir kıyısında iri bir ayı gördü.",
+  "duyulan": "Şelalenin gürültüsü sesini yutuyordu. Ağa çöbeğinin ardından dönünce nehir kıyısında iri bir ayı gördü.",
+  "hata": 0,
+  "sure": 7.68,
+  "uygun": true
+ },
+ "102": {
+  "yazi": "Rüzgâr kokuyu ayıya taşımıyordu, ayı da başka yöne bakıyordu. Görevli koşmamaya çalışarak yan yan uzaklaştı.",
+  "duyulan": "Rüzgar, kokuyu ayıya taşımıyordu, ayı da başka yöne bakıyordu. Görevli koşmamaya çalışarak yan yan uzaklaştı.",
+  "hata": 0,
+  "sure": 8.3,
+  "uygun": true
+ },
+ "103": {
+  "yazi": "Platforma az kala kuralı bozup ayıdan gözünü ayırdı. Platformdan aşağı bakınca ayı gitmişti.",
+  "duyulan": "Platforma az kala kuralı bozup ayıdan gözünü ayırdı. Platformdan aşağı bakınca ayı gitmişti.",
+  "hata": 0,
+  "sure": 7.63,
+  "uygun": true
+ },
+ "104": {
+  "yazi": "Görevlinin hayatında gördüğü en iri ayıydı. Ayının onu fark edip etmediği belli değil.",
+  "duyulan": "Görevli'nin hayatında gördüğü en iri ayıydı. Ayının onu fark edip etmediği belli değil.",
+  "hata": 0,
+  "sure": 6.36,
+  "uygun": true
+ },
+ "105": {
+  "yazi": "Yellowstone'da bir haziran sabahı, yalnız yürüyen bir kadın patikada birden iki boz ayıyla çok yakın mesafede karşılaştı.",
+  "duyulan": "Yellowstone'da bir haziran sabahı, yalnız yürüyen bir kadın patikada birden iki boz ayıyla çok yakın mesafede karşılaştı.",
+  "hata": 0,
+  "sure": 7.84,
+  "uygun": true
+ },
+ "106": {
+  "yazi": "Dişi ayı kadını yere devirdi. Kadın ayı spreyini kullanmaya çalıştı.",
+  "duyulan": "dişi ayı kadını yere devirdi. Kadın ayı spreyini kullanmaya çalıştı.",
+  "hata": 0,
+  "sure": 4.62,
+  "uygun": true
+ },
+ "107": {
+  "yazi": "Kadın hafif yaralandı, sonradan tıbbi yardımı reddetti. Park biyoloğuna göre bu, büyük olasılıkla yavrusunu koruyan bir annenin tepkisiydi.",
+  "duyulan": "Kadın hafif yaralandı, sonradan tıbbi yardımı reddetti. Park biyolu ona göre, bu büyük olasılıkla yavrusunu koruyan bir annenin tepkisiydi.",
+  "hata": 2,
+  "sure": 8.9,
+  "uygun": false
+ },
+ "108": {
+  "yazi": "Park, doğal koruma davranışı gösteren ayıya işlem yapmadı. O yıl Yellowstone'da bildirilen ilk ayı yaralanması buydu.",
+  "duyulan": "Park, doğal koruma davranışı gösteren ayıya işlem yapmadı. O yıl Yellowstone'da bildirilen ilk ayı yaralanması buydu.",
+  "hata": 0,
+  "sure": 7.86,
+  "uygun": true
+ },
+ "109": {
+  "yazi": "Park, yürüyüşe üç ya da daha fazla kişiyle çıkmayı öneriyor.",
+  "duyulan": "Park yürüyüşe üç ya da daha fazla kişiyle çıkmayı öneriyor.",
+  "hata": 0,
+  "sure": 3.42,
+  "uygun": true
+ },
+ "110": {
+  "yazi": "Bin dokuz yüz seksen üç haziranında Brooks Nehri'nde iki balıkçı olta atarken kıyıda iki yavrulu dişi ayı geziyordu.",
+  "duyulan": "1983 Haziran'ında Brooks Nehri'nde iki balıkçı olta atarken kıyıda iki yavrulu dişi ayı geziyordu.",
+  "hata": 0,
+  "sure": 7.3,
+  "uygun": true
+ },
+ "111": {
+  "yazi": "Balıkçılar nehrin içinde biraz daha açıldı. Ayılar onlara doğru ilerledi, sonra nehir boyunca yürüyüp gitti.",
+  "duyulan": "Balıkçılar nehrin içinde biraz daha açıldı. Ayılar onlara doğru ilerledi, sonra nehir boyunca yürüyüp gitti.",
+  "hata": 0,
+  "sure": 7.08,
+  "uygun": true
+ },
+ "112": {
+  "yazi": "Öğleden sonra aynı iki kişi şelalenin altında yemek yerken iki yavrulu bir dişi ayı yaklaştı.",
+  "duyulan": "Öğleden sonra aynı iki kişi şelalenin altında yemek yerken iki yavrulu bir dişi ayı yaklaştı.",
+  "hata": 0,
+  "sure": 6.58,
+  "uygun": true
+ },
+ "113": {
+  "yazi": "Yemeği bırakıp uzaklaştılar, ayılar yemeği yedi. Aynı gün nehrin dirseğinde iki balıkçı yavrulu bir dişi ayı gördü.",
+  "duyulan": "Yemeyi bırakıp uzaklaştılar, ayılar yemeği yedi. Aynı gün nehrin dirseğinde iki balıkçı, yavrulu bir dişi ayı gördü.",
+  "hata": 1,
+  "sure": 7.66,
+  "uygun": true
+ },
+ "114": {
+  "yazi": "Karşı kıyıya geçtiler, ayılar da nehri geçti. Dik bir yamaca tırmandılar, biri zorlanıp arkadaşından yardım aldı.",
+  "duyulan": "Karşı kıyıya geçtiler, ayılar da nehri geçti. Dik bir yamaca tırmandılar, biri zorlanıp arkadaşından yardım aldı.",
+  "hata": 0,
+  "sure": 6.92,
+  "uygun": true
+ },
+ "115": {
+  "yazi": "Ertesi gün park, o dişi ayıyı öldürme kararı aldı.",
+  "duyulan": "Ertesi gün Park o dişi ayıyı öldürme kararı aldı.",
+  "hata": 0,
+  "sure": 3.26,
+  "uygun": true
+ },
+ "116": {
+  "yazi": "Parkın yazdığına göre ayı, bir yıl önce de insanlardan yiyecek almıştı. Bir gün sonra öldürüldü.",
+  "duyulan": "Park'ın yazdığına göre, ayı bir yıl önce de insanlardan yiyecek almıştı. Bir gün sonra öldürüldü.",
+  "hata": 0,
+  "sure": 6.1,
+  "uygun": true
+ },
+ "117": {
+  "yazi": "Glacier Milli Parkı'nda bir temmuz sabahı üç kişi patikada koşuyordu ve en öndeki kadın bir ayıyla çarpıştı.",
+  "duyulan": "Glacier Milliparkı'nda bir Temmuz sabahı üç kişi patikada koşuyordu ve en öndeki kadın bir ayıyla çarpıştı.",
+  "hata": 0,
+  "sure": 7.94,
+  "uygun": true
+ },
+ "118": {
+  "yazi": "Ayının genç bir boz ayı olduğu sanılıyor. İkisi birlikte patikanın dışına yuvarlandı.",
+  "duyulan": "ayının genç bir boz ayı olduğu sanılıyor. İkisi birlikte patikanın dışına yuvarlandı.",
+  "hata": 0,
+  "sure": 5.26,
+  "uygun": true
+ },
+ "119": {
+  "yazi": "Ayrılınca ayı koşarak uzaklaştı. Kadın hafif yaralandı, yürüyerek indi ve hastaneye gitti.",
+  "duyulan": "Ayrılınca, ayı koşarak uzaklaştı. Kadın hafif yaralandı. Yürüyerek indi ve hastaneye gitti.",
+  "hata": 0,
+  "sure": 6.36,
+  "uygun": true
+ },
+ "120": {
+  "yazi": "Görevliler bunu bir sürpriz karşılaşma saydı. Hızlı ve sessiz koşanların ayıyı yakından şaşırtma riski daha yüksek.",
+  "duyulan": "Görevliler bunu bir sürpriz karşılaşmasaydı, hızlı ve sessiz koşanların ayıyı yakından şaşırtma riski daha yüksek.",
+  "hata": 0,
+  "sure": 7.68,
+  "uygun": true
+ },
+ "121": {
+  "yazi": "Önceki yaralanma yaklaşık dört yıl önceydi, o ayının boz ayı olduğu sanılıyordu.",
+  "duyulan": "Önceki yaralanma yaklaşık 4 yıl önceydi. O ayının Boz ayı olduğu sanılıyordu.",
+  "hata": 0,
+  "sure": 5.12,
+  "uygun": true
+ },
+ "122": {
+  "yazi": "Eylül ayında Yellowstone'da yalnız bir yürüyüşçü göl yakınında yürürken karşısına bir ayı çıktı.",
+  "duyulan": "Eylül ayında Yellowstone'da yalnız bir yürüyüşçü göl yakınında yürürken karşısına bir ayı çıktı.",
+  "hata": 0,
+  "sure": 6.96,
+  "uygun": true
+ },
+ "123": {
+  "yazi": "Adam ayı spreyini hazırlamaya başladı. Tam o sırada ayı ona temas etti.",
+  "duyulan": "Adam ayı spreyini hazırlamaya başladı. Tam o sırada ayı ona temas etti.",
+  "hata": 0,
+  "sure": 5.34,
+  "uygun": true
+ },
+ "124": {
+  "yazi": "Ciddi ama yaşamı tehdit etmeyen bir yaralanma oldu. Adam tedavi edilip hastaneden çıktı.",
+  "duyulan": "Ciddi ama yaşamı tehdit etmeyen bir yaralanma oldu. Adam tedavi edilip hastaneden çıktı.",
+  "hata": 0,
+  "sure": 5.54,
+  "uygun": true
+ },
+ "125": {
+  "yazi": "Adam karşısındakinin kara ayı olduğunu sanıyordu, ama tarif edilen ayının boyu ve davranışı boz ayı ihtimalini düşündürüyor.",
+  "duyulan": "Adam karşısındakinin kara ayı olduğunu sanıyordu ama tarif edilen ayının boyu ve davranışı boz ayı ihtimalini düşündürüyor.",
+  "hata": 0,
+  "sure": 8.14,
+  "uygun": true
+ },
+ "126": {
+  "yazi": "Sürpriz karşılaşmadaki savunma tepkisi sayıldığı için ayıya işlem yapılmadı. Bir önceki ayı yaralanması parkta dört yıldan fazla önceydi.",
+  "duyulan": "Sürpriz karşılaşmadaki savunma tepkisi sayıldığı için ayıya işlem yapılmadı. Bir önceki ayı yaralanması parkta 4 yıldan fazla önceydi.",
+  "hata": 0,
+  "sure": 9.36,
+  "uygun": true
+ },
+ "127": {
+  "yazi": "Park yine de ayı spreyini taşımayı ve kullanmayı bilmeyi öneriyor.",
+  "duyulan": "Park yine de ayı spreyini taşımayı ve kullanmayı bilmeyi öneriyor.",
+  "hata": 0,
+  "sure": 3.92,
+  "uygun": true
+ },
+ "128": {
+  "yazi": "İki bin on sekiz yazında Katmai'daki Brooks Kampı'nda iki küçük olay yaşandı.",
+  "duyulan": "2018 yazında Katmai'daki Brooks Campı'nda iki küçük olay yaşandı.",
+  "hata": 1,
+  "sure": 4.9,
+  "uygun": true
+ },
+ "129": {
+  "yazi": "Genç bir ayı meraklı biçimde bir ziyaretçiye yaklaştı ve pençesiyle pantolonuna dokundu.",
+  "duyulan": "Genç bir ayı meraklı biçimde bir ziyaretçiye yaklaştı ve pençesiyle pantolonuna dokundu.",
+  "hata": 0,
+  "sure": 5.68,
+  "uygun": true
+ },
+ "130": {
+  "yazi": "Kovalanan başka bir genç ayı da bir tesis çalışanına temas etti. İkisinde de kimse yaralanmadı.",
+  "duyulan": "Kovalanan başka bir genç ayı da bir tesis çalışanına temas etti. İkisinde de kimse yaralanmadı.",
+  "hata": 0,
+  "sure": 5.8,
+  "uygun": true
+ },
+ "131": {
+  "yazi": "Ayının ziyaretçiye temas ettiği bilinen önceki olay yirmi yıldan eskiydi. O yaz anneden yeni ayrılmış genç ayılar çoktu.",
+  "duyulan": "Ayının ziyaretçiye temas ettiği bilinen önceki olay 20 yıldan eskiydi. O yaz, anneden yeni ayrılmış genç ayılar çoktu.",
+  "hata": 0,
+  "sure": 8.66,
+  "uygun": true
+ },
+ "132": {
+  "yazi": "Gençler yerlerini belirlerken bazen insanlara da meydan okuyor.",
+  "duyulan": "Gençler yerlerini bedirlerken bazen insanlara da meydan okuyor.",
+  "hata": 1,
+  "sure": 3.86,
+  "uygun": true
+ },
+ "133": {
+  "yazi": "Grand Teton'da bir mayıs günü bir ziyaretçi ciddi biçimde yaralandı.",
+  "duyulan": "Grand Teton'da bir Mayıs günü bir ziyaretçi ciddi biçimde yaralandı.",
+  "hata": 0,
+  "sure": 4.22,
+  "uygun": true
+ },
+ "134": {
+  "yazi": "Görevliler bunun iki boz ayıyla sürpriz bir karşılaşma olduğunu düşünüyor. Ayılardan biri ziyaretçiye temas etti.",
+  "duyulan": "Görevliler bunun iki Boz ayıyla sürpriz bir karşılaşma olduğunu düşünüyor. Ayılardan biri ziyaretçiye temas etti.",
+  "hata": 0,
+  "sure": 6.92,
+  "uygun": true
+ },
+ "135": {
+  "yazi": "Ziyaretçi helikopterle ambulansa taşındı, durumu stabil ve tamamen iyileşmesi bekleniyor. Park olay yerindeki yolu ve patikayı herkese kapattı.",
+  "duyulan": "Ziyaretçi, helikopterle ambulansa taşındı. Durumu stabil ve tamamen iyileşmesi bekleniyor. Park, olay yerindeki yolu ve patikayı herkese kapattı.",
+  "hata": 0,
+  "sure": 10.0,
+  "uygun": true
+ },
+ "136": {
+  "yazi": "İki bin yirmi altı mayısında Yellowstone'da iki yürüyüşçü, bir şelale patikasında yaralandı.",
+  "duyulan": "2026 Mayıs'ında Yalauston'da iki yürüyüşçü bir şelale patikasında yaralandı.",
+  "hata": 1,
+  "sure": 6.72,
+  "uygun": true
+ },
+ "137": {
+  "yazi": "Görevliler olaya yavrulu bir dişi boz ayının karıştığını düşünüyor. Yaralılar helikopterle bölgeden çıkarıldı.",
+  "duyulan": "Görevliler, olaya yavrulu bir dişi boz ayının karıştığını düşünüyor. Yaralılar, helikopterle bölgeden çıkarıldı.",
+  "hata": 0,
+  "sure": 8.28,
+  "uygun": true
+ },
+ "138": {
+  "yazi": "Park çevredeki patikaları ve kamp alanlarını kapattı. Ekipler bölgeyi taradı ama taze ayı izi bulamadı.",
+  "duyulan": "Park, çevredeki patikaları ve kamp alanlarını kapattı. Ekipler bölgeyi taradı ama taze ayı izi bulamadı.",
+  "hata": 0,
+  "sure": 9.42,
+  "uygun": true
+ },
+ "139": {
+  "yazi": "En baştaki Montana patikasında o grup ne yaptı? Şimdi derin bir nefes alalım.",
+  "duyulan": "En baştaki Montana Patikası'nda o grup ne yaptı? Şimdi derin bir nefes alalım.",
+  "hata": 0,
+  "sure": 7.42,
+  "uygun": true
  }
 }
