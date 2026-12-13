@@ -76,7 +76,7 @@
 075 fark=0 | Yavrular baharda yuvadan anneyle çıkıyor. Dişi, yavrusunu yaklaşık iki yıl yanında tutuyor. || Yavrular baharda yuvadan anne ile çıkıyor. Dişi yavrusunu yaklaşık 2 yıl yanında tutuyor.
 076 fark=0 | Erkek ayı yavrulara tehdit olabiliyor. Yavrulu anneyle karşılaşırsan ne olur? || Erkek ayı, yavrulara tehdit olabiliyor. Yavrulu anne ile karşılaşırsan ne olur?
 077 fark=0 | En tehlikelisi, anneyle yavrunun arasında kalmak. Yavru tek başına görünse bile anne yakında olabilir. || En tehlikelisi, anne ile yavrunun arasında kalmak. Yavru tek başına görünse bile, anne yakında olabilir.
-078 fark=1 | Anne seni yavrusuna tehdit sayarsa saldırı ihtimali çok artıyor. İki iri ayı karşılaşınca ne oluyor? || Annesi seni yavrusuna tehdit sayarsa saldırı ihtimali çok artıyor. İki iri ayı karşılaşınca ne oluyor?
+078 fark=0 | Anne seni yavrusuna tehdit sayarsa saldırı ihtimali çok artıyor. İki iri ayı karşılaşınca ne oluyor? || Anne, seni yavrusuna tehdit sayarsa, saldırı ihtimali çok artıyor. İki iri ayı karşılaşınca ne oluyor?
 079 fark=0 | Cevap Alaska'da, bir şelalenin başında: somonlar suyun üstünde sıçrıyor ve iki iri erkek ayı aynı taşa doğru yürüyor. || Cevap Alaska'da, bir şelalenin başında. Somonlar suyun üstünde sıçrıyor ve iki iri erkek ayı aynı taşa doğru yürüyor.
 080 fark=0 | Burası Katmai Milli Parkı'ndaki Brooks Şelalesi. Şelale, göç eden somonlara geçici bir engel oluşturuyor. || Burası Katmai Milli Parkı'ndaki Brooks şelalesi. Şelale göç eden somonlara geçici bir engel oluşturuyor.
 081 fark=0 | Balıklar şelalenin dibinde birikiyor. İri hayvanlar bu tek yeri nasıl paylaşıyor? || Balıklar, şelalenin dibinde birikiyor. İri hayvanlar bu tek yeri nasıl paylaşıyor?
@@ -89,7 +89,7 @@
 088 fark=0 | Alttakiler ona yer veriyor, ama sıra sabit değil: yıldan yıla, hatta mevsimden mevsime değişebiliyor. || Alttakiler ona yer veriyor. Ama sıra sabit değil. Yıldan yıla hatta mevsimden mevsime değişebiliyor.
 089 fark=0 | Yıllarca şelalenin en baskın ayısı olan bir erkek bir yaz zayıf göründü. Eskiden ondan kaçanlar artık onu umursamadı. || Yıllarca Şelale'nin en baskın ayısı olan bir erkek, bir yaz zayıf göründü. Eskiden ondan kaçanlar artık onu umursamadı.
 090 fark=2 | Kavga başlamadan önce ne oluyor? Ayılar kavgadan kaçınmak için beden dili ve sesle anlaşıyor. || Kavga başlamadan önce n'oluyor? Ayılar kavgadan kaçınmak için beden dili ve sesle anlaşıyor. || large-v3: Kavga başlamadan önce ne oluyor? Ayılar kavgadan kaçınmak için beden dili ve sesle anlaşıyor.
-091 fark=0 | Katmai'da küçük ayı, büyük ayı yaklaşınca kulaklarını yatırdı. Büyük ayının kulakları dik kaldı. || Katmai'da küçük ayı, büyük ayı yaklaşınca kulaklarını yatırdı. Büyük ayının kulakları dik kaldı.
+091 fark=0 | Katmai'da küçük ayı, büyük ayı yaklaşınca kulaklarını yatırdı. Büyük ayının kulakları dik kaldı. || Katmay'da küçük ayı, büyük ayı yaklaşınca kulaklarını yatırdı. Büyük ayının kulakları dik kaldı.
 092 fark=1 | Yatık kulaklar büyük olasılıkla bir savunma işareti. Gergin ayılar ayrıca üfleyebiliyor ve çenelerini çatırdatabiliyor. || Yatık kulaklar büyük olasılıklı bir savunma işareti. Gergin ayılar ayrıca üfleyebiliyor ve çenelerini çatırdatabiliyor. || large-v3: Yatık kulaklar büyük olasılıkla bir savunma işareti. Gergin ayılar ayrıca üfleyebiliyor ve çenelerini çatırdatabiliyor.
 093 fark=0 | Üfleme ve çene çatırtısı neredeyse hep gerginlik demek. Sonra çoğu karşılaşma kavgasız bitiyor. || Üfleme ve çene çatırtısı neredeyse hep gerginlik demek. Sonra çoğu karşılaşma kavgasız bitiyor.
 094 fark=0 | Daha az baskın olan geri çekiliyor, ama şiddetli kavgada ayılar çenelerini kilitleyebiliyor. || Daha az baskın olan geri çekiliyor ama şiddetli kavgada ayılar çenelerini kilitleyebiliyor.
@@ -129,7 +129,7 @@
 128 fark=0 | Peki ayı hep saldırmak için mi yaklaşır? İki bin on sekiz yazında Katmai'daki Brooks Kampı'nda iki küçük olay yaşandı. || Peki, ayı hep saldırmak için mi yaklaşır? 2018 yazında Katmai'daki Brooks Kampı'nda iki küçük olay yaşandı.
 129 fark=0 | Genç bir ayı meraklı biçimde bir ziyaretçiye yaklaştı ve pençesiyle pantolonuna dokundu. || Genç bir ayı meraklı biçimde bir ziyaretçiye yaklaştı ve pençesiyle pantolonuna dokundu.
 130 fark=0 | Kovalanan başka bir genç ayı da bir tesis çalışanına temas etti. İkisinde de kimse yaralanmadı. || Kovalanan başka bir genç ayı da bir tesis çalışanına temas etti. İkisinde de kimse yaralanmadı.
-131 fark=0 | Ayının ziyaretçiye temas ettiği bilinen önceki olay yirmi yıldan eskiydi. O yaz anneden yeni ayrılmış genç ayılar çoktu. || Ayının ziyaretçiye temas ettiği bilinen önceki olay 20 yıldan eskiydi. O yaz, anneden yeni ayrılmış genç ayılar çoktu.
+131 fark=0 | Ayının ziyaretçiye temas ettiği bilinen önceki olay yirmi yıldan eskiydi. O yaz anneden yeni ayrılmış genç ayılar çoktu. || Ayının ziyaretçiye temas ettiği bilinen önceki olay 20 yıldan eskiydi. O yaz anneden yeni ayrılmış genç ayılar çoktu.
 132 fark=1 | Gençler yerlerini belirlerken bazen insanlara da meydan okuyor. || Gençler yerlerini bedirlerken bazen insanlara da meydan okuyor. || large-v3: Gençler yerlerini belirlerken bazen insanlara da meydan okuyor.
 133 fark=0 | Bu karşılaşmalar bugün de yaşanıyor mu? Grand Teton'da bir mayıs günü bir ziyaretçi ciddi biçimde yaralandı. || Bu karşılaşmalar bugün de yaşanıyor mu? Grand Teton'da bir Mayıs günü bir ziyaretçi ciddi biçimde yaralandı.
 134 fark=0 | Görevliler bunun iki boz ayıyla sürpriz bir karşılaşma olduğunu düşünüyor. Ayılardan biri ziyaretçiye temas etti. || Görevliler bunun iki Boz ayıyla sürpriz bir karşılaşma olduğunu düşünüyor. Ayılardan biri ziyaretçiye temas etti.
@@ -138,15 +138,15 @@
 137 fark=0 | Görevliler olaya yavrulu bir dişi boz ayının karıştığını düşünüyor. Yaralılar helikopterle bölgeden çıkarıldı. || Görevliler olaya yavrulu bir dişi boz ayının karıştığını düşünüyor. Yaralılar helikopterle bölgeden çıkarıldı.
 138 fark=0 | Park çevredeki patikaları ve kamp alanlarını kapattı. Ekipler bölgeyi taradı ama taze ayı izi bulamadı. || Park, çevredeki patikaları ve kamp alanlarını kapattı. Ekipler bölgeyi taradı ama taze ayı izi bulamadı.
 139 fark=0 | En baştaki Montana patikasında o grup ne yaptı? Şimdi derin bir nefes alalım. || En baştaki Montana patikasında o grup ne yaptı? Şimdi derin bir nefes alalım.
-140 fark=0 | Montana'daki gruptakiler ayıyı ayı spreyiyle uzaklaştırdı, sonra yaralı arkadaşlarının kanamasını durdurdular. || Montana'daki gruptakiler ayıyı ayı spreyi ile uzaklaştırdı. Sonra yaralı arkadaşlarının kanamasını durdurdular.
-141 fark=0 | Grup hazırlıklı ve soğukkanlıydı. || Grup hazırlıklı ve soğuk kanlıydı.
+140 fark=0 | Montana'daki gruptakiler ayıyı ayı spreyiyle uzaklaştırdı, sonra yaralı arkadaşlarının kanamasını durdurdular. || Montana'daki gruptakiler, ayıyı ayı spreyi ile uzaklaştırdı. Sonra yaralı arkadaşlarının kanamasını durdurdular.
+141 fark=0 | Grup hazırlıklı ve soğukkanlıydı. || Grup hazırlıklı ve soğukkanlıydı.
 142 fark=0 | Çoğu karşılaşma yaralanmasız bitiyor. Ama bazıları ağır yaralanmayla, hatta ölümle bitiyor. || Çoğu karşılaşma yaralanmasız bitiyor ama bazıları ağır yaralanmayla hatta ölümle bitiyor.
 143 fark=0 | Kaçmalı mıydın? Kısa cevap: kaçmak saldırıya yol açabilir. Peki ayı gerçekten saldırırsa ne olur? || Kaçmalı mıydın? Kısa cevap, kaçmak saldırıya yol açabilir. Peki, ayı gerçekten saldırırsa ne olur?
 144 fark=0 | Boz ayı saldırırsa yüzüstü yatılıyor, eller ensede, çanta sırtta. Saldırı sürerse var gücüyle karşı konuluyor. || Boza'yı saldırırsa yüzüstü yatılıyor, eller ense de çanta sırtta. Saldırı sürerse var gücüyle karşı konuluyor.
 145 fark=0 | Ayı gittiğinden emin olunana kadar birkaç dakika kalkılmıyor. Amerika'daki kara ayıda tam tersi: karşı koymak. || Ayı gittiğinden emin olunana kadar birkaç dakika kalkılmıyor. Amerika'daki kara ayı da tam tersi. Karşı koymak.
 146 fark=0 | Sinsice izleyip saldıran ayıda da yatmak işe yaramıyor. || sinsice izleyip saldıran ayıda da yatmak işe yaramıyor.
 147 fark=0 | Yani hangi ayıyla karşılaştığın, hayatta kalma yolunu değiştiriyor. || Yani hangi ayıyla karşılaştığın hayatta kalma yolunu değiştiriyor.
-148 fark=0 | Üç yolda da köye inen ayıyı çoğunlukla yiyecek çekiyor. || 3 yolda da köye inen ayıyı çoğunlukla yiyecek çekiyor.
+148 fark=0 | Üç yolda da köye inen ayıyı çoğunlukla yiyecek çekiyor. || Üç yolda da köye inen ayıyı çoğunlukla yiyecek çekiyor.
 149 fark=0 | Senin oralarda ayıya ne derler? || Senin oralarda ayıya ne derler?
 150 fark=0 | Köyünün adını da yanına ekle. || Köyünün adını da yanına ekle.
 151 fark=0 | Bir kangal bir kurtla karşılaşınca neler olduğunu ekrandaki videoda izleyebilirsin. || Bir kangal bir kurtla karşılaşınca neler olduğunu ekrandaki videoda izleyebilirsin.
