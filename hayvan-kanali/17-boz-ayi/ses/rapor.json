@@ -1006,5 +1006,299 @@
   "hata": 0,
   "sure": 8.49,
   "uygun": true
+ },
+ "144": {
+  "yazi": "Düşün: Alaska'da bir şelale, somonlar suyun üstünde sıçrıyor.",
+  "duyulan": "Düşün, Alaska'da bir şelale, somonlar suyun üstünde sıçrıyor.",
+  "hata": 0,
+  "sure": 5.16,
+  "uygun": true
+ },
+ "145": {
+  "yazi": "İki iri erkek ayı, aynı taşa doğru yürüyor.",
+  "duyulan": "iki iri erkek ayı aynı taşa doğru yürüyor.",
+  "hata": 0,
+  "sure": 4.12,
+  "uygun": true
+ },
+ "146": {
+  "yazi": "Burası Katmai Milli Parkı'ndaki Brooks Şelalesi.",
+  "duyulan": "Burası Katmai Milli Parkı'ndaki Brooks şelalisi.",
+  "hata": 1,
+  "sure": 3.28,
+  "uygun": false
+ },
+ "147": {
+  "yazi": "Çünkü şelale, göç eden somonlara geçici bir engel oluşturuyor.",
+  "duyulan": "Çünkü şelale, göç eden somonlara geçici bir engel oluşturuyor.",
+  "hata": 0,
+  "sure": 4.1,
+  "uygun": true
+ },
+ "148": {
+  "yazi": "Balıklar şelalenin dibinde birikiyor.",
+  "duyulan": "Balıklar şelalenin dibinde birikiyor.",
+  "hata": 0,
+  "sure": 2.24,
+  "uygun": true
+ },
+ "149": {
+  "yazi": "İri hayvanlar bu tek yeri nasıl paylaşıyor?",
+  "duyulan": "İri hayvanlar bu tek yeri nasıl paylaşıyor?",
+  "hata": 0,
+  "sure": 3.1,
+  "uygun": true
+ },
+ "150": {
+  "yazi": "Katmai'da ayılar çoğu durumda kavgadan kaçınıyor.",
+  "duyulan": "Katmay'da ayılar çoğu durumda kavgadan kaçınıyor.",
+  "hata": 0,
+  "sure": 3.1,
+  "uygun": true
+ },
+ "151": {
+  "yazi": "Çünkü pençeleri ve dişleri birbirine ciddi yara açabiliyor.",
+  "duyulan": "Çünkü pençeleri ve dişleri birbirine ciddi yara açabiliyor.",
+  "hata": 0,
+  "sure": 4.1,
+  "uygun": true
+ },
+ "152": {
+  "yazi": "Ayılar genelde yalnız ama bol yiyecek onları bir araya getiriyor.",
+  "duyulan": "Ayılar genelde yalnız ama bol yiyecek onları bir araya getiriyor.",
+  "hata": 0,
+  "sure": 4.26,
+  "uygun": true
+ },
+ "153": {
+  "yazi": "Gerginliğin ilk kaynağı: en verimli balık yeri.",
+  "duyulan": "Gerginliğin ilk kaynağı en verimli balık yeri.",
+  "hata": 0,
+  "sure": 3.82,
+  "uygun": true
+ },
+ "154": {
+  "yazi": "Somonun geç geldiği bir yaz, birbirini hoş gören ayılar bile kavga etti.",
+  "duyulan": "...Somo'nun geç geldiği bir yaz, birbirini hoşgören ayılar bile kavga etti.",
+  "hata": 0,
+  "sure": 4.56,
+  "uygun": true
+ },
+ "155": {
+  "yazi": "İkincisi çiftleşme dönemi.",
+  "duyulan": "İkincisi çiftleşme dönemi.",
+  "hata": 0,
+  "sure": 1.58,
+  "uygun": true
+ },
+ "156": {
+  "yazi": "Erkekler dişiyi bir hafta ya da daha uzun kovalayabiliyor.",
+  "duyulan": "Erkekler dişi bir hafta ya da daha uzun kovalayabiliyor.",
+  "hata": 1,
+  "sure": 3.8,
+  "uygun": true
+ },
+ "157": {
+  "yazi": "Bunu yatıştıran şey, ayıların kendi aralarındaki sıralama.",
+  "duyulan": "Bunu yatıştıran şey ayıların kendi aralarındaki sıralama.",
+  "hata": 0,
+  "sure": 3.36,
+  "uygun": true
+ },
+ "158": {
+  "yazi": "Genel olarak büyük ve olgun erkekler en üstte.",
+  "duyulan": "Genel olarak büyük ve olgun erkekler en üstte.",
+  "hata": 0,
+  "sure": 2.76,
+  "uygun": true
+ },
+ "159": {
+  "yazi": "Sonra yavrulu dişiler geliyor.",
+  "duyulan": "Sonra yavrulu dişiler geliyor...",
+  "hata": 0,
+  "sure": 2.08,
+  "uygun": true
+ },
+ "160": {
+  "yazi": "Gençler en altta.",
+  "duyulan": "Gençler en altta.",
+  "hata": 0,
+  "sure": 1.14,
+  "uygun": true
+ },
+ "161": {
+  "yazi": "En baskın ayı, istediği balık yerini seçiyor.",
+  "duyulan": "en baskın ayı istediği balık yerini seçiyor.",
+  "hata": 0,
+  "sure": 2.62,
+  "uygun": true
+ },
+ "162": {
+  "yazi": "Alttakiler ona yer veriyor.",
+  "duyulan": "alttakiler ona yer veriyor.",
+  "hata": 0,
+  "sure": 1.58,
+  "uygun": true
+ },
+ "163": {
+  "yazi": "Sıra sabit değil; yıldan yıla, hatta mevsimden mevsime değişebiliyor.",
+  "duyulan": "sıra sabit değil, yıldan yıla hatta mevsimden mevsime değişebiliyor.",
+  "hata": 0,
+  "sure": 4.6,
+  "uygun": true
+ },
+ "164": {
+  "yazi": "Yıllarca şelalenin en baskın ayısı olan bir erkek, bir yaz zayıf göründü.",
+  "duyulan": "Yıllarca Şelale'nin en baskın ayısı olan bir erkek biraz zayıf göründü.",
+  "hata": 2,
+  "sure": 5.1,
+  "uygun": false
+ },
+ "165": {
+  "yazi": "Eskiden ondan kaçan ayılar artık onu umursamadı.",
+  "duyulan": "Eskiden ondan kaçan ayılar artık onu umursamadı.",
+  "hata": 0,
+  "sure": 2.58,
+  "uygun": true
+ },
+ "166": {
+  "yazi": "Kavga başlamadan önce ne oluyor?",
+  "duyulan": "Kavga başlamadan önce ne oluyor?",
+  "hata": 0,
+  "sure": 1.66,
+  "uygun": true
+ },
+ "167": {
+  "yazi": "Ayılar kavgadan kaçınmak için beden dili ve sesle anlaşıyor.",
+  "duyulan": "Ayılar kavgadan kaçınmak için beden dili ve sesle anlaşıyor.",
+  "hata": 0,
+  "sure": 3.76,
+  "uygun": true
+ },
+ "168": {
+  "yazi": "Katmai'da küçük ayı, büyük ayı yaklaşınca kulaklarını yatırdı.",
+  "duyulan": "Katmay da küçük ayı, büyük ayı yaklaşınca kulaklarını yatırdı.",
+  "hata": 0,
+  "sure": 3.94,
+  "uygun": true
+ },
+ "169": {
+  "yazi": "Büyük ayının kulakları dik kaldı.",
+  "duyulan": "Büyük ayının kulakları dik kaldı.",
+  "hata": 0,
+  "sure": 2.22,
+  "uygun": true
+ },
+ "170": {
+  "yazi": "Yatık kulaklar büyük olasılıkla bir savunma işareti.",
+  "duyulan": "yatık kulaklar büyük olasılıklı bir savunma işareti.",
+  "hata": 1,
+  "sure": 3.02,
+  "uygun": true
+ },
+ "171": {
+  "yazi": "Gergin ayılar üfleyebiliyor, çenelerini çatırdatabiliyor.",
+  "duyulan": "Gergin ayılar üfleyebiliyor, çenelerini çatırdatabiliyor.",
+  "hata": 0,
+  "sure": 3.24,
+  "uygun": true
+ },
+ "172": {
+  "yazi": "Üfleme ve çene çatırtısı neredeyse hep gerginlik demek.",
+  "duyulan": "Üfleme ve çene çatırtısı neredeyse hep gerginlik demek.",
+  "hata": 0,
+  "sure": 3.78,
+  "uygun": true
+ },
+ "173": {
+  "yazi": "Sonra çoğu karşılaşma kavgasız bitiyor.",
+  "duyulan": "Sonra çoğu karşılaşma kavgasız bitiyor.",
+  "hata": 0,
+  "sure": 2.32,
+  "uygun": true
+ },
+ "174": {
+  "yazi": "Daha az baskın olan geri çekiliyor.",
+  "duyulan": "Daha az baskın olan geri çekiliyor.",
+  "hata": 0,
+  "sure": 1.86,
+  "uygun": true
+ },
+ "175": {
+  "yazi": "Şiddetli kavgada ayılar çenelerini kilitleyebiliyor.",
+  "duyulan": "Şiddetli kavgada ayılar çenelerini kilitleyebiliyor.",
+  "hata": 0,
+  "sure": 3.26,
+  "uygun": true
+ },
+ "176": {
+  "yazi": "Başka bir erkek, çenesi kırık hâlde nehre döndü.",
+  "duyulan": "Başka bir erkek çenesi kırık halde nehre döndü.",
+  "hata": 0,
+  "sure": 2.82,
+  "uygun": true
+ },
+ "177": {
+  "yazi": "Park nedenini bilmiyor ama büyük olasılıkla başka bir erkekle kavga.",
+  "duyulan": "fark nedenini bilmiyor ama büyük olasılıkla başka bir erkekle kavga.",
+  "hata": 1,
+  "sure": 3.98,
+  "uygun": true
+ },
+ "178": {
+  "yazi": "Ama her itişme kavga değil.",
+  "duyulan": "Ama her yetişme kavga değil.",
+  "hata": 1,
+  "sure": 1.54,
+  "uygun": false
+ },
+ "179": {
+  "yazi": "Gençler oyun güreşi de yapıyor.",
+  "duyulan": "Gençler oyun güreşi de yapıyor.",
+  "hata": 0,
+  "sure": 1.9,
+  "uygun": true
+ },
+ "180": {
+  "yazi": "İki genç ayı, suya çarpıp sarılır gibi güreşmiş.",
+  "duyulan": "iki genç ayı suya çarpıp sarılır gibi güreşmiş.",
+  "hata": 0,
+  "sure": 3.48,
+  "uygun": true
+ },
+ "181": {
+  "yazi": "Katmai'da büyük bir erkek bile başka ayılarla oynarken görüldü.",
+  "duyulan": "Katmai'da büyük bir erkek bile başka ayılarla oynarken görüldü.",
+  "hata": 0,
+  "sure": 5.37,
+  "uygun": true
+ },
+ "182": {
+  "yazi": "Bunun seninle ne ilgisi var?",
+  "duyulan": "Bunun seninle ne ilgisi var?",
+  "hata": 0,
+  "sure": 2.26,
+  "uygun": true
+ },
+ "183": {
+  "yazi": "Katmai rehberine göre ayı, insanın yanında da kulaklarını yatırabiliyor.",
+  "duyulan": "Katmai rehberine göre ayı insanın yanında da kulaklarını yatırabiliyor.",
+  "hata": 0,
+  "sure": 4.9,
+  "uygun": true
+ },
+ "184": {
+  "yazi": "Ayı sana tepki veriyorsa fazla yakınsın.",
+  "duyulan": "Ayı sana tepki veriyorsa fazla yakınsın.",
+  "hata": 0,
+  "sure": 3.28,
+  "uygun": true
+ },
+ "185": {
+  "yazi": "Gerçek karşılaşmalarda insanlar ne yaptı, ayılar ne yaptı?",
+  "duyulan": "gerçek karşılaşmalarda insanlar ne yaptı, ayılar ne yaptı?",
+  "hata": 0,
+  "sure": 5.26,
+  "uygun": true
  }
 }
