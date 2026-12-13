@@ -230,11 +230,12 @@
   "yama": "sahne_02.wav içine yamandı (52.17 sn)"
  },
  "031": {
-  "yazi": "Ayı seni fark edince alçak sesle konuşmak öneriliyor. Çığlık ve ani hareket saldırıyı tetikleyebilir.",
-  "duyulan": "Ayı seni fark edince alçak sesle konuşmak öneriliyor. Çığlık ve ani hareket saldırıyı tetikleyebilir.",
+  "yazi": "Sakin bir ses, ayıya av değil insan olduğunu gösteriyor. Çığlık ve ani hareket saldırıyı tetikleyebilir.",
+  "duyulan": "Sakin bir ses, ayıya av değil, insan olduğunu gösteriyor. Çığlık ve ani hareket saldırıyı tetikleyebilir.",
   "hata": 0,
-  "sure": 7.32,
-  "uygun": true
+  "sure": 9.01,
+  "uygun": true,
+  "yama": "sahne_02.wav içine yamandı (61.68 sn)"
  },
  "032": {
   "yazi": "Ayı bazen yaklaşıp son anda dönüyor, buna blöf saldırısı deniyor. Peki ağaca çıkarsan kurtulur musun?",
@@ -244,11 +245,12 @@
   "uygun": true
  },
  "033": {
-  "yazi": "Rehber ağaca çıkmayı önermiyor, çünkü boz ayı da Amerika'daki kara ayı da ağaca tırmanabilir.",
-  "duyulan": "rehber ağaca çıkmayı önermiyor. Çünkü Boz ayı da Amerika'daki Kara ayı da ağaca tırmanabilir.",
+  "yazi": "Ağaca çıkmak da çözüm değil, çünkü boz ayı da Amerika'daki kara ayı da ağaca tırmanabilir.",
+  "duyulan": "Ağaca çıkmak da çözüm değil. Çünkü Boz ayı da Amerika'daki Kara ayı da ağaca tırmanabilir.",
   "hata": 0,
-  "sure": 6.64,
-  "uygun": true
+  "sure": 6.82,
+  "uygun": true,
+  "yama": "sahne_02.wav içine yamandı (77.49 sn)"
  },
  "034": {
   "yazi": "Kısacası insan ayıdan ne hızlı koşabilir ne hızlı tırmanabilir. Geceleri bu ayı nerede?",
@@ -368,17 +370,18 @@
   "uygun": true
  },
  "050": {
-  "yazi": "Kuzeybatı Anadolu'da ve Akdeniz'de kısmen görülüyor. Ama bu tahminin dayandığı güncel veri eksik.",
-  "duyulan": "Kuzeybatı Anadolu'da ve Akdeniz'de kısmen görülüyor. Ama bu tahminin dayandığı güncel veri eksik.",
+  "yazi": "Kuzeybatı Anadolu'da ve Akdeniz'de de kısmen görülüyor.",
+  "duyulan": "Kuzeybatı Anadolu'da ve Akdeniz'de de kısmen görülüyor.",
   "hata": 0,
-  "sure": 7.38,
-  "uygun": true
+  "sure": 3.74,
+  "uygun": true,
+  "yama": "sahne_04.wav içine yamandı (8.06 sn)"
  },
  "051": {
-  "yazi": "Kuzeydoğu'daki ana nüfus için iki binden fazla birey deniyor, bu da ülke tahmininin kabaca yarısı. Kesin sayıyı kimse bilmiyor.",
-  "duyulan": "Kuzeydoğu'daki ana nüfus için 2.000'den fazla birey deniyor. Bu da ülke tahmininin kabaca yarısı. Kesin sayıyı kimse bilmiyor.",
+  "yazi": "Kuzeydoğu'daki ana nüfusun iki binden fazla olduğu tahmin ediliyor, yani ülkedekilerin kabaca yarısı.",
+  "duyulan": "Kuzeydoğu'daki ana nüfusun 2.000'den fazla olduğu tahmin ediliyor. Yani ülkedekilerin kabaca yarısı.",
   "hata": 0,
-  "sure": 10.58,
+  "sure": 8.34,
   "uygun": true,
   "yama": "sahne_04.wav içine yamandı (15.51 sn)"
  },
@@ -796,11 +799,12 @@
   "uygun": true
  },
  "109": {
-  "yazi": "Park, yürüyüşe üç ya da daha fazla kişiyle çıkmayı öneriyor.",
-  "duyulan": "Park yürüyüşe üç ya da daha fazla kişiyle çıkmayı öneriyor.",
+  "yazi": "Kadın o sabah patikada yalnızdı.",
+  "duyulan": "Kadın o sabah patikada yalnızdı.",
   "hata": 0,
-  "sure": 3.42,
-  "uygun": true
+  "sure": 2.9,
+  "uygun": true,
+  "yama": "sahne_08.wav içine yamandı (72.46 sn)"
  },
  "110": {
   "yazi": "Bin dokuz yüz seksen üç haziranında Brooks Nehri'nde iki balıkçı olta atarken kıyıda iki yavrulu dişi ayı geziyordu.",
@@ -926,11 +930,12 @@
   "uygun": true
  },
  "127": {
-  "yazi": "Park yine de ayı spreyini taşımayı ve kullanmayı bilmeyi öneriyor.",
-  "duyulan": "Park yine de ayı spreyini taşımayı ve kullanmayı bilmeyi öneriyor.",
+  "yazi": "Yani sprey, ancak eldeyken ve hazırken işe yarıyor.",
+  "duyulan": "Yani spray ancak eldeyken ve hazırken işe yarıyor.",
   "hata": 0,
-  "sure": 3.92,
-  "uygun": true
+  "sure": 4.94,
+  "uygun": true,
+  "yama": "sahne_08.wav içine yamandı (209.18 sn)"
  },
  "128": {
   "yazi": "Peki ayı hep saldırmak için mi yaklaşır? İki bin on sekiz yazında Katmai'daki Brooks Kampı'nda iki küçük olay yaşandı.",
@@ -1065,12 +1070,12 @@
   "uygun": true
  },
  "146": {
-  "yazi": "Sinsice izleyip saldırana yatmak değil, mücadele öneriliyor.",
-  "duyulan": "sinsice izleyip saldırana yatmak değil, mücadele öneriliyor.",
+  "yazi": "Sinsice izleyip saldıran ayıda da yatmak işe yaramıyor.",
+  "duyulan": "sinsice izleyip saldıran ayıda da yatmak işe yaramıyor.",
   "hata": 0,
-  "sure": 4.96,
+  "sure": 4.54,
   "uygun": true,
-  "yama": "sahne_09.wav içine yamandı (49.75 sn)"
+  "yama": "sahne_09.wav içine yamandı (48.34 sn)"
  },
  "147": {
   "yazi": "Yani hangi ayıyla karşılaştığın, hayatta kalma yolunu değiştiriyor.",
