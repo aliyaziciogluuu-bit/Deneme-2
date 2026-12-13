@@ -1065,11 +1065,12 @@
   "uygun": true
  },
  "146": {
-  "yazi": "Sinsice izleyip saldırana yatmak değil, mücadele öneriliyor. Bu öneriler Amerikan rehberlerine dayanıyor, hiçbir yöntem güvenliği garanti etmiyor.",
-  "duyulan": "Sinsice izleyip saldırana yatmak değil, mücadele öneriliyor. Bu öneriler Amerikan rehberlerine dayanıyor, hiçbir yöntem güvenliği garanti etmiyor.",
+  "yazi": "Sinsice izleyip saldırana yatmak değil, mücadele öneriliyor.",
+  "duyulan": "sinsice izleyip saldırana yatmak değil, mücadele öneriliyor.",
   "hata": 0,
-  "sure": 9.56,
-  "uygun": true
+  "sure": 4.96,
+  "uygun": true,
+  "tek_basina": true
  },
  "147": {
   "yazi": "Türkiye'de sınandığına dair bir kaynak bulamadık.",
