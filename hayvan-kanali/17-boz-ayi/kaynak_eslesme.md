@@ -281,7 +281,7 @@ Son bölüm (VII) eklenen cümleler:
 | Cümle | Kaynak | Sayfadaki alıntı | Durum |
 | Baştaki Montana patikasına dönelim: gruptakiler ayıyı ayı spreyiyle uzaklaştırdı. | P | "Members of the hiking party used bear spray to drive the bear away." | TAMAM |
 | Bir yürüyüşçü yaralandı. | P | "The man was bitten below the knee." ; "The injuries were non-life threatening." (ayrıntı videoya konmadı) | TAMAM |
-| Park biyoloğu, grubun hazırlıklı olduğunu ve soğukkanlı kaldığını söyledi. | P | "They were well prepared with bear spray, a satellite communication device, a first aid kit, were hiking as a group, and kept their cool when dealing with the bear." — John Waller, supervisory wildlife biologist | TAMAM |
+| Park biyoloğu, grubun hazırlıklı ve soğukkanlı olduğunu söyledi. | P | "They were well prepared with bear spray, a satellite communication device, a first aid kit, were hiking as a group, and kept their cool when dealing with the bear." — John Waller, supervisory wildlife biologist | TAMAM |
 
 Not: Bildiri, grubun ayıya karşı kaçıp kaçmadığını yazmıyor; videoda bu konuda iddia yok. Ayının nasıl geri çekildiği de yazılı değil ("to drive the bear away" yeterli).
 
