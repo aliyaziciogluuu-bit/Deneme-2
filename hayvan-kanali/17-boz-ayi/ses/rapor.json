@@ -472,10 +472,11 @@
  },
  "067": {
   "yazi": "Bu tercih insan-ayı çatışmasına yol açabilir.",
-  "duyulan": "Bu tercih, insan ayı çalışmasına yol açabilir.",
-  "hata": 1,
-  "sure": 3.14,
-  "uygun": true
+  "duyulan": "Bu tercih insan ayı çatışmasına yol açabilir.",
+  "hata": 0,
+  "sure": 3.55,
+  "uygun": true,
+  "yama": "sahne_03.wav içine yamandı (29.34 sn)"
  },
  "068": {
   "yazi": "Araştırmacılar bunu, ayının mevsimlik yerleşimlere ve köylere itilmesiyle açıklıyor.",
@@ -592,10 +593,11 @@
  },
  "084": {
   "yazi": "Türkiye'deki ayılar, somonu bol bazı akrabalarından küçük.",
-  "duyulan": "Türkiye'deki ayılar somunu bol bazı akrabalarından küçük.",
-  "hata": 1,
-  "sure": 4.2,
-  "uygun": true
+  "duyulan": "Türkiye'deki ayılar, somonu bol bazı akrabalarından küçük.",
+  "hata": 0,
+  "sure": 4.98,
+  "uygun": true,
+  "yama": "sahne_03.wav içine yamandı (97.49 sn)"
  },
  "085": {
   "yazi": "Bir nedeni, somon ve et bulmanın zor olması sayılıyor.",
@@ -1451,10 +1453,11 @@
  },
  "205": {
   "yazi": "Bin dokuz yüz seksen üç haziranında, Brooks Nehri'nde iki balıkçı olta atıyor.",
-  "duyulan": "1983 Haziran'ında Brooks Nehri'nde iki balıkçı oltu atıyor.",
-  "hata": 1,
-  "sure": 4.72,
-  "uygun": true
+  "duyulan": "1983 Haziran'ında, Brooks Nehri'nde iki balıkçı olta atıyor.",
+  "hata": 0,
+  "sure": 6.45,
+  "uygun": true,
+  "yama": "sahne_08.wav içine yamandı (76.56 sn)"
  },
  "206": {
   "yazi": "Kıyıda iki yavrusuyla gezen bir dişi ayı var.",
@@ -1683,10 +1686,11 @@
  },
  "238": {
   "yazi": "İki bin on sekiz yazında Katmai'daki Brooks Kampı'nda iki küçük olay oluyor.",
-  "duyulan": "2018 yazında Katmai'daki Brooks Campı'nda iki küçük olay oluyor.",
-  "hata": 1,
-  "sure": 4.76,
-  "uygun": true
+  "duyulan": "2018 yazında Katmai'daki Brooks Kampı'nda iki küçük olay oluyor.",
+  "hata": 0,
+  "sure": 6.1,
+  "uygun": true,
+  "yama": "sahne_08.wav içine yamandı (217.38 sn)"
  },
  "239": {
   "yazi": "Genç bir ayı meraklı biçimde bir ziyaretçiye yaklaşıyor.",

@@ -117,3 +117,5 @@
 - 13.12.2026 14:40 · Kaynak arşivcisi Tur 7: 278/278 eşlendi (213 TAMAM, 12 KISMEN, 0 YOK). SORUNLU 7 madde → 10 cümle düzeltmesi hazır (19, 81, 101, 113, 131, 132, 136, 153, 155, 203 + g3_176 kartı); seslendirme bitince uygulanıp ses_yama ile okutulacak.
 
 - 13.12.2026 14:47 · Seslendirme 2 saat sınırına takılıp durdu (0–7 bitti, 8 yarıda). Bilgi düzeltmeleri uygulandı (19, 81, 101, 113, 131, 132, 136, 153, 155, 203; metin_kontrol 0/0). seslendir_bulut.py --sahne seçeneği eklendi. ses_yama: 19 31 81 95 101 113 131 132 136 146 153 155 164 178; ardından --sahne 8 9.
+
+- 13.12.2026 16:59 – Son kontrol 1. tur: 2 KALDI (açıklama 8617 karakter; 67, 84, 205, 238 okuma farkı). Açıklama 4879 karaktere indirildi (kaynaklar adres odaklı kısaltıldı, tam liste senaryo.json kaynaklar_tam; eski açıklama aciklama_eski_uzun). 4 cümle ses_yama ile fark 0. Video yeniden kuruluyor.
