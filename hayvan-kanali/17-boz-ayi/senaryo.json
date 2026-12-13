@@ -535,7 +535,7 @@
           ]
         },
         {
-          "yazi": "O zaman kaçmak neden sorun olsun? Amerikan Milli Park Servisi'ne göre kaçmak saldırıya yol açabilir.",
+          "yazi": "O zaman kaçmak neden sorun olsun? Çünkü kaçmak, saldırıyı başlatabilir.",
           "kaynak": [
             46,
             47
@@ -549,7 +549,7 @@
           ]
         },
         {
-          "yazi": "Rehbere göre ayı hareketsizse yavaşça yana çekilmek öneriliyor. Yürürken önceden ses çıkarmak da ayının seni fark etmesini sağlıyor.",
+          "yazi": "Ayı hareketsizse yavaşça yana çekilmek en iyisi. Yürürken ses çıkarırsan ayı seni önceden fark ediyor.",
           "kaynak": [
             50,
             51
@@ -910,14 +910,14 @@
           ]
         },
         {
-          "yazi": "Anneyle yavrunun arasına girilmemesi özellikle vurgulanıyor. Yavru tek başına görünse bile anne yakında olabilir.",
+          "yazi": "En tehlikelisi, anneyle yavrunun arasında kalmak. Yavru tek başına görünse bile anne yakında olabilir.",
           "kaynak": [
             141,
             142
           ]
         },
         {
-          "yazi": "Rehbere göre anne seni yavrusuna tehdit sayarsa saldırı ihtimali çok artıyor. İki iri ayı karşılaşınca ne oluyor?",
+          "yazi": "Anne seni yavrusuna tehdit sayarsa saldırı ihtimali çok artıyor. İki iri ayı karşılaşınca ne oluyor?",
           "kaynak": [
             143
           ]
@@ -1140,7 +1140,7 @@
           ]
         },
         {
-          "yazi": "Kadın hafif yaralandı, sonradan tıbbi yardımı reddetti. Park biyoloğuna göre bu, büyük olasılıkla yavrusunu koruyan bir annenin tepkisiydi.",
+          "yazi": "Kadın hafif yaralandı, sonradan tıbbi yardımı reddetti. Büyük olasılıkla yavrusunu koruyan bir anneydi.",
           "kaynak": [
             200,
             201
@@ -1382,14 +1382,14 @@
           ]
         },
         {
-          "yazi": "Park biyoloğuna göre grup hazırlıklı ve soğukkanlıydı.",
+          "yazi": "Grup hazırlıklı ve soğukkanlıydı.",
           "kaynak": [
             260,
             261
           ]
         },
         {
-          "yazi": "Amerikan parklarında çoğu karşılaşma yaralanmasız bitiyor ve saldırılar nadir. Ama ağır yaralanma ve ölüm de olabiliyor.",
+          "yazi": "Çoğu karşılaşma yaralanmasız bitiyor. Ama bazıları ağır yaralanmayla, hatta ölümle bitiyor.",
           "kaynak": [
             262,
             263
@@ -1403,7 +1403,7 @@
           ]
         },
         {
-          "yazi": "Rehbere göre boz ayı saldırırsa yüzüstü yatılıyor, eller ensede, çanta sırtta. Saldırı sürerse var gücüyle karşı konuluyor.",
+          "yazi": "Boz ayı saldırırsa yüzüstü yatılıyor, eller ensede, çanta sırtta. Saldırı sürerse var gücüyle karşı konuluyor.",
           "kaynak": [
             266,
             267
@@ -1424,7 +1424,7 @@
           ]
         },
         {
-          "yazi": "Hiçbir yöntem güvenliği garanti etmiyor.",
+          "yazi": "Yani hangi ayıyla karşılaştığın, hayatta kalma yolunu değiştiriyor.",
           "kaynak": [
             272
           ]
@@ -1442,7 +1442,7 @@
           ]
         },
         {
-          "yazi": "Yerel durum için adres: bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğü.",
+          "yazi": "Köyünün adını da yanına ekle.",
           "kaynak": [
             275
           ]
