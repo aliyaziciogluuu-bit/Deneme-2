@@ -566,6 +566,11 @@ class Sahne:
         self.sabit = sabit_katman()
         if self.senaryo.get("altyazi_stili") == "zack":  # 1 Ara: Zack tarzı temiz görüntü, köşe karartması yok
             self.sabit = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
+        if self.senaryo.get("filigran") and not DIKEY:  # 13 Ara: Paleoz birebir — sağ altta küçük kanal imzası (onlarda "PALEOZ")
+            self.sabit = self.sabit.copy()
+            _d = ImageDraw.Draw(self.sabit)
+            _f = ImageFont.truetype(YAZI_KALIN, 30)
+            _d.text((G - 48, Y - 40), self.senaryo["filigran"], font=_f, fill=(232, 190, 90, 150), anchor="rs")
         self.siyah = Image.new("RGB", (G, Y), (0, 0, 0))
         self.f_alt = ImageFont.truetype(YAZI_KALIN if DIKEY else YAZI, 66 if DIKEY else 50)
         self.f_kelime = ImageFont.truetype(YAZI_KALIN, 132 if self.senaryo.get("altyazi_stili") == "zack" else 112)

@@ -388,10 +388,11 @@
      "goruntu": "brown bear walking away forest"
     }
    ],
-   "ad_eski": "Kanca"
+   "ad_eski": "Kanca",
+   "ad_soru": "Giriş"
   },
   {
-   "ad": "I. Kovan",
+   "ad": "I. Bal Kokusu",
    "cumleler": [
     {
      "yazi": "Düşün: dağ köyünde bir arıcı, kovanlarının başında.",
@@ -502,10 +503,11 @@
      "goruntu": "brown bear eye contact close up"
     }
    ],
-   "ad_eski": "1. YOL – KOVAN"
+   "ad_eski": "1. YOL – KOVAN",
+   "ad_soru": "I. Kovan"
   },
   {
-   "ad": "II. Göz göze gelince kaçmak ne yapar?",
+   "ad": "II. Kaçış Refleksi",
    "cumleler": [
     {
      "yazi": "Düşün: akşam patikasında yürüyorsun, ileride koyu bir gölge kıpırdıyor.",
@@ -648,10 +650,11 @@
      "goruntu": "hiker forest tree trunk looking up"
     }
    ],
-   "ad_eski": "Göz göze gelince kaçmak ne yapar?"
+   "ad_eski": "Göz göze gelince kaçmak ne yapar?",
+   "ad_soru": "II. Göz göze gelince kaçmak ne yapar?"
   },
   {
-   "ad": "III. Bahçe ve tarla",
+   "ad": "III. Gece Hasadı",
    "cumleler": [
     {
      "yazi": "Düşün: gece yarısı, köyün kıyısında bir meyve bahçesi.",
@@ -806,10 +809,11 @@
      "goruntu": "brown bear forest"
     }
    ],
-   "ad_eski": "2. YOL – BAHÇE VE TARLA"
+   "ad_eski": "2. YOL – BAHÇE VE TARLA",
+   "ad_soru": "III. Bahçe ve tarla"
   },
   {
-   "ad": "IV. Türkiye'de kaç ayı var?",
+   "ad": "IV. Sayım",
    "cumleler": [
     {
      "yazi": "Bir derleme üç bin dört yüz ile dört bin arası tahmin ediyor.",
@@ -916,10 +920,11 @@
      "goruntu": "mountain village forest edge"
     }
    ],
-   "ad_eski": "Türkiye'de kaç ayı var?"
+   "ad_eski": "Türkiye'de kaç ayı var?",
+   "ad_soru": "IV. Türkiye'de kaç ayı var?"
   },
   {
-   "ad": "V. Yayla sofrası",
+   "ad": "V. Sofra Artığı",
    "cumleler": [
     {
      "yazi": "Düşün: yaylada akşam, ocakta yemek kaynıyor.",
@@ -998,10 +1003,11 @@
      "goruntu": "grafik: üç ok kartı, üç yol birleşiyor"
     }
    ],
-   "ad_eski": "3. YOL – YAYLA SOFRASI"
+   "ad_eski": "3. YOL – YAYLA SOFRASI",
+   "ad_soru": "V. Yayla sofrası"
   },
   {
-   "ad": "VI. Kış gelince ayı nerede?",
+   "ad": "VI. Uzun Uyku",
    "cumleler": [
     {
      "yazi": "Köye inen ayı kışın ortadan kayboluyor.",
@@ -1120,10 +1126,11 @@
      "goruntu": "brown bear mother alert"
     }
    ],
-   "ad_eski": "Kış gelince ayı nerede?"
+   "ad_eski": "Kış gelince ayı nerede?",
+   "ad_soru": "VI. Kış gelince ayı nerede?"
   },
   {
-   "ad": "VII. Ayılar birbiriyle kavga edince",
+   "ad": "VII. Şelale Kavgası",
    "cumleler": [
     {
      "yazi": "Düşün: Alaska'da bir şelale, somonlar suyun üstünde sıçrıyor.",
@@ -1382,10 +1389,11 @@
      "yazi": "Montana'daki grup ayıyla ne yaptı?",
      "goruntu": "mountain trail fog hikers group"
     }
-   ]
+   ],
+   "ad_soru": "VII. Ayılar birbiriyle kavga edince"
   },
   {
-   "ad": "VIII. Kaçmalı mısın? Tam cevap",
+   "ad": "Epilog · Patikaya Dönüş",
    "cumleler": [
     {
      "yazi": "Başa dönelim. Boz ayıyla karşılaşırsan kaçmalı mısın?",
@@ -1508,7 +1516,8 @@
      "goruntu": "mountain sunset silhouette"
     }
    ],
-   "ad_eski": "Kaçmalı mısın? Tam cevap"
+   "ad_eski": "Kaçmalı mısın? Tam cevap",
+   "ad_soru": "VIII. Kaçmalı mısın? Tam cevap"
   }
  ],
  "beyan": "Gerçek çekimler serbest lisanslı arşivlerden (Pexels, Wikimedia Commons) alınır; sahipleri ve lisanslar açıklamaya yazılır. Grafik kartları kanal yapımıdır. Seslendirme yapay zekâ sesidir. Bilgiler yukarıdaki kaynaklardan.",
@@ -1577,5 +1586,6 @@
    "goruntu": "brown bear walking away forest"
   }
  ],
- "dogal_akis": true
+ "dogal_akis": true,
+ "filigran": "AVLU"
 }
