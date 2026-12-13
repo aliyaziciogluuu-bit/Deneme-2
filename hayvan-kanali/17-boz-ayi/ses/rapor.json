@@ -978,5 +978,103 @@
   "hata": 0,
   "sure": 7.42,
   "uygun": true
+ },
+ "140": {
+  "yazi": "Montana'daki gruptakiler ayıyı ayı spreyiyle uzaklaştırdı ve bir yürüyüşçü yaralandı.",
+  "duyulan": "Montana'daki gruptakiler, ayıyı ayı sprayiyle uzaklaştırdı ve bir yürüyüşçü yaralandı.",
+  "hata": 1,
+  "sure": 6.32,
+  "uygun": true
+ },
+ "141": {
+  "yazi": "Park biyoloğuna göre grup hazırlıklı ve soğukkanlıydı. Bildiri, grubun kaçıp kaçmadığını yazmıyor.",
+  "duyulan": "Park biyoloğuna göre grup hazırlıklı ve soğukkanlıydı. Bildiri grubun kaçıp kaçmadığını yazmıyor.",
+  "hata": 0,
+  "sure": 6.46,
+  "uygun": true
+ },
+ "142": {
+  "yazi": "Amerikan parklarında çoğu karşılaşma yaralanmasız bitiyor ve saldırılar nadir. Ama ağır yaralanma ve ölüm de olabiliyor.",
+  "duyulan": "Amerikan parklarında çoğu karşılaşma yaralanmasız bitiyor ve saldırılar nadir ama ağır yaralanma ve ölüm de olabiliyor.",
+  "hata": 0,
+  "sure": 8.66,
+  "uygun": true
+ },
+ "143": {
+  "yazi": "Kaçmalı mıydın? Kısa cevap: kaçmak saldırıya yol açabilir. Peki ayı gerçekten saldırırsa ne olur?",
+  "duyulan": "Kaçmalı mıydın? Kısa cevap, kaçmak saldırıya yol açabilir. Peki, ayı gerçekten saldırırsa ne olur?",
+  "hata": 0,
+  "sure": 7.34,
+  "uygun": true
+ },
+ "144": {
+  "yazi": "Rehbere göre boz ayı saldırırsa yüzüstü yatılıyor, eller ensede, çanta sırtta. Saldırı sürerse var gücüyle karşı konuluyor.",
+  "duyulan": "Rehbere göre Boza'yı saldırırsa yüzüstü yatılıyor, eller ense de çanta sırtta. Saldırı sürerse var gücüyle karşı konuluyor.",
+  "hata": 0,
+  "sure": 9.14,
+  "uygun": true
+ },
+ "145": {
+  "yazi": "Ayı gittiğinden emin olunana kadar birkaç dakika kalkılmıyor. Amerika'daki kara ayıda tam tersi: karşı koymak.",
+  "duyulan": "Ayı gittiğinden emin olunana kadar birkaç dakika kalkılmıyor. Amerika'daki kara ayı da tam tersi. Karşı koymak.",
+  "hata": 0,
+  "sure": 7.82,
+  "uygun": true
+ },
+ "146": {
+  "yazi": "Sinsice izleyip saldırana yatmak değil, mücadele öneriliyor. Bu öneriler Amerikan rehberlerine dayanıyor, hiçbir yöntem güvenliği garanti etmiyor.",
+  "duyulan": "Sinsice izleyip saldırana yatmak değil, mücadele öneriliyor. Bu öneriler Amerikan rehberlerine dayanıyor, hiçbir yöntem güvenliği garanti etmiyor.",
+  "hata": 0,
+  "sure": 9.56,
+  "uygun": true
+ },
+ "147": {
+  "yazi": "Türkiye'de sınandığına dair bir kaynak bulamadık.",
+  "duyulan": "Türkiye'de sınandığına dair bir kaynak bulamadık.",
+  "hata": 0,
+  "sure": 2.86,
+  "uygun": true
+ },
+ "148": {
+  "yazi": "Köye inen ayı için üç yolun ortak noktası yiyecek.",
+  "duyulan": "Köye inen ayı için üç yolun ortak noktası yiyecek.",
+  "hata": 0,
+  "sure": 3.34,
+  "uygun": true
+ },
+ "149": {
+  "yazi": "Senin oralarda ayıya ne derler?",
+  "duyulan": "Senin oralarda ayıya ne derler?",
+  "hata": 0,
+  "sure": 2.02,
+  "uygun": true
+ },
+ "150": {
+  "yazi": "Yerel durum için adres: bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğü.",
+  "duyulan": "Yerel durum için adres Bölgendeki Doğa Koruma ve Milli Parklar Şube Müdürlüğü.",
+  "hata": 0,
+  "sure": 4.68,
+  "uygun": true
+ },
+ "151": {
+  "yazi": "Bir kangal bir kurtla karşılaşınca neler olduğunu ekrandaki videoda izleyebilirsin.",
+  "duyulan": "Bir kangal bir kurtla karşılaşınca neler olduğunu ekrandaki videoda izleyebilirsin.",
+  "hata": 0,
+  "sure": 4.32,
+  "uygun": true
+ },
+ "152": {
+  "yazi": "Sıradaki komşu: bahçendeki yılan zehirli mi, uzaktan nasıl anlarsın? Komşunu tanı.",
+  "duyulan": "Sıradaki komşu, bahçendeki yılan zehirli mi, uzaktan nasıl anlarsın? Komşun utanı.",
+  "hata": 0,
+  "sure": 5.6,
+  "uygun": true
+ },
+ "153": {
+  "yazi": "Bir sonraki videoyu kaçırmamak için abone ol.",
+  "duyulan": "bir sonraki videoyu kaçırmamak için abone ol.",
+  "hata": 0,
+  "sure": 2.04,
+  "uygun": true
  }
 }
