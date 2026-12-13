@@ -312,5 +312,6 @@ G = geçiş, soru ya da kimlik cümlesi (bilgi iddiası taşımaz). Durum: TAMAM
 
 > 14.12.2026 01:15 patron: bilgi kontrolü 1. tur RET maddeleri uygulandı (No 2, 10, 32, 46–47, 91, 123, 143–145, 175, 187–188, 190, 202, 219, 245–246, 255, 265–266; açıklama notu). Akış için silinen cümleler: eski No 102 (1761 kaydı), 111 (340.000 çelişkisi), 114 (yöntem), 121 (saat yüzdesi). Bu satırdan sonraki numaralar 4'e kadar kaydı; tablo bir sonraki arşiv turunda yeniden numaralanacak.
 
-## 14.12.2026 01:22 – akış ön denetimi sonrası (patron)
+## 14.12.2026 01:18 – akış ön denetimi sonrası (patron)
 Metin editörünün ön denetimiyle senaryo ≈270 cümleden 160 cümleye indi. Yukarıdaki tablo ESKİ numaralarla. Eski → yeni numara eşlemesi: `senaryo.json` içindeki her cümlenin `kaynak` alanı korunarak taşındı (birleştirilen cümlelerde iki cümlenin kaynakları birleşti). Yeni metin ya da birleştirilen cümleler: 2 (eski 2+97: WS, BO), 5, 7, 10, 13, 16, 28, 33, 44, 63, 74, 76, 78, 89 (yeni önizleme, YA/NT), 91, 95, 98 (eski 159+160), 107 (eski 174+175), 111 (eski 183–185: 3.300 → 11.700, 1994–2017 = 23 yıl, ×3,5), 112 (eski 186+187), 113 (eski 189+190), 114, 121, 158, 160 (Komşunu tanı). Yeni olgu eklenmedi.
+- 14.12.2026 01:20 – tur 2: 20 cümle daha silindi (yuva/yavru bloğu, dışkı-bacak, yağmur sayıları, Yaren önizlemesi, yuva ağırlığı, takırdatma, ev sahibi inancı, kapanıştaki yorum sorusu), 3 cümle değişti; şimdi 140 cümle. Yeni olgu yok.

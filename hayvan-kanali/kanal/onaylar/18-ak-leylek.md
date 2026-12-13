@@ -10,3 +10,8 @@
 - Puan: kanca 6, anlatım 7, başlık 8. Gerekçe: 0:05'te cevap sızıyor, giriş ≈0:47, 80 sn kuru sayı bloğu (Boğaz), Yaren vaadi 13. dakikada, sözlü abone çağrısı ve 30 sn özet kapanış, "Komşunu tanı." yok.
 - Patron uyguladı (kural 15–16: şüphede sil): ≈270 → 160 cümle, tahmini ≈10,5 dk. Giriş 2. cümle artık cevap vermiyor; yan konular (Aristoteles, Rossitten, Kaliningrad, orman kartalı, Lilienthal, yuva trivia), sayı blokları, özet ve abone çağrısı silindi; 89. cümlede Yaren önizlemesi; kapanış "Komşunu tanı.". Kapak ana yazı B "BOYNUNDA MIZRAK" (A başlığı tekrar ediyordu). Yeni olgu eklenmedi. metin_kontrol: 0 hata.
 - Editörün önerdiği "Bursa'da başka bir köyde" ifadesi kullanılmadı (iki köyün farklı olduğu doğrulanmadı). Madeira cümlesinde "üç gün" çıkarıldı (kısaltınca yanlış zamana bağlanıyordu).
+
+## Akış ön denetimi – metin editörü, tur 2: RET (14.12.2026 01:20)
+- Puan: kanca 7 (tur 1: 6), anlatım 7, başlık 8. Tur 1 maddelerinin hepsi kapandı. Yeni gerekçe: 76 "sağ kalabiliyor mu?" sorusundan sonra yuva bloğu cevabı geciktiriyordu; havada kalan "Orası" (20), tekrar soru (32), yan bloklar.
+- Patron editörün önerilerinin hepsini uyguladı: 20 cümle silindi, 3 cümle değişti (20'de "büyük ihtimalle" çekincesi korundu) → 140 cümle. metin_kontrol 0 hata.
+- Durma kuralı: 2 RET turu doldu; seslendirmeye geçiş kararı kanal sahibine soruldu.
