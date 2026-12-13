@@ -19,3 +19,16 @@
 - Keşif yolları: göz atma (ana sayfa) %64,1, önerilen videolar %28,1, arama %6,6.
 - Karar: kapak kalıbı tuttu ama %4 hedefinin altında. Kalıp öteki videolarda kullanılacak: tek büyük çatışma ya da yüz yüze görüntü, en fazla 2 kelimelik büyük soru, kırmızı bantta alt soru. Kangal kapağına dokunulmuyor, öneri trafiği yeni açıldı.
 - Sıradaki: izleyici tutma verisi (2 gün sonra). İzlenme başına ≈ 67 sn (%16) düşük; başlık/kapak vaadi ile açılış uyumu kontrol edilecek.
+
+## 13.12.2026 23:37 – Etkileşim ekranı (yaklaşık 30. saat, kanal sahibinin ekran görüntüsü)
+- Ortalama izleme süresi 2:25, kanalın normalinden 0:56 fazla. Ömür boyu izleyici tutma 2:22 (%35,2), video 6:44.
+- Grafikten okunan tutma (yaklaşık):
+  - 0–12 sn: %100 → %78. En dik düşüş. Açılış "Kangal kurdu tek hamlede yener, derler." + üç soru + "Üç yolu deneyeceğiz" yol haritası.
+  - ~26 sn'de küçük bir tepe, ~32 sn'de %62'ye düşüş. Cümle: "Bir Türk makalesi kangalın tercih nedenlerini sayıyor." (akademik kaynak sözü).
+  - 40–70 sn: %57 → %51. "İlk cevap" 40. saniyede verildi.
+  - ~2:40 (%40): %33. Sonrası düz: %28 → %20; son 20 sn'de %15'e iniş (bitiş ekranı).
+- Ders:
+  - İlk 12 sn'deki kayıp en büyük kayıp. Tarihli gerçek olayla açılış (boz ayıda uygulandı) ilk 12 sn'yi korumak için.
+  - Akademik kaynak sözü ("Bir Türk makalesi …") ilk 30 sn'de izleyici kaybettiriyor. Rakip kalıbı: kaynak bir kez, özneyle, ilk dakikadan sonra.
+  - 2. dakikadan sonra eğri düz, yani videoyu geçen izleyici sona kadar kalıyor.
+- Hype 0 (ilk 7 gün).
