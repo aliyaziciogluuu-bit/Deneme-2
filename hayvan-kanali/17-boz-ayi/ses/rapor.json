@@ -707,11 +707,12 @@
   "uygun": true
  },
  "101": {
-  "yazi": "Rehber boz ayıyı karışık beslenen bir hayvan olarak anlatıyor.",
-  "duyulan": "Rehber, bozayı yık karışık beslenen bir hayvan olarak anlatıyor.",
-  "hata": 2,
-  "sure": 3.48,
-  "uygun": false
+  "yazi": "Rehbere göre boz ayı karışık beslenen bir hayvan.",
+  "duyulan": "Rehbere göre boz ayı karışık beslenen bir hayvan.",
+  "hata": 0,
+  "sure": 3.66,
+  "uygun": true,
+  "yama": "sahne_03.wav içine yamandı (102.86 sn)"
  },
  "102": {
   "yazi": "Rehbere göre ayılar baharda çayırlarda ot ve kök kazıyor.",
@@ -1340,203 +1341,204 @@
   "yazi": "Baştaki Montana patikasına dönelim: gruptakiler ayıyı ayı spreyiyle uzaklaştırdı.",
   "duyulan": "Baştaki Montana patikasına dönelim. Gruptakiler ayıyı ayı spreyiyle uzaklaştırdı.",
   "hata": 0,
-  "sure": 5.9,
+  "sure": 5.8,
   "uygun": true
  },
  "192": {
   "yazi": "Bir yürüyüşçü yaralandı.",
   "duyulan": "bir yürüyüşçü yaralandı.",
   "hata": 0,
-  "sure": 1.75,
+  "sure": 1.44,
   "uygun": true
  },
  "193": {
   "yazi": "Park biyoloğuna göre grup hazırlıklı ve soğukkanlıydı.",
-  "duyulan": "Park biyoloğuna göre grup hazırlıklı ve soğuk kanlıydı.",
+  "duyulan": "Park biyoloğuna göre grup hazırlıklı ve soğukkanlıydı.",
   "hata": 0,
-  "sure": 3.5,
-  "uygun": true
+  "sure": 4.36,
+  "uygun": true,
+  "yama": "sahne_07.wav içine yamandı (12.43 sn)"
  },
  "194": {
   "yazi": "Bildiri, grubun kaçıp kaçmadığını yazmıyor.",
-  "duyulan": "Bildiri, grubun kaçıp kaçmadığını yazmıyor.",
+  "duyulan": "bildiri grubun kaçıp kaçmadığını yazmıyor.",
   "hata": 0,
-  "sure": 2.7,
+  "sure": 2.66,
   "uygun": true
  },
  "195": {
   "yazi": "Rehber, çoğu ayı karşılaşmasının yaralanmasız bittiğini de yazıyor.",
   "duyulan": "Rehber çoğu ayı karşılaşmasının yaralanmasız bittiğini de yazıyor.",
   "hata": 0,
-  "sure": 4.26,
+  "sure": 3.9,
   "uygun": true
  },
  "196": {
   "yazi": "Saldırıların nadir olduğunu da yazıyor.",
   "duyulan": "saldırıların nadir olduğunu da yazıyor.",
   "hata": 0,
-  "sure": 2.32,
+  "sure": 2.4,
   "uygun": true
  },
  "197": {
   "yazi": "Ama ağır yaralanmaya ve ölüme yol açabildiği de belirtiliyor.",
   "duyulan": "ama ağır yaralanmaya ve ölüme yol açabildiği de belirtiliyor.",
   "hata": 0,
-  "sure": 3.84,
+  "sure": 4.12,
   "uygun": true
  },
  "198": {
   "yazi": "Okuduğumuz derleme kaçmanın saldırıya yol açabileceğini yazıyor.",
   "duyulan": "Okuduğumuz derleme, kaçmanın saldırıya yol açabileceğini yazıyor.",
   "hata": 0,
-  "sure": 4.3,
+  "sure": 3.84,
   "uygun": true
  },
  "199": {
   "yazi": "Ayının hızı kaçanın işini zorlaştırıyor.",
-  "duyulan": "ayının hızı kaçanın işini zorlaştırıyor.",
+  "duyulan": "Ayının hızı kaçanın işini zorlaştırıyor.",
   "hata": 0,
-  "sure": 2.96,
+  "sure": 3.16,
   "uygun": true
  },
  "200": {
   "yazi": "Ayağa kalkan ayı çoğu zaman meraklı.",
   "duyulan": "Ayağa kalkan ayı çoğu zaman meraklı.",
   "hata": 0,
-  "sure": 2.88,
+  "sure": 2.48,
   "uygun": true
  },
  "201": {
   "yazi": "Alçak sesle konuşmak öneriliyor.",
-  "duyulan": "alçak sesle konuşmak öneriliyor.",
+  "duyulan": "Alçak sesle konuşmak öneriliyor.",
   "hata": 0,
-  "sure": 1.88,
+  "sure": 1.84,
   "uygun": true
  },
  "202": {
   "yazi": "Yavrulu anneyle yavrunun arasına girmek özellikle anılıyor.",
   "duyulan": "Yavrulu anne ile yavrunun arasına girmek özellikle anılıyor.",
   "hata": 0,
-  "sure": 3.88,
+  "sure": 4.44,
   "uygun": true
  },
  "203": {
   "yazi": "Ayı gerçekten saldırırsa ne olur?",
   "duyulan": "Ayı gerçekten saldırırsa ne olur?",
   "hata": 0,
-  "sure": 2.48,
+  "sure": 2.38,
   "uygun": true
  },
  "204": {
-  "yazi": "Rehber boz ayıda çantayı sırtta tutup yüzüstü yatmayı yazıyor.",
-  "duyulan": "Rehber Boza'yı da çantayı sırtta tutup yüzüstüye atmayı yazıyor.",
-  "hata": 4,
-  "sure": 4.32,
-  "uygun": false
+  "yazi": "Rehbere göre boz ayı saldırırsa: çanta sırtta, yüzüstü yat.",
+  "duyulan": "Rehbere göre Boza'yı saldırırsa çanta sırtta yüzüstü yat.",
+  "hata": 0,
+  "sure": 4.21,
+  "uygun": true
  },
  "205": {
   "yazi": "Eller ense üstünde, hareketsiz kalmayı da yazıyor.",
   "duyulan": "Eller ense üstünde hareketsiz kalmayı da yazıyor.",
   "hata": 0,
-  "sure": 3.56,
+  "sure": 3.54,
   "uygun": true
  },
  "206": {
   "yazi": "Saldırı sürerse var gücüyle karşı koymayı yazıyor.",
   "duyulan": "saldırı sürerse var gücüyle karşı koymayı yazıyor.",
   "hata": 0,
-  "sure": 3.73,
+  "sure": 3.71,
   "uygun": true
  },
  "207": {
   "yazi": "Ayı gittiğinden emin olana kadar hemen kalkmamayı, birkaç dakika beklemeyi de yazıyor.",
   "duyulan": "Ayı gittiğinden emin olana kadar hemen kalkmamayı, birkaç dakika beklemeyi de yazıyor.",
   "hata": 0,
-  "sure": 5.44,
+  "sure": 5.52,
   "uygun": true
  },
  "208": {
   "yazi": "Amerika'daki kara ayıda tam tersi: karşı koymak.",
-  "duyulan": "Amerika'daki kara ayı da tam tersi, karşı koymak.",
+  "duyulan": "Amerika'daki kara ayı da tam tersi. Karşı koymak.",
   "hata": 0,
-  "sure": 2.98,
+  "sure": 3.3,
   "uygun": true
  },
  "209": {
   "yazi": "Sinsice izleyen ayıda rehber, yatmayı değil mücadele etmeyi yazıyor.",
-  "duyulan": "sinsice izleyen ayıda rehber yatmayı değil mücadele etmeyi yazıyor.",
+  "duyulan": "Sinsice izleyen ayı da rehber yatmayı değil mücadele etmeyi yazıyor.",
   "hata": 0,
-  "sure": 4.58,
+  "sure": 4.54,
   "uygun": true
  },
  "210": {
   "yazi": "Dikkat: saldırı anına dair bu bölüm yalnızca Amerikan rehberine dayanıyor.",
   "duyulan": "Dikkat, saldırı anına dair bu bölüm yalnızca Amerikan rehberine dayanıyor.",
   "hata": 0,
-  "sure": 5.56,
+  "sure": 4.94,
   "uygun": true
  },
  "211": {
   "yazi": "Türkiye'de sınandığına dair bir kaynak bulamadık.",
   "duyulan": "Türkiye'de sınandığına dair bir kaynak bulamadık.",
   "hata": 0,
-  "sure": 2.66,
+  "sure": 3.26,
   "uygun": true
  },
  "212": {
   "yazi": "Yerel durum için adres: bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğü.",
   "duyulan": "Yerel Durum İçin Adres, Bölgendeki Doğa Koruma ve Milli Parklar Şube Müdürlüğü.",
   "hata": 0,
-  "sure": 5.3,
+  "sure": 5.74,
   "uygun": true
  },
  "213": {
   "yazi": "Kovan, bal ve larva demek; bahçe, meyve ve tohum demek.",
-  "duyulan": "Kovan, bal ve larva demek, bahçe, meyve ve tohum demek.",
+  "duyulan": "Kovan, bal ve larva demek. Bahçe, meyve ve tohum demek.",
   "hata": 0,
-  "sure": 4.48,
+  "sure": 4.6,
   "uygun": true
  },
  "214": {
   "yazi": "Yayla sofrası, insanın kendi yemeğinin kokusu demek.",
-  "duyulan": "Yayla sofrası insanın kendi yemeğinin kokusu demek.",
-  "hata": 0,
-  "sure": 3.83,
+  "duyulan": "Yağ ile sofrası insanın kendi yemeğinin kokusu demek.",
+  "hata": 1,
+  "sure": 3.62,
   "uygun": true
  },
  "215": {
   "yazi": "Köye inen ayıya gelince, üç yolun ortak noktası yiyecek.",
   "duyulan": "Köye inen ayıya gelince üç yolun ortak noktası yiyecek.",
   "hata": 0,
-  "sure": 3.82,
+  "sure": 4.14,
   "uygun": true
  },
  "216": {
   "yazi": "Sen hiç boz ayı gördün mü?",
   "duyulan": "Sen hiç Boza'yı gördün mü?",
   "hata": 0,
-  "sure": 1.99,
+  "sure": 1.48,
   "uygun": true
  },
  "217": {
   "yazi": "Senin oralarda ayıya ne derler? Yorumlara yaz.",
   "duyulan": "Senin oralarda ayıya ne derler? Yorumlara yaz.",
   "hata": 0,
-  "sure": 3.0,
+  "sure": 2.79,
   "uygun": true
  },
  "218": {
   "yazi": "Sıradaki komşu: bahçendeki yılan zehirli mi, uzaktan nasıl anlarsın?",
-  "duyulan": "Sıradaki komşu, bahçendeki yılan zehirli mi, uzaktan nasıl anlarsın?",
+  "duyulan": "Sıradaki komşu, bahçendeki yılan zehirli mi? Uzaktan nasıl anlarsın?",
   "hata": 0,
-  "sure": 4.78,
+  "sure": 4.72,
   "uygun": true
  },
  "219": {
   "yazi": "Komşunu tanı.",
   "duyulan": "Komşunu tanı.",
   "hata": 0,
-  "sure": 0.85,
+  "sure": 0.78,
   "uygun": true
  }
 }

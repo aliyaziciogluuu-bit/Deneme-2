@@ -22,7 +22,7 @@ for i in hedefler:
     of = video.dogal_yerlesim(klasor, sk, int(bas[sk]), sayilar[sk])
     if of is None:
         raise SystemExit(f"{i}: sahne {sk} kaydında cümleler bulunamadı (zaten tek başına okunmuş olabilir)")
-    yer[i] = (sk, of[i - bas[sk]])
+    yer[i] = (sk, of[1][i - bas[sk]])  # dogal_yerlesim (sahne, [(ofset, süre)]) döndürür
 subprocess.run([sys.executable, str(KOK / "seslendir_bulut.py"), sys.argv[1], "--cumle", *map(str, hedefler)], check=True)
 rapor_yolu = klasor / "ses" / "rapor.json"
 rapor = json.loads(rapor_yolu.read_text(encoding="utf-8"))
