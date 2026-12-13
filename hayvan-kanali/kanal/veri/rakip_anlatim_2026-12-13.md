@@ -43,3 +43,22 @@
 - "Nasıl biliyoruz" anlatısı adla ve yılla: "2012'de Greta Dargie ve Simon Lewis önderliğinde İngiliz ve Kongolu bilim insanları oraya gitti."
 - Görüntü üstünde dev rakam kartı ("125.000 goril"). Video ayrıntısında "Bu içerik nasıl oluşturuldu: Otomatik…" etiketi (seslendirme bildirimi olabilir).
 - Bizde son ekran videosu: 16-kangal-kurt (12 Ara yayında). Studio'da son ekran bu videoya bağlanmalı.
+
+## Ek (13.12.2026 19:25) – FAUNABLINK Kongo ilk 2 dakika ekran kaydı
+Kaynak: kanal sahibinin telefondan gönderdiği ekran kaydı. Ses yazıya döküldü ve kareler incelendi.
+- Ses: tok erkek anlatıcı. Cümleler 3–12 saniye. Konuşma aralıksız, kare 2–4 saniyede bir değişiyor.
+- Rakamlar gerçek görüntünün üstünde, dar altın yazıyla ("389", "169", "haftada 7 uçuş", "350 km").
+- 0:24 görev cümlesinde siyah fonda ok kartı çıkıyor: YUKARIDAN / NEHİR / YAYAN / BATAKLIK. Bizde gr2_uc_yol var.
+- 0:30 bölüm kartı: kırmızı dev "1" ve altında "NEHİR". Bizde Roma rakamlı ub_ kartları var.
+- Grafikler hareketli: rakam sayarak büyüyor, çizgi uzayarak çiziliyor ("29 km/sa", "> 1.100 km", "> 4,5 km").
+- Ölçek benzetmesi grafiği: nehir kesitinde üst üste 3 Galata Kulesi ("3 × 67 m", "220 m").
+- Harita kartı: uydu haritasında kırmızı nokta ve etiket ("KONGO – NEHİR AĞZI", "ATLAS OKYANUSU").
+- 0:56 eğik/dönen geçiş efekti bir kez kullanılıyor.
+- Sağ altta küçük kanal logosu (göz) duruyor. Bizde AVLU filigranı var.
+- Bizim videoya alınanlar (13.12.2026 19:25):
+  - Sayaçlı rakam kartları: ur_agirlik, ur_agirlik_600, ur_bitki_85 (grafik_kart2.py "sayac": true).
+  - Açılış olayında yer ve tarih bandı: uy_11 "GLACIER MİLLİ PARKI / MONTANA · EYLÜL 2024", gerçek Glacier patikası (NPS) üstünde. Eskiden Colorado'daki bir patikaydı.
+  - 600 kg kartı iri ve kameraya yürüyen ayı görüntüsüne taşındı. Önceki kartla aynı yatan ayı tekrar ediyordu.
+- Alınmayanlar:
+  - Türk ölçek benzetmesi grafiği (ör. "ayağa kalkan ayı ≈ kapı boyu"): kaynaklarımızda boy ölçüsü yok, uydurma ölçü yazılmaz.
+  - Dönen geçiş: tek seferlik süs, gerek yok.

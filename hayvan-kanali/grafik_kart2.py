@@ -439,6 +439,29 @@ TURLER = {"yol_ikon": yol_ikon, "mevsim": mevsim, "ust_rakam": ust_rakam, "bolum
           "ust_bolum": ust_bolum, "rakam": rakam, "alinti": alinti, "liste": liste, "ikili": ikili, "bolgeler": bolgeler, "ust_yer": ust_yer}
 
 
+def sayac_kareleri(g, klasor_tmp, giris, fps=30, sure_say=0.9):
+    """13 Ara (FAUNABLINK birebir: rakam sayarak büyür): "sayac": true olan ust_rakam için
+    rakamlar 0'dan hedefe sayan saydam PNG dizisi yazar. Döner: (desen, kare sayısı)."""
+    import re as _re
+    klasor_tmp.mkdir(parents=True, exist_ok=True)
+    n_bos = int(round(giris * fps))
+    n_say = int(round(sure_say * fps))
+    bos = Image.new("RGBA", (1920, 1080), (0, 0, 0, 0))
+    k = 0
+    for _ in range(n_bos):
+        bos.save(klasor_tmp / f"k{k:04d}.png"); k += 1
+    for i in range(n_say + 1):
+        p = i / n_say
+        e = 1 - (1 - p) ** 3  # yavaşlayarak dur
+        yazi = _re.sub(r"\d+", lambda m: str(int(round(int(m.group()) * e))), g["buyuk"])
+        im = ust_rakam(dict(g, buyuk=yazi))
+        a = min(1.0, (i / fps) / 0.35)  # ilk 0,35 sn yumuşak beliriş
+        if a < 1:
+            im.putalpha(im.getchannel("A").point(lambda v: int(v * a)))
+        im.save(klasor_tmp / f"k{k:04d}.png"); k += 1
+    return str(klasor_tmp / "k%04d.png"), k
+
+
 def bas(klasor, g, png):
     """ust_rakam katmanını footage üstüne basar → klipler/<ad>.mp4"""
     kaynak = klasor / g["uzerine"]
@@ -446,6 +469,20 @@ def bas(klasor, g, png):
     hedef.parent.mkdir(exist_ok=True)
     sure = str(g.get("sure", 6))
     giris = g.get("giris", 0.4)  # yazı 0,4 sn'de yumuşak belirir
+    if g.get("sayac") and g["tur"] == "ust_rakam":
+        import tempfile
+        tmp = pathlib.Path(tempfile.mkdtemp(prefix="sayac_"))
+        desen, _ = sayac_kareleri(g, tmp, giris)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(kaynak), "-framerate", "30", "-i", desen, "-t", sure,
+                        "-filter_complex",
+                        f"[0:v]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30[v];"
+                        f"[1:v]format=rgba,tpad=stop_mode=clone:stop_duration=60[y];[v][y]overlay=0:0:shortest=1,format=yuv420p",
+                        "-an", "-c:v", "libx264", "-crf", "18", "-preset", "medium", str(hedef)], check=True)
+        for f in tmp.glob("*.png"):
+            f.unlink()
+        tmp.rmdir()
+        print("basıldı (sayaçlı):", hedef)
+        return
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(kaynak), "-loop", "1", "-i", str(png), "-t", sure,
                     "-filter_complex",
                     f"[0:v]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30[v];"

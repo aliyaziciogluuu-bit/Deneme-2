@@ -43,7 +43,8 @@
    "alt": "ERKEK BOZ AYI, ORTALAMA",
    "alt2": "Bir Türk derlemesine göre",
    "uzerine": "footage/px_yatan_a.mp4",
-   "sure": 7.4
+   "sure": 7.4,
+   "sayac": true
   },
   {
    "ad": "ur_agirlik_600",
@@ -52,8 +53,9 @@
    "birim": "KG'A KADAR",
    "alt": "TÜRKİYE'DE SÖZ EDİLEN ERKEKLER",
    "alt2": "Bir derlemeye göre",
-   "uzerine": "footage/px_yatan_b.mp4",
-   "sure": 7.4
+   "uzerine": "footage/yn_172_iri_ayi_karsi.mp4",
+   "sure": 7.4,
+   "sayac": true
   },
   {
    "ad": "ur_bitki_85",
@@ -62,7 +64,8 @@
    "alt": "BESİNİ BİTKİ",
    "alt2": "Kuzeydoğu Türkiye",
    "uzerine": "footage/px_yaprak_b.mp4",
-   "sure": 6.0
+   "sure": 6.0,
+   "sayac": true
   },
   {
    "ad": "ur_at_hizi",
@@ -651,6 +654,17 @@
    "giris": 0.3,
    "uzerine": "footage/nps_arastirmaci_cayir.mp4",
    "cumle": 62
+  },
+  {
+   "ad": "uy_11",
+   "tur": "ust_yer",
+   "yer": "GLACIER MİLLİ PARKI",
+   "alt": "MONTANA · EYLÜL 2024",
+   "sure": 8.0,
+   "giris": 0.3,
+   "uzerine": "footage/yn_225_glacier_patika_b.mp4",
+   "cumle": 3,
+   "not": "13.12.2026 19:2x FAUNABLINK birebir: açılış olayında yer+tarih bandı; görüntü gerçek Glacier patikası (NPS/Renata Harrison)"
   }
  ]
 }

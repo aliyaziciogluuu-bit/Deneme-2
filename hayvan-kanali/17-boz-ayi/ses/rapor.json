@@ -551,5 +551,152 @@
   "hata": 0,
   "sure": 8.24,
   "uygun": true
+ },
+ "079": {
+  "yazi": "Cevap Alaska'da, bir şelalenin başında: somonlar suyun üstünde sıçrıyor ve iki iri erkek ayı aynı taşa doğru yürüyor.",
+  "duyulan": "Cevap, Alaska'da. Bir şelalenin başında. Somonlar suyun üstünde sıçrıyor ve iki iri erkek ayı aynı taşa doğru yürüyor.",
+  "hata": 0,
+  "sure": 10.0,
+  "uygun": true
+ },
+ "080": {
+  "yazi": "Burası Katmai Milli Parkı'ndaki Brooks Şelalesi. Şelale, göç eden somonlara geçici bir engel oluşturuyor.",
+  "duyulan": "Burası Katmai Milli Parkı'ndaki Bruks şelalesi. Şelale göç eden somonlara geçici bir engel oluşturuyor.",
+  "hata": 1,
+  "sure": 8.8,
+  "uygun": true
+ },
+ "081": {
+  "yazi": "Balıklar şelalenin dibinde birikiyor. İri hayvanlar bu tek yeri nasıl paylaşıyor?",
+  "duyulan": "Balıklar, şelalenin dibinde birikiyor. İri hayvanlar bu tek yeri nasıl paylaşıyor?",
+  "hata": 0,
+  "sure": 6.06,
+  "uygun": true
+ },
+ "082": {
+  "yazi": "Katmai'da ayılar çoğu durumda kavgadan kaçınıyor, çünkü pençeleri ve dişleri birbirine ciddi yara açabiliyor.",
+  "duyulan": "Kat mayda ayılar çoğu durumda kavgadan kaçınıyor çünkü pençeleri ve dişleri birbirine ciddi yara açabiliyor.",
+  "hata": 0,
+  "sure": 7.7,
+  "uygun": true
+ },
+ "083": {
+  "yazi": "Ayılar genelde yalnız ama bol yiyecek onları bir araya getiriyor. Gerginliğin bir kaynağı da en verimli balık yeri.",
+  "duyulan": "Ayılar genelde yalnız ama bol yiyecek onları bir araya getiriyor. Gerginliğin bir kaynağı da en verimli balık yeri.",
+  "hata": 0,
+  "sure": 8.54,
+  "uygun": true
+ },
+ "084": {
+  "yazi": "Somonun geç geldiği bir yaz, birbirini hoş gören ayılar bile kavga etti.",
+  "duyulan": "Somonun geç geldiği bir yaz, birbirini hoş gören ayılar bile kavga etti.",
+  "hata": 0,
+  "sure": 4.54,
+  "uygun": true
+ },
+ "085": {
+  "yazi": "Katmai'da çiftleşme mayıstan ağustos başına kadar görülüyor. Erkekler dişiyi bir hafta ya da daha uzun kovalayabiliyor.",
+  "duyulan": "Katmai'da çiftleşme Mayıs'tan Ağustos başına kadar görülüyor. Erkekler dişiyi bir hafta ya da daha uzun kovalayabiliyor.",
+  "hata": 0,
+  "sure": 8.52,
+  "uygun": true
+ },
+ "086": {
+  "yazi": "Bunu yatıştıran şey ayıların sıralaması. Genel olarak büyük ve olgun erkekler en üstte, sonra yavrulu dişiler geliyor.",
+  "duyulan": "Bunu yatıştıran şey ayıların sıralaması. Genel olarak büyük ve olgun erkekler en üstte, sonra yavrulu dişiler geliyor.",
+  "hata": 0,
+  "sure": 8.42,
+  "uygun": true
+ },
+ "087": {
+  "yazi": "Gençler en altta. En baskın ayı istediği balık yerini seçiyor.",
+  "duyulan": "Gençler en altta, en baskın ayı istediği balık yerini seçiyor.",
+  "hata": 0,
+  "sure": 4.68,
+  "uygun": true
+ },
+ "088": {
+  "yazi": "Alttakiler ona yer veriyor, ama sıra sabit değil: yıldan yıla, hatta mevsimden mevsime değişebiliyor.",
+  "duyulan": "Alttakiler ona yer veriyor. Ama sıra sabit değil. Yıldan yıla hatta mevsimden mevsime değişebiliyor.",
+  "hata": 0,
+  "sure": 7.52,
+  "uygun": true
+ },
+ "089": {
+  "yazi": "Yıllarca şelalenin en baskın ayısı olan bir erkek bir yaz zayıf göründü. Eskiden ondan kaçanlar artık onu umursamadı.",
+  "duyulan": "Yıllarca Şelale'nin en baskın ayısı olan bir erkek biraz zayıf göründü. Eskiden ondan kaçanlar artık onu umursamadı.",
+  "hata": 2,
+  "sure": 8.88,
+  "uygun": false
+ },
+ "090": {
+  "yazi": "Kavga başlamadan önce ne oluyor? Ayılar kavgadan kaçınmak için beden dili ve sesle anlaşıyor.",
+  "duyulan": "Kavga başlamadan önce ne oluyor? Ayılar kavgadan kaçınmak için beden dili ve sesle anlaşıyor.",
+  "hata": 0,
+  "sure": 7.0,
+  "uygun": true
+ },
+ "091": {
+  "yazi": "Katmai'da küçük ayı, büyük ayı yaklaşınca kulaklarını yatırdı. Büyük ayının kulakları dik kaldı.",
+  "duyulan": "Katmai'da küçük ayı, büyük ayı yaklaşınca kulaklarını yatırdı. Büyük ayının kulakları dik kaldı.",
+  "hata": 0,
+  "sure": 6.93,
+  "uygun": true
+ },
+ "092": {
+  "yazi": "Yatık kulaklar büyük olasılıkla bir savunma işareti. Gergin ayılar ayrıca üfleyebiliyor ve çenelerini çatırdatabiliyor.",
+  "duyulan": "Yatık kulaklar, büyük olasılıklı bir savunma işareti. Gergin ayılar ayrıca üfleyebiliyor ve çenelerini çatırdatabiliyor.",
+  "hata": 1,
+  "sure": 7.91,
+  "uygun": true
+ },
+ "093": {
+  "yazi": "Üfleme ve çene çatırtısı neredeyse hep gerginlik demek. Sonra çoğu karşılaşma kavgasız bitiyor.",
+  "duyulan": "üfleme ve çene çatırtısı neredeyse hep gerginlik demek. Sonra çoğu karşılaşma kavgasız bitiyor.",
+  "hata": 0,
+  "sure": 7.38,
+  "uygun": true
+ },
+ "094": {
+  "yazi": "Daha az baskın olan geri çekiliyor, ama şiddetli kavgada ayılar çenelerini kilitleyebiliyor.",
+  "duyulan": "Daha az baskın olan geri çekiliyor ama şiddetli kavgada ayılar çenelerini kilitleyebiliyor.",
+  "hata": 0,
+  "sure": 5.92,
+  "uygun": true
+ },
+ "095": {
+  "yazi": "Başka bir erkek çenesi kırık hâlde nehre döndü. Park nedenini bilmiyor ama büyük olasılıkla başka bir erkekle kavga.",
+  "duyulan": "Başka bir erkek, çenesi kırık halde nehre döndü. Park nedenini bilmiyor ama büyük olasılıkla başka bir erkekle kavga.",
+  "hata": 0,
+  "sure": 7.86,
+  "uygun": true
+ },
+ "096": {
+  "yazi": "Ama her itişme kavga değil. Gençler oyun güreşi de yapıyor, iki genç ayı suya çarpıp sarılır gibi güreşmiş.",
+  "duyulan": "Ama her itişme kavga değil. Gençler oyun güreşi de yapıyor. İki genç ayı suya çarpıp sarılır gibi güreşmiş.",
+  "hata": 0,
+  "sure": 8.98,
+  "uygun": true
+ },
+ "097": {
+  "yazi": "Katmai'da büyük bir erkek bile başka ayılarla oynarken görüldü. Peki bunun seninle ne ilgisi var?",
+  "duyulan": "Katmai'da büyük bir erkek bile başka ayılarla oynarken görüldü. Peki bunun seninle ne ilgisi var?",
+  "hata": 0,
+  "sure": 7.34,
+  "uygun": true
+ },
+ "098": {
+  "yazi": "Katmai rehberine göre ayı insanın yanında da kulaklarını yatırabiliyor. Kısacası sana tepki veriyorsa fazla yakınsın.",
+  "duyulan": "Katmai rehberine göre, ayı insanın yanında da kulaklarını yatırabiliyor. Kısacası, sana tepki veriyorsa fazla yakınsın.",
+  "hata": 0,
+  "sure": 8.3,
+  "uygun": true
+ },
+ "099": {
+  "yazi": "Gerçek karşılaşmalarda insanlar ne yaptı, ayılar ne yaptı? Hadi bir an durup nefes alalım.",
+  "duyulan": "Gerçek karşılaşmalarda insanlar ne yaptı, ayılar ne yaptı. Hadi bir an durup nefes alalım.",
+  "hata": 0,
+  "sure": 6.76,
+  "uygun": true
  }
 }
