@@ -1,0 +1,79 @@
+{
+ "000": {
+  "yazi": "Bu bir boz ayı. Türkiye'de ondan büyük yabani kara memelisi yok.",
+  "duyulan": "Bu bir Boza'yı. Türkiye'de ondan büyük yabani karamemelisi yok.",
+  "hata": 0,
+  "sure": 5.08,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Erkekleri ortalama yüz elli ile iki yüz elli kilo geliyor.",
+  "duyulan": "erkekleri ortalama 150 ile 250 kilo geliyor.",
+  "hata": 0,
+  "sure": 4.1,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Bir Türk derlemesi altı yüz kiloya varanlardan söz ediyor, üstelik at kadar hızlı koşabildiğini yazıyor.",
+  "duyulan": "Bir Türk derlemesi 600 kiloya varanlardan söz ediyor. Üstelik at kadar hızlı koşabildiğini yazıyor.",
+  "hata": 0,
+  "sure": 6.94,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Eylül iki bin yirmi dörtte Montana'daki Glacier Milli Parkı'nda yürüyüşçü grubu patikada böyle bir ayıyla burun buruna geldi.",
+  "duyulan": "Eylül 2024'te Montana'daki Glacier Milli Parkı'nda yürüyüşçü grubu Patika'da böyle bir ayıyla burun buruna geldi.",
+  "hata": 0,
+  "sure": 7.64,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "O anda herkesin aklından aynı soru geçer: Kaçmalı mısın?",
+  "duyulan": "O anda herkesin aklından aynı soru geçer. Kaçmalı mısın?",
+  "hata": 0,
+  "sure": 4.24,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Bu ayı yalnız Amerika'da yaşamıyor.",
+  "duyulan": "Bu ayı yalnız Amerika'da yaşamıyor.",
+  "hata": 0,
+  "sure": 2.14,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Karadeniz'den Doğu Anadolu'ya, belki senin köyünün kıyısında da dolaşıyor.",
+  "duyulan": "Karadeniz'den Doğu Anadolu'ya, belki senin köyünün kıyısında da dolaşıyor.",
+  "hata": 0,
+  "sure": 4.18,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Avludaki Komşular'a hoş geldin. Bugün korku hikâyelerini bir kenara bırakıp park kayıtlarına ve araştırmalara kulak vereceğiz.",
+  "duyulan": "Avludaki komçulara hoş geldin. Bugün korku hikayelerini bir kenara bırakıp park kayıtlarına ve araştırmalara kulak vereceğiz.",
+  "hata": 1,
+  "sure": 7.64,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Ayının köye inen üç yolunu, yani kovanı, bahçeyi ve yayla sofrasını izleyeceğiz; bakalım her biri nerede insanla kesişiyor.",
+  "duyulan": "Ayı'nın köye inen üç yolunu yani kovanı, bahçeyi ve yayla sofrasını izleyeceğiz. Bakalım her biri nerede insanla kesişiyor?",
+  "hata": 0,
+  "sure": 8.64,
+  "uygun": true
+ },
+ "009": {
+  "yazi": "Oysa Kuzeydoğu Türkiye'de ayının besininin yüzde seksen beşten fazlası bitki. Peki bitki yiyen bu dev kovana neden yürüyor?",
+  "duyulan": "Oysa Kuzeydoğu Türkiye'de ayının besininin %85'ten fazlası bitki. Peki bitki yiyen bu dev kovana neden yürüyor?",
+  "hata": 0,
+  "sure": 8.52,
+  "uygun": true
+ },
+ "010": {
+  "yazi": "Sonunda da Montana'daki o grubun ne yaptığını göreceğiz.",
+  "duyulan": "Sonunda da Montana'daki o grubun ne yaptığını göreceğiz.",
+  "hata": 0,
+  "sure": 3.04,
+  "uygun": true
+ }
+}
