@@ -115,6 +115,13 @@ Biçim: tarih ve video · ne oldu · kural · sorumlu.
 
 ## Ofis onay turlarından gelen dersler
 
+- **13.12.2026 22:30 – Görüntü–anlatım uyumu (17-boz-ayi, kanal sahibi: "neden sürekli hata yapıyorsun"):**
+  - Testler yalnız sesi, metni ve teknik kaliteyi ölçüyordu. "Anlatılan şey ekranda var mı?" sorusunu soran bir adım yoktu.
+  - Metin yeniden yazılınca çekimler eski plandan otomatik kopyalandı. Kovan, çit, mısır, koşucu cümlelerine genel ayı görüntüsü düştü.
+  - Kural: her video kurulumundan ÖNCE cümle → görüntü listesi çıkarılır (scratchpad/denetim.txt biçimi). Cümlede geçen her somut nesne, insan ve eylem ekranda yoksa görüntü aranır ya da kanal sahibine "yok" diye söylenir.
+  - Görsel denetçi bu listeyi onaylamadan hat.py uret çalışmaz.
+  - Kanal sahibinin her isteği tek seferde, tam listeyle karşılanır. Parça parça düzeltme yapılmaz: her yeni kurulum 1 saat ve kanal sahibinin güveni demek.
+
 - **13.12.2026 18:44 – Açılış kalıbı (17-boz-ayi):**
   - Rakipler (FAUNABLINK, Paleoz) tarihli gerçek olayla açıyor ve olayın çarpıcı sonucunu hemen söylüyor. Asıl cevabı sona saklıyorlar.
   - Kanal sahibi bunu kural yaptı (buyume_kurallari 2a).
