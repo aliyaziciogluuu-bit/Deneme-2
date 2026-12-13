@@ -461,3 +461,5 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - 12.12.2026 22:46 – Rakip kapağını "birebir" uygularken kapakları tek tek ölç: yazı bloğunun yeri (dikey orta mı üst mü), satır genişlikleri, imza yazı tipi, kapak yazısı başlığı tekrar ediyor mu. Kalıp kapak_paleoz.py başında.
 
 - 12.12.2026 23:15 – Cümle cümle kesip sabit sessizlikle birleştirmek nefesleri yarıda bırakır; kanal sahibi "gariplik" duydu. Uzun belgeselde video.py "dogal_akis": true kullan; tek cümle yeniden okutma o sahnede doğal akışı bozar, gerekirse sahneyi baştan okut.
+
+- 13.12.2026 09:55 — Gemini/Algenib bazı kalıpları hep yanlış okuyor: "söyledi"→"söylüyor", "kaçmalı mısın" (cümle ortasında)→"kaçmalamasın", "boz ayıyı"→"bozayı/Boza'yı", "geceleyin"→"geceliğin", "sorunlu"→"sorumlu", "dokunan ayıyı"→"dokunana yayıp". Seslendirmeden ÖNCE metni bu listeye göre tara ve sadeleştir (fiilsiz cümle, "boz ayı" yalın hâl); aynı kelime iki turda yanlışsa yeniden okutma, metni değiştir.
