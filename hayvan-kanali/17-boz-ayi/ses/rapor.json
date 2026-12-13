@@ -838,11 +838,12 @@
   "uygun": true
  },
  "117": {
-  "yazi": "Glacier Milli Parkı'nda bir temmuz sabahı üç kişi patikada koşuyordu ve en öndeki kadın bir ayıyla çarpıştı.",
-  "duyulan": "Glacier Milliparkı'nda bir Temmuz sabahı üç kişi patikada koşuyordu ve en öndeki kadın bir ayıyla çarpıştı.",
+  "yazi": "Peki patikada koşarsan ne olur? Glacier Milli Parkı'nda bir temmuz sabahı üç kişi patikada koşuyordu ve en öndeki kadın bir ayıyla çarpıştı.",
+  "duyulan": "Peki, patikada koşarsan ne olur? Glacier Milli Parkı'nda bir Temmuz sabahı üç kişi patikada koşuyordu ve en öndeki kadın bir ayıyla çarpıştı.",
   "hata": 0,
-  "sure": 7.94,
-  "uygun": true
+  "sure": 12.51,
+  "uygun": true,
+  "yama": "sahne_08.wav içine yamandı (131.26 sn)"
  },
  "118": {
   "yazi": "Ayının genç bir boz ayı olduğu sanılıyor. İkisi birlikte patikanın dışına yuvarlandı.",
@@ -873,11 +874,12 @@
   "uygun": true
  },
  "122": {
-  "yazi": "Eylül ayında Yellowstone'da yalnız bir yürüyüşçü göl yakınında yürürken karşısına bir ayı çıktı.",
-  "duyulan": "Eylül ayında Yellowstone'da yalnız bir yürüyüşçü göl yakınında yürürken karşısına bir ayı çıktı.",
+  "yazi": "Ya ayı spreyi elindeyse? Eylül ayında Yellowstone'da yalnız bir yürüyüşçü göl yakınında yürürken karşısına bir ayı çıktı.",
+  "duyulan": "Ya ayı spreyi elindeyse? Eylül ayında Yellowstone'da yalnız bir yürüyüşçü göl yakınında yürürken karşısına bir ayı çıktı.",
   "hata": 0,
-  "sure": 6.96,
-  "uygun": true
+  "sure": 10.92,
+  "uygun": true,
+  "yama": "sahne_08.wav içine yamandı (166.01 sn)"
  },
  "123": {
   "yazi": "Adam ayı spreyini hazırlamaya başladı. Tam o sırada ayı ona temas etti.",
@@ -915,10 +917,10 @@
   "uygun": true
  },
  "128": {
-  "yazi": "İki bin on sekiz yazında Katmai'daki Brooks Kampı'nda iki küçük olay yaşandı.",
-  "duyulan": "2018 yazında Katmai'daki Brooks Kampı'nda iki küçük olay yaşandı.",
+  "yazi": "Peki ayı hep saldırmak için mi yaklaşır? İki bin on sekiz yazında Katmai'daki Brooks Kampı'nda iki küçük olay yaşandı.",
+  "duyulan": "Peki, ayı hep saldırmak için mi yaklaşır? 2018 yazında Katmai'daki Brooks Kampı'nda iki küçük olay yaşandı.",
   "hata": 0,
-  "sure": 5.82,
+  "sure": 9.92,
   "uygun": true,
   "yama": "sahne_08.wav içine yamandı (207.43 sn)"
  },
@@ -951,11 +953,12 @@
   "uygun": true
  },
  "133": {
-  "yazi": "Grand Teton'da bir mayıs günü bir ziyaretçi ciddi biçimde yaralandı.",
-  "duyulan": "Grand Teton'da bir Mayıs günü bir ziyaretçi ciddi biçimde yaralandı.",
+  "yazi": "Bu karşılaşmalar bugün de yaşanıyor mu? Grand Teton'da bir mayıs günü bir ziyaretçi ciddi biçimde yaralandı.",
+  "duyulan": "Bu karşılaşmalar bugün de yaşanıyor mu? Grand Teton'da bir Mayıs günü bir ziyaretçi ciddi biçimde yaralandı.",
   "hata": 0,
-  "sure": 4.22,
-  "uygun": true
+  "sure": 8.32,
+  "uygun": true,
+  "yama": "sahne_08.wav içine yamandı (239.38 sn)"
  },
  "134": {
   "yazi": "Görevliler bunun iki boz ayıyla sürpriz bir karşılaşma olduğunu düşünüyor. Ayılardan biri ziyaretçiye temas etti.",
