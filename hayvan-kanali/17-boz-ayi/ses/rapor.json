@@ -53,11 +53,12 @@
   "uygun": true
  },
  "007": {
-  "yazi": "Avludaki Komşular'a hoş geldin. Bugün korku hikâyelerini bir kenara bırakıp park kayıtlarına ve araştırmalara kulak vereceğiz.",
-  "duyulan": "Avludaki komçulara hoş geldin. Bugün korku hikayelerini bir kenara bırakıp park kayıtlarına ve araştırmalara kulak vereceğiz.",
-  "hata": 1,
-  "sure": 7.64,
-  "uygun": true
+  "yazi": "Bugün korku hikâyelerini bir kenara bırakıp park kayıtlarına ve araştırmalara kulak vereceğiz.",
+  "duyulan": "Bugün korku hikayelerini bir kenara bırakıp, park kayıtlarına ve araştırmalara kulak vereceğiz.",
+  "hata": 0,
+  "sure": 6.59,
+  "uygun": true,
+  "yama": "sahne_00.wav içine yamandı (51.14 sn)"
  },
  "008": {
   "yazi": "Ayının köye inen üç yolunu, yani kovanı, bahçeyi ve yayla sofrasını izleyeceğiz; bakalım her biri nerede insanla kesişiyor.",
