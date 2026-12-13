@@ -711,11 +711,12 @@
   "uygun": true
  },
  "101": {
-  "yazi": "Hidroelektrik santralleri ve madencilik de ayının evini küçültebilir.",
-  "duyulan": "hidroelektrik santralleri ve madencilik de ayının evini küçültebilir.",
+  "yazi": "Hidroelektrik santralleri de yaşam alanını bölebilir.",
+  "duyulan": "hidroelektrik santralleri de yaşam alanını bölebilir.",
   "hata": 0,
-  "sure": 4.34,
-  "uygun": true
+  "sure": 3.73,
+  "uygun": true,
+  "tek_basina": true
  },
  "102": {
   "yazi": "Zarar veren ayı, insandan da zarar görüyor.",
