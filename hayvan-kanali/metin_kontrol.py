@@ -64,6 +64,12 @@ def cumle_denetle(yer, c, onceki):
             ekle("UYARI", yer, f"önceki cümleyle tekrar eden kelimeler: {', '.join(sorted(ortak))}")
 
 
+SOZLU_KAYNAK = re.compile(r"(derleme|makale|araştırma|çalışma|kaynak|rapor|araştırmacı|bilim insan|uzman)\w*\s+göre"
+                          r"|\bbir (türk |başka )?(derleme|makale|araştırma|çalışma)(si|sı)?\b"
+                          r"|(makale|derleme|bildiri)(si)?\s+(bunu|şunu|bulmuş|yazıyor|yazmıyor)"
+                          r"|(kaynak|çalışma)\w*\s+bulamadık", re.I)
+
+
 def uzun_video(klasor, sen):
     rapor = {}
     if (klasor / "ses" / "rapor.json").exists():
@@ -89,6 +95,9 @@ def uzun_video(klasor, sen):
                 # 13 Ara kanal sahibi: "kitle burada gider" (videonun ortasındaki çağrı). 13 Ara 18:05: rakip transkriptleri
                 # (FAUNABLINK, Paleoz) abone cümlesini yalnız EN SON cümlede söylüyor; kanal sahibi "hiçbir eksik olmasın" → son cümlede serbest
                 ekle("HATA", yer, "uzun videoda sözlü abone/vaat çağrısı yasak; yalnız videonun en son cümlesinde olabilir")
+            if SOZLU_KAYNAK.search(c["yazi"]):
+                # 13 Ara 23:54 kanal sahibi: sözlü kaynak akışı bozuyor (kangal 0:32 "Bir Türk makalesi…" %78→%62); kaynak ekran kartına ve açıklamaya
+                ekle("HATA" if t < 120 else "UYARI", yer, "anlatımda sözlü kaynak ya da 'kaynak bulamadık' notu; ekran kartına ve açıklamaya taşı (buyume_kurallari 14)")
             if t < 90:
                 for d in ANSIKLOPEDI:
                     if re.search(d, c["yazi"]):
