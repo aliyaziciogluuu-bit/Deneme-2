@@ -751,7 +751,7 @@ class Sahne:
                 kare.paste(kat, ((G - kat.width) // 2, int(Y * gc.get("y", 0.30)) - kat.height // 2), kat)
         if DIKEY and self.senaryo.get("son_soru") and t >= self.toplam - float(self.senaryo.get("son_soru_sn", 1.2)):  # 10 Ara: son saniyede yalnız ekran yazısı soru (seste yok)
             kat = self.katman(("soru", self.senaryo["son_soru"]), lambda: yazi_katmani(satirla(self.senaryo["son_soru"], ImageFont.truetype(YAZI_KALIN, 96), G - 160), ImageFont.truetype(YAZI_KALIN, 96), (255, 214, 64), 10))
-            kare.paste(kat, ((G - kat.width) // 2, int(Y * 0.16)), kat)
+            kare.paste(kat, ((G - kat.width) // 2, int(Y * float(self.senaryo.get("son_soru_y", 0.16)))), kat)  # 14 Ara: son_soru_y (saça değmesin)
         if self.kelime is not None:
             g = next((g for g in self.kelime if g[0][1] <= t < g[-1][2]), None)
             if g:
