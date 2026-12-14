@@ -152,5 +152,187 @@
   "hata": 1,
   "sure": 8.82,
   "uygun": true
+ },
+ "022": {
+  "yazi": "Cevap, gözle görünmeyen bir şeyde: sıcak hava, çünkü leylek kanat çırpmak yerine süzülüyor ve süzülmek için yükselen sıcak hava akımlarına ihtiyacı var.",
+  "duyulan": "Cevap, gözle görünmeyen bir şeyde. Sıcak hava. Çünkü leylek kanat çırpmak yerine süzülüyor ve süzülmek için yükselen sıcak hava akımlarına ihtiyacı var.",
+  "hata": 0,
+  "sure": 12.44,
+  "uygun": true
+ },
+ "023": {
+  "yazi": "Bu sıcak hava akımları denizin üstünde oluşmuyor, bu yüzden leylekler denizi aşmak yerine karadan dolaşıyor.",
+  "duyulan": "bu sıcak hava akımları denizin üstünde oluşmuyor. Bu yüzden leylekler denizi aşmak yerine karadan dolaşıyor.",
+  "hata": 0,
+  "sure": 7.8,
+  "uygun": true
+ },
+ "024": {
+  "yazi": "En kısa yol çoğu zaman Akdeniz'in üstünden geçerdi. Peki kanat çırpmak ne kadar yorucu?",
+  "duyulan": "en kısa yol çoğu zaman Akdeniz'in üstünden geçerdi. Peki kanat çırpmak ne kadar yorucu?",
+  "hata": 0,
+  "sure": 6.2,
+  "uygun": true
+ },
+ "025": {
+  "yazi": "Kanat çırpmanın, süzülmekten yirmi üç kat fazla yağ yaktığı hesaplanıyor. Sürüler sıcak havada daireler çizerek yükseliyor, tepeye varınca da kanat çırpmadan süzülerek yollarına devam ediyorlar.",
+  "duyulan": "kanat çırpmanın süzülmekten 23 kat fazla yağ yaktığı hesaplanıyor. Sürüler sıcak havada daireler çizerek yükseliyor, tepeye varınca da kanat çırpmadan süzülerek yollarına devam ediyorlar.",
+  "hata": 0,
+  "sure": 13.94,
+  "uygun": true
+ },
+ "026": {
+  "yazi": "Hiçbiri denizi göze almaz mı? Bazen biri alıyor: Danimarka'da yuvasında halkalanan genç bir leylek İngiltere'de ortaya çıktı, sonra Madeira Adası'na kötü durumda vardı.",
+  "duyulan": "hiçbiri denizi göze almaz mı? Bazen biri alıyor. Danimarka'da yuvasında halkalanan genç bir leylek İngiltere'de ortaya çıktı. Sonra Madeira adasına kötü durumda vardı.",
+  "hata": 0,
+  "sure": 12.12,
+  "uygun": true
+ },
+ "027": {
+  "yazi": "O ada, Afrika'dan beş yüz kilometre uzakta. Peki Türkiye bu yolda neden bu kadar özel?",
+  "duyulan": "O ada Afrika'dan 500 kilometre uzakta. Peki Türkiye bu yolda neden bu kadar özel?",
+  "hata": 0,
+  "sure": 6.62,
+  "uygun": true
+ },
+ "028": {
+  "yazi": "Türkiye, Doğu Avrupa ile Afrika arasındaki en kısa kara bağlantılarından biri ve Orta ve Doğu Avrupa leyleklerinin çoğu Anadolu'nun üstünden geçiyor.",
+  "duyulan": "Türkiye, Doğu Avrupa ile Afrika arasındaki en kısa kara bağlantılarından biri ve Orta ve Doğu Avrupa leyleklerinin çoğu Anadolu'nun üstünden geçiyor.",
+  "hata": 0,
+  "sure": 9.76,
+  "uygun": true
+ },
+ "029": {
+  "yazi": "Süzülen kuşlar en kısa deniz geçişini seçiyor: İstanbul ve Çanakkale boğazları. Doğu yolundan yılda yaklaşık beş yüz otuz bin leylek geçiyor.",
+  "duyulan": "Süzülen kuşlar en kısa deniz geçişini seçiyor, İstanbul ve Çanakkale Boğazları. Doğu yolundan yılda yaklaşık 530 bin leylek geçiyor.",
+  "hata": 0,
+  "sure": 10.54,
+  "uygun": true
+ },
+ "030": {
+  "yazi": "Leylek, yırtıcı kuş ve pelikan sürüleri iki yüz kilometreye uzanabiliyor. Peki bu kalabalık nasıl sayılır?",
+  "duyulan": "Leylek, yırtıcı kuş ve pelikan sürüleri 200 kilometreye uzanabiliyor. Peki bu kalabalık nasıl sayılır?",
+  "hata": 0,
+  "sure": 7.4,
+  "uygun": true
+ },
+ "031": {
+  "yazi": "İstanbul'da Büyük Çamlıca Tepesi, bu göçü sayanların gözlem noktası oldu. Bin dokuz yüz yetmiş ikide en çok üç yüz otuz dokuz bin leylek sayıldı.",
+  "duyulan": "İstanbul'da Büyük Çamlıca Tepesi bu göçü sayanların gözlem noktası oldu. 1972'de en çok 339 bin leylek sayıldı.",
+  "hata": 0,
+  "sure": 9.56,
+  "uygun": true
+ },
+ "032": {
+  "yazi": "Peki bu geçitten ilk kez geçen genç leylekler sağ kalabiliyor mu?",
+  "duyulan": "Peki bu geçitten ilk kez geçen genç leylekler sağ kalabiliyor mu?",
+  "hata": 0,
+  "sure": 4.46,
+  "uygun": true
+ },
+ "033": {
+  "yazi": "Almanya ve Avusturya'da genç leyleklere güneş enerjili vericiler takıldı ve bulgulardan biri şuydu: İlk sonbahar göçü en tehlikeli dönemdi.",
+  "duyulan": "Almanya ve Avusturya'da genç leyleklere güneş enerjili vericiler takıldı. Ve bulgulardan biri şuydu, ilk sonbahar göçü en tehlikeli dönemdi.",
+  "hata": 0,
+  "sure": 10.42,
+  "uygun": true
+ },
+ "034": {
+  "yazi": "Bu ilk yolculukta hangi gençler daha şanslıydı? Kısa yol giden ve erken uçan gençlerin ölüm riski düşüktü.",
+  "duyulan": "Bu ilk yolculukta hangi gençler daha şanslıydı? Kısa yol giden ve erken uçan gençlerin ölüm riski düşüktü.",
+  "hata": 0,
+  "sure": 8.08,
+  "uygun": true
+ },
+ "035": {
+  "yazi": "Bursa'da da bir köyde yuvadan çıkan yavrulara halka takıldı ve Umut adlı yavrunun halkası, bir yaşını doldurmadan Bursa'ya döndüğünü gösterdi.",
+  "duyulan": "Bursa'da da bir köyde yuvadan çıkan yavrulara halka takıldı ve Umut adlı yavrunun halkası bir yaşını doldurmadan Bursa'ya döndüğünü gösterdi.",
+  "hata": 0,
+  "sure": 8.68,
+  "uygun": true
+ },
+ "036": {
+  "yazi": "Afrika'ya varan leylekleri orada ne bekliyor?",
+  "duyulan": "Afrika'ya varan leylekleri orada ne bekliyor?",
+  "hata": 0,
+  "sure": 2.78,
+  "uygun": true
+ },
+ "037": {
+  "yazi": "Kışı Kenya'dan Güney Afrika'ya uzanan savanlarda geçiriyorlar. Peki orada onları yalnız güneş mi bekliyor?",
+  "duyulan": "Kışı, Kenya'dan Güney Afrika'ya uzanan sabanlarda geçiriyorlar. Peki orada onları yalnız güneş mi bekliyor?",
+  "hata": 1,
+  "sure": 7.92,
+  "uygun": true
+ },
+ "038": {
+  "yazi": "Almanya ve Avusturya'daki vericili gençlerin pek azı Sahra'nın güneyine indi ve orada kışlayan on iki gençten beşi avcılık yüzünden öldü.",
+  "duyulan": "Almanya ve Avusturya'daki vericili gençlerin pek azı Sahra'nın güneyine indi ve orada kışlayan 12 gençten 5'i avcılık yüzünden öldü.",
+  "hata": 0,
+  "sure": 10.34,
+  "uygun": true
+ },
+ "039": {
+  "yazi": "Mızraklı leylekler azaldı mı? Azaldı, çünkü ok ve yayın yerini ateşli silahlar aldı, ama göç yolunda ve kışlakta çoğu yasadışı avcılık sürüyor.",
+  "duyulan": "Mızraklı leylekler azaldı mı? Azaldı. Çünkü ok ve yayın yerini ateşli silahlar aldı. Ama göç yolunda ve kışlakta çoğu yasa dışı avcılık sürüyor.",
+  "hata": 0,
+  "sure": 11.9,
+  "uygun": true
+ },
+ "040": {
+  "yazi": "Peki bazı leylekler neden Afrika'ya hiç gitmiyor?",
+  "duyulan": "Peki bazı leylekler neden Afrika'ya hiç gitmiyor?",
+  "hata": 0,
+  "sure": 3.44,
+  "uygun": true
+ },
+ "041": {
+  "yazi": "Güney Portekiz'de yetmiş beş yetişkin leyleğe verici takıldı. Peki kaçı Afrika'ya gitti dersin?",
+  "duyulan": "Güney Portekiz'de 75 yetişkin Leyla'ya verici takıldı. Peki kaçı Afrika'ya gitti dersin?",
+  "hata": 1,
+  "sure": 6.94,
+  "uygun": true
+ },
+ "042": {
+  "yazi": "Yetmiş beş leylekten yalnızca on altısı Afrika'ya göç etti, elli sekizi de kışı Güneybatı Avrupa'da geçirdi.",
+  "duyulan": "75 Leylek'ten yalnızca 16'sı Afrika'ya göç etti. 58'i de kışı Güneybatı Avrupa'da geçirdi.",
+  "hata": 0,
+  "sure": 8.32,
+  "uygun": true
+ },
+ "043": {
+  "yazi": "Neden evlerinde kalıyorlar? Çünkü çöp depoları, leylekler için önemli bir yiyecek kaynağı oldu.",
+  "duyulan": "Neden evlerinde kalıyorlar? Çünkü çöp depoları leylekler için önemli bir yiyecek kaynağı oldu.",
+  "hata": 0,
+  "sure": 6.58,
+  "uygun": true
+ },
+ "044": {
+  "yazi": "Yerinde kalmak, uzun göçten daha mı kârlı? Uzun göç eden leylekler yıl boyunca binlerce kilometre fazla yol yaptı, yine de hayatta kalma şansında anlamlı bir fark bulunmadı.",
+  "duyulan": "Yerinde kalmak, uzun göçten daha mı kârlı? Uzun göç eden leylekler, yıl boyunca binlerce kilometre fazla yol yaptı. Yine de hayatta kalma şansında anlamlı bir fark bulunmadı.",
+  "hata": 0,
+  "sure": 12.9,
+  "uygun": true
+ },
+ "045": {
+  "yazi": "Portekiz'de üreyen leylek sayısı, yirmi üç yılda üç katından fazla arttı.",
+  "duyulan": "Portekiz'de ürüyen leylek sayısı 23 yılda 3 katından fazla arttı.",
+  "hata": 1,
+  "sure": 5.34,
+  "uygun": true
+ },
+ "046": {
+  "yazi": "Portekiz ve İspanya'da çöp depoları azalırsa, göçün yeniden artması bekleniyor, ama doğu yolundaki yüz binlerce leylek hâlâ göç ediyor.",
+  "duyulan": "Portekiz ve İspanya'da çöp depoları azalırsa, göçün yeniden artması bekleniyor. Ama doğu yolundaki yüz binlerce leylek hâlâ göç ediyor.",
+  "hata": 0,
+  "sure": 9.68,
+  "uygun": true
+ },
+ "047": {
+  "yazi": "Bir leylek gerçekten her yıl aynı yuvaya mı dönüyor? Bunu Bursa'da bir köy yıllardır izliyor.",
+  "duyulan": "Bir leylek gerçekten her yıl aynı yuvaya mı dönüyor? Bunu Bursa'da bir köy yıllardır izliyor.",
+  "hata": 0,
+  "sure": 6.93,
+  "uygun": true
  }
 }
