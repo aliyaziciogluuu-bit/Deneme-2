@@ -728,11 +728,12 @@
   "yama": "sahne_07.wav içine yamandı (154.63 sn)"
  },
  "099": {
-  "yazi": "Gerçek karşılaşmalarda insanlar ne yaptı, ayılar ne yaptı? Hadi bir an durup nefes alalım.",
-  "duyulan": "Gerçek karşılaşmalarda insanlar ne yaptı, ayılar ne yaptı. Hadi bir an durup nefes alalım.",
+  "yazi": "Gerçek karşılaşmalarda insanlar ne yaptı, ayılar ne yaptı?",
+  "duyulan": "Gerçek karşılaşmalarda insanlar ne yaptı, ayılar ne yaptı?",
   "hata": 0,
-  "sure": 6.76,
-  "uygun": true
+  "sure": 4.62,
+  "uygun": true,
+  "tek_basina": true
  },
  "100": {
   "yazi": "Katmai'da yağmurlu bir mayıs günü, yeni bir park görevlisi patikada yürürken ayı irkilmesin diye arada yüksek sesle bağırıyordu.",
@@ -923,11 +924,12 @@
   "uygun": true
  },
  "126": {
-  "yazi": "Sürpriz karşılaşmadaki savunma tepkisi sayıldığı için ayıya işlem yapılmadı. Bir önceki ayı yaralanması parkta dört yıldan fazla önceydi.",
-  "duyulan": "Sürpriz karşılaşmadaki savunma tepkisi sayıldığı için ayıya işlem yapılmadı. Bir önceki ayı yaralanması parkta 4 yıldan fazla önceydi.",
+  "yazi": "Sürpriz karşılaşmadaki savunma tepkisi sayıldığı için ayıya işlem yapılmadı.",
+  "duyulan": "Sürpriz karşılaşmadaki savunma tepkisi sayıldığı için ayıya işlem yapılmadı.",
   "hata": 0,
-  "sure": 9.36,
-  "uygun": true
+  "sure": 6.34,
+  "uygun": true,
+  "tek_basina": true
  },
  "127": {
   "yazi": "Yani sprey, ancak eldeyken ve hazırken işe yarıyor.",
@@ -960,11 +962,12 @@
   "uygun": true
  },
  "131": {
-  "yazi": "Ayının ziyaretçiye temas ettiği bilinen önceki olay yirmi yıldan eskiydi. O yaz anneden yeni ayrılmış genç ayılar çoktu.",
-  "duyulan": "Ayının ziyaretçiye temas ettiği bilinen önceki olay 20 yıldan eskiydi. O yaz, anneden yeni ayrılmış genç ayılar çoktu.",
+  "yazi": "O yaz anneden yeni ayrılmış genç ayılar çoktu.",
+  "duyulan": "O yaz, anneden yeni ayrılmış genç ayılar çoktu.",
   "hata": 0,
-  "sure": 8.66,
-  "uygun": true
+  "sure": 4.68,
+  "uygun": true,
+  "tek_basina": true
  },
  "132": {
   "yazi": "Gençler yerlerini belirlerken bazen insanlara da meydan okuyor.",
