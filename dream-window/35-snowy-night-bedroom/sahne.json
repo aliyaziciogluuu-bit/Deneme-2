@@ -98,7 +98,8 @@
       0.5
     ],
     "muzik": [
-      "../sesler/piyano_moonrise.mp3"
+      "../sesler/piyano_moonrise.mp3",
+      "../sesler/piyano_evening_glow.mp3"
     ],
     "muzik_oran": 0.8,
     "muzik_ara": [
