@@ -34,3 +34,4 @@ Karakter referansları 4 × nano-pro ≈0,6 $ · sahne görselleri 10 ≈1,5 $ �
 - Pay: Avlu ~%70, **Zaman Kapsülü ~%15**, Evdeki Makine ~%5, Dream Window ~%5, yedek ~%5 (aylık toplam tutar belirlenmedi).
 - ZK son 30 gün: ≈60 $ harcama, 2.620 izlenme, +5 abone → 1.000 izlenme ≈19–23 $ (Avlu ≈3 $).
 - Sonuç: ZK temposu **haftada 1 video** (stok 23 Ara'ya kadar planlı; ZK8, ZK9 dokunulmaz). Seedance kanca deneyi (karar 26.12) izlemeye devamda net artış gösterirse pay yeniden artırılır. Yeniden değerlendirme 15.01.2027. Harcama onay kuralı aynen.
+- ZK10 (14.12.2026 12:44): görseller 15 × nano-pro ≈ 2,25 $ (tekrar denemeler: sahte bant, saat rakamı) · Seedance s1a 0,90 $ + Kling 5 × 0,35 = 1,75 $ (kanal sahibi onayı 11:55) · ses ≈ 0,05 $ → toplam ≈ 4,95 $ (onay 4,7 + 0,20 ek onaylı; ≈0,05 $ ses payı).
