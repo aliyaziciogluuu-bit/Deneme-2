@@ -1,0 +1,60 @@
+{
+ "not": "nano-banana-pro 2K; s1a = kapak (POSTA / YETİŞİR Mİ?); s6a = s1a düzenlemesi (döngü); bas görsel denetçi 14 Ara",
+ "gorseller": [
+  {
+   "ad": "s1a",
+   "oran": "9:16",
+   "bas": [
+    0.57,
+    0.41,
+    0.25
+   ]
+  },
+  {
+   "ad": "s1b",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s2a",
+   "oran": "9:16",
+   "bas": null
+  },
+  {
+   "ad": "s3a",
+   "oran": "9:16",
+   "bas": [
+    0.35,
+    0.46,
+    0.31
+   ]
+  },
+  {
+   "ad": "s4a",
+   "oran": "9:16",
+   "bas": [
+    0.55,
+    0.29,
+    0.16
+   ]
+  },
+  {
+   "ad": "s5a",
+   "oran": "9:16",
+   "bas": [
+    0.5,
+    0.53,
+    0.35
+   ]
+  },
+  {
+   "ad": "s6a",
+   "oran": "9:16",
+   "bas": [
+    0.57,
+    0.4,
+    0.25
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "000": {
+  "yazi": "Yıl doksan dört; bu kartı bugün atmazsam yılbaşına yetişmeyebilir.",
+  "duyulan": "Yıl 94, bu kartı bugün atmazsam yılbaşına yetişmeyebilir.",
+  "hata": 0,
+  "sure": 3.85,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Çünkü kart postada yol alıyor, hemen varmıyor.",
+  "duyulan": "Çünkü kartposta da yol alıyor, hemen varmıyor.",
+  "hata": 0,
+  "sure": 2.54,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Gelen kartları büfenin camına diziyoruz, uzun süre orada kalıyor.",
+  "duyulan": "Gelen kartları büfenin camını diziyoruz, uzun süre orada kalıyor.",
+  "hata": 1,
+  "sure": 3.86,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Her aralık kırtasiyede kart seçip uzun uzun yazıyorum.",
+  "duyulan": "her aralık Kırtasiyede kart seçip uzun uzun yazıyorum.",
+  "hata": 0,
+  "sure": 3.22,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Her karta aynı güzel cümleyi farklı yazmaya çalışıyorum.",
+  "duyulan": "Her karta aynı güzel cümleyi farklı yazmaya çalışıyorum.",
+  "hata": 0,
+  "sure": 3.66,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Benimki yine yetişmedi; teyzem kutlamamı şubatta okudu.",
+  "duyulan": "Benimki yine yetişmedi, teyzem kutlama mı? Şubatta okudu.",
+  "hata": 0,
+  "sure": 4.33,
+  "uygun": true,
+  "tek_basina": true
+ }
+}
