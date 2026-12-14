@@ -166,3 +166,4 @@
 - 14.12.2026 11:27 Shorts metin editörü tur 1: s1 8, s2 6 → RET (s2 başlık/üst yazı mutlak, ilk cümle zayıf). Düzeltildi: s2 başlık "Dev Ayılar Şelalede Nasıl Anlaşıyor?", ilk cümle işaret dili; s1 3 cümle kısaldı. Tur 2 gönderildi.
 - 14.12.2026 11:29 Shorts tur 2: ONAY (shorts 8). s2 kulak/üfleme cümleleri 3. sıraya alındı (editör notu).
 - 14.12.2026 11:29 Puan: 81/100 TESLİM (doğruluk 9, güvenlik 9, kanca 8, anlatım 7, başlık 8, shorts 8, ses 8, görsel 7, teknik 8). teslim.py: 6 dosya cmp doğrulandı (disk eşiği HAT_EN_AZ_GB=2.5; 3,6 GB boş). Teslim B/C kapakları karar gereği F ve K2 ile değiştirildi (cmp). Yayın 15 Ara Salı 18:00.
+- 14.12.2026 12:41 Yükleme videosu 400 MB gönderim sınırı için 1080p iki geçişli yeniden kodlandı (2,55 Mbit/sn, 365 MB, 1126 sn) ve kanal sahibine gönderildi.
