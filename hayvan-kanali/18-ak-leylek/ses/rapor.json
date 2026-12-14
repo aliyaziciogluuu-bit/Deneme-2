@@ -1,0 +1,156 @@
+{
+ "000": {
+  "yazi": "Bu bir ak leylek.",
+  "duyulan": "Bu bir akleylek.",
+  "hata": 0,
+  "sure": 1.56,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Her sonbahar Türkiye'nin üstünden yüz binlercesi geçiyor.",
+  "duyulan": "Her sonbahar Türkiye'nin üstünden yüz binlercesi geçiyor.",
+  "hata": 0,
+  "sure": 4.14,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Bin sekiz yüz yirmi iki yılında Almanya'da bir leylek indi ve boynundan dikine bir Afrika mızrağı geçiyordu. Mızrak yaklaşık yetmiş beş santimetreydi.",
+  "duyulan": "1822 yılında Almanya'da bir leylek indi ve boynundan dikine bir Afrika mızrağı geçiyordu. Mızrak yaklaşık 75 santimetreydi.",
+  "hata": 0,
+  "sure": 10.92,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "O anda çoğumuzun aklından aynı soru geçer: Leylekler kışın nereye gidiyor? Üstelik bu kuş köyünün camisinde de olabilir.",
+  "duyulan": "O anda, çoğumuzun aklından aynı soru geçer. Leylekler kışın nereye gidiyor? Üstelik bu kuş, köyünün camisinde de olabilir.",
+  "hata": 0,
+  "sure": 9.48,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Masallara değil, kayıtlara kulak vereceğiz; yolunu üç izden süreceğiz: mızrak, Boğaz ve uydu.",
+  "duyulan": "Masallara değil kayıtlara kulak vereceğiz, yolunu üç izden süreceğiz, mızrak, boğaz ve uydu.",
+  "hata": 0,
+  "sure": 9.14,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Oysa bazı leylekler artık Afrika'ya hiç gitmiyor. Neden? Sonunda bir balıkçının kayığına konan leyleği de göreceğiz.",
+  "duyulan": "Oysa bazı leylekler artık Afrika'ya hiç gitmiyor. Neden? Sonunda bir balıkçının kayığına konan leyleği de göreceğiz.",
+  "hata": 0,
+  "sure": 7.74,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Leylek bir toprak sahibinin arazisine inince Mecklenburg'un kasaba halkı şaşkına döndü.",
+  "duyulan": "Leylek bir toprak sahibinin arazisine inince Meklenburg'un kasaba halkı şaşkına döndü.",
+  "hata": 0,
+  "sure": 7.04,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Mızrağın ucu bile yerindeydi ve kuş bu yaradan nasılsa sağ çıkmıştı, ama sonunda bir avcı onu vurdu.",
+  "duyulan": "Mızrağın ucu bile yerindeydi ve kuş bu yaradan nasılsa sağ çıkmıştı ama sonunda bir avcı onu vurdu.",
+  "hata": 0,
+  "sure": 7.26,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Bir botanikçi mızrağın sapını inceledi ve sapın çok ince damarlı tropik bir ağaçtan yapıldığını gördü. Peki bu mızrak nereden gelmişti?",
+  "duyulan": "Bir botanikçi mızrağın sapını inceledi ve sapın çok ince damarlı, tropik bir ağaçtan yapıldığını gördü. Peki bu mızrak nereden gelmişti?",
+  "hata": 0,
+  "sure": 10.1,
+  "uygun": true
+ },
+ "009": {
+  "yazi": "Botanikçi bir sonuca vardı: Leylek büyük ihtimalle kışlarken yaralanmıştı ve mızrağın geldiği yer de büyük ihtimalle bugünkü Sudan'ın bulunduğu Yukarı Nil bölgesiydi.",
+  "duyulan": "botanikçi bir sonuca vardı. Leylek büyük ihtimalle kışlarken yaralanmıştı ve mızrağın geldiği yerde büyük ihtimalle bugünkü Suğda'nın bulunduğu yukarı Nil bölgesiydi.",
+  "hata": 3,
+  "sure": 12.06,
+  "uygun": false
+ },
+ "010": {
+  "yazi": "O bölgede bu tür mızraklar av ve savaşta kullanılıyordu, yani leylek boynunda bir Afrika mızrağıyla Almanya'ya dönmüştü.",
+  "duyulan": "o bölgede bu tür muzraklar av ve savaşta kullanılıyordu. Yani Leylek boynunda bir Afrika mızrağıyla Almanya'ya dönmüştü.",
+  "hata": 1,
+  "sure": 8.5,
+  "uygun": true
+ },
+ "011": {
+  "yazi": "Peki o yıllarda insanlar kuşların kışın nereye gittiğini sanıyordu? Kimine göre kuşlar kışın göl dibinde uyuyordu, kimi insanlar da kuşların Ay'a kadar gittiğini düşünüyordu.",
+  "duyulan": "Peki, o yıllarda insanlar kuşların kışın nereye gittiğini sanıyordu? Kimine göre kuşlar kışın göl dibinde uyuyordu. Kimi insanlar da kuşların aya kadar gittiğini düşünüyordu.",
+  "hata": 0,
+  "sure": 11.22,
+  "uygun": true
+ },
+ "012": {
+  "yazi": "Bir de kuşların başka kuşlara ya da farelere dönüştüğünü düşünenler vardı ve bu fikirleri zamanın bazı hayvan bilimcileri bile savunuyordu.",
+  "duyulan": "Bir de kuşların başka kuşlara ya da farelere dönüştüğünü düşünenler vardı ve bu fikirleri zamanın bazı hayvan bilimcileri bile savunuyordu.",
+  "hata": 0,
+  "sure": 8.96,
+  "uygun": true
+ },
+ "013": {
+  "yazi": "Mızraklı leylek, uzun göçün ilk somut kanıtı sayılıyor, üstelik tek de değildi: Almanya'da yaklaşık yirmi beş oklu ya da mızraklı leylek belgelendi.",
+  "duyulan": "Mızraklı leylek uzun göçün ilk somut kanıtı sayılıyor. Üstelik tek de değildi. Almanya'da yaklaşık 25 oklu ya da mızraklı leylek belgelendi.",
+  "hata": 0,
+  "sure": 10.02,
+  "uygun": true
+ },
+ "014": {
+  "yazi": "Peki leyleklerin yolunu nasıl haritaya döktüler?",
+  "duyulan": "Peki, leyleklerin yolunu nasıl haritaya döktüler?",
+  "hata": 0,
+  "sure": 3.38,
+  "uygun": true
+ },
+ "015": {
+  "yazi": "Kuşlara halka takıldı ve böylece tek tek kuşlar izlenebildi. Kaç leylek halkalandı dersin?",
+  "duyulan": "Kuşlara halka takıldığı ve böylece tek tek kuşlar izlenebildi. Kaç leylek halkalandı dersin?",
+  "hata": 1,
+  "sure": 7.68,
+  "uygun": true
+ },
+ "016": {
+  "yazi": "İkinci Dünya Savaşı'na kadar yaklaşık yüz bin leylek halkalandı. Halkalı leylekler nereye gidiyordu?",
+  "duyulan": "İkinci Dünya Savaşı'na kadar yaklaşık 100.000 leylek halkalandı. Halkalı leylekler nereye gidiyordu?",
+  "hata": 0,
+  "sure": 7.64,
+  "uygun": true
+ },
+ "017": {
+  "yazi": "Orta Avrupa'dan çıkan leylekler iki yoldan birini seçiyor: Doğu yolu İstanbul Boğazı'ndan, batı yolu Cebelitarık Boğazı'ndan geçiyor.",
+  "duyulan": "Orta Avrupa'dan çıkan leylekler, iki yoldan birini seçiyor. Doğu yolu İstanbul Boğazı'ndan, Batı yolu Cebeli Tarık Boğazı'ndan geçiyor.",
+  "hata": 0,
+  "sure": 10.12,
+  "uygun": true
+ },
+ "018": {
+  "yazi": "Doğu yolu batı yolundan iki kat uzun. Peki hangisi daha çabuk? Leylekler kışlağa iki yoldan da aynı sürede varıyor.",
+  "duyulan": "Doğu yolu Batı yolundan iki kat uzun. Peki hangisi daha çabuk? Leylekler kışla iki yoldan da aynı sürede varıyor.",
+  "hata": 1,
+  "sure": 9.92,
+  "uygun": true
+ },
+ "019": {
+  "yazi": "Kimse yol göstermiyorsa, leylek yönünü nereden biliyor? Genç leylekler ilk güz yolculuğuna, kalıtımla gelen bir yönde çıkıyor, hatta insan elinde büyütülenler bile güneye yöneldi.",
+  "duyulan": "Kimse yol göstermiyorsa, leylek yönünü nereden biliyor? Genç leylekler ilk güz yolculuğuna kalıtımla gelen bir yönde çıkıyor. Hatta insan elinde büyütülenler bile güneye yöneldi.",
+  "hata": 0,
+  "sure": 13.04,
+  "uygun": true
+ },
+ "020": {
+  "yazi": "Rüzgâr genç leylekleri yoldan saptırırsa ne olur dersin? Genç leylek rüzgârla yolundan sapınca yönünü düzeltemiyor, ama böyle bir kuş yeni bir kışlağa varabiliyor.",
+  "duyulan": "Rüzgar genç leylekleri yoldan saptırırsa ne olur dersin? Genç leylek rüzgarla yolundan sapınca yönünü düzeltemiyor. Ama böyle bir kuş yeni bir kışlığa varabiliyor.",
+  "hata": 1,
+  "sure": 11.6,
+  "uygun": true
+ },
+ "021": {
+  "yazi": "Yetişkinler bölgeyi tanıdığı için rüzgâra rağmen yönünü koruyabiliyor. Peki leylek neden denizi aşmayıp Boğaz'a koşuyor?",
+  "duyulan": "Yetişkinler bölgeyi tanıdığı için rüzgara rağmen yönünü koruyabiliyor. Peki, Lelek neden denizi aşmayıp boğaza koşuyor?",
+  "hata": 1,
+  "sure": 8.82,
+  "uygun": true
+ }
+}
