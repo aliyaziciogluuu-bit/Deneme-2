@@ -28,3 +28,4 @@ Akış kesimlerinde iki rakip adımı düşmüştü; seslendirme bitince ses_yam
 ## 14.12.2026 10:52 – Kanal sahibi kararı: cümleler rakip gibi uzatılacak (A)
 - Ortalama 7,3 kelime/cümle (rakip 12–20). Seslendirme sahne 0 deneme 4te durduruldu; yarım sesler scratchpad leylek_ses_eski.
 - Senarist yeni bilgi eklemeden bağlarla birleştiriyor; "Rakip kalıbı eşitleme" (7 ve 138) de metne giriyor. Sonra baştan seslendirme (≈3 $).
+- 14.12.2026 10:59 Senarist birleştirdi: 140 → 67 öğe, 104 cümle, ortalama 10,8 kelime (önce 7,3), ≤6 kelime 23 (önce 59). Patron kontrolü: virgülle eklenen "…, peki …?" soruları ayrı cümleye alındı, Nazlı/Yaren anı ikiye bölündü; yeni bilgi yok, çünkü/yani bağları eski metinde de vardı. metin_kontrol 0 hata. kaynak_eslesme yeni numaralarla kuruldu.
