@@ -1,0 +1,10 @@
+{
+ "stil": "Photorealistic cinematic 3D CGI, video game cutscene quality, same character as the reference images (first image = main reference, second image = face sheet: keep exactly this face, short tight dark curls, thick dark tortoiseshell round glasses, round soft chin): Kapsul, Turkish man in his early thirties, short curly dark brown hair, thin neat mustache, big round tortoiseshell glasses, mustard-yellow knitted sweater vest over a white collared shirt, chunky black retro digital wristwatch. Vertical 9:16 frame, The TOP 25% of the frame is plain, uncluttered background (wall or ceiling) reserved for a title; his eyes sit at about 40% from the top. Warm late-afternoon light, shallow depth of field.",
+ "son": "Any card, envelope, stamp, clock face, shelf label, sign or paper is completely blank of writing: no text, no letters, no numbers, no labels, no logos, no brand names, no printed markings anywhere in the image. Only one human (Kapsul) unless a hand is described. No mirrors, no reflections.",
+ "salon": "cosy 1990s Turkish living room in winter: patterned wallpaper, a lace curtain on a frosted window, a wooden glass-front display cabinet, a round wall clock with a completely blank face and no numbers, warm lamp light",
+ "kart": "a folded greeting card with a simple red-and-gold winter pattern of stars and pine branches, no writing on it, and a plain white envelope with a small blank stamp square",
+ "sahneler": {
+  "s1a": "Vlog-style medium close shot in a [salon]: Kapsul faces the camera holding [kart] up close to the lens with both hands, the card large and sharp in the lower-middle of the frame; his face is panicked and rushed, eyebrows high, mouth open in alarm, glancing sideways at the blank wall clock behind him. Bright, high-contrast, readable as a small thumbnail.",
+  "s1a_alt": "Dramatic close shot in a [salon]: in the sharp foreground Kapsul's hand licks-sealed envelope pressed shut, [kart] half inside it; behind it Kapsul leans toward the camera with wide panicked eyes and a frantic grimace, the blank wall clock clearly visible over his shoulder. Bright, high-contrast, readable as a small thumbnail."
+ }
+}
