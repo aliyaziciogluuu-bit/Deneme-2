@@ -733,7 +733,7 @@
   "hata": 0,
   "sure": 4.62,
   "uygun": true,
-  "tek_basina": true
+  "yama": "sahne_07.wav içine yamandı (163.64 sn)"
  },
  "100": {
   "yazi": "Katmai'da yağmurlu bir mayıs günü, yeni bir park görevlisi patikada yürürken ayı irkilmesin diye arada yüksek sesle bağırıyordu.",
@@ -929,7 +929,7 @@
   "hata": 0,
   "sure": 6.34,
   "uygun": true,
-  "tek_basina": true
+  "yama": "sahne_08.wav içine yamandı (198.90 sn)"
  },
  "127": {
   "yazi": "Yani sprey, ancak eldeyken ve hazırken işe yarıyor.",
@@ -967,7 +967,7 @@
   "hata": 0,
   "sure": 4.68,
   "uygun": true,
-  "tek_basina": true
+  "yama": "sahne_08.wav içine yamandı (236.25 sn)"
  },
  "132": {
   "yazi": "Gençler yerlerini belirlerken bazen insanlara da meydan okuyor.",
@@ -1025,13 +1025,13 @@
   "hata": 0,
   "sure": 3.86,
   "uygun": true,
-  "tek_basina": true
+  "yama": "sahne_08.wav içine yamandı (305.38 sn)"
  },
  "140": {
-  "yazi": "Montana'daki gruptakiler ayıyı ayı spreyiyle uzaklaştırdı, sonra yaralı arkadaşlarının kanamasını durdurdular.",
-  "duyulan": "Montana'daki gruptakiler, ayıyı ayı spreyiyle uzaklaştırdı. Sonra yaralı arkadaşlarının kanamasını durdurdular.",
+  "yazi": "Montana'daki gruptakiler ayıyı ayı spreyiyle uzaklaştırdı, sonra yaralı adamın kanamasını durdurdular.",
+  "duyulan": "Montana'daki gruptakiler, ayıyı ayı spreyiyle uzaklaştırdı. Sonra yaralı adamın kanamasını durdurdular.",
   "hata": 0,
-  "sure": 8.37,
+  "sure": 8.33,
   "uygun": true,
   "yama": "sahne_09.wav içine yamandı (0.00 sn)"
  },
