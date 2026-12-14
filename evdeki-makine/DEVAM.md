@@ -130,3 +130,7 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 - Yayın önerisi: Cumartesi 26 Ara 19:10 — kanal sahibinin onayı bekleniyor. Sentetik: Evet; çocuklara özel değil; planlı.
 - Maliyet: yalnız seslendirme ≈0,03–0,1 $ (Blender 0 $).
 - Sıradaki: petek Shorts'ları (aynı modellerden).
+
+## Strateji notu (14 Ara, rakip takibi — yalnız bilgi)
+- "Neden o … var?" kalıbı aday: buzdolabı arkasındaki ızgara, petek üstündeki küçük vida (hava alma — tamir tarifi yok, yalnız açıklama). HM testinden geçirilecek; kanal sahibine sorulacak.
+- Jared Owen Türkçe dublajla girdi; farkımız ev cihazları + Türkçe ses + kısa kesit.
