@@ -134,3 +134,8 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 ## Strateji notu (14 Ara, rakip takibi — yalnız bilgi)
 - "Neden o … var?" kalıbı aday: buzdolabı arkasındaki ızgara, petek üstündeki küçük vida (hava alma — tamir tarifi yok, yalnız açıklama). HM testinden geçirilecek; kanal sahibine sorulacak.
 - Jared Owen Türkçe dublajla girdi; farkımız ev cihazları + Türkçe ses + kısa kesit.
+
+## Bilgisayardaki oturum raporu (14 Ara gece, kanal sahibi yapıştırdı)
+- emU1 kapak A/B testi kuruldu: kapak.jpg "KOMBİNİN İÇİ", kapak_B "İÇİNDE NE VAR?", kapak_C "SUYUN YOLU"; yalnız küçük resim testi; planlı 22 Ara 19:30.
+- Rapora göre bekleyen tek iş sabit yorumlar → em5, em6, em7, em8, emU2 planlı kabul edildi (bağlantılar ve "Azalıyor" yorum cevabı raporda yok; sorulacak).
+- Sabit yorum takvimi (yayından hemen sonra yaz + sabitle): em5 17 Ara 19:10 · em6 20 Ara 19:10 · em7 23 Ara 19:10 · em8 26 Ara 19:10 · emU2 29 Ara 19:30 (metinler kanal/pc/PC_KOMUT_2026-12-14.md).
