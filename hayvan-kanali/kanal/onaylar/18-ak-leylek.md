@@ -15,3 +15,6 @@
 - Puan: kanca 7 (tur 1: 6), anlatım 7, başlık 8. Tur 1 maddelerinin hepsi kapandı. Yeni gerekçe: 76 "sağ kalabiliyor mu?" sorusundan sonra yuva bloğu cevabı geciktiriyordu; havada kalan "Orası" (20), tekrar soru (32), yan bloklar.
 - Patron editörün önerilerinin hepsini uyguladı: 20 cümle silindi, 3 cümle değişti (20'de "büyük ihtimalle" çekincesi korundu) → 140 cümle. metin_kontrol 0 hata.
 - Durma kuralı: 2 RET turu doldu; seslendirmeye geçiş kararı kanal sahibine soruldu.
+
+## Kanal sahibi kararı (14.12.2026 10:38)
+- 2 RET turundan sonra seslendirmeye geçiş: "Yap" → ONAY (≈3 $). Okunuş hazırlığı seslendirme yönetmenine verildi.
