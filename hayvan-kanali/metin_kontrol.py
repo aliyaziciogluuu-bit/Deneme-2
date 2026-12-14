@@ -93,7 +93,7 @@ def uzun_video(klasor, sen):
                          f"{t - son_soru_t:.0f} sn boyunca soru yok (ilk 3 dakikada hedef: en çok 40 sn; yarasa, kirpi ve kargada izleyici kaybı riski)")
                 son_soru_t, son_soru_i = t, i
             son_cumle = i == sum(len(x["cumleler"]) for x in sen["sahneler"]) - 1
-            if re.search(r"abone|her hafta düzeltiyoruz", c["yazi"], re.I) and not son_cumle:
+            if re.search(r"abone|her hafta düzeltiyoruz", c["yazi"], re.I) and not son_cumle and not pathlib.Path(klasor).name.startswith("00-"):  # 00-fragman: kanal fragmanı, abone çağrısı serbest (14 Ara)
                 # 13 Ara kanal sahibi: "kitle burada gider" (videonun ortasındaki çağrı). 13 Ara 18:05: rakip transkriptleri
                 # (FAUNABLINK, Paleoz) abone cümlesini yalnız EN SON cümlede söylüyor; kanal sahibi "hiçbir eksik olmasın" → son cümlede serbest
                 ekle("HATA", yer, "uzun videoda sözlü abone/vaat çağrısı yasak; yalnız videonun en son cümlesinde olabilir")

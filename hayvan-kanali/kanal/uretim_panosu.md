@@ -1,6 +1,6 @@
 # Üretim panosu – Avludaki Komşular
 
-Güncelleme: 14.12.2026 05:43 (`python3 pano.py`)
+Güncelleme: 14.12.2026 06:48 (`python3 pano.py`)
 
 | Video | Bekleyen istasyon | Ayrıntı |
 |---|---|---|
@@ -24,7 +24,7 @@ Güncelleme: 14.12.2026 05:43 (`python3 pano.py`)
 | 14-karinca | TAMAM (teslim edildi) | ses 73/73 · çekim 73/73 · görsel 42/51 · klip 5/5 · test GEÇTİ · s1-olu-tasima:✓ s2-kralice-yemiyor:✓ s3-karinca-sokar-mi:✓ · puan — |
 | 15-kis-derlemesi | TAMAM (teslim edildi) | ses 107/107 · çekim 107/107 · görsel 50/55 · klip 6/6 · test GEÇTİ · s1-kirpi-kis-uykusu:✓ s2-yarasa-uyanis:✓ s3-kis-yilan:✓ · puan — |
 | 16-kangal-kurt | Video ve test | ses 106/106 · çekim 106/106 · görsel 56/38 · klip 32/32 · test GEÇTİ · s1-namibya-cita:✓ s2-fotokapan-kurt:✓ · puan 80.5 |
-| 17-boz-ayi | Görsel | ses 154/154 · çekim 154/154 · görsel 3/0 · klip 0/0 · test GEÇTİ · Shorts yok · puan — |
+| 17-boz-ayi | Görsel | ses 154/154 · çekim 154/154 · görsel 3/0 · klip 0/0 · test eski · Shorts yok · puan — |
 | 18-ak-leylek | Görsel | ses 0/140 · çekim 0/140 · görsel 0/0 · klip 0/0 · test — · Shorts yok · puan — |
 
 Teslim edilmiş video: 15. Stok hedefi: 4 hazır video (şirket el kitabı).

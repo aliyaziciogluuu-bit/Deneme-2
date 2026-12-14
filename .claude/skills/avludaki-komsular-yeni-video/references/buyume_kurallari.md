@@ -37,7 +37,7 @@ Yeni bir düşüş verisi geldikçe (izleyici-kopma-haritasi) bu listeye madde e
 - **Her 30–60 saniyede yeni bir "ama" dönüşü ya da soru** (bölüm başları soru olur).
 - **Orta yapı videodan videoya değişir:** efsane çürütme / vaka hikâyesi / karşılaştırma / "bir gecesi" anlatısı. Aynı iskelet art arda iki videoda kullanılmaz (YouTube "özgün olmayan içerik" riski).
 - **Türkiye'ye özgü bilgi her videoda:** yerel adlar, yöresel inanış (kökeniyle, saygıyla anlatılır; dinî inançla alay edilmez), Türkiye'de görüldüğü bölgeler.
-- **Kapanış:** "abone olun" yok. Son 15–20 saniye aynı konu grubundaki sıradaki videoyu bir soruyla açar; sabit kapanış cümlesi: **"Komşunu tanı."**
+- **Kapanış:** "abone olun" yok (GÜNCEL 13.12.2026 18:00: abone cümlesi yalnız EN SON cümle, "Komşunu tanı." ondan hemen önce; madde 0/13). Son 15–20 saniye aynı konu grubundaki sıradaki videoyu bir soruyla açar; sabit kapanış cümlesi: **"Komşunu tanı."**
 - Korku dili yok ("Seni öldürür!" gibi). "Korkutucu ama zararsız" çerçevesi serbest.
 
 ## 2. Kanca (ilk 30 saniye)
