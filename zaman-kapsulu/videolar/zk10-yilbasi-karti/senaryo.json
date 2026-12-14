@@ -13,9 +13,9 @@
  "beyan": "Görseller yapay zekâ ile üretilmiş 3D animasyondur; seslendirme yapay zekâ ile yapılmıştır.",
  "uslup": "Warm, playful young male narrator speaking in first person as a time-travelling vlogger talking to his phone camera, native Istanbul Turkish, quick natural pace (about 2.6 words per second), excited and conspiratorial on the first line, clear and amazed on the explanation, comic timing on the last line.",
  "seri_adi": "Kapsül 1994'te",
- "kanca_punto": 150,
+ "kanca_punto": 140,
  "son_soru_sn": 1.8,
- "tur": "nostalji_neden",
+ "tur": "nostalji_nasil",
  "iskelet": "b — nostalji neden (önceki: ZK8 f, ZK9 e); gerilim: kart yetişmeyecek → neden → büfe camı → komik son",
  "merak_testi": {
   "sen_ben": 2,
@@ -25,21 +25,21 @@
   "paylasma": 2,
   "toplam": 9
  },
- "baslik": "Yılbaşı kartı neden önemliydi? 💌",
+ "baslik": "Yılbaşı kartı nasıl giderdi? 💌",
  "kanca": [
   "POSTA",
-  "YETİŞMEZ!"
+  "YETİŞİR Mİ?"
  ],
  "vurgu_kelimeler": [
   "atmazsam",
-  "günlerce",
+  "postada",
+  "büfenin",
   "kırtasiyede",
   "farklı",
-  "büfenin",
   "şubatta"
  ],
  "son_soru": "Sizin büfede kart var mıydı?",
- "aciklama": "Kapsül 1994'te 💌 Mesaj anında gitmiyordu; kart günlerce yol alır, sonra bütün yıl büfenin camında dururdu.\nÖnceki kapsül: Cep telefonu neden çekmezdi? 📱\nSen en son ne zaman el yazısıyla kart yazdın? Yorumlara yaz 👇",
+ "aciklama": "Kapsül 1994'te 💌 Kart postada yol alır, sonra büfenin camında uzun süre dururdu.\nÖnceki kapsül: Cep telefonu neden çekmezdi? 📱\nSen en son ne zaman el yazısıyla kart yazdın? Yorumlara yaz 👇",
  "sabit_yorum": "Her yıl aynı kartı gönderen akrabanı etiketle 👇",
  "etiketler": [
   "yılbaşı kartı",
@@ -51,8 +51,8 @@
   "1994",
   "zaman kapsülü"
  ],
- "kapsam": "Tek konu: 90'larda yılbaşı tebrik kartı geleneği — posta ile gönderilir, günler sürer; kırtasiyede seçilir, elle yazılır; gelen kartlar vitrinli büfede sergilenir. Fiyat/posta ücreti karşılaştırması YOK, kurum/marka adı YOK, ünlü YOK. Kapsül 1994'te birinci ağız, şimdiki zaman; komik son.",
- "ilk_kare": "Kapsül (1994, Türk salonu, aralık akşamı) kameraya dönük, iki elinde yazısız beyaz bir zarf ve kar desenli boş kart, telaşlı-panik yüz, arkada duvar saati (boş yüz) ve vitrinli büfe; kapak POSTA / YETİŞMEZ!",
+ "kapsam": "Tek konu: 90'larda yılbaşı tebrik kartı geleneği — posta ile gönderilir, hemen varmaz; kırtasiyede seçilir, elle yazılır; gelen kartlar vitrinli büfede sergilenir. Fiyat/posta ücreti karşılaştırması YOK, kurum/marka adı YOK, ünlü YOK. Kapsül 1994'te birinci ağız, şimdiki zaman; komik son.",
+ "ilk_kare": "Kapsül (1994, Türk salonu, aralık akşamı) kameraya dönük, iki elinde yazısız beyaz bir zarf ve kar desenli boş kart, telaşlı-panik yüz, arkada duvar saati (boş yüz) ve vitrinli büfe; kapak POSTA / YETİŞİR Mİ?",
  "kaynaklar": [
   "Kartpostal (Türkçe Vikipedi): https://tr.wikipedia.org/wiki/Kartpostal",
   "Christmas card (Wikipedia): https://en.wikipedia.org/wiki/Christmas_card"
@@ -62,8 +62,8 @@
    "ad": "Kanca",
    "cumleler": [
     {
-     "yazi": "Yıl doksan dört; bu kartı bugün atmazsam yılbaşına yetişmez.",
-     "dayanak": "Kişisel anı; posta ile gönderilen kartın varış süresi (kültürel anlatı)",
+     "yazi": "Yıl doksan dört; bu kartı bugün atmazsam yılbaşına yetişmeyebilir.",
+     "dayanak": "Kişisel anı; posta süresi iddiası yok (çekinceli)",
      "sahne": "s1: Kapsül salonda zarf ve kartla, telaşlı-panik, kameraya dönük; arkada boş yüzlü duvar saati",
      "sonra_bekle": 0.3,
      "sfx": []
@@ -74,33 +74,9 @@
    "ad": "Posta",
    "cumleler": [
     {
-     "yazi": "Çünkü kart postada günlerce yol alır; mesaj anında gitmez.",
-     "dayanak": "Kartpostal/tebrik kartı posta ile gönderilir (Vikipedi); 'günlerce' kültürel anlatı",
+     "yazi": "Çünkü kart postada yol alıyor, hemen varmıyor.",
+     "dayanak": "Genel bağlam: kartpostal/tebrik kartı posta ile gönderilir (tr Vikipedi Kartpostal, en Christmas card)",
      "sahne": "s2: makro: posta kutusunun ağzından içeri kayan yazısız zarf, kar yağıyor",
-     "sonra_bekle": 0.3,
-     "sfx": []
-    }
-   ]
-  },
-  {
-   "ad": "Kırtasiye",
-   "cumleler": [
-    {
-     "yazi": "O yüzden aralıkta herkes kırtasiyede kart seçip saatlerce yazar.",
-     "dayanak": "Kültürel anlatı",
-     "sahne": "s3: Kapsül kırtasiye rafında yazısız, desenli kartlar arasında kararsız",
-     "sonra_bekle": 0.3,
-     "sfx": []
-    }
-   ]
-  },
-  {
-   "ad": "Yazmak",
-   "cumleler": [
-    {
-     "yazi": "En zoru, her karta aynı güzel cümleyi farklı yazmaktır.",
-     "dayanak": "Kişisel anı (komik)",
-     "sahne": "s4: Kapsül masada kart yığını, kalemle yazıyor, kaşları çatık, kartlarda okunmaz kıvrık çizgiler",
      "sonra_bekle": 0.3,
      "sfx": []
     }
@@ -110,9 +86,33 @@
    "ad": "Büfe",
    "cumleler": [
     {
-     "yazi": "Gelen kartlar da büfenin camına dizilir, bütün yıl orada kalır.",
-     "dayanak": "Kültürel anlatı (vitrinli büfede kart sergileme)",
-     "sahne": "s5: vitrinli büfenin camına dizili renkli kartlar, yazısız, sıcak ışık",
+     "yazi": "Gelen kartları büfenin camına diziyoruz, uzun süre orada kalıyor.",
+     "dayanak": "Kişisel anı / kültürel anlatı (birinci ağız)",
+     "sahne": "s3: vitrinli büfenin camına dizili renkli kartlar, yazısız, sıcak ışık; Kapsül bir kart daha diziyor",
+     "sonra_bekle": 0.3,
+     "sfx": []
+    }
+   ]
+  },
+  {
+   "ad": "Kırtasiye",
+   "cumleler": [
+    {
+     "yazi": "Her aralık kırtasiyede kart seçip uzun uzun yazıyorum.",
+     "dayanak": "Kişisel anı",
+     "sahne": "s4: Kapsül kırtasiye rafında yazısız, desenli kartlar arasında kararsız",
+     "sonra_bekle": 0.3,
+     "sfx": []
+    }
+   ]
+  },
+  {
+   "ad": "Yazmak",
+   "cumleler": [
+    {
+     "yazi": "Her karta aynı güzel cümleyi farklı yazmaya çalışıyorum.",
+     "dayanak": "Kişisel anı (komik)",
+     "sahne": "s5: Kapsül masada kart yığını, kalemle yazıyor, kaşları çatık, kartlarda okunmaz kıvrık çizgiler",
      "sonra_bekle": 0.3,
      "sfx": []
     }
