@@ -163,3 +163,4 @@
 - 7 cümle silindi (cumle_sil.py), 5 cümle yeniden okundu, 3 çekim değişti, g3_206 kartı temizlendi. son_kontrol 15/15 (147/147 cümle, 9/1921 kelime farkı, -15,5 LUFS, açıklama 4970).
 - Kare kontrolü: kesik yerleri (141, 196, 808, 886 sn), yeni klipler (980, 992 sn) ve rehber kartı (1065 sn) temiz.
 - Shorts metni: metin editörüne verildi (puan için shorts ölçütü).
+- 14.12.2026 11:27 Shorts metin editörü tur 1: s1 8, s2 6 → RET (s2 başlık/üst yazı mutlak, ilk cümle zayıf). Düzeltildi: s2 başlık "Dev Ayılar Şelalede Nasıl Anlaşıyor?", ilk cümle işaret dili; s1 3 cümle kısaldı. Tur 2 gönderildi.

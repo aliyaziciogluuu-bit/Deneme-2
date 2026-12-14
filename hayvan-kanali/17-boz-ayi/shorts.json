@@ -35,7 +35,7 @@
           "kx": 0.31
         },
         {
-          "yazi": "Ayı köpekler gibi kaçanı kovalıyor.",
+          "yazi": "Ayı çoğu zaman kaçanı kovalıyor.",
           "gorsel": "yn_174_suda_kosan_a",
           "x": 0.5,
           "klip": "yn_174_suda_kosan_a",
@@ -43,7 +43,7 @@
           "kz": 1.2
         },
         {
-          "yazi": "Ağaca çıkmak da çözüm değil, çünkü boz ayı da Amerika'daki kara ayı da ağaca tırmanabilir.",
+          "yazi": "Ağaca çıkmak da çözüm değil. Boz ayı da Amerika'daki kara ayı da tırmanabilir.",
           "gorsel": "nps_kara_ayi_agac_b",
           "x": 0.5,
           "klip": "nps_kara_ayi_agac_b",
@@ -61,7 +61,7 @@
           "ky": 0.35
         },
         {
-          "yazi": "Ayının görmesi oldukça zayıf. Seni tanımak için ayağa kalkabiliyor ve ayakta duran ayı çoğu zaman meraklı.",
+          "yazi": "Ayının görmesi zayıf. Seni tanımak için ayağa kalkabiliyor.",
           "gorsel": "yn_164_cayirda_iri_erkek",
           "x": 0.5,
           "klip": "yn_164_cayirda_iri_erkek",
@@ -94,7 +94,7 @@
     },
     {
       "ad": "s2-selale-kavga",
-      "baslik": "Ayılar Şelalede Neden Kavga Etmez? #shorts",
+      "baslik": "Dev Ayılar Şelalede Nasıl Anlaşıyor? #shorts",
       "aciklama": "Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın? videosundan: Alaska'daki Katmai Milli Parkı'nda iki iri ayı aynı balık yerini nasıl paylaşıyor?\n\nBrooks Şelalesi'nde somonlar geçerken ayılar çoğu durumda kavgadan kaçınıyor; çünkü pençeleri ve dişleri birbirine ciddi yara açabiliyor. Anlatım Amerikan Milli Park Servisi (Katmai) bildirilerine dayanır. Tam video kanalımızda: \"Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın?\"\n\nYanlış Tanınan Komşular: evinin çevresindeki hayvanlar hakkındaki bir yanlışı düzeltiyoruz. Komşunu tanı.\n\n#shorts #bozayı #katmai #doğa",
       "etiketler": [
         "boz ayı kavga",
@@ -106,15 +106,14 @@
         "doğa"
       ],
       "ust_yazi": [
-        "AYILAR ŞELALEDE",
-        "KAVGADAN KAÇAR"
+        "ŞELALEDE AYILAR",
+        "NASIL ANLAŞIYOR?"
       ],
       "ilgili_video": "Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın? (uzun video); yayın perşembe 17 Ara 18:00",
       "kapsam": "Uzun video cümleleri 77 (ikiye bölündü; 'Katmai'da' çekincesi korundu), 76-78 kısaltılmış, 82, 86, 87, 88, 89 (kısaltılmış). Yeni bilgi yok. 'Ama' bağlacı yalnız bir kez. Seçim: şelale kavgası (iki iri ayı yüz yüze) kaydırmayı durdurur; 'köye inen üç yol' uzun videonun 2. dakikasına bırakıldı (kısa videoda iki bilgi bloğu gerektirir). İlk kare yn_177 (suda atılan ayı, hareketli, yüz yakın). Park görüntüsü tek bölge (Katmai); sahne 'kavga' görüntüleri gerçek çekim, kan yok.",
       "cumleler": [
         {
-          "yazi": "Katmai'da ayılar çoğu durumda kavgadan kaçınıyor.",
-          "ses": "Katmay'da ayılar çoğu durumda kavgadan kaçınıyor.",
+          "yazi": "Bu dev ayılar çoğu zaman kavga etmek yerine birbirine işaret veriyor.",
           "gorsel": "yn_177_suda_atilma",
           "x": 0.5,
           "klip": "yn_177_suda_atilma",
@@ -122,7 +121,7 @@
           "kz": 1.1
         },
         {
-          "yazi": "Pençeleri ve dişleri birbirine ciddi yara açabiliyor.",
+          "yazi": "Çünkü pençeleri ve dişleri birbirine ciddi yara açabiliyor.",
           "gorsel": "yn_175_kavga_cene",
           "x": 0.5,
           "klip": "yn_175_kavga_cene",
@@ -138,14 +137,14 @@
           "kx": 0.5
         },
         {
-          "yazi": "Gerginliğin bir kaynağı en verimli balık yeri.",
+          "yazi": "Gerginliğin kaynağı en verimli balık yeri.",
           "gorsel": "yn_144_selale_somon_ayi",
           "x": 0.5,
           "klip": "yn_144_selale_somon_ayi",
           "kx": 0.57
         },
         {
-          "yazi": "En baskın ayı istediği balık yerini seçiyor.",
+          "yazi": "Genellikle en baskın ayı balık yerini seçiyor.",
           "gorsel": "yn_172_iri_ayi_karsi",
           "x": 0.5,
           "klip": "yn_172_iri_ayi_karsi",
@@ -167,7 +166,7 @@
           "kx": 0.57
         },
         {
-          "yazi": "Çoğu karşılaşma kavgasız bitiyor.",
+          "yazi": "Çoğu karşılaşma böyle kavgasız bitiyor.",
           "gorsel": "yn_194_en_iri_ayi",
           "x": 0.5,
           "klip": "yn_194_en_iri_ayi",
