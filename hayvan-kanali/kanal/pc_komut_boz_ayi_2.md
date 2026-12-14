@@ -1,4 +1,4 @@
-# PC Claude — BOZ AYI 2. KOMUT (14.12.2026 21:41)
+# PC Claude — BOZ AYI 2. KOMUT (14.12.2026 21:41) — İPTAL (21:42: yerine pc_komut_boz_ayi_3.md)
 Kanal sahibi kararı (14.12.2026 21:41): "ayı videosu 15 Aralık çıksın" → 15 Ara Sal 15:00 (18:00 bahçe yılanında).
 
 ```

@@ -343,3 +343,5 @@ Başlamadan: "Yılan İneği Sağar mı? (Boş Kalan Memenin Şüphelileri)" lis
 ## BOZ AYI KOMUTU (14.12.2026 21:07 — boz ayı uzun 15 Ara 18:00 + 2 Shorts 16/17 Ara 18:00, yayın sonrası sabit yorum ve İlgili video) → kanal/pc_komut_boz_ayi.md
 
 ## BOZ AYI 2. KOMUT (14.12.2026 21:41 — uzun 15 Ara 15:00, Shorts açıklama düzeltmesi, yayın sonrası işler) → kanal/pc_komut_boz_ayi_2.md
+
+## BOZ AYI 3. KOMUT (14.12.2026 21:42 — yılan 15→17 Ara 15:00, boz ayı 15 Ara 18:00, Shorts açıklama düzeltmesi; 2. komut iptal) → kanal/pc_komut_boz_ayi_3.md
