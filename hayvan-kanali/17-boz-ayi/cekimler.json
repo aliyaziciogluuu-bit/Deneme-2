@@ -2720,7 +2720,7 @@
      ]
     },
     {
-     "klip": "yn_153_selale_balik_yeri",
+     "klip": "yn_kavga_yavas_a",
      "a": [
       0.5,
       0.5,
@@ -2738,8 +2738,7 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "gr2_uc_yol",
-     "klip": "yn_154_kavga_hucum",
+     "klip": "yn_kavga_yavas_b",
      "a": [
       0.5,
       0.5,
@@ -2749,19 +2748,6 @@
       0.5,
       0.5,
       1.0
-     ]
-    },
-    {
-     "klip": "nps_boz_suda_ayaga_kalkan",
-     "a": [
-      0.5,
-      0.5,
-      1.0
-     ],
-     "b": [
-      0.5,
-      0.5,
-      1.06
      ]
     }
    ]

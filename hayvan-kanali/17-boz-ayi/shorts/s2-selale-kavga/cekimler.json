@@ -1,0 +1,165 @@
+{
+ "cekimler": [
+  {
+   "n": 1,
+   "gorsel": "yn_166_kavga_baslangic",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.85
+   ],
+   "klip": "yn_166_kavga_baslangic",
+   "kx": 0.52
+  },
+  {
+   "n": 1,
+   "gorsel": "yn_154_kavga_hucum",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.85
+   ],
+   "klip": "yn_154_kavga_hucum",
+   "kx": 0.45
+  },
+  {
+   "n": 1,
+   "gorsel": "yn_169_yuz_kulak_dik",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.85
+   ],
+   "klip": "yn_169_yuz_kulak_dik",
+   "kx": 0.43
+  },
+  {
+   "n": 1,
+   "gorsel": "yn_170_bas_kutuk",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.85
+   ],
+   "klip": "yn_170_bas_kutuk",
+   "kx": 0.57
+  },
+  {
+   "n": 1,
+   "gorsel": "yn_148_somon_birikmis",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.85
+   ],
+   "klip": "yn_148_somon_birikmis",
+   "kx": 0.5
+  },
+  {
+   "n": 1,
+   "gorsel": "yn_144_selale_somon_ayi",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.85
+   ],
+   "klip": "yn_144_selale_somon_ayi",
+   "kx": 0.57
+  },
+  {
+   "n": 1,
+   "gorsel": "yn_172_iri_ayi_karsi",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.85
+   ],
+   "klip": "yn_172_iri_ayi_karsi",
+   "kx": 0.5
+  },
+  {
+   "n": 1,
+   "gorsel": "yn_194_en_iri_ayi",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.85
+   ],
+   "klip": "yn_194_en_iri_ayi",
+   "kx": 0.62
+  },
+  {
+   "n": 1,
+   "gorsel": "yn_175_kavga_cene",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.85
+   ],
+   "klip": "yn_175_kavga_cene",
+   "kx": 0.55,
+   "kz": 1.1
+  },
+  {
+   "n": 1,
+   "gorsel": "yn_146_brooks_selalesi_genis",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.85
+   ],
+   "klip": "yn_146_brooks_selalesi_genis",
+   "kx": 0.5
+  }
+ ]
+}

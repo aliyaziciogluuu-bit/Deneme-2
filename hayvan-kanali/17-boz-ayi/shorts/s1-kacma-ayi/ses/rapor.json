@@ -1,0 +1,65 @@
+{
+ "000": {
+  "yazi": "Boz ayıdan kaçmak, saldırıyı başlatabilir.",
+  "duyulan": "Boza'yıdan kaçmak, saldırıyı başlatabilir.",
+  "hata": 0,
+  "sure": 2.68,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Üstelik ayı at kadar hızlı koşabiliyor.",
+  "duyulan": "Üstelik ayı at kadar hızlı koşabiliyor.",
+  "hata": 0,
+  "sure": 2.56,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Ayı çoğu zaman kaçanı kovalıyor.",
+  "duyulan": "Ayı çoğu zaman kaçanı kovalıyor.",
+  "hata": 0,
+  "sure": 1.78,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Ağaca çıkmak da çözüm değil. Boz ayı da Amerika'daki kara ayı da tırmanabilir.",
+  "duyulan": "Ağaca çıkmak da çözüm değil. Boz ayı da, Amerika'daki kara ayı da tırmanabilir.",
+  "hata": 0,
+  "sure": 4.86,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Kısacası insan ayıdan ne hızlı koşabilir ne hızlı tırmanabilir.",
+  "duyulan": "Kısacası insan ayıdan ne hızlı koşabilir ne hızlı tırmanabilir.",
+  "hata": 0,
+  "sure": 4.34,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Ayının görmesi zayıf. Seni tanımak için ayağa kalkabiliyor.",
+  "duyulan": "Ayının görmesi zayıf, seni tanımak için ayağa kalkabiliyor.",
+  "hata": 0,
+  "sure": 3.48,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Çoğu ayı insanı duyunca uzaklaşmayı tercih ediyor.",
+  "duyulan": "Çoğu ayı, insanı duyunca uzaklaşmayı tercih ediyor.",
+  "hata": 0,
+  "sure": 3.14,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Ayı hareketsizse yavaşça yana çekilmek en iyisi.",
+  "duyulan": "Ayı hareketsizse, yavaşça yana çekilmek en iyisi.",
+  "hata": 0,
+  "sure": 3.28,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Tam videosu kanalımızda.",
+  "duyulan": "Tam videosu kanalımızda.",
+  "hata": 0,
+  "sure": 1.32,
+  "uygun": true
+ }
+}

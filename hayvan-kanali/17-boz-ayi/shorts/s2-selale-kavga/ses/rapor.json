@@ -1,0 +1,72 @@
+{
+ "000": {
+  "yazi": "Bu dev ayılar çoğu zaman kavga etmek yerine birbirine işaret veriyor.",
+  "duyulan": "bu dev ayılar çoğu zaman kavga etmek yerine birbirine işaret veriyor.",
+  "hata": 0,
+  "sure": 4.4,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Çünkü pençeleri ve dişleri birbirine ciddi yara açabiliyor.",
+  "duyulan": "Çünkü pençeleri ve dişleri birbirine ciddi yara açabiliyor.",
+  "hata": 0,
+  "sure": 3.8,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Katmai'da küçük ayı, büyük ayı yaklaşınca kulaklarını yatırdı. Büyük ayının kulakları dik kaldı.",
+  "duyulan": "Katmai'da küçük ayı, büyük ayı yaklaşınca kulaklarını yatırdı. Büyük ayının kulakları dik kaldı.",
+  "hata": 0,
+  "sure": 6.2,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Gergin ayılar ayrıca üfleyebiliyor ve çenelerini çatırdatabiliyor.",
+  "duyulan": "Gergin ayılar ayrıca üfleyebiliyor ve çenelerini çatırdatabiliyor.",
+  "hata": 0,
+  "sure": 3.7,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Balıklar şelalenin dibinde birikiyor.",
+  "duyulan": "balıklar şelalenin dibinde birikiyor.",
+  "hata": 0,
+  "sure": 2.26,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Gerginliğin kaynağı en verimli balık yeri.",
+  "duyulan": "gerginliğin kaynağı en verimli balık yeri.",
+  "hata": 0,
+  "sure": 2.76,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Genellikle en baskın ayı balık yerini seçiyor.",
+  "duyulan": "Genellikle en baskın ayıbalık yerini seçiyor.",
+  "hata": 0,
+  "sure": 2.52,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Çoğu karşılaşma böyle kavgasız bitiyor.",
+  "duyulan": "Çoğu karşılaşma böyle kavgasız bitiyor.",
+  "hata": 0,
+  "sure": 2.26,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Ama şiddetli kavgada ayılar çenelerini kilitleyebiliyor.",
+  "duyulan": "Ama şiddetli kavgada ayılar çenelerini kilitleyebiliyor.",
+  "hata": 0,
+  "sure": 3.24,
+  "uygun": true
+ },
+ "009": {
+  "yazi": "Tam videosu kanalımızda.",
+  "duyulan": "Tam videosu kanalımızda.",
+  "hata": 0,
+  "sure": 1.34,
+  "uygun": true
+ }
+}

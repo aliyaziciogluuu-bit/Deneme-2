@@ -167,3 +167,13 @@
 - 14.12.2026 11:29 Shorts tur 2: ONAY (shorts 8). s2 kulak/üfleme cümleleri 3. sıraya alındı (editör notu).
 - 14.12.2026 11:29 Puan: 81/100 TESLİM (doğruluk 9, güvenlik 9, kanca 8, anlatım 7, başlık 8, shorts 8, ses 8, görsel 7, teknik 8). teslim.py: 6 dosya cmp doğrulandı (disk eşiği HAT_EN_AZ_GB=2.5; 3,6 GB boş). Teslim B/C kapakları karar gereği F ve K2 ile değiştirildi (cmp). Yayın 15 Ara Salı 18:00.
 - 14.12.2026 12:41 Yükleme videosu 400 MB gönderim sınırı için 1080p iki geçişli yeniden kodlandı (2,55 Mbit/sn, 365 MB, 1126 sn) ve kanal sahibine gönderildi.
+- 14.12.2026 13:52 Kanal sahibi sordu: 'Kavga videosu yok mu şelale'. s2 ilk karesi yn_177 (tek ayı) → yn_166_kavga_baslangic (Brooks Şelalesi'nde iki ayı somon için yüz yüze); c1 yn_154_kavga_hucum, c8 yn_175_kavga_cene. Dikey kadrajda soldaki ayının başı üst yazı bandına yakın: gerçek önizlemede bakılacak.
+- 14.12.2026 13:53 Kanal sahibi: 3. bölümdeki 'Düşün:' açılışı **kalsın**.
+- 14.12.2026 15:06 v12: kanal sahibi "şelalede kavga eden ayı yok" dedi. Kavga NPS Brooks Camp Bear School 101 (429,6–435,3 sn) ağır çekim (0,6×, ara kare) yn_kavga_yavas_a/b olarak 78. cümlenin 2. yarısı + 79. cümleye kondu (≈9,5 sn kesintisiz; 606–615 sn). son_kontrol 15/15. İki Shorts kuruldu: s1 33,4 sn, s2 38,8 sn, ikisi de 15/15, 0 kelime farkı. Shorts görsel yedekleri klip karelerinden üretildi (bekçi görsel yok HATA'sı). teslim.py 10 dosya; B/C = F/K2; Shorts tarihleri 16 ve 17 Ara 18:00 yazıldı.
+- 14.12.2026 15:33 v12 yükleme videosu (1080p, 365 MB, 1126 sn) kanal sahibine gönderildi; eski v11 dosyası kullanılmayacak.
+
+- 14.12.2026 21:19 PC komutu (kanal/pc_komut_boz_ayi.md) hazır. Dosyalar Drive teslim/"17-boz-ayi-v12 (PC yükleme)" klasörüne 70 dosya olarak yüklendi (video 55 × 7 MB parça + Shorts 3+3 parça, BIRLESTIR.ps1 SHA-256 doğrulamalı); klasör sayımı 70, eksik/çift yok, parça boyutları toplamı dosya boyutlarını tutuyor.
+- 14.12.2026 21:37 PC yüklemesi: uzun taslak (15 Ara 18:00 bahçe yılanıyla çakıştı), 2 Shorts planlı (16/17 Ara 18:00). Hata: Shorts açıklamalarında eski başlık "Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın?" kalmıştı (başlık teslimde değişmiş, Shorts metinleri güncellenmemiş) → shorts.json, shorts/*/senaryo.json, yukleme.txt ve teslim kopyaları düzeltildi.
+- 14.12.2026 21:41 Kanal sahibi: uzun 15 Ara 15:00. PC 2. komut yazıldı (planlama + Shorts açıklama düzeltmesi + yayın sonrası).
+- 14.12.2026 21:42 Kanal sahibi yılanı erteledi: boz ayı 15 Ara 18:00, yılan 17 Ara 15:00. 3. PC komutu (2. iptal).
+- 14.12.2026 21:49 PC: boz ayı 15 Ara 18:00 PLANLANDI, Shorts açıklamaları düzeltildi. Yayın sonrası işler (sabit yorum, İlgili video, A/B/C kontrol) bekliyor.
