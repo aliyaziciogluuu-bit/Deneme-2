@@ -176,3 +176,4 @@
 - 14.12.2026 21:37 PC yüklemesi: uzun taslak (15 Ara 18:00 bahçe yılanıyla çakıştı), 2 Shorts planlı (16/17 Ara 18:00). Hata: Shorts açıklamalarında eski başlık "Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın?" kalmıştı (başlık teslimde değişmiş, Shorts metinleri güncellenmemiş) → shorts.json, shorts/*/senaryo.json, yukleme.txt ve teslim kopyaları düzeltildi.
 - 14.12.2026 21:41 Kanal sahibi: uzun 15 Ara 15:00. PC 2. komut yazıldı (planlama + Shorts açıklama düzeltmesi + yayın sonrası).
 - 14.12.2026 21:42 Kanal sahibi yılanı erteledi: boz ayı 15 Ara 18:00, yılan 17 Ara 15:00. 3. PC komutu (2. iptal).
+- 14.12.2026 21:49 PC: boz ayı 15 Ara 18:00 PLANLANDI, Shorts açıklamaları düzeltildi. Yayın sonrası işler (sabit yorum, İlgili video, A/B/C kontrol) bekliyor.
