@@ -140,3 +140,15 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 - Rapora göre bekleyen tek iş sabit yorumlar → em5, em6, em7, em8, emU2 planlı kabul edildi (bağlantılar ve "Azalıyor" yorum cevabı raporda yok; sorulacak).
 - Sabit yorum takvimi (yayından hemen sonra yaz + sabitle): em5 17 Ara 19:10 · em6 20 Ara 19:10 · em7 23 Ara 19:10 · em8 26 Ara 19:10 · emU2 29 Ara 19:30 (metinler kanal/pc/PC_KOMUT_2026-12-14.md).
 - Sabit yorum hatırlatmaları kuruldu (14 Ara, kanal sahibi istedi): 17, 20, 23, 26 Ara 19:15 ve 29 Ara 19:35 (bu oturuma).
+
+## Planlı videolar ve bağlantılar (14 Ara gece, bilgisayardaki oturum doğruladı — hepsi "Planlandı", tarih/saat doğru)
+| Video | Yayın | Bağlantı |
+|---|---|---|
+| em5 Kombide Alev Sönerse Ne Olur? | 17 Ara 19:10 | youtube.com/shorts/9dlDY8kaWGM |
+| em6 Kombinin Borusundan Neden Su Akıyor? | 20 Ara 19:10 | youtube.com/shorts/eTVi_OaXedQ |
+| emU1 Kombi Nasıl Çalışır? | 22 Ara 19:30 | youtu.be/2MNGLucvK-0 |
+| em7 Su Borusu Donunca Neden Patlar? | 23 Ara 19:10 | youtube.com/shorts/MyUzAga60bY |
+| em8 Petek Neden Tıkırdar? | 26 Ara 19:10 | youtube.com/shorts/fwP_rLOQEaw |
+| emU2 Petek Neden Isınmaz? | 29 Ara 19:30 | youtu.be/AJEoJGJ2Ct0 |
+- em4'ün YouTube'daki başlığı "Kombi Basıncı Neden Düşer? 🔥" (yukleme.txt'teki "…Su Nereye Gidiyor?" değil). Veri eşlemesinde bu ad kullanılır.
+- "Azalıyor" yorumuna kanal cevabı yazılmış (taslakla aynı). Tekrar yazılmadı.
