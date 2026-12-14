@@ -8,3 +8,9 @@ s6a: KABUL (s1a ile aynı kadraj, göz kırpma)
 s1b: KABUL (s1b_v3, 12:01 yeniden denetim) bas=null
 s3a: KABUL (s3a_v2, 12:01 yeniden denetim) bas=[0.35, 0.45, 0.33]
 klip s1a (Seedance): KABUL (0–5 sn temiz)
+# 12:32 Kling klipleri (denetçi 4 fps, 20 kare tarama)
+klip s1b: KABUL (0–3,0 sn öneriliyor; 2,75 sn sonrası kart geri çıkıyor)
+klip s3a: KABUL (0–5 sn)
+klip s4a: KABUL (0–5 sn)
+klip s5a: KABUL (0–1,25 ya da 2,0+ sn; 1,5 sn'de el bir an yumruk)
+klip s6a: KABUL (0–5 sn; döngü uygun)

@@ -14,7 +14,7 @@
  "uslup": "Warm, playful young male narrator speaking in first person as a time-travelling vlogger talking to his phone camera, native Istanbul Turkish, quick natural pace (about 2.6 words per second), excited and conspiratorial on the first line, clear and amazed on the explanation, comic timing on the last line.",
  "seri_adi": "Kapsül 1994'te",
  "kanca_punto": 140,
- "son_soru_sn": 1.8,
+ "son_soru_sn": 2.0,
  "tur": "nostalji_nasil",
  "iskelet": "b — nostalji neden (önceki: ZK8 f, ZK9 e); gerilim: kart yetişmeyecek → neden → büfe camı → komik son",
  "merak_testi": {
@@ -55,18 +55,33 @@
  "ilk_kare": "Kapsül (1994, Türk salonu, aralık akşamı) kameraya dönük, iki elinde yazısız beyaz bir zarf ve kar desenli boş kart, telaşlı-panik yüz, arkada duvar saati (boş yüz) ve vitrinli büfe; kapak POSTA / YETİŞİR Mİ?",
  "kaynaklar": [
   "Kartpostal (Türkçe Vikipedi): https://tr.wikipedia.org/wiki/Kartpostal",
-  "Christmas card (Wikipedia): https://en.wikipedia.org/wiki/Christmas_card"
+  "Wikipedia (İngilizce): Christmas card — https://en.wikipedia.org/wiki/Christmas_card"
  ],
  "sahneler": [
   {
    "ad": "Kanca",
    "cumleler": [
     {
-     "yazi": "Yıl doksan dört; bu kartı bugün atmazsam yılbaşına yetişmeyebilir.",
+     "yazi": "Yıl doksan dört, bu kartı bugün atmazsam yılbaşına yetişmeyebilir.",
      "dayanak": "Kişisel anı; posta süresi iddiası yok (çekinceli)",
      "sahne": "s1: Kapsül salonda zarf ve kartla, telaşlı-panik, kameraya dönük; arkada boş yüzlü duvar saati",
      "sonra_bekle": 0.3,
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 1.25,
+       "db": -23,
+       "sure": 0.4,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/deklansor.mp3",
+       "t": 2.5,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      }
+     ]
     }
    ]
   },
@@ -78,7 +93,15 @@
      "dayanak": "Genel bağlam: kartpostal/tebrik kartı posta ile gönderilir (tr Vikipedi Kartpostal, en Christmas card)",
      "sahne": "s2: makro: posta kutusunun ağzından içeri kayan yazısız zarf, kar yağıyor",
      "sonra_bekle": 0.3,
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/cizik.mp3",
+       "t": 1.14,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      }
+     ]
     }
    ]
   },
@@ -90,7 +113,22 @@
      "dayanak": "Kişisel anı / kültürel anlatı (birinci ağız)",
      "sahne": "s3: vitrinli büfenin camına dizili renkli kartlar, yazısız, sıcak ışık; Kapsül bir kart daha diziyor",
      "sonra_bekle": 0.3,
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 0.95,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 2.05,
+       "db": -23,
+       "sure": 0.6,
+       "beluga": true
+      }
+     ]
     }
    ]
   },
@@ -102,7 +140,22 @@
      "dayanak": "Kişisel anı",
      "sahne": "s4: Kapsül kırtasiye rafında yazısız, desenli kartlar arasında kararsız",
      "sonra_bekle": 0.3,
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/kagit_hisirti.mp3",
+       "t": 0.91,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 1.97,
+       "db": -23,
+       "sure": 0.4,
+       "beluga": true
+      }
+     ]
     }
    ]
   },
@@ -114,7 +167,22 @@
      "dayanak": "Kişisel anı (komik)",
      "sahne": "s5: Kapsül masada kart yığını, kalemle yazıyor, kaşları çatık, kartlarda okunmaz kıvrık çizgiler",
      "sonra_bekle": 0.3,
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/deklansor.mp3",
+       "t": 1.04,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/cizik.mp3",
+       "t": 2.23,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      }
+     ]
     }
    ]
   },
@@ -122,13 +190,36 @@
    "ad": "Son",
    "cumleler": [
     {
-     "yazi": "Benimki yine yetişmedi; teyzem kutlamamı şubatta okudu.",
+     "yazi": "Benimki yine yetişmedi, teyzem kutlamamı şubatta okudu.",
      "dayanak": "Kişisel anı (komik son)",
      "sahne": "s6: Kapsül ilk karedeki kadraj ve pozda, utangaç gülümseme, sessiz göz kırpma",
      "sonra_bekle": 0.3,
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 1.22,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 2.58,
+       "db": -23,
+       "sure": 0.6,
+       "beluga": true
+      },
+      {
+       "ad": "freesound/kagit_hisirti.mp3",
+       "t": 3.95,
+       "db": -23,
+       "sure": 0.5,
+       "beluga": true
+      }
+     ]
     }
    ]
   }
- ]
+ ],
+ "son_soru_y": 0.05
 }
