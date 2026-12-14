@@ -130,6 +130,21 @@
           "ky": 0.0
         },
         {
+          "yazi": "Katmai'da küçük ayı, büyük ayı yaklaşınca kulaklarını yatırdı. Büyük ayının kulakları dik kaldı.",
+          "ses": "Katmay'da küçük ayı, büyük ayı yaklaşınca kulaklarını yatırdı. Büyük ayının kulakları dik kaldı.",
+          "gorsel": "yn_169_yuz_kulak_dik",
+          "x": 0.5,
+          "klip": "yn_169_yuz_kulak_dik",
+          "kx": 0.43
+        },
+        {
+          "yazi": "Gergin ayılar ayrıca üfleyebiliyor ve çenelerini çatırdatabiliyor.",
+          "gorsel": "yn_170_bas_kutuk",
+          "x": 0.5,
+          "klip": "yn_170_bas_kutuk",
+          "kx": 0.57
+        },
+        {
           "yazi": "Balıklar şelalenin dibinde birikiyor.",
           "gorsel": "yn_148_somon_birikmis",
           "x": 0.5,
@@ -149,21 +164,6 @@
           "x": 0.5,
           "klip": "yn_172_iri_ayi_karsi",
           "kx": 0.5
-        },
-        {
-          "yazi": "Katmai'da küçük ayı, büyük ayı yaklaşınca kulaklarını yatırdı. Büyük ayının kulakları dik kaldı.",
-          "ses": "Katmay'da küçük ayı, büyük ayı yaklaşınca kulaklarını yatırdı. Büyük ayının kulakları dik kaldı.",
-          "gorsel": "yn_169_yuz_kulak_dik",
-          "x": 0.5,
-          "klip": "yn_169_yuz_kulak_dik",
-          "kx": 0.43
-        },
-        {
-          "yazi": "Gergin ayılar ayrıca üfleyebiliyor ve çenelerini çatırdatabiliyor.",
-          "gorsel": "yn_170_bas_kutuk",
-          "x": 0.5,
-          "klip": "yn_170_bas_kutuk",
-          "kx": 0.57
         },
         {
           "yazi": "Çoğu karşılaşma böyle kavgasız bitiyor.",
