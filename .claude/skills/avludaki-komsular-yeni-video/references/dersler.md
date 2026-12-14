@@ -510,3 +510,5 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - **14.12.2026 09:15 – Eski kural metni yüzünden doğru cümle silindi.** buyume_kurallari madde 13 hâlâ 11:55 kararını ("sözlü abone yok") yazıyordu; 18:00'deki son karar (abone yalnız EN SON cümle, "hiçbir eksik olmasın") yalnız veri/rakip_anlatim dosyasındaydı. Boz ayı ve leylekte son cümle silindi, 14.12 09:15'te geri kondu. Kural: Kanal sahibi bir kuralı değiştirince aynı gün buyume_kurallari'daki maddenin başına GÜNCEL diye yazılır; iki karar çelişirse en son tarihli olan geçerli.
 
 - 14.12.2026 12:23 Yumuşak g (ğ) iki ünlü arasında "y" gibi okunur (leyleğe → "leyleye"). Ses tanıma bunu yanlış yazar; gerçek okuma hatası değildir. Önce large-v3 ile dinle, aynıysa seslendir_bulut.py ESDEGER sözlüğüne ekle (ineyin, örümceyi örnekleri gibi), boşuna yeniden seslendirme yapma.
+
+- 14.12.2026 21:37 (boz ayı) Uzun videonun başlığı son anda değişince Shorts açıklamalarındaki "Tam video kanalımızda: …" ve "… videosundan" satırları eski başlıkta kaldı; PC yüklerken fark etti. Teslimden önce: `grep -rn "<eski başlık>" NN-konu teslim/NN-konu` ile eski başlık aranır, hepsi yeni başlığa çevrilir.

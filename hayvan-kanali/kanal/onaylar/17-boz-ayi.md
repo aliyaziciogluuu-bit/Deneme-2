@@ -173,3 +173,4 @@
 - 14.12.2026 15:33 v12 yükleme videosu (1080p, 365 MB, 1126 sn) kanal sahibine gönderildi; eski v11 dosyası kullanılmayacak.
 
 - 14.12.2026 21:19 PC komutu (kanal/pc_komut_boz_ayi.md) hazır. Dosyalar Drive teslim/"17-boz-ayi-v12 (PC yükleme)" klasörüne 70 dosya olarak yüklendi (video 55 × 7 MB parça + Shorts 3+3 parça, BIRLESTIR.ps1 SHA-256 doğrulamalı); klasör sayımı 70, eksik/çift yok, parça boyutları toplamı dosya boyutlarını tutuyor.
+- 14.12.2026 21:37 PC yüklemesi: uzun taslak (15 Ara 18:00 bahçe yılanıyla çakıştı), 2 Shorts planlı (16/17 Ara 18:00). Hata: Shorts açıklamalarında eski başlık "Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın?" kalmıştı (başlık teslimde değişmiş, Shorts metinleri güncellenmemiş) → shorts.json, shorts/*/senaryo.json, yukleme.txt ve teslim kopyaları düzeltildi.
