@@ -14,11 +14,12 @@
   "uygun": true
  },
  "002": {
-  "yazi": "Bin sekiz yüz yirmi iki yılında Almanya'da bir leylek indi ve boynundan dikine bir Afrika mızrağı geçiyordu. Mızrak yaklaşık yetmiş beş santimetreydi.",
-  "duyulan": "1822 yılında Almanya'da bir leylek indi ve boynundan dikine bir Afrika mızrağı geçiyordu. Mızrak yaklaşık 75 santimetreydi.",
+  "yazi": "Bin sekiz yüz yirmi iki yılında Almanya'da bir leylek indi; boynundan dikine bir Afrika mızrağı geçiyordu. Mızrak yaklaşık yetmiş beş santimetreydi.",
+  "duyulan": "1822 yılında Almanya'da bir leylek indi. Boynundan dikine bir Afrika mızrağı geçiyordu. Mızrak yaklaşık 75 santimetreydi.",
   "hata": 0,
-  "sure": 10.92,
-  "uygun": true
+  "sure": 12.1,
+  "uygun": true,
+  "yama": "sahne_00.wav içine yamandı (6.71 sn)"
  },
  "003": {
   "yazi": "O anda çoğumuzun aklından aynı soru geçer: Leylekler kışın nereye gidiyor? Üstelik bu kuş köyünün camisinde de olabilir.",
@@ -42,11 +43,12 @@
   "uygun": true
  },
  "006": {
-  "yazi": "Leylek bir toprak sahibinin arazisine inince Mecklenburg'un kasaba halkı şaşkına döndü.",
-  "duyulan": "Leylek bir toprak sahibinin arazisine inince Meklenburg'un kasaba halkı şaşkına döndü.",
+  "yazi": "Leylek bir toprak sahibinin arazisine inmişti; Mecklenburg'un kasaba halkı şaşkına döndü.",
+  "duyulan": "Leylek, bir toprak sahibinin arazisine inmişti. Mecklenburg'un kasaba halkı şaşkına döndü.",
   "hata": 0,
-  "sure": 7.04,
-  "uygun": true
+  "sure": 8.42,
+  "uygun": true,
+  "yama": "sahne_01.wav içine yamandı (0.00 sn)"
  },
  "007": {
   "yazi": "Mızrağın ucu bile yerindeydi ve kuş bu yaradan nasılsa sağ çıkmıştı, ama sonunda bir avcı onu vurdu.",
@@ -64,17 +66,19 @@
  },
  "009": {
   "yazi": "Botanikçi bir sonuca vardı: Leylek büyük ihtimalle kışlarken yaralanmıştı ve mızrağın geldiği yer de büyük ihtimalle bugünkü Sudan'ın bulunduğu Yukarı Nil bölgesiydi.",
-  "duyulan": "botanikçi bir sonuca vardı. Leylek büyük ihtimalle kışlarken yaralanmıştı ve mızrağın geldiği yerde büyük ihtimalle bugünkü Suğda'nın bulunduğu yukarı Nil bölgesiydi.",
-  "hata": 3,
-  "sure": 12.06,
-  "uygun": false
+  "duyulan": "Botanikçi bir sonuca vardı. Leylek büyük ihtimalle kışlarken yaralanmıştı. Ve mızrağın geldiği yerde büyük ihtimalle bugünkü Sudan'ın bulunduğu yukarı Nil bölgesiydi.",
+  "hata": 0,
+  "sure": 12.97,
+  "uygun": true,
+  "yama": "sahne_01.wav içine yamandı (26.04 sn)"
  },
  "010": {
-  "yazi": "O bölgede bu tür mızraklar av ve savaşta kullanılıyordu, yani leylek boynunda bir Afrika mızrağıyla Almanya'ya dönmüştü.",
-  "duyulan": "o bölgede bu tür muzraklar av ve savaşta kullanılıyordu. Yani Leylek boynunda bir Afrika mızrağıyla Almanya'ya dönmüştü.",
-  "hata": 1,
-  "sure": 8.5,
-  "uygun": true
+  "yazi": "O bölgede bu tür mızraklar av ve savaşta kullanılıyordu. Yani leylek, büyük ihtimalle, boynunda bir Afrika mızrağıyla Almanya'ya dönmüştü.",
+  "duyulan": "O bölgede bu tür mızraklar av ve savaşta kullanılıyordu. Yani Leylek büyük ihtimalle boynunda bir Afrika mızrağıyla Almanya'ya dönmüştü.",
+  "hata": 0,
+  "sure": 10.94,
+  "uygun": true,
+  "yama": "sahne_01.wav içine yamandı (38.10 sn)"
  },
  "011": {
   "yazi": "Peki o yıllarda insanlar kuşların kışın nereye gittiğini sanıyordu? Kimine göre kuşlar kışın göl dibinde uyuyordu, kimi insanlar da kuşların Ay'a kadar gittiğini düşünüyordu.",
@@ -84,11 +88,12 @@
   "uygun": true
  },
  "012": {
-  "yazi": "Bir de kuşların başka kuşlara ya da farelere dönüştüğünü düşünenler vardı ve bu fikirleri zamanın bazı hayvan bilimcileri bile savunuyordu.",
-  "duyulan": "Bir de kuşların başka kuşlara ya da farelere dönüştüğünü düşünenler vardı ve bu fikirleri zamanın bazı hayvan bilimcileri bile savunuyordu.",
+  "yazi": "Bir de kuşların başka kuşlara ya da farelere dönüştüğünü düşünenler vardı. Bütün bu fikirleri zamanın bazı hayvan bilimcileri bile savunuyordu.",
+  "duyulan": "bir de kuşların başka kuşlara ya da farelere dönüştüğünü düşünenler vardı. Bütün bu fikirleri zamanın bazı hayvan bilimcileri bile savunuyordu.",
   "hata": 0,
-  "sure": 8.96,
-  "uygun": true
+  "sure": 10.57,
+  "uygun": true,
+  "yama": "sahne_01.wav içine yamandı (58.92 sn)"
  },
  "013": {
   "yazi": "Mızraklı leylek, uzun göçün ilk somut kanıtı sayılıyor, üstelik tek de değildi: Almanya'da yaklaşık yirmi beş oklu ya da mızraklı leylek belgelendi.",
@@ -301,11 +306,12 @@
   "uygun": true
  },
  "043": {
-  "yazi": "Neden evlerinde kalıyorlar? Çünkü çöp depoları, leylekler için önemli bir yiyecek kaynağı oldu.",
-  "duyulan": "Neden evlerinde kalıyorlar? Çünkü çöp depoları leylekler için önemli bir yiyecek kaynağı oldu.",
+  "yazi": "Neden evlerinde kalıyorlar? Çöp depoları, leylekler için önemli bir yiyecek kaynağı oldu.",
+  "duyulan": "Neden evlerinde kalıyorlar, çöp depoları leylekler için önemli bir yiyecek kaynağı oldu.",
   "hata": 0,
-  "sure": 6.58,
-  "uygun": true
+  "sure": 6.47,
+  "uygun": true,
+  "yama": "sahne_06.wav içine yamandı (16.70 sn)"
  },
  "044": {
   "yazi": "Yerinde kalmak, uzun göçten daha mı kârlı? Uzun göç eden leylekler yıl boyunca binlerce kilometre fazla yol yaptı, yine de hayatta kalma şansında anlamlı bir fark bulunmadı.",
@@ -400,10 +406,11 @@
  },
  "057": {
   "yazi": "Adem Amca, leyleğin kendisine dokunmasına izin vermediğini de söylüyor. İki bin on altıda bir doğa fotoğrafçısı, bu ikiliyi fotoğrafladı.",
-  "duyulan": "Adem amca, Leyla'yın kendisine dokunmasına izin vermediğini de söylüyor. 2016'da bir doğal fotoğrafçısı bu ikiliyi fotoğrafladı.",
-  "hata": 2,
-  "sure": 8.36,
-  "uygun": false
+  "duyulan": "Adem amca, Leyla'yın kendisine dokunmasına izin vermediğini de söylüyor. 2016'da bir doğa fotoğrafçısı bu ikiliyi fotoğrafladı.",
+  "hata": 0,
+  "sure": 10.16,
+  "uygun": true,
+  "yama": "sahne_07.wav içine yamandı (78.54 sn)"
  },
  "058": {
   "yazi": "Fotoğraflar sosyal medya yoluyla dünyaya yayıldı ve iki bin on dokuzda bu dostluk bir belgesel oldu.",
@@ -428,10 +435,11 @@
  },
  "061": {
   "yazi": "Anadolu'da leyleğe \"hacı leylek\" ve \"hacı baba\" da deniyor. Göç eden leyleklerin Mekke'den geçtiğine inanılırdı; bu yüzden leyleğe saygıyla bakılırdı.",
-  "duyulan": "Anadolu'da Leyle'ye Hacı Leylek ve Hacı Baba da deniyor. Göç eden Leyleklerin Mekke'den geçtiğine inanılırdı. Bu yüzden Leyle'ye saygıyla bakılırdı.",
-  "hata": 2,
-  "sure": 9.4,
-  "uygun": false
+  "duyulan": "Anadolu'da Leyle'ye Hacı Leylek ve Hacı Baba'da deniyor. Göç eden Leyleklerin Mekke'den geçtiğine inanılırdı. Bu yüzden Leyle'ye saygıyla bakılırdı.",
+  "hata": 0,
+  "sure": 11.84,
+  "uygun": true,
+  "yama": "sahne_07.wav içine yamandı (111.70 sn)"
  },
  "062": {
   "yazi": "Başa dönelim: O mızrak şimdi nerede? Mızraklı leylek bugün Rostock Üniversitesi'nin zooloji koleksiyonunda sergileniyor.",
