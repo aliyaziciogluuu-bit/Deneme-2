@@ -114,20 +114,17 @@
       "cumleler": [
         {
           "yazi": "Bu dev ayılar çoğu zaman kavga etmek yerine birbirine işaret veriyor.",
-          "gorsel": "yn_177_suda_atilma",
+          "gorsel": "yn_166_kavga_baslangic",
           "x": 0.5,
-          "klip": "yn_177_suda_atilma",
-          "kx": 0.85,
-          "kz": 1.1
+          "klip": "yn_166_kavga_baslangic",
+          "kx": 0.52
         },
         {
           "yazi": "Çünkü pençeleri ve dişleri birbirine ciddi yara açabiliyor.",
-          "gorsel": "yn_175_kavga_cene",
+          "gorsel": "yn_154_kavga_hucum",
           "x": 0.5,
-          "klip": "yn_175_kavga_cene",
-          "kx": 0.66,
-          "kz": 1.3,
-          "ky": 0.0
+          "klip": "yn_154_kavga_hucum",
+          "kx": 0.45
         },
         {
           "yazi": "Katmai'da küçük ayı, büyük ayı yaklaşınca kulaklarını yatırdı. Büyük ayının kulakları dik kaldı.",
@@ -174,12 +171,11 @@
         },
         {
           "yazi": "Ama şiddetli kavgada ayılar çenelerini kilitleyebiliyor.",
-          "gorsel": "yn_166_kavga_baslangic",
+          "gorsel": "yn_175_kavga_cene",
           "x": 0.5,
-          "klip": "yn_166_kavga_baslangic",
-          "kx": 0.66,
-          "kz": 1.3,
-          "ky": 0.0
+          "klip": "yn_175_kavga_cene",
+          "kx": 0.55,
+          "kz": 1.1
         },
         {
           "yazi": "Tam videosu kanalımızda.",
