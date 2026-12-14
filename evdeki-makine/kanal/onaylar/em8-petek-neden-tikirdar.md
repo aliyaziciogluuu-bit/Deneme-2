@@ -51,3 +51,4 @@ Kaynak listesi:
 - Notlar (küçük): ilk karede peteğin sol kenarı hafif kırpık; c4'te askı küçük; döngü farkı 19,4/255 kabul.
 ## Teslim (12 Ara 2026)
 - em8_petek_neden_tikirdar.mp4 = video.mp4 (cmp aynı), AVLU 0. Yayın önerisi Cmt 26 Ara 19:10.
+- Yayın tarihi Cmt 26 Ara 19:10 kanal sahibi ONAYLADI (14 Ara).

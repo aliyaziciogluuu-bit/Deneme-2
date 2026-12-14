@@ -127,7 +127,7 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 
 ## em8 petek tıkırdar Shorts — TESLİM (12 Ara)
 - videolar/em8-petek-neden-tikirdar/em8_petek_neden_tikirdar.mp4 (28,8 sn, cmp aynı). Bilgi ONAY, görsel KABUL (ilk kare A2, klipler), metin ONAY, kalite ONAY, güvenlik GEÇTİ. Yükleme metni yukleme.txt.
-- Yayın önerisi: Cumartesi 26 Ara 19:10 — kanal sahibinin onayı bekleniyor. Sentetik: Evet; çocuklara özel değil; planlı.
+- Yayın: Cumartesi 26 Ara 19:10 — kanal sahibi ONAYLADI (14 Ara). Henüz yüklenmedi. Sentetik: Evet; çocuklara özel değil; planlı.
 - Maliyet: yalnız seslendirme ≈0,03–0,1 $ (Blender 0 $).
 - Sıradaki: petek Shorts'ları (aynı modellerden).
 
