@@ -164,3 +164,4 @@ Karamel/adam karakterleri ve insan yüzü tepkileri (yüzsüz, karaktersiz kanal
 - İlk kare kurulurken kanca yazısı için üstte ~%28'e kadar boş alan bırakılır (ses halkası, ok gibi anahtar nesne bu çizginin altında).
 - "çoğu zaman" gibi koşul sözcüğü bir Shorts'ta en çok iki kez; cümle başı ğ'siz kurulur ("Duyduğun" yerine "Bu tıkırtı").
 - Açıklama kaynak listesinde üretici yardım sayfası olabilir, perakendeci (mağaza) sayfası olmaz.
+- (14 Ara, kanca doktoru em2 7/10 vs em1 9/10; izlenme oranı %41,8 vs %51,6) İlk kare dış görünüş değil kesit; ilk cümle "Klasik X'ler," gibi konu tanıtımıyla değil tezatla başlar; kapak sorusunun ipucu ilk karede görünür.
