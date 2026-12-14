@@ -171,3 +171,5 @@
 - 14.12.2026 13:53 Kanal sahibi: 3. bölümdeki 'Düşün:' açılışı **kalsın**.
 - 14.12.2026 15:06 v12: kanal sahibi "şelalede kavga eden ayı yok" dedi. Kavga NPS Brooks Camp Bear School 101 (429,6–435,3 sn) ağır çekim (0,6×, ara kare) yn_kavga_yavas_a/b olarak 78. cümlenin 2. yarısı + 79. cümleye kondu (≈9,5 sn kesintisiz; 606–615 sn). son_kontrol 15/15. İki Shorts kuruldu: s1 33,4 sn, s2 38,8 sn, ikisi de 15/15, 0 kelime farkı. Shorts görsel yedekleri klip karelerinden üretildi (bekçi görsel yok HATA'sı). teslim.py 10 dosya; B/C = F/K2; Shorts tarihleri 16 ve 17 Ara 18:00 yazıldı.
 - 14.12.2026 15:33 v12 yükleme videosu (1080p, 365 MB, 1126 sn) kanal sahibine gönderildi; eski v11 dosyası kullanılmayacak.
+
+- 14.12.2026 21:19 PC komutu (kanal/pc_komut_boz_ayi.md) hazır. Dosyalar Drive teslim/"17-boz-ayi-v12 (PC yükleme)" klasörüne 70 dosya olarak yüklendi (video 55 × 7 MB parça + Shorts 3+3 parça, BIRLESTIR.ps1 SHA-256 doğrulamalı); klasör sayımı 70, eksik/çift yok, parça boyutları toplamı dosya boyutlarını tutuyor.
