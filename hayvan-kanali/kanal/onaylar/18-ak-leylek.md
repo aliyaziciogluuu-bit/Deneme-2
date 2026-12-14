@@ -18,3 +18,9 @@
 
 ## Kanal sahibi kararı (14.12.2026 10:38)
 - 2 RET turundan sonra seslendirmeye geçiş: "Yap" → ONAY (≈3 $). Okunuş hazırlığı seslendirme yönetmenine verildi.
+
+## Rakip kalıbı eşitleme (14.12.2026 10:45, kanal sahibi: "rakiplerde nasıl olduysa aynı şekilde")
+Akış kesimlerinde iki rakip adımı düşmüştü; seslendirme bitince ses_yama ile geri konacak (boz ayı kalıbıyla aynı):
+- Cümle 7 (adım 5, kanıt sözü): "Masallara değil, kayıtlara kulak vereceğiz. Yolunu üç izden süreceğiz: mızrak, Boğaz ve uydu."
+- Cümle 138 (Paleoz kapanış sorusu + Donca oylama): "Senin oralarda leyleğe ne derler? Köyünün adını da yorumlara yaz. Sıradaki komşu: bahçendeki yılan zehirli mi, uzaktan nasıl anlarsın? Ondan sonrakini sen seç: alaca doğan mı, ebabil mi, oluklu kertenkele mi?" + oylama kartı.
+- Bilinçli fark: süre ≈9 dk (Best Documentary 45–55 dk, boz ayı 19 dk). Kanal sahibi önceliği izlenme oranı; uzatmak için yeni olgu eklenmez.
