@@ -6,10 +6,12 @@ YouTube Studio (masaüstü), kanal: Avludaki Komşular. Saatler İstanbul saati.
 
 KESİN YASAKLAR: hiçbir videoyu silme; yayındaki ya da planlı videoyu yeniden yükleme; "Şimdi yayınla" yok; planlı videoyu "Herkese açık"a çevirme; başka planlı videoların tarih/saatini değiştirme; başlıklara (aşağıda yazanlar dışında) dokunma; reklam/tanıtım (Promote, Kitle büyütme) açma; Google Ads'e dokunma. Studio'da bir şey yazılandan farklıysa uydurma, DUR ve raporla.
 
-DOSYALAR: kanal sahibinin sana söylediği klasörde (sohbetten indirdiği dosyalar ya da Drive "teslim/17-boz-ayi-v12 (PC yükleme)"). İçinde olmalı:
+DOSYALAR: Google Drive → teslim → "17-boz-ayi-v12 (PC yükleme)" klasörü (https://drive.google.com/drive/folders/1kDOZc3HNvzSd0VXGhlC32nG15hS8sXcU), 70 dosya.
+  Klasörün TAMAMINI indir (zip gelirse aç), hepsi tek klasörde dursun. Sonra o klasörde: powershell -ExecutionPolicy Bypass -File BIRLESTIR.ps1
+  Üç satır "TAMAM" görmelisin (video + 2 Shorts) ve "Butun dosyalar birlestirildi ve dogrulandi." BOZUK/Eksik parça derse o parçayı yeniden indir, tekrar çalıştır; yine olmazsa DUR, raporla.
+  Birleştikten sonra klasörde olmalı:
   boz-ayi-video.mp4 (18:46, ~365 MB) · boz-ayi-kucuk-resim-A.jpg / -B.jpg / -C.jpg · boz-ayi-altyazi.srt · boz-ayi-yukleme.txt
   shorts1-s1-kacma-ayi.mp4 (0:33) + shorts1-s1-kacma-ayi-yukleme.txt · shorts2-s2-selale-kavga.mp4 (0:39) + shorts2-s2-selale-kavga-yukleme.txt
-  (Drive'dan geldiyse önce klasörde: powershell -ExecutionPolicy Bypass -File BIRLESTIR.ps1 → "boz-ayi-video.mp4 TAMAM" görmelisin; BOZUK/Eksik ise DUR, raporla.)
   Uzun video 18:46 değilse (eski sürüm) DUR.
 
 === GÖREV 0 — ÇAKIŞMA KONTROLÜ (önce) ===

@@ -15,7 +15,7 @@ import shutil
 import sys
 from pathlib import Path
 
-PARCA = 3_000_000  # Drive bağlantısı istek başına ~4,2 MB (dosya ~3,1 MB) kabul ediyor
+PARCA = int(__import__("os").environ.get("PARCA", 3_000_000))  # PARCA=7000000 (14.12.2026: bağlantı ~7,5 MB alıyor); Drive bağlantısı istek başına ~4,2 MB (dosya ~3,1 MB) kabul ediyor
 
 
 def sha(p: Path) -> str:
