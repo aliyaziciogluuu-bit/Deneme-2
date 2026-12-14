@@ -136,3 +136,10 @@ Kanal sahibi, görsele çizili havai fişeklerin videoda kıpırdamadan durduğu
 - **Kanal sahibinin isteği:** büyük, renkli ve doğal fişek. Kalın çizgi ve neon renk "yapay" bulundu. İnce iz, parlayan uç, hafif duman ve renkli gök parlaması beğenildi.
 - **Karıncalanma:** Kıvılcımın parlaklığı her karede rastgele değişirse ya da ince çizgiler pikselden piksele atlarsa görüntü titrer. Parıltı yavaş bir sinüsle yapılır, çizim 2 kat büyük yapılıp küçültülür.
 - **Ölçüm:** titreşim kar kapalıyken ölçülür. Eski ayarlarla 0,77, yenilerle 0,29.
+
+## Müzikli sahne (35 piyano denemesi, 14 Aralık)
+- `sahne.json` > `ses` > `muzik` (dosya listesi), `muzik_oran` (soba/zemin sesine göre düzey, 0.8), `muzik_ara` (parçalar arası sessiz boşluk, sn), `muzik_bas`. Shorts da `ses_kur` kullandığı için Shorts'ta da müzik çalar; yazara bunu baştan söyle.
+- Ses kaynağı satırı yazmadan önce `ses` içindeki her dosyayı tek tek işaretle; satır sayısı dosya sayısıyla tutsun (ikinci piyano parçası unutulmuştu, metin editörü RET verdi). Sonradan parça eklenirse daha önce üretilmiş Shorts'ta o parça yoktur: Shorts satırını dosya zamanına göre yaz.
+- `muzik_ara` üst sınırı parçaların sessiz giriş/kuyruğu yüzünden ~40 sn uzun ölçülür (150 → ~190 sn).
+- Tek seferlik deneyin başarı ölçütünü (ilk 48 saat ort. izlenme süresi, hangi videoyla karşılaştırılacağı) takvim notuna önceden yaz.
+- Otomatik taslak `shorts2` için "POV: <ad> on a snowy night" gibi bozuk başlık ve `shorts` ile aynı yolu ters yönde üretiyor: her taslaktan sonra iki Shorts'u elle ayarla.
