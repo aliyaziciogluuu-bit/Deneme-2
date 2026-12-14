@@ -1020,11 +1020,12 @@
   "uygun": true
  },
  "139": {
-  "yazi": "En baştaki Montana patikasında o grup ne yaptı? Şimdi derin bir nefes alalım.",
-  "duyulan": "En baştaki Montana Patikası'nda o grup ne yaptı? Şimdi derin bir nefes alalım.",
+  "yazi": "En baştaki Montana patikasında o grup ne yaptı?",
+  "duyulan": "En baştaki Montana patikasında o grup ne yaptı?",
   "hata": 0,
-  "sure": 7.42,
-  "uygun": true
+  "sure": 3.86,
+  "uygun": true,
+  "tek_basina": true
  },
  "140": {
   "yazi": "Montana'daki gruptakiler ayıyı ayı spreyiyle uzaklaştırdı, sonra yaralı arkadaşlarının kanamasını durdurdular.",
