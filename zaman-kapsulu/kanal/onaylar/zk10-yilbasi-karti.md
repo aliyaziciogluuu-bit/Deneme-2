@@ -13,3 +13,4 @@
 ## Tur 4 — teslim öncesi (14.12.2026 12:35–12:44)
 - Metin editörü ONAY (kanca 8, akış 8, Türkçe 9, paket 9). Not: son soru saça yakın.
 - Kalite kontrol tur 1 ONAY (son soru 1,75 sn) → son_soru_sn 2,0, son_soru_y 0,05, kaynak "Wikipedia (İngilizce)". Tur 2 RET: son alt-çekimdeki Beluga yakınlaşması saçı yazıya değdiriyordu → yakınlaşma kaldırıldı. Tur 3 ONAY (ses 8, görsel 9, teknik 9; aralık ≈125 px, soru 1,95 sn). **TESLİM** — Pzt 28 Ara 19:00. Video 21,7 sn.
+- (14.12.2026 12:58) Kanal sahibi archive.org ve loc.gov iznini ekledi. 'Routing mail, U.S.P.O.' (1903, kamu malı, LoC) indirildi: siyah-beyaz, şapkalı postacı, boyalı dekor. 1994 Türkiye anlatımıyla uyuşmuyor → önerilmedi, kanal sahibine soruldu.
