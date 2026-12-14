@@ -2,115 +2,192 @@
   "shorts": [
     {
       "ad": "s1-kacma-ayi",
-      "baslik": "Boz Ayıdan Kaçmak Saldırıyı Tetikler mi? #shorts",
-      "aciklama": "Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın? videosundan: bir Türk derlemesi kaçma konusunda ne yazıyor?\n\nBu anlatım bir derlemeye (Erkan ve ark. 2018) ve Amerikan Milli Park Servisi rehberine dayanır; rehber Amerika için yazılmıştır, hiçbir yöntem güvenliği garanti etmez. Güvenlik rehberi değildir. Yerel durum için bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danışılabilir. Tam video kanalımızda: \"Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın?\"\n\n#shorts #bozayı #doğa",
+      "baslik": "Ayıdan Kaçarsan Saldırabilir! 🐻 #shorts",
+      "aciklama": "Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın? videosundan: kaçmak neden saldırıya yol açabilir?\n\nBu anlatım Erkan ve ark. (2018) derlemesine ve Amerikan Milli Park Servisi bildirilerine dayanır; öneriler Amerika'da yazılmıştır ve hiçbir yöntem güvenliği garanti etmez. Boz ayı Türkiye'de korunan bir türdür; yerel durum için bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danışılabilir. Tam video kanalımızda: \"Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın?\"\n\nYanlış Tanınan Komşular: evinin çevresindeki hayvanlar hakkındaki bir yanlışı düzeltiyoruz. Komşunu tanı.\n\n#shorts #bozayı #doğa",
       "etiketler": [
         "boz ayı kaçana saldırır mı",
-        "boz ayı",
         "ayıdan kaçılır mı",
+        "ayıyla karşılaşırsan ne yapmalı",
+        "boz ayı ağaca çıkar mı",
+        "boz ayı",
         "shorts",
         "doğa"
       ],
       "ust_yazi": [
-        "AYIDAN KAÇMAK",
-        "TEHLİKELİ Mİ?"
+        "AYIDAN KAÇARSAN",
+        "SALDIRABİLİR!"
       ],
-      "kapsam": "Uzun videodaki göz göze gelince kaçmak bölümünden (Erkan ve ark. 2018; Amerikan Milli Park Servisi rehberi). Çekince korundu. Yeni bilgi yok. 12.12.2026 21:05: 'yeterli' → 'öneriyor', 'tek derleme' → derleme ve rehber.",
+      "ilgili_video": "Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın? (uzun video, salı 15 Ara 18:00); yayın çarşamba 16 Ara 18:00",
+      "kapsam": "Uzun video cümleleri 22, 24-29 (0 tabanlı): 22 aynen; 24 iddia olarak öne alındı ('Çünkü' atıldı); 25 'demek ki' kısmı atıldı; 2'den 'Üstelik ayı at kadar hızlı koşabiliyor'; 23 aynen; 26 aynen (tek kısa öneri, başlığın 'ne yapmalı' sorusunu kapatır); 28 aynen ('Amerika'daki' çekincesi korundu); 29 'Geceleri bu ayı nerede?' atıldı. Yeni bilgi yok. Risk grubu/temas/temizlik anlatımı yok. Nasihat 1 cümle, atıf yok (atıf açıklamada). İlk kare: px_yuz_a bayağı yakın plan yüz (kamera yaklaşıyor); 2. kare koşan ayı. 14.12.2026.",
       "cumleler": [
         {
-          "yazi": "Bir Türk derlemesi, boz ayıdan kaçmanın saldırıya yol açabileceğini yazıyor.",
-          "gorsel": "brown bear running meadow"
+          "yazi": "Boz ayıdan kaçmak, saldırıyı başlatabilir.",
+          "gorsel": "px_yuz_a",
+          "x": 0.5,
+          "klip": "px_yuz_a",
+          "kx": 0.55
         },
         {
-          "yazi": "Gerekçe ayının hızı: at kadar hızlı koşabiliyor.",
-          "gorsel": "brown bear running grass"
+          "yazi": "Üstelik ayı at kadar hızlı koşabiliyor.",
+          "gorsel": "nps_boz_kosu_orman",
+          "x": 0.5,
+          "klip": "nps_boz_kosu_orman",
+          "kx": 0.31
         },
         {
-          "yazi": "Ayının görmesi oldukça zayıf.",
-          "gorsel": "brown bear eye close up"
+          "yazi": "Ayı köpekler gibi kaçanı kovalıyor.",
+          "gorsel": "yn_174_suda_kosan_a",
+          "x": 0.5,
+          "klip": "yn_174_suda_kosan_a",
+          "kx": 0.36,
+          "kz": 1.2
         },
         {
-          "yazi": "Seni tanımak için ayağa kalkabiliyor.",
-          "gorsel": "brown bear standing on hind legs"
+          "yazi": "Ağaca çıkmak da çözüm değil, çünkü boz ayı da Amerika'daki kara ayı da ağaca tırmanabilir.",
+          "gorsel": "nps_kara_ayi_agac_b",
+          "x": 0.5,
+          "klip": "nps_kara_ayi_agac_b",
+          "kx": 0.69,
+          "kz": 1.4,
+          "ky": 0.0
         },
         {
-          "yazi": "Ayakta duran ayı çoğu zaman meraklı, diyor derleme.",
-          "gorsel": "brown bear standing meadow"
+          "yazi": "Kısacası insan ayıdan ne hızlı koşabilir ne hızlı tırmanabilir.",
+          "gorsel": "nps_boz_ayakta_agac",
+          "x": 0.5,
+          "klip": "nps_boz_ayakta_agac",
+          "kx": 0.56,
+          "kz": 2.0,
+          "ky": 0.35
         },
         {
-          "yazi": "Derleme alçak sesle konuşmayı öneriyor.",
-          "gorsel": "mountain trail forest"
+          "yazi": "Ayının görmesi oldukça zayıf. Seni tanımak için ayağa kalkabiliyor ve ayakta duran ayı çoğu zaman meraklı.",
+          "gorsel": "yn_164_cayirda_iri_erkek",
+          "x": 0.5,
+          "klip": "yn_164_cayirda_iri_erkek",
+          "kx": 0.58,
+          "kz": 1.3,
+          "ky": 0.55
         },
         {
-          "yazi": "Çığlık ve ani hareket, kaçınılan davranışlar arasında.",
-          "gorsel": "forest trail quiet"
+          "yazi": "Çoğu ayı insanı duyunca uzaklaşmayı tercih ediyor.",
+          "gorsel": "nps_boz_bakis_a",
+          "x": 0.5,
+          "klip": "nps_boz_bakis_a",
+          "kx": 0.57
         },
         {
-          "yazi": "Anlatım, derlemeye ve Amerikan Milli Park Servisi rehberine dayanıyor.",
-          "gorsel": "brown bear forest"
-        },
-        {
-          "yazi": "Rehber Amerika için yazılmış.",
-          "gorsel": "mountain forest trail"
-        },
-        {
-          "yazi": "Hiçbir yöntem güvenliği garanti etmiyor.",
-          "gorsel": "brown bear forest"
+          "yazi": "Ayı hareketsizse yavaşça yana çekilmek en iyisi.",
+          "gorsel": "nps_boz_yuruyus_a",
+          "x": 0.5,
+          "klip": "nps_boz_yuruyus_a",
+          "kx": 0.16
         },
         {
           "yazi": "Tam videosu kanalımızda.",
-          "gorsel": "brown bear walking forest"
+          "gorsel": "nps_boz_yakin_a",
+          "x": 0.5,
+          "klip": "nps_boz_yakin_a",
+          "kx": 0.09
         }
       ]
     },
     {
-      "ad": "s2-ayi-bitki",
-      "baslik": "Kuzeydoğu Türkiye'deki Boz Ayı Çoğunlukla Ne Yer? #shorts",
-      "aciklama": "Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın? videosundan: Kuzeydoğu Türkiye'deki boz ayının besini.\n\nKuzeydoğu Türkiye'deki boz ayının besininin yüzde seksen beşten fazlası bitkisel gıdadır (Yüksel ve Ambarlı 2024, Ambarlı 2016'ya atıfla). Tam video kanalımızda: \"Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın?\"\n\n#shorts #bozayı #doğa",
+      "ad": "s2-selale-kavga",
+      "baslik": "Ayılar Şelalede Neden Kavga Etmez? #shorts",
+      "aciklama": "Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın? videosundan: Alaska'daki Katmai Milli Parkı'nda iki iri ayı aynı balık yerini nasıl paylaşıyor?\n\nBrooks Şelalesi'nde somonlar geçerken ayılar çoğu durumda kavgadan kaçınıyor; çünkü pençeleri ve dişleri birbirine ciddi yara açabiliyor. Anlatım Amerikan Milli Park Servisi (Katmai) bildirilerine dayanır. Tam video kanalımızda: \"Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın?\"\n\nYanlış Tanınan Komşular: evinin çevresindeki hayvanlar hakkındaki bir yanlışı düzeltiyoruz. Komşunu tanı.\n\n#shorts #bozayı #katmai #doğa",
       "etiketler": [
-        "boz ayı ne yer",
-        "boz ayı beslenme",
-        "boz ayı Türkiye",
+        "boz ayı kavga",
+        "brooks şelalesi ayılar",
+        "katmai ayı somon",
+        "ayılar kavga eder mi",
+        "boz ayı",
         "shorts",
         "doğa"
       ],
       "ust_yazi": [
-        "KUZEYDOĞU'DA AYI",
-        "ÇOĞUNLUKLA BİTKİ YİYOR"
+        "AYILAR ŞELALEDE",
+        "KAVGADAN KAÇAR"
       ],
-      "kapsam": "Uzun videodaki 2. yol bölümü (Yüksel ve Ambarlı 2024; Erkan ve ark. 2018). Vikipedi'ye dayanan ağırlık cümlesi çıkarıldı (12.12.2026 21:05).",
+      "ilgili_video": "Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın? (uzun video); yayın perşembe 17 Ara 18:00",
+      "kapsam": "Uzun video cümleleri 77 (ikiye bölündü; 'Katmai'da' çekincesi korundu), 76-78 kısaltılmış, 82, 86, 87, 88, 89 (kısaltılmış). Yeni bilgi yok. 'Ama' bağlacı yalnız bir kez. Seçim: şelale kavgası (iki iri ayı yüz yüze) kaydırmayı durdurur; 'köye inen üç yol' uzun videonun 2. dakikasına bırakıldı (kısa videoda iki bilgi bloğu gerektirir). İlk kare yn_177 (suda atılan ayı, hareketli, yüz yakın). Park görüntüsü tek bölge (Katmai); sahne 'kavga' görüntüleri gerçek çekim, kan yok.",
       "cumleler": [
         {
-          "yazi": "Kuzeydoğu Türkiye'de boz ayının besininin yüzde seksen beşten fazlası bitki.",
-          "gorsel": "brown bear eating berries"
+          "yazi": "Katmai'da ayılar çoğu durumda kavgadan kaçınıyor.",
+          "ses": "Katmay'da ayılar çoğu durumda kavgadan kaçınıyor.",
+          "gorsel": "yn_177_suda_atilma",
+          "x": 0.5,
+          "klip": "yn_177_suda_atilma",
+          "kx": 0.85,
+          "kz": 1.1
         },
         {
-          "yazi": "Başta meyve ve tohum yiyor.",
-          "gorsel": "wild fruit forest"
+          "yazi": "Pençeleri ve dişleri birbirine ciddi yara açabiliyor.",
+          "gorsel": "yn_175_kavga_cene",
+          "x": 0.5,
+          "klip": "yn_175_kavga_cene",
+          "kx": 0.66,
+          "kz": 1.3,
+          "ky": 0.0
         },
         {
-          "yazi": "Sonbaharda gürgen, meşe ve kayın tohumlarıyla besleniyor.",
-          "gorsel": "oak forest autumn acorns"
+          "yazi": "Balıklar şelalenin dibinde birikiyor.",
+          "gorsel": "yn_148_somon_birikmis",
+          "x": 0.5,
+          "klip": "yn_148_somon_birikmis",
+          "kx": 0.5
         },
         {
-          "yazi": "Rehber boz ayıyı zeki, meraklı ve yiyecek bulmakta usta diye anlatıyor.",
-          "gorsel": "brown bear feeding autumn"
+          "yazi": "Gerginliğin bir kaynağı en verimli balık yeri.",
+          "gorsel": "yn_144_selale_somon_ayi",
+          "x": 0.5,
+          "klip": "yn_144_selale_somon_ayi",
+          "kx": 0.57
         },
         {
-          "yazi": "Yine de kovanlara da uğruyor.",
-          "gorsel": "beehive apiary mountain"
+          "yazi": "En baskın ayı istediği balık yerini seçiyor.",
+          "gorsel": "yn_172_iri_ayi_karsi",
+          "x": 0.5,
+          "klip": "yn_172_iri_ayi_karsi",
+          "kx": 0.5
         },
         {
-          "yazi": "Derlemeye göre ilkbaharda aç, sonbaharda enerji topluyor.",
-          "gorsel": "brown bear spring meadow"
+          "yazi": "Katmai'da küçük ayı, büyük ayı yaklaşınca kulaklarını yatırdı. Büyük ayının kulakları dik kaldı.",
+          "ses": "Katmay'da küçük ayı, büyük ayı yaklaşınca kulaklarını yatırdı. Büyük ayının kulakları dik kaldı.",
+          "gorsel": "yn_169_yuz_kulak_dik",
+          "x": 0.5,
+          "klip": "yn_169_yuz_kulak_dik",
+          "kx": 0.43
         },
         {
-          "yazi": "Şavşat çalışmasında geceleri bahçelere yaklaştığı görüldü.",
-          "gorsel": "orchard night"
+          "yazi": "Gergin ayılar ayrıca üfleyebiliyor ve çenelerini çatırdatabiliyor.",
+          "gorsel": "yn_170_bas_kutuk",
+          "x": 0.5,
+          "klip": "yn_170_bas_kutuk",
+          "kx": 0.57
+        },
+        {
+          "yazi": "Çoğu karşılaşma kavgasız bitiyor.",
+          "gorsel": "yn_194_en_iri_ayi",
+          "x": 0.5,
+          "klip": "yn_194_en_iri_ayi",
+          "kx": 0.62
+        },
+        {
+          "yazi": "Ama şiddetli kavgada ayılar çenelerini kilitleyebiliyor.",
+          "gorsel": "yn_166_kavga_baslangic",
+          "x": 0.5,
+          "klip": "yn_166_kavga_baslangic",
+          "kx": 0.66,
+          "kz": 1.3,
+          "ky": 0.0
         },
         {
           "yazi": "Tam videosu kanalımızda.",
-          "gorsel": "brown bear walking forest"
+          "gorsel": "yn_146_brooks_selalesi_genis",
+          "x": 0.5,
+          "klip": "yn_146_brooks_selalesi_genis",
+          "kx": 0.5
         }
       ]
     }
