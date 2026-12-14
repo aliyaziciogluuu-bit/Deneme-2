@@ -1,0 +1,140 @@
+{
+  "gorsel": "sahne.png",
+  "yagis": "kar",
+  "cam": {
+    "kutular": [
+      [
+        503,
+        0,
+        1294,
+        592
+      ]
+    ],
+    "esik": 0.0,
+    "temizlik": 5
+  },
+  "isiklar": [
+    {
+      "x": 1499,
+      "y": 554,
+      "sigma": 340,
+      "genlik": 0.085
+    },
+    {
+      "x": 188,
+      "y": 618,
+      "sigma": 90,
+      "genlik": 0.1
+    },
+    {
+      "x": 260,
+      "y": 202,
+      "sigma": 42,
+      "genlik": 0.1
+    },
+    {
+      "x": 213,
+      "y": 339,
+      "sigma": 39,
+      "genlik": 0.1
+    },
+    {
+      "x": 168,
+      "y": 356,
+      "sigma": 34,
+      "genlik": 0.1
+    },
+    {
+      "x": 61,
+      "y": 348,
+      "sigma": 30,
+      "genlik": 0.1
+    },
+    {
+      "x": 1643,
+      "y": 348,
+      "sigma": 31,
+      "genlik": 0.1
+    },
+    {
+      "x": 121,
+      "y": 613,
+      "sigma": 34,
+      "genlik": 0.1
+    }
+  ],
+  "dongu_sn": 96,
+  "ad": "Snowy Night Bedroom",
+  "ates": {
+    "kutu": [
+      1399,
+      476,
+      1599,
+      622
+    ],
+    "ic": [
+      1419,
+      499,
+      1579,
+      610
+    ],
+    "taban": 606,
+    "tepe": 508,
+    "olcek": 0.6,
+    "kivilcim": 14
+  },
+  "ses": {
+    "ates": [
+      "../sesler/ates_somine_yumusak.mp3",
+      "../sesler/ates_gece.mp3",
+      "ses_kaynak/ates.ogg"
+    ],
+    "ates_katman": 3,
+    "ates_duzey": 0.18,
+    "ates_tavan": 0.17,
+    "ates_govde": 3.3,
+    "ates_denge": [
+      0.9,
+      0.5
+    ],
+    "muzik": [
+      "../sesler/piyano_moonrise.mp3"
+    ],
+    "muzik_oran": 0.8,
+    "muzik_ara": [
+      45,
+      150
+    ],
+    "muzik_bas": 2.0,
+    "muzik_ust": 6000
+  },
+  "ates_klip": {
+    "dosya": "ates_klip.mp4",
+    "kaynak": "08-attic-bedroom",
+    "karisik": true,
+    "kutu": [
+      1306,
+      424,
+      1795,
+      673
+    ]
+  },
+  "shorts": {
+    "bas": 898,
+    "son": 1499,
+    "tur": 2,
+    "baslik": "Snowy Night Bedroom",
+    "alt": "Soft Piano, Snowfall & Wood Stove",
+    "ses_kazanc": 7.5
+  },
+  "shorts2": {
+    "bas": 1499,
+    "son": 898,
+    "tur": 2,
+    "baslik": "POV: falling asleep to snow and soft piano",
+    "alt": "a warm stove beside your bed",
+    "ses_kazanc": 7.5
+  },
+  "sure_etiket": "8 HOURS",
+  "sure_dakika": 480
+}

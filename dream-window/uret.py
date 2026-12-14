@@ -858,6 +858,29 @@ def ses_kur(klasor: pathlib.Path, yol: pathlib.Path, sure: float, giris: float =
             zemin[i:i + len(p), 0] += p * (sol + kay)
             zemin[i:i + len(p), 1] += p * (sag - kay)
         del iz
+
+    # müzik (yalnızca müzikli deneme sahneleri, ör. 35 piyano): parçalar çok kısık çalar, aralarında yalnızca ortam sesi duyulan
+    # rastgele uzunlukta boşluklar olur; birden fazla parça varsa aynı parça art arda gelmez.
+    if a.get("muzik"):
+        dosyalar = [a["muzik"]] if isinstance(a["muzik"], str) else a["muzik"]
+        ust = signal.butter(2, a.get("muzik_ust", 6000), "lowpass", fs=SR, output="sos")   # parlaklığı al: uzaktan, yumuşak
+        parcalar = [signal.sosfilt(ust, kayit_coz(klasor / d, 2), axis=0).astype(np.float32) for d in dosyalar]
+        taban = float(np.sqrt((zemin[::7] ** 2).mean())) + 1e-9
+        hedef_rms = a.get("muzik_oran", 0.8) * taban
+        parcalar = [p * np.float32(hedef_rms / (np.sqrt((p[::7] ** 2).mean()) + 1e-9)) for p in parcalar]
+        ara = a.get("muzik_ara", [40, 120])
+        yer, son = int(a.get("muzik_bas", 2.0) * SR), -1
+        while yer < n:
+            aday = [i for i in range(len(parcalar)) if i != son] or [0]
+            son = aday[int(rng.integers(len(aday)))]
+            m = min(len(parcalar[son]), n - yer)
+            p = parcalar[son][:m].copy()
+            gir, cik = min(int(1.0 * SR), m // 4), min(int(4.0 * SR), m // 2)
+            p[:gir] *= np.linspace(0, 1, gir, dtype=np.float32)[:, None]
+            p[m - cik:] *= np.linspace(1, 0, cik, dtype=np.float32)[:, None]
+            zemin[yer:yer + m] += p
+            yer += m + int(rng.uniform(*ara) * SR)
+        del parcalar
     hedef = a.get("hedef_lufs", HEDEF_LUFS) if hedef is None else hedef
     once = lufs(zemin)
     kazanc = np.float32(10 ** ((hedef - once) / 20))                   # her video aynı yükseklikte duyulsun

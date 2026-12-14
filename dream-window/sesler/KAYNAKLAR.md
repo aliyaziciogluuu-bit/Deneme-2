@@ -15,3 +15,4 @@ kaynak göstermek zorunlu değil (yine de açıklamada belirtmek iyi bir alışk
 
 Sahne.json'da kullanımı: "ates": ["../sesler/ates_somine_gur.mp3", "ses_kaynak/ates.ogg"], "zemin_ek": ["../sesler/yagmur_cam.mp3"].
 Bir sahnede birden fazla ateş kaydı varsa parçalar hepsinden rastgele seçilir; her sahnenin düzeni farklıdır.
+- piyano_moonrise.mp3 — "Moonrise – soft piano" by Clavier-Music, Pixabay (Pixabay Content License, atıf gerekmez). Kanal sahibi 14.12.2026'da indirdi. Yalnızca 35 piyano denemesinde kullanılır.
