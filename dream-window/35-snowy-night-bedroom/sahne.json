@@ -128,12 +128,16 @@
     "ses_kazanc": 7.5
   },
   "shorts2": {
-    "bas": 1499,
-    "son": 898,
+    "bas": 760,
+    "son": 1130,
     "tur": 2,
     "baslik": "POV: falling asleep to snow and soft piano",
-    "alt": "a warm stove beside your bed",
-    "ses_kazanc": 7.5
+    "alt": "snow falling over the pines",
+    "ses_kazanc": 7.5,
+    "yakin": 1.4,
+    "y": 430,
+    "y_son": 360,
+    "ses_tohum": 7
   },
   "sure_etiket": "8 HOURS",
   "sure_dakika": 480
