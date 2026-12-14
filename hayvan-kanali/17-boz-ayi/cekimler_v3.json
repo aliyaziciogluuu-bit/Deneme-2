@@ -1,0 +1,4174 @@
+{
+ "not": "v3 13.12.2026: 278 cümle; eski sahneler b45d704 eşlemesi + plan.json (eski numara), VII/VIII plan.yeni_numara; ub_* bölüm, uy_* yer bantları (Paleoz)",
+ "cekimler": [
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "klip": "yz_patika_a"
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "klip": "yz_patika_b"
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "klip": "px_yuz_a"
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "klip": "ur_agirlik"
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "klip": "ur_agirlik_600"
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "klip": "nps_boz_kosu_aciklik"
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "klip": "nps_boz_cayir_gelen"
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "klip": "px_yaprak_a"
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "klip": "px_yaprak_b"
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.92
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.92
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "klip": "ur_bitki_85"
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "klip": "nps_boz_gelgit_yuruyen"
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "klip": "nps_boz_orman_dolasma"
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "ub_i",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_aksam_cayir",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_dere_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_kovan_giris_c",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_kil_tuzagi",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_gelgit_kazi_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_sazlik_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_iki_mevsim",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_cayir_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_sonbahar_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_camur_kazi_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_sonbahar_yol_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_uzak_cayir_c",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_kumsal_uclu",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_uzak_cayir_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_cayir_kisa",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_gece_orman_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_kir_yolu_cit_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_meyve_bahcesi_cit",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_tahta_yol_yuksek",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_gece_orman_yildiz",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_camur_uzak_yuruyen",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_gelgit_kazi_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_camur_yuruyen_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "px_yuz_b_2",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "kt": [
+    3.61,
+    8.03
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "ub_ii",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_patika_donus",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_oturan_bakinan",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_arka_ayak",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_ayakta_ayi",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_suda_bakis",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_cimen_yuruyus",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_cayir_yuruyen_insan",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "g3_051",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_kosu_ot",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_yuruyen_tahta_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_yuruyen_dere_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_yuruyen_egrelti",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_yuruyen_dar_c",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_meyve_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_cayir_yuruyen_insan_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_anne_yavru_cayir_c",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_gelgit_yuruyus_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_orman_agac_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_iki_yuzen",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_kara_ayi_agac_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_camur_yuruyen_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "ub_iii",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "uy_10",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_cali_yakin",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_uzun_ot_c",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_camur_kazi_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_uzak_cayir_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_camur_suru_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_eski_bahce_orman_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_meyve_bahcesi_gece_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_kiyi_dag_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_orman_yuvarlanan",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_meyve_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_camur_suru_d",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_gelgit_kazi_d",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_yakin_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_camur_kazi_c",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_otlak_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_besin_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_uzun_ot_bakis",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_uzun_ot_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_camur_suru_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_gelgit_kazi_e",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_cayir_suru",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_yuruyus_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_gelgit_kazi_f",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_orman_c",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "ub_iv",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ]
+    },
+    {
+     "gorsel": "g3_116",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      0.96
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "g3_117",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "g3_118",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "g3_119",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "g3_120",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "g3_121",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_kiyi_dag_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_camur_suru_c",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "g3_125",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "g3_126",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_anne_yavru_cayir_d",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_kasinma_agac",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "g3_130",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_yol_nehir_hava",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_yol_nehir_hava_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_lamar_yuruyus",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_camur_ikili_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "g3_139",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "g3_140",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_gelgit_yakin_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "ub_v",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_piknik_masalari",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_kamp_gece",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_dag_yol_yuruyenler",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_camur_kazi_d",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_camur_ikili_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_cayir_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "px_yol_2",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "kt": [
+    2.93,
+    6.5
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_lamar_uzak",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_koklama_cayir",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_kamp_yemek_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_camur_ikili_c",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_cekingen",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_alacakaranlik_cayir",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "g3_160",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "ub_vi",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_kar_toz",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "g3_163",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_bahar",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_yatan_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_ruzgar_cimen",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "px_yatan_a_2",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "kt": [
+    3.39,
+    7.53
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_kar_dere",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_anne_yavru_kiyi_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "g3_176",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_uzun_cimen",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_cayir_otlayan_d",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_yavru_kumsal",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "g3_180",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_anne_yavru_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_anne_yavru_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_yavru_kumsal_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_lamar_yalniz",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_anne_yavru_d",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_anne_yavru_c",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_yavru_cayir",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_anne_dikkat_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "ub_vii",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_145_iki_erkek_yuruyor",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "uy_9",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_147_selale_ucu_somon",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_148_somon_birikmis",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_149_nehir_uzak_ayilar",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_150_kumsal_uzak_ayilar",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_151_pence_yakin",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_152_somon_cavlan_ayi",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_153_selale_balik_yeri",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_154_kavga_hucum",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_155_cayir_sari_ayilar",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_156_erkek_disiyi_izliyor",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_157_sisli_kumsal_aile_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_158_iri_erkek_kulube",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_159_anne_yavru_yansima",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_160_genc_sari_ayi",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_161_baskin_ayi_selale",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_162_sisli_uzaklasan",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_163_karli_vadi_uzak_ayi",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_164_cayirda_iri_erkek",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_165_cayir_otlayan",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_166_kavga_baslangic",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_167_ayakta_yavrular",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_168_anne_yavrular_sis",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_169_yuz_kulak_dik",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_170_bas_kutuk",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_171_disi_yavrular_otluk",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_172_iri_ayi_karsi",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_173_cayir_dag_ayilar",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_174_suda_kosan_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_175_kavga_cene",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_176_karanlik_su_ayi",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_177_suda_atilma",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_178_anne_yavru_sokulma",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_179_oyun_gures_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_180_genc_gures",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_181_oyun_gures_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_182_ayakta_yakin",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_183_disi_bakiyor",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_184_cimende_ayi_on_plan_bas",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_185_sisli_tepeler",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "ub_viii",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "uy_1",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_188_cavlan_gurultu",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_189_kiyida_iri_ayi",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_190_camurda_ayi",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_191_patikada_uzaklasan",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_192_seyir_platformu",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_193_bos_nehir",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_194_en_iri_ayi",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_195_cimende_ayi_omuz",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "uy_2",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_197_derede_anne_yavru",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_198_suda_kosan_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_199_sprey_bulutu",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_200_bos_cayir_orman",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_201_anne_yavrular_yakin",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_202_karda_anne_yavru_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_203_karli_dere_uzak_ayi",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_204_grup_cayir",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "uy_3",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_206_sisli_kumsal_aile_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_207_nehirde_balikci_uzak",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_208_derede_yuzen",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_209_nehir_kumsal_dag",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_210_anne_yavrular_kiyi",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_211_canta_birakma",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_212_derede_anne_yavrular",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_213_nehri_gecen",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_214_dik_yamac_kanyon",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_215_sisli_orman",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_216_kumsalda_ayilar",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_217_karanlik_kiyi",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "uy_4",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_219_ormanda_boz_ayi",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_220_genc_boz_yamac",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_221_glacier_patika_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_222_suda_kosan_c",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_223_karanlik_patika",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_224_ormanda_yuruyen",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_225_glacier_patika_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_226_glacier_karda_ayilar",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "uy_5",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_228_karsida_ayi",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_229_sprey_kilif",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_230_suda_hucum",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_231_helikopter",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_232_sakin_cayir_gol",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_233_kara_ayi",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_234_karda_iri_boz",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_235_yolu_gecip_giden",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_236_sisli_vadi",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_237_sprey_grup",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "uy_6",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_239_kumsalda_genc",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_240_pence_su",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_241_kumsal_uzak_ayi",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_242_yolda_uzak_ayi",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_243_yolda_grup_gorevli",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_244_genc_ayilar_cayir",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_245_ayakta_genc",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "uy_7",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_247_iki_ayi_yol",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_248_kutukler_arasi_ayi",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_249_helikopter_ip",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_250_teton_cayir",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_251_bos_yol_teton",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "uy_8",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_253_sisli_anne_yavrular",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_254_helikopter_sedye",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_255_yagmurlu_orman",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_256_pence_izi_agac",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "yn_257_patikada_uzaklasan_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "ub_epilog",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_spray_kacan",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_yuruyen_dar_a",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_yuruyen_dar_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_gelgit_uzak",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "g3_197",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "g3_198",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_patika_yaklasan",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "g3_204",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "g3_206",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "g3_207",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "g3_208",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_orman_yaklasan",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "g3_210",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "g3_211",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "g3_215",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.94
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_gelgit_yakin_b",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_gelgit_kazi_g",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_yilan_cimen",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "n": 1,
+   "gorsel": "gr2_uc_yol",
+   "klip": "nps_boz_gelgit_yakin_c",
+   "a": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "b": [
+    0.5,
+    0.5,
+    1.0
+   ]
+  }
+ ]
+}

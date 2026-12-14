@@ -1,0 +1,1547 @@
+{
+  "baslik": "Karşılaşırsan Kaçmalı mısın? | Boz Ayı",
+  "not": "17. video, YENİ BİÇİM (kanal sahibi, 12.12.2026: FAUNABLINK kalıbı, görüntülerin çoğu gerçek hareketli çekim). Çalışma başlığı 12.12.2026 ek talimatlarla 'Köyüne Bir Boz Ayı İnerse Ne Olur?' → 'Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın?' → 'Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın?' (son). Her cümlede 'goruntu' alanı: İngilizce stok arama ifadesi ya da 'grafik: …'. Yapı: 0:00 iddia, ilk 3 cümlede soru, ≈0:20 ölçek kartı (kg), ≈0:30 harita kartı (üç yol), 1. yol kovan, ana cevap ≈2:30 ('kaçmak saldırıya yol açabilir' tek derleme), abone çağrısı tek kez ≈4:00 (ilk 60 sn dışında), sonda tam cevap. 12.12.2026 21:05 DÜZELTME TURU (arşivci bulgularına göre): zil çıkarıldı, 'yeterli sayılıyor' → 'öneriliyor', 'tek derleme' → derleme + Amerikan Milli Park Servisi rehberi (Amerika için yazıldığı ve garanti vermediği söylendi), saldırı anı bloğu eklendi (rehber çerçevesi), ağaç bölümü rehbere göre, Vikipedi'ye dayanan sayılar çıkarıldı, 'yırtıcı' → 'yabani hayvan'. Mısır için Türkiye'ye özgü kaynak yok (metin söylüyor).",
+  "aciklama": "Eylül 2024'te Montana'daki Glacier Milli Parkı'nda bir yürüyüşçü patikada bir boz ayıyı çok yakından şaşırttı ve ayı onu ısırdı. Böyle bir anda kaçmalı mısın, ağaca mı çıkmalısın, yere mi yatmalısın? Bu videoda boz ayının Türkiye'de köye indiği üç yolu, Alaska'daki şelalede ayıların kendi aralarındaki kavgasını ve Amerikan parklarından sekiz gerçek karşılaşmayı anlatıyoruz. Sonunda da Montana patikasındaki grubun ne yaptığına bakıyoruz.\n\nYanlış Tanınan Komşular: evinin çevresindeki hayvanlar hakkındaki bir yanlışı düzeltiyoruz. Komşunu tanı.\n\nBu videoda boz ayı (Ursus arctos): kaçana saldırır mı, kovana neden gelir, ne yer, kış uykusunda uyanır mı, Türkiye'de nerede yaşar, neden kavga eder.\n\nNOTLAR\nGerçek karşılaşmalar Amerikan Milli Park Servisi bildirilerinden alındı; görüntüler olayların kendisi değildir. \"Düşün\" ile başlayan sahne canlandırmadır.\nÖneriler Amerikan park rehberlerine ve Erkan ve ark. (2018) derlemesine dayanır; Türkiye'de sınandığına dair bir kaynak bulamadık. Hiçbir yöntem güvenliği garanti etmez; yerel durum için bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danışılabilir. Boz ayı Türkiye'de 4915 sayılı Kara Avcılığı Kanunu ile korunur.\nPark filmi katkıları: Brooks Camp Bear School 101 (Sarah Gulick, Mark Emery, Ed Camilleri, Jon Lam, Costel Necula), Lake Clark Coastline (Silver Fir Media), Grand Teton Short-Haul (Naaman Horn, Mik Shain). Diğer çekimler Pexels lisanslıdır. Harita verisi: Natural Earth, us-atlas.\nŞavşat tasma verisi: Yüksel ve Ambarlı (2024). Kıl örneklemesi: Ambarlı ve ark. (2018).",
+  "yorum_sorusu": "Senin oralarda ayıya ne derler?",
+  "kaynaklar": [
+    "Erkan, C., Gösterit, A. ve Aygün, T. (2018). An Important Safety and Productivity Problem for Beekeepers: Bears. Journal of Animal Science and Products 1(1): 45–51. dergipark.org.tr/en/download/article-file/897043",
+    "Yüksel, N. A. ve Ambarlı, H. (2024). Artvin Şavşat'ta bozayı habitat uygunluğunun MaxEnt yöntemi ile belirlenmesi ve yönetimi için öneriler. Düzce Üniversitesi Ormancılık Dergisi 20(1): 413–427. doi:10.58816/duzceod.1418360",
+    "Ambarlı, H., Mengüllüoğlu, D., Fickel, J. ve Förster, D. W. (2018). Population genetics of the main population of brown bears in southwest Asia. PeerJ 6: e5660. doi:10.7717/peerj.5660",
+    "Vikipedi (İngilizce): Brown bear. en.wikipedia.org/wiki/Brown_bear",
+    "NPS – nps.gov/subjects/bears/safety.htm",
+    "NPS – nps.gov/articles/bearattacks.htm",
+    "NPS – nps.gov/articles/hiking-in-bear-country.htm",
+    "NPS – nps.gov/articles/viewingbears.htm",
+    "NPS – nps.gov/articles/bearsafetyfood.htm",
+    "NPS – nps.gov/subjects/bears/brown-bears.htm",
+    "Glacier – nps.gov/glac/learn/news/section-of-highline-trail-remains-closed-after-bear-encounter.htm",
+    "Katmai – nps.gov/katm/learn/photosmultimedia/brown-bear-frequently-asked-questions.htm",
+    "Katmai – nps.gov/katm/blogs/july-in-review-32-chunk-as-most-dominant-bear.htm",
+    "Katmai – nps.gov/katm/planyourvisit/upload/bear-viewing-at-brooks-camp.pdf",
+    "Katmai – nps.gov/katm/learn/photosmultimedia/upload/BearsNoLongerSeen2022-Final-2.pdf",
+    "Katmai – nps.gov/katm/blogs/subadult-summer.htm",
+    "Katmai – nps.gov/katm/bear-32-chunk.htm",
+    "Katmai – nps.gov/katm/blogs/one-fish-two-fish.htm",
+    "Katmai – nps.gov/katm/planyourvisit/bear-encounters-in-katmai.htm",
+    "Katmai – nps.gov/katm/planyourvisit/2021-bear-behavior-alert.htm",
+    "NPS – nps.gov/subjects/bears/sounds.htm",
+    "Katmai – nps.gov/katm/blogs/brooks-falls-photography-know-before-you-go.htm",
+    "Katmai – nps.gov/katm/blogs/brooks-camp-week-one.htm",
+    "Katmai – nps.gov/katm/blogs/the-last-bear-killed-at-brooks-camp.htm",
+    "Katmai – nps.gov/katm/learn/news/no-injuries-in-two-minor-bear-incidents.htm",
+    "Glacier – nps.gov/glac/learn/news/media20-15.htm",
+    "Yellowstone – nps.gov/yell/learn/news/062420.htm",
+    "Yellowstone – nps.gov/yell/learn/news/210528.htm",
+    "Yellowstone – nps.gov/yell/learn/news/250916.htm",
+    "Grand Teton – nps.gov/grte/learn/news/visitor-injured-in-incident-with-bear.htm",
+    "Yellowstone – nps.gov/yell/learn/news/26008.htm"
+  ],
+  "etiketler": [
+    "boz ayı kaçana saldırır mı",
+    "bir boz ayıyla karşılaşırsan kaçmalı mısın",
+    "boz ayı",
+    "boz ayı Türkiye",
+    "boz ayı arı kovanı",
+    "boz ayı ne yer",
+    "boz ayı kış uykusu",
+    "Ursus arctos",
+    "boz ayıyla karşılaşırsan ne yapmalı",
+    "ayı köye neden iniyor",
+    "doğa belgeseli",
+    "Yanlış Tanınan Komşular",
+    "Avludaki Komşular"
+  ],
+  "kapak": {
+    "gorsel": "kapak_boz_ayi",
+    "buyuk": [
+      "KAÇMALI MISIN?"
+    ],
+    "kucuk": "At kadar hızlı",
+    "konum": "sol",
+    "genislik": 900,
+    "y": 118,
+    "golge": false,
+    "gorsel_notu": "Gerçek stok fotoğraf/kare (Pexels ya da Commons): boz ayı yakın plan, yüz ve göz net, ağız kapalı; kan, diş gösterme, temas yok. Yazı hayvanın yüzüne değmez. Kapak vaadi videoda 0:00–0:20 arasında geçer.",
+    "hazir": "kapak.jpg = kapak_P3.jpg (kapak_paleoz.py, 12.12.2026); video.py kapak yazmaz",
+    "K2": "kapak_K2.jpg – 13.12.2026 21:12 kangal verisine göre (yeni kapak TO ≈3 kat): büyük soru + kırmızı bantta alt soru. 'KAÇARSAN / NE OLUR?' + 'Ağaca çıkmak kurtarır mı?'. Görsel F ile aynı (adaylar/kapak_boz_F1.jpg). Cevap vermez; videoda iki sorunun da cevabı var (NPS: kaçma, ağaca çıkma).",
+    "test": "YouTube Test ve karşılaştır: P3 – F – K2 (3 seçenek; K2 13.12.2026 21:12 eklendi)"
+  },
+  "ambiyans": {
+    "dosya": "../sesler/boz_muzik_km.ogg",
+    "seviye": 0.14,
+    "kaynak": "Müzik: Kevin MacLeod, \"Deep Haze\" ve \"Despair and Triumph\" (incompetech.com), CC BY 4.0",
+    "not": "13.12.2026: Paleoz birebir (Titanoboa videosundaki iki parça); kanal sahibi incompetech.com iznini verdi"
+  },
+  "baslik_secenekleri": [
+    "Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın?",
+    "Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın? (Köye Üç Yoldan İniyor)",
+    "Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın? (Ayı At Kadar Hızlı)",
+    "Boz Ayı Kaçana Saldırır mı? (Kovan, Bahçe, Yayla)"
+  ],
+  "baslik_notu": "Öneri; son karar paketleme uzmanında. 12.12.2026 bilgi kontrolü turu 1: başlık patron kararıyla 'Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın?' (arama sorgusu); 'en büyük yırtıcı / yabani hayvan' ifadeleri kalktı (kaynak 'en büyük yabani karasal memeli' diyor). Parantez kararı paketlemede: 2. seçenekte parantez kapak alt yazısı 'At kadar hızlı' ile aynı olduğundan metin_kontrol uyarır, o seçenek seçilirse alt yazı değişmeli. | 12.12.2026 22:45: Paleoz başlık kalıbı 'Kanca | Hayvan adı' (17 başlığın 14'ü) uygulandı; eski başlık seçeneklerde.",
+  "bitis_ekrani_notu": "Bitiş ekranı: sıradaki video. Son 10–15 saniyede ('Sıradaki komşu: …' + 'Komşunu tanı.') ekranda YouTube bitiş ekranı için boş alan kalır.",
+  "yayin": {
+    "uzun": "15 Aralık 2026 Salı 18:00",
+    "shorts": {}
+  },
+  "grafik_isaretleri": [
+    {
+      "cumle": 4,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. ölçek kartı, ayı ve insan siluetleri yan yana, altın rakam 150–250 kg (insan için rakam yok)",
+      "kaynak": "E: mean weight among male individuals varies between 150-250 kg"
+    },
+    {
+      "cumle": 5,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. aynı kart, altın rakam 600 kg",
+      "kaynak": "NPS (kaynak_eslesme.md)"
+    },
+    {
+      "cumle": 10,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. harita kartı, koyu lacivert zemin, üç ok: KOVAN, BAHÇE VE TARLA, YAYLA SOFRASI",
+      "kaynak": "G"
+    },
+    {
+      "cumle": 11,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. aynı kart, üç ok sırayla yanar",
+      "kaynak": "G"
+    },
+    {
+      "cumle": 12,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. yüz noktadan seksen beşi altın",
+      "kaynak": "NPS (kaynak_eslesme.md)"
+    },
+    {
+      "cumle": 22,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. iki mevsim kartı, ilkbahar ve sonbahar",
+      "kaynak": "E: ilkbaharda kış uykularının ardından ... sonbaharda kış uykusu öncesi"
+    },
+    {
+      "cumle": 52,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. kaynak kartı, tek alıntı",
+      "kaynak": "E: running away could result in a bear attack"
+    },
+    {
+      "cumle": 55,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. kaynak kartı: derleme, iki bin on sekiz",
+      "kaynak": "E: (NPS, 2018)"
+    },
+    {
+      "cumle": 67,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. kaynak kartı: derleme ve rehber",
+      "kaynak": "NPS/rehber ya da E/A (kaynak_eslesme.md satırına bak)"
+    },
+    {
+      "cumle": 68,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. harita kartı, Amerika ve Türkiye işaretli",
+      "kaynak": "NPS/rehber ya da E/A (kaynak_eslesme.md satırına bak)"
+    },
+    {
+      "cumle": 70,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. büyük kart: GARANTİ YOK",
+      "kaynak": "NPS/rehber ya da E/A (kaynak_eslesme.md satırına bak)"
+    },
+    {
+      "cumle": 81,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. tarih damgası, 2021–2023",
+      "kaynak": "Y: 2021-2023 yılları arasında elde edilen rastgele konum verileri"
+    },
+    {
+      "cumle": 84,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. gündüz-gece iki kart, orman ve bahçe",
+      "kaynak": "C"
+    },
+    {
+      "cumle": 115,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. iki çubuk, dişi ve erkek",
+      "kaynak": "E: female individuals are 8-10 % smaller when compared to males"
+    },
+    {
+      "cumle": 117,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. büyük rakam aralığı, 3400–4000",
+      "kaynak": "E: estimated to be around 3400-4000"
+    },
+    {
+      "cumle": 118,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. Türkiye haritası, Karadeniz ve Doğu Anadolu yanıyor",
+      "kaynak": "Y: Karadeniz ve Doğu Anadolu Bölgeleri ile kısmen Kuzeybatı Anadolu ve Akdeniz bölgelerimizde yayılış göstermektedir"
+    },
+    {
+      "cumle": 119,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. aynı harita, Kuzeybatı Anadolu ve Akdeniz açık altın",
+      "kaynak": "Y: kısmen Kuzeybatı Anadolu ve Akdeniz bölgelerimizde"
+    },
+    {
+      "cumle": 120,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. aynı kart, soru işareti",
+      "kaynak": "E: albeit the lack of current data"
+    },
+    {
+      "cumle": 121,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. aralığın yanında iki bin çizgisi",
+      "kaynak": "NPS/rehber ya da E/A (kaynak_eslesme.md satırına bak)"
+    },
+    {
+      "cumle": 122,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. soru işareti kartı",
+      "kaynak": "C"
+    },
+    {
+      "cumle": 125,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. büyük rakam, 48",
+      "kaynak": "A: we were able to detect at least 48 bears in the Artvin and Bayburt provinces"
+    },
+    {
+      "cumle": 126,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. yüz kilometrekare karesi, yirmi nokta",
+      "kaynak": "NPS (kaynak_eslesme.md)"
+    },
+    {
+      "cumle": 127,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. harita, Artvin işaretli",
+      "kaynak": "A: one of the highest bear densities in the world"
+    },
+    {
+      "cumle": 128,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. soru işareti kartı",
+      "kaynak": "A: thorough assessment regarding its future viability is not yet possible"
+    },
+    {
+      "cumle": 131,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. vadiler arası oklar",
+      "kaynak": "NPS (kaynak_eslesme.md)"
+    },
+    {
+      "cumle": 140,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. Türkiye haritası, Orta Anadolu işaretli",
+      "kaynak": "E: their numbers increased in Central Anatolian, Mediterranean and Aegean Regions"
+    },
+    {
+      "cumle": 141,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. aynı harita, kıyı bölgeleri yanıyor",
+      "kaynak": "E: Mediterranean and Aegean Regions"
+    },
+    {
+      "cumle": 151,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. harita kartı, Amerika işaretli",
+      "kaynak": "NPS/rehber ya da E/A (kaynak_eslesme.md satırına bak)"
+    },
+    {
+      "cumle": 161,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. üç ok kartı, üç yol birleşiyor",
+      "kaynak": "C"
+    },
+    {
+      "cumle": 164,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. takvim çubuğu, aralık–nisan",
+      "kaynak": "E: this period usually begins in December and lasts until the end of April"
+    },
+    {
+      "cumle": 177,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. altı aylık gecikme çubuğu",
+      "kaynak": "NPS/rehber ya da E/A (kaynak_eslesme.md satırına bak)"
+    },
+    {
+      "cumle": 181,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. gram kartı, yarım poundtan az (≈ 227 g altı)",
+      "kaynak": "NPS/rehber ya da E/A (kaynak_eslesme.md satırına bak)"
+    },
+    {
+      "cumle": 198,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. kaynak kartı, alıntı",
+      "kaynak": "NPS (kaynak_eslesme.md)"
+    },
+    {
+      "cumle": 199,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. büyük kart: KAÇMAK?",
+      "kaynak": "E: running away could result in a bear attack"
+    },
+    {
+      "cumle": 205,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. kaynak kartı: BOZ AYI, iki kural",
+      "kaynak": "NPS (kaynak_eslesme.md)"
+    },
+    {
+      "cumle": 206,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. aynı kart, ikinci kural",
+      "kaynak": "NPS (kaynak_eslesme.md)"
+    },
+    {
+      "cumle": 207,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. aynı kart, üçüncü kural",
+      "kaynak": "NPS (kaynak_eslesme.md)"
+    },
+    {
+      "cumle": 208,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. aynı kart, KARA AYI",
+      "kaynak": "NPS (kaynak_eslesme.md)"
+    },
+    {
+      "cumle": 210,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. kaynak kartı",
+      "kaynak": "NPS (kaynak_eslesme.md)"
+    },
+    {
+      "cumle": 211,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. kaynak kartı",
+      "kaynak": "NPS (kaynak_eslesme.md)"
+    },
+    {
+      "cumle": 213,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. üç ok kartı, her okun yanında yiyecek simgesi",
+      "kaynak": "C"
+    },
+    {
+      "cumle": 215,
+      "tur": "GRAFİK KARTI",
+      "metin": "Koyu lacivert zemin, büyük altın rakam, sade çizim. üç ok kartı, ortada yiyecek simgesi",
+      "kaynak": "C"
+    }
+  ],
+  "sahneler": [
+    {
+      "ad": "Giriş",
+      "cumleler": [
+        {
+          "yazi": "Bu bir boz ayı. Türkiye'de ondan büyük yabani kara memelisi yok.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Burada erkekler ortalama yüz elli ile iki yüz elli kilo geliyor.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Bu topraklarda altı yüz kiloya varan erkekler anlatılıyor. Üstelik at kadar hızlı koşabiliyor.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Eylül iki bin yirmi dörtte Montana'daki Glacier Milli Parkı'nda yürüyüşçü grubundaki bir adam, patikada böyle bir ayıyı çok yakından şaşırttı. Ayı onu dizinin altından ısırdı.",
+          "kaynak": [
+            0,
+            1
+          ],
+          "ses": "Eylül iki bin yirmi dörtte Montana'daki Gleysır Milli Parkı'nda yürüyüşçü grubundaki bir adam, patikada böyle bir ayıyı çok yakından şaşırttı. Ayı onu dizinin altından ısırdı."
+        },
+        {
+          "yazi": "O anda çoğumuzun aklından aynı soru geçer: Kaçmalı mısın?",
+          "kaynak": [
+            2
+          ]
+        },
+        {
+          "yazi": "Bu ayı yalnız Amerika'da yaşamıyor.",
+          "kaynak": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "yazi": "Karadeniz'den Doğu Anadolu'ya, belki senin köyünün kıyısında da dolaşıyor.",
+          "kaynak": [
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "yazi": "Bugün korku hikâyelerini bir kenara bırakıp park kayıtlarına ve araştırmalara kulak vereceğiz.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Ayının köye inen üç yolunu, yani kovanı, bahçeyi ve yayla sofrasını izleyeceğiz; bakalım her biri nerede insanla kesişiyor.",
+          "kaynak": [
+            9,
+            10
+          ]
+        },
+        {
+          "yazi": "Oysa Kuzeydoğu Türkiye'de ayının besininin yüzde seksen beşten fazlası bitki. Peki bitki yiyen bu dev kovana neden yürüyor?",
+          "kaynak": [
+            11,
+            12
+          ]
+        },
+        {
+          "yazi": "Sonunda da Montana'daki o grubun ne yaptığını göreceğiz.",
+          "kaynak": [
+            13
+          ]
+        }
+      ],
+      "ad_eski": "Kanca",
+      "ad_soru": "Giriş"
+    },
+    {
+      "ad": "I. Bal Kokusu",
+      "cumleler": [
+        {
+          "yazi": "İlk yolumuz bir dağ köyündeki arılıktan geçiyor. Arıcı kovanlarının başında, akşam inmiş ve her yer sessiz.",
+          "kaynak": [
+            14,
+            15
+          ]
+        },
+        {
+          "yazi": "Kovanlarda petek ve bal var, peki ayı kovandan gerçekte ne istiyor?",
+          "kaynak": [
+            16,
+            17
+          ]
+        },
+        {
+          "yazi": "Ayı balı çok seviyor. Kovandaki larvaları da yiyebiliyor.",
+          "kaynak": [
+            18,
+            19
+          ]
+        },
+        {
+          "yazi": "Ayı kovana rastgele mi geliyor? Baskınlar iki mevsimde yoğunlaşıyor.",
+          "kaynak": [
+            20,
+            21
+          ]
+        },
+        {
+          "yazi": "İlkbaharda ayı kış uykusundan aç çıkıyor, sonbaharda kış için enerji depoluyor.",
+          "kaynak": [
+            22,
+            23
+          ]
+        },
+        {
+          "yazi": "Yani kovan ayı için bir enerji deposu. Gezgin arıcılar da çiçeklenmeyi izleyip kovanlarını taşıyor.",
+          "kaynak": [
+            24,
+            25
+          ]
+        },
+        {
+          "yazi": "Ayıların yaşam alanı da daralıyor. Arıcı kovanını nereye kuracak?",
+          "kaynak": [
+            26,
+            27
+          ]
+        },
+        {
+          "yazi": "Arıcılar kovanlarını çoğu zaman kırsala kurmak zorunda. Kovan böylece ayının yoluna mı çıkıyor?",
+          "kaynak": [
+            28,
+            29
+          ]
+        },
+        {
+          "yazi": "Bazı ayılar geceleri beslenmeyi tercih ediyor. Bazı arıcılar elektrikli çit de kuruyor.",
+          "kaynak": [
+            30,
+            31
+          ]
+        },
+        {
+          "yazi": "Peki o kovanın başında ayıyla göz göze gelirsen?",
+          "kaynak": [
+            38
+          ]
+        }
+      ],
+      "ad_eski": "1. YOL – KOVAN",
+      "ad_soru": "I. Kovan"
+    },
+    {
+      "ad": "II. Kaçış Refleksi",
+      "cumleler": [
+        {
+          "yazi": "Düşün: akşam patikasında yürüyorsun ve ileride koyu bir gölge kıpırdıyor. Gölge dönüyor, ayı seni fark ediyor.",
+          "kaynak": [
+            39,
+            40
+          ]
+        },
+        {
+          "yazi": "Ayının görmesi oldukça zayıf. Seni tanımak için ayağa kalkabiliyor ve ayakta duran ayı çoğu zaman meraklı.",
+          "kaynak": [
+            41,
+            42,
+            43
+          ]
+        },
+        {
+          "yazi": "Ayı seni tanıyınca ne yapıyor? Çoğu ayı insanı duyunca uzaklaşmayı tercih ediyor.",
+          "kaynak": [
+            44,
+            45
+          ]
+        },
+        {
+          "yazi": "O zaman kaçmak neden sorun olsun? Çünkü kaçmak, saldırıyı başlatabilir.",
+          "kaynak": [
+            46,
+            47
+          ]
+        },
+        {
+          "yazi": "Ayı köpekler gibi kaçanı kovalıyor, demek ki ilk içgüdün tehlikeli olabilir. Kaçmak olmazsa elinde ne var?",
+          "kaynak": [
+            48,
+            49
+          ]
+        },
+        {
+          "yazi": "Ayı hareketsizse yavaşça yana çekilmek en iyisi. Yürürken ses çıkarırsan ayı seni önceden fark ediyor.",
+          "kaynak": [
+            50,
+            51
+          ]
+        },
+        {
+          "yazi": "Ayı bazen yaklaşıp son anda dönüyor, buna blöf saldırısı deniyor. Peki ağaca çıkarsan kurtulur musun?",
+          "kaynak": [
+            56,
+            57
+          ]
+        },
+        {
+          "yazi": "Ağaca çıkmak da çözüm değil, çünkü boz ayı da Amerika'daki kara ayı da ağaca tırmanabilir.",
+          "kaynak": [
+            58,
+            59
+          ]
+        },
+        {
+          "yazi": "Kısacası insan ayıdan ne hızlı koşabilir ne hızlı tırmanabilir. Geceleri bu ayı nerede?",
+          "kaynak": [
+            60
+          ]
+        }
+      ],
+      "ad_eski": "Göz göze gelince kaçmak ne yapar?",
+      "ad_soru": "II. Göz göze gelince kaçmak ne yapar?"
+    },
+    {
+      "ad": "III. Gece Hasadı",
+      "cumleler": [
+        {
+          "yazi": "Çünkü cevap gece yarısı, köyün kıyısındaki bir meyve bahçesinde saklı.",
+          "kaynak": [
+            61
+          ]
+        },
+        {
+          "yazi": "Şavşat'ta araştırmacılar tasmalı ayıların izini gece gündüz sürdü.",
+          "kaynak": [
+            62
+          ]
+        },
+        {
+          "yazi": "Sonuç şaşırtıcı: ayı gündüz orman örtüsüne saklanıyor, geceleri meyve ve sebze bahçelerine yaklaşıyor.",
+          "kaynak": [
+            63,
+            64
+          ]
+        },
+        {
+          "yazi": "Nedeni büyük ihtimalle beslenme. Meyve bahçeleri ve meralar, ayının en çok bulunduğu yerler arasında.",
+          "kaynak": [
+            65,
+            66
+          ]
+        },
+        {
+          "yazi": "Ayının bu tercihi insan-ayı çatışmasına yol açabilir. Bu tercih, ayının mevsimlik yerleşimlere ve köylere itilmesiyle açıklanabilir.",
+          "kaynak": [
+            67,
+            68
+          ]
+        },
+        {
+          "yazi": "Çiftçiler tarlalarını nöbetle, dikenli telle ve gürültüyle korumaya çalışıyor.",
+          "kaynak": [
+            69
+          ]
+        },
+        {
+          "yazi": "Şavşat'ta ayı için en uygun yükseklik bin ile iki bin metre. Asıl evi hâlâ ibreli ve yapraklı ormanlar.",
+          "kaynak": [
+            70,
+            71
+          ]
+        },
+        {
+          "yazi": "Ayı bahçede ne arıyor? Kuzeydoğu Türkiye'de ayının besini başta meyve ve tohum.",
+          "kaynak": [
+            72,
+            73
+          ]
+        },
+        {
+          "yazi": "Sonbaharda gürgen, meşe ve kayın tohumlarıyla besleniyor. Boz ayı kamburlu omuzu, çukur yüzü ve uzun pençeleriyle tanınıyor.",
+          "kaynak": [
+            74,
+            75
+          ]
+        },
+        {
+          "yazi": "Boz ayı karışık beslenen bir hayvan. Baharda çayırlarda ot ve kök kazıyabiliyor, böcek ve leşle de besleniyor.",
+          "kaynak": [
+            76,
+            77,
+            78
+          ]
+        },
+        {
+          "yazi": "Boz ayı zeki ve yiyecek bulmakta usta. Peki mısır tarlası ne olacak?",
+          "kaynak": [
+            79,
+            80
+          ]
+        },
+        {
+          "yazi": "Boz ayılar ekili mısırı da yiyebiliyor. Buğday ve karpuz da aynı listede.",
+          "kaynak": [
+            81,
+            82
+          ]
+        },
+        {
+          "yazi": "Türkiye'deki ayılar, somonu bol bazı akrabalarından küçük.",
+          "kaynak": [
+            83,
+            84
+          ]
+        },
+        {
+          "yazi": "Bir nedeni, somon ve et bulmanın zor olması sayılıyor. Peki ülkede kaç ayı var?",
+          "kaynak": [
+            85,
+            86
+          ]
+        }
+      ],
+      "ad_eski": "2. YOL – BAHÇE VE TARLA",
+      "ad_soru": "III. Bahçe ve tarla"
+    },
+    {
+      "ad": "IV. Sayım",
+      "cumleler": [
+        {
+          "yazi": "Tahminler üç bin dört yüz ile dört bin arasında. Ayı en çok Karadeniz ve Doğu Anadolu bölgelerinde yaşıyor.",
+          "kaynak": [
+            87,
+            88
+          ]
+        },
+        {
+          "yazi": "Kuzeybatı Anadolu'da ve Akdeniz'de de kısmen görülüyor.",
+          "kaynak": [
+            89,
+            90
+          ]
+        },
+        {
+          "yazi": "Kuzeydoğu'daki ana nüfusun iki binden fazla olduğu tahmin ediliyor, yani ülkedekilerin kabaca yarısı.",
+          "kaynak": [
+            91,
+            92
+          ],
+          "yeni_ifade": true
+        },
+        {
+          "yazi": "Ana nüfusun yuvası Büyük Kaçkar Dağları. Güneybatı Asya'nın en büyük bozulmamış ayı nüfusu orada yaşıyor.",
+          "kaynak": [
+            93,
+            94
+          ]
+        },
+        {
+          "yazi": "Artvin'de bir vadideki örneklemeden yüz kilometrekareye yirmi ayı, yani beş kilometrekareye bir ayı düşebileceği çıkıyor.",
+          "kaynak": [
+            95
+          ],
+          "yeni_ifade": true
+        },
+        {
+          "yazi": "Artvin'de ayı yoğunluğu dünyanın en yüksekleri arasında olabilir, bu nüfus da gelecekte genetik yedek olabilir.",
+          "kaynak": [
+            96,
+            97
+          ]
+        },
+        {
+          "yazi": "Araştırmacılar, ayıların kaşındığı ağaçlardaki kılları inceledi.",
+          "kaynak": [
+            98
+          ]
+        },
+        {
+          "yazi": "Genetik sonuçlar ayıların yaşam alanı parçaları arasında gezdiğini gösterdi. Yol ve baraj yapımı bu geçitleri tehdit ediyor.",
+          "kaynak": [
+            99,
+            100
+          ]
+        },
+        {
+          "yazi": "Hidroelektrik santralleri de yaşam alanını bölebilir. Zarar veren ayı, insandan da zarar görüyor.",
+          "kaynak": [
+            101,
+            102
+          ]
+        },
+        {
+          "yazi": "Koruma çalışmaları bir şeyi değiştirdi: Orta Anadolu'da, Akdeniz'de ve Ege'de ayı sayısının arttığı gözlendi.",
+          "kaynak": [
+            103,
+            104,
+            105
+          ]
+        },
+        {
+          "yazi": "Kısacası ayı sana düşündüğünden yakın olabilir. Peki onu sana kim yaklaştırıyor?",
+          "kaynak": [
+            106
+          ]
+        }
+      ],
+      "ad_eski": "Türkiye'de kaç ayı var?",
+      "ad_soru": "IV. Türkiye'de kaç ayı var?"
+    },
+    {
+      "ad": "V. Sofra Artığı",
+      "cumleler": [
+        {
+          "yazi": "Cevap bir yaylada gizli: akşam olmuş, ocakta yemek kaynıyor, sofra toplanınca çimenlerde artıklar kalmış.",
+          "kaynak": [
+            107,
+            108
+          ]
+        },
+        {
+          "yazi": "Yemek kokuları ayının arılık çevresinde görülmesini artırıyor. Yayla turizmi arttı, bu da ayının yaklaşmasının nedenlerinden biri olabilir.",
+          "kaynak": [
+            109,
+            110
+          ]
+        },
+        {
+          "yazi": "Tarım alanlarının genişlemesi de ayıyı insana yaklaştıran nedenlerden biri.",
+          "kaynak": [
+            111,
+            112
+          ]
+        },
+        {
+          "yazi": "İnsan yemeği ayıyı doğal besinden uzaklaştırabiliyor. Ayılar insanı yemekle eşleştirip doğal korkusunu yitirebiliyor.",
+          "kaynak": [
+            113,
+            114
+          ]
+        },
+        {
+          "yazi": "Ayılar çabuk öğreniyor ve yemek bulduğu yere geri dönüyor. Koku duyusu da mükemmel.",
+          "kaynak": [
+            115,
+            116
+          ]
+        },
+        {
+          "yazi": "Kokusu olan her şeyi yiyecek sayabiliyor, demek ki ayıyı insana yaklaştıran çoğu zaman sofra.",
+          "kaynak": [
+            117,
+            118
+          ]
+        },
+        {
+          "yazi": "Oysa ayı aslında çekingen bir hayvan. Çekingen ayı o zaman neden köye iniyor?",
+          "kaynak": [
+            119,
+            120
+          ]
+        },
+        {
+          "yazi": "Kısacası cevap üçlü: açlık, koku ve daralan yaşam alanı.",
+          "kaynak": [
+            121
+          ]
+        }
+      ],
+      "ad_eski": "3. YOL – YAYLA SOFRASI",
+      "ad_soru": "V. Yayla sofrası"
+    },
+    {
+      "ad": "VI. Uzun Uyku",
+      "cumleler": [
+        {
+          "yazi": "Peki köye inen ayı kışın nereye kayboluyor? Karlı yamaçta bir kaya yarığı var, içeride bir ayı nefes alıyor.",
+          "kaynak": [
+            122,
+            123
+          ]
+        },
+        {
+          "yazi": "Kış uykusu genellikle aralıkta başlıyor ve nisan sonuna kadar sürebiliyor.",
+          "kaynak": [
+            124,
+            125
+          ]
+        },
+        {
+          "yazi": "Bu tam bir uyku değil. Ayı vücuttaki yağı yakarak yaşıyor ve bazen kışın ortasında uyanabiliyor.",
+          "kaynak": [
+            126,
+            127,
+            128
+          ]
+        },
+        {
+          "yazi": "Yavru ne zaman doğuyor? Dişi ayı yavruyu kış uykusunun ortasında doğuruyor.",
+          "kaynak": [
+            129,
+            130
+          ]
+        },
+        {
+          "yazi": "Döllenmiş yumurta uzun süre rahme tutunmuyor. Anne yeterince kilo almadıysa embriyo tutunmayabilir.",
+          "kaynak": [
+            131,
+            132
+          ]
+        },
+        {
+          "yazi": "Sonbahardaki yemek bir sonraki yavrunun kaderini belirleyebiliyor. Yavru minicik ve tüysüz doğuyor.",
+          "kaynak": [
+            133,
+            134
+          ]
+        },
+        {
+          "yazi": "Kimi zaman birkaç yüz gramdan bile hafif. Dişi genellikle bir ya da iki yavru doğuruyor.",
+          "kaynak": [
+            135,
+            136
+          ]
+        },
+        {
+          "yazi": "Yavrular baharda yuvadan anneyle çıkıyor. Dişi, yavrusunu yaklaşık iki yıl yanında tutuyor.",
+          "kaynak": [
+            137,
+            138
+          ]
+        },
+        {
+          "yazi": "Erkek ayı yavrulara tehdit olabiliyor. Yavrulu anneyle karşılaşırsan ne olur?",
+          "kaynak": [
+            139,
+            140
+          ]
+        },
+        {
+          "yazi": "En tehlikelisi, anneyle yavrunun arasında kalmak. Yavru tek başına görünse bile anne yakında olabilir.",
+          "kaynak": [
+            141,
+            142
+          ]
+        },
+        {
+          "yazi": "Anne seni yavrusuna tehdit sayarsa saldırı ihtimali çok artıyor. İki iri ayı karşılaşınca ne oluyor?",
+          "kaynak": [
+            143
+          ]
+        }
+      ],
+      "ad_eski": "Kış gelince ayı nerede?",
+      "ad_soru": "VI. Kış gelince ayı nerede?"
+    },
+    {
+      "ad": "VII. Şelale Kavgası",
+      "cumleler": [
+        {
+          "yazi": "Cevap Alaska'da, bir şelalenin başında: somonlar suyun üstünde sıçrıyor ve iki iri erkek ayı aynı taşa doğru yürüyor.",
+          "kaynak": [
+            144,
+            145
+          ]
+        },
+        {
+          "yazi": "Burası Katmai Milli Parkı'ndaki Brooks Şelalesi. Şelale, göç eden somonlara geçici bir engel oluşturuyor.",
+          "kaynak": [
+            146,
+            147
+          ],
+          "ses": "Burası Katmay Milli Parkı'ndaki Bruks Şelalesi. Şelale, göç eden somonlara geçici bir engel oluşturuyor."
+        },
+        {
+          "yazi": "Balıklar şelalenin dibinde birikiyor. İri hayvanlar bu tek yeri nasıl paylaşıyor?",
+          "kaynak": [
+            148,
+            149
+          ]
+        },
+        {
+          "yazi": "Katmai'da ayılar çoğu durumda kavgadan kaçınıyor, çünkü pençeleri ve dişleri birbirine ciddi yara açabiliyor.",
+          "kaynak": [
+            150,
+            151
+          ],
+          "ses": "Katmay'da ayılar çoğu durumda kavgadan kaçınıyor, çünkü pençeleri ve dişleri birbirine ciddi yara açabiliyor."
+        },
+        {
+          "yazi": "Ayılar genelde yalnız ama bol yiyecek onları bir araya getiriyor. Gerginliğin bir kaynağı da en verimli balık yeri.",
+          "kaynak": [
+            152,
+            153
+          ]
+        },
+        {
+          "yazi": "Somonun geç geldiği bir yaz, birbirini hoş gören ayılar bile kavga etti.",
+          "kaynak": [
+            154
+          ]
+        },
+        {
+          "yazi": "Katmai'da çiftleşme mayıstan ağustos başına kadar görülüyor. Erkekler dişiyi bir hafta ya da daha uzun kovalayabiliyor.",
+          "kaynak": [
+            155,
+            156
+          ],
+          "ses": "Katmay'da çiftleşme mayıstan ağustos başına kadar görülüyor. Erkekler dişiyi bir hafta ya da daha uzun kovalayabiliyor."
+        },
+        {
+          "yazi": "Bunu yatıştıran şey ayıların sıralaması. Genel olarak büyük ve olgun erkekler en üstte, sonra yavrulu dişiler geliyor.",
+          "kaynak": [
+            157,
+            158,
+            159
+          ]
+        },
+        {
+          "yazi": "Gençler en altta. En baskın ayı istediği balık yerini seçiyor.",
+          "kaynak": [
+            160,
+            161
+          ]
+        },
+        {
+          "yazi": "Alttakiler ona yer veriyor, ama sıra sabit değil: yıldan yıla, hatta mevsimden mevsime değişebiliyor.",
+          "kaynak": [
+            162,
+            163
+          ]
+        },
+        {
+          "yazi": "Yıllarca şelalenin en baskın ayısı olan bir erkek bir yaz zayıf göründü. Eskiden ondan kaçanlar artık onu umursamadı.",
+          "kaynak": [
+            164,
+            165
+          ],
+          "ses": "Yıllarca şelalenin en baskın ayısı olan bir erkek, bir yaz, zayıf göründü. Eskiden ondan kaçanlar artık onu umursamadı."
+        },
+        {
+          "yazi": "Kavga başlamadan önce ne oluyor? Ayılar kavgadan kaçınmak için beden dili ve sesle anlaşıyor.",
+          "kaynak": [
+            166,
+            167
+          ]
+        },
+        {
+          "yazi": "Katmai'da küçük ayı, büyük ayı yaklaşınca kulaklarını yatırdı. Büyük ayının kulakları dik kaldı.",
+          "kaynak": [
+            168,
+            169
+          ],
+          "ses": "Katmay'da küçük ayı, büyük ayı yaklaşınca kulaklarını yatırdı. Büyük ayının kulakları dik kaldı."
+        },
+        {
+          "yazi": "Yatık kulaklar büyük olasılıkla bir savunma işareti. Gergin ayılar ayrıca üfleyebiliyor ve çenelerini çatırdatabiliyor.",
+          "kaynak": [
+            170,
+            171
+          ]
+        },
+        {
+          "yazi": "Üfleme ve çene çatırtısı neredeyse hep gerginlik demek. Sonra çoğu karşılaşma kavgasız bitiyor.",
+          "kaynak": [
+            172,
+            173
+          ]
+        },
+        {
+          "yazi": "Daha az baskın olan geri çekiliyor, ama şiddetli kavgada ayılar çenelerini kilitleyebiliyor.",
+          "kaynak": [
+            174,
+            175
+          ]
+        },
+        {
+          "yazi": "Başka bir erkek çenesi kırık hâlde nehre döndü. Park nedenini bilmiyor ama büyük olasılıkla başka bir erkekle kavga.",
+          "kaynak": [
+            176,
+            177
+          ]
+        },
+        {
+          "yazi": "Ama her itişme kavga değil. Gençler oyun güreşi de yapıyor, iki genç ayı suya çarpıp sarılır gibi güreşmiş.",
+          "kaynak": [
+            178,
+            179,
+            180
+          ]
+        },
+        {
+          "yazi": "Katmai'da büyük bir erkek bile başka ayılarla oynarken görüldü. Peki bunun seninle ne ilgisi var?",
+          "kaynak": [
+            181,
+            182
+          ],
+          "ses": "Katmay'da büyük bir erkek bile başka ayılarla oynarken görüldü. Peki bunun seninle ne ilgisi var?"
+        },
+        {
+          "yazi": "Ayı insanın yanında da kulaklarını yatırabiliyor. Kısacası sana tepki veriyorsa fazla yakınsın.",
+          "kaynak": [
+            183,
+            184
+          ]
+        },
+        {
+          "yazi": "Gerçek karşılaşmalarda insanlar ne yaptı, ayılar ne yaptı?",
+          "kaynak": [
+            185
+          ]
+        }
+      ],
+      "ad_soru": "VII. Ayılar birbiriyle kavga edince"
+    },
+    {
+      "ad": "VIII. Gerçek Karşılaşmalar",
+      "cumleler": [
+        {
+          "yazi": "Katmai'da yağmurlu bir mayıs günü, yeni bir park görevlisi patikada yürürken ayı irkilmesin diye arada yüksek sesle bağırıyordu.",
+          "kaynak": [
+            186,
+            187
+          ],
+          "ses": "Katmay'da yağmurlu bir mayıs günü, yeni bir park görevlisi patikada yürürken ayı irkilmesin diye arada yüksek sesle bağırıyordu."
+        },
+        {
+          "yazi": "Şelalenin gürültüsü sesini yutuyordu. Ağaç öbeğinin ardından dönünce nehir kıyısında iri bir ayı gördü.",
+          "kaynak": [
+            188,
+            189
+          ]
+        },
+        {
+          "yazi": "Rüzgâr kokuyu ayıya taşımıyordu, ayı da başka yöne bakıyordu. Görevli koşmamaya çalışarak yan yan uzaklaştı.",
+          "kaynak": [
+            190,
+            191
+          ]
+        },
+        {
+          "yazi": "Platforma az kala kuralı bozup ayıdan gözünü ayırdı. Platformdan aşağı bakınca ayı gitmişti.",
+          "kaynak": [
+            192,
+            193
+          ]
+        },
+        {
+          "yazi": "Görevlinin hayatında gördüğü en iri ayıydı. Ayının onu fark edip etmediği belli değil.",
+          "kaynak": [
+            194,
+            195
+          ]
+        },
+        {
+          "yazi": "Yellowstone'da bir haziran sabahı, yalnız yürüyen bir kadın patikada birden iki boz ayıyla çok yakın mesafede karşılaştı.",
+          "kaynak": [
+            196,
+            197
+          ],
+          "ses": "Yelovstoun'da bir haziran sabahı, yalnız yürüyen bir kadın patikada birden iki boz ayıyla çok yakın mesafede karşılaştı."
+        },
+        {
+          "yazi": "Dişi ayı kadını yere devirdi. Kadın ayı spreyini kullanmaya çalıştı.",
+          "kaynak": [
+            198,
+            199
+          ]
+        },
+        {
+          "yazi": "Kadın hafif yaralandı, sonradan tıbbi yardımı reddetti. Büyük olasılıkla yavrusunu koruyan bir anneydi.",
+          "kaynak": [
+            200,
+            201
+          ]
+        },
+        {
+          "yazi": "Park, doğal koruma davranışı gösteren ayıya işlem yapmadı. O yıl Yellowstone'da bildirilen ilk ayı yaralanması buydu.",
+          "kaynak": [
+            202,
+            203
+          ],
+          "ses": "Park, doğal koruma davranışı gösteren ayıya işlem yapmadı. O yıl Yelovstoun'da bildirilen ilk ayı yaralanması buydu."
+        },
+        {
+          "yazi": "Bin dokuz yüz seksen üç haziranında Brooks Nehri'nde iki balıkçı olta atarken kıyıda iki yavrulu dişi ayı geziyordu.",
+          "kaynak": [
+            205,
+            206
+          ],
+          "ses": "Bin dokuz yüz seksen üç haziranında Bruks Nehri'nde iki balıkçı olta atarken kıyıda iki yavrulu dişi ayı geziyordu."
+        },
+        {
+          "yazi": "Balıkçılar nehrin içinde biraz daha açıldı. Ayılar onlara doğru ilerledi, sonra nehir boyunca yürüyüp gitti.",
+          "kaynak": [
+            207,
+            208
+          ]
+        },
+        {
+          "yazi": "Öğleden sonra aynı iki kişi şelalenin altında yemek yerken iki yavrulu bir dişi ayı yaklaştı.",
+          "kaynak": [
+            209,
+            210
+          ]
+        },
+        {
+          "yazi": "Yemeği bırakıp uzaklaştılar, ayılar yemeği yedi. Aynı gün nehrin dirseğinde balık tutan iki kişi, yavrulu bir dişi ayı gördü.",
+          "kaynak": [
+            211,
+            212
+          ]
+        },
+        {
+          "yazi": "Karşı kıyıya geçtiler, ayılar da nehri geçti. Dik bir yamaca tırmandılar, biri zorlanıp arkadaşından yardım aldı.",
+          "kaynak": [
+            213,
+            214
+          ]
+        },
+        {
+          "yazi": "Ertesi gün park, o dişi ayıyı öldürme kararı aldı.",
+          "kaynak": [
+            215
+          ]
+        },
+        {
+          "yazi": "Ayı, bir yıl önce de insanlardan yiyecek almıştı. Bir gün sonra öldürüldü.",
+          "kaynak": [
+            216,
+            217
+          ]
+        },
+        {
+          "yazi": "Peki patikada koşarsan ne olur? Glacier Milli Parkı'nda bir temmuz sabahı üç kişi patikada koşuyordu ve en öndeki kadın bir ayıyla çarpıştı.",
+          "kaynak": [
+            218,
+            219
+          ],
+          "ses": "Peki patikada koşarsan ne olur? Gleysır Milli Parkı'nda bir temmuz sabahı üç kişi patikada koşuyordu ve en öndeki kadın bir ayıyla çarpıştı."
+        },
+        {
+          "yazi": "Ayının genç bir boz ayı olduğu sanılıyor. İkisi birlikte patikanın dışına yuvarlandı.",
+          "kaynak": [
+            220,
+            221
+          ]
+        },
+        {
+          "yazi": "Ayrılınca ayı koşarak uzaklaştı. Kadın hafif yaralandı, yürüyerek indi ve hastaneye gitti.",
+          "kaynak": [
+            222,
+            223
+          ]
+        },
+        {
+          "yazi": "Görevliler bunu bir sürpriz karşılaşma saydı. Hızlı ve sessiz koşanların ayıyı yakından şaşırtma riski daha yüksek.",
+          "kaynak": [
+            224,
+            225
+          ]
+        },
+        {
+          "yazi": "Ya ayı spreyi elindeyse? Eylül ayında Yellowstone'da yalnız bir yürüyüşçü göl yakınında yürürken karşısına bir ayı çıktı.",
+          "kaynak": [
+            227,
+            228
+          ],
+          "ses": "Ya ayı spreyi elindeyse? Eylül ayında Yelovstoun'da yalnız bir yürüyüşçü göl yakınında yürürken karşısına bir ayı çıktı."
+        },
+        {
+          "yazi": "Adam ayı spreyini hazırlamaya başladı. Tam o sırada ayı ona temas etti.",
+          "kaynak": [
+            229,
+            230
+          ]
+        },
+        {
+          "yazi": "Ciddi ama yaşamı tehdit etmeyen bir yaralanma oldu. Adam tedavi edilip hastaneden çıktı.",
+          "kaynak": [
+            231,
+            232
+          ]
+        },
+        {
+          "yazi": "Adam karşısındakinin kara ayı olduğunu sanıyordu, ama tarif edilen ayının boyu ve davranışı boz ayı ihtimalini düşündürüyor.",
+          "kaynak": [
+            233,
+            234
+          ]
+        },
+        {
+          "yazi": "Sürpriz karşılaşmadaki savunma tepkisi sayıldığı için ayıya işlem yapılmadı.",
+          "kaynak": [
+            235,
+            236
+          ]
+        },
+        {
+          "yazi": "Yani sprey, ancak eldeyken ve hazırken işe yarıyor.",
+          "kaynak": [
+            237
+          ]
+        },
+        {
+          "yazi": "Peki ayı hep saldırmak için mi yaklaşır? İki bin on sekiz yazında Katmai'daki Brooks Kampı'nda iki küçük olay yaşandı.",
+          "kaynak": [
+            238
+          ],
+          "ses": "Peki ayı hep saldırmak için mi yaklaşır? İki bin on sekiz yazında Katmay'daki Brooks Kampı'nda iki küçük olay yaşandı."
+        },
+        {
+          "yazi": "Genç bir ayı meraklı biçimde bir ziyaretçiye yaklaştı ve pençesiyle pantolonuna dokundu.",
+          "kaynak": [
+            239,
+            240
+          ]
+        },
+        {
+          "yazi": "Kovalanan başka bir genç ayı da bir tesis çalışanına temas etti. İkisinde de kimse yaralanmadı.",
+          "kaynak": [
+            241,
+            242
+          ]
+        },
+        {
+          "yazi": "O yaz anneden yeni ayrılmış genç ayılar çoktu.",
+          "kaynak": [
+            243,
+            244
+          ]
+        },
+        {
+          "yazi": "Gençler yerlerini belirlerken bazen insanlara da meydan okuyor.",
+          "kaynak": [
+            245
+          ]
+        },
+        {
+          "yazi": "Bu karşılaşmalar bugün de yaşanıyor mu? Grand Teton'da bir mayıs günü bir ziyaretçi ciddi biçimde yaralandı.",
+          "kaynak": [
+            246
+          ],
+          "ses": "Bu karşılaşmalar bugün de yaşanıyor mu? Grend Tiyton'da bir mayıs günü bir ziyaretçi ciddi biçimde yaralandı."
+        },
+        {
+          "yazi": "Görevliler bunun iki boz ayıyla sürpriz bir karşılaşma olduğunu düşünüyor. Ayılardan biri ziyaretçiye temas etti.",
+          "kaynak": [
+            247,
+            248
+          ]
+        },
+        {
+          "yazi": "Ziyaretçi helikopterle ambulansa taşındı, durumu stabil ve tamamen iyileşmesi bekleniyor. Park olay yerindeki yolu ve patikayı herkese kapattı.",
+          "kaynak": [
+            249,
+            250,
+            251
+          ]
+        },
+        {
+          "yazi": "İki bin yirmi altı mayısında Yellowstone'da iki yürüyüşçü, bir şelale patikasında yaralandı.",
+          "kaynak": [
+            252
+          ],
+          "ses": "İki bin yirmi altı mayısında Yelovstoun'da iki yürüyüşçü, bir şelale patikasında yaralandı."
+        },
+        {
+          "yazi": "Görevliler olaya yavrulu bir dişi boz ayının karıştığını düşünüyor. Yaralılar helikopterle bölgeden çıkarıldı.",
+          "kaynak": [
+            253,
+            254
+          ]
+        },
+        {
+          "yazi": "Park çevredeki patikaları ve kamp alanlarını kapattı. Ekipler bölgeyi taradı ama taze ayı izi bulamadı.",
+          "kaynak": [
+            255,
+            256
+          ]
+        },
+        {
+          "yazi": "En baştaki Montana patikasında o grup ne yaptı?",
+          "kaynak": [
+            257
+          ]
+        }
+      ]
+    },
+    {
+      "ad": "Epilog · Patikaya Dönüş",
+      "cumleler": [
+        {
+          "yazi": "Montana'daki gruptakiler ayıyı ayı spreyiyle uzaklaştırdı, sonra yaralı adamın kanamasını durdurdular.",
+          "kaynak": [
+            258,
+            259
+          ]
+        },
+        {
+          "yazi": "Grup hazırlıklı ve soğukkanlıydı.",
+          "kaynak": [
+            260,
+            261
+          ]
+        },
+        {
+          "yazi": "Çoğu karşılaşma yaralanmasız bitiyor. Ama bazıları ağır yaralanmayla, hatta ölümle bitiyor.",
+          "kaynak": [
+            262,
+            263
+          ]
+        },
+        {
+          "yazi": "Kaçmalı mıydın? Kısa cevap: kaçmak saldırıya yol açabilir. Peki ayı gerçekten saldırırsa ne olur?",
+          "kaynak": [
+            264,
+            265
+          ]
+        },
+        {
+          "yazi": "Boz ayı saldırırsa yüzüstü yatılıyor, eller ensede, çanta sırtta. Saldırı sürerse var gücüyle karşı konuluyor.",
+          "kaynak": [
+            266,
+            267
+          ]
+        },
+        {
+          "yazi": "Ayı gittiğinden emin olunana kadar birkaç dakika kalkılmıyor. Amerika'daki kara ayıda tam tersi: karşı koymak.",
+          "kaynak": [
+            268,
+            269
+          ]
+        },
+        {
+          "yazi": "Sinsice izleyip saldıran ayıda da yatmak işe yaramıyor.",
+          "kaynak": [
+            270,
+            271
+          ]
+        },
+        {
+          "yazi": "Yani hangi ayıyla karşılaştığın, hayatta kalma yolunu değiştiriyor.",
+          "kaynak": [
+            272
+          ]
+        },
+        {
+          "yazi": "Üç yolda da köye inen ayıyı çoğunlukla yiyecek çekiyor.",
+          "kaynak": [
+            273
+          ]
+        },
+        {
+          "yazi": "Senin oralarda ayıya ne derler?",
+          "kaynak": [
+            274
+          ]
+        },
+        {
+          "yazi": "Köyünün adını da yanına ekle.",
+          "kaynak": [
+            275
+          ]
+        },
+        {
+          "yazi": "Bir kangal bir kurtla karşılaşınca neler olduğunu ekrandaki videoda izleyebilirsin.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Sıradaki komşu: bahçendeki yılan zehirli mi, uzaktan nasıl anlarsın? Ondan sonrakini sen seç: kurt mu, yaban domuzu mu, çoban köpeği mi? Yorumlara yaz.",
+          "kaynak": [
+            276,
+            277
+          ]
+        },
+        {
+          "yazi": "Komşunu tanı. Bir sonraki videoyu kaçırmamak için abone ol.",
+          "kaynak": []
+        }
+      ],
+      "ad_eski": "Kaçmalı mısın? Tam cevap",
+      "ad_soru": "VIII. Kaçmalı mısın? Tam cevap"
+    }
+  ],
+  "beyan": "Gerçek çekimler Amerikan Milli Park Servisi arşivinden ve serbest lisanslı stok sitelerinden alındı. Grafik kartları kanal yapımıdır. Seslendirme yapay zekâ sesidir.",
+  "ses_adi": "Algenib",
+  "uslup": "Turkish nature documentary narrator, like a famous TV documentary voice, deep, warm, slow and confident, natural breathing, native Istanbul Turkish",
+  "ses_alternatif": {
+    "ses_adi": "Enceladus",
+    "uslup": "(ses_yarisma/uret.py BEL)"
+  },
+  "kapak_v2": {
+    "yontem": "kapak2.py (FAUNABLINK tarzı: siyah fon YZ görseli nano-banana-pro + Anton kırmızı yazı + SEN oku)",
+    "A": "kapak_A.jpg (koşan ayı, KAÇMALI MISIN?, SEN oku)",
+    "B": "kapak_B.jpg (KAÇ MI, DUR MU?)",
+    "C": "kapak_C.jpg (ayakta ayı, KAÇMALI MISIN?)",
+    "not": "Kan/temas yok. Kapak vaadi: ayıyla karşılaşma anı (video 0:00–0:20 ve 'kaçmalı mısın' bölümü). YZ kullanımı 'değiştirilmiş içerik' bildirimiyle. P2'de kırmızı göz ve dişler var (Paleoz tarzı, kanal sahibi kararı); kan/temas yok.",
+    "secilen": "P3 (kanal sahibi 12.12.2026 22:35: 'Paleoz'un kapağındaki her ayrıntıyı yap') → kapak.jpg. Yedek: P2, A.",
+    "P": "kapak_P.jpg (Paleoz tarzı gravür ayı, beyaz KAÇMALI + kırmızı MISIN? + BİR AVLU BELGESELİ; 12.12.2026 22:33)",
+    "test": "YouTube Test ve karşılaştır: P3 (Paleoz) – F (FAUNABLINK) (13.12.2026 13:03, kanal sahibi onayı)",
+    "P2": "kapak_P2.jpg (Paleoz birebir: gravür ayı, kırmızı göz, beyaz KAÇMALI + kırmızı MISIN? + BİR AVLU BELGESELİ)",
+    "P3": "kapak_P3.jpg – Paleoz birebir (kapak_paleoz.py): yazı solda dikey ortada, iki satır eşit genişlik, beyaz KÖYDEKİ + kırmızı DEV, harf aralıklı imza, ok/SEN yok, kapak yazısı başlığı tekrar etmez.",
+    "F": "kapak_F.jpg – FAUNABLINK birebir (13.12.2026 13:15): YZ görsel adaylar/kapak_boz_F1.jpg + yazı yöntemi birebir (kapak_fb.py; rakibin 25 kapağı ölçüldü): beyaz SAKIN + kırmızı KAÇMA! iki ortalı satır ('SAKIN GİRME!' kalıbı), gölgesiz düz renk, büyük harf ≈%15 kapak yüksekliği, boş siyah alanda dikey ortada, ince kırmızı ok yürüyüşçüye. Kan/temas yok. Yedek görsel F2. Gerçek görüntülü sürüm kapak_F_gercek.jpg."
+  },
+  "grafik_isaretleri_v2": "Bölüm kartları gr2_bolum_i…vii her bölümün ilk cümlesinde (≈2 sn, Paleoz dersi); karşılaştırma kartları gr2_ayakta_ayi (cümle 43) ve gr2_cekingen (cümle 155). Hepsi grafikler2.json. 12.12.2026 22:30 | 12.12.2026 22:48: giriş 14 cümle oldu; karşılaştırma kartı cümleleri grafikler2.json 'cumle' alanında güncel.",
+  "giris_eski": [
+    {
+      "yazi": "Türkiye'nin en büyük yabani kara memelisi, köyünün kıyısında dolaşıyor olabilir.",
+      "goruntu": "brown bear walking forest edge"
+    },
+    {
+      "yazi": "Karşılaşırsan kaçmalı mısın?",
+      "goruntu": "brown bear face close up"
+    },
+    {
+      "yazi": "Erkek boz ayının ortalama ağırlığı yüz elli ile iki yüz elli kilo.",
+      "goruntu": "grafik: ölçek kartı, ayı ve insan siluetleri yan yana, altın rakam 150–250 kg (insan için rakam yok)"
+    },
+    {
+      "yazi": "Bir derleme, Türkiye'de altı yüz kiloya varan erkeklerden söz edildiğini yazıyor.",
+      "goruntu": "grafik: aynı kart, altın rakam 600 kg"
+    },
+    {
+      "yazi": "Bir Türk derlemesi, ayının at kadar hızlı koşabildiğini de yazıyor.",
+      "goruntu": "brown bear running meadow"
+    },
+    {
+      "yazi": "Bu yarışı baştan kazanmak kolay görünmüyor.",
+      "goruntu": "hiker walking forest trail back view"
+    },
+    {
+      "yazi": "Ayının köye inmek için üç yolu var.",
+      "goruntu": "grafik: harita kartı, koyu lacivert zemin, üç ok: KOVAN, BAHÇE VE TARLA, YAYLA SOFRASI"
+    },
+    {
+      "yazi": "Kovan, bahçe ve yayla sofrası.",
+      "goruntu": "grafik: aynı kart, üç ok sırayla yanar"
+    },
+    {
+      "yazi": "Üstelik Kuzeydoğu Türkiye'de ayının besininin yüzde seksen beşten fazlası bitki.",
+      "goruntu": "grafik: yüz noktadan seksen beşi altın"
+    },
+    {
+      "yazi": "Peki bitki yiyen bu dev, kovana neden yürüyor?",
+      "goruntu": "beehive apiary mountain"
+    },
+    {
+      "yazi": "Sonunda kaçıp kaçmama sorusunun cevabını da vereceğiz.",
+      "goruntu": "brown bear walking away forest"
+    }
+  ],
+  "dogal_akis": true,
+  "filigran": "AVLU",
+  "aciklama_eski": "Bir boz ayıyla karşılaşırsan kaçmalı mısın? Türkiye'nin en büyük yabani kara memelisi köye hangi yollardan iniyor: kovan, bahçe ve tarla, yayla sofrası?\nYanlış Tanınan Komşular serisi: evinin çevresinde yaşayan, yanlış tanınan hayvanlar.\n\nAçılıştaki karşılaşma Amerika'da, Montana eyaletindeki Glacier Milli Parkı'nda, Eylül 2024'te yaşandı; kaynağı Amerikan Milli Park Servisi'nin basın bildirisidir (nps.gov/glac/learn/news/section-of-highline-trail-remains-closed-after-bear-encounter.htm).\n\nBu videoda boz ayı (Ursus arctos) hakkında şunları bulacaksın: boz ayı kaçana saldırır mı, boz ayı arı kovanına neden gelir, boz ayı ne yer, kış uykusunda uyanır mı, boz ayı Türkiye'de nerede yaşar, yavrulu ayı ne zaman tehlikeli sayılır.\n\nÖnemli: Karşılaşma bölümü bir Türkçe derlemeye (Erkan ve ark. 2018) ve onun kaynak gösterdiği Amerikan Milli Park Servisi rehberine dayanır. Rehber Amerika'daki parklar için yazılmıştır, öneriler bölgeden bölgeye değişir ve hiçbir yöntem güvenliği garanti etmez; Türkiye'de ayıyla karşılaşma davranışını ölçen ayrı bir çalışma bulunamadı. Videoda geçen ayı spreyi Amerikan rehberlerinden gelen bir bilgidir; Türkiye'deki durumu hakkında bir şey söylemiyoruz. Bu video bir güvenlik rehberi değildir. Yerel durum için bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danışılabilir. Boz ayılar Türkiye'de Kara Avcılığı Kanunu (4915 sayılı) kapsamında korunur. \"Düşün\" ile başlayan sahneler canlandırmadır; görüntüler gerçek çekimlerdir ve genel görüntü niteliğindedir, anlatılan yerin kendisi olmayabilir.\n\nÖğretmenler ve veliler: bu videoyu derste ve evde kullanabilirsiniz; kaynaklar aşağıda.\n\nBitiş ekranı: sıradaki video.",
+  "kaynak_gruplari": {
+    "Türkiye'de boz ayı": [
+      "Erkan|Ambarlı|Yüksel|Şavşat|Kaçkar|Türk|Turkey|dergipark|tr\\b|Anatol"
+    ],
+    "Karşılaşma ve güvenlik (Amerikan Milli Park Servisi)": [
+      "nps\\.gov/subjects|nps\\.gov/articles"
+    ],
+    "Brooks Şelalesi ve ayıların kavgası (Katmai)": [
+      "nps\\.gov/katm|Katmai"
+    ],
+    "Gerçek karşılaşmalar (park bildirileri)": [
+      "nps\\.gov/(yell|glac|grte)|news|bildiri"
+    ]
+  },
+  "kaynaklar_tam": [
+    "Erkan, C., Gösterit, A. ve Aygün, T. (2018). An Important Safety and Productivity Problem for Beekeepers: Bears. Journal of Animal Science and Products 1(1): 45–51. dergipark.org.tr/en/download/article-file/897043",
+    "Yüksel, N. A. ve Ambarlı, H. (2024). Artvin Şavşat'ta bozayı habitat uygunluğunun MaxEnt yöntemi ile belirlenmesi ve yönetimi için öneriler. Düzce Üniversitesi Ormancılık Dergisi 20(1): 413–427. doi:10.58816/duzceod.1418360 (dergipark.org.tr/en/download/article-file/3654590)",
+    "Ambarlı, H., Mengüllüoğlu, D., Fickel, J. ve Förster, D. W. (2018). Population genetics of the main population of brown bears in southwest Asia. PeerJ 6: e5660. doi:10.7717/peerj.5660 (ncbi.nlm.nih.gov/pmc/articles/PMC6152452)",
+    "Vikipedi (İngilizce): Brown bear. en.wikipedia.org/wiki/Brown_bear",
+    "U.S. National Park Service. Staying Safe Around Bears. nps.gov/subjects/bears/safety.htm (son güncelleme 8 Eylül 2025)",
+    "U.S. National Park Service. Bear Attacks. nps.gov/articles/bearattacks.htm (2 Nisan 2025)",
+    "U.S. National Park Service. Hiking in Bear Country. nps.gov/articles/hiking-in-bear-country.htm (29 Haziran 2018)",
+    "U.S. National Park Service. Viewing Bears. nps.gov/articles/viewingbears.htm (13 Eylül 2021)",
+    "U.S. National Park Service. Bear Safety: Storing Food. nps.gov/articles/bearsafetyfood.htm (13 Mayıs 2025)",
+    "U.S. National Park Service. Brown Bears. nps.gov/subjects/bears/brown-bears.htm (5 Nisan 2022)",
+    "U.S. National Park Service, Glacier National Park. Section of Highline Trail remains closed after bear encounter (basın bildirisi, 23 Eylül 2024). nps.gov/glac/learn/news/section-of-highline-trail-remains-closed-after-bear-encounter.htm (erişim 12.12.2026)",
+    "U.S. National Park Service, Katmai. Brown Bear Frequently Asked Questions. nps.gov/katm/learn/photosmultimedia/brown-bear-frequently-asked-questions.htm (erişim 13.12.2026)",
+    "U.S. National Park Service, Katmai. July in Review: #32 Chunk as Most Dominant Bear (blog, 15 Ağustos 2017). nps.gov/katm/blogs/july-in-review-32-chunk-as-most-dominant-bear.htm (erişim 13.12.2026)",
+    "U.S. National Park Service, Katmai. Bear Viewing at Brooks Camp. nps.gov/katm/planyourvisit/upload/bear-viewing-at-brooks-camp.pdf (erişim 13.12.2026)",
+    "U.S. National Park Service, Katmai. Bears of Brooks River: Nostalgia Edition (2022). nps.gov/katm/learn/photosmultimedia/upload/BearsNoLongerSeen2022-Final-2.pdf (erişim 13.12.2026)",
+    "U.S. National Park Service, Katmai. Subadult Summer (blog, 18 Temmuz 2017). nps.gov/katm/blogs/subadult-summer.htm (erişim 13.12.2026)",
+    "U.S. National Park Service, Katmai. Bear 32 \"Chunk\". nps.gov/katm/bear-32-chunk.htm (erişim 13.12.2026)",
+    "U.S. National Park Service, Katmai. One Fish, Two Fish... (blog). nps.gov/katm/blogs/one-fish-two-fish.htm (erişim 13.12.2026)",
+    "U.S. National Park Service, Katmai. Bear Encounters in Katmai (son güncelleme 19 Mart 2026). nps.gov/katm/planyourvisit/bear-encounters-in-katmai.htm (erişim 13.12.2026)",
+    "U.S. National Park Service, Katmai. 2021 Bear Behavior Alert (8 Temmuz 2021). nps.gov/katm/planyourvisit/2021-bear-behavior-alert.htm (erişim 13.12.2026)",
+    "U.S. National Park Service. Bear Sounds (1 Mayıs 2023). nps.gov/subjects/bears/sounds.htm (erişim 13.12.2026)",
+    "U.S. National Park Service, Katmai. Brooks Falls Photography - Know before you go! (blog, 29 Nisan 2021). nps.gov/katm/blogs/brooks-falls-photography-know-before-you-go.htm (erişim 13.12.2026)",
+    "U.S. National Park Service, Katmai. Brooks Camp, Week One (blog, 23 Mayıs 2016). nps.gov/katm/blogs/brooks-camp-week-one.htm (erişim 13.12.2026)",
+    "U.S. National Park Service, Katmai. The Last Bear Killed at Brooks Camp (blog, 29 Ocak 2014). nps.gov/katm/blogs/the-last-bear-killed-at-brooks-camp.htm (erişim 13.12.2026)",
+    "U.S. National Park Service, Katmai. No Injuries in Two Minor Bear Incidents (basın bildirisi, 26 Temmuz 2018). nps.gov/katm/learn/news/no-injuries-in-two-minor-bear-incidents.htm (erişim 13.12.2026)",
+    "U.S. National Park Service, Glacier. Woman Collides with Bear on Huckleberry Lookout Trail (basın bildirisi, 13 Temmuz 2020). nps.gov/glac/learn/news/media20-15.htm (erişim 13.12.2026)",
+    "U.S. National Park Service, Yellowstone. Visitor injured by a grizzly bear while hiking near Fairy Falls (basın bildirisi, 24 Haziran 2020). nps.gov/yell/learn/news/062420.htm (erişim 13.12.2026)",
+    "U.S. National Park Service, Yellowstone. Solo hiker injured by bear on Beaver Ponds Trail (basın bildirisi, 28 Mayıs 2021). nps.gov/yell/learn/news/210528.htm (erişim 13.12.2026)",
+    "U.S. National Park Service, Yellowstone. Update: Hiker released from hospital following grizzly encounter in Yellowstone National Park (basın bildirisi, 17 Eylül 2025). nps.gov/yell/learn/news/250916.htm (erişim 13.12.2026)",
+    "U.S. National Park Service, Grand Teton. Visitor Injured in Incident with Bear (basın bildirisi, 20 Mayıs 2024). nps.gov/grte/learn/news/visitor-injured-in-incident-with-bear.htm (erişim 13.12.2026)",
+    "U.S. National Park Service, Yellowstone. Update: Yellowstone lifts remaining temporary closures near Old Faithful following May 4 bear incident (basın bildirisi, 6 Temmuz 2026). nps.gov/yell/learn/news/26008.htm (erişim 13.12.2026)"
+  ],
+  "aciklama_eski_uzun": "Ormanda karşına iri bir ayı çıktığını düşün. İlk içgüdün arkanı dönüp koşmak olur. Amerikan Milli Park Servisi'ne göre kaçmak saldırıya yol açabilir. Bu videoda boz ayının Türkiye'de köye indiği üç yolu, Alaska'daki şelalede ayıların kendi aralarındaki kavgasını ve Amerikan parklarından sekiz gerçek karşılaşmayı anlatıyoruz. Sonunda da Montana patikasındaki grubun ne yaptığına bakıyoruz.\n\nYanlış Tanınan Komşular: evinin çevresindeki hayvanlar hakkındaki bir yanlışı düzeltiyoruz. Komşunu tanı.\n\nBu videoda boz ayı (Ursus arctos) hakkında: boz ayı kaçana saldırır mı, boz ayı arı kovanına neden gelir, boz ayı ne yer, kış uykusunda uyanır mı, boz ayı Türkiye'de nerede yaşar, ayılar neden kavga eder, yavrulu ayı ne zaman tehlikeli sayılır.\n\nNOTLAR\nAçılıştaki karşılaşma Montana'daki Glacier Milli Parkı'nda, Eylül 2024'te yaşandı; kaynağı Amerikan Milli Park Servisi'nin basın bildirisidir (nps.gov/glac/learn/news/section-of-highline-trail-remains-closed-after-bear-encounter.htm).\n\"Gerçek Karşılaşmalar\" bölümündeki olaylar Amerikan Milli Park Servisi'nin bildirilerinden ve blog yazılarından alındı; görüntüler olayların kendisi değildir. Türkiye'deki olayların haber kaynaklarına bu çalışmada ulaşılamadı.\nKarşılaşma ve saldırı önerileri bir Türkçe derlemeye (Erkan ve ark. 2018) ve Amerikan Milli Park Servisi rehberlerine dayanır. Rehber Amerika'daki parklar için yazılmıştır; öneriler bölgeden bölgeye değişir ve hiçbir yöntem güvenliği garanti etmez. Türkiye'de ayıyla karşılaşma davranışını ölçen ayrı bir çalışma bulunamadı. Ayı spreyi bilgisi Amerikan rehberlerinden gelir; Türkiye'deki durumu hakkında bir şey söylemiyoruz. Bu video bir güvenlik rehberi değildir. Yerel durum için bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne danışılabilir. Boz ayılar Türkiye'de Kara Avcılığı Kanunu (4915 sayılı) kapsamında korunur.\n\"Düşün\" ile başlayan sahneler canlandırmadır. Görüntüler Amerikan Milli Park Servisi'nin çekimleri ve lisanslı stok görüntülerdir; anlatılan yerin kendisi olmayabilir. Park filmlerindeki görüntü katkıları: Brooks Camp Bear School 101 (Katmai NP&P; Sarah Gulick, Mark Emery, Ed Camilleri, Jon Lam, Costel Necula), A Day on the Lake Clark National Park Coastline (Lake Clark NP&P; Silver Fir Media), Grand Teton National Park Short-Haul Program (Naaman Horn, Mik Shain).\n\nÖğretmenler ve veliler: bu videoyu derste ve evde kullanabilirsiniz; kaynaklar aşağıda.",
+  "ambiyans_eski": {
+    "dosya": "../sesler/boz_muzik_ilk1dk.ogg",
+    "seviye": 0.12,
+    "kaynak": "Müzik: awrmacd 'Orchestral Suspense Loop 1' (CC0), doğa sesi: neverak 'Forest Night Ambience' (CC0), Freesound",
+    "not": "13.12.2026: kancadaki gerilimli müzik bütün videoya (FAUNABLINK #10: sessiz an yok)"
+  }
+}

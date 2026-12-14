@@ -115,6 +115,21 @@ Biçim: tarih ve video · ne oldu · kural · sorumlu.
 
 ## Ofis onay turlarından gelen dersler
 
+- **13.12.2026 22:30 – Görüntü–anlatım uyumu (17-boz-ayi, kanal sahibi: "neden sürekli hata yapıyorsun"):**
+  - Testler yalnız sesi, metni ve teknik kaliteyi ölçüyordu. "Anlatılan şey ekranda var mı?" sorusunu soran bir adım yoktu.
+  - Metin yeniden yazılınca çekimler eski plandan otomatik kopyalandı. Kovan, çit, mısır, koşucu cümlelerine genel ayı görüntüsü düştü.
+  - Kural: her video kurulumundan ÖNCE cümle → görüntü listesi çıkarılır (scratchpad/denetim.txt biçimi). Cümlede geçen her somut nesne, insan ve eylem ekranda yoksa görüntü aranır ya da kanal sahibine "yok" diye söylenir.
+  - Görsel denetçi bu listeyi onaylamadan hat.py uret çalışmaz.
+  - Kanal sahibinin her isteği tek seferde, tam listeyle karşılanır. Parça parça düzeltme yapılmaz: her yeni kurulum 1 saat ve kanal sahibinin güveni demek.
+
+- **13.12.2026 18:44 – Açılış kalıbı (17-boz-ayi):**
+  - Rakipler (FAUNABLINK, Paleoz) tarihli gerçek olayla açıyor ve olayın çarpıcı sonucunu hemen söylüyor. Asıl cevabı sona saklıyorlar.
+  - Kanal sahibi bunu kural yaptı (buyume_kurallari 2a).
+  - Ders: "Çarpıcı" ile "abartı" farklı. "Burun buruna geldi" abartıydı ve kontrolcü RET verdi. "Ayı onu dizinin altından ısırdı" kaynakta birebir yazıyor ve daha çarpıcı. Önce kaynaktaki en sert doğru ayrıntıyı ara.
+- **13.12.2026 18:44 – Rakip tarzı yeniden yazım (bilgi kontrolü 1. tur RET):**
+  - Akıcılık için eklenen "çünkü / bu yüzden / yani / sonuç olarak" bağları ve yeni ad-yıl atıfları yeni iddia sayılır. Her biri kaynak sayfasında ayrıca doğrulanır.
+  - Örnek hata: makalenin yayın yılı, örnek toplama yılı yerine yazılmıştı.
+
 - **19 Kasım, 05 baykuş, Tur 1 (metin editörü RET):** Shorts'un ilk cümlesi uzun videodan olduğu gibi alınmıştı ("Anadolu'da baykuşun ötmesi…"). Başlığın sorusunu cevaplamıyordu, cevap en sondaydı.
   - **Kural:** Shorts'un ilk cümlesi başlığın sorusunu doğrudan cevaplar ya da şaşırtıcı bir sayı verir. Uzun videodan kopyalanan ilk cümle Shorts kancası sayılmaz.
   - Sorumlu: senarist, metin editörü.
@@ -418,6 +433,8 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - 12.12.2026 00:30 (16-kangal-kurt): Kling 'gentle natural motion only' istemleri neredeyse durağan klip veriyor; harekette somut fiil yaz (walks a few steps, turns head), montajda yavaş zoom/kayma planla. Replicate kredisini büyük üretimden önce kontrol et (24 klip ortasında 402).
 
 ## 16-kangal-kurt (12.12.2026 08:50, 3 tur, puan 80.5)
+- 12.12.2026 15:40 (kanal sahibi: "kaybını artısını sen söylüyorsun, tekrar aynı şeyi yapıyorsun"): Bir denetçi ya da yönetici "izleyici burada çıkabilir" derse patron kanal sahibine seçenek sunmaz; teslimden önce o cümleyi siler ya da düzeltir. Öncelik sırası: izleyiciyi tutmak > süre > yayın saati.
+- 12.12.2026 13:30: Köpekli klipte kz/ky kırpması klibi üretmeden önce hesaplanır ve kırpılmış kare gözle kontrol edilir. kz 1,3 / ky 0,3 karın altını gösterdi; ky 0 ve kz 1,6–1,7 temiz. Bekleme döngüsünde klip sayısı sayılırken _tahmin.txt dosyaları sayılmaz.
 - 12.12.2026 12:40: Kısaltma ya da yeniden sıralamadan sonra parası ödenmiş her klibin çekim planında olduğu sayılır (klipler/ ile cekimler.json karşılaştırılır). 16'da 7 klip sessizce düşmüştü; kanal sahibi "sadece fotoğraf var" diye fark etti.
 - 12.12.2026 11:10 (tur 5–7, hikâyeyle uzatma): Hikâye eklerken en az 8 farklı görsel üret. Namibya'da 6 görselden 11 çekim çıktı ve kalite kontrol tekrarı not etti.
 - 12.12.2026 11:10: Hikâye eklendiği turda kaynak_eslesme.md tablosu da güncellenir; sonraya bırakılmaz.
@@ -444,3 +461,50 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - görsel 9 için: hareketli klip oranı artsın (bu videoda klipler durağan kaldı); yavaş zoom her durağan karede.
 - ses 9 için: rakamlı cümleler seslendirmeden önce yazıyla ("altmış ile yetmiş") yazılır.
 - 12.12.2026 09:50 (16-kangal-kurt tur 4, tekrarlanan kusur): kısaltınca çekinceler düşüyor ("bazen", "çoğu", "yaşayan", "tuzak ve zehrin tersine", "geleneksel olarak"). KURAL: kısaltma turundan sonra eski ve yeni cümle yan yana konur, düşen niteleyici tek kelimeyle geri eklenir ("muhtemelen", "belki de", "bazen"); bu tarama yapılmadan bilgi onayına gönderilmez. Kanal sahibinin kısa cümle/öğütsüz kuralı çekinceyi kaldırmaz, kısaltır.
+- 12.12.2026 17:47 Scratchpad'e yazılan betiklere benzersiz ad ver (ör. shorts_yaz_<video>.py): Shorts uzmanı başka ajanın yaz.py'sini çalıştırıp z6'nın 3 json'unu ezdi (git checkout ile geri alındı). Uzun video çıkınca Shorts köprüsü aynı gün hazır olmalı (kangal 43 dk 2 görüntüleme).
+
+- 12.12.2026 21:18 (17-boz-ayi) Çeviride kuvvet/kapsam sözcüğünü kaynaktakiyle birebir karşılaştır: "some of" → "bazıları", "scream" → "çığlık" (bağırmak değil), "may" → "-abilir" ("hiç" değil). Denetçinin önerdiği alıntıyı da kaynak dosyasında grep ile bul; bulunmayanı uygulama.
+
+- 12.12.2026 21:31 (17-boz-ayi) Kapak yazısı kısaltılırken anlamı bozulmamalı ("KAÇ MI?" anlaşılmadı). Yazıyı başlıktan bağımsız okuyup "bu ne demek?" testi yap.
+
+- 12.12.2026 21:33 (17-boz-ayi) Kanal sahibi "rakip gibi yap" dediğinde video, kapak, kart, müzik, kapanış dahil HER parçayı rakiple karşılaştır; kanal sahibinin tek tek söylemesini bekleme (kapak ve kartları kendisi istemek zorunda kaldı). Liste: 17-boz-ayi/faunablink_birebir.md.
+
+- 12.12.2026 22:27 – "Gerçek olay" gibi kaynak gerektiren işi vermeden önce izinli ağ listesinin işi karşılayıp karşılamadığına bak (17-boz-ayi: haber siteleri, mdpi, bioone kapalı; senarist 2 tur boşuna aradı).
+
+- 12.12.2026 22:36 – Kanal sahibi "aynı yap" dediğinde rakibin tarzını kendi yorumumla yumuşatma; önce birebirini yap, farkı (risk) tek cümleyle söyle (17-boz-ayi kapak: gravür ama kırmızı gözsüz P reddedildi, P2 birebir).
+
+- 12.12.2026 22:46 – Rakip kapağını "birebir" uygularken kapakları tek tek ölç: yazı bloğunun yeri (dikey orta mı üst mü), satır genişlikleri, imza yazı tipi, kapak yazısı başlığı tekrar ediyor mu. Kalıp kapak_paleoz.py başında.
+
+- 12.12.2026 23:15 – Cümle cümle kesip sabit sessizlikle birleştirmek nefesleri yarıda bırakır; kanal sahibi "gariplik" duydu. Uzun belgeselde video.py "dogal_akis": true kullan; tek cümle yeniden okutma o sahnede doğal akışı bozar, gerekirse sahneyi baştan okut.
+
+- 13.12.2026 09:55 — Gemini/Algenib bazı kalıpları hep yanlış okuyor: "söyledi"→"söylüyor", "kaçmalı mısın" (cümle ortasında)→"kaçmalamasın", "boz ayıyı"→"bozayı/Boza'yı", "geceleyin"→"geceliğin", "sorunlu"→"sorumlu", "dokunan ayıyı"→"dokunana yayıp". Seslendirmeden ÖNCE metni bu listeye göre tara ve sadeleştir (fiilsiz cümle, "boz ayı" yalın hâl); aynı kelime iki turda yanlışsa yeniden okutma, metni değiştir.
+
+- 13.12.2026 12:00 — "Birebir" kontrolü yalnız kart/kapak/ses için yapıldı, GÖRÜNTÜ ORANI ve MÜZİK atlandı: kanca önizlemesinde müzik vardı, tam videoda yoktu; ayı görüntüsü %42 kaldı. Kural: tam videoyu kurmadan önce faunablink_birebir.md her satırı sayıyla kontrol edilir (konu hayvan oranı ≥%75, müzik bütün videoda).
+
+- 13.12.2026 11:55 — Abone kuralını "ilk 60 sn yok" diye dar okudum, 3:56da çağrı bıraktım. Kanal sahibinin isteği çağrının hiç olmaması (FAUNABLINK da sözlü çağrı yapmıyor). Kural metin_kontrol HATAsına çevrildi.
+
+- 13.12.2026 12:12 — Bilgi kontrolü: tek bir yere (Katmai/Brooks) ait kaynak bilgisi cümlede "Katmaide/Brooksta" çerçevesini kaybetmesin; yeni sahne eklenince eski sahnelerle tarih/sayı çelişkisi taranır; düzeltmede eklenen cümle kaynağın koşul sözcüğünü (mümkünse, bazen) korur.
+
+- 13.12.2026 12:36 — İzleyici kaybı denetiminde (metin editörü) silinen cümleler arasında uyarı, kapsam ("Amerikan rehberi", "Şavşat çalışması") ve başvuru ("bölgendeki … şube müdürlüğü") cümleleri KORUNUR; atıf kaldırılan her cümle "tek bölge/tek kaynak mı?" diye taranır, öyleyse bölge adı ya da "çoğu/bazı/-abilir" tek kelimeyle geri eklenir. Silme listesi eski+yeni metinle bilgi kontrolüne verilir.
+
+- 13.12.2026 13:13 – Kanal sahibi "rakip gibi kapak" dediğinde rakibin ÜRETİM YÖNTEMİNİ de birebir al: FAUNABLINK kapakları YZ (siyah fon, stüdyo ışıklı dekupe, çatışma anı, küçük insan + SEN oku). Görüntüdeki "yalnız ücretsiz" kuralı kapağa otomatik uygulanmaz; kapakta YZ 12.12 kararıyla serbest.
+
+- 13.12.2026 13:15 – Rakip kapağı birebir: görselle birlikte YAZI yöntemini de ölç (boy, gölge/kontur, hizalama, renk sırası, ok kalınlığı). FAUNABLINK: gölgesiz düz renk, ortalı satırlar, büyük harf ≈%12–15, beyaz özne + kırmızı tehdit ("SAKIN | GİRME!"), ince ok. Araç kapak_fb.py.
+
+- 13.12.2026 13:52 – Park filmlerinden kesilen görüntülerde sinema bandı (üst/alt siyah) kalabilir: 114 yeni parçanın 70inde vardı, yer bandı yazısı siyah banda düştü. Kural: footage teslim alınınca her klibe ffmpeg cropdetect uygulanır; bantlı olan 16:9a kırpılıp büyütülür (scratchpad bant_kirp.sh mantığı), kartlar sonra basılır. Karanlık gece klipleri yanlış alarm verir, gözle bakılır.
+
+## 13.12.2026 22:48 – Saat yine tahmin edildi; rakipte olan her şey sorulmadan eklenir
+- Uzun işlerin arasında verilen kısa durum mesajlarında saat tahmin edildi (22:45, 22:48, 22:52 yazıldı; gerçek saat 22:44–22:48). Kural: her mesajdan önce `TZ=Europe/Istanbul date` çalıştır, kanca saatini kullan. Ara mesaj da istisna değil.
+- Kanal sahibi: "Sormadan ekle ama sakın gözden kaçırma." Rakipte görülen bir yapı (harita kartı, sayaç, yer bandı, 2–4 sn kesme) bizde yoksa sorulmaz, eklenir. Kurulumdan önce rakip listesiyle tek tek karşılaştırılır: görüntü–cümle uyumu, çekim başına ≤4,5 sn, tekrar eden görüntü yok, her yer adında harita, her tarihli olayda yer bandı.
+- 13.12.2026 23:41: Aynı gece ikinci kez saat tahmin edildi (23:40 ve 23:47 yazıldı, gerçek 23:41). Kanca saati verilmeyen ara mesajlarda da `date` çalıştırılmadan saat yazılmaz.
+- 13.12.2026 23:41 kare kontrolü: "ayı onu ısırdı" cümlesinde bulanık, ayısız orman (nps_boz_kosu_agac_arasi) → net ayı. Oylama kartı eşit bölmede 3 sn geç çıktı → video.py "pay" alanı (alt çekim süresi paya göre).
+
+- **13.12.2026 23:56 – Sözlü kaynak ve nasihat anlatımdan çıktı.** Kanal sahibi: "Akışı bozacak ve kitleyi kaybetme potansiyeli olan hiçbir şeyi koymayacağız; varsa hemen fark edip düzeltilecek" ve "1. önceliğimiz izlenme". Boz ayıda 13 + 14 cümle sadeleşti (yazar-yıl, "kaynak bulamadık", "Rehbere göre", kurum adresi). `metin_kontrol.py` sözlü kaynağı artık otomatik yakalıyor (ilk 2 dk HATA). Kural: buyume_kurallari madde 14–16.
+
+- **14.12.2026 00:45 – Metin değişince kartı da değişmeli.** Boz ayıda anlatımdan "kaynak bulamadık" ve "Amerikan rehberlerine dayanıyor" çıktı, ama o cümlelerin grafik kartları (g3_210, g3_211, g3_119, g3_121) videoda kaldı. Kare taramasında ayrıca şunlar çıktı: 0:15'te ayısız çalılık, açılış yüzünün 0:36'da tekrarı, 9 sn duran şema kartı, 24 sn arka arkaya koyu kart bloğu ve 14:00'te boş görünen sprey bulutu. Kural: bir cümle değişince `cekimler.json`'daki kartı ve görüntüsü de kontrol edilir. Arka arkaya 2'den fazla koyu kart olmaz; her kartın yanında hareketli görüntü olur. `metin_kontrol.py` artık "öneriliyor", "rehber", "kimse bilmiyor" kalıplarını da yakalıyor.
+- **14.12.2026 01:15 – Leylek bilgi kontrolü 1. tur RET.** Kaynaktaki "çoğu, bazı, typically" sözcükleri senaryoda "hep, tamamı, eğilim, en büyük" olmuş; aynı videoda iki farklı toplam (530.000 ve 340.000) kalmış; "ürüyen" yazım hatası metin kontrolünden geçmiş. Kural: eşleme tablosunda "TAMAM" yazmadan önce mutlak ve karşılaştırmalı her sözcük kaynak alıntısında birebir aranır; aynı varlık için iki sayı varsa biri silinir; patron metni değiştirdiğinde açıklamadaki "Not:" satırı da aynı turda güncellenir.
+- **14.12.2026 01:13 – Saat yine tahmin edildi.** Kanca 01:11 dedi, cevaba 01:16 yazıldı. Kural: hook saatini aynen kullan; hook yoksa önce `date` çalıştır.
+
+- **14.12.2026 01:20 – Saat yine tahmin edildi.** Kullanıcıya 01:22 ve 01:23 yazıldı; kanca o sırada 01:18–01:20 diyordu. Kural: Kancanın verdiği saat yoksa her cevaptan ÖNCE `TZ=Europe/Istanbul date` çalıştır; kayıt dosyalarındaki saati de komuttan al, kafadan yazma.
+- **14.12.2026 01:20 – Kısaltmadan sonra gönderme kontrolü.** Cümle silince kalan "orası, bu yol, o ada" gibi göndermeler havada kalıyor ve soru–cevap arasına yan blok giriyor. Her kesimden sonra: soru cümlesinin hemen ardından cevap mı geliyor, her "bu/orası" neye bağlı, aynı soru iki kez soruluyor mu?
+- **14.12.2026 09:15 – Eski kural metni yüzünden doğru cümle silindi.** buyume_kurallari madde 13 hâlâ 11:55 kararını ("sözlü abone yok") yazıyordu; 18:00'deki son karar (abone yalnız EN SON cümle, "hiçbir eksik olmasın") yalnız veri/rakip_anlatim dosyasındaydı. Boz ayı ve leylekte son cümle silindi, 14.12 09:15'te geri kondu. Kural: Kanal sahibi bir kuralı değiştirince aynı gün buyume_kurallari'daki maddenin başına GÜNCEL diye yazılır; iki karar çelişirse en son tarihli olan geçerli.

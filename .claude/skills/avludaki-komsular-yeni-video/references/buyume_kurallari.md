@@ -21,6 +21,13 @@ Her madde kendi verimizden ya da kanal sahibinin gözleminden geliyor. Senarist 
 10. **Silip yeniden yükleme:** yayınlanmış ya da planlanmış video silinmez, yeniden yüklenmez (yarasa s2: 2 günde 6 görüntüleme).
 11. **Öğüt ve nasihat (12.12.2026 09:22, kanal sahibi: "güvenlik önerilerini, nasihatları unut; izleyenleri sıkacak uzun bilgi cümlelerini kısalt; önemli olan kitleyi tutmak"):** anlatımda "şunu yap, bunu yapma, ısırırsa yıka, yaklaşma" gibi tavsiye bloğu, yasa/ceza hatırlatması ve "bize göre / Vikipedi'ye göre" kalıpları yok. Zorunlu yasal not (ör. hayvan dövüştürme yasağı) yalnız açıklamaya yazılır. Eski videoların uzun, temkinli anlatımı örnek alınmaz.
 12. **Uzun bilgi cümlesi:** bir cümle en fazla ~12 kelime ve tek bilgi taşır; iki sayı ya da iki kaynak tek cümleye sokulmaz. Yöntem anlatımı ("dışkıları şuradan topladılar"), kapanışta 30 sn özet ve yan konular çıkar. Kaynak adı yalnız tartışmalı iddiada, kısa ("Araştırmacılara göre").
+13. **GÜNCEL (13.12.2026 18:00, kanal sahibi "hiçbir eksik olmasın", Paleoz kalıbı): sözlü abone çağrısı YALNIZ videonun EN SON cümlesi: "Komşunu tanı. Bir sonraki videoyu kaçırmamak için abone ol." Videonun içinde (son cümleden önce) çağrı yok.** Önceki metin: Uzun videoda sözlü abone çağrısı YOK (13.12.2026 11:55 kanal sahibi: "kitle burada gider diye konuşmadık mı"; FAUNABLINK birebir: abone yalnız bitiş ekranında). Eski kural: ilk 60 saniyede abone çağrısı yok** (kanal sahibi, 12.12.2026 15:19: "buralarda çıkacağını bile bile ekledin"). Kanca ve ilk kanıt bitmeden izleyiciden bir şey istenmez; çağrı ana cevaptan sonra ya da bitişte. `metin_kontrol.py` HATA verir. Yönetici ya da denetçi "izleyici burada çıkabilir" dediği bir noktayı teslimden ÖNCE düzeltiriz, yayından sonra ölçmeyiz.
+14. **Anlatımda sözlü kaynak yok (13.12.2026 23:54, kanal sahibi: "Bu çok güzel oldu, bunu kanal kurallarına ekle"):** "Bir derlemeye göre", "Bir Türk makalesi…", "Bir başka kaynağa göre", "X ve Y'nin 2024 çalışması…", "Derleme … yazıyor" gibi cümleler anlatıma girmez. Kaynak ekrandaki kartın küçük satırına ("Bir derlemeye göre") ve açıklamaya yazılır. Çekince kalır ("yiyebiliyor", "büyük ihtimalle"). Araştırma anlatılacaksa hikâye gibi: "Şavşat'ta araştırmacılar tasmalı ayıların izini sürdü." Yazar adı ve yıl söylenmez. Kanıt: Kangal'da 0:32'de "Bir Türk makalesi…" cümlesinde izleyici %78'den %62'ye düştü. Rakipler (Donca, FAUNABLINK, Casual Geographic) kaynağı ekranda ve açıklamada veriyor.
+   - (23:55'te kaldırıldı: "Rehbere göre" ve "Park biyoloğuna göre" de anlatıma girmez; madde 16.)
+   - "Kaynak bulamadık", "Bildiri bunu yazmıyor", "Türkiye'de ölçen çalışma yok" gibi dürüstlük notları anlatıma girmez; açıklamadaki "Not:" satırına yazılır.
+   - `metin_kontrol.py` ilk 2 dakikada HATA, sonrasında UYARI verir.
+15. **Genel ilke (13.12.2026 23:54, kanal sahibi: "Akışı bozacak ve kitleyi kaybetme potansiyeli olan hiçbir şeyi videoya koymayacağız, eklemeyeceğiz; varsa hemen fark edip düzeltilecek"):** Bu listede olmasa da izleyiciyi bekleten, konuyu kesen ya da hikâyeden çıkaran her cümle, kart ve görüntü videodan çıkar. Şüphede kalan çıkar. Senarist yazarken, metin editörü ve yönetici denetimde, patron her kurgudan sonra "bu saniyede izleyici neden kalsın?" diye bakar. Fark edilen sorun teslim beklenmeden aynı gün düzeltilir; yayından sonra ölçmeye bırakılmaz.
+16. **Öncelik sırası (13.12.2026 23:55, kanal sahibi: "Benim için önemli olan güvenlik, nasihat, kaynak değil. 1. önceliğimiz izlenme, görüntülenme"):** Atıf, uyarı ve nasihat ("Rehbere göre", "Park Servisi'ne göre", "… vurgulanıyor", "hiçbir yöntem garanti etmiyor", kurum adresi) yasak değil ama **çok çok az** (13.12.2026 23:57 kanal sahibi: "Hiç olmasın demiyorum, çok çok az olsun ki kitleyi kaybetmeyelim; izlemeye devam oranı %70'leri bulsun, akışa girelim"). Ölçü: ilk 2 dakikada hiç; bütün uzun videoda sözlü atıf en çok 2, nasihat/güvenlik cümlesi en çok 4, hepsi kısa ve hikâyenin içinde. Hedef: ilk 30 saniyede izleyicinin %70'i kalsın (Shorts'ta izlemeye devam %70). **Son söz (14.12.2026 00:01 kanal sahibi: "Çok çok az yapman bile izlenmeyi etkileyecekse yapma"):** ölçü sayı değil izlenme. Bir atıf ya da nasihat cümlesi izleyiciyi kaybettirebilecekse 1 tane bile konmaz; şüphede çıkar. Yalnız başlığın vaat ettiği cevap kalır. Başlığın vaat ettiği cevap (ör. "kaçmalı mısın?") kalır, ama kısa ve hikâyenin içinde, atıfsız. Kaynak, kurum ve uyarı notları yalnız açıklamaya. Tek sınır: yanlış bilgi söylenmez (yanlış bilgi yorumlarda yakalanır, güveni ve videoyu öldürür); kaynakta olmayan şey eklenmez.
 Yeni bir düşüş verisi geldikçe (izleyici-kopma-haritasi) bu listeye madde eklenir.
 
 ## 1. Senaryo yapısı (senarist, metin editörü denetler)
@@ -30,7 +37,7 @@ Yeni bir düşüş verisi geldikçe (izleyici-kopma-haritasi) bu listeye madde e
 - **Her 30–60 saniyede yeni bir "ama" dönüşü ya da soru** (bölüm başları soru olur).
 - **Orta yapı videodan videoya değişir:** efsane çürütme / vaka hikâyesi / karşılaştırma / "bir gecesi" anlatısı. Aynı iskelet art arda iki videoda kullanılmaz (YouTube "özgün olmayan içerik" riski).
 - **Türkiye'ye özgü bilgi her videoda:** yerel adlar, yöresel inanış (kökeniyle, saygıyla anlatılır; dinî inançla alay edilmez), Türkiye'de görüldüğü bölgeler.
-- **Kapanış:** "abone olun" yok. Son 15–20 saniye aynı konu grubundaki sıradaki videoyu bir soruyla açar; sabit kapanış cümlesi: **"Komşunu tanı."**
+- **Kapanış:** "abone olun" yok (GÜNCEL 13.12.2026 18:00: abone cümlesi yalnız EN SON cümle, "Komşunu tanı." ondan hemen önce; madde 0/13). Son 15–20 saniye aynı konu grubundaki sıradaki videoyu bir soruyla açar; sabit kapanış cümlesi: **"Komşunu tanı."**
 - Korku dili yok ("Seni öldürür!" gibi). "Korkutucu ama zararsız" çerçevesi serbest.
 
 ## 2. Kanca (ilk 30 saniye)
@@ -38,6 +45,19 @@ Yeni bir düşüş verisi geldikçe (izleyici-kopma-haritasi) bu listeye madde e
 - 5–15 sn: karşı kanıtın en çarpıcı görüntüsü (tercihen gerçek iNaturalist/Commons fotoğrafı) + bir soru aç.
 - 15–30 sn: videonun vaadi (ne öğreneceğini söyle), cevabı verme.
 - Shorts'ta verilen vaat, bağlı uzun videonun ilk 5–10 saniyesinde karşılanır.
+
+### 2a. Uzun video açılış kalıbı (13.12.2026 18:44, kanal sahibi kararı: "bundan sonra açılışı bu şekilde kural ekle"; kaynak: FAUNABLINK ve Paleoz transkriptleri, kanal/veri/rakip_anlatim_2026-12-13.md; ilk uygulama 17-boz-ayi)
+Her uzun video şu sırayla açılır:
+1. **0. sn – hayvan + üstünlük:** İlk kare hayvanın yüzü. İlk cümle "Bu bir X." ve tek bir üstünlük ya da şaşırtıcı ölçü verir ("Türkiye'de ondan büyük yabani kara memelisi yok.").
+2. **Tarihli gerçek olay ve en sert doğru ayrıntı:** Ay, yıl, yer ve geçmiş zaman kullanılır. Olayın çarpıcı SONUCU hemen söylenir ("Ayı onu dizinin altından ısırdı."). Bu cevap değil kancadır. Ayrıntı kaynak sayfasında birebir yazılı olmalıdır. Abartı yasak, en sert doğru ayrıntı serbest.
+3. **Başlıktaki soru:** "O anda çoğumuzun aklından aynı soru geçer: …?"
+4. **Bize bağla:** "Bu hayvan yalnız orada yaşamıyor; … senin köyünün kıyısında da."
+5. **Kanıt sözü (kanal selamı YOK):** "Bugün korku hikâyelerini bir kenara bırakıp kayıtlara ve araştırmalara kulak vereceğiz." 13.12.2026 22:26 kanal sahibi: "Avludaki Komşular'a hoş geldin" kancayı bölüyor. FAUNABLINK ilk 2 dakikada kanal adını hiç söylemiyor. Kanal adı yalnız filigranda ve kapakta.
+6. **Görev cümlesi + ters köşe sorusu:** "X'in üç yolunu izleyeceğiz…" ve "Oysa … Peki neden …?"
+7. **Açık döngü:** "Sonunda da o grubun / o kişinin ne yaptığını göreceğiz." Asıl cevap (ne yapılmalı, olay nasıl bitti) videonun sonuna saklanır. Kapanışta bu olaya dönülür.
+- Girişte sonuç verilir, cevap verilmez. "Kaçma, sprey kullan" gibi asıl cevap girişte YASAKTIR.
+- Giriş en geç 0:40'ta biter.
+- Olay yoksa (tarihli kayıt bulunamazsa) 2. adımda kaynaklı en çarpıcı tek bulgu kullanılır. Varsayımsal "Düşün:" sahnesiyle açılmaz.
 
 ## 3. Başlık (paketleme, metin editörü denetler)
 - Arama sorgusu başlıkta birebir: "Yarasa Saça Yapışır mı?", "Kurbağaya Dokunmak Siğil Yapar mı?".
@@ -103,7 +123,7 @@ Kurbağa–siğil ✓, yarasa "saça yapışır mı?" ✓, karga zekâ ✓, kirp
 ## 13. Abone kuralları (24 Kasım; kaynak: hayvan-kanali/reports/Büyük kanalların abone stratejileri.md, kanal sahibi onayı)
 Ana bulgu: abone getiren şey "abone ol" cümlesi değil, tekrar eden bir VAAT (adı konmuş seri, tanınır anlatıcı, sabit başlık/kapanış). Donca ve Ankaralı Belgeselci 10.000 izlenmede 100+ abone; kimliksiz Böcek-3 ≈24.
 - **Vaat cümlesi (her yerde birebir):** "Yanlış Tanınan Komşular: evinin çevresindeki hayvanlar hakkındaki bir yanlışı her hafta düzeltiyoruz. Komşunu tanı." Fragman, kanal açıklaması, abone çağrısı ve Shorts kapanışında aynı söz.
-- **Sözlü abone çağrısı (uzun video, tek kez):** ilk değer anının hemen ardından (ilk kanıt ya da ilk ödül verildikten sonra, ≈0:40–1:10), ilk 30 saniyede değil: "Böyle bir yanlışı her hafta düzeltiyoruz; sıradakini kaçırmamak için abone ol, salı ve cumartesi akşamı yeni komşu geliyor." Kapanışta ikinci çağrı yok; kapanış sıradaki soruyu açar ve "Komşunu tanı." ile biter. (İzleyicinin çoğu sona ulaşmıyor: ort. izleme %18.)
+- **Sözlü abone çağrısı — yalnız EN SON cümle (13.12.2026 18:00; kural 0/13). Öncesi: 11:55'te tümden kaldırılmıştı. Eski metin:** ilk değer anının hemen ardından (ilk kanıt ya da ilk ödül verildikten sonra, ≈0:40–1:10), ilk 30 saniyede değil: "Böyle bir yanlışı her hafta düzeltiyoruz; sıradakini kaçırmamak için abone ol, salı ve cumartesi akşamı yeni komşu geliyor." Kapanışta ikinci çağrı yok; kapanış sıradaki soruyu açar ve "Komşunu tanı." ile biter. (İzleyicinin çoğu sona ulaşmıyor: ort. izleme %18.)
 - **Shorts köprüsü:** son cümle "Tam hikâye bağlantıda." ya da "Tam videosu kanalımızda." + İlgili video her Shorts'ta zorunlu; uzun videonun ilk 5–10 sn'si Shorts vaadini karşılar. Teslim notunda Shorts → uzun video eşlemesi yazılır.
 - **Alt seri "X yapıyorsa Y değildir":** en iyi Shorts ("Göz Kırpıyorsa Yılan Değildir", 4 abone) kalıbından türetilir; yalnızca bilgi kontrolünden geçmiş cümlelerle.
 - **Yöresel ad ritüeli:** her videoda yöresel ad sorulur; bir sonraki videoda bir iki yanıt yalnızca yöre adıyla okunur ("Konya'dan bir izleyici…"), kullanıcı adı okunmaz.

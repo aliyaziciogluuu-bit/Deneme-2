@@ -14,6 +14,7 @@ Türler (grafikler.json > "grafikler": [{"ad":..., "tur":..., ...}]):
   zaman   {"ust","noktalar":[["Hitit dönemi","alt yazı"],...]}   zaman çizgisi (yıl yazılmaz, yalnız verilen metin)
   egri    {"ust","a":[..],"b":[..],"a_ad","b_ad"}       iki eğri (başarı düzleşmesi); veriler 0-1 arası serbest
   harita_ok {"kapali":["AĞIL","AÇIK MERA"],"acik":"GERİDE KALAN","soru"}   üç oklu "yol" kartı
+            ("acik": [..] liste olursa hepsi altın/açık; "hedef": sağdaki noktaların altına yazı)
   liste   {"ust","maddeler":[...]}                      maddeli kart (ör. bilmediklerimiz)
   harita  {"ust","arka":"gorseller/_harita_xxx.png","ters":false,"noktalar":[[x,y,"ad"],...]}  Commons boş harita + altın noktalar (x,y 0-1)
 Yalnız kaynakta geçen rakam yazılır; rakamı kart üretmek için uydurma.
@@ -147,7 +148,12 @@ def harita_ok(a):
         cx, cy = 2020 + (k % 3) * 90, 620 + (k // 3) * 90
         d.ellipse((cx - 34, cy - 34, cx + 34, cy + 34), fill=BEYAZ)
     d.ellipse((220, 640, 330, 750), fill=(150, 160, 175))  # kurt: yalın gri daire (simge)
-    yollar = [(x, False) for x in a.get("kapali", [])] + [(a["acik"], True)]
+    acik = a["acik"] if isinstance(a["acik"], list) else [a["acik"]]  # 12.12: liste verilirse hepsi açık yol (boz ayı)
+    yollar = [(x, False) for x in a.get("kapali", [])] + [(x, True) for x in acik]
+    if a.get("kaynak"):
+        yaz(d, (275, 820), a["kaynak"], f(56), BEYAZ)
+    if a.get("hedef"):
+        yaz(d, (2110, 930), a["hedef"], f(56), BEYAZ)
     for i, (ad, acik) in enumerate(yollar):
         y = 430 + i * 290
         renk = ALTIN if acik else (70, 84, 120)

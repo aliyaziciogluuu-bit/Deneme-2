@@ -1,0 +1,86 @@
+{
+ "sorgu": "iNaturalist: Sus scrofa (Türkiye)",
+ "video": false,
+ "adaylar": [
+  {
+   "n": 1,
+   "dosya": "oy_domuz_1.jpg",
+   "baslik": "iNaturalist gözlem 234669526 (Sus scrofa)",
+   "sayfa": "https://www.inaturalist.org/observations/234669526",
+   "yazar": "© Biray Pinar, some rights reserved (CC BY)",
+   "lisans": "CC BY",
+   "boyut": "1643x928",
+   "aciklama": "Çeşme/İzmir, Türkiye"
+  },
+  {
+   "n": 2,
+   "dosya": "oy_domuz_2.jpg",
+   "baslik": "iNaturalist gözlem 121703259 (Sus scrofa)",
+   "sayfa": "https://www.inaturalist.org/observations/121703259",
+   "yazar": "© Ben Costamagna, some rights reserved (CC BY)",
+   "lisans": "CC BY",
+   "boyut": "2048x1536",
+   "aciklama": "Senirkent, Isparta, Turkey"
+  },
+  {
+   "n": 3,
+   "dosya": "oy_domuz_3.jpg",
+   "baslik": "iNaturalist gözlem 249353991 (Sus scrofa)",
+   "sayfa": "https://www.inaturalist.org/observations/249353991",
+   "yazar": "© engagenosey, some rights reserved (CC BY)",
+   "lisans": "CC BY",
+   "boyut": "1152x2048",
+   "aciklama": "Каш, Andifli, 07580 Kaş/Анталия, Турция"
+  },
+  {
+   "n": 4,
+   "dosya": "oy_domuz_4.jpg",
+   "baslik": "iNaturalist gözlem 364053642 (Sus scrofa libycus)",
+   "sayfa": "https://www.inaturalist.org/observations/364053642",
+   "yazar": "© Selim Türeli, some rights reserved (CC BY)",
+   "lisans": "CC BY",
+   "boyut": "1290x1801",
+   "aciklama": "Bozbük Merkez Sk., Milas, Muğla, TR"
+  },
+  {
+   "n": 5,
+   "dosya": "oy_domuz_5.jpg",
+   "baslik": "iNaturalist gözlem 384934380 (Sus scrofa libycus)",
+   "sayfa": "https://www.inaturalist.org/observations/384934380",
+   "yazar": "no rights reserved",
+   "lisans": "CC0",
+   "boyut": "945x2048",
+   "aciklama": "Germiyan Deniz Sitesi, Germiyan, 35937 Çeşme/İzmir, Türkiye"
+  },
+  {
+   "n": 6,
+   "dosya": "oy_domuz_6.jpg",
+   "baslik": "iNaturalist gözlem 321395170 (Sus scrofa)",
+   "sayfa": "https://www.inaturalist.org/observations/321395170",
+   "yazar": "© Biray Pinar, some rights reserved (CC BY)",
+   "lisans": "CC BY",
+   "boyut": "1536x2048",
+   "aciklama": "18041. Sk., Cesme, İzmir, TR"
+  },
+  {
+   "n": 7,
+   "dosya": "oy_domuz_7.jpg",
+   "baslik": "iNaturalist gözlem 317461950 (Sus scrofa)",
+   "sayfa": "https://www.inaturalist.org/observations/317461950",
+   "yazar": "© Serdar Ölez, some rights reserved (CC BY-SA)",
+   "lisans": "CC BY SA",
+   "boyut": "2048x1536",
+   "aciklama": "Kuşadası/Aydın, Türkiye"
+  },
+  {
+   "n": 8,
+   "dosya": "oy_domuz_8.jpg",
+   "baslik": "iNaturalist gözlem 336480678 (Sus scrofa)",
+   "sayfa": "https://www.inaturalist.org/observations/336480678",
+   "yazar": "© Umut Nuri Erdoğan, some rights reserved (CC BY)",
+   "lisans": "CC BY",
+   "boyut": "1536x2048",
+   "aciklama": "Salihli/Manisa, Türkiye"
+  }
+ ]
+}

@@ -9,6 +9,7 @@ Kullanım (hayvan-kanali/ içinde; ajanlar dahil herkes video.py yerine bunu kul
   python3 hat.py uret 06-karga 06-karga/shorts/s1-maske   # her klasör için video.py + son_kontrol.py
   python3 hat.py onizleme 03-kirpi                        # video.py --onizleme (sıraya girer)
   python3 hat.py kapak 06-karga                           # video.py --kapak (sıraya girer)
+  python3 hat.py kontrol 17-boz-ayi                       # yalnız son_kontrol.py (video hazırsa; 13 Ara)
   python3 hat.py durum                                    # şu an çalışan iş ve boş yer
 
 Çıktı: her klasör için tek satırlık sonuç (GEÇTİ / KALDI) ve 1 kelimeden fazla duyulan farklar.
@@ -52,7 +53,7 @@ def calistir(komut, klasor):
 
 
 def main():
-    if len(sys.argv) < 2 or sys.argv[1] not in ("uret", "onizleme", "kapak", "durum"):
+    if len(sys.argv) < 2 or sys.argv[1] not in ("uret", "onizleme", "kapak", "kontrol", "durum"):
         raise SystemExit(__doc__)
     is_ = sys.argv[1]
     if is_ == "durum":
@@ -70,6 +71,8 @@ def main():
             denetlenen = set()
             for d in klasorler:
                 ana = "/".join(d.split("/")[:2]) if d.startswith(("deneme-3d/", "yeni-kanal/")) else d.split("/")[0]  # 3 Ara: Zack klasörleri deneme-3d/<ad>; 4 Ara: yeni-kanal/<ad>
+                if d.rstrip("/").split("/")[-1].startswith(("onizleme_", "ilk1dk")):  # 12 Ara: kısa önizleme klasörü kendi senaryosuyla denetlenir (ana video henüz seslendirilmedi)
+                    ana = d.rstrip("/")
                 if is_ == "uret" and ana not in denetlenen:  # otomatik bekçi: oluşturmadan önce makinenin yakalayabileceği hatalar
                     denetlenen.add(ana)
                     ok = subprocess.run([sys.executable, "otomatik.py", "kontrol", ana, "--onkontrol"], cwd=KOK, capture_output=True, text=True)
@@ -91,12 +94,13 @@ def main():
                     if kod:
                         print(cikti[-800:])
                     continue
-                kod, cikti = calistir(["video.py", d], d)
-                son = [l for l in cikti.splitlines() if l.strip()][-1:] or [""]
-                print(f"== {d}: {son[0]}")
-                if kod:
-                    print(cikti[-800:])
-                    continue
+                if is_ != "kontrol":
+                    kod, cikti = calistir(["video.py", d], d)
+                    son = [l for l in cikti.splitlines() if l.strip()][-1:] or [""]
+                    print(f"== {d}: {son[0]}")
+                    if kod:
+                        print(cikti[-800:])
+                        continue
                 kod, cikti = calistir(["son_kontrol.py", d], d)
                 for l in cikti.splitlines():
                     if "KALDI" in l or "SONUÇ" in l or "birebir" in l:

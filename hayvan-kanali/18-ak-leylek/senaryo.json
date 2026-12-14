@@ -1,0 +1,541 @@
+{
+  "baslik": "Boynunda Mızrakla Dönen Kuş | Ak Leylek",
+  "not": "18. video: 'Dev ve Rekor / Göçün Gizemi' (kanal sahibi, 14.12.2026: rakip kanal yöntemi birebir). Plan: kanal/plan_ak_leylek.md. 51.958 (Boğaz 2006 ilkbahar) Sandgrouse PDF'inden doğrulandı ve kullanıldı. Yaren 2026 gelişi NTV/AA'dan (24 Şubat). Spektrum ve BirdLife bu oturumda erişilemedi (kullanılmadı). Açılış 2a'nın yedi adımı; abone çağrısı yalnız EN SON cümle (13.12.2026 18:00 kanal sahibi: 'hiçbir eksik olmasın'; Paleoz kalıbı), ondan önce 'Komşunu tanı.' (14.12.2026 01:20 akış ön denetimi: ≈270 → 160 cümle). Kullanılmayan sayılar (risk tablosu): Belen, Yaren'in yaşı ve kaçıncı yıl olduğu (NTV 15. yıl diyor, Vikipedi 2010 başlangıcıyla 17 çıkıyor; tutmuyor), Beşnumara ve 'uydu vericili tek leylek', Prag ödülü, Eskikaraağaç yuva sayısı. Mızrak boyu 'yaklaşık yetmiş beş santimetre' (Rostock birincil sayfası okunamadı). Olay mevsimi: Audubon ilkbahar, Vikipedi yaz diyor; videoda bahar. 339.000 (1972) 'en çok' diye verildi, 2007 ile karşılaştırma yok. Cümle-kaynak eşlemesi: kaynak_eslesme.md. Sıradaki komşu cümlesi 17-boz-ayı ile aynı (yılan); patron yayın sırasına göre değiştirir.",
+  "aciklama": "Bin sekiz yüz yirmi iki yılında Almanya'da bir ak leylek, boynunda Afrika'dan getirdiği sanılan bir mızrakla bulundu. Leylekler kışın nereye gidiyor? Bu videoda o mızrağın hikâyesini, halkalarla çizilen göç yolunu, İstanbul Boğazı'ndan geçen yüz binlerce leyleği, uydu vericili gençleri, göçü bırakan leylekleri ve Bursa'da her bahar bir balıkçının kayığına konan Yaren'i anlatıyoruz. Sonunda da o mızrağın bugün nerede durduğuna bakıyoruz.\n\nYanlış Tanınan Komşular: evinin çevresindeki hayvanlar hakkındaki bir yanlışı düzeltiyoruz. Komşunu tanı.\n\nÖğretmenler ve veliler: bu videoyu derste ve evde kullanabilirsiniz; kaynaklar aşağıda.\n\nBu videoda ak leylek (Ciconia ciconia): leylekler kışın nereye gidiyor, göç yolu nerede, Boğaz'dan neden geçiyor, hacı leylek ne demek, leylek yuvası neden çoğu zaman aynı yere kuruluyor, Yaren kim.\n\nNOTLAR\nMızraklı leylek anlatımındaki görüntüler çizimdir; gerçek fotoğraf değildir. Seslendirme yapay zekâ sesidir.\n\nNot: Mızrak boyu için Rostock Üniversitesi'nin kendi sayfası okunamadı; ölçü iki yayına dayanıyor ve yaklaşık verildi. Olayın mevsimi yayınlarda bahar ya da yaz olarak değişiyor; videoda mevsim söylenmedi. Boğaz sayıları 1972 ve 2007 yıllarına aittir; güncel yıllık sayım değildir ve gözlem günleri yıldan yıla farklıdır. Almanya, Avusturya ve Portekiz çalışmaları Türkiye'deki leylekleri temsil etmez. Sahra'nın güneyindeki avcılık ölümü yalnızca on iki vericili genç leyleğe dayanır. Yaren'in her yıl aynı kuş olduğunu gösteren bir bilimsel kaynak bulamadık; bu, Adem Yılmaz'ın anlatımıdır. Almanca adı 'ok leylek' anlamına gelir; kaynaklar nesneyi bazen ok, bazen mızrak diye anlatıyor ve boyunu yaklaşık yetmiş beş santimetre olarak veriyor.",
+  "yorum_sorusu": "Senin oralarda leyleğe ne derler? Köyünün adını da yorumlara yaz.",
+  "kaynaklar": [
+    "Paige Curtis. What This Gruesome Stork Taught Us About Bird Migration. Audubon magazine, 30 Ekim 2023. audubon.org/magazine/what-gruesome-stork-taught-us-about-bird-migration",
+    "Vikipedi (İngilizce): Pfeilstorch. en.wikipedia.org/wiki/Pfeilstorch",
+    "Vikipedi (İngilizce): White stork. en.wikipedia.org/wiki/White_stork",
+    "Zeynel Arslangündoğdu (2011). Autumn-2007 Migration of Soaring Birds Across the Bosphorus, Turkey. Journal of the Faculty of Forestry, Istanbul University 61 (2): 39-44. dergipark.org.tr/en/download/article-file/175541",
+    "Yachang Cheng, Wolfgang Fiedler, Martin Wikelski, Andrea Flack (2019). \"Closer‐to‐home\" strategy benefits juvenile survival in a long‐distance migratory bird. Ecology and Evolution 9(16): 8945–8952. DOI 10.1002/ece3.5395. pmc.ncbi.nlm.nih.gov/articles/PMC6706183",
+    "Andrea Soriano‐Redondo, Aldina M. A. Franco, Marta Acácio, Ana Payo‐Payo, Bruno Herlander Martins, Francisco Moreira, Inês Catry (2023). Fitness, behavioral, and energetic trade‐offs of different migratory strategies in a partially migratory species. Ecology 104(10): e4151. DOI 10.1002/ecy.4151. pmc.ncbi.nlm.nih.gov/articles/PMC10909454",
+    "Vikipedi: Yaren (leylek). tr.wikipedia.org/wiki/Yaren_(leylek)",
+    "Vikipedi: Leylek. tr.wikipedia.org/wiki/Leylek",
+    "Özkan Üner, Kerem Ali Boyla, Ergün Bacak, Ertuğrul Birel, İlhan Çelikoba, Cem Dalyan, Evrim Tabur, Ümit Yardım (2010). Spring migration of soaring birds over the Bosphorus, Turkey, in 2006. Sandgrouse 32: 20–33. osme.org/wp-content/uploads/2019/10/5_Uner_et_al_Sandgrouse32-1_20-33_comp.pdf",
+    "Anadolu Ajansı / NTV (27.02.2026). Türkiye'nin merakla beklediği Yaren Leylek geldi. Adem Amca ile Yaren'in buluşması 15. yılda da gerçekleşti. ntv.com.tr/galeri/turkiye/turkiyenin-merakla-bekledigi-yaren-leylek-geldi-adem-amca-ile-yarenin-bulusmasi-15-yilda-da-gerceklesti-1713807"
+  ],
+  "etiketler": [
+    "leylekler kışın nereye gidiyor",
+    "ak leylek",
+    "leylek göçü",
+    "leylek göç yolu",
+    "leylek Boğaz'dan neden geçiyor",
+    "mızraklı leylek",
+    "Ciconia ciconia",
+    "hacı leylek",
+    "Yaren leylek",
+    "Eskikaraağaç Yaren",
+    "Adem Amca leylek",
+    "leylek yuvası",
+    "leylek kışı nerede geçirir",
+    "doğa belgeseli",
+    "Yanlış Tanınan Komşular",
+    "Avludaki Komşular"
+  ],
+  "kapak": {
+    "gorsel": "kapak_ak_leylek",
+    "buyuk": [
+      "BOYNUNDA MIZRAK"
+    ],
+    "kucuk": "",
+    "konum": "sol",
+    "gorsel_notu": "Yazı kapakta hayvanın yüzüne değmez. Beyaz özne (leylek, yakın plan, gün batımı ışığı) + kırmızı vurgu. Mızrağın ucu kana bulanmış gösterilmez; mızraklı kuş çizim tarzındaysa gerçek foto gibi sunulmaz."
+  },
+  "kapak_alternatifler": [
+    {
+      "ad": "A",
+      "buyuk": [
+        "MIZRAKLI LEYLEK"
+      ],
+      "kucuk": "",
+      "konum": "sol"
+    },
+    {
+      "ad": "C",
+      "buyuk": [
+        "KIŞIN NEREDE?"
+      ],
+      "kucuk": "",
+      "konum": "sol"
+    },
+    {
+      "ad": "Y (yazısız)",
+      "buyuk": [],
+      "kucuk": "",
+      "konum": "yok",
+      "gorsel_notu": "Göz hizasında, gün batımı ışığında, kanatları tam açık, kameraya doğru süzülen tek leylek. Yazı, logo, ok yok. Test ve karşılaştır: A – B – C ya da A – yazısız."
+    }
+  ],
+  "ambiyans": {
+    "dosya": "../sesler/boz_muzik_km.ogg",
+    "seviye": 0.14,
+    "kaynak": "Müzik: Kevin MacLeod, \"Deep Haze\" ve \"Despair and Triumph\" (incompetech.com), CC BY 4.0",
+    "not": "Bütün videoda müzik (13.12.2026 dersi). Rüzgâr ve kanat sesi alt katmanı yapımcıda."
+  },
+  "baslik_secenekleri": [
+    "Boynunda Mızrakla Dönen Kuş | Ak Leylek",
+    "Leylekler Kışın Nereye Gidiyor? Cevabı Bir Mızrak Verdi | Ak Leylek",
+    "Leyleklerin Gizli Yolu: Boğaz'dan Geçen Yüz Binler | Ak Leylek",
+    "Göçmen Kuş Göçü Bırakır mı? Leylekler Neden Artık Gitmiyor | Ak Leylek",
+    "Bursa'da Bir Leylek Her Bahar Aynı Kayığa Konuyor | Ak Leylek"
+  ],
+  "baslik_notu": "Öneri 1; A/B için 1 ve 2. Başlık 4 Portekiz örneğini bütün leyleklere genelleme gibi okutabilir, tercih edilmez. 'Leylek Baba', şarkı, çizgi film kelimeleri yok (arama çocuk içeriğiyle dolu).",
+  "bitis_ekrani_notu": "Bitiş ekranı: sıradaki video + abone ol. Son 10–15 saniyede ('Sıradaki komşu: …' + 'Komşunu tanı.') ekranda YouTube bitiş ekranı için boş alan kalır.",
+  "yayin": {
+    "uzun": "tarih kanal sahibi kararı",
+    "shorts": {}
+  },
+  "sahneler": [
+    {
+      "ad": "Giriş",
+      "cumleler": [
+        {
+          "yazi": "Bu bir ak leylek.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Her sonbahar Türkiye'nin üstünden yüz binlercesi geçiyor.",
+          "kaynak": [
+            2
+          ]
+        },
+        {
+          "yazi": "Bin sekiz yüz yirmi iki yılında Almanya'da bir leylek indi ve boynundan dikine bir Afrika mızrağı geçiyordu. Mızrak yaklaşık yetmiş beş santimetreydi.",
+          "kaynak": [
+            0,
+            1
+          ]
+        },
+        {
+          "yazi": "O anda çoğumuzun aklından aynı soru geçer: Leylekler kışın nereye gidiyor? Üstelik bu kuş köyünün camisinde de olabilir.",
+          "kaynak": [
+            7
+          ]
+        },
+        {
+          "yazi": "Masallara değil, kayıtlara kulak vereceğiz; yolunu üç izden süreceğiz: mızrak, Boğaz ve uydu.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Oysa bazı leylekler artık Afrika'ya hiç gitmiyor. Neden? Sonunda bir balıkçının kayığına konan leyleği de göreceğiz.",
+          "kaynak": [
+            0,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "ad": "I. Mızraklı Konuk",
+      "cumleler": [
+        {
+          "yazi": "Leylek bir toprak sahibinin arazisine inince Mecklenburg'un kasaba halkı şaşkına döndü.",
+          "ses": "Leylek bir toprak sahibinin arazisine inince Meklenburg'un kasaba halkı şaşkına döndü.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Mızrağın ucu bile yerindeydi ve kuş bu yaradan nasılsa sağ çıkmıştı, ama sonunda bir avcı onu vurdu.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Bir botanikçi mızrağın sapını inceledi ve sapın çok ince damarlı tropik bir ağaçtan yapıldığını gördü. Peki bu mızrak nereden gelmişti?",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Botanikçi bir sonuca vardı: Leylek büyük ihtimalle kışlarken yaralanmıştı ve mızrağın geldiği yer de büyük ihtimalle bugünkü Sudan'ın bulunduğu Yukarı Nil bölgesiydi.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "O bölgede bu tür mızraklar av ve savaşta kullanılıyordu, yani leylek boynunda bir Afrika mızrağıyla Almanya'ya dönmüştü.",
+          "kaynak": [
+            0,
+            1
+          ]
+        },
+        {
+          "yazi": "Peki o yıllarda insanlar kuşların kışın nereye gittiğini sanıyordu? Kimine göre kuşlar kışın göl dibinde uyuyordu, kimi insanlar da kuşların Ay'a kadar gittiğini düşünüyordu.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Bir de kuşların başka kuşlara ya da farelere dönüştüğünü düşünenler vardı ve bu fikirleri zamanın bazı hayvan bilimcileri bile savunuyordu.",
+          "kaynak": [
+            1
+          ]
+        },
+        {
+          "yazi": "Mızraklı leylek, uzun göçün ilk somut kanıtı sayılıyor, üstelik tek de değildi: Almanya'da yaklaşık yirmi beş oklu ya da mızraklı leylek belgelendi.",
+          "kaynak": [
+            0,
+            1
+          ]
+        },
+        {
+          "yazi": "Peki leyleklerin yolunu nasıl haritaya döktüler?",
+          "kaynak": []
+        }
+      ]
+    },
+    {
+      "ad": "II. Halkalar",
+      "cumleler": [
+        {
+          "yazi": "Kuşlara halka takıldı ve böylece tek tek kuşlar izlenebildi. Kaç leylek halkalandı dersin?",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "İkinci Dünya Savaşı'na kadar yaklaşık yüz bin leylek halkalandı. Halkalı leylekler nereye gidiyordu?",
+          "kaynak": [
+            2
+          ]
+        },
+        {
+          "yazi": "Orta Avrupa'dan çıkan leylekler iki yoldan birini seçiyor: Doğu yolu İstanbul Boğazı'ndan, batı yolu Cebelitarık Boğazı'ndan geçiyor.",
+          "kaynak": [
+            2
+          ]
+        },
+        {
+          "yazi": "Doğu yolu batı yolundan iki kat uzun. Peki hangisi daha çabuk? Leylekler kışlağa iki yoldan da aynı sürede varıyor.",
+          "kaynak": [
+            2
+          ]
+        },
+        {
+          "yazi": "Kimse yol göstermiyorsa, leylek yönünü nereden biliyor? Genç leylekler ilk güz yolculuğuna, kalıtımla gelen bir yönde çıkıyor, hatta insan elinde büyütülenler bile güneye yöneldi.",
+          "kaynak": [
+            2
+          ]
+        },
+        {
+          "yazi": "Rüzgâr genç leylekleri yoldan saptırırsa ne olur dersin? Genç leylek rüzgârla yolundan sapınca yönünü düzeltemiyor, ama böyle bir kuş yeni bir kışlağa varabiliyor.",
+          "kaynak": [
+            2
+          ]
+        },
+        {
+          "yazi": "Yetişkinler bölgeyi tanıdığı için rüzgâra rağmen yönünü koruyabiliyor. Peki leylek neden denizi aşmayıp Boğaz'a koşuyor?",
+          "kaynak": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "ad": "III. Boğaz",
+      "cumleler": [
+        {
+          "yazi": "Cevap, gözle görünmeyen bir şeyde: sıcak hava, çünkü leylek kanat çırpmak yerine süzülüyor ve süzülmek için yükselen sıcak hava akımlarına ihtiyacı var.",
+          "kaynak": [
+            2
+          ]
+        },
+        {
+          "yazi": "Bu sıcak hava akımları denizin üstünde oluşmuyor, bu yüzden leylekler denizi aşmak yerine karadan dolaşıyor.",
+          "kaynak": [
+            2
+          ]
+        },
+        {
+          "yazi": "En kısa yol çoğu zaman Akdeniz'in üstünden geçerdi. Peki kanat çırpmak ne kadar yorucu?",
+          "kaynak": [
+            2
+          ]
+        },
+        {
+          "yazi": "Kanat çırpmanın, süzülmekten yirmi üç kat fazla yağ yaktığı hesaplanıyor. Sürüler sıcak havada daireler çizerek yükseliyor, tepeye varınca da kanat çırpmadan süzülerek yollarına devam ediyorlar.",
+          "kaynak": [
+            2,
+            3,
+            7
+          ]
+        },
+        {
+          "yazi": "Hiçbiri denizi göze almaz mı? Bazen biri alıyor: Danimarka'da yuvasında halkalanan genç bir leylek İngiltere'de ortaya çıktı, sonra Madeira Adası'na kötü durumda vardı.",
+          "ses": "Hiçbiri denizi göze almaz mı? Bazen biri alıyor: Danimarka'da yuvasında halkalanan genç bir leylek İngiltere'de ortaya çıktı, sonra Madeyra Adası'na kötü durumda vardı.",
+          "kaynak": [
+            2
+          ]
+        },
+        {
+          "yazi": "O ada, Afrika'dan beş yüz kilometre uzakta. Peki Türkiye bu yolda neden bu kadar özel?",
+          "kaynak": [
+            2
+          ]
+        },
+        {
+          "yazi": "Türkiye, Doğu Avrupa ile Afrika arasındaki en kısa kara bağlantılarından biri ve Orta ve Doğu Avrupa leyleklerinin çoğu Anadolu'nun üstünden geçiyor.",
+          "kaynak": [
+            3
+          ]
+        },
+        {
+          "yazi": "Süzülen kuşlar en kısa deniz geçişini seçiyor: İstanbul ve Çanakkale boğazları. Doğu yolundan yılda yaklaşık beş yüz otuz bin leylek geçiyor.",
+          "kaynak": [
+            2,
+            3
+          ]
+        },
+        {
+          "yazi": "Leylek, yırtıcı kuş ve pelikan sürüleri iki yüz kilometreye uzanabiliyor. Peki bu kalabalık nasıl sayılır?",
+          "kaynak": [
+            2
+          ]
+        },
+        {
+          "yazi": "İstanbul'da Büyük Çamlıca Tepesi, bu göçü sayanların gözlem noktası oldu. Bin dokuz yüz yetmiş ikide en çok üç yüz otuz dokuz bin leylek sayıldı.",
+          "kaynak": [
+            3
+          ]
+        },
+        {
+          "yazi": "Peki bu geçitten ilk kez geçen genç leylekler sağ kalabiliyor mu?",
+          "kaynak": []
+        }
+      ]
+    },
+    {
+      "ad": "IV. İlk Yolculuk",
+      "cumleler": [
+        {
+          "yazi": "Almanya ve Avusturya'da genç leyleklere güneş enerjili vericiler takıldı ve bulgulardan biri şuydu: İlk sonbahar göçü en tehlikeli dönemdi.",
+          "kaynak": [
+            4
+          ]
+        },
+        {
+          "yazi": "Bu ilk yolculukta hangi gençler daha şanslıydı? Kısa yol giden ve erken uçan gençlerin ölüm riski düşüktü.",
+          "kaynak": [
+            4
+          ]
+        },
+        {
+          "yazi": "Bursa'da da bir köyde yuvadan çıkan yavrulara halka takıldı ve Umut adlı yavrunun halkası, bir yaşını doldurmadan Bursa'ya döndüğünü gösterdi.",
+          "kaynak": [
+            6
+          ]
+        },
+        {
+          "yazi": "Afrika'ya varan leylekleri orada ne bekliyor?",
+          "kaynak": []
+        }
+      ]
+    },
+    {
+      "ad": "V. Afrika Kışlağı",
+      "cumleler": [
+        {
+          "yazi": "Kışı Kenya'dan Güney Afrika'ya uzanan savanlarda geçiriyorlar. Peki orada onları yalnız güneş mi bekliyor?",
+          "kaynak": [
+            2
+          ]
+        },
+        {
+          "yazi": "Almanya ve Avusturya'daki vericili gençlerin pek azı Sahra'nın güneyine indi ve orada kışlayan on iki gençten beşi avcılık yüzünden öldü.",
+          "kaynak": [
+            4
+          ]
+        },
+        {
+          "yazi": "Mızraklı leylekler azaldı mı? Azaldı, çünkü ok ve yayın yerini ateşli silahlar aldı, ama göç yolunda ve kışlakta çoğu yasadışı avcılık sürüyor.",
+          "kaynak": [
+            1,
+            2
+          ]
+        },
+        {
+          "yazi": "Peki bazı leylekler neden Afrika'ya hiç gitmiyor?",
+          "kaynak": []
+        }
+      ]
+    },
+    {
+      "ad": "VI. Göçü Bırakanlar",
+      "cumleler": [
+        {
+          "yazi": "Güney Portekiz'de yetmiş beş yetişkin leyleğe verici takıldı. Peki kaçı Afrika'ya gitti dersin?",
+          "kaynak": [
+            5
+          ]
+        },
+        {
+          "yazi": "Yetmiş beş leylekten yalnızca on altısı Afrika'ya göç etti, elli sekizi de kışı Güneybatı Avrupa'da geçirdi.",
+          "kaynak": [
+            5
+          ]
+        },
+        {
+          "yazi": "Neden evlerinde kalıyorlar? Çünkü çöp depoları, leylekler için önemli bir yiyecek kaynağı oldu.",
+          "kaynak": [
+            5
+          ]
+        },
+        {
+          "yazi": "Yerinde kalmak, uzun göçten daha mı kârlı? Uzun göç eden leylekler yıl boyunca binlerce kilometre fazla yol yaptı, yine de hayatta kalma şansında anlamlı bir fark bulunmadı.",
+          "kaynak": [
+            5
+          ]
+        },
+        {
+          "yazi": "Portekiz'de üreyen leylek sayısı, yirmi üç yılda üç katından fazla arttı.",
+          "kaynak": [
+            5
+          ]
+        },
+        {
+          "yazi": "Portekiz ve İspanya'da çöp depoları azalırsa, göçün yeniden artması bekleniyor, ama doğu yolundaki yüz binlerce leylek hâlâ göç ediyor.",
+          "kaynak": [
+            2,
+            5
+          ]
+        },
+        {
+          "yazi": "Bir leylek gerçekten her yıl aynı yuvaya mı dönüyor? Bunu Bursa'da bir köy yıllardır izliyor.",
+          "kaynak": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "ad": "VII. Adem Amca ve Yaren",
+      "cumleler": [
+        {
+          "yazi": "Bursa'da Eskikaraağaç adında bir köy var ve her yıl şubat sonu ya da mart başında köye bir leylek geliyor.",
+          "ses": "Bursa'da Eski Karaağaç adında bir köy var ve her yıl şubat sonu ya da mart başında köye bir leylek geliyor.",
+          "kaynak": [
+            6
+          ]
+        },
+        {
+          "yazi": "Leylek altı ay boyunca köydeki yuvasında kalıyor ve köylüler ona Yaren diyor.",
+          "kaynak": [
+            6
+          ]
+        },
+        {
+          "yazi": "Muhtar, erkek mi dişi mi bilmediği için ikisine de uyan bu adı seçti: arkadaş, dost, yoldaş, ama sonradan bu leyleğin erkek olduğu anlaşıldı.",
+          "kaynak": [
+            6
+          ]
+        },
+        {
+          "yazi": "Köyde emekli bir balıkçı yaşıyor: Adem Yılmaz, yani Adem Amca. İki bin on martında bir sabah sandalına bir leylek kondu.",
+          "kaynak": [
+            6
+          ]
+        },
+        {
+          "yazi": "Adem Amca ona yakaladığı balıklardan verdi ve o günden sonra leylek sürekli kayığa gelip onun elinden balık yedi.",
+          "kaynak": [
+            6
+          ]
+        },
+        {
+          "yazi": "Yaren köye her geldiğinde kayığa konuyor ve sonra onunla birlikte balığa çıkıyor.",
+          "kaynak": [
+            6
+          ]
+        },
+        {
+          "yazi": "İki bin yirmi altıda köye şubatın yirmi dördünde bir leylek geldi ve önce onu eşi Nazlı sandılar. Ama leylek sandala kondu: Gelen, Yaren'miş.",
+          "kaynak": [
+            9
+          ]
+        },
+        {
+          "yazi": "Köye gelen bu hep aynı leylek mi? Adem Amca öyle olduğunu söylüyor ve leyleği gagasındaki lekeden tanıyormuş.",
+          "kaynak": [
+            6
+          ]
+        },
+        {
+          "yazi": "Kayığını ya da rengini değiştirse bile leylek yine ona geliyormuş, ama sandalda Adem Amca'dan başkası olunca leylek sandala gelmiyor.",
+          "kaynak": [
+            6
+          ]
+        },
+        {
+          "yazi": "Adem Amca, leyleğin kendisine dokunmasına izin vermediğini de söylüyor. İki bin on altıda bir doğa fotoğrafçısı, bu ikiliyi fotoğrafladı.",
+          "kaynak": [
+            6
+          ]
+        },
+        {
+          "yazi": "Fotoğraflar sosyal medya yoluyla dünyaya yayıldı ve iki bin on dokuzda bu dostluk bir belgesel oldu.",
+          "kaynak": [
+            6
+          ]
+        },
+        {
+          "yazi": "O sırada Yaren sandala eşini de getirdi ve iki bin yirmi bir haziranında Yaren'in beş yavrusu yumurtadan çıktı.",
+          "kaynak": [
+            6
+          ]
+        },
+        {
+          "yazi": "Yuva çoğu zaman yıldan yıla kullanılıyor. Peki Anadolu'da leyleğe neden hacı derler?",
+          "kaynak": [
+            2
+          ]
+        },
+        {
+          "yazi": "Anadolu'da leyleğe \"hacı leylek\" ve \"hacı baba\" da deniyor. Göç eden leyleklerin Mekke'den geçtiğine inanılırdı; bu yüzden leyleğe saygıyla bakılırdı.",
+          "kaynak": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "ad": "Epilog · Mızrağın Döndüğü Yer",
+      "cumleler": [
+        {
+          "yazi": "Başa dönelim: O mızrak şimdi nerede? Mızraklı leylek bugün Rostock Üniversitesi'nin zooloji koleksiyonunda sergileniyor.",
+          "ses": "Başa dönelim: O mızrak şimdi nerede? Mızraklı leylek bugün Rostok Üniversitesi'nin zooloji koleksiyonunda sergileniyor.",
+          "kaynak": [
+            0,
+            1
+          ]
+        },
+        {
+          "yazi": "Kuşun içi doldurulmuş ve boynunda işlemeli bir Afrika mızrağı duruyor.",
+          "kaynak": [
+            1,
+            7
+          ]
+        },
+        {
+          "yazi": "Senin oralarda leyleğe ne derler? Köyünün adını da yorumlara yaz.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Sıradaki komşu: bahçendeki yılan zehirli mi, uzaktan nasıl anlarsın? Ondan sonrakini sen seç: alaca doğan mı, ebabil mi, oluklu kertenkele mi?",
+          "kaynak": []
+        },
+        {
+          "yazi": "Komşunu tanı. Bir sonraki videoyu kaçırmamak için abone ol.",
+          "kaynak": []
+        }
+      ]
+    }
+  ],
+  "beyan": "Gerçek görüntüler serbest lisanslı arşivlerden alındı. Mızraklı leylek anlatımındaki görüntüler çizimdir, gerçek fotoğraf değildir. Grafik kartları kanal yapımıdır. Seslendirme yapay zekâ sesidir.",
+  "ses_adi": "Algenib",
+  "uslup": "Turkish nature documentary narrator, like a famous TV documentary voice, deep, warm, slow and confident, natural breathing, native Istanbul Turkish",
+  "dogal_akis": true,
+  "filigran": "AVLU"
+}

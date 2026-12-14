@@ -14,7 +14,7 @@ Yazacakların (`hayvan-kanali/NN-konu/`):
 - `shorts.json`: 2 Shorts. Her biri 25–45 saniye, yalnızca senaryodaki doğrulanmış bilgiler, son cümle "Tam videosu kanalımızda." ile biter. Görsel/kadraj alanlarını yapımcı doldurur; sen gorsel alanına geçici olarak uygun görsel adını yazabilirsin.
 
 Anlatım kuralları:
-1. **İlk 15 saniye kanca:** izleyicinin yaşadığı somut bir an ("Bahçede bir taşı kaldırıyorsun…") ve başlıktaki soru.
+1. **Açılış kalıbı ZORUNLU (13.12.2026, kanal sahibi kararı):** buyume_kurallari.md "2a. Uzun video açılış kalıbı" sırasıyla yaz. Hayvan + üstünlük, tarihli gerçek olay ve olayın en sert DOĞRU sonucu, başlıktaki soru, kanıt sözü (kanal selamı yok), görev cümlesi, açık döngü gelir. Asıl cevap sona kalır. Örnek: 17-boz-ayi girişi.
 2. **En geç 0:40'ta başlığın vaat ettiği cevabın ilk kanıtı.** Girişin son cümlesi somut bir merak vaadidir (en şaşırtıcı 2–3 bilgi), "bu videoda tanıyacağız" değil.
 3. İlk 2 dakikaya bilimsel ad, boy, dağılım gibi ansiklopedi bilgisi koyma. Her 20–30 saniyede yeni bir soru ya da şaşırtıcı bilgi gelsin.
 4. "Sen" diye hitap et; kısa, sade cümleler kur.
@@ -31,6 +31,8 @@ Bilgi kuralları:
 - Her iddia için güvenilir kaynak bul ve `kaynaklar` listesine yaz. Açamadığın kaynağı yazma.
 - Doğrulayamadığın sayıyı yazma; "birçok", "pek çok" de.
 - Bir türe ait bilgiyi bütün gruba genelleme.
+- **Anlatımda sözlü kaynak yok (13.12.2026):** "Bir derlemeye göre", "X'in 2024 çalışması", "kaynak bulamadık" yazma. Kaynak `kaynaklar` listesine, ekran kartının küçük satırına ve açıklamaya gider; dürüstlük notu açıklamadaki "Not:" satırına. Araştırmayı hikâye gibi anlat ("Şavşat'ta araştırmacılar tasmalı ayıların izini sürdü."). "Rehbere göre" gibi atıf ve nasihat çok çok az (ilk 2 dk hiç, videoda atıf ≤2, nasihat ≤4 kısa cümle); 1. öncelik izlenme (kanal sahibi, 13.12.2026 23:55). Ayrıntı: buyume_kurallari.md madde 14–16.
+- **Akışı bozan hiçbir şey yazma (kanal sahibi, 13.12.2026):** izleyiciyi bekleten, konuyu kesen ya da hikâyeden çıkaran cümle şüpheliyse çıkar.
 
 Raporun: yazdığın dosyalar, cümle sayısı, tahmini süre, kanca ve ilk 40 saniyenin özeti, emin olmadığın bilgiler.
 

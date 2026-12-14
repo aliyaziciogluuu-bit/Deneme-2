@@ -4,7 +4,7 @@ Kullanım:  python metin_kontrol.py 05-baykus        # senaryo.json + shorts.jso
 Çıkış kodu: HATA varsa 1 (seslendirmeye geçilmez), yalnızca UYARI varsa 0.
 
 Denetimler (her biri dersler defterindeki bir olaydan doğdu):
-  HATA  : "ise" kalıbı · seslendirilen metinde rakam · telefon numarası / "Alo" hattı · Shorts son cümlesi
+  HATA  : uzun videoda sözlü abone çağrısı (son cümle hariç) · "ise" kalıbı · seslendirilen metinde rakam · telefon numarası / "Alo" hattı · Shorts son cümlesi
           "Tam videosu kanalımızda." değil · Shorts'ta uzun videodaki risk grubu uyarısı eksik
   UYARI : 18 kelimeden uzun cümle · art arda aynı kelimeyle başlayan cümle (Ama… Ama…) · art arda iki cümlede aynı
           özel ad ya da içerik kelimesi · ilk soru 10 sn'den geç · ilk 90 sn'de ansiklopedi kalıbı (bilimsel ad,
@@ -64,6 +64,14 @@ def cumle_denetle(yer, c, onceki):
             ekle("UYARI", yer, f"önceki cümleyle tekrar eden kelimeler: {', '.join(sorted(ortak))}")
 
 
+SOZLU_KAYNAK = re.compile(r"(derleme|makale|araştırma|çalışma|kaynak|rapor|araştırmacı|bilim insan|uzman)\w*\s+göre"
+                          r"|\bbir (türk |başka )?(derleme|makale|araştırma|çalışma)(si|sı)?\b"
+                          r"|(makale|derleme|bildiri)(si)?\s+(bunu|şunu|bulmuş|yazıyor|yazmıyor)"
+                          r"|(kaynak|çalışma)\w*\s+bulamadık"
+                          r"|(rehber|servis|biyolog|görevli|uzman)[\w']*\s+göre|garanti etmiyor|şube müdürlüğü"
+                          r"|\böner(il)?iyor\b|\bönermiyor\b|\brehber\b|güncel veri eksik|kimse bilmiyor", re.I)  # 14 Ara 00:45 kare taraması  # 23:55 madde 16
+
+
 def uzun_video(klasor, sen):
     rapor = {}
     if (klasor / "ses" / "rapor.json").exists():
@@ -84,6 +92,14 @@ def uzun_video(klasor, sen):
                     ekle("UYARI", f"uzun {son_soru_i:03d}–{i:03d} ({int(son_soru_t) // 60}:{int(son_soru_t) % 60:02d}–{int(t) // 60}:{int(t) % 60:02d})",
                          f"{t - son_soru_t:.0f} sn boyunca soru yok (ilk 3 dakikada hedef: en çok 40 sn; yarasa, kirpi ve kargada izleyici kaybı riski)")
                 son_soru_t, son_soru_i = t, i
+            son_cumle = i == sum(len(x["cumleler"]) for x in sen["sahneler"]) - 1
+            if re.search(r"abone|her hafta düzeltiyoruz", c["yazi"], re.I) and not son_cumle and not pathlib.Path(klasor).name.startswith("00-"):  # 00-fragman: kanal fragmanı, abone çağrısı serbest (14 Ara)
+                # 13 Ara kanal sahibi: "kitle burada gider" (videonun ortasındaki çağrı). 13 Ara 18:05: rakip transkriptleri
+                # (FAUNABLINK, Paleoz) abone cümlesini yalnız EN SON cümlede söylüyor; kanal sahibi "hiçbir eksik olmasın" → son cümlede serbest
+                ekle("HATA", yer, "uzun videoda sözlü abone/vaat çağrısı yasak; yalnız videonun en son cümlesinde olabilir")
+            if SOZLU_KAYNAK.search(c["yazi"]):
+                # 13 Ara 23:54 kanal sahibi: sözlü kaynak akışı bozuyor (kangal 0:32 "Bir Türk makalesi…" %78→%62); kaynak ekran kartına ve açıklamaya
+                ekle("HATA" if t < 120 else "UYARI", yer, "anlatımda sözlü kaynak ya da 'kaynak bulamadık' notu; ekran kartına ve açıklamaya taşı (buyume_kurallari 14)")
             if t < 90:
                 for d in ANSIKLOPEDI:
                     if re.search(d, c["yazi"]):

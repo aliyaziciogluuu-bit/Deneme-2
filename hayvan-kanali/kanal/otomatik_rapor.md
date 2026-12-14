@@ -1,7 +1,7 @@
-# Otomatik bekçi raporu – 12.12.2026 08:08
+# Otomatik bekçi raporu – 14.12.2026 08:28
 
-Boş disk: 4.1 GB
+Boş disk: 3.8 GB
 
-### 16-kangal-kurt
-- Temiz.
+### 17-boz-ayi
+- UYARI: uzun: kapanışta 'abone ol' var; sıradaki videoyu bir soruyla duyur (buyume_kurallari.md 1)
 

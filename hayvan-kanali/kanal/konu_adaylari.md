@@ -169,3 +169,11 @@ Not (Windsor sorusu): "Duvardaki Kertenkele Yemeğe Düşerse Zehirler mi?" uzun
 | Karga Şahini Neden Kovalar? | çatışma çerçevesi | 1+2+2+2+1 = 8 | çerçeve: "Kargalar Seni de Kovalar mı?" → tekrar puan |
 | Tilkinin Kuyruğuna Asla Dokunma! | Araştırmacının Günlüğü 2,4 Mn | 1+2+1+2+1 = 7 | bekle (iddia belirsiz) |
 | "En hüzünlü / dili sığmayan 5 hayvan" listeleri | Kırmızı Pencere 3,4 Mn | — | Zack tek-olay kalıbına uymuyor; liste formatı kural değişikliği → kanal sahibine sorulmadan yok |
+
+## 12.12.2026 20:42 – Uzun video, yeni biçim (gerçek çekim) → HM puanı (kanal sahibi: "tam puan alan konu olsun")
+| Aday | HM (sen·soru·şaşırt·kare·paylaş) | Karar |
+|---|---|---|
+| Köyüne Bir Boz Ayı İnerse Ne Olur? | 2+2+1+2+2 = 9 | çerçeve değişti ↓ (şaşırtıcı çekirdek yok) |
+| **Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın?** | 2+2+2+2+2 = **10** | **SEÇİLDİ → 17-boz-ayi** (ilk tepki "kaç"ın neden önerilmediği; kaynakla) |
+| Kedi Yılanla Karşılaşırsa Ne Olur? | 10 | elendi: gerçek stok çekimde temas/kavga riski (kanal kuralı) |
+| Hapşırırken Gözünü Açık Tutarsan Ne Olur? | 10 | elendi: zaten Shorts (z16, 24 Ara), hayvan konusu değil |

@@ -1,0 +1,18 @@
+{"not": "13.12.2026 22:42 FAUNABLINK birebir harita kartları (kırmızı nokta + yer adı). Üretim: python3 harita_kart.py 17-boz-ayi",
+ "haritalar": [
+  {"ad": "harita_glacier", "nokta": [48.70, -113.72], "yer": "GLACIER MİLLİ PARKI", "alt": "MONTANA · ABD",
+   "vurgu_ulke": ["United States of America"], "vurgu_eyalet": ["Montana"],
+   "bas": [-130, 36, -96, 56], "son": [-118, 45.2, -107, 51.2], "etiketler": [[50.4, -109.5, "KANADA"]]},
+  {"ad": "harita_savsat", "nokta": [41.24, 42.36], "yer": "ŞAVŞAT", "alt": "ARTVİN · TÜRKİYE",
+   "vurgu_ulke": ["Turkey"], "bas": [24, 34.5, 47, 43.5], "son": [37.8, 39.0, 46.2, 43.0],
+   "etiketler": [[42.4, 39.6, "KARADENİZ"], [42.55, 44.6, "GÜRCİSTAN"], [39.6, 40.2, "TÜRKİYE"]]},
+  {"ad": "harita_kackar", "nokta": [40.83, 41.16], "yer": "KAÇKAR DAĞLARI", "alt": "KUZEYDOĞU TÜRKİYE",
+   "vurgu_ulke": ["Turkey"], "bas": [24, 34.5, 47, 43.5], "son": [36.8, 38.8, 45.2, 42.8],
+   "etiketler": [[42.2, 38.6, "KARADENİZ"], [42.55, 44.4, "GÜRCİSTAN"], [39.4, 39.2, "TÜRKİYE"]]},
+  {"ad": "harita_katmai", "nokta": [58.55, -155.78], "yer": "KATMAI MİLLİ PARKI", "alt": "ALASKA · ABD",
+   "vurgu_ulke": ["United States of America"], "vurgu_eyalet": ["Alaska"],
+   "bas": [-178, 48, -125, 72], "son": [-164, 55.0, -145, 62.5], "etiketler": [[61.6, -150.5, "ALASKA"]]},
+  {"ad": "harita_yellowstone", "nokta": [44.60, -110.50], "yer": "YELLOWSTONE MİLLİ PARKI", "alt": "WYOMING · ABD",
+   "vurgu_ulke": ["United States of America"], "vurgu_eyalet": ["Wyoming"],
+   "bas": [-130, 34, -96, 54], "son": [-117.5, 41.0, -103.5, 47.8], "etiketler": [[46.9, -109.0, "MONTANA"]]}
+ ]}

@@ -34,7 +34,7 @@ DENEME = 4
 
 
 # Yabancı/Latince kelimelerin konuşma tanımada çıkan eşdeğer yazımları (okuma doğru, yalnızca yazım farklı)
-ESDEGER = {"buzağa": "buzağı", "buza": "buzağı", "mehmeten": "memeden", "mehmete": "memede", "mehmet": "meme", "lentonya": "letonya", "yulan": "yılan", "yalanlar": "yılanlar", "yalan": "yılan", "mizuri": "misuri", "misori": "misuri", "missouri": "misuri", "elafesavromates": "elaphe sauromates", "elafe": "elaphe", "savromates": "sauromates", "kirpiği": "kirpiyi", "karakorbağsını": "kara kurbağasını", "berne": "bern", "sihili": "siğili", "infeksiyonu": "enfeksiyonu", "kimyasalara": "kimyasallara", "anfibilerden": "amfibilerden", "anfibi": "amfibi", "verucosissimus": "verrucosissimus", "sil": "siğil", "siyle": "siğile", "sihile": "siğile", "karakurbağası": "kara kurbağası", "karakurbağasını": "kara kurbağasını", "karakorbağasını": "kara kurbağasını", "karakorbağası": "kara kurbağası", "siyilli": "siğilli", "cmlik": "santimlik", "papilloma": "papiloma", "bufotoxin": "bufotoksin", "verrucosissimus": "verukosisimus", "verukozisimus": "verukosisimus", "salmonela": "salmonella", "karakurbası": "kara kurbağası", "karakurbağası": "kara kurbağası", "sitibundis": "sitibundus", "saçığa": "saçağa", "saça": "saçağa", "ineyin": "ineğin", "evcili": "evcil", "sihil": "siğil", "kırkırlangıcı": "kır kırlangıcı", "hırlangıcının": "kırlangıcının", "hırlangıcı": "kırlangıcı", "geco": "geko", "gecko": "geko", "gecolar": "gekolar", "çiyan": "çıyan", "çiyanın": "çıyanın", "çiyanlar": "çıyanlar", "çiyanı": "çıyanı", "wikipedia": "vikipedi", "wikipediaya": "vikipediye", "wikipedianın": "vikipedinin", "örümceyi": "örümceği", "loxoseles": "loxosceles", "loksoseles": "loxosceles", "gecosu": "gekosu", "gecoda": "gekoda", "gecoyu": "gekoyu", "gekkoyu": "gekoyu", "turkicus": "turcicus", "turkikus": "turcicus",
+ESDEGER = {"meklenburg": "mecklenburg", "meklenburgun": "mecklenburgun", "madeyra": "madeira", "rostok": "rostock", "buzağa": "buzağı", "buza": "buzağı", "mehmeten": "memeden", "mehmete": "memede", "mehmet": "meme", "lentonya": "letonya", "yulan": "yılan", "yalanlar": "yılanlar", "yalan": "yılan", "mizuri": "misuri", "misori": "misuri", "missouri": "misuri", "elafesavromates": "elaphe sauromates", "elafe": "elaphe", "savromates": "sauromates", "kirpiği": "kirpiyi", "karakorbağsını": "kara kurbağasını", "berne": "bern", "sihili": "siğili", "infeksiyonu": "enfeksiyonu", "kimyasalara": "kimyasallara", "anfibilerden": "amfibilerden", "anfibi": "amfibi", "verucosissimus": "verrucosissimus", "sil": "siğil", "siyle": "siğile", "sihile": "siğile", "karakurbağası": "kara kurbağası", "karakurbağasını": "kara kurbağasını", "karakorbağasını": "kara kurbağasını", "karakorbağası": "kara kurbağası", "siyilli": "siğilli", "cmlik": "santimlik", "papilloma": "papiloma", "bufotoxin": "bufotoksin", "verrucosissimus": "verukosisimus", "verukozisimus": "verukosisimus", "salmonela": "salmonella", "karakurbası": "kara kurbağası", "karakurbağası": "kara kurbağası", "sitibundis": "sitibundus", "saçığa": "saçağa", "saça": "saçağa", "ineyin": "ineğin", "evcili": "evcil", "sihil": "siğil", "kırkırlangıcı": "kır kırlangıcı", "hırlangıcının": "kırlangıcının", "hırlangıcı": "kırlangıcı", "geco": "geko", "gecko": "geko", "gecolar": "gekolar", "çiyan": "çıyan", "çiyanın": "çıyanın", "çiyanlar": "çıyanlar", "çiyanı": "çıyanı", "wikipedia": "vikipedi", "wikipediaya": "vikipediye", "wikipedianın": "vikipedinin", "örümceyi": "örümceği", "loxoseles": "loxosceles", "loksoseles": "loxosceles", "gecosu": "gekosu", "gecoda": "gekoda", "gecoyu": "gekoyu", "gekkoyu": "gekoyu", "turkicus": "turcicus", "turkikus": "turcicus",
            "hemidaktilus": "hemidactylus", "ortadoğu": "orta doğu", "ciyaklama": "cıyaklama", "koçi": "kotschy",
            "kotschi": "kotschy", "anguis": "anguis", "kolkika": "colchica", "fracilis": "fragilis",
            "plinyus": "plinius", "plinyos": "plinius", "plinyusa": "pliniusa", "plinyosa": "pliniusa", "plinyusun": "pliniusun", "sütdeki": "sütteki", "plinyosun": "pliniusun", "atena": "athena", "atenanın": "athenanın", "salia": "salya", "sendeliyen": "sendeleyen", "alakarga": "ala karga", "saksağın": "saksağan", "saksağını": "saksağanı", "saksahan": "saksağan", "saksahanlar": "saksağanlar", "cmye": "santimetreye", "cm": "santimetre", "martzlaff": "marzluff", "marslav": "marzluff", "marzloff": "marzluff", "marzloz": "marzluff", "betya": "betty", "oleyik": "oleik", "linoleyik": "linoleik", "bikipedi": "vikipedi", "bikipediye": "vikipediye", "bikipediyeye": "vikipediye", "sarıyer": "sarıyar", "etçiler": "etçiller", "arttırıyor": "artırıyor", "arttırır": "artırır", "etçilerle": "etçillerle", "sarıyerde": "sarıyarda", "ağal": "ağıl", "ağalın": "ağılın", "ağalda": "ağılda", "ağala": "ağıla", "neglektus": "neglectus", "skolenopsis": "solenopsis", "george": "corc", "orwell": "orvel", "corç": "corc", "orvell": "orvel", "spray": "sprey", "spreyi": "spreyi", "sprayi": "spreyi", "ila": "ile", "evçiyanı": "ev çıyanı", "dinazor": "dinozor", "dinazorlar": "dinozorlar", "dinazorların": "dinozorların", "dinazorlardan": "dinozorlardan", "dinazorun": "dinozorun", "terapot": "teropod", "lokokloridium": "leucochloridium", "lökokloridium": "leucochloridium", "lokokloridyum": "leucochloridium", "lökokloridyum": "leucochloridium", "leukokloridium": "leucochloridium",
@@ -250,7 +250,9 @@ def main():
 
     def uslup_of(sahne):  # bölüm başına duygu talimatı (senaryo "sahneler[i].duygu")
         return taban + (". " + sahne["duygu"] if sahne.get("duygu") else "")
-    zorla = set() if tek else {int(x) for x in sys.argv[2:]}
+    # 13 Ara: --sahne 8 9 → yalnız bu sahneler (yarıda kalan uzun işi sürdürmek için; diğer sahneler yeniden denenmez)
+    sadece = {int(x) for x in sys.argv[sys.argv.index("--sahne") + 1:]} if "--sahne" in sys.argv else None
+    zorla = set() if (tek or sadece is not None) else {int(x) for x in sys.argv[2:]}
     # 3 Ara: çok sesli dizi (Tezgâh TV) — cümlede "ses_adi"/"uslup" varsa her cümle kendi sesiyle tek tek üretilir
     hepsi_c = [c for s in senaryo["sahneler"] for c in s["cumleler"]]
     if not tek and any(c.get("ses_adi") for c in hepsi_c):
@@ -312,6 +314,8 @@ def main():
                 r["hata"] = min(fark(r["duyulan"], ok), fark(r["duyulan"], yz))
                 r["uygun"] = r["hata"] <= (0 if len(sade(yz)) <= 6 else 1)
         hazir = all((hedef / f"{a}.wav").exists() and rapor.get(a, {}).get("uygun") for a in adlar)
+        if sadece is not None and s_i not in sadece:
+            continue
         if hazir and s_i not in zorla:
             continue
         en_iyi = None
@@ -335,11 +339,12 @@ def main():
             print(f"sahne {s_i} deneme {deneme}: toplam kelime farkı {toplam}, "
                   f"uygun {sum(r['uygun'] for r in sonuc)}/{len(sonuc)}", flush=True)
             if en_iyi is None or (sum(r["uygun"] for r in sonuc), -toplam) > (sum(r["uygun"] for r in en_iyi[1]), -sum(r["hata"] for r in en_iyi[1])):
-                en_iyi = (parcalar, sonuc)
+                en_iyi = (parcalar, sonuc, ses)  # 13 Ara: sahne kaydı da en iyi denemeden saklanır (dogal_akis bunu çalar)
             if all(r["uygun"] for r in sonuc):
                 break
         if en_iyi is None:
             raise SystemExit(f"sahne {s_i} bölünemedi; metni kontrol et")
+        sf.write(hedef / f"sahne_{s_i:02d}.wav", en_iyi[2], SR)  # eskiden son denemenin kaydı kalıyordu; cümleler en iyi denemedendi → doğal akış bozuluyordu
         for a, p, r, yz in zip(adlar, en_iyi[0], en_iyi[1], yazilan):
             sf.write(hedef / f"{a}.wav", p, SR)
             rapor[a] = {"yazi": yz, **r}

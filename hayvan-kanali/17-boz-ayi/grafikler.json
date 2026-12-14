@@ -1,0 +1,53 @@
+{
+ "not": "grafik_kart.py girdisi (17-boz-ayi, ilk dakika). Yalnız kaynakta geçen rakam: 150–250 kg ve 600 kg Erkan 2018; %85+ Yüksel & Ambarlı 2024 (Ambarlı 2016 atfı); iki mevsim Erkan.",
+ "grafikler": [
+  {
+   "ad": "gr_agirlik",
+   "tur": "rakam",
+   "ust": "Erkek boz ayı, ortalama",
+   "buyuk": "150–250 kg",
+   "alt": "Bir Türk derlemesine göre"
+  },
+  {
+   "ad": "gr_agirlik_600",
+   "tur": "rakam",
+   "ust": "Türkiye'de söz edilen erkekler",
+   "buyuk": "600 kg'a kadar",
+   "alt": "Bir derlemeye göre"
+  },
+  {
+   "ad": "gr_uc_yol",
+   "tur": "harita_ok",
+   "soru": "Ayı köye hangi yollardan iner?",
+   "acik": [
+    "KOVAN",
+    "BAHÇE VE TARLA",
+    "YAYLA SOFRASI"
+   ],
+   "hedef": "KÖY",
+   "kaynak": "AYI"
+  },
+  {
+   "ad": "gr_bitki_85",
+   "tur": "nokta",
+   "ust": "Ayının besininde bitki",
+   "satirlar": [
+    {
+     "toplam": 100,
+     "altin": 85,
+     "buyuk": "%85+",
+     "alt": "Kuzeydoğu Türkiye"
+    }
+   ]
+  },
+  {
+   "ad": "gr_iki_mevsim",
+   "tur": "liste",
+   "ust": "Kovan baskınları yoğunlaşıyor",
+   "maddeler": [
+    "İlkbahar: kış uykusundan aç çıkış",
+    "Sonbahar: kış için enerji depolama"
+   ]
+  }
+ ]
+}

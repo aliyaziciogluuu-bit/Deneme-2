@@ -1,0 +1,32 @@
+# 18-ak-leylek onay kaydı
+
+| Tarih | Tur | Kim | Karar | Not |
+|---|---|---|---|---|
+| 14.12.2026 01:11 | 1 | Bilgi kontrolcüsü | RET (doğruluk 6, güvenlik 9) | 190 desteksiz "eğilim", 97/111 sayı çelişkisi, 91 zaman, 187–188 yazım (ürüyen), mutlak ifadeler (2, 123, 246, 202), açıklama eski kalmış |
+| 14.12.2026 01:15 | 1→2 | Patron | düzeltildi | 21 cümle + açıklama + kapak B; akış için 4 cümle silindi (1761, 340.000, yöntem, saat yüzdesi). 269 cümle, metin_kontrol 0 HATA |
+| 14.12.2026 01:12 | 2 | Bilgi kontrolcüsü | ONAY (doğruluk 8, güvenlik 9) | Tüm RET maddeleri uygulandı; patron notta '80 cm'yi çıkardı, ana başlık 'Boynunda Mızrakla Dönen Kuş' oldu (olgu gibi 'Afrika'dan dönen' yok) |
+
+## Akış ön denetimi (seslendirmeden önce) – metin editörü, tur 1: RET (14.12.2026 01:18 kayıt)
+- Puan: kanca 6, anlatım 7, başlık 8. Gerekçe: 0:05'te cevap sızıyor, giriş ≈0:47, 80 sn kuru sayı bloğu (Boğaz), Yaren vaadi 13. dakikada, sözlü abone çağrısı ve 30 sn özet kapanış, "Komşunu tanı." yok.
+- Patron uyguladı (kural 15–16: şüphede sil): ≈270 → 160 cümle, tahmini ≈10,5 dk. Giriş 2. cümle artık cevap vermiyor; yan konular (Aristoteles, Rossitten, Kaliningrad, orman kartalı, Lilienthal, yuva trivia), sayı blokları, özet ve abone çağrısı silindi; 89. cümlede Yaren önizlemesi; kapanış "Komşunu tanı.". Kapak ana yazı B "BOYNUNDA MIZRAK" (A başlığı tekrar ediyordu). Yeni olgu eklenmedi. metin_kontrol: 0 hata.
+- Editörün önerdiği "Bursa'da başka bir köyde" ifadesi kullanılmadı (iki köyün farklı olduğu doğrulanmadı). Madeira cümlesinde "üç gün" çıkarıldı (kısaltınca yanlış zamana bağlanıyordu).
+
+## Akış ön denetimi – metin editörü, tur 2: RET (14.12.2026 01:20)
+- Puan: kanca 7 (tur 1: 6), anlatım 7, başlık 8. Tur 1 maddelerinin hepsi kapandı. Yeni gerekçe: 76 "sağ kalabiliyor mu?" sorusundan sonra yuva bloğu cevabı geciktiriyordu; havada kalan "Orası" (20), tekrar soru (32), yan bloklar.
+- Patron editörün önerilerinin hepsini uyguladı: 20 cümle silindi, 3 cümle değişti (20'de "büyük ihtimalle" çekincesi korundu) → 140 cümle. metin_kontrol 0 hata.
+- Durma kuralı: 2 RET turu doldu; seslendirmeye geçiş kararı kanal sahibine soruldu.
+
+## Kanal sahibi kararı (14.12.2026 10:38)
+- 2 RET turundan sonra seslendirmeye geçiş: "Yap" → ONAY (≈3 $). Okunuş hazırlığı seslendirme yönetmenine verildi.
+
+## Rakip kalıbı eşitleme (14.12.2026 10:45, kanal sahibi: "rakiplerde nasıl olduysa aynı şekilde")
+Akış kesimlerinde iki rakip adımı düşmüştü; seslendirme bitince ses_yama ile geri konacak (boz ayı kalıbıyla aynı):
+- Cümle 7 (adım 5, kanıt sözü): "Masallara değil, kayıtlara kulak vereceğiz. Yolunu üç izden süreceğiz: mızrak, Boğaz ve uydu."
+- Cümle 138 (Paleoz kapanış sorusu + Donca oylama): "Senin oralarda leyleğe ne derler? Köyünün adını da yorumlara yaz. Sıradaki komşu: bahçendeki yılan zehirli mi, uzaktan nasıl anlarsın? Ondan sonrakini sen seç: alaca doğan mı, ebabil mi, oluklu kertenkele mi?" + oylama kartı.
+- Bilinçli fark: süre ≈9 dk (Best Documentary 45–55 dk, boz ayı 19 dk). Kanal sahibi önceliği izlenme oranı; uzatmak için yeni olgu eklenmez.
+
+## 14.12.2026 10:52 – Kanal sahibi kararı: cümleler rakip gibi uzatılacak (A)
+- Ortalama 7,3 kelime/cümle (rakip 12–20). Seslendirme sahne 0 deneme 4te durduruldu; yarım sesler scratchpad leylek_ses_eski.
+- Senarist yeni bilgi eklemeden bağlarla birleştiriyor; "Rakip kalıbı eşitleme" (7 ve 138) de metne giriyor. Sonra baştan seslendirme (≈3 $).
+- 14.12.2026 10:59 Senarist birleştirdi: 140 → 67 öğe, 104 cümle, ortalama 10,8 kelime (önce 7,3), ≤6 kelime 23 (önce 59). Patron kontrolü: virgülle eklenen "…, peki …?" soruları ayrı cümleye alındı, Nazlı/Yaren anı ikiye bölündü; yeni bilgi yok, çünkü/yani bağları eski metinde de vardı. metin_kontrol 0 hata. kaynak_eslesme yeni numaralarla kuruldu.
+- 14.12.2026 11:27 Bilgi kontrolü (birleştirme denetimi): ONAY (doğruluk 8, güvenlik 9), öğe 13 (1 tabanlı) "bu fikirleri" kapsamı düzeltilecek; 3, 7, 11, 44 küçük iyileştirme. Seslendirme sürdüğü için düzeltmeler seslendirme bitince uygulanacak (scratchpad leylek_bk_duzelt.py), sonra ses_yama 2 6 10 12 43 (0 tabanlı).
