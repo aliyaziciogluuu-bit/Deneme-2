@@ -158,3 +158,8 @@
   - yayla sofrası (60–65)
   - Karadeniz ormanı (6, 41, 52)
 - Bu sahneler için Pexels'ten yeni görüntü aranıyor. Kurulum durduruldu, eski izleme kopyası silindi (kanal sahibinde var).
+
+## 14.12.2026 11:26 – v11 kuruldu
+- 7 cümle silindi (cumle_sil.py), 5 cümle yeniden okundu, 3 çekim değişti, g3_206 kartı temizlendi. son_kontrol 15/15 (147/147 cümle, 9/1921 kelime farkı, -15,5 LUFS, açıklama 4970).
+- Kare kontrolü: kesik yerleri (141, 196, 808, 886 sn), yeni klipler (980, 992 sn) ve rehber kartı (1065 sn) temiz.
+- Shorts metni: metin editörüne verildi (puan için shorts ölçütü).
