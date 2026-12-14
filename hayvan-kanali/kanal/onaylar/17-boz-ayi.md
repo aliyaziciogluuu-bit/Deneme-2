@@ -168,3 +168,4 @@
 - 14.12.2026 11:29 Puan: 81/100 TESLİM (doğruluk 9, güvenlik 9, kanca 8, anlatım 7, başlık 8, shorts 8, ses 8, görsel 7, teknik 8). teslim.py: 6 dosya cmp doğrulandı (disk eşiği HAT_EN_AZ_GB=2.5; 3,6 GB boş). Teslim B/C kapakları karar gereği F ve K2 ile değiştirildi (cmp). Yayın 15 Ara Salı 18:00.
 - 14.12.2026 12:41 Yükleme videosu 400 MB gönderim sınırı için 1080p iki geçişli yeniden kodlandı (2,55 Mbit/sn, 365 MB, 1126 sn) ve kanal sahibine gönderildi.
 - 14.12.2026 13:52 Kanal sahibi sordu: 'Kavga videosu yok mu şelale'. s2 ilk karesi yn_177 (tek ayı) → yn_166_kavga_baslangic (Brooks Şelalesi'nde iki ayı somon için yüz yüze); c1 yn_154_kavga_hucum, c8 yn_175_kavga_cene. Dikey kadrajda soldaki ayının başı üst yazı bandına yakın: gerçek önizlemede bakılacak.
+- 14.12.2026 13:53 Kanal sahibi: 3. bölümdeki 'Düşün:' açılışı **kalsın**.
