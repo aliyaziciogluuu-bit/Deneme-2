@@ -1,0 +1,10 @@
+# Görsel denetçi kararları (avlu-gorsel-denetci) — 14.12.2026
+# 11:36 ilk tur, 11:42 ikinci tur, 12:01 yeniden denetim
+s1a: KABUL (s1a_temiz; ilk kare/kapak, bas 0.57 0.41 0.25)
+s2a: KABUL (s2a_v2; sabit makro, klip yok)
+s4a: KABUL (s4a_v2)
+s5a: KABUL (s5a_v2)
+s6a: KABUL (s1a ile aynı kadraj, göz kırpma)
+s1b: KABUL (s1b_v3, 12:01 yeniden denetim) bas=null
+s3a: KABUL (s3a_v2, 12:01 yeniden denetim) bas=[0.35, 0.45, 0.33]
+klip s1a (Seedance): KABUL (0–5 sn temiz)
