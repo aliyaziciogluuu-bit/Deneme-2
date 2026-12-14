@@ -124,7 +124,11 @@
     "planli_shorts": true
   },
   "2026-12-18": {
-    "not": "YAPILDI (8 Aralık): iglo bitiş ekranı eklendi. Bugün bir şey yapma."
+    "shorts": [
+      "35-snowy-night-bedroom",
+      "shorts"
+    ],
+    "not": "Karlı gece yatak odası (piyano) Shorts'u. İlgili video şimdilik boş; 21 Aralık'ta 8 saatlik video yayınlanınca bağlanacak."
   },
   "2026-12-19": {
     "not": "Kuzey ışıkları iglo uzun videosu bilgisayardaki Claude tarafından YouTube'da planlandı, bugün 20:00'de kendiliğinden yayınlanacak (tekrar yükleme). 20:00'den sonra videoya şu yorumu yazıp sabitle: \"Where are you listening from tonight? 🌙 Sleep well.\" Kuzey ışıkları Shorts'larının (17 ve 29 Kasım) İlgili videosu olarak bugünkü iglo videosunu bağla. Oynatma listesi sırası 9 Aralık'ta ayarlandı (iglo 4. sırada).",
@@ -428,5 +432,16 @@
   },
   "2027-02-27": {
     "not": "Başlık denemesi (Y4): Studio > Kiraz çiçekli çay evi > Analytics > Erişim'de 'Gösterimler' ve 'Gösterimlerin tıklama oranı'nın ekran görüntüsünü Claude'a gönder."
+  },
+  "2026-12-21": {
+    "uzun": "35-snowy-night-bedroom",
+    "not": "Karlı gece yatak odası (piyano denemesi) 8 saatlik video. 20:00'den sonra yorumu yazıp sabitle: \"Where are you listening from tonight? 🌙 Sleep well.\" 18 Aralık Shorts'unu bu videoya İlgili video olarak bağla. 'Christmas Sleep Windows 🎄' listesine EKLEME (Noel sahnesi değil). DENEY: 23 Aralık 20:00'de ilk 48 saatin ortalama izlenme süresini deniz feneri 8 saatlik videosunun (9 Aralık) ilk 48 saatiyle karşılaştır."
+  },
+  "2026-12-22": {
+    "shorts": [
+      "35-snowy-night-bedroom",
+      "shorts2"
+    ],
+    "not": "Karlı gece yatak odası POV Shorts'u. İlgili video: 21 Aralık'taki 8 saatlik piyanolu video."
   }
 }
