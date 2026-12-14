@@ -101,7 +101,7 @@
           ]
         },
         {
-          "yazi": "Bin sekiz yüz yirmi iki yılında Almanya'da bir leylek indi ve boynundan dikine bir Afrika mızrağı geçiyordu. Mızrak yaklaşık yetmiş beş santimetreydi.",
+          "yazi": "Bin sekiz yüz yirmi iki yılında Almanya'da bir leylek indi; boynundan dikine bir Afrika mızrağı geçiyordu. Mızrak yaklaşık yetmiş beş santimetreydi.",
           "kaynak": [
             0,
             1
@@ -131,8 +131,8 @@
       "ad": "I. Mızraklı Konuk",
       "cumleler": [
         {
-          "yazi": "Leylek bir toprak sahibinin arazisine inince Mecklenburg'un kasaba halkı şaşkına döndü.",
-          "ses": "Leylek bir toprak sahibinin arazisine inince Meklenburg'un kasaba halkı şaşkına döndü.",
+          "yazi": "Leylek bir toprak sahibinin arazisine inmişti; Mecklenburg'un kasaba halkı şaşkına döndü.",
+          "ses": "Leylek bir toprak sahibinin arazisine inmişti; Meklenburg'un kasaba halkı şaşkına döndü.",
           "kaynak": [
             0
           ]
@@ -156,7 +156,7 @@
           ]
         },
         {
-          "yazi": "O bölgede bu tür mızraklar av ve savaşta kullanılıyordu, yani leylek boynunda bir Afrika mızrağıyla Almanya'ya dönmüştü.",
+          "yazi": "O bölgede bu tür mızraklar av ve savaşta kullanılıyordu. Yani leylek, büyük ihtimalle, boynunda bir Afrika mızrağıyla Almanya'ya dönmüştü.",
           "kaynak": [
             0,
             1
@@ -169,7 +169,7 @@
           ]
         },
         {
-          "yazi": "Bir de kuşların başka kuşlara ya da farelere dönüştüğünü düşünenler vardı ve bu fikirleri zamanın bazı hayvan bilimcileri bile savunuyordu.",
+          "yazi": "Bir de kuşların başka kuşlara ya da farelere dönüştüğünü düşünenler vardı. Bütün bu fikirleri zamanın bazı hayvan bilimcileri bile savunuyordu.",
           "kaynak": [
             1
           ]
@@ -378,7 +378,7 @@
           ]
         },
         {
-          "yazi": "Neden evlerinde kalıyorlar? Çünkü çöp depoları, leylekler için önemli bir yiyecek kaynağı oldu.",
+          "yazi": "Neden evlerinde kalıyorlar? Çöp depoları, leylekler için önemli bir yiyecek kaynağı oldu.",
           "kaynak": [
             5
           ]
