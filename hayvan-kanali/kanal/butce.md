@@ -147,4 +147,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 15.12.2026 23:59 vidIQ puanlaması (leylek + kirpi başlıkları, benzer kapaklar, kazanan değişiklikler): 60 vidIQ kredisi (onay 66). Kapak puanı yapılamadı (yükleme adresine ağ izni yok).
 - 16.12.2026 00:04 vidIQ boz ayı anlık verisi: 5 kredi (kanal sahibi onayı). vidIQ bu oturumda toplam 65 kredi.
 - 16.12.2026 00:20 kirpi cümle 142 yeniden seslendirme: ~0,01 $.
-| 16.12.2026 01:29 | 19-kirpi-hikaye | Denetim tur 1 düzeltmesi: 6 cümle yeniden seslendirme (41, 45, 51, 96, 122, 127) | ~0,06 $ |
+- 16.12.2026 01:29 kirpi denetim tur 1: 6 cümle yeniden seslendirme (41, 45, 51, 96, 122, 127): ~0,06 $.
