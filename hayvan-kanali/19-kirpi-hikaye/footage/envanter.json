@@ -1,0 +1,450 @@
+[
+ {
+  "dosya": "px_bahar_a.mp4",
+  "sure": 3.5,
+  "konu": "bahar",
+  "aciklama": "Gün doğumunda çayırda beyaz bahar çiçekleri, arkada güneş ışığı.",
+  "kaynak": "pexels",
+  "cekim": "Allen Y"
+ },
+ {
+  "dosya": "px_bahar_b.mp4",
+  "sure": 3.5,
+  "konu": "bahar",
+  "aciklama": "Sabah güneşi önünde açmış beyaz yıldız çiçekleri, çiy ve sis.",
+  "kaynak": "pexels",
+  "cekim": "Allen Y"
+ },
+ {
+  "dosya": "px_bahce_a.mp4",
+  "sure": 3.5,
+  "konu": "bahce",
+  "aciklama": "Gündüz arka bahçe: çim, ahşap çit önünde sarmaşık ve çalılar, köşede taş döşeme.",
+  "kaynak": "pexels",
+  "cekim": "Meadow Man of Fire"
+ },
+ {
+  "dosya": "px_bahce_b.mp4",
+  "sure": 4.0,
+  "konu": "bahce",
+  "aciklama": "Gece karanlıkta çimenlik ve ağaç gövdesi, ağaç dibinde küçük bir kedi seçiliyor.",
+  "kaynak": "pexels",
+  "cekim": "Ivan Yeo"
+ },
+ {
+  "dosya": "px_gece_a.mp4",
+  "sure": 3.5,
+  "konu": "gece",
+  "aciklama": "Gece ağaç dalları arasından görünen ay, çok karanlık gökyüzü.",
+  "kaynak": "pexels",
+  "cekim": "Nathan Luzardo"
+ },
+ {
+  "dosya": "px_gece_b.mp4",
+  "sure": 3.5,
+  "konu": "gece",
+  "aciklama": "Çam ağaçlarının siluetleri arkasında parlayan ay, bulutlu gece.",
+  "kaynak": "pexels",
+  "cekim": "Lay-Z Owl"
+ },
+ {
+  "dosya": "px_kar_a.mp4",
+  "sure": 3.5,
+  "konu": "kar",
+  "aciklama": "Karla kaplı çalılık ve açıklık, hafif kar yağıyor.",
+  "kaynak": "pexels",
+  "cekim": "AP Vibes"
+ },
+ {
+  "dosya": "px_kar_b.mp4",
+  "sure": 3.4,
+  "konu": "kar",
+  "aciklama": "Karlı çam ormanı, gövdeler ve karla örtülü zemin.",
+  "kaynak": "pexels",
+  "cekim": "Linad"
+ },
+ {
+  "dosya": "px_kiragi_a.mp4",
+  "sure": 3.5,
+  "konu": "kiragi",
+  "aciklama": "Yere düşmüş yaprağın üstünde kırağı kristalleri çok yakın plan.",
+  "kaynak": "pexels",
+  "cekim": "kaboompics"
+ },
+ {
+  "dosya": "px_kiragi_b.mp4",
+  "sure": 3.5,
+  "konu": "kiragi",
+  "aciklama": "Kırağı tutmuş dal ve kurumuş kahverengi yapraklar, beyaz buz kristalleri.",
+  "kaynak": "pexels",
+  "cekim": "Zuzanna Musial"
+ },
+ {
+  "dosya": "px_kirpi_bahar_a.mp4",
+  "sure": 4.0,
+  "konu": "kirpi_bahar",
+  "aciklama": "Kardelenler arasında çimde yürüyen kirpi, akşam ışığı, alçak açı.",
+  "kaynak": "pexels",
+  "cekim": "Nikola Tomašić"
+ },
+ {
+  "dosya": "px_kirpi_bahar_b.mp4",
+  "sure": 4.0,
+  "konu": "kirpi_bahar",
+  "aciklama": "Kardelenli çimde kirpi yandan, burnu otlarda yiyecek arıyor.",
+  "kaynak": "pexels",
+  "cekim": "Nikola Tomašić"
+ },
+ {
+  "dosya": "px_kirpi_bahar_c.mp4",
+  "sure": 4.0,
+  "konu": "kirpi_bahar",
+  "aciklama": "Kardelenler önünde kirpi başını kaldırıp havayı kokluyor, yüzü kameraya dönük.",
+  "kaynak": "pexels",
+  "cekim": "Nikola Tomašić"
+ },
+ {
+  "dosya": "px_kirpi_bahar_d.mp4",
+  "sure": 4.0,
+  "konu": "kirpi_bahar",
+  "aciklama": "Kardelenli çimde kirpi yan profilden, yumuşak arka plan.",
+  "kaynak": "pexels",
+  "cekim": "Nikola Tomašić"
+ },
+ {
+  "dosya": "px_kirpi_bahar_e.mp4",
+  "sure": 4.0,
+  "konu": "kirpi_bahar",
+  "aciklama": "Kirpi kardelenler arasında yavaşça ilerliyor, burnu yerde.",
+  "kaynak": "pexels",
+  "cekim": "Nikola Tomašić"
+ },
+ {
+  "dosya": "px_kirpi_bahar_f.mp4",
+  "sure": 4.0,
+  "konu": "kirpi_bahar",
+  "aciklama": "Kardelen tarlasında çimlerin arasında yiyecek arayan koyu renkli kirpi, önde dal.",
+  "kaynak": "pexels",
+  "cekim": "Nikola Tomašić"
+ },
+ {
+  "dosya": "px_kirpi_bahar_g.mp4",
+  "sure": 4.0,
+  "konu": "kirpi_bahar",
+  "aciklama": "Kirpi kardelenler arasında uzaklaşıyor, önde dal, akşam ışığı.",
+  "kaynak": "pexels",
+  "cekim": "Nikola Tomašić"
+ },
+ {
+  "dosya": "px_kirpi_bahce_a.mp4",
+  "sure": 4.0,
+  "konu": "kirpi_bahce",
+  "aciklama": "Bahçede saksı dibinde kuru yapraklar arasında duran genç kirpi, dikenlerinde küçük sarı yaprak, önde sarmaşık yaprakları.",
+  "kaynak": "pexels",
+  "cekim": "Niki Traupert"
+ },
+ {
+  "dosya": "px_kirpi_bahce_b.mp4",
+  "sure": 4.2,
+  "konu": "kirpi_bahce",
+  "aciklama": "Saksının yanındaki kirpi başını kaldırıp kameraya bakıyor, önde yeşil yaprak bulanık.",
+  "kaynak": "pexels",
+  "cekim": "Niki Traupert"
+ },
+ {
+  "dosya": "px_kirpi_bahce_c.mp4",
+  "sure": 3.8,
+  "konu": "kirpi_bahce",
+  "aciklama": "Yağmurlu bahçede sarmaşık yaprakları arasında kirpinin yüzü ve dikenleri yakın (dikey kaynaktan kırpıldı).",
+  "kaynak": "pexels",
+  "cekim": "Irina Фея"
+ },
+ {
+  "dosya": "px_kirpi_cim_a.mp4",
+  "sure": 4.0,
+  "konu": "kirpi_cim",
+  "aciklama": "Yeşil çimde kameraya doğru gelen genç kahverengi yabani kirpi, burnu yerde yiyecek arıyor.",
+  "kaynak": "pexels",
+  "cekim": "Pixabay"
+ },
+ {
+  "dosya": "px_kirpi_cim_b.mp4",
+  "sure": 4.0,
+  "konu": "kirpi_cim",
+  "aciklama": "Aynı genç kirpi çimde ilerliyor, yanında kırmızı çiçek, başı yonca arasında.",
+  "kaynak": "pexels",
+  "cekim": "Pixabay"
+ },
+ {
+  "dosya": "px_kirpi_cim_c.mp4",
+  "sure": 4.0,
+  "konu": "kirpi_cim",
+  "aciklama": "Çimde yandan görülen genç kirpi, burnu otların arasında koklanıyor.",
+  "kaynak": "pexels",
+  "cekim": "Pixabay"
+ },
+ {
+  "dosya": "px_kirpi_cim_d.mp4",
+  "sure": 3.5,
+  "konu": "kirpi_cim",
+  "aciklama": "Çimde yürüyen genç kirpi yan profilden, dikenler ve yüz net.",
+  "kaynak": "pexels",
+  "cekim": "Pixabay"
+ },
+ {
+  "dosya": "px_kirpi_cim_e.mp4",
+  "sure": 4.0,
+  "konu": "kirpi_cim",
+  "aciklama": "Çimde yandan görülen kirpi otları kokluyor, dikenlerin beyaz uçları belirgin.",
+  "kaynak": "pexels",
+  "cekim": "Pixabay"
+ },
+ {
+  "dosya": "px_kirpi_cim_f.mp4",
+  "sure": 4.0,
+  "konu": "kirpi_cim",
+  "aciklama": "Karahindiba tohumlu çayırda otlanan kirpi, uzak plan, sakin.",
+  "kaynak": "pexels",
+  "cekim": "Pixabay"
+ },
+ {
+  "dosya": "px_kirpi_cim_g.mp4",
+  "sure": 4.0,
+  "konu": "kirpi_cim",
+  "aciklama": "Karahindiba ve sarı çiçekli çayırda yiyecek arayan kirpi, uzak plan.",
+  "kaynak": "pexels",
+  "cekim": "Pixabay"
+ },
+ {
+  "dosya": "px_kirpi_cim_h.mp4",
+  "sure": 4.0,
+  "konu": "kirpi_cim",
+  "aciklama": "Çiçekli çayırda burnunu yere sokarak ilerleyen kirpi.",
+  "kaynak": "pexels",
+  "cekim": "Pixabay"
+ },
+ {
+  "dosya": "px_kirpi_cim_i.mp4",
+  "sure": 3.7,
+  "konu": "kirpi_cim",
+  "aciklama": "Çayırda dönüp kameraya yan gelen kirpi, burnu otların içinde.",
+  "kaynak": "pexels",
+  "cekim": "Pixabay"
+ },
+ {
+  "dosya": "px_kirpi_cim_j.mp4",
+  "sure": 3.8,
+  "konu": "kirpi_cim",
+  "aciklama": "Çayırda başı otların arasında yiyecek arayan kirpi, arkadan yan görünüm.",
+  "kaynak": "pexels",
+  "cekim": "Pixabay"
+ },
+ {
+  "dosya": "px_kirpi_cim_k.mp4",
+  "sure": 3.5,
+  "konu": "kirpi_cim",
+  "aciklama": "Mavi gökyüzü altında geniş çimenlikte otlanan kirpi, uzakta ağaçlar ve evler.",
+  "kaynak": "pexels",
+  "cekim": "mark bennis"
+ },
+ {
+  "dosya": "px_kirpi_cim_l.mp4",
+  "sure": 3.5,
+  "konu": "kirpi_cim",
+  "aciklama": "Geniş çimenlikte kirpi yavaşça dönüyor, burnu çimde.",
+  "kaynak": "pexels",
+  "cekim": "mark bennis"
+ },
+ {
+  "dosya": "px_kirpi_cim_m.mp4",
+  "sure": 3.0,
+  "konu": "kirpi_cim",
+  "aciklama": "Kirpi çimenlikte sola doğru yürüyüp kadrajdan çıkmaya başlıyor.",
+  "kaynak": "pexels",
+  "cekim": "mark bennis"
+ },
+ {
+  "dosya": "px_kirpi_gece_a.mp4",
+  "sure": 4.0,
+  "konu": "kirpi_gece",
+  "aciklama": "Gece flaş ışığında kuru otlar arasında yiyecek arayan kirpi, arka plan karanlık.",
+  "kaynak": "pexels",
+  "cekim": "Amel Uzunovic"
+ },
+ {
+  "dosya": "px_kirpi_gece_b.mp4",
+  "sure": 4.0,
+  "konu": "kirpi_gece",
+  "aciklama": "Gece kuru ot ve yaprak arasında kirpinin yüzü yakın plan, kulak ve göz seçiliyor.",
+  "kaynak": "pexels",
+  "cekim": "Amel Uzunovic"
+ },
+ {
+  "dosya": "px_kirpi_gece_c.mp4",
+  "sure": 4.3,
+  "konu": "kirpi_gece",
+  "aciklama": "Karanlıkta otların arasından ilerleyen kirpi, önde bulanık kuru sapları.",
+  "kaynak": "pexels",
+  "cekim": "Amel Uzunovic"
+ },
+ {
+  "dosya": "px_kirpi_yakin_a.mp4",
+  "sure": 3.4,
+  "konu": "kirpi_yakin",
+  "aciklama": "Genç kirpinin yüzü yakından: siyah gözler ve burun, sırtında ince bir ot sapı, kameraya bakıyor.",
+  "kaynak": "pexels",
+  "cekim": "Pixabay"
+ },
+ {
+  "dosya": "px_kirpi_yakin_b.mp4",
+  "sure": 4.0,
+  "konu": "kirpi_yakin",
+  "aciklama": "Yonca çiçekleri arasında genç kirpinin yüzü çok yakından, kameraya bakıyor.",
+  "kaynak": "pexels",
+  "cekim": "Laurent JULIEN"
+ },
+ {
+  "dosya": "px_kirpi_yakin_c.mp4",
+  "sure": 4.0,
+  "konu": "kirpi_yakin",
+  "aciklama": "Genç kirpi yonca arasında burnunu yere indirip kokluyor, dikenler net.",
+  "kaynak": "pexels",
+  "cekim": "Laurent JULIEN"
+ },
+ {
+  "dosya": "px_kirpi_yakin_d.mp4",
+  "sure": 4.0,
+  "konu": "kirpi_yakin",
+  "aciklama": "Genç kirpi yakın planda yonca çiçeklerini kokluyor, arka plan yumuşak yeşil.",
+  "kaynak": "pexels",
+  "cekim": "Laurent JULIEN"
+ },
+ {
+  "dosya": "px_kirpi_yuruyus_a.mp4",
+  "sure": 3.4,
+  "konu": "kirpi_yuruyus",
+  "aciklama": "Alacakaranlıkta toprak yolda yürüyen yabani kirpi, bacakları görünüyor.",
+  "kaynak": "pexels",
+  "cekim": "BREAKS OUT"
+ },
+ {
+  "dosya": "px_kirpi_yuruyus_b.mp4",
+  "sure": 3.4,
+  "konu": "kirpi_yuruyus",
+  "aciklama": "Toprak yolu geçen kirpi yan profilden, hızlı adımlarla sağdan sola ilerliyor.",
+  "kaynak": "pexels",
+  "cekim": "BREAKS OUT"
+ },
+ {
+  "dosya": "px_kirpi_yuruyus_c.mp4",
+  "sure": 3.3,
+  "konu": "kirpi_yuruyus",
+  "aciklama": "Toprak yolda yürüyüşünü sürdüren kirpi, kenarda yeşil otlar.",
+  "kaynak": "pexels",
+  "cekim": "BREAKS OUT"
+ },
+ {
+  "dosya": "px_puhu_a.mp4",
+  "sure": 3.4,
+  "konu": "puhu",
+  "aciklama": "Ormanda dalda tünemiş Avrasya puhusu, sırtı dönük, başını yavaşça çeviriyor; arka plan bulanık yeşil.",
+  "kaynak": "pexels",
+  "cekim": "Frank Litschel"
+ },
+ {
+  "dosya": "px_puhu_b.mp4",
+  "sure": 3.4,
+  "konu": "puhu",
+  "aciklama": "Aynı puhu yan profilde, kulak tüyleri dik, gözleri yarı kapalı etrafı dinliyor.",
+  "kaynak": "pexels",
+  "cekim": "Frank Litschel"
+ },
+ {
+  "dosya": "px_tilki_a.mp4",
+  "sure": 3.0,
+  "konu": "tilki",
+  "aciklama": "Karlı orman yolunda kameraya doğru yürüyen kızıl tilki.",
+  "kaynak": "pexels",
+  "cekim": "Dustin Hays"
+ },
+ {
+  "dosya": "px_tilki_b.mp4",
+  "sure": 4.0,
+  "konu": "tilki",
+  "aciklama": "Kızıl tilki karlı yamaçta yandan geçiyor, kuyruğu kabarık.",
+  "kaynak": "pexels",
+  "cekim": "Dustin Hays"
+ },
+ {
+  "dosya": "px_yaprak_a.mp4",
+  "sure": 3.5,
+  "konu": "yaprak",
+  "aciklama": "Orman tabanında kuru sonbahar yaprakları, yer seviyesinden alçak çekim, loş ışık.",
+  "kaynak": "pexels",
+  "cekim": "James Cheney"
+ },
+ {
+  "dosya": "px_yaprak_b.mp4",
+  "sure": 3.5,
+  "konu": "yaprak",
+  "aciklama": "Yaprak örtüsü yer seviyesinden, koyu kahverengi ve turuncu yapraklar.",
+  "kaynak": "pexels",
+  "cekim": "James Cheney"
+ },
+ {
+  "dosya": "px_yaprak_c.mp4",
+  "sure": 3.5,
+  "konu": "yaprak",
+  "aciklama": "Sonbahar parkı: yerde sarı-turuncu yaprak halısı, arkada ağaçlar.",
+  "kaynak": "pexels",
+  "cekim": "SHOX ART"
+ },
+ {
+  "dosya": "px_yiyecek_a.mp4",
+  "sure": 3.5,
+  "konu": "yiyecek",
+  "aciklama": "Karanlık nemli toprakta kıvrılan kırmızı solucanlar, tepeden.",
+  "kaynak": "pexels",
+  "cekim": "Miguel Á. Padriñán"
+ },
+ {
+  "dosya": "px_yiyecek_b.mp4",
+  "sure": 3.5,
+  "konu": "yiyecek",
+  "aciklama": "Asfalt üzerinde yavaşça ilerleyen turuncu sümüklü böcek, tepeden.",
+  "kaynak": "pexels",
+  "cekim": "Ambient_Nature_ Atmosphere"
+ },
+ {
+  "dosya": "px_yiyecek_c.mp4",
+  "sure": 3.5,
+  "konu": "yiyecek",
+  "aciklama": "Islak yeşil yapraklar üzerinde salyangoz, duyargaları uzanmış, yakın plan.",
+  "kaynak": "pexels",
+  "cekim": "Zura Narimanishvili"
+ },
+ {
+  "dosya": "px_yol_a.mp4",
+  "sure": 3.5,
+  "konu": "yol",
+  "aciklama": "Gece karanlık iki şeritli yol, karşıdan farları yanan bir araç yaklaşıp geçiyor.",
+  "kaynak": "pexels",
+  "cekim": "Kim Dodge"
+ },
+ {
+  "dosya": "px_yol_b.mp4",
+  "sure": 3.5,
+  "konu": "yol",
+  "aciklama": "Gece ıssız yol, uzakta yaklaşan far ışığı.",
+  "kaynak": "pexels",
+  "cekim": "Kim Dodge"
+ },
+ {
+  "dosya": "px_yol_c.mp4",
+  "sure": 3.5,
+  "konu": "yol",
+  "aciklama": "Sisli gecede farları parlayan otomobil kameraya doğru yavaşça geliyor, ıslak asfalt.",
+  "kaynak": "pexels",
+  "cekim": "Erik Mclean"
+ }
+]
