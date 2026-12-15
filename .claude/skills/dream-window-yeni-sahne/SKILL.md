@@ -33,6 +33,7 @@ Uzun videolar artık 8 saatlik (onaylanan öneri Y9; 4.000 saat izlenme hedefini
 - Açıklamada maddelerden sonra "Sleep timer" başlıklı 8 saatlik bölüm listesi (0:00:00 … 7:00:00, sahneye özgü adlar).
 - `kanal/baslik_4k.json`'daki girdi TITLE ile aynıdır. Çevirilerde TITLE ve TITLE_4K aynıdır.
 - Aşağıdaki "3 saatlik" adımlar eski videolar ya da `--dakika 180` ile istenen kısa sürüm içindir.
+- **Süre dönüşümü (kanal sahibinin kararı, 15 Aralık):** Rakibin milyonluk hitlerinin ikisi 1,5 ve 3 saatlik, bizim 8 saatlik deniz feneri zayıf başladı. Bu yüzden yeni sahneler sırayla **3 saat** (`--dakika 180`) ve **8 saat** üretilir; ilk 3 saatlik sahne 33'tür. Aynı görselin iki süresi yüklenmez (özgünlük kuralı). Karar ~15 Ocak'ta 48 saatlik ortalama izlenme süresi ve abone dönüşümüne göre gözden geçirilir.
 
 ## Görsel tarzı (kanal sahibinin kararı, 22 Kasım)
 
@@ -46,6 +47,19 @@ Kanal sahibi, 400 bin+ izlenen rakip kanalı ("Cozy Dream Window") inceledikten 
 
 İsteme eklenecek İngilizce satır:
 > Very dark, low-key cinematic lighting: no ceiling lights, the room is lit only by candles, tiny fairy lights and the fire, creating a deep warm red-amber glow with soft deep shadows. Outside the window, a cool deep-blue night for contrast. Calm, minimal, uncluttered composition.
+
+### Rakip hitlerinin görüntü tarzı (kanal sahibinin kararı, 15 Aralık)
+
+vidIQ ile baştan sona izlenen 3 hit (1,27 Mn, 963 B, 160 B) aynı görüntü dilini kullanıyor. Yeni görsel istemleri buna göre yazılır:
+
+- **Geniş, sabit, alçak kamera:** oturma yüksekliğinden geniş açı; kamera hareketi ve sahne değişimi yok.
+- **Büyük pencere ortada:** pencere karenin yaklaşık yarısını kaplar; dışarıda **yoğun kar** (ya da sağanak yağmur), karlı köy ışıkları, göl ya da dağ.
+- **İçeride az ama sıcak öğe:** yanında şömine ya da soba; önünde kalın beyaz battaniyeli yatak ya da koltuk; alçak masada mumlar ve buharı tüten içecek; mevsimindeyse ışıklı küçük Noel ağacı.
+- **Canlandırma:** kar fırtınası için `sahne.json` > `"kar_yogunluk": 1.8–2.5` ve `"kar_ruzgar": 1–2` (varsayılan 1 ve 0; döngü kusursuz kalır). Mum titremesi, ağaç pırıltısı ve göl dalgası varsa eklenir.
+- **Video içinde yazı ve logo yok;** siyahtan açılış ve sonda yavaş kısılma (bizde zaten var).
+
+İsteme eklenecek ikinci İngilizce satır:
+> Wide static shot from a low seated eye level. A large window fills the center of the frame, showing heavy snowfall over a snowy village with warm lit windows (or a frozen lake and mountains). Inside: a fireplace beside the window, a bed or sofa with thick white blankets, a low table with candles and a steaming mug.
 
 Küçük resimde rakip kanallar yazı kullanmıyor. Her uzun video için `kapak.py` artık yazısız **D** seçeneğini de üretir; YouTube'un "Test et ve karşılaştır" testinde B, C ve D birlikte denenir.
 
@@ -242,6 +256,14 @@ Kullanıcı, işin "farklı ajanlar ve yöneticiler birbirinin onayını alarak"
    - **Az ama emekli:** Hız için kaliteden ödün verme. Kısa klibi (6–10 sn) art arda tekrarlayan rakip yöntemini kullanma; 96 sn'lik karışık döngü ve tekrar testi bu yüzden var.
 9. **"No Ads" kaldırma kararı (kanal sahibi, 8 Aralık):** Para kazanma açılınca "No Ads" başlıklardan, çevirilerden ve etiketlerden kaldırılır (2. maddedeki soru yanıtlandı).
 10. **Fikir puanı (kanal sahibinin kararı, 10 Aralık):** Her yeni sahne fikri, görsel istenmeden önce 10 üzerinden puanlanır. Soru şu: "Ambiyans izlemeyen biri bile bu başlığı ve küçük resmi görünce 'uyurken bunu açarım' ya da 'orada olmak isterim' der mi?" Evrensel ihtiyaçlar uyku, odaklanma, sakinleşme ve kış ya da yağmur hissidir; niş mekân ancak bunlardan birine bağlanırsa puan alır. **9'un altında kalan fikir üretilmez.** Puan ve gerekçe `kanal/fikirler.json`'da `puan` alanına yazılır.
+
+11. **Rakip videoları izlendikten sonraki kararlar (kanal sahibi, 15 Aralık: "hepsini uygula").** Ayrıntı: `kanal/analiz/2026-12-15_rakip_izleme.md`.
+   - **Müzik:** Yeni sahnelerin **yarısında** (dönüşümlü, 33'ten başlayarak) şömine/yağmurun altında hafif piyano ya da ninni müziği olur (`sahne.json` > `ses` > `muzik`, bkz. dersler "Müzikli sahne (35)"). Başlık "Soft Piano" der; müziksiz sahnelerde 3. madde geçerli. Aynı parçalar her videoda dönmesin: `sesler/` altında en az 6 parça olana kadar kanal sahibinden Pixabay'dan yeni parça iste; her parçanın atıf satırı açıklamaya ve `KAYNAKLAR.md`'ye yazılır.
+   - **Başlıkta duygu kancası:** "No Ads" ardından kısa, dürüst bir duygu cümlesi gelebilir: "Put This On Tonight", "You Deserve a Peaceful Night", "Finally Home", "Let the Snow Carry You to Sleep". Aranan ifade (ör. "Fireplace Sounds for Sleeping") yine başlığın ilk 70 karakterinde kalır; ≤95 karakter. **Yasak:** süre ya da yüzde vaadi ("in 3 Minutes", "99%"), "Guaranteed", "Instantly", "Cure Insomnia". Aynı kanca art arda iki videoda kullanılmaz.
+   - **Kazananı seri yapma:** Kanalın kazanan kalıbı "kulübe + karlı köy manzarası + şömine" (1 saatlik iki kulübe videosu izlenme süresinin %58'i). Ocak–Şubat'ta bu kalıpta yeni görsellerle **"Cozy Winter Cabin"** serisi yapılır: başlıklar bu ifadeyi taşır, her sahnenin kendi yeri ve öyküsü olur, hepsi aynı oynatma listesine girer, bitiş ekranı serinin önceki videosunu gösterir. Aynı görsel tekrar yüklenmez.
+   - **Süre:** 3 ve 8 saat dönüşümlü (yukarıda "Süre dönüşümü").
+   - **Görüntü:** "Rakip hitlerinin görüntü tarzı" bölümü.
+   - **Kullanılmayacak:** Rakibin "[No AI]" etiketi. Görüntülerimiz yapay zekâyla üretiliyor ve açıklamada bunu söylüyoruz.
 
 ## Hatırlanması gerekenler
 

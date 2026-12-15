@@ -87,3 +87,11 @@ Kurallar SKILL.md > "Kanal kuralları – rakip analizi" bölümünde. Yapılanl
 ### Bekleyen (7 Aralık, sahne yapımcısı – sahne 30)
 - **Taslakta POV Shorts'u otomatik farklılaştır:** `yeni_sahne.py taslak` shorts2 için farklı `yakin`/yol üretsin, POV başlığının ilk harfini büyük yazsın (25 ve 30'da elle düzeltildi). Maliyet: küçük kod işi.
 - **Tramvay geçişi (30):** Pencerede tramvayı çok yavaş kaydıran bir ek klip + uzaktan tramvay çanı sesi. Sahnenin imza öğesi; ama gerçekçi yapılamazsa yapılmamalı, öyküde de ancak uygulanırsa yazılır. Maliyet: orta (maske + hareket denemesi).
+
+## Onaylanan – rakip videoları izlendi (15 Aralık 2026, kanal sahibi: "hepsini uygula ve görüntü tarzlarını da uygulasak")
+1. Müzik: yeni sahnelerin yarısı hafif piyano/ninni (33'ten başlayarak dönüşümlü). Pixabay'dan en az 4 yeni parça gerekli.
+2. Başlıkta dürüst duygu kancası ("Put This On Tonight" vb.); süre/yüzde vaadi yasak.
+3. "Cozy Winter Cabin" serisi: kulübe + karlı köy + şömine kalıbında yeni görseller (33, 34, 36), tek oynatma listesi.
+4. Süre: 3 ve 8 saat dönüşümlü (33: 3 sa, 34: 8 sa, 36: 3 sa); ~15 Ocak'ta gözden geçir.
+5. Görüntü tarzı: geniş sabit alçak kamera, ortada büyük pencere, yoğun kar, beyaz battaniye, mum ve içecek; `kar_yogunluk`/`kar_ruzgar` ayarları uret.py'ye eklendi.
+İstemler: `kanal/chatgpt_komutlari_2026-12-15.txt`. Kurallar: SKILL.md > Kanal kuralları 11 ve "Rakip hitlerinin görüntü tarzı".

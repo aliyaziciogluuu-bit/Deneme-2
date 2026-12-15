@@ -566,10 +566,13 @@ class Sahne:
                             tur=uzun(rng.integers(tur[0], tur[1] + 1, adet)), yatay=uzun(rng.integers(yatay[0], yatay[1] + 1, adet)),
                             yaricap=rng.uniform(*yaricap, adet) * K, parlak=rng.uniform(*parlak, adet),
                             sal=rng.uniform(3, 16, adet) * K, salfaz=rng.uniform(0, 6.28, adet), saltur=uzun(rng.integers(2, 7, adet)), bulanik=bulanik * K)
-            yogunluk = self.yg * self.yy_ / (1300 * 800 * K * K)
-            self.kar = [katman(int(900 * yogunluk), (2, 3), (0, 1), (0.6, 1.1), (0.25, 0.55), 0.6),   # uzak, küçük, yavaş
-                        katman(int(380 * yogunluk), (3, 5), (1, 1), (1.0, 1.8), (0.40, 0.80), 0.8),   # orta
-                        katman(int(70 * yogunluk), (5, 8), (1, 2), (2.0, 3.4), (0.45, 0.75), 1.8)]    # cama yakın, iri, bulanık
+            # kar_yogunluk: tane sayısı çarpanı (rakip hitlerindeki "heavy snowstorm" için 1.8–2.5); kar_ruzgar: yatay
+            # sürüklenme (tur başına ek yatay geçiş, tam sayı olduğu için döngü yine kusursuz kapanır). Varsayılanlar eski sahneleri değiştirmez.
+            yogunluk = self.yg * self.yy_ / (1300 * 800 * K * K) * self.ayar.get("kar_yogunluk", 1.0)
+            r = int(self.ayar.get("kar_ruzgar", 0))
+            self.kar = [katman(int(900 * yogunluk), (2, 3), (0 + r, 1 + r), (0.6, 1.1), (0.25, 0.55), 0.6),   # uzak, küçük, yavaş
+                        katman(int(380 * yogunluk), (3, 5), (1 + r, 1 + r), (1.0, 1.8), (0.40, 0.80), 0.8),   # orta
+                        katman(int(70 * yogunluk), (5, 8), (1 + r, 2 + r), (2.0, 3.4), (0.45, 0.75), 1.8)]    # cama yakın, iri, bulanık
             self.yagis_renk = np.array([1.0, 0.97, 0.94], np.float32)
 
     # -------------------------------------------------------------- kare
