@@ -22,3 +22,7 @@ YouTube 15 Temmuz 2025'te "tekrarlayan içerik" kuralının adını "özgün olm
 - Calmed By Nature: "…[No Mid Roll Ads]" başlıklı kafe videosu 8,0 Mn. The Guild of Ambience: 3 saatlik yağmur+fırtına+şömine 48,8 Mn.
 - Öneriler: ad karışıklığına karşı küçük resimde sabit marka öğesi; "No Mid-Roll Ads" denemesi (YPP sonrası reklam geliriyle tartılmalı); 8 saatlik yağmurlu kafe; "Rain on Window for Sleep" gibi kalıcı aramalar; özgünlük; mevsim takvimi (Noel → kış/yağmur → Eylül–Ekim sonbahar kafe).
 - Tam rapor: https://claude.ai/artifact/Rmf3pjLMoJ2gFneWqEWoMS
+
+## 15 Aralık 2026 – 3 hit video izlendi
+Ayrıntı: `analiz/2026-12-15_rakip_izleme.md`. Özet: hitlerin hepsi tek sabit çekim, yazısız, hafif müzikli (piyano/ninni);
+başlıkta duygu kancası; kazanan sahneyi numaralı seri yapma; 1,5–3 saatlik videolar da milyon izleniyor.
