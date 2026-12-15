@@ -182,3 +182,4 @@
 - 15.12.2026 18:22 Yayından sonra (onay 15:08): teslim/17-boz-ayi ve teslim/16-kangal-kurt içindeki videolar (uzun + 2 Shorts + kangal, 908 MB) silindi; küçük metin/kapak dosyaları kaldı. Disk: 3.8G boş.
 - 15.12.2026 18:36 Studio (kanal sahibi): boz ayı ilk 36 dk 0 görüntüleme, 0 beğeni, 0 yorum; listede 5/10; küçük resimde 3 kapak (A/B/C testi başlamış). Kanal 432 abone; son 28 gün 45,8 B görüntüleme, 382 saat. Karşılaştırma: kangal ilk 5 dk 1, 3 sa 5 görüntüleme (103 gösterim, TO %1,0); buzağı Shorts 6,5 sa 740.
 - 15.12.2026 18:42 Kanal sahibi telefondan sabit yorumu yazıp sabitledi ("Senin oralarda ayıya ne derler?"). Görev 6a tamam; 6b (Shorts İlgili video) ve 6c (A/B/C kontrol; 18:36 ekranında 3 kapak görünüyor) PC'de kaldı.
+- 15.12.2026 20:16 vidIQ (5 kredi, saatlik): boz ayı 20:05'te 50 görüntüleme, 1 beğeni, 1 yorum, VPH 48 (yayından ≈2 sa sonra). Karşılaştırma: kangal 3 sa'te 5 görüntüleme → yaklaşık 10 kat hızlı.
