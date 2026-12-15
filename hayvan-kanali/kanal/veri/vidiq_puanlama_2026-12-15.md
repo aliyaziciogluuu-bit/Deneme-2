@@ -31,3 +31,9 @@ Yapılamadı: kapakları vidIQ'ya yüklemek için mcp.vidiq.com adresine ağ izn
 - ×2,7: "Biologist Confirms…" → "Cameras Caught Something in Australia That Shouldn't Exist Anymore" (merak boşluğu).
 - ×2,2: "Left Alone on Drifting Ice at 12 Days Old…" → "Harp Seal Mothers Leave on Day 12. Here's How the Pup Survives the Ice".
 - Ortak nokta: iki kısa cümle, birincisi durum, ikincisi "ama" sapması; kapakta tek hayvan yüzü + tehdit, az yazı.
+
+## Boz ayı ilk saatler (16.12.2026 00:04, vidiq_get_videos_by_ids, 5 kredi, kanal sahibi onayı)
+- "Ayı Saldırısı: Efsaneler ve Milli Parklardan Gerçek Anılar" (GsSjruMpXZ4), yayın 15 Ara 18:00, ~6 saat: **203 izlenme**, saatte ~34 izlenme, 2 beğeni, 1 yorum. vidIQ sıra dışılık puanı **29** (kanal ortalamasının ~29 katı).
+- Karşılaştırma: Kangal (DdQCH2kozH8) 3,5 günde 373 izlenme, şimdi saatte ~5.
+- Boz ayı Shorts 1 (LtebF-wALHM) 16 Ara 18:00 planlı, henüz 0.
+- Windsor verisi 13 Ara'da kalıyor (ücretsiz planda yenileme yok); izlenme oranı ve abone verisi 1–2 gün sonra.

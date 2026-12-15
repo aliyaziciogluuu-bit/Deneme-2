@@ -145,3 +145,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 15.12.2026 22:52 | 19-kirpi-hikaye: 2 görsel yeniden deneme ≈0,30 $ (ölçek yine hatalı, kullanılmayacak); 10 Kling klip ≈3,50 $ üretiliyor. Toplam karma ≈5,6 $ (onay ≈6 $).
 
 - 15.12.2026 23:59 vidIQ puanlaması (leylek + kirpi başlıkları, benzer kapaklar, kazanan değişiklikler): 60 vidIQ kredisi (onay 66). Kapak puanı yapılamadı (yükleme adresine ağ izni yok).
+- 16.12.2026 00:04 vidIQ boz ayı anlık verisi: 5 kredi (kanal sahibi onayı). vidIQ bu oturumda toplam 65 kredi.
