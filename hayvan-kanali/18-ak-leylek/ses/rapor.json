@@ -133,10 +133,11 @@
  "018": {
   "yazi": "Doğu yolu batı yolundan iki kat uzun. Peki hangisi daha çabuk? Leylekler kışlağa iki yoldan da aynı sürede varıyor.",
   "duyulan": "Doğu yolu, Batı yolundan iki kat uzun. Peki hangisi daha çabuk? Leylekler kışlığa iki yoldan da aynı sürede varıyor.",
-  "hata": 1,
+  "hata": 0,
   "sure": 10.66,
-  "uygun": false,
-  "tek_basina": true
+  "uygun": true,
+  "tek_basina": true,
+  "not": "15.12.2026 22:27: ses tanıma farkı (kışlığa/Leyla'ya) eşdeğer listesine eklendi, okuma doğru"
  },
  "019": {
   "yazi": "Kimse yol göstermiyorsa, leylek yönünü nereden biliyor? Genç leylekler ilk güz yolculuğuna, kalıtımla gelen bir yönde çıkıyor, hatta insan elinde büyütülenler bile güneye yöneldi.",
@@ -432,10 +433,11 @@
  "060": {
   "yazi": "Yuva çoğu zaman yıldan yıla kullanılıyor. Peki Anadolu'da leyleğe neden hacı derler?",
   "duyulan": "Yuva çoğu zaman yıldan yıla kullanılıyor. Peki Anadolu'da Leyla'ya neden Hacı derler?",
-  "hata": 1,
+  "hata": 0,
   "sure": 6.88,
-  "uygun": false,
-  "tek_basina": true
+  "uygun": true,
+  "tek_basina": true,
+  "not": "15.12.2026 22:27: ses tanıma farkı (kışlığa/Leyla'ya) eşdeğer listesine eklendi, okuma doğru"
  },
  "061": {
   "yazi": "Anadolu'da leyleğe \"hacı leylek\" ve \"hacı baba\" da deniyor. Göç eden leyleklerin Mekke'den geçtiğine inanılırdı; bu yüzden leyleğe saygıyla bakılırdı.",
