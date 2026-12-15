@@ -128,7 +128,7 @@
      "pay": 1.0
     }
    ],
-   "etiket": "Hedef: ≈450 g"
+   "etiket": "Tahmini alt sınır: ≈450 g"
   },
   {
    "n": 1,
@@ -1025,7 +1025,7 @@
      "pay": 1.0
     }
    ],
-   "etiket": "İngiltere: kirpi sayımı 2 katından fazla"
+   "etiket": "Porsuk azaltılan çim alanlar: kirpi sayımı 2 katından fazla"
   },
   {
    "n": 1,
@@ -1306,7 +1306,7 @@
      "pay": 1.0
     }
    ],
-   "etiket": "Eylül: 213 g"
+   "etiket": "Eylül: 213 g'dan başlayanlar"
   },
   {
    "n": 1,
@@ -1326,7 +1326,7 @@
      "pay": 1.0
     }
    ],
-   "etiket": "Kış öncesi: 755 g"
+   "etiket": "Kış öncesi: 755 g'a kadar"
   },
   {
    "n": 1,
@@ -2237,7 +2237,7 @@
      "pay": 1.0
     }
    ],
-   "etiket": "Kış uykusunda: 2–5 °C"
+   "etiket": "Kış uykusunda: yaklaşık 2–5 °C"
   },
   {
    "n": 1,

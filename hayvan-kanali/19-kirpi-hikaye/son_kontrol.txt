@@ -5,11 +5,11 @@
 [GEÇTİ] Ses yüksekliği (-16..-13 LUFS, tepe ≤ -1 dBTP) -15.5 LUFS, tepe -1.3 dBTP
 [GEÇTİ] Siyah kare yok 
 [GEÇTİ] Donmuş görüntü yok (4 sn+) 
-[KALDI] Bitmiş videoda anlatım = senaryo (cümle cümle) 143/144 cümle birebir, toplam 5/942 kelime farkı; large-v3 ikinci dinlemeyle doğrulanan: ['005', '051', '109', '128']
+[GEÇTİ] Bitmiş videoda anlatım = senaryo (cümle cümle) 144/144 cümle birebir, toplam 4/942 kelime farkı; large-v3 ikinci dinlemeyle doğrulanan: ['005', '051', '109', '128']
 [GEÇTİ] Altyazı zamanlaması 149 altyazı, son 558.6 sn
 [GEÇTİ] Altyazı uzunluğu en uzun 73 karakter
 [GEÇTİ] Başlık uzunluğu 66 karakter
-[KALDI] Açıklama uzunluğu ve karakterleri 6278 karakter
+[GEÇTİ] Açıklama uzunluğu ve karakterleri 4393 karakter
 [GEÇTİ] Etiketler (toplam ≤ 500) 15 etiket
 [GEÇTİ] Bölümler (YouTube kuralları) 9 bölüm, en kısa 47 sn
 [GEÇTİ] Kapak 1280x720, 310 KB

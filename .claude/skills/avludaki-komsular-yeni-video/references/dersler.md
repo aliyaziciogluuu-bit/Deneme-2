@@ -522,3 +522,6 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 
 ## Başlık son anda değişince (16.12.2026 00:03, leylek metin editörü tur 2)
 - Başlık ya da kapak değişince son kontrolün başlık testini yeniden çalıştır ve yukleme.txt'deki yorum sorusunu sesteki son cümleyle eşle (senaryo.json "yorum_sorusu"). İkisi de bedava ve en son anda unutuluyor.
+
+## Ekran etiketinde çekince düşmesi (16.12.2026 01:00, kirpi bilgi kontrolü)
+- Etikete yazılan her sayıya seste geçen çekince kelimesini ("kadar", "yaklaşık", "tahmini", "bazı") ve kaynağın bağlamını (ör. "porsuk azaltılan çim alanlar") taşı. "Hedef: 450 g" gibi kesin etiket, seste "gerekebilir" denince yanıltır.

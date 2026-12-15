@@ -15,3 +15,4 @@
 - 16.12.2026 00:20 Çekim planı (yapımcı): 165 alt çekim, ort. 3,3 sn, 66 parçanın hepsi ≤3 kez. Patron: klip adı düzeltildi (kirpi_cim_k → px_kirpi_cim_k), önizleme alındı. Gözle kontrol: etiketler yüze binmiyor; aynı karede iki hayvan yok. Zayıf: karlı tilki (sonbahar hikâyesi), gece anlatımında gündüz çayır kirpisi; Commons 16 Ara 09:20.
 - 16.12.2026 00:20 Cümle 142 sıradaki komşu örümcek → karınca (örümcek 19 Ara'da çıkıyor; kirpi 27 Ara, karınca 29 Ara). Yeniden seslendirildi, fark 0. metin_kontrol 0 hata, 2 uyarı (029–042 43 sn sorusuz; ilk soru 11. sn).
 - 16.12.2026 00:20 Kapak A "KIŞA / KAÇ GRAM?" (kirpi_zayif_kiragi), B "TİLKİ / DEĞİLDİ" (kirpi_top_gece).
+- 16.12.2026 01:00 Bilgi kontrol (dar tur: etiketler, cümle 142, kapaklar, Not): **ONAY** — dogruluk 7, guvenlik 8. Düzeltmeler uygulandı: 5 etiket çekinceli, açıklama Not'unda porsuk cümlesi + deney/aralık çekincesi. Video yeniden kurulacak (etiketler görüntüde).
