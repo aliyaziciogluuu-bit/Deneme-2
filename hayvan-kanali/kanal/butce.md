@@ -142,3 +142,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 15.12.2026 21:31 | 19-kirpi-hikaye seslendirme 144 cümle (Gemini TTS, Algenib) ≈1,5 $ (kanal sahibi onayı)
 - 15.12.2026 22:26 | 18-ak-leylek 4 cümle yeniden seslendirme ≈0,05 $
 - 15.12.2026 22:48 | 19-kirpi-hikaye karma görüntü: 12 nano-banana-pro 2K görsel ≈1,8 $ (kanal sahibi onayı 22:46; klipler ≈4,2 $ denetimden sonra)
+- 15.12.2026 22:53 | 19-kirpi-hikaye: 2 görsel yeniden deneme ≈0,30 $ (ölçek yine hatalı, kullanılmayacak); 10 Kling klip ≈3,50 $ üretiliyor. Toplam karma ≈5,6 $ (onay ≈6 $).

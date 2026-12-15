@@ -1,181 +1,181 @@
 {
- "stil": "Photorealistic natural wildlife-documentary footage frame, soft natural light matching real Pexels nature footage, 35mm lens, realistic fur and feather texture, anatomically accurate, calm tense mood. No text, no letters, no numbers, no watermark, no logo, no humans, no hands, no blood, no wounds, no dead animals, no open mouth, no teeth, no physical contact between predator and hedgehog.",
- "model": "nano-banana-pro 2K (nano.py; NANO_MODEL=google/nano-banana-pro NANO_ORAN=16:9)",
- "gorseller": [
-  {
-   "ad": "kirpi_top_gece",
-   "oran": "16:9",
-   "istem": "Low ground-level shot at night, a forest floor covered in dry brown autumn leaves lit only by faint cold moonlight with soft bluish rim light. In the center-right, a wild European hedgehog (Erinaceus europaeus) curled into a tight spiny ball: dense spines banded brown and cream radiating in all directions, face, feet and belly completely tucked inside, nothing but spines visible, sitting among the dry leaves, a few twigs around it. Deep dark blurred forest background, shallow depth of field. Calm, motionless, tense.",
-   "cumleler": [
-    32,
-    33,
-    34,
-    58,
-    67
-   ],
-   "aday": 0,
-   "not": "Top olmuş YAŞAYAN kirpi: yüz/ayak görünmez, yalnız dikenler. Kahverengi-krem diken. Kan yok."
-  },
-  {
-   "ad": "tilki_gece_kirpi",
-   "oran": "16:9",
-   "istem": "Night forest floor scene, cold moonlight with faint blue rim light, dry leaves. In the right foreground, a wild European hedgehog (Erinaceus europaeus) curled into a tight spiny ball: dense spines banded brown and cream radiating in all directions, face, feet and belly completely tucked inside, nothing but spines visible, small, about the size of a grapefruit. On the left, about one metre away from the hedgehog, a red fox (Vulpes vulpes): rust-orange coat, white chin and chest, black lower legs, black-backed upright ears, slender pointed muzzle, amber eyes, bushy tail with a white tip, exactly four legs, standing on all four legs with head lowered and nose stretched toward the hedgehog from a safe distance, sniffing the air, mouth closed, faint eyeshine, a clear gap of empty ground between fox nose and hedgehog, absolutely no contact. The fox is much larger than the hedgehog, correct scale.",
-   "cumleler": [
-    28,
-    29,
-    30,
-    31,
-    35,
-    36,
-    37,
-    43
-   ],
-   "aday": 0,
-   "not": "Tilki ~1 m mesafede kokluyor; temas yok, ağız kapalı. Ölçek: kirpi greyfurt boyu. Dört bacak."
-  },
-  {
-   "ad": "porsuk_gece_eselen",
-   "oran": "16:9",
-   "istem": "Night forest floor in cool moonlight and faint rim light, dry leaves and damp soil. In the center, a European badger (Meles meles): stocky low grey body, white head with two broad black stripes running from the nose over the eyes to the ears, small white-tipped ears, short powerful legs with long dark foreclaws, short tail, mouth closed, seen from the side, head down with its nose pushed into the soil, digging for earthworms with its foreclaws, clearly visible black-and-white striped face, shallow depth of field, blurred dark tree trunks behind, no other animal in the frame.",
-   "cumleler": [
-    46,
-    47,
-    48,
-    49,
-    50,
-    51,
-    52,
-    53,
-    59
-   ],
-   "aday": 0,
-   "not": "Avrupa porsuğu: beyaz kafa + iki siyah şerit, gri gövde. Solucan arıyor; kirpi yok."
-  },
-  {
-   "ad": "porsuk_kirpiye_yaklasir",
-   "oran": "16:9",
-   "istem": "Night forest floor, moonlight with faint bluish rim light, dry leaves. In the left half, a European badger (Meles meles): stocky low grey body, white head with two broad black stripes running from the nose over the eyes to the ears, small white-tipped ears, short powerful legs with long dark foreclaws, short tail, mouth closed, walking slowly toward the right with its nose lowered and sniffing, its black-and-white striped face clearly visible, mouth closed. On the right, about 40 centimetres (a few hand-spans) away from the badger's nose, a wild European hedgehog (Erinaceus europaeus) curled into a tight spiny ball: dense spines banded brown and cream radiating in all directions, face, feet and belly completely tucked inside, nothing but spines visible, motionless in the leaves. Empty ground between them, no contact, tense stand-still moment. Correct scale: the badger is roughly four times the hedgehog's size.",
-   "cumleler": [
-    57,
-    58,
-    60
-   ],
-   "aday": 0,
-   "not": "Porsuk burnu top kirpiye birkaç karış; temas yok, ağız kapalı. Ölçek 4:1."
-  },
-  {
-   "ad": "puhu_dal_gece",
-   "oran": "16:9",
-   "istem": "Night forest, a Eurasian eagle-owl (Bubo bubo): very large, mottled tawny-brown and black plumage, prominent erect ear tufts, large round deep-orange eyes, dark hooked beak closed, perched upright on a thick bare branch, facing the camera at a slight angle, ear tufts erect, large orange eyes staring forward, cold moonlight rim light on the feathers, deep dark blurred tree background, both talons gripping the branch, exactly two feet.",
-   "cumleler": [
-    62,
-    63,
-    64,
-    65,
-    66,
-    68
-   ],
-   "aday": 0,
-   "not": "Avrasya puhusu: turuncu göz, kulak tüyü, iki ayak. Ağız kapalı."
-  },
-  {
-   "ad": "puhu_suzulen",
-   "oran": "16:9",
-   "istem": "Night sky seen through bare branches, a Eurasian eagle-owl (Bubo bubo): very large, mottled tawny-brown and black plumage, prominent erect ear tufts, large round deep-orange eyes, dark hooked beak closed, gliding silently with wide fully spread broad rounded wings, seen from slightly below and from the front, ear tufts visible, orange eyes, moonlit cloudy sky behind, tree branch silhouettes at the edges, exactly two wings and two feet tucked under the body, no other bird.",
-   "cumleler": [
-    61,
-    69
-   ],
-   "aday": 0,
-   "not": "Puhu süzülüyor: iki kanat, iki ayak, kulak tüyü."
-  },
-  {
-   "ad": "yavru_yuva",
-   "oran": "16:9",
-   "istem": "Cozy hedgehog nest made of dried grass and leaves under a bush, soft dim warm light, close view from above at an angle. Four tiny hedgehog babies (hoglets) with short soft pale cream-white spines and pink-grey faces, eyes closed, huddled together against their mother, an adult a wild European hedgehog (Erinaceus europaeus): dense short spines banded brown and cream, dark brown-grey furry face with a small pointed dark moist nose, tiny black eyes, small rounded ears, short pale-brown legs, no tail visible, drab brown wild coloring (NOT a white or pink pet African pygmy hedgehog), lying curled protectively around them, her brown-and-cream spines relaxed. Natural brown tones, shallow depth of field.",
-   "cumleler": [
-    14,
-    15,
-    16,
-    17,
-    18
-   ],
-   "aday": 0,
-   "not": "Yavrular açık krem yumuşak diken, gözler kapalı; anne kahverengi-krem. 4 yavru + 1 anne. Pembe/beyaz evcil kirpi DEĞİL."
-  },
-  {
-   "ad": "yol_kirpi_far",
-   "oran": "16:9",
-   "istem": "Night, an empty dirt country road. In the lower center foreground, a wild European hedgehog (Erinaceus europaeus) curled into a tight spiny ball: dense spines banded brown and cream radiating in all directions, face, feet and belly completely tucked inside, nothing but spines visible, motionless in the middle of the road, alive and unharmed, tiny against the large road, illuminated by a warm wash of distant headlight glow from the right side of the frame, long shadow of the hedgehog on the soil, dust haze in the light beams, dark roadside bushes. No vehicle body visible, only the light, no road markings, no signs.",
-   "cumleler": [
-    80,
-    81,
-    82,
-    83,
-    84
-   ],
-   "aday": 0,
-   "not": "Yaşayan top kirpi toprak yolda, farlar uzakta ışık olarak; araç gövdesi yok, ezik yok."
-  },
-  {
-   "ad": "yuva_uyuyan",
-   "oran": "16:9",
-   "istem": "Winter hibernation nest under a bramble bush in a garden corner: a rounded heap of dry brown leaves and grass, with a small opening where a wild European hedgehog (Erinaceus europaeus): dense short spines banded brown and cream, dark brown-grey furry face with a small pointed dark moist nose, tiny black eyes, small rounded ears, short pale-brown legs, no tail visible, drab brown wild coloring (NOT a white or pink pet African pygmy hedgehog), is seen curled up asleep, eyes shut, nose tucked toward its belly, spines relaxed, half buried under leaves, peaceful. Soft dim natural light, shallow depth of field, brown tones.",
-   "cumleler": [
-    112,
-    113,
-    114,
-    115,
-    116,
-    117,
-    119,
-    131
-   ],
-   "aday": 0,
-   "not": "Kış uykusu: yarı yapraklı yuva, kirpi kıvrık uyuyor, gözler kapalı, pembe/beyaz değil."
-  },
-  {
-   "ad": "yuva_kar",
-   "oran": "16:9",
-   "istem": "Winter garden corner under a hedge: a rounded heap of dry leaves and grass partly covered by a thin layer of fresh snow, a hedge and bare brambles around it, soft overcast daylight, snow gently settled, completely still. No animal visible, no footprints, no humans, no objects.",
-   "cumleler": [
-    106,
-    107,
-    108,
-    118,
-    131,
-    132
-   ],
-   "aday": 1,
-   "not": "Hayvansız karlı yuva yığını (aday 1). İz yok."
-  },
-  {
-   "ad": "kirpi_zayif_kiragi",
-   "oran": "16:9",
-   "istem": "Early winter morning, grass and dry leaves coated in white frost crystals. a wild European hedgehog (Erinaceus europaeus): dense short spines banded brown and cream, dark brown-grey furry face with a small pointed dark moist nose, tiny black eyes, small rounded ears, short pale-brown legs, no tail visible, drab brown wild coloring (NOT a white or pink pet African pygmy hedgehog), a small young slim hedgehog, standing on all four short legs and looking tired and small, head low with the nose near the frosty grass, breath mist faintly visible, soft cold blue dawn light, shallow depth of field. Not obese, small slim body, spines slightly flat, no visible ribs, no wounds.",
-   "cumleler": [
-    105,
-    120,
-    121,
-    122,
-    123,
-    124
-   ],
-   "aday": 0,
-   "not": "Zayıf genç kirpi: küçük, başı eğik, kırağı. Ayak: dört kısa bacak."
-  },
-  {
-   "ad": "bahar_yuvadan_cikis",
-   "oran": "16:9",
-   "istem": "Early spring morning, the edge of a leaf-and-grass hedgehog nest under a bush with fresh green shoots and white snowdrop flowers around. a wild European hedgehog (Erinaceus europaeus): dense short spines banded brown and cream, dark brown-grey furry face with a small pointed dark moist nose, tiny black eyes, small rounded ears, short pale-brown legs, no tail visible, drab brown wild coloring (NOT a white or pink pet African pygmy hedgehog), emerging slowly from the opening of the nest with its head and front legs out, nose lifting to smell the air, eyes open and bright, healthy rounded body, soft warm low sunlight, dew on the grass, shallow depth of field.",
-   "cumleler": [
-    133,
-    134,
-    135,
-    136
-   ],
-   "aday": 0,
-   "not": "Baharda yuvadan çıkan sağlıklı kirpi; kardelen. Gözler açık."
-  }
- ]
+  "stil": "Photorealistic natural wildlife-documentary footage frame, soft natural light matching real Pexels nature footage, 35mm lens, realistic fur and feather texture, anatomically accurate, calm tense mood. No text, no letters, no numbers, no watermark, no logo, no humans, no hands, no blood, no wounds, no dead animals, no open mouth, no teeth, no physical contact between predator and hedgehog.",
+  "model": "nano-banana-pro 2K (nano.py; NANO_MODEL=google/nano-banana-pro NANO_ORAN=16:9)",
+  "gorseller": [
+    {
+      "ad": "kirpi_top_gece",
+      "oran": "16:9",
+      "istem": "Low ground-level shot at night, a forest floor covered in dry brown autumn leaves lit only by faint cold moonlight with soft bluish rim light. In the center-right, a wild European hedgehog (Erinaceus europaeus) curled into a tight spiny ball: dense spines banded brown and cream radiating in all directions, face, feet and belly completely tucked inside, nothing but spines visible, sitting among the dry leaves, a few twigs around it. Deep dark blurred forest background, shallow depth of field. Calm, motionless, tense.",
+      "cumleler": [
+        32,
+        33,
+        34,
+        58,
+        67
+      ],
+      "aday": 0,
+      "not": "Top olmuş YAŞAYAN kirpi: yüz/ayak görünmez, yalnız dikenler. Kahverengi-krem diken. Kan yok."
+    },
+    {
+      "ad": "tilki_gece_kirpi",
+      "oran": "16:9",
+      "istem": "Night forest floor scene, cold moonlight with faint blue rim light, dry leaves. In the right foreground, a wild European hedgehog (Erinaceus europaeus) curled into a tight spiny ball: dense spines banded brown and cream radiating in all directions, face, feet and belly completely tucked inside, nothing but spines visible, small, about the size of a grapefruit. On the left, about one metre away from the hedgehog, a red fox (Vulpes vulpes): rust-orange coat, white chin and chest, black lower legs, black-backed upright ears, slender pointed muzzle, amber eyes, bushy tail with a white tip, exactly four legs, standing on all four legs with head lowered and nose stretched toward the hedgehog from a safe distance, sniffing the air, mouth closed, faint eyeshine, a clear gap of empty ground between fox nose and hedgehog, absolutely no contact. The fox is much larger than the hedgehog, correct scale. SCALE IS CRITICAL: the hedgehog is clearly much smaller than the fox: a closed ball about 20 cm wide and 13 cm high, lower than half of the fox's shoulder height (fox shoulder about 40 cm, body about 70 cm long). Both stand on the same ground at the same distance from the camera; the hedgehog is NOT closer to the camera than the fox. About one metre of empty leaf-covered ground between the fox's nose and the hedgehog.",
+      "cumleler": [
+        28,
+        29,
+        30,
+        31,
+        35,
+        36,
+        37,
+        43
+      ],
+      "aday": 0,
+      "not": "Tilki ~1 m mesafede kokluyor; temas yok, ağız kapalı. Ölçek: kirpi greyfurt boyu. Dört bacak."
+    },
+    {
+      "ad": "porsuk_gece_eselen",
+      "oran": "16:9",
+      "istem": "Night forest floor in cool moonlight and faint rim light, dry leaves and damp soil. In the center, a European badger (Meles meles): stocky low grey body, white head with two broad black stripes running from the nose over the eyes to the ears, small white-tipped ears, short powerful legs with long dark foreclaws, short tail, mouth closed, seen from the side, head down with its nose pushed into the soil, digging for earthworms with its foreclaws, clearly visible black-and-white striped face, shallow depth of field, blurred dark tree trunks behind, no other animal in the frame.",
+      "cumleler": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        59
+      ],
+      "aday": 0,
+      "not": "Avrupa porsuğu: beyaz kafa + iki siyah şerit, gri gövde. Solucan arıyor; kirpi yok."
+    },
+    {
+      "ad": "porsuk_kirpiye_yaklasir",
+      "oran": "16:9",
+      "istem": "Night forest floor, moonlight with faint bluish rim light, dry leaves. In the left half, a European badger (Meles meles): stocky low grey body, white head with two broad black stripes running from the nose over the eyes to the ears, small white-tipped ears, short powerful legs with long dark foreclaws, short tail, mouth closed, walking slowly toward the right with its nose lowered and sniffing, its black-and-white striped face clearly visible, mouth closed. On the right, about 40 centimetres (a few hand-spans) away from the badger's nose, a wild European hedgehog (Erinaceus europaeus) curled into a tight spiny ball: dense spines banded brown and cream radiating in all directions, face, feet and belly completely tucked inside, nothing but spines visible, motionless in the leaves. Empty ground between them, no contact, tense stand-still moment. Correct scale: the badger is roughly four times the hedgehog's size. SCALE IS CRITICAL: the badger is about 75 cm long with a 30 cm shoulder; the hedgehog is a tightly closed ball only about 20 cm wide and 13 cm high, about half the badger's shoulder height, both on the same ground at the same distance from the camera. The hedgehog's face, nose, eyes and feet are completely hidden inside the spines; only spines are visible. The badger's nose stays about 40 cm away from the hedgehog.",
+      "cumleler": [
+        57,
+        58,
+        60
+      ],
+      "aday": 0,
+      "not": "Porsuk burnu top kirpiye birkaç karış; temas yok, ağız kapalı. Ölçek 4:1."
+    },
+    {
+      "ad": "puhu_dal_gece",
+      "oran": "16:9",
+      "istem": "Night forest, a Eurasian eagle-owl (Bubo bubo): very large, mottled tawny-brown and black plumage, prominent erect ear tufts, large round deep-orange eyes, dark hooked beak closed, perched upright on a thick bare branch, facing the camera at a slight angle, ear tufts erect, large orange eyes staring forward, cold moonlight rim light on the feathers, deep dark blurred tree background, both talons gripping the branch, exactly two feet.",
+      "cumleler": [
+        62,
+        63,
+        64,
+        65,
+        66,
+        68
+      ],
+      "aday": 0,
+      "not": "Avrasya puhusu: turuncu göz, kulak tüyü, iki ayak. Ağız kapalı."
+    },
+    {
+      "ad": "puhu_suzulen",
+      "oran": "16:9",
+      "istem": "Night sky seen through bare branches, a Eurasian eagle-owl (Bubo bubo): very large, mottled tawny-brown and black plumage, prominent erect ear tufts, large round deep-orange eyes, dark hooked beak closed, gliding silently with wide fully spread broad rounded wings, seen from slightly below and from the front, ear tufts visible, orange eyes, moonlit cloudy sky behind, tree branch silhouettes at the edges, exactly two wings and two feet tucked under the body, no other bird.",
+      "cumleler": [
+        61,
+        69
+      ],
+      "aday": 0,
+      "not": "Puhu süzülüyor: iki kanat, iki ayak, kulak tüyü."
+    },
+    {
+      "ad": "yavru_yuva",
+      "oran": "16:9",
+      "istem": "Cozy hedgehog nest made of dried grass and leaves under a bush, soft dim warm light, close view from above at an angle. Four tiny hedgehog babies (hoglets) with short soft pale cream-white spines and pink-grey faces, eyes closed, huddled together against their mother, an adult a wild European hedgehog (Erinaceus europaeus): dense short spines banded brown and cream, dark brown-grey furry face with a small pointed dark moist nose, tiny black eyes, small rounded ears, short pale-brown legs, no tail visible, drab brown wild coloring (NOT a white or pink pet African pygmy hedgehog), lying curled protectively around them, her brown-and-cream spines relaxed. Natural brown tones, shallow depth of field.",
+      "cumleler": [
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "aday": 0,
+      "not": "Yavrular açık krem yumuşak diken, gözler kapalı; anne kahverengi-krem. 4 yavru + 1 anne. Pembe/beyaz evcil kirpi DEĞİL."
+    },
+    {
+      "ad": "yol_kirpi_far",
+      "oran": "16:9",
+      "istem": "Night, an empty dirt country road. In the lower center foreground, a wild European hedgehog (Erinaceus europaeus) curled into a tight spiny ball: dense spines banded brown and cream radiating in all directions, face, feet and belly completely tucked inside, nothing but spines visible, motionless in the middle of the road, alive and unharmed, tiny against the large road, illuminated by a warm wash of distant headlight glow from the right side of the frame, long shadow of the hedgehog on the soil, dust haze in the light beams, dark roadside bushes. No vehicle body visible, only the light, no road markings, no signs.",
+      "cumleler": [
+        80,
+        81,
+        82,
+        83,
+        84
+      ],
+      "aday": 0,
+      "not": "Yaşayan top kirpi toprak yolda, farlar uzakta ışık olarak; araç gövdesi yok, ezik yok."
+    },
+    {
+      "ad": "yuva_uyuyan",
+      "oran": "16:9",
+      "istem": "Winter hibernation nest under a bramble bush in a garden corner: a rounded heap of dry brown leaves and grass, with a small opening where a wild European hedgehog (Erinaceus europaeus): dense short spines banded brown and cream, dark brown-grey furry face with a small pointed dark moist nose, tiny black eyes, small rounded ears, short pale-brown legs, no tail visible, drab brown wild coloring (NOT a white or pink pet African pygmy hedgehog), is seen curled up asleep, eyes shut, nose tucked toward its belly, spines relaxed, half buried under leaves, peaceful. Soft dim natural light, shallow depth of field, brown tones.",
+      "cumleler": [
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        119,
+        131
+      ],
+      "aday": 0,
+      "not": "Kış uykusu: yarı yapraklı yuva, kirpi kıvrık uyuyor, gözler kapalı, pembe/beyaz değil."
+    },
+    {
+      "ad": "yuva_kar",
+      "oran": "16:9",
+      "istem": "Winter garden corner under a hedge: a rounded heap of dry leaves and grass partly covered by a thin layer of fresh snow, a hedge and bare brambles around it, soft overcast daylight, snow gently settled, completely still. No animal visible, no footprints, no humans, no objects.",
+      "cumleler": [
+        106,
+        107,
+        108,
+        118,
+        131,
+        132
+      ],
+      "aday": 1,
+      "not": "Hayvansız karlı yuva yığını (aday 1). İz yok."
+    },
+    {
+      "ad": "kirpi_zayif_kiragi",
+      "oran": "16:9",
+      "istem": "Early winter morning, grass and dry leaves coated in white frost crystals. a wild European hedgehog (Erinaceus europaeus): dense short spines banded brown and cream, dark brown-grey furry face with a small pointed dark moist nose, tiny black eyes, small rounded ears, short pale-brown legs, no tail visible, drab brown wild coloring (NOT a white or pink pet African pygmy hedgehog), a small young slim hedgehog, standing on all four short legs and looking tired and small, head low with the nose near the frosty grass, breath mist faintly visible, soft cold blue dawn light, shallow depth of field. Not obese, small slim body, spines slightly flat, no visible ribs, no wounds.",
+      "cumleler": [
+        105,
+        120,
+        121,
+        122,
+        123,
+        124
+      ],
+      "aday": 0,
+      "not": "Zayıf genç kirpi: küçük, başı eğik, kırağı. Ayak: dört kısa bacak."
+    },
+    {
+      "ad": "bahar_yuvadan_cikis",
+      "oran": "16:9",
+      "istem": "Early spring morning, the edge of a leaf-and-grass hedgehog nest under a bush with fresh green shoots and white snowdrop flowers around. a wild European hedgehog (Erinaceus europaeus): dense short spines banded brown and cream, dark brown-grey furry face with a small pointed dark moist nose, tiny black eyes, small rounded ears, short pale-brown legs, no tail visible, drab brown wild coloring (NOT a white or pink pet African pygmy hedgehog), emerging slowly from the opening of the nest with its head and front legs out, nose lifting to smell the air, eyes open and bright, healthy rounded body, soft warm low sunlight, dew on the grass, shallow depth of field.",
+      "cumleler": [
+        133,
+        134,
+        135,
+        136
+      ],
+      "aday": 0,
+      "not": "Baharda yuvadan çıkan sağlıklı kirpi; kardelen. Gözler açık."
+    }
+  ]
 }
