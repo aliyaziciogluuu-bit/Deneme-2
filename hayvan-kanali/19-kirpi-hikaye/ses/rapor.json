@@ -360,10 +360,10 @@
   "uygun": true
  },
  "051": {
-  "yazi": "Kirpide de aynı yöntemi kullandığı bildirilmiş.",
-  "duyulan": "Kirpide de aynı yöntemi kullandığı bildirilmiş.",
+  "yazi": "Kirpide de benzer bir yöntem kullandığı bildirilmiş.",
+  "duyulan": "Kirpide de benzer bir yöntem kullandığı bildirilmiş.",
   "hata": 0,
-  "sure": 3.58,
+  "sure": 3.72,
   "uygun": true,
   "tek_basina": true
  },

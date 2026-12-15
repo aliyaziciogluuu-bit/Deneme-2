@@ -26,4 +26,6 @@
 ## Denetim tur 2 (16.12.2026 01:52)
 - Video yeniden kuruldu: son kontrol 15/15 GEÇTİ, 144/144; kalan farkların hepsini large-v3 birebir duydu (005, 094, 109, 124, 127, 128).
 - Metin editörü tur 2: **ONAY** (kanca 8, anlatım 8, başlık 8). İsteğe bağlı: 2:51–6:00 arası soru yok; "Danimarka'da izlenen" kalıbı 6 kez; 56/138 duruyor; "Peki" 4 kez (sınırda, yenisi eklenmesin).
-- Kalite kontrol tur 2: bekleniyor.
+- Kalite kontrol tur 2: **ONAY** (ses 8, görsel 7, teknik 9). Kalan zayıflık: karlı tilki (41 civarı), gece anlatımında gündüz kirpisi, kapak A yazısı sırta biniyor.
+- 16.12.2026 01:53 Puan (dogruluk 7 önceki dar turdan): **77,4 → DÜZELTME** (eşik 80). Yol: (1) bilgi kontrol son dar tur, düzeltilmiş etiketler ve yeni cümlelerle doğruluğu yeniden puanlasın; (2) 09:20 ücretsiz görüntü aramasında sonbahar tilkisi ve gece kirpisi bulunup görsel puanı yükseltilsin; sonra yeniden kurulum + son kontrol + KK görsel dar turu.
+- 51 bir kez daha: "Kirpide de benzer bir yöntem kullandığı bildirilmiş." (kaynak "benzer biçimde" diyor), seslendirme fark 0. Video henüz yeniden kurulmadı (09:20 görüntü değişikliğiyle birlikte kurulacak).
