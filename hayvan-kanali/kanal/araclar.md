@@ -45,3 +45,4 @@
 - 30 Kasım: teslim/6-kedi-kopek Drive klasörü 1ycdcNOiF1lRB7UX2KEHI2HSrNCfqEoL0 (27 dosya, red yok).
 - 12.12.2026 08:56: teslim/16-kangal-kurt Drive klasörü 1pPpU0m7DJK_Zy6yYTDvUq0uozadTP8UI (115 dosya: video 108 parça, 3 kapak, altyazı, yükleme metni, BIRLESTIR.ps1, YUKLEME_LISTESI.txt; red yok).
 - 12.12.2026 11:15: 16-kangal-kurt **v2** (112 cümle, 7:05) Drive klasörü 16T5vh-lA-OjvqeUAjRGba5nNf_MkzCyn (81 dosya: video 74 parça, 3 kapak, altyazı, yükleme metni, BIRLESTIR.ps1, YUKLEME_LISTESI.txt; eksik yok). 08:56 klasörü (1pPpU0m7…) ESKİ sürüm, kullanılmaz.
+- 16.12.2026 00:24: teslim/18-ak-leylek Drive klasörü '18-ak-leylek (PC yükleme)' 1HztnTvBry2VKiumIyebMAxYYFlJSzZXa (68 dosya: video 62 parça (7 MB), 2 kapak, altyazı, yükleme metni, BIRLESTIR.ps1, YUKLEME_LISTESI.txt; eksik/ikili yok). Yerel _drive silindi.

@@ -52,3 +52,4 @@ Akış kesimlerinde iki rakip adımı düşmüştü; seslendirme bitince ses_yam
 - 16.12.2026 00:02 Kanal sahibi başlık değişikliğini onayladı: "Leylekler Kışın Nereye Gidiyor? Boynunda Mızrakla Dönen Kuş Cevabı Verdi" (vidIQ 73; eski 65). yukleme.txt yenilendi, video aynı. Son kontrol (yeniden kurulmuş video) 15/15 GEÇTİ. Metin editörü tur 2'ye gönderildi.
 - 16.12.2026 00:03 Metin editörü tur 2: **ONAY** — kanca 8, anlatim 8 (7'den), baslik 8 (7'den). Tur 1 maddelerinin hepsi kapandı. Küçük bulgular: yukleme.txt yorum sorusu "leyleğe" → "leylek için" düzeltildi (senaryo yorum_sorusu); son kontrol yeni başlıkla yeniden çalıştırılıyor; 35–36 "yuvadan çıkan" tekrarı (seslendirme gerektirir, bırakıldı).
 - 16.12.2026 00:03 Puan tur 2: **81,1/100 → TESLİM** (dogruluk 9, guvenlik 9, kanca 8, anlatim 8, baslik 8, ses 7, gorsel 7, teknik 8; Shorts yok). En zayıf: ses ve görsel (7).
+- 16.12.2026 00:24 Leylek Drive yüklemesi tamam (68/68). PC komutu hazır: kanal/pc_komut_leylek.md.
