@@ -177,3 +177,4 @@
 - 14.12.2026 21:41 Kanal sahibi: uzun 15 Ara 15:00. PC 2. komut yazıldı (planlama + Shorts açıklama düzeltmesi + yayın sonrası).
 - 14.12.2026 21:42 Kanal sahibi yılanı erteledi: boz ayı 15 Ara 18:00, yılan 17 Ara 15:00. 3. PC komutu (2. iptal).
 - 14.12.2026 21:49 PC: boz ayı 15 Ara 18:00 PLANLANDI, Shorts açıklamaları düzeltildi. Yayın sonrası işler (sabit yorum, İlgili video, A/B/C kontrol) bekliyor.
+- 15.12.2026 13:14 Kanal sahibi "Sil" (ham görüntüler): footage'ın 1,06 GB'ı klipler/ bağlantılarının hedefi (videonun parçaları) olduğu için silinmedi; bağlantısız 23 ham dosya (55 MB) silindi. Scratchpad'deki boz ayı geçici yedekleri de silindi. Disk 2,9 GB.
