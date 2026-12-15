@@ -604,6 +604,27 @@
      "sonuc": "TESLİM"
     }
    ]
+  },
+  "18-ak-leylek": {
+   "turlar": [
+    {
+     "tur": 2,
+     "tarih": "2026-12-15",
+     "puan": {
+      "dogruluk": 9.0,
+      "guvenlik": 9.0,
+      "kanca": 8.0,
+      "anlatim": 8.0,
+      "baslik": 8.0,
+      "shorts": null,
+      "ses": 7.0,
+      "gorsel": 7.0,
+      "teknik": 8.0
+     },
+     "toplam": 81.1,
+     "sonuc": "TESLİM"
+    }
+   ]
   }
  }
 }

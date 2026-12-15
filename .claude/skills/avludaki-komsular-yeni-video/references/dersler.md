@@ -519,3 +519,6 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - **15.12.2026, büyük rakip incelemesi:** Buzzbible ve Savage Nature tek bir hayvanın dramatize hikâyesiyle milyonlar alıyor. Kanal sahibi "2.ciyi yap" dedi: bilgi uydurmak yasak kalır, kaynaklı gerçek davranışlardan kurulmuş temsilî hikâye serbest.
   - **Kural:** buyume_kurallari.md madde 17. Hikâyedeki her davranış ve tehlike kaynaklı; tarih, yer, uydurma kanıt yok; yapay zekâ görüntüsünde YouTube "yapay içerik" kutusu işaretlenir.
   - Sorumlu: senarist, bilgi kontrolcüsü.
+
+## Başlık son anda değişince (16.12.2026 00:03, leylek metin editörü tur 2)
+- Başlık ya da kapak değişince son kontrolün başlık testini yeniden çalıştır ve yukleme.txt'deki yorum sorusunu sesteki son cümleyle eşle (senaryo.json "yorum_sorusu"). İkisi de bedava ve en son anda unutuluyor.
