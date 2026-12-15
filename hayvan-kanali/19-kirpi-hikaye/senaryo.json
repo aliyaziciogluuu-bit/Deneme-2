@@ -1,0 +1,867 @@
+{
+  "baslik": "Kirpi Kışa Yetişmeye Çalıştı. Onu Durduran Tilki Değildi.",
+  "aciklama": "Bir kirpinin sonbaharda tek bir kuralı var: kışa yağlı girmek. Bu yaz doğmuş genç bir kirpiyi, ilk kışına yetişmeye çalıştığı bir sonbahar boyunca izliyoruz. Yolunda tilki, porsuk, puhu, yol ve bahçe var; ama onu en çok tehdit eden şey bunlardan biri değil.\n\nBu video, kaynaklı gerçek davranışlardan kurulmuş temsilî bir hikâyedir. Kirpi, adı ve geceleri kurgudur; anlatılan davranışlar, tehlikeler ve sayılar kaynaklara dayanır.\n\nYanlış Tanınan Komşular: evinin çevresindeki hayvanlar hakkındaki bir yanlışı düzeltiyoruz. Komşunu tanı.\n\nÖğretmenler ve veliler: bu videoyu derste ve evde kullanabilirsiniz; kaynaklar aşağıda.\n\nBu videoda kirpi: kirpi kış uykusuna nasıl hazırlanır, kış uykusu için kaç gram gerekir, kirpiyi ne yer, porsuk kirpiyi yer mi, tilki kirpiyi yakalar mı, puhu kirpi avlar mı, kirpiler yolda neden ölür, kirpi kışın neden ölür, genç kirpi ilk kışını atlatır mı.\n\nNOTLAR\nGörüntüler arşiv ve serbest lisanslı kaynaklardandır; hikâye temsilîdir. Seslendirme yapay zekâ sesidir.\n\nNot: Davranış ve sayıların çoğu Batı Avrupa kirpisi (Erinaceus europaeus) çalışmalarına dayanır (Danimarka, İngiltere, Norveç); Türkiye'de yaşayan ak göğüslü kirpilerin aynı davranışları gösterdiği varsayılmıştır. Kış uykusu için dört yüz elli gram, bir tahmindir; yerel çalışmalarda yüksek değerler de bulunur ve hiçbir ağırlık hayatta kalmayı garanti etmez. Tilki ve porsuk bulguları kirpinin yenebildiğini gösterir; bütün tilki ve porsukların kirpi avladığı anlamına gelmez. Kirpilerin en yaygın ölüm nedeninin açlık olduğu bildirilir; ancak bazı yerlerde yollar ve porsuklar da başlıca ölüm nedenidir (İngiltere gibi). Puhuyla ilgili bulgular Avrupa'ya aittir. Kimi yerlerde ilk kışı atlatan yavru oranının yüzde otuza kadar düştüğü bildirilmiştir. Bölgendeki yaralı ya da yavrulu kirpi için Doğa Koruma ve Milli Parklar şube müdürlüğüne ya da bir veterinere ulaşabilirsin.\n\nKaynaklar:\nVikipedi (İngilizce): European hedgehog. en.wikipedia.org/wiki/European_hedgehog\nVikipedi (İngilizce): Hedgehog. en.wikipedia.org/wiki/Hedgehog\nVikipedi (İngilizce): European badger. en.wikipedia.org/wiki/European_badger\nRasmussen, S. L., Berg, T. B., Dabelsteen, T., Jones, O. R. (2019). The ecology of suburban juvenile European hedgehogs (Erinaceus europaeus) in Denmark. Ecology and Evolution 9(23): 13174–13187. DOI 10.1002/ece3.5764. pmc.ncbi.nlm.nih.gov/articles/PMC6912878\nSouth, K. E., Haynes, K., Jackson, A. C. (2020). Hibernation Patterns of the European Hedgehog, Erinaceus europaeus, at a Cornish Rescue Centre. Animals 10(8): 1418. DOI 10.3390/ani10081418. pmc.ncbi.nlm.nih.gov/articles/PMC7459883\nTrewby, I. D. ve ark. (2014). Impacts of Removing Badgers on Localised Counts of Hedgehogs. PLoS ONE 9(4): e95477. DOI 10.1371/journal.pone.0095477. pmc.ncbi.nlm.nih.gov/articles/PMC3988185\nMoore, L. J. ve ark. (2020). Impacts and Potential Mitigation of Road Mortality for Hedgehogs in Europe. Animals 10(9): 1523. DOI 10.3390/ani10091523. pmc.ncbi.nlm.nih.gov/articles/PMC7552162\nKorslund, L. M. ve ark. (2023). Home Range, Movement, and Nest Use of Hedgehogs (Erinaceus europaeus) in an Urban Environment Prior to Hibernation. Animals 14(1): 130. DOI 10.3390/ani14010130. pmc.ncbi.nlm.nih.gov/articles/PMC10778517\nHedgehog Street (BHPS ve PTES): Hibernation. hedgehogstreet.org/about-hedgehogs/hibernation\nA. S. Özen (2005). Türkiye Erinaceus concolor Martin, 1838 Türünün Yayılışına ve Taksonomisine Katkılar. Dumlupınar Üniversitesi Fen Bilimleri Enstitüsü Dergisi 8. dergipark.org.tr/en/pub/dpufbed/article/408590\nVikipedi: Doğu Avrupa kirpisi. tr.wikipedia.org/wiki/Do%C4%9Fu_Avrupa_kirpisi",
+  "yorum_sorusu": "Senin oralarda kirpiye ne derler? Köyünün adını da yorumlara yaz.",
+  "kaynaklar": [
+    "Vikipedi (İngilizce): European hedgehog. en.wikipedia.org/wiki/European_hedgehog",
+    "Vikipedi (İngilizce): Hedgehog. en.wikipedia.org/wiki/Hedgehog",
+    "Vikipedi (İngilizce): European badger. en.wikipedia.org/wiki/European_badger",
+    "Rasmussen, S. L., Berg, T. B., Dabelsteen, T., Jones, O. R. (2019). The ecology of suburban juvenile European hedgehogs (Erinaceus europaeus) in Denmark. Ecology and Evolution 9(23): 13174–13187. DOI 10.1002/ece3.5764. pmc.ncbi.nlm.nih.gov/articles/PMC6912878",
+    "South, K. E., Haynes, K., Jackson, A. C. (2020). Hibernation Patterns of the European Hedgehog, Erinaceus europaeus, at a Cornish Rescue Centre. Animals 10(8): 1418. DOI 10.3390/ani10081418. pmc.ncbi.nlm.nih.gov/articles/PMC7459883",
+    "Trewby, I. D. ve ark. (2014). Impacts of Removing Badgers on Localised Counts of Hedgehogs. PLoS ONE 9(4): e95477. DOI 10.1371/journal.pone.0095477. pmc.ncbi.nlm.nih.gov/articles/PMC3988185",
+    "Moore, L. J. ve ark. (2020). Impacts and Potential Mitigation of Road Mortality for Hedgehogs in Europe. Animals 10(9): 1523. DOI 10.3390/ani10091523. pmc.ncbi.nlm.nih.gov/articles/PMC7552162",
+    "Korslund, L. M. ve ark. (2023). Home Range, Movement, and Nest Use of Hedgehogs (Erinaceus europaeus) in an Urban Environment Prior to Hibernation. Animals 14(1): 130. DOI 10.3390/ani14010130. pmc.ncbi.nlm.nih.gov/articles/PMC10778517",
+    "Hedgehog Street (BHPS ve PTES): Hibernation. hedgehogstreet.org/about-hedgehogs/hibernation",
+    "A. S. Özen (2005). Türkiye Erinaceus concolor Martin, 1838 Türünün Yayılışına ve Taksonomisine Katkılar. Dumlupınar Üniversitesi Fen Bilimleri Enstitüsü Dergisi 8. dergipark.org.tr/en/pub/dpufbed/article/408590",
+    "Vikipedi: Doğu Avrupa kirpisi. tr.wikipedia.org/wiki/Do%C4%9Fu_Avrupa_kirpisi"
+  ],
+  "etiketler": [
+    "kirpi",
+    "kirpi kış uykusu",
+    "kirpi kış uykusuna nasıl hazırlanır",
+    "kirpi ne yer",
+    "porsuk kirpi yer mi",
+    "kirpi ilk kış",
+    "genç kirpi",
+    "kirpi kaç gram olmalı",
+    "tilki kirpi",
+    "puhu kirpi",
+    "kirpi yolda neden ölür",
+    "dramatize doğa belgeseli",
+    "doğa belgeseli",
+    "Yanlış Tanınan Komşular",
+    "Avludaki Komşular"
+  ],
+  "kapak": {
+    "gorsel": "kapak_kirpi_hikaye",
+    "buyuk": [
+      "KIŞA YETİŞ"
+    ],
+    "kucuk": "Tek kural var",
+    "konum": "sol",
+    "gorsel_notu": "Genç bir kirpinin yüzü, gece, yakın plan, göz hizası; yazı yüze değmez. Arka planda belirsiz bir göz çifti ya da sonbahar yaprakları. Gerçek kirpi (Pexels) tercih."
+  },
+  "kapak_alternatifler": [
+    {
+      "ad": "B",
+      "buyuk": [
+        "TEK KURAL"
+      ],
+      "kucuk": "",
+      "konum": "sol"
+    },
+    {
+      "ad": "C",
+      "buyuk": [
+        "KIŞA KAÇ GRAM?"
+      ],
+      "kucuk": "",
+      "konum": "sol"
+    }
+  ],
+  "ambiyans": {
+    "dosya": "../sesler/boz_muzik_km.ogg",
+    "seviye": 0.14,
+    "kaynak": "Müzik: Kevin MacLeod, \"Deep Haze\" ve \"Despair and Triumph\" (incompetech.com), CC BY 4.0",
+    "not": "Bütün videoda müzik. Gece, yaprak hışırtısı, rüzgâr alt katmanı yapımcıda."
+  },
+  "baslik_secenekleri": [
+    "Kirpi Kışa Yetişmeye Çalıştı. Onu Durduran Tilki Değildi.",
+    "Genç Kirpi Kışa Kilo Yetiştirebilir mi? Porsuk, Puhu ve Bir Sürpriz",
+    "Bir Kirpinin Sonbaharda Tek Bir Kuralı Var. Tilki Değil, Başka Bir Şey Öldürüyor."
+  ],
+  "bitis_ekrani_notu": "Bitiş ekranı: sıradaki video + abone ol. Son 10–15 saniyede ('Sıradaki komşu: …' + 'Komşunu tanı.') ekranda YouTube bitiş ekranı için boş alan kalır.",
+  "yayin": {
+    "uzun": "tarih kanal sahibi kararı",
+    "shorts": {}
+  },
+  "sahneler": [
+    {
+      "ad": "Giriş",
+      "cumleler": [
+        {
+          "yazi": "Bir kirpinin sonbaharda tek bir kuralı var: kışa yağlı girmek.",
+          "kaynak": [
+            0,
+            8
+          ]
+        },
+        {
+          "yazi": "Bu kuralı tutturamayan kirpi, kış uykusundan uyanamayabilir.",
+          "kaynak": [
+            0,
+            4
+          ]
+        },
+        {
+          "yazi": "Peki bu gece genç bir kirpi, o kurala yetişebilecek mi?",
+          "kaynak": []
+        },
+        {
+          "yazi": "Adı Diken.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Daha bu yaz doğdu; önünde ilk kışı var.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Diken'in sonbaharını, gece gece birlikte izleyeceğiz.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Kışı atlatması için yaklaşık dört yüz elli gram gelmesi gerekebilir.",
+          "kaynak": [
+            4
+          ]
+        },
+        {
+          "yazi": "Sütten kesildiği gün yaklaşık yüz yirmi gramdı.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "O kiloyu karanlıkta, tehlikelerin arasında toplamak zorunda.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Ormanın kıyısında tilki, gökte puhu, yolda tekerlek var.",
+          "kaynak": [
+            0,
+            6
+          ]
+        },
+        {
+          "yazi": "Bahçede bile görünmez tuzaklar saklı.",
+          "kaynak": [
+            3
+          ]
+        },
+        {
+          "yazi": "Bunlardan hangisi onu durduracak?",
+          "kaynak": []
+        },
+        {
+          "yazi": "Ama Diken'i en çok tehdit eden şey bunlardan biri değil.",
+          "kaynak": [
+            0,
+            4
+          ]
+        },
+        {
+          "yazi": "Sonunda onun ne olduğunu hep birlikte göreceğiz.",
+          "kaynak": []
+        }
+      ]
+    },
+    {
+      "ad": "I. Genç Kirpi",
+      "cumleler": [
+        {
+          "yazi": "Şimdi sen bu yaz doğmuş bir kirpisin.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Doğduğunda gözlerin kapalıydı, dikenlerin ince bir zarla örtülüydü.",
+          "kaynak": [
+            0,
+            1
+          ]
+        },
+        {
+          "yazi": "Annen dört ile altı yavru doğurmuş olabilir.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "On bir günlükken top olmayı öğrendin.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Altı hafta civarında sütten kesildin.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Peki sütten kesilince sana kim yemek getirecek?",
+          "kaynak": []
+        },
+        {
+          "yazi": "Kimse; artık yemeğini kendin bulmak zorundasın.",
+          "kaynak": [
+            3
+          ]
+        },
+        {
+          "yazi": "Menünün başında solucan, salyangoz ve sümüklü böcek var.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Bitki yemeklerinin menüdeki payı çok küçük.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Sırtında altı bine kadar diken taşıyorsun.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Bir gecede yüzlerce metre yürüyebilirsin.",
+          "kaynak": [
+            7,
+            3
+          ]
+        },
+        {
+          "yazi": "Gündüzleri çalı diplerinde ya da otların arasında uyuyorsun.",
+          "kaynak": [
+            1
+          ]
+        },
+        {
+          "yazi": "Bu kilo nereden gelecek?",
+          "kaynak": []
+        },
+        {
+          "yazi": "Ama bu gece havada başka bir şey var.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Çalıların ardında iki parlak göz.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Kim bu?",
+          "kaynak": []
+        }
+      ]
+    },
+    {
+      "ad": "II. Tilki",
+      "cumleler": [
+        {
+          "yazi": "Karşındaki bir tilki.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Tilki seni çoktan fark etti.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Kaçmıyorsun; kıvrılıyorsun.",
+          "kaynak": [
+            1
+          ]
+        },
+        {
+          "yazi": "Başın, ayakların ve karnın dikenlerin içine giriyor.",
+          "kaynak": [
+            1
+          ]
+        },
+        {
+          "yazi": "Sırtındaki iki büyük kas, dikenleri harekete geçiriyor.",
+          "kaynak": [
+            1
+          ]
+        },
+        {
+          "yazi": "Tilki burnunu uzatıyor, sonra geri çekiliyor.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Dikenler pek çok yırtıcıyı caydırıyor.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Yine de tilkinin kirpiyi hiç yemediği söylenemez.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Tilkilerin midesinde kirpi kalıntısı bulunmuş.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Bunların büyük kısmı, yolda ölmüş kirpilerden gelmiş olabilir.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Danimarka'da izlenen genç kirpilerden ikisi, tilki saldırısında öldü.",
+          "kaynak": [
+            3
+          ]
+        },
+        {
+          "yazi": "Diken'in sırası mı geldi?",
+          "kaynak": []
+        },
+        {
+          "yazi": "Hayır; tilki sabrını yitirip karanlığa karışıyor.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Havada ağır, hayvansı bir koku kalıyor.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Dikenlerin durduramadığı bir komşu daha var.",
+          "kaynak": []
+        }
+      ]
+    },
+    {
+      "ad": "III. Porsuk",
+      "cumleler": [
+        {
+          "yazi": "Karşında bir porsuk.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Türkiye'de de yaşıyor.",
+          "kaynak": [
+            2
+          ]
+        },
+        {
+          "yazi": "Porsuğun en önemli yiyeceği solucan.",
+          "kaynak": [
+            2
+          ]
+        },
+        {
+          "yazi": "Kirpiyi de yiyebiliyor.",
+          "kaynak": [
+            2,
+            5
+          ]
+        },
+        {
+          "yazi": "Kirpiyi, tavşan gibi, deriyi ters çevirerek yiyebiliyor.",
+          "kaynak": [
+            2
+          ]
+        },
+        {
+          "yazi": "Geride yalnızca ters dönmüş bir deri kalıyor.",
+          "kaynak": [
+            2
+          ]
+        },
+        {
+          "yazi": "Porsuğun çok olduğu yerlerde kirpi az oluyor.",
+          "kaynak": [
+            2,
+            0
+          ]
+        },
+        {
+          "yazi": "Üstelik ikisi aynı yiyecekler için yarışıyor.",
+          "kaynak": [
+            1
+          ]
+        },
+        {
+          "yazi": "İngiltere'de bir deneyde porsuk sayısı azaltıldı.",
+          "kaynak": [
+            5
+          ]
+        },
+        {
+          "yazi": "Beş yılda, çim alanlardaki kirpi sayımları iki katından fazla arttı.",
+          "kaynak": [
+            5
+          ]
+        },
+        {
+          "yazi": "Bazı kurtarma dernekleri, kirpileri porsuk bölgesine bırakmıyor.",
+          "kaynak": [
+            1
+          ]
+        },
+        {
+          "yazi": "Diken'in burnu kokuyu yakalıyor; porsuk çok yakında.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Diken kıpırdamıyor, top olmuş bekliyor.",
+          "kaynak": [
+            1
+          ]
+        },
+        {
+          "yazi": "Sonra porsuk bir solucan izine dönüyor.",
+          "kaynak": [
+            2
+          ]
+        },
+        {
+          "yazi": "Diken bu gece de kurtuldu.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Ama gökyüzünden bir gölge geçiyor.",
+          "kaynak": []
+        }
+      ]
+    },
+    {
+      "ad": "IV. Puhu",
+      "cumleler": [
+        {
+          "yazi": "Gölge, bir puhu.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Kirpiyi düzenli avlayan iki kuştan biri.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Hatta kirpiyi tercih ediyor olabilir.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Puhu kirpiyi yüzünden kavrıyor.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Çoğu zaman dikenli sırtın derisini pençeleriyle soyuyor.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Puhu yuvalarının çevresinde birkaç kirpi sırtı bulunmuş.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Diken bir çalının dibine sığınıyor.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Puhu bir süre dalda bekliyor.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Sonra sessizce başka bir yöne uçuyor.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Diken'in saklanacak zamanı yok; yemek zorunda.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Danimarka'da bazı sağlıklı gençler, eylülde iki yüz on üç gramdı.",
+          "kaynak": [
+            3
+          ]
+        },
+        {
+          "yazi": "Kış öncesinde yedi yüz elli beş grama kadar çıktılar.",
+          "kaynak": [
+            3
+          ]
+        },
+        {
+          "yazi": "Kış uykusuna girmeden ölenler de oldu.",
+          "kaynak": [
+            3
+          ]
+        },
+        {
+          "yazi": "Diken'in önünde şimdi uzun, karanlık bir şerit uzanıyor.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Yol.",
+          "kaynak": []
+        }
+      ]
+    },
+    {
+      "ad": "V. Yol",
+      "cumleler": [
+        {
+          "yazi": "Yol, kirpilerin başlıca ölüm nedenlerinden biri.",
+          "kaynak": [
+            6
+          ]
+        },
+        {
+          "yazi": "İngiltere'de her yıl yüz binlerce kirpinin yollarda öldüğü tahmin ediliyor.",
+          "kaynak": [
+            6
+          ]
+        },
+        {
+          "yazi": "Kirpi yürürken sık sık durup havayı kokluyor.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Diken yol kenarında duruyor, burnunu kaldırıyor.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Uzaktan bir motor sesi yaklaşıyor.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Işıklar çalıları tek tek aydınlatıyor.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Diken geri çekiliyor.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Bir araç hızla geçip gidiyor.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Danimarka'da izlenen kirpiler büyük yolları geçmekten kaçındı.",
+          "kaynak": [
+            3
+          ]
+        },
+        {
+          "yazi": "Yollar, kirpilerin yaşam alanlarını bölüyor olabilir.",
+          "kaynak": [
+            3
+          ]
+        },
+        {
+          "yazi": "Diken yolun kıyısındaki çalılığa dönüyor.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Orada bir bahçe duvarının altında bir boşluk buluyor.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Bahçe, kirpiye sofra gibi görünüyor.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Her sofra güvenli değil.",
+          "kaynak": []
+        }
+      ]
+    },
+    {
+      "ad": "VI. Bahçe",
+      "cumleler": [
+        {
+          "yazi": "Çimde salyangoz, toprakta solucan var.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Ilık geçen bir sonbaharda, salyangoz ve sümüklü böcek aralığın başına kadar bulundu.",
+          "kaynak": [
+            3
+          ]
+        },
+        {
+          "yazi": "Danimarka'da genç kirpilerin çoğu, yakalandığı yerden beş yüz metreden fazla uzaklaşmadı.",
+          "kaynak": [
+            3
+          ]
+        },
+        {
+          "yazi": "Diken yiyor, yiyor, yiyor.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Bahçenin gizli tehlikeleri de var.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Danimarka'da genç bir kirpi, beton duvarlı yapay bir derede boğuldu.",
+          "kaynak": [
+            3
+          ]
+        },
+        {
+          "yazi": "Bir başkası, bahçe atığı öğütücüsünde can verdi.",
+          "kaynak": [
+            3
+          ]
+        },
+        {
+          "yazi": "Salmonella yüzünden ölen iki genç de vardı.",
+          "kaynak": [
+            3
+          ]
+        },
+        {
+          "yazi": "Diken bunların hiçbirine yakalanmıyor.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Bahçenin köşesinde bir yaprak ve ot yığını buluyor.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Yuvalar çalı diplerinde, odun yığınlarında ve kulübelerde bulundu.",
+          "kaynak": [
+            3
+          ]
+        },
+        {
+          "yazi": "Norveç'te izlenen altı kirpi, yirmi sekiz farklı yuva kullandı.",
+          "kaynak": [
+            7
+          ]
+        },
+        {
+          "yazi": "Yuva değiştirmek, kirpiler için sıradan bir şey.",
+          "kaynak": [
+            7,
+            0
+          ]
+        },
+        {
+          "yazi": "Ama Diken'in kilosu hâlâ yetmiyor.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Günler kısalıyor, geceler soğuyor.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Kirpiler genellikle ekimde ya da kasımda kış uykusuna yatıyor.",
+          "kaynak": [
+            8
+          ]
+        },
+        {
+          "yazi": "Ilık geçen kışlarda, kasım ve aralıkta bile uyanık kalabiliyorlar.",
+          "kaynak": [
+            8
+          ]
+        },
+        {
+          "yazi": "Kışa kaç gece kaldı?",
+          "kaynak": []
+        }
+      ]
+    },
+    {
+      "ad": "VII. Sessiz Tehlike",
+      "cumleler": [
+        {
+          "yazi": "Sonunda Diken yuvasını kuruyor.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Yaprak ve otları üst üste yığıyor.",
+          "kaynak": [
+            7
+          ]
+        },
+        {
+          "yazi": "Normalde vücut ısın otuz ile otuz beş derece arasında.",
+          "kaynak": [
+            1
+          ]
+        },
+        {
+          "yazi": "Uykuda iki ile beş dereceye iniyor.",
+          "kaynak": [
+            1
+          ]
+        },
+        {
+          "yazi": "Soluğun, hareketin ve metabolizman çok yavaşlıyor.",
+          "kaynak": [
+            4
+          ]
+        },
+        {
+          "yazi": "Artık yalnızca yaz boyunca biriktirdiğin yağla yaşıyorsun.",
+          "kaynak": [
+            8
+          ]
+        },
+        {
+          "yazi": "Kış uykusu kesintisiz değil.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Kirpilerin çoğu, kışın en az bir kez uyanıp yuvasını değiştiriyor.",
+          "kaynak": [
+            0,
+            8
+          ]
+        },
+        {
+          "yazi": "Her uyanış çok pahalı.",
+          "kaynak": [
+            4
+          ]
+        },
+        {
+          "yazi": "Uyanmalar, kış uykusundaki enerjinin yüzde yetmiş beşine kadarını harcayabiliyor.",
+          "kaynak": [
+            4
+          ]
+        },
+        {
+          "yazi": "Kış boyunca kilonun yaklaşık yüzde on yedisi eriyebiliyor.",
+          "kaynak": [
+            4
+          ]
+        },
+        {
+          "yazi": "Dört yüz elli gram hesabı da kilonun dörtte birinin gideceğine dayanıyor.",
+          "kaynak": [
+            4
+          ]
+        },
+        {
+          "yazi": "Yağı biten kirpi baharı göremiyor.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Şimdi tilkiyi, porsuğu, puhuyu ve tekerleği düşün.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Kirpilerin en yaygın ölüm nedeni ne tilki ne puhu.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Açlık. Çoğu zaman da kış uykusunda.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Kimi yerlerde ilk kışı atlatan yavru oranı yüzde otuza kadar düşüyor.",
+          "kaynak": [
+            4
+          ]
+        },
+        {
+          "yazi": "Yırtıcılar sahnenin gürültüsü; asıl mücadele sessiz bir tartıda.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Peki Diken'in tartısı ne gösterdi?",
+          "kaynak": []
+        }
+      ]
+    },
+    {
+      "ad": "VIII. Bahar",
+      "cumleler": [
+        {
+          "yazi": "Diken'in yuvasında aylarca hiç ses yok.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Kış uykusu mart ya da nisana kadar sürebiliyor.",
+          "kaynak": [
+            8
+          ]
+        },
+        {
+          "yazi": "Bir gün yaprakların altında bir kıpırtı başlıyor.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Diken uyanıyor.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Kilosu, bu kez yetmiş.",
+          "kaynak": []
+        },
+        {
+          "yazi": "İlk işi yine yemek: bir solucan.",
+          "kaynak": [
+            0
+          ]
+        },
+        {
+          "yazi": "Danimarka'da izlenen gençlerin hayatta kalma oranı yaklaşık yüzde yetmişti.",
+          "kaynak": [
+            3
+          ]
+        },
+        {
+          "yazi": "Daha önceki İskandinav çalışmalarında bu oran daha düşüktü.",
+          "kaynak": [
+            3
+          ]
+        },
+        {
+          "yazi": "Bir kirpinin sonbaharda tek bir kuralı vardı: kışa yağlı girmek.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Bazen hayatta kalmak, sessizce hazırlanana düşer.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Senin oralarda kirpiye ne derler? Köyünün adını da yorumlara yaz.",
+          "kaynak": []
+        },
+        {
+          "yazi": "Sıradaki komşu: evinin köşesindeki örümcek gerçekten zehirli mi?",
+          "kaynak": []
+        },
+        {
+          "yazi": "Komşunu tanı. Bir sonraki videoyu kaçırmamak için abone ol.",
+          "kaynak": []
+        }
+      ]
+    }
+  ],
+  "beyan": "Gerçek görüntüler serbest lisanslı arşivlerden alındı. Hikâye, kaynaklı davranışlardan kurulmuş temsilî bir anlatımdır. Grafik kartları kanal yapımıdır. Seslendirme yapay zekâ sesidir.",
+  "ses_adi": "Algenib",
+  "uslup": "Turkish nature documentary narrator, deep, warm, slow, suspenseful and confident, natural breathing, native Istanbul Turkish",
+  "dogal_akis": true,
+  "filigran": "AVLU",
+  "abone_dugmesi": [
+    12,
+    64
+  ],
+  "not": "19. video, DRAMATİZE HİKÂYE (buyume_kurallari madde 17). Hikâye çerçevesi (Diken, 'bu gece', gerilim, sen rol cümlesi, iyi son) kurgudur; davranış ve sayı cümleleri kaynak_eslesme.md'de. Sıradaki komşu cümlesi geçici: patron yayın sırasına göre değiştirir (fikirler.json no 14 ev örümceği, 19 Aralık)."
+}
