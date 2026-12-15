@@ -1,4 +1,4 @@
-# vidIQ rakip incelemesi — 15.12.2026 20:50
+# vidIQ rakip incelemesi — 15.12.2026 20:46
 Kanal sahibinin onayıyla (~100 kredi). Kaynak: vidIQ channel_stats, channel_videos (popüler uzun), outliers, video_watch.
 Not: "@FAUNABLINK" kulpu yine yanlış kanala (İngilizce "Fauna Blink", 21 abone) eşleşti; doğrusu **@FAUNABLINK-e9t = UCRbPlO1mP7vWxc7FVi_DzFA**. 10 kredi boşa gitti → kimlikleri aşağıdaki ID'lerle kullan.
 

@@ -1,4 +1,4 @@
-# vidIQ büyük rakip incelemesi (Türkiye + dünya) — 15.12.2026 21:05
+# vidIQ büyük rakip incelemesi (Türkiye + dünya) — 15.12.2026 20:58
 Kanal sahibinin onayıyla (~140 kredi). Araçlar: channel_search (TR + global), outliers (global), channel_videos (popüler), video_watch ×2, watch_shortform ×2.
 
 ## Türkiye
