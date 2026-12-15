@@ -179,3 +179,4 @@
 - 14.12.2026 21:49 PC: boz ayı 15 Ara 18:00 PLANLANDI, Shorts açıklamaları düzeltildi. Yayın sonrası işler (sabit yorum, İlgili video, A/B/C kontrol) bekliyor.
 - 15.12.2026 13:14 Kanal sahibi "Sil" (ham görüntüler): footage'ın 1,06 GB'ı klipler/ bağlantılarının hedefi (videonun parçaları) olduğu için silinmedi; bağlantısız 23 ham dosya (55 MB) silindi. Scratchpad'deki boz ayı geçici yedekleri de silindi. Disk 2,9 GB.
 - 15.12.2026 15:08 Kanal sahibi onayı ("Evet yayından sonra sil"): teslim/17-boz-ayi (682 MB) ve teslim/16-kangal-kurt (188 MB) 15 Ara 18:20 hatırlatmasında silinecek.
+- 15.12.2026 18:22 Yayından sonra (onay 15:08): teslim/17-boz-ayi ve teslim/16-kangal-kurt içindeki videolar (uzun + 2 Shorts + kangal, 908 MB) silindi; küçük metin/kapak dosyaları kaldı. Disk: 3.8G boş.
