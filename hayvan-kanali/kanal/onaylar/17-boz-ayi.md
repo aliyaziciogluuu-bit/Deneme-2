@@ -180,3 +180,4 @@
 - 15.12.2026 13:14 Kanal sahibi "Sil" (ham görüntüler): footage'ın 1,06 GB'ı klipler/ bağlantılarının hedefi (videonun parçaları) olduğu için silinmedi; bağlantısız 23 ham dosya (55 MB) silindi. Scratchpad'deki boz ayı geçici yedekleri de silindi. Disk 2,9 GB.
 - 15.12.2026 15:08 Kanal sahibi onayı ("Evet yayından sonra sil"): teslim/17-boz-ayi (682 MB) ve teslim/16-kangal-kurt (188 MB) 15 Ara 18:20 hatırlatmasında silinecek.
 - 15.12.2026 18:22 Yayından sonra (onay 15:08): teslim/17-boz-ayi ve teslim/16-kangal-kurt içindeki videolar (uzun + 2 Shorts + kangal, 908 MB) silindi; küçük metin/kapak dosyaları kaldı. Disk: 3.8G boş.
+- 15.12.2026 18:36 Studio (kanal sahibi): boz ayı ilk 36 dk 0 görüntüleme, 0 beğeni, 0 yorum; listede 5/10; küçük resimde 3 kapak (A/B/C testi başlamış). Kanal 432 abone; son 28 gün 45,8 B görüntüleme, 382 saat. Karşılaştırma: kangal ilk 5 dk 1, 3 sa 5 görüntüleme (103 gösterim, TO %1,0); buzağı Shorts 6,5 sa 740.
