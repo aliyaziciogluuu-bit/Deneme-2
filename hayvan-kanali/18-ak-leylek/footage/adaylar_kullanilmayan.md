@@ -29,3 +29,24 @@ Aşağıdaki 23 dosya Category:Videos of Ciconia ciconia (alt kategori yok) içe
 | Wuppertal - Zoo - Ciconia ciconia 02 (1).ogv | 18 | 1920x1080 | CC BY-SA 3.0 | Frank Vincentz | 429 (indirilemedi) |
 | Wuppertal - Zoo - Ciconia ciconia 03 (1).ogv | 60 | 1920x1080 | CC BY-SA 3.0 | Frank Vincentz | 429 (indirilemedi) |
 | Wuppertal - Zoo - Ciconia ciconia 04 (1) ies.webm | 48 | 1920x1080 | CC BY-SA 3.0 | Frank Vincentz | 429 (indirilemedi) |
+
+## Pexels turu (vidIQ find_broll) - kullanılmayanlar
+
+Kayıt: 15.12.2026 20:45 (İstanbul).
+
+| Kaynak sayfa | Çeken | Neden kullanılmadı |
+|---|---|---|
+| https://www.pexels.com/video/white-storks-in-natural-habitat-during-winter-30884267/ | Nicky Pe | İndirildi, karelere bakıldı: önde çit teli (hayvan parkı ağı) var; kural gereği kesilmedi |
+| https://www.pexels.com/video/serene-stork-bird-in-lotus-pond-33450794/ | Tường Chopper | İndirildi: küçük marabu (Leptoptilos javanicus), ak leylek değil |
+| https://www.pexels.com/video/aerial-view-of-tractor-on-farmland-with-birds-33919066/ | 23 Audiovisual | İndirildi: traktörü izleyen beyaz kuşlar sığır balıkçılı, ak leylek değil |
+| https://www.pexels.com/video/saddled-billed-stork-preening-in-kruger-park-29982702/ | Johnny Tilly | Başlığa göre eyer gagalı leylek; indirilmedi |
+| https://www.pexels.com/video/a-mustering-of-painted-storks-preening-on-a-fallen-tree-15611746/ | Gaurav Budhiraja | Başlığa göre boyalı leylek; indirilmedi |
+| https://www.pexels.com/video/marabou-stork-on-building-roof-in-nairobi-30336702/ | In Old News LLC | Marabu; indirilmedi |
+| https://www.pexels.com/video/african-spoonbill-feeding-in-south-africa-29981058/ | Johnny Tilly | Afrika kaşıkçısı; indirilmedi |
+| https://www.pexels.com/video/a-bird-flying-away-6970638/ | Gabe Hollis | Etiketleri turna/balıkçıl; indirilmedi |
+| https://www.pexels.com/video/serene-egrets-walking-in-tranquil-water-36721625/ | 정규송 Nui MALAMA | Balıkçıl; indirilmedi |
+| https://www.pexels.com/video/migrating-birds-forming-v-shape-against-blue-sky-34566851/ | Vladimir Srajber | V düzeni (turna/kaz tipi), ak leylek V düzeninde uçmaz; indirilmedi |
+| https://www.pexels.com/video/migrating-birds-in-v-formation-against-sky-36597738/ | Zulfugar Karimov | Aynı neden; indirilmedi |
+| https://www.pexels.com/video/birds-flying-on-sky-12634466/ ve https://www.pexels.com/video/naturaleza-paisajes-nubes-aves-montanas-insectos-animales-colombia-16338481/ | CESAR A RAMIREZ VALLEJO TRAPHITHO | Kolombiya kuşları, ak leylek yok; indirilmedi |
+
+Not: Bazı uzun kliplerde (Engin Akyurt 32334932, Nicky Pe 32002767, Michal Petráš 37334663 ve 37329301, Mateusz Max Maksiak 32690863, Nicky Pe 29954326) ek aralıklar kontrol edildi ama mevcut parçalara çok benzediği için kesilmedi (aynı görüntü iki kez kullanılmaz kuralı).
