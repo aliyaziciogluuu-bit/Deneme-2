@@ -1,0 +1,90 @@
+{
+ "model": "kling",
+ "not": "Kling 2.5, 5 sn. Karma video: yalnız Pexels'te olmayan sahneler. Her istemde kamera sabit, ani dönüşüm/morph/ek hayvan yok.",
+ "klipler": [
+  {
+   "ad": "kirpi_top_gece_k",
+   "gorsel": "kirpi_top_gece",
+   "sure": 5,
+   "paket": "A",
+   "istem": "The curled hedgehog ball stays still, spines rise and fall very slightly with slow breathing, a dry leaf near it trembles faintly in a tiny breeze. Static camera, very slow subtle push-in. The hedgehog stays tightly curled the whole time, never unrolls, no other animal appears, no morph."
+  },
+  {
+   "ad": "tilki_gece_kirpi_k",
+   "gorsel": "tilki_gece_kirpi",
+   "sure": 5,
+   "paket": "A",
+   "istem": "The fox sniffs slowly toward the hedgehog, nostrils twitching, ears turning, then hesitates and leans back a little, its nose never closer than the starting gap. The hedgehog ball stays tightly curled and motionless. Static camera, mouth stays closed, no biting, no touching, no extra animal, no morph."
+  },
+  {
+   "ad": "porsuk_gece_eselen_k",
+   "gorsel": "porsuk_gece_eselen",
+   "sure": 5,
+   "paket": "A",
+   "istem": "The badger digs shallowly with its foreclaws, sniffs the soil, lifts its striped head slightly to smell the air, then lowers it again. Static camera, slow subtle motion, mouth closed, no extra animal, striped face stays consistent, exactly four legs."
+  },
+  {
+   "ad": "porsuk_kirpiye_yaklasir_k",
+   "gorsel": "porsuk_kirpiye_yaklasir",
+   "sure": 5,
+   "paket": "A",
+   "istem": "The badger takes slow small steps with its nose low, nostrils working, stopping while still a few hand-spans away; the hedgehog ball stays absolutely still. The gap never closes to contact, no biting, no touching, mouth closed. Static camera, no extra animal, no morph."
+  },
+  {
+   "ad": "puhu_dal_gece_k",
+   "gorsel": "puhu_dal_gece",
+   "sure": 5,
+   "paket": "A",
+   "istem": "The eagle-owl slowly turns its head a little, ear tufts twitching, large orange eyes blink once slowly, chest feathers ruffle in a faint breeze. It stays on the branch the whole time. Static camera, beak closed, exactly two feet, no morph, no extra bird."
+  },
+  {
+   "ad": "puhu_suzulen_k",
+   "gorsel": "puhu_suzulen",
+   "sure": 5,
+   "paket": "A",
+   "istem": "The owl glides silently forward and slowly passes across the frame with wings steady, tiny feather adjustments at the wing tips, branches blur softly. Static camera, exactly two wings and two feet, no flapping distortion, no extra bird, no morph."
+  },
+  {
+   "ad": "yavru_yuva_k",
+   "gorsel": "yavru_yuva",
+   "sure": 5,
+   "paket": "A",
+   "istem": "The mother hedgehog breathes slowly, one hoglet shifts and wriggles slightly, tiny spines and noses twitch softly. Static camera, very slow subtle motion only, no extra animal, no morph, the number of hoglets stays four."
+  },
+  {
+   "ad": "yol_kirpi_far_k",
+   "gorsel": "yol_kirpi_far",
+   "sure": 5,
+   "paket": "A",
+   "istem": "The headlight glow slowly brightens from the right and drifts across the road, dust motes float in the beams, the hedgehog stays curled, spines trembling faintly. Static camera, no vehicle appears, no contact, no morph, no extra animal."
+  },
+  {
+   "ad": "yuva_uyuyan_k",
+   "gorsel": "yuva_uyuyan",
+   "sure": 5,
+   "paket": "A",
+   "istem": "The sleeping hedgehog breathes extremely slowly, spines and leaves rising and falling very slightly, a leaf slips down the heap. Eyes stay closed. Static camera, very slow subtle push-in, no waking, no extra animal, no morph."
+  },
+  {
+   "ad": "yuva_kar_k",
+   "gorsel": "yuva_kar",
+   "sure": 5,
+   "paket": "A",
+   "istem": "A few snowflakes drift down very slowly and settle on the leaf heap, a slight breeze stirs the dry grass blades. Static camera, no animal appears, no footprints, nothing new appears."
+  },
+  {
+   "ad": "kirpi_zayif_kiragi_k",
+   "gorsel": "kirpi_zayif_kiragi",
+   "sure": 5,
+   "paket": "A",
+   "istem": "The small hedgehog takes one or two slow tired steps, lifts its nose to sniff, breath mist drifting. Static camera, slow subtle motion, exactly four short legs, no extra animal, no morph."
+  },
+  {
+   "ad": "bahar_yuvadan_cikis_k",
+   "gorsel": "bahar_yuvadan_cikis",
+   "sure": 5,
+   "paket": "A",
+   "istem": "The hedgehog slowly pushes out of the nest opening a little further, nose sniffing, snowdrops sway in the breeze, sunlight warms. Static camera, slow subtle motion, exactly four short legs, no extra animal, no morph."
+  }
+ ]
+}
