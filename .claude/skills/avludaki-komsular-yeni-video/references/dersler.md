@@ -512,3 +512,5 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - 14.12.2026 12:23 Yumuşak g (ğ) iki ünlü arasında "y" gibi okunur (leyleğe → "leyleye"). Ses tanıma bunu yanlış yazar; gerçek okuma hatası değildir. Önce large-v3 ile dinle, aynıysa seslendir_bulut.py ESDEGER sözlüğüne ekle (ineyin, örümceyi örnekleri gibi), boşuna yeniden seslendirme yapma.
 
 - 14.12.2026 21:37 (boz ayı) Uzun videonun başlığı son anda değişince Shorts açıklamalarındaki "Tam video kanalımızda: …" ve "… videosundan" satırları eski başlıkta kaldı; PC yüklerken fark etti. Teslimden önce: `grep -rn "<eski başlık>" NN-konu teslim/NN-konu` ile eski başlık aranır, hepsi yeni başlığa çevrilir.
+
+- 15.12.2026 19:25 (leylek) Görüntü toplamadan önce upload.wikimedia.org'a tek küçük indirme yoklaması yap; 429 varsa ajanı başlatma, kanal sahibine hemen söyle (bu tur 20 dk boşa gitti). Commons bu ağda sık 429 veriyor; tek kaynağa bağlı kalma: Pexels API anahtarı (ücretsiz) kalıcı çözüm.
