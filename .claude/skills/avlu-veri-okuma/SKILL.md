@@ -39,6 +39,7 @@ Kanal sahibi Türkçe, teknik değil, sonuçları merak ediyor ve emek/bütçe k
 | YouTube | Kırlangıç yuvasını bozarsan (eski tarz) | 9 sa 27 dk | 987, %49,8 |
 | YouTube | Karga Seni Hatırlar mı? | 4 sa 40 dk | 909 |
 | YouTube | Sivrisinek Seni Karanlıkta… | 21 sa 39 dk | 829 (önceki ölçüm 761, %69,2) |
+| YouTube uzun | Boz ayı (18:47, A/B/C kapak) | 6 sa | 274, 17,1 sa izlenme, ort. 4:35, TO %2,6, %98 önerilen+göz atma (uzun video rekoru) |
 | Instagram | Salyangoz göz sapı parazit | ~1 gün | 1.278 |
 | TikTok | Çikolata (Zack, kanca) | ~1 gün | 397 |
 
