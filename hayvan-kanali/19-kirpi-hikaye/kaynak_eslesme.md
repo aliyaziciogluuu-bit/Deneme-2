@@ -92,13 +92,13 @@ Not: Yukarıdaki tablonun No'ları yeni senaryoya göre yeniden numaralandı; de
 | 64 | Kirpi avlayan başlıca kuşlardan biri. | EH | "Eurasian eagle-owls and golden eagles are the only regular avian predators of this species" | TAMAM |
 | 66 | Puhunun kirpiyi avladığı, sırtının derisini soyduğu bildirilmiş. | EH | "The owl, after grabbing the hedgehog by its face, tends to skin the mammal's prickly back with its talons" ("yüzünden" ayrıntısı çıkarıldı) | TAMAM |
 | 78 | Birleşik Krallık'ta her yıl yüz binlerce kirpi yollarda ölüyor olabilir. | MO | "an estimated 113,000–340,000 … killed on roads every year in the UK" | TAMAM |
-| 79 | Erkekler geceleri daha çok gezdiği için daha çok yol geçmek zorunda kalıyor. | MO | "Male hedgehogs have larger home ranges and nightly movements than females … increase the number of roads that males must cross each night." | TAMAM (yeni) |
-| 96 | Danimarka'da izlenen sağlıklı gençlerin hepsi sonbaharda kilo aldı. | RA | "All individuals gained body mass during autumn, except for two individuals dying from Salmonella infections." | TAMAM (yeni) |
+| 79 | Erkekler daha çok gezdiği için daha çok yol geçmek zorunda kalabiliyor. | MO | "Male hedgehogs have larger home ranges and nightly movements than females … increase the number of roads that males must cross each night." | TAMAM (yeni) |
+| 96 | Danimarka'da izlenen gençlerin çoğu sonbaharda kilo aldı. | RA | "All individuals gained body mass during autumn, except for two individuals dying from Salmonella infections." | TAMAM (yeni) |
 | 104 | Norveç'te izlenen yetişkin kirpiler, yuvalarını sık sık değiştirdi. | KO | "They switched nests 36 times in total." (6 yetişkin) | TAMAM |
 | 110–111 | Danimarka'da izlenen gençlerden ilki kasımın ortasında uykuya girdi. / Çoğu da kasım ortasıyla ocak başı arasında kış uykusuna başladı. | RA | "The first of 16 tracked individuals entered hibernation on November 16th … Most others started between mid-November and early January." | TAMAM (yeni; "uyudu" = uykuya başladı demektir; gerekirse "uykuya girdi" yapılır) |
 | 123 | Bir İrlanda çalışmasında, kış boyunca kilonun yaklaşık yüzde on yedisi gitmiş. | SO | "one Irish study recorded about 17% loss over roughly 149 days" | TAMAM |
 | 125 | Yağı biten kirpi baharı göremeyebilir. | EH, SO | kış uykusunda ölüm/açlık | TAMAM (çekinceli) |
-| 127–128 | Genç kirpiler için en büyük tehlikelerden biri, kışa yağsız girmek. / Çoğu zaman kış uykusunda, yağı yetmediği için. | SO, MO | SO: "mortality during hibernation can be a major component of overall mortality", "as few as 30% of young surviving their first winter"; EH: "Starvation is the most common cause of death, usually occurring during hibernation" | TAMAM (yumuşatıldı; "en yaygın" iddiası çıkarıldı) |
+| 127–128 | Genç kirpiler için en büyük tehlikelerden biri, kışa yağsız girmek. / Sık sık kış uykusunda, yağ yetersiz kalınca. | SO, MO | SO: "mortality during hibernation can be a major component of overall mortality", "as few as 30% of young surviving their first winter"; EH: "Starvation is the most common cause of death, usually occurring during hibernation" | TAMAM (yumuşatıldı; "en yaygın" iddiası çıkarıldı) |
 | 136 | Bu kez kilosu kışa yetmişti. | – | – | KURGU |
 
 Sözlü atıf sayısı (madde 16 sınırı 2): #123 "Bir İrlanda çalışmasında", #42 kapsam cümlesi = 2. (#7 atıfı 21:23te patron çıkardı.)

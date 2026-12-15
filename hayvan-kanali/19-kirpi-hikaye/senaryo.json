@@ -67,7 +67,7 @@
   },
   "baslik_secenekleri": [
     "Genç Kirpi İlk Kışına Yetişebilir mi? En Zor Sınavı Tilki Değildi.",
-    "Kirpi Kışa Yetişmeye Çalıştı. Tilki ve Porsuk Sınavın Yalnız Başı Çıktı.",
+    "Kirpi Kışa Yetişmeye Çalıştı. Tilki ve Porsuk Tek Tehlike Değildi.",
     "Genç Bir Kirpi Kışa Kilo Yetiştirmeye Çalıştı. Asıl Sınav Tilkiden Sonra Geldi."
   ],
   "bitis_ekrani_notu": "Bitiş ekranı: sıradaki video + abone ol. Son 10–15 saniyede ('Sıradaki komşu: …' + 'Komşunu tanı.') ekranda YouTube bitiş ekranı için boş alan kalır.",
@@ -521,7 +521,7 @@
           ]
         },
         {
-          "yazi": "Erkekler geceleri daha çok gezdiği için daha çok yol geçmek zorunda kalıyor.",
+          "yazi": "Erkekler daha çok gezdiği için daha çok yol geçmek zorunda kalabiliyor.",
           "kaynak": [
             6
           ]
@@ -608,7 +608,7 @@
           "kaynak": []
         },
         {
-          "yazi": "Danimarka'da izlenen sağlıklı gençlerin hepsi sonbaharda kilo aldı.",
+          "yazi": "Danimarka'da izlenen gençlerin çoğu sonbaharda kilo aldı.",
           "kaynak": [
             3
           ]
@@ -790,7 +790,7 @@
           ]
         },
         {
-          "yazi": "Çoğu zaman kış uykusunda, yağı yetmediği için.",
+          "yazi": "Sık sık kış uykusunda, yağ yetersiz kalınca.",
           "kaynak": [
             4
           ]

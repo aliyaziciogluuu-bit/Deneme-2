@@ -4,3 +4,8 @@
 - Senarist: senaryo.json + kaynak_eslesme.md, 140 cümle, metin_kontrol 0 HATA. Dramatize temsilî hikâye (buyume_kurallari madde 17).
 - Bilgi kontrol: **RET** (dogruluk 6, guvenlik 8). Ana sorun: "en yaygın ölüm nedeni açlık" ikinci el/abartı; başlık "Onu Durduran Tilki Değildi" ölüm ima ediyor; İngiltere/Birleşik Krallık; Norveç yuva sayısı; porsuk "ters deri" ve puhu "yüzünden kavrar" doğrulanamadı; 450 g çekince; "yetmiş" belirsizliği.
 - 21:21: 13 madde senariste düzeltmeye verildi.
+
+## Tur 2 – 15.12.2026 21:23
+- Senarist 13 maddeyi işledi (144 cümle). Patron: #7 atıfı çıkarıldı (sözlü atıf 2), #111 tekrar düzeltildi.
+- Bilgi kontrol: **ONAY (şartlı)** — dogruluk 8, guvenlik 8. Şartlar patron tarafından 21:23'te birebir uygulandı: #96 "gençlerin çoğu", #79 "kalabiliyor", #128 "Sık sık kış uykusunda, yağ yetersiz kalınca.", başlık seçeneği 2 "Tilki ve Porsuk Tek Tehlike Değildi."
+- metin_kontrol 0 HATA. Sıradaki: başlık seçimi (kanal sahibi), seslendirme (maliyet onayı), footage.
