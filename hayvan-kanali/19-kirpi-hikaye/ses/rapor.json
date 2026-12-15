@@ -320,5 +320,320 @@
   "hata": 0,
   "sure": 2.7,
   "uygun": true
+ },
+ "046": {
+  "yazi": "Karşında bir porsuk.",
+  "duyulan": "...karşında bir porsuk.",
+  "hata": 0,
+  "sure": 1.86,
+  "uygun": true
+ },
+ "047": {
+  "yazi": "Türkiye'de de yaşıyor.",
+  "duyulan": "Türkiye'de de yaşıyor.",
+  "hata": 0,
+  "sure": 1.67,
+  "uygun": true
+ },
+ "048": {
+  "yazi": "Porsuğun en önemli yiyeceği solucan.",
+  "duyulan": "...Porsu'un en önemli yiyeceği solucan.",
+  "hata": 1,
+  "sure": 2.86,
+  "uygun": false
+ },
+ "049": {
+  "yazi": "Kirpiyi de yiyebiliyor.",
+  "duyulan": "kirpiği de yiyebiliyor.",
+  "hata": 0,
+  "sure": 1.26,
+  "uygun": true
+ },
+ "050": {
+  "yazi": "Tavşanı yerken derisini ters çevirip içini yiyor.",
+  "duyulan": "Tavşanı yerken derisini ters çevirip içini yiyor.",
+  "hata": 0,
+  "sure": 3.96,
+  "uygun": true
+ },
+ "051": {
+  "yazi": "Kirpiyi de benzer biçimde yediği bildirilmiş.",
+  "duyulan": "Kirpiği de benzer biçimde yediği bildirilmiş.",
+  "hata": 0,
+  "sure": 2.5,
+  "uygun": true
+ },
+ "052": {
+  "yazi": "İngiltere'de porsuğun çok olduğu yerlerde kirpi az bulunuyor.",
+  "duyulan": "İngiltere'de, porsuun çok olduğu yerlerde kirpi az bulunuyor.",
+  "hata": 1,
+  "sure": 4.96,
+  "uygun": true
+ },
+ "053": {
+  "yazi": "Üstelik ikisi aynı yiyecekler için yarışıyor.",
+  "duyulan": "Üstelik ikisi aynı yiyecekler için yarışıyor.",
+  "hata": 0,
+  "sure": 3.24,
+  "uygun": true
+ },
+ "054": {
+  "yazi": "İngiltere'de bir deneyde porsuk sayısı azaltıldı.",
+  "duyulan": "İngiltere'de bir deneyde porsuk sayısı azaltıldı.",
+  "hata": 0,
+  "sure": 3.14,
+  "uygun": true
+ },
+ "055": {
+  "yazi": "Beş yılda, çim alanlardaki kirpi sayımları iki katından fazla arttı.",
+  "duyulan": "Beş yılda çim alanlardaki kirpi sayımları iki katından fazla arttı.",
+  "hata": 0,
+  "sure": 5.64,
+  "uygun": true
+ },
+ "056": {
+  "yazi": "Bazı kurtarma dernekleri, kirpileri porsuk bölgesine bırakmıyor.",
+  "duyulan": "bazı kurtarma dernekleri kirpileri porsuk bölgesine bırakmıyor.",
+  "hata": 0,
+  "sure": 3.98,
+  "uygun": true
+ },
+ "057": {
+  "yazi": "Diken'in burnu kokuyu yakalıyor; porsuk çok yakında.",
+  "duyulan": "dikenin burnu kokuyu yakalıyor. Porsuk çok yakında.",
+  "hata": 0,
+  "sure": 3.46,
+  "uygun": true
+ },
+ "058": {
+  "yazi": "Diken kıpırdamıyor, top olmuş bekliyor.",
+  "duyulan": "diken kıpırdamıyor, top olmuş bekliyor.",
+  "hata": 0,
+  "sure": 2.46,
+  "uygun": true
+ },
+ "059": {
+  "yazi": "Sonra porsuk bir solucan izine dönüyor.",
+  "duyulan": "Sonra Porsuk bir solucan izine dönüyor.",
+  "hata": 0,
+  "sure": 2.68,
+  "uygun": true
+ },
+ "060": {
+  "yazi": "Diken bu gece de kurtuldu.",
+  "duyulan": "Diken bu gecede kurtuldu.",
+  "hata": 0,
+  "sure": 1.74,
+  "uygun": true
+ },
+ "061": {
+  "yazi": "Ama gökyüzünden bir gölge geçiyor.",
+  "duyulan": "ama gökyüzünden bir gölge geçiyor.",
+  "hata": 0,
+  "sure": 2.34,
+  "uygun": true
+ },
+ "062": {
+  "yazi": "Gölge, bir puhu.",
+  "duyulan": "Gölge bir puhu.",
+  "hata": 0,
+  "sure": 2.26,
+  "uygun": true
+ },
+ "063": {
+  "yazi": "Kirpi avlayan başlıca kuşlardan biri.",
+  "duyulan": "...kirpi avlayan başlıca kuşlardan biri.",
+  "hata": 0,
+  "sure": 2.74,
+  "uygun": true
+ },
+ "064": {
+  "yazi": "Hatta kirpiyi tercih ediyor olabilir.",
+  "duyulan": "hatta kirpiyi tercih ediyor olabilir.",
+  "hata": 0,
+  "sure": 2.7,
+  "uygun": true
+ },
+ "065": {
+  "yazi": "Puhunun kirpiyi avladığı, sırtının derisini soyduğu bildirilmiş.",
+  "duyulan": "Puhunun kirpiği avladığı, sırtının derisini soyduğu bildirilmiş.",
+  "hata": 0,
+  "sure": 4.42,
+  "uygun": true
+ },
+ "066": {
+  "yazi": "Puhu yuvalarının çevresinde birkaç kirpi sırtı bulunmuş.",
+  "duyulan": "puhu yuvalarının çevresinde birkaç kirpi sırtı bulunmuş.",
+  "hata": 0,
+  "sure": 3.52,
+  "uygun": true
+ },
+ "067": {
+  "yazi": "Diken bir çalının dibine sığınıyor.",
+  "duyulan": "diken bir çalının dibine sığınıyor.",
+  "hata": 0,
+  "sure": 2.1,
+  "uygun": true
+ },
+ "068": {
+  "yazi": "Puhu bir süre dalda bekliyor.",
+  "duyulan": "Puhu bir süre dalda bekliyor.",
+  "hata": 0,
+  "sure": 2.44,
+  "uygun": true
+ },
+ "069": {
+  "yazi": "Sonra sessizce başka bir yöne uçuyor.",
+  "duyulan": "sonra sessizce başka bir yöne uçuyor.",
+  "hata": 0,
+  "sure": 2.82,
+  "uygun": true
+ },
+ "070": {
+  "yazi": "Diken'in saklanacak zamanı yok; yemek zorunda.",
+  "duyulan": "dikenin saklanacak zamanı yok. Yemek zorunda.",
+  "hata": 0,
+  "sure": 3.51,
+  "uygun": true
+ },
+ "071": {
+  "yazi": "Danimarka'da bazı sağlıklı gençler, eylülde iki yüz on üç gramdı.",
+  "duyulan": "Danimarka'da bazı sağlıklı gençler eylülde 213 gramdı.",
+  "hata": 0,
+  "sure": 4.42,
+  "uygun": true
+ },
+ "072": {
+  "yazi": "Kış öncesinde yedi yüz elli beş grama kadar çıktılar.",
+  "duyulan": "Kış öncesinde 755 grama kadar çıktılar.",
+  "hata": 0,
+  "sure": 3.18,
+  "uygun": true
+ },
+ "073": {
+  "yazi": "Kış uykusuna girmeden ölenler de oldu.",
+  "duyulan": "Kış uykusuna girmeden ölenler de oldu.",
+  "hata": 0,
+  "sure": 2.62,
+  "uygun": true
+ },
+ "074": {
+  "yazi": "Diken'in önünde şimdi uzun, karanlık bir şerit uzanıyor.",
+  "duyulan": "dikenin önünde şimdi uzun, karanlık bir şerit uzanıyor.",
+  "hata": 0,
+  "sure": 4.68,
+  "uygun": true
+ },
+ "075": {
+  "yazi": "Yol.",
+  "duyulan": "YOL!",
+  "hata": 0,
+  "sure": 0.5,
+  "uygun": true
+ },
+ "076": {
+  "yazi": "Yol, kirpilerin başlıca ölüm nedenlerinden biri.",
+  "duyulan": "Yol, kirpilerin başlıca ölüm nedenlerinden biri.",
+  "hata": 0,
+  "sure": 3.96,
+  "uygun": true
+ },
+ "077": {
+  "yazi": "Birleşik Krallık'ta her yıl yüz binlerce kirpi yollarda ölüyor olabilir.",
+  "duyulan": "Birleşik Krallık'ta her yıl yüz binlerce kirpi yollarda ölüyor olabilir.",
+  "hata": 0,
+  "sure": 4.92,
+  "uygun": true
+ },
+ "078": {
+  "yazi": "Erkekler daha çok gezdiği için daha çok yol geçmek zorunda kalabiliyor.",
+  "duyulan": "Erkekler daha çok gezdiği için daha çok yol geçmek zorunda kalabiliyor.",
+  "hata": 0,
+  "sure": 5.22,
+  "uygun": true
+ },
+ "079": {
+  "yazi": "Kirpi yürürken sık sık durup havayı kokluyor.",
+  "duyulan": "Kirpi yürürken sık sık durup havayı kokluyor.",
+  "hata": 0,
+  "sure": 3.38,
+  "uygun": true
+ },
+ "080": {
+  "yazi": "Diken yol kenarında duruyor, burnunu kaldırıyor.",
+  "duyulan": "diken yol kenarında duruyor, burnunu kaldırıyor.",
+  "hata": 0,
+  "sure": 4.21,
+  "uygun": true
+ },
+ "081": {
+  "yazi": "Uzaktan bir motor sesi yaklaşıyor.",
+  "duyulan": "Uzaktan bir motor sesi yaklaşıyor.",
+  "hata": 0,
+  "sure": 2.62,
+  "uygun": true
+ },
+ "082": {
+  "yazi": "Işıklar çalıları tek tek aydınlatıyor.",
+  "duyulan": "Işıklar, çalıları tek tek aydınlatıyor.",
+  "hata": 0,
+  "sure": 3.87,
+  "uygun": true
+ },
+ "083": {
+  "yazi": "Diken geri çekiliyor.",
+  "duyulan": "diken geri çekiliyor.",
+  "hata": 0,
+  "sure": 1.58,
+  "uygun": true
+ },
+ "084": {
+  "yazi": "Bir araç hızla geçip gidiyor.",
+  "duyulan": "bir araç hızla geçip gidiyor.",
+  "hata": 0,
+  "sure": 2.2,
+  "uygun": true
+ },
+ "085": {
+  "yazi": "Danimarka'da izlenen kirpiler büyük yolları geçmekten kaçındı.",
+  "duyulan": "Danimarka'da izlenen kirpiler büyük yolları geçmekten kaçındı.",
+  "hata": 0,
+  "sure": 4.32,
+  "uygun": true
+ },
+ "086": {
+  "yazi": "Yollar, kirpilerin yaşam alanlarını bölüyor olabilir.",
+  "duyulan": "Yollar kirpilerin yaşam alanlarını bölüyor olabilir.",
+  "hata": 0,
+  "sure": 3.74,
+  "uygun": true
+ },
+ "087": {
+  "yazi": "Diken yolun kıyısındaki çalılığa dönüyor.",
+  "duyulan": "diken yolun kıyısındaki çalılığa dönüyor.",
+  "hata": 0,
+  "sure": 2.98,
+  "uygun": true
+ },
+ "088": {
+  "yazi": "Orada bir bahçe duvarının altında bir boşluk buluyor.",
+  "duyulan": "Orada bir bahçe duvarının altında bir boşluk buluyor.",
+  "hata": 0,
+  "sure": 3.46,
+  "uygun": true
+ },
+ "089": {
+  "yazi": "Bahçe, kirpiye sofra gibi görünüyor.",
+  "duyulan": "Bahçe, kirpiye, sofra gibi görünüyor.",
+  "hata": 0,
+  "sure": 3.32,
+  "uygun": true
+ },
+ "090": {
+  "yazi": "Her sofra güvenli değil.",
+  "duyulan": "Her sofra güvenli değil.",
+  "hata": 0,
+  "sure": 2.33,
+  "uygun": true
  }
 }
