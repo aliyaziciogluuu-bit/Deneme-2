@@ -44,3 +44,4 @@ Akış kesimlerinde iki rakip adımı düşmüştü; seslendirme bitince ses_yam
 - Düzeltmeler: 4 cümle yeniden seslendirildi (18, 37, 60, 64); ses tanıma eşdeğerleri (kışlığa, Leyla'ya, dördünde) eklendi; gr2_uc_yol, harita_kislak, oylama kartlarında altyazı gizlendi (video.py "altyazi_gizle").
 - Son kontrol 15/15 GEÇTİ (video 615,7 sn, -15,3 LUFS).
 - 23:24 Denetim başladı: kalite kontrol, metin editörü, bilgi kontrol (cümle 33, Portekiz 75/74, kart yazıları).
+- 23:26 Bilgi kontrol (dar tur): **ONAY** — dogruluk 9, guvenlik 9. Cümle 33 Cheng 2019 ile doğrulandı. Portekiz 75/16/58 kaynağın kendi sayıları (makale 75 izledi, 58+16 sınıflandı); değişiklik yok. Kart/harita yazıları tutarlı. Küçük not: cümle 34 "erken uçan" → "yuvadan erken çıkan" daha doğru (başka düzeltmeyle birlikte yeniden seslendirilebilir).
