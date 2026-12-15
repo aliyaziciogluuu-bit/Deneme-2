@@ -52,11 +52,11 @@ Not: "@FAUNABLINK" kulpu yine yanlış kanala (İngilizce "Fauna Blink", 21 abon
 | "Bu bir X." ilk cümle + ilk karede ana an | ✅ "Bu bir ak leylek." Mızrak anı 3. cümlede |
 | İlk 30 sn yol haritası | ✅ "üç izden süreceğiz: mızrak, Boğaz ve uydu" |
 | Bölüm sonu köprü sorusu | ✅ 8 bölümün hepsinde |
-| Grafik kartı 30–45 sn'de bir | ✅ ~33 kart / ~19,5 dk ≈ 35 sn |
-| Süre 18–27 dk | ✅ ses ≈ 19,5 dk |
+| Grafik kartı 30–45 sn'de bir | ✅ ~33 kart / ~9,8 dk ≈ 18 sn (rakipten sık) |
+| Süre 18–27 dk | ❌ ses ≈ 9,8 dk (20:58 düzeltme: 1170 sn hatalıydı) → kanal sahibi kararı |
 | Başlık iki cümlelik mini hikâye / tek soru | ✅ "Boynunda Mızrakla Dönen Kuş" |
 | Çekim 2–4 sn | ⚠️ planda ≤4,5 sn → **2,5–4 sn** yapılacak (cekimler.json) |
 | Finalde ilk ana geri dönüş | ✅ Epilog "Başa dönelim: O mızrak şimdi nerede?" |
 | "Sen bir …sın" rol cümlesi | ❌ yok → öneri: IV. İlk Yolculuk'a 1 cümle (kanal sahibi kararı) |
 | Köşede sessiz animasyonlu abone düğmesi | ❌ yok → öneri (sözlü çağrı kuralı değişmez; yalnız görsel) |
-| Görüntü süresi | ⚠️ Pexels 126 leylek parçası ≈ 515 sn; 2,5–4 sn kesimle bile ~1000 sn görüntü gerekir → Commons denemesi 16 Ara 09:20 |
+| Görüntü süresi | ⚠️ Pexels 126 leylek parçası ≈ 515 sn; 9,8 dk videoda kartlar çıkınca ~7–8 dk görüntü gerekir → büyük ölçüde yetiyor, uçuş/Boğaz için Commons 16 Ara 09:20 |
