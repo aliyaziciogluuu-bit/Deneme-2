@@ -16,3 +16,4 @@
 - 16.12.2026 00:20 Cümle 142 sıradaki komşu örümcek → karınca (örümcek 19 Ara'da çıkıyor; kirpi 27 Ara, karınca 29 Ara). Yeniden seslendirildi, fark 0. metin_kontrol 0 hata, 2 uyarı (029–042 43 sn sorusuz; ilk soru 11. sn).
 - 16.12.2026 00:20 Kapak A "KIŞA / KAÇ GRAM?" (kirpi_zayif_kiragi), B "TİLKİ / DEĞİLDİ" (kirpi_top_gece).
 - 16.12.2026 01:00 Bilgi kontrol (dar tur: etiketler, cümle 142, kapaklar, Not): **ONAY** — dogruluk 7, guvenlik 8. Düzeltmeler uygulandı: 5 etiket çekinceli, açıklama Not'unda porsuk cümlesi + deney/aralık çekincesi. Video yeniden kurulacak (etiketler görüntüde).
+- 16.12.2026 01:23 Video yeniden kuruldu (etiket çekinceleri), son kontrol 15/15 GEÇTİ. Denetim başladı: kalite kontrol + metin editörü.
