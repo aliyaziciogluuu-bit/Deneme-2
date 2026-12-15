@@ -514,3 +514,8 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - 14.12.2026 21:37 (boz ayı) Uzun videonun başlığı son anda değişince Shorts açıklamalarındaki "Tam video kanalımızda: …" ve "… videosundan" satırları eski başlıkta kaldı; PC yüklerken fark etti. Teslimden önce: `grep -rn "<eski başlık>" NN-konu teslim/NN-konu` ile eski başlık aranır, hepsi yeni başlığa çevrilir.
 
 - 15.12.2026 19:25 (leylek) Görüntü toplamadan önce upload.wikimedia.org'a tek küçük indirme yoklaması yap; 429 varsa ajanı başlatma, kanal sahibine hemen söyle (bu tur 20 dk boşa gitti). Commons bu ağda sık 429 veriyor; tek kaynağa bağlı kalma: Pexels API anahtarı (ücretsiz) kalıcı çözüm.
+
+## Dramatize hikâye (15.12.2026 21:06)
+- **15.12.2026, büyük rakip incelemesi:** Buzzbible ve Savage Nature tek bir hayvanın dramatize hikâyesiyle milyonlar alıyor. Kanal sahibi "2.ciyi yap" dedi: bilgi uydurmak yasak kalır, kaynaklı gerçek davranışlardan kurulmuş temsilî hikâye serbest.
+  - **Kural:** buyume_kurallari.md madde 17. Hikâyedeki her davranış ve tehlike kaynaklı; tarih, yer, uydurma kanıt yok; yapay zekâ görüntüsünde YouTube "yapay içerik" kutusu işaretlenir.
+  - Sorumlu: senarist, bilgi kontrolcüsü.

@@ -149,3 +149,12 @@ YouTube bir uzun videodan birden çok Shorts çıkarmayı teşvik eder (Studio'd
 - Seri kimliği şart: aynı kalıp, aynı açılış tipi (iddia), aynı kapanış. Çok video tek başına büyütmüyor.
 - Ayda bir 20–40 dk uzun derleme (mevcut malzeme + yeni bağlantı anlatımı + bölümler). İlki 26 Aralık kış derlemesi.
 - Para kazanma takibinde Shorts yolu da izlenir (1.000 organik abone + 90 günde Shorts eşiği).
+
+## 17. Dramatize hikâye serbest, bilgi uydurmak yasak (15.12.2026 21:06, kanal sahibi kararı: "2.ciyi yap")
+Kaynak: büyük rakip incelemesi (kanal/veri/vidiq_buyuk_rakipler_2026-12-15.md; Buzzbible, Savage Nature). Kanal sahibinin sorusu: "Neden uydurmayız, bu kuralı kim koydu?"
+- **YASAK kalan (bilgi):** sayı, tarih, yer, olay, araştırma sonucu, hayvanın yapmadığı davranış, kaynakta olmayan iddia. Gerçek olay diye anlatılan her şey kaynaklı olur. (Alo 174 dersi geçerli.)
+- **SERBEST olan (hikâye çerçevesi):** tek bir temsilî hayvanın "bu gece", "bir sonbahar" anlatısı; ona kahraman gibi bakmak; gerilim cümleleri ("Ama tilki onu çoktan fark etmişti."); "sen bu yaz doğmuş bir kirpisin" rol cümlesi; sahnelerin sırası ve zamanlaması. Hikâyedeki **her davranış ve her tehlike** türde kaynakla belgelenmiş olmalı (ör. kirpinin top olması, porsuğun kirpiyi açabilmesi).
+- Hikâye gerçek bir kayıt gibi sunulmaz: tarih, yer adı, "araştırmacılar bu kirpiyi izledi" gibi uydurma kanıt yok. Temsilî hayvana ad verilebilir.
+- Hikâye videosunda 2a açılış kalıbı yerine: ilk cümle kısa iddia ya da "tek kural" cümlesi, sonra kahraman ve tehdit, her 1–2 dakikada bir gerilim cümlesi, bir ters köşe, açılışa dönen kapanış + tek felsefi cümle, en son abone cümlesi.
+- Yapay zekâ görüntüsü kullanılırsa yüklemede YouTube "Değiştirilmiş ya da yapay içerik" kutusu işaretlenir. Ekrana "Canlandırma" yazısı yine konmaz.
+- Bilgi kontrolcüsü davranışları ve bilgileri denetler; hikâye çerçevesini ("bu gece", gerilim cümlesi, temsilî kahraman) RET gerekçesi yapmaz. Hikâyeyi gerçek kayıt gibi gösteren cümleyi ise RET eder.
