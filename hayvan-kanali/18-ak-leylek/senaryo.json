@@ -311,7 +311,7 @@
       "ad": "IV. İlk Yolculuk",
       "cumleler": [
         {
-          "yazi": "Almanya ve Avusturya'da genç leyleklere güneş enerjili vericiler takıldı ve bulgulardan biri şuydu: İlk sonbahar göçü en tehlikeli dönemdi.",
+          "yazi": "Şimdi sen bu yaz doğmuş bir leyleksin ve bu yolu daha önce hiç uçmadın. Almanya ve Avusturya'da genç leyleklere güneş enerjili vericiler takıldı ve bulgulardan biri şuydu: İlk sonbahar göçü, senin gibi gençler için en tehlikeli dönemdi.",
           "kaynak": [
             4
           ]
@@ -537,5 +537,12 @@
   "ses_adi": "Algenib",
   "uslup": "Turkish nature documentary narrator, like a famous TV documentary voice, deep, warm, slow and confident, natural breathing, native Istanbul Turkish",
   "dogal_akis": true,
-  "filigran": "AVLU"
+  "filigran": "AVLU",
+  "abone_dugmesi": [
+    8,
+    35
+  ],
+  "not_degisiklik": [
+    "15.12.2026 20:58 rakip izleme (FAUNABLINK Pelikan): IV. bölüm açılışına 'Sen bir …sın' rol cümlesi eklendi (cümle 33). Eski: Almanya ve Avusturya'da genç leyleklere güneş enerjili vericiler takıldı ve bulgulardan biri şuydu: İlk sonbahar göçü en tehlikeli dönemdi. | abone_dugmesi: cümle 8 ve 35'te köşede sessiz düğme (sözlü çağrı yalnız son cümlede)."
+  ]
 }

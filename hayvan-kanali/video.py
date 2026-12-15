@@ -592,8 +592,24 @@ class Sahne:
             _d = ImageDraw.Draw(self.sabit)
             _f = ImageFont.truetype(YAZI_KALIN, 30)
             _d.text((G - 48, Y - 40), self.senaryo["filigran"], font=_f, fill=(232, 190, 90, 150), anchor="rs")
+        # 15 Ara (vidIQ rakip izleme, FAUNABLINK Kongo 4:04): video ortasında sağ üst köşede sessiz "ABONE OL" düğmesi.
+        # senaryo.json > "abone_dugmesi": [cümle no, ...] → o cümle başladıktan 0,5 sn sonra 4 sn görünür. Sözlü çağrı kuralı değişmez.
+        self.abone = []
+        if self.senaryo.get("abone_dugmesi") and not DIKEY:
+            for i in self.senaryo["abone_dugmesi"]:
+                if i < len(self.cumleler):
+                    self.abone.append(self.cumleler[i]["bas"] + 0.5)
+            if self.abone:
+                fa = ImageFont.truetype(YAZI_KALIN, 38)
+                gen = int(fa.getlength("ABONE OL")) + 120
+                self.abone_kat = Image.new("RGBA", (gen + 12, 96), (0, 0, 0, 0))
+                _d = ImageDraw.Draw(self.abone_kat)
+                _d.rounded_rectangle((6, 10, gen + 6, 86), radius=38, fill=(0, 0, 0, 90))
+                _d.rounded_rectangle((2, 4, gen + 2, 80), radius=38, fill=(214, 32, 39, 240))
+                _d.polygon([(38, 26), (38, 58), (66, 42)], fill=(255, 255, 255, 255))  # oynat üçgeni
+                _d.text((84, 42), "ABONE OL", font=fa, fill=(255, 255, 255, 255), anchor="lm")
         self.siyah = Image.new("RGB", (G, Y), (0, 0, 0))
-        self.f_alt = ImageFont.truetype(YAZI_KALIN if DIKEY else YAZI, 66 if DIKEY else 50)
+        self.f_alt =ImageFont.truetype(YAZI_KALIN if DIKEY else YAZI, 66 if DIKEY else 50)
         self.f_kelime = ImageFont.truetype(YAZI_KALIN, 132 if self.senaryo.get("altyazi_stili") == "zack" else 112)
         self.ust = None
         if DIKEY and self.senaryo.get("ust_yazi"):
@@ -749,6 +765,13 @@ class Sahne:
                 if cik_g < 1:
                     kat = soluk(kat, max(cik_g, 0))
                 kare.paste(kat, ((G - kat.width) // 2, int(Y * gc.get("y", 0.30)) - kat.height // 2), kat)
+        for ab in self.abone:  # 15 Ara: sağ üstten kayarak girer, 4 sn kalır, solup çıkar
+            if ab <= t < ab + 4.0:
+                p = min((t - ab) / 0.35, 1.0)
+                p = 1 - (1 - p) ** 3
+                kat = self.abone_kat if t < ab + 3.7 else soluk(self.abone_kat, max((ab + 4.0 - t) / 0.3, 0))
+                x = int(G - 60 - kat.width * p + (1 - p) * 60)
+                kare.paste(kat, (x, 56), kat)
         if DIKEY and self.senaryo.get("son_soru") and t >= self.toplam - float(self.senaryo.get("son_soru_sn", 1.2)):  # 10 Ara: son saniyede yalnız ekran yazısı soru (seste yok)
             kat = self.katman(("soru", self.senaryo["son_soru"]), lambda: yazi_katmani(satirla(self.senaryo["son_soru"], ImageFont.truetype(YAZI_KALIN, 96), G - 160), ImageFont.truetype(YAZI_KALIN, 96), (255, 214, 64), 10))
             kare.paste(kat, ((G - kat.width) // 2, int(Y * float(self.senaryo.get("son_soru_y", 0.16)))), kat)  # 14 Ara: son_soru_y (saça değmesin)
