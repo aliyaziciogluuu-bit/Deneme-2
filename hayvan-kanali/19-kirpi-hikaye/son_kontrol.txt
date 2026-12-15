@@ -1,13 +1,13 @@
 [GEÇTİ] Video, ses ve senaryodan yeni 
 [GEÇTİ] Cümle cümle ses doğrulaması 144/144 cümle doğrulandı
 [GEÇTİ] Görüntü biçimi 1920x1080 30 fps h264/aac
-[GEÇTİ] Video ve ses süresi tutarlı video 560.7 sn, ses 560.7 sn
+[GEÇTİ] Video ve ses süresi tutarlı video 562.5 sn, ses 562.5 sn
 [GEÇTİ] Ses yüksekliği (-16..-13 LUFS, tepe ≤ -1 dBTP) -15.5 LUFS, tepe -1.3 dBTP
 [GEÇTİ] Siyah kare yok 
 [GEÇTİ] Donmuş görüntü yok (4 sn+) 
-[GEÇTİ] Bitmiş videoda anlatım = senaryo (cümle cümle) 144/144 cümle birebir, toplam 8/946 kelime farkı; large-v3 ikinci dinlemeyle doğrulanan: ['005', '094', '109', '124', '127', '128']
-[GEÇTİ] Altyazı zamanlaması 149 altyazı, son 558.5 sn
-[GEÇTİ] Altyazı uzunluğu en uzun 73 karakter
+[GEÇTİ] Bitmiş videoda anlatım = senaryo (cümle cümle) 144/144 cümle birebir, toplam 3/949 kelime farkı; large-v3 ikinci dinlemeyle doğrulanan: ['005', '109', '128']
+[GEÇTİ] Altyazı zamanlaması 149 altyazı, son 560.2 sn
+[GEÇTİ] Altyazı uzunluğu en uzun 74 karakter
 [GEÇTİ] Başlık uzunluğu 66 karakter
 [GEÇTİ] Açıklama uzunluğu ve karakterleri 4581 karakter
 [GEÇTİ] Etiketler (toplam ≤ 500) 15 etiket
