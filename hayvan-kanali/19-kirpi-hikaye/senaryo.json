@@ -868,7 +868,7 @@
           "kaynak": []
         },
         {
-          "yazi": "Sıradaki komşu: evinin köşesindeki örümcek gerçekten zehirli mi?",
+          "yazi": "Sıradaki komşu: mutfağına sırayla gelen karınca seni ısırır mı?",
           "kaynak": []
         },
         {
@@ -888,5 +888,7 @@
     65
   ],
   "not": "19. video, DRAMATİZE HİKÂYE (buyume_kurallari madde 17). Hikâye çerçevesi (Diken, 'bu gece', gerilim, sen rol cümlesi, iyi son) kurgudur; davranış ve sayı cümleleri kaynak_eslesme.md'de. Sıradaki komşu cümlesi geçici: patron yayın sırasına göre değiştirir (fikirler.json no 14 ev örümceği, 19 Aralık).",
-  "not_degisiklik": []
+  "not_degisiklik": [
+    "16.12.2026 00:20: cümle 142 sıradaki komşu örümcek → karınca (örümcek 19 Ara'da kirpiden önce çıkıyor; kirpi 27 Ara, karınca 29 Ara)."
+  ]
 }

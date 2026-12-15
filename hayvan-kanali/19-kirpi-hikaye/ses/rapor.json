@@ -996,11 +996,12 @@
   "uygun": true
  },
  "142": {
-  "yazi": "Sıradaki komşu: evinin köşesindeki örümcek gerçekten zehirli mi?",
-  "duyulan": "Sıradaki komşu, evinin köşesindeki örümcek gerçekten zehirli mi?",
+  "yazi": "Sıradaki komşu: mutfağına sırayla gelen karınca seni ısırır mı?",
+  "duyulan": "Sıradaki komşu, mutfağına sırayla gelen karınca seni ısırır mı?",
   "hata": 0,
-  "sure": 5.14,
-  "uygun": true
+  "sure": 5.64,
+  "uygun": true,
+  "tek_basina": true
  },
  "143": {
   "yazi": "Komşunu tanı. Bir sonraki videoyu kaçırmamak için abone ol.",
