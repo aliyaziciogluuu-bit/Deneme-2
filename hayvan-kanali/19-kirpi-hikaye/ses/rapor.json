@@ -337,10 +337,11 @@
  },
  "048": {
   "yazi": "Porsuğun en önemli yiyeceği solucan.",
-  "duyulan": "...Porsu'un en önemli yiyeceği solucan.",
-  "hata": 1,
-  "sure": 2.86,
-  "uygun": false
+  "duyulan": "Porsu'un en önemli yiyeceği solucan.",
+  "hata": 0,
+  "sure": 3.08,
+  "uygun": true,
+  "tek_basina": true
  },
  "049": {
   "yazi": "Kirpiyi de yiyebiliyor.",
@@ -781,6 +782,231 @@
   "duyulan": "kışa kaç gece kaldı?",
   "hata": 0,
   "sure": 1.75,
+  "uygun": true
+ },
+ "112": {
+  "yazi": "Sonunda Diken yuvasını kuruyor.",
+  "duyulan": "Sonunda diken yuvasını kuruyor.",
+  "hata": 0,
+  "sure": 2.58,
+  "uygun": true
+ },
+ "113": {
+  "yazi": "Yaprak ve otları üst üste yığıyor.",
+  "duyulan": "yaprak ve otları üst üste yığıyor.",
+  "hata": 0,
+  "sure": 3.43,
+  "uygun": true
+ },
+ "114": {
+  "yazi": "Normalde vücut ısın otuz ile otuz beş derece arasında.",
+  "duyulan": "Normalde vücut ısın 30 ile 35 derece arasında.",
+  "hata": 0,
+  "sure": 3.98,
+  "uygun": true
+ },
+ "115": {
+  "yazi": "Uykuda iki ile beş dereceye iniyor.",
+  "duyulan": "Uykuda 2'yle 5 dereceye iniyor.",
+  "hata": 0,
+  "sure": 2.94,
+  "uygun": true
+ },
+ "116": {
+  "yazi": "Soluğun, hareketin ve metabolizman çok yavaşlıyor.",
+  "duyulan": "Soluğun, hareketin ve metabolizman çok yavaşlıyor.",
+  "hata": 0,
+  "sure": 4.42,
+  "uygun": true
+ },
+ "117": {
+  "yazi": "Artık yalnızca yaz boyunca biriktirdiğin yağla yaşıyorsun.",
+  "duyulan": "artık yalnızca yaz boyunca biriktirdiğin yağla yaşıyorsun.",
+  "hata": 0,
+  "sure": 4.46,
+  "uygun": true
+ },
+ "118": {
+  "yazi": "Kış uykusu kesintisiz değil.",
+  "duyulan": "Kış uykusu kesintisiz değil.",
+  "hata": 0,
+  "sure": 2.14,
+  "uygun": true
+ },
+ "119": {
+  "yazi": "Kirpilerin çoğu, kışın en az bir kez uyanıp yuvasını değiştiriyor.",
+  "duyulan": "kirpilerin çoğu kışın en az bir kez uyanıp yuvasını değiştiriyor.",
+  "hata": 0,
+  "sure": 4.42,
+  "uygun": true
+ },
+ "120": {
+  "yazi": "Her uyanış çok pahalı.",
+  "duyulan": "her uyanış çok pahalı.",
+  "hata": 0,
+  "sure": 2.63,
+  "uygun": true
+ },
+ "121": {
+  "yazi": "Uyanmalar, kış uykusundaki enerjinin yüzde yetmiş beşine kadarını harcayabiliyor.",
+  "duyulan": "Uyanmalar, kış uykusundaki enerjinin %75'ine kadarını harcayabiliyor.",
+  "hata": 0,
+  "sure": 5.7,
+  "uygun": true
+ },
+ "122": {
+  "yazi": "Bir İrlanda çalışmasında, kış boyunca kilonun yaklaşık yüzde on yedisi gitmiş.",
+  "duyulan": "Bir İrlanda çalışmasında kış boyunca kilonun yaklaşık yüzde 17'si gitmiş.",
+  "hata": 0,
+  "sure": 5.28,
+  "uygun": true
+ },
+ "123": {
+  "yazi": "Dört yüz elli gram hesabı da kilonun dörtte birinin gideceğine dayanıyor.",
+  "duyulan": "450 gram hesabı da kilonun dörtte birinin gideceğine dayanıyor.",
+  "hata": 0,
+  "sure": 4.32,
+  "uygun": true
+ },
+ "124": {
+  "yazi": "Yağı biten kirpi baharı göremeyebilir.",
+  "duyulan": "Yağı biten kirpi, baharı göremeyebilir.",
+  "hata": 0,
+  "sure": 3.26,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "125": {
+  "yazi": "Şimdi tilkiyi, porsuğu, puhuyu ve tekerleği düşün.",
+  "duyulan": "Şimdi tilkiyi, porsuğu, puhuyu ve tekerleği düşün.",
+  "hata": 0,
+  "sure": 4.68,
+  "uygun": true
+ },
+ "126": {
+  "yazi": "Genç kirpiler için en büyük tehlikelerden biri, kışa yağsız girmek.",
+  "duyulan": "Genç kirpiler için en büyük tehlikelerden biri kışa yağsız girmek.",
+  "hata": 0,
+  "sure": 5.22,
+  "uygun": true
+ },
+ "127": {
+  "yazi": "Sık sık kış uykusunda, yağ yetersiz kalınca.",
+  "duyulan": "Sık sık kış uykusunda yağ yetersiz kalınca.",
+  "hata": 0,
+  "sure": 3.7,
+  "uygun": true
+ },
+ "128": {
+  "yazi": "Kimi yerlerde ilk kışı atlatan yavru oranı yüzde otuza kadar düşüyor.",
+  "duyulan": "Kimi yerlerde ilk kışı atlatan yavru uğranı %30'a kadar düşüyor.",
+  "hata": 1,
+  "sure": 5.28,
+  "uygun": true
+ },
+ "129": {
+  "yazi": "Yırtıcılar sahnenin gürültüsü; asıl mücadele sessiz bir tartıda.",
+  "duyulan": "Yırtıcılar sahnenin gürültüsü, asıl mücadele sessiz bir tartıda.",
+  "hata": 0,
+  "sure": 5.44,
+  "uygun": true
+ },
+ "130": {
+  "yazi": "Peki Diken'in tartısı ne gösterdi?",
+  "duyulan": "Peki dikenin tartısı ne gösterdi?",
+  "hata": 0,
+  "sure": 2.46,
+  "uygun": true
+ },
+ "131": {
+  "yazi": "Diken'in yuvasında aylarca hiç ses yok.",
+  "duyulan": "Dikenin yuvasında aylarca hiç ses yok.",
+  "hata": 0,
+  "sure": 3.48,
+  "uygun": true
+ },
+ "132": {
+  "yazi": "Kış uykusu mart ya da nisana kadar sürebiliyor.",
+  "duyulan": "Kış uykusu Mart ya da Nisan'a kadar sürebiliyor.",
+  "hata": 0,
+  "sure": 3.5,
+  "uygun": true
+ },
+ "133": {
+  "yazi": "Bir gün yaprakların altında bir kıpırtı başlıyor.",
+  "duyulan": "bir gün yaprakların altında bir kıpırtı başlıyor.",
+  "hata": 0,
+  "sure": 3.2,
+  "uygun": true
+ },
+ "134": {
+  "yazi": "Diken uyanıyor.",
+  "duyulan": "Diken Uyanıyor.",
+  "hata": 0,
+  "sure": 1.44,
+  "uygun": true
+ },
+ "135": {
+  "yazi": "Bu kez kilosu kışa yetmişti.",
+  "duyulan": "Bu kez kilosu kışa yetmişti.",
+  "hata": 0,
+  "sure": 2.2,
+  "uygun": true
+ },
+ "136": {
+  "yazi": "İlk işi yine yemek: bir solucan.",
+  "duyulan": "İlk işi yine yemek, bir solucan.",
+  "hata": 0,
+  "sure": 2.86,
+  "uygun": true
+ },
+ "137": {
+  "yazi": "Danimarka'da izlenen gençlerin hayatta kalma oranı yaklaşık yüzde yetmişti.",
+  "duyulan": "Danimarka'da izlenen gençlerin hayatta kalma oranı yaklaşık %70'ti.",
+  "hata": 0,
+  "sure": 5.14,
+  "uygun": true
+ },
+ "138": {
+  "yazi": "Daha önceki İskandinav çalışmalarında bu oran daha düşüktü.",
+  "duyulan": "Daha önceki İskandinav çalışmalarında bu oran daha düşüktü.",
+  "hata": 0,
+  "sure": 3.88,
+  "uygun": true
+ },
+ "139": {
+  "yazi": "Bir kirpinin sonbaharda tek bir kuralı vardı: kışa yağlı girmek.",
+  "duyulan": "Bir kirpinin sonbaharda tek bir kuralı vardı kışa yağlı girmek.",
+  "hata": 0,
+  "sure": 4.86,
+  "uygun": true
+ },
+ "140": {
+  "yazi": "Bazen hayatta kalmak, sessizce hazırlanana düşer.",
+  "duyulan": "Bazen hayatta kalmak, sessizce hazırlanana düşer.",
+  "hata": 0,
+  "sure": 3.54,
+  "uygun": true
+ },
+ "141": {
+  "yazi": "Senin oralarda kirpiye ne derler? Köyünün adını da yorumlara yaz.",
+  "duyulan": "Senin oralarda kirpiğe ne derler? Köyünün adını da yorumlara yaz.",
+  "hata": 1,
+  "sure": 4.34,
+  "uygun": true
+ },
+ "142": {
+  "yazi": "Sıradaki komşu: evinin köşesindeki örümcek gerçekten zehirli mi?",
+  "duyulan": "Sıradaki komşu, evinin köşesindeki örümcek gerçekten zehirli mi?",
+  "hata": 0,
+  "sure": 5.14,
+  "uygun": true
+ },
+ "143": {
+  "yazi": "Komşunu tanı. Bir sonraki videoyu kaçırmamak için abone ol.",
+  "duyulan": "...komşunu tanı. Bir sonraki videoyu kaçırmamak için abone ol.",
+  "hata": 0,
+  "sure": 4.24,
   "uygun": true
  }
 }
