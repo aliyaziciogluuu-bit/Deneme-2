@@ -176,6 +176,30 @@ def kare(cfg, ul, ey, kutu, t):
             if cfg.get("alt"):
                 kd.text((ex, y + 10 * S), cfg["alt"], font=f2, fill=BEYAZ + (int(255 * ea),), anchor=an + "t")
             im.paste(kat, (0, 0), kat)
+        # ek noktalar (15.12.2026, 18-ak-leylek): iki yol / iki boğaz gibi birden çok yer. [enlem, boylam, "ADI", "alt"] + isteğe "sol"/"sag"
+        for ek in cfg.get("ek_noktalar", []):
+            ex_, ey_ = P(ek[1], ek[0])
+            ea2 = min(1.0, max(0.0, (t - tp - 0.5) / 0.35))
+            if ea2 <= 0:
+                continue
+            kat = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            kd = ImageDraw.Draw(kat)
+            yon = ek[4] if len(ek) > 4 else ("sag" if ex_ < W * S * 0.62 else "sol")
+            kd.ellipse([ex_ - 20 * S, ey_ - 20 * S, ex_ + 20 * S, ey_ + 20 * S], fill=BEYAZ + (int(255 * ea2),))
+            kd.ellipse([ex_ - 15 * S, ey_ - 15 * S, ex_ + 15 * S, ey_ + 15 * S], fill=KIRMIZI + (int(255 * ea2),))
+            f1, f2 = fa(52), fa(34)
+            w1 = kd.textlength(ek[2], font=f1)
+            w2 = kd.textlength(ek[3] if len(ek) > 3 else "", font=f2)
+            ww = max(w1, w2) + 44 * S
+            sg = yon == "sag"
+            exx = ex_ + 40 * S if sg else ex_ - 40 * S
+            x0 = exx - 22 * S if sg else exx - ww + 22 * S
+            kd.rounded_rectangle([x0, ey_ - 58 * S, x0 + ww, ey_ + 54 * S], radius=10 * S, fill=(6, 10, 18, int(200 * ea2)))
+            kd.line([(x0, ey_ - 58 * S), (x0, ey_ + 54 * S)] if sg else [(x0 + ww, ey_ - 58 * S), (x0 + ww, ey_ + 54 * S)], fill=ALTIN + (int(255 * ea2),), width=5 * S)
+            kd.text((exx, ey_ - 6 * S), ek[2], font=f1, fill=ALTIN + (int(255 * ea2),), anchor=("l" if sg else "r") + "s")
+            if len(ek) > 3 and ek[3]:
+                kd.text((exx, ey_ + 8 * S), ek[3], font=f2, fill=BEYAZ + (int(255 * ea2),), anchor=("l" if sg else "r") + "t")
+            im.paste(kat, (0, 0), kat)
     return im.resize((W, H), Image.LANCZOS)
 
 

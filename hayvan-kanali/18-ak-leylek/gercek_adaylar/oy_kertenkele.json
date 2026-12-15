@@ -1,0 +1,86 @@
+{
+ "sorgu": "iNaturalist: Pseudopus apodus (Türkiye)",
+ "video": false,
+ "adaylar": [
+  {
+   "n": 1,
+   "dosya": "oy_kertenkele_1.jpg",
+   "baslik": "iNaturalist gözlem 162132698 (Pseudopus apodus thracius)",
+   "sayfa": "https://www.inaturalist.org/observations/162132698",
+   "yazar": "© Balkan Mega, some rights reserved (CC BY)",
+   "lisans": "CC BY",
+   "boyut": "2024x1518",
+   "aciklama": "Balikesir, TR"
+  },
+  {
+   "n": 2,
+   "dosya": "oy_kertenkele_2.jpg",
+   "baslik": "iNaturalist gözlem 82433927 (Pseudopus apodus)",
+   "sayfa": "https://www.inaturalist.org/observations/82433927",
+   "yazar": "© Asrın Akıncıoğlu, some rights reserved (CC BY)",
+   "lisans": "CC BY",
+   "boyut": "2000x2001",
+   "aciklama": "39100 Kırklareli Merkez/Kırklareli, Türkiye"
+  },
+  {
+   "n": 3,
+   "dosya": "oy_kertenkele_3.jpg",
+   "baslik": "iNaturalist gözlem 346836509 (Pseudopus apodus)",
+   "sayfa": "https://www.inaturalist.org/observations/346836509",
+   "yazar": "© Oscar Hopgood, some rights reserved (CC BY)",
+   "lisans": "CC BY",
+   "boyut": "1534x2048",
+   "aciklama": "Mugla, TR"
+  },
+  {
+   "n": 4,
+   "dosya": "oy_kertenkele_4.jpg",
+   "baslik": "iNaturalist gözlem 308376663 (Pseudopus apodus)",
+   "sayfa": "https://www.inaturalist.org/observations/308376663",
+   "yazar": "© Philip Schaffer, some rights reserved (CC BY)",
+   "lisans": "CC BY",
+   "boyut": "1536x2048",
+   "aciklama": "Boğazkent, Serik/Antalya, Türkei"
+  },
+  {
+   "n": 5,
+   "dosya": "oy_kertenkele_5.jpg",
+   "baslik": "iNaturalist gözlem 345511316 (Pseudopus apodus)",
+   "sayfa": "https://www.inaturalist.org/observations/345511316",
+   "yazar": "© Ömer Selim Kaya, some rights reserved (CC BY-SA)",
+   "lisans": "CC BY SA",
+   "boyut": "2048x1356",
+   "aciklama": "Bafra/Samsun, Türkiye"
+  },
+  {
+   "n": 6,
+   "dosya": "oy_kertenkele_6.jpg",
+   "baslik": "iNaturalist gözlem 142900586 (Pseudopus apodus thracius)",
+   "sayfa": "https://www.inaturalist.org/observations/142900586",
+   "yazar": "© Tandoğan ORUZ, some rights reserved (CC BY)",
+   "lisans": "CC BY",
+   "boyut": "2048x1531",
+   "aciklama": "Kaplan, Tire/İzmir, Türkiye"
+  },
+  {
+   "n": 7,
+   "dosya": "oy_kertenkele_7.jpg",
+   "baslik": "iNaturalist gözlem 349490541 (Pseudopus apodus)",
+   "sayfa": "https://www.inaturalist.org/observations/349490541",
+   "yazar": "© Biray Pinar, some rights reserved (CC BY)",
+   "lisans": "CC BY",
+   "boyut": "1536x2048",
+   "aciklama": "Bafra, Samsun, TR"
+  },
+  {
+   "n": 8,
+   "dosya": "oy_kertenkele_8.jpg",
+   "baslik": "iNaturalist gözlem 360266525 (Pseudopus apodus)",
+   "sayfa": "https://www.inaturalist.org/observations/360266525",
+   "yazar": "© Ömer Selim Kaya, some rights reserved (CC BY-SA)",
+   "lisans": "CC BY SA",
+   "boyut": "2048x1356",
+   "aciklama": "Bafra/Samsun, Türkiye"
+  }
+ ]
+}

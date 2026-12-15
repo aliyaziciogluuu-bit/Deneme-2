@@ -1,0 +1,318 @@
+{
+ "not": "15.12.2026 18-ak-leylek grafik kartları. 'cumle' = senaryo öğesi sırası (0 tabanlı, 67 öğe). ust_* kartlarının 'uzerine' alanı footage seçilince doldurulur. Üretim: python3 grafik_kart2.py 18-ak-leylek",
+ "grafikler": [
+  {
+   "ad": "ub_i",
+   "tur": "ust_bolum",
+   "no": "I",
+   "yazi": "MIZRAKLI KONUK",
+   "sure": 6.5,
+   "giris": 0.2,
+   "uzerine": "",
+   "cumle": 6,
+   "kaynak": "senaryo bölüm adı"
+  },
+  {
+   "ad": "ub_ii",
+   "tur": "ust_bolum",
+   "no": "II",
+   "yazi": "HALKALAR",
+   "sure": 6.5,
+   "giris": 0.2,
+   "uzerine": "",
+   "cumle": 15,
+   "kaynak": "senaryo bölüm adı"
+  },
+  {
+   "ad": "ub_iii",
+   "tur": "ust_bolum",
+   "no": "III",
+   "yazi": "BOĞAZ",
+   "sure": 6.5,
+   "giris": 0.2,
+   "uzerine": "",
+   "cumle": 22,
+   "kaynak": "senaryo bölüm adı"
+  },
+  {
+   "ad": "ub_iv",
+   "tur": "ust_bolum",
+   "no": "IV",
+   "yazi": "İLK YOLCULUK",
+   "sure": 6.5,
+   "giris": 0.2,
+   "uzerine": "",
+   "cumle": 33,
+   "kaynak": "senaryo bölüm adı"
+  },
+  {
+   "ad": "ub_v",
+   "tur": "ust_bolum",
+   "no": "V",
+   "yazi": "AFRİKA KIŞLAĞI",
+   "sure": 6.5,
+   "giris": 0.2,
+   "uzerine": "",
+   "cumle": 37,
+   "kaynak": "senaryo bölüm adı"
+  },
+  {
+   "ad": "ub_vi",
+   "tur": "ust_bolum",
+   "no": "VI",
+   "yazi": "GÖÇÜ BIRAKANLAR",
+   "sure": 6.5,
+   "giris": 0.2,
+   "uzerine": "",
+   "cumle": 41,
+   "kaynak": "senaryo bölüm adı"
+  },
+  {
+   "ad": "ub_vii",
+   "tur": "ust_bolum",
+   "no": "VII",
+   "yazi": "ADEM AMCA|VE YAREN",
+   "sure": 6.5,
+   "giris": 0.2,
+   "uzerine": "",
+   "cumle": 48,
+   "kaynak": "senaryo bölüm adı"
+  },
+  {
+   "ad": "ub_epilog",
+   "tur": "ust_bolum",
+   "no": "EPİLOG",
+   "yazi": "MIZRAĞIN|DÖNDÜĞÜ YER",
+   "sure": 6.5,
+   "giris": 0.2,
+   "uzerine": "",
+   "cumle": 62,
+   "kaynak": "senaryo bölüm adı"
+  },
+  {
+   "ad": "gr2_uc_yol",
+   "tur": "yol_ikon",
+   "baslik": "YOLUNU ÜÇ İZDEN SÜRECEĞİZ",
+   "kaynak": "LEYLEK",
+   "kaynak_ikon": "leylek",
+   "hedef": "KIŞLAK",
+   "hedef_ikon": "gunes",
+   "yollar": [
+    [
+     "MIZRAK",
+     "mizrak"
+    ],
+    [
+     "BOĞAZ",
+     "bogaz"
+    ],
+    [
+     "UYDU",
+     "uydu"
+    ]
+   ],
+   "cumle": 4,
+   "kaynak_notu": "senaryo öğe 4: 'yolunu üç izden süreceğiz: mızrak, Boğaz ve uydu'"
+  },
+  {
+   "ad": "gr2_eski_yeni",
+   "tur": "karsilastir",
+   "baslik": "KUŞLAR KIŞIN NEREYE GİDİYOR?",
+   "sol": "GÖL DİBİNDE|KIŞ UYKUSU",
+   "sag": "BOYNUNDA|AFRİKA MIZRAĞI",
+   "sol_etiket": "ESKİ İNANÇ",
+   "sag_etiket": "İLK SOMUT KANIT",
+   "kaynak": "Kaynak: Audubon dergisi (2023)",
+   "cumle": 13
+  },
+  {
+   "ad": "gr2_portekiz_16_58",
+   "tur": "ikili",
+   "baslik": "GÜNEY PORTEKİZ'DEKİ 75 LEYLEK",
+   "sol_etiket": "AFRİKA'YA GÖÇ ETTİ",
+   "sol": "16|LEYLEK",
+   "sol_ikon": "leylek",
+   "sag_etiket": "GÜNEYBATI AVRUPA'DA",
+   "sag": "58|LEYLEK",
+   "sag_ikon": "leylek",
+   "kaynak": "Kaynak: Soriano-Redondo ve ark. 2023",
+   "cumle": 42
+  },
+  {
+   "ad": "ur_75cm",
+   "tur": "ust_rakam",
+   "buyuk": "75",
+   "birim": "CM",
+   "alt": "MIZRAĞIN UZUNLUĞU",
+   "alt2": "Yaklaşık değer",
+   "uzerine": "",
+   "sure": 6.5,
+   "sayac": true,
+   "cumle": 2,
+   "kaynak": "AU/PF: Audubon 30 inç, Vikipedi 75 cm"
+  },
+  {
+   "ad": "ur_25",
+   "tur": "ust_rakam",
+   "buyuk": "25",
+   "birim": "LEYLEK",
+   "alt": "OKLU YA DA MIZRAKLI",
+   "alt2": "Almanya'da belgelenen, yaklaşık",
+   "uzerine": "",
+   "sure": 6.5,
+   "sayac": true,
+   "cumle": 13,
+   "kaynak": "PF: Pfeilstorch (Vikipedi), 2003 itibarıyla ~25; AU: 'two dozen'"
+  },
+  {
+   "ad": "ur_100bin",
+   "tur": "ust_rakam",
+   "buyuk": "100.000",
+   "birim": "LEYLEK",
+   "alt": "İKİNCİ DÜNYA SAVAŞI'NA KADAR HALKALANAN",
+   "alt2": "Yaklaşık sayı",
+   "uzerine": "",
+   "sure": 6.5,
+   "sayac": true,
+   "cumle": 16,
+   "kaynak": "WS: White stork (Vikipedi): about 100,000 ringed 1906-WWII"
+  },
+  {
+   "ad": "ur_23kat",
+   "tur": "ust_rakam",
+   "buyuk": "23",
+   "birim": "KAT FAZLA YAĞ",
+   "alt": "KANAT ÇIRPARAK UÇARKEN",
+   "alt2": "Süzülmeye göre, hesaplanan değer",
+   "uzerine": "",
+   "sure": 6.5,
+   "sayac": true,
+   "cumle": 25,
+   "kaynak": "WS + BO: 23 times"
+  },
+  {
+   "ad": "ur_530bin",
+   "tur": "ust_rakam",
+   "buyuk": "530.000",
+   "birim": "LEYLEK",
+   "alt": "DOĞU YOLUNDAN YILDA",
+   "alt2": "Yaklaşık sayı",
+   "uzerine": "",
+   "sure": 6.5,
+   "sayac": true,
+   "cumle": 29,
+   "kaynak": "WS: 530,000 annually, eastern route"
+  },
+  {
+   "ad": "ur_200km",
+   "tur": "ust_rakam",
+   "buyuk": "200",
+   "birim": "KM",
+   "alt": "SÜRÜLERİN UZANABİLDİĞİ MESAFE",
+   "alt2": "Leylek, yırtıcı kuş ve pelikan sürüleri",
+   "uzerine": "",
+   "sure": 6.5,
+   "sayac": true,
+   "cumle": 30,
+   "kaynak": "WS: flocks can stretch for 200 km"
+  },
+  {
+   "ad": "ur_339bin",
+   "tur": "ust_rakam",
+   "buyuk": "339.000",
+   "birim": "LEYLEK",
+   "alt": "BÜYÜK ÇAMLICA, 1972",
+   "alt2": "Kayıtlara göre en çok sayılan",
+   "uzerine": "",
+   "sure": 6.5,
+   "sayac": true,
+   "cumle": 31,
+   "kaynak": "BO Tablo 2 + metin: 339.000 max. 1972"
+  },
+  {
+   "ad": "ur_5_12",
+   "tur": "ust_rakam",
+   "buyuk": "5",
+   "birim": "/ 12 GENÇ",
+   "alt": "SAHRA'NIN GÜNEYİNDE KIŞLAYAN, AVDA ÖLEN",
+   "alt2": "Çok küçük örneklem; Almanya ve Avusturya",
+   "uzerine": "",
+   "sure": 6.5,
+   "sayac": false,
+   "cumle": 38,
+   "kaynak": "K5: Cheng ve ark. 2019: 5 of 12 (41,67%) ölüm avcılık"
+  },
+  {
+   "ad": "ur_75_leylek",
+   "tur": "ust_rakam",
+   "buyuk": "75",
+   "birim": "LEYLEK",
+   "alt": "GÜNEY PORTEKİZ'DE VERİCİ TAKILAN",
+   "alt2": "Yetişkin leylekler",
+   "uzerine": "",
+   "sure": 6.5,
+   "sayac": true,
+   "cumle": 41,
+   "kaynak": "K6: Soriano-Redondo ve ark. 2023: 75 adults"
+  },
+  {
+   "ad": "ur_3kat",
+   "tur": "ust_rakam",
+   "buyuk": "3",
+   "birim": "KATINDAN FAZLA",
+   "alt": "PORTEKİZ'DE ÜREYEN LEYLEK SAYISI",
+   "alt2": "23 yılda",
+   "uzerine": "",
+   "sure": 6.5,
+   "sayac": false,
+   "cumle": 45,
+   "kaynak": "K6: ~3300 (1994) -> 11.700 (2017)"
+  },
+  {
+   "ad": "ur_5_yavru",
+   "tur": "ust_rakam",
+   "buyuk": "5",
+   "birim": "YAVRU",
+   "alt": "YAREN'İN YUMURTADAN ÇIKAN YAVRULARI",
+   "alt2": "Haziran 2021",
+   "uzerine": "",
+   "sure": 6.5,
+   "sayac": true,
+   "cumle": 59,
+   "kaynak": "YA: Vikipedi (Tr): 2021'de beş yavru"
+  },
+  {
+   "ad": "uy_1822",
+   "tur": "ust_yer",
+   "yer": "MECKLENBURG",
+   "alt": "ALMANYA · 1822",
+   "sure": 8.0,
+   "giris": 0.3,
+   "uzerine": "",
+   "cumle": 2,
+   "kaynak": "AU: 'spring of 1822... Mecklenburg, Germany' (anlatım mevsim söylemiyor; bantta yalnız yıl). Klütz adı senaryoda yok, bantta kullanılmadı"
+  },
+  {
+   "ad": "uy_2010",
+   "tur": "ust_yer",
+   "yer": "ESKİKARAAĞAÇ",
+   "alt": "BURSA · MART 2010",
+   "sure": 8.0,
+   "giris": 0.3,
+   "uzerine": "",
+   "cumle": 51,
+   "kaynak": "YA: Mart 2010'da bir sabah sandala konan leylek"
+  },
+  {
+   "ad": "uy_2026",
+   "tur": "ust_yer",
+   "yer": "ESKİKARAAĞAÇ",
+   "alt": "BURSA · 24 ŞUBAT 2026",
+   "sure": 8.0,
+   "giris": 0.3,
+   "uzerine": "",
+   "cumle": 54,
+   "kaynak": "NT: AA/NTV 27.02.2026, Adem Amca 'bu yıl 24'ünde geldi'"
+  }
+ ]
+}

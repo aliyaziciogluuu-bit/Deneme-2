@@ -1,0 +1,86 @@
+{
+ "sorgu": "iNaturalist: Falco peregrinus (Türkiye)",
+ "video": false,
+ "adaylar": [
+  {
+   "n": 1,
+   "dosya": "oy_alaca_1.jpg",
+   "baslik": "iNaturalist gözlem 252860062 (Falco peregrinus brookei)",
+   "sayfa": "https://www.inaturalist.org/observations/252860062",
+   "yazar": "© patrickc, some rights reserved (CC BY)",
+   "lisans": "CC BY",
+   "boyut": "2048x1463",
+   "aciklama": "Antalya, Türkiye"
+  },
+  {
+   "n": 2,
+   "dosya": "oy_alaca_2.jpg",
+   "baslik": "iNaturalist gözlem 252905249 (Falco peregrinus)",
+   "sayfa": "https://www.inaturalist.org/observations/252905249",
+   "yazar": "© patrickc, some rights reserved (CC BY)",
+   "lisans": "CC BY",
+   "boyut": "2048x1463",
+   "aciklama": "Köyceğiz/Muğla, Türkiye"
+  },
+  {
+   "n": 3,
+   "dosya": "oy_alaca_3.jpg",
+   "baslik": "iNaturalist gözlem 57624537 (Falco peregrinus)",
+   "sayfa": "https://www.inaturalist.org/observations/57624537",
+   "yazar": "© Christoph Moning, some rights reserved (CC BY)",
+   "lisans": "CC BY",
+   "boyut": "2048x1366",
+   "aciklama": "Çamardı/Niğde, Türkei"
+  },
+  {
+   "n": 4,
+   "dosya": "oy_alaca_4.jpg",
+   "baslik": "iNaturalist gözlem 206297027 (Falco peregrinus)",
+   "sayfa": "https://www.inaturalist.org/observations/206297027",
+   "yazar": "© Шальнов Кирилл, some rights reserved (CC BY)",
+   "lisans": "CC BY",
+   "boyut": "2048x1365",
+   "aciklama": "Фетхие/Мугла, Турция"
+  },
+  {
+   "n": 5,
+   "dosya": "oy_alaca_5.jpg",
+   "baslik": "iNaturalist gözlem 24559505 (Falco peregrinus)",
+   "sayfa": "https://www.inaturalist.org/observations/24559505",
+   "yazar": "© Juan Carlos Caicedo Hernández, some rights reserved (CC BY)",
+   "lisans": "CC BY",
+   "boyut": "1633x1113",
+   "aciklama": "Hamzalısüleymaniye Mahallesi, Akropol Cd. No:6, 35700 Bergama Osb/Bergama/İzmir, Turkey"
+  },
+  {
+   "n": 6,
+   "dosya": "oy_alaca_6.jpg",
+   "baslik": "iNaturalist gözlem 350000636 (Falco peregrinus)",
+   "sayfa": "https://www.inaturalist.org/observations/350000636",
+   "yazar": "© Шальнов Кирилл, some rights reserved (CC BY)",
+   "lisans": "CC BY",
+   "boyut": "1923x1923",
+   "aciklama": "Cirali Sk., Kemer, Antalya, TR"
+  },
+  {
+   "n": 7,
+   "dosya": "oy_alaca_7.jpg",
+   "baslik": "iNaturalist gözlem 158642670 (Falco peregrinus)",
+   "sayfa": "https://www.inaturalist.org/observations/158642670",
+   "yazar": "© Шальнов Кирилл, some rights reserved (CC BY)",
+   "lisans": "CC BY",
+   "boyut": "1598x1066",
+   "aciklama": "Antalya, TR"
+  },
+  {
+   "n": 8,
+   "dosya": "oy_alaca_8.jpg",
+   "baslik": "iNaturalist gözlem 57627135 (Falco peregrinus)",
+   "sayfa": "https://www.inaturalist.org/observations/57627135",
+   "yazar": "© Christoph Moning, some rights reserved (CC BY)",
+   "lisans": "CC BY",
+   "boyut": "1762x1177",
+   "aciklama": "Silifke/Mersin, Türkei"
+  }
+ ]
+}

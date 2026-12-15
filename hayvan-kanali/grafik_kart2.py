@@ -137,7 +137,57 @@ def ikon_ay(d, cx, cy, r, renk=SOLUK):
     d.ellipse([P(cx - r + 0.45 * r, cy - r - 0.15 * r), P(cx + r + 0.45 * r, cy + r - 0.15 * r)], fill=(10, 16, 26))
 
 
-IKON = {"ayi": ikon_ayi, "koy": ikon_koy, "kovan": ikon_kovan, "agac": ikon_agac, "dag": ikon_dag, "ay": ikon_ay}
+def ikon_leylek(d, cx, cy, r, renk=BEYAZ):
+    """Ak leylek yan görünüş: beyaz gövde, siyah kanat ucu, uzun kırmızı gaga, uzun kırmızı bacak (18-ak-leylek)."""
+    kir, sy = (214, 56, 48), (24, 28, 38)
+    d.line([P(cx - 0.05 * r, cy + 0.45 * r), P(cx - 0.12 * r, cy + 1.05 * r)], fill=kir, width=5 * S)  # bacak
+    d.line([P(cx + 0.12 * r, cy + 0.45 * r), P(cx + 0.2 * r, cy + 1.05 * r)], fill=kir, width=5 * S)
+    d.ellipse([P(cx - 0.75 * r, cy - 0.1 * r), P(cx + 0.45 * r, cy + 0.55 * r)], fill=renk)  # gövde
+    d.polygon([P(cx - 0.7 * r, cy + 0.05 * r), P(cx - 0.2 * r, cy + 0.35 * r), P(cx - 1.0 * r, cy + 0.45 * r)], fill=renk)  # kuyruk
+    d.polygon([P(cx - 0.55 * r, cy + 0.15 * r), P(cx + 0.2 * r, cy + 0.15 * r), P(cx - 0.1 * r, cy + 0.5 * r)], fill=sy)  # kanat ucu
+    d.line([P(cx + 0.3 * r, cy + 0.05 * r), P(cx + 0.55 * r, cy - 0.6 * r)], fill=renk, width=int(0.2 * r * S))  # boyun
+    d.ellipse([P(cx + 0.45 * r, cy - 0.78 * r), P(cx + 0.72 * r, cy - 0.52 * r)], fill=renk)  # baş
+    d.polygon([P(cx + 0.68 * r, cy - 0.7 * r), P(cx + 1.35 * r, cy - 0.58 * r), P(cx + 0.68 * r, cy - 0.58 * r)], fill=kir)  # gaga
+
+
+def ikon_gunes(d, cx, cy, r, renk=ALTIN):
+    d.ellipse([P(cx - 0.45 * r, cy - 0.45 * r), P(cx + 0.45 * r, cy + 0.45 * r)], fill=renk)
+    for k in range(12):
+        a = math.radians(30 * k)
+        d.line([P(cx + 0.65 * r * math.cos(a), cy + 0.65 * r * math.sin(a)), P(cx + 0.95 * r * math.cos(a), cy + 0.95 * r * math.sin(a))], fill=renk, width=7 * S)
+
+
+def ikon_mizrak(d, cx, cy, r, renk=ALTIN):
+    """Çapraz mızrak: ince sap + yaprak biçimli uç + bağ."""
+    a = math.radians(-40)
+    ux, uy = math.cos(a), math.sin(a)
+    px, py = -uy, ux
+    t0 = (cx - 1.0 * r * ux, cy - 1.0 * r * uy)
+    t1 = (cx + 0.55 * r * ux, cy + 0.55 * r * uy)
+    d.line([P(*t0), P(*t1)], fill=renk, width=int(0.1 * r * S))
+    tip = (cx + 1.05 * r * ux, cy + 1.05 * r * uy)
+    b = (cx + 0.5 * r * ux, cy + 0.5 * r * uy)
+    d.polygon([P(*b), P(b[0] + 0.2 * r * px, b[1] + 0.2 * r * py), P(*tip), P(b[0] - 0.2 * r * px, b[1] - 0.2 * r * py)], fill=BEYAZ)
+
+
+def ikon_bogaz(d, cx, cy, r, renk=ALTIN):
+    """İki kara parçası, arasında dar su geçidi (boğaz)."""
+    d.polygon([P(cx - 1.0 * r, cy - 0.8 * r), P(cx + 1.0 * r, cy - 0.8 * r), P(cx + 1.0 * r, cy - 0.28 * r), P(cx + 0.15 * r, cy - 0.18 * r), P(cx - 0.4 * r, cy - 0.28 * r), P(cx - 1.0 * r, cy - 0.2 * r)], fill=renk)
+    d.polygon([P(cx - 1.0 * r, cy + 0.8 * r), P(cx + 1.0 * r, cy + 0.8 * r), P(cx + 1.0 * r, cy + 0.22 * r), P(cx + 0.2 * r, cy + 0.12 * r), P(cx - 0.45 * r, cy + 0.26 * r), P(cx - 1.0 * r, cy + 0.2 * r)], fill=renk)
+    for k in (-0.6, 0.0, 0.6):  # su çizgileri
+        d.line([P(cx + k * r - 0.15 * r, cy), P(cx + k * r + 0.15 * r, cy)], fill=(120, 150, 200), width=4 * S)
+
+
+def ikon_uydu(d, cx, cy, r, renk=ALTIN):
+    """Uydu: gövde + iki güneş paneli + sinyal yayları."""
+    for sx in (-1, 1):
+        d.rectangle([P(cx + sx * 0.28 * r - (0.0 if sx > 0 else 0.7 * r), cy - 0.2 * r), P(cx + sx * 0.28 * r + (0.7 * r if sx > 0 else 0.0), cy + 0.2 * r)], fill=renk)
+    d.rounded_rectangle([P(cx - 0.28 * r, cy - 0.28 * r), P(cx + 0.28 * r, cy + 0.28 * r)], radius=6 * S, fill=BEYAZ)
+    for k, rr in enumerate((0.45, 0.7)):
+        d.arc([P(cx - rr * r, cy + 0.2 * r - rr * r), P(cx + rr * r, cy + 0.2 * r + rr * r)], 60, 120, fill=renk, width=5 * S)
+
+
+IKON = {"ayi": ikon_ayi, "koy": ikon_koy, "kovan": ikon_kovan, "agac": ikon_agac, "dag": ikon_dag, "ay": ikon_ay, "leylek": ikon_leylek, "gunes": ikon_gunes, "mizrak": ikon_mizrak, "bogaz": ikon_bogaz, "uydu": ikon_uydu}
 
 
 def egri(d, a, b, c, renk, kalin, adim=60):
@@ -167,7 +217,7 @@ def yol_ikon(a):
     d.line([P(W / 2 - 90, 172), P(W / 2 + 90, 172)], fill=ALTIN, width=5 * S)
     sol, sag = (330, YM), (2230, YM)
     # kaynak ve hedef rozetleri
-    for (x, y), ik, yazi in ((sol, a.get("kaynak_ikon", "ayi"), a.get("kaynak", "")), (sag, "koy", a.get("hedef", "KÖY"))):
+    for (x, y), ik, yazi in ((sol, a.get("kaynak_ikon", "ayi"), a.get("kaynak", "")), (sag, a.get("hedef_ikon", "koy"), a.get("hedef", "KÖY"))):
         d.ellipse([P(x - 150, y - 150), P(x + 150, y + 150)], fill=(16, 26, 42), outline=(70, 84, 110), width=4 * S)
         IKON[ik](d, x, y + 8, 88)
         if yazi:
@@ -431,7 +481,7 @@ def ust_yer(a):
     d.line([P(x, y), P(x + 90, y)], fill=ALTIN + (255,), width=5 * S)
     d.text(P(x, y + 26), a["yer"], font=fa(64), fill=BEYAZ + (255,), anchor="lt")
     if a.get("alt"):
-        d.text(P(x + 2, y + 112), a["alt"], font=fa(42), fill=ALTIN + (255,), anchor="lt")
+        d.text(P(x + 2, y + 128), a["alt"], font=fa(42), fill=ALTIN + (255,), anchor="lt")
     return im.resize((w, h), Image.LANCZOS)
 
 

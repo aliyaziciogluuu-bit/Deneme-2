@@ -1,0 +1,383 @@
+{
+ "not": "15.12.2026 18-ak-leylek harita kartları (yalnız senaryoda geçen yerler). 'cumle' = senaryo öğesi (0 tabanlı); 'kaynak' bilgi notu. Üretim: python3 harita_kart.py 18-ak-leylek",
+ "haritalar": [
+  {
+   "ad": "harita_mecklenburg",
+   "cumle": 6,
+   "kaynak": "AU: Audubon (2023), PF: Pfeilstorch (Vikipedi, İng.). Nokta Klütz köyü (Vikipedi 53,97 K 11,17 D); etiket senaryodaki 'Mecklenburg'",
+   "nokta": [
+    53.97,
+    11.17
+   ],
+   "yer": "MECKLENBURG",
+   "alt": "ALMANYA · 1822",
+   "vurgu_ulke": [
+    "Germany"
+   ],
+   "bas": [
+    -8,
+    38,
+    32,
+    62
+   ],
+   "son": [
+    5,
+    50,
+    17,
+    56.5
+   ],
+   "etiketler": [
+    [
+     51.0,
+     9.2,
+     "ALMANYA"
+    ]
+   ]
+  },
+  {
+   "ad": "harita_sudan",
+   "cumle": 9,
+   "kaynak": "AU: Flörke'ye göre mızrak 'Yukarı Nil bölgesi / bugünkü Sudan'dan. Nokta yaklaşık (Nil, Hartum çevresi)",
+   "nokta": [
+    15.6,
+    32.5
+   ],
+   "yer": "SUDAN",
+   "alt": "YUKARI NİL BÖLGESİ",
+   "vurgu_ulke": [
+    "Sudan"
+   ],
+   "bas": [
+    -12,
+    -5,
+    48,
+    62
+   ],
+   "son": [
+    18,
+    5,
+    46,
+    31
+   ],
+   "etiketler": [
+    [
+     27,
+     30,
+     "MISIR"
+    ],
+    [
+     5.5,
+     31,
+     "GÜNEY SUDAN"
+    ]
+   ]
+  },
+  {
+   "ad": "harita_iki_yol",
+   "cumle": 17,
+   "kaynak": "WS: White stork (Vikipedi, İng.): doğu yolu Boğaz'dan, batı yolu Cebelitarık'tan",
+   "nokta": [
+    41.05,
+    29.05
+   ],
+   "yer": "İSTANBUL BOĞAZI",
+   "alt": "DOĞU YOLU",
+   "ek_noktalar": [
+    [
+     35.97,
+     -5.6,
+     "CEBELİTARIK BOĞAZI",
+     "BATI YOLU",
+     "sag"
+    ]
+   ],
+   "vurgu_ulke": [
+    "Turkey"
+   ],
+   "bas": [
+    -20,
+    25,
+    50,
+    62
+   ],
+   "son": [
+    -12,
+    29,
+    40,
+    50
+   ],
+   "etiketler": [
+    [
+     47.5,
+     12,
+     "ORTA AVRUPA"
+    ],
+    [
+     31,
+     10,
+     "AKDENİZ"
+    ]
+   ]
+  },
+  {
+   "ad": "harita_bogaz",
+   "cumle": 29,
+   "kaynak": "BO: Arslangündoğdu (2011): en kısa deniz geçişleri Boğaz ve Çanakkale",
+   "nokta": [
+    41.05,
+    29.05
+   ],
+   "yer": "İSTANBUL BOĞAZI",
+   "alt": "KUZEY GEÇİŞ",
+   "ek_noktalar": [
+    [
+     40.2,
+     26.4,
+     "ÇANAKKALE BOĞAZI",
+     "GÜNEY GEÇİŞ",
+     "sol"
+    ]
+   ],
+   "vurgu_ulke": [
+    "Turkey"
+   ],
+   "bas": [
+    22,
+    34,
+    40,
+    44
+   ],
+   "son": [
+    23.5,
+    38.2,
+    33,
+    43
+   ],
+   "etiketler": [
+    [
+     42.6,
+     31.8,
+     "KARADENİZ"
+    ],
+    [
+     38.9,
+     25.0,
+     "EGE DENİZİ"
+    ]
+   ]
+  },
+  {
+   "ad": "harita_camlica",
+   "cumle": 31,
+   "kaynak": "BO: Büyük Çamlıca Tepesi, Üsküdar (Boğaz'ın Asya yakası); koordinat Vikipedi",
+   "nokta": [
+    41.028,
+    29.069
+   ],
+   "yer": "BÜYÜK ÇAMLICA TEPESİ",
+   "alt": "İSTANBUL · SAYIM NOKTASI",
+   "vurgu_ulke": [
+    "Turkey"
+   ],
+   "bas": [
+    22,
+    34,
+    40,
+    44
+   ],
+   "son": [
+    26.5,
+    39.6,
+    32,
+    42.4
+   ],
+   "etiketler": [
+    [
+     42.2,
+     31.0,
+     "KARADENİZ"
+    ]
+   ]
+  },
+  {
+   "ad": "harita_madeira",
+   "cumle": 26,
+   "kaynak": "WS: Danimarka'da halkalanan genç leylek İngiltere'de görüldü, 3 gün sonra Madeira; ada Afrika'dan 500 km",
+   "nokta": [
+    32.75,
+    -16.95
+   ],
+   "yer": "MADEİRA ADASI",
+   "alt": "AFRİKA'DAN 500 KM UZAKTA",
+   "ek_noktalar": [
+    [
+     56.0,
+     9.5,
+     "DANİMARKA",
+     "YUVADA HALKALANDI",
+     "sol"
+    ],
+    [
+     52.5,
+     -1.5,
+     "İNGİLTERE",
+     "ORTAYA ÇIKTI",
+     "sag"
+    ]
+   ],
+   "vurgu_ulke": [
+    "Denmark",
+    "United Kingdom"
+   ],
+   "bas": [
+    -30,
+    20,
+    40,
+    64
+   ],
+   "son": [
+    -24,
+    29,
+    16,
+    59
+   ],
+   "etiketler": []
+  },
+  {
+   "ad": "harita_kislak",
+   "cumle": 37,
+   "kaynak": "WS: Kenya ve Uganda'dan Güney Afrika Cape'e savanlar (senaryo: Kenya'dan Güney Afrika'ya). Nokta yaklaşık (Nairobi çevresi)",
+   "nokta": [
+    -1.3,
+    36.8
+   ],
+   "yer": "KENYA",
+   "alt": "KIŞLAK SAVANLARI",
+   "ek_noktalar": [
+    [
+     -29.0,
+     25.0,
+     "GÜNEY AFRİKA",
+     "KIŞLAK SAVANLARI",
+     "sol"
+    ]
+   ],
+   "vurgu_ulke": [
+    "Kenya",
+    "South Africa"
+   ],
+   "bas": [
+    -25,
+    -45,
+    60,
+    62
+   ],
+   "son": [
+    8,
+    -37,
+    52,
+    8
+   ],
+   "etiketler": []
+  },
+  {
+   "ad": "harita_portekiz",
+   "cumle": 41,
+   "kaynak": "K6: Soriano-Redondo ve ark. (2023), güney Portekiz, 75 yetişkin. Nokta yaklaşık (Alentejo/Beja çevresi)",
+   "nokta": [
+    38.0,
+    -8.0
+   ],
+   "yer": "GÜNEY PORTEKİZ",
+   "alt": "VERİCİ TAKILAN LEYLEKLER",
+   "vurgu_ulke": [
+    "Portugal"
+   ],
+   "bas": [
+    -24,
+    28,
+    12,
+    52
+   ],
+   "son": [
+    -12.5,
+    35.5,
+    -1.5,
+    43.5
+   ],
+   "etiketler": [
+    [
+     40.2,
+     -4.0,
+     "İSPANYA"
+    ]
+   ]
+  },
+  {
+   "ad": "harita_eskikaragac",
+   "cumle": 48,
+   "kaynak": "YA: Yaren (leylek), Vikipedi (Tr): Bursa, Uluabat Gölü kıyısı. Nokta yaklaşık (köy koordinatı kaynakta yok)",
+   "nokta": [
+    40.19,
+    28.55
+   ],
+   "yer": "ESKİKARAAĞAÇ",
+   "alt": "BURSA · TÜRKİYE",
+   "vurgu_ulke": [
+    "Turkey"
+   ],
+   "bas": [
+    22,
+    34,
+    40,
+    44
+   ],
+   "son": [
+    26.0,
+    38.6,
+    32.0,
+    42.0
+   ],
+   "etiketler": [
+    [
+     41.6,
+     30.5,
+     "KARADENİZ"
+    ]
+   ]
+  },
+  {
+   "ad": "harita_rostock",
+   "cumle": 62,
+   "kaynak": "AU/PF: mızraklı leylek Rostock Üniversitesi zooloji koleksiyonunda",
+   "nokta": [
+    54.09,
+    12.1
+   ],
+   "yer": "ROSTOCK",
+   "alt": "ÜNİVERSİTE ZOOLOJİ KOLEKSİYONU",
+   "vurgu_ulke": [
+    "Germany"
+   ],
+   "bas": [
+    -8,
+    38,
+    32,
+    62
+   ],
+   "son": [
+    5,
+    50,
+    18,
+    56.5
+   ],
+   "etiketler": [
+    [
+     51.0,
+     9.2,
+     "ALMANYA"
+    ]
+   ]
+  }
+ ]
+}
