@@ -1025,7 +1025,7 @@
      "pay": 1.0
     }
    ],
-   "etiket": "Porsuk azaltılan çim alanlar: kirpi sayımı 2 katından fazla"
+   "etiket": "Bir denemede: kirpi sayımı 2 katından fazla"
   },
   {
    "n": 1,
@@ -2217,7 +2217,7 @@
      "pay": 1.0
     }
    ],
-   "etiket": "Vücut ısısı: 30–35 °C"
+   "etiket": "Normal vücut ısısı: yaklaşık 30–35 °C"
   },
   {
    "n": 1,

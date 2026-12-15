@@ -762,7 +762,7 @@
           ]
         },
         {
-          "yazi": "İrlanda'da kirpiler, kış uykusu boyunca kilolarının yaklaşık yüzde on yedisini kaybetmiş.",
+          "yazi": "Güney İrlanda'da kirpiler, kış uykusu boyunca kilolarının yaklaşık yüzde on yedisini kaybetmiş.",
           "kaynak": [
             4
           ]
@@ -791,7 +791,7 @@
           ]
         },
         {
-          "yazi": "Ölümler sık sık kış uykusunda, yağ yetersiz kalınca geliyor.",
+          "yazi": "Ölümlerin önemli bir kısmı, yağ yetersiz kalınca kış uykusunda olabiliyor.",
           "kaynak": [
             4
           ]
@@ -894,6 +894,7 @@
     "16.12.2026 01:00: bilgi kontrol (dar tur) ONAY + düzeltmeler: 5 ekran etiketine çekince (tahmini alt sınır, porsuk azaltılan çim alanlar, 213'ten başlayanlar, 755'e kadar, yaklaşık 2–5 °C); açıklama Not'unda porsuk cümlesi ve deney/aralık çekincesi.",
     "16.12.2026: metin editörü tur 1 RET düzeltmeleri: 41 dürüstlük notu yerine gerilim cümlesi (not açıklamada), 45 ve 96 soru, 122 ve 127 akıcılık, bölüm adları VII Kış Geliyor / VIII Tartı, açıklama ilk satırı kural cümlesiyle.",
     "16.12.2026: kalite kontrol tur 1: 51 'Kirpiyi de benzer biçimde yediği' videoda 'Kirpiği' duyuldu; anlam aynı kalacak biçimde 'Kirpide de aynı yöntemi kullandığı bildirilmiş.' yapıldı.",
-    "16.12.2026 01:55: 51 'aynı yöntemi' → 'benzer bir yöntem' (kaynak 'benzer biçimde' diyor; abartı olmasın)."
+    "16.12.2026 01:55: 51 'aynı yöntemi' → 'benzer bir yöntem' (kaynak 'benzer biçimde' diyor; abartı olmasın).",
+    "16.12.2026 01:58: bilgi kontrol son dar tur: 122 'Güney İrlanda' (tek çalışma kapsamı), 127 'Ölümlerin önemli bir kısmı ... olabiliyor' (anlam kayması giderildi); etiketler 'Normal vücut ısısı: yaklaşık', 'Bir denemede: kirpi sayımı 2 katından fazla'."
   ]
 }

@@ -644,6 +644,23 @@
      },
      "toplam": 77.4,
      "sonuc": "DÜZELTME"
+    },
+    {
+     "tur": 3,
+     "tarih": "2026-12-15",
+     "puan": {
+      "dogruluk": 8.0,
+      "guvenlik": 9.0,
+      "kanca": 8.0,
+      "anlatim": 8.0,
+      "baslik": 8.0,
+      "shorts": null,
+      "ses": 8.0,
+      "gorsel": 7.0,
+      "teknik": 9.0
+     },
+     "toplam": 80.5,
+     "sonuc": "TESLİM"
     }
    ]
   }

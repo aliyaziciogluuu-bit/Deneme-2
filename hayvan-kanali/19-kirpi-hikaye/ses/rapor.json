@@ -859,10 +859,10 @@
   "uygun": true
  },
  "122": {
-  "yazi": "İrlanda'da kirpiler, kış uykusu boyunca kilolarının yaklaşık yüzde on yedisini kaybetmiş.",
-  "duyulan": "İrlanda'da kirpiler kış uykusu boyunca kilolarının yaklaşık yüzde 17'sini kaybetmiş.",
+  "yazi": "Güney İrlanda'da kirpiler, kış uykusu boyunca kilolarının yaklaşık yüzde on yedisini kaybetmiş.",
+  "duyulan": "Güney İrlanda'da kirpiler kış uykusu boyunca kilolarının yaklaşık yüzde 17'sini kaybetmiş.",
   "hata": 0,
-  "sure": 6.42,
+  "sure": 7.48,
   "uygun": true,
   "tek_basina": true
  },
@@ -896,10 +896,10 @@
   "uygun": true
  },
  "127": {
-  "yazi": "Ölümler sık sık kış uykusunda, yağ yetersiz kalınca geliyor.",
-  "duyulan": "Ölümler sık sık kış uykusunda, yağ yetersiz kalınca geliyor.",
+  "yazi": "Ölümlerin önemli bir kısmı, yağ yetersiz kalınca kış uykusunda olabiliyor.",
+  "duyulan": "Ölümlerin önemli bir kısmı, yağ yetersiz kalınca kış uykusunda olabiliyor.",
   "hata": 0,
-  "sure": 5.18,
+  "sure": 5.72,
   "uygun": true,
   "tek_basina": true
  },
