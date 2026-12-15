@@ -635,5 +635,152 @@
   "hata": 0,
   "sure": 2.33,
   "uygun": true
+ },
+ "091": {
+  "yazi": "Çimde salyangoz, toprakta solucan var.",
+  "duyulan": "Çim'de salyangoz, toprakta solucan var.",
+  "hata": 0,
+  "sure": 3.24,
+  "uygun": true
+ },
+ "092": {
+  "yazi": "Ilık geçen bir sonbaharda, salyangoz ve sümüklü böcek aralığın başına kadar bulundu.",
+  "duyulan": "ılık geçen bir sonbaharda salyangoz ve sümüklü böcek aralığın başına kadar bulundu.",
+  "hata": 0,
+  "sure": 5.94,
+  "uygun": true
+ },
+ "093": {
+  "yazi": "Danimarka'da genç kirpilerin çoğu, yakalandığı yerden beş yüz metreden fazla uzaklaşmadı.",
+  "duyulan": "Danimarka'da genç kirpilerin çoğu yakalandığı yerden 500 metreden fazla uzaklaşmadı.",
+  "hata": 0,
+  "sure": 5.48,
+  "uygun": true
+ },
+ "094": {
+  "yazi": "Diken yiyor, yiyor, yiyor.",
+  "duyulan": "Diken yiyor, yiyor, yiyor.",
+  "hata": 0,
+  "sure": 3.26,
+  "uygun": true
+ },
+ "095": {
+  "yazi": "Danimarka'da izlenen gençlerin çoğu sonbaharda kilo aldı.",
+  "duyulan": "Danimarka'da izlenen gençlerin çoğu sonbaharda kilo aldı.",
+  "hata": 0,
+  "sure": 4.08,
+  "uygun": true
+ },
+ "096": {
+  "yazi": "Bahçenin gizli tehlikeleri de var.",
+  "duyulan": "bahçenin gizli tehlikeleri de var.",
+  "hata": 0,
+  "sure": 2.17,
+  "uygun": true
+ },
+ "097": {
+  "yazi": "Danimarka'da genç bir kirpi, beton duvarlı yapay bir derede boğuldu.",
+  "duyulan": "Danimarka'da genç bir kirpi, beton duvarlı yapay bir derede boğuldu.",
+  "hata": 0,
+  "sure": 4.98,
+  "uygun": true
+ },
+ "098": {
+  "yazi": "Bir başkası, bahçe atığı öğütücüsünde can verdi.",
+  "duyulan": "bir başkası bahçe atığı öğütücüsünde can verdi.",
+  "hata": 0,
+  "sure": 3.42,
+  "uygun": true
+ },
+ "099": {
+  "yazi": "Salmonella yüzünden ölen iki genç de vardı.",
+  "duyulan": "Salmonella yüzünden ölen iki genç de vardı.",
+  "hata": 0,
+  "sure": 2.9,
+  "uygun": true
+ },
+ "100": {
+  "yazi": "Diken bunların hiçbirine yakalanmıyor.",
+  "duyulan": "diken bunların hiçbirine yakalanmıyor.",
+  "hata": 0,
+  "sure": 3.49,
+  "uygun": true
+ },
+ "101": {
+  "yazi": "Bahçenin köşesinde bir yaprak ve ot yığını buluyor.",
+  "duyulan": "bahçenin köşesinde bir yaprak ve ot yığını buluyor.",
+  "hata": 0,
+  "sure": 3.46,
+  "uygun": true
+ },
+ "102": {
+  "yazi": "Yuvalar çalı diplerinde, odun yığınlarında ve kulübelerde bulundu.",
+  "duyulan": "yuvalar çalı diplerinde, odun yığınlarında ve kulübelerde bulundu.",
+  "hata": 0,
+  "sure": 4.69,
+  "uygun": true
+ },
+ "103": {
+  "yazi": "Norveç'te izlenen yetişkin kirpiler, yuvalarını sık sık değiştirdi.",
+  "duyulan": "Norveç'te izlenen yetişkin kirpiler yuvalarını sık sık değiştirdi.",
+  "hata": 0,
+  "sure": 4.18,
+  "uygun": true
+ },
+ "104": {
+  "yazi": "Yuva değiştirmek, kirpiler için sıradan bir şey.",
+  "duyulan": "Yuva değiştirmek kirpiler için sıradan bir şey.",
+  "hata": 0,
+  "sure": 2.76,
+  "uygun": true
+ },
+ "105": {
+  "yazi": "Ama Diken'in kilosu hâlâ yetmiyor.",
+  "duyulan": "ama dikenin kilosu hâlâ yetmiyor.",
+  "hata": 0,
+  "sure": 2.88,
+  "uygun": true
+ },
+ "106": {
+  "yazi": "Günler kısalıyor, geceler soğuyor.",
+  "duyulan": "Günler kısalıyor, geceler soğuyor.",
+  "hata": 0,
+  "sure": 3.11,
+  "uygun": true
+ },
+ "107": {
+  "yazi": "Kirpiler genellikle ekimde ya da kasımda kış uykusuna yatıyor.",
+  "duyulan": "Kirpiler genellikle Ekim'de ya da Kasım'da kış uykusuna yatıyor.",
+  "hata": 0,
+  "sure": 3.9,
+  "uygun": true
+ },
+ "108": {
+  "yazi": "Ilık geçen kışlarda, kasım ve aralıkta bile uyanık kalabiliyorlar.",
+  "duyulan": "ılık geçen kışlarda, kasım ve aralıkta bile uyanık kalabiliyorlar.",
+  "hata": 0,
+  "sure": 3.78,
+  "uygun": true
+ },
+ "109": {
+  "yazi": "Danimarka'da izlenen gençlerden ilki kasımın ortasında uykuya girdi.",
+  "duyulan": "Danimarka'da izlenen gençlerden ilk Kasım'ın ortasında uykuya girdi.",
+  "hata": 1,
+  "sure": 4.48,
+  "uygun": true
+ },
+ "110": {
+  "yazi": "Çoğu da kasım ortasıyla ocak başı arasında kış uykusuna başladı.",
+  "duyulan": "çoğu da Kasım ortasıyla Ocakbaşı arasında kış uykusuna başladı.",
+  "hata": 0,
+  "sure": 3.9,
+  "uygun": true
+ },
+ "111": {
+  "yazi": "Kışa kaç gece kaldı?",
+  "duyulan": "kışa kaç gece kaldı?",
+  "hata": 0,
+  "sure": 1.75,
+  "uygun": true
  }
 }
