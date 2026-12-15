@@ -879,12 +879,13 @@
   ],
   "beyan": "Gerçek görüntüler serbest lisanslı arşivlerden alındı. Hikâye, kaynaklı davranışlardan kurulmuş temsilî bir anlatımdır. Grafik kartları kanal yapımıdır. Seslendirme yapay zekâ sesidir.",
   "ses_adi": "Algenib",
-  "uslup": "Turkish nature documentary narrator, deep, warm, slow, suspenseful and confident, natural breathing, native Istanbul Turkish",
+  "uslup": "Turkish nature documentary narrator, like a famous TV documentary voice, deep, warm, slow and confident, natural breathing, native Istanbul Turkish",
   "dogal_akis": true,
   "filigran": "AVLU",
   "abone_dugmesi": [
     12,
     65
   ],
-  "not": "19. video, DRAMATİZE HİKÂYE (buyume_kurallari madde 17). Hikâye çerçevesi (Diken, 'bu gece', gerilim, sen rol cümlesi, iyi son) kurgudur; davranış ve sayı cümleleri kaynak_eslesme.md'de. Sıradaki komşu cümlesi geçici: patron yayın sırasına göre değiştirir (fikirler.json no 14 ev örümceği, 19 Aralık)."
+  "not": "19. video, DRAMATİZE HİKÂYE (buyume_kurallari madde 17). Hikâye çerçevesi (Diken, 'bu gece', gerilim, sen rol cümlesi, iyi son) kurgudur; davranış ve sayı cümleleri kaynak_eslesme.md'de. Sıradaki komşu cümlesi geçici: patron yayın sırasına göre değiştirir (fikirler.json no 14 ev örümceği, 19 Aralık).",
+  "not_degisiklik": []
 }

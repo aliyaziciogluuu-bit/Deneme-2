@@ -139,3 +139,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 12.12.2026 22:36 · 17-boz-ayi · Paleoz birebir gravür kapak görseli P2 · ≈0,15 $
 
 - 13.12.2026 13:13 · 17-boz-ayi ikinci kapak (FAUNABLINK, nano-banana-pro 2K × 2): ≈0,30 $
+- 15.12.2026 21:31 | 19-kirpi-hikaye seslendirme 144 cümle (Gemini TTS, Algenib) ≈1,5 $ (kanal sahibi onayı)
