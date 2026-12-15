@@ -38,3 +38,9 @@ Akış kesimlerinde iki rakip adımı düşmüştü; seslendirme bitince ses_yam
 - 15.12.2026 20:53 vidIQ rakip izleme (FAUNABLINK Kongo + Pelikan) sonrası kanal sahibi "ikisini de uygula": (1) IV. İlk Yolculuk açılışına "Şimdi sen bu yaz doğmuş bir leyleksin…" rol cümlesi (cümle 33, yalnız o cümle yeniden seslendiriliyor; metin_kontrol 0 HATA; bilgi kontrolcüsü son denetimde baksın). (2) video.py'ye `abone_dugmesi` eklendi: cümle 8 (~1:03) ve 35 (~5:29) başında sağ üstte 4 sn sessiz "ABONE OL" düğmesi. Sözlü çağrı yalnız son cümlede.
 - 15.12.2026 20:53 DÜZELTME: ses toplamı 1170 sn değil; cümle sesleri 567,7 sn + aralar ≈ **9,8 dk**. Görüntü ihtiyacı buna göre ~7–8 dk (Pexels 8,5 dk leylek yeterli olabilir).
 - 15.12.2026 20:56 Kanal sahibi: "leylek 10 dakika kalsın dolu dolu kitleyi tutalım" → süre ≈9,8 dk kalıyor; çekimler 2,5–4 sn, yoğun kurgu. Büyük rakip incelemesi (~140 kredi) onaylandı.
+
+## Üretim ve son kontrol – 15.12.2026 23:24
+- 23:13 kapak: kapak_paleoz.py, Pexels px_yakin_f karesi, "BOYNUNDA / MIZRAK".
+- Düzeltmeler: 4 cümle yeniden seslendirildi (18, 37, 60, 64); ses tanıma eşdeğerleri (kışlığa, Leyla'ya, dördünde) eklendi; gr2_uc_yol, harita_kislak, oylama kartlarında altyazı gizlendi (video.py "altyazi_gizle").
+- Son kontrol 15/15 GEÇTİ (video 615,7 sn, -15,3 LUFS).
+- 23:24 Denetim başladı: kalite kontrol, metin editörü, bilgi kontrol (cümle 33, Portekiz 75/74, kart yazıları).
