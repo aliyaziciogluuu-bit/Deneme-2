@@ -132,10 +132,11 @@
  },
  "018": {
   "yazi": "Doğu yolu batı yolundan iki kat uzun. Peki hangisi daha çabuk? Leylekler kışlağa iki yoldan da aynı sürede varıyor.",
-  "duyulan": "Doğu yolu Batı yolundan iki kat uzun. Peki hangisi daha çabuk? Leylekler kışla iki yoldan da aynı sürede varıyor.",
+  "duyulan": "Doğu yolu, Batı yolundan iki kat uzun. Peki hangisi daha çabuk? Leylekler kışlığa iki yoldan da aynı sürede varıyor.",
   "hata": 1,
-  "sure": 9.92,
-  "uygun": true
+  "sure": 10.66,
+  "uygun": false,
+  "tek_basina": true
  },
  "019": {
   "yazi": "Kimse yol göstermiyorsa, leylek yönünü nereden biliyor? Genç leylekler ilk güz yolculuğuna, kalıtımla gelen bir yönde çıkıyor, hatta insan elinde büyütülenler bile güneye yöneldi.",
@@ -266,10 +267,11 @@
  },
  "037": {
   "yazi": "Kışı Kenya'dan Güney Afrika'ya uzanan savanlarda geçiriyorlar. Peki orada onları yalnız güneş mi bekliyor?",
-  "duyulan": "Kışı, Kenya'dan Güney Afrika'ya uzanan sabanlarda geçiriyorlar. Peki orada onları yalnız güneş mi bekliyor?",
-  "hata": 1,
-  "sure": 7.92,
-  "uygun": true
+  "duyulan": "Kışı, Kenya'dan Güney Afrika'ya uzanan savanlarda geçiriyorlar. Peki orada onları yalnız güneş mi bekliyor?",
+  "hata": 0,
+  "sure": 8.7,
+  "uygun": true,
+  "tek_basina": true
  },
  "038": {
   "yazi": "Almanya ve Avusturya'daki vericili gençlerin pek azı Sahra'nın güneyine indi ve orada kışlayan on iki gençten beşi avcılık yüzünden öldü.",
@@ -431,8 +433,9 @@
   "yazi": "Yuva çoğu zaman yıldan yıla kullanılıyor. Peki Anadolu'da leyleğe neden hacı derler?",
   "duyulan": "Yuva çoğu zaman yıldan yıla kullanılıyor. Peki Anadolu'da Leyla'ya neden Hacı derler?",
   "hata": 1,
-  "sure": 6.0,
-  "uygun": true
+  "sure": 6.88,
+  "uygun": false,
+  "tek_basina": true
  },
  "061": {
   "yazi": "Anadolu'da leyleğe \"hacı leylek\" ve \"hacı baba\" da deniyor. Göç eden leyleklerin Mekke'den geçtiğine inanılırdı; bu yüzden leyleğe saygıyla bakılırdı.",
@@ -458,10 +461,11 @@
  },
  "064": {
   "yazi": "Senin oralarda leyleğe ne derler? Köyünün adını da yorumlara yaz.",
-  "duyulan": "Senin oralarda Leyla'ya ne derler? Köyünün adını da yorumlara yaz.",
-  "hata": 1,
-  "sure": 4.52,
-  "uygun": true
+  "duyulan": "Senin oralarda Leyle'ye ne derler? Köyünün adını da yorumlara yaz.",
+  "hata": 0,
+  "sure": 4.94,
+  "uygun": true,
+  "tek_basina": true
  },
  "065": {
   "yazi": "Sıradaki komşu: bahçendeki yılan zehirli mi, uzaktan nasıl anlarsın? Ondan sonrakini sen seç: alaca doğan mı, ebabil mi, oluklu kertenkele mi?",

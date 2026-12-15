@@ -793,6 +793,11 @@ class Sahne:
                 kare.paste(kat, ((G - kat.width) // 2, int(Y * self.senaryo.get("altyazi_y", 0.64)) - kat.height // 2), kat)
             return kare
         a = next((a for a in self.alt if a["bas"] <= t < a["bit"]), None)
+        gizle = self.senaryo.get("altyazi_gizle")  # 15.12.2026: kendi yazısı olan kart/haritada altyazı kartın etiketini örtmesin
+        if a and gizle and not DIKEY:
+            c = next((c for c in self.plan if c["bas"] <= t < c["bit"]), None)
+            if c and (c.get("klip") in gizle or c.get("gorsel") in gizle):
+                a = None
         if a:
             if DIKEY:  # Shorts'ta altyazı ortanın biraz altında; alttaki düğme ve açıklama alanına girmez
                 kat = self.katman(("a", a["yazi"]), lambda: yazi_katmani(satirla(a["yazi"], self.f_alt, (G - 80) / 0.62), self.f_alt, kontur=6))
