@@ -143,3 +143,5 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 15.12.2026 22:26 | 18-ak-leylek 4 cümle yeniden seslendirme ≈0,05 $
 - 15.12.2026 22:48 | 19-kirpi-hikaye karma görüntü: 12 nano-banana-pro 2K görsel ≈1,8 $ (kanal sahibi onayı 22:46; klipler ≈4,2 $ denetimden sonra)
 - 15.12.2026 22:52 | 19-kirpi-hikaye: 2 görsel yeniden deneme ≈0,30 $ (ölçek yine hatalı, kullanılmayacak); 10 Kling klip ≈3,50 $ üretiliyor. Toplam karma ≈5,6 $ (onay ≈6 $).
+
+- 15.12.2026 23:59 vidIQ puanlaması (leylek + kirpi başlıkları, benzer kapaklar, kazanan değişiklikler): 60 vidIQ kredisi (onay 66). Kapak puanı yapılamadı (yükleme adresine ağ izni yok).
