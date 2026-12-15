@@ -33,6 +33,9 @@ def main():
     imza = "BİR AVLU BELGESELİ"
     if "--imza" in a:
         i = a.index("--imza"); imza = a[i + 1]; del a[i:i + 2]
+    bosluk_px = 10
+    if "--bosluk" in a:  # satırlar arası boşluk (px); Ş/Ç çengelleri alt satıra değerse artır
+        i = a.index("--bosluk"); bosluk_px = int(a[i + 1]); del a[i:i + 2]
     kaydir = 0.0
     if "--kaydir" in a:  # görseli sağa kaydır (0–0,2): hayvan yazının üstüne fazla binerse
         i = a.index("--kaydir"); kaydir = float(a[i + 1]); del a[i:i + 2]
@@ -59,7 +62,7 @@ def main():
         satirlar.append((t, renk, f, -bb[1]))  # yükseklik (taban çizgisinden üste)
     fi = ImageFont.truetype(DUZ, 25 * S)
     aralik = 2.2 * S
-    bosluk = 10 * S
+    bosluk = bosluk_px * S
     blok = sum(h for *_, h in satirlar) + bosluk * len(satirlar) + 44 * S
     x = 0.026 * W * S
     y = (H * S - blok) / 2 + 6 * S  # dikeyde ortada

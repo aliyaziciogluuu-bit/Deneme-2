@@ -287,11 +287,12 @@
   "uygun": true
  },
  "041": {
-  "yazi": "Bu sayıların çoğu Avrupa'daki kirpi çalışmalarından.",
-  "duyulan": "Bu sayıların çoğu Avrupa'daki kirpi çalışmalarından.",
+  "yazi": "Tilki bir adım daha yaklaşıyor.",
+  "duyulan": "Tilki bir adım daha yaklaşıyor.",
   "hata": 0,
-  "sure": 3.38,
-  "uygun": true
+  "sure": 2.65,
+  "uygun": true,
+  "tek_basina": true
  },
  "042": {
   "yazi": "Diken'in sırası mı geldi?",
@@ -315,11 +316,12 @@
   "uygun": true
  },
  "045": {
-  "yazi": "Dikenlerin durduramadığı bir komşu daha var.",
-  "duyulan": "dikenlerin durduramadığı bir komşu daha var.",
+  "yazi": "Dikenlerin bile durduramadığı bir komşu var mı?",
+  "duyulan": "dikenlerin bile durduramadığı bir komşu var mı?",
   "hata": 0,
-  "sure": 2.7,
-  "uygun": true
+  "sure": 3.08,
+  "uygun": true,
+  "tek_basina": true
  },
  "046": {
   "yazi": "Karşında bir porsuk.",
@@ -358,11 +360,12 @@
   "uygun": true
  },
  "051": {
-  "yazi": "Kirpiyi de benzer biçimde yediği bildirilmiş.",
-  "duyulan": "Kirpiği de benzer biçimde yediği bildirilmiş.",
+  "yazi": "Kirpide de aynı yöntemi kullandığı bildirilmiş.",
+  "duyulan": "Kirpide de aynı yöntemi kullandığı bildirilmiş.",
   "hata": 0,
-  "sure": 2.5,
-  "uygun": true
+  "sure": 3.58,
+  "uygun": true,
+  "tek_basina": true
  },
  "052": {
   "yazi": "İngiltere'de porsuğun çok olduğu yerlerde kirpi az bulunuyor.",
@@ -673,11 +676,12 @@
   "uygun": true
  },
  "096": {
-  "yazi": "Bahçenin gizli tehlikeleri de var.",
-  "duyulan": "bahçenin gizli tehlikeleri de var.",
+  "yazi": "Peki bahçede kirpiyi bekleyen gizli tehlikeler neler?",
+  "duyulan": "Peki bahçede kirpiyi bekleyen gizli tehlikeler neler?",
   "hata": 0,
-  "sure": 2.17,
-  "uygun": true
+  "sure": 4.44,
+  "uygun": true,
+  "tek_basina": true
  },
  "097": {
   "yazi": "Danimarka'da genç bir kirpi, beton duvarlı yapay bir derede boğuldu.",
@@ -855,11 +859,12 @@
   "uygun": true
  },
  "122": {
-  "yazi": "Bir İrlanda çalışmasında, kış boyunca kilonun yaklaşık yüzde on yedisi gitmiş.",
-  "duyulan": "Bir İrlanda çalışmasında kış boyunca kilonun yaklaşık yüzde 17'si gitmiş.",
+  "yazi": "İrlanda'da kirpiler, kış uykusu boyunca kilolarının yaklaşık yüzde on yedisini kaybetmiş.",
+  "duyulan": "İrlanda'da kirpiler kış uykusu boyunca kilolarının yaklaşık yüzde 17'sini kaybetmiş.",
   "hata": 0,
-  "sure": 5.28,
-  "uygun": true
+  "sure": 6.42,
+  "uygun": true,
+  "tek_basina": true
  },
  "123": {
   "yazi": "Dört yüz elli gram hesabı da kilonun dörtte birinin gideceğine dayanıyor.",
@@ -891,11 +896,12 @@
   "uygun": true
  },
  "127": {
-  "yazi": "Sık sık kış uykusunda, yağ yetersiz kalınca.",
-  "duyulan": "Sık sık kış uykusunda yağ yetersiz kalınca.",
+  "yazi": "Ölümler sık sık kış uykusunda, yağ yetersiz kalınca geliyor.",
+  "duyulan": "Ölümler sık sık kış uykusunda, yağ yetersiz kalınca geliyor.",
   "hata": 0,
-  "sure": 3.7,
-  "uygun": true
+  "sure": 5.18,
+  "uygun": true,
+  "tek_basina": true
  },
  "128": {
   "yazi": "Kimi yerlerde ilk kışı atlatan yavru oranı yüzde otuza kadar düşüyor.",
