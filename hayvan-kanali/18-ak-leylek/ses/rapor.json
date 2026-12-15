@@ -238,19 +238,20 @@
   "uygun": true
  },
  "033": {
-  "yazi": "Şimdi sen bu yaz doğmuş bir leyleksin ve bu yolu daha önce hiç uçmadın. Almanya ve Avusturya'da genç leyleklere güneş enerjili vericiler takıldı ve bulgulardan biri şuydu: İlk sonbahar göçü, senin gibi gençler için en tehlikeli dönemdi.",
-  "duyulan": "Şimdi, sen bu yaz doğmuş bir leyleksin ve bu yolu daha önce hiç uçmadın. Almanya ve Avusturya'da genç leyleklere güneş enerjili vericiler takıldı. Ve bulgulardan biri şuydu. İlk sonbahar göçü senin gibi gençler için en tehlikeli dönemdi.",
+  "yazi": "Şimdi sen bu yaz doğmuş bir leyleksin ve bu yolu daha önce hiç uçmadın. Almanya ve Avusturya'da vericili gençler için ilk sonbahar göçü en tehlikeli dönemdi.",
+  "duyulan": "Şimdi sen bu yaz doğmuş bir leyleksin ve bu yolu daha önce hiç uçmadın. Almanya ve Avusturya'da vericili gençler için ilk sonbahar göçü en tehlikeli dönemdi.",
   "hata": 0,
-  "sure": 19.78,
+  "sure": 13.61,
   "uygun": true,
   "tek_basina": true
  },
  "034": {
-  "yazi": "Bu ilk yolculukta hangi gençler daha şanslıydı? Kısa yol giden ve erken uçan gençlerin ölüm riski düşüktü.",
-  "duyulan": "Bu ilk yolculukta hangi gençler daha şanslıydı? Kısa yol giden ve erken uçan gençlerin ölüm riski düşüktü.",
+  "yazi": "Bu ilk yolculukta hangi gençler daha şanslıydı? Kısa yol giden ve yuvadan erken çıkan gençlerin ölüm riski düşüktü.",
+  "duyulan": "Bu ilk yolculukta hangi gençler daha şanslıydı? Kısa yol giden ve yuvadan erken çıkan gençlerin ölüm riski düşüktü.",
   "hata": 0,
-  "sure": 8.08,
-  "uygun": true
+  "sure": 10.38,
+  "uygun": true,
+  "tek_basina": true
  },
  "035": {
   "yazi": "Bursa'da da bir köyde yuvadan çıkan yavrulara halka takıldı ve Umut adlı yavrunun halkası, bir yaşını doldurmadan Bursa'ya döndüğünü gösterdi.",
@@ -431,13 +432,12 @@
   "uygun": true
  },
  "060": {
-  "yazi": "Yuva çoğu zaman yıldan yıla kullanılıyor. Peki Anadolu'da leyleğe neden hacı derler?",
-  "duyulan": "Yuva çoğu zaman yıldan yıla kullanılıyor. Peki Anadolu'da Leyla'ya neden Hacı derler?",
+  "yazi": "Yuva çoğu zaman yıldan yıla kullanılıyor. Peki Anadolu'da leylek için neden hacı derler?",
+  "duyulan": "Yuva çoğu zaman yıldan yıla kullanılıyor. Peki, Anadolu'da leylek için neden Hacı derler?",
   "hata": 0,
-  "sure": 6.88,
+  "sure": 7.36,
   "uygun": true,
-  "tek_basina": true,
-  "not": "15.12.2026 22:27: ses tanıma farkı (kışlığa/Leyla'ya) eşdeğer listesine eklendi, okuma doğru"
+  "tek_basina": true
  },
  "061": {
   "yazi": "Anadolu'da leyleğe \"hacı leylek\" ve \"hacı baba\" da deniyor. Göç eden leyleklerin Mekke'den geçtiğine inanılırdı; bu yüzden leyleğe saygıyla bakılırdı.",
@@ -448,11 +448,12 @@
   "yama": "sahne_07.wav içine yamandı (111.70 sn)"
  },
  "062": {
-  "yazi": "Başa dönelim: O mızrak şimdi nerede? Mızraklı leylek bugün Rostock Üniversitesi'nin zooloji koleksiyonunda sergileniyor.",
-  "duyulan": "Başa dönelim, o mızrak şimdi nerede? Mızraklı Leylek bugün Rostock Üniversitesi'nin zooloji koleksiyonunda sergileniyor.",
+  "yazi": "O mızrak şimdi nerede? Mızraklı leylek bugün Rostock Üniversitesi'nin zooloji koleksiyonunda sergileniyor.",
+  "duyulan": "O mızrak şimdi nerede? Mızraklı Leylek bugün Rostok Üniversitesi'nin zooloji koleksiyonunda sergileniyor.",
   "hata": 0,
-  "sure": 9.48,
-  "uygun": true
+  "sure": 8.64,
+  "uygun": true,
+  "tek_basina": true
  },
  "063": {
   "yazi": "Kuşun içi doldurulmuş ve boynunda işlemeli bir Afrika mızrağı duruyor.",
@@ -462,19 +463,20 @@
   "uygun": true
  },
  "064": {
-  "yazi": "Senin oralarda leyleğe ne derler? Köyünün adını da yorumlara yaz.",
-  "duyulan": "Senin oralarda Leyle'ye ne derler? Köyünün adını da yorumlara yaz.",
+  "yazi": "Senin oralarda leylek için ne derler? Köyünün adını da yorumlara yaz.",
+  "duyulan": "Senin oralarda leylek için ne derler? Köyünün adını da yorumlara yaz.",
   "hata": 0,
-  "sure": 4.94,
+  "sure": 5.26,
   "uygun": true,
   "tek_basina": true
  },
  "065": {
-  "yazi": "Sıradaki komşu: bahçendeki yılan zehirli mi, uzaktan nasıl anlarsın? Ondan sonrakini sen seç: alaca doğan mı, ebabil mi, oluklu kertenkele mi?",
-  "duyulan": "Sıradaki komşu, bahçendeki yılan zehirli mi, uzaktan nasıl anlarsın? Ondan sonrakini sen seç. Alaca Doğan mı, Eba Bil mi, Olukluk Ertenkele mi?",
+  "yazi": "Sıradaki komşu: kışa yetişmeye çalışan genç bir kirpi. Ondan sonrakini sen seç: alaca doğan mı, ebabil mi, oluklu kertenkele mi?",
+  "duyulan": "Sıradaki komşu, kışa yetişmeye çalışan genç bir kirpi. Ondan sonrakini sen seç. Alaca Doğan mı? Eba Bil mi? Olukluk Ertenkele mi?",
   "hata": 0,
-  "sure": 11.5,
-  "uygun": true
+  "sure": 11.24,
+  "uygun": true,
+  "tek_basina": true
  },
  "066": {
   "yazi": "Komşunu tanı. Bir sonraki videoyu kaçırmamak için abone ol.",

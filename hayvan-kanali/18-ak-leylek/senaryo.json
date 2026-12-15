@@ -89,7 +89,7 @@
   },
   "sahneler": [
     {
-      "ad": "Giriş",
+      "ad": "Boynundan geçen mızrak",
       "cumleler": [
         {
           "yazi": "Bu bir ak leylek.",
@@ -129,7 +129,7 @@
       ]
     },
     {
-      "ad": "I. Mızraklı Konuk",
+      "ad": "Mızrak nereden gelmişti?",
       "cumleler": [
         {
           "yazi": "Leylek bir toprak sahibinin arazisine inmişti; Mecklenburg'un kasaba halkı şaşkına döndü.",
@@ -189,7 +189,7 @@
       ]
     },
     {
-      "ad": "II. Halkalar",
+      "ad": "Leylek yolunu nasıl buldu?",
       "cumleler": [
         {
           "yazi": "Kuşlara halka takıldı ve böylece tek tek kuşlar izlenebildi. Kaç leylek halkalandı dersin?",
@@ -236,7 +236,7 @@
       ]
     },
     {
-      "ad": "III. Boğaz",
+      "ad": "Neden Boğaz?",
       "cumleler": [
         {
           "yazi": "Cevap, gözle görünmeyen bir şeyde: sıcak hava, çünkü leylek kanat çırpmak yerine süzülüyor ve süzülmek için yükselen sıcak hava akımlarına ihtiyacı var.",
@@ -309,16 +309,16 @@
       ]
     },
     {
-      "ad": "IV. İlk Yolculuk",
+      "ad": "İlk yolculuk",
       "cumleler": [
         {
-          "yazi": "Şimdi sen bu yaz doğmuş bir leyleksin ve bu yolu daha önce hiç uçmadın. Almanya ve Avusturya'da genç leyleklere güneş enerjili vericiler takıldı ve bulgulardan biri şuydu: İlk sonbahar göçü, senin gibi gençler için en tehlikeli dönemdi.",
+          "yazi": "Şimdi sen bu yaz doğmuş bir leyleksin ve bu yolu daha önce hiç uçmadın. Almanya ve Avusturya'da vericili gençler için ilk sonbahar göçü en tehlikeli dönemdi.",
           "kaynak": [
             4
           ]
         },
         {
-          "yazi": "Bu ilk yolculukta hangi gençler daha şanslıydı? Kısa yol giden ve erken uçan gençlerin ölüm riski düşüktü.",
+          "yazi": "Bu ilk yolculukta hangi gençler daha şanslıydı? Kısa yol giden ve yuvadan erken çıkan gençlerin ölüm riski düşüktü.",
           "kaynak": [
             4
           ]
@@ -336,7 +336,7 @@
       ]
     },
     {
-      "ad": "V. Afrika Kışlağı",
+      "ad": "Afrika kışlağı",
       "cumleler": [
         {
           "yazi": "Kışı Kenya'dan Güney Afrika'ya uzanan savanlarda geçiriyorlar. Peki orada onları yalnız güneş mi bekliyor?",
@@ -364,7 +364,7 @@
       ]
     },
     {
-      "ad": "VI. Göçü Bırakanlar",
+      "ad": "Afrika'ya gitmeyen leylekler",
       "cumleler": [
         {
           "yazi": "Güney Portekiz'de yetmiş beş yetişkin leyleğe verici takıldı. Peki kaçı Afrika'ya gitti dersin?",
@@ -412,7 +412,7 @@
       ]
     },
     {
-      "ad": "VII. Adem Amca ve Yaren",
+      "ad": "Adem Amca ve Yaren",
       "cumleler": [
         {
           "yazi": "Bursa'da Eskikaraağaç adında bir köy var ve her yıl şubat sonu ya da mart başında köye bir leylek geliyor.",
@@ -488,7 +488,7 @@
           ]
         },
         {
-          "yazi": "Yuva çoğu zaman yıldan yıla kullanılıyor. Peki Anadolu'da leyleğe neden hacı derler?",
+          "yazi": "Yuva çoğu zaman yıldan yıla kullanılıyor. Peki Anadolu'da leylek için neden hacı derler?",
           "kaynak": [
             2
           ]
@@ -502,11 +502,11 @@
       ]
     },
     {
-      "ad": "Epilog · Mızrağın Döndüğü Yer",
+      "ad": "Mızrak şimdi nerede?",
       "cumleler": [
         {
-          "yazi": "Başa dönelim: O mızrak şimdi nerede? Mızraklı leylek bugün Rostock Üniversitesi'nin zooloji koleksiyonunda sergileniyor.",
-          "ses": "Başa dönelim: O mızrak şimdi nerede? Mızraklı leylek bugün Rostok Üniversitesi'nin zooloji koleksiyonunda sergileniyor.",
+          "yazi": "O mızrak şimdi nerede? Mızraklı leylek bugün Rostock Üniversitesi'nin zooloji koleksiyonunda sergileniyor.",
+          "ses": "O mızrak şimdi nerede? Mızraklı leylek bugün Rostok Üniversitesi'nin zooloji koleksiyonunda sergileniyor.",
           "kaynak": [
             0,
             1
@@ -520,11 +520,11 @@
           ]
         },
         {
-          "yazi": "Senin oralarda leyleğe ne derler? Köyünün adını da yorumlara yaz.",
+          "yazi": "Senin oralarda leylek için ne derler? Köyünün adını da yorumlara yaz.",
           "kaynak": []
         },
         {
-          "yazi": "Sıradaki komşu: bahçendeki yılan zehirli mi, uzaktan nasıl anlarsın? Ondan sonrakini sen seç: alaca doğan mı, ebabil mi, oluklu kertenkele mi?",
+          "yazi": "Sıradaki komşu: kışa yetişmeye çalışan genç bir kirpi. Ondan sonrakini sen seç: alaca doğan mı, ebabil mi, oluklu kertenkele mi?",
           "kaynak": []
         },
         {
@@ -544,11 +544,15 @@
     35
   ],
   "not_degisiklik": [
-    "15.12.2026 20:53 rakip izleme (FAUNABLINK Pelikan): IV. bölüm açılışına 'Sen bir …sın' rol cümlesi eklendi (cümle 33). Eski: Almanya ve Avusturya'da genç leyleklere güneş enerjili vericiler takıldı ve bulgulardan biri şuydu: İlk sonbahar göçü en tehlikeli dönemdi. | abone_dugmesi: cümle 8 ve 35'te köşede sessiz düğme (sözlü çağrı yalnız son cümlede)."
+    "15.12.2026 20:53 rakip izleme (FAUNABLINK Pelikan): IV. bölüm açılışına 'Sen bir …sın' rol cümlesi eklendi (cümle 33). Eski: Almanya ve Avusturya'da genç leyleklere güneş enerjili vericiler takıldı ve bulgulardan biri şuydu: İlk sonbahar göçü en tehlikeli dönemdi. | abone_dugmesi: cümle 8 ve 35'te köşede sessiz düğme (sözlü çağrı yalnız son cümlede).",
+    "15.12.2026 23:28 metin editörü RET: cümle 33 kısaltıldı (yöntem/kaynak kısmı çıktı), 34 'yuvadan erken çıkan' (bilgi kontrol), 62 'Başa dönelim' çıktı, 65 sıradaki komşu → kirpi (19-kirpi-hikaye leylekten sonra yayınlanmalı); bölüm adları soru biçiminde.",
+    "15.12.2026 23:30 kalite kontrol notu: 60 ve 64 'leyleğe' ses tanımada 'Leyla'ya' duyuluyor → 'leylek için'; iki satırlı bölüm kartları (ub_vii, ub_epilog) altyazıyla çakışıyordu → altyazi_gizle."
   ],
   "altyazi_gizle": [
     "gr2_uc_yol",
     "harita_kislak",
-    "oylama"
+    "oylama",
+    "ub_epilog",
+    "ub_vii"
   ]
 }
