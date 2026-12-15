@@ -525,3 +525,5 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 
 ## Ekran etiketinde çekince düşmesi (16.12.2026 01:00, kirpi bilgi kontrolü)
 - Etikete yazılan her sayıya seste geçen çekince kelimesini ("kadar", "yaklaşık", "tahmini", "bazı") ve kaynağın bağlamını (ör. "porsuk azaltılan çim alanlar") taşı. "Hedef: 450 g" gibi kesin etiket, seste "gerekebilir" denince yanıltır.
+
+- (16.12.2026 01:52, kirpi) Düzeltme turunda bir cümleyi silmek yerine aynı yere aynı uzunlukta yeni cümle yaz (ör. dürüstlük notu → gerilim cümlesi): indeksler, çekim planı ve abone düğmesi sırası bozulmaz. Kirpiyi/kirpiği gibi bilinen riskli kelimeyi sonraki turda düzeltmek yerine cümleyi baştan o kelimesiz kur ("Kirpide de aynı yöntemi...").

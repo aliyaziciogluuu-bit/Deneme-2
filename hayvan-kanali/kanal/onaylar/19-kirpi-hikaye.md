@@ -22,3 +22,8 @@
 - Metin editörü: **RET** (kanca 7, anlatım 6, başlık 7). İstenenler: 41 dürüstlük notu anlatımdan çıksın; 122 ve 127 akıcılık; 45/96 soru (4:18 sorusuz boşluk); kapak B başlığı tekrar etmesin; açıklama ilk satırı; bölüm adları.
 - Kalite kontrol: **RET** (ses 6, görsel 7, teknik 8). 51 "Kirpiyi de benzer biçimde yediği" videoda "Kirpiği" duyuldu (bilinen tekrarlayan kusur). Kapak A'da Ş çengeli alt satıra değiyor. Karlı tilki / gündüz kirpisi zayıflığı (09:20 Commons araması bekleniyor).
 - Uygulanan: 41 "Tilki bir adım daha yaklaşıyor." · 45 "Dikenlerin bile durduramadığı bir komşu var mı?" · 96 "Peki bahçede kirpiyi bekleyen gizli tehlikeler neler?" · 122 "İrlanda'da kirpiler, kış uykusu boyunca kilolarının yaklaşık yüzde on yedisini kaybetmiş." · 127 "Ölümler sık sık kış uykusunda, yağ yetersiz kalınca geliyor." · 51 "Kirpide de aynı yöntemi kullandığı bildirilmiş." (anlam aynı, riskli kelime yok) · bölüm VII "Kış Geliyor", VIII "Tartı" · açıklama ilk satırı kural cümlesi · kapak B "ASIL SINAV / BİR TARTI" · kapak A satır boşluğu 30 (kapak_paleoz.py --bosluk eklendi). metin_kontrol 0 HATA.
+
+## Denetim tur 2 (16.12.2026 01:52)
+- Video yeniden kuruldu: son kontrol 15/15 GEÇTİ, 144/144; kalan farkların hepsini large-v3 birebir duydu (005, 094, 109, 124, 127, 128).
+- Metin editörü tur 2: **ONAY** (kanca 8, anlatım 8, başlık 8). İsteğe bağlı: 2:51–6:00 arası soru yok; "Danimarka'da izlenen" kalıbı 6 kez; 56/138 duruyor; "Peki" 4 kez (sınırda, yenisi eklenmesin).
+- Kalite kontrol tur 2: bekleniyor.
