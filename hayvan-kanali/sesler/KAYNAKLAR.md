@@ -19,3 +19,4 @@ Not: Freesound bağlantısı bu ortamda 403 veriyor (16 Kasım 2026); ücretsiz 
 
 Hepsi -20 LUFS'a eşitlendi; efekt_ekle.py --muzik ile -21 dB altta çalar, konuşma sırasında sidechain ile ayrıca bastırılır.
 Not: Freesound arama API'si 27 Kasım'da çalışıyor ama dosya indirme (cdn.freesound.org ve OAuth gerektiren indirme) kapalı.
+| `kirpi_muzik_gece.ogg` | boz_muzik_km.ogg (Kevin MacLeod, CC BY 4.0) + gece_cirit.ogg (kendi sentezimiz) karışımı, 620 sn | — | CC BY 4.0 (müzik kısmı) | 16.12.2026 kirpi |
