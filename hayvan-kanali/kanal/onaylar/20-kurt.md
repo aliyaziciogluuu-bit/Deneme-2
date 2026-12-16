@@ -15,3 +15,5 @@
 - 17.12.2026 01:24: Kanal sahibi kadın sesli karşılaştırma sürümünü onayladı (≈0,10 $): deneme-3d/m1b-kurt-yasli-kadin, ses Sulafat, 7–8. cümlede "kemik".
 
 - 17.12.2026 01:34: m1b-kurt-yasli-kadin hazır (Sulafat, 41,3 sn). Son kontrol: BÜTÜN TESTLER GEÇTİ, 10/10, 0/77 fark ("beğeni"→"beyni" duyulan son cümle yeniden okutuldu). Kanal sahibi erkek/kadın sürümleri karşılaştıracak.
+
+- 17.12.2026 01:39 KARAR (kanal sahibi "Kadın sesli olanı yükleyelim"): m1b-kurt-yasli-kadin yüklenecek; erkek sesli m1-kurt-yasli yüklenmeyecek. Öneri 17 Ara 13:00 Planla (günün 4. yayını; kanal sahibi şimdi paylaşmak istedi). Değiştirilmiş içerik Evet, çocuklara özel Hayır. Ses kararı: Melo tarzı duygusal hikâyelerde kadın ses (Sulafat).
