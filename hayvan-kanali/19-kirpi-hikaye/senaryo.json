@@ -757,7 +757,7 @@
      ]
     },
     {
-     "yazi": "Şimdi tilkiyi, porsuğu, puhuyu ve tekerleği düşün.",
+     "yazi": "Tilki, porsuk, puhu, tekerlek; hepsi korkutucuydu.",
      "kaynak": []
     },
     {
@@ -768,7 +768,7 @@
      ]
     },
     {
-     "yazi": "Ölümlerin önemli bir kısmı, yağ yetersiz kalınca kış uykusunda olabiliyor.",
+     "yazi": "Genç kirpi ölümlerinin önemli bir kısmı, yağ yetmeyince kış uykusunda olabiliyor.",
      "kaynak": [
       4
      ]
@@ -858,7 +858,8 @@
   "16.12.2026 01:58: bilgi kontrol son dar tur: 122 'Güney İrlanda' (tek çalışma kapsamı), 127 'Ölümlerin önemli bir kısmı ... olabiliyor' (anlam kayması giderildi); etiketler 'Normal vücut ısısı: yaklaşık', 'Bir denemede: kirpi sayımı 2 katından fazla'.",
   "16.12.2026 03:20: kanal sahibi 'Danimarka'yı azalt, rakiplere göre noktasına virgülüne aynı yapalım': ülke adları anlatımdan çıktı (kaynaklar açıklama Not'unda), kuru veri cümleleri hikâye/gerilim cümlesine çevrildi, 61/90 soru, 62 puhu tanıtımı, ekran etiketleri kaldırıldı (Buzzbible/Savage Nature: ekranda yazı yok). 23 cümle: 40,52,54,56,61,62,71,72,73,77,85,90,92,93,95,97,103,104,109,110,122,137,138",
   "16.12.2026 03:24: bilgi kontrol rakip turu: 62 'en iri türlerinden biri', 52/103/122 'bazı', 93/110 'izlenen', 71 'başlıyor'; Not'a kapsam cümlesi eklendi.",
-  "16.12.2026 04:17 rakibe birebir turu (kanal sahibi: 'Rakiple birebir ayni olsun'): anlatım tamamen 3. tekil (sen → Diken); giriş tekrarları (5, 13) ve 14 çıktı; 73'ten sonra gerilim sorusu 'Diken onlardan biri olacak mı?'; VII sayı yığını sahneye çevrildi (115 ve 122 çıktı, 114/116/117/121/123 yeni); kapanışta yorum sorusu, sıradaki komşu ve sözlü abone çağrısı çıktı (yorum sorusu sabit yoruma); ekrandaki abone düğmesi ve AVLU filigranı kaldırıldı; bitiş 16 sn; ambiyansa gece sesi eklendi. Bilgi kontrol (dar tur) ONAY; önerileriyle 112/118/119 sıkılaştırıldı, Not'tan İrlanda ifadesi çıktı."
+  "16.12.2026 04:17 rakibe birebir turu (kanal sahibi: 'Rakiple birebir ayni olsun'): anlatım tamamen 3. tekil (sen → Diken); giriş tekrarları (5, 13) ve 14 çıktı; 73'ten sonra gerilim sorusu 'Diken onlardan biri olacak mı?'; VII sayı yığını sahneye çevrildi (115 ve 122 çıktı, 114/116/117/121/123 yeni); kapanışta yorum sorusu, sıradaki komşu ve sözlü abone çağrısı çıktı (yorum sorusu sabit yoruma); ekrandaki abone düğmesi ve AVLU filigranı kaldırıldı; bitiş 16 sn; ambiyansa gece sesi eklendi. Bilgi kontrol (dar tur) ONAY; önerileriyle 112/118/119 sıkılaştırıldı, Not'tan İrlanda ifadesi çıktı.",
+  "16.12.2026 04:50 metin editörü tur 4 ONAY; öneriyle 121 3. tekile ('hepsi korkutucuydu'), 123 toparlandı (anlam ve çekince aynı)."
  ],
  "bitis_sn": 16
 }

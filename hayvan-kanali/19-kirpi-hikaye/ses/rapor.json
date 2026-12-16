@@ -733,11 +733,12 @@
   "tek_basina": true
  },
  "121": {
-  "yazi": "Şimdi tilkiyi, porsuğu, puhuyu ve tekerleği düşün.",
-  "duyulan": "Şimdi tilkiyi, porsuğu, puhuyu ve tekerleği düşün.",
+  "yazi": "Tilki, porsuk, puhu, tekerlek; hepsi korkutucuydu.",
+  "duyulan": "Tilki, porsuk, puhu, tekerlek, hepsi korkutucuydu.",
   "hata": 0,
-  "sure": 4.68,
-  "uygun": true
+  "sure": 5.16,
+  "uygun": true,
+  "tek_basina": true
  },
  "122": {
   "yazi": "Genç kirpiler için en büyük tehlikelerden biri, kışa yağsız girmek.",
@@ -747,10 +748,10 @@
   "uygun": true
  },
  "123": {
-  "yazi": "Ölümlerin önemli bir kısmı, yağ yetersiz kalınca kış uykusunda olabiliyor.",
-  "duyulan": "Ölümlerin önemli bir kısmı, yağ yetersiz kalınca kış uykusunda olabiliyor.",
+  "yazi": "Genç kirpi ölümlerinin önemli bir kısmı, yağ yetmeyince kış uykusunda olabiliyor.",
+  "duyulan": "Genç kirpi ölümlerinin önemli bir kısmı yağ yetmeyince kış uykusunda olabiliyor.",
   "hata": 0,
-  "sure": 5.72,
+  "sure": 6.83,
   "uygun": true,
   "tek_basina": true
  },
