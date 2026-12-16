@@ -532,3 +532,7 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - 16.12.2026 04:54 (kirpi, kalite kontrol RET): dogal_akis açıkken senaryodan silinen cümle, sahne kaydında (ses/sahne_NN.wav) kaldığı için videoda altyazısız çalındı; son kontrol cümle cümle baktığı için kaçırdı. Cümle silince o sahnenin sahne_NN.wav'ını da kırp. video.py artık sahne kaydında 2,5 sn'den uzun fazladan kayıt görürse doğal akışı kullanmıyor ve UYARI yazıyor.
 
 - 16.12.2026 13:30 (kirpi v5, kalite kontrol): Bir yapay zekâ klibi hikâyede 3'ten fazla kez kullanılacaksa her seferinde farklı kırpma ya da farklı klip konur; aynı yürüyüş 4 kez görünürse izleyici tekrarı fark eder.
+
+## Yeni footage parçası eklerken (16.12.2026 15:43, leylek v2)
+- footage/ altına yeni parça kesince klipler/ altına da sembolik bağ ekle (ln -s ../footage/X.mp4 klipler/X.mp4). Yoksa video.py klibi bulamaz, 'KeyError: gorsel' verip durur.
+- Dikey Pexels videosu 16:9 sahneye 1080x608 kırpılıp ölçeklenebilir; gökyüzü/sürü sahnelerinde kalite yeterli.

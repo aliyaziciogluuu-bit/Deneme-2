@@ -1,7 +1,7 @@
-# Otomatik bekçi raporu – 16.12.2026 10:54
+# Otomatik bekçi raporu – 16.12.2026 12:35
 
-Boş disk: 2.3 GB
+Boş disk: 2.2 GB
 
-### 19-kirpi-hikaye
-- Temiz.
+### 18-ak-leylek
+- UYARI: uzun: kapanışta 'abone ol' var; sıradaki videoyu bir soruyla duyur (buyume_kurallari.md 1)
 
