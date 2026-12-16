@@ -549,3 +549,4 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - Görüntü yalnız gerçek kamera görüntüsü: kamu malı (NPS, USFWS vb. ABD kamu kurumu), CC0, CC BY, Pexels. Başkasının viral videosu YOK, yapay zekâ görüntüsü YOK.
 - Hikâye uydurma olmaz: anlatılan olay görüntüdekiyle aynı ya da belgelenmiş gerçek olay olmalı. Melo biso'nun uydurma hikâyeleri yorumlarda "kurgu/yalan" diye yakalanıyor.
 - Ortadaki kalp çağrısı bu Shorts türü için izinli (önceki "sözlü abone çağrısı yok" kuralının istisnası).
+- 17.12.2026 00:10 Kanal sahibi: "Birebir bu kanalın yaptıklarını yapalım." Uygulama: ses, müzik, altyazı, kesme hızı, hikâye yapısı, ortada kalp çağrısı, emojili başlık, süre, her gün 15:00 yükleme BİREBİR. İki istisna (yasal ve kanal güvenliği): başkasının videosu izinsiz kullanılmaz (telif), hikâye uydurulmaz (yanıltıcı içerik). Görüntü kamu malı / CC0 / CC BY / Pexels ya da sahibinden yazılı izin veya ücretli lisansla.
