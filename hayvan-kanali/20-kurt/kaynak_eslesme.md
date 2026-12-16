@@ -285,7 +285,7 @@ Açılamayan (16.12, 403; adres değiştirilip yeniden denenmedi, arşiv/ayna ku
 | 144 | VII. Kış | Kurtlar kış uykusuna yatmıyor; kış da onlar için etkin bir mevsim. | B38 | 17 |  |
 | 145 | VII. Kış | Amerika'daki bir parkta kurtlar ortalama iki yaşında sürüden ayrılıyor; bu yaş bir ile dört arasında değişebiliyor. | A26 | 4 |  |
 | 146 | VII. Kış | Neden ayrılıyorlar? | KURGU | – | KURGU/soru/rol/espri |
-| 147 | VII. Kış | Kurtlar iki yaş civarında ürüyebiliyor, ama sürüde genellikle tek bir üreyen çift var. | A26b | 3 |  |
+| 147 | VII. Kış | Kurtlar iki yaş civarında üreyebiliyor, ama sürüde genellikle tek bir üreyen çift var. | A26b | 3 |  |
 | 148 | VII. Kış | Eş arayan genç kurt, sürüde yer boşalmadıkça doğduğu yerden ayrılmak zorunda. | A26b, B3 | 3, 9 |  |
 | 149 | VII. Kış | Ayrılışların çoğu sonbahara ve kışa denk geliyor. | A28 | 3 |  |
 | 150 | VII. Kış | Sen bir genç kurtsun ve bütün hayatını bu toprakta geçirdin. | A27 | 3 |  |
@@ -293,7 +293,7 @@ Açılamayan (16.12, 403; adres değiştirilip yeniden denenmedi, arşiv/ayna ku
 | 152 | VII. Kış | Kurtlar çoğu zaman aynı cinsiyetten kardeşleriyle birlikte yola çıkıyor, ama Boran'ın kardeşleri henüz çok küçük. | B17 | 11 |  |
 | 153 | VII. Kış | Boran bir gece ailesine son kez bakıyor, sonra yola çıkıyor. | KURGU | – | KURGU/soru/rol/espri |
 | 154 | VII. Kış | Önünde karla kaplı bir sırt, arkasında ailesinin giderek uzaklaşan kokusu var. | KURGU | – | KURGU/soru/rol/espri |
-| 155 | VII. Kış | Kurtlar bir günde kırk sekiz kilometreye kadar yürüyebiliyor. | B5 | 9 |  |
+| 155 | VII. Kış | Kurtlar bir günde kırk sekiz kilometreye kadar yüreyebiliyor. | B5 | 9 |  |
 | 156 | VII. Kış | Boran günlerini yiyecek ve eş arayarak geçiriyor. | A29 | 3 |  |
 | 157 | VII. Kış | Üçüncü gecesinde bir dere yatağını izliyor, burnu hep yerde: ya bir iz ya bir koku arıyor. | A29 | 3 |  |
 | 158 | VII. Kış | Kars'ta kurtların dışkılarında küçük memeli kemikleri çıkmıştı; Boran da bu gece küçük bir avla yetiniyor. | A32 | 2 |  |
