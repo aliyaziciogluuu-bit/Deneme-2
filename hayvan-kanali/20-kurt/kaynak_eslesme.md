@@ -132,297 +132,294 @@ Açılamayan (16.12, 403; adres değiştirilip yeniden denenmedi, arşiv/ayna ku
 | B40 | 17 | OLDEST WOLF KNOWN IN YNP: 12.5 years - 478F of the Cougar Creek pack / AVERAGE LIFE SPAN (YNP): 4-5 years | TAMAM |
 | B41 | 0 | We could not find a high preference (Chesson's α = 0.3) and high winter predation pressure on the reintroduced Anatolian wild sheep (Ovis gmelinii anatolica) population that occurs in the study area covered by steppe vegetation. | TAMAM (Nallıhan, step alanı; 'pek tercih etmedi') |
 | B42 | 0 | Contribution of livestock and food categories other than wild ungulates to wolf diet stayed low. (kış diyeti, Nallıhan) | TAMAM (Nallıhan kış beslenmesi; 'orada' = Nallıhan; Orta/Doğu Anadolu'da yabani av azken oran yüksek: 'Büyük yabani av azaldığında...' cümlesiyle dengelenir) |
+| B43 | 0 | Therefore, the low contribution of livestock to wolf diet in our study, might be a result of a combined human, LGD and wild ungulate mediated avoidance and should further be investigated | TAMAM ('olabileceği düşünülüyor' çekincesi) |
+| B44 | 18 | If a person is bitten or scratched by a potentially rabid animal, they should immediately and always wash the wound with water and soap for at least 15 minutes and seek medical attention. | TAMAM (WHO kuduz bilgi notu, 16.12 açıldı) |
 
 ## Cümle eşlemesi (cümle no → olgu → kaynak bağlantısı)
 | No | Bölüm | Cümle | Olgu | Kaynak no | Not |
 |---|---|---|---|---|---|
 | 1 | Giriş | Bu bir Anadolu kurdu. | KURGU | – | KURGU/soru/rol/espri |
 | 2 | Giriş | Peki sen hayatında kaç tanesini gördün? | KURGU | – | KURGU/soru/rol/espri |
-| 3 | Giriş | Türkiye'nin yaklaşık yüzde altmış dördünde yaşıyor, ama köyünün kenarından geçse bile büyük ihtimalle fark etmezsin. | A2 | 2 |  |
-| 4 | Giriş | Anadolu'da tahminen altı ile sekiz bin kurt var ve bu topraklarda hiç tükenmediler. | A1, A3 | 0 |  |
-| 5 | Giriş | Kurtlar köyün kıyısında yaşıyor; peki neden onları hiç görmüyoruz? | KURGU | – | KURGU/soru/rol/espri |
+| 3 | Giriş | Bir uzmanın tahminine göre Türkiye'nin büyük bölümünde yaşıyorlar, ama köyünün kenarından geçseler bile fark etmezsin. | A2 | 2 |  |
+| 4 | Giriş | Anadolu'da tahminen altı ile sekiz bin kurt var; bazı bölgelerde azalsa da bu topraklarda bütünüyle yok olmadı. | A1, A3 | 0 |  |
+| 5 | Giriş | Kurtlar köyün kıyısına kadar yaklaşabiliyor, ama insandan uzak yerleri seçiyor; peki neden onları görmüyoruz? | A42, B28 | 1, 15 |  |
 | 6 | Giriş | Bu soruyu dört izden süreceğiz: saat, insan, burun ve mesafe. | KURGU | – | KURGU/soru/rol/espri |
 | 7 | Giriş | İlk ipucu saatte: Amerika'daki bir milli parkta kurtlar en çok şafakta ve alacakaranlıkta etkin. | A7 | 4 |  |
 | 8 | Giriş | Sarıkamış'ta KuzeyDoğa Derneği, Doğa Koruma ve Milli Parklar birimiyle, iki bin on birden beri kurtlara uydu vericisi takıyor. | A4 | 2 |  |
-| 9 | Giriş | Türkiye'de bunu ilk yapanlar onlardı. | A4 | 2 |  |
+| 9 | Giriş | KuzeyDoğa, Türkiye'de bunu ilk yapanlar olduklarını söylüyor. | A4 | 2 |  |
 | 10 | Giriş | Onlar kurtların hayatında ne buldu? | KURGU | – | KURGU/soru/rol/espri |
 | 11 | Giriş | Biz de bir yıl boyunca kurgusal bir ailenin izinden gideceğiz: anne Asya, baba Yağız ve genç Boran. | KURGU | – | KURGU/soru/rol/espri |
-| 12 | Giriş | Yolda, ulumanın kilometrelerce öteden duyulduğunu, yavruların mavi gözlü doğduğunu ve genç kurdun evini neden terk ettiğini göreceksin. | A12, A19, A26b | 4, 3 |  |
-| 13 | I. Karlı Bir Gece | Sarıkamış'ta karlı bir kış gecesi; ormanın kıyısında üç kurt yan yana yürüyor. | KURGU | – | KURGU/soru/rol/espri |
-| 14 | I. Karlı Bir Gece | Önde dişi Asya, hemen yanında eşi Yağız, arkada geçen bahar doğmuş genç Boran. | KURGU | – | KURGU/soru/rol/espri |
-| 15 | I. Karlı Bir Gece | Üç kurt birbirine ne oluyor? | KURGU | – | KURGU/soru/rol/espri |
-| 16 | I. Karlı Bir Gece | Rastgele toplanmış bir grup değiller: sürü çoğunlukla tek bir üreyen çiftten ve onların çocuklarından oluşan bir aile. | A16 | 3 |  |
-| 17 | I. Karlı Bir Gece | Sürüyü yöneten de bir kavga şampiyonu değil, anne ile baba. | A16, B34 | 3, 9 |  |
-| 18 | I. Karlı Bir Gece | Sarıkamış'ta ekip sabahları kardaki izleri ölçüyor ve iki bin yirmi üçe kadar kırk bir kurda verici taktı. | A6, A5 | 2 |  |
-| 19 | I. Karlı Bir Gece | Birinci iz: saat. Kurt ne zaman dışarı çıkıyor? | KURGU | – | KURGU/soru/rol/espri |
-| 20 | I. Karlı Bir Gece | Boran'ın vardiyası şafaktan önce ve akşam alacasından sonra yoğunlaşıyor; karanlıkta da çok iyi görüyor. | A7, A8 | 4 |  |
-| 21 | I. Karlı Bir Gece | İtalya'nın güneyinde kameralar bin dört yüz iki gece bekledi; kurtlar geceyi ve alacakaranlığı, insanlar gündüzü seçiyordu. | B29b | 16 |  |
-| 22 | I. Karlı Bir Gece | İkinci iz: insan. Kurt bizden neden kaçıyor? | KURGU | – | KURGU/soru/rol/espri |
-| 23 | I. Karlı Bir Gece | Kurtlar utangaç hayvanlar; Boran uzaktan bir motor sesi duysa, büyük ihtimalle yönünü değiştirir. | A9 | 6 |  |
-| 24 | I. Karlı Bir Gece | Bolu ve Düzce'de araştırmacılar orman yollarını taradı; kesim ve sürütme işlerinin sürdüğü hiçbir yerde kurt bulamadı. | B28 | 15 |  |
-| 25 | I. Karlı Bir Gece | Kayıtların yüzde yetmişi bin yüz metrenin üstündeydi; kurtlar dik, kuzeye bakan ve insandan uzak yamaçları seçiyordu. | B28 | 15 |  |
-| 26 | I. Karlı Bir Gece | Bir kurdu kameraya yakalamak ne kadar zor? | KURGU | – | KURGU/soru/rol/espri |
+| 12 | Giriş | Bu bir temsilî hikâye; gerçek Sarıkamış kurtlarıyla ilgisi yok. | KURGU | – | KURGU/soru/rol/espri |
+| 13 | Giriş | Yolda, ulumanın kilometrelerce öteden duyulduğunu, yavruların mavi gözlü doğduğunu ve genç kurdun evini neden terk ettiğini göreceksin. | A12, A19, A26b | 4, 3 |  |
+| 14 | I. Karlı Bir Gece | Sarıkamış'ta karlı bir kış gecesi; ormanın kıyısında üç kurt yan yana yürüyor. | KURGU | – | KURGU/soru/rol/espri |
+| 15 | I. Karlı Bir Gece | Önde dişi Asya, hemen yanında eşi Yağız, arkada geçen bahar doğmuş genç Boran. | KURGU | – | KURGU/soru/rol/espri |
+| 16 | I. Karlı Bir Gece | Üç kurt birbirine ne oluyor? | KURGU | – | KURGU/soru/rol/espri |
+| 17 | I. Karlı Bir Gece | Rastgele toplanmış bir grup değiller: sürü çoğunlukla tek bir üreyen çiftten ve onların çocuklarından oluşan bir aile. | A16 | 3 |  |
+| 18 | I. Karlı Bir Gece | Sürüyü yöneten de bir kavga şampiyonu değil, anne ile baba. | A16, B34 | 3, 9 |  |
+| 19 | I. Karlı Bir Gece | Sarıkamış'taki gerçek ekip vericili kurtların izlerini karda ölçtü; iki bin yirmi üçe kadar kırk bir kurda verici taktı. | A6, A5 | 2 |  |
+| 20 | I. Karlı Bir Gece | Birinci iz: saat. Kurt ne zaman dışarı çıkıyor? | KURGU | – | KURGU/soru/rol/espri |
+| 21 | I. Karlı Bir Gece | Boran'ın vardiyası şafaktan önce ve akşam alacasından sonra yoğunlaşıyor; karanlıkta da çok iyi görüyor. | A7, A8 | 4 |  |
+| 22 | I. Karlı Bir Gece | İtalya'nın güneyinde kameralar bin dört yüz iki gece bekledi; kurtlar ve yabani av hayvanları ağırlıkla geceleri etkindi. | B29b | 16 |  |
+| 23 | I. Karlı Bir Gece | İkinci iz: insan. Kurt bizden neden kaçıyor? | KURGU | – | KURGU/soru/rol/espri |
+| 24 | I. Karlı Bir Gece | Kurtlar utangaç hayvanlar; Boran uzaktan bir motor sesi duysa, büyük ihtimalle yönünü değiştirir. | A9 | 6 |  |
+| 25 | I. Karlı Bir Gece | Bolu ve Düzce'de araştırmacılar orman yollarını taradı; kesim ve sürütme işlerinin sürdüğü hiçbir yerde kurt bulamadı. | B28 | 15 |  |
+| 26 | I. Karlı Bir Gece | Kayıtların yüzde yetmişi bin yüz metrenin üstündeydi; kurtlar dik, kuzeye bakan ve insandan uzak yamaçları seçiyordu. | B28 | 15 |  |
 | 27 | I. Karlı Bir Gece | Samsun'da bir üniversite yerleşkesine üç fotokapan kuruldu; yüz otuz iki günde kurt yalnızca bir kez göründü. | B27 | 14 |  |
-| 28 | I. Karlı Bir Gece | İnsanla karşılaşmak her zaman iyi bitmiyor. | A33 | 2 |  |
-| 29 | I. Karlı Bir Gece | Kars'ta vericili kurtların bir kısmına araba çarptı, bir kısmı da silahla öldürüldü. | A33 | 2 |  |
-| 30 | I. Karlı Bir Gece | Peki kurt, seni görmeden de fark edebilir mi? | KURGU | – | KURGU/soru/rol/espri |
-| 31 | II. Burun ve Mesafe | Üçüncü iz: burun. | KURGU | – | KURGU/soru/rol/espri |
-| 32 | II. Burun ve Mesafe | Boran bir ağacın dibinde durup burnunu toprağa yaklaştırıyor. | A10 | 3 |  |
-| 33 | II. Burun ve Mesafe | Bir kokudan, başka bir kurdun cinsiyetini, ne yediğini ve kokunun ne kadar önce bırakıldığını okuyabiliyor. | A10 | 3 |  |
-| 34 | II. Burun ve Mesafe | Bırakılan koku, başka kurtlarca iki üç hafta boyunca fark edilebiliyor. | B15 | 11 |  |
-| 35 | II. Burun ve Mesafe | Kurdun burnunun insanınkinden binlerce kat güçlü olduğu tahmin ediliyor. | A11 | 4 |  |
-| 36 | II. Burun ve Mesafe | Yani sen kurdu göremeden, o seni çoktan koklamış olabilir. | A11 | 4 |  |
-| 37 | II. Burun ve Mesafe | Bir de ses var: kurtlar ulumayla haber veriyor, topraklarını duyuruyor ve sürünün ne zaman toplanacağını ayarlıyor. | A12 | 4, 3 |  |
-| 38 | II. Burun ve Mesafe | Amerika'daki bir parkta ulumalar ormanda on bir, açık alanda on altı kilometre öteden duyulabiliyor. | A12 | 4, 3 |  |
-| 39 | II. Burun ve Mesafe | Dördüncü iz: mesafe. | KURGU | – | KURGU/soru/rol/espri |
-| 40 | II. Burun ve Mesafe | Aynı parkta bir ailenin yaşam alanı ortalama dört yüz yirmi sekiz kilometrekare. | A13 | 4 |  |
-| 41 | II. Burun ve Mesafe | Komşu sürülerin alanları üst üste binebiliyor, ama aynı yeri aynı anda kullanmıyorlar. | B7 | 9 |  |
-| 42 | II. Burun ve Mesafe | Anadolu'da sürü büyüklüğü iki üç kurttan sekiz kuruta kadar değişiyor; av bol, insan az olan yerde sürüler büyük. | A14 | 0 |  |
-| 43 | II. Burun ve Mesafe | Amerika'daki parkta kaydedilen en büyük sürü otuz yedi kurttu; Boran'ın ailesi üç kurt. | A55 | 4 |  |
-| 44 | II. Burun ve Mesafe | Demek ki kurt yok değil: gecenin, utangaçlığın, burnun ve mesafenin arkasında. | KURGU | – | KURGU/soru/rol/espri |
-| 45 | II. Burun ve Mesafe | Tamam, hayalet gibi yaşıyorlar; peki bu gizli hayatta bir aile ne zaman büyür? | KURGU | – | KURGU/soru/rol/espri |
-| 46 | III. Şubat | Şubat ortası. | KURGU | – | KURGU/soru/rol/espri |
-| 47 | III. Şubat | Amerika'daki bir parkta kurtlar tam bu sırada çiftleşiyor ve çoğunlukla tek eşli yaşıyorlar. | A17 | 4 |  |
-| 48 | III. Şubat | Dişi kurt yılda yalnızca bir kez, yaklaşık bir hafta boyunca çiftleşmeye hazır oluyor. | B19 | 11 |  |
-| 49 | III. Şubat | Asya ile Yağız omuz omuza yürüyor; bir ağaç dibine idrar bırakıp sınırı işaretliyor, Boran da onları uzaktan izliyor. | A44 | 4 |  |
-| 50 | III. Şubat | Aile topraklarını ulumayla da koruyor; başka sürüler için bu işaretler ve ulumalar, sınırı gösteren bir tabela gibi. | A44 | 4 |  |
-| 51 | III. Şubat | Şubat aynı zamanda ulumanın mevsimi. | B10 | 10 |  |
-| 52 | III. Şubat | Amerika'daki bir parkta on bir binden fazla uluma kaydedildi; şubatta ulumalar mayısa göre dört kat daha sıktı. | B10 | 10 |  |
-| 53 | III. Şubat | Uluma saatleri de belli: kurtlar akşam ve sabaha karşı daha sık uluyor. | B9 | 9 |  |
-| 54 | III. Şubat | Kurtların neden uluduğunun hepsi bilinmiyor; tehlikeyi haber vermek ve ayrı düşen aile üyesini bulmak nedenler arasında. | B9 | 9 |  |
-| 55 | III. Şubat | Kurtların takvimi kâğıda gerek duymuyor: şubatta düğün, nisanda doğum. | A17 | 4 |  |
-| 56 | III. Şubat | Gebelik altmış üç gün sürüyor. | A17 | 4 |  |
-| 57 | III. Şubat | Kışın bu aile ne yiyor? | KURGU | – | KURGU/soru/rol/espri |
-| 58 | III. Şubat | Kars'ta büyük yabani av az; dışkılarda çoğunlukla küçük memelilerin ve ölü evcil hayvanların kemikleri çıkmış. | A32 | 2 |  |
-| 59 | III. Şubat | Sarıkamış kurtları belgesellerdeki gibi dev avların peşinde koşmuyor, daha mütevazı bir sofrayla yetiniyor. | A32 | 2 |  |
-| 60 | III. Şubat | Nallıhan'da araştırmacılar kış boyunca patikaları ve kurtların bölge işaretlediği noktaları gezip yüzden fazla dışkı topladı. | B31 | 0 |  |
-| 61 | III. Şubat | O dağlarda bin metrenin üstünde kar, bazı kışlarda bir aydan uzun yerde kaldı. | B32 | 0 |  |
-| 62 | III. Şubat | Bir kurda hayatta kalmak için günde ortalama üç kilo et gerekiyor. | A48 | 4 |  |
-| 63 | III. Şubat | Bir öğünde de ağırlığının yüzde on beşi ile yirmisi kadar yiyebiliyor. | A48 | 4 |  |
-| 64 | III. Şubat | Sofranın bir de misafirleri var. | KURGU | – | KURGU/soru/rol/espri |
-| 65 | III. Şubat | Amerika'daki bir parkta kuzgunlar ve saksağanlar kurdun artıklarına neredeyse hemen geliyor, çakallar biraz sonra yaklaşıyor. | A47 | 4 |  |
-| 66 | III. Şubat | Ayılar kurtları kovmaya çalışıyor ve çoğunlukla başarılı oluyor; kısacası bir kurdun ardında ormanın yarısı yemek bekliyor. | A47 | 4 |  |
-| 67 | III. Şubat | Asya bu sırada yuva yeri arıyor. | KURGU | – | KURGU/soru/rol/espri |
-| 68 | III. Şubat | Amerika'daki yuvalar büyük bir kökün, kayanın ya da yamacın altına kazılıyor; girişi bir tünel, içi geniş bir oda. | A18 | 4 |  |
-| 69 | III. Şubat | Aile bir yuvayı çoğu kez yıllarca kullanıyor, ama yenisini de kazabiliyor. | B1 | 9 |  |
-| 70 | III. Şubat | Sen bir kurt yavrususun ve nisanda böyle bir yuvanın karanlığında doğacaksın. | KURGU | – | KURGU/soru/rol/espri |
-| 71 | IV. Nisan | Nisan ortası; Amerika'daki bir parkta yavrular çoğunlukla bu sıralarda doğuyor. | A17 | 4 |  |
-| 72 | IV. Nisan | Asya'nın yuvasında dört yavru var ve gözleri kapalı. | A19 | 4 |  |
-| 73 | IV. Nisan | Gözlerini on iki ile on dört gün sonra açacaklar. | A19 | 4 |  |
-| 74 | IV. Nisan | İlk bakışlarının rengi mavi olacak, çünkü kurt yavruları mavi gözlü doğuyor. | A19 | 4 |  |
-| 75 | IV. Nisan | Büyüdükçe bu renk açık sarıya, altına ya da kahverengiye dönüyor. | A19 | 4 |  |
-| 76 | IV. Nisan | Gördükleri renkler de bizimkinden farklı: gözlerinde kırmızı ve yeşil algılayan hücre yok, mavi ve sarıyı algılayanlar var. | B39 | 17 |  |
-| 77 | IV. Nisan | Boran bir gecede ağabey oldu. | KURGU | – | KURGU/soru/rol/espri |
-| 78 | IV. Nisan | Dışarıda kar erirken, yuvanın karanlığında dört küçük yavru anneye sokuluyor ve süt emiyor. | A20 | 4 |  |
-| 79 | IV. Nisan | Yavrular ilk altı hafta çoğunlukla yuvanın içinde kalıyor. | B1 | 9 |  |
-| 80 | IV. Nisan | Kurtlar işbirliğiyle yavru büyütüyor: anne babanın yanında sürünün diğer üyeleri de yavrulara bakıyor. | B23 | 12 |  |
-| 81 | IV. Nisan | Alaska'da bir kurdun tasmasındaki kamera, bir yaşındaki genç bir dişinin anneyle birlikte yavrulara baktığını kaydetti. | B26 | 13 |  |
-| 82 | IV. Nisan | O yavrular bir aydan küçüktü ve anne sütüyle besleniyordu. | B26 | 13 |  |
-| 83 | IV. Nisan | Bir başka kayıtta, bir sürünün babası bir aylık bir yavruyla yuvada oynuyordu. | B26 | 13 |  |
-| 84 | IV. Nisan | Boran da bir yaşında; o da yalnız ağabey değil, muhtemelen yavruların bakıcısı. | B26 | 13 |  |
-| 85 | IV. Nisan | Amerika'da sürü büyüdükçe yavruların hayatta kalma oranı artıyor; küçük sürülerde yardımcıların payı daha da büyük. | B22 | 12 |  |
-| 86 | IV. Nisan | Yavrular beş ile dokuz hafta süt emiyor. | A20 | 4 |  |
-| 87 | IV. Nisan | Sonra aile yemeği midesinde taşıyıp yavruların önüne bırakıyor ve bu düzen üç ay daha sürebiliyor. | A20 | 4 |  |
-| 88 | IV. Nisan | Amerika'daki bir parkta bir yuvada en fazla on bir yavru kaydedilmiş; Asya'nın dört yavrusu yanında küçük kalıyor. | A50 | 4 |  |
-| 89 | IV. Nisan | Üstelik dişi kurt her yıl yavru doğurabiliyor. | A50 | 4 |  |
-| 90 | IV. Nisan | Dört yavrunun hepsi büyüyecek mi? | KURGU | – | KURGU/soru/rol/espri |
-| 91 | IV. Nisan | Aynı parkta yuvadan çıkan yavrular ortalama dört; yıl sonuna doğru bunlardan ortalama üçü hayatta kalıyor. | A21 | 4 |  |
-| 92 | IV. Nisan | Demek ki her yavru ilk kışını göremiyor. | A21 | 4 |  |
-| 93 | IV. Nisan | Yavru kayıplarının bir nedeni hastalık: Amerika'da köpeklerde de görülen bir virüsün salgınları, yavru ölümlerini belirgin biçimde artırmış. | B35 | 12 |  |
-| 94 | IV. Nisan | Bir bölgede kurt sayısı arttıkça yavrular daha az hayatta kalıyor; nedeni muhtemelen komşu sürülerle artan rekabet. | B36 | 12 |  |
-| 95 | IV. Nisan | Yaz geliyor; yavrular yuvanın dışını merak etmeye başlıyor. | KURGU | – | KURGU/soru/rol/espri |
-| 96 | V. Yaz | Yavrular büyüdükçe yuvadan daha uzağa çıkıyor. | A24 | 3 |  |
-| 97 | V. Yaz | Aile onlar için yuvanın dışında bir buluşma yeri seçiyor; biyologlar buna buluşma alanı diyor. | A22 | 4 |  |
-| 98 | V. Yaz | Yemek geldikçe yavrular orada bekliyor. | A20, A22 | 4 |  |
-| 99 | V. Yaz | Bir buluşma alanında geçirilen süre, sürüden sürüye çok değişiyor. | B37 | 17 |  |
-| 100 | V. Yaz | Sen bir genç kurtsun; küçük kardeşlerinin gürültüsü uykunu bölüyor. | KURGU | – | KURGU/soru/rol/espri |
-| 101 | V. Yaz | Yaz, komşu sürüler arasında göreceli bir sakinlik mevsimi; ulumalara neredeyse yalnız aile üyeleri karşılık veriyor. | B13 | 10 |  |
-| 102 | V. Yaz | Bir kurt ortalama saatte sekiz kilometre hızla yürüyor, gerekirse saatte elli altı kilometreye çıkabiliyor. | A23 | 4 |  |
-| 103 | V. Yaz | Yani ağır yürüyen biri gibi görünüyor, ama gerektiğinde bir arabaya yetişiyor. | A23 | 4 |  |
-| 104 | V. Yaz | Asya'nın ailesi hangi topraklarda yaşıyor? | KURGU | – | KURGU/soru/rol/espri |
-| 105 | V. Yaz | Türkiye'de kurdun nerede yaşadığını en çok yükseklik, av bolluğu ve insan etkisi belirliyor. | B33 | 1 |  |
-| 106 | V. Yaz | Kurtlar özellikle Orta ve Doğu Anadolu'yu ve Karadeniz'in dağlık kesimlerini seviyor; Ege'de ve kıyıların çoğunda yoklar. | A2b | 2 |  |
-| 107 | V. Yaz | Kars'ın ormanlı dağları da tam onların sevdiği yerlerden. | KURGU | – | KURGU/soru/rol/espri |
-| 108 | V. Yaz | Bolu ve Düzce'de kurtlar en çok iğne yapraklı ormanları, sonra yapraklı ve karışık ormanları seçti. | B28b | 15 |  |
-| 109 | V. Yaz | Ama bazen sürpriz yapıyorlar: Samsun'daki kurtlar denizden yalnızca yüz seksen metre yükseklikte görüntülendi. | B27 | 14 |  |
-| 110 | V. Yaz | O iki kurt sağlıklı görünüyordu; tüylerinde uyuz belirtisi yoktu. | B27 | 14 |  |
-| 111 | V. Yaz | Hepsi gri değil; aynı parkta kurtların yaklaşık yarısı siyah, yarısı gri. | A46 | 4 |  |
-| 112 | V. Yaz | Siyah rengin geni, köpeklerle çok eski bir karışmadan gelmiş olabilir. | A46 | 4 |  |
-| 113 | V. Yaz | Aynı parkta gri dişilerin yavruları, siyah dişilerinkinden yüzde yirmi beş daha çok hayatta kalmış; nedeni henüz belli değil. | B25 | 12 |  |
-| 114 | V. Yaz | Erkek kurtlar kırk beş ile elli dokuz kilo, dişiler otuz altı ile elli kilo çekiyor. | A51 | 4 |  |
-| 115 | V. Yaz | Türkiye'de sürüler genellikle üç ile beş kurttan oluşuyor. | A45 | 1 |  |
-| 116 | V. Yaz | Amerika'daki parkta sürüler ortalama on kurda yakın, ama geyik avı için en verimli sürü yalnızca dört kurt. | B18 | 11, 17 |  |
-| 117 | V. Yaz | Türkiye'deki kurtların genetik çeşitliliği yüksek, ama bunu ölçen çalışmalar küçük örneklerle yapılmış. | A53 | 1 |  |
-| 118 | V. Yaz | Yaz biterken yavrular iyice büyüdü; peki sonbaharda onları ne bekliyor? | KURGU | – | KURGU/soru/rol/espri |
-| 119 | VI. Sonbahar | Sonbahar; yavrular altı aylık oldu. | KURGU | – | KURGU/soru/rol/espri |
-| 120 | VI. Sonbahar | Artık aileyle birlikte geniş bir alanda dolaşabiliyorlar ve avlanmaya yardım edebiliyorlar. | A24 | 3 |  |
-| 121 | VI. Sonbahar | Yedi sekiz aylık yavrular neredeyse yetişkin boyuna ulaşıyor ve yetişkinlerle birlikte geziyor. | B2 | 9 |  |
-| 122 | VI. Sonbahar | Sonbaharda gerginlik başlıyor: Amerika'daki bir parkta ekimden şubata kadar ulumalara yabancı sürüler daha çok karşılık veriyor. | B13 | 10 |  |
-| 123 | VI. Sonbahar | Aynı aylarda sürüler topraklarında daha geniş dolaşıyor. | B13 | 10 |  |
-| 124 | VI. Sonbahar | Boran bir buçuk yaşına geldi. | KURGU | – | KURGU/soru/rol/espri |
-| 125 | VI. Sonbahar | Bir buçuk ile iki yaş arasında kurtlar tam büyüyor ve iri avı tek başına yakalayabiliyor. | A25 | 3 |  |
-| 126 | VI. Sonbahar | Ailenin sofrası şimdilik orman. | KURGU | – | KURGU/soru/rol/espri |
-| 127 | VI. Sonbahar | Anadolu'da kurdun ana avı yabani domuz ve öteki toynaklı hayvanlar. | B30 | 1, 0 |  |
-| 128 | VI. Sonbahar | Nallıhan'da yeniden doğaya salınan Anadolu yaban koyununu kurtlar pek tercih etmedi. | B41 | 0 |  |
-| 129 | VI. Sonbahar | Orada kurtların kış sofrasında çiftlik hayvanının payı düşük kaldı. | B42 | 0 |  |
-| 130 | VI. Sonbahar | Her kurt ailesi yemeğini ormanda mı buluyor? | KURGU | – | KURGU/soru/rol/espri |
-| 131 | VI. Sonbahar | Büyük yabani av azaldığında kurtlar çöplüklere ve sürülere yönelebiliyor. | A34 | 1 |  |
-| 132 | VI. Sonbahar | Orta ve Doğu Anadolu'da, yabani av az olan yerlerde bu daha yüksek oranda görülüyor. | A36 | 0 |  |
-| 133 | VI. Sonbahar | Kurtlar, kolay av olduğu için evcil hayvan sürülerini takip ediyor. | A35 | 2 |  |
-| 134 | VI. Sonbahar | Hayvanını kaybeden bir çoban için bu büyük bir yıkım; kurt için de kolay avın peşinde köye yaklaşmak riskli. | KURGU | – | KURGU/soru/rol/espri |
-| 135 | VI. Sonbahar | Bir de kurtların yaşam alanı daralıyor. | A42 | 1 |  |
-| 136 | VI. Sonbahar | Kurtları tehdit eden en büyük etkenlerden biri, orman yaşam alanlarının parçalanması. | A60 | 1 |  |
-| 137 | VI. Sonbahar | Orman parçalandıkça ve av azaldıkça, kurt insana daha yakın yaşamak zorunda kalabiliyor. | A42, A34 | 1 |  |
-| 138 | VI. Sonbahar | Avrupa'da hikâye ters yönde işledi: Orta Avrupa'nın birçok yerinde bir zamanlar yok olan kurt, şimdi geri dönüyor. | A3b, B29d | 0, 16 |  |
-| 139 | VI. Sonbahar | İtalya'nın güneyindeki Salento Yarımadası'nda kurt, yüz yıldan uzun bir aradan sonra yeniden göründü. | B29 | 16 |  |
-| 140 | VI. Sonbahar | On yıl içinde kurtların tuttuğu bölgeler iki katından fazla arttı. | B29 | 16 |  |
-| 141 | VI. Sonbahar | Orada da kurtlar geceyi seçiyor; bu, insanla karşılaşma ihtimalini azaltıyor. | B29b | 16 |  |
-| 142 | VI. Sonbahar | Yarımadada yabani av az olduğundan kurtlar çiftlik hayvanlarına da yöneldi; kurtla insanın birlikte yaşaması, uzun süre izlemeyi gerektiriyor. | B29c | 16 |  |
-| 143 | VI. Sonbahar | Kurt ile köpeğin karışması da bilim insanlarının izlediği konulardan biri. | A56 | 1, 2 |  |
-| 144 | VI. Sonbahar | İşte bu yüzden kurdu en çok, köyün kıyısında konuşuyoruz. | KURGU | – | KURGU/soru/rol/espri |
-| 145 | VI. Sonbahar | Boran bu sonbahar uzaktan bir köyün ışıklarını görüyor. | KURGU | – | KURGU/soru/rol/espri |
-| 146 | VI. Sonbahar | Ama bugün oraya inmiyor; ormanda yaşamaya devam ediyor. | KURGU | – | KURGU/soru/rol/espri |
-| 147 | VI. Sonbahar | Fakat bir genç kurdun hayatında en zor sınav, henüz önünde. | KURGU | – | KURGU/soru/rol/espri |
-| 148 | VII. Kış | Kış yeniden geldi ve Boran yirmi aylık. | KURGU | – | KURGU/soru/rol/espri |
-| 149 | VII. Kış | Kurtlar kış uykusuna yatmıyor; kış da onlar için etkin bir mevsim. | B38 | 17 |  |
-| 150 | VII. Kış | Amerika'daki bir parkta kurtlar ortalama iki yaşında sürüden ayrılıyor; bu yaş bir ile dört arasında değişebiliyor. | A26 | 4 |  |
-| 151 | VII. Kış | Neden ayrılıyorlar? | KURGU | – | KURGU/soru/rol/espri |
-| 152 | VII. Kış | Kurtlar iki yaş civarında ürüyebiliyor, ama sürüde genellikle tek bir üreyen çift var. | A26b | 3 |  |
-| 153 | VII. Kış | Eş arayan genç kurt, sürüde yer boşalmadıkça doğduğu yerden ayrılmak zorunda. | A26b, B3 | 3, 9 |  |
-| 154 | VII. Kış | Ayrılışların çoğu sonbahara ve kışa denk geliyor. | A28 | 3 |  |
-| 155 | VII. Kış | Sen bir genç kurtsun ve bütün hayatını bu toprakta geçirdin. | A27 | 3 |  |
-| 156 | VII. Kış | Ayrılmak, memleketten ayrılmak gibi: dışarıda yollar, yabancı sürüler ve insanlar var. | A27 | 3 |  |
-| 157 | VII. Kış | Kurtlar çoğu zaman aynı cinsiyetten kardeşleriyle birlikte yola çıkıyor, ama Boran'ın kardeşleri henüz çok küçük. | B17 | 11 |  |
-| 158 | VII. Kış | Boran bir gece ailesine son kez bakıyor, sonra yola çıkıyor. | KURGU | – | KURGU/soru/rol/espri |
-| 159 | VII. Kış | Önünde karla kaplı bir sırt, arkasında ailesinin giderek uzaklaşan kokusu var. | KURGU | – | KURGU/soru/rol/espri |
-| 160 | VII. Kış | Kurtlar bir günde kırk sekiz kilometreye kadar yürüyebiliyor. | B5 | 9 |  |
-| 161 | VII. Kış | Boran günlerini yiyecek ve eş arayarak geçiriyor. | A29 | 3 |  |
-| 162 | VII. Kış | Üçüncü gecesinde bir dere yatağını izliyor, burnu hep yerde: ya bir iz ya bir koku arıyor. | A29 | 3 |  |
-| 163 | VII. Kış | Kars'ta kurtların dışkılarında küçük memeli kemikleri çıkmıştı; Boran da bu gece küçük bir avla yetiniyor. | A32 | 2 |  |
-| 164 | VII. Kış | Uzakta bir yol görünüyor; farlar karı bir an aydınlatıyor ve Boran ters yöne dönüyor. | A27, A9 | 3, 6 |  |
-| 165 | VII. Kış | Bolu ve Düzce'nin ortasından Türkiye'nin en işlek karayolları geçiyor; kurtlar yine de yola uzak ormanları seçiyor. | B28 | 15 |  |
-| 166 | VII. Kış | Gün ağarırken ormanın kıyısında bir köyün dumanı beliriyor, ama Boran yönünü değiştiriyor. | A9 | 6 |  |
-| 167 | VII. Kış | Eşini en çok ulumayla arıyor, bir de kokuyla. | A29 | 3 |  |
-| 168 | VII. Kış | Boran açık bir vadiye çıkıyor; burada ulumasının sesi on altı kilometreye kadar gidebilir. | A12 | 4, 3 |  |
-| 169 | VII. Kış | Bir ağaç dibinde yabancı bir kurdun kokusuna rastlıyor. | A10, A44 | 3, 4 |  |
-| 170 | VII. Kış | Koku ona o kurdun cinsiyetini, ne yediğini ve ne kadar önce geçtiğini anlatıyor. | A10 | 3 |  |
-| 171 | VII. Kış | Yabancı topraklarda işaretli bir sınır olabilir. | A44 | 4 |  |
-| 172 | VII. Kış | Uluma iki ucu keskin: eş bulmaya yarıyor, ama bazen kurdun başını derde de sokabiliyor. | B14, A29 | 10, 3 |  |
-| 173 | VII. Kış | Eş bulmak ne kadar sürer? Bölgedeki ayrılma çağındaki genç kurtların sayısına da bağlı. | A59 | 3 |  |
-| 174 | VII. Kış | Boran ne kadar yol gidecek? | KURGU | – | KURGU/soru/rol/espri |
-| 175 | VII. Kış | İtalya Alpleri'nde genç kurtlar düz çizgide ortalama altmış altı kilometre gitti; en uzunu beş yüz on yedi. | A30 | 8 |  |
-| 176 | VII. Kış | Slovenya'da tasma takılan bir erkek kurt Avusturya üzerinden yürüyüp İtalya'ya geçti ve orada bir dişiyle yerleşti. | A30b | 8 |  |
-| 177 | VII. Kış | Amerika'da bir Meksika kurdu iki ayda en az bin iki yüz kilometre yürüdü. | A31 | 3 |  |
-| 178 | VII. Kış | Üstelik kuzeye gidip sonra doğduğu topraklara geri döndü. | A31 | 3 |  |
-| 179 | VII. Kış | Çoğu genç kurt bu kadar uzağa gitmiyor. | KURGU | – | KURGU/soru/rol/espri |
-| 180 | VII. Kış | Amerika'daki parkta kurtlar ortalama dört beş yıl yaşıyor; kaydedilen en yaşlı kurt on iki buçuk yaşına kadar yaşadı. | A38, B40 | 4, 17 |  |
-| 181 | VII. Kış | Yolculuk tehlikeli: orada tasmalı kurtların çoğu sonunda rakip sürülerin elinde ölmüş. | A37 | 4 |  |
-| 182 | VII. Kış | Bazı kurtlar eş bulup yeni bir sürü kuruyor. | A43 | 3 |  |
-| 183 | VII. Kış | Bazıları uzun süre eş bulamıyor ve zaman zaman doğduğu sürüye geri dönüyor. | A52 | 3 |  |
-| 184 | VII. Kış | Yine de yabanda kurt nüfusunun sağlığı, genç kurtların ayrılmasına ve yeni sürüler kurmasına bağlı. | A58 | 3 |  |
-| 185 | VII. Kış | Komşu kurt sürüleri arasında sürekli gen akışı var; bunun sürmesi için ormanların birbirine bağlı kalması önemli. | A60b | 1 |  |
-| 186 | VII. Kış | Boran gecenin içinde ulumaya başlıyor. | KURGU | – | KURGU/soru/rol/espri |
-| 187 | VII. Kış | Çok uzaklardan bir ses karşılık veriyor mu? Hikâye bunu açık bırakıyor. | KURGU | – | KURGU/soru/rol/espri |
-| 188 | VII. Kış | Peki bir gün yolunda bir kurt belirirse ne yapmalısın? | KURGU | – | KURGU/soru/rol/espri |
-| 189 | VIII. Karşılaşma | Amerika'daki bir parkta hiçbir kurt bugüne kadar bir insana saldırmadı. | A39 | 4 |  |
-| 190 | VIII. Karşılaşma | Ama kurt, insandan yemek bulmaya alışırsa durum değişebiliyor. | A39 | 4 |  |
-| 191 | VIII. Karşılaşma | Kurt yaklaşırsa koşma; yaklaşma, boyunu uzat ve yavaşça geri çekil. | A40 | 6, 5, 7 |  |
-| 192 | VIII. Karşılaşma | Asla besleme. | A40, A39 | 6, 5, 7, 4 |  |
-| 193 | VIII. Karşılaşma | Tuhaf davranan bir kurt gördüysen, bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne haber ver. | A41 | 4 |  |
-| 194 | VIII. Karşılaşma | Çoğu zaman gerisini kurt kendisi hallediyor: uzaklaşıyor. | A9 | 6 |  |
-| 195 | VIII. Karşılaşma | Dört iz de aynı yere çıkıyor: kurt geceyi seçiyor, insandan kaçıyor, kokuyla ve ulumayla konuşuyor, geniş alanda yaşıyor. | A7, A9, A10, A12, A13 | 4, 6, 3 |  |
-| 196 | VIII. Karşılaşma | Bu bir Anadolu kurdu. | KURGU | – | KURGU/soru/rol/espri |
-| 197 | VIII. Karşılaşma | Tahminen altı ile sekiz bin tanesi var ve bir kısmı, köyünün kıyısında yaşıyor olabilir. | A1 | 0 |  |
-| 198 | VIII. Karşılaşma | Sen onu görmedin; ama o belki seni çoktan fark etti. | A11 | 4 |  |
-| 199 | VIII. Karşılaşma | Boran'ın hikâyesi bir yıl sürdü, ama dişi kurt her yıl yavru doğurabildiği için bu döngü yeniden başlayabilir. | A50 | 4 |  |
-| 200 | VIII. Karşılaşma | Asya ile Yağız'ın yuvası, nisanda yeniden dolabilir. | A50, A17 | 4 |  |
-| 201 | VIII. Karşılaşma | Görmemek, orada olmamak demek değil. | KURGU | – | KURGU/soru/rol/espri |
-| 202 | VIII. Karşılaşma | Senin oralarda kurda ne derler? | KURGU | – | KURGU/soru/rol/espri |
-| 203 | VIII. Karşılaşma | Köyünün adını da yorumlara yaz. | KURGU | – | KURGU/soru/rol/espri |
-| 204 | VIII. Karşılaşma | Sıradaki komşu: kapının önünde mırlayan, sana en tanıdık gelen hayvan; peki onu gerçekten tanıyor musun? | KURGU | – | KURGU/soru/rol/espri |
-| 205 | VIII. Karşılaşma | Komşunu tanı. | KURGU | – | KURGU/soru/rol/espri |
+| 28 | I. Karlı Bir Gece | İnsanla karşılaşmak her zaman iyi bitmiyor: Kars'ta vericili kurtların bir kısmına araba çarptı, bir kısmı silahla öldürüldü. | A33 | 2 |  |
+| 29 | I. Karlı Bir Gece | Peki kurt, seni görmeden de fark edebilir mi? | KURGU | – | KURGU/soru/rol/espri |
+| 30 | II. Burun ve Mesafe | Üçüncü iz: burun. | KURGU | – | KURGU/soru/rol/espri |
+| 31 | II. Burun ve Mesafe | Boran bir ağacın dibinde durup burnunu toprağa yaklaştırıyor. | A10 | 3 |  |
+| 32 | II. Burun ve Mesafe | Bir kokudan, başka bir kurdun cinsiyetini, ne yediğini ve kokunun ne kadar önce bırakıldığını okuyabiliyor. | A10 | 3 |  |
+| 33 | II. Burun ve Mesafe | Kurdun burnunun insanınkinden binlerce kat güçlü olduğu tahmin ediliyor. | A11 | 4 |  |
+| 34 | II. Burun ve Mesafe | Yani sen kurdu göremeden, o seni çoktan koklamış olabilir. | A11 | 4 |  |
+| 35 | II. Burun ve Mesafe | Bir de ses var: kurtlar ulumayla haber veriyor, topraklarını duyuruyor ve sürünün ne zaman toplanacağını ayarlıyor. | A12 | 4, 3 |  |
+| 36 | II. Burun ve Mesafe | Amerika'daki bir parkta ulumalar ormanda on bir, açık alanda on altı kilometre öteden duyulabiliyor. | A12 | 4, 3 |  |
+| 37 | II. Burun ve Mesafe | Dördüncü iz: mesafe. | KURGU | – | KURGU/soru/rol/espri |
+| 38 | II. Burun ve Mesafe | Aynı parkta bir ailenin yaşam alanı ortalama dört yüz yirmi sekiz kilometrekare. | A13 | 4 |  |
+| 39 | II. Burun ve Mesafe | Komşu sürülerin alanları üst üste binebiliyor, ama aynı yeri aynı anda kullanmıyorlar. | B7 | 9 |  |
+| 40 | II. Burun ve Mesafe | Kuzeybatı Anadolu'da iki bölgede yapılan bir çalışmada sürü büyüklüğü iki üç kurttan sekiz kurda kadar değişti. | A14 | 0 |  |
+| 41 | II. Burun ve Mesafe | Av bol, insan az olan yerde sürüler daha büyüktü. | A14 | 0 |  |
+| 42 | II. Burun ve Mesafe | Amerika'daki parkta kaydedilen en büyük sürü otuz yedi kurttu; Boran'ın ailesi üç kurt. | A55 | 4 |  |
+| 43 | II. Burun ve Mesafe | Demek ki kurt yok değil: gecenin, utangaçlığın, burnun ve mesafenin arkasında. | KURGU | – | KURGU/soru/rol/espri |
+| 44 | II. Burun ve Mesafe | Tamam, hayalet gibi yaşıyorlar; peki bu gizli hayatta bir aile ne zaman büyür? | KURGU | – | KURGU/soru/rol/espri |
+| 45 | III. Şubat | Şubat ortası. | KURGU | – | KURGU/soru/rol/espri |
+| 46 | III. Şubat | Amerika'daki bir parkta kurtlar tam bu sırada çiftleşiyor ve çoğunlukla tek eşli yaşıyorlar. | A17 | 4 |  |
+| 47 | III. Şubat | Dişi kurt yılda yalnızca bir kez, yaklaşık bir hafta boyunca çiftleşmeye hazır oluyor. | B19 | 11 |  |
+| 48 | III. Şubat | Asya ile Yağız omuz omuza yürüyor; bir ağaç dibine idrar bırakıp sınırı işaretliyor, Boran da onları uzaktan izliyor. | A44 | 4 |  |
+| 49 | III. Şubat | Aile topraklarını ulumayla da koruyor; başka sürüler için bu işaretler ve ulumalar, sınırı gösteren bir tabela gibi. | A44 | 4 |  |
+| 50 | III. Şubat | Şubat aynı zamanda ulumanın mevsimi. | B10 | 10 |  |
+| 51 | III. Şubat | Amerika'daki bir parkta on bir binden fazla uluma kaydedildi; şubatta ulumalar mayısa göre dört kat daha sıktı. | B10 | 10 |  |
+| 52 | III. Şubat | Kurtların neden uluduğunun hepsi bilinmiyor; tehlikeyi haber vermek ve ayrı düşen aile üyesini bulmak nedenler arasında. | B9 | 9 |  |
+| 53 | III. Şubat | Kurtların takvimi kâğıda gerek duymuyor: şubatta düğün, nisanda doğum. | A17 | 4 |  |
+| 54 | III. Şubat | Gebelik altmış üç gün sürüyor. | A17 | 4 |  |
+| 55 | III. Şubat | Kışın bu aile ne yiyor? | KURGU | – | KURGU/soru/rol/espri |
+| 56 | III. Şubat | Kars'ta büyük yabani av az; dışkılarda çoğunlukla küçük memelilerin ve ölü evcil hayvanların kemikleri çıkmış. | A32 | 2 |  |
+| 57 | III. Şubat | Kars'taki kurtlar, KuzeyDoğa'nın dışkı incelemesine göre, dev avlara değil daha mütevazı bir sofraya yöneliyor. | A32 | 2 |  |
+| 58 | III. Şubat | Nallıhan'da araştırmacılar birkaç kış boyunca iki bölgede yüzden fazla kurt dışkısı toplayıp inceledi. | B31 | 0 |  |
+| 59 | III. Şubat | O dağlarda bin metrenin üstünde kar, bazı kışlarda bir aydan uzun yerde kaldı. | B32 | 0 |  |
+| 60 | III. Şubat | Bir kurda hayatta kalmak için günde ortalama üç kilo et gerekiyor. | A48 | 4 |  |
+| 61 | III. Şubat | Bir öğünde de ağırlığının yüzde on beşi ile yirmisi kadar yiyebiliyor. | A48 | 4 |  |
+| 62 | III. Şubat | Sofranın bir de misafirleri var. | KURGU | – | KURGU/soru/rol/espri |
+| 63 | III. Şubat | Amerika'daki bir parkta kuzgunlar ve saksağanlar kurdun artıklarına neredeyse hemen geliyor, çakallar biraz sonra yaklaşıyor. | A47 | 4 |  |
+| 64 | III. Şubat | Ayılar kurtları kovmaya çalışıyor ve çoğunlukla başarılı oluyor; kısacası bir kurdun ardında birçok hayvan yemek bekliyor. | A47 | 4 |  |
+| 65 | III. Şubat | Asya bu sırada yuva yeri arıyor. | KURGU | – | KURGU/soru/rol/espri |
+| 66 | III. Şubat | Amerika'daki yuvalar büyük bir kökün, kayanın ya da yamacın altına kazılıyor; girişi bir tünel, içi geniş bir oda. | A18 | 4 |  |
+| 67 | III. Şubat | Sen bir kurt yavrususun ve nisanda böyle bir yuvanın karanlığında doğacaksın. | KURGU | – | KURGU/soru/rol/espri |
+| 68 | IV. Nisan | Nisan ortası; Amerika'daki bir parkta yavrular çoğunlukla bu sıralarda doğuyor. | A17 | 4 |  |
+| 69 | IV. Nisan | Asya'nın yuvasında dört yavru var ve gözleri kapalı. | A19 | 4 |  |
+| 70 | IV. Nisan | Gözlerini on iki ile on dört gün sonra açacaklar. | A19 | 4 |  |
+| 71 | IV. Nisan | İlk bakışlarının rengi mavi olacak, çünkü kurt yavruları mavi gözlü doğuyor. | A19 | 4 |  |
+| 72 | IV. Nisan | Büyüdükçe bu renk açık sarıya, altına ya da kahverengiye dönüyor. | A19 | 4 |  |
+| 73 | IV. Nisan | Boran bir gecede ağabey oldu. | KURGU | – | KURGU/soru/rol/espri |
+| 74 | IV. Nisan | Dışarıda kar erirken, yuvanın karanlığında dört küçük yavru anneye sokuluyor ve süt emiyor. | A20 | 4 |  |
+| 75 | IV. Nisan | Yavrular ilk altı hafta çoğunlukla yuvanın içinde kalıyor. | B1 | 9 |  |
+| 76 | IV. Nisan | Kurtlar işbirliğiyle yavru büyütüyor: anne babanın yanında sürünün diğer üyeleri de yavrulara bakıyor. | B23 | 12 |  |
+| 77 | IV. Nisan | Alaska'da bir kurdun tasmasındaki kamera, bir yaşındaki genç bir dişinin anneyle birlikte yavrulara baktığını kaydetti. | B26 | 13 |  |
+| 78 | IV. Nisan | O yavrular bir aydan küçüktü ve anne sütüyle besleniyordu. | B26 | 13 |  |
+| 79 | IV. Nisan | Bir başka kayıtta, bir sürünün babası bir aylık bir yavruyla yuvada oynuyordu. | B26 | 13 |  |
+| 80 | IV. Nisan | Boran da bir yaşında; o da yalnız ağabey değil, muhtemelen yavruların bakıcısı. | B26 | 13 |  |
+| 81 | IV. Nisan | Aynı parkta sürü büyüdükçe yavruların hayatta kalma oranı artıyor; küçük sürülerde yardımcıların payı daha da büyük. | B22 | 12 |  |
+| 82 | IV. Nisan | Yavrular beş ile dokuz hafta süt emiyor. | A20 | 4 |  |
+| 83 | IV. Nisan | Sonra aile yemeği midesinde taşıyıp yavruların önüne bırakıyor ve bu düzen üç ay daha sürebiliyor. | A20 | 4 |  |
+| 84 | IV. Nisan | Amerika'daki bir parkta bir yuvada en fazla on bir yavru kaydedilmiş; Asya'nın dört yavrusu yanında küçük kalıyor. | A50 | 4 |  |
+| 85 | IV. Nisan | Üstelik dişi kurt her yıl yavru doğurabiliyor. | A50 | 4 |  |
+| 86 | IV. Nisan | Dört yavrunun hepsi büyüyecek mi? | KURGU | – | KURGU/soru/rol/espri |
+| 87 | IV. Nisan | Aynı parkta yuvadan çıkan yavrular ortalama dört; yıl sonuna doğru bunlardan ortalama üçü hayatta kalıyor. | A21 | 4 |  |
+| 88 | IV. Nisan | Demek ki her yavru ilk kışını göremiyor. | A21 | 4 |  |
+| 89 | IV. Nisan | Yavru kayıplarının bir nedeni hastalık: aynı parkta köpeklerde de görülen bir virüsün salgınları, yavru ölümlerini belirgin biçimde artırmış. | B35 | 12 |  |
+| 90 | IV. Nisan | Bir bölgede kurt sayısı arttıkça yavrular daha az hayatta kalıyor; nedeni muhtemelen komşu sürülerle artan rekabet. | B36 | 12 |  |
+| 91 | IV. Nisan | Yaz geliyor; yavrular yuvanın dışını merak etmeye başlıyor. | KURGU | – | KURGU/soru/rol/espri |
+| 92 | V. Yaz | Yavrular büyüdükçe yuvadan daha uzağa çıkıyor. | A24 | 3 |  |
+| 93 | V. Yaz | Aile onlar için yuvanın dışında bir buluşma yeri seçiyor; biyologlar buna buluşma alanı diyor. | A22 | 4 |  |
+| 94 | V. Yaz | Yemek geldikçe yavrular orada bekliyor. | A20, A22 | 4 |  |
+| 95 | V. Yaz | Sen bir genç kurtsun; küçük kardeşlerinin gürültüsü uykunu bölüyor. | KURGU | – | KURGU/soru/rol/espri |
+| 96 | V. Yaz | Yaz, komşu sürüler arasında göreceli bir sakinlik mevsimi; ulumalara neredeyse yalnız aile üyeleri karşılık veriyor. | B13 | 10 |  |
+| 97 | V. Yaz | Amerika'daki parkta bir kurt ortalama saatte sekiz kilometre hızla yürüyor, kısa mesafede saatte elli kilometreyi aşabiliyor. | A23 | 4 |  |
+| 98 | V. Yaz | Asya'nın ailesi hangi topraklarda yaşıyor? | KURGU | – | KURGU/soru/rol/espri |
+| 99 | V. Yaz | Türkiye'de kurdun nerede yaşadığını en çok yükseklik, av bolluğu ve insan etkisi belirliyor. | B33 | 1 |  |
+| 100 | V. Yaz | Kurtlar özellikle Orta ve Doğu Anadolu'yu ve Karadeniz'in dağlık kesimlerini seviyor. | A2b | 2 |  |
+| 101 | V. Yaz | Ege'de ve kıyıların çoğunda çok seyrekler ya da hiç yoklar. | A2b | 2 |  |
+| 102 | V. Yaz | Kars da kurdun yaşadığı Doğu Anadolu illerinden biri. | A2b | 2 |  |
+| 103 | V. Yaz | Bolu ve Düzce'de kurtlar en çok iğne yapraklı ormanları, sonra yapraklı ve karışık ormanları seçti. | B28b | 15 |  |
+| 104 | V. Yaz | Ama bazen sürpriz yapıyorlar: Samsun'daki kurtlar denizden yalnızca yüz seksen metre yükseklikte görüntülendi. | B27 | 14 |  |
+| 105 | V. Yaz | Hepsi gri değil; aynı parkta kurtların yaklaşık yarısı siyah, yarısı gri. | A46 | 4 |  |
+| 106 | V. Yaz | Siyah rengin geni, köpeklerle çok eski bir karışmadan gelmiş olabilir. | A46 | 4 |  |
+| 107 | V. Yaz | Aynı parkta gri dişilerin yavruları, siyah dişilerinkinden yüzde yirmi beş daha çok hayatta kalmış; nedeni henüz belli değil. | B25 | 12 |  |
+| 108 | V. Yaz | Türkiye'de sürüler genellikle üç ile beş kurttan oluşuyor. | A45 | 1 |  |
+| 109 | V. Yaz | Amerika'daki parkta sürüler ortalama on kurda yakın, ama geyik avı için en verimli sürü yalnızca dört kurt. | B18 | 11, 17 |  |
+| 110 | V. Yaz | Türkiye'deki kurtların genetik çeşitliliği yüksek, ama bunu ölçen çalışmalar küçük örneklerle yapılmış. | A53 | 1 |  |
+| 111 | V. Yaz | Yaz biterken yavrular iyice büyüdü; peki sonbaharda onları ne bekliyor? | KURGU | – | KURGU/soru/rol/espri |
+| 112 | VI. Sonbahar | Sonbahar; yavrular altı aylık oldu. | KURGU | – | KURGU/soru/rol/espri |
+| 113 | VI. Sonbahar | Artık aileyle birlikte geniş bir alanda dolaşabiliyorlar ve avlanmaya yardım edebiliyorlar. | A24 | 3 |  |
+| 114 | VI. Sonbahar | Yedi sekiz aylık yavrular neredeyse yetişkin boyuna ulaşıyor ve yetişkinlerle birlikte geziyor. | B2 | 9 |  |
+| 115 | VI. Sonbahar | Sonbaharda gerginlik başlıyor: Amerika'daki bir parkta ekimden şubata kadar ulumalara yabancı sürüler daha çok karşılık veriyor. | B13 | 10 |  |
+| 116 | VI. Sonbahar | Aynı aylarda sürüler topraklarında daha geniş dolaşıyor. | B13 | 10 |  |
+| 117 | VI. Sonbahar | Boran bir buçuk yaşına geldi. | KURGU | – | KURGU/soru/rol/espri |
+| 118 | VI. Sonbahar | Bir buçuk ile iki yaş arasında kurtlar tam büyüyor ve iri avı tek başına yakalayabiliyor. | A25 | 3 |  |
+| 119 | VI. Sonbahar | Ailenin sofrası şimdilik orman. | KURGU | – | KURGU/soru/rol/espri |
+| 120 | VI. Sonbahar | Yabani av bol olan yerlerde, Nallıhan'da olduğu gibi, kurdun ana avı yabani domuz ve öteki toynaklı hayvanlar. | B30 | 1, 0 |  |
+| 121 | VI. Sonbahar | Nallıhan'da yeniden doğaya salınan Anadolu yaban koyununu kurtlar pek tercih etmedi. | B41 | 0 |  |
+| 122 | VI. Sonbahar | Orada kurtların kış sofrasında çiftlik hayvanının payı düşük kaldı. | B42 | 0 |  |
+| 123 | VI. Sonbahar | Bunda yabani av, çobanlar ve koruma köpeklerinin rol oynamış olabileceği düşünülüyor. | B43 | 0 |  |
+| 124 | VI. Sonbahar | Her kurt ailesi yemeğini ormanda mı buluyor? | KURGU | – | KURGU/soru/rol/espri |
+| 125 | VI. Sonbahar | Büyük yabani av azaldığında kurtlar çöplüklere ve sürülere yönelebiliyor. | A34 | 1 |  |
+| 126 | VI. Sonbahar | Orta ve Doğu Anadolu'da, yabani av az olan yerlerde bu daha yüksek oranda görülüyor. | A36 | 0 |  |
+| 127 | VI. Sonbahar | Bir uzmana göre kurtlar, kolay av olduğu için evcil hayvan sürülerini takip edebiliyor. | A35 | 2 |  |
+| 128 | VI. Sonbahar | Hayvanını kaybeden bir çoban için bu büyük bir yıkım; kurt için de kolay avın peşinde köye yaklaşmak riskli. | KURGU | – | KURGU/soru/rol/espri |
+| 129 | VI. Sonbahar | Bir de kurtların yaşam alanı daralıyor. | A42 | 1 |  |
+| 130 | VI. Sonbahar | Kurtları tehdit eden en büyük etkenlerden biri, orman yaşam alanlarının parçalanması. | A60 | 1 |  |
+| 131 | VI. Sonbahar | Orman parçalandıkça ve av azaldıkça, kurt insana daha yakın yaşamak zorunda kalabiliyor. | A42, A34 | 1 |  |
+| 132 | VI. Sonbahar | Avrupa'da hikâye ters yönde işledi: Orta Avrupa'nın birçok yerinde bir zamanlar yok olan kurt, şimdi geri dönüyor. | A3b, B29d | 0, 16 |  |
+| 133 | VI. Sonbahar | İtalya'nın güneyindeki Salento Yarımadası'nda kurt, yüz yıldan uzun bir aradan sonra yeniden göründü. | B29 | 16 |  |
+| 134 | VI. Sonbahar | Orada da kurtlar geceyi seçiyor; bu, insanla karşılaşma ihtimalini azaltıyor. | B29b | 16 |  |
+| 135 | VI. Sonbahar | Yarımadada yabani av az olduğundan kurtlar çiftlik hayvanlarına da yöneldi; kurtla insanın birlikte yaşaması, uzun süre izlemeyi gerektiriyor. | B29c | 16 |  |
+| 136 | VI. Sonbahar | Kurt ile köpeğin karışması da bilim insanlarının izlediği konulardan biri. | A56 | 1, 2 |  |
+| 137 | VI. Sonbahar | İşte bu yüzden kurdu en çok, köyün kıyısında konuşuyoruz. | KURGU | – | KURGU/soru/rol/espri |
+| 138 | VI. Sonbahar | Boran bu sonbahar uzaktan bir köyün ışıklarını görüyor. | KURGU | – | KURGU/soru/rol/espri |
+| 139 | VI. Sonbahar | Ama bugün oraya inmiyor; ormanda yaşamaya devam ediyor. | KURGU | – | KURGU/soru/rol/espri |
+| 140 | VI. Sonbahar | Fakat bir genç kurdun hayatında en zor sınav, henüz önünde. | KURGU | – | KURGU/soru/rol/espri |
+| 141 | VII. Kış | Kış yeniden geldi ve Boran yirmi aylık. | KURGU | – | KURGU/soru/rol/espri |
+| 142 | VII. Kış | Amerika'daki bir parkta kurtlar ortalama iki yaşında sürüden ayrılıyor; bu yaş bir ile dört arasında değişebiliyor. | A26 | 4 |  |
+| 143 | VII. Kış | Neden ayrılıyorlar? | KURGU | – | KURGU/soru/rol/espri |
+| 144 | VII. Kış | Kurtlar iki yaş civarında ürüyebiliyor, ama sürüde genellikle tek bir üreyen çift var. | A26b | 3 |  |
+| 145 | VII. Kış | Eş arayan genç kurt, sürüde yer boşalmadıkça doğduğu yerden ayrılmak zorunda. | A26b, B3 | 3, 9 |  |
+| 146 | VII. Kış | Ayrılışların çoğu sonbahara ve kışa denk geliyor. | A28 | 3 |  |
+| 147 | VII. Kış | Sen bir genç kurtsun ve bütün hayatını bu toprakta geçirdin. | A27 | 3 |  |
+| 148 | VII. Kış | Ayrılmak, memleketten ayrılmak gibi: dışarıda yollar, yabancı sürüler ve insanlar var. | A27 | 3 |  |
+| 149 | VII. Kış | Kurtlar çoğu zaman aynı cinsiyetten kardeşleriyle birlikte yola çıkıyor, ama Boran'ın kardeşleri henüz çok küçük. | B17 | 11 |  |
+| 150 | VII. Kış | Boran bir gece ailesine son kez bakıyor, sonra yola çıkıyor. | KURGU | – | KURGU/soru/rol/espri |
+| 151 | VII. Kış | Önünde karla kaplı bir sırt, arkasında ailesinin giderek uzaklaşan kokusu var. | KURGU | – | KURGU/soru/rol/espri |
+| 152 | VII. Kış | Kurtlar bir günde kırk sekiz kilometreye kadar yürüyebiliyor. | B5 | 9 |  |
+| 153 | VII. Kış | Boran günlerini yiyecek ve eş arayarak geçiriyor. | A29 | 3 |  |
+| 154 | VII. Kış | Üçüncü gecesinde bir dere yatağını izliyor, burnu hep yerde: ya bir iz ya bir koku arıyor. | A29 | 3 |  |
+| 155 | VII. Kış | Kars'ta kurtların dışkılarında küçük memeli kemikleri çıkmıştı; Boran da bu gece küçük bir avla yetiniyor. | A32 | 2 |  |
+| 156 | VII. Kış | Uzakta bir yol görünüyor; farlar karı bir an aydınlatıyor ve Boran ters yöne dönüyor. | A27, A9 | 3, 6 |  |
+| 157 | VII. Kış | Bolu ve Düzce'nin ortasından Türkiye'nin en işlek karayolları geçiyor; kurtlar yine de yola uzak ormanları seçiyor. | B28 | 15 |  |
+| 158 | VII. Kış | Gün ağarırken ormanın kıyısında bir köyün dumanı beliriyor, ama Boran yönünü değiştiriyor. | A9 | 6 |  |
+| 159 | VII. Kış | Eşini en çok ulumayla arıyor, bir de kokuyla. | A29 | 3 |  |
+| 160 | VII. Kış | Boran açık bir vadiye çıkıyor; Amerika'daki ölçümlere göre ulumanın sesi burada on altı kilometreye kadar gidebilir. | A12 | 4, 3 |  |
+| 161 | VII. Kış | Bir ağaç dibinde yabancı bir kurdun kokusuna rastlıyor. | A10, A44 | 3, 4 |  |
+| 162 | VII. Kış | Koku ona o kurdun cinsiyetini, ne yediğini ve ne kadar önce geçtiğini anlatıyor. | A10 | 3 |  |
+| 163 | VII. Kış | Yabancı topraklarda işaretli bir sınır olabilir. | A44 | 4 |  |
+| 164 | VII. Kış | Uluma iki ucu keskin: eş bulmaya yarıyor, ama bazen kurdun başını derde de sokabiliyor. | B14, A29 | 10, 3 |  |
+| 165 | VII. Kış | Eş bulmak ne kadar sürer? Bölgedeki ayrılma çağındaki genç kurtların sayısına da bağlı. | A59 | 3 |  |
+| 166 | VII. Kış | Boran ne kadar yol gidecek? | KURGU | – | KURGU/soru/rol/espri |
+| 167 | VII. Kış | İtalya Alpleri'nde genetik izlemeyle yeniden yakalanan kurtlar düz çizgide en az ortalama altmış altı kilometre uzaklaştı. | A30 | 8 |  |
+| 168 | VII. Kış | En uzun yolculuk en az beş yüz on yedi kilometreydi. | A30 | 8 |  |
+| 169 | VII. Kış | Slovenya'da tasma takılan bir erkek kurt Avusturya üzerinden yürüyüp İtalya'ya geçti ve orada bir dişiyle yerleşti. | A30b | 8 |  |
+| 170 | VII. Kış | Amerika'da bir Meksika kurdu iki ayda gittiği yolla en az bin iki yüz kilometre kat etti. | A31 | 3 |  |
+| 171 | VII. Kış | Üstelik kuzeye gidip sonra doğduğu topraklara geri döndü. | A31 | 3 |  |
+| 172 | VII. Kış | Çoğu genç kurt bu kadar uzağa gitmiyor. | KURGU | – | KURGU/soru/rol/espri |
+| 173 | VII. Kış | Amerika'daki parkta kurtlar ortalama dört beş yıl yaşıyor; kaydedilen en yaşlı kurt on iki buçuk yaşına kadar yaşadı. | A38, B40 | 4, 17 |  |
+| 174 | VII. Kış | Yellowstone'da tasmalı kurtların çoğu sonunda rakip sürülerin elinde ölmüş; yabancı topraklar tehlikeli. | A37 | 4 |  |
+| 175 | VII. Kış | Bazı kurtlar eş bulup yeni bir sürü kuruyor. | A43 | 3 |  |
+| 176 | VII. Kış | Bazıları uzun süre eş bulamıyor ve zaman zaman doğduğu sürüye geri dönüyor. | A52 | 3 |  |
+| 177 | VII. Kış | Yine de yabanda kurt nüfusunun sağlığı, genç kurtların ayrılmasına ve yeni sürüler kurmasına bağlı. | A58 | 3 |  |
+| 178 | VII. Kış | Komşu kurt sürüleri arasında sürekli gen akışı var; bunun sürmesi için ormanların birbirine bağlı kalması önemli. | A60b | 1 |  |
+| 179 | VII. Kış | Boran gecenin içinde ulumaya başlıyor. | KURGU | – | KURGU/soru/rol/espri |
+| 180 | VII. Kış | Çok uzaklardan bir ses karşılık veriyor mu? Hikâye bunu açık bırakıyor. | KURGU | – | KURGU/soru/rol/espri |
+| 181 | VII. Kış | Peki bir gün yolunda bir kurt belirirse ne yapmalısın? | KURGU | – | KURGU/soru/rol/espri |
+| 182 | VIII. Karşılaşma | Yellowstone'da hiçbir kurt bugüne kadar bir insana saldırmadı, ama başka yerlerde çok az sayıda saldırı olmuş. | A39 | 4 |  |
+| 183 | VIII. Karşılaşma | Kurt, insandan yemek bulmaya alışırsa durum değişebiliyor. | A39 | 4 |  |
+| 184 | VIII. Karşılaşma | Amerikan milli park rehberlerine göre kurt sana yaklaşırsa koşma ve sırtını dönme; dik dur, boyunu uzat. | A40 | 6, 5, 7 |  |
+| 185 | VIII. Karşılaşma | Kollarını sallayıp yüksek sesle konuş, çocukları yanında tut. | A40 | 6, 5, 7 |  |
+| 186 | VIII. Karşılaşma | Kurt çok yakındaysa yüzü ona dönük, yavaşça geri çekil. | A40 | 6, 5, 7 |  |
+| 187 | VIII. Karşılaşma | Asla besleme. | A40, A39 | 6, 5, 7, 4 |  |
+| 188 | VIII. Karşılaşma | Tuhaf davranan bir kurt gördüysen, bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne haber ver. | A41 | 4 |  |
+| 189 | VIII. Karşılaşma | Kurtlar genellikle insandan kaçınır, ama yine de uzak durmak en doğrusu; mümkünse uzaktan izle. | A9 | 6 |  |
+| 190 | VIII. Karşılaşma | Bir yaban hayvanı ısırır ya da tırmalarsa yarayı hemen bol su ve sabunla uzun uzun yıka. | B44 | 18 |  |
+| 191 | VIII. Karşılaşma | Sonra vakit kaybetmeden sağlık kuruluşuna başvur. | B44 | 18 |  |
+| 192 | VIII. Karşılaşma | Dört iz de aynı yere çıkıyor: kurt geceyi seçiyor, insandan kaçıyor, kokuyla ve ulumayla konuşuyor, geniş alanda yaşıyor. | A7, A9, A10, A12, A13 | 4, 6, 3 |  |
+| 193 | VIII. Karşılaşma | Bu bir Anadolu kurdu. | KURGU | – | KURGU/soru/rol/espri |
+| 194 | VIII. Karşılaşma | Tahminen altı ile sekiz bin tanesi var ve bir kısmı, köyünün kıyısında yaşıyor olabilir. | A1 | 0 |  |
+| 195 | VIII. Karşılaşma | Sen onu görmedin; ama o belki seni çoktan fark etti. | A11 | 4 |  |
+| 196 | VIII. Karşılaşma | Boran'ın hikâyesi bir yıl sürdü, ama dişi kurt her yıl yavru doğurabildiği için bu döngü yeniden başlayabilir. | A50 | 4 |  |
+| 197 | VIII. Karşılaşma | Asya ile Yağız'ın yuvası, nisanda yeniden dolabilir. | A50, A17 | 4 |  |
+| 198 | VIII. Karşılaşma | Görmemek, orada olmamak demek değil. | KURGU | – | KURGU/soru/rol/espri |
+| 199 | VIII. Karşılaşma | Senin oralarda kurda ne derler? | KURGU | – | KURGU/soru/rol/espri |
+| 200 | VIII. Karşılaşma | Köyünün adını da yorumlara yaz. | KURGU | – | KURGU/soru/rol/espri |
+| 201 | VIII. Karşılaşma | Sıradaki komşu: kapının önünde mırlayan, sana en tanıdık gelen hayvan; peki onu gerçekten tanıyor musun? | KURGU | – | KURGU/soru/rol/espri |
+| 202 | VIII. Karşılaşma | Komşunu tanı. | KURGU | – | KURGU/soru/rol/espri |
 
 ## Ekran kartı notları (30–45 sn'de bir sayı/kıyas; yalnız doğrulanmış sayılar; küçük satırda kaynak)
 | Cümle no | Kart metni | Küçük satır |
 |---|---|---|
-| 3 | %64 | Türkiye'nin kurt yaşayan alanı (uzman tahmini) |
+| 3 | Büyük bölümü | Türkiye'de kurt yaşayan alan (uzman tahmini) |
 | 4 | 6.000–8.000 | Anadolu'daki kurt sayısı (tahmin) |
 | 8 | 2011 | Türkiye'de ilk kurt uydu vericisi, Sarıkamış |
-| 13 | 3 kurt | Temsilî aile: Asya, Yağız, Boran (kurgu) |
-| 18 | 41 vericili kurt | Sarıkamış, iki bin yirmi üçe kadar |
-| 21 | 1.402 gece | İtalya'nın güneyinde fotokapan izlemesi |
+| 14 | 3 kurt | Temsilî aile: Asya, Yağız, Boran (kurgu) |
+| 19 | 41 vericili kurt | Sarıkamış, iki bin yirmi üçe kadar |
+| 22 | 1.402 gece | İtalya'nın güneyinde fotokapan izlemesi |
 | 27 | 132 gün, 1 görüntü | Samsun, üç fotokapan |
-| 34 | 2–3 hafta | Kurt kokusunun işaret olarak kaldığı süre (Yellowstone) |
-| 38 | 11 km orman · 16 km açık | Uluma ne kadar uzaktan duyulur (Yellowstone) |
-| 42 | 2–3 kurt ↔ 4–8 kurt | Nallıhan'da sürü büyüklüğü |
-| 48 | 1 hafta | Dişi kurdun yılda bir kez çiftleşmeye hazır olduğu süre (Yellowstone) |
-| 52 | 4 kat | Şubatta uluma, mayısa göre (Yellowstone) |
-| 56 | 63 gün | Kurtlarda gebelik (Yellowstone) |
-| 62 | 3 kilo/gün | Bir kurdun günlük et ihtiyacı (Yellowstone) |
-| 68 | Kök · kaya · yamaç | Kurt yuvası nereye kazılır (Yellowstone) |
-| 73 | 12–14 gün | Yavru gözünü açıncaya kadar |
-| 79 | 6 hafta | Yavruların yuvada kaldığı süre (ABD Milli Park Servisi) |
-| 86 | 5–9 hafta | Süt emme süresi (Yellowstone) |
-| 91 | 4,4 → 3,2 | Yuvadan çıkan yavru → yıl sonu (Yellowstone) |
-| 97 | Buluşma alanı | Yuvadan sonra yavruların ana üssü |
-| 102 | 8 km/s yürüyüş · 56 km/s en yüksek | Kurdun hızı (Yellowstone) |
-| 109 | 180 m | Samsun: kurdun görüntülendiği yükseklik |
-| 113 | %25 | Gri dişilerin yavru sağ kalımı siyah dişilerden fazla (Yellowstone) |
-| 116 | 4 kurt | Geyik avı için en verimli sürü büyüklüğü (Yellowstone) |
-| 125 | 1,5–2 yaş | Tam büyüme ve tek başına iri av |
-| 131 | Av azalınca | Çöplüğe ve sürüye yönelme (Anadolu) |
-| 138 | 100+ yıl | Salento (İtalya): kurt yüz yıldan uzun aradan sonra döndü |
-| 143 | Kurt × köpek | Melezleşme izleniyor |
-| 150 | 2 yaş (1–4) | Sürüden ayrılma yaşı (Yellowstone ortalama) |
-| 157 | Kardeşlerle yolculuk | Yellowstone'da çoğu sürü böyle kuruldu |
-| 160 | 48 km/gün | Kurdun bir günde yürüyebileceği en uzun mesafe |
-| 165 | En işlek yollar | Bolu–Düzce: kurtlar yola uzak yerleri seçiyor |
-| 175 | 66 km ortalama · 8–517 km | İtalya Alpleri'nde düz çizgi mesafe |
-| 177 | 1.200+ km / 2 ay | Meksika kurdu (ABD) |
-| 180 | 12,5 yıl | Yellowstone: kayıtlı en yaşlı kurt |
-| 184 | Yeni sürüler | Gençlerin ayrılması nüfusu sağlıklı tutar |
-| 195 | 4 iz | Saat · insan · burun · mesafe |
+| 36 | 11 km orman · 16 km açık | Uluma ne kadar uzaktan duyulur (Yellowstone) |
+| 40 | 2–3 kurt ↔ 4–8 kurt | Nallıhan'da sürü büyüklüğü |
+| 47 | 1 hafta | Dişi kurdun yılda bir kez çiftleşmeye hazır olduğu süre (Yellowstone) |
+| 51 | 4 kat | Şubatta uluma, mayısa göre (Yellowstone) |
+| 54 | 63 gün | Kurtlarda gebelik (Yellowstone) |
+| 60 | 3 kilo/gün | Bir kurdun günlük et ihtiyacı (Yellowstone) |
+| 66 | Kök · kaya · yamaç | Kurt yuvası nereye kazılır (Yellowstone) |
+| 70 | 12–14 gün | Yavru gözünü açıncaya kadar |
+| 75 | 6 hafta | Yavruların yuvada kaldığı süre (ABD Milli Park Servisi) |
+| 82 | 5–9 hafta | Süt emme süresi (Yellowstone) |
+| 87 | 4,4 → 3,2 | Yuvadan çıkan yavru → yıl sonu (Yellowstone) |
+| 93 | Buluşma alanı | Yuvadan sonra yavruların ana üssü |
+| 97 | 8 km/s yürüyüş · 50+ km/s kısa mesafe | Kurdun hızı (Yellowstone) |
+| 104 | 180 m | Samsun: kurdun görüntülendiği yükseklik |
+| 107 | %25 | Gri dişilerin yavru sağ kalımı siyah dişilerden fazla (Yellowstone) |
+| 109 | 4 kurt | Geyik avı için en verimli sürü büyüklüğü (Yellowstone) |
+| 118 | 1,5–2 yaş | Tam büyüme ve tek başına iri av |
+| 125 | Av azalınca | Çöplüğe ve sürüye yönelme (Anadolu) |
+| 132 | 100+ yıl | Salento (İtalya): kurt yüz yıldan uzun aradan sonra döndü |
+| 136 | Kurt × köpek | Melezleşme izleniyor |
+| 142 | 2 yaş (1–4) | Sürüden ayrılma yaşı (Yellowstone ortalama) |
+| 149 | Kardeşlerle yolculuk | Yellowstone'da çoğu sürü böyle kuruldu |
+| 152 | 48 km/gün | Kurdun bir günde yürüyebileceği en uzun mesafe |
+| 157 | En işlek yollar | Bolu–Düzce: kurtlar yola uzak yerleri seçiyor |
+| 167 | 66 km ortalama · 8–517 km | İtalya Alpleri'nde düz çizgi, en az mesafe |
+| 170 | 1.200+ km yol / 2 ay | Meksika kurdu (ABD) |
+| 173 | 12,5 yıl | Yellowstone: kayıtlı en yaşlı kurt |
+| 177 | Yeni sürüler | Gençlerin ayrılması nüfusu sağlıklı tutar |
+| 192 | 4 iz | Saat · insan · burun · mesafe |
 
 ### Kart aralıkları (tahmini zaman = sözcük sayısı / 2,3 + 0,35 sn; seslendirme sonrası rapor.json'la yeniden hesaplanır)
 | Cümle no | Zaman | Önceki karttan | Kart |
 |---|---|---|---|
-| 3 | 0:05 | 0 sn | %64 |
+| 3 | 0:05 | 0 sn | Büyük bölümü |
 | 4 | 0:11 | 6 sn | 6.000–8.000 |
-| 8 | 0:33 | 21 sn | 2011 |
-| 13 | 1:02 | 28 sn | 3 kurt |
-| 18 | 1:28 | 26 sn | 41 vericili kurt |
-| 21 | 1:47 | 18 sn | 1.402 gece |
-| 27 | 2:22 | 35 sn | 132 gün, 1 görüntü |
-| 34 | 2:55 | 32 sn | 2–3 hafta |
-| 38 | 3:15 | 20 sn | 11 km orman · 16 km açık |
-| 42 | 3:34 | 19 sn | 2–3 kurt ↔ 4–8 kurt |
-| 48 | 4:07 | 32 sn | 1 hafta |
-| 52 | 4:31 | 24 sn | 4 kat |
-| 56 | 4:56 | 24 sn | 63 gün |
-| 62 | 5:27 | 30 sn | 3 kilo/gün |
-| 68 | 5:57 | 29 sn | Kök · kaya · yamaç |
-| 73 | 6:24 | 26 sn | 12–14 gün |
-| 79 | 6:55 | 30 sn | 6 hafta |
-| 86 | 7:34 | 38 sn | 5–9 hafta |
-| 91 | 7:58 | 23 sn | 4,4 → 3,2 |
-| 97 | 8:30 | 32 sn | Buluşma alanı |
-| 102 | 8:54 | 24 sn | 8 km/s yürüyüş · 56 km/s en yüksek |
-| 109 | 9:32 | 38 sn | 180 m |
-| 113 | 9:52 | 20 sn | %25 |
-| 116 | 10:11 | 18 sn | 4 kurt |
-| 125 | 10:56 | 44 sn | 1,5–2 yaş |
-| 131 | 11:22 | 26 sn | Av azalınca |
-| 138 | 11:59 | 37 sn | 100+ yıl |
-| 143 | 12:31 | 31 sn | Kurt × köpek |
-| 150 | 13:01 | 30 sn | 2 yaş (1–4) |
-| 157 | 13:34 | 32 sn | Kardeşlerle yolculuk |
-| 160 | 13:51 | 16 sn | 48 km/gün |
-| 165 | 14:19 | 27 sn | En işlek yollar |
-| 175 | 15:09 | 50 sn | 66 km ortalama · 8–517 km |
-| 177 | 15:25 | 15 sn | 1.200+ km / 2 ay |
-| 180 | 15:38 | 13 sn | 12,5 yıl |
-| 184 | 16:01 | 22 sn | Yeni sürüler |
-| 195 | 16:51 | 50 sn | 4 iz |
+| 8 | 0:37 | 25 sn | 2011 |
+| 14 | 1:11 | 33 sn | 3 kurt |
+| 19 | 1:38 | 26 sn | 41 vericili kurt |
+| 22 | 1:56 | 18 sn | 1.402 gece |
+| 27 | 2:29 | 32 sn | 132 gün, 1 görüntü |
+| 36 | 3:16 | 47 sn | 11 km orman · 16 km açık |
+| 40 | 3:35 | 19 sn | 2–3 kurt ↔ 4–8 kurt |
+| 47 | 4:11 | 35 sn | 1 hafta |
+| 51 | 4:36 | 24 sn | 4 kat |
+| 54 | 4:55 | 19 sn | 63 gün |
+| 60 | 5:25 | 30 sn | 3 kilo/gün |
+| 66 | 5:55 | 29 sn | Kök · kaya · yamaç |
+| 70 | 6:17 | 21 sn | 12–14 gün |
+| 75 | 6:40 | 23 sn | 6 hafta |
+| 82 | 7:20 | 39 sn | 5–9 hafta |
+| 87 | 7:44 | 23 sn | 4,4 → 3,2 |
+| 93 | 8:16 | 32 sn | Buluşma alanı |
+| 97 | 8:36 | 20 sn | 8 km/s yürüyüş · 50+ km/s kısa mesafe |
+| 104 | 9:13 | 36 sn | 180 m |
+| 107 | 9:28 | 15 sn | %25 |
+| 109 | 9:40 | 12 sn | 4 kurt |
+| 118 | 10:25 | 44 sn | 1,5–2 yaş |
+| 125 | 10:59 | 34 sn | Av azalınca |
+| 132 | 11:38 | 38 sn | 100+ yıl |
+| 136 | 12:05 | 27 sn | Kurt × köpek |
+| 142 | 12:30 | 25 sn | 2 yaş (1–4) |
+| 149 | 13:03 | 32 sn | Kardeşlerle yolculuk |
+| 152 | 13:20 | 16 sn | 48 km/gün |
+| 157 | 13:48 | 27 sn | En işlek yollar |
+| 167 | 14:39 | 51 sn | 66 km ortalama · 8–517 km |
+| 170 | 15:00 | 20 sn | 1.200+ km yol / 2 ay |
+| 173 | 15:14 | 14 sn | 12,5 yıl |
+| 177 | 15:37 | 23 sn | Yeni sürüler |
+| 192 | 16:54 | 76 sn | 4 iz |
 
 ## Kullanılmayan / çekinceli bilgiler
 - Slavc, OR-7, Mezguashe ve 1.600 km haberleri: kullanılmadı (ikincil / doğrulanmadı).
