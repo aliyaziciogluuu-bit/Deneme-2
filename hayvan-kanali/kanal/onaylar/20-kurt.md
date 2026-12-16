@@ -19,3 +19,6 @@
 - 17.12.2026 01:39 KARAR (kanal sahibi "Kadın sesli olanı yükleyelim"): m1b-kurt-yasli-kadin yüklenecek; erkek sesli m1-kurt-yasli yüklenmeyecek. Öneri 17 Ara 13:00 Planla (günün 4. yayını; kanal sahibi şimdi paylaşmak istedi). Değiştirilmiş içerik Evet, çocuklara özel Hayır. Ses kararı: Melo tarzı duygusal hikâyelerde kadın ses (Sulafat).
 
 - 17.12.2026 01:47 UYGULANDI: kanal sahibi m1b-kurt-yasli-kadin Shorts'unu yükledi ("Tamam, yükledim"); planlanan saat kanal sahibinde (öneri 17 Ara 13:00). 24 saat sonra izlenme ve izlemeye devam oranı istenecek.
+
+## 17.12.2026 02:24 – 20-kurt seslendirme kontrolü
+- KONTROL ET 7 cümle large-v3 ile ikinci kez dinlendi. 057, 126, 049: yalnız ses tanıma yazım farkı (temiz). 020, 050, 052, 160 yeniden okutuldu (≈0,04 $, 3 $ seslendirme onayı içinde): 050 ve 052 fark 0. 020 "alacasından" → "alacısından", 160 "ağarırken" → "ağrırken" duyuluyor (nadir kelime / ünlü kısalması); dinleme listesine.

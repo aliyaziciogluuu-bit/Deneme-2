@@ -141,10 +141,11 @@
  },
  "020": {
   "yazi": "Boran'ın vardiyası şafaktan önce ve akşam alacasından sonra yoğunlaşıyor; karanlıkta da çok iyi görüyor.",
-  "duyulan": "Buranın vardiyası şafaktan önce ve akşam alıcısından sonra yoğunlaşıyor. Karanlıkta da çok iyi görüyor.",
-  "hata": 2,
-  "sure": 5.7,
-  "uygun": false
+  "duyulan": "Boran'ın vardiyası şafaktan önce ve akşam alacısından sonra yoğunlaşıyor. Karanlıkta da çok iyi görüyor.",
+  "hata": 1,
+  "sure": 6.19,
+  "uygun": false,
+  "tek_basina": true
  },
  "021": {
   "yazi": "İtalya'nın güneyinde kameralar bin dört yüz iki gece bekledi; kurtlar ve yabani av hayvanları ağırlıkla geceleri etkindi.",
@@ -351,10 +352,11 @@
  },
  "050": {
   "yazi": "Amerika'daki bir parkta on bir binden fazla uluma kaydedildi; şubatta ulumalar mayısa göre dört kat daha sıktı.",
-  "duyulan": "Amerika'da gibi parkta 11.000'den fazla oluma kaydedildi. Şubatta olumalar Mayıs'a göre 4 kat daha sıktı.",
-  "hata": 4,
-  "sure": 6.64,
-  "uygun": false
+  "duyulan": "Amerika'daki bir parkta 11.000'den fazla uluma kaydedildi. Şubatta ulumalar Mayıs'a göre 4 kat daha sıktı.",
+  "hata": 0,
+  "sure": 6.57,
+  "uygun": true,
+  "tek_basina": true
  },
  "051": {
   "yazi": "Uluma saatleri de belli: kurtlar akşam ve sabaha karşı daha sık uluyor.",
@@ -365,10 +367,11 @@
  },
  "052": {
   "yazi": "Kurtların neden uluduğunun hepsi bilinmiyor; tehlikeyi haber vermek ve ayrı düşen aile üyesini bulmak nedenler arasında.",
-  "duyulan": "Kurtların neden olduğunun hepsi bilinmiyor. Tehlikeyi haber vermek ve ayrı düşen aile öyesini bulmak nedenler arasında.",
-  "hata": 2,
-  "sure": 7.04,
-  "uygun": false
+  "duyulan": "Kurtların neden uluduğunun hepsi bilinmiyor. Tehlikeyi haber vermek ve ayrı düşen aile üyesini bulmak nedenler arasında.",
+  "hata": 0,
+  "sure": 7.7,
+  "uygun": true,
+  "tek_basina": true
  },
  "053": {
   "yazi": "Kurtların takvimi kâğıda gerek duymuyor: şubatta düğün, nisanda doğum.",
@@ -1121,10 +1124,11 @@
  },
  "160": {
   "yazi": "Gün ağarırken ormanın kıyısında bir köyün dumanı beliriyor, ama Boran yönünü değiştiriyor.",
-  "duyulan": "Günü ağırırken ormanın kıyısında bir köyün dumanı beliriyor ama Boran yönünü değiştiriyor.",
-  "hata": 2,
-  "sure": 4.86,
-  "uygun": false
+  "duyulan": "Gün ağrırken ormanın kıyısında bir köyün dumanı beliriyor ama Boran yönünü değiştiriyor.",
+  "hata": 1,
+  "sure": 5.13,
+  "uygun": false,
+  "tek_basina": true
  },
  "161": {
   "yazi": "Eşini en çok ulumayla arıyor, bir de kokuyla.",
