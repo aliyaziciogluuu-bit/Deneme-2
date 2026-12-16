@@ -36,6 +36,7 @@ Her denetçi kendi ölçütlerini 0–10 arası puanlar; ağırlıklı toplam 10
 | 18-ak-leylek | 2 | 2026-12-15 | 9.0 | 9.0 | 8.0 | 8.0 | 8.0 | yok | 7.0 | 7.0 | 8.0 | **81.1** | TESLİM |
 | 19-kirpi-hikaye | 2 | 2026-12-15 | 7.0 | 8.0 | 8.0 | 8.0 | 8.0 | yok | 8.0 | 7.0 | 9.0 | **77.4** | DÜZELTME |
 | 19-kirpi-hikaye | 3 | 2026-12-15 | 8.0 | 9.0 | 8.0 | 8.0 | 8.0 | yok | 8.0 | 7.0 | 9.0 | **80.5** | TESLİM |
+| 19-kirpi-hikaye | 4 | 2026-12-16 | 9.0 | 9.0 | 8.0 | 8.0 | 8.0 | yok | 8.0 | 7.0 | 9.0 | **82.6** | TESLİM |
 | deneme-3d/z10-boyun-citlatma | 2 | 2026-12-05 | 9.0 | 9.0 | 7.0 | 9.0 | 8.0 | 8.0 | 8.0 | 9.0 | 9.0 | **83.5** | TESLİM |
 | deneme-3d/z11-donan-el-kar | 2 | 2026-12-06 | 9.0 | 9.0 | 8.0 | 8.0 | 9.0 | 8.0 | 8.0 | 8.0 | 8.0 | **84.0** | TESLİM |
 | deneme-3d/z12-horoz-sagir | 2 | 2026-12-07 | 9.0 | 9.0 | 8.0 | 9.0 | 9.0 | 8.0 | 8.0 | 9.0 | 9.0 | **86.5** | TESLİM (çok iyi) |
@@ -78,7 +79,7 @@ Hedef: her ölçütte ilk turda 9. Bir ölçüt yerinde sayıyorsa dersler defte
 
 | Ölçüt | 02-ev-kertenkelesi | 03-kirpi | 04-yarasa | 05-baykus | 06-karga | 07-kirlangic | 08-kara-kurbagasi | 09-yilan-inek | 16-kangal-kurt | 17-boz-ayi | 18-ak-leylek | 19-kirpi-hikaye | deneme-3d/z10-boyun-citlatma | deneme-3d/z11-donan-el-kar | deneme-3d/z12-horoz-sagir | deneme-3d/z13-mikrodalga-su | deneme-3d/z14-yara-yalatma | deneme-3d/z15-yilbasi-fisek-kopek | deneme-3d/z16-hapsirik-goz | deneme-3d/z6-cam-kese-bocegi | deneme-3d/z9-sivilce-ucgen | z8-hapsirik-tutma |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Doğruluk ve kaynak | 6 → 8 | 9 | 8 | 6 → 9 | 8 | 9 | 8 | 8 | 8 | 9 | 9 | 7 → 8 | 9 | 9 | 9 | 9 | 8 → 9 | 9 | 8 | 8 | 9 | 8 |
+| Doğruluk ve kaynak | 6 → 8 | 9 | 8 | 6 → 9 | 8 | 9 | 8 | 8 | 8 | 9 | 9 | 7 → 9 | 9 | 9 | 9 | 9 | 8 → 9 | 9 | 8 | 8 | 9 | 8 |
 | Güvenlik ve çekinceler | 7 → 8 | 9 | 8 | 5 → 9 | 9 | 8 | 8 | 8 | 8 | 9 | 9 | 8 → 9 | 9 | 9 | 9 | 9 | 9 | 9 | 8 | 9 | 8 | 9 |
 | Giriş ve izleyici tutma | 6 → 8 | 8 | 8 | 7 → 8 | 9 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 7 | 8 | 8 → 9 | 8 | 7 → 8 | 8 → 9 | 8 | 8 | 8 | 8 |
 | Anlatım ve Türkçe | 8 | 8 | 8 | 8 | 9 | 8 | 9 | 8 | 8 | 7 | 8 | 8 | 9 | 8 | 9 | 8 | 8 | 7 → 9 | 8 | 8 | 8 | 8 |

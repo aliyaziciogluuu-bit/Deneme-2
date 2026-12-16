@@ -6,12 +6,12 @@ YouTube Studio (masaüstü), kanal: Avludaki Komşular. Saatler İstanbul saati.
 
 KESİN YASAKLAR: hiçbir videoyu silme; yayındaki ya da planlı videoyu yeniden yükleme; "Şimdi yayınla" yok; planlı videoyu "Herkese açık"a çevirme; başka planlı videoların tarih/saatini değiştirme; başlıklara (aşağıda yazanlar dışında) dokunma; reklam/tanıtım (Promote, Kitle büyütme) açma; Google Ads'e dokunma. Studio'da bir şey yazılandan farklıysa uydurma, DUR ve raporla.
 
-DOSYALAR: Google Drive → teslim → "19-kirpi-hikaye (PC yükleme)" klasörü (https://drive.google.com/drive/folders/1u3iFyrgqPncoiOmiubZI1P_vtk6sDifl), 64 dosya.
+DOSYALAR: Google Drive → teslim → "19-kirpi-hikaye v2 (PC yükleme)" klasörü (https://drive.google.com/drive/folders/13EfB1XE5Z5SdAu4bh5ecyCeXoDtl7F-c), 64 dosya. "ESKİ - KULLANMA" adlı klasöre DOKUNMA.
   Klasörün TAMAMINI indir (zip gelirse aç), hepsi tek klasörde dursun. Sonra o klasörde: powershell -ExecutionPolicy Bypass -File BIRLESTIR.ps1
   "TAMAM" ve "Butun dosyalar birlestirildi ve dogrulandi." görmelisin. BOZUK/Eksik parça derse o parçayı yeniden indir, tekrar çalıştır; yine olmazsa DUR, raporla.
   Birleştikten sonra klasörde olmalı:
-  kirpi-hikaye-video.mp4 (9:22, ~405 MB) · kirpi-hikaye-kucuk-resim-A.jpg (KIŞA KAÇ GRAM?) · kirpi-hikaye-kucuk-resim-B.jpg (ASIL SINAV BİR TARTI) · kirpi-hikaye-altyazi.srt · kirpi-hikaye-yukleme.txt
-  Video 9:22 değilse DUR.
+  kirpi-hikaye-video.mp4 (9:20, ~400 MB) · kirpi-hikaye-kucuk-resim-A.jpg (KIŞA KAÇ GRAM?) · kirpi-hikaye-kucuk-resim-B.jpg (ASIL SINAV BİR TARTI) · kirpi-hikaye-altyazi.srt · kirpi-hikaye-yukleme.txt
+  Video 9:20 değilse DUR.
 
 === GÖREV 0 — ÇAKIŞMA KONTROLÜ (önce) ===
 İçerikler → süzgeç "Planlandı" → ekran görüntüsü al.
