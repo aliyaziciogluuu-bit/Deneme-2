@@ -120,7 +120,7 @@
     "son": 1516,
     "tur": 2,
     "baslik": "Snowy Village Cabin",
-    "alt": "Snowfall & Crackling Fireplace",
+    "alt": "Snowfall & Crackling Wood Stove",
     "ses_kazanc": 7.5
   },
   "shorts2": {
@@ -131,8 +131,8 @@
     "y": 380,
     "y_son": 320,
     "ses_tohum": 7,
-    "baslik": "[METİN]",
-    "alt": "[METİN]",
+    "baslik": "POV: snowed in with nowhere to be",
+    "alt": "snow over the village below",
     "ses_kazanc": 7.5
   },
   "kar_yogunluk": 1.6,

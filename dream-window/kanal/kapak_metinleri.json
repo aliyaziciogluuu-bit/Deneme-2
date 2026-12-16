@@ -1,7 +1,7 @@
 {
   "03-christmas-cabin": [
     "CHRISTMAS CABIN",
-    "Snowfall & Fireplace"
+    "Snowfall & Wood Stove"
   ],
   "05-snowy-library": [
     "WINTER LIBRARY",
@@ -61,7 +61,7 @@
   ],
   "19-castle-library": [
     "CASTLE LIBRARY",
-    "Snowfall & Fireplace"
+    "Snowfall & Wood Stove"
   ],
   "20-lake-cabin": [
     "RAINY LAKE CABIN",
@@ -69,7 +69,7 @@
   ],
   "21-paris-apartment": [
     "SNOWY PARIS APARTMENT",
-    "Snowfall & Fireplace"
+    "Snowfall & Wood Stove"
   ],
   "22-tokyo-apartment": [
     "RAINY TOKYO APARTMENT",
@@ -113,6 +113,6 @@
   ],
   "34-snowy-village-cabin": [
     "SNOWY VILLAGE CABIN",
-    "Snowfall & Fireplace"
+    "Snowfall & Wood Stove"
   ]
 }
