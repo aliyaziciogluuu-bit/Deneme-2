@@ -1,6 +1,6 @@
 # Footage lisansları (Pexels) - 18-ak-leylek
 
-Son güncelleme: 15.12.2026 20:44 (İstanbul).
+Son güncelleme: 16.12.2026 (İstanbul); 8 yeni parça eklendi.
 
 Pexels Lisansı: ücretsiz, ticari kullanım ve değişiklik serbest; atıf zorunlu değil, açıklamada yazarlar listelenir.
 
@@ -148,7 +148,15 @@ Kaynak: vidIQ find_broll aracı (Pexels). Tüm parçalar 1920x1080, 30 fps, H.26
 | px_yuva_w.mp4 | https://www.pexels.com/video/storks-nesting-on-chimney-under-bright-blue-sky-35339712/ | Efrem Efre | 11.50–15.47 | kesildi, ses kaldırıldı, 30 fps, H.264 |
 | px_yuva_x.mp4 | https://www.pexels.com/video/stork-nesting-in-mazury-poland-32690865/ | Mateusz Max Maksiak | 26.50–30.50 | kesildi, ses kaldırıldı, 30 fps, H.264 |
 | px_yuva_y.mp4 | https://www.pexels.com/video/european-white-stork-nesting-in-mazury-poland-32690867/ | Mateusz Max Maksiak | 10.50–14.50 | kesildi, ses kaldırıldı, 30 fps, H.264 |
+| px_ucus_b.mp4 | https://www.pexels.com/video/flock-of-birds-soaring-in-clear-blue-sky-31161100/ | Akın Akdağ | 0.30–4.30 | dikeyden 16:9 kırpıldı, ölçeklendi, ses kaldırıldı, 30 fps, H.264 |
+| px_ucus_c.mp4 | https://www.pexels.com/video/flock-of-birds-soaring-in-clear-blue-sky-31161100/ | Akın Akdağ | 7.00–11.00 | dikeyden 16:9 kırpıldı, ölçeklendi, ses kaldırıldı, 30 fps, H.264 |
+| px_suru_i.mp4 | https://www.pexels.com/video/a-flock-of-birds-flying-in-the-blue-sky-28119343/ | Sibel Kubaş | 0.50–4.50 | dikeyden 16:9 kırpıldı, ölçeklendi, ses kaldırıldı, 30 fps, H.264 |
+| px_suru_j.mp4 | https://www.pexels.com/video/a-flock-of-birds-flying-in-the-blue-sky-28119343/ | Sibel Kubaş | 9.00–13.00 | dikeyden 16:9 kırpıldı, ölçeklendi, ses kaldırıldı, 30 fps, H.264 |
+| px_portekiz_a.mp4 | https://www.pexels.com/video/white-storks-nesting-on-a-chimney-in-portugal-35708790/ | Efrem Efre | 0.50–4.50 | dikeyden 16:9 kırpıldı, ölçeklendi, ses kaldırıldı, 30 fps, H.264 |
+| px_portekiz_b.mp4 | https://www.pexels.com/video/white-storks-nesting-on-a-chimney-in-portugal-35708790/ | Efrem Efre | 8.50–12.50 | dikeyden 16:9 kırpıldı, ölçeklendi, ses kaldırıldı, 30 fps, H.264 |
+| px_yavru_o.mp4 | https://www.pexels.com/video/stork-nesting-on-transmission-tower-in-bright-sky-32730864/ | Doctor Unface | 0.50–4.50 | dikeyden 16:9 kırpıldı, ölçeklendi, ses kaldırıldı, 30 fps, H.264 |
+| px_yavru_p.mp4 | https://www.pexels.com/video/stork-nesting-on-transmission-tower-in-bright-sky-32730864/ | Doctor Unface | 4.00–8.00 | dikeyden 16:9 kırpıldı, ölçeklendi, ses kaldırıldı, 30 fps, H.264 |
 
 ## Açıklamaya eklenecek yazar listesi
 
-Stok görüntüler: Pexels — Andrey Kirievskiy, AP Vibes, cnrdmroglu, Denis LEFEVRE, Efrem Efre, Ekaterina Roshchina, Engin Akyurt, Evgeniya Usenok, Gokhan Ergin Eryildir, Grzegorz Piotrowski, Ivan A, Jozef Papp, K, kaboompics, Mabel Amber, Marc K, Mateusz Max Maksiak, Michal Petráš, Mike Tyurin, Nicky Pe, Nikola Tomašić, Okan Demiray, Pixabay, Sururi Ballıdağ Director, Vladimir Srajber, 정규송 Nui MALAMA.
+Stok görüntüler: Pexels — Andrey Kirievskiy, AP Vibes, cnrdmroglu, Denis LEFEVRE, Akın Akdağ, Doctor Unface, Efrem Efre, Ekaterina Roshchina, Engin Akyurt, Evgeniya Usenok, Gokhan Ergin Eryildir, Grzegorz Piotrowski, Ivan A, Jozef Papp, K, kaboompics, Mabel Amber, Marc K, Mateusz Max Maksiak, Michal Petráš, Mike Tyurin, Nicky Pe, Nikola Tomašić, Okan Demiray, Pixabay, Sibel Kubaş, Sururi Ballıdağ Director, Vladimir Srajber, 정규송 Nui MALAMA.

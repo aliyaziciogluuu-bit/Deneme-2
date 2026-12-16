@@ -728,7 +728,7 @@
    "n": 2,
    "gorseller": [
     {
-     "klip": "px_yavru_g",
+     "klip": "px_yavru_o",
      "a": [
       0.5,
       0.5,
@@ -742,7 +742,7 @@
      "pay": 4.357
     },
     {
-     "klip": "px_yavru_i",
+     "klip": "px_yavru_p",
      "a": [
       0.5,
       0.5,
@@ -817,7 +817,7 @@
      "pay": 4.372
     },
     {
-     "klip": "px_suru_f",
+     "klip": "px_ucus_b",
      "a": [
       0.5,
       0.5,
@@ -831,7 +831,7 @@
      "pay": 4.372
     },
     {
-     "klip": "px_yakin_a",
+     "klip": "px_ucus_c",
      "a": [
       0.5,
       0.5,
@@ -939,7 +939,7 @@
      "pay": 3.623
     },
     {
-     "klip": "px_yuva_g",
+     "klip": "px_suru_i",
      "a": [
       0.5,
       0.5,
@@ -1075,7 +1075,7 @@
      "pay": 4.132
     },
     {
-     "klip": "px_diger_q",
+     "klip": "px_suru_j",
      "a": [
       0.5,
       0.5,
@@ -1136,7 +1136,7 @@
      "pay": 3.939
     },
     {
-     "klip": "px_yuruyus_g",
+     "klip": "px_suru_i",
      "a": [
       0.5,
       0.5,
@@ -1183,7 +1183,7 @@
      "pay": 3.539
     },
     {
-     "klip": "px_yavru_m",
+     "klip": "px_yavru_o",
      "a": [
       0.5,
       0.5,
@@ -1230,7 +1230,7 @@
      "pay": 4.076
     },
     {
-     "klip": "px_yavru_l",
+     "klip": "px_yavru_p",
      "a": [
       0.5,
       0.5,
@@ -1559,7 +1559,7 @@
      "pay": 4.6
     },
     {
-     "klip": "px_yuva_f",
+     "klip": "px_portekiz_a",
      "a": [
       0.5,
       0.5,
@@ -1667,7 +1667,7 @@
      "pay": 4.096
     },
     {
-     "klip": "px_diger_l",
+     "klip": "px_portekiz_b",
      "a": [
       0.5,
       0.5,
