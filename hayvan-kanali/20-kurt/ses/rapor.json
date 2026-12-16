@@ -789,5 +789,208 @@
   "hata": 0,
   "sure": 4.5,
   "uygun": true
+ },
+ "113": {
+  "yazi": "Sonbahar; yavrular altı aylık oldu.",
+  "duyulan": "Sonbahar. Yavrular 6 aylık oldu.",
+  "hata": 0,
+  "sure": 2.6,
+  "uygun": true
+ },
+ "114": {
+  "yazi": "Artık aileyle birlikte geniş bir alanda dolaşabiliyorlar ve avlanmaya yardım edebiliyorlar.",
+  "duyulan": "Artık aileyle birlikte geniş bir alanda dolaşabiliyorlar ve avlanmaya yardım edebiliyorlar.",
+  "hata": 0,
+  "sure": 5.4,
+  "uygun": true
+ },
+ "115": {
+  "yazi": "Yedi sekiz aylık yavrular neredeyse yetişkin boyuna ulaşıyor ve yetişkinlerle birlikte geziyor.",
+  "duyulan": "7-8 aylık yavrular neredeyse yetişkin boyuna ulaşıyor ve yetişkinlerle birlikte geziyor.",
+  "hata": 0,
+  "sure": 5.52,
+  "uygun": true
+ },
+ "116": {
+  "yazi": "Sonbaharda gerginlik başlıyor: Amerika'daki bir parkta ekimden şubata kadar ulumalara yabancı sürüler daha çok karşılık veriyor.",
+  "duyulan": "Sonbaharda gerginlik başlıyor. Amerika'daki bir parkta ekimden Şubat'a kadar ulumalara yabancı sürüler daha çok karşılık veriyor.",
+  "hata": 0,
+  "sure": 7.46,
+  "uygun": true
+ },
+ "117": {
+  "yazi": "Aynı aylarda sürüler topraklarında daha geniş dolaşıyor.",
+  "duyulan": "Aynı aylarda sürüler topraklarında daha geliş dolaşıyor.",
+  "hata": 1,
+  "sure": 3.18,
+  "uygun": true
+ },
+ "118": {
+  "yazi": "Boran bir buçuk yaşına geldi.",
+  "duyulan": "Boran bir buçuk yaşına geldi.",
+  "hata": 0,
+  "sure": 1.63,
+  "uygun": true
+ },
+ "119": {
+  "yazi": "Bir buçuk ile iki yaş arasında kurtlar tam büyüyor ve iri avı tek başına yakalayabiliyor.",
+  "duyulan": "Bir buçuk ile iki yaş arasında kurtlar tam büyüyor ve iri avı tek başına yakalayabiliyor.",
+  "hata": 0,
+  "sure": 5.66,
+  "uygun": true
+ },
+ "120": {
+  "yazi": "Ailenin sofrası şimdilik orman.",
+  "duyulan": "Ailenin sofrası şimdilik orman.",
+  "hata": 0,
+  "sure": 1.78,
+  "uygun": true
+ },
+ "121": {
+  "yazi": "Yabani av bol olan yerlerde, Nallıhan'da olduğu gibi, kurdun ana avı yabani domuz ve öteki toynaklı hayvanlar.",
+  "duyulan": "Yabani av bol olan yerlerde, Nallıhan'da olduğu gibi kurdun ana avı yabani domuz ve öteki toynaklı hayvanlar.",
+  "hata": 0,
+  "sure": 6.78,
+  "uygun": true
+ },
+ "122": {
+  "yazi": "Nallıhan'da yeniden doğaya salınan Anadolu yaban koyununu kurtlar pek tercih etmedi.",
+  "duyulan": "Nallıhan'da yeniden doğaya salınan Anadolu yaban koynunu kurtlar pek tercih etmedi.",
+  "hata": 1,
+  "sure": 4.66,
+  "uygun": true
+ },
+ "123": {
+  "yazi": "Orada kurtların kış sofrasında çiftlik hayvanının payı düşük kaldı.",
+  "duyulan": "Orda kurtların kış sofrasında çiftlik hayvanının payı düşük kaldı.",
+  "hata": 1,
+  "sure": 3.42,
+  "uygun": true
+ },
+ "124": {
+  "yazi": "Bunda yabani av, çobanlar ve koruma köpeklerinin rol oynamış olabileceği düşünülüyor.",
+  "duyulan": "Bunda yabani av, çobanlar ve koruma köpeklerinin rol oynamış olabileceği düşünülüyor.",
+  "hata": 0,
+  "sure": 4.72,
+  "uygun": true
+ },
+ "125": {
+  "yazi": "Her kurt ailesi yemeğini ormanda mı buluyor?",
+  "duyulan": "Herkurt ailesi yemeğini ormanda mı buluyor?",
+  "hata": 0,
+  "sure": 2.28,
+  "uygun": true
+ },
+ "126": {
+  "yazi": "Büyük yabani av azaldığında kurtlar çöplüklere ve sürülere yönelebiliyor.",
+  "duyulan": "Büyük yabani hava zaldığında kurtlar çöplüklere ve sürülere yönelebiliyor.",
+  "hata": 2,
+  "sure": 3.94,
+  "uygun": false
+ },
+ "127": {
+  "yazi": "Orta ve Doğu Anadolu'da, yabani av az olan yerlerde bu daha yüksek oranda görülüyor.",
+  "duyulan": "Orta ve Doğu Anadolu'da yabani av az olan yerlerde bu daha yüksek oranda görülüyor.",
+  "hata": 0,
+  "sure": 5.2,
+  "uygun": true
+ },
+ "128": {
+  "yazi": "Kurtlar, kolay av olduğu için evcil hayvan sürülerini takip edebiliyor.",
+  "duyulan": "Kurtlar kolay av olduğu için evcil hayvan sürülerini takip edebiliyor.",
+  "hata": 0,
+  "sure": 4.02,
+  "uygun": true
+ },
+ "129": {
+  "yazi": "Hayvanını kaybeden bir çoban için bu büyük bir yıkım; kurt için de kolay avın peşinde köye yaklaşmak riskli.",
+  "duyulan": "Hayvanını kaybeden bir çoban için bu büyük bir yıkım, kurt içinde, kolay avın peşinde köye yaklaşmak riskli.",
+  "hata": 0,
+  "sure": 6.26,
+  "uygun": true
+ },
+ "130": {
+  "yazi": "Bir de kurtların yaşam alanı daralıyor.",
+  "duyulan": "bir de kurtların yaşam alanı daralıyor.",
+  "hata": 0,
+  "sure": 2.21,
+  "uygun": true
+ },
+ "131": {
+  "yazi": "Kurtları tehdit eden en büyük etkenlerden biri, orman yaşam alanlarının parçalanması.",
+  "duyulan": "kurtları tehdit eden en büyük etkenlerden biri orman yaşam alanlarının parçalanması.",
+  "hata": 0,
+  "sure": 5.18,
+  "uygun": true
+ },
+ "132": {
+  "yazi": "Orman parçalandıkça ve av azaldıkça, kurt insana daha yakın yaşamak zorunda kalabiliyor.",
+  "duyulan": "Orman parçalandıkça ve av azaldıkça kurt insana daha yakın yaşamak zorunda kalabiliyor.",
+  "hata": 0,
+  "sure": 5.5,
+  "uygun": true
+ },
+ "133": {
+  "yazi": "Avrupa'da hikâye ters yönde işledi: Orta Avrupa'nın birçok yerinde bir zamanlar yok olan kurt, şimdi geri dönüyor.",
+  "duyulan": "Avrupa'da hikaye ters yönde işledi. Orta Avrupa'nın birçok yerinde bir zamanlar yok olan kurt şimdi geri dönüyor.",
+  "hata": 0,
+  "sure": 6.64,
+  "uygun": true
+ },
+ "134": {
+  "yazi": "İtalya'nın güneyindeki Salento Yarımadası'nda kurt, yüz yıldan uzun bir aradan sonra yeniden göründü.",
+  "duyulan": "İtalya'nın güneyindeki Salento yarımalısında kurt 100 yıldan uzun bir aradan sonra yeniden göründü.",
+  "hata": 1,
+  "sure": 5.68,
+  "uygun": true
+ },
+ "135": {
+  "yazi": "Orada da kurtlar geceyi seçiyor; bu, insanla karşılaşma ihtimalini azaltıyor.",
+  "duyulan": "Orada da kurtlar geceyi seçiyor. Bu insanla karşılaşma ihtimalini azaltıyor.",
+  "hata": 0,
+  "sure": 4.58,
+  "uygun": true
+ },
+ "136": {
+  "yazi": "Yarımadada yabani av az olduğundan kurtlar çiftlik hayvanlarına da yöneldi; kurtla insanın birlikte yaşaması, uzun süre izlemeyi gerektiriyor.",
+  "duyulan": "Yarım adada yabani av az olduğundan kurtlar çiftlik hayvanlarına da yöneldi. Kurtla insanın birlikte yaşaması uzun süre izlemeyi gerektiriyor.",
+  "hata": 0,
+  "sure": 8.98,
+  "uygun": true
+ },
+ "137": {
+  "yazi": "Kurt ile köpeğin karışması da bilim insanlarının izlediği konulardan biri.",
+  "duyulan": "Kurtla köpeğin karışması da bilim insanlarının izlediği konulardan biri.",
+  "hata": 0,
+  "sure": 4.02,
+  "uygun": true
+ },
+ "138": {
+  "yazi": "İşte bu yüzden kurdu en çok, köyün kıyısında konuşuyoruz.",
+  "duyulan": "İşte bu yüzden kurduğu en çok köyün kıyısında konuşuyoruz.",
+  "hata": 1,
+  "sure": 3.66,
+  "uygun": true
+ },
+ "139": {
+  "yazi": "Boran bu sonbahar uzaktan bir köyün ışıklarını görüyor.",
+  "duyulan": "Boran bu sonbahar uzaktan bir köyün ışıklarını görüyor.",
+  "hata": 0,
+  "sure": 3.26,
+  "uygun": true
+ },
+ "140": {
+  "yazi": "Ama bugün oraya inmiyor; ormanda yaşamaya devam ediyor.",
+  "duyulan": "Ama bugün oraya inmiyor, ormanda yaşamaya devam ediyor.",
+  "hata": 0,
+  "sure": 3.62,
+  "uygun": true
+ },
+ "141": {
+  "yazi": "Fakat bir genç kurdun hayatında en zor sınav, henüz önünde.",
+  "duyulan": "Fakat bir genç kurdun hayatında en zor sınav henüz önünde.",
+  "hata": 0,
+  "sure": 3.99,
+  "uygun": true
  }
 }
