@@ -79,3 +79,4 @@
   - Görsel denetçi: 7/7 KABUL. Kling klipleri ilk denemede kullanılabilir.
   - Video yeniden kuruldu: 548,77 sn, son kontrol 15/15, 137/137. Patron 11 kareyi gözle kontrol etti. Kalite kontrol dar tur bekleniyor.
   - Kalan bilinen zayıflık: ara sahnelerde farklı Pexels kirpileri (gündüz çayır kirpisi gece anlatımında); bilerek bırakıldı (küçük seçenek).
+- 16.12.2026 13:30 Kalite kontrol v5 dar tur: **ONAY** (ses 8, gorsel 8, teknik 9). Morf/ikinci hayvan yok, abone düğmesi ve AVLU yerinde. Öneri: aynı tilki yürüyüşü 4 kez → 7:45'te tilki_gozler_k konuldu, video yeniden kuruluyor (ücretsiz).

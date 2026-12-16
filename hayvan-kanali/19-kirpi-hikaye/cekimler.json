@@ -2417,7 +2417,7 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "tilki_sonbahar_a_k",
+     "klip": "tilki_gozler_k",
      "a": [
       0.5,
       0.5,
@@ -2826,5 +2826,5 @@
    "kesme": true
   }
  ],
- "not_v5": "16.12.2026 kanal sahibi 'Küçük seçenek' (≈5 $): karlı tilki (px_tilki_a/b) → sonbahar gecesi tilki klipleri; 'iki parlak göz' → tilki_gozler_k; porsuk cümlesindeki kirpi → porsuk_donus_k; açılış, bahar ve son sahnede aynı Diken (nano-banana-pro, mevcut yapay zekâ kirpileri referans)."
+ "not_v5": "16.12.2026 kanal sahibi 'Küçük seçenek' (≈5 $): karlı tilki (px_tilki_a/b) → sonbahar gecesi tilki klipleri; 'iki parlak göz' → tilki_gozler_k; porsuk cümlesindeki kirpi → porsuk_donus_k; açılış, bahar ve son sahnede aynı Diken (nano-banana-pro, mevcut yapay zekâ kirpileri referans). KK dar tur: aynı tilki yürüyüşü 4 kez → 7:45 özetinde tilki_gozler_k (3 kez kaldı)."
 }

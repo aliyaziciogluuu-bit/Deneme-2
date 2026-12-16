@@ -39,6 +39,7 @@ Her denetçi kendi ölçütlerini 0–10 arası puanlar; ağırlıklı toplam 10
 | 19-kirpi-hikaye | 4 | 2026-12-16 | 9.0 | 9.0 | 8.0 | 8.0 | 8.0 | yok | 8.0 | 7.0 | 9.0 | **82.6** | TESLİM |
 | 19-kirpi-hikaye | 5 | 2026-12-16 | 8.0 | 9.0 | 8.0 | 8.0 | 8.0 | yok | 8.0 | 7.0 | 8.0 | **80.0** | TESLİM |
 | 19-kirpi-hikaye | 6 | 2026-12-16 | 9.0 | 9.0 | 8.0 | 8.0 | 8.0 | yok | 8.0 | 7.0 | 8.0 | **82.1** | TESLİM |
+| 19-kirpi-hikaye | 7 | 2026-12-16 | 9.0 | 9.0 | 8.0 | 8.0 | 8.0 | yok | 8.0 | 8.0 | 9.0 | **83.7** | TESLİM |
 | deneme-3d/z10-boyun-citlatma | 2 | 2026-12-05 | 9.0 | 9.0 | 7.0 | 9.0 | 8.0 | 8.0 | 8.0 | 9.0 | 9.0 | **83.5** | TESLİM |
 | deneme-3d/z11-donan-el-kar | 2 | 2026-12-06 | 9.0 | 9.0 | 8.0 | 8.0 | 9.0 | 8.0 | 8.0 | 8.0 | 8.0 | **84.0** | TESLİM |
 | deneme-3d/z12-horoz-sagir | 2 | 2026-12-07 | 9.0 | 9.0 | 8.0 | 9.0 | 9.0 | 8.0 | 8.0 | 9.0 | 9.0 | **86.5** | TESLİM (çok iyi) |
@@ -88,8 +89,8 @@ Hedef: her ölçütte ilk turda 9. Bir ölçüt yerinde sayıyorsa dersler defte
 | Başlık, küçük resim, açıklama | 6 → 8 | 8 | 7 → 8 | 7 → 8 | 8 | 8 | 9 | 8 | 8 | 8 | 8 | 8 | 8 | 9 | 9 | 7 | 8 | 8 | 8 | 8 | 8 | 8 |
 | Shorts kancası | 6 → 7 | 8 | 7 → 8 | 5 → 8 | 8 | 8 | 8 | 8 | yok | 8 | yok | yok | 8 | 8 | 8 → 9 | 8 | 7 → 8 | 8 | 9 | 8 | 8 | 7 |
 | Seslendirme ve ses | 8 | 8 | 8 | 8 → 9 | 7 | 8 | 8 | 8 | 8 | 8 | 7 | 8 | 8 | 8 | 8 → 9 | 8 | 8 | 8 | 8 | 8 | 7 | 7 |
-| Görsel, anatomi, kadraj | 7 → 8 | 8 | 7 → 8 | 6 → 8 | 8 | 8 | 8 | 8 | 8 | 7 | 7 | 7 | 9 | 8 | 9 | 8 | 8 | 7 | 8 | 8 | 8 | 8 |
-| Testler ve teslim | 9 | 9 | 8 → 9 | 8 | 8 | 10 | 10 | 9 | 9 | 8 | 8 | 9 → 8 | 9 | 8 | 9 | 9 | 9 | 8 | 9 | 9 | 9 | 9 |
+| Görsel, anatomi, kadraj | 7 → 8 | 8 | 7 → 8 | 6 → 8 | 8 | 8 | 8 | 8 | 8 | 7 | 7 | 7 → 8 | 9 | 8 | 9 | 8 | 8 | 7 | 8 | 8 | 8 | 8 |
+| Testler ve teslim | 9 | 9 | 8 → 9 | 8 | 8 | 10 | 10 | 9 | 9 | 8 | 8 | 9 | 9 | 8 | 9 | 9 | 9 | 8 | 9 | 9 | 9 | 9 |
 
 ## Denetçilerin kaçırdığı hatalar
 
