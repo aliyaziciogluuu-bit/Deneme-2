@@ -60,6 +60,7 @@ Her uzun video şu sırayla açılır:
 - Olay yoksa (tarihli kayıt bulunamazsa) 2. adımda kaynaklı en çarpıcı tek bulgu kullanılır. Varsayımsal "Düşün:" sahnesiyle açılmaz.
 
 ## 3. Başlık (paketleme, metin editörü denetler)
+- **ZORUNLU (16.12.2026 12:20, kanal sahibi: "sonraki videolarda başlıkları merak sorusu yapalım"):** Uzun videonun başlığı bir **merak sorusu** olur; konuyu anlatan etiket başlık yasak. Kanıt: boz ayı "Ayı Saldırısı: Efsaneler ve Milli Parklardan Gerçek Anılar" 5,5 B gösterimde %2,6 tıklama aldı. Rakiplerin tutan başlıkları soru: "Kutup Ayısıyla Neden Asla Karşılaşmak İstemezsin", "Bir Domuz Leoparı Öldürebilir mi?", "Kongo Ormanına Neden Hâlâ Giremiyoruz?". Kalıp: "Neden …?", "… ne olur?", "… mi?" + gerekirse cevabı vermeyen ikinci yarı. "Efsaneler ve gerçekler", "… hakkında her şey", "… belgeseli" gibi konu etiketi ve iki noktalı katalog başlığı olmaz. Paketleme ve vidIQ başlık puanlamasında da soru kalıbı şartı aranır; metin editörü soru olmayan başlığa RET verir.
 - Arama sorgusu başlıkta birebir: "Yarasa Saça Yapışır mı?", "Kurbağaya Dokunmak Siğil Yapar mı?".
 - Ardından **cevabı vermeyen** merak parantezi: "(Bacaklarına Ne Oldu?)" doğru, "(Yılan Bile Değil)" yanlış.
 - Bilgi isteyen emir ("Önce Bunu Bil!") yerine korumacı eylem yasağı serbest: "Sakın Kovma!", "Öldürmeden Önce İzle".
