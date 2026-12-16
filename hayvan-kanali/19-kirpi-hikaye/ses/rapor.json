@@ -280,11 +280,12 @@
   "uygun": true
  },
  "040": {
-  "yazi": "Danimarka'da izlenen genç kirpilerden ikisi, tilki saldırısında öldü.",
-  "duyulan": "Danimarka'da izlenen genç kirpilerden ikisi tilki saldırısında öldü.",
+  "yazi": "Genç kirpilerin bir kısmı, tilki saldırısında ölüyor.",
+  "duyulan": "Genç kirpilerin bir kısmı tilki saldırısında ölüyor.",
   "hata": 0,
-  "sure": 4.54,
-  "uygun": true
+  "sure": 4.04,
+  "uygun": true,
+  "tek_basina": true
  },
  "041": {
   "yazi": "Tilki bir adım daha yaklaşıyor.",
