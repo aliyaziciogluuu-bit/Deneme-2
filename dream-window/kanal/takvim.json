@@ -134,8 +134,16 @@
   "2026-12-20": {
     "planli_shorts": true
   },
+  "2026-12-21": {
+    "not": "Karlı gece yatak odası (piyano denemesi) 8 saatlik videosu (84-Lw8wJD3k) YouTube'da planlandı, bugün 20:00'de kendiliğinden yayınlanacak. 20:00'den sonra yorumu yazıp sabitle: \"Where are you listening from tonight? 🌙 Sleep well.\" 18 Aralık Shorts'unu (p4y3VHI_e28) bu videoya İlgili video olarak bağla. 'Christmas Sleep Windows 🎄' listesine EKLEME (Noel sahnesi değil). DENEY: 23 Aralık 20:00'de ilk 48 saatin ortalama izlenme süresini deniz feneri 8 saatlik videosunun (9 Aralık) ilk 48 saatiyle karşılaştır.",
+    "planli_uzun": "35-snowy-night-bedroom"
+  },
+  "2026-12-22": {
+    "not": "Karlı gece yatak odası POV Shorts'u (0aeJCl3eMU8) planlandı, 19:30'da yayınlanacak. Yüklerken İlgili video bağlanamadı (uzun video planlıydı): bugün Studio'da bu Shorts'a İlgili video olarak dünkü piyanolu 8 saatlik videoyu (84-Lw8wJD3k) bağla.",
+    "planli_shorts": true
+  },
   "2026-12-23": {
-    "not": "Noel treni (4K) 14 Kasım'da yüklendi ve bugün 20:00'de kendiliğinden yayınlanacak; bugün bir şey YÜKLEME. Yayından sonra videonun açıldığını ve Kısıtlamalar sütununda 'Yok' yazdığını kontrol et. Yayından sonra iki Noel treni Shorts'unun (20 Aralık ve yarın, 24 Aralık'ta yayınlanacak POV) İlgili videosu olarak bugünkü videoyu bağla. 24 Aralık POV'u planlı olduğu için şimdiden düzenlenebilir. Haftalık tutma verisini (K3) Claude Windsor'dan kendisi çekiyor; ekran görüntüsü gerekmez. 20:00'den sonra Noel treni videosunu aç > Kaydet > 'Christmas Sleep Windows 🎄' listesine ekle."
+    "not": "Noel treni (4K) 14 Kasım'da yüklendi ve bugün 20:00'de kendiliğinden yayınlanacak; bugün bir şey YÜKLEME. Yayından sonra videonun açıldığını ve Kısıtlamalar sütununda 'Yok' yazdığını kontrol et. Yayından sonra iki Noel treni Shorts'unun (20 Aralık ve yarın, 24 Aralık'ta yayınlanacak POV) İlgili videosu olarak bugünkü videoyu bağla. 24 Aralık POV'u planlı olduğu için şimdiden düzenlenebilir. Haftalık tutma verisini (K3) Claude Windsor'dan kendisi çekiyor; ekran görüntüsü gerekmez. 20:00'den sonra Noel treni videosunu aç > Kaydet > 'Christmas Sleep Windows 🎄' listesine ekle. Claude: piyano deneyi (35 yatak odası ile deniz feneri 48 saat karşılaştırması) sonucuna göre 36 Donmuş göl kulübesine de piyano eklenip eklenmeyeceğine karar ver (36 render'ı bitmiş olsa da yalnızca ses değişikliğiyle yapılabilir)."
   },
   "2026-12-24": {
     "not": "Kontrol: bugünkü Shorts'un İlgili videosu Noel treni 3 saatlik videosu olmalı; boşsa bağla.",
@@ -188,7 +196,11 @@
   },
   "2027-01-05": {
     "uzun": "16-mountain-chalet",
-    "not": "Alp dağ evi Shorts'unun (3 Ocak) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra)."
+    "not": "Alp dağ evi Shorts'unun (3 Ocak) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra). Karlı köy kulübesi Shorts'u bugün 19:30'da (uzun video 7 Ocak'ta çıkınca ona bağlanacak).",
+    "shorts": [
+      "34-snowy-village-cabin",
+      "shorts"
+    ]
   },
   "2027-01-06": {
     "shorts": [
@@ -202,7 +214,15 @@
       "16-mountain-chalet",
       "shorts2"
     ],
-    "not": "Bu Shorts'u yüklerken İlgili video olarak Alp dağ evi 8 saatlik videosunu seç (o video yayında)."
+    "not": "Bu Shorts'u yüklerken İlgili video olarak Alp dağ evi 8 saatlik videosunu seç (o video yayında). Karlı köy kulübesi Shorts'unun (5 Ocak) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra). 'Cozy Winter Cabin' adlı yeni bir oynatma listesi aç ve bu videoyu ekle (serinin ilk videosu). Sabit yorum: \"Where are you listening from tonight? 🌙 Sleep well.\"",
+    "uzun": "34-snowy-village-cabin"
+  },
+  "2027-01-08": {
+    "shorts": [
+      "34-snowy-village-cabin",
+      "shorts2"
+    ],
+    "not": "Bu Shorts'u yüklerken İlgili video olarak Karlı köy kulübesi 8 saatlik videosunu seç (o video yayında)."
   },
   "2027-01-09": {
     "uzun": "18-rainy-greenhouse",
@@ -223,7 +243,11 @@
   },
   "2027-01-12": {
     "uzun": "17-dining-car",
-    "not": "Kış treni yemekli vagon Shorts'unun (10 Ocak) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra)."
+    "not": "Kış treni yemekli vagon Shorts'unun (10 Ocak) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra). Donmuş göl kulübesi Shorts'u bugün 19:30'da (uzun video 14 Ocak'ta çıkınca ona bağlanacak).",
+    "shorts": [
+      "36-frozen-lake-cabin",
+      "shorts"
+    ]
   },
   "2027-01-13": {
     "shorts": [
@@ -237,7 +261,15 @@
       "17-dining-car",
       "shorts2"
     ],
-    "not": "Bu Shorts'u yüklerken İlgili video olarak Kış treni yemekli vagon 8 saatlik videosunu seç (o video yayında)."
+    "not": "Bu Shorts'u yüklerken İlgili video olarak Kış treni yemekli vagon 8 saatlik videosunu seç (o video yayında). Donmuş göl kulübesi Shorts'unun (12 Ocak) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra). Bu videoyu 'Cozy Winter Cabin' oynatma listesine ekle. Son ekranda 'önceki video' olarak Karlı köy kulübesi videosunu göster.",
+    "uzun": "36-frozen-lake-cabin"
+  },
+  "2027-01-15": {
+    "shorts": [
+      "36-frozen-lake-cabin",
+      "shorts2"
+    ],
+    "not": "Bu Shorts'u yüklerken İlgili video olarak Donmuş göl kulübesi 3 saatlik videosunu seç (o video yayında)."
   },
   "2027-01-16": {
     "uzun": "20-lake-cabin",
@@ -258,7 +290,11 @@
   },
   "2027-01-19": {
     "uzun": "19-castle-library",
-    "not": "Kale kütüphanesi Shorts'unun (17 Ocak) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra)."
+    "not": "Kale kütüphanesi Shorts'unun (17 Ocak) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra). Tipili kış kulübesi Shorts'u bugün 19:30'da (uzun video 21 Ocak'ta çıkınca ona bağlanacak).",
+    "shorts": [
+      "33-blizzard-winter-cabin",
+      "shorts"
+    ]
   },
   "2027-01-20": {
     "not": "Haftalık tutma verisini (K3) Claude Windsor'dan kendisi çekiyor; ekran görüntüsü gerekmez.",
@@ -272,7 +308,8 @@
       "19-castle-library",
       "shorts2"
     ],
-    "not": "Bu Shorts'u yüklerken İlgili video olarak Kale kütüphanesi 8 saatlik videosunu seç (o video yayında)."
+    "not": "Bu Shorts'u yüklerken İlgili video olarak Kale kütüphanesi 8 saatlik videosunu seç (o video yayında). Tipili kış kulübesi Shorts'unun (19 Ocak) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra). Bu videoyu 'Cozy Winter Cabin' oynatma listesine ekle. Son ekranda 'önceki video' olarak Donmuş göl kulübesi videosunu göster.",
+    "uzun": "33-blizzard-winter-cabin"
   },
   "2027-01-22": {
     "shorts": [
@@ -282,7 +319,11 @@
   },
   "2027-01-23": {
     "uzun": "21-paris-apartment",
-    "not": "Karlı Paris dairesi Shorts'unun (20 Ocak) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra)."
+    "not": "Karlı Paris dairesi Shorts'unun (20 Ocak) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra). Bu Shorts'u yüklerken İlgili video olarak Tipili kış kulübesi 3 saatlik videosunu seç (o video yayında). (22 Ocak'ta başka Shorts olduğu için bugüne alındı.)",
+    "shorts": [
+      "33-blizzard-winter-cabin",
+      "shorts2"
+    ]
   },
   "2027-01-24": {
     "shorts": [
@@ -429,13 +470,5 @@
   },
   "2027-02-27": {
     "not": "Başlık denemesi (Y4): Studio > Kiraz çiçekli çay evi > Analytics > Erişim'de 'Gösterimler' ve 'Gösterimlerin tıklama oranı'nın ekran görüntüsünü Claude'a gönder."
-  },
-  "2026-12-21": {
-    "not": "Karlı gece yatak odası (piyano denemesi) 8 saatlik videosu (84-Lw8wJD3k) YouTube'da planlandı, bugün 20:00'de kendiliğinden yayınlanacak. 20:00'den sonra yorumu yazıp sabitle: \"Where are you listening from tonight? 🌙 Sleep well.\" 18 Aralık Shorts'unu (p4y3VHI_e28) bu videoya İlgili video olarak bağla. 'Christmas Sleep Windows 🎄' listesine EKLEME (Noel sahnesi değil). DENEY: 23 Aralık 20:00'de ilk 48 saatin ortalama izlenme süresini deniz feneri 8 saatlik videosunun (9 Aralık) ilk 48 saatiyle karşılaştır.",
-    "planli_uzun": "35-snowy-night-bedroom"
-  },
-  "2026-12-22": {
-    "not": "Karlı gece yatak odası POV Shorts'u (0aeJCl3eMU8) planlandı, 19:30'da yayınlanacak. Yüklerken İlgili video bağlanamadı (uzun video planlıydı): bugün Studio'da bu Shorts'a İlgili video olarak dünkü piyanolu 8 saatlik videoyu (84-Lw8wJD3k) bağla.",
-    "planli_shorts": true
   }
 }

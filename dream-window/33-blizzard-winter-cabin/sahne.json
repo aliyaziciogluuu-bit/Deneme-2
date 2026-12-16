@@ -128,7 +128,7 @@
     "son": 910,
     "tur": 2,
     "baslik": "Blizzard Winter Cabin",
-    "alt": "Snowfall & Crackling Fireplace",
+    "alt": "Soft Piano & Crackling Fireplace",
     "ses_kazanc": 7.5
   },
   "shorts2": {
@@ -139,8 +139,8 @@
     "y": 330,
     "y_son": 280,
     "ses_tohum": 7,
-    "baslik": "[METİN]",
-    "alt": "[METİN]",
+    "baslik": "POV: the blizzard can't reach you here",
+    "alt": "snowstorm over the village",
     "ses_kazanc": 7.5
   },
   "kar_yogunluk": 2.2,
