@@ -3,3 +3,6 @@
 - 16.12.2026 21:56 Senarist 30 maddeyi uyguladı (202 cümle, ~17:42, metin kontrol 0 hata). Tur 2 bilgi kontrolüne gönderildi.
 - 16.12.2026 21:57 KARAR (kanal sahibi): "Rakiplerin dışındaki yapılan hiç bir şeyi onaylamıyorum." → anlatımda sözlü atıf (uzmana/rehbere/makaleye göre, kurum adı) yok; çekince kelimeyle; güvenlik ≤3 kısa cümle; atıf ve kurum açıklama/ekran kartında. Senariste verildi.
 - 16.12.2026 22:00 Tur 2 bilgi kontrolü: KARAR ONAY (doğruluk 8, güvenlik 8), şart: C186 kaynaksız 'çoğu zaman kurt kendisi uzaklaşıyor' → patron düzeltti: 'Koşmuyor, sırtını dönmüyor, dik durup sesini yükseltiyorsun; kurt çok yakınsa yüzü ona dönük yavaşça geri çekiliyorsun.' (NPS romo/noca/yell). metin_kontrol 0/0. Öneri (zorunlu değil): başlık 'Kıyısına Kadar Yaklaşıyor' → kanal sahibine soruldu.
+
+## 17.12.2026 00:08 – Melo biso tarzı 2 deneme Shorts
+- Kanal sahibi onayı: 2 deneme Shorts, ≈0,5 $ seslendirme, ortada kalp çağrısı. Şart: gerçek görüntü.

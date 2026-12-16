@@ -542,3 +542,10 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 
 ## 16.12.2026 21:57 Kanal sahibi kuralı: yalnız rakip yöntemi
 - "Rakiplerin dışındaki yapılan hiç bir şeyi onaylamıyorum." Anlatımda sözlü kaynak/uzman/kurum atfı yok (buyume_kurallari 14); çekince kelimeyle ("tahminen", "bazen", "olabilir"); güvenlik tavsiyesi en çok 3 kısa cümle, hikâye içinde, "sen" diliyle; atıf ve kurum adı açıklama ve ekran kartı küçük satırında. Bilgi kontrolcüsü düzeltme önerirken bu biçimde önerir.
+
+## Kanal sahibi kararı: Melo biso kalıbı + GERÇEK görüntü (17.12.2026 00:08)
+- Kanal sahibi Melo biso kalıbını onayladı: "kesinlikle yapalım ama en can alıcı nokta gerçek görüntüler".
+- Kalıp: tek hayvanın duygusal ve GERÇEK hikâyesi; ilk cümlede olay; "asıl sürpriz bundan sonra" köprüsü; ortada kalp çağrısı ("hayvan dostları yorumlara bir kalp bıraksın"); duygusal kadın sesi; piyano; kelime kelime karaoke altyazı; emojili başlık; 20–60 sn.
+- Görüntü yalnız gerçek kamera görüntüsü: kamu malı (NPS, USFWS vb. ABD kamu kurumu), CC0, CC BY, Pexels. Başkasının viral videosu YOK, yapay zekâ görüntüsü YOK.
+- Hikâye uydurma olmaz: anlatılan olay görüntüdekiyle aynı ya da belgelenmiş gerçek olay olmalı. Melo biso'nun uydurma hikâyeleri yorumlarda "kurgu/yalan" diye yakalanıyor.
+- Ortadaki kalp çağrısı bu Shorts türü için izinli (önceki "sözlü abone çağrısı yok" kuralının istisnası).
