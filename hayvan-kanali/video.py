@@ -96,6 +96,15 @@ def dogal_yerlesim(klasor: pathlib.Path, sk: int, ilk: int, adet: int):
         o = (k - ps) / SR
         ofsetler.append((max(o, 0.0), len(c) / SR))
         onceki = k
+    # 16 Ara (kirpi, kalite kontrol RET): senaryodan cümle silinince sahne kaydında o cümle hâlâ duruyordu ve
+    # doğal akış onu altyazısız çaldı. Cümleler arası ya da sondaki boşluk 2,5 sn'yi aşarsa kayıtta fazladan
+    # konuşma vardır: doğal akış kullanılmaz, cümle dosyalarına düşülür (ya da sahne kaydı kırpılmalı).
+    bosluklar = [ofsetler[j + 1][0] - sum(ofsetler[j]) for j in range(len(ofsetler) - 1)]
+    bosluklar += [ofsetler[0][0], len(sahne) / SR - sum(ofsetler[-1])]
+    if max(bosluklar) > 2.5:
+        print(f"UYARI: sahne_{sk:02d}.wav içinde {max(bosluklar):.1f} sn'lik fazladan kayıt var "
+              f"(silinmiş cümle?); doğal akış yerine cümle dosyaları kullanılıyor.", file=sys.stderr)
+        return None
     return sahne, ofsetler
 
 def cizelge(klasor: pathlib.Path):
