@@ -9,3 +9,5 @@
 
 ## 17.12.2026 00:54 – Melo eksiklerinin tamamı onaylandı
 - Kanal sahibi: "Neden ayni sekilde yapmadinki hepsini yap eksiksiz". m1-kurt-yasli için 1–7 hepsi: ilk karede kırmızı ok, CTA animasyonu (ABONE OL + beğeni + kalpler), BÜYÜK turuncu-sarı altyazı, kanal adı filigranı, ding/pop, duygusal kapanış cümlesi (≈0,01 $), olayı gösteren yapay zekâ klibi (≈1 $). Ses erkek kalır.
+
+- 17.12.2026 01:08: m1-kurt-yasli Melo eksikleri tamamlandı (1–7): ilk 2,5 sn kırmızı ok, 5–6. cümlede ABONE OL + 👍 + kenarlarda yükselen ❤️, BÜYÜK turuncu-sarı karaoke altyazı, @AvludakiKomsular imzası, ding (CC0) + pop, kapanış "Bu hikâye kalbinize dokunduysa bir beğeni bırakın.", olay için 2 Kling klibi (≈0,70 $), 2–3 sn kesme temposu. Son kontrol: BÜTÜN TESTLER GEÇTİ, 10/10 cümle, 0/78 fark. Süre 44,6 sn. Değiştirilmiş içerik: Evet.

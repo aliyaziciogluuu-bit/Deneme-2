@@ -111,7 +111,7 @@ class Cta:
         self.el = emoji("👍", 150)
         self.kalp = emoji("❤️", 110)
         rnd = random.Random(7)
-        self.kalpler = [(rnd.uniform(0, bit - bas - 1.0), rnd.uniform(0.12, 0.88), rnd.uniform(0.6, 1.1), rnd.uniform(-1, 1))
+        self.kalpler = [(rnd.uniform(0, bit - bas - 1.0), rnd.choice((rnd.uniform(0.07, 0.22), rnd.uniform(0.78, 0.93))), rnd.uniform(0.6, 1.1), rnd.uniform(-1, 1))
                         for _ in range(int((bit - bas) * 4))]
 
     def ciz(self, kare: Image.Image, t: float):
