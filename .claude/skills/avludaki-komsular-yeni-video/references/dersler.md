@@ -539,3 +539,6 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 
 ## 16.12.2026 21:02 Araştırmada captcha
 - Senarist ajanı pmc.ncbi.nlm.nih.gov'da reCAPTCHA sayfası alınca adresi değiştirip yeniden istedi. Kural: captcha/bot sayfası gelirse adres oynatılarak yeniden denenmez; kaynak "açılamadı" diye işaretlenir. Ajan görevlerine bu cümle eklenecek.
+
+## 16.12.2026 21:57 Kanal sahibi kuralı: yalnız rakip yöntemi
+- "Rakiplerin dışındaki yapılan hiç bir şeyi onaylamıyorum." Anlatımda sözlü kaynak/uzman/kurum atfı yok (buyume_kurallari 14); çekince kelimeyle ("tahminen", "bazen", "olabilir"); güvenlik tavsiyesi en çok 3 kısa cümle, hikâye içinde, "sen" diliyle; atıf ve kurum adı açıklama ve ekran kartı küçük satırında. Bilgi kontrolcüsü düzeltme önerirken bu biçimde önerir.
