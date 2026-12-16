@@ -85,6 +85,55 @@
       "sure": 5,
       "paket": "A",
       "istem": "The hedgehog slowly pushes out of the nest opening a little further, nose sniffing, snowdrops sway in the breeze, sunlight warms. Static camera, slow subtle motion, exactly four short legs, no extra animal, no morph."
+    },
+    {
+      "ad": "diken_acilis_k",
+      "gorsel": "diken_acilis",
+      "sure": 5,
+      "paket": "v5",
+      "istem": "The hedgehog walks slowly forward through the dry autumn leaves, nose low sniffing the ground, small steps, leaves rustle slightly under its feet. Static camera or very slow subtle push-in. Natural realistic motion, no morph, no extra animals, the animal keeps the same shape and size, no camera shake."
+    },
+    {
+      "ad": "diken_bahar_k",
+      "gorsel": "diken_bahar",
+      "sure": 5,
+      "paket": "v5",
+      "istem": "The hedgehog lifts its nose and sniffs the spring air, small head movements, then takes two slow steps forward through the grass; snowdrops sway gently in a light breeze. Static camera or very slow subtle push-in. Natural realistic motion, no morph, no extra animals, the animal keeps the same shape and size, no camera shake."
+    },
+    {
+      "ad": "diken_son_k",
+      "gorsel": "diken_son",
+      "sure": 5,
+      "paket": "v5",
+      "istem": "The hedgehog slowly turns and walks away to the right through the grass toward the bushes, getting slightly smaller; the warm low sun glows behind the bushes. Static camera or very slow subtle push-in. Natural realistic motion, no morph, no extra animals, the animal keeps the same shape and size, no camera shake."
+    },
+    {
+      "ad": "tilki_sonbahar_a_k",
+      "gorsel": "tilki_sonbahar_a",
+      "sure": 5,
+      "paket": "v5",
+      "istem": "The red fox walks slowly and cautiously across the dry leaves from right to left, head slightly lowered, ears alert, a natural fox gait with four legs moving correctly. Static camera or very slow subtle push-in. Natural realistic motion, no morph, no extra animals, the animal keeps the same shape and size, no camera shake."
+    },
+    {
+      "ad": "tilki_sonbahar_b_k",
+      "gorsel": "tilki_sonbahar_b",
+      "sure": 5,
+      "paket": "v5",
+      "istem": "The red fox stretches its neck forward and sniffs cautiously at the ground just outside the right edge of the frame, then pulls its head back slightly, ears twitching. Static camera or very slow subtle push-in. Natural realistic motion, no morph, no extra animals, the animal keeps the same shape and size, no camera shake."
+    },
+    {
+      "ad": "tilki_gozler_k",
+      "gorsel": "tilki_gozler",
+      "sure": 5,
+      "paket": "v5",
+      "istem": "Very slow push-in toward the dark bushes; the two glowing eyes stay still, then blink once; a branch trembles faintly. Darkness remains, the fox stays hidden in the shadows. Static camera or very slow subtle push-in. Natural realistic motion, no morph, no extra animals, the animal keeps the same shape and size, no camera shake."
+    },
+    {
+      "ad": "porsuk_donus_k",
+      "gorsel": "porsuk_donus",
+      "sure": 5,
+      "paket": "v5",
+      "istem": "The badger walks slowly forward with its nose pressed to the ground, following a scent trail in the soil, snuffling the earth, natural badger gait. Static camera or very slow subtle push-in. Natural realistic motion, no morph, no extra animals, the animal keeps the same shape and size, no camera shake."
     }
   ]
 }

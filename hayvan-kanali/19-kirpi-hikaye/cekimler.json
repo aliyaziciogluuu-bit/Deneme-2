@@ -5,21 +5,7 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "px_kirpi_gece_b",
-     "a": [
-      0.5,
-      0.5,
-      1.0
-     ],
-     "b": [
-      0.5,
-      0.5,
-      1.0
-     ],
-     "pay": 1.0
-    },
-    {
-     "klip": "px_yaprak_c",
+     "klip": "diken_acilis_k",
      "a": [
       0.5,
       0.5,
@@ -159,7 +145,7 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "px_tilki_b",
+     "klip": "tilki_sonbahar_a_k",
      "a": [
       0.5,
       0.5,
@@ -531,7 +517,7 @@
    "n": 2,
    "gorseller": [
     {
-     "klip": "px_gece_a",
+     "klip": "tilki_gozler_k",
      "a": [
       0.5,
       0.5,
@@ -551,21 +537,7 @@
    "n": 2,
    "gorseller": [
     {
-     "klip": "px_tilki_a",
-     "a": [
-      0.5,
-      0.5,
-      1.0
-     ],
-     "b": [
-      0.5,
-      0.5,
-      1.0
-     ],
-     "pay": 1.0
-    },
-    {
-     "klip": "px_tilki_b",
+     "klip": "tilki_sonbahar_a_k",
      "a": [
       0.5,
       0.5,
@@ -639,7 +611,7 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "px_tilki_a",
+     "klip": "tilki_sonbahar_b_k",
      "a": [
       0.5,
       0.5,
@@ -733,7 +705,7 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "px_tilki_b",
+     "klip": "tilki_sonbahar_b_k",
      "a": [
       0.5,
       0.5,
@@ -753,7 +725,7 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "px_kirpi_cim_f",
+     "klip": "tilki_sonbahar_a_k",
      "a": [
       0.5,
       0.5,
@@ -1089,7 +1061,7 @@
    "n": 2,
    "gorseller": [
     {
-     "klip": "px_kirpi_yuruyus_c",
+     "klip": "porsuk_donus_k",
      "a": [
       0.5,
       0.5,
@@ -2445,7 +2417,7 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "px_tilki_a",
+     "klip": "tilki_sonbahar_a_k",
      "a": [
       0.5,
       0.5,
@@ -2783,7 +2755,7 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "px_kirpi_bahar_c",
+     "klip": "diken_bahar_k",
      "a": [
       0.5,
       0.5,
@@ -2837,7 +2809,7 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "px_kirpi_bahar_f",
+     "klip": "diken_son_k",
      "a": [
       0.5,
       0.5,
@@ -2853,5 +2825,6 @@
    ],
    "kesme": true
   }
- ]
+ ],
+ "not_v5": "16.12.2026 kanal sahibi 'Küçük seçenek' (≈5 $): karlı tilki (px_tilki_a/b) → sonbahar gecesi tilki klipleri; 'iki parlak göz' → tilki_gozler_k; porsuk cümlesindeki kirpi → porsuk_donus_k; açılış, bahar ve son sahnede aynı Diken (nano-banana-pro, mevcut yapay zekâ kirpileri referans)."
 }

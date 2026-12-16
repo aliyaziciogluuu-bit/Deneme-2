@@ -176,6 +176,55 @@
       ],
       "aday": 0,
       "not": "Baharda yuvadan çıkan sağlıklı kirpi; kardelen. Gözler açık."
+    },
+    {
+      "ad": "diken_acilis",
+      "oran": "16:9",
+      "istem": "nano-banana-pro, istem: scratchpad/kirpi_k_uret.sh (Diken: kirpi_zayif_kiragi + bahar_yuvadan_cikis referans)",
+      "aday": 0,
+      "not": "v5 küçük seçenek"
+    },
+    {
+      "ad": "diken_bahar",
+      "oran": "16:9",
+      "istem": "nano-banana-pro, istem: scratchpad/kirpi_k_uret.sh (Diken: kirpi_zayif_kiragi + bahar_yuvadan_cikis referans)",
+      "aday": 0,
+      "not": "v5 küçük seçenek"
+    },
+    {
+      "ad": "diken_son",
+      "oran": "16:9",
+      "istem": "nano-banana-pro, istem: scratchpad/kirpi_k_uret.sh (Diken: kirpi_zayif_kiragi + bahar_yuvadan_cikis referans)",
+      "aday": 0,
+      "not": "v5 küçük seçenek"
+    },
+    {
+      "ad": "tilki_sonbahar_a",
+      "oran": "16:9",
+      "istem": "nano-banana-pro, istem: scratchpad/kirpi_k_uret.sh (Diken: kirpi_zayif_kiragi + bahar_yuvadan_cikis referans)",
+      "aday": 0,
+      "not": "v5 küçük seçenek"
+    },
+    {
+      "ad": "tilki_sonbahar_b",
+      "oran": "16:9",
+      "istem": "nano-banana-pro, istem: scratchpad/kirpi_k_uret.sh (Diken: kirpi_zayif_kiragi + bahar_yuvadan_cikis referans)",
+      "aday": 0,
+      "not": "v5 küçük seçenek"
+    },
+    {
+      "ad": "tilki_gozler",
+      "oran": "16:9",
+      "istem": "nano-banana-pro, istem: scratchpad/kirpi_k_uret.sh (Diken: kirpi_zayif_kiragi + bahar_yuvadan_cikis referans)",
+      "aday": 0,
+      "not": "v5 küçük seçenek"
+    },
+    {
+      "ad": "porsuk_donus",
+      "oran": "16:9",
+      "istem": "nano-banana-pro, istem: scratchpad/kirpi_k_uret.sh (Diken: kirpi_zayif_kiragi + bahar_yuvadan_cikis referans)",
+      "aday": 0,
+      "not": "v5 küçük seçenek"
     }
   ]
 }
