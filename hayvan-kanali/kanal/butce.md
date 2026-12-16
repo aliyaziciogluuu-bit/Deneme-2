@@ -155,3 +155,6 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 16.12.2026 13:00 19-kirpi-hikaye v5: 7 Kling klip ≈2,45 $ (hepsi ilk denemede kullanılabilir). v5 toplam ≈3,50 $ (onay ≈5 $).
 - 16.12.2026 14:58 vidIQ leylek ek görüntü araması: 10 kredi (kanal sahibi onayı). vidIQ bu oturumda toplam 75 kredi.
 - 16.12.2026 15:47 vidIQ boz ayı saatlik veri: 5 kredi (kanal sahibi onayı). vidIQ bu oturumda toplam 80 kredi.
+- 16.12.2026 20:52 vidIQ +20 kredi: yaban domuzu konu analizi (kanal sahibi 45'e onay verdi; 25'lik video izleme yapılmadı).
+- 16.12.2026 20:54 vidIQ +15 kredi: kurt/engerek/tilki anahtar kelime karşılaştırması (kanal sahibi onayı). Bu oturum toplamı 115 kredi.
+- 16.12.2026 20:57 vidIQ +30 kredi: 6 hayvan anahtar kelime ölçümü (kanal sahibi onayı). Bu oturum toplamı 145 kredi.
