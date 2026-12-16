@@ -152,3 +152,4 @@ Kanal sahibi, görsele çizili havai fişeklerin videoda kıpırdamadan durduğu
 - **Tipi görüntüyü büyütür:** `kar_yogunluk` 2.2 ile 3 saatlik 720p yedek 64 kbps seste bile 400 MiB'ı aştı. Yedek videonun ses adımlarına 48 kbps eklendi. Asıl yükleme 4K paket ve 128 kbps; yedekte 8 kHz üstü kayboluyor, kabul edildi.
 - **8 saatlik paketin ses süresi:** ADTS (`ses_N.aac`) dosyalarında ffprobe süreyi yanlış tahmin ediyor (27825 sn gösterdi, gerçek 28800 sn). Süreyi `ffmpeg -i ses_N.aac -f null -` ile çözerek ölç.
 - **Alt yazı ile parlak öğe:** 36'nın Shorts 1'inde ay, alt yazının arkasına denk geldi. Yazı okunuyordu ama taslakta açılış karesindeki ay ya da fener gibi parlak öğelerin yazı bandına düşüp düşmediğine bak.
+- **Takvimde benzer sahneler:** Yeni sahneyi takvime koyarken aynı hafta benzer bir sahne var mı bak. 36 donmuş göl kulübesi (14 Ocak) ile 20 göl kulübesi (16 Ocak) iki gün arayla düşmüştü; bunu yönetici yakaladı.
