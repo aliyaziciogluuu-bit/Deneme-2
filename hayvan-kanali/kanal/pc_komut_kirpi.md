@@ -26,7 +26,7 @@ K2) Küçük resim: kirpi-hikaye-kucuk-resim-A.jpg (KIŞA KAÇ GRAM?). "Test ve 
 K3) Kitle: "Hayır, çocuklar için yapılmadı". Değiştirilmiş/sentetik içerik: EVET (hikâye temsilî, bazı görseller yapay zekâ). Oynatma listesi: "Evin Çevresindeki Hayvanlar" (varsa).
 K4) Altyazı: Türkçe, kirpi-hikaye-altyazi.srt → "Zamanlamalı dosya yükle", yayınla.
 K5) Bölümler açıklamadaki saatlerden otomatik gelir; bir şey yapma.
-K6) Bitiş ekranı (videonun son 16 sn'si boş görüntü, sözlü abone yok; öğeleri o aralığa koy): video öğesi = boz ayı videosu ("Ayı Saldırısı: Efsaneler ve Milli Parklardan Gerçek Anılar") + abone ol öğesi.
+K6) Bitiş ekranı (videonun son 16 sn'si konuşmasız kirpi görüntüsü, sözlü abone yok; öğeleri o aralığa koy): video öğesi = boz ayı videosu ("Ayı Saldırısı: Efsaneler ve Milli Parklardan Gerçek Anılar") + abone ol öğesi.
 K7) Görünürlük → Planla → 27 Ara 2026 Pazar 18:00.
 
 === RAPOR ===
