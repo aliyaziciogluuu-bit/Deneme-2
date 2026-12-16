@@ -536,3 +536,6 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 ## Yeni footage parçası eklerken (16.12.2026 15:43, leylek v2)
 - footage/ altına yeni parça kesince klipler/ altına da sembolik bağ ekle (ln -s ../footage/X.mp4 klipler/X.mp4). Yoksa video.py klibi bulamaz, 'KeyError: gorsel' verip durur.
 - Dikey Pexels videosu 16:9 sahneye 1080x608 kırpılıp ölçeklenebilir; gökyüzü/sürü sahnelerinde kalite yeterli.
+
+## 16.12.2026 21:02 Araştırmada captcha
+- Senarist ajanı pmc.ncbi.nlm.nih.gov'da reCAPTCHA sayfası alınca adresi değiştirip yeniden istedi. Kural: captcha/bot sayfası gelirse adres oynatılarak yeniden denenmez; kaynak "açılamadı" diye işaretlenir. Ajan görevlerine bu cümle eklenecek.
