@@ -96,7 +96,21 @@
     "ates_denge": [
       0.9,
       0.5
-    ]
+    ],
+    "muzik": [
+      "../sesler/piyano_atlas_625729.mp3",
+      "../sesler/piyano_atlas_625747.mp3",
+      "../sesler/piyano_atlas_621596.mp3",
+      "../sesler/piyano_lullaby_dream.mp3",
+      "../sesler/piyano_atlas_510242.mp3"
+    ],
+    "muzik_oran": 0.8,
+    "muzik_ara": [
+      45,
+      150
+    ],
+    "muzik_bas": 2.0,
+    "muzik_ust": 6000
   },
   "ates_klip": {
     "dosya": "ates_klip.mp4",
