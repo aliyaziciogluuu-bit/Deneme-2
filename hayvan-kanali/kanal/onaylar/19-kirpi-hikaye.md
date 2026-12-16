@@ -57,3 +57,10 @@
   - Müziğin altına gece cırcır sesi eklendi (kendi sentezimiz).
 - Senaryo 144 → 137 cümle. 23 cümle yeniden seslendirildi, hepsi fark 0.
 - Bilgi kontrol (dar tur): ONAY, dogruluk 8, guvenlik 9. Önerileri uygulandı: 112, 118, 119 ve açıklamadaki İrlanda ifadesi.
+- 16.12.2026 04:54 Tur 4 metin editörü: ONAY (kanca 8, anlatim 8, baslik 8). 121 ve 123 düzeltildi, sabit_yorum.txt yazıldı, büyüme kuralı 13'e en güncel not eklendi. Başlık kalsın önerisi.
+- 16.12.2026 04:54 Tur 4 kalite kontrol: RET (ses 5, gorsel 7, teknik 6).
+  - Sorun: silinen eski 5 ve 13 numaralı cümleler, giriş sahnesinin kaydında kaldığı için altyazısız duyuluyordu (21–25 sn ve 54,7–59,1 sn).
+  - Düzeltme: sahne_00.wav'dan iki boşluk kesildi.
+  - Koruma: video.py fazladan kayıt görünce doğal akışı kullanmıyor.
+  - Bütün çekim geçişleri sert kesmeye çevrildi.
+  - Video yeniden kuruluyor.
