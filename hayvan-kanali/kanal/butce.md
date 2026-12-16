@@ -162,3 +162,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 16.12.2026 23:07 vidIQ +32 kredi: 20-kurt Pexels görüntü araması (kanal sahibi onayı 40). 50 klip indirildi (10 gri kurt, 6 beyaz kurt, 34 manzara/av hayvanı).
 - 16.12.2026 23:54: Yeni kanallar taraması (son 6 ay): 3 kanal araması + 3 popüler video listesi = 30 vidIQ kredisi
 - 17.12.2026 00:05: Melo biso detaylı inceleme (büyüme, son videolar, 3 Shorts izleme, yorumlar) = 45 vidIQ kredisi
+| 17.12.2026 00:55 | m1-kurt-yasli | Kling 2.5 metinden video, 2×5 sn (olay sahnesi) | ≈0,70 $ |

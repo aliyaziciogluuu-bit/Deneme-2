@@ -6,3 +6,6 @@
 
 ## 17.12.2026 00:08 – Melo biso tarzı 2 deneme Shorts
 - Kanal sahibi onayı: 2 deneme Shorts, ≈0,5 $ seslendirme, ortada kalp çağrısı. Şart: gerçek görüntü.
+
+## 17.12.2026 00:54 – Melo eksiklerinin tamamı onaylandı
+- Kanal sahibi: "Neden ayni sekilde yapmadinki hepsini yap eksiksiz". m1-kurt-yasli için 1–7 hepsi: ilk karede kırmızı ok, CTA animasyonu (ABONE OL + beğeni + kalpler), BÜYÜK turuncu-sarı altyazı, kanal adı filigranı, ding/pop, duygusal kapanış cümlesi (≈0,01 $), olayı gösteren yapay zekâ klibi (≈1 $). Ses erkek kalır.

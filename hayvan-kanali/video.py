@@ -618,6 +618,14 @@ class Sahne:
                 _d.polygon([(38, 26), (38, 58), (66, 42)], fill=(255, 255, 255, 255))  # oynat üçgeni
                 _d.text((84, 42), "ABONE OL", font=fa, fill=(255, 255, 255, 255), anchor="lm")
         self.siyah = Image.new("RGB", (G, Y), (0, 0, 0))
+        # 17.12.2026: Melo biso tarzı katmanlar (melo.py): turuncu BÜYÜK altyazı, kanal imzası, ilk karede ok, ortada ABONE/beğeni/kalp
+        self.melo = self.senaryo.get("melo") if DIKEY else None
+        self.melo_cta = None
+        if self.melo and self.melo.get("cta"):
+            import melo as _melo
+            _c = [self.cumleler[i] for i in self.melo["cta"] if i < len(self.cumleler)]
+            if _c:
+                self.melo_cta = _melo.Cta(_c[0]["bas"], _c[-1]["bit"], YAZI_KALIN, G, Y)
         self.f_alt =ImageFont.truetype(YAZI_KALIN if DIKEY else YAZI, 66 if DIKEY else 50)
         self.f_kelime = ImageFont.truetype(YAZI_KALIN, 132 if self.senaryo.get("altyazi_stili") == "zack" else 112)
         self.ust = None
@@ -784,6 +792,16 @@ class Sahne:
         if DIKEY and self.senaryo.get("son_soru") and t >= self.toplam - float(self.senaryo.get("son_soru_sn", 1.2)):  # 10 Ara: son saniyede yalnız ekran yazısı soru (seste yok)
             kat = self.katman(("soru", self.senaryo["son_soru"]), lambda: yazi_katmani(satirla(self.senaryo["son_soru"], ImageFont.truetype(YAZI_KALIN, 96), G - 160), ImageFont.truetype(YAZI_KALIN, 96), (255, 214, 64), 10))
             kare.paste(kat, ((G - kat.width) // 2, int(Y * float(self.senaryo.get("son_soru_y", 0.16)))), kat)  # 14 Ara: son_soru_y (saça değmesin)
+        if self.melo:
+            import melo as _melo
+            ok = self.melo.get("ok")
+            if ok and t < float(ok.get("sure", 2.5)):
+                _melo.ok_ciz(kare, ok["uc"], ok["kuyruk"], t, G, Y)
+            if self.melo_cta is not None:
+                self.melo_cta.ciz(kare, t)
+            if self.melo.get("imza"):
+                kat = self.katman(("imza", self.melo["imza"]), lambda: _melo.imza_katmani(self.melo["imza"], YAZI_KALIN))
+                kare.paste(kat, ((G - kat.width) // 2, int(Y * (self.senaryo.get("altyazi_y", 0.64) + 0.075))), kat)
         if self.kelime is not None:
             g = next((g for g in self.kelime if g[0][1] <= t < g[-1][2]), None)
             if g:
@@ -798,7 +816,11 @@ class Sahne:
                     if vur:
                         aktif = frozenset(i for i, w in enumerate(metin) if w.lower().strip(".,;:?!'\"") in vur)
                 kk = 10 if (isinstance(aktif, frozenset) or aktif < 0) else 8
-                kat = self.katman(("k", metin, aktif, f.size), lambda: kelime_katmani(list(metin), aktif, f, kontur=kk))
+                if self.melo and self.melo.get("altyazi"):
+                    import melo as _melo
+                    kat = self.katman(("km", metin, aktif, f.size), lambda: _melo.altyazi_katmani(list(metin), aktif, f))
+                else:
+                    kat = self.katman(("k", metin, aktif, f.size), lambda: kelime_katmani(list(metin), aktif, f, kontur=kk))
                 kare.paste(kat, ((G - kat.width) // 2, int(Y * self.senaryo.get("altyazi_y", 0.64)) - kat.height // 2), kat)
             return kare
         a = next((a for a in self.alt if a["bas"] <= t < a["bit"]), None)

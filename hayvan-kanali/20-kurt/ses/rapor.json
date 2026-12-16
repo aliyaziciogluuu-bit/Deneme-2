@@ -1307,5 +1307,82 @@
   "hata": 0,
   "sure": 4.06,
   "uygun": true
+ },
+ "187": {
+  "yazi": "Dört iz de aynı yere çıkıyor: kurt geceyi seçiyor, insandan kaçıyor, kokuyla ve ulumayla konuşuyor, geniş alanda yaşıyor.",
+  "duyulan": "Dört izde aynı yere çıkıyor. Kurt geceyi seçiyor, insandan kaçıyor, kokuyla ve ulumayla konuşuyor, geniş alanda yaşıyor.",
+  "hata": 0,
+  "sure": 9.6,
+  "uygun": true
+ },
+ "188": {
+  "yazi": "Bu bir Anadolu kurdu.",
+  "duyulan": "Bu bir Anadolu kurdu.",
+  "hata": 0,
+  "sure": 1.5,
+  "uygun": true
+ },
+ "189": {
+  "yazi": "Tahminen altı ile sekiz bin tanesi var ve bir kısmı, köyünün kıyısında yaşıyor olabilir.",
+  "duyulan": "Tahminen 6 ila 8 bin tanesi var ve bir kısmı köyünün kıyısında yaşıyor olabilir.",
+  "hata": 0,
+  "sure": 5.84,
+  "uygun": true
+ },
+ "190": {
+  "yazi": "Sen onu görmedin; ama o belki seni çoktan fark etti.",
+  "duyulan": "Sen onu görmedin ama o belki seni çoktan fark etti.",
+  "hata": 0,
+  "sure": 3.54,
+  "uygun": true
+ },
+ "191": {
+  "yazi": "Boran'ın hikâyesi bir yıl sürdü, ama dişi kurt her yıl yavru doğurabildiği için bu döngü yeniden başlayabilir.",
+  "duyulan": "Boran'ın hikayesi bir yıl sürdü ama dişi kurt her yıl yavru doğrabildiği için bu döngü yeniden başlayabilir.",
+  "hata": 1,
+  "sure": 6.8,
+  "uygun": true
+ },
+ "192": {
+  "yazi": "Asya ile Yağız'ın yuvası, nisanda yeniden dolabilir.",
+  "duyulan": "Asya'yla Yağız'ın yuvası nisanda yeniden dolabilir.",
+  "hata": 0,
+  "sure": 3.16,
+  "uygun": true
+ },
+ "193": {
+  "yazi": "Görmemek, orada olmamak demek değil.",
+  "duyulan": "Görmemek, orada olmamak demek değil.",
+  "hata": 0,
+  "sure": 2.34,
+  "uygun": true
+ },
+ "194": {
+  "yazi": "Senin oralarda kurda ne derler?",
+  "duyulan": "Senin oralarda kurda ne derler?",
+  "hata": 0,
+  "sure": 2.02,
+  "uygun": true
+ },
+ "195": {
+  "yazi": "Köyünün adını da yorumlara yaz.",
+  "duyulan": "Köyünün adını da yorumlara yaz.",
+  "hata": 0,
+  "sure": 1.6,
+  "uygun": true
+ },
+ "196": {
+  "yazi": "Sıradaki komşu: kapının önünde mırlayan, sana en tanıdık gelen hayvan; peki onu gerçekten tanıyor musun?",
+  "duyulan": "Sıradaki komşu, kapının önünde mırlayan, sana en tanıdık gelen hayvan. Peki onu gerçekten tanıyor musun?",
+  "hata": 0,
+  "sure": 6.92,
+  "uygun": true
+ },
+ "197": {
+  "yazi": "Komşunu tanı.",
+  "duyulan": "Komşunu tanı.",
+  "hata": 0,
+  "sure": 0.84,
+  "uygun": true
  }
 }
