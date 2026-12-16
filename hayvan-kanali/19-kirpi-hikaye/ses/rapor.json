@@ -846,5 +846,165 @@
   "hata": 0,
   "sure": 3.54,
   "uygun": true
+ },
+ "012": {
+  "yazi": "Diken doğduğunda gözleri kapalıydı, dikenleri ince bir zarla örtülüydü.",
+  "duyulan": "Diken doğduğunda gözleri kapalıydı. Dikenleri ince bir zarla örtülüydü.",
+  "hata": 0,
+  "sure": 7.16,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "013": {
+  "yazi": "Annesi dört ile altı yavru doğurmuş olabilir.",
+  "duyulan": "annesi 4 ile 6 yavru doğurmuş olabilir.",
+  "hata": 0,
+  "sure": 3.9,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "014": {
+  "yazi": "On bir günlükken top olmayı öğrendi.",
+  "duyulan": "11 günlükken top olmayı öğrendi.",
+  "hata": 0,
+  "sure": 2.9,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "015": {
+  "yazi": "Altı hafta civarında sütten kesildi.",
+  "duyulan": "6 hafta civarında sütten kesildi.",
+  "hata": 0,
+  "sure": 2.72,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "016": {
+  "yazi": "Peki sütten kesilince ona kim yemek getirecek?",
+  "duyulan": "Peki sütten kesilince ona kim yemek getirecek?",
+  "hata": 0,
+  "sure": 3.94,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "017": {
+  "yazi": "Kimse; artık yemeğini kendi bulmak zorunda.",
+  "duyulan": "Kimse artık yemeğini kendi bulmak zorunda.",
+  "hata": 0,
+  "sure": 3.46,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "018": {
+  "yazi": "Menüsünün başında solucan, salyangoz ve sümüklü böcek var.",
+  "duyulan": "Menüsünün başında solucan, salyangoz ve sümüklü böcek var.",
+  "hata": 0,
+  "sure": 4.78,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "020": {
+  "yazi": "Bir kirpinin sırtında altı bine kadar diken olabiliyor.",
+  "duyulan": "Bir kirpinin sırtında altı bine kadar diken olabiliyor.",
+  "hata": 0,
+  "sure": 4.43,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "022": {
+  "yazi": "Gündüzleri çalı diplerinde ya da otların arasında uyuyor.",
+  "duyulan": "Gündüzleri çalı diplerinde ya da otların arasında uyuyor.",
+  "hata": 0,
+  "sure": 4.72,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "027": {
+  "yazi": "Karşısındaki bir tilki.",
+  "duyulan": "...karşısındaki bir tilki.",
+  "hata": 0,
+  "sure": 1.72,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "028": {
+  "yazi": "Tilki onu çoktan fark etti.",
+  "duyulan": "Tilki onu çoktan fark etti.",
+  "hata": 0,
+  "sure": 2.48,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "029": {
+  "yazi": "Kaçmıyor; kıvrılıyor.",
+  "duyulan": "Kaçmıyor, kıvrılıyor.",
+  "hata": 0,
+  "sure": 2.2,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "030": {
+  "yazi": "Başı, ayakları ve karnı dikenlerin içine giriyor.",
+  "duyulan": "Başı, ayakları ve karnı dikenlerin içine giriyor.",
+  "hata": 0,
+  "sure": 4.74,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "043": {
+  "yazi": "Karşısında bir porsuk.",
+  "duyulan": "...karşısında bir porsuk.",
+  "hata": 0,
+  "sure": 1.88,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "071": {
+  "yazi": "Diken onlardan biri olacak mı?",
+  "duyulan": "diken onlardan biri olacak mı?",
+  "hata": 0,
+  "sure": 2.8,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "112": {
+  "yazi": "Uykuda Diken'in vücut ısısı, birkaç dereceye iniyor.",
+  "duyulan": "Uykuda dikenin vücut ısısı birkaç dereceye iniyor.",
+  "hata": 0,
+  "sure": 4.48,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "113": {
+  "yazi": "Soluğu, hareketi ve metabolizması çok yavaşlıyor.",
+  "duyulan": "Soluğu, hareketi ve metabolizması çok yavaşlıyor.",
+  "hata": 0,
+  "sure": 5.32,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "114": {
+  "yazi": "Artık yalnızca yaz boyunca biriktirdiği yağla yaşıyor.",
+  "duyulan": "artık yalnızca yaz boyunca biriktirdiği yağla yaşıyor.",
+  "hata": 0,
+  "sure": 4.42,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "118": {
+  "yazi": "Uyanmalar, kış uykusunda harcanan enerjinin önemli bir bölümünü yiyebiliyor.",
+  "duyulan": "Uyanmalar, kış uykusunda harcanan enerjinin önemli bir bölümünü yiyebiliyor.",
+  "hata": 0,
+  "sure": 5.28,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "119": {
+  "yazi": "Kış uykusunun her gecesi, birikmiş yağla ödeniyor.",
+  "duyulan": "Kış uykusunun her gecesi birikmiş yağla ödeniyor.",
+  "hata": 0,
+  "sure": 4.32,
+  "uygun": true,
+  "tek_basina": true
  }
 }
