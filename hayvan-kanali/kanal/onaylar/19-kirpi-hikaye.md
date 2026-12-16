@@ -39,3 +39,4 @@
 - 23 cümle değişti (ülke adları çıktı: Danimarka 8→0; kuru veri → hikâye/gerilim; 61/90 soru; puhu tanıtımı), 8 ekran etiketi kaldırıldı.
 - Bilgi kontrol dar tur: **ONAY** (dogruluk 7, guvenlik 8). Önerileri uygulandı: 62 "en iri türlerinden biri" (en büyük doğrulanamadı), 52/103/122 "bazı", 93/110 "izlenen", 71 "başlıyor"; açıklama Not'una kapsam cümlesi (BK yol tahmini, İrlanda tek çalışma, Danimarka bulguları).
 - Seslendirme: 30 cümle, hepsi fark 0. Video yeniden kuruluyor.
+- 16.12.2026 03:48 Video yeniden kuruldu: son kontrol 15/15 (144/144), 9:20. Metin editörü tur 3: **ONAY** (kanca 8, anlatım 8, başlık 8; isteğe bağlı: 61–90 arası 1:46 soru yok, 114–123 sayı yığını, giriş 5/13 tekrar). Kalite kontrol tur 3: **ONAY** (ses 8, görsel 7, teknik 9; etiket yok, abone düğmesi 2 yerde; iki kısa çapraz geçişte hayalet; karlı tilki/gündüz kirpisi sürüyor). Bilgi kontrol son puan bekleniyor.
