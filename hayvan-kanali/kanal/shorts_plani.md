@@ -191,3 +191,5 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 17.12.2026 00:45 m1-kurt-yasli (Melo biso tarzı ilk deneme, gerçek Pexels kurt görüntüsü, temsilî hikâye) teslim edildi; 40 sn, son kontrol geçti. Öneri: 17 Ara 13:00 Planla (17 Ara'da zaten 3 yayın var). Yüklerken 'değiştirilmiş içerik: Evet'. Yayın saati kanal sahibinde.
 
 - 17.12.2026 01:08: m1-kurt-yasli Melo eksikleri tamamlandı (1–7): ilk 2,5 sn kırmızı ok, 5–6. cümlede ABONE OL + 👍 + kenarlarda yükselen ❤️, BÜYÜK turuncu-sarı karaoke altyazı, @AvludakiKomsular imzası, ding (CC0) + pop, kapanış "Bu hikâye kalbinize dokunduysa bir beğeni bırakın.", olay için 2 Kling klibi (≈0,70 $), 2–3 sn kesme temposu. Son kontrol: BÜTÜN TESTLER GEÇTİ, 10/10 cümle, 0/78 fark. Süre 44,6 sn. Değiştirilmiş içerik: Evet.
+
+- 17.12.2026 01:34: m1b-kurt-yasli-kadin hazır (Sulafat, 41,3 sn). Son kontrol: BÜTÜN TESTLER GEÇTİ, 10/10, 0/77 fark ("beğeni"→"beyni" duyulan son cümle yeniden okutuldu). Kanal sahibi erkek/kadın sürümleri karşılaştıracak.

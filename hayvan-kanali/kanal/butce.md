@@ -164,3 +164,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 17.12.2026 00:05: Melo biso detaylı inceleme (büyüme, son videolar, 3 Shorts izleme, yorumlar) = 45 vidIQ kredisi
 | 17.12.2026 00:55 | m1-kurt-yasli | Kling 2.5 metinden video, 2×5 sn (olay sahnesi) | ≈0,70 $ |
 | 17.12.2026 01:13 | m1-kurt-yasli | Kling 2.5 kemik bırakma sahnesi yeniden (kanal sahibi onayı) | ≈0,35 $ |
+| 17.12.2026 01:24 | m1b-kurt-yasli-kadin | kadın sesli karşılaştırma sürümü, 10 cümle seslendirme (kanal sahibi onayı) | ≈0,10 $ |
