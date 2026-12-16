@@ -1,0 +1,134 @@
+{
+  "gorsel": "sahne.png",
+  "yagis": "kar",
+  "cam": {
+    "kutular": [
+      [
+        493,
+        66,
+        1327,
+        578
+      ]
+    ],
+    "esik": 0.0,
+    "temizlik": 5
+  },
+  "isiklar": [
+    {
+      "x": 142,
+      "y": 555,
+      "sigma": 340,
+      "genlik": 0.085
+    },
+    {
+      "x": 146,
+      "y": 654,
+      "sigma": 90,
+      "genlik": 0.1
+    },
+    {
+      "x": 373,
+      "y": 650,
+      "sigma": 75,
+      "genlik": 0.1
+    },
+    {
+      "x": 679,
+      "y": 664,
+      "sigma": 81,
+      "genlik": 0.1
+    },
+    {
+      "x": 705,
+      "y": 718,
+      "sigma": 70,
+      "genlik": 0.1
+    },
+    {
+      "x": 163,
+      "y": 675,
+      "sigma": 75,
+      "genlik": 0.1
+    },
+    {
+      "x": 754,
+      "y": 725,
+      "sigma": 40,
+      "genlik": 0.1
+    },
+    {
+      "x": 116,
+      "y": 681,
+      "sigma": 42,
+      "genlik": 0.1
+    }
+  ],
+  "dongu_sn": 96,
+  "ad": "Blizzard Winter Cabin",
+  "ates": {
+    "kutu": [
+      61,
+      467,
+      224,
+      631
+    ],
+    "ic": [
+      78,
+      492,
+      207,
+      618
+    ],
+    "taban": 613,
+    "tepe": 503,
+    "olcek": 0.6,
+    "kivilcim": 14
+  },
+  "ses": {
+    "ates": [
+      "../sesler/ates_gece.mp3",
+      "ses_kaynak/ates.ogg",
+      "../sesler/ates_somine_gur.mp3"
+    ],
+    "ates_katman": 3,
+    "ates_duzey": 0.18,
+    "ates_tavan": 0.17,
+    "ates_govde": 3.3,
+    "ates_denge": [
+      0.9,
+      0.5
+    ]
+  },
+  "ates_klip": {
+    "dosya": "ates_klip.mp4",
+    "kaynak": "05-snowy-library",
+    "karisik": true,
+    "kutu": [
+      6,
+      409,
+      357,
+      687
+    ]
+  },
+  "shorts": {
+    "bas": 142,
+    "son": 910,
+    "tur": 2,
+    "baslik": "Blizzard Winter Cabin",
+    "alt": "Snowfall & Crackling Fireplace",
+    "ses_kazanc": 7.5
+  },
+  "shorts2": {
+    "bas": 760,
+    "son": 1060,
+    "tur": 2,
+    "yakin": 1.4,
+    "y": 330,
+    "y_son": 280,
+    "ses_tohum": 7,
+    "baslik": "[METİN]",
+    "alt": "[METİN]",
+    "ses_kazanc": 7.5
+  },
+  "kar_yogunluk": 2.2,
+  "kar_ruzgar": 2
+}
