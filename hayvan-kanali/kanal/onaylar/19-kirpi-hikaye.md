@@ -69,3 +69,8 @@
   - Drive v3 klasörü: 1Ls2PqIlzwVEl1uXenMG_2abXnt9_kMgU (55 dosya, doğrulandı).
   - pc_komut_kirpi.md güncellendi.
   - Eski klasörler: v1 "ESKİ - KULLANMA - 19-kirpi-hikaye", v2 "ESKİ - KULLANMA - 19-kirpi-hikaye v2".
+- 16.12.2026 09:00 Kanal sahibi: "Abone yazısı ve avlu yazısı olsun".
+  - Ekrandaki sessiz ABONE OL düğmesi (cümle 11 ≈0:46, cümle 62 ≈3:53) ve sağ alttaki AVLU yazısı geri eklendi. Sözlü abone çağrısı yok (rakip kalıbı).
+  - Video yeniden kuruldu: 548,77 sn (9:09), son kontrol 15/15, 137/137. 48. ve 236. saniye kareleri gözle kontrol edildi: düğme ve yazı yerinde.
+  - İçerik değişmediği için tam denetim tekrarlanmadı; puan 82,1 geçerli.
+  - Drive v4 klasörü: 1002v7v8T3Gjf5YFgfFndyLvx9g4Swp2P (55 dosya). pc_komut_kirpi.md güncellendi.

@@ -1,4 +1,4 @@
-# PC Claude — KİRPİ KOMUTU (güncel: 16.12.2026 08:01, v3)
+# PC Claude — KİRPİ KOMUTU (güncel: 16.12.2026 09:00, v4)
 Genç kirpi hikâye uzun videosunu yükleme ve planlama. Kanal sahibi onayı: 16.12.2026 00:16 "Planla" (kirpi 27 Ara Paz 18:00 hedef).
 
 ```
@@ -6,7 +6,7 @@ YouTube Studio (masaüstü), kanal: Avludaki Komşular. Saatler İstanbul saati.
 
 KESİN YASAKLAR: hiçbir videoyu silme; yayındaki ya da planlı videoyu yeniden yükleme; "Şimdi yayınla" yok; planlı videoyu "Herkese açık"a çevirme; başka planlı videoların tarih/saatini değiştirme; başlıklara (aşağıda yazanlar dışında) dokunma; reklam/tanıtım (Promote, Kitle büyütme) açma; Google Ads'e dokunma. Studio'da bir şey yazılandan farklıysa uydurma, DUR ve raporla.
 
-DOSYALAR: Google Drive → teslim → "19-kirpi-hikaye v3 (PC yükleme)" klasörü (https://drive.google.com/drive/folders/1Ls2PqIlzwVEl1uXenMG_2abXnt9_kMgU), 55 dosya. Adı "ESKİ - KULLANMA" ile başlayan klasörlere DOKUNMA.
+DOSYALAR: Google Drive → teslim → "19-kirpi-hikaye v4 (PC yükleme)" klasörü (https://drive.google.com/drive/folders/1002v7v8T3Gjf5YFgfFndyLvx9g4Swp2P), 55 dosya. Adı "ESKİ - KULLANMA" ile başlayan klasörlere DOKUNMA.
   Klasörün TAMAMINI indir (zip gelirse aç), hepsi tek klasörde dursun. Sonra o klasörde: powershell -ExecutionPolicy Bypass -File BIRLESTIR.ps1
   "TAMAM" ve "Butun dosyalar birlestirildi ve dogrulandi." görmelisin. BOZUK/Eksik parça derse o parçayı yeniden indir, tekrar çalıştır; yine olmazsa DUR, raporla.
   Birleştikten sonra klasörde olmalı:
