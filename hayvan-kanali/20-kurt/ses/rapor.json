@@ -1,0 +1,205 @@
+{
+ "000": {
+  "yazi": "Bu bir Anadolu kurdu.",
+  "duyulan": "Bu bir Anadolu kurdu.",
+  "hata": 0,
+  "sure": 1.22,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Peki sen hayatında kaç tanesini gördün?",
+  "duyulan": "Peki sen hayatında kaç tanesini gördün?",
+  "hata": 0,
+  "sure": 2.16,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Tahminen Türkiye'nin büyük bölümünde yaşıyorlar, ama köyünün kenarından geçseler bile fark etmezsin.",
+  "duyulan": "Tahminen Türkiye'nin büyük bölümünde yaşıyorlar ama köyünün kenarından geçseler bile fark etmezsin.",
+  "hata": 0,
+  "sure": 5.5,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Anadolu'da tahminen altı ile sekiz bin kurt var; bazı bölgelerde azalsa da bu topraklarda bütünüyle yok olmadı.",
+  "duyulan": "Anadolu'da tahminen 6 ile 8 bin kurt var. Bazı bölgelerde azalsa da bu topraklarda bütünüyle yok olmadı.",
+  "hata": 0,
+  "sure": 7.3,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Kurtlar köyün kıyısına kadar yaklaşabiliyor, ama insandan uzak yerleri seçiyor; peki neden onları görmüyoruz?",
+  "duyulan": "Kurtlar köyün kıyısına kadar yaklaşabiliyor ama insandan uzak yerleri seçiyor. Peki neden onları görmüyoruz?",
+  "hata": 0,
+  "sure": 6.52,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Bu soruyu dört izden süreceğiz: saat, insan, burun ve mesafe.",
+  "duyulan": "Bu soruyu dört yüzden süreceğiz. Saat, insan, burun ve mesafe.",
+  "hata": 1,
+  "sure": 5.1,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "İlk ipucu saatte: Amerika'daki bir milli parkta kurtlar en çok şafakta ve alacakaranlıkta etkin.",
+  "duyulan": "İlk ipucu saatte. Amerika'daki bir milli parkta kurtlar en çok şafakta ve alacakaranlıkta etkin.",
+  "hata": 0,
+  "sure": 6.04,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Sarıkamış'ta KuzeyDoğa Derneği, Doğa Koruma ve Milli Parklar birimiyle, iki bin on birden beri kurtlara uydu vericisi takıyor.",
+  "duyulan": "Sarıkamış'ta Kuzey Doğa Derneği, Doğa Koruma ve Milli Parklar Birimi ile 2011'den beri kurtlara uydu vericisi takıyor.",
+  "hata": 0,
+  "sure": 7.29,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Türkiye'de bunu ilk yapan ekip olarak anılıyorlar.",
+  "duyulan": "Türkiye'de bunu ilk yapan ekip olarak anılıyorlar.",
+  "hata": 0,
+  "sure": 2.56,
+  "uygun": true
+ },
+ "009": {
+  "yazi": "Onlar kurtların hayatında ne buldu?",
+  "duyulan": "Onlar kurtların hayatında ne buldu?",
+  "hata": 0,
+  "sure": 2.29,
+  "uygun": true
+ },
+ "010": {
+  "yazi": "Biz de bir yıl boyunca kurgusal bir ailenin izinden gideceğiz: anne Asya, baba Yağız ve genç Boran.",
+  "duyulan": "...biz de bir yıl boyunca kurgusal bir ailenin izinden gideceğiz. Anne Asya, Baba Yağız ve Genç Boran.",
+  "hata": 0,
+  "sure": 6.59,
+  "uygun": true
+ },
+ "011": {
+  "yazi": "Bu bir temsilî hikâye; gerçek Sarıkamış kurtlarıyla ilgisi yok.",
+  "duyulan": "Bu bir temsili hikaye. Gerçek sarı kamış kurtlarıyla ilgisi yok.",
+  "hata": 0,
+  "sure": 3.56,
+  "uygun": true
+ },
+ "012": {
+  "yazi": "Yolda, ulumanın kilometrelerce öteden duyulduğunu, yavruların mavi gözlü doğduğunu ve genç kurdun evini neden terk ettiğini göreceksin.",
+  "duyulan": "Yolda uğultunun kilometrelerce öteden duyulduğunu, yavruların mavi gözlü doğduğunu ve genç kurdun evinin neden terk ettiğini göreceksin.",
+  "hata": 2,
+  "sure": 8.1,
+  "uygun": false
+ },
+ "013": {
+  "yazi": "Sarıkamış'ta karlı bir kış gecesi; ormanın kıyısında üç kurt yan yana yürüyor.",
+  "duyulan": "Sarıkamış'ta karlı bir kış gecesi, ormanın kıyısında üç kurt yan yana yürüyor.",
+  "hata": 0,
+  "sure": 5.59,
+  "uygun": true
+ },
+ "014": {
+  "yazi": "Önde dişi Asya, hemen yanında eşi Yağız, arkada geçen bahar doğmuş genç Boran.",
+  "duyulan": "Önde dişi Asya, hemen yanında eşi Yağız, arkada geçenbahar doğmuş genç Boran.",
+  "hata": 0,
+  "sure": 5.6,
+  "uygun": true
+ },
+ "015": {
+  "yazi": "Üç kurt birbirine ne oluyor?",
+  "duyulan": "Üç kurt birbirine ne oluyor?",
+  "hata": 0,
+  "sure": 1.64,
+  "uygun": true
+ },
+ "016": {
+  "yazi": "Rastgele toplanmış bir grup değiller: sürü çoğunlukla tek bir üreyen çiftten ve onların çocuklarından oluşan bir aile.",
+  "duyulan": "rastgele toplanmış bir grup değiller. Sürü çoğunlukla tek bir üreyen çiften ve onların çocuklarından oluşan bir aile.",
+  "hata": 1,
+  "sure": 6.86,
+  "uygun": true
+ },
+ "017": {
+  "yazi": "Sürüyü yöneten de bir kavga şampiyonu değil, anne ile baba.",
+  "duyulan": "Sürüyü yöneten de bir kavga şampiyonu değil, anne ile baba.",
+  "hata": 0,
+  "sure": 3.52,
+  "uygun": true
+ },
+ "018": {
+  "yazi": "Sarıkamış'taki gerçek ekip vericili kurtların izlerini karda ölçtü; iki bin yirmi üçe kadar kırk bir kurda verici taktı.",
+  "duyulan": "Sarıkamış'taki gerçek ekip vericili kurtların izlerini karda ölçtü. 2023'e kadar 41 kurda verici taktı.",
+  "hata": 0,
+  "sure": 7.32,
+  "uygun": true
+ },
+ "019": {
+  "yazi": "Birinci iz: saat. Kurt ne zaman dışarı çıkıyor?",
+  "duyulan": "Birinci is saat. Kurt ne zaman dışarı çıkıyor?",
+  "hata": 1,
+  "sure": 3.42,
+  "uygun": true
+ },
+ "020": {
+  "yazi": "Boran'ın vardiyası şafaktan önce ve akşam alacasından sonra yoğunlaşıyor; karanlıkta da çok iyi görüyor.",
+  "duyulan": "Buranın vardiyası şafaktan önce ve akşam alıcısından sonra yoğunlaşıyor. Karanlıkta da çok iyi görüyor.",
+  "hata": 2,
+  "sure": 5.7,
+  "uygun": false
+ },
+ "021": {
+  "yazi": "İtalya'nın güneyinde kameralar bin dört yüz iki gece bekledi; kurtlar ve yabani av hayvanları ağırlıkla geceleri etkindi.",
+  "duyulan": "İtalya'nın güneyinde kameralar 1402 gece bekledi. Kurtlar ve yabani av hayvanları ağırlıkla gecelere etkindi.",
+  "hata": 1,
+  "sure": 6.74,
+  "uygun": true
+ },
+ "022": {
+  "yazi": "İkinci iz: insan. Kurt bizden neden kaçıyor?",
+  "duyulan": "İkinci iz insan. Kurt bizden neden kaçıyor?",
+  "hata": 0,
+  "sure": 3.38,
+  "uygun": true
+ },
+ "023": {
+  "yazi": "Kurtlar utangaç hayvanlar; Boran uzaktan bir motor sesi duysa, büyük ihtimalle yönünü değiştirir.",
+  "duyulan": "Kurtlar utangaç hayvanlar. Boran uzaktan bir motor sesi duysa, büyük ihtimalle yönünü değiştirir.",
+  "hata": 0,
+  "sure": 5.18,
+  "uygun": true
+ },
+ "024": {
+  "yazi": "Bolu ve Düzce'de araştırmacılar orman yollarını taradı; kesim ve sürütme işlerinin sürdüğü hiçbir yerde kurt bulamadı.",
+  "duyulan": "Bolu ve Düzce'de araştırmacılar orman yollarını taradı. Kesim ve sürütme işlerinin sürdüğü hiçbir yerde kurt bulamadı.",
+  "hata": 0,
+  "sure": 6.4,
+  "uygun": true
+ },
+ "025": {
+  "yazi": "Kayıtların yüzde yetmişi bin yüz metrenin üstündeydi; kurtlar dik, kuzeye bakan ve insandan uzak yamaçları seçiyordu.",
+  "duyulan": "kayıtların yüzde 70'i 1100 metrenin üstündeydi. Kurtlar dik, kuzeye bakan ve insandan uzak yamaçları seçiyordu.",
+  "hata": 0,
+  "sure": 7.18,
+  "uygun": true
+ },
+ "026": {
+  "yazi": "Samsun'da bir üniversite yerleşkesine üç fotokapan kuruldu; yüz otuz iki günde kurt yalnızca bir kez göründü.",
+  "duyulan": "Samsun'da bir üniversite yerleşkesine üç foto kapan kuruldu. 132 günde kurt yalnızca bir kez göründü.",
+  "hata": 0,
+  "sure": 6.28,
+  "uygun": true
+ },
+ "027": {
+  "yazi": "İnsanla karşılaşmak her zaman iyi bitmiyor: Kars'ta vericili kurtların bir kısmına araba çarptı, bir kısmı silahla öldürüldü.",
+  "duyulan": "İnsanla karşılaşmak her zaman iyi bitmiyor. Kars'ta vericili kurtların bir kısmına araba çarptı, bir kısmı silahla öldürüldü.",
+  "hata": 0,
+  "sure": 7.0,
+  "uygun": true
+ },
+ "028": {
+  "yazi": "Peki kurt, seni görmeden de fark edebilir mi?",
+  "duyulan": "Peki kurt seni görmeden de fark edebilir mi?",
+  "hata": 0,
+  "sure": 2.37,
+  "uygun": true
+ }
+}
