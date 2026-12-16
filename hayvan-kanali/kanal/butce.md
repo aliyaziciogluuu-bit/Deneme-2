@@ -152,3 +152,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 16.12.2026 03:23 kirpi rakip kalıbı turu: 30 cümle yeniden seslendirme: ~0,3 $ (kanal sahibine ~0,25 $ söylendi).
 - 16.12.2026 04:24 kirpi rakibe birebir turu: 23 cümle yeniden seslendirme: ~0,25 $.
 - 16.12.2026 12:36 19-kirpi-hikaye v5 (küçük seçenek, kanal sahibi onayı ≈5 $): 7 nano-banana-pro görsel (Diken ×3, tilki ×3, porsuk) ≈1,05 $. Kalan: 7 Kling klip ≈2,45 $ (denetim KABUL sonrası).
+- 16.12.2026 13:00 19-kirpi-hikaye v5: 7 Kling klip ≈2,45 $ (hepsi ilk denemede kullanılabilir). v5 toplam ≈3,50 $ (onay ≈5 $).
