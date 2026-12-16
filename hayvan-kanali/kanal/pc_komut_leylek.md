@@ -1,4 +1,4 @@
-# PC Claude — LEYLEK KOMUTU (16.12.2026 00:17)
+# PC Claude — LEYLEK KOMUTU (16.12.2026 00:17; güncel: 16.12.2026 15:44, v2)
 Ak leylek uzun video yükleme ve planlama. Kanal sahibi onayı: 16.12.2026 00:17 "Planla" (leylek 24 Ara Per 18:00).
 
 ```
