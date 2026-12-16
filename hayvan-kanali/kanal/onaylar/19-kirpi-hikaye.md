@@ -64,3 +64,8 @@
   - Koruma: video.py fazladan kayıt görünce doğal akışı kullanmıyor.
   - Bütün çekim geçişleri sert kesmeye çevrildi.
   - Video yeniden kuruluyor.
+- 16.12.2026 08:02 Tur 5 kalite kontrol: ONAY (ses 8, gorsel 7, teknik 8). Bilgi kontrol yeniden puan: ONAY (dogruluk 9, guvenlik 9).
+  - Puan 82,1, TESLİM. Süre 9:09.
+  - Drive v3 klasörü: 1Ls2PqIlzwVEl1uXenMG_2abXnt9_kMgU (55 dosya, doğrulandı).
+  - pc_komut_kirpi.md güncellendi.
+  - Eski klasörler: v1 "ESKİ - KULLANMA - 19-kirpi-hikaye", v2 "ESKİ - KULLANMA - 19-kirpi-hikaye v2".

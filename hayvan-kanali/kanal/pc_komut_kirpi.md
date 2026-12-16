@@ -1,4 +1,4 @@
-# PC Claude — KİRPİ KOMUTU (16.12.2026 02:30)
+# PC Claude — KİRPİ KOMUTU (güncel: 16.12.2026 08:01, v3)
 Genç kirpi hikâye uzun videosunu yükleme ve planlama. Kanal sahibi onayı: 16.12.2026 00:16 "Planla" (kirpi 27 Ara Paz 18:00 hedef).
 
 ```
@@ -6,12 +6,12 @@ YouTube Studio (masaüstü), kanal: Avludaki Komşular. Saatler İstanbul saati.
 
 KESİN YASAKLAR: hiçbir videoyu silme; yayındaki ya da planlı videoyu yeniden yükleme; "Şimdi yayınla" yok; planlı videoyu "Herkese açık"a çevirme; başka planlı videoların tarih/saatini değiştirme; başlıklara (aşağıda yazanlar dışında) dokunma; reklam/tanıtım (Promote, Kitle büyütme) açma; Google Ads'e dokunma. Studio'da bir şey yazılandan farklıysa uydurma, DUR ve raporla.
 
-DOSYALAR: Google Drive → teslim → "19-kirpi-hikaye v2 (PC yükleme)" klasörü (https://drive.google.com/drive/folders/13EfB1XE5Z5SdAu4bh5ecyCeXoDtl7F-c), 64 dosya. "ESKİ - KULLANMA" adlı klasöre DOKUNMA.
+DOSYALAR: Google Drive → teslim → "19-kirpi-hikaye v3 (PC yükleme)" klasörü (https://drive.google.com/drive/folders/1Ls2PqIlzwVEl1uXenMG_2abXnt9_kMgU), 55 dosya. Adı "ESKİ - KULLANMA" ile başlayan klasörlere DOKUNMA.
   Klasörün TAMAMINI indir (zip gelirse aç), hepsi tek klasörde dursun. Sonra o klasörde: powershell -ExecutionPolicy Bypass -File BIRLESTIR.ps1
   "TAMAM" ve "Butun dosyalar birlestirildi ve dogrulandi." görmelisin. BOZUK/Eksik parça derse o parçayı yeniden indir, tekrar çalıştır; yine olmazsa DUR, raporla.
   Birleştikten sonra klasörde olmalı:
-  kirpi-hikaye-video.mp4 (9:20, ~400 MB) · kirpi-hikaye-kucuk-resim-A.jpg (KIŞA KAÇ GRAM?) · kirpi-hikaye-kucuk-resim-B.jpg (ASIL SINAV BİR TARTI) · kirpi-hikaye-altyazi.srt · kirpi-hikaye-yukleme.txt
-  Video 9:20 değilse DUR.
+  kirpi-hikaye-video.mp4 (9:09, ~342 MB) · kirpi-hikaye-kucuk-resim-A.jpg (KIŞA KAÇ GRAM?) · kirpi-hikaye-kucuk-resim-B.jpg (ASIL SINAV BİR TARTI) · kirpi-hikaye-altyazi.srt · kirpi-hikaye-yukleme.txt
+  Video 9:09 değilse DUR.
 
 === GÖREV 0 — ÇAKIŞMA KONTROLÜ (önce) ===
 İçerikler → süzgeç "Planlandı" → ekran görüntüsü al.
@@ -26,7 +26,7 @@ K2) Küçük resim: kirpi-hikaye-kucuk-resim-A.jpg (KIŞA KAÇ GRAM?). "Test ve 
 K3) Kitle: "Hayır, çocuklar için yapılmadı". Değiştirilmiş/sentetik içerik: EVET (hikâye temsilî, bazı görseller yapay zekâ). Oynatma listesi: "Evin Çevresindeki Hayvanlar" (varsa).
 K4) Altyazı: Türkçe, kirpi-hikaye-altyazi.srt → "Zamanlamalı dosya yükle", yayınla.
 K5) Bölümler açıklamadaki saatlerden otomatik gelir; bir şey yapma.
-K6) Bitiş ekranı (son 10–15 sn): video öğesi = boz ayı videosu ("Ayı Saldırısı: Efsaneler ve Milli Parklardan Gerçek Anılar") + abone ol öğesi.
+K6) Bitiş ekranı (videonun son 16 sn'si boş görüntü, sözlü abone yok; öğeleri o aralığa koy): video öğesi = boz ayı videosu ("Ayı Saldırısı: Efsaneler ve Milli Parklardan Gerçek Anılar") + abone ol öğesi.
 K7) Görünürlük → Planla → 27 Ara 2026 Pazar 18:00.
 
 === RAPOR ===
