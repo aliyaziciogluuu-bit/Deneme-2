@@ -369,11 +369,12 @@
   "tek_basina": true
  },
  "052": {
-  "yazi": "İngiltere'de porsuğun çok olduğu yerlerde kirpi az bulunuyor.",
-  "duyulan": "İngiltere'de, porsuun çok olduğu yerlerde kirpi az bulunuyor.",
-  "hata": 1,
-  "sure": 4.96,
-  "uygun": true
+  "yazi": "Porsuğun çok olduğu yerlerde kirpi az bulunuyor.",
+  "duyulan": "Porsu'un çok olduğu yerlerde kirpi az bulunuyor.",
+  "hata": 0,
+  "sure": 4.14,
+  "uygun": true,
+  "tek_basina": true
  },
  "053": {
   "yazi": "Üstelik ikisi aynı yiyecekler için yarışıyor.",
@@ -383,11 +384,12 @@
   "uygun": true
  },
  "054": {
-  "yazi": "İngiltere'de bir deneyde porsuk sayısı azaltıldı.",
-  "duyulan": "İngiltere'de bir deneyde porsuk sayısı azaltıldı.",
+  "yazi": "Bir deneyde porsuk sayısı azaltıldı.",
+  "duyulan": "Bir deneyde porsuk sayısı azaltıldı.",
   "hata": 0,
-  "sure": 3.14,
-  "uygun": true
+  "sure": 3.04,
+  "uygun": true,
+  "tek_basina": true
  },
  "055": {
   "yazi": "Beş yılda, çim alanlardaki kirpi sayımları iki katından fazla arttı.",
@@ -397,11 +399,12 @@
   "uygun": true
  },
  "056": {
-  "yazi": "Bazı kurtarma dernekleri, kirpileri porsuk bölgesine bırakmıyor.",
-  "duyulan": "bazı kurtarma dernekleri kirpileri porsuk bölgesine bırakmıyor.",
+  "yazi": "Toprak, pençelerin eşeleme sesiyle doluyor.",
+  "duyulan": "Toprak, pençelerin eşeleme sesiyle doluyor.",
   "hata": 0,
   "sure": 3.98,
-  "uygun": true
+  "uygun": true,
+  "tek_basina": true
  },
  "057": {
   "yazi": "Diken'in burnu kokuyu yakalıyor; porsuk çok yakında.",
@@ -432,18 +435,20 @@
   "uygun": true
  },
  "061": {
-  "yazi": "Ama gökyüzünden bir gölge geçiyor.",
-  "duyulan": "ama gökyüzünden bir gölge geçiyor.",
+  "yazi": "Ama gökyüzünden geçen o gölge ne?",
+  "duyulan": "Ama gökyüzünden geçen o gölge ne?",
   "hata": 0,
-  "sure": 2.34,
-  "uygun": true
+  "sure": 2.6,
+  "uygun": true,
+  "tek_basina": true
  },
  "062": {
-  "yazi": "Gölge, bir puhu.",
-  "duyulan": "Gölge bir puhu.",
+  "yazi": "Gölge, bir puhu; Türkiye'nin en büyük baykuşu.",
+  "duyulan": "Gölge bir puhu, Türkiye'nin en büyük baykuşu.",
   "hata": 0,
-  "sure": 2.26,
-  "uygun": true
+  "sure": 5.0,
+  "uygun": true,
+  "tek_basina": true
  },
  "063": {
   "yazi": "Kirpi avlayan başlıca kuşlardan biri.",
@@ -502,25 +507,28 @@
   "uygun": true
  },
  "071": {
-  "yazi": "Danimarka'da bazı sağlıklı gençler, eylülde iki yüz on üç gramdı.",
-  "duyulan": "Danimarka'da bazı sağlıklı gençler eylülde 213 gramdı.",
+  "yazi": "Bazı sağlıklı gençler eylülde iki yüz on üç gram oluyor.",
+  "duyulan": "Bazı sağlıklı gençler eylülde 213 gram oluyor.",
   "hata": 0,
-  "sure": 4.42,
-  "uygun": true
+  "sure": 4.16,
+  "uygun": true,
+  "tek_basina": true
  },
  "072": {
-  "yazi": "Kış öncesinde yedi yüz elli beş grama kadar çıktılar.",
-  "duyulan": "Kış öncesinde 755 grama kadar çıktılar.",
+  "yazi": "Kış gelmeden yedi yüz elli beş grama kadar çıkabiliyorlar.",
+  "duyulan": "Kış gelmeden 755 grama kadar çıkabiliyorlar.",
   "hata": 0,
-  "sure": 3.18,
-  "uygun": true
+  "sure": 4.01,
+  "uygun": true,
+  "tek_basina": true
  },
  "073": {
-  "yazi": "Kış uykusuna girmeden ölenler de oldu.",
-  "duyulan": "Kış uykusuna girmeden ölenler de oldu.",
+  "yazi": "Kış uykusuna giremeden ölenler de var.",
+  "duyulan": "Kış uykusuna giremeden ölenler de var.",
   "hata": 0,
-  "sure": 2.62,
-  "uygun": true
+  "sure": 2.72,
+  "uygun": true,
+  "tek_basina": true
  },
  "074": {
   "yazi": "Diken'in önünde şimdi uzun, karanlık bir şerit uzanıyor.",
