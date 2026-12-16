@@ -250,10 +250,6 @@
     ]
   },
   "2027-01-13": {
-    "shorts": [
-      "20-lake-cabin",
-      "shorts"
-    ],
     "not": "Haftalık tutma verisini (K3) Claude Windsor'dan kendisi çekiyor; ekran görüntüsü gerekmez."
   },
   "2027-01-14": {
@@ -271,22 +267,11 @@
     ],
     "not": "Bu Shorts'u yüklerken İlgili video olarak Donmuş göl kulübesi 3 saatlik videosunu seç (o video yayında)."
   },
-  "2027-01-16": {
-    "uzun": "20-lake-cabin",
-    "not": "Göl kenarı kulübe Shorts'unun (13 Ocak) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra)."
-  },
   "2027-01-17": {
     "shorts": [
       "19-castle-library",
       "shorts"
     ]
-  },
-  "2027-01-18": {
-    "shorts": [
-      "20-lake-cabin",
-      "shorts2"
-    ],
-    "not": "Bu Shorts'u yüklerken İlgili video olarak Göl kenarı kulübe 8 saatlik videosunu seç (o video yayında)."
   },
   "2027-01-19": {
     "uzun": "19-castle-library",
@@ -340,7 +325,11 @@
   },
   "2027-01-26": {
     "uzun": "22-tokyo-apartment",
-    "not": "Yağmurlu Tokyo dairesi Shorts'unun (24 Ocak) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra). Bu videoyu 'Rain & Fireplace Sounds for Sleep' oynatma listesine ekle. Bu videoyu 'Japan at Night 🏯' oynatma listesine de ekle."
+    "not": "Yağmurlu Tokyo dairesi Shorts'unun (24 Ocak) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra). Bu videoyu 'Rain & Fireplace Sounds for Sleep' oynatma listesine ekle. Bu videoyu 'Japan at Night 🏯' oynatma listesine de ekle. Göl kenarı kulübe Shorts'u bugün 19:30'da (uzun video 28 Ocak'ta çıkınca ona bağlanacak; 14 Ocak'taki donmuş göl kulübesine çok yakın düşmesin diye kaydırıldı).",
+    "shorts": [
+      "20-lake-cabin",
+      "shorts"
+    ]
   },
   "2027-01-27": {
     "shorts": [
@@ -354,11 +343,16 @@
       "22-tokyo-apartment",
       "shorts2"
     ],
-    "not": "Bu Shorts'u yüklerken İlgili video olarak Yağmurlu Tokyo dairesi 8 saatlik videosunu seç (o video yayında). Claude: 'Cozy Winter Cabin' serisinin ilk değerlendirmesi (yönetici önerisi; üç video da en az 7 günlük): 34 (8 saat), 36 (3 saat, müziksiz) ve 33 (3 saat, piyanolu) için ortalama izlenme süresi, abone kazanımı ve seri listesinden gelen trafik Windsor'dan karşılaştırılsın; 3/8 saat sırası ve piyano oranı buna göre gözden geçirilsin."
+    "not": "Bu Shorts'u yüklerken İlgili video olarak Yağmurlu Tokyo dairesi 8 saatlik videosunu seç (o video yayında). Claude: 'Cozy Winter Cabin' serisinin ilk değerlendirmesi (yönetici önerisi; üç video da en az 7 günlük): 34 (8 saat), 36 (3 saat, müziksiz) ve 33 (3 saat, piyanolu) için ortalama izlenme süresi, abone kazanımı ve seri listesinden gelen trafik Windsor'dan karşılaştırılsın; 3/8 saat sırası ve piyano oranı buna göre gözden geçirilsin. Göl kenarı kulübe Shorts'unun (26 Ocak) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra).",
+    "uzun": "20-lake-cabin"
   },
   "2027-01-29": {
     "uzun": "30-istanbul-rainy-cafe",
-    "not": "İstanbul yağmurlu kafe Shorts'unun (22 Ocak) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra). Sabit yorum: \"Where are you listening from tonight? 🌙 Sleep well.\" Videoyu yağmur oynatma listesine ekle."
+    "not": "İstanbul yağmurlu kafe Shorts'unun (22 Ocak) İlgili videosu olarak bugünkü videoyu bağla (yayınlandıktan sonra). Sabit yorum: \"Where are you listening from tonight? 🌙 Sleep well.\" Videoyu yağmur oynatma listesine ekle. Göl kenarı kulübe POV Shorts'u: yüklerken İlgili video olarak Göl kenarı kulübe 8 saatlik videosunu seç (o video yayında).",
+    "shorts": [
+      "20-lake-cabin",
+      "shorts2"
+    ]
   },
   "2027-01-30": {
     "uzun": "26-mountain-temple",
