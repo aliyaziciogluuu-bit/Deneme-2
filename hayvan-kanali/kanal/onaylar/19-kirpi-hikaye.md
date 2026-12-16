@@ -74,3 +74,8 @@
   - Video yeniden kuruldu: 548,77 sn (9:09), son kontrol 15/15, 137/137. 48. ve 236. saniye kareleri gözle kontrol edildi: düğme ve yazı yerinde.
   - İçerik değişmediği için tam denetim tekrarlanmadı; puan 82,1 geçerli.
   - Drive v4 klasörü: 1002v7v8T3Gjf5YFgfFndyLvx9g4Swp2P (55 dosya). pc_komut_kirpi.md güncellendi.
+- 16.12.2026 13:27 v5 (kanal sahibi: "Tamam küçük seçenekle başla", ≈5 $ onay; harcanan ≈3,50 $):
+  - 7 yeni sahne: Diken açılış/bahar/son (mevcut yapay zekâ kirpileri referans, aynı hayvan), sonbahar gecesi tilki ×2 (karlı px_tilki_a/b yerine, 6 yerde), "iki parlak göz" tilki_gozler, porsuk solucan izi porsuk_donus (eskiden kirpi görünüyordu).
+  - Görsel denetçi: 7/7 KABUL. Kling klipleri ilk denemede kullanılabilir.
+  - Video yeniden kuruldu: 548,77 sn, son kontrol 15/15, 137/137. Patron 11 kareyi gözle kontrol etti. Kalite kontrol dar tur bekleniyor.
+  - Kalan bilinen zayıflık: ara sahnelerde farklı Pexels kirpileri (gündüz çayır kirpisi gece anlatımında); bilerek bırakıldı (küçük seçenek).
