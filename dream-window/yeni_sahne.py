@@ -281,7 +281,7 @@ def uret(g):
         pass
     elif not (klasor / "video_3saat.mp4").exists() or g.zorla:
         calistir(PY, "uret.py", g.klasor, "--dakika", str(g.dakika), "--720", "--hevc", "--crf", "36", "--ses-kbps", "96", "--cikti", "video_3saat.mp4", log=log("1080"))
-    for kbps in (() if uzun8 else (80, 64)):
+    for kbps in (() if uzun8 else (80, 64, 48)):   # yoğun kar (tipi) görüntüyü büyütür: 33'te 64 kbps yetmedi
         if (klasor / "video_3saat.mp4").stat().st_size <= 395 * 2 ** 20:
             break
         calistir(PY, "uret.py", g.klasor, "--sesdegistir", "--cikti", "video_3saat.mp4", "--ses-kbps", str(kbps), log=log("ses"))
@@ -294,6 +294,9 @@ def uret(g):
 
     # 2) Shorts (iki tane), her biri kendi süresince tekrarsız
     for anahtar in ("shorts", "shorts2"):
+        yazi = " ".join(str(ayar.get(anahtar, {}).get(k, "")) for k in ("baslik", "alt"))
+        if anahtar in ayar and ("[" in yazi or "METİN" in yazi):        # 34'te Shorts "[METİN]" yazısıyla üretildi: yazılar dolmadan Shorts üretme
+            raise SystemExit(f"{anahtar}: ekran yazısı boş ({yazi!r}); önce sahne.json > {anahtar} > baslik/alt doldurulmalı")
         if anahtar in ayar and (not (klasor / f"{anahtar}.mp4").exists() or g.zorla):
             calistir(PY, "shorts.py", g.klasor, anahtar, log=log(anahtar))
         if (klasor / f"{anahtar}.mp4").exists():

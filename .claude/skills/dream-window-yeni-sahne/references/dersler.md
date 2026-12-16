@@ -143,3 +143,12 @@ Kanal sahibi, görsele çizili havai fişeklerin videoda kıpırdamadan durduğu
 - `muzik_ara` üst sınırı parçaların sessiz giriş/kuyruğu yüzünden ~40 sn uzun ölçülür (150 → ~190 sn).
 - Tek seferlik deneyin başarı ölçütünü (ilk 48 saat ort. izlenme süresi, hangi videoyla karşılaştırılacağı) takvim notuna önceden yaz.
 - Otomatik taslak `shorts2` için "POV: <ad> on a snowy night" gibi bozuk başlık ve `shorts` ile aynı yolu ters yönde üretiyor: her taslaktan sonra iki Shorts'u elle ayarla.
+
+## Üç kardeş sahne aynı anda (33/34/36 Cozy Winter Cabin, 16 Aralık)
+- **Ekran yazısı render'dan önce dolu olmalı:** 34'ün Shorts'ları `sahne.json` > `shorts*` > `baslik/alt` hâlâ "[METİN]" iken üretildi ve yeniden üretilmesi gerekti. Bu, otomatik taslak yazılarıyla yaşanan sorunun ikinci kez yaşanması. Artık `yeni_sahne.py uret`, yazıda "[" ya da "METİN" varsa Shorts'u üretmeden durur.
+- **Kardeş sahneleri yan yana oku:** Aynı gün yazılan sahnelerin öykülerini, Shorts açıklamalarını ve madde işaretlerini yan yana koy. Yalnızca eski sahnelerle karşılaştırmak yetmiyor. 36'nın Shorts 2 açıklaması 34'ünkiyle, 33'ün piyano cümlesi ise 35'inkiyle neredeyse aynıydı; metin editörü RET verdi. "for deep sleep…", "plays now and then" ve "waits beside the window" gibi şablon cümleler de kopyalanıyor.
+- **Uzunluğu dosyaya yazdıktan sonra ölç:** Başlık ve çeviri uzunluklarını dosyaya yazdıktan sonra tek bir `len()` döngüsüyle doğrula. 33'ün başlığı 97 karakter olarak dosyaya girmişti.
+- **Kar sesi yok, dürüst yaz:** "hours of snowfall … sounds" ifadesi kar sesi varmış izlenimi veriyor. Bunun yerine "falling snow and the sound of a crackling fireplace" yaz.
+- **Tipi görüntüyü büyütür:** `kar_yogunluk` 2.2 ile 3 saatlik 720p yedek 64 kbps seste bile 400 MiB'ı aştı. Yedek videonun ses adımlarına 48 kbps eklendi. Asıl yükleme 4K paket ve 128 kbps; yedekte 8 kHz üstü kayboluyor, kabul edildi.
+- **8 saatlik paketin ses süresi:** ADTS (`ses_N.aac`) dosyalarında ffprobe süreyi yanlış tahmin ediyor (27825 sn gösterdi, gerçek 28800 sn). Süreyi `ffmpeg -i ses_N.aac -f null -` ile çözerek ölç.
+- **Alt yazı ile parlak öğe:** 36'nın Shorts 1'inde ay, alt yazının arkasına denk geldi. Yazı okunuyordu ama taslakta açılış karesindeki ay ya da fener gibi parlak öğelerin yazı bandına düşüp düşmediğine bak.
