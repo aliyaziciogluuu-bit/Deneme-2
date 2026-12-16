@@ -14,3 +14,9 @@ Kurallar: tek değişken; ölçüt baştan yazılır; reklam izlenmesi hariç; 1
 
 ## Veri notları
 - 12.12.2026 (yayın sonrası kontrol): Deney 5 için Kling tabanı genişledi — Tüplü TV (07.12) %76,9 ort. izlenme, 2.108 izlenme; kaset (05.12) %63,0; çevirmeli internet (09.12) %65,9 (veri eksik). ZK8/ZK9 (Seedance) henüz yayında değil.
+- 16.12.2026 (yayın sonrası kontrol): Deney 6 için EM'nin ilk Short'ları:
+  - Termos: %51,6
+  - Su ısıtıcı: %42,7 (kanca doktoru 7/10)
+  - Çift cam: %47,7
+  - em4 kombi henüz 48 saati doldurmadı.
+  - Deney 1 (DW) için "Sleep Instantly 8 Hours Snowy Forest" (13.12) iki günde 5 izlenme aldı.
