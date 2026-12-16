@@ -106,14 +106,14 @@
     "no": 17,
     "konu": "Kurt",
     "baslik": "Bir Kurtla Karşılaşırsan Ne Yapmalısın? (taslak)",
-    "durum": "12.12.2026 22:32 aday – 'Karşılaşırsan' serisi (17 boz ayıdan sonra; Paleoz + FAUNABLINK dersi: sen + tehlike başlığı, Roma rakamlı bölümler, karşılaştırma kartı, kapak imzası). Kaynak ve bilgi kontrolü yapılmadı; kanal sahibi onayı bekliyor.",
+    "durum": "16.12.2026 20:58 kanal sahibi kararı: SIRADAKİ uzun video (vidIQ puanı 73, en yüksek ölçülenlerden). Senarist araştırması başladı. Yaban domuzu (puan 25) bırakıldı.",
     "tur": "uzun – Karşılaşırsan serisi"
   },
   {
     "no": 18,
     "konu": "Yaban domuzu",
     "baslik": "Bir Yaban Domuzuyla Karşılaşırsan Kaçmalı mısın? (taslak)",
-    "durum": "12.12.2026 22:32 aday – 'Karşılaşırsan' serisi (17 boz ayıdan sonra; Paleoz + FAUNABLINK dersi: sen + tehlike başlığı, Roma rakamlı bölümler, karşılaştırma kartı, kapak imzası). Kaynak ve bilgi kontrolü yapılmadı; kanal sahibi onayı bekliyor.",
+    "durum": "16.12.2026 20:58 BIRAKILDI: vidIQ puanı 25, Türkiye'de konu av videolarına ait.",
     "tur": "uzun – Karşılaşırsan serisi"
   },
   {
@@ -139,5 +139,12 @@
     "no": 22,
     "konu": "Ak leylek (rekor ve göçün gizemi)",
     "durum": "14.12.2026 00:22 kanal sahibi onayı: rekor videosu ak leylek, rakip kanal yöntemleriyle (Donca/FAUNABLINK/Paleoz). Plan yazılıyor: kanal/plan_ak_leylek.md"
+  },
+  {
+    "no": 23,
+    "konu": "Kedi",
+    "baslik": "(merak sorusu başlık, taslak)",
+    "durum": "16.12.2026 20:58 kanal sahibi kararı: kurttan SONRAKİ uzun video. vidIQ puanı 78 (ölçülen en yüksek, ~1 M aylık arama, rekabet 40).",
+    "tur": "uzun"
   }
 ]
