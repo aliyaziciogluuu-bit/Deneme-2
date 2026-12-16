@@ -1,0 +1,46 @@
+{
+ "sorgu": "iNaturalist: Apus apus (Türkiye)",
+ "video": false,
+ "adaylar": [
+  {
+   "n": 1,
+   "dosya": "oy_ebabil_1.jpg",
+   "baslik": "iNaturalist gözlem 206297061 (Apus apus)",
+   "sayfa": "https://www.inaturalist.org/observations/206297061",
+   "yazar": "© Шальнов Кирилл, some rights reserved (CC BY)",
+   "lisans": "CC BY",
+   "boyut": "2048x1365",
+   "aciklama": "Merkez, TR-AL, TR"
+  },
+  {
+   "n": 2,
+   "dosya": "oy_ebabil_2.jpg",
+   "baslik": "iNaturalist gözlem 155296735 (Apus apus)",
+   "sayfa": "https://www.inaturalist.org/observations/155296735",
+   "yazar": "© Fethullah ÖZTÜRK, some rights reserved (CC BY)",
+   "lisans": "CC BY",
+   "boyut": "1536x2048",
+   "aciklama": "Bahriye Üçok Caddesi Bahçelievler Mahallesi 34.Sokak Kare Residence, Bahçelievler, D:Kat:1 No:4, 06490 Çankaya/Ankara, T"
+  },
+  {
+   "n": 3,
+   "dosya": "oy_ebabil_3.jpg",
+   "baslik": "iNaturalist gözlem 163285784 (Apus apus)",
+   "sayfa": "https://www.inaturalist.org/observations/163285784",
+   "yazar": "© Fethullah ÖZTÜRK, some rights reserved (CC BY)",
+   "lisans": "CC BY",
+   "boyut": "2048x1367",
+   "aciklama": "Ardahan, Ardahan Merkez/Ardahan, Türkiye"
+  },
+  {
+   "n": 4,
+   "dosya": "oy_ebabil_4.jpg",
+   "baslik": "iNaturalist gözlem 279043346 (Apus apus)",
+   "sayfa": "https://www.inaturalist.org/observations/279043346",
+   "yazar": "© kardelen, some rights reserved (CC BY)",
+   "lisans": "CC BY",
+   "boyut": "2048x921",
+   "aciklama": "Yakakent, Merkez, Yakakent/Samsun, Türkiye"
+  }
+ ]
+}

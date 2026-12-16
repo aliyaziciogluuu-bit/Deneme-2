@@ -139,3 +139,19 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 12.12.2026 22:36 · 17-boz-ayi · Paleoz birebir gravür kapak görseli P2 · ≈0,15 $
 
 - 13.12.2026 13:13 · 17-boz-ayi ikinci kapak (FAUNABLINK, nano-banana-pro 2K × 2): ≈0,30 $
+- 15.12.2026 21:31 | 19-kirpi-hikaye seslendirme 144 cümle (Gemini TTS, Algenib) ≈1,5 $ (kanal sahibi onayı)
+- 15.12.2026 22:26 | 18-ak-leylek 4 cümle yeniden seslendirme ≈0,05 $
+- 15.12.2026 22:48 | 19-kirpi-hikaye karma görüntü: 12 nano-banana-pro 2K görsel ≈1,8 $ (kanal sahibi onayı 22:46; klipler ≈4,2 $ denetimden sonra)
+- 15.12.2026 22:52 | 19-kirpi-hikaye: 2 görsel yeniden deneme ≈0,30 $ (ölçek yine hatalı, kullanılmayacak); 10 Kling klip ≈3,50 $ üretiliyor. Toplam karma ≈5,6 $ (onay ≈6 $).
+
+- 15.12.2026 23:59 vidIQ puanlaması (leylek + kirpi başlıkları, benzer kapaklar, kazanan değişiklikler): 60 vidIQ kredisi (onay 66). Kapak puanı yapılamadı (yükleme adresine ağ izni yok).
+- 16.12.2026 00:04 vidIQ boz ayı anlık verisi: 5 kredi (kanal sahibi onayı). vidIQ bu oturumda toplam 65 kredi.
+- 16.12.2026 00:20 kirpi cümle 142 yeniden seslendirme: ~0,01 $.
+- 16.12.2026 01:29 kirpi denetim tur 1: 6 cümle yeniden seslendirme (41, 45, 51, 96, 122, 127): ~0,06 $.
+- 16.12.2026 01:54 kirpi bilgi kontrol turu düzeltmesi: 2 cümle yeniden seslendirme (122, 127) + 51 tekrar: ~0,03 $.
+- 16.12.2026 03:23 kirpi rakip kalıbı turu: 30 cümle yeniden seslendirme: ~0,3 $ (kanal sahibine ~0,25 $ söylendi).
+- 16.12.2026 04:24 kirpi rakibe birebir turu: 23 cümle yeniden seslendirme: ~0,25 $.
+- 16.12.2026 12:36 19-kirpi-hikaye v5 (küçük seçenek, kanal sahibi onayı ≈5 $): 7 nano-banana-pro görsel (Diken ×3, tilki ×3, porsuk) ≈1,05 $. Kalan: 7 Kling klip ≈2,45 $ (denetim KABUL sonrası).
+- 16.12.2026 13:00 19-kirpi-hikaye v5: 7 Kling klip ≈2,45 $ (hepsi ilk denemede kullanılabilir). v5 toplam ≈3,50 $ (onay ≈5 $).
+- 16.12.2026 14:58 vidIQ leylek ek görüntü araması: 10 kredi (kanal sahibi onayı). vidIQ bu oturumda toplam 75 kredi.
+- 16.12.2026 15:47 vidIQ boz ayı saatlik veri: 5 kredi (kanal sahibi onayı). vidIQ bu oturumda toplam 80 kredi.

@@ -1,0 +1,2830 @@
+{
+ "not": "15.12.2026 19-kirpi-hikaye: 144 cümle; Pexels (px_) + 10 Kling klibi, kesmeyle kurulu tilki/porsuk/puhu; her parça en çok 3 kez. Üretici: scratchpad/k19/yaz.py 16.12.2026: rakibe birebir — bütün çekim geçişleri sert kesme (çapraz geçiş hayaleti yok).",
+ "cekimler": [
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "diken_acilis_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "kirpi_zayif_kiragi_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_gece_c",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 2,
+   "gorseller": [
+    {
+     "klip": "yavru_yuva_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_cim_d",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_cim_c",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_gece_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "tilki_sonbahar_a_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_puhu_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_yol_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 2,
+   "gorseller": [
+    {
+     "klip": "px_bahce_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_kirpi_bahce_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kiragi_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_kar_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "yavru_yuva_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 2,
+   "gorseller": [
+    {
+     "klip": "px_yaprak_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_kirpi_yakin_c",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 2,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_cim_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_kirpi_cim_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_cim_g",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_yiyecek_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_yiyecek_c",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_yiyecek_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_cim_h",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_cim_e",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_yuruyus_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_bahce_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 2,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_gece_c",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 2,
+   "gorseller": [
+    {
+     "klip": "tilki_gozler_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 2,
+   "gorseller": [
+    {
+     "klip": "tilki_sonbahar_a_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 2,
+   "gorseller": [
+    {
+     "klip": "kirpi_top_gece_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_kirpi_yakin_d",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_cim_j",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "tilki_sonbahar_b_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_cim_l",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 2,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_gece_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_kirpi_cim_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_yol_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "tilki_sonbahar_b_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "tilki_sonbahar_a_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 2,
+   "gorseller": [
+    {
+     "klip": "px_gece_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_kirpi_yuruyus_c",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_yaprak_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_gece_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 2,
+   "gorseller": [
+    {
+     "klip": "porsuk_gece_eselen_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_yiyecek_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 2,
+   "gorseller": [
+    {
+     "klip": "kirpi_top_gece_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_yaprak_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 2,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_gece_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_kirpi_cim_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_yiyecek_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_cim_f",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_cim_i",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_kirpi_cim_m",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_bahce_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "porsuk_gece_eselen_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "kirpi_top_gece_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 2,
+   "gorseller": [
+    {
+     "klip": "porsuk_donus_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "puhu_suzulen_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 2,
+   "gorseller": [
+    {
+     "klip": "px_puhu_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_puhu_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "puhu_dal_gece_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_puhu_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_yaprak_c",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_gece_c",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "puhu_dal_gece_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "puhu_suzulen_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_gece_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_yakin_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_cim_m",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 2,
+   "gorseller": [
+    {
+     "klip": "px_kiragi_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 2,
+   "gorseller": [
+    {
+     "klip": "px_yol_c",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_yol_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_yol_c",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_yol_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_kirpi_yuruyus_c",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_yuruyus_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_kirpi_yuruyus_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_yakin_d",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 2,
+   "gorseller": [
+    {
+     "klip": "yol_kirpi_far_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_yol_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_yol_c",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 2,
+   "gorseller": [
+    {
+     "klip": "yol_kirpi_far_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_yol_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_cim_e",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_yuruyus_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_cim_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_bahce_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_bahce_c",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_bahce_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_yiyecek_c",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_yiyecek_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_kirpi_bahce_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_cim_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_kirpi_cim_g",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_yakin_c",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_kirpi_yakin_d",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_kirpi_cim_i",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_cim_c",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_bahce_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_bahce_c",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_kirpi_cim_i",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_bahce_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_yiyecek_c",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_bahce_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_yaprak_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_yaprak_c",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_kirpi_cim_l",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_cim_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_cim_l",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "kirpi_zayif_kiragi_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_gece_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kiragi_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kar_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_cim_g",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kar_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_gece_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 2,
+   "gorseller": [
+    {
+     "klip": "px_yaprak_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_kirpi_cim_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_yakin_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "yuva_kar_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_cim_d",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kiragi_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "yuva_uyuyan_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_yakin_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_cim_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_kar_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_cim_c",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "kirpi_zayif_kiragi_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "tilki_gozler_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "porsuk_gece_eselen_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "puhu_suzulen_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "yol_kirpi_far_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kiragi_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_kar_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_cim_h",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kar_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_kirpi_cim_f",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "yuva_kar_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_kiragi_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_gece_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "yuva_kar_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "yuva_uyuyan_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_yaprak_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 2,
+   "gorseller": [
+    {
+     "klip": "bahar_yuvadan_cikis_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_yiyecek_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_bahar_a",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_kirpi_bahar_b",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "diken_bahar_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kirpi_bahar_d",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    },
+    {
+     "klip": "px_kirpi_bahar_e",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "diken_son_k",
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "pay": 1.0
+    }
+   ],
+   "kesme": true
+  }
+ ],
+ "not_v5": "16.12.2026 kanal sahibi 'Küçük seçenek' (≈5 $): karlı tilki (px_tilki_a/b) → sonbahar gecesi tilki klipleri; 'iki parlak göz' → tilki_gozler_k; porsuk cümlesindeki kirpi → porsuk_donus_k; açılış, bahar ve son sahnede aynı Diken (nano-banana-pro, mevcut yapay zekâ kirpileri referans). KK dar tur: aynı tilki yürüyüşü 4 kez → 7:45 özetinde tilki_gozler_k (3 kez kaldı)."
+}

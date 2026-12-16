@@ -1,7 +1,7 @@
-# Otomatik bekçi raporu – 14.12.2026 12:05
+# Otomatik bekçi raporu – 16.12.2026 12:35
 
-Boş disk: 2.9 GB
+Boş disk: 2.2 GB
 
-### 17-boz-ayi
+### 18-ak-leylek
 - UYARI: uzun: kapanışta 'abone ol' var; sıradaki videoyu bir soruyla duyur (buyume_kurallari.md 1)
 

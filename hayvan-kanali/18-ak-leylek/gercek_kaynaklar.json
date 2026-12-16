@@ -1,0 +1,26 @@
+{
+ "oy_alaca": {
+  "baslik": "iNaturalist gözlem 57624537 (Falco peregrinus)",
+  "sayfa": "https://www.inaturalist.org/observations/57624537",
+  "yazar": "© Christoph Moning, some rights reserved (CC BY)",
+  "lisans": "CC BY",
+  "boyut": "2048x1366",
+  "tur": "fotoğraf"
+ },
+ "oy_ebabil": {
+  "baslik": "iNaturalist gözlem 206297061 (Apus apus)",
+  "sayfa": "https://www.inaturalist.org/observations/206297061",
+  "yazar": "© Шальнов Кирилл, some rights reserved (CC BY)",
+  "lisans": "CC BY",
+  "boyut": "2048x1365",
+  "tur": "fotoğraf"
+ },
+ "oy_kertenkele": {
+  "baslik": "iNaturalist gözlem 345511316 (Pseudopus apodus)",
+  "sayfa": "https://www.inaturalist.org/observations/345511316",
+  "yazar": "© Ömer Selim Kaya, some rights reserved (CC BY-SA)",
+  "lisans": "CC BY SA",
+  "boyut": "2048x1356",
+  "tur": "fotoğraf"
+ }
+}

@@ -512,3 +512,27 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - 14.12.2026 12:23 Yumuşak g (ğ) iki ünlü arasında "y" gibi okunur (leyleğe → "leyleye"). Ses tanıma bunu yanlış yazar; gerçek okuma hatası değildir. Önce large-v3 ile dinle, aynıysa seslendir_bulut.py ESDEGER sözlüğüne ekle (ineyin, örümceyi örnekleri gibi), boşuna yeniden seslendirme yapma.
 
 - 14.12.2026 21:37 (boz ayı) Uzun videonun başlığı son anda değişince Shorts açıklamalarındaki "Tam video kanalımızda: …" ve "… videosundan" satırları eski başlıkta kaldı; PC yüklerken fark etti. Teslimden önce: `grep -rn "<eski başlık>" NN-konu teslim/NN-konu` ile eski başlık aranır, hepsi yeni başlığa çevrilir.
+
+- 15.12.2026 19:25 (leylek) Görüntü toplamadan önce upload.wikimedia.org'a tek küçük indirme yoklaması yap; 429 varsa ajanı başlatma, kanal sahibine hemen söyle (bu tur 20 dk boşa gitti). Commons bu ağda sık 429 veriyor; tek kaynağa bağlı kalma: Pexels API anahtarı (ücretsiz) kalıcı çözüm.
+
+## Dramatize hikâye (15.12.2026 21:06)
+- **15.12.2026, büyük rakip incelemesi:** Buzzbible ve Savage Nature tek bir hayvanın dramatize hikâyesiyle milyonlar alıyor. Kanal sahibi "2.ciyi yap" dedi: bilgi uydurmak yasak kalır, kaynaklı gerçek davranışlardan kurulmuş temsilî hikâye serbest.
+  - **Kural:** buyume_kurallari.md madde 17. Hikâyedeki her davranış ve tehlike kaynaklı; tarih, yer, uydurma kanıt yok; yapay zekâ görüntüsünde YouTube "yapay içerik" kutusu işaretlenir.
+  - Sorumlu: senarist, bilgi kontrolcüsü.
+
+## Başlık son anda değişince (16.12.2026 00:03, leylek metin editörü tur 2)
+- Başlık ya da kapak değişince son kontrolün başlık testini yeniden çalıştır ve yukleme.txt'deki yorum sorusunu sesteki son cümleyle eşle (senaryo.json "yorum_sorusu"). İkisi de bedava ve en son anda unutuluyor.
+
+## Ekran etiketinde çekince düşmesi (16.12.2026 01:00, kirpi bilgi kontrolü)
+- Etikete yazılan her sayıya seste geçen çekince kelimesini ("kadar", "yaklaşık", "tahmini", "bazı") ve kaynağın bağlamını (ör. "porsuk azaltılan çim alanlar") taşı. "Hedef: 450 g" gibi kesin etiket, seste "gerekebilir" denince yanıltır.
+
+- (16.12.2026 01:52, kirpi) Düzeltme turunda bir cümleyi silmek yerine aynı yere aynı uzunlukta yeni cümle yaz (ör. dürüstlük notu → gerilim cümlesi): indeksler, çekim planı ve abone düğmesi sırası bozulmaz. Kirpiyi/kirpiği gibi bilinen riskli kelimeyi sonraki turda düzeltmek yerine cümleyi baştan o kelimesiz kur ("Kirpide de aynı yöntemi...").
+- (16.12.2026 03:48, kirpi) Rakip kalıbı (Buzzbible/Savage Nature): anlatımda ülke adı ve ekran etiketi yok, her sayı bir sahneye bağlanır. Ülke adı çıkarılan cümleye "bazı/izlenen/bir deneyde" çekincesi konur, kapsam aynı gün açıklama Not'una yazılır. Doğrulanamayan üstünlük ("en büyük") yazılmaz. Çapraz geçişte iki farklı hayvan üst üste binmesin; hayvan değişen yerde sert kesme.
+- 16.12.2026 04:24 (kirpi, bilgi kontrol): Anlatımdan bir bilgi cümlesi çıkınca, açıklama ya da Not'ta ona atıf yapan ifadeyi aynı turda sil. Sayıyı "büyük kısmı" gibi bir kelimeye çevirirken kaynaktaki "… kadar" (üst sınır) anlamını koru; "önemli bir bölümü" daha güvenli.
+- 16.12.2026 04:54 (kirpi, kalite kontrol RET): dogal_akis açıkken senaryodan silinen cümle, sahne kaydında (ses/sahne_NN.wav) kaldığı için videoda altyazısız çalındı; son kontrol cümle cümle baktığı için kaçırdı. Cümle silince o sahnenin sahne_NN.wav'ını da kırp. video.py artık sahne kaydında 2,5 sn'den uzun fazladan kayıt görürse doğal akışı kullanmıyor ve UYARI yazıyor.
+
+- 16.12.2026 13:30 (kirpi v5, kalite kontrol): Bir yapay zekâ klibi hikâyede 3'ten fazla kez kullanılacaksa her seferinde farklı kırpma ya da farklı klip konur; aynı yürüyüş 4 kez görünürse izleyici tekrarı fark eder.
+
+## Yeni footage parçası eklerken (16.12.2026 15:43, leylek v2)
+- footage/ altına yeni parça kesince klipler/ altına da sembolik bağ ekle (ln -s ../footage/X.mp4 klipler/X.mp4). Yoksa video.py klibi bulamaz, 'KeyError: gorsel' verip durur.
+- Dikey Pexels videosu 16:9 sahneye 1080x608 kırpılıp ölçeklenebilir; gökyüzü/sürü sahnelerinde kalite yeterli.

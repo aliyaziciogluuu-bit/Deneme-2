@@ -1,0 +1,1011 @@
+{
+ "000": {
+  "yazi": "Bir kirpinin sonbaharda tek bir kuralı var: kışa yağlı girmek.",
+  "duyulan": "Bir kirpinin sonbaharda tek bir kuralı var, kışa yağlı girmek.",
+  "hata": 0,
+  "sure": 5.22,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Bu kuralı tutturamayan kirpi, kış uykusundan uyanamayabilir.",
+  "duyulan": "Bu kuralı tutturamayan kirpi kış uykusundan uyanamayabilir.",
+  "hata": 0,
+  "sure": 4.26,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Peki bu gece genç bir kirpi, o kurala yetişebilecek mi?",
+  "duyulan": "Peki bu gece genç bir kirpi o kurala yetişebilecek mi?",
+  "hata": 0,
+  "sure": 4.14,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Adı Diken.",
+  "duyulan": "Adı Diken",
+  "hata": 0,
+  "sure": 0.84,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Daha bu yaz doğdu; önünde ilk kışı var.",
+  "duyulan": "Daha bu yaz doğdu, önünde ilk kışı var.",
+  "hata": 0,
+  "sure": 2.94,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Kışa en az dört yüz elli gramla girmesi gerekebilir.",
+  "duyulan": "kışa en az 450 gramla girmesi gerekebilir.",
+  "hata": 0,
+  "sure": 3.44,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Sütten kesildiği gün yaklaşık yüz yirmi gramdı.",
+  "duyulan": "Sütten kesildiği gün yaklaşık 120 gramdı.",
+  "hata": 0,
+  "sure": 3.68,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "O kiloyu karanlıkta, tehlikelerin arasında toplamak zorunda.",
+  "duyulan": "O kiloyu karanlıkta, tehlikelerin arasında toplamak zorunda.",
+  "hata": 0,
+  "sure": 4.46,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Ormanın kıyısında tilki, gökte puhu, yolda tekerlek var.",
+  "duyulan": "Ormanın kıyısında tilki, gökte puhu, yolda tekerlek var.",
+  "hata": 0,
+  "sure": 4.88,
+  "uygun": true
+ },
+ "009": {
+  "yazi": "Bahçede bile görünmez tuzaklar saklı.",
+  "duyulan": "bahçede bile görünmez tuzaklar saklı.",
+  "hata": 0,
+  "sure": 2.54,
+  "uygun": true
+ },
+ "010": {
+  "yazi": "Bunlardan hangisi onu durduracak?",
+  "duyulan": "Bunlardan hangisi onu durduracak?",
+  "hata": 0,
+  "sure": 2.3,
+  "uygun": true
+ },
+ "011": {
+  "yazi": "Ama Diken'in asıl sınavı bunlardan biri olmayabilir.",
+  "duyulan": "Ama dikenin asıl sınavı bunlardan biri olmayabilir.",
+  "hata": 0,
+  "sure": 3.68,
+  "uygun": true
+ },
+ "019": {
+  "yazi": "Bitki yemeklerinin menüdeki payı çok küçük.",
+  "duyulan": "Bitki yemeklerinin menüdeki payı çok küçük.",
+  "hata": 0,
+  "sure": 2.82,
+  "uygun": true
+ },
+ "021": {
+  "yazi": "Bir gecede yüzlerce metreye kadar yol alan kirpiler görülmüş.",
+  "duyulan": "Bir gecede yüzlerce metreye kadar yol alan kirpiler görülmüş.",
+  "hata": 0,
+  "sure": 3.94,
+  "uygun": true
+ },
+ "023": {
+  "yazi": "Bu kilo nereden gelecek?",
+  "duyulan": "Bu kilo nereden gelecek?",
+  "hata": 0,
+  "sure": 1.78,
+  "uygun": true
+ },
+ "024": {
+  "yazi": "Ama bu gece havada başka bir şey var.",
+  "duyulan": "Ama bu gece havada başka bir şey var.",
+  "hata": 0,
+  "sure": 2.58,
+  "uygun": true
+ },
+ "025": {
+  "yazi": "Çalıların ardında iki parlak göz.",
+  "duyulan": "Çalıların ardında iki parlak göz.",
+  "hata": 0,
+  "sure": 2.68,
+  "uygun": true
+ },
+ "026": {
+  "yazi": "Kim bu?",
+  "duyulan": "Kim bu?",
+  "hata": 0,
+  "sure": 0.5,
+  "uygun": true
+ },
+ "031": {
+  "yazi": "Sırtındaki iki büyük kas, dikenleri harekete geçiriyor.",
+  "duyulan": "sırtındaki iki büyük kas dikenleri harekete geçiriyor.",
+  "hata": 0,
+  "sure": 3.92,
+  "uygun": true
+ },
+ "032": {
+  "yazi": "Tilki burnunu uzatıyor, sonra geri çekiliyor.",
+  "duyulan": "Tilki burnunu uzatıyor, sonra geri çekiliyor.",
+  "hata": 0,
+  "sure": 3.46,
+  "uygun": true
+ },
+ "033": {
+  "yazi": "Dikenler pek çok yırtıcıyı caydırıyor.",
+  "duyulan": "dikenler pek çok yırtıcıyı caydırıyor.",
+  "hata": 0,
+  "sure": 2.6,
+  "uygun": true
+ },
+ "034": {
+  "yazi": "Yine de tilkinin kirpiyi hiç yemediği söylenemez.",
+  "duyulan": "Yine de tilkinin kirpiği hiç yemediği söylenemez.",
+  "hata": 0,
+  "sure": 3.7,
+  "uygun": true
+ },
+ "035": {
+  "yazi": "Tilkilerin midesinde kirpi kalıntısı bulunmuş.",
+  "duyulan": "Tilkilerin midesinde kirpi kalıntısı bulunmuş.",
+  "hata": 0,
+  "sure": 2.68,
+  "uygun": true
+ },
+ "036": {
+  "yazi": "Bunların büyük kısmı, yolda ölmüş kirpilerden gelmiş olabilir.",
+  "duyulan": "bunların büyük kısmı yolda ölmüş kirpilerden gelmiş olabilir.",
+  "hata": 0,
+  "sure": 3.86,
+  "uygun": true
+ },
+ "037": {
+  "yazi": "Genç kirpilerin bir kısmı, tilki saldırısında ölüyor.",
+  "duyulan": "Genç kirpilerin bir kısmı tilki saldırısında ölüyor.",
+  "hata": 0,
+  "sure": 4.04,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "038": {
+  "yazi": "Tilki bir adım daha yaklaşıyor.",
+  "duyulan": "Tilki bir adım daha yaklaşıyor.",
+  "hata": 0,
+  "sure": 2.65,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "039": {
+  "yazi": "Diken'in sırası mı geldi?",
+  "duyulan": "Dikenin sırası mı geldi?",
+  "hata": 0,
+  "sure": 1.46,
+  "uygun": true
+ },
+ "040": {
+  "yazi": "Hayır; tilki sabrını yitirip karanlığa karışıyor.",
+  "duyulan": "Hayır, tilki sabrını yitirip karanlığa karışıyor.",
+  "hata": 0,
+  "sure": 3.92,
+  "uygun": true
+ },
+ "041": {
+  "yazi": "Havada ağır, hayvansı bir koku kalıyor.",
+  "duyulan": "havada ağır, hayvansı bir koku kalıyor.",
+  "hata": 0,
+  "sure": 2.94,
+  "uygun": true
+ },
+ "042": {
+  "yazi": "Dikenlerin bile durduramadığı bir komşu var mı?",
+  "duyulan": "dikenlerin bile durduramadığı bir komşu var mı?",
+  "hata": 0,
+  "sure": 3.08,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "044": {
+  "yazi": "Türkiye'de de yaşıyor.",
+  "duyulan": "Türkiye'de de yaşıyor.",
+  "hata": 0,
+  "sure": 1.67,
+  "uygun": true
+ },
+ "045": {
+  "yazi": "Porsuğun en önemli yiyeceği solucan.",
+  "duyulan": "Porsu'un en önemli yiyeceği solucan.",
+  "hata": 0,
+  "sure": 3.08,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "046": {
+  "yazi": "Kirpiyi de yiyebiliyor.",
+  "duyulan": "kirpiği de yiyebiliyor.",
+  "hata": 0,
+  "sure": 1.26,
+  "uygun": true
+ },
+ "047": {
+  "yazi": "Tavşanı yerken derisini ters çevirip içini yiyor.",
+  "duyulan": "Tavşanı yerken derisini ters çevirip içini yiyor.",
+  "hata": 0,
+  "sure": 3.96,
+  "uygun": true
+ },
+ "048": {
+  "yazi": "Kirpide de benzer bir yöntem kullandığı bildirilmiş.",
+  "duyulan": "Kirpide de benzer bir yöntem kullandığı bildirilmiş.",
+  "hata": 0,
+  "sure": 3.72,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "049": {
+  "yazi": "Porsuğun çok olduğu bazı yerlerde kirpi daha az bulunuyor.",
+  "duyulan": "porsuun çok olduğu bazı yerlerde kirpi daha az bulunuyor.",
+  "hata": 0,
+  "sure": 4.78,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "050": {
+  "yazi": "Üstelik ikisi aynı yiyecekler için yarışıyor.",
+  "duyulan": "Üstelik ikisi aynı yiyecekler için yarışıyor.",
+  "hata": 0,
+  "sure": 3.24,
+  "uygun": true
+ },
+ "051": {
+  "yazi": "Bir deneyde porsuk sayısı azaltıldı.",
+  "duyulan": "Bir deneyde porsuk sayısı azaltıldı.",
+  "hata": 0,
+  "sure": 3.04,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "052": {
+  "yazi": "Beş yılda, çim alanlardaki kirpi sayımları iki katından fazla arttı.",
+  "duyulan": "Beş yılda çim alanlardaki kirpi sayımları iki katından fazla arttı.",
+  "hata": 0,
+  "sure": 5.64,
+  "uygun": true
+ },
+ "053": {
+  "yazi": "Toprak, pençelerin eşeleme sesiyle doluyor.",
+  "duyulan": "Toprak, pençelerin eşeleme sesiyle doluyor.",
+  "hata": 0,
+  "sure": 3.98,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "054": {
+  "yazi": "Diken'in burnu kokuyu yakalıyor; porsuk çok yakında.",
+  "duyulan": "dikenin burnu kokuyu yakalıyor. Porsuk çok yakında.",
+  "hata": 0,
+  "sure": 3.46,
+  "uygun": true
+ },
+ "055": {
+  "yazi": "Diken kıpırdamıyor, top olmuş bekliyor.",
+  "duyulan": "diken kıpırdamıyor, top olmuş bekliyor.",
+  "hata": 0,
+  "sure": 2.46,
+  "uygun": true
+ },
+ "056": {
+  "yazi": "Sonra porsuk bir solucan izine dönüyor.",
+  "duyulan": "Sonra Porsuk bir solucan izine dönüyor.",
+  "hata": 0,
+  "sure": 2.68,
+  "uygun": true
+ },
+ "057": {
+  "yazi": "Diken bu gece de kurtuldu.",
+  "duyulan": "Diken bu gecede kurtuldu.",
+  "hata": 0,
+  "sure": 1.74,
+  "uygun": true
+ },
+ "058": {
+  "yazi": "Ama gökyüzünden geçen o gölge ne?",
+  "duyulan": "Ama gökyüzünden geçen o gölge ne?",
+  "hata": 0,
+  "sure": 2.6,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "059": {
+  "yazi": "Gölge, bir puhu; Türkiye'de yaşayan baykuşların en iri türlerinden biri.",
+  "duyulan": "Gölge bir puhu. Türkiye'de yaşayan baykuşların en iri türlerinden biri.",
+  "hata": 0,
+  "sure": 6.66,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "060": {
+  "yazi": "Kirpi avlayan başlıca kuşlardan biri.",
+  "duyulan": "...kirpi avlayan başlıca kuşlardan biri.",
+  "hata": 0,
+  "sure": 2.74,
+  "uygun": true
+ },
+ "061": {
+  "yazi": "Hatta kirpiyi tercih ediyor olabilir.",
+  "duyulan": "hatta kirpiyi tercih ediyor olabilir.",
+  "hata": 0,
+  "sure": 2.7,
+  "uygun": true
+ },
+ "062": {
+  "yazi": "Puhunun kirpiyi avladığı, sırtının derisini soyduğu bildirilmiş.",
+  "duyulan": "Puhunun kirpiği avladığı, sırtının derisini soyduğu bildirilmiş.",
+  "hata": 0,
+  "sure": 4.42,
+  "uygun": true
+ },
+ "063": {
+  "yazi": "Puhu yuvalarının çevresinde birkaç kirpi sırtı bulunmuş.",
+  "duyulan": "puhu yuvalarının çevresinde birkaç kirpi sırtı bulunmuş.",
+  "hata": 0,
+  "sure": 3.52,
+  "uygun": true
+ },
+ "064": {
+  "yazi": "Diken bir çalının dibine sığınıyor.",
+  "duyulan": "diken bir çalının dibine sığınıyor.",
+  "hata": 0,
+  "sure": 2.1,
+  "uygun": true
+ },
+ "065": {
+  "yazi": "Puhu bir süre dalda bekliyor.",
+  "duyulan": "Puhu bir süre dalda bekliyor.",
+  "hata": 0,
+  "sure": 2.44,
+  "uygun": true
+ },
+ "066": {
+  "yazi": "Sonra sessizce başka bir yöne uçuyor.",
+  "duyulan": "sonra sessizce başka bir yöne uçuyor.",
+  "hata": 0,
+  "sure": 2.82,
+  "uygun": true
+ },
+ "067": {
+  "yazi": "Diken'in saklanacak zamanı yok; yemek zorunda.",
+  "duyulan": "dikenin saklanacak zamanı yok. Yemek zorunda.",
+  "hata": 0,
+  "sure": 3.51,
+  "uygun": true
+ },
+ "068": {
+  "yazi": "Bazı sağlıklı gençler eylülde iki yüz on üç gramdan başlıyor.",
+  "duyulan": "Bazı sağlıklı gençler Eylül'de 213 gramdan başlıyor.",
+  "hata": 0,
+  "sure": 4.71,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "069": {
+  "yazi": "Kış gelmeden yedi yüz elli beş grama kadar çıkabiliyorlar.",
+  "duyulan": "Kış gelmeden 755 grama kadar çıkabiliyorlar.",
+  "hata": 0,
+  "sure": 4.01,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "070": {
+  "yazi": "Kış uykusuna giremeden ölenler de var.",
+  "duyulan": "Kış uykusuna giremeden ölenler de var.",
+  "hata": 0,
+  "sure": 2.72,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "072": {
+  "yazi": "Diken'in önünde şimdi uzun, karanlık bir şerit uzanıyor.",
+  "duyulan": "dikenin önünde şimdi uzun, karanlık bir şerit uzanıyor.",
+  "hata": 0,
+  "sure": 4.68,
+  "uygun": true
+ },
+ "073": {
+  "yazi": "Yol.",
+  "duyulan": "YOL!",
+  "hata": 0,
+  "sure": 0.5,
+  "uygun": true
+ },
+ "074": {
+  "yazi": "Yol, kirpilerin başlıca ölüm nedenlerinden biri.",
+  "duyulan": "Yol, kirpilerin başlıca ölüm nedenlerinden biri.",
+  "hata": 0,
+  "sure": 3.96,
+  "uygun": true
+ },
+ "075": {
+  "yazi": "Yalnızca bir ülkede bile, her yıl yüz binlerce kirpi yollarda ölüyor olabilir.",
+  "duyulan": "Yalnızca bir ülkede bile her yıl yüz binlerce kirpi yollarda ölüyor olabilir.",
+  "hata": 0,
+  "sure": 6.83,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "076": {
+  "yazi": "Erkekler daha çok gezdiği için daha çok yol geçmek zorunda kalabiliyor.",
+  "duyulan": "Erkekler daha çok gezdiği için daha çok yol geçmek zorunda kalabiliyor.",
+  "hata": 0,
+  "sure": 5.22,
+  "uygun": true
+ },
+ "077": {
+  "yazi": "Kirpi yürürken sık sık durup havayı kokluyor.",
+  "duyulan": "Kirpi yürürken sık sık durup havayı kokluyor.",
+  "hata": 0,
+  "sure": 3.38,
+  "uygun": true
+ },
+ "078": {
+  "yazi": "Diken yol kenarında duruyor, burnunu kaldırıyor.",
+  "duyulan": "diken yol kenarında duruyor, burnunu kaldırıyor.",
+  "hata": 0,
+  "sure": 4.21,
+  "uygun": true
+ },
+ "079": {
+  "yazi": "Uzaktan bir motor sesi yaklaşıyor.",
+  "duyulan": "Uzaktan bir motor sesi yaklaşıyor.",
+  "hata": 0,
+  "sure": 2.62,
+  "uygun": true
+ },
+ "080": {
+  "yazi": "Işıklar çalıları tek tek aydınlatıyor.",
+  "duyulan": "Işıklar, çalıları tek tek aydınlatıyor.",
+  "hata": 0,
+  "sure": 3.87,
+  "uygun": true
+ },
+ "081": {
+  "yazi": "Diken geri çekiliyor.",
+  "duyulan": "diken geri çekiliyor.",
+  "hata": 0,
+  "sure": 1.58,
+  "uygun": true
+ },
+ "082": {
+  "yazi": "Bir araç hızla geçip gidiyor.",
+  "duyulan": "bir araç hızla geçip gidiyor.",
+  "hata": 0,
+  "sure": 2.2,
+  "uygun": true
+ },
+ "083": {
+  "yazi": "Kirpiler büyük yolları geçmekten kaçınabiliyor.",
+  "duyulan": "Kirpiler büyük yolları geçmekten kaçınabiliyor.",
+  "hata": 0,
+  "sure": 3.43,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "084": {
+  "yazi": "Yollar, kirpilerin yaşam alanlarını bölüyor olabilir.",
+  "duyulan": "Yollar kirpilerin yaşam alanlarını bölüyor olabilir.",
+  "hata": 0,
+  "sure": 3.74,
+  "uygun": true
+ },
+ "085": {
+  "yazi": "Diken yolun kıyısındaki çalılığa dönüyor.",
+  "duyulan": "diken yolun kıyısındaki çalılığa dönüyor.",
+  "hata": 0,
+  "sure": 2.98,
+  "uygun": true
+ },
+ "086": {
+  "yazi": "Orada bir bahçe duvarının altında bir boşluk buluyor.",
+  "duyulan": "Orada bir bahçe duvarının altında bir boşluk buluyor.",
+  "hata": 0,
+  "sure": 3.46,
+  "uygun": true
+ },
+ "087": {
+  "yazi": "Bahçe, kirpiye sofra gibi görünüyor.",
+  "duyulan": "Bahçe, kirpiye, sofra gibi görünüyor.",
+  "hata": 0,
+  "sure": 3.32,
+  "uygun": true
+ },
+ "088": {
+  "yazi": "Her sofra güvenli mi?",
+  "duyulan": "Her sofra güvenli mi?",
+  "hata": 0,
+  "sure": 1.9,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "089": {
+  "yazi": "Çimde salyangoz, toprakta solucan var.",
+  "duyulan": "Çim'de salyangoz, toprakta solucan var.",
+  "hata": 0,
+  "sure": 3.24,
+  "uygun": true
+ },
+ "090": {
+  "yazi": "Diken burnunu toprağa gömüyor.",
+  "duyulan": "diken burnunu toprağa gömüyor.",
+  "hata": 0,
+  "sure": 2.65,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "091": {
+  "yazi": "İzlenen genç kirpilerin çoğu, yakalandıkları yerden birkaç yüz metreden fazla uzaklaşmadı.",
+  "duyulan": "İzlenen genç kirpilerin çoğu yakalandıkları yerden birkaç yüz metreden fazla uzaklaşmadı.",
+  "hata": 0,
+  "sure": 6.37,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "092": {
+  "yazi": "Diken yiyor, yiyor, yiyor.",
+  "duyulan": "Diken yiyor, yiyor, yiyor.",
+  "hata": 0,
+  "sure": 3.26,
+  "uygun": true
+ },
+ "093": {
+  "yazi": "Her gece biraz daha ağırlaşıyor.",
+  "duyulan": "her gece biraz daha ağırlaşıyor.",
+  "hata": 0,
+  "sure": 2.78,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "094": {
+  "yazi": "Peki bahçede kirpiyi bekleyen gizli tehlikeler neler?",
+  "duyulan": "Peki bahçede kirpiyi bekleyen gizli tehlikeler neler?",
+  "hata": 0,
+  "sure": 4.44,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "095": {
+  "yazi": "Genç bir kirpi, beton duvarlı yapay bir derede boğuldu.",
+  "duyulan": "Genç bir kirpi, beton duvarlı yapay bir derede boğuldu.",
+  "hata": 0,
+  "sure": 4.34,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "096": {
+  "yazi": "Bir başkası, bahçe atığı öğütücüsünde can verdi.",
+  "duyulan": "bir başkası bahçe atığı öğütücüsünde can verdi.",
+  "hata": 0,
+  "sure": 3.42,
+  "uygun": true
+ },
+ "097": {
+  "yazi": "Salmonella yüzünden ölen iki genç de vardı.",
+  "duyulan": "Salmonella yüzünden ölen iki genç de vardı.",
+  "hata": 0,
+  "sure": 2.9,
+  "uygun": true
+ },
+ "098": {
+  "yazi": "Diken bunların hiçbirine yakalanmıyor.",
+  "duyulan": "diken bunların hiçbirine yakalanmıyor.",
+  "hata": 0,
+  "sure": 3.49,
+  "uygun": true
+ },
+ "099": {
+  "yazi": "Bahçenin köşesinde bir yaprak ve ot yığını buluyor.",
+  "duyulan": "bahçenin köşesinde bir yaprak ve ot yığını buluyor.",
+  "hata": 0,
+  "sure": 3.46,
+  "uygun": true
+ },
+ "100": {
+  "yazi": "Yuvalar çalı diplerinde, odun yığınlarında ve kulübelerde bulundu.",
+  "duyulan": "yuvalar çalı diplerinde, odun yığınlarında ve kulübelerde bulundu.",
+  "hata": 0,
+  "sure": 4.69,
+  "uygun": true
+ },
+ "101": {
+  "yazi": "Bazı kirpiler yuvalarını sık sık değiştirebiliyor.",
+  "duyulan": "Bazı kirpiler yuvalarını sık sık değiştirebiliyor.",
+  "hata": 0,
+  "sure": 4.04,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "102": {
+  "yazi": "Bu gece rüzgâr daha soğuk esiyor.",
+  "duyulan": "Bu gece rüzgar daha soğuk esiyor.",
+  "hata": 0,
+  "sure": 3.1,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "103": {
+  "yazi": "Ama Diken'in kilosu hâlâ yetmiyor.",
+  "duyulan": "ama dikenin kilosu hâlâ yetmiyor.",
+  "hata": 0,
+  "sure": 2.88,
+  "uygun": true
+ },
+ "104": {
+  "yazi": "Günler kısalıyor, geceler soğuyor.",
+  "duyulan": "Günler kısalıyor, geceler soğuyor.",
+  "hata": 0,
+  "sure": 3.11,
+  "uygun": true
+ },
+ "105": {
+  "yazi": "Kirpiler genellikle ekimde ya da kasımda kış uykusuna yatıyor.",
+  "duyulan": "Kirpiler genellikle Ekim'de ya da Kasım'da kış uykusuna yatıyor.",
+  "hata": 0,
+  "sure": 3.9,
+  "uygun": true
+ },
+ "106": {
+  "yazi": "Ilık geçen kışlarda, kasım ve aralıkta bile uyanık kalabiliyorlar.",
+  "duyulan": "ılık geçen kışlarda, kasım ve aralıkta bile uyanık kalabiliyorlar.",
+  "hata": 0,
+  "sure": 3.78,
+  "uygun": true
+ },
+ "107": {
+  "yazi": "Diken'in vakti azalıyor.",
+  "duyulan": "Dikenin vakti azalıyor.",
+  "hata": 0,
+  "sure": 1.9,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "108": {
+  "yazi": "İzlenen genç kirpilerin çoğu, kasım ortasıyla ocak başı arasında kış uykusuna başladı.",
+  "duyulan": "İzlenen genç kirpilerin çoğu kasım ortasıyla ocak başı arasında kış uykusuna başladı.",
+  "hata": 0,
+  "sure": 7.63,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "109": {
+  "yazi": "Kışa kaç gece kaldı?",
+  "duyulan": "kışa kaç gece kaldı?",
+  "hata": 0,
+  "sure": 1.75,
+  "uygun": true
+ },
+ "110": {
+  "yazi": "Sonunda Diken yuvasını kuruyor.",
+  "duyulan": "Sonunda diken yuvasını kuruyor.",
+  "hata": 0,
+  "sure": 2.58,
+  "uygun": true
+ },
+ "111": {
+  "yazi": "Yaprak ve otları üst üste yığıyor.",
+  "duyulan": "yaprak ve otları üst üste yığıyor.",
+  "hata": 0,
+  "sure": 3.43,
+  "uygun": true
+ },
+ "115": {
+  "yazi": "Kış uykusu kesintisiz değil.",
+  "duyulan": "Kış uykusu kesintisiz değil.",
+  "hata": 0,
+  "sure": 2.14,
+  "uygun": true
+ },
+ "116": {
+  "yazi": "Kirpilerin çoğu, kışın en az bir kez uyanıp yuvasını değiştiriyor.",
+  "duyulan": "kirpilerin çoğu kışın en az bir kez uyanıp yuvasını değiştiriyor.",
+  "hata": 0,
+  "sure": 4.42,
+  "uygun": true
+ },
+ "117": {
+  "yazi": "Her uyanış çok pahalı.",
+  "duyulan": "her uyanış çok pahalı.",
+  "hata": 0,
+  "sure": 2.63,
+  "uygun": true
+ },
+ "120": {
+  "yazi": "Yağı biten kirpi baharı göremeyebilir.",
+  "duyulan": "Yağı biten kirpi, baharı göremeyebilir.",
+  "hata": 0,
+  "sure": 3.26,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "121": {
+  "yazi": "Tilki, porsuk, puhu, tekerlek; hepsi korkutucuydu.",
+  "duyulan": "Tilki, porsuk, puhu, tekerlek, hepsi korkutucuydu.",
+  "hata": 0,
+  "sure": 5.16,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "122": {
+  "yazi": "Genç kirpiler için en büyük tehlikelerden biri, kışa yağsız girmek.",
+  "duyulan": "Genç kirpiler için en büyük tehlikelerden biri kışa yağsız girmek.",
+  "hata": 0,
+  "sure": 5.22,
+  "uygun": true
+ },
+ "123": {
+  "yazi": "Genç kirpi ölümlerinin önemli bir kısmı, yağ yetmeyince kış uykusunda olabiliyor.",
+  "duyulan": "Genç kirpi ölümlerinin önemli bir kısmı yağ yetmeyince kış uykusunda olabiliyor.",
+  "hata": 0,
+  "sure": 6.83,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "124": {
+  "yazi": "Kimi yerlerde ilk kışı atlatan yavru oranı yüzde otuza kadar düşüyor.",
+  "duyulan": "Kimi yerlerde ilk kışı atlatan yavru uğranı %30'a kadar düşüyor.",
+  "hata": 1,
+  "sure": 5.28,
+  "uygun": true
+ },
+ "125": {
+  "yazi": "Yırtıcılar sahnenin gürültüsü; asıl mücadele sessiz bir tartıda.",
+  "duyulan": "Yırtıcılar sahnenin gürültüsü, asıl mücadele sessiz bir tartıda.",
+  "hata": 0,
+  "sure": 5.44,
+  "uygun": true
+ },
+ "126": {
+  "yazi": "Peki Diken'in tartısı ne gösterdi?",
+  "duyulan": "Peki dikenin tartısı ne gösterdi?",
+  "hata": 0,
+  "sure": 2.46,
+  "uygun": true
+ },
+ "127": {
+  "yazi": "Diken'in yuvasında aylarca hiç ses yok.",
+  "duyulan": "Dikenin yuvasında aylarca hiç ses yok.",
+  "hata": 0,
+  "sure": 3.48,
+  "uygun": true
+ },
+ "128": {
+  "yazi": "Kış uykusu mart ya da nisana kadar sürebiliyor.",
+  "duyulan": "Kış uykusu Mart ya da Nisan'a kadar sürebiliyor.",
+  "hata": 0,
+  "sure": 3.5,
+  "uygun": true
+ },
+ "129": {
+  "yazi": "Bir gün yaprakların altında bir kıpırtı başlıyor.",
+  "duyulan": "bir gün yaprakların altında bir kıpırtı başlıyor.",
+  "hata": 0,
+  "sure": 3.2,
+  "uygun": true
+ },
+ "130": {
+  "yazi": "Diken uyanıyor.",
+  "duyulan": "Diken Uyanıyor.",
+  "hata": 0,
+  "sure": 1.44,
+  "uygun": true
+ },
+ "131": {
+  "yazi": "Bu kez kilosu kışa yetmişti.",
+  "duyulan": "Bu kez kilosu kışa yetmişti.",
+  "hata": 0,
+  "sure": 2.2,
+  "uygun": true
+ },
+ "132": {
+  "yazi": "İlk işi yine yemek: bir solucan.",
+  "duyulan": "İlk işi yine yemek, bir solucan.",
+  "hata": 0,
+  "sure": 2.86,
+  "uygun": true
+ },
+ "133": {
+  "yazi": "Her genç kirpi bu kadar şanslı değil.",
+  "duyulan": "Her genç kirpi bu kadar şanslı değil.",
+  "hata": 0,
+  "sure": 2.9,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "134": {
+  "yazi": "Diken, ilk kışını atlatanlardan biri.",
+  "duyulan": "diken ilk kışını atlatanlardan biri.",
+  "hata": 0,
+  "sure": 3.12,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "135": {
+  "yazi": "Bir kirpinin sonbaharda tek bir kuralı vardı: kışa yağlı girmek.",
+  "duyulan": "Bir kirpinin sonbaharda tek bir kuralı vardı kışa yağlı girmek.",
+  "hata": 0,
+  "sure": 4.86,
+  "uygun": true
+ },
+ "136": {
+  "yazi": "Bazen hayatta kalmak, sessizce hazırlanana düşer.",
+  "duyulan": "Bazen hayatta kalmak, sessizce hazırlanana düşer.",
+  "hata": 0,
+  "sure": 3.54,
+  "uygun": true
+ },
+ "012": {
+  "yazi": "Diken doğduğunda gözleri kapalıydı, dikenleri ince bir zarla örtülüydü.",
+  "duyulan": "Diken doğduğunda gözleri kapalıydı. Dikenleri ince bir zarla örtülüydü.",
+  "hata": 0,
+  "sure": 7.16,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "013": {
+  "yazi": "Annesi dört ile altı yavru doğurmuş olabilir.",
+  "duyulan": "annesi 4 ile 6 yavru doğurmuş olabilir.",
+  "hata": 0,
+  "sure": 3.9,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "014": {
+  "yazi": "On bir günlükken top olmayı öğrendi.",
+  "duyulan": "11 günlükken top olmayı öğrendi.",
+  "hata": 0,
+  "sure": 2.9,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "015": {
+  "yazi": "Altı hafta civarında sütten kesildi.",
+  "duyulan": "6 hafta civarında sütten kesildi.",
+  "hata": 0,
+  "sure": 2.72,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "016": {
+  "yazi": "Peki sütten kesilince ona kim yemek getirecek?",
+  "duyulan": "Peki sütten kesilince ona kim yemek getirecek?",
+  "hata": 0,
+  "sure": 3.94,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "017": {
+  "yazi": "Kimse; artık yemeğini kendi bulmak zorunda.",
+  "duyulan": "Kimse artık yemeğini kendi bulmak zorunda.",
+  "hata": 0,
+  "sure": 3.46,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "018": {
+  "yazi": "Menüsünün başında solucan, salyangoz ve sümüklü böcek var.",
+  "duyulan": "Menüsünün başında solucan, salyangoz ve sümüklü böcek var.",
+  "hata": 0,
+  "sure": 4.78,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "020": {
+  "yazi": "Bir kirpinin sırtında altı bine kadar diken olabiliyor.",
+  "duyulan": "Bir kirpinin sırtında altı bine kadar diken olabiliyor.",
+  "hata": 0,
+  "sure": 4.43,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "022": {
+  "yazi": "Gündüzleri çalı diplerinde ya da otların arasında uyuyor.",
+  "duyulan": "Gündüzleri çalı diplerinde ya da otların arasında uyuyor.",
+  "hata": 0,
+  "sure": 4.72,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "027": {
+  "yazi": "Karşısındaki bir tilki.",
+  "duyulan": "...karşısındaki bir tilki.",
+  "hata": 0,
+  "sure": 1.72,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "028": {
+  "yazi": "Tilki onu çoktan fark etti.",
+  "duyulan": "Tilki onu çoktan fark etti.",
+  "hata": 0,
+  "sure": 2.48,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "029": {
+  "yazi": "Kaçmıyor; kıvrılıyor.",
+  "duyulan": "Kaçmıyor, kıvrılıyor.",
+  "hata": 0,
+  "sure": 2.2,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "030": {
+  "yazi": "Başı, ayakları ve karnı dikenlerin içine giriyor.",
+  "duyulan": "Başı, ayakları ve karnı dikenlerin içine giriyor.",
+  "hata": 0,
+  "sure": 4.74,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "043": {
+  "yazi": "Karşısında bir porsuk.",
+  "duyulan": "...karşısında bir porsuk.",
+  "hata": 0,
+  "sure": 1.88,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "071": {
+  "yazi": "Diken onlardan biri olacak mı?",
+  "duyulan": "diken onlardan biri olacak mı?",
+  "hata": 0,
+  "sure": 2.8,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "112": {
+  "yazi": "Uykuda Diken'in vücut ısısı, birkaç dereceye iniyor.",
+  "duyulan": "Uykuda dikenin vücut ısısı birkaç dereceye iniyor.",
+  "hata": 0,
+  "sure": 4.48,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "113": {
+  "yazi": "Soluğu, hareketi ve metabolizması çok yavaşlıyor.",
+  "duyulan": "Soluğu, hareketi ve metabolizması çok yavaşlıyor.",
+  "hata": 0,
+  "sure": 5.32,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "114": {
+  "yazi": "Artık yalnızca yaz boyunca biriktirdiği yağla yaşıyor.",
+  "duyulan": "artık yalnızca yaz boyunca biriktirdiği yağla yaşıyor.",
+  "hata": 0,
+  "sure": 4.42,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "118": {
+  "yazi": "Uyanmalar, kış uykusunda harcanan enerjinin önemli bir bölümünü yiyebiliyor.",
+  "duyulan": "Uyanmalar, kış uykusunda harcanan enerjinin önemli bir bölümünü yiyebiliyor.",
+  "hata": 0,
+  "sure": 5.28,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "119": {
+  "yazi": "Kış uykusunun her gecesi, birikmiş yağla ödeniyor.",
+  "duyulan": "Kış uykusunun her gecesi birikmiş yağla ödeniyor.",
+  "hata": 0,
+  "sure": 4.32,
+  "uygun": true,
+  "tek_basina": true
+ }
+}

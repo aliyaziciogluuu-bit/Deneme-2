@@ -1,0 +1,23 @@
+# Görsel denetimi – 19-kirpi-hikaye (avlu-gorsel-denetci, 15.12.2026 22:50)
+kirpi_top_gece: KABUL
+tilki_gece_kirpi: RET – ölçek (kirpi tilki boyunda); istem düzeltildi, yeniden üretiliyor
+porsuk_gece_eselen: KABUL
+porsuk_kirpiye_yaklasir: RET – ölçek ve kirpi top değil; istem düzeltildi, yeniden üretiliyor
+puhu_dal_gece: KABUL
+puhu_suzulen: KABUL
+yavru_yuva: KABUL
+yol_kirpi_far: KABUL
+yuva_uyuyan: KABUL
+yuva_kar: KABUL
+kirpi_zayif_kiragi: KABUL
+bahar_yuvadan_cikis: KABUL
+# 15.12.2026 22:52 patron: ikinci deneme (_2) yine ölçek hatalı (kirpi tilki/porsuk başı kadar). Üçüncü deneme yapılmadı (durma kuralı + bütçe).
+# Bu iki sahne kurguyla kurulacak: porsuk_gece_eselen / Pexels tilki ile kirpi_top_gece arasında kesme. tilki_gece_kirpi_k ve porsuk_kirpiye_yaklasir_k ÜRETİLMEYECEK.
+# 16.12.2026 12:36 v5 küçük seçenek (görsel denetçi): tilki_gozler parlaklık +%35 (sıkıştırma riski notu)
+diken_acilis: KABUL
+diken_bahar: KABUL
+diken_son: KABUL
+tilki_sonbahar_a: KABUL
+tilki_sonbahar_b: KABUL
+tilki_gozler: KABUL
+porsuk_donus: KABUL

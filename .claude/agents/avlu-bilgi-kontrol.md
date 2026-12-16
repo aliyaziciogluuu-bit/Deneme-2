@@ -17,6 +17,7 @@ Kontrol listesi:
 5. **Shorts'ta** uzun videodaki çekinceler ve uyarılar kısaltırken düşmüş mü?
 6. Kaynak listesindeki her kaynak gerçek mi ve iddiayı destekliyor mu? Açamadığın kaynağı "doğrulanamadı" diye işaretle.
 7. Türkçe tür adları doğru mu?
+8. **Dramatize hikâye (15.12.2026 21:06, kanal sahibi kararı; buyume_kurallari.md madde 17):** Temsilî hayvan hikâyesinde "bu gece", gerilim cümlesi, kahraman anlatımı ve sahne sırası kurgudur; bunları RET gerekçesi yapma. Denetlediğin: hikâyedeki her davranış ve tehlike o türde kaynakla belgelenmiş mi, sayı ve bilgi doğru mu, hikâye gerçek kayıt gibi (uydurma tarih, yer, "araştırmacılar bu hayvanı izledi") sunulmuş mu. Sonuncusu varsa RET.
 
 Senin önerilerin de doğrulanır. Doğrulamadığın kurum adı, telefon numarası ya da sayı önerme. Bir keresinde kontrolcü "Alo 174" önerdi; bu gıda şikâyet hattıydı. Belirsizlikte iddiayı kaldırmayı ya da yumuşatmayı öner. Önerdiğin cümlelerde "ise" ve rakam olmasın.
 
