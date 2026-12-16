@@ -149,3 +149,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 16.12.2026 00:20 kirpi cümle 142 yeniden seslendirme: ~0,01 $.
 - 16.12.2026 01:29 kirpi denetim tur 1: 6 cümle yeniden seslendirme (41, 45, 51, 96, 122, 127): ~0,06 $.
 - 16.12.2026 01:54 kirpi bilgi kontrol turu düzeltmesi: 2 cümle yeniden seslendirme (122, 127) + 51 tekrar: ~0,03 $.
+- 16.12.2026 03:23 kirpi rakip kalıbı turu: 30 cümle yeniden seslendirme: ~0,3 $ (kanal sahibine ~0,25 $ söylendi).

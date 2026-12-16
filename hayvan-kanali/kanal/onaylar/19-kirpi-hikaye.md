@@ -33,3 +33,9 @@
 - 16.12.2026 01:54 Puan tur 3: **80,5 → TESLİM** eşiği geçildi (en zayıf: görsel 7). Video yeniden kuruluyor; son kontrol sonrası teslim. 09:20 görüntü araması görsel puanı için ayrıca denenecek.
 - 16.12.2026 02:17 Video yeniden kuruldu: son kontrol 15/15 GEÇTİ (144/144, 51/122/127 fark 0); değişen etiketler gözle kontrol edildi. teslim.py: 5 dosya doğrulandı → teslim/19-kirpi-hikaye. Drive yüklemesi başladı.
 - 16.12.2026 02:24 Drive yüklendi (1u3iFyrgqPncoiOmiubZI1P_vtk6sDifl, 64 dosya, boyut doğrulandı). PC komutu: kanal/pc_komut_kirpi.md (27 Ara Paz 18:00, değiştirilmiş içerik EVET).
+
+## Rakip kalıbı turu (16.12.2026 03:23)
+- Kanal sahibi (03:17): "Evet düzelt, Danimarka'yı azalt birde rakiplere gore noktasına virgülüne ayni yapalim". Örnek: Buzzbible / Savage Nature (anlatımda ülke adı yok, ekranda yazı yok, gerilim cümlesi her 1–2 dk).
+- 23 cümle değişti (ülke adları çıktı: Danimarka 8→0; kuru veri → hikâye/gerilim; 61/90 soru; puhu tanıtımı), 8 ekran etiketi kaldırıldı.
+- Bilgi kontrol dar tur: **ONAY** (dogruluk 7, guvenlik 8). Önerileri uygulandı: 62 "en iri türlerinden biri" (en büyük doğrulanamadı), 52/103/122 "bazı", 93/110 "izlenen", 71 "başlıyor"; açıklama Not'una kapsam cümlesi (BK yol tahmini, İrlanda tek çalışma, Danimarka bulguları).
+- Seslendirme: 30 cümle, hepsi fark 0. Video yeniden kuruluyor.

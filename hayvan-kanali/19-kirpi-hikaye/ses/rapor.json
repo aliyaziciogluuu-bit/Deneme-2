@@ -369,10 +369,10 @@
   "tek_basina": true
  },
  "052": {
-  "yazi": "Porsuğun çok olduğu yerlerde kirpi az bulunuyor.",
-  "duyulan": "Porsu'un çok olduğu yerlerde kirpi az bulunuyor.",
+  "yazi": "Porsuğun çok olduğu bazı yerlerde kirpi daha az bulunuyor.",
+  "duyulan": "porsuun çok olduğu bazı yerlerde kirpi daha az bulunuyor.",
   "hata": 0,
-  "sure": 4.14,
+  "sure": 4.78,
   "uygun": true,
   "tek_basina": true
  },
@@ -443,10 +443,10 @@
   "tek_basina": true
  },
  "062": {
-  "yazi": "Gölge, bir puhu; Türkiye'nin en büyük baykuşu.",
-  "duyulan": "Gölge bir puhu, Türkiye'nin en büyük baykuşu.",
+  "yazi": "Gölge, bir puhu; Türkiye'de yaşayan baykuşların en iri türlerinden biri.",
+  "duyulan": "Gölge bir puhu. Türkiye'de yaşayan baykuşların en iri türlerinden biri.",
   "hata": 0,
-  "sure": 5.0,
+  "sure": 6.66,
   "uygun": true,
   "tek_basina": true
  },
@@ -507,10 +507,10 @@
   "uygun": true
  },
  "071": {
-  "yazi": "Bazı sağlıklı gençler eylülde iki yüz on üç gram oluyor.",
-  "duyulan": "Bazı sağlıklı gençler eylülde 213 gram oluyor.",
+  "yazi": "Bazı sağlıklı gençler eylülde iki yüz on üç gramdan başlıyor.",
+  "duyulan": "Bazı sağlıklı gençler Eylül'de 213 gramdan başlıyor.",
   "hata": 0,
-  "sure": 4.16,
+  "sure": 4.71,
   "uygun": true,
   "tek_basina": true
  },
@@ -552,11 +552,12 @@
   "uygun": true
  },
  "077": {
-  "yazi": "Birleşik Krallık'ta her yıl yüz binlerce kirpi yollarda ölüyor olabilir.",
-  "duyulan": "Birleşik Krallık'ta her yıl yüz binlerce kirpi yollarda ölüyor olabilir.",
+  "yazi": "Yalnızca bir ülkede bile, her yıl yüz binlerce kirpi yollarda ölüyor olabilir.",
+  "duyulan": "Yalnızca bir ülkede bile her yıl yüz binlerce kirpi yollarda ölüyor olabilir.",
   "hata": 0,
-  "sure": 4.92,
-  "uygun": true
+  "sure": 6.83,
+  "uygun": true,
+  "tek_basina": true
  },
  "078": {
   "yazi": "Erkekler daha çok gezdiği için daha çok yol geçmek zorunda kalabiliyor.",
@@ -608,11 +609,12 @@
   "uygun": true
  },
  "085": {
-  "yazi": "Danimarka'da izlenen kirpiler büyük yolları geçmekten kaçındı.",
-  "duyulan": "Danimarka'da izlenen kirpiler büyük yolları geçmekten kaçındı.",
+  "yazi": "Kirpiler büyük yolları geçmekten kaçınabiliyor.",
+  "duyulan": "Kirpiler büyük yolları geçmekten kaçınabiliyor.",
   "hata": 0,
-  "sure": 4.32,
-  "uygun": true
+  "sure": 3.43,
+  "uygun": true,
+  "tek_basina": true
  },
  "086": {
   "yazi": "Yollar, kirpilerin yaşam alanlarını bölüyor olabilir.",
@@ -643,11 +645,12 @@
   "uygun": true
  },
  "090": {
-  "yazi": "Her sofra güvenli değil.",
-  "duyulan": "Her sofra güvenli değil.",
+  "yazi": "Her sofra güvenli mi?",
+  "duyulan": "Her sofra güvenli mi?",
   "hata": 0,
-  "sure": 2.33,
-  "uygun": true
+  "sure": 1.9,
+  "uygun": true,
+  "tek_basina": true
  },
  "091": {
   "yazi": "Çimde salyangoz, toprakta solucan var.",
@@ -657,18 +660,20 @@
   "uygun": true
  },
  "092": {
-  "yazi": "Ilık geçen bir sonbaharda, salyangoz ve sümüklü böcek aralığın başına kadar bulundu.",
-  "duyulan": "ılık geçen bir sonbaharda salyangoz ve sümüklü böcek aralığın başına kadar bulundu.",
+  "yazi": "Diken burnunu toprağa gömüyor.",
+  "duyulan": "diken burnunu toprağa gömüyor.",
   "hata": 0,
-  "sure": 5.94,
-  "uygun": true
+  "sure": 2.65,
+  "uygun": true,
+  "tek_basina": true
  },
  "093": {
-  "yazi": "Danimarka'da genç kirpilerin çoğu, yakalandığı yerden beş yüz metreden fazla uzaklaşmadı.",
-  "duyulan": "Danimarka'da genç kirpilerin çoğu yakalandığı yerden 500 metreden fazla uzaklaşmadı.",
+  "yazi": "İzlenen genç kirpilerin çoğu, yakalandıkları yerden birkaç yüz metreden fazla uzaklaşmadı.",
+  "duyulan": "İzlenen genç kirpilerin çoğu yakalandıkları yerden birkaç yüz metreden fazla uzaklaşmadı.",
   "hata": 0,
-  "sure": 5.48,
-  "uygun": true
+  "sure": 6.37,
+  "uygun": true,
+  "tek_basina": true
  },
  "094": {
   "yazi": "Diken yiyor, yiyor, yiyor.",
@@ -678,11 +683,12 @@
   "uygun": true
  },
  "095": {
-  "yazi": "Danimarka'da izlenen gençlerin çoğu sonbaharda kilo aldı.",
-  "duyulan": "Danimarka'da izlenen gençlerin çoğu sonbaharda kilo aldı.",
+  "yazi": "Her gece biraz daha ağırlaşıyor.",
+  "duyulan": "her gece biraz daha ağırlaşıyor.",
   "hata": 0,
-  "sure": 4.08,
-  "uygun": true
+  "sure": 2.78,
+  "uygun": true,
+  "tek_basina": true
  },
  "096": {
   "yazi": "Peki bahçede kirpiyi bekleyen gizli tehlikeler neler?",
@@ -693,11 +699,12 @@
   "tek_basina": true
  },
  "097": {
-  "yazi": "Danimarka'da genç bir kirpi, beton duvarlı yapay bir derede boğuldu.",
-  "duyulan": "Danimarka'da genç bir kirpi, beton duvarlı yapay bir derede boğuldu.",
+  "yazi": "Genç bir kirpi, beton duvarlı yapay bir derede boğuldu.",
+  "duyulan": "Genç bir kirpi, beton duvarlı yapay bir derede boğuldu.",
   "hata": 0,
-  "sure": 4.98,
-  "uygun": true
+  "sure": 4.34,
+  "uygun": true,
+  "tek_basina": true
  },
  "098": {
   "yazi": "Bir başkası, bahçe atığı öğütücüsünde can verdi.",
@@ -735,18 +742,20 @@
   "uygun": true
  },
  "103": {
-  "yazi": "Norveç'te izlenen yetişkin kirpiler, yuvalarını sık sık değiştirdi.",
-  "duyulan": "Norveç'te izlenen yetişkin kirpiler yuvalarını sık sık değiştirdi.",
+  "yazi": "Bazı kirpiler yuvalarını sık sık değiştirebiliyor.",
+  "duyulan": "Bazı kirpiler yuvalarını sık sık değiştirebiliyor.",
   "hata": 0,
-  "sure": 4.18,
-  "uygun": true
+  "sure": 4.04,
+  "uygun": true,
+  "tek_basina": true
  },
  "104": {
-  "yazi": "Yuva değiştirmek, kirpiler için sıradan bir şey.",
-  "duyulan": "Yuva değiştirmek kirpiler için sıradan bir şey.",
+  "yazi": "Bu gece rüzgâr daha soğuk esiyor.",
+  "duyulan": "Bu gece rüzgar daha soğuk esiyor.",
   "hata": 0,
-  "sure": 2.76,
-  "uygun": true
+  "sure": 3.1,
+  "uygun": true,
+  "tek_basina": true
  },
  "105": {
   "yazi": "Ama Diken'in kilosu hâlâ yetmiyor.",
@@ -777,18 +786,20 @@
   "uygun": true
  },
  "109": {
-  "yazi": "Danimarka'da izlenen gençlerden ilki kasımın ortasında uykuya girdi.",
-  "duyulan": "Danimarka'da izlenen gençlerden ilk Kasım'ın ortasında uykuya girdi.",
-  "hata": 1,
-  "sure": 4.48,
-  "uygun": true
+  "yazi": "Diken'in vakti azalıyor.",
+  "duyulan": "Dikenin vakti azalıyor.",
+  "hata": 0,
+  "sure": 1.9,
+  "uygun": true,
+  "tek_basina": true
  },
  "110": {
-  "yazi": "Çoğu da kasım ortasıyla ocak başı arasında kış uykusuna başladı.",
-  "duyulan": "çoğu da Kasım ortasıyla Ocakbaşı arasında kış uykusuna başladı.",
+  "yazi": "İzlenen genç kirpilerin çoğu, kasım ortasıyla ocak başı arasında kış uykusuna başladı.",
+  "duyulan": "İzlenen genç kirpilerin çoğu kasım ortasıyla ocak başı arasında kış uykusuna başladı.",
   "hata": 0,
-  "sure": 3.9,
-  "uygun": true
+  "sure": 7.63,
+  "uygun": true,
+  "tek_basina": true
  },
  "111": {
   "yazi": "Kışa kaç gece kaldı?",
@@ -868,10 +879,10 @@
   "uygun": true
  },
  "122": {
-  "yazi": "Güney İrlanda'da kirpiler, kış uykusu boyunca kilolarının yaklaşık yüzde on yedisini kaybetmiş.",
-  "duyulan": "Güney İrlanda'da kirpiler kış uykusu boyunca kilolarının yaklaşık yüzde 17'sini kaybetmiş.",
+  "yazi": "Bazı kirpiler kış uykusu boyunca kilolarının aşağı yukarı altıda birini kaybedebiliyor.",
+  "duyulan": "Bazı kirpiler kış uykusu boyunca kilolarının aşağı yukarı altıda birini kaybedebiliyor.",
   "hata": 0,
-  "sure": 7.48,
+  "sure": 7.2,
   "uygun": true,
   "tek_basina": true
  },
@@ -976,18 +987,20 @@
   "uygun": true
  },
  "137": {
-  "yazi": "Danimarka'da izlenen gençlerin hayatta kalma oranı yaklaşık yüzde yetmişti.",
-  "duyulan": "Danimarka'da izlenen gençlerin hayatta kalma oranı yaklaşık %70'ti.",
+  "yazi": "Her genç kirpi bu kadar şanslı değil.",
+  "duyulan": "Her genç kirpi bu kadar şanslı değil.",
   "hata": 0,
-  "sure": 5.14,
-  "uygun": true
+  "sure": 2.9,
+  "uygun": true,
+  "tek_basina": true
  },
  "138": {
-  "yazi": "Daha önceki İskandinav çalışmalarında bu oran daha düşüktü.",
-  "duyulan": "Daha önceki İskandinav çalışmalarında bu oran daha düşüktü.",
+  "yazi": "Diken, ilk kışını atlatanlardan biri.",
+  "duyulan": "diken ilk kışını atlatanlardan biri.",
   "hata": 0,
-  "sure": 3.88,
-  "uygun": true
+  "sure": 3.12,
+  "uygun": true,
+  "tek_basina": true
  },
  "139": {
   "yazi": "Bir kirpinin sonbaharda tek bir kuralı vardı: kışa yağlı girmek.",
