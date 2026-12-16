@@ -160,3 +160,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 16.12.2026 20:57 vidIQ +30 kredi: 6 hayvan anahtar kelime ölçümü (kanal sahibi onayı). Bu oturum toplamı 145 kredi.
 - 16.12.2026 22:30 20-kurt ses denemesi: 2 × ilk 6 cümle (Algenib; A şimdiki yavaş üslup 36 sn, B akıcı üslup 32 sn), Gemini TTS ≈0,02–0,05 $ (kanal sahibi onayı 0,05 $).
 - 16.12.2026 23:07 vidIQ +32 kredi: 20-kurt Pexels görüntü araması (kanal sahibi onayı 40). 50 klip indirildi (10 gri kurt, 6 beyaz kurt, 34 manzara/av hayvanı).
+- 16.12.2026 23:54: Yeni kanallar taraması (son 6 ay): 3 kanal araması + 3 popüler video listesi = 30 vidIQ kredisi
