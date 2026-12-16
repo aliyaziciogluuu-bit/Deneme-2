@@ -29,3 +29,14 @@ Harcanan: 20 kredi (anahtar kelime 5 + arama 5 + iki fırsat taraması 10). Tam 
 | yaban domuzu | 25 | <750 | "yaban domuzu sürüsü" 58 |
 Karar: en yüksek puan KURT. Not: 16-kangal-kurt (12 Ara yayında) kangal açısıydı; yeni video kurdun kendisi ("Karşılaşırsan" serisi adayı #17).
 Yaban domuzu senarist araştırması durduruldu.
+
+## 16.12.2026 20:57 Ek ölçüm: 6 hayvan (vidIQ +30 kredi, kanal sahibi onayı; hedef 90–100)
+| Konu | Genel puan | Aylık arama (TR) | Rekabet | Not |
+|---|---|---|---|---|
+| kedi | 78 | ~1 M | 40 (düşük) | temiz: aramalar gerçekten hayvan; "kediler" 63 |
+| köpek | 72 | ~460 B | 48 | yan aramalar çocuk şarkısı |
+| akrep | 69 | ~90 B | 39 | kısmen "Akrep" dizisi; talep −%40 |
+| aslan | 69 | ~990 B | 65 | çoğu isim/burç/Narnia; "aslan saldırısı" 51 |
+| örümcek | 66 | ~200 B | 56 | 12-ev-orumcegi zaten var |
+| köpekbalığı | 64 | ~43 B | 47 | talep +%94 yükselişte; "büyük beyaz köpekbalığı" 62 |
+Sonuç: 90+ yok. En yüksek ve en temiz: KEDİ (78). Sıra: kurt (araştırmada) → kedi.
