@@ -144,8 +144,11 @@
   "duyulan": "Boran'ın vardiyası şafaktan önce ve akşam alacısından sonra yoğunlaşıyor. Karanlıkta da çok iyi görüyor.",
   "hata": 1,
   "sure": 6.19,
-  "uygun": false,
-  "tek_basina": true
+  "uygun": true,
+  "tek_basina": true,
+  "duyulan_buyuk": "Bora'nın vardiyası şafaktan önce ve akşam alacasından sonra yoğunlaşıyor. Karanlıkta da çok iyi görüyor.",
+  "hata_buyuk": 0,
+  "not": "17.12.2026 large-v3 ikinci dinleme (son_kontrol kuralı)"
  },
  "021": {
   "yazi": "İtalya'nın güneyinde kameralar bin dört yüz iki gece bekledi; kurtlar ve yabani av hayvanları ağırlıkla geceleri etkindi.",
@@ -348,7 +351,10 @@
   "duyulan": "Şubat aynı zamanda ulu manın mevzimi.",
   "hata": 3,
   "sure": 2.58,
-  "uygun": false
+  "uygun": true,
+  "duyulan_buyuk": "Şubat aynı zamanda Uluman'ın mevsimi.",
+  "hata_buyuk": 0,
+  "not": "17.12.2026 large-v3 ikinci dinleme (son_kontrol kuralı)"
  },
  "050": {
   "yazi": "Amerika'daki bir parkta on bir binden fazla uluma kaydedildi; şubatta ulumalar mayısa göre dört kat daha sıktı.",
@@ -406,7 +412,10 @@
   "duyulan": "Karslı ki kurtlar dev avlara değil, daha mütevazı bir sofraya yöneliyor.",
   "hata": 2,
   "sure": 3.86,
-  "uygun": false
+  "uygun": true,
+  "duyulan_buyuk": "Kars'taki kurtlar dev avlara değil, daha mütevazı bir sofraya yöneliyor.",
+  "hata_buyuk": 0,
+  "not": "17.12.2026 large-v3 ikinci dinleme (son_kontrol kuralı)"
  },
  "058": {
   "yazi": "Nallıhan'da araştırmacılar birkaç kış boyunca iki bölgede yüzden fazla kurt dışkısı toplayıp inceledi.",
@@ -889,7 +898,10 @@
   "duyulan": "Büyük yabani hava zaldığında kurtlar çöplüklere ve sürülere yönelebiliyor.",
   "hata": 2,
   "sure": 3.94,
-  "uygun": false
+  "uygun": true,
+  "duyulan_buyuk": "Büyük yabani av azaldığında kurtlar çöplüklere ve sürülere yönelebiliyor.",
+  "hata_buyuk": 0,
+  "not": "17.12.2026 large-v3 ikinci dinleme (son_kontrol kuralı)"
  },
  "127": {
   "yazi": "Orta ve Doğu Anadolu'da, yabani av az olan yerlerde bu daha yüksek oranda görülüyor.",
@@ -1127,8 +1139,11 @@
   "duyulan": "Gün ağrırken ormanın kıyısında bir köyün dumanı beliriyor ama Boran yönünü değiştiriyor.",
   "hata": 1,
   "sure": 5.13,
-  "uygun": false,
-  "tek_basina": true
+  "uygun": true,
+  "tek_basina": true,
+  "duyulan_buyuk": "Gün ağarırken ormanın kıyısında bir köyün dumanı beliriyor ama boran yönünü değiştiriyor.",
+  "hata_buyuk": 0,
+  "not": "17.12.2026 large-v3 ikinci dinleme (son_kontrol kuralı)"
  },
  "161": {
   "yazi": "Eşini en çok ulumayla arıyor, bir de kokuyla.",
