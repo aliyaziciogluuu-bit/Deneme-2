@@ -201,5 +201,593 @@
   "hata": 0,
   "sure": 2.37,
   "uygun": true
+ },
+ "029": {
+  "yazi": "Üçüncü iz: burun.",
+  "duyulan": "Üçüncü iz burun.",
+  "hata": 0,
+  "sure": 1.9,
+  "uygun": true
+ },
+ "030": {
+  "yazi": "Boran bir ağacın dibinde durup burnunu toprağa yaklaştırıyor.",
+  "duyulan": "Boran bir ağacın dibinde durup burnunu toprağa yaklaştırıyor.",
+  "hata": 0,
+  "sure": 3.4,
+  "uygun": true
+ },
+ "031": {
+  "yazi": "Bir kokudan, başka bir kurdun cinsiyetini, ne yediğini ve kokunun ne kadar önce bırakıldığını okuyabiliyor.",
+  "duyulan": "bir kokudan başka bir kurdun cinsiyetini, ne yediğini ve kokunun ne kadar önce bırakıldığını okuyabiliyor.",
+  "hata": 0,
+  "sure": 5.68,
+  "uygun": true
+ },
+ "032": {
+  "yazi": "Kurdun burnunun insanınkinden binlerce kat güçlü olduğu tahmin ediliyor.",
+  "duyulan": "kurdun burnunun insanınkinden binlerce kat güçlü olduğu tahmin ediliyor.",
+  "hata": 0,
+  "sure": 3.94,
+  "uygun": true
+ },
+ "033": {
+  "yazi": "Yani sen kurdu göremeden, o seni çoktan koklamış olabilir.",
+  "duyulan": "Yani sen kurdu göremeden o seni çoktan koklamış olabilir.",
+  "hata": 0,
+  "sure": 3.74,
+  "uygun": true
+ },
+ "034": {
+  "yazi": "Bir de ses var: kurtlar ulumayla haber veriyor, topraklarını duyuruyor ve sürünün ne zaman toplanacağını ayarlıyor.",
+  "duyulan": "Bir de ses var. Kurtlar uluma ile haber veriyor, topraklarını duyuruyor ve sürünün ne zaman toplanacağını ayarlıyor.",
+  "hata": 0,
+  "sure": 6.44,
+  "uygun": true
+ },
+ "035": {
+  "yazi": "Amerika'daki bir parkta ulumalar ormanda on bir, açık alanda on altı kilometre öteden duyulabiliyor.",
+  "duyulan": "Amerika'daki bir parkta ulumalar ormanda 11, açık alanda 16 kilometre öteden duyulabiliyor.",
+  "hata": 0,
+  "sure": 5.8,
+  "uygun": true
+ },
+ "036": {
+  "yazi": "Dördüncü iz: mesafe.",
+  "duyulan": "Dördüncü iz, mesafe.",
+  "hata": 0,
+  "sure": 1.88,
+  "uygun": true
+ },
+ "037": {
+  "yazi": "Aynı parkta bir ailenin yaşam alanı ortalama dört yüz yirmi sekiz kilometrekare.",
+  "duyulan": "Aynı parkta bir ailenin yaşam alanı ortalama 428 km².",
+  "hata": 1,
+  "sure": 4.4,
+  "uygun": true
+ },
+ "038": {
+  "yazi": "Komşu sürülerin alanları üst üste binebiliyor, ama aynı yeri aynı anda kullanmıyorlar.",
+  "duyulan": "Komşu sürülerin alanları üst üste binebiliyor ama aynı yeri aynı anda kullanmıyorlar.",
+  "hata": 0,
+  "sure": 4.8,
+  "uygun": true
+ },
+ "039": {
+  "yazi": "Kuzeybatı Anadolu'da iki bölgede sürü büyüklüğü iki üç kurttan sekiz kurda kadar değişti.",
+  "duyulan": "Kuzeybatı Anadolu'da iki bölgede sürü büyüklüğü iki üç kurttan sekiz kurda kadar değişti.",
+  "hata": 0,
+  "sure": 5.8,
+  "uygun": true
+ },
+ "040": {
+  "yazi": "Av bol, insan az olan yerde sürüler daha büyüktü.",
+  "duyulan": "Av bol, insan az olan yerde, sürüler daha büyüktü.",
+  "hata": 0,
+  "sure": 3.06,
+  "uygun": true
+ },
+ "041": {
+  "yazi": "Amerika'daki parkta kaydedilen en büyük sürü otuz yedi kurttu; Boran'ın ailesi üç kurt.",
+  "duyulan": "Amerika'daki parkta kaydedilen en büyük sürü 37 kurttu. Bora'nın ailesi 3 kurt.",
+  "hata": 0,
+  "sure": 5.0,
+  "uygun": true
+ },
+ "042": {
+  "yazi": "Demek ki kurt yok değil: gecenin, utangaçlığın, burnun ve mesafenin arkasında.",
+  "duyulan": "Demek ki kurt yok değil, gecenin, utangaçlığın, burnun ve mesafenin arkasında.",
+  "hata": 0,
+  "sure": 5.28,
+  "uygun": true
+ },
+ "043": {
+  "yazi": "Tamam, hayalet gibi yaşıyorlar; peki bu gizli hayatta bir aile ne zaman büyür?",
+  "duyulan": "Tamam, hayalet gibi yaşıyorlar. Peki, bu gizli hayatta bir aile ne zaman büyür?",
+  "hata": 0,
+  "sure": 4.9,
+  "uygun": true
+ },
+ "044": {
+  "yazi": "Şubat ortası.",
+  "duyulan": "Şubat ortası.",
+  "hata": 0,
+  "sure": 1.24,
+  "uygun": true
+ },
+ "045": {
+  "yazi": "Amerika'daki bir parkta kurtlar tam bu sırada çiftleşiyor ve çoğunlukla tek eşli yaşıyorlar.",
+  "duyulan": "Amerika'daki bir parkta kurtlar tam bu sırada çiftleşiyor ve çoğunlukla tek eşli yaşıyorlar.",
+  "hata": 0,
+  "sure": 5.38,
+  "uygun": true
+ },
+ "046": {
+  "yazi": "Dişi kurt yılda yalnızca bir kez, yaklaşık bir hafta boyunca çiftleşmeye hazır oluyor.",
+  "duyulan": "dişi kurt yılda yalnızca bir kez yaklaşık bir hafta boyunca çiftleşmeye hazır oluyor.",
+  "hata": 0,
+  "sure": 4.76,
+  "uygun": true
+ },
+ "047": {
+  "yazi": "Asya ile Yağız omuz omuza yürüyor; bir ağaç dibine idrar bırakıp sınırı işaretliyor, Boran da onları uzaktan izliyor.",
+  "duyulan": "Asya ile Yağız omuz omuza yürüyor, bir ağaç dibine idrar bırakıp sınırı işaretliyor, Boran da onları uzaktan izliyor.",
+  "hata": 0,
+  "sure": 7.12,
+  "uygun": true
+ },
+ "048": {
+  "yazi": "Aile topraklarını ulumayla da koruyor; başka sürüler için bu işaretler ve ulumalar, sınırı gösteren bir tabela gibi.",
+  "duyulan": "Aile topraklarını uluma ile de koruyor. Başka sürüler için bu işaretler ve ulumalar sınırı gösteren bir tabela gibi.",
+  "hata": 1,
+  "sure": 6.8,
+  "uygun": true
+ },
+ "049": {
+  "yazi": "Şubat aynı zamanda ulumanın mevsimi.",
+  "duyulan": "Şubat aynı zamanda ulu manın mevzimi.",
+  "hata": 3,
+  "sure": 2.58,
+  "uygun": false
+ },
+ "050": {
+  "yazi": "Amerika'daki bir parkta on bir binden fazla uluma kaydedildi; şubatta ulumalar mayısa göre dört kat daha sıktı.",
+  "duyulan": "Amerika'da gibi parkta 11.000'den fazla oluma kaydedildi. Şubatta olumalar Mayıs'a göre 4 kat daha sıktı.",
+  "hata": 4,
+  "sure": 6.64,
+  "uygun": false
+ },
+ "051": {
+  "yazi": "Uluma saatleri de belli: kurtlar akşam ve sabaha karşı daha sık uluyor.",
+  "duyulan": "Uluma saatleri de belli. Kurtlar akşam ve sabaha karşı daha sık oluyor.",
+  "hata": 1,
+  "sure": 4.4,
+  "uygun": true
+ },
+ "052": {
+  "yazi": "Kurtların neden uluduğunun hepsi bilinmiyor; tehlikeyi haber vermek ve ayrı düşen aile üyesini bulmak nedenler arasında.",
+  "duyulan": "Kurtların neden olduğunun hepsi bilinmiyor. Tehlikeyi haber vermek ve ayrı düşen aile öyesini bulmak nedenler arasında.",
+  "hata": 2,
+  "sure": 7.04,
+  "uygun": false
+ },
+ "053": {
+  "yazi": "Kurtların takvimi kâğıda gerek duymuyor: şubatta düğün, nisanda doğum.",
+  "duyulan": "Kurtların takvimi kağıda gerek duymuyor. Şubatta düğün, nisanda doğu.",
+  "hata": 1,
+  "sure": 4.22,
+  "uygun": true
+ },
+ "054": {
+  "yazi": "Gebelik altmış üç gün sürüyor.",
+  "duyulan": "Gebelik 63 gün sürüyor.",
+  "hata": 0,
+  "sure": 1.54,
+  "uygun": true
+ },
+ "055": {
+  "yazi": "Kışın bu aile ne yiyor?",
+  "duyulan": "Kışın bu aile ne yiyor?",
+  "hata": 0,
+  "sure": 1.48,
+  "uygun": true
+ },
+ "056": {
+  "yazi": "Kars'ta büyük yabani av az; dışkılarda çoğunlukla küçük memelilerin ve ölü evcil hayvanların kemikleri çıkmış.",
+  "duyulan": "Karstı büyük yabani av az, dışkılarda çoğunlukla küçük memelilerin ve ölü evcil hayvanların kemikleri çıkmış.",
+  "hata": 1,
+  "sure": 7.16,
+  "uygun": true
+ },
+ "057": {
+  "yazi": "Kars'taki kurtlar dev avlara değil, daha mütevazı bir sofraya yöneliyor.",
+  "duyulan": "Karslı ki kurtlar dev avlara değil, daha mütevazı bir sofraya yöneliyor.",
+  "hata": 2,
+  "sure": 3.86,
+  "uygun": false
+ },
+ "058": {
+  "yazi": "Nallıhan'da araştırmacılar birkaç kış boyunca iki bölgede yüzden fazla kurt dışkısı toplayıp inceledi.",
+  "duyulan": "Nallıhan'da araştırmacılar birkaç kış boyunca iki bölgede yüzden fazla kurt dışkısı toplayıp inceledi.",
+  "hata": 0,
+  "sure": 5.48,
+  "uygun": true
+ },
+ "059": {
+  "yazi": "O dağlarda bin metrenin üstünde kar, bazı kışlarda bir aydan uzun yerde kaldı.",
+  "duyulan": "Odağlarda 1000 metrenin üstünde kar, bazı kışlarda 1 aydan uzun yerde kaldı.",
+  "hata": 0,
+  "sure": 5.37,
+  "uygun": true
+ },
+ "060": {
+  "yazi": "Bir kurda hayatta kalmak için günde ortalama üç kilo et gerekiyor.",
+  "duyulan": "Bir kurda hayatta kalmak için günde ortalama 3 kilo et gerekiyor.",
+  "hata": 0,
+  "sure": 3.48,
+  "uygun": true
+ },
+ "061": {
+  "yazi": "Bir öğünde de ağırlığının yüzde on beşi ile yirmisi kadar yiyebiliyor.",
+  "duyulan": "Bir öğünde de ağırlığının %15 ile %20'si kadar yiyebiliyor.",
+  "hata": 1,
+  "sure": 4.0,
+  "uygun": true
+ },
+ "062": {
+  "yazi": "Sofranın bir de misafirleri var.",
+  "duyulan": "Sofranın bir de misafirleri var.",
+  "hata": 0,
+  "sure": 1.56,
+  "uygun": true
+ },
+ "063": {
+  "yazi": "Amerika'daki bir parkta kuzgunlar ve saksağanlar kurdun artıklarına neredeyse hemen geliyor, çakallar biraz sonra yaklaşıyor.",
+  "duyulan": "Amerika'daki bir parkta kuzgunlar ve saksanlar kurdun artıklarına neredeyse hemen geliyor, çakallar biraz sonra yaklaşıyor.",
+  "hata": 1,
+  "sure": 7.26,
+  "uygun": true
+ },
+ "064": {
+  "yazi": "Ayılar kurtları kovmaya çalışıyor ve çoğunlukla başarılı oluyor; kısacası bir kurdun ardında birçok hayvan yemek bekliyor.",
+  "duyulan": "Ayılar kurtları kovmaya çalışıyor ve çoğunlukla başarılı oluyor. Kısacası bir kurdun ardında birçok hayvan yemek bekliyor.",
+  "hata": 0,
+  "sure": 7.46,
+  "uygun": true
+ },
+ "065": {
+  "yazi": "Asya bu sırada yuva yeri arıyor.",
+  "duyulan": "Asya bu sırada yuva yeri arıyor.",
+  "hata": 0,
+  "sure": 1.68,
+  "uygun": true
+ },
+ "066": {
+  "yazi": "Amerika'daki yuvalar büyük bir kökün, kayanın ya da yamacın altına kazılıyor; girişi bir tünel, içi geniş bir oda.",
+  "duyulan": "Amerika'daki yuvalar büyük bir kökün kayanın ya da yamacın altına kazılıyor. Girişi bir tünel, içi geniş bir oda.",
+  "hata": 0,
+  "sure": 7.3,
+  "uygun": true
+ },
+ "067": {
+  "yazi": "Sen bir kurt yavrususun ve nisanda böyle bir yuvanın karanlığında doğacaksın.",
+  "duyulan": "Sen bir kurt yavrususun ve Nisan'da böyle bir yuvanın karanlığında doğacaksın.",
+  "hata": 0,
+  "sure": 4.33,
+  "uygun": true
+ },
+ "068": {
+  "yazi": "Nisan ortası; Amerika'daki bir parkta yavrular çoğunlukla bu sıralarda doğuyor.",
+  "duyulan": "Nisan ortası, Amerika'daki bir parkta yavrular çoğunlukla bu sıralarda doğuyor.",
+  "hata": 0,
+  "sure": 4.88,
+  "uygun": true
+ },
+ "069": {
+  "yazi": "Asya'nın yuvasında dört yavru var ve gözleri kapalı.",
+  "duyulan": "Asya'nın yuvasında 4 yavru var ve gözleri kapalı.",
+  "hata": 0,
+  "sure": 2.78,
+  "uygun": true
+ },
+ "070": {
+  "yazi": "Gözlerini on iki ile on dört gün sonra açacaklar.",
+  "duyulan": "Gözlerini 12 ila 14 gün sonra açacaklar.",
+  "hata": 0,
+  "sure": 2.62,
+  "uygun": true
+ },
+ "071": {
+  "yazi": "İlk bakışlarının rengi mavi olacak, çünkü kurt yavruları mavi gözlü doğuyor.",
+  "duyulan": "İlk bakışlarının rengi mavi olacak çünkü kurt yavruları mavi gözlü doğuyor.",
+  "hata": 0,
+  "sure": 4.16,
+  "uygun": true
+ },
+ "072": {
+  "yazi": "Büyüdükçe bu renk açık sarıya, altına ya da kahverengiye dönüyor.",
+  "duyulan": "Büyüdükçe bu renk açık sarıya, altına ya da kahverengiye dönüyor.",
+  "hata": 0,
+  "sure": 3.6,
+  "uygun": true
+ },
+ "073": {
+  "yazi": "Boran bir gecede ağabey oldu.",
+  "duyulan": "Boran bir gecede ağabey oldu.",
+  "hata": 0,
+  "sure": 1.56,
+  "uygun": true
+ },
+ "074": {
+  "yazi": "Dışarıda kar erirken, yuvanın karanlığında dört küçük yavru anneye sokuluyor ve süt emiyor.",
+  "duyulan": "Dışarıda kar erirken, yuvanın karanlığında dört küçük yavru anneye sokuluyor ve süt emiyor.",
+  "hata": 0,
+  "sure": 4.92,
+  "uygun": true
+ },
+ "075": {
+  "yazi": "Yavrular ilk altı hafta çoğunlukla yuvanın içinde kalıyor.",
+  "duyulan": "Yavrular ilk 6 hafta çoğunlukla yuvanın içinde kalıyor.",
+  "hata": 0,
+  "sure": 2.9,
+  "uygun": true
+ },
+ "076": {
+  "yazi": "Kurtlar işbirliğiyle yavru büyütüyor: anne babanın yanında sürünün diğer üyeleri de yavrulara bakıyor.",
+  "duyulan": "Kurtlar iş birliğiyle yavru büyütüyor. Anne babanın yanında, sürünün diğer üyeleri de yavrulara bakıyor.",
+  "hata": 0,
+  "sure": 5.4,
+  "uygun": true
+ },
+ "077": {
+  "yazi": "Alaska'da bir kurdun tasmasındaki kamera, bir yaşındaki genç bir dişinin anneyle birlikte yavrulara baktığını kaydetti.",
+  "duyulan": "Alaska'da bir kurdun tasmasındaki kamera, bir yaşındaki genç bir dişinin anne ile birlikte yavrulara baktığını kaydetti.",
+  "hata": 0,
+  "sure": 5.8,
+  "uygun": true
+ },
+ "078": {
+  "yazi": "O yavrular bir aydan küçüktü ve anne sütüyle besleniyordu.",
+  "duyulan": "O yavrular bir aydan küçüktü ve anne sütüyle besleniyordu.",
+  "hata": 0,
+  "sure": 3.04,
+  "uygun": true
+ },
+ "079": {
+  "yazi": "Bir başka kayıtta, bir sürünün babası bir aylık bir yavruyla yuvada oynuyordu.",
+  "duyulan": "Bir başka kayıtta bir sürünün babası bir aylık bir yavruyla yuvada oynuyordu.",
+  "hata": 0,
+  "sure": 3.8,
+  "uygun": true
+ },
+ "080": {
+  "yazi": "Boran da bir yaşında; o da yalnız ağabey değil, muhtemelen yavruların bakıcısı.",
+  "duyulan": "Boran da bir yaşında, o da yalnız ağabey değil muhtemelen yavruların bakıcısı.",
+  "hata": 0,
+  "sure": 4.7,
+  "uygun": true
+ },
+ "081": {
+  "yazi": "Aynı parkta sürü büyüdükçe yavruların hayatta kalma oranı artıyor; küçük sürülerde yardımcıların payı daha da büyük.",
+  "duyulan": "Aynı parkta sürü büyüdükçe yavruların hayatta kalma oranı artıyor. Küçük sürülerde yardımcıların payı daha da büyük.",
+  "hata": 0,
+  "sure": 5.9,
+  "uygun": true
+ },
+ "082": {
+  "yazi": "Yavrular beş ile dokuz hafta süt emiyor.",
+  "duyulan": "Yavrular 5 ila 9 hafta süt emiyor.",
+  "hata": 0,
+  "sure": 2.06,
+  "uygun": true
+ },
+ "083": {
+  "yazi": "Sonra aile yemeği midesinde taşıyıp yavruların önüne bırakıyor ve bu düzen üç ay daha sürebiliyor.",
+  "duyulan": "Sonra aile yemeği midesinde taşıyıp yavruların önüne bırakıyor ve bu düzen 3 ay daha sürebiliyor.",
+  "hata": 0,
+  "sure": 5.22,
+  "uygun": true
+ },
+ "084": {
+  "yazi": "Amerika'daki bir parkta bir yuvada en fazla on bir yavru kaydedilmiş; Asya'nın dört yavrusu yanında küçük kalıyor.",
+  "duyulan": "Amerika'daki bir parkta, bir yuvada en fazla on bir yavru kaydedilmiş. Asya'nın dört yavrusu yanında küçük kalıyor.",
+  "hata": 0,
+  "sure": 5.8,
+  "uygun": true
+ },
+ "085": {
+  "yazi": "Üstelik dişi kurt her yıl yavru doğurabiliyor.",
+  "duyulan": "Üstelik dişi kurt her yıl yavru doğurabiliyor.",
+  "hata": 0,
+  "sure": 2.38,
+  "uygun": true
+ },
+ "086": {
+  "yazi": "Dört yavrunun hepsi büyüyecek mi?",
+  "duyulan": "Dört yavrunun hepsi büyüyecek mi?",
+  "hata": 0,
+  "sure": 1.64,
+  "uygun": true
+ },
+ "087": {
+  "yazi": "Aynı parkta yuvadan çıkan yavrular ortalama dört; yıl sonuna doğru bunlardan ortalama üçü hayatta kalıyor.",
+  "duyulan": "Aynı parkta yuvadan çıkan yavrular ortalama dört. Yıl sonuna doğru bunlardan ortalama üçü hayatta kalıyor.",
+  "hata": 0,
+  "sure": 6.14,
+  "uygun": true
+ },
+ "088": {
+  "yazi": "Demek ki her yavru ilk kışını göremiyor.",
+  "duyulan": "Demek ki her yavru ilk kışını göremiyor.",
+  "hata": 0,
+  "sure": 2.06,
+  "uygun": true
+ },
+ "089": {
+  "yazi": "Yavru kayıplarının bir nedeni hastalık: aynı parkta köpeklerde de görülen bir virüsün salgınları, yavru ölümlerini belirgin biçimde artırmış.",
+  "duyulan": "Yavru kayıplarının bir nedeni hastalık. Aynı parkta köpeklerde de görülen bir virüsün salgınları yavru ölümlerini belirgin biçimde artırmış.",
+  "hata": 0,
+  "sure": 7.58,
+  "uygun": true
+ },
+ "090": {
+  "yazi": "Bir bölgede kurt sayısı arttıkça yavrular daha az hayatta kalıyor; nedeni muhtemelen komşu sürülerle artan rekabet.",
+  "duyulan": "Bir bölgede kurt sayısı arttıkça yavrular daha az hayatta kalıyor. Nedeni muhtemelen komşu sürülerle artan rekabet.",
+  "hata": 0,
+  "sure": 6.3,
+  "uygun": true
+ },
+ "091": {
+  "yazi": "Yaz geliyor; yavrular yuvanın dışını merak etmeye başlıyor.",
+  "duyulan": "Yaz geliyor, yavrular yuvanın dışını merak etmeye başlıyor.",
+  "hata": 0,
+  "sure": 3.85,
+  "uygun": true
+ },
+ "092": {
+  "yazi": "Yavrular büyüdükçe yuvadan daha uzağa çıkıyor.",
+  "duyulan": "Yavrular büyüdükçe yuvadan daha uzağa çıkıyor.",
+  "hata": 0,
+  "sure": 2.46,
+  "uygun": true
+ },
+ "093": {
+  "yazi": "Aile onlar için yuvanın dışında bir buluşma yeri seçiyor; biyologlar buna buluşma alanı diyor.",
+  "duyulan": "aile onlar için yuvanın dışında bir buluşma yeri seçiyor. Biyologlar buna buluşma alanı diyor.",
+  "hata": 0,
+  "sure": 5.08,
+  "uygun": true
+ },
+ "094": {
+  "yazi": "Yemek geldikçe yavrular orada bekliyor.",
+  "duyulan": "Yemek geldikçe yavrular orada bekliyor.",
+  "hata": 0,
+  "sure": 2.16,
+  "uygun": true
+ },
+ "095": {
+  "yazi": "Sen bir genç kurtsun; küçük kardeşlerinin gürültüsü uykunu bölüyor.",
+  "duyulan": "Sen bir genç kurtsun, küçük kardeşlerinin gürültüsü uykunu bölüyor.",
+  "hata": 0,
+  "sure": 4.18,
+  "uygun": true
+ },
+ "096": {
+  "yazi": "Yaz, komşu sürüler arasında göreceli bir sakinlik mevsimi; ulumalara neredeyse yalnız aile üyeleri karşılık veriyor.",
+  "duyulan": "Yaz, komşu sürüler arasında göreceli bir sakinlik mevzimi. Ulumalara neredeyse yalnız aile üyeleri karşılık veriyor.",
+  "hata": 1,
+  "sure": 7.28,
+  "uygun": true
+ },
+ "097": {
+  "yazi": "Amerika'daki parkta bir kurt ortalama saatte sekiz kilometre hızla yürüyor, kısa mesafede saatte elli kilometreyi aşabiliyor.",
+  "duyulan": "Amerika'daki parkta bir kurt ortalama saatte sekiz kilometre hızla yürüyor. Kısa mesafede saatte elli kilometreyi aşabiliyor.",
+  "hata": 0,
+  "sure": 7.64,
+  "uygun": true
+ },
+ "098": {
+  "yazi": "Asya'nın ailesi hangi topraklarda yaşıyor?",
+  "duyulan": "Asya'nın ailesi hangi topraklarda yaşıyor?",
+  "hata": 0,
+  "sure": 2.5,
+  "uygun": true
+ },
+ "099": {
+  "yazi": "Türkiye'de kurdun nerede yaşadığını en çok yükseklik, av bolluğu ve insan etkisi belirliyor.",
+  "duyulan": "Türkiye'de kurdun nerede yaşadığını en çok yükseklik, avbolluğu ve insan etkisi belirliyor.",
+  "hata": 0,
+  "sure": 5.76,
+  "uygun": true
+ },
+ "100": {
+  "yazi": "Kurtlar özellikle Orta ve Doğu Anadolu'yu ve Karadeniz'in dağlık kesimlerini seviyor.",
+  "duyulan": "Kurtlar özellikle Orta ve Doğu Anadolu'yu ve Karadeniz'in dağlık kesimlerini seviyor.",
+  "hata": 0,
+  "sure": 5.18,
+  "uygun": true
+ },
+ "101": {
+  "yazi": "Ege'de ve kıyıların çoğunda çok seyrekler ya da hiç yoklar.",
+  "duyulan": "Ege'de ve kıyıların çoğunda çok sayaraklar ya da hiç yoklar.",
+  "hata": 1,
+  "sure": 3.54,
+  "uygun": true
+ },
+ "102": {
+  "yazi": "Kars da kurdun yaşadığı Doğu Anadolu illerinden biri.",
+  "duyulan": "Kars da kurdun yaşadığı Doğu Anadolu illerinden biri.",
+  "hata": 0,
+  "sure": 3.22,
+  "uygun": true
+ },
+ "103": {
+  "yazi": "Bolu ve Düzce'de kurtlar en çok iğne yapraklı ormanları, sonra yapraklı ve karışık ormanları seçti.",
+  "duyulan": "Bolu ve Düzce'de kurtlar en çok iğne yapraklı ormanları, sonra yapraklı ve karışık ormanları seçti.",
+  "hata": 0,
+  "sure": 5.72,
+  "uygun": true
+ },
+ "104": {
+  "yazi": "Ama bazen sürpriz yapıyorlar: Samsun'daki kurtlar denizden yalnızca yüz seksen metre yükseklikte görüntülendi.",
+  "duyulan": "Ama bazen sürpriz yapıyorlar. Samsun'daki kurtlar denizden yalnızca 180 metre yükseklikte görüntülendi.",
+  "hata": 0,
+  "sure": 6.1,
+  "uygun": true
+ },
+ "105": {
+  "yazi": "Hepsi gri değil; aynı parkta kurtların yaklaşık yarısı siyah, yarısı gri.",
+  "duyulan": "Hepsi gri değil. Aynı parkta kurtların yaklaşık yarısı siyah, yarısı gri.",
+  "hata": 0,
+  "sure": 4.76,
+  "uygun": true
+ },
+ "106": {
+  "yazi": "Siyah rengin geni, köpeklerle çok eski bir karışmadan gelmiş olabilir.",
+  "duyulan": "Siyah rengin yeni, köpeklerle çok eski bir karışmadan gelmiş olabilir.",
+  "hata": 1,
+  "sure": 4.12,
+  "uygun": true
+ },
+ "107": {
+  "yazi": "Aynı parkta gri dişilerin yavruları, siyah dişilerinkinden yüzde yirmi beş daha çok hayatta kalmış; nedeni henüz belli değil.",
+  "duyulan": "Aynı parkta gri dişilerin yavruları, siyah dişilerinkinden %25 daha çok hayatta kalmış. Nedeni henüz belli değil.",
+  "hata": 0,
+  "sure": 7.89,
+  "uygun": true
+ },
+ "108": {
+  "yazi": "Erkek kurtlar kırk beş ile elli dokuz kilo, dişiler otuz altı ile elli kilo çekiyor.",
+  "duyulan": "Erkek kurtlar 45 ile 59 kilo, dişiler 36 ile 50 kilo çekiyor.",
+  "hata": 0,
+  "sure": 5.22,
+  "uygun": true
+ },
+ "109": {
+  "yazi": "Türkiye'de sürüler genellikle üç ile beş kurttan oluşuyor.",
+  "duyulan": "Türkiye'de sürüler genellikle 3 ile 5 kurttan oluşuyor.",
+  "hata": 0,
+  "sure": 3.52,
+  "uygun": true
+ },
+ "110": {
+  "yazi": "Amerika'daki parkta sürüler ortalama on kurda yakın, ama geyik avı için en verimli sürü yalnızca dört kurt.",
+  "duyulan": "Amerika'daki parkta sürüler ortalama 10 kurda yakın ama geyik hava için en verimli sürü yalnızca 4 kurt.",
+  "hata": 1,
+  "sure": 6.4,
+  "uygun": true
+ },
+ "111": {
+  "yazi": "Türkiye'deki kurtların genetik çeşitliliği yüksek, ama bunu ölçen çalışmalar küçük örneklerle yapılmış.",
+  "duyulan": "Türkiye'deki kurtların genetik çeşitliliği yüksek ama bunu ölçen çalışmalar küçük örneklerle yapılmış.",
+  "hata": 0,
+  "sure": 5.62,
+  "uygun": true
+ },
+ "112": {
+  "yazi": "Yaz biterken yavrular iyice büyüdü; peki sonbaharda onları ne bekliyor?",
+  "duyulan": "Yaz biterken yavrular iyice büyüdü. Peki sonbaharda onları ne bekliyor?",
+  "hata": 0,
+  "sure": 4.5,
+  "uygun": true
  }
 }
