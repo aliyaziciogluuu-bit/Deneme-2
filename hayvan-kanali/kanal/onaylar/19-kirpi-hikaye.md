@@ -43,3 +43,17 @@
 - 16.12.2026 03:48 Bilgi kontrol son puan: **ONAY** (dogruluk 9, guvenlik 9). Puan tur 4: hesaplandı (puan_tablosu). Teslim yenileniyor (rakip kalıbı sürümü); eski Drive klasörü 1u3iFyrg… GEÇERSİZ.
 
 - 16.12.2026 03:57: v2 Drive yüklemesi tamam (13EfB1XE5Z5SdAu4bh5ecyCeXoDtl7F-c, 64 dosya, video toplamı 399.645.695 bayt doğrulandı). kanal/pc_komut_kirpi.md yeni klasöre, 9:20 ve ~400 MB'a güncellendi.
+
+## Rakibe birebir turu (16.12.2026 04:24)
+- Kanal sahibi: "Rakiple birebir ayni olsun".
+- Yapılanlar:
+  - Anlatım 3. tekil oldu ("sen" yerine Diken).
+  - Giriş tekrarları (5, 13) ve 14 çıktı.
+  - Gerilim sorusu eklendi: "Diken onlardan biri olacak mı?"
+  - VII'deki sayı yığını sahneye çevrildi.
+  - Kapanışta yorum sorusu, sıradaki komşu ve sözlü abone çağrısı çıktı; yorum sorusu sabit yoruma gitti.
+  - Ekrandaki abone düğmesi ve AVLU filigranı kalktı.
+  - Bitiş ekranı için 16 sn ayrıldı.
+  - Müziğin altına gece cırcır sesi eklendi (kendi sentezimiz).
+- Senaryo 144 → 137 cümle. 23 cümle yeniden seslendirildi, hepsi fark 0.
+- Bilgi kontrol (dar tur): ONAY, dogruluk 8, guvenlik 9. Önerileri uygulandı: 112, 118, 119 ve açıklamadaki İrlanda ifadesi.
