@@ -324,7 +324,7 @@ Açılamayan (16.12, 403; adres değiştirilip yeniden denenmedi, arşiv/ayna ku
 | 183 | VII. Kış | Çok uzaklardan bir ses karşılık veriyor mu? Hikâye bunu açık bırakıyor. | KURGU | – | KURGU/soru/rol/espri |
 | 184 | VII. Kış | Peki bir gün yolunda bir kurt belirirse? | KURGU | – | KURGU/soru/rol/espri |
 | 185 | VII. Kış | Sen bir yolcusun ve ormanın kıyısında bir kurt belirdi. | KURGU | – | KURGU/soru/rol/espri |
-| 186 | VII. Kış | Koşmuyor, sırtını dönmüyor, yavaşça geri çekiliyorsun; çoğu zaman kurt kendisi uzaklaşıyor. | A40, A9 | 6, 5, 7 |  |
+| 186 | VII. Kış | Koşmuyor, sırtını dönmüyor, dik durup sesini yükseltiyorsun; kurt çok yakınsa yüzü ona dönük yavaşça geri çekiliyorsun. | A40, A9 | 6, 5, 7 |  |
 | 187 | VII. Kış | Isırık ya da tırmalama olursa yarayı hemen yıkayıp sağlık kuruluşuna gidiyorsun. | B44 | 18 |  |
 | 188 | VIII. Karşılaşma | Dört iz de aynı yere çıkıyor: kurt geceyi seçiyor, insandan kaçıyor, kokuyla ve ulumayla konuşuyor, geniş alanda yaşıyor. | A7, A9, A10, A12, A13 | 4, 6, 3 |  |
 | 189 | VIII. Karşılaşma | Bu bir Anadolu kurdu. | KURGU | – | KURGU/soru/rol/espri |
