@@ -1,6 +1,6 @@
 # Üretim panosu – Avludaki Komşular
 
-Güncelleme: 15.12.2026 06:51 (`python3 pano.py`)
+Güncelleme: 16.12.2026 06:49 (`python3 pano.py`)
 
 | Video | Bekleyen istasyon | Ayrıntı |
 |---|---|---|
@@ -23,8 +23,9 @@ Güncelleme: 15.12.2026 06:51 (`python3 pano.py`)
 | 13-ciyan | TAMAM (teslim edildi) | ses 71/71 · çekim 71/71 · görsel 44/44 · klip 10/10 · test GEÇTİ · s1-ev-ciyani-isirir:✓ s2-kirkayak-isirmaz:✓ s3-ev-ciyani-ne-yer:✓ · puan — |
 | 14-karinca | TAMAM (teslim edildi) | ses 73/73 · çekim 73/73 · görsel 42/51 · klip 5/5 · test GEÇTİ · s1-olu-tasima:✓ s2-kralice-yemiyor:✓ s3-karinca-sokar-mi:✓ · puan — |
 | 15-kis-derlemesi | TAMAM (teslim edildi) | ses 107/107 · çekim 107/107 · görsel 50/55 · klip 6/6 · test GEÇTİ · s1-kirpi-kis-uykusu:✓ s2-yarasa-uyanis:✓ s3-kis-yilan:✓ · puan — |
-| 16-kangal-kurt | Video ve test | ses 106/106 · çekim 106/106 · görsel 56/38 · klip 32/32 · test GEÇTİ · s1-namibya-cita:✓ s2-fotokapan-kurt:✓ · puan 80.5 |
+| 16-kangal-kurt | TAMAM (teslim edildi) | ses 106/106 · çekim 106/106 · görsel 56/38 · klip 32/32 · test GEÇTİ · s1-namibya-cita:✓ s2-fotokapan-kurt:✓ · puan 80.5 |
 | 17-boz-ayi | TAMAM (teslim edildi) | ses 147/147 · çekim 147/147 · görsel 22/0 · klip 0/0 · test GEÇTİ · s1-kacma-ayi:✓ s2-selale-kavga:✓ · puan 81.0 |
-| 18-ak-leylek | Görsel | ses 67/67 · çekim 0/67 · görsel 0/0 · klip 0/0 · test — · Shorts yok · puan — |
+| 18-ak-leylek | TAMAM (teslim edildi) | ses 67/67 · çekim 67/67 · görsel 5/0 · klip 0/0 · test GEÇTİ · Shorts yok · puan 81.1 |
+| 19-kirpi-hikaye | TAMAM (teslim edildi) | ses 137/137 · çekim 137/137 · görsel 12/12 · klip 10/12 · test GEÇTİ · Shorts yok · puan 82.1 |
 
-Teslim edilmiş video: 16. Stok hedefi: 4 hazır video (şirket el kitabı).
+Teslim edilmiş video: 19. Stok hedefi: 4 hazır video (şirket el kitabı).
