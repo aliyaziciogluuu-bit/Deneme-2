@@ -678,6 +678,40 @@
      },
      "toplam": 82.6,
      "sonuc": "TESLİM"
+    },
+    {
+     "tur": 5,
+     "tarih": "2026-12-16",
+     "puan": {
+      "dogruluk": 8.0,
+      "guvenlik": 9.0,
+      "kanca": 8.0,
+      "anlatim": 8.0,
+      "baslik": 8.0,
+      "shorts": null,
+      "ses": 8.0,
+      "gorsel": 7.0,
+      "teknik": 8.0
+     },
+     "toplam": 80.0,
+     "sonuc": "TESLİM"
+    },
+    {
+     "tur": 6,
+     "tarih": "2026-12-16",
+     "puan": {
+      "dogruluk": 9.0,
+      "guvenlik": 9.0,
+      "kanca": 8.0,
+      "anlatim": 8.0,
+      "baslik": 8.0,
+      "shorts": null,
+      "ses": 8.0,
+      "gorsel": 7.0,
+      "teknik": 8.0
+     },
+     "toplam": 82.1,
+     "sonuc": "TESLİM"
     }
    ]
   }
