@@ -19,3 +19,13 @@ Harcanan: 20 kredi (anahtar kelime 5 + arama 5 + iki fırsat taraması 10). Tam 
 - Arama yoluyla izlenme beklenmez; Türkiye'de konu av videolarına ait.
 - İşe yarayan açı: "tehlike/şehre iniyor" ve "fotokapan/gerçek görüntü". Saf belgesel zayıf.
 - Karar kanal sahibinde: konu değişimi ya da açı değişimi.
+
+## 16.12.2026 20:54 Konu karşılaştırması (vidIQ +15 kredi, kanal sahibi onayı: "skoru en yüksek olan olsun")
+| Konu | Genel puan | Aylık arama (TR) | Not |
+|---|---|---|---|
+| kurt | 73 | ~1 M (TR %28) | "Kurt" ad/dizi aramalarını da sayıyor; "kurt belgeseli" 50 / ~3.650 |
+| tilki | 66 | ~400 B | büyük kısmı şarkıcı "Aleyna Tilki"; hayvan dalları <750 |
+| engerek yılanı | 25 | <750 | "yılan" 72 / ~216 B (genel) |
+| yaban domuzu | 25 | <750 | "yaban domuzu sürüsü" 58 |
+Karar: en yüksek puan KURT. Not: 16-kangal-kurt (12 Ara yayında) kangal açısıydı; yeni video kurdun kendisi ("Karşılaşırsan" serisi adayı #17).
+Yaban domuzu senarist araştırması durduruldu.
