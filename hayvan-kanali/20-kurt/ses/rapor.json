@@ -3,92 +3,92 @@
   "yazi": "Bu bir Anadolu kurdu.",
   "duyulan": "Bu bir Anadolu kurdu.",
   "hata": 0,
-  "sure": 1.22,
+  "sure": 1.32,
   "uygun": true
  },
  "001": {
   "yazi": "Peki sen hayatında kaç tanesini gördün?",
   "duyulan": "Peki sen hayatında kaç tanesini gördün?",
   "hata": 0,
-  "sure": 2.16,
+  "sure": 2.32,
   "uygun": true
  },
  "002": {
   "yazi": "Tahminen Türkiye'nin büyük bölümünde yaşıyorlar, ama köyünün kenarından geçseler bile fark etmezsin.",
   "duyulan": "Tahminen Türkiye'nin büyük bölümünde yaşıyorlar ama köyünün kenarından geçseler bile fark etmezsin.",
   "hata": 0,
-  "sure": 5.5,
+  "sure": 5.56,
   "uygun": true
  },
  "003": {
   "yazi": "Anadolu'da tahminen altı ile sekiz bin kurt var; bazı bölgelerde azalsa da bu topraklarda bütünüyle yok olmadı.",
   "duyulan": "Anadolu'da tahminen 6 ile 8 bin kurt var. Bazı bölgelerde azalsa da bu topraklarda bütünüyle yok olmadı.",
   "hata": 0,
-  "sure": 7.3,
+  "sure": 7.34,
   "uygun": true
  },
  "004": {
   "yazi": "Kurtlar köyün kıyısına kadar yaklaşabiliyor, ama insandan uzak yerleri seçiyor; peki neden onları görmüyoruz?",
   "duyulan": "Kurtlar köyün kıyısına kadar yaklaşabiliyor ama insandan uzak yerleri seçiyor. Peki neden onları görmüyoruz?",
   "hata": 0,
-  "sure": 6.52,
+  "sure": 6.86,
   "uygun": true
  },
  "005": {
   "yazi": "Bu soruyu dört izden süreceğiz: saat, insan, burun ve mesafe.",
-  "duyulan": "Bu soruyu dört yüzden süreceğiz. Saat, insan, burun ve mesafe.",
+  "duyulan": "Bu soruyu dört tane izden süreceğiz. Saat, insan, burun ve mesafe.",
   "hata": 1,
-  "sure": 5.1,
+  "sure": 6.37,
   "uygun": true
  },
  "006": {
   "yazi": "İlk ipucu saatte: Amerika'daki bir milli parkta kurtlar en çok şafakta ve alacakaranlıkta etkin.",
-  "duyulan": "İlk ipucu saatte. Amerika'daki bir milli parkta kurtlar en çok şafakta ve alacakaranlıkta etkin.",
+  "duyulan": "İlk ipucu saatte. Amerika'daki bir milli parkta kurtlar en çok şafakta ve alaca karanlıkta etkin.",
   "hata": 0,
-  "sure": 6.04,
+  "sure": 6.12,
   "uygun": true
  },
  "007": {
   "yazi": "Sarıkamış'ta KuzeyDoğa Derneği, Doğa Koruma ve Milli Parklar birimiyle, iki bin on birden beri kurtlara uydu vericisi takıyor.",
-  "duyulan": "Sarıkamış'ta Kuzey Doğa Derneği, Doğa Koruma ve Milli Parklar Birimi ile 2011'den beri kurtlara uydu vericisi takıyor.",
-  "hata": 0,
-  "sure": 7.29,
+  "duyulan": "Sarıkamış'ta Kuzey Doğu Derneği Doğa Koruma ve Milli Parklar Birimi ile 2011'den beri kurtlara uydu vericisi takıyor.",
+  "hata": 1,
+  "sure": 6.86,
   "uygun": true
  },
  "008": {
   "yazi": "Türkiye'de bunu ilk yapan ekip olarak anılıyorlar.",
-  "duyulan": "Türkiye'de bunu ilk yapan ekip olarak anılıyorlar.",
-  "hata": 0,
-  "sure": 2.56,
+  "duyulan": "Türkiye'de bunu ilk yapan ekip olarak anılıyor.",
+  "hata": 1,
+  "sure": 2.22,
   "uygun": true
  },
  "009": {
   "yazi": "Onlar kurtların hayatında ne buldu?",
   "duyulan": "Onlar kurtların hayatında ne buldu?",
   "hata": 0,
-  "sure": 2.29,
+  "sure": 1.86,
   "uygun": true
  },
  "010": {
   "yazi": "Biz de bir yıl boyunca kurgusal bir ailenin izinden gideceğiz: anne Asya, baba Yağız ve genç Boran.",
-  "duyulan": "...biz de bir yıl boyunca kurgusal bir ailenin izinden gideceğiz. Anne Asya, Baba Yağız ve Genç Boran.",
-  "hata": 0,
-  "sure": 6.59,
+  "duyulan": "...biz de bir yıl boyunca kurgusal bir ailenin izinden gideceğiz. Anne Hasiya, Baba Yağız ve Genç Boran.",
+  "hata": 1,
+  "sure": 6.44,
   "uygun": true
  },
  "011": {
   "yazi": "Bu bir temsilî hikâye; gerçek Sarıkamış kurtlarıyla ilgisi yok.",
   "duyulan": "Bu bir temsili hikaye. Gerçek sarı kamış kurtlarıyla ilgisi yok.",
   "hata": 0,
-  "sure": 3.56,
+  "sure": 3.24,
   "uygun": true
  },
  "012": {
   "yazi": "Yolda, ulumanın kilometrelerce öteden duyulduğunu, yavruların mavi gözlü doğduğunu ve genç kurdun evini neden terk ettiğini göreceksin.",
-  "duyulan": "Yolda uğultunun kilometrelerce öteden duyulduğunu, yavruların mavi gözlü doğduğunu ve genç kurdun evinin neden terk ettiğini göreceksin.",
-  "hata": 2,
-  "sure": 8.1,
-  "uygun": false
+  "duyulan": "Yolda ulumanın kilometrelerce öteden duyulduğunu, yavruların mavi gözlü doğduğunu ve genç kurdun evini neden terk ettiğini göreceksin.",
+  "hata": 0,
+  "sure": 8.3,
+  "uygun": true
  },
  "013": {
   "yazi": "Sarıkamış'ta karlı bir kış gecesi; ormanın kıyısında üç kurt yan yana yürüyor.",
