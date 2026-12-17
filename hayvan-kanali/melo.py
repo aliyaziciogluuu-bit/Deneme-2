@@ -230,7 +230,7 @@ class Ikonlar:
         if son:
             c = cumleler[son["cumle"]]
             self.son = (c["bas"] + 0.1, c["bit"] + 0.6, son.get("tur", "begeni_gulen"))
-            self.begeni, self.gulen = begeni_ikonu(230), emoji("😂", 250)
+            self.begeni, self.gulen = begeni_ikonu(300), emoji("😂", 330)
             self.el, self.pati = emoji("👆", 170), pati_ikonu(260)
 
     def _emoji(self, e, boy):

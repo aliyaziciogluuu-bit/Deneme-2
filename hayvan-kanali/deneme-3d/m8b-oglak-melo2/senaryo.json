@@ -32,7 +32,7 @@
      "yazi": "Biri kaybedeceğini anlayınca iki ayağının üstüne kalkıp hile yaptı."
     },
     {
-     "yazi": "Öbürü de boş durmadı, kafasıyla bir tos daha vurdu."
+     "yazi": "Öbürü de boş durmadı, kafasıyla hemen karşılık verdi."
     },
     {
      "yazi": "Sonra ikisi birden durup birbirine baktı, sanki mola mı versek der gibi.",
@@ -92,17 +92,17 @@
     "tur": "yukleniyor",
     "xy": [
      [
-      0.22,
-      0.3
+      0.24,
+      0.4
      ],
      [
-      0.62,
-      0.3
+      0.64,
+      0.4
      ]
     ],
     "ofs": 1.0,
     "sure": 3.0,
-    "boy": 120
+    "boy": 180
    },
    {
     "cumle": 5,
@@ -114,7 +114,7 @@
     ],
     "ofs": 0.3,
     "sure": 1.8,
-    "boy": 170
+    "boy": 210
    }
   ],
   "son": {
