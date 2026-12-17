@@ -167,3 +167,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 | 17.12.2026 01:24 | m1b-kurt-yasli-kadin | kadın sesli karşılaştırma sürümü, 10 cümle seslendirme (kanal sahibi onayı) | ≈0,10 $ |
 
 - 17.12.2026 09:22 – 20-kurt yeni görüntü araması: vidIQ find_broll 18 çağrı = **18 kredi** (onay 80 kredi). Pexels'te yeni gri kurt klibi çıkmadı (hepsi zaten elde; yeniler beyaz kurt/husky). Arama durduruldu. Kalan bakiye ~1.550.
+- 17.12.2026 11:42 20-kurt: seslendirme 3 cümle ≈0,03 $ (3 $ onayı içinde)
