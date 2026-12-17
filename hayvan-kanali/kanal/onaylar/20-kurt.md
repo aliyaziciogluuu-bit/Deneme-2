@@ -22,3 +22,5 @@
 
 ## 17.12.2026 02:24 – 20-kurt seslendirme kontrolü
 - KONTROL ET 7 cümle large-v3 ile ikinci kez dinlendi. 057, 126, 049: yalnız ses tanıma yazım farkı (temiz). 020, 050, 052, 160 yeniden okutuldu (≈0,04 $, 3 $ seslendirme onayı içinde): 050 ve 052 fark 0. 020 "alacasından" → "alacısından", 160 "ağarırken" → "ağrırken" duyuluyor (nadir kelime / ünlü kısalması); dinleme listesine.
+
+- 17.12.2026 03:43: 20-kurt son kontrol 1. tur: 15 cümle KALDI, açıklama 7276 karakter. 154 senaryo yazım hatası düzeltildi (yüreyebiliyor → yürüyebiliyor; ses doğruydu). Yeniden seslendirme: 005 008 021 051 053 117 122 134 172 180 (≈0,10 $, 3 $ onayı içinde). 037/010/110/160 ses tanıma yazım farkı.

@@ -36,10 +36,11 @@
  },
  "005": {
   "yazi": "Bu soruyu dört izden süreceğiz: saat, insan, burun ve mesafe.",
-  "duyulan": "Bu soruyu dört tane izden süreceğiz. Saat, insan, burun ve mesafe.",
-  "hata": 1,
-  "sure": 6.37,
-  "uygun": true
+  "duyulan": "Bu soruyu dört izden süreceğiz. Saat, insan, burun ve mesafe.",
+  "hata": 0,
+  "sure": 5.71,
+  "uygun": true,
+  "tek_basina": true
  },
  "006": {
   "yazi": "İlk ipucu saatte: Amerika'daki bir milli parkta kurtlar en çok şafakta ve alacakaranlıkta etkin.",
@@ -57,10 +58,11 @@
  },
  "008": {
   "yazi": "Türkiye'de bunu ilk yapan ekip olarak anılıyorlar.",
-  "duyulan": "Türkiye'de bunu ilk yapan ekip olarak anılıyor.",
-  "hata": 1,
-  "sure": 2.22,
-  "uygun": true
+  "duyulan": "Türkiye'de bunu ilk yapan ekip olarak anılıyorlar.",
+  "hata": 0,
+  "sure": 2.86,
+  "uygun": true,
+  "tek_basina": true
  },
  "009": {
   "yazi": "Onlar kurtların hayatında ne buldu?",
@@ -152,10 +154,11 @@
  },
  "021": {
   "yazi": "İtalya'nın güneyinde kameralar bin dört yüz iki gece bekledi; kurtlar ve yabani av hayvanları ağırlıkla geceleri etkindi.",
-  "duyulan": "İtalya'nın güneyinde kameralar 1402 gece bekledi. Kurtlar ve yabani av hayvanları ağırlıkla gecelere etkindi.",
-  "hata": 1,
-  "sure": 6.74,
-  "uygun": true
+  "duyulan": "İtalya'nın güneyinde kameralar 1.402 gece bekledi. Kurtlar ve yabani av hayvanları ağırlıkla geceleri etkindi.",
+  "hata": 0,
+  "sure": 7.58,
+  "uygun": true,
+  "tek_basina": true
  },
  "022": {
   "yazi": "İkinci iz: insan. Kurt bizden neden kaçıyor?",
@@ -366,10 +369,11 @@
  },
  "051": {
   "yazi": "Uluma saatleri de belli: kurtlar akşam ve sabaha karşı daha sık uluyor.",
-  "duyulan": "Uluma saatleri de belli. Kurtlar akşam ve sabaha karşı daha sık oluyor.",
-  "hata": 1,
-  "sure": 4.4,
-  "uygun": true
+  "duyulan": "Uluma saatleri de belli, kurtlar akşam ve sabaha karşı daha sık uluyor.",
+  "hata": 0,
+  "sure": 4.58,
+  "uygun": true,
+  "tek_basina": true
  },
  "052": {
   "yazi": "Kurtların neden uluduğunun hepsi bilinmiyor; tehlikeyi haber vermek ve ayrı düşen aile üyesini bulmak nedenler arasında.",
@@ -381,10 +385,11 @@
  },
  "053": {
   "yazi": "Kurtların takvimi kâğıda gerek duymuyor: şubatta düğün, nisanda doğum.",
-  "duyulan": "Kurtların takvimi kağıda gerek duymuyor. Şubatta düğün, nisanda doğu.",
-  "hata": 1,
-  "sure": 4.22,
-  "uygun": true
+  "duyulan": "Kurtların takvimi kağıda gerek duymuyor. Şubatta düğün, nisanda doğum.",
+  "hata": 0,
+  "sure": 4.48,
+  "uygun": true,
+  "tek_basina": true
  },
  "054": {
   "yazi": "Gebelik altmış üç gün sürüyor.",
@@ -832,10 +837,11 @@
  },
  "117": {
   "yazi": "Aynı aylarda sürüler topraklarında daha geniş dolaşıyor.",
-  "duyulan": "Aynı aylarda sürüler topraklarında daha geliş dolaşıyor.",
-  "hata": 1,
-  "sure": 3.18,
-  "uygun": true
+  "duyulan": "aynı aylarda sürüler topraklarında daha geniş dolaşıyor.",
+  "hata": 0,
+  "sure": 3.5,
+  "uygun": true,
+  "tek_basina": true
  },
  "118": {
   "yazi": "Boran bir buçuk yaşına geldi.",
@@ -867,10 +873,11 @@
  },
  "122": {
   "yazi": "Nallıhan'da yeniden doğaya salınan Anadolu yaban koyununu kurtlar pek tercih etmedi.",
-  "duyulan": "Nallıhan'da yeniden doğaya salınan Anadolu yaban koynunu kurtlar pek tercih etmedi.",
-  "hata": 1,
-  "sure": 4.66,
-  "uygun": true
+  "duyulan": "Nallıhan'da yeniden doğaya salınan Anadolu yaban koyununu kurtlar pek tercih etmedi.",
+  "hata": 0,
+  "sure": 5.06,
+  "uygun": true,
+  "tek_basina": true
  },
  "123": {
   "yazi": "Orada kurtların kış sofrasında çiftlik hayvanının payı düşük kaldı.",
@@ -1093,7 +1100,7 @@
   "uygun": true
  },
  "154": {
-  "yazi": "Kurtlar bir günde kırk sekiz kilometreye kadar yüreyebiliyor.",
+  "yazi": "Kurtlar bir günde kırk sekiz kilometreye kadar yürüyebiliyor.",
   "duyulan": "Kurtlar bir günde 48 kilometreye kadar yürüyebiliyor.",
   "hata": 1,
   "sure": 3.08,
