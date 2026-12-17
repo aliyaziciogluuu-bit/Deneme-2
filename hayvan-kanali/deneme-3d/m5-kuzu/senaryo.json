@@ -1,0 +1,89 @@
+{
+ "dikey": true,
+ "baslik": "Kuzu Tarlanın Öbür Ucundan Koşarak Geldi… Sebebi Çok Duygusal 🥺🐑 #shorts",
+ "aciklama": "Bu kuzu neden var gücüyle koştu?\nGörüntüler gerçektir; yapay zekâ görüntüsü yoktur. Anlatım görüntüdeki anı yorumlar; bu kuzunun biberonla büyütülüp büyütülmediği bilinmiyor. Biberonla büyüyen kuzular çoğu zaman onları besleyen insanı tanır.\n\nGörüntüler (Pexels lisansı): joodz, Shuttercraftsman, Tatianaa Co, Karography\nMüzik: \"Emotional Piano and Violin\" – ViraMiller (Freesound), CC BY 4.0\n\n#shorts #kuzu #koyun #çiftlik #hayvanlar #avludakikomşular",
+ "etiketler": [
+  "kuzu",
+  "koyun",
+  "biberonla kuzu",
+  "çiftlik hayvanları",
+  "hayvan hikayesi",
+  "duygusal hayvan",
+  "shorts"
+ ],
+ "beyan": "Görüntüler gerçek (Pexels; joodz, Shuttercraftsman, Tatianaa Co, Karography); yapay zekâ görüntüsü yok; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "melo_piyano_keman",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Sence kuzu neden bu kadar hızlı koştu? 🐑❤️",
+ "sahneler": [
+  {
+   "ad": "Kuzu Tarlanın Öbür Ucundan Koşarak Geldi… Sebebi Çok Duygusal 🥺🐑 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Bu kuzu, tarlanın öbür ucundan birini görünce var gücüyle koşmaya başladı."
+    },
+    {
+     "yazi": "Annesini arkada bıraktı ve dümdüz kameraya doğru geldi."
+    },
+    {
+     "yazi": "Ama asıl sürpriz neden koştuğuydu."
+    },
+    {
+     "yazi": "Ama önce, hayvanları sevmeyenler geçebilir.",
+     "sfx": [
+      {
+       "ad": "freesound/ding_cta.mp3",
+       "t": 0.05,
+       "db": -6,
+       "sure": 1.2
+      }
+     ]
+    },
+    {
+     "yazi": "Hayvan dostları beğenip yorumlara bir kalp bıraksın.",
+     "sfx": [
+      {
+       "ad": "pop.wav",
+       "t": 0.05,
+       "db": -12
+      }
+     ]
+    },
+    {
+     "yazi": "Bazı kuzular annesinden yeterince süt alamaz ve biberonla büyütülür."
+    },
+    {
+     "yazi": "Biberonla büyüyen kuzular, onları besleyen insanı tanır ve ona koşar."
+    },
+    {
+     "yazi": "Belki bu kuzu da süt vaktinin geldiğini anlamıştı."
+    },
+    {
+     "yazi": "Bu hikâye kalbinize dokunduysa bir beğeni bırakın."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "ok": {
+   "uc": [
+    0.33,
+    0.55
+   ],
+   "kuyruk": [
+    0.8,
+    0.3
+   ],
+   "sure": 2.5
+  },
+  "cta": [
+   3,
+   4
+  ]
+ }
+}

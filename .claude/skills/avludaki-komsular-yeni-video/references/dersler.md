@@ -559,3 +559,4 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - 17.12.2026 13:09 son_kontrol testi: ses tanıma "428 km2" (üst simge yerine 2) yazınca sade() eşleştiremiyordu → seslendir_bulut.sade 'km2' de kilometrekare sayılıyor (20-kurt C34; large-v3 'yaşam alanı' doğru duydu).
 
 - 17.12.2026 17:11 Melo Shorts (m3): efekt_ekle varsayılan düzeyi (-14 dB, pop +2) ilk kelimeyi örtebiliyor ("sokak"→"sokal", son kontrol KALDI). Melo Shorts'ta efekt_ekle'yi --seviye -18 ile çalıştır.
+- 17.12.2026 17:50 Melo gerçek görüntü Shorts (m4, m5): hat son kontrolü kareleri görmez. Her kurulumdan sonra 1 sn'de bir kare sayfası çıkar ve oku: hırlayan/ağzı açık hayvan (duygusal anlatımı bozar) ve kameraya çok yaklaşmış bulanık yakın plan iki videoda yakalandı. Açılış okunun ucu ilk karedeki asıl hayvanın üstünde mi, bak.
