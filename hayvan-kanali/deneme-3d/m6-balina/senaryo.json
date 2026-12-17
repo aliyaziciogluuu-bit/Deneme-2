@@ -70,17 +70,6 @@
  "melo": {
   "altyazi": true,
   "imza": "@AvludakiKomsular",
-  "ok": {
-   "uc": [
-    0.8,
-    0.42
-   ],
-   "kuyruk": [
-    0.42,
-    0.14
-   ],
-   "sure": 2.5
-  },
   "cta": [
    3,
    4
