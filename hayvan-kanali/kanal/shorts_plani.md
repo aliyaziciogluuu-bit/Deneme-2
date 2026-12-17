@@ -227,3 +227,7 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 
 ### 17.12.2026 21:11 — m6 balina kabul edildi
 - Kanal sahibi: "video idare eder". m6 balina (42 sn, gerçek görüntü, değiştirilmiş içerik Hayır) 22 Ara 15:00 Melo sırasında; kanal sahibi paylaşır. Sabit yorum: "Sence balina kurtarıldığını anlamış mıdır? 🐋❤️"
+
+### 17.12.2026 21:13 — Viral görüntü araması devam
+- NOAA "Dolphin Calf Disentangled and Released in Florida" (2019, 53 sn): yavru yunusun ağzında ve kuyruğunda misina çok net, güçlü. AMA görüntü "Courtesy of Chicago Zoological Society's Sarasota Dolphin Research Program" → kamu malı değil; kullanmak için o programdan yazılı izin gerekir. Karelerde insan yüzleri ve İngilizce yazı da var.
+- Commons adayları (lisans henüz okunamadı, 429 bekleniyor): "Record Breaking Number of Cold Stunned Sea Turtles at Texas State Aquarium", "Comber, a green sea turtle, before returning to the wild", "Coral, an endangered olive ridley, gets her close up".
