@@ -1,0 +1,89 @@
+{
+ "dikey": true,
+ "baslik": "Anne Kedi Yavrularını Kapıya Bıraktı… Sonra Bakın Ne Oldu 🥺🐱 #shorts",
+ "aciklama": "Anne kedi yavrularını neden bir yabancının kapısına taşıdı?\nBu video temsilî bir hikâyedir; görüntülerin çoğu gerçek kedilere aittir, kapı önündeki iki sahne yapay zekâ ile canlandırılmıştır. Anne kediler yavrularını güvende hissettikleri yere taşıyabilir.\n\nGörüntüler (Pexels lisansı): Divyesh Chudasama, Gizem Gökce, ROMAN ODINTSOV, Abdullah Öğük\nMüzik: \"Emotional Piano and Violin\" – ViraMiller (Freesound), CC BY 4.0\n\n#shorts #kedi #yavrukedi #hayvanlar #avludakikomşular",
+ "etiketler": [
+  "kedi",
+  "anne kedi",
+  "yavru kedi",
+  "sokak kedisi",
+  "hayvan hikayesi",
+  "duygusal hayvan",
+  "shorts"
+ ],
+ "beyan": "Görüntülerin çoğu gerçek kedilerin Pexels videolarıdır; anne kedinin yavruyu kapıya taşıdığı ve kapının açıldığı iki çekim yapay zekâ ile üretilmiştir; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "melo_piyano_keman",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Sen olsan kapıyı açar mıydın? 🐱❤️",
+ "sahneler": [
+  {
+   "ad": "Anne Kedi Yavrularını Kapıya Bıraktı… Sonra Bakın Ne Oldu 🥺🐱 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Soğuk bir gece, anne kedi yavrularını tek tek bir evin kapısına taşıdı."
+    },
+    {
+     "yazi": "Yuvaları buz gibiydi, yavrular daha gözlerini açmamıştı."
+    },
+    {
+     "yazi": "Ama asıl sürpriz sabah yaşandı."
+    },
+    {
+     "yazi": "Ama önce, hayvanları sevmeyenler geçebilir.",
+     "sfx": [
+      {
+       "ad": "freesound/ding_cta.mp3",
+       "t": 0.05,
+       "db": -6,
+       "sure": 1.2
+      }
+     ]
+    },
+    {
+     "yazi": "Hayvan dostları beğenip yorumlara bir kalp bıraksın.",
+     "sfx": [
+      {
+       "ad": "pop.wav",
+       "t": 0.05,
+       "db": -12
+      }
+     ]
+    },
+    {
+     "yazi": "Kapı açıldı ve evin sahibi onları içeri aldı."
+    },
+    {
+     "yazi": "Önüne bir kap mama koydu; anne kedi günler sonra ilk kez doydu."
+    },
+    {
+     "yazi": "Şimdi yavrularıyla sıcak bir battaniyenin üstünde uyuyor."
+    },
+    {
+     "yazi": "Bu hikâye kalbinize dokunduysa bir beğeni bırakın."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "ok": {
+   "uc": [
+    0.5,
+    0.43
+   ],
+   "kuyruk": [
+    0.86,
+    0.24
+   ],
+   "sure": 2.5
+  },
+  "cta": [
+   3,
+   4
+  ]
+ }
+}

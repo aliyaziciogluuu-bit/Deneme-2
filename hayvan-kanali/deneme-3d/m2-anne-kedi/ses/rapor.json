@@ -1,0 +1,67 @@
+{
+ "000": {
+  "yazi": "Soğuk bir gece, anne kedi yavrularını tek tek bir evin kapısına taşıdı.",
+  "duyulan": "Soğuk bir gece, anne kedi yavrularını tek tek bir evin kapısına taşıdı.",
+  "hata": 0,
+  "sure": 4.9,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Yuvaları buz gibiydi, yavrular daha gözlerini açmamıştı.",
+  "duyulan": "Yuvaları buz gibiydi. Yavrular daha gözlerini açmamıştı.",
+  "hata": 0,
+  "sure": 3.96,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "002": {
+  "yazi": "Ama asıl sürpriz sabah yaşandı.",
+  "duyulan": "Ama asıl sürpriz sabah yaşandı.",
+  "hata": 0,
+  "sure": 1.96,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Ama önce, hayvanları sevmeyenler geçebilir.",
+  "duyulan": "Ama önce hayvanları sevmeyenler geçebilir.",
+  "hata": 0,
+  "sure": 2.84,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Hayvan dostları beğenip yorumlara bir kalp bıraksın.",
+  "duyulan": "Hayvan dostları beğenip yorumlara bir kalp bıraksın.",
+  "hata": 0,
+  "sure": 2.88,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Kapı açıldı ve evin sahibi onları içeri aldı.",
+  "duyulan": "Kapı açıldı ve evin sahibi onları içeri aldı.",
+  "hata": 0,
+  "sure": 3.06,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Önüne bir kap mama koydu; anne kedi günler sonra ilk kez doydu.",
+  "duyulan": "Önüne bir kap mama koydu. Anne kedi günler sonra ilk kez doydu.",
+  "hata": 0,
+  "sure": 4.68,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Şimdi yavrularıyla sıcak bir battaniyenin üstünde uyuyor.",
+  "duyulan": "Şimdi yavrularıyla sıcak bir battaniyenin üstünde uyuyor.",
+  "hata": 0,
+  "sure": 3.54,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "008": {
+  "yazi": "Bu hikâye kalbinize dokunduysa bir beğeni bırakın.",
+  "duyulan": "Bu hikaye kalbinize dokunduysa bir beğeni bırakın.",
+  "hata": 0,
+  "sure": 2.44,
+  "uygun": true
+ }
+}

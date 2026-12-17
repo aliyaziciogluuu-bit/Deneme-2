@@ -168,3 +168,5 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 
 - 17.12.2026 09:22 – 20-kurt yeni görüntü araması: vidIQ find_broll 18 çağrı = **18 kredi** (onay 80 kredi). Pexels'te yeni gri kurt klibi çıkmadı (hepsi zaten elde; yeniler beyaz kurt/husky). Arama durduruldu. Kalan bakiye ~1.550.
 - 17.12.2026 11:42 20-kurt: seslendirme 3 cümle ≈0,03 $ (3 $ onayı içinde)
+| 17.12.2026 16:40 | m2-anne-kedi | vidIQ find_broll 8 arama (kedi görüntüleri) + Kling 2.5 metinden video 2×5 sn (taşıma, kapı) | 8 kredi + ≈0,70 $ |
+| 17.12.2026 16:57 | m2-anne-kedi | seslendirme 11 cümle + 3 yeniden okuma (Sulafat) | ≈0,14 $ |
