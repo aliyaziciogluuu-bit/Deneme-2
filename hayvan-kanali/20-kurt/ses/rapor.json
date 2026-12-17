@@ -1046,5 +1046,286 @@
   "hata": 0,
   "sure": 2.34,
   "uygun": true
+ },
+ "006": {
+  "yazi": "İlk ipucu saatte: Amerika'daki Yellowstone Ulusal Parkı'nda kurtlar en çok şafakta ve alacakaranlıkta etkin.",
+  "duyulan": "İlk ipucu saatte. Amerika'daki Yellowstone Ulusal Parkı'nda kurtlar en çok şafakta ve alacakaranlıkta etkin.",
+  "hata": 0,
+  "sure": 7.46,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "007": {
+  "yazi": "Sarıkamış'ta araştırmacılar iki bin on birden beri kurtlara uydu vericisi takıyor.",
+  "duyulan": "Sarıkamış'ta araştırmacılar 2011'den beri kurtlara uydu vericisi takıyor.",
+  "hata": 0,
+  "sure": 4.55,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "008": {
+  "yazi": "Peki o kurtlar kar altında ne yapıyor?",
+  "duyulan": "Peki o kurtlar kar altında ne yapıyor?",
+  "hata": 0,
+  "sure": 2.64,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "017": {
+  "yazi": "Araştırmacılar vericili kurtların izlerini karda ölçtü.",
+  "duyulan": "Araştırmacılar vericili kurtların izlerini karda ölçtü.",
+  "hata": 0,
+  "sure": 3.2,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "019": {
+  "yazi": "Boran'ın vardiyası şafaktan önce ve akşam alacasından sonra yoğunlaşıyor; karanlıkta da çok iyi görüyor.",
+  "duyulan": "Boran'ın vardiyası şafaktan önce ve akşam alacısından sonra yoğunlaşıyor. Karanlıkta da çok iyi görüyor.",
+  "hata": 1,
+  "sure": 6.19,
+  "uygun": true,
+  "tek_basina": true,
+  "duyulan_buyuk": "Bora'nın vardiyası şafaktan önce ve akşam alacasından sonra yoğunlaşıyor. Karanlıkta da çok iyi görüyor.",
+  "hata_buyuk": 0,
+  "not": "17.12.2026 large-v3 ikinci dinleme (son_kontrol kuralı)"
+ },
+ "020": {
+  "yazi": "Boran'ın gecesi sıradan değil: İtalya'nın güneyinde kameralar, kurtların ve av hayvanlarının ağırlıkla geceleri etkin olduğunu gösterdi.",
+  "duyulan": "Boran'ın gecesi sıradan değil. İtalya'nın güneyinde kameralar kurtların ve av hayvanlarının ağırlıkla geceleri etkin olduğunu gösterdi.",
+  "hata": 0,
+  "sure": 8.13,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "023": {
+  "yazi": "Boran burnunu rüzgâra çeviriyor; havadaki kokuları okuyor.",
+  "duyulan": "Boran burnunu rüzgara çeviriyor, havadaki kokuları okuyor.",
+  "hata": 0,
+  "sure": 3.58,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "025": {
+  "yazi": "Orman yollarında durum ne?",
+  "duyulan": "Orman yollarında durum ne?",
+  "hata": 0,
+  "sure": 1.52,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "026": {
+  "yazi": "Kayıtların çoğu bin yüz metrenin üstündeydi; kurtlar dik, kuzeye bakan ve insandan uzak yamaçları seçiyordu.",
+  "duyulan": "Kayıtların çoğu 1100 metrenin üstündeydi. Kurtlar dik, kuzeye bakan ve insandan uzak yamaçları seçiyordu.",
+  "hata": 0,
+  "sure": 7.44,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "027": {
+  "yazi": "Samsun'da bir üniversite yerleşkesine fotokapan kuruldu; kurt çok seyrek göründü, Boran gibi bir kurdu fotokapan bile zor yakalıyor.",
+  "duyulan": "Samsun'da bir üniversite yerleşkesine fotokapan kuruldu. Kurt çok seyrek göründü. Boran gibi bir kurdu, fotokapan bile zor yakalıyor.",
+  "hata": 0,
+  "sure": 8.24,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "036": {
+  "yazi": "Yellowstone'da ulumalar ormanda on bir, açık alanda on altı kilometre öteden duyulabiliyor.",
+  "duyulan": "Yellowstone'da ulu malar ormanda 11, açık alanda 16 kilometre öteden duyulabiliyor.",
+  "hata": 0,
+  "sure": 6.07,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "038": {
+  "yazi": "Orada bir ailenin yaşam alanı ortalama dört yüz yirmi sekiz kilometrekare.",
+  "duyulan": "Orada bir ailenin yaşam alanı ortalama 428 km².",
+  "hata": 0,
+  "sure": 4.48,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "042": {
+  "yazi": "Yellowstone'da kaydedilen en büyük sürü otuz yedi kurttu; Boran'ın ailesi üç kurt.",
+  "duyulan": "Yellowstone'da kaydedilen en büyük sürü 37 kurttu. Bora'nın ailesi 3 kurt.",
+  "hata": 0,
+  "sure": 5.77,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "046": {
+  "yazi": "Yellowstone'da kurtlar tam bu sırada çiftleşiyor ve çoğunlukla tek eşli yaşıyorlar.",
+  "duyulan": "Yellowstone'da kurtlar tam bu sırada çiftleşiyor ve çoğunlukla tek eşli yaşıyorlar.",
+  "hata": 0,
+  "sure": 5.04,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "051": {
+  "yazi": "Yellowstone'da on bir binden fazla uluma kaydedildi; şubatta ulumalar mayısa göre dört kat daha sıktı.",
+  "duyulan": "Yellowstone'da 11.000'den fazla uluma kaydedildi. Şubatta ulumalar Mayıs'a göre 4 kat daha sıktı.",
+  "hata": 0,
+  "sure": 6.82,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "064": {
+  "yazi": "Yellowstone'da kuzgunlar ve saksağanlar kurdun artıklarına neredeyse hemen geliyor, çakallar biraz sonra yaklaşıyor.",
+  "duyulan": "Yellowstone'da kuzgunlar ve saksağınlar kurdun artıklarına neredeyse hemen geliyor, çakallar biraz sonra yaklaşıyor.",
+  "hata": 1,
+  "sure": 6.74,
+  "uygun": true,
+  "tek_basina": true,
+  "duyulan_buyuk": "Yellowstone'da kuzgunlar ve saksanlar kurdun artıklarına neredeyse hemen geliyor, çakallar biraz sonra yaklaşıyor.",
+  "hata_buyuk": 0,
+  "not": "17.12.2026 large-v3 ikinci dinleme"
+ },
+ "067": {
+  "yazi": "Orada yuvalar büyük bir kökün, kayanın ya da yamacın altına kazılıyor; girişi bir tünel, içi geniş bir oda.",
+  "duyulan": "Orada yuvalar büyük bir kökün, kayanın ya da yamacın altına kazılıyor. Girişi bir tünel, içi geniş bir oda.",
+  "hata": 0,
+  "sure": 7.68,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "069": {
+  "yazi": "Nisan ortası; Yellowstone'da yavrular çoğunlukla bu sıralarda doğuyor.",
+  "duyulan": "Nisan ortası, Yellowstone'da yavrular çoğunlukla bu sıralarda doğuyor.",
+  "hata": 0,
+  "sure": 5.2,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "082": {
+  "yazi": "Yellowstone'da sürü büyüdükçe yavruların hayatta kalma oranı artıyor; küçük sürülerde yardımcıların payı daha da büyük.",
+  "duyulan": "Yellowstone'da sürü büyüdükçe yavruların hayatta kalma oranı artıyor. Küçük sürülerde yardımcıların payı daha da büyük.",
+  "hata": 0,
+  "sure": 7.14,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "085": {
+  "yazi": "Yellowstone'da bir yuvada en fazla on bir yavru kaydedilmiş; Asya'nın dört yavrusu yanında küçük kalıyor.",
+  "duyulan": "Yellowstone'da bir yuvada en fazla on bir yavru kaydedilmiş. Asya'nın dört yavrusu yanında küçük kalıyor.",
+  "hata": 0,
+  "sure": 6.96,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "088": {
+  "yazi": "Yellowstone'da yuvadan çıkan yavrular ortalama dört; yıl sonuna doğru bunlardan ortalama üçü hayatta kalıyor.",
+  "duyulan": "Yellowstone'da yuvadan çıkan yavrular ortalama 4, yıl sonuna doğru bunlardan ortalama 3'ü hayatta kalıyor.",
+  "hata": 0,
+  "sure": 6.53,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "090": {
+  "yazi": "Yavru kayıplarının bir nedeni hastalık: orada köpeklerde de görülen bir virüsün salgınları, yavru ölümlerini belirgin biçimde artırmış.",
+  "duyulan": "Yavru kayıplarının bir nedeni hastalık. Orada köpeklerde de görülen bir virüsün salgınları yavru ölümlerini belirgin biçimde artırmış.",
+  "hata": 0,
+  "sure": 7.8,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "098": {
+  "yazi": "Yellowstone'da bir kurt ortalama saatte sekiz kilometre hızla yürüyor, kısa mesafede saatte elli kilometreyi aşabiliyor.",
+  "duyulan": "Yellowstone'da bir kurt ortalama saatte 8 kilometre hızla yürüyor. Kısa mesafede saatte 50 kilometreyi aşabiliyor.",
+  "hata": 0,
+  "sure": 7.3,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "106": {
+  "yazi": "Hepsi gri değil; Yellowstone'da kurtların yaklaşık yarısı siyah, yarısı gri.",
+  "duyulan": "Hepsi gri değil, Yellowstone'da kurtların yaklaşık yarısı siyah, yarısı gri.",
+  "hata": 0,
+  "sure": 5.07,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "108": {
+  "yazi": "Orada gri dişilerin yavruları, siyah dişilerinkinden yüzde yirmi beş daha çok hayatta kalmış; nedeni henüz belli değil.",
+  "duyulan": "Orada gri dişilerin yavruları, siyah dişilerinkinden %25 daha çok hayatta kalmış, nedeni henüz belli değil.",
+  "hata": 0,
+  "sure": 6.94,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "110": {
+  "yazi": "Yellowstone'da sürüler ortalama on kurda yakın, ama geyik avı için en verimli sürü yalnızca dört kurt.",
+  "duyulan": "Yellowstone'da sürüler ortalama 10 kurda yakın ama giyik avı için en verimli sürü yalnızca 4 kurt.",
+  "hata": 1,
+  "sure": 6.8,
+  "uygun": true,
+  "tek_basina": true,
+  "duyulan_buyuk": "Yellowstone'da sürüler ortalama 10 kurda yakın ama geyik avı için en verimli sürü yalnızca 4 kurt.",
+  "hata_buyuk": 0,
+  "not": "17.12.2026 large-v3 ikinci dinleme"
+ },
+ "115": {
+  "yazi": "Sonbaharda gerginlik başlıyor: Yellowstone'da ekimden şubata kadar ulumalara yabancı sürüler daha çok karşılık veriyor.",
+  "duyulan": "Sonbahar'da gerginlik başlıyor. Yellowstone'da ekimden Şubat'a kadar ulu malara yabancı sürüler daha çok karşılık veriyor.",
+  "hata": 0,
+  "sure": 6.97,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "126": {
+  "yazi": "Orman parçalandıkça ve av azaldıkça kurt insana daha yakın yaşamak zorunda kalabiliyor; Boran'ın ailesi şimdilik ormanda kalıyor.",
+  "duyulan": "Orman parçalandıkça ve av azaldıkça, kurt insana daha yakın yaşamak zorunda kalabiliyor. Bora'nın ailesi şimdilik ormanda kalıyor.",
+  "hata": 0,
+  "sure": 9.5,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "128": {
+  "yazi": "Boran bu sonbahar uzaktan bir köyün ışıklarını görüyor, ama bugün oraya inmiyor.",
+  "duyulan": "Boran bu sonbahar uzaktan bir köyün ışıklarını görüyor ama bugün oraya inmiyor.",
+  "hata": 0,
+  "sure": 5.31,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "132": {
+  "yazi": "Yellowstone'da kurtlar ortalama iki yaşında sürüden ayrılıyor; bu yaş bir ile dört arasında değişebiliyor.",
+  "duyulan": "Yellowstone'da kurtlar, ortalama iki yaşında sürüden ayrılıyor. Bu yaş bir ila dört arasında değişebiliyor.",
+  "hata": 0,
+  "sure": 6.39,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "146": {
+  "yazi": "Kurtların insandan uzak durduğu burada da görülüyor: Bolu ve Düzce'de en işlek karayolları geçse de kurtlar yola uzak ormanları seçiyor.",
+  "duyulan": "Kurtların insandan uzak durduğu burada da görülüyor. Bolu ve Düzce'de en işlek karayolları geçse de kurtlar yola uzak ormanları seçiyor.",
+  "hata": 0,
+  "sure": 8.76,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "149": {
+  "yazi": "Boran açık bir vadiye çıkıyor; Yellowstone'da açık alanda ulumalar on altı kilometreye kadar duyulmuş.",
+  "duyulan": "Boran açık bir vadiye çıkıyor. Yellowstone'da açık alanda ulumalar 16 kilometreye kadar duyulmuş.",
+  "hata": 0,
+  "sure": 6.28,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "158": {
+  "yazi": "Slovenya'dan İtalya'ya yürüyen tasmalı bir erkek kurt orada bir dişiyle yerleşti.",
+  "duyulan": "Slovenya'dan İtalya'ya yürüyen tasmalı bir erkek kurt orada bir dişiyle yerleşti.",
+  "hata": 0,
+  "sure": 4.5,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "162": {
+  "yazi": "Orada kurtlar ortalama dört beş yıl yaşıyor; kaydedilen en yaşlı kurt on iki buçuk yaşına kadar yaşadı.",
+  "duyulan": "Orada kurtlar ortalama 4-5 yıl yaşıyor. Kaydedilen en yaşlı kurt 12,5 yaşına kadar yaşadı.",
+  "hata": 0,
+  "sure": 6.52,
+  "uygun": true,
+  "tek_basina": true
  }
 }
