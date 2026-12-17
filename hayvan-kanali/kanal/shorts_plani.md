@@ -240,3 +240,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 17.12.2026 22:11 — m7 kaniş yayınlandı (kanal sahibi onayı geldi). 24 sa okuması: 18 Ara ~22:00.
 - 17.12.2026 22:14 — m8 oğlak hazır (41,5 sn, son kontrol 9/9). Öneri: 23 Ara 15:00 (Melo sırası 22 Ara'da bitiyor). Kanal sahibinin kararı bekleniyor.
 - 18.12.2026 01:53 — m8b oğlak Melo 2.0 kesimi hazır (27,8 sn, son kontrol 7/7, 0 fark): ortadaki CTA ve "Ama asıl" yok, ders cümlesi yok, yükleniyor + 😂 ikonları, sonda "Ve beğen butonunu gülen emojiye çevirdiler." (👍→😂). Eski m8 (41 sn) yüklenmeyecek. Başlık: "Bahçenin Patronu Kim Olacak? 😂🐐 #shorts". Tarih kararı kanal sahibinde (öneri 23 Ara 15:00).
+- 18.12.2026 02:04 — m8b oğlak Melo 2.0 son sürüm (24,9 sn, 0 fark): karartma yok, küçük beyaz altyazı + sarı vurgu, geniş kadraj, sert kesme, ilk kare şaha kalkma. Ek bulgu: Melo yayın saati 18:00 İstanbul (15:00Z) → yeni Melo tarzı videolar 18:00 önerilir.
