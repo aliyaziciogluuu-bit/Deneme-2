@@ -175,3 +175,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 | 17.12.2026 17:28 | m4-genc-kurt | seslendirme 9 cümle (Sulafat) | ≈0,09 $ |
 | 17.12.2026 17:35 | m5-kuzu | vidIQ find_broll 5 arama (kuzu görüntüleri) | 5 kredi |
 | 17.12.2026 17:50 | m5-kuzu | seslendirme 9 cümle (Sulafat) | ≈0,09 $ |
+- m6 balina (17.12.2026 20:38): 3 kredi (Pexels arama) + ≈0,09 $ ses; NOAA görüntüsü ücretsiz (kamu malı).
