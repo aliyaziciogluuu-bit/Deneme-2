@@ -626,6 +626,10 @@ class Sahne:
             _c = [self.cumleler[i] for i in self.melo["cta"] if i < len(self.cumleler)]
             if _c:
                 self.melo_cta = _melo.Cta(_c[0]["bas"], _c[-1]["bit"], YAZI_KALIN, G, Y)
+        self.melo_ikon = None
+        if self.melo and (self.melo.get("ikonlar") or self.melo.get("son")):  # 18 Ara: Melo 2.0 şaka ikonları + sonda beğeni şakası
+            import melo as _melo
+            self.melo_ikon = _melo.Ikonlar(self.melo.get("ikonlar"), self.melo.get("son"), self.cumleler, G, Y)
         self.f_alt =ImageFont.truetype(YAZI_KALIN if DIKEY else YAZI, 66 if DIKEY else 50)
         self.f_kelime = ImageFont.truetype(YAZI_KALIN, 132 if self.senaryo.get("altyazi_stili") == "zack" else 112)
         self.ust = None
@@ -799,6 +803,8 @@ class Sahne:
                 _melo.ok_ciz(kare, ok["uc"], ok["kuyruk"], t, G, Y)
             if self.melo_cta is not None:
                 self.melo_cta.ciz(kare, t)
+            if self.melo_ikon is not None:
+                self.melo_ikon.ciz(kare, t)
             if self.melo.get("imza"):
                 kat = self.katman(("imza", self.melo["imza"]), lambda: _melo.imza_katmani(self.melo["imza"], YAZI_KALIN))
                 kare.paste(kat, ((G - kat.width) // 2, int(Y * (self.senaryo.get("altyazi_y", 0.64) + 0.075))), kat)
