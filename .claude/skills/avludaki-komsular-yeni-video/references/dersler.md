@@ -557,3 +557,5 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - efekt_ekle yalnız "sfx" değiştiyse yeniden kurgu gerekmez; video_efektsiz.mp4 dokunulup (touch) yeniden çalıştırılabilir.
 
 - 17.12.2026 13:09 son_kontrol testi: ses tanıma "428 km2" (üst simge yerine 2) yazınca sade() eşleştiremiyordu → seslendir_bulut.sade 'km2' de kilometrekare sayılıyor (20-kurt C34; large-v3 'yaşam alanı' doğru duydu).
+
+- 17.12.2026 17:11 Melo Shorts (m3): efekt_ekle varsayılan düzeyi (-14 dB, pop +2) ilk kelimeyi örtebiliyor ("sokak"→"sokal", son kontrol KALDI). Melo Shorts'ta efekt_ekle'yi --seviye -18 ile çalıştır.

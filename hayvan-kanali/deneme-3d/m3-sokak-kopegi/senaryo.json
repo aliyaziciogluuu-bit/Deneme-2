@@ -1,0 +1,88 @@
+{
+ "dikey": true,
+ "baslik": "Zayıf Sokak Köpeği Uzatılan Eli Görünce… Sonra Bakın Ne Oldu 🥺🐶 #shorts",
+ "aciklama": "Aç bir sokak köpeğine el uzatılınca ne oldu?\nGörüntüler gerçektir; yapay zekâ görüntüsü yoktur. Anlatım görüntüdeki anı yorumlar; köpeğin geçmişi bilinmiyor.\n\nGörüntüler: Hi Nana Shop (Pexels lisansı)\nMüzik: \"Emotional Piano and Violin\" – ViraMiller (Freesound), CC BY 4.0\n\n#shorts #köpek #sokakköpeği #hayvanlar #avludakikomşular",
+ "etiketler": [
+  "köpek",
+  "sokak köpeği",
+  "aç köpek",
+  "hayvan hikayesi",
+  "duygusal hayvan",
+  "shorts"
+ ],
+ "beyan": "Görüntüler gerçek (Pexels, Hi Nana Shop); yapay zekâ görüntüsü yok; anlatım görüntüdeki anı yorumluyor; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "melo_piyano_keman",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Sen de sokak hayvanlarını besliyor musun? 🐶❤️",
+ "sahneler": [
+  {
+   "ad": "Zayıf Sokak Köpeği Uzatılan Eli Görünce… Sonra Bakın Ne Oldu 🥺🐶 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Bu sokak köpeği o kadar zayıftı ki insanlara yaklaşmaya bile çekiniyordu."
+    },
+    {
+     "yazi": "Biri ona elini uzattı; köpek önce kokladı, sonra geri döndü."
+    },
+    {
+     "yazi": "Ama asıl sürpriz o mavi kovanın içindeydi."
+    },
+    {
+     "yazi": "Ama önce, hayvanları sevmeyenler geçebilir.",
+     "sfx": [
+      {
+       "ad": "freesound/ding_cta.mp3",
+       "t": 0.05,
+       "db": -6,
+       "sure": 1.2
+      }
+     ]
+    },
+    {
+     "yazi": "Hayvan dostları beğenip yorumlara bir kalp bıraksın.",
+     "sfx": [
+      {
+       "ad": "pop.wav",
+       "t": 0.05,
+       "db": -12
+      }
+     ]
+    },
+    {
+     "yazi": "Kovanın içinde onun için getirilmiş yemek vardı."
+    },
+    {
+     "yazi": "Köpek yemeğe öyle bir daldı ki başını neredeyse hiç kaldırmadı."
+    },
+    {
+     "yazi": "Belki bu, günler sonra doyduğu ilk öğündü."
+    },
+    {
+     "yazi": "Bu hikâye kalbinize dokunduysa bir beğeni bırakın."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "ok": {
+   "uc": [
+    0.42,
+    0.5
+   ],
+   "kuyruk": [
+    0.84,
+    0.27
+   ],
+   "sure": 2.5
+  },
+  "cta": [
+   3,
+   4
+  ]
+ }
+}
