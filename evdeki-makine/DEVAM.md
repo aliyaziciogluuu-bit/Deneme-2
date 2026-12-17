@@ -157,3 +157,4 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 - Güvenlik efsanesi kalıbı ("X seni korumaz mı?") rakipte patladı. Aday: "Sigorta seni korumaz mı? Asıl koruyan kaçak akım rölesi" — tamir tarifi yok, yalnız "neden"; önce em-guvenlik-denetci + HM testi, sonra kanal sahibine sorulacak.
 - "… içinde ne var?" kalıbı çalışmaya devam ediyor (aday: genleşme tankının içi).
 - İlk Shorts 800–2.000 izlenme, abone dönüşümü düşük → kapanış sorusunu seriye bağlama ("sıradaki cihaz hangisi?") denenebilir; tek değişken kuralıyla.
+- em5 sabit yorum yazıldı ve sabitlendi (17 Ara, kanal sahibi).
