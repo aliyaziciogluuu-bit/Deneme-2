@@ -961,10 +961,11 @@
  },
  "134": {
   "yazi": "İtalya'nın güneyindeki Salento Yarımadası'nda kurt, yüz yıldan uzun bir aradan sonra yeniden göründü.",
-  "duyulan": "İtalya'nın güneyindeki Salento yarımalısında kurt 100 yıldan uzun bir aradan sonra yeniden göründü.",
-  "hata": 1,
-  "sure": 5.68,
-  "uygun": true
+  "duyulan": "İtalya'nın güneyindeki Salento yarımadasında kurt yüzyıldan uzun bir aradan sonra yeniden göründü.",
+  "hata": 0,
+  "sure": 5.52,
+  "uygun": true,
+  "tek_basina": true
  },
  "135": {
   "yazi": "Orada da kurtlar geceyi seçiyor; bu, insanla karşılaşma ihtimalini azaltıyor.",
@@ -1231,10 +1232,11 @@
  },
  "172": {
   "yazi": "Amerika'da bir Meksika kurdu iki ayda gittiği yolla en az bin iki yüz kilometre kat etti.",
-  "duyulan": "Amerika'da bir Meksika kurduğu iki ayda gittiği yolla en az 1200 kilometre kat etti.",
-  "hata": 1,
+  "duyulan": "Amerika'da bir Meksika kurdu, iki ayda gittiği yolla en az 1200 kilometre kat etti.",
+  "hata": 0,
   "sure": 5.18,
-  "uygun": true
+  "uygun": true,
+  "tek_basina": true
  },
  "173": {
   "yazi": "Üstelik kuzeye gidip sonra doğduğu topraklara geri döndü.",
@@ -1289,8 +1291,9 @@
   "yazi": "Komşu kurt sürüleri arasında sürekli gen akışı var; bunun sürmesi için ormanların birbirine bağlı kalması önemli.",
   "duyulan": "Komşu kurt sürüleri arasında sürekli gen akışı var. Bunun sürmesi için ormanların birbirine bağlı kalması önemli.",
   "hata": 0,
-  "sure": 6.28,
-  "uygun": true
+  "sure": 6.79,
+  "uygun": true,
+  "tek_basina": true
  },
  "181": {
   "yazi": "Boran gecenin içinde ulumaya başlıyor.",
