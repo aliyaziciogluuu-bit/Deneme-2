@@ -51,10 +51,10 @@
   "tek_basina": true
  },
  "007": {
-  "yazi": "Birkaç saniye sonra yine yan yana, yeni bir oyuna hazırlardı.",
-  "duyulan": "birkaç saniye sonra yine yan yana, yeni bir oyuna hazırlardı.",
+  "yazi": "Birkaç saniye sonra ikisi yine yan yana duruyordu.",
+  "duyulan": "Birkaç saniye sonra ikisi yine yan yana duruyordu.",
   "hata": 0,
-  "sure": 3.62,
+  "sure": 3.52,
   "uygun": true,
   "tek_basina": true
  },
