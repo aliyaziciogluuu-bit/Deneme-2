@@ -177,3 +177,6 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 | 17.12.2026 17:50 | m5-kuzu | seslendirme 9 cümle (Sulafat) | ≈0,09 $ |
 - m6 balina (17.12.2026 20:38): 3 kredi (Pexels arama) + ≈0,09 $ ses; NOAA görüntüsü ücretsiz (kamu malı).
 - Komik Melo araması (17.12.2026 21:16): 4 kredi (Pexels 4 arama).
+
+- 17.12.2026 21:44 — m7-kanis-dans (komik Shorts): ses ≈0,10 $ + yeniden 2 cümle ≈0,02 $. Görüntü Pexels (ücretsiz), müzik CC BY (ücretsiz).
+- 17.12.2026 21:44 — m8-oglak (komik Shorts): ses ≈0,10 $ + yeniden 2 cümle ≈0,02 $. Görüntü Pexels (ücretsiz).
