@@ -560,3 +560,13 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 
 - 17.12.2026 17:11 Melo Shorts (m3): efekt_ekle varsayılan düzeyi (-14 dB, pop +2) ilk kelimeyi örtebiliyor ("sokak"→"sokal", son kontrol KALDI). Melo Shorts'ta efekt_ekle'yi --seviye -18 ile çalıştır.
 - 17.12.2026 17:50 Melo gerçek görüntü Shorts (m4, m5): hat son kontrolü kareleri görmez. Her kurulumdan sonra 1 sn'de bir kare sayfası çıkar ve oku: hırlayan/ağzı açık hayvan (duygusal anlatımı bozar) ve kameraya çok yaklaşmış bulanık yakın plan iki videoda yakalandı. Açılış okunun ucu ilk karedeki asıl hayvanın üstünde mi, bak.
+
+## 18.12.2026 02:12 — MELO 2.0 KALIBI (kanal sahibi onayladı: "bu kalıp güzel")
+Kaynak: kanal/veri/melo_biso_15shorts_2026-12-18.md (15 video sahne sahne + 52 kare). Örnek: deneme-3d/m8b-oglak-melo2.
+- senaryo.json: "melo": {"surum": 2, "altyazi": true, "imza", "ok" (0. sn), "ikonlar" (yukleniyor / emoji), "son": {"cumle": son, "tur": "begeni_gulen" | "pati"}}, "ara_cumle": 0.15, "giris_sn": 0.1, "bitis_sn": 1.4. "cta" KULLANILMAZ.
+- 20–26 sn (komik), 5–8 kısa cümle; bilgi/ders cümlesi YOK; "Ama asıl" köprüsü YOK; hayvana niyet/iç ses ("sanki … der gibi").
+- Son cümle tek esprili beğeni çağrısı: "Ve beğen butonunu gülen emojiye çevirdiler." / "Ekrana çift tıkladığınızdaysa bir pati çıkar." / "Ama hâlâ hiç beğeni almadı."
+- Görüntü: karartma yok (surum 2 otomatik), geniş kadraj (kz ≈1,15), her çekimde "kesme": true, ilk kare en çarpıcı an.
+- efekt_ekle.py --sert (kesmelerde geçiş sesi yok), yalnız ikon pop sesleri.
+- Yayın 18:00 İstanbul (Melo 15:00Z).
+- Seslendirmede "tos", "raunda", "avluya", "ayaklarının" yanlış duyuldu → daha sade kelime seç.
