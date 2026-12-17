@@ -172,3 +172,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 | 17.12.2026 16:57 | m2-anne-kedi | seslendirme 11 cümle + 3 yeniden okuma (Sulafat) | ≈0,14 $ |
 | 17.12.2026 17:03 | m3-sokak-kopegi | vidIQ find_broll 6 arama (sokak köpeği görüntüleri; kanal sahibi onayı en fazla 12) | 6 kredi |
 | 17.12.2026 17:11 | m3-sokak-kopegi | seslendirme 9 cümle (Sulafat) | ≈0,09 $ |
+| 17.12.2026 17:28 | m4-genc-kurt | seslendirme 9 cümle (Sulafat) | ≈0,09 $ |
