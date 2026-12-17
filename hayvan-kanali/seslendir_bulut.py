@@ -82,6 +82,7 @@ def sade(metin: str):
     metin = re.sub(r"%\s*(\d+)", r"yüzde \1", metin)  # ses tanıma "yüzde yetmişi" → "%70'i" yazıyor (20 Kasım)  # 12 Ara: buçuktan önce (%3,5 → yüzde üç buçuk)
     metin = re.sub(r"(\d+)[,.]5\b", lambda m: " " + sayi_yazi(int(m.group(1))) + " buçuk ", metin)  # 1,5 → bir buçuk (22 Kasım)
     metin = re.sub(r"(\d+)['’]([a-zçğıöşü]+)", lambda m: " " + sayi_yazi(int(m.group(1))) + m.group(2) + " ", metin)  # 70'i → yetmişi
+    metin = metin.replace("km²", " kilometrekare").replace("m²", " metrekare")  # 17.12.2026 (kurt): ses tanıma "428 km²" yazıyor
     metin = re.sub(r"\d+", lambda m: " " + sayi_yazi(int(m.group())) + " ", metin)
     metin = metin.replace("I", "ı").replace("İ", "i").lower()
     metin = re.sub(r"['’]", "", metin).translate(str.maketrans("âîû", "aiu"))

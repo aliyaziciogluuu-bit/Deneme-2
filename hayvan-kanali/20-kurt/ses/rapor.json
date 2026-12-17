@@ -73,10 +73,11 @@
  },
  "010": {
   "yazi": "Biz de bir yıl boyunca kurgusal bir ailenin izinden gideceğiz: anne Asya, baba Yağız ve genç Boran.",
-  "duyulan": "...biz de bir yıl boyunca kurgusal bir ailenin izinden gideceğiz. Anne Hasiya, Baba Yağız ve Genç Boran.",
-  "hata": 1,
-  "sure": 6.44,
-  "uygun": true
+  "duyulan": "...biz de bir yıl boyunca kurgusal bir ailenin izinden gideceğiz. Anne Asya, Baba Yağız ve Genç Boran.",
+  "hata": 0,
+  "sure": 7.3,
+  "uygun": true,
+  "tek_basina": true
  },
  "011": {
   "yazi": "Bu bir temsilî hikâye; gerçek Sarıkamış kurtlarıyla ilgisi yok.",
@@ -1143,15 +1144,12 @@
   "uygun": true
  },
  "160": {
-  "yazi": "Gün ağarırken ormanın kıyısında bir köyün dumanı beliriyor, ama Boran yönünü değiştiriyor.",
-  "duyulan": "Gün ağrırken ormanın kıyısında bir köyün dumanı beliriyor ama Boran yönünü değiştiriyor.",
-  "hata": 1,
-  "sure": 5.13,
+  "yazi": "Gün doğarken ormanın kıyısında bir köyün dumanı beliriyor, ama Boran yönünü değiştiriyor.",
+  "duyulan": "Gün doğarken ormanın kıyısında bir köyün dumanı beliriyor ama boran yönünü değiştiriyor.",
+  "hata": 0,
+  "sure": 5.47,
   "uygun": true,
-  "tek_basina": true,
-  "duyulan_buyuk": "Gün ağarırken ormanın kıyısında bir köyün dumanı beliriyor ama boran yönünü değiştiriyor.",
-  "hata_buyuk": 0,
-  "not": "17.12.2026 large-v3 ikinci dinleme (son_kontrol kuralı)"
+  "tek_basina": true
  },
  "161": {
   "yazi": "Eşini en çok ulumayla arıyor, bir de kokuyla.",
