@@ -215,3 +215,7 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - NOAA "Humpback Whale Disentanglements in Alaska" (2018, 85 sn, 1080p) indirildi: NOAA dışı künye yok → kamu malı. Kullanılabilir: 0–1 sn kuyruk, 41–50 sn dron (ağa dolanmış balina + bot). İngilizce yazı ve NOAA logosu kırpılarak dışarıda kalmalı; 77 sn insan yüzü kullanılmaz.
 - NOAA "Saving a Humpback Whale" (New York, 2020, 3,4 dk): görüntüler Atlantic Marine Conservation Society ve Center for Coastal Studies'ten → kamu malı DEĞİL, izinsiz kullanılmaz. Ayrıca ölü balina kareleri var.
 - Öneri: m6 balina Melo Shorts (Alaska dron + Pexels balina), kanal sahibinin onayını bekliyor.
+
+### 17.12.2026 20:33 — Melo sırası güncellendi (kanal sahibi kabul etti)
+- 17 Ara'da 5 YouTube yayını olduğu için anne kedi bu akşam paylaşılmadı. Yeni sıra, her gün 15:00 (kanal sahibi paylaşır): 18 Ara m2 anne kedi (değiştirilmiş içerik EVET) · 19 Ara m3 sokak köpeği · 20 Ara m4 genç kurt · 21 Ara m5 kuzu · 22 Ara m6 balina (hazırlanıyor).
+- Ders: "akşam paylaş" önerisinden önce o günün yayın sayısına bakılır (günde en fazla 2–3).
