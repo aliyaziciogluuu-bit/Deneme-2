@@ -5,5 +5,5 @@
 004 fark=0 | Hayvan dostları beğenip yorumlara bir kalp bıraksın. || Hayvan dostları beğenip yorumlara bir kalp bıraksın.
 005 fark=1 | Yavru keçiler oynarken böyle tos vurur; bu oyun, büyüyünce lazım olacak hareketlerin provası gibidir. || Yavru keçileri oynarken böyle tos vurur. Bu oyun, büyüyünce lazım olacak hareketlerin provası gibidir. || large-v3: Yavru keçiler oynarken böyle tos vurur. Bu oyun, büyüyünce lazım olacak hareketlerin provası gibidir.
 006 fark=0 | Sonunda kimse kazanmadı, kimse de küsmedi. || Sonunda kimse kazanmadı. Kimse de küsmedi.
-007 fark=1 | Birkaç saniye sonra yine yan yana, yeni bir oyuna hazırlardı. || Birkaç saniye sonra yine yan yana yeni bir oyunu hazırlardı.
+007 fark=0 | Birkaç saniye sonra ikisi yine yan yana duruyordu. || Birkaç saniye sonra ikisi yine yan yana duruyordu.
 008 fark=0 | Bu video yüzünüzü güldürdüyse bir beğeni bırakın. || Bu video yüzünüzü güldürdüyse bir beğeni bırakın.

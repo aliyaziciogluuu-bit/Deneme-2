@@ -238,3 +238,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 
 - 17.12.2026 22:07 — Kanal sahibi m7 "Dans eden kaniş" (komik Melo Shorts) kendi kararıyla şimdi (17 Ara ~22:07) yayınlıyor. Bugünkü 6. yükleme; geç saat ve yığılma riski anlatıldı. Veri: 18 Ara öğlen kediyle birlikte okunacak.
 - 17.12.2026 22:11 — m7 kaniş yayınlandı (kanal sahibi onayı geldi). 24 sa okuması: 18 Ara ~22:00.
+- 17.12.2026 22:14 — m8 oğlak hazır (41,5 sn, son kontrol 9/9). Öneri: 23 Ara 15:00 (Melo sırası 22 Ara'da bitiyor). Kanal sahibinin kararı bekleniyor.
