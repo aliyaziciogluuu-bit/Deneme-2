@@ -1,9 +1,9 @@
 [GEÇTİ] Video, ses ve senaryodan yeni 
 [GEÇTİ] Cümle cümle ses doğrulaması 9/9 cümle doğrulandı
 [GEÇTİ] Görüntü biçimi 1080x1920 30 fps h264/aac
-[GEÇTİ] Video ve ses süresi tutarlı video 41.6 sn, ses 41.6 sn
+[GEÇTİ] Video ve ses süresi tutarlı video 41.6 sn, ses 41.5 sn
 [GEÇTİ] Shorts süresi (≤ 60 sn) 41.6 sn
-[GEÇTİ] Ses yüksekliği (-16..-13 LUFS, tepe ≤ -1 dBTP) -14.2 LUFS, tepe -1.4 dBTP
+[GEÇTİ] Ses yüksekliği (-16..-13 LUFS, tepe ≤ -1 dBTP) -14.5 LUFS, tepe -1.4 dBTP
 [GEÇTİ] Siyah kare yok 
 [GEÇTİ] Donmuş görüntü yok (4 sn+) 
 [KALDI] Bitmiş videoda anlatım = senaryo (cümle cümle) 8/9 cümle birebir, toplam 3/76 kelime farkı; large-v3 ikinci dinlemeyle doğrulanan: ['002', '005']
