@@ -32,7 +32,7 @@
 031 fark=0 | Bir de ses var: kurtlar ulumayla haber veriyor, topraklarını duyuruyor ve sürünün ne zaman toplanacağını ayarlıyor. || Bir de ses var. Kurtlar ulumayla haber veriyor, topraklarını duyuruyor ve sürünün ne zaman toplanacağını ayarlıyor.
 032 fark=0 | Yellowstone'da ulumalar ormanda on bir, açık alanda on altı kilometre öteden duyulabiliyor. || Yellowstone'da ulu malar ormanda 11, açık alanda 16 kilometre öteden duyulabiliyor.
 033 fark=0 | Dördüncü iz: mesafe. || Dördüncü iz mesafe
-034 fark=1 | Orada bir ailenin yaşam alanı ortalama dört yüz yirmi sekiz kilometrekare. || Orada bir ailenin yaşama alanı ortalama 428 km².
+034 fark=1 | Orada bir ailenin yaşam alanı ortalama dört yüz yirmi sekiz kilometrekare. || Orada bir ailenin yaşama alanı ortalama 428 km². || large-v3: Orada bir ailenin yaşam alanı ortalama 428 km2.
 035 fark=1 | Komşu sürülerin alanları üst üste binebiliyor, ama aynı yeri aynı anda kullanmıyorlar. || Komşu sürlerin alanları üst üste binebiliyor ama aynı yeri aynı anda kullanmıyorlar. || large-v3: Komşu sürülerin alanları üst üste binebiliyor ama aynı yeri aynı anda kullanmıyorlar.
 036 fark=0 | Kuzeybatı Anadolu'da iki bölgede sürü büyüklüğü iki üç kurttan sekiz kurda kadar değişti. || Kuzeybatı Anadolu'da iki bölgede sürü büyüklüğü 2-3 kurttan 8 kurda kadar değişti.
 037 fark=0 | Av bol, insan az olan yerde sürüler daha büyüktü. || Av bol, insan az olan yerde, sürüler daha büyüktü.
