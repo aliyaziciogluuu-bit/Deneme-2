@@ -1,17 +1,19 @@
 {
  "000": {
-  "yazi": "Bu dev balina, bir balık ağına dolanmış ve onu peşinden sürüklüyordu.",
-  "duyulan": "Bu dev balina, bir balı kağına dolanmış ve onu peşinden sürüklüyordu.",
+  "yazi": "Bu dev balina, balıkçı halatlarına dolanmış ve şamandıraları peşinden sürüklüyordu.",
+  "duyulan": "Bu dev Balina balıkçı halatlarına dolanmış ve şamandıraları peşinden sürüklüyordu.",
   "hata": 0,
-  "sure": 5.06,
-  "uygun": true
+  "sure": 5.88,
+  "uygun": true,
+  "tek_basina": true
  },
  "001": {
-  "yazi": "Ağ vücuduna sarılmıştı ve tek başına kurtulması çok zordu.",
-  "duyulan": "A vücuduna sarılmıştı ve tek başına kurtulması çok zordu.",
-  "hata": 1,
-  "sure": 3.78,
-  "uygun": true
+  "yazi": "Halatlar vücuduna sarılmıştı ve tek başına kurtulması çok zordu.",
+  "duyulan": "Halatlar vücuduna sarılmıştı ve tek başına kurtulması çok zordu.",
+  "hata": 0,
+  "sure": 4.57,
+  "uygun": true,
+  "tek_basina": true
  },
  "002": {
   "yazi": "Ama asıl sürpriz, birazdan olacaklardı.",
@@ -50,11 +52,12 @@
   "tek_basina": true
  },
  "007": {
-  "yazi": "Ve sonunda balina ağdan kurtuldu, yeniden özgürce yüzmeye başladı.",
-  "duyulan": "Ve sonunda Balina A'dan kurtuldu, yeniden özgürce yüzmeye başladı.",
-  "hata": 1,
-  "sure": 4.92,
-  "uygun": true
+  "yazi": "Ve sonunda balina halatlardan kurtuldu, yeniden özgürce yüzmeye başladı.",
+  "duyulan": "Ve sonunda Balina, halatlardan kurtuldu. Yeniden özgürce yüzmeye başladı.",
+  "hata": 0,
+  "sure": 5.64,
+  "uygun": true,
+  "tek_basina": true
  },
  "008": {
   "yazi": "Bu hikâye kalbinize dokunduysa bir beğeni bırakın.",

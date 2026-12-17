@@ -1,12 +1,12 @@
 {
  "dikey": true,
- "baslik": "Dev Balina Balık Ağına Dolanmıştı… Sonra Bakın Ne Oldu 🥺🐋 #shorts",
- "aciklama": "Bu dev balina ağdan nasıl kurtuldu?\nGörüntüler gerçektir; yapay zekâ görüntüsü yoktur. Kurtarma sahneleri 2018'de Alaska'da çekildi; balinayı eğitimli bir kurtarma ekibi, uzun sırığın ucundaki özel bıçakla kurtardı. Son sahnelerdeki balinalar başka balinalardır (temsilî).\nAğa dolanmış bir balina görürsen yaklaşma ve kendin kurtarmaya çalışma; bu, eğitimli ekipler için bile tehlikelidir. Durumu sahil güvenliğe bildir.\n\nKurtarma görüntüleri: NOAA Fisheries, \"Humpback Whale Disentanglements in Alaska\" (ABD kamu malı)\nDiğer görüntüler (Pexels lisansı): Eclipse Chasers, silvia lusetti, Sergio Benitez\nMüzik: \"Emotional Piano and Violin\" – ViraMiller (Freesound), CC BY 4.0\n\n#shorts #balina #kamburbalina #hayvankurtarma #okyanus #hayvanlar #avludakikomşular",
+ "baslik": "Dev Balina Balıkçı Halatlarına Dolanmıştı… Sonra Bakın Ne Oldu 🥺🐋 #shorts",
+ "aciklama": "Bu dev balina halatlardan nasıl kurtuldu?\nGörüntüler gerçektir; yapay zekâ görüntüsü yoktur. Kurtarma sahneleri 2018'de Alaska'da çekildi; balinayı eğitimli bir kurtarma ekibi, uzun bir çubuğun ucundaki özel bıçakla halatları keserek kurtardı. Son sahnelerdeki balinalar başka balinalardır (temsilî).\nHalata ya da ağa dolanmış bir balina görürsen yaklaşma ve kendin kurtarmaya çalışma; bu, eğitimli ekipler için bile tehlikelidir. Durumu sahil güvenliğe bildir.\n\nKurtarma görüntüleri: NOAA Fisheries, \"Humpback Whale Disentanglements in Alaska\" (ABD kamu malı)\nDiğer görüntüler (Pexels lisansı): Eclipse Chasers, silvia lusetti, Sergio Benitez\nMüzik: \"Emotional Piano and Violin\" – ViraMiller (Freesound), CC BY 4.0\n\n#shorts #balina #kamburbalina #hayvankurtarma #okyanus #hayvanlar #avludakikomşular",
  "etiketler": [
   "balina",
   "kambur balina",
   "balina kurtarma",
-  "ağa dolanan balina",
+  "halata dolanan balina",
   "hayvan kurtarma",
   "duygusal hayvan",
   "shorts"
@@ -20,13 +20,13 @@
  "sabit_yorum": "Sence balina kurtarıldığını anlamış mıdır? 🐋❤️",
  "sahneler": [
   {
-   "ad": "Dev Balina Balık Ağına Dolanmıştı… Sonra Bakın Ne Oldu 🥺🐋 #shorts",
+   "ad": "Dev Balina Balıkçı Halatlarına Dolanmıştı… Sonra Bakın Ne Oldu 🥺🐋 #shorts",
    "cumleler": [
     {
-     "yazi": "Bu dev balina, bir balık ağına dolanmış ve onu peşinden sürüklüyordu."
+     "yazi": "Bu dev balina, balıkçı halatlarına dolanmış ve şamandıraları peşinden sürüklüyordu."
     },
     {
-     "yazi": "Ağ vücuduna sarılmıştı ve tek başına kurtulması çok zordu."
+     "yazi": "Halatlar vücuduna sarılmıştı ve tek başına kurtulması çok zordu."
     },
     {
      "yazi": "Ama asıl sürpriz, birazdan olacaklardı."
@@ -59,7 +59,7 @@
      "yazi": "Uzun bir çubuğun ucundaki özel bir bıçakla, balinayı saran ipleri kestiler."
     },
     {
-     "yazi": "Ve sonunda balina ağdan kurtuldu, yeniden özgürce yüzmeye başladı."
+     "yazi": "Ve sonunda balina halatlardan kurtuldu, yeniden özgürce yüzmeye başladı."
     },
     {
      "yazi": "Bu hikâye kalbinize dokunduysa bir beğeni bırakın."
@@ -72,12 +72,12 @@
   "imza": "@AvludakiKomsular",
   "ok": {
    "uc": [
-    0.45,
-    0.45
+    0.8,
+    0.42
    ],
    "kuyruk": [
-    0.85,
-    0.2
+    0.42,
+    0.14
    ],
    "sure": 2.5
   },
