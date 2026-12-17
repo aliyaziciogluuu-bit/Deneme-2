@@ -231,3 +231,7 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 ### 17.12.2026 21:13 — Viral görüntü araması devam
 - NOAA "Dolphin Calf Disentangled and Released in Florida" (2019, 53 sn): yavru yunusun ağzında ve kuyruğunda misina çok net, güçlü. AMA görüntü "Courtesy of Chicago Zoological Society's Sarasota Dolphin Research Program" → kamu malı değil; kullanmak için o programdan yazılı izin gerekir. Karelerde insan yüzleri ve İngilizce yazı da var.
 - Commons adayları (lisans henüz okunamadı, 429 bekleniyor): "Record Breaking Number of Cold Stunned Sea Turtles at Texas State Aquarium", "Comber, a green sea turtle, before returning to the wild", "Coral, an endangered olive ridley, gets her close up".
+
+### 17.12.2026 21:16 — Komik Melo adayları (Pexels, gerçek görüntü)
+- Kanal sahibi: Melo'nun "köpek karate biliyor" gibi komik viraller de olsun; yunus için e-posta yazılmayacak.
+- Adaylar: (1) arka ayakları üstünde 15 sn "dans eden" kaniş — Anna Bondarenko; (2) karton kutuda boğuşan iki kedi, 40 sn — aslı aydoğdu; (3) zıplayıp tos vuran oğlaklar, 70 sn — Mehmet Altıntaş. Yedek: sahibinin sırtına zıplayan husky (ArtHouse Studio), koltuk altından oyuncak kapan kedi (nilay ortanca).
