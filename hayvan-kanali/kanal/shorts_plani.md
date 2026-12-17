@@ -219,3 +219,8 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 ### 17.12.2026 20:33 — Melo sırası güncellendi (kanal sahibi kabul etti)
 - 17 Ara'da 5 YouTube yayını olduğu için anne kedi bu akşam paylaşılmadı. Yeni sıra, her gün 15:00 (kanal sahibi paylaşır): 18 Ara m2 anne kedi (değiştirilmiş içerik EVET) · 19 Ara m3 sokak köpeği · 20 Ara m4 genç kurt · 21 Ara m5 kuzu · 22 Ara m6 balina (hazırlanıyor).
 - Ders: "akşam paylaş" önerisinden önce o günün yayın sayısına bakılır (günde en fazla 2–3).
+
+### 17.12.2026 21:08 — Unalaska balina videoları incelendi (kullanılmaz)
+- NOAA "Humpback Whale Disentanglement Near Dutch Harbor" 1. ve 2. kesim (2024): görüntü Ed Lyman / Hawaiian Islands Humpback Whale National Marine Sanctuary (federal, kamu malı) ama botun GoPro'su: balina suyun altında koyu gölge, çoğu karede insan yüzü ve NOAA logosu → Melo için uygun değil.
+- Haber fotoğrafları City of Unalaska ve Alaska Fish and Game'e ait → kamu malı değil.
+- m6 balina (Alaska 2018, yakın halat + kırmızı halka) sürümü kanal sahibine gönderildi; görüşü bekleniyor.
