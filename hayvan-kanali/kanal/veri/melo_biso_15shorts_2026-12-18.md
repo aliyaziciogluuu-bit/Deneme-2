@@ -27,3 +27,12 @@ Kayıt: 18.12.2026 01:37 · 160 vidIQ kredisi (2 liste 10 + 15 izleme 150) · ka
 4. Kesme 1,5–2,5 sn (tek klipte atlama kesmeleri ve hafif zoom).
 5. 0. sn ok kalır; kırmızı halka/ağır çekim yalnız gerçekten gerekiyorsa. Şaka ikonları (yükleniyor, Zzz, 😂) eklenir.
 6. Görüntü: Pexels'te dikey, elde çekilmiş, ev/çiftlik ortamı, tek sahibin klipleri gibi görünenler seçilir; stok stüdyo görüntüsü seçilmez.
+
+## Ek inceleme (18.12.2026 02:01, ücretsiz): 52 videonun kapak karesi + yayın saatleri
+- Kenar karartması YOK; görüntü aydınlık, doğal renk. → bizde kaldırıldı (melo.surum 2).
+- Altyazı: ekranda 1–2 kelime, KÜÇÜK (kare yüksekliğinin ~%3–4'ü), yuvarlak kalın yazı, BEYAZ + siyah kontur; yalnız konuşulan kelime renkli (sarı, turuncu, mavi, pembe; videoya göre değişiyor). Yeri orta-alt (y≈0,62–0,72). → Baloo 2 ExtraBold (OFL), 84 px, beyaz + sarı vurgu.
+- İmza @melobiso küçük, yarı saydam, el yazısı; yeri değişiyor (üst orta ya da altyazı altı).
+- Yatay kaynak videolar kırpılmıyor: üst-alt bulanık dolgu ya da siyah bant. Kadraj geniş, ortam görünüyor. → kz 1,4 → 1,15.
+- Uzun duygusal videolarda ortadaki "sevmeyenler geçebilir" anında kanalın çizgi maskotu (turuncu bereli kız, "MELO BISO" tişört) bulanık arka planla çıkıyor. Bizde ileride: kanal maskotu (kirpi) kartı.
+- YAYIN SAATİ: publishedAt 15:00Z = **18:00 İstanbul** (çoğu), bazıları 10:00Z = 13:00 İstanbul. Bizim "15:00" varsayımımız YANLIŞ → Melo tarzı videolar 18:00'de.
+- Orijinal ses: oğlak kaynağında ses kanalı yok (uygulanamadı).

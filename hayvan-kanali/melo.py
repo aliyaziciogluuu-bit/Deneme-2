@@ -29,8 +29,9 @@ def emoji(karakter: str, boy: int) -> Image.Image:
     return kat.resize((max(int(kat.width * o), 1), max(int(kat.height * o), 1)), Image.LANCZOS)
 
 
-def altyazi_katmani(kelimeler, aktif, font, kontur=10):
+def altyazi_katmani(kelimeler, aktif, font, kontur=10, beyaz=False, renk=(255, 214, 40)):
     """Melo altyazısı: hepsi büyük harf, turuncu-sarı geçişli, kalın siyah kontur; konuşulan kelime beyaz ve %8 büyük."""
+    beyaz_stil = beyaz
     kelimeler = [buyuk_harf(k) for k in kelimeler]
     buyuk = ImageFont.truetype(font.path, int(font.size * 1.08))
     aralik = font.getlength(" ")
@@ -55,8 +56,12 @@ def altyazi_katmani(kelimeler, aktif, font, kontur=10):
         p = yy / max(yuk - 1, 1)
         gecis.putpixel((0, yy), tuple(int(SARI[j] + (TURUNCU[j] - SARI[j]) * p) for j in range(3)) + (255,))
     gecis = gecis.resize((gen, yuk))
-    yazi.paste(gecis, (0, 0), maske)
-    yazi.paste(Image.new("RGBA", (gen, yuk), (255, 255, 255, 255)), (0, 0), beyaz)
+    if beyaz_stil:  # 18 Ara Melo 2.0: kelimeler beyaz, yalnız konuşulan kelime renkli (52 Melo karesi)
+        yazi.paste(Image.new("RGBA", (gen, yuk), (255, 255, 255, 255)), (0, 0), maske)
+        yazi.paste(Image.new("RGBA", (gen, yuk), tuple(renk) + (255,)), (0, 0), beyaz)
+    else:
+        yazi.paste(gecis, (0, 0), maske)
+        yazi.paste(Image.new("RGBA", (gen, yuk), (255, 255, 255, 255)), (0, 0), beyaz)
     golge = golge.filter(ImageFilter.GaussianBlur(5))
     golge.alpha_composite(yazi)
     return golge

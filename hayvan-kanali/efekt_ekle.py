@@ -31,6 +31,7 @@ def main():
     p.add_argument("--parilti", default="")
     p.add_argument("--seviye", type=float, default=-14.0, help="efektlerin dB düzeyi (anlatımın altında)")
     p.add_argument("--whoosh", dest="yumusak", action="store_false", help="eski güçlü whoosh (varsayılan: yumuşak fısıltı)")
+    p.add_argument("--sert", action="store_true", help="18 Ara Melo 2.0: kesmelerde geçiş sesi yok (yalnız cümle sfx'leri)")
     p.add_argument("--muzik", default=None, help="sesler/muzik/ altındaki altlık (ör. lyria_merak); verilmezse senaryo.json 'muzik' alanı")
     p.add_argument("--muzik-seviye", type=float, default=-21.0, help="müziğin dB düzeyi; konuşma sırasında ayrıca bastırılır")
     g = p.parse_args()
@@ -48,9 +49,9 @@ def main():
     plan = gecisler(k)
     kesimler = [t for t, _ in plan]
     sahne_bas = [0.0] + kesimler
-    olaylar = [("pop.wav", 0.0, g.seviye + 2)]
+    olaylar = [] if g.sert else [("pop.wav", 0.0, g.seviye + 2)]
     for i, (t, alt) in enumerate(plan):
-        if alt:  # cümle içindeki sert kesme: efekt yok (28 Kasım, kanal sahibi: geçiş efektleri rahatsız edici)
+        if alt or g.sert:  # cümle içindeki sert kesme: efekt yok (28 Kasım); --sert: hiçbir kesmede yok (18 Ara Melo 2.0)
             continue
         if g.yumusak:  # cümle aralarındaki kesmede kısa, alçak "fısıltı"
             olaylar.append(("fisilti.wav", max(t - 0.16, 0), g.seviye - 6))  # konuşma başlamadan biter (kısa ilk kelimeyi maskelemesin)

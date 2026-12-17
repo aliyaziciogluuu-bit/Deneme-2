@@ -77,12 +77,12 @@
   "imza": "@AvludakiKomsular",
   "ok": {
    "uc": [
-    0.47,
-    0.44
+    0.42,
+    0.5
    ],
    "kuyruk": [
-    0.86,
-    0.22
+    0.8,
+    0.28
    ],
    "sure": 2.2
   },
@@ -120,6 +120,11 @@
   "son": {
    "cumle": 6,
    "tur": "begeni_gulen"
-  }
- }
+  },
+  "surum": 2,
+  "yazi_boy": 84
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.1,
+ "bitis_sn": 1.4
 }

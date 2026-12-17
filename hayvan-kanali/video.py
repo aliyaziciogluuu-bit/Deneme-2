@@ -41,6 +41,8 @@ def bicim_ayarla(senaryo):
         ARA_CUMLE = float(senaryo["ara_cumle"])
     if "bitis_sn" in senaryo:  # 4 Ara: skeçte son espri karesi için kuyruk süresi
         BITIS = float(senaryo["bitis_sn"])
+    if "giris_sn" in senaryo:  # 18 Ara (Melo 2.0): anlatıcı ilk karede başlasın
+        GIRIS = float(senaryo["giris_sn"])
     G, Y = (1080, 1920) if DIKEY else (1920, 1080)
     PARCA_SINIR = 38 if DIKEY else 74
 SR = 48000
@@ -580,7 +582,8 @@ class Sahne:
         self.cumleler, self.toplam, self.kayit, self.senaryo = cizelge(klasor)
         self.plan = cekimleri_kur(klasor, self.cumleler, self.toplam)
         self.alt = altyazilar(self.cumleler)
-        self.kelime = kelime_altyazilari(self.cumleler) if DIKEY and self.senaryo.get("altyazi_stili") in ("kelime", "zack") else None  # zack: 1 Ara, vurgusuz beyaz
+        _m2 = (self.senaryo.get("melo") or {}).get("surum") == 2  # 18 Ara: Melo ekranda 1–2 kelime gösteriyor
+        self.kelime = kelime_altyazilari(self.cumleler, *((2, 13) if _m2 else ())) if DIKEY and self.senaryo.get("altyazi_stili") in ("kelime", "zack") else None  # zack: 1 Ara, vurgusuz beyaz
         _duz = [c for s in self.senaryo.get("sahneler", []) for c in s.get("cumleler", [])]
         def _gzaman(gr, cz):  # 3 Ara (z8): "gecikme" verilirse grafik cümle başından o kadar sonra girer ve cümle bitişiyle kesilmez (sondaki espri karesi)
             if "gecikme" in gr:
@@ -594,7 +597,7 @@ class Sahne:
         self.kare_sayisi = int(self.toplam * FPS)
         self._gorsel, self._kat, self._klip = {}, {}, {}
         self.sabit = sabit_katman()
-        if self.senaryo.get("altyazi_stili") == "zack":  # 1 Ara: Zack tarzı temiz görüntü, köşe karartması yok
+        if self.senaryo.get("altyazi_stili") == "zack" or (self.senaryo.get("melo") or {}).get("surum") == 2:  # 1 Ara: Zack; 18 Ara: Melo'da da köşe karartması yok (52 kare incelendi)
             self.sabit = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
         if self.senaryo.get("filigran") and not DIKEY:  # 13 Ara: Paleoz birebir — sağ altta küçük kanal imzası (onlarda "PALEOZ")
             self.sabit = self.sabit.copy()
@@ -632,6 +635,9 @@ class Sahne:
             self.melo_ikon = _melo.Ikonlar(self.melo.get("ikonlar"), self.melo.get("son"), self.cumleler, G, Y)
         self.f_alt =ImageFont.truetype(YAZI_KALIN if DIKEY else YAZI, 66 if DIKEY else 50)
         self.f_kelime = ImageFont.truetype(YAZI_KALIN, 132 if self.senaryo.get("altyazi_stili") == "zack" else 112)
+        _m = self.senaryo.get("melo") or {}
+        if DIKEY and _m.get("surum") == 2:  # 18 Ara: Melo altyazısı küçük, yuvarlak kalın yazı (Baloo 2, OFL)
+            self.f_kelime = ImageFont.truetype(str(KOK / "fonts" / "Baloo2-ExtraBold.ttf"), int(_m.get("yazi_boy", 84)))
         self.ust = None
         if DIKEY and self.senaryo.get("ust_yazi"):
             f = ImageFont.truetype(YAZI_KALIN, 104)
@@ -815,7 +821,7 @@ class Sahne:
                 metin = tuple(z[0] for z in g)
                 f = self.f_kelime
                 while sum(f.getlength(x) for x in metin) + f.getlength(" ") * (len(metin) - 1) > G - 140 and f.size > 60:
-                    f = ImageFont.truetype(YAZI_KALIN, f.size - 6)
+                    f = ImageFont.truetype(f.path, f.size - 6)
                 if self.senaryo.get("altyazi_stili") == "zack" and not self.senaryo.get("kelime_vurgu"):  # Zack tarzı: konuşulan kelime renklenmez, hepsi beyaz, kalın kontur
                     aktif = -1  # 10.12.2026 Avlu: senaryo "kelime_vurgu": true → konuşulan kelime sarı (rakip döküm kuralı 3)
                     vur = {v.lower() for v in self.senaryo.get("vurgu_kelimeler", [])}  # 10 Ara (ZK): anahtar kelimeler sarı
@@ -824,7 +830,8 @@ class Sahne:
                 kk = 10 if (isinstance(aktif, frozenset) or aktif < 0) else 8
                 if self.melo and self.melo.get("altyazi"):
                     import melo as _melo
-                    kat = self.katman(("km", metin, aktif, f.size), lambda: _melo.altyazi_katmani(list(metin), aktif, f))
+                    _s2 = self.melo.get("surum") == 2
+                    kat = self.katman(("km", metin, aktif, f.size), lambda: _melo.altyazi_katmani(list(metin), aktif, f, kontur=7 if _s2 else 10, beyaz=_s2, renk=tuple(self.melo.get("vurgu_renk", (255, 214, 40)))))
                 else:
                     kat = self.katman(("k", metin, aktif, f.size), lambda: kelime_katmani(list(metin), aktif, f, kontur=kk))
                 kare.paste(kat, ((G - kat.width) // 2, int(Y * self.senaryo.get("altyazi_y", 0.64)) - kat.height // 2), kat)
