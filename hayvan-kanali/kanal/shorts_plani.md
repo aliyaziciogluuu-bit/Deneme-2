@@ -224,3 +224,6 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - NOAA "Humpback Whale Disentanglement Near Dutch Harbor" 1. ve 2. kesim (2024): görüntü Ed Lyman / Hawaiian Islands Humpback Whale National Marine Sanctuary (federal, kamu malı) ama botun GoPro'su: balina suyun altında koyu gölge, çoğu karede insan yüzü ve NOAA logosu → Melo için uygun değil.
 - Haber fotoğrafları City of Unalaska ve Alaska Fish and Game'e ait → kamu malı değil.
 - m6 balina (Alaska 2018, yakın halat + kırmızı halka) sürümü kanal sahibine gönderildi; görüşü bekleniyor.
+
+### 17.12.2026 21:11 — m6 balina kabul edildi
+- Kanal sahibi: "video idare eder". m6 balina (42 sn, gerçek görüntü, değiştirilmiş içerik Hayır) 22 Ara 15:00 Melo sırasında; kanal sahibi paylaşır. Sabit yorum: "Sence balina kurtarıldığını anlamış mıdır? 🐋❤️"
