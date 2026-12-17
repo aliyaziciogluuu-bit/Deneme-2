@@ -32,10 +32,10 @@
      "yazi": "Yolda hiç durmadı, sanki çok acil bir işi varmış gibi."
     },
     {
-     "yazi": "Ve sonunda gelip kafasını o ele dayadı."
+     "yazi": "Ve sonunda kameranın dibine kadar geldi."
     },
     {
-     "yazi": "Diğer kuzular da olanlardan habersiz uyuyordu."
+     "yazi": "Diğer kuzular da olanlardan habersiz yatıyordu."
     },
     {
      "yazi": "Sen olsan bu kuzuya hayır diyebilir miydin?"
@@ -73,8 +73,8 @@
      0.36
     ],
     "ofs": 0.3,
-    "sure": 3.0,
-    "boy": 160
+    "sure": 1.7,
+    "boy": 260
    },
    {
     "cumle": 5,

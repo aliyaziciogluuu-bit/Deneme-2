@@ -1,0 +1,37 @@
+{
+ "000": {
+  "yazi": "Bu genç kurt, sürünün büyüğünü görünce hemen ağzını yalamaya başladı.",
+  "duyulan": "Bu genç kurt, Sürü'nün büyüğünü görünce hemen ağzını yalamaya başladı.",
+  "hata": 0,
+  "sure": 4.26,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Büyük kurt hiç kıpırdamadı, sanki şu an hiç sırası değil der gibi.",
+  "duyulan": "Büyük kurt hiç kıpırdamadı. Sanki şu an hiç sırası değil der gibi.",
+  "hata": 0,
+  "sure": 4.32,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Ama genç kurt vazgeçmedi, tekrar tekrar yaladı.",
+  "duyulan": "Ama genç kurt vazgeçmedi, tekrar tekrar yalıdı.",
+  "hata": 1,
+  "sure": 3.04,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Büyük kurt yine de ona tek bir kez bile kızmadı.",
+  "duyulan": "Büyük kurt yine de ona tek bir kez bile kızmadı.",
+  "hata": 0,
+  "sure": 2.86,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Ama bu sabırlı kurt hâlâ hiç beğeni almadı.",
+  "duyulan": "Ama bu sabırlı kurt hâlâ hiç beğeni almadı.",
+  "hata": 0,
+  "sure": 2.98,
+  "uygun": true
+ }
+}

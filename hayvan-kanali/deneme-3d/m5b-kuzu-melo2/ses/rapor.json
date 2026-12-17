@@ -1,0 +1,46 @@
+{
+ "000": {
+  "yazi": "Bu kuzu, tarlanın öbür ucundan birini görünce var gücüyle koşmaya başladı.",
+  "duyulan": "Bu kuzu tarlanın öbür ucundan birini görünce var gücüyle koşmaya başladı.",
+  "hata": 0,
+  "sure": 5.14,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Annesini arkada bıraktı ve dümdüz kameraya doğru geldi.",
+  "duyulan": "Annesini arkada bıraktı ve dümdüz kameraya doğru geldi.",
+  "hata": 0,
+  "sure": 3.32,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Yolda hiç durmadı, sanki çok acil bir işi varmış gibi.",
+  "duyulan": "Yolda hiç durmadı, sanki çok acil bir işi varmış gibi.",
+  "hata": 0,
+  "sure": 3.84,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Ve sonunda kameranın dibine kadar geldi.",
+  "duyulan": "Ve sonunda kameranın dibine kadar geldi.",
+  "hata": 0,
+  "sure": 3.45,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "004": {
+  "yazi": "Diğer kuzular da olanlardan habersiz yatıyordu.",
+  "duyulan": "diğer kuzular da olanlardan habersiz yatıyordu.",
+  "hata": 0,
+  "sure": 3.28,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "005": {
+  "yazi": "Sen olsan bu kuzuya hayır diyebilir miydin?",
+  "duyulan": "Sen olsan bu kuzuya hayır diyebilir miydin?",
+  "hata": 0,
+  "sure": 2.28,
+  "uygun": true
+ }
+}

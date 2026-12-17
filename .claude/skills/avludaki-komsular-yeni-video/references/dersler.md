@@ -570,3 +570,9 @@ Kaynak: kanal/veri/melo_biso_15shorts_2026-12-18.md (15 video sahne sahne + 52 k
 - efekt_ekle.py --sert (kesmelerde geçiş sesi yok), yalnız ikon pop sesleri.
 - Yayın 18:00 İstanbul (Melo 15:00Z).
 - Seslendirmede "tos", "raunda", "avluya", "ayaklarının" yanlış duyuldu → daha sade kelime seç.
+
+### 18.12.2026 02:45 — Melo 2.0+ (kanal sahibi onayladı: 1–4)
+- Tek klipte atlama kesmesi + hafif yakınlaşma: alt çekimde "zoom": [başta, sonda] (ilk alt çekim [1,1.05], sonrakiler [1.1,1.15]); kesme her alt çekimde sert.
+- Yatay kaynak kırpılmaz: alt çekimde "dolgu": 0.45 (ön görüntü merkezinin y oranı), kz = ön görüntü genişliği/G. İngilizce yazılı/logolu kaynakta (NOAA) dolgu KULLANILMAZ, eski kırpma kalır.
+- Yeni şaka ikonları: "tur": "zzz" (uyuyan/yatan hayvan, boy ≥260), emoji 💔 (beğeni almadı), 🎀⭐ (kurtuldu), 🥺. Vurgu rengi videoya göre: "vurgu_renk" (sarı/turuncu/mavi/pembe).
+- DİKKAT (kurt, kuzu, balina): anlatım, görüntüde OLMAYAN şeyi söylemez; başka hayvanın klibi "aynı hayvan" gibi anlatılmaz (kurtta koyu kurt sahneleri çıkarıldı; kuzuda "kafasını ele dayadı" → "kameranın dibine kadar geldi", "uyuyordu" → "yatıyordu"). Sahne sırası cümle sırasıyla eşleşmeli (balina: "ekip geldi" cümlesinde ekip görünmeli).

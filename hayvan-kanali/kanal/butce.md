@@ -182,3 +182,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 17.12.2026 21:44 — m8-oglak (komik Shorts): ses ≈0,10 $ + yeniden 2 cümle ≈0,02 $. Görüntü Pexels (ücretsiz).
 - 18.12.2026 01:27 — vidIQ @melobiso kanal sayıları = 5 kredi (kanal sahibi onayıyla)
 - 18.12.2026 01:37 — vidIQ Melo biso 15 Shorts inceleme = 160 kredi (liste 2×5 + izleme 15×10), kanal sahibi onayıyla
+- 18.12.2026 02:45 — Melo 2.0 çevirisi (kanal sahibi onayı "hepsini yeni kalıba çevir"): kedi 8 + köpek 6+1 + kurt 5 + kuzu 6+2 + balina 6 cümle seslendirme ≈0,30 $; m8b oğlak sesi ≈0,05 $. Görüntü/müzik ücretsiz (mevcut Pexels, NOAA kamu malı, CC BY müzik).
