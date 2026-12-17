@@ -555,3 +555,5 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 ## 17.12.2026 01:08 – Melo tarzı katmanlar (melo.py)
 - senaryo.json "melo": {"altyazi": true, "imza": "@AvludakiKomsular", "ok": {"uc": [x,y], "kuyruk": [x,y], "sure": 2.5}, "cta": [cümle, cümle]} ile açılır. Kalpler yalnız kenarlarda (yüzü örtmesin). Freesound sesleri çoğu zaman kısık gelir: efekt dosyasının tepe düzeyini -1 dB yap, sonra senaryo db ile ayarla.
 - efekt_ekle yalnız "sfx" değiştiyse yeniden kurgu gerekmez; video_efektsiz.mp4 dokunulup (touch) yeniden çalıştırılabilir.
+
+- 17.12.2026 13:09 son_kontrol testi: ses tanıma "428 km2" (üst simge yerine 2) yazınca sade() eşleştiremiyordu → seslendir_bulut.sade 'km2' de kilometrekare sayılıyor (20-kurt C34; large-v3 'yaşam alanı' doğru duydu).
