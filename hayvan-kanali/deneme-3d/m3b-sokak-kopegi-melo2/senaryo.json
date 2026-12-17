@@ -1,0 +1,108 @@
+{
+ "dikey": true,
+ "baslik": "Zayıf Sokak Köpeği Uzatılan Eli Görünce 🥺🐶 #shorts",
+ "aciklama": "Aç bir sokak köpeğine el uzatılınca ne oldu?\nGörüntüler gerçektir; yapay zekâ görüntüsü yoktur. Anlatım görüntüdeki anı yorumlar; köpeğin geçmişi bilinmiyor.\n\nGörüntüler: Hi Nana Shop (Pexels lisansı)\nMüzik: \"Emotional Piano and Violin\" – ViraMiller (Freesound), CC BY 4.0\n\n#shorts #köpek #sokakköpeği #hayvanlar #avludakikomşular",
+ "etiketler": [
+  "köpek",
+  "sokak köpeği",
+  "aç köpek",
+  "hayvan hikayesi",
+  "duygusal hayvan",
+  "shorts"
+ ],
+ "beyan": "Görüntüler gerçek (Pexels, Hi Nana Shop); yapay zekâ görüntüsü yok; anlatım görüntüdeki anı yorumluyor; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "melo_piyano_keman",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Sen de sokak hayvanlarını besliyor musun? 🐶❤️",
+ "sahneler": [
+  {
+   "ad": "Zayıf Sokak Köpeği Uzatılan Eli Görünce… Sonra Bakın Ne Oldu 🥺🐶 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Bu sokak köpeği o kadar zayıftı ki insanlara yaklaşmaya bile çekiniyordu."
+    },
+    {
+     "yazi": "Biri ona elini uzattı; köpek önce kokladı, sonra arkasını döndü."
+    },
+    {
+     "yazi": "Ama o mavi kovanın içinde onun için getirilmiş yemek vardı."
+    },
+    {
+     "yazi": "Köpek yemeğe öyle bir daldı ki başını neredeyse hiç kaldırmadı."
+    },
+    {
+     "yazi": "Sanki günlerdir bu anı bekliyormuş gibi."
+    },
+    {
+     "yazi": "Ama bu tatlı köpek hâlâ hiç beğeni almadı."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   255,
+   150,
+   40
+  ],
+  "ok": {
+   "uc": [
+    0.48,
+    0.5
+   ],
+   "kuyruk": [
+    0.86,
+    0.24
+   ],
+   "sure": 2.2
+  },
+  "ikonlar": [
+   {
+    "cumle": 4,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.78,
+     0.26
+    ],
+    "ofs": 0.3,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 5,
+    "tur": "emoji",
+    "e": "👍",
+    "xy": [
+     0.5,
+     0.36
+    ],
+    "ofs": 0.2,
+    "sure": 2.6,
+    "boy": 280
+   },
+   {
+    "cumle": 5,
+    "tur": "emoji",
+    "e": "💔",
+    "xy": [
+     0.7,
+     0.28
+    ],
+    "ofs": 1.4,
+    "sure": 1.8,
+    "boy": 150
+   }
+  ]
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.1,
+ "bitis_sn": 1.4
+}

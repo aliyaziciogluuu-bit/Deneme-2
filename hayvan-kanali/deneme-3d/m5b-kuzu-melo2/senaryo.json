@@ -1,0 +1,96 @@
+{
+ "dikey": true,
+ "baslik": "Kuzu Tarlanın Öbür Ucundan Koşarak Geldi 🥺🐑 #shorts",
+ "aciklama": "Bu kuzu neden var gücüyle koştu?\nGörüntüler gerçektir; yapay zekâ görüntüsü yoktur. Anlatım görüntüdeki anı yorumlar; bu kuzunun biberonla büyütülüp büyütülmediği bilinmiyor. Biberonla büyüyen kuzular çoğu zaman onları besleyen insanı tanır.\n\nGörüntüler (Pexels lisansı): joodz, Shuttercraftsman, Tatianaa Co, Karography\nMüzik: \"Emotional Piano and Violin\" – ViraMiller (Freesound), CC BY 4.0\n\n#shorts #kuzu #koyun #çiftlik #hayvanlar #avludakikomşular",
+ "etiketler": [
+  "kuzu",
+  "koyun",
+  "biberonla kuzu",
+  "çiftlik hayvanları",
+  "hayvan hikayesi",
+  "duygusal hayvan",
+  "shorts"
+ ],
+ "beyan": "Görüntüler gerçek (Pexels; joodz, Shuttercraftsman, Tatianaa Co, Karography); yapay zekâ görüntüsü yok; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "melo_piyano_keman",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Sence kuzu neden bu kadar hızlı koştu? 🐑❤️",
+ "sahneler": [
+  {
+   "ad": "Kuzu Tarlanın Öbür Ucundan Koşarak Geldi… Sebebi Çok Duygusal 🥺🐑 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Bu kuzu, tarlanın öbür ucundan birini görünce var gücüyle koşmaya başladı."
+    },
+    {
+     "yazi": "Annesini arkada bıraktı ve dümdüz kameraya doğru geldi."
+    },
+    {
+     "yazi": "Yolda hiç durmadı, sanki çok acil bir işi varmış gibi."
+    },
+    {
+     "yazi": "Ve sonunda gelip kafasını o ele dayadı."
+    },
+    {
+     "yazi": "Diğer kuzular da olanlardan habersiz uyuyordu."
+    },
+    {
+     "yazi": "Sen olsan bu kuzuya hayır diyebilir miydin?"
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   255,
+   120,
+   190
+  ],
+  "ok": {
+   "uc": [
+    0.42,
+    0.5
+   ],
+   "kuyruk": [
+    0.82,
+    0.26
+   ],
+   "sure": 2.2
+  },
+  "ikonlar": [
+   {
+    "cumle": 4,
+    "tur": "zzz",
+    "xy": [
+     0.36,
+     0.36
+    ],
+    "ofs": 0.3,
+    "sure": 3.0,
+    "boy": 160
+   },
+   {
+    "cumle": 5,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.76,
+     0.26
+    ],
+    "ofs": 0.3,
+    "sure": 2.6,
+    "boy": 210
+   }
+  ]
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.1,
+ "bitis_sn": 1.4
+}

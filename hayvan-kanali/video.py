@@ -503,7 +503,7 @@ def klipleri_hazirla(klasor: pathlib.Path, zamanli_plan=None):
     plan = plan + [g for c in plan for g in c.get("gorseller", []) if isinstance(g, dict)]
     for c in plan:  # dikeyde klibin hangi yatay bölümü alınacak (0 sol, 0,5 orta, 1 sağ)
         if c.get("klip"):  # kz: yakınlaştırma (1 = yok), ky: yakınlaştırınca hangi dikey bölüm (0 üst, 0,5 orta, 1 alt)
-            kx.setdefault(c["klip"], (c.get("kx", 0.5), max(1.0, c.get("kz", 1.0)), c.get("ky", 0.5), c.get("kt")))
+            kx.setdefault(c["klip"], (c.get("kx", 0.5), max(1.0, c.get("kz", 1.0)), c.get("ky", 0.5), c.get("kt"), c.get("dolgu")))
     for ad in sorted(kx):
         hedef = gecici / f"klip_{ad}.mkv"  # 11 Ara: ham .rgb yerine kayıpsıza yakın sıkıştırılmış önbellek (kangal: 41 GB ham istiyordu, disk 5 GB)
         if not (klasor / "klipler" / f"{ad}.mp4").exists():
@@ -521,6 +521,13 @@ def klipleri_hazirla(klasor: pathlib.Path, zamanli_plan=None):
             keskin = ",unsharp=5:5:0.6:5:5:0.0" if kaynak_gen < 0.8 * min(G, Y) * 1.2 and kaynak_gen < 1000 else ""  # 720p (Wan) büyütülürken keskinleştir
             vf = (f"scale={round(G * kx[ad][1])}:{round(Y * kx[ad][1])}:force_original_aspect_ratio=increase:flags=lanczos,"
                   f"crop={G}:{Y}:(iw-{G})*{kx[ad][0]}:(ih-{Y})*{kx[ad][2]}{keskin},fps={KLIP_FPS}")
+            if kx[ad][4]:  # 18 Ara (Melo 2.0): yatay kaynak kırpılmaz; kendi bulanık kopyası üst-alt dolgu olur.
+                # kz: ön görüntünün genişliği G'nin kaç katı (1 = tam sığar), kx yatay bölüm, dolgu: ön görüntü merkezinin y oranı
+                on_g = round(G * kx[ad][1] / 2) * 2
+                yer = kx[ad][4] if isinstance(kx[ad][4], (int, float)) and not isinstance(kx[ad][4], bool) else 0.45
+                vf = (f"split[a][b];[a]scale={G}:{Y}:force_original_aspect_ratio=increase,crop={G}:{Y},boxblur=30:3,"
+                      f"eq=brightness=-0.08:saturation=1.1[z];[b]scale={on_g}:-2:flags=lanczos,crop={min(on_g, G)}:ih:(iw-ow)*{kx[ad][0]}:0[o];"
+                      f"[z][o]overlay=(W-w)/2:'max(0,min(H-h,H*{yer}-h/2))'{keskin},fps={KLIP_FPS}")
             if KLIP_DOGRUDAN:  # 13 Ara: önbelleksiz; kare akışı kaynak mp4'ten doğrudan okunur (177 klipte önbellek ~3,5 GB istiyordu)
                 kaynak = klasor / "klipler" / f"{ad}.mp4"
                 uz = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(kaynak)],
@@ -731,6 +738,12 @@ class Sahne:
         """t anında c çekiminin görüntüsü (kamera hareketi uygulanmış, 1920x1080)."""
         if c.get("klip") and any((self.klasor / "_gecici" / f"klip_{c['klip']}.{u}").exists() for u in ("mkv", "json")):
             kare = self.klip_kare(c, t)
+            if c.get("zoom"):  # 18 Ara (Melo 2.0): klipte hafif yakınlaşma [başta, sonda], 1 = yok
+                p = min(max((t - c["bas"]) / max(c["bit"] - c["bas"], 0.01), 0.0), 1.0)
+                z = c["zoom"][0] + (c["zoom"][1] - c["zoom"][0]) * p
+                if z > 1.001:
+                    gen, yuk = G / z, Y / z
+                    kare = kare.resize((G, Y), Image.BICUBIC, box=((G - gen) / 2, (Y - yuk) / 2, (G + gen) / 2, (Y + yuk) / 2))
             return Image.blend(kare, self.siyah, c["karart"]) if c.get("karart") else kare
         g = self.gorsel(c)
         p = (t - c["bas"]) / (c["bit"] - c["bas"])

@@ -7,6 +7,7 @@ senaryo.json > "melo": {
   "cta": [4, 5]                          # bu cümleler boyunca ABONE OL düğmesi + beğeni eli + yükselen kalpler
 }
 """
+import pathlib
 import math
 import random
 
@@ -194,6 +195,21 @@ def yukleniyor_ciz(kare, cx, cy, boy, t):
     kare.paste(kat, (int(cx - boy / 2), int(cy - boy / 2)), kat)
 
 
+def zzz_ciz(kare, cx, cy, boy, t):
+    """18 Ara (Melo 2.0): uyuyan/donup kalan hayvanın üstünde sırayla yükselen beyaz 'Z' harfleri."""
+    yol = pathlib.Path(__file__).resolve().parent / "fonts" / "Baloo2-ExtraBold.ttf"
+    for i in range(3):
+        s = (t * 0.9 + i / 3) % 1.0  # her harf 1,1 sn'de yükselip kaybolur
+        b = int(boy * (0.45 + 0.35 * i / 2) * (0.7 + 0.3 * s))
+        f = ImageFont.truetype(str(yol), max(b, 8))
+        kat = Image.new("RGBA", (b * 2, b * 2), (0, 0, 0, 0))
+        ImageDraw.Draw(kat).text((b // 2, b // 4), "Z", font=f, fill=(255, 255, 255, int(255 * min(1, (1 - s) * 2.5))),
+                                 stroke_width=max(3, b // 14), stroke_fill=(0, 0, 0, int(220 * min(1, (1 - s) * 2.5))))
+        x = cx + boy * (0.1 + 0.32 * i) + 10 * math.sin(t * 3 + i)
+        y = cy - boy * (0.25 + 0.3 * i) - boy * 0.5 * s
+        kare.paste(kat, (int(x - b), int(y - b)), kat)
+
+
 def begeni_ikonu(boy: int) -> Image.Image:
     kat = Image.new("RGBA", (boy, boy), (0, 0, 0, 0))
     d = ImageDraw.Draw(kat)
@@ -252,6 +268,8 @@ class Ikonlar:
             for x, y in xy:
                 if tur == "yukleniyor":
                     yukleniyor_ciz(kare, x * self.G, y * self.Y, max(int(boy * o), 4), s)
+                elif tur == "zzz":
+                    zzz_ciz(kare, x * self.G, y * self.Y, max(int(boy * o), 8), s)
                 else:
                     sal = 6 * math.sin(s * 7)
                     _yapistir(kare, self._emoji(e, boy), x * self.G, y * self.Y, o, sal)
