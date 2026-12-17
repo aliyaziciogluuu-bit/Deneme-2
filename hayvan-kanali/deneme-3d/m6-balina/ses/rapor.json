@@ -42,11 +42,12 @@
   "uygun": true
  },
  "006": {
-  "yazi": "Uzun bir sırığın ucundaki özel bıçakla ağı uzaktan kestiler.",
-  "duyulan": "Uzun bir sırığın ucundaki özel bıçaklı ağ uzaktan kestiler.",
-  "hata": 2,
-  "sure": 4.08,
-  "uygun": false
+  "yazi": "Uzun bir sırığa takılı özel bir bıçakla, ağı uzaktan kestiler.",
+  "duyulan": "Uzun bir sıra takılı özel bir bıçakla ağı uzaktan kestiler.",
+  "hata": 1,
+  "sure": 4.5,
+  "uygun": false,
+  "tek_basina": true
  },
  "007": {
   "yazi": "Ve sonunda balina ağdan kurtuldu, yeniden özgürce yüzmeye başladı.",
