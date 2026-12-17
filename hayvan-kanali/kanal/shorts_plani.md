@@ -198,3 +198,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 
 - 17.12.2026 01:47 UYGULANDI: kanal sahibi m1b-kurt-yasli-kadin Shorts'unu yükledi ("Tamam, yükledim"); planlanan saat kanal sahibinde (öneri 17 Ara 13:00). 24 saat sonra izlenme ve izlemeye devam oranı istenecek.
 - 17.12.2026 15:23 Bahçe yılanı uzun 17 Ara 15:00'te yayında. Yayın günü işleri için PC komutu: kanal/pc_komut_yilan_yayin.md (sabit yorum + güvenlik satırı, 3 yılan Shorts İlgili video, semender ve kangal bitiş ekranı → yılan; boz_ayi_3 Görev 6d–6e'nin yerine). Örümcek (12) teslim edilmiş, Studio'da 19 Ara 18:00 planlı (onaylar/12-ev-orumcegi.md); 19 Ara'da yılan bitiş ekranı → örümcek.
+- 17.12.2026 16:29 KARAR (kanal sahibi "kurdu 25 Aralık'a planla"): 20-kurt uzun → **25 Ara Cuma 18:00** (o gün 12:00 Shorts + 18:00 kurt = 2 yayın; leylek 24 Ara, kirpi 27 Ara). Komut: kanal/pc_komut_kurt.md U7 = Planla 25 Ara 18:00.

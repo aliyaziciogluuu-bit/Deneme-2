@@ -1,5 +1,5 @@
 # PC Claude — KURT KOMUTU (güncel: 17.12.2026 13:46, v1)
-Kurt uzun videosunu yükleme. Tarih kanal sahibinin onayını bekliyor: video şimdilik TASLAK (Özel) kalır; tarih gelince K7 güncellenir.
+Kurt uzun videosunu yükleme. Tarih ONAYLANDI (17.12.2026 16:29, kanal sahibi "kurdu 25 Aralık'a planla"): **25 Aralık 2026 Cuma 18:00**. Drive'daki YUKLEME_LISTESI'nde tarih yazmıyorsa bu komut geçerlidir.
 
 ```
 YouTube Studio (masaüstü), kanal: Avludaki Komşular. Saatler İstanbul saati.
@@ -22,8 +22,8 @@ U3) Kitle: "Hayır, çocuklar için yapılmadı". Değiştirilmiş/sentetik içe
 U4) Altyazı: Türkçe, kurt-altyazi.srt → "Zamanlamalı dosya yükle", yayınla.
 U5) Bölümler açıklamadaki saatlerden otomatik gelir; bir şey yapma.
 U6) Bitiş ekranı (son 16 sn): video öğesi = boz ayı videosu ("Ayı Saldırısı: Efsaneler ve Milli Parklardan Gerçek Anılar") + abone ol öğesi.
-U7) Görünürlük: ŞİMDİLİK "Özel" (taslak) bırak, KAYDET. Tarih kanal sahibi onaylayınca bu satır güncellenecek.
+U7) Görünürlük → Planla → 25 Ara 2026 Cuma 18:00 (İstanbul saati) → PLANLA. "Şimdi yayınla" YOK, "Herkese açık" YOK. (Video önceki komutla Özel yüklendiyse yeniden yükleme; yalnız Görünürlük → Planla yap.)
 
 === RAPOR ===
-U0–U7 her biri yapıldı/yapılamadı; İçerikler'de kurt satırının ekran görüntüsü (Özel).
+U0–U7 her biri yapıldı/yapılamadı; İçerikler'de kurt satırının "Planlandı: 25 Ara 2026 18:00" ekran görüntüsü.
 ```

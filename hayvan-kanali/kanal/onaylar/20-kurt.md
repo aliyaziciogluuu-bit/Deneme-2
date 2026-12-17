@@ -43,3 +43,4 @@
 
 - 17.12.2026 13:35 Yeniden puanlama (iyileştirilmiş video, yeni RET turu değil): metin editörü ONAY (kanca 8, anlatım 9, başlık 8); kalite kontrol ONAY (ses 8, görsel 8, teknik 9). Bilgi kontrol tur 2: doğruluk 8, güvenlik 8. puan.py tur 2: **81,6 → TESLİM** (Shorts yok). Yönetici adımı atlandı (iki denetçi ONAY + puan ≥80; patron kararı). Son kontrol 15/15 (174/174, 883 sn). teslim.py: 6 dosya doğrulandı → teslim/20-kurt. drive_parca: 103 dosya (video 96 parça). Drive yüklemesi başladı. Açık: kanal sahibi 14:12 civarı "Boran'ın" (C171) dinlesin; yayın tarihi kanal sahibinde.
 - 17.12.2026 13:46 Drive yüklendi (1d7S9Oh6CZTyMBJ9QV2oS12NCGg51lbt3, 103 dosya, boyut doğrulandı). PC komutu: kanal/pc_komut_kurt.md (tarih onayı bekleniyor; şimdilik Özel).
+- 17.12.2026 16:29 Kanal sahibi: "Boran doğru duyuluyor" (C171 dinleme onayı, yeniden seslendirme yok). Tarih KARARI: 25 Ara 2026 Cuma 18:00; pc_komut_kurt.md U7 güncellendi, senaryo.json yayin.uzun yazıldı.
