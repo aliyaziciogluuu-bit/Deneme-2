@@ -235,3 +235,5 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 ### 17.12.2026 21:16 — Komik Melo adayları (Pexels, gerçek görüntü)
 - Kanal sahibi: Melo'nun "köpek karate biliyor" gibi komik viraller de olsun; yunus için e-posta yazılmayacak.
 - Adaylar: (1) arka ayakları üstünde 15 sn "dans eden" kaniş — Anna Bondarenko; (2) karton kutuda boğuşan iki kedi, 40 sn — aslı aydoğdu; (3) zıplayıp tos vuran oğlaklar, 70 sn — Mehmet Altıntaş. Yedek: sahibinin sırtına zıplayan husky (ArtHouse Studio), koltuk altından oyuncak kapan kedi (nilay ortanca).
+
+- 17.12.2026 22:07 — Kanal sahibi m7 "Dans eden kaniş" (komik Melo Shorts) kendi kararıyla şimdi (17 Ara ~22:07) yayınlıyor. Bugünkü 6. yükleme; geç saat ve yığılma riski anlatıldı. Veri: 18 Ara öğlen kediyle birlikte okunacak.
