@@ -26,3 +26,9 @@ YouTube 15 Temmuz 2025'te "tekrarlayan içerik" kuralının adını "özgün olm
 ## 15 Aralık 2026 – 3 hit video izlendi
 Ayrıntı: `analiz/2026-12-15_rakip_izleme.md`. Özet: hitlerin hepsi tek sabit çekim, yazısız, hafif müzikli (piyano/ninni);
 başlıkta duygu kancası; kazanan sahneyi numaralı seri yapma; 1,5–3 saatlik videolar da milyon izleniyor.
+
+## 17 Aralık 2026 – strateji oturumundan gelen rakip taraması (bilgi)
+- Cozy Dream Window'da yeni patlayan video: "(NO ADS) Cozy Winter Bedroom with Snowfall | Soft Piano & Warm Fireplace for Sleep". Formül bizim 35 piyano denemesiyle hemen hemen aynı.
+- Calmed By Nature "Christmas at the Train Station Cafe [NO AI]" +76 bin; Lofi Girl "christmas lofi 🎄 8 hours" +128 bin.
+- Nişte "[NO AI]" etiketi yükseliyor. Bizim içeriğimiz yapay zekâ ile üretildiği için bu etiket kullanılmaz (kural 11 zaten yasaklıyor).
+- Bu haftanın en güçlü bileşimi: Noel + piyano/caz + belirli bir yer (yatak odası, kafe, kulübe). Deney 1 kararı 23 Aralık'ta.
