@@ -33,6 +33,8 @@ Kanal sahibi Türkçe, teknik değil, sonuçları merak ediyor ve emek/bütçe k
 ## Kıyas tablosu (güncel tut; en iyi sonuçlar)
 | Platform | Video | Süre | Sonuç |
 |---|---|---|---|
+| YouTube | Boz ayı Shorts (uzun videodan, 16 Ara) | 26 sa | 2,1 B, +3 abone, kanal Shorts ortalamasının 3,3 katı |
+| YouTube | Melo kurt m1b (gerçek görüntü, kadın ses) | 7 sa | 1,1 B, +5 abone, 4,2 kat |
 | YouTube | Hapşırık (Zack + Beluga açılışı) | 33 sa | 1,7 B, izlemeye devam %59,1 (1 günde 1,3 B; 84 dk'da yalnız 31!) |
 | YouTube | Dil–direk (Zack) | ~2 gün | 1,5 B, ort. %77,2, izlemeye devam %71,3 (kanal rekoru) |
 | YouTube | Kedi dili (Zack, yazılı kapak) | 3 sa 16 dk | 1,1 B, %66,4, 1/10 |
