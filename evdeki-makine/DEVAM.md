@@ -152,3 +152,8 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 | emU2 Petek Neden Isınmaz? | 29 Ara 19:30 | youtu.be/AJEoJGJ2Ct0 |
 - em4'ün YouTube'daki başlığı "Kombi Basıncı Neden Düşer? 🔥" (yukleme.txt'teki "…Su Nereye Gidiyor?" değil). Veri eşlemesinde bu ad kullanılır.
 - "Azalıyor" yorumuna kanal cevabı yazılmış (taslakla aynı). Tekrar yazılmadı.
+
+## Strateji notu (17 Ara, rakip taraması — yalnız bilgi)
+- Güvenlik efsanesi kalıbı ("X seni korumaz mı?") rakipte patladı. Aday: "Sigorta seni korumaz mı? Asıl koruyan kaçak akım rölesi" — tamir tarifi yok, yalnız "neden"; önce em-guvenlik-denetci + HM testi, sonra kanal sahibine sorulacak.
+- "… içinde ne var?" kalıbı çalışmaya devam ediyor (aday: genleşme tankının içi).
+- İlk Shorts 800–2.000 izlenme, abone dönüşümü düşük → kapanış sorusunu seriye bağlama ("sıradaki cihaz hangisi?") denenebilir; tek değişken kuralıyla.
