@@ -1,0 +1,37 @@
+# 20-kurt onay kaydı
+- 16.12.2026 21:54 Tur 1 bilgi kontrolü: KARAR RET (doğruluk 6, güvenlik 6). 30 madde: 20-kurt/bilgi_kontrol_tur1.md. Düzeltme senaryoya → tur 2.
+- 16.12.2026 21:56 Senarist 30 maddeyi uyguladı (202 cümle, ~17:42, metin kontrol 0 hata). Tur 2 bilgi kontrolüne gönderildi.
+- 16.12.2026 21:57 KARAR (kanal sahibi): "Rakiplerin dışındaki yapılan hiç bir şeyi onaylamıyorum." → anlatımda sözlü atıf (uzmana/rehbere/makaleye göre, kurum adı) yok; çekince kelimeyle; güvenlik ≤3 kısa cümle; atıf ve kurum açıklama/ekran kartında. Senariste verildi.
+- 16.12.2026 22:00 Tur 2 bilgi kontrolü: KARAR ONAY (doğruluk 8, güvenlik 8), şart: C186 kaynaksız 'çoğu zaman kurt kendisi uzaklaşıyor' → patron düzeltti: 'Koşmuyor, sırtını dönmüyor, dik durup sesini yükseltiyorsun; kurt çok yakınsa yüzü ona dönük yavaşça geri çekiliyorsun.' (NPS romo/noca/yell). metin_kontrol 0/0. Öneri (zorunlu değil): başlık 'Kıyısına Kadar Yaklaşıyor' → kanal sahibine soruldu.
+
+## 17.12.2026 00:08 – Melo biso tarzı 2 deneme Shorts
+- Kanal sahibi onayı: 2 deneme Shorts, ≈0,5 $ seslendirme, ortada kalp çağrısı. Şart: gerçek görüntü.
+
+## 17.12.2026 00:54 – Melo eksiklerinin tamamı onaylandı
+- Kanal sahibi: "Neden ayni sekilde yapmadinki hepsini yap eksiksiz". m1-kurt-yasli için 1–7 hepsi: ilk karede kırmızı ok, CTA animasyonu (ABONE OL + beğeni + kalpler), BÜYÜK turuncu-sarı altyazı, kanal adı filigranı, ding/pop, duygusal kapanış cümlesi (≈0,01 $), olayı gösteren yapay zekâ klibi (≈1 $). Ses erkek kalır.
+
+- 17.12.2026 01:08: m1-kurt-yasli Melo eksikleri tamamlandı (1–7): ilk 2,5 sn kırmızı ok, 5–6. cümlede ABONE OL + 👍 + kenarlarda yükselen ❤️, BÜYÜK turuncu-sarı karaoke altyazı, @AvludakiKomsular imzası, ding (CC0) + pop, kapanış "Bu hikâye kalbinize dokunduysa bir beğeni bırakın.", olay için 2 Kling klibi (≈0,70 $), 2–3 sn kesme temposu. Son kontrol: BÜTÜN TESTLER GEÇTİ, 10/10 cümle, 0/78 fark. Süre 44,6 sn. Değiştirilmiş içerik: Evet.
+
+- 17.12.2026 01:24: Kanal sahibi kadın sesli karşılaştırma sürümünü onayladı (≈0,10 $): deneme-3d/m1b-kurt-yasli-kadin, ses Sulafat, 7–8. cümlede "kemik".
+
+- 17.12.2026 01:34: m1b-kurt-yasli-kadin hazır (Sulafat, 41,3 sn). Son kontrol: BÜTÜN TESTLER GEÇTİ, 10/10, 0/77 fark ("beğeni"→"beyni" duyulan son cümle yeniden okutuldu). Kanal sahibi erkek/kadın sürümleri karşılaştıracak.
+
+- 17.12.2026 01:39 KARAR (kanal sahibi "Kadın sesli olanı yükleyelim"): m1b-kurt-yasli-kadin yüklenecek; erkek sesli m1-kurt-yasli yüklenmeyecek. Öneri 17 Ara 13:00 Planla (günün 4. yayını; kanal sahibi şimdi paylaşmak istedi). Değiştirilmiş içerik Evet, çocuklara özel Hayır. Ses kararı: Melo tarzı duygusal hikâyelerde kadın ses (Sulafat).
+
+- 17.12.2026 01:47 UYGULANDI: kanal sahibi m1b-kurt-yasli-kadin Shorts'unu yükledi ("Tamam, yükledim"); planlanan saat kanal sahibinde (öneri 17 Ara 13:00). 24 saat sonra izlenme ve izlemeye devam oranı istenecek.
+
+## 17.12.2026 02:24 – 20-kurt seslendirme kontrolü
+- KONTROL ET 7 cümle large-v3 ile ikinci kez dinlendi. 057, 126, 049: yalnız ses tanıma yazım farkı (temiz). 020, 050, 052, 160 yeniden okutuldu (≈0,04 $, 3 $ seslendirme onayı içinde): 050 ve 052 fark 0. 020 "alacasından" → "alacısından", 160 "ağarırken" → "ağrırken" duyuluyor (nadir kelime / ünlü kısalması); dinleme listesine.
+
+- 17.12.2026 03:43: 20-kurt son kontrol 1. tur: 15 cümle KALDI, açıklama 7276 karakter. 154 senaryo yazım hatası düzeltildi (yüreyebiliyor → yürüyebiliyor; ses doğruydu). Yeniden seslendirme: 005 008 021 051 053 117 122 134 172 180 (≈0,10 $, 3 $ onayı içinde). 037/010/110/160 ses tanıma yazım farkı.
+
+- 17.12.2026 04:36: 20-kurt son kontrol 2. tur: 195/198. 037 test düzeltmesi (km² → kilometrekare, seslendir_bulut.sade). 160 "Gün ağarırken" → "Gün doğarken" (6 denemede ağrırken/ağırırken; anlam aynı). 010 ve 160 yeniden seslendirme (≈0,02 $).
+
+- 17.12.2026 06:20 Tur 1 metin editörü: KARAR RET (kanca 6, anlatım 7, başlık 6). Ana maddeler: C8–C9 kurum adı/atıf ve C19–C27 yöntem-sayı yığını ilk 2 dk (madde 14/16); C106–C112 ve C127–C141 Boran'sız bloklar; kapanış C195–C197 sözlü yorum sorusu + "Sıradaki komşu" (madde 13, TEKRAR EDEN KUSUR); C158/C160 kurgu-gerçek karışması (Sarıkamış–Bolu/Düzce); "Amerika'daki parkta" ~22 kez; kapak A "Mavi gözlü yavru" görselle çelişiyor; açıklamada temsilî cümle iki kez, "Mümkünse uzaktan izle" düşmüş. Kalite kontrol raporu bekleniyor; düzeltmeler tek turda yapılacak.
+- 17.12.2026 06:22 Tur 1 kalite kontrol: KARAR RET (ses 8, görsel 6, teknik 8). Ana maddeler: aynı 5–6 kurt klibi 16 dk'da 3'er kez (hedef ≤2); çitli/hayvanat bahçesi izlenimli beyaz kurtlar (3:20, 7:05); 11:40 "köyün ışıkları"nda el fenerli insan; Çin tarzı karlı köy (10:50/13:20/16:15); kapak A alt yazı görselle çelişiyor ve B/C aynı fotoğraf (TEKRAR EDEN KUSUR); açıklamada temsilî cümle iki kez. Düzeltme turu 2 (son tur): senaryo (senarist), yeni görüntü (kanal sahibi onayı gerekir), çekim planı, kapaklar.
+- 17.12.2026 06:25 Tur 2 senaryo düzeltmesi (senarist): 198 → 181 cümle, metin_kontrol 0 hata. Ses yeniden eşlendi: 147 cümle eski kayıttan, 34 cümle yeniden seslendirilecek (≈0,35 $, 3 $ seslendirme onayı içinde). Eski kayıtlar ses_tur1/ altında. Bütün sahne kayıtları (sahne_NN.wav) silinen cümleleri içerdiği için kaldırıldı → cümle dosyalarıyla kurulum.
+- 17.12.2026 07:08 Tur 2 çekim planı (yapımcı): 109 çekim, n=181. Çit/zincir, el fenerli insan, Çin köyü, ensesi görünen beyaz kurt çıkarıldı. Ama 48 kullanılabilir dosya yetmiyor: 18 klip 3 kez (yol_a 4), çekimler 12 sn'ye kadar uzadı, orta bölüm (C49–C130) kurtsuz uzun bloklar, gece klipleri fazla karanlık. Patron kararı: bu hâliyle denetime göndermek son turu yakar → kanal sahibinden yeni görüntü (vidIQ) onayı bekleniyor.
+
+- 17.12.2026 09:22 – Tur 2 görüntü: vidIQ'da 18 kredi ile 18 arama (yürüyen, koşan, uluyan, karda, gece, yavru, su içen vb.). Pexels'teki gri kurt havuzu tükenmiş: 10 gerçek gri kurt klibinin hepsi zaten footage/'da. Yeni çıkanlar beyaz/kutup kurdu (sınır var) ya da husky köpek (kullanılmaz). Commons 429 (yalnız bekleniyor). Karar kanal sahibine soruldu.
+
+- 17.12.2026 09:29 – Kanal sahibi onayı ("Evet çıkar, kurtta hikâye erken başlasın"): boz ayı kopma haritasına göre yol haritası cümleleri çıkarıldı: eski C5 "Bu soruyu dört izden süreceğiz…" ve eski C11 "Yolda, ulumanın kilometrelerce…". 181 → 179 cümle; ses/ yeniden numaralandı (yeniden seslendirme yok, 0 $), rapor.json eşleşmesi doğrulandı (179/179 uygun), abone_dugmesi [13,101] → [11,99]. metin_kontrol 0 hata, 1 uyarı. Hikâye ~13 sn erken başlıyor. Yedek: scratchpad/yedek_20kurt_181. kaynak_eslesme.md numaraları eski (C6+ 1, C12+ 2 kayar) – teslimden önce güncellenecek.

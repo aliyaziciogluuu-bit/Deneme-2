@@ -238,3 +238,75 @@ lciepub.nina.no, brage.nina.no, agris.fao.org, journals.tubitak.gov.tr, nabu.de,
 - National Park Service, North Cascades NP. Wildlife Safety. https://www.nps.gov/noca/planyourvisit/wildlife-safety.htm
 - Animals (2022) 12(10):1260. Wolf Dispersal Patterns in the Italian Alps and Implications for Wildlife Diseases Spreading. doi:10.3390/ani12101260 https://pmc.ncbi.nlm.nih.gov/articles/PMC9137635
 - İkincil (yalnız aralığı/bağlamı doğrulamak için): en.wikipedia.org Wolf, Slavc, OR-7, KuzeyDoğa, Wolf attack.
+
+---
+
+## Ek araştırma (16.12)
+
+Hazırlayan: senarist, 16.12.2026 (20-kurt uzatma işi). Yöntem: curl ile açıldı, alıntı sayfa metninden. 403 verenler adres değiştirilmeden "açılamadı" yazıldı. Yeni bilgiler 20-kurt kaynak_eslesme.md'de B kodlarıyla (B1–B22) geçer.
+
+### E1. NPS, "Wolf Ecology Basics" **[AÇILDI]** https://www.nps.gov/articles/life-of-a-wolf.htm (son güncelleme 23.01.2025)
+- "Wolves usually rear their pups in dens for the first six weeks. Dens are often used year after year, but wolves may also dig new dens or use some other type of shelter, such as a cave." (B1)
+- "Pups are born in early spring and are cared for by the entire pack." (B1b)
+- "Often, after 1 or 2 years of age, a young wolf will leave the area where they were born unless a space is created by the death of an older wolf." (B3)
+- "Lone dispersing wolves have traveled as far as 500 miles in search of a new home." (B4; senaryoda kullanılmadı, 1552'nin 775 mili zaten var)
+- "Wolves may travel as far as 30 miles in a day. Although they usually trot along at 5 mph..." (B5; 30 mil ≈ 48 km)
+- "Territory size seems to be dependent on the density and availability of prey." / "neighboring territories may overlap. However, while the same area may be used by several packs, use will not occur at the same time." (B7, B8)
+- "Wolves howl more frequently in the evening and early morning, especially during winter breeding and pup rearing." / "Biologists do not know all of the reasons why wolves howl, but they may do so before and after a hunt, to sound an alarm, and to locate other members of the pack when separated." (B9)
+- "The term 'alpha' originates from studies of wolf social dynamics in captive wolf packs. In nature, wolf packs are a family unit, consisting of a mated pair and their offspring." (alfa efsanesi için NPS'den ikinci resmî doğrulama)
+- Uyarı: aynı sayfa "up to 45 miles per hour" diyor; Yellowstone sayfası 35 mil. Hız için Yellowstone (35 mil = 56 km/s) kullanıldı.
+
+### E2. NPS Yellowstone, "Why Wolves Howl" (D. Mech) **[AÇILDI]** https://www.nps.gov/articles/why-wolves-howl.htm
+- "Howling is four times more common in February than in May ... We abstracted this pattern from more than 11,000 howls noted over a 10-year period by Yellowstone Wolf Project's Rick McIntyre." (B10)
+- "wolves have an amazing ability to distinguish differences in harmonic overtones in each other's howls, which makes individual recognition possible from a distance" (araştırma çoğunlukla esaretteki kurtlarla; B11, çekinceli: "olanak veriyor olabilir")
+- "Foreigners answered increasingly more often than pack mates from October ... to the end of February ... Then, abruptly, ... almost all answers throughout the denning and summer seasons are by pack mates." / "Summer is a time of relative between-pack harmony on the range, and fall and winter is a time of territorial and mate-finding tensions." (B13)
+- "We have seen howling lead to several other wolf deaths. It is quite clearly a two-edged sword." (B14; ölüm ayrıntısı anlatılmadı, yalnız "iki ucu keskin")
+
+### E3. NPS Yellowstone Science 24-1, "Territoriality and Inter-Pack Aggression" (Cassidy ve ark.) **[AÇILDI]** https://www.nps.gov/yell/learn/ys-24-1-territoriality-and-inter-pack-aggression-in-gray-wolves-shaping-a-social-carnivores-life-history.htm
+- "They scent-mark within territories and along boundaries, and these scents can be detected by other wolves for 2-3 weeks (Peters and Mech 1975). They also howl, to signal their location and strength to neighboring packs." (B15)
+- "The most efficient pack size for successful elk hunting is only four wolves (MacNulty et al. 2012)" (B18)
+- "female wolves come into estrus only once per year for about a week (Asa et al. 1986)" (B19)
+- "They will often disperse in same-sex cohorts. These pack mates, typically siblings, look to join an opposite sex individual or, even better, a cohort of opposite sex wolves. Most packs in Yellowstone have formed this way." (B17)
+- "a pack with one more wolf than its opponent has 140% higher odds of winning" (senaryoda kullanılmadı)
+
+### E4. NPS Yellowstone Science 24-1, "Motherhood of the Wolf" (Stahler) **[AÇILDI]** https://www.nps.gov/yell/learn/ys-24-1-motherhood-of-the-wolf.htm
+- "pup survival was enhanced with increasing pack size ... the positive influence of helpers was strongest for small packs, indicating there is a threshold below which packmates are critical to breeder success." (B22)
+- "Wolves are true cooperative breeders, with the care of offspring performed by both parents, as well as by other pack members." (B23)
+- "gray females had a 25% greater litter survival than black females. While the mechanism for this effect is currently unclear..." (B25)
+- "In Yellowstone, as in most wolf systems, breeding occurs between January and March. Following a 61-63 day gestation period, offspring are born underground in dens by late April." (A17'yi destekler)
+
+### E5. NPS Yukon-Charley Rivers (Alaska), "Wolf Collar Videos" **[AÇILDI]** https://www.nps.gov/yuch/learn/photosmultimedia/wolf-collar-videos.htm
+- "This video shows a view form a yearling female wolf's perspective as she attends pups with the breeding female on June 3rd. Pups are seen nursing from the breeding female and are less than a month old." (B26)
+- "A breeding male plays with a month-old wolf pup at the den site." (B26b)
+
+### E6. Durdu & Nacar (2026), Samsun OMÜ Kurupelit yerleşkesi fotokapan **[AÇILDI]** J. Anatolian Environ. Anim. Sci. 11:1–9, doi 10.35229/jaes.1896567, https://dergipark.org.tr/tr/download/article-file/5752697
+- "A systematic survey was conducted between 1.10.2025 and 10.02.2026, utilising three passive infrared (PIR) camera traps." / "the Grey wolf (Canis lupus) ... at an elevation of only 180 metres above sea level." (B27)
+- "Two distinct individuals were recorded in the same video frame simultaneously at Area 5" / "the Grey wolf and Marten were each recorded only once (n=1) ... the actual likelihood of an encounter during the 132-day survey period was significantly limited." / "The individuals appeared to be in good physical condition with no visible signs of mange." (B27)
+
+### E7. Tokmak & Ambarlı (2018), Bolu–Düzce kurt habitat tercihi **[AÇILDI]** Ormancılık Araştırma Dergisi 5(2):169–175, doi 10.17568/ogmoad.416026, https://dergipark.org.tr/download/article-file/481311
+- "kurtlar deniz seviyesinden 535 m ile 1.855 metreleri arasında ortalama olarak 1.196±53 m yükseklikte, çoğunlukla 1.100 m üzerinde kaydedilmiştir (% 70). Ormancılık faaliyetlerinin (kesim, sürütme vb.) devam ettiği hiçbir alanda kurt varlığı tespit edilememiştir." (B28)
+- "Çalışmamızda kurtlar genellikle 1.100 m üzerinde, ibreli ormanları ve 50 dereceden daha yüksek eğimli kuzey bakıları ve özellikle insan etkisinden uzak alanlarda bulunmayı tercih etmektedir." (B28)
+- "Haziran-Aralık 2017 arasında ... 350 km orman yolunda ... 80 adet kurt dışkısı tespit edilmiştir." (B28b)
+
+### E8. Frangini ve ark. (2025), Salento (İtalya) kurt yeniden yerleşimi **[AÇILDI]** Animals 15(13):1958, doi 10.3390/ani15131958, https://pmc.ncbi.nlm.nih.gov/articles/PMC12249287/
+- "After more than 100 years, grey wolves have returned to the Salento Peninsula in southern Italy—a region heavily shaped by human activity and with few wild prey species." / "By the end of this study, they had more than doubled the number of occupied areas" (2014–2024) (B29)
+- "During 1402 camera-trap nights, wolves and wild prey species displayed primarily nocturnal activity, reducing overlap with human presence" / "wild species (i.e., the wolf, the red fox, the badger and the beech marten) exhibited crepuscular and nocturnal activity ... people and wild boar were mostly diurnal" (B29b)
+- "scat analysis showed they often fed on farm animals and pets, but also on some wild animals" / "highlights the importance of long-term monitoring and careful management to help people and wolves coexist." (B29c)
+- "After centuries of persecution, large carnivores have faced a notable recovery in Europe, re-occupying many areas of their former ranges." (B29d)
+
+### E9. Mengüllüoğlu ve ark. 2019 (PMC6708370) yeniden açıldı **[AÇILDI]**
+- Özet: "The gray wolf is making a comeback in many habitats in central Europe, where it has been once extirpated. ... In Anatolia ... it has never been extirpated and lived in sympatry with humans." (A3b)
+- "Wolves can help mitigate human-wildlife conflict regulating wild boar numbers, the most common conflict-causing ungulate species in Anatolia." (B30)
+- "we covered the wildlife trails and dirt roads ... and collected 28 wolf faeces. Eighty-one wolf faeces at NM were collected mainly at wolf territorial marking sites" (B31)
+- "during winters 2014–2015 and 2016–2017 snow cover stayed more than one month above 1,000 m asl" (Nallıhan dağları; B32)
+
+### E10. Ölmez & Demirbaş 2024 yeniden açıldı **[AÇILDI]**
+- "Araştırmalara göre C. lupus'un Türkiye'deki dağılımının büyük ölçüde yükseklik, av kaynaklarının zenginliği ve insan etkisine bağlı olduğu belirtilmiştir." (B33)
+
+### E11. Açılamadı / kullanılmadı
+- KuzeyDoğa Derneği (kuzeydoga.org): 403, açılamadı. (Arama özetinde "resmî sitesi artık kuzeydoga.net" yazıyordu; adres değiştirilip denenmedi.)
+- environment.ec.europa.eu (Avrupa Komisyonu Büyük Etoburlar sayfaları): 403, açılamadı. Avrupa'daki geri dönüş yalnız PMC'deki iki açık makaleye (E8, E9) dayanır; Avrupa'daki toplam kurt sayısı yazılmadı.
+- haberturk.com (Kars uydu vericisi haberi): 403. animalbehaviorandcognition.org (Ausband 2021, yavru bakıcılığı): 403. smithsonianmag.com: ağ dışı.
+- Serbestoğlu & Ayaz 2025 (Yamanlar, Commagene J. Biol. 9(2), dergipark article-file/4576542) **[AÇILDI]**: yeni bir şey eklemedi; metinde "kurt sayısı 5000–7000 (Can 2004) ve düşüş gösteriyor" ifadesi var, bu Mengüllüoğlu'nun 6000–8000 tahminiyle çeliştiği için kullanılmadı (yalnız bilgi notu).
+- Çakmak & Kaşıkçı (2025), Burdur–Isparta–Antalya çoban köpeği anketi (dergipark hayuretim/1770098) **[AÇILDI, özet]**: yetiştirici zarar yüzdeleri ve parasal kayıp var; saldırı sayısı yasağı ve alarm dili nedeniyle kullanılmadı.
+- NPS "yavrular birbiriyle oynar" için ayrı bir NPS sayfası bulunamadı; oyun bilgisi yalnız Yukon-Charley videosundan (B26b).

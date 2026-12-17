@@ -1,0 +1,73 @@
+{
+ "000": {
+  "yazi": "Sürünün en yaşlı kurdu bir sabah ayağa kalkamadı.",
+  "duyulan": "Sürünün en yaşlı kurdu bir sabah ayağa kalkamadı.",
+  "hata": 0,
+  "sure": 3.55,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Sürü ava çıktı ve onu ağaçların altında tek başına bıraktı.",
+  "duyulan": "Sürü ava çıktı ve onu ağaçların altında tek başına bıraktı.",
+  "hata": 0,
+  "sure": 4.48,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Yaşlı kurt saatlerce sürünün gittiği yolu izledi.",
+  "duyulan": "Yaşlı kurt saatlerce sürünün gittiği yolu izledi.",
+  "hata": 0,
+  "sure": 3.34,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Ama asıl sürpriz akşamüstü yaşandı.",
+  "duyulan": "Ama asıl sürpriz akşamüstü yaşandı.",
+  "hata": 0,
+  "sure": 2.48,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Ama önce, hayvanları sevmeyenler geçebilir.",
+  "duyulan": "Ama önce hayvanları sevmeyenler geçebilir.",
+  "hata": 0,
+  "sure": 2.9,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Hayvan dostları beğenip yorumlara bir kalp bıraksın.",
+  "duyulan": "Ayvan dostları beğenip yorumlara bir kalp bıraksın.",
+  "hata": 1,
+  "sure": 2.88,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Sürüden genç bir kurt, ağzında bir kemikle geri döndü.",
+  "duyulan": "Sürüden genç bir kurt, ağzında bir kemikle geri döndü.",
+  "hata": 0,
+  "sure": 3.68,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Kemiği yaşlı kurdun önüne bıraktı ve yanına uzandı.",
+  "duyulan": "kemiği yaşlı kurdun önüne bıraktı ve yanına uzandı.",
+  "hata": 0,
+  "sure": 3.4,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Çünkü kurt sürüsü çoğu zaman bir ailedir; anne, baba ve yavruları.",
+  "duyulan": "Çünkü kurt sürüsü çoğu zaman bir ailedir, anne, baba ve yavruları.",
+  "hata": 0,
+  "sure": 4.84,
+  "uygun": true
+ },
+ "009": {
+  "yazi": "Bu hikâye kalbinize dokunduysa bir beğeni bırakın.",
+  "duyulan": "Bu hikaye kalbinize dokunduysa bir beğeni bırakın.",
+  "hata": 0,
+  "sure": 3.42,
+  "uygun": true,
+  "tek_basina": true
+ }
+}

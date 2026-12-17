@@ -539,3 +539,19 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 
 ## 16.12.2026 21:02 Araştırmada captcha
 - Senarist ajanı pmc.ncbi.nlm.nih.gov'da reCAPTCHA sayfası alınca adresi değiştirip yeniden istedi. Kural: captcha/bot sayfası gelirse adres oynatılarak yeniden denenmez; kaynak "açılamadı" diye işaretlenir. Ajan görevlerine bu cümle eklenecek.
+
+## 16.12.2026 21:57 Kanal sahibi kuralı: yalnız rakip yöntemi
+- "Rakiplerin dışındaki yapılan hiç bir şeyi onaylamıyorum." Anlatımda sözlü kaynak/uzman/kurum atfı yok (buyume_kurallari 14); çekince kelimeyle ("tahminen", "bazen", "olabilir"); güvenlik tavsiyesi en çok 3 kısa cümle, hikâye içinde, "sen" diliyle; atıf ve kurum adı açıklama ve ekran kartı küçük satırında. Bilgi kontrolcüsü düzeltme önerirken bu biçimde önerir.
+
+## Kanal sahibi kararı: Melo biso kalıbı + GERÇEK görüntü (17.12.2026 00:08)
+- Kanal sahibi Melo biso kalıbını onayladı: "kesinlikle yapalım ama en can alıcı nokta gerçek görüntüler".
+- Kalıp: tek hayvanın duygusal ve GERÇEK hikâyesi; ilk cümlede olay; "asıl sürpriz bundan sonra" köprüsü; ortada kalp çağrısı ("hayvan dostları yorumlara bir kalp bıraksın"); duygusal kadın sesi; piyano; kelime kelime karaoke altyazı; emojili başlık; 20–60 sn.
+- Görüntü yalnız gerçek kamera görüntüsü: kamu malı (NPS, USFWS vb. ABD kamu kurumu), CC0, CC BY, Pexels. Başkasının viral videosu YOK, yapay zekâ görüntüsü YOK.
+- Hikâye uydurma olmaz: anlatılan olay görüntüdekiyle aynı ya da belgelenmiş gerçek olay olmalı. Melo biso'nun uydurma hikâyeleri yorumlarda "kurgu/yalan" diye yakalanıyor.
+- Ortadaki kalp çağrısı bu Shorts türü için izinli (önceki "sözlü abone çağrısı yok" kuralının istisnası).
+- 17.12.2026 00:10 Kanal sahibi: "Birebir bu kanalın yaptıklarını yapalım." Uygulama: ses, müzik, altyazı, kesme hızı, hikâye yapısı, ortada kalp çağrısı, emojili başlık, süre, her gün 15:00 yükleme BİREBİR. İki istisna (yasal ve kanal güvenliği): başkasının videosu izinsiz kullanılmaz (telif), hikâye uydurulmaz (yanıltıcı içerik). Görüntü kamu malı / CC0 / CC BY / Pexels ya da sahibinden yazılı izin veya ücretli lisansla.
+- 17.12.2026 00:15 Seslendirme yarıda kalınca düz yeniden başlatma, uygunluk kuralı sıkı olduğu için bitmiş sahneleri de yeniden okutur (para). Yarım kalan işte HER ZAMAN `seslendir_bulut.py <klasör> --sahne <kalanlar>` kullan; uzun işi en az 2 saatlik süre sınırıyla başlat.
+
+## 17.12.2026 01:08 – Melo tarzı katmanlar (melo.py)
+- senaryo.json "melo": {"altyazi": true, "imza": "@AvludakiKomsular", "ok": {"uc": [x,y], "kuyruk": [x,y], "sure": 2.5}, "cta": [cümle, cümle]} ile açılır. Kalpler yalnız kenarlarda (yüzü örtmesin). Freesound sesleri çoğu zaman kısık gelir: efekt dosyasının tepe düzeyini -1 dB yap, sonra senaryo db ile ayarla.
+- efekt_ekle yalnız "sfx" değiştiyse yeniden kurgu gerekmez; video_efektsiz.mp4 dokunulup (touch) yeniden çalıştırılabilir.
