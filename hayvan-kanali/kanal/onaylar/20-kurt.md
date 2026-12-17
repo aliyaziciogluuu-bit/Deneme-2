@@ -26,3 +26,5 @@
 - 17.12.2026 03:43: 20-kurt son kontrol 1. tur: 15 cümle KALDI, açıklama 7276 karakter. 154 senaryo yazım hatası düzeltildi (yüreyebiliyor → yürüyebiliyor; ses doğruydu). Yeniden seslendirme: 005 008 021 051 053 117 122 134 172 180 (≈0,10 $, 3 $ onayı içinde). 037/010/110/160 ses tanıma yazım farkı.
 
 - 17.12.2026 04:36: 20-kurt son kontrol 2. tur: 195/198. 037 test düzeltmesi (km² → kilometrekare, seslendir_bulut.sade). 160 "Gün ağarırken" → "Gün doğarken" (6 denemede ağrırken/ağırırken; anlam aynı). 010 ve 160 yeniden seslendirme (≈0,02 $).
+
+- 17.12.2026 06:20 Tur 1 metin editörü: KARAR RET (kanca 6, anlatım 7, başlık 6). Ana maddeler: C8–C9 kurum adı/atıf ve C19–C27 yöntem-sayı yığını ilk 2 dk (madde 14/16); C106–C112 ve C127–C141 Boran'sız bloklar; kapanış C195–C197 sözlü yorum sorusu + "Sıradaki komşu" (madde 13, TEKRAR EDEN KUSUR); C158/C160 kurgu-gerçek karışması (Sarıkamış–Bolu/Düzce); "Amerika'daki parkta" ~22 kez; kapak A "Mavi gözlü yavru" görselle çelişiyor; açıklamada temsilî cümle iki kez, "Mümkünse uzaktan izle" düşmüş. Kalite kontrol raporu bekleniyor; düzeltmeler tek turda yapılacak.
