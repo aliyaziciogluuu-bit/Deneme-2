@@ -42,11 +42,11 @@
   "uygun": true
  },
  "006": {
-  "yazi": "Uzun bir sırığa takılı özel bir bıçakla, ağı uzaktan kestiler.",
-  "duyulan": "Uzun bir sıra takılı özel bir bıçakla ağı uzaktan kestiler.",
-  "hata": 1,
-  "sure": 4.5,
-  "uygun": false,
+  "yazi": "Uzun bir çubuğun ucundaki özel bir bıçakla, balinayı saran ipleri kestiler.",
+  "duyulan": "Uzun bir çubuğun ucundaki özel bir bıçakla balinayı saran ipleri kestiler.",
+  "hata": 0,
+  "sure": 5.08,
+  "uygun": true,
   "tek_basina": true
  },
  "007": {
