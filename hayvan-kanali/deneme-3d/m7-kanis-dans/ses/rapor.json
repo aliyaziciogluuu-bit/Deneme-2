@@ -1,10 +1,11 @@
 {
  "000": {
-  "yazi": "Bu köpek bir anda arka ayaklarının üstüne kalktı ve inmeye hiç niyeti yoktu.",
-  "duyulan": "Bu köpek bir anda arka ayakların üstüne kalktı ve inmeye hiç niyeti yoktu.",
-  "hata": 1,
-  "sure": 5.28,
-  "uygun": true
+  "yazi": "Bu köpek bir anda iki ayağının üstüne kalktı ve inmeye hiç niyeti yoktu.",
+  "duyulan": "Bu köpek bir anda iki ayağının üstüne kalktı ve inmeye hiç niyeti yoktu.",
+  "hata": 0,
+  "sure": 5.2,
+  "uygun": true,
+  "tek_basina": true
  },
  "001": {
   "yazi": "Sahibinin etrafında döndü, sonra küçük küçük zıplayarak dans etmeye başladı.",
@@ -42,11 +43,12 @@
   "uygun": true
  },
  "006": {
-  "yazi": "Bazı köpekler, istedikleri bir şey için böyle arka ayaklarının üstünde durmayı öğrenir.",
-  "duyulan": "Bazı köpekler istedikleri bir şey için böyle arka ayakların üstünde durmayı öğrenir.",
-  "hata": 1,
-  "sure": 4.46,
-  "uygun": true
+  "yazi": "Bazı köpekler, istedikleri bir şey için böyle iki ayak üstünde durmayı öğrenir.",
+  "duyulan": "Bazı köpekler istedikleri bir şey için böyle iki ayak üstünde durmayı öğrenir.",
+  "hata": 0,
+  "sure": 5.64,
+  "uygun": true,
+  "tek_basina": true
  },
  "007": {
   "yazi": "Bu köpek de onu almadan yere inmeye hiç niyetli değildi.",
