@@ -1,0 +1,65 @@
+{
+ "000": {
+  "yazi": "Bu dev balina, bir balık ağına dolanmış ve onu peşinden sürüklüyordu.",
+  "duyulan": "Bu dev balina, bir balı kağına dolanmış ve onu peşinden sürüklüyordu.",
+  "hata": 0,
+  "sure": 5.06,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Ağ vücuduna sarılmıştı ve tek başına kurtulması çok zordu.",
+  "duyulan": "A vücuduna sarılmıştı ve tek başına kurtulması çok zordu.",
+  "hata": 1,
+  "sure": 3.78,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Ama asıl sürpriz, birazdan olacaklardı.",
+  "duyulan": "Ama asıl sürpriz birazdan olacaklardı.",
+  "hata": 0,
+  "sure": 2.9,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Ama önce, hayvanları sevmeyenler geçebilir.",
+  "duyulan": "Ama önce hayvanları sevmeyenler geçebilir.",
+  "hata": 0,
+  "sure": 2.76,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Hayvan dostları beğenip yorumlara bir kalp bıraksın.",
+  "duyulan": "hayvan dostları beğenip yorumlara bir kalp bıraksın.",
+  "hata": 0,
+  "sure": 3.63,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Küçük bir botla eğitimli bir kurtarma ekibi yanına geldi.",
+  "duyulan": "küçük bir botla eğitimli bir kurtarma ekibi yanına geldi.",
+  "hata": 0,
+  "sure": 3.0,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Uzun bir sırığın ucundaki özel bıçakla ağı uzaktan kestiler.",
+  "duyulan": "Uzun bir sırığın ucundaki özel bıçaklı ağ uzaktan kestiler.",
+  "hata": 2,
+  "sure": 4.08,
+  "uygun": false
+ },
+ "007": {
+  "yazi": "Ve sonunda balina ağdan kurtuldu, yeniden özgürce yüzmeye başladı.",
+  "duyulan": "Ve sonunda Balina A'dan kurtuldu, yeniden özgürce yüzmeye başladı.",
+  "hata": 1,
+  "sure": 4.92,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Bu hikâye kalbinize dokunduysa bir beğeni bırakın.",
+  "duyulan": "Bu hikaye kalbinize dokunduysa bir beğeni bırakın.",
+  "hata": 0,
+  "sure": 3.05,
+  "uygun": true
+ }
+}
