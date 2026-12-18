@@ -1,0 +1,11 @@
+# Yasal görüntü kaynakları (18.12.2026 14:37, araştırma ajanı raporu özeti)
+- Pixabay: ticari serbest, kaynak gerekmez; klibi neredeyse değiştirmeden dağıtmak yasak → birden çok klip + anlatım. Tek yükleyici serileri: jeffreygustin77 (16 köpek klibi, siyah tüylü spaniel; https://pixabay.com/users/jeffreygustin77-17553994/), Edward_Everidge (27 köpek klibi, terrier/yavru/plaj; https://pixabay.com/users/edward_everidge-25984616/). Aynı köpek mi gözle kontrol edilecek.
+- Mixkit: ticari serbest (Restricted olanlar hariç). Coverr: kaynak göster. Videvo/Vecteezy: kaynak zorunlu, Editorial işaretliler ticari değil. (mixkit/coverr bu ağda açılamadı)
+- Wikimedia Commons: dosya dosya lisans; seri: Category:Videos_of_Bo (Beyaz Saray, büyük olasılıkla kamu malı), Videos_of_dogs.
+- YouTube CC BY: para kazanılan videoda serbest (ad + link + CC BY); risk: yanlış CC işareti / Content ID talebi. Uzun süreli aynı hayvan CC BY kanalı bulunamadı.
+- Ücretli: Jukin/Trusted Media 2020'de 99 $ (tek kanal, para kazanan); ViralHog/Newsflare/Storyful teklif üzerine.
+- İzin: TikTok/IG sahibine DM (link, ne yapılacak, nerede, münhasır olmayan süresiz, kaynak biçimi "🎥 @kullanıcı", "siz mi çektiniz?"), yazılı cevap ekran görüntüsüyle saklanır.
+- "Hayvanını gönder" formu: ben çektim onayı, lisans maddesi, 18 yaş, KVKK; 450 aboneyle az gelir.
+- Diğer: kendi/komşu/köy hayvanını haftalarca çekmek; barınak ve derneklerle anlaşma.
+- Uyarı: lisanslı klip + yalnız seslendirme "yeniden kullanılan içerik" riskine girer; özgün kurgu/anlatım baskın olmalı.
+- Öneri sırası: 1) tek Türk TikTok/IG hayvan sahibinden yazılı izin, 2) Pixabay tek yükleyici serileri, 3) kendi/komşu/barınak hayvanı + gönderim formu.
