@@ -252,3 +252,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 18.12.2026 15:17 Kanal sahibi teyit etti: m2b anne kedi 18 Ara 18:00 planlı; mikrodalga su 30 Ara 16:00'e alındı.
 - 18.12.2026 19:48 KARAR (kanal sahibi "Evet bu takvimle devam et"): m10 iki köpek 20 Ara 18:00, m9 kaniş 21 Ara 18:00; sıçan Shorts 20 Ara 16:00 → 2 Oca 16:00, sivilce 21 Ara 16:00 → 3 Oca 16:00 (Planla; silme/yeniden yükleme yok). Kanal sahibi Studio'da uygulayacak.
 - 18.12.2026 21:16 KARAR (kanal sahibi "Bu akşam 22"): m3b sokak köpeği (Melo 2.0, 26 sn, gerçek görüntü, değiştirilmiş içerik Hayır) 18 Ara 22:00 Planla. Günün 4. yayını; sınır aşımı ve kedinin ikinci itişini bölme riski anlatıldı, kanal sahibi yine de istedi. Okuma: 24 sa → 19 Ara ~22:00.
+- 18.12.2026 21:28 UYGULANDI (kanal sahibi "Planladım 22:00"): m3b sokak köpeği 18 Ara 22:00 planlı; yapay zekâ Hayır, Standart lisans, kategori Evcil Hayvanlar ve Hayvanlar önerildi. Sabit yorum yayından sonra.
