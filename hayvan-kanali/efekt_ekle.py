@@ -91,7 +91,8 @@ def main():
         filtre.append("[0:a]asplit=2[konus][anahtar]")
         filtre.append(f"[{m}:a]aformat=channel_layouts=stereo,volume={g.muzik_seviye}dB,atrim=0:{sure:.2f},"
                       f"afade=t=in:d=0.3,afade=t=out:st={max(sure - 1.2, 0):.2f}:d=1.2[muz0]")
-        filtre.append("[muz0][anahtar]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350[muz]")
+        oran = json.loads((k / "senaryo.json").read_text(encoding="utf-8")).get("muzik_oran", 6)  # 18 Ara: Melo gibi duyulur müzik için daha az bastırma
+        filtre.append(f"[muz0][anahtar]sidechaincompress=threshold=0.03:ratio={oran}:attack=20:release=350[muz]")
         ana, etiketler = "[konus]", etiketler + ["[muz]"]
     filtre.append(f"{ana}{''.join(etiketler)}amix=inputs={len(etiketler) + 1}:duration=first:normalize=0,"
                   f"loudnorm=I=-14.5:TP=-1.5:LRA=11[a]")
