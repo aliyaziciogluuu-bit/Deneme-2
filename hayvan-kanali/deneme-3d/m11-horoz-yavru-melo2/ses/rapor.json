@@ -1,0 +1,44 @@
+{
+ "000": {
+  "yazi": "Bu yavru köpek horozu at yaptı.",
+  "duyulan": "Bu yavru köpek horozu at yaptı.",
+  "hata": 0,
+  "sure": 3.22,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Horoz da hiç itiraz etmeden onu sırtında taşıyor.",
+  "duyulan": "Horoz da hiç itiraz etmeden onu sırtında taşıyor.",
+  "hata": 0,
+  "sure": 2.97,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Bir ara horoz yorulup yere çöktü.",
+  "duyulan": "Bir ara horoz yorulup yere çöktü.",
+  "hata": 0,
+  "sure": 1.72,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Yavru da sırtından inip horozun ayağının dibine kıvrıldı.",
+  "duyulan": "Yavru da sırtından inip horozun ayağının dibine kıvrıldı.",
+  "hata": 0,
+  "sure": 3.2,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Akşam olunca ikisi yan yana oturup gün batımını izledi.",
+  "duyulan": "Akşam olunca ikisi yan yana oturup gün batımını izledi.",
+  "hata": 0,
+  "sure": 3.16,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Ama ikisi de biraz üzgün, çünkü sen hâlâ videoyu beğenmedin.",
+  "duyulan": "Ama ikisi de biraz üzgün çünkü sen hala videoyu beğenmedin.",
+  "hata": 0,
+  "sure": 3.7,
+  "uygun": true
+ }
+}

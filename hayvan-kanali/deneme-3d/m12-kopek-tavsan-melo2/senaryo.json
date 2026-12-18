@@ -1,0 +1,134 @@
+{
+ "dikey": true,
+ "baslik": "Yavru Köpek Tavşana Sarılıp Bırakmadı 🥺🐶🐰 #shorts",
+ "aciklama": "Yavru köpek tavşanı görünce ne yaptı?\nGörüntüler gerçektir; yapay zekâ görüntüsü yoktur. Anlatım görüntüdeki anları yorumlar.\n\nGörüntüler (Pexels lisansı): maybe A\nMüzik: \"Ukulele Fun\" – draganov89 (Freesound), CC BY 4.0\n\n#shorts #köpek #tavşan #yavruköpek #hayvanlar #hayvandostluğu #avludakikomşular",
+ "etiketler": [
+  "yavru köpek",
+  "tavşan",
+  "köpek ve tavşan",
+  "hayvan dostluğu",
+  "sevimli hayvanlar",
+  "shorts"
+ ],
+ "beyan": "Görüntüler gerçek (Pexels; maybe A); yapay zekâ görüntüsü yok; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "komik_ukulele",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Cheerful playful Turkish female storyteller, warm smiling voice, light humor and amused tone like telling a funny animal moment to a friend, small laughs in the voice at the funny parts, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Senin de böyle ayrılmaz bir dostun var mı? 🥺🐶🐰",
+ "sahneler": [
+  {
+   "ad": "Bu Köpek Bir Anda Ayağa Kalktı… Sonra Bakın Ne Yaptı 😂🐶 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Bu yavru köpek tavşana sarıldı."
+    },
+    {
+     "yazi": "Az önce onu görünce peşinden koşup oyun istemişti."
+    },
+    {
+     "yazi": "Tavşan hiç kaçmadı, yavru da başını onun sırtına koydu."
+    },
+    {
+     "yazi": "Sonra tavşan arka ayaklarının üstünde dikildi."
+    },
+    {
+     "yazi": "Yavru da hemen ona yaslanıp yanından ayrılmadı."
+    },
+    {
+     "yazi": "Bunu gören başka bir yavru da kameraya koştu."
+    },
+    {
+     "yazi": "Ama hepsi biraz üzgün, çünkü sen hâlâ videoyu beğenmedin."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   255,
+   120,
+   170
+  ],
+  "ok": {
+   "uc": [
+    0.55,
+    0.36
+   ],
+   "kuyruk": [
+    0.88,
+    0.12
+   ],
+   "sure": 2.2
+  },
+  "ikonlar": [
+   {
+    "cumle": 1,
+    "tur": "emoji",
+    "e": "😂",
+    "xy": [
+     0.78,
+     0.2
+    ],
+    "ofs": 0.8,
+    "sure": 2.2,
+    "boy": 200
+   },
+   {
+    "cumle": 2,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.22,
+     0.2
+    ],
+    "ofs": 0.8,
+    "sure": 2.2,
+    "boy": 200
+   },
+   {
+    "cumle": 5,
+    "tur": "yukleniyor",
+    "xy": [
+     0.78,
+     0.2
+    ],
+    "ofs": 0.6,
+    "sure": 2.0,
+    "boy": 170
+   },
+   {
+    "cumle": 6,
+    "tur": "emoji",
+    "e": "👍",
+    "xy": [
+     0.78,
+     0.2
+    ],
+    "ofs": 0.2,
+    "sure": 2.6,
+    "boy": 260
+   },
+   {
+    "cumle": 6,
+    "tur": "emoji",
+    "e": "💔",
+    "xy": [
+     0.9,
+     0.13
+    ],
+    "ofs": 1.4,
+    "sure": 1.8,
+    "boy": 150
+   }
+  ]
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.1,
+ "bitis_sn": 1.4
+}
