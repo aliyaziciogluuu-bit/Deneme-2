@@ -1,5 +1,5 @@
 000 fark=0 | Bu yavru köpek horozu at yaptı. || Bu yavru köpek horozu at yaptı.
-001 fark=0 | Horoz da hiç itiraz etmeden onu sırtında taşıyor. || Horoz da hiç itiraz etmeden onu sırtında taşıyor.
+001 fark=1 | Horoz da hiç itiraz etmeden onu sırtında taşıyor. || Poroz da hiç itiraz etmeden onu sırtında taşıyor. || large-v3: Horoz da hiç itiraz etmeden onu sırtında taşıyor.
 002 fark=0 | Bir ara horoz yorulup yere çöktü. || Bir ara horoz yorulup yere çöktü.
 003 fark=0 | Yavru da sırtından inip horozun ayağının dibine kıvrıldı. || Yavru da sırtından inip horozun ayağının dibine kıvrıldı.
 004 fark=0 | Akşam olunca ikisi yan yana oturup gün batımını izledi. || Akşam olunca ikisi yan yana oturup gün batımını izledi.
