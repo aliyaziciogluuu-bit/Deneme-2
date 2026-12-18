@@ -44,10 +44,11 @@
  },
  "006": {
   "yazi": "Sahilde de kumlara yuvarlanıp deli gibi koşuyor.",
-  "duyulan": "sahilde de kumlara yuvarlanıp dili gibi koşuyor.",
-  "hata": 1,
-  "sure": 2.6,
-  "uygun": true
+  "duyulan": "Sahilde de kumlara yuvarlanıp deli gibi koşuyor.",
+  "hata": 0,
+  "sure": 4.32,
+  "uygun": true,
+  "tek_basina": true
  },
  "007": {
   "yazi": "Bu kadar oyundan sonra da puantiyeli yatağında mışıl mışıl uyuyor.",

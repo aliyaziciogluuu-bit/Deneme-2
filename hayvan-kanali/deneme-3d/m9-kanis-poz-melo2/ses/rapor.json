@@ -7,11 +7,12 @@
   "uygun": true
  },
  "001": {
-  "yazi": "Kaniş kıpırdamadan poz verdi, fotoğraf harika çıkacak sandık ama tam tersi oldu.",
-  "duyulan": "Kınış kıpırdamadan poz verdi. Fotoğraf harika çıkacak sandık ama tam tersi oldu.",
-  "hata": 1,
-  "sure": 5.3,
-  "uygun": true
+  "yazi": "Bu kaniş kıpırdamadan poz verdi, fotoğraf harika çıkacak sandık ama tam tersi oldu.",
+  "duyulan": "Bu kaniş, kıpırdamadan poz verdi. Fotoğraf harika çıkacak sandık ama tam tersi oldu.",
+  "hata": 0,
+  "sure": 6.0,
+  "uygun": true,
+  "tek_basina": true
  },
  "002": {
   "yazi": "Küçük bir kaniş koşarak gelip bütün pozu bozdu.",

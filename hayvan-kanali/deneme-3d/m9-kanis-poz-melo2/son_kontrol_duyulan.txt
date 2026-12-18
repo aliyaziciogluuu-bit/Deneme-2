@@ -1,7 +1,7 @@
 000 fark=0 | Bu evde fotoğraf çekmek hiç kolay değil. || Bu evde fotoğraf çekmek hiç kolay değil.
-001 fark=2 | Kaniş kıpırdamadan poz verdi, fotoğraf harika çıkacak sandık ama tam tersi oldu. || Kınış kıpırdamadan poz verdi. Fotoğraf harika çıkacak sandık ama tam ters oldu.
+001 fark=0 | Bu kaniş kıpırdamadan poz verdi, fotoğraf harika çıkacak sandık ama tam tersi oldu. || Bu kaniş kıpırdamadan poz verdi. Fotoğraf harika çıkacak sandık ama tam tersi oldu.
 002 fark=0 | Küçük bir kaniş koşarak gelip bütün pozu bozdu. || Küçük bir kaniş koşarak gelip bütün pozu bozdu.
-003 fark=0 | Hey, bu benim fotoğrafım! || Hey bu benim fotoğrafım.
+003 fark=0 | Hey, bu benim fotoğrafım! || Hey, bu benim fotoğrafım.
 004 fark=0 | Bir başkası da iki ayağının üstünde yürümeyi o kadar seviyor ki yere hiç inmiyor. || Bir başkası da iki ayağının üstünde yürümeyi o kadar seviyor ki yere hiç inmiyor.
 005 fark=0 | Kırmızı kazaklı olan da kocaman beyaz arkadaşını yanına alıp kameraya koştu. || Kırmızı kazaklı olan da kocaman beyaz arkadaşını yanına alıp kameraya koştu.
 006 fark=0 | En küçükleri daha ayakta durmayı bile bilmiyor. || En küçükleri daha ayakta durmayı bile bilmiyor.
