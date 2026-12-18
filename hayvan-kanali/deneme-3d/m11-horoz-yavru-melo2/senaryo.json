@@ -22,28 +22,31 @@
    "ad": "Bu Köpek Bir Anda Ayağa Kalktı… Sonra Bakın Ne Yaptı 😂🐶 #shorts",
    "cumleler": [
     {
-     "yazi": "Bu yavru köpek yürümeye üşenince horozu at yaptı."
+     "yazi": "Bu yavru köpek kendine bir horozu arkadaş seçti."
     },
     {
-     "yazi": "Horozun kızacağını düşündük ama tam tersi oldu."
+     "yazi": "Horozun onu kovalayacağını sanırsın ama tam tersi oldu."
     },
     {
-     "yazi": "Horoz onu sırtında gezdirmeye başladı."
+     "yazi": "Horoz onu sırtına alıp yürüyüşe çıkardı."
     },
     {
      "yazi": "Daha hızlı, daha hızlı!"
     },
     {
-     "yazi": "Bir ara horoz yorulup yere çöktü."
+     "yazi": "Ama yol uzayınca horoz pes edip yere çöktü."
     },
     {
      "yazi": "Tamam, ben bittim!"
     },
     {
-     "yazi": "Yavru da sırtından inip horozun ayağının dibine kıvrıldı."
+     "yazi": "Yavru da inip hemen horozun ayaklarının dibine kıvrıldı."
     },
     {
-     "yazi": "Akşam olunca ikisi yan yana oturup gün batımını izledi."
+     "yazi": "Sanki sen dinlen, ben buradayım der gibi."
+    },
+    {
+     "yazi": "Akşam olunca ikisi yan yana oturup gün batımını izlediler."
     },
     {
      "yazi": "Ama hâlâ biraz üzgünler, çünkü sen hâlâ videoyu beğenmedin."
@@ -92,7 +95,7 @@
      0.75,
      0.2
     ],
-    "ofs": 0.3,
+    "ofs": 0.5,
     "sure": 1.8,
     "boy": 170
    },
@@ -103,13 +106,13 @@
      0.22,
      0.2
     ],
-    "ofs": 0.8,
+    "ofs": 0.3,
     "sure": 2.2,
     "boy": 200,
     "e": "🥺"
    },
    {
-    "cumle": 8,
+    "cumle": 9,
     "tur": "emoji",
     "xy": [
      0.78,
@@ -121,7 +124,7 @@
     "e": "👍"
    },
    {
-    "cumle": 8,
+    "cumle": 9,
     "tur": "emoji",
     "xy": [
      0.9,

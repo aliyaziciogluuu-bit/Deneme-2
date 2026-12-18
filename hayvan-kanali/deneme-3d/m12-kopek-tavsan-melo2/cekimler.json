@@ -61,6 +61,26 @@
     {
      "klip": "o4",
      "kt": [
+      9.0,
+      11.6
+     ],
+     "kx": 0.58,
+     "kz": 1.5,
+     "ky": 0.5,
+     "zoom": [
+      1.0,
+      1.05
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "kesme": true,
+   "gorseller": [
+    {
+     "klip": "o5",
+     "kt": [
       12.25,
       13.4
      ],
@@ -79,7 +99,7 @@
    "kesme": true,
    "gorseller": [
     {
-     "klip": "o5",
+     "klip": "o6",
      "kt": [
       13.5,
       15.0
@@ -99,7 +119,7 @@
    "kesme": true,
    "gorseller": [
     {
-     "klip": "o6",
+     "klip": "o7",
      "kt": [
       15.0,
       16.7
@@ -119,7 +139,7 @@
    "kesme": true,
    "gorseller": [
     {
-     "klip": "o7",
+     "klip": "o8",
      "kt": [
       1.0,
       3.0
@@ -139,7 +159,7 @@
    "kesme": true,
    "gorseller": [
     {
-     "klip": "o8",
+     "klip": "o9",
      "kt": [
       5.0,
       6.3
@@ -159,7 +179,7 @@
    "kesme": true,
    "gorseller": [
     {
-     "klip": "o9",
+     "klip": "o10",
      "kt": [
       14.3,
       16.7

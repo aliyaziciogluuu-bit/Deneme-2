@@ -22,22 +22,25 @@
    "ad": "Zayıf Sokak Köpeği Uzatılan Eli Görünce… Sonra Bakın Ne Oldu 🥺🐶 #shorts",
    "cumleler": [
     {
-     "yazi": "Bu üç yavru yolun ortasında yapayalnız kalmıştı."
+     "yazi": "Bu üç yavru kedi yolun ortasında yapayalnız kalmıştı."
     },
     {
-     "yazi": "Kimse gelmez diye düşündük ama tam tersi oldu."
+     "yazi": "Kimse gelmeyecek sandık ama tam tersi oldu."
     },
     {
-     "yazi": "Anne kedi yanlarına geldi ve onları tek tek kokladı."
+     "yazi": "Uzaktan anneleri çıkageldi."
+    },
+    {
+     "yazi": "Yanlarına gelip yavrularını tek tek kokladı."
     },
     {
      "yazi": "Korkmayın, ben geldim."
     },
     {
-     "yazi": "Sonra ortadakini yaladı ve ağzına alıp götürdü."
+     "yazi": "Sonra ortadakini yalayıp ağzına aldı ve götürdü."
     },
     {
-     "yazi": "Diğer ikisi de sanki sıranın kendilerine gelmesini bekliyor."
+     "yazi": "Diğer ikisi de sanki anne, bizi de unutma diye bekliyor."
     },
     {
      "yazi": "Ama hâlâ biraz üzgünler, çünkü sen hâlâ videoyu beğenmedin."
@@ -80,19 +83,19 @@
     "e": "🥺"
    },
    {
-    "cumle": 3,
+    "cumle": 4,
     "tur": "emoji",
     "xy": [
      0.78,
      0.2
     ],
-    "ofs": 0.4,
+    "ofs": 0.3,
     "sure": 2.2,
     "boy": 200,
     "e": "🥺"
    },
    {
-    "cumle": 5,
+    "cumle": 6,
     "tur": "yukleniyor",
     "xy": [
      0.78,
@@ -103,7 +106,7 @@
     "boy": 170
    },
    {
-    "cumle": 6,
+    "cumle": 7,
     "tur": "emoji",
     "xy": [
      0.78,
@@ -115,7 +118,7 @@
     "e": "👍"
    },
    {
-    "cumle": 6,
+    "cumle": 7,
     "tur": "emoji",
     "xy": [
      0.9,
