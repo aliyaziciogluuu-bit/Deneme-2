@@ -1,0 +1,58 @@
+{
+ "000": {
+  "yazi": "Bu iki köpeğin boyları birbirini hiç tutmuyor ama ikisi ayrılmaz bir ikili.",
+  "duyulan": "Bu iki köpeğin boyları birbirini hiç tutmuyor ama ikisi ayrılmaz bir ikili.",
+  "hata": 0,
+  "sure": 5.0,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Kocaman kahverengi köpek her seferinde minik arkadaşını yere seriyor.",
+  "duyulan": "Kocaman kahverengi köpek her seferinde minik arkadaşını yere seriyor.",
+  "hata": 0,
+  "sure": 3.9,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Ama küçük olan hiç pes etmiyor, hemen kalkıp yeniden üstüne atlıyor.",
+  "duyulan": "Ama küçük olan hiç pes etmiyor, hemen kalkıp yeniden üstüne atlıyor.",
+  "hata": 0,
+  "sure": 4.0,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Büyük köpek bazen etrafına bakıyor, sanki yeter artık der gibi.",
+  "duyulan": "Büyük köpek bazen etrafına bakıyor sanki yeter artık der gibi.",
+  "hata": 0,
+  "sure": 4.04,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Yalnız kaldığında da battaniyesiyle güreşmeye devam ediyor.",
+  "duyulan": "Yalnız kaldığında da battaniyesi ile güreşmeye devam ediyor.",
+  "hata": 0,
+  "sure": 2.9,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Sahilde kumlara yuvarlanıp deli gibi koşuyor.",
+  "duyulan": "Sahilde kumlara yuvarlanıp deli gibi koşuyor.",
+  "hata": 0,
+  "sure": 2.74,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Bu kadar oyundan sonra da puantiyeli yatağında mışıl mışıl uyuyor.",
+  "duyulan": "Bu kadar oyundan sonra da puantiyeli yatağında mışıl mışıl uyuyor.",
+  "hata": 0,
+  "sure": 4.28,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Ama hâlâ biraz üzgün, çünkü sen hâlâ videoyu beğenmedin.",
+  "duyulan": "Ama hala biraz üzgün. Çünkü sen hala videoyu beğenmedin.",
+  "hata": 0,
+  "sure": 3.86,
+  "uygun": true
+ }
+}
