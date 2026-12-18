@@ -1,0 +1,134 @@
+{
+ "dikey": true,
+ "baslik": "Yolda Kalan Yavruların Annesi Geldi 🥺🐱 #shorts",
+ "aciklama": "Yolda kalan üç yavrunun yanına anne kedi gelince ne oldu?\nGörüntüler gerçektir; yapay zekâ görüntüsü yoktur. Tek bir çekimdir; anlatım görüntüdeki anları yorumlar.\n\nGörüntüler (Pexels lisansı): SweeMing YOUNG\nMüzik: \"Emotional Piano and Violin\" – ViraMiller (Freesound), CC BY 4.0\n\n#shorts #kedi #annekedi #yavrukedi #sokakkedisi #hayvanlar #avludakikomşular",
+ "etiketler": [
+  "anne kedi",
+  "yavru kedi",
+  "sokak kedisi",
+  "kedi yavrularını taşıyor",
+  "duygusal hayvan",
+  "shorts"
+ ],
+ "beyan": "Görüntüler gerçek (Pexels; SweeMing YOUNG); yapay zekâ görüntüsü yok; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "melo_piyano_keman",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Sence anne kedi diğer yavruları da almaya döndü mü? 🥺🐱",
+ "sahneler": [
+  {
+   "ad": "Zayıf Sokak Köpeği Uzatılan Eli Görünce… Sonra Bakın Ne Oldu 🥺🐶 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Bu anne kedi yavrusunu ağzına alıp götürdü."
+    },
+    {
+     "yazi": "Üç yavru yolun ortasında yalnız kalmıştı."
+    },
+    {
+     "yazi": "Derken anne kedi uzaktan koşarak geldi."
+    },
+    {
+     "yazi": "Önce yavrularını tek tek kokladı."
+    },
+    {
+     "yazi": "Sonra ortadakini yaladı, sanki korkma ben geldim der gibi."
+    },
+    {
+     "yazi": "Diğer ikisi de sanki sıranın kendilerine gelmesini bekliyor."
+    },
+    {
+     "yazi": "Ama hepsi biraz üzgün, çünkü sen hâlâ videoyu beğenmedin."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   255,
+   170,
+   60
+  ],
+  "ok": {
+   "uc": [
+    0.5,
+    0.4
+   ],
+   "kuyruk": [
+    0.88,
+    0.14
+   ],
+   "sure": 2.2
+  },
+  "ikonlar": [
+   {
+    "cumle": 1,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.78,
+     0.2
+    ],
+    "ofs": 0.8,
+    "sure": 2.2,
+    "boy": 200
+   },
+   {
+    "cumle": 4,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.22,
+     0.2
+    ],
+    "ofs": 1.0,
+    "sure": 2.2,
+    "boy": 200
+   },
+   {
+    "cumle": 5,
+    "tur": "yukleniyor",
+    "xy": [
+     0.78,
+     0.2
+    ],
+    "ofs": 0.6,
+    "sure": 2.0,
+    "boy": 170
+   },
+   {
+    "cumle": 6,
+    "tur": "emoji",
+    "e": "👍",
+    "xy": [
+     0.78,
+     0.2
+    ],
+    "ofs": 0.2,
+    "sure": 2.6,
+    "boy": 260
+   },
+   {
+    "cumle": 6,
+    "tur": "emoji",
+    "e": "💔",
+    "xy": [
+     0.9,
+     0.13
+    ],
+    "ofs": 1.4,
+    "sure": 1.8,
+    "boy": 150
+   }
+  ]
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.1,
+ "bitis_sn": 1.4
+}
