@@ -92,5 +92,7 @@
  },
  "ara_cumle": 0.15,
  "giris_sn": 0.1,
- "bitis_sn": 1.4
+ "bitis_sn": 1.4,
+ "muzik_db": -5,
+ "muzik_oran": 2
 }
