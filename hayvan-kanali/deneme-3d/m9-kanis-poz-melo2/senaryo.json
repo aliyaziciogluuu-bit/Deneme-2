@@ -1,0 +1,132 @@
+{
+ "dikey": true,
+ "baslik": "Kaniş Poz Verirken Bakın Kim Geldi 😂🐩 #shorts",
+ "aciklama": "Bu kaniş poz verirken kim geldi?\nGörüntüler gerçektir; yapay zekâ görüntüsü yoktur. Klipler aynı kişinin Pexels'e yüklediği farklı kaniş videolarıdır; anlatım görüntüdeki anları yorumlar.\n\nGörüntüler (Pexels lisansı): Anna Bondarenko\nMüzik: \"Ukulele Fun\" – draganov89 (Freesound), CC BY 4.0\n\n#shorts #köpek #kaniş #komikhayvanlar #komikvideolar #hayvanlar #avludakikomşular",
+ "etiketler": [
+  "köpek",
+  "kaniş",
+  "poz veren köpek",
+  "komik köpek",
+  "komik hayvanlar",
+  "yavru köpek",
+  "shorts"
+ ],
+ "beyan": "Görüntüler gerçek (Pexels; Anna Bondarenko); yapay zekâ görüntüsü yok; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "komik_ukulele",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Cheerful playful Turkish female storyteller, warm smiling voice, light humor and amused tone like telling a funny animal moment to a friend, small laughs in the voice at the funny parts, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Senin köpeğin de böyle poz verir mi? 😂🐩",
+ "sahneler": [
+  {
+   "ad": "Bu Köpek Bir Anda Ayağa Kalktı… Sonra Bakın Ne Yaptı 😂🐶 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Bu kaniş arka ayaklarının üstünde kıpırdamadan poz veriyordu, sanki fotoğrafımı çek der gibi."
+    },
+    {
+     "yazi": "Ama tam o sırada küçük bir kaniş koşarak geldi ve bütün pozu bozdu."
+    },
+    {
+     "yazi": "Bu kaniş de iki ayağının üstünde yürümeyi o kadar seviyor ki yere hiç inmiyor."
+    },
+    {
+     "yazi": "Kırmızı kazaklı kaniş, kocaman beyaz arkadaşını yanına alıp kameraya koştu."
+    },
+    {
+     "yazi": "En küçükleri daha ayakta durmayı bile bilmiyor."
+    },
+    {
+     "yazi": "Ama hepsi biraz üzgün, çünkü sen hâlâ videoyu beğenmedin."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   255,
+   200,
+   40
+  ],
+  "ok": {
+   "uc": [
+    0.58,
+    0.36
+   ],
+   "kuyruk": [
+    0.9,
+    0.15
+   ],
+   "sure": 2.2
+  },
+  "ikonlar": [
+   {
+    "cumle": 0,
+    "tur": "yukleniyor",
+    "xy": [
+     0.74,
+     0.2
+    ],
+    "ofs": 1.6,
+    "sure": 2.6,
+    "boy": 170
+   },
+   {
+    "cumle": 1,
+    "tur": "emoji",
+    "e": "😂",
+    "xy": [
+     0.76,
+     0.24
+    ],
+    "ofs": 0.9,
+    "sure": 2.2,
+    "boy": 200
+   },
+   {
+    "cumle": 4,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.78,
+     0.22
+    ],
+    "ofs": 0.6,
+    "sure": 2.2,
+    "boy": 200
+   },
+   {
+    "cumle": 5,
+    "tur": "emoji",
+    "e": "👍",
+    "xy": [
+     0.5,
+     0.3
+    ],
+    "ofs": 0.2,
+    "sure": 2.6,
+    "boy": 280
+   },
+   {
+    "cumle": 5,
+    "tur": "emoji",
+    "e": "💔",
+    "xy": [
+     0.7,
+     0.22
+    ],
+    "ofs": 1.4,
+    "sure": 1.8,
+    "boy": 150
+   }
+  ]
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.1,
+ "bitis_sn": 1.4
+}
