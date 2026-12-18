@@ -1,51 +1,65 @@
 {
  "000": {
-  "yazi": "Bu yavru köpek tavşana sarıldı.",
-  "duyulan": "Bu yavru köpek tavşana sarıldı.",
+  "yazi": "Bu yavru köpek terasta bir tavşanla karşılaştı.",
+  "duyulan": "Bu yavru köpek terasta bir tavşanla karşılaştı.",
   "hata": 0,
-  "sure": 3.45,
+  "sure": 3.84,
   "uygun": true
  },
  "001": {
-  "yazi": "Az önce onu görünce peşinden koşup oyun istemişti.",
-  "duyulan": "Az önce onu görünce peşinden koşup oyun istemişti.",
-  "hata": 0,
-  "sure": 2.86,
+  "yazi": "Tavşanın korkup kaçacağını sanırsın ama tam tersi oldu.",
+  "duyulan": "Tavşanın korkup kaçacağını sanırsın ama tam ters oldu.",
+  "hata": 1,
+  "sure": 3.06,
   "uygun": true
  },
  "002": {
-  "yazi": "Tavşan hiç kaçmadı, yavru da başını onun sırtına koydu.",
-  "duyulan": "Tavşan hiç kaçmadı, yavru da başını onun sırtına koydu.",
+  "yazi": "Önce birbirlerinin peşinden koşup oyun oynadılar.",
+  "duyulan": "Önce birbirlerinin peşinden koşup oyun oynadılar.",
   "hata": 0,
-  "sure": 4.1,
+  "sure": 2.79,
   "uygun": true
  },
  "003": {
-  "yazi": "Sonra tavşan arka ayaklarının üstünde dikildi.",
-  "duyulan": "Sonra tavşan arka ayaklarının üstünde dikildi.",
+  "yazi": "Sonra yavru, tavşanın sırtına yaslanıp ona sıkıca sarıldı.",
+  "duyulan": "Sonra yavru tavşanın sırtına yaslanıp ona sıkıca sarıldı.",
   "hata": 0,
-  "sure": 2.46,
+  "sure": 3.34,
   "uygun": true
  },
  "004": {
-  "yazi": "Yavru da hemen ona yaslanıp yanından ayrılmadı.",
-  "duyulan": "Yavru da hemen ona yaslanıp yanından ayrılmadı.",
+  "yazi": "Sen artık benim kankamsın!",
+  "duyulan": "Sen artık benim kankamsın.",
   "hata": 0,
-  "sure": 3.08,
+  "sure": 1.74,
   "uygun": true
  },
  "005": {
-  "yazi": "Bunu gören başka bir yavru da kameraya koştu.",
-  "duyulan": "Bunu gören başka bir yavru da kameraya koştu.",
+  "yazi": "Tavşan da arka ayaklarının üstünde dikilip yanında kaldı, sanki tamam anlaştık der gibi.",
+  "duyulan": "Tavşanda arka ayaklarının üstünde dikilip yanında kaldı sanki, tamam anlaştık der gibi.",
   "hata": 0,
-  "sure": 2.86,
+  "sure": 4.7,
   "uygun": true
  },
  "006": {
-  "yazi": "Ama hepsi biraz üzgün, çünkü sen hâlâ videoyu beğenmedin.",
-  "duyulan": "Ama hepsi biraz üzgün, çünkü sen hala videoyu beğenmedin.",
+  "yazi": "Başka bir yavru da koşa koşa kameraya geldi.",
+  "duyulan": "Başka bir yavru da koşa koşa kameraya geldi.",
   "hata": 0,
-  "sure": 3.18,
+  "sure": 2.62,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Beni de oyuna alın!",
+  "duyulan": "Beni de oyuna alın!",
+  "hata": 0,
+  "sure": 1.52,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Ama hâlâ biraz üzgünler, çünkü sen hâlâ videoyu beğenmedin.",
+  "duyulan": "Ama hala biraz üzgünler çünkü sen hala videoyu beğenmedin.",
+  "hata": 0,
+  "sure": 3.44,
   "uygun": true
  }
 }

@@ -1,45 +1,58 @@
 {
  "000": {
-  "yazi": "Bu kaniş kıpırdamadan poz veriyordu.",
-  "duyulan": "Bu kaniş, kıpırdamadan poz veriyordu.",
+  "yazi": "Bu evde fotoğraf çekmek hiç kolay değil.",
+  "duyulan": "Bu evde fotoğraf çekmek hiç kolay değil.",
   "hata": 0,
-  "sure": 2.44,
-  "uygun": true,
-  "tek_basina": true
+  "sure": 3.1,
+  "uygun": true
  },
  "001": {
-  "yazi": "Ama tam o sırada küçük bir kaniş koşarak geldi ve bütün pozu bozdu.",
-  "duyulan": "Ama tam o sırada küçük bir kaniş koşarak geldi ve bütün pozu bozdu.",
-  "hata": 0,
-  "sure": 4.33,
+  "yazi": "Kaniş kıpırdamadan poz verdi, fotoğraf harika çıkacak sandık ama tam tersi oldu.",
+  "duyulan": "Kınış kıpırdamadan poz verdi. Fotoğraf harika çıkacak sandık ama tam tersi oldu.",
+  "hata": 1,
+  "sure": 5.3,
   "uygun": true
  },
  "002": {
-  "yazi": "Bu kaniş de iki ayağının üstünde yürümeyi o kadar seviyor ki yere hiç inmiyor.",
-  "duyulan": "Bu kaniş de iki ayağının üstünde yürümeyi o kadar seviyor ki. Yere hiç inmiyor.",
+  "yazi": "Küçük bir kaniş koşarak gelip bütün pozu bozdu.",
+  "duyulan": "Küçük bir kaniş koşarak gelip bütün pozu bozdu.",
   "hata": 0,
-  "sure": 4.0,
+  "sure": 3.7,
   "uygun": true
  },
  "003": {
-  "yazi": "Kırmızı kazaklı kaniş, kocaman beyaz arkadaşını yanına alıp kameraya koştu.",
-  "duyulan": "Kırmızı kazaklı kaniş kocaman beyaz arkadaşını yanına alıp kameraya koştu.",
+  "yazi": "Hey, bu benim fotoğrafım!",
+  "duyulan": "Hey, bu benim fotoğrafım.",
   "hata": 0,
-  "sure": 3.96,
+  "sure": 2.42,
   "uygun": true
  },
  "004": {
-  "yazi": "En küçükleri daha ayakta durmayı bile bilmiyor.",
-  "duyulan": "en küçükleri daha ayakta durmayı bile bilmiyor.",
+  "yazi": "Bir başkası da iki ayağının üstünde yürümeyi o kadar seviyor ki yere hiç inmiyor.",
+  "duyulan": "Bir başkası da iki ayağının üstünde yürümeyi o kadar seviyor ki yere hiç inmiyor.",
   "hata": 0,
-  "sure": 2.28,
+  "sure": 4.76,
   "uygun": true
  },
  "005": {
-  "yazi": "Ama hepsi biraz üzgün, çünkü sen hâlâ videoyu beğenmedin.",
-  "duyulan": "Ama hepsi biraz üzgün çünkü sen hala videoyu beğenmedin.",
+  "yazi": "Kırmızı kazaklı olan da kocaman beyaz arkadaşını yanına alıp kameraya koştu.",
+  "duyulan": "Kırmızı kazaklı olan da kocaman beyaz arkadaşını yanına alıp kameraya koştu.",
   "hata": 0,
-  "sure": 3.26,
+  "sure": 4.63,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "En küçükleri daha ayakta durmayı bile bilmiyor.",
+  "duyulan": "En küçükleri daha ayakta durmayı bile bilmiyor.",
+  "hata": 0,
+  "sure": 2.86,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Ama hâlâ biraz üzgünler, çünkü sen hâlâ videoyu beğenmedin.",
+  "duyulan": "Ama hala biraz üzgünler çünkü sen hala videoyu beğenmedin.",
+  "hata": 0,
+  "sure": 3.71,
   "uygun": true
  }
 }
