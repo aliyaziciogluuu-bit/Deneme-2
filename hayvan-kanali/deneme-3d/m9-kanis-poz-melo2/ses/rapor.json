@@ -1,0 +1,45 @@
+{
+ "000": {
+  "yazi": "Bu kaniş arka ayaklarının üstünde kıpırdamadan poz veriyordu, sanki fotoğrafımı çek der gibi.",
+  "duyulan": "Bu kaniş, arka ayaklarının üstünde kıpırdamadan poz veriyordu. Sanki fotoğrafımı çek der gibi.",
+  "hata": 0,
+  "sure": 7.02,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "001": {
+  "yazi": "Ama tam o sırada küçük bir kaniş koşarak geldi ve bütün pozu bozdu.",
+  "duyulan": "Ama tam o sırada küçük bir kaniş koşarak geldi ve bütün pozu bozdu.",
+  "hata": 0,
+  "sure": 4.33,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Bu kaniş de iki ayağının üstünde yürümeyi o kadar seviyor ki yere hiç inmiyor.",
+  "duyulan": "Bu kaniş de iki ayağının üstünde yürümeyi o kadar seviyor ki. Yere hiç inmiyor.",
+  "hata": 0,
+  "sure": 4.0,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Kırmızı kazaklı kaniş, kocaman beyaz arkadaşını yanına alıp kameraya koştu.",
+  "duyulan": "Kırmızı kazaklı kaniş kocaman beyaz arkadaşını yanına alıp kameraya koştu.",
+  "hata": 0,
+  "sure": 3.96,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "En küçükleri daha ayakta durmayı bile bilmiyor.",
+  "duyulan": "en küçükleri daha ayakta durmayı bile bilmiyor.",
+  "hata": 0,
+  "sure": 2.28,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Ama hepsi biraz üzgün, çünkü sen hâlâ videoyu beğenmedin.",
+  "duyulan": "Ama hepsi biraz üzgün çünkü sen hala videoyu beğenmedin.",
+  "hata": 0,
+  "sure": 3.26,
+  "uygun": true
+ }
+}

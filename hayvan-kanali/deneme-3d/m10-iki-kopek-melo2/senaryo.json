@@ -1,0 +1,136 @@
+{
+ "dikey": true,
+ "baslik": "Minik Köpek Dev Arkadaşına Kafa Tuttu 😂🐶 #shorts",
+ "aciklama": "Minik köpek dev arkadaşına nasıl kafa tuttu?\nGörüntüler gerçektir; yapay zekâ görüntüsü yoktur. Klipler aynı kişinin Pixabay'e yüklediği köpek videolarıdır; anlatım görüntüdeki anları yorumlar.\n\nGörüntüler (Pixabay İçerik Lisansı): Edward_Everidge\nMüzik: \"Ukulele Fun\" – draganov89 (Freesound), CC BY 4.0\n\n#shorts #köpek #komikköpek #komikhayvanlar #hayvanlar #avludakikomşular",
+ "etiketler": [
+  "köpek",
+  "komik köpek",
+  "köpek arkadaşlığı",
+  "komik hayvanlar",
+  "yavru köpek",
+  "shorts"
+ ],
+ "beyan": "Görüntüler gerçek (Pixabay; Edward_Everidge); yapay zekâ görüntüsü yok; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "komik_ukulele",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Cheerful playful Turkish female storyteller, warm smiling voice, light humor and amused tone like telling a funny animal moment to a friend, small laughs in the voice at the funny parts, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Senin köpeğinin de böyle bir kanka'sı var mı? 😂🐶",
+ "sahneler": [
+  {
+   "ad": "Bu Köpek Bir Anda Ayağa Kalktı… Sonra Bakın Ne Yaptı 😂🐶 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Bu iki köpeğin boyları birbirini hiç tutmuyor ama ikisi ayrılmaz bir ikili."
+    },
+    {
+     "yazi": "Kocaman kahverengi köpek her seferinde minik arkadaşını yere seriyor."
+    },
+    {
+     "yazi": "Ama küçük olan hiç pes etmiyor, hemen kalkıp yeniden üstüne atlıyor."
+    },
+    {
+     "yazi": "Büyük köpek bazen etrafına bakıyor, sanki yeter artık der gibi."
+    },
+    {
+     "yazi": "Yalnız kaldığında da battaniyesiyle güreşmeye devam ediyor."
+    },
+    {
+     "yazi": "Sahilde kumlara yuvarlanıp deli gibi koşuyor."
+    },
+    {
+     "yazi": "Bu kadar oyundan sonra da puantiyeli yatağında mışıl mışıl uyuyor."
+    },
+    {
+     "yazi": "Ama hâlâ biraz üzgün, çünkü sen hâlâ videoyu beğenmedin."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   90,
+   200,
+   255
+  ],
+  "ok": {
+   "uc": [
+    0.5,
+    0.47
+   ],
+   "kuyruk": [
+    0.86,
+    0.24
+   ],
+   "sure": 2.2
+  },
+  "ikonlar": [
+   {
+    "cumle": 3,
+    "tur": "yukleniyor",
+    "xy": [
+     0.6,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 170
+   },
+   {
+    "cumle": 4,
+    "tur": "emoji",
+    "e": "😂",
+    "xy": [
+     0.76,
+     0.24
+    ],
+    "ofs": 0.6,
+    "sure": 2.2,
+    "boy": 200
+   },
+   {
+    "cumle": 6,
+    "tur": "zzz",
+    "xy": [
+     0.3,
+     0.3
+    ],
+    "ofs": 0.6,
+    "sure": 3.0,
+    "boy": 260
+   },
+   {
+    "cumle": 7,
+    "tur": "emoji",
+    "e": "👍",
+    "xy": [
+     0.5,
+     0.28
+    ],
+    "ofs": 0.2,
+    "sure": 2.6,
+    "boy": 280
+   },
+   {
+    "cumle": 7,
+    "tur": "emoji",
+    "e": "💔",
+    "xy": [
+     0.7,
+     0.2
+    ],
+    "ofs": 1.4,
+    "sure": 1.8,
+    "boy": 150
+   }
+  ]
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.1,
+ "bitis_sn": 1.4
+}
