@@ -1,10 +1,11 @@
 {
  "000": {
-  "yazi": "Bu iki köpeğin boyları birbirini hiç tutmuyor ama ikisi ayrılmaz bir ikili.",
-  "duyulan": "Bu iki köpeğin boyları birbirini hiç tutmuyor ama ikisi ayrılmaz bir ikili.",
+  "yazi": "Bu iki köpeğin boyları hiç tutmuyor.",
+  "duyulan": "Bu iki köpeğin boyları hiç tutmuyor.",
   "hata": 0,
-  "sure": 5.0,
-  "uygun": true
+  "sure": 3.42,
+  "uygun": true,
+  "tek_basina": true
  },
  "001": {
   "yazi": "Kocaman kahverengi köpek her seferinde minik arkadaşını yere seriyor.",
