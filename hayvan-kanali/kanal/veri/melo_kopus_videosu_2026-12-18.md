@@ -20,3 +20,9 @@
 - İkisi de 57–58 sn, aynı yapı; fark: kopuş videosu baştan sona NEŞELİ + ters köşe ("üzüleceğini düşündü ama tam tersi"), zirve anı insanın oyuna katılması.
 - Bizim Pexels görüntülerimiz tek tek, birbirinden kopuk klipler; "zaman içinde gelişen gerçek ilişki" kurulamıyor. Asıl eksik bu.
 - Yasal yol: aynı hayvanı uzun süre çekmiş bir kaynağın arşivi (sahibinden izin/lisans) ya da Pexels'te aynı kişinin aynı hayvanla yüklediği çok sayıda klip (çekim serisi).
+
+## Pexels seri araması (18.12.2026 14:29)
+- Pexels'te aylarca aynı hayvanı çeken seri yok; yüklemeler genelde tek günlük çekim.
+- En iyi bulunan: Anna Bondarenko (pexels.com/@aaa333, m7 kaniş klibinin sahibi) — aynı evde kahverengi kanişler, dikey telefon çekimi: 9606805 (arka ayakta dans 16 sn), 10233939 (arka ayakta + iki kaniş 8 sn), 9992285 (beyaz köpek arkadaşı + kırmızı kazak 6 sn), 9992287 (yerde yatan 16 sn), 12768752 (elde yavru 9 sn). Toplam ≈55 sn. Aynı köpek mi kesin değil.
+- Aynı kişiden kedi+Pomeranyalı: 20620181, 20620114, 20619931 (yerde yatıyorlar, hareket az → zayıf). 20620101, 20619943, 20619916, 16172977/918/917 sayfaları açılamadı (403).
+- Okuma: Pexels "zaman içinde gelişen ilişki" veremiyor. Gerçek çözüm: sahibinden izinli arşiv. Pexels'le yapılabilecek en iyisi, tutmuş kaniş videosunun devamı (aynı ev, aynı tür köpekler).
