@@ -1,0 +1,51 @@
+{
+ "000": {
+  "yazi": "Bu anne kedi yavrusunu ağzına alıp götürdü.",
+  "duyulan": "Bu anne kedi yavrusunu ağzına alıp götürdü.",
+  "hata": 0,
+  "sure": 3.08,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Üç yavru yolun ortasında yalnız kalmıştı.",
+  "duyulan": "Üç yavru yolun ortasında yalnız kalmıştı.",
+  "hata": 0,
+  "sure": 2.96,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Derken anne kedi uzaktan koşarak geldi.",
+  "duyulan": "derken anne kedi uzaktan koşarak geldi.",
+  "hata": 0,
+  "sure": 2.9,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Önce yavrularını tek tek kokladı.",
+  "duyulan": "Önce yavrularını tek tek kokladı.",
+  "hata": 0,
+  "sure": 2.54,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Sonra ortadakini yaladı, sanki korkma ben geldim der gibi.",
+  "duyulan": "Sonra ortadakini yaladı, sanki korkma ben geldim der gibi.",
+  "hata": 0,
+  "sure": 4.1,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Diğer ikisi de sanki sıranın kendilerine gelmesini bekliyor.",
+  "duyulan": "Diğer ikisi de sanki sıranın kendilerine gelmesini bekliyor.",
+  "hata": 0,
+  "sure": 3.16,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Ama hepsi biraz üzgün, çünkü sen hâlâ videoyu beğenmedin.",
+  "duyulan": "Ama hepsi biraz üzgün, çünkü sen hala videoyu beğenmedin.",
+  "hata": 0,
+  "sure": 3.98,
+  "uygun": true
+ }
+}
