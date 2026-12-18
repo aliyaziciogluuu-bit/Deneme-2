@@ -249,3 +249,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 
 - 18.12.2026 14:52 Melo 2.0 yeni iki video hazır (gerçek görüntü, yapay zekâ yok; son kontrol GEÇTİ): m9 "Kaniş Poz Verirken Bakın Kim Geldi 😂🐩" (Pexels, Anna Bondarenko, 27 sn) ve m10 "Minik Köpek Dev Arkadaşına Kafa Tuttu 😂🐶" (Pixabay, Edward_Everidge, 33 sn; Melo kopuş videosu "iki köpek ayrılmaz ikili" kalıbı). Tarih kanal sahibiyle belirlenecek.
 - 18.12.2026 15:15 Kanal sahibi: m2b anne kedi Studio'da "değiştirilmiş içerik: Evet" işaretli (onaylandı). Yayın saati (18:00) ve mikrodalga 30 Ara 16:00 teyidi bekleniyor.
+- 18.12.2026 15:17 Kanal sahibi teyit etti: m2b anne kedi 18 Ara 18:00 planlı; mikrodalga su 30 Ara 16:00'e alındı.
