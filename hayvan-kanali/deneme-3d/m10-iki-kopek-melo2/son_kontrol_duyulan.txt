@@ -1,8 +1,9 @@
-000 fark=0 | Bu iki köpeğin boyları hiç tutmuyor. || Bu iki köpeğin boyları hiç tutmuyor.
-001 fark=0 | Kocaman kahverengi köpek her seferinde minik arkadaşını yere seriyor. || Kocaman kahverengi köpek her seferinde minik arkadaşını yere seriyor.
-002 fark=0 | Ama küçük olan hiç pes etmiyor, hemen kalkıp yeniden üstüne atlıyor. || Ama küçük olan hiç pes etmiyor, hemen kalkıp yeniden üstüne atlıyor.
-003 fark=0 | Büyük köpek bazen etrafına bakıyor, sanki yeter artık der gibi. || Büyük köpek bazen etrafına bakıyor, sanki yeter artık, der gibi.
-004 fark=0 | Yalnız kaldığında da battaniyesiyle güreşmeye devam ediyor. || Yalnız kaldığında da battaniyesiyle güreşmeye devam ediyor.
-005 fark=0 | Sahilde kumlara yuvarlanıp deli gibi koşuyor. || Sahilde kumlara yuvarlanıp deli gibi koşuyor.
-006 fark=0 | Bu kadar oyundan sonra da puantiyeli yatağında mışıl mışıl uyuyor. || Bu kadar oyundan sonra da puantiyeli yatağında mışıl mışıl uyuyor.
-007 fark=0 | Ama hâlâ biraz üzgün, çünkü sen hâlâ videoyu beğenmedin. || Ama hala biraz üzgün çünkü sen hala videoyu beğenmedin.
+000 fark=0 | Bu minik köpeğin kendinden kat kat büyük bir kankası var. || Bu minik köpeğin kendinden kat kat büyük bir kankası var.
+001 fark=0 | Minik olanın korkup kaçacağını sanırsın ama tam tersi oldu. || Minik olanın korkup kaçacağını sanırsın ama tam tersi oldu.
+002 fark=1 | Her yere serildiğinde kalkıp yeniden kocaman arkadaşının üstüne atladı. || Her yere serildiğinde kalkıp yeniden kocaman arkadaşının üstüne atladım.
+003 fark=0 | Hadi, bir kere daha! || Hadi bir kere daha!
+004 fark=0 | Büyük köpek etrafına bakıyor, sanki biri beni kurtarsın der gibi. || Büyük köpek etrafına bakıyor, sanki biri beni kurtarsın der gibi.
+005 fark=3 | Arkadaşı yokken bile durmuyor, battaniyesiyle güreşmeye devam ediyor. || Arkadaş yokken bile durmuyor, hatta Nisi ile güreşmeye devam ediyor. || large-v3: Arkadaşı yokken bile durmuyor, battaniyesiyle güreşmeye devam ediyor.
+006 fark=0 | Sahilde de kumlara yuvarlanıp deli gibi koşuyor. || Sahilde de kumlara yuvarlanıp deli gibi koşuyor.
+007 fark=0 | Bu kadar oyundan sonra da puantiyeli yatağında mışıl mışıl uyuyor. || Bu kadar oyundan sonra da puantiyeli yatağında mışıl mışıl uyuyor.
+008 fark=0 | Ama hâlâ biraz üzgün, çünkü sen hâlâ videoyu beğenmedin. || Ama hala biraz üzgün. Çünkü sen hala videoyu beğenmedin.
