@@ -21,11 +21,12 @@
   "uygun": true
  },
  "003": {
-  "yazi": "Bir daha, bir daha!",
-  "duyulan": "Pida, pida!",
-  "hata": 4,
-  "sure": 1.12,
-  "uygun": false
+  "yazi": "Hadi, bir kere daha!",
+  "duyulan": "Hadi bir kere daha.",
+  "hata": 0,
+  "sure": 1.0,
+  "uygun": true,
+  "tek_basina": true
  },
  "004": {
   "yazi": "Büyük köpek etrafına bakıyor, sanki biri beni kurtarsın der gibi.",
