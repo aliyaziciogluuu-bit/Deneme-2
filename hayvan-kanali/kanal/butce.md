@@ -183,3 +183,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 18.12.2026 01:27 — vidIQ @melobiso kanal sayıları = 5 kredi (kanal sahibi onayıyla)
 - 18.12.2026 01:37 — vidIQ Melo biso 15 Shorts inceleme = 160 kredi (liste 2×5 + izleme 15×10), kanal sahibi onayıyla
 - 18.12.2026 02:45 — Melo 2.0 çevirisi (kanal sahibi onayı "hepsini yeni kalıba çevir"): kedi 8 + köpek 6+1 + kurt 5 + kuzu 6+2 + balina 6 cümle seslendirme ≈0,30 $; m8b oğlak sesi ≈0,05 $. Görüntü/müzik ücretsiz (mevcut Pexels, NOAA kamu malı, CC BY müzik).
+- 18.12.2026 23:43 vidIQ find_broll: 6 arama × 1 kredi = 6 kredi (onay 30 kredi; araç fiyatı arama başına 1 kredi, önceki "6 kredi" bilgisi yanlıştı). 2 arama izin sisteminde reddedildi, tekrar denenmedi. Bulunan: maybe A horoz+yavru köpek (m11), SweeMing YOUNG anne kedi+yavrular, Kadir Altıntaş kedi ailesi, maybe A köpek+tavşan.
