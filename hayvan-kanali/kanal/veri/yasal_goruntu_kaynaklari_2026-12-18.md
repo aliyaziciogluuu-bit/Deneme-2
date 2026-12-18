@@ -17,3 +17,9 @@
 - Fiverr "kendi köpeğimle UGC": video başına 50–200 $, 2–14 gün. Türk evcil hayvan sahibiyle haftalık çekim anlaşması: ~2.000–6.500 TL/video (1 $ ≈ 43 TL varsayımı).
 - YouTube "özgün olmayan içerik" kuralı (15 Tem 2025'ten beri bu adla) lisanslı klipte de geçerli: özgün anlatım + kurgu şart.
 - Sıra: 1) Türk hayvan sahibine haftalık çekim yaptırma, 2) Trusted Media 99 $ / Collab Split, 3) Storyblocks aboneliği.
+
+## 18.12.2026 23:08 — "An" olan gerçek görüntü araması (sokak köpeği başarısından sonra)
+- Pexels/Pixabay arama sayfaları (stray cat/dog, feeding, kitten rescue, kitten hand) okundu; 13 Pixabay + 3 Pexels klip indirilip kare kare bakıldı.
+- Elenenler: Pixabay 180136 (yapay zekâ çizimi yavru), 8077294 MART PRODUCTION (İngilizce "HOMELESS AND HUNGRY" yazısı, yüz, sahnelenmiş), 36254640 Şahin Doğdu (kedi yalnız yemek yiyor, an yok), 27875222 Eudes cs (5 sn, yalnız oturan köpek), Pixabay kedi/köpek klipleri (yatan/uyuyan hayvan, olay yok).
+- Pexels seri sayfalarının çoğu 403 verdi → açılamadı, yeniden denenmedi.
+- Sonuç: ücretsiz göz atmayla güçlü "an" yok. Sokak köpeği klibi vidIQ b-roll aramasıyla bulunmuştu (6 kredi/arama) → kanal sahibinin onayı istendi.
