@@ -34,9 +34,10 @@ def main():
     p.add_argument("--sert", action="store_true", help="18 Ara Melo 2.0: kesmelerde geçiş sesi yok (yalnız cümle sfx'leri)")
     p.add_argument("--muzik", default=None, help="sesler/muzik/ altındaki altlık (ör. lyria_merak); verilmezse senaryo.json 'muzik' alanı")
     p.add_argument("--muzik-seviye", type=float, default=-21.0, help="müziğin dB düzeyi; konuşma sırasında ayrıca bastırılır")
+    p.add_argument("--muziksiz", action="store_true", help="18 Ara: müziksiz kopya (video_MUZIKSIZ.mp4); şarkı YouTube Shorts düzenleyicisinde eklenecek")
     g = p.parse_args()
     k = KOK / g.klasor
-    asil, yedek = k / "video.mp4", k / "video_efektsiz.mp4"
+    asil, yedek = k / ("video_MUZIKSIZ.mp4" if g.muziksiz else "video.mp4"), k / "video_efektsiz.mp4"
     if not yedek.exists():
         shutil.copy2(asil, yedek)
     # 10.12.2026 (Avlu): hat.py uret durunca eski efektsiz kopyadan efekt basılıp video.mp4'ün tarihi yenileniyor,
@@ -79,7 +80,7 @@ def main():
         filtre.append(f"[{j}:a]aformat=channel_layouts=stereo,{kes}volume={db}dB,adelay={ms}|{ms}[e{j}]")
         etiketler.append(f"[e{j}]")
     import json
-    muzik = g.muzik or json.loads((k / "senaryo.json").read_text(encoding="utf-8")).get("muzik")
+    muzik = None if g.muziksiz else (g.muzik or json.loads((k / "senaryo.json").read_text(encoding="utf-8")).get("muzik"))
     g.muzik_seviye = json.loads((k / "senaryo.json").read_text(encoding="utf-8")).get("muzik_db", g.muzik_seviye)  # 1 Ara
     ana = "[0:a]"
     if muzik:  # müzik altlığı: döngüde çalar, konuşma varken sidechain ile bastırılır, sonda 1 sn kısılarak biter
