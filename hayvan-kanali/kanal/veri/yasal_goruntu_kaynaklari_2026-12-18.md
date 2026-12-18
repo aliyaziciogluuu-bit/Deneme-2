@@ -9,3 +9,11 @@
 - Diğer: kendi/komşu/köy hayvanını haftalarca çekmek; barınak ve derneklerle anlaşma.
 - Uyarı: lisanslı klip + yalnız seslendirme "yeniden kullanılan içerik" riskine girer; özgün kurgu/anlatım baskın olmalı.
 - Öneri sırası: 1) tek Türk TikTok/IG hayvan sahibinden yazılı izin, 2) Pixabay tek yükleyici serileri, 3) kendi/komşu/barınak hayvanı + gönderim formu.
+
+## Ücretli lisans ve alternatifler (18.12.2026 14:43, ikinci araştırma; fiyatlar arama özetinden, satın almadan önce doğrulanmalı)
+- Trusted Media (eski Jukin) self-serve: 2020'de 49 $ (filigranlı, para kazanmayan) / 99 $ (filigransız, tek para kazanan kanal) / 299 $ (sınırsız). Content ID beyaz listesi var (kanal adresi eklenir, 48 sa bekleme). Shorts/kurgu/seslendirme şartı açık değil; güncel fiyat bulunamadı.
+- Collab Split: peşin ödeme yok, gelir paylaşımı (oran açıklanmamış). ViralHog, Newsflare, Storyful, Caters, ViralPress: teklif üzerine.
+- Abonelikli stok: Storyblocks ayda 42–65 $ (yıllıkta ~21–30 $), 2 kanal beyaz liste; Envato Elements ayda 16,5 $'dan; Artgrid ~20 $; Pond5 klip 5 $'dan; Adobe Stock 29,99 $/1 video. Haftalara yayılan aynı hayvan serisi bulunamadı (aynı gün çekimler).
+- Fiverr "kendi köpeğimle UGC": video başına 50–200 $, 2–14 gün. Türk evcil hayvan sahibiyle haftalık çekim anlaşması: ~2.000–6.500 TL/video (1 $ ≈ 43 TL varsayımı).
+- YouTube "özgün olmayan içerik" kuralı (15 Tem 2025'ten beri bu adla) lisanslı klipte de geçerli: özgün anlatım + kurgu şart.
+- Sıra: 1) Türk hayvan sahibine haftalık çekim yaptırma, 2) Trusted Media 99 $ / Collab Split, 3) Storyblocks aboneliği.
