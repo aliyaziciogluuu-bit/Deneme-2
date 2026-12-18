@@ -14,11 +14,12 @@
   "uygun": true
  },
  "002": {
-  "yazi": "Her yere serildiğinde kalkıp yeniden kocaman arkadaşının üstüne atladı.",
-  "duyulan": "Her yere serildiğinde kalkıp yeniden kocaman arkadaşının üstüne atladı.",
+  "yazi": "Yere her serildiğinde kalkıp yine kocaman arkadaşının üstüne atlıyor.",
+  "duyulan": "Yere her serildiğinde kalkıp yine kocaman arkadaşının üstüne atlıyor.",
   "hata": 0,
-  "sure": 3.85,
-  "uygun": true
+  "sure": 4.88,
+  "uygun": true,
+  "tek_basina": true
  },
  "003": {
   "yazi": "Hadi, bir kere daha!",
