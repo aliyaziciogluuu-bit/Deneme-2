@@ -22,25 +22,25 @@
    "ad": "Zayıf Sokak Köpeği Uzatılan Eli Görünce… Sonra Bakın Ne Oldu 🥺🐶 #shorts",
    "cumleler": [
     {
-     "yazi": "Bu anne kedi yavrusunu ağzına alıp götürdü."
+     "yazi": "Bu üç yavru yolun ortasında yapayalnız kalmıştı."
     },
     {
-     "yazi": "Üç yavru yolun ortasında yalnız kalmıştı."
+     "yazi": "Kimse gelmez diye düşündük ama tam tersi oldu."
     },
     {
-     "yazi": "Derken anne kedi uzaktan yanlarına geldi."
+     "yazi": "Anne kedi yanlarına geldi ve onları tek tek kokladı."
     },
     {
-     "yazi": "Önce yavrularını tek tek kokladı."
+     "yazi": "Korkmayın, ben geldim."
     },
     {
-     "yazi": "Sonra ortadakini yaladı, sanki korkma ben geldim der gibi."
+     "yazi": "Sonra ortadakini yaladı ve ağzına alıp götürdü."
     },
     {
      "yazi": "Diğer ikisi de sanki sıranın kendilerine gelmesini bekliyor."
     },
     {
-     "yazi": "Ama hepsi biraz üzgün, çünkü sen hâlâ videoyu beğenmedin."
+     "yazi": "Ama hâlâ biraz üzgünler, çünkü sen hâlâ videoyu beğenmedin."
     }
    ]
   }
@@ -57,8 +57,8 @@
   ],
   "ok": {
    "uc": [
-    0.38,
-    0.3
+    0.45,
+    0.42
    ],
    "kuyruk": [
     0.88,
@@ -68,28 +68,28 @@
   },
   "ikonlar": [
    {
-    "cumle": 1,
+    "cumle": 0,
     "tur": "emoji",
-    "e": "🥺",
     "xy": [
      0.78,
      0.2
     ],
-    "ofs": 0.8,
+    "ofs": 1.2,
     "sure": 2.2,
-    "boy": 200
+    "boy": 200,
+    "e": "🥺"
    },
    {
-    "cumle": 4,
+    "cumle": 3,
     "tur": "emoji",
-    "e": "🥺",
     "xy": [
-     0.22,
+     0.78,
      0.2
     ],
-    "ofs": 1.0,
+    "ofs": 0.4,
     "sure": 2.2,
-    "boy": 200
+    "boy": 200,
+    "e": "🥺"
    },
    {
     "cumle": 5,
@@ -99,32 +99,32 @@
      0.2
     ],
     "ofs": 0.6,
-    "sure": 2.0,
+    "sure": 2.2,
     "boy": 170
    },
    {
     "cumle": 6,
     "tur": "emoji",
-    "e": "👍",
     "xy": [
      0.78,
      0.2
     ],
     "ofs": 0.2,
     "sure": 2.6,
-    "boy": 260
+    "boy": 260,
+    "e": "👍"
    },
    {
     "cumle": 6,
     "tur": "emoji",
-    "e": "💔",
     "xy": [
      0.9,
      0.13
     ],
     "ofs": 1.4,
     "sure": 1.8,
-    "boy": 150
+    "boy": 150,
+    "e": "💔"
    }
   ]
  },

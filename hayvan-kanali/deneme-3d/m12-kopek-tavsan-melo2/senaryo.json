@@ -22,25 +22,28 @@
    "ad": "Bu Köpek Bir Anda Ayağa Kalktı… Sonra Bakın Ne Yaptı 😂🐶 #shorts",
    "cumleler": [
     {
-     "yazi": "Bu yavru köpek tavşana sarıldı."
+     "yazi": "Bu yavru köpek bir tavşanı görünce peşine düştü."
     },
     {
-     "yazi": "Az önce onu görünce peşinden koşup oyun istemişti."
+     "yazi": "Tavşanın kaçacağını düşündük ama tam tersi oldu."
     },
     {
-     "yazi": "Tavşan hiç kaçmadı, yavru da başını onun sırtına koydu."
+     "yazi": "Yavru hemen ona sarıldı."
     },
     {
-     "yazi": "Sonra tavşan arka ayaklarının üstünde dikildi."
+     "yazi": "Sen artık benim kankamsın!"
     },
     {
-     "yazi": "Yavru da hemen ona yaslanıp yanından ayrılmadı."
+     "yazi": "Tavşan da arka ayaklarının üstünde dikildi, sanki tamam der gibi."
     },
     {
      "yazi": "Bunu gören başka bir yavru da kameraya koştu."
     },
     {
-     "yazi": "Ama hepsi biraz üzgün, çünkü sen hâlâ videoyu beğenmedin."
+     "yazi": "Beni de alın!"
+    },
+    {
+     "yazi": "Ama hâlâ biraz üzgünler, çünkü sen hâlâ videoyu beğenmedin."
     }
    ]
   }
@@ -57,12 +60,12 @@
   ],
   "ok": {
    "uc": [
-    0.55,
-    0.36
+    0.5,
+    0.5
    ],
    "kuyruk": [
     0.88,
-    0.12
+    0.14
    ],
    "sure": 2.2
   },
@@ -70,61 +73,50 @@
    {
     "cumle": 1,
     "tur": "emoji",
-    "e": "😂",
-    "xy": [
-     0.78,
-     0.2
-    ],
-    "ofs": 0.8,
-    "sure": 2.2,
-    "boy": 200
-   },
-   {
-    "cumle": 2,
-    "tur": "emoji",
-    "e": "🥺",
     "xy": [
      0.22,
      0.2
     ],
     "ofs": 0.8,
     "sure": 2.2,
-    "boy": 200
-   },
-   {
-    "cumle": 5,
-    "tur": "yukleniyor",
-    "xy": [
-     0.78,
-     0.2
-    ],
-    "ofs": 0.6,
-    "sure": 2.0,
-    "boy": 170
+    "boy": 200,
+    "e": "🥺"
    },
    {
     "cumle": 6,
     "tur": "emoji",
-    "e": "👍",
+    "xy": [
+     0.78,
+     0.2
+    ],
+    "ofs": 0.3,
+    "sure": 2.2,
+    "boy": 200,
+    "e": "😂"
+   },
+   {
+    "cumle": 7,
+    "tur": "emoji",
     "xy": [
      0.2,
      0.13
     ],
     "ofs": 0.2,
     "sure": 2.6,
-    "boy": 260
+    "boy": 260,
+    "e": "👍"
    },
    {
-    "cumle": 6,
+    "cumle": 7,
     "tur": "emoji",
-    "e": "💔",
     "xy": [
      0.36,
      0.08
     ],
     "ofs": 1.4,
     "sure": 1.8,
-    "boy": 150
+    "boy": 150,
+    "e": "💔"
    }
   ]
  },

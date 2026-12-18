@@ -16,31 +16,34 @@
  "tur": "hikaye",
  "ses_adi": "Sulafat",
  "uslup": "Cheerful playful Turkish female storyteller, warm smiling voice, light humor and amused tone like telling a funny animal moment to a friend, small laughs in the voice at the funny parts, natural breathing, native Istanbul Turkish accent",
- "sabit_yorum": "Senin köpeğinin de böyle bir kankası var mı? 😂🐶",
+ "sabit_yorum": "Senin köpeğinin de böyle bir kanka'sı var mı? 😂🐶",
  "sahneler": [
   {
    "ad": "Bu Köpek Bir Anda Ayağa Kalktı… Sonra Bakın Ne Yaptı 😂🐶 #shorts",
    "cumleler": [
     {
-     "yazi": "Bu iki köpeğin boyları hiç tutmuyor."
+     "yazi": "Bu minik köpek kendinden kat kat büyük bir köpeğe kafa tuttu."
     },
     {
-     "yazi": "Kocaman kahverengi köpek her seferinde minik arkadaşını yere seriyor."
+     "yazi": "Korkup kaçacağını düşündük ama tam tersi oldu."
     },
     {
-     "yazi": "Ama küçük olan hiç pes etmiyor, hemen kalkıp yeniden üstüne atlıyor."
+     "yazi": "Her yere serildiğinde kalkıp yeniden üstüne atladı."
     },
     {
-     "yazi": "Büyük köpek bazen etrafına bakıyor, sanki yeter artık der gibi."
+     "yazi": "Bir daha, bir daha!"
     },
     {
-     "yazi": "Yalnız kaldığında da battaniyesiyle güreşmeye devam ediyor."
+     "yazi": "Büyük köpek etrafına bakıyor, sanki yeter artık der gibi."
     },
     {
-     "yazi": "Sahilde kumlara yuvarlanıp deli gibi koşuyor."
+     "yazi": "Yalnız kalınca da battaniyesiyle güreşmeye devam etti."
     },
     {
-     "yazi": "Bu kadar oyundan sonra da puantiyeli yatağında mışıl mışıl uyuyor."
+     "yazi": "Sahilde kumlara yuvarlanıp deli gibi koştu."
+    },
+    {
+     "yazi": "Bu kadar oyundan sonra da puantiyeli yatağında mışıl mışıl uyudu."
     },
     {
      "yazi": "Ama hâlâ biraz üzgün, çünkü sen hâlâ videoyu beğenmedin."
@@ -71,7 +74,19 @@
   },
   "ikonlar": [
    {
-    "cumle": 3,
+    "cumle": 1,
+    "tur": "emoji",
+    "xy": [
+     0.76,
+     0.24
+    ],
+    "ofs": 0.6,
+    "sure": 2.2,
+    "boy": 200,
+    "e": "😂"
+   },
+   {
+    "cumle": 4,
     "tur": "yukleniyor",
     "xy": [
      0.6,
@@ -82,19 +97,7 @@
     "boy": 170
    },
    {
-    "cumle": 4,
-    "tur": "emoji",
-    "e": "😂",
-    "xy": [
-     0.76,
-     0.24
-    ],
-    "ofs": 0.6,
-    "sure": 2.2,
-    "boy": 200
-   },
-   {
-    "cumle": 6,
+    "cumle": 7,
     "tur": "zzz",
     "xy": [
      0.3,
@@ -105,28 +108,28 @@
     "boy": 260
    },
    {
-    "cumle": 7,
+    "cumle": 8,
     "tur": "emoji",
-    "e": "👍",
     "xy": [
      0.5,
      0.28
     ],
     "ofs": 0.2,
     "sure": 2.6,
-    "boy": 280
+    "boy": 260,
+    "e": "👍"
    },
    {
-    "cumle": 7,
+    "cumle": 8,
     "tur": "emoji",
-    "e": "💔",
     "xy": [
      0.7,
      0.2
     ],
     "ofs": 1.4,
     "sure": 1.8,
-    "boy": 150
+    "boy": 150,
+    "e": "💔"
    }
   ]
  },

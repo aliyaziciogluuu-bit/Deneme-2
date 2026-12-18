@@ -22,13 +22,22 @@
    "ad": "Bu Köpek Bir Anda Ayağa Kalktı… Sonra Bakın Ne Yaptı 😂🐶 #shorts",
    "cumleler": [
     {
-     "yazi": "Bu yavru köpek horozu at yaptı."
+     "yazi": "Bu yavru köpek yürümeye üşenince horozu at yaptı."
     },
     {
-     "yazi": "Horoz da hiç itiraz etmeden onu sırtında taşıyor."
+     "yazi": "Horozun kızacağını düşündük ama tam tersi oldu."
+    },
+    {
+     "yazi": "Horoz onu sırtında gezdirmeye başladı."
+    },
+    {
+     "yazi": "Daha hızlı, daha hızlı!"
     },
     {
      "yazi": "Bir ara horoz yorulup yere çöktü."
+    },
+    {
+     "yazi": "Tamam, ben bittim!"
     },
     {
      "yazi": "Yavru da sırtından inip horozun ayağının dibine kıvrıldı."
@@ -37,7 +46,7 @@
      "yazi": "Akşam olunca ikisi yan yana oturup gün batımını izledi."
     },
     {
-     "yazi": "Ama ikisi de biraz üzgün, çünkü sen hâlâ videoyu beğenmedin."
+     "yazi": "Ama hâlâ biraz üzgünler, çünkü sen hâlâ videoyu beğenmedin."
     }
    ]
   }
@@ -67,61 +76,61 @@
    {
     "cumle": 1,
     "tur": "emoji",
-    "e": "😂",
     "xy": [
      0.78,
      0.2
     ],
     "ofs": 0.8,
     "sure": 2.2,
-    "boy": 200
+    "boy": 200,
+    "e": "😂"
    },
    {
-    "cumle": 2,
+    "cumle": 4,
     "tur": "yukleniyor",
     "xy": [
      0.75,
      0.2
     ],
-    "ofs": 0.4,
-    "sure": 2.0,
+    "ofs": 0.3,
+    "sure": 1.8,
     "boy": 170
    },
    {
-    "cumle": 4,
+    "cumle": 7,
     "tur": "emoji",
-    "e": "🥺",
     "xy": [
      0.22,
      0.2
     ],
     "ofs": 0.8,
     "sure": 2.2,
-    "boy": 200
+    "boy": 200,
+    "e": "🥺"
    },
    {
-    "cumle": 5,
+    "cumle": 8,
     "tur": "emoji",
-    "e": "👍",
     "xy": [
      0.78,
      0.2
     ],
     "ofs": 0.2,
     "sure": 2.6,
-    "boy": 260
+    "boy": 260,
+    "e": "👍"
    },
    {
-    "cumle": 5,
+    "cumle": 8,
     "tur": "emoji",
-    "e": "💔",
     "xy": [
      0.9,
      0.13
     ],
     "ofs": 1.4,
     "sure": 1.8,
-    "boy": 150
+    "boy": 150,
+    "e": "💔"
    }
   ]
  },

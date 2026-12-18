@@ -23,10 +23,13 @@
    "ad": "Bu Köpek Bir Anda Ayağa Kalktı… Sonra Bakın Ne Yaptı 😂🐶 #shorts",
    "cumleler": [
     {
-     "yazi": "Bu kaniş kıpırdamadan poz veriyordu."
+     "yazi": "Bu kaniş fotoğraf çekilmek için kıpırdamadan poz verdi."
     },
     {
-     "yazi": "Ama tam o sırada küçük bir kaniş koşarak geldi ve bütün pozu bozdu."
+     "yazi": "Fotoğrafın güzel çıkacağını düşündük ama tam tersi oldu."
+    },
+    {
+     "yazi": "Hey, bu benim fotoğrafım!"
     },
     {
      "yazi": "Bu kaniş de iki ayağının üstünde yürümeyi o kadar seviyor ki yere hiç inmiyor."
@@ -38,7 +41,7 @@
      "yazi": "En küçükleri daha ayakta durmayı bile bilmiyor."
     },
     {
-     "yazi": "Ama hepsi biraz üzgün, çünkü sen hâlâ videoyu beğenmedin."
+     "yazi": "Ama hâlâ biraz üzgünler, çünkü sen hâlâ videoyu beğenmedin."
     }
    ]
   }
@@ -66,63 +69,52 @@
   },
   "ikonlar": [
    {
-    "cumle": 0,
-    "tur": "yukleniyor",
-    "xy": [
-     0.74,
-     0.2
-    ],
-    "ofs": 1.6,
-    "sure": 2.6,
-    "boy": 170
-   },
-   {
     "cumle": 1,
     "tur": "emoji",
-    "e": "😂",
     "xy": [
      0.76,
      0.24
     ],
     "ofs": 0.9,
     "sure": 2.2,
-    "boy": 200
+    "boy": 200,
+    "e": "😂"
    },
    {
-    "cumle": 4,
+    "cumle": 5,
     "tur": "emoji",
-    "e": "🥺",
     "xy": [
      0.78,
      0.22
     ],
     "ofs": 0.6,
     "sure": 2.2,
-    "boy": 200
+    "boy": 200,
+    "e": "🥺"
    },
    {
-    "cumle": 5,
+    "cumle": 6,
     "tur": "emoji",
-    "e": "👍",
     "xy": [
      0.76,
      0.22
     ],
     "ofs": 0.2,
     "sure": 2.6,
-    "boy": 240
+    "boy": 260,
+    "e": "👍"
    },
    {
-    "cumle": 5,
+    "cumle": 6,
     "tur": "emoji",
-    "e": "💔",
     "xy": [
      0.9,
      0.14
     ],
     "ofs": 1.4,
     "sure": 1.8,
-    "boy": 150
+    "boy": 150,
+    "e": "💔"
    }
   ]
  },
