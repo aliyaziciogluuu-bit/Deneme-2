@@ -14,11 +14,12 @@
   "uygun": true
  },
  "002": {
-  "yazi": "Derken anne kedi uzaktan koşarak geldi.",
-  "duyulan": "derken anne kedi uzaktan koşarak geldi.",
+  "yazi": "Derken anne kedi uzaktan yanlarına geldi.",
+  "duyulan": "derken anne kedi uzaktan yanlarına geldi.",
   "hata": 0,
   "sure": 2.9,
-  "uygun": true
+  "uygun": true,
+  "tek_basina": true
  },
  "003": {
   "yazi": "Önce yavrularını tek tek kokladı.",

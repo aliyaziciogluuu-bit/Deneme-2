@@ -28,7 +28,7 @@
      "yazi": "Üç yavru yolun ortasında yalnız kalmıştı."
     },
     {
-     "yazi": "Derken anne kedi uzaktan koşarak geldi."
+     "yazi": "Derken anne kedi uzaktan yanlarına geldi."
     },
     {
      "yazi": "Önce yavrularını tek tek kokladı."
@@ -57,8 +57,8 @@
   ],
   "ok": {
    "uc": [
-    0.5,
-    0.4
+    0.38,
+    0.3
    ],
    "kuyruk": [
     0.88,
