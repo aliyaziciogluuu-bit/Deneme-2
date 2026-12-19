@@ -50,9 +50,9 @@
  },
  "007": {
   "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar.",
-  "duyulan": "Ekrana çift tıkladığınızdaysa bir pati çıkar.",
+  "duyulan": "Ekrana çift tıkladığınızda ise bir pati çıkar.",
   "hata": 0,
-  "sure": 2.92,
+  "sure": 3.26,
   "uygun": true,
   "tek_basina": true
  }
