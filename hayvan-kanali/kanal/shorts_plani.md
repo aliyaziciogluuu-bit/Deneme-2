@@ -270,3 +270,7 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 19.12.2026 12:39 KARAR (kanal sahibi "Şuanlık formu iptal edelim"): izleyici video formu (Google Form) şimdilik iptal; tekrar sorulmayacak.
 - 19.12.2026 20:57 UYGULANDI (kanal sahibi): m13 anne kedi 19 Ara 20:00 yayında, sabit yorum yazıldı. Köpek videosundaki yalnız bağlantı içeren spam yorum kaldırıldı. Okuma: anne kedi 24 sa → 20 Ara ~20:00.
 - 20.12.2026 00:20 Studio "Planlanmış" görüntüsü (kanal sahibi): 20 Ara uzun bacaklı örümcek, başı geniş yılan, SIÇAN (hâlâ 20 Ara); 21 Ara örümcek ısırığı, dikey göz yılan, SİVİLCE (hâlâ 21 Ara); 22 Ara örümceği elle tutmadan. Sıçan → 2 Oca 16:00 ve sivilce → 3 Oca 16:00 kaydırması henüz yapılmamış; kanal sahibine yeniden hatırlatıldı (yapılmazsa 20 ve 21 Ara 4'er yayın).
+
+### 20.12.2026 00:27 — Kanal sahibi: "aynı özellik" = yöntem de aynı
+- Kanal sahibi: "sadece görsel olarak söylemiyorum, video tarzı ve yöntemi olarak". Kazanan kedi (m2b) yöntemi: temsilî hikâye; farklı kaynaklardan 5 çekim (4 Pexels + 2 Kling yapay zekâ ana an: taşıma, kapı açılışı); 8 cümle, üçüncü şahıs ("anne kedi"), sıra: zorluk → yalvarış → kapı açılır → mama → yavrular keşif → battaniyede uyku → "çift tıkla pati"; büküm yok, suçlama yok; yapay içerik kutusu EVET, açıklamada "temsilî hikâye".
+- Hazır stoktaki Melo'lar (balina, kurt, kuzu, oğlak, iki köpek) bu yöntemde değil (tek gerçek klip, "bu hayvan" anlatımı). Öneri: aynı yöntemle yeni videolar; onay bekliyor.
