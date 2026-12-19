@@ -20,3 +20,7 @@ Kurallar: tek değişken; ölçüt baştan yazılır; reklam izlenmesi hariç; 1
   - Çift cam: %47,7
   - em4 kombi henüz 48 saati doldurmadı.
   - Deney 1 (DW) için "Sleep Instantly 8 Hours Snowy Forest" (13.12) iki günde 5 izlenme aldı.
+- 19.12.2026 (yayın sonrası kontrol):
+  - Deney 6 için EM taban videosu em4 Kombi Basıncı: %62,8 izlenme oranı, 2.216 izlenme. em1–em4 tabanı: termos %51,6, su ısıtıcı %42,7, çift cam %47,7, kombi %62,8; medyan ≈%49,6. em5 ve em6 v2 bu medyanı geçmeli.
+  - Deney 5 için ZK Çevirmeli telefon (16.12): %61,9 izlenme oranı. Seedance ile mi üretildiği teyit edilecek. Kling tabanı %73–77.
+  - Deney 1 için DW 8 saatlik Northern Lights (16.12): 2 günde 58 izlenme.
