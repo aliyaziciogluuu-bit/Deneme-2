@@ -1,0 +1,123 @@
+{
+ "dikey": true,
+ "baslik": "Yağmurda Kalan Minik Köpek Kapıda Bekledi 🥺🐶 #shorts",
+ "aciklama": "Yağmurda sırılsıklam kalan minik köpek kapı açılınca ne oldu?\nBu video temsilî bir hikâyedir; görüntülerin çoğu gerçek köpeklere aittir, yağmurlu kapı ve uyku sahneleri yapay zekâ ile canlandırılmıştır.\n\nGörüntüler (Pexels lisansı): Anna Bondarenko\nMüzik: \"Emotional Piano and Violin\" – ViraMiller (Freesound), CC BY 4.0\n\n#shorts #köpek #yavruköpek #pudl #hayvanlar #avludakikomşular\n\n🌿 AVLUDAKİ KOMŞULAR\nBu kanalda evinin, bahçenin ve köyünün çevresinde yaşayan hayvanları anlatıyoruz.\nYeni bölümleri kaçırmamak için abone ol, bildirimleri aç.",
+ "etiketler": [
+  "yavru köpek",
+  "minik köpek",
+  "yağmurda köpek",
+  "pudl",
+  "hayvan hikayesi",
+  "duygusal hayvan",
+  "shorts"
+ ],
+ "beyan": "Görüntülerin çoğu gerçek köpeklerin Pexels videolarıdır; yağmurlu kapı ve uyku sahneleri yapay zekâ ile üretilmiştir; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "melo_piyano_keman",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Kuruyunca bu kadar değişeceğini tahmin etmiş miydin? 😂🐶",
+ "sahneler": [
+  {
+   "ad": "Anne Kedi Yavrularını Kapıya Bıraktı… Sonra Bakın Ne Oldu 🥺🐱 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Bu minik köpek yağmurda sırılsıklam olmuş, bir evin kapısında titriyordu."
+    },
+    {
+     "yazi": "Kapıya bakıyordu, sanki lütfen beni içeri alın der gibi."
+    },
+    {
+     "yazi": "Ve kapı açıldı, onu hemen kocaman bir havluya sardılar."
+    },
+    {
+     "yazi": "Hâlâ titriyordu ama gözleri artık umutla bakıyordu."
+    },
+    {
+     "yazi": "Sonra onu güzelce yıkayıp kuruladılar."
+    },
+    {
+     "yazi": "Ve ortaya bambaşka, pofuduk bir köpek çıktı!"
+    },
+    {
+     "yazi": "Ertesi gün ilk kez çimenlerde doya doya oyun oynadı."
+    },
+    {
+     "yazi": "Şimdi her gece sıcak battaniyesinde deliksiz uyuyor."
+    },
+    {
+     "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ok": {
+   "uc": [
+    0.5,
+    0.55
+   ],
+   "kuyruk": [
+    0.82,
+    0.3
+   ],
+   "sure": 2.2
+  },
+  "ikonlar": [
+   {
+    "cumle": 1,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.78,
+     0.27
+    ],
+    "ofs": 1.0,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 5,
+    "tur": "emoji",
+    "e": "😂",
+    "xy": [
+     0.76,
+     0.26
+    ],
+    "ofs": 0.6,
+    "sure": 2.6,
+    "boy": 210
+   },
+   {
+    "cumle": 7,
+    "tur": "zzz",
+    "xy": [
+     0.28,
+     0.34
+    ],
+    "ofs": 0.6,
+    "sure": 3.5,
+    "boy": 270
+   }
+  ],
+  "son": {
+   "cumle": 8,
+   "tur": "pati"
+  }
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.1,
+ "bitis_sn": 1.4,
+ "muzik_db": -5,
+ "muzik_oran": 2
+}
