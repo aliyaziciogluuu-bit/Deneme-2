@@ -264,3 +264,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - Beşi de son kontrolü geçti (horoz 35,9 sn, köpek–tavşan 29,7, anne kedi 28,0, iki köpek 33,9, kaniş 33,7), kareler denetlendi, kanal sahibine gönderildi.
 - Düzeltilen cümleler: horoz "kendine arkadaş olarak bir horoz seçti"; kaniş "Bu kaniş kıpırdamadan…"; iki köpek "Hadi, bir kere daha!" ve "Yere her serildiğinde … atlıyor".
 - Yükleme: iki köpek 20 Ara 18:00, kaniş 21 Ara 18:00 (yeni dosyalar); horoz / anne kedi / köpek–tavşan tarihi kanal sahibinin onayını bekliyor.
+- 19.12.2026 09:49 — Günlük bekçi turu: KIRMIZI yok. 20-kurt "video eski" yine yanlış alarm (dün incelendi; yalnız yayın tarihi alanı değişti) → yeniden üretilmedi. Kaynak "açılamıyor" uyarıları ağ izninden. Hazır 5 Melo hikâye videosu (m9, m10, m11, m12, m13) son kontrolü geçti. Bekleyen kararlar: horoz/anne kedi/köpek–tavşan tarihleri; 18-ak-leylek görseller ve 19-kirpi-hikaye 2 klip (ücretli, onay bekliyor).

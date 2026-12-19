@@ -1,6 +1,6 @@
-# Otomatik bekçi raporu – 18.12.2026 06:45
+# Otomatik bekçi raporu – 19.12.2026 06:45
 
-Boş disk: 40.6 GB
+Boş disk: 39.1 GB
 
 ### 00-fragman
 - YAPILACAK: uzun: video yok → üretim hattı
@@ -21,7 +21,6 @@ Boş disk: 40.6 GB
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 02-ev-kertenkelesi
-- UYARI: kaynak açılamıyor (HTTP 301): https://www.reptile-database.reptarium.cz/species?genus=Hemidactylus&species=turcicus — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 03-kirpi
@@ -63,7 +62,6 @@ Boş disk: 40.6 GB
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 11-bahce-yilani
-- UYARI: kaynak açılamıyor (HTTP 301): https://www.reptile-database.reptarium.cz/species?genus=Natrix&species=natrix — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 12-ev-orumcegi
