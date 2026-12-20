@@ -33,7 +33,7 @@ Kanal sahibi Türkçe, teknik değil, sonuçları merak ediyor ve emek/bütçe k
 ## Kıyas tablosu (güncel tut; en iyi sonuçlar)
 | Platform | Video | Süre | Sonuç |
 |---|---|---|---|
-| YouTube | Kedi Melo (hikâye: anne + yavrular + kapı) | 41 sa | 8,0 B, %63,1, izlemeye devam %58,3, +141 abone (kanal rekoru) |
+| YouTube | Kedi Melo (hikâye: anne + yavrular + kapı) | 2 gün | 11,8 B, %70,9, +198 abone (kanal rekoru; 3. itişte saatte ~400) |
 | YouTube | Boz ayı Shorts (uzun videodan, 16 Ara) | 26 sa | 2,1 B, +3 abone, kanal Shorts ortalamasının 3,3 katı |
 | YouTube | Melo kurt m1b (gerçek görüntü, kadın ses) | 7 sa | 1,1 B, +5 abone, 4,2 kat |
 | YouTube | **Kedi Melo "Donmak üzere olan yavrularını…" (gerçek görüntü, Melo hikâyesi)** | 19 sa 52 dk | **3,3 B**, ort. %66,1, 292 beğeni, +38 abone (kanal rekoru; 5 sa'te 126 iken gece ikinci itiş) |
