@@ -186,3 +186,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 18.12.2026 23:43 vidIQ find_broll: 6 arama × 1 kredi = 6 kredi (onay 30 kredi; araç fiyatı arama başına 1 kredi, önceki "6 kredi" bilgisi yanlıştı). 2 arama izin sisteminde reddedildi, tekrar denenmedi. Bulunan: maybe A horoz+yavru köpek (m11), SweeMing YOUNG anne kedi+yavrular, Kadir Altıntaş kedi ailesi, maybe A köpek+tavşan.
 - 20.12.2026 00:27 vidIQ find_broll: 4 arama × 1 kredi = 4 kredi (anne kedi taşıma, elle beslenen yavrular, battaniyede emziren anne, battaniyeye sarılı yavru köpek). 30 kredi onayından kullanılan toplam 10, kalan 20.
 | 20.12.2026 00:36 | m14 anne köpek, m15 sarı kedi, m16 yağmur köpek | Kling 2.5 metinden video 6×5 sn (kanal sahibi onayı 2,1 $) + vidIQ find_broll 7 arama (30 kredi onayından; toplam 17, kalan 13) | ≈2,10 $ + 7 kredi |
+- 20.12.2026 14:05 vidIQ channel_videos (Avlu Shorts listesi): 5 kredi — kanal sahibi onayı "Evet harca".
