@@ -33,6 +33,7 @@ Kanal sahibi Türkçe, teknik değil, sonuçları merak ediyor ve emek/bütçe k
 ## Kıyas tablosu (güncel tut; en iyi sonuçlar)
 | Platform | Video | Süre | Sonuç |
 |---|---|---|---|
+| YouTube | Köpek Melo (kimsesiz köpek, uzatılan el + yemek) | 47 sa | 9,3 B, %76,0, +66 abone |
 | YouTube | Kedi Melo (hikâye: anne + yavrular + kapı) | 2 gün | 11,8 B, %70,9, +198 abone (kanal rekoru; 3. itişte saatte ~400) |
 | YouTube | Boz ayı Shorts (uzun videodan, 16 Ara) | 26 sa | 2,1 B, +3 abone, kanal Shorts ortalamasının 3,3 katı |
 | YouTube | Melo kurt m1b (gerçek görüntü, kadın ses) | 7 sa | 1,1 B, +5 abone, 4,2 kat |
