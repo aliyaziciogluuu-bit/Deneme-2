@@ -322,3 +322,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 22.12.2026 01:07 — DOĞRULANDI: Studio'da köpek–tavşan 'gizli, 23 Ara 2026 21:00'de herkese açık' planlı görünüyor. vidIQ ile yükleme çalışıyor.
 - 22.12.2026 01:07 — vidIQ taslakları hazır (onay bekliyor): iki köpek m10 → 24 Ara 18:00 (postId 8e5b1277…), kaniş m9 → 24 Ara 21:00 (postId 18a3e298…); ikisi de yapay içerik HAYIR, kategori Hayvanlar.
 - 22.12.2026 01:09 — UYGULANDI (vidIQ, kanal sahibinin onayıyla): iki köpek (m10) → XYxs6Qd6RT4, 24 Ara 18:00; kaniş (m9) → aEIqvSW24Cg, 24 Ara 21:00. Bekleyen hazır Melo yok; 25 Ara 21:00 için yeni Melo gerekli.
+- 22.12.2026 01:13 — Sabit yorum hatırlatmaları kuruldu (yayından 2 dk sonra telefon bildirimi): 22 Ara 18:02 ördek, 21:02 kediler; 23 Ara 21:02 köpek–tavşan; 24 Ara 18:02 iki köpek, 21:02 kaniş.
