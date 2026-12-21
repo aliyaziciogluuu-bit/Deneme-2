@@ -314,3 +314,5 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 22.12.2026 00:42 — ÖNERİ/KARAR: "Evdeki Örümceği Elle Tutmadan…" Shorts'u 22 Ara → 5 Ocak 12:00 (kanal sahibi kaydıracak). 22 Ara: 18:00 anne ördek (m18) + 21:00 kutudaki kediler (m19) + çıyan uzun. Kayıtlarda 5 Ocak'ta başka video yok.
 - 22.12.2026 00:43 — UYGULANDI: örümcek Shorts 5 Ocak 12:00'ye kaydırıldı (kanal sahibi).
 - 22.12.2026 00:46 — UYGULANDI: anne ördek (m18) yüklendi, 22 Ara 18:00 planlandı.
+- 22.12.2026 00:48 — UYGULANDI: kutudaki kediler (m19) yüklendi, 22 Ara 21:00 planlandı.
+- 22.12.2026 00:48 — Güncel öneri (yüklenmedi): 23 Ara 21:00 köpek–tavşan (m12) · 24 Ara 18:00 iki köpek (m10) + 21:00 kaniş (m9). 25 Ara için yeni Melo gerekecek (o gün 2 eski Shorts planlı → 1 Melo yeri).
