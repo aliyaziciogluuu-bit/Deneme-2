@@ -296,3 +296,13 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 21.12.2026 20:50 — KARAR (kanal sahibi): Yaşlı köpek (m17-yasli-kopek-melo2) bu akşam 21 Aralık 21:00'de, Planla ile. Bugün 4. yayın oluyor (günde en fazla 2–3 temkin kuralı bu kez kanal sahibinin kararıyla aşıldı). Yükleme 21:00'i geçerse 21:30'a planlanacak. Köpek–tavşan (m12) 22 Ara 20:00'de kalıyor.
 - 21.12.2026 21:00 — UYGULANDI: Kanal sahibi yaşlı köpeği (m17) yükledi, 21 Aralık 21:00'e planladı. Sabit yorum yayından sonra yazılacak.
 - 21.12.2026 21:21 — Yaşlı köpek (m17) sabit yorumu yazıldı.
+
+- 21.12.2026 23:08 — KARAR (kanal sahibi "Evet bu planla devam edelim"): BÜYÜME PLANI (hedef tek videoda 50–100 B)
+  1. Her gün 1 yeni Melo hikâyesi, 20:00–21:00 yuvası (günde en fazla 2–3 kuralı sürüyor).
+  2. Konu önceliği: anne + yavrular, barınaktan sahiplenme, kurtarma.
+  3. Her videoda yeni hikâye, yeni müzik (-23 dB), az bilinen görüntü; 4+ kelimelik ortak ifade yok.
+  4. Hedef süre 25–30 sn.
+  5. 24 saatte tutmayan videonun başlığı değiştirilir (21.12 m14 denemesi: günde 5 → saatte 103).
+  6. Tutan videonun devamı/serisi (yaşlı köpek tutarsa "barınak hikâyeleri").
+  7. Sabit yoruma paylaşım/etiket çağrısı (videoya ve pati kapanışına dokunmadan). m12, m10, m9 sabit yorumları güncellendi.
+  Bütçe: Ocak 60 $; Melo video başı ≈0,5–1 $. Her harcama yine onayla.
