@@ -290,3 +290,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 21.12.2026 13:26 KARAR (kanal sahibi "dikey göz bebekli yerine 2'de paylaşsak"): m11 horoz 21 Ara 14:00; dikey göz bebekli yılan 14:00'ten çıkar → öneri 4 Oca 16:00 (Planla). Sivilce 16:00 yerinde kalır. Bugün: 12:00 örümcek ısırığı, 14:00 horoz, 16:00 sivilce.
 - 21.12.2026 13:31 UYGULANDI (kanal sahibi): m11 horoz yüklendi, 21 Ara 14:00 planlandı. Test: Shorts akışı izlenmesi (16:00 Erişim okuması).
 - 21.12.2026 13:31 UYGULANDI (kanal sahibi): dikey göz bebekli yılan → 4 Oca 16:00. Bugün: 12:00 örümcek ısırığı · 14:00 horoz · 16:00 sivilce.
+- 21.12.2026 14:41 KARAR (teşhis kesin): horoz 41 dk'da 324. Öneri: köpek–tavşan 22 Ara 20:00, iki köpek 23 Ara 20:00, kaniş 26 Ara 20:00 (Planla). Günlük sayı: 22 Ara 3, 23 Ara 3, 26 Ara 2.
