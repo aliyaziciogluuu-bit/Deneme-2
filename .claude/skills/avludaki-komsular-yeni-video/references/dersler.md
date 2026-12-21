@@ -583,3 +583,7 @@ Kaynak: kanal/veri/melo_biso_15shorts_2026-12-18.md (15 video sahne sahne + 52 k
 - Varsayılan Melo = kazanan kedi (m2b) yöntemi: temsilî hikâye, farklı kaynaklardan gerçek çekimler + gerçeği bulunamayan 1–2 ana an için Kling (yapay içerik kutusu EVET, açıklamada "temsilî hikâye"); 8 cümle ≈30–33 sn; üçüncü şahıs; zorluk → yalvarış/ihtiyaç → insan iyiliği → 1–2 komik an → sıcak mutlu son; ilk karede büyük hayvan yüzü, tam ekran (dolgu bantlı yatay ilk kare YOK); piyano-keman; başlıkta 🥺; büküm ("tam tersi oldu") ve izleyiciyi suçlama yok.
 - İstisna: çok komik gerçek bir görüntü bulunursa saf komik Melo da yapılabilir.
 - 20.12.2026 00:58 yukleme_yaz.py "yapay içerik kutusu"nu her videoda "Hayır" yazıyordu; yapay zekâ sahneli Melo'larda yanlış. Artık beyanda "yapay zekâ görüntüsü yok" yoksa "EVET" yazar. Plan dosyasındaki açıklamaya kanal tanıtımı eklenmez (yukleme_yaz ekliyor).
+
+## Melo özgünlük kararı (21.12.2026 10:50, kanal sahibi)
+- İzlenen Melo hikâye formatı değiştirilmez (yapı, anlatım, kapanış aynı).
+- Değişebilecek iki şey: her videoda farklı müzik; daha az bilinen (çok kullanılmamış) görüntüler. Aynı stok klip birden çok videoda kullanılmaz.
