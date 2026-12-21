@@ -66,3 +66,4 @@ Kanal sahibi: "Tiktok hesabı olabilir", "Instagramda olabilir". Aynı Shorts vi
 - 22.12.2026 01:22 — vidIQ yardımcı betiği: scratchpad/vidiq_aktar.sh <dosya> <boyut> <imzalı_url> <uploadId>.
 - 22.12.2026 01:23 — UYGULANDI (vidIQ, kanal sahibinin onayıyla): 5 Instagram Reels planlandı (vidIQ'da bekliyor, saatinde gider): ördek 22 Ara 18:00 + yapay zekâ etiketi, kediler 22 Ara 21:00 + yapay zekâ etiketi, köpek–tavşan 23 Ara 21:00, iki köpek 24 Ara 18:00, kaniş 24 Ara 21:00. Hatırlatma saatlerinde IG gönderisinin çıkıp çıkmadığı da kontrol edilecek.
 - 22.12.2026 01:25 — Yaşlı köpek Instagram taslağı hazır (0ae60da0, 23 Ara 18:00, yapay zekâ etiketi açık), onay bekliyor.
+- 22.12.2026 01:25 — UYGULANDI (onaylı): yaşlı köpek Instagram Reels 23 Ara 18:00'e planlandı (vidIQ'da bekliyor, yapay zekâ etiketi açık). Instagram'da toplam 6 planlı Reels.
