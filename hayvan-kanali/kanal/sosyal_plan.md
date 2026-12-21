@@ -61,3 +61,4 @@ Kanal sahibi: "Tiktok hesabı olabilir", "Instagramda olabilir". Aynı Shorts vi
 - 3 Aralık ~13:40: kanal sahibi şimdi paylaşmak istedi → z3 kene (33 sn, kapak yazılı) TikTok + Instagram paketi gönderildi (önerilen saat 19–21; erken paylaşılırsa ilk saat düşük başlayabilir). Karbonmonoksit 4 Ara akşam, fare 5 Ara.
 - 3 Aralık ~13:47: z3 kene TikTok ve Instagram'da paylaşıldı (kanal sahibi: 'Yükledim'). ~1 saat sonra ekran görüntüsü istenecek.
 - 16.12.2026 21:19 YouTube semender Shorts 'Semenderin Derisi Neden Hep Islak?': ilk yorum ("İlllkkkkk yorum😊"); kanal sahibi cevapladı: "İlk yorum senden, teşekkürler! 😊 Sen hiç yağmurdan sonra semender gördün mü?" (kalp + beğeni önerildi).
+- 22.12.2026 01:21 — Instagram (avludakikomsular) vidIQ'ya bağlandı, yayın yetkili (canPublish true, içgörü izni var). Melo'ları Reels olarak planlama önerildi; onay bekleniyor.
