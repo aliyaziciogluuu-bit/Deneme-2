@@ -177,3 +177,9 @@ Not (Windsor sorusu): "Duvardaki Kertenkele Yemeğe Düşerse Zehirler mi?" uzun
 | **Bir Boz Ayıyla Karşılaşırsan Kaçmalı mısın?** | 2+2+2+2+2 = **10** | **SEÇİLDİ → 17-boz-ayi** (ilk tepki "kaç"ın neden önerilmediği; kaynakla) |
 | Kedi Yılanla Karşılaşırsa Ne Olur? | 10 | elendi: gerçek stok çekimde temas/kavga riski (kanal kuralı) |
 | Hapşırırken Gözünü Açık Tutarsan Ne Olur? | 10 | elendi: zaten Shorts (z16, 24 Ara), hayvan konusu değil |
+
+## 21.12.2026 09:51 – strateji oturumu rakip taraması (bilgi; onay bekler)
+- Dönüşüm/köken kalıbı (Zack: fok bağırsağı → su geçirmez parka +7,5 Mn): "İnsanlar Kaz Tüyünü Neden Yorgana Koydu?", "Salyangoz Sümüğü Nasıl Kreme Dönüştü?" (bilgi kontrolü şart)
+- Başlık = şaşırtıcı gerçek: "Ördek Yavrusu İlk Gördüğünü Annesi Sanar" (Natural Habitat +1 Mn)
+- Bizde "Boz Ayı Hakkında Bildiğin Her Şey Yanlış!" 1.774 izlenme, %68,5 → "bildiğin yanlış" kalıbı başka hayvanlarla
+- Aynı hayvanı art arda işleme (rakipte 4 semender videosu yoruyor)
