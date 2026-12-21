@@ -158,3 +158,8 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 - "… içinde ne var?" kalıbı çalışmaya devam ediyor (aday: genleşme tankının içi).
 - İlk Shorts 800–2.000 izlenme, abone dönüşümü düşük → kapanış sorusunu seriye bağlama ("sıradaki cihaz hangisi?") denenebilir; tek değişken kuralıyla.
 - em5 sabit yorum yazıldı ve sabitlendi (17 Ara, kanal sahibi).
+
+## Strateji notu (21 Ara, rakip taraması — yalnız bilgi)
+- Türkçe "… içinde ne var?" kalıbı rakipte 1 Mn'a ulaştı. Başlık adayları: "Kombinin İçinde Ne Var?", "Buzdolabının Arkasında Ne Var?", "Genleşme Tankının İçinde Ne Var?".
+- Ölçek şaşkınlığı ("bu kadar küçük yerde nasıl?") işe yarıyor; aday: telefon şarj aleti (elektrik: tamir tarifi yok, güvenlik denetimi şart).
+- Bizim veri: em4 kombi basıncı %62,8 izlenme oranı, 2.216 izlenme — kanalın en iyisi. İlk karesi (kesit + "bunu emer" vurgusu) örnek alınır.
