@@ -292,3 +292,5 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 21.12.2026 13:31 UYGULANDI (kanal sahibi): dikey göz bebekli yılan → 4 Oca 16:00. Bugün: 12:00 örümcek ısırığı · 14:00 horoz · 16:00 sivilce.
 - 21.12.2026 14:41 KARAR (teşhis kesin): horoz 41 dk'da 324. Öneri: köpek–tavşan 22 Ara 20:00, iki köpek 23 Ara 20:00, kaniş 26 Ara 20:00 (Planla). Günlük sayı: 22 Ara 3, 23 Ara 3, 26 Ara 2.
 - 21.12.2026 19:21 m17 yaşlı köpek Melo hazır (31,4 sn, son kontrol GEÇTİ, eski Melo'larla 4+ kelimelik ortak ifade yok, yeni müzik 'Sad Violin Piano Music' CC0, AI kutusu EVET). Öneri: 22 Ara 20:00; köpek–tavşan → 24 Ara 20:00 (leylek 24 Ara 18:00 gerçekten planlıysa 25 Ara 20:00 değil, 26 Ara'ya kaniş ile... kanal sahibine sorulacak).
+
+- 21.12.2026 20:50 — KARAR (kanal sahibi): Yaşlı köpek (m17-yasli-kopek-melo2) bu akşam 21 Aralık 21:00'de, Planla ile. Bugün 4. yayın oluyor (günde en fazla 2–3 temkin kuralı bu kez kanal sahibinin kararıyla aşıldı). Yükleme 21:00'i geçerse 21:30'a planlanacak. Köpek–tavşan (m12) 22 Ara 20:00'de kalıyor.
