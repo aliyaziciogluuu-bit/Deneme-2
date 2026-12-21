@@ -1,9 +1,9 @@
 000 fark=0 | Bu minik köpeğin kendinden kat kat büyük bir kankası var. || Bu minik köpeğin kendinden kat kat büyük bir kankası var.
-001 fark=0 | Minik olanın korkup kaçacağını sanırsın ama tam tersi oldu. || Minik olanın korkup kaçacağını sanırsın ama tam tersi oldu.
+001 fark=0 | Minik olan da boyunun küçüklüğünü hiç umursamıyor. || Minik olan da boyunun küçüklüğünü hiç umursamıyor.
 002 fark=0 | Yere her serildiğinde kalkıp yine kocaman arkadaşının üstüne atlıyor. || Yere her serildiğinde kalkıp yine kocaman arkadaşının üstüne atlıyor.
 003 fark=0 | Hadi, bir kere daha! || Hadi bir kere daha!
-004 fark=0 | Büyük köpek etrafına bakıyor, sanki biri beni kurtarsın der gibi. || Büyük köpek etrafına bakıyor. Sanki biri beni kurtarsın der gibi.
-005 fark=2 | Arkadaşı yokken bile durmuyor, battaniyesiyle güreşmeye devam ediyor. || Arkadaşı yokken bile durmuyor, hatta Nisi ile güreşmeye devam ediyor. || large-v3: Arkadaşı yokken bile durmuyor, battaniyesiyle güreşmeye devam ediyor.
+004 fark=0 | Büyük köpek çaresizce etrafına bakınıyor, yardım bekliyor. || Büyük köpek çaresizce etrafına bakınıyor. Yardım bekliyor.
+005 fark=3 | Arkadaşı yokken bile durmuyor, battaniyesiyle güreşmeye devam ediyor. || Arkadaş yokken bile durmuyor, hatta Nisi ile güreşmeye devam ediyor. || large-v3: Arkadaşı yokken bile durmuyor, battaniyesiyle güreşmeye devam ediyor.
 006 fark=0 | Sahilde de kumlara yuvarlanıp deli gibi koşuyor. || Sahilde de kumlara yuvarlanıp deli gibi koşuyor.
 007 fark=0 | Bu kadar oyundan sonra da puantiyeli yatağında mışıl mışıl uyuyor. || Bu kadar oyundan sonra da puantiyeli yatağında mışıl mışıl uyuyor.
-008 fark=0 | Ama hâlâ biraz üzgün, çünkü sen hâlâ videoyu beğenmedin. || Ama hala biraz üzgün. Çünkü sen hala videoyu beğenmedin.
+008 fark=0 | Dev kanka bu maçı kaybetti, bir beğeniyle teselli edelim mi? || Dev kanka bu maçı kaybetti. Bir beğeniyle teselli edelim mi?
