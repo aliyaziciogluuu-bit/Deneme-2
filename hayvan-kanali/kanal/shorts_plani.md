@@ -316,3 +316,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 22.12.2026 00:46 — UYGULANDI: anne ördek (m18) yüklendi, 22 Ara 18:00 planlandı.
 - 22.12.2026 00:48 — UYGULANDI: kutudaki kediler (m19) yüklendi, 22 Ara 21:00 planlandı.
 - 22.12.2026 00:48 — Güncel öneri (yüklenmedi): 23 Ara 21:00 köpek–tavşan (m12) · 24 Ara 18:00 iki köpek (m10) + 21:00 kaniş (m9). 25 Ara için yeni Melo gerekecek (o gün 2 eski Shorts planlı → 1 Melo yeri).
+- 22.12.2026 01:02 — ÖNERİ: vidIQ paylaşım özelliği (social_post_draft_create + publish) Avlu YouTube hesabında yayın yetkili (canPublish true). Video + başlık + açıklama + etiket + kategori + yapay içerik kutusu + planlı saat doğrudan yüklenebilir, YouTube için ücretsiz. Kanal sahibinin onayı bekleniyor; ilk deneme önerisi köpek–tavşan (23 Ara 21:00). Her yükleme taslağı kanal sahibine gösterilip onayla yayınlanacak. Sabit yorum yine elle.
