@@ -306,3 +306,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
   6. Tutan videonun devamı/serisi (yaşlı köpek tutarsa "barınak hikâyeleri").
   7. Sabit yoruma paylaşım/etiket çağrısı (videoya ve pati kapanışına dokunmadan). m12, m10, m9 sabit yorumları güncellendi.
   Bütçe: Ocak 60 $; Melo video başı ≈0,5–1 $. Her harcama yine onayla.
+- 21.12.2026 23:11 — KARAR (kanal sahibi): Bu hafta GÜNDE 2 MELO (akşam yuvaları 18:00 ve 21:00; zaten 20:00'ye planlı m12/m10/m9 yerinde kalır). Bir hafta sonra (≈28 Ara) veriye bakılıp günde 3'e çıkılıp çıkılmayacağına karar verilecek: ölçüt = videolar birbirini yemiyor + her biri özgün. Uzun videolar planlı olanlarla sürer. Bütçe ≈40 $/ay (Ocak 60 $ içinde); her yeni video harcaması yine onayla.
