@@ -1,0 +1,132 @@
+{
+ "dikey": true,
+ "baslik": "Bahçenin Patronu Kim Olacak? 😂🐐 #shorts",
+ "aciklama": "İki yavru keçinin bitmeyen kavgası 😂\nGörüntüler gerçektir; yapay zekâ görüntüsü yoktur. Yavru keçiler oynarken birbirine tos vurur, zıplar ve itişir; bu oyun normaldir. Anlatım, görüntüdeki anı eğlenceli bir dille yorumlar.\n\nGörüntü (Pexels lisansı): Mehmet Altıntaş\nMüzik: \"Ukulele Fun\" – draganov89 (Freesound), CC BY 4.0\n\n#shorts #keçi #oğlak #köy #çiftlik #komikhayvanlar #avludakikomşular",
+ "etiketler": [
+  "keçi",
+  "oğlak",
+  "yavru keçi",
+  "tos vuran keçi",
+  "komik hayvanlar",
+  "köy hayatı",
+  "shorts"
+ ],
+ "beyan": "Görüntüler gerçek (Pexels; Mehmet Altıntaş); yapay zekâ görüntüsü yok; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "komik_ukulele",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Cheerful playful Turkish female storyteller, warm smiling voice, light humor and amused tone like telling a funny animal moment to a friend, small laughs in the voice at the funny parts, lively quick pace, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Sence bahçenin patronu hangisi oldu? 😂🐐",
+ "sahneler": [
+  {
+   "ad": "Bahçenin Patronu Kim Olacak? 😂🐐 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Bu iki yavru keçi, bahçenin patronu olmak için kavgaya tutuştu."
+    },
+    {
+     "yazi": "Önce kafa kafaya verip var güçleriyle ittiler."
+    },
+    {
+     "yazi": "Biri kaybedeceğini anlayınca iki ayağının üstüne kalkıp hile yaptı."
+    },
+    {
+     "yazi": "Öbürü de boş durmadı, kafasıyla hemen karşılık verdi."
+    },
+    {
+     "yazi": "Sonra ikisi birden durup birbirine baktı, sanki mola mı versek der gibi.",
+     "sfx": [
+      {
+       "ad": "pop.wav",
+       "t": 1.0,
+       "db": -12
+      }
+     ]
+    },
+    {
+     "yazi": "Ama mola sadece iki saniye sürdü.",
+     "sfx": [
+      {
+       "ad": "pop.wav",
+       "t": 0.3,
+       "db": -12
+      }
+     ]
+    },
+    {
+     "yazi": "Ve beğen butonunu gülen emojiye çevirdiler.",
+     "sfx": [
+      {
+       "ad": "pop.wav",
+       "t": 0.1,
+       "db": -12
+      },
+      {
+       "ad": "pop.wav",
+       "t": 1.1,
+       "db": -10
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "ok": {
+   "uc": [
+    0.42,
+    0.5
+   ],
+   "kuyruk": [
+    0.8,
+    0.28
+   ],
+   "sure": 2.2
+  },
+  "ikonlar": [
+   {
+    "cumle": 4,
+    "tur": "yukleniyor",
+    "xy": [
+     [
+      0.24,
+      0.4
+     ],
+     [
+      0.64,
+      0.4
+     ]
+    ],
+    "ofs": 1.0,
+    "sure": 3.0,
+    "boy": 180
+   },
+   {
+    "cumle": 5,
+    "tur": "emoji",
+    "e": "😂",
+    "xy": [
+     0.8,
+     0.26
+    ],
+    "ofs": 0.3,
+    "sure": 1.8,
+    "boy": 210
+   }
+  ],
+  "son": {
+   "cumle": 6,
+   "tur": "begeni_gulen"
+  },
+  "surum": 2,
+  "yazi_boy": 84
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.1,
+ "bitis_sn": 1.4,
+ "muzik_db": -5,
+ "muzik_oran": 2
+}

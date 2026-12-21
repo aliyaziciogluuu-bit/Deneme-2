@@ -168,3 +168,22 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 
 - 17.12.2026 09:22 – 20-kurt yeni görüntü araması: vidIQ find_broll 18 çağrı = **18 kredi** (onay 80 kredi). Pexels'te yeni gri kurt klibi çıkmadı (hepsi zaten elde; yeniler beyaz kurt/husky). Arama durduruldu. Kalan bakiye ~1.550.
 - 17.12.2026 11:42 20-kurt: seslendirme 3 cümle ≈0,03 $ (3 $ onayı içinde)
+| 17.12.2026 16:40 | m2-anne-kedi | vidIQ find_broll 8 arama (kedi görüntüleri) + Kling 2.5 metinden video 2×5 sn (taşıma, kapı) | 8 kredi + ≈0,70 $ |
+| 17.12.2026 16:57 | m2-anne-kedi | seslendirme 11 cümle + 3 yeniden okuma (Sulafat) | ≈0,14 $ |
+| 17.12.2026 17:03 | m3-sokak-kopegi | vidIQ find_broll 6 arama (sokak köpeği görüntüleri; kanal sahibi onayı en fazla 12) | 6 kredi |
+| 17.12.2026 17:11 | m3-sokak-kopegi | seslendirme 9 cümle (Sulafat) | ≈0,09 $ |
+| 17.12.2026 17:28 | m4-genc-kurt | seslendirme 9 cümle (Sulafat) | ≈0,09 $ |
+| 17.12.2026 17:35 | m5-kuzu | vidIQ find_broll 5 arama (kuzu görüntüleri) | 5 kredi |
+| 17.12.2026 17:50 | m5-kuzu | seslendirme 9 cümle (Sulafat) | ≈0,09 $ |
+- m6 balina (17.12.2026 20:38): 3 kredi (Pexels arama) + ≈0,09 $ ses; NOAA görüntüsü ücretsiz (kamu malı).
+- Komik Melo araması (17.12.2026 21:16): 4 kredi (Pexels 4 arama).
+
+- 17.12.2026 21:44 — m7-kanis-dans (komik Shorts): ses ≈0,10 $ + yeniden 2 cümle ≈0,02 $. Görüntü Pexels (ücretsiz), müzik CC BY (ücretsiz).
+- 17.12.2026 21:44 — m8-oglak (komik Shorts): ses ≈0,10 $ + yeniden 2 cümle ≈0,02 $. Görüntü Pexels (ücretsiz).
+- 18.12.2026 01:27 — vidIQ @melobiso kanal sayıları = 5 kredi (kanal sahibi onayıyla)
+- 18.12.2026 01:37 — vidIQ Melo biso 15 Shorts inceleme = 160 kredi (liste 2×5 + izleme 15×10), kanal sahibi onayıyla
+- 18.12.2026 02:45 — Melo 2.0 çevirisi (kanal sahibi onayı "hepsini yeni kalıba çevir"): kedi 8 + köpek 6+1 + kurt 5 + kuzu 6+2 + balina 6 cümle seslendirme ≈0,30 $; m8b oğlak sesi ≈0,05 $. Görüntü/müzik ücretsiz (mevcut Pexels, NOAA kamu malı, CC BY müzik).
+- 18.12.2026 23:43 vidIQ find_broll: 6 arama × 1 kredi = 6 kredi (onay 30 kredi; araç fiyatı arama başına 1 kredi, önceki "6 kredi" bilgisi yanlıştı). 2 arama izin sisteminde reddedildi, tekrar denenmedi. Bulunan: maybe A horoz+yavru köpek (m11), SweeMing YOUNG anne kedi+yavrular, Kadir Altıntaş kedi ailesi, maybe A köpek+tavşan.
+- 20.12.2026 00:27 vidIQ find_broll: 4 arama × 1 kredi = 4 kredi (anne kedi taşıma, elle beslenen yavrular, battaniyede emziren anne, battaniyeye sarılı yavru köpek). 30 kredi onayından kullanılan toplam 10, kalan 20.
+| 20.12.2026 00:36 | m14 anne köpek, m15 sarı kedi, m16 yağmur köpek | Kling 2.5 metinden video 6×5 sn (kanal sahibi onayı 2,1 $) + vidIQ find_broll 7 arama (30 kredi onayından; toplam 17, kalan 13) | ≈2,10 $ + 7 kredi |
+- 20.12.2026 14:05 vidIQ channel_videos (Avlu Shorts listesi): 5 kredi — kanal sahibi onayı "Evet harca".

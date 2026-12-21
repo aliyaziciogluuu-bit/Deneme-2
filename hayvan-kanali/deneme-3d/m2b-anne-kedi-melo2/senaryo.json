@@ -1,0 +1,108 @@
+{
+ "dikey": true,
+ "baslik": "Anne Kedi Yavrularını Bir Evin Kapısına Bıraktı 🥺🐱 #shorts",
+ "aciklama": "Anne kedi yavrularını neden bir yabancının kapısına taşıdı?\nBu video temsilî bir hikâyedir; görüntülerin çoğu gerçek kedilere aittir, kapı önündeki iki sahne yapay zekâ ile canlandırılmıştır. Anne kediler yavrularını güvende hissettikleri yere taşıyabilir.\n\nGörüntüler (Pexels lisansı): Divyesh Chudasama, Gizem Gökce, ROMAN ODINTSOV, Abdullah Öğük\nMüzik: \"Emotional Piano and Violin\" – ViraMiller (Freesound), CC BY 4.0\n\n#shorts #kedi #yavrukedi #hayvanlar #avludakikomşular",
+ "etiketler": [
+  "kedi",
+  "anne kedi",
+  "yavru kedi",
+  "sokak kedisi",
+  "hayvan hikayesi",
+  "duygusal hayvan",
+  "shorts"
+ ],
+ "beyan": "Görüntülerin çoğu gerçek kedilerin Pexels videolarıdır; anne kedinin yavruyu kapıya taşıdığı ve kapının açıldığı iki çekim yapay zekâ ile üretilmiştir; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "melo_piyano_keman",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Sen olsan kapıyı açar mıydın? 🐱❤️",
+ "sahneler": [
+  {
+   "ad": "Anne Kedi Yavrularını Kapıya Bıraktı… Sonra Bakın Ne Oldu 🥺🐱 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Soğuk bir gece, anne kedi yavrularını tek tek bir evin kapısına taşıdı."
+    },
+    {
+     "yazi": "Yuvaları buz gibiydi, yavruların gözleri bile açılmamıştı."
+    },
+    {
+     "yazi": "Sonra kapının önüne oturup bekledi, sanki lütfen bizi içeri alın der gibi."
+    },
+    {
+     "yazi": "Ve kapı açıldı, evin sahibi onları içeri aldı."
+    },
+    {
+     "yazi": "Önüne bir kap mama koydu; anne kedi günler sonra ilk kez doydu."
+    },
+    {
+     "yazi": "Yavrular da hemen evi keşfe çıktı."
+    },
+    {
+     "yazi": "Şimdi hepsi sıcak bir battaniyenin üstünde deliksiz uyuyor."
+    },
+    {
+     "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   255,
+   120,
+   190
+  ],
+  "ok": {
+   "uc": [
+    0.42,
+    0.6
+   ],
+   "kuyruk": [
+    0.82,
+    0.3
+   ],
+   "sure": 2.2
+  },
+  "ikonlar": [
+   {
+    "cumle": 2,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.78,
+     0.27
+    ],
+    "ofs": 1.2,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 6,
+    "tur": "zzz",
+    "xy": [
+     0.28,
+     0.34
+    ],
+    "ofs": 0.6,
+    "sure": 3.5,
+    "boy": 270
+   }
+  ],
+  "son": {
+   "cumle": 7,
+   "tur": "pati"
+  }
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.1,
+ "bitis_sn": 1.4,
+ "muzik_db": -5,
+ "muzik_oran": 2
+}

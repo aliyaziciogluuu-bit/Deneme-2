@@ -1,0 +1,89 @@
+{
+ "dikey": true,
+ "baslik": "Genç Kurt Büyüğünün Ağzını Yaladı… Sebebi Çok Duygusal 🥺🐺 #shorts",
+ "aciklama": "Genç kurt neden sürünün büyüğünün ağzını yalıyor?\nGörüntüler gerçektir; yapay zekâ görüntüsü yoktur. Kurtlar bir yaban hayatı parkında çekilmiştir. Kurt yavruları ve genç kurtlar büyüklerinin ağzını yalayarak onları selamlar ve yiyecek ister.\n\nGörüntüler (Pexels lisansı): Daniel Hourtoulle, Patrick, Ahmet Yüksek\nMüzik: \"Emotional Piano and Violin\" – ViraMiller (Freesound), CC BY 4.0\n\n#shorts #kurt #kutupkurdu #hayvanlar #avludakikomşular",
+ "etiketler": [
+  "kurt",
+  "kutup kurdu",
+  "genç kurt",
+  "kurt sürüsü",
+  "hayvan hikayesi",
+  "duygusal hayvan",
+  "shorts"
+ ],
+ "beyan": "Görüntüler gerçek (Pexels; Daniel Hourtoulle, Patrick, Ahmet Yüksek); yapay zekâ görüntüsü yok; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "melo_piyano_keman",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Sence büyük kurt neden hiç kıpırdamadı? 🐺❤️",
+ "sahneler": [
+  {
+   "ad": "Genç Kurt Büyüğünün Ağzını Yaladı… Sebebi Çok Duygusal 🥺🐺 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Bu genç kurt, sürünün büyüğünü görünce ağzını yalamaya başladı."
+    },
+    {
+     "yazi": "Büyük kurt hiç kıpırdamadı, başını başka yöne çevirdi."
+    },
+    {
+     "yazi": "Ama genç kurt vazgeçmedi; tekrar tekrar yaladı."
+    },
+    {
+     "yazi": "Ama asıl sürpriz bu davranışın anlamında."
+    },
+    {
+     "yazi": "Ama önce, hayvanları sevmeyenler geçebilir.",
+     "sfx": [
+      {
+       "ad": "freesound/ding_cta.mp3",
+       "t": 0.05,
+       "db": -6,
+       "sure": 1.2
+      }
+     ]
+    },
+    {
+     "yazi": "Hayvan dostları beğenip yorumlara bir kalp bıraksın.",
+     "sfx": [
+      {
+       "ad": "pop.wav",
+       "t": 0.05,
+       "db": -12
+      }
+     ]
+    },
+    {
+     "yazi": "Kurt yavruları ve genç kurtlar büyüklerini böyle selamlar ve onlardan yiyecek ister."
+    },
+    {
+     "yazi": "Büyük kurdun kıpırdamadan durması belki de ona gösterdiği sabırdı."
+    },
+    {
+     "yazi": "Bu hikâye kalbinize dokunduysa bir beğeni bırakın."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "ok": {
+   "uc": [
+    0.5,
+    0.36
+   ],
+   "kuyruk": [
+    0.86,
+    0.18
+   ],
+   "sure": 2.5
+  },
+  "cta": [
+   4,
+   5
+  ]
+ }
+}

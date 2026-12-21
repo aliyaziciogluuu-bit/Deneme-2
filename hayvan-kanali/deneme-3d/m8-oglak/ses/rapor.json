@@ -1,0 +1,69 @@
+{
+ "000": {
+  "yazi": "Bu iki yavru keçi, bahçeye çıkar çıkmaz birbirine kafa tutmaya başladı.",
+  "duyulan": "Bu iki yavru keçi bahçeye çıkar çıkmaz birbirine kafa tutmaya başladı.",
+  "hata": 0,
+  "sure": 5.58,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "001": {
+  "yazi": "Biri itti, öbürü geri itti, sonra biri havaya zıpladı.",
+  "duyulan": "Biri itti, öbürü geri itti. Sonra biri havaya zıpladı.",
+  "hata": 0,
+  "sure": 3.56,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Ama asıl komik olan, kavganın nasıl bittiğiydi.",
+  "duyulan": "Ama asıl komik olan kavganın nasıl bittiydi?",
+  "hata": 1,
+  "sure": 2.9,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Ama önce, hayvanları sevmeyenler geçebilir.",
+  "duyulan": "Ama önce, hayvanları sevmeyenler geçebilir.",
+  "hata": 0,
+  "sure": 3.86,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Hayvan dostları beğenip yorumlara bir kalp bıraksın.",
+  "duyulan": "Hayvan dostları beğenip yorumlara bir kalp bıraksın.",
+  "hata": 0,
+  "sure": 2.76,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Yavru keçiler oynarken böyle tos vurur; bu oyun, büyüyünce lazım olacak hareketlerin provası gibidir.",
+  "duyulan": "Yavru keçileri oynarken böyle tos vurur. Bu oyun, büyüyünce lazım olacak hareketlerin provası gibidir.",
+  "hata": 1,
+  "sure": 5.66,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Sonunda kimse kazanmadı, kimse de küsmedi.",
+  "duyulan": "Sonunda kimse kazanmadı. Kimse de küsmedi.",
+  "hata": 0,
+  "sure": 3.56,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "007": {
+  "yazi": "Birkaç saniye sonra ikisi yine yan yana duruyordu.",
+  "duyulan": "Birkaç saniye sonra ikisi yine yan yana duruyordu.",
+  "hata": 0,
+  "sure": 3.52,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "008": {
+  "yazi": "Bu video yüzünüzü güldürdüyse bir beğeni bırakın.",
+  "duyulan": "Bu video yüzünüzü güldürdüyse bir beğeni bırakın.",
+  "hata": 0,
+  "sure": 4.13,
+  "uygun": true,
+  "tek_basina": true
+ }
+}

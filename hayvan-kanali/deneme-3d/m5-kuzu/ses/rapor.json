@@ -1,0 +1,65 @@
+{
+ "000": {
+  "yazi": "Bu kuzu, tarlanın öbür ucundan birini görünce var gücüyle koşmaya başladı.",
+  "duyulan": "Bu kuzu tarlanın öbür ucundan birini görünce var gücüyle koşmaya başladı.",
+  "hata": 0,
+  "sure": 4.58,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Annesini arkada bıraktı ve dümdüz kameraya doğru geldi.",
+  "duyulan": "Annesini arkada bıraktı ve dümdüz kameraya doğru geldi.",
+  "hata": 0,
+  "sure": 3.42,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Ama asıl sürpriz neden koştuğuydu.",
+  "duyulan": "Ama asıl sürpriz neden koştuğuydu?",
+  "hata": 0,
+  "sure": 2.28,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Ama önce, hayvanları sevmeyenler geçebilir.",
+  "duyulan": "Ama önce hayvanları sevmeyenler geçebilir.",
+  "hata": 0,
+  "sure": 2.78,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Hayvan dostları beğenip yorumlara bir kalp bıraksın.",
+  "duyulan": "Hayvan dostları beğenip yorumlara bir kalp bıraksın.",
+  "hata": 0,
+  "sure": 2.72,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Bazı kuzular annesinden yeterince süt alamaz ve biberonla büyütülür.",
+  "duyulan": "Bazı kuzular annesinden yeterince süt alamaz ve biberonla büyütülür.",
+  "hata": 0,
+  "sure": 4.08,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Biberonla büyüyen kuzular, onları besleyen insanı tanır ve ona koşar.",
+  "duyulan": "biberonla büyüyen kuzular onları besleyen insanı tanır ve ona koşar.",
+  "hata": 0,
+  "sure": 4.16,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Belki bu kuzu da süt vaktinin geldiğini anlamıştı.",
+  "duyulan": "Belki bu kuzu da süt vaktinin geldiğini anlamıştı.",
+  "hata": 0,
+  "sure": 2.64,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Bu hikâye kalbinize dokunduysa bir beğeni bırakın.",
+  "duyulan": "Bu hikaye kalbinize dokunduysa bir beğeni bırakın.",
+  "hata": 0,
+  "sure": 2.66,
+  "uygun": true
+ }
+}

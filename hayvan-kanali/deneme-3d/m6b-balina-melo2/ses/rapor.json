@@ -1,0 +1,44 @@
+{
+ "000": {
+  "yazi": "Bu dev balina, balıkçı halatlarına dolanmış ve şamandıraları peşinden sürüklüyordu.",
+  "duyulan": "Bu dev balina balıkçı halatlarına dolanmış ve şamandıraları peşinden sürüklüyordu.",
+  "hata": 0,
+  "sure": 5.2,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Halatlar vücuduna sarılmıştı, sanki biri bana yardım etsin der gibi suya vurdu.",
+  "duyulan": "Halatlar vücuduna sarılmıştı, sanki biri bana yardım etsin der gibi suya vurdu.",
+  "hata": 0,
+  "sure": 5.74,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Küçük bir botla eğitimli bir kurtarma ekibi yanına geldi.",
+  "duyulan": "küçük bir botla eğitimli bir kurtarma ekibi yanına geldi.",
+  "hata": 0,
+  "sure": 3.84,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Uzun bir çubuğun ucundaki özel bir bıçakla ipleri tek tek kestiler.",
+  "duyulan": "Uzun bir çubuğun ucundaki özel bir bıçakla ipleri tek tek kestiler.",
+  "hata": 0,
+  "sure": 4.4,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Ve sonunda balina halatlardan kurtuldu, yeniden özgürce yüzmeye başladı.",
+  "duyulan": "Ve sonunda Balina halatlardan kurtuldu, yeniden özgürce yüzmeye başladı.",
+  "hata": 0,
+  "sure": 5.12,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Bu kurtarma ekibine bir beğeni bırakır mısınız?",
+  "duyulan": "Bu kurtarma ekibine bir beğeni bırakır mısınız?",
+  "hata": 0,
+  "sure": 2.48,
+  "uygun": true
+ }
+}

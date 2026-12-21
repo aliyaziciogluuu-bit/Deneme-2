@@ -1,0 +1,120 @@
+{
+ "dikey": true,
+ "baslik": "Anne Köpek Yavrularını Bir Evin Kapısına Getirdi 🥺🐶 #shorts",
+ "aciklama": "Anne köpek yağmurlu bir gecede yavrularını neden bir evin kapısına taşıdı?\nBu video temsilî bir hikâyedir; görüntülerin çoğu gerçek köpeklere aittir, kapı önündeki iki sahne yapay zekâ ile canlandırılmıştır.\n\nGörüntüler (Pexels lisansı): Eudes cs, cottonbro studio, Anna Bondarenko, Jyoti Pur\nMüzik: \"Emotional Piano and Violin\" – ViraMiller (Freesound), CC BY 4.0\n\n#shorts #köpek #annekopek #yavruköpek #sokakköpeği #hayvanlar #avludakikomşular",
+ "etiketler": [
+  "anne köpek",
+  "yavru köpek",
+  "sokak köpeği",
+  "hayvan hikayesi",
+  "duygusal hayvan",
+  "shorts"
+ ],
+ "beyan": "Görüntülerin çoğu gerçek köpeklerin Pexels videolarıdır; anne köpeğin yavruyu kapıya taşıdığı ve kapının açıldığı iki çekim yapay zekâ ile üretilmiştir; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "melo_piyano_keman",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Sen olsan kapıyı açar mıydın? 🐶❤️",
+ "sahneler": [
+  {
+   "ad": "Anne Kedi Yavrularını Kapıya Bıraktı… Sonra Bakın Ne Oldu 🥺🐱 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Yağmurlu bir gece, anne köpek yavrularını tek tek bir evin kapısına taşıdı."
+    },
+    {
+     "yazi": "Günlerdir sokaktaydı, çok yorulmuştu ama yavrularını bir an bile bırakmadı."
+    },
+    {
+     "yazi": "Sonra kapının önüne kıvrılıp bekledi, sanki lütfen bizi içeri alın der gibi."
+    },
+    {
+     "yazi": "Ve kapı açıldı, evin sahibi onları içeri aldı."
+    },
+    {
+     "yazi": "Önüne kocaman bir kap mama koydu, başını da şefkatle okşadı."
+    },
+    {
+     "yazi": "Yavrular da karınları doyunca birbirinin üstüne yuvarlanmaya başladı."
+    },
+    {
+     "yazi": "Şimdi anne köpek, yumuşak bir örtünün üstünde yavrularını huzurla emziriyor."
+    },
+    {
+     "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   255,
+   170,
+   60
+  ],
+  "ok": {
+   "uc": [
+    0.5,
+    0.46
+   ],
+   "kuyruk": [
+    0.86,
+    0.22
+   ],
+   "sure": 2.2
+  },
+  "ikonlar": [
+   {
+    "cumle": 2,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.78,
+     0.27
+    ],
+    "ofs": 1.0,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 5,
+    "tur": "emoji",
+    "e": "😂",
+    "xy": [
+     0.76,
+     0.26
+    ],
+    "ofs": 0.8,
+    "sure": 2.6,
+    "boy": 210
+   },
+   {
+    "cumle": 6,
+    "tur": "emoji",
+    "e": "❤️",
+    "xy": [
+     0.78,
+     0.27
+    ],
+    "ofs": 1.0,
+    "sure": 2.6,
+    "boy": 200
+   }
+  ],
+  "son": {
+   "cumle": 7,
+   "tur": "pati"
+  }
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.1,
+ "bitis_sn": 1.4,
+ "muzik_db": -5,
+ "muzik_oran": 2
+}

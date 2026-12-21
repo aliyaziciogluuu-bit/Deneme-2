@@ -1,6 +1,6 @@
-# Otomatik bekçi raporu – 17.12.2026 06:45
+# Otomatik bekçi raporu – 21.12.2026 06:45
 
-Boş disk: 44.3 GB
+Boş disk: 38.3 GB
 
 ### 00-fragman
 - YAPILACAK: uzun: video yok → üretim hattı
@@ -59,8 +59,6 @@ Boş disk: 44.3 GB
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 10-semender
-- UYARI: kaynak açılamıyor (HTTP 429): https://www.en.wikipedia.org/wiki/Near_Eastern_fire_salamander — açılamayan kaynak listede kalmaz
-- UYARI: kaynak açılamıyor (HTTP 429): https://www.tr.wikipedia.org/wiki/Semender — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 11-bahce-yilani
@@ -100,5 +98,5 @@ Boş disk: 44.3 GB
 - YAPILACAK: uzun: video yok → üretim hattı
 
 ### 20-kurt
-- YAPILACAK: uzun: video, kaynaklarından eski (17.12 02:50) → yeniden üretilmeli
+- YAPILACAK: uzun: video, kaynaklarından eski (17.12 09:40) → yeniden üretilmeli
 

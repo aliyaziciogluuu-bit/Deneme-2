@@ -5,7 +5,7 @@
 [GEÇTİ] Ses yüksekliği (-16..-13 LUFS, tepe ≤ -1 dBTP) -15.6 LUFS, tepe -1.2 dBTP
 [GEÇTİ] Siyah kare yok 
 [GEÇTİ] Donmuş görüntü yok (4 sn+) 
-[KALDI] Bitmiş videoda anlatım = senaryo (cümle cümle) 173/174 cümle birebir, toplam 26/1892 kelime farkı; large-v3 ikinci dinlemeyle doğrulanan: ['011', '014', '029', '030', '035', '046', '054', '056', '063', '091', '092', '101', '110', '119', '121', '142', '154', '158', '160', '171']
+[GEÇTİ] Bitmiş videoda anlatım = senaryo (cümle cümle) 174/174 cümle birebir, toplam 26/1892 kelime farkı; large-v3 ikinci dinlemeyle doğrulanan: ['011', '014', '029', '030', '034', '035', '046', '054', '056', '063', '091', '092', '101', '110', '119', '121', '142', '154', '158', '160', '171']
 [GEÇTİ] Altyazı zamanlaması 268 altyazı, son 867.3 sn
 [GEÇTİ] Altyazı uzunluğu en uzun 74 karakter
 [GEÇTİ] Başlık uzunluğu 61 karakter

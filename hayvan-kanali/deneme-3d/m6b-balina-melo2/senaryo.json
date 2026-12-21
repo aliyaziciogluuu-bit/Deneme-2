@@ -1,0 +1,112 @@
+{
+ "dikey": true,
+ "baslik": "Dev Balina Balıkçı Halatlarına Dolanmıştı 🥺🐋 #shorts",
+ "aciklama": "Bu dev balina halatlardan nasıl kurtuldu?\nGörüntüler gerçektir; yapay zekâ görüntüsü yoktur. Kurtarma sahneleri 2018'de Alaska'da çekildi; balinayı eğitimli bir kurtarma ekibi, uzun bir çubuğun ucundaki özel bıçakla halatları keserek kurtardı. Son sahnelerdeki balinalar başka balinalardır (temsilî).\nHalata ya da ağa dolanmış bir balina görürsen yaklaşma ve kendin kurtarmaya çalışma; bu, eğitimli ekipler için bile tehlikelidir. Durumu sahil güvenliğe bildir.\n\nKurtarma görüntüleri: NOAA Fisheries, \"Humpback Whale Disentanglements in Alaska\" (ABD kamu malı)\nDiğer görüntüler (Pexels lisansı): Eclipse Chasers, silvia lusetti, Sergio Benitez\nMüzik: \"Emotional Piano and Violin\" – ViraMiller (Freesound), CC BY 4.0\n\n#shorts #balina #kamburbalina #hayvankurtarma #okyanus #hayvanlar #avludakikomşular",
+ "etiketler": [
+  "balina",
+  "kambur balina",
+  "balina kurtarma",
+  "halata dolanan balina",
+  "hayvan kurtarma",
+  "duygusal hayvan",
+  "shorts"
+ ],
+ "beyan": "Görüntüler gerçek (NOAA Fisheries kamu malı; Pexels: Eclipse Chasers, silvia lusetti, Sergio Benitez); yapay zekâ görüntüsü yok; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "melo_piyano_keman",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Sence balina kurtarıldığını anlamış mıdır? 🐋❤️",
+ "sahneler": [
+  {
+   "ad": "Dev Balina Balıkçı Halatlarına Dolanmıştı… Sonra Bakın Ne Oldu 🥺🐋 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Bu dev balina, balıkçı halatlarına dolanmış ve şamandıraları peşinden sürüklüyordu."
+    },
+    {
+     "yazi": "Halatlar vücuduna sarılmıştı, sanki biri bana yardım etsin der gibi suya vurdu."
+    },
+    {
+     "yazi": "Küçük bir botla eğitimli bir kurtarma ekibi yanına geldi."
+    },
+    {
+     "yazi": "Uzun bir çubuğun ucundaki özel bir bıçakla ipleri tek tek kestiler."
+    },
+    {
+     "yazi": "Ve sonunda balina halatlardan kurtuldu, yeniden özgürce yüzmeye başladı."
+    },
+    {
+     "yazi": "Bu kurtarma ekibine bir beğeni bırakır mısınız?"
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   90,
+   190,
+   255
+  ],
+  "ikonlar": [
+   {
+    "cumle": 1,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.78,
+     0.26
+    ],
+    "ofs": 1.2,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 4,
+    "tur": "emoji",
+    "e": "🎀",
+    "xy": [
+     0.24,
+     0.27
+    ],
+    "ofs": 1.6,
+    "sure": 2.2,
+    "boy": 170
+   },
+   {
+    "cumle": 4,
+    "tur": "emoji",
+    "e": "⭐",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 1.8,
+    "sure": 2.0,
+    "boy": 150
+   },
+   {
+    "cumle": 5,
+    "tur": "emoji",
+    "e": "👍",
+    "xy": [
+     0.5,
+     0.34
+    ],
+    "ofs": 0.2,
+    "sure": 2.8,
+    "boy": 280
+   }
+  ]
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.1,
+ "bitis_sn": 1.4,
+ "muzik_db": -5,
+ "muzik_oran": 2
+}

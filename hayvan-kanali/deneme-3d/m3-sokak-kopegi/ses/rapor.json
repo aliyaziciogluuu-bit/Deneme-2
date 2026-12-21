@@ -1,0 +1,65 @@
+{
+ "000": {
+  "yazi": "Bu sokak köpeği o kadar zayıftı ki insanlara yaklaşmaya bile çekiniyordu.",
+  "duyulan": "Bu sokak köpeği o kadar zayıftı ki insanlara yaklaşmaya bile çekiniyordu.",
+  "hata": 0,
+  "sure": 4.8,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Biri ona elini uzattı; köpek önce kokladı, sonra geri döndü.",
+  "duyulan": "Biri ona elini uzattı, köpek önce kokladı, sonra geri döndü.",
+  "hata": 0,
+  "sure": 4.54,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Ama asıl sürpriz o mavi kovanın içindeydi.",
+  "duyulan": "Ama asıl sürpriz o mavi kovanın içindeydi.",
+  "hata": 0,
+  "sure": 2.82,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Ama önce, hayvanları sevmeyenler geçebilir.",
+  "duyulan": "Ama önce hayvanları sevmeyenler geçebilir.",
+  "hata": 0,
+  "sure": 3.2,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Hayvan dostları beğenip yorumlara bir kalp bıraksın.",
+  "duyulan": "Hayvan dostları beğenip yorumlara bir kalp bıraksın.",
+  "hata": 0,
+  "sure": 3.04,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Kovanın içinde onun için getirilmiş yemek vardı.",
+  "duyulan": "Kovanın içinde onun için getirilmiş yemek vardı.",
+  "hata": 0,
+  "sure": 2.94,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Köpek yemeğe öyle bir daldı ki başını neredeyse hiç kaldırmadı.",
+  "duyulan": "Köpek yemeğe öyle bir daldı ki başını neredeyse hiç kaldırmadı.",
+  "hata": 0,
+  "sure": 4.12,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Belki bu, günler sonra doyduğu ilk öğündü.",
+  "duyulan": "...belki bu günler sonra doyduğu ilk öğündü.",
+  "hata": 0,
+  "sure": 2.52,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Bu hikâye kalbinize dokunduysa bir beğeni bırakın.",
+  "duyulan": "Bu hikaye kalbinize dokunduysa bir beğeni bırakın.",
+  "hata": 0,
+  "sure": 2.72,
+  "uygun": true
+ }
+}

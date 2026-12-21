@@ -1,0 +1,59 @@
+{
+ "000": {
+  "yazi": "Yağmurlu bir gece, anne köpek yavrularını tek tek bir evin kapısına taşıdı.",
+  "duyulan": "Yağmurlu bir gece, anne köpek yavrularını tek tek bir evin kapısına taşıdı.",
+  "hata": 0,
+  "sure": 4.88,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Günlerdir sokaktaydı, çok yorulmuştu ama yavrularını bir an bile bırakmadı.",
+  "duyulan": "Günlerdir sokaktaydı çok yorulmuştu ama yavrularını bir an bile bırakmadı.",
+  "hata": 0,
+  "sure": 5.88,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Sonra kapının önüne kıvrılıp bekledi, sanki lütfen bizi içeri alın der gibi.",
+  "duyulan": "Sonra kapının önüne kıvrılıp bekledi, sanki lütfen bizi içeri alın der gibi.",
+  "hata": 0,
+  "sure": 4.76,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Ve kapı açıldı, evin sahibi onları içeri aldı.",
+  "duyulan": "Ve kapı açıldı, evin sahibi onları içeri aldı.",
+  "hata": 0,
+  "sure": 3.38,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Önüne kocaman bir kap mama koydu, başını da şefkatle okşadı.",
+  "duyulan": "Önüne kocaman bir kap mama koydu, başını da şefkatle okşadı.",
+  "hata": 0,
+  "sure": 4.32,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Yavrular da karınları doyunca birbirinin üstüne yuvarlanmaya başladı.",
+  "duyulan": "Yavrular da karınları doyunca birbirinin üstüne yuvarlanmaya başladı.",
+  "hata": 0,
+  "sure": 4.1,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Şimdi anne köpek, yumuşak bir örtünün üstünde yavrularını huzurla emziriyor.",
+  "duyulan": "Şimdi anne köpek yumuşak bir örtünün üstünde yavrularını huzurla emziriyor.",
+  "hata": 0,
+  "sure": 4.9,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar.",
+  "duyulan": "Ekrana çift tıkladığınızda ise bir pati çıkar.",
+  "hata": 0,
+  "sure": 3.26,
+  "uygun": true,
+  "tek_basina": true
+ }
+}

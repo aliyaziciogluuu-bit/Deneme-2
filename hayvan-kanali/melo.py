@@ -7,6 +7,7 @@ senaryo.json > "melo": {
   "cta": [4, 5]                          # bu cümleler boyunca ABONE OL düğmesi + beğeni eli + yükselen kalpler
 }
 """
+import pathlib
 import math
 import random
 
@@ -29,8 +30,9 @@ def emoji(karakter: str, boy: int) -> Image.Image:
     return kat.resize((max(int(kat.width * o), 1), max(int(kat.height * o), 1)), Image.LANCZOS)
 
 
-def altyazi_katmani(kelimeler, aktif, font, kontur=10):
+def altyazi_katmani(kelimeler, aktif, font, kontur=10, beyaz=False, renk=(255, 214, 40)):
     """Melo altyazısı: hepsi büyük harf, turuncu-sarı geçişli, kalın siyah kontur; konuşulan kelime beyaz ve %8 büyük."""
+    beyaz_stil = beyaz
     kelimeler = [buyuk_harf(k) for k in kelimeler]
     buyuk = ImageFont.truetype(font.path, int(font.size * 1.08))
     aralik = font.getlength(" ")
@@ -55,8 +57,12 @@ def altyazi_katmani(kelimeler, aktif, font, kontur=10):
         p = yy / max(yuk - 1, 1)
         gecis.putpixel((0, yy), tuple(int(SARI[j] + (TURUNCU[j] - SARI[j]) * p) for j in range(3)) + (255,))
     gecis = gecis.resize((gen, yuk))
-    yazi.paste(gecis, (0, 0), maske)
-    yazi.paste(Image.new("RGBA", (gen, yuk), (255, 255, 255, 255)), (0, 0), beyaz)
+    if beyaz_stil:  # 18 Ara Melo 2.0: kelimeler beyaz, yalnız konuşulan kelime renkli (52 Melo karesi)
+        yazi.paste(Image.new("RGBA", (gen, yuk), (255, 255, 255, 255)), (0, 0), maske)
+        yazi.paste(Image.new("RGBA", (gen, yuk), tuple(renk) + (255,)), (0, 0), beyaz)
+    else:
+        yazi.paste(gecis, (0, 0), maske)
+        yazi.paste(Image.new("RGBA", (gen, yuk), (255, 255, 255, 255)), (0, 0), beyaz)
     golge = golge.filter(ImageFilter.GaussianBlur(5))
     golge.alpha_composite(yazi)
     return golge
@@ -144,3 +150,147 @@ class Cta:
         kare.paste(dg, (x0, y0 - dg.height // 2), dg)
         bas_el = 18 * max(0.0, math.sin(s * math.pi / 0.8)) if s > 0.3 else 0
         kare.paste(el, (x0 + dg.width + 20, int(y0 - el.height // 2 + bas_el)), el)
+
+
+# ---- 18.12.2026 Melo 2.0 (15 Melo Shorts incelemesi): şaka ikonları ve sonda tek beğeni şakası
+# senaryo.json > "melo" > "ikonlar": [{"cumle": 4, "tur": "yukleniyor" | "emoji", "e": "😂", "xy": [x, y] ya da [[x,y],...],
+#                                       "ofs": 0.2, "sure": 2.0, "boy": 120}]   (cumle: 0'dan sayılır, ofs/sure sn)
+#                   "son": {"cumle": 6, "tur": "begeni_gulen" | "pati"}      (son cümlede 👍 → 😂 ya da el + pati)
+
+def _pop(s: float, sure: float) -> float:
+    """0 → 1,15 → 1 zıplayarak giriş, son 0,2 sn'de küçülerek çıkış."""
+    if s < 0.18:
+        o = 1.15 * s / 0.18
+    elif s < 0.3:
+        o = 1.15 - 0.15 * (s - 0.18) / 0.12
+    else:
+        o = 1.0
+    if sure - s < 0.2:
+        o *= max((sure - s) / 0.2, 0.0)
+    return o
+
+
+def _yapistir(kare, kat, cx, cy, olcek, aci=0.0):
+    if olcek <= 0.02:
+        return
+    k = kat.resize((max(int(kat.width * olcek), 1), max(int(kat.height * olcek), 1)), Image.LANCZOS)
+    if aci:
+        k = k.rotate(aci, resample=Image.BICUBIC, expand=True)
+    kare.paste(k, (int(cx - k.width / 2), int(cy - k.height / 2)), k)
+
+
+def yukleniyor_ciz(kare, cx, cy, boy, t):
+    """Donup kalan hayvanın üstünde dönen gri 'yükleniyor' halkası (8 nokta)."""
+    kat = Image.new("RGBA", (boy, boy), (0, 0, 0, 0))
+    d = ImageDraw.Draw(kat)
+    d.ellipse((0, 0, boy - 1, boy - 1), fill=(0, 0, 0, 90))
+    r, nr = boy * 0.32, boy * 0.085
+    adim = int(t * 10) % 8
+    for i in range(8):
+        a = 2 * math.pi * i / 8
+        x, y = boy / 2 + r * math.cos(a), boy / 2 + r * math.sin(a)
+        p = ((i - adim) % 8) / 8
+        ton = int(255 - 150 * p)
+        d.ellipse((x - nr, y - nr, x + nr, y + nr), fill=(ton, ton, ton, 255))
+    kare.paste(kat, (int(cx - boy / 2), int(cy - boy / 2)), kat)
+
+
+def zzz_ciz(kare, cx, cy, boy, t):
+    """18 Ara (Melo 2.0): uyuyan/donup kalan hayvanın üstünde sırayla yükselen beyaz 'Z' harfleri."""
+    yol = pathlib.Path(__file__).resolve().parent / "fonts" / "Baloo2-ExtraBold.ttf"
+    for i in range(3):
+        s = (t * 0.9 + i / 3) % 1.0  # her harf 1,1 sn'de yükselip kaybolur
+        b = int(boy * (0.45 + 0.35 * i / 2) * (0.7 + 0.3 * s))
+        f = ImageFont.truetype(str(yol), max(b, 8))
+        kat = Image.new("RGBA", (b * 2, b * 2), (0, 0, 0, 0))
+        ImageDraw.Draw(kat).text((b // 2, b // 4), "Z", font=f, fill=(255, 255, 255, int(255 * min(1, (1 - s) * 2.5))),
+                                 stroke_width=max(3, b // 14), stroke_fill=(0, 0, 0, int(220 * min(1, (1 - s) * 2.5))))
+        x = cx + boy * (0.1 + 0.32 * i) + 10 * math.sin(t * 3 + i)
+        y = cy - boy * (0.25 + 0.3 * i) - boy * 0.5 * s
+        kare.paste(kat, (int(x - b), int(y - b)), kat)
+
+
+def begeni_ikonu(boy: int) -> Image.Image:
+    kat = Image.new("RGBA", (boy, boy), (0, 0, 0, 0))
+    d = ImageDraw.Draw(kat)
+    d.ellipse((6, 10, boy - 2, boy - 2), fill=(0, 0, 0, 110))
+    d.ellipse((0, 0, boy - 8, boy - 8), fill=(255, 255, 255, 255))
+    el = emoji("👍", int(boy * 0.58))
+    kat.paste(el, (int((boy - 8 - el.width) / 2), int((boy - 8 - el.height) / 2)), el)
+    return kat
+
+
+def pati_ikonu(boy: int) -> Image.Image:
+    kat = Image.new("RGBA", (boy, boy), (0, 0, 0, 0))
+    g = Image.new("L", (boy, boy), 0)
+    d = ImageDraw.Draw(g)
+    b = boy
+    d.ellipse((b * 0.24, b * 0.45, b * 0.76, b * 0.90), fill=255)
+    for x, y in ((0.10, 0.30), (0.30, 0.10), (0.56, 0.10), (0.76, 0.30)):
+        d.ellipse((b * x, b * y, b * (x + 0.16), b * (y + 0.22)), fill=255)
+    golge = Image.new("RGBA", (boy, boy), (0, 0, 0, 0))
+    golge.putalpha(g.filter(ImageFilter.GaussianBlur(6)).point(lambda v: int(v * 0.6)))
+    beyaz = Image.new("RGBA", (boy, boy), (255, 255, 255, 255))
+    beyaz.putalpha(g)
+    kat.alpha_composite(golge, (0, 0))
+    kat.alpha_composite(beyaz)
+    return kat
+
+
+class Ikonlar:
+    def __init__(self, liste, son, cumleler, G, Y):
+        self.G, self.Y, self.ogeler = G, Y, []
+        self.emojiler = {}
+        for o in liste or []:
+            c = cumleler[o["cumle"]]
+            bas = c["bas"] + float(o.get("ofs", 0.2))
+            bit = min(bas + float(o.get("sure", 2.0)), c["bit"] + 0.4)
+            xy = o["xy"] if isinstance(o["xy"][0], list) else [o["xy"]]
+            self.ogeler.append((bas, bit, o.get("tur", "emoji"), o.get("e", "😂"), xy, int(o.get("boy", 140))))
+        self.son = None
+        if son:
+            c = cumleler[son["cumle"]]
+            self.son = (c["bas"] + 0.1, c["bit"] + 0.6, son.get("tur", "begeni_gulen"))
+            self.begeni, self.gulen = begeni_ikonu(300), emoji("😂", 330)
+            self.el, self.pati = emoji("👆", 170), pati_ikonu(260)
+
+    def _emoji(self, e, boy):
+        if (e, boy) not in self.emojiler:
+            self.emojiler[(e, boy)] = emoji(e, boy)
+        return self.emojiler[(e, boy)]
+
+    def ciz(self, kare, t):
+        for bas, bit, tur, e, xy, boy in self.ogeler:
+            if not (bas <= t < bit):
+                continue
+            s, sure = t - bas, bit - bas
+            o = _pop(s, sure)
+            for x, y in xy:
+                if tur == "yukleniyor":
+                    yukleniyor_ciz(kare, x * self.G, y * self.Y, max(int(boy * o), 4), s)
+                elif tur == "zzz":
+                    zzz_ciz(kare, x * self.G, y * self.Y, max(int(boy * o), 8), s)
+                else:
+                    sal = 6 * math.sin(s * 7)
+                    _yapistir(kare, self._emoji(e, boy), x * self.G, y * self.Y, o, sal)
+        if self.son and self.son[0] <= t < self.son[1]:
+            bas, bit, tur = self.son
+            s, sure = t - bas, bit - bas
+            cx, cy = self.G * 0.5, self.Y * 0.38
+            if tur == "begeni_gulen":
+                yari = sure * 0.42
+                if s < yari:  # 👍 zıplayarak girer, sonra dönerek küçülür
+                    o = _pop(s, 99) * (1 - max(s - (yari - 0.25), 0) / 0.25 * 0.9)
+                    _yapistir(kare, self.begeni, cx, cy, o, -360 * max(s - (yari - 0.25), 0) / 0.25)
+                else:  # 😂 dönerek büyür, sonra sallanır
+                    s2 = s - yari
+                    o = _pop(s2, sure - yari)
+                    aci = 360 * (1 - min(s2 / 0.3, 1.0)) + 8 * math.sin(s2 * 8)
+                    _yapistir(kare, self.gulen, cx, cy, o, aci)
+            else:  # el ekrana iki kez dokunur, sonra beyaz pati çıkar
+                if s < 0.9:
+                    bas_el = 22 * max(0.0, math.sin(s * math.pi / 0.3))
+                    _yapistir(kare, self.el, cx + 40, cy + 120 + bas_el, 1.0)
+                else:
+                    s2 = s - 0.9
+                    _yapistir(kare, self.pati, cx, cy, _pop(s2, sure - 0.9))

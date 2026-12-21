@@ -1,0 +1,69 @@
+{
+ "000": {
+  "yazi": "Bu dev balina, balıkçı halatlarına dolanmış ve şamandıraları peşinden sürüklüyordu.",
+  "duyulan": "Bu dev Balina balıkçı halatlarına dolanmış ve şamandıraları peşinden sürüklüyordu.",
+  "hata": 0,
+  "sure": 5.88,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "001": {
+  "yazi": "Halatlar vücuduna sarılmıştı ve tek başına kurtulması çok zordu.",
+  "duyulan": "Halatlar vücuduna sarılmıştı ve tek başına kurtulması çok zordu.",
+  "hata": 0,
+  "sure": 4.57,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "002": {
+  "yazi": "Ama asıl sürpriz, birazdan olacaklardı.",
+  "duyulan": "Ama asıl sürpriz birazdan olacaklardı.",
+  "hata": 0,
+  "sure": 2.9,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Ama önce, hayvanları sevmeyenler geçebilir.",
+  "duyulan": "Ama önce hayvanları sevmeyenler geçebilir.",
+  "hata": 0,
+  "sure": 2.76,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Hayvan dostları beğenip yorumlara bir kalp bıraksın.",
+  "duyulan": "hayvan dostları beğenip yorumlara bir kalp bıraksın.",
+  "hata": 0,
+  "sure": 3.63,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Küçük bir botla eğitimli bir kurtarma ekibi yanına geldi.",
+  "duyulan": "küçük bir botla eğitimli bir kurtarma ekibi yanına geldi.",
+  "hata": 0,
+  "sure": 3.0,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Uzun bir çubuğun ucundaki özel bir bıçakla, balinayı saran ipleri kestiler.",
+  "duyulan": "Uzun bir çubuğun ucundaki özel bir bıçakla balinayı saran ipleri kestiler.",
+  "hata": 0,
+  "sure": 5.08,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "007": {
+  "yazi": "Ve sonunda balina halatlardan kurtuldu, yeniden özgürce yüzmeye başladı.",
+  "duyulan": "Ve sonunda Balina, halatlardan kurtuldu. Yeniden özgürce yüzmeye başladı.",
+  "hata": 0,
+  "sure": 5.64,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "008": {
+  "yazi": "Bu hikâye kalbinize dokunduysa bir beğeni bırakın.",
+  "duyulan": "Bu hikaye kalbinize dokunduysa bir beğeni bırakın.",
+  "hata": 0,
+  "sure": 3.05,
+  "uygun": true
+ }
+}

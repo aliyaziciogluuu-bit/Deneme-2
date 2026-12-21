@@ -31,11 +31,13 @@ def main():
     p.add_argument("--parilti", default="")
     p.add_argument("--seviye", type=float, default=-14.0, help="efektlerin dB düzeyi (anlatımın altında)")
     p.add_argument("--whoosh", dest="yumusak", action="store_false", help="eski güçlü whoosh (varsayılan: yumuşak fısıltı)")
+    p.add_argument("--sert", action="store_true", help="18 Ara Melo 2.0: kesmelerde geçiş sesi yok (yalnız cümle sfx'leri)")
     p.add_argument("--muzik", default=None, help="sesler/muzik/ altındaki altlık (ör. lyria_merak); verilmezse senaryo.json 'muzik' alanı")
     p.add_argument("--muzik-seviye", type=float, default=-21.0, help="müziğin dB düzeyi; konuşma sırasında ayrıca bastırılır")
+    p.add_argument("--muziksiz", action="store_true", help="18 Ara: müziksiz kopya (video_MUZIKSIZ.mp4); şarkı YouTube Shorts düzenleyicisinde eklenecek")
     g = p.parse_args()
     k = KOK / g.klasor
-    asil, yedek = k / "video.mp4", k / "video_efektsiz.mp4"
+    asil, yedek = k / ("video_MUZIKSIZ.mp4" if g.muziksiz else "video.mp4"), k / "video_efektsiz.mp4"
     if not yedek.exists():
         shutil.copy2(asil, yedek)
     # 10.12.2026 (Avlu): hat.py uret durunca eski efektsiz kopyadan efekt basılıp video.mp4'ün tarihi yenileniyor,
@@ -48,9 +50,9 @@ def main():
     plan = gecisler(k)
     kesimler = [t for t, _ in plan]
     sahne_bas = [0.0] + kesimler
-    olaylar = [("pop.wav", 0.0, g.seviye + 2)]
+    olaylar = [] if g.sert else [("pop.wav", 0.0, g.seviye + 2)]
     for i, (t, alt) in enumerate(plan):
-        if alt:  # cümle içindeki sert kesme: efekt yok (28 Kasım, kanal sahibi: geçiş efektleri rahatsız edici)
+        if alt or g.sert:  # cümle içindeki sert kesme: efekt yok (28 Kasım); --sert: hiçbir kesmede yok (18 Ara Melo 2.0)
             continue
         if g.yumusak:  # cümle aralarındaki kesmede kısa, alçak "fısıltı"
             olaylar.append(("fisilti.wav", max(t - 0.16, 0), g.seviye - 6))  # konuşma başlamadan biter (kısa ilk kelimeyi maskelemesin)
@@ -78,7 +80,7 @@ def main():
         filtre.append(f"[{j}:a]aformat=channel_layouts=stereo,{kes}volume={db}dB,adelay={ms}|{ms}[e{j}]")
         etiketler.append(f"[e{j}]")
     import json
-    muzik = g.muzik or json.loads((k / "senaryo.json").read_text(encoding="utf-8")).get("muzik")
+    muzik = None if g.muziksiz else (g.muzik or json.loads((k / "senaryo.json").read_text(encoding="utf-8")).get("muzik"))
     g.muzik_seviye = json.loads((k / "senaryo.json").read_text(encoding="utf-8")).get("muzik_db", g.muzik_seviye)  # 1 Ara
     ana = "[0:a]"
     if muzik:  # müzik altlığı: döngüde çalar, konuşma varken sidechain ile bastırılır, sonda 1 sn kısılarak biter
@@ -90,7 +92,8 @@ def main():
         filtre.append("[0:a]asplit=2[konus][anahtar]")
         filtre.append(f"[{m}:a]aformat=channel_layouts=stereo,volume={g.muzik_seviye}dB,atrim=0:{sure:.2f},"
                       f"afade=t=in:d=0.3,afade=t=out:st={max(sure - 1.2, 0):.2f}:d=1.2[muz0]")
-        filtre.append("[muz0][anahtar]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350[muz]")
+        oran = json.loads((k / "senaryo.json").read_text(encoding="utf-8")).get("muzik_oran", 6)  # 18 Ara: Melo gibi duyulur müzik için daha az bastırma
+        filtre.append(f"[muz0][anahtar]sidechaincompress=threshold=0.03:ratio={oran}:attack=20:release=350[muz]")
         ana, etiketler = "[konus]", etiketler + ["[muz]"]
     filtre.append(f"{ana}{''.join(etiketler)}amix=inputs={len(etiketler) + 1}:duration=first:normalize=0,"
                   f"loudnorm=I=-14.5:TP=-1.5:LRA=11[a]")

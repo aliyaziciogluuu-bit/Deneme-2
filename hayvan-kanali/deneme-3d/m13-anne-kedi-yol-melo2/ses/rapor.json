@@ -1,0 +1,58 @@
+{
+ "000": {
+  "yazi": "Bu üç yavru kedi yolun ortasında yapayalnız kalmıştı.",
+  "duyulan": "Bu üç yavru kedi yolun ortasında yapayalnız kalmıştı.",
+  "hata": 0,
+  "sure": 4.0,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Kimse gelmeyecek sandık ama tam tersi oldu.",
+  "duyulan": "Kimse gelmeyecek sandık ama tam tersi oldu.",
+  "hata": 0,
+  "sure": 3.32,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Uzaktan anneleri çıkageldi.",
+  "duyulan": "Uzaktan anneleri çıka geldi.",
+  "hata": 0,
+  "sure": 2.18,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Yanlarına gelip yavrularını tek tek kokladı.",
+  "duyulan": "Yanlarına gelip yavrularını tek tek kokladı.",
+  "hata": 0,
+  "sure": 2.72,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Korkmayın, ben geldim.",
+  "duyulan": "Korkmayın, ben geldim.",
+  "hata": 0,
+  "sure": 2.48,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Sonra ortadakini yalayıp ağzına aldı ve götürdü.",
+  "duyulan": "Sonra ortadakini yalayıp ağzına aldı ve götürdü.",
+  "hata": 0,
+  "sure": 2.82,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Diğer ikisi de sanki anne, bizi de unutma diye bekliyor.",
+  "duyulan": "Diğer ikisi de sanki anne bizi de unutma diye bekliyor.",
+  "hata": 0,
+  "sure": 3.72,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Ama hâlâ biraz üzgünler, çünkü sen hâlâ videoyu beğenmedin.",
+  "duyulan": "Ama hâlâ biraz üzgünler, çünkü sen hâlâ videoyu beğenmedin.",
+  "hata": 0,
+  "sure": 4.2,
+  "uygun": true
+ }
+}

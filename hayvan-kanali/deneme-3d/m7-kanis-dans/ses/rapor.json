@@ -1,0 +1,67 @@
+{
+ "000": {
+  "yazi": "Bu köpek bir anda iki ayağının üstüne kalktı ve inmeye hiç niyeti yoktu.",
+  "duyulan": "Bu köpek bir anda iki ayağının üstüne kalktı ve inmeye hiç niyeti yoktu.",
+  "hata": 0,
+  "sure": 5.2,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "001": {
+  "yazi": "Sahibinin etrafında döndü, sonra küçük küçük zıplayarak dans etmeye başladı.",
+  "duyulan": "Sahibinin etrafında döndü, sonu küçük küçük zıplayarak dans etmeye başladı.",
+  "hata": 1,
+  "sure": 4.56,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Ama asıl komik olan, neden dans ettiğiydi.",
+  "duyulan": "Ama asıl komik olan neden dans ettiydi?",
+  "hata": 1,
+  "sure": 2.64,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Ama önce, hayvanları sevmeyenler geçebilir.",
+  "duyulan": "Ama önce hayvanları sevmeyenler geçebilir.",
+  "hata": 0,
+  "sure": 3.0,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Hayvan dostları beğenip yorumlara bir kalp bıraksın.",
+  "duyulan": "Hayvan dostları beğenip yorumlara bir kart bıraksın.",
+  "hata": 1,
+  "sure": 3.1,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Çünkü sahibinin elinde sarı bir şey vardı ve gözünü ondan hiç ayırmadı.",
+  "duyulan": "Çünkü sahibinin elinde sarı bir şey vardı ve gözünü ondan hiç ayırmadı.",
+  "hata": 0,
+  "sure": 4.48,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Bazı köpekler, istedikleri bir şey için böyle iki ayak üstünde durmayı öğrenir.",
+  "duyulan": "Bazı köpekler istedikleri bir şey için böyle iki ayak üstünde durmayı öğrenir.",
+  "hata": 0,
+  "sure": 5.64,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "007": {
+  "yazi": "Bu köpek de onu almadan yere inmeye hiç niyetli değildi.",
+  "duyulan": "Bu köpek de onu almadan yere inmeye hiç niyetli değildi.",
+  "hata": 0,
+  "sure": 4.38,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Bu video yüzünüzü güldürdüyse bir beğeni bırakın.",
+  "duyulan": "Bu video yüzünüzü güldürdüyse bir beğeni bırakın.",
+  "hata": 0,
+  "sure": 3.02,
+  "uygun": true
+ }
+}

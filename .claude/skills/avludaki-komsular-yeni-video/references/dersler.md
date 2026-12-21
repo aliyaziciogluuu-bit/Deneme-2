@@ -557,3 +557,29 @@ Her video sonrası patron, denetçilerin puan kırdığı yerleri buraya ölçü
 - efekt_ekle yalnız "sfx" değiştiyse yeniden kurgu gerekmez; video_efektsiz.mp4 dokunulup (touch) yeniden çalıştırılabilir.
 
 - 17.12.2026 13:09 son_kontrol testi: ses tanıma "428 km2" (üst simge yerine 2) yazınca sade() eşleştiremiyordu → seslendir_bulut.sade 'km2' de kilometrekare sayılıyor (20-kurt C34; large-v3 'yaşam alanı' doğru duydu).
+
+- 17.12.2026 17:11 Melo Shorts (m3): efekt_ekle varsayılan düzeyi (-14 dB, pop +2) ilk kelimeyi örtebiliyor ("sokak"→"sokal", son kontrol KALDI). Melo Shorts'ta efekt_ekle'yi --seviye -18 ile çalıştır.
+- 17.12.2026 17:50 Melo gerçek görüntü Shorts (m4, m5): hat son kontrolü kareleri görmez. Her kurulumdan sonra 1 sn'de bir kare sayfası çıkar ve oku: hırlayan/ağzı açık hayvan (duygusal anlatımı bozar) ve kameraya çok yaklaşmış bulanık yakın plan iki videoda yakalandı. Açılış okunun ucu ilk karedeki asıl hayvanın üstünde mi, bak.
+
+## 18.12.2026 02:12 — MELO 2.0 KALIBI (kanal sahibi onayladı: "bu kalıp güzel")
+Kaynak: kanal/veri/melo_biso_15shorts_2026-12-18.md (15 video sahne sahne + 52 kare). Örnek: deneme-3d/m8b-oglak-melo2.
+- senaryo.json: "melo": {"surum": 2, "altyazi": true, "imza", "ok" (0. sn), "ikonlar" (yukleniyor / emoji), "son": {"cumle": son, "tur": "begeni_gulen" | "pati"}}, "ara_cumle": 0.15, "giris_sn": 0.1, "bitis_sn": 1.4. "cta" KULLANILMAZ.
+- 20–26 sn (komik), 5–8 kısa cümle; bilgi/ders cümlesi YOK; "Ama asıl" köprüsü YOK; hayvana niyet/iç ses ("sanki … der gibi").
+- Son cümle tek esprili beğeni çağrısı: "Ve beğen butonunu gülen emojiye çevirdiler." / "Ekrana çift tıkladığınızdaysa bir pati çıkar." / "Ama hâlâ hiç beğeni almadı."
+- Görüntü: karartma yok (surum 2 otomatik), geniş kadraj (kz ≈1,15), her çekimde "kesme": true, ilk kare en çarpıcı an.
+- efekt_ekle.py --sert (kesmelerde geçiş sesi yok), yalnız ikon pop sesleri.
+- Yayın 18:00 İstanbul (Melo 15:00Z).
+- Seslendirmede "tos", "raunda", "avluya", "ayaklarının" yanlış duyuldu → daha sade kelime seç.
+
+### 18.12.2026 02:45 — Melo 2.0+ (kanal sahibi onayladı: 1–4)
+- Tek klipte atlama kesmesi + hafif yakınlaşma: alt çekimde "zoom": [başta, sonda] (ilk alt çekim [1,1.05], sonrakiler [1.1,1.15]); kesme her alt çekimde sert.
+- Yatay kaynak kırpılmaz: alt çekimde "dolgu": 0.45 (ön görüntü merkezinin y oranı), kz = ön görüntü genişliği/G. İngilizce yazılı/logolu kaynakta (NOAA) dolgu KULLANILMAZ, eski kırpma kalır.
+- Yeni şaka ikonları: "tur": "zzz" (uyuyan/yatan hayvan, boy ≥260), emoji 💔 (beğeni almadı), 🎀⭐ (kurtuldu), 🥺. Vurgu rengi videoya göre: "vurgu_renk" (sarı/turuncu/mavi/pembe).
+- DİKKAT (kurt, kuzu, balina): anlatım, görüntüde OLMAYAN şeyi söylemez; başka hayvanın klibi "aynı hayvan" gibi anlatılmaz (kurtta koyu kurt sahneleri çıkarıldı; kuzuda "kafasını ele dayadı" → "kameranın dibine kadar geldi", "uyuyordu" → "yatıyordu"). Sahne sırası cümle sırasıyla eşleşmeli (balina: "ekip geldi" cümlesinde ekip görünmeli).
+- 18.12.2026 09:23 — Müzik (kanal sahibi: "Melo'da ne ise öyle", sonra "sen bildiğin gibi yap"): Melo 2.0 videolarında senaryo "muzik_db": -5, "muzik_oran": 2 (konuşma aralarında müzik ≈ −29/−32 dB, eskiden −45). Popüler şarkı dosyası videoya gömülmez (telif); istenirse yalnız YouTube Shorts düzenleyicisinin lisanslı kitaplığından eklenir (efekt_ekle --muziksiz kopya verir).
+
+### 20.12.2026 00:32 — Melo hikâye ölçütleri (kanal sahibi kararı, kedi m2b rekorundan sonra)
+- Kanal sahibi: "Komik, iç ısıtan, insanların duygularına ve kalplerine dokunan istiyorum… bundan sonraki videolarda bu kriterlere dikkat edelim ama çok komik görseller bulduğumuzda onları da yapabiliriz."
+- Varsayılan Melo = kazanan kedi (m2b) yöntemi: temsilî hikâye, farklı kaynaklardan gerçek çekimler + gerçeği bulunamayan 1–2 ana an için Kling (yapay içerik kutusu EVET, açıklamada "temsilî hikâye"); 8 cümle ≈30–33 sn; üçüncü şahıs; zorluk → yalvarış/ihtiyaç → insan iyiliği → 1–2 komik an → sıcak mutlu son; ilk karede büyük hayvan yüzü, tam ekran (dolgu bantlı yatay ilk kare YOK); piyano-keman; başlıkta 🥺; büküm ("tam tersi oldu") ve izleyiciyi suçlama yok.
+- İstisna: çok komik gerçek bir görüntü bulunursa saf komik Melo da yapılabilir.
+- 20.12.2026 00:58 yukleme_yaz.py "yapay içerik kutusu"nu her videoda "Hayır" yazıyordu; yapay zekâ sahneli Melo'larda yanlış. Artık beyanda "yapay zekâ görüntüsü yok" yoksa "EVET" yazar. Plan dosyasındaki açıklamaya kanal tanıtımı eklenmez (yukleme_yaz ekliyor).

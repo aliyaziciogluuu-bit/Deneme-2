@@ -1,0 +1,60 @@
+{
+ "000": {
+  "yazi": "Bu sarı anne kedi, yavrularını taş bir duvarın dibinde tek başına büyütüyordu.",
+  "duyulan": "Bu sarı anne kedi, yavrularını taş bir duvarın dibinde tek başına büyütüyordu.",
+  "hata": 0,
+  "sure": 5.26,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Her gün onları tek tek yalayıp tertemiz yapıyordu.",
+  "duyulan": "her gün onları tek tek yalayıp tertemiz yapıyordu.",
+  "hata": 0,
+  "sure": 3.04,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Yavrular hiç yerinde durmuyordu, biri duvara tırmanmaya kalktı.",
+  "duyulan": "Yavrular hiç yerinde durmuyordu. Biri duvara tırmanmaya kalktı.",
+  "hata": 0,
+  "sure": 3.54,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Ama bir gece kar yağdı, hava buz gibi oldu.",
+  "duyulan": "Ama bir gece kar yağdı, hava buz gibi oldu.",
+  "hata": 0,
+  "sure": 3.0,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Anne kedi yavrularına sıkıca sarıldı, sanki bizi kim ısıtacak der gibi baktı.",
+  "duyulan": "Anne kedi yavrularına sıkıca sarıldı, sanki bizi kim ısıtacak der gibi baktı.",
+  "hata": 0,
+  "sure": 5.06,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Sonra biri yanlarına içi battaniyeli bir kutu bıraktı.",
+  "duyulan": "Sonra biri yanlarına içi battaniyeli bir kutu bıraktı.",
+  "hata": 0,
+  "sure": 3.74,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "006": {
+  "yazi": "Şimdi yavrular yumuşacık bir battaniyenin üstünde yumak olmuş.",
+  "duyulan": "Şimdi yavrular yumuşacık bir battaniyenin üstünde yumak olmuş.",
+  "hata": 0,
+  "sure": 4.36,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "007": {
+  "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar.",
+  "duyulan": "Ekrana çift tıkladığınızda ise bir pati çıkar.",
+  "hata": 0,
+  "sure": 2.62,
+  "uygun": true
+ }
+}

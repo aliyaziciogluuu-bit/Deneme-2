@@ -1,0 +1,52 @@
+{
+ "000": {
+  "yazi": "Bu iki yavru keçi, bahçenin patronu olmak için kavgaya tutuştu.",
+  "duyulan": "Bu iki yavru keçi bahçenin patronu olmak için kavgaya tutuştu.",
+  "hata": 0,
+  "sure": 4.69,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Önce kafa kafaya verip var güçleriyle ittiler.",
+  "duyulan": "Önce kafa kafaya verip var güçleriyle ittiler.",
+  "hata": 0,
+  "sure": 2.63,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Biri kaybedeceğini anlayınca iki ayağının üstüne kalkıp hile yaptı.",
+  "duyulan": "Biri kaybedeceğini anlayınca iki ayağının üstüne kalkıp hile yaptı.",
+  "hata": 0,
+  "sure": 3.78,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Öbürü de boş durmadı, kafasıyla hemen karşılık verdi.",
+  "duyulan": "Öbürü de boş durmadı kafasıyla hemen karşılık verdi.",
+  "hata": 0,
+  "sure": 2.76,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "004": {
+  "yazi": "Sonra ikisi birden durup birbirine baktı, sanki mola mı versek der gibi.",
+  "duyulan": "Sonra ikisi birden durup birbirine baktı, sanki mola mı versek der gibi.",
+  "hata": 0,
+  "sure": 3.98,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Ama mola sadece iki saniye sürdü.",
+  "duyulan": "Ama mola sadece iki saniye sürdü.",
+  "hata": 0,
+  "sure": 1.94,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Ve beğen butonunu gülen emojiye çevirdiler.",
+  "duyulan": "Ve beğen butonunu Gülen Emoji'ye çevirdiler.",
+  "hata": 0,
+  "sure": 2.7,
+  "uygun": true
+ }
+}

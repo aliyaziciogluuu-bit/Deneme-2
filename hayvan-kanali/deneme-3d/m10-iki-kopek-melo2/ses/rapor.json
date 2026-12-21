@@ -1,0 +1,68 @@
+{
+ "000": {
+  "yazi": "Bu minik köpeğin kendinden kat kat büyük bir kankası var.",
+  "duyulan": "Bu minik köpeğin kendinden kat kat büyük bir kankası var.",
+  "hata": 0,
+  "sure": 3.52,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Minik olanın korkup kaçacağını sanırsın ama tam tersi oldu.",
+  "duyulan": "Minik olanın korkup kaçacağını sanırsın ama tam tersi oldu.",
+  "hata": 0,
+  "sure": 3.58,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Yere her serildiğinde kalkıp yine kocaman arkadaşının üstüne atlıyor.",
+  "duyulan": "Yere her serildiğinde kalkıp yine kocaman arkadaşının üstüne atlıyor.",
+  "hata": 0,
+  "sure": 4.88,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "003": {
+  "yazi": "Hadi, bir kere daha!",
+  "duyulan": "Hadi bir kere daha.",
+  "hata": 0,
+  "sure": 1.0,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "004": {
+  "yazi": "Büyük köpek etrafına bakıyor, sanki biri beni kurtarsın der gibi.",
+  "duyulan": "Büyük köpek etrafına bakıyor. Sanki biri beni kurtarsın der gibi.",
+  "hata": 0,
+  "sure": 3.86,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Arkadaşı yokken bile durmuyor, battaniyesiyle güreşmeye devam ediyor.",
+  "duyulan": "Arkadaşı yokken bile durmuyor, battaniyesiyle güreşmeye devam ediyor.",
+  "hata": 0,
+  "sure": 3.78,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Sahilde de kumlara yuvarlanıp deli gibi koşuyor.",
+  "duyulan": "Sahilde de kumlara yuvarlanıp deli gibi koşuyor.",
+  "hata": 0,
+  "sure": 4.32,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "007": {
+  "yazi": "Bu kadar oyundan sonra da puantiyeli yatağında mışıl mışıl uyuyor.",
+  "duyulan": "Bu kadar oyundan sonra da puantiyeli yatağında mışıl mışıl uyuyor.",
+  "hata": 0,
+  "sure": 3.78,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Ama hâlâ biraz üzgün, çünkü sen hâlâ videoyu beğenmedin.",
+  "duyulan": "Ama hâlâ biraz üzgün. Çünkü sen hâlâ videoyu beğenmedin.",
+  "hata": 0,
+  "sure": 3.52,
+  "uygun": true
+ }
+}
