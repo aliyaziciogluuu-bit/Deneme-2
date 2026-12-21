@@ -8,11 +8,12 @@
   "tek_basina": true
  },
  "001": {
-  "yazi": "Horozun onu kovalayacağını sanırsın ama tam tersi oldu.",
-  "duyulan": "Horoz'un onu kovalayacağını sanırsın ama tam tersi oldu.",
+  "yazi": "Herkes horozun onu kovalamasını bekliyordu, ama horozun başka planları vardı.",
+  "duyulan": "Herkes Horoz'un onu kovalamasını bekliyordu ama Horoz'un başka planları vardı.",
   "hata": 0,
-  "sure": 3.81,
-  "uygun": true
+  "sure": 7.16,
+  "uygun": true,
+  "tek_basina": true
  },
  "002": {
   "yazi": "Horoz onu sırtına alıp yürüyüşe çıkardı.",
@@ -50,11 +51,12 @@
   "uygun": true
  },
  "007": {
-  "yazi": "Sanki sen dinlen, ben buradayım der gibi.",
-  "duyulan": "Sanki sen dinlen ben buradayım der gibi.",
+  "yazi": "Sen dinlen, ben buradayım.",
+  "duyulan": "Sen dinlen, ben buradayım.",
   "hata": 0,
-  "sure": 2.74,
-  "uygun": true
+  "sure": 1.92,
+  "uygun": true,
+  "tek_basina": true
  },
  "008": {
   "yazi": "Akşam olunca ikisi yan yana oturup gün batımını izlediler.",
@@ -64,10 +66,11 @@
   "uygun": true
  },
  "009": {
-  "yazi": "Ama hâlâ biraz üzgünler, çünkü sen hâlâ videoyu beğenmedin.",
-  "duyulan": "Ama hala biraz üzgünler çünkü sen hala videoyu beğenmedin.",
+  "yazi": "Horoz çok yoruldu, bir beğeniyle ona güç ver.",
+  "duyulan": "Horoz çok yoruldu. Bir beğeniyle ona güç ver.",
   "hata": 0,
-  "sure": 4.4,
-  "uygun": true
+  "sure": 4.26,
+  "uygun": true,
+  "tek_basina": true
  }
 }

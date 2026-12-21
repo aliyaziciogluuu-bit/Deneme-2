@@ -187,3 +187,7 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 20.12.2026 00:27 vidIQ find_broll: 4 arama × 1 kredi = 4 kredi (anne kedi taşıma, elle beslenen yavrular, battaniyede emziren anne, battaniyeye sarılı yavru köpek). 30 kredi onayından kullanılan toplam 10, kalan 20.
 | 20.12.2026 00:36 | m14 anne köpek, m15 sarı kedi, m16 yağmur köpek | Kling 2.5 metinden video 6×5 sn (kanal sahibi onayı 2,1 $) + vidIQ find_broll 7 arama (30 kredi onayından; toplam 17, kalan 13) | ≈2,10 $ + 7 kredi |
 - 20.12.2026 14:05 vidIQ channel_videos (Avlu Shorts listesi): 5 kredi — kanal sahibi onayı "Evet harca".
+- 21.12.2026 10:50 KARAR (kanal sahibi): Ocak 2027 aylık bütçe tavanı **60 $**.
+| 21.12.2026 13:19 | m9, m10, m11, m12 komik Melo | tekrar eden cümleler yeniden yazıldı: 11 cümle + 3 tekrar seslendirme (kanal sahibi onayı 0,15 $); müzikler Freesound CC0 (ücretsiz) | ≈0,14 $ |
+| 21.12.2026 18:01 | m17 yaşlı köpek (barınak) | vidIQ find_broll 6 arama (30 kredi onayından; toplam 23, kalan 7) | 6 kredi |
+| 21.12.2026 19:21 | m17 yaşlı köpek (barınak) | Kling 2.5 3×5 sn (kanal sahibi onayı 1,15 $) + seslendirme 8 cümle + 2 tekrar; müzik Freesound CC0 | ≈1,17 $ |

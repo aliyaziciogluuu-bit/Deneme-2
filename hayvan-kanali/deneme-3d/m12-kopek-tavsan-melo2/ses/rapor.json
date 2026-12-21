@@ -7,11 +7,12 @@
   "uygun": true
  },
  "001": {
-  "yazi": "Tavşanın korkup kaçacağını sanırsın ama tam tersi oldu.",
-  "duyulan": "Tavşanın korkup kaçacağını sanırsın ama tam ters oldu.",
-  "hata": 1,
-  "sure": 3.06,
-  "uygun": true
+  "yazi": "Ama tavşan hiç korkmadı.",
+  "duyulan": "Ama tavşan hiç korkmadı.",
+  "hata": 0,
+  "sure": 2.06,
+  "uygun": true,
+  "tek_basina": true
  },
  "002": {
   "yazi": "Önce birbirlerinin peşinden koşup oyun oynadılar.",
@@ -35,11 +36,12 @@
   "uygun": true
  },
  "005": {
-  "yazi": "Tavşan da arka ayaklarının üstünde dikilip yanında kaldı, sanki tamam anlaştık der gibi.",
-  "duyulan": "Tavşanda arka ayaklarının üstünde dikilip yanında kaldı sanki, tamam anlaştık der gibi.",
+  "yazi": "Tavşan da arka ayaklarının üstünde dikilip yanından hiç ayrılmadı.",
+  "duyulan": "Tavşan da arka ayaklarının üstünde dikilip yanından hiç ayrılmadı.",
   "hata": 0,
-  "sure": 4.7,
-  "uygun": true
+  "sure": 5.44,
+  "uygun": true,
+  "tek_basina": true
  },
  "006": {
   "yazi": "Başka bir yavru da koşa koşa kameraya geldi.",
@@ -56,10 +58,11 @@
   "uygun": true
  },
  "008": {
-  "yazi": "Ama hâlâ biraz üzgünler, çünkü sen hâlâ videoyu beğenmedin.",
-  "duyulan": "Ama hala biraz üzgünler çünkü sen hala videoyu beğenmedin.",
+  "yazi": "Bu ikilinin dostluğuna bir beğeni de senden gelsin.",
+  "duyulan": "Bu ikilinin dostluğuna bir beğeni de senden gelsin.",
   "hata": 0,
-  "sure": 3.44,
-  "uygun": true
+  "sure": 2.88,
+  "uygun": true,
+  "tek_basina": true
  }
 }
