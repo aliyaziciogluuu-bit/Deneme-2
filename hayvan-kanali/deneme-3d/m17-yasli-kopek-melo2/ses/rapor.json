@@ -1,0 +1,60 @@
+{
+ "000": {
+  "yazi": "Bu yaşlı köpek, barınaktaki en eski sakindi.",
+  "duyulan": "Bu yaşlı köpek, barınaktaki en eski sakindi.",
+  "hata": 0,
+  "sure": 3.16,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Gelenler hep genç ve oyuncu köpekleri seçip götürüyordu.",
+  "duyulan": "Gelenler hep genç ve oyuncu köpekleri seçip götürüyordu.",
+  "hata": 0,
+  "sure": 3.16,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "O da köşesine kıvrılıp sessizce sırasını bekledi.",
+  "duyulan": "O da köşesine kıvrılıp, sessizce sırasını bekledi.",
+  "hata": 0,
+  "sure": 3.36,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Bir sabah bir kadın tam onun önünde durdu ve elini uzattı.",
+  "duyulan": "Bir sabah bir kadın tam onun önünde durdu ve elini uzattı.",
+  "hata": 0,
+  "sure": 4.5,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Yaşlı köpek başını yavaşça o sıcak avuca yasladı.",
+  "duyulan": "Yaşlı köpek başını yavaşça o sıcak avuca yasladı.",
+  "hata": 0,
+  "sure": 3.3,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Eve giderken açık camdan esen rüzgârın tadını çıkardı.",
+  "duyulan": "Eve giderken açık camdan esen rüzgarın tadını çıkardı.",
+  "hata": 0,
+  "sure": 4.32,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "006": {
+  "yazi": "Şimdi onu her gün bekleyen bir ailesi ve yumuşacık bir yatağı var.",
+  "duyulan": "Şimdi onu her gün bekleyen bir ailesi ve yumuşacık bir yatağı var.",
+  "hata": 0,
+  "sure": 4.58,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "007": {
+  "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar.",
+  "duyulan": "Ekrana çift tıkladığınızdaysa bir pati çıkar.",
+  "hata": 0,
+  "sure": 2.46,
+  "uygun": true
+ }
+}

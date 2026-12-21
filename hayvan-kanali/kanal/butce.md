@@ -190,3 +190,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 21.12.2026 10:50 KARAR (kanal sahibi): Ocak 2027 aylık bütçe tavanı **60 $**.
 | 21.12.2026 13:19 | m9, m10, m11, m12 komik Melo | tekrar eden cümleler yeniden yazıldı: 11 cümle + 3 tekrar seslendirme (kanal sahibi onayı 0,15 $); müzikler Freesound CC0 (ücretsiz) | ≈0,14 $ |
 | 21.12.2026 18:01 | m17 yaşlı köpek (barınak) | vidIQ find_broll 6 arama (30 kredi onayından; toplam 23, kalan 7) | 6 kredi |
+| 21.12.2026 19:21 | m17 yaşlı köpek (barınak) | Kling 2.5 3×5 sn (kanal sahibi onayı 1,15 $) + seslendirme 8 cümle + 2 tekrar; müzik Freesound CC0 | ≈1,17 $ |
