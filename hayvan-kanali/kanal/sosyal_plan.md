@@ -62,3 +62,5 @@ Kanal sahibi: "Tiktok hesabı olabilir", "Instagramda olabilir". Aynı Shorts vi
 - 3 Aralık ~13:47: z3 kene TikTok ve Instagram'da paylaşıldı (kanal sahibi: 'Yükledim'). ~1 saat sonra ekran görüntüsü istenecek.
 - 16.12.2026 21:19 YouTube semender Shorts 'Semenderin Derisi Neden Hep Islak?': ilk yorum ("İlllkkkkk yorum😊"); kanal sahibi cevapladı: "İlk yorum senden, teşekkürler! 😊 Sen hiç yağmurdan sonra semender gördün mü?" (kalp + beğeni önerildi).
 - 22.12.2026 01:21 — Instagram (avludakikomsular) vidIQ'ya bağlandı, yayın yetkili (canPublish true, içgörü izni var). Melo'ları Reels olarak planlama önerildi; onay bekleniyor.
+- 22.12.2026 01:22 — Instagram Reels taslakları (vidIQ, onay bekliyor): ördek 22 Ara 18:00 (1e789428), kediler 22 Ara 21:00 (c464fcd3), köpek–tavşan 23 Ara 21:00 (4c9bb461), iki köpek 24 Ara 18:00 (821db316), kaniş 24 Ara 21:00 (c75a77ed). Açıklamanın ilk satırı soru + kısa hikâye + künye + etiket. Ördek/kediler için Instagram "Yapay zekâ bilgisi" etiketi kanal sahibine soruldu.
+- 22.12.2026 01:22 — vidIQ yardımcı betiği: scratchpad/vidiq_aktar.sh <dosya> <boyut> <imzalı_url> <uploadId>.
