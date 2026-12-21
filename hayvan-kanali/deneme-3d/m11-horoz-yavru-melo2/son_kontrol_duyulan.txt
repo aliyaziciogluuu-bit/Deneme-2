@@ -1,10 +1,10 @@
 000 fark=0 | Bu yavru köpek kendine arkadaş olarak bir horoz seçti. || Bu yavru köpek kendine arkadaş olarak bir horoz seçti.
-001 fark=0 | Horozun onu kovalayacağını sanırsın ama tam tersi oldu. || Horoz'un onu kovalayacağını sanırsın ama tam tersi oldu.
-002 fark=3 | Horoz onu sırtına alıp yürüyüşe çıkardı. || horozonu sırtını alıp yürüyüşe çıkardı. || large-v3: Horozonu sırtına alıp yürüyüşe çıkardı.
+001 fark=0 | Herkes horozun onu kovalamasını bekliyordu, ama horozun başka planları vardı. || Herkes Horoz'un onu kovalamasını bekliyordu ama Horoz'un başka planları vardı.
+002 fark=3 | Horoz onu sırtına alıp yürüyüşe çıkardı. || horozonu sırtını alıp yürüyüşe çıkardı. || large-v3: Horoz onu sırtına alıp yürüyüşe çıkardı.
 003 fark=0 | Daha hızlı, daha hızlı! || Daha hızlı daha hızlı
 004 fark=0 | Ama yol uzayınca horoz pes edip yere çöktü. || Ama yol uzayınca horoz pes edip yere çöktü.
 005 fark=0 | Tamam, ben bittim! || Tamam ben bittim.
 006 fark=1 | Yavru da inip hemen horozun ayaklarının dibine kıvrıldı. || Yavru da inip hemen horozun ayaklarının dibine kıvırıldı. || large-v3: Yavru da inip hemen horozun ayaklarının dibine kıvrıldı.
-007 fark=0 | Sanki sen dinlen, ben buradayım der gibi. || Sanki sen dinlen ben buradayım der gibi.
+007 fark=0 | Sen dinlen, ben buradayım. || Sen dinlen, ben buradayım.
 008 fark=0 | Akşam olunca ikisi yan yana oturup gün batımını izlediler. || Akşam olunca ikisi yan yana oturup gün batımını izlediler.
-009 fark=0 | Ama hâlâ biraz üzgünler, çünkü sen hâlâ videoyu beğenmedin. || Ama hala biraz üzgünler çünkü sen hala videoyu beğenmedin.
+009 fark=0 | Horoz çok yoruldu, bir beğeniyle ona güç ver. || Horoz çok yoruldu. Bir beğeniyle ona güç ver.
