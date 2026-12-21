@@ -32,3 +32,8 @@ başlıkta duygu kancası; kazanan sahneyi numaralı seri yapma; 1,5–3 saatlik
 - Calmed By Nature "Christmas at the Train Station Cafe [NO AI]" +76 bin; Lofi Girl "christmas lofi 🎄 8 hours" +128 bin.
 - Nişte "[NO AI]" etiketi yükseliyor. Bizim içeriğimiz yapay zekâ ile üretildiği için bu etiket kullanılmaz (kural 11 zaten yasaklıyor).
 - Bu haftanın en güçlü bileşimi: Noel + piyano/caz + belirli bir yer (yatak odası, kafe, kulübe). Deney 1 kararı 23 Aralık'ta.
+
+## 21 Aralık 2026 – strateji oturumundan rakip taraması (bilgi)
+- Lofi Girl "cozy winter music ❄️" +227 bin. Calmed By Nature tren istasyonu kafesi +91 bin (üç taramadır büyüyor). Cozy Dream Window'un piyanolu kış yatak odası +6 bin (bizim 35 bu akşam yayında).
+- Yeni patlayanlar: "Deep Sleep & Relaxation ❄️ Cozy Christmas Window", "No Ads🔥Cozy Christmas Ambience: Snowstorm Outside, Cozy Fireplace Inside".
+- Ders: Noel ilgisi 25 Aralık'a kadar, sonra kış ve yılbaşı temaları öne çıkıyor. "Dışarıda fırtına, içeride sıcak" karşıtlığı güçlü bir başlık kalıbı (33'ün "Blizzard Outside" başlığı buna uyuyor). [NO AI] etiketi kullanılmaz.
