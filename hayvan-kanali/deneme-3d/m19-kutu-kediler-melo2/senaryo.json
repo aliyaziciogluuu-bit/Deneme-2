@@ -1,0 +1,145 @@
+{
+ "dikey": true,
+ "baslik": "Yağmurda Kutuda Bulunan Yavru Kediler 🥺🐱 #shorts",
+ "aciklama": "Yağmurlu bir gecede ıslak bir kutuda bulunan yavru kediler sıcak bir yuvaya kavuştu.\nBu video temsilî bir hikâyedir; kutu ve havlu sahneleri yapay zekâ ile canlandırılmıştır, diğer görüntüler gerçek kedilere aittir.\n\nGörüntüler (Pexels lisansı): Abdullah Öğük, Sandeep Solanki\nMüzik: \"Sad Violin Piano Music\" – rahulsawla_ (Freesound), CC0\n\n#shorts #kedi #yavrukedi #sahiplen #iyilik #hayvanlar #avludakikomşular",
+ "etiketler": [
+  "yavru kedi",
+  "sokak kedisi",
+  "kedi sahiplenme",
+  "kedi kurtarma",
+  "hayvan hikayesi",
+  "duygusal hayvan",
+  "shorts"
+ ],
+ "beyan": "Kutu ve havlu sahneleri (2 klip) yapay zekâ ile üretilmiştir; diğer görüntüler gerçek kedilerin Pexels videolarıdır; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "duygu_keman_piyano3",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Sen olsan bu yavruları eve götürür müydün? 🥺🐱 Kedi seven bir arkadaşını etiketle ❤️",
+ "sahneler": [
+  {
+   "ad": "Anne Kedi Yavrularını Kapıya Bıraktı… Sonra Bakın Ne Oldu 🥺🐱 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Yağmurlu bir gecede, ıslak bir kutunun içinden bu minik yüz yardım ister gibi baktı."
+    },
+    {
+     "yazi": "Hemen yanında da titreyen küçük kardeşi vardı."
+    },
+    {
+     "yazi": "O gece biri onları eve götürdü, tek tek havluyla kuruladı."
+    },
+    {
+     "yazi": "Minik yavru sıcaklığı hissedince kocaman esnedi."
+    },
+    {
+     "yazi": "Ertesi sabah ilk iş evdeki kutulara tırmanmaya kalktılar."
+    },
+    {
+     "yazi": "En cesuru da kendinden büyük bir topla güreşe tutuştu."
+    },
+    {
+     "yazi": "Şimdi yağmurdan uzakta, yumuşacık battaniyeli bir yuvaları var."
+    },
+    {
+     "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ok": {
+   "uc": [
+    0.5,
+    0.42
+   ],
+   "kuyruk": [
+    0.82,
+    0.22
+   ],
+   "sure": 2.2
+  },
+  "ikonlar": [
+   {
+    "cumle": 0,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 2,
+    "tur": "emoji",
+    "e": "❤️",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 3,
+    "tur": "emoji",
+    "e": "😂",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 5,
+    "tur": "emoji",
+    "e": "😂",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 6,
+    "tur": "emoji",
+    "e": "❤️",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 200
+   }
+  ],
+  "son": {
+   "cumle": 7,
+   "tur": "pati"
+  }
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.1,
+ "bitis_sn": 1.4,
+ "muzik_db": -5,
+ "muzik_oran": 2
+}

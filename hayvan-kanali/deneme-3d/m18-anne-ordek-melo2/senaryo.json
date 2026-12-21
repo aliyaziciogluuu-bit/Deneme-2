@@ -1,0 +1,133 @@
+{
+ "dikey": true,
+ "baslik": "Anne Ördek Yavrularıyla Yolda Mahsur Kaldı 🥺🦆 #shorts",
+ "aciklama": "Göle gitmek için caddeyi geçmesi gereken anne ördeğin önünde bir araba durdu.\nBu video temsilî bir hikâyedir; cadde sahneleri yapay zekâ ile canlandırılmıştır, diğer görüntüler gerçek ördeklere aittir.\n\nGörüntüler (Pexels lisansı): Taiz Vyas, Physical Pixel\nMüzik: \"Cottagecore\" – lindseysewell (Freesound), CC0\n\n#shorts #ördek #anneördek #yavruördek #iyilik #hayvanlar #avludakikomşular",
+ "etiketler": [
+  "anne ördek",
+  "yavru ördek",
+  "ördek ailesi",
+  "hayvan hikayesi",
+  "iyilik",
+  "duygusal hayvan",
+  "shorts"
+ ],
+ "beyan": "Kaldırım ve cadde sahneleri (2 klip) yapay zekâ ile üretilmiştir; diğer görüntüler gerçek ördeklerin Pexels videolarıdır; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "neseli_kir",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Sen olsan arabanı durdurur muydun? 🦆❤️ Bunu iyiliği seven bir arkadaşınla paylaş",
+ "sahneler": [
+  {
+   "ad": "Anne Kedi Yavrularını Kapıya Bıraktı… Sonra Bakın Ne Oldu 🥺🐱 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Bu anne ördek, yavrularıyla birlikte kaldırımın kenarında mahsur kaldı."
+    },
+    {
+     "yazi": "Göle gitmek için caddeyi geçmeleri gerekiyordu, ama arabalar hiç durmuyordu."
+    },
+    {
+     "yazi": "Anne ördek sağına soluna bakıp yardım ister gibi bekledi."
+    },
+    {
+     "yazi": "Sonra bir araba tam önlerinde yavaşça durdu."
+    },
+    {
+     "yazi": "Anne ördek hiç acele etmeden yavrularını karşıya geçirdi."
+    },
+    {
+     "yazi": "Geride kalan yavrular da koşa koşa annelerine yetişti."
+    },
+    {
+     "yazi": "Az sonra hep birlikte serin suya kavuştular."
+    },
+    {
+     "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ok": {
+   "uc": [
+    0.5,
+    0.42
+   ],
+   "kuyruk": [
+    0.82,
+    0.22
+   ],
+   "sure": 2.2
+  },
+  "ikonlar": [
+   {
+    "cumle": 2,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 3,
+    "tur": "emoji",
+    "e": "❤️",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 5,
+    "tur": "emoji",
+    "e": "😍",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 6,
+    "tur": "emoji",
+    "e": "❤️",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 200
+   }
+  ],
+  "son": {
+   "cumle": 7,
+   "tur": "pati"
+  }
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.1,
+ "bitis_sn": 1.4,
+ "muzik_db": -5,
+ "muzik_oran": 2
+}
