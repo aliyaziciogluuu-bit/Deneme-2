@@ -1,6 +1,6 @@
-# Otomatik bekçi raporu – 20.12.2026 06:45
+# Otomatik bekçi raporu – 21.12.2026 06:45
 
-Boş disk: 38.4 GB
+Boş disk: 38.3 GB
 
 ### 00-fragman
 - YAPILACAK: uzun: video yok → üretim hattı
