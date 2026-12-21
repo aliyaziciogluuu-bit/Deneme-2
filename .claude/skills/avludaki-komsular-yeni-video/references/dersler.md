@@ -587,3 +587,4 @@ Kaynak: kanal/veri/melo_biso_15shorts_2026-12-18.md (15 video sahne sahne + 52 k
 ## Melo özgünlük kararı (21.12.2026 10:50, kanal sahibi)
 - İzlenen Melo hikâye formatı değiştirilmez (yapı, anlatım, kapanış aynı).
 - Değişebilecek iki şey: her videoda farklı müzik; daha az bilinen (çok kullanılmamış) görüntüler. Aynı stok klip birden çok videoda kullanılmaz.
+- (21.12.2026 10:59) Müzik: aynı parça art arda videolarda kullanılmaz (6 Melo'da birebir aynı parça vardı). Duygu aynı (hüzünlü → piyano/keman havası, komik → neşeli), parça her videoda farklı; yalnız ücretsiz/telifsiz.
