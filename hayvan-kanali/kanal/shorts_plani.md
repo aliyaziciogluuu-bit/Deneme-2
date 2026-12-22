@@ -343,3 +343,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 22.12.2026 21:08 — m24 karda kavuşma 17 sn HAZIR (Pexels Martina Tomšič 4010683, koşu anı ağır çekim; müzik For Her – MusicByMisterbates CC0; 15/15, 14,8 sn). Duygu/kavuşma kalıbı; yayın saati kanal sahibinde. vidIQ find_broll 5 kredi.
 - 22.12.2026 21:13 — Kanal sahibi m24 karda kavuşmayı BEĞENMEDİ (RET 1). m23 kapı da onay almadı (6,5/10). İkisi de yayınlanmayacak; ders: Pexels sahnelenmiş çekimleri duygu taşımıyor.
 - 22.12.2026 21:19 — KARAR (kanal sahibi): m22 anne labrador 26 Ara yerine BU AKŞAM 22.12 22:00 (YouTube + Instagram). vidIQ yüklendi (upload ab38f35c), taslak postId 93ff76be-205f-4be4-b644-f5de3b0b98af hazır; yayın onayı bekleniyor. 26 Ara 21:00 boşaldı.
+- 22.12.2026 21:21 — PLANLANDI (kanal sahibi onayı): m22 anne labrador YouTube J4QrmFEgnnY 22.12 22:00 public; Instagram 22:00 planlı. 22:02 sabit yorum hatırlatması kuruldu.
