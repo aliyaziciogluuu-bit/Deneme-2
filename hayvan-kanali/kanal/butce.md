@@ -205,3 +205,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 22.12.2026 20:38 — vidIQ watch_shortform 10 kredi (onaylı): Pawprints of Hope analizi.
 - 22.12.2026 21:08 — vidIQ find_broll 5 arama = 5 kredi (kavuşma/duygu görüntüsü; onaylı)
 - 22.12.2026 21:44 — vidIQ find_broll 5 arama = 5 kredi (labrador tarzı şefkat görüntüsü; onaylı). Bugün toplam vidIQ kredi: 50.
+- 22.12.2026 21:55 — vidIQ find_broll 5 arama = 5 kredi ('ayrılmaz ikili'; onaylı). Bugün toplam vidIQ: 55 kredi.
