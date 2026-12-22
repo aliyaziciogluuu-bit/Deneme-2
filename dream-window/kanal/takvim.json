@@ -164,11 +164,8 @@
     "not": "Haftalık tutma verisini (K3) Claude Windsor'dan kendisi çekiyor; ekran görüntüsü gerekmez."
   },
   "2026-12-31": {
-    "shorts": [
-      "14-new-year-loft",
-      "shorts2"
-    ],
-    "not": "Bu Shorts'u yüklerken İlgili video olarak Yılbaşı çatı katı 8 saatlik videosunu seç (o video yayında)."
+    "not": "Yılbaşı POV Shorts'u (qqFI-YXKqtk) Claude tarafından vidIQ ile yüklendi, 19:30'da yayınlanacak. vidIQ İlgili video bağlayamıyor: bugün Studio'da bu Shorts'a İlgili video olarak Yılbaşı çatı katı 8 saatlik videosunu bağla.",
+    "planli_shorts": true
   },
   "2027-01-01": {
     "shorts": [
