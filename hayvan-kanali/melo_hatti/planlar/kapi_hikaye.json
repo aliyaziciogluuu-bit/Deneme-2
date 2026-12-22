@@ -1,0 +1,37 @@
+{
+ "eski": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m20-serce-melo2",
+ "yeni": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m23-kapi-kopek-17sn",
+ "cumleler": [
+  "Sahibi köpeğine el salladı ve kapıyı kapattı.",
+  "Ama o camın arkasından gözünü ayırmadı.",
+  "Kapı aralanır aralanmaz burnunu içeri daldırdı.",
+  "Bakışları tek bir şey diyordu: Ben de geliyorum!",
+  "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+ ],
+ "senaryo": {
+  "baslik": "Kapıyı Kapattı, Köpeği Pes Etmedi 😂🐶 #shorts",
+  "sabit_yorum": "Senin köpeğin ya da kedin de seni kapıda bekler mi? 😂🐶 Hayvanı peşinden ayrılmayan bir arkadaşını etiketle",
+  "aciklama": "Sahibi kapıyı kapattı ama bu köpek pes etmeye hiç niyetli değildi.\nBu video temsilî bir hikâyedir; görüntüler gerçek bir köpeğe aittir.\n\nGörüntüler (Pexels lisansı): Martina Tomšič\nMüzik: \"Short Pizzicato Song\" – DanJFilms (Freesound), CC0\n\n#shorts #köpek #komikköpek #almankurdu #hayvanlar #avludakikomşular",
+  "etiketler": ["komik köpek", "alman kurdu", "köpek sevgisi", "sadık köpek", "komik hayvanlar", "shorts"],
+  "beyan": "Görüntülerin tamamı gerçek bir köpeğin Pexels videosudur; yapay zekâ görüntüsü yoktur; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "muzik": "komik_pizzicato_dan", "muzik_db": -5, "muzik_oran": 2,
+  "altyazi_y": 0.71
+ },
+ "melo": {
+  "surum": 2, "yazi_boy": 84, "altyazi": true, "imza": "@AvludakiKomsular", "vurgu_renk": [120, 200, 255],
+  "ok": {"uc": [0.55, 0.42], "kuyruk": [0.85, 0.15], "sure": 2.0, "renk": "sari"},
+  "ikonlar": [
+   {"cumle": 1, "tur": "yukleniyor", "xy": [0.5, 0.3], "ofs": 0.3, "sure": 2.4, "boy": 160},
+   {"cumle": 2, "tur": "emoji", "e": "😂", "xy": [0.78, 0.24], "ofs": 0.6, "sure": 2.2, "boy": 200},
+   {"cumle": 3, "tur": "emoji", "e": "🥺", "xy": [0.78, 0.24], "ofs": 0.4, "sure": 2.2, "boy": 200}
+  ],
+  "son": {"cumle": 4, "tur": "pati"}
+ },
+ "cekimler": [
+  [["/home/user/Deneme-2/hayvan-kanali/footage/p5221404.mp4", 0.0, 4.4, {"kx": 0.35, "kz": 1.5, "dolgu": 0.45}]],
+  [["/home/user/Deneme-2/hayvan-kanali/footage/p5221404.mp4", 4.3, 7.6, {"kx": 0.3, "kz": 1.5, "dolgu": 0.45}]],
+  [["/home/user/Deneme-2/hayvan-kanali/footage/p5221404.mp4", 7.5, 11.5, {"kx": 0.5, "kz": 1.5, "dolgu": 0.45}]],
+  [["/home/user/Deneme-2/hayvan-kanali/footage/p5221404.mp4", 11.4, 15.4, {"kx": 0.4, "kz": 1.5, "dolgu": 0.45}]],
+  [["/home/user/Deneme-2/hayvan-kanali/footage/p5221404.mp4", 15.0, 17.5, {"kx": 0.55, "kz": 1.5, "dolgu": 0.45}]]
+ ]
+}

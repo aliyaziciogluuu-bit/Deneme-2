@@ -1,0 +1,44 @@
+{
+ "eski": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m20-serce-melo2",
+ "yeni": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m25-anne-kedi-sefkat-melo2",
+ "cumleler": [
+  "Bu minik yavru, annesinin çenesinin altına sığınmıştı.",
+  "Annesi gözlerini yumdu ve onun minik başını yalamaya başladı.",
+  "Yavru kıpırdamadı, kocaman gözlerle yukarıya baktı.",
+  "Sonra annesi bir an durup bize baktı.",
+  "Ve yüzünü yavrusunun tüylerine gömdü.",
+  "Kalktığında bile onu bırakmadı, tam üstünde nöbet tuttu.",
+  "Çünkü annenin yanı, bir yavrunun tek gerçek yuvasıdır.",
+  "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+ ],
+ "senaryo": {
+  "baslik": "Annesi Yalarken Bu Yavrunun Gözlerine Bakın 🥺🐱 #shorts",
+  "sabit_yorum": "Annenin sana en sıkı sarıldığı anı hatırlıyor musun? 🥺❤️ Bu videoyu annene gönder",
+  "aciklama": "Annesi onu yalarken bu minik yavru kocaman gözlerle yukarı baktı.\nBu video temsilî bir hikâyedir; görüntüler gerçek bir anne kediye ve yavrusuna aittir.\n\nGörüntüler (Pexels lisansı): Alperen Bozkurt\nMüzik: \"Awesome Emotional Piano\" – Endersniper123 (Freesound), CC0\n\n#shorts #kedi #annekedi #yavrukedi #annesevgisi #hayvanlar #avludakikomşular",
+  "etiketler": ["anne kedi", "yavru kedi", "anne sevgisi", "sarman kedi", "duygusal hayvan", "hayvan hikayesi", "shorts"],
+  "beyan": "Görüntülerin tamamı gerçek bir anne kedi ve yavrusunun Pexels videosudur (hafif ağır çekim); yapay zekâ görüntüsü yoktur; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "muzik": "duygu_piyano_ender", "muzik_db": -6, "muzik_oran": 2,
+  "altyazi_y": 0.14
+ },
+ "melo": {
+  "surum": 2, "yazi_boy": 84, "altyazi": true, "imza": "@AvludakiKomsular", "vurgu_renk": [120, 200, 255],
+  "ok": {"uc": [0.4, 0.68], "kuyruk": [0.8, 0.4], "sure": 2.0, "renk": "kirmizi"},
+  "ikonlar": [
+   {"cumle": 1, "tur": "emoji", "e": "🥺", "xy": [0.82, 0.3], "ofs": 0.6, "sure": 2.2, "boy": 190},
+   {"cumle": 2, "tur": "daire", "xy": [0.42, 0.72], "ofs": 0.3, "sure": 2.0, "boy": 260},
+   {"cumle": 4, "tur": "emoji", "e": "❤️", "xy": [0.82, 0.3], "ofs": 0.5, "sure": 2.2, "boy": 190},
+   {"cumle": 6, "tur": "emoji", "e": "🥹", "xy": [0.82, 0.3], "ofs": 0.4, "sure": 2.4, "boy": 190}
+  ],
+  "son": {"cumle": 7, "tur": "pati"}
+ },
+ "cekimler": [
+  [["/home/user/Deneme-2/hayvan-kanali/footage/p19072439_yavas.mp4", 0.0, 3.5, {}]],
+  [["/home/user/Deneme-2/hayvan-kanali/footage/p19072439_yavas.mp4", 3.4, 8.0, {}]],
+  [["/home/user/Deneme-2/hayvan-kanali/footage/p19072439_yavas.mp4", 7.9, 13.6, {}]],
+  [["/home/user/Deneme-2/hayvan-kanali/footage/p19072439_yavas.mp4", 14.0, 17.6, {}]],
+  [["/home/user/Deneme-2/hayvan-kanali/footage/p19072439_yavas.mp4", 17.8, 21.8, {}]],
+  [["/home/user/Deneme-2/hayvan-kanali/footage/p19072439_yavas.mp4", 22.4, 25.4, {}]],
+  [["/home/user/Deneme-2/hayvan-kanali/footage/p19072439_yavas.mp4", 25.3, 27.7, {}]],
+  [["/home/user/Deneme-2/hayvan-kanali/footage/p19072439_yavas.mp4", 25.3, 27.7, {}]]
+ ]
+}

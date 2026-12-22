@@ -1,0 +1,42 @@
+{
+ "eski": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m20-serce-melo2",
+ "yeni": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m25-yolda-yavrular-melo2",
+ "cumleler": [
+  "Bu üç minik yavru, asfaltın ortasında tek başına kalmıştı.",
+  "Turuncu olanı büzülmüş, diğerleri sağa sola bakınıyordu.",
+  "Sonra yolun ucundan bir kedi belirdi.",
+  "Gelen anneleriydi; yavrularının hepsini kokladı.",
+  "Sonra birini ensesinden ağzına aldı ve götürdü.",
+  "Geride kalan ikisi, annelerinin geri dönmesini bekliyor.",
+  "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+ ],
+ "senaryo": {
+  "baslik": "Yolda Tek Başına Kalan 3 Yavru… Sonra Gelen Kim? 🥺🐱 #shorts",
+  "sabit_yorum": "Sence anne kedi diğer iki yavru için geri döndü mü? 🥺🐱 Kedi seven bir arkadaşını etiketle ❤️",
+  "aciklama": "Asfaltın ortasında tek başına kalan üç minik yavru… ve gelen anne.\nBu video temsilî bir hikâyedir; görüntüler gerçek bir anne kediye ve yavrularına aittir.\n\nGörüntüler (Pexels lisansı): SweeMing YOUNG\nMüzik: \"Awesome Emotional Piano\" – Endersniper123 (Freesound), CC0\n\n#shorts #kedi #annekedi #yavrukedi #annesevgisi #hayvanlar #avludakikomşular",
+  "etiketler": ["anne kedi", "yavru kedi", "anne sevgisi", "sokak kedileri", "duygusal hayvan", "hayvan hikayesi", "shorts"],
+  "beyan": "Görüntülerin tamamı gerçek bir anne kedi ve yavrularının Pexels videosudur (taşıma anı ve son ağır çekim); yapay zekâ görüntüsü yoktur; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "muzik": "duygu_piyano_ender", "muzik_db": -6, "muzik_oran": 2,
+  "altyazi_y": 0.71
+ },
+ "melo": {
+  "surum": 2, "yazi_boy": 84, "altyazi": true, "imza": "@AvludakiKomsular", "vurgu_renk": [120, 200, 255],
+  "ok": {"uc": [0.3, 0.55], "kuyruk": [0.6, 0.2], "sure": 2.0, "renk": "kirmizi"},
+  "ikonlar": [
+   {"cumle": 1, "tur": "emoji", "e": "🥺", "xy": [0.78, 0.24], "ofs": 0.4, "sure": 2.2, "boy": 200},
+   {"cumle": 2, "tur": "daire", "xy": [0.5, 0.3], "ofs": 0.8, "sure": 2.0, "boy": 220},
+   {"cumle": 3, "tur": "emoji", "e": "❤️", "xy": [0.78, 0.24], "ofs": 0.6, "sure": 2.2, "boy": 200},
+   {"cumle": 5, "tur": "emoji", "e": "🥹", "xy": [0.78, 0.24], "ofs": 0.4, "sure": 2.4, "boy": 200}
+  ],
+  "son": {"cumle": 6, "tur": "pati"}
+ },
+ "cekimler": [
+  [["/home/user/Deneme-2/hayvan-kanali/footage/p16571449_yavas.mp4", 0.0, 4.0, {"kx": 0.3, "kz": 1.5, "dolgu": 0.45}]],
+  [["/home/user/Deneme-2/hayvan-kanali/footage/p16571449_yavas.mp4", 3.9, 8.0, {"kx": 0.3, "kz": 1.5, "dolgu": 0.45}]],
+  [["/home/user/Deneme-2/hayvan-kanali/footage/p16571449_yavas.mp4", 7.9, 11.5, {"kx": 0.3, "kz": 1.5, "dolgu": 0.45}]],
+  [["/home/user/Deneme-2/hayvan-kanali/footage/p16571449_yavas.mp4", 11.4, 17.0, {"kx": 0.3, "kz": 1.5, "dolgu": 0.45}]],
+  [["/home/user/Deneme-2/hayvan-kanali/footage/p16571449_yavas.mp4", 16.9, 23.3, {"kx": 0.3, "kz": 1.5, "dolgu": 0.45}]],
+  [["/home/user/Deneme-2/hayvan-kanali/footage/p16571449_yavas.mp4", 23.2, 25.5, {"kx": 0.3, "kz": 1.5, "dolgu": 0.45}]],
+  [["/home/user/Deneme-2/hayvan-kanali/footage/p16571449_yavas.mp4", 25.4, 27.5, {"kx": 0.3, "kz": 1.5, "dolgu": 0.45}]]
+ ]
+}

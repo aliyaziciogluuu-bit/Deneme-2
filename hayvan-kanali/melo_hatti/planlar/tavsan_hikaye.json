@@ -1,0 +1,207 @@
+{
+ "eski": "m7-kanis-dans",
+ "yeni": "m12-kopek-tavsan-melo2",
+ "cumleler": [
+  "Bu yavru köpek terasta bir tavşanla karşılaştı.",
+  "Tavşanın korkup kaçacağını sanırsın ama tam tersi oldu.",
+  "Önce birbirlerinin peşinden koşup oyun oynadılar.",
+  "Sonra yavru, tavşanın sırtına yaslanıp ona sıkıca sarıldı.",
+  "Sen artık benim kankamsın!",
+  "Tavşan da arka ayaklarının üstünde dikilip yanında kaldı, sanki tamam anlaştık der gibi.",
+  "Başka bir yavru da koşa koşa kameraya geldi.",
+  "Beni de oyuna alın!",
+  "Ama hâlâ biraz üzgünler, çünkü sen hâlâ videoyu beğenmedin."
+ ],
+ "senaryo": {
+  "baslik": "Yavru Köpek Tavşana Sarılıp Bırakmadı 🥺🐶🐰 #shorts",
+  "sabit_yorum": "Senin de böyle ayrılmaz bir dostun var mı? 🥺🐶🐰",
+  "aciklama": "Yavru köpek tavşanı görünce ne yaptı?\nGörüntüler gerçektir; yapay zekâ görüntüsü yoktur. Anlatım görüntüdeki anları yorumlar.\n\nGörüntüler (Pexels lisansı): maybe A\nMüzik: \"Ukulele Fun\" – draganov89 (Freesound), CC BY 4.0\n\n#shorts #köpek #tavşan #yavruköpek #hayvanlar #hayvandostluğu #avludakikomşular",
+  "etiketler": [
+   "yavru köpek",
+   "tavşan",
+   "köpek ve tavşan",
+   "hayvan dostluğu",
+   "sevimli hayvanlar",
+   "shorts"
+  ],
+  "beyan": "Görüntüler gerçek (Pexels; maybe A); yapay zekâ görüntüsü yok; seslendirme yapay zekâ ile yapılmıştır."
+ },
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   255,
+   120,
+   170
+  ],
+  "ok": {
+   "uc": [
+    0.5,
+    0.5
+   ],
+   "kuyruk": [
+    0.88,
+    0.14
+   ],
+   "sure": 2.2
+  },
+  "ikonlar": [
+   {
+    "cumle": 1,
+    "tur": "emoji",
+    "xy": [
+     0.22,
+     0.2
+    ],
+    "ofs": 0.8,
+    "sure": 2.2,
+    "boy": 200,
+    "e": "🥺"
+   },
+   {
+    "cumle": 7,
+    "tur": "emoji",
+    "xy": [
+     0.78,
+     0.2
+    ],
+    "ofs": 0.3,
+    "sure": 2.2,
+    "boy": 200,
+    "e": "😂"
+   },
+   {
+    "cumle": 8,
+    "tur": "emoji",
+    "xy": [
+     0.2,
+     0.13
+    ],
+    "ofs": 0.2,
+    "sure": 2.6,
+    "boy": 260,
+    "e": "👍"
+   },
+   {
+    "cumle": 8,
+    "tur": "emoji",
+    "xy": [
+     0.36,
+     0.08
+    ],
+    "ofs": 1.4,
+    "sure": 1.8,
+    "boy": 150,
+    "e": "💔"
+   }
+  ]
+ },
+ "cekimler": [
+  [
+   [
+    "../m12-kopek-tavsan-melo2/footage/px_tavsan.mp4",
+    8.5,
+    10.0,
+    {
+     "kz": 1.8,
+     "kx": 0.55,
+     "ky": 0.5
+    }
+   ],
+   [
+    "../m12-kopek-tavsan-melo2/footage/px_tavsan.mp4",
+    10.0,
+    11.7,
+    {
+     "kz": 1.8,
+     "kx": 0.62,
+     "ky": 0.5
+    }
+   ]
+  ],
+  [
+   [
+    "../m12-kopek-tavsan-melo2/footage/px_tavsan.mp4",
+    12.25,
+    13.4
+   ]
+  ],
+  [
+   [
+    "../m12-kopek-tavsan-melo2/footage/px_tavsan.mp4",
+    9.0,
+    11.6,
+    {
+     "kz": 1.5,
+     "kx": 0.58,
+     "ky": 0.5
+    }
+   ]
+  ],
+  [
+   [
+    "../m12-kopek-tavsan-melo2/footage/px_tavsan.mp4",
+    12.25,
+    13.4,
+    {
+     "kz": 1.35,
+     "ky": 0.4
+    }
+   ]
+  ],
+  [
+   [
+    "../m12-kopek-tavsan-melo2/footage/px_tavsan.mp4",
+    13.5,
+    15.0,
+    {
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "../m12-kopek-tavsan-melo2/footage/px_tavsan.mp4",
+    15.0,
+    16.7,
+    {
+     "kz": 1.35,
+     "ky": 0.55
+    }
+   ]
+  ],
+  [
+   [
+    "../m12-kopek-tavsan-melo2/footage/px_tavsan.mp4",
+    1.0,
+    3.0
+   ]
+  ],
+  [
+   [
+    "../m12-kopek-tavsan-melo2/footage/px_tavsan.mp4",
+    5.0,
+    6.3,
+    {
+     "kz": 1.25
+    }
+   ]
+  ],
+  [
+   [
+    "../m12-kopek-tavsan-melo2/footage/px_tavsan.mp4",
+    14.3,
+    16.7,
+    {
+     "kz": 1.45,
+     "ky": 0.55
+    }
+   ]
+  ]
+ ]
+}

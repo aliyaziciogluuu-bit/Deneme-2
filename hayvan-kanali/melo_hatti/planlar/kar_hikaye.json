@@ -1,0 +1,35 @@
+{
+ "eski": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m20-serce-melo2",
+ "yeni": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m24-karda-kavusma-17sn",
+ "cumleler": [
+  "Aylardır görüşmüyorlardı, acaba onu tanıyacak mıydı?",
+  "Ve köpek karların içinden fırlayıp kollarına atıldı!",
+  "Sevinçten havlıyor, yerinde duramıyordu.",
+  "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+ ],
+ "senaryo": {
+  "baslik": "Aylar Sonra Onu Görünce Köpek Ne Yaptı? 🥹🐶 #shorts",
+  "sabit_yorum": "Sence köpekler sahiplerini yıllar sonra bile tanır mı? 🥹🐶 Köpeğini çok seven bir arkadaşını etiketle ❤️",
+  "aciklama": "Aylar sonra karşılaştılar ve köpek onu görür görmez karların içinden fırladı.\nBu video temsilî bir hikâyedir; görüntüler gerçek bir köpeğe ve sahibine aittir.\n\nGörüntüler (Pexels lisansı): Martina Tomšič\nMüzik: \"For Her\" – MusicByMisterbates (Freesound), CC0\n\n#shorts #köpek #kavuşma #köpeksevgisi #duygusal #hayvanlar #avludakikomşular",
+  "etiketler": ["köpek kavuşma", "duygusal köpek", "köpek sevgisi", "sadık köpek", "hayvan hikayesi", "shorts"],
+  "beyan": "Görüntülerin tamamı gerçek bir köpeğin Pexels videosudur (koşu anı ağır çekim); yapay zekâ görüntüsü yoktur; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "muzik": "duygu_onun_icin_bates", "muzik_db": -7, "muzik_oran": 2,
+  "altyazi_y": 0.71
+ },
+ "melo": {
+  "surum": 2, "yazi_boy": 84, "altyazi": true, "imza": "@AvludakiKomsular", "vurgu_renk": [120, 200, 255],
+  "ikonlar": [
+   {"cumle": 0, "tur": "daire", "xy": [0.3, 0.47], "ofs": 0.2, "sure": 2.2, "boy": 200},
+   {"cumle": 0, "tur": "yukleniyor", "xy": [0.3, 0.33], "ofs": 1.6, "sure": 1.6, "boy": 140},
+   {"cumle": 1, "tur": "emoji", "e": "❤️", "xy": [0.78, 0.24], "ofs": 1.4, "sure": 2.0, "boy": 200},
+   {"cumle": 2, "tur": "emoji", "e": "🥹", "xy": [0.78, 0.24], "ofs": 0.3, "sure": 2.2, "boy": 200}
+  ],
+  "son": {"cumle": 3, "tur": "pati"}
+ },
+ "cekimler": [
+  [["/home/user/Deneme-2/hayvan-kanali/footage/p4010683_yavas.mp4", 0.0, 3.5, {"kx": 0.45, "kz": 1.5, "dolgu": 0.45, "zoom": [1.0, 1.0]}]],
+  [["/home/user/Deneme-2/hayvan-kanali/footage/p4010683_yavas.mp4", 3.4, 6.6, {"kx": 0.45, "kz": 1.5, "dolgu": 0.45, "zoom": [1.0, 1.0]}]],
+  [["/home/user/Deneme-2/hayvan-kanali/footage/p4010683_yavas.mp4", 6.5, 9.4, {"kx": 0.45, "kz": 1.5, "dolgu": 0.45, "zoom": [1.0, 1.0]}]],
+  [["/home/user/Deneme-2/hayvan-kanali/footage/p4010683_yavas.mp4", 9.3, 14.6, {"kx": 0.45, "kz": 1.5, "dolgu": 0.45, "zoom": [1.0, 1.0]}]]
+ ]
+}
