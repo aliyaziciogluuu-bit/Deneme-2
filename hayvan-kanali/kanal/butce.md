@@ -199,3 +199,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 22.12.2026 17:03 — ONAY (kanal sahibi): bir sonraki Melo'da vidIQ başlık puanı denenecek. Fiyat: vidiq_score_title 5 kredi/başlık; plan 3 başlık seçeneği = 15 kredi (tek video denemesi). Sonra kanal sahibine en yüksek puanlı başlık gösterilir.
 - 22.12.2026 17:04 — İPTAL (kanal sahibi): vidIQ başlık puanı denemesi (15 kredi) yapılmayacak. Başlık iyileştirmeyi kanal sahibi vidIQ uygulamasından ücretsiz yapıyor. Akış: vidIQ ile planlı yükleme → kanal sahibi uygulamada başlığı günceller → yeni başlığı kayda geçir.
 - 22.12.2026 19:43 — Melo 3 kazanan Shorts izleme: 30 vidIQ kredisi (kanal sahibi onaylı).
+- 22.12.2026 19:54 — Kesintisiz sahne araması: vidIQ find_broll 20 kredi (kanal sahibi onaylı, yeni arama bütçesi 20/20 kullanıldı).
