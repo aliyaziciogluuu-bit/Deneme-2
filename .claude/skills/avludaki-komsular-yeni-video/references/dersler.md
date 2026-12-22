@@ -600,3 +600,5 @@ Kaynak: kanal/veri/melo_biso_15shorts_2026-12-18.md (15 video sahne sahne + 52 k
 - Kural: kanal sahibinin elle yaptığı her iş için bağlı araçlarda (vidIQ, Windsor, Drive, zamanlanmış görev) bir kısayol varsa, sormasını beklemeden ilk fırsatta öner (ne, kaç dakika kazandırır, maliyeti). Yeni bir araç/yetenek görünce "kanal sahibinin hangi elle işini kaldırır?" diye bak.
 
 - 22.12.2026 16:51 — **ÖNERMEDEN ÖNCE VAR OLANA BAK:** Ayı videosu için "sabit yorum yaz" dedim, oysa 6 gün önce yazılmıştı. Bir öneri (sabit yorum, başlık, kapak) vermeden önce kayıtlara bak; kayıt yoksa "varsa" diye sor.
+
+- 22.12.2026 19:35 — **KAZANAN MELO DERSİ (m2b 16,9 B, m3b 15,0 B):** Kaybeden Melo'lar (m13–m16, 19 sa'te 3–43) kazananların hikâye iskeletini ve cümlelerini tekrar etti ("kapıya taşıdı → sanki lütfen içeri alın der gibi → ve kapı açıldı → mama → battaniye"); YouTube neredeyse hiç göstermedi. Yeni hikâye (m17) hemen 2,7 B. Kazananlar: gerçek görüntü ağırlıklı tek gerçek an, 26–33 sn, ilk cümlede acı durum, başlıkta duygu kelimesi önde + açık uç (vidIQ önerisi). Ayrıntı kanal/veri/kazanan_analiz_2026-12-22.md.
