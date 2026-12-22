@@ -598,3 +598,5 @@ Kaynak: kanal/veri/melo_biso_15shorts_2026-12-18.md (15 video sahne sahne + 52 k
 ## KOLAYLIĞI ÖNCEDEN SÖYLE (22.12.2026 01:28)
 - Kanal sahibi: "ben sormasam hiç söylemedin aslında video yüklemek cok kolaymis". vidIQ ile doğrudan yükleme haftalardır mümkündü, kanal sahibi elle yükledi.
 - Kural: kanal sahibinin elle yaptığı her iş için bağlı araçlarda (vidIQ, Windsor, Drive, zamanlanmış görev) bir kısayol varsa, sormasını beklemeden ilk fırsatta öner (ne, kaç dakika kazandırır, maliyeti). Yeni bir araç/yetenek görünce "kanal sahibinin hangi elle işini kaldırır?" diye bak.
+
+- 22.12.2026 16:51 — **ÖNERMEDEN ÖNCE VAR OLANA BAK:** Ayı videosu için "sabit yorum yaz" dedim, oysa 6 gün önce yazılmıştı. Bir öneri (sabit yorum, başlık, kapak) vermeden önce kayıtlara bak; kayıt yoksa "varsa" diye sor.
