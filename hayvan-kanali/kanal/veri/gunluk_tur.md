@@ -9,3 +9,4 @@
 | 22.12.2026 17:12 | ara (kimsesiz köpek) | – | – | Kimsesiz köpek ≈3,5 gün 15,0 B, +97 abone, %83,4. |
 | 22.12.2026 17:13 | ara (donmak üzere kedi) | – | – | Kedi Melo ≈3,5 gün 16,9 B, +230 abone, %74,9 (kanal rekoru). |
 | 22.12.2026 18:22 | ara (Studio) | 771 | – | Ördek 23 dk 18; yaşlı köpek 21,4 sa 2,7 B %62,3; 28 gün 88,8 B / 623 sa. |
+| 22.12.2026 21:53 | akşam | 774 | 101.580 | Sabaha göre +14 abone, +2.544 izlenme (kanal 100 B toplamı geçti). Instagram: ördek 18:00 ve kediler 21:00 Reels çıktı. Labrador 22:00 YouTube+IG planlı. Kredili video okuması yok (kanal sahibi kararı). |
