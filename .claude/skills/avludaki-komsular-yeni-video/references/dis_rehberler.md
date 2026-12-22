@@ -119,6 +119,84 @@ Burada yalnız mevcut kurallarımızda (dersler.md Melo bölümleri, baslik-kapa
 8. **Küçük kanallara bak:** rehbere göre en öğretici örnekler, normalin 10–1000 katı izlenen küçük kanal videoları. (kaynak: CY/retention-scripting-guide.md "Outlier Analysis Method")
 9. **Toplama yalnız herkese açık listeden yapılır.** Hiçbir hesapla giriş yapılmaz, kanal sahibinin şifresi kullanılmaz. (kaynak: YTA/yt-viral "Read, do not scrape")
 
+## H) Social Media Skills eklentisinden (22.12.2026)
+
+Hazırlandı: 22.12.2026 23:37 (İstanbul). Kaynak: social-media-skills eklentisi, 6 beceri (youtube-shorts, short-form-video-script, hook-writer, kling, storytelling-and-narrative, viral-reverse-engineering), yalnız SKILL.md ve references/*.md okundu. Kaynak kısaltması **SMS**. Metin kopyalanmadı, Türkçe özetlendi. A–G bölümlerinde ve kling_kurallari.md'de zaten olan maddeler alınmadı. Sayılar rehberin aktardığı üçüncü taraf rakamlarıdır, doğrulanmadı.
+
+### H1) Shorts / algoritma
+
+1. **Kaydırma oranı teşhisi:** Rehbere göre kaydırıp geçme oranı %10–30 sağlıklı, %40 üstü alarm. Kaydırma yüksek ama kalanların izleme grafiği iyiyse sorun hikâyede değil, **ilk karede ve kanca yazısındadır**; o durumda yalnız açılışı değiştir, gövdeye dokunma. (kaynak: SMS/youtube-shorts/shorts-algorithm-2026.md)
+2. **Format sabit, açı yeni:** Rehbere göre YouTube'un tekrar karşıtı sistemi şablonla üretilmiş, birbirine benzeyen yapay zekâ Shorts'larını bastırıyor ve "yeni bilgi" bekliyor. Melo yapısı aynı kalır; ama her videoda o hayvana özgü, ekranda görünen **en az bir yeni an** (önceki Melo'larda hiç olmamış bir davranış) bulunmalı ve kancada o kullanılmalı. (kaynak: SMS/youtube-shorts/the-retention-ladder.md "Rung 3")
+3. **Hacim yenilik getirmez:** Rehbere göre yenilik taşımayan ek video "nötr" değil, eksi sinyaldir. Günde 3'e geçiş kararında (~28 Ara) ölçüt sayı değil, üçüncü videonun da tamamen yeni hikâye ve yeni an taşıyabilmesi olmalı. (kaynak: SMS/youtube-shorts/shorts-algorithm-2026.md "Novelty is now mandatory")
+4. **Hikâye ölçüsü beğeni değil:** Duygusal hikâyede başarı; paylaşım, yorum **uzunluğu** ve profil ziyaretiyle ölçülür. 48 saat raporuna "ortalama yorum uzunluğu (kelime)" ve "profil/kanal ziyareti" satırı ekle; beğeni sayısı sona yazılır. (kaynak: SMS/storytelling-and-narrative/references/storytelling-2026-reality.md "Serialize + measure")
+5. **Rakamı uydurma, oranı doğal kaynaktan oku:** Kaydırma oranı, ortalama izlenme yüzdesi ve etkileşimli görüntüleme yalnız YouTube Studio'dan okunur; ekran görüntüsü yoksa raporda "veri yok" yazılır, tahmin yazılmaz. (kaynak: SMS/youtube-shorts/references/publishing-funnel-and-tools.md)
+
+### H2) Senaryo yapısı
+
+6. **Satır testi (kes-testi):** Gövdedeki her cümle üç işten birini yapmalı: dikkati tutmak, olayı ilerletmek ya da sonraki anı hazırlamak. Hiçbirini yapmayan cümle silinir; 8 cümlelik Melo'da her cümle bu testten tek tek geçirilir. (kaynak: SMS/short-form-video-script/references/script-anatomy-and-templates.md "The cut-test")
+7. **Üç izli satır biçimi:** Senaryo düz metin olarak değil, her cümle için **[süre] · görüntü · ekran yazısı/ikon · anlatım** satırı olarak yazılır. Böylece sessiz izleyicinin göreceği hâl ve hangi çekimin nereye düştüğü yazarken ortaya çıkar. (kaynak: SMS/short-form-video-script/references/script-anatomy-and-templates.md "The script format")
+8. **Sessiz izleme testi:** Rehbere göre izleyicinin büyük kısmı (~%80–85) sessiz izliyor. Yayından önce videoyu bir kez sesi kapalı izle: görüntü + altyazı + ikonlar hikâyeyi tek başına anlatıyor mu? Kanca sessizde oturmuyorsa ekran yazısı değişir. (kaynak: SMS/short-form-video-script/references/the-watch-framework.md "T — Two tracks")
+9. **Durgun ilk yarım saniyeyi kes:** Açılışın ilk ~0,5 sn'si hareketsiz ya da boşsa kurguda kırpılır; rehbere göre tek başına tutmayı belirgin artırıyor. (kaynak: SMS/youtube-shorts/references/hooks-retention-and-captions.md "Retention tactics")
+10. **Görsel CTA kısa kalır:** Rehbere göre 30 sn'lik Short'ta 3 sn'lik çağrı videonun ~%10'u eder. Ortadaki görsel abone+beğeni CTA'sı ekranda **en fazla ~2 sn** kalır ve anlatımı durdurmaz. (kaynak: SMS/youtube-shorts/references/hooks-retention-and-captions.md; SMS/short-form-video-script/references/the-watch-framework.md "H")
+11. **Grafikte sondaki yükseliş = döngü çalıştı:** İzleme grafiğinin son saniyelerinde yükseliş varsa döngü sözcüğü (C-5) işe yaramıştır; o videonun kanca–kapanış eşleşmesini örnek olarak deftere yaz. (kaynak: SMS/short-form-video-script/references/script-anatomy-and-templates.md "Reading the retention curve")
+
+### H3) Kanca
+
+12. **5–10 aday, farklı mekanizmalar:** Kanca tek seferde yazılmaz. 5–10 aday, her biri farklı bir mekanizmadan (merak, somutluk, ortadan başlama, olumsuzlama, kimlik, dönüşüm…) yazılır; çoğunun elenmesi beklenir. Bu, B'deki "iki aday" kuralının genişletilmiş hâlidir. (kaynak: SMS/hook-writer/references/scoring.md "The method")
+13. **Altı boyutlu puan, iki eleme kapısı:** Her aday 0–2 ile puanlanır: Boşluk, Somutluk, Doğruluk, Sığma (ilk 3 sn), Ses (kanal dili), Çekim ("yabancı biri sonraki anı görmek zorunda mı?"). **Doğruluk = 0 ya da Çekim = 0 olan aday puanı ne olursa olsun elenir.** (kaynak: SMS/hook-writer/references/scoring.md "The rubric")
+14. **Hızlı eleme sırası:** 1) Yabancı biri devamını ister mi? 2) Video bunu karşılıyor mu? 3) Somut mu? 4) Kanalın sesi mi? Herhangi birinde "hayır" çıkarsa aday ya düzeltilir ya atılır. (kaynak: SMS/hook-writer/references/scoring.md "A fast scoring pass")
+15. **Kanca videodan çıkarılır:** Önce görüntünün en güçlü öğesi bulunur (en şaşırtıcı an, en yüksek risk, en somut ayrıntı, en tanıdık an); kanca bu öğeden yazılır. Öğe zayıfsa sorun kancada değil, klip seçimindedir: daha güçlü bir an aranır. (kaynak: SMS/hook-writer/SKILL.md "Step 2", "Edge cases")
+16. **Görüneni adlandırmak kanca değildir:** "Bu bir yavru kedi" gibi gözün zaten gördüğünü söyleyen açılış boşluk açmaz. Anlatım görüneni anlatır ama ilk cümle görünen ayrıntıdan bir gerilim çıkarır ("Bu yavru üç gündür aynı kapının önünde."). (kaynak: SMS/hook-writer/references/scoring.md "Describing the asset")
+17. **Sonucu kancada verme:** İlk cümle kendi sorusunu cevaplarsa ("…ve sonunda annesini buldu") izlemenin nedeni kalmaz. Kavuşma, kurtuluş ya da komik dönüş kancada açıklanmaz, yalnız sezdirilir. (kaynak: SMS/hook-writer/references/scoring.md "Giving away the payoff")
+18. **Kimlik çağrısı kalıbı (B tablosuna ek):** Kancayı belli bir kişiye seslendir: "Evinde yaşlı bir köpek varsa bunu izle." Rehbere göre kişi kendisiyle ilgili olana hemen dikkat ediyor ve bu kalıp paylaşımı ("bu tam sen") besliyor, yani tek çağrımız "gönder" ile uyumlu. "Herkes" gibi geniş seslenme yasak. (kaynak: SMS/hook-writer/references/mechanisms.md "5. Identity / callout", "Choosing a mechanism")
+19. **Amaca göre mekanizma:** Erişim/paylaşım hedefleniyorsa hikâye, tanıdık somut an ve kimlik; yorum hedefleniyorsa soru. Melo'da hedef paylaşım olduğu için soru kalıbı (B-6) ikinci tercih kalır. (kaynak: SMS/hook-writer/references/mechanisms.md "Choosing a mechanism")
+
+### H4) Hikâye
+
+20. **Her videoda tek duygu hedefi:** Yazmadan önce videonun tek ana duygusu seçilir (ör. rahatlama, ait olma, gurur, gülme) ve plana yazılır. Komik an bu duyguya hizmet eder; iki ayrı ana duygu yarışmaz. (kaynak: SMS/storytelling-and-narrative/references/the-beats-framework.md "T — Tune the emotion")
+21. **Doruk yüksek uyarılmalı duygu olsun:** Rehbere göre (Berger & Milkman) hayranlık, gülme, coşku, ilham gibi bedeni harekete geçiren duygular paylaşılır; hafif hüzün ve sakin memnuniyet az paylaşılır. Melo'nun hüzünlü başı yalnız giriştir; doruk anı (kavuşma, ilk adım, komik dönüş) mutlaka yüksek uyarılmalı bir duyguya çıkmalı. (kaynak: SMS/viral-reverse-engineering/references/why-things-spread.md)
+22. **Paylaşım tetikleyicisini plana yaz:** Her plan "izleyici bunu kime, neden gönderir?" sorusuna tek cümle cevap içermeli (ör. "kedisi olan arkadaşına: bu tam onun kedisi"). Cevap yoksa video izlenir ama yayılmaz. (kaynak: SMS/viral-reverse-engineering/references/why-things-spread.md "Using the triggers")
+23. **Seriyi başlamadan bitir:** Tutan videodan seri çıkarılacaksa bölümlerin başı, ortası ve sonu yayından önce takvime yazılır; rehbere göre plansız seriler 2. bölümden sonra sönüyor. (kaynak: SMS/storytelling-and-narrative/references/arcs-formats-and-specifics.md "Serialized storytelling")
+
+### H5) Kling
+
+24. **Kalabalık sınırı:** Rehbere göre 5–6 özneden fazlası bulanıklaşıyor. Kling sahnesinde en fazla 3 hayvan; daha kalabalık yavru grubu (ör. 6 yavru) gerekiyorsa gerçek çekimden alınır. (kaynak: SMS/kling/references/kling-2026-capabilities.md "Honest weaknesses")
+25. **Sıvı, duman ve su zayıf:** Rehbere göre su, duman, sıvı fiziği güvenilmez. Banyo, yağmurdan ıslanma, süt içme gibi anlar Kling'e verilmez; gerekiyorsa gerçek görüntü bulunur. İnsan eli kareye girecekse yakın plan yapılmaz (parmaklar bozuluyor). (kaynak: SMS/kling/references/kling-2026-capabilities.md; SMS/kling/references/scope-and-tools.md)
+26. **Zincir uzunluğu:** Rehbere göre ardışık eklenen kliplerde kalite ~30–60 sn sonra bozuluyor. Son kareyi sonraki klibin başlangıcı yapma zinciri (Kling C-7) en fazla 3 klip sürsün; daha uzunsa zincir onaylı referans görselden yeniden başlatılır. (kaynak: SMS/kling/references/kling-2026-capabilities.md "Extension drift")
+27. **Yeniden üretim bütçesi:** Rehbere göre üretimlerin %40–60'ı yeniden üretim isteyebiliyor. Maliyet onayı istenirken Kling satırı "klip sayısı × ~1,5–2" ile hesaplanır (klip ≈0,35 $). (kaynak: SMS/kling/references/kling-2026-capabilities.md)
+28. **Sahne yapısı için 6 vuruş:** Rehbere göre Kling'in çok çekimli kancası şu sırayı kullanıyor: ortam → ayrıntı → açığa çıkış → tepki → doruk → kapanış. Kling B tablosundaki 6 klibi planlarken bu sıraya göre her klibe bir işlev adı ver. (kaynak: SMS/kling/references/motion-and-multishot-recipes.md "Recipes")
+
+### H6) Viral çözümleme (rakip ve kendi videolarımız)
+
+29. **Videoyu bağlantıdan izlediğini varsayma:** Çözümleme yalnız eldeki gözlenebilir veriyle yapılır: döküm (transkript), kare görüntüleri, ekran yazısı, görünen sayılar, kanal büyüklüğü, en beğenilen yorumlar. Görülmeyen kare ya da cümle uydurulmaz; raporda "göremediğim katman" ayrıca yazılır. (kaynak: SMS/viral-reverse-engineering/references/sourcing-the-content.md)
+30. **Yedi katman, her birine etiket:** Kanca, duygu, tutma yapısı, paketleme, konu/açı, paylaşım tetikleyicisi ve dağıtım etkenleri tek tek yazılır. Her katman şöyle etiketlenir: **SÜRÜCÜ**, **DESTEK**, **ETKİSİZ** ya da **KARIŞTIRICI** (kanal büyüklüğü, tek seferlik olay, şans). (kaynak: SMS/viral-reverse-engineering/references/deconstruction-framework.md)
+31. **Karşı-olgu testi:** Her öğe için "Bunu çıkarsam video yine tutar mıydı?" diye sorulur. Çıkınca videoyu çökerten öğe sürücüdür; genellikle yalnız 1–2 tanedir (çoğu zaman kanca + duygu). Müzik ya da konu gibi yüzeysel öğeler kopyalanmaz. (kaynak: SMS/viral-reverse-engineering/references/deconstruction-framework.md "Isolate the real driver")
+32. **Paylaşım nedeninin en iyi kanıtı yorumlardır:** Rakibin tutan Melo'sunda en çok beğenilen yorumlar okunur; insanlar paylaşma nedenini çoğu zaman açıkça yazar ("annemle izledik", "bizim kedi de böyle"). (kaynak: SMS/viral-reverse-engineering/references/sourcing-the-content.md "Top comments")
+33. **Hayatta kalan yanılgısı:** Yalnız tutan videolara bakılmaz. Aynı kalıbı taşıyıp tutmayan rakip videolarına da bakılır; kalıp onlarda da varsa sürücü o değildir. Tek tutan video bir hipotezdir; kural için en az 10 örnekte tekrar etmesi gerekir. (kaynak: SMS/viral-reverse-engineering/references/replicability-and-application.md)
+34. **Yöntem evet, kopya hayır:** Melo biso'dan alınan şey mekanizmadır (kanca türü, duygu sırası, efekt dili). Onun hikâyesi, cümlesi ya da sahne sırası "seri numarası kazınmış" biçimde alınmaz. Çıktımız belli bir Melo videosu olarak tanınabiliyorsa geri dön. (kaynak: SMS/viral-reverse-engineering/references/replicability-and-application.md "The ethics line")
+
+### H-alınmadı
+
+- **"İlk 30–60 dakika videonun kaderini belirler":** Kanalın kendi verisi tersini gösteriyor (ilk saatler yanıltıcı, geç gelen itişler: boz ayı, 19.12 durum notu). Alınmadı. (SMS/youtube-shorts/shorts-algorithm-2026.md)
+- **Haftada 3–7 Short ve "az ama keskin":** Kanal sahibinin kararı günde 2 yayın (18:00/21:00). Sayı alınmadı; yalnız "yenilik" ilkesi H1-3 olarak alındı. (SMS/youtube-shorts/SKILL.md)
+- **İki kipli uzunluk (<30 sn ya da 50–60 sn), 15–35 sn tatlı nokta:** 25–30 sn kararı sabit. (SMS/youtube-shorts/shorts-algorithm-2026.md)
+- **Altyazı biçimi "2 satır, satır başı 32–42 karakter" ve "4–7 kelimelik öbek":** Melo kelime kelime büyük altyazı kullanıyor; format değişmez. (SMS/youtube-shorts/hooks-retention-and-captions.md; SMS/short-form-video-script/the-watch-framework.md)
+- **Kaydet/paylaş/takip için sesli CTA, "kaydet bunu" çağrısı:** Tek çağrı "gönder", sesli çağrı yok. (SMS/short-form-video-script/the-watch-framework.md "H")
+- **Shorts → uzun video köprüsü, sabit yorumda uzun videoya yönlendirme:** Melo kanalında uzun video yönlendirmesi yok, sabit yorum tek çağrıya ayrılmış. (SMS/youtube-shorts/the-retention-ladder.md "Rung 4")
+- **Hikâyenin sonunda "evrensel anlam" cümlesi (izleyicinin kendini gördüğü ders):** Anlatım yalnız görüneni anlatır ve kapanış cümlesi sabit; yorum/ders cümlesi alınmadı. (SMS/storytelling-and-narrative/the-beats-framework.md "T")
+- **StoryBrand (müşteri kahraman, marka rehber), BAB, Kahramanın Yolculuğu:** Marka hikâyesi çerçeveleri; Melo iskeleti zaten sabit. (SMS/storytelling-and-narrative/arcs-formats-and-specifics.md)
+- **Kamera karşısı konuşan, kişilik/kırılganlık odaklı TikTok çerçevesi:** Yüz gösterme ve kamera karşısı insan yok. (SMS/storytelling-and-narrative/arcs-formats-and-specifics.md "Platform framing")
+- **Zıt görüş (contrarian) ve "hata/itiraf" birinci şahıs kancaları:** Üçüncü şahıs, duygusal format; "büküm/izleyiciyi suçlama yok" kararıyla çelişiyor. (SMS/hook-writer/mechanisms.md 2, 7)
+- **Zamanlılık/FOMO kancası, trend sesi çözümlemesi:** Trend sesi ve telifli müzik yok; sahte aciliyet zaten B'de yasak. (SMS/hook-writer/mechanisms.md 10; SMS/viral-reverse-engineering/examples.md 2)
+- **Kling 3.0 Multi-Shot (6 kesme tek klip), 4K/60fps, Elements (9 görsel), Draft Mode, Avatar 2.0, yerleşik ses:** Replicate'teki Kling 2.5 Turbo Pro'da yok ya da kanala gereksiz. Yalnız 6 vuruş sırası H5-28 olarak alındı. (SMS/kling/kling-2026-capabilities.md)
+- **Kling'in kare içi yazı üretimi (marka, fiyat, başlık):** İngilizce yazı/logo yok kuralı. (SMS/kling/the-cuts-framework.md "U")
+- **Motion Control (başka videodaki hareketi aktarma):** 2.5'te yok; başka bir kaynağın hayvan videosundan hareket aktarmak izin/telif sorunu doğurur. (SMS/kling/scope-and-tools.md)
+- **WoopSocial ile planlama/yayın:** Kanal vidIQ + Studio planlama kullanıyor; harcamasız kural. (SMS/youtube-shorts/publishing-funnel-and-tools.md)
+- **Ekranda "AI-generated" etiketi:** Ekranda beyan yazısı yok; beyan açıklamada "temsilî hikâye" + Studio'da "Değiştirilmiş/sentetik içerik: Evet" kutusuyla zaten yapılıyor. (SMS/kling/scope-and-tools.md "Disclosure")
+- **İçerik tanımı 1 dakikayı geçen Shorts'ta Content ID engeli:** 25–30 sn ve CC0 müzikle ilgisiz. (SMS/youtube-shorts/publishing-funnel-and-tools.md)
+
+Kısmen social-media-skills eklentisinden (MIT, © 2026 Frank Heijdenrijk) uyarlanmıştır.
+
 ---
 
 ## Çelişiyor, alınmadı (ya da kanal sahibinin kararı gerekiyor)
@@ -147,3 +225,4 @@ Dört reponun dördü de **MIT Lisansı** ile yayınlanmış. Bu taslak kod ya d
 - rediumvex/viral-hooks-skill: MIT, "Copyright (c) 2026 Roman Knox". hooks-database.md'nin kendisi de jakeolschewski/social-media-hooks-database'den (MIT) uyarlandığını yazıyor. Atıf: *Kanca kalıplarının bir kısmı rediumvex/viral-hooks-skill (MIT, © 2026 Roman Knox) ve onun dayandığı jakeolschewski/social-media-hooks-database (MIT) derlemesinden uyarlanmıştır.*
 
 Not: Bu dosyalardan herhangi biri birebir (ya da büyük ölçüde) kopyalanıp skill klasörüne konursa, MIT gereği ilgili LICENSE metni de yanına eklenmelidir.
+- social-media-skills eklentisi (H bölümü): MIT, "Copyright (c) 2026 Frank Heijdenrijk". Atıf: *Kısmen social-media-skills eklentisinden (MIT, © 2026 Frank Heijdenrijk) uyarlanmıştır.*
