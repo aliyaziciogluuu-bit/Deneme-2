@@ -76,8 +76,11 @@ def imza_katmani(metin: str, font_yolu: str) -> Image.Image:
     return kat
 
 
-def ok_ciz(kare: Image.Image, uc, kuyruk, t: float, G: int, Y: int):
-    """Kırmızı kalın ok; ucu hedefe doğru 0,3 sn'de uzar, sonra hafifçe ileri geri nabız atar."""
+OK_RENK = {"kirmizi": (230, 20, 20, 255), "sari": (255, 210, 0, 255)}
+
+
+def ok_ciz(kare: Image.Image, uc, kuyruk, t: float, G: int, Y: int, renk: str = "kirmizi"):
+    """Kalın ok (kırmızı ya da sarı, 22.12 Melo izlemesi: sarı ok); ucu hedefe doğru 0,3 sn'de uzar, sonra hafifçe ileri geri nabız atar."""
     ux, uy = uc[0] * G, uc[1] * Y
     kx, ky = kuyruk[0] * G, kuyruk[1] * Y
     aci = math.atan2(uy - ky, ux - kx)
@@ -90,7 +93,8 @@ def ok_ciz(kare: Image.Image, uc, kuyruk, t: float, G: int, Y: int):
     gx, gy = ux - math.cos(aci) * bas, uy - math.sin(aci) * bas
     dik = (-math.sin(aci), math.cos(aci))
     uc_ucgen = [(ux, uy), (gx + dik[0] * 52, gy + dik[1] * 52), (gx - dik[0] * 52, gy - dik[1] * 52)]
-    for renk, kalin, ek in (((255, 255, 255, 255), 44, 8), ((230, 20, 20, 255), 30, 0)):
+    ic = OK_RENK.get(renk, OK_RENK["kirmizi"])
+    for renk, kalin, ek in (((255, 255, 255, 255), 44, 8), (ic, 30, 0)):
         d.line([(kx, ky), (gx, gy)], fill=renk, width=kalin)
         u = uc_ucgen
         if ek:
@@ -153,7 +157,8 @@ class Cta:
 
 
 # ---- 18.12.2026 Melo 2.0 (15 Melo Shorts incelemesi): şaka ikonları ve sonda tek beğeni şakası
-# senaryo.json > "melo" > "ikonlar": [{"cumle": 4, "tur": "yukleniyor" | "emoji", "e": "😂", "xy": [x, y] ya da [[x,y],...],
+# senaryo.json > "melo" > "ok": {"uc": [x,y], "kuyruk": [x,y], "sure": 2.2, "renk": "kirmizi" | "sari"}
+# senaryo.json > "melo" > "ikonlar": [{"cumle": 4, "tur": "yukleniyor" | "zzz" | "daire" (boy = çap px) | "emoji", "e": "😂", "xy": [x, y] ya da [[x,y],...],
 #                                       "ofs": 0.2, "sure": 2.0, "boy": 120}]   (cumle: 0'dan sayılır, ofs/sure sn)
 #                   "son": {"cumle": 6, "tur": "begeni_gulen" | "pati"}      (son cümlede 👍 → 😂 ya da el + pati)
 
@@ -208,6 +213,18 @@ def zzz_ciz(kare, cx, cy, boy, t):
         x = cx + boy * (0.1 + 0.32 * i) + 10 * math.sin(t * 3 + i)
         y = cy - boy * (0.25 + 0.3 * i) - boy * 0.5 * s
         kare.paste(kat, (int(x - b), int(y - b)), kat)
+
+
+def daire_ciz(kare, cx, cy, boy, t):
+    """22.12 (Melo izlemesi): olayı/yüzü işaret eden kırmızı odak halkası; 0,25 sn'de çizilir, sonra hafif nabız atar."""
+    r = boy / 2 * (1 + 0.04 * math.sin(t * 8))
+    yay = 360 * min(t / 0.25, 1.0)
+    kat = Image.new("RGBA", kare.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(kat)
+    kutu = (cx - r, cy - r, cx + r, cy + r)
+    d.arc(kutu, -90, -90 + yay, fill=(255, 255, 255, 255), width=22)
+    d.arc(kutu, -90, -90 + yay, fill=(230, 20, 20, 255), width=13)
+    kare.paste(kat, (0, 0), kat)
 
 
 def begeni_ikonu(boy: int) -> Image.Image:
@@ -270,6 +287,9 @@ class Ikonlar:
                     yukleniyor_ciz(kare, x * self.G, y * self.Y, max(int(boy * o), 4), s)
                 elif tur == "zzz":
                     zzz_ciz(kare, x * self.G, y * self.Y, max(int(boy * o), 8), s)
+                elif tur == "daire":
+                    if o > 0.05:
+                        daire_ciz(kare, x * self.G, y * self.Y, boy, s)
                 else:
                     sal = 6 * math.sin(s * 7)
                     _yapistir(kare, self._emoji(e, boy), x * self.G, y * self.Y, o, sal)
