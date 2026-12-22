@@ -197,3 +197,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 22.12.2026 11:37 — ONAY (kanal sahibi): 25 Ara 21:00 serçe geri dönüş Melo'su, üst sınır 1,5 $ (Kling + ses), gerekirse 1–2 vidIQ arama kredisi.
 - 22.12.2026 12:11 — m20 serçe Melo GERÇEKLEŞEN: Kling 3 × 0,35 = 1,05 $ + seslendirme (12 cümle + 1 tekrar) ≈ 0,06 $ → ≈ 1,11 $ (onaylı üst sınır 1,5 $). vidIQ find_broll 4 kredi (arama bütçesi 29/30).
 - 22.12.2026 17:03 — ONAY (kanal sahibi): bir sonraki Melo'da vidIQ başlık puanı denenecek. Fiyat: vidiq_score_title 5 kredi/başlık; plan 3 başlık seçeneği = 15 kredi (tek video denemesi). Sonra kanal sahibine en yüksek puanlı başlık gösterilir.
+- 22.12.2026 17:04 — İPTAL (kanal sahibi): vidIQ başlık puanı denemesi (15 kredi) yapılmayacak. Başlık iyileştirmeyi kanal sahibi vidIQ uygulamasından ücretsiz yapıyor. Akış: vidIQ ile planlı yükleme → kanal sahibi uygulamada başlığı günceller → yeni başlığı kayda geçir.
