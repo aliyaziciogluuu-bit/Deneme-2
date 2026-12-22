@@ -1,0 +1,87 @@
+{
+ "000": {
+  "yazi": "Bu minik serçe, karlı bir sabah balkonda donmak üzereydi.",
+  "duyulan": "Bu minik serçe, karlı bir sabah balkonda donmak üzereydi.",
+  "hata": 0,
+  "sure": 3.82,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Bir kanadı incinmişti, uçamıyordu.",
+  "duyulan": "Bir kanadı incinmişti, uçamıyordu.",
+  "hata": 0,
+  "sure": 1.96,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Küçük bir çocuk onu fark etti ve avuçlarının arasında içeri aldı.",
+  "duyulan": "Küçük bir çocuk onu fark etti ve avuçlarının arasında içeri aldı.",
+  "hata": 0,
+  "sure": 3.58,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Bir kutuya yumuşacık bir havlu serdi, yanına da tohum koydu.",
+  "duyulan": "Bir kutuya yumuşacık bir havlu serdi, yanına da tohum koydu.",
+  "hata": 0,
+  "sure": 3.76,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Serçe önce tüylerini kabarttı, sonra tohumları gagalamaya başladı.",
+  "duyulan": "Serçe önce tüylerini kabarttı, sonra tohumları gagalamaya başladı.",
+  "hata": 0,
+  "sure": 4.12,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Günler geçtikçe gücü yerine geldi.",
+  "duyulan": "Günler geçtikçe gücü yerine geldi.",
+  "hata": 0,
+  "sure": 2.2,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Bir gün kanatlarını çırptı ve gökyüzüne uçup gitti.",
+  "duyulan": "bir gün kanatlarını çırptı ve gökyüzüne uçup gitti.",
+  "hata": 0,
+  "sure": 2.86,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Kış bitti, ağaçlar çiçek açtı.",
+  "duyulan": "Kış bitti, ağaçlar çiçek açtı.",
+  "hata": 0,
+  "sure": 2.24,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Bir sabah balkondan tanıdık sesler gelmeye başladı.",
+  "duyulan": "bir sabah balkondan tanıdık sesler gelmeye başladı.",
+  "hata": 0,
+  "sure": 3.12,
+  "uygun": true
+ },
+ "009": {
+  "yazi": "Serçe geri dönmüştü, üstelik yanında bir sürü arkadaşı vardı.",
+  "duyulan": "Serçe geri dönmüştü, üstelik yanında bir sürü arkadaşı vardı.",
+  "hata": 0,
+  "sure": 4.3,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "010": {
+  "yazi": "Şimdi her sabah balkona gelip cıvıl cıvıl şarkı söylüyorlar.",
+  "duyulan": "Şimdi her sabah balkona gelip cıvıl cıvıl şarkı söylüyorlar.",
+  "hata": 0,
+  "sure": 3.48,
+  "uygun": true
+ },
+ "011": {
+  "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar.",
+  "duyulan": "Ekrana çift tıkladığınızda ise bir pati çıkar.",
+  "hata": 0,
+  "sure": 2.45,
+  "uygun": true
+ }
+}
