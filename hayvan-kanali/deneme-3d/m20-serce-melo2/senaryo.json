@@ -1,0 +1,170 @@
+{
+ "dikey": true,
+ "baslik": "Kurtardığı Serçe Baharda Geri Döndü 🥺🐦 #shorts",
+ "aciklama": "Karlı bir sabah balkonda donmak üzere olan bir serçeyi küçük bir çocuk kurtardı. Baharda serçe geri döndü, hem de yalnız değildi.\nBu video temsilî bir hikâyedir; balkon, avuç ve kutu sahneleri yapay zekâ ile canlandırılmıştır, diğer görüntüler gerçek serçelere aittir.\n\nGörüntüler (Pexels lisansı): Dr Photographer, Zeynep Coşkun, David Saurik, Nada Mohamed, Koushalya Karthikeyan\nMüzik: \"TheEternalLighthouse\" – jcmbo369 (Freesound), CC0\n\n#shorts #serçe #kuş #iyilik #hayvankurtarma #hayvanlar #avludakikomşular",
+ "etiketler": [
+  "serçe",
+  "kuş kurtarma",
+  "yaralı kuş",
+  "hayvan hikayesi",
+  "iyilik",
+  "duygusal hayvan",
+  "shorts"
+ ],
+ "beyan": "Balkon, avuç ve kutu sahneleri (3 klip) yapay zekâ ile üretilmiştir; diğer görüntüler gerçek serçelerin Pexels videolarıdır; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "umut_piyano_deniz",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Sen olsan bu serçeyi eve alır mıydın? 🥺🐦 Kuşları seven bir arkadaşını etiketle ❤️",
+ "sahneler": [
+  {
+   "ad": "Anne Kedi Yavrularını Kapıya Bıraktı… Sonra Bakın Ne Oldu 🥺🐱 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Bu minik serçe, karlı bir sabah balkonda donmak üzereydi."
+    },
+    {
+     "yazi": "Bir kanadı incinmişti, uçamıyordu."
+    },
+    {
+     "yazi": "Küçük bir çocuk onu fark etti ve avuçlarının arasında içeri aldı."
+    },
+    {
+     "yazi": "Bir kutuya yumuşacık bir havlu serdi, yanına da tohum koydu."
+    },
+    {
+     "yazi": "Serçe önce tüylerini kabarttı, sonra tohumları gagalamaya başladı."
+    },
+    {
+     "yazi": "Günler geçtikçe gücü yerine geldi."
+    },
+    {
+     "yazi": "Bir gün kanatlarını çırptı ve gökyüzüne uçup gitti."
+    },
+    {
+     "yazi": "Kış bitti, ağaçlar çiçek açtı."
+    },
+    {
+     "yazi": "Bir sabah balkondan tanıdık sesler gelmeye başladı."
+    },
+    {
+     "yazi": "Serçe geri dönmüştü, üstelik yanında bir sürü arkadaşı vardı."
+    },
+    {
+     "yazi": "Şimdi her sabah balkona gelip cıvıl cıvıl şarkı söylüyorlar."
+    },
+    {
+     "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ok": {
+   "uc": [
+    0.5,
+    0.42
+   ],
+   "kuyruk": [
+    0.82,
+    0.22
+   ],
+   "sure": 2.2
+  },
+  "ikonlar": [
+   {
+    "cumle": 0,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 2,
+    "tur": "emoji",
+    "e": "❤️",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 4,
+    "tur": "emoji",
+    "e": "😋",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 7,
+    "tur": "emoji",
+    "e": "🌸",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.5,
+    "sure": 2.0,
+    "boy": 200
+   },
+   {
+    "cumle": 9,
+    "tur": "emoji",
+    "e": "😍",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 10,
+    "tur": "emoji",
+    "e": "❤️",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 200
+   }
+  ],
+  "son": {
+   "cumle": 11,
+   "tur": "pati"
+  }
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.1,
+ "bitis_sn": 1.4,
+ "muzik_db": -5,
+ "muzik_oran": 2,
+ "altyazi_y": 0.71
+}
