@@ -335,3 +335,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 22.12.2026 17:03 — KAYIT (kanal sahibi): serçe, kediler, köpek–tavşan başlıklarını vidIQ önerisiyle kendisi değiştirdi (yayından önce). Görünen başlangıçlar: serçe "Serçe Geri Döndü, Hem de Y…", kediler "Kutuda Ölümle Burun Buruna Ge…", köpek–tavşan "Tavşanı İlk Gördüğü An: Köp…". 24 sa kararında bu başlıklar esas alınır; eski başlıklar yedek seçenek.
 - 22.12.2026 17:03 — Sonraki Melo yükleme akışına eklendi: taslaktan önce 3 başlık seçeneği vidIQ başlık puanıyla (15 kredi, onaylı deneme).
 - 22.12.2026 17:04 — İPTAL: başlık puanı denemesi yok (kredi). Kanal sahibi başlığı vidIQ uygulamasında ücretsiz iyileştiriyor; her yüklemeden sonra hatırlat ve yeni başlığı sor.
+- 22.12.2026 18:05 — UYGULANDI (kanal sahibi): m18 anne ördek sabit yorumu yazıldı ("Sen olsan arabanı durdurur muydun? 🦆❤️ …").
