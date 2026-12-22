@@ -607,3 +607,16 @@ Kaynak: kanal/veri/melo_biso_15shorts_2026-12-18.md (15 video sahne sahne + 52 k
 - 22.12.2026 20:26 — VIDIQ OUTLIERS TÜRKÇE SHORTS DESTEKLEMİYOR: language=tr Shorts'ta dizinlenmemiş; tohum videoyla arama alakasız Türkçe edit'ler getiriyor (5 kredi boşa). Türkçe Shorts kanal araması ücretsiz YouTube araması + RSS ile; vidIQ ancak İngilizce (en) için.
 
 - 22.12.2026 21:17 — DUYGU NE ZAMAN GEÇİYOR (kanal sahibi: labrador "duygu geçiyor", karda kavuşma ve kapı köpeği "duygu geçmiyor"): İnsanla oynanmış (sahnelenmiş) Pexels sahneleri duygu taşımıyor. Geçen: hayvanın kendi doğal davranışı (anne yavrusunu yalıyor), yavaş tempo, yakın plan ayrıntı, herkesin yaşadığı bir tema (anne sevgisi) ve izleyiciye dokunan kapanış cümlesi. Görüntü ararken önce "hayvan tek başına, kendiliğinden yaptığı şefkatli an" seç.
+
+## DIŞ REHBERLERDEN KURALLAR (22.12.2026 23:06, kanal sahibi onayı)
+Ayrıntı: `references/dis_rehberler.md` (4 MIT lisanslı GitHub becerisinden Türkçe uyarlama; sayılar "rehbere göre", doğrulanmadı). Her Melo'da uygulanacak kısa liste:
+- Kanca = sesli cümle + 1. karede ayrı, daha kısa ekran yazısı (≤6 kelime); ikisi aynı olmaz. Sıfat değil somut ayrıntı (kar, 4 yıl, tek göz). 14 kalıp: dis_rehberler.md B tablosu.
+- Selam, kanal adı, "size bir hikâye anlatacağım" ile açılmaz; ortadan başla. Kancanın vaadi videonun yarısından önce görünür.
+- Hiçbir çekim 4 sn'yi aşmaz (yavaş kamera olabilir ama çerçevede bir şey değişir). Duygu doruğundan önce 0,5–0,8 sn duraklama.
+- Döngü: pati cümlesinden hemen önceki cümle kancadaki bir kelimeyi tekrar eder.
+- Başlık: duygu kelimesi + hayvan ilk ~40 karakterde; en az bir somut öğe; en fazla 2 TAMAMEN BÜYÜK kelime; başlık, ilk kare yazısı ve ilk cümle aynı kelimeleri tekrarlamaz. İnsanların arayacağı öbek ("anne kedi", "sokak köpeği") başlıkta ve anlatımda doğal geçer.
+- YouTube/Instagram açıklamasının ilk ~125 karakteri: tek cümlelik hikâye + arama öbeği + tek çağrı; ilk karakter emoji/etiket olmaz; Instagram'da en fazla 5 etiket (#viral/#keşfet yok), bağlantı yok.
+- Veri okuma: Shorts'ta "Görüntülenen / Kaydırılan" oranı ilk satır (%60 altı = açılışı değiştir). Ort. izlenme %100'ü geçen = döngü; kalıbı ondan çıkar. Karşılaştırma hep kanalın kendi medyanıyla.
+- Outlier: video izlenmesi ÷ kanalın Shorts medyanı (kanal başına ≥4 video); ≥2 kat aday, ≥3 kat patlama.
+- Yorumlar: Soru / Düzeltme / Övgü / Trol diye ayır; önce sorular; trole cevap yok; "bu gerçek mi" yorumuna açık ve teşekkürlü cevap; yayından sonraki 2 saatte bir kez bak.
+- 24 saatte en fazla 3 yükleme bildirimi gidiyor (rehbere göre): günde 3'ten fazla yayın yapma.
