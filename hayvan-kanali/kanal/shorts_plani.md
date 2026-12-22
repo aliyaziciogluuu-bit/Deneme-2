@@ -336,3 +336,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 22.12.2026 17:03 — Sonraki Melo yükleme akışına eklendi: taslaktan önce 3 başlık seçeneği vidIQ başlık puanıyla (15 kredi, onaylı deneme).
 - 22.12.2026 17:04 — İPTAL: başlık puanı denemesi yok (kredi). Kanal sahibi başlığı vidIQ uygulamasında ücretsiz iyileştiriyor; her yüklemeden sonra hatırlat ve yeni başlığı sor.
 - 22.12.2026 18:05 — UYGULANDI (kanal sahibi): m18 anne ördek sabit yorumu yazıldı ("Sen olsan arabanı durdurur muydun? 🦆❤️ …").
+- 22.12.2026 19:50 — KARAR (kanal sahibi): "Kesintisiz olay bulmamız lazım, videoların kısa olması lazım, komik ya da duygusal." → Yeni Melo'lar tek kesintisiz gerçek sahne (ya da en fazla 2–3 aynı olay), 18–27 sn, komik veya duygusal. Arama yolu: vidIQ find_broll (Pexels); pexels.com/pixabay.com sayfaları 403 (bot koruması, aşılmaz), mixkit/coverr ağda kapalı (ortam değişikliği daha önce iki kez reddedildi, tekrar sorulmadı).
