@@ -193,3 +193,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 | 21.12.2026 19:21 | m17 yaşlı köpek (barınak) | Kling 2.5 3×5 sn (kanal sahibi onayı 1,15 $) + seslendirme 8 cümle + 2 tekrar; müzik Freesound CC0 | ≈1,17 $ |
 - 21.12.2026 23:48 — Onay (kanal sahibi "Başla", tavan 2 $): anne ördek (m18) + kutudaki yavru kediler (m19). vidIQ find_broll 2 kredi (arama bütçesi 25/30). Kling 4 klip × 0,35 = 1,40 $ + ses ≈0,15 $ → ≈1,55 $.
 - 22.12.2026 00:18 — Gerçekleşen: m18 + m19 → Kling 4 klip 1,40 $ + ses ≈0,15 $ (m19 bir cümle iki kez yeniden okundu, ≈0,02 $) ≈ 1,57 $ (tavan 2 $). vidIQ 2 kredi.
+- 22.12.2026 05:49 — vidIQ 10 kredi: Melo hafif inceleme (kanal sahibi onayı).
