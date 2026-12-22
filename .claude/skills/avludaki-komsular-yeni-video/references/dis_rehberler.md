@@ -123,12 +123,12 @@ Burada yalnız mevcut kurallarımızda (dersler.md Melo bölümleri, baslik-kapa
 
 ## Çelişiyor, alınmadı (ya da kanal sahibinin kararı gerekiyor)
 
-- **Ortada abone/beğeni çağrısı, "ikili CTA" (1. dk ve 4. dk), "aileye katıl" çağrısı:** kanal sahibi kararıyla çelişiyor, alınmadı. (CY/retention-scripting-guide.md "CTA Placement")
+- **Ortada abone/beğeni çağrısı, "ikili CTA" (1. dk ve 4. dk), "aileye katıl" çağrısı:** ilk başta alınmadı; KARAR 22.12.2026 23:13: kanal sahibi Shorts için ortada tek görsel abone+beğeni çağrısını onayladı (dersler.md). (CY/retention-scripting-guide.md "CTA Placement")
 - **Kapakta yüz (+%20–30 TO), yüz ifadesi:** yüzsüz kanal, alınmadı. (CY/thumbnail-ctr-guide.md "Face Thumbnails")
 - **"Yapay zekâ anlatım tutmayı %70 düşürür":** kaynağı belirtilmemiş bir iddia ve kanalın anlatıcı kararıyla çelişiyor, alınmadı. Kanıt bizim verimizden gelir (yapay zekâ anlatımlı m2b 16,9 B). (CY/retention-scripting-guide.md)
 - **"13 sn ya da 60 sn; 30–45 sn ölü bölge":** aynı repo başka bir dosyada 15–30 sn öneriyor, IGA 15–45 sn diyor. Rehberler çelişiyor ve bizim 25–30 sn kararımız kendi verimize dayanıyor. Alınmadı. (CY/sub-skills/shorts.md adım 5; CY/retention-scripting-guide.md; IGA/ig-reel)
 - **"Shorts 4. gün bile açılabilir":** 24 saatte tutmayanın başlığını değiştirme kuralımızla gerilim var. Bizim kural kendi kanıtımıza dayanıyor (m14 başlık değişince saatte 103). Alınmadı, yalnız not: 24 saatte değişen başlığın etkisini 4. güne kadar izle. (CY/shorts-playbook.md)
-- **Açık döngü köprüsü ("suspension bridge", "ama asıl…"):** Melo 2.0'da "Ama asıl" köprüsü kanal sahibi kararıyla kaldırıldı, alınmadı. (CY/retention-scripting-guide.md)
+- **Açık döngü köprüsü ("suspension bridge", "ama asıl…"):** Melo 2.0'da "Ama asıl" köprüsü kaldırılmıştı; KARAR 22.12.2026 23:13: kanal sahibi geri aldı, ~1/3'te tek merak köprüsü (dersler.md). (CY/retention-scripting-guide.md)
 - **Cevapta "yalnız gerçekten varsa bir soru sor":** avlu-yorum-cevap'taki "soruyla biten cevap" kuralıyla kısmen çelişiyor. Bizim kural korunur; kanal sahibine sorulabilir. (YTA/yt-comment)
 - **"Emoji yalnız kullanıcı kendi cevaplarında kullanıyorsa":** kanalımız emojili, çelişki yok ama kural gereksiz; alınmadı. (YTA/yt-comment)
 - **Sabit yorumda iki çağrı (gönder + etiketle):** KARAR 22.12.2026 23:10: kanal sahibi tek çağrıyı (gönder) seçti; E-4 kural oldu.

@@ -621,3 +621,9 @@ Ayrıntı: `references/dis_rehberler.md` (4 MIT lisanslı GitHub becerisinden T�
 - Yorumlar: Soru / Düzeltme / Övgü / Trol diye ayır; önce sorular; trole cevap yok; "bu gerçek mi" yorumuna açık ve teşekkürlü cevap; yayından sonraki 2 saatte bir kez bak.
 - 24 saatte en fazla 3 yükleme bildirimi gidiyor (rehbere göre): günde 3'ten fazla yayın yapma.
 - **KARAR (22.12.2026 23:10, kanal sahibi "Evet, sadece gönder kullanalım"):** Sabit yorum, YouTube açıklaması ve Instagram açıklaması TEK çağrı içerir: **gönder** ("Bu videoyu annene / ayrılmaz ikiline / kedi seven birine gönder"). "Etiketle", "beğen", "abone ol" çağrısı eklenmez. Kalıp: soru + tek "gönder" çağrısı.
+
+## KARAR 22.12.2026 23:13 (kanal sahibi "1.ciyi yapalim 6.ciyi yapalim") — ESKİ "ortada CTA yok" ve "Ama asıl kaldırıldı" kurallarının YERİNE geçer
+Yeni Melo'larda (m27'den itibaren; planlı/yüklenmiş videolar yeniden üretilmez, yeniden yüklenmez):
+1. **Ortada abone + beğeni çağrısı:** `melo.cta: [i]` ile ABONE OL düğmesi + 👍 + yükselen kalpler, duygu doruğundan HEMEN SONRAKİ cümlede (videonun ~%55–65'i). Yalnız görsel, sesli çağrı yok (anlatım akışı bozulmaz). Tek sefer. Kapanış pati cümlesi aynen kalır.
+2. **Merak köprüsü:** videonun ~1/3'ünde tek cümle, izleyiciyi sona bağlar ("Ama asıl şaşırtan, birazdan olacaktı." tarzı). Her videoda farklı söz (4 kelimelik tekrar kuralı geçerli). Köprünün vaat ettiği an videoda gerçekten görünmeli.
+3. **Deney olarak izlenir:** ilk 4 yeni videonun 48 sa izlenme, izlemeye devam ve abone dönüşümü, son 4 Melo'nun (CTA'sız) medyanıyla karşılaştırılır; sonuç kanal sahibine sunulur.
