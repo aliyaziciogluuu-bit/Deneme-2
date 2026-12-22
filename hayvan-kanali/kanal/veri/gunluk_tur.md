@@ -6,3 +6,4 @@
 | 22.12.2026 11:37 | ara (Studio ekranı) | 763 | – | Yaşlı köpek 14,6 sa'de 1,9 B, %57,9, 72 beğeni, 1/10. |
 | 22.12.2026 16:26 | ara (Studio kıyas) | – | – | Yaşlı köpek 19,4 sa 2,4 B (3/10). İlk 2: Donmak üzere olan yavru 3,1 B, Kimsesiz köpek 2,6 B. Kopyalar 3–30. |
 | 22.12.2026 16:49 | ara (ayı uzun) | – | – | Ayı uzun ≈7. gün: 6.834 görüntüleme, 357 sa, TO %4,5, göz atma %82,8, +5 abone. |
+| 22.12.2026 17:12 | ara (kimsesiz köpek) | – | – | Kimsesiz köpek ≈3,5 gün 15,0 B, +97 abone, %83,4. |
