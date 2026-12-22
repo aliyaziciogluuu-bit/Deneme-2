@@ -1,0 +1,37 @@
+{
+ "000": {
+  "yazi": "Sahibi köpeğine el salladı ve kapıyı kapattı.",
+  "duyulan": "sahibi köpeğine el salladı ve kapıyı kapattı.",
+  "hata": 0,
+  "sure": 3.5,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Ama o camın arkasından gözünü ayırmadı.",
+  "duyulan": "Ama o camın arkasından gözünü ayırmadı.",
+  "hata": 0,
+  "sure": 2.56,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Kapı aralanır aralanmaz burnunu içeri daldırdı.",
+  "duyulan": "Kapı aralanır aralanmaz, burnunu içeri daldırdı.",
+  "hata": 0,
+  "sure": 3.2,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Bakışları tek bir şey diyordu: Ben de geliyorum!",
+  "duyulan": "Bakışları tek bir şey diyordu, ben de geliyorum.",
+  "hata": 0,
+  "sure": 2.76,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar.",
+  "duyulan": "Ekrana çift tıkladığınızda ise bir pati çıkar.",
+  "hata": 0,
+  "sure": 2.96,
+  "uygun": true
+ }
+}
