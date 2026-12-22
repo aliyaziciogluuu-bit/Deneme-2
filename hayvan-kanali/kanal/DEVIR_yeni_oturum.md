@@ -99,3 +99,13 @@ Eski "Avlu" oturumu (session_01BaFTGLb3DUQPcLQVA6aDtg) bağlamı dolduğu için 
    - ~29 Ara: Çıyan 7 günlük değerlendirmesi.
    - Ayı uzun videosunun A/B sonucu.
    - Çıyan uzun videosunu ertele; yerine "efsaneler + gerçek anılar" uzun videosu fikri.
+
+## Taşıma kaydı (22.12.2026 23:32)
+- Yeni oturum: "Avlu 2" (session_01BaFTGKFjKz3MngKTG8inbf).
+- Yeni oturuma kurulan zamanlanmış görevler:
+  - günlük tur 09:53/21:53
+  - haftalık kanal kontrolü (Pzt 10:17)
+  - haftalık yönetim raporu (Pzt 08:39)
+  - sabit yorum hatırlatmaları: köpek–tavşan 23.12, iki köpek ve kaniş 24.12, serçe 25.12, anne kedi 26.12, ayrılmaz ikili 27.12 (hepsi yalnız "gönder" çağrısıyla)
+- Eski oturumdaki aynı görevler kapatıldı.
+- Rakip takip (Pzt+Per) ve rakip izletme (25.12) görevleri strateji oturumuna ait; içlerindeki Avlu adresi buradan değiştirilemedi. Bu mesajlar eski Avlu oturumuna gitmeye devam eder. Kanal sahibi strateji oturumunda "Avlu adresini session_01BaFTGKFjKz3MngKTG8inbf yap" diyebilir.
