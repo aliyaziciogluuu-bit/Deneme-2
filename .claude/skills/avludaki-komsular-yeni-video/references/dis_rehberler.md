@@ -131,7 +131,7 @@ Burada yalnız mevcut kurallarımızda (dersler.md Melo bölümleri, baslik-kapa
 - **Açık döngü köprüsü ("suspension bridge", "ama asıl…"):** Melo 2.0'da "Ama asıl" köprüsü kanal sahibi kararıyla kaldırıldı, alınmadı. (CY/retention-scripting-guide.md)
 - **Cevapta "yalnız gerçekten varsa bir soru sor":** avlu-yorum-cevap'taki "soruyla biten cevap" kuralıyla kısmen çelişiyor. Bizim kural korunur; kanal sahibine sorulabilir. (YTA/yt-comment)
 - **"Emoji yalnız kullanıcı kendi cevaplarında kullanıyorsa":** kanalımız emojili, çelişki yok ama kural gereksiz; alınmadı. (YTA/yt-comment)
-- **Sabit yorumda iki çağrı (gönder + etiketle):** IGA "tek çağrı" diyor. Mevcut sabit yorum kalıbı değiştirilmedi; E-4'te öneri olarak duruyor, karar kanal sahibinin.
+- **Sabit yorumda iki çağrı (gönder + etiketle):** KARAR 22.12.2026 23:10: kanal sahibi tek çağrıyı (gönder) seçti; E-4 kural oldu.
 - **"500 abone altındaki kanallara ek tanıtım", "Hype" özelliği:** 774 abone, eşiğin üstünde; ilgisiz. (CY/algorithm-guide.md)
 - **İngilizce başlık/kanca kalıpları, para/ürün/ajans örnekleri, "itiraf / ben denedim" birinci şahıs kalıpları:** dil ve format uymuyor, alınmadı. Yalnız yapıları üçüncü şahıs Türkçeye çevrildi (B tablosu).
 - **Uzun video kuralları** (8 dk orta reklam, bölümler, A/B testi): Shorts'ta geçersiz, alınmadı (rehbere göre Test & Compare Shorts'ta yok). (CY/thumbnail-ctr-guide.md, CY/seo-playbook.md)

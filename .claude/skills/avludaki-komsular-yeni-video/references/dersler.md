@@ -620,3 +620,4 @@ Ayrıntı: `references/dis_rehberler.md` (4 MIT lisanslı GitHub becerisinden T�
 - Outlier: video izlenmesi ÷ kanalın Shorts medyanı (kanal başına ≥4 video); ≥2 kat aday, ≥3 kat patlama.
 - Yorumlar: Soru / Düzeltme / Övgü / Trol diye ayır; önce sorular; trole cevap yok; "bu gerçek mi" yorumuna açık ve teşekkürlü cevap; yayından sonraki 2 saatte bir kez bak.
 - 24 saatte en fazla 3 yükleme bildirimi gidiyor (rehbere göre): günde 3'ten fazla yayın yapma.
+- **KARAR (22.12.2026 23:10, kanal sahibi "Evet, sadece gönder kullanalım"):** Sabit yorum, YouTube açıklaması ve Instagram açıklaması TEK çağrı içerir: **gönder** ("Bu videoyu annene / ayrılmaz ikiline / kedi seven birine gönder"). "Etiketle", "beğen", "abone ol" çağrısı eklenmez. Kalıp: soru + tek "gönder" çağrısı.
