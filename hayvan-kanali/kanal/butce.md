@@ -206,3 +206,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 22.12.2026 21:08 — vidIQ find_broll 5 arama = 5 kredi (kavuşma/duygu görüntüsü; onaylı)
 - 22.12.2026 21:44 — vidIQ find_broll 5 arama = 5 kredi (labrador tarzı şefkat görüntüsü; onaylı). Bugün toplam vidIQ kredi: 50.
 - 22.12.2026 21:55 — vidIQ find_broll 5 arama = 5 kredi ('ayrılmaz ikili'; onaylı). Bugün toplam vidIQ: 55 kredi.
+| 22.12.2026 22:16 | m26 ayrılmaz ikili | Kling 2.5 metinden video 4×5 sn (kanal sahibi onayı ≈1,4 $) + seslendirme 8 cümle | ≈1,42 $ |

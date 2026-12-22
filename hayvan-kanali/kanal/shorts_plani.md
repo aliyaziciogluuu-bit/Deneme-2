@@ -348,3 +348,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 22.12.2026 21:49 — Kanal sahibi: m25'ten kırmızı yuvarlak halka (daire) çıkarıldı; yeniden kuruldu, 15/15.
 - 22.12.2026 21:52 — m25 anne kedi vidIQ'ya yüklendi (upload f8792b2f), taslak postId c48f5640-0cdd-4f1c-ba8a-27f354ed3a4a, 26 Ara 21:00 YouTube + Instagram; son onay bekleniyor.
 - 22.12.2026 21:55 — PLANLANDI (kanal sahibi onayı): m25 anne kedi YouTube It5jml-7c68 26 Ara 21:00 public; Instagram 26 Ara 21:00. 'Ayrılmaz ikili' araması: Pexels'te gerçek köpek+yavru kedi dostluk anı yok (en iyileri: iki kedi birbirini yalıyor 3977871, pomeranyan+kedi yan yana 20620114 — zayıf); video yapılmadı, kanal sahibine soruldu.
+- 22.12.2026 22:16 — m26 ayrılmaz ikili HAZIR (kanal sahibi onayı: yapay zekâ, gerçekçi; Kling 2.5 4×5 sn; müzik Cinematic Emotional Piano – deadrobotmusic CC0; 15/15, 27,1 sn; yapay içerik kutusu EVET). Yayın tarihi kanal sahibine soruldu.

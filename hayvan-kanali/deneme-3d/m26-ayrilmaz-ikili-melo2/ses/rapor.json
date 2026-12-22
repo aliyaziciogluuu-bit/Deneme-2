@@ -1,0 +1,58 @@
+{
+ "000": {
+  "yazi": "Karda, kapının önünde minicik bir yavru kedi titriyordu.",
+  "duyulan": "Karda, kapının önünde minicik bir yavru kedi titriyordu.",
+  "hata": 0,
+  "sure": 3.68,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Miyavlıyor, sanki annesini arıyordu.",
+  "duyulan": "...miyavlıyor, sanki annesini arıyordu.",
+  "hata": 0,
+  "sure": 2.88,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Sonra kocaman bir köpek yavaşça ona eğildi.",
+  "duyulan": "Sonra kocaman bir köpek yavaşça ona eğildi.",
+  "hata": 0,
+  "sure": 2.86,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Yavru önce dondu, sonra minik burnunu uzattı.",
+  "duyulan": "Yavru önce dondu, sonra minik burnunu uzattı.",
+  "hata": 0,
+  "sure": 3.8,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Köpek yanına uzandı ve onu usulca yaladı.",
+  "duyulan": "Köpek yanına uzandı ve onu usulca yaladı.",
+  "hata": 0,
+  "sure": 2.8,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Yavru gözlerini kapatıp onun göğsüne sokuldu.",
+  "duyulan": "Yavru gözlerini kapatıp onun göğsüne sokuldu.",
+  "hata": 0,
+  "sure": 2.62,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Bazen en büyük kalpler, en beklenmedik yerden çıkar.",
+  "duyulan": "Bazen en büyük kalpler en beklenmedik yerden çıkar.",
+  "hata": 0,
+  "sure": 3.44,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar.",
+  "duyulan": "Ekrana çift tıkladığınızda ise bir pati çıkar.",
+  "hata": 0,
+  "sure": 2.5,
+  "uygun": true
+ }
+}
