@@ -23,3 +23,4 @@
 - Kısa ve gerçek: kavuşma / barınaktan koşarak sarılma / kurtarma anı 16–29 sn.
 - Duygu benzetmesi: "çocuk gibi ağladı", "annesi sandı".
 - Görüntüleri alamayız (başkasının); kalıp + Pexels/yapay zekâ ile kendi hikâyemiz.
+- 22.12.2026 20:35 — Pawprints of Hope (UCez3QwrBHopBV0FZxC3U_vQ) en iyi örnek: tek konu köpek kavuşma, 17 sn, günlük; 3 video 1,5–3 M (Ekim). mMm sincap tek seferlik (kanal GTA). İzleme analizi için 10 kredi onayı bekleniyor.
