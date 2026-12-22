@@ -1,0 +1,59 @@
+{
+ "000": {
+  "yazi": "Bu minik yavru, annesinin çenesinin altına sığınmıştı.",
+  "duyulan": "Bu minik yavru, annesinin çenesinin altına sığınmıştı.",
+  "hata": 0,
+  "sure": 3.8,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Annesi gözlerini yumdu ve onun minik başını yalamaya başladı.",
+  "duyulan": "Annesi gözlerini yumdu ve onun minik başını yalamaya başladı.",
+  "hata": 0,
+  "sure": 4.4,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Yavru kıpırdamadı, kocaman gözlerle yukarıya baktı.",
+  "duyulan": "Yavru kıpırdamadı, kocaman gözlerle yukarıya baktı.",
+  "hata": 0,
+  "sure": 3.72,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Sonra annesi bir an durup bize baktı.",
+  "duyulan": "Sonra annesi bir an durup bize baktı.",
+  "hata": 0,
+  "sure": 2.24,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Ve yüzünü yavrusunun tüylerine gömdü.",
+  "duyulan": "ve yüzünü yavrusunun tüylerine gömdü.",
+  "hata": 0,
+  "sure": 2.18,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Kalktığında bile onu bırakmadı, tam üstünde nöbet tuttu.",
+  "duyulan": "Kalktığında bile onu bırakmadı. Tam üstünde nöbet tuttu.",
+  "hata": 0,
+  "sure": 3.76,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Çünkü annenin yanı, bir yavrunun tek gerçek yuvasıdır.",
+  "duyulan": "Çünkü annenin yanı bir yavrunun tek gerçek yuvasıdır.",
+  "hata": 0,
+  "sure": 4.39,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "007": {
+  "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar.",
+  "duyulan": "Ekrana çift tıkladığınızda ise bir pati çıkar.",
+  "hata": 0,
+  "sure": 2.64,
+  "uygun": true
+ }
+}
