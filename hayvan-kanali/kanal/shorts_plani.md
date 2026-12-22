@@ -345,3 +345,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 22.12.2026 21:19 — KARAR (kanal sahibi): m22 anne labrador 26 Ara yerine BU AKŞAM 22.12 22:00 (YouTube + Instagram). vidIQ yüklendi (upload ab38f35c), taslak postId 93ff76be-205f-4be4-b644-f5de3b0b98af hazır; yayın onayı bekleniyor. 26 Ara 21:00 boşaldı.
 - 22.12.2026 21:21 — PLANLANDI (kanal sahibi onayı): m22 anne labrador YouTube J4QrmFEgnnY 22.12 22:00 public; Instagram 22:00 planlı. 22:02 sabit yorum hatırlatması kuruldu.
 - 22.12.2026 21:44 — m25 anne kedi şefkat HAZIR (Pexels Alperen Bozkurt 19072439, tek kaynak gerçek davranış, hafif ağır çekim; müzik Awesome Emotional Piano – Endersniper123 CC0; 15/15, 29,7 sn). Öneri 26 Ara 21:00 (labrador'un boşalttığı yer); kanal sahibi onayı bekleniyor. Not: 16571449 (yolda 3 yavru) m13'te kullanılmış — tekrar edilmedi.
+- 22.12.2026 21:49 — Kanal sahibi: m25'ten kırmızı yuvarlak halka (daire) çıkarıldı; yeniden kuruldu, 15/15.
