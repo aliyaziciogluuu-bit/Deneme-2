@@ -1,0 +1,65 @@
+{
+ "000": {
+  "yazi": "Bu anne köpeğin gözlerine bakın, çok yorgun görünüyor.",
+  "duyulan": "Bu anne köpeğin gözlerine bakın, çok yorgun görünüyor.",
+  "hata": 0,
+  "sure": 4.62,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Yanında minik yavruları karınlarını doyuruyordu.",
+  "duyulan": "Yanında minik yavruları karınlarını doyuruyordu.",
+  "hata": 0,
+  "sure": 2.46,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Biri doyunca annesi yavaşça başını ona çevirdi.",
+  "duyulan": "Biri doyunca annesi yavaşça başını ona çevirdi.",
+  "hata": 0,
+  "sure": 3.74,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Gözlerini kapatıp onu tepeden tırnağa yaladı.",
+  "duyulan": "gözlerini kapatıp onu tepeden tırnağa yaladı.",
+  "hata": 0,
+  "sure": 2.68,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Minik yavru keyiften ayaklarını havaya dikti.",
+  "duyulan": "...minik yavru keyiften ayaklarını havaya dikti.",
+  "hata": 0,
+  "sure": 2.44,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Patilerini, minik karnını tek tek temizledi.",
+  "duyulan": "Patilerini, minik karnını tek tek temizledi.",
+  "hata": 0,
+  "sure": 3.3,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Sonunda yavru, annesinin patilerinin dibine kıvrıldı.",
+  "duyulan": "Sonunda yavru annesinin patilerinin dibine kıvrıldı.",
+  "hata": 0,
+  "sure": 2.94,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Dünyada anne sevgisinden daha sıcak bir yer yok.",
+  "duyulan": "Dünyada anne sevgisinden daha sıcak bir yer yok.",
+  "hata": 0,
+  "sure": 3.37,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar.",
+  "duyulan": "Ekrana çift tıkladığınızda ise bir pati çıkar.",
+  "hata": 0,
+  "sure": 3.02,
+  "uygun": true
+ }
+}
