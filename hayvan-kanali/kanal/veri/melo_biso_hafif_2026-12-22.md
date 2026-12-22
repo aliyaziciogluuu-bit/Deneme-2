@@ -18,3 +18,10 @@ Kayıt: 22.12.2026 05:49 · 10 vidIQ kredisi (büyüme 5 + son 50 Shorts listesi
 - Süre: komik 18–26 sn; geri dönüş hikâyeleri 47–57 sn ve en büyük sayıları onlar alıyor.
 - Başlık kalıpları: "Kurtardığı X Geri Döndü! 🥺", "X, Adamı Kurtardı", "…, Sonrasında… 🦈", "…Sandı… 🐶", "Bu Köpek Karate Biliyor 😂😂".
 - Yayın: 15:00Z = 18:00 İstanbul (bazen 13:00), günde 1; Aralık'ta gün atlıyor.
+
+## 22.12.2026 19:40 — Ücretsiz RSS okuması (kanal ID UCJag-_Gay7oDX8O0V-HpdJw; youtube.com/feeds/videos.xml, kredi yok)
+- 20 Ara 18:00 "Bu Bir Panda Değil...😍" QJ1XgNU9dVk — 139 B (köpek/kedi kostüm, komik)
+- 19 Ara 18:00 "Bu Balık Hayata Tutundu 😳" wJaann-B5wk — 367 B (yaralı pirana tedavisi)
+- 18 Ara 18:00 "Yılanlar Bu Adamdan Çekiniyor 😳" JCeCQTePSok — 727 B
+- 21–22 Ara yeni video yok. Karşılaştırma: 14 Ara "Bu Köpek Karate Biliyor 😂😂" 1,72 M.
+- Not: Melo kanal kimliği ve son videolar bundan sonra RSS'ten ücretsiz okunur.
