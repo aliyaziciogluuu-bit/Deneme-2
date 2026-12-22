@@ -627,3 +627,11 @@ Yeni Melo'larda (m27'den itibaren; planlı/yüklenmiş videolar yeniden üretilm
 1. **Ortada abone + beğeni çağrısı:** `melo.cta: [i]` ile ABONE OL düğmesi + 👍 + yükselen kalpler, duygu doruğundan HEMEN SONRAKİ cümlede (videonun ~%55–65'i). Yalnız görsel, sesli çağrı yok (anlatım akışı bozulmaz). Tek sefer. Kapanış pati cümlesi aynen kalır.
 2. **Merak köprüsü:** videonun ~1/3'ünde tek cümle, izleyiciyi sona bağlar ("Ama asıl şaşırtan, birazdan olacaktı." tarzı). Her videoda farklı söz (4 kelimelik tekrar kuralı geçerli). Köprünün vaat ettiği an videoda gerçekten görünmeli.
 3. **Deney olarak izlenir:** ilk 4 yeni videonun 48 sa izlenme, izlemeye devam ve abone dönüşümü, son 4 Melo'nun (CTA'sız) medyanıyla karşılaştırılır; sonuç kanal sahibine sunulur.
+
+## KLING SAHNE KURALLARI (22.12.2026 23:24, kanal sahibi onayı) — ayrıntı `references/kling_kurallari.md`
+- İstem: özne → tek eylem → ortam (3–4 öğe) → kamera → ışık → stil; metinden videoda 50–80 kelime, görselden videoda 20–40 kelime (yalnız hareket). Duygu adı değil beden yaz (trembling, ears flatten, leans into). "cinematic, photorealistic, 4K" gibi dolgu yok.
+- Her klip "Ends on …" ile adı konmuş son kareyle biter; durağan planda "camera fixed".
+- Karakter kartı + ışık kartı her istemde AYNEN tekrarlanır (ayırt edici işaretler: ör. beyaz göğüs, beyaz ön patiler, burunda ince beyaz şerit). Bir videoda tek ışık tarifi.
+- Tutarlılık için yol: önce onaylı referans görsel → görselden video; bir klibin son karesi sonrakinin start_image'ı (Replicate kling-v2.5-turbo-pro'da start_image/end_image var; start_image verilince aspect_ratio yok sayılır → görsel 9:16 olmalı; süre 5/10 sn; ses modelden gelmez).
+- Negatif liste kısa, "no" yazılmaz: extra legs, extra tails, merged bodies, deformed paws, morphing, kitten changing color or markings, humans, text, watermark, cartoon, plastic fur, oversaturated colors.
+- İki hayvanın bedeni ayrı görünecek pozlar seç (kaynaşma riski). Hızlı hareketi yavaş üret, kurguda hızlandır.
