@@ -1,10 +1,10 @@
-000 fark=0 | Bu husky, pizzadan gözünü bir saniye bile ayırmadı. || Bu husky, pizzadan gözünü bir saniye bile ayırmadı.
-001 fark=0 | Sahibi dilimleri koparırken kıpırdamadan bekledi. || Sahibi dilimleri koparırken kıpırdamadan bekledi.
+000 fark=0 | Bu husky, pizzadan gözünü bir saniye bile ayırmadı. || Bu husky pizzadan gözünü bir saniye bile ayırmadı.
+001 fark=5 | Sahibi dilimleri koparırken kıpırdamadan bekledi. || Altyazı M.K. || large-v3: Sahibi dilimleri koparırken kıpırdamadan bekledi.
 002 fark=0 | Sonra burnunu yavaş yavaş masaya doğru uzattı. || Sonra burnunu yavaş yavaş masaya doğru uzattı.
-003 fark=0 | Dilim havaya kalkınca gözleri de yukarı çıktı. || Dilim havaya kalkınca gözleri de yukarı çıktı.
-004 fark=1 | Ama dilim yukarıda kaldı, sahibi kahkahayı bastı. || Ama dilim yukarıda kaldı sahibi kahkaya bastı. || large-v3: Ama dilim yukarıda kaldı, sahibi kahkahayı bastı.
+003 fark=0 | Dilim havaya kalkınca gözleri de yukarı çıktı. || dilim havaya kalkınca gözleri de yukarı çıktı.
+004 fark=1 | Ama dilim yukarıda kaldı, sahibi kahkahayı bastı. || Ama dilim yukarıda kaldı, sahibi kahkaya bastı. || large-v3: Ama dilim yukarıda kaldı. Sahibi kahkahayı bastı.
 005 fark=0 | Yüzüne bakılırsa bu şakayı hiç komik bulmadı. || Yüzüne bakılırsa bu şakayı hiç komik bulmadı.
 006 fark=0 | Sonra öyle bir şey yaptı ki kalpler eridi. || Sonra öyle bir şey yaptı ki kalpler eridi.
-007 fark=0 | Pizzayı bırakıp sahibine kocaman sarıldı. || Pizzayı bırakıp sahibine kocaman sarıldı.
+007 fark=0 | Pizzayı bırakıp sahibine kocaman sarıldı. || Pizza'yı bırakıp sahibine kocaman sarıldı.
 008 fark=0 | Başını omzuna yasladı ve hiç kıpırdamadı. || Başını omzuna yasladı ve hiç kıpırdamadı.
 009 fark=0 | Ekrana çift tıkladığınızdaysa bir pati çıkar. || Ekrana çift tıkladığınızda ise bir pati çıkar.
