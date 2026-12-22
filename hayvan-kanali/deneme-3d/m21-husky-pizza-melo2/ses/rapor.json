@@ -1,0 +1,72 @@
+{
+ "000": {
+  "yazi": "Bu husky, pizzadan gözünü bir saniye bile ayırmadı.",
+  "duyulan": "Bu husky pizzadan gözünü bir saniye bile ayırmadı.",
+  "hata": 0,
+  "sure": 3.16,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Sahibi dilimleri koparırken kıpırdamadan bekledi.",
+  "duyulan": "Sahibi dilimleri koparırken kıpırdamadan bekledi.",
+  "hata": 0,
+  "sure": 3.34,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Sonra burnunu yavaş yavaş masaya doğru uzattı.",
+  "duyulan": "Sonra burnunu yavaş yavaş masaya doğru uzattı.",
+  "hata": 0,
+  "sure": 2.8,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Dilim havaya kalkınca gözleri de yukarı çıktı.",
+  "duyulan": "dilim havaya kalkınca gözleri de yukarı çıktı.",
+  "hata": 0,
+  "sure": 2.5,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Ama dilim yukarıda kaldı, sahibi kahkahayı bastı.",
+  "duyulan": "Ama dilim yukarıda kaldı. Sahibi kahkayı bastı.",
+  "hata": 1,
+  "sure": 3.48,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Yüzüne bakılırsa bu şakayı hiç komik bulmadı.",
+  "duyulan": "Yüzüne bakılırsa bu şakayı hiç komik bulmadı.",
+  "hata": 0,
+  "sure": 2.62,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Sonra öyle bir şey yaptı ki kalpler eridi.",
+  "duyulan": "Sonra öyle bir şey yaptı ki kalpler eridi.",
+  "hata": 0,
+  "sure": 2.66,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Pizzayı bırakıp sahibine kocaman sarıldı.",
+  "duyulan": "Pizza'yı bırakıp sahibine kocaman sarıldı.",
+  "hata": 0,
+  "sure": 2.98,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Başını omzuna yasladı ve hiç kıpırdamadı.",
+  "duyulan": "Başını omzuna yasladı ve hiç kıpırdamadı.",
+  "hata": 0,
+  "sure": 3.34,
+  "uygun": true
+ },
+ "009": {
+  "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar.",
+  "duyulan": "Ekrana çift tıkladığınızda ise bir pati çıkar.",
+  "hata": 0,
+  "sure": 2.49,
+  "uygun": true
+ }
+}

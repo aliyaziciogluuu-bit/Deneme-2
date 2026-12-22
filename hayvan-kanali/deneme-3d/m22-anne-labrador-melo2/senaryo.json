@@ -1,0 +1,148 @@
+{
+ "dikey": true,
+ "baslik": "Yorgun Anne Köpeğin Gözlerine Bakın 🥺🐶 #shorts",
+ "aciklama": "Yorgun bir anne köpek, yavrusunu gözleri kapalı bile olsa tek tek temizledi.\nBu video temsilî bir hikâyedir; görüntüler gerçek bir anne köpeğe ve yavrularına aittir.\n\nGörüntüler (Pexels lisansı): Magda Ehlers\nMüzik: \"Forgiveness\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #köpek #annesevgisi #yavruköpek #labrador #hayvanlar #avludakikomşular",
+ "etiketler": [
+  "anne köpek",
+  "yavru köpek",
+  "labrador",
+  "anne sevgisi",
+  "duygusal hayvan",
+  "hayvan hikayesi",
+  "shorts"
+ ],
+ "beyan": "Görüntülerin tamamı gerçek anne köpek ve yavrularının Pexels videosudur; yapay zekâ görüntüsü yoktur; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "duygu_affetmek_magmi",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Annenle en sevdiğin anın ne? 🥺❤️ Bu videoyu annene gönder",
+ "sahneler": [
+  {
+   "ad": "Anne Kedi Yavrularını Kapıya Bıraktı… Sonra Bakın Ne Oldu 🥺🐱 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Bu anne köpeğin gözlerine bakın, çok yorgun görünüyor."
+    },
+    {
+     "yazi": "Yanında minik yavruları karınlarını doyuruyordu."
+    },
+    {
+     "yazi": "Biri doyunca annesi yavaşça başını ona çevirdi."
+    },
+    {
+     "yazi": "Gözlerini kapatıp onu tepeden tırnağa yaladı."
+    },
+    {
+     "yazi": "Minik yavru keyiften ayaklarını havaya dikti."
+    },
+    {
+     "yazi": "Patilerini, minik karnını tek tek temizledi."
+    },
+    {
+     "yazi": "Sonunda yavru, annesinin patilerinin dibine kıvrıldı."
+    },
+    {
+     "yazi": "Dünyada anne sevgisinden daha sıcak bir yer yok."
+    },
+    {
+     "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ok": {
+   "uc": [
+    0.45,
+    0.42
+   ],
+   "kuyruk": [
+    0.82,
+    0.2
+   ],
+   "sure": 2.2,
+   "renk": "kirmizi"
+  },
+  "ikonlar": [
+   {
+    "cumle": 0,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 1.2,
+    "sure": 2.2,
+    "boy": 200
+   },
+   {
+    "cumle": 3,
+    "tur": "emoji",
+    "e": "❤️",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.6,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 4,
+    "tur": "daire",
+    "xy": [
+     0.55,
+     0.55
+    ],
+    "ofs": 0.3,
+    "sure": 2.2,
+    "boy": 360
+   },
+   {
+    "cumle": 6,
+    "tur": "zzz",
+    "xy": [
+     0.55,
+     0.5
+    ],
+    "ofs": 0.4,
+    "sure": 2.6,
+    "boy": 140
+   },
+   {
+    "cumle": 7,
+    "tur": "emoji",
+    "e": "🥹",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.4,
+    "sure": 2.4,
+    "boy": 200
+   }
+  ],
+  "son": {
+   "cumle": 8,
+   "tur": "pati"
+  }
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.1,
+ "bitis_sn": 1.4,
+ "muzik_db": -8,
+ "muzik_oran": 2,
+ "altyazi_y": 0.71
+}

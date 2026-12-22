@@ -1,0 +1,163 @@
+{
+ "dikey": true,
+ "baslik": "Pizzayı Alamayan Husky Sonunda Ne Yaptı? 😂🐶 #shorts",
+ "aciklama": "Husky pizzadan gözünü ayıramadı ama sonunda pizzadan daha güzel bir şey buldu.\nBu video temsilî bir hikâyedir; görüntüler gerçek bir husky ve sahibine aittir.\n\nGörüntüler (Pexels lisansı): Yaroslav Shuraev\nMüzik: \"Ukulele\" – Astounded (Freesound), CC0\n\n#shorts #husky #köpek #komikköpek #pizza #hayvanlar #avludakikomşular",
+ "etiketler": [
+  "husky",
+  "komik köpek",
+  "pizza",
+  "köpek sevgisi",
+  "komik hayvanlar",
+  "sevimli köpek",
+  "shorts"
+ ],
+ "beyan": "Görüntülerin tamamı gerçek husky ve sahibinin Pexels videolarıdır; yapay zekâ görüntüsü yoktur; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "komik_ukulele_astounded",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Sen olsan bu bakışa dayanıp pizzayı verir miydin? 😂🍕 Köpeği yemek dilenen bir arkadaşını etiketle 🐶",
+ "sahneler": [
+  {
+   "ad": "Anne Kedi Yavrularını Kapıya Bıraktı… Sonra Bakın Ne Oldu 🥺🐱 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Bu husky, pizzadan gözünü bir saniye bile ayırmadı."
+    },
+    {
+     "yazi": "Sahibi dilimleri koparırken kıpırdamadan bekledi."
+    },
+    {
+     "yazi": "Sonra burnunu yavaş yavaş masaya doğru uzattı."
+    },
+    {
+     "yazi": "Dilim havaya kalkınca gözleri de yukarı çıktı."
+    },
+    {
+     "yazi": "Ama dilim yukarıda kaldı, sahibi kahkahayı bastı."
+    },
+    {
+     "yazi": "Yüzüne bakılırsa bu şakayı hiç komik bulmadı."
+    },
+    {
+     "yazi": "Sonra öyle bir şey yaptı ki kalpler eridi."
+    },
+    {
+     "yazi": "Pizzayı bırakıp sahibine kocaman sarıldı."
+    },
+    {
+     "yazi": "Başını omzuna yasladı ve hiç kıpırdamadı."
+    },
+    {
+     "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ok": {
+   "uc": [
+    0.22,
+    0.5
+   ],
+   "kuyruk": [
+    0.55,
+    0.17
+   ],
+   "sure": 2.2,
+   "renk": "sari"
+  },
+  "ikonlar": [
+   {
+    "cumle": 0,
+    "tur": "emoji",
+    "e": "👀",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 1.0,
+    "sure": 2.2,
+    "boy": 200
+   },
+   {
+    "cumle": 3,
+    "tur": "daire",
+    "xy": [
+     0.2,
+     0.5
+    ],
+    "ofs": 0.6,
+    "sure": 2.4,
+    "boy": 300
+   },
+   {
+    "cumle": 4,
+    "tur": "yukleniyor",
+    "xy": [
+     0.22,
+     0.33
+    ],
+    "ofs": 0.3,
+    "sure": 2.6,
+    "boy": 170
+   },
+   {
+    "cumle": 5,
+    "tur": "emoji",
+    "e": "😑",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.3,
+    "sure": 2.2,
+    "boy": 200
+   },
+   {
+    "cumle": 7,
+    "tur": "emoji",
+    "e": "❤️",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.5,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 8,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.5,
+    "sure": 2.2,
+    "boy": 200
+   }
+  ],
+  "son": {
+   "cumle": 9,
+   "tur": "pati"
+  }
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.1,
+ "bitis_sn": 1.4,
+ "muzik_db": -5,
+ "muzik_oran": 2,
+ "altyazi_y": 0.71
+}
