@@ -203,3 +203,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 22.12.2026 20:26 — vidIQ outliers 5 kredi (onaylı): Türkçe Shorts dizinde yok; Melo geyik tohumuyla arama dizi/futbol edit Shorts'ları döndürdü, işe yaramadı. Ders: Türkçe Shorts için outliers kullanma.
 - 22.12.2026 20:27 — vidIQ outliers 5 kredi (onaylı, İngilizce Shorts): işe yaradı, sonuç kanal/veri/patlayan_ingilizce_hayvan_shorts_2026-12-22.md
 - 22.12.2026 20:38 — vidIQ watch_shortform 10 kredi (onaylı): Pawprints of Hope analizi.
+- 22.12.2026 21:08 — vidIQ find_broll 5 arama = 5 kredi (kavuşma/duygu görüntüsü; onaylı)
