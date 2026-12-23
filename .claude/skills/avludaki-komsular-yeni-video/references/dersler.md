@@ -641,3 +641,12 @@ Yeni Melo'larda (m27'den itibaren; planlı/yüklenmiş videolar yeniden üretilm
 
 ## Ders (23.12.2026 15:50, Remix/Yeşil ekran)
 - Yeşil ekran her hesapta/uygulamada çıkmıyor. Kredi harcamadan ÖNCE kanal sahibinden Remix menüsünün ekran görüntüsünü iste; derleme (3 dk) videolarda zaten yok.
+
+## KURAL (kanal sahibi, 23.12.2026 21:24): İlk görselde tut, video içinde tut
+Kaynak: r2 ses remix (Kedim Babamı…) izleme %97,5 ama izlemeye devam yalnız %19,9 → 1.000'de durdu. Açılış kötüyse iyi video da yayılmaz.
+1. İlk kare (0 sn) hareket + tehlike/merak göstermeli; uyuyan, duran, boş sahneyle açılmaz.
+2. İlk 0–2,5 sn'de büyük soru yazısı (Anton, sarı, siyah kontur, ekranın alt-orta kısmı, arayüzün üstünde): "DÜŞECEK Mİ? 😱" tipi; başlıkla aynı kelimeyi taşımaz.
+3. Kanca cümlesi ≤3 sn; asıl olay (şaka/tehlike) en geç 3. sn'de başlar, sona saklanmaz.
+4. Video içinde tutma: ~1/3'te merak köprüsü ("Peki onu kim bulacaktı?"), her 2–4 sn'de kesme/yeni görüntü, sonuç en sonda.
+5. Tek kahraman: aynı hayvan baştan sona (farklı kedi/kuş karıştırılmaz).
+6. Yayından sonra Studio > Etkileşim > "İzlemeye devam edenler" ölçülür; hedef ≥%60. Altındaysa ilk kare/kanca değiştirilir.
