@@ -1,0 +1,38 @@
+{
+ "000": {
+  "yazi": "Bu labrador, evin yeni yavru kedisini kendi bebeği sandı.",
+  "duyulan": "Bu Labrador evin yeni yavru kedisini kendi bebeği sandı.",
+  "hata": 0,
+  "sure": 4.05,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Bu rottweiler, dört taş oyununda pulu kendi ağzıyla attı.",
+  "duyulan": "Bu Rottweiler dört taş oyununda pulu kendi ağzıyla attı.",
+  "hata": 0,
+  "sure": 4.04,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Bu köpek merdivenin başında birini bekliyor; sizce kimi?",
+  "duyulan": "Bu köpek merdivenin başında birini bekliyor. Sizce kimi?",
+  "hata": 0,
+  "sure": 3.66,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Bu koca köpek ise minicik kediden kaçtı!",
+  "duyulan": "Bu koca köpekse minicik kediden kaçtı.",
+  "hata": 0,
+  "sure": 3.38,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "004": {
+  "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar.",
+  "duyulan": "Ekrana çift tıkladığınızda ise bir pati çıkar.",
+  "hata": 0,
+  "sure": 2.8,
+  "uygun": true
+ }
+}
