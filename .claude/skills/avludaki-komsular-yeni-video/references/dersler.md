@@ -638,3 +638,6 @@ Yeni Melo'larda (m27'den itibaren; planlı/yüklenmiş videolar yeniden üretilm
 
 ## Ders (23.12.2026 09:27, m22 labrador ilk 11 sa)
 - İzlemeye devam %51,8, ort. izleme %47,6: ilk cümle 4,6 sn sürdü ve başlıkla aynı sözcükleri taşıyordu ("gözlerine bakın"). Kanca cümlesi en fazla ~3 sn olmalı ve başlıkta geçen sözcüğü tekrar etmemeli; ilk cümlede bir gerilim ya da soru olmalı (yalnız "yorgun görünüyor" yetmez).
+
+## Ders (23.12.2026 15:50, Remix/Yeşil ekran)
+- Yeşil ekran her hesapta/uygulamada çıkmıyor. Kredi harcamadan ÖNCE kanal sahibinden Remix menüsünün ekran görüntüsünü iste; derleme (3 dk) videolarda zaten yok.
