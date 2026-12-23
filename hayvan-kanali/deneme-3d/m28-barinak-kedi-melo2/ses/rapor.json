@@ -1,0 +1,67 @@
+{
+ "000": {
+  "yazi": "Bu kedi, barınakta kimsenin seçmediği son kediydi.",
+  "duyulan": "Bu kedi, barınakta kimsenin seçmediği son kediydi.",
+  "hata": 0,
+  "sure": 3.58,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Her gün kafesinde sessizce bekledi.",
+  "duyulan": "Her gün kafesinde sessizce bekledi.",
+  "hata": 0,
+  "sure": 2.56,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "002": {
+  "yazi": "Ama o sabah, kafesin önünde biri durdu.",
+  "duyulan": "Ama o sabah kafesin önünde biri durdu.",
+  "hata": 0,
+  "sure": 2.76,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Kedi yavaşça kalkıp patisini uzattı.",
+  "duyulan": "Kedi yavaşça kalkıp patisini uzattı.",
+  "hata": 0,
+  "sure": 2.64,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "004": {
+  "yazi": "Ve kapı, ilk kez onun için açıldı.",
+  "duyulan": "ve kapı ilk kez onun için açıldı.",
+  "hata": 0,
+  "sure": 2.32,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Kuyruğunu dimdik kaldırıp dışarı adım attı.",
+  "duyulan": "kuyruğunu dimdik kaldırıp dışarı adım attı.",
+  "hata": 0,
+  "sure": 2.42,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Yeni evinde önce yatağını uzun uzun kokladı.",
+  "duyulan": "yeni evinde önce yatağını uzun uzun kokladı.",
+  "hata": 0,
+  "sure": 3.32,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Kimsenin seçmediği o kedi, şimdi güneşin ortasında uyuyor.",
+  "duyulan": "Kimsenin seçmediği o kedi şimdi güneşin ortasında uyuyor.",
+  "hata": 0,
+  "sure": 3.98,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar.",
+  "duyulan": "Ekrana çift tıkladığınızda ise bir pati çıkar.",
+  "hata": 0,
+  "sure": 2.51,
+  "uygun": true
+ }
+}

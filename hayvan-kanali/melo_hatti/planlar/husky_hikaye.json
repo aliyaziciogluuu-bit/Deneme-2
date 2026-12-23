@@ -15,8 +15,8 @@
  ],
  "senaryo": {
   "baslik": "Pizzayı Alamayan Husky Sonunda Ne Yaptı? 😂🐶 #shorts",
-  "sabit_yorum": "Sen olsan bu bakışa dayanıp pizzayı verir miydin? 😂🍕 Köpeği yemek dilenen bir arkadaşını etiketle 🐶",
-  "aciklama": "Husky pizzadan gözünü ayıramadı ama sonunda pizzadan daha güzel bir şey buldu.\nBu video temsilî bir hikâyedir; görüntüler gerçek bir husky ve sahibine aittir.\n\nGörüntüler (Pexels lisansı): Yaroslav Shuraev\nMüzik: \"Ukulele\" – Astounded (Freesound), CC0\n\n#shorts #husky #köpek #komikköpek #pizza #hayvanlar #avludakikomşular",
+  "sabit_yorum": "Sen olsan bu bakışa dayanıp pizzayı verir miydin? 😂🍕 Bu videoyu pizzasını paylaşmayan arkadaşına gönder 🐶",
+  "aciklama": "Husky pizzadan gözünü ayıramadı ama sonunda pizzadan daha güzel bir şey buldu.\nBu videoyu pizzasını paylaşmayan arkadaşına gönder 🍕\nBu video temsilî bir hikâyedir; görüntüler gerçek bir husky ve sahibine aittir.\n\nGörüntüler (Pexels lisansı): Yaroslav Shuraev\nMüzik: \"Ukulele\" – Astounded (Freesound), CC0\n\n#shorts #husky #köpek #komikköpek #pizza #hayvanlar #avludakikomşular",
   "etiketler": [
    "husky",
    "komik köpek",
@@ -66,17 +66,6 @@
     "ofs": 1.0,
     "sure": 2.2,
     "boy": 200
-   },
-   {
-    "cumle": 3,
-    "tur": "daire",
-    "xy": [
-     0.4,
-     0.62
-    ],
-    "ofs": 0.6,
-    "sure": 2.4,
-    "boy": 330
    },
    {
     "cumle": 4,
