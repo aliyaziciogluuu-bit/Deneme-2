@@ -1,0 +1,206 @@
+{
+ "eski": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m27-tay-melo2",
+ "yeni": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m29-terlik-kopek-melo2",
+ "cumleler": [
+  "Bu bakışı gördüysen, evden bir şey kaybolacak.",
+  "Kulaklarını dikti ve hiç kıpırdamadan bekledi.",
+  "Sonra bir anda arkasını dönüp koridora fırladı.",
+  "Doğruca en uçtaki odaya daldı.",
+  "Ve oradan ağzında kocaman bir terlikle çıktı.",
+  "Terlik neredeyse kendi boyundaydı ama bırakmaya hiç niyeti yoktu.",
+  "Gururla tam kameranın önüne kadar getirdi.",
+  "Sanki bugünün ganimeti buymuş gibi.",
+  "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+ ],
+ "senaryo": {
+  "baslik": "Küçük Köpek Odadan Neyle Çıktı? 😂🐶 #shorts",
+  "sabit_yorum": "Sizin evde de terlikler kayboluyor mu? 😂🐾 Bu videoyu terliği hep kaybolan birine gönder 🐶",
+  "aciklama": "Koridorun ucundaki odaya koşan küçük köpek, kendi boyundaki terlikle geri döndü.\nBu videoyu terliği hep kaybolan birine gönder 😂\nBu video temsilî bir hikâyedir; görüntüler gerçek bir köpeğe aittir.\n\nGörüntü (Pexels lisansı): Moises Caro\nMüzik: \"Musical jester\" – Rolly-SFX (Freesound), CC0\n\n#shorts #köpek #komikköpek #terlik #hayvanlar #avludakikomşular",
+  "etiketler": [
+   "komik köpek",
+   "terlik çalan köpek",
+   "küçük köpek",
+   "komik hayvanlar",
+   "köpek videoları",
+   "shorts"
+  ],
+  "muzik": "komik_soytari_rolly",
+  "muzik_db": -4,
+  "muzik_oran": 2,
+  "beyan": "Görüntülerin tamamı gerçek bir köpeğe ait tek bir Pexels videosudur (bazı yerlerde yakınlaştırıldı); yapay zekâ görüntüsü yoktur; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır."
+ },
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ok": {
+   "uc": [
+    0.5,
+    0.42
+   ],
+   "kuyruk": [
+    0.85,
+    0.22
+   ],
+   "sure": 2.0,
+   "renk": "kirmizi"
+  },
+  "ikonlar": [
+   {
+    "cumle": 0,
+    "tur": "emoji",
+    "e": "👀",
+    "xy": [
+     0.82,
+     0.25
+    ],
+    "ofs": 0.6,
+    "sure": 2.2,
+    "boy": 190
+   },
+   {
+    "cumle": 2,
+    "tur": "emoji",
+    "e": "💨",
+    "xy": [
+     0.15,
+     0.62
+    ],
+    "ofs": 0.3,
+    "sure": 2.0,
+    "boy": 190
+   },
+   {
+    "cumle": 4,
+    "tur": "emoji",
+    "e": "😂",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.6,
+    "sure": 2.2,
+    "boy": 190
+   },
+   {
+    "cumle": 7,
+    "tur": "emoji",
+    "e": "🏆",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.3,
+    "sure": 2.2,
+    "boy": 190
+   }
+  ],
+  "cta": [
+   5
+  ],
+  "son": {
+   "cumle": 8,
+   "tur": "pati"
+  }
+ },
+ "cekimler": [
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p28829625.mp4",
+    0,
+    3.4,
+    {}
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p28829625.mp4",
+    4.4,
+    7.7,
+    {}
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p28829625.mp4",
+    9.2,
+    12.3,
+    {}
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p28829625.mp4",
+    15.4,
+    18.5,
+    {
+     "kz": 2.2,
+     "kx": 0.36,
+     "ky": 0.5
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p28829625.mp4",
+    26.4,
+    30.6,
+    {
+     "kz": 2.4,
+     "kx": 0.3,
+     "ky": 0.52
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p28829625.mp4",
+    33.4,
+    37.7,
+    {
+     "kz": 2.2,
+     "kx": 0.36,
+     "ky": 0.52
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p28829625.mp4",
+    40.4,
+    43.7,
+    {
+     "kz": 1.6,
+     "kx": 0.38,
+     "ky": 0.55
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p28829625.mp4",
+    45.0,
+    47.5,
+    {
+     "kz": 1.2,
+     "kx": 0.42,
+     "ky": 0.55
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p28829625.mp4",
+    48.5,
+    51.4,
+    {}
+   ]
+  ]
+ ]
+}
