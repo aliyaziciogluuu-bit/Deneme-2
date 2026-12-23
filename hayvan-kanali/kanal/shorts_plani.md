@@ -427,3 +427,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 24.12.2026 00:16 — m31 1. saat kontrol hatırlatması kuruldu (kanal sahibi istedi): 24.12 01:16, trig_01JGj6ThdmUESMp3Vg9GNdZM (IG durumu + Studio 'izlemeye devam' ekran görüntüsü isteği).
 - 24.12.2026 00:17 — m31 sabit yorum eklendi (kanal sahibi).
 - 24.12.2026 00:33 — m31 Studio (kanal sahibi): ilk 20 dk 7 görüntüleme, 0 beğeni, 1 yorum (sabit); ort. izleme % henüz yok. Abone 792. Gece yarısı yayını, beklenen yavaş başlangıç. Karşılaştırma: köpek–tavşan 3 sa 34 dk ~1 B.
+- 24.12.2026 01:02 — m31 47. dk (Studio, kanal sahibi): İzlemeye devam %40,0 / geçti %60,0; ort. izleme 0:14 / 0:30 (~%47), 'her zamankiyle aşağı yukarı aynı'; hype 0. Örnek çok küçük (gece yarısı, ~10–20 izleyici). Kedi remix %19,9'un 2 katı; hedef %60'ın altında. Instagram Reel çıktı: instagram.com/reel/DhTkcrez-h5/. 01:16 hatırlatması veri geldiği için silindi.
