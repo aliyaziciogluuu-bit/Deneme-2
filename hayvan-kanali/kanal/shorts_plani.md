@@ -383,3 +383,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 23.12.2026 16:57 — YAYINLANDI (kanal sahibi kendi telefonundan, ses remix): r2 'Annem Sevince vs Babam Sevince' — IO69U-3DSMY. Kaynak ses qjIkye9LvW8. 24 sa kontrol: 24.12.2026 ~17:00 (Windsor, ücretsiz).
 - 23.12.2026 17:09 — r2 ses remix İLK 15 DK (Studio ekranı): 300 görüntüleme, 3 beğeni, 0 yorum. Karşılaştırma: Ev Çıyanı ilk 5 sa 9 dk = 1.000 (2/10). Kanal 778 abone.
 - 23.12.2026 17:15 — KARŞILAŞTIRMA: rekor açılış yaşlı köpek m17 = 31 dk 526 (≈17/dk), 53 dk 929, 2 sa 4 dk 1,3 B. r2 ses remix 15 dk 300 (≈20/dk) → rekor hızında/biraz üstünde. Sonraki okuma ~1 sa (hedef >929 ise rekor kırılır).
+- 23.12.2026 17:23 — r2 28 dk: 488 görüntüleme (normalden +348, YouTube: 'diğer Shorts'lardan 3,5 kat, daha çok paylaşıldı'). Eğri: ~12. dk 300 → düzlük → ~20. dk ikinci itiş. m17 rekoru 31 dk 526 ile başa baş. Tutma verisi henüz yok.
