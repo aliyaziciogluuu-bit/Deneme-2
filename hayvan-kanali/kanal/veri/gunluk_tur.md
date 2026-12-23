@@ -10,3 +10,4 @@
 | 22.12.2026 17:13 | ara (donmak üzere kedi) | – | – | Kedi Melo ≈3,5 gün 16,9 B, +230 abone, %74,9 (kanal rekoru). |
 | 22.12.2026 18:22 | ara (Studio) | 771 | – | Ördek 23 dk 18; yaşlı köpek 21,4 sa 2,7 B %62,3; 28 gün 88,8 B / 623 sa. |
 | 22.12.2026 21:53 | akşam | 774 | 101.580 | Sabaha göre +14 abone, +2.544 izlenme (kanal 100 B toplamı geçti). Instagram: ördek 18:00 ve kediler 21:00 Reels çıktı. Labrador 22:00 YouTube+IG planlı. Kredili video okuması yok (kanal sahibi kararı). |
+| 23.12.2026 09:57 | sabah | 777 | 107.749 | Akşama göre +3 abone, +6.169 izlenme. Windsor YouTube kotası dolu → video bazlı veri yok (kredili okuma yapılmadı). Labrador (Studio ekranı) 11,5 sa 1,0 B, devam %51,8, ort. %47,6. m27 tay 25 Ara 18:00 planlandı (KZtUhePNM-s). Bekçi: yalnız eski uzun video klip eksikleri (footage git'te yok), Melo'larda sorun yok. Öneri: 26 Ara 18:00 m21 husky yeniden kurulum (0 $), 27 Ara 21:00 m28 barınak kedisi (Kling ~2,5–3,5 $) — onay bekliyor. |
