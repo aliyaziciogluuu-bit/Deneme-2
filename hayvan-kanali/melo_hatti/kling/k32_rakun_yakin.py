@@ -16,7 +16,7 @@ J=[
 ("k32_ilk",f"Very close handheld shot. Gloved hands of {MAN} slowly reach in toward {MOM}. She hisses and leans over her babies, then he gently scoops one tiny baby raccoon from under her with both gloved hands. The raccoon fills most of the frame. {L}"),
 ("k32_ikinci",f"Very close handheld shot. Gloved hands hold a tiny wet baby raccoon close to the camera, then lower it onto an orange life vest. In the background {MOM} on the car roof watches, mouth open, tense. {L}"),
 ("k32_yumusama",f"Extreme close-up handheld shot of the face of {MOM} on the wet car roof, rain on her fur. She stops hissing, closes her mouth and looks calmly toward the camera, ears coming forward, breathing. One tiny baby raccoon under her chin. {L}"),
-("k32_gecis",f"Very close handheld shot. {MOM} calmly climbs from the car roof onto the orange inflatable edge of the rescue boat right next to the camera, toward the gloved hands, her last tiny baby walking close beside her. {L}"),
+("k32_gecis",f"Very close handheld shot. {MOM} gently carries her last tiny baby in her mouth, the way a mother cat carries a kitten, and calmly climbs from the car roof onto the orange inflatable edge of the rescue boat right next to the camera, toward the gloved hands. {L}"),
 ("k32_sarilma",f"Close handheld shot. {MAN} holds {MOM} and her babies against his yellow jacket in a dry grey blanket, the mother raccoon calmly resting her head on his arm. He looks down at them and smiles with relief, floodwater behind. {L}"),
 ]
 def post(p,img=None):
