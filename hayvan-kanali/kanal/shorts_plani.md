@@ -379,3 +379,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 23.12.2026 15:56 — REMIX KAPANDI: kanal sahibi YouTube'u güncelledi, Yeşil ekran yine yok. Remix fikri bırakıldı; Melo hattına devam.
 - 23.12.2026 16:24 — REMIX KONTROL: Kitle 'çocuklara özel değil', ülke Türkiye, klipler açık, kısıtlı mod kapalı, uygulama güncel — yine de remix yalnızca 'Sesi kullan' açıyor. Sonuç: YouTube özelliği bu hesaba vermemiş. Ara sıra remix menüsüne bakılacak; açılırsa r1 ses yöntemi hazır.
 - 23.12.2026 16:33 — SES REMIX r2 HAZIR: watch_shortform (10) + find_broll (1) = 11 kredi (onaylı). 14 sn sessiz video, kaynak sesin zamanlamasına göre (7,5 sn 'uh-oh' anında kedi patisiyle eli yakalıyor). Dosya deneme-3d/r2-ses-remix-kedi/.
+- 23.12.2026 16:48 — r2 GÜNCELLENDİ (kanal sahibi: babada kedi kaçmalı/tırmalamalı): find_broll ×2 (2 kredi, onaylı). BABAM kısmı = piyanodan atlayıp kaçan beyaz kedi (cottonbro, Pexels 6853400, %84 hız), 💨 7,6 sn; sonra boş oda.
