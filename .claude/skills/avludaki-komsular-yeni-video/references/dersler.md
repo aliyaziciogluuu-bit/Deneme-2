@@ -635,3 +635,6 @@ Yeni Melo'larda (m27'den itibaren; planlı/yüklenmiş videolar yeniden üretilm
 - Tutarlılık için yol: önce onaylı referans görsel → görselden video; bir klibin son karesi sonrakinin start_image'ı (Replicate kling-v2.5-turbo-pro'da start_image/end_image var; start_image verilince aspect_ratio yok sayılır → görsel 9:16 olmalı; süre 5/10 sn; ses modelden gelmez).
 - Negatif liste kısa, "no" yazılmaz: extra legs, extra tails, merged bodies, deformed paws, morphing, kitten changing color or markings, humans, text, watermark, cartoon, plastic fur, oversaturated colors.
 - İki hayvanın bedeni ayrı görünecek pozlar seç (kaynaşma riski). Hızlı hareketi yavaş üret, kurguda hızlandır.
+
+## Ders (23.12.2026 09:27, m22 labrador ilk 11 sa)
+- İzlemeye devam %51,8, ort. izleme %47,6: ilk cümle 4,6 sn sürdü ve başlıkla aynı sözcükleri taşıyordu ("gözlerine bakın"). Kanca cümlesi en fazla ~3 sn olmalı ve başlıkta geçen sözcüğü tekrar etmemeli; ilk cümlede bir gerilim ya da soru olmalı (yalnız "yorgun görünüyor" yetmez).
