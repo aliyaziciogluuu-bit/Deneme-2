@@ -384,3 +384,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 23.12.2026 17:09 — r2 ses remix İLK 15 DK (Studio ekranı): 300 görüntüleme, 3 beğeni, 0 yorum. Karşılaştırma: Ev Çıyanı ilk 5 sa 9 dk = 1.000 (2/10). Kanal 778 abone.
 - 23.12.2026 17:15 — KARŞILAŞTIRMA: rekor açılış yaşlı köpek m17 = 31 dk 526 (≈17/dk), 53 dk 929, 2 sa 4 dk 1,3 B. r2 ses remix 15 dk 300 (≈20/dk) → rekor hızında/biraz üstünde. Sonraki okuma ~1 sa (hedef >929 ise rekor kırılır).
 - 23.12.2026 17:23 — r2 28 dk: 488 görüntüleme (normalden +348, YouTube: 'diğer Shorts'lardan 3,5 kat, daha çok paylaşıldı'). Eğri: ~12. dk 300 → düzlük → ~20. dk ikinci itiş. m17 rekoru 31 dk 526 ile başa baş. Tutma verisi henüz yok.
+- 23.12.2026 17:44 — r2 50 dk: 789 görüntüleme, 6 beğeni, 2/10. m17 rekoru 53 dk 929 → biraz geride (28→50 dk ≈14/dk; m17 31→53 dk ≈18/dk). Yine de kanalın 2. en hızlı açılışı.
