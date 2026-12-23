@@ -653,3 +653,4 @@ Kaynak: r2 ses remix (Kedim Babamı…) izleme %97,5 ama izlemeye devam yalnız 
 
 ## 23.12.2026 23:06 — Kling: hayvan ağzında yavru taşıma
 Kling 2.5 turbo pro'da 'anne ağzında yavru taşıyor' 4 denemede: 2 kez güvenlik filtresi, 1 kez yok sayıldı, 1 kez kanlı et/ölü av gibi çıktı. Yalnız eski ortamda (k32) bir kez temiz çıktı. Bu sahne Kling'e yazılmaz; anne yavrunun yanında yürür ya da yavruyu burnuyla iter.
+Çözüm (23.12.2026 23:13): iyi çıkan eski karenin arka planı Flux Kontext ile değiştirilip Kling'e başlangıç resmi verildi, tarifte 'mouth' yazılmadan ('held close under her chin') → temiz çıktı.
