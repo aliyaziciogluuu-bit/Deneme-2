@@ -127,7 +127,10 @@ def main():
         bagla(KOK / k / f"{anahtar}_yukleme.txt", hedef / f"{sira}_SHORTS_{ad}_metin.txt")
         ilgili = [t for t, g in sorted(takvim.items()) if k in (g.get("uzun"), g.get("planli_uzun")) and t <= tarih] \
             + [t for t in [YOUTUBEDA_PLANLI.get(k)] if t and t <= tarih]
+        kis = json.loads((KOK / k / "sahne.json").read_text(encoding="utf-8")).get("yagis") == "kar"
+        # kanal sahibinin kararı (23 Aralık, Ö1): uzun sürümü henüz yoksa kış Shorts'u kanalın en güçlü videosuna bağlanır
         ilgili_metin = (f"{TR[ad]} uzun videosu" if ilgili or k in ("01-rainy-cabin", "03-christmas-cabin", "04-snowy-village")
+                        else "şimdilik 1 saatlik Cozy Winter Cabin (uzun sürüm yayınlanınca ona çevir)" if kis
                         else "henüz yok (uzun sürüm yayınlanınca bağla)")
         adimlar += [f"{sira}) SHORTS (saat 19:30): {TR[ad]}",
                     f"   - Video: {sira}_SHORTS_{ad}.mp4",

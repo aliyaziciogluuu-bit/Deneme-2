@@ -25,3 +25,9 @@ Kanal sahibi "buradan yapabileceğin her şeyi sen yap" dedi. vidIQ'nun yayınla
 | Tarih | Shorts | YouTube |
 |---|---|---|
 | 2026-12-31 19:30 | 14-new-year-loft / shorts2 (POV) | qqFI-YXKqtk |
+| 2027-01-05 19:30 | 34-snowy-village-cabin / shorts | 1E02-Z8i-Ig |
+| 2027-01-08 19:30 | 34-snowy-village-cabin / shorts2 (POV) | _NEz2Dt_HUg |
+| 2027-01-12 19:30 | 36-frozen-lake-cabin / shorts | 7lSRJw5OZIw |
+| 2027-01-15 19:30 | 36-frozen-lake-cabin / shorts2 (POV) | 5FZl1GkDAGA |
+| 2027-01-19 19:30 | 33-blizzard-winter-cabin / shorts | v3vhssnb2I0 |
+| 2027-01-23 19:30 | 33-blizzard-winter-cabin / shorts2 (POV) | pkDBucKJXIs |

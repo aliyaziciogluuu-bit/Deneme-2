@@ -247,6 +247,10 @@ Kullanıcı, işin "farklı ajanlar ve yöneticiler birbirinin onayını alarak"
 5. **Özgünlük:** Aynı görsel farklı süre ya da adla yeniden yüklenmez (ör. 06 kafe 8 saatlik yapılmaz; yeni bir kafe görseli gerekir). Her sahnenin kendi öyküsü olur.
 6. **Mevsim takvimi:** Noel'e kadar Noel/kar; Ocak–Şubat kış ve yağmur; Mart–Nisan bahar (kiraz çiçeği); Eylül–Ekim sonbahar kafe ve kulübe. Fikirler `kanal/fikirler.json`'da `mevsim` alanıyla.
 7. **Rakip takibi:** Ayda bir Cozy Dream Window ve büyük ambiyans kanallarına bak (`kanal/rakip_analizi.md`).
+8. **Kazanan videoya köprü (kanal sahibinin kararı, 23 Aralık):** Uzun sürümü henüz yayında olmayan kış (kar) Shorts'unun İlgili videosu geçici olarak 1 saatlik Cozy Winter Cabin olur; uzun sürüm çıkınca ona çevrilir. Uzun videoların bitiş ekranında da bu video durur. Sebep: 14 günde 10 bin dakikayla kanalın motoru (`kanal/analiz/2026-12-23_8saat_1saat.md`).
+9. **Ocak teması:** Ocak'ta yalnızca kar + kulübe + ateş. Fırtına, orman gibi farklı konular Şubat'a (yağmur dönemi). Sebep: deniz feneri ve karlı orman 8 saatlikleri zayıf kaldı, Noel kulübesi kalıbı güçlü.
+10. **Süre kararı:** 3 saat / 8 saat karışık plan 28 Ocak seri değerlendirmesine kadar sürer; kalıcı karar o gün kanal sahibiyle verilir.
+11. **Shorts yüklemesi vidIQ ile buluttan (22 Aralık):** Akış `kanal/VIDIQ_YUKLEME.md`'de. Her toplu gönderimden önce kanal sahibine liste gösterilir, onayla gönderilir.
 8. **Rakip hitlerinin yöntemleri (kanal sahibinin onayı, 8 Aralık; vidIQ 7 Aralık).** Her yeni başlık, küçük resim ve sahne şu listeden geçer:
    - **Başlık:** Aranan ifade gerekirse "[hava] [mekân] Ambience" biçiminde olur (ör. "Rainy Café Ambience"), ardından ses öğeleri ve kullanım ("for Sleep", "for Study") gelir.
    - **Ses:** En çok izlenen birleşim yağmur ya da fırtına ile şömine çıtırtısı; mekân olarak kulübe, kafe ve pencere önü. Fikir seçerken bu birleşime öncelik ver.
