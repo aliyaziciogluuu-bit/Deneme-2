@@ -1,0 +1,196 @@
+{
+ "eski": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m28-barinak-kedi-melo2",
+ "yeni": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m30-yavru-kus-melo2",
+ "cumleler": [
+  "Bu yavru kuş daha uçmayı bilmiyordu.",
+  "Ama rüzgârlı bir sabah yuvanın kenarına çıktı ve aşağı düştü.",
+  "Annesi dalda çaresizce kanat çırptı.",
+  "Peki onu yerde kim bulacaktı?",
+  "Sonra bir el onu avucuna aldı.",
+  "Minik ağzını kocaman açıp hemen yemek istedi.",
+  "El onu yavaşça yuvasına geri bıraktı.",
+  "Ve annesi ağzında bir tırtılla hemen yanına uçtu.",
+  "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+ ],
+ "senaryo": {
+  "baslik": "Yuvadan Düştü, Annesi Dalda Çaresizce Bekledi 🥺🐦 #shorts",
+  "sabit_yorum": "Sen olsan bu yavruyu yuvasına geri koyar mıydın? 🥺🐦 Bu videoyu kuşları seven birine gönder ❤️",
+  "aciklama": "Daha uçmayı bilmeyen yavru kuş rüzgârlı bir sabah yuvasından düştü; annesi dalda çaresizce bekledi.\nBu videoyu kuşları seven birine gönder 🐦\nBu video temsilî bir hikâyedir; görüntülerin bir kısmı yapay zekâ ile canlandırılmıştır.\n\nGörüntü: Zeynep Coşkun (Pexels)\nMüzik: \"Sad Violin Piano Music\" – rahulsawla_ (Freesound), CC0\n\n#shorts #kuş #yavrukuş #baştankara #hayvanlar #avludakikomşular",
+  "etiketler": [
+   "yavru kuş",
+   "yuvadan düşen kuş",
+   "baştankara",
+   "kuş kurtarma",
+   "duygusal hayvan",
+   "hayvan hikayesi",
+   "shorts"
+  ],
+  "beyan": "Avuçtaki yavru kuş görüntüsü gerçektir (Zeynep Coşkun, Pexels); düşüş, anne kuş, yuvaya dönüş ve besleme sahneleri yapay zekâ ile (Kling 2.5) üretilmiştir; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "muzik": "duygu_keman_piyano2",
+  "muzik_db": -19,
+  "muzik_oran": 2,
+  "altyazi_y": 0.14
+ },
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ok": {
+   "uc": [
+    0.5,
+    0.4
+   ],
+   "kuyruk": [
+    0.85,
+    0.22
+   ],
+   "sure": 2.0,
+   "renk": "kirmizi"
+  },
+  "ikonlar": [
+   {
+    "cumle": 1,
+    "tur": "emoji",
+    "e": "😱",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 1.2,
+    "sure": 2.0,
+    "boy": 190
+   },
+   {
+    "cumle": 2,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.82,
+     0.62
+    ],
+    "ofs": 0.4,
+    "sure": 2.2,
+    "boy": 190
+   },
+   {
+    "cumle": 5,
+    "tur": "emoji",
+    "e": "😋",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.6,
+    "sure": 2.2,
+    "boy": 190
+   },
+   {
+    "cumle": 7,
+    "tur": "emoji",
+    "e": "❤️",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.6,
+    "sure": 2.4,
+    "boy": 190
+   }
+  ],
+  "cta": [
+   5
+  ],
+  "son": {
+   "cumle": 8,
+   "tur": "pati"
+  }
+ },
+ "cekimler": [
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/k30/k30_dusus_y.mp4",
+    0.0,
+    2.6,
+    {}
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/k30/k30_dusus_y.mp4",
+    2.6,
+    6.3,
+    {}
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/k30/k30_cimde_y.mp4",
+    0.0,
+    3.0,
+    {
+     "kz": 2.2,
+     "kx": 0.5,
+     "ky": 0.2
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/k30/k30_cimde_y.mp4",
+    3.2,
+    6.3,
+    {
+     "kz": 2.2,
+     "kx": 0.5,
+     "ky": 0.2
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/k30/gercek_y.mp4",
+    0.0,
+    3.0,
+    {}
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/k30/gercek_y.mp4",
+    5.4,
+    9.4,
+    {}
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/k30/k30_yuva_y.mp4",
+    0.0,
+    4.0,
+    {}
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/k30/k30_besleme_y.mp4",
+    0.0,
+    4.0,
+    {}
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/k30/k30_besleme_y.mp4",
+    3.2,
+    6.3,
+    {}
+   ]
+  ]
+ ]
+}
