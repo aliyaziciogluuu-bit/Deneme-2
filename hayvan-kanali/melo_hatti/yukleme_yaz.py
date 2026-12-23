@@ -1,7 +1,7 @@
 import json, sys, pathlib
 d = pathlib.Path(sys.argv[1]); tarih = sys.argv[2] if len(sys.argv) > 2 else "kanal sahibiyle belirlenecek"
 s = json.load(open(d / "senaryo.json"))
-kanal = "\n\n🌿 AVLUDAKİ KOMŞULAR\nBu kanalda evinin, bahçenin ve köyünün çevresinde yaşayan ama yanlış tanınan hayvanları anlatıyoruz: efsaneler, gerçekler ve karşılaşınca ne yapman gerektiği. Her bölümde kaynaklarıyla birlikte.\nYeni bölümleri kaçırmamak için abone ol, bildirimleri aç."
+kanal = "\n\n🌿 AVLUDAKİ KOMŞULAR\nBu kanalda evinin, bahçenin ve köyünün çevresinde yaşayan ama yanlış tanınan hayvanları anlatıyoruz: efsaneler, gerçekler ve karşılaşınca ne yapman gerektiği. Her bölümde kaynaklarıyla birlikte."
 kutu = "Hayır" if "yapay zekâ görüntüsü yok" in s["beyan"] else "EVET (yapay zekâ sahneleri var)"
 t = f"""BAŞLIK
 {s['baslik']}
