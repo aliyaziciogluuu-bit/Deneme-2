@@ -1,0 +1,5 @@
+# 23.12.2026 21:34 — Viral çözümleme: 7rjLcVgHClc (1,6 Mn, 1:59), watch_shortform 10 kredi
+Kaynak: "Pit Bulls & Parolees" TV görüntüsünün dikey kurgusu + yapay seslendirme (yeniden yükleme; görüntüsü kullanılmaz).
+Akış: 0–4 yalnız, titreyen, sütü dolu anne köpek (kanca cümlesi: "doğum yapmış anne köpek terk edildi") → 4–13 yoldan geçenlere koşuyor, kimse durmuyor → 13–22 gönüllü görüyor, köpek başını eğip kuyruk sallıyor, "yardım ister gibi" → 22–30 tasma takılınca önden çekip bir yere götürüyor (MERAK MOTORU) → 30–58 eve götürüyor, sahibi istemiyor (öfke) → 58–1:22 komşu ağlayarak gerçeği anlatıyor (yavru üretip satıyorlar) → 1:22–1:37 dört yavru kurtarılıyor → 1:38–1:58 kavuşma, yavrular emiyor; son söz "anne sevgisi koşulsuzdur".
+Neden tuttu: ilk karede acı + anne (görsel kanıt), "götürmek istiyordu" sorusu, öfke ve tam kavuşma.
+Bizim uyarlama (≤30 sn, insan yüzü yok, tek kahraman): yalnız anne köpek → kimse durmuyor → bir el uzanıyor → tasmayı çekip götürüyor (merak köprüsü 1/3'te) → çalıların arkasındaki kutuda 4 yavru → yavrular emiyor. Sahip/öfke kısmı çıkarıldı (yüz ve dram).
