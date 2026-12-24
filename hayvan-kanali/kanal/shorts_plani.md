@@ -480,3 +480,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 24.12.2026 19:54 — Kanal sahibi Studio'da 'Kırkayak ısırır mı' videosunu 7 Ocak'a aldı (kanişle karışan oydu).
 - 24.12.2026 19:57 — PLANLANDI (kanal sahibi onayı): kaniş Instagram 25 Ara 15:00 (pub ae4a5fb1).
 - 24.12.2026 21:01 — m34 kuğu YouTube YAYINDA (oembed 200, https://youtube.com/shorts/bvoZwClHxYQ). Instagram sırada (21:00 planlı, henüz çıkmadı).
+- 24.12.2026 21:04 — 21:02 kontrolü: kuğu YouTube açık; kanal sahibi sabit yorumu ekledi. Instagram 21:04'te hâlâ sırada (scheduled, hata yok); 21:14'te yeniden bakılacak.
