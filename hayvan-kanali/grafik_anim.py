@@ -326,16 +326,50 @@ def merdiven(cikti_dir):
     im.save(cikti_dir / "gr_sayi_merdiveni_son.png")
 
 
-def zaman(cikti_dir):
-    """Zaman çizelgesi: çizgi soldan sağa uzar, her yılda nokta düşer; yıllar senaryoda geçenler (IOL: 2002 kafes)."""
+def ikon(d, ad, cx, cy, r, renk):
+    """Kart içi basit simgeler (fotoğraf gelene kadar). Yüz/kan yok."""
+    w = max(2, int(r / 9))
+    if ad == "defter":
+        d.rounded_rectangle([cx - r * 0.6, cy - r * 0.75, cx + r * 0.6, cy + r * 0.75], radius=6, outline=renk, width=w)
+        for k in range(4):
+            yy = cy - r * 0.4 + k * r * 0.27
+            d.line([(cx - r * 0.38, yy), (cx + r * 0.38, yy)], fill=renk, width=w)
+    elif ad == "kafes":
+        d.rectangle([cx - r * 0.85, cy - r * 0.55, cx + r * 0.85, cy + r * 0.6], outline=renk, width=w)
+        for k in range(1, 6):
+            xx = cx - r * 0.85 + k * r * 1.7 / 6
+            d.line([(xx, cy - r * 0.55), (xx, cy + r * 0.6)], fill=renk, width=w)
+        d.line([(cx - r, cy + r * 0.75), (cx + r, cy + r * 0.75)], fill=(110, 170, 220), width=w)
+    elif ad == "tv":
+        d.rounded_rectangle([cx - r * 0.85, cy - r * 0.55, cx + r * 0.85, cy + r * 0.55], radius=8, outline=renk, width=w)
+        d.line([(cx - r * 0.3, cy - r * 0.95), (cx, cy - r * 0.55), (cx + r * 0.3, cy - r * 0.95)], fill=renk, width=w)
+        d.polygon([(cx - r * 0.2, cy - r * 0.25), (cx + r * 0.3, cy), (cx - r * 0.2, cy + r * 0.25)], fill=renk)
+    elif ad == "film":
+        d.rectangle([cx - r * 0.9, cy - r * 0.5, cx + r * 0.9, cy + r * 0.5], outline=renk, width=w)
+        for k in range(6):
+            xx = cx - r * 0.75 + k * r * 0.3
+            d.rectangle([xx, cy - r * 0.42, xx + r * 0.12, cy - r * 0.3], fill=renk)
+            d.rectangle([xx, cy + r * 0.3, xx + r * 0.12, cy + r * 0.42], fill=renk)
+    elif ad == "goz":
+        d.ellipse([cx - r * 0.85, cy - r * 0.42, cx + r * 0.85, cy + r * 0.42], outline=renk, width=w)
+        d.ellipse([cx - r * 0.12, cy - r * 0.38, cx + r * 0.12, cy + r * 0.38], fill=renk)  # timsah dikey göz bebeği
+        d.line([(cx - r, cy + r * 0.75), (cx + r, cy + r * 0.75)], fill=(110, 170, 220), width=w)
+    elif ad == "soru":
+        d.text((cx, cy), "?", font=fa(r * 1.6), fill=renk, anchor="mm")
+
+
+def zaman(cikti_dir, fotolar=None):
+    """Zaman çizelgesi: çizgi soldan sağa uzar; her yılda nokta + fotoğraf kartı (foto yoksa simge).
+    fotolar: {"2002": "yol.jpg", ...} — Veo/gerçek kareler gelince kartın içine konur."""
+    fotolar = fotolar or {}
     olaylar_ = [
-        ("1987", "İLK KAYITLAR", "saldırılar not ediliyor"),
-        ("2002", "KAFES", "yakalama girişimi"),
-        ("2004", "BELGESEL", "televizyonda yayında"),
-        ("2007", "KORKU FİLMİ", "ondan esinlendi"),
-        ("2009", "YENİDEN GÖRÜLDÜ", "16 ay sessizlikten sonra"),
-        ("2015", "SÖYLENTİ", "doğrulanmadı"),
-        ("2019", "\"ÖLDÜRÜLDÜ\" DENDİ", "doğrulanmadı"),
+        ("1987", "İLK KAYITLAR", "saldırılar not ediliyor", "defter"),
+        ("2002", "KAFES", "yakalama girişimi", "kafes"),
+        ("2004", "BELGESEL", "televizyonda yayında", "tv"),
+        ("2007", "KORKU FİLMİ", "ondan esinlendi", "film"),
+        ("2009", "YENİDEN GÖRÜLDÜ", "16 ay sessizlikten sonra", "goz"),
+        ("2015", "SÖYLENTİ", "doğrulanmadı", "soru"),
+        ("2019", "\"ÖLDÜRÜLDÜ\" DENDİ", "doğrulanmadı", "soru"),
     ]
     sure = 11.0
     n = int(sure * FPS)
@@ -343,59 +377,249 @@ def zaman(cikti_dir):
     kd.mkdir(parents=True, exist_ok=True)
     x_bas, x_son, y0 = 150, 1540, 600
     adim = (x_son - x_bas) / (len(olaylar_) - 1)
-    t_cizgi = 0.6
-    t_adim = 1.15
+    t_cizgi, t_adim = 0.6, 1.15
     olay = [(0.0, "vuh")]
     for k in range(len(olaylar_)):
         olay.append((t_cizgi + 0.5 + k * t_adim, "gum" if k in (0, 1) else "tik"))
     olay.append((t_cizgi + 0.5 + len(olaylar_) * t_adim, "vuh"))
+    kw, kh = 170, 112
     for i in range(n):
         t = i / FPS
         im = zemin(t)
         d = ImageDraw.Draw(im)
         baslik(d, "GUSTAVE'IN İZİ", yumusak(t / 0.6))
-        # ana çizgi uzar (son noktadan sonra "BUGÜN ?" a kadar)
         sonx = x_son + 110
         uz = yumusak((t - t_cizgi) / (t_adim * len(olaylar_) + 0.5))
-        xe = x_bas + (sonx - x_bas) * uz
         if uz > 0:
-            d.line([(x_bas, y0), (xe, y0)], fill=SOLUK, width=4)
-        for k, (yil, ust, alt) in enumerate(olaylar_):
+            d.line([(x_bas, y0), (x_bas + (sonx - x_bas) * uz, y0)], fill=SOLUK, width=4)
+        for k, (yil, ust, alt, ik) in enumerate(olaylar_):
             ta = t_cizgi + 0.5 + k * t_adim
             a = yumusak((t - ta) / 0.45)
             if a <= 0:
                 continue
             x = x_bas + k * adim
-            yukari = k % 2 == 0
+            yuk = k % 2 == 0
             renk = ALTIN if k in (0, 1) else BEYAZ
-            # nokta pop
-            r = 14 * (0.6 + 0.4 * a) + 8 * max(0.0, 1 - (t - ta) / 0.3) * (1 if t > ta else 0)
+            r = 14 * (0.6 + 0.4 * a) + 8 * max(0.0, 1 - (t - ta) / 0.3)
             d.ellipse([x - r - 4, y0 - r - 4, x + r + 4, y0 + r + 4], fill=(8, 12, 24))
             d.ellipse([x - r, y0 - r, x + r, y0 + r], fill=KIRMIZI if k == 1 else renk)
-            # bağlantı çubuğu
-            ly = 90 * a
-            yy = y0 - 20 - ly if yukari else y0 + 20 + ly
-            d.line([(x, y0 - 20 if yukari else y0 + 20), (x, yy)], fill=renk, width=3)
+            sg = 1 if not yuk else -1
+            d.line([(x, y0 + sg * 20), (x, y0 + sg * 58)], fill=renk, width=3)
+            # kart (aşağıdan/yukarıdan kayarak, gölgeli "fotoğraf" çerçevesi)
+            kay = (1 - a) * 30 * sg
+            ky0 = (y0 + 60 + kay) if not yuk else (y0 - 60 - kh + kay)
+            kart = Image.new("RGBA", (kw + 24, kh + 24), (0, 0, 0, 0))
+            kdr = ImageDraw.Draw(kart)
+            kdr.rounded_rectangle([12, 14, kw + 12, kh + 14], radius=8, fill=(0, 0, 0, int(120 * a)))
+            kart = kart.filter(ImageFilter.GaussianBlur(5))
+            kdr = ImageDraw.Draw(kart)
+            kdr.rounded_rectangle([8, 8, kw + 8, kh + 8], radius=8, fill=(26, 34, 56, int(255 * a)), outline=renk + (int(255 * a),), width=3)
+            if yil in fotolar:
+                f = Image.open(fotolar[yil]).convert("RGB")
+                f = f.resize((kw - 12, kh - 12)) if True else f
+                m = Image.new("L", f.size, int(255 * a))
+                kart.paste(f, (14, 14), m)
+            else:
+                ikon(kdr, ik, kw / 2 + 8, kh / 2 + 8, 40, tuple(int(v * a) for v in renk) + (int(255 * a),))
+            im.paste(kart, (int(x - kw / 2 - 8), int(ky0 - 8)), kart)
+            d = ImageDraw.Draw(im)
             c = tuple(int(v * a + 10 * (1 - a)) for v in renk)
             cs = tuple(int(v * a + 10 * (1 - a)) for v in SOLUK)
             cb = tuple(int(v * a + 10 * (1 - a)) for v in BEYAZ)
-            fy, fu, fa_ = fa(72), fa(32), fi(22)
-            if yukari:
-                d.text((x, yy - 8), yil, font=fy, fill=c, anchor="ms")
-                d.text((x, yy - 92), ust, font=fu, fill=cb, anchor="ms")
-                d.text((x, yy - 136), alt, font=fa_, fill=cs, anchor="ms")
+            fy, fu, fa_ = fa(66), fa(30), fi(21)
+            if yuk:
+                yb = y0 - 60 - kh - 12
+                d.text((x, yb), yil, font=fy, fill=c, anchor="ms")
+                d.text((x, yb - 78), ust, font=fu, fill=cb, anchor="ms")
+                d.text((x, yb - 118), alt, font=fa_, fill=cs, anchor="ms")
             else:
-                d.text((x, yy + 8), yil, font=fy, fill=c, anchor="mt")
-                d.text((x, yy + 92), ust, font=fu, fill=cb, anchor="mt")
-                d.text((x, yy + 136), alt, font=fa_, fill=cs, anchor="mt")
+                yb = y0 + 60 + kh + 12
+                d.text((x, yb), yil, font=fy, fill=c, anchor="mt")
+                d.text((x, yb + 78), ust, font=fu, fill=cb, anchor="mt")
+                d.text((x, yb + 118), alt, font=fa_, fill=cs, anchor="mt")
         tb = t_cizgi + 0.5 + len(olaylar_) * t_adim
         if t > tb:
             a = yumusak((t - tb) / 0.5)
-            c = tuple(int(v * a) for v in ALTIN)
-            d.text((sonx + 10, y0), "BUGÜN ?", font=fa(44), fill=c, anchor="lm")
+            d.text((sonx + 10, y0), "BUGÜN ?", font=fa(44), fill=tuple(int(v * a) for v in ALTIN), anchor="lm")
         im.save(kd / f"{i:04d}.png")
     kaydet(kd, cikti_dir / "gr_zaman_cizelgesi.mp4", olay, sure)
     im.save(cikti_dir / "gr_zaman_cizelgesi_son.png")
+
+
+def kantar(cikti_dir):
+    """Kadranlı kantar: ibre önce iri bir erkeğe (750 kg'a kadar, c81), sonra Gustave'a (900+ kg tahmini, c83)."""
+    sure = 7.0
+    n = int(sure * FPS)
+    kd = cikti_dir / "_kantar"
+    kd.mkdir(parents=True, exist_ok=True)
+    cx, cy, R = 960, 640, 330
+    def aci(kg):  # 0 kg = -210°, 1000 kg = +30° (240° yay)
+        return math.radians(-210 + 240 * kg / 1000)
+    olay = [(0.0, "vuh"), (0.8, "vuh"), (3.0, "vuh")]
+    son = {}
+    for i in range(n):
+        t = i / FPS
+        im = zemin(t)
+        d = ImageDraw.Draw(im)
+        baslik(d, "GUSTAVE NE KADAR AĞIR?", yumusak(t / 0.6))
+        a0 = yumusak((t - 0.3) / 0.5)
+        if a0 > 0:
+            d.ellipse([cx - R - 18, cy - R - 18, cx + R + 18, cy + R + 18], fill=(18, 24, 40), outline=tuple(int(v * a0) for v in SOLUK), width=4)
+            for kg in range(0, 1001, 50):
+                an = aci(kg)
+                uzun = kg % 250 == 0
+                r1 = R - (40 if uzun else 20)
+                d.line([(cx + math.cos(an) * r1, cy + math.sin(an) * r1), (cx + math.cos(an) * (R - 4), cy + math.sin(an) * (R - 4))],
+                       fill=(BEYAZ if uzun else SOLUK), width=4 if uzun else 2)
+                if uzun:
+                    d.text((cx + math.cos(an) * (R - 80), cy + math.sin(an) * (R - 80)), str(kg), font=fi(28), fill=SOLUK, anchor="mm")
+            # 900+ bölgesi altın yay
+            d.arc([cx - R + 6, cy - R + 6, cx + R - 6, cy + R - 6], math.degrees(aci(900)), math.degrees(aci(1000)), fill=ALTIN, width=10)
+            d.text((cx, cy + R * 0.55), "kg", font=fi(30), fill=SOLUK, anchor="mm")
+        # ibre değeri
+        if t < 0.8:
+            kg = 0.0
+        elif t < 2.6:
+            kg = 750 * yumusak((t - 0.8) / 1.4)
+        elif t < 3.0:
+            kg = 750.0
+        else:
+            u = (t - 3.0) / 1.6
+            kg = 750 + 160 * yumusak(u) + (12 * math.sin(u * 14) * math.exp(-u * 3) if u > 0.6 else 0)
+        an = aci(kg)
+        renk = SOLUK if t < 3.0 else ALTIN
+        d.line([(cx - math.cos(an) * 40, cy - math.sin(an) * 40), (cx + math.cos(an) * (R - 50), cy + math.sin(an) * (R - 50))], fill=renk, width=10)
+        d.ellipse([cx - 22, cy - 22, cx + 22, cy + 22], fill=renk)
+        deger = int(round(kg / 10) * 10)
+        if son.get("d") != deger:
+            son["d"] = deger; olay.append((t, "tik"))
+        # büyük sayaç
+        yazi = "900+" if t > 4.4 else f"{deger}"
+        d.text((cx, cy + R * 0.25), yazi, font=fa(110), fill=renk, anchor="mm")
+        if 1.4 < t:
+            al = yumusak((t - 1.4) / 0.4)
+            d.text((300, 520), "İRİ BİR ERKEK", font=fa(40), fill=tuple(int(v * al) for v in SOLUK), anchor="mm")
+            d.text((300, 570), "750 kg'a kadar", font=fi(28), fill=tuple(int(v * al) for v in SOLUK), anchor="mm")
+        if t > 4.4:
+            if not son.get("gum"):
+                son["gum"] = 1; olay.append((t, "gum"))
+            al = yumusak((t - 4.4) / 0.4)
+            d.text((1620, 520), "GUSTAVE", font=fa(64), fill=tuple(int(v * al) for v in ALTIN), anchor="mm")
+            d.text((1620, 580), "900 kg'ın üstü", font=fi(30), fill=tuple(int(v * al) for v in BEYAZ), anchor="mm")
+            d.text((cx, 1035), "Tahmin: hiç tartılmadı", font=fi(28), fill=tuple(int(v * al) for v in SOLUK), anchor="mm")
+        im.save(kd / f"{i:04d}.png")
+    kaydet(kd, cikti_dir / "gr_kantar.mp4", olay, sure)
+    im.save(cikti_dir / "gr_kantar_son.png")
+
+
+def ust_kart(cikti_dir, buyuk, alt, ad, uzerine=None, sure=4.0, konum="sol"):
+    """Görüntü üstüne rakam kartı: sol üstte altın büyük yazı sayaçla/kayarak gelir, altında beyaz açıklama.
+    uzerine: arka plan klibi (yoksa nehir zemini)."""
+    n = int(sure * FPS)
+    kd = cikti_dir / f"_{ad}"
+    kd.mkdir(parents=True, exist_ok=True)
+    kare = None
+    if uzerine:
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(uzerine), "-t", str(sure), "-vf",
+                        f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}", str(kd / "a%04d.png")], check=True)
+    import re
+    sayi = re.search(r"\d+", buyuk)
+    olay = [(0.2, "vuh")]
+    son = {}
+    for i in range(n):
+        t = i / FPS
+        if uzerine and (kd / f"a{i + 1:04d}.png").exists():
+            im = Image.open(kd / f"a{i + 1:04d}.png").convert("RGB")
+        else:
+            im = zemin(t)
+        # okunurluk için sol üst köşe gölgesi
+        g = Image.new("L", (W, H), 0)
+        ImageDraw.Draw(g).rectangle([0, 0, W * 0.55, H * 0.42], fill=150)
+        g = g.filter(ImageFilter.GaussianBlur(120))
+        im = Image.composite(Image.new("RGB", (W, H), (4, 6, 12)), im, g)
+        d = ImageDraw.Draw(im)
+        a = yumusak((t - 0.2) / 0.5)
+        if a > 0:
+            yazi = buyuk
+            if sayi:
+                v = int(int(sayi.group()) * yumusak((t - 0.2) / 0.9))
+                yazi = buyuk[: sayi.start()] + str(v) + buyuk[sayi.end():]
+                if son.get("v") != v:
+                    son["v"] = v; olay.append((t, "tik"))
+                if v == int(sayi.group()) and not son.get("g"):
+                    son["g"] = 1; olay.append((t, "gum"))
+            x = 110 - 60 * (1 - a)
+            d.rectangle([x - 30, 130, x - 22, 330], fill=ALTIN)
+            d.text((x, 120), yazi, font=fa(150), fill=tuple(int(v * a) for v in ALTIN))
+            a2 = yumusak((t - 0.7) / 0.5)
+            d.text((x + 4, 300), alt, font=fi(40), fill=tuple(int(v * a2) for v in BEYAZ))
+        im.save(kd / f"{i:04d}.png")
+    kaydet(kd, cikti_dir / f"gr_{ad}.mp4", olay, sure)
+    im.save(cikti_dir / f"gr_{ad}_son.png")
+
+def dunya(cikti_dir, doku, gecis=None, hedef=(29.9, -3.4), sure=5.0):
+    """Dünya dönüşü: uydu dokusu (NASA Blue Marble, kamu malı) dikey küre üstünde döner, Afrika'ya yaklaşır,
+    Burundi'de kırmızı nokta belirir; gecis verilirse (harita_afrika_burundi.mp4) son 0,6 sn'de ona karışır."""
+    import numpy as np
+    tex = np.asarray(Image.open(doku).convert("RGB")).astype("float32")
+    th, tw = tex.shape[:2]
+    n = int(sure * FPS)
+    kd = cikti_dir / "_dunya"
+    kd.mkdir(parents=True, exist_ok=True)
+    rng = np.random.default_rng(11)
+    yildiz = Image.new("RGB", (W, H), (3, 5, 10))
+    yd = ImageDraw.Draw(yildiz)
+    for _ in range(500):
+        x, y, b = rng.integers(0, W), rng.integers(0, H), int(rng.integers(60, 200))
+        yd.point((int(x), int(y)), fill=(b, b, b + 20))
+    ys, xs = np.mgrid[0:H, 0:W].astype("float32")
+    gecis_kare = None
+    if gecis:
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(gecis), "-frames:v", "1", str(kd / "gecis.png")], check=True)
+        gecis_kare = Image.open(kd / "gecis.png").convert("RGB").resize((W, H))
+    lon_h, lat_h = hedef
+    for i in range(n):
+        t = i / FPS
+        u = yumusak(t / (sure * 0.82))
+        lon0 = math.radians(-60 + (lon_h + 60) * u)
+        lat0 = math.radians(20 + (lat_h - 20) * u)
+        R = 380 * math.exp(math.log(1000 / 380) * u)
+        X = (xs - W / 2) / R
+        Y = -(ys - H / 2) / R
+        rho2 = X * X + Y * Y
+        ic = rho2 <= 1
+        Z = np.sqrt(np.clip(1 - rho2, 0, 1))
+        lat = np.arcsin(np.clip(Y * math.cos(lat0) + Z * math.sin(lat0), -1, 1))
+        lon = lon0 + np.arctan2(X, Z * math.cos(lat0) - Y * math.sin(lat0))
+        tx = ((lon / (2 * math.pi) + 0.5) % 1.0) * (tw - 1)
+        ty = (0.5 - lat / math.pi) * (th - 1)
+        renk = tex[ty.astype(int).clip(0, th - 1), tx.astype(int).clip(0, tw - 1)]
+        isik = (0.55 + 0.45 * Z)[..., None]
+        renk = renk * isik * np.array([0.92, 0.97, 1.05])
+        arr = np.asarray(yildiz).astype("float32").copy()
+        arr[ic] = renk[ic]
+        # atmosfer halesi
+        kenar = np.clip(1 - np.abs(np.sqrt(rho2) - 1) * R / 18, 0, 1)
+        arr += kenar[..., None] * np.array([40, 90, 160]) * 0.6
+        im = Image.fromarray(arr.clip(0, 255).astype("uint8"))
+        d = ImageDraw.Draw(im)
+        # hedefte kırmızı nokta (son %35'te)
+        if u > 0.65:
+            a = (u - 0.65) / 0.35
+            dl = math.radians(lon_h) - lon0
+            la = math.radians(lat_h)
+            px = W / 2 + R * math.cos(la) * math.sin(dl)
+            py = H / 2 - R * (math.cos(lat0) * math.sin(la) - math.sin(lat0) * math.cos(la) * math.cos(dl))
+            r = 6 + 6 * a
+            f = (t * 1.4) % 1
+            d.ellipse([px - r - 30 * f, py - r - 30 * f, px + r + 30 * f, py + r + 30 * f], outline=KIRMIZI, width=3)
+            d.ellipse([px - r - 3, py - r - 3, px + r + 3, py + r + 3], fill=BEYAZ)
+            d.ellipse([px - r, py - r, px + r, py + r], fill=KIRMIZI)
+        if gecis_kare is not None and t > sure - 0.6:
+            im = Image.blend(im, gecis_kare, yumusak((t - (sure - 0.6)) / 0.6))
+        im.save(kd / f"{i:04d}.png")
+    kaydet(kd, cikti_dir / "gr_dunya.mp4", [(0.0, "vuh"), (sure * 0.82 * 0.7, "gum")], sure)
+    im.save(cikti_dir / "gr_dunya_son.png")
 
 
 if __name__ == "__main__":
@@ -408,4 +632,11 @@ if __name__ == "__main__":
         merdiven(out)
     if "zaman" in secim:
         zaman(out)
+    if "dunya" in secim:
+        dunya(out, KOK / "harita_veri" / "blue_marble_2048.jpg", gecis=KOK / "21-gustave-timsah" / "klipler" / "harita_afrika_burundi.mp4")
+    if "kantar" in secim:
+        kantar(out)
+    if "kartlar" in secim:
+        ust_kart(out, "3", "KURŞUN İZİ GÖRÜLDÜ", "ust_kursun")
+        ust_kart(out, "60", "YAŞ CİVARINDA OLDUĞU TAHMİN EDİLİYORDU", "ust_yas")
     print("bitti", out)
