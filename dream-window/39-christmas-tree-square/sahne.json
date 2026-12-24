@@ -253,22 +253,40 @@
       ]
     }
   ],
-  "ses": {},
+  "ses": {
+    "muzik": [
+      "../sesler/piyano_atlas_625747.mp3",
+      "../sesler/piyano_atlas_625748.mp3",
+      "../sesler/piyano_atlas_625729.mp3",
+      "../sesler/piyano_atlas_621596.mp3",
+      "../sesler/piyano_atlas_510242.mp3",
+      "../sesler/piyano_lullaby_dream.mp3",
+      "../sesler/piyano_moonrise.mp3",
+      "../sesler/piyano_evening_glow.mp3"
+    ],
+    "muzik_oran": 1.0,
+    "muzik_ara": [
+      4,
+      10
+    ],
+    "muzik_bas": 3.0,
+    "muzik_ust": 9000
+  },
   "shorts": {
     "bas": 836,
-    "son": 1461,
+    "son": 1300,
     "tur": 2,
     "baslik": "Christmas Tree Square",
-    "alt": "Snowfall at Night",
-    "ses_kazanc": 7.5
+    "alt": "Twinkling Lights & Snowfall",
+    "ses_kazanc": 1.5
   },
   "shorts2": {
-    "bas": 1461,
-    "son": 836,
+    "bas": 836,
+    "son": 420,
     "tur": 2,
-    "baslik": "POV: christmas tree square on a snowy night",
-    "alt": "sleep here tonight",
-    "ses_kazanc": 7.5
+    "baslik": "POV: you skate under the Christmas lights",
+    "alt": "a snowy little town on Christmas night",
+    "ses_kazanc": 1.5
   },
   "kar_yogunluk": 1.3
 }

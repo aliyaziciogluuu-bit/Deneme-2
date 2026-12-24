@@ -883,6 +883,8 @@ def ses_kur(klasor: pathlib.Path, yol: pathlib.Path, sure: float, giris: float =
         ust = signal.butter(2, a.get("muzik_ust", 6000), "lowpass", fs=SR, output="sos")   # parlaklığı al: uzaktan, yumuşak
         parcalar = [signal.sosfilt(ust, kayit_coz(klasor / d, 2), axis=0).astype(np.float32) for d in dosyalar]
         taban = float(np.sqrt((zemin[::7] ** 2).mean())) + 1e-9
+        if taban < 1e-4:                     # ortam sesi olmayan sahne (ör. 39 TV Art): yalnızca müzik, sabit düzeyde
+            taban = a.get("muzik_taban", 0.05)
         hedef_rms = a.get("muzik_oran", 0.8) * taban
         parcalar = [p * np.float32(hedef_rms / (np.sqrt((p[::7] ** 2).mean()) + 1e-9)) for p in parcalar]
         ara = a.get("muzik_ara", [40, 120])
