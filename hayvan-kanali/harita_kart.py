@@ -138,6 +138,7 @@ def kare(cfg, ul, ey, kutu, t):
         for r in halkalar:
             if len(r) > 2 and ic(r):
                 d.line([P(*p) for p in r] + [P(*r[0])], fill=SINIR, width=2 * S)
+    gizle = t < cfg.get("zoom_sure", 1.6) * 0.75 and cfg.get("etiket_sonra")  # geniş görünümde etiket kalabalığı olmasın
     if cfg.get("su"):  # göller + nehirler; "vurgu_su" adları parlak mavi
         gol, nehir = su_verisi()
         vs = set(cfg.get("vurgu_su", []))
@@ -154,7 +155,7 @@ def kare(cfg, ul, ey, kutu, t):
                     d.polygon([P(*p) for p in r], fill=GOL_VURGU if ad in vs else GOL)
                     if ad in vs:
                         d.line([P(*p) for p in r] + [P(*r[0])], fill=(110, 170, 220), width=2 * S)
-        for la, lo, yazi in cfg.get("su_etiketleri", []):
+        for la, lo, yazi in ([] if gizle else cfg.get("su_etiketleri", [])):
             x, y = P(lo, la)
             d.text((x, y), yazi, font=fa(30), fill=(130, 180, 225), anchor="mm")
     if ve:
@@ -173,7 +174,7 @@ def kare(cfg, ul, ey, kutu, t):
             for r in halkalar:
                 if len(r) > 2 and ic(r):
                     d.line([P(*p) for p in r] + [P(*r[0])], fill=ALTIN, width=3 * S)
-    for la, lo, yazi in cfg.get("etiketler", []):
+    for la, lo, yazi in ([] if gizle else cfg.get("etiketler", [])):
         x, y = P(lo, la)
         d.text((x, y), yazi, font=fa(34), fill=SOLUK, anchor="mm")
     # vinyet

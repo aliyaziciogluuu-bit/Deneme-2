@@ -633,7 +633,7 @@ if __name__ == "__main__":
     if "zaman" in secim:
         zaman(out)
     if "dunya" in secim:
-        dunya(out, KOK / "harita_veri" / "blue_marble_2048.jpg", gecis=KOK / "21-gustave-timsah" / "klipler" / "harita_afrika_burundi.mp4")
+        dunya(out, KOK / "harita_veri" / "blue_marble_4096.jpg", gecis=KOK / "21-gustave-timsah" / "klipler" / "harita_afrika_burundi.mp4")
     if "kantar" in secim:
         kantar(out)
     if "kartlar" in secim:
