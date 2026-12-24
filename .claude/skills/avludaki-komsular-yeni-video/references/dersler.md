@@ -663,3 +663,12 @@ m31 anne rakun 00:14'te yayınlandı: 47 dk'da 10 görüntüleme, dağıtım ~10
 
 ## 24.12.2026 13:21 — Kling'de hırlayan köpek
 'snarl furiously / teeth bared' istemi canavar dişi (uzun sivri, fazla diş) üretiyor; 'starving, visible ribs' köpeği tuhaflaştırıyor. Hafif hırlama (dudak hafif kalkık, kulak geride) ve sıradan sokak köpeği tarifi kullan; açılış karesini önce kanal sahibine onaylat, sonra klip üret.
+
+## 24.12.2026 13:39 — ZORUNLU İLK 2 SANİYE KAPISI (kanal sahibi: 'biliyorsan neden ona göre yapmıyorsun')
+Her videoda, klip üretmeden ÖNCE açılış karesi, kurduktan sonra da video kanal sahibine gösterilmeden ÖNCE bu kapıdan geçer. Bir madde bile HAYIR ise video gösterilmez; sorun açıkça söylenir.
+1. Gerçek telefon görüntüsü gibi mi? (yapay parlaklık, plastik tüy, canavar diş, tuhaf vücut YOK)
+2. 0. karede hareket ve tehlike var mı?
+3. Tam ekran 9:16 mı? (siyah bant yok, yazı küçük ve yüzü kapatmıyor)
+4. Tek kahraman, kurtarıcıyla temas kadrajda mı? Kimse kameraya poz vermiyor mu?
+5. Orijinalin ilk 2 saniyesiyle kare kare karşılaştırıldı mı? (hikâye değil, ilk 2 sn)
+Öncelik sırası: ilk 2 saniye > gerçeklik > hikâye benzerliği. Yapay zekâ 1. maddeyi geçemiyorsa gerçek görüntü (Pexels CC0) kullanılır.
