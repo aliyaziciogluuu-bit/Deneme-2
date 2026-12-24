@@ -32,3 +32,5 @@ Kanal sahibi "buradan yapabileceğin her şeyi sen yap" dedi. vidIQ'nun yayınla
 | 2027-01-19 19:30 | 33-blizzard-winter-cabin / shorts | v3vhssnb2I0 |
 | 2027-01-23 19:30 | 33-blizzard-winter-cabin / shorts2 (POV) | pkDBucKJXIs |
 | 2026-12-24 (hemen) | 39 uzun, 3 saat 1080p (Noel TV Art) | 3EUb8GDWu5k |
+| 2026-12-25 13:30 | 39 shorts | 4HDmcSsOWLI |
+| 2026-12-25 19:30 | 39 shorts2 (POV) | j6w7IbiAwxA |
