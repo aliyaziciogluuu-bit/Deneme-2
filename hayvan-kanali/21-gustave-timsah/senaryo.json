@@ -1,0 +1,694 @@
+{
+ "baslik": "Gustave: Bu Dev Timsah Gerçekten 300 İnsanı Öldürdü mü?",
+ "baslik_secenekleri": [
+  "Gustave: Bu Dev Timsah Gerçekten 300 İnsanı Öldürdü mü?",
+  "300 İnsanı Yediği Söylenen Dev Timsah Gerçek mi?",
+  "Bu Dev Timsah Neden Hiç Yakalanamadı?"
+ ],
+ "not": "21. video. Açılış nesne kancası (yarı batık kafes; 7uBc7X9y_5c incelemesine göre); kısmi cevap (timsah gerçek, üç yüz abartı) yaklaşık 2:00; altmış sayısı ve kafes gecesi sona saklı. Timsah görüntüleri gerçek Nil timsahıdır ama Gustave değildir; Gustave sahneleri Veo canlandırması.",
+ "aciklama": "Burundi'de Tanganika Gölü kıyısındaki dev Nil timsahı Gustave'a üç yüze yakın ölüm yazıldı. Bu sayı efsane mi, gerçek mi?\nYanlış Tanınan Komşular: hayvanlar hakkında yanlış bilinenleri kayıtlarla anlatıyoruz. Komşunu tanı.\n\nBu videoda: Gustave gerçek mi, kaç kişiyi öldürdü, boyu ve yaşı ne, üstündeki kurşun izleri, kafes tuzağı, hâlâ yaşıyor mu, Nil timsahı (Crocodylus niloticus) nasıl avlanır, insana neden saldırır.\n\nÖğretmenler ve veliler: bu videoyu derste ve evde kullanabilirsiniz; kaynaklar aşağıda.\n\nNot: Üç yüz sayısı söylentidir; yaklaşık altmış tahmini Patrice Faye'in yazar Richard Grant'a anlattığı kayda dayanır ve bağımsız olarak doğrulanmamıştır. Boy, ağırlık ve yaş tahmindir. Gustave'ın ölüp ölmediği kanıtlanmamıştır. Videodaki canlandırmalar yapay zekâyla üretildi; gerçek timsah görüntüleri Gustave'a ait değildir.",
+ "yorum_sorusu": "Sence Gustave hâlâ yaşıyor mu?",
+ "beyan": "Gustave ile ilgili dramatik sahneler yapay zekâ ile üretilmiş temsilî canlandırmalardır. Gerçek çekimler serbest lisanslı arşivlerden alınan Nil timsahı görüntüleridir; Gustave'ın kendisi değildir. Seslendirme yapay zekâ sesidir. Yüklemede 'Değiştirilmiş ya da yapay içerik' kutusu EVET işaretlenir.",
+ "kaynaklar": [
+  "Wikipedia (İngilizce): Gustave (crocodile). https://en.wikipedia.org/wiki/Gustave_(crocodile)",
+  "Wikipedia (İngilizce): Nile crocodile. https://en.wikipedia.org/wiki/Nile_crocodile",
+  "Wikipedia (İngilizce): Burundian Civil War. https://en.wikipedia.org/wiki/Burundian_Civil_War",
+  "Wikipedia (İngilizce): Primeval (film). https://en.wikipedia.org/wiki/Primeval_(film)",
+  "Wikipedia (İngilizce): Rusizi National Park. https://en.wikipedia.org/wiki/Rusizi_National_Park"
+ ],
+ "kaynaklar_dogrulanacak": [
+  "National Geographic Adventure, M. A. Potts (16 Mart 2009): Serial Killer Croc Gustave Spotted in Burundi. https://www.nationalgeographic.com/adventure/article/serial-killer-croc-gustave-spotted-in-burundi",
+  "Mental Floss: The Killer Crocodile That Haunted the Waters of Burundi. https://www.mentalfloss.com/article/650000/gustave-killer-crocodile",
+  "IFLScience: Gustave: The Notorious Giant Crocodile Rumored To Have Killed Over 300 People. https://www.iflscience.com/gustave-the-notorious-giant-crocodile-rumored-to-have-killed-over-300-people-60113",
+  "IFLScience: Is Gustave The Killer Croc Dead? https://www.iflscience.com/is-gustave-the-killer-croc-dead-notorious-crocodile-accused-of-300-deaths-is-surrounded-by-legend-81968",
+  "IOL (30 Mart 2005): Burundi's jungle reptiles find a home. https://iol.co.za/technology/2005-03-30-burundis-jungle-reptiles-find-a-home/",
+  "Oryx blog: Using data to improve human–crocodile coexistence (Pooley). https://www.oryxthejournal.org/blog/using-data-to-improve-human-crocodile-coexistence/save-to-pdf",
+  "Crocodile Wiki (hayran vikisi, zayıf kaynak): Gustave. https://crocodile.fandom.com/wiki/Gustave"
+ ],
+ "etiketler": [
+  "gustave timsah",
+  "gustave gerçek mi",
+  "300 kişiyi öldüren timsah",
+  "dev timsah",
+  "nil timsahı",
+  "Burundi timsahı",
+  "timsah insana neden saldırır",
+  "timsah nasıl avlanır",
+  "Tanganika Gölü",
+  "Crocodylus niloticus",
+  "doğa belgeseli",
+  "Yanlış Tanınan Komşular",
+  "Avludaki Komşular"
+ ],
+ "kapak": {
+  "gorsel": "kapak_gustave",
+  "buyuk": [
+   "300 KİŞİ Mİ?"
+  ],
+  "kucuk": "Kafese girmedi",
+  "konum": "sol",
+  "gorsel_notu": "Tek dev timsah, yakın plan göz ve diş sırası, ağız kapalı ya da hafif aralık; insan, kan yok. Yazı hayvanın gözüne değmez.",
+  "test": "Seçenekler: '300 KİŞİ Mİ?' – 'YAKALANAMADI' (alt: 'Üç kurşun izi') – 'EFSANE Mİ?' (alt: 'Altı metre deniyor')"
+ },
+ "ambiyans": {
+  "dosya": "../sesler/boz_muzik_km.ogg",
+  "seviye": 0.14,
+  "kaynak": "Müzik: Kevin MacLeod, \"Deep Haze\" ve \"Despair and Triumph\" (incompetech.com), CC BY 4.0",
+  "not": "Geçici: 17-boz-ayi müziği; yapımcı değiştirebilir."
+ },
+ "veo_not": "cumle numarası 0'dan başlar (metin_kontrol ve ses/rapor ile aynı). İnsan yüzü görünmez, kan ve yara yok.",
+ "veo_sahneleri": [
+  {
+   "cumle": 0,
+   "metin": "Fırtınalı bir gecenin sabahında, dev bir kafes yarı batık bulundu.",
+   "ad": "AÇILIŞ 1: yarı batık kafes",
+   "tarif": "0. saniye: çamurlu ırmak kıyısında sazlıklar arasında yarı batık, boş dev metal kafes; sabah sisi, su kafese çarpıyor, kopuk ip sallanıyor; arkada suda bir kuyruk kayboluyor. İnsan yok."
+  },
+  {
+   "cumle": 3,
+   "metin": "Bir Nil timsahı. Afrika'da ondan büyük avcı yok.",
+   "ad": "Sudan yükselen dev",
+   "tarif": "Alacakaranlıkta durgun sudan yavaşça çıkan dev timsah başı; göz yakın plan açılıyor. İnsan yok."
+  },
+  {
+   "cumle": 6,
+   "metin": "Kıyı köylerinde insanlar suya gitti, bazıları geri dönmedi.",
+   "ad": "Kıyıda köylüler (arkadan)",
+   "tarif": "Gün batımında gölde kadınlar ve balıkçı arkadan, yüzler görünmüyor; uzakta suda iki göz. Temas yok."
+  },
+  {
+   "cumle": 12,
+   "metin": "Burada Ruzizi Irmağı göle dökülüyor.",
+   "ad": "Irmak ağzı",
+   "tarif": "Havadan sazlıklar ve ırmağın göle döküldüğü yer; kıyıda su aygırları; suda uzun koyu gölge."
+  },
+  {
+   "cumle": 20,
+   "metin": "Yetmişlerden beri Burundi'de yaşayan bir Fransız.",
+   "ad": "Gece nehirde fener",
+   "tarif": "Sandalda sırtı dönük bir adam fener tutuyor; ışıkta iki parlayan göz. Yüz görünmez."
+  },
+  {
+   "cumle": 40,
+   "metin": "Oysa yüzeyde iki göz ve iki burun deliği duruyor olabilir.",
+   "ad": "Yalnız gözler ve burun",
+   "tarif": "Su yüzeyi seviyesinde kamera: göz ve burun delikleri yaklaşıyor."
+  },
+  {
+   "cumle": 48,
+   "metin": "Sonra, av kıyıya iyice yaklaşınca, bir anda fırlıyor.",
+   "ad": "Ani fırlama",
+   "tarif": "Timsah sudan hızla fırlıyor, kıyıda su içen antilop son anda sıçrayıp kaçıyor. Yakalama ve kan yok."
+  },
+  {
+   "cumle": 41,
+   "metin": "Gözleri, kulakları ve burnu başının tepesinde.",
+   "ad": "Su altı",
+   "tarif": "Su altından dev gövde ve kuyruk yavaşça geçiyor."
+  },
+  {
+   "cumle": 82,
+   "metin": "Neredeyse bir minibüs boyunda, küçük bir araba ağırlığında.",
+   "ad": "Ölçek",
+   "tarif": "Kumsalda güneşlenen dev timsah, yanında uzakta boş bir minibüs; boy karşılaştırması. İnsan yok."
+  },
+  {
+   "cumle": 91,
+   "metin": "Doksanların sonunda görüldüğünde üstünde üç kurşun izi vardı.",
+   "ad": "Kurşun izli gövde",
+   "tarif": "Sudan çıkan timsahın yan ve sırtında üç küçük eski, kapanmış yara izi; kan ya da açık yara yok."
+  },
+  {
+   "cumle": 106,
+   "metin": "Yaklaşık dokuz metrelik, neredeyse bir tonluk bir kafes yaptılar.",
+   "ad": "Kafesin taşınması",
+   "tarif": "Adamlar arkadan, büyük demir kafesi ipler ve kalaslarla kıyıya sürüklüyor; yüz yok."
+  },
+  {
+   "cumle": 108,
+   "metin": "İçeriye karanlıkta gören gizli bir kamera da koydular.",
+   "ad": "Gizli kamera görüşü",
+   "tarif": "Yeşil tonlu gece görüşü: boş kafesin içinden su ve uzakta gözler. Ekranda yazı yok."
+  },
+  {
+   "cumle": 117,
+   "metin": "Ve tam o gece kamera çalışmadı.",
+   "ad": "Fırtına",
+   "tarif": "Yağmur, şimşek, yükselen su kafesi dövüyor; kamera görüntüsü karıncalanıp kararıyor. Hayvan zarar görmüyor."
+  },
+  {
+   "cumle": 118,
+   "metin": "Sabah olduğunda kafes yarı yarıya suya gömülmüştü.",
+   "ad": "Sabah: yarı batık boş kafes",
+   "tarif": "Sisli sabah, yarı suya gömülü boş kafes, kopmuş ip; uzakta suya dalan kuyruk."
+  }
+ ],
+ "ekran_yazisi_onerisi": {
+  "giris": "6 METRE · 300 KURBAN?",
+  "cumle_metni": "Ona üç yüze yakın can yazıldı."
+ },
+ "harita_onerileri": [
+  "Afrika içinde Burundi (giriş, I. bölüm)",
+  "Tanganika Gölü'nün kuzey ucu ve Ruzizi Irmağı ağzı, Rusizi Ulusal Parkı",
+  "Göl kıyısında Magara, Kanyosha, Minago (I. bölüm; konumlar doğrulanarak)"
+ ],
+ "bitis_ekrani_notu": "Bitiş ekranı: sıradaki video. Son 10–15 saniyede ekranda boş alan kalır. Sıradaki konu (yaban domuzu) patron onayı bekliyor.",
+ "sahneler": [
+  {
+   "ad": "Giriş",
+   "cumleler": [
+    {
+     "yazi": "Fırtınalı bir gecenin sabahında, dev bir kafes yarı batık bulundu."
+    },
+    {
+     "yazi": "Burundi'de bir ırmak kıyısına tek bir hayvan için kurulmuştu."
+    },
+    {
+     "yazi": "Peki o hayvan kimdi?"
+    },
+    {
+     "yazi": "Bir Nil timsahı. Afrika'da ondan büyük avcı yok."
+    },
+    {
+     "yazi": "Adı Gustave; boyu için altı metreden fazla deniyor.",
+     "ses": "Adı Güstav; boyu için altı metreden fazla deniyor."
+    },
+    {
+     "yazi": "Saldırı kayıtları bin dokuz yüz seksen yediye uzanıyor."
+    },
+    {
+     "yazi": "Kıyı köylerinde insanlar suya gitti, bazıları geri dönmedi."
+    },
+    {
+     "yazi": "Ona üç yüze yakın can yazıldı."
+    },
+    {
+     "yazi": "Peki bu sayı doğru mu?"
+    },
+    {
+     "yazi": "Sayının izini süreceğiz, suyun altına ineceğiz, kafesin başında bekleyeceğiz."
+    },
+    {
+     "yazi": "Kafesi aklında tut; sonunda her şey oraya dönecek."
+    }
+   ]
+  },
+  {
+   "ad": "I. Gölün Kuzeyindeki Gölge",
+   "cumleler": [
+    {
+     "yazi": "Hikâye Tanganika Gölü'nün kuzey ucunda başlıyor."
+    },
+    {
+     "yazi": "Burada Ruzizi Irmağı göle dökülüyor."
+    },
+    {
+     "yazi": "Sazlıklar, çamurlu kıyılar ve su aygırları var."
+    },
+    {
+     "yazi": "Kıyıdaki köylerde insanlar neden sudan korkar oldu?"
+    },
+    {
+     "yazi": "Anlatılanlarda Magara gibi köylerin adı geçiyor."
+    },
+    {
+     "yazi": "Görgü tanıkları, belirgin yara izi olan dev bir timsahı anlatıyor."
+    },
+    {
+     "yazi": "Ülke o yıllarda bir iç savaşın da içindeydi."
+    },
+    {
+     "yazi": "Yani bir insanın kaybolması için tek sebep timsah değildi."
+    },
+    {
+     "yazi": "Bu devin peşine kim düştü?"
+    },
+    {
+     "yazi": "Yetmişlerden beri Burundi'de yaşayan bir Fransız."
+    },
+    {
+     "yazi": "Adı Patrice Faye. Sürüngenlere meraklı bir adamdı.",
+     "ses": "Adı Patris Fay. Sürüngenlere meraklı bir adamdı."
+    },
+    {
+     "yazi": "Geçimini inşaattan kazanıyor, boş zamanında yılanların ve timsahların arkasından gidiyordu."
+    },
+    {
+     "yazi": "Timsaha Gustave adını veren de o oldu.",
+     "ses": "Timsaha Güstav adını veren de o oldu."
+    },
+    {
+     "yazi": "Faye onu yıllarca izledi, anlatılanları tek tek not etti.",
+     "ses": "Fay onu yıllarca izledi, anlatılanları tek tek not etti."
+    },
+    {
+     "yazi": "O notlarda gerçekten kaç kişi vardı?"
+    }
+   ]
+  },
+  {
+   "ad": "II. Üç Yüz Sayısı",
+   "cumleler": [
+    {
+     "yazi": "Kısa cevap şu: timsah gerçek, üç yüz büyük olasılıkla abartı."
+    },
+    {
+     "yazi": "O hâlde bu büyük sayı nereden çıktı?"
+    },
+    {
+     "yazi": "Gustave'ı dünyaya tanıtan şey bir belgesel oldu.",
+     "ses": "Güstav'ı dünyaya tanıtan şey bir belgesel oldu."
+    },
+    {
+     "yazi": "Film iki bin dört yılında televizyonda yayınlandı."
+    },
+    {
+     "yazi": "Daha açılışında ona yaklaşık üç yüz ölüm yazılıyordu."
+    },
+    {
+     "yazi": "Sayı gazetelerden internete, oradan dilden dile yayıldı."
+    },
+    {
+     "yazi": "Peki o ölümleri kim tek tek gösterebildi?"
+    },
+    {
+     "yazi": "Üç yüz için ortaya konmuş bir liste yok."
+    },
+    {
+     "yazi": "Tek bir timsahın hepsinden sorumlu olması da şüpheli bulunuyor."
+    },
+    {
+     "yazi": "Onu yıllarca izleyen Faye'in kendi sayısı çok daha küçük.",
+     "ses": "Onu yıllarca izleyen Fay'in kendi sayısı çok daha küçük."
+    },
+    {
+     "yazi": "O sayıyı ve nedenini en sona saklayalım."
+    },
+    {
+     "yazi": "Bir timsah insanı neden av sayar?"
+    },
+    {
+     "yazi": "Cevap için önce avcının nasıl avlandığını görmen gerek."
+    }
+   ]
+  },
+  {
+   "ad": "III. Suyun Altındaki Avcı",
+   "cumleler": [
+    {
+     "yazi": "Akşam üstü, su durgun. Kıyıda hiçbir şey kıpırdamıyor gibi."
+    },
+    {
+     "yazi": "Oysa yüzeyde iki göz ve iki burun deliği duruyor olabilir."
+    },
+    {
+     "yazi": "Gözleri, kulakları ve burnu başının tepesinde."
+    },
+    {
+     "yazi": "Böylece bütün gövdesi suyun altında saklanabiliyor."
+    },
+    {
+     "yazi": "Derisindeki algılayıcılar büyük olasılıkla sudaki kıpırtıyı hissediyor."
+    },
+    {
+     "yazi": "Sen suya adım atarken o seni görmüş olabilir."
+    },
+    {
+     "yazi": "Üstelik acele etmiyor. Saatlerce, günlerce, hatta haftalarca bekleyebiliyor."
+    },
+    {
+     "yazi": "Dalışı genelde birkaç dakika sürüyor."
+    },
+    {
+     "yazi": "Tamamen hareketsiz kalırsa nefesini iki saate kadar tutabiliyor."
+    },
+    {
+     "yazi": "Sonra, av kıyıya iyice yaklaşınca, bir anda fırlıyor."
+    },
+    {
+     "yazi": "Ağzında altmıştan fazla sivri diş var."
+    },
+    {
+     "yazi": "Dişleri parçalamak için değil, tutup bırakmamak için."
+    },
+    {
+     "yazi": "Isırığı, hayvanlar âleminin en güçlülerinden."
+    },
+    {
+     "yazi": "Büyük bir avı suya çekip boğabiliyor."
+    },
+    {
+     "yazi": "Karada da boş durmuyor. Gece, patikaların kenarında pusuya yatabiliyor."
+    },
+    {
+     "yazi": "Bazen sudan elli metre kadar uzakta."
+    },
+    {
+     "yazi": "Karada kısa bir atılım yapabiliyor, ama asıl gücü suda."
+    },
+    {
+     "yazi": "Bir şaşırtıcı bilgi daha: bu dev obur bir hayvan değil."
+    },
+    {
+     "yazi": "Ortalama bir yetişkinin midesi basketbol topundan pek büyük değil."
+    },
+    {
+     "yazi": "Kuluçkadaki dişiler aylarca hiç yemeden yaşayabiliyor."
+    },
+    {
+     "yazi": "O zaman Gustave neden insanların peşine düşsün?",
+     "ses": "O zaman Güstav neden insanların peşine düşsün?"
+    }
+   ]
+  },
+  {
+   "ad": "IV. Neden İnsan?",
+   "cumleler": [
+    {
+     "yazi": "Faye'in bir açıklaması vardı: koca gövdesi.",
+     "ses": "Fay'e göre cevap onun koca gövdesindeydi."
+    },
+    {
+     "yazi": "Burundi'deki öteki timsahların yaklaşık üç katıydı."
+    },
+    {
+     "yazi": "Hızlı balıkları ve küçük hayvanları yakalamakta zorlanıyordu."
+    },
+    {
+     "yazi": "O yüzden daha ağır ve büyük avlara yöneldiği düşünülüyor."
+    },
+    {
+     "yazi": "Su aygırı, manda ve ne yazık ki insan."
+    },
+    {
+     "yazi": "Elbette bu bir açıklama denemesi, kanıtlanmış bir gerçek değil."
+    },
+    {
+     "yazi": "Gustave tek başına bir istisna da değil.",
+     "ses": "Güstav tek başına bir istisna da değil."
+    },
+    {
+     "yazi": "Afrika'da Nil timsahları her yıl yüzlerce insanın ölümüne yol açıyor."
+    },
+    {
+     "yazi": "Saldırıların çoğu kayıtlara hiç geçmiyor."
+    },
+    {
+     "yazi": "Nedeni kötülük değil; bu timsah insanın hemen yanı başında yaşıyor."
+    },
+    {
+     "yazi": "Aynı suya hem o iniyor hem insan."
+    },
+    {
+     "yazi": "Saldırılar çoğunlukla yüzerken, balık tutarken ya da ev işi yaparken oluyor."
+    },
+    {
+     "yazi": "Çamaşır yıkamak, su doldurmak, karşı kıyıya geçmek."
+    },
+    {
+     "yazi": "Sen musluğu açıyorsun; o köylerde insan timsahın suyuna iniyor."
+    },
+    {
+     "yazi": "Uganda'da bazı yerlerde suyun içine bariyer bile kuruluyor."
+    },
+    {
+     "yazi": "Ölümcül saldırıların çoğundan üç metreyi aşan timsahlar sorumlu."
+    },
+    {
+     "yazi": "Gustave için anlatılan boy bunun iki katı.",
+     "ses": "Güstav için anlatılan boy bunun iki katı."
+    },
+    {
+     "yazi": "Gerçekten o kadar büyük mü?"
+    }
+   ]
+  },
+  {
+   "ad": "V. Devin Ölçüsü",
+   "cumleler": [
+    {
+     "yazi": "Sıradan bir erkek Nil timsahı üç buçuk ile beş metre arasında."
+    },
+    {
+     "yazi": "Ağırlığı birkaç yüz kilodan yedi yüz elli kiloya kadar çıkıyor."
+    },
+    {
+     "yazi": "Gustave için söylenen boy altı metreden fazla.",
+     "ses": "Güstav için söylenen boy altı metreden fazla."
+    },
+    {
+     "yazi": "Ağırlığı için de dokuz yüz kilonun üstü tahmin ediliyor."
+    },
+    {
+     "yazi": "Neredeyse bir minibüs boyunda, küçük bir araba ağırlığında."
+    },
+    {
+     "yazi": "Yalnız dikkat: onu hiç kimse ölçmedi, hiç kimse tartmadı."
+    },
+    {
+     "yazi": "Rakamlar uzaktan bakarak yapılan tahminler."
+    },
+    {
+     "yazi": "Yaşı da ölçüsü kadar tartışmalı."
+    },
+    {
+     "yazi": "Bir söylentiye göre yüz yaşındaydı."
+    },
+    {
+     "yazi": "O kadar yaşlı bir timsahın dişleri büyük ölçüde dökülmüş olurdu."
+    },
+    {
+     "yazi": "Onunkiler yerinde görünüyordu."
+    },
+    {
+     "yazi": "Tahminlere göre altmış yaşı civarındaydı ve hâlâ büyüyordu."
+    },
+    {
+     "yazi": "Gövdesinde de başka bir hikâyenin izleri vardı."
+    }
+   ]
+  },
+  {
+   "ad": "VI. Kurşun İzleri",
+   "cumleler": [
+    {
+     "yazi": "Doksanların sonunda görüldüğünde üstünde üç kurşun izi vardı."
+    },
+    {
+     "yazi": "Sağ kürek kemiğinin yanında da derin bir yara izi."
+    },
+    {
+     "yazi": "Ona kim ateş etti? Orası karanlıkta kaldı.",
+     "ses": "Ona kim ateş etti? Orası karanlıkta kaldı."
+    },
+    {
+     "yazi": "Silahlı insanlarla karşılaşmış olabileceği düşünülüyor."
+    },
+    {
+     "yazi": "Savaşın sürdüğü bir ülkede bu pek şaşırtıcı değil."
+    },
+    {
+     "yazi": "Kurşunlar onu durduramamıştı."
+    },
+    {
+     "yazi": "Canlı yakalanabilir miydi?"
+    }
+   ]
+  },
+  {
+   "ad": "VII. Tuzak",
+   "cumleler": [
+    {
+     "yazi": "Baştaki kafesin hikâyesine geldik."
+    },
+    {
+     "yazi": "İlk denemede Faye'in ekibi kocaman bir tuzak hazırladı.",
+     "ses": "İlk denemede Fay'in ekibi kocaman bir tuzak hazırladı."
+    },
+    {
+     "yazi": "Tuzağı taşımak için onlarca adam gerekti."
+    },
+    {
+     "yazi": "Timsah geldi, kafesin dışında dolaştı ve yakalanmadı."
+    },
+    {
+     "yazi": "Faye yenilmişti ama vazgeçmedi.",
+     "ses": "Fay yenilmişti ama vazgeçmedi."
+    },
+    {
+     "yazi": "Sonraki girişime bir belgesel ekibi de katıldı."
+    },
+    {
+     "yazi": "Hazırlıklar iki yıla yayıldı."
+    },
+    {
+     "yazi": "Sahada yalnızca iki ayları vardı; savaş yaklaşıyordu."
+    },
+    {
+     "yazi": "Yaklaşık dokuz metrelik, neredeyse bir tonluk bir kafes yaptılar."
+    },
+    {
+     "yazi": "Onu buldular, kafesi kıyıya yerleştirdiler ve içine yem koydular."
+    },
+    {
+     "yazi": "İçeriye karanlıkta gören gizli bir kamera da koydular."
+    },
+    {
+     "yazi": "Sonra beklemeye başladılar."
+    },
+    {
+     "yazi": "Günler geçti. Kafes boş kaldı."
+    },
+    {
+     "yazi": "Çeşit çeşit yem denediler. Ne Gustave geldi ne başka bir hayvan.",
+     "ses": "Çeşit çeşit yem denediler. Ne Güstav geldi ne başka bir hayvan."
+    },
+    {
+     "yazi": "Bu kez kıyılara üç dev kement kurdular."
+    },
+    {
+     "yazi": "Kementlere küçük timsahlar takıldı. Asıl dev ortada yoktu."
+    },
+    {
+     "yazi": "Süre tükeniyordu. Ülkeden ayrılmaları gereken gün yaklaşıyordu."
+    },
+    {
+     "yazi": "Son hafta kafese canlı bir keçi bağladılar."
+    },
+    {
+     "yazi": "Bir gece fırtına çıktı."
+    },
+    {
+     "yazi": "Ve tam o gece kamera çalışmadı."
+    },
+    {
+     "yazi": "Sabah olduğunda kafes yarı yarıya suya gömülmüştü."
+    },
+    {
+     "yazi": "Keçi yoktu."
+    },
+    {
+     "yazi": "Yükselen su keçiyi kurtarmış olabilirdi, ya da kafes bozulmuştu."
+    },
+    {
+     "yazi": "Kayıt olmadığı için gerçeği kimse öğrenemedi."
+    },
+    {
+     "yazi": "Ekip ülkeden ayrıldı. Gustave yakalanmamıştı.",
+     "ses": "Ekip ülkeden ayrıldı. Güstav yakalanmamıştı."
+    },
+    {
+     "yazi": "Peki sonra ona ne oldu?"
+    }
+   ]
+  },
+  {
+   "ad": "VIII. Kayboluş",
+   "cumleler": [
+    {
+     "yazi": "İki bin yedide Hollywood ondan esinlenen bir korku filmi çıkardı."
+    },
+    {
+     "yazi": "Filmdeki canavar kovalıyor, saldırıyor, hiç durmuyordu."
+    },
+    {
+     "yazi": "Gerçek Gustave o sırada sessizdi.",
+     "ses": "Gerçek Güstav o sırada sessizdi."
+    },
+    {
+     "yazi": "On altı ay ortalıkta görünmedi, sonra iki bin dokuzda ortaya çıktı."
+    },
+    {
+     "yazi": "Haberi yine Faye verdi: dev, göl kıyısında yeniden görülmüştü.",
+     "ses": "Haberi yine Fay verdi: dev, göl kıyısında yeniden görülmüştü."
+    },
+    {
+     "yazi": "İki bin on beşte bir köylü onu büyük bir avı suya çekerken gördüğünü söyledi."
+    },
+    {
+     "yazi": "Fotoğraf yoktu, ikinci bir tanık da."
+    },
+    {
+     "yazi": "İki bin on dokuzda bir gezi yazarına onun öldürüldüğü söylendi."
+    },
+    {
+     "yazi": "Nasıl, nerede, kim tarafından? Hiçbiri söylenmedi."
+    },
+    {
+     "yazi": "Ne bir beden ne bir fotoğraf ortaya çıktı."
+    },
+    {
+     "yazi": "Yaşıyorsa bugün yetmiş yaşlarında."
+    },
+    {
+     "yazi": "Büyük timsah türleri yetmiş ile yüz yıl yaşayabiliyor."
+    },
+    {
+     "yazi": "Yani hâlâ o sularda olması mümkün, ama bunu gösteren kanıt yok."
+    }
+   ]
+  },
+  {
+   "ad": "IX. Hesaplaşma",
+   "cumleler": [
+    {
+     "yazi": "O zaman sona sakladığımız sayıya gelelim."
+    },
+    {
+     "yazi": "Yıllar sonra Faye kendi sayısını bir yazara anlattı.",
+     "ses": "Yıllar sonra Fay kendi sayısını bir yazara anlattı."
+    },
+    {
+     "yazi": "Her olayı kayda geçirdiğini söyledi."
+    },
+    {
+     "yazi": "Sayısı altmıştı, belki de daha azdı."
+    },
+    {
+     "yazi": "Yani üç yüzden altmışa. Arada dev bir boşluk var."
+    },
+    {
+     "yazi": "Altmış da tek bir adamın kaydı, ama yine korkunç bir sayı."
+    },
+    {
+     "yazi": "Aradaki fark nereden geliyor?"
+    },
+    {
+     "yazi": "Belgesele Güney Afrikalı bir timsah uzmanı da katılmıştı."
+    },
+    {
+     "yazi": "Alison Leslie, büyük sayıya ikna olmadan döndü.",
+     "ses": "Elison Lesli, büyük sayıya ikna olmadan döndü."
+    },
+    {
+     "yazi": "Savaşta ölenler, boğulanlar ve kaybolanlar aynı hesaba yazılmış olabilirdi."
+    },
+    {
+     "yazi": "Timsah gerçekti; fotoğrafı çekildi, yıllarca izlendi."
+    },
+    {
+     "yazi": "Efsane olan, büyük olasılıkla arkasındaki sayının büyüklüğü."
+    },
+    {
+     "yazi": "Kafesteki geceyi de hâlâ kimse açıklayamıyor."
+    },
+    {
+     "yazi": "Göl kıyısındaki insanlar için mesele her gün inilen su."
+    },
+    {
+     "yazi": "Sence Gustave hâlâ yaşıyor mu?",
+     "ses": "Sence Güstav hâlâ yaşıyor mu?"
+    },
+    {
+     "yazi": "Ölümü kanıtlanana kadar gölde onun gölgesi duruyor."
+    },
+    {
+     "yazi": "Sıradaki komşu: yaban domuzu gerçekten göründüğü kadar saldırgan mı?"
+    },
+    {
+     "yazi": "Komşunu tanı. Bir sonraki videoyu kaçırmamak için abone ol."
+    }
+   ]
+  }
+ ]
+}
