@@ -160,3 +160,9 @@ Kanal sahibi, görsele çizili havai fişeklerin videoda kıpırdamadan durduğu
 - (39, kalite kontrol RET) Pırıltının 14 px hücreleri büyük parlak alanlarda (yıldız, ışıklı kar) kare yamalar yaptı; fark görüntüsü bunu göstermedi. Çözüm: `pirilti` > `bilesen: true` (her ampul tek parça yanıp söner), `nokta_max` ile büyük lekeleri dışarıda bırak, kar için `sicak` ≥0.2. Kontrol: yıldız ve en parlak alanları 4 farklı saniyede 2× büyütüp bak.
 - Dış mekân TV Art'ta resmedilmiş baca dumanı ve patenciler sabit kalabilir (patron kararı, 39): resim tablo gibi izleniyor, metin onları hareketli anlatmıyor.
 - Çevirilerde Portekizce = Brezilya Portekizcesi (Inscreva-se, tela, vitrine).
+
+## Content ID: Pixabay piyano parçaları (25 Aralık 2026)
+- 39 Noel TV Art yayına girer girmez 3 parçaya telif hak talebi geldi: "Moonrise" (Clavier), "Gentle Lullaby Dream" (Birthday PAPA) ve "evening glow" (Clavier, Bogdan). YouTube "videonuz etkilenmedi" diyor, ama para kazanma açılınca bu videoların geliri hak sahibine gider.
+- **Kural:** `piyano_moonrise`, `piyano_lullaby_dream` ve `piyano_evening_glow` yeni videolarda KULLANILMAZ. Bunları kullanan sahneler: 33, 35 ve 39.
+- **Yeni parça seçerken:** Pixabay'da sanatçının sayfasında "Content ID" uyarısı ya da dağıtıcı (DistroKid, CD Baby gibi) izi varsa o parçayı alma. Shorts'ta deneyip 24 saat hak talebi gelmezse uzun videoya koy.
+- İtiraz etme. Reddedilirse, itirazın da reddi sonrasında kanal uyarı (strike) alabilir.
