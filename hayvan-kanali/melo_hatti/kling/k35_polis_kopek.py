@@ -1,4 +1,5 @@
 # m32 otoyolda anne köpek + polis (viral WCgkgq-tjCg 1,8 Mn birebir yapısı). Kanal sahibi onayı 24.12.2026 10:23
+# 24.12.2026 11:10 2. tur (kanal sahibi "Eksiksiz aynı yapalım, açılışı güçlü olacak"): 1. klip Flux 1.1 pro + Kontext açılış karesinden (acilis_secilen.jpg), hepsi zincirli.
 # ("Evet polis köpeği üret … her şey birebir, bu sefer açılışı da düzeltelim, karşılaştırma tekniğiyle"). ≈6×0,35 $.
 # Orijinal: tam ekran 9:16 el kamerası, otoyol beton bariyeri, kahverengi anne köpek + beyaz tüylü yavru, reflektif yelekli polis.
 # m31 dersi (açılış): 0. karede hareket + tehlike (yanından geçen kamyon, anne hamle yapar), insan–hayvan teması kadrajda,
@@ -6,12 +7,12 @@
 # Gerçek kurum taklidi yok: yelekte yazı/arma yok. footage/k35 içinde çalıştır.
 import json,subprocess,time,os,base64
 NEG="text, letters, words, logo, badge text, police department name, watermark, cartoon, CGI, 3D render, animation, plastic look, oversaturated, cinematic color grading, slow motion, extra legs, extra tails, extra heads, extra fingers, deformed paws, deformed hands, merged animals, dog changing color, puppy changing color, more than one puppy, crowd, other people, blood, injury, dead animal, aggressive biting of the man"
-DOG="one real adult tan-brown short-haired mother pit bull type dog with visible nursing teats, thin, dusty"
-PUP="one tiny fluffy pure white puppy"
-MAN="a young police officer in a dark navy uniform and a plain fluorescent yellow reflective safety vest with no text or logos"
+DOG="the same lean tan short-haired mixed-breed mother street dog, thin, ordinary, not muscular"
+PUP="the same fluffy white puppy"
+MAN="the same young dark-haired police officer with no hat, dark navy jacket and fluorescent yellow reflective vest"
 L="Authentic vertical smartphone footage filmed by a bystander, handheld and slightly shaky, natural overcast daylight, muted real colors, light compression grain, looks like a real viral news clip, documentary realism."
 J=[
-("k35_hirlama",f"Close handheld shot at ground level on the shoulder of a busy highway beside a grey concrete barrier. A big truck roars past very close in the background, wind blowing the dogs' fur. {DOG} stands over {PUP} pressed against the barrier and suddenly lunges forward, snarling with teeth bared at the open hand of {MAN} who crouches and slowly reaches toward her. {L}"),
+("k35_hirlama",f"Handheld shaky phone video continuing this exact scene. {DOG} snaps and snarls furiously at the hand of {MAN} as he reaches toward {PUP}; he flinches back, then holds his palm still. Cars and a truck speed past in the blurred background, wind moving the fur. Keep the same people, dogs and framing. {L}"),
 ("k35_dokunma",f"Close handheld shot on the highway shoulder by the concrete barrier, cars rushing past behind. {MAN} crouches and holds his open hand still; {DOG} stops snarling, sniffs his fingers, and he gently strokes the top of her head while {PUP} huddles against her legs. {L}"),
 ("k35_yavru",f"Close handheld shot on the highway shoulder by the concrete barrier. {MAN} slowly scoops {PUP} up with both hands and holds it against his yellow vest. {DOG} watches tensely, then steps closer to him, ears back. Traffic passes behind. {L}"),
 ("k35_yalama",f"Close handheld side shot on the highway shoulder. {MAN} kneels holding {PUP} against his chest; {DOG} rises up and licks his cheek again and again, her tail wagging. He closes his eyes and smiles. {L}"),
@@ -39,7 +40,8 @@ onceki=None
 for k,p in J:
     if not os.path.exists(k+".mp4"):
         img=None
-        if onceki and k!="k35_yurume":
+        if k=="k35_hirlama": img="acilis_secilen.jpg"
+        elif onceki:
             img=onceki+"_son.jpg"
             subprocess.run(["ffmpeg","-loglevel","error","-y","-sseof","-0.15","-i",onceki+".mp4","-frames:v","1","-q:v","2",img])
         i=post(p,img); ok=bool(i) and bekle(i,k)
