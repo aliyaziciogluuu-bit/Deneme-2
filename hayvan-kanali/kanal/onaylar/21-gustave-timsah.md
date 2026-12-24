@@ -1,0 +1,2 @@
+# 21-gustave-timsah onay kaydı
+- 25.12.2026 01:38 — Tur 1 · Bilgi kontrolü · RET · dogruluk 5, guvenlik 7. Ana sorun: kaynak_eslesme'de açılan sayfada olmayan alıntılar (IFL1 "40 men", MF Leslie, IFL2 manda/tanık, Oryx örnekleri); c20 Faye 1980'ler başı; c99–105 tek 2002 girişimi; c126 silinecek; c129–130, c145–146, c71–72, c87–88 düzeltme; B bölümünde 11 çekince. Düzeltme senariste verildi. Öneri: "sayı merdiveni" grafiği (300 → 17 → 60).

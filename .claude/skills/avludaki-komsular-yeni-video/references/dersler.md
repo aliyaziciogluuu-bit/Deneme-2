@@ -703,3 +703,8 @@ Her videoda, klip üretmeden ÖNCE açılış karesi, kurduktan sonra da video k
 
 ## 24.12.2026 16:57 — Telefonda oynamayan video (m34)
 ffmpeg xfade + drawtext zinciri çıktıyı yuv444p / 'High 4:4:4 Predictive' yaptı; telefon 'Cihazınız bu dosya biçimini oynatamıyor' dedi. Her son kurguda -pix_fmt yuv420p -profile:v high -movflags +faststart kullan; göndermeden önce ffprobe ile pix_fmt=yuv420p doğrula.
+
+## 21-gustave tur 1 (25.12.2026 01:38)
+- Kaynak eşlemeye tırnaklı alıntı YALNIZ açılmış sayfanın metninden kopyalanır; arama aracının özeti alıntı sayılmaz (tur 1'de 4 sayfada olmayan alıntı çıktı).
+- Yabancı viralden gelen konuda senaryodan ÖNCE ana kaynak siteleri açılıyor mu bakılır; engelliyse izin istenir.
+- Tek kişinin sözü ya da tek ülkenin verisi cümlenin içinde "X'e göre / Y'de" diye söylenir.
