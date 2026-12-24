@@ -477,3 +477,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 24.12.2026 19:26 — ÇAKIŞMA düzeltildi: kaniş (m9, aEIqvSW24Cg) da 24.12 21:00'deydi (kuğuyla aynı). Kanal sahibi YouTube'da 7 Ocak'a erteledi. Instagram kaniş (postId c75a77ed) 21:00 planından çıkarıldı, taslak 7 Oca 21:00 (rev f5239422) — planlamak için kanal sahibinin onayı bekleniyor. Kaniş sabit yorum hatırlatması 7 Oca 21:02'ye taşındı.
 - 24.12.2026 19:51 — PLANLANDI (kanal sahibi 'Evet'): kaniş Instagram Reel 7 Oca 2027 21:00 (postId c75a77ed, pub 37bf1db4). YouTube kaniş de 7 Ocak'ta (kanal sahibi Studio'da).
 - 24.12.2026 19:53 — DÜZELTME (kanal sahibi): kaniş YouTube 7 Ocak değil 25 Ara 15:00. Instagram 7 Oca planı iptal, taslak 25 Ara 15:00 (rev 2d3c52ff) onay bekliyor. Kaniş hatırlatması 25 Ara 15:02. 25 Ara: kaniş 15:00, tay 18:00, serçe 21:00 (3 video).
+- 24.12.2026 19:54 — Kanal sahibi Studio'da 'Kırkayak ısırır mı' videosunu 7 Ocak'a aldı (kanişle karışan oydu).
