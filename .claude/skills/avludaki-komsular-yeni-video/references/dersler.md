@@ -660,3 +660,6 @@ m31 anne rakun 00:14'te yayınlandı: 47 dk'da 10 görüntüleme, dağıtım ~10
 
 ## 24.12.2026 10:21 — İlk 1 saniyede geçme (m31 anne rakun)
 İzleyen %109 izledi ama %52 ilk saniyede geçti. Sebep: ilk 1,5 sn duran, ön cepheden, kameraya bakan poz (sel sıçraması geç), insan teması kenarda, görüntü ekranın ~%42'si (siyah bant + büyük yazı). Kural: 0. karede hareket halinde tehlike (su çarpıyor), kurtarıcı–hayvan teması kadrajın içinde, tam ekran 9:16, üst yazı küçük ve görüntünün üstünde. Viral kopyada orijinalin letterbox'ını kopyalama.
+
+## 24.12.2026 13:21 — Kling'de hırlayan köpek
+'snarl furiously / teeth bared' istemi canavar dişi (uzun sivri, fazla diş) üretiyor; 'starving, visible ribs' köpeği tuhaflaştırıyor. Hafif hırlama (dudak hafif kalkık, kulak geride) ve sıradan sokak köpeği tarifi kullan; açılış karesini önce kanal sahibine onaylat, sonra klip üret.
