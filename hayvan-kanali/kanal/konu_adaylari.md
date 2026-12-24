@@ -183,3 +183,9 @@ Not (Windsor sorusu): "Duvardaki Kertenkele Yemeğe Düşerse Zehirler mi?" uzun
 - Başlık = şaşırtıcı gerçek: "Ördek Yavrusu İlk Gördüğünü Annesi Sanar" (Natural Habitat +1 Mn)
 - Bizde "Boz Ayı Hakkında Bildiğin Her Şey Yanlış!" 1.774 izlenme, %68,5 → "bildiğin yanlış" kalıbı başka hayvanlarla
 - Aynı hayvanı art arda işleme (rakipte 4 semender videosu yoruyor)
+
+## 24.12.2026 21:08 — Ayı kalıbında uzun video adayları (kanal sahibi: "konu öner, başlama")
+Kalıp (17-boz-ayi, 9 günde 8.773, %97 öneriler, ort. 8:20): korkulan büyük hayvan + efsane/gerçek + gerçek karşılaşmalar + "karşılaşırsan ne yap".
+1. Yaban domuzu (önerilen): "Yaban Domuzu Saldırısı: Köylülerin Korkusu Gerçek mi? Efsaneler ve Gerçek Olaylar"
+2. Sırtlan: "Sırtlan Mezar Açar mı? Türkiye'nin En Gizemli Hayvanı Hakkında Efsaneler ve Gerçekler"
+3. Akrep: "Akrep Sokarsa Ölür müsün? Evdeki Akrep Hakkında Efsaneler ve Gerçekler"
