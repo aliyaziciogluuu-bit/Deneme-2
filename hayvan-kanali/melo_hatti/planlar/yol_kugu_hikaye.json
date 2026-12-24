@@ -178,15 +178,21 @@
    [
     "/home/user/Deneme-2/hayvan-kanali/footage/k39/veo/kugu4.mp4",
     0.0,
-    5.0,
+    1.5,
+    {}
+   ],
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/k39/veo/kugu5.mp4",
+    0.0,
+    2.4,
     {}
    ]
   ],
   [
    [
-    "/home/user/Deneme-2/hayvan-kanali/footage/k39/veo/kugu4.mp4",
-    4.5,
-    8.0,
+    "/home/user/Deneme-2/hayvan-kanali/footage/k39/veo/kugu5.mp4",
+    2.4,
+    4.0,
     {}
    ]
   ]
