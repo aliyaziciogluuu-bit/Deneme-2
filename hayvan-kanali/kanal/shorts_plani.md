@@ -479,3 +479,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 24.12.2026 19:53 — DÜZELTME (kanal sahibi): kaniş YouTube 7 Ocak değil 25 Ara 15:00. Instagram 7 Oca planı iptal, taslak 25 Ara 15:00 (rev 2d3c52ff) onay bekliyor. Kaniş hatırlatması 25 Ara 15:02. 25 Ara: kaniş 15:00, tay 18:00, serçe 21:00 (3 video).
 - 24.12.2026 19:54 — Kanal sahibi Studio'da 'Kırkayak ısırır mı' videosunu 7 Ocak'a aldı (kanişle karışan oydu).
 - 24.12.2026 19:57 — PLANLANDI (kanal sahibi onayı): kaniş Instagram 25 Ara 15:00 (pub ae4a5fb1).
+- 24.12.2026 21:01 — m34 kuğu YouTube YAYINDA (oembed 200, https://youtube.com/shorts/bvoZwClHxYQ). Instagram sırada (21:00 planlı, henüz çıkmadı).
