@@ -163,3 +163,8 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 - Türkçe "… içinde ne var?" kalıbı rakipte 1 Mn'a ulaştı. Başlık adayları: "Kombinin İçinde Ne Var?", "Buzdolabının Arkasında Ne Var?", "Genleşme Tankının İçinde Ne Var?".
 - Ölçek şaşkınlığı ("bu kadar küçük yerde nasıl?") işe yarıyor; aday: telefon şarj aleti (elektrik: tamir tarifi yok, güvenlik denetimi şart).
 - Bizim veri: em4 kombi basıncı %62,8 izlenme oranı, 2.216 izlenme — kanalın en iyisi. İlk karesi (kesit + "bunu emer" vurgusu) örnek alınır.
+
+## Strateji notu (24 Ara — yalnız bilgi)
+- em6 v2 "Kombinin Borusundan Neden Su Akıyor?" %73,5 izlenme oranı → kanalın en iyisi (em4 %62,8). Şablon adayı; strateji oturumuna em6 v2 olduğu teyit edildi.
+- "Ne olur?" kalıbı aday: "Buzdolabının kapısını açık bırakırsan ne olur?", "Çamaşır makinesini boş çalıştırırsan ne olur?" (güvenlik denetimi + HM testi gerekli).
+- "… Nasıl Çalışır?" Türkçe başlık kalıbı rakipte istikrarlı ~100 B.
