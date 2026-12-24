@@ -343,6 +343,13 @@ class Sahne:
                 cv2.fillPoly(alan, [np.array([[self.o(x)[0] - x0, self.o(y)[0] - y0] for x, y in p["cokgen"]], np.int32)], 1.0)
                 parlak *= alan
             maske = cv2.GaussianBlur(parlak, (0, 0), 2.5 * K)
+            if p.get("bilesen"):                                             # her ampul bütün olarak kendi hızında yanıp söner (hücre sınırında kare yama olmaz)
+                _, etiket = cv2.distanceTransformWithLabels((parlak == 0).astype(np.uint8), cv2.DIST_L2, 5, labelType=cv2.DIST_LABEL_CCOMP)
+                adet = int(etiket.max()) + 1
+                self.piriltilar.append(((x0, y0, x1, y1), maske * p.get("genlik", 0.4),
+                                        rng.uniform(0, 2 * np.pi, adet).astype(np.float32)[etiket],
+                                        uzun(rng.integers(3, 11, adet)).astype(np.float32)[etiket]))
+                continue
             hucre = int(14 * K)                                              # her hücre kendi hızında ve fazında yanıp söner
             ky, kx = (y1 - y0) // hucre + 1, (x1 - x0) // hucre + 1
             buyut = lambda d: np.kron(d, np.ones((hucre, hucre), np.float32))[:y1 - y0, :x1 - x0]

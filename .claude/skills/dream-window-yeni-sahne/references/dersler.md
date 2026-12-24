@@ -157,3 +157,6 @@ Kanal sahibi, görsele çizili havai fişeklerin videoda kıpırdamadan durduğu
 ## Dış mekân TV Art sahneleri (37–39, 24 Aralık)
 - Pencere yoksa taslak `cam` kutusunu bütün kare yapar; doğru. Otomatik `isiklar` pencerelere oturuyor: sokak lambalarına elle taşı.
 - Ampul zincirli sahnelerde pırıltıyı `yol`/`cokgen` ile sınırla (bkz. sahne-ayarlari). İki kare farkını görüntüleyip yalnızca ışıkların değiştiğini doğrula.
+- (39, kalite kontrol RET) Pırıltının 14 px hücreleri büyük parlak alanlarda (yıldız, ışıklı kar) kare yamalar yaptı; fark görüntüsü bunu göstermedi. Çözüm: `pirilti` > `bilesen: true` (her ampul tek parça yanıp söner), `nokta_max` ile büyük lekeleri dışarıda bırak, kar için `sicak` ≥0.2. Kontrol: yıldız ve en parlak alanları 4 farklı saniyede 2× büyütüp bak.
+- Dış mekân TV Art'ta resmedilmiş baca dumanı ve patenciler sabit kalabilir (patron kararı, 39): resim tablo gibi izleniyor, metin onları hareketli anlatmıyor.
+- Çevirilerde Portekizce = Brezilya Portekizcesi (Inscreva-se, tela, vitrine).
