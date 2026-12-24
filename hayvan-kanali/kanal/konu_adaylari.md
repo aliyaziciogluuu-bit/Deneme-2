@@ -189,3 +189,13 @@ Kalıp (17-boz-ayi, 9 günde 8.773, %97 öneriler, ort. 8:20): korkulan büyük 
 1. Yaban domuzu (önerilen): "Yaban Domuzu Saldırısı: Köylülerin Korkusu Gerçek mi? Efsaneler ve Gerçek Olaylar"
 2. Sırtlan: "Sırtlan Mezar Açar mı? Türkiye'nin En Gizemli Hayvanı Hakkında Efsaneler ve Gerçekler"
 3. Akrep: "Akrep Sokarsa Ölür müsün? Evdeki Akrep Hakkında Efsaneler ve Gerçekler"
+
+## 25.12.2026 01:23 — Geniş viral arama (uzun video, 15 kredi; kanal sahibi: ev/köy ile daraltma, nesli tükenmiş de olabilir)
+Pano: kanal/veri/uzun_aday_viraller.jpg
+1. BaEqL3S2reA "The Scariest Creature Living in Antarctica" — 4 Mn, 1304x, 6:14, 3,3 B abone (muhtemelen leopar foku). Kapakta kan var → bizde kansız yapılır.
+2. 7uBc7X9y_5c "Why You'd Never Want To Meet Gustave" — 565 B, 120x, 27 dk (Burundi'nin efsanevi dev timsahı; tek hayvan + efsane/gerçek).
+3. Megalodon kümesi: YbptIIhnssg 583x 590 B; BCqGc-D9wOA 308x 953 B; NOd3NlVOAaw 234x 1,2 Mn; Discovery _z1js1m29dc 1,2 Mn. → konu kanıtlı.
+4. TÜRKÇE h_n15Hog2O8 "Florida'da Dev Bir Piton Neden Başsız Bulundu?" — 802 B, 33x, 10 dk, 3,6 B abone, YZ etiketli → Türk kitlesinde gizem + YZ görüntü çalışıyor.
+5. AsPbTxIyZfg "8 Extinct Animals That Could Still Be Alive" — 975 B, 413x, 9 dk.
+6. JF2Ty1IOYWA "The Only Four Animals That Hunt Humans" — 4,8 Mn, 21x, 18 dk.
+Öneri sırası: Gustave (tek efsane hayvan, ayı formülüne en yakın) > Megalodon hâlâ yaşıyor mu > Antarktika avcısı. Yaban domuzu yedekte.
