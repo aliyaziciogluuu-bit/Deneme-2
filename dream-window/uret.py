@@ -328,6 +328,20 @@ class Sahne:
             x0, y0, x1, y1 = self.o(*p["kutu"])
             b, g, r = cv2.split(self.temiz[y0:y1, x0:x1])
             parlak = (((0.114 * b + 0.587 * g + 0.299 * r) > p.get("esik", 0.72)) & ((r - b) >= p.get("sicak", -1.0))).astype(np.float32)   # sicak: yalnızca sıcak renkli ışıklar (kar parlamasın)
+            if p.get("nokta_max"):                                         # yalnızca ampul boyutundaki noktalar (pencereler ve lambalar yanıp sönmesin)
+                adet, etiket, ist, _ = cv2.connectedComponentsWithStats(parlak.astype(np.uint8), connectivity=8)
+                kucuk = np.zeros(adet, bool); kucuk[1:] = ist[1:, cv2.CC_STAT_AREA] <= p["nokta_max"] * K * K
+                parlak = kucuk[etiket].astype(np.float32)
+            if p.get("yol"):                                                # yalnızca elle çizilen ampul zincirleri boyunca (kaynak pikseli çizgiler)
+                serit = np.zeros_like(parlak)
+                for cizgi in p["yol"]:
+                    nokta = np.array([[self.o(x)[0] - x0, self.o(y)[0] - y0] for x, y in cizgi], np.int32)
+                    cv2.polylines(serit, [nokta], False, 1.0, max(1, int(round(p.get("kalinlik", 22) * self.olcek))))
+                parlak *= serit
+            if p.get("cokgen"):                                             # yalnızca elle çizilen alanın içinde (ör. ağacın konisi; kenardaki pencereler dışarıda kalır)
+                alan = np.zeros_like(parlak)
+                cv2.fillPoly(alan, [np.array([[self.o(x)[0] - x0, self.o(y)[0] - y0] for x, y in p["cokgen"]], np.int32)], 1.0)
+                parlak *= alan
             maske = cv2.GaussianBlur(parlak, (0, 0), 2.5 * K)
             hucre = int(14 * K)                                              # her hücre kendi hızında ve fazında yanıp söner
             ky, kx = (y1 - y0) // hucre + 1, (x1 - x0) // hucre + 1
