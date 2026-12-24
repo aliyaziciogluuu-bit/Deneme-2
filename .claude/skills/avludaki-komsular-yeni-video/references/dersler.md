@@ -657,3 +657,6 @@ Kling 2.5 turbo pro'da 'anne ağzında yavru taşıyor' 4 denemede: 2 kez güven
 
 ## 24.12.2026 01:03 — Gece yarısı yayını
 m31 anne rakun 00:14'te yayınlandı: 47 dk'da 10 görüntüleme, dağıtım ~10. dk'da durdu (izleyici yok). İlk saat sinyali ölçülemedi. Yayın saati 18:00 / 21:00; gece 23:30 sonrası yayın yapılmaz.
+
+## 24.12.2026 10:21 — İlk 1 saniyede geçme (m31 anne rakun)
+İzleyen %109 izledi ama %52 ilk saniyede geçti. Sebep: ilk 1,5 sn duran, ön cepheden, kameraya bakan poz (sel sıçraması geç), insan teması kenarda, görüntü ekranın ~%42'si (siyah bant + büyük yazı). Kural: 0. karede hareket halinde tehlike (su çarpıyor), kurtarıcı–hayvan teması kadrajın içinde, tam ekran 9:16, üst yazı küçük ve görüntünün üstünde. Viral kopyada orijinalin letterbox'ını kopyalama.
