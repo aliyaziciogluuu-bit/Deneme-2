@@ -1,0 +1,1 @@
+- ne10_goller_dogu_afrika.geojson, ne10_nehirler_dogu_afrika.geojson: Natural Earth 1:10m lakes / rivers_lake_centerlines (kamu malı), github.com/nvkelso/natural-earth-vector, Doğu Afrika kesiti (10–45 D, 20 G–15 K). 25.12.2026.

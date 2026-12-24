@@ -326,6 +326,78 @@ def merdiven(cikti_dir):
     im.save(cikti_dir / "gr_sayi_merdiveni_son.png")
 
 
+def zaman(cikti_dir):
+    """Zaman çizelgesi: çizgi soldan sağa uzar, her yılda nokta düşer; yıllar senaryoda geçenler (IOL: 2002 kafes)."""
+    olaylar_ = [
+        ("1987", "İLK KAYITLAR", "saldırılar not ediliyor"),
+        ("2002", "KAFES", "yakalama girişimi"),
+        ("2004", "BELGESEL", "televizyonda yayında"),
+        ("2007", "KORKU FİLMİ", "ondan esinlendi"),
+        ("2009", "YENİDEN GÖRÜLDÜ", "16 ay sessizlikten sonra"),
+        ("2015", "SÖYLENTİ", "doğrulanmadı"),
+        ("2019", "\"ÖLDÜRÜLDÜ\" DENDİ", "doğrulanmadı"),
+    ]
+    sure = 11.0
+    n = int(sure * FPS)
+    kd = cikti_dir / "_zaman"
+    kd.mkdir(parents=True, exist_ok=True)
+    x_bas, x_son, y0 = 150, 1540, 600
+    adim = (x_son - x_bas) / (len(olaylar_) - 1)
+    t_cizgi = 0.6
+    t_adim = 1.15
+    olay = [(0.0, "vuh")]
+    for k in range(len(olaylar_)):
+        olay.append((t_cizgi + 0.5 + k * t_adim, "gum" if k in (0, 1) else "tik"))
+    olay.append((t_cizgi + 0.5 + len(olaylar_) * t_adim, "vuh"))
+    for i in range(n):
+        t = i / FPS
+        im = zemin(t)
+        d = ImageDraw.Draw(im)
+        baslik(d, "GUSTAVE'IN İZİ", yumusak(t / 0.6))
+        # ana çizgi uzar (son noktadan sonra "BUGÜN ?" a kadar)
+        sonx = x_son + 110
+        uz = yumusak((t - t_cizgi) / (t_adim * len(olaylar_) + 0.5))
+        xe = x_bas + (sonx - x_bas) * uz
+        if uz > 0:
+            d.line([(x_bas, y0), (xe, y0)], fill=SOLUK, width=4)
+        for k, (yil, ust, alt) in enumerate(olaylar_):
+            ta = t_cizgi + 0.5 + k * t_adim
+            a = yumusak((t - ta) / 0.45)
+            if a <= 0:
+                continue
+            x = x_bas + k * adim
+            yukari = k % 2 == 0
+            renk = ALTIN if k in (0, 1) else BEYAZ
+            # nokta pop
+            r = 14 * (0.6 + 0.4 * a) + 8 * max(0.0, 1 - (t - ta) / 0.3) * (1 if t > ta else 0)
+            d.ellipse([x - r - 4, y0 - r - 4, x + r + 4, y0 + r + 4], fill=(8, 12, 24))
+            d.ellipse([x - r, y0 - r, x + r, y0 + r], fill=KIRMIZI if k == 1 else renk)
+            # bağlantı çubuğu
+            ly = 90 * a
+            yy = y0 - 20 - ly if yukari else y0 + 20 + ly
+            d.line([(x, y0 - 20 if yukari else y0 + 20), (x, yy)], fill=renk, width=3)
+            c = tuple(int(v * a + 10 * (1 - a)) for v in renk)
+            cs = tuple(int(v * a + 10 * (1 - a)) for v in SOLUK)
+            cb = tuple(int(v * a + 10 * (1 - a)) for v in BEYAZ)
+            fy, fu, fa_ = fa(72), fa(32), fi(22)
+            if yukari:
+                d.text((x, yy - 8), yil, font=fy, fill=c, anchor="ms")
+                d.text((x, yy - 92), ust, font=fu, fill=cb, anchor="ms")
+                d.text((x, yy - 136), alt, font=fa_, fill=cs, anchor="ms")
+            else:
+                d.text((x, yy + 8), yil, font=fy, fill=c, anchor="mt")
+                d.text((x, yy + 92), ust, font=fu, fill=cb, anchor="mt")
+                d.text((x, yy + 136), alt, font=fa_, fill=cs, anchor="mt")
+        tb = t_cizgi + 0.5 + len(olaylar_) * t_adim
+        if t > tb:
+            a = yumusak((t - tb) / 0.5)
+            c = tuple(int(v * a) for v in ALTIN)
+            d.text((sonx + 10, y0), "BUGÜN ?", font=fa(44), fill=c, anchor="lm")
+        im.save(kd / f"{i:04d}.png")
+    kaydet(kd, cikti_dir / "gr_zaman_cizelgesi.mp4", olay, sure)
+    im.save(cikti_dir / "gr_zaman_cizelgesi_son.png")
+
+
 if __name__ == "__main__":
     out = pathlib.Path(sys.argv[1])
     out.mkdir(parents=True, exist_ok=True)
@@ -334,4 +406,6 @@ if __name__ == "__main__":
         boy(out)
     if "merdiven" in secim:
         merdiven(out)
+    if "zaman" in secim:
+        zaman(out)
     print("bitti", out)

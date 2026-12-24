@@ -1,0 +1,122 @@
+{
+ "haritalar": [
+  {
+   "ad": "harita_afrika_burundi",
+   "nokta": [
+    -3.4,
+    29.9
+   ],
+   "yer": "BURUNDİ",
+   "alt": "DOĞU AFRİKA",
+   "vurgu_ulke": [
+    "Burundi"
+   ],
+   "bas": [
+    -20,
+    -36,
+    55,
+    38
+   ],
+   "son": [
+    24.5,
+    -8.5,
+    35.5,
+    1.5
+   ],
+   "su": true,
+   "vurgu_su": [
+    "Lake Tanganyika"
+   ],
+   "etiketler": [
+    [
+     -1.9,
+     29.9,
+     "RUANDA"
+    ],
+    [
+     -6.5,
+     34.0,
+     "TANZANYA"
+    ],
+    [
+     -3.5,
+     26.2,
+     "KONGO DC"
+    ],
+    [
+     -8.5,
+     29.6,
+     ""
+    ]
+   ],
+   "su_etiketleri": [
+    [
+     -6.2,
+     29.6,
+     "TANGANİKA GÖLÜ"
+    ]
+   ],
+   "nokta_an": 1.9,
+   "zoom_sure": 1.8,
+   "sure": 5.0,
+   "ses": true
+  },
+  {
+   "ad": "harita_ruzizi",
+   "nokta": [
+    -3.33,
+    29.27
+   ],
+   "yer": "RUZİZİ IRMAĞI",
+   "alt": "GÖLE DÖKÜLDÜĞÜ YER",
+   "vurgu_ulke": [
+    "Burundi"
+   ],
+   "bas": [
+    27.0,
+    -6.5,
+    32.5,
+    -1.5
+   ],
+   "son": [
+    28.55,
+    -4.35,
+    30.45,
+    -2.55
+   ],
+   "su": true,
+   "vurgu_su": [
+    "Lake Tanganyika",
+    "Rusizi"
+   ],
+   "etiketler": [
+    [
+     -3.0,
+     30.05,
+     "BURUNDİ"
+    ],
+    [
+     -3.0,
+     28.85,
+     "KONGO DC"
+    ],
+    [
+     -2.75,
+     29.6,
+     "RUANDA"
+    ]
+   ],
+   "su_etiketleri": [
+    [
+     -4.05,
+     29.35,
+     "TANGANİKA GÖLÜ"
+    ]
+   ],
+   "nokta_an": 1.8,
+   "zoom_sure": 1.7,
+   "sure": 5.0,
+   "ses": true
+  }
+ ]
+}
