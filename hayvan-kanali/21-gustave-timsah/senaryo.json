@@ -279,11 +279,11 @@
      "ses": "Onu yıllarca izleyen Fay'in kendi sayısı çok daha küçük."
     },
     {
-     "yazi": "Oysa Faye yıllar önce tek bir yılda on yedi ölümü ona bağlamıştı.",
-     "ses": "Oysa Fay yıllar önce tek bir yılda on yedi ölümü ona bağlamıştı."
+     "yazi": "Üstelik Faye yıllar önce yalnız bir yılda on yedi ölümü ona bağlamıştı.",
+     "ses": "Üstelik Fay yıllar önce yalnız bir yılda on yedi ölümü ona bağlamıştı."
     },
     {
-     "yazi": "O sayıyı ve nedenini en sona saklayalım."
+     "yazi": "Toplam sayısını ve nedenini en sona saklayalım."
     },
     {
      "yazi": "Bir timsah insanı neden av sayar?"
@@ -370,8 +370,7 @@
      "ses": "Fay'e göre cevap onun koca gövdesindeydi."
     },
     {
-     "yazi": "Faye'e göre öteki timsahların yaklaşık üç katıydı.",
-     "ses": "Fay'e göre öteki timsahların yaklaşık üç katıydı."
+     "yazi": "Öteki timsahların yaklaşık üç katı olduğunu söylüyordu."
     },
     {
      "yazi": "Hızlı balıkları ve küçük hayvanları yakalamakta zorlanıyordu."
@@ -451,7 +450,7 @@
      "yazi": "Yalnız dikkat: kesin boyu ve ağırlığı bilinmiyor."
     },
     {
-     "yazi": "Rakamlar uzaktan bakarak yapılan tahminler."
+     "yazi": "Rakamlar gözle yapılan tahminler."
     },
     {
      "yazi": "Yaşı da ölçüsü kadar tartışmalı."
@@ -646,15 +645,15 @@
      "yazi": "Aradaki fark nereden geliyor?"
     },
     {
+     "yazi": "O yıllarda bölge savaştaydı; Gustave'ın ününde bunun da payı olabilir.",
+     "ses": "O yıllarda bölge savaştaydı; Güstav'ın ününde bunun da payı olabilir."
+    },
+    {
      "yazi": "Belgesele bir timsah uzmanı da katılmıştı."
     },
     {
-     "yazi": "Alison Leslie'ye göre timsahlar zevk için öldürmüyor, acıkınca saldırıyordu.",
-     "ses": "Elison Lesli'ye göre timsahlar zevk için öldürmüyor, acıkınca saldırıyordu."
-    },
-    {
-     "yazi": "O yıllarda bölge savaştaydı; Gustave'ın ününde bunun da payı olabilir.",
-     "ses": "O yıllarda bölge savaştaydı; Güstav'ın ününde bunun da payı olabilir."
+     "yazi": "Alison Leslie'ye göre timsahlar zevk için öldürmez, acıkınca saldırır.",
+     "ses": "Elison Lesli'ye göre timsahlar zevk için öldürmez, acıkınca saldırır."
     },
     {
      "yazi": "Timsah gerçekti; fotoğrafı çekildi, yıllarca izlendi."
