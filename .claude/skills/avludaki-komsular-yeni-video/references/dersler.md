@@ -9,6 +9,33 @@ Amaç aynı hatanın ikinci kez olmaması ve her videonun bir öncekinden iyi ol
 
 Biçim: tarih ve video · ne oldu · kural · sorumlu.
 
+## KAZANAN FORMÜL — veriden öğrendiklerimiz (25.12.2026 01:34, kanal sahibi: "neyin izlendiğini öğrendik, ona göre hareket edelim")
+Her yeni videodan ÖNCE okunur. Bir madde atlanırsa iş başlamaz.
+
+Kanıt: kuğu Shorts (m34, Veo) %72 izlenme oranı, 3 sa'da 1,1 B (önceki en iyi %52); boz ayı uzun (GsSjruMpXZ4) 9 günde 8,7 B, %97 öneriler, ort. 8:20.
+
+**Konu seçimi**
+1. Önce viral, sonra video: konu yalnız vidIQ outliers'ta kanalının ≥100x üstüne çıkmış ve son 12 ayda yayınlanmış videodan seçilir. "Bize uyar" tahmini yetmez.
+2. Ev/köy ile daraltma yok: her hayvan olabilir (vahşi, nesli tükenmiş). Ortak çizgi konu değil FORMÜL: Shorts'ta "anne+yavru / kurtarma / kavuşma", uzunda "tek korkunç/efsane hayvan + efsane mi gerçek mi".
+3. Orijinal MUTLAKA izletilir (Shorts 10, uzun 25 kredi) ve sahne sahne çözümlenir, kaydedilir (kanal/veri/*_analiz.md). İzlemeden senaryo yazılmaz.
+
+**Görüntü**
+4. Gerçekçilik kazandırır: Veo 3.1 Fast (≈0,15 $/sn) Kling'in yerine. Gerçek çekim yoksa ya da dramatik an gerekiyorsa Veo.
+5. Veo klipleri 4–6 sn tutulur; 8 sn klipte hayvan sayısı kayıyor (m35: 3. yavru, 2. kuğu, 5 yavru). İsteme "exactly ONE ... exactly TWO", negatife "second adult, three cygnets" yazılır.
+6. Her klip üretilir üretilmez 0,5 sn aralıkla kare kare SAYILIR (hayvan sayısı, insan yüzü, kan). Hatalı bölüm kesilir, gerekirse kısa klip yeniden üretilir.
+7. İlk klip gösterilip onay alınmadan kalanlar üretilmez; ilk 2 sn kapısı: gerçek görünüm, 0. karede tehlike/hareket, tam 9:16, tek kahraman.
+
+**Kurgu ve anlatım**
+8. Shorts: Melo hattı (anlatıcı, altyazı, emoji, ABONE OL, çift tık pati), 25–30 sn, ilk cümle olayın ortasında ("Yavruları yolda kalınca anne kuğu çılgına döndü").
+9. Uzun: nesne/olay kancası ilk karede (Gustave'da kafes), 1,5–4. dk'da kısmi cevap, büyük cevap ve açık döngü sona; orijinalden kısa ve sıkı (orijinal 27 dk → biz 9–11 dk).
+10. Başlık soru + merak: "Herkesin Korktuğu Kuğu Aslında Ne Yapıyordu?" 77→81 puan, değişince dağıtım başladı. Önceki videonun başlık kalıbı tekrarlanmaz.
+
+**Yayın**
+11. Günde en çok 3 video; planlamadan önce vidIQ planlı listesi + Studio planlı listesi kontrol edilir (4. video kuğuyu 52 dk 2 izlenmede bekletti).
+12. İlk 1 saatte Shorts akışı başlamazsa önce kısıtlama kontrolü, sonra yedek başlık; silme/yeniden yükleme yok.
+
+**Bütçe referansı**: Veo Shorts ≈5 $ (4 klip + 1 kısa düzeltme), uzun karma ≈15–20 $.
+
 ## Bilgi doğruluğu (kanalın sözü: "her bilgi kaynaklı")
 
 - **Kasım 2026, 03 kirpi – Alo 174:** Bilgi kontrolcüsü "yaralı yaban hayvanı için Alo 174" önerdi, kabul edildi. Oysa 174 gıda şikâyet hattı. Hata yarasa videosunun kontrolünde ve web aramasıyla yakalandı. Kirpi videosu yeniden üretildi ve kullanıcıya ilk dosyayı yüklememesi söylendi.
