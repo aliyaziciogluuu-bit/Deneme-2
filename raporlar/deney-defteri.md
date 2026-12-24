@@ -27,3 +27,8 @@ Kurallar: tek değişken; ölçüt baştan yazılır; reklam izlenmesi hariç; 1
 - 23.12.2026 (yayın sonrası kontrol):
   - Deney 6 için EM "Kombinin Borusundan Neden Su Akıyor?" (20.12): %73,5 izlenme oranı ve 800 izlenme, 1–2 günlük veriyle. em1–em4 medyanı ≈%49,6 olduğu için bu video medyanın çok üstünde. Bu videonun em5 mi yoksa em6 v2 mi olduğu EM oturumundan teyit edilmeli.
   - Deney 1 için DW Glass Igloo 8 saatlik video (19.12): 21 izlenme, %4,6.
+- 24.12.2026 (EM oturumu teyidi, deney 6):
+  - em5 = "Kombide Alev Sönerse Ne Olur?" (17.12): %45,9 izlenme oranı, 703 izlenme.
+  - em6 v2 = "Kombinin Borusundan Neden Su Akıyor?" (20.12): %73,5, 800 izlenme (1–2 günlük veri).
+  - em1–em4 medyanı ≈%49,6. Sonuç karışık: em6 v2 tabanın çok üstünde, em5 altında.
+  - Karar 27.12'de, em6'nın 7 günlük verisiyle verilecek. 1'e 1 kıyas yalnız işaret sayılır.
