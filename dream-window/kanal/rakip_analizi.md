@@ -37,3 +37,9 @@ başlıkta duygu kancası; kazanan sahneyi numaralı seri yapma; 1,5–3 saatlik
 - Lofi Girl "cozy winter music ❄️" +227 bin. Calmed By Nature tren istasyonu kafesi +91 bin (üç taramadır büyüyor). Cozy Dream Window'un piyanolu kış yatak odası +6 bin (bizim 35 bu akşam yayında).
 - Yeni patlayanlar: "Deep Sleep & Relaxation ❄️ Cozy Christmas Window", "No Ads🔥Cozy Christmas Ambience: Snowstorm Outside, Cozy Fireplace Inside".
 - Ders: Noel ilgisi 25 Aralık'a kadar, sonra kış ve yılbaşı temaları öne çıkıyor. "Dışarıda fırtına, içeride sıcak" karşıtlığı güçlü bir başlık kalıbı (33'ün "Blizzard Outside" başlığı buna uyuyor). [NO AI] etiketi kullanılmaz.
+
+## 24 Aralık 2026 (strateji oturumunun taraması, bilgi amaçlı)
+- Cozy Dream Window'un en hızlı videosu artık Noel değil kış: "(No Ads) Fall Asleep on a Cozy Winter Night ❄️ … Crackling Fireplace & Snowfall" (+7,4 bin). Yeni patlayan: "Let the Winter Night Lull You to Sleep | Cozy Snowy Window Ambience".
+- Lofi Girl "Sweet Dreams Lofi 💤 8 hours" (+100 bin), "christmas lofi 8 hours" (+200 bin).
+- Calmed By Nature "Fall Library Cafe Ambience with Calm Jazz & Rain" (+100 bin).
+- Bizim için: 26 Aralık'tan sonra karlı sahnelerde Noel değil kış başlığı. Ocak planı (33/34/36 "Cozy Winter Cabin") buna zaten uyuyor. 8 saat rakiplerde hâlâ güçlü (bizim kendi verimiz: 23 Aralık analizi). Kütüphane/kafe + yağmur fikri Şubat yağmur dönemine aday; caz müzik için lisanslı kaynak gerekir.
