@@ -277,7 +277,7 @@
   },
   "shorts": {
     "bas": 836,
-    "son": 1300,
+    "son": 1150,
     "tur": 2,
     "baslik": "Christmas Tree Square",
     "alt": "Twinkling Lights & Snowfall",
@@ -285,11 +285,14 @@
   },
   "shorts2": {
     "bas": 1250,
-    "son": 560,
+    "son": 950,
     "tur": 2,
     "baslik": "POV: you skate under the Christmas lights",
     "alt": "a snowy little town on Christmas night",
-    "ses_kazanc": 1.5
+    "ses_kazanc": 1.5,
+    "yakin": 1.45,
+    "y": 640,
+    "y_son": 460
   },
   "kar_yogunluk": 1.3
 }
