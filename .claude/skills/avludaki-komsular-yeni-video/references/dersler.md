@@ -672,3 +672,7 @@ Her videoda, klip üretmeden ÖNCE açılış karesi, kurduktan sonra da video k
 4. Tek kahraman, kurtarıcıyla temas kadrajda mı? Kimse kameraya poz vermiyor mu?
 5. Orijinalin ilk 2 saniyesiyle kare kare karşılaştırıldı mı? (hikâye değil, ilk 2 sn)
 Öncelik sırası: ilk 2 saniye > gerçeklik > hikâye benzerliği. Yapay zekâ 1. maddeyi geçemiyorsa gerçek görüntü (Pexels CC0) kullanılır.
+
+## 0.
+## 24.12.2026 16:57 — Telefonda oynamayan video (m34)
+ffmpeg xfade + drawtext zinciri çıktıyı yuv444p / 'High 4:4:4 Predictive' yaptı; telefon 'Cihazınız bu dosya biçimini oynatamıyor' dedi. Her son kurguda -pix_fmt yuv420p -profile:v high -movflags +faststart kullan; göndermeden önce ffprobe ile pix_fmt=yuv420p doğrula.
