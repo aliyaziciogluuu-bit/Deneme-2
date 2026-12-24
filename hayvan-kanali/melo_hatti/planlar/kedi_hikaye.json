@@ -1,0 +1,196 @@
+{
+ "eski": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m17-yasli-kopek-melo2",
+ "yeni": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m19-kutu-kediler-melo2",
+ "cumleler": [
+  "Yağmurlu bir gecede, ıslak bir kutunun içinden bu minik yüz yardım ister gibi baktı.",
+  "Hemen yanında da titreyen küçük kardeşi vardı.",
+  "O gece biri onları eve götürdü, tek tek havluyla kuruladı.",
+  "Minik yavru sıcaklığı hissedince kocaman esnedi.",
+  "Ertesi sabah ilk iş evdeki kutulara tırmanmaya kalktılar.",
+  "En cesuru da kendinden büyük bir topla güreşe tutuştu.",
+  "Şimdi yağmurdan uzakta, yumuşacık battaniyeli bir yuvaları var.",
+  "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+ ],
+ "senaryo": {
+  "baslik": "Yağmurda Kutuda Bulunan Yavru Kediler 🥺🐱 #shorts",
+  "sabit_yorum": "Sen olsan bu yavruları eve götürür müydün? 🥺🐱 Kedi seven bir arkadaşını etiketle ❤️",
+  "aciklama": "Yağmurlu bir gecede ıslak bir kutuda bulunan yavru kediler sıcak bir yuvaya kavuştu.\nBu video temsilî bir hikâyedir; kutu ve havlu sahneleri yapay zekâ ile canlandırılmıştır, diğer görüntüler gerçek kedilere aittir.\n\nGörüntüler (Pexels lisansı): Abdullah Öğük, Sandeep Solanki\nMüzik: \"Sad Violin Piano Music\" – rahulsawla_ (Freesound), CC0\n\n#shorts #kedi #yavrukedi #sahiplen #iyilik #hayvanlar #avludakikomşular",
+  "etiketler": [
+   "yavru kedi",
+   "sokak kedisi",
+   "kedi sahiplenme",
+   "kedi kurtarma",
+   "hayvan hikayesi",
+   "duygusal hayvan",
+   "shorts"
+  ],
+  "beyan": "Kutu ve havlu sahneleri (2 klip) yapay zekâ ile üretilmiştir; diğer görüntüler gerçek kedilerin Pexels videolarıdır; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "muzik": "duygu_keman_piyano3"
+ },
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ok": {
+   "uc": [
+    0.5,
+    0.42
+   ],
+   "kuyruk": [
+    0.82,
+    0.22
+   ],
+   "sure": 2.2
+  },
+  "ikonlar": [
+   {
+    "cumle": 0,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 2,
+    "tur": "emoji",
+    "e": "❤️",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 3,
+    "tur": "emoji",
+    "e": "😂",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 5,
+    "tur": "emoji",
+    "e": "😂",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 6,
+    "tur": "emoji",
+    "e": "❤️",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 200
+   }
+  ],
+  "son": {
+   "cumle": 7,
+   "tur": "pati"
+  }
+ },
+ "cekimler": [
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m19-kutu-kediler-melo2/ai/k5_kutu.mp4",
+    1.6,
+    5.0,
+    {
+     "kz": 1.3,
+     "ky": 0.0
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m19-kutu-kediler-melo2/ai/k5_kutu.mp4",
+    3.0,
+    5.0,
+    {
+     "kz": 1.6,
+     "kx": 0.8,
+     "ky": 0.55
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m19-kutu-kediler-melo2/ai/k5_havlu.mp4",
+    0.0,
+    2.8
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m19-kutu-kediler-melo2/ai/k5_havlu.mp4",
+    2.6,
+    5.0
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m19-kutu-kediler-melo2/footage/p36575137.mp4",
+    0.0,
+    5.3
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m19-kutu-kediler-melo2/footage/p35168660.mp4",
+    36.0,
+    42.0,
+    {
+     "kz": 1.2
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m19-kutu-kediler-melo2/footage/p35168660.mp4",
+    0.0,
+    5.0,
+    {
+     "kz": 1.3,
+     "ky": 0.0
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m19-kutu-kediler-melo2/footage/p35168660.mp4",
+    9.0,
+    14.0,
+    {
+     "kz": 1.3,
+     "ky": 0.0
+    }
+   ]
+  ]
+ ]
+}

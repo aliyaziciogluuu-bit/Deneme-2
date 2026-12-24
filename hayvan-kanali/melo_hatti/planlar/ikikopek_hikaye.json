@@ -1,0 +1,261 @@
+{
+ "eski": "m7-kanis-dans",
+ "yeni": "m10-iki-kopek-melo2",
+ "cumleler": [
+  "Bu minik köpeğin kendinden kat kat büyük bir kankası var.",
+  "Minik olanın korkup kaçacağını sanırsın ama tam tersi oldu.",
+  "Her yere serildiğinde kalkıp yeniden kocaman arkadaşının üstüne atladı.",
+  "Bir daha, bir daha!",
+  "Büyük köpek etrafına bakıyor, sanki biri beni kurtarsın der gibi.",
+  "Arkadaşı yokken bile durmuyor, battaniyesiyle güreşmeye devam ediyor.",
+  "Sahilde de kumlara yuvarlanıp deli gibi koşuyor.",
+  "Bu kadar oyundan sonra da puantiyeli yatağında mışıl mışıl uyuyor.",
+  "Ama hâlâ biraz üzgün, çünkü sen hâlâ videoyu beğenmedin."
+ ],
+ "senaryo": {
+  "baslik": "Minik Köpek Dev Arkadaşına Kafa Tuttu 😂🐶 #shorts",
+  "sabit_yorum": "Senin köpeğinin de böyle bir kanka'sı var mı? 😂🐶",
+  "aciklama": "Minik köpek dev arkadaşına nasıl kafa tuttu?\nGörüntüler gerçektir; yapay zekâ görüntüsü yoktur. Klipler aynı kişinin Pixabay'e yüklediği köpek videolarıdır; anlatım görüntüdeki anları yorumlar.\n\nGörüntüler (Pixabay İçerik Lisansı): Edward_Everidge\nMüzik: \"Ukulele Fun\" – draganov89 (Freesound), CC BY 4.0\n\n#shorts #köpek #komikköpek #komikhayvanlar #hayvanlar #avludakikomşular",
+  "etiketler": [
+   "köpek",
+   "komik köpek",
+   "köpek arkadaşlığı",
+   "komik hayvanlar",
+   "yavru köpek",
+   "shorts"
+  ],
+  "beyan": "Görüntüler gerçek (Pixabay; Edward_Everidge); yapay zekâ görüntüsü yok; seslendirme yapay zekâ ile yapılmıştır."
+ },
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   90,
+   200,
+   255
+  ],
+  "ok": {
+   "uc": [
+    0.5,
+    0.47
+   ],
+   "kuyruk": [
+    0.86,
+    0.24
+   ],
+   "sure": 2.2
+  },
+  "ikonlar": [
+   {
+    "cumle": 1,
+    "tur": "emoji",
+    "xy": [
+     0.76,
+     0.24
+    ],
+    "ofs": 0.6,
+    "sure": 2.2,
+    "boy": 200,
+    "e": "😂"
+   },
+   {
+    "cumle": 4,
+    "tur": "yukleniyor",
+    "xy": [
+     0.6,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 170
+   },
+   {
+    "cumle": 7,
+    "tur": "zzz",
+    "xy": [
+     0.3,
+     0.3
+    ],
+    "ofs": 0.6,
+    "sure": 3.0,
+    "boy": 260
+   },
+   {
+    "cumle": 8,
+    "tur": "emoji",
+    "xy": [
+     0.5,
+     0.28
+    ],
+    "ofs": 0.2,
+    "sure": 2.6,
+    "boy": 260,
+    "e": "👍"
+   },
+   {
+    "cumle": 8,
+    "tur": "emoji",
+    "xy": [
+     0.7,
+     0.2
+    ],
+    "ofs": 1.4,
+    "sure": 1.8,
+    "boy": 150,
+    "e": "💔"
+   }
+  ]
+ },
+ "cekimler": [
+  [
+   [
+    "../m10-iki-kopek-melo2/footage/pb_gures.mp4",
+    2.0,
+    4.6,
+    {
+     "dolgu": 0.45,
+     "kz": 1.3,
+     "kx": 0.6
+    }
+   ],
+   [
+    "../m10-iki-kopek-melo2/footage/pb_gures.mp4",
+    4.6,
+    7.0,
+    {
+     "dolgu": 0.45,
+     "kz": 1.6,
+     "kx": 0.65
+    }
+   ]
+  ],
+  [
+   [
+    "../m10-iki-kopek-melo2/footage/pb_gures.mp4",
+    0.0,
+    2.0,
+    {
+     "dolgu": 0.45,
+     "kz": 1.4,
+     "kx": 0.6
+    }
+   ]
+  ],
+  [
+   [
+    "../m10-iki-kopek-melo2/footage/pb_kovala.mp4",
+    3.0,
+    5.4,
+    {
+     "dolgu": 0.45,
+     "kz": 1.5,
+     "kx": 0.45
+    }
+   ],
+   [
+    "../m10-iki-kopek-melo2/footage/pb_kovala.mp4",
+    5.4,
+    7.6,
+    {
+     "dolgu": 0.45,
+     "kz": 1.5,
+     "kx": 0.45
+    }
+   ]
+  ],
+  [
+   [
+    "../m10-iki-kopek-melo2/footage/pb_kovala.mp4",
+    0.5,
+    2.8,
+    {
+     "dolgu": 0.45,
+     "kz": 1.5,
+     "kx": 0.4
+    }
+   ]
+  ],
+  [
+   [
+    "../m10-iki-kopek-melo2/footage/pb_gures.mp4",
+    11.0,
+    14.5,
+    {
+     "dolgu": 0.45,
+     "kz": 1.6,
+     "kx": 0.65
+    }
+   ]
+  ],
+  [
+   [
+    "../m10-iki-kopek-melo2/footage/pb_battaniye.mp4",
+    0.0,
+    2.2,
+    {
+     "dolgu": 0.45,
+     "kz": 1.3,
+     "kx": 0.45
+    }
+   ],
+   [
+    "../m10-iki-kopek-melo2/footage/pb_battaniye.mp4",
+    3.0,
+    5.4,
+    {
+     "dolgu": 0.45,
+     "kz": 1.5,
+     "kx": 0.4
+    }
+   ]
+  ],
+  [
+   [
+    "../m10-iki-kopek-melo2/footage/pb_sahil.mp4",
+    0.0,
+    3.0,
+    {
+     "dolgu": 0.45,
+     "kz": 1.6,
+     "kx": 0.5
+    }
+   ]
+  ],
+  [
+   [
+    "../m10-iki-kopek-melo2/footage/pb_yatak.mp4",
+    0.0,
+    2.6,
+    {
+     "dolgu": 0.45,
+     "kz": 1.3,
+     "kx": 0.5
+    }
+   ],
+   [
+    "../m10-iki-kopek-melo2/footage/pb_yatak.mp4",
+    8.0,
+    11.0,
+    {
+     "dolgu": 0.45,
+     "kz": 1.5,
+     "kx": 0.45
+    }
+   ]
+  ],
+  [
+   [
+    "../m10-iki-kopek-melo2/footage/pb_yatak.mp4",
+    16.5,
+    22.5,
+    {
+     "dolgu": 0.45,
+     "kz": 1.3,
+     "kx": 0.4
+    }
+   ]
+  ]
+ ]
+}

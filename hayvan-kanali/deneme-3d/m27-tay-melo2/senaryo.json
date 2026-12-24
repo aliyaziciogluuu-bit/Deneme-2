@@ -1,0 +1,138 @@
+{
+ "dikey": true,
+ "baslik": "Yeni Doğan Tay Bahçeye İlk Kez Çıkınca 🐴😂 #shorts",
+ "aciklama": "Yeni doğan tay önce annesine sokuldu, birkaç hafta sonra bahçede toz kaldırarak koştu.\nBu videoyu enerjisi hiç bitmeyen birine gönder 🐴\nBu video temsilî bir hikâyedir; görüntüler gerçek taylara ve atlara aittir (iki ayrı kayıt).\n\nGörüntüler (Pexels lisansı): Ana María Franco Arias, Raul Luna\nMüzik: \"New growth\" – Bigvegie (Freesound), CC0\n\n#shorts #tay #at #yenidoğan #annesevgisi #hayvanlar #avludakikomşular",
+ "etiketler": [
+  "yeni doğan tay",
+  "tay",
+  "anne at",
+  "at videoları",
+  "komik hayvanlar",
+  "hayvan hikayesi",
+  "shorts"
+ ],
+ "beyan": "Görüntülerin tamamı gerçek taylara ait iki Pexels videosudur (hafif ağır çekim; ahır klibinde yulardaki yazı silindi); yapay zekâ görüntüsü yoktur; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "umut_yeni_buyume",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Senin evinde de enerjisi hiç bitmeyen biri var mı? 😂🐴 Bu videoyu ona gönder ❤️",
+ "sahneler": [
+  {
+   "ad": "Anne Kedi Yavrularını Kapıya Bıraktı… Sonra Bakın Ne Oldu 🥺🐱 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Bu tayın doğalı birkaç saat olmuştu, tüyleri hâlâ ıslaktı."
+    },
+    {
+     "yazi": "Annesi başını usulca onun başına yasladı."
+    },
+    {
+     "yazi": "Ama asıl sürpriz birkaç hafta sonra geldi."
+    },
+    {
+     "yazi": "Bahçeye ilk çıktığında arkasında toz bulutu bıraktı."
+    },
+    {
+     "yazi": "Zıpladı, çifte attı, durmak bilmedi."
+    },
+    {
+     "yazi": "Sonra ağacın dibinde durup kulaklarını dikti."
+    },
+    {
+     "yazi": "O ıslak tüylü minik, bahçenin en neşelisi olmuştu."
+    },
+    {
+     "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ok": {
+   "uc": [
+    0.74,
+    0.5
+   ],
+   "kuyruk": [
+    0.9,
+    0.3
+   ],
+   "sure": 2.0,
+   "renk": "kirmizi"
+  },
+  "ikonlar": [
+   {
+    "cumle": 0,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.2,
+     0.3
+    ],
+    "ofs": 0.6,
+    "sure": 2.2,
+    "boy": 190
+   },
+   {
+    "cumle": 1,
+    "tur": "emoji",
+    "e": "❤️",
+    "xy": [
+     0.2,
+     0.3
+    ],
+    "ofs": 0.5,
+    "sure": 2.2,
+    "boy": 190
+   },
+   {
+    "cumle": 3,
+    "tur": "emoji",
+    "e": "😂",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.4,
+    "sure": 2.2,
+    "boy": 190
+   },
+   {
+    "cumle": 6,
+    "tur": "emoji",
+    "e": "🥹",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.4,
+    "sure": 2.4,
+    "boy": 190
+   }
+  ],
+  "cta": [
+   5
+  ],
+  "son": {
+   "cumle": 7,
+   "tur": "pati"
+  }
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.1,
+ "bitis_sn": 1.4,
+ "muzik_db": -9,
+ "muzik_oran": 2,
+ "altyazi_y": 0.14
+}

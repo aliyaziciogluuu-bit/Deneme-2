@@ -1,0 +1,141 @@
+{
+ "dikey": true,
+ "baslik": "Barınakta Kimsenin Seçmediği Kedi Patisini Uzattı 🥺🐱 #shorts",
+ "aciklama": "Barınakta kimsenin seçmediği kedi bir sabah patisini uzattı ve kapı ilk kez onun için açıldı.\nBu videoyu kedi seven birine gönder 🐾\nBu video temsilî bir hikâyedir; görüntüler yapay zekâ ile canlandırılmıştır.\n\nMüzik: \"uplift Piano riff\" – CVLTIV8R (Freesound), CC0\n\n#shorts #kedi #barınak #sahiplendirme #hayvanlar #avludakikomşular",
+ "etiketler": [
+  "barınak kedisi",
+  "kedi sahiplenme",
+  "sahiplendirme",
+  "duygusal kedi",
+  "hayvan hikayesi",
+  "kedi videoları",
+  "shorts"
+ ],
+ "beyan": "Görüntülerin tamamı yapay zekâ ile (Kling 2.5) üretilmiştir; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "umut_piyano_yukselis",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Sen olsan bu patiyi tutar mıydın? 🥺🐾 Bu videoyu kedi seven birine gönder ❤️",
+ "sahneler": [
+  {
+   "ad": "Anne Kedi Yavrularını Kapıya Bıraktı… Sonra Bakın Ne Oldu 🥺🐱 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Bu kedi, barınakta kimsenin seçmediği son kediydi."
+    },
+    {
+     "yazi": "Her gün kafesinde sessizce bekledi."
+    },
+    {
+     "yazi": "Ama o sabah, kafesin önünde biri durdu."
+    },
+    {
+     "yazi": "Kedi yavaşça kalkıp patisini uzattı."
+    },
+    {
+     "yazi": "Ve kapı, ilk kez onun için açıldı."
+    },
+    {
+     "yazi": "Kuyruğunu dimdik kaldırıp dışarı adım attı."
+    },
+    {
+     "yazi": "Yeni evinde önce yatağını uzun uzun kokladı."
+    },
+    {
+     "yazi": "Kimsenin seçmediği o kedi, şimdi güneşin ortasında uyuyor."
+    },
+    {
+     "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ok": {
+   "uc": [
+    0.5,
+    0.4
+   ],
+   "kuyruk": [
+    0.85,
+    0.22
+   ],
+   "sure": 2.0,
+   "renk": "kirmizi"
+  },
+  "ikonlar": [
+   {
+    "cumle": 0,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.6,
+    "sure": 2.2,
+    "boy": 190
+   },
+   {
+    "cumle": 3,
+    "tur": "emoji",
+    "e": "🐾",
+    "xy": [
+     0.18,
+     0.3
+    ],
+    "ofs": 0.6,
+    "sure": 2.2,
+    "boy": 190
+   },
+   {
+    "cumle": 4,
+    "tur": "emoji",
+    "e": "❤️",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.3,
+    "sure": 2.2,
+    "boy": 190
+   },
+   {
+    "cumle": 7,
+    "tur": "emoji",
+    "e": "🥹",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.4,
+    "sure": 2.4,
+    "boy": 190
+   }
+  ],
+  "cta": [
+   5
+  ],
+  "son": {
+   "cumle": 8,
+   "tur": "pati"
+  }
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.1,
+ "bitis_sn": 1.4,
+ "muzik_db": -7,
+ "muzik_oran": 2,
+ "altyazi_y": 0.14
+}

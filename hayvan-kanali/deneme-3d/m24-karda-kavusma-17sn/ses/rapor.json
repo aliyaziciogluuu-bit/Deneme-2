@@ -1,0 +1,30 @@
+{
+ "000": {
+  "yazi": "Aylardır görüşmüyorlardı, acaba onu tanıyacak mıydı?",
+  "duyulan": "Aylardır görüşmüyorlardı. Acaba onu tanıyacak mıydı?",
+  "hata": 0,
+  "sure": 3.8,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Ve köpek karların içinden fırlayıp kollarına atıldı!",
+  "duyulan": "Ve köpek karların içinden fırlayıp kollarına atıldı.",
+  "hata": 0,
+  "sure": 3.54,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Sevinçten havlıyor, yerinde duramıyordu.",
+  "duyulan": "Sevinç'ten havlıyor, yerinde duramıyordu.",
+  "hata": 0,
+  "sure": 2.84,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar.",
+  "duyulan": "Ekrana çift tıkladığınızda ise bir pati çıkar.",
+  "hata": 0,
+  "sure": 2.66,
+  "uygun": true
+ }
+}

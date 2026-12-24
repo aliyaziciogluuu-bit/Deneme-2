@@ -1,0 +1,199 @@
+{
+ "eski": "m7-kanis-dans",
+ "yeni": "m9-kanis-poz-melo2",
+ "cumleler": [
+  "Bu evde fotoğraf çekmek hiç kolay değil.",
+  "Kaniş kıpırdamadan poz verdi, fotoğraf harika çıkacak sandık ama tam tersi oldu.",
+  "Küçük bir kaniş koşarak gelip bütün pozu bozdu.",
+  "Hey, bu benim fotoğrafım!",
+  "Bir başkası da iki ayağının üstünde yürümeyi o kadar seviyor ki yere hiç inmiyor.",
+  "Kırmızı kazaklı olan da kocaman beyaz arkadaşını yanına alıp kameraya koştu.",
+  "En küçükleri daha ayakta durmayı bile bilmiyor.",
+  "Ama hâlâ biraz üzgünler, çünkü sen hâlâ videoyu beğenmedin."
+ ],
+ "senaryo": {
+  "baslik": "Kaniş Poz Verirken Bakın Kim Geldi 😂🐩 #shorts",
+  "sabit_yorum": "Senin köpeğin de böyle poz verir mi? 😂🐩",
+  "aciklama": "Bu kaniş poz verirken kim geldi?\nGörüntüler gerçektir; yapay zekâ görüntüsü yoktur. Klipler aynı kişinin Pexels'e yüklediği farklı kaniş videolarıdır; anlatım görüntüdeki anları yorumlar.\n\nGörüntüler (Pexels lisansı): Anna Bondarenko\nMüzik: \"Ukulele Fun\" – draganov89 (Freesound), CC BY 4.0\n\n#shorts #köpek #kaniş #komikhayvanlar #komikvideolar #hayvanlar #avludakikomşular",
+  "etiketler": [
+   "köpek",
+   "kaniş",
+   "poz veren köpek",
+   "komik köpek",
+   "komik hayvanlar",
+   "yavru köpek",
+   "shorts"
+  ],
+  "beyan": "Görüntüler gerçek (Pexels; Anna Bondarenko); yapay zekâ görüntüsü yok; seslendirme yapay zekâ ile yapılmıştır."
+ },
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   255,
+   200,
+   40
+  ],
+  "ok": {
+   "uc": [
+    0.58,
+    0.36
+   ],
+   "kuyruk": [
+    0.9,
+    0.15
+   ],
+   "sure": 2.2
+  },
+  "ikonlar": [
+   {
+    "cumle": 0,
+    "tur": "yukleniyor",
+    "xy": [
+     0.74,
+     0.2
+    ],
+    "ofs": 0.8,
+    "sure": 2.0,
+    "boy": 170
+   },
+   {
+    "cumle": 2,
+    "tur": "emoji",
+    "xy": [
+     0.76,
+     0.24
+    ],
+    "ofs": 0.6,
+    "sure": 2.2,
+    "boy": 200,
+    "e": "😂"
+   },
+   {
+    "cumle": 6,
+    "tur": "emoji",
+    "xy": [
+     0.78,
+     0.22
+    ],
+    "ofs": 0.6,
+    "sure": 2.2,
+    "boy": 200,
+    "e": "🥺"
+   },
+   {
+    "cumle": 7,
+    "tur": "emoji",
+    "xy": [
+     0.76,
+     0.22
+    ],
+    "ofs": 0.2,
+    "sure": 2.6,
+    "boy": 260,
+    "e": "👍"
+   },
+   {
+    "cumle": 7,
+    "tur": "emoji",
+    "xy": [
+     0.9,
+     0.14
+    ],
+    "ofs": 1.4,
+    "sure": 1.8,
+    "boy": 150,
+    "e": "💔"
+   }
+  ]
+ },
+ "cekimler": [
+  [
+   [
+    "../m9-kanis-poz-melo2/footage/px_poz.mp4",
+    0.0,
+    2.3
+   ]
+  ],
+  [
+   [
+    "../m9-kanis-poz-melo2/footage/px_poz.mp4",
+    2.0,
+    4.35,
+    {
+     "kz": 1.35,
+     "ky": 0.4
+    }
+   ]
+  ],
+  [
+   [
+    "../m9-kanis-poz-melo2/footage/px_poz.mp4",
+    4.3,
+    5.9,
+    {
+     "zoom": [
+      1.0,
+      1.05
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "../m9-kanis-poz-melo2/footage/px_poz.mp4",
+    5.9,
+    7.6,
+    {
+     "kz": 1.3,
+     "ky": 0.45
+    }
+   ]
+  ],
+  [
+   [
+    "../m9-kanis-poz-melo2/footage/px_dans.mp4",
+    3.0,
+    5.6
+   ],
+   [
+    "../m9-kanis-poz-melo2/footage/px_dans.mp4",
+    8.0,
+    10.6
+   ]
+  ],
+  [
+   [
+    "../m9-kanis-poz-melo2/footage/px_kazak.mp4",
+    0.0,
+    3.0
+   ],
+   [
+    "../m9-kanis-poz-melo2/footage/px_kazak.mp4",
+    3.0,
+    5.9
+   ]
+  ],
+  [
+   [
+    "../m9-kanis-poz-melo2/footage/px_yavru.mp4",
+    0.5,
+    3.0
+   ],
+   [
+    "../m9-kanis-poz-melo2/footage/px_yavru.mp4",
+    4.5,
+    7.2
+   ]
+  ],
+  [
+   [
+    "../m9-kanis-poz-melo2/footage/px_yatan.mp4",
+    9.5,
+    15.6
+   ]
+  ]
+ ]
+}

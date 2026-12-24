@@ -1,0 +1,66 @@
+{
+ "000": {
+  "yazi": "Bu bakışı gördüysen, evden bir şey kaybolacak.",
+  "duyulan": "Bu bakışı gördüysen evden bir şey kaybolacak.",
+  "hata": 0,
+  "sure": 3.06,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "001": {
+  "yazi": "Kulaklarını dikti ve hiç kıpırdamadan bekledi.",
+  "duyulan": "kulaklarını dikti ve hiç kıpırdamadan bekledi.",
+  "hata": 0,
+  "sure": 2.98,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Sonra bir anda arkasını dönüp koridora fırladı.",
+  "duyulan": "Sonra bir anda arkasını dönüp koridora fırladı.",
+  "hata": 0,
+  "sure": 2.72,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Doğruca en uçtaki odaya daldı.",
+  "duyulan": "Doğruca en uçtaki odaya daldı.",
+  "hata": 0,
+  "sure": 2.7,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Ve oradan ağzında kocaman bir terlikle çıktı.",
+  "duyulan": "ve oradan ağzında kocaman bir terlikle çıktı.",
+  "hata": 0,
+  "sure": 3.76,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Terlik neredeyse kendi boyundaydı ama bırakmaya hiç niyeti yoktu.",
+  "duyulan": "Terlik neredeyse kendi boyundaydı ama bırakmaya hiç niyeti yoktu.",
+  "hata": 0,
+  "sure": 3.84,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Gururla tam kameranın önüne kadar getirdi.",
+  "duyulan": "gururla tam kameranın önüne kadar getirdi.",
+  "hata": 0,
+  "sure": 2.94,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Sanki bugünün ganimeti buymuş gibi.",
+  "duyulan": "Sanki bugünün ganimeti buymuş gibi.",
+  "hata": 0,
+  "sure": 2.06,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar.",
+  "duyulan": "Ekrana çift tıkladığınızdaysa bir pati çıkar.",
+  "hata": 0,
+  "sure": 2.38,
+  "uygun": true
+ }
+}

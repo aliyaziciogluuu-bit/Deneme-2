@@ -1,0 +1,187 @@
+{
+ "eski": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m17-yasli-kopek-melo2",
+ "yeni": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m18-anne-ordek-melo2",
+ "cumleler": [
+  "Bu anne ördek, yavrularıyla birlikte kaldırımın kenarında mahsur kaldı.",
+  "Göle gitmek için caddeyi geçmeleri gerekiyordu, ama arabalar hiç durmuyordu.",
+  "Anne ördek sağına soluna bakıp yardım ister gibi bekledi.",
+  "Sonra bir araba tam önlerinde yavaşça durdu.",
+  "Anne ördek hiç acele etmeden yavrularını karşıya geçirdi.",
+  "Geride kalan yavrular da koşa koşa annelerine yetişti.",
+  "Az sonra hep birlikte serin suya kavuştular.",
+  "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+ ],
+ "senaryo": {
+  "baslik": "Anne Ördek Yavrularıyla Yolda Mahsur Kaldı 🥺🦆 #shorts",
+  "sabit_yorum": "Sen olsan arabanı durdurur muydun? 🦆❤️ Bunu iyiliği seven bir arkadaşınla paylaş",
+  "aciklama": "Göle gitmek için caddeyi geçmesi gereken anne ördeğin önünde bir araba durdu.\nBu video temsilî bir hikâyedir; cadde sahneleri yapay zekâ ile canlandırılmıştır, diğer görüntüler gerçek ördeklere aittir.\n\nGörüntüler (Pexels lisansı): Taiz Vyas, Physical Pixel\nMüzik: \"Cottagecore\" – lindseysewell (Freesound), CC0\n\n#shorts #ördek #anneördek #yavruördek #iyilik #hayvanlar #avludakikomşular",
+  "etiketler": [
+   "anne ördek",
+   "yavru ördek",
+   "ördek ailesi",
+   "hayvan hikayesi",
+   "iyilik",
+   "duygusal hayvan",
+   "shorts"
+  ],
+  "beyan": "Kaldırım ve cadde sahneleri (2 klip) yapay zekâ ile üretilmiştir; diğer görüntüler gerçek ördeklerin Pexels videolarıdır; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "muzik": "neseli_kir"
+ },
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ok": {
+   "uc": [
+    0.5,
+    0.42
+   ],
+   "kuyruk": [
+    0.82,
+    0.22
+   ],
+   "sure": 2.2
+  },
+  "ikonlar": [
+   {
+    "cumle": 2,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 3,
+    "tur": "emoji",
+    "e": "❤️",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 5,
+    "tur": "emoji",
+    "e": "😍",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 6,
+    "tur": "emoji",
+    "e": "❤️",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 200
+   }
+  ],
+  "son": {
+   "cumle": 7,
+   "tur": "pati"
+  }
+ },
+ "cekimler": [
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m18-anne-ordek-melo2/ai/k5_kaldirim.mp4",
+    0.0,
+    2.7
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m18-anne-ordek-melo2/ai/k5_kaldirim.mp4",
+    2.3,
+    5.0
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m18-anne-ordek-melo2/ai/k5_kaldirim.mp4",
+    0.0,
+    5.0,
+    {
+     "kz": 1.5,
+     "ky": 0.15,
+     "kx": 0.45
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m18-anne-ordek-melo2/ai/k5_durdu.mp4",
+    0.0,
+    2.6,
+    {
+     "kz": 1.3,
+     "ky": 0.95
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m18-anne-ordek-melo2/ai/k5_durdu.mp4",
+    2.4,
+    5.0,
+    {
+     "kz": 1.3,
+     "ky": 0.95
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m18-anne-ordek-melo2/footage/p14344249.mp4",
+    0.0,
+    6.3,
+    {
+     "kz": 1.3,
+     "ky": 0.5
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m18-anne-ordek-melo2/footage/p37511772.mp4",
+    0.0,
+    5.0,
+    {
+     "kz": 1.3
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m18-anne-ordek-melo2/footage/p37511772.mp4",
+    8.0,
+    14.0,
+    {
+     "kz": 1.3
+    }
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "eski": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m2b-anne-kedi-melo2",
+ "yeni": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m16-yagmur-kopek-melo2",
+ "cumleler": [
+  "Bu minik köpek yağmurlu bir gecede bir evin kapısında yapayalnız kalmıştı.",
+  "Kapıya bakıyordu, sanki lütfen beni içeri alın der gibi.",
+  "Ve kapı açıldı, onu hemen kocaman bir havluya sardılar.",
+  "Hâlâ titriyordu ama gözleri artık umutla bakıyordu.",
+  "Sonra onu güzelce yıkayıp kuruladılar.",
+  "Ve ortaya pamuk gibi, bambaşka bir köpek çıktı!",
+  "Ertesi gün ilk kez çimenlerde doya doya oyun oynadı.",
+  "Şimdi her gece sıcak battaniyesinde deliksiz uyuyor.",
+  "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+ ],
+ "senaryo": {
+  "baslik": "Yağmurda Kalan Minik Köpek Kapıda Bekledi 🥺🐶 #shorts",
+  "sabit_yorum": "Kuruyunca bu kadar değişeceğini tahmin etmiş miydin? 😂🐶",
+  "aciklama": "Yağmurda sırılsıklam kalan minik köpek kapı açılınca ne oldu?\nBu video temsilî bir hikâyedir; görüntülerin çoğu gerçek köpeklere aittir, yağmurlu kapı ve uyku sahneleri yapay zekâ ile canlandırılmıştır.\n\nGörüntüler (Pexels lisansı): Anna Bondarenko\nMüzik: \"Emotional Piano and Violin\" – ViraMiller (Freesound), CC BY 4.0\n\n#shorts #köpek #yavruköpek #pudl #hayvanlar #avludakikomşular\n\n🌿 AVLUDAKİ KOMŞULAR\nBu kanalda evinin, bahçenin ve köyünün çevresinde yaşayan hayvanları anlatıyoruz.\nYeni bölümleri kaçırmamak için abone ol, bildirimleri aç.",
+  "etiketler": [
+   "yavru köpek",
+   "minik köpek",
+   "yağmurda köpek",
+   "pudl",
+   "hayvan hikayesi",
+   "duygusal hayvan",
+   "shorts"
+  ],
+  "beyan": "Görüntülerin çoğu gerçek köpeklerin Pexels videolarıdır; yağmurlu kapı ve uyku sahneleri yapay zekâ ile üretilmiştir; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır."
+ },
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ok": {
+   "uc": [
+    0.5,
+    0.55
+   ],
+   "kuyruk": [
+    0.82,
+    0.3
+   ],
+   "sure": 2.2
+  },
+  "ikonlar": [
+   {
+    "cumle": 1,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.78,
+     0.27
+    ],
+    "ofs": 1.0,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 5,
+    "tur": "emoji",
+    "e": "😂",
+    "xy": [
+     0.76,
+     0.26
+    ],
+    "ofs": 0.6,
+    "sure": 2.6,
+    "boy": 210
+   },
+   {
+    "cumle": 7,
+    "tur": "zzz",
+    "xy": [
+     0.28,
+     0.34
+    ],
+    "ofs": 0.6,
+    "sure": 3.5,
+    "boy": 270
+   }
+  ],
+  "son": {
+   "cumle": 8,
+   "tur": "pati"
+  }
+ },
+ "cekimler": [
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m16-yagmur-kopek-melo2/ai/k3_yagmur.mp4",
+    0.0,
+    2.8
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m16-yagmur-kopek-melo2/ai/k3_yagmur.mp4",
+    2.4,
+    5.0
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m16-yagmur-kopek-melo2/footage/battaniye_anna.mp4",
+    0.0,
+    4.5
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m16-yagmur-kopek-melo2/footage/battaniye_anna.mp4",
+    4.5,
+    9.2
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m16-yagmur-kopek-melo2/footage/dus_anna.mp4",
+    3.6,
+    8.6
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m16-yagmur-kopek-melo2/footage/dus_anna.mp4",
+    10.4,
+    14.5
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m16-yagmur-kopek-melo2/footage/yavru_oyun.mp4",
+    0.5,
+    5.5
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m16-yagmur-kopek-melo2/ai/k3_uyku.mp4",
+    0.0,
+    3.6
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m16-yagmur-kopek-melo2/ai/k3_uyku.mp4",
+    2.0,
+    5.0
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "dikey": true,
+ "baslik": "Annesi Yalarken Bu Yavrunun Gözlerine Bakın 🥺🐱 #shorts",
+ "aciklama": "Annesi onu yalarken bu minik yavru kocaman gözlerle yukarı baktı.\nBu video temsilî bir hikâyedir; görüntüler gerçek bir anne kediye ve yavrusuna aittir.\n\nGörüntüler (Pexels lisansı): Alperen Bozkurt\nMüzik: \"Awesome Emotional Piano\" – Endersniper123 (Freesound), CC0\n\n#shorts #kedi #annekedi #yavrukedi #annesevgisi #hayvanlar #avludakikomşular",
+ "etiketler": [
+  "anne kedi",
+  "yavru kedi",
+  "anne sevgisi",
+  "sarman kedi",
+  "duygusal hayvan",
+  "hayvan hikayesi",
+  "shorts"
+ ],
+ "beyan": "Görüntülerin tamamı gerçek bir anne kedi ve yavrusunun Pexels videosudur (hafif ağır çekim); yapay zekâ görüntüsü yoktur; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "duygu_piyano_ender",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Annenin sana en sıkı sarıldığı anı hatırlıyor musun? 🥺❤️ Bu videoyu annene gönder",
+ "sahneler": [
+  {
+   "ad": "Anne Kedi Yavrularını Kapıya Bıraktı… Sonra Bakın Ne Oldu 🥺🐱 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Bu minik yavru, annesinin çenesinin altına sığınmıştı."
+    },
+    {
+     "yazi": "Annesi gözlerini yumdu ve onun minik başını yalamaya başladı."
+    },
+    {
+     "yazi": "Yavru kıpırdamadı, kocaman gözlerle yukarıya baktı."
+    },
+    {
+     "yazi": "Sonra annesi bir an durup bize baktı."
+    },
+    {
+     "yazi": "Ve yüzünü yavrusunun tüylerine gömdü."
+    },
+    {
+     "yazi": "Kalktığında bile onu bırakmadı, tam üstünde nöbet tuttu."
+    },
+    {
+     "yazi": "Çünkü annenin yanı, bir yavrunun tek gerçek yuvasıdır."
+    },
+    {
+     "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ok": {
+   "uc": [
+    0.4,
+    0.68
+   ],
+   "kuyruk": [
+    0.8,
+    0.4
+   ],
+   "sure": 2.0,
+   "renk": "kirmizi"
+  },
+  "ikonlar": [
+   {
+    "cumle": 1,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.6,
+    "sure": 2.2,
+    "boy": 190
+   },
+   {
+    "cumle": 4,
+    "tur": "emoji",
+    "e": "❤️",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.5,
+    "sure": 2.2,
+    "boy": 190
+   },
+   {
+    "cumle": 6,
+    "tur": "emoji",
+    "e": "🥹",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.4,
+    "sure": 2.4,
+    "boy": 190
+   }
+  ],
+  "son": {
+   "cumle": 7,
+   "tur": "pati"
+  }
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.1,
+ "bitis_sn": 1.4,
+ "muzik_db": -6,
+ "muzik_oran": 2,
+ "altyazi_y": 0.14
+}

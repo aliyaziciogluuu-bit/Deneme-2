@@ -1,0 +1,58 @@
+{
+ "000": {
+  "yazi": "Bu anne ördek, yavrularıyla birlikte kaldırımın kenarında mahsur kaldı.",
+  "duyulan": "Bu anne ördek yavrularıyla birlikte kaldırımın kenarında mahsur kaldı.",
+  "hata": 0,
+  "sure": 4.96,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Göle gitmek için caddeyi geçmeleri gerekiyordu, ama arabalar hiç durmuyordu.",
+  "duyulan": "Göle gitmek için caddeyi geçmeleri gerekiyordu ama arabalar hiç durmuyordu.",
+  "hata": 0,
+  "sure": 5.24,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Anne ördek sağına soluna bakıp yardım ister gibi bekledi.",
+  "duyulan": "Anne ördek sağına soluna bakıp yardım ister gibi bekledi.",
+  "hata": 0,
+  "sure": 4.28,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Sonra bir araba tam önlerinde yavaşça durdu.",
+  "duyulan": "Sonra bir araba tam önlerinde yavaşça durdu.",
+  "hata": 0,
+  "sure": 2.76,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Anne ördek hiç acele etmeden yavrularını karşıya geçirdi.",
+  "duyulan": "Anne ördek hiç acele etmeden yavrularını karşıya geçirdi.",
+  "hata": 0,
+  "sure": 3.3,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Geride kalan yavrular da koşa koşa annelerine yetişti.",
+  "duyulan": "Geride kalan yavrular da koşa koşa annelerine yetişti.",
+  "hata": 0,
+  "sure": 3.44,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Az sonra hep birlikte serin suya kavuştular.",
+  "duyulan": "Az sonra hep birlikte serin suya kavuştular.",
+  "hata": 0,
+  "sure": 3.02,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar.",
+  "duyulan": "Ekrana çift tıkladığınızda ise bir pati çıkar.",
+  "hata": 0,
+  "sure": 2.48,
+  "uygun": true
+ }
+}

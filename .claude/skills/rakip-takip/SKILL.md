@@ -37,3 +37,6 @@ Araç: `rakip-takip/` klasörü (depo kökünden).
 - Sayılar YouTube'un yuvarladığı değerlerdir; reklamla şişmiş izlenmeleri "konu tuttu" diye yorumlama.
 - Video içini izlemek (vidIQ, 10–25 kredi) harcama sayılır: kullanıcıya sormadan yapma.
 - Hiçbir kişisel veri dış servise gönderilmez.
+
+## Ek kurallar (22.12.2026 23:06)
+Avlu için ayrıca oku: `.claude/skills/avludaki-komsular-yeni-video/references/dis_rehberler.md` (kanca B, tempo C, başlık D, Instagram açıklaması E, yorum F, outlier G bölümleri). Kanal kararlarıyla çelişen öneriler orada ayrıca listeli; onları uygulama.

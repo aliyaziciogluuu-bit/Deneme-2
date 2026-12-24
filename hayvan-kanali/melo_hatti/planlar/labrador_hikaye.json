@@ -1,0 +1,231 @@
+{
+ "eski": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m20-serce-melo2",
+ "yeni": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m22-anne-labrador-melo2",
+ "cumleler": [
+  "Bu anne köpeğin gözlerine bakın, çok yorgun görünüyor.",
+  "Yanında minik yavruları karınlarını doyuruyordu.",
+  "Biri doyunca annesi yavaşça başını ona çevirdi.",
+  "Gözlerini kapatıp onu tepeden tırnağa yaladı.",
+  "Minik yavru keyiften ayaklarını havaya dikti.",
+  "Patilerini, minik karnını tek tek temizledi.",
+  "Sonunda yavru, annesinin patilerinin dibine kıvrıldı.",
+  "Dünyada anne sevgisinden daha sıcak bir yer yok.",
+  "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+ ],
+ "senaryo": {
+  "baslik": "Yorgun Anne Köpeğin Gözlerine Bakın 🥺🐶 #shorts",
+  "sabit_yorum": "Annenle en sevdiğin anın ne? 🥺❤️ Bu videoyu annene gönder",
+  "aciklama": "Yorgun bir anne köpek, yavrusunu gözleri kapalı bile olsa tek tek temizledi.\nBu video temsilî bir hikâyedir; görüntüler gerçek bir anne köpeğe ve yavrularına aittir.\n\nGörüntüler (Pexels lisansı): Magda Ehlers\nMüzik: \"Forgiveness\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #köpek #annesevgisi #yavruköpek #labrador #hayvanlar #avludakikomşular",
+  "etiketler": [
+   "anne köpek",
+   "yavru köpek",
+   "labrador",
+   "anne sevgisi",
+   "duygusal hayvan",
+   "hayvan hikayesi",
+   "shorts"
+  ],
+  "beyan": "Görüntülerin tamamı gerçek anne köpek ve yavrularının Pexels videosudur; yapay zekâ görüntüsü yoktur; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "muzik": "duygu_affetmek_magmi",
+  "altyazi_y": 0.71,
+  "muzik_db": -8,
+  "muzik_oran": 2
+ },
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ok": {
+   "uc": [
+    0.45,
+    0.42
+   ],
+   "kuyruk": [
+    0.82,
+    0.2
+   ],
+   "sure": 2.2,
+   "renk": "kirmizi"
+  },
+  "ikonlar": [
+   {
+    "cumle": 0,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 1.2,
+    "sure": 2.2,
+    "boy": 200
+   },
+   {
+    "cumle": 3,
+    "tur": "emoji",
+    "e": "❤️",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.6,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 4,
+    "tur": "daire",
+    "xy": [
+     0.55,
+     0.55
+    ],
+    "ofs": 0.3,
+    "sure": 2.2,
+    "boy": 360
+   },
+   {
+    "cumle": 6,
+    "tur": "zzz",
+    "xy": [
+     0.55,
+     0.5
+    ],
+    "ofs": 0.4,
+    "sure": 2.6,
+    "boy": 140
+   },
+   {
+    "cumle": 7,
+    "tur": "emoji",
+    "e": "🥹",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.4,
+    "sure": 2.4,
+    "boy": 200
+   }
+  ],
+  "son": {
+   "cumle": 8,
+   "tur": "pati"
+  }
+ },
+ "cekimler": [
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p33131112.mp4",
+    0.0,
+    4.0,
+    {
+     "kx": 0.18,
+     "kz": 1.1,
+     "ky": 0.5
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p33131112.mp4",
+    5.0,
+    8.5,
+    {
+     "kx": 0.68,
+     "kz": 1.1,
+     "ky": 0.5
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p33131112.mp4",
+    11.0,
+    14.5,
+    {
+     "kx": 0.42,
+     "kz": 1.1,
+     "ky": 0.5
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p33131112.mp4",
+    14.5,
+    18.5,
+    {
+     "kx": 0.42,
+     "kz": 1.1,
+     "ky": 0.5
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p33131112.mp4",
+    27.0,
+    31.0,
+    {
+     "kx": 0.5,
+     "kz": 1.1,
+     "ky": 0.55
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p33131112.mp4",
+    36.0,
+    41.0,
+    {
+     "kx": 0.45,
+     "kz": 1.1,
+     "ky": 0.55
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p33131112.mp4",
+    45.0,
+    48.2,
+    {
+     "kx": 0.5,
+     "kz": 1.1,
+     "ky": 0.55
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p33131112.mp4",
+    41.0,
+    45.0,
+    {
+     "kx": 0.55,
+     "kz": 1.1,
+     "ky": 0.5
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p33131112.mp4",
+    19.0,
+    23.0,
+    {
+     "kx": 0.45,
+     "kz": 1.1,
+     "ky": 0.5
+    }
+   ]
+  ]
+ ]
+}

@@ -49,3 +49,6 @@ Kanal sahibi Türkçe, teknik değil, sonuçları merak ediyor ve emek/bütçe k
 | TikTok | Çikolata (Zack, kanca) | ~1 gün | 397 |
 
 Ayrıntılı geçmiş: `hayvan-kanali/kanal/veri/`, `kanal/sosyal_plan.md`, `kanal/ilerleme.md`.
+
+## Ek kurallar (22.12.2026 23:06)
+Avlu için ayrıca oku: `.claude/skills/avludaki-komsular-yeni-video/references/dis_rehberler.md` (kanca B, tempo C, başlık D, Instagram açıklaması E, yorum F, outlier G bölümleri). Kanal kararlarıyla çelişen öneriler orada ayrıca listeli; onları uygulama.

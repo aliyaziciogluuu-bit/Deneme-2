@@ -1,0 +1,238 @@
+{
+ "eski": "m7-kanis-dans",
+ "yeni": "m11-horoz-yavru-melo2",
+ "cumleler": [
+  "Bu yavru köpek kendine bir horozu arkadaş seçti.",
+  "Horozun onu kovalayacağını sanırsın ama tam tersi oldu.",
+  "Horoz onu sırtına alıp yürüyüşe çıkardı.",
+  "Daha hızlı, daha hızlı!",
+  "Ama yol uzayınca horoz pes edip yere çöktü.",
+  "Tamam, ben bittim!",
+  "Yavru da inip hemen horozun ayaklarının dibine kıvrıldı.",
+  "Sanki sen dinlen, ben buradayım der gibi.",
+  "Akşam olunca ikisi yan yana oturup gün batımını izlediler.",
+  "Ama hâlâ biraz üzgünler, çünkü sen hâlâ videoyu beğenmedin."
+ ],
+ "senaryo": {
+  "baslik": "Yavru Köpek Horozu At Yaptı 😂🐶🐓 #shorts",
+  "sabit_yorum": "Sence horoz bu işten memnun mu? 😂🐓",
+  "aciklama": "Yavru köpek horozun sırtına binince ne oldu?\nGörüntüler gerçektir; yapay zekâ görüntüsü yoktur. Anlatım görüntüdeki anları yorumlar.\n\nGörüntüler (Pexels lisansı): maybe A\nMüzik: \"Ukulele Fun\" – draganov89 (Freesound), CC BY 4.0\n\n#shorts #köpek #horoz #komikhayvanlar #komikvideolar #hayvanlar #avludakikomşular",
+  "etiketler": [
+   "yavru köpek",
+   "horoz",
+   "komik köpek",
+   "komik hayvanlar",
+   "hayvan dostluğu",
+   "shorts"
+  ],
+  "beyan": "Görüntüler gerçek (Pexels; maybe A); yapay zekâ görüntüsü yok; seslendirme yapay zekâ ile yapılmıştır."
+ },
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   255,
+   150,
+   40
+  ],
+  "ok": {
+   "uc": [
+    0.4,
+    0.36
+   ],
+   "kuyruk": [
+    0.85,
+    0.14
+   ],
+   "sure": 2.2
+  },
+  "ikonlar": [
+   {
+    "cumle": 1,
+    "tur": "emoji",
+    "xy": [
+     0.78,
+     0.2
+    ],
+    "ofs": 0.8,
+    "sure": 2.2,
+    "boy": 200,
+    "e": "😂"
+   },
+   {
+    "cumle": 4,
+    "tur": "yukleniyor",
+    "xy": [
+     0.75,
+     0.2
+    ],
+    "ofs": 0.5,
+    "sure": 1.8,
+    "boy": 170
+   },
+   {
+    "cumle": 7,
+    "tur": "emoji",
+    "xy": [
+     0.22,
+     0.2
+    ],
+    "ofs": 0.3,
+    "sure": 2.2,
+    "boy": 200,
+    "e": "🥺"
+   },
+   {
+    "cumle": 9,
+    "tur": "emoji",
+    "xy": [
+     0.78,
+     0.2
+    ],
+    "ofs": 0.2,
+    "sure": 2.6,
+    "boy": 260,
+    "e": "👍"
+   },
+   {
+    "cumle": 9,
+    "tur": "emoji",
+    "xy": [
+     0.9,
+     0.13
+    ],
+    "ofs": 1.4,
+    "sure": 1.8,
+    "boy": 150,
+    "e": "💔"
+   }
+  ]
+ },
+ "cekimler": [
+  [
+   [
+    "../m11-horoz-yavru-melo2/footage/px_horoz.mp4",
+    1.0,
+    2.7
+   ],
+   [
+    "../m11-horoz-yavru-melo2/footage/px_horoz.mp4",
+    2.7,
+    4.3,
+    {
+     "kz": 1.35,
+     "ky": 0.35
+    }
+   ]
+  ],
+  [
+   [
+    "../m11-horoz-yavru-melo2/footage/px_horoz.mp4",
+    4.3,
+    6.0
+   ]
+  ],
+  [
+   [
+    "../m11-horoz-yavru-melo2/footage/px_horoz.mp4",
+    6.0,
+    7.6,
+    {
+     "kz": 1.3,
+     "ky": 0.4
+    }
+   ]
+  ],
+  [
+   [
+    "../m11-horoz-yavru-melo2/footage/px_horoz.mp4",
+    7.6,
+    8.6,
+    {
+     "kz": 1.5,
+     "ky": 0.35
+    }
+   ]
+  ],
+  [
+   [
+    "../m11-horoz-yavru-melo2/footage/px_horoz.mp4",
+    8.6,
+    9.8,
+    {
+     "kz": 1.25,
+     "ky": 0.55
+    }
+   ]
+  ],
+  [
+   [
+    "../m11-horoz-yavru-melo2/footage/px_horoz.mp4",
+    9.8,
+    10.8,
+    {
+     "kz": 1.45,
+     "ky": 0.55
+    }
+   ]
+  ],
+  [
+   [
+    "../m11-horoz-yavru-melo2/footage/px_horoz.mp4",
+    10.8,
+    12.0,
+    {
+     "kz": 1.3,
+     "ky": 0.6
+    }
+   ]
+  ],
+  [
+   [
+    "../m11-horoz-yavru-melo2/footage/px_horoz.mp4",
+    12.0,
+    12.95,
+    {
+     "kz": 1.6,
+     "ky": 0.65
+    }
+   ]
+  ],
+  [
+   [
+    "../m11-horoz-yavru-melo2/footage/px_horoz.mp4",
+    13.1,
+    16.9,
+    {
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "../m11-horoz-yavru-melo2/footage/px_horoz.mp4",
+    13.4,
+    15.4,
+    {
+     "kz": 1.45,
+     "ky": 0.62,
+     "kx": 0.4
+    }
+   ],
+   [
+    "../m11-horoz-yavru-melo2/footage/px_horoz.mp4",
+    0.0,
+    2.2,
+    {
+     "kz": 1.3,
+     "ky": 0.35
+    }
+   ]
+  ]
+ ]
+}

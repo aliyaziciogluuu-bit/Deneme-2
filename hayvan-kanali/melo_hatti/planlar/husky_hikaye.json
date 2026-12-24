@@ -1,0 +1,245 @@
+{
+ "eski": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m20-serce-melo2",
+ "yeni": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m21-husky-pizza-melo2",
+ "cumleler": [
+  "Bu husky, sahibinin pizzasından gözünü bir saniye bile ayırmadı.",
+  "Sahibi dilimleri tek tek koparırken o kıpırdamadan bekledi.",
+  "Sonra burnunu yavaş yavaş masaya doğru uzattı.",
+  "Sahibi bir dilimi havaya kaldırınca husky'nin gözleri de onunla birlikte yukarı çıktı.",
+  "Ama dilim yukarıda kaldı, sahibi de kahkahalarla güldü.",
+  "Husky'nin yüzüne bakılırsa bu şakayı hiç komik bulmadı.",
+  "Sonra öyle bir şey yaptı ki herkesin kalbi eridi.",
+  "Pizzayı bırakıp sahibine kocaman sarıldı.",
+  "Başını onun omzuna yasladı ve bir süre hiç kıpırdamadı.",
+  "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+ ],
+ "senaryo": {
+  "baslik": "Pizzayı Alamayan Husky Sonunda Ne Yaptı? 😂🐶 #shorts",
+  "sabit_yorum": "Sen olsan bu bakışa dayanıp pizzayı verir miydin? 😂🍕 Bu videoyu pizzasını paylaşmayan arkadaşına gönder 🐶",
+  "aciklama": "Husky pizzadan gözünü ayıramadı ama sonunda pizzadan daha güzel bir şey buldu.\nBu videoyu pizzasını paylaşmayan arkadaşına gönder 🍕\nBu video temsilî bir hikâyedir; görüntüler gerçek bir husky ve sahibine aittir.\n\nGörüntüler (Pexels lisansı): Yaroslav Shuraev\nMüzik: \"Ukulele\" – Astounded (Freesound), CC0\n\n#shorts #husky #köpek #komikköpek #pizza #hayvanlar #avludakikomşular",
+  "etiketler": [
+   "husky",
+   "komik köpek",
+   "pizza",
+   "köpek sevgisi",
+   "komik hayvanlar",
+   "sevimli köpek",
+   "shorts"
+  ],
+  "beyan": "Görüntülerin tamamı gerçek husky ve sahibinin Pexels videolarıdır; yapay zekâ görüntüsü yoktur; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "muzik": "komik_ukulele_astounded",
+  "altyazi_y": 0.71,
+  "muzik_db": -5,
+  "muzik_oran": 2
+ },
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ok": {
+   "uc": [
+    0.42,
+    0.62
+   ],
+   "kuyruk": [
+    0.8,
+    0.38
+   ],
+   "sure": 2.2,
+   "renk": "sari"
+  },
+  "ikonlar": [
+   {
+    "cumle": 0,
+    "tur": "emoji",
+    "e": "👀",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 1.0,
+    "sure": 2.2,
+    "boy": 200
+   },
+   {
+    "cumle": 4,
+    "tur": "yukleniyor",
+    "xy": [
+     0.4,
+     0.42
+    ],
+    "ofs": 0.3,
+    "sure": 2.6,
+    "boy": 170
+   },
+   {
+    "cumle": 5,
+    "tur": "emoji",
+    "e": "😑",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.3,
+    "sure": 2.2,
+    "boy": 200
+   },
+   {
+    "cumle": 7,
+    "tur": "emoji",
+    "e": "❤️",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.5,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 8,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.78,
+     0.24
+    ],
+    "ofs": 0.5,
+    "sure": 2.2,
+    "boy": 200
+   }
+  ],
+  "son": {
+   "cumle": 9,
+   "tur": "pati"
+  }
+ },
+ "cekimler": [
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p9632187.mp4",
+    0.0,
+    3.2,
+    {
+     "kx": 0.25,
+     "kz": 1.15,
+     "ky": 0.6
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p9632187.mp4",
+    3.2,
+    6.4,
+    {
+     "kx": 0.25,
+     "kz": 1.15,
+     "ky": 0.6
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p9632187.mp4",
+    6.4,
+    9.4,
+    {
+     "kx": 0.27,
+     "kz": 1.15,
+     "ky": 0.6
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p9632187.mp4",
+    9.4,
+    13.0,
+    {
+     "kx": 0.28,
+     "kz": 1.1,
+     "ky": 0.5
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p9632187.mp4",
+    13.0,
+    16.0,
+    {
+     "kx": 0.3,
+     "kz": 1.0,
+     "ky": 0.5
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p9632187.mp4",
+    11.4,
+    13.4,
+    {
+     "kx": 0.2,
+     "kz": 1.6,
+     "ky": 0.72
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p9631743.mp4",
+    0.0,
+    2.6,
+    {
+     "kx": 0.47,
+     "kz": 1.15,
+     "ky": 0.45
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p9631743.mp4",
+    2.6,
+    6.0,
+    {
+     "kx": 0.5,
+     "kz": 1.15,
+     "ky": 0.45
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p9631743.mp4",
+    7.0,
+    11.5,
+    {
+     "kx": 0.47,
+     "kz": 1.15,
+     "ky": 0.5
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p9631743.mp4",
+    11.5,
+    15.4,
+    {
+     "kx": 0.47,
+     "kz": 1.1,
+     "ky": 0.5
+    }
+   ]
+  ]
+ ]
+}

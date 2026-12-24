@@ -592,3 +592,68 @@ Kaynak: kanal/veri/melo_biso_15shorts_2026-12-18.md (15 video sahne sahne + 52 k
 - (21.12.2026 11:30) UNUTMA (kanal sahibi): Kazanan kedi Melo'ya benzeyen m14 anne köpek, m15 sarı kedi, m16 minik köpek Shorts akışından HİÇ izlenme almadı (0–1); hikâyesi farklı m13 aynı dönemde akıştan 48 aldı (%66,6). Benzer/kopya hikâye = akışa girmiyor. Yeni Melo'da hikâye, cümleler ve dönüm noktası öncekilerden tamamen farklı olmalı.
 - (21.12.2026 14:41) KESİN: cümleleri yeniden yazılıp müziği değiştirilen horoz Melo 41 dakikada 324 izlenme (2/10) aldı; kopya hikâyeli üç Melo 16–20 saatte 4–9. Tekrar eden hikâye/cümle/müzik = Shorts akışı kapanır. Her videoda özgün cümleler ve farklı müzik ZORUNLU.
 - (21.12.2026 19:29) Yeni müzik eklenirken seviye eşitlenir: parça ortalama -23 dB'ye getirilir (melo_piyano_keman ile aynı). "Sad Violin Piano" -9,7 dB'ydi, videoda müzik çok yüksek ve sert çıktı; kanal sahibi beğenmedi. m17'de sade piyano (Kleber_KGF, CC0) kullanıldı.
+- (21.12.2026 23:08) BÜYÜME PLANI ONAYLANDI: her gün 1 yeni Melo hikâyesi (20:00–21:00), konu önceliği anne+yavru / barınak / kurtarma, 25–30 sn, sabit yorumda paylaşım/etiket çağrısı, 24 sa'te tutmayanın başlığı değişir. Kanıt: yaşlı köpek (yeni hikâye + yeni müzik) 2 sa'te 1,3 B; başlığı değişen kopya m14 günde 5 → saatte 103.
+- (22.12.2026 01:07) YÜKLEME YOLU: vidIQ (video_upload localFile → social_post_draft_create YOUTUBE, categoryId 15, containsSyntheticMedia, privacyStatus public + publishAt +03:00 → kanal sahibi taslağı onaylayınca social_post_publish). Ücretsiz; ilk deneme (köpek–tavşan) Studio'da doğru planlı göründü. Açıklamaya beyan paragrafı konmaz (kanal sahibine verilen metinle aynı). Sabit yorum elle.
+
+## KOLAYLIĞI ÖNCEDEN SÖYLE (22.12.2026 01:28)
+- Kanal sahibi: "ben sormasam hiç söylemedin aslında video yüklemek cok kolaymis". vidIQ ile doğrudan yükleme haftalardır mümkündü, kanal sahibi elle yükledi.
+- Kural: kanal sahibinin elle yaptığı her iş için bağlı araçlarda (vidIQ, Windsor, Drive, zamanlanmış görev) bir kısayol varsa, sormasını beklemeden ilk fırsatta öner (ne, kaç dakika kazandırır, maliyeti). Yeni bir araç/yetenek görünce "kanal sahibinin hangi elle işini kaldırır?" diye bak.
+
+- 22.12.2026 16:51 — **ÖNERMEDEN ÖNCE VAR OLANA BAK:** Ayı videosu için "sabit yorum yaz" dedim, oysa 6 gün önce yazılmıştı. Bir öneri (sabit yorum, başlık, kapak) vermeden önce kayıtlara bak; kayıt yoksa "varsa" diye sor.
+
+- 22.12.2026 19:35 — **KAZANAN MELO DERSİ (m2b 16,9 B, m3b 15,0 B):** Kaybeden Melo'lar (m13–m16, 19 sa'te 3–43) kazananların hikâye iskeletini ve cümlelerini tekrar etti ("kapıya taşıdı → sanki lütfen içeri alın der gibi → ve kapı açıldı → mama → battaniye"); YouTube neredeyse hiç göstermedi. Yeni hikâye (m17) hemen 2,7 B. Kazananlar: gerçek görüntü ağırlıklı tek gerçek an, 26–33 sn, ilk cümlede acı durum, başlıkta duygu kelimesi önde + açık uç (vidIQ önerisi). Ayrıntı kanal/veri/kazanan_analiz_2026-12-22.md.
+
+- 22.12.2026 19:48 — **MELO EFEKT DİLİ (3 kazanan Melo izlemesi):** Her Melo'da 0. sn ok (melo.ok, "renk": "sari" ya da "kirmizi"); şaşkınlık/donup kalma anında "yukleniyor"; uyuyan hayvanda "zzz"; olay ya da yüz vurgusunda yeni "daire" (ikonlar → {"tur": "daire", "xy": [x,y], "boy": 300}); sonda el + pati ("son": {"tur": "pati"}). Komik tek-klip 18–25 sn, geri dönüş hikâyesi ≈27 sn. Görüntü yasal kaynaktan (Melo viral klipleri izinsiz/atıfsız kullanıyor; bizde yasak).
+- 22.12.2026 20:26 — VIDIQ OUTLIERS TÜRKÇE SHORTS DESTEKLEMİYOR: language=tr Shorts'ta dizinlenmemiş; tohum videoyla arama alakasız Türkçe edit'ler getiriyor (5 kredi boşa). Türkçe Shorts kanal araması ücretsiz YouTube araması + RSS ile; vidIQ ancak İngilizce (en) için.
+
+- 22.12.2026 21:17 — DUYGU NE ZAMAN GEÇİYOR (kanal sahibi: labrador "duygu geçiyor", karda kavuşma ve kapı köpeği "duygu geçmiyor"): İnsanla oynanmış (sahnelenmiş) Pexels sahneleri duygu taşımıyor. Geçen: hayvanın kendi doğal davranışı (anne yavrusunu yalıyor), yavaş tempo, yakın plan ayrıntı, herkesin yaşadığı bir tema (anne sevgisi) ve izleyiciye dokunan kapanış cümlesi. Görüntü ararken önce "hayvan tek başına, kendiliğinden yaptığı şefkatli an" seç.
+
+## DIŞ REHBERLERDEN KURALLAR (22.12.2026 23:06, kanal sahibi onayı)
+Ayrıntı: `references/dis_rehberler.md` (4 MIT lisanslı GitHub becerisinden Türkçe uyarlama; sayılar "rehbere göre", doğrulanmadı). Her Melo'da uygulanacak kısa liste:
+- Kanca = sesli cümle + 1. karede ayrı, daha kısa ekran yazısı (≤6 kelime); ikisi aynı olmaz. Sıfat değil somut ayrıntı (kar, 4 yıl, tek göz). 14 kalıp: dis_rehberler.md B tablosu.
+- Selam, kanal adı, "size bir hikâye anlatacağım" ile açılmaz; ortadan başla. Kancanın vaadi videonun yarısından önce görünür.
+- Hiçbir çekim 4 sn'yi aşmaz (yavaş kamera olabilir ama çerçevede bir şey değişir). Duygu doruğundan önce 0,5–0,8 sn duraklama.
+- Döngü: pati cümlesinden hemen önceki cümle kancadaki bir kelimeyi tekrar eder.
+- Başlık: duygu kelimesi + hayvan ilk ~40 karakterde; en az bir somut öğe; en fazla 2 TAMAMEN BÜYÜK kelime; başlık, ilk kare yazısı ve ilk cümle aynı kelimeleri tekrarlamaz. İnsanların arayacağı öbek ("anne kedi", "sokak köpeği") başlıkta ve anlatımda doğal geçer.
+- YouTube/Instagram açıklamasının ilk ~125 karakteri: tek cümlelik hikâye + arama öbeği + tek çağrı; ilk karakter emoji/etiket olmaz; Instagram'da en fazla 5 etiket (#viral/#keşfet yok), bağlantı yok.
+- Veri okuma: Shorts'ta "Görüntülenen / Kaydırılan" oranı ilk satır (%60 altı = açılışı değiştir). Ort. izlenme %100'ü geçen = döngü; kalıbı ondan çıkar. Karşılaştırma hep kanalın kendi medyanıyla.
+- Outlier: video izlenmesi ÷ kanalın Shorts medyanı (kanal başına ≥4 video); ≥2 kat aday, ≥3 kat patlama.
+- Yorumlar: Soru / Düzeltme / Övgü / Trol diye ayır; önce sorular; trole cevap yok; "bu gerçek mi" yorumuna açık ve teşekkürlü cevap; yayından sonraki 2 saatte bir kez bak.
+- 24 saatte en fazla 3 yükleme bildirimi gidiyor (rehbere göre): günde 3'ten fazla yayın yapma.
+- **KARAR (22.12.2026 23:10, kanal sahibi "Evet, sadece gönder kullanalım"):** Sabit yorum, YouTube açıklaması ve Instagram açıklaması TEK çağrı içerir: **gönder** ("Bu videoyu annene / ayrılmaz ikiline / kedi seven birine gönder"). "Etiketle", "beğen", "abone ol" çağrısı eklenmez. Kalıp: soru + tek "gönder" çağrısı.
+
+## KARAR 22.12.2026 23:13 (kanal sahibi "1.ciyi yapalim 6.ciyi yapalim") — ESKİ "ortada CTA yok" ve "Ama asıl kaldırıldı" kurallarının YERİNE geçer
+Yeni Melo'larda (m27'den itibaren; planlı/yüklenmiş videolar yeniden üretilmez, yeniden yüklenmez):
+1. **Ortada abone + beğeni çağrısı:** `melo.cta: [i]` ile ABONE OL düğmesi + 👍 + yükselen kalpler, duygu doruğundan HEMEN SONRAKİ cümlede (videonun ~%55–65'i). Yalnız görsel, sesli çağrı yok (anlatım akışı bozulmaz). Tek sefer. Kapanış pati cümlesi aynen kalır.
+2. **Merak köprüsü:** videonun ~1/3'ünde tek cümle, izleyiciyi sona bağlar ("Ama asıl şaşırtan, birazdan olacaktı." tarzı). Her videoda farklı söz (4 kelimelik tekrar kuralı geçerli). Köprünün vaat ettiği an videoda gerçekten görünmeli.
+3. **Deney olarak izlenir:** ilk 4 yeni videonun 48 sa izlenme, izlemeye devam ve abone dönüşümü, son 4 Melo'nun (CTA'sız) medyanıyla karşılaştırılır; sonuç kanal sahibine sunulur.
+
+## KLING SAHNE KURALLARI (22.12.2026 23:24, kanal sahibi onayı) — ayrıntı `references/kling_kurallari.md`
+- İstem: özne → tek eylem → ortam (3–4 öğe) → kamera → ışık → stil; metinden videoda 50–80 kelime, görselden videoda 20–40 kelime (yalnız hareket). Duygu adı değil beden yaz (trembling, ears flatten, leans into). "cinematic, photorealistic, 4K" gibi dolgu yok.
+- Her klip "Ends on …" ile adı konmuş son kareyle biter; durağan planda "camera fixed".
+- Karakter kartı + ışık kartı her istemde AYNEN tekrarlanır (ayırt edici işaretler: ör. beyaz göğüs, beyaz ön patiler, burunda ince beyaz şerit). Bir videoda tek ışık tarifi.
+- Tutarlılık için yol: önce onaylı referans görsel → görselden video; bir klibin son karesi sonrakinin start_image'ı (Replicate kling-v2.5-turbo-pro'da start_image/end_image var; start_image verilince aspect_ratio yok sayılır → görsel 9:16 olmalı; süre 5/10 sn; ses modelden gelmez).
+- Negatif liste kısa, "no" yazılmaz: extra legs, extra tails, merged bodies, deformed paws, morphing, kitten changing color or markings, humans, text, watermark, cartoon, plastic fur, oversaturated colors.
+- İki hayvanın bedeni ayrı görünecek pozlar seç (kaynaşma riski). Hızlı hareketi yavaş üret, kurguda hızlandır.
+
+## Ders (23.12.2026 09:27, m22 labrador ilk 11 sa)
+- İzlemeye devam %51,8, ort. izleme %47,6: ilk cümle 4,6 sn sürdü ve başlıkla aynı sözcükleri taşıyordu ("gözlerine bakın"). Kanca cümlesi en fazla ~3 sn olmalı ve başlıkta geçen sözcüğü tekrar etmemeli; ilk cümlede bir gerilim ya da soru olmalı (yalnız "yorgun görünüyor" yetmez).
+
+## Ders (23.12.2026 15:50, Remix/Yeşil ekran)
+- Yeşil ekran her hesapta/uygulamada çıkmıyor. Kredi harcamadan ÖNCE kanal sahibinden Remix menüsünün ekran görüntüsünü iste; derleme (3 dk) videolarda zaten yok.
+
+## KURAL (kanal sahibi, 23.12.2026 21:24): İlk görselde tut, video içinde tut
+Kaynak: r2 ses remix (Kedim Babamı…) izleme %97,5 ama izlemeye devam yalnız %19,9 → 1.000'de durdu. Açılış kötüyse iyi video da yayılmaz.
+1. İlk kare (0 sn) hareket + tehlike/merak göstermeli; uyuyan, duran, boş sahneyle açılmaz.
+2. İlk 0–2,5 sn'de büyük soru yazısı (Anton, sarı, siyah kontur, ekranın alt-orta kısmı, arayüzün üstünde): "DÜŞECEK Mİ? 😱" tipi; başlıkla aynı kelimeyi taşımaz.
+3. Kanca cümlesi ≤3 sn; asıl olay (şaka/tehlike) en geç 3. sn'de başlar, sona saklanmaz.
+4. Video içinde tutma: ~1/3'te merak köprüsü ("Peki onu kim bulacaktı?"), her 2–4 sn'de kesme/yeni görüntü, sonuç en sonda.
+5. Tek kahraman: aynı hayvan baştan sona (farklı kedi/kuş karıştırılmaz).
+6. Yayından sonra Studio > Etkileşim > "İzlemeye devam edenler" ölçülür; hedef ≥%60. Altındaysa ilk kare/kanca değiştirilir.
+
+## 23.12.2026 23:06 — Kling: hayvan ağzında yavru taşıma
+Kling 2.5 turbo pro'da 'anne ağzında yavru taşıyor' 4 denemede: 2 kez güvenlik filtresi, 1 kez yok sayıldı, 1 kez kanlı et/ölü av gibi çıktı. Yalnız eski ortamda (k32) bir kez temiz çıktı. Bu sahne Kling'e yazılmaz; anne yavrunun yanında yürür ya da yavruyu burnuyla iter.
+Çözüm (23.12.2026 23:13): iyi çıkan eski karenin arka planı Flux Kontext ile değiştirilip Kling'e başlangıç resmi verildi, tarifte 'mouth' yazılmadan ('held close under her chin') → temiz çıktı.
+
+## 24.12.2026 01:03 — Gece yarısı yayını
+m31 anne rakun 00:14'te yayınlandı: 47 dk'da 10 görüntüleme, dağıtım ~10. dk'da durdu (izleyici yok). İlk saat sinyali ölçülemedi. Yayın saati 18:00 / 21:00; gece 23:30 sonrası yayın yapılmaz.

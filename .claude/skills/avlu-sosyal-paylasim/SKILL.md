@@ -37,3 +37,6 @@ Kanal sahibi Türkçe konuşur ve teknik değildir: her zaman Türkçe, kısa ve
 - Instagram'da kazanan: şok/iğrenç gizli gerçek + büyük kapak yazısı (salyangoz parazit 1.278). Görüntü tarzı tek başına yetmez (Zack kedi dili IG 120).
 - TikTok yeni hesapta her videoya benzer başlangıç veriyor (313–397 bandı, 2 Ara); kopma için 24–72 saat bekle.
 - YouTube'da Zack görüntüsü + yazılı kapak hızlı açılıyor (kedi dili 3 sa 1,1 B, %66,4).
+
+## Ek kurallar (22.12.2026 23:06)
+Avlu için ayrıca oku: `.claude/skills/avludaki-komsular-yeni-video/references/dis_rehberler.md` (kanca B, tempo C, başlık D, Instagram açıklaması E, yorum F, outlier G bölümleri). Kanal kararlarıyla çelişen öneriler orada ayrıca listeli; onları uygulama.

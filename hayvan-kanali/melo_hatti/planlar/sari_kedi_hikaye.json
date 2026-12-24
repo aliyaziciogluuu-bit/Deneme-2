@@ -1,0 +1,155 @@
+{
+ "eski": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m2b-anne-kedi-melo2",
+ "yeni": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m15-sari-kedi-melo2",
+ "cumleler": [
+  "Bu sarı anne kedi, yavrularını taş bir duvarın dibinde tek başına büyütüyordu.",
+  "Her gün onları tek tek yalayıp tertemiz yapıyordu.",
+  "Yavrular hiç yerinde durmuyordu, biri duvara tırmanmaya kalktı.",
+  "Ama bir gece kar yağdı, hava buz gibi oldu.",
+  "Anne kedi yavrularına sıkıca sarıldı, sanki bizi kim ısıtacak der gibi baktı.",
+  "Sonra biri yanlarına içi battaniyeli bir kutu bıraktı.",
+  "Şimdi yavrular yumuşacık bir battaniyenin üstünde yumak olmuş.",
+  "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+ ],
+ "senaryo": {
+  "baslik": "Anne Kedi Yavrularını Karda Isıtmaya Çalıştı 🥺🐱 #shorts",
+  "sabit_yorum": "Sen olsan bu yavrulara ne isim koyardın? 🐱❤️",
+  "aciklama": "Taş duvarın dibinde yavrularını büyüten anne kediye kar yağınca ne oldu?\nBu video temsilî bir hikâyedir; görüntülerin çoğu gerçek kedilere aittir, karlı gece ve kutu sahneleri yapay zekâ ile canlandırılmıştır.\n\nGörüntüler (Pexels lisansı): Alperen Bozkurt, Zeynep Gül Ceylan, Jyoti Pur, MuffinLand\nMüzik: \"Emotional Piano and Violin\" – ViraMiller (Freesound), CC BY 4.0\n\n#shorts #kedi #annekedi #yavrukedi #sokakkedisi #hayvanlar #avludakikomşular\n\n🌿 AVLUDAKİ KOMŞULAR\nBu kanalda evinin, bahçenin ve köyünün çevresinde yaşayan hayvanları anlatıyoruz.\nYeni bölümleri kaçırmamak için abone ol, bildirimleri aç.",
+  "etiketler": [
+   "anne kedi",
+   "yavru kedi",
+   "sokak kedisi",
+   "sarı kedi",
+   "hayvan hikayesi",
+   "duygusal hayvan",
+   "shorts"
+  ],
+  "beyan": "Görüntülerin çoğu gerçek kedilerin Pexels videolarıdır; karlı gece ve battaniyeli kutu sahneleri yapay zekâ ile üretilmiştir; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır."
+ },
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   255,
+   150,
+   60
+  ],
+  "ok": {
+   "uc": [
+    0.45,
+    0.45
+   ],
+   "kuyruk": [
+    0.82,
+    0.3
+   ],
+   "sure": 2.2
+  },
+  "ikonlar": [
+   {
+    "cumle": 2,
+    "tur": "emoji",
+    "e": "😂",
+    "xy": [
+     0.76,
+     0.26
+    ],
+    "ofs": 0.8,
+    "sure": 2.6,
+    "boy": 210
+   },
+   {
+    "cumle": 4,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.78,
+     0.27
+    ],
+    "ofs": 1.0,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 6,
+    "tur": "zzz",
+    "xy": [
+     0.28,
+     0.34
+    ],
+    "ofs": 0.6,
+    "sure": 3.5,
+    "boy": 270
+   }
+  ],
+  "son": {
+   "cumle": 7,
+   "tur": "pati"
+  }
+ },
+ "cekimler": [
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m15-sari-kedi-melo2/footage/ab_anne.mp4",
+    0.5,
+    4.5
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m15-sari-kedi-melo2/footage/ab_anne.mp4",
+    6.0,
+    10.5
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m15-sari-kedi-melo2/footage/zg_yavru.mp4",
+    0.5,
+    4.0
+   ],
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m15-sari-kedi-melo2/footage/zg_yavru.mp4",
+    7.0,
+    10.0
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m15-sari-kedi-melo2/ai/k2_kar.mp4",
+    0.0,
+    3.0
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m15-sari-kedi-melo2/ai/k2_kar.mp4",
+    2.0,
+    5.0
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m15-sari-kedi-melo2/ai/k2_kutu.mp4",
+    0.0,
+    5.0
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m15-sari-kedi-melo2/footage/kedi_jp.mp4",
+    0.0,
+    5.9
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m15-sari-kedi-melo2/footage/kedi_muffin.mp4",
+    0.0,
+    4.0
+   ]
+  ]
+ ]
+}

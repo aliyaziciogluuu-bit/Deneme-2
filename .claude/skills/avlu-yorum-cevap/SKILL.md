@@ -27,3 +27,6 @@ Yeni kanalda her yorum ve cevap, platforma "bu video konuşturuyor" sinyalidir. 
 - Asla küçümseme, alay, "yanlış biliyorsun" yok. Yorumcuya her zaman bir kapı bırak (soru).
 - İlk 1–2 saatteki yorumlara hızlı cevap önemli: kanal sahibine "kalp de bırak" hatırlat.
 - Detaylı topluluk işi (sabit yorumlar, topluluk gönderileri) için `avlu-topluluk` ajanı kullanılabilir.
+
+## Ek kurallar (22.12.2026 23:06)
+Avlu için ayrıca oku: `.claude/skills/avludaki-komsular-yeni-video/references/dis_rehberler.md` (kanca B, tempo C, başlık D, Instagram açıklaması E, yorum F, outlier G bölümleri). Kanal kararlarıyla çelişen öneriler orada ayrıca listeli; onları uygulama.

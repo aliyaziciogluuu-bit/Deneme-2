@@ -1,0 +1,66 @@
+{
+ "000": {
+  "yazi": "Bu yavru kuş daha uçmayı bilmiyordu.",
+  "duyulan": "Bu yavru kuş daha uçmayı bilmiyordu.",
+  "hata": 0,
+  "sure": 2.58,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Ama rüzgârlı bir sabah yuvanın kenarına çıktı ve aşağı düştü.",
+  "duyulan": "Ama rüzgarlı bir sabah yuvanın kenarına çıktı ve aşağı düştü.",
+  "hata": 0,
+  "sure": 3.82,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Annesi dalda çaresizce kanat çırptı.",
+  "duyulan": "Annesi dalda çaresizce kanat çırptı.",
+  "hata": 0,
+  "sure": 2.38,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Peki onu yerde kim bulacaktı?",
+  "duyulan": "Peki onu yerde kim bulacaktı?",
+  "hata": 0,
+  "sure": 1.76,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Sonra bir el onu avucuna aldı.",
+  "duyulan": "Sonra bir el onu avucuna aldı.",
+  "hata": 0,
+  "sure": 1.92,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Minik ağzını kocaman açıp hemen yemek istedi.",
+  "duyulan": "Minik ağzını kocaman açıp hemen yemek istedi.",
+  "hata": 0,
+  "sure": 2.68,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "El onu yavaşça yuvasına geri bıraktı.",
+  "duyulan": "Elon'u yavaşça yuvasına geri bıraktı.",
+  "hata": 0,
+  "sure": 2.2,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Ve annesi ağzında bir tırtılla hemen yanına uçtu.",
+  "duyulan": "Ve annesi ağzında bir tırtılla hemen yanına uçtu.",
+  "hata": 0,
+  "sure": 3.4,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "008": {
+  "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar.",
+  "duyulan": "Ekrana çift tıkladığınızda ise bir pati çıkar.",
+  "hata": 0,
+  "sure": 2.84,
+  "uygun": true
+ }
+}

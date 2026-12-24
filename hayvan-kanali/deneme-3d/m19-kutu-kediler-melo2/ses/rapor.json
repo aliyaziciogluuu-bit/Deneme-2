@@ -1,0 +1,59 @@
+{
+ "000": {
+  "yazi": "Yağmurlu bir gecede, ıslak bir kutunun içinden bu minik yüz yardım ister gibi baktı.",
+  "duyulan": "Yağmurlu bir gecede, ıslak bir kutunun içinden bu minik yüz yardım ister gibi baktı.",
+  "hata": 0,
+  "sure": 5.98,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Hemen yanında da titreyen küçük kardeşi vardı.",
+  "duyulan": "Hemen yanında da titreyen küçük kardeşi vardı.",
+  "hata": 0,
+  "sure": 3.06,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "O gece biri onları eve götürdü, tek tek havluyla kuruladı.",
+  "duyulan": "O gece biri onları eve götürdü. Tek tek havluyla kuruladı.",
+  "hata": 0,
+  "sure": 3.74,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Minik yavru sıcaklığı hissedince kocaman esnedi.",
+  "duyulan": "Minik yavru sıcaklığı hissedince kocaman esnedi.",
+  "hata": 0,
+  "sure": 3.86,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Ertesi sabah ilk iş evdeki kutulara tırmanmaya kalktılar.",
+  "duyulan": "Ertesi sabah ilk iş evdeki kutulara tırmanmaya kalktılar.",
+  "hata": 0,
+  "sure": 4.12,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "005": {
+  "yazi": "En cesuru da kendinden büyük bir topla güreşe tutuştu.",
+  "duyulan": "en cesuruda kendinden büyük bir topla güreşe tutuştu.",
+  "hata": 0,
+  "sure": 3.34,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Şimdi yağmurdan uzakta, yumuşacık battaniyeli bir yuvaları var.",
+  "duyulan": "Şimdi yağmurdan uzakta yumuşacık battaniyeli bir yuvaları var.",
+  "hata": 0,
+  "sure": 4.46,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar.",
+  "duyulan": "Ekrana çift tıkladığınızdaysa bir pati çıkar.",
+  "hata": 0,
+  "sure": 2.34,
+  "uygun": true
+ }
+}

@@ -191,3 +191,19 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 | 21.12.2026 13:19 | m9, m10, m11, m12 komik Melo | tekrar eden cümleler yeniden yazıldı: 11 cümle + 3 tekrar seslendirme (kanal sahibi onayı 0,15 $); müzikler Freesound CC0 (ücretsiz) | ≈0,14 $ |
 | 21.12.2026 18:01 | m17 yaşlı köpek (barınak) | vidIQ find_broll 6 arama (30 kredi onayından; toplam 23, kalan 7) | 6 kredi |
 | 21.12.2026 19:21 | m17 yaşlı köpek (barınak) | Kling 2.5 3×5 sn (kanal sahibi onayı 1,15 $) + seslendirme 8 cümle + 2 tekrar; müzik Freesound CC0 | ≈1,17 $ |
+- 21.12.2026 23:48 — Onay (kanal sahibi "Başla", tavan 2 $): anne ördek (m18) + kutudaki yavru kediler (m19). vidIQ find_broll 2 kredi (arama bütçesi 25/30). Kling 4 klip × 0,35 = 1,40 $ + ses ≈0,15 $ → ≈1,55 $.
+- 22.12.2026 00:18 — Gerçekleşen: m18 + m19 → Kling 4 klip 1,40 $ + ses ≈0,15 $ (m19 bir cümle iki kez yeniden okundu, ≈0,02 $) ≈ 1,57 $ (tavan 2 $). vidIQ 2 kredi.
+- 22.12.2026 05:49 — vidIQ 10 kredi: Melo hafif inceleme (kanal sahibi onayı).
+- 22.12.2026 11:37 — ONAY (kanal sahibi): 25 Ara 21:00 serçe geri dönüş Melo'su, üst sınır 1,5 $ (Kling + ses), gerekirse 1–2 vidIQ arama kredisi.
+- 22.12.2026 12:11 — m20 serçe Melo GERÇEKLEŞEN: Kling 3 × 0,35 = 1,05 $ + seslendirme (12 cümle + 1 tekrar) ≈ 0,06 $ → ≈ 1,11 $ (onaylı üst sınır 1,5 $). vidIQ find_broll 4 kredi (arama bütçesi 29/30).
+- 22.12.2026 17:03 — ONAY (kanal sahibi): bir sonraki Melo'da vidIQ başlık puanı denenecek. Fiyat: vidiq_score_title 5 kredi/başlık; plan 3 başlık seçeneği = 15 kredi (tek video denemesi). Sonra kanal sahibine en yüksek puanlı başlık gösterilir.
+- 22.12.2026 17:04 — İPTAL (kanal sahibi): vidIQ başlık puanı denemesi (15 kredi) yapılmayacak. Başlık iyileştirmeyi kanal sahibi vidIQ uygulamasından ücretsiz yapıyor. Akış: vidIQ ile planlı yükleme → kanal sahibi uygulamada başlığı günceller → yeni başlığı kayda geçir.
+- 22.12.2026 19:43 — Melo 3 kazanan Shorts izleme: 30 vidIQ kredisi (kanal sahibi onaylı).
+- 22.12.2026 19:54 — Kesintisiz sahne araması: vidIQ find_broll 20 kredi (kanal sahibi onaylı, yeni arama bütçesi 20/20 kullanıldı).
+- 22.12.2026 20:26 — vidIQ outliers 5 kredi (onaylı): Türkçe Shorts dizinde yok; Melo geyik tohumuyla arama dizi/futbol edit Shorts'ları döndürdü, işe yaramadı. Ders: Türkçe Shorts için outliers kullanma.
+- 22.12.2026 20:27 — vidIQ outliers 5 kredi (onaylı, İngilizce Shorts): işe yaradı, sonuç kanal/veri/patlayan_ingilizce_hayvan_shorts_2026-12-22.md
+- 22.12.2026 20:38 — vidIQ watch_shortform 10 kredi (onaylı): Pawprints of Hope analizi.
+- 22.12.2026 21:08 — vidIQ find_broll 5 arama = 5 kredi (kavuşma/duygu görüntüsü; onaylı)
+- 22.12.2026 21:44 — vidIQ find_broll 5 arama = 5 kredi (labrador tarzı şefkat görüntüsü; onaylı). Bugün toplam vidIQ kredi: 50.
+- 22.12.2026 21:55 — vidIQ find_broll 5 arama = 5 kredi ('ayrılmaz ikili'; onaylı). Bugün toplam vidIQ: 55 kredi.
+| 22.12.2026 22:16 | m26 ayrılmaz ikili | Kling 2.5 metinden video 4×5 sn (kanal sahibi onayı ≈1,4 $) + seslendirme 8 cümle | ≈1,42 $ |

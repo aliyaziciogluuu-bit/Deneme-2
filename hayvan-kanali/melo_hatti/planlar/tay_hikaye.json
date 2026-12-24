@@ -1,0 +1,203 @@
+{
+ "eski": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m25-anne-kedi-sefkat-melo2",
+ "yeni": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m27-tay-melo2",
+ "cumleler": [
+  "Bu tayın doğalı birkaç saat olmuştu, tüyleri hâlâ ıslaktı.",
+  "Annesi başını usulca onun başına yasladı.",
+  "Ama asıl sürpriz birkaç hafta sonra geldi.",
+  "Bahçeye ilk çıktığında arkasında toz bulutu bıraktı.",
+  "Zıpladı, çifte attı, durmak bilmedi.",
+  "Sonra ağacın dibinde durup kulaklarını dikti.",
+  "O ıslak tüylü minik, bahçenin en neşelisi olmuştu.",
+  "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+ ],
+ "senaryo": {
+  "baslik": "Yeni Doğan Tay Bahçeye İlk Kez Çıkınca 🐴😂 #shorts",
+  "sabit_yorum": "Senin evinde de enerjisi hiç bitmeyen biri var mı? 😂🐴 Bu videoyu ona gönder ❤️",
+  "aciklama": "Yeni doğan tay önce annesine sokuldu, birkaç hafta sonra bahçede toz kaldırarak koştu.\nBu videoyu enerjisi hiç bitmeyen birine gönder 🐴\nBu video temsilî bir hikâyedir; görüntüler gerçek taylara ve atlara aittir (iki ayrı kayıt).\n\nGörüntüler (Pexels lisansı): Ana María Franco Arias, Raul Luna\nMüzik: \"New growth\" – Bigvegie (Freesound), CC0\n\n#shorts #tay #at #yenidoğan #annesevgisi #hayvanlar #avludakikomşular",
+  "etiketler": [
+   "yeni doğan tay",
+   "tay",
+   "anne at",
+   "at videoları",
+   "komik hayvanlar",
+   "hayvan hikayesi",
+   "shorts"
+  ],
+  "beyan": "Görüntülerin tamamı gerçek taylara ait iki Pexels videosudur (hafif ağır çekim; ahır klibinde yulardaki yazı silindi); yapay zekâ görüntüsü yoktur; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "muzik": "umut_yeni_buyume",
+  "muzik_db": -9,
+  "muzik_oran": 2,
+  "altyazi_y": 0.14
+ },
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ok": {
+   "uc": [
+    0.74,
+    0.5
+   ],
+   "kuyruk": [
+    0.9,
+    0.3
+   ],
+   "sure": 2.0,
+   "renk": "kirmizi"
+  },
+  "ikonlar": [
+   {
+    "cumle": 0,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.2,
+     0.3
+    ],
+    "ofs": 0.6,
+    "sure": 2.2,
+    "boy": 190
+   },
+   {
+    "cumle": 1,
+    "tur": "emoji",
+    "e": "❤️",
+    "xy": [
+     0.2,
+     0.3
+    ],
+    "ofs": 0.5,
+    "sure": 2.2,
+    "boy": 190
+   },
+   {
+    "cumle": 3,
+    "tur": "emoji",
+    "e": "😂",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.4,
+    "sure": 2.2,
+    "boy": 190
+   },
+   {
+    "cumle": 6,
+    "tur": "emoji",
+    "e": "🥹",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.4,
+    "sure": 2.4,
+    "boy": 190
+   }
+  ],
+  "cta": [
+   5
+  ],
+  "son": {
+   "cumle": 7,
+   "tur": "pati"
+  }
+ },
+ "cekimler": [
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p26776623_yavas.mp4",
+    0.0,
+    4.47,
+    {}
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p26776623_yavas.mp4",
+    4.4,
+    7.3,
+    {}
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p26776623_yavas.mp4",
+    7.26,
+    9.83,
+    {}
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p31473267_kosu.mp4",
+    0.0,
+    3.0,
+    {}
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p31473267_kosu.mp4",
+    2.6,
+    4.2,
+    {
+     "kx": 0.7
+    }
+   ],
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p31473267_yavas.mp4",
+    8.75,
+    10.35,
+    {
+     "kz": 1.3,
+     "kx": 0.45,
+     "ky": 0.45
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p31473267_dur.mp4",
+    0.0,
+    3.15,
+    {
+     "kz": 1.5,
+     "kx": 0.5,
+     "ky": 0.45
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p31473267_dur.mp4",
+    3.1,
+    6.75,
+    {
+     "kz": 1.8,
+     "kx": 0.55,
+     "ky": 0.42
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/p31473267_dur.mp4",
+    6.7,
+    10.6,
+    {
+     "kz": 2.0,
+     "kx": 0.6,
+     "ky": 0.42
+    }
+   ]
+  ]
+ ]
+}

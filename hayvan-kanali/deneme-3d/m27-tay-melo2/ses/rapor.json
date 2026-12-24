@@ -1,0 +1,58 @@
+{
+ "000": {
+  "yazi": "Bu tayın doğalı birkaç saat olmuştu, tüyleri hâlâ ıslaktı.",
+  "duyulan": "Bu tayın doğalı bir kaç saat olmuştu. Tüyleri hâlâ ıslaktı.",
+  "hata": 0,
+  "sure": 4.32,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Annesi başını usulca onun başına yasladı.",
+  "duyulan": "Annesi başını usulca onun başına yasladı.",
+  "hata": 0,
+  "sure": 2.74,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Ama asıl sürpriz birkaç hafta sonra geldi.",
+  "duyulan": "Ama asıl sürpriz birkaç hafta sonra geldi.",
+  "hata": 0,
+  "sure": 2.42,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Bahçeye ilk çıktığında arkasında toz bulutu bıraktı.",
+  "duyulan": "Bahçeye ilk çıktığında arkasında toz bulutu bıraktı.",
+  "hata": 0,
+  "sure": 3.38,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Zıpladı, çifte attı, durmak bilmedi.",
+  "duyulan": "Zıpladı, çifte attı, durmak bilmedi.",
+  "hata": 0,
+  "sure": 3.02,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Sonra ağacın dibinde durup kulaklarını dikti.",
+  "duyulan": "Sonra ağacın dibinde durup kulaklarını dikti.",
+  "hata": 0,
+  "sure": 2.96,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "O ıslak tüylü minik, bahçenin en neşelisi olmuştu.",
+  "duyulan": "O ıslak tüylü Minik bahçenin en neşelisi olmuştu.",
+  "hata": 0,
+  "sure": 3.48,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar.",
+  "duyulan": "Ekrana çift tıkladığınızda ise bir pati çıkar.",
+  "hata": 0,
+  "sure": 2.62,
+  "uygun": true
+ }
+}

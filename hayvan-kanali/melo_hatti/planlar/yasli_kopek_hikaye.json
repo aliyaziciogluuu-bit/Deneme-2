@@ -1,0 +1,176 @@
+{
+ "eski": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m16-yagmur-kopek-melo2",
+ "yeni": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m17-yasli-kopek-melo2",
+ "cumleler": [
+  "Bu yaşlı köpek, barınaktaki en eski sakindi.",
+  "Gelenler hep genç ve oyuncu köpekleri seçip götürüyordu.",
+  "O da köşesine kıvrılıp sessizce sırasını bekledi.",
+  "Bir sabah bir kadın tam onun önünde durdu ve elini uzattı.",
+  "Yaşlı köpek başını yavaşça o sıcak avuca yasladı.",
+  "Eve giderken açık camdan esen rüzgârın tadını çıkardı.",
+  "Şimdi onu her gün bekleyen bir ailesi ve yumuşacık bir yatağı var.",
+  "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+ ],
+ "senaryo": {
+  "baslik": "Barınakta Kimsenin Seçmediği Yaşlı Köpek 🥺🐶 #shorts",
+  "sabit_yorum": "Sen olsan barınaktan yaşlı bir köpek sahiplenir miydin? 🥺🐶",
+  "aciklama": "Barınakta yıllarca sırasını bekleyen yaşlı köpeğin önünde bir gün biri durdu.\nBu video temsilî bir hikâyedir; barınak sahneleri yapay zekâ ile canlandırılmıştır, diğer görüntüler gerçek köpeklere aittir.\n\nGörüntüler (Pexels lisansı): SN.CHE, IRINA, K\nMüzik: \"Sad Violin Piano Music\" – rahulsawla_ (Freesound), CC0\n\n#shorts #köpek #yaşlıköpek #barınak #sahiplen #hayvanlar #avludakikomşular",
+  "etiketler": [
+   "yaşlı köpek",
+   "barınak köpeği",
+   "köpek sahiplenme",
+   "sokak köpeği",
+   "hayvan hikayesi",
+   "duygusal hayvan",
+   "shorts"
+  ],
+  "beyan": "Barınak sahneleri (3 klip) yapay zekâ ile üretilmiştir; diğer görüntüler gerçek köpeklerin Pexels videolarıdır; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "muzik": "duygu_keman_piyano2"
+ },
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ok": {
+   "uc": [
+    0.5,
+    0.42
+   ],
+   "kuyruk": [
+    0.82,
+    0.22
+   ],
+   "sure": 2.2
+  },
+  "ikonlar": [
+   {
+    "cumle": 2,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.78,
+     0.27
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 200
+   },
+   {
+    "cumle": 4,
+    "tur": "emoji",
+    "e": "❤️",
+    "xy": [
+     0.76,
+     0.26
+    ],
+    "ofs": 0.6,
+    "sure": 2.6,
+    "boy": 200
+   },
+   {
+    "cumle": 5,
+    "tur": "emoji",
+    "e": "😂",
+    "xy": [
+     0.76,
+     0.26
+    ],
+    "ofs": 0.8,
+    "sure": 2.4,
+    "boy": 210
+   },
+   {
+    "cumle": 6,
+    "tur": "emoji",
+    "e": "❤️",
+    "xy": [
+     0.74,
+     0.24
+    ],
+    "ofs": 0.8,
+    "sure": 2.6,
+    "boy": 200
+   }
+  ],
+  "son": {
+   "cumle": 7,
+   "tur": "pati"
+  }
+ },
+ "cekimler": [
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m17-yasli-kopek-melo2/ai/k4_kafes.mp4",
+    0.0,
+    5.0
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m17-yasli-kopek-melo2/footage/p16257945.mp4",
+    1.0,
+    5.6,
+    {
+     "kz": 1.45,
+     "ky": 0.75
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m17-yasli-kopek-melo2/ai/k4_kose.mp4",
+    0.0,
+    5.0
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m17-yasli-kopek-melo2/ai/k4_el.mp4",
+    0.0,
+    2.9
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m17-yasli-kopek-melo2/ai/k4_el.mp4",
+    2.6,
+    5.0
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m17-yasli-kopek-melo2/footage/p39478115.mp4",
+    0.3,
+    6.0
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m17-yasli-kopek-melo2/footage/p32535227.mp4",
+    0.0,
+    5.0,
+    {
+     "kz": 1.35,
+     "ky": 0.85
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m17-yasli-kopek-melo2/footage/p32535227.mp4",
+    5.0,
+    10.0,
+    {
+     "kz": 1.35,
+     "ky": 0.85
+    }
+   ]
+  ]
+ ]
+}

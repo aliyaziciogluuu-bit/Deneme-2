@@ -819,7 +819,7 @@ class Sahne:
             import melo as _melo
             ok = self.melo.get("ok")
             if ok and t < float(ok.get("sure", 2.5)):
-                _melo.ok_ciz(kare, ok["uc"], ok["kuyruk"], t, G, Y)
+                _melo.ok_ciz(kare, ok["uc"], ok["kuyruk"], t, G, Y, ok.get("renk", "kirmizi"))
             if self.melo_cta is not None:
                 self.melo_cta.ciz(kare, t)
             if self.melo_ikon is not None:
