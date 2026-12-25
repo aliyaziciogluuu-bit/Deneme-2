@@ -1,0 +1,665 @@
+{
+ "not": "25.12.2026 kurgu_kur.py ile kuruldu; elle değiştirme, HARITA'yı düzelt.",
+ "cekimler": [
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "kafes_a"
+    },
+    {
+     "klip": "kafes_b"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "klip": "irmak_a"
+  },
+  {
+   "n": 1,
+   "klip": "dev_a"
+  },
+  {
+   "n": 1,
+   "klip": "gr_c7"
+  },
+  {
+   "n": 1,
+   "klip": "px_safari_0"
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "irmak_a"
+    },
+    {
+     "klip": "sualti"
+    },
+    {
+     "klip": "gece_a"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "klip": "gozler_a"
+  },
+  {
+   "n": 1,
+   "klip": "gr_c4"
+  },
+  {
+   "n": 1,
+   "klip": "px_balikci_a_0"
+  },
+  {
+   "n": 1,
+   "klip": "koy"
+  },
+  {
+   "n": 1,
+   "klip": "firtina_a"
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "gr_dunya_son"
+    },
+    {
+     "klip": "harita_afrika_burundi"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "klip": "harita_ruzizi"
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_havadan_a_0"
+    },
+    {
+     "klip": "px_aygir_a_0"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "klip": "px_balikci_b_0"
+  },
+  {
+   "n": 1,
+   "klip": "px_havadan_b_0"
+  },
+  {
+   "n": 1,
+   "klip": "px_kumda_0"
+  },
+  {
+   "n": 1,
+   "klip": "gr_c17"
+  },
+  {
+   "n": 1,
+   "klip": "px_balikci_a_1"
+  },
+  {
+   "n": 1,
+   "klip": "sualti"
+  },
+  {
+   "n": 1,
+   "klip": "px_havadan_b_1"
+  },
+  {
+   "n": 1,
+   "klip": "gr_c21"
+  },
+  {
+   "n": 1,
+   "klip": "fener_a"
+  },
+  {
+   "n": 1,
+   "klip": "fener_b"
+  },
+  {
+   "n": 1,
+   "klip": "px_kumda_1"
+  },
+  {
+   "n": 1,
+   "klip": "dev_a"
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_safari_1"
+    },
+    {
+     "klip": "px_kiyida_0"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "klip": "irmak_b"
+  },
+  {
+   "n": 1,
+   "klip": "px_havadan_a_1"
+  },
+  {
+   "n": 1,
+   "klip": "gr_c29"
+  },
+  {
+   "n": 1,
+   "klip": "gr_c30"
+  },
+  {
+   "n": 1,
+   "klip": "px_kumda_2"
+  },
+  {
+   "n": 1,
+   "klip": "gozler_a"
+  },
+  {
+   "n": 1,
+   "klip": "px_havadan_b_2"
+  },
+  {
+   "n": 1,
+   "klip": "px_safari_2"
+  },
+  {
+   "n": 1,
+   "klip": "px_kiyida_1"
+  },
+  {
+   "n": 1,
+   "klip": "gr_c36"
+  },
+  {
+   "n": 1,
+   "klip": "kafes_b"
+  },
+  {
+   "n": 1,
+   "klip": "dev_b"
+  },
+  {
+   "n": 1,
+   "klip": "gozler_b"
+  },
+  {
+   "n": 1,
+   "klip": "px_havadan_a_2"
+  },
+  {
+   "n": 1,
+   "klip": "irmak_c"
+  },
+  {
+   "n": 1,
+   "klip": "dev_b"
+  },
+  {
+   "n": 1,
+   "klip": "sualti_b"
+  },
+  {
+   "n": 1,
+   "klip": "irmak_d"
+  },
+  {
+   "n": 1,
+   "klip": "gozler_b"
+  },
+  {
+   "n": 1,
+   "klip": "gozler_d"
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kumda_0"
+    },
+    {
+     "klip": "px_safari_0"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "klip": "gr_c48"
+  },
+  {
+   "n": 1,
+   "klip": "firlama_a"
+  },
+  {
+   "n": 1,
+   "klip": "gr_c50"
+  },
+  {
+   "n": 1,
+   "klip": "dev_c"
+  },
+  {
+   "n": 1,
+   "klip": "gozler_c"
+  },
+  {
+   "n": 1,
+   "klip": "px_safari_1"
+  },
+  {
+   "n": 1,
+   "klip": "px_kiyida_2"
+  },
+  {
+   "n": 1,
+   "klip": "gr_c55"
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kumda_1"
+    },
+    {
+     "klip": "irmak_a"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "klip": "px_safari_2"
+  },
+  {
+   "n": 1,
+   "klip": "px_kumda_2"
+  },
+  {
+   "n": 1,
+   "klip": "irmak_b"
+  },
+  {
+   "n": 1,
+   "klip": "gr_c62"
+  },
+  {
+   "n": 1,
+   "klip": "sualti"
+  },
+  {
+   "n": 1,
+   "klip": "px_manda_0"
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_aygir_a_1"
+    },
+    {
+     "klip": "px_manda_1"
+    },
+    {
+     "klip": "px_balikci_b_1"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "klip": "px_havadan_b_3"
+  },
+  {
+   "n": 1,
+   "klip": "px_kiyida_3"
+  },
+  {
+   "n": 1,
+   "klip": "gr_c68"
+  },
+  {
+   "n": 1,
+   "klip": "px_havadan_a_3"
+  },
+  {
+   "n": 1,
+   "klip": "px_havadan_b_4"
+  },
+  {
+   "n": 1,
+   "klip": "px_kumda_0"
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_balikci_a_2"
+    },
+    {
+     "klip": "irmak_b"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_balikci_b_0"
+    },
+    {
+     "klip": "koy"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "klip": "px_havadan_b_0"
+  },
+  {
+   "n": 1,
+   "klip": "px_safari_0"
+  },
+  {
+   "n": 1,
+   "klip": "dev_a"
+  },
+  {
+   "n": 1,
+   "klip": "gozler_a"
+  },
+  {
+   "n": 2,
+   "klip": "gr_boy_kiyasi"
+  },
+  {
+   "n": 2,
+   "klip": "gr_kantar"
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kiyida_4"
+    },
+    {
+     "klip": "dev_b"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "klip": "px_kumda_1"
+  },
+  {
+   "n": 1,
+   "klip": "dev_c"
+  },
+  {
+   "n": 1,
+   "klip": "gozler_b"
+  },
+  {
+   "n": 1,
+   "klip": "px_safari_1"
+  },
+  {
+   "n": 1,
+   "klip": "irmak_c"
+  },
+  {
+   "n": 1,
+   "klip": "gr_c90"
+  },
+  {
+   "n": 1,
+   "klip": "px_kiyida_5"
+  },
+  {
+   "n": 1,
+   "klip": "gr_c92"
+  },
+  {
+   "n": 1,
+   "klip": "px_kumda_2"
+  },
+  {
+   "n": 1,
+   "klip": "px_havadan_b_1"
+  },
+  {
+   "n": 1,
+   "klip": "px_balikci_a_3"
+  },
+  {
+   "n": 1,
+   "klip": "px_havadan_a_0"
+  },
+  {
+   "n": 1,
+   "klip": "sualti_b"
+  },
+  {
+   "n": 1,
+   "klip": "tasima_a"
+  },
+  {
+   "n": 1,
+   "klip": "kafes_a"
+  },
+  {
+   "n": 1,
+   "klip": "px_balikci_b_1"
+  },
+  {
+   "n": 1,
+   "klip": "px_havadan_b_2"
+  },
+  {
+   "n": 1,
+   "klip": "px_havadan_b_3"
+  },
+  {
+   "n": 1,
+   "klip": "gr_c901"
+  },
+  {
+   "n": 1,
+   "klip": "px_havadan_a_1"
+  },
+  {
+   "n": 1,
+   "klip": "gr_c105"
+  },
+  {
+   "n": 1,
+   "klip": "tasima_b"
+  },
+  {
+   "n": 1,
+   "klip": "gece_a"
+  },
+  {
+   "n": 1,
+   "klip": "gece_b"
+  },
+  {
+   "n": 1,
+   "klip": "tasima_b"
+  },
+  {
+   "n": 1,
+   "klip": "irmak_d"
+  },
+  {
+   "n": 1,
+   "klip": "gr_c111"
+  },
+  {
+   "n": 1,
+   "klip": "gozler_d"
+  },
+  {
+   "n": 1,
+   "klip": "px_havadan_b_4"
+  },
+  {
+   "n": 1,
+   "klip": "gece_b"
+  },
+  {
+   "n": 1,
+   "klip": "firtina_a"
+  },
+  {
+   "n": 1,
+   "klip": "gr_c116"
+  },
+  {
+   "n": 1,
+   "klip": "tasima_a"
+  },
+  {
+   "n": 1,
+   "klip": "firtina_b"
+  },
+  {
+   "n": 1,
+   "klip": "px_havadan_a_2"
+  },
+  {
+   "n": 1,
+   "klip": "gece_a"
+  },
+  {
+   "n": 1,
+   "klip": "px_balikci_a_4"
+  },
+  {
+   "n": 1,
+   "klip": "gozler_c"
+  },
+  {
+   "n": 3,
+   "klip": "gr_zaman_cizelgesi"
+  },
+  {
+   "n": 1,
+   "klip": "px_safari_2"
+  },
+  {
+   "n": 1,
+   "klip": "px_kiyida_6"
+  },
+  {
+   "n": 1,
+   "klip": "px_havadan_b_0"
+  },
+  {
+   "n": 1,
+   "klip": "px_balikci_b_0"
+  },
+  {
+   "n": 1,
+   "klip": "px_havadan_a_3"
+  },
+  {
+   "n": 1,
+   "klip": "irmak_c"
+  },
+  {
+   "n": 1,
+   "klip": "gr_c132"
+  },
+  {
+   "n": 1,
+   "klip": "px_kiyida_7"
+  },
+  {
+   "n": 1,
+   "klip": "sualti_b"
+  },
+  {
+   "n": 1,
+   "klip": "px_havadan_b_1"
+  },
+  {
+   "n": 1,
+   "klip": "fener_a"
+  },
+  {
+   "n": 1,
+   "klip": "fener_b"
+  },
+  {
+   "n": 2,
+   "klip": "gr_sayi_merdiveni"
+  },
+  {
+   "n": 1,
+   "klip": "px_kiyida_8"
+  },
+  {
+   "n": 1,
+   "klip": "dev_c"
+  },
+  {
+   "n": 1,
+   "klip": "px_havadan_a_0"
+  },
+  {
+   "n": 1,
+   "klip": "gozler_c"
+  },
+  {
+   "n": 1,
+   "klip": "px_kiyida_0"
+  },
+  {
+   "n": 1,
+   "klip": "px_havadan_b_2"
+  },
+  {
+   "n": 1,
+   "klip": "gece_b"
+  },
+  {
+   "n": 1,
+   "klip": "tasima_a"
+  },
+  {
+   "n": 1,
+   "klip": "px_kumda_0"
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_havadan_b_3"
+    },
+    {
+     "klip": "px_havadan_a_1"
+    },
+    {
+     "klip": "px_havadan_b_4"
+    },
+    {
+     "klip": "px_havadan_a_2"
+    }
+   ]
+  }
+ ]
+}

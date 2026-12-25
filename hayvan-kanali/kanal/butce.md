@@ -207,3 +207,9 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 22.12.2026 21:44 — vidIQ find_broll 5 arama = 5 kredi (labrador tarzı şefkat görüntüsü; onaylı). Bugün toplam vidIQ kredi: 50.
 - 22.12.2026 21:55 — vidIQ find_broll 5 arama = 5 kredi ('ayrılmaz ikili'; onaylı). Bugün toplam vidIQ: 55 kredi.
 | 22.12.2026 22:16 | m26 ayrılmaz ikili | Kling 2.5 metinden video 4×5 sn (kanal sahibi onayı ≈1,4 $) + seslendirme 8 cümle | ≈1,42 $ |
+- 25.12.2026 08:22 — 21-gustave Veo 3.1 Fast açılış 'kafes' 6 sn 1080p 16:9 (kanal sahibi onayı 08:20): ≈0,90 $. Prediction 1dsbdq162srmy0d2nejtw5ckqg. Kare taraması: yarı batık kafes, sis, arkada timsah sırtı suya gömülüyor; insan/yazı/kan yok → KABUL.
+- 25.12.2026 08:34 — 21-gustave Veo 3.1 Fast 12 klip × 6 sn 1080p (onay 08:25): ≈10,80 $. Kare taraması: KABUL 7 (kafes, dev, irmak, fener, gozler, olcek, gecegorus), KIRP 4 (koyluler üst kısım, firlama siyah bant, sualti 1,0–4,5, firtina 1,0–son), RET 2 (kursun: iz pembe yara gibi; tasima: yüzler yandan görünüyor). Gustave toplam Veo ≈11,70 $.
+- 25.12.2026 09:28 — 21-gustave Veo yenileme 2 × 6 sn (onay 09:26): ≈1,80 $. kursun2: üç gri, kapanmış iz, pembe/kan yok → KABUL. tasima2: yalnız eller, ipler, kafes; yüz yok → KABUL. Gustave toplam Veo ≈13,50 $.
+- 25.12.2026 13:06 — 21-gustave ses tarzı karşılaştırması (5 cümle × 2, ≈0,01 $): A varsayılan üslup, B ayı üslubu. kanal/veri/ses_kiyas/
+- 25.12.2026 13:30 — ONAY 'B' (kanal sahibi): 21-gustave 153 cümle ayı üslubuyla yeniden seslendiriliyor (Gemini TTS Charon, ≈0,3 $). Eski ses _ses_A/ (git dışı).
+- 25.12.2026 23:27 — m36 karaca Veo ≈3,6 $ (3 klip × 8 sn)

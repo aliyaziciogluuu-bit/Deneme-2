@@ -1,0 +1,55 @@
+{
+  "dikey": true,
+  "baslik": "Bu Timsaha 300 Ölüm Yazıldı 🐊 #shorts",
+  "aciklama": "Dev Nil timsahı Gustave'a üç yüz ölüm yazıldı; bu sayı hiçbir zaman doğrulanmadı. Onu yıllarca izleyen adamın sayısı tam videoda.\n\nCanlandırmalar yapay zekâyla üretildi; gerçek timsah görüntüleri Gustave'a ait değildir. Tam video kanalımızda: \"Gustave: Bu Dev Timsah Gerçekten 300 İnsanı Öldürdü mü?\"\n\n#shorts #timsah #doğa",
+  "etiketler": [
+    "gustave timsah",
+    "dev timsah",
+    "nil timsahı",
+    "shorts",
+    "doğa"
+  ],
+  "ust_yazi": [
+    "300 ÖLÜM",
+    "GERÇEK Mİ?"
+  ],
+  "kaynaklar": [],
+  "beyan": "Canlandırmalar yapay zekâyla üretildi; gerçek timsah görüntüleri Gustave'a ait değildir. Seslendirme yapay zekâ ile yapılmıştır.",
+  "ambiyans": {
+    "dosya": "../../footage/ambiyans.wav",
+    "seviye": 0.22,
+    "esik": 0.05,
+    "oran": 1.5,
+    "kaynak": "Müzik: Kevin MacLeod, \"Deep Haze\" ve \"Despair and Triumph\" (incompetech.com), CC BY 4.0. Ses efektleri: Freesound (CC0)",
+    "not": "25.12.2026: kanal sahibi 'saydıklarının hepsini ekle'; ayı videosundaki onaylı müzik + CC0 olay sesleri"
+  },
+  "ana_video": "Gustave: Bu Dev Timsah Gerçekten 300 İnsanı Öldürdü mü?",
+  "sahneler": [
+    {
+      "ad": "Bu Timsaha 300 Ölüm Yazıldı 🐊 #shorts",
+      "cumleler": [
+        {
+          "yazi": "Bu dev timsaha üç yüz ölüm yazıldı."
+        },
+        {
+          "yazi": "Adı Gustave. Burundi'de, Tanganika Gölü kıyısında ün saldı.",
+          "ses": "Adı Güstav. Burundi'de, Tanganika Gölü kıyısında ün saldı."
+        },
+        {
+          "yazi": "Ama bu sayı hiçbir zaman doğrulanmadı."
+        },
+        {
+          "yazi": "Hepsinin tek timsaha ait olması da şüpheli."
+        },
+        {
+          "yazi": "Onu yıllarca izleyen adamın sayısı çok daha küçük."
+        },
+        {
+          "yazi": "Ve bugün hâlâ herkes aynı şeyi söylüyor:"
+        }
+      ]
+    }
+  ],
+  "uslup": "Turkish nature documentary narrator, like a famous TV documentary voice, deep, warm, slow and confident, natural breathing, native Istanbul Turkish",
+  "altyazi_ilk_gizle": 2.0
+}

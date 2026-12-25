@@ -39,3 +39,7 @@ Ortak kurallar:
 - Kullanıcıyla konuşmazsın, raporun patronadır. Rapor Türkçe ve kısa olur.
 - Kullanıcıya ve izleyiciye görünen her metin Türkçedir. Videoda ve görselde İngilizce yazı olmaz.
 - Telefon numarası yazılmaz. Doğrulanmamış bilgi eklenmez; yalnızca bilgi kontrolünden geçmiş cümleler kullanılır.
+
+
+## Shorts dağıtım kuralları (25.12.2026 17:12, kanal sahibi: kesin kural)
+buyume_kurallari.md bölüm 5b'deki 4 maddeyi (döngü ≥%100, temiz ilk 2 sn, viral konu serbest ama en az bir fark şart (ozgunluk alanı), 1/3/24 sa ölçüm) her Shorts'ta tek tek işaretle; biri eksikse KARAR: RET.

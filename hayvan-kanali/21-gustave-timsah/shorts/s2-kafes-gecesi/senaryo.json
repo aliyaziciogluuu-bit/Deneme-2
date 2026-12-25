@@ -1,0 +1,61 @@
+{
+  "dikey": true,
+  "baslik": "Kamera O Gece Çalışmadı 🐊 #shorts",
+  "aciklama": "Gustave için kurulan kafes tuzağında fırtınalı bir gece: kamera çalışmadı, sabah keçi yoktu; ne olduğu bilinmiyor.\n\nCanlandırmalar yapay zekâyla üretildi; gerçek timsah görüntüleri Gustave'a ait değildir. Tam video kanalımızda: \"Gustave: Bu Dev Timsah Gerçekten 300 İnsanı Öldürdü mü?\"\n\n#shorts #timsah #doğa",
+  "etiketler": [
+    "gustave timsah",
+    "dev timsah",
+    "nil timsahı",
+    "shorts",
+    "doğa"
+  ],
+  "ust_yazi": [
+    "KAFESTEKİ",
+    "O GECE"
+  ],
+  "kaynaklar": [],
+  "beyan": "Canlandırmalar yapay zekâyla üretildi; gerçek timsah görüntüleri Gustave'a ait değildir. Seslendirme yapay zekâ ile yapılmıştır.",
+  "ambiyans": {
+    "dosya": "../../footage/ambiyans.wav",
+    "seviye": 0.22,
+    "esik": 0.05,
+    "oran": 1.5,
+    "kaynak": "Müzik: Kevin MacLeod, \"Deep Haze\" ve \"Despair and Triumph\" (incompetech.com), CC BY 4.0. Ses efektleri: Freesound (CC0)",
+    "not": "25.12.2026: kanal sahibi 'saydıklarının hepsini ekle'; ayı videosundaki onaylı müzik + CC0 olay sesleri"
+  },
+  "ana_video": "Gustave: Bu Dev Timsah Gerçekten 300 İnsanı Öldürdü mü?",
+  "sahneler": [
+    {
+      "ad": "Kamera O Gece Çalışmadı 🐊 #shorts",
+      "cumleler": [
+        {
+          "yazi": "Bu kafes dev bir timsah için kuruldu."
+        },
+        {
+          "yazi": "Yaklaşık dokuz metrelik bir kafesti."
+        },
+        {
+          "yazi": "Günlerce yem koydular, Gustave gelmedi.",
+          "ses": "Günlerce yem koydular, Güstav gelmedi."
+        },
+        {
+          "yazi": "Son hafta kafese canlı bir keçi bağladılar."
+        },
+        {
+          "yazi": "Bir gece fırtına çıktı ve kamera çalışmadı."
+        },
+        {
+          "yazi": "Sabah olduğunda keçi yoktu."
+        },
+        {
+          "yazi": "Keçi kaçtı mı, kafes mi bozuldu, bilinmiyor."
+        },
+        {
+          "yazi": "Peki bütün bunlar nasıl başlamıştı?"
+        }
+      ]
+    }
+  ],
+  "uslup": "Turkish nature documentary narrator, like a famous TV documentary voice, deep, warm, slow and confident, natural breathing, native Istanbul Turkish",
+  "altyazi_ilk_gizle": 2.0
+}

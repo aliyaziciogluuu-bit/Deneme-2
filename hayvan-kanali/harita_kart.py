@@ -84,6 +84,33 @@ def eyaletler():
     return out
 
 
+_SUV = {}
+
+
+def su_verisi():
+    """Natural Earth 1:10m göller ve nehirler (kamu malı), Doğu Afrika kesiti (25.12.2026, Gustave)."""
+    if not _SUV:
+        def oku(f):
+            out = []
+            for ft in json.load(open(VERI / f))["features"]:
+                g = ft["geometry"]; ad = ft["properties"].get("name") or ""
+                if g["type"] == "Polygon":
+                    out.append((ad, [g["coordinates"][0]]))
+                elif g["type"] == "MultiPolygon":
+                    out.append((ad, [p[0] for p in g["coordinates"]]))
+                elif g["type"] == "LineString":
+                    out.append((ad, [g["coordinates"]]))
+                elif g["type"] == "MultiLineString":
+                    out.append((ad, g["coordinates"]))
+            return out
+        _SUV["gol"] = oku("ne10_goller_dogu_afrika.geojson")
+        _SUV["nehir"] = oku("ne10_nehirler_dogu_afrika.geojson")
+    return _SUV["gol"], _SUV["nehir"]
+
+
+GOL, GOL_VURGU = (18, 40, 66), (34, 86, 128)
+
+
 def kare(cfg, ul, ey, kutu, t):
     """kutu = (bat, güney, doğu, kuzey); t = saniye."""
     b, gu, do, ku = kutu
@@ -111,6 +138,26 @@ def kare(cfg, ul, ey, kutu, t):
         for r in halkalar:
             if len(r) > 2 and ic(r):
                 d.line([P(*p) for p in r] + [P(*r[0])], fill=SINIR, width=2 * S)
+    gizle = t < cfg.get("zoom_sure", 1.6) * 0.75 and cfg.get("etiket_sonra")  # geniş görünümde etiket kalabalığı olmasın
+    if cfg.get("su"):  # göller + nehirler; "vurgu_su" adları parlak mavi
+        gol, nehir = su_verisi()
+        vs = set(cfg.get("vurgu_su", []))
+        olcek = max(1.0, min(4.0, 12.0 / max(0.5, do - b)))
+        for ad, cizgiler in nehir:
+            for c in cizgiler:
+                if len(c) > 1 and ic(c):
+                    vurgu = ad in vs
+                    d.line([P(*p) for p in c], fill=(110, 170, 220) if vurgu else (40, 74, 108),
+                           width=int((3 if vurgu else 1.5) * olcek * S), joint="curve")
+        for ad, halkalar in gol:
+            for r in halkalar:
+                if len(r) > 2 and ic(r):
+                    d.polygon([P(*p) for p in r], fill=GOL_VURGU if ad in vs else GOL)
+                    if ad in vs:
+                        d.line([P(*p) for p in r] + [P(*r[0])], fill=(110, 170, 220), width=2 * S)
+        for la, lo, yazi in ([] if gizle else cfg.get("su_etiketleri", [])):
+            x, y = P(lo, la)
+            d.text((x, y), yazi, font=fa(30), fill=(130, 180, 225), anchor="mm")
     if ve:
         for ad, halkalar in ey:
             for r in halkalar:
@@ -127,7 +174,7 @@ def kare(cfg, ul, ey, kutu, t):
             for r in halkalar:
                 if len(r) > 2 and ic(r):
                     d.line([P(*p) for p in r] + [P(*r[0])], fill=ALTIN, width=3 * S)
-    for la, lo, yazi in cfg.get("etiketler", []):
+    for la, lo, yazi in ([] if gizle else cfg.get("etiketler", [])):
         x, y = P(lo, la)
         d.text((x, y), yazi, font=fa(34), fill=SOLUK, anchor="mm")
     # vinyet
@@ -227,8 +274,18 @@ def uret(klasor, cfg, ul, ey):
         cx, cy = cx0 + (cx1 - cx0) * k, cy0 + (cy1 - cy0) * k
         kare(cfg, ul, ey, (cx - ww / 2, cy - hh / 2, cx + ww / 2, cy + hh / 2), t).save(tmp / f"k{i:04d}.png")
     hedef = klasor / "klipler" / f"{cfg['ad']}.mp4"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(fps), "-i", str(tmp / "k%04d.png"),
-                    "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p", str(hedef)], check=True)
+    hedef.parent.mkdir(parents=True, exist_ok=True)
+    cmd = ["ffmpeg", "-v", "error", "-y", "-framerate", str(fps), "-i", str(tmp / "k%04d.png")]
+    if cfg.get("ses"):  # kendi sentez sesimiz: yakınlaşmada vuh, nokta düşünce güm
+        from grafik_anim import ses_uret
+        tp = cfg.get("nokta_an", 1.1)
+        olay = [(0.0, "vuh"), (tp, "gum")] + [(tp + 0.5, "tik")] * (1 if cfg.get("ek_noktalar") else 0)
+        ses_uret(olay, sure, tmp / "ses.wav")
+        cmd += ["-i", str(tmp / "ses.wav"), "-c:a", "aac", "-b:a", "160k", "-shortest"]
+    cmd += ["-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p", "-profile:v", "high", "-movflags", "+faststart", str(hedef)]
+    subprocess.run(cmd, check=True)
+    for f in tmp.glob("*.wav"):
+        f.unlink()
     for f in tmp.glob("*.png"):
         f.unlink()
     tmp.rmdir()

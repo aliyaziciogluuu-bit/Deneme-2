@@ -1,0 +1,141 @@
+{
+ "dikey": true,
+ "baslik": "Anne Kuğu Neden Çığlık Atıyordu? Sebebi Yürek Burktu 🥺🦢 #shorts",
+ "aciklama": "İki minik yavru kuğu yolda kaldı, duvarı aşamadılar; anne kuğu kanatlarını açıp çaresizce bağırdı. Bir kadın durdu, yavruları avucuna alıp suya, annelerine taşıdı.\nBu videoyu anne olan birine gönder ❤️\nBu video temsilî bir hikâyedir; görüntüler yapay zekâ ile canlandırılmıştır.\n\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #kuğu #yavrukuğu #hayvankurtarma #anneşefkati #avludakikomşular",
+ "etiketler": [
+  "kuğu",
+  "anne kuğu",
+  "yavru kuğu",
+  "hayvan kurtarma",
+  "anne şefkati",
+  "duygusal hayvan",
+  "shorts"
+ ],
+ "beyan": "Tüm görüntüler yapay zekâ ile (Google Veo 3.1) üretilmiştir; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "duygu_piyano_keman_magmi",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Sen olsan durup bu yavrulara yardım eder miydin? 🥺🦢 Bu videoyu anne olan birine gönder ❤️",
+ "sahneler": [
+  {
+   "ad": "Anne Kedi Yavrularını Kapıya Bıraktı… Sonra Bakın Ne Oldu 🥺🐱 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Yavruları yolda kalınca anne kuğu çılgına döndü."
+    },
+    {
+     "yazi": "Minikler o yüksek duvarı bir türlü aşamıyordu."
+    },
+    {
+     "yazi": "Sonra bir kadın yavaşça yaklaştı ve ellerini uzattı."
+    },
+    {
+     "yazi": "Peki anne ona izin verecek miydi?"
+    },
+    {
+     "yazi": "Kadın iki yavruyu avucuna aldı ve suya taşıdı."
+    },
+    {
+     "yazi": "Anne kuğu bir an bile gözünü onlardan ayırmadı."
+    },
+    {
+     "yazi": "Minikler suya bırakılır bırakılmaz annelerine yüzdü."
+    },
+    {
+     "yazi": "Ve anne kuğu, iki yavrusunu da kanatlarının altına aldı."
+    },
+    {
+     "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ok": {
+   "uc": [
+    0.66,
+    0.76
+   ],
+   "kuyruk": [
+    0.3,
+    0.52
+   ],
+   "sure": 2.0,
+   "renk": "kirmizi"
+  },
+  "ikonlar": [
+   {
+    "cumle": 1,
+    "tur": "emoji",
+    "e": "😱",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.8,
+    "sure": 2.0,
+    "boy": 190
+   },
+   {
+    "cumle": 2,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.4,
+    "sure": 2.2,
+    "boy": 190
+   },
+   {
+    "cumle": 5,
+    "tur": "emoji",
+    "e": "🙏",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.6,
+    "sure": 2.2,
+    "boy": 190
+   },
+   {
+    "cumle": 7,
+    "tur": "emoji",
+    "e": "❤️",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.6,
+    "sure": 2.4,
+    "boy": 190
+   }
+  ],
+  "cta": [
+   5
+  ],
+  "son": {
+   "cumle": 8,
+   "tur": "pati"
+  }
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.1,
+ "bitis_sn": 1.4,
+ "muzik_db": -19,
+ "muzik_oran": 2,
+ "altyazi_y": 0.14
+}

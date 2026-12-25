@@ -1,0 +1,58 @@
+{
+ "000": {
+  "yazi": "Bu kafes dev bir timsah için kuruldu.",
+  "duyulan": "Bu kafes dev bir timsah için kuruldu.",
+  "hata": 0,
+  "sure": 2.86,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Yaklaşık dokuz metrelik bir kafesti.",
+  "duyulan": "yaklaşık 9 metrelik bir kafesti.",
+  "hata": 0,
+  "sure": 2.34,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Günlerce yem koydular, Gustave gelmedi.",
+  "duyulan": "Günlerce yem koydular, Gustav gelmedi.",
+  "hata": 0,
+  "sure": 3.12,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Son hafta kafese canlı bir keçi bağladılar.",
+  "duyulan": "son hafta kafese canlı bir keçi bağladılar.",
+  "hata": 0,
+  "sure": 2.5,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Bir gece fırtına çıktı ve kamera çalışmadı.",
+  "duyulan": "Bir gece fırtına çıktı ve kamera çalışmadı.",
+  "hata": 0,
+  "sure": 2.52,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Sabah olduğunda keçi yoktu.",
+  "duyulan": "sabah olduğunda keçi yoktu.",
+  "hata": 0,
+  "sure": 2.06,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Keçi kaçtı mı, kafes mi bozuldu, bilinmiyor.",
+  "duyulan": "Keçi kaçtı mı, kafes mi bozuldu bilinmiyor.",
+  "hata": 0,
+  "sure": 3.18,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Peki bütün bunlar nasıl başlamıştı?",
+  "duyulan": "Peki, bütün bunlar nasıl başlamıştı?",
+  "hata": 0,
+  "sure": 2.35,
+  "uygun": true
+ }
+}

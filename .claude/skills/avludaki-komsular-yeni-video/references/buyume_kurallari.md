@@ -79,6 +79,13 @@ Her uzun video şu sırayla açılır:
 - Her Shorts'ta İlgili video = uzun video. İzlemeye devam oranı sürekli %35 altında kalan format bırakılır.
 - Shorts'un görevi keşif ve abone; izlenme saati uzun videodan gelir (Shorts akışı saatleri para kazanma şartına sayılmaz).
 
+## 5b. SHORTS DAĞITIM KURALLARI – ZORUNLU (25.12.2026 17:12, kanal sahibi kararı: "kesinlikle bunları kural yapalım"; kaynak: m34 kuğu, izlemeye devam %71 ama ikinci dalga yok)
+Her yeni Shorts (Melo, Zack, Veo, remix) yayın öncesi bu 4 maddeden geçer; biri yoksa Shorts uzmanı/metin editörü/kalite kontrol RET verir.
+1. **DÖNGÜ:** Son saniye ilk saniyeye bağlanır (aynı kare, aynı soru ya da yarım kalan cümle başta tamamlanır). Hikâye sonda "kapanmaz". Hedef ortalama izleme yüzdesi ≥ %100. Kapanan hikâye RET.
+2. **TEMİZ İLK 2 SANİYE:** ilk 2 sn'de ABONE OL düğmesi, el/kalp işareti, ikinci yazı satırı yok. Yalnız hayvan + en çok 1 kısa soru/iddia. Abone çağrısı varsa ortadan sonra ve küçük.
+3. **FARKLI AÇI (25.12.2026 18:25 değişti, kanal sahibi: "viral konu serbest, ama en az bir fark şart"):** Viral konu seçmek SERBEST (talep kanıtlı). Ama birebir kopya yok: en az bir fark şart (farklı son, sürpriz, başka bakış açısı ya da yeni bilgi) ve bu fark shorts.json'da `ozgunluk` alanına yazılır. Mümkünse yabancı platformda viral olup Türk izleyicinin görmediği hikâye seçilir. Farkı yazılmamış kopya RET.
+4. **ÖLÇÜM:** Her Shorts'un 1 sa / 3 sa / 24 sa izlenmesi ve ortalama izleme yüzdesi shorts_plani.md'ye yazılır. 3 saatte düzleşen ya da %100 altı kalan videoda önce bu 4 madde taranır, ders deftere eklenir.
+
 ## 6. Seri ve oynatma listeleri
 - Seri adı: **"Yanlış Tanınan Komşular"** (açıklamanın ilk satırlarında ve oynatma listelerinde).
 - Konu grupları (her biri bir oynatma listesi; bir video birden fazla listede olabilir):

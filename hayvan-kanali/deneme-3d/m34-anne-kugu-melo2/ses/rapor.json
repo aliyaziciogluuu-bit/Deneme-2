@@ -1,0 +1,65 @@
+{
+ "000": {
+  "yazi": "Bu anne kuğu birden iskeledeki adama saldırdı.",
+  "duyulan": "Bu anne kuğu birden iskeledeki adama saldırdı.",
+  "hata": 0,
+  "sure": 3.1,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Ama asıl derdi adam değildi.",
+  "duyulan": "Ama asıl derdi adam değildi.",
+  "hata": 0,
+  "sure": 1.82,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Minik yavrusu iskelenin altındaki paslı ızgaraya sıkışmıştı.",
+  "duyulan": "minik yavrusu iskelenin altındaki paslı ızgaraya sıkışmıştı.",
+  "hata": 0,
+  "sure": 3.54,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Peki onu oradan kim çıkaracaktı?",
+  "duyulan": "Peki onu oradan kim çıkaracaktı?",
+  "hata": 0,
+  "sure": 1.84,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Adam elini suya uzattı ve yavruyu dikkatle kurtardı.",
+  "duyulan": "Adam elini suya uzattı ve yavruyu dikkatle kurtardı.",
+  "hata": 0,
+  "sure": 3.2,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Anne bir an bile gözünü ondan ayırmadı.",
+  "duyulan": "Anne bir an bile gözünü ondan ayırmadı.",
+  "hata": 0,
+  "sure": 2.32,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Sonra yavru, çimenlerde annesinin yanına bırakıldı.",
+  "duyulan": "Sonra yavru çimenlerde annesinin yanına bırakıldı.",
+  "hata": 0,
+  "sure": 3.04,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Ve saldırgan kuğu gitti, yerine şefkatli bir anne geldi.",
+  "duyulan": "ve saldırgan kulu gitti, yerine şefkatli bir anne geldi.",
+  "hata": 1,
+  "sure": 3.7,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Ekrana çift tıkladığınızdaysa bir pati çıkar.",
+  "duyulan": "Ekrana çift tıkladığınızda ise bir pati çıkar.",
+  "hata": 0,
+  "sure": 2.46,
+  "uygun": true
+ }
+}

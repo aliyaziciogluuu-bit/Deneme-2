@@ -9,6 +9,33 @@ Amaç aynı hatanın ikinci kez olmaması ve her videonun bir öncekinden iyi ol
 
 Biçim: tarih ve video · ne oldu · kural · sorumlu.
 
+## KAZANAN FORMÜL — veriden öğrendiklerimiz (25.12.2026 01:34, kanal sahibi: "neyin izlendiğini öğrendik, ona göre hareket edelim")
+Her yeni videodan ÖNCE okunur. Bir madde atlanırsa iş başlamaz.
+
+Kanıt: kuğu Shorts (m34, Veo) %72 izlenme oranı, 3 sa'da 1,1 B (önceki en iyi %52); boz ayı uzun (GsSjruMpXZ4) 9 günde 8,7 B, %97 öneriler, ort. 8:20.
+
+**Konu seçimi**
+1. Önce viral, sonra video: konu yalnız vidIQ outliers'ta kanalının ≥100x üstüne çıkmış ve son 12 ayda yayınlanmış videodan seçilir. "Bize uyar" tahmini yetmez.
+2. Ev/köy ile daraltma yok: her hayvan olabilir (vahşi, nesli tükenmiş). Ortak çizgi konu değil FORMÜL: Shorts'ta "anne+yavru / kurtarma / kavuşma", uzunda "tek korkunç/efsane hayvan + efsane mi gerçek mi".
+3. Viral konu serbest, birebir kopya yasak: en az bir fark (son, sürpriz, açı) şart ve `ozgunluk` alanına yazılır (25.12.2026 18:25 güncellendi).
+
+**Görüntü**
+4. Gerçekçilik kazandırır: Veo 3.1 Fast (≈0,15 $/sn) Kling'in yerine. Gerçek çekim yoksa ya da dramatik an gerekiyorsa Veo.
+5. Veo klipleri 4–6 sn tutulur; 8 sn klipte hayvan sayısı kayıyor (m35: 3. yavru, 2. kuğu, 5 yavru). İsteme "exactly ONE ... exactly TWO", negatife "second adult, three cygnets" yazılır.
+6. Her klip üretilir üretilmez 0,5 sn aralıkla kare kare SAYILIR (hayvan sayısı, insan yüzü, kan). Hatalı bölüm kesilir, gerekirse kısa klip yeniden üretilir.
+7. İlk klip gösterilip onay alınmadan kalanlar üretilmez; ilk 2 sn kapısı: gerçek görünüm, 0. karede tehlike/hareket, tam 9:16, tek kahraman.
+
+**Kurgu ve anlatım**
+8. Shorts: Melo hattı (anlatıcı, altyazı, emoji, ABONE OL, çift tık pati), 25–30 sn, ilk cümle olayın ortasında ("Yavruları yolda kalınca anne kuğu çılgına döndü").
+9. Uzun: nesne/olay kancası ilk karede (Gustave'da kafes), 1,5–4. dk'da kısmi cevap, büyük cevap ve açık döngü sona; orijinalden kısa ve sıkı (orijinal 27 dk → biz 9–11 dk).
+10. Başlık soru + merak: "Herkesin Korktuğu Kuğu Aslında Ne Yapıyordu?" 77→81 puan, değişince dağıtım başladı. Önceki videonun başlık kalıbı tekrarlanmaz.
+
+**Yayın**
+11. Günde en çok 3 video; planlamadan önce vidIQ planlı listesi + Studio planlı listesi kontrol edilir (4. video kuğuyu 52 dk 2 izlenmede bekletti).
+12. İlk 1 saatte Shorts akışı başlamazsa önce kısıtlama kontrolü, sonra yedek başlık; silme/yeniden yükleme yok.
+
+**Bütçe referansı**: Veo Shorts ≈5 $ (4 klip + 1 kısa düzeltme), uzun karma ≈15–20 $.
+
 ## Bilgi doğruluğu (kanalın sözü: "her bilgi kaynaklı")
 
 - **Kasım 2026, 03 kirpi – Alo 174:** Bilgi kontrolcüsü "yaralı yaban hayvanı için Alo 174" önerdi, kabul edildi. Oysa 174 gıda şikâyet hattı. Hata yarasa videosunun kontrolünde ve web aramasıyla yakalandı. Kirpi videosu yeniden üretildi ve kullanıcıya ilk dosyayı yüklememesi söylendi.
@@ -657,3 +684,39 @@ Kling 2.5 turbo pro'da 'anne ağzında yavru taşıyor' 4 denemede: 2 kez güven
 
 ## 24.12.2026 01:03 — Gece yarısı yayını
 m31 anne rakun 00:14'te yayınlandı: 47 dk'da 10 görüntüleme, dağıtım ~10. dk'da durdu (izleyici yok). İlk saat sinyali ölçülemedi. Yayın saati 18:00 / 21:00; gece 23:30 sonrası yayın yapılmaz.
+
+## 24.12.2026 10:21 — İlk 1 saniyede geçme (m31 anne rakun)
+İzleyen %109 izledi ama %52 ilk saniyede geçti. Sebep: ilk 1,5 sn duran, ön cepheden, kameraya bakan poz (sel sıçraması geç), insan teması kenarda, görüntü ekranın ~%42'si (siyah bant + büyük yazı). Kural: 0. karede hareket halinde tehlike (su çarpıyor), kurtarıcı–hayvan teması kadrajın içinde, tam ekran 9:16, üst yazı küçük ve görüntünün üstünde. Viral kopyada orijinalin letterbox'ını kopyalama.
+
+## 24.12.2026 13:21 — Kling'de hırlayan köpek
+'snarl furiously / teeth bared' istemi canavar dişi (uzun sivri, fazla diş) üretiyor; 'starving, visible ribs' köpeği tuhaflaştırıyor. Hafif hırlama (dudak hafif kalkık, kulak geride) ve sıradan sokak köpeği tarifi kullan; açılış karesini önce kanal sahibine onaylat, sonra klip üret.
+
+## 24.12.2026 13:39 — ZORUNLU İLK 2 SANİYE KAPISI (kanal sahibi: 'biliyorsan neden ona göre yapmıyorsun')
+Her videoda, klip üretmeden ÖNCE açılış karesi, kurduktan sonra da video kanal sahibine gösterilmeden ÖNCE bu kapıdan geçer. Bir madde bile HAYIR ise video gösterilmez; sorun açıkça söylenir.
+1. Gerçek telefon görüntüsü gibi mi? (yapay parlaklık, plastik tüy, canavar diş, tuhaf vücut YOK)
+2. 0. karede hareket ve tehlike var mı?
+3. Tam ekran 9:16 mı? (siyah bant yok, yazı küçük ve yüzü kapatmıyor)
+4. Tek kahraman, kurtarıcıyla temas kadrajda mı? Kimse kameraya poz vermiyor mu?
+5. Orijinalin ilk 2 saniyesiyle kare kare karşılaştırıldı mı? (hikâye değil, ilk 2 sn)
+Öncelik sırası: ilk 2 saniye > gerçeklik > hikâye benzerliği. Yapay zekâ 1. maddeyi geçemiyorsa gerçek görüntü (Pexels CC0) kullanılır.
+
+
+## 24.12.2026 16:57 — Telefonda oynamayan video (m34)
+ffmpeg xfade + drawtext zinciri çıktıyı yuv444p / 'High 4:4:4 Predictive' yaptı; telefon 'Cihazınız bu dosya biçimini oynatamıyor' dedi. Her son kurguda -pix_fmt yuv420p -profile:v high -movflags +faststart kullan; göndermeden önce ffprobe ile pix_fmt=yuv420p doğrula.
+
+## 21-gustave tur 1 (25.12.2026 01:38)
+- Kaynak eşlemeye tırnaklı alıntı YALNIZ açılmış sayfanın metninden kopyalanır; arama aracının özeti alıntı sayılmaz (tur 1'de 4 sayfada olmayan alıntı çıktı).
+- Yabancı viralden gelen konuda senaryodan ÖNCE ana kaynak siteleri açılıyor mu bakılır; engelliyse izin istenir.
+- Tek kişinin sözü ya da tek ülkenin verisi cümlenin içinde "X'e göre / Y'de" diye söylenir.
+
+## Shorts dağıtım dersi — m34 kuğu (25.12.2026 16:58, kanal sahibi "bu dediklerini unutma")
+Kuğu: izlemeye devam %71, ortalama izleme %86, ama 20 saatte 1,9B; ikinci dalga gelmedi. Teşhis ve KESİN KURALLAR (her yeni Shorts'ta uygulanır):
+1. **Döngü:** son kare/son cümle ilk kareye bağlanır; hikâye sonda "kapanmaz". Hedef ortalama izleme ≥%100 (yeniden izleme). Kapanan hikâye (kurtarıldı, sarıldı, bitti) son saniyede başa dönen bir soruyla ya da açılış karesiyle birleştirilir.
+2. **İlk 2 saniye temiz:** ABONE OL düğmesi, el işareti, kalp, birden çok yazı yok. Yalnız hayvan + tek kısa soru/iddia. Abone çağrısı en erken ortadan sonra, küçük.
+3. **Konu:** son aylarda milyonlarca izlenmiş viral hikâyenin birebir kopyası seçilmez (izleyici görmüş, YouTube benzerini az dağıtır); az bilinen ama güçlü an seçilir. Remix yapılacaksa açı/son farklı olur.
+4. Ölçüm: her Shorts'ta ilk 1 sa, 3 sa ve 24 sa izlenme + ortalama izleme yüzdesi kaydedilir; %100 altı ve 3 saatte düzleşme = bu kurallardan biri ihlal edilmiş mi diye bakılır.
+5. Yayın: KARAR 25.12.2026 17:03 kanal sahibi 'bence 3 veya 4 devam' → günde 2'ye inilmez; günde 3 (stok elverirse 4) video sürer. Saatler 12:00 / 15:00 / 18:00 / 21:00 içinden; 4. video yalnız kanal sahibi onayıyla.
+- 25.12.2026 22:47 — Düzeltme önermeden önce bölüm 0 kurallarını tara: 'planlanmış video silinsin' önerisi kendi kuralımıza aykırıydı, kanal sahibi yakaladı. Planlanmış YouTube videosunda yalnız başlık, açıklama ve küçük resim değişir.
+- 25.12.2026 23:07 — Melo Shorts veri dersi (m34, Studio): sözlü 'çift tıkla/pati' kapanışı izleyicinin ~%35'ini son 4 sn'de kaybettirdi → kapanış sözlü çağrı olmaz, son cümle açılışa bağlanır. Merak çözüldükten (kurtarma) sonra 'bekleme/izleme' cümlesi koyma: −11 puan; kurtarmadan sonra en çok 1 kısa duygu cümlesi ve döngü cümlesi.
+- 25.12.2026 23:08 — Studio önerisi (m34): başlık sonucu veriyordu ('…Yavrusuna Götürdü') → Melo başlıkları sonucu saklar, soru/merak kurar. Sabit yorum evet/hayır sorusu yerine izleyicinin kendi anısını sorsun ('Sen hiç … yardım ettin mi? Yaz 👇'). m34 ile zUz4d-E2I8Q tutma grafikleri 3. günde karşılaştırılacak.
+- 25.12.2026 23:33 — 'Yerleşti' ≠ 'duyuluyor': efekt dosyalarının ilk saniyeleri çoğu zaman sessiz; efekte dosya içi başlangıç (ofs) ver ve videoda durakta seviyesini ölç.
