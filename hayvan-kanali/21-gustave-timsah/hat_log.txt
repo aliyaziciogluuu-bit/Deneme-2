@@ -1,1 +1,23 @@
 == 21-gustave-timsah: [out#0/rawvideo @ 0x55db9410bb00] Error closing file: Broken pipe
+   [KALDI] Bitmiş videoda anlatım = senaryo (cümle cümle) — 144/153 cümle birebir, toplam 24/1132 kelime farkı; large-v3 ikinci dinlemeyle doğrulanan: ['012', '024', '029', '033', '036', '037', '038', '064', '082', '136']
+   SONUÇ: 1 test KALDI, yükleme yapma.
+   fark: 003 fark=2 | Bir Nil timsahı. Afrika'da ondan büyük avcı yok. || 1000 nil timsah. Afrika'da ondan büyük avcı yok.
+   fark: 009 fark=1 | Sayının izini süreceğiz, suyun altına ineceğiz, kafesin başında bekleyeceğiz. || Sayının izin süreceğiz, suyun altına ineceğiz, kafesin başında bekleyeceğiz.
+   fark: 012 fark=2 | Burada Ruzizi Irmağı göle dökülüyor. || Burada Ruzi ziırmağa göle dökülüyor. || large-v3: Burada Ruzizi ırmağı göle dökülüyor.
+   fark: 021 fark=1 | Adı Patrice Faye. Sürüngenlere meraklı bir adamdı. || Adı Patrice Fay. Sürüngenlere meraklı bir adamdı.
+   fark: 024 fark=1 | Faye onu yıllarca izledi, anlatılanları tek tek not etti. || Fai onu yıllarca izledi. Anlatılanları tek tek not etti. || large-v3: Fay onu yıllarca izledi. Anlatılanları tek tek not etti.
+   fark: 029 fark=1 | Film iki bin dört yılında televizyonda yayınlandı. || Filmin 2004 yılında televizyonda yayınlandı. || large-v3: Film 2004 yılında televizyonda yayınlandı.
+   fark: 033 fark=1 | Üç yüz sayısı hiçbir zaman doğrulanmadı. || Üç üst sayısı hiçbir zaman doğrulanmadı. || large-v3: 300 sayısı hiçbir zaman doğrulanmadı.
+   fark: 035 fark=1 | Onu yıllarca izleyen Faye'in kendi sayısı çok daha küçük. || Onu yıllarca izleyen fayın kendi sayısı çok daha küçük.
+   fark: 036 fark=1 | Üstelik Faye yıllar önce yalnız bir yılda on yedi ölümü ona bağlamıştı. || Üstelik Fai yıllar önce yalnız bir yılda 17 ölümü ona bağlamıştı. || large-v3: Üstelik Fay, yıllar önce yalnız bir yılda 17 ölümü on
+   fark: 037 fark=1 | Toplam sayısını ve nedenini en sona saklayalım. || Toplam sayısını ve nedenini en son saklayalım. || large-v3: Toplam sayısını ve nedenini en sona saklayalım.
+   fark: 038 fark=4 | Bir timsah insanı neden av sayar? || Bitimsel insanı neden avsayar? || large-v3: Bir timsah insanı neden av sayar?
+   fark: 039 fark=1 | Cevap için önce avcının nasıl avlandığını görmen gerek. || Cevap için önce avcunun nasıl avlandığını görmen gerek.
+   fark: 064 fark=1 | O yüzden daha ağır ve büyük avlara yöneldiği düşünülüyor. || O yüzden daha ağır ve büyük avlara yönendiği düşünülüyor. || large-v3: O yüzden daha ağır ve büyük avlara yöneldiği düşünülüyor.
+   fark: 077 fark=1 | Ölümcül saldırıların çoğundan üç metreyi aşan timsahlar sorumlu. || Ölümcü saldırıların çoğundan 3 metreyi aşan timsahlar sorumlu.
+   fark: 082 fark=1 | Gustave için söylenen boy altı metreden fazla. || Gustav için söylenen boy o 6 metreden fazla. || large-v3: Gustav için söylenen boy 6 metreden fazla.
+   fark: 132 fark=1 | Doğum tahmini doğruysa bugün yetmiş yaşlarında olmalı. || Doğum tahmini doğruysa bugün 70 yaşlarında olmadı.
+   fark: 136 fark=1 | Yıllar sonra Faye kendi sayısını bir yazara anlattı. || Yıllar sonra Rafael kendi sayısını bir yazara anlattı. || large-v3: Yıllar sonra Fay, kendi sayısını bir yazara anlattı.
+   fark: 140 fark=1 | Altmış da tek bir adamın kaydı, ama yine korkunç bir sayı. || 60 da tek bir adamını kaydı. Ama yine korkunç bir sayı.
+   fark: 144 fark=1 | Alison Leslie'ye göre timsahlar zevk için öldürmez, acıkınca saldırır. || Ellison Leslie'ye göre timsahlar zevk için öldürmez, acıkınca saldırır.
+Bitti. Boş yer 36.8 GB.

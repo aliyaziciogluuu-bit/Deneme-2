@@ -22,10 +22,11 @@
  },
  "003": {
   "yazi": "Bir Nil timsahı. Afrika'da ondan büyük avcı yok.",
-  "duyulan": "1000 Nil timsahı. Afrika'da ondan büyük avcı yok.",
-  "hata": 1,
-  "sure": 3.24,
-  "uygun": true
+  "duyulan": "Bir Nil timsahı. Afrika'da ondan büyük avcı yok.",
+  "hata": 0,
+  "sure": 4.24,
+  "uygun": true,
+  "tek_basina": true
  },
  "004": {
   "yazi": "Adı Gustave; boyu için altı metreden fazla deniyor.",
@@ -275,10 +276,11 @@
  },
  "039": {
   "yazi": "Cevap için önce avcının nasıl avlandığını görmen gerek.",
-  "duyulan": "Cevap için önce avcunun nasıl avlandığını görmen gerek.",
-  "hata": 1,
-  "sure": 2.94,
-  "uygun": true
+  "duyulan": "Cevap için önce avcının nasıl avlandığını görmen gerek.",
+  "hata": 0,
+  "sure": 3.78,
+  "uygun": true,
+  "tek_basina": true
  },
  "040": {
   "yazi": "Akşam üstü, su durgun. Kıyıda hiçbir şey kıpırdamıyor gibi.",
@@ -542,10 +544,11 @@
  },
  "077": {
   "yazi": "Ölümcül saldırıların çoğundan üç metreyi aşan timsahlar sorumlu.",
-  "duyulan": "Ölümcü saldırıların çoğundan 3 metreyi aşan timsahlar sorumlu.",
-  "hata": 1,
-  "sure": 3.96,
-  "uygun": true
+  "duyulan": "Ölümcül saldırıların çoğundan 3 metreyi aşan timsahlar sorumlu.",
+  "hata": 0,
+  "sure": 4.16,
+  "uygun": true,
+  "tek_basina": true
  },
  "078": {
   "yazi": "Gustave için anlatılan boy bunun iki katı.",
@@ -928,10 +931,11 @@
  },
  "132": {
   "yazi": "Doğum tahmini doğruysa bugün yetmiş yaşlarında olmalı.",
-  "duyulan": "Doğum tahmini doğruysa bugün 70 yaşlarında olmadı.",
-  "hata": 1,
-  "sure": 3.3,
-  "uygun": true
+  "duyulan": "Doğum tahmini doğruysa bugün 70 yaşlarında olmalı.",
+  "hata": 0,
+  "sure": 4.25,
+  "uygun": true,
+  "tek_basina": true
  },
  "133": {
   "yazi": "Büyük timsah türlerinin en fazla yetmiş ile yüz yıl yaşayabildiği düşünülüyor.",
@@ -984,10 +988,11 @@
  },
  "140": {
   "yazi": "Altmış da tek bir adamın kaydı, ama yine korkunç bir sayı.",
-  "duyulan": "60 da tek bir adamını kaydı. Ama yine korkunç bir sayı.",
-  "hata": 1,
-  "sure": 3.28,
-  "uygun": true
+  "duyulan": "60 da tek bir adamın kaydı, ama yine korkunç bir sayı.",
+  "hata": 0,
+  "sure": 3.97,
+  "uygun": true,
+  "tek_basina": true
  },
  "141": {
   "yazi": "Aradaki fark nereden geliyor?",
