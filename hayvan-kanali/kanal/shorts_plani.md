@@ -515,3 +515,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 25.12.2026 17:03 — KARAR (kanal sahibi 'bence 3 veya 4 devam'): günde 2 video deneyi yapılmayacak; günde 3, stok elverirse 4 Shorts (12/15/18/21).
 - 25.12.2026 18:02 — HATIRLATMA: m27 tay 18:00 yayında; sabit yorum + başlık düzeltme hatırlatıldı (push).
 - 25.12.2026 18:38 — ÖLÇÜM m34 kuğu (≈21 sa): 2,0B (gerçek zamanlı 2.037/48 sa), normalden +537, 'diğer Shorts'lardan %36 yüksek', ort. izleme 0:24 (≈%86), izlemeye devam %71,6. Eğri: ilk 2 sa sıçrama, sonra yavaş ama düz olmayan artış (≈45/sa); 13. saatte küçük ikinci itiş. Tutma verisi 2 gün içinde.
+- 25.12.2026 21:03 — HATIRLATMA: serçe (jc8BN3rsWaw) 21:00 yayında; sabit yorum hatırlatıldı (push). Instagram Reel işleniyor (inProgress), sonra tekrar bakılacak.

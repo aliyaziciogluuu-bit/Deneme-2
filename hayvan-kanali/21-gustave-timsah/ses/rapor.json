@@ -323,11 +323,12 @@
   "uygun": true
  },
  "046": {
-  "yazi": "Üstelik acele etmiyor. Saatlerce, günlerce, hatta haftalarca bekleyebiliyor.",
-  "duyulan": "Üstelik acele etmiyor, saatlerce, günlerce, hatta haftalarca bekleyebiliyor.",
-  "hata": 1,
-  "sure": 6.14,
-  "uygun": true
+  "yazi": "Acele etmiyor. Saatlerce, günlerce, hatta haftalarca bekleyebiliyor.",
+  "duyulan": "Acele etmiyor, saatlerce, günlerce, hatta haftalarca bekleyebiliyor.",
+  "hata": 0,
+  "sure": 6.42,
+  "uygun": true,
+  "tek_basina": true
  },
  "047": {
   "yazi": "Tamamen hareketsiz kalırsa nefesini iki saate kadar tutabiliyor.",
@@ -859,10 +860,11 @@
  },
  "122": {
   "yazi": "İki bin on beşte onu bir hayvanı suya çekerken gördüğünü söyleyenler oldu.",
-  "duyulan": "2015'te onu bir hayvanın suya çekerken gördüğünü söyleyenler oldu.",
-  "hata": 1,
-  "sure": 4.22,
-  "uygun": true
+  "duyulan": "2015'te onu bir hayvanı suya çekerken gördüğünü söyleyenler oldu.",
+  "hata": 0,
+  "sure": 4.88,
+  "uygun": true,
+  "tek_basina": true
  },
  "123": {
   "yazi": "Ama bu görülme doğrulanmadı.",
