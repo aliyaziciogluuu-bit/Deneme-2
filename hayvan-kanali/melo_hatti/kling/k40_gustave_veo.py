@@ -44,8 +44,16 @@ J.update({
  "firtina": "Night storm at the river: heavy rain, flashes of lightning reveal a large steel cage trap on the muddy bank as the rising brown water surges against it and rocks it; "
             "then the image flickers, breaks into video static and cuts to black. No animals harmed, no people. Sound: rain, thunder, rushing water, electronic static at the end. No music, no speech.",
 })
+J.update({
+ "kursun2": "Close slow tracking shot along the back of a huge old Nile crocodile resting half out of the water on dark mud: among its grey-green armoured scutes there are three small round old scars, "
+            "completely healed, the same dark grey colour as the surrounding skin, slightly sunken like old dents, covered with skin and dried mud; nothing pink, nothing red, no blood, no open wound, no flesh. "
+            "Exactly one crocodile. No people. Natural overcast light. Sound: water dripping, mud squelching, insects. No music, no speech.",
+ "tasima2": "Tight close-up shot, camera low near the ground: only hands and forearms gripping thick ropes, no heads, no faces, no shoulders in frame; the ropes strain and pull "
+            "a very large rusty steel cage trap that slides slowly over wooden logs on a muddy lake shore toward the water, reeds behind. Focus on the cage bars, the ropes and the mud. "
+            "Documentary handheld look. Sound: ropes creaking, metal scraping, effort grunts (no words). No music, no speech.",
+})
 ad = sys.argv[1]
-inp = {"prompt": BASE + J[ad], "negative_prompt": NEG, "aspect_ratio": "16:9", "resolution": "1080p", "duration": 6, "generate_audio": True, "seed": 4001 + sorted(J).index(ad)}
+inp = {"prompt": BASE + J[ad], "negative_prompt": NEG, "aspect_ratio": "16:9", "resolution": "1080p", "duration": 6, "generate_audio": True, "seed": 4101 + sorted(J).index(ad)}
 d = req(API + "/models/google/veo-3.1-fast/predictions", {"input": inp})
 print("BASLADI", ad, d.get("id"), d.get("error") or d.get("detail"), flush=True)
 while d.get("status") not in ("succeeded", "failed", "canceled"):
