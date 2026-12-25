@@ -47,7 +47,7 @@ def kur(video: str):
         # 28 Kas: yükseltilmiş biçim (kelime altyazı + müzik) shorts.json'da tutulur; bekçi yeniden kurunca kaybolmasın.
         if ana_senaryo.get("uslup"):  # 25 Ara: Shorts ana videonun anlatım üslubunu taşır
             senaryo["uslup"] = ana_senaryo["uslup"]
-        for anahtar in ("altyazi_stili", "muzik"):
+        for anahtar in ("altyazi_stili", "muzik", "altyazi_ilk_gizle"):
             deger = sh.get(anahtar, tanim.get(anahtar))
             if deger:
                 senaryo[anahtar] = deger

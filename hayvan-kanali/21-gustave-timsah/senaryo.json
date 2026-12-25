@@ -180,10 +180,8 @@
      "yazi": "Afrika'da Nil timsahından büyük avcı yok."
     },
     {
-     "yazi": "Boyunun altı metreyi aştığı söyleniyor."
-    },
-    {
-     "yazi": "Saldırı kayıtları bin dokuz yüz seksen yediye uzanıyor."
+     "yazi": "Gustave'ın boyunun altı metreyi aştığı söyleniyor.",
+     "ses": "Güstav'ın boyunun altı metreyi aştığı söyleniyor."
     },
     {
      "yazi": "Kıyı köylerinde insanlar suya gitti, bazıları geri dönmedi."
@@ -351,7 +349,7 @@
      "yazi": "Karada kısa bir atılım yapabiliyor, ama asıl gücü suda."
     },
     {
-     "yazi": "Üstelik Nil timsahı obur bir hayvan değil."
+     "yazi": "Oysa Nil timsahı obur bir hayvan değil."
     },
     {
      "yazi": "O zaman Gustave neden insanların peşine düşsün?",
@@ -395,13 +393,16 @@
      "yazi": "Nedeni kötülük değil; bu timsah insanın hemen yanı başında yaşıyor."
     },
     {
+     "yazi": "Timsah zevk için öldürmez; avlanmak ya da kendini ve yuvasını korumak için saldırır."
+    },
+    {
      "yazi": "Aynı suya hem o iniyor hem insan."
     },
     {
      "yazi": "Saldırılar yüzerken, balık tutarken, ev işi yaparken kaydedilmiş."
     },
     {
-     "yazi": "Yani su kenarındaki en sıradan işler sırasında; bu yüzden yerel uyarılar önemli."
+     "yazi": "Yani tehlike, en sıradan işlerin ortasında geliyor. Yerel uyarılar bu yüzden önemli."
     },
     {
      "yazi": "Ölümcül saldırıların çoğundan üç metreyi aşan timsahlar sorumlu."
@@ -435,7 +436,7 @@
      "yazi": "Neredeyse bir minibüs boyunda, küçük bir araba ağırlığında."
     },
     {
-     "yazi": "Yalnız dikkat: kesin boyu ve ağırlığı bilinmiyor."
+     "yazi": "Ama kesin boyu ve ağırlığı bilinmiyor."
     },
     {
      "yazi": "Rakamlar gözle yapılan tahminler."
@@ -597,13 +598,14 @@
      "yazi": "Ne bir beden ne bir fotoğraf ortaya çıktı."
     },
     {
-     "yazi": "O tahmin doğruysa bugün seksenlerinde olmalı."
+     "yazi": "İki bin beşteki yaş tahmini doğruysa, Gustave bugün seksenlerinde.",
+     "ses": "İki bin beşteki yaş tahmini doğruysa, Güstav bugün seksenlerinde."
     },
     {
      "yazi": "Büyük timsah türlerinin en fazla yetmiş ile yüz yıl yaşayabildiği düşünülüyor."
     },
     {
-     "yazi": "Yani hâlâ yaşaması zor ama imkânsız değil; bunu gösteren kanıt da yok."
+     "yazi": "Yaşaması zor ama imkânsız değil. Yaşadığına dair kanıt da yok."
     }
    ]
   },
@@ -637,9 +639,6 @@
      "ses": "O yıllarda bölge savaştaydı; Güstav'ın ününde bunun da payı olabilir."
     },
     {
-     "yazi": "Timsah zevk için öldürmez; avlanmak ya da kendini ve yuvasını korumak için saldırır."
-    },
-    {
      "yazi": "Timsah gerçekti; fotoğrafı çekildi, yıllarca izlendi."
     },
     {
@@ -650,9 +649,6 @@
     },
     {
      "yazi": "Kafesteki o geceyi hâlâ kimse açıklayamıyor."
-    },
-    {
-     "yazi": "Ekip onu yakalayamadı."
     },
     {
      "yazi": "Geriye boş bir kafes ve büyük bir sayı kaldı."

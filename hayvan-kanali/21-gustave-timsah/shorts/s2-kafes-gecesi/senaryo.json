@@ -27,7 +27,7 @@
       "ad": "Kamera O Gece Çalışmadı 🐊 #shorts",
       "cumleler": [
         {
-          "yazi": "Dev timsah için kurulan kafes, sabah yarı batıktı."
+          "yazi": "Bu kafes dev bir timsah için kuruldu."
         },
         {
           "yazi": "Yaklaşık dokuz metrelik bir kafesti."
@@ -54,5 +54,6 @@
       ]
     }
   ],
-  "uslup": "Turkish nature documentary narrator, like a famous TV documentary voice, deep, warm, slow and confident, natural breathing, native Istanbul Turkish"
+  "uslup": "Turkish nature documentary narrator, like a famous TV documentary voice, deep, warm, slow and confident, natural breathing, native Istanbul Turkish",
+  "altyazi_ilk_gizle": 2.0
 }

@@ -36,7 +36,7 @@
     {
      "yazi": "Hepsinin tek timsaha ait olması da şüpheli.",
      "gorsel": "kapak_gustave",
-     "klip": "koy"
+     "klip": "px_gunesli_0"
     },
     {
      "yazi": "Onu yıllarca izleyen adamın sayısı çok daha küçük.",
@@ -46,10 +46,11 @@
     {
      "yazi": "Tam videosu kanalımızda.",
      "gorsel": "kapak_gustave",
-     "klip": "dev_a"
+     "klip": "dev_b"
     }
    ],
-   "beyan": "Canlandırmalar yapay zekâyla üretildi; gerçek timsah görüntüleri Gustave'a ait değildir. Seslendirme yapay zekâ ile yapılmıştır."
+   "beyan": "Canlandırmalar yapay zekâyla üretildi; gerçek timsah görüntüleri Gustave'a ait değildir. Seslendirme yapay zekâ ile yapılmıştır.",
+   "ozgunluk": "Viral Gustave videoları sayıyı tekrarlar; bizde sayının doğrulanmadığı ve izleyen adamın sayısının çok daha küçük olduğu söylenir (cevap uzun videoda). Döngü: görsel döngü: ilk ve son klip aynı (dev_b)."
   },
   {
    "ad": "s2-kafes-gecesi",
@@ -69,9 +70,9 @@
    "ilgili_video": "Gustave: Bu Dev Timsah Gerçekten 300 İnsanı Öldürdü mü?",
    "cumleler": [
     {
-     "yazi": "Dev timsah için kurulan kafes, sabah yarı batıktı.",
+     "yazi": "Bu kafes dev bir timsah için kuruldu.",
      "gorsel": "kapak_gustave",
-     "klip": "kafes_a"
+     "klip": "gece_a"
     },
     {
      "yazi": "Yaklaşık dokuz metrelik bir kafesti.",
@@ -107,10 +108,12 @@
     {
      "yazi": "Tam videosu kanalımızda.",
      "gorsel": "kapak_gustave",
-     "klip": "dev_a"
+     "klip": "gece_a"
     }
    ],
-   "beyan": "Canlandırmalar yapay zekâyla üretildi; gerçek timsah görüntüleri Gustave'a ait değildir. Seslendirme yapay zekâ ile yapılmıştır."
+   "beyan": "Canlandırmalar yapay zekâyla üretildi; gerçek timsah görüntüleri Gustave'a ait değildir. Seslendirme yapay zekâ ile yapılmıştır.",
+   "ozgunluk": "Viral videolar 'insan yiyen timsah'a odaklanır; bizde yakalama girişiminin son gecesi ve kaybolan keçi anlatılır. Döngü: görsel döngü: ilk ve son klip aynı (gece_a)."
   }
- ]
+ ],
+ "altyazi_ilk_gizle": 2.0
 }

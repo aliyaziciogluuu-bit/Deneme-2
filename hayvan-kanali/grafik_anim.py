@@ -524,6 +524,8 @@ def ust_kart(cikti_dir, buyuk, alt, ad, uzerine=None, sure=4.0, konum="sol"):
                         f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}", str(kd / "a%04d.png")], check=True)
     import re
     sayi = re.search(r"\d+", buyuk)
+    if re.fullmatch(r"(19|20)\d\d", buyuk.strip()):  # 25.12 KK: yıl sayılmaz (ara karede 1491, 1929 görünüyordu)
+        sayi = None
     olay = [(0.2, "vuh")]
     son = {}
     for i in range(n):

@@ -851,6 +851,8 @@ class Sahne:
             return kare
         a = next((a for a in self.alt if a["bas"] <= t < a["bit"]), None)
         gizle = self.senaryo.get("altyazi_gizle")  # 15.12.2026: kendi yazısı olan kart/haritada altyazı kartın etiketini örtmesin
+        if a and DIKEY and t < float(self.senaryo.get("altyazi_ilk_gizle", 0)):  # 25.12: Shorts 5b, ilk 2 sn yalnız üst yazı
+            a = None
         if a and gizle and not DIKEY:
             c = next((c for c in self.plan if c["bas"] <= t < c["bit"]), None)
             if c and (c.get("klip") in gizle or c.get("gorsel") in gizle):

@@ -52,10 +52,6 @@
   },
   {
    "n": 1,
-   "klip": "gr_c5"
-  },
-  {
-   "n": 1,
    "klip": "koy"
   },
   {
@@ -173,7 +169,7 @@
   },
   {
    "n": 1,
-   "klip": "px_aygir_b_0"
+   "klip": "px_havadan_a_1"
   },
   {
    "n": 1,
@@ -201,7 +197,7 @@
   },
   {
    "n": 1,
-   "klip": "px_havadan_a_1"
+   "klip": "px_havadan_b_1"
   },
   {
    "n": 1,
@@ -244,14 +240,7 @@
   },
   {
    "n": 1,
-   "gorseller": [
-    {
-     "klip": "firlama_a"
-    },
-    {
-     "klip": "firlama_b"
-    }
-   ]
+   "klip": "firlama_a"
   },
   {
    "n": 1,
@@ -316,7 +305,7 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "px_aygir_b_1"
+     "klip": "px_aygir_b_0"
     },
     {
      "klip": "px_aygir_a_1"
@@ -328,7 +317,7 @@
   },
   {
    "n": 1,
-   "klip": "px_havadan_b_1"
+   "klip": "px_gun_batimi_2"
   },
   {
    "n": 1,
@@ -340,11 +329,15 @@
   },
   {
    "n": 1,
-   "klip": "px_gun_batimi_2"
+   "klip": "px_havadan_a_3"
   },
   {
    "n": 1,
    "klip": "px_balikci_a_1"
+  },
+  {
+   "n": 1,
+   "klip": "px_kumda_1"
   },
   {
    "n": 1,
@@ -370,11 +363,11 @@
   },
   {
    "n": 1,
-   "klip": "px_havadan_a_3"
+   "klip": "px_havadan_a_0"
   },
   {
    "n": 1,
-   "klip": "px_kumda_1"
+   "klip": "px_gunesli_2"
   },
   {
    "n": 1,
@@ -396,7 +389,7 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "px_gunesli_2"
+     "klip": "px_safari_1"
     },
     {
      "klip": "dev_a"
@@ -405,7 +398,7 @@
   },
   {
    "n": 1,
-   "klip": "px_safari_1"
+   "klip": "px_yuruyen_3"
   },
   {
    "n": 1,
@@ -417,7 +410,7 @@
   },
   {
    "n": 1,
-   "klip": "px_yuruyen_3"
+   "klip": "px_kiyida_3"
   },
   {
    "n": 1,
@@ -429,7 +422,7 @@
   },
   {
    "n": 1,
-   "klip": "px_kiyida_3"
+   "klip": "px_kumda_0"
   },
   {
    "n": 1,
@@ -437,11 +430,11 @@
   },
   {
    "n": 1,
-   "klip": "px_kumda_0"
+   "klip": "px_gunesli_0"
   },
   {
    "n": 1,
-   "klip": "px_aygir_b_2"
+   "klip": "px_havadan_b_2"
   },
   {
    "n": 1,
@@ -449,7 +442,7 @@
   },
   {
    "n": 1,
-   "klip": "px_havadan_a_0"
+   "klip": "px_gun_batimi_1"
   },
   {
    "n": 1,
@@ -469,11 +462,7 @@
   },
   {
    "n": 1,
-   "klip": "px_gun_batimi_1"
-  },
-  {
-   "n": 1,
-   "klip": "px_havadan_b_2"
+   "klip": "px_gun_batimi_2"
   },
   {
    "n": 1,
@@ -481,7 +470,11 @@
   },
   {
    "n": 1,
-   "klip": "px_gun_batimi_2"
+   "klip": "px_havadan_a_2"
+  },
+  {
+   "n": 1,
+   "klip": "px_havadan_b_3"
   },
   {
    "n": 1,
@@ -517,7 +510,7 @@
   },
   {
    "n": 1,
-   "klip": "px_aygir_b_3"
+   "klip": "px_gun_batimi_0"
   },
   {
    "n": 1,
@@ -541,7 +534,7 @@
   },
   {
    "n": 1,
-   "klip": "px_havadan_a_2"
+   "klip": "px_havadan_a_3"
   },
   {
    "n": 1,
@@ -565,11 +558,11 @@
   },
   {
    "n": 1,
-   "klip": "px_gunesli_0"
+   "klip": "px_safari_3"
   },
   {
    "n": 1,
-   "klip": "px_havadan_b_3"
+   "klip": "px_havadan_b_4"
   },
   {
    "n": 1,
@@ -577,7 +570,7 @@
   },
   {
    "n": 1,
-   "klip": "px_gun_batimi_0"
+   "klip": "px_gun_batimi_1"
   },
   {
    "n": 1,
@@ -589,7 +582,7 @@
   },
   {
    "n": 1,
-   "klip": "px_safari_3"
+   "klip": "px_yuruyen_4"
   },
   {
    "n": 1,
@@ -597,7 +590,7 @@
   },
   {
    "n": 1,
-   "klip": "px_aygir_b_4"
+   "klip": "px_havadan_a_0"
   },
   {
    "n": 1,
@@ -613,7 +606,7 @@
   },
   {
    "n": 1,
-   "klip": "px_yuruyen_4"
+   "klip": "px_kiyida_4"
   },
   {
    "n": 1,
@@ -621,11 +614,7 @@
   },
   {
    "n": 1,
-   "klip": "px_havadan_a_3"
-  },
-  {
-   "n": 1,
-   "klip": "px_kiyida_4"
+   "klip": "px_havadan_b_0"
   },
   {
    "n": 1,
@@ -637,15 +626,11 @@
   },
   {
    "n": 1,
-   "klip": "px_gun_batimi_1"
+   "klip": "px_gun_batimi_2"
   },
   {
    "n": 1,
    "klip": "kafes_b"
-  },
-  {
-   "n": 1,
-   "klip": "gozler_a"
   },
   {
    "n": 1,
@@ -659,16 +644,16 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "px_havadan_b_4"
+     "klip": "px_gun_batimi_0"
     },
     {
-     "klip": "px_gun_batimi_2"
+     "klip": "px_havadan_a_1"
     },
     {
-     "klip": "px_aygir_b_5"
+     "klip": "px_havadan_b_1"
     },
     {
-     "klip": "px_havadan_a_0"
+     "klip": "px_gun_batimi_1"
     }
    ]
   }
