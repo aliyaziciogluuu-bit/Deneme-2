@@ -456,10 +456,11 @@
  },
  "065": {
   "yazi": "Su aygırı, manda ve ne yazık ki insan.",
-  "duyulan": "Su aygırığı, manda ve ne yazık ki insan.",
-  "hata": 1,
-  "sure": 3.36,
-  "uygun": true
+  "duyulan": "Su aygırı, manda ve ne yazık ki insan.",
+  "hata": 0,
+  "sure": 4.74,
+  "uygun": true,
+  "tek_basina": true
  },
  "066": {
   "yazi": "Elbette bu bir açıklama denemesi, kanıtlanmış bir gerçek değil.",
@@ -1009,10 +1010,11 @@
  },
  "144": {
   "yazi": "Alison Leslie'ye göre timsahlar zevk için öldürmez, acıkınca saldırır.",
-  "duyulan": "Alison Leslie'ye göre timsahlar zevk için öldürmez, acıkınca saldırır.",
+  "duyulan": "Allison Leslie'ye göre timsahlar zevk için öldürmez, acıkınca saldırır.",
   "hata": 0,
-  "sure": 4.88,
-  "uygun": true
+  "sure": 5.36,
+  "uygun": true,
+  "tek_basina": true
  },
  "145": {
   "yazi": "Timsah gerçekti; fotoğrafı çekildi, yıllarca izlendi.",
