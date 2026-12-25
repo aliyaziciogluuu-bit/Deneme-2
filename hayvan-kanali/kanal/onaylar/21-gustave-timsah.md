@@ -15,3 +15,4 @@
 
 ## Tur 3 — 25.12.2026 19:37
 - Bilgi kontrolü: ONAY (doğruluk 8, güvenlik 8). Küçük öneriler (engel değil): kaynaklara Crocodile attack (Wikipedia) eklensin; 'İki bin beşteki tahmine göre Gustave yaşıyorsa bugün seksenlerinde.'; 'o yıllarda' → 'doksanlarda'; kaynak_eslesme.md eski numaralar; sabit yoruma somut uyarı.
+- Metin editörü: RET (kanca 8, anlatım 7, başlık 8, shorts 6). Tek engel: s2 ilk karesi sazlık (gece_a 0. kare Veo başlangıç karesi) → döngü ve temiz açılış bozuk. Öneriler: 'zevk için öldürmez' silinsin ya da 'Saldırıların arkasında çoğunlukla av ya da savunma var.'; 'Üstelik acele etmiyor' → 'Acele etmiyor.'; 'Yerel uyarılar…' havada; kaynak listesine Crocodile attack + NatGeo 2005; 'yüzerken…' cümlesine Güney Afrika atfı.
