@@ -35,22 +35,22 @@ def main():
             if not hedef:  # 25.12 KK tur 4: 'ırmağ' hiç eşleşmemişti, sessizce geçmesin
                 sys.exit(f"HATA: '{o['kelime']}' hiçbir cümleye yerleşmedi ({o['ad']})")
         for i in hedef:
-            olaylar.append((o["ad"], max(cumleler[i]["bas"] + o.get("t", 0.0), 0), o.get("db", -10), o.get("sure", 5)))
+            olaylar.append((o["ad"], max(cumleler[i]["bas"] + o.get("t", 0.0), 0), o.get("db", -10), o.get("sure", 5), o.get("ofs", 0)))
     girdi = ["-stream_loop", "-1", "-i", str((k / ay["muzik"]).resolve())]
-    filtre = [f"[0:a]aresample=48000,aformat=channel_layouts=stereo,volume={ay.get('muzik_db', -6)}dB,atrim=0:{toplam:.2f}"
+    filtre = [f"[0:a]aresample=48000,aformat=channel_layouts=stereo,{ay['muzik_filtre'] + ',' if ay.get('muzik_filtre') else ''}volume={ay.get('muzik_db', -6)}dB,atrim=0:{toplam:.2f}"
               + (f",volume='if(lt(t,{cumleler[-1]['bit']:.2f}),1,min(1+{10 ** (ay['son_db'] / 20) - 1:.3f}*(t-{cumleler[-1]['bit']:.2f})/1.5,{10 ** (ay['son_db'] / 20):.3f}))':eval=frame" if ay.get("son_db") else "")
               + "[m]"]  # son_db: anlatım bitince müzik yükselir (25.12 KK tur 4: final çok kısıktı)
-    for j, (ad, t, db, sure) in enumerate(olaylar, start=1):
+    for j, (ad, t, db, sure, ofs) in enumerate(olaylar, start=1):
         girdi += ["-i", str(EFEKT / ad)]
         ms = int(t * 1000)
-        filtre.append(f"[{j}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{sure},afade=t=in:d=0.4,"
+        filtre.append(f"[{j}:a]aresample=48000,aformat=channel_layouts=stereo,atrim={ofs}:{ofs + sure},asetpts=PTS-STARTPTS,afade=t=in:d=0.4,"
                       f"afade=t=out:st={max(sure - 1.0, 0)}:d=1.0,volume={db}dB,adelay={ms}|{ms}[e{j}]")
     filtre.append("[m]" + "".join(f"[e{j}]" for j in range(1, len(olaylar) + 1))
                   + f"amix=inputs={len(olaylar) + 1}:duration=first:normalize=0,atrim=0:{toplam:.2f}[a]")
     cikti = k / "footage" / "ambiyans.wav"
     subprocess.run(["ffmpeg", "-v", "error", "-y", *girdi, "-filter_complex", ";".join(filtre), "-map", "[a]", str(cikti)], check=True)
     print(f"{cikti}: {toplam:.0f} sn, {len(olaylar)} olay sesi")
-    for ad, t, db, _ in olaylar:
+    for ad, t, db, _, _o in olaylar:
         print(f"  {t:7.1f} sn  {ad}  {db} dB")
 
 

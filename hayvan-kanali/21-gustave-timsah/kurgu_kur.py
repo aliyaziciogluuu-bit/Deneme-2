@@ -44,11 +44,13 @@ PX_SINIR = {"balikci_b": 8.0, "safari": 14.5}  # safari: 15. sn sonrası sol alt
 # kategori → Pexels kaynakları (sırayla dönülür)
 KATEGORI = {
     # 25.12 KK: yuzen (su varanı), kuyruk (gharial), yakin (aligatör), yukaridan (tuzlu su timsahı), agiz/dogal (tür belirsiz) çıkarıldı
-    "T": ["kumda", "safari", "yuruyen", "kiyida"],  # 25.12 KK tur 3: gunesli (kırmızı toprak, çiftlik görünümü) çıktı                       # karada timsah
+    "T": ["kumda", "safari", "kiyida"],  # 25.12 KK tur 5: gri yuruyen çıktı
+     # 25.12 KK tur 3: gunesli (kırmızı toprak, çiftlik görünümü) çıktı                       # karada timsah
     "S": ["safari", "irmak_a", "sualti", "irmak_b", "gozler_b", "irmak_c", "sualti_b", "irmak_d", "gozler_d"],                    # suda timsah (Veo parçaları da)
     "Y": ["kumda", "dev_a", "gozler_a", "dev_b", "dev_c", "gozler_c"],                                   # yakın plan
     "K": ["balikci_a", "balikci_b", "havadan_b"],  # 25.12 KK tur 4: gün batımı ve havadan_a çok dönüyordu                     # göl ve insanlar (uzak)
-    "M": ["havadan_a", "havadan_b", "gun_batimi"],  # aygir_b çıktı (KK: hayvanat bahçesi görünümü ilgisiz cümlelerde)                       # manzara
+    "M": ["havadan_a", "havadan_b"],  # 25.12 KK tur 5: gun_batimi 7 kez dönüyordu
+     # aygir_b çıktı (KK: hayvanat bahçesi görünümü ilgisiz cümlelerde)                       # manzara
     "A": ["aygir_a", "manda"],  # aygir_b çıktı (hayvanat bahçesi)                                            # av hayvanları
 }
 # rakam kartları: cümle → (büyük, alt, arka plan parçası)

@@ -44,13 +44,14 @@
      "klip": "fener_a"
     },
     {
-     "yazi": "Tam videosu kanalımızda.",
+     "yazi": "Ve bugün hâlâ herkes aynı şeyi söylüyor:",
      "gorsel": "kapak_gustave",
      "klip": "dev_b"
     }
    ],
    "beyan": "Canlandırmalar yapay zekâyla üretildi; gerçek timsah görüntüleri Gustave'a ait değildir. Seslendirme yapay zekâ ile yapılmıştır.",
-   "ozgunluk": "Viral Gustave videoları sayıyı tekrarlar; bizde sayının doğrulanmadığı ve izleyen adamın sayısının çok daha küçük olduğu söylenir (cevap uzun videoda). Döngü: görsel döngü: ilk ve son klip aynı (dev_b)."
+   "ozgunluk": "Viral Gustave videoları sayıyı tekrarlar; bizde sayının doğrulanmadığı ve izleyen adamın sayısının çok daha küçük olduğu söylenir (cevap uzun videoda). Döngü: görsel döngü: ilk ve son klip aynı (dev_b).",
+   "dongu": true
   },
   {
    "ad": "s2-kafes-gecesi",
@@ -106,13 +107,14 @@
      "klip": "firtina_b"
     },
     {
-     "yazi": "Tam videosu kanalımızda.",
+     "yazi": "Peki bütün bunlar nasıl başlamıştı?",
      "gorsel": "kapak_gustave",
      "klip": "gece_a"
     }
    ],
    "beyan": "Canlandırmalar yapay zekâyla üretildi; gerçek timsah görüntüleri Gustave'a ait değildir. Seslendirme yapay zekâ ile yapılmıştır.",
-   "ozgunluk": "Viral videolar 'insan yiyen timsah'a odaklanır; bizde yakalama girişiminin son gecesi ve kaybolan keçi anlatılır. Döngü: görsel döngü: ilk ve son klip aynı (gece_a)."
+   "ozgunluk": "Viral videolar 'insan yiyen timsah'a odaklanır; bizde yakalama girişiminin son gecesi ve kaybolan keçi anlatılır. Döngü: görsel döngü: ilk ve son klip aynı (gece_a).",
+   "dongu": true
   }
  ],
  "altyazi_ilk_gizle": 2.0
