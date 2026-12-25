@@ -3,70 +3,70 @@
   "yazi": "Fırtınalı bir gecenin sabahında, dev bir kafes yarı batık bulundu.",
   "duyulan": "Fırtınalı bir gecenin sabahında dev bir kafes yarı batık bulundu.",
   "hata": 0,
-  "sure": 4.76,
+  "sure": 5.26,
   "uygun": true
  },
  "001": {
   "yazi": "Burundi'de tek bir hayvan için kurulmuştu.",
   "duyulan": "Burundi'de tek bir hayvan için kurulmuştu.",
   "hata": 0,
-  "sure": 2.58,
+  "sure": 2.66,
   "uygun": true
  },
  "002": {
   "yazi": "Gustave adlı dev bir Nil timsahı için.",
-  "duyulan": "Gustav adlı dev bir Nilt imsahı için.",
+  "duyulan": "Gustav adlı dev bir nil timsahı için.",
   "hata": 0,
-  "sure": 3.08,
+  "sure": 2.9,
   "uygun": true
  },
  "003": {
   "yazi": "Ona üç yüze yakın can yazıldı.",
-  "duyulan": "Ona 300'e yakın can yazıldı.",
+  "duyulan": "Ona üç yüze yakın can yazıldı.",
   "hata": 0,
-  "sure": 1.96,
+  "sure": 2.42,
   "uygun": true
  },
  "004": {
   "yazi": "Ama bu sayı hiçbir zaman doğrulanmadı.",
   "duyulan": "ama bu sayı hiçbir zaman doğrulanmadı.",
   "hata": 0,
-  "sure": 2.58,
+  "sure": 2.74,
   "uygun": true
  },
  "005": {
   "yazi": "Peki gerçekte kaç kişiydi? O gece kafeste ne oldu?",
   "duyulan": "Peki gerçekte kaç kişiydi? O gece kafeste ne oldu?",
   "hata": 0,
-  "sure": 3.98,
+  "sure": 3.92,
   "uygun": true
  },
  "006": {
   "yazi": "Afrika'da Nil timsahından büyük avcı yok.",
   "duyulan": "Afrika'da Nil timsahından büyük avcı yok.",
   "hata": 0,
-  "sure": 2.78,
+  "sure": 2.94,
   "uygun": true
  },
  "007": {
   "yazi": "Gustave'ın boyunun altı metreyi aştığı söyleniyor.",
-  "duyulan": "boyunun 6 metreyi aştığı söyleniyor.",
+  "duyulan": "Gustav'ın boyunun 6 metreyi aştığı söyleniyor.",
   "hata": 0,
-  "sure": 2.64,
+  "sure": 3.02,
   "uygun": true
  },
  "008": {
   "yazi": "Kıyı köylerinde insanlar suya gitti, bazıları geri dönmedi.",
   "duyulan": "Kıyı köylerinde insanlar suya gitti, bazıları geri dönmedi.",
   "hata": 0,
-  "sure": 4.4,
+  "sure": 4.16,
   "uygun": true
  },
  "009": {
   "yazi": "Kafesi aklında tut.",
   "duyulan": "kafesi aklında tut.",
   "hata": 0,
-  "sure": 1.41,
+  "sure": 1.33,
   "uygun": true
  },
  "010": {
@@ -395,7 +395,7 @@
  "056": {
   "yazi": "Oysa Nil timsahı obur bir hayvan değil.",
   "duyulan": "Üstelik nil timsahı obur bir hayvan değil.",
-  "hata": 0,
+  "hata": 1,
   "sure": 2.64,
   "uygun": true
  },
@@ -408,39 +408,37 @@
  },
  "058": {
   "yazi": "Faye'e göre cevap onun koca gövdesindeydi.",
-  "duyulan": "Fa'ya göre cevap onun koca gövdesindeydi.",
+  "duyulan": "Faye göre cevap onun koca gövdesindeydi.",
   "hata": 0,
-  "sure": 3.43,
-  "uygun": true,
-  "tek_basina": true
+  "sure": 3.58,
+  "uygun": true
  },
  "059": {
   "yazi": "Burundi'deki öteki timsahların yaklaşık üç katıydı, deniyordu.",
-  "duyulan": "Brondi'deki öteki timsahların yaklaşık üç katıydı deniyordu.",
-  "hata": 1,
-  "sure": 4.2,
+  "duyulan": "Burundi'deki öteki timsahların yaklaşık üç katıydı, deniyordu.",
+  "hata": 0,
+  "sure": 4.82,
   "uygun": true
  },
  "060": {
   "yazi": "Hızlı balıkları ve küçük hayvanları yakalamakta zorlanıyordu.",
   "duyulan": "hızlı balıkları ve küçük hayvanları yakalamakta zorlanıyordu.",
   "hata": 0,
-  "sure": 3.14,
+  "sure": 3.62,
   "uygun": true
  },
  "061": {
   "yazi": "O yüzden daha ağır ve büyük avlara yöneldiği düşünülüyor.",
-  "duyulan": "O yüzden daha ağır ve büyük avlara yöneldiği düşünülüyor.",
+  "duyulan": "o yüzden daha ağır ve büyük avlara yöneldiği düşünülüyor.",
   "hata": 0,
-  "sure": 4.82,
-  "uygun": true,
-  "tek_basina": true
+  "sure": 4.02,
+  "uygun": true
  },
  "062": {
   "yazi": "Su aygırı, manda ve ne yazık ki insan.",
-  "duyulan": "Su aygırı, manda ve ne yazık ki insan.",
+  "duyulan": "Suaygırı, manda ve ne yazık ki insan.",
   "hata": 0,
-  "sure": 4.04,
+  "sure": 3.8,
   "uygun": true
  },
  "063": {
@@ -454,163 +452,161 @@
   "yazi": "Gustave tek başına bir istisna da değil.",
   "duyulan": "Gustav tek başına bir istisna da değil.",
   "hata": 0,
-  "sure": 2.44,
+  "sure": 2.38,
   "uygun": true
  },
  "065": {
   "yazi": "Afrika'da Nil timsahlarının her yıl yüzlerce insanı öldürdüğü tahmin ediliyor.",
-  "duyulan": "Afrika'da nil timsahlarının her yıl yüzlerce insanı öldürdüğü tahmin ediliyor.",
+  "duyulan": "Afrika'da Nil timsahlarının her yıl yüzlerce insanı öldürdüğü tahmin ediliyor.",
   "hata": 0,
-  "sure": 5.22,
+  "sure": 5.38,
   "uygun": true
  },
  "066": {
   "yazi": "Saldırıların çoğu kayıtlara hiç geçmiyor.",
-  "duyulan": "Saldırıların çoğu kayıtlara hiç geçmiyor.",
+  "duyulan": "saldırıların çoğu kayıtlara hiç geçmiyor.",
   "hata": 0,
-  "sure": 2.56,
+  "sure": 2.84,
   "uygun": true
  },
  "067": {
   "yazi": "Nedeni kötülük değil; bu timsah insanın hemen yanı başında yaşıyor.",
-  "duyulan": "Nedeni kötülük değil, bu timsa insanın hemen yanı başında yaşıyor.",
-  "hata": 1,
-  "sure": 4.3,
+  "duyulan": "Nedeni kötülük değil, bu timsah insanın hemen yanı başında yaşıyor.",
+  "hata": 0,
+  "sure": 4.24,
   "uygun": true
  },
  "068": {
   "yazi": "Timsah zevk için öldürmez; avlanmak ya da kendini ve yuvasını korumak için saldırır.",
   "duyulan": "Timsah zevk için öldürmez, avlanmak ya da kendini ve yuvasını korumak için saldırır.",
   "hata": 0,
-  "sure": 5.54,
+  "sure": 5.68,
   "uygun": true
  },
  "069": {
   "yazi": "Aynı suya hem o iniyor hem insan.",
   "duyulan": "Aynı suya hem o iniyor, hem insan.",
   "hata": 0,
-  "sure": 2.96,
+  "sure": 2.94,
   "uygun": true
  },
  "070": {
   "yazi": "Saldırılar yüzerken, balık tutarken, ev işi yaparken kaydedilmiş.",
-  "duyulan": "Saldırılar, yüzerken, balık tutarken, ev işi yaparken kaydedilmiş.",
+  "duyulan": "Saldırılar yüzerken, balık tutarken, ev işi yaparken kaydedilmiş.",
   "hata": 0,
-  "sure": 4.92,
-  "uygun": true,
-  "tek_basina": true
+  "sure": 4.98,
+  "uygun": true
  },
  "071": {
   "yazi": "Yani tehlike, en sıradan işlerin ortasında geliyor. Yerel uyarılar bu yüzden önemli.",
-  "duyulan": "Yani su kenarındaki en sıradan işler sırasında. Bu yüzden yerel uyarılar önemli.",
+  "duyulan": "Yani tehlike en sıradan işlerin ortasında geliyor. Yerel uyarılar bu yüzden önemli.",
   "hata": 0,
-  "sure": 6.84,
-  "uygun": true,
-  "tek_basina": true
+  "sure": 6.32,
+  "uygun": true
  },
  "072": {
   "yazi": "Ölümcül saldırıların çoğundan üç metreyi aşan timsahlar sorumlu.",
-  "duyulan": "Ülümcül saldırıların çoğundan 3 metreyi aşan timsahlar sorumlu.",
-  "hata": 1,
-  "sure": 4.22,
+  "duyulan": "ölümcül saldırıların çoğundan 3 metreyi aşan timsahlar sorumlu.",
+  "hata": 0,
+  "sure": 4.46,
   "uygun": true
  },
  "073": {
   "yazi": "Gustave için anlatılan boy bunun iki katı.",
-  "duyulan": "GÜSLAV İÇİN ANLATILAN BOY BUNUN İKİ KATI",
-  "hata": 1,
-  "sure": 2.9,
+  "duyulan": "Gustav için anlatılan boy bunun iki katı.",
+  "hata": 0,
+  "sure": 2.66,
   "uygun": true
  },
  "074": {
   "yazi": "Gerçekten o kadar büyük mü?",
   "duyulan": "Gerçekten o kadar büyük mü?",
   "hata": 0,
-  "sure": 1.77,
+  "sure": 1.7,
   "uygun": true
  },
  "075": {
   "yazi": "Sıradan bir erkek Nil timsahı üç buçuk ile beş metre arasında.",
   "duyulan": "Sıradan bir erkek Nil timsahı 3,5 ila 5 metre arasında.",
   "hata": 0,
-  "sure": 4.14,
+  "sure": 4.64,
   "uygun": true
  },
  "076": {
   "yazi": "Ağırlığı birkaç yüz kilodan yedi yüz elli kiloya kadar çıkıyor.",
-  "duyulan": "ağırlığı birkaç yüz kilodan 750 kiloya kadar çıkıyor.",
+  "duyulan": "Ağırlığı birkaç yüz kilodan 750 kiloya kadar çıkıyor.",
   "hata": 0,
-  "sure": 3.8,
+  "sure": 3.94,
   "uygun": true
  },
  "077": {
   "yazi": "Gustave için tahmin edilen boy bunun da üstünde.",
-  "duyulan": "Gustav için tahmin edilen boy, bunun da üstünde.",
+  "duyulan": "Gustav için tahmin edilen boy bunun da üstünde.",
   "hata": 0,
-  "sure": 2.86,
+  "sure": 3.18,
   "uygun": true
  },
  "078": {
   "yazi": "Ağırlığı için de dokuz yüz kilonun üstü tahmin ediliyor.",
-  "duyulan": "ağırlığı için de 900 kilonun üstü tahmin ediliyor.",
+  "duyulan": "ağırlığı içinde 900 kilonun üstü tahmin ediliyor.",
   "hata": 0,
-  "sure": 3.52,
+  "sure": 3.5,
   "uygun": true
  },
  "079": {
   "yazi": "Neredeyse bir minibüs boyunda, küçük bir araba ağırlığında.",
-  "duyulan": "Neredeyse bir minibüs boyunda, küçük bir araba ağırlığında.",
+  "duyulan": "neredeyse bir minibüs boyunda, küçük bir araba ağırlığında.",
   "hata": 0,
-  "sure": 3.52,
+  "sure": 3.8,
   "uygun": true
  },
  "080": {
   "yazi": "Ama kesin boyu ve ağırlığı bilinmiyor.",
-  "duyulan": "Yalnız dikkat, kesin boyu ve ağırlığı bilinmiyor.",
+  "duyulan": "ama kesin boyu ve ağırlığı bilinmiyor.",
   "hata": 0,
-  "sure": 3.3,
+  "sure": 2.68,
   "uygun": true
  },
  "081": {
   "yazi": "Rakamlar gözle yapılan tahminler.",
-  "duyulan": "Rakamlar, gözle yapılan tahminler.",
+  "duyulan": "Rakamlar gözle yapılan tahminler",
   "hata": 0,
-  "sure": 2.26,
+  "sure": 2.12,
   "uygun": true
  },
  "082": {
   "yazi": "Yaşı da ölçüsü kadar tartışmalı.",
   "duyulan": "Yaşı da ölçüsü kadar tartışmalı.",
   "hata": 0,
-  "sure": 2.22,
+  "sure": 2.12,
   "uygun": true
  },
  "083": {
   "yazi": "Bir söylentiye göre yüz yaşındaydı.",
   "duyulan": "bir söylentiye göre 100 yaşındaydı.",
   "hata": 0,
-  "sure": 2.16,
+  "sure": 2.42,
   "uygun": true
  },
  "084": {
   "yazi": "Ama bu pek olası görülmüyordu.",
   "duyulan": "Ama bu pek olası görülmüyordu.",
   "hata": 0,
-  "sure": 1.84,
+  "sure": 2.06,
   "uygun": true
  },
  "085": {
   "yazi": "Daha gerçekçi tahmin altmış yaş civarıydı. O tahmine göre hâlâ büyüyordu.",
-  "duyulan": "Daha gerçekçi tahmin 60 yaş civarıydı, o tahmine göre hâlâ büyüyordu.",
+  "duyulan": "Daha gerçekçi tahmin altmış yaş civarıydı. O tahmine göre hâlâ büyüyordu.",
   "hata": 0,
-  "sure": 5.36,
+  "sure": 5.64,
   "uygun": true
  },
  "086": {
   "yazi": "Gövdesinde de başka bir hikâyenin izleri vardı.",
   "duyulan": "gövdesinde de başka bir hikayenin izleri vardı.",
   "hata": 0,
-  "sure": 3.11,
+  "sure": 3.44,
   "uygun": true
  },
  "087": {
@@ -835,84 +831,84 @@
   "yazi": "İki bin yedide Hollywood ondan esinlenen bir korku filmi çıkardı.",
   "duyulan": "2007'de Hollywood 10'dan esinlenen bir korku filmi çıkardı.",
   "hata": 0,
-  "sure": 4.47,
+  "sure": 4.08,
   "uygun": true
  },
  "119": {
   "yazi": "Filmdeki canavar kovalıyor, saldırıyor, hiç durmuyordu.",
   "duyulan": "Filmdeki canavar kovalıyor, saldırıyor, hiç durmuyordu.",
   "hata": 0,
-  "sure": 4.04,
+  "sure": 4.1,
   "uygun": true
  },
  "120": {
   "yazi": "İki bin dokuzda Gustave, on altı aylık sessizliğin ardından yeniden ortaya çıktı.",
-  "duyulan": "2009'da Gustav 16 aylık sessizliğin ardından yeniden ortaya çıktı.",
-  "hata": 0,
-  "sure": 5.16,
+  "duyulan": "2009'da Güstal 16 aylık sessizliğin ardından yeniden ortaya çıktı.",
+  "hata": 1,
+  "sure": 5.04,
   "uygun": true
  },
  "121": {
   "yazi": "Haberi yine Faye verdi: dev, göl kıyısında yeniden görülmüştü.",
-  "duyulan": "Haberi yine fay vardı, dev göl kıyısında yeniden görülmüştü.",
-  "hata": 1,
-  "sure": 5.1,
+  "duyulan": "Haberi yine fay verdi. Dev, göl kıyısında yeniden görülmüştü.",
+  "hata": 0,
+  "sure": 4.86,
   "uygun": true
  },
  "122": {
   "yazi": "İki bin on beşte onu bir hayvanı suya çekerken gördüğünü söyleyenler oldu.",
-  "duyulan": "2015'te onu bir hayvanı suya çekerken gördüğünü söyleyenler oldu.",
-  "hata": 0,
-  "sure": 4.16,
+  "duyulan": "2015'te onu bir hayvanın suya çekerken gördüğünü söyleyenler oldu.",
+  "hata": 1,
+  "sure": 4.44,
   "uygun": true
  },
  "123": {
   "yazi": "Ama bu görülme doğrulanmadı.",
   "duyulan": "Ama bu görülme doğrulanmadı.",
   "hata": 0,
-  "sure": 1.58,
+  "sure": 1.82,
   "uygun": true
  },
  "124": {
   "yazi": "İki bin on dokuzda bir gezi yazarına onun öldürüldüğü söylendi.",
   "duyulan": "2019'da bir gezi yazarına onun öldürüldüğü söylendi.",
   "hata": 0,
-  "sure": 4.24,
+  "sure": 4.1,
   "uygun": true
  },
  "125": {
   "yazi": "Nasıl, nerede, kim tarafından? Hiçbiri söylenmedi.",
   "duyulan": "Nasıl, nerede, kim tarafından hiçbiri söylenmedi.",
   "hata": 0,
-  "sure": 4.34,
+  "sure": 4.38,
   "uygun": true
  },
  "126": {
   "yazi": "Ne bir beden ne bir fotoğraf ortaya çıktı.",
   "duyulan": "Ne bir beden, ne bir fotoğraf ortaya çıktı.",
   "hata": 0,
-  "sure": 2.62,
+  "sure": 2.74,
   "uygun": true
  },
  "127": {
   "yazi": "İki bin beşteki yaş tahmini doğruysa, Gustave bugün seksenlerinde.",
-  "duyulan": "O tahmin doğruysa bugün 80'lerinde olmalı.",
+  "duyulan": "2005'teki yaş tahmini doğruysa, Gustav bugün 80'lerinde.",
   "hata": 0,
-  "sure": 3.35,
+  "sure": 4.1,
   "uygun": true
  },
  "128": {
   "yazi": "Büyük timsah türlerinin en fazla yetmiş ile yüz yıl yaşayabildiği düşünülüyor.",
-  "duyulan": "büyük timsah türlerinin en fazla 70'le 100 yıl yaşayabildiği düşünülüyor.",
+  "duyulan": "büyük timsah türlerinin en fazla 70 ila 100 yıl yaşayabildiği düşünülüyor.",
   "hata": 0,
-  "sure": 4.8,
+  "sure": 4.92,
   "uygun": true
  },
  "129": {
   "yazi": "Yaşaması zor ama imkânsız değil. Yaşadığına dair kanıt da yok.",
-  "duyulan": "Yani hâlâ yaşaması zor ama inkânsız değil, bunu gösteren kanıt da yok.",
-  "hata": 1,
-  "sure": 5.46,
+  "duyulan": "Yaşaması zor ama imkânsız değil, yaşadığına dair kanıt da yok.",
+  "hata": 0,
+  "sure": 5.03,
   "uygun": true
  },
  "130": {
