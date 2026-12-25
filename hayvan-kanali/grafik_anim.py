@@ -549,10 +549,10 @@ def ust_kart(cikti_dir, buyuk, alt, ad, uzerine=None, sure=4.0, konum="sol"):
                 if v == int(sayi.group()) and not son.get("g"):
                     son["g"] = 1; olay.append((t, "gum"))
             x = 110 - 60 * (1 - a)
-            d.rectangle([x - 30, 130, x - 22, 330], fill=ALTIN)
+            d.rectangle([x - 30, 130, x - 22, 372], fill=ALTIN)
             d.text((x, 120), yazi, font=fa(150), fill=tuple(int(v * a) for v in ALTIN))
             a2 = yumusak((t - 0.7) / 0.5)
-            d.text((x + 4, 300), alt, font=fi(40), fill=tuple(int(v * a2) for v in BEYAZ))
+            d.text((x + 4, 332), alt, font=fi(40), fill=tuple(int(v * a2) for v in BEYAZ))
         im.save(kd / f"{i:04d}.png")
     kaydet(kd, cikti_dir / f"gr_{ad}.mp4", olay, sure)
     im.save(cikti_dir / f"gr_{ad}_son.png")
