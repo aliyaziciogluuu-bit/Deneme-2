@@ -8,7 +8,7 @@
  "not": "21. video. Açılış nesne kancası (yarı batık kafes; 7uBc7X9y_5c incelemesine göre); kısmi cevap (timsah gerçek, üç yüz abartı) yaklaşık 2:00; altmış sayısı ve kafes gecesi sona saklı. Timsah görüntüleri gerçek Nil timsahıdır ama Gustave değildir; Gustave sahneleri Veo canlandırması.",
  "aciklama": "Burundi'de Tanganika Gölü kıyısındaki dev Nil timsahı Gustave'a üç yüze yakın ölüm yazıldı. Bu sayı efsane mi, gerçek mi?\nYanlış Tanınan Komşular: hayvanlar hakkında yanlış bilinenleri kayıtlarla anlatıyoruz. Komşunu tanı.\n\nBu videoda: Gustave gerçek mi, kaç kişiyi öldürdü, boyu ve yaşı ne, üstündeki kurşun izleri, kafes tuzağı, hâlâ yaşıyor mu, Nil timsahı (Crocodylus niloticus) nasıl avlanır, insana neden saldırır.\n\nÖğretmenler ve veliler: bu videoyu derste ve evde kullanabilirsiniz; kaynaklar aşağıda.\n\nNot: Üç yüz sayısı söylentidir; Patrice Faye'in bir yıla bağladığı on yedi ölüm ve yaklaşık altmış tahmini kendi anlatımlarıdır; altmış sayısı Faye'in yazar Richard Grant'a anlattığı kayda dayanır ve bağımsız olarak doğrulanmamıştır. Boy, ağırlık ve yaş tahmindir. Gustave'ın ölüp ölmediği kanıtlanmamıştır. Videodaki canlandırmalar yapay zekâyla üretildi; gerçek timsah görüntüleri Gustave'a ait değildir.",
  "yorum_sorusu": "Sence Gustave hâlâ yaşıyor mu?",
- "beyan": "Gustave ile ilgili dramatik sahneler yapay zekâ ile üretilmiş temsilî canlandırmalardır. Gerçek çekimler serbest lisanslı arşivlerden alınan Nil timsahı görüntüleridir; Gustave'ın kendisi değildir. Seslendirme yapay zekâ sesidir. Yüklemede 'Değiştirilmiş ya da yapay içerik' kutusu EVET işaretlenir.",
+ "beyan": "Gustave ile ilgili dramatik sahneler yapay zekâ ile üretilmiş temsilî canlandırmalardır. Gerçek çekimler serbest lisanslı arşivlerden alınan Nil timsahı görüntüleridir; Gustave'ın kendisi değildir. Seslendirme yapay zekâ sesidir.",
  "kaynaklar": [
   "Wikipedia (İngilizce): Gustave (crocodile). https://en.wikipedia.org/wiki/Gustave_(crocodile)",
   "Wikipedia (İngilizce): Nile crocodile. https://en.wikipedia.org/wiki/Nile_crocodile",
@@ -38,14 +38,15 @@
   "Avludaki Komşular"
  ],
  "kapak": {
-  "gorsel": "kapak_gustave",
+  "gorsel": "kapak_B",
   "buyuk": [
-   "300 KİŞİ Mİ?"
+   "300",
+   "KURBAN?"
   ],
-  "kucuk": "Yakalanamadı",
+  "kucuk": "",
   "konum": "sol",
   "gorsel_notu": "Tek dev timsah, yakın plan göz ve diş sırası, ağız kapalı ya da hafif aralık; insan, kan yok. Yazı hayvanın gözüne değmez.",
-  "test": "Seçenekler: '300 KİŞİ Mİ?' (alt: 'Yakalanamadı') – 'KAFES BOŞ' (alt: 'Üç kurşun izi') – 'EFSANE Mİ?' (alt: 'Altı metre deniyor')",
+  "test": "A 'HÂLÂ YAŞIYOR MU?' (kapak_A.jpg) – C 'KAFES BOŞ KALDI' (kapak_C.jpg)",
   "hazir": true,
   "secim": "25.12.2026 12:19 kanal sahibi: B '300 KURBAN?' (kapak_fb.py, Veo dev karesi karartıldı). Test: A 'HÂLÂ YAŞIYOR MU?', C 'KAFES BOŞ KALDI'."
  },
@@ -160,17 +161,17 @@
      "yazi": "Fırtınalı bir gecenin sabahında, dev bir kafes yarı batık bulundu."
     },
     {
-     "yazi": "Burundi'de bir ırmak kıyısına tek bir hayvan için kurulmuştu."
+     "yazi": "Burundi'de tek bir hayvan için kurulmuştu."
     },
     {
-     "yazi": "Peki o hayvan kimdi?"
+     "yazi": "Gustave adlı dev bir Nil timsahı için.",
+     "ses": "Güstav adlı dev bir Nil timsahı için."
     },
     {
-     "yazi": "Bir Nil timsahı. Afrika'da ondan büyük avcı yok."
+     "yazi": "Afrika'da ondan büyük avcı yok."
     },
     {
-     "yazi": "Adı Gustave; boyu için altı metreden fazla deniyor.",
-     "ses": "Adı Güstav; boyu için altı metreden fazla deniyor."
+     "yazi": "Boyunun altı metreyi aştığı söyleniyor."
     },
     {
      "yazi": "Saldırı kayıtları bin dokuz yüz seksen yediye uzanıyor."
@@ -182,13 +183,13 @@
      "yazi": "Ona üç yüze yakın can yazıldı."
     },
     {
-     "yazi": "Peki bu sayı doğru mu?"
+     "yazi": "Ama bu sayı hiçbir zaman doğrulanmadı."
     },
     {
-     "yazi": "Sayının izini süreceğiz, suyun altına ineceğiz, kafesin başında bekleyeceğiz."
+     "yazi": "Peki gerçekte kaç kişiydi? O gece kafeste ne oldu?"
     },
     {
-     "yazi": "Kafesi aklında tut; sonunda her şey oraya dönecek."
+     "yazi": "Kafesi aklında tut."
     }
    ]
   },
@@ -271,7 +272,7 @@
      "yazi": "Peki o ölümleri kim tek tek gösterebildi?"
     },
     {
-     "yazi": "Üç yüz sayısı hiçbir zaman doğrulanmadı."
+     "yazi": "Kimse gösteremedi."
     },
     {
      "yazi": "Tek bir timsahın hepsinden sorumlu olması da şüpheli bulunuyor."
@@ -281,11 +282,11 @@
      "ses": "Onu yıllarca izleyen Fay'in kendi sayısı çok daha küçük."
     },
     {
-     "yazi": "Üstelik Faye yıllar önce yalnız bir yılda on yedi ölümü ona bağlamıştı.",
-     "ses": "Üstelik Fay yıllar önce yalnız bir yılda on yedi ölümü ona bağlamıştı."
+     "yazi": "Faye bir ara tek yılda on yedi ölümü ona bağlamıştı.",
+     "ses": "Fay bir ara tek yılda on yedi ölümü ona bağlamıştı."
     },
     {
-     "yazi": "Toplam sayısını ve nedenini en sona saklayalım."
+     "yazi": "Onun toplam sayısını sona saklayalım."
     },
     {
      "yazi": "Bir timsah insanı neden av sayar?"
@@ -317,10 +318,10 @@
      "yazi": "Sen suya adım atarken o seni görmüş olabilir."
     },
     {
-     "yazi": "Üstelik acele etmiyor. Saatlerce, günlerce, hatta haftalarca bekleyebiliyor."
+     "yazi": "Bir Nil timsahı ne kadar bekleyebilir?"
     },
     {
-     "yazi": "Dalışı genelde birkaç dakika sürüyor."
+     "yazi": "Üstelik acele etmiyor. Saatlerce, günlerce, hatta haftalarca bekleyebiliyor."
     },
     {
      "yazi": "Tamamen hareketsiz kalırsa nefesini iki saate kadar tutabiliyor."
@@ -350,13 +351,7 @@
      "yazi": "Karada kısa bir atılım yapabiliyor, ama asıl gücü suda."
     },
     {
-     "yazi": "Bir şaşırtıcı bilgi daha: bu dev obur bir hayvan değil."
-    },
-    {
-     "yazi": "Ortalama bir yetişkinin midesi basketbol topundan pek büyük değil."
-    },
-    {
-     "yazi": "Kuluçkadaki dişiler aylarca hiç yemeden yaşayabiliyor."
+     "yazi": "Üstelik bu dev obur bir hayvan değil."
     },
     {
      "yazi": "O zaman Gustave neden insanların peşine düşsün?",
@@ -372,7 +367,7 @@
      "ses": "Fay'e göre cevap onun koca gövdesindeydi."
     },
     {
-     "yazi": "Öteki timsahların yaklaşık üç katı olduğunu söylüyordu."
+     "yazi": "Burundi'deki öteki timsahların yaklaşık üç katıydı, deniyordu."
     },
     {
      "yazi": "Hızlı balıkları ve küçük hayvanları yakalamakta zorlanıyordu."
@@ -403,19 +398,10 @@
      "yazi": "Aynı suya hem o iniyor hem insan."
     },
     {
-     "yazi": "Güney Afrika'da yapılan bir incelemede saldırılar yüzerken, balık tutarken ve ev işi yaparken kaydedilmiş."
+     "yazi": "Saldırılar yüzerken, balık tutarken, ev işi yaparken kaydedilmiş."
     },
     {
      "yazi": "Yani su kenarındaki en sıradan işler sırasında."
-    },
-    {
-     "yazi": "Sen musluğu açıyorsun; o köylerde insan timsahın suyuna iniyor."
-    },
-    {
-     "yazi": "Uganda'da bazı yerlerde suyun içine bariyer bile kuruluyor."
-    },
-    {
-     "yazi": "Timsah yaşayan bir suya yolun düşerse uyarıları dinle ve suya girme."
     },
     {
      "yazi": "Ölümcül saldırıların çoğundan üç metreyi aşan timsahlar sorumlu."
@@ -439,8 +425,8 @@
      "yazi": "Ağırlığı birkaç yüz kilodan yedi yüz elli kiloya kadar çıkıyor."
     },
     {
-     "yazi": "Gustave için söylenen boy altı metreden fazla.",
-     "ses": "Güstav için söylenen boy altı metreden fazla."
+     "yazi": "Gustave'ın boyu bunun da üstünde.",
+     "ses": "Güstav'ın boyu bunun da üstünde."
     },
     {
      "yazi": "Ağırlığı için de dokuz yüz kilonun üstü tahmin ediliyor."
@@ -464,7 +450,7 @@
      "yazi": "Ama bu pek olası görülmüyordu."
     },
     {
-     "yazi": "Tahminlere göre altmış yaşı civarındaydı ve hâlâ büyüyordu."
+     "yazi": "Daha gerçekçi tahmin altmış yaş civarıydı. Hâlâ büyüyordu."
     },
     {
      "yazi": "Gövdesinde de başka bir hikâyenin izleri vardı."
@@ -564,7 +550,7 @@
      "yazi": "Keçi yoktu."
     },
     {
-     "yazi": "Yükselen su keçiyi kurtarmış olabilirdi, ya da kafes bozulmuştu."
+     "yazi": "Keçi yükselen suyla kaçmış olabilirdi. Ya da kafes bozulmuştu."
     },
     {
      "yazi": "Kayıt olmadığı için gerçeği kimse öğrenemedi."
@@ -611,7 +597,7 @@
      "yazi": "Ne bir beden ne bir fotoğraf ortaya çıktı."
     },
     {
-     "yazi": "Doğum tahmini doğruysa bugün yetmiş yaşlarında olmalı."
+     "yazi": "Yaş tahmini doğruysa bugün yetmişlerinde olmalı."
     },
     {
      "yazi": "Büyük timsah türlerinin en fazla yetmiş ile yüz yıl yaşayabildiği düşünülüyor."
@@ -651,11 +637,7 @@
      "ses": "O yıllarda bölge savaştaydı; Güstav'ın ününde bunun da payı olabilir."
     },
     {
-     "yazi": "Belgesele bir timsah uzmanı da katılmıştı."
-    },
-    {
-     "yazi": "Alison Leslie'ye göre timsahlar zevk için öldürmez, acıkınca saldırır.",
-     "ses": "Elison Lesli'ye göre timsahlar zevk için öldürmez, acıkınca saldırır."
+     "yazi": "Timsahlar zevk için öldürmez, acıkınca saldırır."
     },
     {
      "yazi": "Timsah gerçekti; fotoğrafı çekildi, yıllarca izlendi."
@@ -664,23 +646,22 @@
      "yazi": "Efsane olan, büyük olasılıkla arkasındaki sayının büyüklüğü."
     },
     {
-     "yazi": "Kafesteki geceyi de hâlâ kimse açıklayamıyor."
-    },
-    {
      "yazi": "Göl kıyısındaki insanlar için mesele her gün inilen su."
     },
     {
-     "yazi": "Sence Gustave hâlâ yaşıyor mu?",
-     "ses": "Sence Güstav hâlâ yaşıyor mu?"
+     "yazi": "Kafesteki o geceyi hâlâ kimse açıklayamıyor."
     },
     {
-     "yazi": "Başı yara izli o dev yeniden görülür mü, bilinmiyor."
+     "yazi": "Ekip onu yakalayamadı."
     },
     {
-     "yazi": "Sıradaki efsaneyi kanalda bekle."
+     "yazi": "Geriye boş bir kafes ve büyük bir sayı kaldı."
     },
     {
-     "yazi": "Komşunu tanı. Bir sonraki videoyu kaçırmamak için abone ol."
+     "yazi": "Bazen efsane, hayvanın kendisinden hızlı büyür."
+    },
+    {
+     "yazi": "Komşunu tanı."
     }
    ]
   }
@@ -708,5 +689,12 @@
    "not": "17 tek yıllık, 300 ve 60 toplam sayıdır; etikette 'tek yılda' yazmalı."
   }
  ],
- "uslup": "Turkish nature documentary narrator, like a famous TV documentary voice, deep, warm, slow and confident, natural breathing, native Istanbul Turkish"
+ "uslup": "Turkish nature documentary narrator, like a famous TV documentary voice, deep, warm, slow and confident, natural breathing, native Istanbul Turkish",
+ "bitis_sn": 15,
+ "altyazi_gizle": [
+  "gr_boy_kiyasi",
+  "gr_kantar",
+  "gr_zaman_cizelgesi",
+  "gr_sayi_merdiveni"
+ ]
 }

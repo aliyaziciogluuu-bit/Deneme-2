@@ -13,7 +13,7 @@
     0.5,
     0.85
    ],
-   "klip": "tasima_a"
+   "klip": "kafes_a"
   },
   {
    "n": 1,
@@ -28,7 +28,7 @@
     0.5,
     0.85
    ],
-   "klip": "irmak_a"
+   "klip": "tasima_a"
   },
   {
    "n": 1,
@@ -74,21 +74,6 @@
     0.85
    ],
    "klip": "firtina_a"
-  },
-  {
-   "n": 1,
-   "gorsel": "kapak_gustave",
-   "a": [
-    0.5,
-    0.5,
-    1.0
-   ],
-   "b": [
-    0.5,
-    0.5,
-    0.85
-   ],
-   "klip": "kafes_a"
   },
   {
    "n": 1,
