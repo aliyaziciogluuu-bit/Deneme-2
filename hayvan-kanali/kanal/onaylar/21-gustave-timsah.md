@@ -19,3 +19,4 @@
 - Kalite kontrol: RET (ses 8, görsel 6, teknik 7). 2:58 kart zemini lacivert boşluğa düşüyor (sualti kısalınca dondurma yetmedi), safari sol altta araç direği, aygir_b A havuzunda duruyordu. Shorts ikisi de 5b geçti.
 - 25.12.2026 19:41 Düzeltmeler (ücretsiz): kart dondurma 3 sn + assert ≥4,2; safari kırpma 0.58/0.17/0.30 ve 14,5 sn sınırı; aygir_b A'dan da çıktı; gece_a 0,15 sn'den başlıyor; 6 cümle (doksanlarda, Acele etmiyor, av ya da savunma, Güney Afrika atfı, Yerel uyarılar çıktı, yaşıyorsa); kaynaklara Crocodile attack + NatGeo 2009.
 - 25.12.2026 21:12 Son doğrulama: Metin editörü ONAY (kanca 8, anlatım 8, başlık 8, shorts 8). Çift NatGeo kaynağı silindi (senaryo + yukleme.txt). Kalite kontrol bekleniyor.
+- 25.12.2026 21:13 Kalite kontrol ONAY (ses 8, görsel 7, teknik 9). Üç denetçi ONAY. Puan 79,5 (eşik 80) → karar kanal sahibinde. Kalan: plan tekrarı (aynı plan 5 kez), çiftlik görünümlü kırmızı toprak planı, soluk gri planlar.
