@@ -38,7 +38,8 @@ VEO_PARCA = {
     "gece_a": ("gecegorus", 0.15, 3), "gece_b": ("gecegorus", 3, 6),  # gece_a: 0. kare Veo başlangıç karesi (sazlık)
     "firtina_a": ("firtina", 1.0, 3.5, "crop=iw*0.76:ih*0.76:iw*0.12:ih*0.12"), "firtina_b": ("firtina", 3.5, 4.9, "crop=iw*0.76:ih*0.76:iw*0.12:ih*0.12"),  # 25.12 KK: siyah bant + 4,9 sn sonrası parazit
 }
-PX_KIRP = {"safari": "crop=iw*0.58:ih*0.58:iw*0.17:ih*0.30"}  # araç direği dışarıda
+PX_KIRP = {"safari": "crop=iw*0.58:ih*0.58:iw*0.17:ih*0.30",
+           "yuruyen": "eq=contrast=1.18:saturation=1.45:gamma=0.95", "kiyida": "eq=contrast=1.15:saturation=1.4:gamma=0.95"}  # 25.12 KK tur 4: gri solgun planlar  # araç direği dışarıda
 PX_SINIR = {"balikci_b": 8.0, "safari": 14.5}  # safari: 15. sn sonrası sol altta araç direği  # sonrası kürekçinin yüzü yakın
 # kategori → Pexels kaynakları (sırayla dönülür)
 KATEGORI = {
@@ -46,7 +47,7 @@ KATEGORI = {
     "T": ["kumda", "safari", "yuruyen", "kiyida"],  # 25.12 KK tur 3: gunesli (kırmızı toprak, çiftlik görünümü) çıktı                       # karada timsah
     "S": ["safari", "irmak_a", "sualti", "irmak_b", "gozler_b", "irmak_c", "sualti_b", "irmak_d", "gozler_d"],                    # suda timsah (Veo parçaları da)
     "Y": ["kumda", "dev_a", "gozler_a", "dev_b", "dev_c", "gozler_c"],                                   # yakın plan
-    "K": ["balikci_a", "balikci_b", "gun_batimi", "havadan_a"],                     # göl ve insanlar (uzak)
+    "K": ["balikci_a", "balikci_b", "havadan_b"],  # 25.12 KK tur 4: gün batımı ve havadan_a çok dönüyordu                     # göl ve insanlar (uzak)
     "M": ["havadan_a", "havadan_b", "gun_batimi"],  # aygir_b çıktı (KK: hayvanat bahçesi görünümü ilgisiz cümlelerde)                       # manzara
     "A": ["aygir_a", "manda"],  # aygir_b çıktı (hayvanat bahçesi)                                            # av hayvanları
 }

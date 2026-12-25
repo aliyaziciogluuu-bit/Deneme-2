@@ -268,8 +268,9 @@ class Ikonlar:
         if son:
             c = cumleler[son["cumle"]]
             self.son = (c["bas"] + 0.1, c["bit"] + 0.6, son.get("tur", "begeni_gulen"))
+            self.son_xy = son.get("xy", [0.5, 0.38])  # 25.12: kalp hayvanın üstüne binmesin
             self.begeni, self.gulen = begeni_ikonu(300), emoji("😂", 330)
-            self.el, self.pati = emoji("👆", 170), pati_ikonu(260)
+            self.el, self.pati = emoji("👆", 170), (emoji("❤️", 280) if son.get("tur") == "kalp" else pati_ikonu(260))  # 25.12: kuğu vb. için kalp
 
     def _emoji(self, e, boy):
         if (e, boy) not in self.emojiler:
@@ -296,7 +297,7 @@ class Ikonlar:
         if self.son and self.son[0] <= t < self.son[1]:
             bas, bit, tur = self.son
             s, sure = t - bas, bit - bas
-            cx, cy = self.G * 0.5, self.Y * 0.38
+            cx, cy = self.G * self.son_xy[0], self.Y * self.son_xy[1]
             if tur == "begeni_gulen":
                 yari = sure * 0.42
                 if s < yari:  # 👍 zıplayarak girer, sonra dönerek küçülür

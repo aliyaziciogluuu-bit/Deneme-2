@@ -53,9 +53,9 @@
  },
  "ambiyans": {
   "dosya": "footage/ambiyans.wav",
-  "seviye": 0.16,
-  "esik": 0.02,
-  "oran": 5,
+  "seviye": 0.22,
+  "esik": 0.05,
+  "oran": 1.5,
   "kaynak": "Müzik: Kevin MacLeod, \"Deep Haze\" ve \"Despair and Triumph\" (incompetech.com), CC BY 4.0. Ses efektleri: Freesound (CC0)",
   "not": "25.12.2026: kanal sahibi 'saydıklarının hepsini ekle'; ayı videosundaki onaylı müzik + CC0 olay sesleri"
  },
@@ -707,21 +707,21 @@
     "cumle": 0,
     "ad": "freesound/yagmur_gok.mp3",
     "t": -0.3,
-    "db": -4,
+    "db": 2,
     "sure": 7
    },
    {
     "cumle": 0,
     "ad": "freesound/metal_gicirti.mp3",
     "t": 2.0,
-    "db": -6,
+    "db": 0,
     "sure": 5
    },
    {
     "kelime": "fırtına",
     "ad": "freesound/gok_gurultu.mp3",
     "t": 0.2,
-    "db": -3,
+    "db": 3,
     "sure": 6,
     "en_cok": 3,
     "sonra": 15
@@ -730,7 +730,7 @@
     "kelime": "kafes",
     "ad": "freesound/kafes_zincir.mp3",
     "t": 0.3,
-    "db": -10,
+    "db": -4,
     "sure": 4,
     "en_cok": 4,
     "aralik": 40,
@@ -740,17 +740,17 @@
     "kelime": "gece",
     "ad": "freesound/bataklik_gece.mp3",
     "t": 0.0,
-    "db": -10,
+    "db": -4,
     "sure": 8,
     "en_cok": 3,
     "aralik": 40,
     "sonra": 15
    },
    {
-    "kelime": "ırmağ",
+    "kelime": "Irmağ",
     "ad": "freesound/dere_ortam.mp3",
     "t": 0.0,
-    "db": -12,
+    "db": -6,
     "sure": 8,
     "en_cok": 2
    },
@@ -758,7 +758,7 @@
     "kelime": "nefes",
     "ad": "freesound/sualti_ugultu.mp3",
     "t": 0.0,
-    "db": -8,
+    "db": -2,
     "sure": 6,
     "en_cok": 1
    },
@@ -766,7 +766,7 @@
     "kelime": "suya",
     "ad": "freesound/su_sicrama.mp3",
     "t": 0.8,
-    "db": -12,
+    "db": -6,
     "sure": 2,
     "en_cok": 3,
     "aralik": 60
