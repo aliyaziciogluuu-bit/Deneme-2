@@ -168,3 +168,8 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 - em6 v2 "Kombinin Borusundan Neden Su Akıyor?" %73,5 izlenme oranı → kanalın en iyisi (em4 %62,8). Şablon adayı; strateji oturumuna em6 v2 olduğu teyit edildi.
 - "Ne olur?" kalıbı aday: "Buzdolabının kapısını açık bırakırsan ne olur?", "Çamaşır makinesini boş çalıştırırsan ne olur?" (güvenlik denetimi + HM testi gerekli).
 - "… Nasıl Çalışır?" Türkçe başlık kalıbı rakipte istikrarlı ~100 B.
+
+## Strateji notu (25 Ara, vidIQ rakip izleme — yalnız bilgi)
+- Zaten kullandığımız: yarı saydam kasa (x-ray), parçaya yapışık mini etiket, 1,5–3 sn kesme.
+- Denenecek (tek değişken kuralıyla, kanal sahibine sorulacak): (1) cümle döngüsü — son cümle ilk cümleye bağlanır ("…Yoksa kombi kendini kapatır." → "Kombi kendini neden kapatır?"); (2) nötr sahnede tek kontrast ok (akış/kuvvet anı); (3) ölçek için insan eli.
+- Felaketle açılış yalnız gerçek ve güvenli sonuçla (yapay tehlike yok kuralı aynen).
