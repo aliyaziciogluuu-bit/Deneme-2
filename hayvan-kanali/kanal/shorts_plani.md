@@ -517,3 +517,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 25.12.2026 18:38 — ÖLÇÜM m34 kuğu (≈21 sa): 2,0B (gerçek zamanlı 2.037/48 sa), normalden +537, 'diğer Shorts'lardan %36 yüksek', ort. izleme 0:24 (≈%86), izlemeye devam %71,6. Eğri: ilk 2 sa sıçrama, sonra yavaş ama düz olmayan artış (≈45/sa); 13. saatte küçük ikinci itiş. Tutma verisi 2 gün içinde.
 - 25.12.2026 21:03 — HATIRLATMA: serçe (jc8BN3rsWaw) 21:00 yayında; sabit yorum hatırlatıldı (push). Instagram Reel işleniyor (inProgress), sonra tekrar bakılacak.
 - 25.12.2026 21:11 — Instagram serçe Reel yayında: instagram.com/reel/DhYYEvbpf5b/
+- 25.12.2026 21:33 — KIYAS m35 (yol kuğusu, 26.12 15:00 planlı) ↔ m34 (yayında): aynı kalıp, yeni 5b kurallarında m35: döngü YOK (yol→su), ilk 2 sn kırmızı ok + ikinci yazı, 122,9 Mn'lik 3 haftalık viralin birebir kopyası (fark yazılı değil), 'pati çıkar' kuğuda uyumsuz. Kanal sahibine düzeltme önerildi.
