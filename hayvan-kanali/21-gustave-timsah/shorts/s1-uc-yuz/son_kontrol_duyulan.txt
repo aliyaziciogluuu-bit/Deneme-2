@@ -1,6 +1,6 @@
 000 fark=0 | Bu dev timsaha üç yüz ölüm yazıldı. || bu dev timsaha 300 ölüm yazıldı.
-001 fark=1 | Adı Gustave. Burundi'de, Tanganika Gölü kıyısında ün saldı. || Adı Gustav. Brundi'de Tanganyika Gölü kıyısında ün saldı. || large-v3: Adı Gustav. Burundi'de Tanganyika Gölü kıyısında ün saldı.
+001 fark=1 | Adı Gustave. Burundi'de, Tanganika Gölü kıyısında ün saldı. || Adı Gustav, Brundi'de Tanganyika Gölü kıyısında ün saldı. || large-v3: Adı Gustav. Burundi'de Tanganyika Gölü kıyısında ün saldı.
 002 fark=0 | Ama bu sayı hiçbir zaman doğrulanmadı. || Ama bu sayı hiçbir zaman doğrulanmadı.
-003 fark=0 | Hepsinin tek timsaha ait olması da şüpheli. || hepsinin tek timsaha ait olması da şüpheli.
+003 fark=0 | Hepsinin tek timsaha ait olması da şüpheli. || Hepsinin tek timsaha ait olması da şüpheli.
 004 fark=0 | Onu yıllarca izleyen adamın sayısı çok daha küçük. || Onu yıllarca izleyen adamın sayısı çok daha küçük.
 005 fark=0 | Tam videosu kanalımızda. || Tam videosu kanalımızda.
