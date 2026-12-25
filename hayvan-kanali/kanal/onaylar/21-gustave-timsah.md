@@ -12,3 +12,6 @@
 ## Tur 2 — 25.12.2026 18:01
 - Metin editörü: RET (kanca 7, anlatım 6, başlık 8, shorts 6). Kalan: 7:48 'O tahmin doğruysa' göndermesi kopuk; 0:24 boy cümlesinde özne (Gustave'ın); 0:21–0:31 kuru bilgi (1987 cümlesi+kartı çıksın); 4:26 yüklemsiz cümle; 8:34 'zevk için öldürmez' finali kesiyor; küçükler (Üstelik→Oysa, 'Yalnız dikkat', kanıt cümlesi, 'Ekip onu yakalayamadı' tekrarı); 1987 sayaç ara karede '591M+'. Shorts 5b: ilk 2 sn altyazı gizlensin; s2 döngü (son klip = ilk kare). Bilgi kontrolünden yeni ONAY alınmalı.
 - Kalite kontrol: RET (ses 8, görsel 6, teknik 7). Kalan: firlama 3:04 timsah küçülüp yok oluyor, sualti 2. sn sonrası başsız, safari sağ kenar şeridi, hayvanat bahçesi görünümlü su aygırları ilgisiz cümlelerde, fırtına kafesi (kubbeli) diğerlerinden farklı, plan tekrarları, yıl sayacı ara kareleri, kapak yazısı hâlâ burna değiyor, tepe -0,9 dBTP; Shorts 5b döngü + ilk 2 sn tek yazı + s1 boş saz planı. 2 tur doldu → karar kanal sahibinde.
+
+## Tur 3 — 25.12.2026 19:37
+- Bilgi kontrolü: ONAY (doğruluk 8, güvenlik 8). Küçük öneriler (engel değil): kaynaklara Crocodile attack (Wikipedia) eklensin; 'İki bin beşteki tahmine göre Gustave yaşıyorsa bugün seksenlerinde.'; 'o yıllarda' → 'doksanlarda'; kaynak_eslesme.md eski numaralar; sabit yoruma somut uyarı.
