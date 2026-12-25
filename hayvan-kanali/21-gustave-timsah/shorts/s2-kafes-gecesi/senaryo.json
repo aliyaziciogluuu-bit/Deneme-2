@@ -17,9 +17,9 @@
   "beyan": "Canlandırmalar yapay zekâyla üretildi; gerçek timsah görüntüleri Gustave'a ait değildir. Seslendirme yapay zekâ ile yapılmıştır.",
   "ambiyans": {
     "dosya": "../../footage/ambiyans.wav",
-    "seviye": 0.16,
-    "esik": 0.02,
-    "oran": 5,
+    "seviye": 0.22,
+    "esik": 0.05,
+    "oran": 1.5,
     "kaynak": "Müzik: Kevin MacLeod, \"Deep Haze\" ve \"Despair and Triumph\" (incompetech.com), CC BY 4.0. Ses efektleri: Freesound (CC0)",
     "not": "25.12.2026: kanal sahibi 'saydıklarının hepsini ekle'; ayı videosundaki onaylı müzik + CC0 olay sesleri"
   },

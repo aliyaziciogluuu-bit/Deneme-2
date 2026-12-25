@@ -716,3 +716,4 @@ Kuğu: izlemeye devam %71, ortalama izleme %86, ama 20 saatte 1,9B; ikinci dalga
 3. **Konu:** son aylarda milyonlarca izlenmiş viral hikâyenin birebir kopyası seçilmez (izleyici görmüş, YouTube benzerini az dağıtır); az bilinen ama güçlü an seçilir. Remix yapılacaksa açı/son farklı olur.
 4. Ölçüm: her Shorts'ta ilk 1 sa, 3 sa ve 24 sa izlenme + ortalama izleme yüzdesi kaydedilir; %100 altı ve 3 saatte düzleşme = bu kurallardan biri ihlal edilmiş mi diye bakılır.
 5. Yayın: KARAR 25.12.2026 17:03 kanal sahibi 'bence 3 veya 4 devam' → günde 2'ye inilmez; günde 3 (stok elverirse 4) video sürer. Saatler 12:00 / 15:00 / 18:00 / 21:00 içinden; 4. video yalnız kanal sahibi onayıyla.
+- 25.12.2026 22:47 — Düzeltme önermeden önce bölüm 0 kurallarını tara: 'planlanmış video silinsin' önerisi kendi kuralımıza aykırıydı, kanal sahibi yakaladı. Planlanmış YouTube videosunda yalnız başlık, açıklama ve küçük resim değişir.
