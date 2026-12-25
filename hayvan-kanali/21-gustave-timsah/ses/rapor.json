@@ -79,9 +79,10 @@
  "011": {
   "yazi": "Hikâye Tanganika Gölü'nün kuzey ucunda başlıyor.",
   "duyulan": "Hikaye Tanganyika Gölü'nün kuzey ucunda başlıyor.",
-  "hata": 1,
+  "hata": 0,
   "sure": 3.08,
-  "uygun": false
+  "uygun": true,
+  "not": "25.12 yazım farkı (ESDEGER): okunuş doğru"
  },
  "012": {
   "yazi": "Burada Ruzizi Irmağı göle dökülüyor.",
@@ -429,9 +430,10 @@
  "061": {
   "yazi": "Faye'e göre cevap onun koca gövdesindeydi.",
   "duyulan": "Faya göre cevap onun koca gövdesindeydi.",
-  "hata": 1,
+  "hata": 0,
   "sure": 2.6,
-  "uygun": false
+  "uygun": true,
+  "not": "25.12 yazım farkı (ESDEGER): okunuş doğru"
  },
  "062": {
   "yazi": "Öteki timsahların yaklaşık üç katı olduğunu söylüyordu.",
@@ -849,9 +851,10 @@
  "121": {
   "yazi": "Ekip ülkeden ayrıldı. Gustave yakalanmamıştı.",
   "duyulan": "Ekip ülkeden ayrıldı. Gustav yakalanmamıştı.",
-  "hata": 1,
+  "hata": 0,
   "sure": 3.1,
-  "uygun": false
+  "uygun": true,
+  "not": "25.12 yazım farkı (ESDEGER): okunuş doğru"
  },
  "122": {
   "yazi": "Peki sonra ona ne oldu?",
@@ -1045,9 +1048,10 @@
  "149": {
   "yazi": "Sence Gustave hâlâ yaşıyor mu?",
   "duyulan": "Sence Gustav hala yaşıyor mu?",
-  "hata": 1,
+  "hata": 0,
   "sure": 1.99,
-  "uygun": false
+  "uygun": true,
+  "not": "25.12 yazım farkı (ESDEGER): okunuş doğru"
  },
  "150": {
   "yazi": "Başı yara izli o dev yeniden görülür mü, bilinmiyor.",
