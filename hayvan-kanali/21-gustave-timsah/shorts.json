@@ -117,5 +117,8 @@
    "dongu": true
   }
  ],
- "altyazi_ilk_gizle": 2.0
+ "altyazi_ilk_gizle": 2.0,
+ "ambiyans_seviye": 0.11,
+ "bitis_sn": 0.5,
+ "giris_sn": 0.1
 }

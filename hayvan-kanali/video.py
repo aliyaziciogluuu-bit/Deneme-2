@@ -1005,13 +1005,14 @@ def main():
     amb = sahne.senaryo.get("ambiyans")
     girdiler, filtre = ["-i", str(gecici / "ses.wav")], "[1:a]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]"
     if amb:
-        son = sahne.toplam - 3
+        dikey_kisa = bool(sahne.senaryo.get("dikey"))  # 26.12 KK tur 6: Shorts döngüsünde altlık başta/sonda kısılmasın
+        son = sahne.toplam - (0.4 if dikey_kisa else 3)
         girdiler += ["-stream_loop", "-1", "-i", str((klasor / amb["dosya"]).resolve())]
         # Anlatıcı konuşurken doğa sesi otomatik kısılır (ducking); yalnızca duraklarda, girişte ve kapanışta duyulur.
         # Deney (16 Kasım 2026): sabit seviyedeki kuş sesi, konuşma tanımada "sağır"ı "sahar" yaptırıyordu.
         filtre = ("[1:a]aresample=48000,aformat=channel_layouts=mono,asplit=2[ses][yan];"
                   f"[2:a]aresample=48000,aformat=channel_layouts=mono,highpass=f=120,volume={amb.get('seviye', 0.07)},"
-                  f"afade=t=in:d=2,afade=t=out:st={son:.2f}:d=3[amb0];"
+                  (f"afade=t=in:d=0.2,afade=t=out:st={son:.2f}:d=0.4[amb0];" if dikey_kisa else f"afade=t=in:d=2,afade=t=out:st={son:.2f}:d=3[amb0];")
                   f"[amb0][yan]sidechaincompress=threshold={amb.get('esik', 0.003)}:ratio={amb.get('oran', 20)}:attack=5:release=600:makeup=1[amb];"  # 25.12: esik/oran senaryodan (Gustave: müzik konuşma altında da hafif duyulsun)
                   
                   "[ses][amb]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]")

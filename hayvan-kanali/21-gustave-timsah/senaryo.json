@@ -701,13 +701,13 @@
  ],
  "ambiyans_kur": {
   "muzik": "../sesler/boz_muzik_km.ogg",
-  "muzik_db": 0,
+  "muzik_db": -3,
   "olaylar": [
    {
     "cumle": 0,
     "ad": "freesound/yagmur_gok.mp3",
     "t": -0.3,
-    "db": 19,
+    "db": 13,
     "sure": 7,
     "ofs": 6.5
    },
@@ -715,7 +715,7 @@
     "cumle": 0,
     "ad": "freesound/metal_gicirti.mp3",
     "t": 2.0,
-    "db": 8,
+    "db": 2,
     "sure": 5,
     "ofs": 3.0
    },
@@ -732,7 +732,7 @@
     "kelime": "kafes",
     "ad": "freesound/kafes_zincir.mp3",
     "t": 0.3,
-    "db": 10,
+    "db": 13,
     "sure": 4,
     "en_cok": 4,
     "aralik": 40,
@@ -768,7 +768,7 @@
     "kelime": "suya",
     "ad": "freesound/su_sicrama.mp3",
     "t": 0.8,
-    "db": 24,
+    "db": 30,
     "sure": 2,
     "en_cok": 3,
     "aralik": 60
