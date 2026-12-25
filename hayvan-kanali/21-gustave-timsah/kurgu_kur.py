@@ -31,11 +31,11 @@ VEO_PARCA = {
     # olcek_a/b çıkarıldı (25.12 KK: minibüste plaka ve logo, kamera kaydığı için gizlenemedi)
     "kursun_a": ("kursun2", 0, 3), "kursun_b": ("kursun2", 3, 6),
     "tasima_a": ("tasima2", 0, 3), "tasima_b": ("tasima2", 3, 6),
-    "gece_a": ("gecegorus", 0, 3), "gece_b": ("gecegorus", 3, 6),
+    "gece_a": ("gecegorus", 0.15, 3)  # 0. kare Veo başlangıç karesi (sazlık), "gece_b": ("gecegorus", 3, 6),
     "firtina_a": ("firtina", 1.0, 3.5, "crop=iw*0.76:ih*0.76:iw*0.12:ih*0.12"), "firtina_b": ("firtina", 3.5, 4.9, "crop=iw*0.76:ih*0.76:iw*0.12:ih*0.12"),  # 25.12 KK: siyah bant + 4,9 sn sonrası parazit
 }
-PX_KIRP = {"safari": "crop=iw*0.62:ih*0.62:iw*0.1:ih*0.26"}  # araç direği dışarıda
-PX_SINIR = {"balikci_b": 8.0}  # sonrası kürekçinin yüzü yakın
+PX_KIRP = {"safari": "crop=iw*0.58:ih*0.58:iw*0.17:ih*0.30"}  # araç direği dışarıda
+PX_SINIR = {"balikci_b": 8.0, "safari": 14.5}  # safari: 15. sn sonrası sol altta araç direği  # sonrası kürekçinin yüzü yakın
 # kategori → Pexels kaynakları (sırayla dönülür)
 KATEGORI = {
     # 25.12 KK: yuzen (su varanı), kuyruk (gharial), yakin (aligatör), yukaridan (tuzlu su timsahı), agiz/dogal (tür belirsiz) çıkarıldı
@@ -44,7 +44,7 @@ KATEGORI = {
     "Y": ["kumda", "dev_a", "gozler_a", "dev_b"],                                   # yakın plan
     "K": ["balikci_a", "balikci_b", "gun_batimi", "havadan_a"],                     # göl ve insanlar (uzak)
     "M": ["havadan_a", "havadan_b", "gun_batimi"],  # aygir_b çıktı (KK: hayvanat bahçesi görünümü ilgisiz cümlelerde)                       # manzara
-    "A": ["aygir_a", "manda", "aygir_b"],                                            # av hayvanları
+    "A": ["aygir_a", "manda"],  # aygir_b çıktı (hayvanat bahçesi)                                            # av hayvanları
 }
 # rakam kartları: cümle → (büyük, alt, arka plan parçası)
 KART = {
@@ -277,9 +277,10 @@ def kart():
         yol = KL / f"px_{arka.split(':')[1]}_{arka.split(':')[2]}.mp4" if arka.startswith("px:") else KL / f"{arka}.mp4"
         if sure(yol) < 4.2:  # kısa Veo parçası: son kare dondurulur (yoksa kart sonunda yapay zemine düşüyordu)
             uzun = tmp / f"_uzun_{yol.stem}.mp4"
-            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(yol), "-vf", "tpad=stop_mode=clone:stop_duration=1.5",
+            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(yol), "-vf", "tpad=stop_mode=clone:stop_duration=3",
                             *ENC, str(uzun)], check=True)
             yol = uzun
+        assert sure(yol) >= 4.2, f"kart {c}: zemin {sure(yol):.1f} sn < 4,2 (yapay zemine düşer)"
         ga.ust_kart(tmp, buyuk, alt, f"c{c}", uzerine=yol, sure=4.0)
         shutil.copy(tmp / f"gr_c{c}.mp4", KL / f"gr_c{c}.mp4")
         shutil.copy(tmp / f"gr_c{c}_son.png", tmp / f"kart_c{c}.png")

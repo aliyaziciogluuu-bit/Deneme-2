@@ -20,7 +20,9 @@
   "IFLScience: Gustave: The Notorious Giant Crocodile Rumored To Have Killed Over 300 People. https://www.iflscience.com/gustave-the-notorious-giant-crocodile-rumored-to-have-killed-over-300-people-60113",
   "IFLScience: Is Gustave The Killer Croc Dead? https://www.iflscience.com/is-gustave-the-killer-croc-dead-notorious-crocodile-accused-of-300-deaths-is-surrounded-by-legend-81968",
   "IOL (30 Mart 2005): Burundi's jungle reptiles find a home. https://iol.co.za/technology/2005-03-30-burundis-jungle-reptiles-find-a-home/",
-  "S. Pooley (11 Temmuz 2019), Oryx blog: Using data to improve human–crocodile coexistence (yalnız Güney Afrika ve Esvatini verisi). https://www.oryxthejournal.org/blog/using-data-to-improve-human-crocodile-coexistence/save-to-pdf"
+  "S. Pooley (11 Temmuz 2019), Oryx blog: Using data to improve human–crocodile coexistence (yalnız Güney Afrika ve Esvatini verisi). https://www.oryxthejournal.org/blog/using-data-to-improve-human-crocodile-coexistence/save-to-pdf",
+  "Wikipedia (İngilizce): Crocodile attack. https://en.wikipedia.org/wiki/Crocodile_attack",
+  "National Geographic (2009): Serial-Killer Croc Gustave Spotted in Burundi. https://www.nationalgeographic.com/adventure/article/serial-killer-croc-gustave-spotted-in-burundi"
  ],
  "etiketler": [
   "gustave timsah",
@@ -213,7 +215,7 @@
      "yazi": "Görgü tanıkları, başının tepesinde yara izi olan dev bir timsahı anlatıyor."
     },
     {
-     "yazi": "Ülke o yıllarda bir iç savaşın da içindeydi."
+     "yazi": "Ülke doksanlarda bir iç savaşın da içindeydi."
     },
     {
      "yazi": "Yani bir insanın kaybolması için tek sebep timsah değildi."
@@ -319,7 +321,7 @@
      "yazi": "Bir Nil timsahı ne kadar bekleyebilir?"
     },
     {
-     "yazi": "Üstelik acele etmiyor. Saatlerce, günlerce, hatta haftalarca bekleyebiliyor."
+     "yazi": "Acele etmiyor. Saatlerce, günlerce, hatta haftalarca bekleyebiliyor."
     },
     {
      "yazi": "Tamamen hareketsiz kalırsa nefesini iki saate kadar tutabiliyor."
@@ -393,16 +395,16 @@
      "yazi": "Nedeni kötülük değil; bu timsah insanın hemen yanı başında yaşıyor."
     },
     {
-     "yazi": "Timsah zevk için öldürmez; avlanmak ya da kendini ve yuvasını korumak için saldırır."
+     "yazi": "Saldırıların arkasında çoğunlukla av ya da savunma var."
     },
     {
      "yazi": "Aynı suya hem o iniyor hem insan."
     },
     {
-     "yazi": "Saldırılar yüzerken, balık tutarken, ev işi yaparken kaydedilmiş."
+     "yazi": "Güney Afrika'daki kayıtlarda saldırılar yüzerken, balık tutarken, ev işi yaparken olmuş."
     },
     {
-     "yazi": "Yani tehlike, en sıradan işlerin ortasında geliyor. Yerel uyarılar bu yüzden önemli."
+     "yazi": "Yani tehlike, en sıradan işlerin ortasında geliyor."
     },
     {
      "yazi": "Ölümcül saldırıların çoğundan üç metreyi aşan timsahlar sorumlu."
@@ -598,8 +600,8 @@
      "yazi": "Ne bir beden ne bir fotoğraf ortaya çıktı."
     },
     {
-     "yazi": "İki bin beşteki yaş tahmini doğruysa, Gustave bugün seksenlerinde.",
-     "ses": "İki bin beşteki yaş tahmini doğruysa, Güstav bugün seksenlerinde."
+     "yazi": "İki bin beşteki tahmine göre Gustave yaşıyorsa bugün seksenlerinde.",
+     "ses": "İki bin beşteki tahmine göre Güstav yaşıyorsa bugün seksenlerinde."
     },
     {
      "yazi": "Büyük timsah türlerinin en fazla yetmiş ile yüz yıl yaşayabildiği düşünülüyor."
