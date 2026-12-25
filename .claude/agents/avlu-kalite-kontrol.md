@@ -70,3 +70,7 @@ Kurallar:
 - 10'dan düşük verdiğin her puanın altına **"9 için:"** diye başlayan, çalışanın bir sonraki videoda uygulayabileceği **tek, somut** bir cümle yaz. "Daha iyi olsun" geçmez; "vaat cümlesi 10 saniyeyi geçmesin" gibi ölçülebilir olsun.
 - Çalışanın öz değerlendirmesi varsa onunla karşılaştır: "Senarist 9 dedi, 7 veriyorum çünkü …".
 - Puandan dersler bölümünde yazılı bir kuralın ihlal edildiğini görürsen bunu "TEKRARLANAN KUSUR" diye ayrıca işaretle.
+
+
+## Shorts dağıtım kuralları (25.12.2026 17:12, kanal sahibi: kesin kural)
+buyume_kurallari.md bölüm 5b'deki 4 maddeyi (döngü ≥%100, temiz ilk 2 sn, özgün konu, 1/3/24 sa ölçüm) her Shorts'ta tek tek işaretle; biri eksikse KARAR: RET.
