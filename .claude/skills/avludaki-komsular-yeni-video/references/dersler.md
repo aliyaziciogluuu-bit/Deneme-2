@@ -17,7 +17,7 @@ Kanıt: kuğu Shorts (m34, Veo) %72 izlenme oranı, 3 sa'da 1,1 B (önceki en iy
 **Konu seçimi**
 1. Önce viral, sonra video: konu yalnız vidIQ outliers'ta kanalının ≥100x üstüne çıkmış ve son 12 ayda yayınlanmış videodan seçilir. "Bize uyar" tahmini yetmez.
 2. Ev/köy ile daraltma yok: her hayvan olabilir (vahşi, nesli tükenmiş). Ortak çizgi konu değil FORMÜL: Shorts'ta "anne+yavru / kurtarma / kavuşma", uzunda "tek korkunç/efsane hayvan + efsane mi gerçek mi".
-3. Orijinal MUTLAKA izletilir (Shorts 10, uzun 25 kredi) ve sahne sahne çözümlenir, kaydedilir (kanal/veri/*_analiz.md). İzlemeden senaryo yazılmaz.
+3. Viral konu serbest, birebir kopya yasak: en az bir fark (son, sürpriz, açı) şart ve `ozgunluk` alanına yazılır (25.12.2026 18:25 güncellendi).
 
 **Görüntü**
 4. Gerçekçilik kazandırır: Veo 3.1 Fast (≈0,15 $/sn) Kling'in yerine. Gerçek çekim yoksa ya da dramatik an gerekiyorsa Veo.
