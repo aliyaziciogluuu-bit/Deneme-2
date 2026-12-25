@@ -211,3 +211,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 25.12.2026 08:34 — 21-gustave Veo 3.1 Fast 12 klip × 6 sn 1080p (onay 08:25): ≈10,80 $. Kare taraması: KABUL 7 (kafes, dev, irmak, fener, gozler, olcek, gecegorus), KIRP 4 (koyluler üst kısım, firlama siyah bant, sualti 1,0–4,5, firtina 1,0–son), RET 2 (kursun: iz pembe yara gibi; tasima: yüzler yandan görünüyor). Gustave toplam Veo ≈11,70 $.
 - 25.12.2026 09:28 — 21-gustave Veo yenileme 2 × 6 sn (onay 09:26): ≈1,80 $. kursun2: üç gri, kapanmış iz, pembe/kan yok → KABUL. tasima2: yalnız eller, ipler, kafes; yüz yok → KABUL. Gustave toplam Veo ≈13,50 $.
 - 25.12.2026 13:06 — 21-gustave ses tarzı karşılaştırması (5 cümle × 2, ≈0,01 $): A varsayılan üslup, B ayı üslubu. kanal/veri/ses_kiyas/
+- 25.12.2026 13:30 — ONAY 'B' (kanal sahibi): 21-gustave 153 cümle ayı üslubuyla yeniden seslendiriliyor (Gemini TTS Charon, ≈0,3 $). Eski ses _ses_A/ (git dışı).
