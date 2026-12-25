@@ -3,63 +3,63 @@
   "yazi": "Fırtınalı bir gecenin sabahında, dev bir kafes yarı batık bulundu.",
   "duyulan": "Fırtınalı bir gecenin sabahında dev bir kafes yarı batık bulundu.",
   "hata": 0,
-  "sure": 5.26,
+  "sure": 4.44,
   "uygun": true
  },
  "001": {
   "yazi": "Burundi'de tek bir hayvan için kurulmuştu.",
   "duyulan": "Burundi'de tek bir hayvan için kurulmuştu.",
   "hata": 0,
-  "sure": 2.66,
+  "sure": 2.8,
   "uygun": true
  },
  "002": {
   "yazi": "Gustave adlı dev bir Nil timsahı için.",
   "duyulan": "Gustav adlı dev bir nil timsahı için.",
   "hata": 0,
-  "sure": 2.9,
+  "sure": 2.82,
   "uygun": true
  },
  "003": {
   "yazi": "Ona üç yüze yakın can yazıldı.",
-  "duyulan": "Ona üç yüze yakın can yazıldı.",
+  "duyulan": "Ona 300'e yakın can yazıldı.",
   "hata": 0,
-  "sure": 2.42,
+  "sure": 2.12,
   "uygun": true
  },
  "004": {
   "yazi": "Ama bu sayı hiçbir zaman doğrulanmadı.",
-  "duyulan": "ama bu sayı hiçbir zaman doğrulanmadı.",
+  "duyulan": "Ama bu sayı hiçbir zaman doğrulanmadı.",
   "hata": 0,
-  "sure": 2.74,
+  "sure": 2.6,
   "uygun": true
  },
  "005": {
   "yazi": "Peki gerçekte kaç kişiydi? O gece kafeste ne oldu?",
-  "duyulan": "Peki gerçekte kaç kişiydi? O gece kafeste ne oldu?",
+  "duyulan": "Peki, gerçekte kaç kişiydi? O gece kafeste ne oldu?",
   "hata": 0,
-  "sure": 3.92,
+  "sure": 4.42,
   "uygun": true
  },
  "006": {
   "yazi": "Afrika'da Nil timsahından büyük avcı yok.",
   "duyulan": "Afrika'da Nil timsahından büyük avcı yok.",
   "hata": 0,
-  "sure": 2.94,
+  "sure": 3.0,
   "uygun": true
  },
  "007": {
   "yazi": "Gustave'ın boyunun altı metreyi aştığı söyleniyor.",
   "duyulan": "Gustav'ın boyunun 6 metreyi aştığı söyleniyor.",
   "hata": 0,
-  "sure": 3.02,
+  "sure": 3.12,
   "uygun": true
  },
  "010": {
   "yazi": "Kafesi aklında tut.",
-  "duyulan": "kafesi aklında tut.",
+  "duyulan": "Kafesi aklında tut.",
   "hata": 0,
-  "sure": 1.33,
+  "sure": 1.71,
   "uygun": true
  },
  "011": {
@@ -1012,6 +1012,20 @@
   "duyulan": "komşunu tanı.",
   "hata": 0,
   "sure": 0.93,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Anlatılanlara göre bir adam yalnızca yıkanmak için kıyıya inmişti.",
+  "duyulan": "anlatılanlara göre bir adam yalnızca yıkanmak için kıyıya inmişti.",
+  "hata": 0,
+  "sure": 4.28,
+  "uygun": true
+ },
+ "009": {
+  "yazi": "Eşi gölden gelen çığlıkları duydu; adam eve bir daha dönmedi.",
+  "duyulan": "Eşi gölden gelen çığlıkları duydu, adam eve bir daha dönmedi.",
+  "hata": 0,
+  "sure": 4.72,
   "uygun": true
  }
 }

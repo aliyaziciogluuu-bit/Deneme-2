@@ -27,7 +27,11 @@ VEO_PARCA = {
     "fener_a": ("fener", 0, 3), "fener_b": ("fener", 3, 6),
     "gozler_a": ("gozler", 0, 3), "gozler_b": ("gozler", 3, 6),
     "firlama_a": ("firlama", 0, 2.6, "crop=1486:836:217:122"),  # 25.12 KK tur 2: 2,6 sn sonrası timsah küçülüp yok oluyor; firlama_b çıktı
-    "sualti": ("sualti", 1.0, 3.0),  # 25.12 KK tur 2: 3 sn sonrası baş kayboluyor
+    "sualti": ("sualti", 1.0, 3.0),
+    # 25.12 KK tur 3 plan tekrarı: aynı kaynaklardan aynalı ve yakın kadraj ikinci parçalar
+    "irmak_d": ("irmak", 3.5, 6.5, "hflip,crop=iw*0.75:ih*0.75:iw*0.2:ih*0.15"), "gozler_d": ("gozler", 3.5, 6.5, "hflip,crop=iw*0.75:ih*0.75:iw*0.05:ih*0.15"),
+    "irmak_c": ("irmak", 1.5, 4.5, "hflip,crop=iw*0.8:ih*0.8:iw*0.1:ih*0.1"), "dev_c": ("dev", 1.5, 4.5, "hflip,crop=iw*0.8:ih*0.8:iw*0.1:ih*0.1"), "gozler_c": ("gozler", 1.5, 4.5, "hflip,crop=iw*0.8:ih*0.8:iw*0.1:ih*0.1"),
+    "sualti_b": ("sualti", 1.0, 3.0, "hflip,crop=iw*0.85:ih*0.85:iw*0.075:ih*0.05"),  # 25.12 KK tur 2: 3 sn sonrası baş kayboluyor
     # olcek_a/b çıkarıldı (25.12 KK: minibüste plaka ve logo, kamera kaydığı için gizlenemedi)
     "kursun_a": ("kursun2", 0, 3), "kursun_b": ("kursun2", 3, 6),
     "tasima_a": ("tasima2", 0, 3), "tasima_b": ("tasima2", 3, 6),
@@ -40,8 +44,8 @@ PX_SINIR = {"balikci_b": 8.0, "safari": 14.5}  # safari: 15. sn sonrası sol alt
 KATEGORI = {
     # 25.12 KK: yuzen (su varanı), kuyruk (gharial), yakin (aligatör), yukaridan (tuzlu su timsahı), agiz/dogal (tür belirsiz) çıkarıldı
     "T": ["kumda", "safari", "yuruyen", "kiyida"],  # 25.12 KK tur 3: gunesli (kırmızı toprak, çiftlik görünümü) çıktı                       # karada timsah
-    "S": ["safari", "irmak_a", "sualti", "irmak_b", "gozler_b"],                    # suda timsah (Veo parçaları da)
-    "Y": ["kumda", "dev_a", "gozler_a", "dev_b"],                                   # yakın plan
+    "S": ["safari", "irmak_a", "sualti", "irmak_b", "gozler_b", "irmak_c", "sualti_b", "irmak_d", "gozler_d"],                    # suda timsah (Veo parçaları da)
+    "Y": ["kumda", "dev_a", "gozler_a", "dev_b", "dev_c", "gozler_c"],                                   # yakın plan
     "K": ["balikci_a", "balikci_b", "gun_batimi", "havadan_a"],                     # göl ve insanlar (uzak)
     "M": ["havadan_a", "havadan_b", "gun_batimi"],  # aygir_b çıktı (KK: hayvanat bahçesi görünümü ilgisiz cümlelerde)                       # manzara
     "A": ["aygir_a", "manda"],  # aygir_b çıktı (hayvanat bahçesi)                                            # av hayvanları
@@ -176,20 +180,20 @@ HARITA = {
     102: 'tasima_b',
     103: 'gece_a',
     104: 'gece_b',
-    105: 'kafes_a',
+    105: 'tasima_b',
     106: 'S',
     107: 'gr_c111',
     108: 'S',
     109: 'M',
-    110: 'kafes_b',
+    110: 'gece_b',
     111: 'firtina_a',
     112: 'gr_c116',
-    113: 'kafes_a',
+    113: 'tasima_a',
     114: 'firtina_b',
     115: 'M',
     116: 'gece_a',
     117: 'K',
-    118: 'gozler_a',
+    118: 'Y',
     '119-121': 'gr_zaman_cizelgesi',
     122: 'S',
     123: 'T',
@@ -207,12 +211,12 @@ HARITA = {
     136: 'T',
     137: 'Y',
     138: 'M',
-    139: 'dev_a',
+    139: 'Y',
     140: 'T',
     141: 'K',
-    142: 'kafes_b',
-    143: 'kafes_a',
-    144: 'dev_b',
+    142: 'gece_b',
+    143: 'tasima_a',
+    144: 'Y',
     145: 'M M M M',
 }
 ENC = ["-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-profile:v", "high",
