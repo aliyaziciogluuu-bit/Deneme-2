@@ -708,3 +708,11 @@ ffmpeg xfade + drawtext zinciri çıktıyı yuv444p / 'High 4:4:4 Predictive' ya
 - Kaynak eşlemeye tırnaklı alıntı YALNIZ açılmış sayfanın metninden kopyalanır; arama aracının özeti alıntı sayılmaz (tur 1'de 4 sayfada olmayan alıntı çıktı).
 - Yabancı viralden gelen konuda senaryodan ÖNCE ana kaynak siteleri açılıyor mu bakılır; engelliyse izin istenir.
 - Tek kişinin sözü ya da tek ülkenin verisi cümlenin içinde "X'e göre / Y'de" diye söylenir.
+
+## Shorts dağıtım dersi — m34 kuğu (25.12.2026 16:58, kanal sahibi "bu dediklerini unutma")
+Kuğu: izlemeye devam %71, ortalama izleme %86, ama 20 saatte 1,9B; ikinci dalga gelmedi. Teşhis ve KESİN KURALLAR (her yeni Shorts'ta uygulanır):
+1. **Döngü:** son kare/son cümle ilk kareye bağlanır; hikâye sonda "kapanmaz". Hedef ortalama izleme ≥%100 (yeniden izleme). Kapanan hikâye (kurtarıldı, sarıldı, bitti) son saniyede başa dönen bir soruyla ya da açılış karesiyle birleştirilir.
+2. **İlk 2 saniye temiz:** ABONE OL düğmesi, el işareti, kalp, birden çok yazı yok. Yalnız hayvan + tek kısa soru/iddia. Abone çağrısı en erken ortadan sonra, küçük.
+3. **Konu:** son aylarda milyonlarca izlenmiş viral hikâyenin birebir kopyası seçilmez (izleyici görmüş, YouTube benzerini az dağıtır); az bilinen ama güçlü an seçilir. Remix yapılacaksa açı/son farklı olur.
+4. Ölçüm: her Shorts'ta ilk 1 sa, 3 sa ve 24 sa izlenme + ortalama izleme yüzdesi kaydedilir; %100 altı ve 3 saatte düzleşme = bu kurallardan biri ihlal edilmiş mi diye bakılır.
+5. Yayın: günde en çok 2 video, 15:00/18:00 (gece 21:00 ilk dalgayı uykuya denk getiriyor) — 28 Ara'dan itibaren deney (kanal sahibi onayı bekliyor).
