@@ -509,3 +509,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 25.12.2026 12:31 — BAŞLIK DEĞİŞTİ (kanal sahibi, vidIQ uygulaması): m34 kuğu 'Herkesin Korktuğu Kuğu Aslında Ne Yapıyordu? 🥺' → önerilen 'Anne Kuğu Adamı Sıkışan Yavrusuna Götürdü 🥺' (öneri 1, kanal sahibi doğruladı 12:32). Değişiklik anı: 15 sa 31 dk, 1,7B. Ölçüm: akşam turu (≈22:00) ve 26.12 sabah.
 - 25.12.2026 13:30 — ONAY 'B' (kanal sahibi): 21-gustave 153 cümle ayı üslubuyla yeniden seslendiriliyor (Gemini TTS Charon, ≈0,3 $). Eski ses _ses_A/ (git dışı).
 - 25.12.2026 15:02 — HATIRLATMA: kaniş m9 YouTube 15:00 yayında; sabit yorum hatırlatıldı (push). Instagram Reel c75a77ed 15:02'de hâlâ 'scheduled' (12:00Z sırası), yeniden bakılacak.
+- 25.12.2026 15:24 — 21-gustave yeni sesle SON KONTROL BÜTÜN TESTLER GEÇTİ (15/15, 153/153 birebir), 9 dk 55 sn. Kaniş Instagram Reel yayında (DhXu5ABM2Ut).
