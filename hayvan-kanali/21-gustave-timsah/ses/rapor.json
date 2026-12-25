@@ -829,92 +829,92 @@
   "yazi": "O zaman sona sakladığımız sayıya gelelim.",
   "duyulan": "O zaman sona sakladığımız sayıya gelelim.",
   "hata": 0,
-  "sure": 2.54,
+  "sure": 2.8,
   "uygun": true
  },
  "131": {
   "yazi": "Yıllar sonra Faye kendi sayısını bir yazara anlattı.",
   "duyulan": "Yıllar sonra Fay kendi sayısını bir yazara anlattı.",
   "hata": 0,
-  "sure": 3.82,
+  "sure": 3.48,
   "uygun": true
  },
  "132": {
   "yazi": "Her olayı kayda geçirdiğini söyledi.",
   "duyulan": "her olayı kayda geçirdiğini söyledi.",
   "hata": 0,
-  "sure": 2.36,
+  "sure": 2.08,
   "uygun": true
  },
  "133": {
   "yazi": "Sayısı altmıştı, belki de daha azdı.",
   "duyulan": "Sayısı altmıştı, belki de daha azdı.",
   "hata": 0,
-  "sure": 3.02,
+  "sure": 2.84,
   "uygun": true
  },
  "134": {
   "yazi": "Yani üç yüzden altmışa. Arada dev bir boşluk var.",
-  "duyulan": "Yani 300'den 60'a. Arada dev bir boşluk var.",
+  "duyulan": "yani 300'den 60'a. Arada dev bir boşluk var.",
   "hata": 0,
-  "sure": 4.24,
+  "sure": 4.64,
   "uygun": true
  },
  "135": {
   "yazi": "Altmış da tek bir adamın kaydı, ama yine korkunç bir sayı.",
-  "duyulan": "Altmış da tek bir adamın kaydı, ama yine korkunç bir sayı.",
+  "duyulan": "60 da tek bir adamın kaydı, ama yine korkunç bir sayı.",
   "hata": 0,
-  "sure": 4.28,
+  "sure": 4.72,
   "uygun": true
  },
  "136": {
   "yazi": "Aradaki fark nereden geliyor?",
   "duyulan": "Aradaki fark nereden geliyor?",
   "hata": 0,
-  "sure": 1.76,
+  "sure": 1.58,
   "uygun": true
  },
  "137": {
   "yazi": "O yıllarda bölge savaştaydı; Gustave'ın ününde bunun da payı olabilir.",
-  "duyulan": "O yıllarda bölge savaştaydı. Gustav'ın ününde bunun da payı olabilir.",
+  "duyulan": "o yıllarda Bölge Savaş'taydı. Gustav'ın ününde bunun da payı olabilir.",
   "hata": 0,
-  "sure": 4.46,
+  "sure": 5.24,
   "uygun": true
  },
  "138": {
-  "yazi": "Timsahlar zevk için öldürmez, acıkınca saldırır.",
-  "duyulan": "Allison Leslie'ye göre timsahlar zevk için öldürmez, acıkınca saldırır.",
+  "yazi": "Timsah zevk için öldürmez; avlanmak ya da kendini ve yuvasını korumak için saldırır.",
+  "duyulan": "Timsah zevk için öldürmez, avlanmak ya da kendini ve yuvasını korumak için saldırır.",
   "hata": 0,
-  "sure": 5.36,
-  "uygun": true,
-  "tek_basina": true
+  "sure": 5.54,
+  "uygun": true
  },
  "139": {
   "yazi": "Timsah gerçekti; fotoğrafı çekildi, yıllarca izlendi.",
-  "duyulan": "Timsah gerçekti, fotoğrafı çekildi, yıllarca izlendi.",
+  "duyulan": "Timsah gerçekti. Fotoğrafı çekildi, yıllarca izlendi.",
   "hata": 0,
-  "sure": 4.0,
-  "uygun": true
+  "sure": 4.94,
+  "uygun": true,
+  "tek_basina": true
  },
  "140": {
   "yazi": "Efsane olan, büyük olasılıkla arkasındaki sayının büyüklüğü.",
   "duyulan": "Efsane olan, büyük olasılıkla arkasındaki sayının büyüklüğü.",
   "hata": 0,
-  "sure": 3.96,
+  "sure": 4.32,
   "uygun": true
  },
  "141": {
   "yazi": "Göl kıyısındaki insanlar için mesele her gün inilen su.",
   "duyulan": "Göl kıyısındaki insanlar için mesele her gün inilen su.",
   "hata": 0,
-  "sure": 4.16,
+  "sure": 3.92,
   "uygun": true
  },
  "142": {
   "yazi": "Kafesteki o geceyi hâlâ kimse açıklayamıyor.",
-  "duyulan": "kafesteki geceyi de hâlâ kimse açıklayamıyor.",
+  "duyulan": "kafesteki o geceyi hâlâ kimse açıklayamıyor.",
   "hata": 0,
-  "sure": 3.02,
+  "sure": 3.44,
   "uygun": true
  },
  "000": {
@@ -999,6 +999,34 @@
   "duyulan": "bir Nil timsahı ne kadar bekleyebilir?",
   "hata": 0,
   "sure": 2.5,
+  "uygun": true
+ },
+ "143": {
+  "yazi": "Ekip onu yakalayamadı.",
+  "duyulan": "ekip onu yakalayamadı.",
+  "hata": 0,
+  "sure": 1.22,
+  "uygun": true
+ },
+ "144": {
+  "yazi": "Geriye boş bir kafes ve büyük bir sayı kaldı.",
+  "duyulan": "geriye boş bir kafes ve büyük bir sayı kaldı.",
+  "hata": 0,
+  "sure": 2.96,
+  "uygun": true
+ },
+ "145": {
+  "yazi": "Bazen efsane, hayvanın kendisinden hızlı büyür.",
+  "duyulan": "Bazen efsane hayvanın kendisinden hızlı büyür.",
+  "hata": 0,
+  "sure": 3.34,
+  "uygun": true
+ },
+ "146": {
+  "yazi": "Komşunu tanı.",
+  "duyulan": "komşunu tanı.",
+  "hata": 0,
+  "sure": 0.93,
   "uygun": true
  }
 }
