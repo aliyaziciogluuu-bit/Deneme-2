@@ -211,10 +211,11 @@
  },
  "041": {
   "yazi": "Oysa yüzeyde iki göz ve iki burun deliği duruyor olabilir.",
-  "duyulan": "Oysa yüzeyde iki göz ve iki burun doluyu duruyor olabilir.",
-  "hata": 1,
-  "sure": 4.46,
-  "uygun": true
+  "duyulan": "Oysa yüzeyde iki göz ve iki burun deliği duruyor olabilir.",
+  "hata": 0,
+  "sure": 5.48,
+  "uygun": true,
+  "tek_basina": true
  },
  "042": {
   "yazi": "Gözleri, kulakları ve burnu başının tepesinde.",
@@ -332,8 +333,9 @@
   "yazi": "Faye'e göre cevap onun koca gövdesindeydi.",
   "duyulan": "Fa'ya göre cevap onun koca gövdesindeydi.",
   "hata": 0,
-  "sure": 2.86,
-  "uygun": true
+  "sure": 3.43,
+  "uygun": true,
+  "tek_basina": true
  },
  "060": {
   "yazi": "Burundi'deki öteki timsahların yaklaşık üç katıydı, deniyordu.",
@@ -351,10 +353,11 @@
  },
  "062": {
   "yazi": "O yüzden daha ağır ve büyük avlara yöneldiği düşünülüyor.",
-  "duyulan": "O yüzden daha ağır ve büyük havlara yöneldiği düşünülüyor.",
-  "hata": 1,
-  "sure": 3.8,
-  "uygun": true
+  "duyulan": "O yüzden daha ağır ve büyük avlara yöneldiği düşünülüyor.",
+  "hata": 0,
+  "sure": 4.82,
+  "uygun": true,
+  "tek_basina": true
  },
  "063": {
   "yazi": "Su aygırı, manda ve ne yazık ki insan.",
@@ -407,17 +410,19 @@
  },
  "070": {
   "yazi": "Saldırılar yüzerken, balık tutarken, ev işi yaparken kaydedilmiş.",
-  "duyulan": "saldırılar, yüzerken, balık tutarken, ev işi yaparken kaydedilmiş. Yani...",
-  "hata": 1,
-  "sure": 5.54,
-  "uygun": true
+  "duyulan": "Saldırılar, yüzerken, balık tutarken, ev işi yaparken kaydedilmiş.",
+  "hata": 0,
+  "sure": 4.92,
+  "uygun": true,
+  "tek_basina": true
  },
  "071": {
   "yazi": "Yani su kenarındaki en sıradan işler sırasında; bu yüzden yerel uyarılar önemli.",
-  "duyulan": "su kenarındaki en sıradan işler sırasında. Bu yüzden yerel uyarılar önemli.",
-  "hata": 1,
-  "sure": 5.3,
-  "uygun": true
+  "duyulan": "Yani su kenarındaki en sıradan işler sırasında. Bu yüzden yerel uyarılar önemli.",
+  "hata": 0,
+  "sure": 6.84,
+  "uygun": true,
+  "tek_basina": true
  },
  "072": {
   "yazi": "Ölümcül saldırıların çoğundan üç metreyi aşan timsahlar sorumlu.",
@@ -535,8 +540,9 @@
   "yazi": "Sağ kürek kemiğinin yanında da derin bir yara izi.",
   "duyulan": "sağ kürek kemiğinin yanında da derin bir yara izi.",
   "hata": 0,
-  "sure": 3.42,
-  "uygun": true
+  "sure": 3.88,
+  "uygun": true,
+  "tek_basina": true
  },
  "089": {
   "yazi": "Ona kim ateş etti? Orası karanlıkta kaldı.",
