@@ -1,0 +1,44 @@
+{
+ "000": {
+  "yazi": "Bu dev timsaha üç yüz ölüm yazıldı.",
+  "duyulan": "bu dev timsaha 300 ölüm yazıldı.",
+  "hata": 0,
+  "sure": 3.44,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Adı Gustave. Burundi'de, Tanganika Gölü kıyısında ün saldı.",
+  "duyulan": "Adı Gustav. Burundi'de Tanganyika Gölü kıyısında ün saldı.",
+  "hata": 0,
+  "sure": 4.94,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Ama bu sayı hiçbir zaman doğrulanmadı.",
+  "duyulan": "Ama bu sayı hiçbir zaman doğrulanmadı.",
+  "hata": 0,
+  "sure": 2.34,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Hepsinin tek timsaha ait olması da şüpheli.",
+  "duyulan": "Hepsinin tek timsaha ait olması da şüpheli.",
+  "hata": 0,
+  "sure": 2.7,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Onu yıllarca izleyen adamın sayısı çok daha küçük.",
+  "duyulan": "onu yıllarca izleyen adamın sayısı çok daha küçük.",
+  "hata": 0,
+  "sure": 3.74,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Tam videosu kanalımızda.",
+  "duyulan": "Tam videosu kanalımızda.",
+  "hata": 0,
+  "sure": 1.9,
+  "uygun": true
+ }
+}

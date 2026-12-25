@@ -177,7 +177,7 @@
      "yazi": "Peki gerçekte kaç kişiydi? O gece kafeste ne oldu?"
     },
     {
-     "yazi": "Afrika'da ondan büyük avcı yok."
+     "yazi": "Afrika'da Nil timsahından büyük avcı yok."
     },
     {
      "yazi": "Boyunun altı metreyi aştığı söyleniyor."
@@ -282,8 +282,8 @@
      "ses": "Onu yıllarca izleyen Fay'in kendi sayısı çok daha küçük."
     },
     {
-     "yazi": "Faye bir ara tek yılda on yedi ölümü ona bağlamıştı.",
-     "ses": "Fay bir ara tek yılda on yedi ölümü ona bağlamıştı."
+     "yazi": "Faye bir yıl onun izini sürüp on yedi ölüm saydığını anlatmıştı.",
+     "ses": "Fay bir yıl onun izini sürüp on yedi ölüm saydığını anlatmıştı."
     },
     {
      "yazi": "Onun toplam sayısını sona saklayalım."
@@ -351,7 +351,7 @@
      "yazi": "Karada kısa bir atılım yapabiliyor, ama asıl gücü suda."
     },
     {
-     "yazi": "Üstelik bu dev obur bir hayvan değil."
+     "yazi": "Üstelik Nil timsahı obur bir hayvan değil."
     },
     {
      "yazi": "O zaman Gustave neden insanların peşine düşsün?",
@@ -401,7 +401,7 @@
      "yazi": "Saldırılar yüzerken, balık tutarken, ev işi yaparken kaydedilmiş."
     },
     {
-     "yazi": "Yani su kenarındaki en sıradan işler sırasında."
+     "yazi": "Yani su kenarındaki en sıradan işler sırasında; bu yüzden yerel uyarılar önemli."
     },
     {
      "yazi": "Ölümcül saldırıların çoğundan üç metreyi aşan timsahlar sorumlu."
@@ -425,8 +425,8 @@
      "yazi": "Ağırlığı birkaç yüz kilodan yedi yüz elli kiloya kadar çıkıyor."
     },
     {
-     "yazi": "Gustave'ın boyu bunun da üstünde.",
-     "ses": "Güstav'ın boyu bunun da üstünde."
+     "yazi": "Gustave için tahmin edilen boy bunun da üstünde.",
+     "ses": "Güstav için tahmin edilen boy bunun da üstünde."
     },
     {
      "yazi": "Ağırlığı için de dokuz yüz kilonun üstü tahmin ediliyor."
@@ -450,7 +450,7 @@
      "yazi": "Ama bu pek olası görülmüyordu."
     },
     {
-     "yazi": "Daha gerçekçi tahmin altmış yaş civarıydı. Hâlâ büyüyordu."
+     "yazi": "Daha gerçekçi tahmin altmış yaş civarıydı. O tahmine göre hâlâ büyüyordu."
     },
     {
      "yazi": "Gövdesinde de başka bir hikâyenin izleri vardı."
@@ -550,7 +550,7 @@
      "yazi": "Keçi yoktu."
     },
     {
-     "yazi": "Keçi yükselen suyla kaçmış olabilirdi. Ya da kafes bozulmuştu."
+     "yazi": "Keçi yükselen suyla kaçmış olabilirdi. Ya da kafes bozulmuş olabilirdi."
     },
     {
      "yazi": "Kayıt olmadığı için gerçeği kimse öğrenemedi."
@@ -597,13 +597,13 @@
      "yazi": "Ne bir beden ne bir fotoğraf ortaya çıktı."
     },
     {
-     "yazi": "Yaş tahmini doğruysa bugün yetmişlerinde olmalı."
+     "yazi": "O tahmin doğruysa bugün seksenlerinde olmalı."
     },
     {
      "yazi": "Büyük timsah türlerinin en fazla yetmiş ile yüz yıl yaşayabildiği düşünülüyor."
     },
     {
-     "yazi": "Yani hâlâ o sularda olması mümkün, ama bunu gösteren kanıt yok."
+     "yazi": "Yani hâlâ yaşaması zor ama imkânsız değil; bunu gösteren kanıt da yok."
     }
    ]
   },
@@ -637,7 +637,7 @@
      "ses": "O yıllarda bölge savaştaydı; Güstav'ın ününde bunun da payı olabilir."
     },
     {
-     "yazi": "Timsahlar zevk için öldürmez, acıkınca saldırır."
+     "yazi": "Timsah zevk için öldürmez; avlanmak ya da kendini ve yuvasını korumak için saldırır."
     },
     {
      "yazi": "Timsah gerçekti; fotoğrafı çekildi, yıllarca izlendi."

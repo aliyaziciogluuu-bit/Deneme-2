@@ -917,5 +917,82 @@
   "hata": 0,
   "sure": 3.02,
   "uygun": true
+ },
+ "000": {
+  "yazi": "Fırtınalı bir gecenin sabahında, dev bir kafes yarı batık bulundu.",
+  "duyulan": "Fırtınalı bir gecenin sabahında dev bir kafes yarı batık bulundu.",
+  "hata": 0,
+  "sure": 5.34,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Burundi'de tek bir hayvan için kurulmuştu.",
+  "duyulan": "Burundi'de tek bir hayvan için kurulmuştu.",
+  "hata": 0,
+  "sure": 3.14,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Gustave adlı dev bir Nil timsahı için.",
+  "duyulan": "Gustav adlı dev bir Nil timsahı için.",
+  "hata": 0,
+  "sure": 3.6,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Ona üç yüze yakın can yazıldı.",
+  "duyulan": "Ona 300'e yakın can yazıldı.",
+  "hata": 0,
+  "sure": 2.62,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Ama bu sayı hiçbir zaman doğrulanmadı.",
+  "duyulan": "ama bu sayı hiçbir zaman doğrulanmadı.",
+  "hata": 0,
+  "sure": 2.74,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Peki gerçekte kaç kişiydi? O gece kafeste ne oldu?",
+  "duyulan": "Peki gerçekte kaç kişiydi, o gece kafeste ne oldu?",
+  "hata": 0,
+  "sure": 4.68,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Afrika'da ondan büyük avcı yok.",
+  "duyulan": "Afrika'da ondan büyük avcı yok.",
+  "hata": 0,
+  "sure": 2.56,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Boyunun altı metreyi aştığı söyleniyor.",
+  "duyulan": "Boyunun 6 metreyi aştığı söyleniyor.",
+  "hata": 0,
+  "sure": 2.82,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Saldırı kayıtları bin dokuz yüz seksen yediye uzanıyor.",
+  "duyulan": "Saldırı kayıtları 1987'ye uzanıyor.",
+  "hata": 0,
+  "sure": 3.54,
+  "uygun": true
+ },
+ "009": {
+  "yazi": "Kıyı köylerinde insanlar suya gitti, bazıları geri dönmedi.",
+  "duyulan": "kıyı köylerinde insanlar suya gitti, bazıları geri dönmedi.",
+  "hata": 0,
+  "sure": 5.1,
+  "uygun": true
+ },
+ "010": {
+  "yazi": "Kafesi aklında tut.",
+  "duyulan": "kafesi aklında tut.",
+  "hata": 0,
+  "sure": 1.45,
+  "uygun": true
  }
 }

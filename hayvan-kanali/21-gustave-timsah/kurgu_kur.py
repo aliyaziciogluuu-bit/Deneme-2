@@ -67,7 +67,7 @@ KART = {
     105: ("9 M", "neredeyse bir tonluk kafes", "kafes_b"),
     111: ("3", "dev kement", "px:balikci_a:1"),
     116: ("KAYIT YOK", "o gece kamera çalışmadı", "gece_b"),
-    132: ("70", "yaşında olmalı · tahmin doğruysa", "dev_b"),
+    132: ("80", "yaşında olmalı · tahmin doğruysa", "dev_b")  # 25.12 bilgi kontrolü: 60 tahmini 2005 tarihli,
 }
 # cümle haritası: "i" ya da "i-j" (birden çok cümle tek çekim) → simgeler
 # simge: kategori harfi, Veo parçası adı, grafik adı (klipler/<ad>.mp4) ya da "kart" (o cümlenin rakam kartı)

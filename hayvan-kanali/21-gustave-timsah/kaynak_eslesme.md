@@ -177,3 +177,6 @@ Minibüs, araba ve musluk benzetmeleri kanalındır.
 
 ## Tur 2 notu (25.12.2026 01:42, bilgi kontrolü)
 IOL/IFL1/IFL2 bilgi kontrolcüsü tarafından açıldı (HTTP 200) ve şu alıntılar birebir bulundu: c20 IOL "has lived in Burundi since the early 1980s" · c33 IFL2 "this unverified figure is almost certainly overblown" · c36 IFL1/IFL2 "17 people had been eaten between Kanyosha and Minago" · c62 IFL1 "He is three times as big as the other crocodiles in Burundi" · c88–89 IFL1 "far younger than the legends which put him at 100" · c101 IOL "with specialists from France and South Africa in 2002" · c127 IFL1 "reportedly spotted in 2015, dragging an antelope into the water" · c128 IFL2 "an unconfirmed encounter in 2015".
+
+## 25.12.2026 15:50 düzeltme notu
+Metin editörü + bilgi kontrolü tur 1 RET sonrası senaryo 147 cümleye indi; çıkarılan cümleler (dalış, mide, kuluçka, musluk, Uganda, 'suya girme', Leslie atfı, abone/sıradaki) bu tablodan düşer. Değişen cümlelerin kaynakları: yaş (National Geographic 2005: ~60 → bugün seksenler), saldırı nedeni (Wikipedia 'Crocodile attack'), Nil timsahı en büyük avcı (Wikipedia 'Nile crocodile'), 17 ölüm (IFLScience).
