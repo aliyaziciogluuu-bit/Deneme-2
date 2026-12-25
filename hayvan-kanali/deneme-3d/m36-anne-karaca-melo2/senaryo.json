@@ -1,0 +1,120 @@
+{
+ "dikey": true,
+ "baslik": "Bu Karaca Kadından Ne İstiyordu? 🥺🦌 #shorts",
+ "aciklama": "Anne karaca bahçe kapısına gelip kadını burnuyla itti, sonra ormana yürüdü. Kadın peşinden gidince sebebini gördü.\nBu videoyu hayvanları seven birine gönder ❤️\nBu video temsilî bir hikâyedir; görüntüler yapay zekâ ile canlandırılmıştır.\n\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #karaca #yavrukaraca #hayvankurtarma #anneşefkati #avludakikomşular",
+ "etiketler": [
+  "karaca",
+  "anne karaca",
+  "yavru karaca",
+  "geyik",
+  "hayvan kurtarma",
+  "anne şefkati",
+  "shorts"
+ ],
+ "beyan": "Tüm görüntüler yapay zekâ ile (Google Veo 3.1) üretilmiştir; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "duygu_piyano_keman_magmi",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Sen hiç bir hayvanın senden yardım istediğini hissettin mi? Yorumlara yaz 👇🦌",
+ "sahneler": [
+  {
+   "ad": "Anne Kedi Yavrularını Kapıya Bıraktı… Sonra Bakın Ne Oldu 🥺🐱 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Bu anne karaca kadını bir türlü bırakmıyordu."
+    },
+    {
+     "yazi": "Burnuyla itti, inledi, sonra ormana doğru yürüdü."
+    },
+    {
+     "yazi": "Kadın peşinden gidince gördüğü şeyle donup kaldı."
+    },
+    {
+     "yazi": "Minik yavru paslı bir tele dolanmıştı."
+    },
+    {
+     "yazi": "Peki anne, yavrusuna dokunmasına izin verecek miydi?"
+    },
+    {
+     "yazi": "Kadın teli tek tek kesti."
+    },
+    {
+     "yazi": "Yavru titreyerek kalktı ve annesine sokuldu."
+    },
+    {
+     "yazi": "Ama her şey, kapıya gelen o karacayla başladı…"
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ikonlar": [
+   {
+    "cumle": 1,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.4,
+    "sure": 2.0,
+    "boy": 190
+   },
+   {
+    "cumle": 3,
+    "tur": "emoji",
+    "e": "😢",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.3,
+    "sure": 2.0,
+    "boy": 190
+   },
+   {
+    "cumle": 5,
+    "tur": "emoji",
+    "e": "🙏",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.3,
+    "sure": 1.8,
+    "boy": 190
+   }
+  ],
+  "cta": [
+   5
+  ],
+  "son": {
+   "cumle": 6,
+   "tur": "kalp",
+   "xy": [
+    0.74,
+    0.24
+   ]
+  }
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.1,
+ "bitis_sn": 0.6,
+ "muzik_db": -19,
+ "muzik_oran": 2,
+ "altyazi_y": 0.14,
+ "ozgunluk": "Orijinal Yenro6aZrzU (2,5 Mn, 39 sn): tek plan, İngilizce konuşma, müzik yok, kadın yüzü, döngü yok, kurtarma 22 sn. Bizde: Türkçe duygusal anlatıcı, gerilim sorusu, Türkiye'nin karacası, yüz yok, kurtarma kısa, döngülü son.",
+ "dongu": "Son çekim = açılış klibi (kapıda kadını iten karaca); son cümle ilk cümleye akar."
+}

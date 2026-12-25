@@ -213,3 +213,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 25.12.2026 13:06 — 21-gustave ses tarzı karşılaştırması (5 cümle × 2, ≈0,01 $): A varsayılan üslup, B ayı üslubu. kanal/veri/ses_kiyas/
 - 25.12.2026 13:30 — ONAY 'B' (kanal sahibi): 21-gustave 153 cümle ayı üslubuyla yeniden seslendiriliyor (Gemini TTS Charon, ≈0,3 $). Eski ses _ses_A/ (git dışı).
 - 25.12.2026 23:27 — m36 karaca Veo ≈3,6 $ (3 klip × 8 sn)
+- 26.12.2026 00:16 — m36 karaca Veo ek ≈3,6 $ (k1-k3 yeniden); m36 toplam ≈7,2 $

@@ -1,0 +1,220 @@
+{
+ "eski": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m35-yol-kugu-melo3",
+ "yeni": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m36-anne-karaca-melo2",
+ "cumleler": [
+  "Bu anne karaca kadını bir türlü bırakmıyordu.",
+  "Burnuyla itti, inledi, sonra ormana doğru yürüdü.",
+  "Kadın peşinden gidince gördüğü şeyle donup kaldı.",
+  "Minik yavru paslı bir tele dolanmıştı.",
+  "Peki anne, yavrusuna dokunmasına izin verecek miydi?",
+  "Kadın teli tek tek kesti.",
+  "Yavru titreyerek kalktı ve annesine sokuldu.",
+  "Ama her şey, kapıya gelen o karacayla başladı…"
+ ],
+ "senaryo": {
+  "baslik": "Bu Karaca Kadından Ne İstiyordu? 🥺🦌 #shorts",
+  "sabit_yorum": "Sen hiç bir hayvanın senden yardım istediğini hissettin mi? Yorumlara yaz 👇🦌",
+  "aciklama": "Anne karaca bahçe kapısına gelip kadını burnuyla itti, sonra ormana yürüdü. Kadın peşinden gidince sebebini gördü.\nBu videoyu hayvanları seven birine gönder ❤️\nBu video temsilî bir hikâyedir; görüntüler yapay zekâ ile canlandırılmıştır.\n\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #karaca #yavrukaraca #hayvankurtarma #anneşefkati #avludakikomşular",
+  "etiketler": [
+   "karaca",
+   "anne karaca",
+   "yavru karaca",
+   "geyik",
+   "hayvan kurtarma",
+   "anne şefkati",
+   "shorts"
+  ],
+  "beyan": "Tüm görüntüler yapay zekâ ile (Google Veo 3.1) üretilmiştir; hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "muzik": "duygu_piyano_keman_magmi",
+  "muzik_db": -19,
+  "muzik_oran": 2,
+  "altyazi_y": 0.14,
+  "ozgunluk": "Orijinal Yenro6aZrzU (2,5 Mn, 39 sn): tek plan, İngilizce konuşma, müzik yok, kadın yüzü, döngü yok, kurtarma 22 sn. Bizde: Türkçe duygusal anlatıcı, gerilim sorusu, Türkiye'nin karacası, yüz yok, kurtarma kısa, döngülü son.",
+  "dongu": "Son çekim = açılış klibi (kapıda kadını iten karaca); son cümle ilk cümleye akar."
+ },
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ikonlar": [
+   {
+    "cumle": 1,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.4,
+    "sure": 2.0,
+    "boy": 190
+   },
+   {
+    "cumle": 3,
+    "tur": "emoji",
+    "e": "😢",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.3,
+    "sure": 2.0,
+    "boy": 190
+   },
+   {
+    "cumle": 5,
+    "tur": "emoji",
+    "e": "🙏",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.3,
+    "sure": 1.8,
+    "boy": 190
+   }
+  ],
+  "cta": [
+   5
+  ],
+  "son": {
+   "cumle": 6,
+   "tur": "kalp",
+   "xy": [
+    0.74,
+    0.24
+   ]
+  }
+ },
+ "cekimler": [
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/k41/veo/k1.mp4",
+    0.0,
+    3.0,
+    {
+     "zoom": [
+      1.0,
+      1.05
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/k41/veo/k1.mp4",
+    3.0,
+    4.8,
+    {}
+   ],
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/k41/veo/k1.mp4",
+    5.3,
+    7.6,
+    {}
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/k41/veo/k2y.mp4",
+    3.4,
+    7.1,
+    {
+     "kx": 0.99,
+     "ky": 0.15,
+     "kz": 1.55,
+     "zoom": [
+      1.0,
+      1.04
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/k41/veo/k2y.mp4",
+    7.1,
+    9.87,
+    {
+     "kx": 0.99,
+     "ky": 0.15,
+     "kz": 1.55,
+     "zoom": [
+      1.04,
+      1.1
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/k41/veo/k3y.mp4",
+    0.25,
+    3.7,
+    {
+     "kx": 1.0,
+     "ky": 1.0,
+     "kz": 1.335,
+     "zoom": [
+      1.0,
+      1.04
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/k41/veo/k3y.mp4",
+    3.7,
+    4.5,
+    {
+     "kx": 1.0,
+     "ky": 1.0,
+     "kz": 1.335,
+     "zoom": [
+      1.0,
+      1.04
+     ]
+    }
+   ],
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/k41/veo/k3y.mp4",
+    5.0,
+    6.3,
+    {}
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/k41/veo/k3y.mp4",
+    6.3,
+    9.85,
+    {
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/k41/veo/k1y.mp4",
+    0.0,
+    4.55,
+    {
+     "zoom": [
+      1.05,
+      1.0
+     ]
+    }
+   ]
+  ]
+ ]
+}

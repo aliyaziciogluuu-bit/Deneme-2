@@ -1,8 +1,8 @@
 000 fark=0 | Bu kafes dev bir timsah için kuruldu. || Bu kafes dev bir timsah için kuruldu.
-001 fark=0 | Yaklaşık dokuz metrelik bir kafesti. || Yaklaşık 9 metrelik bir kafesti.
+001 fark=1 | Yaklaşık dokuz metrelik bir kafesti. || Yaklaşık 9 metrelik bir kafestir.
 002 fark=0 | Günlerce yem koydular, Gustave gelmedi. || Günlerce yem koydular, Gustav gelmedi.
 003 fark=0 | Son hafta kafese canlı bir keçi bağladılar. || Son hafta kafese canlı bir keçi bağladılar.
 004 fark=0 | Bir gece fırtına çıktı ve kamera çalışmadı. || Bir gece fırtına çıktı ve kamera çalışmadı.
 005 fark=0 | Sabah olduğunda keçi yoktu. || Sabah olduğunda keçi yoktu.
-006 fark=0 | Keçi kaçtı mı, kafes mi bozuldu, bilinmiyor. || Keçi kaçtı mı, kafes mi bozuldu bilinmiyor.
-007 fark=0 | Tam videosu kanalımızda. || Tam videosu kanalımızda.
+006 fark=2 | Keçi kaçtı mı, kafes mi bozuldu, bilinmiyor. || Kıymetlice kaçtı mı, kafes mi bozuldu bilimde?
+007 fark=0 | Peki bütün bunlar nasıl başlamıştı? || Peki bütün bunlar nasıl başlamıştı?

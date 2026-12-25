@@ -1,0 +1,8 @@
+000 fark=0 | Bu anne karaca kadını bir türlü bırakmıyordu. || Bu anne Karaca, kadını bir türlü bırakmıyordu.
+001 fark=0 | Burnuyla itti, inledi, sonra ormana doğru yürüdü. || Burnu ile itti, inledi, sonra ormana doğru yürüdü.
+002 fark=1 | Kadın peşinden gidince gördüğü şeyle donup kaldı. || Kıdın peşinden gidince, gördüğü şeyle donup kaldı. || large-v3: Kadın peşinden gidince gördüğü şeyle donup kaldı.
+003 fark=0 | Minik yavru paslı bir tele dolanmıştı. || Minik yavru paslı bir tele dolanmıştı.
+004 fark=1 | Peki anne, yavrusuna dokunmasına izin verecek miydi? || Peki anne yavrusunda dokunmasına izin verecek miydi? || large-v3: Peki anne yavrusuna dokunmasına izin verecek miydi?
+005 fark=0 | Kadın teli tek tek kesti. || Kadın teli tek tek kesti.
+006 fark=0 | Yavru titreyerek kalktı ve annesine sokuldu. || Yavru titreyerek kalktı ve annesine sokuldu.
+007 fark=0 | Ama her şey, kapıya gelen o karacayla başladı… || Ama her şey kapıya gelen o karacayla başladı.
