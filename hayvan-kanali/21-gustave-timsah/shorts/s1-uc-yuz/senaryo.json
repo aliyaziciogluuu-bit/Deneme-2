@@ -16,10 +16,12 @@
   "kaynaklar": [],
   "beyan": "Canlandırmalar yapay zekâyla üretildi; gerçek timsah görüntüleri Gustave'a ait değildir. Seslendirme yapay zekâ ile yapılmıştır.",
   "ambiyans": {
-    "dosya": "../../../sesler/boz_muzik_km.ogg",
-    "seviye": 0.14,
-    "kaynak": "Müzik: Kevin MacLeod, \"Deep Haze\" ve \"Despair and Triumph\" (incompetech.com), CC BY 4.0",
-    "not": "Geçici: 17-boz-ayi müziği; yapımcı değiştirebilir."
+    "dosya": "../../footage/ambiyans.wav",
+    "seviye": 0.16,
+    "esik": 0.02,
+    "oran": 5,
+    "kaynak": "Müzik: Kevin MacLeod, \"Deep Haze\" ve \"Despair and Triumph\" (incompetech.com), CC BY 4.0. Ses efektleri: Freesound (CC0)",
+    "not": "25.12.2026: kanal sahibi 'saydıklarının hepsini ekle'; ayı videosundaki onaylı müzik + CC0 olay sesleri"
   },
   "ana_video": "Gustave: Bu Dev Timsah Gerçekten 300 İnsanı Öldürdü mü?",
   "sahneler": [
