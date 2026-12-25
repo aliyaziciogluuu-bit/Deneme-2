@@ -394,10 +394,11 @@
  },
  "056": {
   "yazi": "Oysa Nil timsahı obur bir hayvan değil.",
-  "duyulan": "Üstelik nil timsahı obur bir hayvan değil.",
-  "hata": 1,
-  "sure": 2.64,
-  "uygun": true
+  "duyulan": "Oysa Nil Timsah'ı obur bir hayvan değil.",
+  "hata": 0,
+  "sure": 2.82,
+  "uygun": true,
+  "tek_basina": true
  },
  "057": {
   "yazi": "O zaman Gustave neden insanların peşine düşsün?",
@@ -527,10 +528,11 @@
  },
  "075": {
   "yazi": "Sıradan bir erkek Nil timsahı üç buçuk ile beş metre arasında.",
-  "duyulan": "Sıradan bir erkek Nil timsahı 3,5 ila 5 metre arasında.",
+  "duyulan": "Sıradan bir erkek Nil timsahı üç buçukla beş metre arasında.",
   "hata": 0,
-  "sure": 4.64,
-  "uygun": true
+  "sure": 4.66,
+  "uygun": true,
+  "tek_basina": true
  },
  "076": {
   "yazi": "Ağırlığı birkaç yüz kilodan yedi yüz elli kiloya kadar çıkıyor.",
