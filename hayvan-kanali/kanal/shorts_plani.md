@@ -513,3 +513,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 25.12.2026 15:45 — m11 horoz 'Kendi Sesinden Sağır Olur mu?' kanal sahibi kararı: 28 Ara 15:00 (tay 25 Ara 18:00 ile çakışıyordu). Yalnız YouTube (vidIQ'da planlı Instagram yok); Studio'da kanal sahibi değiştirecek.
 - 25.12.2026 16:46 — m34 kuğu 19 sa 44 dk (yeni başlıktan 4 sa 15 dk sonra): 1,9B (değişiklikte 1,7B → +200, ≈50/sa; önceki 12 saatte ≈25/sa), %86,0, devam %71,4, 65 beğeni, +11 abone, ort. izleme 0:24. Gerçek zamanlı grafikte başlık sonrası küçük ama sürekli çubuklar. Başlık etkisi: hız ~2 kat, dalga yok.
 - 25.12.2026 17:03 — KARAR (kanal sahibi 'bence 3 veya 4 devam'): günde 2 video deneyi yapılmayacak; günde 3, stok elverirse 4 Shorts (12/15/18/21).
+- 25.12.2026 18:02 — HATIRLATMA: m27 tay 18:00 yayında; sabit yorum + başlık düzeltme hatırlatıldı (push).
