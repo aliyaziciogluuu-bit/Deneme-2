@@ -526,3 +526,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 25.12.2026 23:27 — m36 anne karaca (kanal sahibi 'Üretelim', 3–5 $): konu vidIQ outliers (5 kredi) Yenro6aZrzU 2,5 Mn. Veo k1 ret (2 yetişkin + şaha kalkma, 1,2 $), k1 tekrar KABUL (1,2 $), k2 1,2 $: arkada fazladan karaca ve ikinci benekli yavru → RET adayı. Harcanan ≈3,6 $. k2 tekrarı + k3 ile toplam ≈6 $ → onay istendi.
 - 25.12.2026 23:43 — m36 orijinal izlendi (10 kredi), kanal/veri/karaca_orijinal_analiz.md.
 - 26.12.2026 00:16 — m36 anne karaca kuruldu (deneme-3d/m36-anne-karaca-melo2, 27,2 sn): k1 temaslı açılış (3. deneme), k2 kırpılarak yüz ve fazla karaca dışarıda, k3 kırmızı tel makası; k2/k3 0,8 hız; son çekim açılışın 0,5 hız tekrarı (döngü). Son kontrol 15/15. Veo toplam ≈7,2 $ (6 klip; 3 kullanıldı), vidIQ 15 kredi.
+- 26.12.2026 00:18 — m36 vidIQ upload 6b98c69e hazır; YouTube taslağı 8e6a4993 rev 76b6c06e (26.12 15:00, herkese açık, YZ evet, kategori 15) onay bekliyor.
