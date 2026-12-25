@@ -32,10 +32,14 @@ def main():
                 if o["kelime"].lower() in y.lower() and cumleler[i]["bas"] >= o.get("sonra", 0) and cumleler[i]["bas"] - son >= o.get("aralik", 25):
                     hedef.append(i); son = cumleler[i]["bas"]
             hedef = hedef[: o.get("en_cok", 3)]
+            if not hedef:  # 25.12 KK tur 4: 'ırmağ' hiç eşleşmemişti, sessizce geçmesin
+                sys.exit(f"HATA: '{o['kelime']}' hiçbir cümleye yerleşmedi ({o['ad']})")
         for i in hedef:
             olaylar.append((o["ad"], max(cumleler[i]["bas"] + o.get("t", 0.0), 0), o.get("db", -10), o.get("sure", 5)))
     girdi = ["-stream_loop", "-1", "-i", str((k / ay["muzik"]).resolve())]
-    filtre = [f"[0:a]aresample=48000,aformat=channel_layouts=stereo,volume={ay.get('muzik_db', -6)}dB,atrim=0:{toplam:.2f}[m]"]
+    filtre = [f"[0:a]aresample=48000,aformat=channel_layouts=stereo,volume={ay.get('muzik_db', -6)}dB,atrim=0:{toplam:.2f}"
+              + (f",volume='if(lt(t,{cumleler[-1]['bit']:.2f}),1,min(1+{10 ** (ay['son_db'] / 20) - 1:.3f}*(t-{cumleler[-1]['bit']:.2f})/1.5,{10 ** (ay['son_db'] / 20):.3f}))':eval=frame" if ay.get("son_db") else "")
+              + "[m]"]  # son_db: anlatım bitince müzik yükselir (25.12 KK tur 4: final çok kısıktı)
     for j, (ad, t, db, sure) in enumerate(olaylar, start=1):
         girdi += ["-i", str(EFEKT / ad)]
         ms = int(t * 1000)
