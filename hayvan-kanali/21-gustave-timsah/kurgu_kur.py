@@ -31,7 +31,7 @@ VEO_PARCA = {
     # olcek_a/b çıkarıldı (25.12 KK: minibüste plaka ve logo, kamera kaydığı için gizlenemedi)
     "kursun_a": ("kursun2", 0, 3), "kursun_b": ("kursun2", 3, 6),
     "tasima_a": ("tasima2", 0, 3), "tasima_b": ("tasima2", 3, 6),
-    "gece_a": ("gecegorus", 0.15, 3)  # 0. kare Veo başlangıç karesi (sazlık), "gece_b": ("gecegorus", 3, 6),
+    "gece_a": ("gecegorus", 0.15, 3), "gece_b": ("gecegorus", 3, 6),  # gece_a: 0. kare Veo başlangıç karesi (sazlık)
     "firtina_a": ("firtina", 1.0, 3.5, "crop=iw*0.76:ih*0.76:iw*0.12:ih*0.12"), "firtina_b": ("firtina", 3.5, 4.9, "crop=iw*0.76:ih*0.76:iw*0.12:ih*0.12"),  # 25.12 KK: siyah bant + 4,9 sn sonrası parazit
 }
 PX_KIRP = {"safari": "crop=iw*0.58:ih*0.58:iw*0.17:ih*0.30"}  # araç direği dışarıda
