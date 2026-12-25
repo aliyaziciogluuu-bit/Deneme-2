@@ -45,7 +45,9 @@
   "kucuk": "Yakalanamadı",
   "konum": "sol",
   "gorsel_notu": "Tek dev timsah, yakın plan göz ve diş sırası, ağız kapalı ya da hafif aralık; insan, kan yok. Yazı hayvanın gözüne değmez.",
-  "test": "Seçenekler: '300 KİŞİ Mİ?' (alt: 'Yakalanamadı') – 'KAFES BOŞ' (alt: 'Üç kurşun izi') – 'EFSANE Mİ?' (alt: 'Altı metre deniyor')"
+  "test": "Seçenekler: '300 KİŞİ Mİ?' (alt: 'Yakalanamadı') – 'KAFES BOŞ' (alt: 'Üç kurşun izi') – 'EFSANE Mİ?' (alt: 'Altı metre deniyor')",
+  "hazir": true,
+  "secim": "25.12.2026 12:19 kanal sahibi: B '300 KURBAN?' (kapak_fb.py, Veo dev karesi karartıldı). Test: A 'HÂLÂ YAŞIYOR MU?', C 'KAFES BOŞ KALDI'."
  },
  "ambiyans": {
   "dosya": "../sesler/boz_muzik_km.ogg",
