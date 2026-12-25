@@ -715,4 +715,4 @@ Kuğu: izlemeye devam %71, ortalama izleme %86, ama 20 saatte 1,9B; ikinci dalga
 2. **İlk 2 saniye temiz:** ABONE OL düğmesi, el işareti, kalp, birden çok yazı yok. Yalnız hayvan + tek kısa soru/iddia. Abone çağrısı en erken ortadan sonra, küçük.
 3. **Konu:** son aylarda milyonlarca izlenmiş viral hikâyenin birebir kopyası seçilmez (izleyici görmüş, YouTube benzerini az dağıtır); az bilinen ama güçlü an seçilir. Remix yapılacaksa açı/son farklı olur.
 4. Ölçüm: her Shorts'ta ilk 1 sa, 3 sa ve 24 sa izlenme + ortalama izleme yüzdesi kaydedilir; %100 altı ve 3 saatte düzleşme = bu kurallardan biri ihlal edilmiş mi diye bakılır.
-5. Yayın: günde en çok 2 video, 15:00/18:00 (gece 21:00 ilk dalgayı uykuya denk getiriyor) — 28 Ara'dan itibaren deney (kanal sahibi onayı bekliyor).
+5. Yayın: KARAR 25.12.2026 17:03 kanal sahibi 'bence 3 veya 4 devam' → günde 2'ye inilmez; günde 3 (stok elverirse 4) video sürer. Saatler 12:00 / 15:00 / 18:00 / 21:00 içinden; 4. video yalnız kanal sahibi onayıyla.
