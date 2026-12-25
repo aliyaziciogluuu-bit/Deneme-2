@@ -150,7 +150,7 @@ def parca():
 
 def kart():
     import grafik_anim as ga
-    tmp = K / "_gecici" / "kart"
+    tmp = K / "_kart_tmp"
     tmp.mkdir(parents=True, exist_ok=True)
     for c, (buyuk, alt, arka) in KART.items():
         if (KL / f"gr_c{c}.mp4").exists():
@@ -163,7 +163,7 @@ def kart():
             yol = uzun
         ga.ust_kart(tmp, buyuk, alt, f"c{c}", uzerine=yol, sure=4.0)
         shutil.copy(tmp / f"gr_c{c}.mp4", KL / f"gr_c{c}.mp4")
-        shutil.copy(tmp / f"gr_c{c}_son.png", K / "_gecici" / f"kart_c{c}.png")
+        shutil.copy(tmp / f"gr_c{c}_son.png", tmp / f"kart_c{c}.png")
         shutil.rmtree(tmp / f"_c{c}", ignore_errors=True)
 
 
