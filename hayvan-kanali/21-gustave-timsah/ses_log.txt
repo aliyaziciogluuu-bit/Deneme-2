@@ -23,3 +23,24 @@ sahne 5 deneme 3: toplam kelime farkı 1, uygun 12/12
 sahne 6 deneme 1: toplam kelime farkı 0, uygun 7/7
 sahne 7 deneme 1: toplam kelime farkı 2, uygun 23/24
 sahne 1 deneme 1: toplam kelime farkı 5, uygun 13/15
+sahne 1 deneme 2: toplam kelime farkı 5, uygun 14/15
+sahne 1 deneme 3: toplam kelime farkı 7, uygun 13/15
+sahne 1 deneme 4: toplam kelime farkı 3, uygun 13/15
+  KONTROL ET 011: Hikâye Tanganika Gölü'nün kuzey ucunda başlıyor.  |  duyulan: Hikaye Tanganyika Gölü'nün kuzey ucunda başlıyor.
+sahne 4 deneme 1: toplam kelime farkı 6, uygun 17/19
+sahne 4 deneme 2: toplam kelime farkı 10, uygun 14/19
+sahne 4 deneme 3: toplam kelime farkı 8, uygun 16/19
+sahne 4 deneme 4: toplam kelime farkı 5, uygun 18/19
+  KONTROL ET 061: Faye'e göre cevap onun koca gövdesindeydi.  |  duyulan: Faya göre cevap onun koca gövdesindeydi.
+sahne 7 deneme 1: toplam kelime farkı 3, uygun 23/24
+sahne 7 deneme 2: toplam kelime farkı 5, uygun 21/24
+sahne 7 deneme 3: toplam kelime farkı 2, uygun 23/24
+sahne 7 deneme 4: toplam kelime farkı 3, uygun 22/24
+  KONTROL ET 121: Ekip ülkeden ayrıldı. Gustave yakalanmamıştı.  |  duyulan: Ekip ülkeden ayrıldı. Gustav yakalanmamıştı.
+sahne 8 deneme 1: toplam kelime farkı 2, uygun 12/12
+sahne 9 deneme 1: toplam kelime farkı 6, uygun 17/18
+sahne 9 deneme 2: toplam kelime farkı 7, uygun 16/18
+sahne 9 deneme 3: toplam kelime farkı 13, uygun 13/18
+sahne 9 deneme 4: toplam kelime farkı 10, uygun 14/18
+  KONTROL ET 149: Sence Gustave hâlâ yaşıyor mu?  |  duyulan: Sence Gustav hala yaşıyor mu?
+Kontrol edilecek cümleler: ['011', '061', '121', '149']
