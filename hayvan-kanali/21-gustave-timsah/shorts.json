@@ -19,39 +19,48 @@
    "cumleler": [
     {
      "yazi": "Bu timsaha yazılan üç yüz ölüm kanıtlanmış değil.",
-     "gorsel": "kapak_gustave"
+     "gorsel": "kapak_gustave",
+     "klip": "dev_b"
     },
     {
      "yazi": "Adı Gustave. Burundi'de Tanganika Gölü kıyısında ün saldı.",
-     "gorsel": "veo_acilis",
-     "ses": "Adı Güstav. Burundi'de Tanganika Gölü kıyısında ün saldı."
+     "gorsel": "kapak_gustave",
+     "ses": "Adı Güstav. Burundi'de Tanganika Gölü kıyısında ün saldı.",
+     "klip": "irmak_a"
     },
     {
      "yazi": "Onu yıllarca izleyen Patrice Faye altmış saydığını söylemişti, belki daha az.",
-     "gorsel": "veo_fener",
-     "ses": "Onu yıllarca izleyen Patris Fay altmış saydığını söylemişti, belki daha az."
+     "gorsel": "kapak_gustave",
+     "ses": "Onu yıllarca izleyen Patris Fay altmış saydığını söylemişti, belki daha az.",
+     "klip": "fener_a"
     },
     {
      "yazi": "Bu da tek bir adamın kaydı.",
-     "gorsel": "veo_gozler"
+     "gorsel": "kapak_gustave",
+     "klip": "gozler_a"
     },
     {
      "yazi": "Oysa bir belgesel yaklaşık üç yüz ölümden söz etmişti.",
-     "gorsel": "veo_koyluler"
+     "gorsel": "kapak_gustave",
+     "klip": "koy"
     },
     {
      "yazi": "Hepsinin tek bir timsaha ait olması şüpheli bulunuyor.",
-     "gorsel": "veo_irmak"
+     "gorsel": "kapak_gustave",
+     "klip": "irmak_b"
     },
     {
      "yazi": "O yıllarda bölgede savaş da vardı.",
-     "gorsel": "veo_irmak"
+     "gorsel": "kapak_gustave",
+     "klip": "olcek_a"
     },
     {
      "yazi": "Tam videosu kanalımızda.",
-     "gorsel": "veo_acilis"
+     "gorsel": "kapak_gustave",
+     "klip": "dev_a"
     }
-   ]
+   ],
+   "beyan": "Canlandırmalar yapay zekâyla üretildi; gerçek timsah görüntüleri Gustave'a ait değildir. Seslendirme yapay zekâ ile yapılmıştır."
   },
   {
    "ad": "s2-kafes-gecesi",
@@ -72,42 +81,52 @@
    "cumleler": [
     {
      "yazi": "Dev bir timsah için dokuz metrelik kafes yaptılar.",
-     "gorsel": "veo_kafes_tasima"
+     "gorsel": "kapak_gustave",
+     "klip": "tasima_a"
     },
     {
      "yazi": "Ülkede savaş vardı; ekibin zamanı sınırlıydı.",
-     "gorsel": "veo_irmak"
+     "gorsel": "kapak_gustave",
+     "klip": "irmak_a"
     },
     {
      "yazi": "Günlerce yem koydular, Gustave gelmedi.",
-     "gorsel": "veo_kafes_gece",
-     "ses": "Günlerce yem koydular, Güstav gelmedi."
+     "gorsel": "kapak_gustave",
+     "ses": "Günlerce yem koydular, Güstav gelmedi.",
+     "klip": "gece_a"
     },
     {
      "yazi": "Son hafta kafese canlı bir keçi bağladılar.",
-     "gorsel": "veo_kafes_gece"
+     "gorsel": "kapak_gustave",
+     "klip": "gece_b"
     },
     {
      "yazi": "Bir gece fırtına çıktı ve kamera çalışmadı.",
-     "gorsel": "veo_firtina"
+     "gorsel": "kapak_gustave",
+     "klip": "firtina_a"
     },
     {
      "yazi": "Sabah kafes kısmen suya gömülmüştü.",
-     "gorsel": "veo_sabah"
+     "gorsel": "kapak_gustave",
+     "klip": "kafes_a"
     },
     {
      "yazi": "Keçi yoktu.",
-     "gorsel": "veo_sabah"
+     "gorsel": "kapak_gustave",
+     "klip": "kafes_b"
     },
     {
      "yazi": "Su mu kurtardı, kafes mi bozuldu, bilinmiyor.",
-     "gorsel": "veo_sabah"
+     "gorsel": "kapak_gustave",
+     "klip": "firtina_b"
     },
     {
      "yazi": "Tam videosu kanalımızda.",
-     "gorsel": "veo_acilis"
+     "gorsel": "kapak_gustave",
+     "klip": "dev_a"
     }
-   ]
+   ],
+   "beyan": "Canlandırmalar yapay zekâyla üretildi; gerçek timsah görüntüleri Gustave'a ait değildir. Seslendirme yapay zekâ ile yapılmıştır."
   }
  ]
 }
