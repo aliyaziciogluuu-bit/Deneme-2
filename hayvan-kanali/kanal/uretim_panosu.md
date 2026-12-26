@@ -1,6 +1,6 @@
 # Üretim panosu – Avludaki Komşular
 
-Güncelleme: 25.12.2026 07:50 (`python3 pano.py`)
+Güncelleme: 26.12.2026 06:57 (`python3 pano.py`)
 
 | Video | Bekleyen istasyon | Ayrıntı |
 |---|---|---|
@@ -28,6 +28,6 @@ Güncelleme: 25.12.2026 07:50 (`python3 pano.py`)
 | 18-ak-leylek | Görsel | ses 67/67 · çekim 67/67 · görsel 5/0 · klip 0/0 · test — · Shorts yok · puan 81.1 |
 | 19-kirpi-hikaye | Klip | ses 137/137 · çekim 137/137 · görsel 19/19 · klip 17/19 · test — · Shorts yok · puan 83.7 |
 | 20-kurt | Bilgi onayı | ses 174/174 · çekim 174/174 · görsel 3/0 · klip 0/0 · test — · Shorts yok · puan 81.6 |
-| 21-gustave-timsah | Görsel | ses 94/153 · çekim 0/153 · görsel 0/0 · klip 0/0 · test — · Shorts yok · puan — |
+| 21-gustave-timsah | Görsel | ses 146/146 · çekim 146/146 · görsel 6/0 · klip 0/0 · test GEÇTİ · s1-uc-yuz:✓ s2-kafes-gecesi:✓ · puan 79.5 |
 
 Teslim edilmiş video: 17. Stok hedefi: 4 hazır video (şirket el kitabı).
