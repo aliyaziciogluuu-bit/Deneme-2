@@ -1,0 +1,62 @@
+{
+  "gorsel": "sahne.png",
+  "yagis": "kar",
+  "cam": {
+    "kutular": [
+      [
+        0,
+        0,
+        1672,
+        941
+      ]
+    ],
+    "esik": 0.0,
+    "temizlik": 5
+  },
+  "isiklar": [
+    {
+      "x": 315,
+      "y": 345,
+      "sigma": 45,
+      "genlik": 0.06
+    },
+    {
+      "x": 1533,
+      "y": 508,
+      "sigma": 30,
+      "genlik": 0.06
+    },
+    {
+      "x": 1385,
+      "y": 548,
+      "sigma": 25,
+      "genlik": 0.06
+    },
+    {
+      "x": 803,
+      "y": 577,
+      "sigma": 15,
+      "genlik": 0.05
+    }
+  ],
+  "dongu_sn": 96,
+  "ad": "Winter Village Square",
+  "ses": {},
+  "shorts": {
+    "bas": 836,
+    "son": 1336,
+    "tur": 2,
+    "baslik": "Winter Village Square",
+    "alt": "Snowfall at Night",
+    "ses_kazanc": 7.5
+  },
+  "shorts2": {
+    "bas": 1336,
+    "son": 836,
+    "tur": 2,
+    "baslik": "POV: winter village square on a snowy night",
+    "alt": "sleep here tonight",
+    "ses_kazanc": 7.5
+  },
+  "kar_yogunluk": 1.3
+}

@@ -1,0 +1,135 @@
+{
+  "gorsel": "sahne.png",
+  "yagis": "kar",
+  "cam": {
+    "kutular": [
+      [
+        412,
+        97,
+        1232,
+        603
+      ]
+    ],
+    "esik": 0.0,
+    "temizlik": 5
+  },
+  "isiklar": [
+    {
+      "x": 1554,
+      "y": 553,
+      "sigma": 340,
+      "genlik": 0.085
+    },
+    {
+      "x": 731,
+      "y": 729,
+      "sigma": 75,
+      "genlik": 0.1
+    },
+    {
+      "x": 833,
+      "y": 723,
+      "sigma": 46,
+      "genlik": 0.1
+    },
+    {
+      "x": 790,
+      "y": 698,
+      "sigma": 33,
+      "genlik": 0.1
+    },
+    {
+      "x": 259,
+      "y": 203,
+      "sigma": 30,
+      "genlik": 0.1
+    },
+    {
+      "x": 1416,
+      "y": 203,
+      "sigma": 30,
+      "genlik": 0.1
+    },
+    {
+      "x": 1486,
+      "y": 222,
+      "sigma": 39,
+      "genlik": 0.1
+    },
+    {
+      "x": 809,
+      "y": 725,
+      "sigma": 30,
+      "genlik": 0.1
+    }
+  ],
+  "dongu_sn": 96,
+  "ad": "Frozen Lake Cabin",
+  "ates": {
+    "kutu": [
+      1428,
+      415,
+      1672,
+      671
+    ],
+    "ic": [
+      1454,
+      455,
+      1654,
+      651
+    ],
+    "taban": 643,
+    "tepe": 472,
+    "olcek": 0.78,
+    "kivilcim": 14
+  },
+  "ses": {
+    "ates": [
+      "../sesler/ates_gece.mp3",
+      "../sesler/ates_somine_gur.mp3",
+      "ses_kaynak/ates.ogg"
+    ],
+    "ates_katman": 3,
+    "ates_duzey": 0.18,
+    "ates_tavan": 0.17,
+    "ates_govde": 3.3,
+    "ates_denge": [
+      0.9,
+      0.5
+    ]
+  },
+  "ates_klip": {
+    "dosya": "ates_klip.mp4",
+    "kaynak": "05-snowy-library",
+    "karisik": true,
+    "kutu": [
+      1346,
+      325,
+      1872,
+      759
+    ]
+  },
+  "shorts": {
+    "bas": 818,
+    "son": 1550,
+    "tur": 2,
+    "baslik": "Frozen Lake Cabin",
+    "alt": "Snowfall & Crackling Fireplace",
+    "ses_kazanc": 7.5
+  },
+  "shorts2": {
+    "bas": 700,
+    "son": 1000,
+    "tur": 2,
+    "yakin": 1.4,
+    "y": 380,
+    "y_son": 300,
+    "ses_tohum": 7,
+    "baslik": "POV: the lake froze over while you slept",
+    "alt": "frozen lake & snowy mountains",
+    "ses_kazanc": 7.5
+  },
+  "kar_yogunluk": 1.3,
+  "kar_ruzgar": 0,
+  "gorsel_4k": "sahne_4k.png"
+}
