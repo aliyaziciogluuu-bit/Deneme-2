@@ -96,3 +96,50 @@ Uygulama: soru erken (c4), cevap en sona (c6, son ≈4 sn); kurtarmadan sonra te
 7. İşte o günden beri… — kapi3 (yetişkin kedi kapıda) → başa döner: "Her kış sabahı…"
 
 Tahmini süre ≈21–23 sn. Başlık ve sabit yorum aynı.
+
+---
+
+## v2 — "İçe dokunan" yeniden yazım — 26.12.2026 23:27 (kanal sahibi: T1 ruha dokunmadı)
+
+**Her hikâyede 4 an zorunlu:** (1) **Bağ**: kahraman birkaç kelimeyle tanınır; (2) **Fedakârlık**: kahraman bir şeyden vazgeçer; (3) **Güven anı**: hayvan kendiliğinden yaklaşır, sessiz ve yavaş (≈1,5–2 sn konuşmasız, yalnız müzik); (4) **Karşılık**: sonda bağın sürdüğü gösterilir.
+**Diğer kurallar:** son cümle TAM (döngü kuralı, yarım cümle yok) · başlık sonucu saklar · sabit yorum anı/tahmin sorar (evet/hayır değil) · aynı hayvan baştan sona tek onaylı ana kareden üretilir · insan yüzü yok (yaşı eller, sesler, eşyalar anlatır) · kan/yara yok · açıklamada "temsilî hikâye" ve yapay zekâ beyanı.
+
+### T2 v2 — Çorbaya dokunmayan köpek
+
+**Başlık:** Bu Yaşlı Köpek Neden Çorbasına Dokunmadı? 🥺🐶 #shorts
+
+| # | Cümle | An | Görüntü |
+|---|---|---|---|
+| 1 | Yalnız yaşayan yaşlı bir adam, her gece kapısının önüne bir kap çorba bırakırdı. | bağ / kanca | buruşuk eller kapıya buharı tüten kap bırakıyor |
+| 2 | Onu her gece topal, yaşlı bir sokak köpeği içerdi. | bağ | gri burunlu köpek kaptan içiyor |
+| 3 | Ama bir gece köpek çorbaya dokunmadı; ağzında minicik bir yavru vardı. | kırılma | köpek ağzında yavruyu nazikçe taşıyor |
+| 4 | Yavruyu kapının eşiğine bıraktı ve karanlıkta beklemeye başladı. | gerilim | eşikte yavru, geride bekleyen köpek |
+| 5 | Adamın evi küçüktü, maaşı ancak kendine yetiyordu. | engel | boş mutfak masası, tek tabak |
+| 6 | Peki o gece kapıyı kime açacaktı? | soru | kapı kolunda duran el |
+| 7 | Adam kendi battaniyesini eşiğe serdi ve geri çekildi. | fedakârlık | eller battaniyeyi seriyor |
+| — | *(≈2 sn konuşmasız)* | güven anı | köpek önce yavruyu, sonra kendini battaniyeye bırakıyor |
+| 8 | O kış ikisi sobanın yanında uyudu; adam bir daha hiç yalnız yemek yemedi. | karşılık (tam son) | sobanın yanında iki köpek, masada üç kap |
+
+**Sabit yorum:** "Sana en çok bağlanan sokak hayvanı hangisiydi? Onunla ilk karşılaşmanı yaz 👇🐾"
+**Tahmini süre:** ≈30 sn · **Ana kare:** yaşlı gri burunlu köpek + yavru (renkleri sabit).
+
+### T3 v2 — Kardan kalkmayan kedi
+
+**Başlık:** Bu Kedi Neden Kardan Kalkmıyordu? 🥺🐱 #shorts
+
+| # | Cümle | An | Görüntü |
+|---|---|---|---|
+| 1 | Bu kedi on beş yıl, her akşam aynı kapının önünde yaşlı bir kadını bekledi. | bağ / kanca | paspasta oturan yaşlı tekir |
+| 2 | Kadın gelince eldivenini çıkarır, onu iki eliyle ısıtırdı. | bağ | yaşlı eller kediyi avuçluyor |
+| 3 | Bir gece kadın hastaneye kaldırıldı ve o kapı bir daha açılmadı. | kırılma | kapanan kapı, sönen ışık |
+| 4 | Kar yağdı; kedi yine de paspasın üstünden kalkmadı. | gerilim | karda tek başına bekleyen kedi |
+| 5 | Karşı komşu bir genç, her sabah işe geç kalmayı göze alıp ona mama ve battaniye taşıdı. | fedakârlık | genç eller mama kabı ve battaniye bırakıyor |
+| 6 | Peki o kedi, sahibinden başka birine güvenecek miydi? | soru | kedi uzaktan ele bakıyor |
+| — | *(≈2 sn konuşmasız)* | güven anı | kedi yavaşça gelip başını uzanan ele yaslıyor |
+| 7 | On ikinci gün kapının önünde bir taksi durdu ve titrek bir ses onu adıyla çağırdı. | kavuşma | taksi tekerleği, inen baston |
+| 8 | Şimdi o kedi her akşam iki kapıyı bekliyor: biri sahibinin, biri komşusunun. | karşılık (tam son) | iki kapı arasında oturan kedi |
+
+**Sabit yorum:** "Seni kapıda bekleyen hayvanın adı neydi? Onunla en güzel anını yaz 👇🐾"
+**Tahmini süre:** ≈32 sn · **Ana kare:** yaşlı tekir kedi (desen sabit).
+
+**Not:** Güven anı için hatta kısa bir "sessiz çekim" desteği gerekecek (cümlesiz 2 sn). Görüntüye geçmeden önce maliyet çıkarılıp kanal sahibine sorulacak.

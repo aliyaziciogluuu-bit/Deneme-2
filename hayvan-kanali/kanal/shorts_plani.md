@@ -577,3 +577,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 26.12.2026 23:19 — YAYINDA (sahip 'Evet yayınla'): T1 m38 kaputtaki ses https://www.youtube.com/watch?v=PbqZzCtpugM (YouTube Shorts, herkese açık, 26.12 ≈23:19, vidIQ 0 kredi). İlk ÖZGÜN hikâye testi. Sabit yorumu sahip ekleyecek. Ölçüm: 1 sa (00:20), 24 sa (27.12 23:20); 3. saat sabah turunda.
 - 26.12.2026 23:22 — T1 PbqZzCtpugM sabit yorum eklendi (sahip).
 - 26.12.2026 23:24 — Sahip yayındaki T1'i izledi: döngü kesintisiz değil, yarıda kalmış gibi. Yayındaki videoya dokunulmadı (silme/yeniden yükleme yok), Instagram sürümü yapılmayacak (sahip). Döngü kuralı dersler defterine yazıldı: görüntü+ses+söz üçü birden tutmazsa son tamamlanır.
+- 26.12.2026 23:27 — Sahip: T1 ruha dokunmadı. T2/T3 v2 yazıldı (bağ, fedakârlık, sessiz güven anı, karşılık; tam son; sabit yorumlar anı sorusu). Görüntü yok, ücretsiz.
