@@ -24,3 +24,4 @@
 - 26.12.2026 00:47 — Tur 6 kuruldu: onar.py (uzun 73; s2 1,6) sonrası üç video 15/15 GEÇTİ. KK tur 6 başladı.
 - 26.12.2026 00:51 — Tur 6 KK RET (ses 6, görsel 7, teknik 8): müzik 5 sn pencerelerin yarısında hedeften yüksek, açılış efektleri 6 dB fazla, su sıçraması/zincir zayıf, Shorts'ta altlık yüksek ve 2,2 sn sözsüz kuyruk; havadan görüntü %17. Tur 7: muzik_db −3, efekt dengesi, Shorts ambiyans 0,11 + bitiş 0,5 sn + kısa fade (video.py dikey).
 - 26.12.2026 01:23 — Tur 7: üç video 15/15 GEÇTİ. Uzun 562,5 sn −15,7 LUFS, tepe −1,1; s1 22,2 sn (kuyruk kısaldı), s2 24,5 sn. Önizleme kanal sahibine; kulakla dinleme onayı istendi.
+- 26.12.2026 15:15 — Kanal sahibi tur 7 sesini dinledi: 'Ses iyi'. KK tur 7 + metin editörü (Shorts döngü kapanışları) başlatıldı.
