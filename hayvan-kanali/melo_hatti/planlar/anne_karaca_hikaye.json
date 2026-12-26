@@ -5,16 +5,16 @@
   "Bu anne karaca kadını bir türlü bırakmıyordu.",
   "Burnuyla itti, inledi, sonra ormana doğru yürüdü.",
   "Kadın peşinden gidince gördüğü şeyle donup kaldı.",
-  "Minik yavru paslı bir tele dolanmıştı.",
+  "Minik yavru çamurlu bir çukura düşmüştü.",
   "Peki anne, yavrusuna dokunmasına izin verecek miydi?",
-  "Kadın teli tek tek kesti.",
-  "Yavru titreyerek kalktı ve annesine sokuldu.",
+  "Kadın yavruyu iki eliyle tutup yukarı itti.",
+  "Ve yavru titreyerek annesine kavuştu.",
   "Ama her şey, kapıya gelen o karacayla başladı…"
  ],
  "senaryo": {
   "baslik": "Bu Karaca Kadından Ne İstiyordu? 🥺🦌 #shorts",
   "sabit_yorum": "Sen hiç bir hayvanın senden yardım istediğini hissettin mi? Yorumlara yaz 👇🦌",
-  "aciklama": "Anne karaca bahçe kapısına gelip kadını burnuyla itti, sonra ormana yürüdü. Kadın peşinden gidince sebebini gördü.\nBu videoyu hayvanları seven birine gönder ❤️\nBu video temsilî bir hikâyedir; görüntüler yapay zekâ ile canlandırılmıştır.\n\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #karaca #yavrukaraca #hayvankurtarma #anneşefkati #avludakikomşular",
+  "aciklama": "Anne karaca bahçe kapısına gelip kadını burnuyla itti, sonra ormana yürüdü. Kadın peşinden gidince sebebini gördü: yavrusu çamurlu bir çukura düşmüştü.\nBu videoyu hayvanları seven birine gönder ❤️\nBu video temsilî bir hikâyedir; görüntüler yapay zekâ ile canlandırılmıştır.\n\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #karaca #yavrukaraca #hayvankurtarma #anneşefkati #avludakikomşular",
   "etiketler": [
    "karaca",
    "anne karaca",
@@ -95,9 +95,9 @@
  "cekimler": [
   [
    [
-    "/home/user/Deneme-2/hayvan-kanali/footage/k41/veo/k1.mp4",
+    "/home/user/Deneme-2/hayvan-kanali/footage/k41/veo/k1a.mp4",
     0.0,
-    3.0,
+    3.24,
     {
      "zoom": [
       1.0,
@@ -108,27 +108,27 @@
   ],
   [
    [
-    "/home/user/Deneme-2/hayvan-kanali/footage/k41/veo/k1.mp4",
-    3.0,
-    4.8,
+    "/home/user/Deneme-2/hayvan-kanali/footage/k41/veo/k1b.mp4",
+    0.0,
+    2.06,
     {}
    ],
    [
-    "/home/user/Deneme-2/hayvan-kanali/footage/k41/veo/k1.mp4",
-    5.3,
-    7.6,
+    "/home/user/Deneme-2/hayvan-kanali/footage/k41/veo/k2z.mp4",
+    0.0,
+    2.52,
     {}
    ]
   ],
   [
    [
     "/home/user/Deneme-2/hayvan-kanali/footage/k41/veo/k2y.mp4",
-    3.4,
-    7.1,
+    3.45,
+    7.05,
     {
-     "kx": 0.99,
-     "ky": 0.15,
-     "kz": 1.55,
+     "kx": 0.379,
+     "ky": 1.0,
+     "kz": 1.785,
      "zoom": [
       1.0,
       1.04
@@ -139,12 +139,12 @@
   [
    [
     "/home/user/Deneme-2/hayvan-kanali/footage/k41/veo/k2y.mp4",
-    7.1,
-    9.87,
+    7.0,
+    9.95,
     {
-     "kx": 0.99,
-     "ky": 0.15,
-     "kz": 1.55,
+     "kx": 0.379,
+     "ky": 1.0,
+     "kz": 1.785,
      "zoom": [
       1.04,
       1.1
@@ -155,12 +155,9 @@
   [
    [
     "/home/user/Deneme-2/hayvan-kanali/footage/k41/veo/k3y.mp4",
-    0.25,
-    3.7,
+    0.0,
+    3.45,
     {
-     "kx": 1.0,
-     "ky": 1.0,
-     "kz": 1.335,
      "zoom": [
       1.0,
       1.04
@@ -171,34 +168,28 @@
   [
    [
     "/home/user/Deneme-2/hayvan-kanali/footage/k41/veo/k3y.mp4",
-    3.7,
-    4.5,
+    3.45,
+    6.3,
     {
-     "kx": 1.0,
-     "ky": 1.0,
-     "kz": 1.335,
      "zoom": [
       1.0,
-      1.04
+      1.05
      ]
     }
-   ],
-   [
-    "/home/user/Deneme-2/hayvan-kanali/footage/k41/veo/k3y.mp4",
-    5.0,
-    6.3,
-    {}
    ]
   ],
   [
    [
     "/home/user/Deneme-2/hayvan-kanali/footage/k41/veo/k3y.mp4",
-    6.3,
-    9.85,
+    6.5,
+    9.95,
     {
+     "kx": 1.0,
+     "ky": 0.3,
+     "kz": 1.22,
      "zoom": [
       1.0,
-      1.06
+      1.05
      ]
     }
    ]
@@ -207,7 +198,7 @@
    [
     "/home/user/Deneme-2/hayvan-kanali/footage/k41/veo/k1y.mp4",
     0.0,
-    4.55,
+    4.6,
     {
      "zoom": [
       1.05,
