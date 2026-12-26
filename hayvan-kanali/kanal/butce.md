@@ -221,3 +221,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 26.12.2026 22:09 — T1 kaputtaki ses Veo 3.1 Fast 8 sn ≈1,2 $ (onaylı).
 - 26.12.2026 22:14 — T1 Flux ana kare ×2 ≈0,08 $ (onaylı).
 - 26.12.2026 22:17 — T1 Veo 3.1 Fast 6 sn i2v ≈0,9 $ (onaylı). T1 toplam ≈2,2 $ + 5 kredi.
+- 26.12.2026 22:23 — T1 Veo 3.1 Fast 6 sn (3. deneme) ≈0,9 $ (onaylı). T1 toplam ≈3,1 $ + 5 kredi.

@@ -563,3 +563,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 26.12.2026 22:14 — T1 Flux 1.1 pro 2 ana kare (≈0,08 $, onaylı): A (seed 2101) yakın yüz, iki göz/kulak net, karlı; B (2102) tüm gövde, kapakta yazısız boş çerçeve. Öneri A.
 - 26.12.2026 22:17 — T1 Veo motor2 (A karesinden i2v, 6 sn, pred t8yc7c8df5rmw0d2pf49z7e2fg, ≈0,9 $, onaylı). İlk bakış: göz/kulak düzgün; 2–3,75 sn yüz rengi beyazlaşıyor olabilir, 1,25–2 sn eldiven kafada. Görsel denetçi tur 2 çalışıyor.
 - 26.12.2026 22:19 — Görsel denetçi T1 motor2: KIRP (yalnız 4,25–6,0 sn temiz; 0,46–1,75 gözler yumulu+dişler 'acı çekiyor' gibi; 1,4–4,25 yüz yamaları siliniyor, başka kedi; ses kullanılmaz). 2 Veo denemesi başarısız → kural gereği durdu, kanal sahibine soruldu.
+- 26.12.2026 22:23 — T1 Veo motor3 (ilk+son kare A, sessiz, 6 sn, pred xrn1v4fpsxrmt0d2pf6afv1abw, ≈0,9 $, onaylı 'Son bir veo'). İlk bakış: yamalar tutarlı, eldiven yandan giriyor. Denetçi tur 3 çalışıyor.
