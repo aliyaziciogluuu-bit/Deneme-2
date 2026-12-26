@@ -13,7 +13,7 @@
  "senaryo": {
   "baslik": "Bu Adam Arabasına Binmeden Önce Neden Kaputa Vuruyor? 🥺🐱 #shorts",
   "sabit_yorum": "Kışın arabanın altından ya da kaputundan hiç kedi çıktı mı? Ne yaptın? Yorumlara yaz 👇🐾",
-  "aciklama": "Soğuk bir kış sabahı motoru çalıştırmak üzereyken incecik bir ses… Kaputun altında titreyen minik bir yavru vardı.\nKışın arabaya binmeden önce kaputa birkaç kez vurmak, motorun sıcaklığına sığınan kedileri uyarır.\nBu video temsilî bir hikâyedir; motor sahnesi yapay zekâ ile canlandırılmıştır.\n\nGörüntüler (Pexels): binaryEgo, Anastasia Shuraeva, Khadijah Karaca\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #kedi #yavrukedi #kış #hayvankurtarma #avludakikomşular",
+  "aciklama": "Soğuk bir kış sabahı motoru çalıştırmak üzereyken incecik bir ses… Kaputun altında titreyen minik bir yavru vardı.\nKışın arabaya binmeden önce kaputa birkaç kez vurmak, motorun sıcaklığına sığınan kedileri uyarır.\nBu video temsilî bir hikâyedir; motor sahnesi yapay zekâ ile canlandırılmıştır.\n\nGörüntüler (Pexels): binaryEgo, Khadijah Karaca\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #kedi #yavrukedi #kış #hayvankurtarma #avludakikomşular",
   "etiketler": [
    "kedi",
    "yavru kedi",
@@ -23,7 +23,7 @@
    "kedi kurtarma",
    "shorts"
   ],
-  "beyan": "Motor ve kapı sahneleri yapay zekâ ile (Google Veo 3.1, FLUX) üretilmiştir; diğer görüntüler gerçek stok çekimdir (Pexels); hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "beyan": "Kaput, motor ve kapı sahneleri yapay zekâ ile (Google Veo 3.1, FLUX) üretilmiştir; diğer görüntüler gerçek stok çekimdir (Pexels); hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
   "muzik": "duygu_piyano_keman_magmi",
   "muzik_db": -19,
   "muzik_oran": 2,
@@ -68,43 +68,30 @@
  "cekimler": [
   [
    [
-    "/home/user/Deneme-2/hayvan-kanali/footage/t1/hazir/kar1c.mp4",
+    "/home/user/Deneme-2/hayvan-kanali/footage/t1/hazir/vurma.mp4",
     0.0,
-    2.0,
+    4.35,
     {
      "kx": 0.5,
      "kz": 1.0,
      "zoom": [
       1.0,
-      1.06
-     ]
-    }
-   ],
-   [
-    "/home/user/Deneme-2/hayvan-kanali/footage/t1/hazir/kaput2c.mp4",
-    0.0,
-    2.3,
-    {
-     "kx": 0.5,
-     "kz": 1.0,
-     "zoom": [
-      1.0,
-      1.05
+      1.03
      ]
     }
    ]
   ],
   [
    [
-    "/home/user/Deneme-2/hayvan-kanali/footage/t1/hazir/kaput2c.mp4",
-    2.3,
-    5.5,
+    "/home/user/Deneme-2/hayvan-kanali/footage/t1/hazir/kar1c.mp4",
+    0.0,
+    4.7,
     {
      "kx": 0.5,
      "kz": 1.0,
      "zoom": [
-      1.05,
-      1.12
+      1.0,
+      1.08
      ]
     }
    ]

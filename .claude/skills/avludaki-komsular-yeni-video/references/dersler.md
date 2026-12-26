@@ -727,3 +727,4 @@ Kuğu: izlemeye devam %71, ortalama izleme %86, ama 20 saatte 1,9B; ikinci dalga
 - 26.12.2026 22:19 — Desenli yüzlü hayvanda Veo i2v istemine 'aynı yamalar, eldiven başı asla örtmez, gözler açık, ağız kapalı' yazılır; mümkünse ilk ve son kare aynı ana kare verilir; ilk karenin yüzü her saniyeyle yan yana karşılaştırılır.
 - 26.12.2026 22:24 — Veo i2v'de ilk ve son kareyi aynı onaylı ana kareye sabitlemek (last_frame) desen kaymasını önledi (T1 motor3 KABUL, 3. deneme). Desenli hayvanlarda varsayılan yöntem bu.
 - 26.12.2026 22:41 — Vuruş/temas isteyen Veo kliplerinde ilk denetim sorusu 'temas karesi var mı?'; istem temas eden bir ilk kareyle (Flux) verilir, vuruş sayısı istemde 'exactly three' ve 'touching the surface on every hit' yazılır.
+- 26.12.2026 22:54 — i2v'ye verilecek ilk kare %200 büyütmede denetlenir (boyanmış uç, karda harf deseni); kusur klibe aynen geçer. melo.py son 'kalp' efekti artık dokunan el göstermez (çift tıkla çağrısı gibi okunuyordu).

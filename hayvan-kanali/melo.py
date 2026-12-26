@@ -308,6 +308,8 @@ class Ikonlar:
                     o = _pop(s2, sure - yari)
                     aci = 360 * (1 - min(s2 / 0.3, 1.0)) + 8 * math.sin(s2 * 8)
                     _yapistir(kare, self.gulen, cx, cy, o, aci)
+            elif tur == "kalp":  # 26.12: kalp yalnız; dokunan el 'çift tıkla' çağrısı gibi okunur (ders: sonda çağrı yok)
+                _yapistir(kare, self.pati, cx, cy, _pop(s, sure))
             else:  # el ekrana iki kez dokunur, sonra beyaz pati çıkar
                 if s < 0.9:
                     bas_el = 22 * max(0.0, math.sin(s * math.pi / 0.3))
