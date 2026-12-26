@@ -26,3 +26,4 @@
 - 26.12.2026 01:23 — Tur 7: üç video 15/15 GEÇTİ. Uzun 562,5 sn −15,7 LUFS, tepe −1,1; s1 22,2 sn (kuyruk kısaldı), s2 24,5 sn. Önizleme kanal sahibine; kulakla dinleme onayı istendi.
 - 26.12.2026 15:15 — Kanal sahibi tur 7 sesini dinledi: 'Ses iyi'. KK tur 7 + metin editörü (Shorts döngü kapanışları) başlatıldı.
 - 26.12.2026 15:16 — Metin editörü son tur ONAY (kanca 8, anlatım 8, başlık 7, shorts 8). Sabit yorum evet/hayır sorusuydu (TEKRARLANAN KUSUR) → düzeltildi: uzun 'Sana çocukken anlatılan en korkunç hayvan hikâyesi hangisiydi? Sence ne kadarı gerçekti? Yaz 👇'; s1/s2 sabit yorumları shorts.json'a yazıldı.
+- 26.12.2026 15:20 — Tur 7 · Kalite kontrol · ONAY · ses 8, görsel 7, teknik 8. p10 17,5 dB, LUFS −15,7, tepe −1,1; Shorts kuyruğu 0,5 sn. Not: aynı kumda timsah çekimi 11 kez (dersler: klip başına en çok 3). Shorts sabit yorumları yukleme.txt'ye eklendi, son kontrol metin değişikliğinden sonra yeniden koşuluyor.

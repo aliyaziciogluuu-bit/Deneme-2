@@ -722,3 +722,4 @@ Kuğu: izlemeye devam %71, ortalama izleme %86, ama 20 saatte 1,9B; ikinci dalga
 - 25.12.2026 23:33 — 'Yerleşti' ≠ 'duyuluyor': efekt dosyalarının ilk saniyeleri çoğu zaman sessiz; efekte dosya içi başlangıç (ofs) ver ve videoda durakta seviyesini ölç.
 - 26.12.2026 02:48 — Veo kare kontrolüne 'içinden geçme' maddesi: hayvan kapı, çit, tel, dal gibi ince/katı nesnenin içinden geçiyor mu? 0,3 sn aralıkla bak. Ince tel/çit sahneleri Veo'da sık bozuluyor; kurtarma sahnesini tel yerine çukur/hendek gibi geniş nesneyle kur.
 - 26.12.2026 15:16 — TEKRARLANAN KUSUR: sabit yorum yine evet/hayır sorusu yazılmıştı (Gustave). Kural: yorum_sorusu 'mı/mi/mu/mü?' ile bitiyorsa anı ya da tahmin sorusuna çevir; metin_kontrol.py'ye otomatik test eklenecek (öneri kutusu).
+- 26.12.2026 15:20 — Uzun videoda aynı kaynak klip en çok 3 kez (Gustave: kumda timsah 11 kez, havadan %17). Kurgu kurulurken klip başına kullanım sayılsın (öneri: cekimler.json sayaç testi).
