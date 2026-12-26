@@ -586,3 +586,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 26.12.2026 23:44 — KARAR (sahip): T2 yarın A ana karesi net yavruyla yenilenecek (≈0,04 $, onaylı). Hatırlatma 27.12 10:32.
 - 26.12.2026 23:45 — Replicate 402: kredi bitti. T2 A2 karesi üretilemedi (ücret alınmadı). Sahip kredi yüklemeli.
 - 26.12.2026 23:55 — KARAR (sahip): patronun planı (iki format, önce gerçek görüntü, Shorts↔uzun köprü, günde 1 iyi Shorts, YPP riski) 27.12 15:02 ölçümden sonra kanal yöneticisine incelettirilecek (trig_011u951jQ7kXU8i55MNcZ79r güncellendi).
+- 26.12.2026 23:56 — Sahip 'görüntüye göre hikâye' kuralını onayladı; deftere yazıldı, kanal yöneticisi incelemesine dahil.
