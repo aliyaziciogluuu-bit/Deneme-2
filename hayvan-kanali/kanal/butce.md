@@ -218,3 +218,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 26.12.2026 11:22 — 15-kis-derlemesi yeni kapak: Flux 1.1 pro 6 görsel ≈0,24 $ (kanal sahibi 'Evet kapakları üret').
 - 26.12.2026 13:52 — Kış kapak bağlantısı Replicate real-esrgan ≈0,002 $; vidIQ user_videos 5 kredi.
 - 26.12.2026 22:03 — vidIQ find_broll ×5 = 5 kredi (T1 kaputtaki ses, onaylı).
+- 26.12.2026 22:09 — T1 kaputtaki ses Veo 3.1 Fast 8 sn ≈1,2 $ (onaylı).

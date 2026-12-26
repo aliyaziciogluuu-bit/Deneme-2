@@ -558,3 +558,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 26.12.2026 21:59 — T1 kaputtaki ses: ücretsiz web araması (3 sorgu): Pexels'te karlı park etmiş araba (30855599, 14034822) ve açık kaput/motor (3066419, 4101688) videoları var; 'motorda yavru kedi' videosu YOK, elde yavru kedi yalnız fotoğraf. Öneri: find_broll ≈5 kredi (indirilebilir klip) + motorda yavru için 1 Veo klibi ≈1,2 $; onay istendi.
 - 26.12.2026 22:03 — T1 find_broll ×5 (5 kredi, onaylı): 10 aday indirildi (footage/t1). Gerçek görüntü 7/8 cümleyi karşılıyor; motorda yavru için 1 Veo klibi (≈1,2 $) onayı istendi.
 - 26.12.2026 22:05 — KARAR (kanal sahibi): T1 kurgusu Studio'nun m34 kuğu önerilerine göre (merak sona, kurtarma sonrası tek cümle, pati/çağrı yok, döngülü son) → v2 7 cümle.
+- 26.12.2026 22:09 — T1 Veo motor1 (pred 81tw0d8bwxrmr0d2pf085qbv68, seed 6127, ≈1,2 $, onaylı): tek üç renkli yavru motor bölmesinde, 3,5 sn'de eldivenli el. Görsel denetçi çalışıyor.
