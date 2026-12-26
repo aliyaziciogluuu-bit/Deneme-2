@@ -229,3 +229,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 26.12.2026 23:38 — T2 Flux Kontext B2 ≈0,04 $ (onaylı). T2 toplam ≈0,16 $ + 6 kredi.
 - 26.12.2026 23:42 — T2 Veo kapı 4 sn ≈0,6 $ (onaylı). T2 toplam ≈0,76 $ + 6 kredi.
 - 26.12.2026 23:45 — Replicate kredisi bitti (402), sahibe bildirildi.
+- 27.12.2026 00:20 — T4 find_broll 5 kredi.
