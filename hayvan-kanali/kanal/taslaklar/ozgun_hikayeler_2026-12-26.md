@@ -143,3 +143,44 @@ Tahmini süre ≈21–23 sn. Başlık ve sabit yorum aynı.
 **Tahmini süre:** ≈32 sn · **Ana kare:** yaşlı tekir kedi (desen sabit).
 
 **Not:** Güven anı için hatta kısa bir "sessiz çekim" desteği gerekecek (cümlesiz 2 sn). Görüntüye geçmeden önce maliyet çıkarılıp kanal sahibine sorulacak.
+
+---
+
+## v3 — Rekor kalıp: hayvan kahraman, sade — 26.12.2026 23:31 (kanal sahibi onayı)
+
+**Rekorlardan alınan kalıp** (m2b anne kedi 17,6 B; m3b sokak köpeği 16,0 B): kahraman hayvan, insan yalnız eller/kapı; kısa sade cümleler, tek duygu; hayvanın davranışı içe dokunur ("lütfen bizi içeri alın der gibi", "önce kokladı, arkasını döndü"); gerçek stok çekim ağırlıklı.
+**v2'den kalanlar:** hayvanın fedakârlığı, konuşmasız güven anı (≈2 sn), TAM son. **Atılanlar:** insan kahraman, soru cümlesi, araya giren insan hikâyesi, çift tıkla pati/çağrı.
+
+### T2 v3 — Yavruyu kapıya getiren yaşlı köpek
+
+**Başlık:** Yaşlı Sokak Köpeği Ağzındaki Yavruyu Kapıya Bıraktı 🥺🐶 #shorts
+
+1. Kar yağarken yaşlı bir sokak köpeği, ağzında minicik bir yavruyla bir evin kapısına geldi.
+2. Yavru onun değildi; sokakta annesiz, tek başına bulmuştu.
+3. Kendisi de aç ve topaldı, ama yavruyu bir an bile bırakmadı.
+4. Onu kapının eşiğine koydu, sonra geri çekilip bekledi.
+5. Sanki "ben dayanırım, sen onu al" der gibi.
+6. Kapı açıldı; uzanan iki el önce yavruyu sardı.
+— *(≈2 sn konuşmasız: yaşlı köpek kapıda durup bakıyor, kuyruğunu yavaşça sallıyor)*
+7. Sonra yaşlı köpeğe de içeride yer açıldı.
+8. Şimdi ikisi sobanın yanında, aynı battaniyede uyuyor.
+
+**Sabit yorum:** "Sence yaşlı köpek o yavruyu neden kendine değil de o kapıya getirdi? Tahminini yaz 👇🐾"
+**Görüntü (önce stok):** karda yürüyen yaşlı köpek · ağzında yavru taşıyan köpek · eşikte yavru · kapıdan uzanan eller · kapıda bekleyen köpek · sobanın/şöminenin yanında battaniyede iki köpek. Eksik an: tek ana kare → Veo (ilk+son kare aynı).
+
+### T3 v3 — Kapıdan ayrılmayan kedi
+
+**Başlık:** Bu Kedi Karda Bir Kapının Önünden Ayrılmadı 🥺🐱 #shorts
+
+1. Bu yaşlı kedi on iki gündür aynı kapının önünden ayrılmıyordu.
+2. Sahibi bir gece hastaneye kaldırılmış, o kapı bir daha açılmamıştı.
+3. Kar yağdı, rüzgâr esti; kedi yine paspasın üstünde bekledi.
+4. Komşuların bıraktığı mamayı yedi, ama kapının önünden kalkmadı.
+5. Her ses duyduğunda başını kaldırıp yola baktı.
+6. On üçüncü gün bir araba durdu ve titrek bir ses onun adını söyledi.
+— *(≈2 sn konuşmasız: kedi bir an donup bakıyor, sonra kalkıyor)*
+7. Kedi karın içinden koştu ve kendini o iki elin arasına attı.
+8. Şimdi o kapı yine her akşam açılıyor, ve kedi artık içeride bekliyor.
+
+**Sabit yorum:** "Seni kapıda bekleyen hayvanın adı neydi? Onunla en güzel anını yaz 👇🐾"
+**Görüntü (önce stok):** paspasta/kapı önünde oturan kedi · karda bekleyen kedi · mama kabı · başını kaldırıp bakan kedi · duran araba (yalnız tekerlek/kapı) · karda koşan kedi · kediyi kucaklayan yaşlı eller · içeride pencere/kapı yanında kedi.
