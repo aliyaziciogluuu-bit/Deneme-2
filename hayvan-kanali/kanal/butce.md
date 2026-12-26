@@ -215,3 +215,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 25.12.2026 23:27 — m36 karaca Veo ≈3,6 $ (3 klip × 8 sn)
 - 26.12.2026 00:16 — m36 karaca Veo ek ≈3,6 $ (k1-k3 yeniden); m36 toplam ≈7,2 $
 - 26.12.2026 03:14 — m36 Veo k2+k3 (hendek) 2 × 8 sn ≈ 2,4 $ (kanal sahibi 'Düzelt').
+- 26.12.2026 11:22 — 15-kis-derlemesi yeni kapak: Flux 1.1 pro 6 görsel ≈0,24 $ (kanal sahibi 'Evet kapakları üret').
