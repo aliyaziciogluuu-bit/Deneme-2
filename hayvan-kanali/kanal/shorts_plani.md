@@ -568,3 +568,5 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 26.12.2026 22:33 — T1 m38-kaput-kedi-melo taslak 1: 26,6 sn, son kontrol GEÇTİ (1 kelime 'kapıta', large-v3 doğru duydu). Titreme eklendi (sahip isteği). Zayıf: kaput2 stok kaputa vurma değil, anahtar takma gibi; kapanış kedisi yetişkin ve farklı renk; el3 yaz ortamı. Sahibe gösterildi.
 - 26.12.2026 22:36 — T1 zayıf sahne düzeltmesi (onaylı): Veo 3.1 Fast 4 sn sessiz 'kaputa vurma' (pred hynkqh34qxrmr0d2pfcszwfvvm) + Flux Kontext 'büyümüş aynı kedi kapıda'. Denetçi çalışıyor.
 - 26.12.2026 22:41 — Denetçi: vurma1 RET (eldiven kaputa hiç değmiyor, 7 iniş, kar topları yoktan geliyor); kapi_buyuk KABUL. Taslak 2: kapanış büyümüş aynı kedi, testler GEÇTİ. Açılış hâlâ kaput2 stok. 2 Veo vurma denemesi değil 1 — ama onaylı bütçe bitti, sahibe soruldu.
+- 26.12.2026 22:43 — Sahip titremeyi beğenmedi → yavru sahneleri titremesiz (m3a/b/c) geri alındı.
+- 26.12.2026 22:47 — T1 vurma2 (Flux temas karesi 5101 + eldiven uçları yerelde koyulaştırıldı; Veo i2v 4 sn pred g2xvnsr43srmr0d2pfgscnxfvw ≈0,6 $, onaylı). İlk bakış: temas var; kardaki iz harf gibi ('M') okunabilir → denetçide.
