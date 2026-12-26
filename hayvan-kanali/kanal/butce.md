@@ -231,3 +231,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 26.12.2026 23:45 — Replicate kredisi bitti (402), sahibe bildirildi.
 - 27.12.2026 00:20 — T4 find_broll 5 kredi.
 - 27.12.2026 00:30 — T4 Veo mama 4 sn ≈0,6 $. T4 toplam ≈0,6 $ + 5 kredi.
+- 27.12.2026 00:38 — T4 Veo mama2 4 sn ≈0,6 $. T4 toplam ≈1,2 $ + 5 kredi (sahip onaylı, sınırı aştı).
