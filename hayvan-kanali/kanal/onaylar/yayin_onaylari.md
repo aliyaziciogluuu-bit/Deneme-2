@@ -1,0 +1,1 @@
+- 26.12.2026 09:02 — m36 anne karaca: yayın onayı 'Tamam gizli yaptım, karacayı planla' → 99jWYalqYgo, 26.12 15:00.
