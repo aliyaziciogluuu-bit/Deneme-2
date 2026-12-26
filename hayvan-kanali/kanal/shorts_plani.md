@@ -550,3 +550,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 26.12.2026 17:33 — UYGULANDI (kanal sahibi 'Evet planla'): Gustave uzun XGmRFIZ9sOk 2 Oca 18:00; s1 VqTYD-Ik2Uo 3 Oca 18:00; s2 BAVpKzKrrKQ 4 Oca 18:00 (vidIQ, 0 kredi, şimdilik gizli). Kapak testi A/C masaüstü Studio'dan kanal sahibi ekleyecek.
 - 26.12.2026 18:02 — 18:02 kontrol: kış uzun 9aYBQhHcB0k oEmbed 200; sabit yorum hatırlatıldı; karaca 3. saat için Studio görüntüsü istendi.
 - 26.12.2026 21:02 — 21:02: anne kedi It5jml-7c68 YouTube açık (oEmbed 200), IG Reel çıktı (DhaT8lVnBPPc→ https://www.instagram.com/reel/Dha8lVnBPPc/). Sabit yorum hatırlatıldı.
+- 26.12.2026 21:13 — Kanal sahibi: anne kedi sabit yorumu eklendi.
