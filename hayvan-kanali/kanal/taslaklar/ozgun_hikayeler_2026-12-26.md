@@ -184,3 +184,16 @@ Tahmini süre ≈21–23 sn. Başlık ve sabit yorum aynı.
 
 **Sabit yorum:** "Seni kapıda bekleyen hayvanın adı neydi? Onunla en güzel anını yaz 👇🐾"
 **Görüntü (önce stok):** paspasta/kapı önünde oturan kedi · karda bekleyen kedi · mama kabı · başını kaldırıp bakan kedi · duran araba (yalnız tekerlek/kapı) · karda koşan kedi · kediyi kucaklayan yaşlı eller · içeride pencere/kapı yanında kedi.
+
+## T4 – Saklayan anne (görüntüye göre hikâye) — 27.12.2026 00:23
+Görüntü: Pexels 37689191, Manuel Enrique Sankitts (tekir-beyaz anne, bitki ile beyaz duvar arasında yeni doğmuş beyaz-siyah benekli yavruları yalıyor, dikey 28 sn). Tek YZ anı: el önüne bir kap mama bırakır, anne başını kaldırır (Veo 4 sn ≈0,6 $, ilk kare bu klipten).
+Başlık: Bu Anne Kedi Üç Gündür O Köşeden Hiç Kalkmadı 🥺🐱 #shorts
+1. Bu anne kedi üç gündür bu köşeden hiç kalkmadı.
+2. Yaprakların arkasında, gözleri bile açılmamış yavruları vardı.
+3. Ne yemeğe gitti ne suya; yalnızca onları yaladı ve ısıttı.
+4. Kendi karnı açtı, ama yavrular bir an bile üşümedi.
+5. Sonra bir sabah, yaprakların arasından bir el uzandı ve önüne bir kap mama bıraktı.
+(≈2 sn sessiz: anne başını kaldırıp kaba bakar)
+6. O günden beri o köşeye her sabah bir kap mama geliyor, ve bu anne artık yalnız değil.
+Döngü: son kare = ilk kare (aynı köşe, aynı anne); son cümle tam.
+Sabit yorum: Sence anne kedi yavrularını neden en saklı köşeye koydu? Tahminini yaz 👇🐾
