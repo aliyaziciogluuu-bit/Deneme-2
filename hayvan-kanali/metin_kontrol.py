@@ -73,6 +73,9 @@ SOZLU_KAYNAK = re.compile(r"(derleme|makale|araştırma|çalışma|kaynak|rapor|
 
 
 def uzun_video(klasor, sen):
+    ys = (sen.get("yorum_sorusu") or "").strip()  # 26.12 tekrarlanan kusur: sabit yorum evet/hayır sorusu olmaz
+    if ys and re.search(r"\b(mı|mi|mu|mü|mısın|misin|musun|müsün)\s*\?\s*\W*$", ys):
+        ekle("HATA", "yorum_sorusu", "sabit yorum evet/hayır sorusu; izleyicinin anısını ya da tahminini sor (dersler 25.12)")
     rapor = {}
     if (klasor / "ses" / "rapor.json").exists():
         rapor = json.loads((klasor / "ses" / "rapor.json").read_text(encoding="utf-8"))
