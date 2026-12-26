@@ -225,3 +225,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 26.12.2026 22:36 — T1 Veo 4 sn ≈0,6 $ + Flux Kontext ≈0,04 $ (onaylı ≈0,9 $ içinde). T1 toplam ≈3,75 $ + 5 kredi.
 - 26.12.2026 22:47 — T1 açılış düzeltmesi Flux ≈0,04 $ + Veo 4 sn ≈0,6 $ (onaylı ≈0,65 $). T1 toplam ≈4,4 $ + 5 kredi.
 - 26.12.2026 23:33 — T2 find_broll ×6 = 6 kredi (onaylı).
+- 26.12.2026 23:36 — T2 Flux Kontext ×3 ≈0,12 $ (onaylı).
