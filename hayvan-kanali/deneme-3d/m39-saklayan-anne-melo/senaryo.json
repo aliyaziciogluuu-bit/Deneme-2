@@ -36,7 +36,7 @@
     },
     {
      "yazi": "Sonra bir sabah, yaprakların arasından bir el uzandı ve önüne bir kap mama bıraktı.",
-     "sonra_bekle": 2.0
+     "sonra_bekle": 1.0
     },
     {
      "yazi": "O günden beri o köşeye her sabah bir kap mama geliyor, ve bu anne artık yalnız değil."
@@ -73,8 +73,8 @@
    "cumle": 4,
    "tur": "kalp",
    "xy": [
-    0.74,
-    0.62
+    0.2,
+    0.42
    ]
   }
  },
@@ -83,7 +83,7 @@
  "bitis_sn": 0.3,
  "muzik_db": -19,
  "muzik_oran": 2,
- "altyazi_y": 0.14,
+ "altyazi_y": 0.09,
  "ozgunluk": "Kendi hikâyemiz (T4), görüntüye göre yazıldı: gerçek tekir anne yeni doğmuş yavrularını yalıyor. Tek YZ anı (mama kabı). Merak sonda çözülür, kurtarmadan sonra tek cümle, sözlü çağrı yok, son cümle tam.",
  "dongu": "Son çekim aynı köşede aynı anne (kameraya bakıyor), ilk çekim aynı köşede aynı anne yavruları yalıyor; son cümle tam, müzik kısılmaz."
 }
