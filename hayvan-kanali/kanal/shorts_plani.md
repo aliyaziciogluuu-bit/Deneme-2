@@ -551,3 +551,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 26.12.2026 18:02 — 18:02 kontrol: kış uzun 9aYBQhHcB0k oEmbed 200; sabit yorum hatırlatıldı; karaca 3. saat için Studio görüntüsü istendi.
 - 26.12.2026 21:02 — 21:02: anne kedi It5jml-7c68 YouTube açık (oEmbed 200), IG Reel çıktı (DhaT8lVnBPPc→ https://www.instagram.com/reel/Dha8lVnBPPc/). Sabit yorum hatırlatıldı.
 - 26.12.2026 21:13 — Kanal sahibi: anne kedi sabit yorumu eklendi.
+- 26.12.2026 21:14 — ÖLÇÜM (Studio, kanal sahibi): karaca 99jWYalqYgo 6 sa 14 dk: 71 görüntüleme (86. dk 9), ort. izleme %52,5 (kanal olağanının üstü, yeşil ok; 5b hedefi %100'ün altında), 1 beğeni, 1 yorum. Kış uzun 9aYBQhHcB0k 3 sa 14 dk: 3 görüntüleme, TO %0,0, ort. süre 0:00, son 10 içinde 4/10 (kapak testi açık). Yorum: karaca yavaş açılıyor; kış çok zayıf başladı, 48 sa veri beklenecek, değişiklik yok.
