@@ -51,7 +51,8 @@
    ],
    "beyan": "Canlandırmalar yapay zekâyla üretildi; gerçek timsah görüntüleri Gustave'a ait değildir. Seslendirme yapay zekâ ile yapılmıştır.",
    "ozgunluk": "Viral Gustave videoları sayıyı tekrarlar; bizde sayının doğrulanmadığı ve izleyen adamın sayısının çok daha küçük olduğu söylenir (cevap uzun videoda). Döngü: görsel döngü: ilk ve son klip aynı (dev_b).",
-   "dongu": true
+   "dongu": true,
+   "sabit_yorum": "Sence bir efsane nasıl üç yüze kadar büyür? Kendi köyünden bildiğin bir örneği yaz 👇"
   },
   {
    "ad": "s2-kafes-gecesi",
@@ -114,7 +115,8 @@
    ],
    "beyan": "Canlandırmalar yapay zekâyla üretildi; gerçek timsah görüntüleri Gustave'a ait değildir. Seslendirme yapay zekâ ile yapılmıştır.",
    "ozgunluk": "Viral videolar 'insan yiyen timsah'a odaklanır; bizde yakalama girişiminin son gecesi ve kaybolan keçi anlatılır. Döngü: görsel döngü: ilk ve son klip aynı (gece_a).",
-   "dongu": true
+   "dongu": true,
+   "sabit_yorum": "O fırtınalı gecede kafeste sence ne oldu? Tahminini yaz 👇"
   }
  ],
  "altyazi_ilk_gizle": 2.0,
