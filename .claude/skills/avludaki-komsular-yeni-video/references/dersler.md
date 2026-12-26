@@ -729,3 +729,8 @@ Kuğu: izlemeye devam %71, ortalama izleme %86, ama 20 saatte 1,9B; ikinci dalga
 - 26.12.2026 22:41 — Vuruş/temas isteyen Veo kliplerinde ilk denetim sorusu 'temas karesi var mı?'; istem temas eden bir ilk kareyle (Flux) verilir, vuruş sayısı istemde 'exactly three' ve 'touching the surface on every hit' yazılır.
 - 26.12.2026 22:54 — i2v'ye verilecek ilk kare %200 büyütmede denetlenir (boyanmış uç, karda harf deseni); kusur klibe aynen geçer. melo.py son 'kalp' efekti artık dokunan el göstermez (çift tıkla çağrısı gibi okunuyordu).
 - 26.12.2026 23:06 — Cümle döngülü Shorts'ta son kelimeden sonra bekleme ≤0,3 sn, müzik kısılmaz; yoksa 'yarıda kaldı' gibi okunur (sahip, T1). Döngüyü sahibe 2 tur arka arkaya kopyayla göster.
+- 26.12.2026 23:24 — **DÖNGÜ KURALI (kanal sahibi, T1 PbqZzCtpugM 'yarıda kalmış gibi'):** Döngülü son ancak üç şart birden tutarsa yapılır, yoksa son cümle TAMAMLANIR:
+  1. **Görüntü:** son çekimin son karesi ilk çekimin ilk karesiyle aynı yer/kadraj/özne olur (ör. açılış ve kapanış aynı kaput, aynı el). Farklı sahneyle bitip başlayan video döngü değildir.
+  2. **Ses:** müzik son saniyede, başlangıçtaki müzikle aynı noktaya bağlanır (müziği videonun süresine göre başlangıç ofsetiyle kır ya da kapanışta müziği ilk saniyedeki seviyeye ve tona getir); anlatıcı son kelimesinden sonra bekleme ≤0,3 sn.
+  3. **Söz:** son cümle tek başına da anlamlı olur; yarım cümle ("İşte o günden beri…") kullanılmaz. Ya tam cümle ya da ilk cümleyle birleşince doğal akan, tek başına da eksik durmayan bir köprü.
+  Teslimden önce video 2 tur arka arkaya izlenir (döngü deneme kopyası) ve görsel denetçiye "kesme noktası fark ediliyor mu?" diye sorulur. Şartlardan biri tutmuyorsa döngü YOK, son tamamlanır.
