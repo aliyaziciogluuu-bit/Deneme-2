@@ -212,7 +212,8 @@ def video_denetle(klasor: pathlib.Path, duzelt=False, kaynak=False, onkontrol=Fa
         d.uyari.append("teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)")
         return d, []
     # 1. Metin denetimi
-    m = subprocess.run([sys.executable, "metin_kontrol.py", klasor.name], cwd=KOK, capture_output=True, text=True)
+    m = subprocess.run([sys.executable, "metin_kontrol.py", str(klasor.resolve().relative_to(KOK.resolve())) if klasor.resolve().is_relative_to(KOK.resolve()) else klasor.name],
+                       cwd=KOK, capture_output=True, text=True)  # 27.12: deneme-3d/… Melo klasörleri de denetlensin (önce yalnız ad veriliyordu, bulunamıyordu)
     for l in m.stdout.splitlines():
         if l.startswith("[HATA]"):
             if yayinda and l[7:].startswith("uzun"):  # yayındaki uzun video yeniden üretilmiyor; yalnız yeni Shorts denetlenir
