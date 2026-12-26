@@ -81,3 +81,18 @@ Seçim (renk sürekliliği: üç renkli yavru → üç renkli/beyaz yetişkin):
 Yedek: el4 turuncu yavru (Gizem Gökce 38031339), el1 biberonla besleme (Zeynep Gül Ceylan 19154974), kapi1 (Zeynep Coşkun 39885066).
 Elenen: el2 (tişörtte Latin harf), kar2/kar4 (kalabalık otopark, mavi ışık izi).
 Metin uyarlaması: c6 "Adam onu montunun içine aldı…" → "Adam onu kucağına aldı; yavru titremeyi bıraktı." (görüntüye uyar)
+
+## T1 v2 — Studio'nun kuğu (m34) önerilerine göre kurgu — 26.12.2026 22:05
+
+Studio m34 bulguları: 0:15'te merak çözülünce −11 puan kopma; sondaki 'çift tıkla pati' %53 → %34,75; öneri döngülü son, kurtarmadan sonrası kısa, başlık sonucu saklasın, sabit yorum anı sorsun.
+Uygulama: soru erken (c4), cevap en sona (c6, son ≈4 sn); kurtarmadan sonra tek köprü cümlesi; çağrı/pati cümlesi YOK; son cümle yarım kalıp ilk cümleye bağlanır.
+
+1. Her kış sabahı bu adam arabaya binmeden önce kaputa üç kez vuruyor. — kar1 → kaput2
+2. Geçen yıl bir sabah, motoru çalıştırmak üzereyken incecik bir ses duydu. — kaput2
+3. Kaputu açtığında, sıcak motorun dibinde titreyen minik bir yavru vardı. — Veo
+4. Peki o yavru, kendisine uzanan elden korkacak mıydı? — Veo (el yaklaşır)
+5. Gece soğuktan kaçıp oraya saklanmış, bir daha çıkamamıştı. — Veo / kar1 yakın
+6. Adam onu kucağına aldı; yavru titremeyi bıraktı. — el3
+7. İşte o günden beri… — kapi3 (yetişkin kedi kapıda) → başa döner: "Her kış sabahı…"
+
+Tahmini süre ≈21–23 sn. Başlık ve sabit yorum aynı.
