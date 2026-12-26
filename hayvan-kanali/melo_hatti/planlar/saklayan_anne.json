@@ -8,7 +8,7 @@
   "Kendi karnı açtı, ama yavrular bir an bile üşümedi.",
   {
    "yazi": "Sonra bir sabah, yaprakların arasından bir el uzandı ve önüne bir kap mama bıraktı.",
-   "sonra_bekle": 2.0
+   "sonra_bekle": 1.0
   },
   "O günden beri o köşeye her sabah bir kap mama geliyor, ve bu anne artık yalnız değil."
  ],
@@ -29,7 +29,7 @@
   "muzik": "duygu_piyano_keman_magmi",
   "muzik_db": -19,
   "muzik_oran": 2,
-  "altyazi_y": 0.14,
+  "altyazi_y": 0.09,
   "ozgunluk": "Kendi hikâyemiz (T4), görüntüye göre yazıldı: gerçek tekir anne yeni doğmuş yavrularını yalıyor. Tek YZ anı (mama kabı). Merak sonda çözülür, kurtarmadan sonra tek cümle, sözlü çağrı yok, son cümle tam.",
   "dongu": "Son çekim aynı köşede aynı anne (kameraya bakıyor), ilk çekim aynı köşede aynı anne yavruları yalıyor; son cümle tam, müzik kısılmaz."
  },
@@ -62,8 +62,8 @@
    "cumle": 4,
    "tur": "kalp",
    "xy": [
-    0.74,
-    0.62
+    0.85,
+    0.45
    ]
   }
  },
@@ -71,14 +71,14 @@
   [
    [
     "/home/user/Deneme-2/hayvan-kanali/footage/t4/hazir/c1.mp4",
-    0.0,
+    0,
     3.6,
     {
      "kx": 0.5,
      "kz": 1.0,
      "zoom": [
-      1.0,
-      1.06
+      1.25,
+      1.32
      ]
     }
    ]
@@ -86,14 +86,28 @@
   [
    [
     "/home/user/Deneme-2/hayvan-kanali/footage/t4/hazir/c2.mp4",
-    0.0,
-    4.4,
+    0,
+    2.1,
     {
      "kx": 0.5,
      "kz": 1.0,
      "zoom": [
-      1.08,
-      1.02
+      1.0,
+      1.05
+     ]
+    }
+   ],
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t4/hazir/c2.mp4",
+    2.1,
+    4.4,
+    {
+     "kx": 0.5,
+     "kz": 1.5,
+     "ky": 0.7,
+     "zoom": [
+      1.0,
+      1.04
      ]
     }
    ]
@@ -101,7 +115,7 @@
   [
    [
     "/home/user/Deneme-2/hayvan-kanali/footage/t4/hazir/c3.mp4",
-    0.0,
+    0,
     4.65,
     {
      "kx": 0.5,
@@ -116,7 +130,7 @@
   [
    [
     "/home/user/Deneme-2/hayvan-kanali/footage/t4/hazir/c4.mp4",
-    0.0,
+    0,
     4.0,
     {
      "kx": 0.5,
@@ -131,8 +145,8 @@
   [
    [
     "/home/user/Deneme-2/hayvan-kanali/footage/t4/hazir/c5.mp4",
-    0.0,
-    8.2,
+    0,
+    7.1,
     {
      "kx": 0.5,
      "kz": 1.0,
@@ -145,15 +159,42 @@
   ],
   [
    [
-    "/home/user/Deneme-2/hayvan-kanali/footage/t4/hazir/c6.mp4",
-    0.0,
-    6.0,
+    "/home/user/Deneme-2/hayvan-kanali/footage/t4/hazir/c6a.mp4",
+    0,
+    1.93,
     {
      "kx": 0.5,
      "kz": 1.0,
      "zoom": [
       1.0,
-      1.0
+      1.08
+     ]
+    }
+   ],
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t4/hazir/c6.mp4",
+    0,
+    1.9,
+    {
+     "kx": 0.5,
+     "kz": 1.5,
+     "ky": 1.0,
+     "zoom": [
+      1.0,
+      1.03
+     ]
+    }
+   ],
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t4/hazir/c6.mp4",
+    2.0,
+    4.0,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.05,
+      1.12
      ]
     }
    ]
