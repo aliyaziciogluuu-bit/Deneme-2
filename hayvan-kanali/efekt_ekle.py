@@ -90,8 +90,10 @@ def main():
         m = len(girdiler) // 2
         girdiler += ["-stream_loop", "-1", "-i", str(yol)]
         filtre.append("[0:a]asplit=2[konus][anahtar]")
-        filtre.append(f"[{m}:a]aformat=channel_layouts=stereo,volume={g.muzik_seviye}dB,atrim=0:{sure:.2f},"
-                      f"afade=t=in:d=0.3,afade=t=out:st={max(sure - 1.2, 0):.2f}:d=1.2[muz0]")
+        dongu = bool(json.loads((k / "senaryo.json").read_text(encoding="utf-8")).get("dongu"))  # 26.12: döngülü Shorts'ta müzik sonda kısılmaz (bitti sinyali vermesin)
+        solma = "afade=t=in:d=0.03,afade=t=out:st={:.2f}:d=0.03".format(max(sure - 0.03, 0)) if dongu else \
+            "afade=t=in:d=0.3,afade=t=out:st={:.2f}:d=1.2".format(max(sure - 1.2, 0))
+        filtre.append(f"[{m}:a]aformat=channel_layouts=stereo,volume={g.muzik_seviye}dB,atrim=0:{sure:.2f},{solma}[muz0]")
         oran = json.loads((k / "senaryo.json").read_text(encoding="utf-8")).get("muzik_oran", 6)  # 18 Ara: Melo gibi duyulur müzik için daha az bastırma
         filtre.append(f"[muz0][anahtar]sidechaincompress=threshold=0.03:ratio={oran}:attack=20:release=350[muz]")
         ana, etiketler = "[konus]", etiketler + ["[muz]"]

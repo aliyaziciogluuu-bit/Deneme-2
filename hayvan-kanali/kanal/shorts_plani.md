@@ -571,3 +571,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 26.12.2026 22:43 — Sahip titremeyi beğenmedi → yavru sahneleri titremesiz (m3a/b/c) geri alındı.
 - 26.12.2026 22:47 — T1 vurma2 (Flux temas karesi 5101 + eldiven uçları yerelde koyulaştırıldı; Veo i2v 4 sn pred g2xvnsr43srmr0d2pfgscnxfvw ≈0,6 $, onaylı). İlk bakış: temas var; kardaki iz harf gibi ('M') okunabilir → denetçide.
 - 26.12.2026 22:54 — Denetçi vurma2: KIRP (crop 560x996+310+200, 1,33–3,08 sn, 3 vuruş). Taslak 3: açılış yumruk kaputa vuruyor, kaput2 stok çıkarıldı, titreme yok, sondaki 👆 dokunan el kaldırıldı (melo.py 'kalp' artık yalnız kalp: çağrı dersi). Testler GEÇTİ.
+- 26.12.2026 23:06 — Sahip sonu 'yarıda kalmış' buldu. Döngü düzeltmesi: bitis_sn 0,6→0,3, giris_sn 0, müzik sonda kısılmıyor (efekt_ekle.py: senaryoda 'dongu' varsa solma 0,03 sn). Taslak 4 26,2 sn, 15/15. Döngü deneme kopyası (2 tur) gönderildi.
