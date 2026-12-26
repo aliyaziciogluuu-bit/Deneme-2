@@ -68,3 +68,16 @@ Kurallar: başlık sonucu söylemez · ilk 2 sn temiz, ilk cümle ≤12 kelime �
 3. Seslendirme, müzik, kurgu: Melo hattı (ücretsiz).
 
 Tahmini maliyet: yalnız stok görüntüyle ≈0 $; Veo gerekirse video başına ≈1,2–2,4 $.
+
+## T1 görüntü araması — 26.12.2026 22:03 (find_broll ×5 = 5 kredi, onaylı)
+
+Pano: kanal/taslaklar/t1_aday_pano.jpg · klipler: footage/t1/
+Seçim (renk sürekliliği: üç renkli yavru → üç renkli/beyaz yetişkin):
+- c1–c2 "kaputa vuruyor / ses duydu": kar1 (binaryEgo, Pexels 14034822, karlı gece araba, pencereden) + kaput2 (Anastasia Shuraeva, Pexels 8470706, eldivenli el kaputta; yataydan dikey kırpılacak)
+- c3–c4 "motorun dibinde titreyen yavru": YOK → Veo 3.1 Fast 1 klip (≈1,2 $), üç renkli yavru, motor bölmesi; tel/ızgara yok
+- c5–c6 "korkacak mıydı / kucağına aldı": el3 (Khadijah Karaca, Pexels 20157899, kucakta üç renkli yavru, yüz yok)
+- c7 "şimdi her sabah kapıda": kapi3 (Özgür Ünal, Pexels 15361847, kapı yanında beyaz-tekir kedi)
+- c8 döngü: kar1 yeniden
+Yedek: el4 turuncu yavru (Gizem Gökce 38031339), el1 biberonla besleme (Zeynep Gül Ceylan 19154974), kapi1 (Zeynep Coşkun 39885066).
+Elenen: el2 (tişörtte Latin harf), kar2/kar4 (kalabalık otopark, mavi ışık izi).
+Metin uyarlaması: c6 "Adam onu montunun içine aldı…" → "Adam onu kucağına aldı; yavru titremeyi bıraktı." (görüntüye uyar)
