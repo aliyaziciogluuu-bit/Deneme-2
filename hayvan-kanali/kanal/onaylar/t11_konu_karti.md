@@ -1,0 +1,19 @@
+# T11 bilgi Shorts'u "Kediye süt" — konu kartı (27.12.2026 23:25)
+Format: "Asla/Neden tehlikeli" bilgi Shorts'u (Araştırmacının Günlüğü "Tilkinin kuyruğuna asla dokunmayın" 2,6 Mn kalıbı). Sıkıntı/kurtarma yok → YPP "abartılı sıkıntı" kuralına takılmaz.
+İlk kare: Pexels 35461557 (Efnan) turuncu-beyaz sokak kedisi karda plastik kaptan süt içiyor (kanal/taslaklar/t11_ilk_kare.jpg).
+
+| # | Soru | Cevap | |
+|---|---|---|---|
+| 1 | 0. sn'de hayvan + olay (bilgi formatında: yanlış davranış anı) | kedi karda süt içiyor, dili hareket ediyor | ✅ |
+| 2 | 1. sn hareket | yalama + kar | ✅ |
+| 3 | İlk cümle olay ≤12 kelime | "Karda üşüyen bu kediye biri bir kap süt koydu…" 9 | ✅ |
+| 4 | 3–8 sn soru | "iyilik değil mi?" | ✅ |
+| 5 | "Herkes … sandı. Hayır…" | "Herkes iyilik yaptığını sandı. Hayır…" | ✅ |
+| 6 | Bilgi doğrulanmış | bilgi kontrolcüsü çalışıyor | ⏳ |
+| 7 | Soğuk/kış | karda | ✅ |
+| 8 | Görüntü = cümle | süt, yalama, karda kedi ✅; "temiz su" görüntüsü EKSİK | ❌ |
+| 9 | Aynı hayvan | süt kısmı tek klip; su/mama kısmı genel ("onlara") | ⚠️ |
+| 10 | Döngü | son plan açılış kedisi | ✅ |
+| 11 | Başlık uyarı + soru ≤45 | "Kediye Süt Vermek Neden Tehlikeli? ⚠️🥛" | ✅ |
+| 12 | Sabit yorum anı/isim sorusu | "Mahallendeki sokak kedisinin adı ne? Yaz 👇🐾" | ✅ |
+| 13 | YPP güvenli | bilgi, sıkıntı yok | ✅ |
