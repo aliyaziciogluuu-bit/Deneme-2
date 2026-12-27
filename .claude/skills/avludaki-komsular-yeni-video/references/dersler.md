@@ -754,3 +754,4 @@ Kuğu: izlemeye devam %71, ortalama izleme %86, ama 20 saatte 1,9B; ikinci dalga
 - 27.12.2026 21:11 — KESİN KURAL: Ana kareler (taşıma biçimi, patinin yeri, yavrunun rengi/yaşı, aynı hayvan, aşırı keskinlik) denetçi KABUL vermeden Veo'ya gönderilmez; pahalı model kötü ana kareyi düzeltmez (T7b: 8 $, 5 klipten 1'i kullanılabilir).
 - 27.12.2026 21:41 — T8 KK dersi: kurgudan önce her cümlenin fiili ve sayısı ('yalıyor', 'koşuyor', 'hepsi') planda işaretlenir; ekranda yoksa plan ya da cümle değişir. Arka/popo planı (anüs pembe nokta yara sanılır) kullanılmaz.
 - 27.12.2026 22:08 — KESİN: Seslendirmeden ÖNCE her cümlenin yanına kaynak klipten gerçek kare konur (cümle–kare panosu); karesi olmayan cümle yazılmaz. Farklı kaynaklardan 'aynı anne' bağı kurulmaz. (T8, T9 tur 1 aynı hata.)
+- 27.12.2026 22:23 — Kontrol listesi maddesi uğruna başka hayvanın görüntüsü eklenmez; görüntü uyumu listeden önce gelir (kanal sahibi: 'Görüntülerin uyması gerekiyor').

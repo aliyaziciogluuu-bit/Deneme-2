@@ -829,6 +829,8 @@ class Sahne:
                 kare.paste(kat, ((G - kat.width) // 2, int(Y * (self.senaryo.get("altyazi_y", 0.64) + 0.075))), kat)
         if self.kelime is not None:
             g = next((g for g in self.kelime if g[0][1] <= t < g[-1][2]), None)
+            if g and t < float(self.senaryo.get("altyazi_ilk_gizle", 0)):  # 27.12: kelime altyazısında da ilk sn'lerde tek yazı (5b-3)
+                g = None
             if g:
                 aktif = next((i for i, z in enumerate(g) if z[1] <= t < z[2]), len(g) - 1)
                 metin = tuple(z[0] for z in g)

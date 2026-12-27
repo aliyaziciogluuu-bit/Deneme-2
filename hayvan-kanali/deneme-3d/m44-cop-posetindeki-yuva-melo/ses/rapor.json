@@ -37,9 +37,10 @@
  },
  "005": {
   "yazi": "Küçücük bir yuva, sokaktaki yavrular için hayat kurtarabilir.",
-  "duyulan": "Küçücük bir yuva sokaktaki yavrular için hayat kurtarabilir.",
+  "duyulan": "Küçücük bir yuva, sokaktaki yavrular için hayat kurtarabilir.",
   "hata": 0,
-  "sure": 3.52,
-  "uygun": true
+  "sure": 3.99,
+  "uygun": true,
+  "tek_basina": true
  }
 }
