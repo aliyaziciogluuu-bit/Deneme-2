@@ -201,16 +201,40 @@ def yukleniyor_ciz(kare, cx, cy, boy, t):
 
 
 def yazi_katmani(metin: str, boy: int) -> Image.Image:
-    """27.12 (Studio m2b önerisi, kanal sahibi onayı): en duygusal anda kısa, sade ekran yazısı (koyu hap üstünde beyaz)."""
+    """27.12 (Studio m2b önerisi, kanal sahibi onayı): en duygusal anda kısa, sade ekran yazısı (koyu hap üstünde beyaz).
+    Emoji karakterleri renkli emoji yazı tipiyle ayrıca çizilir (Baloo emojiyi kutu gösterir)."""
     yol = pathlib.Path(__file__).resolve().parent / "fonts" / "Baloo2-ExtraBold.ttf"
     f = ImageFont.truetype(str(yol), boy)
-    gen, yuk = int(f.getlength(metin)) + boy, int(boy * 1.55)
+    parca, i = [], 0
+    while i < len(metin):  # emoji (ve ardından gelen U+FE0F) tek parça
+        ch = metin[i]
+        if ord(ch) >= 0x2190 and ch not in "çğıöşüÇĞİÖŞÜ":
+            j = i + 1
+            while j < len(metin) and ord(metin[j]) in (0xFE0F, 0x200D):
+                j += 1
+            parca.append(("e", metin[i:j])); i = j
+        else:
+            if parca and parca[-1][0] == "t":
+                parca[-1] = ("t", parca[-1][1] + ch)
+            else:
+                parca.append(("t", ch))
+            i += 1
+    eb = int(boy * 1.05)
+    gen = sum(int(f.getlength(t)) if k == "t" else eb + 4 for k, t in parca) + boy
+    yuk = int(boy * 1.55)
     kat = Image.new("RGBA", (gen, yuk), (0, 0, 0, 0))
     d = ImageDraw.Draw(kat)
     d.rounded_rectangle((0, 0, gen - 1, yuk - 1), radius=yuk // 2, fill=(0, 0, 0, 150))
-    d.text((boy // 2, int(boy * 0.12)), metin, font=f, fill=(255, 255, 255, 255))
+    x = boy // 2
+    for k, t in parca:
+        if k == "t":
+            d.text((x, int(boy * 0.12)), t, font=f, fill=(255, 255, 255, 255))
+            x += int(f.getlength(t))
+        else:
+            em = emoji(t, eb)
+            kat.paste(em, (x + 2, (yuk - em.height) // 2), em)
+            x += eb + 4
     return kat
-
 
 def zzz_ciz(kare, cx, cy, boy, t):
     """18 Ara (Melo 2.0): uyuyan/donup kalan hayvanın üstünde sırayla yükselen beyaz 'Z' harfleri."""
