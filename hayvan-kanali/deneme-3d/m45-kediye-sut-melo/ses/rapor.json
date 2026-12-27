@@ -22,10 +22,11 @@
  },
  "003": {
   "yazi": "Süt, midesini bozup ishale yol açabilir.",
-  "duyulan": "Süt midesini bozup ishale yol açabilir.",
+  "duyulan": "Süt, midesini bozup ishale yol açabilir.",
   "hata": 0,
-  "sure": 2.5,
-  "uygun": true
+  "sure": 2.86,
+  "uygun": true,
+  "tek_basina": true
  },
  "004": {
   "yazi": "Bu da su kaybettirir, onu halsiz düşürebilir.",
@@ -44,10 +45,11 @@
  },
  "006": {
   "yazi": "Süt yerine temiz su ve kedi maması koyun.",
-  "duyulan": "Su yerine temiz su ve kedi maması koyun.",
-  "hata": 1,
-  "sure": 2.62,
-  "uygun": true
+  "duyulan": "Süt yerine temiz su ve kedi maması koyun.",
+  "hata": 0,
+  "sure": 2.81,
+  "uygun": true,
+  "tek_basina": true
  },
  "007": {
   "yazi": "Su donabilir; kabı sık sık kontrol edip tazeleyin.",

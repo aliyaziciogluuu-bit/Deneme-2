@@ -64,24 +64,24 @@
     "tur": "yazi",
     "e": "KEDİYE SÜT VERME ⚠️",
     "xy": [
-     0.46,
-     0.62
+     0.5,
+     0.6
     ],
     "ofs": 0.0,
     "sure": 2.0,
-    "boy": 72
+    "boy": 110
    },
    {
     "cumle": 7,
     "tur": "yazi",
-    "e": "Sen sokak kedilerine ne koyuyorsun? 👇",
+    "e": "Sokak kedilerine ne koyuyorsun? 👇",
     "xy": [
-     0.46,
-     0.72
+     0.5,
+     0.7
     ],
-    "ofs": 2.2,
-    "sure": 2.6,
-    "boy": 48
+    "ofs": 1.4,
+    "sure": 2.4,
+    "boy": 72
    }
   ],
   "cta": [],
