@@ -21,3 +21,8 @@ Ortak teknikler:
 5. Köpek+yavru kedi ikilisi tutuyor (bizim T6 ile aynı ikili).
 6. Bir kısmı yapay zekâ etiketli; küçük kanallar (2–10 B abone) tek videoyla 100x–3000x yapabiliyor.
 Kanal kuralları: kan/yara, hayvana eziyet gösterimi (çuvala bağlama) ve uydurma gerçek sayı yok; temsilî hikâye beyanı.
+
+## Gerçek mi yapay zekâ mı (27.12.2026 20:21, yalnız küçük resimlerden, ücretsiz)
+- Yapay zekâ görünümlü: "4 Newborn Kittens… Snow" (fazla kusursuz, karlı eller), "Dog and Kitten… Sack in the Mud" (çamur ve çuval yapay); History Surge vidIQ'da AI etiketli.
+- Gerçek çekim: Igi (insan yüzü, sokak), Animal Tales ve 吴红 (Çin kökenli kurtarma çekimleri), Animal Resonance (biberonla beslenen kedi), JustGrateful (elde tutulan kedi + İngilizce anlatım yazısı).
+- Çoğu gerçek videonun başkasının çekimine anlatım eklenmiş derleme olduğu görünüyor (YPP "yeniden kullanılmış içerik" riski). Kesin bilgi için video izlemek gerekir (25 kredi/video).
