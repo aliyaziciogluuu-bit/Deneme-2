@@ -248,3 +248,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 27.12.2026 21:32 — T8 ek find_broll 4 kredi (onaylı). T8 toplam 9 kredi, 0 $.
 - 27.12.2026 21:39 — T8 renk eşleme find_broll 3 kredi (onaylı). T8 toplam 12 kredi, 0 $.
 - 27.12.2026 21:56 — T9 find_broll 4 kredi (onaylı). T9 toplam 4 kredi, 0 $.
+- 27.12.2026 22:45 — T10 set araması: 5 vidIQ kredisi, 0 $.
