@@ -1,0 +1,199 @@
+{
+ "eski": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m41-yavru-ve-kopek-melo",
+ "yeni": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m42-anne-kedi-kapi-melo",
+ "cumleler": [
+  "Bu anne kedi, yavrusunu ağzına alıp kapı kapı dolaştı…",
+  "Herkes onu kovdu; yemek için geldiğini sandılar.",
+  "Hayır… Yavrusu karda donmak üzereydi, yardım istiyordu.",
+  {
+   "yazi": "Ta ki bir kapı açılana kadar.",
+   "sonra_bekle": 0.6
+  },
+  "Sıcak bir el, minik yavruyu yavaşça battaniyeye sardı.",
+  "Anne kediler, yavruları tehlikedeyken insandan yardım isteyebilir.",
+  "Üç hafta sonra… minik yavru artık tombul ve mutluydu.",
+  "Ve annesi, onu bir daha hiç bırakmadı."
+ ],
+ "senaryo": {
+  "baslik": "Karda Yavrusunu Kapıya Getirdi… Sonra Ne Oldu? 🥺🐱 #shorts",
+  "sabit_yorum": "Sence bu cesur annenin adı ne olmalı? Yaz 👇🐾",
+  "aciklama": "Bu anne kedi yavrusunu ağzına alıp kapı kapı dolaştı… Herkes yemek için geldiğini sandı. Oysa yavrusu karda donmak üzereydi.\nAnne kediler, yavruları tehlikedeyken insandan yardım isteyebilir. Kışın kapınızın önünde bir anne kedi görürseniz, ona ve yavrularına sıcak bir köşe açmayı düşünün.\nBu video temsilî bir hikâyedir; anne kedinin yavrusunu taşıdığı ve sonraki sahneler gerçek görüntülerdir; karlı kapı önü sahneleri yapay zekâ ile canlandırılmıştır.\n\nGörüntüler (Pexels): SweeMing YOUNG, Alperen Bozkurt, Gizem Gökce\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #kedi #annekedi #yavrukedi #hayvansevgisi #avludakikomşular",
+  "etiketler": [
+   "anne kedi",
+   "yavru kedi",
+   "kedi",
+   "sokak kedisi",
+   "hayvan sevgisi",
+   "shorts"
+  ],
+  "beyan": "Karlı kapı önü ve battaniye sahneleri yapay zekâ ile üretilmiştir (Flux Kontext + Google Veo 3.1); anne kedinin yavrusunu taşıdığı, yalama ve yavru yakın planları gerçek stok çekimdir (Pexels: SweeMing YOUNG, Alperen Bozkurt, Gizem Gökce); hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "muzik": "duygu_piyano_keman_magmi",
+  "muzik_db": -15,
+  "muzik_oran": 2,
+  "altyazi_y": 0.09,
+  "ozgunluk": "Kendi hikâyemiz (T7). 25 maddelik kazanan teknik listesi (onaylar/t7_kontrol_listesi.md): kış, kahraman anne, 'Hayır…' ters köşesi, önce/sonra, 1,5–3 sn kesme.",
+  "dongu": "Döngü yok: taşıyan anneyle açılır, anne-yavru şefkatiyle tam cümleyle biter.",
+  "deney_cagri": "27.12 kanal sahibi onayı: Studio m2b önerisi — sesli değil, okşama anında kısa ekran yazısı (A/B denemesi)."
+ },
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ikonlar": [
+   {
+    "cumle": 4,
+    "tur": "yazi",
+    "e": "Onlar için bir ❤️ bırak",
+    "xy": [
+     0.5,
+     0.22
+    ],
+    "ofs": 0.6,
+    "sure": 2.6,
+    "boy": 56
+   },
+   {
+    "cumle": 7,
+    "tur": "yazi",
+    "e": "Sen olsan kapıyı açar mıydın? 👇",
+    "xy": [
+     0.5,
+     0.22
+    ],
+    "ofs": 0.8,
+    "sure": 3.0,
+    "boy": 52
+   }
+  ],
+  "cta": [],
+  "son": null
+ },
+ "cekimler": [
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t7/hazir/f1.mp4",
+    0.0,
+    4.0,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t7/hazir/f2.mp4",
+    0.0,
+    4.0,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t7/hazir/f3.mp4",
+    0.0,
+    4.0,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t7/hazir/f4.mp4",
+    0.0,
+    4.0,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t7/hazir/f5.mp4",
+    0.0,
+    4.0,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t7/hazir/f6.mp4",
+    0.0,
+    4.0,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t7/hazir/f7.mp4",
+    0.0,
+    4.0,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t7/hazir/f8.mp4",
+    0.0,
+    4.0,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   ]
+  ]
+ ]
+}

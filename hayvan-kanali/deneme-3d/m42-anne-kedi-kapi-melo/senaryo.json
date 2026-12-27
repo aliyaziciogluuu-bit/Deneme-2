@@ -1,0 +1,100 @@
+{
+ "dikey": true,
+ "baslik": "Karda Yavrusunu Kapıya Getirdi… Sonra Ne Oldu? 🥺🐱 #shorts",
+ "aciklama": "Bu anne kedi yavrusunu ağzına alıp kapı kapı dolaştı… Herkes yemek için geldiğini sandı. Oysa yavrusu karda donmak üzereydi.\nAnne kediler, yavruları tehlikedeyken insandan yardım isteyebilir. Kışın kapınızın önünde bir anne kedi görürseniz, ona ve yavrularına sıcak bir köşe açmayı düşünün.\nBu video temsilî bir hikâyedir; anne kedinin yavrusunu taşıdığı ve sonraki sahneler gerçek görüntülerdir; karlı kapı önü sahneleri yapay zekâ ile canlandırılmıştır.\n\nGörüntüler (Pexels): SweeMing YOUNG, Alperen Bozkurt, Gizem Gökce\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #kedi #annekedi #yavrukedi #hayvansevgisi #avludakikomşular",
+ "etiketler": [
+  "anne kedi",
+  "yavru kedi",
+  "kedi",
+  "sokak kedisi",
+  "hayvan sevgisi",
+  "shorts"
+ ],
+ "beyan": "Karlı kapı önü ve battaniye sahneleri yapay zekâ ile üretilmiştir (Flux Kontext + Google Veo 3.1); anne kedinin yavrusunu taşıdığı, yalama ve yavru yakın planları gerçek stok çekimdir (Pexels: SweeMing YOUNG, Alperen Bozkurt, Gizem Gökce); hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "duygu_piyano_keman_magmi",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Sence bu cesur annenin adı ne olmalı? Yaz 👇🐾",
+ "sahneler": [
+  {
+   "ad": "anne_kedi_kapi",
+   "cumleler": [
+    {
+     "yazi": "Bu anne kedi, yavrusunu ağzına alıp kapı kapı dolaştı…"
+    },
+    {
+     "yazi": "Herkes onu kovdu; yemek için geldiğini sandılar."
+    },
+    {
+     "yazi": "Hayır… Yavrusu karda donmak üzereydi, yardım istiyordu."
+    },
+    {
+     "yazi": "Ta ki bir kapı açılana kadar.",
+     "sonra_bekle": 0.6
+    },
+    {
+     "yazi": "Sıcak bir el, minik yavruyu yavaşça battaniyeye sardı."
+    },
+    {
+     "yazi": "Anne kediler, yavruları tehlikedeyken insandan yardım isteyebilir."
+    },
+    {
+     "yazi": "Üç hafta sonra… minik yavru artık tombul ve mutluydu."
+    },
+    {
+     "yazi": "Ve annesi, onu bir daha hiç bırakmadı."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ikonlar": [
+   {
+    "cumle": 4,
+    "tur": "yazi",
+    "e": "Onlar için bir ❤️ bırak",
+    "xy": [
+     0.5,
+     0.22
+    ],
+    "ofs": 0.6,
+    "sure": 2.6,
+    "boy": 56
+   },
+   {
+    "cumle": 7,
+    "tur": "yazi",
+    "e": "Sen olsan kapıyı açar mıydın? 👇",
+    "xy": [
+     0.5,
+     0.22
+    ],
+    "ofs": 0.8,
+    "sure": 3.0,
+    "boy": 52
+   }
+  ],
+  "cta": [],
+  "son": null
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.0,
+ "bitis_sn": 0.3,
+ "muzik_db": -15,
+ "muzik_oran": 2,
+ "altyazi_y": 0.09,
+ "ozgunluk": "Kendi hikâyemiz (T7). 25 maddelik kazanan teknik listesi (onaylar/t7_kontrol_listesi.md): kış, kahraman anne, 'Hayır…' ters köşesi, önce/sonra, 1,5–3 sn kesme.",
+ "dongu": "Döngü yok: taşıyan anneyle açılır, anne-yavru şefkatiyle tam cümleyle biter.",
+ "deney_cagri": "27.12 kanal sahibi onayı: Studio m2b önerisi — sesli değil, okşama anında kısa ekran yazısı (A/B denemesi)."
+}

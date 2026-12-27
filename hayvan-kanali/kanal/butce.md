@@ -241,3 +241,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 27.12.2026 19:35 — T6 yalama tekrar ≈0,64 $ (onaylı). T6 toplam ≈4,3 $ + 5 kredi.
 - 27.12.2026 20:10 — vidIQ outliers 5 kredi (onaylı): kanal/veri/yeni_patlayanlar_2026-12-27.md
 - 27.12.2026 20:41 — T7: 5 kredi (find_broll).
+- 27.12.2026 20:54 — T7 Veo 2 × 4 sn + 2 Flux ≈1,3 $ (sahip 'sen karar ver'). T7 toplam ≈1,3 $ + 5 kredi.
