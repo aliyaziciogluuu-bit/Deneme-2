@@ -197,3 +197,15 @@ Başlık: Bu Anne Kedi Üç Gündür O Köşeden Hiç Kalkmadı 🥺🐱 #shorts
 6. O günden beri o köşeye her sabah bir kap mama geliyor, ve bu anne artık yalnız değil.
 Döngü: son kare = ilk kare (aynı köşe, aynı anne); son cümle tam.
 Sabit yorum: Sence anne kedi yavrularını neden en saklı köşeye koydu? Tahminini yaz 👇🐾
+
+## T5 – Kapıda bekleyen yaşlı köpek (görüntüye göre) — 27.12.2026 13:16
+Görüntü: Pexels 5596932, Kelly (beyaz köpek çenesi tahtada; 0–30 sn gözler açık hüzünlü, 40–64 sn gözleri yavaşça kapanıyor). 16:9 → 9:16 kırpma. Tek YZ anı: el başını okşar (Veo 4 sn ≈0,6 $, ilk kare gerçek klipten).
+Başlık: Bu Köpek Yeni Evindeki İlk Gece Yatağına Gitmedi 🥺🐶 #shorts
+1. Bu köpek dokuz yıl bir barınakta, hep başkalarının seçilişini izledi.
+2. Yeni evine geldiği ilk gece yatağına gitmedi, kapının önüne uzandı.
+3. Gözünü kapıdan hiç ayırmadı; uyumaya bile korkuyordu.
+4. Çünkü bir gün yine geri götürüleceğini sanıyordu.
+5. Sonra bir el, yavaşça başını okşadı. (YZ)
+(≈1 sn sessiz)
+6. Ve dokuz yıl sonra ilk kez, gözlerini kapatıp huzurla uyudu. (GERÇEK: gözler kapanıyor)
+Sabit yorum: Sahiplendiğin dostun eve geldiği ilk gece ne yapmıştı? Yaz 👇🐾
