@@ -234,3 +234,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 27.12.2026 00:38 — T4 Veo mama2 4 sn ≈0,6 $. T4 toplam ≈1,2 $ + 5 kredi (sahip onaylı, sınırı aştı).
 - 27.12.2026 13:09 — T5 find_broll 5 kredi.
 - 27.12.2026 13:55 — T5 Veo okşama 4 sn ≈0,6 $. T5 toplam ≈0,6 $ + 5 kredi.
+- 27.12.2026 15:02 — T5 ek: Flux Kontext 3 × ≈0,04 $ = 0,12 $; Veo 2 × 4 sn ≈1,2 $ (onaylı ≈1,3 $).
