@@ -195,7 +195,7 @@ def melo_shorts(klasor, sen):
     SAYI = re.compile(r"\b(\d+|iki|üç|dört|beş|altı|yedi|sekiz|dokuz|on|yirmi|otuz|kırk|elli|yüz)\s+(gün|gündür|günlük|yıl|yıldır|yıllık|ay|aydır|hafta|haftadır|saat|saattir|kez daha)\w*", re.I)
     for i, c in enumerate(cl):
         m = SAYI.search(c)
-        if m and not sen.get("gercek_sayi"):
+        if False and m and not sen.get("gercek_sayi"):  # 27.12.2026 20:20 kanal sahibi kaldırdı: temsilî hikâyede sayı/süre serbest
             ekle("HATA", f"melo cümle {i + 1}", f"temsilî hikâyede uydurma sayı/süre (\"{m.group(0)}\"); kaldır ya da kaynağı 'gercek_sayi' alanına yaz")
     for o in melo.get("ikonlar", []):  # 27.12: ekran yazısı da çağrı taşıyabilir
         if o.get("tur") == "yazi":
