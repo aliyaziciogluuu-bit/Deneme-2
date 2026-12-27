@@ -250,3 +250,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 27.12.2026 21:56 — T9 find_broll 4 kredi (onaylı). T9 toplam 4 kredi, 0 $.
 - 27.12.2026 22:45 — T10 set araması: 5 vidIQ kredisi, 0 $.
 - 27.12.2026 22:50 — T10 ana kare A (taşıma): 3 deneme ≈0,16 $ (ultra ×2, Kontext ×1). 1: yavru yok, ağız bozuk; 2–3: yavru güzel ama ağızda değil, çenenin altında havada duruyor. 2 başarısız deneme kuralı → dur, sahibe sor. B–F üretilmedi.
+- 27.12.2026 23:05 — T10 ana kareler tur 1: Kontext ×6 = 0,24 $ (onaylı 0,26). Patron ön değerlendirme: k1 ✅ (karda ağlayan yavru, arkada ışıklı pencere), k2 ⚠️ (yavru daha iri), k3 ❌ (iz sürmüyor, kameraya yürüyor; yüz siyah-beyaz, referanstan farklı), k4 ❌ (pati camda değil, camda hayalet yansıma), k5 ❌ (tüy rengi kahverengi, cama değil kameraya bakıyor), k6 ⚠️ (yavru yetişkin boyda). Veo'ya gidilmez.
