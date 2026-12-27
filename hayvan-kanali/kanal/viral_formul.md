@@ -21,3 +21,9 @@ KURGU
 ## Yapay zekâ videosunda güçlü/zayıf yanlar (27.12.2026 22:53, T7 ve T10 denemelerinden + kuğu başarısından)
 GÜÇLÜ (hikâye bunlarla kurulur): önden yüz yakın planı ve göz ifadesi; tek hayvanın tek basit eylemi (oturma, bakma, yürüme, yalama, kıvrılıp uyuma); kar, ışık, sıcak-soğuk zıtlığı; yavaş kamera yaklaşması; aynı referans kareden türetilen tutarlı hayvan.
 ZAYIF (hikâyede olmaz): ağızda taşıma, kapı/nesne açma, el-hayvan teması, birden çok hayvanı sayma, hızlı hareket, çarpma/temas anı.
+
+## ⚠️ PARA KAZANMA KURALI — formülün ÜSTÜNDE (27.12.2026 23:14, support.google.com/youtube/answer/1311392 doğrudan okundu)
+YouTube "özgün olmayan içerik" kuralı para kazanmaya uygun OLMAYAN örnekleri adıyla sayıyor:
+- "Abartılı sıkıntı ya da tehlikedeki hayvanların tekrar eden senaryolarını gösteren seriler" gibi şablona ve duygu sömürüsüne dayanan KANALLAR.
+- Tutarlı hikâyesi olmayan, birbirine uymayan yapay zekâ kliplerini art arda dizen içerik.
+Bizim için kural: (1) kurtarma/sıkıntı Shorts'u kanalın çoğunluğu olmaz, haftada en çok 1–2; kanalın omurgası "efsane mi gerçek mi" belgeseli ve bilgi Shorts'u; (2) sıkıntı anı kısa (≤3 sn) ve abartısız, kan/yara yok; (3) her hikâye farklı durum ve farklı sonuç, tek tutarlı anlatı; (4) her yapay zekâ videosunda "değiştirilmiş içerik" beyanı açık.
