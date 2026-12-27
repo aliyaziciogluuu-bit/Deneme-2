@@ -237,3 +237,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 27.12.2026 15:02 — T5 ek: Flux Kontext 3 × ≈0,04 $ = 0,12 $; Veo 2 × 4 sn ≈1,2 $ (onaylı ≈1,3 $).
 - 27.12.2026 17:31 — T6: 5 kredi (find_broll).
 - 27.12.2026 17:42 — T6 Veo 3 × 4 sn ≈1,8 $ (onaylı ≈1,9 $). T6 toplam ≈1,8 $ + 5 kredi.
+- 27.12.2026 19:31 — T6 ek: 3 Flux ≈0,12 $ + 3 Veo ≈1,8 $ (onaylı). T6 toplam ≈3,7 $ + 5 kredi.
