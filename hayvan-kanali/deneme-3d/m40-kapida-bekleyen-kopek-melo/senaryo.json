@@ -1,0 +1,107 @@
+{
+ "dikey": true,
+ "baslik": "Bu Köpek Yeni Evindeki İlk Gece Yatağına Gitmedi 🥺🐶 #shorts",
+ "aciklama": "Dokuz yıl barınakta bekledi… Yeni evindeki ilk gece yatağına değil, kapının önüne uzandı.\nBarınaktan sahiplenilen yaşlı köpekler yeni evlerine alışırken ilk günlerde tedirgin olabilir; sabır ve sevgi onlara güvende olduklarını hissettirir.\nBu video temsilî bir hikâyedir; görüntülerin çoğu gerçek bir köpeğe aittir, başının okşandığı sahne yapay zekâ ile canlandırılmıştır.\n\nGörüntüler (Pexels): Kelly\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #köpek #sahiplen #barınak #yaşlıköpek #hayvansevgisi #avludakikomşular",
+ "etiketler": [
+  "köpek",
+  "yaşlı köpek",
+  "barınak",
+  "sahiplenme",
+  "köpek sahiplen",
+  "hayvan sevgisi",
+  "shorts"
+ ],
+ "beyan": "Başın okşandığı sahne yapay zekâ ile (Google Veo 3.1) üretilmiştir; diğer görüntüler gerçek stok çekimdir (Pexels, Kelly); hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "duygu_piyano_keman_magmi",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Sence bu köpeğe hangi isim yakışır? Yaz 👇🐾",
+ "sahneler": [
+  {
+   "ad": "Kapıda bekleyen köpek",
+   "cumleler": [
+    {
+     "yazi": "Bu köpek dokuz yıl bir barınakta, hep başkalarının seçilişini izledi."
+    },
+    {
+     "yazi": "Yeni evine geldiği ilk gece yatağına gitmedi, kapının önüne uzandı."
+    },
+    {
+     "yazi": "Gözünü kapıdan hiç ayırmadı; uyumaya bile korkuyordu."
+    },
+    {
+     "yazi": "Çünkü bir gün yine geri götürüleceğini sanıyordu."
+    },
+    {
+     "yazi": "Sonra bir el, yavaşça başını okşadı.",
+     "sonra_bekle": 1.0
+    },
+    {
+     "yazi": "Ve dokuz yıl sonra ilk kez, gözlerini kapatıp huzurla uyudu."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ikonlar": [
+   {
+    "cumle": 0,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.8,
+     0.62
+    ],
+    "ofs": 2.1,
+    "sure": 2.0,
+    "boy": 170
+   },
+   {
+    "cumle": 4,
+    "tur": "yazi",
+    "e": "Onun için bir ❤️ bırak",
+    "xy": [
+     0.5,
+     0.7
+    ],
+    "ofs": 0.6,
+    "sure": 2.6,
+    "boy": 56
+   },
+   {
+    "cumle": 5,
+    "tur": "yazi",
+    "e": "Sence adı ne olmalı? 👇",
+    "xy": [
+     0.5,
+     0.7
+    ],
+    "ofs": 2.0,
+    "sure": 3.0,
+    "boy": 56
+   }
+  ],
+  "cta": [],
+  "son": null
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.0,
+ "bitis_sn": 0.3,
+ "muzik_db": -15,
+ "muzik_oran": 2,
+ "altyazi_y": 0.09,
+ "ozgunluk": "Kendi hikâyemiz (T5), görüntüye göre yazıldı: gerçek köpek önce hüzünle bakıyor, sonra gözlerini kapatıyor (final gerçek). Tek YZ anı (okşayan el). Studio m2b önerileri: mutlu sonla bitiş, isim sorusu, ilk saniyelerde somut duygu.",
+ "dongu": "İlk ve son kare aynı gerçek klip, aynı köpek ve açı (gözler açık → kapalı); müzik kısılmaz; son cümle tam.",
+ "deney_cagri": "27.12 kanal sahibi onayı: Studio m2b önerisi — sesli değil, okşama anında kısa ekran yazısı (A/B denemesi)."
+}

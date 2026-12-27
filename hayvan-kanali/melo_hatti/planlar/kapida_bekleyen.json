@@ -27,7 +27,7 @@
   ],
   "beyan": "Başın okşandığı sahne yapay zekâ ile (Google Veo 3.1) üretilmiştir; diğer görüntüler gerçek stok çekimdir (Pexels, Kelly); hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
   "muzik": "duygu_piyano_keman_magmi",
-  "muzik_db": -19,
+  "muzik_db": -15,
   "muzik_oran": 2,
   "altyazi_y": 0.09,
   "ozgunluk": "Kendi hikâyemiz (T5), görüntüye göre yazıldı: gerçek köpek önce hüzünle bakıyor, sonra gözlerini kapatıyor (final gerçek). Tek YZ anı (okşayan el). Studio m2b önerileri: mutlu sonla bitiş, isim sorusu, ilk saniyelerde somut duygu.",
@@ -53,7 +53,7 @@
      0.8,
      0.62
     ],
-    "ofs": 1.2,
+    "ofs": 2.1,
     "sure": 2.0,
     "boy": 170
    },
@@ -170,8 +170,8 @@
      "kx": 0.5,
      "kz": 1.0,
      "zoom": [
-      1.0,
-      1.06
+      1.05,
+      1.0
      ]
     }
    ]

@@ -1,0 +1,44 @@
+{
+ "000": {
+  "yazi": "Bu köpek dokuz yıl bir barınakta, hep başkalarının seçilişini izledi.",
+  "duyulan": "Bu köpek dokuz yıl bir barınakta, hep başkalarının seçilişini izledi.",
+  "hata": 0,
+  "sure": 5.12,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Yeni evine geldiği ilk gece yatağına gitmedi, kapının önüne uzandı.",
+  "duyulan": "Yeni evine geldiği ilk gece yatağına gitmedi, kapının önüne uzandı.",
+  "hata": 0,
+  "sure": 5.12,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Gözünü kapıdan hiç ayırmadı; uyumaya bile korkuyordu.",
+  "duyulan": "Gözünü kapıdan hiç ayırmadı. Uyumaya bile korkuyordu.",
+  "hata": 0,
+  "sure": 3.7,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Çünkü bir gün yine geri götürüleceğini sanıyordu.",
+  "duyulan": "Çünkü bir gün yine geri götürüleceğini sanıyordu.",
+  "hata": 0,
+  "sure": 2.5,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Sonra bir el, yavaşça başını okşadı.",
+  "duyulan": "Sonra bir el yavaşça başını okşadı.",
+  "hata": 0,
+  "sure": 2.64,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Ve dokuz yıl sonra ilk kez, gözlerini kapatıp huzurla uyudu.",
+  "duyulan": "ve 9 yıl sonra ilk kez gözlerini kapatıp huzurla uyudu.",
+  "hata": 0,
+  "sure": 4.66,
+  "uygun": true
+ }
+}
