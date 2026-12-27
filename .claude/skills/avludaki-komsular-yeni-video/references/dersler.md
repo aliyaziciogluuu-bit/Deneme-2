@@ -747,3 +747,4 @@ Kuğu: izlemeye devam %71, ortalama izleme %86, ama 20 saatte 1,9B; ikinci dalga
 - 27.12.2026 15:04 — Temsilî hikâyede (stok hayvan) gün/yıl gibi uydurma sayı söylenmez (yönetici, büyüme kuralı 17).
 - 27.12.2026 15:29 — Her cümlenin görüntüsünde hayvanın göz durumu (açık/kapalı) ve anılan eylem (el, okşama) kurgudan önce tek tek eşleştirilir; tek yakın plan videonun %40'ını geçmez.
 - 27.12.2026 16:49 — (Studio T4: izlemeye devam %28) İlk kare hayvanı NET ve büyük göstermeli (kamuflajlı/uzak kare yok) ve ilk 1 sn'de bir hareket/olay olmalı; yalnız durum anlatan açılış kaydırılır. Teslim öncesi ilk kare telefon boyutunda 'ne görüyorum?' testinden geçer.
+- 27.12.2026 17:43 — Veo zincirinde (son kareden yeni klip) bozulma ve keskinleşme birikir: her halka için temiz anahtar kare (Flux Kontext) üretilir; zincir en fazla 1 halka. Duygu için her hikâyede en az bir ÖNDEN yüz yakın planı planlanır.
