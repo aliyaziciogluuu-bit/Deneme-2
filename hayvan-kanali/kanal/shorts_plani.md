@@ -635,3 +635,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 27.12.2026 20:59 — T7 tamamen yapay (sahip onayı). Ana kareler: a ultra raw tw9jjgvt…, b/c/d Kontext, e ultra raw (ilk deneme c/d/e iki yetişkin kedi → yeniden). ≈0,4 $. Sahip: 'yapay zekâ olduğu belli olmasın, gerekirse pahalı model'. Veo 3.1 normal için tutar soruldu.
 - 27.12.2026 21:01 — T7b sahip onayı 'Evet 8 $ harca, pahalı modelle üret': Veo 3.1 (normal) 5 × 4 sn i2v (va taşıma, vb kapılar, vc kapıda miyav, vd kapı açılır+battaniye, ve 3 hafta sonra), telefon çekimi istemi.
 - 27.12.2026 21:04 — m28 barınak kedisi (W4cRU6UDodg) yayında (oembed 200), kanal sahibi sabit yorumu ekledi.
+- 27.12.2026 21:09 — T7b Veo 3.1 5 klip geldi (va fzy28dtp…, vb m04ebspy…, vc, vd, ve; 4 sn, sessiz). İlk bakış: va çok iyi, ve iyi; vb sonunda yavru görünmüyor; vd kapı açılmıyor. Denetçide.

@@ -243,3 +243,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 27.12.2026 20:41 — T7: 5 kredi (find_broll).
 - 27.12.2026 20:54 — T7 Veo 2 × 4 sn + 2 Flux ≈1,3 $ (sahip 'sen karar ver'). T7 toplam ≈1,3 $ + 5 kredi.
 - 27.12.2026 20:59 — T7b ana kareler ≈0,4 $ (Flux ultra 2 + Kontext 6). T7 toplam ≈1,7 $ + 5 kredi.
+- 27.12.2026 21:09 — T7b Veo 3.1 5 × 4 sn (onaylı ≈8 $). T7 toplam ≈9,7 $ + 5 kredi.
