@@ -27,7 +27,7 @@
   "muzik_oran": 2,
   "altyazi_y": 0.09,
   "ozgunluk": "Kendi hikâyemiz (T9). Gerçek telifsiz görüntü; 'çöp sanıldı → hayır, yuva' ters köşesi, kahraman anne, iyilik, mutlu son, ≤3 sn kesme.",
-  "dongu": "Son plan poşetteki yavruyla biter, ilk kareye bağlanır.",
+  "dongu": "Son plan açılışla aynı kadraj (poşetteki yavru); ilk kareye bağlanır.",
   "deney_cagri": "Kapanış sorusu yalnız ekranda."
  },
  "melo": {
@@ -42,28 +42,16 @@
   ],
   "ikonlar": [
    {
-    "cumle": 0,
-    "tur": "yazi",
-    "e": "BU POŞET ÇÖP DEĞİL…",
-    "xy": [
-     0.5,
-     0.66
-    ],
-    "ofs": 0.0,
-    "sure": 2.2,
-    "boy": 92
-   },
-   {
     "cumle": 5,
     "tur": "yazi",
     "e": "Sen de bir yuva yapar mıydın? 👇",
     "xy": [
-     0.5,
+     0.46,
      0.74
     ],
     "ofs": 0.6,
     "sure": 3.0,
-    "boy": 72
+    "boy": 50
    }
   ],
   "cta": [],

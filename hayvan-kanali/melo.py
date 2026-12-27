@@ -319,6 +319,8 @@ class Ikonlar:
                 continue
             s, sure = t - bas, bit - bas
             o = _pop(s, sure)
+            if tur == "yazi" and bas <= 0.01 and s < sure - 0.25:
+                o = 1.0  # 27.12 kanca doktoru: 0. karedeki kanca yazısı büyüyerek girmez, ilk karede tam boyutta okunur
             for x, y in xy:
                 if tur == "yukleniyor":
                     yukleniyor_ciz(kare, x * self.G, y * self.Y, max(int(boy * o), 4), s)
