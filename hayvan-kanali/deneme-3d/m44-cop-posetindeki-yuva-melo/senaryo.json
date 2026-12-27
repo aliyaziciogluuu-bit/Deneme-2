@@ -1,0 +1,96 @@
+{
+ "dikey": true,
+ "baslik": "Çöp Poşetinin İçinde Ne Vardı? 🥺🐱 #shorts",
+ "aciklama": "Sokakta bir çöp poşetinin içinden minik bir yavru başını çıkardı… Herkes onları çöpe atılmış sandı. Oysa o poşet, biri tarafından yavrular için yapılmış bir yuvaydı: karton kutu yağmurdan korunsun diye poşetle sarılmış, önüne mama konmuştu.\nSokak kedilerine kışın küçük bir karton yuva bile hayat kurtarabilir.\nBu video temsilî bir hikâyedir; bütün görüntüler gerçek çekimdir ve farklı sokak kedilerine aittir.\n\nGörüntüler (Pexels): Furkan Aktaş, Kadir Altıntaş, Gizem Gökce, ROMAN ODINTSOV\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #kedi #sokakkedisi #yavrukedi #hayvansevgisi #avludakikomşular",
+ "etiketler": [
+  "sokak kedisi",
+  "yavru kedi",
+  "kedi yuvası",
+  "anne kedi",
+  "hayvan sevgisi",
+  "shorts"
+ ],
+ "beyan": "Bütün görüntüler gerçek stok çekimdir (Pexels: Furkan Aktaş, Kadir Altıntaş, Gizem Gökce, ROMAN ODINTSOV); farklı kedilere ait görüntüler tek bir temsilî hikâyede birleştirilmiştir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "duygu_piyano_keman_magmi",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Sence bu yavrulara ne isim verilmeli? Yaz 👇🐾",
+ "sahneler": [
+  {
+   "ad": "cop_posetindeki_yuva",
+   "cumleler": [
+    {
+     "yazi": "Sokakta bir çöp poşetinin içinden minik bir yavru başını çıkardı…"
+    },
+    {
+     "yazi": "Herkes onları çöpe atılmış sandı."
+    },
+    {
+     "yazi": "Hayır… O poşet, onlar için yapılmış bir yuvaydı."
+    },
+    {
+     "yazi": "Biri kutuyu yağmurdan korumak için poşetle sarmış, önüne mama koymuştu."
+    },
+    {
+     "yazi": "Anne kedi, yavrularını o yuvanın yanında güvenle emzirdi."
+    },
+    {
+     "yazi": "Sokakta sıcak bir kuytu bulamayan yavrular, soğukta çok çabuk üşür."
+    },
+    {
+     "yazi": "Ve o minik yavrular, artık güneşte annelerinin yanında oynuyor."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ikonlar": [
+   {
+    "cumle": 4,
+    "tur": "yazi",
+    "e": "Onlar için bir ❤️ bırak",
+    "xy": [
+     0.5,
+     0.22
+    ],
+    "ofs": 0.6,
+    "sure": 2.6,
+    "boy": 56
+   },
+   {
+    "cumle": 6,
+    "tur": "yazi",
+    "e": "Sen de bir yuva yapar mıydın? 👇",
+    "xy": [
+     0.5,
+     0.22
+    ],
+    "ofs": 0.6,
+    "sure": 3.0,
+    "boy": 56
+   }
+  ],
+  "cta": [],
+  "son": null
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.0,
+ "bitis_sn": 0.3,
+ "muzik_db": -15,
+ "muzik_oran": 2,
+ "altyazi_y": 0.09,
+ "ozgunluk": "Kendi hikâyemiz (T9). Gerçek telifsiz görüntü; 'çöp sanıldı → hayır, yuva' ters köşesi, kahraman anne, iyilik, mutlu son, ≤3 sn kesme.",
+ "dongu": "Döngü yok.",
+ "deney_cagri": "27.12 kanal sahibi onayı: Studio m2b önerisi — sesli değil, okşama anında kısa ekran yazısı (A/B denemesi)."
+}

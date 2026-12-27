@@ -1,0 +1,180 @@
+{
+ "eski": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m43-anne-labrador-melo",
+ "yeni": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m44-cop-posetindeki-yuva-melo",
+ "cumleler": [
+  "Sokakta bir çöp poşetinin içinden minik bir yavru başını çıkardı…",
+  "Herkes onları çöpe atılmış sandı.",
+  "Hayır… O poşet, onlar için yapılmış bir yuvaydı.",
+  "Biri kutuyu yağmurdan korumak için poşetle sarmış, önüne mama koymuştu.",
+  "Anne kedi, yavrularını o yuvanın yanında güvenle emzirdi.",
+  "Sokakta sıcak bir kuytu bulamayan yavrular, soğukta çok çabuk üşür.",
+  "Ve o minik yavrular, artık güneşte annelerinin yanında oynuyor."
+ ],
+ "senaryo": {
+  "baslik": "Çöp Poşetinin İçinde Ne Vardı? 🥺🐱 #shorts",
+  "sabit_yorum": "Sence bu yavrulara ne isim verilmeli? Yaz 👇🐾",
+  "aciklama": "Sokakta bir çöp poşetinin içinden minik bir yavru başını çıkardı… Herkes onları çöpe atılmış sandı. Oysa o poşet, biri tarafından yavrular için yapılmış bir yuvaydı: karton kutu yağmurdan korunsun diye poşetle sarılmış, önüne mama konmuştu.\nSokak kedilerine kışın küçük bir karton yuva bile hayat kurtarabilir.\nBu video temsilî bir hikâyedir; bütün görüntüler gerçek çekimdir ve farklı sokak kedilerine aittir.\n\nGörüntüler (Pexels): Furkan Aktaş, Kadir Altıntaş, Gizem Gökce, ROMAN ODINTSOV\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #kedi #sokakkedisi #yavrukedi #hayvansevgisi #avludakikomşular",
+  "etiketler": [
+   "sokak kedisi",
+   "yavru kedi",
+   "kedi yuvası",
+   "anne kedi",
+   "hayvan sevgisi",
+   "shorts"
+  ],
+  "beyan": "Bütün görüntüler gerçek stok çekimdir (Pexels: Furkan Aktaş, Kadir Altıntaş, Gizem Gökce, ROMAN ODINTSOV); farklı kedilere ait görüntüler tek bir temsilî hikâyede birleştirilmiştir; seslendirme yapay zekâ ile yapılmıştır.",
+  "muzik": "duygu_piyano_keman_magmi",
+  "muzik_db": -15,
+  "muzik_oran": 2,
+  "altyazi_y": 0.09,
+  "ozgunluk": "Kendi hikâyemiz (T9). Gerçek telifsiz görüntü; 'çöp sanıldı → hayır, yuva' ters köşesi, kahraman anne, iyilik, mutlu son, ≤3 sn kesme.",
+  "dongu": "Döngü yok.",
+  "deney_cagri": "27.12 kanal sahibi onayı: Studio m2b önerisi — sesli değil, okşama anında kısa ekran yazısı (A/B denemesi)."
+ },
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ikonlar": [
+   {
+    "cumle": 4,
+    "tur": "yazi",
+    "e": "Onlar için bir ❤️ bırak",
+    "xy": [
+     0.5,
+     0.22
+    ],
+    "ofs": 0.6,
+    "sure": 2.6,
+    "boy": 56
+   },
+   {
+    "cumle": 6,
+    "tur": "yazi",
+    "e": "Sen de bir yuva yapar mıydın? 👇",
+    "xy": [
+     0.5,
+     0.22
+    ],
+    "ofs": 0.6,
+    "sure": 3.0,
+    "boy": 56
+   }
+  ],
+  "cta": [],
+  "son": null
+ },
+ "cekimler": [
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t9/hazir/g1.mp4",
+    0.0,
+    4.41,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.04
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t9/hazir/g2.mp4",
+    0.0,
+    2.01,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.04
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t9/hazir/g3.mp4",
+    0.0,
+    4.19,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.04
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t9/hazir/g4.mp4",
+    0.0,
+    4.69,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.04
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t9/hazir/g5.mp4",
+    0.0,
+    4.17,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.04
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t9/hazir/g6.mp4",
+    0.0,
+    4.05,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.04
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t9/hazir/g7.mp4",
+    0.0,
+    4.73,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.04
+     ]
+    }
+   ]
+  ]
+ ]
+}
