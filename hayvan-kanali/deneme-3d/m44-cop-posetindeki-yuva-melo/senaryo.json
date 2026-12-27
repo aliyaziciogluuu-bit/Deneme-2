@@ -1,7 +1,7 @@
 {
  "dikey": true,
  "baslik": "Çöp Poşetinin İçinde Ne Vardı? 🥺🐱 #shorts",
- "aciklama": "Sokakta bir çöp poşetinin içinden minik bir yavru başını çıkardı… Herkes onları çöpe atılmış sandı. Oysa o poşet, biri tarafından yavrular için yapılmış bir yuvaydı: karton kutu yağmurdan korunsun diye poşetle sarılmış, önüne mama konmuştu.\nSokak kedilerine kışın küçük bir karton yuva bile hayat kurtarabilir.\nBu video temsilî bir hikâyedir; bütün görüntüler gerçek çekimdir ve farklı sokak kedilerine aittir.\n\nGörüntüler (Pexels): Furkan Aktaş, Kadir Altıntaş, Gizem Gökce, ROMAN ODINTSOV\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #kedi #sokakkedisi #yavrukedi #hayvansevgisi #avludakikomşular",
+ "aciklama": "Sokaktaki bir çöp poşetinin içinden minik bir yavru dışarı uzandı… Herkes onları çöpe atılmış sandı. Oysa o poşet, biri tarafından yavruları yağmurdan korumak için yapılmış bir yuvaydı: altına karton serilmiş, önüne mama kabı konmuştu.\nKüçücük bir yuva, sokaktaki yavrular için hayat kurtarabilir.\n\nGörüntü (Pexels): Furkan Aktaş\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #kedi #sokakkedisi #yavrukedi #hayvansevgisi #avludakikomşular",
  "etiketler": [
   "sokak kedisi",
   "yavru kedi",
@@ -10,7 +10,7 @@
   "hayvan sevgisi",
   "shorts"
  ],
- "beyan": "Bütün görüntüler gerçek stok çekimdir (Pexels: Furkan Aktaş, Kadir Altıntaş, Gizem Gökce, ROMAN ODINTSOV); farklı kedilere ait görüntüler tek bir temsilî hikâyede birleştirilmiştir; seslendirme yapay zekâ ile yapılmıştır.",
+ "beyan": "Görüntü gerçek stok çekimdir (Pexels: Furkan Aktaş); anlatım temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
  "altyazi_stili": "kelime",
  "muzik": "duygu_piyano_keman_magmi",
  "tur": "hikaye",
@@ -22,25 +22,22 @@
    "ad": "cop_posetindeki_yuva",
    "cumleler": [
     {
-     "yazi": "Sokakta bir çöp poşetinin içinden minik bir yavru başını çıkardı…"
+     "yazi": "Sokaktaki bir çöp poşetinin içinden minik bir yavru dışarı uzandı…"
     },
     {
      "yazi": "Herkes onları çöpe atılmış sandı."
     },
     {
-     "yazi": "Hayır… O poşet, onlar için yapılmış bir yuvaydı."
+     "yazi": "Hayır… O poşet, onları yağmurdan koruyan bir yuvaydı."
     },
     {
-     "yazi": "Biri kutuyu yağmurdan korumak için poşetle sarmış, önüne mama koymuştu."
+     "yazi": "Biri altına karton sermiş, önüne de mama kabı koymuştu."
     },
     {
-     "yazi": "Anne kedi, yavrularını o yuvanın yanında güvenle emzirdi."
+     "yazi": "Anne kedi de yavrularıyla bu yuvaya yerleşti."
     },
     {
-     "yazi": "Sokakta sıcak bir kuytu bulamayan yavrular, soğukta çok çabuk üşür."
-    },
-    {
-     "yazi": "Ve o minik yavrular, artık güneşte annelerinin yanında oynuyor."
+     "yazi": "Küçücük bir yuva, sokaktaki yavrular için hayat kurtarabilir."
     }
    ]
   }
@@ -57,28 +54,28 @@
   ],
   "ikonlar": [
    {
-    "cumle": 4,
+    "cumle": 0,
     "tur": "yazi",
-    "e": "Onlar için bir ❤️ bırak",
+    "e": "BU POŞET ÇÖP DEĞİL…",
     "xy": [
      0.5,
-     0.22
+     0.66
     ],
-    "ofs": 0.6,
-    "sure": 2.6,
-    "boy": 56
+    "ofs": 0.0,
+    "sure": 2.2,
+    "boy": 92
    },
    {
-    "cumle": 6,
+    "cumle": 5,
     "tur": "yazi",
     "e": "Sen de bir yuva yapar mıydın? 👇",
     "xy": [
      0.5,
-     0.22
+     0.74
     ],
     "ofs": 0.6,
     "sure": 3.0,
-    "boy": 56
+    "boy": 72
    }
   ],
   "cta": [],
@@ -91,6 +88,6 @@
  "muzik_oran": 2,
  "altyazi_y": 0.09,
  "ozgunluk": "Kendi hikâyemiz (T9). Gerçek telifsiz görüntü; 'çöp sanıldı → hayır, yuva' ters köşesi, kahraman anne, iyilik, mutlu son, ≤3 sn kesme.",
- "dongu": "Döngü yok.",
- "deney_cagri": "27.12 kanal sahibi onayı: Studio m2b önerisi — sesli değil, okşama anında kısa ekran yazısı (A/B denemesi)."
+ "dongu": "Son plan poşetteki yavruyla biter, ilk kareye bağlanır.",
+ "deney_cagri": "Kapanış sorusu yalnız ekranda."
 }

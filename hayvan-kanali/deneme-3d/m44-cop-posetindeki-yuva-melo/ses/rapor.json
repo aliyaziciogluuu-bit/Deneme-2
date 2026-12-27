@@ -1,9 +1,9 @@
 {
  "000": {
-  "yazi": "Sokakta bir çöp poşetinin içinden minik bir yavru başını çıkardı…",
-  "duyulan": "Sokakta bir çöp poşetinin içinden minik bir yavru başını çıkardı.",
+  "yazi": "Sokaktaki bir çöp poşetinin içinden minik bir yavru dışarı uzandı…",
+  "duyulan": "Sokaktaki bir çöp poşetinin içinden minik bir yavru dışarı uzandı.",
   "hata": 0,
-  "sure": 4.26,
+  "sure": 4.86,
   "uygun": true,
   "tek_basina": true
  },
@@ -11,42 +11,35 @@
   "yazi": "Herkes onları çöpe atılmış sandı.",
   "duyulan": "Herkes onları çöpe atılmış sandı.",
   "hata": 0,
-  "sure": 1.86,
+  "sure": 2.26,
   "uygun": true
  },
  "002": {
-  "yazi": "Hayır… O poşet, onlar için yapılmış bir yuvaydı.",
-  "duyulan": "Hayır, o poşet onlar için yapılmış bir yuvaydı.",
-  "hata": 0,
-  "sure": 4.04,
-  "uygun": true
- },
- "003": {
-  "yazi": "Biri kutuyu yağmurdan korumak için poşetle sarmış, önüne mama koymuştu.",
-  "duyulan": "Biri kutuyu yağmurdan korumak için poşetle sarmış, önüne mama koymuştu.",
-  "hata": 0,
-  "sure": 4.54,
-  "uygun": true
- },
- "004": {
-  "yazi": "Anne kedi, yavrularını o yuvanın yanında güvenle emzirdi.",
-  "duyulan": "Anne kedi yavrularını o yuvanın yanında güvenle emzirdi.",
-  "hata": 0,
-  "sure": 4.02,
-  "uygun": true
- },
- "005": {
-  "yazi": "Sokakta sıcak bir kuytu bulamayan yavrular, soğukta çok çabuk üşür.",
-  "duyulan": "Sokakta sıcak bir kuytu bulamayan yavrular soğukta çok çabuk üşür.",
+  "yazi": "Hayır… O poşet, onları yağmurdan koruyan bir yuvaydı.",
+  "duyulan": "Hayır, o poşet onları yağmurdan koruyan bir yuvaydı.",
   "hata": 0,
   "sure": 3.9,
   "uygun": true
  },
- "006": {
-  "yazi": "Ve o minik yavrular, artık güneşte annelerinin yanında oynuyor.",
-  "duyulan": "...ve o minik yavrular artık güneşte annelerinin yanında oynuyor.",
+ "003": {
+  "yazi": "Biri altına karton sermiş, önüne de mama kabı koymuştu.",
+  "duyulan": "Biri altına karton sermiş, önüne de mama kabı koymuştu.",
   "hata": 0,
-  "sure": 4.58,
+  "sure": 3.62,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Anne kedi de yavrularıyla bu yuvaya yerleşti.",
+  "duyulan": "Anne kedi de yavrularıyla bu yuvaya yerleşti.",
+  "hata": 0,
+  "sure": 2.82,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Küçücük bir yuva, sokaktaki yavrular için hayat kurtarabilir.",
+  "duyulan": "Küçücük bir yuva sokaktaki yavrular için hayat kurtarabilir.",
+  "hata": 0,
+  "sure": 3.52,
   "uygun": true
  }
 }
