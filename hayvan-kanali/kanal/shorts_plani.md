@@ -609,3 +609,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 27.12.2026 14:06 — m40 KK tur 2 ONAY (ses 8, görsel 8, teknik 9). Taslak sahibe gönderildi; 28.12 21:00 için onay bekliyor.
 - 27.12.2026 15:02 — T5: sahip 'sadece hareketsiz köpek görüyorum' → yayın durduruldu. Onaylı ≈1,3 $: 2 sahne eklenecek. Flux Kontext: barinak_1 (rea42na0…), kapi_1 (g423pwt0…, köpek kameraya bakıyor → yeniden), kapi_2 (6xffjcmt…). Veo 4 sn × 2 başladı.
 - 27.12.2026 15:02 — 15:02 tur: T4 7gtS7odJvRw yayında (oEmbed 200); IG Reel 15:00 zamanlı, gönderiliyor. karaca/kuğu/kış/T1 herkese açık; Studio görüntüleri sahipten istendi. Kanal yöneticisi plan incelemesi başlatıldı.
+- 27.12.2026 15:04 — Kanal yöneticisi plan incelemesi: ÖNERİ DÜZELT (kanal/taslaklar/yonetici_plan_incelemesi_2026-12-27.md). T5 için 28.12 dolu (4 video) → 30.12 21:00 önerisi; T5'te 'dokuz yıl' çıkarılacak.
