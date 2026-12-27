@@ -1,7 +1,7 @@
 {
  "dikey": true,
  "baslik": "Çöp Poşetinin İçinde Ne Vardı? 🥺🐱 #shorts",
- "aciklama": "Sokaktaki bir çöp poşetinin içinden minik bir yavru dışarı uzandı… Herkes onları çöpe atılmış sandı. Oysa o poşet, biri tarafından yavruları yağmurdan korumak için yapılmış bir yuvaydı: altına karton serilmiş, önüne mama kabı konmuştu.\nKüçücük bir yuva, sokaktaki yavrular için hayat kurtarabilir.\n\nGörüntü (Pexels): Furkan Aktaş\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #kedi #sokakkedisi #yavrukedi #hayvansevgisi #avludakikomşular",
+ "aciklama": "Sokaktaki bir çöp poşetinin içinden minik bir yavru dışarı uzandı… Herkes onları çöpe atılmış sandı. Oysa o poşet, biri tarafından yavruları yağmurdan korumak için yapılmış bir yuvaydı: altına karton serilmiş, önüne mama kabı konmuştu.\nKüçücük bir yuva, bir yavrunun hayatını değiştirebilir.\n\nGörüntü (Pexels): Furkan Aktaş\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #kedi #sokakkedisi #yavrukedi #hayvansevgisi #avludakikomşular",
  "etiketler": [
   "sokak kedisi",
   "yavru kedi",
@@ -37,7 +37,7 @@
      "yazi": "Anne kedi de yavrularıyla bu yuvaya yerleşti."
     },
     {
-     "yazi": "Küçücük bir yuva, sokaktaki yavrular için hayat kurtarabilir."
+     "yazi": "Küçücük bir yuva, bir yavrunun hayatını değiştirebilir… tıpkı o sabah olduğu gibi."
     }
    ]
   }
@@ -73,8 +73,8 @@
      0.46,
      0.74
     ],
-    "ofs": 0.4,
-    "sure": 2.8,
+    "ofs": 3.4,
+    "sure": 3.2,
     "boy": 50
    }
   ],
@@ -88,7 +88,7 @@
  "muzik_oran": 2,
  "altyazi_y": 0.09,
  "ozgunluk": "Kendi hikâyemiz (T9). Gerçek telifsiz görüntü; 'çöp sanıldı → hayır, yuva' ters köşesi, kahraman anne, iyilik, mutlu son, ≤3 sn kesme.",
- "dongu": "Son plan açılışla aynı kadraj (poşetteki yavru); ilk kareye bağlanır.",
+ "dongu": "Son cümle 'tıpkı o sabah olduğu gibi' ilk cümleye bağlanır; son plan açılışla aynı kadraj.",
  "deney_cagri": "Kapanış sorusu yalnız ekranda.",
  "altyazi_ilk_gizle": 2.2
 }

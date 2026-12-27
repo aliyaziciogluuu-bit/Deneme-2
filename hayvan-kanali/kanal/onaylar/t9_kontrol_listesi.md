@@ -8,8 +8,8 @@ Video: deneme-3d/m44-cop-posetindeki-yuva-melo/video.mp4 (22,0 sn). Kanıtlar KK
 | 3 | Kapanış sorusu yalnız ekranda | 18,7–21,7 sn "Sen de bir yuva yapar mıydın? 👇", seslendirilmiyor, küçültüldü (x≈60–940) | ✅ |
 | 4 | Kelime vurgulu altyazı | var | ✅ |
 | 5 | 1,5–3 sn'de bir kesme | en uzun plan 2,74 sn | ✅ |
-| 6 | Son kare ilk kareye bağlanır | son plan açılışla aynı kadraj | ✅ |
-| 8 | ≤30 sn | 22,5 sn | ✅ |
+| 6 | Son kare ilk kareye bağlanır | görüntü: son plan açılışla aynı kadraj; cümle: "…tıpkı o sabah olduğu gibi." → "Sokaktaki bir çöp poşetinin…" | ✅ |
+| 8 | ≤30 sn | 25,1 sn | ✅ |
 | 9 | Bilgi cümlesi | "Küçücük bir yuva, sokaktaki yavrular için hayat kurtarabilir." | ✅ |
 | 11 | Üçüncü şahıs | evet | ✅ |
 | 12 | Başlıkta soru | "Çöp Poşetinin İçinde Ne Vardı? 🥺🐱 #shorts" | ✅ |
