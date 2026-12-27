@@ -1,0 +1,46 @@
+{
+ "000": {
+  "yazi": "Bu minicik yavru, kapının önünde saatlerce annesini çağırdı…",
+  "duyulan": "Bu minicik yavru, kapının önünde saatlerce annesini çağırdı.",
+  "hata": 0,
+  "sure": 4.06,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "001": {
+  "yazi": "Ama annesi gelmedi. Onu ilk fark eden, evin köpeği oldu.",
+  "duyulan": "Ama annesi gelmedi, onu ilk fark eden evin köpeği oldu.",
+  "hata": 0,
+  "sure": 5.02,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "002": {
+  "yazi": "Yavru önce korktu, sonra titrek adımlarla ona yaklaştı.",
+  "duyulan": "Yavru önce korktu, sonra titrek adımlarla ona yaklaştı.",
+  "hata": 0,
+  "sure": 4.0,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Köpek hiç havlamadı; yavaşça yanına uzandı.",
+  "duyulan": "Köpek hiç havlamadı, yavaşça yanına uzandı.",
+  "hata": 0,
+  "sure": 3.46,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Ve onu, kendi yavrusuymuş gibi şefkatle yaladı.",
+  "duyulan": "Ve onu kendi yavrusuymuş gibi şefkatle yaladı.",
+  "hata": 0,
+  "sure": 3.2,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "O gece minik yavru, artık yalnız değildi.",
+  "duyulan": "O gece minik yavru artık yalnız değildi.",
+  "hata": 0,
+  "sure": 2.71,
+  "uygun": true
+ }
+}
