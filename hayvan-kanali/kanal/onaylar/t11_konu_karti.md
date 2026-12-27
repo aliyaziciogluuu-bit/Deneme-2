@@ -6,15 +6,15 @@ Format: "Asla/Neden tehlikeli" bilgi Shorts'u (Araştırmacının Günlüğü "T
 |---|---|---|---|
 | 1 | 0. sn'de hayvan + olay (bilgi formatında: yanlış davranış anı) | kedi karda süt içiyor, dili hareket ediyor | ✅ |
 | 2 | 1. sn hareket | yalama + kar | ✅ |
-| 3 | İlk cümle olay ≤12 kelime | "Karda üşüyen bu kediye biri bir kap süt koydu…" 9 | ✅ |
-| 4 | 3–8 sn soru | "iyilik değil mi?" | ✅ |
-| 5 | "Herkes … sandı. Hayır…" | "Herkes iyilik yaptığını sandı. Hayır…" | ✅ |
+| 3 | İlk cümle olay ≤12 kelime | "Bu kediye biri süt verdi… ve bu bir hataydı." 8 | ✅ |
+| 4 | 3–8 sn merak | "…ve bu bir hataydı" → neden? | ✅ |
+| 5 | "Herkes … sandı. Hayır…" | "Herkes ona iyilik yaptığını sandı. Oysa…" | ✅ |
 | 6 | Bilgi doğrulanmış | bilgi kontrolü RET → düzeltmeler uygulandı (yavru uyarısı, çekinceler) | ✅ |
 | 7 | Soğuk/kış | karda | ✅ |
 | 8 | Görüntü = cümle | süt/yalama/kar ✅, genel cümle (yetişkin kediler) başka karlı kediler ✅, yavru ✅, su+mama+su kabı ✅ | ✅ |
 | 9 | Aynı hayvan | süt kısmı tek klip; su/mama kısmı genel ("onlara") | ⚠️ |
 | 10 | Döngü | son plan açılış kedisi | ✅ |
-| 11 | Başlık uyarı + soru ≤45 | "Kediye Süt Vermek Neden Tehlikeli? ⚠️🥛" | ✅ |
+| 11 | Başlık uyarı + soru ≤45 | "Kediye Süt Vermek Neden Yanlış? ⚠️🥛" | ✅ |
 | 12 | Sabit yorum anı/isim sorusu | "Mahallendeki sokak kedisinin adı ne? Yaz 👇🐾" | ✅ |
 | 13 | YPP güvenli | bilgi, sıkıntı yok | ✅ |
 
@@ -33,3 +33,9 @@ Başlık: "Kediye Süt Vermek Neden Yanlış? ⚠️🥛". Açıklama/sabit yoru
 ## Taslak 4 (28.12.2026 00:17) — kanca doktoru 9/10 + KK RET düzeltmeleri
 Son metin: 1 Bu kediye biri süt verdi… ve bu bir hataydı. · 2 Herkes ona iyilik yaptığını sandı. · 3 Oysa yetişkin kedilerin çoğu sütteki şekeri rahat sindiremez. · 4 Süt, midesini bozup ishale yol açabilir. · 5 Bu da su kaybettirir, onu halsiz düşürebilir. · 6 Yavru kedilere de inek sütü vermeyin. · 7 Süt yerine temiz su ve kedi maması koyun. · 8 Bir dahaki sefere süt koymadan önce bunu hatırla.
 Düzeltmeler: yavaşlatma kaldırıldı (kopya kare 0); 6 sn aynı kadraj blok kırıldı; 3. cümle genel → başka karlı kediler (Emre Ayata, celal keser); ikonlar yüzden uzak (y 0,74); Persian klibinde İngilizce paket kırpıldı; ilk kare yakınlaştı, yazı başın üstünde; son plan açılış klibinin ters oynatımı, ilk kareye döner; son cümle 'süt' kelimesini tekrarlar; altyazı y 0,16; kış uyarısı sabit yoruma taşındı. 15/15 GEÇTİ.
+
+## Onay zinciri (28.12.2026 00:24)
+- Bilgi kontrolü: RET → düzeltildi.
+- Kanca doktoru: tur 1 9/10 → tur 2 10/10.
+- Kalite kontrol: tur 1 RET (gorsel 5) → tur 2 RET (gorsel 6; yalnız 2 madde: su/mama sırası ters, kapanış sorusu kulakta) → taslak 5'te ikisi düzeltildi (plan sırası alaca→Persian su→tekir mama; soru y 0,74 kap üstünde), patron kare kare doğruladı. 15/15.
+- DERS: Bir cümlede iki nesne sayılıyorsa plan sırası kelime sırasıyla aynı olsun.
