@@ -6,7 +6,7 @@ Format: "Asla/Neden tehlikeli" bilgi Shorts'u (Araştırmacının Günlüğü "T
 |---|---|---|---|
 | 1 | 0. sn'de hayvan + olay (bilgi formatında: yanlış davranış anı) | kedi karda süt içiyor, dili hareket ediyor | ✅ |
 | 2 | 1. sn hareket | yalama + kar | ✅ |
-| 3 | İlk cümle olay ≤12 kelime | "Bu kediye biri süt verdi… ve bu bir hataydı." 8 | ✅ |
+| 3 | İlk cümle olay ≤12 kelime | "Bu kediye biri süt verdi… ve bu bir hataydı." 9 | ✅ |
 | 4 | 3–8 sn merak | "…ve bu bir hataydı" → neden? | ✅ |
 | 5 | "Herkes … sandı. Hayır…" | "Herkes ona iyilik yaptığını sandı. Oysa…" | ✅ |
 | 6 | Bilgi doğrulanmış | bilgi kontrolü RET → düzeltmeler uygulandı (yavru uyarısı, çekinceler) | ✅ |
@@ -19,7 +19,7 @@ Format: "Asla/Neden tehlikeli" bilgi Shorts'u (Araştırmacının Günlüğü "T
 | 13 | YPP güvenli | bilgi, sıkıntı yok | ✅ |
 
 ## Bilgi kontrolü (27.12.2026 23:26): RET → düzeltmeler uygulandı (dogruluk 7, guvenlik 6)
-Yeni metin:
+Yeni metin (ESKİ, taslak 1 öncesi; son metin aşağıda Taslak 4 bölümünde):
 1. Karda üşüyen bu kediye biri bir kap süt koydu… (35461557)
 2. Herkes ona iyilik yaptığını sandı. (35461557)
 3. Oysa yetişkin kedilerin çoğu sütteki şekeri rahat sindiremez. (35461557 yakın)
@@ -39,3 +39,5 @@ Düzeltmeler: yavaşlatma kaldırıldı (kopya kare 0); 6 sn aynı kadraj blok k
 - Kanca doktoru: tur 1 9/10 → tur 2 10/10.
 - Kalite kontrol: tur 1 RET (gorsel 5) → tur 2 RET (gorsel 6; yalnız 2 madde: su/mama sırası ters, kapanış sorusu kulakta) → taslak 5'te ikisi düzeltildi (plan sırası alaca→Persian su→tekir mama; soru y 0,74 kap üstünde), patron kare kare doğruladı. 15/15.
 - DERS: Bir cümlede iki nesne sayılıyorsa plan sırası kelime sırasıyla aynı olsun.
+
+- Sabit yorum birleştirildi ve yukleme.txt'ye eklendi. Not: T11 bilgi formatı; kurtarma hikâyesi maddeleri (çaresiz yavru, kahraman hayvan, önce/sonra) bu formata uygulanmaz.
