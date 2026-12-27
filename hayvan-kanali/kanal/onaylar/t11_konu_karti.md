@@ -17,3 +17,15 @@ Format: "Asla/Neden tehlikeli" bilgi Shorts'u (Araştırmacının Günlüğü "T
 | 11 | Başlık uyarı + soru ≤45 | "Kediye Süt Vermek Neden Tehlikeli? ⚠️🥛" | ✅ |
 | 12 | Sabit yorum anı/isim sorusu | "Mahallendeki sokak kedisinin adı ne? Yaz 👇🐾" | ✅ |
 | 13 | YPP güvenli | bilgi, sıkıntı yok | ✅ |
+
+## Bilgi kontrolü (27.12.2026 23:26): RET → düzeltmeler uygulandı (dogruluk 7, guvenlik 6)
+Yeni metin:
+1. Karda üşüyen bu kediye biri bir kap süt koydu… (35461557)
+2. Herkes ona iyilik yaptığını sandı. (35461557)
+3. Oysa yetişkin kedilerin çoğu sütteki şekeri rahat sindiremez. (35461557 yakın)
+4. Süt, midesini bozup ishale yol açabilir. (35461557)
+5. İshal su kaybettirir, onu halsiz düşürebilir. (35461557 son)
+6. Yavru kedilere de inek sütü vermeyin. (yavru görüntüsü: footage/t9 Furkan Aktaş)
+7. Süt yerine temiz su ve kedi maması koyun. (su: EKSİK; mama: 7691955)
+8. Su donabilir; kabı sık sık kontrol edip tazeleyin. (su: EKSİK)
+Başlık: "Kediye Süt Vermek Neden Yanlış? ⚠️🥛". Açıklama/sabit yorum ek: "Annesiz küçük yavruya yalnız yavru kedi süt tozu verilir; veterinere danışın." Kaynak: RSPCA cats/diet (açıldı); diğerleri doğrulanamadı (site kapalı).
