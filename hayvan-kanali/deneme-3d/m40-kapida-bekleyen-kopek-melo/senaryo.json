@@ -102,6 +102,6 @@
  "muzik_oran": 2,
  "altyazi_y": 0.09,
  "ozgunluk": "Kendi hikâyemiz (T5), görüntüye göre yazıldı: gerçek köpek önce hüzünle bakıyor, sonra gözlerini kapatıyor (final gerçek). Tek YZ anı (okşayan el). Studio m2b önerileri: mutlu sonla bitiş, isim sorusu, ilk saniyelerde somut duygu.",
- "dongu": "İlk ve son kare aynı gerçek klip, aynı köpek ve açı (gözler açık → kapalı); müzik kısılmaz; son cümle tam.",
+ "dongu": "İlk ve son kare aynı gerçek kare (gözler kapalı, 0 px fark); son 0,4 sn ilk kareye yumuşak geçiş; bütün parçalar crop x=760; son cümle tam.",
  "deney_cagri": "27.12 kanal sahibi onayı: Studio m2b önerisi — sesli değil, okşama anında kısa ekran yazısı (A/B denemesi)."
 }
