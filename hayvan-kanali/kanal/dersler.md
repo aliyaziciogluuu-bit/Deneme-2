@@ -1,0 +1,1 @@
+- 27.12.2026 23:43 — HATA: T11 taslak, video dosyası daha yazılırken (efekt adımı) kopyalanıp gönderildi, açılmadı. KURAL: taslak yalnız üretim bittikten sonra ve ffprobe + tam çözme testinden geçince gönderilir.
