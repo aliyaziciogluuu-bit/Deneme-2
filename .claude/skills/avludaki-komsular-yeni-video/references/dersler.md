@@ -745,3 +745,4 @@ Kuğu: izlemeye devam %71, ortalama izleme %86, ama 20 saatte 1,9B; ikinci dalga
 - 27.12.2026 14:05 — Veo→gerçek geçişte ölçek 'gözle' eşlenmez: son Veo karesi ile hedef gerçek kare arasında ölçek+konum araması (ortalama fark en küçük) yapılır. Döngüde son 0,4 sn, videonun İLK karesine geçişle bağlanır; bu geçiş hikâyenin son durumunu bozmamalı (uyudu → gözler açılmasın: video gözler kapalıyken başlasın).
 - 27.12.2026 15:02 — (Sahip, T5) Tek bir yakın plan 25 sn duygu taşımaz: hikâyede anlatılan her yer (barınak, kapı, boş yatak) görüntüde görünmeli; en az 3 farklı mekân/plan. 'Görüntüye göre hikâye' tek klibe sıkıştırılmaz.
 - 27.12.2026 15:04 — Temsilî hikâyede (stok hayvan) gün/yıl gibi uydurma sayı söylenmez (yönetici, büyüme kuralı 17).
+- 27.12.2026 15:29 — Her cümlenin görüntüsünde hayvanın göz durumu (açık/kapalı) ve anılan eylem (el, okşama) kurgudan önce tek tek eşleştirilir; tek yakın plan videonun %40'ını geçmez.
