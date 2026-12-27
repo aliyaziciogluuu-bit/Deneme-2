@@ -65,23 +65,23 @@
     "e": "KEDİYE SÜT VERME ⚠️",
     "xy": [
      0.5,
-     0.6
+     0.4
     ],
     "ofs": 0.0,
     "sure": 2.0,
-    "boy": 110
+    "boy": 88
    },
    {
     "cumle": 7,
     "tur": "yazi",
-    "e": "Sokak kedilerine ne koyuyorsun? 👇",
+    "e": "Sen ne koyuyorsun? 👇",
     "xy": [
      0.5,
-     0.7
+     0.4
     ],
-    "ofs": 1.4,
-    "sure": 2.4,
-    "boy": 72
+    "ofs": 1.2,
+    "sure": 2.5,
+    "boy": 74
    }
   ],
   "cta": [],
