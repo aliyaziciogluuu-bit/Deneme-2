@@ -249,3 +249,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 27.12.2026 21:39 — T8 renk eşleme find_broll 3 kredi (onaylı). T8 toplam 12 kredi, 0 $.
 - 27.12.2026 21:56 — T9 find_broll 4 kredi (onaylı). T9 toplam 4 kredi, 0 $.
 - 27.12.2026 22:45 — T10 set araması: 5 vidIQ kredisi, 0 $.
+- 27.12.2026 22:50 — T10 ana kare A (taşıma): 3 deneme ≈0,16 $ (ultra ×2, Kontext ×1). 1: yavru yok, ağız bozuk; 2–3: yavru güzel ama ağızda değil, çenenin altında havada duruyor. 2 başarısız deneme kuralı → dur, sahibe sor. B–F üretilmedi.
