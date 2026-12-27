@@ -1,0 +1,100 @@
+{
+ "dikey": true,
+ "baslik": "Kediye Süt Vermek Neden Yanlış? ⚠️🥛 #shorts",
+ "aciklama": "Kediye süt vermek iyilik gibi görünür, ama yetişkin kedilerin çoğu sütteki şekeri (laktoz) rahat sindiremez; süt mide bozukluğu ve ishale yol açabilir. Yavru kedilere de inek sütü verilmez; annesiz küçük yavruya yalnız yavru kedi süt tozu verilir, veterinere danışın.\nSokak kedilerine süt yerine temiz su ve kedi maması koyun; kışın su donabilir, kabı sık sık kontrol edip tazeleyin.\n\nKaynak: RSPCA – Cat diet (rspca.org.uk)\nGörüntüler (Pexels): Efnan, Gizem Gökce, Nrlh Semiz, Şahin Doğdu\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #kedi #sokakkedisi #kedibakımı #hayvansevgisi #avludakikomşular",
+ "etiketler": [
+  "kediye süt",
+  "kedi süt içer mi",
+  "sokak kedisi",
+  "kedi bakımı",
+  "yavru kedi",
+  "shorts"
+ ],
+ "beyan": "Görüntüler gerçek stok çekimdir (Pexels); seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "duygu_piyano_keman_magmi",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Mahallendeki sokak kedisinin adı ne? Yaz 👇🐾\n\nNot: Annesiz küçük yavruya yalnız yavru kedi süt tozu verilir; veterinere danışın.",
+ "sahneler": [
+  {
+   "ad": "Kediye süt",
+   "cumleler": [
+    {
+     "yazi": "Bu kediye biri süt verdi… ve bu bir hataydı."
+    },
+    {
+     "yazi": "Herkes ona iyilik yaptığını sandı."
+    },
+    {
+     "yazi": "Oysa yetişkin kedilerin çoğu sütteki şekeri rahat sindiremez."
+    },
+    {
+     "yazi": "Süt, midesini bozup ishale yol açabilir."
+    },
+    {
+     "yazi": "Bu da su kaybettirir, onu halsiz düşürebilir."
+    },
+    {
+     "yazi": "Yavru kedilere de inek sütü vermeyin."
+    },
+    {
+     "yazi": "Süt yerine temiz su ve kedi maması koyun."
+    },
+    {
+     "yazi": "Su donabilir; kabı sık sık kontrol edip tazeleyin."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ikonlar": [
+   {
+    "cumle": 0,
+    "tur": "yazi",
+    "e": "KEDİYE SÜT VERME ⚠️",
+    "xy": [
+     0.46,
+     0.62
+    ],
+    "ofs": 0.0,
+    "sure": 2.0,
+    "boy": 72
+   },
+   {
+    "cumle": 7,
+    "tur": "yazi",
+    "e": "Sen sokak kedilerine ne koyuyorsun? 👇",
+    "xy": [
+     0.46,
+     0.72
+    ],
+    "ofs": 2.2,
+    "sure": 2.6,
+    "boy": 48
+   }
+  ],
+  "cta": [],
+  "son": null
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.0,
+ "bitis_sn": 0.3,
+ "muzik_db": -15,
+ "muzik_oran": 2,
+ "altyazi_y": 0.09,
+ "ozgunluk": "Kendi bilgi Shorts'umuz (T11): 'Asla/neden yanlış' kalıbı, yanlış inancı çürütme, kış bağlamı; gerçek telifsiz görüntü.",
+ "dongu": "Son plan açılış kedisi; son cümleden sonra açılış cümlesi ('Bu kediye biri süt verdi') doğal devam eder.",
+ "deney_cagri": "Kapanış sorusu yalnız ekranda.",
+ "altyazi_ilk_gizle": 2.0
+}
