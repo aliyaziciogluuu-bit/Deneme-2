@@ -8,8 +8,8 @@
   "Süt, midesini bozup ishale yol açabilir.",
   "Bu da su kaybettirir, onu halsiz düşürebilir.",
   "Yavru kedilere de inek sütü vermeyin.",
-  "Süt yerine temiz su ve kedi maması koyun.",
-  "Su donabilir; kabı sık sık kontrol edip tazeleyin."
+  "Süt yerine su ve mama koyun; kışın suyu sık tazeleyin.",
+  "Yoksa ne olacağını artık biliyorsun."
  ],
  "senaryo": {
   "baslik": "Kediye Süt Vermek Neden Yanlış? ⚠️🥛 #shorts",
@@ -29,7 +29,7 @@
   "muzik_oran": 2,
   "altyazi_y": 0.09,
   "ozgunluk": "Kendi bilgi Shorts'umuz (T11): 'Asla/neden yanlış' kalıbı, yanlış inancı çürütme, kış bağlamı; gerçek telifsiz görüntü.",
-  "dongu": "Son plan açılış kedisi; son cümleden sonra açılış cümlesi ('Bu kediye biri süt verdi') doğal devam eder.",
+  "dongu": "Son cümle 'Yoksa ne olur, biliyorsun…' doğrudan ilk cümleye ('Bu kediye biri süt verdi… ve bu bir hataydı.') bağlanır; son plan açılış karesi.",
   "deney_cagri": "Kapanış sorusu yalnız ekranda.",
   "altyazi_ilk_gizle": 2.0
  },
@@ -49,24 +49,48 @@
     "tur": "yazi",
     "e": "KEDİYE SÜT VERME ⚠️",
     "xy": [
-     0.46,
-     0.62
+     0.5,
+     0.4
     ],
     "ofs": 0.0,
     "sure": 2.0,
-    "boy": 72
+    "boy": 88
+   },
+   {
+    "cumle": 3,
+    "tur": "yazi",
+    "e": "🥛 ❌",
+    "xy": [
+     0.5,
+     0.38
+    ],
+    "ofs": 0.2,
+    "sure": 2.2,
+    "boy": 130
+   },
+   {
+    "cumle": 6,
+    "tur": "yazi",
+    "e": "💧 ✅   🍲 ✅",
+    "xy": [
+     0.5,
+     0.38
+    ],
+    "ofs": 0.2,
+    "sure": 2.4,
+    "boy": 110
    },
    {
     "cumle": 7,
     "tur": "yazi",
-    "e": "Sen sokak kedilerine ne koyuyorsun? 👇",
+    "e": "Sen ne koyuyorsun? 👇",
     "xy": [
-     0.46,
-     0.72
+     0.5,
+     0.4
     ],
-    "ofs": 2.2,
-    "sure": 2.6,
-    "boy": 48
+    "ofs": 0.0,
+    "sure": 2.0,
+    "boy": 74
    }
   ],
   "cta": [],
@@ -137,7 +161,7 @@
    [
     "/home/user/Deneme-2/hayvan-kanali/footage/t11/hazir/g5.mp4",
     0.0,
-    2.99,
+    3.06,
     {
      "kx": 0.5,
      "kz": 1.0,
@@ -167,7 +191,7 @@
    [
     "/home/user/Deneme-2/hayvan-kanali/footage/t11/hazir/g7.mp4",
     0.0,
-    2.96,
+    3.92,
     {
      "kx": 0.5,
      "kz": 1.0,
@@ -182,7 +206,7 @@
    [
     "/home/user/Deneme-2/hayvan-kanali/footage/t11/hazir/g8.mp4",
     0.0,
-    3.72,
+    2.19,
     {
      "kx": 0.5,
      "kz": 1.0,
