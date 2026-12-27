@@ -200,6 +200,18 @@ def yukleniyor_ciz(kare, cx, cy, boy, t):
     kare.paste(kat, (int(cx - boy / 2), int(cy - boy / 2)), kat)
 
 
+def yazi_katmani(metin: str, boy: int) -> Image.Image:
+    """27.12 (Studio m2b önerisi, kanal sahibi onayı): en duygusal anda kısa, sade ekran yazısı (koyu hap üstünde beyaz)."""
+    yol = pathlib.Path(__file__).resolve().parent / "fonts" / "Baloo2-ExtraBold.ttf"
+    f = ImageFont.truetype(str(yol), boy)
+    gen, yuk = int(f.getlength(metin)) + boy, int(boy * 1.55)
+    kat = Image.new("RGBA", (gen, yuk), (0, 0, 0, 0))
+    d = ImageDraw.Draw(kat)
+    d.rounded_rectangle((0, 0, gen - 1, yuk - 1), radius=yuk // 2, fill=(0, 0, 0, 150))
+    d.text((boy // 2, int(boy * 0.12)), metin, font=f, fill=(255, 255, 255, 255))
+    return kat
+
+
 def zzz_ciz(kare, cx, cy, boy, t):
     """18 Ara (Melo 2.0): uyuyan/donup kalan hayvanın üstünde sırayla yükselen beyaz 'Z' harfleri."""
     yol = pathlib.Path(__file__).resolve().parent / "fonts" / "Baloo2-ExtraBold.ttf"
@@ -288,6 +300,10 @@ class Ikonlar:
                     yukleniyor_ciz(kare, x * self.G, y * self.Y, max(int(boy * o), 4), s)
                 elif tur == "zzz":
                     zzz_ciz(kare, x * self.G, y * self.Y, max(int(boy * o), 8), s)
+                elif tur == "yazi":  # 27.12: e alanı metindir
+                    if (e, boy, "y") not in self.emojiler:
+                        self.emojiler[(e, boy, "y")] = yazi_katmani(e, boy)
+                    _yapistir(kare, self.emojiler[(e, boy, "y")], x * self.G, y * self.Y, o)
                 elif tur == "daire":
                     if o > 0.05:
                         daire_ciz(kare, x * self.G, y * self.Y, boy, s)

@@ -191,6 +191,13 @@ def melo_shorts(klasor, sen):
         m = CAGRI.search(sen.get(yer) or "")
         if m and yer == "baslik":
             ekle("HATA", "başlık", f"başlıkta çağrı (\"{m.group(0)}\")")
+    for o in melo.get("ikonlar", []):  # 27.12: ekran yazısı da çağrı taşıyabilir
+        if o.get("tur") == "yazi":
+            m = CAGRI.search(o.get("e", "")) or re.search(r"(beğen|❤️ bırak|kalp bırak|abone)", o.get("e", ""), re.I)
+            if m and not sen.get("deney_cagri"):
+                ekle("HATA", "melo ekran yazısı", f"ekranda çağrı yazısı (\"{o.get('e')}\"); yalnız kanal sahibinin onayladığı A/B denemesinde ('deney_cagri') olur")
+            elif m:
+                ekle("UYARI", "melo ekran yazısı", f"onaylı çağrı denemesi: \"{o.get('e')}\" ({sen.get('deney_cagri')})")
     if melo.get("cta"):
         ekle("HATA", "melo.cta", "ekranda çağrı efekti (cta) var; boş liste olmalı")
     son = melo.get("son")
