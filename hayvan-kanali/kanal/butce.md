@@ -245,3 +245,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 27.12.2026 20:59 — T7b ana kareler ≈0,4 $ (Flux ultra 2 + Kontext 6). T7 toplam ≈1,7 $ + 5 kredi.
 - 27.12.2026 21:09 — T7b Veo 3.1 5 × 4 sn (onaylı ≈8 $). T7 toplam ≈9,7 $ + 5 kredi.
 - 27.12.2026 21:21 — T8 stok arama find_broll 5 kredi (onaylı).
+- 27.12.2026 21:32 — T8 ek find_broll 4 kredi (onaylı). T8 toplam 9 kredi, 0 $.
