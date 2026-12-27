@@ -17,3 +17,7 @@ KURGU
 10. Plan ≤3 sn, tek yakın plan ≤%40, ≤30 sn.
 11. Döngü: son kare = ilk kare, son cümle ilk cümleye bağlanır.
 12. Sabit yorumda isim sorusu; KK + kanca doktoru SON hâli görür (10/10).
+
+## Yapay zekâ videosunda güçlü/zayıf yanlar (27.12.2026 22:53, T7 ve T10 denemelerinden + kuğu başarısından)
+GÜÇLÜ (hikâye bunlarla kurulur): önden yüz yakın planı ve göz ifadesi; tek hayvanın tek basit eylemi (oturma, bakma, yürüme, yalama, kıvrılıp uyuma); kar, ışık, sıcak-soğuk zıtlığı; yavaş kamera yaklaşması; aynı referans kareden türetilen tutarlı hayvan.
+ZAYIF (hikâyede olmaz): ağızda taşıma, kapı/nesne açma, el-hayvan teması, birden çok hayvanı sayma, hızlı hareket, çarpma/temas anı.
