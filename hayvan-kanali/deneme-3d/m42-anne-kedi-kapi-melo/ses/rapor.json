@@ -1,0 +1,58 @@
+{
+ "000": {
+  "yazi": "Bu anne kedi, yavrusunu ağzına alıp kapı kapı dolaştı…",
+  "duyulan": "Bu anne kedi yavrusunu ağzına alıp kapı kapı dolaştı.",
+  "hata": 0,
+  "sure": 3.88,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Herkes onu kovdu; yemek için geldiğini sandılar.",
+  "duyulan": "Herkes onu kovdu, yemek için geldiğini sandılar.",
+  "hata": 0,
+  "sure": 3.24,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Hayır… Yavrusu karda donmak üzereydi, yardım istiyordu.",
+  "duyulan": "Hayır, yavrusu karda donmak üzereydi. Yardım istiyordu.",
+  "hata": 0,
+  "sure": 4.24,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Ta ki bir kapı açılana kadar.",
+  "duyulan": "Ta ki bir kapı açılana kadar.",
+  "hata": 0,
+  "sure": 1.76,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Sıcak bir el, minik yavruyu yavaşça battaniyeye sardı.",
+  "duyulan": "Sıcak bir el minik yavruyu yavaşça battaniyeye sardı.",
+  "hata": 0,
+  "sure": 3.74,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Anne kediler, yavruları tehlikedeyken insandan yardım isteyebilir.",
+  "duyulan": "Anne kediler yavruları tehlikedeyken insandan yardım isteyebilir.",
+  "hata": 0,
+  "sure": 4.06,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Üç hafta sonra… minik yavru artık tombul ve mutluydu.",
+  "duyulan": "Üç hafta sonra minik yavru artık tombul ve mutluydu.",
+  "hata": 0,
+  "sure": 4.12,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Ve annesi, onu bir daha hiç bırakmadı.",
+  "duyulan": "Ve annesi onu bir daha hiç bırakmadı.",
+  "hata": 0,
+  "sure": 2.6,
+  "uygun": true
+ }
+}
