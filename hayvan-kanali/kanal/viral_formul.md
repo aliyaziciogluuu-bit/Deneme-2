@@ -1,0 +1,19 @@
+# Avlu Shorts viral formülü — TEK SAYFA (27.12.2026 22:43, kanal sahibi: "konu virallik olacak, çok güçlü olacak, başarılı kanalların ortak teknikleri kullanılacak")
+Her Shorts bu 12 maddeden geçmeden kurguya BAŞLANMAZ; biri ❌ ise konu/set değişir. Kanal sahibine ilk satırda "GÜÇLÜ (12/12)" yazılır.
+
+KONU (başarılı kanalların ortak teknikleri)
+1. Çaresizlik: hayvan tehlikede/soğukta/terk edilmiş (ilk 3 sn'de görünür).
+2. Kahraman HAYVAN: anne yavrusunu taşır / yardım ister; insan yalnız el.
+3. Soğuk ya da yağmur görüntüde var.
+4. Önce/sonra: aynı hayvan, kötü hâl → güvende hâl (aynı set).
+5. Dört duygu anı: bağ, fedakârlık, kendiliğinden güven, sonda karşılık.
+GÖRÜNTÜ
+6. Aynı hayvanın 4–6 klibi (aynı fotoğrafçı/gün), toplam ≥20 sn farklı plan; yara/kan/yüz yok.
+7. Her cümlenin fiili ekranda; cümle–kare panosu seslendirmeden önce.
+AÇILIŞ
+8. İlk kare: hayvan büyük, net, 1. sn'de hareket; ilk cümle olay, ≤12 kelime; ekranda tek yazı.
+9. Başlık: çaresizlik + dönüş, sonucu saklar, ≤45 karakter.
+KURGU
+10. Plan ≤3 sn, tek yakın plan ≤%40, ≤30 sn.
+11. Döngü: son kare = ilk kare, son cümle ilk cümleye bağlanır.
+12. Sabit yorumda isim sorusu; KK + kanca doktoru SON hâli görür (10/10).
