@@ -9,9 +9,9 @@ Format: "Asla/Neden tehlikeli" bilgi Shorts'u (Araştırmacının Günlüğü "T
 | 3 | İlk cümle olay ≤12 kelime | "Karda üşüyen bu kediye biri bir kap süt koydu…" 9 | ✅ |
 | 4 | 3–8 sn soru | "iyilik değil mi?" | ✅ |
 | 5 | "Herkes … sandı. Hayır…" | "Herkes iyilik yaptığını sandı. Hayır…" | ✅ |
-| 6 | Bilgi doğrulanmış | bilgi kontrolcüsü çalışıyor | ⏳ |
+| 6 | Bilgi doğrulanmış | bilgi kontrolü RET → düzeltmeler uygulandı (yavru uyarısı, çekinceler) | ✅ |
 | 7 | Soğuk/kış | karda | ✅ |
-| 8 | Görüntü = cümle | süt, yalama, karda kedi ✅; "temiz su" görüntüsü EKSİK | ❌ |
+| 8 | Görüntü = cümle | süt/yalama/kar ✅, genel cümle (yetişkin kediler) başka karlı kediler ✅, yavru ✅, su+mama+su kabı ✅ | ✅ |
 | 9 | Aynı hayvan | süt kısmı tek klip; su/mama kısmı genel ("onlara") | ⚠️ |
 | 10 | Döngü | son plan açılış kedisi | ✅ |
 | 11 | Başlık uyarı + soru ≤45 | "Kediye Süt Vermek Neden Tehlikeli? ⚠️🥛" | ✅ |
@@ -29,3 +29,7 @@ Yeni metin:
 7. Süt yerine temiz su ve kedi maması koyun. (su: EKSİK; mama: 7691955)
 8. Su donabilir; kabı sık sık kontrol edip tazeleyin. (su: EKSİK)
 Başlık: "Kediye Süt Vermek Neden Yanlış? ⚠️🥛". Açıklama/sabit yorum ek: "Annesiz küçük yavruya yalnız yavru kedi süt tozu verilir; veterinere danışın." Kaynak: RSPCA cats/diet (açıldı); diğerleri doğrulanamadı (site kapalı).
+
+## Taslak 4 (28.12.2026 00:17) — kanca doktoru 9/10 + KK RET düzeltmeleri
+Son metin: 1 Bu kediye biri süt verdi… ve bu bir hataydı. · 2 Herkes ona iyilik yaptığını sandı. · 3 Oysa yetişkin kedilerin çoğu sütteki şekeri rahat sindiremez. · 4 Süt, midesini bozup ishale yol açabilir. · 5 Bu da su kaybettirir, onu halsiz düşürebilir. · 6 Yavru kedilere de inek sütü vermeyin. · 7 Süt yerine temiz su ve kedi maması koyun. · 8 Bir dahaki sefere süt koymadan önce bunu hatırla.
+Düzeltmeler: yavaşlatma kaldırıldı (kopya kare 0); 6 sn aynı kadraj blok kırıldı; 3. cümle genel → başka karlı kediler (Emre Ayata, celal keser); ikonlar yüzden uzak (y 0,74); Persian klibinde İngilizce paket kırpıldı; ilk kare yakınlaştı, yazı başın üstünde; son plan açılış klibinin ters oynatımı, ilk kareye döner; son cümle 'süt' kelimesini tekrarlar; altyazı y 0,16; kış uyarısı sabit yoruma taşındı. 15/15 GEÇTİ.

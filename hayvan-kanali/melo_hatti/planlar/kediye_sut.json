@@ -8,13 +8,13 @@
   "Süt, midesini bozup ishale yol açabilir.",
   "Bu da su kaybettirir, onu halsiz düşürebilir.",
   "Yavru kedilere de inek sütü vermeyin.",
-  "Süt yerine su ve mama koyun; kışın suyu sık tazeleyin.",
-  "Yoksa ne olacağını artık biliyorsun."
+  "Süt yerine temiz su ve kedi maması koyun.",
+  "Bir dahaki sefere süt koymadan önce bunu hatırla."
  ],
  "senaryo": {
   "baslik": "Kediye Süt Vermek Neden Yanlış? ⚠️🥛 #shorts",
-  "sabit_yorum": "Mahallendeki sokak kedisinin adı ne? Yaz 👇🐾\n\nNot: Annesiz küçük yavruya yalnız yavru kedi süt tozu verilir; veterinere danışın.",
-  "aciklama": "Kediye süt vermek iyilik gibi görünür, ama yetişkin kedilerin çoğu sütteki şekeri (laktoz) rahat sindiremez; süt mide bozukluğu ve ishale yol açabilir. Yavru kedilere de inek sütü verilmez; annesiz küçük yavruya yalnız yavru kedi süt tozu verilir, veterinere danışın.\nSokak kedilerine süt yerine temiz su ve kedi maması koyun; kışın su donabilir, kabı sık sık kontrol edip tazeleyin.\n\nKaynak: RSPCA – Cat diet (rspca.org.uk)\nGörüntüler (Pexels): Efnan, Gizem Gökce, Nrlh Semiz, Perry Goldman, Şahin Doğdu\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #kedi #sokakkedisi #kedibakımı #hayvansevgisi #avludakikomşular",
+  "sabit_yorum": "Mahallendeki sokak kedisinin adı ne? Yaz 👇🐾\n\nNot: Kışın su donabilir; kabı sık sık kontrol edip tazeleyin. Annesiz küçük yavruya yalnız yavru kedi süt tozu verilir; veterinere danışın.",
+  "aciklama": "Kediye süt vermek iyilik gibi görünür, ama yetişkin kedilerin çoğu sütteki şekeri (laktoz) rahat sindiremez; süt mide bozukluğu ve ishale yol açabilir. Yavru kedilere de inek sütü verilmez; annesiz küçük yavruya yalnız yavru kedi süt tozu verilir, veterinere danışın.\nSokak kedilerine süt yerine temiz su ve kedi maması koyun; kışın su donabilir, kabı sık sık kontrol edip tazeleyin.\n\nKaynak: RSPCA – Cat diet (rspca.org.uk)\nGörüntüler (Pexels): Efnan, Gizem Gökce, Nrlh Semiz, Perry Goldman, Şahin Doğdu, Emre Ayata, celal keser\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #kedi #sokakkedisi #kedibakımı #hayvansevgisi #avludakikomşular",
   "etiketler": [
    "kediye süt",
    "kedi süt içer mi",
@@ -27,9 +27,9 @@
   "muzik": "duygu_piyano_keman_magmi",
   "muzik_db": -15,
   "muzik_oran": 2,
-  "altyazi_y": 0.09,
+  "altyazi_y": 0.16,
   "ozgunluk": "Kendi bilgi Shorts'umuz (T11): 'Asla/neden yanlış' kalıbı, yanlış inancı çürütme, kış bağlamı; gerçek telifsiz görüntü.",
-  "dongu": "Son cümle 'Yoksa ne olur, biliyorsun…' doğrudan ilk cümleye ('Bu kediye biri süt verdi… ve bu bir hataydı.') bağlanır; son plan açılış karesi.",
+  "dongu": "Son cümle 'Bir dahaki sefere süt koymadan önce bunu hatırla.' → ilk cümle 'Bu kediye biri süt verdi…'; son plan açılış klibinin ters oynatımı, tam ilk karede biter.",
   "deney_cagri": "Kapanış sorusu yalnız ekranda.",
   "altyazi_ilk_gizle": 2.0
  },
@@ -50,7 +50,7 @@
     "e": "KEDİYE SÜT VERME ⚠️",
     "xy": [
      0.5,
-     0.4
+     0.3
     ],
     "ofs": 0.0,
     "sure": 2.0,
@@ -62,7 +62,7 @@
     "e": "🥛 ❌",
     "xy": [
      0.5,
-     0.38
+     0.74
     ],
     "ofs": 0.2,
     "sure": 2.2,
@@ -74,10 +74,10 @@
     "e": "💧 ✅   🍲 ✅",
     "xy": [
      0.5,
-     0.38
+     0.74
     ],
     "ofs": 0.2,
-    "sure": 2.4,
+    "sure": 2.2,
     "boy": 110
    },
    {
@@ -86,10 +86,10 @@
     "e": "Sen ne koyuyorsun? 👇",
     "xy": [
      0.5,
-     0.4
+     0.3
     ],
-    "ofs": 0.0,
-    "sure": 2.0,
+    "ofs": 0.3,
+    "sure": 2.6,
     "boy": 74
    }
   ],
@@ -101,13 +101,13 @@
    [
     "/home/user/Deneme-2/hayvan-kanali/footage/t11/hazir/g1.mp4",
     0.0,
-    3.29,
+    3.32,
     {
      "kx": 0.5,
      "kz": 1.0,
      "zoom": [
       1.0,
-      1.08
+      1.06
      ]
     }
    ]
@@ -137,7 +137,7 @@
      "kz": 1.0,
      "zoom": [
       1.0,
-      1.08
+      1.05
      ]
     }
    ]
@@ -146,7 +146,7 @@
    [
     "/home/user/Deneme-2/hayvan-kanali/footage/t11/hazir/g4.mp4",
     0.0,
-    2.99,
+    3.02,
     {
      "kx": 0.5,
      "kz": 1.0,
@@ -161,7 +161,7 @@
    [
     "/home/user/Deneme-2/hayvan-kanali/footage/t11/hazir/g5.mp4",
     0.0,
-    3.06,
+    3.09,
     {
      "kx": 0.5,
      "kz": 1.0,
@@ -176,7 +176,7 @@
    [
     "/home/user/Deneme-2/hayvan-kanali/footage/t11/hazir/g6.mp4",
     0.0,
-    2.26,
+    2.29,
     {
      "kx": 0.5,
      "kz": 1.0,
@@ -191,7 +191,7 @@
    [
     "/home/user/Deneme-2/hayvan-kanali/footage/t11/hazir/g7.mp4",
     0.0,
-    3.92,
+    2.79,
     {
      "kx": 0.5,
      "kz": 1.0,
@@ -206,13 +206,13 @@
    [
     "/home/user/Deneme-2/hayvan-kanali/footage/t11/hazir/g8.mp4",
     0.0,
-    2.19,
+    2.99,
     {
      "kx": 0.5,
      "kz": 1.0,
      "zoom": [
-      1.0,
-      1.08
+      1.06,
+      1.0
      ]
     }
    ]

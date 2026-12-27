@@ -44,18 +44,18 @@
   "uygun": true
  },
  "006": {
-  "yazi": "Süt yerine su ve mama koyun; kışın suyu sık tazeleyin.",
-  "duyulan": "Süt yerine su ve mama koyun. Kışın suyu sık tazeleyin.",
+  "yazi": "Süt yerine temiz su ve kedi maması koyun.",
+  "duyulan": "Süt yerine temiz su ve kedi maması koyun.",
   "hata": 0,
-  "sure": 3.77,
+  "sure": 2.63,
   "uygun": true,
   "tek_basina": true
  },
  "007": {
-  "yazi": "Yoksa ne olacağını artık biliyorsun.",
-  "duyulan": "Yoksa ne olacağını artık biliyorsun.",
+  "yazi": "Bir dahaki sefere süt koymadan önce bunu hatırla.",
+  "duyulan": "Bir dahaki sefere süt koymadan önce bunu hatırla.",
   "hata": 0,
-  "sure": 1.9,
+  "sure": 2.66,
   "uygun": true,
   "tek_basina": true
  }
