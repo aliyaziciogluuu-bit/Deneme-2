@@ -1,17 +1,16 @@
 {
  "dikey": true,
- "baslik": "Bu Köpek Yeni Evindeki İlk Gece Yatağına Gitmedi 🥺🐶 #shorts",
- "aciklama": "Dokuz yıl barınakta bekledi… Yeni evindeki ilk gece yatağına değil, kapının önüne uzandı.\nBarınaktan sahiplenilen yaşlı köpekler yeni evlerine alışırken ilk günlerde tedirgin olabilir; sabır ve sevgi onlara güvende olduklarını hissettirir.\nBu video temsilî bir hikâyedir; görüntülerin çoğu gerçek bir köpeğe aittir, başının okşandığı sahne yapay zekâ ile canlandırılmıştır.\n\nGörüntüler (Pexels): Kelly\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #köpek #sahiplen #barınak #yaşlıköpek #hayvansevgisi #avludakikomşular",
+ "baslik": "Yeni Evindeki İlk Gece Yatağına Hiç Dokunmadı 🥺🐶 #shorts",
+ "aciklama": "Barınakta kimse onu seçmedi… Yeni evindeki ilk gece yatağına değil, kapının önüne uzandı.\nBarınaktan sahiplenilen köpekler yeni evlerine alışırken ilk günlerde tedirgin olabilir; sabır ve sevgi onlara güvende olduklarını hissettirir.\nBu video temsilî bir hikâyedir; yakın plan görüntüler gerçek bir köpeğe aittir; barınak, kapı önü ve başının okşandığı sahneler yapay zekâ ile canlandırılmıştır.\n\nGörüntüler (Pexels): Kelly\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #köpek #sahiplen #barınak #hayvansevgisi #avludakikomşular",
  "etiketler": [
   "köpek",
-  "yaşlı köpek",
   "barınak",
   "sahiplenme",
   "köpek sahiplen",
   "hayvan sevgisi",
   "shorts"
  ],
- "beyan": "Başın okşandığı sahne yapay zekâ ile (Google Veo 3.1) üretilmiştir; diğer görüntüler gerçek stok çekimdir (Pexels, Kelly); hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "beyan": "Barınak, kapı önü (Flux Kontext + Google Veo 3.1) ve baş okşama (Google Veo 3.1) sahneleri yapay zekâ ile üretilmiştir; yakın planlar gerçek stok çekimdir (Pexels, Kelly); hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
  "altyazi_stili": "kelime",
  "muzik": "duygu_piyano_keman_magmi",
  "tur": "hikaye",
@@ -23,23 +22,23 @@
    "ad": "Kapıda bekleyen köpek",
    "cumleler": [
     {
-     "yazi": "Bu köpek dokuz yıl bir barınakta, hep başkalarının seçilişini izledi."
+     "yazi": "Barınakta herkes önünden geçip gitti; onu hiç kimse seçmedi."
     },
     {
-     "yazi": "Yeni evine geldiği ilk gece yatağına gitmedi, kapının önüne uzandı."
+     "yazi": "Yeni evindeki ilk gece yatağına hiç dokunmadı, kapının önüne uzandı."
     },
     {
-     "yazi": "Gözünü kapıdan hiç ayırmadı; uyumaya bile korkuyordu."
+     "yazi": "Gözünü kapıdan ayırmadı; uyumaya bile korkuyordu."
     },
     {
      "yazi": "Çünkü bir gün yine geri götürüleceğini sanıyordu."
     },
     {
-     "yazi": "Sonra bir el, yavaşça başını okşadı.",
+     "yazi": "Ta ki sıcak bir el, yavaşça başını okşayana kadar.",
      "sonra_bekle": 1.0
     },
     {
-     "yazi": "Ve dokuz yıl sonra ilk kez, gözlerini kapatıp huzurla uyudu."
+     "yazi": "Ve o gece ilk kez, gözlerini kapatıp huzurla uyudu."
     }
    ]
   }
@@ -85,7 +84,7 @@
     "e": "Sence adı ne olmalı? 👇",
     "xy": [
      0.5,
-     0.7
+     0.42
     ],
     "ofs": 2.0,
     "sure": 3.0,
@@ -101,7 +100,7 @@
  "muzik_db": -15,
  "muzik_oran": 2,
  "altyazi_y": 0.09,
- "ozgunluk": "Kendi hikâyemiz (T5), görüntüye göre yazıldı: gerçek köpek önce hüzünle bakıyor, sonra gözlerini kapatıyor (final gerçek). Tek YZ anı (okşayan el). Studio m2b önerileri: mutlu sonla bitiş, isim sorusu, ilk saniyelerde somut duygu.",
- "dongu": "İlk ve son kare aynı gerçek kare (gözler kapalı, 0 px fark); son 0,4 sn ilk kareye yumuşak geçiş; bütün parçalar crop x=760; son cümle tam.",
+ "ozgunluk": "Kendi hikâyemiz (T5). Kalıp T4'ten farklı: barınakla açılış (seçilmeme), mekân değişimi (barınak → kapı önü → yakın plan), 'ta ki…' dönüşü; sayı yok (yönetici 27.12).",
+ "dongu": "Döngü yok: barınakla açılıp huzurlu uykuyla biter; son cümle tam (kural: döngü tutmuyorsa hikâye tamamlanır).",
  "deney_cagri": "27.12 kanal sahibi onayı: Studio m2b önerisi — sesli değil, okşama anında kısa ekran yazısı (A/B denemesi)."
 }

@@ -2,36 +2,35 @@
  "eski": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m39-saklayan-anne-melo",
  "yeni": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m40-kapida-bekleyen-kopek-melo",
  "cumleler": [
-  "Bu köpek dokuz yıl bir barınakta, hep başkalarının seçilişini izledi.",
-  "Yeni evine geldiği ilk gece yatağına gitmedi, kapının önüne uzandı.",
-  "Gözünü kapıdan hiç ayırmadı; uyumaya bile korkuyordu.",
+  "Barınakta herkes önünden geçip gitti; onu hiç kimse seçmedi.",
+  "Yeni evindeki ilk gece yatağına hiç dokunmadı, kapının önüne uzandı.",
+  "Gözünü kapıdan ayırmadı; uyumaya bile korkuyordu.",
   "Çünkü bir gün yine geri götürüleceğini sanıyordu.",
   {
-   "yazi": "Sonra bir el, yavaşça başını okşadı.",
+   "yazi": "Ta ki sıcak bir el, yavaşça başını okşayana kadar.",
    "sonra_bekle": 1.0
   },
-  "Ve dokuz yıl sonra ilk kez, gözlerini kapatıp huzurla uyudu."
+  "Ve o gece ilk kez, gözlerini kapatıp huzurla uyudu."
  ],
  "senaryo": {
-  "baslik": "Bu Köpek Yeni Evindeki İlk Gece Yatağına Gitmedi 🥺🐶 #shorts",
+  "baslik": "Yeni Evindeki İlk Gece Yatağına Hiç Dokunmadı 🥺🐶 #shorts",
   "sabit_yorum": "Sence bu köpeğe hangi isim yakışır? Yaz 👇🐾",
-  "aciklama": "Dokuz yıl barınakta bekledi… Yeni evindeki ilk gece yatağına değil, kapının önüne uzandı.\nBarınaktan sahiplenilen yaşlı köpekler yeni evlerine alışırken ilk günlerde tedirgin olabilir; sabır ve sevgi onlara güvende olduklarını hissettirir.\nBu video temsilî bir hikâyedir; görüntülerin çoğu gerçek bir köpeğe aittir, başının okşandığı sahne yapay zekâ ile canlandırılmıştır.\n\nGörüntüler (Pexels): Kelly\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #köpek #sahiplen #barınak #yaşlıköpek #hayvansevgisi #avludakikomşular",
+  "aciklama": "Barınakta kimse onu seçmedi… Yeni evindeki ilk gece yatağına değil, kapının önüne uzandı.\nBarınaktan sahiplenilen köpekler yeni evlerine alışırken ilk günlerde tedirgin olabilir; sabır ve sevgi onlara güvende olduklarını hissettirir.\nBu video temsilî bir hikâyedir; yakın plan görüntüler gerçek bir köpeğe aittir; barınak, kapı önü ve başının okşandığı sahneler yapay zekâ ile canlandırılmıştır.\n\nGörüntüler (Pexels): Kelly\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #köpek #sahiplen #barınak #hayvansevgisi #avludakikomşular",
   "etiketler": [
    "köpek",
-   "yaşlı köpek",
    "barınak",
    "sahiplenme",
    "köpek sahiplen",
    "hayvan sevgisi",
    "shorts"
   ],
-  "beyan": "Başın okşandığı sahne yapay zekâ ile (Google Veo 3.1) üretilmiştir; diğer görüntüler gerçek stok çekimdir (Pexels, Kelly); hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "beyan": "Barınak, kapı önü (Flux Kontext + Google Veo 3.1) ve baş okşama (Google Veo 3.1) sahneleri yapay zekâ ile üretilmiştir; yakın planlar gerçek stok çekimdir (Pexels, Kelly); hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
   "muzik": "duygu_piyano_keman_magmi",
   "muzik_db": -15,
   "muzik_oran": 2,
   "altyazi_y": 0.09,
-  "ozgunluk": "Kendi hikâyemiz (T5), görüntüye göre yazıldı: gerçek köpek önce hüzünle bakıyor, sonra gözlerini kapatıyor (final gerçek). Tek YZ anı (okşayan el). Studio m2b önerileri: mutlu sonla bitiş, isim sorusu, ilk saniyelerde somut duygu.",
-  "dongu": "İlk ve son kare aynı gerçek kare (gözler kapalı, 0 px fark); son 0,4 sn ilk kareye yumuşak geçiş; bütün parçalar crop x=760; son cümle tam.",
+  "ozgunluk": "Kendi hikâyemiz (T5). Kalıp T4'ten farklı: barınakla açılış (seçilmeme), mekân değişimi (barınak → kapı önü → yakın plan), 'ta ki…' dönüşü; sayı yok (yönetici 27.12).",
+  "dongu": "Döngü yok: barınakla açılıp huzurlu uykuyla biter; son cümle tam (kural: döngü tutmuyorsa hikâye tamamlanır).",
   "deney_cagri": "27.12 kanal sahibi onayı: Studio m2b önerisi — sesli değil, okşama anında kısa ekran yazısı (A/B denemesi)."
  },
  "melo": {
@@ -75,7 +74,7 @@
     "e": "Sence adı ne olmalı? 👇",
     "xy": [
      0.5,
-     0.7
+     0.42
     ],
     "ofs": 2.0,
     "sure": 3.0,
@@ -88,44 +87,59 @@
  "cekimler": [
   [
    [
-    "/home/user/Deneme-2/hayvan-kanali/footage/t5/hazir/c1.mp4",
+    "/home/user/Deneme-2/hayvan-kanali/footage/t5/hazir/d1.mp4",
     0.0,
-    5.3,
+    4.3,
     {
      "kx": 0.5,
      "kz": 1.0,
      "zoom": [
       1.0,
-      1.05
+      1.06
      ]
     }
    ]
   ],
   [
    [
-    "/home/user/Deneme-2/hayvan-kanali/footage/t5/hazir/c2.mp4",
+    "/home/user/Deneme-2/hayvan-kanali/footage/t5/hazir/d2.mp4",
     0.0,
-    5.3,
+    5.66,
     {
      "kx": 0.5,
      "kz": 1.0,
      "zoom": [
-      1.06,
-      1.0
+      1.0,
+      1.04
      ]
     }
    ]
   ],
   [
    [
-    "/home/user/Deneme-2/hayvan-kanali/footage/t5/hazir/c3.mp4",
+    "/home/user/Deneme-2/hayvan-kanali/footage/t5/hazir/d3.mp4",
     0.0,
-    3.9,
+    3.43,
     {
      "kx": 0.5,
      "kz": 1.0,
      "zoom": [
       1.0,
+      1.22
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t5/hazir/d4.mp4",
+    0.0,
+    2.7,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.22,
       1.08
      ]
     }
@@ -133,24 +147,9 @@
   ],
   [
    [
-    "/home/user/Deneme-2/hayvan-kanali/footage/t5/hazir/c4.mp4",
+    "/home/user/Deneme-2/hayvan-kanali/footage/t5/hazir/d5.mp4",
     0.0,
-    2.7,
-    {
-     "kx": 0.5,
-     "kz": 1.0,
-     "zoom": [
-      1.04,
-      1.0
-     ]
-    }
-   ]
-  ],
-  [
-   [
-    "/home/user/Deneme-2/hayvan-kanali/footage/t5/hazir/c5.mp4",
-    0.0,
-    3.9,
+    5.3,
     {
      "kx": 0.5,
      "kz": 1.0,
@@ -163,14 +162,14 @@
   ],
   [
    [
-    "/home/user/Deneme-2/hayvan-kanali/footage/t5/hazir/c6.mp4",
+    "/home/user/Deneme-2/hayvan-kanali/footage/t5/hazir/d6.mp4",
     0.0,
-    5.1,
+    4.1,
     {
      "kx": 0.5,
      "kz": 1.0,
      "zoom": [
-      1.05,
+      1.0,
       1.0
      ]
     }

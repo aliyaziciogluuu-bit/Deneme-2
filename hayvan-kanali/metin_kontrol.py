@@ -191,6 +191,12 @@ def melo_shorts(klasor, sen):
         m = CAGRI.search(sen.get(yer) or "")
         if m and yer == "baslik":
             ekle("HATA", "başlık", f"başlıkta çağrı (\"{m.group(0)}\")")
+    # 27.12 (kanal yöneticisi, büyüme kuralı 17): stok hayvanla temsilî hikâyede uydurma süre/sayı söylenmez
+    SAYI = re.compile(r"\b(\d+|iki|üç|dört|beş|altı|yedi|sekiz|dokuz|on|yirmi|otuz|kırk|elli|yüz)\s+(gün|gündür|günlük|yıl|yıldır|yıllık|ay|aydır|hafta|haftadır|saat|saattir|kez daha)\w*", re.I)
+    for i, c in enumerate(cl):
+        m = SAYI.search(c)
+        if m and not sen.get("gercek_sayi"):
+            ekle("HATA", f"melo cümle {i + 1}", f"temsilî hikâyede uydurma sayı/süre (\"{m.group(0)}\"); kaldır ya da kaynağı 'gercek_sayi' alanına yaz")
     for o in melo.get("ikonlar", []):  # 27.12: ekran yazısı da çağrı taşıyabilir
         if o.get("tur") == "yazi":
             m = CAGRI.search(o.get("e", "")) or re.search(r"(beğen|❤️ bırak|kalp bırak|abone)", o.get("e", ""), re.I)
