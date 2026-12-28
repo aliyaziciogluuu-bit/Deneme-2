@@ -35,9 +35,10 @@
    "vurgu_ulke": [
     "Turkey"
    ],
-   "sure": 5.0,
+   "sure": 8.0,
    "ses": true,
-   "etiket_sonra": true
+   "etiket_sonra": true,
+   "zoom_sure": 2.4
   },
   {
    "ad": "harita_gps_izi",
@@ -46,7 +47,7 @@
     42.59
    ],
    "yer": "SARIKAMIŞ",
-   "alt": "TEMSİLÎ GÜZERGÂH",
+   "alt": "KARS · TÜRKİYE",
    "bas": [
     37.5,
     38.6,
@@ -116,13 +117,18 @@
      42.59
     ]
    ],
-   "iz_not": "Temsilî döngü; gerçek GPS noktası değildir. harita_kart.py 'iz' alanını henüz çizmiyor.",
+   "iz_not": "Temsilî döngü; gerçek GPS noktası değildir. Ekranda \"TEMSİLÎ GÜZERGÂH\" ve \"TEMSİLÎ SAYAÇ\" kalır.",
    "vurgu_ulke": [
     "Turkey"
    ],
-   "sure": 5.0,
+   "sure": 8.0,
    "ses": true,
-   "etiket_sonra": true
+   "etiket_sonra": true,
+   "sayac": [
+    0,
+    1600
+   ],
+   "iz_sure": 3.0
   },
   {
    "ad": "harita_edirne_kars",
@@ -131,7 +137,7 @@
     26.56
    ],
    "yer": "EDİRNE",
-   "alt": "≈1.674 KM KARAYOLUYLA",
+   "alt": "KARS'A YAKLAŞIK 1.674 KM",
    "bas": [
     24,
     33,
@@ -163,7 +169,7 @@
    "vurgu_ulke": [
     "Turkey"
    ],
-   "sure": 5.0,
+   "sure": 8.0,
    "ses": true,
    "etiket_sonra": true
   },
@@ -197,7 +203,7 @@
    "vurgu_ulke": [
     "Turkey"
    ],
-   "sure": 5.0,
+   "sure": 8.0,
    "ses": true,
    "etiket_sonra": true
   },
@@ -224,7 +230,7 @@
    "vurgu_ulke": [
     "Italy"
    ],
-   "sure": 5.0,
+   "sure": 8.0,
    "ses": true,
    "etiket_sonra": true,
    "etiketler": [
@@ -239,6 +245,95 @@
      "İTALYA"
     ]
    ]
+  },
+  {
+   "ad": "harita_gps_donus",
+   "nokta": [
+    40.34,
+    42.59
+   ],
+   "yer": "SARIKAMIŞ",
+   "alt": "KARS · TÜRKİYE",
+   "bas": [
+    37.5,
+    38.6,
+    45.5,
+    42.0
+   ],
+   "son": [
+    40.2,
+    39.0,
+    44.4,
+    41.4
+   ],
+   "ek_noktalar": [
+    [
+     40.6,
+     43.1,
+     "KARS",
+     "",
+     "sag"
+    ],
+    [
+     39.72,
+     43.05,
+     "AĞRI",
+     "",
+     "sag"
+    ],
+    [
+     39.9,
+     41.27,
+     "ERZURUM",
+     "",
+     "sol"
+    ]
+   ],
+   "iz": [
+    [
+     40.34,
+     42.59
+    ],
+    [
+     40.55,
+     42.95
+    ],
+    [
+     40.2,
+     43.2
+    ],
+    [
+     39.8,
+     42.9
+    ],
+    [
+     39.95,
+     42.2
+    ],
+    [
+     39.9,
+     41.6
+    ],
+    [
+     40.25,
+     42.1
+    ],
+    [
+     40.34,
+     42.59
+    ]
+   ],
+   "iz_not": "Temsilî döngü; gerçek GPS noktası değildir. Ekranda \"TEMSİLÎ GÜZERGÂH\" ve \"TEMSİLÎ SAYAÇ\" kalır.",
+   "vurgu_ulke": [
+    "Turkey"
+   ],
+   "sure": 8.0,
+   "ses": true,
+   "etiket_sonra": true,
+   "iz_sure": 3.0,
+   "iz_bas": 1.0,
+   "zoom_sure": 1.0,
+   "nokta_an": 0.5
   }
  ]
 }

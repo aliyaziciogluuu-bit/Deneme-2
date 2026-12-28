@@ -1,0 +1,780 @@
+"""20-kurt çekim planı + grafik klipleri (28.12.2026). ÜCRETSİZ: PIL + ffmpeg.
+Kullanım (20-kurt içinde): python3 kurgu_kur.py
+  - ses/NNN.wav varsa süreleri ondan okur (yoksa harf/14,2)
+  - klipler/: kullanılan her kesit için bağlantı, grafik klipleri gr_*.mp4 üretir
+  - grafik/: her grafiğin son karesi PNG
+  - cekimler.json'u yazar (her cümle bir çekim, alt çekimler en çok ~3,8 sn)
+  - gercek_kaynaklar.json'a NPS klip künyelerini ekler
+Ses tamamlanınca BİR KEZ DAHA çalıştırılır (süreler kesinleşir)."""
+import hashlib, json, math, multiprocessing as mp, os, pathlib, subprocess, sys
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+K = pathlib.Path(__file__).parent.resolve()
+KOK = K.parent
+F, KL, GR = K / "footage", K / "klipler", K / "grafik"
+GR.mkdir(exist_ok=True)
+W, H, FPS = 1920, 1080, 30
+ALTIN, BEYAZ, SOLUK, KIRMIZI, KOYU = (242, 190, 70), (244, 240, 232), (168, 178, 198), (232, 66, 54), (8, 12, 22)
+ANTON = str(KOK / "fontlar" / "Anton-TR.ttf")
+INTER = "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf"
+fa = lambda p: ImageFont.truetype(ANTON, p)
+fi = lambda p: ImageFont.truetype(INTER, p)
+
+sen = json.load(open(K / "senaryo.json"))
+CUM = [c["yazi"] for s in sen["sahneler"] for c in s["cumleler"]]
+
+
+def sure(i):
+    p = K / "ses" / f"{i:03d}.wav"
+    if p.exists():
+        return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)]))
+    return len(CUM[i]) / 14.2
+
+
+# ---------------- kaynak kesitleri ----------------
+def V(src, t, kx=.5, ky=.5, kz=1.0, **ek):
+    return dict(tur="v", src=src, t=t, kx=kx, ky=ky, kz=kz, **ek)
+
+
+def M(ad, **ek):
+    return dict(tur="m", src=ad, t=0, kx=.5, ky=.5, kz=1.0, **ek)
+
+
+def P(ad, a=(.5, .5, 1.0), b=(.5, .5, .88), **ek):
+    return dict(tur="p", src=ad, a=list(a), b=list(b), **ek)
+
+
+def G(ad, bg, **ek):
+    return dict(tur="g", src=ad, bg=bg, **ek)
+
+
+# ---------------- çizim yardımcıları ----------------
+def yeni():
+    return Image.new("RGBA", (W, H), (0, 0, 0, 0))
+
+
+def kutu(d, x0, y0, x1, y1, cizgi=ALTIN, alfa=222):
+    d.rounded_rectangle([x0, y0, x1, y1], radius=22, fill=KOYU + (alfa,))
+    d.rounded_rectangle([x0, y0 + 22, x0 + 9, y1 - 22], radius=4, fill=cizgi + (255,))
+
+
+def orta(d, x, y, yazi, f, renk):
+    d.text((x, y), yazi, font=f, fill=renk, anchor="mm")
+
+
+def sigdir(d, yazi, boy, gen):
+    f = fa(boy)
+    while d.textlength(yazi, font=f) > gen:
+        boy -= 4; f = fa(boy)
+    return f
+
+
+def rakam(buyuk, alt, alt2="", renk=ALTIN, x=90, y=90):
+    def ciz(t):
+        im = yeni(); d = ImageDraw.Draw(im)
+        fb, fk, f2 = fa(170), fa(56), fi(38)
+        gen = max(d.textlength(buyuk, font=fb), d.textlength(alt, font=fk), d.textlength(alt2, font=f2)) + 100
+        yuk = 360 if alt2 else 305
+        kutu(d, x, y, x + gen, y + yuk, renk)
+        d.text((x + 52, y + 8), buyuk, font=fb, fill=renk)
+        d.text((x + 54, y + 218), alt, font=fk, fill=BEYAZ)
+        if alt2:
+            d.text((x + 54, y + 300), alt2, font=f2, fill=SOLUK)
+        return im, min(1, t / .35)
+    return ciz
+
+
+def serit(satirlar, renk=ALTIN, y=110, boy=86, alt=""):
+    """Ortada başlık kartı (1–2 satır)."""
+    def ciz(t):
+        im = yeni(); d = ImageDraw.Draw(im)
+        fs = [sigdir(d, s, boy, 1600) for s in satirlar]
+        gen = max([d.textlength(s, font=f) for s, f in zip(satirlar, fs)] + ([d.textlength(alt, font=fi(40))] if alt else [])) + 120
+        ara = int(boy * 1.38)
+        yuk = ara * len(satirlar) + 50 + (60 if alt else 0)
+        kutu(d, W / 2 - gen / 2, y, W / 2 + gen / 2, y + yuk, renk)
+        for k, (s, f) in enumerate(zip(satirlar, fs)):
+            orta(d, W / 2, y + 25 + ara * k + ara / 2 - 4, s, f, renk if k == 0 else BEYAZ)
+        if alt:
+            orta(d, W / 2, y + yuk - 45, alt, fi(40), SOLUK)
+        return im, min(1, t / .35)
+    return ciz
+
+
+def liste(baslik, maddeler, isaret=True, x=90, y=90, hiz=.55, t0=.3):
+    def ciz(t):
+        im = yeni(); d = ImageDraw.Draw(im)
+        fb, fm = fa(60), fa(68)
+        gen = max([d.textlength(baslik, font=fb)] + [d.textlength(m, font=fm) + 100 for m in maddeler]) + 110
+        yuk = 130 + 104 * len(maddeler) + 20
+        kutu(d, x, y, x + gen, y + yuk)
+        d.text((x + 52, y + 24), baslik, font=fb, fill=SOLUK)
+        for k, m in enumerate(maddeler):
+            if t < t0 + k * hiz:
+                break
+            yy = y + 140 + 104 * k
+            if isaret:
+                d.line([(x + 56, yy + 46), (x + 76, yy + 66), (x + 112, yy + 26)], fill=ALTIN, width=11, joint="curve")
+            else:
+                d.ellipse([x + 66, yy + 34, x + 94, yy + 62], fill=ALTIN)
+            d.text((x + 146, yy), m, font=fm, fill=BEYAZ)
+        return im, min(1, t / .3)
+    return ciz
+
+
+def iki(sol, sol_alt, sag, sag_alt, alt="", y=500):
+    def ciz(t):
+        im = yeni(); d = ImageDraw.Draw(im)
+        for k, (b, a, renk) in enumerate(((sol, sol_alt, BEYAZ), (sag, sag_alt, ALTIN))):
+            if t < .1 + k * .8:
+                continue
+            x0 = 160 + k * 830
+            kutu(d, x0, y, x0 + 770, y + 250, renk)
+            orta(d, x0 + 385, y + 100, b, sigdir(d, b, 130, 700), renk)
+            orta(d, x0 + 385, y + 202, a, sigdir(d, a, 46, 700), BEYAZ)
+        if alt:
+            orta(d, W / 2, y - 44, alt, fa(52), ALTIN)
+        return im, 1
+    return ciz
+
+
+def sayac(km, onceki, konum="sag"):
+    """Temsilî km sayacı + küçük güzergâh çizgisi."""
+    iz = [(0, 70), (30, 40), (62, 52), (95, 12), (135, 30), (170, 8), (215, 48), (250, 30), (300, 62), (340, 40)]
+    def ciz(t):
+        im = yeni(); d = ImageDraw.Draw(im)
+        u = max(0, min(1, (t - .2) / 1.2)); u = 1 - (1 - u) ** 3
+        v = int(round((onceki + (km - onceki) * u) / 10) * 10)
+        s = f"{v:,} KM".replace(",", ".")
+        if konum == "orta":
+            x0, y0, gw, gh, fb = 560, 200, 800, 460, fa(210)
+        else:
+            x0, y0, gw, gh, fb = W - 520, 44, 470, 300, fa(116)
+        kutu(d, x0, y0, x0 + gw, y0 + gh)
+        orta(d, x0 + gw / 2, y0 + gh * .27, s, fb, ALTIN)
+        ox, oy = x0 + gw / 2 - 170, y0 + gh * .50
+        n = max(2, int(len(iz) * min(1, km / 1600) * u) + 1)
+        d.line([(ox + a, oy + b) for a, b in iz], fill=(80, 90, 112), width=6, joint="curve")
+        d.line([(ox + a, oy + b) for a, b in iz[:n]], fill=ALTIN, width=8, joint="curve")
+        a, b = iz[n - 1]
+        d.ellipse([ox + a - 11, oy + b - 11, ox + a + 11, oy + b + 11], fill=BEYAZ)
+        orta(d, x0 + gw / 2, y0 + gh - 38, "TEMSİLÎ SAYAÇ", fa(34), BEYAZ)
+        a_ = min(1, t / .3) * max(0, min(1, (5.0 - t) / .4))  # 4–6 sn görünür, sonra kaybolur
+        return im, a_
+    return ciz
+
+
+def saat(t):
+    im = yeni(); d = ImageDraw.Draw(im)
+    kutu(d, 70, 70, 690, 800)
+    cx, cy, r = 380, 410, 230
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=(80, 92, 116), width=56)
+    u = min(1, t / 1.0)
+    for a0, a1 in ((-15, 30), (165, 210)):  # 24 saat çemberi: 00 üstte; şafak ≈ 05–08, akşam ≈ 17–20
+        d.arc([cx - r, cy - r, cx + r, cy + r], a0, a0 + (a1 - a0) * u, fill=ALTIN, width=56)
+    for s, x, y in (("00", cx, cy - 160), ("06", cx + 165, cy), ("12", cx, cy + 160), ("18", cx - 165, cy)):
+        orta(d, x, y, s, fa(48), SOLUK)
+    orta(d, cx, 120, "KURDUN VARDİYASI", fa(52), BEYAZ)
+    orta(d, cx, 700, "ŞAFAK · AKŞAM ALACASI", fa(48), ALTIN)
+    orta(d, cx, 760, "temsilî saat çemberi", fi(30), SOLUK)
+    return im, min(1, t / .3)
+
+
+def pati(d, cx, cy, s, renk, tirnak=True):
+    d.ellipse([cx - .62 * s, cy + .10 * s, cx + .62 * s, cy + .98 * s], fill=renk)
+    for dx, dy, a in ((-.70, -.28, .29), (-.27, -.82, .31), (.27, -.82, .31), (.70, -.28, .29)):
+        x, y = cx + dx * s, cy + dy * s
+        d.ellipse([x - a * s * .82, y - a * s * 1.15, x + a * s * .82, y + a * s * 1.15], fill=renk)
+        if tirnak:
+            ux, uy = x + dx * s * .12, y - a * s * 1.15
+            d.polygon([(ux - .06 * s, uy - .07 * s), (ux + .06 * s, uy - .07 * s), (ux + dx * s * .05, uy - .30 * s)], fill=renk)
+
+
+def iz_kart(t):
+    im = yeni(); d = ImageDraw.Draw(im)
+    kutu(d, 250, 60, 1670, 880)
+    orta(d, W / 2, 150, "KURT İZİ Mİ · KÖPEK İZİ Mİ?", fa(92), ALTIN)
+    pati(d, 660, 540, 210, BEYAZ)
+    for k, m in enumerate(("DÖRT PARMAK", "TIRNAK İZİ", "UZUN-OVAL BİÇİM")):
+        if t > .5 + k * .6:
+            d.ellipse([1010, 376 + k * 130, 1038, 404 + k * 130], fill=ALTIN)
+            d.text((1070, 345 + k * 130), m, font=fa(70), fill=BEYAZ)
+    orta(d, W / 2, 815, "İri köpek de benzer iz bırakır: tek iz yetmez.", fi(42), SOLUK)
+    return im, min(1, t / .3)
+
+
+def olcu_kart(t):
+    im = yeni(); d = ImageDraw.Draw(im)
+    kutu(d, 250, 60, 1670, 880)
+    pati(d, 640, 520, 230, BEYAZ)
+    u = min(1, max(0, (t - .3) / .8))
+    y0, y1 = 520 - 1.12 * 230 - 40, 520 + .98 * 230
+    yb = y0 + (y1 - y0) * u
+    d.line([(920, y0), (920, yb)], fill=ALTIN, width=10)
+    for y in (y0, yb):
+        d.line([(890, y), (950, y)], fill=ALTIN, width=10)
+    orta(d, 1300, 360, "9–13 CM", fa(190), ALTIN)
+    orta(d, 1300, 530, "YAKLAŞIK ÖN AYAK İZİ BOYU", fa(58), BEYAZ)
+    orta(d, 1300, 620, "Kuzey Amerika kurtları", fi(42), SOLUK)
+    orta(d, W / 2, 830, "temsilî çizim", fi(32), SOLUK)
+    return im, min(1, t / .3)
+
+
+def kesim(t):
+    im = yeni(); d = ImageDraw.Draw(im)
+    kutu(d, 330, 90, 1590, 620)
+    orta(d, W / 2, 180, "ORMANDA KESİM", fa(100), ALTIN)
+    for k in range(5):
+        x = 500 + k * 230
+        if t < .2 + k * .2:
+            continue
+        d.rectangle([x - 60, 390, x + 60, 520], fill=(120, 86, 58))
+        d.ellipse([x - 60, 365, x + 60, 415], fill=(208, 170, 122), outline=(120, 86, 58), width=5)
+        d.ellipse([x - 30, 377, x + 30, 402], outline=(150, 112, 78), width=4)
+        d.line([(x - 90, 524), (x + 90, 524)], fill=SOLUK, width=5)
+    orta(d, W / 2, 575, "Bolu · Düzce araştırması", fi(40), SOLUK)
+    return im, min(1, t / .3)
+
+
+def halka(yazi="", alt="", x=W * .5, y=H * .42):
+    def ciz(t):
+        im = yeni(); d = ImageDraw.Draw(im)
+        for k in range(4):
+            f = ((t + k * .45) % 1.8) / 1.8
+            r = 90 + 620 * f
+            d.arc([x - r, y - r, x + r, y + r], -40, 40, fill=ALTIN + (int(230 * (1 - f)),), width=14)
+            d.arc([x - r, y - r, x + r, y + r], 140, 220, fill=ALTIN + (int(230 * (1 - f)),), width=14)
+        if yazi:
+            fb = fa(72)
+            gen = max(d.textlength(yazi, font=fb), d.textlength(alt, font=fi(36))) + 110
+            kutu(d, 80, 70, 80 + gen, 250 if alt else 200)
+            d.text((132, 82), yazi, font=fb, fill=ALTIN)
+            if alt:
+                d.text((134, 188), alt, font=fi(36), fill=SOLUK)
+        return im, min(1, t / .3)
+    return ciz
+
+
+def aile(t):
+    im = yeni(); d = ImageDraw.Draw(im)
+    kutu(d, 60, 60, 900, 620)
+    def dugum(x, y, s, g):
+        d.rounded_rectangle([x - g / 2, y - 52, x + g / 2, y + 52], radius=18, outline=ALTIN, width=5, fill=(20, 28, 46, 255))
+        orta(d, x, y, s, fa(56), BEYAZ)
+    dugum(300, 160, "ANNE", 280); dugum(660, 160, "BABA", 280)
+    if t > .5:
+        d.line([(300, 214), (300, 290), (660, 290), (660, 214)], fill=ALTIN, width=6)
+        d.line([(480, 290), (480, 360)], fill=ALTIN, width=6)
+    if t > .9:
+        dugum(480, 415, "YAVRULARI", 420)
+        orta(d, 480, 550, "kurt sürüsü = çoğunlukla aile", fi(40), SOLUK)
+    return im, min(1, t / .3)
+
+
+def aylar(t):
+    im = yeni(); d = ImageDraw.Draw(im)
+    kutu(d, 480, 70, 1440, 850)
+    orta(d, 960, 150, "ULUMA SIKLIĞI", fa(80), BEYAZ)
+    u = min(1, max(0, (t - .3) / 1.2))
+    for x, ad, boy, renk in ((740, "MAYIS", 110, SOLUK), (1180, "ŞUBAT", 440, ALTIN)):
+        d.rectangle([x - 110, 700 - boy * u, x + 110, 700], fill=renk)
+        orta(d, x, 750, ad, fa(62), renk)
+    if u > .95:
+        orta(d, 1180, 225, "4 KAT", fa(70), ALTIN)
+    orta(d, 960, 815, "Yellowstone · 11.000+ kayıt", fi(36), SOLUK)
+    return im, min(1, t / .3)
+
+
+def yuva(t):
+    im = yeni(); d = ImageDraw.Draw(im)
+    kutu(d, 330, 70, 1590, 860)
+    orta(d, W / 2, 150, "YUVA: KÖKÜN YA DA KAYANIN ALTI", sigdir(d, "YUVA: KÖKÜN YA DA KAYANIN ALTI", 76, 1150), ALTIN)
+    d.rectangle([420, 450, 1500, 760], fill=(92, 68, 48))
+    d.rectangle([420, 430, 1500, 462], fill=(96, 128, 62))
+    d.rectangle([680, 250, 760, 450], fill=(132, 96, 64))  # gövde
+    for uc in ((560, 640), (650, 710), (800, 660), (900, 590)):
+        d.line([(720, 440), ((720 + uc[0]) / 2, 500), uc], fill=(150, 112, 76), width=24, joint="curve")
+    if t > .5:
+        d.pieslice([700, 520, 1020, 840], 180, 360, fill=(18, 12, 10))
+        d.rectangle([700, 680, 1020, 720], fill=(18, 12, 10))
+    d.ellipse([1090, 300, 1440, 520], fill=(120, 126, 136))
+    orta(d, W / 2, 815, "temsilî çizim", fi(32), SOLUK)
+    return im, min(1, t / .3)
+
+
+def goz(durum, ust, alt):
+    def ciz(t):
+        im = yeni(); d = ImageDraw.Draw(im)
+        kutu(d, 330, 80, 1590, 700)
+        orta(d, W / 2, 170, ust, sigdir(d, ust, 90, 1150), ALTIN)
+        u = min(1, max(0, (t - .4) / 1.4))
+        mavi, sari = (86, 148, 214), (224, 168, 52)
+        for x in (700, 1220):
+            if durum == "kapali":
+                d.arc([x - 150, 260, x + 150, 440], 20, 160, fill=BEYAZ, width=18)
+                for a in (-80, 0, 80):
+                    d.line([(x + a, 436), (x + a * 1.2, 478)], fill=BEYAZ, width=10)
+                continue
+            renk = mavi if durum == "mavi" else tuple(int(mavi[i] + (sari[i] - mavi[i]) * u) for i in range(3))
+            d.ellipse([x - 170, 285, x + 170, 505], fill=(30, 26, 22), outline=BEYAZ, width=8)
+            d.ellipse([x - 100, 295, x + 100, 495], fill=renk)
+            d.ellipse([x - 40, 355, x + 40, 435], fill=(12, 10, 8))
+            d.ellipse([x - 52, 330, x - 22, 360], fill=BEYAZ)
+        orta(d, W / 2, 615, alt, sigdir(d, alt, 62, 1150), BEYAZ)
+        return im, min(1, t / .3)
+    return ciz
+
+
+def alanlar(t):
+    im = yeni(); d = ImageDraw.Draw(im)
+    kutu(d, 380, 60, 1540, 870)
+    orta(d, W / 2, 140, "KOMŞU SÜRÜLERİN ALANLARI", fa(76), BEYAZ)
+    d.ellipse([500, 240, 1100, 760], fill=ALTIN + (90,), outline=ALTIN, width=8)
+    d.ellipse([820, 240, 1420, 760], fill=(90, 160, 220, 90), outline=(120, 190, 240), width=8)
+    x = 640 + 120 * math.sin(t * 1.4); y = 460 + 90 * math.cos(t * 1.1)
+    d.ellipse([x - 22, y - 22, x + 22, y + 22], fill=ALTIN)
+    x2 = 1280 + 90 * math.sin(t * 1.2 + 2); y2 = 520 + 100 * math.cos(t * 1.5 + 1)
+    d.ellipse([x2 - 22, y2 - 22, x2 + 22, y2 + 22], fill=(120, 190, 240))
+    orta(d, W / 2, 815, "üst üste binebilir · temsilî şema", fi(36), SOLUK)
+    return im, min(1, t / .3)
+
+
+def yavru4(t):
+    im = yeni(); d = ImageDraw.Draw(im)
+    kutu(d, 330, 70, 1590, 640)
+    orta(d, W / 2, 155, "YUVADAN ÇIKAN 4 YAVRU", fa(80), BEYAZ)
+    for k in range(4):
+        solgun = k == 3 and t > 1.3
+        pati(d, 600 + 240 * k, 340, 78, (78, 86, 104) if solgun else ALTIN, tirnak=False)
+    if t > 1.3:
+        orta(d, W / 2, 500, "YIL SONUNA ORTALAMA 3'Ü ULAŞIYOR", sigdir(d, "YIL SONUNA ORTALAMA 3'Ü ULAŞIYOR", 68, 1150), ALTIN)
+    orta(d, W / 2, 590, "Yellowstone", fi(36), SOLUK)
+    return im, min(1, t / .3)
+
+
+def cocuk(t):
+    im = yeni(); d = ImageDraw.Draw(im)
+    kutu(d, 80, 70, 760, 840)
+    def kisi(x, taban, b):
+        d.ellipse([x - b * .09, taban - b, x + b * .09, taban - b * .82], fill=BEYAZ)
+        d.rounded_rectangle([x - b * .12, taban - b * .80, x + b * .12, taban - b * .42], radius=int(b * .06), fill=BEYAZ)
+        for s in (-1, 1):
+            d.rectangle([min(x + s * b * .02, x + s * b * .10), taban - b * .45, max(x + s * b * .02, x + s * b * .10), taban], fill=BEYAZ)
+    kisi(330, 640, 440); kisi(480, 640, 250)
+    d.line([(370, 430), (455, 470)], fill=ALTIN, width=14)
+    orta(d, 420, 740, "ÇOCUĞU YAKININDA TUT", sigdir(d, "ÇOCUĞU YAKININDA TUT", 58, 620), ALTIN)
+    return im, min(1, t / .3)
+
+
+def isirik(t):
+    im = yeni(); d = ImageDraw.Draw(im)
+    kutu(d, 300, 100, 1620, 800, KIRMIZI)
+    orta(d, W / 2, 190, "ISIRIK YA DA TIRMIK OLURSA", fa(82), BEYAZ)
+    # damla (su) + sabun
+    d.polygon([(640, 300), (560, 440), (720, 440)], fill=(96, 170, 230))
+    d.ellipse([555, 375, 725, 545], fill=(96, 170, 230))
+    d.rounded_rectangle([860, 400, 1060, 520], radius=44, fill=(236, 226, 200))
+    for x, y, r in ((900, 360, 24), (960, 320, 36), (1030, 365, 18)):
+        d.ellipse([x - r, y - r, x + r, y + r], outline=BEYAZ, width=6)
+    if t > .8:  # sağlık kuruluşu: artı
+        d.rectangle([1280, 310, 1360, 550], fill=KIRMIZI); d.rectangle([1200, 390, 1440, 470], fill=KIRMIZI)
+    orta(d, 810, 640, "BOL SU VE SABUN", fa(70), ALTIN)
+    orta(d, 1320, 640, "SAĞLIK KURULUŞU", fa(62), ALTIN)
+    return im, min(1, t / .3)
+
+
+def isim(ust, alt, x=80, y=680):
+    def ciz(t):
+        im = yeni(); d = ImageDraw.Draw(im)
+        gen = max(d.textlength(ust, font=fa(72)), d.textlength(alt, font=fi(40))) + 110
+        kutu(d, x, y, x + gen, y + 190)
+        d.text((x + 52, y + 12), ust, font=fa(72), fill=ALTIN)
+        d.text((x + 54, y + 122), alt, font=fi(40), fill=BEYAZ)
+        return im, max(0, min(1, (t - .4) / .35))
+    return ciz
+
+
+def secim(t):
+    """Seri oylaması: kartlar solda; sağ yarı bitiş ekranı için boş."""
+    im = yeni(); d = ImageDraw.Draw(im)
+    for k, (foto, ad, kes) in enumerate((("px", "YABAN DOMUZU MU?", None), ("coban", "ÇOBAN KÖPEĞİ Mİ?", None))):
+        if t < k * .8:
+            continue
+        y = 60 + k * 410
+        if not hasattr(secim, "f"):
+            secim.f = {}
+        if k not in secim.f:
+            if foto == "px":
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "3", "-i", str(F / "px_domuz_b.mp4"), "-frames:v", "1", str(GR / "_domuz.png")], check=True)
+                g = Image.open(GR / "_domuz.png").convert("RGB").crop((420, 320, 1420, 882))
+            else:
+                g = Image.open(K / "gorseller" / "inat_coban.jpg").convert("RGB")
+                w, h = g.size
+                g = g.crop((int(w * .30), int(h * .15), int(w * .98), int(h * .15 + w * .68 * .5625)))
+            secim.f[k] = g.resize((640, 360), Image.LANCZOS)
+        im.paste(secim.f[k], (80, y))
+        d.rectangle([80, y, 720, y + 360], outline=ALTIN, width=6)
+        d.rectangle([80, y + 270, 720, y + 360], fill=KOYU + (230,))
+        orta(d, 400, y + 312, ad, fa(56), BEYAZ)
+    return im, 1
+
+
+def yukari(f, dy=40):
+    """Kartı yukarı al: alt şerit altyazıya kalsın."""
+    def ciz(t):
+        im, a = f(t)
+        yeni_ = yeni()
+        yeni_.paste(im.crop((0, dy, W, H)), (0, 0))
+        return yeni_, a
+    return ciz
+
+
+# ---------------- grafik listesi ----------------
+def uyari(s1, s2=""):
+    return serit([s1] + ([s2] if s2 else []), KIRMIZI, y=90, boy=92)
+
+
+def birlesik(*c):
+    def ciz(t):
+        taban = yeni()
+        for f in c:
+            im, a = f(t)
+            if a < 1:
+                im.putalpha(im.getchannel("A").point(lambda v: int(v * a)))
+            taban.alpha_composite(im)
+        return taban, 1
+    return ciz
+
+
+GRAFIK = {
+    "gr_isim_kuzeydoga": isim("KUZEYDOĞA DERNEĞİ", "Sarıkamış'ta kurtları izliyor", y=60),
+    "gr_edirne": iki("1.674 KM", "EDİRNE - KARS ARASI", "1.600 KM", "KURDUN 6 AYDA YÜRÜDÜĞÜ", alt="YAKLAŞIK", y=500),
+    "gr_km100": sayac(100, 0), "gr_km300": sayac(300, 100), "gr_km500": sayac(500, 300), "gr_km700": sayac(700, 500),
+    "gr_km900": sayac(900, 700, "orta"), "gr_km1100": sayac(1100, 900), "gr_km1300": sayac(1300, 1100), "gr_km1500": sayac(1500, 1300),
+    "gr_saat": saat,
+    "gr_kesim": kesim,
+    "gr_bolu": serit(["BOLU · DÜZCE"], alt="kesimin sürdüğü alanlarda kurt kaydı yok"),
+    "gr_1100m": rakam("1.100 M+", "KAYITLARIN ÇOĞU", "Bolu · Düzce"),
+    "gr_uzak": serit(["YOK DEĞİL", "UZAK DURUYOR"], y=90, boy=110),
+    "gr_kars": liste("KARS'TA VERİCİLİ KURTLARIN BAZILARI", ["ARAÇ ÇARPMASI", "SİLAH"], isaret=False),
+    "gr_koku": liste("BİR KOKUDAN", ["CİNSİYET", "NE YEDİĞİ", "NE ZAMAN GEÇTİĞİ"], hiz=1.2),
+    "gr_burun": serit(["BİNLERCE KAT", "insanınkinden güçlü bir burun"], boy=110, alt="tahmin"),
+    "gr_uluma1": halka("ULUMA", "haber · toprak · toplanma"),
+    "gr_mesafe": iki("11 KM", "ORMANDA", "16 KM", "AÇIK ALANDA", alt="ULUMA NE KADAR UZAKTAN DUYULUR? (YELLOWSTONE)", y=480),
+    "gr_iz": yukari(iz_kart), "gr_olcu": yukari(olcu_kart),
+    "gr_tek_iz": uyari("TEK İZE BAKIP KARAR VERME", "İNSAN İZİ DE VAR MI?"),
+    "gr_428": rakam("428 KM²", "ORTALAMA AİLE ALANI", "Yellowstone"),
+    "gr_alanlar": yukari(alanlar),
+    "gr_dortiz": liste("KURDU GİZLEYEN DÖRT İZ", ["GECE", "UTANGAÇLIK", "BURUN", "MESAFE"]),
+    "gr_38": isim("SARIKAMIŞ KURDU", "4 yaş · 38 kg", y=160),
+    "gr_istanbul": serit(["İSTANBUL'DAN BÜYÜK", "dolaştığı alan"], y=40, boy=80),
+    "gr_aile": aile,
+    "gr_uluma2": halka("SINIR", "idrar izi ve uluma: aileye ait toprak"),
+    "gr_aylar": yukari(aylar),
+    "gr_yuva": yukari(yuva),
+    "gr_nisan": rakam("NİSAN", "ORTASI", "Yellowstone'da yavrular çoğunlukla bu sırada doğar"),
+    "gr_goz_kapali": goz("kapali", "YENİ DOĞAN YAVRU", "GÖZLERİ KAPALI"),
+    "gr_12gun": rakam("12–14", "GÜN SONRA GÖZLER AÇILIYOR"),
+    "gr_goz_mavi": goz("mavi", "İLK BAKIŞ", "MAVİ GÖZ"),
+    "gr_goz_sari": goz("degisir", "BÜYÜDÜKÇE", "AÇIK SARI · ALTIN · KAHVERENGİ"),
+    "gr_tahmin": serit(["DURDUR · TAHMİN ET", "Bir kurt bir günde kaç kilometre?"], KIRMIZI, y=80, boy=100),
+    "gr_sut": rakam("5–9", "HAFTA SÜT EMİYOR"),
+    "gr_4yavru": yavru4,
+    "gr_uluma3": halka(),
+    "gr_2yas": rakam("2 YAŞ", "SÜRÜDEN AYRILMA (ORTALAMA)", "Yellowstone"),
+    "gr_48": rakam("48 KM", "BİR GÜNDE (EN ÇOK)"),
+    "gr_66": rakam("66 KM", "EN AZ ORTALAMA UZAKLAŞMA", "İtalya Alpleri · düz çizgide"),
+    "gr_517": rakam("517 KM+", "EN UZUN YOLCULUK", "İtalya Alpleri · düz çizgide"),
+    "gr_meksika": rakam("1.200 KM+", "İKİ AYDA", "Meksika kurdu · ABD"),
+    "gr_donus": serit(["KUZEYE GİTTİ", "sonra doğduğu topraklara döndü"], y=80, boy=96, alt="Meksika kurdu"),
+    "gr_yas": iki("4–5 YIL", "ORTALAMA ÖMÜR", "12,5 YIL", "KAYITLI EN YAŞLI", alt="YELLOWSTONE", y=520),
+    "gr_kacma": uyari("KOŞMA · SIRTINI DÖNME"),
+    "gr_dik": liste("KURT BELİRİRSE", ["KOLLARINI SALLA", "SESİNİ YÜKSELT", "YÜZÜN DÖNÜK ÇEKİL"], hiz=1.3),
+    "gr_cocuk": cocuk,
+    "gr_besleme": uyari("ASLA BESLEME"),
+    "gr_haber": serit(["TUHAF DAVRANIYORSA", "UZAKLAŞ · YETKİLİYE HABER VER"], KIRMIZI, y=80, boy=80),
+    "gr_isirik": isirik,
+    "gr_dortiz2": liste("DÖRT İZ TEK CEVAP", ["ALACAKARANLIK", "İNSANDAN UZAK", "KOKU VE ULUMA", "GENİŞ ALAN"], hiz=1.4),
+    "gr_secim": secim,
+    "gr_komsu": serit(["KOMŞUNU TANI"], y=90, boy=130),
+}
+
+
+# ---------------- cümle → çekim ----------------
+def BG(spec):
+    return spec
+
+
+C = [
+ # 0 açılış: göz göze yakın plan, başını çeviriyor
+ [V("px_kurt_c", 3.0, .13, .14, 2.0, etiket="Temsilî görüntü", pay=1.0), G("gr_isim_kuzeydoga", M("harita_sarikamis"), pay=1.1)],
+ [M("harita_gps_izi")],
+ [V("gercek_lamar_surusu_a", 4.0, .2, .9, 2.0, zoom=[1.0, 1.15]), V("px_beyaz_e", 0.5, .55, .35, 1.6)],
+ [G("gr_edirne", M("harita_edirne_kars"))],
+ [V("px_koy_b", 6.0, zoom=[1.0, 1.08]), V("px_kurt_i", 0.3, .65, .6, 1.5)],
+ [M("harita_gps_donus")],
+ [G("gr_km100", V("gercek_lamar_surusu_c", 0.5, .3, .8, 1.8)), V("px_kurt_g", 0.5, .3, .3, 1.3), V("gercek_lamar_surusu_b", 0.5, .3, .8, 2.0)],
+ [V("px_iz_a", 2.0, zoom=[1.0, 1.12]), V("px_kurt_j", 6.5, .6, .3, 1.5)],
+ # I. gece
+ [V("px_gece_b", 3.0, .5, .5, 1.8, zoom=[1.0, 1.1]), G("gr_saat", V("px_kurt_g", 14.5, .5, .4, 1.0))],
+ [G("gr_saat", V("px_kurt_g", 17.0, .2, .4, 1.0)), V("px_kurt_h", 1.5, .3, .25, 1.8)],
+ [G("gr_km300", V("px_beyaz_d", 11.0))],
+ [V("px_kurt_a", 9.5, .6, .5, 1.3), V("px_koy_c", 1.0, zoom=[1.0, 1.1])],
+ [G("gr_kesim", V("px_kar_b", 2.0))],
+ [M("harita_bolu_duzce"), G("gr_bolu", V("px_kar_a", 4.0))],
+ [G("gr_1100m", V("px_kar_c", 3.0))],
+ [G("gr_uzak", V("gercek_lamar_surusu_a", 10.0, .7, .9, 2.0))],
+ [G("gr_kars", V("px_yol_a", 5.0)), V("px_yol_b", 2.0, zoom=[1.0, 1.1])],
+ [V("px_kurt_h", 8.0, .3, .3, 1.5)],
+ # II. burun ve ses
+ [G("gr_km500", V("px_kurt_j", 9.8, .5, .3, 1.2))],
+ [V("px_kurt_i", 6.0, .55, .7, 1.6)],
+ [G("gr_koku", V("px_kurt_i", 6.3, .9, .6, 1.3)), G("gr_koku", V("px_kurt_j", 13.5, .8, .7, 1.2), ofs=3.8)],
+ [V("px_kurt_c", 5.5, .2, .14, 1.9), V("px_kurt_d", 4.5, .5, .2, 1.4)],
+ [G("gr_burun", V("px_kurt_f", 8.0)), G("gr_burun", V("px_kurt_c", 9.0, .2, .14, 1.9), ofs=2.7)],
+ [V("px_kurt_j", 15.0, .5, .9, 1.4), V("px_beyaz_e", 2.0, .55, .35, 2.0)],
+ [G("gr_uluma1", V("px_kurt_d", 0.3, .5, .3, 1.2)), G("gr_uluma1", V("gercek_lamar_surusu_b", 1.0, .3, .8, 1.8), ofs=3.8)],
+ [G("gr_mesafe", V("px_manzara_b", 8.0)), G("gr_mesafe", V("px_manzara_c", 4.0), ofs=3.8)],
+ [G("gr_iz", V("px_iz_c", 3.0))],
+ [G("gr_olcu", V("px_iz_c", 7.0)), G("gr_olcu", V("px_kar_d", 1.0), ofs=3.0)],
+ [P("inat_iz_kopek", a=(.45, .55, 1.0), b=(.45, .5, .78), etiket="Köpek izi")],
+ [G("gr_tek_iz", P("inat_iz_insan", a=(.5, .62, 1.0), b=(.5, .55, .9))), P("inat_iz_insan", a=(.5, .7, .9), b=(.55, .55, .7), etiket="İnsan ayağı · köpek ve kurt izleri karışabilir")],
+ # III. geniş topraklar
+ [G("gr_km700", V("px_kar_b", 12.0)), V("gercek_lamar_surusu_c", 9.0, .2, .9, 1.8)],
+ [G("gr_428", V("px_manzara_a", 2.0)), G("gr_428", V("px_kurt_a", 6.0, .5, .5, 1.0), ofs=2.8)],
+ [G("gr_alanlar", V("px_manzara_c", 20.0)), V("gercek_lamar_surusu_c", 8.0, .25, .85, 2.0)],
+ [G("gr_dortiz", V("px_kurt_g", 20.5, .8, .4, 1.0)), G("gr_dortiz", V("px_kar_d", 3.0), ofs=3.8)],
+ [G("gr_38", M("harita_gps_donus"))],
+ [G("gr_istanbul", M("harita_gps_donus"))],
+ # IV. aile
+ [V("px_kurt_a", 0.3, .5, .5, 1.0), V("gercek_lamar_surusu_c", 12.0, .3, .8, 1.7)],
+ [V("gercek_lamar_surusu_c", 3.0, .2, .9, 2.4, zoom=[1.0, 1.1])],
+ [V("px_beyaz_c", 0.5), G("gr_aile", V("px_beyaz_c", 4.0, .6, .5, 1.1))],
+ [G("gr_aile", V("px_beyaz_c", 7.0, .5, .5, 1.0))],
+ [V("px_kurt_i", 3.0, .7, .6, 1.4), V("px_kar_d", 9.0)],
+ [G("gr_uluma2", V("px_kurt_a", 4.0, .3, .5, 1.3)), G("gr_uluma2", V("px_manzara_b", 20.0), ofs=3.8)],
+ [V("px_gece_c", 1.0, .5, .5, 1.8, zoom=[1.0, 1.1])],
+ [G("gr_aylar", V("px_kar_a", 12.0)), G("gr_aylar", V("px_kar_a", 16.0, .5, .5, 1.2), ofs=3.8)],
+ [G("gr_km900", V("px_kar_c", 0.5))],
+ [P("inat_yavru_oyun", a=(.62, .55, .8), b=(.6, .55, .62))],
+ [V("px_beyaz_d", 0.5, .3, .5, 1.3)],
+ [G("gr_yuva", V("px_kar_d", 12.0))],
+ [V("px_manzara_e", 3.0), G("gr_nisan", V("px_manzara_e", 20.0))],
+ [G("gr_goz_kapali", V("px_kar_d", 5.0))],
+ [G("gr_12gun", V("px_beyaz_c", 1.5, .7, .6, 1.4))],
+ [V("px_beyaz_c", 6.0, .72, .75, 2.0)],
+ [G("gr_goz_mavi", V("px_beyaz_c", 3.0, .7, .7, 1.5)), G("gr_goz_mavi", V("px_beyaz_c", 8.0, .7, .7, 1.5), ofs=3.8)],
+ [G("gr_goz_sari", V("px_kurt_h", 3.0)), V("px_kurt_c", 18.0, .2, .12, 2.2)],
+ [V("px_kurt_e", 4.0, .2, .4, 1.3), P("inat_yavru_cayir", a=(.55, .55, .8), b=(.58, .5, .55))],
+ [P("inat_yavru_cayir", a=(.6, .5, .55), b=(.6, .48, .42)), V("px_beyaz_c", 8.5, .55, .6, 1.3)],
+ [G("gr_km1100", V("px_beyaz_c", 2.5))],
+ [P("inat_yavru_oyun", a=(.5, .55, 1.0), b=(.55, .55, .8)), V("px_kurt_a", 1.5, .2, .6, 1.4)],
+ [V("px_beyaz_d", 3.0, .4, .5, 1.2, etiket="Temsilî görüntü"), V("px_kar_a", 19.0, zoom=[1.0, 1.1])],
+ [P("inat_yavru_oyun", a=(.7, .57, .55), b=(.68, .57, .45), etiket="Temsilî fotoğraf")],
+ [G("gr_tahmin", V("px_kurt_b", 21.0))],
+ [G("gr_sut", V("px_beyaz_c", 5.0, .5, .7, 1.2))],
+ [V("px_beyaz_c", 9.0, .6, .6, 1.4), P("inat_yavru_cayir", a=(.5, .55, 1.0), b=(.55, .5, .75))],
+ [P("inat_yavru_oyun", a=(.3, .55, .65), b=(.35, .55, .52))],
+ [G("gr_4yavru", V("gercek_lamar_surusu_c", 1.0, .3, .85, 1.5)), G("gr_4yavru", V("px_manzara_b", 15.0), ofs=3.8)],
+ # V. büyüme
+ [P("inat_yavru_cayir", a=(.62, .5, .9), b=(.45, .55, 1.0)), V("px_manzara_b", 27.0)],
+ [V("px_manzara_c", 30.0)],
+ [V("gercek_lamar_surusu_c", 16.0, .3, .85, 1.6), V("px_kurt_i", 4.0, .6, .6, 1.3)],
+ [G("gr_uluma3", V("px_manzara_c", 42.0)), G("gr_uluma3", V("gercek_lamar_surusu_b", 6.0, .35, .8, 2.0), ofs=3.8)],
+ [V("px_geyik_b", 2.0, .9, .5, 1.3), V("px_geyik_c", 1.0, .3, .7, 1.5)],
+ [G("gr_km1300", V("px_beyaz_e", 3.0, .55, .4, 1.3)), V("gercek_lamar_surusu_b", 7.0, .6, .8, 2.0)],
+ # VI. yola çıkan genç
+ [G("gr_2yas", V("px_kurt_i", 8.8, .8, .6, 1.0))],
+ [V("px_kurt_h", 12.0, .3, .25, 1.6)],
+ [V("px_beyaz_c", 0.3, .4, .4, 1.2)],
+ [V("px_kurt_e", 9.0, .2, .4, 1.4), V("px_yol_c", 1.0)],
+ [P("inat_yavru_cayir", a=(.58, .52, .6), b=(.58, .5, .45)), V("px_kurt_f", 3.0, .7, .7, 1.6)],
+ [V("px_yol_c", 6.0, zoom=[1.0, 1.1]), V("px_koy_a", 3.0)],
+ [P("inat_yavru_oyun", a=(.5, .5, .85), b=(.45, .55, .65)), V("gercek_lamar_surusu_c", 0.5, .15, .9, 2.0)],
+ [G("gr_48", V("px_kar_b", 18.0))],
+ [V("px_geyik_c", 4.5, .35, .7, 1.4), V("px_kurt_a", 11.0, .8, .6, 1.3)],
+ [G("gr_uluma3", V("px_kurt_e", 11.5, .2, .4, 1.3)), V("px_kurt_j", 14.0, .6, .8, 1.3)],
+ [V("px_koy_d", 1.0, zoom=[1.0, 1.1]), V("px_kurt_g", 8.0, .2, .2, 1.6)],
+ [M("harita_alpler")],
+ [M("harita_alpler"), G("gr_66", V("px_manzara_c", 12.0))],
+ [G("gr_517", V("px_kar_c", 5.0))],
+ [G("gr_meksika", V("px_manzara_c", 47.0)), V("px_yol_a", 30.0)],
+ [G("gr_donus", V("px_yol_a", 60.0))],
+ [V("px_kurt_f", 0.3, .2, .8, 1.2)],
+ [V("px_kurt_b", 1.0, .4, .4, 1.3)],
+ [G("gr_yas", V("px_kurt_d", 9.0, .5, .2, 1.0)), G("gr_km1500", V("px_kurt_b", 12.0, .4, .4, 1.1))],
+ [V("gercek_tasmali_kurt", 11.5, .5, .85, 2.6, etiket="Yellowstone · tasmalı kurt"), V("gercek_lamar_surusu_a", 4.0, .3, .9, 2.2)],
+ [V("px_kurt_a", 0.3, .2, .4, 1.5)],
+ [V("px_beyaz_d", 12.0), V("px_yol_b", 9.0)],
+ [V("px_kurt_j", 6.3, .65, .35, 1.3)],
+ # VII. karşılaşırsan
+ [V("px_iz_a", 8.0), V("px_kurt_e", 0.5, .1, .4, 1.2)],
+ [G("gr_kacma", V("px_kurt_h", 6.0, .3, .5, 1.0))],
+ [G("gr_dik", V("px_kurt_e", 6.0, .9, .5, 1.0)), G("gr_dik", V("px_iz_a", 13.0), ofs=3.8)],
+ [G("gr_cocuk", V("px_iz_a", 17.0))],
+ [G("gr_besleme", V("px_kurt_c", 24.0, .5, .5, 1.0))],
+ [G("gr_haber", V("px_kurt_g", 23.0)), G("gr_haber", V("px_yol_b", 4.0), ofs=2.6)],
+ [V("px_kurt_f", 11.0, .2, .8, 1.5), V("px_koy_b", 1.0, zoom=[1.0, 1.1])],
+ [V("gercek_lamar_surusu_c", 6.0, .2, .85, 1.8), V("px_kurt_d", 12.0, .5, .25, 1.3)],
+ [V("px_kurt_d", 6.0, .6, .25, 1.6)],
+ [G("gr_isirik", V("px_kar_a", 2.0)), G("gr_isirik", V("px_kar_c", 2.0), ofs=3.8)],
+ # epilog
+ [M("harita_sarikamis")],
+ [M("harita_gps_izi")],
+ [V("gercek_lamar_surusu_a", 16.0, .5, .9, 2.0, zoom=[1.0, 1.12])],
+ [G("gr_dortiz2", V("px_kurt_g", 2.0, .9, .4, 1.0)), G("gr_dortiz2", V("gercek_lamar_surusu_c", 14.0, .3, .85, 1.5), ofs=3.8)],
+ [V("px_kurt_e", 13.0, .5, .4, 1.1), P("inat_ayi", a=(.55, .55, .9), b=(.62, .45, .6)), P("inat_vasak", a=(.4, .5, .9), b=(.3, .4, .62))],
+ [V("px_kurt_c", 1.8, .13, .14, 2.0)],
+ [V("px_kar_d", 6.0), V("gercek_lamar_surusu_c", 18.0, .3, .85, 2.0)],
+ [G("gr_secim", V("px_kar_b", 6.0)), G("gr_secim", V("px_kar_b", 10.0, .5, .5, 1.1), ofs=3.8)],
+ [G("gr_komsu", V("px_kurt_g", 0.3, .5, .4, 1.0)), V("px_kar_c", 1.0), V("px_manzara_b", 1.0), V("px_manzara_c", 35.0), V("px_manzara_a", 7.0), V("px_kar_a", 8.0)],
+]
+assert len(C) == len(CUM), (len(C), len(CUM))
+
+
+# ---------------- üretim ----------------
+def bag(src):
+    return F / f"{src}.mp4"
+
+
+def kesit_adi(s):
+    ad = f"{s['src']}__{int(s['t'] * 10):03d}_{int(s['kz'] * 10)}_{int(s['kx'] * 100):02d}{int(s['ky'] * 100):02d}"
+    p = KL / f"{ad}.mp4"
+    if not p.is_symlink():
+        p.symlink_to(f"../footage/{s['src']}.mp4")
+    return ad
+
+
+def arka_kareler(bg, n):
+    """Grafik arka planı: n adet 1920x1080 RGB kare."""
+    if bg["tur"] == "p":
+        g = Image.open(K / "gorseller" / f"{bg['src']}.jpg").convert("RGB")
+        for i in range(n):
+            p = i / max(1, n - 1)
+            cx, cy, w = (a + (b - a) * p for a, b in zip(bg["a"], bg["b"]))
+            gen = min(w, 1) * min(g.width, g.height * 16 / 9); yuk = gen * 9 / 16
+            x0 = min(max(cx * g.width - gen / 2, 0), g.width - gen); y0 = min(max(cy * g.height - yuk / 2, 0), g.height - yuk)
+            yield g.resize((W, H), Image.BICUBIC, box=(x0, y0, x0 + gen, y0 + yuk))
+        return
+    yol = KL / f"{bg['src']}.mp4" if bg["tur"] == "m" else bag(bg["src"])
+    kz = bg["kz"]
+    vf = f"scale={round(W * kz)}:{round(H * kz)}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}:(iw-{W})*{bg['kx']}:(ih-{H})*{bg['ky']},fps={FPS}"
+    dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(yol)]))
+    t0 = max(0, min(bg["t"], dur - n / FPS - .1))  # kaynak yetmezse başa doğru kaydır
+    p = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", str(t0), "-i", str(yol), "-an", "-vf", vf, "-frames:v", str(n),
+                          "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+    son = None
+    for _ in range(n):
+        b = p.stdout.read(W * H * 3)
+        if len(b) == W * H * 3:
+            son = Image.frombytes("RGB", (W, H), b)
+        yield son
+    p.stdout.close(); p.wait()
+
+
+def grafik_uret(ad, gad, bg, uz, ofs):
+    hedef = KL / f"{ad}.mp4"
+    imza = hashlib.md5(json.dumps([gad, bg, round(uz, 2), ofs, IMZA], sort_keys=True).encode()).hexdigest()
+    iz = GR / f"{ad}.imza"
+    if hedef.exists() and iz.exists() and iz.read_text() == imza:
+        return
+    n = int(uz * FPS)
+    p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                          "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", str(hedef)], stdin=subprocess.PIPE)
+    ciz = GRAFIK[gad]
+    orta_kare = min(n - 1, int(min(4.2, uz - .1) * FPS))
+    for i, arka in enumerate(arka_kareler(bg, n)):
+        kat, a = ciz(ofs + i / FPS)
+        if a < 1:
+            kat.putalpha(kat.getchannel("A").point(lambda v: int(v * max(0, a))))
+        kare = arka.copy()
+        kare.paste(kat, (0, 0), kat)
+        p.stdin.write(kare.tobytes())
+        if i == orta_kare:
+            kare.save(GR / f"{ad}.png")
+    p.stdin.close()
+    if p.wait():
+        sys.exit("ffmpeg hatası " + ad)
+    iz.write_text(imza)
+
+
+IMZA = "v2"  # çizim kodu değişince artır ya da klipler/gr_*.mp4 sil
+
+
+def main():
+    cekimler, istatistik, isler = [], [], []
+    kullanilan_gr = set()
+    for i, liste_ in enumerate(C):
+        d = sure(i) + .45 + (15 if i == len(C) - 1 else 0)
+        paylar = [s.get("pay", 1.0) for s in liste_]
+        alt = []
+        for j, s in enumerate(liste_):
+            uz = d * paylar[j] / sum(paylar)
+            e = {}
+            if s["tur"] == "g":
+                ad = f"gr_{i:03d}_{j}"
+                isler.append((ad, s["src"], s["bg"], uz + .5, s.get("ofs", 0)))
+                kullanilan_gr.add(ad)
+                e = {"klip": ad}
+                if s["bg"]["tur"] == "p":
+                    e["icindeki"] = [s["bg"]["src"]]
+                else:
+                    e["icindeki"] = [kesit_adi(s["bg"])] if s["bg"]["tur"] == "v" else []
+                if s["src"] == "gr_secim":
+                    e["icindeki"].append("inat_coban")
+            elif s["tur"] == "v":
+                e = {"klip": kesit_adi(s), "kx": s["kx"], "ky": s["ky"], "kz": s["kz"], "kt": [s["t"], s["t"] + 24]}
+            elif s["tur"] == "m":
+                e = {"klip": s["src"]}
+            else:
+                e = {"gorsel": s["src"], "a": s["a"], "b": s["b"]}
+            for k in ("zoom", "etiket", "pay"):
+                if k in s:
+                    e[k] = s[k]
+            alt.append(e)
+            istatistik.append((i, s, uz))
+        cekimler.append({"n": 1, "gorseller": alt})
+    with mp.get_context("fork").Pool(os.cpu_count()) as h:
+        h.starmap(grafik_uret, isler, chunksize=1)
+    for f in list(KL.glob("gr_*.mp4")) + list(GR.glob("gr_*")):
+        if f.stem not in kullanilan_gr:
+            f.unlink()
+    json.dump({"not": "kurgu_kur.py üretir; elle düzenleme yerine betiği değiştir.", "cekimler": cekimler},
+              open(K / "cekimler.json", "w"), ensure_ascii=False, indent=1)
+    kunye()
+    rapor(istatistik)
+
+
+def kunye():
+    y = json.load(open(K / "gercek_kaynaklar.json"))
+    nps = {"gercek_lamar": ("Wolves: Lamar Pack (NPS, Yellowstone)", "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolfpack.htm"),
+           "gercek_tower": ("Wolf, near Tower Junction (NPS, Yellowstone)", "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolf.htm"),
+           "gercek_tasmali": ("Collared Wolf in Sagebrush (NPS, Yellowstone)", "https://www.nps.gov/yell/learn/photosmultimedia/gray-wolf-videos.htm")}
+    y = {a: b for a, b in y.items() if not a.startswith("gercek_")}
+    for p in KL.glob("*.mp4"):
+        for on, (b, s) in nps.items():
+            if p.name.startswith(on):
+                y[p.stem] = {"baslik": b, "sayfa": s, "yazar": "NPS / Neal Herbert", "lisans": "Kamu malı", "tur": "video"}
+    json.dump(y, open(K / "gercek_kaynaklar.json", "w"), ensure_ascii=False, indent=1)
+
+
+def rapor(ist):
+    toplam = sum(u for _, _, u in ist)
+    def yakin(s):
+        s = s.get("bg", s) if s["tur"] == "g" else s
+        if s["tur"] != "v":
+            return False
+        return s["src"].startswith(("px_kurt_", "px_beyaz_e")) and (s["kz"] >= 1.4 or s["src"] in ("px_kurt_g", "px_kurt_h", "px_kurt_c", "px_kurt_d", "px_kurt_j"))
+    y = sum(u for _, s, u in ist if s["tur"] != "g" and yakin(s))
+    src = {}
+    for _, s, u in ist:
+        a = s.get("bg", s)["src"]
+        src[a] = src.get(a, 0) + u
+    print(f"toplam ≈{toplam:.0f} sn, {len(ist)} plan, yakın plan (grafiksiz kurt yüzü) %{100 * y / toplam:.0f}")
+    print("en çok kullanılan:", sorted(((k, round(100 * v / toplam, 1)) for k, v in src.items()), key=lambda x: -x[1])[:5])
+    uzun = [(i, s["src"], round(u, 1)) for i, s, u in ist if u > 4.0]
+    print("4 sn üstü planlar (hareketli klip/animasyon):", len(uzun), sorted(uzun, key=lambda x: -x[2])[:12])
+
+
+if __name__ == "__main__":
+    main()
