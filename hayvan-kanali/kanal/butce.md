@@ -255,3 +255,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 27.12.2026 23:19 — T10 anne sahnesi (pati camda) MiniMax H3 R2V 24 kredi (onaylı). RET: pati camda ✅ ama görüntü bilgisayar oyunu/çizim gibi (gerçekçi değil), tüy referanstan koyu-kahve, camda başka bir kedinin hayalet yansıması, kedinin içeride mi dışarıda mı olduğu belirsiz. Toplam T10: 0,40 $ + 48 kredi.
 - 27.12.2026 23:40 — T11 find_broll 2 kredi.
 - 28.12.2026 16:49 — 20-kurt v2 seslendirme ≈0,3 $ (sahip onayı 'Evet hepsini ekle, 0,3 $ harca seslendir'): 113 cümle baştan, Gemini TTS Algenib + ayı üslubu.
+- 28.12.2026 17:40 — Anime denemesi koala ana kareler: Flux Kontext 6 × ≈0,04 $ = ≈0,24 $ (onaylı 0,3 $). Sonuç: k2, k5, k6 iyi; k3 orta; k1 (ikinci koala, kırık cam yok) ve k4 (yavru yok) RET. Tarz anime değil, 3D çıktı.
