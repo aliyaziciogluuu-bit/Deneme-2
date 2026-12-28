@@ -671,7 +671,7 @@
           ]
         },
         {
-          "yazi": "Koşmuyor, sırtını dönmüyor, dik durup sesini yükseltiyorsun; kurt çok yakınsa yüzü ona dönük yavaşça geri çekiliyorsun.",
+          "yazi": "Koşmuyor, sırtını dönmüyor, kollarını sallayıp sesini yükseltiyorsun; çok yakınsa yüzün ona dönük geri çekiliyorsun.",
           "kaynak": [
             6,
             5,
@@ -776,7 +776,7 @@
   ],
   "beyan": "Kurt görüntüleri serbest lisanslı arşivlerden alınmıştır; anlatılan vericili kurda ait değildir. Haritadaki güzergâh temsilîdir. Seslendirme yapay zekâ sesidir.",
   "ses_adi": "Algenib",
-  "uslup": "Turkish nature documentary narrator, deep, warm and confident voice, fluent and engaging pace, a little faster than calm storytelling, no long pauses, curiosity and gentle suspense on questions, natural breathing, native Istanbul Turkish",
+  "uslup": "Turkish nature documentary narrator, like a famous TV documentary voice, deep, warm, slow and confident, natural breathing, native Istanbul Turkish",
   "dogal_akis": true,
   "not": "20. video, Gustave + boz ayı yapısı (28.12.2026): gerçek olay açılışı, tahmin anı, dört iz, iki geri çağırma, karşılaşma bölümü, açılıştaki haritaya dönen epilog. Asya/Yağız/Boran çıkarıldı (gerçek vericili kurtla karışmasın; iki örnekte de kurgu aile yok). Vericili kurt yalnız haritayla anlatılır; stok görüntü 'bu kurt' diye sunulmaz. Eski sürüm: senaryo_v1.json. Sıradaki seslendirme ve çekim planı (cekimler.json) yeniden kurulmalı.",
   "bitis_sn": 15,
