@@ -668,3 +668,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 28.12.2026 10:20 — Haftalık kanal kontrolü: 7 gün planı 28.12 15:00 T11 + 18:00 yavru kuş (ara 3 sa, ders 4–5 sa'nin altında), 30.12 21:00 barınak köpek, 2.1 18:00 Gustave uzun, 3.1 ve 4.1 18:00 Gustave Shorts; çakışma yok. Konu adayları konu kartıyla T11 24 saat sonucundan sonra sunulacak. Ekran görüntüleri (Studio, TikTok, IG) istendi.
 - 28.12.2026 15:05 — T11 CQGVBIeCUc4 YouTube yayında (oEmbed 200). IG Reel 15:05'te hâlâ 'scheduled' (attempts 0); 15:35 tekrar kontrol kuruldu. Sabit yorum sahibe hatırlatıldı.
 - 28.12.2026 15:12 — T11 sabit yorum eklendi (kanal sahibi).
+- 28.12.2026 15:12 — YORUM (ayı uzun video): @Fat1h7 'Kurt' (sabit yoruma cevap). Konu sinyali: kurt. Cevap taslağı sahibe verildi.
