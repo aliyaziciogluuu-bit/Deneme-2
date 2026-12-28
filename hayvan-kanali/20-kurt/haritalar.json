@@ -41,6 +41,52 @@
    "zoom_sure": 2.4
   },
   {
+   "ad": "harita_acilis",
+   "nokta": [
+    40.34,
+    42.59
+   ],
+   "yer": "SARIKAMIŞ",
+   "alt": "KARS · TÜRKİYE",
+   "yazi_olcek": 1.8,
+   "bas": [
+    37.0,
+    37.6,
+    48.5,
+    43.4
+   ],
+   "son": [
+    39.6,
+    38.9,
+    46.0,
+    41.9
+   ],
+   "etiketler": [
+    [
+     39.15,
+     40.9,
+     "TÜRKİYE"
+    ],
+    [
+     41.55,
+     44.6,
+     "GÜRCİSTAN"
+    ],
+    [
+     40.0,
+     45.2,
+     "ERMENİSTAN"
+    ]
+   ],
+   "vurgu_ulke": [
+    "Turkey"
+   ],
+   "sure": 5.0,
+   "ses": true,
+   "zoom_sure": 2.5,
+   "nokta_an": 0.0
+  },
+  {
    "ad": "harita_gps_izi",
    "nokta": [
     40.34,

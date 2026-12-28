@@ -214,13 +214,14 @@ def kare(cfg, ul, ey, kutu, t):
             sag = x < W * S * 0.62
             ex = x + 46 * S if sag else x - 46 * S
             an = "l" if sag else "r"
-            f1, f2 = fa(66), fa(40)
+            o = cfg.get("yazi_olcek", 1.0)  # 29.12.2026 (20-kurt açılış): telefonda okunacak büyük isim kartı
+            f1, f2 = fa(66 * o), fa(40 * o)
             w1 = kd.textlength(cfg["yer"], font=f1)
             w2 = kd.textlength(cfg.get("alt", ""), font=f2)
             ww = max(w1, w2) + 52 * S
             x0 = ex - 26 * S if sag else ex - ww + 26 * S
-            kd.rounded_rectangle([x0, y - 74 * S, x0 + ww, y + 66 * S], radius=10 * S, fill=(6, 10, 18, int(200 * ea)))
-            kd.line([(x0, y - 74 * S), (x0, y + 66 * S)] if sag else [(x0 + ww, y - 74 * S), (x0 + ww, y + 66 * S)],
+            kd.rounded_rectangle([x0, y - 74 * S * o, x0 + ww, y + 66 * S * o], radius=10 * S, fill=(6, 10, 18, int(200 * ea)))
+            kd.line([(x0, y - 74 * S * o), (x0, y + 66 * S * o)] if sag else [(x0 + ww, y - 74 * S * o), (x0 + ww, y + 66 * S * o)],
                     fill=ALTIN + (int(255 * ea),), width=5 * S)
             kd.text((ex, y - 8 * S), cfg["yer"], font=f1, fill=ALTIN + (int(255 * ea),), anchor=an + "s")
             if cfg.get("alt"):

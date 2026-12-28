@@ -24,11 +24,17 @@ sen = json.load(open(K / "senaryo.json"))
 CUM = [c["yazi"] for s in sen["sahneler"] for c in s["cumleler"]]
 
 
-def sure(i):
-    p = K / "ses" / f"{i:03d}.wav"
-    if p.exists():
-        return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)]))
-    return len(CUM[i]) / 14.2
+def _sureler():
+    """video.py'nin gerçek zaman çizelgesi (sahne kayıtları, sonra_bekle, bitiş kuyruğu dahil): her cümlenin çekim süresi."""
+    sys.path.insert(0, str(KOK))
+    import video
+    c, top, _, _ = video.cizelge(K)
+    out = []
+    for i, x in enumerate(c):
+        bas = 0.0 if i == 0 else x["bas"] - c[i - 1]["ara"] / 2
+        bit = top if i == len(c) - 1 else x["bit"] + x["ara"] / 2
+        out.append(bit - bas)
+    return out
 
 
 # ---------------- kaynak kesitleri ----------------
@@ -210,14 +216,15 @@ def kesim(t):
     return im, min(1, t / .3)
 
 
-def halka(yazi="", alt="", x=W * .5, y=H * .42):
+def halka(yazi="", alt="", x=W * .5, y=H * .42, ileri=False):
     def ciz(t):
         im = yeni(); d = ImageDraw.Draw(im)
         for k in range(4):
             f = ((t + k * .45) % 1.8) / 1.8
             r = 90 + 620 * f
             d.arc([x - r, y - r, x + r, y + r], -40, 40, fill=ALTIN + (int(230 * (1 - f)),), width=14)
-            d.arc([x - r, y - r, x + r, y + r], 140, 220, fill=ALTIN + (int(230 * (1 - f)),), width=14)
+            if not ileri:
+                d.arc([x - r, y - r, x + r, y + r], 140, 220, fill=ALTIN + (int(230 * (1 - f)),), width=14)
         if yazi:
             fb = fa(72)
             gen = max(d.textlength(yazi, font=fb), d.textlength(alt, font=fi(36))) + 110
@@ -403,6 +410,16 @@ def yukari(f, dy=40):
     return ciz
 
 
+def burun_kart(t):
+    """Sol üstte küçük kart: kurt sağ yarıda, yüzü açık kalır."""
+    im = yeni(); d = ImageDraw.Draw(im)
+    kutu(d, 60, 60, 700, 330)
+    d.text((104, 70), "BİNLERCE KAT", font=fa(100), fill=ALTIN)
+    d.text((106, 210), "daha güçlü burun", font=fa(52), fill=BEYAZ)
+    d.text((106, 280), "insanınkine göre · tahmin", font=fi(30), fill=SOLUK)
+    return im, min(1, t / .35)
+
+
 # ---------------- grafik listesi ----------------
 def uyari(s1, s2=""):
     return serit([s1] + ([s2] if s2 else []), KIRMIZI, y=90, boy=92)
@@ -431,8 +448,11 @@ GRAFIK = {
     "gr_uzak": serit(["YOK DEĞİL", "UZAK DURUYOR"], y=90, boy=110),
     "gr_kars": liste("KARS'TA VERİCİLİ KURTLARIN BAZILARI", ["ARAÇ ÇARPMASI", "SİLAH"], isaret=False),
     "gr_koku": liste("BİR KOKUDAN", ["CİNSİYET", "NE YEDİĞİ", "NE ZAMAN GEÇTİĞİ"], hiz=1.2),
-    "gr_burun": serit(["BİNLERCE KAT", "insanınkinden güçlü bir burun"], boy=110, alt="tahmin"),
-    "gr_uluma1": halka("ULUMA", "haber · toprak · toplanma"),
+    "gr_burun": burun_kart,
+    "gr_tasma": isim("TASMA KAMERASI", "Alaska araştırması", x=60, y=60),
+    "gr_dalga": halka(x=W * .65, y=H * .24, ileri=True),
+    "gr_dalga2": halka(x=W * .70, y=H * .46, ileri=True),
+    "gr_uluma1": halka("ULUMA", "haber · toprak · toplanma", x=W * .76, y=H * .44, ileri=True),
     "gr_mesafe": iki("11 KM", "ORMANDA", "16 KM", "AÇIK ALANDA", alt="ULUMA NE KADAR UZAKTAN DUYULUR? (YELLOWSTONE)", y=480),
     "gr_iz": yukari(iz_kart), "gr_olcu": yukari(olcu_kart),
     "gr_tek_iz": uyari("TEK İZE BAKIP KARAR VERME", "İNSAN İZİ DE VAR MI?"),
@@ -442,7 +462,7 @@ GRAFIK = {
     "gr_38": isim("SARIKAMIŞ KURDU", "4 yaş · 38 kg", y=160),
     "gr_istanbul": serit(["İSTANBUL'DAN BÜYÜK", "dolaştığı alan"], y=40, boy=80),
     "gr_aile": aile,
-    "gr_uluma2": halka("SINIR", "idrar izi ve uluma: aileye ait toprak"),
+    "gr_uluma2": halka("SINIR", "idrar izi ve uluma: aileye ait toprak", x=W * .76, y=H * .42, ileri=True),
     "gr_aylar": yukari(aylar),
     "gr_yuva": yukari(yuva),
     "gr_nisan": rakam("NİSAN", "ORTASI", "Yellowstone'da yavrular çoğunlukla bu sırada doğar"),
@@ -479,133 +499,108 @@ def BG(spec):
 
 
 C = [
- # 0 açılış: göz göze yakın plan, başını çeviriyor
- [G("gr_kanca_1600", V("px_kurt_c", 3.0, .13, .14, 2.0, etiket="Temsilî görüntü"), pay=1.0), G("gr_isim_kuzeydoga", M("harita_sarikamis"), pay=1.1)],
+ # pay = o planın hedef süresi (sn); video.py cümle süresine oranlar
+ # 0 açılış: göz göze yakın plan, hemen ardından büyük Sarıkamış etiketli harita
+ [G("gr_kanca_1600", V("px_kurt_c", 3.0, .13, .14, 2.0, etiket="Temsilî görüntü"), pay=2.3), G("gr_isim_kuzeydoga", M("harita_acilis"), ofs=.75, pay=2.55)],
  [M("harita_gps_izi")],
- [V("gercek_lamar_surusu_a", 4.0, .58, .82, 2.5, zoom=[1.0, 1.06]), V("px_kurt_h", 5.0, .3, .25, 1.6)],
- [G("gr_edirne", M("harita_edirne_kars"))],
- [V("px_koy_b", 6.0, zoom=[1.0, 1.08]), V("px_kurt_i", 0.3, .65, .6, 1.5)],
+ [V("gercek_lamar_surusu_a", 4.0, .58, .82, 2.5, zoom=[1.0, 1.06], pay=2.4), V("px_kar_d", 7.0, zoom=[1.0, 1.1], pay=2.2)],
+ [M("harita_edirne_kars", pay=1.9), G("gr_edirne", M("harita_edirne_kars"), pay=2.75)],
+ [V("px_koy_b", 6.0, zoom=[1.0, 1.08]), V("px_koy_d", 1.0, zoom=[1.0, 1.1])],
  [M("harita_gps_donus")],
- [V("gercek_lamar_surusu_c", 0.5, .14, .88, 2.6), V("px_kurt_g", 0.5, .3, .3, 1.3), V("gercek_lamar_surusu_a", 16.0, .68, .82, 2.5)],
- [V("px_iz_a", 2.0, zoom=[1.0, 1.12]), V("px_kurt_j", 6.5, .6, .3, 1.5)],
+ [V("px_iz_a", 2.0, zoom=[1.0, 1.12]), V("px_kurt_c", 0.0, .15, .2, 1.6, etiket="Temsilî görüntü")],
  # I. gece
- [V("px_gece_b", 3.0, .5, .5, 1.8, zoom=[1.0, 1.1]), G("gr_saat", V("px_kurt_g", 14.5, .0, .2, 1.35))],
- [G("gr_saat", V("px_kurt_g", 17.0, .0, .2, 1.35)), V("px_kurt_h", 1.5, .3, .25, 1.8)],
- [V("px_kurt_i", 1.0, .65, .6, 1.3)],
- [V("px_kurt_a", 9.5, .6, .5, 1.3), V("px_koy_c", 1.0, zoom=[1.0, 1.1])],
- [G("gr_kesim", V("px_kar_b", 2.0))],
- [M("harita_bolu_duzce"), G("gr_bolu", V("px_kar_a", 4.0))],
- [G("gr_1100m", V("px_kar_c", 3.0))],
- [G("gr_uzak", V("gercek_lamar_surusu_a", 10.0, .07, .82, 2.5))],
- [G("gr_kars", V("px_yol_a", 5.0)), V("px_yol_b", 2.0, zoom=[1.0, 1.1])],
- [V("px_kurt_h", 8.0, .3, .3, 1.5)],
+ [V("px_gece_b", 3.0, .5, .5, 1.8, zoom=[1.0, 1.1], pay=1.8), V("px_gece_a", 1.0, .5, .5, 1.3, zoom=[1.0, 1.08], pay=3.1)],
+ [G("gr_saat", V("px_kurt_g", 14.5, .0, .2, 1.35)), V("px_kurt_g", 19.5, .3, .25, 2.0, zoom=[1.0, 1.08])],
+ [V("gercek_tower_a", 2.0, .45, .55, 2.4), V("px_koy_c", 1.0, zoom=[1.0, 1.1])],
+ [P("inat_italya_e", a=(.4, .55, .7), b=(.3, .5, .45), etiket="Temsilî fotoğraf"), V("px_kurt_c", 14.0, .2, .15, 1.6, etiket="Temsilî görüntü")],
+ [G("gr_kesim", V("px_kar_a", 2.0))],
+ [M("harita_bolu_duzce", pay=2.6), G("gr_bolu", V("px_yol_c", 3.0), pay=3.0)],
+ [G("gr_1100m", V("px_manzara_a", 2.0))],
+ [G("gr_kars", V("px_yol_b", 2.0)), V("px_yol_a", 5.0, zoom=[1.0, 1.1])],
+ [V("px_kurt_h", 8.0, .3, .25, 1.6, zoom=[1.0, 1.1])],
  # II. burun ve ses
- [V("px_kurt_j", 9.8, .5, .3, 1.2)],
- [V("px_kurt_i", 3.0, .65, .7, 1.5)],
- [G("gr_koku", V("px_kurt_i", 2.0, .0, .6, 1.25)), G("gr_koku", V("px_kurt_j", 13.5, .8, .7, 1.2), ofs=3.8)],
- [V("px_kurt_c", 5.5, .2, .14, 1.9), V("px_kurt_d", 4.5, .5, .2, 1.4)],
- [G("gr_burun", V("px_kurt_f", 8.0, .3, .0, 1.3)), G("gr_burun", V("px_kurt_j", 13.5, .5, .0, 1.2), ofs=2.7)],
- [V("px_kurt_j", 15.0, .5, .9, 1.4), V("px_kurt_g", 12.0, .3, .3, 1.5)],
- [G("gr_uluma1", V("px_kurt_d", 0.3, .5, .3, 1.2)), G("gr_uluma1", V("px_kurt_i", 0.5, .65, .6, 1.2), ofs=3.2), V("px_kurt_e", 2.0, .25, .35, 1.3)],
- [G("gr_mesafe", V("px_manzara_b", 8.0)), G("gr_mesafe", V("px_manzara_c", 4.0), ofs=3.8)],
- [G("gr_iz", V("px_iz_c", 3.0))],
- [G("gr_olcu", P("inat_iz_insan", a=(.43, .61, .81), b=(.43, .61, .78))), G("gr_olcu", V("px_kar_d", 1.0), ofs=3.0)],
+ [V("px_kurt_j", 6.5, .6, .3, 1.4)],
+ [V("px_kurt_j", 11.0, .4, .9, 1.25), V("px_kurt_j", 14.0, .5, 1.0, 1.7)],
+ [G("gr_koku", V("px_kurt_b", 3.0, .0, .3, 1.25), pay=3.8), G("gr_koku", V("px_kurt_f", 8.0, .0, .2, 1.25), ofs=3.8, pay=3.7)],
+ [P("inat_meksika_c", a=(.56, .6, .75), b=(.58, .66, .5), etiket="Temsilî fotoğraf")],
+ [G("gr_burun", V("px_kurt_i", 2.8, 1.0, .2, 1.2), pay=3.0), G("gr_burun", V("px_iz_c", 4.0), ofs=3.0, pay=2.3)],
+ [V("px_kurt_d", 0.3, .5, .3, 1.2), V("px_kar_d", 9.0, zoom=[1.0, 1.1])],
+ # 22: cümle ≈8,4 sn, ardından uluma: baş havada kurt tam uluma sesinde girer
+ [V("gercek_lamar_surusu_a", 16.0, .68, .82, 2.5, pay=2.8), G("gr_uluma1", V("px_kurt_d", 9.5, .5, .2, 1.3), pay=2.8), V("gercek_lamar_surusu_a", 22.0, .6, .82, 2.0, zoom=[1.0, 1.08], pay=2.6), G("gr_dalga", V("px_kurt_uluma", 0.0, .8, .2, 1.25), pay=2.3)],
+ [V("px_kurt_uluma", 2.2, .8, .2, 1.45, etiket="Temsilî görüntü", pay=2.15), G("gr_mesafe", V("px_manzara_b", 8.0), pay=3.3), G("gr_mesafe", V("px_manzara_a", 4.0), ofs=3.3, pay=3.3)],
+ [V("px_iz_c", 1.0, zoom=[1.0, 1.12]), V("px_iz_b", 2.0, zoom=[1.0, 1.1])],
+ [P("inat_iz_insan", a=(.55, .55, .7), b=(.55, .55, .58), pay=2.6), G("gr_olcu", V("px_kar_d", 1.0), pay=3.25)],
  [P("inat_iz_kopek", a=(.45, .55, 1.0), b=(.45, .5, .78), etiket="Köpek izi")],
- [G("gr_tek_iz", V("px_iz_c", 7.0)), V("px_iz_c", 9.5, etiket="Temsilî görüntü")],
+ [P("inat_iz_insan", a=(.43, .61, .95), b=(.43, .61, .78), pay=2.9), G("gr_tek_iz", V("px_iz_c", 7.0), pay=2.9)],
  # III. geniş topraklar
- [V("px_kar_b", 12.0), V("gercek_lamar_surusu_c", 9.0, .14, .84, 2.6)],
- [G("gr_428", V("px_manzara_a", 2.0)), G("gr_428", V("px_kurt_e", 4.0, .0, .4, 1.3), ofs=2.8)],
- [G("gr_alanlar", V("px_manzara_c", 20.0)), V("gercek_lamar_surusu_c", 8.0, .14, .84, 2.6)],
- [G("gr_dortiz", V("px_kurt_g", 20.5, .0, .2, 1.4)), G("gr_dortiz", V("px_kar_d", 3.0), ofs=3.8)],
- [G("gr_38", M("harita_gps_donus"))],
- [G("gr_istanbul", M("harita_gps_donus"))],
+ [V("px_kar_c", 0.5), V("gercek_lamar_surusu_b", 1.0, .15, .75, 2.2, zoom=[1.0, 1.08])],
+ [G("gr_428", V("px_manzara_a", 7.0)), V("gercek_lamar_surusu_b", 5.0, .2, .8, 2.6)],
+ [G("gr_alanlar", V("px_manzara_c", 20.0), pay=3.5), V("gercek_lamar_surusu_b", 8.0, .1, .7, 1.8, zoom=[1.0, 1.1], pay=2.9)],
+ [G("gr_38", M("harita_gps_donus"), pay=2.4), V("px_kurt_h", 4.0, .35, .25, 1.4, etiket="Temsilî görüntü", pay=2.3)],
+ [G("gr_istanbul", M("harita_gps_izi"), pay=2.6), V("px_koy_c", 5.0, zoom=[1.0, 1.1], pay=2.1)],
  # IV. aile
- [V("px_kurt_a", 0.3, .5, .5, 1.0), V("gercek_lamar_surusu_c", 12.0, .14, .8, 2.6)],
- [V("gercek_lamar_surusu_c", 3.0, .14, .88, 2.6, zoom=[1.0, 1.06])],
- [V("gercek_lamar_surusu_c", 4.0, .14, .88, 2.6), G("gr_aile", V("px_kurt_a", 0.3))],
- [G("gr_aile", V("px_kurt_a", 0.8, .5, .5, 1.04))],
- [V("px_kurt_i", 3.0, .7, .6, 1.4), V("px_kar_d", 9.0)],
- [G("gr_uluma2", V("px_kurt_a", 4.0, .3, .5, 1.3)), G("gr_uluma2", V("px_manzara_b", 20.0), ofs=3.8)],
+ [V("gercek_lamar_surusu_c", 12.0, .14, .8, 2.6), P("inat_meksika_b", a=(.5, .45, 1.0), b=(.45, .4, .82), etiket="Meksika kurtları · temsilî")],
+ [P("inat_meksika_g", a=(.5, .5, 1.0), b=(.45, .45, .84), etiket="Temsilî fotoğraf")],
+ [P("inat_meksika_e", a=(.5, .5, 1.0), b=(.48, .42, .8), etiket="Temsilî fotoğraf", pay=2.9), G("gr_aile", V("px_kurt_a", 0.3), pay=3.0), P("inat_meksika_i", a=(.55, .5, 1.0), b=(.55, .48, .84), etiket="Temsilî fotoğraf", pay=2.8)],
+ [P("inat_meksika_d", a=(.5, .55, 1.0), b=(.45, .5, .84), etiket="Temsilî fotoğraf"), P("inat_meksika_b", a=(.4, .42, .66), b=(.38, .4, .54), etiket="Temsilî fotoğraf")],
+ [V("gercek_tower_a", 8.0, .5, .55, 2.0), V("px_kurt_a", 9.5, .1, .3, 1.5)],
+ [G("gr_uluma2", V("px_kurt_e", 2.0, .0, .3, 1.2), pay=2.8), G("gr_uluma2", V("px_manzara_b", 20.0), ofs=2.8, pay=2.8), V("px_manzara_d", 1.0, zoom=[1.0, 1.1], pay=2.7)],
  [V("px_gece_c", 1.0, .5, .5, 1.8, zoom=[1.0, 1.1])],
- [G("gr_aylar", V("px_kar_a", 12.0)), G("gr_aylar", V("px_kar_a", 16.0, .5, .5, 1.2), ofs=3.8)],
- [V("px_kar_c", 0.5)],
- [P("inat_yavru_oyun", a=(.62, .55, .8), b=(.6, .55, .62))],
- [V("px_kurt_i", 4.5, .7, .6, 1.3)],
- [G("gr_yuva", V("px_kar_d", 12.0))],
- [V("px_manzara_e", 3.0), G("gr_nisan", V("px_manzara_e", 20.0))],
- [G("gr_goz_kapali", V("px_kar_d", 5.0))],
- [G("gr_12gun", P("inat_yavru_oyun", a=(.6, .5, .9), b=(.62, .52, .78)))],
- [V("px_kurt_h", 1.0, .3, .25, 1.8)],
- [G("gr_goz_mavi", V("px_manzara_e", 8.0)), G("gr_goz_mavi", V("px_kar_d", 1.0), ofs=3.8)],
- [G("gr_goz_sari", V("px_kar_d", 14.0)), V("px_kurt_c", 18.0, .2, .12, 2.2)],
- [V("px_kurt_e", 4.0, .2, .4, 1.3), P("inat_yavru_oyun", a=(.45, .55, .9), b=(.4, .55, .72))],
- [V("px_manzara_a", 2.0, zoom=[1.0, 1.1]), V("px_kurt_g", 6.0, .3, .3, 1.3)],
- [V("px_kurt_j", 1.0, .6, .35, 1.3)],
- [P("inat_yavru_oyun", a=(.5, .55, 1.0), b=(.55, .55, .8)), V("px_kurt_a", 1.5, .2, .6, 1.4)],
- [V("px_kurt_b", 6.0, .35, .4, 1.3, etiket="Temsilî görüntü"), V("px_kar_a", 19.0, zoom=[1.0, 1.1])],
- [P("inat_yavru_oyun", a=(.55, .55, .95), b=(.6, .55, .8), etiket="Temsilî fotoğraf")],
- [G("gr_tahmin", V("px_kurt_f", 5.0, .3, .0, 1.2))],
- [G("gr_sut", P("inat_yavru_oyun", a=(.55, .55, 1.0), b=(.6, .55, .85)))],
- [V("px_kurt_f", 1.0, .2, .8, 1.4), V("px_kurt_a", 2.0, .2, .6, 1.3)],
- [P("inat_yavru_oyun", a=(.3, .55, .65), b=(.35, .55, .52))],
- [G("gr_4yavru", V("gercek_lamar_surusu_c", 1.0, .14, .68, 2.6)), G("gr_4yavru", V("px_manzara_b", 15.0), ofs=3.8)],
+ [G("gr_aylar", V("px_kar_a", 12.0)), G("gr_aylar", V("px_kar_c", 3.0), ofs=3.8)],
+ [G("gr_nisan", V("px_manzara_e", 20.0), pay=2.7), P("inat_in_b", a=(.5, .68, 1.0), b=(.48, .72, .8), etiket="Kurt yuvası · temsilî", pay=2.4)],
+ [P("inat_in_a", a=(.5, .55, 1.0), b=(.55, .58, .62), etiket="Kurt yuvası · Montana"), P("inat_in_b", a=(.47, .74, .75), b=(.45, .73, .58), etiket="Temsilî fotoğraf")],
+ [G("gr_tasma", P("inat_italya_b", a=(.62, .58, .72), b=(.63, .57, .62)), pay=3.1), P("inat_meksika_d", a=(.5, .5, 1.0), b=(.55, .48, .86), etiket="Temsilî fotoğraf", pay=3.0)],
+ [P("inat_yavru_oyun", a=(.5, .55, .95), b=(.56, .56, .8), etiket="Temsilî fotoğraf", pay=2.4), P("inat_yavru_oyun", a=(.6, .56, .68), b=(.64, .57, .54), etiket="Temsilî fotoğraf", pay=2.8)],
+ [P("inat_in_a", a=(.5, .62, .9), b=(.55, .66, .7), etiket="Temsilî fotoğraf")],
+ [G("gr_4yavru", V("px_manzara_d", 4.0)), G("gr_4yavru", V("px_manzara_b", 15.0), ofs=2.9)],
  # V. büyüme
- [P("inat_yavru_oyun", a=(.45, .52, 1.0), b=(.5, .55, .82)), V("px_manzara_b", 27.0)],
+ [P("inat_italya_d", a=(.45, .6, .85), b=(.33, .62, .45), etiket="Temsilî fotoğraf")],
  [V("px_manzara_c", 30.0)],
- [V("gercek_lamar_surusu_c", 16.0, .15, .76, 2.5), V("px_kurt_i", 4.0, .6, .6, 1.3)],
- [G("gr_uluma3", V("px_manzara_c", 42.0)), G("gr_uluma3", V("gercek_lamar_surusu_c", 13.0, .14, .78, 2.6), ofs=3.8)],
+ [V("gercek_lamar_surusu_c", 16.0, .15, .76, 2.5), V("px_geyik_c", 4.0, .3, .7, 1.3)],
+ [G("gr_uluma3", V("px_manzara_c", 42.0)), G("gr_uluma3", V("px_koy_a", 9.0), ofs=3.0)],
  [V("px_geyik_b", 2.0, .9, .5, 1.3), V("px_geyik_c", 1.0, .3, .7, 1.5)],
- [V("px_kurt_h", 9.0, .3, .25, 1.4), V("gercek_lamar_surusu_c", 12.0, .14, .8, 2.6)],
  # VI. yola çıkan genç
- [G("gr_2yas", V("px_kurt_i", 1.5, .3, .6, 1.2))],
- [V("px_kurt_h", 12.0, .3, .25, 1.6)],
- [V("px_kurt_a", 0.3, .2, .5, 1.25)],
- [V("px_kurt_e", 9.0, .2, .4, 1.4), V("px_yol_c", 1.0)],
- [V("px_kurt_c", 12.0, .2, .14, 1.8), V("px_kurt_f", 3.0, .7, .7, 1.6)],
- [V("px_yol_c", 6.0, zoom=[1.0, 1.1]), V("px_koy_a", 3.0)],
- [V("px_kurt_a", 0.3, .3, .5, 1.15), V("gercek_lamar_surusu_c", 0.5, .14, .88, 2.6)],
+ [G("gr_2yas", P("inat_italya_a", a=(.45, .55, 1.0), b=(.47, .55, .94)), pay=3.0), V("px_yol_c", 1.0, pay=2.0)],
+ [V("px_kurt_h", 11.0, .35, .2, 2.2)],
+ [V("px_kurt_a", 2.0, .15, .35, 1.7)],
+ [P("inat_italya_c", a=(.55, .5, .8), b=(.6, .5, .56), etiket="Temsilî fotoğraf"), V("px_yol_c", 6.0, zoom=[1.0, 1.1])],
+ [V("px_kurt_e", 9.0, .2, .3, 1.4, etiket="Temsilî görüntü"), P("inat_meksika_f", a=(.6, .55, .9), b=(.62, .5, .74), etiket="Temsilî fotoğraf")],
+ [V("px_koy_a", 3.0, zoom=[1.0, 1.08]), V("px_koy_d", 4.0, zoom=[1.0, 1.1])],
+ [V("gercek_lamar_surusu_c", 9.0, .14, .84, 2.6), P("inat_italya_b", a=(.6, .6, .62), b=(.62, .6, .5), etiket="Temsilî fotoğraf")],
+ [G("gr_tahmin", V("px_yol_b", 4.0))],
  [G("gr_48", V("px_kar_b", 18.0))],
- [V("px_geyik_c", 4.5, .35, .7, 1.4), V("px_kurt_a", 4.5, .2, .5, 1.3)],
- [G("gr_uluma3", V("px_kurt_e", 11.5, .2, .4, 1.3)), V("px_kurt_j", 14.0, .6, .8, 1.3)],
- [V("px_koy_d", 1.0, zoom=[1.0, 1.1]), V("px_kurt_g", 8.0, .2, .2, 1.6)],
- [M("harita_alpler")],
- [M("harita_alpler"), G("gr_66", V("px_manzara_c", 12.0))],
- [G("gr_517", V("px_kar_c", 5.0))],
- [G("gr_meksika", V("px_manzara_c", 47.0)), V("px_yol_a", 30.0)],
- [G("gr_donus", V("px_yol_a", 60.0))],
- [V("px_kurt_f", 0.3, .2, .8, 1.2)],
- [V("px_kurt_b", 1.0, .4, .4, 1.3)],
- [G("gr_yas", V("px_kurt_d", 9.0, .5, 1.0, 1.25)), V("px_kurt_b", 12.0, .4, .4, 1.1)],
- [V("gercek_tasmali_kurt", 11.5, .5, .85, 2.6, etiket="Yellowstone · tasmalı kurt"), V("gercek_lamar_surusu_a", 4.0, .58, .82, 2.5)],
- [V("px_kurt_a", 0.3, .2, .4, 1.5)],
- [V("px_kurt_b", 18.0, .4, .4, 1.15), V("px_yol_b", 9.0)],
- [V("px_kurt_j", 6.3, .65, .35, 1.3)],
+ [V("px_geyik_a", 9.0, zoom=[1.0, 1.1]), V("gercek_tasmali_kurt", 2.0, .5, .7, 2.2, etiket="Yellowstone · tasmalı kurt")],
+ [V("px_gece_d", 1.0, .5, .5, 1.3, pay=1.2), V("px_kurt_g", 8.0, .2, .2, 1.6, pay=2.4)],
+ # 63: sesli kurt (ağzı açık) + ses halkaları; "derde sokar": sürünün yanında kurt
+ [G("gr_dalga2", V("px_kurt_d", 1.5, .0, .25, 1.25), pay=2.8), P("inat_meksika_f", a=(.6, .55, .85), b=(.66, .48, .62), etiket="Temsilî fotoğraf", pay=2.6), V("px_koyun_b", 2.0, zoom=[1.0, 1.1], pay=2.8)],
+ [V("px_yol_a", 30.0)],
+ [M("harita_alpler", pay=2.8), P("inat_italya_c", a=(.55, .5, 1.0), b=(.58, .5, .85), etiket="İtalya kurdu · temsilî", pay=2.6), G("gr_66", P("inat_italya_a", a=(.45, .52, 1.0), b=(.46, .52, .93)), pay=2.9)],
+ [G("gr_517", V("px_kar_c", 1.0))],
+ [P("inat_meksika_a", a=(.45, .55, .9), b=(.4, .52, .66), etiket="Meksika kurdu · temsilî"), G("gr_meksika", V("px_iz_b", 2.0))],
+ [G("gr_donus", V("px_yol_a", 60.0), pay=2.7), P("inat_meksika_a", a=(.55, .55, 1.0), b=(.48, .5, .82), etiket="Meksika kurdu · temsilî", pay=2.5)],
+ [V("px_kurt_f", 0.3, .2, .6, 1.2)],
+ [V("px_kurt_b", 21.5, .4, .4, 1.3)],
+ [G("gr_yas", V("px_manzara_e", 8.0), pay=3.7), G("gr_yas", V("px_koy_d", 2.0), ofs=3.7, pay=3.7)],
+ [V("gercek_tasmali_kurt", 11.5, .5, .85, 2.6, etiket="Yellowstone · tasmalı kurt"), V("gercek_kurt_bozayi", 2.0, .5, .5, 2.0)],
+ [P("inat_meksika_e", a=(.32, .42, .62), b=(.36, .4, .5), etiket="Temsilî fotoğraf")],
+ [V("px_kurt_b", 12.0, .4, .4, 1.2), V("px_yol_b", 9.0)],
+ [V("px_iz_a", 8.0, zoom=[1.0, 1.1])],
  # VII. karşılaşırsan
- [V("px_iz_a", 8.0), V("px_kurt_e", 0.5, .1, .4, 1.2)],
- [G("gr_kacma", V("px_kurt_j", 13.5, .6, .2, 1.15))],
- [G("gr_dik", V("px_kurt_e", 6.0, .9, .5, 1.0)), G("gr_dik", V("px_iz_a", 13.0), ofs=3.8)],
- [G("gr_cocuk", V("px_iz_a", 17.0))],
- [G("gr_besleme", V("px_kurt_c", 24.0, 1.0, .3, 1.3))],
- [G("gr_haber", V("px_kurt_f", 11.0, .5, .0, 1.2)), G("gr_haber", V("px_yol_b", 4.0), ofs=2.6)],
- [V("px_kurt_f", 11.0, .2, .8, 1.5), V("px_koy_b", 1.0, zoom=[1.0, 1.1])],
- [V("gercek_lamar_surusu_c", 6.0, .14, .84, 2.6), V("px_kurt_d", 12.0, .5, .25, 1.3)],
- [V("px_kurt_d", 6.0, .6, .25, 1.6)],
- [G("gr_isirik", V("px_kar_a", 2.0)), G("gr_isirik", V("px_kar_c", 2.0), ofs=3.8)],
+ [G("gr_kacma", V("px_kurt_e", 6.0, .2, .9, 1.25))],
+ [G("gr_dik", V("px_kurt_f", 5.0, .0, .2, 1.2), pay=3.3), G("gr_dik", V("px_iz_a", 13.0), ofs=3.3, pay=3.2), G("gr_cocuk", V("px_iz_b", 6.0), pay=3.1)],
+ [G("gr_besleme", P("inat_meksika_h", a=(.5, .5, 1.0), b=(.5, .42, .74))), V("px_koyun_c", 1.0, zoom=[1.0, 1.1])],
+ [G("gr_isirik", V("px_kar_a", 2.0)), G("gr_isirik", V("px_koyun_d", 8.0), ofs=3.4)],
  # epilog
  [M("harita_sarikamis")],
  [M("harita_gps_izi")],
- [V("gercek_lamar_surusu_a", 16.0, .68, .82, 2.5, zoom=[1.0, 1.06])],
- [G("gr_dortiz2", V("px_kurt_h", 10.0, .0, .3, 1.35)), G("gr_dortiz2", V("gercek_lamar_surusu_c", 14.0, .15, .77, 2.5), ofs=3.8)],
- [V("px_kurt_e", 13.0, .5, .4, 1.1), P("inat_ayi", a=(.55, .55, .9), b=(.62, .45, .6)), P("inat_vasak", a=(.4, .5, .9), b=(.3, .4, .62))],
- [V("px_kurt_c", 1.8, .13, .14, 2.0)],
- [V("px_kar_d", 6.0), V("gercek_lamar_surusu_c", 18.0, .16, .76, 2.5)],
- [G("gr_secim", V("px_kar_b", 6.0)), G("gr_secim", V("px_kar_b", 10.0, .5, .5, 1.1), ofs=3.8)],
- [G("gr_komsu", V("px_kurt_j", 13.0, .5, .0, 1.1)), V("px_kar_c", 1.0), V("px_manzara_b", 1.0), V("px_manzara_c", 35.0), V("px_manzara_a", 7.0), V("px_kar_a", 8.0)],
+ [P("inat_italya_e", a=(.45, .55, 1.0), b=(.27, .48, .5), etiket="Temsilî fotoğraf")],
+ [G("gr_dortiz2", V("px_gece_a", 3.0), pay=3.9), G("gr_dortiz2", V("gercek_kurt_bozayi", 10.0, .5, .5, 1.8), ofs=3.9, pay=3.9), G("gr_dortiz2", V("gercek_tasmali_kurt", 8.0, .5, .8, 2.2), ofs=7.8, pay=3.85)],
+ [V("gercek_kurt_bozayi", 2.0, .5, .5, 2.0, etiket="Yellowstone · kurt ve boz ayı"), P("inat_ayi", a=(.55, .55, .9), b=(.62, .45, .6)), P("inat_vasak", a=(.4, .5, .9), b=(.3, .4, .62))],
+ [P("inat_meksika_c", a=(.56, .52, .86), b=(.57, .47, .58), etiket="Temsilî fotoğraf")],
+ [P("inat_italya_d", a=(.5, .55, 1.0), b=(.36, .62, .62), etiket="Temsilî fotoğraf")],
+ [G("gr_secim", V("px_kar_b", 4.0)), G("gr_secim", V("px_kar_b", 10.0, .5, .5, 1.1), ofs=2.9)],
+ [G("gr_komsu", P("inat_meksika_g", a=(.5, .55, .95), b=(.45, .5, .84))), V("px_manzara_d", 6.0), V("px_koy_c", 2.0), V("px_koyun_d", 3.0), V("px_koy_b", 1.0, zoom=[1.0, 1.1]), V("px_gece_b", 8.0, .5, .5, 1.3, zoom=[1.0, 1.1])],
 ]
-# 29.12.2026 v3 (denetim RET): 25 cümle silindi, tahmin sorusu (eski 60) cevabın önüne taşındı.
-# Planlar eski cümle numarasıyla yazılı; aşağıdaki sıra yeni senaryoya eşler.
-SIRA = [0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 48, 55, 57, 59, 63, 64, 65, 66, 67, 68, 69, 71, 72, 73, 74, 75, 76, 77, 60, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 95, 96, 100, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112]
-C = [C[i] for i in SIRA]
 assert len(C) == len(CUM), (len(C), len(CUM))
 
 
@@ -675,14 +670,26 @@ def grafik_uret(ad, gad, bg, uz, ofs):
     iz.write_text(imza)
 
 
-IMZA = "v2"  # çizim kodu değişince artır ya da klipler/gr_*.mp4 sil
+IMZA = "v3"  # çizim kodu değişince artır ya da klipler/gr_*.mp4 sil
+
+
+def uluma_klibi():
+    """px_kurt_i'nin başı havada anı (0,55–1,75 sn) 2,2x yavaşlatılmış + geri sarımlı: footage/px_kurt_uluma.mp4 (git dışı)."""
+    hedef = F / "px_kurt_uluma.mp4"
+    if not hedef.exists():
+        subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(F / "px_kurt_i.mp4"), "-filter_complex",
+                        "[0:v]split[a][b];[a]trim=0.55:1.75,setpts=(PTS-STARTPTS)*2.2[x];[b]trim=1.0:1.75,setpts=PTS-STARTPTS,reverse,"
+                        "setpts=(PTS-STARTPTS)*2.6[y];[x][y]concat=n=2:v=1,minterpolate=fps=30:mi_mode=blend[v]",
+                        "-map", "[v]", "-an", "-c:v", "libx264", "-crf", "17", "-pix_fmt", "yuv420p", str(hedef)], check=True)
 
 
 def main():
+    uluma_klibi()
     cekimler, istatistik, isler = [], [], []
+    SURE = _sureler()
     kullanilan_gr = set()
     for i, liste_ in enumerate(C):
-        d = sure(i) + .45 + (15 if i == len(C) - 1 else 0)
+        d = SURE[i]
         paylar = [s.get("pay", 1.0) for s in liste_]
         alt = []
         for j, s in enumerate(liste_):
