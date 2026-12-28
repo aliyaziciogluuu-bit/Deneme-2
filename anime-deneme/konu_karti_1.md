@@ -22,3 +22,8 @@ Hikâye: fırtınalı kış gecesi, köy evi. Pencere camı kırılır, kar ve r
 | 13 | Başlık | "Fırtına Gecesi Bu Eski Oyuncak Ne Yaptı? 🥺" | ✅ |
 
 Maliyet tahmini: ana kareler ≈0,3 $; video 6–8 sahne ≈150–200 vidIQ kredisi ya da Veo ≈5–8 $. Harcama ayrı onayla.
+
+## Karakter değişikliği (28.12.2026 17:37)
+Sahip: "Karakter bu olsun" (fotoğraf: nane yeşili, uykulu gözlü pelüş koala). Referans yalnız oyuncak kırpılarak alındı (anime-deneme/referans/koala_ref.jpg); bebek/yüz hiçbir dış servise gitmez, videoda bebek yok.
+Hikâye uyarlaması: Pamuk kuzu yerine pelüş koala. Fedakârlık: ipliğini çözmek yerine gövdesiyle camı kapatıp yavruyu sarar; sabah ıslanmış, dikişi açılmış; çocuğun elleri onu diker.
+Not: oyuncak ticari bir ürün olabilir; birebir kopya yerine kendi sürümümüz (aynı renk ve uykulu gözler + küçük kırmızı atkı/yama) önerildi.

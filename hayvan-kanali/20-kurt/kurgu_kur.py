@@ -571,7 +571,7 @@ C = [
  [P("inat_yavru_oyun", a=(.5, .55, 1.0), b=(.55, .55, .8)), V("px_kurt_a", 1.5, .2, .6, 1.4)],
  [V("px_beyaz_d", 3.0, .4, .5, 1.2, etiket="Temsilî görüntü"), V("px_kar_a", 19.0, zoom=[1.0, 1.1])],
  [P("inat_yavru_oyun", a=(.7, .57, .55), b=(.68, .57, .45), etiket="Temsilî fotoğraf")],
- [G("gr_tahmin", V("px_kurt_b", 21.0))],
+ [G("gr_tahmin", V("px_kurt_b", 21.0, .5, .0, 1.3))],
  [G("gr_sut", V("px_beyaz_c", 5.0, .5, .7, 1.2))],
  [V("px_beyaz_c", 9.0, .6, .6, 1.4), P("inat_yavru_cayir", a=(.5, .55, 1.0), b=(.55, .5, .75))],
  [P("inat_yavru_oyun", a=(.3, .55, .65), b=(.35, .55, .52))],
@@ -609,11 +609,11 @@ C = [
  [V("px_kurt_j", 6.3, .65, .35, 1.3)],
  # VII. karşılaşırsan
  [V("px_iz_a", 8.0), V("px_kurt_e", 0.5, .1, .4, 1.2)],
- [G("gr_kacma", V("px_kurt_h", 6.0, .3, .5, 1.0))],
+ [G("gr_kacma", V("px_kurt_h", 6.0, .3, .0, 1.25))],
  [G("gr_dik", V("px_kurt_e", 6.0, .9, .5, 1.0)), G("gr_dik", V("px_iz_a", 13.0), ofs=3.8)],
  [G("gr_cocuk", V("px_iz_a", 17.0))],
  [G("gr_besleme", V("px_kurt_c", 24.0, .5, .5, 1.0))],
- [G("gr_haber", V("px_kurt_g", 23.0)), G("gr_haber", V("px_yol_b", 4.0), ofs=2.6)],
+ [G("gr_haber", V("px_kurt_g", 23.0, .5, .0, 1.3)), G("gr_haber", V("px_yol_b", 4.0), ofs=2.6)],
  [V("px_kurt_f", 11.0, .2, .8, 1.5), V("px_koy_b", 1.0, zoom=[1.0, 1.1])],
  [V("gercek_lamar_surusu_c", 6.0, .2, .85, 1.8), V("px_kurt_d", 12.0, .5, .25, 1.3)],
  [V("px_kurt_d", 6.0, .6, .25, 1.6)],
@@ -736,13 +736,35 @@ def main():
         cekimler.append({"n": 1, "gorseller": alt})
     with mp.get_context("fork").Pool(os.cpu_count()) as h:
         h.starmap(grafik_uret, isler, chunksize=1)
-    for f in list(KL.glob("gr_*.mp4")) + list(GR.glob("gr_*")):
+    for f in list(KL.glob("gr_*.mp4")) + list(GR.glob("gr_*")):  # eski grafikler
         if f.stem not in kullanilan_gr:
             f.unlink()
     json.dump({"not": "kurgu_kur.py üretir; elle düzenleme yerine betiği değiştir.", "cekimler": cekimler},
               open(K / "cekimler.json", "w"), ensure_ascii=False, indent=1)
     kunye()
+    pafta()
     rapor(istatistik)
+
+
+def pafta():
+    """Harita son kareleri + her grafik türünden bir kare → grafik/pafta_grafik_N.jpg"""
+    for m in KL.glob("harita_*.mp4"):
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-sseof", "-0.2", "-i", str(m), "-frames:v", "1", "-update", "1", str(GR / f"{m.stem}.png")], check=True)
+    sec, gorulen = [], set()
+    for i, l in enumerate(C):
+        for j, sp in enumerate(l):
+            if sp["tur"] == "g" and sp["src"] not in gorulen:
+                gorulen.add(sp["src"])
+                sec.append((f"c{i} {sp['src']}", GR / f"gr_{i:03d}_{j}.png"))
+    sec += [(m.stem, m) for m in sorted(GR.glob("harita_*.png"))]
+    for n in range(0, len(sec), 24):
+        S = Image.new("RGB", (1920, 6 * 292), "white")
+        d = ImageDraw.Draw(S)
+        for k, (ad, yol) in enumerate(sec[n:n + 24]):
+            x, y = (k % 4) * 480, (k // 4) * 292
+            S.paste(Image.open(yol).convert("RGB").resize((476, 268)), (x, y))
+            d.text((x + 6, y + 270), ad, fill="black", font=fi(16))
+        S.save(GR / f"pafta_grafik_{n // 24 + 1}.jpg", quality=85)
 
 
 def kunye():

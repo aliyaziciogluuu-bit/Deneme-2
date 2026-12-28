@@ -55,13 +55,6 @@
   "lisans": "Kamu malı",
   "tur": "video"
  },
- "gercek_tower_b": {
-  "baslik": "Wolf, near Tower Junction (NPS, Yellowstone)",
-  "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolf.htm",
-  "yazar": "NPS / Neal Herbert",
-  "lisans": "Kamu malı",
-  "tur": "video"
- },
  "gercek_lamar_surusu_a_3": {
   "baslik": "Wolves: Lamar Pack (NPS, Yellowstone)",
   "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolfpack.htm",
@@ -83,16 +76,16 @@
   "lisans": "Kamu malı",
   "tur": "video"
  },
- "gercek_tower_a__000_16_5050": {
-  "baslik": "Wolf, near Tower Junction (NPS, Yellowstone)",
-  "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolf.htm",
+ "gercek_lamar_surusu_a__160_20_5090": {
+  "baslik": "Wolves: Lamar Pack (NPS, Yellowstone)",
+  "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolfpack.htm",
   "yazar": "NPS / Neal Herbert",
   "lisans": "Kamu malı",
   "tur": "video"
  },
- "gercek_tower_a_2": {
-  "baslik": "Wolf, near Tower Junction (NPS, Yellowstone)",
-  "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolf.htm",
+ "gercek_lamar_surusu_b__005_20_3080": {
+  "baslik": "Wolves: Lamar Pack (NPS, Yellowstone)",
+  "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolfpack.htm",
   "yazar": "NPS / Neal Herbert",
   "lisans": "Kamu malı",
   "tur": "video"
@@ -100,13 +93,6 @@
  "gercek_lamar_surusu_c__160_16_3085": {
   "baslik": "Wolves: Lamar Pack (NPS, Yellowstone)",
   "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolfpack.htm",
-  "yazar": "NPS / Neal Herbert",
-  "lisans": "Kamu malı",
-  "tur": "video"
- },
- "gercek_tower_b__115_22_6080": {
-  "baslik": "Wolf, near Tower Junction (NPS, Yellowstone)",
-  "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolf.htm",
   "yazar": "NPS / Neal Herbert",
   "lisans": "Kamu malı",
   "tur": "video"
@@ -125,6 +111,13 @@
   "lisans": "Kamu malı",
   "tur": "video"
  },
+ "gercek_lamar_surusu_b__070_20_6080": {
+  "baslik": "Wolves: Lamar Pack (NPS, Yellowstone)",
+  "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolfpack.htm",
+  "yazar": "NPS / Neal Herbert",
+  "lisans": "Kamu malı",
+  "tur": "video"
+ },
  "gercek_lamar_surusu_c__005_20_1590": {
   "baslik": "Wolves: Lamar Pack (NPS, Yellowstone)",
   "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolfpack.htm",
@@ -133,6 +126,13 @@
   "tur": "video"
  },
  "gercek_lamar_surusu_a": {
+  "baslik": "Wolves: Lamar Pack (NPS, Yellowstone)",
+  "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolfpack.htm",
+  "yazar": "NPS / Neal Herbert",
+  "lisans": "Kamu malı",
+  "tur": "video"
+ },
+ "gercek_lamar_surusu_c__140_15_3085": {
   "baslik": "Wolves: Lamar Pack (NPS, Yellowstone)",
   "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolfpack.htm",
   "yazar": "NPS / Neal Herbert",
@@ -174,6 +174,13 @@
   "lisans": "Kamu malı",
   "tur": "video"
  },
+ "gercek_lamar_surusu_a__040_20_2090": {
+  "baslik": "Wolves: Lamar Pack (NPS, Yellowstone)",
+  "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolfpack.htm",
+  "yazar": "NPS / Neal Herbert",
+  "lisans": "Kamu malı",
+  "tur": "video"
+ },
  "gercek_tasmali_kurt__115_26_5085": {
   "baslik": "Collared Wolf in Sagebrush (NPS, Yellowstone)",
   "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/gray-wolf-videos.htm",
@@ -181,16 +188,9 @@
   "lisans": "Kamu malı",
   "tur": "video"
  },
- "gercek_tower_a__070_18_5555": {
-  "baslik": "Wolf, near Tower Junction (NPS, Yellowstone)",
-  "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolf.htm",
-  "yazar": "NPS / Neal Herbert",
-  "lisans": "Kamu malı",
-  "tur": "video"
- },
- "gercek_tower_b__015_20_2580": {
-  "baslik": "Wolf, near Tower Junction (NPS, Yellowstone)",
-  "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolf.htm",
+ "gercek_lamar_surusu_a__100_20_7090": {
+  "baslik": "Wolves: Lamar Pack (NPS, Yellowstone)",
+  "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolfpack.htm",
   "yazar": "NPS / Neal Herbert",
   "lisans": "Kamu malı",
   "tur": "video"
@@ -216,9 +216,9 @@
   "lisans": "Kamu malı",
   "tur": "video"
  },
- "gercek_tower_b__095_20_5075": {
-  "baslik": "Wolf, near Tower Junction (NPS, Yellowstone)",
-  "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolf.htm",
+ "gercek_lamar_surusu_c__090_18_2090": {
+  "baslik": "Wolves: Lamar Pack (NPS, Yellowstone)",
+  "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolfpack.htm",
   "yazar": "NPS / Neal Herbert",
   "lisans": "Kamu malı",
   "tur": "video"
@@ -258,13 +258,6 @@
   "lisans": "Kamu malı",
   "tur": "video"
  },
- "gercek_tower_b_2": {
-  "baslik": "Wolf, near Tower Junction (NPS, Yellowstone)",
-  "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolf.htm",
-  "yazar": "NPS / Neal Herbert",
-  "lisans": "Kamu malı",
-  "tur": "video"
- },
  "gercek_lamar_surusu_c__080_20_2585": {
   "baslik": "Wolves: Lamar Pack (NPS, Yellowstone)",
   "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolfpack.htm",
@@ -279,13 +272,6 @@
   "lisans": "Kamu malı",
   "tur": "video"
  },
- "gercek_tower_a": {
-  "baslik": "Wolf, near Tower Junction (NPS, Yellowstone)",
-  "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolf.htm",
-  "yazar": "NPS / Neal Herbert",
-  "lisans": "Kamu malı",
-  "tur": "video"
- },
  "gercek_lamar_surusu_c__180_20_3085": {
   "baslik": "Wolves: Lamar Pack (NPS, Yellowstone)",
   "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolfpack.htm",
@@ -293,14 +279,14 @@
   "lisans": "Kamu malı",
   "tur": "video"
  },
- "gercek_tower_b_3": {
-  "baslik": "Wolf, near Tower Junction (NPS, Yellowstone)",
-  "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolf.htm",
+ "gercek_lamar_surusu_c_4": {
+  "baslik": "Wolves: Lamar Pack (NPS, Yellowstone)",
+  "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolfpack.htm",
   "yazar": "NPS / Neal Herbert",
   "lisans": "Kamu malı",
   "tur": "video"
  },
- "gercek_lamar_surusu_c_4": {
+ "gercek_lamar_surusu_c__010_15_3085": {
   "baslik": "Wolves: Lamar Pack (NPS, Yellowstone)",
   "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolfpack.htm",
   "yazar": "NPS / Neal Herbert",

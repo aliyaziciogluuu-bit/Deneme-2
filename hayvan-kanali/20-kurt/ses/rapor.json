@@ -192,149 +192,147 @@
   "yazi": "Neden ayrılıyorlar?",
   "duyulan": "Neden ayrılıyorlar?",
   "hata": 0,
-  "sure": 0.92,
+  "sure": 1.02,
   "uygun": true
  },
  "074": {
   "yazi": "Eş arayan genç kurt, sürüde yer boşalmadıkça doğduğu yerden ayrılmak zorunda.",
-  "duyulan": "Eş arayan genç kurt, sürüde yer boşalmadıkça doğduğu yerden ayrılmak zorunda.",
+  "duyulan": "Eş arayan genç kurt sürüde yer boşalmadıkça doğduğu yerden ayrılmak zorunda.",
   "hata": 0,
-  "sure": 4.46,
+  "sure": 5.04,
   "uygun": true
  },
  "075": {
   "yazi": "Sen bir genç kurtsun ve bütün hayatını bu toprakta geçirdin.",
   "duyulan": "Sen bir genç kurtsun ve bütün hayatını bu toprakta geçirdin.",
   "hata": 0,
-  "sure": 3.28,
+  "sure": 3.88,
   "uygun": true
  },
  "078": {
   "yazi": "Kurtlar bir günde kırk sekiz kilometreye kadar yürüyebiliyor.",
   "duyulan": "Kurtlar bir günde 48 kilometreye kadar yürüyebiliyor.",
-  "hata": 1,
-  "sure": 3.08,
+  "hata": 0,
+  "sure": 3.52,
   "uygun": true
  },
  "080": {
   "yazi": "Eşini en çok ulumayla arıyor, bir de kokuyla.",
-  "duyulan": "Eşini en çok uzuma ile arıyor, bir de kokuyla.",
-  "hata": 1,
-  "sure": 3.61,
+  "duyulan": "Eşini en çok uluma ile arıyor, bir de koku ile.",
+  "hata": 0,
+  "sure": 3.26,
   "uygun": true
  },
  "081": {
   "yazi": "Uluma iki ucu keskin: eş bulmaya yarıyor, ama bazen kurdun başını derde de sokabiliyor.",
   "duyulan": "Uluma iki ucu keskin, eş bulmaya yarıyor ama bazen kurdun başını derde de sokabiliyor.",
   "hata": 0,
-  "sure": 5.92,
+  "sure": 6.72,
   "uygun": true
  },
  "083": {
   "yazi": "İtalya Alpleri'nde genetik izlemeyle yeniden yakalanan kurtlar düz çizgide en az ortalama altmış altı kilometre uzaklaştı.",
-  "duyulan": "İtalya Alplerinde genetik izleme ile yeniden yakalanan kurtlar düz çizgide en az ortalama 66 kilometre uzaklaştı.",
+  "duyulan": "İtalya Alpleri'nde genetik izleme ile yeniden yakalanan kurtlar düz çizgide en az ortalama 66 km uzaklaştı.",
   "hata": 0,
-  "sure": 7.3,
+  "sure": 7.76,
   "uygun": true
  },
  "084": {
   "yazi": "En uzun yolculuk en az beş yüz on yedi kilometreydi.",
   "duyulan": "en uzun yolculuk en az 517 kilometreydi.",
   "hata": 0,
-  "sure": 3.16,
+  "sure": 3.3,
   "uygun": true
  },
  "085": {
   "yazi": "Amerika'da bir Meksika kurdu iki ayda gittiği yolla en az bin iki yüz kilometre kat etti.",
   "duyulan": "Amerika'da bir Meksika kurdu, iki ayda gittiği yolla en az 1200 kilometre kat etti.",
   "hata": 0,
-  "sure": 5.18,
-  "uygun": true,
-  "tek_basina": true
+  "sure": 5.28,
+  "uygun": true
  },
  "086": {
   "yazi": "Üstelik kuzeye gidip sonra doğduğu topraklara geri döndü.",
   "duyulan": "Üstelik kuzeye gidip sonra doğduğu topraklara geri döndü.",
   "hata": 0,
-  "sure": 3.48,
+  "sure": 3.54,
   "uygun": true
  },
  "087": {
   "yazi": "Çoğu genç kurt bu kadar uzağa gitmiyor.",
-  "duyulan": "Çoğu genç kurtup bu kadar uzağa gitmiyor.",
-  "hata": 1,
-  "sure": 2.04,
+  "duyulan": "Çoğu genç kurt bu kadar uzağa gitmiyor.",
+  "hata": 0,
+  "sure": 1.92,
   "uygun": true
  },
  "089": {
   "yazi": "Yellowstone'da kurtlar ortalama dört beş yıl yaşıyor; kaydedilen en yaşlı kurt on iki buçuk yaşına kadar yaşadı.",
-  "duyulan": "Yellowstone'da kurtlar ortalama 4-5 yıl yaşıyor. Kaydedilen en yaşlı kurt 12.5 yaşına kadar yaşadı.",
+  "duyulan": "Yellowstone'da kurtlar ortalama 4-5 yıl yaşıyor. Kaydedilen en yaşlı kurt 12,5 yaşına kadar yaşadı.",
   "hata": 0,
-  "sure": 6.72,
-  "uygun": true,
-  "tek_basina": true
+  "sure": 7.02,
+  "uygun": true
  },
  "090": {
   "yazi": "Yellowstone'da tasmalı kurtların çoğu sonunda rakip sürülerin elinde ölmüş; yabancı topraklar tehlikeli.",
-  "duyulan": "Yellowstone'da tasmalıkurtların çoğu sonunda rakip sürülerin elinde ölmüş. Yabancı topraklar tehlikeli.",
-  "hata": 0,
-  "sure": 5.72,
+  "duyulan": "Yellowstone'da tasmalı kurtların çoğu sonunda rakip sürülerin elinde örmüş. Yabancı topraklar tehlikeli.",
+  "hata": 1,
+  "sure": 6.52,
   "uygun": true
  },
  "091": {
   "yazi": "Bazı kurtlar eş bulup yeni bir sürü kuruyor.",
   "duyulan": "Bazı kurtlar eş bulup yeni bir sürü kuruyor.",
   "hata": 0,
-  "sure": 2.28,
+  "sure": 2.64,
   "uygun": true
  },
  "092": {
   "yazi": "Bazıları uzun süre eş bulamıyor ve zaman zaman doğduğu sürüye geri dönüyor.",
-  "duyulan": "Bazıları uzun süre eş bulamıyor ve zaman zaman doğduğu süreye geri dönüyor.",
+  "duyulan": "bazıları uzun süre eş bulamıyor ve zaman zaman doğduğu süreye geri dönüyor.",
   "hata": 1,
-  "sure": 4.52,
+  "sure": 5.04,
   "uygun": true
  },
  "093": {
   "yazi": "Peki bir gün yolunda bir kurt belirirse?",
   "duyulan": "Peki bir gün yolunda bir kurt belirirse?",
   "hata": 0,
-  "sure": 2.22,
+  "sure": 2.5,
   "uygun": true
  },
  "094": {
   "yazi": "Sen bir yolcusun ve ormanın kıyısında bir kurt belirdi.",
   "duyulan": "Sen bir yolcusun ve ormanın kıyısında bir kurt belirdi.",
   "hata": 0,
-  "sure": 3.42,
+  "sure": 3.86,
   "uygun": true
  },
  "096": {
-  "yazi": "Koşmuyor, sırtını dönmüyor, dik durup sesini yükseltiyorsun; kurt çok yakınsa yüzü ona dönük yavaşça geri çekiliyorsun.",
-  "duyulan": "Koşmuyor, sırtını dönmüyor, dik durup sesini yükseltiyorsun. Kurt çok yakınsa yüzü ona dönük yavaşça geri çekiliyorsun.",
+  "yazi": "Koşmuyor, sırtını dönmüyor, kollarını sallayıp sesini yükseltiyorsun; çok yakınsa yüzün ona dönük geri çekiliyorsun.",
+  "duyulan": "Koşmuyor, sırtını dönmüyor, kollarını sallayıp sesini yükseltiyorsun. Çok yakınsa yüzün ona dönük geri çekiliyorsun.",
   "hata": 0,
-  "sure": 8.28,
+  "sure": 8.24,
   "uygun": true
  },
  "107": {
-  "yazi": "Dört iz de aynı yere çıkıyor: kurt geceyi seçiyor, insandan kaçıyor, kokuyla ve ulumayla konuşuyor, geniş alanda yaşıyor.",
-  "duyulan": "Dört izde aynı yere çıkıyor. Kurt geceyi seçiyor, insandan kaçıyor, kokuyla ve ulumayla konuşuyor, geniş alanda yaşıyor.",
+  "yazi": "Dört iz de aynı yere çıkıyor: kurt alacakaranlığı seçiyor, insandan kaçıyor, kokuyla ve ulumayla konuşuyor, geniş alanda yaşıyor.",
+  "duyulan": "Dört izde aynı yere çıkıyor, kurt alaca karanlığı seçiyor, insandan kaçıyor, kokuyla ve uluma ile konuşuyor, geniş alanda yaşıyor.",
   "hata": 0,
-  "sure": 9.6,
+  "sure": 11.3,
   "uygun": true
  },
  "109": {
   "yazi": "Sen onu görmedin; ama o belki seni çoktan fark etti.",
   "duyulan": "Sen onu görmedin ama o belki seni çoktan fark etti.",
   "hata": 0,
-  "sure": 3.54,
+  "sure": 3.94,
   "uygun": true
  },
  "110": {
   "yazi": "Görmemek, orada olmamak demek değil.",
   "duyulan": "Görmemek, orada olmamak demek değil.",
   "hata": 0,
-  "sure": 2.34,
+  "sure": 2.7,
   "uygun": true
  },
  "000": {
@@ -643,6 +641,153 @@
   "duyulan": "O kadar yol yürüyen kurt nasıl görünmez kalıyor? Cevaba az kaldı.",
   "hata": 0,
   "sure": 5.55,
+  "uygun": true
+ },
+ "071": {
+  "yazi": "Yellowstone'da kurtlar ortalama iki yaşında sürüden ayrılıyor.",
+  "duyulan": "Yellowstone'da kurtlar ortalama iki yaşında sürüden ayrılıyor.",
+  "hata": 0,
+  "sure": 4.4,
+  "uygun": true
+ },
+ "073": {
+  "yazi": "Sürüde genellikle tek bir üreyen çift var.",
+  "duyulan": "Sürüde genellikle tek bir üreyen çift var.",
+  "hata": 0,
+  "sure": 3.06,
+  "uygun": true
+ },
+ "076": {
+  "yazi": "Ayrılmak memleketten gitmek gibi: dışarıda yollar, yabancı sürüler ve insanlar var.",
+  "duyulan": "Ayrılmak, memleketten gitmek gibi. Dışarıda yollar, yabancı sürüler ve insanlar var.",
+  "hata": 0,
+  "sure": 6.28,
+  "uygun": true
+ },
+ "077": {
+  "yazi": "Yellowstone'da genç kurtlar sık sık aynı cinsiyetten kardeşleriyle birlikte yola çıkıyor.",
+  "duyulan": "Yellowstone'da genç kurtlar sık sık aynı cinsiyetten kardeşleriyle birlikte yola çıkıyor.",
+  "hata": 0,
+  "sure": 5.3,
+  "uygun": true
+ },
+ "079": {
+  "yazi": "Yola çıkan kurt günlerini yiyecek ve eş arayarak geçiriyor.",
+  "duyulan": "Yola çıkan kurt günlerini yiyecek ve eş arayarak geçiriyor.",
+  "hata": 0,
+  "sure": 4.2,
+  "uygun": true
+ },
+ "082": {
+  "yazi": "Genç kurt ne kadar uzağa gidiyor?",
+  "duyulan": "Genç kurt ne kadar uzağa gidiyor?",
+  "hata": 0,
+  "sure": 1.76,
+  "uygun": true
+ },
+ "088": {
+  "yazi": "Bu yolculuk nasıl bitiyor?",
+  "duyulan": "Bu yolculuk nasıl bitiyor?",
+  "hata": 0,
+  "sure": 1.7,
+  "uygun": true
+ },
+ "095": {
+  "yazi": "Baştaki sorunun cevabı kısa: kaçmıyorsun.",
+  "duyulan": "Baştaki sorunun cevabı kısa. Kaçmıyorsun.",
+  "hata": 0,
+  "sure": 3.42,
+  "uygun": true
+ },
+ "097": {
+  "yazi": "Yanında çocuk varsa onu yakınında tutuyorsun.",
+  "duyulan": "Yanında çocuk varsa onu yakınında tutuyorsun.",
+  "hata": 0,
+  "sure": 2.54,
+  "uygun": true
+ },
+ "098": {
+  "yazi": "Ona asla yiyecek de vermiyorsun.",
+  "duyulan": "ona asla yiyecek de vermiyorsun.",
+  "hata": 0,
+  "sure": 2.46,
+  "uygun": true
+ },
+ "099": {
+  "yazi": "Tuhaf davranan bir kurt görürsen uzaklaş ve yetkililere haber ver.",
+  "duyulan": "Tuhaf davranan bir kurt görürsen uzaklaş ve yetkililere haber ver.",
+  "hata": 0,
+  "sure": 4.16,
+  "uygun": true
+ },
+ "100": {
+  "yazi": "Kurt normalde tehlike sayılmıyor; sorun, yiyecekle insana alıştırılınca başlıyor.",
+  "duyulan": "Kurt normalde tehlike sayılmıyor. Sorun yiyecekle insana alıştırılınca başlıyor.",
+  "hata": 0,
+  "sure": 5.04,
+  "uygun": true
+ },
+ "101": {
+  "yazi": "Yellowstone'da hiçbir kurt insana saldırmadı, ama başka yerlerde birkaç saldırı olmuş.",
+  "duyulan": "Yellowstone'da hiçbir kurt insana saldırmadı ama başka yerlerde birkaç saldırı olmuş.",
+  "hata": 0,
+  "sure": 5.62,
+  "uygun": true
+ },
+ "102": {
+  "yazi": "Ya ısırırsa?",
+  "duyulan": "ya ısırırsa.",
+  "hata": 0,
+  "sure": 0.8,
+  "uygun": true
+ },
+ "103": {
+  "yazi": "Isırık ya da tırmalama olursa yarayı bol su ve sabunla uzun uzun yıkayıp sağlık kuruluşuna gidiyorsun.",
+  "duyulan": "Isırık ya da tırmalanı olursa yarayı bol su ve sabunla uzun uzun yıkayıp sağlık kuruluşuna gidiyorsun.",
+  "hata": 1,
+  "sure": 6.16,
+  "uygun": true
+ },
+ "104": {
+  "yazi": "Şimdi baştaki haritaya dönelim.",
+  "duyulan": "Şimdi baştaki haritaya dönelim.",
+  "hata": 0,
+  "sure": 2.04,
+  "uygun": true
+ },
+ "105": {
+  "yazi": "O kurt altı ayda Kars, Ağrı ve Erzurum'u dolaşmıştı.",
+  "duyulan": "Okurt 6 ayda Kars, Ağrı ve Erzurum'u dolaşmıştı.",
+  "hata": 0,
+  "sure": 4.42,
+  "uygun": true
+ },
+ "106": {
+  "yazi": "Peki böyle bir yolcu neden kolay kolay görünmüyor?",
+  "duyulan": "Peki böyle bir yolcu neden kolay kolay görünmüyor?",
+  "hata": 0,
+  "sure": 3.28,
+  "uygun": true
+ },
+ "108": {
+  "yazi": "Kars çevresinde kurtlar, ayılar ve vaşaklar mevcut ormanlardan bile büyük alanlar kullanabiliyor.",
+  "duyulan": "Kart çevresinde kurtlar, ayılar ve vaşaklar mevcut ormanlardan bile büyük alanlar kullanabiliyor.",
+  "hata": 1,
+  "sure": 6.98,
+  "uygun": true
+ },
+ "111": {
+  "yazi": "Karşılaşırsan serisinin sıradaki bölümünü sen seç: yaban domuzu mu, çoban köpeği mi?",
+  "duyulan": "Karşılaşırsan serisinin sıradaki bölümünü sen seç. Yaban domuzu mu, çoban köpeği mi?",
+  "hata": 0,
+  "sure": 5.56,
+  "uygun": true
+ },
+ "112": {
+  "yazi": "Komşunu tanı. Sıradaki bölüm için abone ol.",
+  "duyulan": "Komşunu tanı. Sıradaki bölüm için abone ol.",
+  "hata": 0,
+  "sure": 3.24,
   "uygun": true
  }
 }
