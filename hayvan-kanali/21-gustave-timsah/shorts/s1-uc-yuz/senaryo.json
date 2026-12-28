@@ -17,7 +17,7 @@
   "beyan": "Canlandırmalar yapay zekâyla üretildi; gerçek timsah görüntüleri Gustave'a ait değildir. Seslendirme yapay zekâ ile yapılmıştır.",
   "ambiyans": {
     "dosya": "../../footage/ambiyans.wav",
-    "seviye": 0.22,
+    "seviye": 0.11,
     "esik": 0.05,
     "oran": 1.5,
     "kaynak": "Müzik: Kevin MacLeod, \"Deep Haze\" ve \"Despair and Triumph\" (incompetech.com), CC BY 4.0. Ses efektleri: Freesound (CC0)",
@@ -51,5 +51,7 @@
     }
   ],
   "uslup": "Turkish nature documentary narrator, like a famous TV documentary voice, deep, warm, slow and confident, natural breathing, native Istanbul Turkish",
-  "altyazi_ilk_gizle": 2.0
+  "altyazi_ilk_gizle": 2.0,
+  "bitis_sn": 0.5,
+  "giris_sn": 0.1
 }

@@ -503,8 +503,9 @@
   "yazi": "Ölümcül saldırıların çoğundan üç metreyi aşan timsahlar sorumlu.",
   "duyulan": "ölümcül saldırıların çoğundan 3 metreyi aşan timsahlar sorumlu.",
   "hata": 0,
-  "sure": 4.18,
-  "uygun": true
+  "sure": 4.81,
+  "uygun": true,
+  "tek_basina": true
  },
  "074": {
   "yazi": "Gustave için anlatılan boy bunun iki katı.",

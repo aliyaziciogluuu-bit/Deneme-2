@@ -40,6 +40,8 @@ def kur(video: str):
         amb = dict(ana_senaryo.get("ambiyans") or {})
         if amb:
             amb["dosya"] = os.path.join("..", "..", amb["dosya"])
+            if sh.get("ambiyans_seviye", tanim.get("ambiyans_seviye")):  # 26.12 KK tur 6: dikeyde müzik konuşmaya fazla yakın
+                amb["seviye"] = sh.get("ambiyans_seviye", tanim.get("ambiyans_seviye"))
         senaryo = {"dikey": True, "baslik": sh["baslik"], "aciklama": sh["aciklama"], "etiketler": sh["etiketler"],
                    "ust_yazi": sh["ust_yazi"], "kaynaklar": [], "beyan": sh.get("beyan", "Görseller yapay zekâ ile üretilmiş çizimlerdir; seslendirme yapay zekâ ile yapılmıştır."),
                    "ambiyans": amb, "ana_video": ana_senaryo["baslik"],
@@ -47,7 +49,7 @@ def kur(video: str):
         # 28 Kas: yükseltilmiş biçim (kelime altyazı + müzik) shorts.json'da tutulur; bekçi yeniden kurunca kaybolmasın.
         if ana_senaryo.get("uslup"):  # 25 Ara: Shorts ana videonun anlatım üslubunu taşır
             senaryo["uslup"] = ana_senaryo["uslup"]
-        for anahtar in ("altyazi_stili", "muzik", "altyazi_ilk_gizle"):
+        for anahtar in ("altyazi_stili", "muzik", "altyazi_ilk_gizle", "bitis_sn", "giris_sn"):  # 26.12: döngüde sözsüz kuyruk kısa
             deger = sh.get(anahtar, tanim.get(anahtar))
             if deger:
                 senaryo[anahtar] = deger

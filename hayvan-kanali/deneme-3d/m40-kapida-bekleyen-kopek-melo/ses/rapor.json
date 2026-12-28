@@ -1,0 +1,46 @@
+{
+ "000": {
+  "yazi": "Barınakta herkes önünden geçip gitti; onu hiç kimse seçmedi.",
+  "duyulan": "barınakta herkes önünden geçip gitti. Onu hiç kimse seçmedi.",
+  "hata": 0,
+  "sure": 4.3,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Yeni evindeki ilk gece yatağına hiç dokunmadı, kapının önüne uzandı.",
+  "duyulan": "Yeni evindeki ilk gece yatağına hiç dokunmadı. Kapının önüne uzandı.",
+  "hata": 0,
+  "sure": 5.74,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "002": {
+  "yazi": "Gözünü kapıdan ayırmadı; uyumaya bile korkuyordu.",
+  "duyulan": "Gözünü kapıdan ayırmadı, uyumaya bile korkuyordu.",
+  "hata": 0,
+  "sure": 3.32,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Çünkü bir gün yine geri götürüleceğini sanıyordu.",
+  "duyulan": "Çünkü bir gün yine geri götürüleceğini sanıyordu.",
+  "hata": 0,
+  "sure": 2.56,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Ta ki sıcak bir el, yavaşça başını okşayana kadar.",
+  "duyulan": "ta ki sıcak bir el yavaşça başını okşayana kadar.",
+  "hata": 0,
+  "sure": 4.17,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "005": {
+  "yazi": "Ve o gece ilk kez, gözlerini kapatıp huzurla uyudu.",
+  "duyulan": "Ve o gece ilk kez gözlerini kapatıp huzurla uyudu.",
+  "hata": 0,
+  "sure": 3.88,
+  "uygun": true
+ }
+}

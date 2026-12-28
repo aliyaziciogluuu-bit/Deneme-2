@@ -1,0 +1,51 @@
+{
+ "000": {
+  "yazi": "Her kış sabahı bu adam arabaya binmeden önce kaputa üç kez vuruyor.",
+  "duyulan": "Her kış sabahı bu adam arabaya binmeden önce kapıta üç kez vuruyor.",
+  "hata": 1,
+  "sure": 4.4,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Geçen yıl bir sabah, motoru çalıştırmak üzereyken incecik bir ses duydu.",
+  "duyulan": "Geçen yıl bir sabah motoru çalıştırmak üzereyken incecik bir ses duydu.",
+  "hata": 0,
+  "sure": 4.68,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Kaputu açtığında, sıcak motorun dibinde titreyen minik bir yavru vardı.",
+  "duyulan": "Kaputu açtığında sıcak motorun dibinde titreyen minik bir yavru vardı.",
+  "hata": 0,
+  "sure": 4.66,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Peki o yavru, kendisine uzanan elden korkacak mıydı?",
+  "duyulan": "Peki o yavru kendisine uzanan elden korkacak mıydı?",
+  "hata": 0,
+  "sure": 3.06,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Gece soğuktan kaçıp oraya saklanmış, bir daha çıkamamıştı.",
+  "duyulan": "Gece soğuktan kaçıp oraya saklanmış, bir daha çıkamamıştı.",
+  "hata": 0,
+  "sure": 3.76,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Adam onu kucağına aldı; yavru titremeyi bıraktı.",
+  "duyulan": "Adam onu kucağına aldı, yavru titremeyi bıraktı.",
+  "hata": 0,
+  "sure": 3.34,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "İşte o günden beri…",
+  "duyulan": "İşte o günden beri.",
+  "hata": 0,
+  "sure": 1.16,
+  "uygun": true
+ }
+}

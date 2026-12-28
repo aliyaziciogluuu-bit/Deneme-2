@@ -1,0 +1,99 @@
+{
+ "dikey": true,
+ "baslik": "Anne Köpek Yavrusunu Neden Durmadan Yalar? 🥺🐶 #shorts",
+ "aciklama": "Bu anne köpek, gözü bile açılmamış yavrusunu yalayarak uyandırdı… Çoğu kişi bunu sadece sevgi sanır. Oysa yeni doğan yavrular ilk haftalarda tuvaletini bile kendi yapamaz; anne köpek onları yalayarak buna yardım eder ve sıcak tutar.\nBu video temsilî bir hikâyedir; bütün görüntüler gerçek çekimdir ve farklı köpeklere aittir.\n\nGörüntüler (Pexels): Magda Ehlers, SOO CHUL PARK, ROMAN ODINTSOV\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #köpek #anneköpek #yavruköpek #labrador #hayvansevgisi #avludakikomşular",
+ "etiketler": [
+  "anne köpek",
+  "yavru köpek",
+  "labrador",
+  "köpek",
+  "hayvan sevgisi",
+  "shorts"
+ ],
+ "beyan": "Bütün görüntüler gerçek stok çekimdir (Pexels: Magda Ehlers, SOO CHUL PARK, ROMAN ODINTSOV); farklı köpeklere ait görüntüler tek bir temsilî hikâyede birleştirilmiştir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "duygu_piyano_keman_magmi",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Sence bu fedakâr annenin adı ne olmalı? Yaz 👇🐾",
+ "sahneler": [
+  {
+   "ad": "anne_labrador",
+   "cumleler": [
+    {
+     "yazi": "Bu anne köpek, gözü bile açılmamış yavrusunu yalayarak uyandırdı."
+    },
+    {
+     "yazi": "Çoğu kişi bunu sadece sevgi sanır."
+    },
+    {
+     "yazi": "Hayır… Bu yalama olmadan minik yavru hayatta kalamaz."
+    },
+    {
+     "yazi": "Yeni doğan yavrular ilk haftalarda tuvaletini bile kendi yapamaz."
+    },
+    {
+     "yazi": "Annesi onları yalayarak buna yardım eder ve sıcak tutar."
+    },
+    {
+     "yazi": "Gece gündüz, bir an bile yanlarından ayrılmadı."
+    },
+    {
+     "yazi": "Birkaç hafta sonra… minik yavrular koşup oynamaya başladı."
+    },
+    {
+     "yazi": "Ve hepsi, annelerinin şefkatiyle kocaman oldu."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ikonlar": [
+   {
+    "cumle": 4,
+    "tur": "yazi",
+    "e": "Onlar için bir ❤️ bırak",
+    "xy": [
+     0.5,
+     0.22
+    ],
+    "ofs": 0.6,
+    "sure": 2.6,
+    "boy": 56
+   },
+   {
+    "cumle": 7,
+    "tur": "yazi",
+    "e": "Sence annelerin en fedakârı hangisi? 👇",
+    "xy": [
+     0.5,
+     0.22
+    ],
+    "ofs": 0.6,
+    "sure": 3.0,
+    "boy": 48
+   }
+  ],
+  "cta": [],
+  "son": null
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.0,
+ "bitis_sn": 0.3,
+ "muzik_db": -15,
+ "muzik_oran": 2,
+ "altyazi_y": 0.09,
+ "ozgunluk": "Kendi hikâyemiz (T8). Gerçek telifsiz görüntü; 25 maddelik kazanan teknik listesi: efsane 'Hayır…', bilgi cümlesi, kahraman anne, önce/sonra, ≤3 sn kesme.",
+ "dongu": "Döngü yok.",
+ "deney_cagri": "27.12 kanal sahibi onayı: Studio m2b önerisi — sesli değil, okşama anında kısa ekran yazısı (A/B denemesi)."
+}

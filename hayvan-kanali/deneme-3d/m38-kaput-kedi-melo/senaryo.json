@@ -1,0 +1,91 @@
+{
+ "dikey": true,
+ "baslik": "Bu Adam Arabasına Binmeden Önce Neden Kaputa Vuruyor? 🥺🐱 #shorts",
+ "aciklama": "Soğuk bir kış sabahı motoru çalıştırmak üzereyken incecik bir ses… Kaputun altında titreyen minik bir yavru vardı.\nKışın arabaya binmeden önce kaputa birkaç kez vurmak, motorun sıcaklığına sığınan kedileri uyarır.\nBu video temsilî bir hikâyedir; kaput, motor ve kapı sahneleri yapay zekâ ile canlandırılmıştır.\n\nGörüntüler (Pexels): binaryEgo, Khadijah Karaca\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #kedi #yavrukedi #kış #hayvankurtarma #avludakikomşular",
+ "etiketler": [
+  "kedi",
+  "yavru kedi",
+  "kaputta kedi",
+  "motorda kedi",
+  "kış",
+  "kedi kurtarma",
+  "shorts"
+ ],
+ "beyan": "Kaput, motor ve kapı sahneleri yapay zekâ ile (Google Veo 3.1, FLUX) üretilmiştir; diğer görüntüler gerçek stok çekimdir (Pexels); hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "duygu_piyano_keman_magmi",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Kış sabahı arabanın yanında ya da kapının önünde karşılaştığın, hiç unutmadığın hayvan hangisiydi? Yaz 👇🐾",
+ "sahneler": [
+  {
+   "ad": "Anne Kedi Yavrularını Kapıya Bıraktı… Sonra Bakın Ne Oldu 🥺🐱 #shorts",
+   "cumleler": [
+    {
+     "yazi": "Her kış sabahı bu adam arabaya binmeden önce kaputa üç kez vuruyor."
+    },
+    {
+     "yazi": "Geçen yıl bir sabah, motoru çalıştırmak üzereyken incecik bir ses duydu."
+    },
+    {
+     "yazi": "Kaputu açtığında, sıcak motorun dibinde titreyen minik bir yavru vardı."
+    },
+    {
+     "yazi": "Peki o yavru, kendisine uzanan elden korkacak mıydı?"
+    },
+    {
+     "yazi": "Gece soğuktan kaçıp oraya saklanmış, bir daha çıkamamıştı."
+    },
+    {
+     "yazi": "Adam onu kucağına aldı; yavru titremeyi bıraktı."
+    },
+    {
+     "yazi": "İşte o günden beri…"
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ikonlar": [
+   {
+    "cumle": 2,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.4,
+    "sure": 2.0,
+    "boy": 190
+   }
+  ],
+  "cta": [],
+  "son": {
+   "cumle": 5,
+   "tur": "kalp",
+   "xy": [
+    0.74,
+    0.24
+   ]
+  }
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.0,
+ "bitis_sn": 0.3,
+ "muzik_db": -19,
+ "muzik_oran": 2,
+ "altyazi_y": 0.14,
+ "ozgunluk": "Kopya değil, kendi hikâyemiz (T1): kış sabahı kaputa vurma alışkanlığının kökeni. Soru 4. cümlede, cevap son 4 sn'de, kurtarmadan sonra tek cümle, sözlü çağrı yok, döngülü son (Studio m34 önerileri).",
+ "dongu": "Son cümle 'İşte o günden beri…' açılış cümlesine akar; son çekim aynı kedinin büyümüş hâli kapıda, açılış karlı araba."
+}

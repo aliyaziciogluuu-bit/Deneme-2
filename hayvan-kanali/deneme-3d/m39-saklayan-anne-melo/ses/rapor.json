@@ -1,0 +1,44 @@
+{
+ "000": {
+  "yazi": "Bu anne kedi üç gündür bu köşeden hiç kalkmadı.",
+  "duyulan": "Bu anne kedi üç gündür bu köşeden hiç kalkmadı.",
+  "hata": 0,
+  "sure": 3.38,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Yaprakların arkasında, gözleri bile açılmamış yavruları vardı.",
+  "duyulan": "Yaprakların arkasında, gözleri bile açılmamış yavruları vardı.",
+  "hata": 0,
+  "sure": 4.16,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Ne yemeğe gitti ne suya; yalnızca onları yaladı ve ısıttı.",
+  "duyulan": "Ne yemeğe gitti, ne suya. Yalnızca onları yaladı ve ısıttı.",
+  "hata": 0,
+  "sure": 4.44,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Kendi karnı açtı, ama yavrular bir an bile üşümedi.",
+  "duyulan": "Kendi karnı açtı ama yavrular bir an bile üşümedi.",
+  "hata": 0,
+  "sure": 3.8,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Sonra bir sabah, yaprakların arasından bir el uzandı ve önüne bir kap mama bıraktı.",
+  "duyulan": "Sonra bir sabah yaprakların arasından bir el uzandı ve önüne bir kap mama bıraktı.",
+  "hata": 0,
+  "sure": 5.96,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "O günden beri o köşeye her sabah bir kap mama geliyor, ve bu anne artık yalnız değil.",
+  "duyulan": "O günden beri o köşeye her sabah bir kap mama geliyor ve bu anne artık yalnız değil.",
+  "hata": 0,
+  "sure": 5.58,
+  "uygun": true
+ }
+}

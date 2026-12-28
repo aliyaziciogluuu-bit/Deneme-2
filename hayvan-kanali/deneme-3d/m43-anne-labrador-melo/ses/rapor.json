@@ -1,0 +1,58 @@
+{
+ "000": {
+  "yazi": "Bu anne köpek, gözü bile açılmamış yavrusunu yalayarak uyandırdı.",
+  "duyulan": "Bu anne köpek, gözü bile açılmamış yavrusunu yalayarak uyandırdı.",
+  "hata": 0,
+  "sure": 4.32,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Çoğu kişi bunu sadece sevgi sanır.",
+  "duyulan": "Çoğu kişi bunu sadece sevgi sanır.",
+  "hata": 0,
+  "sure": 2.04,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Hayır… Bu yalama olmadan minik yavru hayatta kalamaz.",
+  "duyulan": "Hayır, bu yalama olmadan minik yavru hayatta kalamaz.",
+  "hata": 0,
+  "sure": 3.62,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Yeni doğan yavrular ilk haftalarda tuvaletini bile kendi yapamaz.",
+  "duyulan": "Yeni doğan yavrular ilk haftalarda tuvaletini bile kendi yapamaz.",
+  "hata": 0,
+  "sure": 3.78,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Annesi onları yalayarak buna yardım eder ve sıcak tutar.",
+  "duyulan": "Annesi onları yalayarak buna yardım eder ve sıcak tutar.",
+  "hata": 0,
+  "sure": 3.96,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Gece gündüz, bir an bile yanlarından ayrılmadı.",
+  "duyulan": "Gece gündüz, bir an bile yanlarından ayrılmadı.",
+  "hata": 0,
+  "sure": 3.28,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Birkaç hafta sonra… minik yavrular koşup oynamaya başladı.",
+  "duyulan": "Birkaç hafta sonra minik yavrular koşup oynamaya başladı.",
+  "hata": 0,
+  "sure": 3.49,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Ve hepsi, annelerinin şefkatiyle kocaman oldu.",
+  "duyulan": "ve hepsi annelerinin şefkatiyle kocaman oldu.",
+  "hata": 0,
+  "sure": 3.66,
+  "uygun": true
+ }
+}

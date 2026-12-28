@@ -1,0 +1,59 @@
+{
+ "000": {
+  "yazi": "Bu anne karaca kadını bir türlü bırakmıyordu.",
+  "duyulan": "Bu anne karaca, kadını bir türlü bırakmıyordu.",
+  "hata": 0,
+  "sure": 3.2,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Burnuyla itti, inledi, sonra ormana doğru yürüdü.",
+  "duyulan": "Burnuyla itti, inledi, sonra ormana doğru yürüdü.",
+  "hata": 0,
+  "sure": 4.46,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Kadın peşinden gidince gördüğü şeyle donup kaldı.",
+  "duyulan": "Kadın peşinden gidince gördüğü şeyle donup kaldı.",
+  "hata": 0,
+  "sure": 3.42,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Minik yavru çamurlu bir çukura düşmüştü.",
+  "duyulan": "Minik yavru çamurlu bir çukura düşmüştü.",
+  "hata": 0,
+  "sure": 2.78,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "004": {
+  "yazi": "Peki anne, yavrusuna dokunmasına izin verecek miydi?",
+  "duyulan": "Peki anne, yavrusuna dokunmasına izin verecek miydi?",
+  "hata": 0,
+  "sure": 3.4,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Kadın yavruyu iki eliyle tutup yukarı itti.",
+  "duyulan": "...kadın yavruyu iki eliyle tutup yukarı itti.",
+  "hata": 0,
+  "sure": 2.56,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Ve yavru titreyerek annesine kavuştu.",
+  "duyulan": "Ve yavru titreyerek annesine kavuştu.",
+  "hata": 0,
+  "sure": 2.88,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Ama her şey, kapıya gelen o karacayla başladı…",
+  "duyulan": "Ama her şey kapıya gelen o karacayla başladı.",
+  "hata": 0,
+  "sure": 3.19,
+  "uygun": true
+ }
+}

@@ -10,8 +10,9 @@
   "yazi": "Yaklaşık dokuz metrelik bir kafesti.",
   "duyulan": "yaklaşık 9 metrelik bir kafesti.",
   "hata": 0,
-  "sure": 2.34,
-  "uygun": true
+  "sure": 2.36,
+  "uygun": true,
+  "tek_basina": true
  },
  "002": {
   "yazi": "Günlerce yem koydular, Gustave gelmedi.",
@@ -45,8 +46,9 @@
   "yazi": "Keçi kaçtı mı, kafes mi bozuldu, bilinmiyor.",
   "duyulan": "Keçi kaçtı mı, kafes mi bozuldu bilinmiyor.",
   "hata": 0,
-  "sure": 3.18,
-  "uygun": true
+  "sure": 3.72,
+  "uygun": true,
+  "tek_basina": true
  },
  "007": {
   "yazi": "Peki bütün bunlar nasıl başlamıştı?",

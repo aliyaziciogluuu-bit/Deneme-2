@@ -73,6 +73,9 @@ SOZLU_KAYNAK = re.compile(r"(derleme|makale|araştırma|çalışma|kaynak|rapor|
 
 
 def uzun_video(klasor, sen):
+    ys = (sen.get("yorum_sorusu") or "").strip()  # 26.12 tekrarlanan kusur: sabit yorum evet/hayır sorusu olmaz
+    if ys and re.search(r"\b(mı|mi|mu|mü|mısın|misin|musun|müsün)\s*\?\s*\W*$", ys):
+        ekle("HATA", "yorum_sorusu", "sabit yorum evet/hayır sorusu; izleyicinin anısını ya da tahminini sor (dersler 25.12)")
     rapor = {}
     if (klasor / "ses" / "rapor.json").exists():
         rapor = json.loads((klasor / "ses" / "rapor.json").read_text(encoding="utf-8"))
@@ -171,12 +174,63 @@ def ic_not_denetle(klasor, sen):
             ekle("HATA", yer, f"izleyiciye giden metinde ekip notu var (\"{m.group(0)}\"); notu kaynak_eslesme.md'ye taşı")
 
 
+CAGRI = re.compile(r"(çift tıkla|ekrana (çift )?dokun|beğen(meyi)? unutma|beğeni (at|bırak)|abone ol|bildirimleri aç|kalbe bas)", re.I)
+
+
+def melo_shorts(klasor, sen):
+    """27.12 (kanal sahibi + Studio m34 bulguları): hikâye Shorts'unda izleyici kaybettiren kalıplar otomatik durdurulur."""
+    melo = sen.get("melo")
+    if not melo:
+        return
+    cl = [(c.get("yazi") if isinstance(c, dict) else c) or "" for c in sen.get("sahneler", [{}])[0].get("cumleler", [])]
+    for i, c in enumerate(cl):
+        m = CAGRI.search(c)
+        if m:
+            ekle("HATA", f"Melo cümle {i + 1}", f"sözlü çağrı (\"{m.group(0)}\"); hikâye Shorts'unda sonda çağrı yok (Studio m34: %53→%34,75)")
+    for yer in ("baslik", "aciklama"):
+        m = CAGRI.search(sen.get(yer) or "")
+        if m and yer == "baslik":
+            ekle("HATA", "başlık", f"başlıkta çağrı (\"{m.group(0)}\")")
+    # 27.12 (kanal yöneticisi, büyüme kuralı 17): stok hayvanla temsilî hikâyede uydurma süre/sayı söylenmez
+    SAYI = re.compile(r"\b(\d+|iki|üç|dört|beş|altı|yedi|sekiz|dokuz|on|yirmi|otuz|kırk|elli|yüz)\s+(gün|gündür|günlük|yıl|yıldır|yıllık|ay|aydır|hafta|haftadır|saat|saattir|kez daha)\w*", re.I)
+    for i, c in enumerate(cl):
+        m = SAYI.search(c)
+        if False and m and not sen.get("gercek_sayi"):  # 27.12.2026 20:20 kanal sahibi kaldırdı: temsilî hikâyede sayı/süre serbest
+            ekle("HATA", f"melo cümle {i + 1}", f"temsilî hikâyede uydurma sayı/süre (\"{m.group(0)}\"); kaldır ya da kaynağı 'gercek_sayi' alanına yaz")
+    for o in melo.get("ikonlar", []):  # 27.12: ekran yazısı da çağrı taşıyabilir
+        if o.get("tur") == "yazi":
+            m = CAGRI.search(o.get("e", "")) or re.search(r"(beğen|❤️ bırak|kalp bırak|abone)", o.get("e", ""), re.I)
+            if m and not sen.get("deney_cagri"):
+                ekle("HATA", "melo ekran yazısı", f"ekranda çağrı yazısı (\"{o.get('e')}\"); yalnız kanal sahibinin onayladığı A/B denemesinde ('deney_cagri') olur")
+            elif m:
+                ekle("UYARI", "melo ekran yazısı", f"onaylı çağrı denemesi: \"{o.get('e')}\" ({sen.get('deney_cagri')})")
+    if melo.get("cta"):
+        ekle("HATA", "melo.cta", "ekranda çağrı efekti (cta) var; boş liste olmalı")
+    son = melo.get("son")
+    if son and son.get("tur") not in ("kalp", None):
+        ekle("HATA", "melo.son", f"son efekt '{son.get('tur')}' dokunan el/pati ya da beğeni gösterir (çift tıkla çağrısı gibi okunur); yalnız 'kalp' kullan")
+    if son and son.get("tur") is None:
+        ekle("HATA", "melo.son", "son efekt türü yazılmamış (varsayılan dokunan el + pati); 'kalp' yaz ya da efekti kaldır")
+    if son and cl:
+        sonra = len(cl) - 1 - int(son.get("cumle", len(cl) - 1))
+        if sonra > 1:
+            ekle("HATA", "kurtarma sonrası", f"kurtarma/karşılık cümlesinden ({son.get('cumle') + 1}.) sonra {sonra} cümle var; en çok 1 (Studio m34: merak çözülünce kopma)")
+    if cl and re.search(r"(…|\.\.\.)\s*$", cl[-1].strip()):
+        ekle("HATA", "son cümle", "son cümle yarım ('…'); döngü kuralı 26.12: son cümle tek başına tam olmalı")
+    ys = (sen.get("sabit_yorum") or "").strip()
+    if ys:
+        ilk = re.split(r"(?<=\?)", ys)[0]
+        if re.search(r"\b(mı|mi|mu|mü|mısın|misin|musun|müsün|mıydı|miydi|muydu|müydü)\s*\?", ilk):
+            ekle("HATA", "sabit yorum", "sabit yorum evet/hayır sorusuyla başlıyor; anı ya da tahmin sor (hangisi, ne, nasıl, neden)")
+
+
 def main():
     klasor = KOK / sys.argv[1]
     sen = json.loads((klasor / "senaryo.json").read_text(encoding="utf-8"))
     risk = uzun_video(klasor, sen)
     shorts(klasor, risk)
     ic_not_denetle(klasor, sen)
+    melo_shorts(klasor, sen)
     hata = [s for s in sorunlar if s[0] == "HATA"]
     for tur, yer, m in sorted(sorunlar, key=lambda s: (s[0] != "HATA", s[1])):
         print(f"[{tur}] {yer}: {m}")

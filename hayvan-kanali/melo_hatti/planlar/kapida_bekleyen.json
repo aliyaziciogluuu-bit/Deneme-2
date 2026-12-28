@@ -1,0 +1,179 @@
+{
+ "eski": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m39-saklayan-anne-melo",
+ "yeni": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m40-kapida-bekleyen-kopek-melo",
+ "cumleler": [
+  "Barınakta herkes önünden geçip gitti; onu hiç kimse seçmedi.",
+  "Yeni evindeki ilk gece yatağına hiç dokunmadı, kapının önüne uzandı.",
+  "Gözünü kapıdan ayırmadı; uyumaya bile korkuyordu.",
+  "Çünkü bir gün yine geri götürüleceğini sanıyordu.",
+  {
+   "yazi": "Ta ki sıcak bir el, yavaşça başını okşayana kadar.",
+   "sonra_bekle": 1.0
+  },
+  "Ve o gece ilk kez, gözlerini kapatıp huzurla uyudu."
+ ],
+ "senaryo": {
+  "baslik": "Yeni Evindeki İlk Gece Yatağına Hiç Dokunmadı 🥺🐶 #shorts",
+  "sabit_yorum": "Sence bu köpeğe hangi isim yakışır? Yaz 👇🐾",
+  "aciklama": "Barınakta kimse onu seçmedi… Yeni evindeki ilk gece yatağına değil, kapının önüne uzandı.\nBarınaktan sahiplenilen köpekler yeni evlerine alışırken ilk günlerde tedirgin olabilir; sabır ve sevgi onlara güvende olduklarını hissettirir.\nBu video temsilî bir hikâyedir; yakın plan görüntüler gerçek bir köpeğe aittir; barınak, kapı önü ve başının okşandığı sahneler yapay zekâ ile canlandırılmıştır.\n\nGörüntüler (Pexels): Kelly\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #köpek #sahiplen #barınak #hayvansevgisi #avludakikomşular",
+  "etiketler": [
+   "köpek",
+   "barınak",
+   "sahiplenme",
+   "köpek sahiplen",
+   "hayvan sevgisi",
+   "shorts"
+  ],
+  "beyan": "Barınak, kapı önü (Flux Kontext + Google Veo 3.1) ve baş okşama (Google Veo 3.1) sahneleri yapay zekâ ile üretilmiştir; yakın planlar gerçek stok çekimdir (Pexels, Kelly); hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "muzik": "duygu_piyano_keman_magmi",
+  "muzik_db": -15,
+  "muzik_oran": 2,
+  "altyazi_y": 0.09,
+  "ozgunluk": "Kendi hikâyemiz (T5). Kalıp T4'ten farklı: barınakla açılış (seçilmeme), mekân değişimi (barınak → kapı önü → yakın plan), 'ta ki…' dönüşü; sayı yok (yönetici 27.12).",
+  "dongu": "Döngü yok: barınakla açılıp huzurlu uykuyla biter; son cümle tam (kural: döngü tutmuyorsa hikâye tamamlanır).",
+  "deney_cagri": "27.12 kanal sahibi onayı: Studio m2b önerisi — sesli değil, okşama anında kısa ekran yazısı (A/B denemesi)."
+ },
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ikonlar": [
+   {
+    "cumle": 0,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.8,
+     0.62
+    ],
+    "ofs": 2.1,
+    "sure": 2.0,
+    "boy": 170
+   },
+   {
+    "cumle": 4,
+    "tur": "yazi",
+    "e": "Onun için bir ❤️ bırak",
+    "xy": [
+     0.5,
+     0.7
+    ],
+    "ofs": 0.6,
+    "sure": 2.6,
+    "boy": 56
+   },
+   {
+    "cumle": 5,
+    "tur": "yazi",
+    "e": "Sence adı ne olmalı? 👇",
+    "xy": [
+     0.5,
+     0.42
+    ],
+    "ofs": 2.0,
+    "sure": 3.0,
+    "boy": 56
+   }
+  ],
+  "cta": [],
+  "son": null
+ },
+ "cekimler": [
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t5/hazir/d1.mp4",
+    0.0,
+    4.3,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t5/hazir/d2.mp4",
+    0.0,
+    5.66,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.04
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t5/hazir/d3.mp4",
+    0.0,
+    3.43,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.22
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t5/hazir/d4.mp4",
+    0.0,
+    2.7,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.22,
+      1.08
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t5/hazir/d5.mp4",
+    0.0,
+    5.3,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.0
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t5/hazir/d6.mp4",
+    0.0,
+    4.1,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.0
+     ]
+    }
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "eski": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m36-anne-karaca-melo2",
+ "yeni": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m38-kaput-kedi-melo",
+ "cumleler": [
+  "Her kış sabahı bu adam arabaya binmeden önce kaputa üç kez vuruyor.",
+  "Geçen yıl bir sabah, motoru çalıştırmak üzereyken incecik bir ses duydu.",
+  "Kaputu açtığında, sıcak motorun dibinde titreyen minik bir yavru vardı.",
+  "Peki o yavru, kendisine uzanan elden korkacak mıydı?",
+  "Gece soğuktan kaçıp oraya saklanmış, bir daha çıkamamıştı.",
+  "Adam onu kucağına aldı; yavru titremeyi bıraktı.",
+  "İşte o günden beri…"
+ ],
+ "senaryo": {
+  "baslik": "Bu Adam Arabasına Binmeden Önce Neden Kaputa Vuruyor? 🥺🐱 #shorts",
+  "sabit_yorum": "Kış sabahı arabanın yanında ya da kapının önünde karşılaştığın, hiç unutmadığın hayvan hangisiydi? Yaz 👇🐾",
+  "aciklama": "Soğuk bir kış sabahı motoru çalıştırmak üzereyken incecik bir ses… Kaputun altında titreyen minik bir yavru vardı.\nKışın arabaya binmeden önce kaputa birkaç kez vurmak, motorun sıcaklığına sığınan kedileri uyarır.\nBu video temsilî bir hikâyedir; kaput, motor ve kapı sahneleri yapay zekâ ile canlandırılmıştır.\n\nGörüntüler (Pexels): binaryEgo, Khadijah Karaca\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #kedi #yavrukedi #kış #hayvankurtarma #avludakikomşular",
+  "etiketler": [
+   "kedi",
+   "yavru kedi",
+   "kaputta kedi",
+   "motorda kedi",
+   "kış",
+   "kedi kurtarma",
+   "shorts"
+  ],
+  "beyan": "Kaput, motor ve kapı sahneleri yapay zekâ ile (Google Veo 3.1, FLUX) üretilmiştir; diğer görüntüler gerçek stok çekimdir (Pexels); hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "muzik": "duygu_piyano_keman_magmi",
+  "muzik_db": -19,
+  "muzik_oran": 2,
+  "altyazi_y": 0.14,
+  "ozgunluk": "Kopya değil, kendi hikâyemiz (T1): kış sabahı kaputa vurma alışkanlığının kökeni. Soru 4. cümlede, cevap son 4 sn'de, kurtarmadan sonra tek cümle, sözlü çağrı yok, döngülü son (Studio m34 önerileri).",
+  "dongu": "Son cümle 'İşte o günden beri…' açılış cümlesine akar; son çekim aynı kedinin büyümüş hâli kapıda, açılış karlı araba."
+ },
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ikonlar": [
+   {
+    "cumle": 2,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.4,
+    "sure": 2.0,
+    "boy": 190
+   }
+  ],
+  "cta": [],
+  "son": {
+   "cumle": 5,
+   "tur": "kalp",
+   "xy": [
+    0.74,
+    0.24
+   ]
+  }
+ },
+ "cekimler": [
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t1/hazir/vurma.mp4",
+    0.0,
+    4.35,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.03
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t1/hazir/kar1c.mp4",
+    0.0,
+    4.7,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t1/hazir/m3a.mp4",
+    0.0,
+    3.23,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t1/hazir/m3b.mp4",
+    0.0,
+    2.63,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.04
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t1/hazir/m3c.mp4",
+    0.0,
+    3.56,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.04,
+      1.0
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t1/hazir/el3y.mp4",
+    0.0,
+    4.46,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.05
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t1/hazir/kapi_buyuk.mp4",
+    0.0,
+    3.4,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.0
+     ]
+    }
+   ]
+  ]
+ ]
+}

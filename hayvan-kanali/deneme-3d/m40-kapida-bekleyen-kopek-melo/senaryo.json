@@ -1,0 +1,106 @@
+{
+ "dikey": true,
+ "baslik": "Yeni Evindeki İlk Gece Yatağına Hiç Dokunmadı 🥺🐶 #shorts",
+ "aciklama": "Barınakta kimse onu seçmedi… Yeni evindeki ilk gece yatağına değil, kapının önüne uzandı.\nBarınaktan sahiplenilen köpekler yeni evlerine alışırken ilk günlerde tedirgin olabilir; sabır ve sevgi onlara güvende olduklarını hissettirir.\nBu video temsilî bir hikâyedir; yakın plan görüntüler gerçek bir köpeğe aittir; barınak, kapı önü ve başının okşandığı sahneler yapay zekâ ile canlandırılmıştır.\n\nGörüntüler (Pexels): Kelly\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #köpek #sahiplen #barınak #hayvansevgisi #avludakikomşular",
+ "etiketler": [
+  "köpek",
+  "barınak",
+  "sahiplenme",
+  "köpek sahiplen",
+  "hayvan sevgisi",
+  "shorts"
+ ],
+ "beyan": "Barınak, kapı önü (Flux Kontext + Google Veo 3.1) ve baş okşama (Google Veo 3.1) sahneleri yapay zekâ ile üretilmiştir; yakın planlar gerçek stok çekimdir (Pexels, Kelly); hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "duygu_piyano_keman_magmi",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Sence bu köpeğe hangi isim yakışır? Yaz 👇🐾",
+ "sahneler": [
+  {
+   "ad": "Kapıda bekleyen köpek",
+   "cumleler": [
+    {
+     "yazi": "Barınakta herkes önünden geçip gitti; onu hiç kimse seçmedi."
+    },
+    {
+     "yazi": "Yeni evindeki ilk gece yatağına hiç dokunmadı, kapının önüne uzandı."
+    },
+    {
+     "yazi": "Gözünü kapıdan ayırmadı; uyumaya bile korkuyordu."
+    },
+    {
+     "yazi": "Çünkü bir gün yine geri götürüleceğini sanıyordu."
+    },
+    {
+     "yazi": "Ta ki sıcak bir el, yavaşça başını okşayana kadar.",
+     "sonra_bekle": 1.0
+    },
+    {
+     "yazi": "Ve o gece ilk kez, gözlerini kapatıp huzurla uyudu."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ikonlar": [
+   {
+    "cumle": 0,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.8,
+     0.62
+    ],
+    "ofs": 2.1,
+    "sure": 2.0,
+    "boy": 170
+   },
+   {
+    "cumle": 4,
+    "tur": "yazi",
+    "e": "Onun için bir ❤️ bırak",
+    "xy": [
+     0.5,
+     0.7
+    ],
+    "ofs": 0.6,
+    "sure": 2.6,
+    "boy": 56
+   },
+   {
+    "cumle": 5,
+    "tur": "yazi",
+    "e": "Sence adı ne olmalı? 👇",
+    "xy": [
+     0.5,
+     0.42
+    ],
+    "ofs": 2.0,
+    "sure": 3.0,
+    "boy": 56
+   }
+  ],
+  "cta": [],
+  "son": null
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.0,
+ "bitis_sn": 0.3,
+ "muzik_db": -15,
+ "muzik_oran": 2,
+ "altyazi_y": 0.09,
+ "ozgunluk": "Kendi hikâyemiz (T5). Kalıp T4'ten farklı: barınakla açılış (seçilmeme), mekân değişimi (barınak → kapı önü → yakın plan), 'ta ki…' dönüşü; sayı yok (yönetici 27.12).",
+ "dongu": "Döngü yok: barınakla açılıp huzurlu uykuyla biter; son cümle tam (kural: döngü tutmuyorsa hikâye tamamlanır).",
+ "deney_cagri": "27.12 kanal sahibi onayı: Studio m2b önerisi — sesli değil, okşama anında kısa ekran yazısı (A/B denemesi)."
+}

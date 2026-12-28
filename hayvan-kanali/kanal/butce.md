@@ -213,3 +213,44 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 25.12.2026 13:06 — 21-gustave ses tarzı karşılaştırması (5 cümle × 2, ≈0,01 $): A varsayılan üslup, B ayı üslubu. kanal/veri/ses_kiyas/
 - 25.12.2026 13:30 — ONAY 'B' (kanal sahibi): 21-gustave 153 cümle ayı üslubuyla yeniden seslendiriliyor (Gemini TTS Charon, ≈0,3 $). Eski ses _ses_A/ (git dışı).
 - 25.12.2026 23:27 — m36 karaca Veo ≈3,6 $ (3 klip × 8 sn)
+- 26.12.2026 00:16 — m36 karaca Veo ek ≈3,6 $ (k1-k3 yeniden); m36 toplam ≈7,2 $
+- 26.12.2026 03:14 — m36 Veo k2+k3 (hendek) 2 × 8 sn ≈ 2,4 $ (kanal sahibi 'Düzelt').
+- 26.12.2026 11:22 — 15-kis-derlemesi yeni kapak: Flux 1.1 pro 6 görsel ≈0,24 $ (kanal sahibi 'Evet kapakları üret').
+- 26.12.2026 13:52 — Kış kapak bağlantısı Replicate real-esrgan ≈0,002 $; vidIQ user_videos 5 kredi.
+- 26.12.2026 22:03 — vidIQ find_broll ×5 = 5 kredi (T1 kaputtaki ses, onaylı).
+- 26.12.2026 22:09 — T1 kaputtaki ses Veo 3.1 Fast 8 sn ≈1,2 $ (onaylı).
+- 26.12.2026 22:14 — T1 Flux ana kare ×2 ≈0,08 $ (onaylı).
+- 26.12.2026 22:17 — T1 Veo 3.1 Fast 6 sn i2v ≈0,9 $ (onaylı). T1 toplam ≈2,2 $ + 5 kredi.
+- 26.12.2026 22:23 — T1 Veo 3.1 Fast 6 sn (3. deneme) ≈0,9 $ (onaylı). T1 toplam ≈3,1 $ + 5 kredi.
+- 26.12.2026 22:36 — T1 Veo 4 sn ≈0,6 $ + Flux Kontext ≈0,04 $ (onaylı ≈0,9 $ içinde). T1 toplam ≈3,75 $ + 5 kredi.
+- 26.12.2026 22:47 — T1 açılış düzeltmesi Flux ≈0,04 $ + Veo 4 sn ≈0,6 $ (onaylı ≈0,65 $). T1 toplam ≈4,4 $ + 5 kredi.
+- 26.12.2026 23:33 — T2 find_broll ×6 = 6 kredi (onaylı).
+- 26.12.2026 23:36 — T2 Flux Kontext ×3 ≈0,12 $ (onaylı).
+- 26.12.2026 23:38 — T2 Flux Kontext B2 ≈0,04 $ (onaylı). T2 toplam ≈0,16 $ + 6 kredi.
+- 26.12.2026 23:42 — T2 Veo kapı 4 sn ≈0,6 $ (onaylı). T2 toplam ≈0,76 $ + 6 kredi.
+- 26.12.2026 23:45 — Replicate kredisi bitti (402), sahibe bildirildi.
+- 27.12.2026 00:20 — T4 find_broll 5 kredi.
+- 27.12.2026 00:30 — T4 Veo mama 4 sn ≈0,6 $. T4 toplam ≈0,6 $ + 5 kredi.
+- 27.12.2026 00:38 — T4 Veo mama2 4 sn ≈0,6 $. T4 toplam ≈1,2 $ + 5 kredi (sahip onaylı, sınırı aştı).
+- 27.12.2026 13:09 — T5 find_broll 5 kredi.
+- 27.12.2026 13:55 — T5 Veo okşama 4 sn ≈0,6 $. T5 toplam ≈0,6 $ + 5 kredi.
+- 27.12.2026 15:02 — T5 ek: Flux Kontext 3 × ≈0,04 $ = 0,12 $; Veo 2 × 4 sn ≈1,2 $ (onaylı ≈1,3 $).
+- 27.12.2026 17:31 — T6: 5 kredi (find_broll).
+- 27.12.2026 17:42 — T6 Veo 3 × 4 sn ≈1,8 $ (onaylı ≈1,9 $). T6 toplam ≈1,8 $ + 5 kredi.
+- 27.12.2026 19:31 — T6 ek: 3 Flux ≈0,12 $ + 3 Veo ≈1,8 $ (onaylı). T6 toplam ≈3,7 $ + 5 kredi.
+- 27.12.2026 19:35 — T6 yalama tekrar ≈0,64 $ (onaylı). T6 toplam ≈4,3 $ + 5 kredi.
+- 27.12.2026 20:10 — vidIQ outliers 5 kredi (onaylı): kanal/veri/yeni_patlayanlar_2026-12-27.md
+- 27.12.2026 20:41 — T7: 5 kredi (find_broll).
+- 27.12.2026 20:54 — T7 Veo 2 × 4 sn + 2 Flux ≈1,3 $ (sahip 'sen karar ver'). T7 toplam ≈1,3 $ + 5 kredi.
+- 27.12.2026 20:59 — T7b ana kareler ≈0,4 $ (Flux ultra 2 + Kontext 6). T7 toplam ≈1,7 $ + 5 kredi.
+- 27.12.2026 21:09 — T7b Veo 3.1 5 × 4 sn (onaylı ≈8 $). T7 toplam ≈9,7 $ + 5 kredi.
+- 27.12.2026 21:21 — T8 stok arama find_broll 5 kredi (onaylı).
+- 27.12.2026 21:32 — T8 ek find_broll 4 kredi (onaylı). T8 toplam 9 kredi, 0 $.
+- 27.12.2026 21:39 — T8 renk eşleme find_broll 3 kredi (onaylı). T8 toplam 12 kredi, 0 $.
+- 27.12.2026 21:56 — T9 find_broll 4 kredi (onaylı). T9 toplam 4 kredi, 0 $.
+- 27.12.2026 22:45 — T10 set araması: 5 vidIQ kredisi, 0 $.
+- 27.12.2026 22:50 — T10 ana kare A (taşıma): 3 deneme ≈0,16 $ (ultra ×2, Kontext ×1). 1: yavru yok, ağız bozuk; 2–3: yavru güzel ama ağızda değil, çenenin altında havada duruyor. 2 başarısız deneme kuralı → dur, sahibe sor. B–F üretilmedi.
+- 27.12.2026 23:05 — T10 ana kareler tur 1: Kontext ×6 = 0,24 $ (onaylı 0,26). Patron ön değerlendirme: k1 ✅ (karda ağlayan yavru, arkada ışıklı pencere), k2 ⚠️ (yavru daha iri), k3 ❌ (iz sürmüyor, kameraya yürüyor; yüz siyah-beyaz, referanstan farklı), k4 ❌ (pati camda değil, camda hayalet yansıma), k5 ❌ (tüy rengi kahverengi, cama değil kameraya bakıyor), k6 ⚠️ (yavru yetişkin boyda). Veo'ya gidilmez.
+- 27.12.2026 23:13 — T10 önizleme sahne 1: MiniMax H3 R2V 24 kredi (onaylı). videogen.vidiq.com izni sahip kartıyla eklendi. Değerlendirme: yavru referansa (k1) çok benziyor ✅, pencere/ışık iyi ✅; kusur: başında 3 kar topağı anten gibi duruyor, ağız sırıtma/diş gösterme gibi, titreme yok; 768x1344 (1080'e büyütme gerek). Anne tutarlılığı henüz denenmedi.
+- 27.12.2026 23:19 — T10 anne sahnesi (pati camda) MiniMax H3 R2V 24 kredi (onaylı). RET: pati camda ✅ ama görüntü bilgisayar oyunu/çizim gibi (gerçekçi değil), tüy referanstan koyu-kahve, camda başka bir kedinin hayalet yansıması, kedinin içeride mi dışarıda mı olduğu belirsiz. Toplam T10: 0,40 $ + 48 kredi.
+- 27.12.2026 23:40 — T11 find_broll 2 kredi.

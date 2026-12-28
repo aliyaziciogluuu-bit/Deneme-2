@@ -1,0 +1,203 @@
+{
+ "eski": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m38-kaput-kedi-melo",
+ "yeni": "/home/user/Deneme-2/hayvan-kanali/deneme-3d/m39-saklayan-anne-melo",
+ "cumleler": [
+  "Bu anne kedi üç gündür bu köşeden hiç kalkmadı.",
+  "Yaprakların arkasında, gözleri bile açılmamış yavruları vardı.",
+  "Ne yemeğe gitti ne suya; yalnızca onları yaladı ve ısıttı.",
+  "Kendi karnı açtı, ama yavrular bir an bile üşümedi.",
+  {
+   "yazi": "Sonra bir sabah, yaprakların arasından bir el uzandı ve önüne bir kap mama bıraktı.",
+   "sonra_bekle": 1.0
+  },
+  "O günden beri o köşeye her sabah bir kap mama geliyor, ve bu anne artık yalnız değil."
+ ],
+ "senaryo": {
+  "baslik": "Bu Anne Kedi Üç Gündür O Köşeden Hiç Kalkmadı 🥺🐱 #shorts",
+  "sabit_yorum": "Sence anne kedi yavrularını neden en saklı köşeye koydu? Tahminini yaz 👇🐾",
+  "aciklama": "Yaprakların arkasında, gözleri bile açılmamış yavruları vardı… Anne kedi onları bir an bile bırakmadı.\nSokakta yavrulayan anne kediler yavrularını saklı, sessiz köşelere taşır; önlerine bırakılan bir kap mama ve su onlar için çok şey demektir.\nBu video temsilî bir hikâyedir; görüntülerin çoğu gerçek bir anne kediye aittir, mama kabının bırakıldığı sahne yapay zekâ ile canlandırılmıştır.\n\nGörüntüler (Pexels): Manuel Enrique Sankitts\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #kedi #annekedi #yavrukedi #hayvanlar #avludakikomşular",
+  "etiketler": [
+   "kedi",
+   "anne kedi",
+   "yavru kedi",
+   "sokak kedisi",
+   "kedi besleme",
+   "hayvan sevgisi",
+   "shorts"
+  ],
+  "beyan": "Mama kabının bırakıldığı sahne yapay zekâ ile (Google Veo 3.1) üretilmiştir; diğer görüntüler gerçek stok çekimdir (Pexels, Manuel Enrique Sankitts); hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+  "muzik": "duygu_piyano_keman_magmi",
+  "muzik_db": -19,
+  "muzik_oran": 2,
+  "altyazi_y": 0.09,
+  "ozgunluk": "Kendi hikâyemiz (T4), görüntüye göre yazıldı: gerçek tekir anne yeni doğmuş yavrularını yalıyor. Tek YZ anı (mama kabı). Merak sonda çözülür, kurtarmadan sonra tek cümle, sözlü çağrı yok, son cümle tam.",
+  "dongu": "Son çekim aynı köşede aynı anne (kameraya bakıyor), ilk çekim aynı köşede aynı anne yavruları yalıyor; son cümle tam, müzik kısılmaz."
+ },
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ikonlar": [
+   {
+    "cumle": 1,
+    "tur": "emoji",
+    "e": "🥺",
+    "xy": [
+     0.82,
+     0.3
+    ],
+    "ofs": 0.4,
+    "sure": 2.0,
+    "boy": 190
+   }
+  ],
+  "cta": [],
+  "son": {
+   "cumle": 4,
+   "tur": "kalp",
+   "xy": [
+    0.2,
+    0.42
+   ]
+  }
+ },
+ "cekimler": [
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t4/hazir/c1.mp4",
+    0,
+    3.6,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.25,
+      1.32
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t4/hazir/c2.mp4",
+    0,
+    2.1,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.05
+     ]
+    }
+   ],
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t4/hazir/c2.mp4",
+    2.1,
+    4.4,
+    {
+     "kx": 0.5,
+     "kz": 1.5,
+     "ky": 0.7,
+     "zoom": [
+      1.0,
+      1.04
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t4/hazir/c3.mp4",
+    0,
+    4.65,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t4/hazir/c4.mp4",
+    0,
+    4.0,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.06,
+      1.0
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t4/hazir/c5.mp4",
+    0,
+    7.1,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.04
+     ]
+    }
+   ]
+  ],
+  [
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t4/hazir/c6a.mp4",
+    0,
+    1.93,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    }
+   ],
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t4/hazir/c6.mp4",
+    0,
+    1.9,
+    {
+     "kx": 0.5,
+     "kz": 1.5,
+     "ky": 1.0,
+     "zoom": [
+      1.0,
+      1.03
+     ]
+    }
+   ],
+   [
+    "/home/user/Deneme-2/hayvan-kanali/footage/t4/hazir/c6.mp4",
+    2.0,
+    4.0,
+    {
+     "kx": 0.5,
+     "kz": 1.0,
+     "zoom": [
+      1.05,
+      1.12
+     ]
+    }
+   ]
+  ]
+ ]
+}

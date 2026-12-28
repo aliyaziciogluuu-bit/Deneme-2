@@ -829,6 +829,8 @@ class Sahne:
                 kare.paste(kat, ((G - kat.width) // 2, int(Y * (self.senaryo.get("altyazi_y", 0.64) + 0.075))), kat)
         if self.kelime is not None:
             g = next((g for g in self.kelime if g[0][1] <= t < g[-1][2]), None)
+            if g and t < float(self.senaryo.get("altyazi_ilk_gizle", 0)):  # 27.12: kelime altyazısında da ilk sn'lerde tek yazı (5b-3)
+                g = None
             if g:
                 aktif = next((i for i, z in enumerate(g) if z[1] <= t < z[2]), len(g) - 1)
                 metin = tuple(z[0] for z in g)
@@ -1005,13 +1007,15 @@ def main():
     amb = sahne.senaryo.get("ambiyans")
     girdiler, filtre = ["-i", str(gecici / "ses.wav")], "[1:a]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]"
     if amb:
-        son = sahne.toplam - 3
+        dikey_kisa = bool(sahne.senaryo.get("dikey"))  # 26.12 KK tur 6: Shorts döngüsünde altlık başta/sonda kısılmasın
+        son = sahne.toplam - (0.4 if dikey_kisa else 3)
+        solma = f"afade=t=in:d=0.2,afade=t=out:st={son:.2f}:d=0.4" if dikey_kisa else f"afade=t=in:d=2,afade=t=out:st={son:.2f}:d=3"
         girdiler += ["-stream_loop", "-1", "-i", str((klasor / amb["dosya"]).resolve())]
         # Anlatıcı konuşurken doğa sesi otomatik kısılır (ducking); yalnızca duraklarda, girişte ve kapanışta duyulur.
         # Deney (16 Kasım 2026): sabit seviyedeki kuş sesi, konuşma tanımada "sağır"ı "sahar" yaptırıyordu.
         filtre = ("[1:a]aresample=48000,aformat=channel_layouts=mono,asplit=2[ses][yan];"
                   f"[2:a]aresample=48000,aformat=channel_layouts=mono,highpass=f=120,volume={amb.get('seviye', 0.07)},"
-                  f"afade=t=in:d=2,afade=t=out:st={son:.2f}:d=3[amb0];"
+                  f"{solma}[amb0];"
                   f"[amb0][yan]sidechaincompress=threshold={amb.get('esik', 0.003)}:ratio={amb.get('oran', 20)}:attack=5:release=600:makeup=1[amb];"  # 25.12: esik/oran senaryodan (Gustave: müzik konuşma altında da hafif duyulsun)
                   
                   "[ses][amb]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]")

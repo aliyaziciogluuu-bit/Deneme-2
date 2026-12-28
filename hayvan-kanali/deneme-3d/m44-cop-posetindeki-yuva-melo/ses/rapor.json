@@ -1,0 +1,46 @@
+{
+ "000": {
+  "yazi": "Sokaktaki bir çöp poşetinin içinden minik bir yavru dışarı uzandı…",
+  "duyulan": "Sokaktaki bir çöp poşetinin içinden minik bir yavru dışarı uzandı.",
+  "hata": 0,
+  "sure": 4.86,
+  "uygun": true,
+  "tek_basina": true
+ },
+ "001": {
+  "yazi": "Herkes onları çöpe atılmış sandı.",
+  "duyulan": "Herkes onları çöpe atılmış sandı.",
+  "hata": 0,
+  "sure": 2.26,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Hayır… O poşet, onları yağmurdan koruyan bir yuvaydı.",
+  "duyulan": "Hayır, o poşet onları yağmurdan koruyan bir yuvaydı.",
+  "hata": 0,
+  "sure": 3.9,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Biri altına karton sermiş, önüne de mama kabı koymuştu.",
+  "duyulan": "Biri altına karton sermiş, önüne de mama kabı koymuştu.",
+  "hata": 0,
+  "sure": 3.62,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Anne kedi de yavrularıyla bu yuvaya yerleşti.",
+  "duyulan": "Anne kedi de yavrularıyla bu yuvaya yerleşti.",
+  "hata": 0,
+  "sure": 2.82,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Küçücük bir yuva, bir yavrunun hayatını değiştirebilir… tıpkı o sabah olduğu gibi.",
+  "duyulan": "Küçücük bir yuva bir yavrunun hayatını değiştirebilir, tıpkı o sabah olduğu gibi.",
+  "hata": 0,
+  "sure": 6.58,
+  "uygun": true,
+  "tek_basina": true
+ }
+}

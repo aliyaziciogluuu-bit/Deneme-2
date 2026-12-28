@@ -1,0 +1,94 @@
+{
+ "dikey": true,
+ "baslik": "Kapıda Ağlayan Yavruya Evin Köpeği Ne Yaptı? 🥺🐱🐶 #shorts",
+ "aciklama": "Kapının önünde ağlayan minicik bir yavru… ve onu ilk fark eden evin köpeği.\nKöpekler ve kediler, doğru tanıştırıldığında çok güzel dostluklar kurabilir.\nBu video temsilî bir hikâyedir; köpeğin kapı aralığından baktığı sahne gerçek bir çekimdir; diğer sahneler yapay zekâ ile canlandırılmıştır.\n\nGörüntüler (Pexels): Doğan Alpaslan Demir\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #kedi #köpek #yavrukedi #hayvansevgisi #avludakikomşular",
+ "etiketler": [
+  "yavru kedi",
+  "köpek",
+  "kedi ve köpek",
+  "hayvan dostluğu",
+  "hayvan sevgisi",
+  "shorts"
+ ],
+ "beyan": "Yavru kedinin kapı önü, yaklaşma, uzanma, yalama ve gece sahneleri yapay zekâ ile üretilmiştir (Flux Kontext + Google Veo 3.1); köpeğin kapı aralığından baktığı sahne gerçek stok çekimdir (Pexels, Doğan Alpaslan Demir); hikâye temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "duygu_piyano_keman_magmi",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, touching like a heartwarming animal story, slight sadness at the start, hopeful and moved at the surprise, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Sence bu minik yavrunun adı ne olmalı? Yaz 👇🐾",
+ "sahneler": [
+  {
+   "ad": "yavru_ve_kopek",
+   "cumleler": [
+    {
+     "yazi": "Bu minicik yavru, kapının önünde saatlerce annesini çağırdı…"
+    },
+    {
+     "yazi": "Ama annesi gelmedi. Onu ilk fark eden, evin köpeği oldu."
+    },
+    {
+     "yazi": "Yavru önce korktu, sonra titrek adımlarla ona yaklaştı."
+    },
+    {
+     "yazi": "Köpek hiç havlamadı; yavaşça yanına uzandı."
+    },
+    {
+     "yazi": "Ve onu, kendi yavrusuymuş gibi şefkatle yaladı.",
+     "sonra_bekle": 0.8
+    },
+    {
+     "yazi": "O gece minik yavru, artık yalnız değildi."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ikonlar": [
+   {
+    "cumle": 4,
+    "tur": "yazi",
+    "e": "Onlar için bir ❤️ bırak",
+    "xy": [
+     0.5,
+     0.22
+    ],
+    "ofs": 0.6,
+    "sure": 2.6,
+    "boy": 56
+   },
+   {
+    "cumle": 5,
+    "tur": "yazi",
+    "e": "Sence yavrunun adı ne olmalı? 👇",
+    "xy": [
+     0.5,
+     0.255
+    ],
+    "ofs": 1.0,
+    "sure": 3.0,
+    "boy": 52
+   }
+  ],
+  "cta": [],
+  "son": null
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.0,
+ "bitis_sn": 0.3,
+ "muzik_db": -15,
+ "muzik_oran": 2,
+ "altyazi_y": 0.09,
+ "ozgunluk": "Kendi hikâyemiz (T6). Kalıp T4/T5'ten farklı: kahraman evin köpeği, iki tür arası şefkat; miyavlayan yavruyla olay açılışı; sayı yok.",
+ "dongu": "Döngü yok: yalnız yavruyla açılır, birlikte uykuyla biter; son cümle tam.",
+ "deney_cagri": "27.12 kanal sahibi onayı: Studio m2b önerisi — sesli değil, okşama anında kısa ekran yazısı (A/B denemesi)."
+}
