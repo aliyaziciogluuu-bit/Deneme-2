@@ -43,3 +43,8 @@ başlıkta duygu kancası; kazanan sahneyi numaralı seri yapma; 1,5–3 saatlik
 - Lofi Girl "Sweet Dreams Lofi 💤 8 hours" (+100 bin), "christmas lofi 8 hours" (+200 bin).
 - Calmed By Nature "Fall Library Cafe Ambience with Calm Jazz & Rain" (+100 bin).
 - Bizim için: 26 Aralık'tan sonra karlı sahnelerde Noel değil kış başlığı. Ocak planı (33/34/36 "Cozy Winter Cabin") buna zaten uyuyor. 8 saat rakiplerde hâlâ güçlü (bizim kendi verimiz: 23 Aralık analizi). Kütüphane/kafe + yağmur fikri Şubat yağmur dönemine aday; caz müzik için lisanslı kaynak gerekir.
+
+## 28 Aralık 2026 (strateji oturumu taraması)
+- Lofi Girl "cozy winter music" (+163 B), "christmas lofi"yi (+100 B) geçti: Noel→kış geçişi doğrulandı. Ocak başlıkları "Cozy Winter …" (zaten kural 9 ve 11).
+- Cozy Dream Window: 7 yeni video, "(No Ads)" önekliler +3–10 B. Bizde zaten 8 saatlikler için kural var; 3 saatliklerde kullanılmaz.
+- Calmed By Nature Noel kafe başlıklarıyla büyüyor ama "[NO AI]" etiketi kullanıyor (bizde yasak).
