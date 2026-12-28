@@ -601,6 +601,8 @@ C = [
  [G("gr_secim", V("px_kar_b", 4.0)), G("gr_secim", V("px_kar_b", 10.0, .5, .5, 1.1), ofs=2.9)],
  [G("gr_komsu", P("inat_meksika_g", a=(.5, .55, .95), b=(.45, .5, .84))), V("px_manzara_d", 6.0), V("px_koy_c", 2.0), V("px_koyun_d", 3.0), V("px_koy_b", 1.0, zoom=[1.0, 1.1]), V("px_gece_b", 8.0, .5, .5, 1.3, zoom=[1.0, 1.1])],
 ]
+# 29.12.2026 v4 (metin editörü RET tur 2): eski 13, 50, 63, 79, 80, 84 silindi.
+C = [p for i, p in enumerate(C) if i not in {13, 50, 63, 79, 80, 84}]
 assert len(C) == len(CUM), (len(C), len(CUM))
 
 

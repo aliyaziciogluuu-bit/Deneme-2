@@ -1,6 +1,6 @@
 {
   "baslik": "Bir Kurt 1.600 Kilometre Yürüdü: Biz Kurtları Neden Hiç Görmüyoruz?",
-  "aciklama": "Sarıkamış'ta verici takılan dört yaşında bir kurt, altı ayda yaklaşık 1.600 kilometre yol yaptı. Peki bu kadar yürüyen bir hayvanı biz neden hiç görmüyoruz?\n\nYanlış Tanınan Komşular serisi · Karşılaşırsan bölümü.\n\nBu videoda kurt (Canis lupus): kurtlar neden görülmez, gece mi çıkar, kurt izi köpek izinden nasıl ayrılır, uluması kaç kilometreden duyulur, sürüsü nasıl bir aile, genç kurt neden ayrılır, kurtla karşılaşırsan kaçmalı mısın.\n\nGÜVENLİK: Kurt yaklaşırsa koşma, sırtını dönme; dik dur, kollarını sallayıp yüksek sesle konuş, çocukları yanında tut. Çok yakındaysa yüzün ona dönük yavaşça geri çekil. Asla besleme. Bir yaban hayvanı ısırır ya da tırmalarsa yarayı bol su ve sabunla en az on beş dakika yıkayıp sağlık kuruluşuna başvur. Karar doktora ve yetkililere aittir. Tuhaf davranan ya da yerleşim yerine yaklaşan kurt için bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne haber verebilirsin.\n\nNot: 1.600 km ve 5.600 km² bilgisi Anadolu Ajansı'nın 2021 haberinden; harita güzergâhı temsilîdir. Sayıların çoğu Kuzey Amerika ve İtalya çalışmalarından. Türkiye'de kurt koruma altındadır, avı yasaktır.\n\nVideo görüntüleri: Pexels (Pexels lisansı) ve iNaturalist (künyeler aşağıda).\nÖğretmenler ve veliler: güvenlik bölümü (7. bölüm) sınıfta ve evde konuşmak için kullanılabilir.",
+  "aciklama": "Sarıkamış'ta verici takılan dört yaşında bir kurt, altı ayda yaklaşık 1.600 kilometre yol yaptı. Peki bu kadar yürüyen bir hayvanı biz neden hiç görmüyoruz?\n\nYanlış Tanınan Komşular serisi · Karşılaşırsan bölümü.\n\nBu videoda kurt (Canis lupus): kurtlar neden görülmez, gece mi çıkar, kurt izi köpek iziyle neden karışır, uluması kaç kilometreden duyulur, sürüsü nasıl bir aile, genç kurt neden ayrılır, kurtla karşılaşırsan kaçmalı mısın.\n\nGÜVENLİK: Kurt yaklaşırsa koşma, sırtını dönme; dik dur, kollarını sallayıp yüksek sesle konuş, çocukları yanında tut. Çok yakındaysa yüzün ona dönük yavaşça geri çekil. Asla besleme. Bir yaban hayvanı ısırır ya da tırmalarsa yarayı bol su ve sabunla en az on beş dakika yıkayıp sağlık kuruluşuna başvur. Karar doktora ve yetkililere aittir. Tuhaf davranan ya da yerleşim yerine yaklaşan kurt için bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne haber verebilirsin.\n\nNot: 1.600 km ve 5.600 km² bilgisi Anadolu Ajansı'nın 2021 haberinden; harita güzergâhı temsilîdir. Sayıların çoğu Kuzey Amerika ve İtalya çalışmalarından. Türkiye'de kurt koruma altındadır, avı yasaktır.\n\nVideo görüntüleri: Pexels (Pexels lisansı) ve iNaturalist (künyeler aşağıda).\nÖğretmenler ve veliler: güvenlik bölümü (7. bölüm) sınıfta ve evde konuşmak için kullanılabilir.",
   "yorum_sorusu": "Karşılaşırsan serisinde sıradakini sen seç: yaban domuzu mu, çoban köpeği mi? Seçimini ve köyünde kurda ne dendiğini yaz.",
   "kaynaklar": [
     "Ölmez, Demirbaş (2024), UMAGD 16(2). dergipark.org.tr/en/download/article-file/3648792",
@@ -166,12 +166,6 @@
         },
         {
           "yazi": "Bolu ve Düzce'de araştırmacılar, kesimin sürdüğü hiçbir alanda kurt bulamadı.",
-          "kaynak": [
-            13
-          ]
-        },
-        {
-          "yazi": "Kurt kayıtlarının çoğu bin yüz metrenin üstündeydi.",
           "kaynak": [
             13
           ]
@@ -403,12 +397,6 @@
           ]
         },
         {
-          "yazi": "Yellowstone'da sonbaharda yabancı sürüler ulumalara daha sık karşılık veriyor.",
-          "kaynak": [
-            9
-          ]
-        },
-        {
           "yazi": "Bir buçuk ile iki yaş arasında iri avı tek başına yakalayabiliyorlar.",
           "kaynak": [
             2
@@ -481,13 +469,6 @@
         {
           "yazi": "Eşini en çok ulumayla arıyor, bir de kokuyla.",
           "kaynak": [
-            2
-          ]
-        },
-        {
-          "yazi": "Uluma iki ucu keskin bir bıçak: eş buldurur, bazen de başını derde sokar.",
-          "kaynak": [
-            9,
             2
           ]
         },
@@ -582,22 +563,12 @@
           "kaynak": [
             3
           ]
-        },
-        {
-          "yazi": "Isırık ya da tırmalama olursa yarayı bol su ve sabunla uzun uzun yıkayıp sağlık kuruluşuna gidiyorsun.",
-          "kaynak": [
-            15
-          ]
         }
       ]
     },
     {
       "ad": "Epilog · Haritaya Dönüş",
       "cumleler": [
-        {
-          "yazi": "Şimdi baştaki haritaya dönelim.",
-          "kaynak": []
-        },
         {
           "yazi": "O kurt altı ayda Kars, Ağrı ve Erzurum'u dolaşmıştı.",
           "kaynak": [
@@ -614,12 +585,6 @@
             3,
             5,
             2
-          ]
-        },
-        {
-          "yazi": "Kars çevresinde kurtlar, ayılar ve vaşaklar mevcut ormanlardan bile büyük alanlar kullanabiliyor.",
-          "kaynak": [
-            16
           ]
         },
         {
@@ -717,7 +682,7 @@
         "cumle": 22,
         "ad": "freesound/kurt_uluma.mp3",
         "t": 8.27,
-        "db": -3,
+        "db": 4,
         "sure": 4.0,
         "ofs": 1.3
       }
