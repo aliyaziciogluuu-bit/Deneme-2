@@ -1,2 +1,3 @@
 - 27.12.2026 23:43 — HATA: T11 taslak, video dosyası daha yazılırken (efekt adımı) kopyalanıp gönderildi, açılmadı. KURAL: taslak yalnız üretim bittikten sonra ve ffprobe + tam çözme testinden geçince gönderilir.
 - 28.12.2026 00:17 — DERS (T11 KK): kaynak klip anlatımdan kısaysa kare kopyalayarak yavaşlatma yapma; kurgudan önce ikinci kadraj/klip bul. Genel bilgi cümlesi ('kedilerin çoğu') başka hayvan görüntüsüyle gösterilebilir. İkon/yazı yüz kutusunun dışında. Son plan = ilk klibin ters oynatımı → kusursuz döngü.
+- 28.12.2026 16:23 — Ders (bilgi kontrol): kurgu karakter çıkarılınca o karaktere ait her davranış cümlesi yeni iddia sayılıp kaynakla yeniden eşlenir.
