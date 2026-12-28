@@ -45,3 +45,4 @@
 - 17.12.2026 13:46 Drive yüklendi (1d7S9Oh6CZTyMBJ9QV2oS12NCGg51lbt3, 103 dosya, boyut doğrulandı). PC komutu: kanal/pc_komut_kurt.md (tarih onayı bekleniyor; şimdilik Özel).
 - 17.12.2026 16:29 Kanal sahibi: "Boran doğru duyuluyor" (C171 dinleme onayı, yeniden seslendirme yok). Tarih KARARI: 25 Ara 2026 Cuma 18:00; pc_komut_kurt.md U7 güncellendi, senaryo.json yayin.uzun yazıldı.
 - 28.12.2026 16:12 — ONAY (sahip 'Gustave video ve ayı videosu hangi özellikteyse bunu da öyle yap'): 20-kurt v2 düzeltmesi başladı. Senarist: Gustave/ayı özellik karşılaştırması, olay açılışı (vericili kurt 1.600 km), grafik/harita planı. Ücretsiz adımlar.
+- 28.12.2026 16:14 — Sahip: 'onlarda olmayan, olsa harika olur dediğin şeyleri de ekle'. Senariste ek: km sayacı, durdur-tahmin et, gerçek uluma sesi, kurt izi/köpek izi grafiği, sıradaki video oylaması, açık döngü hatırlatmaları.
