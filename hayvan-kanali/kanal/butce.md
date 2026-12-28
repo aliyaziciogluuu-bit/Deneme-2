@@ -256,3 +256,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 27.12.2026 23:40 — T11 find_broll 2 kredi.
 - 28.12.2026 16:49 — 20-kurt v2 seslendirme ≈0,3 $ (sahip onayı 'Evet hepsini ekle, 0,3 $ harca seslendir'): 113 cümle baştan, Gemini TTS Algenib + ayı üslubu.
 - 28.12.2026 17:40 — Anime denemesi koala ana kareler: Flux Kontext 6 × ≈0,04 $ = ≈0,24 $ (onaylı 0,3 $). Sonuç: k2, k5, k6 iyi; k3 orta; k1 (ikinci koala, kırık cam yok) ve k4 (yavru yok) RET. Tarz anime değil, 3D çıktı.
+- 28.12.2026 17:42 — Anime denemesi: 1 × Kontext ≈0,04 $ (onaylı 0,3 $ içinde; toplam ≈0,28 $). RET: tarz yine 3D (Kontext referans fotoğrafın dokusunu koruyor), yavru kedi yerine küçük koala çizdi. Ders: anime için önce referansı anime karakter çizimine çevir, sonra o çizimi referans yap.
