@@ -311,10 +311,11 @@
  },
  "096": {
   "yazi": "Koşmuyor, sırtını dönmüyor, kollarını sallayıp sesini yükseltiyorsun; çok yakınsa yüzün ona dönük geri çekiliyorsun.",
-  "duyulan": "Koşmuyor, sırtını dönmüyor, kollarını sallayıp sesini yükseltiyorsun. Çok yakınsa yüzün ona dönük geri çekiliyorsun.",
+  "duyulan": "Koşmuyor, sırtını dönmüyor, kollarını sallayıp sesini yükseltiyorsun. Çok yakınsa yüzün 10'a dönük geri çekiliyorsun.",
   "hata": 0,
-  "sure": 8.24,
-  "uygun": true
+  "sure": 9.26,
+  "uygun": true,
+  "tek_basina": true
  },
  "107": {
   "yazi": "Dört iz de aynı yere çıkıyor: kurt alacakaranlığı seçiyor, insandan kaçıyor, kokuyla ve ulumayla konuşuyor, geniş alanda yaşıyor.",
