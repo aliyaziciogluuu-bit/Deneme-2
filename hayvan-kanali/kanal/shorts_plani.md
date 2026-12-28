@@ -674,3 +674,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 28.12.2026 15:17 — KURT: sahip 'Kurt videosu yok'. 20-kurt üretimi 16–17.12 (bilgi ONAY tur 2, metin+KK ONAY), 17.12 13:46 Drive'a yüklendi, PC yüklemesi hiç yapılmamış. Video dosyası bu makinede yok (disk için silinmiş), yalnız Drive'da (665 MB). Yükleme yolu sahibe soruldu.
 - 28.12.2026 15:19 — KURT 'bana at': Drive'da video tek dosya değil, 7 MB'lık ~95 parça (kurt-video.mp4.parca01…); telefondan açılmaz. Bu makinede video ve görüntü klipleri yok (footage git'e girmemiş), yeniden kurmak için Pexels kliplerinin yeniden indirilmesi gerekir (ücretsiz, uzun iş). Yol sahibe soruldu.
 - 28.12.2026 15:35 — T11 IG Reel çıktı: https://www.instagram.com/reel/DhfdrFYhmZD/
+- 28.12.2026 18:02 — m30 yavru kuş (y8s9t8hhgb8) yayında (oEmbed 200). Sabit yorum hatırlatması gönderildi; 1. saat 'İzlemeye devam' oranı istendi (hedef ≥%60).
