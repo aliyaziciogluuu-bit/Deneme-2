@@ -853,5 +853,6 @@
     ],
     "son_db": 9,
     "muzik_filtre": "dynaudnorm=f=750:g=21:m=6"
-  }
+  },
+  "giris_sn": 0.25
 }

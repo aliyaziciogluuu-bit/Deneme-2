@@ -5,15 +5,10 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "px_kurt_c__030_20_1314",
-     "kx": 0.13,
-     "ky": 0.14,
-     "kz": 2.0,
-     "kt": [
-      3.0,
-      27.0
+     "klip": "gr_000_0",
+     "icindeki": [
+      "px_kurt_c__030_20_1314"
      ],
-     "etiket": "Temsilî görüntü",
      "pay": 1.0
     },
     {

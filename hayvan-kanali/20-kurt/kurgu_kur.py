@@ -421,6 +421,7 @@ def birlesik(*c):
 
 
 GRAFIK = {
+    "gr_kanca_1600": (lambda f: (lambda t: (f(t)[0], 1)))(rakam("1.600 KM?", "TEK BİR KURT", renk=KIRMIZI, x=70, y=70)),
     "gr_isim_kuzeydoga": isim("KUZEYDOĞA DERNEĞİ", "Sarıkamış'ta kurtları izliyor", y=60),
     "gr_edirne": iki("1.674 KM", "EDİRNE - KARS ARASI", "1.600 KM", "KURDUN 6 AYDA YÜRÜDÜĞÜ", alt="YAKLAŞIK", y=500),
     "gr_saat": saat,
@@ -479,7 +480,7 @@ def BG(spec):
 
 C = [
  # 0 açılış: göz göze yakın plan, başını çeviriyor
- [V("px_kurt_c", 3.0, .13, .14, 2.0, etiket="Temsilî görüntü", pay=1.0), G("gr_isim_kuzeydoga", M("harita_sarikamis"), pay=1.1)],
+ [G("gr_kanca_1600", V("px_kurt_c", 3.0, .13, .14, 2.0, etiket="Temsilî görüntü"), pay=1.0), G("gr_isim_kuzeydoga", M("harita_sarikamis"), pay=1.1)],
  [M("harita_gps_izi")],
  [V("gercek_lamar_surusu_a", 4.0, .58, .82, 2.5, zoom=[1.0, 1.06]), V("px_kurt_h", 5.0, .3, .25, 1.6)],
  [G("gr_edirne", M("harita_edirne_kars"))],
