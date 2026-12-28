@@ -602,6 +602,10 @@ C = [
  [G("gr_secim", V("px_kar_b", 6.0)), G("gr_secim", V("px_kar_b", 10.0, .5, .5, 1.1), ofs=3.8)],
  [G("gr_komsu", V("px_kurt_j", 13.0, .5, .0, 1.1)), V("px_kar_c", 1.0), V("px_manzara_b", 1.0), V("px_manzara_c", 35.0), V("px_manzara_a", 7.0), V("px_kar_a", 8.0)],
 ]
+# 29.12.2026 v3 (denetim RET): 25 cümle silindi, tahmin sorusu (eski 60) cevabın önüne taşındı.
+# Planlar eski cümle numarasıyla yazılı; aşağıdaki sıra yeni senaryoya eşler.
+SIRA = [0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 48, 55, 57, 59, 63, 64, 65, 66, 67, 68, 69, 71, 72, 73, 74, 75, 76, 77, 60, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 95, 96, 100, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112]
+C = [C[i] for i in SIRA]
 assert len(C) == len(CUM), (len(C), len(CUM))
 
 
