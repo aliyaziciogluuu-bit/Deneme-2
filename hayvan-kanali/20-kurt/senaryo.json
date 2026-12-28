@@ -1,7 +1,7 @@
 {
  "baslik": "Bu Kurt 1.600 Kilometre Yürüdü: Biz Kurtları Neden Hiç Görmüyoruz?",
  "aciklama": "Sarıkamış'ta verici takılan dört yaşında bir kurt, altı ayda yaklaşık 1.600 kilometre yol yaptı. Peki bu kadar yürüyen bir hayvanı biz neden hiç görmüyoruz?\nYanlış Tanınan Komşular: evinin çevresindeki hayvanlar hakkında yanlış bilinenleri kayıtlarla anlatıyoruz. Komşunu tanı.\n\nBu videoda kurt (Canis lupus): kurtlar neden görülmez, gece mi çıkar, kurt izi köpek izinden nasıl ayrılır, uluması kaç kilometreden duyulur, sürüsü nasıl bir aile, genç kurt neden ayrılır, kurtla karşılaşırsan kaçmalı mısın.\n\nÖğretmenler ve veliler: bu videoyu derste ve evde kullanabilirsiniz; kaynaklar aşağıda.\n\nGÜVENLİK: Kurt yaklaşırsa koşma, sırtını dönme; dik dur, kollarını sallayıp yüksek sesle konuş, çocukları yanında tut. Çok yakındaysa yüzün ona dönük yavaşça geri çekil. Asla besleme. Bir yaban hayvanı ısırır ya da tırmalarsa yarayı bol su ve sabunla en az on beş dakika yıkayıp sağlık kuruluşuna başvur. Karar doktora ve yetkililere aittir. Tuhaf davranan ya da yerleşim yerine yaklaşan kurt için bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne haber verebilirsin.\n\nNot: 1.600 kilometre ve 5.600 kilometrekare bilgileri Anadolu Ajansı'nın 2021 tarihli haberine dayanır. Haritadaki güzergâh temsilîdir; kurdun gerçek GPS izi yayımlanmamıştır. Videodaki kurt görüntüleri o kurda ait değildir. Sayıların çoğu Kuzey Amerika ve İtalya çalışmalarına dayanır; Anadolu'da aynı davranışların geçerli olduğu varsayılmıştır. Altı ile sekiz bin kurt bir tahmindir. İz ölçüsü Kuzey Amerika kurtları içindir ve tek başına tür ayırmaya yetmez. Türkiye'de kurt koruma altındadır ve avı yasaktır (Ölmez ve Demirbaş 2024 derlemesine göre).",
- "yorum_sorusu": "Sıradakini sen seç: yaban domuzu mu, çoban köpeği mi? Seçimini ve köyünde kurda ne dendiğini yaz.",
+ "yorum_sorusu": "Karşılaşırsan serisinde sıradakini sen seç: yaban domuzu mu, çoban köpeği mi? Seçimini ve köyünde kurda ne dendiğini yaz.",
  "kaynaklar": [
   "Mengüllüoğlu ve ark. (2019), PeerJ 7: e7446. pmc.ncbi.nlm.nih.gov/articles/PMC6708370",
   "Ölmez, Demirbaş (2024), UMAGD 16(2). dergipark.org.tr/en/download/article-file/3648792",
@@ -92,7 +92,7 @@
   "Altı Ayda 1.600 Kilometre Yürüyen Kurdu Sen Neden Göremezsin?",
   "Kurtlar Köyün Kıyısındayken Neden Onları Hiç Görmüyoruz?"
  ],
- "bitis_ekrani_notu": "Bitiş ekranı: sıradaki video + abone ol. Son 10–15 saniyede ('Sıradakini sen seç' + 'Komşunu tanı.') ekranda boş alan kalır. Sıradaki konu yorum oylamasına göre.",
+ "bitis_ekrani_notu": "Bitiş ekranı: sıradaki video + abone ol. Son 10–15 saniyede (seri oylaması + 'Komşunu tanı. Sıradaki bölüm için abone ol.') ekranda boş alan kalır. Sıradaki konu yorum oylamasına göre.",
  "yayin": {
   "uzun": "tarih kanal sahibinde (25 Aralık yuvası geçti)",
   "shorts": {}
@@ -108,7 +108,7 @@
      ]
     },
     {
-     "yazi": "Yıl iki bin yirmi birdi; altı ay sonraki harita izleyenleri bile şaşırttı.",
+     "yazi": "İki bin yirmi birde harita, onu izleyenleri bile şaşırttı.",
      "kaynak": [
       19
      ]
@@ -130,15 +130,15 @@
      ]
     },
     {
+     "yazi": "Sonunda da o haritanın bize ne gösterdiğini göreceğiz.",
+     "kaynak": []
+    },
+    {
      "yazi": "Kurtlar köyün kıyısına kadar yaklaşabiliyor, ama insandan uzak yerleri seçiyor; peki neden onları görmüyoruz?",
      "kaynak": [
       1,
       15
      ]
-    },
-    {
-     "yazi": "Görünmezliğin dört izi var: saat, insan, burun ve mesafe.",
-     "kaynak": []
     },
     {
      "yazi": "İlk ipucu saatte: Amerika'daki Yellowstone Ulusal Parkı'nda kurtlar en çok şafakta ve alacakaranlıkta etkin.",
@@ -149,10 +149,6 @@
     },
     {
      "yazi": "Bir de şu var: patikada karşına bir kurt çıksa kaçmalı mısın?",
-     "kaynak": []
-    },
-    {
-     "yazi": "Sonunda da o haritanın bize ne gösterdiğini göreceğiz.",
      "kaynak": []
     }
    ]
@@ -251,6 +247,10 @@
      "kaynak": [
       3
      ]
+    },
+    {
+     "yazi": "Burnu gerçekten ne kadar güçlü?",
+     "kaynak": []
     },
     {
      "yazi": "Kurdun burnunun insanınkinden binlerce kat güçlü olduğu tahmin ediliyor.",
@@ -494,13 +494,17 @@
      ]
     },
     {
+     "yazi": "Bu kanalda evinin çevresindeki komşuları kayıtlarla izliyoruz; daha çoğu yolda.",
+     "kaynak": []
+    },
+    {
      "yazi": "Yavrular ilk altı hafta çoğunlukla yuvanın içinde kalıyor.",
      "kaynak": [
       9
      ]
     },
     {
-     "yazi": "Bu yavrulara yalnız anne mi bakıyor?",
+     "yazi": "Bu küçüklere yalnız anne mi bakıyor?",
      "kaynak": []
     },
     {
@@ -951,11 +955,11 @@
      "kaynak": []
     },
     {
-     "yazi": "Sıradakini sen seç: yaban domuzu mu, çoban köpeği mi?",
+     "yazi": "Karşılaşırsan serisinin sıradaki bölümünü sen seç: yaban domuzu mu, çoban köpeği mi?",
      "kaynak": []
     },
     {
-     "yazi": "Komşunu tanı.",
+     "yazi": "Komşunu tanı. Sıradaki bölüm için abone ol.",
      "kaynak": []
     }
    ]

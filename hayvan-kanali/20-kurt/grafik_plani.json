@@ -1,0 +1,271 @@
+{
+ "not": "20-kurt grafik planı (28.12.2026). 'cumle' 0'dan sayılır (metin_kontrol ile aynı). Bütün ekran yazıları Türkçe. Araç: grafik_anim.py (dunya, ust_kart), harita_kart.py, grafik_kart2.py (ücretsiz). km_sayaci ve harita üstünde güzergâh çizgisi için araçlarda hazır tür yok: yapımcı küçük bir ek yazar. Güzergâh TEMSİLÎDİR (gerçek GPS noktaları yayımlanmadı); ara km değerleri yalnız izleme ilerlemesidir, ekranda 'temsilî' yazar. Aynı anda en çok bir kart.",
+ "anlar": [
+  {
+   "cumle": 0,
+   "tur": "dunya_donusu",
+   "dosya": "gr_dunya.mp4 → harita_sarikamis.mp4",
+   "not": "NASA Blue Marble; Dünya → Türkiye → Sarıkamış, hareket 0. saniyede. kanca-doktoru: ilk karede hayvan şartı için büyük kurt yakın planı üstünde küçük Dünya/harita da denenir (kurt 'bu kurt' diye etiketlenmez)."
+  },
+  {
+   "cumle": 2,
+   "tur": "ust_kart",
+   "yazi": "DURDUR · TAHMİN ET",
+   "alt2": "Tahminini yorumlara yaz",
+   "renk": "kırmızı",
+   "not": "Bu cümlede km sayısı ve mesafe görünmez."
+  },
+  {
+   "cumle": 3,
+   "tur": "ust_kart",
+   "yazi": "1.600 KM / 6 ayda",
+   "renk": "kırmızı",
+   "uzerine": "harita_gps_izi.mp4"
+  },
+  {
+   "cumle": 4,
+   "tur": "karsilastirma",
+   "yazi": "EDİRNE → KARS ≈ 1.674 KM  |  KURT ≈ 1.600 KM",
+   "dosya": "harita_edirne_kars.mp4"
+  },
+  {
+   "cumle": 7,
+   "tur": "km_sayaci",
+   "yazi": "100 KM",
+   "alt": "temsilî ilerleme",
+   "konum": "sag_ust",
+   "sure": 5,
+   "not": "Köşede küçük sayaç + ince güzergâh çizgisi; 4–6 sn görünür, sonra kaybolur."
+  },
+  {
+   "cumle": 10,
+   "tur": "ok_semasi",
+   "yazi": "24 saat çemberi: ŞAFAK · AKŞAM ALACASI vurgulu"
+  },
+  {
+   "cumle": 12,
+   "tur": "km_sayaci",
+   "yazi": "300 KM",
+   "alt": "temsilî ilerleme",
+   "konum": "sag_ust",
+   "sure": 5,
+   "not": "Köşede küçük sayaç + ince güzergâh çizgisi; 4–6 sn görünür, sonra kaybolur."
+  },
+  {
+   "cumle": 15,
+   "tur": "harita",
+   "dosya": "harita_bolu_duzce.mp4"
+  },
+  {
+   "cumle": 16,
+   "tur": "ust_kart",
+   "yazi": "1.100 M+ / kayıtların çoğu"
+  },
+  {
+   "cumle": 19,
+   "tur": "ust_kart",
+   "yazi": "YOK DEĞİL / UZAK DURUYOR"
+  },
+  {
+   "cumle": 22,
+   "tur": "km_sayaci",
+   "yazi": "500 KM",
+   "alt": "temsilî ilerleme",
+   "konum": "sag_ust",
+   "sure": 5,
+   "not": "Köşede küçük sayaç + ince güzergâh çizgisi; 4–6 sn görünür, sonra kaybolur."
+  },
+  {
+   "cumle": 24,
+   "tur": "liste",
+   "yazi": "KOKUDAN: CİNSİYET · YEDİĞİ · NE ZAMAN GEÇTİĞİ"
+  },
+  {
+   "cumle": 29,
+   "tur": "karsilastirma",
+   "yazi": "ORMAN 11 KM  |  AÇIK ALAN 16 KM",
+   "ses": "gerçek uluma (senaryodaki ses_efekti)"
+  },
+  {
+   "cumle": 30,
+   "tur": "karsilastirma",
+   "yazi": "KURT İZİ Mİ · KÖPEK İZİ Mİ?",
+   "dosya": "gr_iz.mp4",
+   "not": "Büyük iz çizimi: dört parmak, tırnak izi, uzun-oval. Yalnız kurt ölçüsü; köpek için uydurma ölçü yazılmaz. Kaydedilip paylaşılacak kare."
+  },
+  {
+   "cumle": 31,
+   "tur": "ust_kart",
+   "yazi": "≈ 9–13 CM / ön iz uzunluğu",
+   "alt2": "Kuzey Amerika kurtları"
+  },
+  {
+   "cumle": 33,
+   "tur": "uyari_karti",
+   "yazi": "TEK İZE BAKIP KARAR VERME · İNSAN İZİ DE VAR MI?"
+  },
+  {
+   "cumle": 34,
+   "tur": "km_sayaci",
+   "yazi": "700 KM",
+   "alt": "temsilî ilerleme",
+   "konum": "sag_ust",
+   "sure": 5,
+   "not": "Köşede küçük sayaç + ince güzergâh çizgisi; 4–6 sn görünür, sonra kaybolur."
+  },
+  {
+   "cumle": 35,
+   "tur": "ust_kart",
+   "yazi": "428 KM² / ortalama aile alanı",
+   "alt2": "Yellowstone"
+  },
+  {
+   "cumle": 39,
+   "tur": "liste",
+   "yazi": "SAAT · İNSAN · BURUN · MESAFE (dört iz tik alır)"
+  },
+  {
+   "cumle": 40,
+   "tur": "isim_karti",
+   "yazi": "SARIKAMIŞ KURDU / 4 yaş · 38 kg",
+   "not": "Yalnız harita üstünde; kurt görüntüsü üstüne konmaz."
+  },
+  {
+   "cumle": 41,
+   "tur": "karsilastirma",
+   "yazi": "KURDUN ALANI 5.600 KM²  |  İSTANBUL'DAN BÜYÜK",
+   "uzerine": "harita_gps_izi.mp4"
+  },
+  {
+   "cumle": 42,
+   "tur": "ok_semasi",
+   "yazi": "ANNE + BABA → YAVRULAR (çete şeması aile ağacına döner)"
+  },
+  {
+   "cumle": 51,
+   "tur": "karsilastirma",
+   "yazi": "MAYIS ▮  |  ŞUBAT ▮▮▮▮"
+  },
+  {
+   "cumle": 56,
+   "tur": "km_sayaci",
+   "yazi": "900 KM",
+   "alt": "temsilî ilerleme",
+   "konum": "orta",
+   "sure": 4,
+   "not": "Geri çağırma: sayaç büyüyerek ortaya gelir."
+  },
+  {
+   "cumle": 62,
+   "tur": "ust_kart",
+   "yazi": "12–14 GÜN / gözler açılıyor"
+  },
+  {
+   "cumle": 68,
+   "tur": "km_sayaci",
+   "yazi": "1.100 KM",
+   "alt": "temsilî ilerleme",
+   "konum": "sag_ust",
+   "sure": 5,
+   "not": "Köşede küçük sayaç + ince güzergâh çizgisi; 4–6 sn görünür, sonra kaybolur."
+  },
+  {
+   "cumle": 77,
+   "tur": "karsilastirma",
+   "yazi": "YUVADAN 4 YAVRU  |  YIL SONU ≈3"
+  },
+  {
+   "cumle": 85,
+   "tur": "ust_kart",
+   "yazi": "50 KM/SA+ / kısa mesafede"
+  },
+  {
+   "cumle": 89,
+   "tur": "karsilastirma",
+   "yazi": "ORTALAMA SÜRÜ ≈10  |  GEYİK AVINDA VERİMLİ: 4"
+  },
+  {
+   "cumle": 90,
+   "tur": "km_sayaci",
+   "yazi": "1.300 KM",
+   "alt": "temsilî ilerleme",
+   "konum": "orta",
+   "sure": 4
+  },
+  {
+   "cumle": 107,
+   "tur": "ust_kart",
+   "yazi": "48 KM'YE KADAR / bir günde"
+  },
+  {
+   "cumle": 111,
+   "tur": "harita",
+   "dosya": "harita_alpler.mp4"
+  },
+  {
+   "cumle": 113,
+   "tur": "ust_kart",
+   "yazi": "517 KM+ / en uzun yol",
+   "alt2": "İtalya Alpleri, düz çizgide"
+  },
+  {
+   "cumle": 117,
+   "tur": "km_sayaci",
+   "yazi": "1.500 KM",
+   "alt": "temsilî ilerleme",
+   "konum": "sag_ust",
+   "sure": 5,
+   "not": "Köşede küçük sayaç + ince güzergâh çizgisi; 4–6 sn görünür, sonra kaybolur."
+  },
+  {
+   "cumle": 126,
+   "tur": "uyari_karti",
+   "yazi": "KOŞMA · SIRTINI DÖNME"
+  },
+  {
+   "cumle": 127,
+   "tur": "liste",
+   "yazi": "DİK DUR · SESİNİ YÜKSELT · YAVAŞÇA GERİ ÇEKİL"
+  },
+  {
+   "cumle": 128,
+   "tur": "uyari_karti",
+   "yazi": "ASLA BESLEME"
+  },
+  {
+   "cumle": 132,
+   "tur": "harita",
+   "dosya": "harita_gps_izi.mp4"
+  },
+  {
+   "cumle": 133,
+   "tur": "isim_karti",
+   "yazi": "KUZEYDOĞA DERNEĞİ / Sarıkamış'ta kurtları izliyor"
+  },
+  {
+   "cumle": 134,
+   "tur": "km_sayaci",
+   "yazi": "1.600 KM",
+   "alt": "6 ayda",
+   "konum": "orta",
+   "sure": 5,
+   "not": "Sayaç tamamlanır: ding + Kars · Ağrı · Erzurum noktaları yanar."
+  },
+  {
+   "cumle": 136,
+   "tur": "ust_kart",
+   "yazi": "HARİTANIN DEDİĞİ: / KORUMA ALANI BÜYÜK OLMALI"
+  },
+  {
+   "cumle": 137,
+   "tur": "ust_kart",
+   "yazi": "≈6–8 BİN / Anadolu'da (tahmin)"
+  },
+  {
+   "cumle": 141,
+   "tur": "liste",
+   "yazi": "YABAN DOMUZU mu? · ÇOBAN KÖPEĞİ mi?",
+   "not": "Son 15 sn: bitiş ekranı için sağ yarı boş."
+  }
+ ]
+}

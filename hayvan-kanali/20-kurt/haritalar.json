@@ -1,0 +1,244 @@
+{
+ "haritalar": [
+  {
+   "ad": "harita_sarikamis",
+   "nokta": [
+    40.34,
+    42.59
+   ],
+   "yer": "SARIKAMIŞ",
+   "alt": "KARS · TÜRKİYE",
+   "bas": [
+    24,
+    33,
+    48,
+    44
+   ],
+   "son": [
+    39.8,
+    39.3,
+    45.0,
+    41.6
+   ],
+   "etiketler": [
+    [
+     39.0,
+     35.0,
+     "TÜRKİYE"
+    ],
+    [
+     41.6,
+     44.6,
+     "GÜRCİSTAN"
+    ]
+   ],
+   "vurgu_ulke": [
+    "Turkey"
+   ],
+   "sure": 5.0,
+   "ses": true,
+   "etiket_sonra": true
+  },
+  {
+   "ad": "harita_gps_izi",
+   "nokta": [
+    40.34,
+    42.59
+   ],
+   "yer": "SARIKAMIŞ",
+   "alt": "TEMSİLÎ GÜZERGÂH",
+   "bas": [
+    37.5,
+    38.6,
+    45.5,
+    42.0
+   ],
+   "son": [
+    40.2,
+    39.0,
+    44.4,
+    41.4
+   ],
+   "ek_noktalar": [
+    [
+     40.6,
+     43.1,
+     "KARS",
+     "",
+     "sag"
+    ],
+    [
+     39.72,
+     43.05,
+     "AĞRI",
+     "",
+     "sag"
+    ],
+    [
+     39.9,
+     41.27,
+     "ERZURUM",
+     "",
+     "sol"
+    ]
+   ],
+   "iz": [
+    [
+     40.34,
+     42.59
+    ],
+    [
+     40.55,
+     42.95
+    ],
+    [
+     40.2,
+     43.2
+    ],
+    [
+     39.8,
+     42.9
+    ],
+    [
+     39.95,
+     42.2
+    ],
+    [
+     39.9,
+     41.6
+    ],
+    [
+     40.25,
+     42.1
+    ],
+    [
+     40.34,
+     42.59
+    ]
+   ],
+   "iz_not": "Temsilî döngü; gerçek GPS noktası değildir. harita_kart.py 'iz' alanını henüz çizmiyor.",
+   "vurgu_ulke": [
+    "Turkey"
+   ],
+   "sure": 5.0,
+   "ses": true,
+   "etiket_sonra": true
+  },
+  {
+   "ad": "harita_edirne_kars",
+   "nokta": [
+    41.68,
+    26.56
+   ],
+   "yer": "EDİRNE",
+   "alt": "≈ 1.674 KM",
+   "bas": [
+    24,
+    33,
+    48,
+    45
+   ],
+   "son": [
+    25.0,
+    35.5,
+    45.5,
+    43.0
+   ],
+   "ek_noktalar": [
+    [
+     40.6,
+     43.1,
+     "KARS",
+     "",
+     "sol"
+    ]
+   ],
+   "etiketler": [
+    [
+     39.0,
+     33.5,
+     "TÜRKİYE"
+    ]
+   ],
+   "vurgu_ulke": [
+    "Turkey"
+   ],
+   "sure": 5.0,
+   "ses": true,
+   "etiket_sonra": true
+  },
+  {
+   "ad": "harita_bolu_duzce",
+   "nokta": [
+    40.73,
+    31.61
+   ],
+   "yer": "BOLU · DÜZCE",
+   "alt": "BATI KARADENİZ",
+   "bas": [
+    24,
+    33,
+    48,
+    44
+   ],
+   "son": [
+    28.5,
+    39.0,
+    35.0,
+    42.3
+   ],
+   "etiketler": [
+    [
+     42.0,
+     33.0,
+     "KARADENİZ"
+    ]
+   ],
+   "vurgu_ulke": [
+    "Turkey"
+   ],
+   "sure": 5.0,
+   "ses": true,
+   "etiket_sonra": true
+  },
+  {
+   "ad": "harita_alpler",
+   "nokta": [
+    46.2,
+    12.0
+   ],
+   "yer": "İTALYA ALPLERİ",
+   "alt": "GENÇ KURTLARIN YOLU",
+   "bas": [
+    -10,
+    35,
+    35,
+    56
+   ],
+   "son": [
+    5.0,
+    43.5,
+    18.0,
+    48.5
+   ],
+   "vurgu_ulke": [
+    "Italy"
+   ],
+   "sure": 5.0,
+   "ses": true,
+   "etiket_sonra": true,
+   "etiketler": [
+    [
+     47.6,
+     13.8,
+     "AVUSTURYA"
+    ],
+    [
+     45.0,
+     10.5,
+     "İTALYA"
+    ]
+   ]
+  }
+ ]
+}
