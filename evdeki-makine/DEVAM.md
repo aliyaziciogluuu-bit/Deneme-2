@@ -173,3 +173,7 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 - Zaten kullandığımız: yarı saydam kasa (x-ray), parçaya yapışık mini etiket, 1,5–3 sn kesme.
 - Denenecek (tek değişken kuralıyla, kanal sahibine sorulacak): (1) cümle döngüsü — son cümle ilk cümleye bağlanır ("…Yoksa kombi kendini kapatır." → "Kombi kendini neden kapatır?"); (2) nötr sahnede tek kontrast ok (akış/kuvvet anı); (3) ölçek için insan eli.
 - Felaketle açılış yalnız gerçek ve güvenli sonuçla (yapay tehlike yok kuralı aynen).
+
+## Strateji notu (28 Ara — yalnız bilgi)
+- Tek konuyu parça parça Shorts serisine çevirme (rakipte 1,2 Mn): kombi serisi → pompa, eşanjör, genleşme tankı (tamir tarifi yok). Model hazır, maliyet ≈ses.
+- "Neden pahalı?" + mekanizma: "İnverter klima neden daha pahalı?", "Kombi kartı neden bu kadar pahalı?" (fiyat rakamı yok).
