@@ -255,8 +255,9 @@
   "yazi": "Üstelik kuzeye gidip sonra doğduğu topraklara geri döndü.",
   "duyulan": "Üstelik kuzeye gidip sonra doğduğu topraklara geri döndü.",
   "hata": 0,
-  "sure": 3.54,
-  "uygun": true
+  "sure": 4.83,
+  "uygun": true,
+  "tek_basina": true
  },
  "087": {
   "yazi": "Çoğu genç kurt bu kadar uzağa gitmiyor.",
