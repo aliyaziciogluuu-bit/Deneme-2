@@ -288,10 +288,11 @@
  },
  "092": {
   "yazi": "Bazıları uzun süre eş bulamıyor ve zaman zaman doğduğu sürüye geri dönüyor.",
-  "duyulan": "bazıları uzun süre eş bulamıyor ve zaman zaman doğduğu süreye geri dönüyor.",
-  "hata": 1,
-  "sure": 5.04,
-  "uygun": true
+  "duyulan": "Bazıları uzun süre eş bulamıyor ve zaman zaman doğduğu sürüye geri dönüyor.",
+  "hata": 0,
+  "sure": 5.83,
+  "uygun": true,
+  "tek_basina": true
  },
  "093": {
   "yazi": "Peki bir gün yolunda bir kurt belirirse?",
@@ -698,8 +699,9 @@
   "yazi": "Baştaki sorunun cevabı kısa: kaçmıyorsun.",
   "duyulan": "Baştaki sorunun cevabı kısa. Kaçmıyorsun.",
   "hata": 0,
-  "sure": 3.42,
-  "uygun": true
+  "sure": 3.44,
+  "uygun": true,
+  "tek_basina": true
  },
  "097": {
   "yazi": "Yanında çocuk varsa onu yakınında tutuyorsun.",
@@ -773,10 +775,11 @@
  },
  "108": {
   "yazi": "Kars çevresinde kurtlar, ayılar ve vaşaklar mevcut ormanlardan bile büyük alanlar kullanabiliyor.",
-  "duyulan": "Kart çevresinde kurtlar, ayılar ve vaşaklar mevcut ormanlardan bile büyük alanlar kullanabiliyor.",
-  "hata": 1,
-  "sure": 6.98,
-  "uygun": true
+  "duyulan": "Kars çevresinde kurtlar, ayılar ve vaşaklar mevcut ormanlardan bile büyük alanlar kullanabiliyor.",
+  "hata": 0,
+  "sure": 8.46,
+  "uygun": true,
+  "tek_basina": true
  },
  "111": {
   "yazi": "Karşılaşırsan serisinin sıradaki bölümünü sen seç: yaban domuzu mu, çoban köpeği mi?",
