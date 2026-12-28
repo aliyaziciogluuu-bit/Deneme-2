@@ -1,6 +1,6 @@
-# Otomatik bekçi raporu – 27.12.2026 06:54
+# Otomatik bekçi raporu – 28.12.2026 06:53
 
-Boş disk: 29.0 GB
+Boş disk: 25.5 GB
 
 ### 00-fragman
 - YAPILACAK: uzun: video yok → üretim hattı
@@ -29,7 +29,6 @@ Boş disk: 29.0 GB
 
 ### 04-yarasa
 - UYARI: kaynak açılamıyor (HTTP 000): https://www.tarimorman.gov.tr/DKMP — açılamayan kaynak listede kalmaz
-- UYARI: kaynak açılamıyor (HTTP 429): https://www.tr.wikipedia.org/wiki/Mısır_meyve_yarasası — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 05-baykus
@@ -42,14 +41,12 @@ Boş disk: 29.0 GB
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 07-kirlangic
-- UYARI: kaynak açılamıyor (HTTP 429): https://www.tr.wikipedia.org/wiki/Ev_kırlangıcı — açılamayan kaynak listede kalmaz
 - UYARI: kaynak açılamıyor (HTTP 000): https://www.rspca.org.uk/adviceandwelfare/wildlife/birds/baby/swifts — açılamayan kaynak listede kalmaz
 - UYARI: kaynak açılamıyor (HTTP 000): https://www.rspca.org.uk/adviceandwelfare/wildlife/birds/baby — açılamayan kaynak listede kalmaz
 - UYARI: kaynak açılamıyor (HTTP 000): https://www.rspca.org.uk/adviceandwelfare/wildlife/birds/injured — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 08-kara-kurbagasi
-- UYARI: kaynak açılamıyor (HTTP 429): https://www.en.wikipedia.org/wiki/Parotoid_gland — açılamayan kaynak listede kalmaz
 - UYARI: kaynak açılamıyor (HTTP 000): https://www.rspca.org.uk/adviceandwelfare/wildlife/amphibians — açılamayan kaynak listede kalmaz
 - UYARI: kaynak açılamıyor (HTTP 000): https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/firstaid — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
@@ -62,7 +59,6 @@ Boş disk: 29.0 GB
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 10-semender
-- UYARI: kaynak açılamıyor (HTTP 429): https://www.en.wikipedia.org/wiki/Salamander_(legendary_creature) — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 11-bahce-yilani
@@ -80,7 +76,6 @@ Boş disk: 29.0 GB
 
 ### 14-karinca
 - UYARI: kaynak açılamıyor (HTTP 404): https://www.doi.org/10.33706/jemcr.1614170 — açılamayan kaynak listede kalmaz
-- UYARI: kaynak açılamıyor (HTTP 429): https://www.en.wikipedia.org/wiki/Pharaoh_ant — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 15-kis-derlemesi
@@ -97,7 +92,6 @@ Boş disk: 29.0 GB
 
 ### 18-ak-leylek
 - UYARI: uzun: kapanışta 'abone ol' var; sıradaki videoyu bir soruyla duyur (buyume_kurallari.md 1)
-- UYARI: kaynak açılamıyor (HTTP 429): https://www.tr.wikipedia.org/wiki/Leylek — açılamayan kaynak listede kalmaz
 - YAPILACAK: uzun: video yok → üretim hattı
 
 ### 19-kirpi-hikaye
