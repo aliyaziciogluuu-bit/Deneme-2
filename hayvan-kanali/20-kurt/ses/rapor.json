@@ -456,10 +456,11 @@
  },
  "028": {
   "yazi": "Ama iri bir köpek de kurda benzeyen iz bırakabiliyor.",
-  "duyulan": "Ama iri bir köpekte kurda benzeyen iz bırakabiliyor.",
-  "hata": 2,
-  "sure": 3.26,
-  "uygun": false
+  "duyulan": "Ama iri bir köpek de kurda benzeyen iz bırakabiliyor.",
+  "hata": 0,
+  "sure": 3.44,
+  "uygun": true,
+  "tek_basina": true
  },
  "029": {
   "yazi": "Yakında insan ayak izi de varsa, baktığın iz iri bir köpeğe ait olabilir.",
@@ -518,11 +519,12 @@
   "uygun": true
  },
  "042": {
-  "yazi": "Kurtlar en çok hangi ayda uluyor?",
-  "duyulan": "Kurtlar en çok hangi ayda oluyor?",
-  "hata": 1,
-  "sure": 2.88,
-  "uygun": false
+  "yazi": "Kurt ulumaları en çok hangi ayda artıyor?",
+  "duyulan": "Kurt ulumaları en çok hangi ayda artıyor?",
+  "hata": 0,
+  "sure": 3.07,
+  "uygun": true,
+  "tek_basina": true
  },
  "044": {
   "yazi": "Bin altı yüz kilometrelik haritayı unutma; ona döneceğiz.",
