@@ -27,3 +27,6 @@ Maliyet tahmini: ana kareler ≈0,3 $; video 6–8 sahne ≈150–200 vidIQ kred
 Sahip: "Karakter bu olsun" (fotoğraf: nane yeşili, uykulu gözlü pelüş koala). Referans yalnız oyuncak kırpılarak alındı (anime-deneme/referans/koala_ref.jpg); bebek/yüz hiçbir dış servise gitmez, videoda bebek yok.
 Hikâye uyarlaması: Pamuk kuzu yerine pelüş koala. Fedakârlık: ipliğini çözmek yerine gövdesiyle camı kapatıp yavruyu sarar; sabah ıslanmış, dikişi açılmış; çocuğun elleri onu diker.
 Not: oyuncak ticari bir ürün olabilir; birebir kopya yerine kendi sürümümüz (aynı renk ve uykulu gözler + küçük kırmızı atkı/yama) önerildi.
+
+## Tarz kararı (28.12.2026 17:51)
+Sahip: "3d tarzla devam et sana attığım görseldeki oyuncağın aynısı olsun biyerde paylaşmayacam". Karar: 3D, atkısız, kapalı uykulu gözler, oyuncağın birebir aynısı. Plan: önce koala + yavru kedi birlikte 1 referans kare, sonra 6 sahne bu kareden (7 × ≈0,04 $ = ≈0,28 $, onay bekliyor).
