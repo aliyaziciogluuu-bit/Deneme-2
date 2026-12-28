@@ -1,12 +1,12 @@
 {
- "006": {
+ "004": {
   "yazi": "Kurtlar köyün kıyısına kadar yaklaşabiliyor, ama insandan uzak yerleri seçiyor; peki neden onları görmüyoruz?",
   "duyulan": "Kurtlar köyün kıyısına kadar yaklaşabiliyor ama insandan uzak yerleri seçiyor. Peki neden onları görmüyoruz?",
   "hata": 0,
   "sure": 6.86,
   "uygun": true
  },
- "007": {
+ "006": {
   "yazi": "İlk ipucu saatte: Amerika'daki Yellowstone Ulusal Parkı'nda kurtlar en çok şafakta ve alacakaranlıkta etkin.",
   "duyulan": "İlk ipucu saatte. Amerika'daki Yellowstone Ulusal Parkı'nda kurtlar en çok şafakta ve alacakaranlıkta etkin.",
   "hata": 0,
@@ -14,100 +14,63 @@
   "uygun": true,
   "tek_basina": true
  },
- "009": {
+ "008": {
   "yazi": "Birinci iz: saat. Kurt ne zaman dışarı çıkıyor?",
   "duyulan": "Birinci is saat. Kurt ne zaman dışarı çıkıyor?",
   "hata": 1,
   "sure": 3.42,
   "uygun": true
  },
- "012": {
+ "010": {
   "yazi": "İkinci iz: insan. Kurt bizden neden kaçıyor?",
   "duyulan": "İkinci iz insan. Kurt bizden neden kaçıyor?",
   "hata": 0,
   "sure": 3.38,
   "uygun": true
  },
- "014": {
-  "yazi": "Orman yollarında durum ne?",
-  "duyulan": "Orman yollarında durum ne?",
-  "hata": 0,
-  "sure": 1.52,
-  "uygun": true,
-  "tek_basina": true
- },
- "015": {
-  "yazi": "Bolu ve Düzce'de araştırmacılar orman yollarını taradı; kesim ve sürütme işlerinin sürdüğü hiçbir yerde kurt bulamadı.",
-  "duyulan": "Bolu ve Düzce'de araştırmacılar orman yollarını taradı. Kesim ve sürütme işlerinin sürdüğü hiçbir yerde kurt bulamadı.",
-  "hata": 0,
-  "sure": 6.4,
-  "uygun": true
- },
- "016": {
-  "yazi": "Kayıtların çoğu bin yüz metrenin üstündeydi; kurtlar dik, kuzeye bakan ve insandan uzak yamaçları seçiyordu.",
-  "duyulan": "Kayıtların çoğu 1100 metrenin üstündeydi. Kurtlar dik, kuzeye bakan ve insandan uzak yamaçları seçiyordu.",
-  "hata": 0,
-  "sure": 7.44,
-  "uygun": true,
-  "tek_basina": true
- },
- "018": {
-  "yazi": "Ama bazen sürpriz yapıyorlar: Samsun'daki kurtlar denizden yalnızca yüz seksen metre yükseklikte görüntülendi.",
-  "duyulan": "Ama bazen sürpriz yapıyorlar. Samsun'daki kurtlar denizden yalnızca 180 metre yükseklikte görüntülendi.",
-  "hata": 0,
-  "sure": 6.1,
-  "uygun": true
- },
- "020": {
-  "yazi": "İnsanla karşılaşmak her zaman iyi bitmiyor: Kars'ta vericili kurtların bir kısmına araba çarptı, bir kısmı silahla öldürüldü.",
-  "duyulan": "İnsanla karşılaşmak her zaman iyi bitmiyor. Kars'ta vericili kurtların bir kısmına araba çarptı, bir kısmı silahla öldürüldü.",
-  "hata": 0,
-  "sure": 7.0,
-  "uygun": true
- },
- "021": {
+ "017": {
   "yazi": "Peki kurt, seni görmeden de fark edebilir mi?",
   "duyulan": "Peki kurt seni görmeden de fark edebilir mi?",
   "hata": 0,
   "sure": 2.37,
   "uygun": true
  },
- "022": {
+ "018": {
   "yazi": "Üçüncü iz: burun.",
   "duyulan": "Üçüncü iz burun.",
   "hata": 0,
   "sure": 1.9,
   "uygun": true
  },
- "024": {
+ "020": {
   "yazi": "Bir kokudan, başka bir kurdun cinsiyetini, ne yediğini ve kokunun ne kadar önce bırakıldığını okuyabiliyor.",
   "duyulan": "bir kokudan başka bir kurdun cinsiyetini, ne yediğini ve kokunun ne kadar önce bırakıldığını okuyabiliyor.",
   "hata": 0,
   "sure": 5.68,
   "uygun": true
  },
- "026": {
+ "022": {
   "yazi": "Kurdun burnunun insanınkinden binlerce kat güçlü olduğu tahmin ediliyor.",
   "duyulan": "kurdun burnunun insanınkinden binlerce kat güçlü olduğu tahmin ediliyor.",
   "hata": 0,
   "sure": 3.94,
   "uygun": true
  },
- "027": {
+ "023": {
   "yazi": "Yani sen kurdu göremeden, o seni çoktan koklamış olabilir.",
   "duyulan": "Yani sen kurdu göremeden o seni çoktan koklamış olabilir.",
   "hata": 0,
   "sure": 3.74,
   "uygun": true
  },
- "028": {
+ "024": {
   "yazi": "Bir de ses var: kurtlar ulumayla haber veriyor, topraklarını duyuruyor ve sürünün ne zaman toplanacağını ayarlıyor.",
   "duyulan": "Bir de ses var. Kurtlar uluma ile haber veriyor, topraklarını duyuruyor ve sürünün ne zaman toplanacağını ayarlıyor.",
   "hata": 0,
   "sure": 6.44,
   "uygun": true
  },
- "029": {
+ "025": {
   "yazi": "Yellowstone'da ulumalar ormanda on bir, açık alanda on altı kilometre öteden duyulabiliyor.",
   "duyulan": "Yellowstone'da ulu malar ormanda 11, açık alanda 16 kilometre öteden duyulabiliyor.",
   "hata": 0,
@@ -115,85 +78,42 @@
   "uygun": true,
   "tek_basina": true
  },
- "034": {
-  "yazi": "Dördüncü iz: mesafe.",
-  "duyulan": "Dördüncü iz, mesafe.",
-  "hata": 0,
-  "sure": 1.88,
-  "uygun": true
- },
- "036": {
+ "032": {
   "yazi": "Komşu sürülerin alanları üst üste binebiliyor, ama aynı yeri aynı anda kullanmıyorlar.",
   "duyulan": "Komşu sürülerin alanları üst üste binebiliyor ama aynı yeri aynı anda kullanmıyorlar.",
   "hata": 0,
   "sure": 4.8,
   "uygun": true
  },
- "037": {
-  "yazi": "Kuzeybatı Anadolu'da iki bölgede sürü büyüklüğü iki üç kurttan sekiz kurda kadar değişti.",
-  "duyulan": "Kuzeybatı Anadolu'da iki bölgede sürü büyüklüğü iki üç kurttan sekiz kurda kadar değişti.",
-  "hata": 0,
-  "sure": 5.8,
-  "uygun": true
- },
- "038": {
-  "yazi": "Av bol, insan az olan yerde sürüler daha büyüktü.",
-  "duyulan": "Av bol, insan az olan yerde, sürüler daha büyüktü.",
-  "hata": 0,
-  "sure": 3.06,
-  "uygun": true
- },
- "039": {
+ "033": {
   "yazi": "Demek ki kurt yok değil: gecenin, utangaçlığın, burnun ve mesafenin arkasında.",
   "duyulan": "Demek ki kurt yok değil, gecenin, utangaçlığın, burnun ve mesafenin arkasında.",
   "hata": 0,
   "sure": 5.28,
   "uygun": true
  },
- "043": {
+ "038": {
   "yazi": "Rastgele toplanmış bir grup değiller: sürü çoğunlukla tek bir üreyen çiftten ve onların çocuklarından oluşan bir aile.",
   "duyulan": "rastgele toplanmış bir grup değiller. Sürü çoğunlukla tek bir üreyen çiften ve onların çocuklarından oluşan bir aile.",
   "hata": 1,
   "sure": 6.86,
   "uygun": true
  },
- "044": {
+ "039": {
   "yazi": "Sürüyü yöneten de bir kavga şampiyonu değil, anne ile baba.",
   "duyulan": "Sürüyü yöneten de bir kavga şampiyonu değil, anne ile baba.",
   "hata": 0,
   "sure": 3.52,
   "uygun": true
  },
- "045": {
-  "yazi": "Şubat ortası.",
-  "duyulan": "Şubat ortası.",
-  "hata": 0,
-  "sure": 1.24,
-  "uygun": true
- },
- "046": {
-  "yazi": "Yellowstone'da kurtlar tam bu sırada çiftleşiyor ve çoğunlukla tek eşli yaşıyorlar.",
-  "duyulan": "Yellowstone'da kurtlar tam bu sırada çiftleşiyor ve çoğunlukla tek eşli yaşıyorlar.",
-  "hata": 0,
-  "sure": 5.04,
-  "uygun": true,
-  "tek_basina": true
- },
- "047": {
-  "yazi": "Dişi kurt yılda yalnızca bir kez, yaklaşık bir hafta boyunca çiftleşmeye hazır oluyor.",
-  "duyulan": "dişi kurt yılda yalnızca bir kez yaklaşık bir hafta boyunca çiftleşmeye hazır oluyor.",
-  "hata": 0,
-  "sure": 4.76,
-  "uygun": true
- },
- "049": {
+ "041": {
   "yazi": "Aile topraklarını ulumayla da koruyor; başka sürüler için bu işaretler ve ulumalar, sınırı gösteren bir tabela gibi.",
   "duyulan": "Aile topraklarını uluma ile de koruyor. Başka sürüler için bu işaretler ve ulumalar sınırı gösteren bir tabela gibi.",
   "hata": 1,
   "sure": 6.8,
   "uygun": true
  },
- "051": {
+ "043": {
   "yazi": "Yellowstone'da on bir binden fazla uluma kaydedildi; şubatta ulumalar mayısa göre dört kat daha sıktı.",
   "duyulan": "Yellowstone'da 11.000'den fazla uluma kaydedildi. Şubatta ulumalar Mayıs'a göre 4 kat daha sıktı.",
   "hata": 0,
@@ -201,38 +121,7 @@
   "uygun": true,
   "tek_basina": true
  },
- "052": {
-  "yazi": "Uluma saatleri de belli: kurtlar akşam ve sabaha karşı daha sık uluyor.",
-  "duyulan": "Uluma saatleri de belli, kurtlar akşam ve sabaha karşı daha sık uluyor.",
-  "hata": 0,
-  "sure": 4.58,
-  "uygun": true,
-  "tek_basina": true
- },
- "053": {
-  "yazi": "Kurtların neden uluduğunun hepsi bilinmiyor; tehlikeyi haber vermek ve ayrı düşen aile üyesini bulmak nedenler arasında.",
-  "duyulan": "Kurtların neden uluduğunun hepsi bilinmiyor. Tehlikeyi haber vermek ve ayrı düşen aile üyesini bulmak nedenler arasında.",
-  "hata": 0,
-  "sure": 7.7,
-  "uygun": true,
-  "tek_basina": true
- },
- "054": {
-  "yazi": "Kurtların takvimi kâğıda gerek duymuyor: şubatta düğün, nisanda doğum.",
-  "duyulan": "Kurtların takvimi kağıda gerek duymuyor. Şubatta düğün, nisanda doğum.",
-  "hata": 0,
-  "sure": 4.48,
-  "uygun": true,
-  "tek_basina": true
- },
- "055": {
-  "yazi": "Gebelik altmış üç gün sürüyor.",
-  "duyulan": "Gebelik 63 gün sürüyor.",
-  "hata": 0,
-  "sure": 1.54,
-  "uygun": true
- },
- "060": {
+ "048": {
   "yazi": "Nisan ortası; Yellowstone'da yavrular çoğunlukla bu sıralarda doğuyor.",
   "duyulan": "Nisan ortası, Yellowstone'da yavrular çoğunlukla bu sıralarda doğuyor.",
   "hata": 0,
@@ -240,300 +129,126 @@
   "uygun": true,
   "tek_basina": true
  },
- "062": {
+ "050": {
   "yazi": "Gözlerini on iki ile on dört gün sonra açacaklar.",
   "duyulan": "Gözlerini 12 ila 14 gün sonra açacaklar.",
   "hata": 0,
   "sure": 2.62,
   "uygun": true
  },
- "064": {
+ "052": {
   "yazi": "İlk bakışlarının rengi mavi olacak, çünkü kurt yavruları mavi gözlü doğuyor.",
   "duyulan": "İlk bakışlarının rengi mavi olacak çünkü kurt yavruları mavi gözlü doğuyor.",
   "hata": 0,
   "sure": 4.16,
   "uygun": true
  },
- "065": {
+ "053": {
   "yazi": "Büyüdükçe bu renk açık sarıya, altına ya da kahverengiye dönüyor.",
   "duyulan": "Büyüdükçe bu renk açık sarıya, altına ya da kahverengiye dönüyor.",
   "hata": 0,
   "sure": 3.6,
   "uygun": true
  },
- "067": {
+ "055": {
   "yazi": "Yavrular ilk altı hafta çoğunlukla yuvanın içinde kalıyor.",
   "duyulan": "Yavrular ilk 6 hafta çoğunlukla yuvanın içinde kalıyor.",
   "hata": 0,
   "sure": 2.9,
   "uygun": true
  },
- "069": {
-  "yazi": "Kurtlar işbirliğiyle yavru büyütüyor: anne babanın yanında sürünün diğer üyeleri de yavrulara bakıyor.",
-  "duyulan": "Kurtlar iş birliğiyle yavru büyütüyor. Anne babanın yanında, sürünün diğer üyeleri de yavrulara bakıyor.",
-  "hata": 0,
-  "sure": 5.4,
-  "uygun": true
- },
- "070": {
-  "yazi": "Alaska'da bir kurdun tasmasındaki kamera, bir yaşındaki genç bir dişinin anneyle birlikte yavrulara baktığını kaydetti.",
-  "duyulan": "Alaska'da bir kurdun tasmasındaki kamera, bir yaşındaki genç bir dişinin anne ile birlikte yavrulara baktığını kaydetti.",
-  "hata": 0,
-  "sure": 5.8,
-  "uygun": true
- },
- "071": {
-  "yazi": "O yavrular bir aydan küçüktü ve anne sütüyle besleniyordu.",
-  "duyulan": "O yavrular bir aydan küçüktü ve anne sütüyle besleniyordu.",
-  "hata": 0,
-  "sure": 3.04,
-  "uygun": true
- },
- "072": {
-  "yazi": "Bir başka kayıtta, bir sürünün babası bir aylık bir yavruyla yuvada oynuyordu.",
-  "duyulan": "Bir başka kayıtta bir sürünün babası bir aylık bir yavruyla yuvada oynuyordu.",
-  "hata": 0,
-  "sure": 3.8,
-  "uygun": true
- },
- "074": {
+ "061": {
   "yazi": "Yavrular beş ile dokuz hafta süt emiyor.",
   "duyulan": "Yavrular 5 ila 9 hafta süt emiyor.",
   "hata": 0,
   "sure": 2.06,
   "uygun": true
  },
- "075": {
-  "yazi": "Sonra aile yemeği midesinde taşıyıp yavruların önüne bırakıyor ve bu düzen üç ay daha sürebiliyor.",
-  "duyulan": "Sonra aile yemeği midesinde taşıyıp yavruların önüne bırakıyor ve bu düzen 3 ay daha sürebiliyor.",
-  "hata": 0,
-  "sure": 5.22,
-  "uygun": true
- },
- "076": {
+ "063": {
   "yazi": "Dört yavrunun hepsi büyüyecek mi?",
   "duyulan": "Dört yavrunun hepsi büyüyecek mi?",
   "hata": 0,
   "sure": 1.64,
   "uygun": true
  },
- "077": {
-  "yazi": "Yellowstone'da yuvadan çıkan yavrular ortalama dört; yıl sonuna doğru bunlardan ortalama üçü hayatta kalıyor.",
-  "duyulan": "Yellowstone'da yuvadan çıkan yavrular ortalama 4, yıl sonuna doğru bunlardan ortalama 3'ü hayatta kalıyor.",
-  "hata": 0,
-  "sure": 6.53,
-  "uygun": true,
-  "tek_basina": true
- },
- "078": {
-  "yazi": "Demek ki her yavru ilk kışını göremiyor.",
-  "duyulan": "Demek ki her yavru ilk kışını göremiyor.",
-  "hata": 0,
-  "sure": 2.06,
-  "uygun": true
- },
- "079": {
-  "yazi": "Yavru kayıplarının bir nedeni hastalık: orada köpeklerde de görülen bir virüsün salgınları, yavru ölümlerini belirgin biçimde artırmış.",
-  "duyulan": "Yavru kayıplarının bir nedeni hastalık. Orada köpeklerde de görülen bir virüsün salgınları yavru ölümlerini belirgin biçimde artırmış.",
-  "hata": 0,
-  "sure": 7.8,
-  "uygun": true,
-  "tek_basina": true
- },
- "080": {
-  "yazi": "Bir bölgede kurt sayısı arttıkça yavrular daha az hayatta kalıyor; nedeni muhtemelen komşu sürülerle artan rekabet.",
-  "duyulan": "Bir bölgede kurt sayısı arttıkça yavrular daha az hayatta kalıyor. Nedeni muhtemelen komşu sürülerle artan rekabet.",
-  "hata": 0,
-  "sure": 6.3,
-  "uygun": true
- },
- "081": {
+ "065": {
   "yazi": "Yavrular büyüdükçe yuvadan daha uzağa çıkıyor.",
   "duyulan": "Yavrular büyüdükçe yuvadan daha uzağa çıkıyor.",
   "hata": 0,
   "sure": 2.46,
   "uygun": true
  },
- "082": {
-  "yazi": "Aile onlar için yuvanın dışında bir buluşma yeri seçiyor; biyologlar buna buluşma alanı diyor.",
-  "duyulan": "aile onlar için yuvanın dışında bir buluşma yeri seçiyor. Biyologlar buna buluşma alanı diyor.",
+ "066": {
+  "yazi": "Sonbahar; yavrular altı aylık oldu.",
+  "duyulan": "Sonbahar. Yavrular 6 aylık oldu.",
   "hata": 0,
-  "sure": 5.08,
+  "sure": 2.6,
   "uygun": true
  },
- "083": {
-  "yazi": "Yemek geldikçe yavrular orada bekliyor.",
-  "duyulan": "Yemek geldikçe yavrular orada bekliyor.",
-  "hata": 0,
-  "sure": 2.16,
-  "uygun": true
- },
- "084": {
-  "yazi": "Yaz, komşu sürüler arasında göreceli bir sakinlik mevsimi; ulumalara neredeyse yalnız aile üyeleri karşılık veriyor.",
-  "duyulan": "Yaz, komşu sürüler arasında göreceli bir sakinlik mevzimi. Ulumalara neredeyse yalnız aile üyeleri karşılık veriyor.",
-  "hata": 1,
-  "sure": 7.28,
-  "uygun": true
- },
- "085": {
-  "yazi": "Yellowstone'da bir kurt ortalama saatte sekiz kilometre hızla yürüyor, kısa mesafede saatte elli kilometreyi aşabiliyor.",
-  "duyulan": "Yellowstone'da bir kurt ortalama saatte 8 kilometre hızla yürüyor. Kısa mesafede saatte 50 kilometreyi aşabiliyor.",
-  "hata": 0,
-  "sure": 7.3,
-  "uygun": true,
-  "tek_basina": true
- },
- "088": {
-  "yazi": "Siyah rengin geni, köpeklerle çok eski bir karışmadan gelmiş olabilir.",
-  "duyulan": "Siyah rengin yeni, köpeklerle çok eski bir karışmadan gelmiş olabilir.",
-  "hata": 1,
-  "sure": 4.12,
-  "uygun": true
- },
- "089": {
-  "yazi": "Yellowstone'da sürüler ortalama on kurda yakın, ama geyik avı için en verimli sürü yalnızca dört kurt.",
-  "duyulan": "Yellowstone'da sürüler ortalama 10 kurda yakın ama giyik avı için en verimli sürü yalnızca 4 kurt.",
-  "hata": 1,
-  "sure": 6.8,
-  "uygun": true,
-  "tek_basina": true,
-  "duyulan_buyuk": "Yellowstone'da sürüler ortalama 10 kurda yakın ama geyik avı için en verimli sürü yalnızca 4 kurt.",
-  "hata_buyuk": 0,
-  "not": "17.12.2026 large-v3 ikinci dinleme"
- },
- "091": {
+ "067": {
   "yazi": "Artık aileyle birlikte geniş bir alanda dolaşabiliyorlar ve avlanmaya yardım edebiliyorlar.",
   "duyulan": "Artık aileyle birlikte geniş bir alanda dolaşabiliyorlar ve avlanmaya yardım edebiliyorlar.",
   "hata": 0,
   "sure": 5.4,
   "uygun": true
  },
- "092": {
-  "yazi": "Yedi sekiz aylık yavrular neredeyse yetişkin boyuna ulaşıyor ve yetişkinlerle birlikte geziyor.",
-  "duyulan": "7-8 aylık yavrular neredeyse yetişkin boyuna ulaşıyor ve yetişkinlerle birlikte geziyor.",
-  "hata": 0,
-  "sure": 5.52,
-  "uygun": true
- },
- "093": {
-  "yazi": "Sonbaharda gerginlik başlıyor: Yellowstone'da ekimden şubata kadar ulumalara yabancı sürüler daha çok karşılık veriyor.",
-  "duyulan": "Sonbahar'da gerginlik başlıyor. Yellowstone'da ekimden Şubat'a kadar ulu malara yabancı sürüler daha çok karşılık veriyor.",
-  "hata": 0,
-  "sure": 6.97,
-  "uygun": true,
-  "tek_basina": true
- },
- "094": {
-  "yazi": "Aynı aylarda sürüler topraklarında daha geniş dolaşıyor.",
-  "duyulan": "aynı aylarda sürüler topraklarında daha geniş dolaşıyor.",
-  "hata": 0,
-  "sure": 3.5,
-  "uygun": true,
-  "tek_basina": true
- },
- "095": {
-  "yazi": "Bir buçuk ile iki yaş arasında kurtlar tam büyüyor ve iri avı tek başına yakalayabiliyor.",
-  "duyulan": "Bir buçuk ile iki yaş arasında kurtlar tam büyüyor ve iri avı tek başına yakalayabiliyor.",
-  "hata": 0,
-  "sure": 5.66,
-  "uygun": true
- },
- "097": {
-  "yazi": "Büyük yabani av azaldığında kurtlar çöplüklere ve sürülere yönelebiliyor.",
-  "duyulan": "Büyük yabani hava zaldığında kurtlar çöplüklere ve sürülere yönelebiliyor.",
-  "hata": 2,
-  "sure": 3.94,
-  "uygun": true,
-  "duyulan_buyuk": "Büyük yabani av azaldığında kurtlar çöplüklere ve sürülere yönelebiliyor.",
-  "hata_buyuk": 0,
-  "not": "17.12.2026 large-v3 ikinci dinleme (son_kontrol kuralı)"
- },
- "099": {
-  "yazi": "Yellowstone'da kurtlar ortalama iki yaşında sürüden ayrılıyor; bu yaş bir ile dört arasında değişebiliyor.",
-  "duyulan": "Yellowstone'da kurtlar, ortalama iki yaşında sürüden ayrılıyor. Bu yaş bir ila dört arasında değişebiliyor.",
-  "hata": 0,
-  "sure": 6.39,
-  "uygun": true,
-  "tek_basina": true
- },
- "100": {
+ "072": {
   "yazi": "Neden ayrılıyorlar?",
   "duyulan": "Neden ayrılıyorlar?",
   "hata": 0,
   "sure": 0.92,
   "uygun": true
  },
- "101": {
-  "yazi": "Kurtlar iki yaş civarında üreyebiliyor, ama sürüde genellikle tek bir üreyen çift var.",
-  "duyulan": "Kurtlar iki yaş civarında üreyebiliyor ama sürüde genellikle tek bir üreyen çift var.",
-  "hata": 0,
-  "sure": 5.04,
-  "uygun": true
- },
- "102": {
+ "074": {
   "yazi": "Eş arayan genç kurt, sürüde yer boşalmadıkça doğduğu yerden ayrılmak zorunda.",
   "duyulan": "Eş arayan genç kurt, sürüde yer boşalmadıkça doğduğu yerden ayrılmak zorunda.",
   "hata": 0,
   "sure": 4.46,
   "uygun": true
  },
- "103": {
-  "yazi": "Ayrılışların çoğu sonbahara ve kışa denk geliyor.",
-  "duyulan": "ayrılışların çoğu sonbahara ve kışa denk geliyor.",
-  "hata": 0,
-  "sure": 2.8,
-  "uygun": true
- },
- "104": {
+ "075": {
   "yazi": "Sen bir genç kurtsun ve bütün hayatını bu toprakta geçirdin.",
   "duyulan": "Sen bir genç kurtsun ve bütün hayatını bu toprakta geçirdin.",
   "hata": 0,
   "sure": 3.28,
   "uygun": true
  },
- "105": {
-  "yazi": "Ayrılmak, memleketten ayrılmak gibi: dışarıda yollar, yabancı sürüler ve insanlar var.",
-  "duyulan": "Ayrılmak memleketten ayrılmak gibi. Dışarıda yollar, yabancı sürüler ve insanlar var.",
-  "hata": 0,
-  "sure": 5.42,
-  "uygun": true
- },
- "107": {
+ "078": {
   "yazi": "Kurtlar bir günde kırk sekiz kilometreye kadar yürüyebiliyor.",
   "duyulan": "Kurtlar bir günde 48 kilometreye kadar yürüyebiliyor.",
   "hata": 1,
   "sure": 3.08,
   "uygun": true
  },
- "109": {
+ "080": {
   "yazi": "Eşini en çok ulumayla arıyor, bir de kokuyla.",
   "duyulan": "Eşini en çok uzuma ile arıyor, bir de kokuyla.",
   "hata": 1,
   "sure": 3.61,
   "uygun": true
  },
- "110": {
+ "081": {
   "yazi": "Uluma iki ucu keskin: eş bulmaya yarıyor, ama bazen kurdun başını derde de sokabiliyor.",
   "duyulan": "Uluma iki ucu keskin, eş bulmaya yarıyor ama bazen kurdun başını derde de sokabiliyor.",
   "hata": 0,
   "sure": 5.92,
   "uygun": true
  },
- "112": {
+ "083": {
   "yazi": "İtalya Alpleri'nde genetik izlemeyle yeniden yakalanan kurtlar düz çizgide en az ortalama altmış altı kilometre uzaklaştı.",
   "duyulan": "İtalya Alplerinde genetik izleme ile yeniden yakalanan kurtlar düz çizgide en az ortalama 66 kilometre uzaklaştı.",
   "hata": 0,
   "sure": 7.3,
   "uygun": true
  },
- "113": {
+ "084": {
   "yazi": "En uzun yolculuk en az beş yüz on yedi kilometreydi.",
   "duyulan": "en uzun yolculuk en az 517 kilometreydi.",
   "hata": 0,
   "sure": 3.16,
   "uygun": true
  },
- "114": {
+ "085": {
   "yazi": "Amerika'da bir Meksika kurdu iki ayda gittiği yolla en az bin iki yüz kilometre kat etti.",
   "duyulan": "Amerika'da bir Meksika kurdu, iki ayda gittiği yolla en az 1200 kilometre kat etti.",
   "hata": 0,
@@ -541,21 +256,21 @@
   "uygun": true,
   "tek_basina": true
  },
- "115": {
+ "086": {
   "yazi": "Üstelik kuzeye gidip sonra doğduğu topraklara geri döndü.",
   "duyulan": "Üstelik kuzeye gidip sonra doğduğu topraklara geri döndü.",
   "hata": 0,
   "sure": 3.48,
   "uygun": true
  },
- "116": {
+ "087": {
   "yazi": "Çoğu genç kurt bu kadar uzağa gitmiyor.",
   "duyulan": "Çoğu genç kurtup bu kadar uzağa gitmiyor.",
   "hata": 1,
   "sure": 2.04,
   "uygun": true
  },
- "118": {
+ "089": {
   "yazi": "Yellowstone'da kurtlar ortalama dört beş yıl yaşıyor; kaydedilen en yaşlı kurt on iki buçuk yaşına kadar yaşadı.",
   "duyulan": "Yellowstone'da kurtlar ortalama 4-5 yıl yaşıyor. Kaydedilen en yaşlı kurt 12.5 yaşına kadar yaşadı.",
   "hata": 0,
@@ -563,100 +278,63 @@
   "uygun": true,
   "tek_basina": true
  },
- "119": {
+ "090": {
   "yazi": "Yellowstone'da tasmalı kurtların çoğu sonunda rakip sürülerin elinde ölmüş; yabancı topraklar tehlikeli.",
   "duyulan": "Yellowstone'da tasmalıkurtların çoğu sonunda rakip sürülerin elinde ölmüş. Yabancı topraklar tehlikeli.",
   "hata": 0,
   "sure": 5.72,
   "uygun": true
  },
- "120": {
+ "091": {
   "yazi": "Bazı kurtlar eş bulup yeni bir sürü kuruyor.",
   "duyulan": "Bazı kurtlar eş bulup yeni bir sürü kuruyor.",
   "hata": 0,
   "sure": 2.28,
   "uygun": true
  },
- "121": {
+ "092": {
   "yazi": "Bazıları uzun süre eş bulamıyor ve zaman zaman doğduğu sürüye geri dönüyor.",
   "duyulan": "Bazıları uzun süre eş bulamıyor ve zaman zaman doğduğu süreye geri dönüyor.",
   "hata": 1,
   "sure": 4.52,
   "uygun": true
  },
- "122": {
-  "yazi": "Yine de yabanda kurt nüfusunun sağlığı, genç kurtların ayrılmasına ve yeni sürüler kurmasına bağlı.",
-  "duyulan": "Yine de yabanda kurt nüfusunun sağlığı genç kurtların ayrılmasına ve yeni sürüler kurmasına bağlı.",
-  "hata": 0,
-  "sure": 5.74,
-  "uygun": true
- },
- "123": {
-  "yazi": "Komşu kurt sürüleri arasında sürekli gen akışı var; bunun sürmesi için ormanların birbirine bağlı kalması önemli.",
-  "duyulan": "Komşu kurt sürüleri arasında sürekli gen akışı var. Bunun sürmesi için ormanların birbirine bağlı kalması önemli.",
-  "hata": 0,
-  "sure": 6.79,
-  "uygun": true,
-  "tek_basina": true
- },
- "124": {
+ "093": {
   "yazi": "Peki bir gün yolunda bir kurt belirirse?",
   "duyulan": "Peki bir gün yolunda bir kurt belirirse?",
   "hata": 0,
   "sure": 2.22,
   "uygun": true
  },
- "125": {
+ "094": {
   "yazi": "Sen bir yolcusun ve ormanın kıyısında bir kurt belirdi.",
   "duyulan": "Sen bir yolcusun ve ormanın kıyısında bir kurt belirdi.",
   "hata": 0,
   "sure": 3.42,
   "uygun": true
  },
- "127": {
+ "096": {
   "yazi": "Koşmuyor, sırtını dönmüyor, dik durup sesini yükseltiyorsun; kurt çok yakınsa yüzü ona dönük yavaşça geri çekiliyorsun.",
   "duyulan": "Koşmuyor, sırtını dönmüyor, dik durup sesini yükseltiyorsun. Kurt çok yakınsa yüzü ona dönük yavaşça geri çekiliyorsun.",
   "hata": 0,
   "sure": 8.28,
   "uygun": true
  },
- "131": {
-  "yazi": "Isırık ya da tırmalama olursa yarayı hemen yıkayıp sağlık kuruluşuna gidiyorsun.",
-  "duyulan": "Isırık ya da tırmalama olursa, yarayı hemen yıkayıp sağlık kuruluşuna gidiyorsun.",
-  "hata": 0,
-  "sure": 4.06,
-  "uygun": true
- },
- "133": {
-  "yazi": "Sarıkamış'ta araştırmacılar iki bin on birden beri kurtlara uydu vericisi takıyor.",
-  "duyulan": "Sarıkamış'ta araştırmacılar 2011'den beri kurtlara uydu vericisi takıyor.",
-  "hata": 0,
-  "sure": 4.55,
-  "uygun": true,
-  "tek_basina": true
- },
- "137": {
-  "yazi": "Anadolu'da tahminen altı ile sekiz bin kurt var; bazı bölgelerde azalsa da bu topraklarda bütünüyle yok olmadı.",
-  "duyulan": "Anadolu'da tahminen 6 ile 8 bin kurt var. Bazı bölgelerde azalsa da bu topraklarda bütünüyle yok olmadı.",
-  "hata": 0,
-  "sure": 7.34,
-  "uygun": true
- },
- "138": {
+ "107": {
   "yazi": "Dört iz de aynı yere çıkıyor: kurt geceyi seçiyor, insandan kaçıyor, kokuyla ve ulumayla konuşuyor, geniş alanda yaşıyor.",
   "duyulan": "Dört izde aynı yere çıkıyor. Kurt geceyi seçiyor, insandan kaçıyor, kokuyla ve ulumayla konuşuyor, geniş alanda yaşıyor.",
   "hata": 0,
   "sure": 9.6,
   "uygun": true
  },
- "139": {
+ "109": {
   "yazi": "Sen onu görmedin; ama o belki seni çoktan fark etti.",
   "duyulan": "Sen onu görmedin ama o belki seni çoktan fark etti.",
   "hata": 0,
   "sure": 3.54,
   "uygun": true
  },
- "140": {
+ "110": {
   "yazi": "Görmemek, orada olmamak demek değil.",
   "duyulan": "Görmemek, orada olmamak demek değil.",
   "hata": 0,

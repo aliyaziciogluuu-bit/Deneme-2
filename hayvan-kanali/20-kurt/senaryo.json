@@ -1,5 +1,5 @@
 {
- "baslik": "Bu Kurt 1.600 Kilometre Yürüdü: Biz Kurtları Neden Hiç Görmüyoruz?",
+ "baslik": "Bir Kurt 1.600 Kilometre Yürüdü: Biz Kurtları Neden Hiç Görmüyoruz?",
  "aciklama": "Sarıkamış'ta verici takılan dört yaşında bir kurt, altı ayda yaklaşık 1.600 kilometre yol yaptı. Peki bu kadar yürüyen bir hayvanı biz neden hiç görmüyoruz?\nYanlış Tanınan Komşular: evinin çevresindeki hayvanlar hakkında yanlış bilinenleri kayıtlarla anlatıyoruz. Komşunu tanı.\n\nBu videoda kurt (Canis lupus): kurtlar neden görülmez, gece mi çıkar, kurt izi köpek izinden nasıl ayrılır, uluması kaç kilometreden duyulur, sürüsü nasıl bir aile, genç kurt neden ayrılır, kurtla karşılaşırsan kaçmalı mısın.\n\nÖğretmenler ve veliler: bu videoyu derste ve evde kullanabilirsiniz; kaynaklar aşağıda.\n\nGÜVENLİK: Kurt yaklaşırsa koşma, sırtını dönme; dik dur, kollarını sallayıp yüksek sesle konuş, çocukları yanında tut. Çok yakındaysa yüzün ona dönük yavaşça geri çekil. Asla besleme. Bir yaban hayvanı ısırır ya da tırmalarsa yarayı bol su ve sabunla en az on beş dakika yıkayıp sağlık kuruluşuna başvur. Karar doktora ve yetkililere aittir. Tuhaf davranan ya da yerleşim yerine yaklaşan kurt için bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne haber verebilirsin.\n\nNot: 1.600 kilometre ve 5.600 kilometrekare bilgileri Anadolu Ajansı'nın 2021 tarihli haberine dayanır. Haritadaki güzergâh temsilîdir; kurdun gerçek GPS izi yayımlanmamıştır. Videodaki kurt görüntüleri o kurda ait değildir. Sayıların çoğu Kuzey Amerika ve İtalya çalışmalarına dayanır; Anadolu'da aynı davranışların geçerli olduğu varsayılmıştır. Altı ile sekiz bin kurt bir tahmindir. İz ölçüsü Kuzey Amerika kurtları içindir ve tek başına tür ayırmaya yetmez. Türkiye'de kurt koruma altındadır ve avı yasaktır (Ölmez ve Demirbaş 2024 derlemesine göre).",
  "yorum_sorusu": "Karşılaşırsan serisinde sıradakini sen seç: yaban domuzu mu, çoban köpeği mi? Seçimini ve köyünde kurda ne dendiğini yaz.",
  "kaynaklar": [
@@ -88,7 +88,7 @@
   "not": "footage/ambiyans.wav henüz yok: ses hazır olunca python3 ambiyans_kur.py 20-kurt (hat.py öncesi)."
  },
  "baslik_secenekleri": [
-  "Bu Kurt 1.600 Kilometre Yürüdü: Biz Kurtları Neden Hiç Görmüyoruz?",
+  "Bir Kurt 1.600 Kilometre Yürüdü: Biz Kurtları Neden Hiç Görmüyoruz?",
   "Altı Ayda 1.600 Kilometre Yürüyen Kurdu Sen Neden Göremezsin?",
   "Kurtlar Köyün Kıyısındayken Neden Onları Hiç Görmüyoruz?"
  ],
@@ -108,17 +108,13 @@
      ]
     },
     {
-     "yazi": "İki bin yirmi birde harita, onu izleyenleri bile şaşırttı.",
+     "yazi": "İki bin yirmi birde vericiden gelen veriler, onu izleyenleri bile şaşırttı.",
      "kaynak": [
       19
      ]
     },
     {
-     "yazi": "Durdurup tahmin et: bu kurt altı ayda ne kadar yürüdü?",
-     "kaynak": []
-    },
-    {
-     "yazi": "Cevap: yaklaşık bin altı yüz kilometre.",
+     "yazi": "Altı ayda yaklaşık bin altı yüz kilometre yürüdü.",
      "kaynak": [
       19
      ]
@@ -130,15 +126,15 @@
      ]
     },
     {
-     "yazi": "Sonunda da o haritanın bize ne gösterdiğini göreceğiz.",
-     "kaynak": []
-    },
-    {
      "yazi": "Kurtlar köyün kıyısına kadar yaklaşabiliyor, ama insandan uzak yerleri seçiyor; peki neden onları görmüyoruz?",
      "kaynak": [
       1,
       15
      ]
+    },
+    {
+     "yazi": "Cevabın tamamı sonda, haritaya döndüğümüzde.",
+     "kaynak": []
     },
     {
      "yazi": "İlk ipucu saatte: Amerika'daki Yellowstone Ulusal Parkı'nda kurtlar en çok şafakta ve alacakaranlıkta etkin.",
@@ -167,47 +163,29 @@
      ]
     },
     {
-     "yazi": "İtalya'nın güneyinde kameralar, kurtların ve av hayvanlarının ağırlıkla geceleri etkin olduğunu gösterdi.",
-     "kaynak": [
-      16
-     ]
-    },
-    {
      "yazi": "İkinci iz: insan. Kurt bizden neden kaçıyor?",
      "kaynak": []
     },
     {
-     "yazi": "Utangaç bir hayvan bu; motor sesi duysa büyük ihtimalle yönünü değiştirir.",
+     "yazi": "Utangaç bir hayvan bu; insandan genellikle uzak durmayı seçiyor.",
      "kaynak": [
       6
      ]
     },
     {
-     "yazi": "Orman yollarında durum ne?",
+     "yazi": "Kurt orman yollarına ne kadar yaklaşıyor?",
      "kaynak": []
     },
     {
-     "yazi": "Bolu ve Düzce'de araştırmacılar orman yollarını taradı; kesim ve sürütme işlerinin sürdüğü hiçbir yerde kurt bulamadı.",
+     "yazi": "Bolu ve Düzce'de kesim yapılan hiçbir alanda kurt bulunamadı.",
      "kaynak": [
       15
      ]
     },
     {
-     "yazi": "Kayıtların çoğu bin yüz metrenin üstündeydi; kurtlar dik, kuzeye bakan ve insandan uzak yamaçları seçiyordu.",
+     "yazi": "Kayıtların çoğu bin yüz metrenin üstündeydi.",
      "kaynak": [
       15
-     ]
-    },
-    {
-     "yazi": "Samsun'da bir üniversite yerleşkesine fotokapan kuruldu; kurt çok seyrek göründü.",
-     "kaynak": [
-      14
-     ]
-    },
-    {
-     "yazi": "Ama bazen sürpriz yapıyorlar: Samsun'daki kurtlar denizden yalnızca yüz seksen metre yükseklikte görüntülendi.",
-     "kaynak": [
-      14
      ]
     },
     {
@@ -218,7 +196,7 @@
      ]
     },
     {
-     "yazi": "İnsanla karşılaşmak her zaman iyi bitmiyor: Kars'ta vericili kurtların bir kısmına araba çarptı, bir kısmı silahla öldürüldü.",
+     "yazi": "Kars'ta vericili kurtların bazılarına araba çarptı, bazıları silahla öldürüldü.",
      "kaynak": [
       2
      ]
@@ -285,7 +263,7 @@
      "kaynak": []
     },
     {
-     "yazi": "Kurdun ön ayak izi yaklaşık dokuz ile on üç santim uzunluğunda.",
+     "yazi": "Kuzey Amerika kurtlarında ön ayak izi yaklaşık dokuz ile on üç santim uzunluğunda.",
      "kaynak": [
       20
      ]
@@ -297,7 +275,7 @@
      ]
     },
     {
-     "yazi": "Yakında insan ayak izi varsa, büyük ihtimalle köpek izine bakıyorsun.",
+     "yazi": "Yakında insan ayak izi de varsa, baktığın iz iri bir köpeğe ait olabilir.",
      "kaynak": [
       20
      ]
@@ -308,7 +286,7 @@
    "ad": "III. Geniş Topraklar",
    "cumleler": [
     {
-     "yazi": "Dördüncü iz: mesafe.",
+     "yazi": "Dördüncü iz: mesafe. Bir aile ne kadar yer kaplıyor?",
      "kaynak": []
     },
     {
@@ -322,18 +300,6 @@
      "yazi": "Komşu sürülerin alanları üst üste binebiliyor, ama aynı yeri aynı anda kullanmıyorlar.",
      "kaynak": [
       9
-     ]
-    },
-    {
-     "yazi": "Kuzeybatı Anadolu'da iki bölgede sürü büyüklüğü iki üç kurttan sekiz kurda kadar değişti.",
-     "kaynak": [
-      0
-     ]
-    },
-    {
-     "yazi": "Av bol, insan az olan yerde sürüler daha büyüktü.",
-     "kaynak": [
-      0
      ]
     },
     {
@@ -358,7 +324,11 @@
    "ad": "IV. Kurt Ailesi",
    "cumleler": [
     {
-     "yazi": "Herkes kurt sürüsünü kavgayla kurulmuş bir çete sanır. Oysa işin aslı bambaşka.",
+     "yazi": "Kurt sürüsünü kavgayla kurulmuş bir çete sananlar var. Oysa işin aslı bambaşka.",
+     "kaynak": []
+    },
+    {
+     "yazi": "Sürüde kimler var?",
      "kaynak": []
     },
     {
@@ -372,23 +342,6 @@
      "kaynak": [
       3,
       9
-     ]
-    },
-    {
-     "yazi": "Şubat ortası.",
-     "kaynak": []
-    },
-    {
-     "yazi": "Yellowstone'da kurtlar tam bu sırada çiftleşiyor ve çoğunlukla tek eşli yaşıyorlar.",
-     "kaynak": [
-      4
-     ],
-     "ses": "Yellostoun'da kurtlar tam bu sırada çiftleşiyor ve çoğunlukla tek eşli yaşıyorlar."
-    },
-    {
-     "yazi": "Dişi kurt yılda yalnızca bir kez, yaklaşık bir hafta boyunca çiftleşmeye hazır oluyor.",
-     "kaynak": [
-      11
      ]
     },
     {
@@ -415,30 +368,6 @@
      "ses": "Yellostoun'da on bir binden fazla uluma kaydedildi; şubatta ulumalar mayısa göre dört kat daha sıktı."
     },
     {
-     "yazi": "Uluma saatleri de belli: kurtlar akşam ve sabaha karşı daha sık uluyor.",
-     "kaynak": [
-      9
-     ]
-    },
-    {
-     "yazi": "Kurtların neden uluduğunun hepsi bilinmiyor; tehlikeyi haber vermek ve ayrı düşen aile üyesini bulmak nedenler arasında.",
-     "kaynak": [
-      9
-     ]
-    },
-    {
-     "yazi": "Kurtların takvimi kâğıda gerek duymuyor: şubatta düğün, nisanda doğum.",
-     "kaynak": [
-      4
-     ]
-    },
-    {
-     "yazi": "Gebelik altmış üç gün sürüyor.",
-     "kaynak": [
-      4
-     ]
-    },
-    {
      "yazi": "Bin altı yüz kilometrelik haritayı unutma; ona döneceğiz.",
      "kaynak": []
     },
@@ -453,7 +382,7 @@
      ]
     },
     {
-     "yazi": "Yuvalar büyük bir kökün, kayanın ya da yamacın altına kazılıyor; girişi bir tünel, içi geniş bir oda.",
+     "yazi": "Yuva bir kökün ya da kayanın altına kazılıyor.",
      "kaynak": [
       4
      ]
@@ -508,35 +437,26 @@
      "kaynak": []
     },
     {
-     "yazi": "Kurtlar işbirliğiyle yavru büyütüyor: anne babanın yanında sürünün diğer üyeleri de yavrulara bakıyor.",
+     "yazi": "Anne babayla birlikte sürünün diğer üyeleri de yavru büyütüyor.",
      "kaynak": [
       12
      ]
     },
     {
-     "yazi": "Alaska'da bir kurdun tasmasındaki kamera, bir yaşındaki genç bir dişinin anneyle birlikte yavrulara baktığını kaydetti.",
+     "yazi": "Alaska'da tasma kamerası, genç bir dişiyi yavrulara bakarken kaydetti.",
      "kaynak": [
       13
      ]
     },
     {
-     "yazi": "O yavrular bir aydan küçüktü ve anne sütüyle besleniyordu.",
+     "yazi": "Başka bir kayıtta baba, bir aylık yavruyla oynuyordu.",
      "kaynak": [
       13
      ]
     },
     {
-     "yazi": "Bir başka kayıtta, bir sürünün babası bir aylık bir yavruyla yuvada oynuyordu.",
-     "kaynak": [
-      13
-     ]
-    },
-    {
-     "yazi": "Yani genç kurtlar yalnız ağabey ya da abla değil; bakıcılığa da katılabiliyor.",
-     "kaynak": [
-      13,
-      12
-     ]
+     "yazi": "Sence bir kurt bir günde en çok kaç kilometre yürür?",
+     "kaynak": []
     },
     {
      "yazi": "Yavrular beş ile dokuz hafta süt emiyor.",
@@ -545,7 +465,7 @@
      ]
     },
     {
-     "yazi": "Sonra aile yemeği midesinde taşıyıp yavruların önüne bırakıyor ve bu düzen üç ay daha sürebiliyor.",
+     "yazi": "Sonra aile yemeği midesinde taşıyıp yavruların önüne bırakıyor.",
      "kaynak": [
       4
      ]
@@ -555,29 +475,11 @@
      "kaynak": []
     },
     {
-     "yazi": "Yellowstone'da yuvadan çıkan yavrular ortalama dört; yıl sonuna doğru bunlardan ortalama üçü hayatta kalıyor.",
+     "yazi": "Yellowstone'da dört yavrudan ortalama üçü yıl sonuna ulaşıyor.",
      "kaynak": [
       4
      ],
-     "ses": "Yellostoun'da yuvadan çıkan yavrular ortalama dört; yıl sonuna doğru bunlardan ortalama üçü hayatta kalıyor."
-    },
-    {
-     "yazi": "Demek ki her yavru ilk kışını göremiyor.",
-     "kaynak": [
-      4
-     ]
-    },
-    {
-     "yazi": "Yavru kayıplarının bir nedeni hastalık: orada köpeklerde de görülen bir virüsün salgınları, yavru ölümlerini belirgin biçimde artırmış.",
-     "kaynak": [
-      12
-     ]
-    },
-    {
-     "yazi": "Bir bölgede kurt sayısı arttıkça yavrular daha az hayatta kalıyor; nedeni muhtemelen komşu sürülerle artan rekabet.",
-     "kaynak": [
-      12
-     ]
+     "ses": "Yellostoun'da dört yavrudan ortalama üçü yıl sonuna ulaşıyor."
     }
    ]
   },
@@ -591,57 +493,7 @@
      ]
     },
     {
-     "yazi": "Aile onlar için yuvanın dışında bir buluşma yeri seçiyor; biyologlar buna buluşma alanı diyor.",
-     "kaynak": [
-      4
-     ]
-    },
-    {
-     "yazi": "Yemek geldikçe yavrular orada bekliyor.",
-     "kaynak": [
-      4
-     ]
-    },
-    {
-     "yazi": "Yaz, komşu sürüler arasında göreceli bir sakinlik mevsimi; ulumalara neredeyse yalnız aile üyeleri karşılık veriyor.",
-     "kaynak": [
-      10
-     ]
-    },
-    {
-     "yazi": "Yellowstone'da bir kurt ortalama saatte sekiz kilometre hızla yürüyor, kısa mesafede saatte elli kilometreyi aşabiliyor.",
-     "kaynak": [
-      4
-     ],
-     "ses": "Yellostoun'da bir kurt ortalama saatte sekiz kilometre hızla yürüyor, kısa mesafede saatte elli kilometreyi aşabiliyor."
-    },
-    {
-     "yazi": "Bütün kurtlar gri mi?",
-     "kaynak": []
-    },
-    {
-     "yazi": "Yellowstone'da kurtların yaklaşık yarısı siyah, yarısı gri.",
-     "kaynak": [
-      4
-     ],
-     "ses": "Yellostoun'da kurtların yaklaşık yarısı siyah, yarısı gri."
-    },
-    {
-     "yazi": "Siyah rengin geni, köpeklerle çok eski bir karışmadan gelmiş olabilir.",
-     "kaynak": [
-      4
-     ]
-    },
-    {
-     "yazi": "Yellowstone'da sürüler ortalama on kurda yakın, ama geyik avı için en verimli sürü yalnızca dört kurt.",
-     "kaynak": [
-      11,
-      17
-     ],
-     "ses": "Yellostoun'da sürüler ortalama on kurda yakın, ama geyik avı için en verimli sürü yalnızca dört kurt."
-    },
-    {
-     "yazi": "Bin altı yüz kilometrenin sırrına az kaldı; ama önce genç bir kurdun yolu var.",
+     "yazi": "Sonbahar; yavrular altı aylık oldu.",
      "kaynak": []
     },
     {
@@ -651,45 +503,21 @@
      ]
     },
     {
-     "yazi": "Yedi sekiz aylık yavrular neredeyse yetişkin boyuna ulaşıyor ve yetişkinlerle birlikte geziyor.",
-     "kaynak": [
-      9
-     ]
-    },
-    {
-     "yazi": "Sonbaharda gerginlik başlıyor: Yellowstone'da ekimden şubata kadar ulumalara yabancı sürüler daha çok karşılık veriyor.",
+     "yazi": "Sonbaharda yabancı sürüler ulumalara daha sık karşılık veriyor.",
      "kaynak": [
       10
      ],
-     "ses": "Sonbaharda gerginlik başlıyor: Yellostoun'da ekimden şubata kadar ulumalara yabancı sürüler daha çok karşılık veriyor."
+     "ses": "Sonbaharda yabancı sürüler ulumalara daha sık karşılık veriyor."
     },
     {
-     "yazi": "Aynı aylarda sürüler topraklarında daha geniş dolaşıyor.",
-     "kaynak": [
-      10
-     ]
-    },
-    {
-     "yazi": "Bir buçuk ile iki yaş arasında kurtlar tam büyüyor ve iri avı tek başına yakalayabiliyor.",
+     "yazi": "Bir buçuk, iki yaşında iri avı tek başına yakalayabiliyorlar.",
      "kaynak": [
       3
      ]
     },
     {
-     "yazi": "Her kurt yemeğini ormanda mı buluyor?",
+     "yazi": "O kadar yol yürüyen kurt nasıl görünmez kalıyor? Cevaba az kaldı.",
      "kaynak": []
-    },
-    {
-     "yazi": "Büyük yabani av azaldığında kurtlar çöplüklere ve sürülere yönelebiliyor.",
-     "kaynak": [
-      1
-     ]
-    },
-    {
-     "yazi": "Orman parçalandıkça ve av azaldıkça kurt insana daha yakın yaşamak zorunda kalabiliyor.",
-     "kaynak": [
-      1
-     ]
     }
    ]
   },
@@ -697,18 +525,18 @@
    "ad": "VI. Yola Çıkan Genç",
    "cumleler": [
     {
-     "yazi": "Yellowstone'da kurtlar ortalama iki yaşında sürüden ayrılıyor; bu yaş bir ile dört arasında değişebiliyor.",
+     "yazi": "Yellowstone'da kurtlar ortalama iki yaşında sürüden ayrılıyor.",
      "kaynak": [
       4
      ],
-     "ses": "Yellostoun'da kurtlar ortalama iki yaşında sürüden ayrılıyor; bu yaş bir ile dört arasında değişebiliyor."
+     "ses": "Yellostoun'da kurtlar ortalama iki yaşında sürüden ayrılıyor."
     },
     {
      "yazi": "Neden ayrılıyorlar?",
      "kaynak": []
     },
     {
-     "yazi": "Kurtlar iki yaş civarında üreyebiliyor, ama sürüde genellikle tek bir üreyen çift var.",
+     "yazi": "Sürüde genellikle tek bir üreyen çift var.",
      "kaynak": [
       3
      ]
@@ -721,28 +549,23 @@
      ]
     },
     {
-     "yazi": "Ayrılışların çoğu sonbahara ve kışa denk geliyor.",
-     "kaynak": [
-      3
-     ]
-    },
-    {
      "yazi": "Sen bir genç kurtsun ve bütün hayatını bu toprakta geçirdin.",
      "kaynak": [
       3
      ]
     },
     {
-     "yazi": "Ayrılmak, memleketten ayrılmak gibi: dışarıda yollar, yabancı sürüler ve insanlar var.",
+     "yazi": "Ayrılmak memleketten gitmek gibi: yollar, yabancı sürüler, insanlar.",
      "kaynak": [
       3
      ]
     },
     {
-     "yazi": "Kurtlar çoğu zaman aynı cinsiyetten kardeşleriyle birlikte yola çıkıyor.",
+     "yazi": "Yellowstone'da genç kurtlar sık sık aynı cinsiyetten kardeşleriyle birlikte yola çıkıyor.",
      "kaynak": [
       11
-     ]
+     ],
+     "ses": "Yellostoun'da genç kurtlar sık sık aynı cinsiyetten kardeşleriyle birlikte yola çıkıyor."
     },
     {
      "yazi": "Kurtlar bir günde kırk sekiz kilometreye kadar yürüyebiliyor.",
@@ -832,18 +655,6 @@
      ]
     },
     {
-     "yazi": "Yine de yabanda kurt nüfusunun sağlığı, genç kurtların ayrılmasına ve yeni sürüler kurmasına bağlı.",
-     "kaynak": [
-      3
-     ]
-    },
-    {
-     "yazi": "Komşu kurt sürüleri arasında sürekli gen akışı var; bunun sürmesi için ormanların birbirine bağlı kalması önemli.",
-     "kaynak": [
-      1
-     ]
-    },
-    {
      "yazi": "Peki bir gün yolunda bir kurt belirirse?",
      "kaynak": []
     }
@@ -872,10 +683,22 @@
      ]
     },
     {
+     "yazi": "Yanında çocuk varsa onu yakınında tutuyorsun.",
+     "kaynak": [
+      6
+     ]
+    },
+    {
      "yazi": "Ona asla yiyecek de vermiyorsun.",
      "kaynak": [
       4,
       6
+     ]
+    },
+    {
+     "yazi": "Tuhaf davranan bir kurt görürsen uzaklaş ve yetkililere haber ver.",
+     "kaynak": [
+      4
      ]
     },
     {
@@ -892,7 +715,11 @@
      "ses": "Yellostoun'da hiçbir kurt insana saldırmadı, ama başka yerlerde birkaç saldırı olmuş."
     },
     {
-     "yazi": "Isırık ya da tırmalama olursa yarayı hemen yıkayıp sağlık kuruluşuna gidiyorsun.",
+     "yazi": "Ya ısırırsa?",
+     "kaynak": []
+    },
+    {
+     "yazi": "Isırık ya da tırmalama olursa yarayı bol su ve sabunla uzun uzun yıkayıp sağlık kuruluşuna gidiyorsun.",
      "kaynak": [
       18
      ]
@@ -907,34 +734,14 @@
      "kaynak": []
     },
     {
-     "yazi": "Sarıkamış'ta araştırmacılar iki bin on birden beri kurtlara uydu vericisi takıyor.",
-     "kaynak": [
-      2
-     ]
-    },
-    {
      "yazi": "O kurt altı ayda Kars, Ağrı ve Erzurum'u dolaşmıştı.",
      "kaynak": [
       19
      ]
     },
     {
-     "yazi": "O bölgede kurtlar, ayılar ve vaşaklar ormanlardan bile büyük alanlar kullanabiliyor.",
-     "kaynak": [
-      19
-     ]
-    },
-    {
-     "yazi": "Yeni korunan alanların ne kadar büyük olması gerektiğini bu yürüyüşler gösteriyor.",
-     "kaynak": [
-      19
-     ]
-    },
-    {
-     "yazi": "Anadolu'da tahminen altı ile sekiz bin kurt var; bazı bölgelerde azalsa da bu topraklarda bütünüyle yok olmadı.",
-     "kaynak": [
-      0
-     ]
+     "yazi": "Peki böyle bir yolcu neden kolay kolay görünmüyor?",
+     "kaynak": []
     },
     {
      "yazi": "Dört iz de aynı yere çıkıyor: kurt geceyi seçiyor, insandan kaçıyor, kokuyla ve ulumayla konuşuyor, geniş alanda yaşıyor.",
@@ -942,6 +749,12 @@
       4,
       6,
       3
+     ]
+    },
+    {
+     "yazi": "O bölgede kurtlar, ayılar ve vaşaklar ormanlardan bile büyük alanlar kullanabiliyor.",
+     "kaynak": [
+      19
      ]
     },
     {
@@ -999,7 +812,7 @@
   "Anadolu Ajansı / NTV (29.12.2021). Genç kurt 6 ayda Kars ile Edirne arasındaki mesafeye yakın yol yürüdü. https://www.ntv.com.tr/galeri/turkiye/6-ayda-kars-ile-edirne-arasindaki-mesafeye-yakin-yol-yurudu,SfGGWPqEG02NF-P3W_JJUg",
   "National Park Service, Mount Rainier: Carnivore Tracking in Washington's National Parks. https://www.nps.gov/mora/planyourvisit/upload/Carnivore-Tracks-12-20-21_508.pdf"
  ],
- "sabit_yorum": "Sıradakini sen seç 👇 Yaban domuzu mu, çoban köpeği mi? Bir de baştaki tahminin kaç kilometreydi, yaz.",
+ "sabit_yorum": "Sıradakini sen seç 👇 Yaban domuzu mu, çoban köpeği mi? Bir de tahminin neydi: bir kurt bir günde kaç kilometre yürür?",
  "ambiyans_kur": {
   "muzik": "../sesler/boz_muzik_km.ogg",
   "muzik_db": -3,
