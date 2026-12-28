@@ -128,7 +128,10 @@
     0,
     1600
    ],
-   "iz_sure": 3.0
+   "iz_sure": 2.2,
+   "zoom_sure": 1.0,
+   "nokta_an": 0.4,
+   "iz_bas": 0.5
   },
   {
    "ad": "harita_edirne_kars",

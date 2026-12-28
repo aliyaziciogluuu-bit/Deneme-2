@@ -571,7 +571,7 @@ C = [
  [P("inat_yavru_oyun", a=(.5, .55, 1.0), b=(.55, .55, .8)), V("px_kurt_a", 1.5, .2, .6, 1.4)],
  [V("px_beyaz_d", 3.0, .4, .5, 1.2, etiket="Temsilî görüntü"), V("px_kar_a", 19.0, zoom=[1.0, 1.1])],
  [P("inat_yavru_oyun", a=(.7, .57, .55), b=(.68, .57, .45), etiket="Temsilî fotoğraf")],
- [G("gr_tahmin", V("px_kurt_b", 21.0, .5, .0, 1.3))],
+ [G("gr_tahmin", V("px_kurt_f", 5.0, .3, .0, 1.2))],
  [G("gr_sut", V("px_beyaz_c", 5.0, .5, .7, 1.2))],
  [V("px_beyaz_c", 9.0, .6, .6, 1.4), P("inat_yavru_cayir", a=(.5, .55, 1.0), b=(.55, .5, .75))],
  [P("inat_yavru_oyun", a=(.3, .55, .65), b=(.35, .55, .52))],
