@@ -9,3 +9,12 @@ Ters köşe: "Herkes kurdun köye saldırmak için indiğini sanır. Oysa…"
 Döngü: son bölüm 1.600 km'ye döner; son kare ilk kareyle aynı kurt/kadraj.
 Başlık adayı: "Bu Kurt 6 Ayda 1.600 Kilometre Yürüdü: Neden? | Anadolu Kurdu" / ayı kalıbı "Kurtla Karşılaşırsan Kaçmalı mısın? | Anadolu Kurdu"
 Maliyet tahmini: ≈0,3 $ (ses). Görüntü Pexels ücretsiz, harita kodla. Veo yok.
+
+## Grafik planı taslağı (28.12.2026 16:12, Gustave grafik hattıyla, ücretsiz)
+- dunya_donusu + harita: Dünya → Türkiye → Kars/Sarıkamış; GPS izi Kars-Ağrı-Erzurum'a çizilir (1.600 km).
+- ust_kart: 1.600 KM / 6 ayda yürüdü · 5.600 km² / kullandığı alan · 38 KG / 4 yaşında · 50. KURT / verici takılan.
+- karsilastirma: Kars → Edirne çizgisi (aynı mesafe).
+- isim_karti: KuzeyDoğa Derneği / Emrah Çoban.
+- liste / ok_semasi: koku, ulumak, gece; burun-kulak okları.
+- uyari_karti: karşılaşırsan KAÇMA · KENDİNİ BÜYÜK GÖSTER (bilgi kontrolüne bağlı).
+Bütün sayılar bilgi kontrolünden sonra.
