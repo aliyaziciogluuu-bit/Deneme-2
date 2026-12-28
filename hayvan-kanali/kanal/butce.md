@@ -266,3 +266,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 29.12.2026 01:25 · Evdeki Makine koala B (gece koruyucu) · flux-kontext-pro 5 kare ≈0,20 $ (sahip onaylı ≈0,25 $). Açılış karesi (uyuyan çocuk + gölge) 2 kez güvenlik filtresine takıldı, ücret yok; durdu.
 - 29.12.2026 01:45 · 20-kurt v3 · 6 cümle yeniden seslendirme (Gemini TTS, 8 deneme) ≈0,03 $ (sahip onaylı 0,05 $)
 - 29.12.2026 01:58 · Evdeki Makine koala dövüş · nano-banana 8 kare ≈0,32 $ (sahip onaylı). Kanal sahibi: çocuk uyurken görünecek (hayalî 3D çizgi karakter; bebek fotoğrafı kullanılmadı).
+- 29.12.2026 02:05 · koala dövüş · nano-banana 2 kare (aynı çocuk) ≈0,08 $ (sahip onaylı). 8b iyi; 2b'de koalanın yüzü çıkmadı.
