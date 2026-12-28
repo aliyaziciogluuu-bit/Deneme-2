@@ -53,3 +53,8 @@
 - 28.12.2026 16:29 — v2 Tur 2 bilgi kontrolü: ONAY (doğruluk 8, güvenlik 9). Önerilen düzeltmeler uygulandı: C13–15 soru-cevap, C64–65 yavru bağlamı, C69 Yellowstone, C61/70/77/108/109 ifade, kart 'GECE'→'ALACAKARANLIK', açıklamadan '6–8 bin' silindi. Açık: kullanılmayan kaynakların listeden temizlenmesi (yapımcı), 'kollarını sallıyorsun' (isteğe bağlı). metin_kontrol 0/0.
 - 28.12.2026 16:29 — Tur 2 eki ONAY: C3 'kolay kolay', C4 'Yürüdüğü yol'; kartlar: 1.600 KM 2→1, KuzeyDoğa 1→0. metin_kontrol 0/0.
 - 28.12.2026 16:49 — ONAY (sahip 'Evet hepsini ekle'): 6 eksik ekleniyor (tam seslendirme ayı üslubu, kapak A/B/C, bitiş ekranı ayı, bölüm başlıkları, kurt izi Shorts, C97 'kollarını sallayıp'). Seslendirme başladı; yapımcı klip/çekim/grafik/kapak/uluma.
+
+## v2 denetim tur 1 — 29.12.2026 01:25
+- Metin editörü: RET (kanca 6, anlatım 6, başlık 8, Shorts 6). Ana sorun: cevap 1:14 ve 2:50'de erken veriliyor; ortada kanal tanıtımı ve "döneceğiz / az kaldı" cümleleri; güvenlik bloğu 47 sn; 5 ağır cümle; m46 sabit yorumda yanlış uzun video başlığı.
+- Kalite kontrol: RET (ses 8, görsel 5, teknik 8). Ana sorun: inat_yavru_oyun 8 kez; 1:45–1:50 "BİNLERCE KAT" kartı başı kapatıyor; 4:12–4:48 ve 6:30 görüntü cümleyi göstermiyor; uluma çakışmıyor (2:03,7–2:06,4).
+- Karar: kanal sahibine soruldu (düzeltme turu 1).
