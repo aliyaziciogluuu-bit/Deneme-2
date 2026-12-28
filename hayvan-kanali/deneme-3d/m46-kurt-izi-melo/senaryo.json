@@ -1,0 +1,145 @@
+{
+ "dikey": true,
+ "baslik": "Karda Bu İzi Görürsen: Kurt mu, Köpek mi? 🐺 #shorts",
+ "aciklama": "Karda kocaman bir pati izi buldun: kurt mu, köpek mi? Kuzey Amerika kurtlarında ön ayak izi yaklaşık 9–13 cm uzunluğundadır; ama iri bir köpek de kurda benzeyen iz bırakabilir. Yakında insan ayak izi de varsa, iz iri bir köpeğe ait olabilir. Tek ize bakıp karar verme.\nKurtla karşılaşırsan koşma, sırtını dönme; dik dur, yüksek sesle konuş, yavaşça geri çekil. Yerleşim yerine yaklaşan kurt için bölgendeki Doğa Koruma ve Milli Parklar şube müdürlüğüne haber verebilirsin.\n\nKaynak: NPS Mount Rainier – Carnivore Tracking (nps.gov)\nGörüntüler: Pexels – Nicky Pe, Zuzanna Musial. Fotoğraflar (iNaturalist, CC BY): Erin McKittrick, José Garrido, Donsky. Kurt görüntüsü temsilîdir.\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #kurt #köpek #doğa #hayvanlar #avludakikomşular",
+ "etiketler": [
+  "kurt izi",
+  "köpek izi",
+  "kurt",
+  "kurt mu köpek mi",
+  "pati izi",
+  "shorts"
+ ],
+ "beyan": "Görüntüler gerçek stok çekim ve fotoğraftır (Pexels, iNaturalist); kurt görüntüsü temsilîdir; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "duygu_piyano_keman_magmi",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Curious, warm Turkish female storyteller, slightly mysterious at the start like telling a winter tale, clear and confident with the facts, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Karda gördüğün en büyük pati izi neye aitti, nerede gördün? Yaz 👇🐺\n\nNot: Kurtla karşılaşırsan koşma, sırtını dönme; dik dur, yüksek sesle konuş ve yavaşça geri çekil. Tam video kanalda: 'Kurt Nerede?'",
+ "sahneler": [
+  {
+   "ad": "Kurt izi",
+   "cumleler": [
+    {
+     "yazi": "Bir kurt karda yürüdü ve arkasında böyle bir iz bıraktı.",
+     "kaynak": [
+      0
+     ]
+    },
+    {
+     "yazi": "Kuzey Amerika kurtlarında ön ayak izi yaklaşık dokuz ile on üç santim.",
+     "kaynak": [
+      0
+     ]
+    },
+    {
+     "yazi": "Ama iri bir köpek de kurda benzeyen iz bırakabiliyor.",
+     "kaynak": [
+      0
+     ]
+    },
+    {
+     "yazi": "Yakında insan ayak izi de varsa, o iz iri bir köpeğe ait olabilir.",
+     "kaynak": [
+      0
+     ]
+    },
+    {
+     "yazi": "Yani tek bir ize bakıp karar verme.",
+     "kaynak": [
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ikonlar": [
+   {
+    "cumle": 0,
+    "tur": "yazi",
+    "e": "KURT MU, KÖPEK Mİ?",
+    "xy": [
+     0.5,
+     0.33
+    ],
+    "ofs": 0.0,
+    "sure": 2.2,
+    "boy": 88
+   },
+   {
+    "cumle": 1,
+    "tur": "yazi",
+    "e": "9–13 CM",
+    "xy": [
+     0.5,
+     0.74
+    ],
+    "ofs": 0.3,
+    "sure": 2.4,
+    "boy": 130
+   },
+   {
+    "cumle": 2,
+    "tur": "yazi",
+    "e": "🐕 KÖPEK İZİ",
+    "xy": [
+     0.5,
+     0.74
+    ],
+    "ofs": 0.2,
+    "sure": 2.0,
+    "boy": 100
+   },
+   {
+    "cumle": 3,
+    "tur": "yazi",
+    "e": "👣 + 🐾 = 🐕?",
+    "xy": [
+     0.5,
+     0.74
+    ],
+    "ofs": 0.4,
+    "sure": 2.4,
+    "boy": 110
+   },
+   {
+    "cumle": 4,
+    "tur": "yazi",
+    "e": "Sen hangi izi gördün? 👇",
+    "xy": [
+     0.5,
+     0.33
+    ],
+    "ofs": 0.3,
+    "sure": 2.6,
+    "boy": 70
+   }
+  ],
+  "cta": [],
+  "son": null
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.0,
+ "bitis_sn": 0.3,
+ "muzik_db": -15,
+ "muzik_oran": 2,
+ "altyazi_y": 0.16,
+ "ozgunluk": "Kendi bilgi Shorts'umuz (m46): uzun kurt videosunun doğrulanmış iz bölümünden; gerçek iz fotoğrafları.",
+ "dongu": "Son plan açılış klibinin ters oynatımı, tam ilk karede (kurt yüzü) biter; kapanış sorusu yalnız ekranda.",
+ "deney_cagri": "Kapanış sorusu yalnız ekranda.",
+ "altyazi_ilk_gizle": 2.0,
+ "kaynaklar": [
+  "NPS Mount Rainier: Carnivore Tracking. nps.gov/mora/planyourvisit/upload/Carnivore-Tracks-12-20-21_508.pdf"
+ ]
+}
