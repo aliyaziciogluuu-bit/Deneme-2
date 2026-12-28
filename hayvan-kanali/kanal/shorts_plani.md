@@ -669,3 +669,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 28.12.2026 15:05 — T11 CQGVBIeCUc4 YouTube yayında (oEmbed 200). IG Reel 15:05'te hâlâ 'scheduled' (attempts 0); 15:35 tekrar kontrol kuruldu. Sabit yorum sahibe hatırlatıldı.
 - 28.12.2026 15:12 — T11 sabit yorum eklendi (kanal sahibi).
 - 28.12.2026 15:12 — YORUM (ayı uzun video): @Fat1h7 'Kurt' (sabit yoruma cevap). Konu sinyali: kurt. Cevap taslağı sahibe verildi.
+- 28.12.2026 15:14 — Düzeltme: @Fat1h7 'Kurt' yorumu, ayı videosunun kapanış sorusuna oy ('Ondan sonrakini sen seç: kurt mu, yaban domuzu mu, çoban köpeği mi?'). 20-kurt uzun video 25.12 18:00'e planlıydı; yayın durumu kayıtta teyitli değil, sahibe soruldu.
