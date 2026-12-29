@@ -6,3 +6,10 @@ Durum: kanal sahibinin seçimi bekleniyor. Eski ev aletleri videoları: silinmez
 ## 29.12.2026 16:33 · Kanal sahibi: yalnız koala kanalı olmasın, "... studio" olsun
 Öneri: **Geceyarısı Studio** (@geceyarisistudio boş göründü). Yedekler: Yamalı Studio (@yamalistudio), Gece Lambası Studio (@gecelambasistudio). Dolu: golgestudio, gecestudio, kivilcimstudio, yankistudio, firtinastudio.
 Açıklama: Gece başlar, kahramanlar uyanır. Her bölümde yeni bir kahraman, yeni bir savaş. Kısa anime aksiyon hikâyeleri. Animasyonlar yapay zekâ ile hazırlanır.
+
+## 29.12.2026 16:40 · Kanal sahibi: ad Türkçe olmasın
+Öneri: **Nightstitch Studio** (@nightstitchstudio boş). Yedekler: Moonpatch Studio (@moonpatchstudio), Ember Paw Studio (@emberpawstudio). Dolu: duskforgestudio, nightpawstudio, plushfury.
+Açıklama (EN): When the lights go out, the heroes wake up. Short anime action stories, a new battle every night. Animations are made with AI.
+Koala başlığı (EN): While He Sleeps, His Toy Fights 🐨 · Kapak: paket/kapak_A_EN.jpg
+Sabit yorum (EN): Who should the koala fight next? 👇
+Koala açıklaması (EN): Every night a shadow comes for him. Every night, his toy wakes up first. Will the shadow come back tomorrow? This video is an AI-made animation. #anime #animation #shorts
