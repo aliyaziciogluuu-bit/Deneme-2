@@ -1133,7 +1133,7 @@
     {
      "klip": "gr_043_0",
      "icindeki": [
-      "px_kar_c__030_10_5050"
+      "px_kurt_uluma__030_13_8020"
      ],
      "pay": 2.5
     },
@@ -1241,18 +1241,18 @@
      "etiket": "Kurt yuvası · Montana"
     },
     {
-     "gorsel": "inat_yavru_oyun",
+     "gorsel": "inat_in_b",
      "a": [
       0.5,
-      0.55,
-      0.95
+      0.62,
+      1.0
      ],
      "b": [
-      0.56,
-      0.56,
-      0.8
+      0.5,
+      0.66,
+      0.82
      ],
-     "etiket": "Temsilî fotoğraf"
+     "etiket": "Kurt yuvası · temsilî"
     }
    ]
   },
@@ -1987,14 +1987,15 @@
      ]
     },
     {
-     "klip": "px_yol_b__090_10_5050",
-     "kx": 0.5,
-     "ky": 0.5,
-     "kz": 1.0,
+     "klip": "gercek_lamar_surusu_c__040_30_1685",
+     "kx": 0.16,
+     "ky": 0.85,
+     "kz": 3.0,
      "kt": [
-      9.0,
-      33.0
-     ]
+      4.0,
+      28.0
+     ],
+     "etiket": "Temsilî görüntü"
     }
    ]
   },
