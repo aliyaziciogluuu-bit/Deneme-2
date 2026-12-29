@@ -76,3 +76,4 @@
 - 29.12.2026 17:45 · Kanal sahibi ONAY: derinlik hareketi bütün kurt fotoğraflarına ("Evet hepsine ekle, bitince videoyu gönder"). Ücretsiz.
 - 29.12.2026 17:48 · Derinlik hareketi video.py ve kurgu_kur.py'ye eklendi. İlk denemede meksika_a yüzü ve kutuk kenarı yırtıldı; esneme sınırı (ESNEME .22) ile düzeldi, 26 fotoğrafın baş/son kareleri incelendi: temiz.
 - 29.12.2026 18:06 · v13: 12 yeni iNaturalist fotoğrafı, 23 plan değişti, hiçbir fotoğraf 2'den fazla değil. Patron paftayı inceledi: kabul; karda/gece ışığı düzeltildi, açıklama kısaltıldı. Kurulum başladı.
+- 29.12.2026 18:36 · v13 kuruldu: 15/15, DECODE_OK, açıklama 4.973, kapak G. Patron 162 kareyi gözden geçirdi, kusur görmedi. Kalite kontrol 12. tur sürüyor.
