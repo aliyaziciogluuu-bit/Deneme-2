@@ -8,7 +8,7 @@ Biçim: dikey 9:16. Üç Seedance parçası (≈10–12 sn); her parçanın son 
 
 | # | Süre | Plan | Tek hareket |
 |---|---|---|---|
-| 1 | 0–1,2 | Orta plan, yavaş yaklaşma | Uzun siyah parmak, çocuğun kucağındaki koalaya uzanıyor (hedef koala, çocuk değil) |
+| 1 | 0–1,2 | Orta plan, yavaş yaklaşma | Uzun siyah parmak, uyuyan çocuğa uzanıyor |
 | 2 | 1,2–2,2 | Yakın plan | Koalanın dikişli gözleri zümrüt yeşili açılıyor |
 | 3 | 2,2–3,4 | Yakın plan, ağır çekim | Koala parmağı iki patisiyle yakalıyor, yeşil kıvılcımlar çıkıyor |
 | 4 | 3,4–5,0 | Geniş plan | Gölge koalayı çocuğun kolundan söküp duvara fırlatıyor |
@@ -29,4 +29,4 @@ Rakipten farkımız:
 
 Ses: Seedance'in kendi müziği ve efektleri. 8. planda müzik susuyor, 10. planda yükseliyor.
 
-**Kural (29.12.2026 13:20, kanal sahibi: "Aynı oldun çocuğa uzandın"):** Yaratık çocuğa asla uzanmaz, dokunmaz, yaklaşmaz. Hedefi her zaman koaladır. Çocuk yalnız uyur; aradaki mesafe hep geniş kalır. Model de bu yüzden reddetmişti.
+**Karar (29.12.2026 13:22, kanal sahibi: "Hayır çocuğa uzanacak"):** Yaratık çocuğa uzanır; koala onu son anda durdurur. Görsel modeli bunu reddederse istem yumuşatılır: uzanan elin gölgesi duvarda, masal tonu, kan ve dokunma yok.
