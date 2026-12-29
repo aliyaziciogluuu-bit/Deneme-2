@@ -215,19 +215,18 @@
      "pay": 2.2
     },
     {
-     "klip": "px_kurt_g__080_14_2020",
-     "kx": 0.2,
-     "ky": 0.2,
-     "kz": 1.45,
-     "kt": [
-      8.0,
-      32.0
+     "gorsel": "inat_yeni_kar",
+     "a": [
+      0.5,
+      0.55,
+      0.92
      ],
-     "zoom": [
-      1.0,
-      1.06
+     "b": [
+      0.45,
+      0.54,
+      0.78
      ],
-     "etiket": "Temsilî görüntü",
+     "etiket": "Temsilî fotoğraf",
      "pay": 2.6
     }
    ],

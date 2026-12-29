@@ -137,7 +137,7 @@ def liste(baslik, maddeler, isaret=True, x=90, y=90, hiz=.55, t0=.3, anlar=None)
     return ciz
 
 
-def iki(sol, sol_alt, sag, sag_alt, alt="", y=500):
+def iki(sol, sol_alt, sag, sag_alt, alt="", y=500, alt_buyuk=False):
     def ciz(t):
         im = yeni(); d = ImageDraw.Draw(im)
         for k, (b, a, renk) in enumerate(((sol, sol_alt, BEYAZ), (sag, sag_alt, ALTIN))):
@@ -147,7 +147,10 @@ def iki(sol, sol_alt, sag, sag_alt, alt="", y=500):
             kutu(d, x0, y, x0 + 770, y + 250, renk)
             orta(d, x0 + 385, y + 100, b, sigdir(d, b, 130, 700), renk)
             orta(d, x0 + 385, y + 202, a, sigdir(d, a, 46, 700), BEYAZ)
-        if alt:
+        if alt and alt_buyuk:  # KK tur 11: kutusuz ince başlık telefonda okunmuyordu
+            kutu(d, 160, y - 165, 1760, y - 25, ALTIN)
+            orta(d, W / 2, y - 95, alt, sigdir(d, alt, 104, 1500), ALTIN)
+        elif alt:
             orta(d, W / 2, y - 44, alt, fa(52), ALTIN)
         return im, 1
     return ciz
@@ -499,7 +502,7 @@ GRAFIK = {
     "gr_dalga": halka(x=W * .65, y=H * .24, ileri=True),
     "gr_dalga2": halka(x=W * .70, y=H * .46, ileri=True),
     "gr_uluma1": halka("ULUMA", "haber · toprak · toplanma", x=W * .76, y=H * .44, ileri=True),
-    "gr_mesafe": kucult(iki("11 KM", "ORMANDA", "16 KM", "AÇIK ALANDA", alt="ULUMA NE KADAR UZAKTAN DUYULUR? (YELLOWSTONE)", y=170), .62, 40, 40),
+    "gr_mesafe": kucult(iki("11 KM", "ORMANDA", "16 KM", "AÇIK ALANDA", alt="ULUMA KAÇ KİLOMETREDEN DUYULUR?", y=220, alt_buyuk=True), .62, 40, 40),
     "gr_iz": yukari(iz_kart), "gr_olcu": yukari(olcu_kart),
     "gr_tek_iz": uyari("TEK İZE BAKIP KARAR VERME", "İNSAN İZİ DE VAR MI?"),
     "gr_428": rakam("428 KM²", "ORTALAMA AİLE ALANI", "Yellowstone"),
@@ -593,7 +596,7 @@ C = [
  # 6
  [V("px_iz_a", 2.0, zoom=[1.0, 1.12]), vericili()],
  # 7
- [P("inat_vahsi_cali", a=(.45, .56, .7), b=(.44, .56, .56), etiket="Temsilî fotoğraf", pay=2.2), V("px_kurt_g", 8.0, .2, .2, 1.45, zoom=[1.0, 1.06], etiket="Temsilî görüntü", pay=2.6)],
+ [P("inat_vahsi_cali", a=(.45, .56, .7), b=(.44, .56, .56), etiket="Temsilî fotoğraf", pay=2.2), karda_kosan(pay=2.6)],
  # 8
  [G("gr_saat", V("px_kurt_g", 14.0, .0, .2, 1.35)), V("px_kurt_g", 22.4, .2, .25, 1.8, zoom=[1.0, 1.06])],
  # 9

@@ -337,12 +337,11 @@ def yukleme_yaz(senaryo, cumleler, yol: pathlib.Path):
             if m and m.group(3) == "CC0":
                 cc0.append(m.group(4))
             elif m:
-                tur = re.sub(r"^iNaturalist gözlem \d+ \((.+)\)$", r"\1", m.group(1))
+                tur = m.group(1).replace(" – © kontrastı artırılmış kesit", "")
+                tur = re.sub(r"^iNaturalist gözlem \d+ \((.+)\)$", r"\1", tur)
                 if tur.startswith("Canis lupus"):  # alt türler tek satırda (açıklama 5.000 sınırı)
                     tur = "Canis lupus ve alt türleri"
                 yz = re.sub(r"[\U0001F000-\U0001FFFF]", "", m.group(2).replace("(c) ", "").replace("© ", "")).strip()
-                duz = yz.startswith("kontrastı artırılmış kesit – ")
-                yz = yz.replace("kontrastı artırılmış kesit – ", "") + (" (kesit, kontrastı artırıldı)" if duz else "")
                 g = gruplar.setdefault((tur, m.group(3)), ([], []))
                 if yz not in g[0]:
                     g[0].append(yz)
@@ -351,7 +350,7 @@ def yukleme_yaz(senaryo, cumleler, yol: pathlib.Path):
                 nps.append(s)
             else:
                 diger.append(s)
-        gercek = ["(iNat = inaturalist.org/observations/ numarası)"]
+        gercek = ["(iNat = inaturalist.org/observations/ numarası; kareler kırpıldı, bazılarında ışık/kontrast ayarlandı)"]
         gercek += [f"- {tur} – © {', '.join(y)} – {lis} – iNat {', '.join(n)}" for (tur, lis), (y, n) in gruplar.items()]
         if cc0:
             gercek.append(f"- CC0 (hak saklı değil) – iNat {', '.join(cc0)}")
