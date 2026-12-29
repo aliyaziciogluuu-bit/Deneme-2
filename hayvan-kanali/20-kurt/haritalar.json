@@ -174,10 +174,10 @@
     0,
     1600
    ],
-   "iz_sure": 2.2,
+   "iz_sure": 1.3,
    "zoom_sure": 1.0,
    "nokta_an": 0.4,
-   "iz_bas": 0.5
+   "iz_bas": 0.2
   },
   {
    "ad": "harita_edirne_kars",
@@ -383,6 +383,95 @@
    "iz_bas": 1.0,
    "zoom_sure": 1.0,
    "nokta_an": 0.5
+  },
+  {
+   "ad": "harita_gps_alan",
+   "nokta": [
+    40.34,
+    42.59
+   ],
+   "yer": "SARIKAMIŞ",
+   "alt": "KARS · TÜRKİYE",
+   "bas": [
+    37.5,
+    38.6,
+    45.5,
+    42.0
+   ],
+   "son": [
+    40.2,
+    39.0,
+    44.4,
+    41.4
+   ],
+   "ek_noktalar": [
+    [
+     40.6,
+     43.1,
+     "KARS",
+     "",
+     "sag"
+    ],
+    [
+     39.72,
+     43.05,
+     "AĞRI",
+     "",
+     "sag"
+    ],
+    [
+     39.9,
+     41.27,
+     "ERZURUM",
+     "",
+     "sol"
+    ]
+   ],
+   "iz": [
+    [
+     40.34,
+     42.59
+    ],
+    [
+     40.55,
+     42.95
+    ],
+    [
+     40.2,
+     43.2
+    ],
+    [
+     39.8,
+     42.9
+    ],
+    [
+     39.95,
+     42.2
+    ],
+    [
+     39.9,
+     41.6
+    ],
+    [
+     40.25,
+     42.1
+    ],
+    [
+     40.34,
+     42.59
+    ]
+   ],
+   "iz_not": "Temsilî döngü; gerçek GPS noktası değildir. Ekranda \"TEMSİLÎ GÜZERGÂH\" ve \"TEMSİLÎ SAYAÇ\" kalır.",
+   "vurgu_ulke": [
+    "Turkey"
+   ],
+   "sure": 8.0,
+   "ses": true,
+   "etiket_sonra": true,
+   "iz_sure": 1.3,
+   "zoom_sure": 1.0,
+   "nokta_an": 0.4,
+   "iz_bas": 0.2
   }
  ]
 }

@@ -25,7 +25,7 @@
    "gorseller": [
     {
      "klip": "harita_gps_izi",
-     "pay": 2.5
+     "pay": 2.8
     },
     {
      "klip": "px_kurt_a__108_13_2555",
@@ -37,7 +37,7 @@
       34.8
      ],
      "etiket": "Temsilî görüntü",
-     "pay": 1.9
+     "pay": 1.6
     }
    ]
   },
@@ -45,17 +45,17 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "gercek_lamar_surusu_c__010_26_1482",
-     "kx": 0.14,
-     "ky": 0.82,
-     "kz": 2.6,
+     "klip": "gercek_lamar_surusu_c__010_32_1687",
+     "kx": 0.16,
+     "ky": 0.87,
+     "kz": 3.2,
      "kt": [
       1.0,
       25.0
      ],
      "zoom": [
       1.0,
-      1.08
+      1.1
      ],
      "pay": 2.2
     },
@@ -296,16 +296,16 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "inat_italya_e",
+     "gorsel": "inat_vahsi_otlak",
      "a": [
-      0.4,
-      0.55,
+      0.48,
+      0.58,
       0.7
      ],
      "b": [
-      0.3,
-      0.5,
-      0.45
+      0.46,
+      0.57,
+      0.4
      ],
      "etiket": "Temsilî fotoğraf"
     },
@@ -456,14 +456,46 @@
      "icindeki": [
       "px_kurt_b__030_12_0030"
      ],
-     "pay": 3.8
+     "pay": 3.5
     },
     {
-     "klip": "gr_017_1",
+     "klip": "px_kurt_f__020_14_2040",
+     "kx": 0.2,
+     "ky": 0.4,
+     "kz": 1.4,
+     "kt": [
+      2.0,
+      26.0
+     ],
+     "etiket": "Temsilî görüntü",
+     "pay": 2.2
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "gr_018_0",
      "icindeki": [
       "px_kurt_f__080_12_0020"
      ],
-     "pay": 3.7
+     "pay": 3.0
+    },
+    {
+     "klip": "px_iz_c__040_10_5050",
+     "kx": 0.5,
+     "ky": 0.5,
+     "kz": 1.0,
+     "kt": [
+      4.0,
+      28.0
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "pay": 1.7
     }
    ]
   },
@@ -490,14 +522,14 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "gr_019_0",
+     "klip": "gr_020_0",
      "icindeki": [
       "px_kurt_d__003_12_5030"
      ],
      "pay": 3.0
     },
     {
-     "klip": "gr_019_1",
+     "klip": "gr_020_1",
      "icindeki": [
       "px_iz_c__040_10_5050"
      ],
@@ -538,23 +570,26 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "gercek_lamar_surusu_a__160_25_6882",
-     "kx": 0.68,
-     "ky": 0.82,
-     "kz": 2.5,
-     "kt": [
-      16.0,
-      40.0
-     ],
-     "pay": 2.8
+     "klip": "gr_022_0",
+     "icindeki": [
+      "px_kurt_uluma__000_12_8020"
+     ]
     },
     {
-     "klip": "gr_021_1",
-     "icindeki": [
-      "px_kurt_d__095_13_5020"
-     ],
-     "pay": 2.8
-    },
+     "klip": "gercek_lamar_surusu_c__060_30_1687",
+     "kx": 0.16,
+     "ky": 0.87,
+     "kz": 3.0,
+     "kt": [
+      6.0,
+      30.0
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
     {
      "klip": "gercek_lamar_surusu_a__220_20_6082",
      "kx": 0.6,
@@ -568,14 +603,14 @@
       1.0,
       1.08
      ],
-     "pay": 2.6
+     "pay": 3.5
     },
     {
-     "klip": "gr_021_3",
+     "klip": "gr_023_1",
      "icindeki": [
-      "px_kurt_uluma__000_12_8020"
+      "px_manzara_b__100_10_5050"
      ],
-     "pay": 2.3
+     "pay": 3.4
     }
    ]
   },
@@ -595,7 +630,7 @@
      "pay": 2.1
     },
     {
-     "klip": "gr_022_1",
+     "klip": "gr_024_1",
      "icindeki": [
       "px_manzara_b__080_10_5050"
      ],
@@ -657,87 +692,89 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "gr_024_0",
+     "gorsel": "inat_iz_insan",
+     "a": [
+      0.68,
+      0.56,
+      0.66
+     ],
+     "b": [
+      0.68,
+      0.59,
+      0.6
+     ],
+     "etiket": "Kurt izi",
+     "pay": 2.0
+    },
+    {
+     "klip": "gr_026_1",
      "icindeki": [
       "inat_iz_insan"
      ],
-     "pay": 3.3
+     "pay": 3.8
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "gr_027_0",
+     "icindeki": [
+      "inat_iz_kopek_net"
+     ],
+     "etiket": "Köpek izi",
+     "pay": 2.5
     },
     {
-     "gorsel": "inat_vahsi_denali",
+     "gorsel": "inat_coban",
      "a": [
-      0.52,
-      0.55,
-      0.95
-     ],
-     "b": [
-      0.55,
-      0.56,
-      0.72
-     ],
-     "etiket": "Temsilî fotoğraf",
-     "pay": 2.2
-    }
-   ]
-  },
-  {
-   "n": 1,
-   "gorseller": [
-    {
-     "gorsel": "inat_iz_kopek",
-     "a": [
-      0.45,
-      0.55,
-      1.0
-     ],
-     "b": [
-      0.45,
-      0.5,
-      0.78
-     ],
-     "etiket": "Köpek izi"
-    }
-   ]
-  },
-  {
-   "n": 1,
-   "gorseller": [
-    {
-     "gorsel": "inat_iz_kopek",
-     "a": [
-      0.45,
+      0.6,
       0.5,
       0.8
      ],
      "b": [
-      0.45,
+      0.6,
       0.48,
-      0.65
+      0.62
+     ],
+     "etiket": "İri köpek · temsilî",
+     "pay": 1.3
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "gorsel": "inat_iz_insan",
+     "a": [
+      0.5,
+      0.6,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.6,
+      0.9
+     ],
+     "etiket": "Temsilî fotoğraf",
+     "pay": 2.0
+    },
+    {
+     "klip": "gr_028_1",
+     "icindeki": [
+      "inat_iz_kopek_net"
      ],
      "etiket": "Köpek izi",
      "pay": 1.8
     },
     {
-     "gorsel": "inat_vahsi_bakis",
-     "a": [
-      0.55,
-      0.5,
-      1.0
-     ],
-     "b": [
-      0.5,
-      0.42,
-      0.76
-     ],
-     "etiket": "Temsilî fotoğraf",
-     "pay": 1.7
-    },
-    {
-     "klip": "gr_026_2",
+     "klip": "gr_028_2",
      "icindeki": [
       "px_iz_c__070_10_5050"
      ],
-     "pay": 1.8
+     "pay": 2.0
     }
    ]
   },
@@ -774,19 +811,19 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "gr_028_0",
+     "klip": "gr_030_0",
      "icindeki": [
       "px_manzara_a__070_10_5050"
      ]
     },
     {
-     "klip": "gercek_lamar_surusu_b__050_26_2080",
-     "kx": 0.2,
-     "ky": 0.8,
-     "kz": 2.6,
+     "klip": "px_manzara_a__010_14_3060",
+     "kx": 0.3,
+     "ky": 0.6,
+     "kz": 1.4,
      "kt": [
-      5.0,
-      29.0
+      1.0,
+      25.0
      ]
     }
    ]
@@ -795,24 +832,24 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "gr_029_0",
+     "klip": "gr_031_0",
      "icindeki": [
       "px_manzara_c__200_10_5050"
      ],
      "pay": 3.5
     },
     {
-     "klip": "gercek_lamar_surusu_b__080_18_1070",
-     "kx": 0.1,
-     "ky": 0.7,
-     "kz": 1.8,
+     "klip": "gercek_lamar_surusu_c__140_26_1480",
+     "kx": 0.14,
+     "ky": 0.8,
+     "kz": 2.6,
      "kt": [
-      8.0,
-      32.0
+      14.0,
+      38.0
      ],
      "zoom": [
       1.0,
-      1.1
+      1.08
      ],
      "pay": 2.9
     }
@@ -822,7 +859,7 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "gr_030_0",
+     "klip": "gr_032_0",
      "icindeki": [],
      "pay": 2.4
     },
@@ -844,7 +881,7 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "gr_031_0",
+     "klip": "gr_033_0",
      "icindeki": [],
      "pay": 2.5
     },
@@ -928,17 +965,13 @@
       0.42,
       0.8
      ],
-     "etiket": "Temsilî fotoğraf",
-     "pay": 2.9
-    },
-    {
-     "klip": "gr_034_1",
-     "icindeki": [
-      "px_kurt_a__003_10_5050"
-     ],
-     "etiket": "Temsilî görüntü",
-     "pay": 3.0
-    },
+     "etiket": "Temsilî fotoğraf"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
     {
      "gorsel": "inat_meksika_i",
      "a": [
@@ -953,6 +986,14 @@
      ],
      "etiket": "Temsilî fotoğraf",
      "pay": 2.8
+    },
+    {
+     "klip": "gr_037_1",
+     "icindeki": [
+      "px_kurt_a__003_10_5050"
+     ],
+     "etiket": "Temsilî görüntü",
+     "pay": 3.0
     }
    ]
   },
@@ -1027,33 +1068,46 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "gr_037_0",
+     "klip": "gr_040_0",
      "icindeki": [
-      "px_kurt_e__020_12_0030"
-     ],
-     "pay": 2.8
+      "px_kurt_uluma__010_12_8020"
+     ]
     },
     {
-     "klip": "gr_037_1",
+     "klip": "gr_040_1",
      "icindeki": [
       "px_manzara_b__200_10_5050"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "px_kurt_j__158_14_6090",
+     "kx": 0.6,
+     "ky": 0.9,
+     "kz": 1.4,
+     "kt": [
+      15.8,
+      39.8
      ],
-     "pay": 2.8
+     "etiket": "Temsilî görüntü"
     },
     {
-     "klip": "px_manzara_d__010_10_5050",
+     "klip": "px_manzara_c__100_10_5050",
      "kx": 0.5,
      "ky": 0.5,
      "kz": 1.0,
      "kt": [
-      1.0,
-      25.0
+      10.0,
+      34.0
      ],
      "zoom": [
       1.0,
       1.1
-     ],
-     "pay": 2.7
+     ]
     }
    ]
   },
@@ -1061,19 +1115,15 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "inat_vahsi_alaska",
-     "a": [
-      0.48,
-      0.55,
-      1.0
+     "klip": "px_kurt_uluma__004_14_8020",
+     "kx": 0.8,
+     "ky": 0.2,
+     "kz": 1.45,
+     "kt": [
+      0.4,
+      24.4
      ],
-     "b": [
-      0.55,
-      0.5,
-      0.76
-     ],
-     "etiket": "Temsilî fotoğraf",
-     "pay": 1.0
+     "etiket": "Temsilî görüntü"
     }
    ]
   },
@@ -1081,11 +1131,11 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "gr_039_0",
+     "klip": "gr_043_0",
      "icindeki": [
-      "px_kar_a__120_10_5050"
+      "px_kar_c__030_10_5050"
      ],
-     "pay": 3.6
+     "pay": 2.5
     },
     {
      "gorsel": "inat_vahsi_hint",
@@ -1100,17 +1150,6 @@
       0.74
      ],
      "etiket": "Temsilî fotoğraf",
-     "pay": 2.0
-    },
-    {
-     "klip": "px_kar_c__030_10_5050",
-     "kx": 0.5,
-     "ky": 0.5,
-     "kz": 1.0,
-     "kt": [
-      3.0,
-      27.0
-     ],
      "pay": 1.6
     }
    ]
@@ -1119,7 +1158,34 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "gr_040_0",
+     "klip": "gr_044_0",
+     "icindeki": [
+      "px_kar_a__120_10_5050"
+     ],
+     "pay": 3.0
+    },
+    {
+     "klip": "px_kar_d__030_10_5050",
+     "kx": 0.5,
+     "ky": 0.5,
+     "kz": 1.0,
+     "kt": [
+      3.0,
+      27.0
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "pay": 1.7
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "gr_045_0",
      "icindeki": [
       "px_manzara_e__200_10_5050"
      ],
@@ -1194,40 +1260,55 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "inat_vahsi_alaska",
-     "a": [
-      0.48,
-      0.55,
-      1.0
+     "klip": "px_beyaz_c__002_10_5050",
+     "kx": 0.5,
+     "ky": 0.5,
+     "kz": 1.0,
+     "kt": [
+      0.2,
+      24.2
      ],
-     "b": [
-      0.55,
-      0.5,
-      0.76
+     "zoom": [
+      1.0,
+      1.08
      ],
-     "etiket": "Temsilî fotoğraf",
-     "pay": 3.0
+     "etiket": "Temsilî görüntü"
     },
     {
-     "gorsel": "inat_italya_b",
-     "a": [
-      0.62,
-      0.58,
-      0.72
+     "klip": "px_beyaz_c__035_15_4540",
+     "kx": 0.45,
+     "ky": 0.4,
+     "kz": 1.5,
+     "kt": [
+      3.5,
+      27.5
      ],
-     "b": [
-      0.63,
-      0.57,
-      0.6
+     "zoom": [
+      1.0,
+      1.08
      ],
-     "etiket": "Temsilî fotoğraf",
-     "pay": 3.0
+     "etiket": "Temsilî görüntü"
     }
    ]
   },
   {
    "n": 1,
    "gorseller": [
+    {
+     "klip": "px_beyaz_c__070_12_5550",
+     "kx": 0.55,
+     "ky": 0.5,
+     "kz": 1.25,
+     "kt": [
+      7.0,
+      31.0
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "etiket": "Temsilî görüntü"
+    },
     {
      "gorsel": "inat_yavru_oyun",
      "a": [
@@ -1239,20 +1320,6 @@
       0.64,
       0.57,
       0.54
-     ],
-     "etiket": "Temsilî fotoğraf"
-    },
-    {
-     "gorsel": "inat_in_b",
-     "a": [
-      0.47,
-      0.74,
-      0.75
-     ],
-     "b": [
-      0.45,
-      0.73,
-      0.58
      ],
      "etiket": "Temsilî fotoğraf"
     }
@@ -1282,13 +1349,13 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "gr_045_0",
+     "klip": "gr_050_0",
      "icindeki": [
       "px_manzara_d__040_10_5050"
      ]
     },
     {
-     "klip": "gr_045_1",
+     "klip": "gr_050_1",
      "icindeki": [
       "px_manzara_b__150_10_5050"
      ]
@@ -1299,15 +1366,15 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "inat_italya_d",
+     "gorsel": "inat_yavru_cayir",
      "a": [
-      0.45,
-      0.6,
-      0.85
+      0.5,
+      0.55,
+      0.8
      ],
      "b": [
-      0.33,
-      0.62,
+      0.5,
+      0.55,
       0.45
      ],
      "etiket": "Temsilî fotoğraf"
@@ -1398,16 +1465,16 @@
      ]
     },
     {
-     "gorsel": "inat_vahsi_otlak",
+     "gorsel": "inat_vahsi_denali",
      "a": [
-      0.5,
-      0.6,
-      0.85
+      0.52,
+      0.55,
+      0.95
      ],
      "b": [
-      0.46,
-      0.58,
-      0.6
+      0.55,
+      0.56,
+      0.72
      ],
      "etiket": "Temsilî fotoğraf",
      "pay": 1.0
@@ -1418,7 +1485,7 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "gr_050_0",
+     "klip": "gr_055_0",
      "icindeki": [
       "inat_italya_a"
      ],
@@ -1586,18 +1653,18 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "inat_italya_b",
+     "gorsel": "inat_meksika_e",
      "a": [
-      0.6,
-      0.6,
-      0.62
+      0.45,
+      0.45,
+      0.8
      ],
      "b": [
-      0.62,
-      0.6,
-      0.5
+      0.5,
+      0.42,
+      0.66
      ],
-     "etiket": "Temsilî fotoğraf"
+     "etiket": "Meksika kurtları · temsilî"
     },
     {
      "gorsel": "inat_vahsi_yol2",
@@ -1620,7 +1687,7 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "gr_057_0",
+     "klip": "gr_062_0",
      "icindeki": [
       "px_yol_b__040_10_5050"
      ]
@@ -1631,7 +1698,7 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "gr_058_0",
+     "klip": "gr_063_0",
      "icindeki": [
       "px_kar_b__180_10_5050"
      ],
@@ -1751,7 +1818,7 @@
      "pay": 2.6
     },
     {
-     "klip": "gr_062_2",
+     "klip": "gr_067_2",
      "icindeki": [
       "inat_italya_a"
      ],
@@ -1763,7 +1830,7 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "gr_063_0",
+     "klip": "gr_068_0",
      "icindeki": [
       "px_kar_c__010_10_5050"
      ]
@@ -1788,7 +1855,7 @@
      "etiket": "Meksika kurdu · temsilî"
     },
     {
-     "klip": "gr_064_1",
+     "klip": "gr_069_1",
      "icindeki": [
       "inat_meksika_d"
      ]
@@ -1799,7 +1866,7 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "gr_065_0",
+     "klip": "gr_070_0",
      "icindeki": [
       "px_yol_a__600_10_5050"
      ],
@@ -1849,25 +1916,6 @@
       21.5,
       45.5
      ]
-    }
-   ]
-  },
-  {
-   "n": 1,
-   "gorseller": [
-    {
-     "klip": "gr_068_0",
-     "icindeki": [
-      "px_manzara_e__080_10_5050"
-     ],
-     "pay": 3.7
-    },
-    {
-     "klip": "gr_068_1",
-     "icindeki": [
-      "px_koy_d__020_10_5050"
-     ],
-     "pay": 3.7
     }
    ]
   },
@@ -1988,7 +2036,7 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "gr_073_0",
+     "klip": "gr_077_0",
      "icindeki": [
       "px_kurt_e__060_12_2090"
      ]
@@ -1999,25 +2047,18 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "gr_074_0",
+     "klip": "gr_078_0",
      "icindeki": [
       "px_kurt_f__050_12_0020"
      ],
-     "pay": 3.3
+     "pay": 2.7
     },
     {
-     "klip": "gr_074_1",
+     "klip": "gr_078_1",
      "icindeki": [
       "px_iz_a__130_10_5050"
      ],
-     "pay": 3.2
-    },
-    {
-     "klip": "gr_074_2",
-     "icindeki": [
-      "px_iz_b__060_10_5050"
-     ],
-     "pay": 3.1
+     "pay": 2.6
     }
    ]
   },
@@ -2025,7 +2066,26 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "gr_075_0",
+     "klip": "gr_079_0",
+     "icindeki": [
+      "px_kurt_e__120_12_2090"
+     ],
+     "pay": 2.5
+    },
+    {
+     "klip": "gr_079_1",
+     "icindeki": [
+      "px_iz_b__020_10_5050"
+     ],
+     "pay": 2.3
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
+    {
+     "klip": "gr_080_0",
      "icindeki": [
       "inat_meksika_h"
      ],
@@ -2052,7 +2112,7 @@
    "gorseller": [
     {
      "klip": "harita_gps_izi",
-     "pay": 3.2
+     "pay": 2.6
     },
     {
      "gorsel": "inat_vahsi_kaya",
@@ -2067,7 +2127,7 @@
       0.68
      ],
      "etiket": "Temsilî fotoğraf",
-     "pay": 1.8
+     "pay": 2.4
     }
    ]
   },
@@ -2075,15 +2135,15 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "inat_italya_e",
+     "gorsel": "inat_vahsi_orman",
      "a": [
       0.45,
-      0.55,
-      1.0
+      0.56,
+      0.85
      ],
      "b": [
-      0.27,
-      0.48,
+      0.42,
+      0.56,
       0.5
      ],
      "etiket": "Temsilî fotoğraf"
@@ -2094,28 +2154,37 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "gr_078_0",
+     "klip": "gr_083_0",
      "icindeki": [
       "inat_vahsi_kars"
      ],
-     "etiket": "Temsilî fotoğraf",
-     "pay": 3.9
-    },
+     "etiket": "Temsilî fotoğraf"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "gorseller": [
     {
-     "klip": "gr_078_1",
+     "klip": "gr_084_0",
      "icindeki": [
       "gercek_tasmali_kurt__115_22_5490"
      ],
-     "etiket": "Yellowstone · tasmalı kurt",
-     "pay": 3.9
+     "etiket": "Yellowstone · tasmalı kurt"
     },
     {
-     "klip": "gr_078_2",
+     "klip": "gr_084_1",
      "icindeki": [
       "inat_vahsi_cali"
      ],
-     "etiket": "Temsilî fotoğraf",
-     "pay": 3.85
+     "etiket": "Temsilî fotoğraf"
+    },
+    {
+     "klip": "gr_084_2",
+     "icindeki": [
+      "inat_vahsi_kars"
+     ],
+     "etiket": "Temsilî fotoğraf"
     }
    ]
   },
@@ -2132,9 +2201,22 @@
      "b": [
       0.57,
       0.47,
-      0.58
+      0.6
      ],
-     "etiket": "Temsilî fotoğraf"
+     "etiket": "Temsilî fotoğraf",
+     "pay": 2.3
+    },
+    {
+     "klip": "px_kurt_h__060_14_3525",
+     "kx": 0.35,
+     "ky": 0.25,
+     "kz": 1.4,
+     "kt": [
+      6.0,
+      30.0
+     ],
+     "etiket": "Temsilî görüntü",
+     "pay": 2.0
     }
    ]
   },
@@ -2142,16 +2224,16 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "inat_italya_d",
+     "gorsel": "inat_vahsi_orman2",
      "a": [
-      0.5,
+      0.55,
       0.55,
       1.0
      ],
      "b": [
-      0.36,
-      0.62,
-      0.62
+      0.63,
+      0.57,
+      0.55
      ],
      "etiket": "Temsilî fotoğraf"
     }
@@ -2161,14 +2243,14 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "gr_081_0",
+     "klip": "gr_087_0",
      "icindeki": [
       "px_kar_b__040_10_5050",
       "inat_coban"
      ]
     },
     {
-     "klip": "gr_081_1",
+     "klip": "gr_087_1",
      "icindeki": [
       "px_kar_b__100_11_5050",
       "inat_coban"
@@ -2180,7 +2262,7 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "gr_082_0",
+     "klip": "gr_088_0",
      "icindeki": [
       "inat_meksika_g"
      ],

@@ -274,3 +274,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 29.12.2026 07:50 · Evdeki Makine koala · Kling 2.5 turbo pro 7 sahne ≈2,45 $ (sahip onaylı); müzik/efekt Freesound CC0 (anime-deneme/ses/KUNYE.txt). Taslak: anime-deneme/kurgu/koala_taslak.mp4 23,8 sn, -14 LUFS.
 - 29.12.2026 09:05 · 20-kurt v5 · 17 cümle yeniden okutma ≈0,10 $ (sahip onaylı)
 - 29.12.2026 09:05 · Evdeki Makine koala · vidIQ watch_shortform 10 kredi (sahip onaylı), analiz anime-deneme/arastirma/promptragestudio_analiz.md
+- 29.12.2026 09:15 · Evdeki Makine koala · 3 kare nano-banana ≈0,12 $ + 3 Kling ≈1,05 $ (sahip onaylı 1,20 $)
