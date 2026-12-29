@@ -64,10 +64,11 @@
  },
  "010": {
   "yazi": "Utangaç bir hayvan bu; insandan genellikle uzak durmayı seçiyor.",
-  "duyulan": "Utangaç bir hayvan bu, insandan genellikle uzak durmayı seçiyor.",
+  "duyulan": "Utangaç bir hayvan bu. İnsandan genellikle uzak durmayı seçiyor.",
   "hata": 0,
-  "sure": 4.32,
-  "uygun": true
+  "sure": 5.06,
+  "uygun": true,
+  "tek_basina": true
  },
  "011": {
   "yazi": "Ormanda kesim varken kurt ne yapıyor?",

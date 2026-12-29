@@ -1,4 +1,4 @@
-[GEÇTİ] Video, ses ve senaryodan yeni 
+[KALDI] Video, ses ve senaryodan yeni videodan sonra değişen: ['senaryo.json', 'cekimler.json']
 [GEÇTİ] Cümle cümle ses doğrulaması 89/89 cümle doğrulandı
 [GEÇTİ] Görüntü biçimi 1920x1080 30 fps h264/aac
 [GEÇTİ] Video ve ses süresi tutarlı video 436.5 sn, ses 436.4 sn
@@ -12,4 +12,4 @@
 [GEÇTİ] Açıklama uzunluğu ve karakterleri 4959 karakter
 [GEÇTİ] Etiketler (toplam ≤ 500) 15 etiket
 [GEÇTİ] Bölümler (YouTube kuralları) 9 bölüm, en kısa 19 sn
-[GEÇTİ] Kapak 1280x720, 210 KB
+[GEÇTİ] Kapak 1280x720, 327 KB
