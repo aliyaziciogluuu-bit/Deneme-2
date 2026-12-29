@@ -21,3 +21,4 @@ Kanal açıklaması (EN): Short anime action stories. New heroes, new worlds, no
 **KARAR 29.12.2026 16:50 · Kanal sahibi: "Rogue Frame Studio olsun"** (@rogueframestudio). Logo: paket/kanal/logo.png, kanal kapağı: paket/kanal/banner.png (2560x1440).
 
 - 29.12.2026 17:18 · Kanal adı, adresi, logosu ve açıklaması kanal sahibi tarafından değiştirildi. Kanal kapağı telefonda kesiliyordu (görünen alan ≈1240x410); yazı 1.020 px'e küçültüldü.
+- 29.12.2026 17:31 · Koala Bölüm 1 yayında: Rogue Frame Studio (UCxnjJ7NqMwldxoNyfyQEEHQ), youtube.com/shorts/3mVR7OnoUWQ
