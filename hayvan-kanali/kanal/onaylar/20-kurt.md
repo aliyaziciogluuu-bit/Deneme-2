@@ -58,3 +58,4 @@
 - Metin editörü: RET (kanca 6, anlatım 6, başlık 8, Shorts 6). Ana sorun: cevap 1:14 ve 2:50'de erken veriliyor; ortada kanal tanıtımı ve "döneceğiz / az kaldı" cümleleri; güvenlik bloğu 47 sn; 5 ağır cümle; m46 sabit yorumda yanlış uzun video başlığı.
 - Kalite kontrol: RET (ses 8, görsel 5, teknik 8). Ana sorun: inat_yavru_oyun 8 kez; 1:45–1:50 "BİNLERCE KAT" kartı başı kapatıyor; 4:12–4:48 ve 6:30 görüntü cümleyi göstermiyor; uluma çakışmıyor (2:03,7–2:06,4).
 - Karar: kanal sahibine soruldu (düzeltme turu 1).
+- 29.12.2026 09:47 · 20-kurt v5 · metin editörü 4. tur ONAY (kanca 8, anlatım 8, başlık 8). Kalite kontrol bekleniyor.

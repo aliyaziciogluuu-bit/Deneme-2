@@ -42,14 +42,14 @@
   "kapak": {
     "gorsel": "kapak_kurt",
     "buyuk": [
-      "1.600",
-      "KM?"
+      "GÖRÜNMEYEN",
+      "GEZGİN"
     ],
-    "kucuk": "Tek bir kurt",
+    "kucuk": "",
     "konum": "sol",
     "genislik": 470,
-    "gorsel_notu": "Karda yürüyen gri bir kurdun yüzü, yakın plan, göz hizası, alacakaranlık; yazı yüze değmez. Gerçek fotoğraf (Pexels/iNaturalist, tür: Canis lupus) tercih; siyah kurt ya da husky benzeri köpek seçilmez. Kapaktaki kurt stok görüntüdür; yazı 'bu kurt' demez. kapak.jpg yeniden üretilecek.",
-    "test": "A '1.600 KM?' – B 'KURT NEREDE?' – C 'SEN GÖRMEDİN'"
+    "gorsel_notu": "Ana kapak kapak_G.jpg (gravür, kapak_paleoz.py). hat.py kapak.jpg'yi yeniden yazarsa: cp kapak_G.jpg kapak.jpg. Test seçenekleri _kapak_yedek/kapak_A.jpg ('1.600 KM?') ve kapak_B.",
+    "test": "Ana: 'GÖRÜNMEYEN GEZGİN' – A '1.600 KM?' – B"
   },
   "kapak_alternatifler": [
     {
