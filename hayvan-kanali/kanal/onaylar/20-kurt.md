@@ -81,3 +81,4 @@
 - 29.12.2026 20:53 · Kanal sahibi ONAY: "Evet 1 Ocak 14.00'e planla". Taslak hazırlanıyor; son "evet" taslak gösterildikten sonra.
 - 29.12.2026 20:53 · Kanal sahibi: yalnız gravür kapak (G), kapak testi YOK. vidIQ TASLAK: postId 8191b2d1-0797-4354-a61c-dcf668641ef2 rev 51a8cb3e, pub 5ad495b0; 1 Oca 2027 14:00, herkese açık, kat. 15, sentetik: hayır, uploadId 43e08aee, kapak imageId cbf19638. Açıklama 5.000 bayt sınırı için 4.944 bayta indirildi. Son 'evet' bekleniyor.
 - 29.12.2026 21:40 · Kanal sahibi: 1 Oca 12:00'de 'Karınca sokar mı' Shorts'u planlı. 14:00 ile ara 2 sa (ders: 4–5 sa). Öneri: kurt 18:00. Karar bekleniyor.
+- 29.12.2026 21:43 · PLANLANDI (sahip 'Evet 1 Ocak 18.00'e planla'): https://www.youtube.com/watch?v=u5HIKxw68FE, 1 Oca 2027 18:00 herkese açık olur, o ana dek gizli. postId 8191b2d1 rev e8869319. Kalan: bitiş ekranı (ayı GsSjruMpXZ4), yayında sabit yorum, @Fat1h7 cevabı, 2 Oca sonrası m46 Shorts.
