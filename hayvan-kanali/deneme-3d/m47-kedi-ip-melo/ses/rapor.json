@@ -1,10 +1,11 @@
 {
  "000": {
-  "yazi": "Bu yavru, ipin ucunu ağzına aldı.",
-  "duyulan": "Bu yavru ipin ucunu ağzına aldı.",
+  "yazi": "Bu yavru, onu öldürebilecek bir şeyi ağzına aldı.",
+  "duyulan": "Bu yavru, onu öldürebilecek bir şeyi ağzına aldı.",
   "hata": 0,
-  "sure": 2.72,
-  "uygun": true
+  "sure": 3.36,
+  "uygun": true,
+  "tek_basina": true
  },
  "001": {
   "yazi": "Gören herkes bunu tatlı bir oyun sanır.",

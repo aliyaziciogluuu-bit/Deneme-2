@@ -25,7 +25,8 @@ def kur(p):
     ara=f"setpts=PTS*{o:.5f},minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir" if o>1.02 else "fps=30"
     vf=f"crop={c},scale=1080:1920,{ara},setsar=1,tpad=stop_mode=clone:stop_duration=0.3"
     kom=['ffmpeg','-nostdin','-v','error','-y','-ss',f'{a:.4f}','-t',f'{ks+E/o:.4f}','-i',str(T/f'{s}.mp4')]
-    if ciz: kom+=['-framerate','30','-i',str(T/f'on/{ciz[0]}/%03d.png'),'-filter_complex',f'[0]{vf}[a];[a][1]overlay={ciz[1]}:{ciz[2]}']
+    g=0.5 if ad=='o4' else 0  # dil kartı yüz kalkınca girer
+    if ciz: kom+=['-framerate','30','-i',str(T/f'on/{ciz[0]}/%03d.png'),'-filter_complex',f'[0]{vf}[a];[1]format=rgba,tpad=start_duration={g}:color=black@0.0[c];[a][c]overlay={ciz[1]}:{ciz[2]}']
     else: kom+=['-vf',vf]
     subprocess.run(kom+['-t',f'{h+E:.4f}','-an','-c:v','libx264','-profile:v','high','-preset','veryfast','-crf','15','-pix_fmt','yuv420p',str(K/f'klipler/{ad}.mp4')],check=True)
     return ad,round(1/o,2)

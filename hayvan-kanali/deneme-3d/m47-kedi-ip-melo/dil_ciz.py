@@ -15,7 +15,7 @@ for f in range(N):
     d.rounded_rectangle([230*S,170*S,410*S,455*S],88*S,fill=(243,150,158,255))
     d.line(P([(320,215),(320,400)]),fill=(222,120,132,255),width=6*S)
     for x in (215,395): d.polygon(P([(x,78),(x+30,78),(x+15,150)]),fill=(255,255,255,255))
-    k=min(1,f/(N*.55))
+    k=min(1,f/(N*.36))
     # dilin dibini saran halka: önce arka ip, sonra dışarı sarkan uç
     halka=[(320+104*math.cos(math.pi*(1-t/40)),205+34*math.sin(math.pi*t/40)) for t in range(41)]
     uc=[(424+18*math.sin(t/5),205+t*6.6) for t in range(41)]

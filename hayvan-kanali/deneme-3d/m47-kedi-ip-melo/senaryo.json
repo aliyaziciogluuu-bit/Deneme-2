@@ -23,7 +23,7 @@
    "ad": "Kedi ve ip",
    "cumleler": [
     {
-     "yazi": "Bu yavru, ipin ucunu ağzına aldı."
+     "yazi": "Bu yavru, onu öldürebilecek bir şeyi ağzına aldı."
     },
     {
      "yazi": "Gören herkes bunu tatlı bir oyun sanır."
@@ -134,5 +134,6 @@
  "dongu": "Son plan ilk planın ilk karesinde (kaynak 8,77 sn) biter; aynı kırpma, müzik sonda kısılmaz.",
  "deney_cagri": "Kapanış sorusu yalnız ekranda.",
  "altyazi_ilk_gizle": 2.0,
- "klip_fps": 30
+ "klip_fps": 30,
+ "muzik_dikissiz": true
 }
