@@ -797,11 +797,20 @@ def arka_kareler(bg, n):
     """Grafik arka planı: n adet 1920x1080 RGB kare."""
     if bg["tur"] == "p":
         g = Image.open(K / "gorseller" / f"{bg['src']}.jpg").convert("RGB")
+        dy = K / "derinlik" / f"{bg['src']}.png"  # 29.12.2026: derinlik hareketi (paralaks.py)
+        der = None
+        if dy.exists():
+            sys.path.insert(0, str(K.parent))
+            import paralaks
+            der = paralaks.oku(dy)
         for i in range(n):
             p = i / max(1, n - 1)
             cx, cy, w = (a + (b - a) * p for a, b in zip(bg["a"], bg["b"]))
             gen = min(w, 1) * min(g.width, g.height * 16 / 9); yuk = gen * 9 / 16
             x0 = min(max(cx * g.width - gen / 2, 0), g.width - gen); y0 = min(max(cy * g.height - yuk / 2, 0), g.height - yuk)
+            if der is not None:
+                yield paralaks.kare(g, der, (x0, y0, x0 + gen, y0 + yuk), p, paralaks.yon(bg["src"]), W, H)
+                continue
             yield g.resize((W, H), Image.BICUBIC, box=(x0, y0, x0 + gen, y0 + yuk))
         return
     yol = KL / f"{bg['src']}.mp4" if bg["tur"] == "m" else bag(bg["src"])
@@ -846,7 +855,7 @@ def grafik_uret(ad, gad, bg, uz, ofs):
     iz.write_text(imza)
 
 
-IMZA = "v16"  # çizim kodu değişince artır ya da klipler/gr_*.mp4 sil
+IMZA = "v17"  # çizim kodu değişince artır ya da klipler/gr_*.mp4 sil
 
 
 # Kurt yüzü içeren kaynaklar: iki ardışık plan da bunlardansa erime yok (çift yüz oluşuyor), düz kesme

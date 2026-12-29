@@ -742,6 +742,20 @@ class Sahne:
             self._gorsel[anahtar] = sigdir_tuvali(g) if c.get("kip") == "sigdir" else g
         return self._gorsel[anahtar]
 
+    def derinlik(self, c):
+        """Fotoğrafın derinlik haritası (NN/derinlik/ad.png) ya da None."""
+        ad = c["gorsel"]
+        if not hasattr(self, "_derinlik"):
+            self._derinlik = {}
+        if ad not in self._derinlik:
+            yol = self.klasor / "derinlik" / f"{ad}.png"
+            if yol.exists() and not c.get("kip"):
+                import paralaks
+                self._derinlik[ad] = paralaks.oku(yol)
+            else:
+                self._derinlik[ad] = None
+        return self._derinlik[ad]
+
     def katman(self, anahtar, uret):
         if anahtar not in self._kat:
             self._kat[anahtar] = uret()
@@ -781,7 +795,12 @@ class Sahne:
         yuk = gen / oran
         x0 = min(max(cx * g.width - gen / 2, 0), g.width - gen)
         y0 = min(max(cy * g.height - yuk / 2, 0), g.height - yuk)
-        kare = g.resize((G, Y), Image.BICUBIC, box=(x0, y0, x0 + gen, y0 + yuk))
+        d = self.derinlik(c)
+        if d is not None:  # 29.12.2026: derinlik haritası varsa ön ve arka plan ayrı kayar
+            import paralaks
+            kare = paralaks.kare(g, d, (x0, y0, x0 + gen, y0 + yuk), p, paralaks.yon(c["gorsel"]), G, Y)
+        else:
+            kare = g.resize((G, Y), Image.BICUBIC, box=(x0, y0, x0 + gen, y0 + yuk))
         if c.get("karart"):
             kare = Image.blend(kare, self.siyah, c["karart"])
         return kare

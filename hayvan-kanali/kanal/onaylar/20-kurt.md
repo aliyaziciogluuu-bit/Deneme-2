@@ -73,3 +73,5 @@
 - 29.12.2026 17:46 · Kanal sahibi: "Eksik veya önerdiğin varsa yap düzelt". Yeni hareketli klip arandı: Pexels tükendi, Commons istek sınırı, kullanılmamış NPS kliplerinde kurt çok küçük. Karar: v13'te hiçbir fotoğraf 2'den fazla kullanılmayacak (ücretsiz iNaturalist).
 - 29.12.2026 17:43 · Başlık kısaltıldı (kanal sahibi: "Evet başlığı kısalt"): Bir Kurt 1.600 Km Yürüdü. Biz Neden Görmüyoruz? (47 karakter).
 - 29.12.2026 17:47 · Öneri: fotoğraflara derinlik hareketi (paralaks.py, Depth Anything V2 küçük model, ücretsiz). 3 fotoğraflık örnek kanal sahibine gönderildi, karar bekleniyor.
+- 29.12.2026 17:45 · Kanal sahibi ONAY: derinlik hareketi bütün kurt fotoğraflarına ("Evet hepsine ekle, bitince videoyu gönder"). Ücretsiz.
+- 29.12.2026 17:48 · Derinlik hareketi video.py ve kurgu_kur.py'ye eklendi. İlk denemede meksika_a yüzü ve kutuk kenarı yırtıldı; esneme sınırı (ESNEME .22) ile düzeldi, 26 fotoğrafın baş/son kareleri incelendi: temiz.
