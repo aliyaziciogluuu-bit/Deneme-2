@@ -795,7 +795,8 @@ class Sahne:
         cik = min((c["bit"] - t) / 0.4, 1.0) if k < len(self.plan) - 1 else 1.0
         if c.get("etiket"):
             kat = soluk(self.katman(("e", c["etiket"]), lambda: etiket_katmani(c["etiket"])), max(min(gir, cik), 0))
-            kare.paste(kat, (60, 420) if DIKEY else (70, 64), kat)
+            # 29.12.2026: "etiket_xy" verilirse etiket orada çizilir (grafik kartının üstüne binmesin)
+            kare.paste(kat, tuple(c["etiket_xy"]) if c.get("etiket_xy") else (60, 420) if DIKEY else (70, 64), kat)
         if c.get("baslik"):
             b = c["baslik"]
             buyuk = self.katman(("b", b["buyuk"]), lambda: yazi_katmani(

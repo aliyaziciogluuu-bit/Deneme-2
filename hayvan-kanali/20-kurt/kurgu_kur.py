@@ -75,17 +75,24 @@ def sigdir(d, yazi, boy, gen):
     return f
 
 
+def alt_satir(varsayilan, ust_y, ust, f_ust, alt, f_alt, bosluk=16):
+    """Alt satırın y'si: üst satırın en alt pikseli (çengel dahil) ile alt satırın en üst pikseli arasında boşluk kalır."""
+    return max(varsayilan, ust_y + f_ust.getbbox(ust)[3] + bosluk - f_alt.getbbox(alt)[1])
+
+
 def rakam(buyuk, alt, alt2="", renk=ALTIN, x=90, y=90):
     def ciz(t):
         im = yeni(); d = ImageDraw.Draw(im)
         fb, fk, f2 = fa(170), fa(56), fi(38)
         gen = max(d.textlength(buyuk, font=fb), d.textlength(alt, font=fk), d.textlength(alt2, font=f2)) + 100
-        yuk = 360 if alt2 else 305
+        ay = alt_satir(218, 8, buyuk, fb, alt, fk)  # Ş/Ç/Ğ çengeli alt satıra girmesin
+        ay2 = alt_satir(ay + 82, ay, alt, fk, alt2, f2) if alt2 else 0
+        yuk = ay2 + 60 if alt2 else ay + 87
         kutu(d, x, y, x + gen, y + yuk, renk)
         d.text((x + 52, y + 8), buyuk, font=fb, fill=renk)
-        d.text((x + 54, y + 218), alt, font=fk, fill=BEYAZ)
+        d.text((x + 54, y + ay), alt, font=fk, fill=BEYAZ)
         if alt2:
-            d.text((x + 54, y + 300), alt2, font=f2, fill=SOLUK)
+            d.text((x + 54, y + ay2), alt2, font=f2, fill=SOLUK)
         return im, min(1, t / .35)
     return ciz
 
@@ -355,9 +362,10 @@ def isim(ust, alt, x=80, y=680):
     def ciz(t):
         im = yeni(); d = ImageDraw.Draw(im)
         gen = max(d.textlength(ust, font=fa(72)), d.textlength(alt, font=fi(40))) + 110
-        kutu(d, x, y, x + gen, y + 190)
+        ay = alt_satir(122, 12, ust, fa(72), alt, fi(40))
+        kutu(d, x, y, x + gen, y + ay + 68)
         d.text((x + 52, y + 12), ust, font=fa(72), fill=ALTIN)
-        d.text((x + 54, y + 122), alt, font=fi(40), fill=BEYAZ)
+        d.text((x + 54, y + ay), alt, font=fi(40), fill=BEYAZ)
         return im, max(0, min(1, (t - .4) / .35))
     return ciz
 
@@ -582,7 +590,7 @@ C = [
  # 21
  [V("px_kurt_d", 0.3, .5, .3, 1.2), V("px_kar_d", 9.0, zoom=[1.0, 1.1])],
  # 22
- [G("gr_uluma1", V("px_kurt_uluma", 0.0, .8, .2, 1.25)), V("gercek_lamar_surusu_b", 8.0, .46, .59, 3.2, zoom=[1.0, 1.08])],
+ [G("gr_uluma1", V("px_kurt_uluma", 0.0, .8, .2, 1.25)), Ft("inat_meksika_d", a=(.5, .45, .92), b=(.55, .48, .7), et="Meksika kurtları · temsilî")],
  # 23
  [V("gercek_lamar_surusu_a", 22.0, .6, .82, 2.0, zoom=[1.0, 1.08], pay=3.5), G("gr_dalga", V("px_manzara_b", 10.0), pay=3.4)],
  # 24
@@ -596,17 +604,17 @@ C = [
  # 28
  [V("px_iz_b", 6.0, zoom=[1.0, 1.1], etiket="Temsilî görüntü", pay=2.6), G("gr_tek_iz", V("px_iz_c", 7.0), pay=3.2)],
  # 29
- [V("gercek_lamar_surusu_b", 1.0, .15, .75, 2.2, zoom=[1.0, 1.08]), V("px_kar_c", 0.5)],
+ [Ft("inat_yavru_oyun", a=(.55, .58, .85), b=(.6, .6, .66)), V("px_kar_c", 0.5)],
  # 30
  [G("gr_428", V("px_manzara_a", 7.0)), V("px_manzara_a", 1.0, .3, .6, 1.4)],
  # 31
- [G("gr_alanlar", V("px_manzara_c", 20.0), pay=3.5), V("gercek_lamar_surusu_c", 14.0, .14, .8, 2.6, zoom=[1.0, 1.08], pay=2.9)],
+ [G("gr_alanlar", V("px_manzara_c", 20.0), pay=3.5), kutukluk(2.9)],
  # 32
  [G("gr_38", M("harita_gps_donus"), pay=2.4), V("px_kurt_h", 4.0, .35, .25, 1.4, etiket="Temsilî görüntü", pay=2.3)],
  # 33
  [G("gr_istanbul", M("harita_gps_alan"), pay=2.5), kutuk(2.1)],
  # 34
- [V("gercek_lamar_surusu_b", 4.0, .42, .52, 3.0), P("inat_meksika_b", a=(.5, .45, 1.0), b=(.45, .4, .82), etiket="Meksika kurtları · temsilî")],
+ [V("gercek_lamar_surusu_c", 1.0, .15, .87, 2.8, zoom=[1.0, 1.1]), P("inat_meksika_b", a=(.5, .45, 1.0), b=(.45, .4, .82), etiket="Meksika kurtları · temsilî")],
  # 35
  [P("inat_yavru_oyun", a=(.5, .55, .95), b=(.55, .56, .75), etiket="Temsilî fotoğraf")],
  # 36
@@ -618,7 +626,7 @@ C = [
  # 39
  [tasmali(), P("inat_meksika_f", a=(.6, .55, .85), b=(.64, .5, .66), etiket="Temsilî fotoğraf")],
  # 40
- [G("gr_uluma2", P("inat_vahsi_siyah", a=(.46, .52, .85), b=(.42, .5, .62)), etiket="Temsilî fotoğraf")],
+ [G("gr_uluma2", P("inat_vahsi_bakis", a=(.34, .48, .82), b=(.34, .44, .7)), etiket="Temsilî fotoğraf")],
  # 41
  [alaska(), V("px_manzara_c", 10.0, zoom=[1.0, 1.1])],
  # 42
@@ -648,7 +656,7 @@ C = [
  # 54
  [V("px_geyik_b", 2.0, .9, .5, 1.3), denali()],
  # 55
- [G("gr_2yas", P("inat_italya_a", a=(.45, .55, 1.0), b=(.47, .55, .94)), pay=3.0), V("px_yol_c", 1.0, pay=2.0)],
+ [G("gr_2yas", P("inat_vahsi_bakis", a=(.34, .46, .8), b=(.35, .43, .72)), pay=3.0), V("px_yol_c", 1.0, pay=2.0)],
  # 56
  [V("px_beyaz_d", 9.4, .6, .5, 1.15, etiket="Temsilî görüntü")],
  # 57
@@ -672,7 +680,7 @@ C = [
  # 66
  [cakil()],
  # 67
- [M("harita_alpler", pay=2.8), P("inat_italya_c", a=(.55, .5, 1.0), b=(.58, .5, .82), etiket="İtalya kurdu · temsilî", pay=2.6), G("gr_66", P("inat_italya_a", a=(.45, .52, 1.0), b=(.46, .52, .93)), pay=2.9)],
+ [M("harita_alpler", pay=2.8), P("inat_italya_c", a=(.55, .5, 1.0), b=(.58, .5, .82), etiket="İtalya kurdu · temsilî", pay=2.6), G("gr_66", P("inat_vahsi_kar", a=(.4, .55, .8), b=(.43, .55, .7)), etiket="Temsilî fotoğraf", pay=2.9)],
  # 68
  [G("gr_517", V("px_kar_c", 1.0))],
  # 69
@@ -684,7 +692,7 @@ C = [
  # 72
  [V("px_kurt_b", 21.5, .4, .4, 1.3)],
  # 73
- [V("gercek_tasmali_kurt", 10.0, .54, .9, 2.2, zoom=[1.0, 1.12], etiket="Yellowstone · tasmalı kurt"), siyah()],
+ [V("gercek_tasmali_kurt", 10.0, .54, .9, 2.2, zoom=[1.0, 1.12], etiket="Yellowstone · tasmalı kurt"), denali()],
  # 74
  [P("inat_meksika_e", a=(.32, .42, .62), b=(.36, .4, .5), etiket="Temsilî fotoğraf")],
  # 75
@@ -696,7 +704,7 @@ C = [
  # 78
  [G("gr_dik", P("inat_vahsi_cali", a=(.38, .56, .8), b=(.38, .56, .72)), etiket="Temsilî fotoğraf", pay=2.7), G("gr_dik", V("px_iz_a", 13.0), ofs=2.7, pay=2.6)],
  # 79
- [G("gr_dik3", V("px_kurt_e", 12.0, .2, .9, 1.25), pay=2.5), G("gr_dik3", V("px_iz_b", 2.0), ofs=2.5, pay=2.3)],
+ [G("gr_dik3", V("px_kurt_e", 12.0, .2, .9, 1.25), pay=2.5), G("gr_dik3", P("inat_vahsi_kiyi", a=(.33, .6, .8), b=(.33, .62, .7)), ofs=2.5, etiket="Temsilî fotoğraf", pay=2.3)],
  # 80
  [G("gr_besleme", P("inat_meksika_h", a=(.5, .5, 1.0), b=(.5, .42, .74)), etiket="Temsilî fotoğraf"), P("inat_vahsi_yol2", a=(.45, .55, .9), b=(.36, .55, .66), etiket="Temsilî görüntü")],
  # 81
@@ -706,7 +714,7 @@ C = [
  # 83
  [G("gr_dortiz2a", kars(), etiket="Temsilî fotoğraf")],
  # 84
- [G("gr_dortiz2b", V("gercek_tasmali_kurt", 11.5, .54, .9, 2.2), etiket="Yellowstone · tasmalı kurt"), G("gr_dortiz2c", cali(), etiket="Temsilî fotoğraf"), G("gr_dortiz2", P("inat_vahsi_otlak", a=(.22, .55, .7), b=(.25, .56, .66)), etiket="Temsilî fotoğraf")],
+ [G("gr_dortiz2b", V("gercek_tasmali_kurt", 11.5, .54, .9, 2.2), etiket="Yellowstone · tasmalı kurt"), G("gr_dortiz2c", P("inat_vahsi_cali", a=(.34, .56, .76), b=(.33, .56, .72)), etiket="Temsilî fotoğraf"), G("gr_dortiz2", P("inat_vahsi_otlak", a=(.22, .55, .7), b=(.25, .56, .66)), etiket="Temsilî fotoğraf")],
  # 85
  [P("inat_meksika_c", a=(.56, .52, .86), b=(.57, .47, .6), etiket="Temsilî fotoğraf", pay=2.3), V("px_kurt_h", 6.0, .35, .25, 1.4, etiket="Temsilî görüntü", pay=2.0)],
  # 86
@@ -714,7 +722,7 @@ C = [
  # 87
  [G("gr_secim", V("px_kar_b", 4.0)), G("gr_secim", V("px_kar_b", 10.0, .5, .5, 1.1), ofs=2.9)],
  # 88
- [G("gr_komsu", P("inat_meksika_g", a=(.5, .55, .95), b=(.45, .5, .84)), etiket="Temsilî fotoğraf"), tasmali(), kiyida(), siyah(), kutuk(), yellow()],
+ [G("gr_komsu", P("inat_meksika_g", a=(.5, .55, .95), b=(.45, .5, .84)), etiket="Temsilî fotoğraf"), tasmali(), kiyida(), Ft("inat_meksika_b", a=(.5, .45, .95), b=(.42, .42, .75), et="Meksika kurtları · temsilî"), kutuk(), yellow()],
 ]
 assert len(C) == len(CUM), (len(C), len(CUM))
 
@@ -785,7 +793,55 @@ def grafik_uret(ad, gad, bg, uz, ofs):
     iz.write_text(imza)
 
 
-IMZA = "v8"  # çizim kodu değişince artır ya da klipler/gr_*.mp4 sil
+IMZA = "v9"  # çizim kodu değişince artır ya da klipler/gr_*.mp4 sil
+
+
+# Kurt yüzü içeren kaynaklar: iki ardışık plan da bunlardansa erime yok (çift yüz oluşuyor), düz kesme
+KURT_YUZU = ("inat_vahsi_", "inat_meksika_", "inat_italya_", "inat_yavru_", "inat_coban", "px_kurt_", "px_beyaz_", "gercek_")
+
+
+def _kurtlu(s):
+    s = s["bg"] if s["tur"] == "g" else s
+    return s["src"].startswith(KURT_YUZU)
+
+
+def _kart_kutulari(spec, uz):
+    """Grafik planında çizilen her şeyin (kart, halka) piksel maskesi: plan boyunca birleşim."""
+    ciz = GRAFIK[spec["src"]]
+    maske = Image.new("L", (W, H), 0)
+    t = 0.0
+    while t <= uz + .5:
+        kat, a = ciz(spec.get("ofs", 0) + t)
+        if a > 0:
+            maske.paste(255, (0, 0), kat.getchannel("A").point(lambda v: 255 if v > 24 else 0))
+        t += .1
+    return maske
+
+
+def etiket_yerlestir(duz, cekimler):
+    """Etiket (Temsilî fotoğraf vb.) kartın üstüne binmesin: karttan boş ilk köşeyi seç. Erimeyle gelinen
+    plandaki önceki kart da hesaba katılır. duz: [(cümle, sıra, spec, süre)], cekimler ile aynı sırada."""
+    sys.path.insert(0, str(KOK))
+    from video import etiket_katmani
+    PAY = 16
+    for k, (i, j, s, uz) in enumerate(duz):
+        e = cekimler[i]["gorseller"][j]
+        if not e.get("etiket"):
+            continue
+        maskeler = [_kart_kutulari(s, uz)] if s["tur"] == "g" else []
+        if k and j == 0 and not cekimler[i].get("kesme") and duz[k - 1][2]["tur"] == "g":
+            maskeler.append(_kart_kutulari(duz[k - 1][2], duz[k - 1][3]))
+        if not maskeler:
+            continue
+        g, y = etiket_katmani(e["etiket"]).size
+        adaylar = [(70, 64), (W - 70 - g, 64), (70, 790), (W - 70 - g, 790), (16, 12), (W - 16 - g, 12), (70, 660), (W - 70 - g, 660)]
+        for x0, y0 in adaylar:
+            if all(m.crop((x0 - PAY, max(0, y0 - PAY), x0 + g + PAY, y0 + y + PAY)).getbbox() is None for m in maskeler):
+                if (x0, y0) != (70, 64):
+                    e["etiket_xy"] = [x0, y0]
+                break
+        else:
+            sys.exit(f"etiket için boş yer yok: c{i}_{j} {e['etiket']}")
 
 
 def uluma_klibi():
@@ -817,6 +873,7 @@ def main():
     cekimler, istatistik, isler = [], [], []
     SURE = _sureler()
     kullanilan_gr = set()
+    duz = []
     for i, liste_ in enumerate(C):
         d = SURE[i]
         paylar = [s.get("pay", 1.0) for s in liste_]
@@ -846,7 +903,11 @@ def main():
                     e[k] = s[k]
             alt.append(e)
             istatistik.append((i, s, uz))
+            duz.append((i, j, s, uz))
         cekimler.append({"n": 1, "gorseller": alt})
+        if i and _kurtlu(C[i - 1][-1]) and _kurtlu(liste_[0]):
+            cekimler[-1]["kesme"] = True
+    etiket_yerlestir(duz, cekimler)
     with mp.get_context("fork").Pool(os.cpu_count()) as h:
         h.starmap(grafik_uret, isler, chunksize=1)
     for f in list(KL.glob("gr_*.mp4")) + list(GR.glob("gr_*")):  # eski grafikler
