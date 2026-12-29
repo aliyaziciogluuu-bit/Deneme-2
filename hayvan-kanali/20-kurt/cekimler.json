@@ -130,30 +130,30 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "inat_vahsi_denali",
+     "gorsel": "inat_yeni_su",
      "a": [
-      0.52,
+      0.5,
       0.55,
-      0.95
+      0.64
      ],
      "b": [
-      0.55,
-      0.56,
-      0.72
+      0.5,
+      0.54,
+      0.55
      ],
      "etiket": "Temsilî fotoğraf",
      "pay": 1.0
     },
     {
-     "gorsel": "inat_vahsi_cakil",
+     "gorsel": "inat_yeni_siyahbakan",
      "a": [
-      0.5,
-      0.52,
-      0.9
+      0.48,
+      0.55,
+      0.84
      ],
      "b": [
-      0.48,
-      0.52,
+      0.44,
+      0.5,
       0.66
      ],
      "etiket": "Temsilî fotoğraf",
@@ -413,18 +413,19 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "inat_vahsi_tasmali",
+     "gorsel": "inat_yeni_siyahbakan",
      "a": [
-      0.42,
-      0.62,
-      0.95
+      0.48,
+      0.55,
+      0.84
      ],
      "b": [
-      0.4,
-      0.72,
-      0.7
+      0.44,
+      0.5,
+      0.66
      ],
-     "etiket": "Temsilî fotoğraf"
+     "etiket": "Temsilî fotoğraf",
+     "pay": 1.0
     }
    ],
    "kesme": true
@@ -510,18 +511,19 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "inat_meksika_c",
+     "gorsel": "inat_yeni_bakan",
      "a": [
-      0.56,
-      0.6,
-      0.75
+      0.5,
+      0.47,
+      0.92
      ],
      "b": [
-      0.58,
-      0.66,
-      0.5
+      0.5,
+      0.43,
+      0.78
      ],
-     "etiket": "Temsilî fotoğraf"
+     "etiket": "Temsilî fotoğraf",
+     "pay": 1.0
     }
    ]
   },
@@ -611,18 +613,18 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "inat_meksika_b",
+     "gorsel": "inat_yeni_suru",
      "a": [
-      0.5,
       0.52,
-      1.0
+      0.5,
+      0.95
      ],
      "b": [
-      0.46,
+      0.54,
       0.5,
-      0.86
+      0.84
      ],
-     "etiket": "Meksika kurtları · temsilî",
+     "etiket": "Temsilî fotoğraf",
      "pay": 3.5
     },
     {
@@ -666,16 +668,16 @@
      ]
     },
     {
-     "gorsel": "inat_vahsi_kiyi",
+     "gorsel": "inat_yeni_ikili",
      "a": [
-      0.5,
-      0.58,
-      0.58
+      0.47,
+      0.55,
+      0.88
      ],
      "b": [
-      0.5,
-      0.57,
-      0.48
+      0.46,
+      0.56,
+      0.82
      ],
      "etiket": "Temsilî fotoğraf",
      "pay": 1.7
@@ -806,16 +808,16 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "inat_yeni_kar",
+     "gorsel": "inat_yeni_suru",
      "a": [
+      0.52,
       0.5,
-      0.55,
-      0.92
+      0.95
      ],
      "b": [
-      0.45,
       0.54,
-      0.78
+      0.5,
+      0.84
      ],
      "etiket": "Temsilî fotoğraf",
      "pay": 1.0
@@ -911,16 +913,16 @@
      "pay": 2.5
     },
     {
-     "gorsel": "inat_vahsi_kutuk",
+     "gorsel": "inat_yeni_karda",
      "a": [
       0.52,
-      0.52,
-      0.95
+      0.47,
+      0.62
      ],
      "b": [
-      0.55,
       0.5,
-      0.72
+      0.47,
+      0.52
      ],
      "etiket": "Temsilî fotoğraf",
      "pay": 2.1
@@ -966,18 +968,19 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "inat_yavru_cayir",
+     "gorsel": "inat_yeni_yavrulu",
      "a": [
-      0.55,
       0.5,
-      0.56
+      0.6,
+      0.77
      ],
      "b": [
-      0.55,
-      0.5,
-      0.44
+      0.49,
+      0.63,
+      0.66
      ],
-     "etiket": "Temsilî fotoğraf"
+     "etiket": "Temsilî fotoğraf",
+     "pay": 1.0
     }
    ],
    "kesme": true
@@ -1066,16 +1069,16 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "inat_vahsi_cali",
+     "gorsel": "inat_yeni_orman",
      "a": [
-      0.5,
-      0.56,
-      0.95
+      0.48,
+      0.52,
+      0.76
      ],
      "b": [
-      0.46,
-      0.56,
-      0.7
+      0.5,
+      0.52,
+      0.66
      ],
      "etiket": "Temsilî fotoğraf",
      "pay": 1.0
@@ -1119,16 +1122,16 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "inat_vahsi_alaska",
+     "gorsel": "inat_yeni_ayakta",
      "a": [
-      0.48,
-      0.55,
-      1.0
+      0.53,
+      0.5,
+      0.74
      ],
      "b": [
       0.55,
-      0.5,
-      0.76
+      0.48,
+      0.6
      ],
      "etiket": "Temsilî fotoğraf",
      "pay": 1.0
@@ -1237,16 +1240,16 @@
      "pay": 2.4
     },
     {
-     "gorsel": "inat_vahsi_kutukluk",
+     "gorsel": "inat_yeni_yavrulu",
      "a": [
       0.5,
-      0.5,
-      1.0
+      0.6,
+      0.77
      ],
      "b": [
-      0.47,
-      0.45,
-      0.72
+      0.49,
+      0.63,
+      0.66
      ],
      "etiket": "Temsilî fotoğraf",
      "pay": 2.6
@@ -1422,16 +1425,16 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "inat_yeni_cayir",
+     "gorsel": "inat_yeni_bakan",
      "a": [
-      0.48,
-      0.62,
-      0.88
+      0.5,
+      0.47,
+      0.92
      ],
      "b": [
-      0.54,
-      0.61,
-      0.74
+      0.5,
+      0.43,
+      0.78
      ],
      "etiket": "Temsilî fotoğraf",
      "pay": 1.0
@@ -1569,18 +1572,19 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "inat_meksika_a",
+     "gorsel": "inat_yeni_kutukte",
      "a": [
+      0.48,
       0.45,
-      0.55,
-      0.95
+      0.92
      ],
      "b": [
-      0.4,
-      0.52,
-      0.74
+      0.46,
+      0.46,
+      0.88
      ],
-     "etiket": "Temsilî fotoğraf"
+     "etiket": "Temsilî fotoğraf",
+     "pay": 1.0
     },
     {
      "klip": "px_kar_c__020_10_5050",
@@ -1638,16 +1642,16 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "inat_vahsi_orman2",
+     "gorsel": "inat_yeni_orman",
      "a": [
-      0.58,
-      0.55,
-      0.9
+      0.48,
+      0.52,
+      0.76
      ],
      "b": [
-      0.63,
-      0.57,
-      0.62
+      0.5,
+      0.52,
+      0.66
      ],
      "etiket": "Temsilî fotoğraf",
      "pay": 1.0
@@ -1687,18 +1691,19 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "inat_meksika_e",
+     "gorsel": "inat_yeni_ikili",
      "a": [
-      0.34,
-      0.45,
-      0.66
+      0.47,
+      0.55,
+      0.88
      ],
      "b": [
-      0.38,
-      0.42,
-      0.54
+      0.46,
+      0.56,
+      0.82
      ],
-     "etiket": "Meksika kurtları · temsilî"
+     "etiket": "Temsilî fotoğraf",
+     "pay": 1.0
     },
     {
      "gorsel": "inat_vahsi_yol2",
@@ -1739,16 +1744,16 @@
      "pay": 2.0
     },
     {
-     "gorsel": "inat_vahsi_kars",
+     "gorsel": "inat_yeni_karda",
      "a": [
-      0.55,
-      0.55,
-      0.9
+      0.52,
+      0.47,
+      0.62
      ],
      "b": [
-      0.66,
-      0.56,
-      0.55
+      0.5,
+      0.47,
+      0.52
      ],
      "etiket": "Temsilî fotoğraf",
      "pay": 1.5
@@ -1760,16 +1765,16 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "inat_vahsi_hint",
+     "gorsel": "inat_yeni_yolda",
      "a": [
-      0.55,
-      0.53,
-      0.95
+      0.42,
+      0.48,
+      0.92
      ],
      "b": [
-      0.56,
-      0.52,
-      0.74
+      0.44,
+      0.47,
+      0.86
      ],
      "etiket": "Temsilî fotoğraf",
      "pay": 1.0
@@ -1795,16 +1800,16 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "inat_vahsi_kaya",
+     "gorsel": "inat_yeni_ayakta",
      "a": [
-      0.54,
-      0.52,
-      0.95
+      0.53,
+      0.5,
+      0.74
      ],
      "b": [
       0.55,
-      0.45,
-      0.68
+      0.48,
+      0.6
      ],
      "etiket": "Temsilî fotoğraf",
      "pay": 1.0
@@ -1921,16 +1926,16 @@
      "pay": 2.7
     },
     {
-     "gorsel": "inat_vahsi_yellow",
+     "gorsel": "inat_yeni_su",
      "a": [
-      0.53,
       0.5,
-      0.8
+      0.55,
+      0.64
      ],
      "b": [
-      0.53,
-      0.46,
-      0.52
+      0.5,
+      0.54,
+      0.55
      ],
      "etiket": "Temsilî fotoğraf",
      "pay": 2.5
@@ -1958,16 +1963,16 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "inat_vahsi_yol2",
+     "gorsel": "inat_yeni_kutukte",
      "a": [
+      0.48,
       0.45,
-      0.55,
-      0.95
+      0.92
      ],
      "b": [
-      0.4,
-      0.5,
-      0.72
+      0.46,
+      0.46,
+      0.88
      ],
      "etiket": "Temsilî fotoğraf",
      "pay": 1.0
@@ -2085,16 +2090,16 @@
      ]
     },
     {
-     "gorsel": "inat_yeni_verici",
+     "gorsel": "inat_yeni_yolda",
      "a": [
-      0.5,
-      0.46,
-      0.8
+      0.42,
+      0.48,
+      0.92
      ],
      "b": [
-      0.5,
-      0.43,
-      0.68
+      0.44,
+      0.47,
+      0.86
      ],
      "etiket": "Temsilî fotoğraf",
      "pay": 1.0
@@ -2223,18 +2228,19 @@
    "n": 1,
    "gorseller": [
     {
-     "gorsel": "inat_vahsi_orman",
+     "gorsel": "inat_yeni_gece",
      "a": [
-      0.45,
       0.56,
-      0.85
+      0.49,
+      0.84
      ],
      "b": [
-      0.42,
-      0.56,
-      0.5
+      0.62,
+      0.5,
+      0.7
      ],
-     "etiket": "Temsilî fotoğraf"
+     "etiket": "Temsilî fotoğraf",
+     "pay": 1.0
     }
    ],
    "kesme": true

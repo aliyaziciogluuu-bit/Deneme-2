@@ -326,6 +326,102 @@
   "boyut": "2048x1618",
   "tur": "fotoğraf"
  },
+ "inat_yeni_su": {
+  "baslik": "iNaturalist gözlem 315816166 (Canis lupus)",
+  "sayfa": "https://www.inaturalist.org/observations/315816166",
+  "yazar": "© Robyn Perkins, some rights reserved (CC BY)",
+  "lisans": "CC BY",
+  "boyut": "2048x1536",
+  "tur": "fotoğraf"
+ },
+ "inat_yeni_bakan": {
+  "baslik": "iNaturalist gözlem 330258367 (Canis lupus)",
+  "sayfa": "https://www.inaturalist.org/observations/330258367",
+  "yazar": "© Andrew Simon, some rights reserved (CC BY)",
+  "lisans": "CC BY",
+  "boyut": "2048x1529",
+  "tur": "fotoğraf"
+ },
+ "inat_yeni_siyahbakan": {
+  "baslik": "iNaturalist gözlem 263537789 (Canis lupus)",
+  "sayfa": "https://www.inaturalist.org/observations/263537789",
+  "yazar": "© feralist, some rights reserved (CC BY)",
+  "lisans": "CC BY",
+  "boyut": "2048x1366",
+  "tur": "fotoğraf"
+ },
+ "inat_yeni_suru": {
+  "baslik": "iNaturalist gözlem 199627544 (Canis lupus)",
+  "sayfa": "https://www.inaturalist.org/observations/199627544",
+  "yazar": "© Callisto, some rights reserved (CC BY)",
+  "lisans": "CC BY",
+  "boyut": "2048x1435",
+  "tur": "fotoğraf"
+ },
+ "inat_yeni_kutukte": {
+  "baslik": "iNaturalist gözlem 60691419 (Canis lupus)",
+  "sayfa": "https://www.inaturalist.org/observations/60691419",
+  "yazar": "no rights reserved",
+  "lisans": "CC0",
+  "boyut": "1920x1080",
+  "tur": "fotoğraf"
+ },
+ "inat_yeni_yavrulu": {
+  "baslik": "iNaturalist gözlem 308022278 (Canis lupus occidentalis)",
+  "sayfa": "https://www.inaturalist.org/observations/308022278",
+  "yazar": "no rights reserved",
+  "lisans": "CC0",
+  "boyut": "2048x692",
+  "tur": "fotoğraf"
+ },
+ "inat_yeni_karda": {
+  "baslik": "iNaturalist gözlem 254155270 (Canis lupus)",
+  "sayfa": "https://www.inaturalist.org/observations/254155270",
+  "yazar": "no rights reserved",
+  "lisans": "CC0",
+  "boyut": "2048x1365",
+  "tur": "fotoğraf"
+ },
+ "inat_yeni_ikili": {
+  "baslik": "iNaturalist gözlem 289810449 (Canis lupus pallipes)",
+  "sayfa": "https://www.inaturalist.org/observations/289810449",
+  "yazar": "no rights reserved",
+  "lisans": "CC0",
+  "boyut": "2048x1367",
+  "tur": "fotoğraf"
+ },
+ "inat_yeni_ayakta": {
+  "baslik": "iNaturalist gözlem 289810449 (Canis lupus pallipes)",
+  "sayfa": "https://www.inaturalist.org/observations/289810449",
+  "yazar": "no rights reserved",
+  "lisans": "CC0",
+  "boyut": "2048x1367",
+  "tur": "fotoğraf"
+ },
+ "inat_yeni_yolda": {
+  "baslik": "iNaturalist gözlem 79770024 (Canis lupus)",
+  "sayfa": "https://www.inaturalist.org/observations/79770024",
+  "yazar": "© Rob Foster, some rights reserved (CC BY)",
+  "lisans": "CC BY",
+  "boyut": "2048x1365",
+  "tur": "fotoğraf"
+ },
+ "inat_yeni_gece": {
+  "baslik": "iNaturalist gözlem 20582630 (Canis lupus)",
+  "sayfa": "https://www.inaturalist.org/observations/20582630",
+  "yazar": "© Rob Foster, some rights reserved (CC BY)",
+  "lisans": "CC BY",
+  "boyut": "1920x1080",
+  "tur": "fotoğraf"
+ },
+ "inat_yeni_orman": {
+  "baslik": "iNaturalist gözlem 292851303 (Canis lupus lupus)",
+  "sayfa": "https://www.inaturalist.org/observations/292851303",
+  "yazar": "© Igor Balashov, some rights reserved (CC BY)",
+  "lisans": "CC BY",
+  "boyut": "2048x1536",
+  "tur": "fotoğraf"
+ },
  "gercek_lamar_surusu_c__120_26_1480": {
   "baslik": "Wolves: Lamar Pack (NPS, Yellowstone)",
   "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolfpack.htm",

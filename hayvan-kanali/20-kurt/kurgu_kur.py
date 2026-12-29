@@ -572,6 +572,18 @@ def kutuk(pay=1.0): return Ft("inat_vahsi_kutuk", (.52, .52, .95), (.55, .5, .72
 def siyah_yol(pay=1.0): return Ft("inat_yeni_siyah", (.52, .6, .8), (.48, .62, .62), pay=pay)
 def cayir(pay=1.0): return Ft("inat_yeni_cayir", (.48, .62, .88), (.54, .61, .74), pay=pay)
 def karda_kosan(pay=1.0): return Ft("inat_yeni_kar", (.5, .55, .92), (.45, .54, .78), pay=pay)
+def y_su(pay=1.0): return Ft("inat_yeni_su", (0.5, 0.55, 0.64), (0.5, 0.54, 0.55), pay=pay)
+def y_bakan(pay=1.0): return Ft("inat_yeni_bakan", (0.5, 0.47, 0.92), (0.5, 0.43, 0.78), pay=pay)
+def y_siyahbakan(pay=1.0): return Ft("inat_yeni_siyahbakan", (0.48, 0.55, 0.84), (0.44, 0.5, 0.66), pay=pay)
+def y_suru(pay=1.0): return Ft("inat_yeni_suru", (0.52, 0.5, 0.95), (0.54, 0.5, 0.84), pay=pay)
+def y_kutukte(pay=1.0): return Ft("inat_yeni_kutukte", (0.48, 0.45, 0.92), (0.46, 0.46, 0.88), pay=pay)
+def y_yavrulu(pay=1.0): return Ft("inat_yeni_yavrulu", (0.5, 0.6, 0.77), (0.49, 0.63, 0.66), pay=pay)
+def y_karda(pay=1.0): return Ft("inat_yeni_karda", (0.52, 0.47, 0.62), (0.5, 0.47, 0.52), pay=pay)
+def y_ikili(pay=1.0): return Ft("inat_yeni_ikili", (0.47, 0.55, 0.88), (0.46, 0.56, 0.82), pay=pay)
+def y_ayakta(pay=1.0): return Ft("inat_yeni_ayakta", (0.53, 0.5, 0.74), (0.55, 0.48, 0.6), pay=pay)
+def y_yolda(pay=1.0): return Ft("inat_yeni_yolda", (0.42, 0.48, 0.92), (0.44, 0.47, 0.86), pay=pay)
+def y_gece(pay=1.0): return Ft("inat_yeni_gece", (0.56, 0.49, 0.84), (0.62, 0.5, 0.7), pay=pay)
+def y_orman(pay=1.0): return Ft("inat_yeni_orman", (0.48, 0.52, 0.76), (0.5, 0.52, 0.66), pay=pay)
 def vericili(pay=1.0): return Ft("inat_yeni_verici", (.5, .46, .8), (.5, .43, .68), pay=pay)
 def italya_c(pay=1.0): return Ft("inat_italya_c", (.51, .48, .78), (.52, .51, .63), pay=pay)
 def kaya(pay=1.0): return Ft("inat_vahsi_kaya", (.54, .52, .95), (.55, .45, .68), pay=pay)
@@ -592,7 +604,7 @@ C = [
  # 4
  [V("px_koy_b", 6.0, zoom=[1.0, 1.08]), siyah_yol()],
  # 5
- [denali(), cakil()],
+ [y_su(), y_siyahbakan()],
  # 6
  [V("px_iz_a", 2.0, zoom=[1.0, 1.12]), vericili()],
  # 7
@@ -612,7 +624,7 @@ C = [
  # 14
  [V("px_kurt_h", 2.2, .3, .25, 1.6, zoom=[1.0, 1.1])],
  # 15
- [P("inat_vahsi_tasmali", a=(.42, .62, .95), b=(.4, .72, .7), etiket="Temsilî fotoğraf")],
+ [y_siyahbakan()],
  # 16
  [V("px_beyaz_d", 9.0, .5, .5, 1.15, zoom=[1.0, 1.08], etiket="Temsilî görüntü")],
  # 17
@@ -620,7 +632,7 @@ C = [
  # 18
  [G("gr_koku3", V("px_kurt_c", 14.0, .0, .2, 1.6), pay=3.0), V("px_iz_c", 4.0, zoom=[1.0, 1.1], pay=1.7)],
  # 19
- [P("inat_meksika_c", a=(.56, .6, .75), b=(.58, .66, .5), etiket="Temsilî fotoğraf")],
+ [y_bakan()],
  # 20
  [G("gr_burun", V("px_kurt_d", 0.3, .5, .3, 1.2), pay=3.0), G("gr_burun", P("inat_vahsi_alaska", a=(.5, .52, 1.0), b=(.52, .48, .84)), ofs=3.0, etiket="Temsilî fotoğraf", pay=2.3)],
  # 21
@@ -628,9 +640,9 @@ C = [
  # 22
  [G("gr_uluma1", V("px_kurt_uluma", 0.0, .8, .2, 1.25)), cayir()],
  # 23
- [P("inat_meksika_b", a=(.5, .52, 1.0), b=(.46, .5, .86), etiket="Meksika kurtları · temsilî", pay=3.5), G("gr_dalga", V("px_manzara_b", 10.0), pay=3.4)],
+ [y_suru(3.5), G("gr_dalga", V("px_manzara_b", 10.0), pay=3.4)],
  # 24
- [P("inat_vahsi_kaya", a=(.56, .46, .56), b=(.56, .45, .45), etiket="Temsilî fotoğraf", pay=2.1), G("gr_mesafe", V("px_kurt_f", 3.8, .1, .5, 1.2), etiket="Temsilî görüntü", pay=3.0), P("inat_vahsi_kiyi", a=(.5, .58, .58), b=(.5, .57, .48), etiket="Temsilî fotoğraf", pay=1.7)],
+ [P("inat_vahsi_kaya", a=(.56, .46, .56), b=(.56, .45, .45), etiket="Temsilî fotoğraf", pay=2.1), G("gr_mesafe", V("px_kurt_f", 3.8, .1, .5, 1.2), etiket="Temsilî görüntü", pay=3.0), y_ikili(1.7)],
  # 25
  [V("px_iz_c", 0.0, .5, .5, 1.15, zoom=[1.0, 1.1], pay=2.2), V("px_kurt_d", 9.4, .5, .3, 1.3, zoom=[1.0, 1.06], etiket="Temsilî görüntü", pay=2.0)],
  # 26
@@ -640,7 +652,7 @@ C = [
  # 28
  [V("px_iz_b", 6.0, zoom=[1.0, 1.1], etiket="Temsilî görüntü", pay=2.6), G("gr_tek_iz", V("px_iz_a", 8.0), pay=3.2)],
  # 29
- [karda_kosan(), V("px_kar_c", 0.5)],
+ [y_suru(), V("px_kar_c", 0.5)],
  # 30
  [G("gr_428", V("px_manzara_a", 7.0)), V("px_manzara_a", 1.0, .3, .6, 1.4)],
  # 31
@@ -648,11 +660,11 @@ C = [
  # 32
  [G("gr_38", M("harita_gps_donus"), pay=2.4), V("px_kurt_h", 4.0, .35, .25, 1.4, etiket="Temsilî görüntü", pay=2.3)],
  # 33
- [G("gr_istanbul", M("harita_gps_alan"), pay=2.5), kutuk(2.1)],
+ [G("gr_istanbul", M("harita_gps_alan"), pay=2.5), y_karda(2.1)],
  # 34
  [V("gercek_lamar_surusu_c", 1.0, .15, .87, 2.8, zoom=[1.0, 1.1]), V("px_kurt_j", 0.0, .6, .4, 1.25, zoom=[1.0, 1.06], etiket="Temsilî görüntü")],
  # 35
- [P("inat_yavru_cayir", a=(.55, .5, .56), b=(.55, .5, .44), etiket="Temsilî fotoğraf")],
+ [y_yavrulu()],
  # 36
  [P("inat_meksika_e", a=(.33, .45, .66), b=(.36, .42, .56), etiket="Temsilî fotoğraf")],
  # 37
@@ -660,11 +672,11 @@ C = [
  # 38
  [V("px_kurt_a", 0.3, .2, .4, 1.15, etiket="Temsilî görüntü"), P("inat_meksika_c", a=(.56, .55, .86), b=(.57, .52, .66), etiket="Temsilî fotoğraf")],
  # 39
- [cali(), V("px_kurt_d", 3.0, .4, .4, 1.3, zoom=[1.0, 1.06], etiket="Temsilî görüntü")],
+ [y_orman(), V("px_kurt_d", 3.0, .4, .4, 1.3, zoom=[1.0, 1.06], etiket="Temsilî görüntü")],
  # 40
  [G("gr_uluma2", P("inat_vahsi_bakis", a=(.34, .48, .82), b=(.34, .44, .7)), etiket="Temsilî fotoğraf")],
  # 41
- [alaska(), V("px_manzara_c", 10.0, zoom=[1.0, 1.1])],
+ [y_ayakta(), V("px_manzara_c", 10.0, zoom=[1.0, 1.1])],
  # 42
  [V("px_kurt_uluma", 0.4, .8, .2, 1.45, etiket="Temsilî görüntü")],
  # 43
@@ -672,7 +684,7 @@ C = [
  # 44
  [G("gr_aylar", V("px_kar_a", 12.0), pay=3.0), V("px_kar_d", 3.0, zoom=[1.0, 1.1], pay=1.7)],
  # 45
- [G("gr_nisan", V("px_manzara_e", 20.0), pay=2.4), kutukluk(2.6)],
+ [G("gr_nisan", V("px_manzara_e", 20.0), pay=2.4), y_yavrulu(2.6)],
  # 46
  [P("inat_in_a", a=(.5, .55, 1.0), b=(.55, .58, .62), etiket="Kurt yuvası · Montana"), P("inat_in_b", a=(.5, .62, 1.0), b=(.5, .66, .82), etiket="Kurt yuvası · temsilî")],
  # 47
@@ -686,7 +698,7 @@ C = [
  # 51
  [P("inat_yavru_cayir", a=(.52, .5, .66), b=(.55, .52, .46), etiket="Temsilî fotoğraf"), orman2()],
  # 52
- [cayir(), V("px_manzara_c", 30.0)],
+ [y_bakan(), V("px_manzara_c", 30.0)],
  # 53
  [V("gercek_lamar_surusu_c", 16.0, .15, .76, 2.5), V("px_geyik_c", 4.0, .3, .7, 1.3)],
  # 54
@@ -698,21 +710,21 @@ C = [
  # 57
  [V("px_kurt_a", 2.0, .15, .35, 1.7)],
  # 58
- [P("inat_meksika_a", a=(.45, .55, .95), b=(.4, .52, .74), etiket="Temsilî fotoğraf"), V("px_kar_c", 2.0, zoom=[1.0, 1.1])],
+ [y_kutukte(), V("px_kar_c", 2.0, zoom=[1.0, 1.1])],
  # 59
  [siyah_yol(), italya_c()],
  # 60
- [orman2(), V("px_koy_a", 3.0, zoom=[1.0, 1.08]), V("px_koy_d", 4.0, zoom=[1.0, 1.1])],
+ [y_orman(), V("px_koy_a", 3.0, zoom=[1.0, 1.08]), V("px_koy_d", 4.0, zoom=[1.0, 1.1])],
  # 61
- [P("inat_meksika_e", a=(.34, .45, .66), b=(.38, .42, .54), etiket="Meksika kurtları · temsilî"), yol2()],
+ [y_ikili(), yol2()],
  # 62
  [G("gr_tahmin", V("px_koy_b", 10.0))],
  # 63
- [G("gr_48", V("px_kar_b", 18.0), pay=2.0), kars(1.5)],
+ [G("gr_48", V("px_kar_b", 18.0), pay=2.0), y_karda(1.5)],
  # 64
- [hint(), P("inat_vahsi_alaska", a=(.55, .5, .85), b=(.6, .45, .62), etiket="Temsilî fotoğraf")],
+ [y_yolda(), P("inat_vahsi_alaska", a=(.55, .5, .85), b=(.6, .45, .62), etiket="Temsilî fotoğraf")],
  # 65
- [kaya()],
+ [y_ayakta()],
  # 66
  [cakil()],
  # 67
@@ -722,11 +734,11 @@ C = [
  # 69
  [P("inat_meksika_a", a=(.45, .55, .9), b=(.4, .52, .66), etiket="Meksika kurdu · temsilî"), G("gr_meksika", V("px_yol_b", 14.0))],
  # 70
- [G("gr_donus", V("px_yol_a", 60.0), pay=2.7), yellow(2.5)],
+ [G("gr_donus", V("px_yol_a", 60.0), pay=2.7), y_su(2.5)],
  # 71
  [V("px_kurt_f", 0.3, .2, .6, 1.2)],
  # 72
- [yol2()],
+ [y_kutukte()],
  # 73
  [V("gercek_tasmali_kurt", 10.0, .54, .9, 2.2, zoom=[1.0, 1.12], etiket="Yellowstone · tasmalı kurt"), denali()],
  # 74
@@ -734,7 +746,7 @@ C = [
  # 75
  [kutuk(), karda_kosan()],
  # 76
- [V("px_kar_a", 5.0, zoom=[1.0, 1.1]), vericili()],
+ [V("px_kar_a", 5.0, zoom=[1.0, 1.1]), y_yolda()],
  # 77
  [G("gr_kacma", P("inat_meksika_a", a=(.45, .55, .9), b=(.45, .55, .82)), etiket="Temsilî fotoğraf")],
  # 78
@@ -746,7 +758,7 @@ C = [
  # 81
  [M("harita_gps_izi", pay=2.6), kaya(2.4)],
  # 82
- [P("inat_vahsi_orman", a=(.45, .56, .85), b=(.42, .56, .5), etiket="Temsilî fotoğraf")],
+ [y_gece()],
  # 83
  [G("gr_dortiz2a", kars(), etiket="Temsilî fotoğraf")],
  # 84
@@ -855,7 +867,7 @@ def grafik_uret(ad, gad, bg, uz, ofs):
     iz.write_text(imza)
 
 
-IMZA = "v17"  # çizim kodu değişince artır ya da klipler/gr_*.mp4 sil
+IMZA = "v18"  # çizim kodu değişince artır ya da klipler/gr_*.mp4 sil
 
 
 # Kurt yüzü içeren kaynaklar: iki ardışık plan da bunlardansa erime yok (çift yüz oluşuyor), düz kesme

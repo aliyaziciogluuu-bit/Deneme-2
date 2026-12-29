@@ -64,3 +64,24 @@ Fotoğraflar tam çözünürlükte/büyütmeyle, klipler ekranda görünen kadra
 | inat_yeni_siyah | Siyah kurt, yol kenarı, kameraya bakıyor; sağ altta imza kadraj dışı | KULLAN |
 | inat_yeni_kar | Karda koşuyor, sağlıklı; sol altta imza kadraj dışı | KULLAN |
 | İndirilip elenenler | Yol kenarı kurdu (seyrek tüylü görünüm), sırtüstü oynayan ikili (karın açık), arkasında duvar olan kurt, yarı kapalı gözlü yatan kurt | alınmadı |
+
+## v13 eklemeleri (29.12.2026 18:06, iNaturalist, tam boy bakıldı; uyuz, kan, leş, tel, organ, kapalı göz yok)
+
+| Kaynak | Lisans / gözlem | Sorun / not | Karar |
+|---|---|---|---|
+| inat_yeni_su | CC BY, 315816166 | Suda sıçrayarak geliyor; gözlerde hafif kızıl yansıma | KULLAN |
+| inat_yeni_bakan | CC BY, 330258367 | Ormanda kameraya bakıyor, gözler açık | KULLAN |
+| inat_yeni_siyahbakan | CC BY, 263537789 | Siyah kurt, kameraya bakıyor | KULLAN |
+| inat_yeni_suru | CC BY, 199627544 | Karda dinlenen sürü; kurtlar küçük | KULLAN |
+| inat_yeni_kutukte | CC0, 60691419 | Foto kapan, kütükte yürüyen genç kurt; alt yazı şeridi kadraj dışı; hareket bulanıklığı | KULLAN |
+| inat_yeni_yavrulu | CC0, 308022278 | Yetişkin ve yavrular; kurtlar küçük | KULLAN |
+| inat_yeni_karda | CC0, 254155270 | Karda yürüyor; ışık loş | KULLAN |
+| inat_yeni_ikili | CC0, 289810449 | İki kurt yan yana yürüyor; ince yaz tüyü | KULLAN |
+| inat_yeni_ayakta | CC0, 289810449 | Ayakta kameraya bakıyor; ince yaz tüyü | KULLAN |
+| inat_yeni_yolda | CC BY, 79770024 | Yol kenarında bakıyor; tüy değiştiriyor, açık deri yok | KULLAN |
+| inat_yeni_gece | CC BY, 20582630 | Foto kapan, alacakaranlıkta karda; şeritler kadraj dışı; loş | KULLAN |
+| inat_yeni_orman | CC BY, 292851303 | Foto kapan, ormanda yürüyor; yumuşak | KULLAN |
+
+Elenenler (indirilmedi/kullanılmadı): ağzı ya da yüzü kızıl lekeli kurtlar (kan izlenimi), yamalı tüy döken kurtlar, bulanık/gürültülü iki kare, önünde karartı olan kar karesi.
+
+Kural (v13): hiçbir fotoğraf videoda 2 kereden fazla kullanılmaz.
