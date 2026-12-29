@@ -97,19 +97,19 @@ def rakam(buyuk, alt, alt2="", renk=ALTIN, x=90, y=90):
     return ciz
 
 
-def serit(satirlar, renk=ALTIN, y=110, boy=86, alt=""):
-    """Ortada başlık kartı (1–2 satır)."""
+def serit(satirlar, renk=ALTIN, y=110, boy=86, alt="", cx=W / 2):
+    """Başlık kartı (1–2 satır); cx: kartın yatay merkezi."""
     def ciz(t):
         im = yeni(); d = ImageDraw.Draw(im)
         fs = [sigdir(d, s, boy, 1600) for s in satirlar]
         gen = max([d.textlength(s, font=f) for s, f in zip(satirlar, fs)] + ([d.textlength(alt, font=fi(40))] if alt else [])) + 120
         ara = int(boy * 1.38)
         yuk = ara * len(satirlar) + 50 + (60 if alt else 0)
-        kutu(d, W / 2 - gen / 2, y, W / 2 + gen / 2, y + yuk, renk)
+        kutu(d, cx - gen / 2, y, cx + gen / 2, y + yuk, renk)
         for k, (s, f) in enumerate(zip(satirlar, fs)):
-            orta(d, W / 2, y + 25 + ara * k + ara / 2 - 4, s, f, renk if k == 0 else BEYAZ)
+            orta(d, cx, y + 25 + ara * k + ara / 2 - 4, s, f, renk if k == 0 else BEYAZ)
         if alt:
-            orta(d, W / 2, y + yuk - 45, alt, fi(40), SOLUK)
+            orta(d, cx, y + yuk - 45, alt, fi(40), SOLUK)
         return im, min(1, t / .35)
     return ciz
 
@@ -405,6 +405,16 @@ def yukari(f, dy=40):
     return ciz
 
 
+def kucult(f, o, ax=60, ay=60):
+    """Kart katmanını (ax, ay) köşesine doğru küçült: kart yüze değmesin."""
+    def ciz(t):
+        im, a = f(t)
+        yeni_ = yeni()
+        yeni_.paste(im.resize((round(W * o), round(H * o)), Image.LANCZOS), (round(ax * (1 - o)), round(ay * (1 - o))))
+        return yeni_, a
+    return ciz
+
+
 def burun_kart(t):
     """Sol üstte küçük kart: kurt sağ yarıda, yüzü açık kalır."""
     im = yeni(); d = ImageDraw.Draw(im)
@@ -433,8 +443,8 @@ DORT = ("DÖRT İZ TEK CEVAP", ["ALACAKARANLIK", "İNSANDAN UZAK", "KOKU VE ULUM
 
 
 # ---------------- grafik listesi ----------------
-def uyari(s1, s2=""):
-    return serit([s1] + ([s2] if s2 else []), KIRMIZI, y=90, boy=92)
+def uyari(s1, s2="", cx=W / 2):
+    return serit([s1] + ([s2] if s2 else []), KIRMIZI, y=90, boy=92, cx=cx)
 
 
 def birlesik(*c):
@@ -450,11 +460,11 @@ def birlesik(*c):
 
 
 GRAFIK = {
-    "gr_kanca_1600": (lambda f: (lambda t: (f(t)[0], 1)))(rakam("1.600 KM", "GÖRÜNMEYEN GEZGİN", "temsilî görüntü", renk=KIRMIZI, x=70, y=70)),
+    "gr_kanca_1600": kucult((lambda f: (lambda t: (f(t)[0], 1)))(rakam("1.600 KM", "GÖRÜNMEYEN GEZGİN", "temsilî görüntü", renk=KIRMIZI, x=70, y=70)), .83, 70, 70),
     "gr_sarikamis": isim("SARIKAMIŞ · KARS", "görüntü temsilîdir", y=60),
     "gr_isim_kuzeydoga": isim("KUZEYDOĞA DERNEĞİ", "Sarıkamış'ta kurtları izliyor", y=60),
     "gr_edirne": iki("1.674 KM", "EDİRNE - KARS ARASI", "1.600 KM", "KURDUN 6 AYDA YÜRÜDÜĞÜ", alt="YAKLAŞIK", y=500),
-    "gr_saat": saat,
+    "gr_saat": kucult(saat, .80),
     "gr_kesim": kesim,
     "gr_bolu": serit(["BOLU · DÜZCE"], alt="kesimin sürdüğü alanlarda kurt kaydı yok"),
     "gr_1100m": rakam("1.100 M+", "KAYITLARIN ÇOĞU", "Bolu · Düzce"),
@@ -497,10 +507,10 @@ GRAFIK = {
     "gr_meksika": rakam("1.200 KM+", "İKİ AYDA", "Meksika kurdu · ABD · görüntü temsilî"),
     "gr_donus": serit(["KUZEYE GİTTİ", "sonra doğduğu topraklara döndü"], y=80, boy=96, alt="Meksika kurdu"),
     "gr_yas": iki("4–5 YIL", "ORTALAMA ÖMÜR", "12,5 YIL", "KAYITLI EN YAŞLI", alt="YELLOWSTONE", y=520),
-    "gr_kacma": uyari("KOŞMA · SIRTINI DÖNME"),
+    "gr_kacma": uyari("KOŞMA", "SIRTINI DÖNME", cx=1500),  # kurdun başı solda
     "gr_dik": liste(*DIK, anlar=[.3, 2.4, 99]),
     "gr_dik3": liste(*DIK, anlar=[0, 0, .6]),
-    "gr_besleme": uyari("ASLA BESLEME"),
+    "gr_besleme": uyari("ASLA BESLEME", cx=1500),  # kurt sol-ortada
     "gr_haber": serit(["TUHAF DAVRANIYORSA", "UZAKLAŞ · YETKİLİYE HABER VER"], KIRMIZI, y=80, boy=80),
     "gr_isirik": isirik,
     "gr_dortiz2a": serit(["DÖRT İZ, TEK CEVAP"], y=60),
@@ -646,7 +656,7 @@ C = [
  # 49
  [otlak()],
  # 50
- [G("gr_4yavru", V("px_manzara_d", 4.0)), G("gr_4yavru", V("px_manzara_b", 15.0), ofs=2.9)],
+ [G("gr_4yavru", V("px_manzara_a", 4.0)), G("gr_4yavru", V("px_manzara_b", 15.0), ofs=2.9)],
  # 51
  [P("inat_yavru_cayir", a=(.5, .55, .8), b=(.5, .55, .45), etiket="Temsilî fotoğraf"), orman2()],
  # 52
@@ -654,9 +664,9 @@ C = [
  # 53
  [V("gercek_lamar_surusu_c", 16.0, .15, .76, 2.5), V("px_geyik_c", 4.0, .3, .7, 1.3)],
  # 54
- [V("px_geyik_b", 2.0, .9, .5, 1.3), denali()],
+ [P("inat_italya_a", a=(.55, .52, .95), b=(.6, .48, .72), etiket="İtalya kurdu · temsilî"), denali()],
  # 55
- [G("gr_2yas", P("inat_vahsi_bakis", a=(.34, .46, .8), b=(.35, .43, .72)), pay=3.0), V("px_yol_c", 1.0, pay=2.0)],
+ [G("gr_2yas", P("inat_vahsi_orman", a=(.33, .56, .6), b=(.34, .56, .52)), etiket="Temsilî fotoğraf", pay=3.0), V("px_yol_c", 1.0, pay=2.0)],
  # 56
  [V("px_beyaz_d", 9.4, .6, .5, 1.15, etiket="Temsilî görüntü")],
  # 57
@@ -684,7 +694,7 @@ C = [
  # 68
  [G("gr_517", V("px_kar_c", 1.0))],
  # 69
- [P("inat_meksika_a", a=(.45, .55, .9), b=(.4, .52, .66), etiket="Meksika kurdu · temsilî"), G("gr_meksika", P("inat_meksika_d", a=(.5, .5, 1.0), b=(.5, .48, .88)))],
+ [P("inat_meksika_a", a=(.45, .55, .9), b=(.4, .52, .66), etiket="Meksika kurdu · temsilî"), G("gr_meksika", V("px_yol_b", 14.0))],
  # 70
  [G("gr_donus", V("px_yol_a", 60.0), pay=2.7), P("inat_meksika_h", a=(.5, .5, 1.0), b=(.5, .45, .8), etiket="Meksika kurdu · temsilî", pay=2.5)],
  # 71
@@ -700,7 +710,7 @@ C = [
  # 76
  [V("px_iz_a", 8.0, zoom=[1.0, 1.1]), bakis()],
  # 77
- [G("gr_kacma", V("px_kurt_e", 6.0, .2, .9, 1.25))],
+ [G("gr_kacma", V("px_kurt_e", 6.0, 1.0, .9, 1.25))],
  # 78
  [G("gr_dik", P("inat_vahsi_cali", a=(.38, .56, .8), b=(.38, .56, .72)), etiket="Temsilî fotoğraf", pay=2.7), G("gr_dik", V("px_iz_a", 13.0), ofs=2.7, pay=2.6)],
  # 79
@@ -793,7 +803,7 @@ def grafik_uret(ad, gad, bg, uz, ofs):
     iz.write_text(imza)
 
 
-IMZA = "v9"  # çizim kodu değişince artır ya da klipler/gr_*.mp4 sil
+IMZA = "v10"  # çizim kodu değişince artır ya da klipler/gr_*.mp4 sil
 
 
 # Kurt yüzü içeren kaynaklar: iki ardışık plan da bunlardansa erime yok (çift yüz oluşuyor), düz kesme
@@ -816,6 +826,86 @@ def _kart_kutulari(spec, uz):
             maske.paste(255, (0, 0), kat.getchannel("A").point(lambda v: 255 if v > 24 else 0))
         t += .1
     return maske
+
+
+# Kartlı planların zemininde hayvanın baş kutusu (kulak + göz + burun), ekran pikseli (1920x1080), plan boyunca birleşim.
+# [] = zeminde kartın örtebileceği hayvan yok. Anahtar zeminin kendisi: zemin/kadraj değişirse kutu yeniden tanımlanır.
+YUZ = {
+    "px_kurt_c|3,0.13,0.14,2": [[680, 50, 1740, 330], [760, 300, 1880, 1000]],
+    "px_kurt_i|7.2,0.9,0.65,1.15": [[690, 370, 1920, 900]],
+    "harita_edirne_kars": [],
+    "px_kurt_g|14.5,0,0.2,1.35": [[580, 30, 1250, 800]],
+    "px_kar_a|2,0.5,0.5,1": [],
+    "px_yol_c|3,0.5,0.5,1": [],
+    "px_yol_b|2,0.5,0.5,1": [],
+    "px_kurt_b|3,0,0.3,1.25": [[900, 170, 1650, 1000]],
+    "px_kurt_f|8,0,0.2,1.25": [[720, 370, 1250, 820]],
+    "px_kurt_d|0.3,0.5,0.3,1.2": [[730, 0, 1290, 800]],
+    "inat_vahsi_alaska|0.5,0.52,1,0.52,0.48,0.84": [[1060, 200, 1420, 520]],
+    "px_kurt_uluma|0,0.8,0.2,1.25": [[920, 300, 1440, 780]],
+    "px_manzara_b|10,0.5,0.5,1": [],
+    "px_manzara_b|8,0.5,0.5,1": [],
+    "inat_iz_insan|0.68,0.56,0.66,0.68,0.59,0.6": [],
+    "inat_iz_kopek_net|0.5,0.5,1,0.5,0.5,0.94": [],
+    "px_iz_c|7,0.5,0.5,1": [],
+    "px_manzara_a|7,0.5,0.5,1": [],
+    "px_manzara_c|20,0.5,0.5,1": [],
+    "harita_gps_donus": [],
+    "harita_gps_alan": [],
+    "px_beyaz_d|0.3,0.9,0.5,1.35": [[20, 170, 480, 780]],
+    "inat_vahsi_bakis|0.34,0.48,0.82,0.34,0.44,0.7": [[775, 40, 1250, 560]],
+    "inat_vahsi_yellow|0.53,0.5,0.8,0.53,0.46,0.56": [[770, 220, 990, 420]],
+    "px_kar_a|12,0.5,0.5,1": [],
+    "px_manzara_e|20,0.5,0.5,1": [],
+    "px_manzara_a|4,0.5,0.5,1": [],
+    "px_manzara_b|15,0.5,0.5,1": [],
+    "inat_vahsi_orman|0.33,0.56,0.6,0.34,0.56,0.52": [[1000, 250, 1500, 750]],
+    "px_yol_b|4,0.5,0.5,1": [],
+    "px_kar_b|18,0.5,0.5,1": [],
+    "inat_vahsi_kar|0.4,0.55,0.8,0.43,0.55,0.7": [[1080, 360, 1450, 700]],
+    "px_kar_c|1,0.5,0.5,1": [],
+    "px_yol_b|14,0.5,0.5,1": [],
+    "px_yol_a|60,0.5,0.5,1": [],
+    "px_kurt_e|6,1,0.9,1.25": [[450, 0, 1050, 500]],
+    "inat_vahsi_cali|0.38,0.56,0.8,0.38,0.56,0.72": [[830, 290, 1130, 640]],
+    "px_iz_a|13,0.5,0.5,1": [],
+    "px_kurt_e|12,0.2,0.9,1.25": [[810, 0, 1370, 520]],
+    "inat_vahsi_kiyi|0.33,0.6,0.8,0.33,0.62,0.7": [[1000, 260, 1200, 620]],
+    "inat_meksika_h|0.5,0.5,1,0.5,0.42,0.74": [[590, 150, 1010, 640]],
+    "inat_vahsi_kars|0.55,0.55,0.9,0.66,0.56,0.55": [[430, 220, 720, 560]],
+    "gercek_tasmali_kurt|11.5,0.54,0.9,2.2": [[780, 350, 1340, 620]],
+    "inat_vahsi_cali|0.34,0.56,0.76,0.33,0.56,0.72": [[850, 280, 1130, 700]],
+    "inat_vahsi_otlak|0.22,0.55,0.7,0.25,0.56,0.66": [[990, 270, 1250, 640]],
+    "px_kar_b|4,0.5,0.5,1": [],
+    "px_kar_b|10,0.5,0.5,1.1": [],
+    "inat_meksika_g|0.5,0.55,0.95,0.45,0.5,0.84": [[0, 80, 460, 520], [730, 230, 1250, 850]],
+}
+
+
+def _zemin_anahtari(bg):
+    if bg["tur"] == "p":
+        return f"{bg['src']}|{','.join(f'{v:g}' for v in bg['a'] + bg['b'])}"
+    if bg["tur"] == "m":
+        return bg["src"]
+    return f"{bg['src']}|{bg['t']:g},{bg['kx']:g},{bg['ky']:g},{bg['kz']:g}"
+
+
+def kart_yuz_denetimi(duz):
+    """Kart (ya da halka) hayvanın baş kutusuna 8 pikselden yakınsa kurgu durur."""
+    PAY, hata = 8, []
+    for i, j, s, uz in duz:
+        if s["tur"] != "g":
+            continue
+        ad = _zemin_anahtari(s["bg"])
+        if ad not in YUZ:
+            hata.append(f"c{i}_{j} {s['src']}: baş kutusu tanımsız, YUZ['{ad}'] ekle")
+            continue
+        maske = _kart_kutulari(s, uz)
+        for x0, y0, x1, y1 in YUZ[ad]:
+            if maske.crop((x0 - PAY, y0 - PAY, x1 + PAY, y1 + PAY)).getbbox():
+                hata.append(f"c{i}_{j} {s['src']}: kart yüz kutusuna biniyor {(x0, y0, x1, y1)}")
+    if hata:
+        sys.exit("\n".join(hata))
 
 
 def etiket_yerlestir(duz, cekimler):
@@ -905,8 +995,10 @@ def main():
             istatistik.append((i, s, uz))
             duz.append((i, j, s, uz))
         cekimler.append({"n": 1, "gorseller": alt})
-        if i and _kurtlu(C[i - 1][-1]) and _kurtlu(liste_[0]):
+        # kurt-kurt (çift yüz) ya da kart-kart (üst üste yazı) geçişinde düz kesme
+        if i and (_kurtlu(C[i - 1][-1]) and _kurtlu(liste_[0]) or C[i - 1][-1]["tur"] == "g" == liste_[0]["tur"]):
             cekimler[-1]["kesme"] = True
+    kart_yuz_denetimi(duz)
     etiket_yerlestir(duz, cekimler)
     with mp.get_context("fork").Pool(os.cpu_count()) as h:
         h.starmap(grafik_uret, isler, chunksize=1)
