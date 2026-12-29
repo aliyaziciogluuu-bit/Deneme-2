@@ -280,3 +280,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 29.12.2026 13:12 · Evdeki Makine koala anime · karakter sayfası 2 kare nano-banana-pro ≈0,30 $ (sahip: 'Anime tarzında yeni karakterle baştan yap')
 - 29.12.2026 13:24 · Evdeki Makine koala anime · açılış karesi tekrar (nano-banana-pro) ≈0,15 $ (sahip: 'Dene bakalım')
 - 29.12.2026 13:29 · Evdeki Makine koala anime · açılış karesi v3 sinematik (nano-banana-pro) ≈0,15 $ (sahip: 'Yanlışları düzeltilsin, masal gibi olmasın')
+- 29.12.2026 13:34 · Evdeki Makine koala anime · açılış karesi v4 yüz düzeltme (nano-banana-pro) ≈0,15 $ (sahip: 'Evet 0,15 harca, düzelt')
