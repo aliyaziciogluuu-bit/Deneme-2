@@ -15,3 +15,5 @@ Bu video yapay zekâ ile hazırlanmış bir animasyondur.
 **Sabit yorum:** Koala ikinci bölümde kiminle savaşsın? 👇
 
 - Ders (29.12.2026 16:35, kanal sahibi): vuruşun sonucu (savrulma, düşme) kesilmez; yasak kare varsa kesmek yerine rötuşla düzeltilir (`kurgu/yara_temizle.py`).
+
+- 29.12.2026 16:30 · Kanal sahibi vuruş sahnesini onayladı, kapak A seçildi. Paylaşım önerisi: YouTube Shorts / Evdeki Makine (vidIQ'ya bağlı değil, elle yüklenecek); Avlu'da paylaşılmaz. Yer onayı bekleniyor.
