@@ -61,3 +61,4 @@
 - 29.12.2026 09:47 · 20-kurt v5 · metin editörü 4. tur ONAY (kanca 8, anlatım 8, başlık 8). Kalite kontrol bekleniyor.
 - 29.12.2026 09:52 · 20-kurt v5 · kalite kontrol 4. tur RET (ses 8, görsel 6, teknik 8): 3:45 yuva cümlesinde oynayan yavrular. Düzeltildi: 46 yuva kesiti, 43 uluyan kurt, 75 sürü.
 - 29.12.2026 11:30 · v5 tur 5: kalite kontrol ONAY (ses 8, görsel 7, teknik 9); metin editörü tur 4 ONAY. 15/15. Kalan isteğe bağlı: klip tekrarı (Lamar 6, uluma 5), inat_in_b iki kez, 2:11 halka, 5:06 geyik, 6:18 koyun.
+- 29.12.2026 12:36 · v6 tur 6: kalite kontrol RET (ses 8, görsel 6, teknik 9): italya_a beyaz göz, etiket-kart çakışması (1:32, 3:16), 1:11 erime çift yüz, Ş çengeli. Yapımcıya verildi. KK tur 5 ONAY'da bunları kaçırdığını yazdı.
