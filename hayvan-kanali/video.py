@@ -32,7 +32,8 @@ PARCA_SINIR = 74
 
 def bicim_ayarla(senaryo):
     """Yatay (1920x1080) ya da dikey Shorts (1080x1920) biçimini senaryoya göre seçer."""
-    global G, Y, DIKEY, PARCA_SINIR, ARA_CUMLE, BITIS, GIRIS
+    global G, Y, DIKEY, PARCA_SINIR, ARA_CUMLE, BITIS, GIRIS, KLIP_FPS
+    KLIP_FPS = int(senaryo.get("klip_fps", KLIP_FPS))  # 29.12.2026: 30 kare/sn gerçek görüntü 24'e düşürülünce her 5 karede 1 kare tekrarlıyordu (m47 KK)
     DIKEY = bool(senaryo.get("dikey"))
     if senaryo.get("altyazi_stili") == "zack":  # 1 Ara: Zack temposu — kısa cümle arası, kısa kuyruk
         ARA_CUMLE, BITIS = 0.2, 1.2
@@ -772,7 +773,7 @@ class Sahne:
         akis = self._klip[ad]
         uzunluk, sure = akis.kare_sayisi / KLIP_FPS, c["bit"] - c["bas"]
         hiz = min(1.0, uzunluk / sure)
-        i = min(int((t - c["bas"]) * KLIP_FPS * hiz), akis.kare_sayisi - 1)
+        i = min(int((t - c["bas"]) * KLIP_FPS * hiz + 0.01), akis.kare_sayisi - 1)
         return Image.fromarray(akis.kare(max(i, 0)))
 
     def kamera(self, c, t):

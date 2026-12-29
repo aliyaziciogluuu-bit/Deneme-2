@@ -762,3 +762,4 @@ Kuğu: izlemeye devam %71, ortalama izleme %86, ama 20 saatte 1,9B; ikinci dalga
 ## 28.12.2026 23:58 — Uzun video kapak ve açılış kalıbı (kanal sahibi: "Gustave videosunu da böyle yapmalıydık")
 - Her uzun videonun ana kapağı ayı kalıbında: siyah fon, gravür hayvan (nano-banana-pro 2K, ≈0,15 $), kırmızı göz, `kapak_paleoz.py` ile beyaz + kırmızı iki satır ve "BİR AVLU BELGESELİ". Fotoğraflı kapaklar yalnız test seçeneği.
 - Her uzun videonun ilk 2 sn'sinde büyük soru kartı (kapakla aynı vaat) olur ve anlatım ≤0,3 sn'de başlar (`giris_sn`). Bu, yüklemeden ÖNCE yapılır; planlanmış video yeniden yüklenmez.
+- 29.12.2026 22:40 — m47: (1) 30 fps gerçek görüntüde senaryo.json'a "klip_fps": 30 yaz; yoksa video takılır. (2) `hat.py uret` MÜZİK EKLEMEZ; ardından `efekt_ekle.py <klasör> --sert` ve son_kontrol yeniden çalışır. (3) Pati/ip gibi hızlı harekette 1,2 kattan fazla yavaşlatma eriyor. (4) Açılışta olayın yeri (ağız) ilk 3 sn boyunca görünür kalsın.

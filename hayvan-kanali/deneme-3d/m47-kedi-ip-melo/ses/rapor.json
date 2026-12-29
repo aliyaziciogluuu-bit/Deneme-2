@@ -1,0 +1,58 @@
+{
+ "000": {
+  "yazi": "Bu yavru, ipin ucunu ağzına aldı.",
+  "duyulan": "Bu yavru ipin ucunu ağzına aldı.",
+  "hata": 0,
+  "sure": 2.72,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Gören herkes bunu tatlı bir oyun sanır.",
+  "duyulan": "...gören herkes bunu tatlı bir oyun sanır.",
+  "hata": 0,
+  "sure": 2.75,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Hayır; kediler o ipi yutabilir.",
+  "duyulan": "Hayır, kediler o ipi yutabilir.",
+  "hata": 0,
+  "sure": 2.3,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "İpin bir ucu dilinin dibine takılabilir.",
+  "duyulan": "İpin bir ucu dilinin dibine takılabilir.",
+  "hata": 0,
+  "sure": 2.3,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Kalan ip ilerleyip bağırsağını delebilir.",
+  "duyulan": "Kalan ip ilerleyip, barsağını delebilir.",
+  "hata": 0,
+  "sure": 2.78,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Yuttuysa ipi sakın çekme; hemen veterinere götür.",
+  "duyulan": "Yuttuysa ipi sakın çekme. Hemen veterinere götür.",
+  "hata": 0,
+  "sure": 3.24,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "İpi ortada bırakma; oynarken de başında dur.",
+  "duyulan": "İpi ortada bırakma, oynarken de başında dur.",
+  "hata": 0,
+  "sure": 3.08,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Her şey, minik patinin ipe uzanmasıyla başlar.",
+  "duyulan": "Her şey minik patinin ipe uzanmasıyla başlar.",
+  "hata": 0,
+  "sure": 2.98,
+  "uygun": true
+ }
+}

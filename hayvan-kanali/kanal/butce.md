@@ -286,3 +286,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 29.12.2026 15:09 · Evdeki Makine koala anime · Seedance 1. parça yeniden (tek göz, kas) + 2. parça, 2×15 sn ≈5,40 $ (sahip: 'Evet 5,40 harca, üret')
 - 29.12.2026 15:55 · Evdeki Makine koala anime · Seedance dövüş parçası + yeni final, 2×15 sn ≈5,40 $ (sahip: 'Evet 5,40 harca, üret')
 - 29.12.2026 22:03 · 3 bilgi Shorts'u görüntü araması · 9 vidIQ kredisi (sahip onaylı) → yumak uygun, kemik kart 1'de takıldı (yavru yok), zambak görüntüsüz
+- 29.12.2026 22:40 — T12 yumak seslendirme (Gemini TTS, 4 deneme): tahminî ≈0,02 $ (onay sınırı 0,05 $). Görüntü ve müzik ücretsiz.
