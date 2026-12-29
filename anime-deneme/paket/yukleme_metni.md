@@ -1,5 +1,5 @@
 # Koala anime – yükleme paketi (29.12.2026 16:20)
-Video: `kurgu/koala_anime_v3.mp4` (40,5 sn, 9:16) · Kanal: Evdeki Makine · Kapak önerisi: `paket/kapak_A.jpg`
+Video: `kurgu/koala_anime_v4.mp4` (41,8 sn, 9:16) · Kanal: Evdeki Makine · Kapak önerisi: `paket/kapak_A.jpg`
 
 **Başlık (öneri):** O Uyurken Oyuncağı Savaşıyor 🐨
 Yedekler:
@@ -13,3 +13,5 @@ Bu video yapay zekâ ile hazırlanmış bir animasyondur.
 #anime #animasyon #shorts
 
 **Sabit yorum:** Koala ikinci bölümde kiminle savaşsın? 👇
+
+- Ders (29.12.2026 16:35, kanal sahibi): vuruşun sonucu (savrulma, düşme) kesilmez; yasak kare varsa kesmek yerine rötuşla düzeltilir (`kurgu/yara_temizle.py`).
