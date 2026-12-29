@@ -17,3 +17,5 @@ Koala açıklaması (EN): Every night a shadow comes for him. Every night, his t
 ## 29.12.2026 16:41 · Kanal sahibi: ad koala ile ilgili olmasın (dikiş/yama/pati de olmaz), her hikâyeye uysun
 Öneri: **Rogue Frame Studio** (@rogueframestudio boş). Yedekler: Stormreel Studio (@stormreelstudio), Black Comet Studio (@blackcometstudio). Nightstitch/Moonpatch/Ember Paw iptal.
 Kanal açıklaması (EN): Short anime action stories. New heroes, new worlds, no slow moments. Animations are made with AI.
+
+**KARAR 29.12.2026 16:50 · Kanal sahibi: "Rogue Frame Studio olsun"** (@rogueframestudio). Logo: paket/kanal/logo.png, kanal kapağı: paket/kanal/banner.png (2560x1440).
