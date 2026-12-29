@@ -17,3 +17,11 @@ Teknikler:
 10. Son kare açılış kompozisyonuna döner.
 Ses: ~140 BPM anime savaş müziği (bakır üflemeli + taiko), her vuruşta ayrı efekt (gümleme, metal yumruk, yırtılma, roket, patlama, sabah çıngırağı).
 Hatalar: eldiven şekli plandan plana değişiyor, canavar uzuvları eriyor, pamukta titreme.
+
+## Kendi gözümle izleme (29.12.2026 13:05, sahibin ekran kaydı, 36 sn, kareler 0,5 sn)
+- Video YATAY (16:9), dikey değil. 2D anime, sıcak altın ışık; gece mavi-gri oda.
+- Ayıcık kırmızı atkılı, alnında çarpı dikiş; baştan sona aynı karakter, aynı oda, aynı ışık (en önemli fark).
+- Canavar: ince, uzun bacaklı siyah çöp figür, kırmızı gözler (duman değil, sade).
+- Akış: pençe uzanır → göz yakın plan yanar → ayıcık pençeyi yakalar (sarı zeminli stilize yakın plan) → canavar ayıcığı çocuğun kolundan çeker → altın kaslı forma dönüşür, altın eldivenler → yumruk, aparkat, yere çakma (altın kıvılcım) → arkadan saldırı, pamuk patlar → yenik yatar, canavar yatağa yürür → uyuyan çocuk → ayıcığın gözü yeniden yanar → kuyruklu yıldız hücumu → canavara sarılıp patlama → tam ekran altın flaş → küçük ayıcık düşer, ışıklı iğneyle kolunu diker → çocuğun kollarına döner → döngü.
+- Planlar 1–2 sn ama hepsi aynı sahnenin parçası gibi: kesmeler hissedilmiyor.
+- vidIQ dökümü büyük ölçüde doğru çıktı (dikiş sahnesi, sarılıp patlama, döngü).
