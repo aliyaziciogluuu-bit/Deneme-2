@@ -1,15 +1,15 @@
 [GEÇTİ] Video, ses ve senaryodan yeni 
-[GEÇTİ] Cümle cümle ses doğrulaması 89/89 cümle doğrulandı
+[GEÇTİ] Cümle cümle ses doğrulaması 83/83 cümle doğrulandı
 [GEÇTİ] Görüntü biçimi 1920x1080 30 fps h264/aac
-[GEÇTİ] Video ve ses süresi tutarlı video 468.8 sn, ses 468.8 sn
-[GEÇTİ] Ses yüksekliği (-16..-13 LUFS, tepe ≤ -1 dBTP) -15.8 LUFS, tepe -1.3 dBTP
+[GEÇTİ] Video ve ses süresi tutarlı video 432.6 sn, ses 432.5 sn
+[GEÇTİ] Ses yüksekliği (-16..-13 LUFS, tepe ≤ -1 dBTP) -15.9 LUFS, tepe -1.3 dBTP
 [GEÇTİ] Siyah kare yok 
 [GEÇTİ] Donmuş görüntü yok (4 sn+) 
-[GEÇTİ] Bitmiş videoda anlatım = senaryo (cümle cümle) 89/89 cümle birebir, toplam 8/828 kelime farkı; large-v3 ikinci dinlemeyle doğrulanan: ['021', '035', '038', '041', '065', '074', '079', '087']
-[GEÇTİ] Altyazı zamanlaması 118 altyazı, son 454.1 sn
+[KALDI] Bitmiş videoda anlatım = senaryo (cümle cümle) 82/83 cümle birebir, toplam 8/764 kelime farkı; large-v3 ikinci dinlemeyle doğrulanan: ['008', '016', '034', '037', '040', '062', '069']
+[GEÇTİ] Altyazı zamanlaması 109 altyazı, son 417.8 sn
 [GEÇTİ] Altyazı uzunluğu en uzun 74 karakter
 [GEÇTİ] Başlık uzunluğu 67 karakter
-[KALDI] Açıklama uzunluğu ve karakterleri 6457 karakter
+[KALDI] Açıklama uzunluğu ve karakterleri 5428 karakter
 [GEÇTİ] Etiketler (toplam ≤ 500) 15 etiket
-[GEÇTİ] Bölümler (YouTube kuralları) 9 bölüm, en kısa 26 sn
+[GEÇTİ] Bölümler (YouTube kuralları) 9 bölüm, en kısa 19 sn
 [GEÇTİ] Kapak 1280x720, 210 KB
