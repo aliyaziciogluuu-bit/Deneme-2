@@ -270,3 +270,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 29.12.2026 02:09 · koala dövüş · nano-banana 2. kare süper güç dönüşümü ≈0,04 $ (sahip onaylı) — başarılı.
 - 29.12.2026 04:16 · 20-kurt v4 · 5 cümle yeniden seslendirme ≈0,03 $ (sahip onaylı) | Evdeki Makine koala · Kling 2.5 turbo pro 5 sn uçan tekme ≈0,35 $ (sahip onaylı: tek sahne)
 - 29.12.2026 04:30 · Evdeki Makine koala araştırma · vidIQ instagram_tiktok_outlier_search 5 kredi (sahip onaylı). Bulgu: @promptragestudio ayıcık uyuyan çocuğu gölge canavardan koruyor 6,2 Mn (372x); @h3soqa bebek 3,7 Mn; @azatapa.me balık→ejderha 3,4 Mn; @ismail.aoutoul kedi 3,1 Mn; TikTok @wimbledonfights kedi 1 Mn. Ortak: 0. sn pençe uyuyan çocuğa uzanır + gözler yanar, müzik+efekt (anlatım yok), hızlı kesme, dönüşüm, döngü (oyuncak eski hâline döner). Araçlar: Higgsfield Kling 4.5 / Seedance 2.6.
+- 29.12.2026 07:37 · 20-kurt v4 · onar: 20. cümle yeniden okutma ≈0,01 $ (sahip onaylı)
