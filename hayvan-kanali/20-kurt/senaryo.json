@@ -128,7 +128,7 @@
           ]
         },
         {
-          "yazi": "Cevap dört izde saklı; sonda haritada birleşiyor.",
+          "yazi": "Cevap dört izde saklı; izleri sonda birleştireceğiz.",
           "kaynak": []
         },
         {
@@ -196,7 +196,13 @@
           ]
         },
         {
-          "yazi": "Bir kokudan, başka bir kurdun cinsiyetini, ne yediğini ve kokunun ne kadar önce bırakıldığını okuyabiliyor.",
+          "yazi": "Bir kokudan, başka bir kurdun cinsiyetini ve ne yediğini okuyabiliyor.",
+          "kaynak": [
+            2
+          ]
+        },
+        {
+          "yazi": "Kokunun ne kadar önce bırakıldığını bile anlayabiliyor.",
           "kaynak": [
             2
           ]
@@ -218,7 +224,14 @@
           ]
         },
         {
-          "yazi": "Bir de ses var: kurtlar ulumayla haber veriyor, topraklarını duyuruyor ve sürünün ne zaman toplanacağını ayarlıyor.",
+          "yazi": "Bir de ses var: kurtlar ulumayla haber veriyor.",
+          "kaynak": [
+            3,
+            2
+          ]
+        },
+        {
+          "yazi": "Topraklarını duyuruyor, sürünün ne zaman toplanacağını ayarlıyor.",
           "kaynak": [
             3,
             2
@@ -279,7 +292,7 @@
           ]
         },
         {
-          "yazi": "Baştaki kurt yalnızca otuz sekiz kiloydu.",
+          "yazi": "Sarıkamış kurdu yalnızca otuz sekiz kiloydu.",
           "kaynak": [
             16
           ]
@@ -304,7 +317,13 @@
           "kaynak": []
         },
         {
-          "yazi": "Rastgele toplanmış bir grup değiller: sürü çoğunlukla tek bir üreyen çiftten ve onların çocuklarından oluşan bir aile.",
+          "yazi": "Rastgele toplanmış bir grup değiller.",
+          "kaynak": [
+            2
+          ]
+        },
+        {
+          "yazi": "Sürü çoğunlukla bir üreyen çift ve onların çocuklarından oluşan bir aile.",
           "kaynak": [
             2
           ]
@@ -323,7 +342,13 @@
           ]
         },
         {
-          "yazi": "Aile topraklarını ulumayla da koruyor; başka sürüler için bu işaretler ve ulumalar, sınırı gösteren bir tabela gibi.",
+          "yazi": "Aile topraklarını ulumayla da koruyor.",
+          "kaynak": [
+            3
+          ]
+        },
+        {
+          "yazi": "Başka sürüler için bu işaretler, sınırı gösteren bir tabela gibi.",
           "kaynak": [
             3
           ]
@@ -333,11 +358,17 @@
           "kaynak": []
         },
         {
-          "yazi": "Yellowstone'da on bir binden fazla uluma kaydedildi; şubatta ulumalar mayısa göre dört kat daha sıktı.",
+          "yazi": "Yellowstone'da on bir binden fazla uluma kaydedildi.",
           "kaynak": [
             9
           ],
-          "ses": "Yellostoun'da on bir binden fazla uluma kaydedildi; şubatta ulumalar mayısa göre dört kat daha sıktı."
+          "ses": "Yellostoun'da on bir binden fazla uluma kaydedildi."
+        },
+        {
+          "yazi": "Şubatta ulumalar, mayısa göre dört kat daha sıktı.",
+          "kaynak": [
+            9
+          ]
         },
         {
           "yazi": "Nisan ortası; Yellowstone'da yavrular çoğunlukla bu sıralarda doğuyor.",
@@ -509,13 +540,6 @@
           "kaynak": []
         },
         {
-          "yazi": "Yellowstone'da kurtlar ortalama dört beş yıl yaşıyor; kaydedilen en yaşlı kurt on iki buçuk yaşına kadar yaşadı.",
-          "kaynak": [
-            3,
-            14
-          ]
-        },
-        {
           "yazi": "Yellowstone'da tasmalı kurtların çoğu sonunda rakip sürülerin elinde ölmüş; yabancı topraklar tehlikeli.",
           "kaynak": [
             3
@@ -551,7 +575,15 @@
           ]
         },
         {
-          "yazi": "Koşmuyor, sırtını dönmüyor, kollarını sallayıp sesini yükseltiyorsun; çok yakınsa yüzün ona dönük geri çekiliyorsun.",
+          "yazi": "Koşmuyor, sırtını dönmüyor, kollarını sallayıp sesini yükseltiyorsun.",
+          "kaynak": [
+            5,
+            4,
+            6
+          ]
+        },
+        {
+          "yazi": "Çok yakınsa, yüzün ona dönük geri çekiliyorsun.",
           "kaynak": [
             5,
             4,
@@ -570,7 +602,7 @@
       "ad": "Epilog · Haritaya Dönüş",
       "cumleler": [
         {
-          "yazi": "Baştaki kurt altı ayda Kars, Ağrı ve Erzurum'u dolaşmıştı.",
+          "yazi": "Sarıkamış kurdu altı ayda Kars, Ağrı ve Erzurum'u dolaşmıştı.",
           "kaynak": [
             16
           ]
@@ -580,7 +612,15 @@
           "kaynak": []
         },
         {
-          "yazi": "Dört iz de aynı yere çıkıyor: kurt alacakaranlığı seçiyor, insandan kaçıyor, kokuyla ve ulumayla konuşuyor, geniş alanda yaşıyor.",
+          "yazi": "Dört iz de aynı yere çıkıyor.",
+          "kaynak": [
+            3,
+            5,
+            2
+          ]
+        },
+        {
+          "yazi": "Kurt alacakaranlığı seçiyor, insandan kaçıyor, kokuyla ve sesle konuşuyor, geniş alanda yaşıyor.",
           "kaynak": [
             3,
             5,
@@ -679,10 +719,10 @@
         "aralik": 60
       },
       {
-        "cumle": 22,
+        "cumle": 24,
         "ad": "freesound/kurt_uluma.mp3",
         "t": 8.27,
-        "db": 4,
+        "db": 7,
         "sure": 4.0,
         "ofs": 1.3
       }

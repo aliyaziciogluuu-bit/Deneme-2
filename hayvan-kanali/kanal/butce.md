@@ -272,3 +272,5 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 29.12.2026 04:30 · Evdeki Makine koala araştırma · vidIQ instagram_tiktok_outlier_search 5 kredi (sahip onaylı). Bulgu: @promptragestudio ayıcık uyuyan çocuğu gölge canavardan koruyor 6,2 Mn (372x); @h3soqa bebek 3,7 Mn; @azatapa.me balık→ejderha 3,4 Mn; @ismail.aoutoul kedi 3,1 Mn; TikTok @wimbledonfights kedi 1 Mn. Ortak: 0. sn pençe uyuyan çocuğa uzanır + gözler yanar, müzik+efekt (anlatım yok), hızlı kesme, dönüşüm, döngü (oyuncak eski hâline döner). Araçlar: Higgsfield Kling 4.5 / Seedance 2.6.
 - 29.12.2026 07:37 · 20-kurt v4 · onar: 20. cümle yeniden okutma ≈0,01 $ (sahip onaylı)
 - 29.12.2026 07:50 · Evdeki Makine koala · Kling 2.5 turbo pro 7 sahne ≈2,45 $ (sahip onaylı); müzik/efekt Freesound CC0 (anime-deneme/ses/KUNYE.txt). Taslak: anime-deneme/kurgu/koala_taslak.mp4 23,8 sn, -14 LUFS.
+- 29.12.2026 09:05 · 20-kurt v5 · 17 cümle yeniden okutma ≈0,10 $ (sahip onaylı)
+- 29.12.2026 09:05 · Evdeki Makine koala · vidIQ watch_shortform 10 kredi (sahip onaylı), analiz anime-deneme/arastirma/promptragestudio_analiz.md
