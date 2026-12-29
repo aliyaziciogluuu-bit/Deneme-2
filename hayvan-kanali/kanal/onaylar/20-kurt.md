@@ -64,3 +64,4 @@
 - 29.12.2026 12:36 · v6 tur 6: kalite kontrol RET (ses 8, görsel 6, teknik 9): italya_a beyaz göz, etiket-kart çakışması (1:32, 3:16), 1:11 erime çift yüz, Ş çengeli. Yapımcıya verildi. KK tur 5 ONAY'da bunları kaçırdığını yazdı.
 - 29.12.2026 13:31 · v7 tur 7: KK RET (ses 8, görsel 6, teknik 9): 6:01 KOŞMA kartı kurdun gözünü kapatıyor, 6:15 kulak, kart-kart erime, vahsi_bakis 3 kez. Yapımcıya verildi.
 - 29.12.2026 14:03 · v8 tur 8: KK ONAY (ses 8, görsel 8, teknik 9). Notlar: 0:02 tüy döken kambur kurt (açılış), 1:16 kızılımsı iz, 1:09 koklama görüntüsü yok. Sahibin 'eksik kalmasın' isteğiyle ücretsiz düzeltmeye verildi.
+- 29.12.2026 14:57 · v9 tur 9: KK ONAY (ses 8, görsel 8, teknik 9). Küçük notlar: 0:40 kısık göz, 0:48 uzak kurt, 0:52–1:04 kurtsuz 12 sn.
