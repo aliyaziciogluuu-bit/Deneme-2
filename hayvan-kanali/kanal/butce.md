@@ -283,3 +283,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 29.12.2026 13:34 · Evdeki Makine koala anime · açılış karesi v4 yüz düzeltme (nano-banana-pro) ≈0,15 $ (sahip: 'Evet 0,15 harca, düzelt')
 - 29.12.2026 13:47 · Evdeki Makine koala anime · Seedance 2.0 1. parça 15 sn 720p ≈2,70 $ (sahip: 'Evet 2,70 harca, üret')
 - 29.12.2026 14:25 · Evdeki Makine koala anime · Seedance 1. parça yeniden (göz düzeltmesi) 15 sn ≈2,70 $ (sahip: 'Evet 2,70 harca, yeniden üret')
+- 29.12.2026 15:09 · Evdeki Makine koala anime · Seedance 1. parça yeniden (tek göz, kas) + 2. parça, 2×15 sn ≈5,40 $ (sahip: 'Evet 5,40 harca, üret')
