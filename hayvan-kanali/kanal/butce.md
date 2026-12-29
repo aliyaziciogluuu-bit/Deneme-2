@@ -277,3 +277,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 29.12.2026 09:15 · Evdeki Makine koala · 3 kare nano-banana ≈0,12 $ + 3 Kling ≈1,05 $ (sahip onaylı 1,20 $)
 - 29.12.2026 10:52 · 20-kurt v5 · onar 10. cümle ≈0,01 $ (sahip onaylı)
 - 29.12.2026 12:00 · Evdeki Makine koala · Seedance 2.0 15 sn 720p deneme ≈2,70 $ (en çok 4,50 $, sahip onaylı: 'Koala dene')
+- 29.12.2026 13:12 · Evdeki Makine koala anime · karakter sayfası 2 kare nano-banana-pro ≈0,30 $ (sahip: 'Anime tarzında yeni karakterle baştan yap')
