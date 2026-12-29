@@ -470,8 +470,8 @@ GRAFIK = {
     "gr_1100m": rakam("1.100 M+", "KAYITLARIN ÇOĞU", "Bolu · Düzce"),
     "gr_uzak": serit(["YOK DEĞİL", "UZAK DURUYOR"], y=90, boy=110),
     "gr_kars": liste("KARS'TA VERİCİLİ KURTLARIN BAZILARI", ["ARAÇ ÇARPMASI", "SİLAH"], isaret=False),
-    "gr_koku": liste(*KOKU, anlar=[.3, 2.2, 99]),
-    "gr_koku3": liste(*KOKU, anlar=[0, 0, .5]),
+    "gr_koku": kucult(liste(*KOKU, anlar=[.3, 2.2, 99]), .9),
+    "gr_koku3": kucult(liste(*KOKU, anlar=[0, 0, .5]), .9),
     "gr_kopek_iz": kopek_iz,
     "gr_11bin": rakam("11.000+", "ULUMA KAYDI", "Yellowstone"),
     "gr_burun": burun_kart,
@@ -488,7 +488,7 @@ GRAFIK = {
     "gr_38": isim("SARIKAMIŞ KURDU", "4 yaş · 38 kg", y=160),
     "gr_istanbul": serit(["İSTANBUL'DAN BÜYÜK", "dolaştığı alan"], y=40, boy=80),
     "gr_aile": aile,
-    "gr_uluma2": halka("SINIR", "idrar izi ve uluma: aileye ait toprak", x=W * .76, y=H * .42, ileri=True),
+    "gr_uluma2": kucult(halka("SINIR", "idrar izi ve uluma: aileye ait toprak", x=W * .76, y=H * .42, ileri=True), .9),
     "gr_aylar": yukari(aylar),
     "gr_yuva": yukari(yuva),
     "gr_nisan": rakam("NİSAN", "ORTASI", "Yellowstone'da yavrular çoğunlukla bu sırada doğar"),
@@ -513,7 +513,7 @@ GRAFIK = {
     "gr_besleme": uyari("ASLA BESLEME", cx=1500),  # kurt sol-ortada
     "gr_haber": serit(["TUHAF DAVRANIYORSA", "UZAKLAŞ · YETKİLİYE HABER VER"], KIRMIZI, y=80, boy=80),
     "gr_isirik": isirik,
-    "gr_dortiz2a": serit(["DÖRT İZ, TEK CEVAP"], y=60),
+    "gr_dortiz2a": serit(["DÖRT İZ, TEK CEVAP"], y=24),
     "gr_dortiz2b": liste(*DORT, anlar=[.2, 2.2, 99, 99], y=150),
     "gr_dortiz2c": liste(*DORT, anlar=[0, 0, 1.2, 99], y=150),
     "gr_dortiz2": liste(*DORT, anlar=[0, 0, 0, .6], y=150),
@@ -803,7 +803,7 @@ def grafik_uret(ad, gad, bg, uz, ofs):
     iz.write_text(imza)
 
 
-IMZA = "v10"  # çizim kodu değişince artır ya da klipler/gr_*.mp4 sil
+IMZA = "v11"  # çizim kodu değişince artır ya da klipler/gr_*.mp4 sil
 
 
 # Kurt yüzü içeren kaynaklar: iki ardışık plan da bunlardansa erime yok (çift yüz oluşuyor), düz kesme
@@ -872,7 +872,7 @@ YUZ = {
     "px_kurt_e|12,0.2,0.9,1.25": [[810, 0, 1370, 520]],
     "inat_vahsi_kiyi|0.33,0.6,0.8,0.33,0.62,0.7": [[1000, 260, 1200, 620]],
     "inat_meksika_h|0.5,0.5,1,0.5,0.42,0.74": [[590, 150, 1010, 640]],
-    "inat_vahsi_kars|0.55,0.55,0.9,0.66,0.56,0.55": [[430, 220, 720, 560]],
+    "inat_vahsi_kars|0.55,0.55,0.9,0.66,0.56,0.55": [[430, 220, 720, 560], [830, 330, 1050, 560]],
     "gercek_tasmali_kurt|11.5,0.54,0.9,2.2": [[780, 350, 1340, 620]],
     "inat_vahsi_cali|0.34,0.56,0.76,0.33,0.56,0.72": [[850, 280, 1130, 700]],
     "inat_vahsi_otlak|0.22,0.55,0.7,0.25,0.56,0.66": [[990, 270, 1250, 640]],
