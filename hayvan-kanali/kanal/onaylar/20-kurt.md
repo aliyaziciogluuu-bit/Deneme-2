@@ -71,3 +71,5 @@
 - 29.12.2026 17:04 · v11 tur 11: kalite kontrol **ONAY** (ses 8, görsel 8, teknik 8); 15/15. Küçük notlar v12'de düzeltiliyor: 1:53 başlık kutuya alındı, 0:33 karda koşan kurt (uzun yakın plan kırıldı), siyah kurt hafif aydınlatıldı, köpek künyesi düzeltildi.
 - 29.12.2026 17:38 · v12 kuruldu: 15/15 GEÇTİ, kapak G. Patron değişen kareleri inceledi: uygun. Köpek künyesi düzeltildi, açıklama 4.877. Taslak kanal sahibine gönderildi; izleme ve yayın onayı bekleniyor.
 - 29.12.2026 17:46 · Kanal sahibi: "Eksik veya önerdiğin varsa yap düzelt". Yeni hareketli klip arandı: Pexels tükendi, Commons istek sınırı, kullanılmamış NPS kliplerinde kurt çok küçük. Karar: v13'te hiçbir fotoğraf 2'den fazla kullanılmayacak (ücretsiz iNaturalist).
+- 29.12.2026 17:43 · Başlık kısaltıldı (kanal sahibi: "Evet başlığı kısalt"): Bir Kurt 1.600 Km Yürüdü. Biz Neden Görmüyoruz? (47 karakter).
+- 29.12.2026 17:47 · Öneri: fotoğraflara derinlik hareketi (paralaks.py, Depth Anything V2 küçük model, ücretsiz). 3 fotoğraflık örnek kanal sahibine gönderildi, karar bekleniyor.
