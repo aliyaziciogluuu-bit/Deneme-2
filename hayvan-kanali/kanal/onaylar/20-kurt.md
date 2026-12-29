@@ -59,3 +59,4 @@
 - Kalite kontrol: RET (ses 8, görsel 5, teknik 8). Ana sorun: inat_yavru_oyun 8 kez; 1:45–1:50 "BİNLERCE KAT" kartı başı kapatıyor; 4:12–4:48 ve 6:30 görüntü cümleyi göstermiyor; uluma çakışmıyor (2:03,7–2:06,4).
 - Karar: kanal sahibine soruldu (düzeltme turu 1).
 - 29.12.2026 09:47 · 20-kurt v5 · metin editörü 4. tur ONAY (kanca 8, anlatım 8, başlık 8). Kalite kontrol bekleniyor.
+- 29.12.2026 09:52 · 20-kurt v5 · kalite kontrol 4. tur RET (ses 8, görsel 6, teknik 8): 3:45 yuva cümlesinde oynayan yavrular. Düzeltildi: 46 yuva kesiti, 43 uluyan kurt, 75 sürü.

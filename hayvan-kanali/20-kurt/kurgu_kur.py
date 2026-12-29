@@ -624,13 +624,13 @@ C = [
  # 42
  [V("px_kurt_uluma", 0.4, .8, .2, 1.45, etiket="Temsilî görüntü")],
  # 43
- [G("gr_11bin", V("px_kar_c", 3.0), pay=2.5), hint(1.6)],
+ [G("gr_11bin", V("px_kurt_uluma", 3.0, .8, .2, 1.3), pay=2.5), hint(1.6)],
  # 44
  [G("gr_aylar", V("px_kar_a", 12.0), pay=3.0), V("px_kar_d", 3.0, zoom=[1.0, 1.1], pay=1.7)],
  # 45
  [G("gr_nisan", V("px_manzara_e", 20.0), pay=2.2), P("inat_in_b", a=(.5, .68, 1.0), b=(.48, .72, .8), etiket="Kurt yuvası · temsilî", pay=1.4), kutukluk(1.5)],
  # 46
- [P("inat_in_a", a=(.5, .55, 1.0), b=(.55, .58, .62), etiket="Kurt yuvası · Montana"), P("inat_yavru_oyun", a=(.5, .55, .95), b=(.56, .56, .8), etiket="Temsilî fotoğraf")],
+ [P("inat_in_a", a=(.5, .55, 1.0), b=(.55, .58, .62), etiket="Kurt yuvası · Montana"), P("inat_in_b", a=(.5, .62, 1.0), b=(.5, .66, .82), etiket="Kurt yuvası · temsilî")],
  # 47
  [V("px_beyaz_c", 0.2, .5, .5, 1.0, zoom=[1.0, 1.08], etiket="Temsilî görüntü"), V("px_beyaz_c", 3.5, .45, .4, 1.5, zoom=[1.0, 1.08], etiket="Temsilî görüntü")],
  # 48
@@ -688,7 +688,7 @@ C = [
  # 74
  [P("inat_meksika_e", a=(.32, .42, .62), b=(.36, .4, .5), etiket="Temsilî fotoğraf")],
  # 75
- [V("px_kurt_b", 12.0, .4, .4, 1.2), V("px_yol_b", 9.0)],
+ [V("px_kurt_b", 12.0, .4, .4, 1.2), V("gercek_lamar_surusu_c", 4.0, .16, .85, 3.0, etiket="Temsilî görüntü")],
  # 76
  [V("px_iz_a", 8.0, zoom=[1.0, 1.1]), bakis()],
  # 77
