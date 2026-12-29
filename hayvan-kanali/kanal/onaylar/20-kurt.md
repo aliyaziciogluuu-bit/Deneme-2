@@ -60,3 +60,4 @@
 - Karar: kanal sahibine soruldu (düzeltme turu 1).
 - 29.12.2026 09:47 · 20-kurt v5 · metin editörü 4. tur ONAY (kanca 8, anlatım 8, başlık 8). Kalite kontrol bekleniyor.
 - 29.12.2026 09:52 · 20-kurt v5 · kalite kontrol 4. tur RET (ses 8, görsel 6, teknik 8): 3:45 yuva cümlesinde oynayan yavrular. Düzeltildi: 46 yuva kesiti, 43 uluyan kurt, 75 sürü.
+- 29.12.2026 11:30 · v5 tur 5: kalite kontrol ONAY (ses 8, görsel 7, teknik 9); metin editörü tur 4 ONAY. 15/15. Kalan isteğe bağlı: klip tekrarı (Lamar 6, uluma 5), inat_in_b iki kez, 2:11 halka, 5:06 geyik, 6:18 koyun.
