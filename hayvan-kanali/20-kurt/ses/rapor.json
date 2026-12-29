@@ -144,8 +144,9 @@
   "yazi": "Yani sen kurdu göremeden, o seni çoktan koklamış olabilir.",
   "duyulan": "Yani sen kurdu göremeden o seni çoktan koklamış olabilir.",
   "hata": 0,
-  "sure": 4.42,
-  "uygun": true
+  "sure": 4.96,
+  "uygun": true,
+  "tek_basina": true
  },
  "021": {
   "yazi": "Bir de ses var: kurtlar ulumayla haber veriyor, topraklarını duyuruyor ve sürünün ne zaman toplanacağını ayarlıyor.",
