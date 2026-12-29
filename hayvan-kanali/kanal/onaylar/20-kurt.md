@@ -78,3 +78,5 @@
 - 29.12.2026 18:06 · v13: 12 yeni iNaturalist fotoğrafı, 23 plan değişti, hiçbir fotoğraf 2'den fazla değil. Patron paftayı inceledi: kabul; karda/gece ışığı düzeltildi, açıklama kısaltıldı. Kurulum başladı.
 - 29.12.2026 18:36 · v13 kuruldu: 15/15, DECODE_OK, açıklama 4.973, kapak G. Patron 162 kareyi gözden geçirdi, kusur görmedi. Kalite kontrol 12. tur sürüyor.
 - 29.12.2026 18:42 · v13 kalite kontrol 12. tur: **ONAY** (ses 8, görsel 8, teknik 9). Video kanal sahibine gönderildi; izleme ve yayın onayı bekleniyor (öneri 1 Ocak 14.00). Küçük not: 1:51/6:24 kayadaki kurt bulanık; ders: yakın planda burun altyazı alanına girmesin.
+- 29.12.2026 20:53 · Kanal sahibi ONAY: "Evet 1 Ocak 14.00'e planla". Taslak hazırlanıyor; son "evet" taslak gösterildikten sonra.
+- 29.12.2026 20:53 · Kanal sahibi: yalnız gravür kapak (G), kapak testi YOK. vidIQ TASLAK: postId 8191b2d1-0797-4354-a61c-dcf668641ef2 rev 51a8cb3e, pub 5ad495b0; 1 Oca 2027 14:00, herkese açık, kat. 15, sentetik: hayır, uploadId 43e08aee, kapak imageId cbf19638. Açıklama 5.000 bayt sınırı için 4.944 bayta indirildi. Son 'evet' bekleniyor.
