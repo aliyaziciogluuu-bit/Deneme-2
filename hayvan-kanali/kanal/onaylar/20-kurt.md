@@ -66,3 +66,4 @@
 - 29.12.2026 14:03 · v8 tur 8: KK ONAY (ses 8, görsel 8, teknik 9). Notlar: 0:02 tüy döken kambur kurt (açılış), 1:16 kızılımsı iz, 1:09 koklama görüntüsü yok. Sahibin 'eksik kalmasın' isteğiyle ücretsiz düzeltmeye verildi.
 - 29.12.2026 14:57 · v9 tur 9: KK ONAY (ses 8, görsel 8, teknik 9). Küçük notlar: 0:40 kısık göz, 0:48 uzak kurt, 0:52–1:04 kurtsuz 12 sn.
 - 29.12.2026 15:52 · v10 tur 10: KK RET (görsel 6): sırtüstü tüysüz görünen kurt (2:19, 2:53, 3:54), tel çit (1:41, 2:58, 3:10). Tur 9 ONAY'ını geri aldı. Kalıcı çözüm: tüm kaynaklar tam çözünürlükte taranıp yasak liste kurguya ekleniyor.
+- 29.12.2026 16:22 · Kaynak taraması bitti, yasak liste kurguya eklendi (gorseller/kaynak_denetim.md). Patron kontrolü: italya_a (tur 6 RET) geri girmiş, italya_e cılız/bulanık; ikisi de yasaklanıp değiştiriliyor.
