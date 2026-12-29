@@ -279,3 +279,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 29.12.2026 12:00 · Evdeki Makine koala · Seedance 2.0 15 sn 720p deneme ≈2,70 $ (en çok 4,50 $, sahip onaylı: 'Koala dene')
 - 29.12.2026 13:12 · Evdeki Makine koala anime · karakter sayfası 2 kare nano-banana-pro ≈0,30 $ (sahip: 'Anime tarzında yeni karakterle baştan yap')
 - 29.12.2026 13:24 · Evdeki Makine koala anime · açılış karesi tekrar (nano-banana-pro) ≈0,15 $ (sahip: 'Dene bakalım')
+- 29.12.2026 13:29 · Evdeki Makine koala anime · açılış karesi v3 sinematik (nano-banana-pro) ≈0,15 $ (sahip: 'Yanlışları düzeltilsin, masal gibi olmasın')
