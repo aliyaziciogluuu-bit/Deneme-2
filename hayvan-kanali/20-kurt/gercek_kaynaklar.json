@@ -286,6 +286,46 @@
   "lisans": "CC BY",
   "tur": "fotoğraf"
  },
+ "kopek_kangal": {
+  "baslik": "File:Anatolian Shepherd Dog - Kangal köpeği 02.jpg",
+  "sayfa": "https://commons.wikimedia.org/wiki/File:Anatolian_Shepherd_Dog_-_Kangal_köpeği_02.jpg",
+  "yazar": "Commons kullanıcısı Zcebeci",
+  "lisans": "CC BY-SA 4.0",
+  "boyut": "2250x1473",
+  "tur": "fotoğraf"
+ },
+ "inat_yeni_verici": {
+  "baslik": "iNaturalist gözlem 303100676 (Canis lupus italicus)",
+  "sayfa": "https://www.inaturalist.org/observations/303100676",
+  "yazar": "© Gianluca Congi🪶🦆🌲, some rights reserved (CC BY-SA)",
+  "lisans": "CC BY SA",
+  "boyut": "2048x1535",
+  "tur": "fotoğraf"
+ },
+ "inat_yeni_cayir": {
+  "baslik": "iNaturalist gözlem 192189226 (Canis lupus lupus)",
+  "sayfa": "https://www.inaturalist.org/observations/192189226",
+  "yazar": "© Vincent Vignon, some rights reserved (CC BY)",
+  "lisans": "CC BY",
+  "boyut": "2004x2048",
+  "tur": "fotoğraf"
+ },
+ "inat_yeni_siyah": {
+  "baslik": "iNaturalist gözlem 89398521 (Canis lupus)",
+  "sayfa": "https://www.inaturalist.org/observations/89398521",
+  "yazar": "© Isaac Krone, some rights reserved (CC BY)",
+  "lisans": "CC BY",
+  "boyut": "1400x934",
+  "tur": "fotoğraf"
+ },
+ "inat_yeni_kar": {
+  "baslik": "iNaturalist gözlem 143821085 (Canis lupus italicus)",
+  "sayfa": "https://www.inaturalist.org/observations/143821085",
+  "yazar": "© Gianluca Congi🪶🦆🌲, some rights reserved (CC BY-SA)",
+  "lisans": "CC BY SA",
+  "boyut": "2048x1618",
+  "tur": "fotoğraf"
+ },
  "gercek_lamar_surusu_c__120_26_1480": {
   "baslik": "Wolves: Lamar Pack (NPS, Yellowstone)",
   "sayfa": "https://www.nps.gov/yell/learn/photosmultimedia/vl_wolfpack.htm",
