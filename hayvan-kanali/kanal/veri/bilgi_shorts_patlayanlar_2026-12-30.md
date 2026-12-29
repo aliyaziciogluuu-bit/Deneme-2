@@ -27,3 +27,21 @@ Kaynak: YouTube'un herkese açık arama ve kanal sayfaları (0 kredi, 0 $). 698 
 ## Uyarılar
 - Hayatta kalan yanlılığı: arama tutmuş videoları getirir. Zunari'nin çoğu videosu 2–37 B, Sakın Dokunma'nın 3/4'ü 4–7 B.
 - Konu fikri kullanılabilir; başkasının klibi, metni, çizimi kopyalanmaz. Her tıbbi iddia bilgi kontrolünden geçer.
+
+## Baştan sona inceleme (30.12.2026 01:09, 20 vidIQ kredisi, onaylı)
+İncelenen: bru3D TZrML7oGRI4 (34 Mn, 2:48) ve say3D 5iWX-4l6x70 (10 Mn, 2:38). Kaynak vidIQ'nun yapay zekâ izlemesi; zaman ve kesme bilgisi yaklaşıktır.
+
+| | bru3D | say3D |
+|---|---|---|
+| İlk cümle | 'Köpek karton kutuda doğurursa yavruların evi hazırdır' (yanlış güven) | 'Tavşanına kafes, su, havuç verirsen evi hazırdır' |
+| İlk sorun | 0:04 yavru kutudan soğuk zemine düşer | 0:05 patisi kızarmış |
+| Sorun→çözüm sayısı | ≈8–10 | 8 (her 15–20 sn'de bir) |
+| Bağlaç | 'Ama…' | 'Ama…' |
+| Çözümün adı | 'Bu, koruma rayı' + renkli etiket | 'Bu da bedava dişçi' + sarı etiket |
+| Başlıktaki sır | 1:20'de ('artık her şey tamam, ta ki…'), sonda tekrar | 2:05'te |
+| Kesme | tek sürekli kamera | ≈31 kesme, ort. 4,9 sn |
+| Kapanış | 'Ve işte böyle…' → ilk cümleye bağlanır | 'İşte bu yüzden…' → ilk cümleye ve ilk kareye bağlanır |
+
+Ortak iskelet: yanlış güven → hemen sorun → 'ama' zinciri → her çözüm odaya eklenir (oda büyür) → 'artık her şey tamam' sahte bitiş → başlıktaki büyük tehlike → yarım cümleyle döngü.
+Bizden farkı: süre 24 sn yerine ≈160 sn; tek ders yerine 8 küçük ders. İzleyici tutma oranları bilinmiyor.
+Kullanım: iskelet alınır; metin, sahne, çizim ve konu sırası kopyalanmaz. Bilgiler kaynaktan doğrulanır (videodakiler doğrulanmadı).
