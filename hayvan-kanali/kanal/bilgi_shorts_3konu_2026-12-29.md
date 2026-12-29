@@ -92,14 +92,14 @@ Kaynak: FDA, Lovely Lilies and Curious Cats (16.09.2021).
 | 12 | Döngü | Son cümle 'buketi eve sokma' → ilk cümle vazodaki çiçek | ✅ |
 | 13 | Başlık sonucu saklıyor | 'Bu çiçek' hangisi, saklı | ✅ |
 
-## Görüntü araması sonucu (29.12.2026 22:05, 9 kredi harcandı; 21 klip kare kare incelendi)
+## Görüntü araması sonucu (29.12.2026 22:02, 9 kredi harcandı; 21 klip kare kare incelendi)
 | Konu | Sonuç | Neden |
 |---|---|---|
 | A Yumak | ✅ uygun | Pexels 17558945: beyaz yavru, yeşil ip 1,2. sn'de ağzında; 19,3 sn tek hayvan, 4K. Veteriner: 6816882 (yetişkin beyaz kedi, "Temsilî görüntü" yazılacak) |
 | B Kemik | ⚠️ | Pexels 3077158: aynı köpek 84 sn, gerçek kemik, 76,6. sn ilk kare çok güçlü, 4K. Ama YAVRU DEĞİL (kart 1 ❌). 35605533 ekmek, 10884663 lastik oyuncak: kullanılmaz |
 | C Zambak | ❌ | Kedi + gerçek lilyum aynı karede yok. 20729667'deki çiçek krizantem; ona lilyum demek yanlış bilgi olur |
 
-### A yumak: cümle–kare planı (tur 5, 29.12.2026 22:05; bilgi kontrolü ONAY 9/9, metin editörü ONAY 8/8/8/8; sonra ilk kare 8,7. sn ile değişti ve 7. cümle editör önerisiyle kısaldı)
+### A yumak: cümle–kare planı (tur 5, 29.12.2026 22:02; bilgi kontrolü ONAY 9/9, metin editörü ONAY 8/8/8/8; sonra ilk kare 8,7. sn ile değişti ve 7. cümle editör önerisiyle kısaldı)
 | Cümle | Kaynak sn | Görünen |
 |---|---|---|
 | 1 | y5 8,7–11,0 | İp ağzından gergin sarkıyor |
