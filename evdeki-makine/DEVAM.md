@@ -183,3 +183,4 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 - İlk video: "While He Sleeps, His Toy Fights 🐨" shorts/3mVR7OnoUWQ (29 Ara ≈17:30). Karar noktası 31 Ara akşamı; o veri gelmeden yeni harcama önerilmez.
 - emU2 "Petek Neden Isınmaz?" 29 Ara 19:30'da planlıydı; kanal sahibine "Özel/Liste dışı" seçeneği söylendi, karar bekleniyor. Eski Türkçe videolar silinmez.
 - Bekleyen ev aleti konusu (genleşme tankı) askıda; yeni konu kanal sahibine sorulacak. Sabit yorum hatırlatmalarının hepsi çalıştı, kalan yok.
+- emU2 "Petek Neden Isınmaz?" kanal sahibi tarafından ÖZEL yapıldı (29 Ara). Diğer eski Türkçe videolar için karar bekleniyor (silme yok).
