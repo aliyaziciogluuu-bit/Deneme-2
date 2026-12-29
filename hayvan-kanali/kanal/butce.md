@@ -268,3 +268,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 29.12.2026 01:58 · Evdeki Makine koala dövüş · nano-banana 8 kare ≈0,32 $ (sahip onaylı). Kanal sahibi: çocuk uyurken görünecek (hayalî 3D çizgi karakter; bebek fotoğrafı kullanılmadı).
 - 29.12.2026 02:05 · koala dövüş · nano-banana 2 kare (aynı çocuk) ≈0,08 $ (sahip onaylı). 8b iyi; 2b'de koalanın yüzü çıkmadı.
 - 29.12.2026 02:09 · koala dövüş · nano-banana 2. kare süper güç dönüşümü ≈0,04 $ (sahip onaylı) — başarılı.
+- 29.12.2026 04:16 · 20-kurt v4 · 5 cümle yeniden seslendirme ≈0,03 $ (sahip onaylı) | Evdeki Makine koala · Kling 2.5 turbo pro 5 sn uçan tekme ≈0,35 $ (sahip onaylı: tek sahne)
