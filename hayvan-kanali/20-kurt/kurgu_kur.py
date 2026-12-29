@@ -410,7 +410,7 @@ def burun_kart(t):
 def kopek_iz(t):
     """Net köpek izi: dört parmak ve taban yastığı altın halkayla (koordinatlar inat_iz_kopek_net karesine göre)."""
     im = yeni(); d = ImageDraw.Draw(im)
-    halkalar = ((585, 412, 70, 95), (756, 220, 80, 105), (950, 165, 80, 105), (1140, 350, 72, 95), (862, 675, 190, 150))
+    halkalar = ((585, 449, 70, 95), (756, 257, 80, 105), (950, 202, 80, 105), (1140, 387, 72, 95), (862, 712, 190, 150))
     for k, (x, y, rx, ry) in enumerate(halkalar):
         u = min(1, max(0, (t - .2 - k * .25) / .25))
         if u > 0:
@@ -582,7 +582,7 @@ C = [
  # 21
  [V("px_kurt_d", 0.3, .5, .3, 1.2), V("px_kar_d", 9.0, zoom=[1.0, 1.1])],
  # 22
- [G("gr_uluma1", V("px_kurt_uluma", 0.0, .8, .2, 1.25)), V("gercek_lamar_surusu_b", 8.0, .15, .75, 2.2, zoom=[1.0, 1.08])],
+ [G("gr_uluma1", V("px_kurt_uluma", 0.0, .8, .2, 1.25)), V("gercek_lamar_surusu_b", 8.0, .46, .59, 3.2, zoom=[1.0, 1.08])],
  # 23
  [V("gercek_lamar_surusu_a", 22.0, .6, .82, 2.0, zoom=[1.0, 1.08], pay=3.5), G("gr_dalga", V("px_manzara_b", 10.0), pay=3.4)],
  # 24
@@ -606,7 +606,7 @@ C = [
  # 33
  [G("gr_istanbul", M("harita_gps_alan"), pay=2.5), kutuk(2.1)],
  # 34
- [V("gercek_lamar_surusu_b", 4.0, .2, .8, 2.6), P("inat_meksika_b", a=(.5, .45, 1.0), b=(.45, .4, .82), etiket="Meksika kurtları · temsilî")],
+ [V("gercek_lamar_surusu_b", 4.0, .42, .52, 3.0), P("inat_meksika_b", a=(.5, .45, 1.0), b=(.45, .4, .82), etiket="Meksika kurtları · temsilî")],
  # 35
  [P("inat_yavru_oyun", a=(.5, .55, .95), b=(.55, .56, .75), etiket="Temsilî fotoğraf")],
  # 36
@@ -650,7 +650,7 @@ C = [
  # 55
  [G("gr_2yas", P("inat_italya_a", a=(.45, .55, 1.0), b=(.47, .55, .94)), pay=3.0), V("px_yol_c", 1.0, pay=2.0)],
  # 56
- [V("px_beyaz_d", 11.0, .6, .5, 1.15, etiket="Temsilî görüntü")],
+ [V("px_beyaz_d", 9.4, .6, .5, 1.15, etiket="Temsilî görüntü")],
  # 57
  [V("px_kurt_a", 2.0, .15, .35, 1.7)],
  # 58
@@ -804,7 +804,7 @@ def net_iz():
     if hedef.exists():
         return
     import numpy as np
-    c = Image.open(K / "gorseller" / "inat_iz_kopek.jpg").convert("L").crop((0, 740, 1536, 1604))
+    c = Image.open(K / "gorseller" / "inat_iz_kopek.jpg").convert("L").crop((0, 710, 1536, 1574))
     x = np.array(c, float)
     b = np.array(c.filter(ImageFilter.GaussianBlur(70)), float)
     y = np.clip(150 + (x - b) * 2.3 + (b - 128) * .3, 0, 255).astype("uint8")

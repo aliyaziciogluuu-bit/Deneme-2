@@ -562,10 +562,10 @@
      ]
     },
     {
-     "klip": "gercek_lamar_surusu_b__080_22_1575",
-     "kx": 0.15,
-     "ky": 0.75,
-     "kz": 2.2,
+     "klip": "gercek_lamar_surusu_b__080_32_4659",
+     "kx": 0.46,
+     "ky": 0.59,
+     "kz": 3.2,
      "kt": [
       8.0,
       32.0
@@ -892,10 +892,10 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "gercek_lamar_surusu_b__040_26_2080",
-     "kx": 0.2,
-     "ky": 0.8,
-     "kz": 2.6,
+     "klip": "gercek_lamar_surusu_b__040_30_4252",
+     "kx": 0.42,
+     "ky": 0.52,
+     "kz": 3.0,
      "kt": [
       4.0,
       28.0
@@ -1476,13 +1476,13 @@
    "n": 1,
    "gorseller": [
     {
-     "klip": "px_beyaz_d__110_11_6050",
+     "klip": "px_beyaz_d__094_11_6050",
      "kx": 0.6,
      "ky": 0.5,
      "kz": 1.15,
      "kt": [
-      11.0,
-      35.0
+      9.4,
+      33.4
      ],
      "etiket": "Temsilî görüntü"
     }
