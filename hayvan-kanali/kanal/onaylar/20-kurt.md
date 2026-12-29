@@ -69,3 +69,4 @@
 - 29.12.2026 16:22 · Kaynak taraması bitti, yasak liste kurguya eklendi (gorseller/kaynak_denetim.md). Patron kontrolü: italya_a (tur 6 RET) geri girmiş, italya_e cılız/bulanık; ikisi de yasaklanıp değiştiriliyor.
 - 29.12.2026 16:36 · italya_a, italya_e, px_kurt_i yasaklandı; 4 yeni iNaturalist kurdu (verici, cayir, siyah, kar) patron tarafından tam boy incelendi: uygun. Geçmiş RET gerekçeleriyle karşılaştırma yapıldı. v11 kuruluyor.
 - 29.12.2026 17:04 · v11 tur 11: kalite kontrol **ONAY** (ses 8, görsel 8, teknik 8); 15/15. Küçük notlar v12'de düzeltiliyor: 1:53 başlık kutuya alındı, 0:33 karda koşan kurt (uzun yakın plan kırıldı), siyah kurt hafif aydınlatıldı, köpek künyesi düzeltildi.
+- 29.12.2026 17:38 · v12 kuruldu: 15/15 GEÇTİ, kapak G. Patron değişen kareleri inceledi: uygun. Köpek künyesi düzeltildi, açıklama 4.877. Taslak kanal sahibine gönderildi; izleme ve yayın onayı bekleniyor.

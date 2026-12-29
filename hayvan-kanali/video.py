@@ -337,7 +337,7 @@ def yukleme_yaz(senaryo, cumleler, yol: pathlib.Path):
             if m and m.group(3) == "CC0":
                 cc0.append(m.group(4))
             elif m:
-                tur = m.group(1).replace(" – © kontrastı artırılmış kesit", "")
+                tur = m.group(1).replace(" – kontrastı artırılmış kesit", "")
                 tur = re.sub(r"^iNaturalist gözlem \d+ \((.+)\)$", r"\1", tur)
                 if tur.startswith("Canis lupus"):  # alt türler tek satırda (açıklama 5.000 sınırı)
                     tur = "Canis lupus ve alt türleri"
