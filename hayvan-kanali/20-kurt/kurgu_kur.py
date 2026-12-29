@@ -438,7 +438,7 @@ def birlesik(*c):
 
 
 GRAFIK = {
-    "gr_kanca_1600": (lambda f: (lambda t: (f(t)[0], 1)))(rakam("1.600 KM?", "TEK BİR KURT", "temsilî görüntü", renk=KIRMIZI, x=70, y=70)),
+    "gr_kanca_1600": (lambda f: (lambda t: (f(t)[0], 1)))(rakam("1.600 KM", "GÖRÜNMEYEN GEZGİN", "temsilî görüntü", renk=KIRMIZI, x=70, y=70)),
     "gr_sarikamis": isim("SARIKAMIŞ · KARS", "görüntü temsilîdir", y=60),
     "gr_isim_kuzeydoga": isim("KUZEYDOĞA DERNEĞİ", "Sarıkamış'ta kurtları izliyor", y=60),
     "gr_edirne": iki("1.674 KM", "EDİRNE - KARS ARASI", "1.600 KM", "KURDUN 6 AYDA YÜRÜDÜĞÜ", alt="YAKLAŞIK", y=500),
@@ -763,7 +763,7 @@ def grafik_uret(ad, gad, bg, uz, ofs):
     iz.write_text(imza)
 
 
-IMZA = "v4"  # çizim kodu değişince artır ya da klipler/gr_*.mp4 sil
+IMZA = "v5"  # çizim kodu değişince artır ya da klipler/gr_*.mp4 sil
 
 
 def uluma_klibi():

@@ -35,11 +35,12 @@
   "uygun": true
  },
  "005": {
-  "yazi": "Cevabın tamamı sonda, haritaya döndüğümüzde.",
-  "duyulan": "Cevabın tamamı sonda, haritaya döndüğümüzde.",
+  "yazi": "Cevap dört izde saklı; sonda haritada birleşiyor.",
+  "duyulan": "Cevap dört izde saklı, sonda haritada birleşiyor.",
   "hata": 0,
-  "sure": 3.16,
-  "uygun": true
+  "sure": 4.86,
+  "uygun": true,
+  "tek_basina": true
  },
  "006": {
   "yazi": "Bir de şu var: patikada karşına bir kurt çıksa kaçmalı mısın?",
@@ -211,11 +212,12 @@
   "uygun": true
  },
  "030": {
-  "yazi": "Baştaki dört yaşındaki kurt yalnızca otuz sekiz kiloydu.",
-  "duyulan": "Baştaki 4 yaşındaki kurt yalnızca 38 kiloydu.",
+  "yazi": "Baştaki kurt yalnızca otuz sekiz kiloydu.",
+  "duyulan": "Baştaki kurt yalnızca otuz sekiz kiloydu.",
   "hata": 0,
-  "sure": 4.14,
-  "uygun": true
+  "sure": 3.86,
+  "uygun": true,
+  "tek_basina": true
  },
  "031": {
   "yazi": "Ama dolaştığı alan İstanbul'un yüz ölçümünden büyüktü.",
@@ -253,11 +255,12 @@
   "uygun": true
  },
  "036": {
-  "yazi": "Anne ile baba ağaç diplerine idrar bırakıp sınırı işaretliyor.",
-  "duyulan": "Anne ile baba ağaç tiplerine idrar bırakıp sınırı işaretliyor.",
-  "hata": 1,
-  "sure": 4.48,
-  "uygun": true
+  "yazi": "İkisi ağaç diplerine idrar bırakıp sınırı işaretliyor.",
+  "duyulan": "İkisi ağaç diplerine idrar bırakıp sınırı işaretliyor.",
+  "hata": 0,
+  "sure": 4.9,
+  "uygun": true,
+  "tek_basina": true
  },
  "037": {
   "yazi": "Aile topraklarını ulumayla da koruyor; başka sürüler için bu işaretler ve ulumalar, sınırı gösteren bir tabela gibi.",
@@ -520,10 +523,10 @@
   "uygun": true
  },
  "073": {
-  "yazi": "Baştaki sorunun cevabı kısa: kaçmıyorsun.",
-  "duyulan": "Baştaki sorunun cevabı kısa. Kaçmıyorsun.",
+  "yazi": "Cevap kısa: kaçmıyorsun.",
+  "duyulan": "Cevap kısa. Kaçmıyorsun.",
   "hata": 0,
-  "sure": 3.44,
+  "sure": 2.59,
   "uygun": true,
   "tek_basina": true
  },
@@ -543,11 +546,12 @@
   "uygun": true
  },
  "076": {
-  "yazi": "O kurt altı ayda Kars, Ağrı ve Erzurum'u dolaşmıştı.",
-  "duyulan": "Okurt 6 ayda Kars, Ağrı ve Erzurum'u dolaşmıştı.",
+  "yazi": "Baştaki kurt altı ayda Kars, Ağrı ve Erzurum'u dolaşmıştı.",
+  "duyulan": "Baştaki kurt 6 ayda Kars, Ağrı ve Erzurum'u dolaşmıştı.",
   "hata": 0,
-  "sure": 4.42,
-  "uygun": true
+  "sure": 5.58,
+  "uygun": true,
+  "tek_basina": true
  },
  "077": {
   "yazi": "Peki böyle bir yolcu neden kolay kolay görünmüyor?",
