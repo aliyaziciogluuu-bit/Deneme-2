@@ -664,9 +664,9 @@ C = [
  # 53
  [V("gercek_lamar_surusu_c", 16.0, .15, .76, 2.5), V("px_geyik_c", 4.0, .3, .7, 1.3)],
  # 54
- [P("inat_italya_a", a=(.55, .52, .95), b=(.6, .48, .72), etiket="İtalya kurdu · temsilî"), denali()],
+ [cakil(), denali()],
  # 55
- [G("gr_2yas", P("inat_vahsi_orman", a=(.33, .56, .6), b=(.34, .56, .52)), etiket="Temsilî fotoğraf", pay=3.0), V("px_yol_c", 1.0, pay=2.0)],
+ [G("gr_2yas", P("inat_vahsi_orman", a=(.33, .56, .6), b=(.34, .56, .52)), pay=3.0), V("px_yol_c", 1.0, pay=2.0)],
  # 56
  [V("px_beyaz_d", 9.4, .6, .5, 1.15, etiket="Temsilî görüntü")],
  # 57
