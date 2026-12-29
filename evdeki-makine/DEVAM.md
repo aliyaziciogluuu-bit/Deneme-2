@@ -187,3 +187,4 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 - Eski Türkçe videoların hepsi kanal sahibi tarafından LİSTE DIŞI yapıldı (29 Ara). Silme yok; bağlantıyla izlenebilir.
 - 29 Ara 20:54 Studio: anime videosu 3 sa 25 dk → 2 görüntüleme, 0 beğeni, 1 yorum; 3 abone. Dağıtım henüz başlamadı; karar 31 Ara.
 - 29 Ara 20:56: video sayfası 'Bildirim yok — ayarlarınıza göre izleyicilere ulaşıyor'; kısıtlama yok, herkese açık. Açık iş 1 kapandı.
+- 30 Ara 00:55 Studio: anime videosu 7 sa 26 dk → hâlâ 2 görüntüleme. Gece saatleri; sabah ve 31 Ara akşamı tekrar bakılacak (trafik kaynağı: Shorts akışı var mı?).
