@@ -177,3 +177,9 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 ## Strateji notu (28 Ara — yalnız bilgi)
 - Tek konuyu parça parça Shorts serisine çevirme (rakipte 1,2 Mn): kombi serisi → pompa, eşanjör, genleşme tankı (tamir tarifi yok). Model hazır, maliyet ≈ses.
 - "Neden pahalı?" + mekanizma: "İnverter klima neden daha pahalı?", "Kombi kartı neden bu kadar pahalı?" (fiyat rakamı yok).
+
+## KANAL DEVRİ (29 Ara 2026, Avlu 2 oturumundan mesaj — kanal sahibinin isteğiyle)
+- Kanal adı Rogue Frame Studio (@rogueframestudio); konu İngilizce kısa anime aksiyon hikâyeleri. Devir dosyası: dal ccr-b8fd9d62-d6a9mx, anime-deneme/DEVIR_rogue_frame.md (okundu).
+- İlk video: "While He Sleeps, His Toy Fights 🐨" shorts/3mVR7OnoUWQ (29 Ara ≈17:30). Karar noktası 31 Ara akşamı; o veri gelmeden yeni harcama önerilmez.
+- emU2 "Petek Neden Isınmaz?" 29 Ara 19:30'da planlıydı; kanal sahibine "Özel/Liste dışı" seçeneği söylendi, karar bekleniyor. Eski Türkçe videolar silinmez.
+- Bekleyen ev aleti konusu (genleşme tankı) askıda; yeni konu kanal sahibine sorulacak. Sabit yorum hatırlatmalarının hepsi çalıştı, kalan yok.
