@@ -2,24 +2,26 @@
 Kanal sahibi 30.12.2026 23:58: "2 dakika yapma, mevcut sürelerde; bütün farklı olanları aynı yap, buna konunun ilginçliği veya merak uyandırması gibi."
 Durum: konu + metin + ilk kare hazır, sahibin onayı bekleniyor. Harcama yok. Ses ≈0,08 $ ayrı onay ister.
 
-## Metin v4 (v3: 31.12.2026 00:06; hedef 48–55 sn) — Başlık: "Kedi Evine BUNU ASLA Koyma!"
+## Metin v5 — anlatım örnek kanala göre (v3: 31.12.2026 00:06; hedef 48–55 sn) — Başlık: "Kedi Evine BUNU ASLA Koyma!"
 1. Yavrunun karton evi, gece yağan karla üstüne çöktü.
-2. Karton ıslanınca hamur olur; plastik kutuya geç. Bu, yağmurluğu.
-3. Ama plastik buz gibi; içerideki ısı kaçıyor.
-4. Duvarlarına beş santim strafor döşe. Bu, montu.
-5. Ama bu kez soğuk alttan geliyor.
-6. Evi on santim kadar yükselt. Bu, botları.
+2. Karton ıslanınca hamur olur; sen de plastik kutuya geçersin. Bu, yağmurluğu.
+3. Ama kedi küçük bir soba gibidir; ısısı ince duvardan kaçar.
+4. Duvarlara beş santim strafor döşersin. Bu, montu.
+5. Ama bu kez soğuk alttan gelir.
+6. Evi on santim kadar yükseltirsin. Bu, botları.
 7. Ama kapı kocaman; rüzgâr da giriyor, köpek de.
-8. Kapıyı on beş santime küçült, sırtını rüzgâra ver. Bu, fermuarı.
-9. Artık her şey tamam! Bir de yumuşacık battaniye serdin.
+8. Kapıyı bıyığı kadar açarsın: on beş santim. Bu, fermuarı.
+9. Artık her şey tamam! Bir de yumuşacık battaniye serersin.
 10. Herkes battaniyeyi sıcacık sandı. Hayır; yavru yine titriyor.
-11. Battaniye nemi çekti, yavrunun ısısını da çaldı.
-12. Battaniyeyi hemen çıkar, yerine kuru saman koy.
+11. Battaniye nemi çeker, yavrunun ısısını da çalar.
+12. Hemen çıkarır, yerine kuru saman koyarsın.
 13. Yavru içine gömülür, kendi ısısıyla ısınır. Bu, kaloriferi.
 14. Ertesi gece kardeşi geldi; yavru ona yer açtı.
 15. Her şey bir karton kutuyla başlamıştı. (döngü → 1. cümle)
 
 Bağımsız metin denetimi (v2): RET, 6 bulgu; v3'te hepsi işlendi: ilk cümle olay + açık özne, tam cümleyle döngü (ders 26.12), "duvarlarına strafor", 8. cümle Türkçesi, 10. cümle akışı, güvenlik ekran yazısı (10–11. cümlede "HALSİZSE İÇERİ AL, VETERİNERİ ARA"). Başlık sırrı saklıyor. "BATTANİYEYİ BUGÜN ÇIKAR" ve "SAMAN, KURU OT DEĞİL" ekran yazısı.
+
+Anlatım değişikliği (31.12.2026 00:08): emir kipi ("koy, döşe") yerine örnek kanaldaki gibi izleyicinin yaptığı hikâye ("döşersin, açarsın"); iki şaşırtıcı kedi bilgisi eklendi: kedi küçük bir radyatör gibi (Neighborhood Cats: "cats act as little radiators"), kapı bıyık genişliği (ASPCA Pro: "roughly the width of a cat's whiskers").
 
 ## Konu kartı (31.12.2026 00:08)
 | # | Cevap | |
