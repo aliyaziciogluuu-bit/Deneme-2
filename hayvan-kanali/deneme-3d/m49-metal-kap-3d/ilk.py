@@ -15,7 +15,7 @@ def serit(pts,yan,w,k,mat,dis):   # yassı dil: orta çizgi boyunca elips kesit
     F+=[tuple(range(n))[::-1],tuple(range((N-1)*n,N*n))]
     me=bpy.data.meshes.new('dl');me.from_pydata(V,[],F);bm=bmesh.new();bm.from_mesh(me);bmesh.ops.recalc_face_normals(bm,faces=bm.faces);bm.to_mesh(me);me.shade_smooth();return yeni('dl',me,mat,dis)
 kare(0)
-A=dict(don=.65,on=.98,kd=(-.02,0,-.03),pit=.12,yaw=-.72,rol=.16,h=.45,ds=3.85,hz=.36,ho=.60,w0=.056,w1=.115,agz=1.25,kz=.10);A.update(AY)
+A=dict(don=.65,on=.92,kd=(-.02,0,-.03),pit=.12,yaw=-.72,rol=.16,h=.45,ds=3.55,hz=.24,ho=.60,w0=.056,w1=.115,agz=1.25,kz=.10,yo=.14,yz=0.,ux=.08,cz=.05,uz=-.015);A.update(AY)
 yon=YON+A['don'];yer=np.array([0,0,.05]);P=poz(0,h=A['h'],tit=1.,kulak=.95,yaw=A['yaw'],pit=A['pit'],rol=A['rol'],kd=A['kd'])
 ag_yaz(kme,P,KM);R=koy(ko,kf,P,yer,yon);M_=np.eye(4);M_[:3,:3]=R;M_[:3,3]=yer+R@np.array([0,0,P['gz']]);gv.matrix_world=Matrix(M_)
 gizle(topak,True)
@@ -33,15 +33,13 @@ for i in range(9): a=random.uniform(0,6.28);r=random.uniform(.03,rk-.07);kutu((r
 kap=bos('kap',topla(b));kp=yer+R@np.array([A['on'],0,0]);kap.location=(kp[0],kp[1],A['kz'])
 # dil: ağızdan kabın yakın kenarına, gerilmiş
 agz=yer+R@(P['kc']+P['kR']@np.array([K.yuzey(0,-.14)-.02,0,-.145]))
-uc=np.array([kp[0],kp[1],A['kz']+hk+.052])+R@np.array([-(rk-.01),0,0]);uc2=uc+R@np.array([.085,0,-.012]);yn_=R@np.array([0,1.,0])
-pts=[]
-for q in np.linspace(0,1,20): p=agz+(uc-agz)*q;p=p+np.array([0,0,-.030*math.sin(math.pi*q)]);pts.append(p)
-for q in np.linspace(.15,1,6): pts.append(uc+(uc2-uc)*q)
+uc=np.array([kp[0],kp[1],A['kz']+hk+.052])+R@np.array([-(rk-.01),0,0]);uc2=uc+R@np.array([A['ux'],0,A['uz']]);yn_=R@np.array([0,1.,0])
+_c=uc+(agz-uc)*.12+np.array([0,0,A['cz']]);pts=[(1-q)**2*agz+2*q*(1-q)*_c+q*q*uc2 for q in np.linspace(0,1,30)]
 serit(pts,yn_,lambda q:A['w0']+(A['w1']-A['w0'])*q**1.3 if q<.82 else (A['w1']*.82**0*math.sqrt(max(0.02,1-((q-.82)/.185)**2))),.014,isik('F58C98'),.010)
-serit([p+np.array([0,0,.016])+cd0*.004 for p in pts[2:21]],yn_,lambda q:.007,.003,isik('D9606F'),0)
+serit([p+np.array([0,0,.016])+cd0*.004 for p in pts[2:22]],yn_,lambda q:.007,.003,isik('D9606F'),0)
 for sg in(-1,1):   # yapışma yerinde buz: dilin iki yanını saran beyaz kırağı
     for i,(x,r) in enumerate(((-.055,.030),(-.015,.042),(.035,.036),(.075,.024))): p=uc+R@np.array([x,sg*(.118-.006*i),.004]);kure(r,tuple(p),isik('FFFFFF') if i%2 else isik('E4F6FF'),.007 if i==9 else 0,(1,1,.75))
-yas[1].scale=(.7,1.3,1.6)   # iri gözyaşı
+yas[1].scale=(.7,1.3,1.6);bpy.context.view_layer.update();_m=yas[1].matrix_world.copy();_m.translation=Vector(np.array(_m.translation)+cd0*A['yo']+np.array([0,0,A['yz']]));yas[1].matrix_world=_m   # iri gözyaşı
 # titreşim/çekme çizgileri
 # kamera
 hd=yer+R@np.array([A['ho'],0,A['hz']]);cp=hd+A['ds']*cd0;co.location=cp;co.rotation_euler=(Vector(hd)-Vector(cp)).to_track_quat('-Z','Y').to_euler()

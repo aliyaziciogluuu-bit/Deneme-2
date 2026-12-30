@@ -708,3 +708,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 30.12.2026 20:35 — m49 metal kap ilk karesi çizildi (deneme-3d/m49-metal-kap-3d/ilk_kare.jpg, ilk.py, 0 $) ve sahibe gönderildi. Onay bekliyor; sırada bilgi kontrolü (ılık su adımının kedi kaynağı eksik).
 - 30.12.2026 20:39 — m49 metin sürüm 2: bilgi kontrolü ONAY (doğruluk 8, güvenlik 7), 5 küçük düzeltme işlendi. Metin editörü 2. tur bekleniyor.
 - 30.12.2026 20:40 — m49 metin sürüm 3: bilgi ONAY (8/9), metin ONAY (8/8/7/8). Üretimde: 8. sahnede buz erimesi net, 9. sahnede ısırık yazısı ≥2 sn, 6–11 her cümlede görüntü değişir; ılık su adımı için kedi kaynağı yok (kanal sahibine söylendi).
+- 30.12.2026 21:03 — m49 metin sürüm 4: bakım bölümünün ortasına yeni tehlike (9. cümle) eklendi, bilgi ONAY 8/9, metin ONAY 8/8/7/8. İlk kare: yavru büyütüldü, dil kısaldı ve pürüzü gitti, gözyaşı öne alındı, yazı yukarı çekildi. Seslendirme onay bekliyor (≤0,08 $).

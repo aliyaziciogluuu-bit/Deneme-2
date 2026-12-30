@@ -1,4 +1,4 @@
-# Dili metal su kabına yapışan yavru (çizgi 3D) — metin sürüm 3, 30.12.2026 20:40
+# Dili metal su kabına yapışan yavru (çizgi 3D) — metin sürüm 4, 30.12.2026 21:02 (9. cümle eklendi: bakım bölümünün ortasında yeni tehlike)
 Başlık: Kışın Kedi Suyunu Sakın Bu Kaba Koyma! ❄️ #shorts · hedef 45–50 sn · bilgi ONAY + metin ONAY (tur 3) · seslendirme onay bekliyor (≤0,08 $)
 İlk kare: ilk_kare.jpg
 
@@ -12,13 +12,14 @@ Başlık: Kışın Kedi Suyunu Sakın Bu Kaba Koyma! ❄️ #shorts · hedef 45�
 | 6 | Yavruyu sakin tut, dilin yanındaki metale ılık su dök. | eldivenli el, sürahi; su yüze değil kaba | KALIN ELDİVEN 🧤 ILIK SU |
 | 7 | Sıcak değil, ılık; burnuna su kaçmasın. | buharlı su + çarpı, burun işareti | SICAK DEĞİL |
 | 8 | Bekle, zorlama… ve dili kurtuldu! | buz erir, dil ayrılır | ZORLAMA |
-| 9 | Hemen kurula, sıcağa al, veterineri ara. | havlu, oda, telefon | KURULA + VETERİNERİ ARA, sonra (≥2 sn): ISIRIRSA YIKA, SAĞLIK KURUMUNA GİT |
-| 10 | Annesi de peşinden gelip ona sokuluyor. | anne de aynı sıcak odada, yavruya sokulur; yavru annesini yalar | |
-| 11 | Metal kabı kaldır, yerine plastik koy. | metal kap gider, plastik gelir | PLASTİK KAP ✅ |
-| 12 | Yavru yeni kaptan kana kana içti. Mutlu son! | yavru içer, kalpler (sahte bitiş) | |
-| 13 | Derken sabah oldu: Yeni kaptaki su donmuş! | güneş, su donmuş, yavru şaşkın | SU DONDU ❄️ |
-| 14 | Derin kap seç, suyu günde en az iki kez tazele. | derin kap, saat, taze su | DERİN KAP · SIK TAZELE |
-| 15 | Ama komşunun kapısında metal kap duruyordu ve… → 1 | yavru komşu kapıdaki metal kaba yürür; son kadraj = ilk kadraj | KOMŞUDA METAL KAP! |
+| 9 | Ama tehlike bitmedi: Islak tüy onu hızla üşütür. | tüyü ıslak yavru titrer, kar yağar | TEHLİKE BİTMEDİ! |
+| 10 | Hemen kurula, sıcağa al, veterineri ara. | havlu, sıcak oda, telefon (yavruda el yok) | KURULA + VETERİNERİ ARA, sonra (≥2 sn): ISIRIRSA YIKA, SAĞLIK KURULUŞUNA GİT |
+| 11 | Annesi de peşinden gelip ona sokuluyor. | anne aynı sıcak odada yavruya sokulur; yavru annesini yalar | |
+| 12 | Metal kabı kaldır, yerine plastik koy. | metal kap gider, plastik gelir | PLASTİK KAP ✅ |
+| 13 | Yavru yeni kaptan kana kana içti. Mutlu son! | yavru içer, kalpler (sahte bitiş) | |
+| 14 | Derken sabah oldu: Yeni kaptaki su donmuş! | güneş, su donmuş, yavru şaşkın | SU DONDU ❄️ |
+| 15 | Derin kap seç, suyu günde en az iki kez tazele. | derin kap, saat, taze su | DERİN KAP · SIK TAZELE |
+| 16 | Ama komşunun kapısında metal kap duruyordu ve… → 1 | yavru komşu kapıdaki metal kaba yürür; son kadraj = ilk kadraj | KOMŞUDA METAL KAP! |
 
 Açıklama: "Kışın su vermeyi bırakma; plastik ve derin kap kullan. Kanama ya da yara varsa hemen veterinere götür. Isırır ya da tırmalarsa yarayı sabunla yıka, sağlık kuruluşuna git. Bu video veteriner muayenesinin yerini tutmaz."
 
@@ -36,8 +37,8 @@ Son iki videodan fark: m48 "Karda … buldun, … doyurdun" (izleyici hatası) �
 | 6 | Kahraman hayvan | insandan yalnız eldivenli el | ✅ |
 | 7 | Soğuk/kar | dış sahnelerin hepsinde kar | ✅ |
 | 8 | Önce/sonra aynı hayvan | yapışık → kana kana içiyor | ✅ |
-| 9 | Dört an | bağ: anne koşar; fedakârlık: kara siper; güven: yavru yeniden içer; karşılık: annesini yalar (10. sahnede) | ✅ |
+| 9 | Dört an | bağ: anne koşar; fedakârlık: kara siper; güven: yavru yeniden içer; karşılık: annesini yalar (11. sahnede) | ✅ |
 | 10 | Mantık boşluğu | metal kap neden var: komşunun kapısı | ✅ |
-| 11 | Görüntü güçlü yanda | kendi 3D çizimimiz; el hayvana dokunmaz (9'da havlu yavrunun üstünde, el yok) | ✅ |
-| 12 | Döngü | 15 → 1, aynı kadraj | ✅ |
+| 11 | Görüntü güçlü yanda | kendi 3D çizimimiz; el hayvana dokunmaz (10'da havlu yavrunun üstünde, el yok) | ✅ |
+| 12 | Döngü | 16 → 1, aynı kadraj | ✅ |
 | 13 | Başlık saklıyor | hangi kap olduğu başlıkta yok | ✅ |
