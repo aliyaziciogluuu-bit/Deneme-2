@@ -1,4 +1,5 @@
 # Örnek kanal teknik takip listesi (31.12.2026 00:13)
+Ses kararı (31.12.2026 00:47, kanal sahibi): bütün Shorts'larda aynı ses, Sulafat; erkek sese geçilmez.
 Kanal sahibi: "atladığımız veya takipte bakmamız gereken yöntem teknik her şeyi incele". Her yeni 3D Shorts taslağından ÖNCE bu liste satır satır doldurulur.
 Dayanak: bru3D, say3D (birer video baştan sona, vidIQ); bru3D, Zunari3D, PetProof3D'nin 28 Shorts'unun başlığı ve birer herkese açık karesi; Saeed Anlatıyor ve Sakın Dokunma'dan seçilmiş 6 kare. YouTube video sayfaları robot denetimi verdi, zorlanmadı.
 

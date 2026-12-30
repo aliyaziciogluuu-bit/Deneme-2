@@ -728,3 +728,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 31.12.2026 00:14 — m49 taslak 2 (10 kusur + sarı etiket) bütün testlerden geçti, sahibe gönderildi. Örnek kanal teknik takip listesi: kanal/teknik_takip_listesi.md.
 - 31.12.2026 00:21 — Derin inceleme (35 vidIQ kredisi, sahip onayı 'Evet' 00:18). m50 beklemede (rakiple örtüşme). Yeni öneri m51 'dolu kabı bırakıp çamurlu suya koşan yavru'. Ses harcaması yapılmadı.
 - 31.12.2026 00:29 — m51 su kabı (sahip onayı 'Evet su kabıyla devam et', 00:24): kaynaklar sayfadan doğrulandı, metin 2 tur bağımsız denetlendi (v4), ilk kare sıçrama anına çevrildi, senaryo.json hazır. Bekleyen: ses için 0,08 $ onayı.
+- 31.12.2026 00:47 — Sahip: ses diğer Shorts'larla AYNI kalsın (Sulafat); önerilen anlatım tarifi ve ukulele müziği kabul. m51 seslendirildi (42,9 sn), 15 sahne çizildi, taslak çizimi sürüyor.

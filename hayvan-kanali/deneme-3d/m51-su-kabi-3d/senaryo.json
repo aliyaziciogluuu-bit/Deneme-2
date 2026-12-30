@@ -1,7 +1,7 @@
 {
  "dikey": true,
  "baslik": "Yavru Neden Çamurlu Suya Koştu? Kabı SAKIN Buraya Koyma!",
- "aciklama": "Kedi seven birine gönder 🐾 Kedin su içmiyorsa sorun suda değil, kabın yerinde olabilir: mamadan ve tuvaletten uzağa koy, geniş ve sığ bir kap dene.\n\nSenin kedin suyu en çok nereden içiyor?\n\nÖnemli: Kedin antifriz içtiyse ya da patisine bulaştıysa hemen veterinere götür. Az içiyorsa ya da halsizse veterinere danış. Bu video veteriner muayenesinin yerini tutmaz.\n\nKaynaklar: Cats Protection (cats.org.uk), Royal Canin Academy, Purina, Merck Veterinary Manual\n\n#shorts #kedi #yavrukedi #kedibakımı #hayvansevgisi #avludakikomşular",
+ "aciklama": "Kedi seven birine gönder 🐾 Kedin su içmiyorsa sorun suda değil, kabın yerinde olabilir: mamadan ve tuvaletten uzağa koy, geniş ve sığ bir kap dene.\n\nSenin kedin suyu en çok nereden içiyor?\n\nÖnemli: Kedin antifriz içtiyse ya da patisine bulaştıysa hemen veterinere götür. Az içiyorsa ya da halsizse veterinere danış. Bu video veteriner muayenesinin yerini tutmaz.\n\nKaynaklar: Cats Protection (cats.org.uk), Royal Canin Academy, Purina, Merck Veterinary Manual\nMüzik: \"Ukulele Fun\" – draganov89 (Freesound), CC BY 4.0\n\n#shorts #kedi #yavrukedi #kedibakımı #hayvansevgisi #avludakikomşular",
  "etiketler": [
   "kedi su içmiyor",
   "kedi su kabı",
@@ -16,8 +16,8 @@
  "altyazi_stili": "kelime",
  "muzik": "komik_ukulele",
  "tur": "hikaye",
- "ses_adi": "Achird",
- "uslup": "Friendly, fast, playful Turkish male storyteller talking to a friend; alarmed in the first two sentences, a tiny pause before each question, amused on the guest set and toilet jokes, tender when the kitten drinks, last sentence mysterious, leading back to the beginning. Brisk pace, natural breathing, native Istanbul Turkish accent.",
+ "ses_adi": "Sulafat",
+ "uslup": "Friendly, fast, playful Turkish female storyteller, warm voice, talking to a friend; alarmed in the first two sentences, a tiny pause before each question, amused on the guest set and toilet jokes, tender when the kitten drinks, last sentence mysterious, leading back to the beginning. Brisk pace, natural breathing, native Istanbul Turkish accent.",
  "sabit_yorum": "Kedin suyu en çok nereden içiyor: kap, musluk, saksı altı? 👇🐾",
  "sahneler": [
   {
@@ -25,63 +25,322 @@
    "cumleler": [
     {
      "yazi": "Yavru, dolu su kabını bırakıp yağmurdaki çamurlu suya koştu.",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/yagmur_gok.mp3",
+       "t": 0,
+       "db": -24,
+       "sure": 3.18
+      },
+      {
+       "ad": "freesound/su_sicrama.mp3",
+       "t": 0.02,
+       "db": -12,
+       "sure": 0.9
+      },
+      {
+       "ad": "freesound/yavru_miyav.mp3",
+       "t": 1.35,
+       "db": -16
+      },
+      {
+       "ad": "freesound/su_sicrama.mp3",
+       "t": 2.05,
+       "db": -15,
+       "sure": 0.8
+      }
+     ]
     },
     {
      "yazi": "O suda, arabalardan sızan antifriz bile olabilir!",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/yagmur_gok.mp3",
+       "t": 0,
+       "db": -24,
+       "sure": 2.88
+      },
+      {
+       "ad": "freesound/gerilim.mp3",
+       "t": 0.05,
+       "db": -18,
+       "sure": 1.4
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 0.55,
+       "db": -12
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 1.12,
+       "db": -13
+      },
+      {
+       "ad": "freesound/vurus_stinger.mp3",
+       "t": 1.62,
+       "db": -16,
+       "sure": 1.0
+      }
+     ]
     },
     {
      "yazi": "Tam içecekken şemsiyenle yetiştin.",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/yagmur_gok.mp3",
+       "t": 0,
+       "db": -25,
+       "sure": 1.94
+      },
+      {
+       "ad": "freesound/kacis.mp3",
+       "t": 0.0,
+       "db": -17,
+       "sure": 0.6
+      },
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 0.05,
+       "db": -15,
+       "sure": 0.7
+      },
+      {
+       "ad": "pop.wav",
+       "t": 0.62,
+       "db": -11
+      }
+     ]
     },
     {
      "yazi": "Kabı tertemizdi. Peki neden içmedi?",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 0.12,
+       "db": -19
+      },
+      {
+       "ad": "freesound/soru.mp3",
+       "t": 1.41,
+       "db": -15
+      }
+     ]
     },
     {
      "yazi": "Belki su mamaya çok yakındı; birçok kedi bunu sevmez.",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 0.25,
+       "db": -11
+      },
+      {
+       "ad": "freesound/hata.mp3",
+       "t": 1.5,
+       "db": -17
+      }
+     ]
     },
     {
      "yazi": "Kabı uzağa taşıdın. Yavru kokladı, içmedi.",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 0.1,
+       "db": -15,
+       "sure": 0.8
+      },
+      {
+       "ad": "freesound/hata.mp3",
+       "t": 2.37,
+       "db": -17
+      }
+     ]
     },
     {
      "yazi": "Ya da kap dardı: Bazı kediler bıyığı kenara değsin istemez.",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/gerilim.mp3",
+       "t": 0.45,
+       "db": -20,
+       "sure": 1.4
+      },
+      {
+       "ad": "freesound/zip_cizgi.mp3",
+       "t": 0.62,
+       "db": -16
+      },
+      {
+       "ad": "freesound/zip_cizgi.mp3",
+       "t": 1.05,
+       "db": -17
+      }
+     ]
     },
     {
      "yazi": "Geniş, sığ bir seramik kap aldın. Resmen misafir takımı!",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 0.12,
+       "db": -10
+      },
+      {
+       "ad": "freesound/kagit_hisirti.mp3",
+       "t": 1.73,
+       "db": -17,
+       "sure": 0.5
+      },
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 1.9,
+       "db": -18
+      },
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 2.28,
+       "db": -20
+      }
+     ]
     },
     {
      "yazi": "Bitti mi? Hayır! Yavru yine kapıdan çamurlu suya koştu.",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/hata.mp3",
+       "t": 0.92,
+       "db": -16
+      },
+      {
+       "ad": "freesound/kacis.mp3",
+       "t": 1.6,
+       "db": -17,
+       "sure": 1.0
+      },
+      {
+       "ad": "freesound/yagmur_gok.mp3",
+       "t": 1.53,
+       "db": -24,
+       "sure": 2.29
+      },
+      {
+       "ad": "freesound/su_sicrama.mp3",
+       "t": 2.87,
+       "db": -13,
+       "sure": 0.9
+      }
+     ]
     },
     {
      "yazi": "Herkes onu nazlı sandı. Meğer yeni köşe, tuvaletinin dibiymiş!",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/islik_masum.mp3",
+       "t": 0.1,
+       "db": -18,
+       "sure": 1.46
+      },
+      {
+       "ad": "freesound/vurus_stinger.mp3",
+       "t": 1.62,
+       "db": -15,
+       "sure": 1.0
+      },
+      {
+       "ad": "freesound/vizilti.mp3",
+       "t": 1.87,
+       "db": -23,
+       "sure": 1.4
+      }
+     ]
     },
     {
      "yazi": "Sen tuvalette su içer misin?",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/boing.mp3",
+       "t": 0.06,
+       "db": -13
+      },
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 0.67,
+       "db": -21
+      }
+     ]
     },
     {
      "yazi": "Suyu mamadan da tuvaletten de uzağa taşıdın.",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/kayma.mp3",
+       "t": 0.1,
+       "db": -16,
+       "sure": 1.0
+      },
+      {
+       "ad": "pop.wav",
+       "t": 1.55,
+       "db": -11
+      },
+      {
+       "ad": "pop.wav",
+       "t": 1.81,
+       "db": -11
+      }
+     ]
     },
     {
      "yazi": "Yavru kokladı, sana baktı… ve kana kana içti.",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/kalp_atisi.mp3",
+       "t": 0.15,
+       "db": -17,
+       "sure": 1.3
+      },
+      {
+       "ad": "freesound/yalama_uzun.mp3",
+       "t": 1.86,
+       "db": -13,
+       "sure": 1.65
+      }
+     ]
     },
     {
      "yazi": "Sonra ıslak patisini eline koydu.",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 0.76,
+       "db": -12
+      },
+      {
+       "ad": "freesound/mirlama.mp3",
+       "t": 0.85,
+       "db": -13,
+       "sure": 1.1
+      }
+     ]
     },
     {
      "yazi": "Her şey o yağmurlu gün başlamıştı.",
-     "sfx": []
+     "sfx": [
+      {
+       "ad": "freesound/yagmur_gok.mp3",
+       "t": 0,
+       "db": -25,
+       "sure": 0.9
+      },
+      {
+       "ad": "freesound/kaset_sarma.mp3",
+       "t": 0.9,
+       "db": -11,
+       "sure": 1.05
+      }
+     ]
     }
    ]
   }
@@ -96,7 +355,188 @@
    200,
    255
   ],
-  "ikonlar": [],
+  "ikonlar": [
+   {
+    "cumle": 1,
+    "tur": "yazi",
+    "e": "İÇTİYSE YA DA BULAŞTIYSA",
+    "xy": [
+     0.5,
+     0.095
+    ],
+    "ofs": 0.15,
+    "sure": 4.0,
+    "boy": 66
+   },
+   {
+    "cumle": 1,
+    "tur": "yazi",
+    "e": "HEMEN VETERİNERE!",
+    "xy": [
+     0.5,
+     0.158
+    ],
+    "ofs": 0.15,
+    "sure": 4.0,
+    "boy": 80
+   },
+   {
+    "cumle": 3,
+    "tur": "yazi",
+    "e": "KAP TERTEMİZ ✨",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 0.1,
+    "sure": 1.05,
+    "boy": 84
+   },
+   {
+    "cumle": 4,
+    "tur": "yazi",
+    "e": "MAMAYA ÇOK YAKIN",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 0.35,
+    "sure": 2.3,
+    "boy": 84
+   },
+   {
+    "cumle": 5,
+    "tur": "yazi",
+    "e": "YİNE İÇMEDİ 😿",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 2.31,
+    "sure": 0.75,
+    "boy": 84
+   },
+   {
+    "cumle": 6,
+    "tur": "yazi",
+    "e": "BIYIĞI DEĞİYOR",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 0.6,
+    "sure": 2.4,
+    "boy": 84
+   },
+   {
+    "cumle": 7,
+    "tur": "yazi",
+    "e": "§GENİŞ • SIĞ • SERAMİK",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 0.2,
+    "sure": 2.8,
+    "boy": 76
+   },
+   {
+    "cumle": 8,
+    "tur": "yazi",
+    "e": "BİTTİ Mİ? HAYIR!",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 0.1,
+    "sure": 1.4,
+    "boy": 84
+   },
+   {
+    "cumle": 9,
+    "tur": "yazi",
+    "e": "NAZLI MI?",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 0.1,
+    "sure": 1.3,
+    "boy": 84
+   },
+   {
+    "cumle": 9,
+    "tur": "yazi",
+    "e": "TUVALETİN DİBİ! 🚽",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 1.83,
+    "sure": 1.9,
+    "boy": 78
+   },
+   {
+    "cumle": 11,
+    "tur": "yazi",
+    "e": "§MAMADAN UZAK ✅",
+    "xy": [
+     0.5,
+     0.095
+    ],
+    "ofs": 1.42,
+    "sure": 1.1,
+    "boy": 72
+   },
+   {
+    "cumle": 11,
+    "tur": "yazi",
+    "e": "§TUVALETTEN UZAK ✅",
+    "xy": [
+     0.5,
+     0.158
+    ],
+    "ofs": 1.75,
+    "sure": 0.8,
+    "boy": 72
+   },
+   {
+    "cumle": 12,
+    "tur": "yazi",
+    "e": "AZ İÇİYORSA",
+    "xy": [
+     0.5,
+     0.095
+    ],
+    "ofs": 0.05,
+    "sure": 1.6,
+    "boy": 70
+   },
+   {
+    "cumle": 12,
+    "tur": "yazi",
+    "e": "VETERİNERE DANIŞ",
+    "xy": [
+     0.5,
+     0.158
+    ],
+    "ofs": 0.05,
+    "sure": 1.6,
+    "boy": 74
+   },
+   {
+    "cumle": 12,
+    "tur": "yazi",
+    "e": "KANA KANA İÇTİ 💧",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 1.97,
+    "sure": 1.4,
+    "boy": 84
+   }
+  ],
   "cta": [],
   "son": null
  },
