@@ -1,30 +1,36 @@
 # m51 — Dolu kabı bırakıp çamurlu suya koşan yavru (31.12.2026 00:21)
-Başlık: "Kedin Su İçmiyorsa Kabı SAKIN Buraya Koyma!"
+Başlık: "Yavru Neden Çamurlu Suya Koştu? Kabı SAKIN Buraya Koyma!"
 Neden: m50 kedi evi, Saeed Anlatıyor'un VoUrMrBqjj4 videosuyla fazla örtüşüyor (bıyık = kapı ölçüsü, 15–20 cm, battaniye değil saman aynen var). m50 BEKLEMEDE. Su kabı konusu bru3D 10,6 Mn, say3D 3,4 Mn, PetProof 176 B; aramalarda Türkçe tam karşılığı bulunmadı (tam tarama değil; Saeed tek cümleyle değiniyor). Onların sahne sırası (kanepe, tırmalama, ağ) KULLANILMAZ.
 
-## Metin v1 (hedef 45–55 sn)
+## Metin v4 (v3 + 2. tur maddeleri; 31.12.2026 00:27; v2 iki denetçiden RET aldı, bütün maddeler işlendi)
 1. Yavru, dolu su kabını bırakıp yağmurdaki çamurlu suya koştu.
-2. Kap tertemizdi. Peki neden içmedi?
-3. Suyu tazelersin; koklar, yine döner gider.
-4. Çünkü su mamanın dibinde; birçok kedi bunu sevmez.
-5. Kabı mamadan uzağa taşırsın. Bu, su köşesi.
-6. Ama kap daracık; bıyıkları kenara çarpıyor.
-7. Geniş bir kap koyarsın. Bu, bıyık payı.
-8. Ama kap plastik; suyun tadını bozabiliyor.
-9. Cam ya da seramiğe geçersin. Bu, su bardağı.
-10. Artık her şey tamam! Ama yavru yine içmiyor.
-11. Herkes onu nazlı sandı. Hayır; yeni köşe, tuvaletinin tam yanı!
-12. Suyu sakin, ayrı bir odaya taşırsın.
-13. Yavru kokladı, baktı… ve kana kana içti.
-14. Yine de içmiyorsa bekleme, veterineri ara.
-15. Ertesi gün yağmur yine başladı. (döngü → 1. cümle)
+2. O suda, arabalardan sızan antifriz bile olabilir!
+3. Tam içecekken şemsiyenle yetiştin.
+4. Kabı tertemizdi. Peki neden içmedi?
+5. Belki su mamaya çok yakındı; birçok kedi bunu sevmez.
+6. Kabı uzağa taşıdın. Yavru kokladı, içmedi.
+7. Ya da kap dardı: Bazı kediler bıyığı kenara değsin istemez.
+8. Geniş, sığ bir seramik kap aldın. Resmen misafir takımı!
+9. Bitti mi? Hayır! Yavru yine kapıdan çamurlu suya koştu.
+10. Herkes onu nazlı sandı. Meğer yeni köşe, tuvaletinin dibiymiş!
+11. Sen tuvalette su içer misin?
+12. Suyu mamadan da tuvaletten de uzağa taşıdın.
+13. Yavru kokladı, sana baktı… ve kana kana içti.
+14. Sonra ıslak patisini eline koydu.
+15. Her şey o yağmurlu gün başlamıştı. (geri sarma → 1. cümle)
+Ekran yazıları: 2–3 "İÇTİYSE YA DA BULAŞTIYSA" + "HEMEN VETERİNERE" (iki satır) · 12 "SAKİN KÖŞE", ardından "AZ İÇİYORSA VETERİNERE DANIŞ".
+Görüntü planı: 2'de kenarda duran arabanın altından damla, suda gökkuşağı parıltı · 3'te yalnız el, şemsiye ve terlik; el yavruyu tutmaz, yavru şemsiyenin altına kendisi girer (fedakârlık) · 4'ten sonra ev içi, tek oda, kapı açık ve birikinti dışarıda görünür; 5–8'in her cümlesinde yavrunun yüzü ve bir eşya sesi; mama, su ve tuvalet kabı aynı planda görünür, 10'da kamera geri çekilince tuvalet ortaya çıkar · 13'te bakış = güven · 14'te yavru patisini kendisi koyar = karşılık · 15'te bütün sahneler << ile geri akar, son kare = ilk kare.
+Önceki iki videodan farkı: yağmur (kar değil), ev içi, "sen" kahramanla birlikte yaşıyor, geri sarma bitişi.
+Ölçüm: yayından 1, 3 ve 24 saat sonra izlenme ve izlemeye devam oranı.
 
-## Dayanak (arama özetinden; sayfalar seslendirmeden önce açılıp okunacak)
-- Kabın yeri ve mamadan uzaklık, plastik tadı: Cats Protection https://www.cats.org.uk/cats-blog/behaviour-focus-drinking-water · Royal Canin Academy https://academy.royalcanin.com/en/veterinary/the-water-requirements-and-drinking-habits-of-cats
-- Kabı bırakıp birikintiden içme: Purina https://www.purina.co.nz/care-and-advice/cat/feeding-and-nutrition/cat-water-bowls
-- Dar kap ve bıyık: Chewy https://www.chewy.com/education/cat/training-and-behavior/is-this-normal-why-do-cats-like-water-from-a-faucet (kesin değil, "çarpıyor" diye anlat, "acı verir" deme)
-- Birikinti tehlikesi (antifriz): WSU https://hospital.vetmed.wsu.edu/2021/10/29/antifreeze-poisoning-in-dogs-and-cats/
-- Tuvaletten uzaklık: AÇIK, kaynak bulunacak.
+## Dayanak (sayfadan okundu, 31.12.2026 00:26)
+- Mama ve tuvaletten uzak: Cats Protection "ensure that water bowls and food bowls are placed away from each other and away from the litter tray" https://www.cats.org.uk/cats-blog/behaviour-focus-drinking-water · Royal Canin "cats generally prefer water points sited away from where they eat" https://academy.royalcanin.com/en/veterinary/the-water-requirements-and-drinking-habits-of-cats · Purina "far away from their litter tray!" https://www.purina.co.nz/care-and-advice/cat/feeding-and-nutrition/cat-water-bowls
+- Birikinti: Royal Canin "Many cats seem to enjoy drinking rainwater from puddles"; Purina "many cats will ignore their water bowl and drink from puddles instead".
+- Geniş, sığ kap: Cats Protection "generally prefer to have a wide, shallow bowl so that their whiskers do not touch the sides"; Purina "if they dislike their whiskers touching things – as many cats do – a wider bowl". KARŞI: Royal Canin anketi küçük çaplı kap tercihi buldu → metinde "bazı kediler".
+- (metinden çıktı) Plastik: Purina "can absorb odour over time". KARŞI: Royal Canin anketinde malzeme tercihi yok → yalnız "koku tutar" deniyor.
+- Seramik: Cats Protection "try a ceramic bowl".
+- Veteriner: Purina "If you are concerned that your cat isn't drinking enough, contact your vet".
+- Antifriz: Cats Protection https://www.cats.org.uk/help-and-advice/health/antifreeze-poisoning (az miktar öldürebilir, şüphede hemen veteriner) · Merck https://www.merckvetmanual.com/toxicology/ethylene-glycol-toxicosis/ethylene-glycol-toxicosis-in-animals
 
-## Konu kartı (31.12.2026 00:21)
-1 ✅ yağmurda çamurlu birikinti başında ıslak yavru · 2 ✅ koşup birikintiye giriyor · 3 ✅ olay, 9 kelime · 4 ✅ "Peki neden içmedi?" · 5 ✅ 11. cümle · 6 ✅ insanın yalnız eli · 7 ✅ yağmur · 8 ✅ aynı yavru · 9 ✅ güven (her kabı kokluyor), bağ ve karşılık (içince ele sokuluyor), fedakârlık: kişi gece yağmura çıkıp yavruyu alıyor (görüntüde) · 10 ✅ her adım sıradaki nedeni açıyor · 11 ✅ ücretsiz 3D · 12 ✅ yağmur yine başlıyor, aynı kare · 13 ✅ "buraya" neresi söylenmiyor
+## Konu kartı v3 (31.12.2026 00:27)
+1 ✅ yağmurda zehirli olabilecek suya dalan yavru · 2 ✅ sıçrayarak giriş, su sıçrar · 3 ✅ olay, 9 kelime · 4 ✅ "Peki neden içmedi?" · 5 ✅ 10 · 6 ✅ yalnız el ve terlik · 7 ✅ yağmur · 8 ✅ aynı yavru · 9 ✅ bağ 13, fedakârlık 3, güven 13, karşılık 14 · 10 ✅ 9'da kapı eklendi (denetçi şartı) · 11 ✅ hepsi 3D · 12 ✅ geri sarma ilk kareye döner · 13 ✅ çaresizlik + yasak, sır saklı
