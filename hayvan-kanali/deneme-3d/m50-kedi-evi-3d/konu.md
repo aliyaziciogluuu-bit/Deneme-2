@@ -23,5 +23,13 @@ Durum: konu + metin + ilk kare hazır, sahibin onayı bekleniyor. Harcama yok. S
 Aydınlık pastel mekân, ince çizgi, yüksek köşeden kadraj, parça parça büyüyen tek ev, 5 sorun–çözüm "ama" ile, sarı takma adlar (YAĞMURLUK, MONT, BOTLAR, KALORİFER), ölçüler (5 cm, 10 cm, 15 cm), kesit + ısı ölçer (11. cümle), zaman etiketi (1. GECE / 2. GECE), sahte son, başlıktaki sır videonun üçte ikisinde, yarım cümleyle döngü.
 Farklı kalan: süre (sahip kararı), sevimli yavru karakteri (kanal yüzü), kar.
 
-## Kaynak durumu
-Arama özetinden: battaniye nem tutar (ASPCA Pro, Bideawee), saman (Alley Cat Allies), 7,5–10 cm yükseltme (Embrace), kapı 15×15 cm ve 5 cm köpük (Neighborhood Cats). Sayfaların kendisi bu ortamdan henüz AÇILAMADI; seslendirmeden önce açılıp doğrulanacak.
+## Kaynaklar (sayfalar açılıp okundu, 31.12.2026 00:02)
+- Battaniye: Bideawee "Blankets and towels should never be used as bedding; they do not insulate and can actually steal heat from the cats' bodies" + "retain moisture"; ASPCA Pro "can absorb moisture and become cold when wet"; Neighborhood Cats da battaniye/havlu önermiyor. → 9–11. cümle DAYANAKLI.
+- Saman: üçü de saman diyor (kuru ot/hay DEĞİL); ASPCA Pro "burrow into". → 12. cümle DAYANAKLI. Ekranda "SAMAN, kuru ot değil" yazılacak.
+- Köpük: ASPCA Pro ≈2 inç, Bideawee 1–2 inç, Neighborhood Cats 2 inç → 5 cm DAYANAKLI.
+- Kapı: ASPCA Pro 5,5–6 inç, Neighborhood Cats 6 inç → 15 cm DAYANAKLI; küçük kapı büyük hayvanı caydırır.
+- Yükseltme: "a few inches" → 8–10 cm; "on santim" yaklaşık.
+- Karton: ASPCA Pro "hiç yoktan iyi, en kısa sürede su geçirmezle değiştir". Metin kartonu tamamen kötülemez, "ıslanınca" der.
+https://www.bideawee.org/programs/feral-cat-initiative/colony-care/food-and-shelter/shelters/
+https://www.aspcapro.org/resource/winter-shelters-community-cats-faqs-and-cold-weather-tips
+https://www.neighborhoodcats.org/how-to-tnr/colony-care/feral-cat-winter-shelter
