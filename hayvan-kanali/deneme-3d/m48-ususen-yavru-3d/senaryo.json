@@ -1,0 +1,163 @@
+{
+ "dikey": true,
+ "baslik": "Üşüyen Yavru Kediyi Sakın Hemen Besleme! ❄️ #shorts",
+ "aciklama": "Karda üşümüş yavru kedi bulursan önce doyurma, önce yavaş yavaş ısıt ve veterineri ara. Buz gibi beden mamayı sindiremez, mama ciğerine kaçabilir.\n\nÖnemli: Yavruyu zorla besleme, biberonu sıkma. Mamayı gece de birkaç saatte bir ver. Kıpırdayamayan yavruyu ısı kaynağıyla yalnız bırakma. Bu video veteriner muayenesinin yerini tutmaz.\n\nKaynak: Merck Veterinary Manual (merckvetmanual.com) – Management of the Neonate in Dogs and Cats\nGörüntüler: kendi çizgi 3D çizimimiz\n\n#shorts #kedi #yavrukedi #kedibakımı #hayvansevgisi #avludakikomşular",
+ "etiketler": [
+  "yavru kedi bulursan",
+  "üşüyen yavru kedi",
+  "yavru kedi bakımı",
+  "yavru kedi ne yer",
+  "sokak kedisi",
+  "yavru kedi",
+  "shorts"
+ ],
+ "beyan": "Görüntüler Blender ile çizilmiş çizgi 3D canlandırmadır; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "duygu_piyano_keman_magmi",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm gentle voice, quietly shocked in the second sentence, clear, caring and lively in the advice, brisk pace without long pauses, natural breathing, native Istanbul Turkish accent. The last sentence is unfinished, voice stays up as if the story continues.",
+ "sabit_yorum": "Sen hiç üşümüş bir yavru buldun mu? Ne yaptın? Yaz 👇🐾",
+ "sahneler": [
+  {
+   "ad": "Üşüyen yavru",
+   "cumleler": [
+    {
+     "yazi": "Karda donan bir yavru buldun, eve alıp hemen doyurdun."
+    },
+    {
+     "yazi": "Az önce onu tehlikeye attın."
+    },
+    {
+     "yazi": "Çünkü buz gibi bir beden mamayı sindiremez."
+    },
+    {
+     "yazi": "Yutması da zayıflar; mama ciğerine kaçabilir."
+    },
+    {
+     "yazi": "Yani önce mama değil, ısı."
+    },
+    {
+     "yazi": "Ama sobanın dibine koyma; minicik derisi yanabilir."
+    },
+    {
+     "yazi": "Havluya sarılı ılık şişe koy; isterse uzaklaşabilsin."
+    },
+    {
+     "yazi": "Yavaş yavaş ısıt; bu sırada veterineri ara."
+    },
+    {
+     "yazi": "Isınınca yavru kedi süt maması ver; inek sütü ishal yapabilir."
+    },
+    {
+     "yazi": "Sırtüstü yatırma; yüzüstü emsin, emmiyorsa zorlama."
+    },
+    {
+     "yazi": "Sırtı sıcak, karnı tok. Artık her şey tamam."
+    },
+    {
+     "yazi": "Ama hâlâ ağlıyor. İlk üç haftada tuvaletini tek başına yapamaz."
+    },
+    {
+     "yazi": "Annesi yalar; sen her mamadan sonra ılık, nemli pamukla dokun."
+    },
+    {
+     "yazi": "Toparlansa bile hemen veterinere götür."
+    },
+    {
+     "yazi": "Yavru üşümemiş ve güvendeyse, uzaktan annesini bekle."
+    },
+    {
+     "yazi": "Yani bir gece kapının önünde…"
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ikonlar": [
+   {
+    "cumle": 0,
+    "tur": "yazi",
+    "e": "BU OYUN TEHLİKELİ ⚠️",
+    "xy": [
+     0.5,
+     0.14
+    ],
+    "ofs": 0,
+    "sure": 2,
+    "boy": 80
+   },
+   {
+    "cumle": 5,
+    "tur": "yazi",
+    "e": "İPİ ÇEKME ✋",
+    "xy": [
+     0.5,
+     0.78
+    ],
+    "ofs": 0.1,
+    "sure": 1.45,
+    "boy": 100
+   },
+   {
+    "cumle": 5,
+    "tur": "yazi",
+    "e": "Temsilî görüntü",
+    "xy": [
+     0.5,
+     0.31
+    ],
+    "ofs": 1.62,
+    "sure": 1.75,
+    "boy": 56
+   },
+   {
+    "cumle": 6,
+    "tur": "yazi",
+    "e": "YALNIZ BIRAKMA 👀",
+    "xy": [
+     0.5,
+     0.8
+    ],
+    "ofs": 1.3,
+    "sure": 1.8,
+    "boy": 80
+   },
+   {
+    "cumle": 7,
+    "tur": "yazi",
+    "e": "Senin kedin neyle oynuyor? 👇",
+    "xy": [
+     0.5,
+     0.8
+    ],
+    "ofs": 0.0,
+    "sure": 1.75,
+    "boy": 66
+   }
+  ],
+  "cta": [],
+  "son": null
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.0,
+ "bitis_sn": 0.3,
+ "muzik_db": -15,
+ "muzik_oran": 2,
+ "altyazi_y": 0.16,
+ "ozgunluk": "Açılış hayvanın kendi hareketi; tek gerçek yavru, kendi bağırsak çizimimiz. Süt videosundan farklı: kimse vermiyor, tehlike oyunun içinde. İki kendi çizimimiz (dil dibi, bağırsak).",
+ "dongu": "Son plan ilk planın ilk karesinde (kaynak 8,77 sn) biter; aynı kırpma, müzik sonda kısılmaz.",
+ "deney_cagri": "Kapanış sorusu yalnız ekranda.",
+ "altyazi_ilk_gizle": 2.0,
+ "klip_fps": 30,
+ "muzik_dikissiz": true
+}
