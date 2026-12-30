@@ -106,7 +106,7 @@ def kare(i):
         kr=0;yer=EV+np.array([0,0,.10]);yon=YON+.80;havlu=True;wet=q<L*.5;sog=.30*(1-sm(.2,L*.8,q));kas=1 if u<.5 else 0;ku.update(tit=.5*(1-u),kulak=.7-.5*u,h=.2,yaw=-.62+.10*math.sin(q*9)*(1-sm(.9,1.3,q)),pit=.10,rol=.10*math.sin(q*9)*(1-sm(.9,1.3,q)))
         KON_='yatak';dn('yatak',OD+Vector(yn(-.03,0)),-1);dn('soba',OD+Vector(yn(-.95,.62)),-1,99,.95,(KOY-.25,0));dn('tel',OD+Vector(yn(.34,-.66,.02)),L*.60,99,1.05,(KOY,0));k0=(0,.10,.55,-62,17,4.4);k1=(.0,-.10,.60,-58,15,4.7)
     elif n==10:
-        kr=0;yer=EV+np.array([0,0,.10]);yon=YON;sog=0;kas=0;anne='yala';uyku=q>.9;KON_='yatak';ku.update(tit=0,kulak=.2,h=.3,yaw=-.30*sm(.2,.9,q),pit=-.05+.06*math.sin(q*6),rol=-.12);dn('yatak',OD+Vector(yn(-.03,0)),-1);dn('soba',OD+Vector(yn(-.95,.62)),-1,99,.95,(KOY-.25,0));ic('kalp1',.42,.66,.8,99,.7);k0=(-.1,-.30,.66,-64,18,5.1);k1=(0,-.14,.58,-58,17,4.4)
+        kr=0;yer=EV+np.array([0,0,.10]);yon=YON;sog=0;kas=0;anne='yala';uyku=q>.9;KON_='yatak';ku.update(tit=0,kulak=.2,h=.3,yaw=-.30*sm(.2,.9,q),pit=-.05+.06*math.sin(q*6),rol=-.12);dn('yatak',OD+Vector(yn(-.03,0)),-1);dn('soba',OD+Vector(yn(-.95,.62)),-1,99,.95,(KOY-.25,0));ic('kalp1',.72,.40,.8,99,.55);k0=(-.1,-.30,.66,-64,18,5.1);k1=(0,-.14,.58,-58,17,4.4)
     else:
         kas=0;yas_v=False;sog=0;ku.update(tit=0,kulak=.15,pit=.12,yaw=-.45,rol=0,h=.6);kr=.55
         if n==11:
