@@ -35,36 +35,59 @@ for i in range(5): kutu((.42,.30,.05),(1.05-.12*i*(i%2),1.0-.62*i,.02),duz('DCE3
 KR=duz('D9A66B');KI=duz('C48F55');KW=duz('A8743F')
 def levha(p,m,k=.012,kal=.022):
     V=[Vector(x) for x in p];n=(V[1]-V[0]).cross(V[3]-V[0]).normalized()*kal;me=bpy.data.meshes.new('lv');me.from_pydata([tuple(v) for v in V]+[tuple(v+n) for v in V],[],[(3,2,1,0),(4,5,6,7)]+[(i,(i+1)%4,4+(i+1)%4,4+i) for i in range(4)]);bm=bmesh.new();bm.from_mesh(me);bmesh.ops.recalc_face_normals(bm,faces=bm.faces);bm.to_mesh(me);o=yeni('lv',me,m,k,False);return o
-X,Y_,H=.62,.46,.62
-levha([(-X,Y_,0),(X,Y_,0),(X+.02,Y_+.02,H*.62),(-X,Y_,H)],KI)                        # arka
-levha([(-X,-Y_,0),(-X,Y_,0),(-X,Y_,H),(-X-.03,-Y_,H*.88)],KI)                        # sol
-levha([(X,-Y_,0),(X,Y_,0),(X+.10,Y_,H*.60),(X+.20,-Y_,H*.34)],KI)                     # sağ: çökmüş
-levha([(-X,-Y_,0),(X,-Y_,0),(X+.14,-Y_-.10,.17),(-X,-Y_-.03,.26)],KR)                 # ön: ıslanıp açılmış
-levha([(-X,-Y_-.03,.26),(X+.14,-Y_-.10,.17),(X+.10,-Y_-.34,.03),(-X-.02,-Y_-.36,.04)],KR)  # ön kapak yerde
-levha([(-X,Y_,H),(X+.02,Y_+.02,H*.62),(X+.0,.10,H*.50),(-X+.05,.14,H*.83)],KR)       # üst kapak: karın altında çöktü
-levha([(-X-.03,-Y_,H*.88),(-X,Y_,H),(-X-.34,Y_-.05,H*.72),(-X-.36,-Y_+.02,H*.60)],KR)
-levha([(-X+.015,-Y_-.012,.0),(X,-Y_-.012,0),(X+.02,-Y_-.022,.07),(-X+.015,-Y_-.020,.10)],KW,0,.004)     # ıslak iz
-for x,y,z,r,sx,sy in[(-.28,.36,.60,.24,1.3,.75),(.18,.37,.47,.26,1.3,.72),(.52,.38,.36,.17,1.1,.8),(-.86,.05,.44,.14,.9,1.5)]: kure(r,(x,y,z),duz('FFFFFF'),.010,(sx,sy,.42))
-for x,y,r in[(.95,-.55,.20),(-.98,-.50,.17),(1.1,.1,.24),(-1.1,.45,.22),(.35,-1.0,.10)]: kure(r,(x,y,.0),duz('FFFFFF'),.006,(1.4,1.1,.35))
-duzlem(2*X,2*Y_,(0,0,.022),KW)
+EV=os.environ.get('MOD')=='ev'
+if not EV:
+    X,Y_,H=.62,.46,.62
+    levha([(-X,Y_,0),(X,Y_,0),(X+.02,Y_+.02,H*.62),(-X,Y_,H)],KI)                        # arka
+    levha([(-X,-Y_,0),(-X,Y_,0),(-X,Y_,H),(-X-.03,-Y_,H*.88)],KI)                        # sol
+    levha([(X,-Y_,0),(X,Y_,0),(X+.10,Y_,H*.60),(X+.20,-Y_,H*.34)],KI)                     # sağ: çökmüş
+    levha([(-X,-Y_,0),(X,-Y_,0),(X+.14,-Y_-.10,.17),(-X,-Y_-.03,.26)],KR)                 # ön: ıslanıp açılmış
+    levha([(-X,-Y_-.03,.26),(X+.14,-Y_-.10,.17),(X+.10,-Y_-.34,.03),(-X-.02,-Y_-.36,.04)],KR)  # ön kapak yerde
+    levha([(-X,Y_,H),(X+.02,Y_+.02,H*.62),(X-.10,.22,H*.34),(-X+.02,.02,H*.80)],KR)       # üst kapak: karın altında çöktü
+    levha([(-X-.03,-Y_,H*.88),(-X,Y_,H),(-X-.34,Y_-.05,H*.72),(-X-.36,-Y_+.02,H*.60)],KR)
+    levha([(-X+.015,-Y_-.012,.0),(X,-Y_-.012,0),(X+.02,-Y_-.022,.07),(-X+.015,-Y_-.020,.10)],KW,0,.004)     # ıslak iz
+    for x,y,z,r,sx,sy in[(-.28,.36,.60,.24,1.3,.75),(.18,.37,.47,.26,1.3,.72),(.52,.38,.36,.17,1.1,.8),(-.86,.05,.44,.14,.9,1.5)]: kure(r,(x,y,z),duz('FFFFFF'),.010,(sx,sy,.42))
+    for x,y,r in[(.95,-.55,.20),(-.98,-.50,.17),(1.1,.1,.24),(-1.1,.45,.22),(.35,-1.0,.10)]: kure(r,(x,y,.0),duz('FFFFFF'),.006,(1.4,1.1,.35))
+    duzlem(2*X,2*Y_,(0,0,.022),KW)
+
+    levha([(-X-.03,-Y_+.06,H*.86),(-X,Y_-.02,H*.98),(-.17,Y_-.10,.60),(-.21,.02,.47)],KR)      # sol kapak yavrunun üstüne çökmüş
+    for x,y,z,r,sx,sy in[(-.44,.10,.62,.20,1.1,1.0)]: kure(r,(x,y,z),duz('FFFFFF'),.010,(sx,sy,.40))
+else:
+    PL=duz('4FA3D9');PK=duz('F7D9C4');TU=duz('D98C6A');zt=.13;X,Y_,H=.66,.48,.74
+    for x in(-.42,.42):
+        for y in(-.28,.28): kutu((.30,.16,.12),(x*1.25,y*1.75,.07),TU,.012)
+    kutu((2*X,2*Y_,.04),(0,0,zt),PL,.015);kutu((2*X-.08,2*Y_-.08,.09),(0,0,zt+.065),PK,.01)
+    def duvar(b,p,ic):
+        kutu(b,p,PL,.012);b2=[max(.09,b[0]) if b[0]<.1 else b[0]-.04,max(.09,b[1]) if b[1]<.1 else b[1]-.04,b[2]-.03];kutu(b2,(p[0]+ic[0]*.065,p[1]+ic[1]*.065,p[2]),PK,.01)
+    duvar((2*X,.04,H),(0,Y_,zt+H/2),(0,-1));duvar((.04,2*Y_,H),(-X,0,zt+H/2),(1,0))
+    duvar((.04,.30,H),(X,Y_-.15,zt+H/2),(-1,0));duvar((.04,.26,H),(X,-Y_+.13,zt+H/2),(-1,0));duvar((.04,.42,.14),(X,-.03,zt+.07),(-1,0));duvar((.04,.42,.22),(X,-.03,zt+H-.11),(-1,0))
+    kutu((2*X,.04,.16),(0,-Y_,zt+.08),PL,.012);kutu((2*X-.06,.09,.15),(0,-Y_+.065,zt+.075),PK,.01)
+    o=kutu((2*X+.10,2*Y_+.10,.07),(-.05,Y_+.30,zt+H+.16),duz('3C86BC'),.03);o.rotation_euler=(math.radians(52),0,0)
+    for x,r,sx in[(-.30,.24,1.3),(.22,.22,1.4)]: kure(r,(x,Y_+.30,zt+H+.26),duz('FFFFFF'),.010,(sx,.8,.45))
+    SM=[duz(h) for h in('F3CF5B','E9BE45','F8DE86')];kure(.5,(0,0,zt+.10),SM[1],0,(1.1,.75,.24))
+    for i in range(330):
+        x,y=random.uniform(-.52,.52),random.uniform(-.34,.36);z=zt+.13+.10*math.exp(-((x/.45)**2+(y/.3)**2))+random.uniform(0,.05)+(.07 if math.hypot(x,y+.05)>.30 else 0);an=random.uniform(0,math.pi);u=random.uniform(.08,.15);dz=random.uniform(-.03,.05)
+        tel([(x-u*math.cos(an),y-u*.7*math.sin(an),z-dz),(x,y,z+.015),(x+u*math.cos(an),y+u*.7*math.sin(an),z+dz)],.0075,SM[i%3],None)
 for x,y,r in[(-.05,-.98,.17),(.30,-.92,.11)]: donel([(0,.006),(r,.006)],(x,y,0),isik('BFDDF2'),0)
 sah=bos('sah',topla(b));sah.location=B0
 for o in sah.children_recursive: o.hide_render=False
 # ---- yavru: baş gövdeye göre küçük ----
-yer=np.array(B0)+np.array([.02,-.10,.03]);yon=math.radians(-62)+A['don'];P=poz(0,h=A['hh'],tit=1,kulak=.95,yaw=A['yaw'],pit=A['pit'],rol=A['rol'],kd=(-.02,0,-.075));kR=P['kR'];s_=A['ks']
+yer=np.array(B0)+(np.array([.0,-.02,.235]) if EV else np.array([.06,-.12,.03]));yon=math.radians(-62)+A['don'];P=poz(0,h=A['hh'],tit=0 if EV else 1,kulak=.1 if EV else .95,yaw=A['yaw'],pit=A['pit'],rol=A['rol'],kd=(-.02,0,-.075));kR=P['kR'];s_=A['ks']
 P['kR']=kR/s_;ol=.86;v=ag_yaz(kme,P,KM,.012);P['kR']=kR*s_;R=koy(ko,kf,P,yer,yon,ol)
 M_=np.eye(4);M_[:3,:3]=R*ol;M_[:3,3]=yer+R@np.array([0,0,P['gz']])*ol;gv.matrix_world=Matrix(M_)
-gizle(ko,False);gizle(kf,False);gizle(gv,False);gizle(ag,False);ag.scale=(1,.85,.8)
+gizle(ko,False);gizle(kf,False);gizle(gv,False);gizle(ag,EV)
+for o in kaslar: o.hide_render=EV
+ag.scale=(1,.85,.8)
 for o in kapali: o.hide_render=True
-yas[0].hide_render=True;yas[1].scale=(.7,1.3,1.6);bpy.context.view_layer.update();m_=yas[1].matrix_world.copy()
-SOG.default_value=.10
-for o in kbas+ksirt: o.scale=(.75,)*3
+yas[0].hide_render=True;yas[1].hide_render=EV;yas[1].scale=(.7,1.3,1.6);bpy.context.view_layer.update();m_=yas[1].matrix_world.copy()
+SOG.default_value=0 if EV else .16
+for o in kbas+ksirt: o.scale=(1e-4 if EV else .75,)*3
 try: gizle(hav,True)
 except NameError: pass
 # kar + titreme çizgileri
 az,el=math.radians(A['az']),math.radians(A['el']);cd=np.array([math.cos(az)*math.cos(el),math.sin(az)*math.cos(el),math.sin(el)]);hd=np.array(B0)+np.array(A['h']);cp=hd+A['ds']*cd
-for i in range(110): q=random.uniform(2.6,5.4);sg=np.cross(-cd,[0,0,1]);sg/=np.linalg.norm(sg);yk=np.cross(sg,-cd);p=cp-cd*q+sg*random.uniform(-.17,.17)*q*1.0+yk*random.uniform(-.3,.3)*q;o=kure(random.uniform(.010,.020),tuple(p),isik('FFFFFF'),0);o.visible_shadow=False
-for sg_ in(-1,1):
+for i in range(55 if EV else 110): q=random.uniform(2.6,5.4);sg=np.cross(-cd,[0,0,1]);sg/=np.linalg.norm(sg);yk=np.cross(sg,-cd);p=cp-cd*q+sg*random.uniform(-.17,.17)*q*1.0+yk*random.uniform(-.3,.3)*q;o=kure(random.uniform(.010,.020),tuple(p),isik('FFFFFF'),0);o.visible_shadow=False
+for sg_ in(() if EV else(-1,1)):
     for k in(0,1): o=tel([tuple(yer+R@np.array([.30+.02*math.sin(w*9),sg_*(.36+.07*k),.55+.22*w-.03*k])) for w in np.linspace(0,1,14)],.008,isik('5BA7DB'),None)
 S.world.node_tree.nodes['Background'].inputs[0].default_value=lin('CFE8F7') if S.world and S.world.node_tree and 'Background' in S.world.node_tree.nodes else None
 sun.color=(1,.98,.93);so.rotation_euler=(math.radians(42),math.radians(-20),math.radians(-15))

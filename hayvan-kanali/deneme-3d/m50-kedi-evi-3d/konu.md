@@ -1,26 +1,28 @@
-# m50 — Kedi evine ASLA battaniye koyma (31.12.2026 00:01)
+# m50 — Kedi evine BUNU ASLA koyma (battaniye) (31.12.2026 00:01)
 Kanal sahibi 30.12.2026 23:58: "2 dakika yapma, mevcut sürelerde; bütün farklı olanları aynı yap, buna konunun ilginçliği veya merak uyandırması gibi."
 Durum: konu + metin + ilk kare hazır, sahibin onayı bekleniyor. Harcama yok. Ses ≈0,08 $ ayrı onay ister.
 
-## Metin (hedef 48–55 sn)
-1. Yavruya karton kutu koydun, evi hazır sandın; gece üstüne çöktü.
-2. Karton ıslanınca hamura döner; plastik kutuya geç. Bu, yağmurluğu.
+## Metin v3 (31.12.2026 00:06; hedef 48–55 sn) — Başlık: "Kedi Evine BUNU ASLA Koyma!"
+1. Yavrunun karton evi, gece yağan karla üstüne çöktü.
+2. Karton ıslanınca hamur olur; plastik kutuya geç. Bu, yağmurluğu.
 3. Ama plastik buz gibi; ısısı duvardan kaçıyor.
-4. İçine beş santim köpük koy. Bu, montu.
-5. Ama soğuk bu kez yerden geliyor.
-6. Evi on santim yükselt. Bu, botları.
+4. Duvarlarına beş santim strafor döşe. Bu, montu.
+5. Ama bu kez soğuk alttan geliyor.
+6. Evi on santim kadar yükselt. Bu, botları.
 7. Ama kapı kocaman; rüzgâr da giriyor, köpek de.
-8. On beş santim yeter; sırtını rüzgâra ver.
+8. Kapıyı on beş santime küçült, sırtını rüzgâra ver. Bu, fermuarı.
 9. Artık her şey tamam! Bir de yumuşacık battaniye serdin.
-10. Herkes battaniye ısıtır sandı. Hayır; yavru sabaha karşı yine titriyor.
-11. Battaniye nemi çeker, ısısını da çalar.
-12. Kuru saman koy; içine gömülür, kendi ısısıyla ısınır. Bu, kaloriferi.
-13. Ertesi gece ikinci bir ses geldi; yavru, kardeşine yer açtı.
-14. Dışarıda bir kedi evi varsa battaniyeyi bugün çıkar.
-15. Çünkü dün gece… (döngü → 1. cümle)
+10. Herkes battaniyeyi sıcacık sandı. Hayır; yavru yine titriyor.
+11. Battaniye nemi çekti, yavrunun ısısını da çaldı.
+12. Titreyen yavruyu önce içeri al, ısıt.
+13. Evine de kuru saman koy; içine gömülüp ısınsın. Bu, kaloriferi.
+14. Ertesi gece kardeşi geldi; yavru ona yer açtı.
+15. Oysa sen de iyi niyetle karton koymuştun. (döngü → 1. cümle)
+
+Bağımsız metin denetimi (v2): RET, 6 bulgu; v3'te hepsi işlendi: ilk cümle olay + açık özne, tam cümleyle döngü (ders 26.12), "duvarlarına strafor", 8. cümle Türkçesi, 10. cümle akışı, güvenlik cümlesi (ekranda "HALSİZSE VETERİNER"). Başlık sırrı saklıyor. "BATTANİYEYİ BUGÜN ÇIKAR" ve "SAMAN, KURU OT DEĞİL" ekran yazısı.
 
 ## Örnek kanaldan alınan teknikler
-Aydınlık pastel mekân, ince çizgi, yüksek köşeden kadraj, parça parça büyüyen tek ev, 5 sorun–çözüm "ama" ile, sarı takma adlar (YAĞMURLUK, MONT, BOTLAR, KALORİFER), ölçüler (5 cm, 10 cm, 15 cm), kesit + ısı ölçer (11. cümle), zaman etiketi (1. GECE / 2. GECE), sahte son, başlıktaki sır videonun üçte ikisinde, yarım cümleyle döngü.
+Aydınlık pastel mekân, ince çizgi, yüksek köşeden kadraj, parça parça büyüyen tek ev, 5 sorun–çözüm "ama" ile, sarı takma adlar (YAĞMURLUK, MONT, BOTLAR, FERMUAR, KALORİFER), ölçüler (5 cm, 10 cm, 15 cm), kesit + ısı ölçer (11. cümle), zaman etiketi (1. GECE / 2. GECE), sahte son, başlıktaki sır videonun üçte ikisinde, ilk kareye dönen döngü (tam cümle).
 Farklı kalan: süre (sahip kararı), sevimli yavru karakteri (kanal yüzü), kar.
 
 ## Kaynaklar (sayfalar açılıp okundu, 31.12.2026 00:02)

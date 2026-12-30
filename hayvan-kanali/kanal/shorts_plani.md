@@ -724,3 +724,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - Tam kalite çizim (≈3–4 saat, ücretsiz) kanal sahibinin onayını bekliyor. Açık nokta: ılık su için kediye özel veteriner kaynağı yok.
 - Ders: 3D işaretler (ünlem, tik, kalp) üst yazı bandının (%8–16) altında başlamalı; taslakta önce seyrek kareler çizilip bakılınca hatalar erken yakalanıyor.
 - 31.12.2026 00:01 — m50 'Kedi evine ASLA battaniye koyma' konu kartı, metin ve ilk kare hazır; örnek kanal görünümü (aydınlık, ince çizgi, yüksek kadraj). Süre 48–55 sn (sahip kararı). Onay bekliyor.
+- 31.12.2026 00:07 — m50 metin v3 + yeni başlık 'Kedi Evine BUNU ASLA Koyma!'; bağımsız denetimin 6 bulgusu işlendi, ilk kare ve bitmiş ev karesi yenilendi.
