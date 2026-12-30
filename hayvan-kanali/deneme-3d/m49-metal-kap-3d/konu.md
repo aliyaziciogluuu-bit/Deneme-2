@@ -1,4 +1,4 @@
-# Dili metal su kabına yapışan yavru (çizgi 3D) — metin sürüm 2, 30.12.2026 20:41
+# Dili metal su kabına yapışan yavru (çizgi 3D) — metin sürüm 2, 30.12.2026 20:38
 Başlık: Kışın Kedi Suyunu Sakın Bu Kaba Koyma! ❄️ #shorts · hedef 45–50 sn · seslendirme YOK
 İlk kare: ilk_kare.jpg
 
