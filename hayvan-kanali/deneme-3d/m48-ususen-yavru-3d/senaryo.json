@@ -266,7 +266,7 @@
     "e": "BİBERONU SIKMA ✋",
     "xy": [
      0.5,
-     0.665
+     0.115
     ],
     "ofs": 1.4,
     "sure": 1.7,
@@ -275,7 +275,7 @@
    {
     "cumle": 6,
     "tur": "yazi",
-    "e": "YALNIZ BIRAKMA 👀",
+    "e": "BAŞINDA DUR 👀",
     "xy": [
      0.5,
      0.115
@@ -287,7 +287,7 @@
    {
     "cumle": 2,
     "tur": "yazi",
-    "e": "MİDE DURDU ❄️",
+    "e": "SİNDİREMEZ ❄️",
     "xy": [
      0.5,
      0.115

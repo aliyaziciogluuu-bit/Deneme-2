@@ -66,13 +66,18 @@ def soba():
     kutu((.72,.60,.80),(0,0,.52),duz('4A4650'),.06);kutu((.80,.68,.08),(0,0,.96),duz('5C5866'),.03);kutu((.42,.05,.34),(0,-.30,.52),isik('FF9A3C'),.04);kutu((.26,.05,.20),(0,-.315,.47),isik('FFE27A'),.05,0);donel([(0,1.0),(.10,1.0),(.10,2.6),(0,2.6)],(0,.1,0),duz('4A4650'))
     for x in(-.28,.28): kutu((.08,.4,.14),(x,0,.06),duz('3A3640'),.02)
 def ilik():
-    donel([(0,0),(.17,0),(.185,.04),(.185,.50),(.10,.62),(.10,.68),(0,.68)],(0,0,0),duz('E4574F'),.012);donel([(.115,.66),(.115,.76),(0,.76)],(0,0,0),duz('FBF6EC'),.010);donel([(.19,.05),(.225,.05),(.225,.47),(.19,.47)],(0,0,0),duz('F7D9A8'),.012)
-    for z in(.14,.36): donel([(.224,z),(.231,z),(.231,z+.05),(.224,z+.05)],(0,0,0),duz('E08A5A'),0)
+    donel([(0,0),(.17,0),(.185,.04),(.185,.50),(.10,.62),(.10,.68),(0,.68)],(0,0,0),duz('8CCBEA'),.012);donel([(.115,.66),(.115,.76),(0,.76)],(0,0,0),duz('E4574F'),.010)
+    for x in(-.11,.0,.11): tel([(x*math.cos(KOY)+.035*math.sin(q*7)*math.cos(KOY),x*math.sin(KOY)+.035*math.sin(q*7)*math.sin(KOY),.84+.26*q) for q in np.linspace(0,1,14)],.017,isik('FF7A2F'),None)
+    donel([(.19,.02),(.245,.03),(.255,.10),(.248,.40),(.262,.43),(.262,.50),(.235,.52),(.19,.50)],(0,0,0),duz('FFF6E4'),.012);kutu((.86,.66,.035),(0,0,.018),duz('FFF6E4'),.015)
+    for x in(-.30,.30): kutu((.07,.665,.037),(x,0,.019),duz('5B9BD5'),0,0)
+    for x in(-.44,.44):
+        for y in np.linspace(-.30,.30,9): kutu((.05,.022,.02),(x,y,.014),duz('FFF6E4'),0,.006)
+    for z in(.12,.33): donel([(.250,z),(.259,z),(.259,z+.055),(.250,z+.055)],(0,0,0),duz('5B9BD5'),0)
 def saatk():
     o=donel([(0,-.05),(.40,-.05),(.42,0),(.40,.05),(0,.05)],(0,0,0),duz('E9735A'),.012,64);o.rotation_euler=(math.pi/2,0,0);o=donel([(0,.055),(.34,.055)],(0,0,0),isik('FFFDF6'),0,64);o.rotation_euler=(math.pi/2,0,0)
     for i in range(12): a=i*math.pi/6;kutu((.02,.01,.05),(.29*math.sin(a),-.062,.29*math.cos(a)),isik('2B1D1A'),0,0).rotation_euler=(0,a,0)
 def sut(): kutu((.34,.34,.52),(0,0,.27),duz('FFFFFF'),.02);kutu((.36,.36,.10),(0,0,.56),duz('4E8FD6'),.03);kutu((.36,.06,.14),(0,0,.67),duz('4E8FD6'),.02);duzlem(.30,.30,(0,-.176,.28),yazi('İNEK\nSÜTÜ','#FFFFFF','#2F6FB8',400,400,118),(math.pi/2,0,0))
-def mamak(): donel([(0,0),(.22,0),(.22,.46),(0,.46)],(0,0,0),duz('F2B84B'),.012);donel([(.225,.43),(.235,.45),(.235,.52),(0,.52)],(0,0,0),duz('FBF6EC'),.012);duzlem(.30,.26,(0,-.226,.23),yazi('YAVRU\nKEDİ\nMAMASI','#FFF7E2','#B5521E',420,364,84),(math.pi/2,0,0))
+def mamak(): donel([(0,0),(.22,0),(.22,.46),(0,.46)],(0,0,0),duz('F2B84B'),.012);donel([(.225,.43),(.235,.45),(.235,.52),(0,.52)],(0,0,0),duz('FBF6EC'),.012);duzlem(.30,.26,(0,-.226,.23),yazi('YAVRU\nKEDİ\nSÜT TOZU','#FFF7E2','#B5521E',420,364,84),(math.pi/2,0,0))
 def carpi():
     for r in(.785,-.785): kutu((.62,.10,.15),(0,0,0),isik('E53935'),.03,.016).rotation_euler=(0,r,0)
 def tik(): o=kutu((.26,.10,.14),(-.17,0,-.06),isik('43B552'),.03,.016);o.rotation_euler=(0,.785,0);o=kutu((.52,.10,.14),(.09,-.005,.05),isik('43B552'),.03,.016);o.rotation_euler=(0,-.9,0)
@@ -94,11 +99,14 @@ def tasima():
     kutu((1.0,.70,.66),(0,0,.36),duz('F2B84B'),.10);kutu((1.02,.72,.05),(0,0,.36),duz('D9933A'),.02);kutu((.56,.05,.46),(-.12,-.345,.34),duz('4A4650'),.04)
     for x in np.linspace(-.34,.10,6): kutu((.022,.03,.44),(x,-.38,.34),duz('E8EDF2'),0,.005)
     kutu((.34,.08,.07),(0,0,.80),duz('4A4650'),.03);kutu((.24,.03,.08),(.33,-.36,.36),isik('E53935'),0,0);kutu((.08,.032,.24),(.33,-.361,.36),isik('E53935'),0,0)
+def tabela():
+    kutu((.07,.07,1.5),(0,.03,.75),duz('8A5A35'),.01);kutu((.86,.06,.46),(0,0,1.52),duz('FFFFFF'),.05);duzlem(.76,.20,(0,-.036,1.42),yazi('VETERİNER','#FFFFFF','#C62828',760,200,122),(math.pi/2,0,0))
+    kutu((.20,.02,.065),(0,-.035,1.63),isik('E53935'),0,0);kutu((.065,.022,.20),(0,-.036,1.63),isik('E53935'),0,0)
 def damla(): donel([(.095*math.sin(q)*(1 if q<1.9 else max(0,(math.pi-q)/(math.pi-1.9))**.6),(-.10*math.cos(q) if q<1.9 else .032+.19*(q-1.9)/(math.pi-1.9))) for q in np.linspace(0,math.pi,24)],(0,0,0),isik('F7D84A'),.010)
 SAG=(.52,.42);yn=lambda a,b_,z=0:(math.cos(math.radians(-58))*a-math.sin(math.radians(-58))*b_,-.6+math.sin(math.radians(-58))*a+math.cos(math.radians(-58))*b_,z)   # kediye göre (ileri, sol)
 esya('biberon',biberon,yn(1.02,-.05,.30));esya('soba',soba,yn(.10,.98),KOY-.35);esya('ilik',ilik,yn(.02,.47));esya('saat',saatk,yn(-.30,-.46,1.32),KOY)
 esya('sut',sut,yn(.62,-.52),KOY);esya('mamak',mamak,yn(.62,-.52),KOY);esya('carpi',carpi,yn(.85,-.52,.62),KOY);esya('tik',tik,yn(.85,-.52,.72),KOY);esya('unlem',unlem,yn(.0,-.02,1.02),KOY);esya('tel',telefon,yn(.28,-.52,.02),KOY)
-esya('yatak',yatakk,yn(-.03,0));esya('kalp1',kalp,yn(.3,.42,1.25),KOY);esya('kalp2',kalp,yn(.3,-.45,1.40),KOY);esya('pamuk',pamuk,yn(.18,-.50,.12),KOY);esya('tasima',tasima,yn(-.05,-.85),KOY+.15);esya('damla',damla,yn(.35,-.42,1.12),KOY)
+esya('yatak',yatakk,yn(-.03,0));esya('kalp1',kalp,yn(.3,.42,1.25),KOY);esya('kalp2',kalp,yn(.3,-.45,1.40),KOY);esya('pamuk',pamuk,yn(.18,-.50,.12),KOY);esya('tasima',tasima,yn(-.05,-.85),KOY+.15);esya('tabela',tabela,yn(-.50,-.12),KOY-.12);esya('damla',damla,yn(.35,-.42,1.12),KOY)
 # vücut içi organlar (kameraya bakan yüzde, kesit gibi)
 b=set(bpy.data.objects)
 def boru(pts,r,m,k=.012):
@@ -136,6 +144,8 @@ for i in range(200):
 cam=bpy.data.cameras.new('c');co=bpy.data.objects.new('c',cam);S.collection.objects.link(co);S.camera=co;cam.sensor_fit='VERTICAL';cam.lens=50;cam.sensor_height=30
 kutuy=[];b=set(bpy.data.objects)
 for p,s in[((0,.36,.17),(.95,.05,.34)),((0,-.36,.10),(.95,.05,.20)),((-.47,0,.17),(.05,.72,.34)),((.47,0,.10),(.05,.72,.20))]: kutu(s,p,duz('C99A62'),.01)
+kutu((.90,.70,.10),(0,0,.09),duz('E4574F'),.04);kutu((.34,.035,.24),(-.16,-.385,.12),duz('E4574F'),.012)
+for x in(-.24,-.16,-.08): kutu((.022,.038,.242),(x,-.386,.12),duz('FFD9C9'),0,0)
 yuva=bos('yuva',topla(b),(0,0,.03));yuva.rotation_euler=(0,0,math.radians(-58))
 # ---------- KEDİ POZU ----------
 def poz(t,h=0.,tit=0.,kulak=.85,yaw=.10,pit=.16,rol=.10,yuru=None,kuy=0.,agla=0.,kd=(0,0,0)):
