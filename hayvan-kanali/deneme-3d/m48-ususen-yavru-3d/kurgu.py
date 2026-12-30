@@ -1,4 +1,5 @@
 # Kurgu: her cümlenin planı. Z[i] = i. cümlenin başlangıcı (0'dan), Z[16] = son
+V9=eval(os.environ.get('V9','(1.05,2.7,.64,0.,.9,-.6,-.26)'))
 Z=json.load(open(BU+'/zaman.json'));N=int(round(Z[-1]*FPS))
 YON=math.radians(-58);EV=np.array([OD.x,-.6,.02])
 KAM=dict(on=(0,0,.42,-64,17,3.3),genis=(0,0,.45,-60,24,4.7),yakin=(.1,0,.52,-62,12,2.7))
@@ -23,17 +24,17 @@ def kare(i):
         if q<m_: var('mamak',.1);var('tik',.6)
         else: var('sut',m_);var('carpi',m_+.35)
     elif n==9:
-        kr=0;goster['biberon']=(0,99);ku.update(tit=0,kulak=.2,pit=-.02,yaw=-.35,rol=0,h=.25);kas=0;d_=L*.36;yon=YON+.80;k0=(.05,.18,.55,-60,16,4.0);k1=(.05,.18,.55,-56,14,3.6)
-        if q<d_: k0=(.15,-.02,.62,-58,13,3.9);k1=(.15,-.02,.62,-55,12,3.6);yon=YON+.30;yuv=math.pi;yer=EV+np.array([-.10,-.12,.63]);ku.update(kulak=.75,pit=-.16,yaw=-.25,kd=(.10,0,-.36));var('carpi',.0);kas=1
+        kr=0;goster['biberon']=(0,99);ku.update(tit=0,kulak=.2,pit=-.02,yaw=-.35,rol=0,h=.25);kas=0;d_=L*.36;yon=YON+.80;k0=(.05,.30,.55,-60,16,4.9);k1=(.05,.30,.55,-56,14,4.5)
+        if q<d_: k0=(.12,.10,.60,-58,17,4.7);k1=(.12,.10,.60,-55,15,4.4);yon=YON+V9[0];yuv=V9[1];yer=EV+np.array([-.10,-.12,V9[2]]);ku.update(kulak=.3,h=.6,pit=V9[3],yaw=V9[4],rol=V9[5],kd=(.02,0,V9[6]));var('carpi',.0);kas=1
         else: ku.update(h=0.);var('tik',d_+.30);pufs.append((a+d_,yn(0,0,.3)))
-    elif n==10: kr=0;kas=0;ku.update(tit=0,kulak=.12,pit=.22,yaw=-.05,rol=-.16,kuy=0);goster['yatak']=(a+.0,99);goster['ilik']=(0,99);goster['mamak']=(0,99);uyku=True;var('kalp1',.7);var('kalp2',1.1);yer=EV+np.array([0,0,.10]);k0=(0,0,.45,-60,20,3.6);k1=(0,-.05,.50,-56,24,5.0)
+    elif n==10: kr=0;kas=0;ku.update(tit=0,kulak=.12,pit=.22,yaw=-.05,rol=-.16,kuy=0);goster['yatak']=(a+.0,99);goster['ilik']=(0,99);goster['mamak']=(0,99);uyku=True;var('kalp1',.7);var('kalp2',1.1);yer=EV+np.array([0,0,.10]);k0=(0,-.07,.48,-60,20,4.7);k1=(0,-.05,.50,-56,23,5.3)
     elif n==11:
         kr=0;goster['yatak']=(0,99);goster['ilik']=(0,99);aglar=1.;yer=EV+np.array([0,0,.10]);ku.update(tit=.25,kulak=.6,pit=-.12,yaw=0,rol=.06*math.sin(q*6),h=.2);k0=(.1,0,.60,-62,14,3.3);k1=(.1,0,.62,-58,13,3.0)
-        if q>L*.45: u=(u-.45)/.55;var('damla',L*.45);yon=YON+.95;ku.update(h=.45,yaw=-.75);k0=(-.05,.0,.56,-62,17,4.7);k1=(-.05,.0,.56,-57,15,4.3)
+        if q>L*.45: u=(u-.45)/.55;var('damla',L*.45);var('carpi',L*.45+.45);yon=YON+.95;ku.update(h=.45,yaw=-.75);k0=(-.05,-.11,.56,-62,17,5.2);k1=(-.05,-.10,.56,-57,15,5.0)
     elif n==12:
         kr=0;goster['yatak']=(0,99);yer=EV+np.array([0,0,.10]);ku.update(tit=0,kulak=.25,pit=.05,h=.3);kas=0;k0=(-.1,-.34,.66,-64,18,5.0);k1=(0,-.14,.50,-58,17,3.9);m_=L*.50
         if q<m_: anne='yala';uyku=True
-        else: goster['pamuk']=(a+m_,99);bas_pamuk=True;yon=YON+.95;ku.update(h=.55,yaw=-.75);k0=(-.05,.0,.52,-62,18,4.8);k1=(-.05,.02,.52,-57,16,4.5);kas=0
+        else: goster['pamuk']=(a+m_,99);bas_pamuk=True;yon=YON+.95;ku.update(h=.55,yaw=-.75);k0=(-.05,-.22,.52,-62,18,6.0);k1=(-.05,-.20,.52,-57,16,5.7);kas=0
     elif n==13:
         kr=0;kas=0;yon=YON+.95;ku.update(tit=0,kulak=0,h=1.,pit=0,yaw=-.45,rol=0,yuru=q*.55);goster['tasima']=(a-1,99);var('tabela',.45);yer=EV+K.rot(YON)@np.array([.10,-.42+.50*u,0]);k0=(0,-.16,.80,-63,14,6.5);k1=(.05,-.08,.84,-58,13,6.1)
     elif n==14: oda=False;disari=True;anne='gel';yv=True;kr=.0;kas=0;ku.update(tit=0,kulak=.1,yaw=-.45,pit=0,rol=0,h=.1)
@@ -87,11 +88,12 @@ def kare(i):
             Ry=K.rot(yon)@K.rot(0,0,yuv);agz=Vector(np.array(yer)+Ry@(P['kc']+P['kR']@np.array([.335,0,-.125])));yo=Ry@np.array([.72,0,0])+K.rot(YON)@np.array([.10,.42,0])+np.array([0,0,-.42 if yuv==0 else .75]);yo=Vector(yo).normalized();e.location=agz+yo*.60;e.rotation_euler=(-yo).to_track_quat('Z','Y').to_euler()
         if ad in('unlem','kalp1','kalp2','damla','carpi','tik'): e.location.z=dict(unlem=1.02 if not un2 else 1.10,kalp1=1.25,kalp2=1.4,damla=1.22,carpi=.92 if n==8 else 1.28,tik=.82 if n==8 else 1.28)[ad]+.03*math.sin(t*6)
         if ad=='pamuk':
-            Rk=K.rot(yon);e.location=Vector(np.array(yer)+Rk@np.array([-.56-.06*math.sin((q-L*.5)*7),-.10,.15]))
+            Rk=K.rot(yon);e.location=Vector(np.array(yer)+Rk@np.array([-.60-.015*math.sin((q-L*.5)*7),-.10,.17+.05*math.sin((q-L*.5)*7)]))
         if ad in('carpi','tik'): h_=yn(.62,-.52) if n==8 else(yn(-.2,.05) if yuv else yn(-.25,-.16));e.location.x=OD.x+h_[0];e.location.y=h_[1]
         if ad=='tik' and n==9: e.scale=[x*.75 for x in e.scale];e.location.z-=.22
+        if ad=='carpi' and n==11: h_=yn(.20,-.56);e.location.x=OD.x+h_[0];e.location.y=h_[1];e.location.z=.33;e.scale=[x*.55 for x in e.scale]
         if ad in('carpi','tik') and n==8: e.scale=[x*.78 for x in e.scale];e.location.z-=.04
-        if ad=='damla': h_=yn(.12,-.52);e.location.x=OD.x+h_[0];e.location.y=h_[1];e.location.z=.40-.16*((t*1.1)%1);e.scale=[x*.8 for x in e.scale]
+        if ad=='damla': h_=yn(.12,-.52);e.location.x=OD.x+h_[0];e.location.y=h_[1];e.location.z=.32;e.scale=[x*(1.05+.05*math.sin(t*5)) for x in e.scale]
         if ad not in('unlem','kalp1','kalp2','damla','carpi','tik') and s>.01: pufs.append((s,tuple(e.location-OD)))
     for x in akrep: gizle(x,'saat' not in goster or t<goster['saat'][0]+.03)
     if 'saat' in goster:
@@ -102,7 +104,7 @@ def kare(i):
         if v_>=0: pufs.append((DUS,tuple(Vector(kafa+np.array([0,0,.26]))-OD)))
     et=[(t-s,p) for s,p in pufs if 0<=t-s<.6]
     for o,ac,r,z in puf:
-        if et: w,p=et[-1];d=(.16 if n==0 else .34)+.60*(1-(1-w/.6)**3);bb=r*(.45 if n==0 else .34 if n==9 else .72)*min(w/.05,1)*(1-sm(.10,.5,w));o.hide_render=False;o.scale=(max(bb,1e-4),)*3;o.location=OD+Vector(p)+Vector((d*math.cos(ac),d*math.sin(ac),(.08+z+.3*w)*(.5 if n==0 else 1)))
+        if et: w,p=et[-1];d=(.16 if n==0 else .34)+.60*(1-(1-w/.6)**3);bb=r*(.45 if n==0 else .34 if n in(7,9,10,12) else .72)*min(w/.05,1)*(1-sm(.10,.5,w));o.hide_render=False;o.scale=(max(bb,1e-4),)*3;o.location=OD+Vector(p)+Vector((d*math.cos(ac),d*math.sin(ac),(.08+z+.3*w)*(.5 if n==0 else 1)))
         else: o.hide_render=True
     # iç organlar
     gizle(organ,not icte)

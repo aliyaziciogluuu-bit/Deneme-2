@@ -40,6 +40,11 @@
        "ad": "pop.wav",
        "t": 2.18,
        "db": -10
+      },
+      {
+       "ad": "freesound/yavru_miyav.mp3",
+       "t": 1.1,
+       "db": -15
       }
      ]
     },
@@ -219,6 +224,16 @@
        "t": 0,
        "db": -22,
        "sure": 2.4
+      },
+      {
+       "ad": "freesound/yavru_miyav.mp3",
+       "t": 0.55,
+       "db": -13
+      },
+      {
+       "ad": "freesound/yavru_miyav.mp3",
+       "t": 1.45,
+       "db": -14
       }
      ]
     }
@@ -239,14 +254,14 @@
    {
     "cumle": 0,
     "tur": "yazi",
-    "e": "SAKIN BESLEME! ❄️",
+    "e": "SAKIN HEMEN BESLEME! ❄️",
     "xy": [
      0.5,
      0.74
     ],
     "ofs": 0,
     "sure": 1.9,
-    "boy": 92
+    "boy": 76
    },
    {
     "cumle": 11,

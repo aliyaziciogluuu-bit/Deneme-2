@@ -1,0 +1,16 @@
+000 fark=0 | Karda donan bir yavru buldun, eve alıp hemen doyurdun. || Karda donan bir yavru buldun, eve alıp hemen doyurdun.
+001 fark=0 | Az önce onu tehlikeye attın. || az önce onu tehlikeye attın.
+002 fark=0 | Neden mi? Buz gibi bir beden mamayı sindiremez. || Neden mi? Buz gibi bir beden mamayı sindiremez.
+003 fark=0 | Yutması da zayıflar; mama ciğerine kaçabilir. || Yutması da zayıflar mama ciğerine kaçabilir.
+004 fark=0 | Yani önce mama değil, ısı. || Yani önce mama değil, ısı.
+005 fark=0 | Ama sobanın dibine koyma; minicik derisi yanabilir. || Ama sobanın dibine koyma, minicik derisi yanabilir.
+006 fark=0 | Havluya sarılı ılık şişe koy; isterse uzaklaşabilsin. || Havluya sarılı ılık şişe koy, isterse uzaklaşabilsin.
+007 fark=1 | Yavaş yavaş ısıt; bu sırada veterineri ara. || Yavaş yavaş ısıt, bu sırada veterinere ara. || large-v3: Yavaş yavaş ısıt, bu sırada veterineri ara.
+008 fark=10 | Isınınca yavru kedi süt maması ver; inek sütü ishal yapabilir. || Bu filmin betimlemesi TRT tarafından Sesli Betimleme Derneğine yaptırılmıştır. || large-v3: Isınınca yavru kedi süt maması ver. İnek sütü ishal yapabilir.
+009 fark=6 | Sırtüstü yatırma; yüzüstü emsin, emmiyorsa zorlama. || Erişim www.seslibetimlemedernegi.com || large-v3: Sırt üstü yatırma, yüz üstü emsin. Emmiyorsa zorlama.
+010 fark=0 | Sırtı sıcak, karnı tok. Artık her şey tamam. || Sırtı sıcak, karnı tok, artık her şey tamam.
+011 fark=0 | Ama hâlâ ağlıyor. İlk üç haftada tuvaletini tek başına yapamaz. || Ama hâlâ ağlıyor. İlk üç haftada tuvaletini tek başına yapamaz.
+012 fark=0 | Annesi yalar; sen her mamadan sonra ılık, nemli pamukla dokun. || Annesi yalar, sen her mamadan sonra ılık, nemli pamukla dokun.
+013 fark=0 | Toparlansa bile hemen veterinere götür. || Toparlansa bile hemen veterinere götür.
+014 fark=0 | Yavru üşümemiş ve güvendeyse, uzaktan annesini bekle. || Yavru üşümemiş ve güvendeyse uzaktan annesini bekle.
+015 fark=0 | Kar yağarken kapının önünden yine bir ses gelir. || Kar yağarken kapının önünden yine bir ses gelir.

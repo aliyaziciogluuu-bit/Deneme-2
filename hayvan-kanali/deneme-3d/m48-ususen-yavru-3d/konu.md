@@ -1,5 +1,5 @@
 # Üşüyen yavru kedi (çizgi 3D) — konu kartı ve metin taslağı (30.12.2026 08:28) — KANAL SAHİBİ ONAYI BEKLİYOR
-Başlık: Üşüyen Yavru Kediyi Sakın Hemen Besleme! ❄️ #shorts · Hedef ≈60 sn · Seslendirme YOK, bilgi kontrolü YAPILMADI
+Başlık: Üşüyen Yavru Kediyi Sakın Hemen Besleme! ❄️ #shorts · Hedef ≈60 sn · Seslendirme YOK, bilgi kontrolü tur 2 ONAY (30.12.2026 09:45), seslendirme yapıldı
 
 1. Karda donan bir yavru buldun, eve alıp hemen doyurdun.
 2. Az önce onu tehlikeye attın.
