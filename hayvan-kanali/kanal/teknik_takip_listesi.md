@@ -25,3 +25,18 @@ Saeed Anlatıyor "Kedi Evini Asla Yere Koyma! Doğrusu Böyle Yapılır" (VoUrMr
 
 ## Henüz bakılmayan
 Ses tonu ve müzik ölçümü, yorumlar, yayın sıklığı, açıklama/etiket, tutma oranı (dışarıdan görülemez), diğer videoların tam metni.
+
+## Derin inceleme (31.12.2026 00:21, 35 vidIQ kredisi, onaylı)
+Baştan sona: bru3D su kabı (10,6 Mn, 2:20), Zunari bıyık (973 B, 20 sn), Saeed kedi evi (236 B, 71 sn). Künye: 40 video. Ses/kesme bilgisi vidIQ yapay zekâsından, yaklaşık.
+- Süre: Türkçe tutanlar kısa: ense 28 sn 715 B, civciv 89 sn 858 B, süt 108 sn 322 B, kedi evi 71 sn 236 B. Zunari'nin 48–58 sn'lik üçü 2–6 B, 19–29 sn'lik altısı 25–973 B (az örnek).
+- Sabır: PetProof'un görünen ilk üç videosu 3–12 B, sonraki beşi 99–269 B (22–29 Aralık). bru3D 14 günde 11 video. Hemen hemen her gün.
+- Ses: üçünde de erkek, dostça, öğretici, tempolu; sorundan önce minik durak. Müzik hafif ve neşeli, hiç kesilmiyor.
+- Ses efekti: her nesnede bir ses (kap, ip, kapı zili, geri sarma, balon).
+- Mizah: her videoda 1–3 küçük şaka (mutfakta beliren tuvalet, kuşların evi kapması, köpeğin evi alması).
+- "Geri sarma" numarası: kaza olur, << simgesiyle geri alınır (bru3D 1:35).
+- Zaman atlaması: takvim yılları hızla döner, sonuç bedende görünür.
+- Soru–cevap: "Kapı ne kadar olsun? Kediye sor!", "Bitti mi? Hayır!" (Saeed).
+- Benzetme: "gözü bağlı yürümek gibi" (Zunari).
+- Açıklama: hepsinde kaynak listesi; Zunari/Saeed "seven birine gönder", Saeed her videoda tek soru.
+- Çağrı videoda söylenmiyor.
+- Bizde eksik: mizah anı, geri sarma, soru–cevap cümlesi, eşya sesi yoğunluğu, "gönder" çağrısı.

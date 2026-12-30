@@ -292,3 +292,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 | 30.12.2026 13:22 | m48 üşüyen yavru | seslendirme (Gemini TTS, 1 kayıt) | ≈0,03 $ (onay ≤0,08 $) |
 - 30.12.2026 20:26 — vidIQ 5 kredi: barınak köpeği YouTube tarihini 6 Ocak'a taşıma (sahip onayı).
 | 30.12.2026 21:20 | m49 metal kap | seslendirme (Gemini TTS, 2 tam kayıt + 1 cümle) | tahminî ≈0,06 $ (onay ≤0,08 $) |
+| 31.12.2026 00:21 | örnek kanal derin inceleme | vidIQ 3 izleme + 1 künye | 35 kredi (onaylı) |

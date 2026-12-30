@@ -1,4 +1,5 @@
 # m50 — Kedi evine BUNU ASLA koyma (battaniye) (31.12.2026 00:01)
+Durum: BEKLEMEDE — Saeed Anlatıyor VoUrMrBqjj4 ile fazla örtüşüyor (31.12.2026 derin inceleme).
 Kanal sahibi 30.12.2026 23:58: "2 dakika yapma, mevcut sürelerde; bütün farklı olanları aynı yap, buna konunun ilginçliği veya merak uyandırması gibi."
 Durum: konu + metin + ilk kare hazır, sahibin onayı bekleniyor. Harcama yok. Ses ≈0,08 $ ayrı onay ister.
 

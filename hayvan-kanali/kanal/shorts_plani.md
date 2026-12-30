@@ -726,3 +726,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 31.12.2026 00:01 — m50 'Kedi evine ASLA battaniye koyma' konu kartı, metin ve ilk kare hazır; örnek kanal görünümü (aydınlık, ince çizgi, yüksek kadraj). Süre 48–55 sn (sahip kararı). Onay bekliyor.
 - 31.12.2026 00:07 — m50 metin v3 + yeni başlık 'Kedi Evine BUNU ASLA Koyma!'; bağımsız denetimin 6 bulgusu işlendi, ilk kare ve bitmiş ev karesi yenilendi.
 - 31.12.2026 00:14 — m49 taslak 2 (10 kusur + sarı etiket) bütün testlerden geçti, sahibe gönderildi. Örnek kanal teknik takip listesi: kanal/teknik_takip_listesi.md.
+- 31.12.2026 00:21 — Derin inceleme (35 vidIQ kredisi, sahip onayı 'Evet' 00:18). m50 beklemede (rakiple örtüşme). Yeni öneri m51 'dolu kabı bırakıp çamurlu suya koşan yavru'. Ses harcaması yapılmadı.
