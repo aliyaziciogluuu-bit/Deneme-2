@@ -16,7 +16,7 @@ def kare(i):
     elif n==1: sog=.24+.18*sm(0,1.2,q);goster['biberon']=(0,99);var('unlem',.15);goz_a=.62;ku.update(tit=1.6,rol=.10+.08*math.sin(q*5));k0=(.12,0,.76,-62,13,4.1);k1=(.12,0,.80,-57,11,3.75)
     elif n in(2,3): icte=True;oda=False
     elif n==4: sog=.40;var('ilik',.55);kr=1;k0=(.1,.10,.46,-64,18,3.9);k1=(.1,.13,.48,-60,15,3.6);ku.update(yaw=.10+.35*sm(.6,.9,q))
-    elif n==5: sog=.30;goster['soba']=(a+.15,99);var('unlem2',L*.52);kk=sm(L*.45,L*.62,q);ku.update(yaw=.45-.8*kk,kulak=.4+.5*kk,h=.35*kk);yer=EV+K.rot(YON)@np.array([0,-.10*kk,0]);k0=(0,.34,.66,-62,20,5.5);k1=(0,.24,.66,-58,17,5.3)
+    elif n==5: sog=.30;goster['soba']=(a+.15,99);var('carpi',L*.52);kk=sm(L*.45,L*.62,q);ku.update(yaw=.45-.8*kk,kulak=.4+.5*kk,h=.35*kk);yer=EV+K.rot(YON)@np.array([0,-.10*kk,0]);k0=(0,.34,.66,-62,20,5.5);k1=(0,.24,.66,-58,17,5.3)
     elif n==6: sog=.28;var('ilik',.15);kk=sm(L*.50,L*.80,q);ku.update(yaw=.50-.55*kk,rol=.10-.14*kk,tit=1-.6*kk,kulak=.85-.4*kk,h=.55*math.sin(math.pi*kk));yer=EV+K.rot(YON)@np.array([0,.06-.36*kk,.05*abs(math.sin(kk*math.pi*3))]);k0=(.05,.23,.44,-66,20,4.1);k1=(.05,.06,.48,-60,16,4.7)
     elif n==7: goster['ilik']=(0,99);var('saat',.1);sog=.28*(1-u);kr=1-sm(.1,.8,u);ku.update(yaw=.15,rol=-.22,tit=.5*(1-u),kulak=.45*(1-u));yer=EV+K.rot(YON)@np.array([0,-.06,0]);goz_a=.65+.35*u;var('tel',L*.45);k0=(-.05,-.10,.68,-62,15,4.6);k1=(-.05,-.12,.68,-58,14,4.2);kas=0 if u>.6 else 1
     elif n==8:
@@ -25,7 +25,7 @@ def kare(i):
         else: var('sut',m_);var('carpi',m_+.35)
     elif n==9:
         kr=0;goster['biberon']=(0,99);ku.update(tit=0,kulak=.2,pit=-.02,yaw=-.35,rol=0,h=.25);kas=0;d_=L*.36;yon=YON+.80;k0=(.05,.30,.55,-60,16,4.9);k1=(.05,.30,.55,-56,14,4.5)
-        if q<d_: k0=(.12,.10,.60,-58,17,4.7);k1=(.12,.10,.60,-55,15,4.4);yon=YON+V9[0];yuv=V9[1];yer=EV+np.array([-.10,-.12,V9[2]]);ku.update(kulak=.3,h=.6,pit=V9[3],yaw=V9[4],rol=V9[5],kd=(.02,0,V9[6]));var('carpi',.0);kas=1
+        if q<d_: k0=(.12,-.02,.60,-58,17,5.0);k1=(.12,-.02,.60,-55,15,4.8);yon=YON+V9[0];yuv=V9[1];yer=EV+np.array([-.10,-.12,V9[2]]);ku.update(kulak=.3,h=.6,pit=V9[3],yaw=V9[4],rol=V9[5],kd=(.02,0,V9[6]));var('carpi',.0);kas=1
         else: ku.update(h=0.);var('tik',d_+.30);pufs.append((a+d_,yn(0,0,.3)))
     elif n==10: kr=0;kas=0;ku.update(tit=0,kulak=.12,pit=.22,yaw=-.05,rol=-.16,kuy=0);goster['yatak']=(a+.0,99);goster['ilik']=(0,99);goster['mamak']=(0,99);uyku=True;var('kalp1',.7);var('kalp2',1.1);yer=EV+np.array([0,0,.10]);k0=(0,-.07,.48,-60,20,4.7);k1=(0,-.05,.50,-56,23,5.3)
     elif n==11:
@@ -91,10 +91,11 @@ def kare(i):
             Rk=K.rot(yon);e.location=Vector(np.array(yer)+Rk@np.array([-.60-.015*math.sin((q-L*.5)*7),-.10,.17+.05*math.sin((q-L*.5)*7)]))
         if ad in('carpi','tik'): h_=yn(.62,-.52) if n==8 else(yn(-.2,.05) if yuv else yn(-.25,-.16));e.location.x=OD.x+h_[0];e.location.y=h_[1]
         if ad=='tik' and n==9: e.scale=[x*.75 for x in e.scale];e.location.z-=.22
+        if ad=='carpi' and n==5: h_=yn(.45,.76);e.location.x=OD.x+h_[0];e.location.y=h_[1];e.location.z=1.16;e.scale=[x*.95 for x in e.scale]
         if ad=='carpi' and n==11: h_=yn(.20,-.56);e.location.x=OD.x+h_[0];e.location.y=h_[1];e.location.z=.33;e.scale=[x*.55 for x in e.scale]
         if ad in('carpi','tik') and n==8: e.scale=[x*.78 for x in e.scale];e.location.z-=.04
         if ad=='damla': h_=yn(.12,-.52);e.location.x=OD.x+h_[0];e.location.y=h_[1];e.location.z=.32;e.scale=[x*(1.05+.05*math.sin(t*5)) for x in e.scale]
-        if ad not in('unlem','kalp1','kalp2','damla','carpi','tik') and s>.01: pufs.append((s,tuple(e.location-OD)))
+        if ad not in('unlem','kalp1','kalp2','damla','carpi','tik','tel','pamuk') and s>.01: pufs.append((s,tuple(e.location-OD)))
     for x in akrep: gizle(x,'saat' not in goster or t<goster['saat'][0]+.03)
     if 'saat' in goster:
         for x,hz in zip(akrep,(1.,12.)): x.rotation_euler=(0,-(-u*2*math.pi/12*2*hz),KOY);x.location=ES['saat'].location+Vector((math.sin(KOY)*.075,-math.cos(KOY)*.075,0));x.scale=ES['saat'].scale
@@ -104,7 +105,7 @@ def kare(i):
         if v_>=0: pufs.append((DUS,tuple(Vector(kafa+np.array([0,0,.26]))-OD)))
     et=[(t-s,p) for s,p in pufs if 0<=t-s<.6]
     for o,ac,r,z in puf:
-        if et: w,p=et[-1];d=(.16 if n==0 else .34)+.60*(1-(1-w/.6)**3);bb=r*(.45 if n==0 else .34 if n in(7,9,10,12) else .72)*min(w/.05,1)*(1-sm(.10,.5,w));o.hide_render=False;o.scale=(max(bb,1e-4),)*3;o.location=OD+Vector(p)+Vector((d*math.cos(ac),d*math.sin(ac),(.08+z+.3*w)*(.5 if n==0 else 1)))
+        if et: w,p=et[-1];d=(.16 if n==0 else .34)+.60*(1-(1-w/.6)**3);bb=r*(.45 if disari else .32)*min(w/.05,1)*(1-sm(.10,.5,w));o.hide_render=False;o.scale=(max(bb,1e-4),)*3;o.location=OD+Vector(p)+Vector((d*math.cos(ac),d*math.sin(ac),(.08+z+.3*w)*(.5 if n==0 else 1)))
         else: o.hide_render=True
     # iç organlar
     gizle(organ,not icte)
