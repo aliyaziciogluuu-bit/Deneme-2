@@ -1,6 +1,6 @@
-# Otomatik bekçi raporu – 29.12.2026 06:53
+# Otomatik bekçi raporu – 30.12.2026 07:02
 
-Boş disk: 21.3 GB
+Boş disk: 11.2 GB
 
 ### 00-fragman
 - YAPILACAK: uzun: video yok → üretim hattı
@@ -24,13 +24,10 @@ Boş disk: 21.3 GB
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 03-kirpi
-- UYARI: kaynak açılamıyor (HTTP 429): https://www.en.wikipedia.org/wiki/European_hedgehog — açılamayan kaynak listede kalmaz
 - UYARI: kaynak açılamıyor (HTTP 000): https://www.rspca.org.uk/adviceandwelfare/wildlife/hedgehogs/garden — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 04-yarasa
-- UYARI: kaynak açılamıyor (HTTP 429): https://www.tr.wikipedia.org/wiki/Mısır_meyve_yarasası — açılamayan kaynak listede kalmaz
-- UYARI: kaynak açılamıyor (HTTP 429): https://www.tr.wikipedia.org/wiki/Yarasa — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 05-baykus
@@ -38,8 +35,6 @@ Boş disk: 21.3 GB
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 06-karga
-- UYARI: kaynak açılamıyor (HTTP 429): https://www.en.wikipedia.org/wiki/John_Marzluff — açılamayan kaynak listede kalmaz
-- UYARI: kaynak açılamıyor (HTTP 429): https://www.en.wikipedia.org/wiki/Observational_learning — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 07-kirlangic
@@ -101,7 +96,6 @@ Boş disk: 21.3 GB
 
 ### 20-kurt
 - UYARI: uzun: kapanışta 'abone ol' var; sıradaki videoyu bir soruyla duyur (buyume_kurallari.md 1)
-- YAPILACAK: uzun: video, kaynaklarından eski (29.12 06:32) → yeniden üretilmeli
 
 ### 21-gustave-timsah
 - UYARI: kaynak açılamıyor (HTTP 403): https://www.iflscience.com/gustave-the-notorious-giant-crocodile-rumored-to-have-killed-over-300-people-60113 — açılamayan kaynak listede kalmaz
