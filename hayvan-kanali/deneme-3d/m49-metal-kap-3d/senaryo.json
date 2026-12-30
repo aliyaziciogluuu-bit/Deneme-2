@@ -369,7 +369,7 @@
     ],
     "ofs": 1.75,
     "sure": 2.1,
-    "boy": 76
+    "boy": 66
    },
    {
     "cumle": 5,
@@ -381,7 +381,7 @@
     ],
     "ofs": 0.4,
     "sure": 2.7,
-    "boy": 76
+    "boy": 72
    },
    {
     "cumle": 6,
@@ -441,15 +441,27 @@
     ],
     "ofs": 0.15,
     "sure": 2.9,
-    "boy": 76
+    "boy": 72
    },
    {
     "cumle": 10,
     "tur": "yazi",
-    "e": "ISIRIRSA YIKA,\nSAĞLIK KURULUŞUNA GİT",
+    "e": "ISIRIRSA YIKA,",
     "xy": [
      0.5,
-     0.115
+     0.095
+    ],
+    "ofs": 0.0,
+    "sure": 2.25,
+    "boy": 72
+   },
+   {
+    "cumle": 10,
+    "tur": "yazi",
+    "e": "SAĞLIK KURULUŞUNA GİT",
+    "xy": [
+     0.5,
+     0.158
     ],
     "ofs": 0.0,
     "sure": 2.25,
