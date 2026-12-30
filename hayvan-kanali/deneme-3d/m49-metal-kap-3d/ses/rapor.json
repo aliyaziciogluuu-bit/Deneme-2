@@ -1,0 +1,130 @@
+{
+ "000": {
+  "yazi": "Yavru su içerken dili birden kaba yapıştı.",
+  "duyulan": "Yavru su içerken dili birden kaba yapıştı.",
+  "hata": 0,
+  "sure": 2.52,
+  "uygun": true,
+  "kaynak": "kayit1"
+ },
+ "001": {
+  "yazi": "Annesi koşup geldi ama o da çaresiz.",
+  "duyulan": "Annesi koşup geldi ama o da çaresiz.",
+  "hata": 0,
+  "sure": 2.55,
+  "uygun": true,
+  "kaynak": "kayit2"
+ },
+ "002": {
+  "yazi": "İlk aklına çekmek gelir; sakın yapma!",
+  "duyulan": "İlk aklına çekmek gelir. Sakın yapma!",
+  "hata": 0,
+  "sure": 2.48,
+  "uygun": true,
+  "kaynak": "kayit2"
+ },
+ "003": {
+  "yazi": "Çekersen dilinin derisi soyulabilir.",
+  "duyulan": "Çekersen dilinin derisi soyulabilir.",
+  "hata": 0,
+  "sure": 2.12,
+  "uygun": true,
+  "kaynak": "kayit2"
+ },
+ "004": {
+  "yazi": "Suçlu su değil, kap: Islak dil, buz gibi metale yapışabilir.",
+  "duyulan": "Suçlusu değil kap, ıslak dil buz gibi metale yapışabilir.",
+  "hata": 0,
+  "sure": 3.68,
+  "uygun": true,
+  "kaynak": "kayit2"
+ },
+ "005": {
+  "yazi": "Yavruyu sakin tut, dilin yanındaki metale ılık su dök.",
+  "duyulan": "Yavruyu sakin tut, dilin yanındaki metale ılık su dök.",
+  "hata": 0,
+  "sure": 3.0,
+  "uygun": true,
+  "kaynak": "kayit2"
+ },
+ "006": {
+  "yazi": "Sıcak değil, ılık; burnuna su kaçmasın.",
+  "duyulan": "Sıcak değil, ılık. Burnuna su kaçmasın.",
+  "hata": 0,
+  "sure": 2.57,
+  "uygun": true,
+  "kaynak": "kayit1"
+ },
+ "007": {
+  "yazi": "Bekle, zorlama… ve dili kurtuldu!",
+  "duyulan": "Bekle, zorlama ve dili kurtuldu.",
+  "hata": 0,
+  "sure": 3.18,
+  "uygun": true,
+  "kaynak": "kayit2"
+ },
+ "008": {
+  "yazi": "Ama tehlike bitmedi: Islak tüy onu hızla üşütür.",
+  "duyulan": "Ama tehlike bitmedi. Islak tüy onu hızla üşütür.",
+  "hata": 0,
+  "sure": 3.07,
+  "uygun": true,
+  "kaynak": "kayit2"
+ },
+ "009": {
+  "yazi": "Hemen kurula, sıcak bir yere al. Veterineri ara!",
+  "duyulan": "Hemen kurula, sıcak bir yere al. Veterineri ara!",
+  "hata": 0,
+  "uygun": true,
+  "sure": 2.91,
+  "kaynak": "tek"
+ },
+ "010": {
+  "yazi": "Annesi de peşinden gelip ona sokuluyor.",
+  "duyulan": "Annesi de peşinden gelip ona sokuluyor.",
+  "hata": 0,
+  "sure": 2.04,
+  "uygun": true,
+  "kaynak": "kayit2"
+ },
+ "011": {
+  "yazi": "Metal kabı kaldır, yerine plastik koy.",
+  "duyulan": "Metal kabı kaldır, yerine plastik koy.",
+  "hata": 0,
+  "sure": 2.16,
+  "uygun": true,
+  "kaynak": "kayit2"
+ },
+ "012": {
+  "yazi": "Yavru yeni kaptan kana kana içti. Mutlu son!",
+  "duyulan": "Yavru yeni kaptan kana kana içti. Mutlu son.",
+  "hata": 0,
+  "sure": 2.98,
+  "uygun": true,
+  "kaynak": "kayit2"
+ },
+ "013": {
+  "yazi": "Derken sabah oldu: Yeni kaptaki su donmuş!",
+  "duyulan": "Derken sabah oldu. Yeni kaptaki su donmuş.",
+  "hata": 0,
+  "sure": 3.02,
+  "uygun": true,
+  "kaynak": "kayit2"
+ },
+ "014": {
+  "yazi": "Derin kap seç, suyu günde en az iki kez tazele.",
+  "duyulan": "Derin kap seç, suyu günde en az 2 kez tazele.",
+  "hata": 0,
+  "sure": 2.82,
+  "uygun": true,
+  "kaynak": "kayit2"
+ },
+ "015": {
+  "yazi": "Ama komşunun kapısında hâlâ metal bir kap duruyordu.",
+  "duyulan": "ama komşunun kapısında hala metal bir kap duruyordu.",
+  "hata": 0,
+  "sure": 2.82,
+  "uygun": true,
+  "kaynak": "kayit2"
+ }
+}

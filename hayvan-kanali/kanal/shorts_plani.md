@@ -717,3 +717,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 | 1 (22:00) | | | | ekran görüntüsü bekleniyor |
 | 3 (00:00) | | | | |
 | 24 (31.12 21:00) | | | | |
+- 30.12.2026 21:20 — m49 seslendirildi (sahip 'Evet, 0,08 $ harca, seslendir'): 16/16 cümle doğru (0 ve 6 kayıt 1, 9 tek, gerisi kayıt 2). '9: sıcağa al, veterineri ara' iki kayıtta da yanlış okundu → 'sıcak bir yere al. Veterineri ara!'. Son cümle tam cümle yapıldı (döngü kuralı 26.12). m48 21:08: 5 izlenme, normalin üstünde (4'e 1). Ders: 'al, vet…' gibi yutulan geçişler ayrı cümle yazılır.

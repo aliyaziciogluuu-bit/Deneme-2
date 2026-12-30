@@ -1,0 +1,108 @@
+{
+ "dikey": true,
+ "baslik": "Kışın Kedi Suyunu Sakın Bu Kaba Koyma! ❄️ #shorts",
+ "aciklama": "Ayazda metal su kabına kedinin dili yapışabilir. Çekme; dilin yanındaki metale ılık su dök, sonra kurula ve veterineri ara.\n\nÖnemli: Kışın su vermeyi bırakma; plastik ve derin kap kullan. Kanama ya da yara varsa hemen veterinere götür. Isırır ya da tırmalarsa yarayı sabunla yıka, sağlık kuruluşuna git. Bu video veteriner muayenesinin yerini tutmaz.\n\nGörüntüler: kendi çizgi 3D çizimimiz\n\n#shorts #kedi #yavrukedi #sokakkedisi #hayvansevgisi #avludakikomşular",
+ "etiketler": [
+  "kedi su kabı",
+  "kışın kediye su",
+  "sokak kedisi",
+  "yavru kedi",
+  "kedinin dili yapıştı",
+  "kedi bakımı",
+  "shorts"
+ ],
+ "beyan": "Görüntüler Blender ile çizilmiş çizgi 3D canlandırmadır; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "duygu_piyano_keman_magmi",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm gentle voice, alarmed in the first sentence, urgent and firm on 'sakın yapma', clear and lively in the advice, joyful relief when the kitten is freed, surprised at the frozen water, last sentence ominous and calm, brisk pace without long pauses, natural breathing, native Istanbul Turkish accent.",
+ "sabit_yorum": "Kapındaki su kabından en son hangi hayvan içti? Anlat 👇🐾\n\nNot: Kışın su vermeyi bırakma; plastik ve derin kap kullan.",
+ "sahneler": [
+  {
+   "ad": "Metal kap",
+   "cumleler": [
+    {
+     "yazi": "Yavru su içerken dili birden kaba yapıştı."
+    },
+    {
+     "yazi": "Annesi koşup geldi ama o da çaresiz.",
+     "sonra_bekle": 0.3
+    },
+    {
+     "yazi": "İlk aklına çekmek gelir; sakın yapma!"
+    },
+    {
+     "yazi": "Çekersen dilinin derisi soyulabilir.",
+     "sonra_bekle": 0.35
+    },
+    {
+     "yazi": "Suçlu su değil, kap: Islak dil, buz gibi metale yapışabilir."
+    },
+    {
+     "yazi": "Yavruyu sakin tut, dilin yanındaki metale ılık su dök."
+    },
+    {
+     "yazi": "Sıcak değil, ılık; burnuna su kaçmasın."
+    },
+    {
+     "yazi": "Bekle, zorlama… ve dili kurtuldu!",
+     "sonra_bekle": 0.35
+    },
+    {
+     "yazi": "Ama tehlike bitmedi: Islak tüy onu hızla üşütür."
+    },
+    {
+     "yazi": "Hemen kurula, sıcak bir yere al. Veterineri ara!",
+     "sonra_bekle": 0.3
+    },
+    {
+     "yazi": "Annesi de peşinden gelip ona sokuluyor."
+    },
+    {
+     "yazi": "Metal kabı kaldır, yerine plastik koy."
+    },
+    {
+     "yazi": "Yavru yeni kaptan kana kana içti. Mutlu son!",
+     "sonra_bekle": 0.45
+    },
+    {
+     "yazi": "Derken sabah oldu: Yeni kaptaki su donmuş!"
+    },
+    {
+     "yazi": "Derin kap seç, suyu günde en az iki kez tazele.",
+     "sonra_bekle": 0.3
+    },
+    {
+     "yazi": "Ama komşunun kapısında hâlâ metal bir kap duruyordu."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ikonlar": [],
+  "cta": [],
+  "son": null
+ },
+ "ara_cumle": 0.2,
+ "giris_sn": 0.0,
+ "bitis_sn": 0.35,
+ "muzik_db": -15,
+ "muzik_oran": 2,
+ "altyazi_y": 0.775,
+ "ozgunluk": "Kendi çizgi 3D çizimimiz; metal kaba yapışan dil, kurtarma sırası ve kap seçimi.",
+ "dongu": "Son kare ilk kareyle aynı kadraj; son cümle 'metal bir kap duruyordu' ilk cümle 'yavru su içerken…'e bağlanır.",
+ "deney_cagri": "Kapanış sorusu yalnız ekranda.",
+ "altyazi_ilk_gizle": 2.0,
+ "klip_fps": 30,
+ "muzik_dikissiz": true
+}
