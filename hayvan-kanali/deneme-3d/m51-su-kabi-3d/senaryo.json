@@ -422,7 +422,7 @@
    {
     "cumle": 4,
     "tur": "yazi",
-    "e": "§DOĞADA SU AYRI",
+    "e": "DOĞADA SU AYRI",
     "xy": [
      0.5,
      0.115
@@ -588,6 +588,6 @@
  "ozgunluk": "Kendi çizgi 3D çizimimiz; yağmurdaki yavru, su kabının yeri ve geri sarma bitişi.",
  "dongu": "Geri sarmayla ilk kareye dönülür; son cümle ilk cümleye bağlanır.",
  "deney_cagri": "Kapanış sorusu yalnız ekranda.",
- "altyazi_ilk_gizle": 2.0,
+ "altyazi_ilk_gizle": 0,
  "klip_fps": 30
 }
