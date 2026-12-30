@@ -706,3 +706,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 30.12.2026 20:26 — ZAMANLANDI (sahip: 'Evet ikisini de yap, 5 kredi harca'): m48 üşüyen yavru YouTube 3xFHL8HXhPQ + Instagram 30.12 21:00. Barınak köpeği YouTube 2YZ6QXXAwnc + Instagram 6.1.2027 21:00 (5 vidIQ kredisi). Kontrol hatırlatması 30.12 21:03; köpek hatırlatması 6.1 21:02.
 - 30.12.2026 20:31 — Sıradaki konu (sahip: 'Kanca doktoruna tam puan bir konu bulmasını söyle'): 9 aday; metal su kabı 10/10 (tasarım), antifriz/ense/poşet/balkon 9. Öneri deneme-3d/m49-metal-kap-3d/konu.md. Onay yok.
 - 30.12.2026 20:35 — m49 metal kap ilk karesi çizildi (deneme-3d/m49-metal-kap-3d/ilk_kare.jpg, ilk.py, 0 $) ve sahibe gönderildi. Onay bekliyor; sırada bilgi kontrolü (ılık su adımının kedi kaynağı eksik).
+- 30.12.2026 20:39 — m49 metin sürüm 2: bilgi kontrolü ONAY (doğruluk 8, güvenlik 7), 5 küçük düzeltme işlendi. Metin editörü 2. tur bekleniyor.
