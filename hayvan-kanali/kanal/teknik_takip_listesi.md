@@ -41,3 +41,13 @@ Baştan sona: bru3D su kabı (10,6 Mn, 2:20), Zunari bıyık (973 B, 20 sn), Sae
 - Açıklama: hepsinde kaynak listesi; Zunari/Saeed "seven birine gönder", Saeed her videoda tek soru.
 - Çağrı videoda söylenmiyor.
 - Bizde eksik: mizah anı, geri sarma, soru–cevap cümlesi, eşya sesi yoğunluğu, "gönder" çağrısı.
+
+## m51 su kabı: liste karşılaştırması ve bizim geliştirmelerimiz (31.12.2026 00:54, kanal sahibi: "gözden kaçan var mı", "yöntemlerini daha da geliştirebiliriz")
+Eksik çıkıp eklenen: küçük bilgi penceresi (5: doğada av ve su ayrı), ölçer (7), kanal adı eşyada (11: duvar tabelası), eşya sesi, şaka, yanlış son, geri sarma.
+Onlarda görülmeyen, bizim eklediğimiz (her 3D Shorts'ta denenecek, etkisi ölçülmedi):
+- Hikâye ölçeri: sorun büyüdükçe dolar, çözülünce boşalır (ilerleme çizgisi + tehlike ölçeri tek yerde). Dosya: m51 olcer.py
+- Deneme sayacı: DENEME 1 ❌ → 2 ❌ → 3 ✅
+- Gizli ipucu: suçlu eşyanın kenarı baştan ekranda; sabit yorumda "ilk kaçıncı saniyede gördün?" (yeniden izletme)
+- Bütün videonun geri sarılıp ilk kareye dönmesi. Dosya: m51 gerisar.py
+- İzleyici hikâyede kahramanla birlikte ("sen yetiştin", "sana baktı")
+Hâlâ eksik: sık ve düzenli yayın (PetProof her gün, bru3D 14 günde 11), rakiplerin yorumları okunmadı, tutma oranları dışarıdan görülemiyor.

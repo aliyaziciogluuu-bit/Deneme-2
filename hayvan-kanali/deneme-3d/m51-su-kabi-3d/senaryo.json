@@ -18,7 +18,7 @@
  "tur": "hikaye",
  "ses_adi": "Sulafat",
  "uslup": "Friendly, fast, playful Turkish female storyteller, warm voice, talking to a friend; alarmed in the first two sentences, a tiny pause before each question, amused on the guest set and toilet jokes, tender when the kitten drinks, last sentence mysterious, leading back to the beginning. Brisk pace, natural breathing, native Istanbul Turkish accent.",
- "sabit_yorum": "Kedin suyu en çok nereden içiyor: kap, musluk, saksı altı? 👇🐾",
+ "sabit_yorum": "Tuvalet kabını ilk kaçıncı saniyede fark ettin? 👀 Bir daha izle, baştan beri oradaydı!\n\nNot: Kedin az içiyorsa ya da halsizse veterinere danış.",
  "sahneler": [
   {
    "ad": "Su kabı",
@@ -132,12 +132,27 @@
      "sfx": [
       {
        "ad": "freesound/plop.mp3",
-       "t": 0.25,
-       "db": -11
+       "t": 0.6,
+       "db": -12
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 0.9,
+       "db": -13
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 1.2,
+       "db": -12
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 1.5,
+       "db": -13
       },
       {
        "ad": "freesound/hata.mp3",
-       "t": 1.5,
+       "t": 1.95,
        "db": -17
       }
      ]
@@ -401,20 +416,32 @@
      0.115
     ],
     "ofs": 0.35,
-    "sure": 2.3,
+    "sure": 1.15,
     "boy": 84
+   },
+   {
+    "cumle": 4,
+    "tur": "yazi",
+    "e": "§DOĞADA SU AYRI",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 1.65,
+    "sure": 1.18,
+    "boy": 80
    },
    {
     "cumle": 5,
     "tur": "yazi",
-    "e": "YİNE İÇMEDİ 😿",
+    "e": "DENEME 1 ❌",
     "xy": [
      0.5,
      0.115
     ],
     "ofs": 2.31,
     "sure": 0.75,
-    "boy": 84
+    "boy": 90
    },
    {
     "cumle": 6,
@@ -449,8 +476,20 @@
      0.115
     ],
     "ofs": 0.1,
-    "sure": 1.4,
+    "sure": 0.77,
     "boy": 84
+   },
+   {
+    "cumle": 8,
+    "tur": "yazi",
+    "e": "DENEME 2 ❌",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 0.94,
+    "sure": 1.1,
+    "boy": 90
    },
    {
     "cumle": 9,
@@ -527,14 +566,14 @@
    {
     "cumle": 12,
     "tur": "yazi",
-    "e": "KANA KANA İÇTİ 💧",
+    "e": "DENEME 3 ✅",
     "xy": [
      0.5,
      0.115
     ],
     "ofs": 1.97,
     "sure": 1.4,
-    "boy": 84
+    "boy": 90
    }
   ],
   "cta": [],

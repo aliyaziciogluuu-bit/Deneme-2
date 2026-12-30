@@ -94,6 +94,10 @@ kutu((.05,.08,.95),(-1.05,1.95,1.85),duz('FFFFFF'),.01)
 kure(1,(.25,-.55,.0),duz('F4B8A8'),.008,(1.55,.95,.02));kure(1,(.25,-.55,.006),duz('FBE3D4'),0,(1.30,.78,.02))
 donel([(0,0),(.17,0),(.22,.32),(.25,.32),(.25,.39),(0,.39)],(2.15,1.55,0),duz('6FA8D6'))
 for i in range(7): an=i*2.4;kure(.20,(2.15+math.cos(an)*.13,1.55+math.sin(an)*.13,.56+.09*i),duz(['8CC98A','7ABF82'][i%2]),.01,(1,1,.75))
+im=Image.new('RGB',(900,560),'#FFF7E6');d=ImageDraw.Draw(im);f_=ImageFont.truetype(FONT,118)   # duvarda kanal tabelası
+d.multiline_text((450,300),'AVLUDAKİ\nKOMŞULAR',font=f_,fill='#B5521E',anchor='mm',align='center',spacing=10)
+for x_ in(70,830): d.ellipse([x_-26,60-14,x_+26,60+34],fill='#EF8E6B');[d.ellipse([x_-34+22*k-9,30-9,x_-34+22*k+13,30+13],fill='#EF8E6B') for k in range(4)]
+kutu((.70,.06,.46),(-.02,1.95,1.42),duz('B5784A'),.02);duzlem(.62,.386,(-.02,1.915,1.42),resim('tab',im,1),(math.pi/2,0,0))
 oda=bos('evici',topla(b),RB)
 ddu=[]
 for i in range(14): o=tel([(0,0,0),(-.02,0,-.13)],.006,isik('E6F4FB'),None);ddu.append((o,random.random(),random.uniform(-.48,.48)))
@@ -114,6 +118,10 @@ def mamakabi():
     ekap(.20,.16,'EF8E6B','8A5A34');random.seed(8)
     for i in range(24): an=random.uniform(0,6.28);q=random.uniform(0,.13);kure(.030,(q*math.cos(an),q*math.sin(an),.135+.012*(i%3)),duz(['9C6A3E','7E5230'][i%2]),.004)
 mam=grup(mamakabi,'mam')
+tane=[kure(.034,(0,0,0),duz(h),.005) for h in('9C6A3E','7E5230','9C6A3E','8A5A34')]
+def acikkapi():
+    duzlem(.98,2.34,(1.15,1.775,1.42),isik('FFE3A8'),(math.pi/2,0,0));o=kutu((.07,.92,2.30),(.66,1.33,1.42),duz('7FC4B8'),.02);kure(.045,(.60,.98,1.35),duz('F2C14B'))
+akp=grup(acikkapi,'akp')
 def tuvalet():   # kedi kumu kabı + kürek
     kutu((.95,.66,.26),(0,0,.14),duz('6FA8D6'),.05);kutu((1.02,.73,.06),(0,0,.27),duz('8DBFE6'),.025);kutu((.84,.55,.02),(0,0,.295),duz('E9DDC6'),.005);random.seed(12)
     for i in range(46): kure(random.uniform(.012,.024),(random.uniform(-.38,.38),random.uniform(-.24,.24),.305),duz(['CDBB98','F3EAD8','B9A57F'][i%3]),0)
@@ -146,9 +154,20 @@ def kuru():   # zehir işareti
 def simsek():
     P=[(0,.10),(.07,.02),(.01,.0),(.08,-.11)]
     tel([(x,0,z) for x,z in P],.018,isik('E53935'),None)
-for ad,f in dict(soru=sorui,par=parilti,par2=parilti,kuru=kuru,sim1=simsek,sim2=simsek,el=el,el2=lambda:el('4E7FC4')).items(): ES.pop(ad,None);e=esya(ad,f,(0,0,0))
+def doga():
+    im=Image.new('RGB',(900,900),'#BFE3F2');d=ImageDraw.Draw(im);d.ellipse([-250,330,650,1000],fill='#8FCB8B');d.ellipse([300,400,1250,1100],fill='#A9D69A');d.rectangle([0,620,900,900],fill='#A9D69A')
+    d.ellipse([640,90,770,220],fill='#FFD23F')
+    d.polygon([(700,470),(760,470),(850,650),(900,760),(900,900),(560,900),(640,740),(690,600)],fill='#5BB8F0');[d.arc([640,y_,800,y_+40],200,340,fill='#E3F5FD',width=9) for y_ in(620,710,800)]
+    d.ellipse([130,640,330,760],fill='#A08B7A');d.ellipse([90,665,190,755],fill='#A08B7A');d.ellipse([150,625,200,680],fill='#D9A8A0');d.ellipse([112,695,130,713],fill='#1B1212');d.arc([300,610,430,740],20,170,fill='#A08B7A',width=14)
+    y_=560;d.line([(300,y_),(610,y_)],fill='#E53935',width=26)
+    for x_,q_ in((250,1),(660,-1)): d.polygon([(x_,y_),(x_+70*q_,y_-46),(x_+70*q_,y_+46)],fill='#E53935')
+    o=donel([(0,0),(.36,0),(.36,.03),(0,.03)],(0,.02,0),isik('FFFFFF'),.016,64);o.rotation_euler=(math.pi/2,0,0)
+    V=[(.325*math.cos(a),-.02,.325*math.sin(a)) for a in np.linspace(0,2*math.pi,64,endpoint=False)];me=bpy.data.meshes.new('dg');me.from_pydata(V,[],[tuple(range(64))]);uv=me.uv_layers.new()
+    for li in me.polygons[0].loop_indices: x_,_,z_=V[me.loops[li].vertex_index];uv.data[li].uv=(.5+x_/.65,.5+z_/.65)
+    yeni('dg',me,resim('doga',im,1),0,False)
+for ad,f in dict(doga=doga,soru=sorui,par=parilti,par2=parilti,kuru=kuru,sim1=simsek,sim2=simsek,el=el,el2=lambda:el('4E7FC4')).items(): ES.pop(ad,None);e=esya(ad,f,(0,0,0))
 dlk=kure(.040,(K.yuzey(0,-.13)+.02,0,-.150),isik('F08A92'),.005,(1.5,.8,.40));dlk.parent=kf
-SAH=[kaplar,lek,sem,ter,arb,dmy,*sic,*hal];EVG=[oda,kdar,kgen,dan,mam,tuv,kok,klo,ok,ok2]
+SAH=[akp,*tane,kaplar,lek,sem,ter,arb,dmy,*sic,*hal];EVG=[oda,kdar,kgen,dan,mam,tuv,kok,klo,ok,ok2]
 for o in bpy.data.objects:
     if o.type!='LIGHT': o.visible_diffuse=False;o.visible_glossy=False
 for m in bpy.data.materials: m.cycles.emission_sampling='NONE'
@@ -156,7 +175,8 @@ W.cycles.sampling_method='NONE';S.cycles.use_adaptive_sampling=False
 if S.world and 'Background' in S.world.node_tree.nodes: S.world.node_tree.nodes['Background'].inputs[0].default_value=lin('CFE8F7')
 # ---------- yavru ----------
 YK=math.radians(-62);Y0_=YK-.45;OL=.86
-F1,W1,W2,W3,TV=arr(.80,.72,0),arr(.30,.72,0),arr(-1.02,.62,0),arr(.55,-.95,.022),arr(-1.78,1.12,0)
+F1,W1,W2,W3,TV=arr(.80,.72,0),arr(.30,.72,0),arr(-1.02,.62,0),arr(.55,-.95,.022),arr(-2.13,1.12,0)
+TVG=TV+arr(-.40,.10,0)   # sır açılana dek yalnız kenarı görünür
 ile=lambda y:arr(math.cos(y),math.sin(y),0)
 def yavru(t,yer,yon,h=.7,tit=0,kulak=.15,yaw=0,pit=.05,rol=0,kd=(-.02,0,-.075),yuru=None,kuy=1.,kas=0,goza=1.,uyku=False,yasv=0,agz=0,sog=0,icer=0.,pati=0.,kirpma=True):
     P=poz(t,h=h,tit=tit,kulak=kulak,yaw=yaw,pit=pit,rol=rol,kd=kd,yuru=yuru,kuy=kuy);kR=P['kR']
@@ -205,40 +225,48 @@ def kare(i):
         yagis_ort=(arr(.30,0),1.0) if g>.7 else None;k0=(.30,-.02,.62,-62,15,5.0);k1=(.32,-.02,.64,-61,14,4.7)
     elif n==3:
         kes=L*.44;koyg(mam,F1)
-        if q<kes: koyg(kdar,W1);k0=(.36,.72,.16,-62,34,2.6);k1=(.34,.72,.15,-60,32,2.2);u=q/kes;ic('par',-.10,.22,.12,99,.8);ic('par2',.34,-.08,.38,99,.55)
+        if q<kes: koyg(kdar,W1);ele('el',W1+arr(-.40-1.5*sm(.12,.60,q),-.10,.13),(0,0,.1),1.);k0=(.36,.72,.16,-62,34,2.6);k1=(.34,.72,.15,-60,32,2.2);u=q/kes;ic('par',-.10,.22,.05,99,.8);ic('par2',.34,-.08,.28,99,.55)
         else: koyg(kdar,W1);u=(q-kes)/(L-kes);v=q-kes;yer=uz(W1,YK);ku=dict(h=.75,kulak=.35,pit=.30-.30*sm(.25,.6,v),yaw=-.10+.65*sm(.3,.7,v),kas=1,rol=.10*sm(.4,.8,v));k0=(.30,.85,.42,-61,22,4.0);k1=(.30,.85,.44,-60,21,3.7);ic('soru',-.60,.36,kes+.30,99,.95)
     elif n==4:
-        koyg(mam,F1);koyg(kdar,W1);yer=uz(W1,YK);g=sm(L*.45,L*.60,q);ku=dict(h=.75,kulak=.3+.4*g,yaw=-.45*(1-g)+.55*g,pit=.22*(1-g)+.02,kas=int(g>.5),rol=.08*math.sin(q*3),goza=1-.35*g);k0=(.45,.80,.36,-62,25,3.9);k1=(.50,.78,.34,-60,24,3.5)
-        z=zipla(q-.25)
-        if z: koyg(ok,(.55,.55,.52+.02*math.sin(t*7)),(max(z[0],.01)*.62,)*3,.10)
-        ic('carpi',.64,-.22,L*.52,99,.60)
+        koyg(mam,F1);koyg(kdar,W1);kes=L*.52
+        for k,o in enumerate(tane):
+            w=(q-.22-.30*k)/.38
+            if w>0:
+                e_=min(w,1);hp=arr(.05*math.cos(k*2.1),.05*math.sin(k*2.1),0);p=lerp(F1+arr(-.08,-.02,.17),W1+hp+arr(0,0,.162),e_)+arr(0,0,.30*math.sin(math.pi*e_)+(.006*math.sin(t*6+k) if w>=1 else 0));o.location=Vector(RB+p);o.hide_render=False
+        dw=[(q-.22-.30*k)/.38-1 for k in range(4)];dw=[x for x in dw if 0<=x<1]
+        if dw: gizle(hal[1],False);hal[1].location=Vector(RB+W1+arr(0,0,.166));hal[1].scale=(.15+.42*dw[-1],)*3
+        if q<kes:
+            u=q/kes;k0=(.50,.70,.14,-64,40,2.75);k1=(.48,.70,.14,-60,37,2.35);z=zipla(q-.12)
+            if z: koyg(ok,(.53,.42,.05),(max(z[0],.01)*.60,)*3,0)
+        else:
+            v=q-kes;u=v/(L-kes);yer=uz(W1,YK,.62);ku=dict(h=.65,kulak=.8,pit=.30-.30*sm(.25,.55,v),yaw=.50*sm(.3,.6,v)+sal(.95,.16,24,.18),rol=.12*sm(.3,.6,v),kas=1,goza=1-.40*sm(.2,.5,v),kirpma=False);k0=(.20,.78,.56,-60,17,3.7);k1=(.20,.80,.58,-58,16,3.4);ic('doga',-.42,.48,kes+.12,99,.86)
     elif n==5:
-        koyg(mam,F1);g=sm(.10,L*.30,q);pw=lerp(W1,W2,g);koyg(kdar,pw);y=(q-L*.22)/(L*.30);y=min(max(y,0),1);y=y*y*(3-2*y);A_,B_=uz(W1,YK),uz(W2,YK);yer=lerp(A_,B_,y);d_=np.linalg.norm(B_-A_);don=sm(L*.18,L*.26,q)*(1-sm(L*.47,L*.56,q));yon=YK-1.75*don
+        koyg(tuv,TVG);koyg(mam,F1);g=sm(.10,L*.30,q);pw=lerp(W1,W2,g);koyg(kdar,pw);y=(q-L*.22)/(L*.30);y=min(max(y,0),1);y=y*y*(3-2*y);A_,B_=uz(W1,YK),uz(W2,YK);yer=lerp(A_,B_,y);d_=np.linalg.norm(B_-A_);don=sm(L*.18,L*.26,q)*(1-sm(L*.47,L*.56,q));yon=YK-1.75*don
         kok_=sm(L*.55,L*.62,q)*(1-sm(L*.70,L*.76,q));ku=dict(h=.9-.3*kok_,kulak=.2+.6*sm(L*.75,L*.82,q),pit=.05+.42*kok_,kd=(.0,0,-.075-.10*kok_),yaw=sal(L*.86,.20,20),kas=int(q>L*.74),yuru=y*d_/OL if 0<y<1 else None)
         if g<1: ele('el',pw+arr(.42,.02,.13),(0,0,math.pi+.1),1.)
         elif q<L*.45: ele('el',pw+arr(.42+2.2*sm(L*.30,L*.45,q),.02,.13),(0,0,math.pi+.1),1.)
-        k0=k1=(yer[0]-.16*sm(0,L*.3,q)*(1-sm(L*.45,L*.6,q))+.04,.80,.36,-62,23,4.3-.4*sm(L*.5,L,q));ic('carpi',.60,.05,L*.78,99,.60)
+        k0=k1=(yer[0]-.16*sm(0,L*.3,q)*(1-sm(L*.45,L*.6,q))+.04,.80,.36,-62,23,4.3-.4*sm(L*.5,L,q));ic('carpi',.70,.36,L*.78,99,.52)
     elif n==6:
-        koyg(kdar,W2);yer=uz(W2,YK,.56);g=sm(.10,.55,q);tk=max(0,math.sin(q*5.2))*.5+.5;ku=dict(h=.45,kulak=.5+.4*g,pit=.10+.30*g-.10*sm(L*.72,L*.80,q),kd=(.05*g,0,-.075-.16*g+.05*tk*g),kas=int(q>.5),goza=1-.3*g,yaw=sal(L*.88,.16,24,.25),kirpma=False);k0=(-1.05,.66,.36,-62,14,2.7);k1=(-1.04,.66,.38,-61,12,2.05)
+        koyg(tuv,TVG);koyg(kdar,W2);yer=uz(W2,YK,.56);g=sm(.10,.55,q);tk=max(0,math.sin(q*5.2))*.5+.5;ku=dict(h=.45,kulak=.5+.4*g,pit=.10+.30*g-.10*sm(L*.72,L*.80,q),kd=(.05*g,0,-.075-.16*g+.05*tk*g),kas=int(q>.5),goza=1-.3*g,yaw=sal(L*.88,.16,24,.25),kirpma=False);k0=(-1.05,.66,.36,-62,14,2.7);k1=(-1.04,.66,.38,-61,12,2.05)
         if q>.6: G.append(('sim1',-.80,-.06+.02*math.sin(t*20),.85,.6,L*.8,.6));G.append(('sim2',.80,-.06-.02*math.sin(t*20),.85,.7,L*.8,.6))
     elif n==7:
-        s_=.12;koyg(kdar,W2,max(1-sm(0,.14,q),1e-3));puf_(dan,W2,L*.50);puf_(kgen,W2,s_);yer=uz(W2,YK,.80);g=sm(L*.55,L*.70,q);ku=dict(h=.8,kulak=.05,pit=.25-.12*g,yaw=.12*math.sin(q*3),rol=.14*g,agz=int(q>L*.55),goza=1.08);k0=(-.98,.78,.36,-62,28,3.9);k1=(-.98,.76,.32,-60,27,3.3);ic('par',-.52,-.05,L*.55,99,.75);ic('par2',.56,.02,L*.62,99,.6);ic('kalp1',.60,.52,L*.70,99,.55)
+        s_=.12;koyg(tuv,TVG);koyg(kdar,W2,max(1-sm(0,.14,q),1e-3));puf_(dan,W2,L*.50);puf_(kgen,W2,s_);yer=uz(W2,YK,.80);g=sm(L*.55,L*.70,q);ku=dict(h=.8,kulak=.05,pit=.25-.12*g,yaw=.12*math.sin(q*3),rol=.14*g,agz=int(q>L*.55),goza=1.08);k0=(-.98,.78,.36,-62,28,3.9);k1=(-.98,.76,.32,-60,27,3.3);ic('par',-.52,-.05,L*.55,99,.75);ic('par2',.56,.02,L*.62,99,.6);ic('kalp1',.60,.52,L*.70,99,.55)
     elif n==8:
         kes=L*.40
-        if q<kes: koyg(dan,W2);koyg(kgen,W2);yer=uz(W2,YK,.80);g=sm(.05,.35,q)*(1-sm(.62,.85,q));ku=dict(h=.8-.25*g,kulak=.2+.6*(q>.7),pit=.05+.42*g,kd=(.02*g,0,-.075-.10*g),yaw=sal(kes*.86,.18,22),kas=int(q>.7));k0=(-.98,.78,.36,-62,25,3.8);k1=(-.98,.78,.36,-61,24,3.5);u=q/kes;ic('carpi',.60,.25,kes*.60,99,.62)
+        if q<kes: koyg(tuv,TVG);koyg(dan,W2);koyg(kgen,W2);yer=uz(W2,YK,.80);g=sm(.05,.35,q)*(1-sm(.62,.85,q));ku=dict(h=.8-.25*g,kulak=.2+.6*(q>.7),pit=.05+.42*g,kd=(.02*g,0,-.075-.10*g),yaw=sal(kes*.86,.18,22),kas=int(q>.7));k0=(-1.05,.80,.34,-84,17,3.7);k1=(-1.05,.80,.34,-80,16,3.3);u=q/kes;ic('carpi',.60,.25,kes*.60,99,.62)
         else:
-            disari=True;bas=BB;v=q-kes;T_=L-kes;u=v/T_;koyg(lek,(0,0,0));g=min(v/(T_*.72),1);A_=arr(.62,1.25,0);B_=arr(.06,-.10,0);yer=lerp(A_,B_,g);y_=math.atan2(*(B_-A_)[[1,0]]);yon=y_;d_=np.linalg.norm(B_-A_);fr=sm(T_*.70,T_*.85,v)
-            ku=dict(h=1.,kulak=.3,pit=.02+.30*fr,yaw=.05,agz=1,yuru=g*d_/OL+.25*fr,sog=.10*fr,rol=.05*math.sin(v*18)*(1-fr));yer=yer+arr(0,0,.05*abs(math.sin(v*11))*(1-fr));s0=kes+T_*.55;sp=[(s0,0),(s0+.14,1),(s0+.34,0),(s0+.48,1)];k0=(.35,.55,.40,-60,24,5.0);k1=(-.10,-.06,.36,-60,27,3.9)
+            disari=True;bas=BB;v=q-kes;T_=L-kes;u=v/T_;koyg(lek,(0,0,0));koyg(akp,(0,0,0));g=min(v/(T_*.74),1);A_=arr(1.02,1.28,0);B_=arr(.06,-.10,0);yer=lerp(A_,B_,g);y_=math.atan2(*(B_-A_)[[1,0]]);yon=y_;d_=np.linalg.norm(B_-A_);fr=sm(T_*.70,T_*.85,v)
+            ku=dict(h=1.,kulak=.3,pit=.02+.30*fr,yaw=.05,agz=1,yuru=g*d_/OL+.25*fr,sog=.10*fr,rol=.05*math.sin(v*18)*(1-fr));yer=yer+arr(0,0,.05*abs(math.sin(v*11))*(1-fr));s0=kes+T_*.70;sp=[(s0,0),(s0+.14,1),(s0+.34,0),(s0+.48,1)];k0=(.62,.80,.62,-62,20,5.8);k1=(-.10,-.06,.36,-60,27,3.9)
     elif n==9:
         koyg(dan,W2);koyg(kgen,W2);koyg(tuv,TV);kes=L*.40;yer=uz(W2,YK,.80)
-        if q<kes: ku=dict(h=1.,kulak=.05,pit=-.13,yaw=.30,rol=.05*math.sin(q*4),uyku=True);k0=(-1.12,1.02,.52,-60,12,2.35);k1=(-1.12,1.02,.53,-59,11,2.15);u=q/kes;gizle(tuv,True)
-        else: v=q-kes;u=min(v/(L*.42),1);ku=dict(h=.8,kulak=.85,pit=.02,yaw=-.75*sm(.1,.45,v),kas=1,goza=1.1,agz=int(v>.4));k0=(-1.05,.90,.42,-60,17,2.9);k1=(-1.42,.98,.36,-61,25,4.5);koyg(kok,TV+arr(0,0,.36+.04*math.sin(t*4)),(1,1,.85+.15*math.sin(t*5)),YK+math.pi/2);ic('unlem',.58,.55,kes+.55,99,.62)
+        if q<kes: ku=dict(h=1.,kulak=.05,pit=.03,yaw=.22,rol=.05*math.sin(q*4),uyku=True);k0=(-1.20,1.05,.50,-60,12,2.6);k1=(-1.20,1.05,.51,-59,11,2.35);u=q/kes;gizle(tuv,True)
+        else: v=q-kes;u=min(v/(L*.42),1);ku=dict(h=.8,kulak=.85,pit=.02,yaw=-.75*sm(.1,.45,v),kas=1,goza=1.1,agz=int(v>.4));k0=(-1.05,.90,.42,-60,17,2.9);k1=(-1.60,1.02,.38,-61,25,4.6);koyg(kok,TV+arr(0,0,.36+.04*math.sin(t*4)),(1,1,.85+.15*math.sin(t*5)),YK+math.pi/2);ic('unlem',.66,.26,kes+.55,99,.55)
     elif n==10:
         koyg(tuv,TV+arr(-9,0,0));puf_(klo,W2+arr(-.35,.45,0),.06,.35);yer=arr(-.12,.62,0);yon=YK-.55;ku=dict(h=1.,kulak=.05,pit=-.10,yaw=-.35+.25*sm(L*.55,L*.75,q),rol=.16*sm(L*.4,L*.6,q),goza=1.08);k0=(-.50,.86,.60,-62,18,4.9);k1=(-.50,.86,.60,-60,17,4.6);ic('soru',.52,.42,L*.45,99,.75)
     elif n==11:
         koyg(mam,F1);koyg(tuv,TV);g=sm(.10,L*.52,q);pw=lerp(W2,W3,g)+arr(0,0,.28*math.sin(math.pi*g));koyg(kgen,pw);puf_(dan,W3-arr(0,0,0),L*.50)
         ek=2.6*sm(L*.54,L*.72,q);ele('el',pw+arr(.60+ek,-.02,.10),(0,0,math.pi-.05),1.1);y=sm(L*.35,L*.92,q);A_=uz(W2,YK,.80);B_=uz(W3,YK,.86);yer=lerp(A_,B_,y);d_=np.linalg.norm(B_-A_);v_=math.atan2(*(B_-A_)[[1,0]]);dn_=sm(L*.30,L*.40,q)*(1-sm(L*.86,L*.97,q));yon=lerp(YK,v_,dn_);ku=dict(h=.95,kulak=.15,yuru=y*d_/OL if 0<y<1 else None,pit=.05,yaw=0)
-        k0=(-.70,.35,.35,-62,30,5.6);k1=(-.02,.0,.20,-61,33,8.6)
+        k0=(-.70,.35,.35,-62,30,5.6);k1=(-.14,.0,.20,-61,33,9.0)
         z=zipla(q-L*.60)
         if z: m1=(W3+F1)/2;koyg(ok,(m1[0]+.10,m1[1],.30),(z[0]*.95,)*3,math.atan2(*(F1-W3)[[1,0]]))
         if q>L*.70: z=zipla(q-L*.70);m1=(W3+TV)/2;koyg(ok2,(m1[0],m1[1]-.12,.30),(z[0]*1.9,z[0]*1.2,z[0]*1.2),math.atan2(*(TV-W3)[[1,0]]))
