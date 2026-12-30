@@ -85,8 +85,8 @@ def kare(i):
         w=lambda c,g:math.exp(-((q-c)/g)**2);cek=max(sm(0,.16,q)*(1-sm(.42,.62,q)),sm(1.05,1.25,q)*(1-sm(1.6,1.85,q)));tik_=cek*math.sin(t*46);k1=(.57,0,.30,AZ0,EL0-1,3.10)
     elif n==1: anne='kos';ku['yaw']=-.72+.22*sm(.9,1.4,q);k0=(.10,.25,.46,-64,15,5.7);k1=(.32,.22,.46,-62,14,4.9)
     elif n==2:
-        anne='dur';g_=sm(0,.9,q)*(1-.55*sm(L*.55,L*.72,q));dn('el',dis(-.95+.66*g_,-.36,.62),0,99,1.15);ic('carpi',-.52,.50,L*.56,99,.8);ku.update(kulak=1.05,rol=.16+.05*math.sin(q*14));k0=(.18,.05,.44,-64,16,5.0);k1=(.20,.05,.44,-62,15,4.7)
-    elif n==3: cek=.55+.45*math.sin(q*6)**2;tik_=math.sin(t*50)*.8;ic('catlak',.42,-.12,.35,99,.7);k0=(.60,0,.44,-63,13,2.7);k1=(.66,0,.42,-61,12,2.2);ic('unlem',.68,.52,.55,99,.6)
+        anne='dur';g_=sm(0,.9,q)*(1-.55*sm(L*.55,L*.72,q));dn('el',dis(-.95+.66*g_,-.36,.62),0,99,1.15);ic('carpi',-.55,.43,L*.56,99,.65);ku.update(kulak=1.05,rol=.16+.05*math.sin(q*14));k0=(.18,.05,.44,-64,16,5.0);k1=(.20,.05,.44,-62,15,4.7)
+    elif n==3: cek=.55+.45*math.sin(q*6)**2;tik_=math.sin(t*50)*.8;ic('catlak',.42,-.12,.35,99,.7);k0=(.60,0,.44,-63,13,2.7);k1=(.66,0,.42,-61,12,2.2)
     elif n==4:
         kes=L*.40
         if q<kes: ic('mavi',-.05,.52,.05,99,1.25);ic('tik',.36,.62,.32,99,.55);ic('carpi',.42,-.20,.95,99,.75);k0=(.78,0,.40,-64,22,3.9);k1=(.84,0,.38,-62,21,3.5)
@@ -101,7 +101,7 @@ def kare(i):
         if q>kes:
             anne='dur';k0=(.42,.10,.50,-63,16,4.7);k1=(.45,.10,.50,-62,15,4.9);
             v=q-kes;yapisik=False;serbest=sm(0,.28,v);yas_v=False;kas=0;ku.update(tit=0,kulak=.95-.9*sm(0,.4,v),pit=.12-.25*sm(0,.3,v),yaw=-.72+.25*sm(.2,.6,v),rol=.16*(1-sm(0,.5,v)));yer=dis(-.16*sm(0,.4,v),0,.16*max(0,math.sin(math.pi*min(v/.42,1))));pufs.append((a+kes,dis(.70,-.1,.42)));ic('kalp1',.66,.62,kes+.35,99,.7);ic('kalp2',-.72,.66,kes+.55,99,.55);tik_=math.exp(-v*6)*math.sin(v*40)*1.5
-    elif n==8: metal=False;sog=.25+.30*sm(0,1.2,q);wet=True;goz_a=.72;yon=YON+.05;ku.update(tit=1.9,kulak=1.,yaw=.05,pit=.20,rol=.06*math.sin(q*5),h=.15);ic('unlem',.62,.42,.25,99,.8);k0=(.10,0,.46,-61,14,3.9);k1=(.14,0,.47,-59,12,3.3)
+    elif n==8: metal=False;sog=.25+.30*sm(0,1.2,q);wet=True;goz_a=.72;yon=YON+.05;ku.update(tit=1.9,kulak=1.,yaw=.05,pit=.20,rol=.06*math.sin(q*5),h=.15);ic('unlem',.80,.20,.25,99,.55);k0=(.10,0,.46,-61,14,3.9);k1=(.14,0,.47,-59,12,3.3)
     elif n==9:
         kr=0;yer=EV+np.array([0,0,.10]);yon=YON+.80;havlu=True;wet=q<L*.5;sog=.30*(1-sm(.2,L*.8,q));kas=1 if u<.5 else 0;ku.update(tit=.5*(1-u),kulak=.7-.5*u,h=.2,yaw=-.62+.10*math.sin(q*9)*(1-sm(.9,1.3,q)),pit=.10,rol=.10*math.sin(q*9)*(1-sm(.9,1.3,q)))
         KON_='yatak';dn('yatak',OD+Vector(yn(-.03,0)),-1);dn('soba',OD+Vector(yn(-.95,.62)),-1,99,.95,(KOY-.25,0));dn('tel',OD+Vector(yn(.34,-.66,.02)),L*.60,99,1.05,(KOY,0));k0=(0,.10,.55,-62,17,4.4);k1=(.0,-.10,.60,-58,15,4.7)
@@ -110,12 +110,12 @@ def kare(i):
     else:
         kas=0;yas_v=False;sog=0;ku.update(tit=0,kulak=.15,pit=.12,yaw=-.45,rol=0,h=.6);kr=.55
         if n==11:
-            g_=sm(.55,.80,q);metal=g_<1;KON_=1-g_;ic('carpi',.42,-.02,.12,.72,.8);pl=.85;ic('tik',.64,.56,1.35,99,.62);ku.update(pit=.22,yaw=-.35-.2*sm(.8,1.2,q));k0=(.60,0,.42,-64,18,4.6);k1=(.66,0,.42,-62,17,4.2)
+            g_=sm(.55,.80,q);metal=g_<1;KON_=1-g_;ic('carpi',.42,-.02,.12,.72,.8);pl=.85;ic('tik',.68,.44,1.35,99,.55);ku.update(pit=.22,yaw=-.35-.2*sm(.8,1.2,q));k0=(.60,0,.42,-64,18,4.6);k1=(.66,0,.42,-62,17,4.2)
         elif n==12:
             pl=-1;anne='otur';lp=.5+.5*math.sin(q*13);g_=sm(.05,.35,q)*(1-sm(L*.66,L*.78,q));ku.update(h=.45,pit=lerp(.0,.42,g_)+.05*lp*g_,yaw=-.42,kulak=.05);kd=np.array([.06*g_,0,-.14*g_]);serbest=('ic',g_*(.35+.65*lp)) if g_>.3 else None;ic('kalp1',.66,.62,.5,99,.7);ic('kalp2',-.70,.72,.9,99,.55);ic('tik',.52,.05,L*.72,99,.6);k0=(.42,.20,.52,-64,17,5.0);k1=(.45,.18,.50,-61,15,4.5)
         elif n==13:
-            pl=-1;buzlu=True;w_=q-.95;kas=1 if q>.95 else 0;ku.update(h=.6,yaw=-.45,pit=.30-.30*sm(.90,1.02,q),kulak=.15+.8*sm(.92,1.02,q));yer=dis(-.05*sm(.9,1.1,q),0,.09*math.exp(-((w_-.12)/.08)**2));ic('gunes',-.76,.60,.05,99,.52);ic('unlem',.55,.34,.98,99,.8);k0=(.52,0,.46,-64,18,4.8);k1=(.62,0,.44,-62,22,4.25)
-        elif n==14: dk=.10;ku.update(yaw=-.45,pit=.05);akis=(sm(L*.32,L*.50,q),'temiz') if q>L*.25 else None;ic('tik',.52,.60,.75,99,.7);k0=(.62,0,.50,-64,19,4.9);k1=(.70,0,.50,-62,18,4.5)
+            pl=-1;buzlu=True;w_=q-.95;kas=1 if q>.95 else 0;ku.update(h=.6,yaw=-.45,pit=.30-.30*sm(.90,1.02,q),kulak=.15+.8*sm(.92,1.02,q));yer=dis(-.05*sm(.9,1.1,q),0,.09*math.exp(-((w_-.12)/.08)**2));ic('gunes',-.76,.60,.05,99,.52);ic('unlem',.70,.20,.98,99,.58);k0=(.52,0,.46,-64,18,4.8);k1=(.62,0,.44,-62,22,4.25)
+        elif n==14: dk=.10;ku.update(yaw=-.45,pit=.05);akis=(sm(L*.32,L*.50,q),'temiz') if q>L*.25 else None;ic('tik',.72,.47,.75,99,.5);k0=(.62,0,.50,-64,19,4.9);k1=(.70,0,.50,-62,18,4.5)
         elif n==15:
             g_=sm(1.55,L-.45,q);kr=1;y_=-1.05*(1-min(q/1.6,1));yer=dis(y_,0);yur=(y_+1.05);ykat=1-sm(1.35,1.62,q);ku={k:lerp(dict(h=.8,tit=0,kulak=.15,yaw=-.30,pit=.05,rol=0)[k],KU0[k],g_) for k in KU0};kd=kd*g_;sog=.14*g_;kas=1 if q>L-.5 else 0;yas_v=q>L-.12;serbest=None;yapisik=q>L-.50;serbest=('uzan',sm(L-.50,L-.20,q)) if yapisik else None;k0=(.15,0,.34,-64,16,5.2);gk=sm(0,L-.1,q);erime=1-sm(L-.24,L-.06,q)
     if n in(5,6,7,11,12,13,14,2) and not uyku: ku['yaw']+=.05*math.sin(t*1.3);ku['rol']+=.03*math.sin(t*1.6+2)
