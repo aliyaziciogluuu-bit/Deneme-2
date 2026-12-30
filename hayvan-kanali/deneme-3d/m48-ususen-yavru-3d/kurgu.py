@@ -119,6 +119,10 @@ CUT0=Z[1]*.56;DUS=.42;ORAN8=.45
 os.makedirs(OUT,exist_ok=True)
 for m in bpy.data.materials: m.cycles.emission_sampling='NONE'
 W.cycles.sampling_method='NONE'
+# karıncalanmayı bitirir: yüzeyler birbirine rastgele ışın sektirmez
+for o in bpy.data.objects:
+    if o.type!='LIGHT': o.visible_diffuse=False;o.visible_glossy=False
+S.cycles.use_adaptive_sampling=False
 import time
 if __name__=='__main__' and not os.environ.get('DENE'):
     for i in KARE:

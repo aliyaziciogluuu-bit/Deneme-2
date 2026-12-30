@@ -21,6 +21,8 @@ bos('oda',topla(b),OD)
 # ---------- DIŞARISI ----------
 b=set(bpy.data.objects);random.seed(7);ek=open(BU+'/ilk_kare.py').read()
 exec("# kar zemin"+ek.split("# kar zemin")[1].split("# kedi: büzülmüş")[0])
+for y_,x_,r_ in((.0,.33,.15),(.17,.27,.13),(-.17,.27,.13)):   # patileri örten kar tümseği
+    v_=K.rot(math.radians(-58))@np.array([x_,y_,0]);kure(r_,(v_[0],v_[1],.035),duz('F8FCFF') if 'F8FCFF' in M else duz('F8FCFF'),0,(1.1,1.3,.42))
 # ---------- VÜCUT İÇİ ----------
 duzlem(14,14,tuple(IC+Vector((0,2.5,0))),isik('16243F'),(math.pi/2,0,0))
 exec("# --- kedi ---"+src.split("# --- kedi ---")[1].split("# --- hareket ---")[0].replace("toon(n,l,pr);return m","sg=n.new('ShaderNodeValue');sg.name='SOG';x=n.new('ShaderNodeMix');x.data_type='RGBA';l.new(sg.outputs[0],x.inputs[0]);l.new(pr,x.inputs[6]);x.inputs[7].default_value=lin('6E93D6');toon(n,l,x.outputs[2]);return m"))

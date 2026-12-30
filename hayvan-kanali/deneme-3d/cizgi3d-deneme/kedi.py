@@ -30,6 +30,15 @@ def ik(h,f,l1,l2,yon):
     h=np.array(h,float);f=np.array(f,float);d=f-h;L=np.linalg.norm(d);L2=min(L,(l1+l2)*.999);a=(l1*l1-l2*l2+L2*L2)/(2*L2);b=np.sqrt(max(l1*l1-a*a,0));u=d/L
     s=np.array([yon,0,0.]);s-=u*(s@u);s/=np.linalg.norm(s)+1e-9
     return h+u*a+s*b
+def puruzsuz(v,f,tur=12):
+    # kıymık üçgenleri yok eder: hacmi koruyan (Taubin) yumuşatma
+    from scipy.sparse import coo_matrix,diags
+    e=np.concatenate([f[:,[0,1]],f[:,[1,2]],f[:,[2,0]]]);n=len(v)
+    M=coo_matrix((np.ones(len(e)*2,np.float32),(np.r_[e[:,0],e[:,1]],np.r_[e[:,1],e[:,0]])),shape=(n,n)).tocsr();M.data[:]=1
+    M=diags(1/np.maximum(np.asarray(M.sum(1)).ravel(),1))@M
+    for _ in range(tur):
+        for k in(.55,-.57): v=v+k*(M@v-v)
+    return v
 def kur(poz,vox=.013):
     """poz: ayak(4x3: ön sol, ön sağ, arka sol, arka sağ), govde_z, egim, kafa_c, kafa_R, kuyruk (nx3), kulak"""
     lo=np.array([-1.25,-.75,-.03]);hi=np.array([1.05,.62,2.12])
@@ -61,28 +70,28 @@ def kur(poz,vox=.013):
         return D,body,n,bel,tl,tt,h,ph,ek
     # kaba örgüde uzak hücreleri atla
     c=4;Gc=G[::c,::c,::c];Dc=alan(Gc);D=np.full(G.shape[:3],1.,np.float32)
-    up=np.kron(Dc,np.ones((c,c,c)))[:G.shape[0],:G.shape[1],:G.shape[2]];m=np.abs(up)<vox*c*1.8+.012
+    up=np.kron(Dc,np.ones((c,c,c)))[:G.shape[0],:G.shape[1],:G.shape[2]];m=np.abs(up)<vox*c*2.4+.03
     D[m]=alan(G[m]);D[~m]=np.sign(up[~m])*.2
-    v,f,nn,_=marching_cubes(D,0);v=v*vox+lo
+    v,f,nn,_=marching_cubes(D,0);v=puruzsuz(v*vox+lo,f)
     D,body,neck,bel,tl,tt,h,ph,ek=alan(v,True)
-    parts=np.stack([np.minimum(body,neck+.01)]+bel+[tl,h],-1);w=parts.argmin(-1)
+    parts=np.stack([np.minimum(body,neck+.01)]+bel+[tl,h],-1);w=parts.argmin(-1);yk=np.exp(-(parts-parts.min(-1,keepdims=True))/.012);yk/=yk.sum(-1,keepdims=True);CZ=np.full(parts.shape,-1.);BZ=np.full(parts.shape,-1.)
     N=len(v);cz=np.full(N,-1.);bz=np.full(N,-1.);pe=np.full(N,-1.)
     gz=poz['gz'];x,y,z=v.T
     # gövde
-    m=w==0;u=x+.05*np.sin(9*np.abs(y)+1);cz[m]=(np.minimum(np.sin(u*30)-.45,(z-gz-.02+.05*np.sin(u*15))*7))[m]
-    bz[m]=np.maximum(.17-np.linalg.norm((v-[.42,0,gz-.06])*[1,1,.62],axis=1),(-(z-gz)-.165))[m]*6
+    u=x+.05*np.sin(9*np.abs(y)+1);CZ[:,0]=np.minimum(np.sin(u*30)-.45,(z-gz-.02+.05*np.sin(u*15))*7)
+    BZ[:,0]=np.maximum(.17-np.linalg.norm((v-[.42,0,gz-.06])*[1,1,.62],axis=1),(-(z-gz)-.165))*6
     for i in range(4):
-        m=w==1+i;f0=poz['ayak'][i];hz=z-f0[2];bz[m]=((.105 if i<2 else .115)+.012*np.sin(x*40)-hz)[m]*8
-        cz[m]=np.minimum(np.sin(hz*46+(.9 if i<2 else 0))-.55,(hz-.17)*8)[m]
-    m=w==5;cz[m]=np.minimum(np.sin(tt*30)-.25,(.80-tt)*8)[m];bz[m]=((tt-.84)*8)[m]
+        f0=poz['ayak'][i];hz=z-f0[2];BZ[:,1+i]=((.105 if i<2 else .115)+.012*np.sin(x*40)-hz)*8
+        CZ[:,1+i]=np.minimum(np.sin(hz*46+(.9 if i<2 else 0))-.55,(hz-.17)*8)
+    CZ[:,5]=np.minimum(np.sin(tt*30)-.25,(.80-tt)*8);BZ[:,5]=(tt-.84)*8
     m=w==6;X,Y,Z=ph.T;aY=np.abs(Y)
     aln=np.maximum(.020-np.abs(aY-.0)-.0,.017-np.abs(aY-.085-.25*(Z-.15)))
     aln=np.minimum(aln*40,(Z-.125-aY*.25)*12);aln=np.minimum(aln,(.255-Z)*30)
     yan=np.maximum(.013-np.abs(Z+.03-.35*(aY-.25)),.013-np.abs(Z+.10-.25*(aY-.25)))*45;yan=np.minimum(yan,(aY-.235)*14);yan=np.minimum(yan,(X+.10)*12)
     ark=np.minimum(np.sin(Z*34)-.5,(-.04-X)*10)
-    cz[m]=np.maximum(np.maximum(aln,yan),ark)[m]
+    CZ[:,6]=np.maximum(np.maximum(aln,yan),ark)
     agz=1-np.sqrt((aY/.135)**2+((Z+.125)/.085)**2);serit=np.minimum((.030-.12*np.maximum(Z+.05,0)-aY)*12,(.13-Z)*8)
-    bz[m]=np.where(X>.05,np.maximum(agz*2,serit),-1)[m]
+    BZ[:,6]=np.where(X>.05,np.maximum(agz*2,serit),-1);cz=(np.clip(CZ,-.6,.6)*yk).sum(-1);bz=(np.clip(BZ,-.6,.6)*yk).sum(-1)
     kk=poz['kulak'];ey=.175+(.07+.09*kk)*np.clip((Z-.17)/.29,0,1);ic=np.minimum((.068*(1-np.clip((Z-.2)/.215,0,1))-np.abs(aY-ey))*30,(Z-.205)*20);ic=np.minimum(ic,(X+.03+.10*kk*np.clip((Z-.17)/.29,0,1))*60)
     pe[m]=ic[m]
     return v,f,cz,bz,pe
