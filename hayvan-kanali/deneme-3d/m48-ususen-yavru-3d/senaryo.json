@@ -29,7 +29,7 @@
      "yazi": "Az önce onu tehlikeye attın."
     },
     {
-     "yazi": "Çünkü buz gibi bir beden mamayı sindiremez."
+     "yazi": "Neden mi? Buz gibi bir beden mamayı sindiremez."
     },
     {
      "yazi": "Yutması da zayıflar; mama ciğerine kaçabilir."
@@ -129,6 +129,66 @@
      0.8
     ],
     "ofs": 1.6,
+    "sure": 1.8,
+    "boy": 80
+   },
+   {
+    "cumle": 2,
+    "tur": "yazi",
+    "e": "MİDE DURDU ❄️",
+    "xy": [
+     0.5,
+     0.16
+    ],
+    "ofs": 1.2,
+    "sure": 2,
+    "boy": 88
+   },
+   {
+    "cumle": 3,
+    "tur": "yazi",
+    "e": "CİĞER ⚠️",
+    "xy": [
+     0.5,
+     0.16
+    ],
+    "ofs": 1.6,
+    "sure": 1.8,
+    "boy": 96
+   },
+   {
+    "cumle": 4,
+    "tur": "yazi",
+    "e": "1. ÖNCE ISI 🔥",
+    "xy": [
+     0.5,
+     0.8
+    ],
+    "ofs": 0.7,
+    "sure": 1.4,
+    "boy": 88
+   },
+   {
+    "cumle": 8,
+    "tur": "yazi",
+    "e": "2. SONRA SÜT MAMASI 🍼",
+    "xy": [
+     0.5,
+     0.8
+    ],
+    "ofs": 0.3,
+    "sure": 2,
+    "boy": 76
+   },
+   {
+    "cumle": 7,
+    "tur": "yazi",
+    "e": "VETERİNERİ ARA 📞",
+    "xy": [
+     0.5,
+     0.8
+    ],
+    "ofs": 1.3,
     "sure": 1.8,
     "boy": 80
    }

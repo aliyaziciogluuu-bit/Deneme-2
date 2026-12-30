@@ -118,7 +118,11 @@ for i in range(5):
     e=bos('bz',topla(e0));e.location=(-.16+.24*math.cos(i*1.257+.3),Y0-.12,.43+.21*math.sin(i*1.257+.3));buz.append(e)
 organ=bos('organ',topla(b),IC)
 # puf havuzu
-puf=[(kure(1,(0,0,0),isik('FFFDF7'),.05),2*math.pi*i/14+random.uniform(-.15,.15),random.uniform(.10,.19),random.uniform(0,.45)) for i in range(14)]
+puf=[(kure(1,(0,0,0),duz('FFFFFF'),.035),2*math.pi*i/14+random.uniform(-.15,.15),random.uniform(.10,.19),random.uniform(0,.45)) for i in range(14)]
+# açılış olayı: saçaktan kafaya düşen kar topağı
+topak=bos('topak',[]);b=set(bpy.data.objects)
+for x,z,q in[(0,0,.15),(.11,.03,.10),(-.12,.02,.11),(.03,.10,.10)]: kure(q,(0,x,z),duz('F8FCFF'),.011)
+for o in topla(b): o.parent=topak
 # yağan kar (dışarıda) — düşer ve 3 sn'de döner: son kare = ilk kare
 cd0=np.array([.42,-.86,.30]);cd0/=np.linalg.norm(cd0);kc0=np.array([0,0,.05]);YRd=K.rot(math.radians(-58));hed0=kc0+YRd@np.array([.22,0,.40]);cp0=hed0+3.55*cd0
 rt=np.cross(cd0,[0,0,1]);rt/=np.linalg.norm(rt);up=np.cross(rt,cd0);kar=[]

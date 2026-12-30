@@ -1,13 +1,14 @@
 """Çizgi 3D kedi yavrusu: her karede uzaklık alanından (SDF) yeniden örülen tek parça beden."""
 import numpy as np
 from skimage.measure import marching_cubes
+def boy(v): return np.sqrt(np.einsum('...i,...i->...',v,v))
 def smin(a,b,k):
     h=np.clip(.5+.5*(b-a)/k,0,1); return b*(1-h)+a*h-k*h*(1-h)
 def cone(p,a,b,ra,rb):
-    a=np.asarray(a,float);b=np.asarray(b,float);d=b-a;t=np.clip(((p-a)@d)/(d@d+1e-9),0,1)
-    return np.linalg.norm(p-a-t[...,None]*d,axis=-1)-(ra+(rb-ra)*t),t
+    a=np.asarray(a,p.dtype);b=np.asarray(b,p.dtype);d=b-a;t=np.clip(((p-a)@d)/(d@d+1e-9),0,1)
+    return boy(p-a-t[...,None]*d)-(ra+(rb-ra)*t),t
 def elip(p,c,r):
-    q=(p-np.asarray(c))/np.asarray(r); n=np.linalg.norm(q,axis=-1); return (n-1)*min(r)
+    q=(p-np.asarray(c))/np.asarray(r); n=boy(q); return (n-1)*min(r)
 def rot(yaw=0,pitch=0,roll=0):
     c,s=np.cos,np.sin
     Z=np.array([[c(yaw),-s(yaw),0],[s(yaw),c(yaw),0],[0,0,1]]);Y=np.array([[c(pitch),0,s(pitch)],[0,1,0],[-s(pitch),0,c(pitch)]]);X=np.array([[1,0,0],[0,c(roll),-s(roll)],[0,s(roll),c(roll)]])
@@ -60,7 +61,7 @@ def kur(poz,vox=.013):
         return D,body,n,bel,tl,tt,h,ph,ek
     # kaba örgüde uzak hücreleri atla
     c=4;Gc=G[::c,::c,::c];Dc=alan(Gc);D=np.full(G.shape[:3],1.,np.float32)
-    up=np.kron(Dc,np.ones((c,c,c)))[:G.shape[0],:G.shape[1],:G.shape[2]];m=np.abs(up)<vox*c*2.2+.03
+    up=np.kron(Dc,np.ones((c,c,c)))[:G.shape[0],:G.shape[1],:G.shape[2]];m=np.abs(up)<vox*c*1.8+.012
     D[m]=alan(G[m]);D[~m]=np.sign(up[~m])*.2
     v,f,nn,_=marching_cubes(D,0);v=v*vox+lo
     D,body,neck,bel,tl,tt,h,ph,ek=alan(v,True)
