@@ -692,3 +692,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 30.12.2026 01:05 — Bilgi Shorts rakip taraması (ücretsiz): kanal/veri/bilgi_shorts_patlayanlar_2026-12-30.md. Ana bulgu: 'Asla/Sakın + günlük nesne + içeride ne oluyor' ve çizgi 3D kalıbı.
 - 30.12.2026 01:09 — bru3D 34 Mn ve say3D 10 Mn Shorts'ları incelendi (20 kredi). İskelet: yanlış güven → 'ama' zinciri → sahte bitiş → döngü; süre ≈160 sn.
 - 30.12.2026 01:39 — Çizgi 3D deneme bitti (deneme-3d/cizgi3d-deneme, 5 sn, 0 $; bpy 5.3.1, %75 boyda 150 kare ≈19 dk). Kanal sahibinin beğenisi bekleniyor. Bilinen kusur: kulak içinde ince çizik, son sahnede kulak kenarı pürüzlü.
+- 30.12.2026 08:28 — ÖNERİ: 'Üşüyen yavru kediyi sakın hemen besleme' çizgi 3D ≈60 sn (deneme-3d/m48-ususen-yavru-3d/konu.md, ilk_kare.jpg). Onay bekliyor.

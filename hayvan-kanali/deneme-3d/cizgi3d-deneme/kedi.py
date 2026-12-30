@@ -16,12 +16,12 @@ def kafa(p,kulak=0.):
     d=elip(p,(0,0,0),(.27,.315,.265))
     ay=np.abs(p[...,1]); q=np.stack([p[...,0],ay,p[...,2]],-1)
     d=smin(d,elip(q,(.06,.17,-.09),(.18,.16,.14)),.08)
-    d=smin(d,elip(q,(.255,.05,-.10),(.075,.075,.06)),.035)
-    d=smin(d,elip(p,(.225,0,-.165),(.06,.06,.045)),.04)
+    d=smin(d,elip(q,(.255,.05,-.10),(.075,.075,.06)),.055)
+    d=smin(d,elip(p,(.225,0,-.165),(.06,.06,.045)),.07)
     e=q.copy(); e[...,0]=(e[...,0]+.02)*2.3
     k=kulak
     e1,_=cone(e,(0,.175,.17),(-.10*k*2.3,.245+.09*k,.46-.10*k),.115,.018); e1=e1*.6
-    return smin(d,e1,.035)
+    return smin(d,e1,.075)
 def yuzey(y,z,kulak=0.):
     xs=np.linspace(.6,0,1200);P=np.stack([xs,np.full_like(xs,y),np.full_like(xs,z)],-1)
     return xs[np.argmax(kafa(P)<0)]
@@ -31,7 +31,7 @@ def ik(h,f,l1,l2,yon):
     return h+u*a+s*b
 def kur(poz,vox=.013):
     """poz: ayak(4x3: ön sol, ön sağ, arka sol, arka sağ), govde_z, egim, kafa_c, kafa_R, kuyruk (nx3), kulak"""
-    lo=np.array([-1.25,-.55,-.03]);hi=np.array([1.05,.62,2.12])
+    lo=np.array([-1.25,-.75,-.03]);hi=np.array([1.05,.62,2.12])
     ax=[np.arange(lo[i],hi[i],vox) for i in range(3)]
     G=np.stack(np.meshgrid(*ax,indexing='ij'),-1).astype(np.float32)
     def alan(p,ayri=False):
@@ -46,8 +46,8 @@ def kur(poz,vox=.013):
             if i<2: h=B+[.02,s*.105,-.05];k=ik(h,f+[0,0,.05],.19,.20,-1);r=(.095,.066,.060)
             else: h=A+[.0,s*.115,-.02];k=ik(h,f+[0,0,.05],.20,.21,1);r=(.135,.085,.062)
             a,_=cone(p,h,k,r[0],r[1]);b,_=cone(p,k,f+[0,0,.06],r[1],r[2]);l=smin(a,b,.03)
-            pw=elip(p,f+[.035,0,.05],(.095,.074,.055));l=smin(l,pw,.03)
-            bel.append(l);D=smin(D,l,.045)
+            pw=elip(p,f+[.035,0,.05],(.095,.074,.055));l=smin(l,pw,.05)
+            bel.append(l);D=smin(D,l,.075)
         T=poz['kuyruk'];tl=None;tt=None
         for j in range(len(T)-1):
             u0,u1=j/(len(T)-1),(j+1)/(len(T)-1);r=lambda u:.058+.018*np.sin(u*np.pi)*1.0
