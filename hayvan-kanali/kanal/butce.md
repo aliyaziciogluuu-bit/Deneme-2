@@ -289,3 +289,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 29.12.2026 22:40 — T12 yumak seslendirme (Gemini TTS, 4 deneme): tahminî ≈0,02 $ (onay sınırı 0,05 $). Görüntü ve müzik ücretsiz.
 - 29.12.2026 23:22 — T12 yumak ilk cümle yeniden seslendirme (3 deneme): tahminî <0,01 $; toplam ≈0,03 $ (onay sınırı 0,05 $).
 - 30.12.2026 01:09 — vidIQ: 2 Shorts incelemesi, 20 kredi (onaylı).
+| 30.12.2026 13:22 | m48 üşüyen yavru | seslendirme (Gemini TTS, 1 kayıt) | ≈0,03 $ (onay ≤0,08 $) |

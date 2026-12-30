@@ -73,6 +73,10 @@ def kur(poz,vox=.013):
     up=np.kron(Dc,np.ones((c,c,c)))[:G.shape[0],:G.shape[1],:G.shape[2]];m=np.abs(up)<vox*c*2.4+.03
     D[m]=alan(G[m]);D[~m]=np.sign(up[~m])*.2
     v,f,nn,_=marching_cubes(D,0);v=puruzsuz(v*vox+lo,f)
+    for _ in range(2):   # gerçek yüzeye oturt: kenar çizgisi kareden kareye titremez
+        h=.004;d0=alan(v);g=np.stack([alan(v+np.eye(3)[k]*h)-d0 for k in range(3)],-1)/h
+        st=d0/np.maximum((g*g).sum(-1),.05);v=v-np.clip(st,-vox*.6,vox*.6)[:,None]*g
+    v=puruzsuz(v,f,4)
     D,body,neck,bel,tl,tt,h,ph,ek=alan(v,True)
     parts=np.stack([np.minimum(body,neck+.01)]+bel+[tl,h],-1);w=parts.argmin(-1);yk=np.exp(-(parts-parts.min(-1,keepdims=True))/.012);yk/=yk.sum(-1,keepdims=True);CZ=np.full(parts.shape,-1.);BZ=np.full(parts.shape,-1.)
     N=len(v);cz=np.full(N,-1.);bz=np.full(N,-1.);pe=np.full(N,-1.)

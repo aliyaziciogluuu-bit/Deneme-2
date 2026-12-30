@@ -86,7 +86,7 @@ def kare(i):
         if ad in('carpi','tik'): h_=yn(.62,-.52) if n==8 else yn(-.2,.05);e.location.x=OD.x+h_[0];e.location.y=h_[1]
         if ad=='damla': h_=yn(.1,-.05);e.location.x=OD.x+h_[0];e.location.y=h_[1]
         if ad not in('unlem','kalp1','kalp2','damla','carpi','tik') and s>.01: pufs.append((s,tuple(e.location-OD)))
-    for x in akrep: gizle(x,'saat' not in goster)
+    for x in akrep: gizle(x,'saat' not in goster or t<goster['saat'][0]+.03)
     if 'saat' in goster:
         for x,hz in zip(akrep,(1.,12.)): x.rotation_euler=(0,-(-u*2*math.pi/12*2*hz),KOY);x.location=ES['saat'].location+Vector((math.sin(KOY)*.075,-math.cos(KOY)*.075,0));x.scale=ES['saat'].scale
     v_=t-DUS;gizle(topak,not(disari and n==0 and -.30<v_<0))
@@ -95,7 +95,7 @@ def kare(i):
         if v_>=0: pufs.append((DUS,tuple(Vector(kafa+np.array([0,0,.26]))-OD)))
     et=[(t-s,p) for s,p in pufs if 0<=t-s<.6]
     for o,ac,r,z in puf:
-        if et: w,p=et[-1];d=(.16 if n==0 else .34)+.60*(1-(1-w/.6)**3);bb=r*(.45 if n==0 else .72)*min(w/.05,1)*(1-sm(.10,.5,w));o.hide_render=False;o.scale=(max(bb,1e-4),)*3;o.location=OD+Vector(p)+Vector((d*math.cos(ac),d*math.sin(ac),(.08+z+.3*w)*(.5 if n==0 else 1)))
+        if et: w,p=et[-1];d=(.16 if n==0 else .34)+.60*(1-(1-w/.6)**3);bb=r*(.45 if n in(0,9) else .72)*min(w/.05,1)*(1-sm(.10,.5,w));o.hide_render=False;o.scale=(max(bb,1e-4),)*3;o.location=OD+Vector(p)+Vector((d*math.cos(ac),d*math.sin(ac),(.08+z+.3*w)*(.5 if n==0 else 1)))
         else: o.hide_render=True
     # iç organlar
     gizle(organ,not icte)
