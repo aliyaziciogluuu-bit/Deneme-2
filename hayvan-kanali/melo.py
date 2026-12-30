@@ -205,6 +205,8 @@ def yazi_katmani(metin: str, boy: int) -> Image.Image:
     Emoji karakterleri renkli emoji yazı tipiyle ayrıca çizilir (Baloo emojiyi kutu gösterir)."""
     yol = pathlib.Path(__file__).resolve().parent / "fonts" / "Baloo2-ExtraBold.ttf"
     f = ImageFont.truetype(str(yol), boy)
+    sari = metin.startswith("§")  # 30.12: çözümün adı sarı etiketle, siyah konturla; zemin yok
+    metin = metin.lstrip("§")
     parca, i = [], 0
     while i < len(metin):  # emoji (ve ardından gelen U+FE0F) tek parça
         ch = metin[i]
@@ -224,11 +226,15 @@ def yazi_katmani(metin: str, boy: int) -> Image.Image:
     yuk = int(boy * 1.55)
     kat = Image.new("RGBA", (gen, yuk), (0, 0, 0, 0))
     d = ImageDraw.Draw(kat)
-    d.rounded_rectangle((0, 0, gen - 1, yuk - 1), radius=yuk // 2, fill=(0, 0, 0, 150))
+    if not sari:
+        d.rounded_rectangle((0, 0, gen - 1, yuk - 1), radius=yuk // 2, fill=(0, 0, 0, 150))
     x = boy // 2
     for k, t in parca:
         if k == "t":
-            d.text((x, int(boy * 0.12)), t, font=f, fill=(255, 255, 255, 255))
+            if sari:
+                d.text((x, int(boy * 0.12)), t, font=f, fill=(255, 214, 10, 255), stroke_width=max(5, boy // 9), stroke_fill=(20, 14, 10, 255))
+            else:
+                d.text((x, int(boy * 0.12)), t, font=f, fill=(255, 255, 255, 255))
             x += int(f.getlength(t))
         else:
             em = emoji(t, eb)

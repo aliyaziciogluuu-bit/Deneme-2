@@ -45,3 +45,10 @@ Kaynak: YouTube'un herkese açık arama ve kanal sayfaları (0 kredi, 0 $). 698 
 Ortak iskelet: yanlış güven → hemen sorun → 'ama' zinciri → her çözüm odaya eklenir (oda büyür) → 'artık her şey tamam' sahte bitiş → başlıktaki büyük tehlike → yarım cümleyle döngü.
 Bizden farkı: süre 24 sn yerine ≈160 sn; tek ders yerine 8 küçük ders. İzleyici tutma oranları bilinmiyor.
 Kullanım: iskelet alınır; metin, sahne, çizim ve konu sırası kopyalanmaz. Bilgiler kaynaktan doğrulanır (videodakiler doğrulanmadı).
+
+## Bizim çizgi 3D videolar ile ayrıntılı karşılaştırma (30.12.2026 23:33)
+Dayanak: bru3D TZrML7oGRI4 ve say3D 5iWX-4l6x70 (vidIQ izleme raporu + herkese açık 6 önizleme karesi); bizde m48 ve m49.
+- Aynı: çizgi 3D + siyah kontur, hatadan çözüme anlatım, puf ile gelen eşya, 1–2 kelimelik altyazı, ilk kareye dönen son, sahte mutlu son, çarpı/tik.
+- Kısmen: 'ama' zinciri (onlarda 8–10, m49'da 3), yakın kesit/bilgi grafiği, olay sesleri.
+- Farklı: süre (≈160 sn / 48 sn); çözüm sayısı (8–10 / 4); aydınlık pastel oda / koyu karlı duvar; gerçekçi oranlı hayvan, ince çizgi / iri başlı bebek yüz, kalın çizgi; yüksek köşeden geniş kadraj ve büyüyen oda / göz hizası yakın plan; sayılı etiketler (41 cm, 29 °C) / sayı yok; sarı etiketle çözüme ad verme / koyu şerit; sakin öğretici ton / dramatik ton.
+- Alınacak (kopya değil teknik): sarı çözüm etiketi, sayılı ölçü, zaman etiketi, büyüyen tek mekân, 6–8 sorun–çözüm.
