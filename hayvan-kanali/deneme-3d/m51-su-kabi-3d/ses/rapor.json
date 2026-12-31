@@ -51,9 +51,9 @@
   "not": "1. kayıttan alındı (large-v3 temiz duydu)"
  },
  "007": {
-  "yazi": "Geniş, sığ bir seramik kap aldın. Resmen misafir takımı!",
-  "duyulan": "Geniş, sığ bir seramik kapı aldın. Resmen misafir takımı.",
-  "hata": 1,
+  "yazi": "Geniş, sığ bir seramik kâse aldın. Resmen misafir takımı!",
+  "duyulan": "Geniş, sığ bir seramik kase aldın. Resmen misafir takımı.",
+  "hata": 0,
   "sure": 3.26,
   "uygun": true
  },

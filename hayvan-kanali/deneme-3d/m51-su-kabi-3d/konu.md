@@ -35,3 +35,4 @@ Görüntü planı: 2'de kenarda duran arabanın altından damla, suda gökkuşa�
 ## Konu kartı v3 (31.12.2026 00:27)
 1 ✅ yağmurda zehirli olabilecek suya dalan yavru · 2 ✅ sıçrayarak giriş, su sıçrar · 3 ✅ olay, 9 kelime · 4 ✅ "Peki neden içmedi?" · 5 ✅ 10 · 6 ✅ yalnız el ve terlik · 7 ✅ yağmur · 8 ✅ aynı yavru · 9 ✅ bağ 13, fedakârlık 3, güven 13, karşılık 14 · 10 ✅ 9'da kapı eklendi (denetçi şartı) · 11 ✅ hepsi 3D · 12 ✅ geri sarma ilk kareye döner · 13 ✅ çaresizlik + yasak, sır saklı
 - 31.12.2026 01:38: m51 1. taslak kanal sahibine gönderildi. Testler: 1 kalan (007 "kap aldın" → "kapı aldın" duyuluyor; ses ölçümünde ek ünlü yok, ulama). Yeniden seslendirme ve tam kalite çizim kararını bekliyor.
+- 31.12.2026 04:08: Kanal sahibi: "Eksikleri düzelt, sonra tam kalitede çiz". 8. cümle "seramik kâse" oldu, ölçer sol kenara dikey alındı, tam kalite çizim başladı.
