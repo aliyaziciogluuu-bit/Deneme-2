@@ -716,6 +716,7 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 |---|---|---|---|---|
 | 1,3 (30.12.2026 22:18) | 13 | %88,9 (≈9 gösterim, çok az) | yok | Shorts akışı 6, arama 5, göz atma 1, kanal 1; normal aralığın alt sınırında |
 | 3 (00:00) | | | | |
+| 12,5 (31.12 09:33, sahip ekranı) | 44 | görünmüyor | %62,7 (✓ normalin üstü/içi) | 2 beğeni, 1 yorum; son 10 videoda 5.; izlenme ve beğeni ↓ normalin altı; kanal 867 abone, 28 günde 130,1 B görüntüleme |
 | 24 (31.12 21:00) | | | | |
 - 30.12.2026 21:20 — m49 seslendirildi (sahip 'Evet, 0,08 $ harca, seslendir'): 16/16 cümle doğru (0 ve 6 kayıt 1, 9 tek, gerisi kayıt 2). '9: sıcağa al, veterineri ara' iki kayıtta da yanlış okundu → 'sıcak bir yere al. Veterineri ara!'. Son cümle tam cümle yapıldı (döngü kuralı 26.12). m48 21:08: 5 izlenme, normalin üstünde (4'e 1). Ders: 'al, vet…' gibi yutulan geçişler ayrı cümle yazılır.
 
