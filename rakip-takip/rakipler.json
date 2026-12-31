@@ -1,6 +1,41 @@
 {
-  "avludaki-komsular": {"dil": "tr", "rakipler": ["@zackdfilms", "@beluga1", "@turleralemi", "@arastirmaciningunlugu", "@YaVuZTyLeR", "@NaturalHabitatShorts", "@kirmizipencere", "@60saniyedee"]},
-  "zaman-kapsulu": {"dil": "tr", "rakipler": ["@chloevshistory", "@whatifscienceshow", "@nasilolurdu"]},
-  "evdeki-makine": {"dil": "tr", "rakipler": ["@Animagraffs", "@EngineeringMindset", "@BranchEducation", "@JaredOwen"]},
-  "dream-window": {"dil": "en", "rakipler": ["@CozyDreamWindow", "@calmedbynature", "@LofiGirl"]}
+  "avludaki-komsular": {
+    "dil": "tr",
+    "rakipler": [
+      "@zackdfilms",
+      "@beluga1",
+      "@turleralemi",
+      "@arastirmaciningunlugu",
+      "@YaVuZTyLeR",
+      "@NaturalHabitatShorts",
+      "@kirmizipencere",
+      "@60saniyedee"
+    ]
+  },
+  "zaman-kapsulu": {
+    "dil": "tr",
+    "rakipler": [
+      "@chloevshistory",
+      "@whatifscienceshow",
+      "@nasilolurdu"
+    ]
+  },
+  "evdeki-makine": {
+    "dil": "en",
+    "not": "29.12'de Rogue Frame Studio'ya (İngilizce anime kısa hikâye) dönüştü; eski ev aletleri rakipleri: @Animagraffs @EngineeringMindset @BranchEducation @JaredOwen",
+    "rakipler": [
+      "@SwordSpeed",
+      "@liltopanime",
+      "@AinzAnimation",
+      "@StarisleAnime"
+    ]
+  },
+  "dream-window": {
+    "dil": "en",
+    "rakipler": [
+      "@CozyDreamWindow",
+      "@calmedbynature",
+      "@LofiGirl"
+    ]
+  }
 }
