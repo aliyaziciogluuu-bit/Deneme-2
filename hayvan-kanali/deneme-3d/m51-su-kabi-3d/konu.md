@@ -47,3 +47,4 @@ Görüntü planı: 2'de kenarda duran arabanın altından damla, suda gökkuşa�
 - 31.12.2026 09:01: Son denetim ONAY (engel yok, kanca 8/10). Kâse sahnesi yeniden kadrajlandı (yavru bütün görünüyor, ölçer gövdeye binmiyor), ikon gölgeleri kaldırıldı.
 - Ekrandaki "YABAN KEDİSİNDE AV ↔ SU" kaynağı: https://www.cats.org.uk/cats-blog/behaviour-focus-drinking-water ("African wildcats also eat and drink in different locations to avoid contaminating their water source").
 - Ders: aynı görsel işaret (yeşil duman) iki ayrı anlamda kullanılmasın; başlık ilk cümleyi tekrarlamasın.
+- 31.12.2026 09:26: Son video (`m51_son.mp4`) kuruldu, bütün testler geçti (15/15), kanal sahibine gönderildi. Bekleyen: başlık onayı ("Kedinin Su Kabını SAKIN Buraya Koyma!"), yayın tarihi.
