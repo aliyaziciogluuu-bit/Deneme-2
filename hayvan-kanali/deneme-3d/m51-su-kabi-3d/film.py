@@ -210,7 +210,7 @@ def kare(i):
     sal=lambda c,g,f=16,A=.32:A*math.exp(-((q-c)/g)**2)*math.sin((q-c)*f)   # hayır diye baş sallama
     uz=lambda p,y,r=.66:np.array(p,float)-r*ile(y)   # kabın arkasındaki duruş
     if n==0:
-        bas=BB;koyg(kaplar,(0,0,0));koyg(lek,(0,0,0));g=sm(.35,1.5,q);yer=arr(.02,-.02,.03*(1-g));yon=Y0_
+        bas=BB;koyg(kok,(.49,-.50,.05),(.9,.9,.95+.18*math.sin(t*5)),math.radians(30));koyg(kaplar,(0,0,0));koyg(lek,(0,0,0));g=sm(.35,1.5,q);yer=arr(.02,-.02,.03*(1-g));yon=Y0_
         ku=dict(h=1.-.25*g,tit=1,kulak=.95,yaw=.25-.12*g,pit=.02+.30*g,rol=.12*(1-g)+.05*math.sin(q*5)*g,kas=1,agz=1,yasv=1,sog=.16,yuru=.08+.52*sm(0,.55,q)+.62*sm(1.7,2.3,q),kirpma=q>1)
         yer=yer+ile(yon)*(.10*sm(0,.5,q)+.16*sm(1.7,2.3,q));sp=[(-.18,0),(-.10,1),(.42,0),(.50,1),(2.05,0),(2.2,1)];k0=(.04,-.06,.36,-60,31,3.55);k1=(.08,-.16,.34,-58,28,3.05)
         if u>.62: u=(u-.62)/.38;k0=(-.08,.25,.36,-62,27,4.6);k1=(-.06,.18,.36,-61,26,4.35)
@@ -218,9 +218,9 @@ def kare(i):
         bas=BB
         if u<.52: koyg(arb,(1.45,.95,0));k0=(1.05,-.45,.42,-72,13,3.7);k1=(1.10,-.50,.38,-70,12,3.2);u/=.52;w=(q*1.7)%1;gizle(dmy,False);dmy.location=Vector(BB+arr(1.18,-.46,.30-.26*max(0,(w-.25)/.75)**2));dmy.scale=(min(1,w/.25+.05),)*3;ic('unlem',.62,.42,.45,99,.62);hal[0].location=Vector(BB+arr(1.18,-.46,.035));gizle(hal[0],False);hal[0].scale=(.2+.7*w,)*3
         else:
-            v=(u-.52)/.48;koyg(lek,(0,0,0));koyg(kaplar,(0,0,0));yer=arr(.12,-.10,0);yon=Y0_;ku=dict(h=.55,tit=1,kulak=.8,yaw=.12,pit=.34+.16*v,kd=(.0,0,-.09-.05*v),kas=1,sog=.16,kirpma=False);u=v;k0=(.30,-.36,.40,-58,27,3.1);k1=(.32,-.38,.39,-57,26,2.85);ic('kuru',.55,-.30,L*.52+.12,99,.85)
+            v=(u-.52)/.48;koyg(kok,(.56,-.52,.05),(.8,.8,.50+.10*math.sin(t*5)),math.radians(30));koyg(lek,(0,0,0));koyg(kaplar,(0,0,0));yer=arr(.12,-.10,0);yon=Y0_;ku=dict(h=.55,tit=1,kulak=.8,yaw=.12,pit=.34+.16*v,kd=(.0,0,-.09-.05*v),kas=1,sog=.16,kirpma=False);u=v;k0=(.30,-.36,.40,-58,27,3.1);k1=(.32,-.38,.39,-57,26,2.85);ic('kuru',.55,-.30,L*.52+.12,99,.85)
     elif n==2:
-        bas=BB;koyg(lek,(0,0,0));koyg(kaplar,(0,0,0));yer=arr(.10,-.08,0);yon=Y0_;g=sm(.10,.60,q);r=sm(.55,.85,q)
+        bas=BB;koyg(kok,(.49,-.50,.05),(.9,.9,.95+.18*math.sin(t*5)),math.radians(30));koyg(lek,(0,0,0));koyg(kaplar,(0,0,0));yer=arr(.10,-.08,0);yon=Y0_;g=sm(.10,.60,q);r=sm(.55,.85,q)
         ku=dict(h=.55+.25*r,tit=1-r,kulak=.8-.65*r,yaw=.12+.30*r,pit=.50-.55*r,kd=(.0,0,-.14+.07*r),kas=int(q<.8),agz=int(q>.75),sog=.16*(1-r),kirpma=False)
         koyg(sem,(.62+1.6*(1-g),.10+.25*(1-g),.30+.10*math.exp(-q*3)*math.sin(q*18)));sem.rotation_euler=(0,-.30+.30*(1-g),0);koyg(ter,(1.14+1.5*(1-g),.10+.2*(1-g),.10*abs(math.sin(q*13))*(1-g)),1.,-.5)
         yagis_ort=(arr(.30,0),1.0) if g>.7 else None;k0=(.30,-.02,.62,-62,15,5.0);k1=(.32,-.02,.64,-61,14,4.7)
@@ -253,12 +253,12 @@ def kare(i):
         koyg(tuv,TVG);koyg(kdar,W2);yer=uz(W2,YK,.50);g=sm(.10,.55,q);tk=max(0,math.sin(q*5.2))*.5+.5;ku=dict(h=.45,kulak=.5+.4*g,pit=.10+.30*g-.10*sm(L*.72,L*.80,q),kd=(.05*g,0,-.075-.215*g+.07*tk*g),kas=int(q>.5),goza=1-.3*g,yaw=sal(L*.88,.16,24,.25),kirpma=False);k0=(-1.05,.66,.36,-62,14,2.7);k1=(-1.04,.66,.38,-61,12,2.05)
         if q>.6: G.append(('sim1',-.80,-.06+.02*math.sin(t*20),.85,.6,L*.8,.6));G.append(('sim2',.80,-.06-.02*math.sin(t*20),.85,.7,L*.8,.6))
     elif n==7:
-        s_=.12;koyg(tuv,TVG);koyg(kdar,W2,max(1-sm(0,.14,q),1e-3));puf_(dan,W2,L*.50);puf_(kgen,W2,s_);yer=uz(W2,YK,.80);g=sm(L*.55,L*.70,q);ku=dict(h=.8,kulak=.05,pit=.25-.12*g,yaw=.12*math.sin(q*3),rol=.14*g,agz=int(q>L*.55),goza=1.08);k0=(-.98,.78,.36,-62,28,3.9);k1=(-.98,.76,.32,-60,27,3.3);ic('par',-.52,-.05,L*.55,99,.75);ic('par2',.56,.02,L*.62,99,.6);ic('kalp1',.60,.52,L*.70,99,.55)
+        s_=.12;koyg(tuv,TVG);koyg(kdar,W2,max(1-sm(0,.14,q),1e-3));puf_(dan,W2,L*.50);puf_(kgen,W2,s_);yer=uz(W2,YK,.80);g=sm(L*.55,L*.70,q);ku=dict(h=.8,kulak=.05,pit=.25-.12*g,yaw=.12*math.sin(q*3),rol=.14*g,agz=int(q>L*.55),goza=1.08);ust=q<L*.55;k0,k1=((-1.10,.68,.20,-98,60,4.2),(-1.06,.66,.20,-88,57,3.5)) if ust else ((-.98,.76,.36,-62,24,3.7),(-.98,.76,.34,-60,23,3.2));u=q/(L*.55) if ust else (q-L*.55)/(L*.45);ic('par',-.52,-.05,L*.55,99,.75);ic('par2',.56,.02,L*.62,99,.6);ic('kalp1',.60,.52,L*.70,99,.55)
     elif n==8:
         kes=L*.40
         if q<kes: koyg(tuv,TVG);koyg(dan,W2);koyg(kgen,W2);yer=uz(W2,YK,.80);g=sm(.05,.35,q)*(1-sm(.62,.85,q));ku=dict(h=.8-.25*g,kulak=.2+.6*(q>.7),pit=.05+.42*g,kd=(.02*g,0,-.075-.10*g),yaw=sal(kes*.86,.18,22),kas=int(q>.7));k0=(-1.05,.80,.34,-84,17,3.7);k1=(-1.05,.80,.34,-80,16,3.3);u=q/kes;ic('carpi',.60,.25,kes*.60,99,.62)
         else:
-            disari=True;bas=BB;v=q-kes;T_=L-kes;u=v/T_;koyg(lek,(0,0,0));koyg(akp,(0,0,0));g=min(v/(T_*.74),1);A_=arr(1.02,1.28,0);B_=arr(.06,-.10,0);yer=lerp(A_,B_,g);y_=math.atan2(*(B_-A_)[[1,0]]);yon=y_;d_=np.linalg.norm(B_-A_);fr=sm(T_*.70,T_*.85,v)
+            disari=True;bas=BB;v=q-kes;T_=L-kes;u=v/T_;koyg(kok,(.49,-.50,.05),(.9,.9,.95+.18*math.sin(t*5)),math.radians(30));koyg(lek,(0,0,0));koyg(akp,(0,0,0));g=min(v/(T_*.74),1);A_=arr(1.02,1.28,0);B_=arr(.06,-.10,0);yer=lerp(A_,B_,g);y_=math.atan2(*(B_-A_)[[1,0]]);yon=y_;d_=np.linalg.norm(B_-A_);fr=sm(T_*.70,T_*.85,v)
             ku=dict(h=1.,kulak=.3,pit=.02+.30*fr,yaw=.05,agz=1,yuru=g*d_/OL+.25*fr,sog=.10*fr,rol=.05*math.sin(v*18)*(1-fr));yer=yer+arr(0,0,.05*abs(math.sin(v*11))*(1-fr));s0=kes+T_*.70;sp=[(s0,0),(s0+.14,1),(s0+.34,0),(s0+.48,1)];k0=(.62,.80,.62,-62,20,5.8);k1=(-.10,-.06,.36,-60,27,3.9)
     elif n==9:
         koyg(dan,W2);koyg(kgen,W2);koyg(tuv,TV);kes=L*.40;yer=uz(W2,YK,.80)

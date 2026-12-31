@@ -14,7 +14,7 @@ F=ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf',40)
 for f in sorted(os.listdir(G)):
     t=int(f[1:5])/30
     if not bas<=t<=son: shutil.copy(f'{G}/{f}',f'{C}/{f}');continue
-    v=deger(t);gor=sm(bas,bas+.25,t)*(1-sm(son-.25,son,t));ic=t>Z[12]+.55*L[12];im=Image.open(f'{G}/{f}').convert('RGB');W,H=im.size
+    v=deger(t);gor=sm(bas,bas+.25,t)*(1-sm(son-.25,son,t))*(1-sm(Z[10]-.10,Z[10],t)*(1-sm(Z[11],Z[11]+.15,t)));ic=t>Z[12]+.55*L[12];im=Image.open(f'{G}/{f}').convert('RGB');W,H=im.size
     k=Image.new('RGBA',(170,470),(0,0,0,0));d=ImageDraw.Draw(k);sar=(4*math.sin(t*40) if any(0<t-a<.4 for a,_ in AD) else 0)
     x0,x1,y0,y1,r=42+sar,90+sar,92,448,24;yy=y1-max(2*r,(y1-y0)*v)
     d.rounded_rectangle([x0-7,y0-7,x1+7,y1+7],r+7,fill=(43,29,26,255));d.rounded_rectangle([x0,y0,x1,y1],r,fill=(255,253,246,255))

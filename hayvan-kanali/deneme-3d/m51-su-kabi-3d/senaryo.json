@@ -178,18 +178,18 @@
      "sfx": [
       {
        "ad": "freesound/gerilim.mp3",
-       "t": 0.45,
+       "t": 0.85,
        "db": -20,
        "sure": 1.4
       },
       {
        "ad": "freesound/zip_cizgi.mp3",
-       "t": 0.62,
+       "t": 0.9,
        "db": -16
       },
       {
        "ad": "freesound/zip_cizgi.mp3",
-       "t": 1.05,
+       "t": 1.25,
        "db": -17
       }
      ]
