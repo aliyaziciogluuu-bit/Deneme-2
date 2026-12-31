@@ -52,3 +52,4 @@ Onlarda görülmeyen, bizim eklediğimiz (her 3D Shorts'ta denenecek, etkisi öl
 - İzleyici hikâyede kahramanla birlikte ("sen yetiştin", "sana baktı")
 Hâlâ eksik: sık ve düzenli yayın (PetProof her gün, bru3D 14 günde 11), rakiplerin yorumları okunmadı, tutma oranları dışarıdan görülemiyor.
 - 31.12.2026 00:59: m51 altyazıda söylenen kelime mavi yerine SARI (madde 9). Sıradaki öneriler: aynı yavruyla seri, yayından sonra yorumlardan sıradaki konu, en çok izlenen anın ölçülüp sonraki videoda öne alınması.
+- 31.12.2026 04:23 ders (m51 denetimi): tam kalite çizimden ÖNCE bağımsız denetim yapılır; taşınan her nesne plandan plana izlenir; sabit yorumdaki saniye iddiası karede doğrulanır; ölçer dikey, sol kenarda durur.

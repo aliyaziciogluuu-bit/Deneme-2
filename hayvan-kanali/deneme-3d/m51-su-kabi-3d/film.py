@@ -17,7 +17,7 @@ def grup(f,ad='g',p=(0,0,0)):
     b=set(bpy.data.objects);f();return bos(ad,topla(b),p)
 # ================= BAHÇE (ilk.py ile aynı) =================
 ilk=open(BUM+'/ilk.py').read();par=ilk[ilk.index("B0=Vector"):ilk.index("# ---- yavru")]
-i=par.index("kutu((1.75,.62,.12)");j=par.index("sah=bos(");par=par[:i]+"b_=set(bpy.data.objects)\n"+par[i:j]+"kaplar=bos('kaplar',topla(b_))\n"+par[j:]
+i=par.index("kutu((1.75,.62,.12)");j=par.index("sah=bos(");par=par[:i]+"b_=set(bpy.data.objects)\n"+par[i:j]+"donel([(.2630,.047),(.2555,.086),(.2500,.086)],(-.86,1.42,.12),isik('6FA8D6'),0,64)\nkaplar=bos('kaplar',topla(b_))\n"+par[j:]
 exec(par);BB=np.array(B0);kaplar.parent=None
 b=set(bpy.data.objects);exec(ilk[ilk.index("def leke("):ilk.index("# ön patilerin")])
 lek=bos('lek',topla(b))
@@ -54,12 +54,12 @@ def araba():
     kutu((1.5,.12,.16),(0,-1.32,.40),duz('D5DCE4'),.05)
     o=kure(.62,(-.25,-1.55,-.004),duz('7A5A3C'),.006,(1.3,.72,.035));o=kure(.58,(-.25,-1.55,.004),isik('B99B76'),0,(1.3,.72,.04))
     for j,h in enumerate(('E88FB8','F0C860','7CCB9A','6FA8E6','A98BDB')): kure(.26*(1-.16*j),(-.25,-1.55,.022+.0015*j),isik(h),0,(1.35,.62,.01))
-arb=grup(araba,'arb');dmy=kure(.05,(0,0,0),isik('9BE34A'),.008,(.8,.8,1.35))
+arb=grup(araba,'arb');dmy=donel([(0,-.045),(.022,-.040),(.036,-.022),(.038,0),(.028,.028),(.012,.058),(0,.085)],(0,0,0),isik('9BE34A'),.006,24)
 def tac(m):   # patinin sıçrattığı su: taç
     random.seed(20+m)
     for i in range(11):
         an=i*2*math.pi/11+.3*m;h=.13+.13*random.random();dx,dy=math.cos(an),math.sin(an)*.75
-        tel([(dx*(.10+.13*u**.8),dy*(.10+.13*u**.8),h*math.sin(u*1.9)) for u in np.linspace(0,1,8)],.009,isik('D9C09B'),None);kure(.010+.012*random.random(),(dx*.27,dy*.27,.02+h*1.15),isik('F3E7D2'),0,(.85,.85,1.3))
+        for w_,r_ in((.35,.009),(.62,.013),(.88,.010),(1.12,.016)): kure(r_*(.8+.6*random.random()),(dx*(.10+.15*w_),dy*(.10+.15*w_),.02+h*1.25*math.sin(min(w_,1.2)*1.5)),isik('F6ECD8' if r_>.011 else 'DCC59F'),0,(.85,.85,1.25))
 sic=[grup(lambda m=m:tac(m),'sic') for m in(0,1)]
 def halka():
     n=36
@@ -156,11 +156,12 @@ def simsek():
     tel([(x,0,z) for x,z in P],.018,isik('E53935'),None)
 def doga():
     im=Image.new('RGB',(900,900),'#BFE3F2');d=ImageDraw.Draw(im);d.ellipse([-250,330,650,1000],fill='#8FCB8B');d.ellipse([300,400,1250,1100],fill='#A9D69A');d.rectangle([0,620,900,900],fill='#A9D69A')
-    d.ellipse([640,90,770,220],fill='#FFD23F')
+    f1,f2=ImageFont.truetype(FONT,104),ImageFont.truetype(FONT,96)
+    for z_,(xy_,tx_,ff) in enumerate((((450,190),'YABAN',f1),((450,300),'KEDİSİNDE',f2),((225,560),'AV',f2),((720,425),'SU',f2))): d.text(xy_,tx_,font=ff,fill='#FFFFFF' if z_>1 else '#FFD60A',anchor='mm',stroke_width=12,stroke_fill='#2B1D1A')
     d.polygon([(700,470),(760,470),(850,650),(900,760),(900,900),(560,900),(640,740),(690,600)],fill='#5BB8F0');[d.arc([640,y_,800,y_+40],200,340,fill='#E3F5FD',width=9) for y_ in(620,710,800)]
     d.ellipse([130,640,330,760],fill='#A08B7A');d.ellipse([90,665,190,755],fill='#A08B7A');d.ellipse([150,625,200,680],fill='#D9A8A0');d.ellipse([112,695,130,713],fill='#1B1212');d.arc([300,610,430,740],20,170,fill='#A08B7A',width=14)
-    y_=560;d.line([(300,y_),(610,y_)],fill='#E53935',width=26)
-    for x_,q_ in((250,1),(660,-1)): d.polygon([(x_,y_),(x_+70*q_,y_-46),(x_+70*q_,y_+46)],fill='#E53935')
+    y_=600;d.line([(380,y_),(570,y_)],fill='#E53935',width=26)
+    for x_,q_ in((325,1),(625,-1)): d.polygon([(x_,y_),(x_+70*q_,y_-46),(x_+70*q_,y_+46)],fill='#E53935')
     o=donel([(0,0),(.36,0),(.36,.03),(0,.03)],(0,.02,0),isik('FFFFFF'),.016,64);o.rotation_euler=(math.pi/2,0,0)
     V=[(.325*math.cos(a),-.02,.325*math.sin(a)) for a in np.linspace(0,2*math.pi,64,endpoint=False)];me=bpy.data.meshes.new('dg');me.from_pydata(V,[],[tuple(range(64))]);uv=me.uv_layers.new()
     for li in me.polygons[0].loop_indices: x_,_,z_=V[me.loops[li].vertex_index];uv.data[li].uv=(.5+x_/.65,.5+z_/.65)
@@ -215,9 +216,9 @@ def kare(i):
         if u>.62: u=(u-.62)/.38;k0=(-.08,.25,.36,-62,27,4.6);k1=(-.06,.18,.36,-61,26,4.35)
     elif n==1:
         bas=BB
-        if u<.52: koyg(arb,(1.45,.95,0));k0=(1.05,-.45,.42,-72,13,3.7);k1=(1.10,-.50,.38,-70,12,3.2);u/=.52;w=(q*1.7)%1;gizle(dmy,False);dmy.location=Vector(BB+arr(1.18,-.52,.36-.34*w*w));ic('unlem',.62,.42,.45,99,.62);hal[0].location=Vector(BB+arr(1.18,-.52,.035));gizle(hal[0],False);hal[0].scale=(.2+.7*w,)*3
+        if u<.52: koyg(arb,(1.45,.95,0));k0=(1.05,-.45,.42,-72,13,3.7);k1=(1.10,-.50,.38,-70,12,3.2);u/=.52;w=(q*1.7)%1;gizle(dmy,False);dmy.location=Vector(BB+arr(1.18,-.46,.30-.26*max(0,(w-.25)/.75)**2));dmy.scale=(min(1,w/.25+.05),)*3;ic('unlem',.62,.42,.45,99,.62);hal[0].location=Vector(BB+arr(1.18,-.46,.035));gizle(hal[0],False);hal[0].scale=(.2+.7*w,)*3
         else:
-            v=(u-.52)/.48;koyg(lek,(0,0,0));koyg(kaplar,(0,0,0));yer=arr(.12,-.10,0);yon=Y0_;ku=dict(h=.55,tit=1,kulak=.8,yaw=.12,pit=.34+.16*v,kd=(.0,0,-.09-.05*v),kas=1,sog=.16,kirpma=False);u=v;k0=(.30,-.42,.24,-58,27,2.75);k1=(.32,-.44,.22,-57,26,2.45);ic('kuru',.55,-.30,L*.52+.12,99,.85)
+            v=(u-.52)/.48;koyg(lek,(0,0,0));koyg(kaplar,(0,0,0));yer=arr(.12,-.10,0);yon=Y0_;ku=dict(h=.55,tit=1,kulak=.8,yaw=.12,pit=.34+.16*v,kd=(.0,0,-.09-.05*v),kas=1,sog=.16,kirpma=False);u=v;k0=(.30,-.36,.40,-58,27,3.1);k1=(.32,-.38,.39,-57,26,2.85);ic('kuru',.55,-.30,L*.52+.12,99,.85)
     elif n==2:
         bas=BB;koyg(lek,(0,0,0));koyg(kaplar,(0,0,0));yer=arr(.10,-.08,0);yon=Y0_;g=sm(.10,.60,q);r=sm(.55,.85,q)
         ku=dict(h=.55+.25*r,tit=1-r,kulak=.8-.65*r,yaw=.12+.30*r,pit=.50-.55*r,kd=(.0,0,-.14+.07*r),kas=int(q<.8),agz=int(q>.75),sog=.16*(1-r),kirpma=False)
@@ -232,22 +233,25 @@ def kare(i):
         for k,o in enumerate(tane):
             w=(q-.22-.30*k)/.38
             if w>0:
-                e_=min(w,1);hp=arr(.05*math.cos(k*2.1),.05*math.sin(k*2.1),0);p=lerp(F1+arr(-.08,-.02,.17),W1+hp+arr(0,0,.162),e_)+arr(0,0,.30*math.sin(math.pi*e_)+(.006*math.sin(t*6+k) if w>=1 else 0));o.location=Vector(RB+p);o.hide_render=False
+                e_=min(w,1);hp=arr(.05*math.cos(k*2.1),.05*math.sin(k*2.1),0);p=lerp(F1+arr(-.08,-.02,.17),W1+hp+arr(0,0,.162),e_)+arr(0,0,.30*math.sin(math.pi*e_)+(.006*math.sin(t*6+k) if w>=1 else 0));o.location=Vector(RB+p);o.scale=(1,1,1);o.hide_render=False
         dw=[(q-.22-.30*k)/.38-1 for k in range(4)];dw=[x for x in dw if 0<=x<1]
         if dw: gizle(hal[1],False);hal[1].location=Vector(RB+W1+arr(0,0,.166));hal[1].scale=(.15+.42*dw[-1],)*3
         if q<kes:
             u=q/kes;k0=(.50,.70,.14,-64,40,2.75);k1=(.48,.70,.14,-60,37,2.35);z=zipla(q-.12)
             if z: koyg(ok,(.53,.42,.05),(max(z[0],.01)*.60,)*3,0)
         else:
-            v=q-kes;u=v/(L-kes);yer=uz(W1,YK,.62);ku=dict(h=.65,kulak=.8,pit=.30-.30*sm(.25,.55,v),yaw=.50*sm(.3,.6,v)+sal(.95,.16,24,.18),rol=.12*sm(.3,.6,v),kas=1,goza=1-.40*sm(.2,.5,v),kirpma=False);k0=(.20,.78,.56,-60,17,3.7);k1=(.20,.80,.58,-58,16,3.4);ic('doga',-.42,.48,kes+.12,99,.86)
+            v=q-kes;u=v/(L-kes);yer=uz(W1,YK,.62);ku=dict(h=.65,kulak=.8,pit=.30-.30*sm(.25,.55,v),yaw=.50*sm(.3,.6,v)+sal(.95,.16,24,.18),rol=.12*sm(.3,.6,v),kas=1,goza=1-.40*sm(.2,.5,v),kirpma=False);k0=(.20,.78,.56,-60,17,3.7);k1=(.20,.80,.58,-58,16,3.4);ic('doga',-.38,.46,kes+.12,99,1.02)
     elif n==5:
         koyg(tuv,TVG);koyg(mam,F1);g=sm(.10,L*.30,q);pw=lerp(W1,W2,g);koyg(kdar,pw);y=(q-L*.22)/(L*.30);y=min(max(y,0),1);y=y*y*(3-2*y);A_,B_=uz(W1,YK),uz(W2,YK);yer=lerp(A_,B_,y);d_=np.linalg.norm(B_-A_);don=sm(L*.18,L*.26,q)*(1-sm(L*.47,L*.56,q));yon=YK-1.75*don
         kok_=sm(L*.55,L*.62,q)*(1-sm(L*.70,L*.76,q));ku=dict(h=.9-.3*kok_,kulak=.2+.6*sm(L*.75,L*.82,q),pit=.05+.42*kok_,kd=(.0,0,-.075-.10*kok_),yaw=sal(L*.86,.20,20),kas=int(q>L*.74),yuru=y*d_/OL if 0<y<1 else None)
-        if g<1: ele('el',pw+arr(.42,.02,.13),(0,0,math.pi+.1),1.)
-        elif q<L*.45: ele('el',pw+arr(.42+2.2*sm(L*.30,L*.45,q),.02,.13),(0,0,math.pi+.1),1.)
+        if q<L*.46: ele('el',pw+arr(-.42-1.9*sm(L*.31,L*.46,q),-.06,.12),(0,0,.12),1.)
+        for k,o in enumerate(tane):   # su tazelenir: taneler sıçrayıp kaybolur
+            w=min(max((q-.04*k)/.34,0),1)
+            if w<1: o.location=Vector(RB+pw+arr(.05*math.cos(k*2.1)*(1+2.5*w),.05*math.sin(k*2.1),.162+.42*w));o.scale=(1-w*w,)*3;o.hide_render=False
+        if .16<q<.75: G.append(('par',-.16,-.16,.55,.16,.75,.9))
         k0=k1=(yer[0]-.16*sm(0,L*.3,q)*(1-sm(L*.45,L*.6,q))+.04,.80,.36,-62,23,4.3-.4*sm(L*.5,L,q));ic('carpi',.70,.36,L*.78,99,.52)
     elif n==6:
-        koyg(tuv,TVG);koyg(kdar,W2);yer=uz(W2,YK,.56);g=sm(.10,.55,q);tk=max(0,math.sin(q*5.2))*.5+.5;ku=dict(h=.45,kulak=.5+.4*g,pit=.10+.30*g-.10*sm(L*.72,L*.80,q),kd=(.05*g,0,-.075-.16*g+.05*tk*g),kas=int(q>.5),goza=1-.3*g,yaw=sal(L*.88,.16,24,.25),kirpma=False);k0=(-1.05,.66,.36,-62,14,2.7);k1=(-1.04,.66,.38,-61,12,2.05)
+        koyg(tuv,TVG);koyg(kdar,W2);yer=uz(W2,YK,.50);g=sm(.10,.55,q);tk=max(0,math.sin(q*5.2))*.5+.5;ku=dict(h=.45,kulak=.5+.4*g,pit=.10+.30*g-.10*sm(L*.72,L*.80,q),kd=(.05*g,0,-.075-.215*g+.07*tk*g),kas=int(q>.5),goza=1-.3*g,yaw=sal(L*.88,.16,24,.25),kirpma=False);k0=(-1.05,.66,.36,-62,14,2.7);k1=(-1.04,.66,.38,-61,12,2.05)
         if q>.6: G.append(('sim1',-.80,-.06+.02*math.sin(t*20),.85,.6,L*.8,.6));G.append(('sim2',.80,-.06-.02*math.sin(t*20),.85,.7,L*.8,.6))
     elif n==7:
         s_=.12;koyg(tuv,TVG);koyg(kdar,W2,max(1-sm(0,.14,q),1e-3));puf_(dan,W2,L*.50);puf_(kgen,W2,s_);yer=uz(W2,YK,.80);g=sm(L*.55,L*.70,q);ku=dict(h=.8,kulak=.05,pit=.25-.12*g,yaw=.12*math.sin(q*3),rol=.14*g,agz=int(q>L*.55),goza=1.08);k0=(-.98,.78,.36,-62,28,3.9);k1=(-.98,.76,.32,-60,27,3.3);ic('par',-.52,-.05,L*.55,99,.75);ic('par2',.56,.02,L*.62,99,.6);ic('kalp1',.60,.52,L*.70,99,.55)
@@ -272,13 +276,13 @@ def kare(i):
         if q>L*.70: z=zipla(q-L*.70);m1=(W3+TV)/2;koyg(ok2,(m1[0],m1[1]-.12,.30),(z[0]*1.9,z[0]*1.2,z[0]*1.2),math.atan2(*(TV-W3)[[1,0]]))
     elif n==12:
         koyg(dan,W3);koyg(kgen,W3);kes=L*.50;yer=uz(W3,YK,.80)
-        if q<kes: g=sm(.05,.35,q)*(1-sm(.60,.85,q));ku=dict(h=.8-.2*g,kulak=.15,pit=.0+.45*g,kd=(.02*g,0,-.075-.12*g),yaw=.0,goza=1.05);k0=(.50,-.80,.38,-62,18,3.4);k1=(.50,-.78,.40,-61,16,2.9);u=q/kes
-        else: v=q-kes;lp=.5+.5*math.sin(v*15);ku=dict(h=.35,kulak=.05,pit=.50+.05*lp,kd=(.12,0,-.20),icer=.4+.8*lp,uyku=v>L*.18,kirpma=False);u=v/(L-kes);k0=(.52,-.88,.26,-60,17,2.6);k1=(.52,-.88,.24,-58,16,2.25);ic('kalp1',.60,.55,kes+.35,99,.62);ic('kalp2',-.60,.66,kes+.60,99,.5);hal[1].location=Vector(RB+W3+arr(0,0,.112));gizle(hal[1],False);hal[1].scale=(.30+.75*((v*2.4)%1),)*3
+        if q<kes: g=sm(.05,.35,q)*(1-sm(.60,.85,q));ku=dict(h=.8-.2*g,kulak=.15,pit=.0+.45*g,kd=(.02*g,0,-.075-.12*g),yaw=.0,goza=1.05);k0=(.50,-.80,.56,-62,18,3.7);k1=(.50,-.78,.58,-61,16,3.3);u=q/kes
+        else: v=q-kes;lp=.5+.5*math.sin(v*15);ku=dict(h=.35,kulak=.05,pit=.50+.05*lp,kd=(.12,0,-.20),icer=.4+.8*lp,uyku=v>L*.18,kirpma=False);u=v/(L-kes);k0=(.52,-.88,.42,-60,17,3.0);k1=(.52,-.88,.40,-58,16,2.65);ic('kalp1',.60,.55,kes+.35,99,.62);ic('kalp2',-.60,.66,kes+.60,99,.5);hal[1].location=Vector(RB+W3+arr(0,0,.112));gizle(hal[1],False);hal[1].scale=(.30+.75*((v*2.4)%1),)*3
     elif n==13:
         yer=uz(W3,YK,.55);g=sm(L*.28,L*.58,q);ku=dict(h=.75,kulak=.05,pit=.18-.12*sm(L*.6,L*.8,q),yaw=-.20,rol=.10*g,pati=(1.25*math.sin(math.pi*min(g/.7,1)/2)-.30*sm(.7,1,g)),uyku=q>L*.72,kirpma=False)
         r_=K.rot(YK);pp=yer+r_@arr(.36,.10,0)*OL;gl=sm(0,L*.24,q);ele('el',pp+arr(.88,.47,0)*(.20+1.2*(1-gl))+arr(.02,-.03,.055),(-math.pi/2,0,math.radians(-150)),1.05);k0=(.42,-.62,.34,-60,22,3.4);k1=(.40,-.62,.36,-58,20,2.8);ic('kalp1',.58,.50,L*.60,99,.8);ic('kalp2',-.62,.62,L*.74,99,.55)
     else:   # kapı önünde yağmuru izliyor; sonrası geri sarma (gerisar.py)
-        yer=arr(KX-.02,1.38,0);yon=math.radians(92);ku=dict(h=.55,kulak=.15,yaw=.55*sm(.2,.8,q),pit=-.05);k0=(KX-.02,1.55,.75,-72,15,4.2);k1=(KX-.02,1.55,.72,-73,14,3.8);u=min(q/max(L-GS,.1),1)
+        yer=arr(KX-.20,1.26,0);yon=math.radians(146);ku=dict(h=.55,kulak=.15,yaw=-.55+1.95*sm(.15,.60,q),pit=-.02);k0=(KX-.12,1.50,.75,-72,15,4.2);k1=(KX-.12,1.50,.72,-73,14,3.8);u=min(q/max(L-GS,.1),1)
     # --- ışık ve kamera ---
     gizle(sah,not disari);gizle(oda,disari)
     sun.color=(1,.98,.93);so.rotation_euler=(math.radians(42),math.radians(-20),math.radians(-15)) if disari else (math.radians(38),math.radians(18),math.radians(-18))
