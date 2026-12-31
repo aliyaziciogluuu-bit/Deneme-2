@@ -5,11 +5,11 @@
 004 fark=0 | Belki su mamaya çok yakındı; birçok kedi bunu sevmez. || Belki sumamaya çok yakındı. Birçok kedi bunu sevmez.
 005 fark=1 | Kabı uzağa taşıdın. Yavru kokladı, içmedi. || Kabuğu uzağa taşıdın. Yavru kokladı içmedi. || large-v3: Kabı uzağa taşıdın. Yavru kokladı, içmedi.
 006 fark=3 | Ya da kap dardı: Bazı kediler bıyığı kenara değsin istemez. || Ya da kaptardı, bazı kediler bıyığı kenara değse istemez.
-007 fark=1 | Geniş, sığ bir seramik kap aldın. Resmen misafir takımı! || Geniş, sığ bir seramik kapı aldın. Resmen misafir takımı.
+007 fark=2 | Geniş, sığ bir seramik kâse aldın. Resmen misafir takımı! || Geniş, sıllı bir seramik kâğıza aldın. Resmen misafir takımı. || large-v3: Geniş sığ bir seramik kase aldın. Resmen misafir takımı.
 008 fark=0 | Bitti mi? Hayır! Yavru yine kapıdan çamurlu suya koştu. || Bitti mi? Hayır! Yavru yine kapıdan çamurlu suya koştu.
-009 fark=0 | Herkes onu nazlı sandı. Meğer yeni köşe, tuvaletinin dibiymiş! || Herkes onu nazlı sandı. Meğer yeni köşe tuvaletinin dibiymiş.
+009 fark=0 | Herkes onu nazlı sandı. Meğer yeni köşe, tuvaletinin dibiymiş! || Herkes onu nazlı sandı, meğer yeni köşe tuvaletinin dibiymiş.
 010 fark=0 | Sen tuvalette su içer misin? || Sen tuvalette su içer misin?
-011 fark=2 | Suyu mamadan da tuvaletten de uzağa taşıdın. || Suyu mamadan da tuvalettan da uzağa taşıdın. || large-v3: Suyu mamadan da tuvaletten de uzağa taşıdın.
+011 fark=0 | Suyu mamadan da tuvaletten de uzağa taşıdın. || Suyu mamadan da tuvaletten de uzağa taşıdın.
 012 fark=0 | Yavru kokladı, sana baktı… ve kana kana içti. || Yavru kokladı, sana baktı ve kana kana içti.
 013 fark=0 | Sonra ıslak patisini eline koydu. || sonra ıslak patisini eline koydu.
 014 fark=0 | Her şey o yağmurlu gün başlamıştı. || Her şey o yağmurlu gün başlamıştı.
