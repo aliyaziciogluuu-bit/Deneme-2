@@ -733,3 +733,13 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 31.12.2026 00:47 — Sahip: ses diğer Shorts'larla AYNI kalsın (Sulafat); önerilen anlatım tarifi ve ukulele müziği kabul. m51 seslendirildi (42,9 sn), 15 sahne çizildi, taslak çizimi sürüyor.
 - 31.12.2026 10:02 — m51 su kabı vidIQ TASLAK (sahip 10:01 'Evet, 8 Ocak 21:00 için taslağı hazırla'; ZAMANLANMADI): postId 463830ba-0df4-4de8-92a0-ebde3c53a609 rev 3453f8ef-c78e1862, uploadId 07c0d456-1a90-4b64-8f10-6a8964eedf45, YouTube + Instagram 8.1.2027 21:00, kat. 15, herkese açık, yapay içerik HAYIR (çizgi film), 0 kredi. Studio Planlanmış listesinde 8 Ocak teyidi ve zamanlama onayı bekleniyor.
 - 31.12.2026 10:58 — m51 su kabı ZAMANLANDI (sahip 10:57 'Zamanla eğer eksik ve önerdiğin bir şey yoksa'): YouTube + Instagram 3.1.2027 Pazar 12:00, YouTube Tgrwueyw1Ek, postId 463830ba-0df4-4de8-92a0-ebde3c53a609, 0 kredi. Aynı gün 18:00 Gustave Shorts 1 (günde 1 kuralı sahibin bilgisiyle esnetildi). Kontrol hatırlatması 3.1 12:02.
+- 31.12.2026 18:05 — m47 yumak YAYINDA: YouTube o74kln22kj8 (oEmbed 200) + Instagram https://www.instagram.com/reel/DhngX07BkmY/. Sabit yorum sahibe gönderildi.
+
+**m47 yumak ölçümü** (yayın 31.12.2026 18:00) — kıyas: Kediye süt 5 sa 43 dk'da 1.000 izlenme, %61,7 devam, ort. %71,3 (gerçek görüntü, aynı kalıp)
+
+| Saat | İzlenme | İzlemeye devam | Ort. izleme | Not |
+|---|---|---|---|---|
+| 1 (19:00) | | | | |
+| 3 (21:00) | | | | |
+| 24 (1.1 18:00) | | | | |
+
