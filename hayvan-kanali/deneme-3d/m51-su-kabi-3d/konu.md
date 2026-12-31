@@ -37,3 +37,5 @@ Görüntü planı: 2'de kenarda duran arabanın altından damla, suda gökkuşa�
 - 31.12.2026 01:38: m51 1. taslak kanal sahibine gönderildi. Testler: 1 kalan (007 "kap aldın" → "kapı aldın" duyuluyor; ses ölçümünde ek ünlü yok, ulama). Yeniden seslendirme ve tam kalite çizim kararını bekliyor.
 - 31.12.2026 04:08: Kanal sahibi: "Eksikleri düzelt, sonra tam kalitede çiz". 8. cümle "seramik kâse" oldu, ölçer sol kenara dikey alındı, tam kalite çizim başladı.
 - 31.12.2026 04:25: Bağımsız denetim RET verdi (sabit yorum yanlış, el mama kabının içinden geçiyor, taneler kayboluyor, yazılar tabelaya biniyor). Hepsi düzeltildi. Doğa penceresinin dayanağı: Cats Protection "African wildcats also eat and drink in different locations to avoid contaminating their water source" https://www.cats.org.uk/cats-blog/behaviour-focus-drinking-water
+
+- 31.12.2026 07:05: Tam kalite video kuruldu (`m51_son.mp4`, 42,9 sn). Son kontrol 14/15; kalan tek madde cümle 006 "kap dardı" (makine "kaptardı" duyuyor). Bağımsız yeniden denetim istendi.
