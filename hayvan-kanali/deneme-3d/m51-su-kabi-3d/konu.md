@@ -44,3 +44,6 @@ Görüntü planı: 2'de kenarda duran arabanın altından damla, suda gökkuşa�
 - 31.12.2026 07:35: Son video (`m51_son.mp4`) yeniden kuruldu, düzeltilen sahneler gözle doğrulandı, kanal sahibine gönderildi; onay ve tarih bekliyor.
 - 31.12.2026 08:00: Sahip "eksik/önerdiğin varsa düzelt". Yapılan: su birikintisinden yeşil duman (tehlike 0. karede), 7. cümle tepeden plan + önden plan (16–23. sn tekrarı), ölçer klozet sahnesinde gizli, 6. cümlede efektler kelimenin üstünden kaydırıldı. "kap ona dardı" yeniden seslendirmesi "kapona" duyuldu, kullanılmadı (≈0,01 $).
 - 31.12.2026 08:59: Değişen sahneler çizildi, video kuruldu, son kontrol TAMAMI GEÇTİ (15/15). Son denetim istendi.
+- 31.12.2026 09:01: Son denetim ONAY (engel yok, kanca 8/10). Kâse sahnesi yeniden kadrajlandı (yavru bütün görünüyor, ölçer gövdeye binmiyor), ikon gölgeleri kaldırıldı.
+- Ekrandaki "YABAN KEDİSİNDE AV ↔ SU" kaynağı: https://www.cats.org.uk/cats-blog/behaviour-focus-drinking-water ("African wildcats also eat and drink in different locations to avoid contaminating their water source").
+- Ders: aynı görsel işaret (yeşil duman) iki ayrı anlamda kullanılmasın; başlık ilk cümleyi tekrarlamasın.

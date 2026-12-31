@@ -253,7 +253,7 @@ def kare(i):
         koyg(tuv,TVG);koyg(kdar,W2);yer=uz(W2,YK,.50);g=sm(.10,.55,q);tk=max(0,math.sin(q*5.2))*.5+.5;ku=dict(h=.45,kulak=.5+.4*g,pit=.10+.30*g-.10*sm(L*.72,L*.80,q),kd=(.05*g,0,-.075-.215*g+.07*tk*g),kas=int(q>.5),goza=1-.3*g,yaw=sal(L*.88,.16,24,.25),kirpma=False);k0=(-1.05,.66,.36,-62,14,2.7);k1=(-1.04,.66,.38,-61,12,2.05)
         if q>.6: G.append(('sim1',-.80,-.06+.02*math.sin(t*20),.85,.6,L*.8,.6));G.append(('sim2',.80,-.06-.02*math.sin(t*20),.85,.7,L*.8,.6))
     elif n==7:
-        s_=.12;koyg(tuv,TVG);koyg(kdar,W2,max(1-sm(0,.14,q),1e-3));puf_(dan,W2,L*.50);puf_(kgen,W2,s_);yer=uz(W2,YK,.80);g=sm(L*.55,L*.70,q);ku=dict(h=.8,kulak=.05,pit=.25-.12*g,yaw=.12*math.sin(q*3),rol=.14*g,agz=int(q>L*.55),goza=1.08);ust=q<L*.55;k0,k1=((-1.10,.68,.20,-98,60,4.2),(-1.06,.66,.20,-88,57,3.5)) if ust else ((-.98,.76,.36,-62,24,3.7),(-.98,.76,.34,-60,23,3.2));u=q/(L*.55) if ust else (q-L*.55)/(L*.45);ic('par',-.52,-.05,L*.55,99,.75);ic('par2',.56,.02,L*.62,99,.6);ic('kalp1',.60,.52,L*.70,99,.55)
+        s_=.12;koyg(tuv,TVG);koyg(kdar,W2,max(1-sm(0,.14,q),1e-3));puf_(dan,W2,L*.50);puf_(kgen,W2,s_);yer=uz(W2,YK,.80);g=sm(L*.55,L*.70,q);ku=dict(h=.8,kulak=.05,pit=.25-.12*g,yaw=.12*math.sin(q*3),rol=.14*g,agz=int(q>L*.55),goza=1.08);ust=q<L*.55;k0,k1=((-1.26,.86,.22,-98,45,5.1),(-1.28,.86,.22,-91,42,4.6)) if ust else ((-.98,.76,.36,-62,24,3.7),(-.98,.76,.34,-60,23,3.2));u=q/(L*.55) if ust else (q-L*.55)/(L*.45);ic('par',-.52,-.05,L*.55,99,.75);ic('par2',.56,.02,L*.62,99,.6);ic('kalp1',.60,.52,L*.70,99,.55)
     elif n==8:
         kes=L*.40
         if q<kes: koyg(tuv,TVG);koyg(dan,W2);koyg(kgen,W2);yer=uz(W2,YK,.80);g=sm(.05,.35,q)*(1-sm(.62,.85,q));ku=dict(h=.8-.25*g,kulak=.2+.6*(q>.7),pit=.05+.42*g,kd=(.02*g,0,-.075-.10*g),yaw=sal(kes*.86,.18,22),kas=int(q>.7));k0=(-1.05,.80,.34,-84,17,3.7);k1=(-1.05,.80,.34,-80,16,3.3);u=q/kes;ic('carpi',.60,.25,kes*.60,99,.62)
@@ -309,7 +309,9 @@ def kare(i):
         if q>=e2: continue
         z=zipla(q-s)
         if z is None: continue
-        e=ES[ad];gizle(e,False);uzk=ds-d;e.location=Vector(hd+cd*d+sg*sx*.16875*uzk+yk*(sy*.30*uzk+.010*math.sin(t*6)));e.rotation_euler=(0,(.25*math.sin(t*5) if ad.startswith('par') else 0),RZ);f=ol*uzk/3.4;e.scale=[max(x*f,1e-4) for x in z]
+        e=ES[ad];gizle(e,False)
+        for o_ in [e,*e.children_recursive]: o_.visible_shadow=False
+        uzk=ds-d;e.location=Vector(hd+cd*d+sg*sx*.16875*uzk+yk*(sy*.30*uzk+.010*math.sin(t*6)));e.rotation_euler=(0,(.25*math.sin(t*5) if ad.startswith('par') else 0),RZ);f=ol*uzk/3.4;e.scale=[max(x*f,1e-4) for x in z]
     S.render.filepath=f'{OUT}/k{i:04d}.png';bpy.ops.render.render(write_still=True)
 os.makedirs(OUT,exist_ok=True)
 import time
