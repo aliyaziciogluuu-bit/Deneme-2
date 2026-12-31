@@ -34,7 +34,10 @@ for i in sil:
 for sk, liste in kesimler.items():
     of = video.dogal_yerlesim(klasor, sk, int(bas[sk]), sayilar[sk])
     if of is None:
-        raise SystemExit(f"sahne {sk}: cümleler sahne kaydında bulunamadı; silme yapılmadı")
+        # 29 Ara (kurt): bu sahne zaten cümle dosyalarıyla çalınıyor (tek cümle yeniden okutulmuş);
+        # sahne kaydı kullanılmadığı için kesmeye gerek yok, yalnız dosyalar ve senaryo güncellenir.
+        print(f"sahne {sk}: sahne kaydı kullanılmıyor, kesilmedi (cümle dosyaları kullanılır)")
+        continue
     _, ofs = of
     yol = klasor / "ses" / f"sahne_{sk:02d}.wav"
     sahne, sr = sf.read(yol, dtype="float32")

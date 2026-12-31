@@ -1,0 +1,37 @@
+{
+ "000": {
+  "yazi": "Bir kurt karda yürüdü ve arkasında böyle bir iz bıraktı.",
+  "duyulan": "Bir kurt karda yürüdü ve arkasında böyle bir iz bıraktı.",
+  "hata": 0,
+  "sure": 4.42,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Kuzey Amerika kurtlarında ön ayak izi yaklaşık dokuz ile on üç santim.",
+  "duyulan": "Kuzey Amerika kurtlarında ön ayak izi yaklaşık 9 ila 13 santim.",
+  "hata": 0,
+  "sure": 4.46,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Ama iri bir köpek de kurda benzeyen iz bırakabiliyor.",
+  "duyulan": "Ama iri bir köpek de kurda benzeyen iz bırakabiliyor.",
+  "hata": 0,
+  "sure": 2.88,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Yakında insan ayak izi de varsa, o iz iri bir köpeğe ait olabilir.",
+  "duyulan": "Yakında insan ayak izi de varsa o iz iri bir köpeğe ait olabilir.",
+  "hata": 0,
+  "sure": 4.6,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Yani tek bir ize bakıp karar verme.",
+  "duyulan": "Yani tek bir ize bakıp karar verme.",
+  "hata": 0,
+  "sure": 1.88,
+  "uygun": true
+ }
+}

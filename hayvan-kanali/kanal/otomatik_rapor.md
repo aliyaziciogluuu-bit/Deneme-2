@@ -1,6 +1,6 @@
-# Otomatik bekçi raporu – 27.12.2026 06:54
+# Otomatik bekçi raporu – 30.12.2026 07:02
 
-Boş disk: 29.0 GB
+Boş disk: 11.2 GB
 
 ### 00-fragman
 - YAPILACAK: uzun: video yok → üretim hattı
@@ -28,28 +28,22 @@ Boş disk: 29.0 GB
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 04-yarasa
-- UYARI: kaynak açılamıyor (HTTP 000): https://www.tarimorman.gov.tr/DKMP — açılamayan kaynak listede kalmaz
-- UYARI: kaynak açılamıyor (HTTP 429): https://www.tr.wikipedia.org/wiki/Mısır_meyve_yarasası — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 05-baykus
-- UYARI: kaynak açılamıyor (HTTP 000): https://www.tarimorman.gov.tr/DKMP — açılamayan kaynak listede kalmaz
 - UYARI: kaynak açılamıyor (HTTP 403): https://www.islamansiklopedisi.org.tr/ugursuzluk — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 06-karga
-- UYARI: kaynak açılamıyor (HTTP 000): https://www.tarimorman.gov.tr/DKMP/Belgeler/AV%20YÖNETİMİ%20DAİRESİ/8626.pdf — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 07-kirlangic
-- UYARI: kaynak açılamıyor (HTTP 429): https://www.tr.wikipedia.org/wiki/Ev_kırlangıcı — açılamayan kaynak listede kalmaz
 - UYARI: kaynak açılamıyor (HTTP 000): https://www.rspca.org.uk/adviceandwelfare/wildlife/birds/baby/swifts — açılamayan kaynak listede kalmaz
 - UYARI: kaynak açılamıyor (HTTP 000): https://www.rspca.org.uk/adviceandwelfare/wildlife/birds/baby — açılamayan kaynak listede kalmaz
 - UYARI: kaynak açılamıyor (HTTP 000): https://www.rspca.org.uk/adviceandwelfare/wildlife/birds/injured — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 08-kara-kurbagasi
-- UYARI: kaynak açılamıyor (HTTP 429): https://www.en.wikipedia.org/wiki/Parotoid_gland — açılamayan kaynak listede kalmaz
 - UYARI: kaynak açılamıyor (HTTP 000): https://www.rspca.org.uk/adviceandwelfare/wildlife/amphibians — açılamayan kaynak listede kalmaz
 - UYARI: kaynak açılamıyor (HTTP 000): https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/firstaid — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
@@ -62,7 +56,6 @@ Boş disk: 29.0 GB
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 10-semender
-- UYARI: kaynak açılamıyor (HTTP 429): https://www.en.wikipedia.org/wiki/Salamander_(legendary_creature) — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 11-bahce-yilani
@@ -80,7 +73,6 @@ Boş disk: 29.0 GB
 
 ### 14-karinca
 - UYARI: kaynak açılamıyor (HTTP 404): https://www.doi.org/10.33706/jemcr.1614170 — açılamayan kaynak listede kalmaz
-- UYARI: kaynak açılamıyor (HTTP 429): https://www.en.wikipedia.org/wiki/Pharaoh_ant — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 15-kis-derlemesi
@@ -97,28 +89,13 @@ Boş disk: 29.0 GB
 
 ### 18-ak-leylek
 - UYARI: uzun: kapanışta 'abone ol' var; sıradaki videoyu bir soruyla duyur (buyume_kurallari.md 1)
-- UYARI: kaynak açılamıyor (HTTP 429): https://www.tr.wikipedia.org/wiki/Leylek — açılamayan kaynak listede kalmaz
 - YAPILACAK: uzun: video yok → üretim hattı
 
 ### 19-kirpi-hikaye
 - YAPILACAK: uzun: video yok → üretim hattı
 
 ### 20-kurt
-- HATA: uzun çekim 2: klip 'px_kar_a_s2' yok
-- HATA: uzun çekim 3: klip 'px_kurt_g_5' yok
-- HATA: uzun çekim 7: klip 'px_kurt_f' yok
-- HATA: uzun çekim 8: klip 'px_kurt_c_5' yok
-- HATA: uzun çekim 11: klip 'gercek_tower_a_2' yok
-- HATA: uzun çekim 15: klip 'px_kurt_a_2' yok
-- HATA: uzun çekim 24: klip 'px_yol_a_3' yok
-- HATA: uzun çekim 26: klip 'px_yol_b_3' yok
-- HATA: uzun çekim 27: klip 'px_manzara_b_s3' yok
-- HATA: uzun çekim 37: klip 'px_kurt_f_4' yok
-- HATA: uzun çekim 38: klip 'px_kurt_i' yok
-- HATA: uzun çekim 39: klip 'px_kurt_g_4' yok
-- HATA: uzun çekim 42: klip 'px_kurt_h' yok
-- HATA: uzun çekim 45: klip 'px_kurt_c_3' yok
-- YAPILACAK: uzun: video yok → üretim hattı
+- UYARI: uzun: kapanışta 'abone ol' var; sıradaki videoyu bir soruyla duyur (buyume_kurallari.md 1)
 
 ### 21-gustave-timsah
 - UYARI: kaynak açılamıyor (HTTP 403): https://www.iflscience.com/gustave-the-notorious-giant-crocodile-rumored-to-have-killed-over-300-people-60113 — açılamayan kaynak listede kalmaz

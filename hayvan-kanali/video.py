@@ -32,7 +32,8 @@ PARCA_SINIR = 74
 
 def bicim_ayarla(senaryo):
     """Yatay (1920x1080) ya da dikey Shorts (1080x1920) biçimini senaryoya göre seçer."""
-    global G, Y, DIKEY, PARCA_SINIR, ARA_CUMLE, BITIS, GIRIS
+    global G, Y, DIKEY, PARCA_SINIR, ARA_CUMLE, BITIS, GIRIS, KLIP_FPS
+    KLIP_FPS = int(senaryo.get("klip_fps", KLIP_FPS))  # 29.12.2026: 30 kare/sn gerçek görüntü 24'e düşürülünce her 5 karede 1 kare tekrarlıyordu (m47 KK)
     DIKEY = bool(senaryo.get("dikey"))
     if senaryo.get("altyazi_stili") == "zack":  # 1 Ara: Zack temposu — kısa cümle arası, kısa kuyruk
         ARA_CUMLE, BITIS = 0.2, 1.2
@@ -330,6 +331,33 @@ def yukleme_yaz(senaryo, cumleler, yol: pathlib.Path):
     elif senaryo.get("kaynaklar"):  # Shorts'ta kaynak açıklamanın içinde
         satirlar += ["", "Kaynaklar:"] + [f"- {k}" for k in senaryo["kaynaklar"]]
     gercek = gercek_kunye(yol.parent)
+    if gercek and senaryo.get("kunye_grupla"):  # 29 Ara (kurt, açıklama 5.000 sınırı): tür+lisans tek satır, yazarlar birlikte, iNaturalist adresi kısaltılır
+        gruplar, cc0, nps, diger = {}, [], [], []
+        for s in gercek:
+            m = re.match(r"^- (.+?) – (.+?) – (.+?) – inaturalist\.org/observations/(\d+)$", s)
+            if m and m.group(3) == "CC0":
+                cc0.append(m.group(4))
+            elif m:
+                tur = m.group(1).replace(" – kontrastı artırılmış kesit", "")
+                tur = re.sub(r"^iNaturalist gözlem \d+ \((.+)\)$", r"\1", tur)
+                if tur.startswith("Canis lupus"):  # alt türler tek satırda (açıklama 5.000 sınırı)
+                    tur = "Canis lupus ve alt türleri"
+                yz = re.sub(r"[\U0001F000-\U0001FFFF]", "", m.group(2).replace("(c) ", "").replace("© ", "")).strip()
+                g = gruplar.setdefault((tur, m.group(3)), ([], []))
+                if yz not in g[0]:
+                    g[0].append(yz)
+                g[1].append(m.group(4))
+            elif "NPS / Neal Herbert" in s:
+                nps.append(s)
+            else:
+                diger.append(s)
+        gercek = ["(iNat = inaturalist.org/observations/ numarası; kareler kırpıldı, bazılarında ışık/kontrast ayarlandı)"]
+        gercek += [f"- {tur} – © {', '.join(y)} – {lis} – iNat {', '.join(n)}" for (tur, lis), (y, n) in gruplar.items()]
+        if cc0:
+            gercek.append(f"- CC0 (hak saklı değil) – iNat {', '.join(cc0)}")
+        if nps:
+            gercek.append("- Yellowstone videoları (Lamar sürüsü, vericili kurt, Tower Junction) – NPS / Neal Herbert – Kamu malı – nps.gov/yell/learn/photosmultimedia")
+        gercek += diger
     if gercek:  # gerçek fotoğraf atıfları (CC BY / BY-SA lisansı gereği yazar + lisans + adres)
         satirlar += ["", "Gerçek fotoğraflar:"] + gercek
     varsayilan = ("Gerçek fotoğraflar yukarıda yazarlarıyla belirtilmiştir; diğer görseller yapay zekâ ile üretilmiş çizimlerdir; "
@@ -715,6 +743,20 @@ class Sahne:
             self._gorsel[anahtar] = sigdir_tuvali(g) if c.get("kip") == "sigdir" else g
         return self._gorsel[anahtar]
 
+    def derinlik(self, c):
+        """Fotoğrafın derinlik haritası (NN/derinlik/ad.png) ya da None."""
+        ad = c["gorsel"]
+        if not hasattr(self, "_derinlik"):
+            self._derinlik = {}
+        if ad not in self._derinlik:
+            yol = self.klasor / "derinlik" / f"{ad}.png"
+            if yol.exists() and not c.get("kip"):
+                import paralaks
+                self._derinlik[ad] = paralaks.oku(yol)
+            else:
+                self._derinlik[ad] = None
+        return self._derinlik[ad]
+
     def katman(self, anahtar, uret):
         if anahtar not in self._kat:
             self._kat[anahtar] = uret()
@@ -731,7 +773,7 @@ class Sahne:
         akis = self._klip[ad]
         uzunluk, sure = akis.kare_sayisi / KLIP_FPS, c["bit"] - c["bas"]
         hiz = min(1.0, uzunluk / sure)
-        i = min(int((t - c["bas"]) * KLIP_FPS * hiz), akis.kare_sayisi - 1)
+        i = min(int((t - c["bas"]) * KLIP_FPS * hiz + 0.01), akis.kare_sayisi - 1)
         return Image.fromarray(akis.kare(max(i, 0)))
 
     def kamera(self, c, t):
@@ -754,7 +796,12 @@ class Sahne:
         yuk = gen / oran
         x0 = min(max(cx * g.width - gen / 2, 0), g.width - gen)
         y0 = min(max(cy * g.height - yuk / 2, 0), g.height - yuk)
-        kare = g.resize((G, Y), Image.BICUBIC, box=(x0, y0, x0 + gen, y0 + yuk))
+        d = self.derinlik(c)
+        if d is not None:  # 29.12.2026: derinlik haritası varsa ön ve arka plan ayrı kayar
+            import paralaks
+            kare = paralaks.kare(g, d, (x0, y0, x0 + gen, y0 + yuk), p, paralaks.yon(c["gorsel"]), G, Y)
+        else:
+            kare = g.resize((G, Y), Image.BICUBIC, box=(x0, y0, x0 + gen, y0 + yuk))
         if c.get("karart"):
             kare = Image.blend(kare, self.siyah, c["karart"])
         return kare
@@ -772,7 +819,8 @@ class Sahne:
         cik = min((c["bit"] - t) / 0.4, 1.0) if k < len(self.plan) - 1 else 1.0
         if c.get("etiket"):
             kat = soluk(self.katman(("e", c["etiket"]), lambda: etiket_katmani(c["etiket"])), max(min(gir, cik), 0))
-            kare.paste(kat, (60, 420) if DIKEY else (70, 64), kat)
+            # 29.12.2026: "etiket_xy" verilirse etiket orada çizilir (grafik kartının üstüne binmesin)
+            kare.paste(kat, tuple(c["etiket_xy"]) if c.get("etiket_xy") else (60, 420) if DIKEY else (70, 64), kat)
         if c.get("baslik"):
             b = c["baslik"]
             buyuk = self.katman(("b", b["buyuk"]), lambda: yazi_katmani(

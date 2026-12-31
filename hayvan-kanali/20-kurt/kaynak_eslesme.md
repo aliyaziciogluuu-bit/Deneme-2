@@ -432,3 +432,121 @@ Açılamayan (16.12, 403; adres değiştirilip yeniden denenmedi, arşiv/ayna ku
 - Serbestoğlu & Ayaz 2025 (Yamanlar): "5000–7000 birey ve düşüş" ifadesi 6000–8000 tahminiyle çeliştiği için kullanılmadı.
 - NPS Wolf Ecology Basics'in "saatte kırk beş mil" hızı, Yellowstone'un otuz beş mil (56 km/s) değeriyle çeliştiği için kullanılmadı; kırk sekiz km/gün ve beş yüz mil (≈800 km) bilgisinden yalnız günlük mesafe alındı.
 - Samsun kaydı yalnız "yüz otuz iki günde bir kez, iki kurt, yüz seksen metre" olarak anlatıldı; "Türkiye'de ilk alçak rakım kaydı" iddiası anlatımda yok (Muğla'da iki yüz on beş metre kaydı var; Yamanlar makalesi).
+
+## 28.12.2026 yeniden yapılandırma, bilgi kontrolü tur 1 ve tutma düzeltmesi sonrası (Gustave + boz ayı biçimi; senarist)
+Cümle no 0'dan başlar. 'eski v1' satırları aynen korunmuştur (olgu kodları yukarıdaki tabloda). 19 = https://www.ntv.com.tr/galeri/turkiye/6-ayda-kars-ile-edirne-arasindaki-mesafeye-yakin-yol-yurudu,SfGGWPqEG02NF-P3W_JJUg (açıldı 28.12, AA haberi). 20 = https://www.nps.gov/mora/planyourvisit/upload/Carnivore-Tracks-12-20-21_508.pdf (açıldı 28.12, s.5). Diken, Habertürk, AA sitesi: proxy 403, açılmadı. Güzergâh: yayımlanmış GPS noktası yok; haritadaki çizgi temsilî.
+| no | cümle | kaynak | kaynakta geçen ifade |
+|---|---|---|---|
+| 0 | Sarıkamış'ta boynuna verici takılan bir kurt yürümeye başladı. | 19 | "Sarıkamış ilçesinde ... verici takılan 4 yaşındaki kurdun" ('boynuna': GPS tasması, çıkarım) |
+| 1 | İki bin yirmi birde vericiden gelen veriler, onu izleyenleri bile şaşırttı. | 19 | haber tarihi 29.12.2021; "farklı veriler ... bizi şaşırttı" |
+| 2 | Altı ayda yaklaşık bin altı yüz kilometre yürüdü. | 19 | "6 ayda 1600 kilometre yol katetti" |
+| 3 | Bu, Edirne ile Kars arasındaki mesafeye yakın. | 19 | "Edirne ile Kars arasındaki mesafe yaklaşık 1674 kilometre" |
+| 4 | Kurtlar köyün kıyısına kadar yaklaşabiliyor, ama insandan uzak yerleri seçiyor; peki neden onları görmüyoruz? | 1, 15 | eski v1 cümle 5 |
+| 5 | Cevabın tamamı sonda, haritaya döndüğümüzde. | - | soru / geçiş / kanal cümlesi, bilgi iddiası yok |
+| 6 | İlk ipucu saatte: Amerika'daki Yellowstone Ulusal Parkı'nda kurtlar en çok şafakta ve alacakaranlıkta etkin. | 4 | eski v1 cümle 6 |
+| 7 | Bir de şu var: patikada karşına bir kurt çıksa kaçmalı mısın? | - | soru / geçiş / kanal cümlesi, bilgi iddiası yok |
+| 8 | Birinci iz: saat. Kurt ne zaman dışarı çıkıyor? | - | eski v1 cümle 15 |
+| 9 | Kurdun vardiyası şafakta ve akşam alacasında yoğunlaşıyor; karanlıkta da çok iyi görüyor. | 4 | A7, A8 |
+| 10 | İkinci iz: insan. Kurt bizden neden kaçıyor? | - | eski v1 cümle 18 |
+| 11 | Utangaç bir hayvan bu; insandan genellikle uzak durmayı seçiyor. | 6 | A9 ('motor sesi' hikâye çerçevesi) |
+| 12 | Kurt orman yollarına ne kadar yaklaşıyor? | - | soru |
+| 13 | Bolu ve Düzce'de kesim yapılan hiçbir alanda kurt bulunamadı. | 15 | "Ormancılık faaliyetlerinin (kesim, sürütme vb.) devam ettiği hiçbir alanda kurt varlığı tespit edilememiştir" |
+| 14 | Kayıtların çoğu bin yüz metrenin üstündeydi. | 15 | "çoğunlukla 1.100 m üzerinde kaydedilmiştir (% 70)" |
+| 15 | Kısa cevap şu: kurt yok değil, senden uzak duruyor. | 6, 15 | A9 + B28 (utangaç, yerleşim ve otoyoldan uzak) |
+| 16 | Kars'ta vericili kurtların bazılarına araba çarptı, bazıları silahla öldürüldü. | 2 | "bazı vericili kurtlara araç çarptı, bazıları silahla öldürüldü" |
+| 17 | Peki kurt, seni görmeden de fark edebilir mi? | - | eski v1 cümle 26 |
+| 18 | Üçüncü iz: burun. | - | eski v1 cümle 27 |
+| 19 | Kurt bir ağacın dibinde durup burnunu toprağa yaklaştırıyor. | 3 | eski olgunun kısaltılmış hâli (aynı kaynak) |
+| 20 | Bir kokudan, başka bir kurdun cinsiyetini, ne yediğini ve kokunun ne kadar önce bırakıldığını okuyabiliyor. | 3 | eski v1 cümle 29 |
+| 21 | Burnu gerçekten ne kadar güçlü? | - | soru / geçiş / kanal cümlesi, bilgi iddiası yok |
+| 22 | Kurdun burnunun insanınkinden binlerce kat güçlü olduğu tahmin ediliyor. | 4 | eski v1 cümle 30 |
+| 23 | Yani sen kurdu göremeden, o seni çoktan koklamış olabilir. | 4 | eski v1 cümle 31 |
+| 24 | Bir de ses var: kurtlar ulumayla haber veriyor, topraklarını duyuruyor ve sürünün ne zaman toplanacağını ayarlıyor. | 4, 3 | eski v1 cümle 32 |
+| 25 | Yellowstone'da ulumalar ormanda on bir, açık alanda on altı kilometre öteden duyulabiliyor. | 4, 3 | eski v1 cümle 33 |
+| 26 | Karda kocaman bir iz gördün: kurt mu, köpek mi? | - | soru |
+| 27 | Kuzey Amerika kurtlarında ön ayak izi yaklaşık dokuz ile on üç santim uzunluğunda. | 20 | Front Track Length: 3 1/2–5 1/8 inches (8.9–13 cm) |
+| 28 | Ama iri bir köpek de kurda benzeyen iz bırakabiliyor. | 20 | "a 'wolf' track is instead a large breed domestic dog" |
+| 29 | Yakında insan ayak izi de varsa, baktığın iz iri bir köpeğe ait olabilir. | 20 | "A telltale sign that a 'wolf' track is instead a large breed domestic dog is the presence of nearby human tracks" |
+| 30 | Dördüncü iz: mesafe. Bir aile ne kadar yer kaplıyor? | - | soru / geçiş / kanal cümlesi, bilgi iddiası yok |
+| 31 | Yellowstone'da bir ailenin yaşam alanı ortalama dört yüz yirmi sekiz kilometrekare. | 4 | eski olgunun kısaltılmış hâli (aynı kaynak) |
+| 32 | Komşu sürülerin alanları üst üste binebiliyor, ama aynı yeri aynı anda kullanmıyorlar. | 9 | eski v1 cümle 36 |
+| 33 | Demek ki kurt yok değil: gecenin, utangaçlığın, burnun ve mesafenin arkasında. | - | eski v1 cümle 40 |
+| 34 | Baştaki dört yaşındaki kurt yalnızca otuz sekiz kiloydu. | 19 | "4 yaşında ve 38 kilogram ağırlığındaki kurdumuz" |
+| 35 | Ama dolaştığı alan İstanbul'un yüz ölçümünden büyüktü. | 19 | "İstanbul'un yüz ölçümünden daha büyük bir alan" |
+| 36 | Kurt sürüsünü kavgayla kurulmuş bir çete sananlar var. Oysa işin aslı bambaşka. | - | soru / geçiş / kanal cümlesi, bilgi iddiası yok |
+| 37 | Sürüde kimler var? | - | soru / geçiş / kanal cümlesi, bilgi iddiası yok |
+| 38 | Rastgele toplanmış bir grup değiller: sürü çoğunlukla tek bir üreyen çiftten ve onların çocuklarından oluşan bir aile. | 3 | eski v1 cümle 12 |
+| 39 | Sürüyü yöneten de bir kavga şampiyonu değil, anne ile baba. | 3, 9 | eski v1 cümle 13 |
+| 40 | Anne ile baba ağaç diplerine idrar bırakıp sınırı işaretliyor. | 4 | A44 |
+| 41 | Aile topraklarını ulumayla da koruyor; başka sürüler için bu işaretler ve ulumalar, sınırı gösteren bir tabela gibi. | 4 | eski v1 cümle 46 |
+| 42 | Kurtlar en çok hangi ayda uluyor? | - | soru / geçiş / kanal cümlesi, bilgi iddiası yok |
+| 43 | Yellowstone'da on bir binden fazla uluma kaydedildi; şubatta ulumalar mayısa göre dört kat daha sıktı. | 10 | eski v1 cümle 48 |
+| 44 | Bin altı yüz kilometrelik haritayı unutma; ona döneceğiz. | - | soru / geçiş / kanal cümlesi, bilgi iddiası yok |
+| 45 | Yavrular nerede doğuyor? | - | soru / geçiş / kanal cümlesi, bilgi iddiası yok |
+| 46 | Dişi kurt bu sırada yuva yeri arıyor. | 4 | A18, A17 (hikâye çerçevesi) |
+| 47 | Yuva bir kökün ya da kayanın altına kazılıyor. | 4 | excavated under large roots, boulders, hillsides |
+| 48 | Nisan ortası; Yellowstone'da yavrular çoğunlukla bu sıralarda doğuyor. | 4 | eski v1 cümle 64 |
+| 49 | Yavrular dünyaya gözleri kapalı geliyor. | 4 | A19 |
+| 50 | Gözlerini on iki ile on dört gün sonra açacaklar. | 4 | eski v1 cümle 66 |
+| 51 | Peki gözleri ne renk açılıyor? | - | soru / geçiş / kanal cümlesi, bilgi iddiası yok |
+| 52 | İlk bakışlarının rengi mavi olacak, çünkü kurt yavruları mavi gözlü doğuyor. | 4 | eski v1 cümle 67 |
+| 53 | Büyüdükçe bu renk açık sarıya, altına ya da kahverengiye dönüyor. | 4 | eski v1 cümle 68 |
+| 54 | Bu kanalda evinin çevresindeki komşuları kayıtlarla izliyoruz; daha çoğu yolda. | - | soru / geçiş / kanal cümlesi, bilgi iddiası yok |
+| 55 | Yavrular ilk altı hafta çoğunlukla yuvanın içinde kalıyor. | 9 | eski v1 cümle 71 |
+| 56 | Bu küçüklere yalnız anne mi bakıyor? | - | soru / geçiş / kanal cümlesi, bilgi iddiası yok |
+| 57 | Anne babayla birlikte sürünün diğer üyeleri de yavru büyütüyor. | 12 | B23 |
+| 58 | Alaska'da tasma kamerası, genç bir dişiyi yavrulara bakarken kaydetti. | 13 | yearling female attends pups (B26) |
+| 59 | Başka bir kayıtta baba, bir aylık yavruyla oynuyordu. | 13 | A breeding male plays with a month-old wolf pup (B26) |
+| 60 | Sence bir kurt bir günde en çok kaç kilometre yürür? | - | soru / geçiş / kanal cümlesi, bilgi iddiası yok |
+| 61 | Yavrular beş ile dokuz hafta süt emiyor. | 4 | eski v1 cümle 78 |
+| 62 | Sonra aile yemeği midesinde taşıyıp yavruların önüne bırakıyor. | 4 | brought food (regurgitation) (A20) |
+| 63 | Dört yavrunun hepsi büyüyecek mi? | - | eski v1 cümle 82 |
+| 64 | Yellowstone'da dört yavrudan ortalama üçü yıl sonuna ulaşıyor. | 4 | 4.4 at den emergence, 3.2 survive until late December |
+| 65 | Yavrular büyüdükçe yuvadan daha uzağa çıkıyor. | 3 | eski v1 cümle 88 |
+| 66 | Sonbahar; yavrular altı aylık oldu. | - | eski v1 cümle 107 |
+| 67 | Artık aileyle birlikte geniş bir alanda dolaşabiliyorlar ve avlanmaya yardım edebiliyorlar. | 3 | eski v1 cümle 108 |
+| 68 | Sonbaharda yabancı sürüler ulumalara daha sık karşılık veriyor. | 10 | Foreigners answered increasingly more often from October (B13, Yellowstone; ekran etiketi) |
+| 69 | Bir buçuk, iki yaşında iri avı tek başına yakalayabiliyorlar. | 3 | 1.5 to 2 years ... hunting large prey on their own (A25) |
+| 70 | O kadar yol yürüyen kurt nasıl görünmez kalıyor? Cevaba az kaldı. | - | soru / geçiş / kanal cümlesi, bilgi iddiası yok |
+| 71 | Yellowstone'da kurtlar ortalama iki yaşında sürüden ayrılıyor. | 4 | A26 |
+| 72 | Neden ayrılıyorlar? | - | eski v1 cümle 128 |
+| 73 | Sürüde genellikle tek bir üreyen çift var. | 3 | only one breeding pair in each pack (A26b) |
+| 74 | Eş arayan genç kurt, sürüde yer boşalmadıkça doğduğu yerden ayrılmak zorunda. | 3, 9 | eski v1 cümle 130 |
+| 75 | Sen bir genç kurtsun ve bütün hayatını bu toprakta geçirdin. | 3 | eski v1 cümle 132 |
+| 76 | Ayrılmak memleketten gitmek gibi: yollar, yabancı sürüler, insanlar. | 3 | A27 |
+| 77 | Yellowstone'da genç kurtlar sık sık aynı cinsiyetten kardeşleriyle birlikte yola çıkıyor. | 11 | "They will often disperse in same-sex cohorts" (B17) |
+| 78 | Kurtlar bir günde kırk sekiz kilometreye kadar yürüyebiliyor. | 9 | eski v1 cümle 137 |
+| 79 | Yola çıkan kurt günlerini yiyecek ve eş arayarak geçiriyor. | 3 | eski olgunun kısaltılmış hâli (aynı kaynak) |
+| 80 | Eşini en çok ulumayla arıyor, bir de kokuyla. | 3 | eski v1 cümle 143 |
+| 81 | Uluma iki ucu keskin: eş bulmaya yarıyor, ama bazen kurdun başını derde de sokabiliyor. | 10, 3 | eski v1 cümle 148 |
+| 82 | Genç kurt ne kadar uzağa gidiyor? | - | soru / geçiş / kanal cümlesi, bilgi iddiası yok |
+| 83 | İtalya Alpleri'nde genetik izlemeyle yeniden yakalanan kurtlar düz çizgide en az ortalama altmış altı kilometre uzaklaştı. | 8 | eski v1 cümle 151 |
+| 84 | En uzun yolculuk en az beş yüz on yedi kilometreydi. | 8 | eski v1 cümle 152 |
+| 85 | Amerika'da bir Meksika kurdu iki ayda gittiği yolla en az bin iki yüz kilometre kat etti. | 3 | eski v1 cümle 153 |
+| 86 | Üstelik kuzeye gidip sonra doğduğu topraklara geri döndü. | 3 | eski v1 cümle 154 |
+| 87 | Çoğu genç kurt bu kadar uzağa gitmiyor. | - | eski v1 cümle 155 |
+| 88 | Bu yolculuk nasıl bitiyor? | - | soru / geçiş / kanal cümlesi, bilgi iddiası yok |
+| 89 | Yellowstone'da kurtlar ortalama dört beş yıl yaşıyor; kaydedilen en yaşlı kurt on iki buçuk yaşına kadar yaşadı. | 4, 17 | eski v1 cümle 156 |
+| 90 | Yellowstone'da tasmalı kurtların çoğu sonunda rakip sürülerin elinde ölmüş; yabancı topraklar tehlikeli. | 4 | eski v1 cümle 157 |
+| 91 | Bazı kurtlar eş bulup yeni bir sürü kuruyor. | 3 | eski v1 cümle 158 |
+| 92 | Bazıları uzun süre eş bulamıyor ve zaman zaman doğduğu sürüye geri dönüyor. | 3 | eski v1 cümle 159 |
+| 93 | Peki bir gün yolunda bir kurt belirirse? | - | eski v1 cümle 164 |
+| 94 | Sen bir yolcusun ve ormanın kıyısında bir kurt belirdi. | - | eski v1 cümle 165 |
+| 95 | Baştaki sorunun cevabı kısa: kaçmıyorsun. | 6 | "If a wolf approaches you, do not run" (28.12 yeniden açıldı) |
+| 96 | Koşmuyor, sırtını dönmüyor, dik durup sesini yükseltiyorsun; kurt çok yakınsa yüzü ona dönük yavaşça geri çekiliyorsun. | 6, 5, 7 | eski v1 cümle 166 |
+| 97 | Yanında çocuk varsa onu yakınında tutuyorsun. | 6 | "Keep children near you while hiking" (28.12 açıldı) |
+| 98 | Ona asla yiyecek de vermiyorsun. | 4, 6 | "Never feed a wolf or any other wildlife" (28.12 yeniden açıldı) |
+| 99 | Tuhaf davranan bir kurt görürsen uzaklaş ve yetkililere haber ver. | 4 | "Report the presence of wolves near developed areas or any wolf behaving strangely" |
+| 100 | Kurt normalde tehlike sayılmıyor; sorun, yiyecekle insana alıştırılınca başlıyor. | 4 | "Wolves are not normally a danger to humans, unless humans habituate them by providing them with food" (28.12 yeniden açıldı) |
+| 101 | Yellowstone'da hiçbir kurt insana saldırmadı, ama başka yerlerde birkaç saldırı olmuş. | 4 | "No wolf has attacked a human in Yellowstone, but a few attacks have occurred in other places" (28.12 yeniden açıldı) |
+| 102 | Ya ısırırsa? | - | soru / geçiş / kanal cümlesi, bilgi iddiası yok |
+| 103 | Isırık ya da tırmalama olursa yarayı bol su ve sabunla uzun uzun yıkayıp sağlık kuruluşuna gidiyorsun. | 18 | yarayı su ve sabunla uzun süre yıka, sağlık kuruluşu (WHO) |
+| 104 | Şimdi baştaki haritaya dönelim. | - | soru / geçiş / kanal cümlesi, bilgi iddiası yok |
+| 105 | O kurt altı ayda Kars, Ağrı ve Erzurum'u dolaşmıştı. | 19 | "Kars, Ağrı ve Erzurum'da ... güzergah" |
+| 106 | Peki böyle bir yolcu neden kolay kolay görünmüyor? | - | soru / geçiş / kanal cümlesi, bilgi iddiası yok |
+| 107 | Dört iz de aynı yere çıkıyor: kurt geceyi seçiyor, insandan kaçıyor, kokuyla ve ulumayla konuşuyor, geniş alanda yaşıyor. | 4, 6, 3 | eski v1 cümle 168 |
+| 108 | O bölgede kurtlar, ayılar ve vaşaklar ormanlardan bile büyük alanlar kullanabiliyor. | 19 | "ayılarımız, kurtlarımız ve vaşaklarımız, mevcut ormanların yüz ölçümünden daha büyük alanlar kullanabiliyorlar" |
+| 109 | Sen onu görmedin; ama o belki seni çoktan fark etti. | 4 | eski v1 cümle 171 |
+| 110 | Görmemek, orada olmamak demek değil. | - | eski v1 cümle 174 |
+| 111 | Karşılaşırsan serisinin sıradaki bölümünü sen seç: yaban domuzu mu, çoban köpeği mi? | - | soru / geçiş / kanal cümlesi, bilgi iddiası yok |
+| 112 | Komşunu tanı. Sıradaki bölüm için abone ol. | - | soru / geçiş / kanal cümlesi, bilgi iddiası yok |

@@ -1,0 +1,534 @@
+{
+ "dikey": true,
+ "baslik": "Kışın Kedi Suyunu Sakın Bu Kaba Koyma! ❄️ #shorts",
+ "aciklama": "Ayazda metal su kabına kedinin dili yapışabilir. Çekme; dilin yanındaki metale ılık su dök, sonra kurula ve veterineri ara.\n\nÖnemli: Kışın su vermeyi bırakma; plastik ve derin kap kullan. Kanama ya da yara varsa hemen veterinere götür. Isırır ya da tırmalarsa yarayı sabunla yıka, sağlık kuruluşuna git. Bu video veteriner muayenesinin yerini tutmaz.\n\nGörüntüler: kendi çizgi 3D çizimimiz\n\n#shorts #kedi #yavrukedi #sokakkedisi #hayvansevgisi #avludakikomşular",
+ "etiketler": [
+  "kedi su kabı",
+  "kışın kediye su",
+  "sokak kedisi",
+  "yavru kedi",
+  "kedinin dili yapıştı",
+  "kedi bakımı",
+  "shorts"
+ ],
+ "beyan": "Görüntüler Blender ile çizilmiş çizgi 3D canlandırmadır; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "duygu_piyano_keman_magmi",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm gentle voice, alarmed in the first sentence, urgent and firm on 'sakın yapma', clear and lively in the advice, joyful relief when the kitten is freed, surprised at the frozen water, last sentence ominous and calm, brisk pace without long pauses, natural breathing, native Istanbul Turkish accent.",
+ "sabit_yorum": "Kapındaki su kabından en son hangi hayvan içti? Anlat 👇🐾\n\nNot: Kışın su vermeyi bırakma; plastik ve derin kap kullan.",
+ "sahneler": [
+  {
+   "ad": "Metal kap",
+   "cumleler": [
+    {
+     "yazi": "Yavru su içerken dili birden kaba yapıştı.",
+     "sfx": [
+      {
+       "ad": "freesound/ruzgar.mp3",
+       "t": 0,
+       "db": -22,
+       "sure": 2
+      },
+      {
+       "ad": "freesound/metal_gicirti.mp3",
+       "t": 0.02,
+       "db": -16,
+       "sure": 0.7
+      },
+      {
+       "ad": "freesound/yavru_miyav.mp3",
+       "t": 1.05,
+       "db": -14
+      }
+     ]
+    },
+    {
+     "yazi": "Annesi koşup geldi ama o da çaresiz.",
+     "sonra_bekle": 0.3,
+     "sfx": [
+      {
+       "ad": "freesound/kacis.mp3",
+       "t": 0.05,
+       "db": -20,
+       "sure": 1.1
+      },
+      {
+       "ad": "freesound/ruzgar.mp3",
+       "t": 0,
+       "db": -26,
+       "sure": 2.5
+      }
+     ]
+    },
+    {
+     "yazi": "İlk aklına çekmek gelir; sakın yapma!",
+     "sfx": [
+      {
+       "ad": "freesound/gerilim.mp3",
+       "t": 0.1,
+       "db": -18,
+       "sure": 1.3
+      },
+      {
+       "ad": "freesound/hata.mp3",
+       "t": 1.45,
+       "db": -17
+      }
+     ]
+    },
+    {
+     "yazi": "Çekersen dilinin derisi soyulabilir.",
+     "sonra_bekle": 0.35,
+     "sfx": [
+      {
+       "ad": "freesound/metal_gicirti.mp3",
+       "t": 0.1,
+       "db": -19,
+       "sure": 1.2
+      },
+      {
+       "ad": "pop.wav",
+       "t": 0.55,
+       "db": -12
+      }
+     ]
+    },
+    {
+     "yazi": "Suçlu su değil, kap: Islak dil, buz gibi metale yapışabilir.",
+     "sfx": [
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 0.35,
+       "db": -22
+      },
+      {
+       "ad": "freesound/hata.mp3",
+       "t": 0.98,
+       "db": -19
+      },
+      {
+       "ad": "freesound/citirti.mp3",
+       "t": 1.9,
+       "db": -14,
+       "sure": 1.7
+      }
+     ]
+    },
+    {
+     "yazi": "Yavruyu sakin tut, dilin yanındaki metale ılık su dök.",
+     "sfx": [
+      {
+       "ad": "freesound/su_sicrama.mp3",
+       "t": 0.7,
+       "db": -16,
+       "sure": 2.0
+      }
+     ]
+    },
+    {
+     "yazi": "Sıcak değil, ılık; burnuna su kaçmasın.",
+     "sfx": [
+      {
+       "ad": "freesound/buhar_tissama.mp3",
+       "t": 0.05,
+       "db": -20,
+       "sure": 1.0
+      },
+      {
+       "ad": "freesound/hata.mp3",
+       "t": 0.45,
+       "db": -18
+      },
+      {
+       "ad": "pop.wav",
+       "t": 1.5,
+       "db": -11
+      }
+     ]
+    },
+    {
+     "yazi": "Bekle, zorlama… ve dili kurtuldu!",
+     "sonra_bekle": 0.35,
+     "sfx": [
+      {
+       "ad": "freesound/su_sicrama.mp3",
+       "t": 0.05,
+       "db": -19,
+       "sure": 1.3
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 2.05,
+       "db": -9
+      },
+      {
+       "ad": "freesound/yavru_miyav.mp3",
+       "t": 2.4,
+       "db": -17
+      }
+     ]
+    },
+    {
+     "yazi": "Ama tehlike bitmedi: Islak tüy onu hızla üşütür.",
+     "sfx": [
+      {
+       "ad": "freesound/gerilim.mp3",
+       "t": 0.2,
+       "db": -16,
+       "sure": 1.8
+      },
+      {
+       "ad": "freesound/ruzgar.mp3",
+       "t": 0,
+       "db": -22,
+       "sure": 3
+      }
+     ]
+    },
+    {
+     "yazi": "Hemen kurula, sıcak bir yere al. Veterineri ara!",
+     "sonra_bekle": 0.3,
+     "sfx": [
+      {
+       "ad": "freesound/kagit_hisirti.mp3",
+       "t": 0.1,
+       "db": -17,
+       "sure": 1.1
+      },
+      {
+       "ad": "pop.wav",
+       "t": 1.95,
+       "db": -10
+      }
+     ]
+    },
+    {
+     "yazi": "Annesi de peşinden gelip ona sokuluyor.",
+     "sfx": [
+      {
+       "ad": "freesound/mirlama.mp3",
+       "t": 0.15,
+       "db": -12,
+       "sure": 2.0
+      }
+     ]
+    },
+    {
+     "yazi": "Metal kabı kaldır, yerine plastik koy.",
+     "sfx": [
+      {
+       "ad": "freesound/hata.mp3",
+       "t": 0.15,
+       "db": -18
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 0.85,
+       "db": -10
+      },
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 1.38,
+       "db": -20
+      }
+     ]
+    },
+    {
+     "yazi": "Yavru yeni kaptan kana kana içti. Mutlu son!",
+     "sonra_bekle": 0.45,
+     "sfx": [
+      {
+       "ad": "freesound/yalama_uzun.mp3",
+       "t": 0.3,
+       "db": -15,
+       "sure": 1.8
+      }
+     ]
+    },
+    {
+     "yazi": "Derken sabah oldu: Yeni kaptaki su donmuş!",
+     "sfx": [
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 0.08,
+       "db": -20
+      },
+      {
+       "ad": "freesound/citirti.mp3",
+       "t": 0.95,
+       "db": -14,
+       "sure": 1.2
+      }
+     ]
+    },
+    {
+     "yazi": "Derin kap seç, suyu günde en az iki kez tazele.",
+     "sonra_bekle": 0.3,
+     "sfx": [
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 0.12,
+       "db": -11
+      },
+      {
+       "ad": "freesound/su_sicrama.mp3",
+       "t": 1.35,
+       "db": -17,
+       "sure": 1.5
+      }
+     ]
+    },
+    {
+     "yazi": "Ama komşunun kapısında hâlâ metal bir kap duruyordu.",
+     "sfx": [
+      {
+       "ad": "freesound/ruzgar.mp3",
+       "t": 0,
+       "db": -22,
+       "sure": 3
+      },
+      {
+       "ad": "freesound/gerilim.mp3",
+       "t": 1.6,
+       "db": -19,
+       "sure": 1.6
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ikonlar": [
+   {
+    "cumle": 0,
+    "tur": "yazi",
+    "e": "SAKIN ÇEKME!",
+    "xy": [
+     0.5,
+     0.74
+    ],
+    "ofs": 0,
+    "sure": 1.9,
+    "boy": 96
+   },
+   {
+    "cumle": 1,
+    "tur": "yazi",
+    "e": "ANNESİ ÇARESİZ 😿",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 1.2,
+    "sure": 1.4,
+    "boy": 80
+   },
+   {
+    "cumle": 2,
+    "tur": "yazi",
+    "e": "ÇEKME ❌",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 1.4,
+    "sure": 1.2,
+    "boy": 96
+   },
+   {
+    "cumle": 3,
+    "tur": "yazi",
+    "e": "DERİSİ SOYULABİLİR",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 0.5,
+    "sure": 1.8,
+    "boy": 80
+   },
+   {
+    "cumle": 4,
+    "tur": "yazi",
+    "e": "AYAZDA METAL YAPIŞTIRIR 🥶",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 1.75,
+    "sure": 2.1,
+    "boy": 66
+   },
+   {
+    "cumle": 5,
+    "tur": "yazi",
+    "e": "§KALIN ELDİVEN 🧤 ILIK SU",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 0.4,
+    "sure": 2.7,
+    "boy": 72
+   },
+   {
+    "cumle": 6,
+    "tur": "yazi",
+    "e": "SICAK DEĞİL",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 0.35,
+    "sure": 1.1,
+    "boy": 90
+   },
+   {
+    "cumle": 6,
+    "tur": "yazi",
+    "e": "BURNUNA KAÇMASIN",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 1.55,
+    "sure": 1.1,
+    "boy": 80
+   },
+   {
+    "cumle": 7,
+    "tur": "yazi",
+    "e": "ZORLAMA",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 0.1,
+    "sure": 1.4,
+    "boy": 96
+   },
+   {
+    "cumle": 8,
+    "tur": "yazi",
+    "e": "TEHLİKE BİTMEDİ!",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 0.25,
+    "sure": 2.6,
+    "boy": 84
+   },
+   {
+    "cumle": 9,
+    "tur": "yazi",
+    "e": "KURULA + VETERİNERİ ARA",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 0.15,
+    "sure": 2.9,
+    "boy": 72
+   },
+   {
+    "cumle": 10,
+    "tur": "yazi",
+    "e": "ISIRIRSA YIKA,",
+    "xy": [
+     0.5,
+     0.095
+    ],
+    "ofs": 0.0,
+    "sure": 2.25,
+    "boy": 72
+   },
+   {
+    "cumle": 10,
+    "tur": "yazi",
+    "e": "SAĞLIK KURULUŞUNA GİT",
+    "xy": [
+     0.5,
+     0.158
+    ],
+    "ofs": 0.0,
+    "sure": 2.25,
+    "boy": 66
+   },
+   {
+    "cumle": 11,
+    "tur": "yazi",
+    "e": "§PLASTİK KAP ✅",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 0.95,
+    "sure": 1.3,
+    "boy": 90
+   },
+   {
+    "cumle": 13,
+    "tur": "yazi",
+    "e": "SU DONDU ❄️",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 1.0,
+    "sure": 1.9,
+    "boy": 90
+   },
+   {
+    "cumle": 14,
+    "tur": "yazi",
+    "e": "§DERİN KAP • SIK TAZELE",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 0.3,
+    "sure": 2.5,
+    "boy": 76
+   },
+   {
+    "cumle": 15,
+    "tur": "yazi",
+    "e": "KOMŞUDA METAL KAP!",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 0.25,
+    "sure": 1.75,
+    "boy": 80
+   }
+  ],
+  "cta": [],
+  "son": null
+ },
+ "ara_cumle": 0.2,
+ "giris_sn": 0.0,
+ "bitis_sn": 0.35,
+ "muzik_db": -15,
+ "muzik_oran": 2,
+ "altyazi_y": 0.775,
+ "ozgunluk": "Kendi çizgi 3D çizimimiz; metal kaba yapışan dil, kurtarma sırası ve kap seçimi.",
+ "dongu": "Son kare ilk kareyle aynı kadraj; son cümle 'metal bir kap duruyordu' ilk cümle 'yavru su içerken…'e bağlanır.",
+ "deney_cagri": "Kapanış sorusu yalnız ekranda.",
+ "altyazi_ilk_gizle": 2.0,
+ "klip_fps": 30,
+ "muzik_dikissiz": true
+}

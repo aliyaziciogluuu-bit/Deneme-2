@@ -93,7 +93,18 @@ def main():
         dongu = bool(json.loads((k / "senaryo.json").read_text(encoding="utf-8")).get("dongu"))  # 26.12: döngülü Shorts'ta müzik sonda kısılmaz (bitti sinyali vermesin)
         solma = "afade=t=in:d=0.03,afade=t=out:st={:.2f}:d=0.03".format(max(sure - 0.03, 0)) if dongu else \
             "afade=t=in:d=0.3,afade=t=out:st={:.2f}:d=1.2".format(max(sure - 1.2, 0))
-        filtre.append(f"[{m}:a]aformat=channel_layouts=stereo,volume={g.muzik_seviye}dB,atrim=0:{sure:.2f},{solma}[muz0]")
+        if json.loads((k / "senaryo.json").read_text(encoding="utf-8")).get("muzik_dikissiz"):
+            # 29.12.2026 (m47): müzik başa kesintisiz döner. Son 1,2 sn, başlangıçtan hemen önceki müziğe geçer;
+            # böylece son örnek ile ilk örnek aynı kaydın art arda gelen parçalarıdır, solma gerekmez.
+            g_, b_ = 1.2, 4.0  # geçiş süresi, kayıtta başlangıç
+            filtre.append(f"[{m}:a]aformat=channel_layouts=stereo,asplit=2[dk1][dk2]")
+            filtre.append(f"[dk1]atrim={b_}:{b_ + sure:.4f},asetpts=PTS-STARTPTS,afade=t=out:st={sure - g_:.4f}:d={g_}:curve=qsin[dk3]")
+            filtre.append(f"[dk2]atrim={b_ - g_}:{b_},asetpts=PTS-STARTPTS,afade=t=in:d={g_}:curve=qsin,adelay={int((sure - g_) * 1000)}:all=1[dk4]")
+            filtre.append("[dk3][dk4]amix=inputs=2:duration=first:normalize=0[dk5]")
+            kaynak_m, solma = "dk5", "anull"
+        else:
+            kaynak_m = f"{m}:a"
+        filtre.append(f"[{kaynak_m}]aformat=channel_layouts=stereo,volume={g.muzik_seviye}dB,atrim=0:{sure:.2f},{solma}[muz0]")
         oran = json.loads((k / "senaryo.json").read_text(encoding="utf-8")).get("muzik_oran", 6)  # 18 Ara: Melo gibi duyulur müzik için daha az bastırma
         filtre.append(f"[muz0][anahtar]sidechaincompress=threshold=0.03:ratio={oran}:attack=20:release=350[muz]")
         ana, etiketler = "[konus]", etiketler + ["[muz]"]

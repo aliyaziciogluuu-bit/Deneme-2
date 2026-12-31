@@ -1,0 +1,366 @@
+{
+ "dikey": true,
+ "baslik": "Üşüyen Yavru Kediyi Sakın Hemen Besleme! ❄️ #shorts",
+ "aciklama": "Karda üşümüş yavru kedi bulursan önce doyurma, önce yavaş yavaş ısıt ve veterineri ara. Buz gibi beden mamayı sindiremez, mama ciğerine kaçabilir.\n\nÖnemli: Yavruyu zorla besleme, biberonu sıkma. Mamayı gece de birkaç saatte bir ver. Kıpırdayamayan yavruyu ısı kaynağıyla yalnız bırakma. Bu video veteriner muayenesinin yerini tutmaz.\n\nKaynak: Merck Veterinary Manual (merckvetmanual.com) – Management of the Neonate in Dogs and Cats\nGörüntüler: kendi çizgi 3D çizimimiz\n\n#shorts #kedi #yavrukedi #kedibakımı #hayvansevgisi #avludakikomşular",
+ "etiketler": [
+  "yavru kedi bulursan",
+  "üşüyen yavru kedi",
+  "yavru kedi bakımı",
+  "yavru kedi ne yer",
+  "sokak kedisi",
+  "yavru kedi",
+  "shorts"
+ ],
+ "beyan": "Görüntüler Blender ile çizilmiş çizgi 3D canlandırmadır; seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "duygu_piyano_keman_magmi",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm gentle voice, quietly shocked in the second sentence, clear, caring and lively in the advice, brisk pace without long pauses, natural breathing, native Istanbul Turkish accent.",
+ "sabit_yorum": "Soğukta en son hangi hayvana yardım ettin? Anlat 👇🐾\n\nNot: Yavruyu zorla besleme, biberonu sıkma; önce ısıt ve veterineri ara.",
+ "sahneler": [
+  {
+   "ad": "Üşüyen yavru",
+   "cumleler": [
+    {
+     "yazi": "Karda donan bir yavru buldun, eve alıp hemen doyurdun.",
+     "sfx": [
+      {
+       "ad": "freesound/ruzgar.mp3",
+       "t": 0,
+       "db": -22,
+       "sure": 1.7
+      },
+      {
+       "ad": "freesound/plop.mp3",
+       "t": 0.42,
+       "db": -9
+      },
+      {
+       "ad": "pop.wav",
+       "t": 2.18,
+       "db": -10
+      },
+      {
+       "ad": "freesound/yavru_miyav.mp3",
+       "t": 1.1,
+       "db": -15
+      }
+     ]
+    },
+    {
+     "yazi": "Az önce onu tehlikeye attın.",
+     "sonra_bekle": 0.4,
+     "sfx": [
+      {
+       "ad": "freesound/gerilim.mp3",
+       "t": 0.1,
+       "db": -16,
+       "sure": 1.5
+      }
+     ]
+    },
+    {
+     "yazi": "Neden mi? Buz gibi bir beden mamayı sindiremez.",
+     "sfx": [
+      {
+       "ad": "freesound/kalp_atisi.mp3",
+       "t": 0.1,
+       "db": -14,
+       "sure": 2.6
+      }
+     ]
+    },
+    {
+     "yazi": "Yutması da zayıflar; mama ciğerine kaçabilir.",
+     "sonra_bekle": 0.35,
+     "sfx": [
+      {
+       "ad": "freesound/yutkunma.mp3",
+       "t": 0.3,
+       "db": -14
+      }
+     ]
+    },
+    {
+     "yazi": "Yani önce mama değil, ısı.",
+     "sonra_bekle": 0.35,
+     "sfx": [
+      {
+       "ad": "pop.wav",
+       "t": 0.5,
+       "db": -10
+      }
+     ]
+    },
+    {
+     "yazi": "Ama sobanın dibine koyma; minicik derisi yanabilir.",
+     "sfx": [
+      {
+       "ad": "pop.wav",
+       "t": 0.12,
+       "db": -10
+      },
+      {
+       "ad": "freesound/hata.mp3",
+       "t": 1.6,
+       "db": -18
+      }
+     ]
+    },
+    {
+     "yazi": "Havluya sarılı ılık şişe koy; isterse uzaklaşabilsin.",
+     "sfx": [
+      {
+       "ad": "pop.wav",
+       "t": 0.12,
+       "db": -10
+      }
+     ]
+    },
+    {
+     "yazi": "Yavaş yavaş ısıt; bu sırada veterineri ara.",
+     "sonra_bekle": 0.3,
+     "sfx": [
+      {
+       "ad": "freesound/tiktak.mp3",
+       "t": 0.1,
+       "db": -16,
+       "sure": 1.6
+      },
+      {
+       "ad": "pop.wav",
+       "t": 0.95,
+       "db": -10
+      }
+     ]
+    },
+    {
+     "yazi": "Isınınca yavru kedi süt maması ver; inek sütü ishal yapabilir.",
+     "sfx": [
+      {
+       "ad": "pop.wav",
+       "t": 0.1,
+       "db": -10
+      },
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 0.6,
+       "db": -20
+      },
+      {
+       "ad": "freesound/hata.mp3",
+       "t": 2.2,
+       "db": -18
+      }
+     ]
+    },
+    {
+     "yazi": "Sırtüstü yatırma; yüzüstü emsin, emmiyorsa zorlama.",
+     "sonra_bekle": 0.3,
+     "sfx": [
+      {
+       "ad": "freesound/hata.mp3",
+       "t": 0.2,
+       "db": -18
+      },
+      {
+       "ad": "freesound/ding.mp3",
+       "t": 1.45,
+       "db": -20
+      }
+     ]
+    },
+    {
+     "yazi": "Sırtı sıcak, karnı tok. Artık her şey tamam.",
+     "sonra_bekle": 0.45,
+     "sfx": [
+      {
+       "ad": "freesound/mirlama.mp3",
+       "t": 0.3,
+       "db": -12,
+       "sure": 2.7
+      }
+     ]
+    },
+    {
+     "yazi": "Ama hâlâ ağlıyor. İlk üç haftada tuvaletini tek başına yapamaz."
+    },
+    {
+     "yazi": "Annesi yalar; sen her mamadan sonra ılık, nemli pamukla dokun.",
+     "sfx": [
+      {
+       "ad": "freesound/yalama_kisa.mp3",
+       "t": 0.2,
+       "db": -16,
+       "sure": 1.4
+      },
+      {
+       "ad": "pop.wav",
+       "t": 1.75,
+       "db": -10
+      }
+     ]
+    },
+    {
+     "yazi": "Toparlansa bile hemen veterinere götür.",
+     "sonra_bekle": 0.3,
+     "sfx": [
+      {
+       "ad": "pop.wav",
+       "t": 0.05,
+       "db": -10
+      }
+     ]
+    },
+    {
+     "yazi": "Yavru üşümemiş ve güvendeyse, uzaktan annesini bekle."
+    },
+    {
+     "yazi": "Kar yağarken kapının önünden yine bir ses gelir.",
+     "sfx": [
+      {
+       "ad": "freesound/ruzgar.mp3",
+       "t": 0,
+       "db": -22,
+       "sure": 2.4
+      },
+      {
+       "ad": "freesound/yavru_miyav.mp3",
+       "t": 0.55,
+       "db": -13
+      },
+      {
+       "ad": "freesound/yavru_miyav.mp3",
+       "t": 1.45,
+       "db": -14
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ikonlar": [
+   {
+    "cumle": 0,
+    "tur": "yazi",
+    "e": "SAKIN HEMEN BESLEME! ❄️",
+    "xy": [
+     0.5,
+     0.74
+    ],
+    "ofs": 0,
+    "sure": 1.9,
+    "boy": 76
+   },
+   {
+    "cumle": 11,
+    "tur": "yazi",
+    "e": "İLK 3 HAFTA",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 1.2,
+    "sure": 2.3,
+    "boy": 84
+   },
+   {
+    "cumle": 9,
+    "tur": "yazi",
+    "e": "BİBERONU SIKMA ✋",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 1.4,
+    "sure": 1.7,
+    "boy": 80
+   },
+   {
+    "cumle": 6,
+    "tur": "yazi",
+    "e": "BAŞINDA DUR 👀",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 1.4,
+    "sure": 1.7,
+    "boy": 80
+   },
+   {
+    "cumle": 2,
+    "tur": "yazi",
+    "e": "SİNDİREMEZ ❄️",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 1.0,
+    "sure": 1.8,
+    "boy": 88
+   },
+   {
+    "cumle": 3,
+    "tur": "yazi",
+    "e": "CİĞER ⚠️",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 1.1,
+    "sure": 1.3,
+    "boy": 96
+   },
+   {
+    "cumle": 4,
+    "tur": "yazi",
+    "e": "1. ÖNCE ISI 🔥",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 0.5,
+    "sure": 1.2,
+    "boy": 88
+   },
+   {
+    "cumle": 8,
+    "tur": "yazi",
+    "e": "2. SONRA SÜT MAMASI 🍼",
+    "xy": [
+     0.5,
+     0.115
+    ],
+    "ofs": 0.2,
+    "sure": 1.6,
+    "boy": 76
+   }
+  ],
+  "cta": [],
+  "son": null
+ },
+ "ara_cumle": 0.2,
+ "giris_sn": 0.0,
+ "bitis_sn": 0.35,
+ "muzik_db": -15,
+ "muzik_oran": 2,
+ "altyazi_y": 0.775,
+ "ozgunluk": "Kendi çizgi 3D çizimimiz; mama öncesi ısıtma sırası ve vücut içi anlatım.",
+ "dongu": "Son kare ilk kareyle aynı (karlı kapı önü); son cümle 'yine bir ses gelir' ilk cümle 'bir yavru buldun'a bağlanır.",
+ "deney_cagri": "Kapanış sorusu yalnız ekranda.",
+ "altyazi_ilk_gizle": 2.0,
+ "klip_fps": 30,
+ "muzik_dikissiz": true
+}

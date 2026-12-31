@@ -1,0 +1,109 @@
+{
+ "000": {
+  "yazi": "Yavru, dolu su kabını bırakıp yağmurdaki çamurlu suya koştu.",
+  "duyulan": "Yavru dolu su kabını bırakıp yağmurda ki çamurlu suya koştu.",
+  "hata": 0,
+  "sure": 3.08,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "O suda, arabalardan sızan antifriz bile olabilir!",
+  "duyulan": "O suda arabalardan sızan antifriz bile olabilir.",
+  "hata": 0,
+  "sure": 2.68,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Tam içecekken şemsiyenle yetiştin.",
+  "duyulan": "Tam içecekken şemsiyenle yetiştin.",
+  "hata": 0,
+  "sure": 1.74,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Kabı tertemizdi. Peki neden içmedi?",
+  "duyulan": "Kabı tertemizdi. Peki neden içmedi?",
+  "hata": 0,
+  "sure": 2.32,
+  "uygun": true,
+  "not": "1. kayıttan alındı (large-v3 temiz duydu)"
+ },
+ "004": {
+  "yazi": "Belki su mamaya çok yakındı; birçok kedi bunu sevmez.",
+  "duyulan": "Belki sumamaya çok yakındı. Birçok kedi bunu sevmez.",
+  "hata": 0,
+  "sure": 2.68,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Kabı uzağa taşıdın. Yavru kokladı, içmedi.",
+  "duyulan": "Kabı uzağa taşıdın. Yavru kokladı içmedi.",
+  "hata": 0,
+  "sure": 2.84,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Ya da kap dardı: Bazı kediler bıyığı kenara değsin istemez.",
+  "duyulan": "Ya da kap dardı. Bazı kediler bıyığı kenara değsin istemez.",
+  "hata": 0,
+  "sure": 3.3,
+  "uygun": true,
+  "not": "1. kayıttan alındı (large-v3 temiz duydu)"
+ },
+ "007": {
+  "yazi": "Geniş, sığ bir seramik kâse aldın. Resmen misafir takımı!",
+  "duyulan": "Geniş, sığ bir seramik kase aldın. Resmen misafir takımı.",
+  "hata": 0,
+  "sure": 3.26,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Bitti mi? Hayır! Yavru yine kapıdan çamurlu suya koştu.",
+  "duyulan": "Bitti mi? Hayır. Yavru yine kapıdan çamurlu suya koştu.",
+  "hata": 0,
+  "sure": 3.62,
+  "uygun": true
+ },
+ "009": {
+  "yazi": "Herkes onu nazlı sandı. Meğer yeni köşe, tuvaletinin dibiymiş!",
+  "duyulan": "Herkes onu nazlı sandı, meğer yeni köşe tuvaletinin dibiymiş.",
+  "hata": 0,
+  "sure": 3.86,
+  "uygun": true
+ },
+ "010": {
+  "yazi": "Sen tuvalette su içer misin?",
+  "duyulan": "Sen tuvalette su içer misin?",
+  "hata": 0,
+  "sure": 1.28,
+  "uygun": true
+ },
+ "011": {
+  "yazi": "Suyu mamadan da tuvaletten de uzağa taşıdın.",
+  "duyulan": "Suyu mamadan da tuvaletten de uzağa taşıdın.",
+  "hata": 0,
+  "sure": 2.38,
+  "uygun": true
+ },
+ "012": {
+  "yazi": "Yavru kokladı, sana baktı… ve kana kana içti.",
+  "duyulan": "Yavru kokladı, sana baktı ve kana kana içti.",
+  "hata": 0,
+  "sure": 3.38,
+  "uygun": true
+ },
+ "013": {
+  "yazi": "Sonra ıslak patisini eline koydu.",
+  "duyulan": "Sonra ıslak patisini eline koydu.",
+  "hata": 0,
+  "sure": 1.7,
+  "uygun": true
+ },
+ "014": {
+  "yazi": "Her şey o yağmurlu gün başlamıştı.",
+  "duyulan": "Her şey o yağmurlu gün başlamıştı.",
+  "hata": 0,
+  "sure": 1.6,
+  "uygun": true
+ }
+}

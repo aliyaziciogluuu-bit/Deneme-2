@@ -1,0 +1,114 @@
+{
+ "000": {
+  "yazi": "Karda donan bir yavru buldun, eve alıp hemen doyurdun.",
+  "duyulan": "Karda donan bir yavru buldun, eve alıp hemen doyurdun.",
+  "hata": 0,
+  "sure": 2.8,
+  "uygun": true
+ },
+ "001": {
+  "yazi": "Az önce onu tehlikeye attın.",
+  "duyulan": "Az önce onu tehlikeye attın.",
+  "hata": 0,
+  "sure": 1.48,
+  "uygun": true
+ },
+ "002": {
+  "yazi": "Neden mi? Buz gibi bir beden mamayı sindiremez.",
+  "duyulan": "Neden mi? Buz gibi bir beden mamayı sindiremez.",
+  "hata": 0,
+  "sure": 2.72,
+  "uygun": true
+ },
+ "003": {
+  "yazi": "Yutması da zayıflar; mama ciğerine kaçabilir.",
+  "duyulan": "Yutması da zayıflar mama ciğerine kaçabilir.",
+  "hata": 0,
+  "sure": 2.14,
+  "uygun": true
+ },
+ "004": {
+  "yazi": "Yani önce mama değil, ısı.",
+  "duyulan": "Yani önce mama değil, ısı.",
+  "hata": 0,
+  "sure": 1.48,
+  "uygun": true
+ },
+ "005": {
+  "yazi": "Ama sobanın dibine koyma; minicik derisi yanabilir.",
+  "duyulan": "Ama sobanın dibine koyma, minicik derisi yanabilir.",
+  "hata": 0,
+  "sure": 2.94,
+  "uygun": true
+ },
+ "006": {
+  "yazi": "Havluya sarılı ılık şişe koy; isterse uzaklaşabilsin.",
+  "duyulan": "Havluya sarılı ılık şişe koy, isterse uzaklaşabilsin.",
+  "hata": 0,
+  "sure": 2.98,
+  "uygun": true
+ },
+ "007": {
+  "yazi": "Yavaş yavaş ısıt; bu sırada veterineri ara.",
+  "duyulan": "Yavaş yavaş ısıt, bu sırada veterinere ara.",
+  "hata": 1,
+  "sure": 2.08,
+  "uygun": true
+ },
+ "008": {
+  "yazi": "Isınınca yavru kedi süt maması ver; inek sütü ishal yapabilir.",
+  "duyulan": "Isınınca yavru kedi süt maması ver. İnek sütü ishal yapabilir.",
+  "hata": 0,
+  "sure": 3.96,
+  "uygun": true
+ },
+ "009": {
+  "yazi": "Sırtüstü yatırma; yüzüstü emsin, emmiyorsa zorlama.",
+  "duyulan": "Sırt üstü yatırma, yüz üstü emsin, emmiyorsa zorlama.",
+  "hata": 0,
+  "sure": 2.92,
+  "uygun": true
+ },
+ "010": {
+  "yazi": "Sırtı sıcak, karnı tok. Artık her şey tamam.",
+  "duyulan": "Sırtı sıcağı, karnı tok. Artık her şey tamam.",
+  "hata": 1,
+  "sure": 2.74,
+  "uygun": true
+ },
+ "011": {
+  "yazi": "Ama hâlâ ağlıyor. İlk üç haftada tuvaletini tek başına yapamaz.",
+  "duyulan": "Ama hala ağlıyor, ilk üç haftada tuvaletini tek başına yapamaz.",
+  "hata": 0,
+  "sure": 3.73,
+  "uygun": true
+ },
+ "012": {
+  "yazi": "Annesi yalar; sen her mamadan sonra ılık, nemli pamukla dokun.",
+  "duyulan": "Annesi yalar. Sen her mamadan sonra ılık, nemli pamukla dokun.",
+  "hata": 0,
+  "sure": 3.44,
+  "uygun": true
+ },
+ "013": {
+  "yazi": "Toparlansa bile hemen veterinere götür.",
+  "duyulan": "Toparlansa bile hemen veterinere götür.",
+  "hata": 0,
+  "sure": 2.33,
+  "uygun": true
+ },
+ "014": {
+  "yazi": "Yavru üşümemiş ve güvendeyse, uzaktan annesini bekle.",
+  "duyulan": "Yavru üşümemiş ve güvendeyse uzaktan annesini bekle.",
+  "hata": 0,
+  "sure": 2.88,
+  "uygun": true
+ },
+ "015": {
+  "yazi": "Kar yağarken kapının önünden yine bir ses gelir.",
+  "duyulan": "Kar yağarken kapının önünden yine bir ses gelir.",
+  "hata": 0,
+  "sure": 2.45,
+  "uygun": true
+ }
+}

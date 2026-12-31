@@ -187,6 +187,9 @@ def kare(cfg, ul, ey, kutu, t):
     v = v.resize(im.size, Image.BICUBIC)
     im = Image.composite(Image.new("RGB", im.size, (2, 5, 10)), im, v)
     d = ImageDraw.Draw(im)
+    # güzergâh (28.12.2026, 20-kurt): "iz": [[enlem, boylam], ...] yumuşatılmış çizgi adım adım çizilir
+    if cfg.get("iz"):
+        iz_ciz(d, P, cfg, t)
     # nokta
     tp = cfg.get("nokta_an", 1.1)
     if t >= tp:
@@ -211,13 +214,14 @@ def kare(cfg, ul, ey, kutu, t):
             sag = x < W * S * 0.62
             ex = x + 46 * S if sag else x - 46 * S
             an = "l" if sag else "r"
-            f1, f2 = fa(66), fa(40)
+            o = cfg.get("yazi_olcek", 1.0)  # 29.12.2026 (20-kurt açılış): telefonda okunacak büyük isim kartı
+            f1, f2 = fa(66 * o), fa(40 * o)
             w1 = kd.textlength(cfg["yer"], font=f1)
             w2 = kd.textlength(cfg.get("alt", ""), font=f2)
             ww = max(w1, w2) + 52 * S
             x0 = ex - 26 * S if sag else ex - ww + 26 * S
-            kd.rounded_rectangle([x0, y - 74 * S, x0 + ww, y + 66 * S], radius=10 * S, fill=(6, 10, 18, int(200 * ea)))
-            kd.line([(x0, y - 74 * S), (x0, y + 66 * S)] if sag else [(x0 + ww, y - 74 * S), (x0 + ww, y + 66 * S)],
+            kd.rounded_rectangle([x0, y - 74 * S * o, x0 + ww, y + 66 * S * o], radius=10 * S, fill=(6, 10, 18, int(200 * ea)))
+            kd.line([(x0, y - 74 * S * o), (x0, y + 66 * S * o)] if sag else [(x0 + ww, y - 74 * S * o), (x0 + ww, y + 66 * S * o)],
                     fill=ALTIN + (int(255 * ea),), width=5 * S)
             kd.text((ex, y - 8 * S), cfg["yer"], font=f1, fill=ALTIN + (int(255 * ea),), anchor=an + "s")
             if cfg.get("alt"):
@@ -247,7 +251,53 @@ def kare(cfg, ul, ey, kutu, t):
             if len(ek) > 3 and ek[3]:
                 kd.text((exx, ey_ + 8 * S), ek[3], font=f2, fill=BEYAZ + (int(255 * ea2),), anchor=("l" if sg else "r") + "t")
             im.paste(kat, (0, 0), kat)
+    if cfg.get("iz"):
+        iz_yazilari(im, cfg, t)
     return im.resize((W, H), Image.LANCZOS)
+
+
+def iz_oran(cfg, t):
+    u = min(1.0, max(0.0, (t - cfg.get("iz_bas", 1.6)) / cfg.get("iz_sure", 2.6)))
+    return u * u * (3 - 2 * u)
+
+
+def iz_ciz(d, P, cfg, t):
+    """Catmull-Rom ile yumuşatılmış güzergâh; ucunda parlak nokta. Temsilîdir (gerçek GPS verisi değil)."""
+    oran = iz_oran(cfg, t)
+    if oran <= 0:
+        return
+    k = [cfg["iz"][0]] + cfg["iz"] + [cfg["iz"][-1]]
+    yol = []
+    for i in range(1, len(k) - 2):
+        p0, p1, p2, p3 = k[i - 1], k[i], k[i + 1], k[i + 2]
+        for j in range(30):
+            u = j / 30
+            la, lo = (0.5 * (2 * p1[a] + (-p0[a] + p2[a]) * u + (2 * p0[a] - 5 * p1[a] + 4 * p2[a] - p3[a]) * u * u
+                             + (-p0[a] + 3 * p1[a] - 3 * p2[a] + p3[a]) * u ** 3) for a in (0, 1))
+            yol.append(P(lo, la))
+    yol.append(P(cfg["iz"][-1][1], cfg["iz"][-1][0]))
+    yol = yol[: max(2, int(len(yol) * oran))]
+    d.line(yol, fill=(20, 8, 8), width=13 * S, joint="curve")
+    d.line(yol, fill=ALTIN, width=7 * S, joint="curve")
+    x, y = yol[-1]
+    d.ellipse([x - 13 * S, y - 13 * S, x + 13 * S, y + 13 * S], fill=BEYAZ)
+
+
+def iz_yazilari(im, cfg, t):
+    """Güzergâh ekranda olduğu sürece 'TEMSİLÎ GÜZERGÂH'; "sayac": [bas, son] verilirse km sayacı."""
+    d = ImageDraw.Draw(im, "RGBA")
+    yazi = "TEMSİLÎ GÜZERGÂH"
+    f = fa(36)
+    w = d.textlength(yazi, font=f)
+    d.rounded_rectangle([56 * S, 52 * S, 96 * S + w, 118 * S], radius=10 * S, fill=(6, 10, 18, 215), outline=ALTIN, width=2 * S)
+    d.text((76 * S, 85 * S), yazi, font=f, fill=BEYAZ, anchor="lm")
+    if cfg.get("sayac"):
+        a, b = cfg["sayac"]
+        v = int(round((a + (b - a) * iz_oran(cfg, t)) / 10) * 10)
+        s = f"{v:,} KM".replace(",", ".")
+        d.rounded_rectangle([W * S - 560 * S, 40 * S, W * S - 50 * S, 230 * S], radius=14 * S, fill=(6, 10, 18, 220))
+        d.text((W * S - 305 * S, 112 * S), s, font=fa(96), fill=ALTIN, anchor="mm")
+        d.text((W * S - 305 * S, 193 * S), "TEMSİLÎ SAYAÇ", font=fa(34), fill=BEYAZ, anchor="mm")
 
 
 def uret(klasor, cfg, ul, ey):

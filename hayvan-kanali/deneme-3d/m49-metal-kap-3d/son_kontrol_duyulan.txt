@@ -1,0 +1,16 @@
+000 fark=0 | Yavru su içerken dili birden kaba yapıştı. || Yavru su içerken dili birden kaba yapıştı.
+001 fark=0 | Annesi koşup geldi ama o da çaresiz. || Annesi koşup geldi ama o da çaresiz.
+002 fark=0 | İlk aklına çekmek gelir; sakın yapma! || ilk aklına çekmek gelir. Sakın yapma!
+003 fark=0 | Çekersen dilinin derisi soyulabilir. || Çekersen dilinin derisi soyulabilir.
+004 fark=3 | Suçlu su değil, kap: Islak dil, buz gibi metale yapışabilir. || Suçlusu değil, kap. Islak değil, buz gibi metale yapışabilir. || large-v3: Suçlusu değil kap, ıslak dil buz gibi metale yapışabilir.
+005 fark=0 | Yavruyu sakin tut, dilin yanındaki metale ılık su dök. || Yavruyu sakin tut, dilin yanındaki metale ılık su dök.
+006 fark=0 | Sıcak değil, ılık; burnuna su kaçmasın. || Sıcak değil, ılık. Burnuna su kaçmasın.
+007 fark=0 | Bekle, zorlama… ve dili kurtuldu! || Bekle, zorlama ve dili kurtuldu.
+008 fark=0 | Ama tehlike bitmedi: Islak tüy onu hızla üşütür. || Ama tehlike bitmedi, ıslak tüy onu hızla üşütür.
+009 fark=2 | Hemen kurula, sıcak bir yere al. Veterineri ara! || Hemen kuru da, sıcak bir yere al. Veterineri ara. || large-v3: Hemen kurula. Sıcak bir yere al. Veterineri ara.
+010 fark=2 | Annesi de peşinden gelip ona sokuluyor. || Annesi de peşinden gelip onası okuluyor. || large-v3: Annesi de peşinden gelip ona sokuluyor.
+011 fark=0 | Metal kabı kaldır, yerine plastik koy. || Metal kabı kaldır, yerine plastik koy.
+012 fark=0 | Yavru yeni kaptan kana kana içti. Mutlu son! || Yavru yeni kaptan kana kana içti. Mutlu son.
+013 fark=0 | Derken sabah oldu: Yeni kaptaki su donmuş! || Derken sabah oldu. Yeni kaptaki su donmuş.
+014 fark=0 | Derin kap seç, suyu günde en az iki kez tazele. || Derin kap seç, suyu günde en az iki kez tazele.
+015 fark=0 | Ama komşunun kapısında hâlâ metal bir kap duruyordu. || Ama komşunun kapısında hâlâ metal bir kap duruyordu.

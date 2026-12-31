@@ -1,0 +1,139 @@
+{
+ "dikey": true,
+ "baslik": "Kedi İple Oynarsa Ne Olur? ⚠️🧶 #shorts",
+ "aciklama": "Kedi ip yutarsa ne olur? İpin bir ucu dilinin dibine takılabilir, kalanı ilerleyip bağırsağını delebilir. Kedin ip yuttuysa ya da ağzından ip sarkıyorsa ipi çekme; hemen veterinere götür.\nİp, yün, kurdele ve dikiş ipliğini ortada bırakma; ipli oyuncakla oynarken başında dur.\n\nKaynak: Merck Veterinary Manual (merckvetmanual.com) – Gastrointestinal Obstruction in Small Animals; Disorders of the Stomach and Intestines in Cats; Minor Injuries and Accidents\nGörüntüler (Pexels): Atif Dar, Gustavo Fring (veteriner sahnesi temsilîdir)\nMüzik: \"Atmospheric Piano & Violin Music 01\" – Magmi.Soundtracks (Freesound), CC0\n\n#shorts #kedi #yavrukedi #kedibakımı #hayvansevgisi #avludakikomşular",
+ "etiketler": [
+  "kedi ip yuttu",
+  "kedi ip yutarsa ne olur",
+  "kedi iple oynar mı",
+  "kedi yumak",
+  "kedi bakımı",
+  "yavru kedi",
+  "shorts"
+ ],
+ "beyan": "Görüntüler gerçek stok çekimdir (Pexels); seslendirme yapay zekâ ile yapılmıştır.",
+ "altyazi_stili": "kelime",
+ "muzik": "duygu_piyano_keman_magmi",
+ "tur": "hikaye",
+ "ses_adi": "Sulafat",
+ "uslup": "Emotional Turkish female storyteller, warm soft gentle voice, playful and tender in the first two sentences, then quietly worried, clear and caring in the advice, natural breathing, native Istanbul Turkish accent",
+ "sabit_yorum": "Senin kedin en çok neyle oynuyor? Yaz 👇🐾\n\nNot: İp yutan kedide kusma ve iştahsızlık görülebilir; belirti beklemeden veterinere götür, ağzından sarkan ipi çekme.",
+ "sahneler": [
+  {
+   "ad": "Kedi ve ip",
+   "cumleler": [
+    {
+     "yazi": "Bu yavru, onu öldürebilecek bir şeyi ağzına aldı."
+    },
+    {
+     "yazi": "Gören herkes bunu tatlı bir oyun sanır."
+    },
+    {
+     "yazi": "Hayır; kediler o ipi yutabilir."
+    },
+    {
+     "yazi": "İpin bir ucu dilinin dibine takılabilir."
+    },
+    {
+     "yazi": "Kalan ip ilerleyip bağırsağını delebilir."
+    },
+    {
+     "yazi": "Yuttuysa ipi sakın çekme; hemen veterinere götür."
+    },
+    {
+     "yazi": "İpi ortada bırakma; oynarken de başında dur."
+    },
+    {
+     "yazi": "Her şey, minik patinin ipe uzanmasıyla başlar."
+    }
+   ]
+  }
+ ],
+ "melo": {
+  "surum": 2,
+  "yazi_boy": 84,
+  "altyazi": true,
+  "imza": "@AvludakiKomsular",
+  "vurgu_renk": [
+   120,
+   200,
+   255
+  ],
+  "ikonlar": [
+   {
+    "cumle": 0,
+    "tur": "yazi",
+    "e": "BU OYUN TEHLİKELİ ⚠️",
+    "xy": [
+     0.5,
+     0.14
+    ],
+    "ofs": 0,
+    "sure": 2,
+    "boy": 80
+   },
+   {
+    "cumle": 5,
+    "tur": "yazi",
+    "e": "İPİ ÇEKME ✋",
+    "xy": [
+     0.5,
+     0.78
+    ],
+    "ofs": 0.1,
+    "sure": 1.45,
+    "boy": 100
+   },
+   {
+    "cumle": 5,
+    "tur": "yazi",
+    "e": "Temsilî görüntü",
+    "xy": [
+     0.5,
+     0.31
+    ],
+    "ofs": 1.62,
+    "sure": 1.75,
+    "boy": 56
+   },
+   {
+    "cumle": 6,
+    "tur": "yazi",
+    "e": "YALNIZ BIRAKMA 👀",
+    "xy": [
+     0.5,
+     0.8
+    ],
+    "ofs": 1.3,
+    "sure": 1.8,
+    "boy": 80
+   },
+   {
+    "cumle": 7,
+    "tur": "yazi",
+    "e": "Senin kedin neyle oynuyor? 👇",
+    "xy": [
+     0.5,
+     0.8
+    ],
+    "ofs": 0.0,
+    "sure": 1.75,
+    "boy": 66
+   }
+  ],
+  "cta": [],
+  "son": null
+ },
+ "ara_cumle": 0.15,
+ "giris_sn": 0.0,
+ "bitis_sn": 0.3,
+ "muzik_db": -15,
+ "muzik_oran": 2,
+ "altyazi_y": 0.16,
+ "ozgunluk": "Açılış hayvanın kendi hareketi; tek gerçek yavru, kendi bağırsak çizimimiz. Süt videosundan farklı: kimse vermiyor, tehlike oyunun içinde. İki kendi çizimimiz (dil dibi, bağırsak).",
+ "dongu": "Son plan ilk planın ilk karesinde (kaynak 8,77 sn) biter; aynı kırpma, müzik sonda kısılmaz.",
+ "deney_cagri": "Kapanış sorusu yalnız ekranda.",
+ "altyazi_ilk_gizle": 2.0,
+ "klip_fps": 30,
+ "muzik_dikissiz": true
+}

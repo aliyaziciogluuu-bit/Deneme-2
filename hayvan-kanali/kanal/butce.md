@@ -254,3 +254,45 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 27.12.2026 23:13 — T10 önizleme sahne 1: MiniMax H3 R2V 24 kredi (onaylı). videogen.vidiq.com izni sahip kartıyla eklendi. Değerlendirme: yavru referansa (k1) çok benziyor ✅, pencere/ışık iyi ✅; kusur: başında 3 kar topağı anten gibi duruyor, ağız sırıtma/diş gösterme gibi, titreme yok; 768x1344 (1080'e büyütme gerek). Anne tutarlılığı henüz denenmedi.
 - 27.12.2026 23:19 — T10 anne sahnesi (pati camda) MiniMax H3 R2V 24 kredi (onaylı). RET: pati camda ✅ ama görüntü bilgisayar oyunu/çizim gibi (gerçekçi değil), tüy referanstan koyu-kahve, camda başka bir kedinin hayalet yansıması, kedinin içeride mi dışarıda mı olduğu belirsiz. Toplam T10: 0,40 $ + 48 kredi.
 - 27.12.2026 23:40 — T11 find_broll 2 kredi.
+- 28.12.2026 16:49 — 20-kurt v2 seslendirme ≈0,3 $ (sahip onayı 'Evet hepsini ekle, 0,3 $ harca seslendir'): 113 cümle baştan, Gemini TTS Algenib + ayı üslubu.
+- 28.12.2026 17:40 — Anime denemesi koala ana kareler: Flux Kontext 6 × ≈0,04 $ = ≈0,24 $ (onaylı 0,3 $). Sonuç: k2, k5, k6 iyi; k3 orta; k1 (ikinci koala, kırık cam yok) ve k4 (yavru yok) RET. Tarz anime değil, 3D çıktı.
+- 28.12.2026 17:42 — Anime denemesi: 1 × Kontext ≈0,04 $ (onaylı 0,3 $ içinde; toplam ≈0,28 $). RET: tarz yine 3D (Kontext referans fotoğrafın dokusunu koruyor), yavru kedi yerine küçük koala çizdi. Ders: anime için önce referansı anime karakter çizimine çevir, sonra o çizimi referans yap.
+- 28.12.2026 17:44 — Anime denemesi 2: karakter çizimi + 6 kare = 7 × ≈0,04 $ = ≈0,28 $ (onaylı 0,3 $). Anime denemesi toplam ≈0,56 $. Sonuç: tarz 2D çizgi film ✅ (sinematik anime değil); k2, k4 (sarılma artık çalıştı), k5 ✅; k3 orta; k1 RET (yavru koala-kedi karışımı, iki koala); k6 orta (iğne burun üstünde).
+- 28.12.2026 17:54 — Koala 3D: ref + 5 kare başarılı (6 × ≈0,04 $ = ≈0,24 $; k6 'hassas içerik' diye reddedildi, başarısız tahmin ücretlenmez). Onaylı 0,28 $. k4, k5 ✅ (oyuncağın aynısı, uykulu gözler); k1–k3 ❌ koala ile kedi karışmış gri yaratık. Ders: yan yana iki karakterli referans, sarılmayan sahnelerde iki karakteri birleştiriyor; tek karakterli sahnede tek karakter referansı kullan.
+- 28.12.2026 21:08 — vidIQ outliers 5 kredi (sahip onaylı): koala/peluş tarzı yapay zekâ hikâye Shorts'ları. Peluş oyuncak kanalı bulunmadı. İlgili: Mariyana Worlds (900 B abone, yapay zekâ üzgün kedi hikâyeleri, 20–25 sn, 376–406 B izlenme, %13 etkileşim), Ruang Cerita (yavru kedi + dev köpek, 22 sn, 2,7 M), MGgeneration (anne kediyi bekleyen yavru, Roblox, 27 sn, 1,1 M), Hadel Films (oyuncak ayı, insanlı, 7,2 M).
+- 28.12.2026 23:45 · 20-kurt · Paleoz/ayı tarzı gravür kurt kapak görseli (nano-banana-pro 2K, tek deneme) · ≈0,15 $ (sahip onaylı). kapak_G.jpg 'GÖRÜNMEYEN / GEZGİN'.
+- 28.12.2026 23:58 · 21-gustave · Paleoz/ayı tarzı gravür timsah kapak görseli (nano-banana-pro 2K, tek deneme) · ≈0,15 $ (sahip onaylı). kapak_G.jpg '300 / KURBAN?'.
+- 29.12.2026 00:10 · 21-gustave · gravür timsah 2. deneme (nano-banana-pro 2K) · ≈0,15 $ (sahip onaylı) — RET: yine yandan ve karikatür gibi. Yerine ücretsiz: Pexels 'agiz' klibinden gerçek timsah karesi, siyah-beyaz + karartma → kapak_G3.jpg '300 / KURBAN?'. Ders: sürüngende gravür çizim karikatür gibi duruyor; gerçek kare + siyah fon daha gerçekçi ve korkutucu.
+- 29.12.2026 01:25 · Evdeki Makine koala B (gece koruyucu) · flux-kontext-pro 5 kare ≈0,20 $ (sahip onaylı ≈0,25 $). Açılış karesi (uyuyan çocuk + gölge) 2 kez güvenlik filtresine takıldı, ücret yok; durdu.
+- 29.12.2026 01:45 · 20-kurt v3 · 6 cümle yeniden seslendirme (Gemini TTS, 8 deneme) ≈0,03 $ (sahip onaylı 0,05 $)
+- 29.12.2026 01:58 · Evdeki Makine koala dövüş · nano-banana 8 kare ≈0,32 $ (sahip onaylı). Kanal sahibi: çocuk uyurken görünecek (hayalî 3D çizgi karakter; bebek fotoğrafı kullanılmadı).
+- 29.12.2026 02:05 · koala dövüş · nano-banana 2 kare (aynı çocuk) ≈0,08 $ (sahip onaylı). 8b iyi; 2b'de koalanın yüzü çıkmadı.
+- 29.12.2026 02:09 · koala dövüş · nano-banana 2. kare süper güç dönüşümü ≈0,04 $ (sahip onaylı) — başarılı.
+- 29.12.2026 04:16 · 20-kurt v4 · 5 cümle yeniden seslendirme ≈0,03 $ (sahip onaylı) | Evdeki Makine koala · Kling 2.5 turbo pro 5 sn uçan tekme ≈0,35 $ (sahip onaylı: tek sahne)
+- 29.12.2026 04:30 · Evdeki Makine koala araştırma · vidIQ instagram_tiktok_outlier_search 5 kredi (sahip onaylı). Bulgu: @promptragestudio ayıcık uyuyan çocuğu gölge canavardan koruyor 6,2 Mn (372x); @h3soqa bebek 3,7 Mn; @azatapa.me balık→ejderha 3,4 Mn; @ismail.aoutoul kedi 3,1 Mn; TikTok @wimbledonfights kedi 1 Mn. Ortak: 0. sn pençe uyuyan çocuğa uzanır + gözler yanar, müzik+efekt (anlatım yok), hızlı kesme, dönüşüm, döngü (oyuncak eski hâline döner). Araçlar: Higgsfield Kling 4.5 / Seedance 2.6.
+- 29.12.2026 07:37 · 20-kurt v4 · onar: 20. cümle yeniden okutma ≈0,01 $ (sahip onaylı)
+- 29.12.2026 07:50 · Evdeki Makine koala · Kling 2.5 turbo pro 7 sahne ≈2,45 $ (sahip onaylı); müzik/efekt Freesound CC0 (anime-deneme/ses/KUNYE.txt). Taslak: anime-deneme/kurgu/koala_taslak.mp4 23,8 sn, -14 LUFS.
+- 29.12.2026 09:05 · 20-kurt v5 · 17 cümle yeniden okutma ≈0,10 $ (sahip onaylı)
+- 29.12.2026 09:05 · Evdeki Makine koala · vidIQ watch_shortform 10 kredi (sahip onaylı), analiz anime-deneme/arastirma/promptragestudio_analiz.md
+- 29.12.2026 09:15 · Evdeki Makine koala · 3 kare nano-banana ≈0,12 $ + 3 Kling ≈1,05 $ (sahip onaylı 1,20 $)
+- 29.12.2026 10:52 · 20-kurt v5 · onar 10. cümle ≈0,01 $ (sahip onaylı)
+- 29.12.2026 12:00 · Evdeki Makine koala · Seedance 2.0 15 sn 720p deneme ≈2,70 $ (en çok 4,50 $, sahip onaylı: 'Koala dene')
+- 29.12.2026 13:12 · Evdeki Makine koala anime · karakter sayfası 2 kare nano-banana-pro ≈0,30 $ (sahip: 'Anime tarzında yeni karakterle baştan yap')
+- 29.12.2026 13:24 · Evdeki Makine koala anime · açılış karesi tekrar (nano-banana-pro) ≈0,15 $ (sahip: 'Dene bakalım')
+- 29.12.2026 13:29 · Evdeki Makine koala anime · açılış karesi v3 sinematik (nano-banana-pro) ≈0,15 $ (sahip: 'Yanlışları düzeltilsin, masal gibi olmasın')
+- 29.12.2026 13:34 · Evdeki Makine koala anime · açılış karesi v4 yüz düzeltme (nano-banana-pro) ≈0,15 $ (sahip: 'Evet 0,15 harca, düzelt')
+- 29.12.2026 13:47 · Evdeki Makine koala anime · Seedance 2.0 1. parça 15 sn 720p ≈2,70 $ (sahip: 'Evet 2,70 harca, üret')
+- 29.12.2026 14:25 · Evdeki Makine koala anime · Seedance 1. parça yeniden (göz düzeltmesi) 15 sn ≈2,70 $ (sahip: 'Evet 2,70 harca, yeniden üret')
+- 29.12.2026 15:09 · Evdeki Makine koala anime · Seedance 1. parça yeniden (tek göz, kas) + 2. parça, 2×15 sn ≈5,40 $ (sahip: 'Evet 5,40 harca, üret')
+- 29.12.2026 15:55 · Evdeki Makine koala anime · Seedance dövüş parçası + yeni final, 2×15 sn ≈5,40 $ (sahip: 'Evet 5,40 harca, üret')
+- 29.12.2026 22:03 · 3 bilgi Shorts'u görüntü araması · 9 vidIQ kredisi (sahip onaylı) → yumak uygun, kemik kart 1'de takıldı (yavru yok), zambak görüntüsüz
+- 29.12.2026 22:40 — T12 yumak seslendirme (Gemini TTS, 4 deneme): tahminî ≈0,02 $ (onay sınırı 0,05 $). Görüntü ve müzik ücretsiz.
+- 29.12.2026 23:22 — T12 yumak ilk cümle yeniden seslendirme (3 deneme): tahminî <0,01 $; toplam ≈0,03 $ (onay sınırı 0,05 $).
+- 30.12.2026 01:09 — vidIQ: 2 Shorts incelemesi, 20 kredi (onaylı).
+| 30.12.2026 13:22 | m48 üşüyen yavru | seslendirme (Gemini TTS, 1 kayıt) | ≈0,03 $ (onay ≤0,08 $) |
+- 30.12.2026 20:26 — vidIQ 5 kredi: barınak köpeği YouTube tarihini 6 Ocak'a taşıma (sahip onayı).
+| 30.12.2026 21:20 | m49 metal kap | seslendirme (Gemini TTS, 2 tam kayıt + 1 cümle) | tahminî ≈0,06 $ (onay ≤0,08 $) |
+| 31.12.2026 00:21 | örnek kanal derin inceleme | vidIQ 3 izleme + 1 künye | 35 kredi (onaylı) |
+| 31.12.2026 00:47 | m51 su kabı | seslendirme (Gemini TTS, 2 tam kayıt; aynı ses Sulafat) | tahminî ≈0,06 $ (onay ≤0,08 $) |
+- 31.12.2026 04:08: m51 bir cümle yeniden seslendirildi (kap → kâse), ≈0,01 $ (kanal sahibi onayı 04:02).
+- 31.12.2026 08:00: m51 bir cümle yeniden seslendirme denemesi (kullanılmadı), ≈0,01 $ (kanal sahibine 07:35'te tutar söylendi, 07:57 "düzelt").

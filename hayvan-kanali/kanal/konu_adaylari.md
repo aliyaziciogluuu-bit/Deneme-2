@@ -199,3 +199,7 @@ Pano: kanal/veri/uzun_aday_viraller.jpg
 5. AsPbTxIyZfg "8 Extinct Animals That Could Still Be Alive" — 975 B, 413x, 9 dk.
 6. JF2Ty1IOYWA "The Only Four Animals That Hunt Humans" — 4,8 Mn, 21x, 18 dk.
 Öneri sırası: Gustave (tek efsane hayvan, ayı formülüne en yakın) > Megalodon hâlâ yaşıyor mu > Antarktika avcısı. Yaban domuzu yedekte.
+
+## 31.12.2026 09:51 — Strateji oturumunun rakip takibi (öneri; doğrulanmadı, kanal sahibi onaylamadı)
+- 60 Saniyede: "Karayılan insanı kovalar mı? … 10 halk inancı" +17,9 B; "Yılanlar kışın nereye kayboluyor?" +11 B. Natural Habitat: sincabın unuttuğu palamut +100 B.
+- Adaylar: "Kedinin gerçekten 7 canı var mı?", "Köpek ulursa ölüm mü haber verir?", "Karga ötünce misafir mi gelir?", "Sincabın unuttuğu fındık ne olur?". Önermeden önce konu kartı doldurulur.
