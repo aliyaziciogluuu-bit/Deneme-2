@@ -43,3 +43,4 @@ Görüntü planı: 2'de kenarda duran arabanın altından damla, suda gökkuşa�
 - Ders: her kesmede önceki planda görünen nesne yerinde mi, kare çiftiyle bakılır.
 - 31.12.2026 07:35: Son video (`m51_son.mp4`) yeniden kuruldu, düzeltilen sahneler gözle doğrulandı, kanal sahibine gönderildi; onay ve tarih bekliyor.
 - 31.12.2026 08:00: Sahip "eksik/önerdiğin varsa düzelt". Yapılan: su birikintisinden yeşil duman (tehlike 0. karede), 7. cümle tepeden plan + önden plan (16–23. sn tekrarı), ölçer klozet sahnesinde gizli, 6. cümlede efektler kelimenin üstünden kaydırıldı. "kap ona dardı" yeniden seslendirmesi "kapona" duyuldu, kullanılmadı (≈0,01 $).
+- 31.12.2026 08:59: Değişen sahneler çizildi, video kuruldu, son kontrol TAMAMI GEÇTİ (15/15). Son denetim istendi.
