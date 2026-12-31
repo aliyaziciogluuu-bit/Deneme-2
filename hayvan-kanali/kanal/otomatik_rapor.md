@@ -1,6 +1,6 @@
-# Otomatik bekçi raporu – 30.12.2026 07:02
+# Otomatik bekçi raporu – 31.12.2026 06:55
 
-Boş disk: 11.2 GB
+Boş disk: 3.4 GB (HATA: en az 7 GB)
 
 ### 00-fragman
 - YAPILACAK: uzun: video yok → üretim hattı
@@ -16,11 +16,13 @@ Boş disk: 11.2 GB
 
 ### 01-sagir-yilan
 - UYARI: kaynak açılamıyor (HTTP 000): https://www.turkherptil.org — açılamayan kaynak listede kalmaz
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.reptile-database.reptarium.cz/Anguis/colchica — açılamayan kaynak listede kalmaz
 - UYARI: kaynak açılamıyor (HTTP 000): https://www.woodlandtrust.org.uk — açılamayan kaynak listede kalmaz
 - UYARI: kaynak açılamıyor (HTTP 000): https://www.guinnessworldrecords.com — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 02-ev-kertenkelesi
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.reptile-database.reptarium.cz/species?genus=Hemidactylus&species=turcicus — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 03-kirpi
@@ -59,6 +61,7 @@ Boş disk: 11.2 GB
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 11-bahce-yilani
+- UYARI: kaynak açılamıyor (HTTP 000): https://www.reptile-database.reptarium.cz/species?genus=Natrix&species=natrix — açılamayan kaynak listede kalmaz
 - UYARI: teslim edildi ya da yayında: dosyalara dokunulmadı (yalnızca kaynak erişimi denendi)
 
 ### 12-ev-orumcegi
