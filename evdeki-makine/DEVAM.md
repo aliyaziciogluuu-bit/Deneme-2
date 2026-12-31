@@ -191,3 +191,4 @@ Eski dizi projesi ("Tencere Yuvarlandı", ai-dizi/) 3 Ara'da kanal sahibince ipt
 - 30 Ara 00:56 Erişim: 2 görüntüleme = kanal sayfası %50 + harici (Creator Studio) %50 → ikisi de kanal sahibinden; Shorts akışı 0. Dağıtım hiç başlamamış. Yeniden yükleme yok; 31 Ara akşamı tekrar.
 - 30 Ara 14:16 (≈21 sa): 3 görüntüleme (kanal sayfası 2, harici 1); Shorts akışı hâlâ 0. Tutma verisi henüz yok.
 - 31 Ara strateji notu (ev aletleri için; kanal şu an anime): 'X'ten Y'ye' dönüşüm, sayı+hız şaşkınlığı, tatmin edici mekanizma yavaş çekim. Ev aletleri kanalı yeniden açılırsa kullanılacak.
+- 31 Ara 12:52 (1 gün 19 sa): anime videosu hâlâ 3 görüntüleme, Shorts akışı yok. Karar seçenekleri kanal sahibine sunuldu: (A) bu kanal Evdeki Makine'ye döner + anime için yeni kanal, (B) yalnız yeni anime kanalı, (C) beklemeye devam.
