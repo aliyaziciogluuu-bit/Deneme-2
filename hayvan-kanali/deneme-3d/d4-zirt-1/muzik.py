@@ -47,43 +47,49 @@ ekle('efekt',bp(rng.normal(size=len(t)),300,2500)*(.3+.7*t/K),0,.10)
 sarki('zirt',.05,'a a -',[[79,.5],[81,.5],[72,1.6]],120,'Aaaaaa!',1.1,60)
 ekle('efekt',tokmak(1.5),K,.95);t=tt(.9);ekle('efekt',bp(rng.normal(size=len(t)),400,5000)*np.exp(-t*6),K,.45)
 t=tt(.8);ekle('efekt',np.sin(2*np.pi*(150+60*np.sin(2*np.pi*9*t))*t)*np.exp(-t*4),K+.15,.18)
+import sys;D5=BU+'/../d5-zirt-2/';sys.path.insert(0,D5);import turku
+def dogal(kim,t,dosya,a,b,yazi,hiz=1.,g=1.05):   # doğal ses kaydından kesit
+    x,q=sf.read(D5+dosya);x=x if x.ndim==1 else x.mean(1);y=resample_poly(x[int(a*q):int(b*q)],SR,q);i=np.where(abs(y)>.02*abs(y).max())[0];y=y[i[0]:i[-1]];n_=int(.008*SR);y[:n_]*=np.linspace(0,1,n_);y[-n_:]*=np.linspace(1,0,n_)
+    y=norm(y,.2);ekle('soz',y,t,g,BD[kim][1]);zarf(kim,y,t);d=len(y)/SR;O['soz'].append([kim,round(t,3),round(t+d,3),yazi]);return t+d
 # ---------------- 2. sözler
-e=konus('dede',K+.42,'Hanım! Bahçeye bir şey düştü!',hiz=1.06);O['c3']=round(e+.12,3)
+e=dogal('dede',K+.42,'dedeA.wav',0,1.70,'Hanım! Bahçeye bir şey düştü!');O['c3']=round(e+.12,3)
 t=tt(.22);ekle('efekt',np.sin(2*np.pi*np.cumsum(300+2600*t)/SR)*np.exp(-t*7),O['c3']+.05,.35)
 e=konus('zirt',O['c3']+.33,'Merhaba! Ben uzaydan geldim!',hiz=1.04);O['c4']=round(e+.22,3)
-e=konus('nine',O['c4']+.22,'Aç mısın yavrum?');O['c5']=round(e+.15,3)
-e=konus('dede',O['c5']+.12,'Bunun eli ayağına dolaşmış!',hiz=1.06);O['c6']=round(e+.10,3)
+e=dogal('nine',O['c4']+.22,'nineC.wav',.10,1.44,'Aç mısın yavrum?');O['c5']=round(e+.15,3)
+e=dogal('dede',O['c5']+.12,'dedeA.wav',2.14,3.90,'Bunun eli ayağına dolaşmış!');O['c6']=round(e+.10,3)
 O['bak']=O['c6']+.1
 for i,d in enumerate((.15,.50,.85)): t=tt(.12);ekle('efekt',np.sin(2*np.pi*(700+220*i)*t)*np.exp(-t*25),O['c6']+d,.28)
 e=konus('zirt',O['c6']+1.05,'Dolaşmamış.');e=konus('zirt',e+.22,'Kontrol ettim.');O['c7']=round(e+.28,3)
 # ---------------- 3. türkü (kendi ezgimiz, 120)
-B=.5;T0=O['c7'];O['B']=B;A=[69,72,74,76,74,72,71,69]
-for i,m in enumerate((69,76,74,76)): ekle('calgi',tel(m-12),T0+i*B/2,.8);ekle('calgi',tel(m),T0+i*B/2,.4)
+B=.5;T0=O['c7'];O['B']=B
+for i,d in enumerate((0,4,3,4)): ekle('calgi',tel(turku.nota(d)+12),T0+i*B/2,.9);ekle('calgi',tel(turku.nota(0)),T0+i*B/2,.4)
 S1=T0+2*B;O['s1']=S1
-L1=[[74,.5],[74,.5],[76,1],[74,.5],[72,.5],[71,.5],[72,.5],[69,2]];L2=[[69,1],[72,.5],[74,.5],[76,.5],[74,.5],[76,1],[81,5]]
+H1=[('u',2.00,2.03,2.11,2.14,[(3,.5)]),('zay',2.14,2.23,1.854,2.45,[(3,.5)]),('dan',2.45,2.51,2.60,2.74,[(4,1.)]),('gel',2.74,2.80,2.88,2.98,[(3,.5)]),('di',2.98,3.08,3.12,3.16,[(2,.5)]),('bir',3.16,3.21,3.26,3.29,[(1,.5)]),('yav',.90,1.00,1.10,1.18,[(2,.5)]),('ru',1.20,1.315,1.345,1.36,[(1,.5),(2,.25),(1,.25),(0,1.)])]
+L2=[[66,1],[69,.5],[71,.5],[73,.5],[71,.5],[73,1],[78,4]]
+y1,_=turku.soyle(D5+'nineC.wav',B,H=H1);y1=norm(y1,.21);ekle('soz',y1,S1,1.15,-.15);zarf('nine',y1,S1);O['soz'].append(['nine',round(S1,3),round(S1+len(y1)/SR,3),'♪ Uzaydan geldi bir yavru'])
 def es(t0,L):
     q=0
     for m,d in L:
-        for j in range(max(1,int(round(min(d,2)*2)))): ekle('calgi',tel(m-12),t0+(q+j*.5)*B,.75 if j==0 else .45)
-        q+=d
-sarki('nine',S1,'Uzaydan geldi bir yavru',L1,120,'♪ Uzaydan geldi bir yavru');es(S1,L1)
-S2=S1+6*B;O['s2']=S2;sarki('zirt',S2,'Çay içtim dilim yandı',L2,120,'♪ Çay içtim, dilim yandııı',1.1,70);es(S2,L2[:-1]+[[81,1.5]])
+        for j in range(max(1,int(round(min(d,2)*4)))): ekle('calgi',tel(m,1.0),t0+(q+j*.25)*B,1. if j==0 else .42 if j%2 else .6)
+        ekle('calgi',tel(turku.nota(0),1.3),t0+q*B,.5);q+=d
+es(S1,[(turku.nota(d)+12,n_) for h in H1 for d,n_ in h[5]])
+S2=S1+6*B;O['s2']=S2;sarki('zirt',S2,'Çay içtim dilim yandı',L2,120,'♪ Çay içtim, dilim yandııı',1.1,70);es(S2,L2[:-1]+[[78,1.5]])
 U_=S2+4*B;O['uzun']=U_
 for b in np.arange(0,16,1): (ekle('calgi',tokmak(),T0+b*B,.55) if b%2==0 and T0+b*B<U_+.6 else 0);(ekle('calgi',tik(),T0+b*B+.25,.28) if T0+b*B<U_+.6 else 0)
-t=tt(2.3);ekle('efekt',np.sin(2*np.pi*np.cumsum(880*(1+.5*t/2.3)+40*np.sin(2*np.pi*14*t))/SR)*(t/2.3)**2,U_+.2,.16)
-O['c8']=round(U_+2.05,3);al=2.55;t=tt(al);f=np.where((t*3.2)%1<.5,930,690);ekle('efekt',np.tanh(3*np.sin(2*np.pi*np.cumsum(f)/SR))*np.clip((al-t)/.05,0,1),O['c8'],.13)
+t=tt(1.85);ekle('efekt',np.sin(2*np.pi*np.cumsum(880*(1+.5*t/1.85)+40*np.sin(2*np.pi*14*t))/SR)*(t/1.85)**2,U_+.1,.16)
+O['c8']=round(U_+1.75,3);al=2.55;t=tt(al);f=np.where((t*2)%1<.5,930,690);ekle('efekt',np.tanh(3*np.sin(2*np.pi*np.cumsum(f)/SR))*np.clip((al-t)/.05,0,1),O['c8'],.13)
 for i in range(6): t=tt(.10);ekle('efekt',bp(rng.normal(size=len(t)),900,2600)*np.hanning(len(t))*(1+np.sin(2*np.pi*60*t)),O['c8']+.1+i*.15,.25)
-O['c9']=round(O['c8']+.72,3);e=konus('dede',O['c9']+.1,'Kapat şunu! Komşu uyuyor!',hiz=1.06)
+O['c9']=round(O['c8']+.72,3);e=dogal('dede',O['c9']+.1,'dedeA.wav',4.04,5.64,'Kapat şunu! Komşu uyuyor!')
 O['alson']=round(O['c8']+al,3);TR=max(e,O['alson'])+.22;O['terlik']=round(TR,3);O['c10']=round(e+.1,3)
 t=tt(.35);ekle('efekt',bp(rng.normal(size=len(t)),500,3000)*np.hanning(len(t)),TR-.35,.35)
 ekle('efekt',tik(1.5),TR,.9);t=tt(.5);ekle('efekt',np.sin(2*np.pi*540*t*(1-.15*t))*np.exp(-t*9),TR,.55);ekle('efekt',tokmak(.7),TR,.5)
 for i in range(5): t=tt(.09);ekle('efekt',np.sin(2*np.pi*(1500+260*(i%3))*t)*np.hanning(len(t)),TR+.25+i*.12,.08)
 e=konus('zirt',TR+.80,'Komşu uyanmış.');O['c11']=round(TR+.70,3)
-for i,m in enumerate((69,76,81)): ekle('calgi',tel(m-12),e+.1+i*.09,.8)
+for i,m in enumerate((66,73,78)): ekle('calgi',tel(m-12),e+.1+i*.09,.8)
 SON=round(e+.95,2);O['son']=SON;n=int(SON*SR)
 L=int(.5*SR);ir=bp(rng.normal(size=L),250,6000)*np.exp(-np.arange(L)/SR*12);ir/=np.sqrt((ir**2).sum())
 y=lambda x,w:x+w*np.stack([fftconvolve(x[:,c],ir)[:N] for c in(0,1)],1)
-mix=y(kn['soz'],.10)*1.25+y(kn['calgi'],.18)*.20+y(kn['efekt'],.08)*.55;mix=np.tanh(mix[:n]*1.5)/1.5;mix*=.89/abs(mix).max();mix[-int(.1*SR):]*=np.linspace(1,0,int(.1*SR))[:,None]
+mix=y(kn['soz'],.10)*1.25+y(kn['calgi'],.18)*.24+y(kn['efekt'],.08)*.55;mix=np.tanh(mix[:n]*1.5)/1.5;mix*=.89/abs(mix).max();mix[-int(.1*SR):]*=np.linspace(1,0,int(.1*SR))[:,None]
 sf.write(BU+'/ses.wav',mix,SR);json.dump(O,open(BU+'/olay.json','w'),ensure_ascii=False)
 for k,v in O.items():
     if k not in('agiz','soz'): print(k,round(v,2),end=' | ')

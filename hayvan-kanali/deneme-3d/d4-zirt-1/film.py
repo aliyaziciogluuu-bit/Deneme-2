@@ -164,7 +164,7 @@ def agz(ac,kp,a,genis=1.,w=1.):
 CK=[('dus',0,K_),('bahce',K_,O['c3']),('saman',O['c3'],O['c4']),('nine',O['c4'],O['c5']),('dede',O['c5'],O['c6']),('kontrol',O['c6'],O['c7']),('turku',O['c7'],O['s2']-.05),('turku2',O['s2']-.05,O['uzun']-.0),('uzun',O['uzun'],O['c8']),('alarm',O['c8'],O['c9']),('dede2',O['c9'],C10),('terlik',C10,SON+1)]
 # kamera: hedef xyz, yükseklik açısı, uzaklık → bitiş
 KM=dict(dus=((GOK,0,.16),0,3.9,(GOK,0,.20),0,3.2),bahce=((0,0,1.02),6,7.0,(0,0,1.05),6,6.3),saman=((TAR,0,.95),7,5.4,(TAR,0,1.0),7,4.7),nine=((-.50,0,1.22),4,4.2,(-.50,0,1.30),4,3.4),dede=((.13,0,1.0),6,6.5,(.15,0,1.03),6,6.0),
- kontrol=((0,-1,.62),5,4.0,(0,-1,.68),5,3.5),turku=((0,0,1.02),6,7.5,(-.10,0,1.06),6,6.9),turku2=((.06,-.4,1.02),5,6.4,(.03,-.4,1.02),5,5.4),uzun=((0,-.5,1.02),3,4.9,(0,-.5,1.12),2,2.9),alarm=((TAR,0,.95),7,5.9,(TAR,0,.95),7,5.5),dede2=((.76,0,1.26),4,4.2,(.76,0,1.34),4,3.3),terlik=((0,0,1.06),6,7.4,(0,-.5,1.12),6,5.3))
+ kontrol=((0,-1,.62),5,4.0,(0,-1,.68),5,3.5),turku=((-.74,0,1.26),5,3.9,(0,0,1.04),6,7.0),turku2=((.06,-.4,1.02),5,6.4,(.03,-.4,1.02),5,5.4),uzun=((0,-.5,1.02),3,4.9,(0,-.5,1.12),2,2.9),alarm=((TAR,0,.95),7,5.9,(TAR,0,.95),7,5.5),dede2=((.76,0,1.26),4,4.2,(.76,0,1.34),4,3.3),terlik=((0,0,1.06),6,7.4,(0,-.5,1.12),6,5.3))
 IDL=[(.19,-.02,.56),(.33,-.05,.44),(.35,-.13,.28)];ayna=lambda P:[(-x,y,z) for x,y,z in P]
 def kare(i):
     t=i/FPS;n,a,b=[c for c in CK if c[1]<=t][-1];g=min(1,(t-a)/(b-a));q=t-a;gs=g*g*(3-2*g);az,adz,ad_,an,adn=[ag(k,t) for k in('zirt','dede','nine')]+[0,0] if False else (ag('zirt',t),ag('dede',t),0,ag('nine',t),0)
@@ -182,7 +182,7 @@ def kare(i):
     for j,o in enumerate(dum): o.hide_render=not(gk or n in('saman','alarm'))
     for j,o in enumerate(alv): o.hide_render=not gk
     gizle(ufo,ev_)
-    al=n=='alarm' or (n in('dede2','terlik') and t<O['alson']);kirmizi.hide_render=not(al and (t*3.2)%1<.5);fw=arr(0,math.cos(e_),-math.sin(e_));kirmizi.location=cp+fw*1.2;kirmizi.rotation_euler=co.rotation_euler
+    al=n=='alarm' or (n in('dede2','terlik') and t<O['alson']);kirmizi.hide_render=not(al and ((t-O['c8'])*2)%1<.5);fw=arr(0,math.cos(e_),-math.sin(e_));kirmizi.location=cp+fw*1.2;kirmizi.rotation_euler=co.rotation_euler
     if gk:
         ufo.location=(GOK+kr(.06,23),0,-.25+kr(.05,31));ufo.rotation_euler=(.10,.20*math.sin(t*9)-.12,0);ufo.scale=(1.35,)*3
         for j,o in enumerate(dum): u=(j/9+t*1.6)%1;o.location=(GOK+.55+.25*math.sin(j*2.3)+.35*u,.6,.1+2.6*u);o.scale=(.6+1.7*u,)*3
@@ -233,9 +233,9 @@ def kare(i):
     # terlik
     gizle(ter,n!='terlik')
     if n=='terlik':
-        u=min(1,(t-C10-.10)/(.35));hd=arr(0,-.55,1.335)
+        u=min(1,(t-C10-.10)/(.35));hd=arr(.02,-.80,1.33)
         if u<1: u=max(0,u);ter.location=lerp(arr(1.9,-.9,2.0),hd,u)+arr(0,0,.45*math.sin(u*math.pi));ter.rotation_euler=(u*6,u*14,.5)
-        else: td=t-TR;ter.location=hd+arr(0,0,max(0,.28*math.sin(min(td/.35,1)*math.pi)) -.02);ter.rotation_euler=(0,.25*math.exp(-td*3)*math.sin(td*20)+.10,1.1)
+        else: td=t-TR;ter.location=hd+arr(0,0,max(0,.28*math.sin(min(td/.35,1)*math.pi)) -.02);ter.rotation_euler=(.85,.22*math.exp(-td*3)*math.sin(td*20)+.16,.12)
     # ------- nine, dede
     ayr=.76 if n in('turku','turku2','uzun','dede2','terlik') else .53
     for o,x,s in((nk_,-ayr,-1),(dk_,ayr,1)): gizle(o,not ev_ or (n=='kontrol'));o.location=(x,0,0);o.rotation_euler=(0,0,s*.20 if n!='kontrol' else 0)
