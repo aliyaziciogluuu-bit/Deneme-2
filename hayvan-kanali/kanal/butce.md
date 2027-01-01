@@ -296,3 +296,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 | 31.12.2026 00:47 | m51 su kabı | seslendirme (Gemini TTS, 2 tam kayıt; aynı ses Sulafat) | tahminî ≈0,06 $ (onay ≤0,08 $) |
 - 31.12.2026 04:08: m51 bir cümle yeniden seslendirildi (kap → kâse), ≈0,01 $ (kanal sahibi onayı 04:02).
 - 31.12.2026 08:00: m51 bir cümle yeniden seslendirme denemesi (kullanılmadı), ≈0,01 $ (kanal sahibine 07:35'te tutar söylendi, 07:57 "düzelt").
+- 01.01.2027 15:42 — vidIQ 30 kredi: takvim düzeltme (6 video), sahip onayı 15:40; ayrıca 5 kredi planlı liste okuma, onay 15:37.
