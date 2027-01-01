@@ -25,3 +25,4 @@ Senaryo: 01.01.2027 21:31 (kanal sahibi 21:29 "Evet, üçüncü bölümün senar
 - Başlık önerisi: Nine "Kalktık" Dedi, Mevsim Değişti 😂🔋
 - 01.01.2027 22:13: kanal sahibi 'eksik varsa düzelt' dedi → terlik fırlayıp kafaya konuyor, geniş planda pil 1,5 kat, gece ışığı açıldı (.60→.45), saz kısıldı, altyazı 0. saniyeden; 188. kareden sonrası yeniden çiziliyor.
 - 01.01.2027 22:28: düzeltilmiş sürüm bitti: 18,5 sn, 555 kare, −11,2 LUFS, tepe −1,4 dB, tam çözülüyor. Türküde program 'Gidelim dedik'i hâlâ tam yazamıyor; kulakla dinlenecek.
+- 01.01.2027 22:30: kanal sahibi "Evet, açılışı yeniden çiz, önce ilk kareyi göster" dedi. Yeni açılış: Zırt iki eliyle ninenin eteğine asılır, nine kımıldamaz; son kare aynı duruşa döner. "Hemen gidelim!" yazısı plan değişince biter, gece ikinci ay gibi duran lamba kaldırıldı. İlk kare: yeni_ilk_kare.png, onay bekliyor; tam çizim henüz yapılmadı (video.mp4 eski açılışlı).

@@ -51,6 +51,8 @@ def pilr(v,yan):
 pk=grup(lambda:(kutu((.285,.04,.170),(0,.02,0),duz('2B1D1A'),.02,.008),kutu((.03,.03,.07),(.155,.02,0),duz('2B1D1A'),.01,.006)),(0,-.262,.475),s=1.12,par=zk)
 PL={(v,y):duzlem(.275,.160,(0,-.004,0),resm('pil%d%d'%(v,y),pilr(v,y),True),(math.pi/2,0,0)) for v in(5,3,2,1,0) for y in(0,1)}
 for o in PL.values(): o.parent=pk
+# ---- açılışta Zırt'ın çektiği etek ucu (uçları karede konur)
+etk=boru([(0,0,0),(.1,0,0),(.2,0,0)],.105,duz('6A4796'),.012,.42)
 # ---- gökyüzü, mevsim
 gun=kure(.26,(0,0,0),isik('FFD84A'),0);ay_=kure(.24,(0,0,0),isik('FFF3C5'),0);yl=[kure(.022,(KX-1.55+.33*(k*7%10)+.1*(k%3),5.2,2.7+.23*(k*5%9)),isik('FFFFFF'),0) for k in range(14)]
 random.seed(8);kr3=[(kure(.030,(0,0,0),isik('FFFFFF'),0),random.uniform(-1.5,1.5),random.uniform(-1.6,.5),random.random(),random.uniform(.8,1.3)) for _ in range(60)]
@@ -81,9 +83,9 @@ def agz(ac,kp,a,genis=1.,w=1.): gizle(ac,a<.12);gizle(kp,a>=.12);ac.scale=(w*(.7
 karis=lambda P,Q,g:[lerp(arr(*a),arr(*b),g) for a,b in zip(P,Q)];IDL=[(.19,-.02,.56),(.33,-.05,.44),(.35,-.13,.28)];ayna=lambda P:[(-x,y,z) for x,y,z in P]
 CK=[('pil',0,O['c2']),('kalk',O['c2'],O['c3']),('cay',O['c3'],O['c4']),('dur',O['c4'],O['c5']),('kapi',O['c5'],O['y1']),('yakin',O['y1'],O['y2']),('kapi2',O['y2'],O['c6']),('bitti',O['c6'],O['c7']),('uyku',O['c7'],O['c8']),('yat',O['c8'],O['c9']),('kal',O['c9'],O['c10']),('uyan',O['c10'],SON+.01)]
 X=KX
-KM=dict(pil=((X-.06,-.9,.84),3,3.35,(X-.06,-.9,.90),3,2.55),kalk=((X-.40,0,1.20),4,4.5,(X-.36,0,1.24),4,3.9),cay=((X+.74,0,1.18),4,5.2,(X+.74,0,1.24),4,4.3),dur=((X+.06,-.2,1.06),6,6.6,(X+.06,-.2,1.08),6,5.9),
+KM=dict(pil=((X+.06,-.5,.96),3,4.95,(X+.06,-.5,.97),3,4.65),kalk=((X-.40,0,1.20),4,4.5,(X-.36,0,1.24),4,3.9),cay=((X+.74,0,1.18),4,5.2,(X+.74,0,1.24),4,4.3),dur=((X+.06,-.2,1.06),6,6.6,(X+.06,-.2,1.08),6,5.9),
  kapi=((X-.10,-.1,1.16),7,7.6,(X-.10,-.1,1.14),7,6.9),yakin=((X-.02,-.9,.94),3,3.1,(X-.02,-.9,.98),3,2.6),kapi2=((X-.10,-.1,1.14),7,7.5,(X-.10,-.1,1.10),7,6.5),bitti=((X-.04,-.9,.76),7,4.5,(X+.34,-.9,.50),9,4.6),
- uyku=((X-.34,-.2,1.14),5,4.9,(X-.34,-.2,1.18),5,4.2),yat=((X+.60,0,1.24),4,4.6,(X+.60,0,1.28),4,3.7),kal=((X-.38,-.2,1.22),5,4.3,(X-.38,-.2,1.28),5,3.6),uyan=((X-.06,-.9,.84),3,3.35,(X-.06,-.9,.84),3,3.35))
+ uyku=((X-.34,-.2,1.14),5,4.9,(X-.34,-.2,1.18),5,4.2),yat=((X+.60,0,1.24),4,4.6,(X+.60,0,1.28),4,3.7),kal=((X-.38,-.2,1.22),5,4.3,(X-.38,-.2,1.28),5,3.6),uyan=((X+.06,-.5,.96),3,4.95,(X+.06,-.5,.96),3,4.95))
 kr_=lambda t:(lambda a_,f,f2=0:a_*math.sin(t*f+f2))
 def kare(i):
     t=i/FPS;n,a,b=[c for c in CK if c[1]<=t][-1];g=min(1,(t-a)/(b-a));q=t-a;gs=g*g*(3-2*g);kr=kr_(t);B=O['B'];bt=(t-O['s'])/B
@@ -101,7 +103,7 @@ def kare(i):
     for o,*_ in cop: o.hide_render=True
     for o in(ter,ufo,mas,orgu,kasik,tab,gbk,zot,cay_,bst): gizle(o,True)
     for o in zte+TB: gizle(o,True)
-    lam.hide_render=gc<.3
+    lam.hide_render=True   # gece ikinci ay gibi duruyordu
     sx=lambda u:(KX-1.45+.35*math.sin(u*math.pi),5.0,1.9+1.6*math.sin(max(0,min(1,u))*math.pi))
     u1=.5+.5*min(1,max(0,bt)/2.6);gun.hide_render=not fl or not(bt<2.7 or 4.9<bt<7.);gun.location=(KX-1.25,5.0,lerp(3.4,1.3,sm(.3,2.6,bt)) if bt<3 else lerp(1.3,3.4,math.sin(max(0,min(1,(bt-4.9)/2.1))*math.pi)))
     ay_.hide_render=gc<.4;v=(bt-2.2)/2.6 if bt<5 else (bt-6.8)/4. if fl else .62;ay_.location=(KX-1.20,5.0,1.6+1.9*math.sin(max(0,min(1,v))*math.pi*(.5 if not fl or bt>5 else 1)))
@@ -118,10 +120,11 @@ def kare(i):
     for s,o in zip((-1,1),zte): o.location=(s*.135,-.08,.035);o.rotation_euler=(0,0,0);o.scale=ZS
     pv=5;an0=1.
     if n in('pil','uyan'):
-        k=math.sin(t*16);ry=.05*k;rx=-.05;bu=1.10;pn=1;kp=0;bx=.0;bz=.12;zk.location=(KX-.06,-.95,.025*abs(math.sin(t*12)));R_=[(.19,-.02,.56),(.44,-.16,.52),(.30,-.34,.46+.015*k)];L_=[(-.19,-.02,.56),(-.44,-.04,.66),(-.50,.06,.80+.05*k)]
-        if n=='pil' and t>1.25: w=sm(1.25,1.45,t);R_=karis(R_,[(.19,-.02,.56),(.42,-.14,.66),(.50,-.30,.86+.05*k)],w);bx=.25*w
-        if n=='uyan':
-            w=sm(O['uyan']-.04,O['uyan']+.08,t);kp=1-w;ry*=w;pn=w;rx=lerp(.10,-.05,w);R_=karis(IDL,R_,w);L_=karis(ayna(IDL),L_,w);zk.location.z*=w
+        # iki eliyle eteğe asılır: geriye yatar, ayakları sırayla kayar; nine kımıldamaz
+        ck=.5+.5*math.sin(t*9+1.2);w=1. if n=='pil' else sm(O['uyan']-.04,O['uyan']+.08,t);k=math.sin(t*26)
+        zk.location=(KX+.08+.04*ck,-.95,.0);zk.scale=(.92,)*3;zk.rotation_euler=(0,w*(.20+.14*ck),0);bu=1.10;pn=w;kp=1-w;bx=-.30*w;bz=.16*w;rx=-.04;ry=w*(-.16+.03*k)
+        R_=karis(IDL,[(.17,-.10,.56),(-.06,-.38,.67),(-.40,-.36,.62+.01*k)],w);L_=karis(ayna(IDL),[(-.19,-.04,.56),(-.34,-.20,.60),(-.47,-.30,.66+.01*k)],w)
+        for j,o in enumerate(zte): v_=(t*2.6+.5*j)%1;o.location.x+=w*(.10-.20*v_);o.location.z+=w*(.05 if j else .0)+w*.07*math.sin(v_*math.pi);o.rotation_euler=(0,-w*.25,0)
     elif n=='dur': u=sm(.1,.3,q);bu=1+.16*u;kp=0;bx=0;pn=u;R_=karis(IDL,[(.19,-.02,.56),(.40,-.12,.44),(.28,-.34,.40)],u);pv=5 if q<.7 else 3
     elif n=='kapi': bx=.42*math.sin(t*7);pn=1;pv=3 if bt<2 else 2;kp=.35;ry=.05*math.sin(t*7);bz=.15
     elif n=='yakin': bx=.5*(1 if math.sin(t*9)>0 else -1);bz=.12;kp=.45;pn=.7;pv=2;ry=.02*kr(1,50);az=max(az,.0)
@@ -147,7 +150,7 @@ def kare(i):
         M=Matrix.LocRotScale(Vector(P),Euler((0,(1-u)*-9.4,.9)),Vector([.86*k for k in ZS]));L=zk.matrix_world.inverted()@M;zte[1].location=L.to_translation();zte[1].rotation_euler=L.to_euler()
     # ---------- nine
     gizle(nk_,n=='yat');nk_.location=(KX-.50,.05,0);nk_.rotation_euler=(0,0,.10);nx=sm(0,1,1) ;rn=(0,.05*math.sin(t*8)*an,.30);bn=(.35,0);nkp_=1. if (t*.31+.3)%1<.03 else 0.;k9=math.sin(t*9);ND=[(.30,-.06,.98),(.42,-.24,.80),(.18,-.47,.76)];NR,NL=ND,ayna(ND)
-    if n in('pil','uyan'): nk_.location=(KX-.66,.20,0);rn=(0,0,.5)
+    if n in('pil','uyan'): nk_.location=(KX-.43,.10,0);nk_.rotation_euler=(0,0,.05);rn=(-.03,.03*math.sin(t*3),-.10);bn=(-.25,.15);NR,NL=ND,ayna(ND)
     if n=='kalk': nk_.location=(KX-.40,.05,0);w=sm(.5,.75,q);rn=(.18*(1-w),.05*math.sin(t*7)*an,lerp(-.1,.30,w));bn=(lerp(.1,.35,w),lerp(-.5,.05,w));NR=karis(ND,[(.30,-.06,.98),(.52,-.22,1.02),(.62,-.34,1.28+.05*k9)],w)
     if n=='dur': w=sm(.02,.22,q);nk_.location=(KX-.50,.05,.10*math.sin(w*math.pi));nk_.rotation_euler=(0,0,lerp(-.9,.45,w));rn=(-.04,.07*math.sin(t*9)*an,.35);NR=karis(ND,[(.30,-.06,.98),(.52,-.34,1.0),(.62,-.52,1.22+.05*k9)],w);bn=(.42,.05)
     if fl: nk_.location.z=.03*abs(math.sin(bt*math.pi));nk_.rotation_euler=(0,0,.45);NR=[(.30,-.06,.98),(.50,-.34,.98),(.56,-.52,1.16+.12*math.sin(t*15))];NL=[(-.30,-.06,.98),(-.44,-.30,.92),(-.30,-.52,1.02-.10*math.sin(t*13))];rn=(-.03,.09*math.sin(bt*math.pi),.30);bn=(.42,0)
@@ -157,6 +160,10 @@ def kare(i):
         if n=='kal': rn=(-.05,.06*math.sin(t*12),.30);bn=(.4,.1);nkp_=0
     nl.poz(NL);nr.poz(NR);nb.location=(0,-.06,1.43+.015*an);nb.rotation_euler=rn;bak(NG,*bn,nkp_,1.08 if n in('dur','kal') else 1.);agz(nac,nkp,an if n!='pil' else 0,1.2,1.15)
     for o in nks: o.location.z=.170+.035*an
+    etk.hide_render=n not in('pil','uyan')
+    if not etk.hide_render:
+        bpy.context.view_layer.update();e1=zk.matrix_world@Vector(L_[-1]);e2=zk.matrix_world@Vector(R_[-1]);E=(e1+e2)/2;P0=Vector((KX-.27,-.30,.60));P1=P0.lerp(E,.55)+Vector((0,-.02,-.03))
+        for q_,p_ in zip(etk.data.splines[0].bezier_points,(P0,P1,E)): q_.co=p_
     # ---------- dede: ayakta uyur, elinde Zırt'ın öbür terliği
     dv=n in('dur','kapi','kapi2');gizle(dk_,not dv);dk_.location=(KX-1.04,.30,0);uy=sm(.3,1.,bt) if fl else 0;dk_.rotation_euler=(0,.05*math.sin(t*2)*uy,.25);DL=[(-.30,-.06,.98),(-.42,-.20,.78),(-.22,-.44,.74)];DR=[(.30,-.06,.98),(.44,-.22,.84),(.34,-.44,.80)];dl.poz(DL);dr.poz(DR);gizle(bst,not dv);bst.location=DR[-1];bst.rotation_euler=(0,0,0)
     db.location=(0,-.06,1.43-.03*uy);db.rotation_euler=(.28*uy,.10*math.sin(t*1.8)*uy,.10);bak(DG,.3,0,uy,1.);agz(dac,dkp,.0)
