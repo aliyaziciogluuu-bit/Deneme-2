@@ -21,3 +21,5 @@ Dede bu bölümde yalnız tabakları taşır, konuşmaz.
 - 01.01.2027 20:05: kanal sahibi kalın nine (nineA) ve kalın dede (dedeA) sesini seçti; nakarat türkü gibi gelmedi dedi → turku.py: doğal ses kendi ezgimize oturtuldu (karar Fa#3, çeyrek ses pes 2. derece, çarpma, titreme), bağlama+davul. Dede bu bölümde konuşmuyor. 17,4 sn. Yeniden çiziliyor.
 - 01.01.2027 20:25: video bitti (17,4 sn), denetimden geçti, kanal sahibine gönderildi.
 - 01.01.2027 21:17: kanal sahibi '2. sıkıntı var, kesik kesik' dedi → türküde heceler bağlandı (turku.py: ünsüz ≤85 ms, hece arası çukur −18 dB → en çok −7…−16 dB, tını yumuşatma), bağlama tıkları seyreltildi, yankı eklendi; dosya 8 Mb/sn'ye hafifletildi. Yeniden gönderildi.
+- 01.01.2027 21:33: ilk altyazı iki büyük parçaya bölündü. Kanca: sonuç 2, hareket 2, ses 2, yazı 2, ilk cümle 2 (ilk kare Zırt'ın kızgın yüzü + tabanca; ses 0,12 sn). Kanal sahibi "bir tane yayınlayalım mı" dedi → öneri: bu bölüm, @samatatayfasi, kanal sahibi yükleyecek.
+  Başlık: Uzaylıya "Terliksiz mi Geldin?" Dedi 👽🩴
