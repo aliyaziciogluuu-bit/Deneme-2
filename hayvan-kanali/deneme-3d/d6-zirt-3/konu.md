@@ -24,3 +24,4 @@ Senaryo: 01.01.2027 21:31 (kanal sahibi 21:29 "Evet, üçüncü bölümün senar
 - Zayıf nokta: ses tanıma konuşmaların hepsini buldu, türkünün "Gidelim dedik" kısmını müzikle birlikte doğru yazamadı (tek başına doğru). Kulakla dinlenmeli.
 - Başlık önerisi: Nine "Kalktık" Dedi, Mevsim Değişti 😂🔋
 - 01.01.2027 22:13: kanal sahibi 'eksik varsa düzelt' dedi → terlik fırlayıp kafaya konuyor, geniş planda pil 1,5 kat, gece ışığı açıldı (.60→.45), saz kısıldı, altyazı 0. saniyeden; 188. kareden sonrası yeniden çiziliyor.
+- 01.01.2027 22:28: düzeltilmiş sürüm bitti: 18,5 sn, 555 kare, −11,2 LUFS, tepe −1,4 dB, tam çözülüyor. Türküde program 'Gidelim dedik'i hâlâ tam yazamıyor; kulakla dinlenecek.
