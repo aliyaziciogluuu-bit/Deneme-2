@@ -7,3 +7,4 @@ Dosyalar: muzik.py (ses), film.py (sahne, ../d3-karakterler/ciz.py yardımcılar
 - 01.01.2027 18:46: video bitti (29,1 sn), denetimden geçti, kanal sahibine gönderildi. Sonraki sürüm için: kırmızı yanıp sönme saniyede 3,2; 2'ye indir.
 - 01.01.2027 20:23: kanal sahibi ilk bölümün de doğal seslerle yeniden kurulmasını istedi. Dedenin 3 cümlesi dedeA.wav'da hazır; ninenin 'Aç mısın yavrum?' ve türkü dizesi için yeni kayıt gerekli (≤0,02 $ onayı soruldu). Aynı turda: kırmızı yanıp sönme saniyede 2'ye, terlik d5'teki belirgin duruşla, türkü kısalır.
 - 01.01.2027 20:45: doğal seslerle yeniden kuruldu (nineC Gacrux, dedeA Algenib; kayıtlar ../d5-zirt-2/). Nine türküsü ../d5-zirt-2/turku.py ile. Alarm saniyede 2, terlik öne eğik, türküde kamera ninenin yüzünden açılır. 27,3 sn. Çiziliyor.
+- 01.01.2027 21:09: yeni sürüm bitti (27,3 sn, 818 kare, −11,4 LUFS), denetimden geçti, kanal sahibine gönderildi. Kanal: Cümbüş Tayfa.
