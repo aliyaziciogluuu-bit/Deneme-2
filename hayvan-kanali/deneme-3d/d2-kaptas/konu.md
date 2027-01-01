@@ -6,3 +6,8 @@
 - Ezgi kayıttan yalnız NOTA olarak çıkarıldı (3 tekrar üst üste, ölçü 1,1776 sn = 8 birim). Kaydın sesi, fotoğrafı ve sözleri kullanılmadı.
 - **YAYINDAN ÖNCE:** ezginin anonim olduğu doğrulanacak (kaydın adı: Fahrettin Korkmaz, "Kaptaş (Full)", Subaşı Yapım 2022). Doğrulanmadan yayın yok.
 - Sesler: Freesound CC0 730100, 730098 (Sadiquecat), 828045 (AlexisAndrews).
+
+## Söz söyleyen sesler (01.01.2027 17:17, kanal sahibi: "Sesler böyle olsa güzel olmaz mı", @ayi_qrupu röportaj videosu)
+- Miyav yerine söz: espeak-ng (ücretsiz, bilgisayarda çalışır) Türkçe cümleyi söyler → WORLD ile perde ezgiye oturtulur, ünlüler uzatılır, kedi gibi inceltilir. Kod: muzik.py `sarki()` ve `konus()`.
+- Sözler: ilk dize türküden ("Kaptaşın altı bayır"), kalanı bizim. Köçek başrol, gelin ve teyze karşılık verir. Ekranda altyazı (renk = kim söylüyor).
+- Ölçüm (Whisper): konuşma anlaşılıyor, şarkı bölümü tek başına tam anlaşılmıyor → altyazı şart.
