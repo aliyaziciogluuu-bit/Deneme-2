@@ -1,5 +1,5 @@
 # Uzaylı Zırt – Bölüm 2: "Dünyayı ele geçirmeye geldim" (senaryo)
-01.01.2027 18:43 kanal sahibi: "Evet, 15 saniyelik ikinci bölümün senaryosunu yaz". Durum: senaryo onay bekliyor, üretim yok.
+01.01.2027 18:43 kanal sahibi: "Evet, 15 saniyelik ikinci bölümün senaryosunu yaz". Durum: kanal sahibi 19:45 onayladı, üretiliyor.
 Tek şaka: nine, dünyayı almaya gelen uzaylıya torunu gibi davranır.
 
 | sn | Görüntü | Söz |
@@ -15,4 +15,5 @@ Tek şaka: nine, dünyayı almaya gelen uzaylıya torunu gibi davranır.
 
 Döngü: son kare kapıdaki Zırt'ın yüzüne yaklaşır, ilk kareye bağlanır.
 Nakarat: kendi ezgimiz, 3 sn, serinin sabit parçası olur.
+Ses süresi 16,8 sn oldu. 01.01.2027 19:50 çizim başladı.
 Dede bu bölümde yalnız tabakları taşır, konuşmaz.
