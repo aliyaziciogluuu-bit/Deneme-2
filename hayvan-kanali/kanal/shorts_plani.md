@@ -741,5 +741,7 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 |---|---|---|---|---|
 | 1 (19:00) | | | | |
 | 3 (21:00) | | | | |
+| 21,5 (1.1 15:26, sahip ekranı) | 7 | ? | %49,1 | 0 beğeni, 1 yorum; neredeyse hiç gösterilmemiş |
 | 24 (1.1 18:00) | | | | |
 
+- 01.01.2027 15:28 — DAĞITIM UYARISI: 28.12 akşamından beri yeni Shorts'lar çok az gösteriliyor: yavru kuş ilk iki gün 14+21, üşüyen yavru 15,8 sa 53, yumak 21,5 sa 7, karınca sokar mı 3,5 sa 18 (%37,4; son 10 videoda 5. = kanalın şu anki ortalaması). Aynı günlerde kediye süt 2.038 (28.12) ve 4.342 (29.12, ort. %91). Sebep KANITLANMADI; olasılıklar: yılbaşı, günde 2 video, kısıtlama/ayar. Sahipten yumak için Studio kısıtlama + Shorts akışı gösterim ekranı istendi. Öneri: m46 kurt izi 5 Ocak'a EKLENMESİN, önce sebep anlaşılsın.
