@@ -28,7 +28,7 @@ q=0
 for h in H:
     for d,n_ in h[5]:
         m=turku.nota(d)
-        for j in range(max(1,int(round(n_*2)))): ekle('calgi',tel(m+12,1.6),T0+(q+j*.5)*B,(1. if j==0 else .5))
+        for j in range(max(1,int(round(n_*2)))): ekle('calgi',tel(m+12,1.6),T0+(q+j*.5)*B,(1. if j==0 and q>=3 else .35))
         ekle('calgi',tel(turku.nota(0),1.3),T0+q*B,.5);q+=n_
 for j,d in enumerate((0,2,3,4)): ekle('calgi',tel(turku.nota(d)+12,.9),T0-.4+j*.1,.7)
 for i in range(9):
@@ -44,7 +44,7 @@ for src,a,b,pan in(('nineD.wav',4.8,6.7,-.3),('komsu.wav',1.02,2.45,.35)):
         if t_<T0+3.6: ekle('efekt',bp(z[::-1],300,3000),t_,.025,pan)
 O['c6']=round(T0+q*B,3)
 # 6 pil bitti
-x=tt(.95);ekle('efekt',np.sin(2*np.pi*np.cumsum(900*np.exp(-x*2.6)+60)/SR)*(1-x/.95)**.6,O['c6']+.05,.30);O['dus']=round(O['c6']+.62,3);ekle('efekt',tokmak(1.2),O['dus']+.22,.8);fis(O['dus']+.18,.35,.55,300,2200);O['c7']=round(O['c6']+1.25,3)
+x=tt(.95);ekle('efekt',np.sin(2*np.pi*np.cumsum(900*np.exp(-x*2.6)+60)/SR)*(1-x/.95)**.6,O['c6']+.05,.30);O['dus']=round(O['c6']+.62,3);ekle('efekt',tokmak(1.2),O['dus']+.22,.8);fis(O['dus']+.18,.35,.55,300,2200);O['pat']=round(O['c6']+1.14,3);O['c7']=round(O['c6']+1.42,3);fis(O['dus']+.1,.4,.25,900,5000);ekle('efekt',tokmak(.5),O['pat'],.8);fis(O['pat'],.06,.8,1200,6000)
 # 7-9
 e=dogal('nine',O['c7']+.10,'nineD.wav',4.78,6.75,'Uykusu gelmiş yavrumun!');O['c8']=round(e+.06,3)
 e=dogal('komsu',O['c8']+.08,'komsu.wav',2.84,3.80,'Yatıya kalın!');O['c9']=round(e+.05,3);ekle('efekt',tokmak(.8),O['c8']+.02,.5)
@@ -56,6 +56,6 @@ ekle('efekt',np.sin(2*np.pi*np.cumsum(300+2600*tt(.2))/SR)*np.exp(-tt(.2)*6),O['
 SON=round(O['uyan']+.42,2);O['son']=SON;O['carp']=0;O['terlik']=99;O['alson']=0;O['giy']=0;O['tabak']=[0]*7;n=int(SON*SR)
 LL=int(.5*SR);ir=bp(rng.normal(size=LL),250,6000)*np.exp(-np.arange(LL)/SR*12);ir/=np.sqrt((ir**2).sum())
 yk=lambda x,w:x+w*np.stack([fftconvolve(x[:,c],ir)[:N] for c in(0,1)],1)
-CG=float(os.environ.get('CG','.11'));mix=yk(kn['soz'],.10)*1.25+yk(kn['calgi'],.14)*CG+yk(kn['efekt'],.08)*.55;mix=np.tanh(mix[:n]*1.5)/1.5;mix*=.86/abs(mix).max();mix[-int(.05*SR):]*=np.linspace(1,0,int(.05*SR))[:,None]
+CG=float(os.environ.get('CG','.08'));mix=yk(kn['soz'],.10)*1.25+yk(kn['calgi'],.14)*CG+yk(kn['efekt'],.08)*.55;mix=np.tanh(mix[:n]*1.5)/1.5;mix*=.80/abs(mix).max();mix[-int(.05*SR):]*=np.linspace(1,0,int(.05*SR))[:,None]
 sf.write(BU+'/ses.wav',mix,SR);json.dump(O,open(BU+'/olay.json','w'),ensure_ascii=False)
 print({k:v for k,v in O.items() if k not in('agiz','soz')});[print(s) for s in O['soz']]

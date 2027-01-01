@@ -3,6 +3,7 @@ import sys,os
 BU6=os.path.dirname(os.path.abspath(__file__));p_=open(BU6+'/../d5-zirt-2/film.py').read().split("hlk=[donel(")[0].replace("os.path.dirname(os.path.abspath(__file__))","'%s/../d5-zirt-2'"%BU6).replace('"..","d5-zirt-2"','"..","d6-zirt-3"')
 exec(p_)
 from PIL import ImageFont
+from mathutils import Matrix,Euler
 KX=28.;grup(koygunduz,(KX,0,0))
 def kapi():
     im=Image.new('RGB',(1500,1800),'#F1DDBE');d=ImageDraw.Draw(im);random.seed(3)
@@ -70,6 +71,7 @@ for o in bpy.data.objects:
 for m in bpy.data.materials: m.cycles.emission_sampling='NONE'
 W.cycles.sampling_method='NONE';S.cycles.use_adaptive_sampling=False
 cam=bpy.data.cameras.new('c');co=bpy.data.objects.new('c',cam);S.collection.objects.link(co);S.camera=co;cam.sensor_fit='VERTICAL';cam.lens=50;cam.sensor_height=30
+ZS=tuple(zte[1].scale)
 def ag(k,t):
     for t0,L in O['agiz'][k]:
         i=(t-t0)*30
@@ -92,7 +94,7 @@ def kare(i):
     e_=math.radians(el);cp=h+d*arr(0,-math.cos(e_),math.sin(e_));co.location=cp;co.rotation_euler=(Vector(h)-Vector(cp)).to_track_quat('-Z','Y').to_euler();fw=arr(0,math.cos(e_),-math.sin(e_))
     # gün/mevsim: türküde iki gün geçer, sonrası gece; uyanışta sabah
     fl=n in('kapi','yakin','kapi2');gc=(.5-.5*math.cos(min(1,bt/3.0)*math.pi)*1)*(1-sm(4.6,5.4,bt))+sm(6.6,7.8,bt) if fl else 1. if n in('bitti','uyku','yat','kal') else 0.;gc=max(0,min(1,gc));gz=sm(-.2,.6,bt)*(1-sm(2.6,3.4,bt)) if fl else 0.;ks=sm(3.2,7.,bt) if fl else 1. if n in('bitti','uyku','yat','kal') else 0.
-    tint.hide_render=gc<.03;TM.inputs[0].default_value=.60*gc;tint.location=cp+fw*1.0;tint.rotation_euler=co.rotation_euler;kirmizi.hide_render=True
+    tint.hide_render=gc<.03;TM.inputs[0].default_value=.45*gc;tint.location=cp+fw*1.0;tint.rotation_euler=co.rotation_euler;kirmizi.hide_render=True
     for o,*_ in ciz: o.hide_render=True
     for o,*_ in blt: gizle(o,True)
     for o in alv+dum+yld: o.hide_render=True
@@ -113,14 +115,14 @@ def kare(i):
     for o in zbc: gizle(o,True)
     for o in zay: o.location=(0,0,0);gizle(o,True)
     for o in zte: gizle(o,not zv);
-    for s,o in zip((-1,1),zte): o.location=(s*.135,-.08,.035)
+    for s,o in zip((-1,1),zte): o.location=(s*.135,-.08,.035);o.rotation_euler=(0,0,0);o.scale=ZS
     pv=5;an0=1.
     if n in('pil','uyan'):
         k=math.sin(t*16);ry=.05*k;rx=-.05;bu=1.10;pn=1;kp=0;bx=.0;bz=.12;zk.location=(KX-.06,-.95,.025*abs(math.sin(t*12)));R_=[(.19,-.02,.56),(.44,-.16,.52),(.30,-.34,.46+.015*k)];L_=[(-.19,-.02,.56),(-.44,-.04,.66),(-.50,.06,.80+.05*k)]
         if n=='pil' and t>1.25: w=sm(1.25,1.45,t);R_=karis(R_,[(.19,-.02,.56),(.42,-.14,.66),(.50,-.30,.86+.05*k)],w);bx=.25*w
         if n=='uyan':
             w=sm(O['uyan']-.04,O['uyan']+.08,t);kp=1-w;ry*=w;pn=w;rx=lerp(.10,-.05,w);R_=karis(IDL,R_,w);L_=karis(ayna(IDL),L_,w);zk.location.z*=w
-    elif n=='dur': u=sm(.1,.3,q);bu=1+.16*u;kp=0;bx=0;pn=u;R_=karis(IDL,[(.19,-.02,.56),(.40,-.12,.44),(.28,-.34,.40)],u);pv=5 if q<1.1 else 3
+    elif n=='dur': u=sm(.1,.3,q);bu=1+.16*u;kp=0;bx=0;pn=u;R_=karis(IDL,[(.19,-.02,.56),(.40,-.12,.44),(.28,-.34,.40)],u);pv=5 if q<.7 else 3
     elif n=='kapi': bx=.42*math.sin(t*7);pn=1;pv=3 if bt<2 else 2;kp=.35;ry=.05*math.sin(t*7);bz=.15
     elif n=='yakin': bx=.5*(1 if math.sin(t*9)>0 else -1);bz=.12;kp=.45;pn=.7;pv=2;ry=.02*kr(1,50);az=max(az,.0)
     elif n=='kapi2': kp=.55+.2*math.sin(t*2);pn=.8;pv=1;rz=0;ry=.10*math.sin(t*2.4);rx=.10;bz=-.2
@@ -129,7 +131,7 @@ def kare(i):
     elif n in('uyku','kal'):
         pv=0;kp=1;zk.scale=(.66,)*3;zk.rotation_euler=(-.25,-1.20,0);zk.location=(KX-.02,-.62,.76+.02*math.sin(t*3));rx=.1
     zl.poz(L_);zr.poz(R_)
-    yan=(t*2)%1<.5
+    yan=(t*2)%1<.5;pk.scale=((1.5 if n in('dur','kapi','kapi2') else 1.12),)*3
     for (v,y),o in PL.items(): o.hide_render=not zv or v!=pv or y!=(1 if yan or n=='uyan' and q<.05 else 0)
     if zv:
         zkf.rotation_euler=(rx,ry,rz);zkf.location=(0,0,1.02);bak(ZG,bx,bz,kp,bu);agz(zac,zkp,max(az,.55*pn if n in('pil','uyan','dur') else 0),1.2,1.25)
@@ -138,6 +140,11 @@ def kare(i):
         for s,o in zip((-1,1),ANT): o.rotation_euler=(.9*sn,s*.9*sn+(.10*math.sin(t*9+s) if pv else 0),0)
         for j,o in enumerate(AB): o.data.materials[0]=isik('7C8088' if pv==0 else 'FF4040' if yan else 'FFF6B0')
     if n in('uyku','kal'): gizle(KP[3][0],True)
+    if n in('uyku','kal') or n=='bitti' and t>O['dus']+.08: gizle(zay[1],False)
+    if n in('uyku','kal'): gizle(zte[1],True)
+    if n=='bitti' and t>O['dus']+.08:   # terlik ayaktan fırlar, Zırt'ın kafasına konar
+        bpy.context.view_layer.update();u=min(1,(t-O['dus']-.08)/(O['pat']-O['dus']-.08));P0=arr(KX-.10,-1.05,.45);P1=arr(KX+.70,-1.12,.64);P=lerp(P0,P1,u)+arr(0,0,2.9*u*(1-u))
+        M=Matrix.LocRotScale(Vector(P),Euler((0,(1-u)*-9.4,.9)),Vector([.86*k for k in ZS]));L=zk.matrix_world.inverted()@M;zte[1].location=L.to_translation();zte[1].rotation_euler=L.to_euler()
     # ---------- nine
     gizle(nk_,n=='yat');nk_.location=(KX-.50,.05,0);nk_.rotation_euler=(0,0,.10);nx=sm(0,1,1) ;rn=(0,.05*math.sin(t*8)*an,.30);bn=(.35,0);nkp_=1. if (t*.31+.3)%1<.03 else 0.;k9=math.sin(t*9);ND=[(.30,-.06,.98),(.42,-.24,.80),(.18,-.47,.76)];NR,NL=ND,ayna(ND)
     if n in('pil','uyan'): nk_.location=(KX-.66,.20,0);rn=(0,0,.5)
