@@ -1,2 +1,4 @@
 # Zırt Korosu (4. bölüm adayı)
 - 01.01.2027 22:45: kanal sahibi "Evet, beş uzaylıyı yan yana çiz göster" dedi. koro.png çizildi (tanitim.py): Güm (davul), Mırıl (takke, yastık), Zırt (kasket, şef değneği terlik), Şıp (gözyaşı, mendil), Cırt (papyon). Hepsi terlikli. 0 $. Görünüş onayı bekliyor; bölüm üretimi başlamadı.
+- 01.01.2027 22:49: kanal sahibi "Evet, Kâtibim ses denemesini hazırla" dedi. deneme.mp4 (22,5 sn, −10,8 LUFS, tepe −1,4 dB): önce beşi tek tek "Üsküdar'a", sonra koro iki dize. Ezgi Wikimedia'daki Kâtibim notasından (sol minör, 2/4), tempo 72 → 92. Perde sapması en çok 0,3 yarım ses (Şıp). Sesler Chimera, çalgılar kendi üretimimiz, 0 $.
+- Sözlerin anlaşılırlığı ölçülemedi: ses tanıma modeli ağ ayarı yüzünden inmedi (cas-server.xethub.hf.co izinli değil). Kulakla karar verilecek.
