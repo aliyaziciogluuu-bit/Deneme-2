@@ -203,3 +203,8 @@ Pano: kanal/veri/uzun_aday_viraller.jpg
 ## 31.12.2026 09:51 — Strateji oturumunun rakip takibi (öneri; doğrulanmadı, kanal sahibi onaylamadı)
 - 60 Saniyede: "Karayılan insanı kovalar mı? … 10 halk inancı" +17,9 B; "Yılanlar kışın nereye kayboluyor?" +11 B. Natural Habitat: sincabın unuttuğu palamut +100 B.
 - Adaylar: "Kedinin gerçekten 7 canı var mı?", "Köpek ulursa ölüm mü haber verir?", "Karga ötünce misafir mi gelir?", "Sincabın unuttuğu fındık ne olur?". Önermeden önce konu kartı doldurulur.
+
+## 01.01.2027 16:38 — İnceleme: @ayi_qrupu "AYI Yapay Zeka Korosu" (sahip ekranı 14:24)
+- 14 gönderi, 13,1 B takipçi. Saydam mavi 3B kafalar, renkli kazaklar; anonim bilinen türküler, her kapakta yöre adı; "Enstrüman yok. Hepsi yapay ses"; karakter hikâyesi (Ayaz'ın "gruptan atılması" röportajı). İzlenme sayıları OKUNMADI (vidIQ 5 kredi; izleme 10 kredi).
+- Ses aracı büyük olasılıkla (ÇIKARIM) Chimera: github.com/jamesondh/chimera-vocal-synth, kod MIT, gövde modeli CC0, Türkçe söyleme var, kedi miyavı/mırıltısı, kuş, fil sesi var, Linux komut satırı var. Kaynak: depo sayfası.
+- Biçim fikirleri (Avlu konu kartı 1. maddesine uymaz → Avlu'ya DEĞİL, ayrı deneme): kedi korosu (öneri), avlu hayvanları korosu, "bu sesi kim çıkarıyor" kesiti, köy düğünü hayvan orkestrası. Kopyalanmayacak: mavi kafalar, kadro, kapak düzeni. Türkü telifi her parça için ayrı bakılacak.
