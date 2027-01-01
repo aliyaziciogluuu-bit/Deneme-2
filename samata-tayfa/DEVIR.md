@@ -51,5 +51,5 @@ Bölüm formülü: 12–18 sn, tek şaka, ilk karede Zırt büyük ve olay var, 
 ## Ortam kaydı
 - 01.01.2027 21:53: araçlar yeni ortamda kuruldu ve denendi (2. bölümün 5. ve 200. kareleri çizildi, Zırt sesi üretildi). kur.sh'e eksik iki paket eklendi: scikit-image, setuptools<81. 2. bölüm verisi için 2 Ocak 21:40 hatırlatması kuruldu.
 
-## Koro bölümü (01.01.2027 23:36)
+## Koro bölümü (01.01.2027 23:32)
 - `hayvan-kanali/deneme-3d/d7-koro/`: video.mp4 hazır (15 sn), kanal sahibine gösterildi, yayın onayı yok. Ses: bolum_ses.py, görüntü: film.py, tam çizim: cizdir.sh (~15 dk), ayrıntı: konu.md.
