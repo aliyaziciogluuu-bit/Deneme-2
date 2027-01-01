@@ -15,7 +15,7 @@
 |---|---|---|
 | 1 Düşüş ("Kontrol ettim.") 27 sn | d4-zirt-1 | hazır, yayınlanmadı |
 | 2 "Terliksiz mi geldin?" 17 sn | d5-zirt-2 | **1 Ocak 21:37'de yayında**, ilk 8 dk: 96 izlenme, 1 beğeni, 1 abone |
-| 3 "Kapıda Vedalaşma" 18 sn | d6-zirt-3 | çiziliyor; "Avlu 2" bitirip ccr-b8fd9d62-d6a9mx dalına koyacak ve kanal sahibine gönderecek |
+| 3 "Kapıda Vedalaşma" 18 sn | d6-zirt-3 | hazır (video.mp4, 01.01.2027 22:09), kanal sahibinin yorumu bekleniyor, yayın onayı yok |
 | d2-kaptas | kedi düğünü | **yayınlanmaz**: Kaptaş ezgisinin anonimliği doğrulanmadı |
 
 Sıradaki fikirler: dondurma kutusundan dikiş malzemesi çıkması; "Ben yemek yemem" (güneşle çalışan Zırt); kumandayı ele geçirme; duygusal bölüm (Zırt evini özler, nine patik örer).
