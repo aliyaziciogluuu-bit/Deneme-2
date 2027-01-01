@@ -1,0 +1,18 @@
+# Uzaylı Zırt – Bölüm 2: "Dünyayı ele geçirmeye geldim" (senaryo)
+01.01.2027 18:43 kanal sahibi: "Evet, 15 saniyelik ikinci bölümün senaryosunu yaz". Durum: senaryo onay bekliyor, üretim yok.
+Tek şaka: nine, dünyayı almaya gelen uzaylıya torunu gibi davranır.
+
+| sn | Görüntü | Söz |
+|---|---|---|
+| 0,0–2,4 | Zırt'ın yüzü ekranı kaplar, kırmızı ışık, elinde ışın tabancası, arkada gemi | Zırt: Dünyayı ele geçirmeye geldim! |
+| 2,4–3,8 | Nine örgüden başını kaldırır, ayaklarına bakar | Nine: Terliksiz mi geldin? |
+| 3,8–4,8 | Zırt ayaklarına bakar, tabancası aşağı düşer | Zırt: Evet… |
+| 4,8–6,2 | Nine koca terlikleri giydirir, eline kaşık verir, tabanca yerde kalır | Nine: Üşütürsün! Otur, ye! |
+| 6,2–9,2 | Tabaklar üst üste gelir, Zırt'ın karnı büyür, kaşık hiç durmaz | Nine (nakarat): Ye yavrum ye, bir lokma daha ye |
+| 9,2–10,6 | Zırt yusyuvarlak, antenleriyle gezegenini arar | Zırt: Beni kurtarın! |
+| 10,6–12,6 | Nine arkadan uzanıp antene konuşur | Nine: Onlar da gelsin! Yemek çok! |
+| 12,6–15,0 | Gök gemiyle dolar; kapıda sıra sıra küçük Zırt'lar, hepsi yalınayak | Hepsi: Terlik var mı? |
+
+Döngü: son kare kapıdaki Zırt'ın yüzüne yaklaşır, ilk kareye bağlanır.
+Nakarat: kendi ezgimiz, 3 sn, serinin sabit parçası olur.
+Dede bu bölümde yalnız tabakları taşır, konuşmaz.
