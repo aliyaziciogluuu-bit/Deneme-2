@@ -12,3 +12,4 @@
 - Sözler: ilk dize türküden ("Kaptaşın altı bayır"), kalanı bizim. Köçek başrol, gelin ve teyze karşılık verir. Ekranda altyazı (renk = kim söylüyor).
 - Ölçüm (Whisper): konuşma anlaşılıyor, şarkı bölümü tek başına tam anlaşılmıyor → altyazı şart.
 - **01.01.2027 17:27 – Chimera çalıştı** (kanal sahibi: "o program … çalıştır", 17:25). github.com/jamesondh/chimera-vocal-synth, sürüm 15fe6d2, MIT. Derleme: `cargo build --release -p chimera-cli`; `chimera render notes dosya.json çıktı child|female|male` (lang "tr", '-' = ünlü sonraki notada sürer) ve `chimera render turkish`. Şarkı ve konuşmalar artık bununla; espeak sürümü bırakıldı. Ölçülebilen notalarda perde hedefle aynı. Köçek=male, gelin=child, teyze=female.
+- 01.01.2027 17:43: video bitti (20,5 sn), kanal sahibine gönderildi; kararı bekleniyor.
