@@ -18,7 +18,7 @@ y=T
 for zz in range(3): d.rectangle([0,y,w,y+12],fill='#F2C14E');dis(y+12,26,'#F6EBD8',1);serit(y+44,92,'#1E6173','#F6EBD8');dis(y+142,26,'#F2C14E');serit(y+172,80,'#8E1F2B','#F2C14E');y+=252
 d.rectangle([0,T,w,T+4],fill='#1B1230')
 x0=530
-for m,yy,cc,bo in(('ŞAMATA',650,'#FFFFFF',172),('TAYFA',806,'#FFD84A',172)): d.text((x0,yy),m,font=ImageFont.truetype(F,bo),fill=cc,anchor='lm',stroke_width=16,stroke_fill='#1B1230')
+for m,yy,cc,bo in(('TAYFA',808,'#FFD84A',150),('ŞAMATA',634,'#FFFFFF',160)): d.text((x0,yy),m,font=ImageFont.truetype(F,bo),fill=cc,anchor='lm',stroke_width=16,stroke_fill='#1B1230')
 d.text((x0+4,901),'Türkü, şenlik ve tuhaf misafirler',font=ImageFont.truetype(F,40),fill='#FFFFFF',anchor='lm',stroke_width=7,stroke_fill='#1B1230')
 c=c.convert('RGB');c.save('kapak.jpg',quality=92);c.save('kapak.png')
 o=Image.new('RGB',(1560,1480),'#222');o.paste(c.resize((1540,866)),(10,10));o.paste(c.crop((507,508,2053,931)).resize((1540,421)),(10,890));o.paste(c.crop((0,508,2560,931)).resize((900,149)),(10,1322));o.save(W+'on.png')
