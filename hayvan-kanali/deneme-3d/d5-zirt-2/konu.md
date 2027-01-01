@@ -17,3 +17,4 @@ Döngü: son kare kapıdaki Zırt'ın yüzüne yaklaşır, ilk kareye bağlanır
 Nakarat: kendi ezgimiz, 3 sn, serinin sabit parçası olur.
 Ses süresi 16,8 sn oldu. 01.01.2027 19:50 çizim başladı.
 Dede bu bölümde yalnız tabakları taşır, konuşmaz.
+- 01.01.2027 20:00: kanal sahibi nine ile dedenin robotik sesini garip buldu; Zırt robotik kalır, nine/dede doğal ses. Örnekler: nineA Gacrux, nineB Vindemiatrix, dedeA Algenib, dedeB Sadaltager (ses_ornekleri.mp4'te 1–4). Seçim bekleniyor.
