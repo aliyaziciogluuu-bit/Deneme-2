@@ -22,12 +22,12 @@ for d in(0,.14): ekle('efekt',tik(1.4),O['giy']+d,.8);t=tt(.16);ekle('efekt',np.
 e=dogal('nine',O['c4']+.10,'nineA.wav',1.58,3.50,'Üşütürsün! Otur, ye!');O['c5']=round(e+.10,3)
 # 5. nakarat (kendi ezgimiz)
 B=.5;O['B']=B;T0=O['c5']+.10;O['s']=round(T0,3)
-y,_=turku.soyle(BU+'/nineA.wav',B);y=norm(y,.21);ekle('soz',y,T0,1.15,-.15);zarf('nine',y,T0);O['soz'].append(['nine',round(T0,3),round(T0+len(y)/SR,3),'♪ Ye yavrum yeee, bir lokma daha yeee'])
+y,_=turku.soyle(BU+'/nineA.wav',B);y=norm(y,.21);ekle('soz',y,T0,1.15,-.15);ekle('calgi',y,T0+.03,.30,.15);zarf('nine',y,T0);O['soz'].append(['nine',round(T0,3),round(T0+len(y)/SR,3),'♪ Ye yavrum yeee, bir lokma daha yeee'])
 q=0
 for h in turku.H:
     for d,n_ in h[5]:
         m=turku.nota(d)
-        for j in range(max(1,int(round(n_*4)))): ekle('calgi',tel(m+12,1.0),T0+(q+j*.25)*B,(1. if j==0 else .42 if j%2 else .6));
+        for j in range(max(1,int(round(n_*2)))): ekle('calgi',tel(m+12,1.6),T0+(q+j*.5)*B,(1. if j==0 else .5));
         ekle('calgi',tel(turku.nota(0),1.3),T0+q*B,.5);q+=n_
 for j,d in enumerate((0,2,3,4)): ekle('calgi',tel(turku.nota(d)+12,.9),T0-.5+j*.125,.8)     # giriş: küçük bağlama süsü
 O['tabak']=[round(T0+i*B,3) for i in range(7)]

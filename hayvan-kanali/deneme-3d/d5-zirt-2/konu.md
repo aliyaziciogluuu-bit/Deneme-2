@@ -20,3 +20,4 @@ Dede bu bölümde yalnız tabakları taşır, konuşmaz.
 - 01.01.2027 20:00: kanal sahibi nine ile dedenin robotik sesini garip buldu; Zırt robotik kalır, nine/dede doğal ses. Örnekler: nineA Gacrux, nineB Vindemiatrix, dedeA Algenib, dedeB Sadaltager (ses_ornekleri.mp4'te 1–4). Seçim bekleniyor.
 - 01.01.2027 20:05: kanal sahibi kalın nine (nineA) ve kalın dede (dedeA) sesini seçti; nakarat türkü gibi gelmedi dedi → turku.py: doğal ses kendi ezgimize oturtuldu (karar Fa#3, çeyrek ses pes 2. derece, çarpma, titreme), bağlama+davul. Dede bu bölümde konuşmuyor. 17,4 sn. Yeniden çiziliyor.
 - 01.01.2027 20:25: video bitti (17,4 sn), denetimden geçti, kanal sahibine gönderildi.
+- 01.01.2027 21:17: kanal sahibi '2. sıkıntı var, kesik kesik' dedi → türküde heceler bağlandı (turku.py: ünsüz ≤85 ms, hece arası çukur −18 dB → en çok −7…−16 dB, tını yumuşatma), bağlama tıkları seyreltildi, yankı eklendi; dosya 8 Mb/sn'ye hafifletildi. Yeniden gönderildi.

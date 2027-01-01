@@ -66,11 +66,11 @@ for i,d in enumerate((0,4,3,4)): ekle('calgi',tel(turku.nota(d)+12),T0+i*B/2,.9)
 S1=T0+2*B;O['s1']=S1
 H1=[('u',2.00,2.03,2.11,2.14,[(3,.5)]),('zay',2.14,2.23,1.854,2.45,[(3,.5)]),('dan',2.45,2.51,2.60,2.74,[(4,1.)]),('gel',2.74,2.80,2.88,2.98,[(3,.5)]),('di',2.98,3.08,3.12,3.16,[(2,.5)]),('bir',3.16,3.21,3.26,3.29,[(1,.5)]),('yav',.90,1.00,1.10,1.18,[(2,.5)]),('ru',1.20,1.315,1.345,1.36,[(1,.5),(2,.25),(1,.25),(0,1.)])]
 L2=[[66,1],[69,.5],[71,.5],[73,.5],[71,.5],[73,1],[78,4]]
-y1,_=turku.soyle(D5+'nineC.wav',B,H=H1);y1=norm(y1,.21);ekle('soz',y1,S1,1.15,-.15);zarf('nine',y1,S1);O['soz'].append(['nine',round(S1,3),round(S1+len(y1)/SR,3),'♪ Uzaydan geldi bir yavru'])
+y1,_=turku.soyle(D5+'nineC.wav',B,H=H1);y1=norm(y1,.21);ekle('soz',y1,S1,1.15,-.15);ekle('calgi',y1,S1+.03,.30,.15);zarf('nine',y1,S1);O['soz'].append(['nine',round(S1,3),round(S1+len(y1)/SR,3),'♪ Uzaydan geldi bir yavru'])
 def es(t0,L):
     q=0
     for m,d in L:
-        for j in range(max(1,int(round(min(d,2)*4)))): ekle('calgi',tel(m,1.0),t0+(q+j*.25)*B,1. if j==0 else .42 if j%2 else .6)
+        for j in range(max(1,int(round(min(d,2)*2)))): ekle('calgi',tel(m,1.6),t0+(q+j*.5)*B,1. if j==0 else .5)
         ekle('calgi',tel(turku.nota(0),1.3),t0+q*B,.5);q+=d
 es(S1,[(turku.nota(d)+12,n_) for h in H1 for d,n_ in h[5]])
 S2=S1+6*B;O['s2']=S2;sarki('zirt',S2,'Çay içtim dilim yandı',L2,120,'♪ Çay içtim, dilim yandııı',1.1,70);es(S2,L2[:-1]+[[78,1.5]])
