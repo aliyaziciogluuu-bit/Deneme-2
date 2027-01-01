@@ -5,7 +5,8 @@ S=sys.argv[1];O=json.load(open('olay.json'));F='/usr/share/fonts/opentype/inter/
 X=O['soz'];Y=[]
 for i,(k,a,b,m) in enumerate(X):
     son=X[i+1][1]-.05 if i+1<len(X) else O['son'];m=m.replace('♪ ','').replace('ııı','ııııı');p=m.split('! ') if '! ' in m else [m]
-    if len(p)==2:
+    if ', bir lokma' in m: c=a+(b-a)*.49;Y+=[(a-.05,c,'Ye yavrum yeee',k),(c,min(b+.1,son),'bir lokma daha yeee',k)]
+    elif len(p)==2:
         c=a+(b-a)*dict(Hanım=.24,Merhaba=.33).get(p[0],.47);Y+=[(a-.05,c,p[0]+'!',k),(c,min(b+.35,son),p[1],k)]
     else: Y.append((max(0,a-.05),min(b+.35,son),m,k))
 g=[]
