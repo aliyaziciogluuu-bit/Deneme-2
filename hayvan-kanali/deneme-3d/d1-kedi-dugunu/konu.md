@@ -7,3 +7,8 @@ Avlu için DEĞİL (konu kartı 1. maddeye uymaz); olası ayrı hesap için form
 - Ezgi özgün (bilinen türkü değil; nota siteleri kapalıydı). Davul ve zurna hesapla üretildi.
 - Koro: gerçek kedi miyavları, Freesound CC0: 730100 ve 730098 (Sadiquecat), 828045 (AlexisAndrews); pyworld ile perde ve süre değiştirildi.
 - Dosyalar: muzik.py (ses + olay.json), film.py (sahne), on.sh (pano), cizdir.sh (tam çizim).
+
+## Gerçek türkü fikri (01.01.2027 16:53, kanal sahibi: "Zonguldak yöresine ait Kaptaş'ın altı bayır, köçekler falan")
+- Aramada Kaptaş, Ereğli–Alaplı çevresinin köçek oyun havası olarak geçiyor; "anonim" olduğu resmî kaynakla DOĞRULANMADI (2022 kaydında bir ad yazıyor, bu düzenleme olabilir).
+- Nota bulunamadı; susmagazetesi, pusulagazetesi, tr.wikisource açılmadı. Ezgiyi kanal sahibinin mırıldanmasından çıkarma önerildi.
+- Köçek ekibi: 2 davul, zurna, kemane, 1–2 köçek, ellerinde zil (arama özeti, DergiPark) → zilli, etekli köçek kedi eklenebilir.
