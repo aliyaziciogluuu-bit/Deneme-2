@@ -1,2 +1,6 @@
 # Şamata Tayfa fikir defteri
 - 01.01.2027 22:38, kanal sahibi: "Zırt uzaylı arkadaşlarıyla koro kursa ve türküler söylese". Öneri: 4. bölüm "Zırt Korosu", ~15 sn; nine terlikle koro yönetir, en küçük uzaylı hep yanlış yerde öter. İlk cümle: "Yanlış söyleyen terliği yer!" İlk türkü kendi ezgimiz ve sözümüz; gerçek türkü yalnız anonimliği doğrulanınca. Senaryo onayı bekliyor, üretilmedi.
+- 01.01.2027 22:41, kanal sahibi: bilindik anonim türküler söyleyecekler, diğer uzaylıların Zırt'tan ayrı kişilikleri olsun. (22:38'deki "kendi ezgimiz" önerisi iptal.)
+  - İlk türkü önerisi: Kâtibim / Üsküdar'a Gider İken. 19. yy İstanbul türküsü, 1902 tarihli belgelenmiş kaydı var (Klebe 2004, Wikipedia Kâtibim üzerinden; özgün makale okunmadı). Yalnız kendi düzenlememiz ve seslerimiz; hazır kayıt kullanılmaz. TRT kaydına bakılmadı.
+  - Hey Onbeşli anonim listede ama savaşa giden çocukların ağıtı: komediye konmaz. Çayelinden Öteye, Çökertme, Fincanı Taştan Oyarlar: doğrulanamadı.
+  - Kişilik önerisi: Zırt (turkuaz, başkan), Güm (turuncu, iri, bas ses), Cırt (sarı, minik, çok tiz, hep erken girer), Mırıl (mor, uykucu), Şıp (mavi, her türküde ağlar). Onay bekliyor.
