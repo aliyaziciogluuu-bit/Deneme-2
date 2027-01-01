@@ -21,8 +21,8 @@ for _ in range(700): x,y=random.randint(0,w),random.randint(1020,h);d.line([x,y,
 gm=kes('gemi');
 for x,y,s in((120,470,360),(2150,430,330)): g=gm.resize((s,int(s*gm.height/gm.width)),Image.LANCZOS);k.alpha_composite(g,(x,y))
 u=hale(Image.open(W+'uclu.png'),7);u=u.crop(u.getbbox());H=630;u=u.resize((int(H*u.width/u.height),H),Image.LANCZOS);print(u.size);k.alpha_composite(u,(2053-u.width,512))
-d=ImageDraw.Draw(k);f=ImageFont.truetype(F,178)
-for m,y,c in(('UZAYLI',620,'#FFFFFF'),('ZIRT',790,'#FFD84A')): d.text((530,y),m,font=f,fill=c,anchor='lm',stroke_width=16,stroke_fill='#1B1230')
-d.text((534,897),'Uzaydan geldi, nineye yakalandı',font=ImageFont.truetype(F,40),fill='#FFFFFF',anchor='lm',stroke_width=7,stroke_fill='#1B1230')
+d=ImageDraw.Draw(k);f=ImageFont.truetype(F,156)
+for m,y,c in(('CÜMBÜŞ',640,'#FFFFFF'),('TAYFA',800,'#FFD84A')): d.text((530,y),m,font=f,fill=c,anchor='lm',stroke_width=16,stroke_fill='#1B1230')
+d.text((534,897),'Türkü, şamata ve tuhaf misafirler',font=ImageFont.truetype(F,40),fill='#FFFFFF',anchor='lm',stroke_width=7,stroke_fill='#1B1230')
 k.convert('RGB').save('kapak.png');k.crop((507,508,2053,931)).convert('RGB').save(W+'guvenli.png')
 o=Image.new('RGB',(1560,1400),'#222');o.paste(k.convert('RGB').resize((1540,866)),(10,10));o.paste(k.crop((507,508,2053,931)).convert('RGB').resize((1080,295)),(10,890));o.paste(p.convert('RGB').resize((430,430)),(1110,890));o.paste(q,(10,1210));o.save(W+'on.png')
