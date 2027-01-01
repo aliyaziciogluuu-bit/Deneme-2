@@ -11,6 +11,7 @@ for i,(k,a,b,m) in enumerate(X):
         c=a+(b-a)*dict(Hanım=.24,Merhaba=.33).get(p[0],.47);Y+=[(a-.05,c,p[0]+'!',k),(c,min(b+.35,son),p[1],k)]
     else: Y.append((max(0,a-.05),min(b+.35,son),m,k))
 g=[]
+Y[0]=(0,)+Y[0][1:]
 for i,(a,b,m,k) in enumerate(Y):
     im=Image.new('RGBA',(1080,190),(0,0,0,0));d=ImageDraw.Draw(im);p=96;f=ImageFont.truetype(F,p)
     while d.textlength(m,font=f)>930: p-=2;f=ImageFont.truetype(F,p)
