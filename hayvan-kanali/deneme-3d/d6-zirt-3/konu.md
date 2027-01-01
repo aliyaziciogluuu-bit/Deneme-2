@@ -20,3 +20,6 @@ Senaryo: 01.01.2027 21:31 (kanal sahibi 21:29 "Evet, üçüncü bölümün senar
 - Türkü: kendi ezgimiz, turku.py (heceler bağlı).
 - Yeni çizim: komşu (nine gövdesi, başka yüz ve kıyafet), kapı, pil, kar.
 - 01.01.2027 21:47: sesler kaydedildi (nine Gacrux, komşu Laomedeia), sahne kuruldu, önizleme iki kez düzeltildi, asıl çizim başladı (18,3 sn).
+- 01.01.2027 22:09: video bitti. 18,3 sn, 550 kare, 1080x1920 h264/aac, −11,3 LUFS, tepe −1,4 dB, tam çözülüyor, siyah kare yok. Altyazı pil yüzdesini kapatıyordu, yeri değiştirildi; türküde ses öne alındı, saz kısıldı. Kanca puanım 9/10 (ilk karede yazı yok, yazı hemen ardından geliyor).
+- Zayıf nokta: ses tanıma konuşmaların hepsini buldu, türkünün "Gidelim dedik" kısmını müzikle birlikte doğru yazamadı (tek başına doğru). Kulakla dinlenmeli.
+- Başlık önerisi: Nine "Kalktık" Dedi, Mevsim Değişti 😂🔋
