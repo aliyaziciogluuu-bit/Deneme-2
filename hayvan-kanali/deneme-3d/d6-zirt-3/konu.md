@@ -1,0 +1,21 @@
+# Uzaylı Zırt 3 – "Kapıda Vedalaşma" (Şamata Tayfa)
+Senaryo: 01.01.2027 21:31 (kanal sahibi 21:29 "Evet, üçüncü bölümün senaryosunu yaz"). Hedef ≈17 sn, tek şaka, sonsuz döngü.
+
+| # | Sn | Görüntü | Söz |
+|---|---|---|---|
+| 1 | 0–2 | Zırt yakın, göğsünde yanıp sönen kırmızı pil %5, ninenin eteğini çekiyor | Zırt: Pilim bitiyor! Hemen gidelim! |
+| 2 | 2–3,3 | Nine kapı önünde terliğini giyiyor | Nine: Tamam yavrum, kalktık. |
+| 3 | 3,3–4,8 | Komşu kadın (pembe yazma, yeşil hırka) kapıdan uzanıyor | Komşu: Aa, daha çay koyacaktım! |
+| 4 | 4,8–6,5 | Nine olduğu yerde geri döner, Zırt'ın gözleri büyür, pil %3 | Nine: Dur, sana ne anlatacağım! |
+| 5 | 6,5–11 | Aynı kapı hızlandırılmış: güneş batar, ay çıkar, yapraklar, kar. İki kadın hiç durmadan konuşur, dede ayakta uyur, tavuk yuva yapar, pil 3→2→1. Ortada Zırt'ın yüzüne yakın plan | Türkü (nine): Gidelim dedik, kapıda kaldık |
+| 6 | 11–12,3 | Pil %0, antenler söner, Zırt devrilir, karın içine düşer | (bip sesi yavaşlayıp söner) |
+| 7 | 12,3–13,8 | Nine Zırt'ı kucağına alır | Nine: Uykusu gelmiş yavrumun! |
+| 8 | 13,8–15 | Komşu sevinçle kapıyı ardına kadar açar | Komşu: Yatıya kalın! |
+| 9 | 15–16 | Nine içeri döner | Nine: Kalalım! |
+| 10 | 16–17 | Zırt'ın gözleri açılır, pil %5, ilk karedeki yüz → başa döner | (bip) → "Pilim bitiyor!" |
+
+- Terlik imzası: herkes terlikli; dede bir elinde Zırt'ın terliğini tutarak uyur.
+- Pil göstergesi yalnız rakam ve çubuk. Yanıp sönme saniyede en çok 2.
+- Sesler: Zırt robotik (ücretsiz), nine nineA sesiyle (Gacrux) 4 cümle + türkü sözü, komşu için yeni kadın sesi 2 cümle. Tahmin ≤0,03 $, onay bekliyor.
+- Türkü: kendi ezgimiz, turku.py (heceler bağlı).
+- Yeni çizim: komşu (nine gövdesi, başka yüz ve kıyafet), kapı, pil, kar.
