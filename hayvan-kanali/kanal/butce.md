@@ -300,3 +300,4 @@ Tutarlar tahminidir (aday ve deneme sayısından hesaplanır). Kesin rakam Repli
 - 01.01.2027 20:00: Zırt bölüm 2 doğal ses örneği (Gemini TTS, 4 kısa kayıt, 31 sn), tahminî ≈0,03 $ (kanal sahibi onayı 19:56, ≤0,05 $).
 - 01.01.2027 20:40: Zırt bölüm 1 için ninenin iki cümlesi (Gemini TTS, 3,8 sn), tahminî <0,01 $ (kanal sahibi onayı 20:39, ≤0,02 $).
 - 01.01.2027 21:04: Cümbüş Tayfa kapağı · 1 kare nano-banana-pro 2K ≈0,15 $ (kanal sahibi onayı 21:02).
+- 01.01.2027 21:41: Zırt 3 sesleri (Gemini TTS, 14,3 sn) tahminî ≈0,02 $ (kanal sahibi onayı 21:40, ≤0,03 $).

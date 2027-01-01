@@ -19,3 +19,4 @@ Senaryo: 01.01.2027 21:31 (kanal sahibi 21:29 "Evet, üçüncü bölümün senar
 - Sesler: Zırt robotik (ücretsiz), nine nineA sesiyle (Gacrux) 4 cümle + türkü sözü, komşu için yeni kadın sesi 2 cümle. Tahmin ≤0,03 $, onay bekliyor.
 - Türkü: kendi ezgimiz, turku.py (heceler bağlı).
 - Yeni çizim: komşu (nine gövdesi, başka yüz ve kıyafet), kapı, pil, kar.
+- 01.01.2027 21:47: sesler kaydedildi (nine Gacrux, komşu Laomedeia), sahne kuruldu, önizleme iki kez düzeltildi, asıl çizim başladı (18,3 sn).
