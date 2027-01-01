@@ -49,4 +49,4 @@ Bölüm formülü: 12–18 sn, tek şaka, ilk karede Zırt büyük ve olay var, 
 - Harcama kaydı: `hayvan-kanali/kanal/butce.md` içindeki eski kayıtlar; yenileri `samata-tayfa/butce.md`.
 
 ## Ortam kaydı
-- 01.01.2027 21:55: araçlar yeni ortamda kuruldu ve denendi (2. bölümün 5. ve 200. kareleri çizildi, Zırt sesi üretildi). kur.sh'e eksik iki paket eklendi: scikit-image, setuptools<81. 2. bölüm verisi için 2 Ocak 21:40 hatırlatması kuruldu.
+- 01.01.2027 21:53: araçlar yeni ortamda kuruldu ve denendi (2. bölümün 5. ve 200. kareleri çizildi, Zırt sesi üretildi). kur.sh'e eksik iki paket eklendi: scikit-image, setuptools<81. 2. bölüm verisi için 2 Ocak 21:40 hatırlatması kuruldu.
