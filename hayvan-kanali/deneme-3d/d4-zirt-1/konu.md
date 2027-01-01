@@ -5,3 +5,4 @@ Akış (29 sn): düşüş ve çığlık → "Hanım! Bahçeye bir şey düştü!
 Türkünün ezgisi ve sözleri kendi yazımımız (anonim türkü değil). Sesler: Chimera (MIT).
 Dosyalar: muzik.py (ses), film.py (sahne, ../d3-karakterler/ciz.py yardımcılarını kullanır), yazi.py, cizdir.sh, on.sh (önizleme), dinle.py (ses tanıma denetimi).
 - 01.01.2027 18:46: video bitti (29,1 sn), denetimden geçti, kanal sahibine gönderildi. Sonraki sürüm için: kırmızı yanıp sönme saniyede 3,2; 2'ye indir.
+- 01.01.2027 20:23: kanal sahibi ilk bölümün de doğal seslerle yeniden kurulmasını istedi. Dedenin 3 cümlesi dedeA.wav'da hazır; ninenin 'Aç mısın yavrum?' ve türkü dizesi için yeni kayıt gerekli (≤0,02 $ onayı soruldu). Aynı turda: kırmızı yanıp sönme saniyede 2'ye, terlik d5'teki belirgin duruşla, türkü kısalır.
