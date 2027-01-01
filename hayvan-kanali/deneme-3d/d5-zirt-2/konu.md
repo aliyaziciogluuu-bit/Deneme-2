@@ -23,3 +23,4 @@ Dede bu bölümde yalnız tabakları taşır, konuşmaz.
 - 01.01.2027 21:17: kanal sahibi '2. sıkıntı var, kesik kesik' dedi → türküde heceler bağlandı (turku.py: ünsüz ≤85 ms, hece arası çukur −18 dB → en çok −7…−16 dB, tını yumuşatma), bağlama tıkları seyreltildi, yankı eklendi; dosya 8 Mb/sn'ye hafifletildi. Yeniden gönderildi.
 - 01.01.2027 21:33: ilk altyazı iki büyük parçaya bölündü. Kanca: sonuç 2, hareket 2, ses 2, yazı 2, ilk cümle 2 (ilk kare Zırt'ın kızgın yüzü + tabanca; ses 0,12 sn). Kanal sahibi "bir tane yayınlayalım mı" dedi → öneri: bu bölüm, @samatatayfasi, kanal sahibi yükleyecek.
   Başlık: Uzaylı Dünyayı Ele Geçirecekti, Nineye Yakalandı 👽🩴
+- 01.01.2027 21:37: YouTube Shorts olarak YAYINLANDI (Şamata Tayfa @samatatayfasi, kanalın ilk videosu, kanal sahibi yükledi; 21:38 ekran görüntüsü). 24 saat verisi 2 Ocak 21:40'ta istenecek.
