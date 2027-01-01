@@ -66,7 +66,7 @@
     "kivilcim": 14
   },
   "ses": {
-    "zemin": "ses_kaynak/yagmur.mp3",
+    "zemin": "../sesler/yagmur_duzenli.mp3",
     "zemin_bas": 20,
     "zemin_duzey": 0.08,
     "zemin_ek": [
