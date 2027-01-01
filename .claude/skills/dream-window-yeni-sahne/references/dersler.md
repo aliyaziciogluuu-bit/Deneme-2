@@ -166,3 +166,7 @@ Kanal sahibi, görsele çizili havai fişeklerin videoda kıpırdamadan durduğu
 - **Kural:** `piyano_moonrise`, `piyano_lullaby_dream` ve `piyano_evening_glow` yeni videolarda KULLANILMAZ. Bunları kullanan sahneler: 33, 35 ve 39.
 - **Yeni parça seçerken:** Pixabay'da sanatçının sayfasında "Content ID" uyarısı ya da dağıtıcı (DistroKid, CD Baby gibi) izi varsa o parçayı alma. Shorts'ta deneyip 24 saat hak talebi gelmezse uzun videoya koy.
 - İtiraz etme. Reddedilirse, itirazın da reddi sonrasında kanal uyarı (strike) alabilir.
+
+## Yağmur sesi yedeği (1 Ocak 2027)
+- Wikimedia yağmur kaydı (valvalion) 429 yüzünden haftalardır indirilemiyor. 15 kitapçının 8 saatlik 4K paketi ve Shorts'ları `sesler/yagmur_duzenli.mp3` (Pixabay, donrain) zeminiyle üretildi; açıklamalardan valvalion satırı çıkarıldı.
+- **Kural:** Bir ses kaynağı iki günden uzun inmiyorsa beklemeden Pixabay kütüphanesindeki eşdeğeriyle üret ve kaynak satırlarını o gün düzelt. Takvimdeki uzun videonun paketi bir gün önceden hazır mı, günlük kontrolde yarını da denetle.
