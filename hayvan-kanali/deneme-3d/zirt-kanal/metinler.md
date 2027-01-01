@@ -13,3 +13,4 @@ Karakterler ve sesler yapay zekâ ve bilgisayar çizimiyle hazırlanmıştır.
 - Terlik Köyü, Terlik/Hayda/AI Stüdyo elendi: kanal tek konuya ya da "stüdyo"ya bağlanmasın (kanal sahibi, 20:59).
 - 01.01.2027 21:10: Nano Banana kapağı (kapak.jpg): yazı ve yüzler orta şeritte (1546x423). Kural (kanal sahibi, 21:03): kapaklar hep kesilmeden sığacak şekilde verilir.
 - 01.01.2027 21:18: YouTube 'Cümbüş Tayfa' adını kabul etmedi ('Bu adı kullanamazsınız'); olası sebep: 'cum' İngilizcede müstehcen kelime, filtreye takılıyor. Yeni öneri Şamata Tayfa (kanal sahibi deneyecek). DERS: ad önerirken İngilizce ve Türkçe karaktersiz yazımda ayıp kelime var mı diye bak.
+- 01.01.2027 21:27: kanal kuruldu: ad Şamata Tayfa, kullanıcı adı @samatatayfasi, açıklama ve profil tamam. Studio uygulaması banner'ı 3:1 kesiyor (2560x1440 içinde x 646–1914, y 508–931): bütün banner'larda yazı ve yüzler BU alana sığacak.
