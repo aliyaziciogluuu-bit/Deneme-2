@@ -25,3 +25,4 @@ Sıradaki türküyü siz seçin, koro söylesin! 🎶👇
 
 ## Türkü hakkı
 Kâtibim geleneksel türkü (kaydı 1902'den beri belgeli, Wikipedia/Klebe 2004); kökeni tartışmalı, derleyen adı ve TRT kaydı doğrulanmadı. Hazır kayıt kullanılmadı. Yine de otomatik telif talebi gelebilir; gelirse kanal sahibi ekran görüntüsü atar, önce bakılır.
+- 02.01.2027 12:21: kanal sahibi yükleyeceği videoları istedi; iki dosya (1 hikâyeli koro: 02.01 20:00, 2 konser: 03.01 20:00 önerisiyle) gönderildi. Yükleme kanal sahibinde.
