@@ -1,6 +1,6 @@
-# Otomatik bekçi raporu – 01.01.2027 06:53
+# Otomatik bekçi raporu – 02.01.2027 06:56
 
-Boş disk: 10.0 GB
+Boş disk: 4.9 GB (HATA: en az 7 GB)
 
 ### 00-fragman
 - YAPILACAK: uzun: video yok → üretim hattı
