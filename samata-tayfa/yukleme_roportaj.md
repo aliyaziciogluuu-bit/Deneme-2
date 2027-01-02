@@ -22,3 +22,5 @@ Nine sıradaki röportajda Zırt'a ne sorsun? 🎤👇
 
 ## Ayarlar
 Çocuklara özel: Hayır · Değiştirilmiş içerik: Hayır (çizgi film) · Kategori: Komedi · Dil: Türkçe · Yorumlar açık
+
+- 02.01.2027 13:56: kanal sahibi planladığını bildirdi (önerilen saat 04.01.2027 20:00).

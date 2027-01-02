@@ -26,3 +26,4 @@ En çok hangisini sevdin: Zırt, Mırıl, Güm, Cırt, Şıp? 👽👇
 ## Türkü hakkı
 yukleme_koro.md ile aynı.
 - 02.01.2027 12:21: kanal sahibi yükleyeceği videoları istedi; iki dosya (1 hikâyeli koro: 02.01 20:00, 2 konser: 03.01 20:00 önerisiyle) gönderildi. Yükleme kanal sahibinde.
+- 02.01.2027 13:56: kanal sahibi planladığını bildirdi (önerilen saat 03.01.2027 20:00).
