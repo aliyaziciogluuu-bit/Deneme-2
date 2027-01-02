@@ -15,7 +15,7 @@ def ag(f,lo,hi,v):
     G=[np.arange(l,h+v,v) for l,h in zip(lo,hi)];P=np.stack(np.meshgrid(*G,indexing='ij'),-1).astype(np.float32);D=f(P);V,F,_,_=marching_cubes(D,0,spacing=(v,)*3);return V+A(*lo),F
 MW,MZ=.175,-.175   # gülen ağız: yarı genişlik, üst kenar
 def agiz2(x,z,ac,bu=0.):   # D biçimli gülüş (2B işaretli uzaklık)
-    w=MW+bu;h=.055+.085*ac+bu;e=(np.hypot(x/w,(z-MZ)/h)-1)*min(w,h);return -smin(-e,-(z-MZ-bu-1.3*x*x),.02)
+    w=MW+bu;h=.055+.085*ac+bu;e=(np.hypot(x/w,(z-MZ-1.1*x*x*np.clip(.9-ac*1.6,0,1))/h)-1)*min(w,h);return -smin(-e,-(z-MZ-bu-1.3*x*x),.02)
 def kafa(ac,en,cene,burun):
     def f(P):
         ya=lambda x,y,z,r:smin(el(P,(x,y,z),r),el(P,(-x,y,z),r),.01)
