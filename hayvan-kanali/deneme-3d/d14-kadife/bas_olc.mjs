@@ -1,0 +1,6 @@
+// başların dönüşünü kare kare ölçer: node bas_olc.mjs çıktı.json başlangıç bitiş
+import { createRequire } from "module"; import fs from "fs"; const require = createRequire("/opt/node22/lib/node_modules/"); let pw; try { pw = require("playwright"); } catch { pw = (await import("playwright")).default; }
+const [, , o, a, b] = process.argv, br = await pw.chromium.launch({ args: ["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] }), p = await br.newPage();
+await p.goto("http://127.0.0.1:5199/koro.html?w=180"); await p.waitForFunction("window.hazir", null, { timeout: 40000 });
+const r = await p.evaluate(([a, b]) => { const V = THREE.Vector3, out = {}; for (let i = a - 45; i < b; i++) { ciz(i / 30, 1 / 30, false); if (i < a) continue; for (const e of ekip) { e.g.updateMatrixWorld(true); const t = e.head.head.turn ? new THREE.Quaternion().copy(e.head.head.turn) : new THREE.Quaternion(), q = new THREE.Quaternion(); e.head.mount.getWorldQuaternion(q); q.multiply(t); const y = new V(0, 1, 0).applyQuaternion(q), x = new V(1, 0, 0).applyQuaternion(q); (out[e.k.ad] ??= []).push([...y.toArray(), ...x.toArray(), e.head.head.face.nod, e.head.head.face.tilt]); } } return out; }, [+a, +b]);
+fs.writeFileSync(o, JSON.stringify(r)); await br.close();

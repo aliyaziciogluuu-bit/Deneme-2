@@ -68,7 +68,7 @@ if (S) for (const e of ekip) for (const s of (S.sek[e.k.ad] ?? []) as Sek[]) e.t
 const { sahne, poz } = await import("./sahne.ts"); sahne(sc, { mat, kure, boru, torna, THREE, C });
 (window as any).bilgi = () => ekip.map((e) => ({ ad: e.k.ad, n: e.rig.n, k: e.model.tract.scale, s: e.head.s, kemik: e.rig.bones.map((b) => b.name) }));
 ekip.forEach((e, i) => { const f: any = e.head.head.face, u0 = f.update.bind(f); f.update = (tele: any, dt: number) => { u0(tele, dt); const t = (globalThis as any).SIMDI, T = tele?.t, ses = !!T && T.outRms > .004 && T.f0 > 30; // kaş ve göz: zamana bağlı, her çizimde aynı
-  const p = ((t + i * .83 + 1.3) % (2.7 + .23 * i)) / .17; f.lid = p < 1 ? Math.sin(Math.PI * p) : 0; f.brow = ses ? .55 + .45 * Math.sin(t * 2.6 + i) : .30 + .25 * Math.sin(t * 1.7 + i * 1.9); f.lookUp *= .3; }; });
+  const p = ((t + i * .83 + 1.3) % (2.7 + .23 * i)) / .17; f.lid = p < 1 ? Math.sin(Math.PI * p) : 0; { const h = ses ? .55 + .40 * Math.sin(t * 1.9 + i) : .30 + .25 * Math.sin(t * 1.3 + i * 1.9); f.kas = (f.kas ?? h) + (h - (f.kas ?? h)) * (1 - Math.exp(-dt / .16)); f.brow = f.kas; } f.lookUp *= .3; }; });
 (window as any).ciz = (t: number, dt = 1 / 30, yaz = true) => { (globalThis as any).SIMDI = t;
   const K = (poz as any)("kamera", t, S?.B ?? .65); cam.position.set(...(K.p as [number, number, number])); cam.lookAt(...(K.h as [number, number, number])); cam.rotateZ(K.rol ?? 0); cam.updateMatrixWorld(); for (const e of ekip) e.g.updateMatrixWorld(true);
   for (const e of ekip) {
@@ -76,6 +76,9 @@ ekip.forEach((e, i) => { const f: any = e.head.head.face, u0 = f.update.bind(f);
     for (const { s, t: tr } of e.tr) { const u = (t - s.t) * s.r; if (u >= 0 && u <= tr.duration && (!son || s.t > son)) { tele = tr.message(tr.indexAt(u)); a = VoiceModel.articFromArray(tele.t.artic); son = s.t; } }
     if (tele) { a = { ...a, jaw: Math.min(1, a.jaw * 1.45 + .03), lipAp: Math.min(1, a.lipAp * 1.35 + .02), lipWidth: Math.min(1, a.lipWidth + .1) }; }
     else a = { ...a, lipWidth: 1, lipAp: .10 + .05 * Math.sin(t * 2.1 + e.k.p[0]), jaw: .06 }; // susan gülümser
+    { // ses başlarken ve susarken ağız bir anda değişmez, yumuşak geçer
+      const E = e as any, yeni = son !== E.sonKay; if (yeni) { E.sonKay = son; E.gec = .16; } E.gec = Math.max(0, (E.gec ?? 0) - dt); const c = 1 - Math.exp(-dt / (E.gec > 0 ? .055 : .012)), o = E.agiz ?? a, s: any = { ...a };
+      for (const q of Object.keys(a)) if (typeof a[q] === "number" && typeof o[q] === "number") s[q] = o[q] + (a[q] - o[q]) * c; E.agiz = s; a = s; }
     if (!S && t >= 0) a = { ...REST_ARTIC, jaw: .55, lipAp: .6 };
     { const d = cam.position.distanceTo(new THREE.Vector3(e.k.p[0], 78, e.k.p[2])), f = Math.max(.42, Math.min(1, 190 / d)); e.head.setLook({ inner: 1.15 * f, bone: Math.min(.8, 1.0 * f), outline: .7 * f, shell: 0, skin: 0, features: 2.2 * Math.max(.62, f) }); }
     e.rig.pose(pose(poz(e.k.ad, t, S?.B ?? .65) as any)); e.rig.skin(e.tmp); e.head.update(cam, a, tele, dt); e.head.face(e.tmp, e.view.posed); e.view.update();

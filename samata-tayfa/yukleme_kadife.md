@@ -1,5 +1,5 @@
 # Yükleme metni – Kadifeden Kesesi (ağız klarnetli koro) · 02.01.2027 17:15
-Video: hayvan-kanali/deneme-3d/d14-kadife/kadifeden.mp4 (35,2 sn, dikey). Klarnet: 3 numara (kanal sahibi 17:10'da seçti). Yayın günü onayı bekleniyor; öneri 05.01.2027 20:00.
+Video: hayvan-kanali/deneme-3d/d14-kadife/kadifeden_yeni.mp4 (35,2 sn, dikey). Klarnet: 3 numara (kanal sahibi 17:10'da seçti). Yayın günü onayı bekleniyor; öneri 05.01.2027 20:00.
 
 ## Başlık
 Klarnet Yok, Hepsi Ağız! Kadifeden Kesesi 🎶
@@ -30,3 +30,4 @@ Kadifeden Kesesi: eser sahibi "bilinmiyor" (turkudostlari.net, TSM Rept. 6848). 
 
 ## Son kontrol (02.01.2027 17:15)
 1080x1920; 18 çekim, en uzunu 2,9 sn; sessizlik/siyah/donma yok; tepe -2,6 dB, -12,4 LUFS; sözler okundu, yazım doğru. Kanca (kendi değerlendirmem) 9/10. Bağımsız denetim yapılmadı.
+- 02.01.2027 17:31 video dosyası değişti (baş hareketi düzeltildi): kadifeden_yeni.mp4
