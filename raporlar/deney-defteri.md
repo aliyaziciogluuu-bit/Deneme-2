@@ -34,3 +34,4 @@ Kurallar: tek değişken; ölçüt baştan yazılır; reklam izlenmesi hariç; 1
   - Karar 27.12'de, em6'nın 7 günlük verisiyle verilecek. 1'e 1 kıyas yalnız işaret sayılır.
 
 - 30.12 (Avlu, Deney 4 için işaret): "Neden?" soru kalıbıyla kurulan duygu Short'ları ("Bu Kuğu Neden…" %94,5; "Anne Kuğu Neden…" %84,9; 21.12 "Kimsesiz köpeğe dokununca ne yaptı?" %86,6) Avlu medyanının (yaklaşık %55) belirgin üstünde. Aynı kalıbın neredeyse aynı kopyaları (27.12 "Karda Titreyen…" 29, "Barınakta…" 9 izlenme) dağıtım almadı. Bu üç tekrar; kural kararı kanal sahibinde.
+- 02.01 (Avlu, Deney 4): "Kediye Süt Vermek Neden Yanlış?" %86,5, 7.508 izlenme. Yaygın yanlışı düzelten "Neden yanlış?" kalıbı, "Neden…?" duygu kalıbıyla (kuğu %94,5) birlikte medyanın belirgin üstünde. Evet/hayır sorulu kış başlıkları ("Kışın Yılan Çıkar mı?" 143) düşük kaldı.
