@@ -6,3 +6,8 @@
 
 - Ön okuma: kalanlar sonuna yakın izliyor, asıl kayıp ilk saniyede kaydırılması. Sebep henüz kanıtlı değil; 24 saat verisiyle (2 Ocak 21:40) yeniden bak. 2. bölüm silinmez, değiştirilmez.
 - 02.01.2027 10:05: devam edenler %22,9 → %31,2, izleme %80 → %92. Zayıf yer hâlâ ilk saniye ve düşük beğeni (≈%0,3). Yükseliş ilk ≈4 saatte oldu (gece 01.30'a kadar): koro için 20.00 önerisi bununla uyumlu, tek video olduğu için kesin değil.
+
+## Bölüm 2 – 02.01.2027 13:50 (yayından 16 sa 13 dk sonra, kanal sahibinin ekran görüntüleri)
+- 1,6 B görüntüleme (grafiğin üst çizgisine göre ≈1.650–1.680; 10:04'te 1.547). Ortalama izleme 0:16. Devam %32,2 / geçen %67,8 (10:04'te %31,2 / %68,8). 5 beğeni, 1 yorum (yanıtlanmış), kanal 1 abone, 2,7 saat izlenme.
+- Kaynak: Shorts akışı %93,3, YouTube arama %5,6, kanal sayfaları %0,7, diğer %0,3, harici %0,1.
+- İlk ~4 saatten sonra düz, yaklaşık 12. saatten beri yavaş yeniden artış.
