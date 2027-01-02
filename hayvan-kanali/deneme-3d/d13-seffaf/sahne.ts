@@ -17,7 +17,10 @@ export function poz(ad: string, t: number, B: number): any {
     return { p: [i ? 6 - 5 * u : -5 + 5 * u, 90, (i ? 300 : 316) - 9 * u], h: [0, 79, 0], rol: 0 }; }
   const S: any = { solist: [0, 7], bas: [1, 4], kadin: [1, 5], genc: [0, 6] }[ad], y = S[0] ? -s : s;
   const k: any = { neck: { bend: S[1] * y, flex: -3 + 5 * z, twist: 4 * y }, spine: { bend: 2.5 * y } };
-  if (ad === "solist") return { ...k, arms: { R: { raise: 34 + 5 * s, plane: 30, elbow: 118 + 10 * z, rotate: 12, turn: 55, wrist: -25 }, L: { raise: 34 - 5 * s, plane: 30, elbow: 118 + 10 * z, rotate: 12, turn: 55, wrist: -25 } } };
-  if (ad === "kadin" && t >= 1.304 && t < 2.609) return { ...k, bothArms: { raise: 14, plane: 20, elbow: 25 } };
-  return { ...k, bothArms: { raise: 22, plane: 60, elbow: 118 + 12 * z, rotate: -8, turn: 40, wrist: -20 } };
+  // eller serbest: herkesin kendi hareketi, kollar çoğunlukla aşağıda
+  const w = Math.sin(Math.PI * v * .5), asagi = (q: number) => ({ raise: 11 + 2 * q, plane: 15 + 14 * q, elbow: 20 + 7 * q, rotate: 0, turn: 10, wrist: 8 });
+  if (ad === "solist") return { ...k, arms: { R: { raise: 20 + 5 * w, plane: 45, elbow: 96 + 10 * z, rotate: -20 + 12 * w, turn: -50, wrist: -6 }, L: asagi(s) } }; // bir eli anlatır, öbürü yanda
+  if (ad === "bas") return { ...k, arms: { R: asagi(-s), L: { raise: 26, plane: 22, elbow: 122 + 3 * z, rotate: -66, turn: 10, wrist: 14 } } }; // eli göğsünde
+  if (ad === "kadin") return { ...k, bothArms: { raise: 20 + 2 * z, plane: 58, elbow: 78 + 4 * z, rotate: -42, turn: 25, wrist: 8 } }; // eller önde birleşik
+  return { ...k, arms: { R: asagi(s), L: asagi(-s) } }; // genç kollarını sallar
 }

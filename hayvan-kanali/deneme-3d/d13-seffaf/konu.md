@@ -6,3 +6,9 @@
 - Ağız, dil ve çene, ses motorunun kaydından (.tele) oynar; 30 kare/sn, 5,57 sn çizim yaklaşık 35 sn. Harcama 0.
 - 02.01.2027 15:29 deneme.mp4 kanal sahibine gösterildi. Onay bekliyor.
 - Kurulum: kur.sh, ses: ses.py, çizim: yap.sh.
+- 02.01.2027 15:32 kanal sahibi: "Evet, karakterler böyle kalsın, türkü seçimine geç ama eller serbest olsun". Dört karakter ONAYLI. Kollar indirildi: solist tek elle anlatır, bas eli göğsünde, kadın elleri önde birleşik, genç kollarını sallar.
+- Türkü araştırması (02.01.2027 15:34):
+  - Kadifeden Kesesi: eser sahibi "bilinmiyor", kaynak verisi yok; yöre İstanbul/Rumeli (turkudostlari.net/soz.asp?turku=639). ÖNERİLEN.
+  - Bursalı mısın Kadifeli Gelin: sitelerde anonim, Bursa; derleyen bilgisi bulunamadı, bir site ağıt diyor. Rakip yorumlarında isteniyor.
+  - Bahçe Duvarından Aştım: Kayseri, derleyen Emin Aldemir (repertukul.com/BAHCE-DUVARINI-ASTIM-1343); derleyen belli olduğu için ikinci planda.
+  - Hiçbirinde hazır kayıt kullanılmaz; yine de otomatik telif talebi gelebilir.
