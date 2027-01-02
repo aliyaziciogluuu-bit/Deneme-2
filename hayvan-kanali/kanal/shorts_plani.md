@@ -760,3 +760,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 02.01.2027 13:22 — Sahip 'Gustave kapağı da böyle (kurt gibi) olsun istiyordum' (13:10). Ücretsiz: gerçekçi timsah karelerinden gravür kapak (gravur.py): kapak_H1 (yandan, dişli) ve kapak_H2 (karşıdan, iki göz). Seçim sahipte; YouTube'da kapak henüz değişmedi.
 - 02.01.2027 13:18 — Gustave uzun (XGmRFIZ9sOk) kapağı değişti: kapak_H1 (yandan, dişli, kurt tarzı). Sahip Studio'dan koydu (kendi beyanı; 18:00'de açılınca i.ytimg ile doğrulanacak). kapak.jpg = H1.
 - 02.01.2027 18:03 — Gustave uzun (XGmRFIZ9sOk) yayında (oEmbed 200), yeni kapak (H1) YouTube'da doğrulandı. Sabit yorum hatırlatıldı; kapak testi açılmaması önerildi.
+- 02.01.2027 20:41 — Sahip ekranı: Gustave uzun 2 sa 41 dk: 6 izlenme, 3/10, tıklama ve ort. izleme henüz yok. Kurt uzun 26 sa: 284 izlenme, 3 beğeni, 1 yorum (19 sa'te 218). 866 abone; 28 gün 123,9 B izlenme.
