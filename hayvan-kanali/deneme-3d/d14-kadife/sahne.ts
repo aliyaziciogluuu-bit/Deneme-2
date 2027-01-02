@@ -39,7 +39,7 @@ const PL: any[] = [
   [41.5, [110, 118, 246], [46, 79, 10], [88, 112, 234], [46, 79, 10], .03],
   [43, [40, 60, 420], [0, 112, 0], [20, 58, 400], [0, 114, 0], .03],
   [45, [6, 92, 300], [0, 86, 20], [-14, 118, 590], [0, 106, 0], 0], [99]];
-function kam(t: number, B: number) { const b = 13 + (t - .02) / (2 * B); let i = 0; while (i < PL.length - 2 && PL[i + 1][0] <= b + 1e-6) i++; const s = PL[i], e = i === PL.length - 2 ? 47 : PL[i + 1][0]; let u = Math.max(0, Math.min(1, (b - s[0]) / (e - s[0]))); if (i === PL.length - 2) u = u * u * (3 - 2 * u); const K = (p: number[], q: number[]) => p.map((x, j) => x + (q[j] - x) * u); return { p: K(s[1], s[3]), h: K(s[2], s[4]), rol: s[5] }; }
+function kam(t: number, B: number) { if ((globalThis as any).KAM) return (globalThis as any).KAM; const b = 13 + (t - .02) / (2 * B); let i = 0; while (i < PL.length - 2 && PL[i + 1][0] <= b + 1e-6) i++; const s = PL[i], e = i === PL.length - 2 ? 47 : PL[i + 1][0]; let u = Math.max(0, Math.min(1, (b - s[0]) / (e - s[0]))); if (i === PL.length - 2) u = u * u * (3 - 2 * u); const K = (p: number[], q: number[]) => p.map((x, j) => x + (q[j] - x) * u); return { p: K(s[1], s[3]), h: K(s[2], s[4]), rol: s[5] }; }
 export function poz(ad: string, t: number, B: number): any {
   if (ad === "kamera") return kam(t, B);
   // doğal salınım: 4 vuruşluk yavaş yaylanma + düzensiz küçük kaymalar + yumuşak vuruş; herkesin zamanı ve ölçüsü ayrı, hiçbir yerde sıçrama yok
