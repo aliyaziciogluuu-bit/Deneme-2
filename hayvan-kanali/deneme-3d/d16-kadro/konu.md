@@ -1,4 +1,4 @@
-# Koronun kadrosu ve "Üst Komşu" serisi · 02.01.2027 20:54 · ONAY BEKLİYOR
+# Koronun kadrosu ve "Üst Komşu" serisi · 02.01.2027 20:54 · İSİMLER VE FİKİR ONAYLI (02.01.2027 21:09)
 Kanal sahibi (02.01.2027 20:53): "Bunlara isim verelim, hepsinin bir kişiliği olsun, görünmeyen bir misafir solistle röportaj falan veya farklı bir önerin varsa yapsın".
 Kart: kadro.png (portre.mjs + kart.py, ücretsiz).
 

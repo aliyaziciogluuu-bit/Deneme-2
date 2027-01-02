@@ -42,6 +42,7 @@ const PL: any[] = [
 function kam(t: number, B: number) { if ((globalThis as any).KAM) return (globalThis as any).KAM; const b = 13 + (t - .02) / (2 * B); let i = 0; while (i < PL.length - 2 && PL[i + 1][0] <= b + 1e-6) i++; const s = PL[i], e = i === PL.length - 2 ? 47 : PL[i + 1][0]; let u = Math.max(0, Math.min(1, (b - s[0]) / (e - s[0]))); if (i === PL.length - 2) u = u * u * (3 - 2 * u); const K = (p: number[], q: number[]) => p.map((x, j) => x + (q[j] - x) * u); return { p: K(s[1], s[3]), h: K(s[2], s[4]), rol: s[5] }; }
 export function poz(ad: string, t: number, B: number): any {
   if (ad === "kamera") return kam(t, B);
+  if ((globalThis as any).POZ) return (globalThis as any).POZ(ad, t);
   // doğal salınım: 4 vuruşluk yavaş yaylanma + düzensiz küçük kaymalar + yumuşak vuruş; herkesin zamanı ve ölçüsü ayrı, hiçbir yerde sıçrama yok
   const v = t / B, i = ["solist", "bas", "kadin", "genc", "davulcu", "k1", "k2", "k3", "k4"].indexOf(ad), T = 2 * Math.PI;
   const f = [0, .9, 2.6, 4.1, 1.7, 3.3, 5.2, .4, 2.1][i], g = [1, .75, 1, 1.2, 1.1, .9, .85, .8, .9][i], sn = Math.sin;
