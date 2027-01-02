@@ -62,7 +62,7 @@ Otuz yılda on beş pars vurduğu yazıldı.
 İnönü'nün ona tüfek verip tek şey istediği anlatılır: Pars vurma.  
 Ama pars o yıllarda zararlı hayvan sayılıyordu.  
 Kimi parsı kurşun, kimini zehir bitirdi.  
-Beypazarı'ndaki yıl, Anadolu'da on üç, on dört pars kaldığı tahmin ediliyordu.  
+O pars vurulduğunda, Anadolu'da on üç, on dört pars kaldığı tahmin ediliyordu.  
 Bugün kaç tane var?
 
 ## 3:26 · VI. Kayıp Dişi
@@ -97,7 +97,7 @@ Görüntü hızla uzmanlara ulaştı.
 Bölgeye ekip gönderildi, yeni fotokapanlar kuruldu.  
 Ama Sivas bu hayvanla ilk kez karşılaşmıyordu.  
 Bin dokuz yüz doksan üçte, Gemerek ilçesinde bir adama pars saldırmıştı.  
-Ağır yaralandı ama yaşadı.  
+Adam ağır yaralandı ama yaşadı.  
 Yani "son pars"tan on dokuz yıl sonra, Sivas'ta bir pars vardı.
 
 ## 5:23 · IX. Dere Yatağı
