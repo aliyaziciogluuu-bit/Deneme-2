@@ -23,7 +23,9 @@
   "Yeni Asır, 23.08.2026: Mantolu Hasan'ın gölgesinde. https://www.yeniasir.com.tr/pazar/2026/08/23/mantolu-hasanin-golgesinde",
   "NTV: Leoparı öldüren çobana ceza. https://www.ntv.com.tr/turkiye/leopari-olduren-cobana-434-lira-ceza,wbPvW-IcNUmaq_cF99Bepg",
   "ABD Milli Park Servisi: Mountain Lion Safety (puma için genel büyük kedi önerisi). https://www.nps.gov/lavo/learn/nature/cougar.htm",
-  "Cumhuriyet: Cudi eteklerinde Anadolu parsından 3 fotoğraf. https://www.cumhuriyet.com.tr/haber/cudi-eteklerinde-yok-oldugu-dusunulen-anadolu-parsindan-3-fotograf-1835402"
+  "Cumhuriyet: Cudi eteklerinde Anadolu parsından 3 fotoğraf. https://www.cumhuriyet.com.tr/haber/cudi-eteklerinde-yok-oldugu-dusunulen-anadolu-parsindan-3-fotograf-1835402",
+  "Milliyet, 2022: Nesli tükendi sanılan Anadolu parsı Türkiye'de görüntülendi. https://www.milliyet.com.tr/gundem/nesli-tukendi-sanilan-anadolu-parsi-turkiyede-goruntulendi-6764501",
+  "Hürriyet: Anadolu parsına zarar verme cezası 45 milyon TL. https://www.hurriyet.com.tr/gundem/anadolu-parsina-zarar-verme-cezasi-45-milyon-tl-43080183"
  ],
  "etiketler": [
   "anadolu parsı",
@@ -44,13 +46,24 @@
  "kapak": {
   "gorsel": "kapak_pars",
   "buyuk": [
-   "SON",
-   "PARS MI?"
+   "HÂLÂ",
+   "BURADA?"
   ],
   "kucuk": "",
   "konum": "sol",
   "gorsel_notu": "Ayı/kurt kalıbı: siyah fon, gerçekçi gravür pars başı, kırmızı göz, 'BİR AVLU BELGESELİ'. Karikatür görünüm yok."
  },
+ "ekran_yazisi": [
+  {
+   "cumle_metni": "Cebinden telefonunu çıkardı ve onu çekti.",
+   "yazi": "GÖRÜRSEN KOŞMA · YAVAŞÇA GERİ ÇEKİL",
+   "kaynak": 11
+  },
+  {
+   "cumle_metni": "Bir pars, karlı dere yatağından bir kadının üstüne atladı.",
+   "yazi": "BEYPAZARI · 1974"
+  }
+ ],
  "ilk_kare": "Karlı dere yatağından sıçrayan pars, kameraya dönük ve büyük; önde kadının arkası, kolu havada, yüz görünmez. Temas ve yara yok.",
  "uslup": "Turkish nature documentary narrator, like a famous TV documentary voice, deep, warm, slow and confident, natural breathing, native Istanbul Turkish",
  "ses_adi": "Algenib",
@@ -119,7 +132,7 @@
      ]
     },
     {
-     "yazi": "Yıllar sonra o anı şöyle anlattı: \"Kuş gibi uçtu üstüme.\"",
+     "yazi": "Gördüğü an pars havadaydı: \"Kuş gibi uçtu üstüme.\"",
      "kaynak": [
       0
      ]
@@ -131,13 +144,13 @@
      ]
     },
     {
-     "yazi": "Ama ikinci kez saldırmadı; yaklaşan bir çocuk onu uzaklaştırdı.",
+     "yazi": "Derken bir çocuk yaklaştı, pars onu görünce kaçtı.",
      "kaynak": [
       1
      ]
     },
     {
-     "yazi": "Yukarıdan gören bir kadın bağırdı: \"Ala canavar saldırıyor!\"",
+     "yazi": "Saldırıyı yukarıdan gören bir kadın çoktan bağırmıştı: \"Ala canavar saldırıyor!\"",
      "kaynak": [
       0
      ]
@@ -294,7 +307,7 @@
      ]
     },
     {
-     "yazi": "Belki de Ankara'daki hayvanat bahçesinden kaçmıştı.",
+     "yazi": "Bir iddiaya göre, Ankara'daki hayvanat bahçesinden kaçmıştı.",
      "kaynak": [
       2
      ]
@@ -309,7 +322,7 @@
    "ad": "IV. Karanlıkta Bir Flaş",
    "cumleler": [
     {
-     "yazi": "Köylüler arada bir kocaman kedi izleri görüyordu.",
+     "yazi": "Yıllar sonra araştırmacılar, dağda kocaman kedi izleri buldu.",
      "kaynak": [
       2
      ]
@@ -375,32 +388,19 @@
      ]
     },
     {
-     "yazi": "Ama pars vuran yalnız o değildi.",
-     "kaynak": [
-      3,
-      9
-     ]
-    },
-    {
-     "yazi": "Köylü için tehditti, avcı için ün.",
+     "yazi": "Ama pars o yıllarda zararlı hayvan sayılıyordu.",
      "kaynak": [
       9
      ]
     },
     {
-     "yazi": "Pars o yıllarda zararlı hayvan sayılıyordu.",
-     "kaynak": [
-      9
-     ]
-    },
-    {
-     "yazi": "Kimi vuruldu, kimi zehirlendi.",
+     "yazi": "Kimi parsı kurşun, kimini zehir bitirdi.",
      "kaynak": [
       3
      ]
     },
     {
-     "yazi": "Beypazarı olayının yılında, bir tahmine göre on üç, on dört pars kalmıştı.",
+     "yazi": "Beypazarı'ndaki yıl, Anadolu'da on üç, on dört pars kaldığı tahmin ediliyordu.",
      "kaynak": [
       2
      ]
@@ -421,7 +421,7 @@
      ]
     },
     {
-     "yazi": "İki bin yirmi dört sonbaharında, ülkede on kadar pars biliniyordu.",
+     "yazi": "İki bin yirmi dört sonbaharına dek, on kadar ayrı pars görüntülenmişti.",
      "kaynak": [
       4
      ]
@@ -433,19 +433,19 @@
      ]
     },
     {
-     "yazi": "Tek bir dişi bile kameraya çıkmamıştı.",
+     "yazi": "Ama dişiler de bir yerlerde olmalıydı.",
      "kaynak": [
       4
      ]
     },
     {
-     "yazi": "Bu, dişi yok demek değil. Ama onu gören de yok.",
+     "yazi": "Nitekim Şırnak'ta yavrulu bir parsın görüldüğü anlatılıyor.",
      "kaynak": [
-      4
+      13
      ]
     },
     {
-     "yazi": "Oysa bir dişi görünürse, yavru umudu doğar.",
+     "yazi": "Toplam kaç pars var, henüz sayılamadı.",
      "kaynak": [
       4
      ]
@@ -484,7 +484,7 @@
      ]
     },
     {
-     "yazi": "Çobanlardan biri saldırıya uğradı, kuzeni tüfeği ateşledi.",
+     "yazi": "Pars birine arkadan saldırdı, kuzeni tüfeği ateşledi.",
      "kaynak": [
       0,
       10
@@ -527,13 +527,13 @@
      ]
     },
     {
-     "yazi": "Sen de görürsen koşma, yavaşça geri çekil.",
+     "yazi": "Bir zamanlar zararlı sayılan parsın tazminatı artık kırk beş milyon liraydı.",
      "kaynak": [
-      11
+      14
      ]
     },
     {
-     "yazi": "Ve bir yıl sonra, kamera sırası Sivas'a geldi.",
+     "yazi": "Bir yıl sonra sıra Sivas'taki bir kameradaydı.",
      "kaynak": [
       7
      ]
@@ -580,7 +580,7 @@
      ]
     },
     {
-     "yazi": "Bin dokuz yüz doksan üçte, orada bir adama pars saldırmıştı.",
+     "yazi": "Bin dokuz yüz doksan üçte, Gemerek ilçesinde bir adama pars saldırmıştı.",
      "kaynak": [
       2
      ]
@@ -592,13 +592,7 @@
      ]
     },
     {
-     "yazi": "Yani Beypazarı'ndaki \"son pars\"tan on dokuz yıl sonra.",
-     "kaynak": [
-      2
-     ]
-    },
-    {
-     "yazi": "Demek ki o pars son değildi. Biz bakmayı bırakmıştık.",
+     "yazi": "Yani \"son pars\"tan on dokuz yıl sonra, Sivas'ta bir pars vardı.",
      "kaynak": [
       2
      ]
@@ -619,13 +613,11 @@
      "kaynak": []
     },
     {
-     "yazi": "Ve belki o, herkesin aradığı dişidir.",
-     "kaynak": [
-      4
-     ]
+     "yazi": "Ve belki bu kez yanında yavrusu var.",
+     "kaynak": []
     },
     {
-     "yazi": "Komşunu tanı. Sıradaki bölüm için abone ol.",
+     "yazi": "Komşunu tanı. Bir sonraki videoyu kaçırmamak için abone ol.",
      "kaynak": []
     }
    ]
