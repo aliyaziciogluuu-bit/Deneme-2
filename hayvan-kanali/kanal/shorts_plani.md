@@ -762,4 +762,4 @@ Veri: Windsor (3 Ara 30 günlük okuma + 4 Ara gece önbelleği); 4 Ara sabah Wi
 - 02.01.2027 18:03 — Gustave uzun (XGmRFIZ9sOk) yayında (oEmbed 200), yeni kapak (H1) YouTube'da doğrulandı. Sabit yorum hatırlatıldı; kapak testi açılmaması önerildi.
 - 02.01.2027 20:41 — Sahip ekranı: Gustave uzun 2 sa 41 dk: 6 izlenme, 3/10, tıklama ve ort. izleme henüz yok. Kurt uzun 26 sa: 284 izlenme, 3 beğeni, 1 yorum (19 sa'te 218). 866 abone; 28 gün 123,9 B izlenme.
 - 02.01.2027 20:43 — KURT TUTMA (sahip ekranı, 26 sa): ort. 2:31 = %34,8 (ayı %24). 0:30'da %56 (YouTube: standart). 0:30'dan sonra olağan aralığın üst kenarında; 2:36–2:43'te küçük düşüş (Yellowstone 428 km² cümlesi), 2:45–3:00'te küçük artış (İstanbul'dan büyük alan + 'çete değil aile'); sonda ≈%20. Kaybın yarısından çoğu ilk 30 sn'de. DÜZELTME: 13:10'daki 'izleme süresi zayıf' yorumu yanlıştı, video 7:15, oran ayıdan iyi.
-- 02.01.2027 21:01 — Sıradaki uzun video önerisi: ANADOLU PARSI (22-anadolu-parsi/konu.md, kart dolu). Sahip onayı bekleniyor.
+- 02.01.2027 20:54 — Sıradaki uzun video önerisi: ANADOLU PARSI (22-anadolu-parsi/konu.md, kart dolu). Sahip onayı bekleniyor.
