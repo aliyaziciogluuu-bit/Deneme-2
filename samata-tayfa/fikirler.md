@@ -10,3 +10,7 @@
 - 02.01.2027 10:39: ilk kare hazır: hayvan-kanali/deneme-3d/d8-konser/ilk_kare.png, onay bekliyor.
 
 - 02.01.2027 16:05 KURAL (kanal sahibi, 16:01): her türküde ayrı ritim ve ağızla yapılan ayrı çalgı. Takım: hayvan-kanali/deneme-3d/d15-agiz-saz/konu.md
+
+- 02.01.2027 17:15 KURAL (kanal sahibi, 17:10): "bundan sonra bütün enstrümanları ölç, ona göre yap". Her ağız çalgısı yapılmadan önce gerçeğinin kaydı ölçülür (katman dengesi, başlangıç, sönme, süs), sonra ağız sesi ona göre biçimlenir. Ölçülen kayıt videoda kullanılmaz. Ölçü bulunamazsa önce söylenir.
+  - Ölçülen: klarnet, ağız darbukası (kanal sahibinin attığı klip). Ölçülmeyen: kemençe, cura, zurna, bağlama, davul, kaşık (d15 örnekleri geçersiz, yeniden yapılacak).
+  - Kaynak durumu: Freesound anahtarı 403 veriyor; Wikimedia 429 (geçici kısıt; adaylar: "Hale Makame (1930).ogg" zurna, "Tabl Davul.ogg" davul). En kolayı: kanal sahibi beğendiği çalgıdan 5-10 sn'lik ekran kaydı atar.

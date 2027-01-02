@@ -18,3 +18,4 @@
 - 02.01.2027 16:59 kanal sahibi: "Klarnet guzel değil ses ölç ona gore yap".
 - Ölçüm (gerçek klarnet örnekleri, npm tonejs-instrument-clarinet-mp3; yalnız ölçüldü, videoda kullanılmadı, depoya konmadı): kalın bölgede 3. harmonik -5, 5. harmonik -8 dB, çiftler -29 dB. Bizim eski ses: 3. harmonik -25 dB (boğuk "uuu"). Yeni: 3. -7, 5. -13, 2. -32 dB. Gerçeğe uzaklık 6,0 -> 3,2 (kalın) / 2,8 dB (ince).
 - 02.01.2027 17:04 ses5.py: ağız sesinin perdesi ve gücü korunup tınısı bu ölçüye getirildi; kaydırma, üstten çarpma, geç titreme eklendi. TIP=1 kalın, 2 ince, 3 karışık. klarnet_secenek.mp4 (üçü arka arkaya), kadifeden.mp4 (3 numara ile). ONAY BEKLİYOR. Klarnet için ikinci deneme: bu da olmazsa durup sor.
+- 02.01.2027 17:15 kanal sahibi 3 numarayı seçti; video son hâli kadifeden.mp4. Yükleme metni: samata-tayfa/yukleme_kadife.md
