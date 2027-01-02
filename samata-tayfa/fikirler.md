@@ -7,3 +7,4 @@
 
 ## Yalnız türkü söyleyen koro (02.01.2027 10:23)
 - Kanal sahibi: "Bir de sadece türkü söylesinler istiyorum, çok tatlı ve sempatik geliyorlar." Öneri: ayrı seri "Zırt Korosu"; konuşma yok, 20–25 sn, sözler ekranda, her kişinin küçük şakası, açılışta ilk saniyede olay. İlk türkü Kâtibim (nota ve söz hazır). Onay bekliyor.
+- 02.01.2027 10:39: ilk kare hazır: hayvan-kanali/deneme-3d/d8-konser/ilk_kare.png, onay bekliyor.
