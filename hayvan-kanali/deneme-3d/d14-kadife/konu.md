@@ -22,3 +22,4 @@
 - 02.01.2027 17:25 kanal sahibi: "görüntüde robotların kafası niye takılıyor gibi, doğal değil". Sebep: poz() içindeki vuruş eğrisi her vuruşta başı bir karede ~5° sıçratıyordu, dokuz kişi aynı anda. Ölçüm (bas_olc.mjs/.py): 10 sn'de 20 sıçrama, kare başına en çok 9,8°.
 - 02.01.2027 17:31 kadifeden_yeni.mp4: 4 vuruşluk yumuşak salınım, kişiye ayrı zaman ve ölçü, küçük düzensiz kaymalar; kaş ve ağız geçişleri de yumuşatıldı. Sıçrama 0, en çok 1,25° (bütün video, 9 kişi). Ses aynı (3 numara). ONAY BEKLİYOR. Eski kadifeden.mp4 kaldırıldı.
 - KURAL: her yeni videoda teslimden önce bas_olc ile baş hareketi ölçülür; sıçrama 0 olmalı.
+- 02.01.2027 19:26 kanal sahibi baş hareketini onayladı ("Evet doğal"). Video hazır: kadifeden_yeni.mp4. Yayın günü onayı bekleniyor (öneri 05.01.2027 20:00).
