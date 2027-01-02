@@ -3,7 +3,7 @@ B8=os.path.dirname(os.path.abspath(__file__))
 exec(open(B8+'/../d7-koro/film.py').read().split("CM=duz('7A5230')")[0].replace("os.path.dirname(os.path.abspath(__file__))","'%s/../d7-koro'"%B8))
 KS=90.;C={}
 for ad,fn,s in(('gum',gum,.66),('sip',sip,.66),('miril',miril,.60),('zirt',zirt,.64),('cirt',cirt,.66)): fn(0);c=C[ad]=AK[-1];c['s']=c['r'].scale[0]*s
-Z3=[o for o in C['miril']['r'].children if o.location.z>1.6];TRL=[o for o in C['zirt']['r'].children if o.location.x>.5][0];TKM=[o for o in C['gum']['r'].children if o.location.x>.4 and o.type=='EMPTY' and abs(o.location.z-.74)<.01][0]
+Z3=[o for o in C['miril']['r'].children if o.location.z>1.6];TRL=[o for o in C['zirt']['r'].children if abs(o.location.x-.53)<.005 and abs(o.location.z-.84)<.005][0];TKM=[o for o in C['gum']['r'].children if o.location.x>.4 and o.type=='EMPTY' and abs(o.location.z-.74)<.01][0]
 def meydan():
     im=Image.new('RGB',(64,1024));d=ImageDraw.Draw(im);a,b,c=(38,34,92),(122,70,140),(255,158,110)
     for y in range(1024):
