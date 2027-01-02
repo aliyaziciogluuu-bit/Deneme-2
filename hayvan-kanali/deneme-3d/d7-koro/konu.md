@@ -8,3 +8,5 @@
 - 01.01.2027 23:32: bölüm bitti: video.mp4, 15 sn, 452 kare, 1080x1920. Siyah/donuk kare yok, −11 LUFS civarı, tepe ≤ −1 dB. Kanca puanı 9/10 (ilk cümle bir uyarı, olay değil: −1). Türkü sözlerinin anlaşılırlığı ölçülemedi (ses tanıma modeli inmiyor). Yayın onayı YOK.
 - Öneri (onay bekler): sonda Zırt'ın imza cümlesi "Ayağımızı sildik. Kontrol ettim." Ücretsiz, +1,5 sn.
 - Başlık önerisi: Nine Çamura Kızdı, Uzaylılar Kâtibim Söyledi 😂🎶
+- 02.01.2027 09:40: kanal sahibi "Ekle" dedi → sona Zırt: "Ayağımızı sildik. Kontrol ettim." (ücretsiz).
+- 02.01.2027 09:46: video.mp4 son hâl: 17,4 sn, 523 kare, −11,4 LUFS, tepe −1,7 dB, siyah/donuk kare yok. Yayın onayı YOK.
