@@ -21,9 +21,9 @@ O['dus']=[round(O['c6']+v,3) for v in(.22,.46,.68,.90,1.14)]
 fis(O['c6'],.35,.45)
 for i,d in enumerate(O['dus']): ekle('efekt',tokmak(1.1 if i==0 else .8),d,.8);vicik(d,.9);fis(d-.14,.16,.3,900,4500)
 for i in range(6): vicik(O['dus'][3]+.06+i*.06,.35)
-O['ter']=round(O['c6']+1.62,3);fis(O['ter']-.05,.30,.7,500,3000);ekle('efekt',tokmak(1.3),O['ter']+.20,1.);SON=round(O['ter']+.95,2);O['son']=SON;O['B']=B
-for v in(.42,.60,.78): fis(O['ter']+v,.15,.75,600,3200)
-vicik(O['ter']+.50,.8);vicik(O['ter']+.72,.6)
+O['ter']=round(O['c6']+1.62,3);fis(O['ter']-.05,.30,.7,500,3000);ekle('efekt',tokmak(1.3),O['ter']+.20,1.);e=konus('zirt',O['ter']+.50,'Ayağımızı sildik.',g=1.15);O['kon']=round(e+.22,3);e=konus('zirt',O['kon'],'Kontrol ettim.',g=1.15);SON=round(e+.38,2);O['son']=SON;O['B']=B
+for v in(0,.16): fis(SON-.36+v,.15,.75,600,3200)
+vicik(O['kon']-.13,.9)
 x=tt(O['c6']);ekle('efekt',bp(rng.normal(size=len(x)),1200,6500)*np.clip((O['c6']-x)/.1,0,1),0,.045)   # yağmur
 n=int(SON*SR);LL=int(.5*SR);ir=bp(rng.normal(size=LL),250,6000)*np.exp(-np.arange(LL)/SR*12);ir/=np.sqrt((ir**2).sum())
 yk=lambda x,w:x+w*np.stack([fftconvolve(x[:,c],ir)[:N] for c in(0,1)],1)

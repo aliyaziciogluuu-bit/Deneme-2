@@ -109,7 +109,7 @@ def kare(i):
     if n=='dal':
         for s in O['dus']+[tr_+.20]:
             if t>=s: h=h+arr(0,0,.045*math.exp(-(t-s)*11)*math.cos((t-s)*45))
-        if t>tr_: w=sm(tr_,tr_+.25,t);h=lerp(h,arr(IX,0,1.10),w);d=lerp(d,6.0,w)
+        if t>tr_: w=sm(tr_,tr_+.25,t);h=lerp(h,arr(IX,0,1.10),w);d=lerp(d,6.0,w);w=sm(tr_+.32,tr_+.75,t);h=lerp(h,arr(IX+.20,-.4,.95),w);d=lerp(d,5.0,w)
     e_=math.radians(el);cp=h+d*arr(0,-math.cos(e_),math.sin(e_));co.location=cp;co.rotation_euler=(Vector(h)-Vector(cp)).to_track_quat('-Z','Y').to_euler()
     ic=n=='dal'
     for o,x,y,z in YG:
@@ -160,7 +160,8 @@ def kare(i):
                 rr=[-.0,-1.35*sm(td+.05,td+.3,t),0] if u>=1 else rr;kp=1 if t>td+.2 else 0;m=.0;r.location.z+=.22*sm(td+.05,td+.3,t);L_,R_=[list(p) for p in(c['P'][1],c['P'][0])]
             if k=='cirt':   # duvardan tavana koşar, tavanda baş aşağı kalır
                 w=sm(td+.05,td+.50,t);P=lerp(arr(IX+px-.9,.55,0),arr(IX+.30,.15,2.70),w) if u>=1 else lerp(P0,arr(IX-.60,.55,0),u)+arr(0,0,2.2*u*(1-u));r.location=P;rr=[0,math.pi*w,0] if u>=1 else rr;hp=0
-            if t>tr_-.05 and k!='miril': bz=.55 if k!='cirt' else -.5;bx=.3*(-px) if k!='cirt' else 0;bu=1.16;ks=.05;m=0;r.location.x+=.008*math.sin(t*42+ord(k[0]))
+            if t>tr_-.05 and k!='miril': bz=.55 if k!='cirt' else -.5;bx=.3*(-px) if k!='cirt' else 0;bu=1.16;ks=.05;m=ag('zirt',t) if k=='zirt' else 0;r.location.x+=.008*math.sin(t*42+ord(k[0]))
+            if k=='zirt' and t>tr_+.4: ry=.06*math.sin(t*7)*m;bx=-.05 if t<O['kon'] else .0;bz=.55 if t<O['kon'] else .12;kp=1. if O['kon']-.16<t<O['kon']-.02 else 0.;bl=False
             r.rotation_euler=rr
         r.scale=(s*(2-sq) if sq<1 else s/sq**.5,)*2+(s*sq,);f.rotation_euler=(rx,ry,rz);f.scale=(1+.05*env,1,1)
         if bl and kp<.5: kp=1.
@@ -181,7 +182,7 @@ def kare(i):
             NR=[(.30,-.06,.98),(.48,-.24,.84),(.36,-.44,.72)];NL=[(-.30,-.06,.98),(-.52,-.30,.96),(-.36,-.46,1.20)];tp=(.38,-.56,.62);tr=(1.35,.25,.0);rn=(.02,.10*math.sin(t*3.2),0);bn=(0,-.15);nk_.location.x=KX+.52+.02*math.sin(t*3.2)
             w=sm(c6-.55,c6-.30,t);NL=karis(NL,[(-.30,-.06,.98),(-.52,-.24,1.02),(-.66,-.26,1.20+.08*math.sin(t*14))],w)
         if ic:
-            u=sm(tr_-.12,tr_+.06,t);w=sm(tr_,tr_+.18,t);nk_.scale=(.92,)*3;nk_.location=(IX+.14,.35,lerp(-.15,.12,u));nk_.rotation_euler=(0,0,0);v=.07*math.sin(t*17)*w;NR=karis([(.30,-.06,.98),(.48,-.24,.86),(.30,-.46,.84)],[(.30,-.06,.98),(.56,-.16,1.14),(.60+v*.5,-.22,1.52+v)],w);tp=lerp(arr(.30,-.60,.98),arr(.64+v*.6,-.30,1.72+v),w);tr=(1.25,v*2.2,-.35*w);rn=(.06,.04*math.sin(t*20)*w,0);bn=(0,-.35);an=.8*w
+            u=sm(tr_-.12,tr_+.06,t);w=sm(tr_,tr_+.18,t);nk_.scale=(.92,)*3;nk_.location=(IX+.14,.35,lerp(-.15,.12,u));nk_.rotation_euler=(0,0,0);v=.07*math.sin(t*17)*w;NR=karis([(.30,-.06,.98),(.48,-.24,.86),(.30,-.46,.84)],[(.30,-.06,.98),(.56,-.16,1.14),(.60+v*.5,-.22,1.52+v)],w);tp=lerp(arr(.30,-.60,.98),arr(.64+v*.6,-.30,1.72+v),w);tr=(1.25,v*2.2,-.35*w);rn=(.06,.04*math.sin(t*20)*w,0);bn=(0,-.35);an=.8*w*(t<tr_+.45)
         nl.poz(NL);nr.poz(NR);nter.location=tp;nter.rotation_euler=tr;nb.location=(0,-.06,1.43+.015*an);nb.rotation_euler=rn;mut=n=='erit';bak(NG,*bn,1. if mut and (t-c5)%1.5>1.25 and t<c6-.5 or (not mut and (t*.31+.3)%1<.03 and not ic) else 0.,1.10 if mut else 1.05);agz(nac,nkp,an,1.25,1.25)
         for o in nkz: gizle(o,not kz_)
         for s,o in zip((-1,1),nks): gizle(o,kz_);o.location.z=.175+.035*an+(.02 if mut else 0);o.rotation_euler=(0,s*(.25 if mut else 0),0)
