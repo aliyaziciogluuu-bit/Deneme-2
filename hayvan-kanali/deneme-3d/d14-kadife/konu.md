@@ -7,3 +7,6 @@
 - 02.01.2027 15:45 kanal sahibi ekran kaydı attı (AYI Grup röportajı, "Düm ta tek tek, düm ta tek!") ve "Ben boyle istiyorum efekti" dedi. Kayıt depoya konmadı (sonunda özel yazışma var).
 - Ölçüm: düm = 98 Hz mırıltı, kısa; ta = ince "ts"; tek = dil şaklatması. Aralıklar 0 / 0,34 / 0,50 / 0,84 sn.
 - 02.01.2027 15:49 ses_denemesi2.mp4 (ses2.py): "dudududu" kalktı, yerine bas sesin ağız darbukası geldi; vuruş 100, 38,42 sn. Vuruş gücü: düm -8, ta -17, tek -15 dB. Kopya kayıt yok, aynı ritim kalıbı kendi sesimizle üretildi.
+- 02.01.2027 15:51 kanal sahibi 26 sn'lik ikinci kaydı attı (ayi_qrupu, "Cemalım"; yazısız). Gözlem: 9 kişilik koro, gece Kapadokya manzarası, ağızla ezgi + bas + vuruş, yakın/geniş planlar arasında kesme, söyledikçe boyanan iki satır söz. Kayıt depoya konmadı.
+- 02.01.2027 15:57 ses_denemesi3.mp4 (ses3.py): vuruş 116, 35,19 sn; ağızla ezgi girişi, bas, ağız darbukası, altta "u" sesleri, nakaratta 7 ses. Söz alttan 3-6 dB yüksek; nota sapması en çok 0,23 yarım ses; sessizlik yok.
+- ilk_kare2.png: 9 kişi, gece Galata manzarası (kisiler.ts, sahne.ts, koro.ts). İlk kare ve ses ONAY BEKLİYOR. Sıradaki: kesmeli plan, söyledikçe boyanan söz yazısı, gülümseme ve kaş.
