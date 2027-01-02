@@ -10,3 +10,8 @@
 - 02.01.2027 15:51 kanal sahibi 26 sn'lik ikinci kaydı attı (ayi_qrupu, "Cemalım"; yazısız). Gözlem: 9 kişilik koro, gece Kapadokya manzarası, ağızla ezgi + bas + vuruş, yakın/geniş planlar arasında kesme, söyledikçe boyanan iki satır söz. Kayıt depoya konmadı.
 - 02.01.2027 15:57 ses_denemesi3.mp4 (ses3.py): vuruş 116, 35,19 sn; ağızla ezgi girişi, bas, ağız darbukası, altta "u" sesleri, nakaratta 7 ses. Söz alttan 3-6 dB yüksek; nota sapması en çok 0,23 yarım ses; sessizlik yok.
 - ilk_kare2.png: 9 kişi, gece Galata manzarası (kisiler.ts, sahne.ts, koro.ts). İlk kare ve ses ONAY BEKLİYOR. Sıradaki: kesmeli plan, söyledikçe boyanan söz yazısı, gülümseme ve kaş.
+- 02.01.2027 16:11 kanal sahibi: "Evet, Kadifeden Kesesi'ni ağız klarnetiyle yap".
+- 02.01.2027 16:24 kadifeden.mp4 (1080x1920, 35,2 sn, ücretsiz): ses4.py (klarnet = gözlüklü k1; giriş, söz araları, nakarat altı), 18 çekim (en uzunu 2,8 sn), yazi.py ile hece hece renklenen söz, son kare = ilk kare.
+- Kontrol: sessizlik/siyah/donma yok, tepe -1,6 dB; söz müzikten 3-5 dB yüksek; nota sapması en çok 0,27 yarım ses. Kanca puanı (kendi değerlendirmem): sonuç 1, hareket 2, ses 2, yazı 2, ilk cümle 2 = 9/10.
+- Çizici notu: public/koro değişince vite yeniden başlatılmalı; yoksa ses.json okunmaz ve ağızlar türküye uymaz.
+- VİDEO ONAY BEKLİYOR. Sonra: yükleme metni, tarih önerisi (ilk boş gün 05.01.2027), bağımsız son kontrol.

@@ -67,17 +67,20 @@ const S: any = await fetch("/koro/ses.json").then((x) => x.ok ? x.json() : null)
 if (S) for (const e of ekip) for (const s of (S.sek[e.k.ad] ?? []) as Sek[]) e.tr.push({ s, t: new TeleTrack(await (await fetch("/koro/" + s.f)).arrayBuffer()) });
 const { sahne, poz } = await import("./sahne.ts"); sahne(sc, { mat, kure, boru, torna, THREE, C });
 (window as any).bilgi = () => ekip.map((e) => ({ ad: e.k.ad, n: e.rig.n, k: e.model.tract.scale, s: e.head.s, kemik: e.rig.bones.map((b) => b.name) }));
-(window as any).ciz = (t: number, dt = 1 / 30) => {
+ekip.forEach((e, i) => { const f: any = e.head.head.face, u0 = f.update.bind(f); f.update = (tele: any, dt: number) => { u0(tele, dt); const t = (globalThis as any).SIMDI, T = tele?.t, ses = !!T && T.outRms > .004 && T.f0 > 30; // kaş ve göz: zamana bağlı, her çizimde aynı
+  const p = ((t + i * .83 + 1.3) % (2.7 + .23 * i)) / .17; f.lid = p < 1 ? Math.sin(Math.PI * p) : 0; f.brow = ses ? .55 + .45 * Math.sin(t * 2.6 + i) : .30 + .25 * Math.sin(t * 1.7 + i * 1.9); f.lookUp *= .3; }; });
+(window as any).ciz = (t: number, dt = 1 / 30, yaz = true) => { (globalThis as any).SIMDI = t;
   const K = (poz as any)("kamera", t, S?.B ?? .65); cam.position.set(...(K.p as [number, number, number])); cam.lookAt(...(K.h as [number, number, number])); cam.rotateZ(K.rol ?? 0); cam.updateMatrixWorld(); for (const e of ekip) e.g.updateMatrixWorld(true);
   for (const e of ekip) {
     let a: any = { ...REST_ARTIC }, tele: any = null, son = null as any;
     for (const { s, t: tr } of e.tr) { const u = (t - s.t) * s.r; if (u >= 0 && u <= tr.duration && (!son || s.t > son)) { tele = tr.message(tr.indexAt(u)); a = VoiceModel.articFromArray(tele.t.artic); son = s.t; } }
     if (tele) { a = { ...a, jaw: Math.min(1, a.jaw * 1.45 + .03), lipAp: Math.min(1, a.lipAp * 1.35 + .02), lipWidth: Math.min(1, a.lipWidth + .1) }; }
+    else a = { ...a, lipWidth: 1, lipAp: .10 + .05 * Math.sin(t * 2.1 + e.k.p[0]), jaw: .06 }; // susan gülümser
     if (!S && t >= 0) a = { ...REST_ARTIC, jaw: .55, lipAp: .6 };
-    { const d = cam.position.distanceTo(new THREE.Vector3(e.k.p[0], 78, e.k.p[2])), f = Math.max(.42, Math.min(1, 190 / d)); e.head.setLook({ inner: 1.7 * f, bone: Math.min(1, 1.25 * f), outline: .7 * f, shell: 0, skin: 0, features: 2.2 * Math.max(.62, f) }); }
+    { const d = cam.position.distanceTo(new THREE.Vector3(e.k.p[0], 78, e.k.p[2])), f = Math.max(.42, Math.min(1, 190 / d)); e.head.setLook({ inner: 1.15 * f, bone: Math.min(.8, 1.0 * f), outline: .7 * f, shell: 0, skin: 0, features: 2.2 * Math.max(.62, f) }); }
     e.rig.pose(pose(poz(e.k.ad, t, S?.B ?? .65) as any)); e.rig.skin(e.tmp); e.head.update(cam, a, tele, dt); e.head.face(e.tmp, e.view.posed); e.view.update();
   }
-  comp.render(); return true;
+  if (yaz) comp.render(); return true;
 };
 (window as any).ekip = ekip;
 (window as any).hazir = true;

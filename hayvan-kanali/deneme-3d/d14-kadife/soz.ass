@@ -1,0 +1,21 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: S,Inter,104,&H0032D2FF,&H00FFFFFF,&H00301018,&H80000000,-1,0,0,0,100,100,0,0,1,9,3,2,50,50,420,1
+Style: U,Inter,104,&H00FFFFFF,&H00FFFFFF,&H00301018,&H80000000,-1,0,0,0,100,100,0,0,1,8,3,8,60,60,150,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:04.04,0:00:08.17,S,,0,0,0,,{\k12}{\kf26}Ka{\kf78}di{\kf26}fe{\kf78}den {\kf26}ke{\kf78}se{\kf103}si
+Dialogue: 0,0:00:08.18,0:00:12.82,S,,0,0,0,,{\k12}{\kf52}Kah{\kf52}ve{\kf52}den {\kf52}ge{\kf52}lir {\kf52}se{\kf155}si
+Dialogue: 0,0:00:12.83,0:00:16.44,S,,0,0,0,,{\k12}{\kf26}O{\kf26}tur{\kf52}muş {\kf52}ku{\kf52}mar {\kf52}oy{\kf103}nar
+Dialogue: 0,0:00:16.45,0:00:18.51,S,,0,0,0,,{\k12}{\kf52}Ci{\kf52}ğe{\kf52}ri{\kf52}min
+Dialogue: 0,0:00:18.52,0:00:22.51,S,,0,0,0,,{\k12}{\kf52}Ah {\kf26}ci{\kf26}ğe{\kf52}ri{\kf52}min {\kf52}kö{\kf52}şe{\kf52}si
+Dialogue: 0,0:00:23.18,0:00:27.30,S,,0,0,0,,{\k12}{\kf26}A{\kf26}man {\kf52}yol{\kf52}la\N{\kf26}Bey{\kf26}oğ{\kf26}lu'{\kf26}na {\kf52}yol{\kf103}la
+Dialogue: 0,0:00:27.31,0:00:30.92,S,,0,0,0,,{\k12}{\kf26}A{\kf26}man {\kf52}yol{\kf52}la\N{\kf26}Ka{\kf26}dı{\kf26}köy'{\kf26}e {\kf52}yol{\kf52}la
+Dialogue: 0,0:00:30.93,0:00:32.99,S,,0,0,0,,{\k12}{\kf52}yol{\kf52}la {\kf52}yol{\kf52}la
+Dialogue: 0,0:00:33.00,0:00:35.18,S,,0,0,0,,{\k12}{\kf52}yar {\kf52}yol{\kf78}la
+Dialogue: 1,0:00:00.00,0:00:04.06,U,,0,0,0,,{\c&H32D2FF&}KLARNET YOK!{\c&HFFFFFF&}\NHepsi ağız
+Dialogue: 1,0:00:33.12,0:00:35.19,U,,0,0,0,,Sıradaki türkü\N{\c&H32D2FF&}hangisi olsun?
