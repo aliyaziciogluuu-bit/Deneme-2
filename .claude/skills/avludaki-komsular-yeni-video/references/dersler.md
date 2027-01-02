@@ -764,3 +764,8 @@ Kuğu: izlemeye devam %71, ortalama izleme %86, ama 20 saatte 1,9B; ikinci dalga
 - Her uzun videonun ilk 2 sn'sinde büyük soru kartı (kapakla aynı vaat) olur ve anlatım ≤0,3 sn'de başlar (`giris_sn`). Bu, yüklemeden ÖNCE yapılır; planlanmış video yeniden yüklenmez.
 - 29.12.2026 22:40 — m47: (1) 30 fps gerçek görüntüde senaryo.json'a "klip_fps": 30 yaz; yoksa video takılır. (2) `hat.py uret` MÜZİK EKLEMEZ; ardından `efekt_ekle.py <klasör> --sert` ve son_kontrol yeniden çalışır. (3) Pati/ip gibi hızlı harekette 1,2 kattan fazla yavaşlatma eriyor. (4) Açılışta olayın yeri (ağız) ilk 3 sn boyunca görünür kalsın.
 - 30.12.2026 01:00 — Shorts kapanışı: 'Bir dahaki sefere… hatırla' gibi veda cümlesi izleyiciyi son 3 sn'de kaçırıyor (kediye süt eğrisi ≈%53→%37). Son cümle ders kapatmasın, ilk sahneye bağlanan olay olsun; ≤2,5 sn. Tek video verisi, yumak ile doğrulanacak.
+
+## Uzun videoda ilk 30 saniye (02.01.2027 20:43, kurt tutma grafiği)
+- Kurt: 0:30'da %56, ortalama %34,8. 0:30'dan sonrası çok iyi, kayıp girişte. Olası nedenler (çıkarım): ilk 30 sn'de tehlike/olay yok, arka arkaya benzer kurt portreleri, 7 cümlenin 4'ü soru ya da "sonda birleştireceğiz" vaadi.
+- Sıradaki uzunda: 0–8 sn gerçek bir sahne (kim, nerede, ne oldu); 8–20 sn tehlike büyür; 20–30 sn tek soru. İçindekiler gibi sayan cümle yok. İki portre art arda gelmez. Hedef 0:30'da ≥%65.
+- Yabancı ülke rakamı (Yellowstone 428 km²) düşürdü; tanıdık karşılaştırma (İstanbul'dan büyük) ve yanlış bilineni çürütme (çete değil aile) yükseltti.
