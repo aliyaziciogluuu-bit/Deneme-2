@@ -4,3 +4,6 @@
   - İlk türkü önerisi: Kâtibim / Üsküdar'a Gider İken. 19. yy İstanbul türküsü, 1902 tarihli belgelenmiş kaydı var (Klebe 2004, Wikipedia Kâtibim üzerinden; özgün makale okunmadı). Yalnız kendi düzenlememiz ve seslerimiz; hazır kayıt kullanılmaz. TRT kaydına bakılmadı.
   - Hey Onbeşli anonim listede ama savaşa giden çocukların ağıtı: komediye konmaz. Çayelinden Öteye, Çökertme, Fincanı Taştan Oyarlar: doğrulanamadı.
   - Kişilik önerisi: Zırt (turkuaz, başkan), Güm (turuncu, iri, bas ses), Cırt (sarı, minik, çok tiz, hep erken girer), Mırıl (mor, uykucu), Şıp (mavi, her türküde ağlar). Onay bekliyor.
+
+## Yalnız türkü söyleyen koro (02.01.2027 10:23)
+- Kanal sahibi: "Bir de sadece türkü söylesinler istiyorum, çok tatlı ve sempatik geliyorlar." Öneri: ayrı seri "Zırt Korosu"; konuşma yok, 20–25 sn, sözler ekranda, her kişinin küçük şakası, açılışta ilk saniyede olay. İlk türkü Kâtibim (nota ve söz hazır). Onay bekliyor.
