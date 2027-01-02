@@ -1,0 +1,143 @@
+{
+  "gorsel": "sahne.png",
+  "yagis": "kar",
+  "cam": {
+    "kutular": [
+      [
+        413,
+        73,
+        1234,
+        610
+      ],
+      [
+        1274,
+        75,
+        1414,
+        606
+      ]
+    ],
+    "esik": 0.0,
+    "temizlik": 5
+  },
+  "isiklar": [
+    {
+      "x": 1516,
+      "y": 555,
+      "sigma": 340,
+      "genlik": 0.085
+    },
+    {
+      "x": 161,
+      "y": 497,
+      "sigma": 75,
+      "genlik": 0.1
+    },
+    {
+      "x": 949,
+      "y": 657,
+      "sigma": 40,
+      "genlik": 0.1
+    },
+    {
+      "x": 78,
+      "y": 228,
+      "sigma": 30,
+      "genlik": 0.1
+    },
+    {
+      "x": 168,
+      "y": 178,
+      "sigma": 30,
+      "genlik": 0.1
+    },
+    {
+      "x": 909,
+      "y": 614,
+      "sigma": 30,
+      "genlik": 0.1
+    },
+    {
+      "x": 191,
+      "y": 288,
+      "sigma": 30,
+      "genlik": 0.1
+    },
+    {
+      "x": 931,
+      "y": 637,
+      "sigma": 30,
+      "genlik": 0.1
+    }
+  ],
+  "dongu_sn": 96,
+  "ad": "Snowy Village Cabin",
+  "ates": {
+    "kutu": [
+      1413,
+      450,
+      1619,
+      645
+    ],
+    "ic": [
+      1434,
+      480,
+      1598,
+      630
+    ],
+    "taban": 624,
+    "tepe": 493,
+    "olcek": 0.6,
+    "kivilcim": 14
+  },
+  "ses": {
+    "ates": [
+      "../sesler/ates_somine_gur.mp3",
+      "../sesler/ates_gece.mp3",
+      "../sesler/ates_somine_yumusak.mp3"
+    ],
+    "ates_katman": 3,
+    "ates_duzey": 0.18,
+    "ates_tavan": 0.17,
+    "ates_govde": 3.3,
+    "ates_denge": [
+      0.9,
+      0.5
+    ]
+  },
+  "ates_klip": {
+    "dosya": "ates_klip.mp4",
+    "kaynak": "08-attic-bedroom",
+    "karisik": true,
+    "kutu": [
+      1317,
+      381,
+      1821,
+      713
+    ]
+  },
+  "shorts": {
+    "bas": 823,
+    "son": 1516,
+    "tur": 2,
+    "baslik": "Snowy Village Cabin",
+    "alt": "Snowfall & Crackling Wood Stove",
+    "ses_kazanc": 7.5
+  },
+  "shorts2": {
+    "bas": 700,
+    "son": 1000,
+    "tur": 2,
+    "yakin": 1.4,
+    "y": 380,
+    "y_son": 320,
+    "ses_tohum": 7,
+    "baslik": "POV: snowed in with nowhere to be",
+    "alt": "snow over the village below",
+    "ses_kazanc": 7.5
+  },
+  "kar_yogunluk": 1.6,
+  "kar_ruzgar": 1,
+  "sure_etiket": "8 HOURS",
+  "sure_dakika": 480,
+  "gorsel_4k": "sahne_4k.png"
+}

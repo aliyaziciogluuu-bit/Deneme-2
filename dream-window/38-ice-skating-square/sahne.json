@@ -1,0 +1,85 @@
+{
+  "gorsel": "sahne.png",
+  "yagis": "kar",
+  "cam": {
+    "kutular": [
+      [
+        0,
+        0,
+        1672,
+        539
+      ],
+      [
+        189,
+        685,
+        1529,
+        941
+      ]
+    ],
+    "esik": 0.0,
+    "temizlik": 5
+  },
+  "isiklar": [
+    {
+      "x": 114,
+      "y": 749,
+      "sigma": 90,
+      "genlik": 0.1
+    },
+    {
+      "x": 139,
+      "y": 567,
+      "sigma": 90,
+      "genlik": 0.1
+    },
+    {
+      "x": 1235,
+      "y": 645,
+      "sigma": 90,
+      "genlik": 0.1
+    },
+    {
+      "x": 530,
+      "y": 657,
+      "sigma": 90,
+      "genlik": 0.1
+    },
+    {
+      "x": 1441,
+      "y": 651,
+      "sigma": 90,
+      "genlik": 0.1
+    },
+    {
+      "x": 1297,
+      "y": 570,
+      "sigma": 90,
+      "genlik": 0.1
+    },
+    {
+      "x": 1624,
+      "y": 699,
+      "sigma": 90,
+      "genlik": 0.1
+    }
+  ],
+  "dongu_sn": 96,
+  "ad": "Ice Skating Square",
+  "ses": {},
+  "shorts": {
+    "bas": 836,
+    "son": 859,
+    "tur": 2,
+    "baslik": "Ice Skating Square",
+    "alt": "Snowfall at Night",
+    "ses_kazanc": 7.5
+  },
+  "shorts2": {
+    "bas": 859,
+    "son": 836,
+    "tur": 2,
+    "baslik": "POV: ice skating square on a snowy night",
+    "alt": "sleep here tonight",
+    "ses_kazanc": 7.5
+  }
+}

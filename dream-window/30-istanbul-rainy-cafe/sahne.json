@@ -1,0 +1,196 @@
+{
+  "gorsel": "sahne.png",
+  "yagis": "yagmur",
+  "cam": {
+    "kutular": [
+      [
+        634,
+        150,
+        832,
+        592
+      ],
+      [
+        866,
+        0,
+        1340,
+        632
+      ],
+      [
+        1404,
+        0,
+        1672,
+        652
+      ]
+    ],
+    "esik": 0.0,
+    "temizlik": 5,
+    "haric": [
+      [
+        [
+          900,
+          0
+        ],
+        [
+          975,
+          0
+        ],
+        [
+          975,
+          225
+        ],
+        [
+          900,
+          225
+        ]
+      ],
+      [
+        [
+          1440,
+          465
+        ],
+        [
+          1672,
+          450
+        ],
+        [
+          1672,
+          660
+        ],
+        [
+          1440,
+          660
+        ]
+      ],
+      [
+        [
+          634,
+          150
+        ],
+        [
+          832,
+          150
+        ],
+        [
+          832,
+          170
+        ],
+        [
+          634,
+          170
+        ]
+      ]
+    ]
+  },
+  "isiklar": [
+    {
+      "x": 302,
+      "y": 584,
+      "sigma": 340,
+      "genlik": 0.085
+    },
+    {
+      "x": 719,
+      "y": 116,
+      "sigma": 90,
+      "genlik": 0.1
+    },
+    {
+      "x": 578,
+      "y": 179,
+      "sigma": 90,
+      "genlik": 0.1
+    },
+    {
+      "x": 504,
+      "y": 732,
+      "sigma": 90,
+      "genlik": 0.1
+    }
+  ],
+  "dongu_sn": 96,
+  "ad": "Istanbul Rainy Café",
+  "ates": {
+    "kutu": [
+      196,
+      492,
+      408,
+      672
+    ],
+    "ic": [
+      212,
+      500,
+      392,
+      665
+    ],
+    "taban": 671,
+    "tepe": 505,
+    "olcek": 0.75,
+    "kivilcim": 14
+  },
+  "ses": {
+    "zemin": "ses_kaynak/yagmur.mp3",
+    "zemin_bas": 20,
+    "zemin_duzey": 0.08,
+    "zemin_ek": [
+      "../sesler/yagmur_cam.mp3",
+      "../sesler/yagmur_hafif.mp3"
+    ],
+    "ates": [
+      "../sesler/ates_gece.mp3",
+      "ses_kaynak/ates.ogg",
+      "../sesler/ates_somine_gur.mp3"
+    ],
+    "ates_katman": 3,
+    "ates_duzey": 0.18,
+    "ates_tavan": 0.17,
+    "ates_govde": 3.3,
+    "ates_denge": [
+      0.9,
+      0.5
+    ]
+  },
+  "ates_klip": {
+    "dosya": "ates_klip.mp4",
+    "kaynak": "06-rainy-cafe",
+    "karisik": true,
+    "kutu": [
+      120,
+      430,
+      644,
+      740
+    ],
+    "cubuk_koru": true
+  },
+  "shorts": {
+    "bas": 302,
+    "son": 1212,
+    "tur": 2,
+    "baslik": "Istanbul Rainy Café",
+    "alt": "Rain & Wood Stove",
+    "ses_kazanc": 1.5
+  },
+  "shorts2": {
+    "bas": 1000,
+    "son": 1240,
+    "tur": 2,
+    "baslik": "POV: a rainy night in an Istanbul café",
+    "alt": "rain on the glass, the tram waits",
+    "ses_kazanc": 1.5,
+    "yakin": 1.45,
+    "y": 380,
+    "y_son": 330,
+    "ses_tohum": 7
+  },
+  "buhar": {
+    "kutu": [
+      715,
+      590,
+      830,
+      700
+    ],
+    "genlik": 0.6
+  },
+  "sure_etiket": "8 HOURS",
+  "sure_dakika": 480,
+  "gorsel_4k": "sahne_4k.png"
+}

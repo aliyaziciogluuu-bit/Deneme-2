@@ -1,0 +1,298 @@
+{
+  "gorsel": "sahne.png",
+  "yagis": "kar",
+  "cam": {
+    "kutular": [
+      [
+        0,
+        0,
+        1672,
+        941
+      ]
+    ],
+    "esik": 0.0,
+    "temizlik": 5
+  },
+  "isiklar": [
+    {
+      "x": 112,
+      "y": 440,
+      "sigma": 35,
+      "genlik": 0.06
+    },
+    {
+      "x": 1620,
+      "y": 415,
+      "sigma": 35,
+      "genlik": 0.06
+    },
+    {
+      "x": 505,
+      "y": 525,
+      "sigma": 15,
+      "genlik": 0.05
+    },
+    {
+      "x": 1418,
+      "y": 515,
+      "sigma": 15,
+      "genlik": 0.05
+    },
+    {
+      "x": 387,
+      "y": 765,
+      "sigma": 15,
+      "genlik": 0.06
+    },
+    {
+      "x": 1303,
+      "y": 765,
+      "sigma": 15,
+      "genlik": 0.06
+    }
+  ],
+  "dongu_sn": 96,
+  "ad": "Christmas Tree Square",
+  "pirilti": [
+    {
+      "kutu": [
+        640,
+        120,
+        1035,
+        700
+      ],
+      "genlik": 0.35,
+      "esik": 0.75,
+      "sicak": 0.2,
+      "cokgen": [
+        [
+          835,
+          195
+        ],
+        [
+          880,
+          250
+        ],
+        [
+          960,
+          420
+        ],
+        [
+          1030,
+          600
+        ],
+        [
+          1010,
+          640
+        ],
+        [
+          665,
+          640
+        ],
+        [
+          645,
+          600
+        ],
+        [
+          715,
+          420
+        ],
+        [
+          790,
+          250
+        ]
+      ],
+      "bilesen": true,
+      "nokta_max": 120
+    },
+    {
+      "kutu": [
+        0,
+        170,
+        1672,
+        480
+      ],
+      "genlik": 0.35,
+      "esik": 0.8,
+      "sicak": 0.1,
+      "nokta_max": 120,
+      "kalinlik": 22,
+      "yol": [
+        [
+          [
+            40,
+            240
+          ],
+          [
+            120,
+            270
+          ],
+          [
+            200,
+            310
+          ],
+          [
+            300,
+            340
+          ],
+          [
+            400,
+            350
+          ],
+          [
+            500,
+            340
+          ],
+          [
+            600,
+            315
+          ],
+          [
+            700,
+            270
+          ],
+          [
+            780,
+            225
+          ],
+          [
+            830,
+            190
+          ]
+        ],
+        [
+          [
+            870,
+            205
+          ],
+          [
+            960,
+            270
+          ],
+          [
+            1060,
+            310
+          ],
+          [
+            1150,
+            330
+          ],
+          [
+            1250,
+            340
+          ],
+          [
+            1350,
+            335
+          ],
+          [
+            1450,
+            315
+          ],
+          [
+            1550,
+            270
+          ],
+          [
+            1625,
+            230
+          ]
+        ],
+        [
+          [
+            490,
+            440
+          ],
+          [
+            560,
+            455
+          ],
+          [
+            640,
+            455
+          ],
+          [
+            720,
+            435
+          ],
+          [
+            770,
+            420
+          ]
+        ],
+        [
+          [
+            930,
+            375
+          ],
+          [
+            1000,
+            390
+          ],
+          [
+            1100,
+            395
+          ],
+          [
+            1170,
+            390
+          ]
+        ],
+        [
+          [
+            960,
+            450
+          ],
+          [
+            1050,
+            460
+          ],
+          [
+            1170,
+            455
+          ]
+        ]
+      ],
+      "bilesen": true
+    }
+  ],
+  "ses": {
+    "muzik": [
+      "../sesler/piyano_atlas_625747.mp3",
+      "../sesler/piyano_atlas_625748.mp3",
+      "../sesler/piyano_atlas_625729.mp3",
+      "../sesler/piyano_atlas_621596.mp3",
+      "../sesler/piyano_atlas_510242.mp3",
+      "../sesler/piyano_lullaby_dream.mp3",
+      "../sesler/piyano_moonrise.mp3",
+      "../sesler/piyano_evening_glow.mp3"
+    ],
+    "muzik_oran": 1.0,
+    "muzik_ara": [
+      4,
+      10
+    ],
+    "muzik_bas": 3.0,
+    "muzik_ust": 9000
+  },
+  "shorts": {
+    "bas": 836,
+    "son": 1150,
+    "tur": 2,
+    "baslik": "Christmas Tree Square",
+    "alt": "Twinkling Lights & Snowfall",
+    "ses_kazanc": 1.5
+  },
+  "shorts2": {
+    "bas": 1250,
+    "son": 950,
+    "tur": 2,
+    "baslik": "POV: you skate under the Christmas lights",
+    "alt": "a snowy little town on Christmas night",
+    "ses_kazanc": 1.5,
+    "yakin": 1.45,
+    "y": 640,
+    "y_son": 460
+  },
+  "kar_yogunluk": 1.3
+}

@@ -1,0 +1,134 @@
+[
+  {
+    "klasor": "13-forest-cabin",
+    "ad": "Snowy Forest Cabin",
+    "yagis": "kar",
+    "ates": "var",
+    "noel": false,
+    "ates_klip": "05-snowy-library",
+    "istem": "a small log cabin bedroom deep in a snowy pine forest, a large window on the right looking at tall snow-covered pines and a frozen lake, an open stone fireplace on the left, a bed with wool blankets"
+  },
+  {
+    "klasor": "14-new-year-loft",
+    "ad": "New Year's Eve Loft",
+    "yagis": "kar",
+    "ates": "var",
+    "noel": true,
+    "ates_klip": "07-christmas-eve",
+    "istem": "a cozy city loft apartment on New Year's Eve, a tall arched window overlooking snowy old town rooftops with distant fireworks, an open brick fireplace on the left, a velvet armchair and champagne glasses"
+  },
+  {
+    "klasor": "15-rainy-bookshop",
+    "ad": "Rainy Night Bookshop",
+    "yagis": "yagmur",
+    "ates": "var",
+    "noel": false,
+    "ates_klip": "06-rainy-cafe",
+    "istem": "an old bookshop at night, a big shop window on the right with rain streaming down and a wet cobblestone street with glowing street lamps outside, a small cast-iron wood stove with glass door on the left, shelves full of old books"
+  },
+  {
+    "klasor": "16-mountain-chalet",
+    "ad": "Alpine Chalet",
+    "yagis": "kar",
+    "ates": "var",
+    "noel": false,
+    "ates_klip": "03-christmas-cabin",
+    "istem": "a wooden alpine chalet living room, a panoramic window showing snowy mountain peaks under a full moon, a stone fireplace on the right, sheepskin rugs and a reading chair"
+  },
+  {
+    "klasor": "30-rainy-night-cafe",
+    "ad": "Rainy Night Café",
+    "yagis": "yagmur",
+    "ates": "var",
+    "noel": false,
+    "ates_klip": "06-rainy-cafe",
+    "mevsim": "Ocak–Şubat",
+    "not": "Rakip analizi (7 Ara): 8 saatlik yağmurlu gece kafesi en güçlü aday; 06'dan FARKLI yeni görsel (aynı görüntü yeniden yüklenmez). Başlıkta müziksizlik: 'Rain & Café Sounds Only'.",
+    "istem": "a cozy corner table inside a small old European café at night, a tall rain-streaked window looking out onto a wet cobblestone street with glowing shop signs and an old tram, a cast-iron wood stove glowing at the side, warm Edison bulbs, a cup of coffee and an open book on the marble table, empty wooden chairs, no people",
+    "durum": "üretildi: 30-istanbul-rainy-cafe"
+  },
+  {
+    "klasor": "31-autumn-bookstore-cafe",
+    "ad": "Autumn Bookstore Café",
+    "yagis": "yagmur",
+    "ates": "var",
+    "noel": false,
+    "ates_klip": "05-snowy-library",
+    "mevsim": "Eylül–Ekim",
+    "not": "Sonbahar kafe teması (rakip analizi: Eylül–Ekim zirvesi).",
+    "istem": "a cozy bookstore café in autumn, tall shelves full of old books, a large window with gentle rain and orange-red maple trees outside, a crackling stone fireplace, pumpkins and candles on the windowsill, a steaming mug of cider on a wooden table, no people",
+    "puan": {
+      "deger": 9,
+      "neden": "Rakibin 8 milyon izlenen hiti bu konu; yalnızca Eylül–Ekim'de."
+    }
+  },
+  {
+    "klasor": "32-autumn-cabin-porch",
+    "ad": "Autumn Cabin Window",
+    "yagis": "yagmur",
+    "ates": "var",
+    "noel": false,
+    "ates_klip": "03-christmas-cabin",
+    "mevsim": "Eylül–Ekim",
+    "not": "Sonbahar; 'Rain on Window for Sleep' tarzı kalıcı arama başlığına uygun.",
+    "istem": "inside a small wooden cabin in an autumn forest at dusk, a big window with rain running down the glass, golden and red leaves falling outside, a misty lake in the distance, a wood stove glowing, a knitted blanket on an armchair, a lantern and a cup of tea on the sill, no people",
+    "puan": {
+      "deger": 8,
+      "neden": "Güzel ama sıradan; ses ya da hikâye farkı bulunmadan üretilmez."
+    }
+  },
+  {
+    "klasor": "33-blizzard-christmas-cabin",
+    "ad": "Blizzard Christmas Cabin",
+    "yagis": "kar",
+    "ates": "var",
+    "noel": true,
+    "mevsim": "Aralık",
+    "istem": "inside a small log cabin during a heavy snowstorm on Christmas night, a large window in the center shows thick blowing snow and dark pine trees, a stone fireplace with a crackling fire on one side, a small decorated Christmas tree with warm lights, a knitted blanket on an armchair. Very dark, low-key cinematic lighting: no ceiling lights, the room is lit only by candles, tiny fairy lights and the fire, creating a deep warm red-amber glow with soft deep shadows. Outside the window, a cool deep-blue night for contrast. Behind the window there are bright points of light, so the snow catches the light. Keep the window and the main subject near the center of the frame, so a vertical 9:16 crop still shows them. Calm, minimal, uncluttered composition.",
+    "puan": {
+      "deger": 9.5,
+      "neden": "Tipi + şömine + Noel: en çok izlenen iki videomuz ve rakibin 1,14 Mn hiti bu birleşimde."
+    }
+  },
+  {
+    "klasor": "34-christmas-eve-living-room",
+    "ad": "Christmas Eve Living Room",
+    "yagis": "kar",
+    "ates": "var",
+    "noel": true,
+    "mevsim": "Aralık",
+    "istem": "a cozy old living room on Christmas Eve, a tall decorated Christmas tree with warm lights, stockings hanging on a brick fireplace with a glowing fire, a big window in the center with gently falling snow over a quiet street. Very dark, low-key cinematic lighting: no ceiling lights, the room is lit only by candles, tiny fairy lights and the fire, creating a deep warm red-amber glow with soft deep shadows. Outside the window, a cool deep-blue night for contrast. Behind the window there are bright points of light, so the snow catches the light. Keep the window and the main subject near the center of the frame, so a vertical 9:16 crop still shows them. Calm, minimal, uncluttered composition.",
+    "puan": {
+      "deger": 9,
+      "neden": "Herkesin bildiği his; 05 Noel arifesi videosundan farklı görünmeli (oda içi, ağaç ön planda)."
+    }
+  },
+  {
+    "klasor": "35-snowy-night-bedroom",
+    "ad": "Snowy Night Bedroom",
+    "yagis": "kar",
+    "ates": "var",
+    "noel": false,
+    "mevsim": "Aralık–Şubat",
+    "istem": "a cozy bedroom at night, a soft bed with thick blankets facing a huge window in the center with heavy snowfall over a snowy forest, a small cast-iron wood stove glowing beside the bed, a candle on the nightstand. Very dark, low-key cinematic lighting: no ceiling lights, the room is lit only by candles, tiny fairy lights and the fire, creating a deep warm red-amber glow with soft deep shadows. Outside the window, a cool deep-blue night for contrast. Behind the window there are bright points of light, so the snow catches the light. Keep the window and the main subject near the center of the frame, so a vertical 9:16 crop still shows them. Calm, minimal, uncluttered composition.",
+    "puan": {
+      "deger": 9,
+      "neden": "Doğrudan uyku hissi; 08 çatı katından farklı olmalı (çatı eğimi yok, büyük orta pencere)."
+    },
+    "not": "PİYANO TESTİ (kullanıcı onayı 10 Aralık): bu sahne kanalda tek müzikli video olacak; arka planda çok kısık, yumuşak piyano (Pixabay, kullanıcı indirir). Başlık/açıklamada 'No Music' YAZILMAZ; 'Soft Piano' yazılır. Diğer videolar müziksiz kalır."
+  },
+  {
+    "klasor": "36-valentines-candlelit-window",
+    "ad": "Valentine's Candlelit Window",
+    "yagis": "kar",
+    "ates": "var",
+    "noel": false,
+    "mevsim": "Şubat (14 Şubat'tan 1 hafta önce yayın)",
+    "istem": "a cozy small living room on a snowy February night, two steaming mugs of cocoa on a low wooden table in front of a huge window in the center with gentle snowfall over a quiet snowy village, a few red candles and a small vase of red roses on the windowsill, a cast-iron wood stove glowing to one side, two soft blankets on a loveseat. No people. Very dark, low-key cinematic lighting: no ceiling lights, the room is lit only by candles, tiny fairy lights and the fire, creating a deep warm red-amber glow with soft deep shadows. Outside the window, a cool deep-blue night for contrast. Behind the window there are bright points of light, so the snow catches the light. Keep the window and the main subject near the center of the frame, so a vertical 9:16 crop still shows them. Calm, minimal, uncluttered composition.",
+    "not": "Kullanıcı onayı 10 Aralık ('Hepsi evet'). Başlıkta 'Valentine's Day Ambience' aranan ifadesi; yayın 7 Şubat civarı.",
+    "puan": {
+      "deger": 9,
+      "neden": "Yılda bir kez güçlü arama (Valentine's ambience); kanalda tek; mevsim takvimine (Şubat) uyuyor."
+    }
+  }
+]
